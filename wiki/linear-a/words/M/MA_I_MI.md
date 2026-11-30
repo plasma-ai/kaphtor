@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-HT 89 MA-I-MI 24, third of five classes under A-SA-RA₂ · \*307 (dubur 'sanctuary'), KU-RO 87. mayimi 'water' (DULAT 529): the sanctuary's water-drawers, as the Gibeonites drew water for the altar (Josh 9:27), and the Nethinim stand beside the gatekeepers (Ezra 7:24); compare TA-RA. Rival: Uchitel's Anatolian 'grown-ups', from mai- 'to grow' (Uchitel 2006, 75); Hittite makes its participle mi(y)ant- (EDHIL 541–542), and the -mi participle is Luwian (Finkelberg 1990/91, 80 n. 86), which has no verb mai- (Melchert 1993, 146). One attestation. See MI-JA.
+HT 89 MA-I-MI 24, third of five classes under A-SA-RA₂ · \*307 (dubur 'sanctuary'), KU-RO 87. mayimi 'water', the plural of Ugaritic mym and Hebrew mayim (DULAT 529): the sanctuary's water-drawers. Ugarit has the water-carrier, ṯkmt my 'who carries water on her shoulders' (KTU 1.19 II 6), and the drawing, tḥspn mh 'they drew water for her' (KTU 1.3 II 38; DULAT 529); the Gibeonites are šōʾăbê mayim 'drawers of water' for the altar (Josh 9:27), and the Nethinim stand beside the gatekeepers (Ezra 7:24); compare TA-RA. Rival: Uchitel's 'grown-ups', 'an Anatolian passive participle derived from a verb mai- "to grow"' (Uchitel 2006, 75), with the Luwian -mi of Haghia Triada names (Finkelberg 1990/91, 80 n. 86). Hittite has (LÚ)mayant- 'young man, man in the prime of life, grownup' (CHD L–N 116; EDHIL 542) and Luvian mayašša/i- 'of adults' (Melchert 1993, 146); no participle in -mi from the verb is attested in either. One attestation. See MI-JA.
 
 ### Cognates
 
@@ -54,7 +54,7 @@ HT 89 MA-I-MI 24, third of five classes under A-SA-RA₂ · \*307 (dubur 'sanctu
 
 ### Source
 
-di Mino; DULAT; Uchitel 2006; Finkelberg 1990/91; Kloekhorst 2008; Melchert 1993
+di Mino; DULAT; Uchitel 2006; Finkelberg 1990/91; Kloekhorst 2008; Melchert 1993; CHD L–N
 
 ## Attestations
 

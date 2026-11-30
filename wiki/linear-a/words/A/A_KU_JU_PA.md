@@ -40,7 +40,7 @@ updated: 2026-11-08T01:41:26Z
 
 ### Note
 
-PA 1: A-KU-JU-PA-\*118 35, the tablet's only entry (GORILA I 284). \*118 closes the group before the numeral, as in SI+ME-KI-\*118 1¾ and \*539-\*118 1 on HT 24b, where it takes fractions; Linear B writes the talent with \*118. KU-JU writes kul, as in I-KU-JU-TI ʾukulti (ZA 6b), SU-JU-TA sulta (KN 22a) and ZU-JU-PU₂ ṯulpu (HT 25a). Hittite ᵁᴿᵁᴰᵁkullupi, a copper hoe or axe (KBo 3.33 II 10′; KUB 7.41 obv. 5), and Aramaic kulbā share the kul-; Akk. kalappu has kal-. Rabin 1963, 124 reads Hebrew \*kulappôt, with kul-, and leaves the loan's direction open: if Akkadian kalabu is old, Hittite too took it from a third language. A Wanderwort of the metal trade. One attestation. Rivals: a personal name, \*kVlūb- 'basket'.
+PA 1: A-KU-JU-PA-\*118 35, the tablet's only entry (GORILA I 284). \*118 closes the group before the numeral, as in SI+ME-KI-\*118 1¾ and \*539-\*118 1 on HT 24b, where it takes fractions; Linear B writes the talent with \*118. KU-JU writes kul, as in I-KU-JU-TI ʾukulti (ZA 6b), SU-JU-TA sulta (KN 22a) and ZU-JU-PU₂ ṯulpu (HT 25a). Hittite ᵁᴿᵁᴰᵁkullupi, a copper cutting tool (KBo 3.33 II 10′), and Aramaic kulbā share the kul-; Akk. kalappu has kal-. Puhvel (HED 4, 244–245) renders it 'pruning-knife', between Laroche's 'straw-chopper' and Otten's 'sickle'; KUB 7.41 I 5–6 lists it beside the pick and the spade. Rabin 1963, 124 reads Hebrew \*kulappôt, with kul-, and leaves the loan's direction open: if Akkadian kalabu is old, Hittite too took it from a third language. A Wanderwort of the metal trade. One attestation. Rivals: a personal name, \*kVlūb- 'basket'.
 
 ### Cognates
 
@@ -51,11 +51,11 @@ PA 1: A-KU-JU-PA-\*118 35, the tablet's only entry (GORILA I 284). \*118 closes 
 | Aramaic | kulbā 'axe' (CAL; Tg. Ps 74:5) |
 | Mandaic | kulba 'pickaxe' (Drower–Macuch 207a, cited by HALOT 472) |
 | Arabic | kullāb 'hook' (Fraenkel 87, cited by HALOT 472) |
-| Hittite | kullupi 'a kind of hoe', ᵁᴿᵁᴰᵁ (KBo 3.33 II 10′; KUB 7.41 obv. 5) |
+| Hittite | kullupi 'pruning-knife, serpette', ᵁᴿᵁᴰᵁ (Puhvel, HED 4, 244–245; KBo 3.33 II 10′; KUB 7.41 I 5–6) |
 
 ### Source
 
-di Mino; CAD K; HALOT; CAL; TLHdig; Rabin 1963
+di Mino; CAD K; HALOT; CAL; TLHdig; Rabin 1963; Puhvel 1997
 
 ## Attestations
 

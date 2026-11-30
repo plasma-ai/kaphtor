@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-HT 11b: \*86 KA 40, KA 30, KA 50, RU-ZU-NA KA 30, SA-QE-RI · KA 30, KU-RO 180: the sum is exact, and KA is the unit counted out to named recipients in 30s to 50s; on GO 2r KA ⅛ is a fraction of it. kapp 'bowl, palm-measure': Akk. kappu B 'bowl', and at Mari barley and linseed measured ina kappi maḫīrim 'in the k. of the market' (ARMT 13 100:7; CAD K 188); Ug. kp 'palm; pan', Heb. kap 'metal bowl', Hittite (DUG) kappi- 'a vessel, a measure of capacity' (GlOS 1, 314). It stands alone on 149 HT nodules (HT Wa 1322–1470), the third commonest after \*301 and KU, and appears on tablets at HT, KH, Milos and Gournia. On HT 85b and HT 140 KA is an entry of its own: KA 1 stands among KI-RE-TA₂ 1, PA 1 and DI 1 under KI-KI-RA-JA (HT 85b); KA 1 and \]KA 1 stand against OLE+U as KA-PA ½ does on the same tablet: there KA abbreviates KA-PA, the vessel kappar (HT 140; Montecchi 2010, 15). Rivals: kaspu 'silver', which the abbreviation to one syllable weakens; a vessel for liquids, shipped under \*86 on HT 11b as on HT 140 (Uchitel 2016b, 12, 15–16).
+HT 11b: \*86 KA 40, KA 30, KA 50, RU-ZU-NA KA 30, SA-QE-RI · KA 30, KU-RO 180: the sum is exact, and KA is the unit counted out to named recipients in 30s to 50s; on GO 2r KA ⅛ is a fraction of it. kapp 'bowl, palm-measure': Akk. kappu B 'bowl', and at Mari barley and linseed measured ina kappi maḫīrim 'in the k. of the market' (ARMT 13 100:7; CAD K 188); Ug. kp 'palm; pan', Heb. kap 'metal bowl', Hittite ᴰᵁᴳkappi- 'bowl' (vel sim.), a bowl of barley in KBo 5.2 IV 20 (Puhvel, HED 4, 63). It stands alone on 149 HT nodules (HT Wa 1322–1470), the third commonest after \*301 and KU, and appears on tablets at HT, KH, Milos and Gournia. On HT 85b and HT 140 KA is an entry of its own: KA 1 stands among KI-RE-TA₂ 1, PA 1 and DI 1 under KI-KI-RA-JA (HT 85b); KA 1 and \]KA 1 stand against OLE+U as KA-PA ½ does on the same tablet: there KA abbreviates KA-PA, the vessel kappar (HT 140; Montecchi 2010, 15). Rivals: kaspu 'silver', which the abbreviation to one syllable weakens; a vessel for liquids, shipped under \*86 on HT 11b as on HT 140 (Uchitel 2016b, 12, 15–16).
 
 ### Cognates
 
@@ -50,13 +50,14 @@ HT 11b: \*86 KA 40, KA 30, KA 50, RU-ZU-NA KA 30, SA-QE-RI · KA 30, KU-RO 180: 
 | Akkadian | kappu B 'bowl' (CAD K 188); kappu '(palm of the) hand; (small) bowl' (GlOS 1, 314) |
 | Hebrew | kap (כַּף) 'the hollow of the hand; metal bowl' (HALOT 491; GlOS 1, 314) |
 | Ugaritic | kp 'palm (of the hand); pan' (DULAT 447; GlOS 1, 314) |
+| Hittite | ᴰᵁᴳkappi- 'bowl' (vel sim.): 1 kappin ŠE 'one bowl of barley' (KBo 5.2 IV 20; Puhvel, HED 4, 63) |
 | Linear B | KA in SUS+KA, kapros 'boar' (PY Un 6), and on the stirrup jar, \*ka-ra-re-u (KN K 700; Killen 2024, 965) |
 | Cuneiform | PA writes kappu A 'wing, arm, hand' (CAD K 185); kappu B 'bowl' is spelled out (CAD K 188) |
 | Aramaic (abbreviation) | k in the Kraeling papyri, possibly kp 'handbreadth', a linear measure, or Egyptian kyd of that sense (DNWSI 528) |
 
 ### Source
 
-di Mino; CAD K; GlOS 1; Montecchi 2010; Uchitel 2016b
+di Mino; CAD K; GlOS 1; Montecchi 2010; Uchitel 2016b; Puhvel 1997
 
 ## Attestations
 

@@ -1,0 +1,1193 @@
+{
+  "schema_version": 1,
+  "dataset": "anatolian_emotions",
+  "license": "CC BY 4.0",
+  "source_doi": "10.5281/zenodo.19477826",
+  "source_url": "https://zenodo.org/records/19477826",
+  "epistemic_boundary": "Comparative Anatolian etymological dataset (Molina & Uvarova 2026); never merged into Linear A data.",
+  "summary": {
+    "total_entries": 72,
+    "with_luwian": 44,
+    "with_hittite": 65,
+    "domain_counts": {
+      "anger": 8,
+      "comfort": 8,
+      "desire": 4,
+      "distress": 8,
+      "distress / respect": 1,
+      "enmity": 17,
+      "fear": 8,
+      "joy": 3,
+      "love": 9,
+      "mercy": 6
+    }
+  },
+  "entries": [
+    {
+      "id": "anat_emotion:001",
+      "lemma": "wašt-",
+      "domain": "enmity",
+      "semantics": "offence",
+      "translation": "sin, failure; offense; sinful, offensive (deed)",
+      "semantic_derivation": "to leave, abandon → defiecient → defective → not right → sin",
+      "proto_anatolian": "*u̯eh2š-dē- (assimilation is possible h-s > ss?)",
+      "pie": "*h1u̯eh2-š-dheh1",
+      "ie_cognates": "Ved. ūná- ‘wanting, deficient, defective’, Av. ūnā- ‘deficient (offering)’, Arm. ownayn ‘empty’, Lat. vānus ‘empty’, Proto-Germ. *wanaz ‘deficient, lacking (in)’ (Goth. wans, ON vanr, OHG wan)",
+      "forms": {
+        "luwian": "wašku(i)-; waškui(t)-; wašku(wa)llimma/i; waškuwan-; wašt(a)-",
+        "hittite": "waštul- (var. uštul-) wašta-/wašt-(ḫi) ‘to sin, offend’; wašku(i); waštul- /waštanu-"
+      },
+      "has_luwian": true
+    },
+    {
+      "id": "anat_emotion:002",
+      "lemma": "tiwataniya-",
+      "domain": "enmity",
+      "semantics": "curse",
+      "translation": "to swear, curse; swearing, cursing",
+      "semantic_derivation": "god → Sun-god (Tiwat) → to call Tiwat (the Sun-god) as witness → swear → curse",
+      "proto_anatolian": "*di̯éu̯-/diu̯-´ ‘god’",
+      "pie": "*di̯éu̯‑/*diu̯‑´*dheu̯-",
+      "ie_cognates": "Ved. dyáv-, div-´ ‘heaven, day; god of heaven, father heaven’ Gk. (Hom.). Ζεύς m. god name, Arm. tiw ‘day’,, Lat. Iuppiter, Iouis OIr. die,. ‘day’, OW did ‘day’",
+      "forms": {
+        "luwian": "tiwataniya-(ti); tiwataniya-; tiwataniyama-; tiwataniye/a-(mi); tiwatani-(ti) */tiw-/ ‘deity’",
+        "hittite": "šiu(n)- c. ‘god’",
+        "palaic": "*tiu(n)- ‘god’",
+        "lydian": "ciw- ‘god’",
+        "lycian_b": "ziwi ‘divinity (vel sim.)’"
+      },
+      "has_luwian": true
+    },
+    {
+      "id": "anat_emotion:003",
+      "lemma": "tātariya-",
+      "domain": "enmity",
+      "semantics": "curse",
+      "translation": "to curse",
+      "semantic_derivation": "to speak → to curse",
+      "proto_anatolian": "*tér‑/*tr̥- to speak’ (for the verbs with the meaning of cursing -- reduplication)",
+      "pie": "*ter- 'to speak'",
+      "ie_cognates": "Skt. tārá- ‘loud, shrill, pervasive’, τορός ‘loud, shrill, clear; fast, agile’ OIr. torm ‘sound, tumult’, Lith. tariù, tarýti ‘to speak, say’, OPr. tattrātwei ‘to answer’, TochB m‑part. tärraskemane ‘pleading, imploring’ or ‘comforting, soothing’ (hapax)",
+      "forms": {
+        "luwian": "tātariyamman- ‘curse’; /*tadariya-(i)/ 'to curse'; HL /tadariya-(i)/, (LOQUI)tá-tara/i-ia- ‘to curse’; CL *tatariya-(i) ‘to curse’",
+        "hittite": "tē-/tar-(mi) ‘to speak’",
+        "palaic": "dar- ‘to speak(?)’",
+        "lycian_a": "dderije-(ti) ‘to curse (?)’"
+      },
+      "has_luwian": true
+    },
+    {
+      "id": "anat_emotion:004",
+      "lemma": "tepnu-",
+      "domain": "enmity",
+      "semantics": "oppression",
+      "translation": "to diminish; to despise",
+      "semantic_derivation": "to despise ← to diminish → small",
+      "proto_anatolian": "*tep-",
+      "pie": "*dhébh-u-",
+      "ie_cognates": "Skt. dabhrá- ‘little, small, deficient’, dabhnóti ‘to deceive, to hurt’, GAv. dəbənao- ‘to deceive’",
+      "forms": {
+        "luwian": "tāpa/i- ‘bad, shoddy, of minor value (?)’, (cf. Hitt. tēpu- ‘small’ for a possible etymological connection assumed here); tapašša- ‘illness (?)’, taparu- 'humiliation'",
+        "hittite": "tepnu-; tepawesk- 'humiliate'; tēpu-/tēpau̯- 'small'"
+      },
+      "has_luwian": true
+    },
+    {
+      "id": "anat_emotion:005",
+      "lemma": "šark-",
+      "domain": "enmity",
+      "semantics": "revenge",
+      "translation": "vengeful, something negative, angry",
+      "semantic_derivation": "high → eminent, powerful → arrogant",
+      "proto_anatolian": "*serk-",
+      "pie": "*serk‑",
+      "ie_cognates": "TochB särk- ‘to be better than’, Lat. sarcio ‘to patch up, to mend'",
+      "forms": {
+        "luwian": "šarkiwal(i), šarkatt-; CL *šark-",
+        "hittite": "šark-/šarkiwalli- 'eminent, illustrious, powerful'"
+      },
+      "has_luwian": true
+    },
+    {
+      "id": "anat_emotion:006",
+      "lemma": "šanna-",
+      "domain": "love",
+      "semantics": "good",
+      "translation": "good; to become good; goodness",
+      "semantic_derivation": "attractive ← excellent ← outstanding ← standing apart, cf. Fr. adv. à part ‘to one side, separate, aside’ → ModE adv. apart ‘id.’ vs. ModHG adv. or adj. apart ‘unusual, elegant, attractive’",
+      "proto_anatolian": "*sEn(H)- ‘good (vel sim.)’",
+      "pie": "*sn̥ ‘apart; without’",
+      "ie_cognates": "Ved. sanutár ‘apart’ OAv. hanarǝ ‘without’ , Gk. ἄνευ ‘without’ Lat. sine ‘without’ PCelt. *sani‑, cf. OIr. sain ‘different’, OW han ‘ different; Goth. sundro ‘alone, apart’, ON sundr ‘asunder’, OE sundor ‘alone, apart’, OHG suntar ‘remote, separate, etc., TochA sne, TochB snai ‘without’",
+      "forms": {
+        "luwian": "san(n)awi, sa-na-wa; san(n)awiya-, sa-na-wa/i-ia-; san(n)awistarr(i)-, sa-na-wa/i-sa-tara/i-; san(n)awizza(/i)-?, sa-na-wa/i-za-",
+        "hittite": "šanezzi- ‘excellent’; best",
+        "lydian": "sana- ‘(unknown)’"
+      },
+      "has_luwian": true
+    },
+    {
+      "id": "anat_emotion:007",
+      "lemma": "pašku-",
+      "domain": "enmity",
+      "semantics": "hostile",
+      "translation": "aloofness; unfriendliness",
+      "semantic_derivation": "to push away → forsake, abandon → neglect → be unfriendly",
+      "proto_anatolian": "*paskw-",
+      "pie": "ph2eu̯- ‘little’",
+      "ie_cognates": "Lat. paucus, Gr. παῦρος ‘little’",
+      "forms": {
+        "luwian": "puškantatar; puškant(i)-; HL paskw- ‘to neglect’; pa-sà-REL-i (/paskwi/) ‘neglects’",
+        "hittite": "puškant(i)- ‘aloof (?), unfriendly (?); ’paškuwae-, pašku- (ант (ḫuišnu-) 'aloofness'; V pašku- ‘to reject, to ignore; to neglect; to remove’ (EDHIL 651-652); V pasku(wai)- ‘abandon, forsake, dismiss, disown, discharge’ (HED Pa:190-192)"
+      },
+      "has_luwian": true
+    },
+    {
+      "id": "anat_emotion:008",
+      "lemma": "nū-",
+      "domain": "comfort",
+      "semantics": "obedience",
+      "translation": "obedience; contentment",
+      "semantic_derivation": "to desire → to ask for → to receive → consent, favour",
+      "proto_anatolian": "*nu- (tentative)",
+      "pie": "*neu̯d- ‘to use’ or *neu̯dh- ‘to desire’ ?",
+      "ie_cognates": "Goth. niutan 'catch, gain; enjoy', ON njóta 'use, enjoy', Lith. naudá 'gain, profit'",
+      "forms": {
+        "luwian": "nū(t)-;",
+        "hittite": "nū-n (nū-s, nū-t)"
+      },
+      "has_luwian": true
+    },
+    {
+      "id": "anat_emotion:009",
+      "lemma": "miya-",
+      "domain": "mercy",
+      "semantics": "kindness",
+      "translation": "gentle, mild, to regard well, favor",
+      "semantic_derivation": "to grow, ripen → (resultative) grown, ripe → soft, sweet → soft, gentle, pleasant (easy)",
+      "proto_anatolian": "*mih1‑Éu̯‑/‑u‑´ ‘soft’",
+      "pie": "*mei̯h1-",
+      "ie_cognates": "Lat. mītis ‘sweet and juicy (of fruit), soft (of material), gentle’; OIr. moith, maeth, moeth ‘soft, tender, yielding; BSl. *m(e)iHró- ‘peace’, cf. OLith. mieras, Latv. miêrs ‘peace’; Alb. mírë ‘good",
+      "forms": {
+        "luwian": "mīyawa/i-; mīlušga/i; CL *mī- ‘soft’",
+        "hittite": "miyu-/-aw- ‘gentle, mild’; mi-u2-mar, miye-/miu- 'soft as a butter'; mīnu- ‘to soften’; mi-nu-mar 'words of mercy'",
+        "lydian": "*mi- ‘soft’, derivative *miwa- ‘soft’"
+      },
+      "has_luwian": true
+    },
+    {
+      "id": "anat_emotion:010",
+      "lemma": "aršaniya-",
+      "domain": "anger",
+      "semantics": "envy",
+      "translation": "to envy; irritation and anger from envy",
+      "semantic_derivation": "flow → overwhelming feeling → envy, anger (datsemshift.ru: to overflow → to get angry); flow → worry → irritation → anger → envy",
+      "proto_anatolian": "*ars-ne/na-, *Hrs-n-h1-",
+      "pie": "*h1/3rs-ne-h1-ti/ *h1/3rs-n-h1-enti",
+      "ie_cognates": "Av. arəšiiant- ‘envious’, Skt. ī́rṣyant- ‘angry’",
+      "forms": {
+        "luwian": "Luw. ar-ši-ma-na-al-li-ya-an ‘belonging to enviers’",
+        "hittite": "aršaniye/a-: aršanē- ‘to envy; be resentful’, LU2aršanattala- ‘envier’"
+      },
+      "has_luwian": true
+    },
+    {
+      "id": "anat_emotion:011",
+      "lemma": "lumpašti-",
+      "domain": "distress",
+      "semantics": "sorrow",
+      "translation": "regret, sorrow, grief",
+      "semantic_derivation": "to tear (one’s clothes, in a mourning ritual) → to grieve",
+      "proto_anatolian": "*lup-",
+      "pie": "*leu̯p-",
+      "ie_cognates": "Skt. lumpati 'break, plunder', lopayati 'wound', Lith. laupyti 'strip, rob' and OCS lupiti",
+      "forms": {
+        "luwian": "lumpašti- (CL)",
+        "hittite": "lumpašti- (CL)"
+      },
+      "has_luwian": true
+    },
+    {
+      "id": "anat_emotion:012",
+      "lemma": "kappilae-",
+      "domain": "anger",
+      "semantics": "be agressive; pick a fight",
+      "translation": "to hostile",
+      "semantic_derivation": "J.Puhvel: field (curve line between valleys) → battle field → battle → agression; E.Rieken: UNKNOWN SOURCE → anger, hostility",
+      "proto_anatolian": "*k̑opi-lo-",
+      "pie": "*k̑ep-",
+      "ie_cognates": "ved. śap- ‘to scold, to curse (Eichner); this correlation, however, does not fit Luwian data",
+      "forms": {
+        "luwian": "kapilali- \"enemy\" (HL); kappilazza- ‘to become hostile’ (CL)",
+        "hittite": "(:)kappilae- ‘to be(come) hostile’, kappilaḫḫ- ‘to begin to fight’, kappilala/i- ‘aggressive’"
+      },
+      "has_luwian": true
+    },
+    {
+      "id": "anat_emotion:013",
+      "lemma": "mlu-",
+      "domain": "love",
+      "semantics": "care",
+      "translation": "to take care of",
+      "semantic_derivation": "to speak → to care for, to take care of",
+      "proto_anatolian": "malu",
+      "pie": "*mleu̯h2- (verbum dicendi) > *ml̥u̯h₂-",
+      "ie_cognates": null,
+      "forms": {
+        "luwian": "HL. malwa/, ma-lu-wa/i ‘(unknown)’??",
+        "hittite": "malаi- ??",
+        "lycian_a": "mlu-; mluhidaza- ‘(a title)’; mlu- ‘to take care of’"
+      },
+      "has_luwian": true
+    },
+    {
+      "id": "anat_emotion:014",
+      "lemma": "ḫurtai-",
+      "domain": "enmity",
+      "semantics": "curse",
+      "translation": "curse",
+      "semantic_derivation": "to speak with gravity, loudly → to swear → to give a false oath",
+      "proto_anatolian": "*h2ēru̯o- 'oath', *h1r̥h1-i̯é/ó-",
+      "pie": "*h2er-",
+      "ie_cognates": null,
+      "forms": {
+        "luwian": "ḫīrūtaniya-(ti) ‘to swear, commit perjury’; /hirud-/, (“*476”)hi-ru-tà- ‘curse, false oath (?)’; CL ḫīrūn/t- ‘(false) oath’",
+        "hittite": "ḫurtai-; hu(wa)rt-; CL ḫīruta- ‘(false) oath’",
+        "lydian": "irdu- ‘oath (?)’ -- hapax, an arrangement that someone can decree for someone else"
+      },
+      "has_luwian": true
+    },
+    {
+      "id": "anat_emotion:015",
+      "lemma": "duddu-",
+      "domain": "mercy",
+      "semantics": "mercy",
+      "translation": "benevolence, grace; to have mercy on (?)",
+      "semantic_derivation": "to be or act favorable towards → have mercy",
+      "proto_anatolian": "*dhu-dheu̯- ‘to have mercy’",
+      "pie": "*dheu̯-",
+      "ie_cognates": "Vedic dhvasrá- ‘supporter, one who favors’ , Latin faueō, ‘be favorably inclined towards, favor, approve’, Umbr fons ‘favorable’ (*fou̯-ni-). Iran *dauH ‘smear, rub (on)",
+      "forms": {
+        "luwian": "duddunti, duddumišša; dudummani-",
+        "hittite": "duddu-; duwaddu-"
+      },
+      "has_luwian": true
+    },
+    {
+      "id": "anat_emotion:016",
+      "lemma": "damāšš-",
+      "domain": "enmity",
+      "semantics": "oppression",
+      "translation": "to oppress",
+      "semantic_derivation": "to press, to apply pressure physically → to press / put pressure on someone psychologically",
+      "proto_anatolian": "*dmaHs-/*dm̥Hs- '1. to press (physically); 2. to oppress (psychologically)'",
+      "pie": "*dm̥‑né/n‑h2‑",
+      "ie_cognates": "Gr. ἐδάμασα ‘to tame’, OIr. damnaim ‘to tie up’, Skt. dāmyati ‘to tame’, Lat. domāre ‘to tame’",
+      "forms": {
+        "luwian": "damaš-",
+        "hittite": "tamāšš-/tame/išš- ‘to (op)press’; damešḫai- ; tamas-"
+      },
+      "has_luwian": true
+    },
+    {
+      "id": "anat_emotion:017",
+      "lemma": "karpi-",
+      "domain": "anger",
+      "semantics": "anger action",
+      "translation": "to be angry",
+      "semantic_derivation": "to grumble, to shout, to make unpleasant noises → to be angry",
+      "proto_anatolian": null,
+      "pie": "*k̑r̥p-",
+      "ie_cognates": "Lat. increpāre ‘to shout out, to upbraid’, Skt. kr̥pate ‘to lament’, Russ. kropotá ‘conflict, fight’ Gk καρπάλιμoς",
+      "forms": {
+        "luwian": "CLuw. zarpa/i- ‘to brush, scrape (?) CL zarp(i)- ‘one of the evils that befall the head goes back to Meriggi 1957 , ;zarp(i)- ‘(part of the bed)’",
+        "hittite": "karp-, karpiye/a- ‘to be angry’, karpeššant- ‘angry’, karpiwala- ‘beset with anger’, karpi- ‘anger, karpeššant- ‘angry’"
+      },
+      "has_luwian": true
+    },
+    {
+      "id": "anat_emotion:018",
+      "lemma": "kuwaya-",
+      "domain": "fear",
+      "semantics": "fear, reverence",
+      "translation": "to fear, revere; respect; frightened; to worry, to be concerned",
+      "semantic_derivation": "[two → to doubt, to be of two minds] → to be surprised, to be frightened, fear → to be afraid",
+      "proto_anatolian": "PLuw. *du̯ai̯a- ‘to fear’; PA*du̯ói̯-/du̯i-´ ‘to fear’, with the transition *dw- > *tw- > kw-",
+      "pie": "*du̯ei̯- ‘to get frightened, fear’",
+      "ie_cognates": "OAv. duuaēθā- . ‘threat; Gk. , δεινός ‘fearful, terrible, monstrous’, also ‘awesome, strong, extraordinary’ δειλός δεῖμα n. ‘fear’ , Δεῖμος m. ‘Fear’ (personified, Il.), δέος n. ‘fear, alarm, affright’ Arm. erkea-/erki- aor. midd. ‘to be afraid’",
+      "forms": {
+        "luwian": "CL duwayā-(i) ‘to fear, revere’; /kwaya-(i)/, kwa/i-i(a)-; kuwayanta-; kuwayant(i)-; /kwayada-/, kwa/i-ia-ta-; kuwayata-(i)/kwissa-(i)/, kwa/i-sà-; /kwissant(i)-/, hwa/i-sà-ta-; GK kuwayamma/i- ‘fearful’",
+        "hittite": "k(u)waya-; kuwaya-, k(u)wayata- (CL)"
+      },
+      "has_luwian": true
+    },
+    {
+      "id": "anat_emotion:019",
+      "lemma": "waršiya-",
+      "domain": "comfort",
+      "semantics": "appeasement",
+      "translation": "to appease",
+      "semantic_derivation": "drop → humidity → steam → smell → pleasant smell → pleasant → soothing",
+      "proto_anatolian": "*h1u̯ors -(o-)",
+      "pie": "*h1u̯érs-s, *h1u̯érs-m̥, *h1u̯r̥s-ós",
+      "ie_cognates": "Skt. varṣá- ‘rain, Gr. ἐέρση ‘dew’",
+      "forms": {
+        "luwian": "aršulāi-zi ‘to appease (with pleasant aroma) (or sim.?)’",
+        "hittite": "(GK) arsulai-; a similar verb *waršulāi-zi ‘appease’ (or sim.); waršula- ‘drop, humidity’, which is also attested with a secondary meaning ‘pleasant (appeasing) aroma’; warsiya- to appease warsul- “calming” from wars(iya)- “to be satisfied”; a denominative warsulai- “to satisfy, set at ease”; waršiyatar (c.) ‘reconciliation(?)’: warša- (c.) ‘fog, mist’:"
+      },
+      "has_luwian": true
+    },
+    {
+      "id": "anat_emotion:020",
+      "lemma": "āḫra-",
+      "domain": "distress",
+      "semantics": "pain",
+      "translation": "pain; state of painfullness",
+      "semantic_derivation": "onomatopoeic (< ai) from an interjection of pain *aH! (cf. Hitt. āi!)",
+      "proto_anatolian": "*áHreh2- ‘pain’",
+      "pie": null,
+      "ie_cognates": null,
+      "forms": {
+        "luwian": "āḫra-; āḫraman-",
+        "hittite": "āḫra- (CL)",
+        "palaic": "ārra- ‘pain (?)’Palaic sound change *-Hr- > -rr-"
+      },
+      "has_luwian": true
+    },
+    {
+      "id": "anat_emotion:021",
+      "lemma": "idalu-",
+      "domain": "anger",
+      "semantics": "evil",
+      "translation": "evil; to anger; angry",
+      "semantic_derivation": "eat → entrails eaten up → to be bad → to be angry",
+      "proto_anatolian": "*edwal (Laroche, HED E-I:493); *h1edu̯ol- ‘evilness’, *h1edu̯o- 'evil' (EDHIL:421)",
+      "pie": "*h1ed- ‘bite (→ eat)'",
+      "ie_cognates": "Arm. erkn, ‘labour pains’, Gr.ὀδύνη‘pain’ OIr. idu",
+      "forms": {
+        "luwian": "adduwali(ya)-; /attuwal-/, MALUS-la/i-; /attuwalahid-/, MALUS-la/i-hi-tà-; /attuwalastarr(i)-/, MALUS-la/i-sa-tara/i HLuw. átuwa- (n.) ‘evil’ (nom.-acc.sg /atuwan=tsa/ MALUS-wa/i-za- ́ (TELL AHMAR 1 §19, TELL",
+        "hittite": "idālu- ‘evil, bad’, ḪUL",
+        "lydian": "?itala- 'evil' (HED E-I:492)"
+      },
+      "has_luwian": true
+    },
+    {
+      "id": "anat_emotion:022",
+      "lemma": "zartiya-",
+      "domain": "desire",
+      "semantics": "desire",
+      "translation": "to wish; to contrive",
+      "semantic_derivation": "Hitt. and PIE heart → be angry; Luw. heart → wish for",
+      "proto_anatolian": "*k̑ḗr, k̑érd-, *k̑r̥d- ‘heart’",
+      "pie": "*k̑ēr, *k̑r̥d",
+      "ie_cognates": "Ved. hŕ̥d- n. ‘heart’ OAv. zərəd- n. ‘heart’ Gk. κῆρ n. ‘heart’, Arm. sirt ‘heart’ Lat. cor, OIr. cride n. ‘heart, middle, love’ Goth. haírto n. ‘heart’,; Lith. širdìs Latv. sir̂ds f. ‘heart, courage, wrath’, Pol. serce TochA kri ‘will’, TochB käryāñ nom. pl. ‘hearts’",
+      "forms": {
+        "luwian": "/zarti-(ti)/, (COR)za+ra/i-ti-; zartiya-/wish, (COR)za+ra/i-ti-ia-",
+        "palaic": "kārti- ‘heart’"
+      },
+      "has_luwian": true
+    },
+    {
+      "id": "anat_emotion:023",
+      "lemma": "kardimmiya-",
+      "domain": "anger",
+      "semantics": "feel with the whole heart",
+      "translation": "to be angry",
+      "semantic_derivation": "Hitt. and PIE heart → be angry; Luw. heart → wish for",
+      "proto_anatolian": "*k̑erd-(im-e/o-)",
+      "pie": "*k̑ḗr, k̑érd-, *k̑r̥d-",
+      "ie_cognates": "Ved. hŕ̥d- n. ‘heart’, OAv. zərəd- n. ‘heart’, Gk. κῆρ n. ‘heart’, Arm. sirt ‘heart’, Lat. cor, OIr. cride n. ‘heart, middle, love’ Goth. haírto n. ‘heart’; Lith. širdìs Latv. sir̂ds f. ‘heart, courage, wrath’, Pol. serce, TochA kri ‘will’, TochB käryāñ nom. pl. ‘hearts",
+      "forms": {
+        "luwian": "/zart-/, za+ra/i- ‘heart’ (HL); zārt- ‘heart’ (CL); /zartiya-/, (COR)za+ra/i-ti-ia- ‘wish’ (HL)",
+        "hittite": "kardimmi(ye/a)- be angry",
+        "palaic": "kārti- ‘heart’"
+      },
+      "has_luwian": true
+    },
+    {
+      "id": "anat_emotion:024",
+      "lemma": "wāšu-",
+      "domain": "love",
+      "semantics": "dear",
+      "translation": "to be dear; good, well; wellness, pleasentness (vel sim.)",
+      "semantic_derivation": "good → pleasant → dear",
+      "proto_anatolian": "*u̯ósu-/u̯ésu- ‘good’; *u̯és-o/to- ‘to be pleasant, favored’",
+      "pie": "*h1u̯es- is ‘to become/be good’",
+      "ie_cognates": null,
+      "forms": {
+        "luwian": "/wass-/, (BONUS)wa/i-sa- ‘to be dear, be respectful’; wašš- ‘to be dear’, derivative - wašumman; wāšu- ‘good’; GK wašš- or waššā- ‘to be pleasant; favoured’, /wasu-/ ‘good, dear’",
+        "palaic": "wāšu- ‘good, well, nicely’; *waš- ‘to be dear’",
+        "lydian": "wisw(i)- ‘pious, holy’; *wes-/wis- ‘to be dear’, wesfa- wisw(i)- niwisw(i)- pious, holy, inholy, impious",
+        "lycian_b": "*wes- ‘to be dear’"
+      },
+      "has_luwian": true
+    },
+    {
+      "id": "anat_emotion:025",
+      "lemma": "wai-",
+      "domain": "distress",
+      "semantics": "wail",
+      "translation": "to wail; to scream; to yell",
+      "semantic_derivation": "onomatopoeic (wow! oi-wei! ← wai-)",
+      "proto_anatolian": "*u̯āi̯-! ‘woe’",
+      "pie": "*u̯āi̯-!",
+      "ie_cognates": "Av., Gk., Lat., Celt., Germ., Balt., Alb.) attest an interjection PIE *u̯ai̯!, which expresses pain, sorrow, grief, etc., thus ‘alas!’",
+      "forms": {
+        "luwian": "/wai-/, wa/i-i; waḫra-, waḫri-(ti); wiwai-; (GK) uwai- ‘to make someone feel sorry for oneself’; (CL) (u)wāi- ‘woe’ uwai-to make someone feel sorry for oneself",
+        "hittite": "wai-/we-/wesk-/wiya-; waḫra- (CL); wiyai-; (u)wāi- ‘woe’"
+      },
+      "has_luwian": true
+    },
+    {
+      "id": "anat_emotion:026",
+      "lemma": "šišarliya-",
+      "domain": "love",
+      "semantics": "respect",
+      "translation": "to offer (in sacrifice); to honour; worshipper (?)",
+      "semantic_derivation": "upwards → upper → chief, principal → to respect → to revere → to offer sacrifices; upwards → upper → chief, principal → to respect → to praise",
+      "proto_anatolian": "*sḗr, séri ‘up(on), on top of",
+      "pie": "*sr̥-li-",
+      "ie_cognates": "Skt. širas 'top'",
+      "forms": {
+        "luwian": "/sasarla-(i)/, (“LIBARE”)sa-sa5+ra/i-la-; /sisarli(ya)-/, si-sà+ra/i-li ‘to offer (in sacrifice); to honour’; (HL) /sarri/ ‘up, above’, CL šarri ‘up, above’; HL /sarra/, SUPER+ra/i-a ‘over’; CL šarra ‘up(on), above’; (HL) /sarla/i-/, SUPER+ra/i-li- ‘high, (sbst.) chief’; (CL) šarla/i- ‘supreme’ /sisarli(ya)-/, si-sà+ra/i-li- ‘worshipper, sarl(a)i-(di)/ ‘to offer",
+        "hittite": "šēr ‘up(on), on top of",
+        "palaic": "šer ‘up, over’",
+        "lydian": "*šar- ‘up’; šarištros(i)- ‘(divine epithet)šerl(i)- ‘supervising authority, chief’; šarloki-(d) ‘to be in charge (?)",
+        "lycian_a": "hri ‘up, on (top)’; hrzze/i- ‘upper’ (top)’, hrppi ‘on (prev.), for (prep.)’",
+        "lycian_b": "*zri ‘up, on (top)",
+        "carian": "*šar, *šr ‘up, above’"
+      },
+      "has_luwian": true
+    },
+    {
+      "id": "anat_emotion:027",
+      "lemma": "naḫḫ-",
+      "domain": "fear",
+      "semantics": "fear, reverence",
+      "translation": "to fear; fear; terror; terrified; to be of concern; fearsome",
+      "semantic_derivation": "to turn one’s back → to be afraid, to be frightened",
+      "proto_anatolian": "*nóh2-/nh2(-u)-",
+      "pie": "*neh2-",
+      "ie_cognates": "Gk. νῷτον ‘back’, Lat. natis ‘buttocks’",
+      "forms": {
+        "luwian": "/nahhassa-(i)/, (COR)na-ha-sa5-; /nahh(i)-/, (“COR”)na-hi-; /nahhutt(i)-/, na-hu-ti-; */nahh(uw)a-(i)/; naḫḫuwašša/i-",
+        "hittite": "nāḫ-/naḫḫ-(i)- 'to fear' , HUS; naḫḫuwa- 'anxiety' (Luw.) našaratt- (c.) ‘fear,",
+        "palaic": "naḫḫir"
+      },
+      "has_luwian": true
+    },
+    {
+      "id": "anat_emotion:028",
+      "lemma": "laḫlaḫḫiya-",
+      "domain": "distress",
+      "semantics": "anxiety",
+      "translation": "to be anxious",
+      "semantic_derivation": "noisy agitation in men and birds or animals (onomatopoeic) → fluster and fuss → nervousness, anxiety",
+      "proto_anatolian": "*lalh-",
+      "pie": "*leh2-",
+      "ie_cognates": null,
+      "forms": {
+        "luwian": "/lalhiliya-/, la+ra/i-hi-ri+i-ia-",
+        "hittite": "laḫlaḫḫiya- (v.); laḫlaḫḫa- (n.)"
+      },
+      "has_luwian": true
+    },
+    {
+      "id": "anat_emotion:029",
+      "lemma": "kattu-",
+      "domain": "enmity",
+      "semantics": "revenge",
+      "translation": "hostility; to be enemies",
+      "semantic_derivation": "hostility → revenge",
+      "proto_anatolian": "*k(h2)et ‘hostility (vel sim.)’",
+      "pie": "*k̑h2et-(e)u-",
+      "ie_cognates": "Germanic and Celtic *katu- \"fight, quarrel\", which appears in Old Norse hođ \"quarrel\" OIr. cath‘strife, battle’, Gk κοτος .",
+      "forms": {
+        "luwian": "/katt(i)-/, ka-ti-i-; *katt(i)- 'hostility (?)'; kattawatnalla/i- ‘vengeful; plaintiff; revenger’",
+        "hittite": "kattu- ‘enmity, strife’; kattuwae-, kattawatar 'to be aggrieved'; katterraḫḫ-"
+      },
+      "has_luwian": true
+    },
+    {
+      "id": "anat_emotion:030",
+      "lemma": "ḫartu-",
+      "domain": "love",
+      "semantics": "dear",
+      "translation": "dear, beloved (?)",
+      "semantic_derivation": "descendant → beloved",
+      "proto_anatolian": "*h3ór-/h3r-´ ‘to arise’ OR *h2redh- ‘to emerge’",
+      "pie": "*h2r̥dhú, *h2redh- 'to emerge' , (Kloekhorst) *h3er-tu-",
+      "ie_cognates": "Balto-Slavic *rod'īti, Lat. ortus ‘birth’",
+      "forms": {
+        "luwian": "/hartuwi(ya)-/, “*187”-tu-wa/i-i- from hartu- 'descendant'; /hartu-/, (INFANS)ha+ra/i-tu- ‘descendant, clan’",
+        "hittite": "ḫartu- ‘offspring, descendance’"
+      },
+      "has_luwian": true
+    },
+    {
+      "id": "anat_emotion:031",
+      "lemma": "ariya-",
+      "domain": "joy",
+      "semantics": "exaltation",
+      "translation": "exultation (?)",
+      "semantic_derivation": "ascent, rise → lifting of the spirit → joy, exaltation",
+      "proto_anatolian": "*h3r̥-i̯é/ó- ‘to raise’; *h3ór-/h3r-´ ‘to arise’",
+      "pie": "*h3ér-/*h3r̥-´",
+      "ie_cognates": "Ved. (prá) ārta ‘began to move’, OAv. imp. uz-ārǝšuuā ‘move!, head off!’ , Gk. ὦρτο ‘arose, started up’ (?)Toch. B konj. ertär ‘may evoke’, Lat. orīrī ‘to rise, arise’, Umbr. urtu, ortom ‘emerged, arisen’ , OCS rasti, Russ. rastí ‘to grow’, Toch. A ar‑, Toch. B er- ‘to evoke, cause’",
+      "forms": {
+        "luwian": "/ariya-exultation /; /ari-(ti)/, PUGNUS-ri+i- ‘to raise’; āri-(ti) ‘to raise, stop, to carry’",
+        "hittite": "ār-/er-(ḫi) ‘ to arrive’; arāi‑/‑i(ya)‑(ḫi)",
+        "palaic": "ariye/a- ‘to raise’",
+        "lycian_a": "eri-(ti) ‘to raise, stop’; erije-(ti) - to rebel - 2220"
+      },
+      "has_luwian": true
+    },
+    {
+      "id": "anat_emotion:032",
+      "lemma": "ilāliya-",
+      "domain": "desire",
+      "semantics": "passion",
+      "translation": "to have passion",
+      "semantic_derivation": "passion → desire",
+      "proto_anatolian": "*ilo-, *ilaH- ‘passion’",
+      "pie": null,
+      "ie_cognates": null,
+      "forms": {
+        "luwian": "/alunazza-i/ ‘desire’; /alunnamm(a)-/ ‘lust’",
+        "hittite": "ilāliye/a-(mi) ‘to desire’; ilā- ‘passion, desire (?)’",
+        "palaic": "ila- 'passion'; ilaliya- 'unknown'"
+      },
+      "has_luwian": true
+    },
+    {
+      "id": "anat_emotion:033",
+      "lemma": "ala-",
+      "domain": "enmity",
+      "semantics": "envy; enmity",
+      "translation": "enmity; envious person, covetousness; to become envious, covet, enemy force",
+      "semantic_derivation": "separate, distant → foreign / alien → hostile → envious",
+      "proto_anatolian": "*al-o- ‘distant’",
+      "pie": "PIE *al-, *ali- → PIE *al-o-, *ali̯-o",
+      "ie_cognates": "ME ellendish ‘foreign’ Lat alius ‘other’, Gk ἄλλος, proclitic adversative conjunction ἀλλά ‘but’, Arm. ayl (o-stem) ‘other, different’ , Ved. arí, aryá-, áraṇa- ‘alien, remote’.",
+      "forms": {
+        "luwian": "/alan(na)-/, á-lá/í-na- ; alanna/i- /aliwann(i)-, alunn(i)-/, ali-wa/i-ní-; /(a)liwannid-/, (VIR2)ali-wa/i-ní-, /alunam(i)-/, (“COR”)á-la/i/u-na-ma-; /alunazza-(i)/, (COR)á-la/i/u-na-za from HL /ala-i/, see alienation; āla/i- ‘distant (?)’; /arla-/, ara/i-la- ‘pedestal, altar (?)’",
+        "lydian": "*al(i)- ‘distant (?)’",
+        "carian": "*al- (?)"
+      },
+      "has_luwian": true
+    },
+    {
+      "id": "anat_emotion:034",
+      "lemma": "wēkk-",
+      "domain": "desire",
+      "semantics": "desire",
+      "translation": "to wish; to request",
+      "semantic_derivation": "wish → demand, ask for",
+      "proto_anatolian": "*u̯ek̑(-i̯e/o)- ‘to request, wish’",
+      "pie": "*u̯ek̑-",
+      "ie_cognates": "Ved. vaś- ‘to wish, want’ ( Av. vas- ‘to wish’ Gk. ptc. ἑκών ‘readily, wittingly,",
+      "forms": {
+        "luwian": "*/wazz-; wazz(a)i-(di)(?)/, (“*69”)wa/i-zi-; /wazza-/, (“*69”)wa/i-za-; wazzaimma/i-; wazzi-(ti)",
+        "hittite": "wēkk-/wek-(mi) ‘to request, wish; to ask for’; wewak 'repeatedly demand' (= Ved. vavaś); wesk, uekuwar 'demand' (abl. old heterocl. wekuwarraz ← *-wer/-wen",
+        "lycian_a": "*wezz- , wezzeime/i-"
+      },
+      "has_luwian": true
+    },
+    {
+      "id": "anat_emotion:035",
+      "lemma": "ḫanḫaniya-",
+      "domain": "distress",
+      "semantics": "anxiety",
+      "translation": "to be vexed; perturbed",
+      "semantic_derivation": "bad → irritated, annoyed",
+      "proto_anatolian": "*han- (*Hón-/Hn-)",
+      "pie": null,
+      "ie_cognates": null,
+      "forms": {
+        "luwian": "*/haniya-(i)/ 'malicious, redupl. */hanhaniya-(i)/ ; /haniyatt(a)-/, (“MALUS2”)ha-ní-ia-ta- ; /hanhaniwan-/, (“MALUS2”)ha-ha-ní-wa/i- ; GK ḫanḫaniya- '‘to be malicious’'"
+      },
+      "has_luwian": true
+    },
+    {
+      "id": "anat_emotion:036",
+      "lemma": "āššu-",
+      "domain": "love",
+      "semantics": "good",
+      "translation": "(to be) good, dear, to make good (?), in good faith (?), to make good (?) to cause to embrace (?)",
+      "semantic_derivation": "good → favourable → dear",
+      "proto_anatolian": "PLuw *(h1)assk̂ā- ‘to love’ → azza-; PA*h1E(h1)s- ‘(to be) good, dear’",
+      "pie": "*h1ē̆su-, *h1e(h1)su- 'good'",
+      "ie_cognates": "Ved. sú adv. ‘well’ Av. hu- ‘well OPers. u- well’, Gk. ἐύς adj. ‘good’, OIr. su-, so-, MW hy-, etc. ‘good, well’ Goth. swikns ‘pure, innocent’, ON sykn ‘innocent’ , Lith. sū́drus ‘thick, dense, solid, tight, (dial.) lush, fertile’ , OCS sŭ-dravŭ ‘healthy’, Russ. zdoróvyj",
+      "forms": {
+        "luwian": "*/ass-/āššu-/āššau-; /assunu(wa)-(i)/, a-su-nu AMPLECTI-nú- ; HL /azza-/, á-za- /; AMPLECTI- ‘to love’",
+        "hittite": "aššiye/a-/, SIG5-, assiyanu-; aššu-, SIG5-/assiyanu-",
+        "lydian": "*as- asfãν , ašνo-(d)",
+        "lycian_a": "*ah- - 1312; asa-(ti) - 1309 †ahñta - 1937 asa-(ti) ‘to love’"
+      },
+      "has_luwian": true
+    },
+    {
+      "id": "anat_emotion:037",
+      "lemma": "milit-",
+      "domain": "comfort",
+      "semantics": "honey-sweet",
+      "translation": "honey; sweet",
+      "semantic_derivation": "honey → sweet → dear, beloved",
+      "proto_anatolian": "*melit- ‘honey’",
+      "pie": "*melit",
+      "ie_cognates": "Gk. μέλι ‘honey’; Lat. mel; Arm. mełr, OIr. mil ‘honey’, OW, MW mel; Goth. miliþ, OE. mildēaw, meledēaw ‘honeydew’, OS milidou OHG militou, Alb. mjaltë ‘honey’",
+      "forms": {
+        "luwian": "(HL) */mallid-/ ‘honey’; /mallidi-(ti)/ '(pass.) provided with honey, (metaphorical) very attractive (vel sim.)', ma-li-ri-i-mi-; maliddu; (CL) mallit- ‘honey’ (Čop's Law)",
+        "hittite": "militess-; milit(t)- ‘honey’",
+        "palaic": "*malit- ‘honey’",
+        "lycian_a": "mlttaime/i- honey-sweet’3116; *mltt- ‘honey’"
+      },
+      "has_luwian": true
+    },
+    {
+      "id": "anat_emotion:038",
+      "lemma": "kupri-",
+      "domain": "desire",
+      "semantics": "love",
+      "translation": "to desire",
+      "semantic_derivation": "desire (already in PIE) → plot (out of desire); desire → love",
+      "proto_anatolian": "*kéu̯p-/kup- ‘to desire, plot (out of desire)’",
+      "pie": "*keu̯p-",
+      "ie_cognates": "Vedic kopáyati ‘moves, shakes, agitates’ (RV), Sanskrit (epic) kupyati ‘is excited, agitated, boils with rage, is angry’,Gk. , Κύπρις, -ιδος ‘Cypris (a name of Aphrodite)’, Lat. cupiō, to desire, OIr. ad·cobra ‘desires, wishes’, Goth. hiufan, OE hēofan, OHG hiofan, hioban), OE hēof, hēaf ‘grief, sorrow’, ON hjúfra ‘to wail, weep’. Toch. B kāwā- ‘desire, crave’, kāwo, obl. kāwa ‘desire’; Toch. A kāpā- ‘well up, be greedy’Toch. B kāwo",
+      "forms": {
+        "luwian": "(GK) kup- ‘to plot, scheme’; kupiyat(i)-; kupiyatalla/i-, kukupalatar; †kupiyatar",
+        "hittite": "kup- 'plan, premeditate, scheme, plot, conspire, practise deceit', kup(i)yati- (c.) 'premeditation, scheme, plot', kupiyatalli- 'scheming, plotting, conspiring', kukupalalar (n.) 'advance plotting, malice aforethought, premeditated deceit' kupiškezzi?",
+        "lydian": "*kup- ‘to desire’",
+        "lycian_b": "*kup- ‘to desire’ kupri-(ti) ‘to love, choose kuprime- ‘chosen (sacrifice"
+      },
+      "has_luwian": true
+    },
+    {
+      "id": "anat_emotion:039",
+      "lemma": "lila-",
+      "domain": "comfort",
+      "semantics": "peace",
+      "translation": "to appease",
+      "semantic_derivation": "to let go, to release → to relax → to calm, to soothe",
+      "proto_anatolian": "PLuw lí-lEH-eh2- ‘pacification, soothing’",
+      "pie": "*leh1- ‘to diminish, permit, let'",
+      "ie_cognates": "Latin lētum n. ‘death’ lēnis ‘soft, mild, easy, calm, moderate’, PG. *lēwijana- ‘to betray, deliver’. Lith. liáuti (liáuja/-na, lióvė) ‘to cease; to stop sinning; to repent’, Latvian ļaũt ‘allow, permit; grant freedom of action’, lȩ̄̀ns ‘slow, calm, gentle, mild Old Prussian aulāut ‘to die’; Proto-Slavic *lě̑nъ ‘lazy, slow’ (Old Church Slavonic lěnъ, ; Albanian lë ‘to let, leave (behind), allow, quit’",
+      "forms": {
+        "luwian": "(CL) līla- ‘pacification(?), soothing(?)’",
+        "hittite": "lela(e)-; lilaresk-; lila- (CL)"
+      },
+      "has_luwian": true
+    },
+    {
+      "id": "anat_emotion:040",
+      "lemma": "išḫaḫru-",
+      "domain": "distress",
+      "semantics": "tear",
+      "translation": "tears; to shed tears",
+      "semantic_derivation": "two options: blood → tears; rain → tears",
+      "proto_anatolian": "*sH1aH1ru-",
+      "pie": "*sE2eu̯-H2-",
+      "ie_cognates": "Gk. δάκρυ, Lat. lacruma, Olr. dēr, Goth, tagr, OHG zahar), *draḱur (Arm. artawsr), *draḱnu- (OHG trahan), *aḱru (Ved. áśru, Avest. asrū-, Toch. A ākär [pl. A ākrunt, B akrūna], Lith. ašarà",
+      "forms": {
+        "luwian": "(*476)ASḪA-ḫi-ru-r (R.Oreshko)",
+        "hittite": "išḫaḫru- /išḫaḫruwe/a-"
+      },
+      "has_luwian": true
+    },
+    {
+      "id": "anat_emotion:041",
+      "lemma": "zammurāi-",
+      "domain": "enmity",
+      "semantics": "shame",
+      "translation": "to be disgraced, to feel shame",
+      "semantic_derivation": "to cover oneself → to feel shame",
+      "proto_anatolian": null,
+      "pie": "*(s)k̑em- ‘to cover, to conceal (oneself)’",
+      "ie_cognates": "OE sc(e)amu ‘shame; disgrace’, OHG scama, German Scham, English shame",
+      "forms": {
+        "luwian": "(*)zammurā- ‘insult’",
+        "hittite": "zammurāi-, (GK)zammurai- (n.), (GK)zammuratt(i)- (c.), zammurinu- 'to cause to be humiliated'"
+      },
+      "has_luwian": true
+    },
+    {
+      "id": "anat_emotion:042",
+      "lemma": "alalamniya-",
+      "domain": "distress",
+      "semantics": "wail",
+      "translation": "to sob loudly; to wail",
+      "semantic_derivation": "haplology: *alala + lamniya- 'call out alala'",
+      "proto_anatolian": "*h3ór-/h3r-´",
+      "pie": null,
+      "ie_cognates": "Arm. alalak 'cry, scream'; Gk ἄλαλά'cry aloud'",
+      "forms": {
+        "luwian": "(“*476.*311”)a-li-ia- and (“*476”)LOCUS-li-ia- (R.Oreshko); Hieroglyphic Luwian /arla-/, ara/i-la- ‘pedestal, altar (?); CL *ārla(/i)- ‘place (?) /aru-/, á-ru ‘highly, in high measure’",
+        "hittite": "alalamnai-, alalamniya- 'cry (loud), sob'",
+        "palaic": "arū-/araw- ‘high’",
+        "lydian": "ara- ‘estate’",
+        "lycian_a": "*eru- ‘high’",
+        "carian": "*arliš / *arĺiš"
+      },
+      "has_luwian": true
+    },
+    {
+      "id": "anat_emotion:043",
+      "lemma": "karūššiya-",
+      "domain": "comfort",
+      "semantics": "peace",
+      "translation": "to calm",
+      "semantic_derivation": "be silent → be calm",
+      "proto_anatolian": null,
+      "pie": "*gwr-éu̯-s-",
+      "ie_cognates": "Lith. gùrstu 'subside, die down', Toch. A kur-, B kwär- 'become feeble, age', Goth, qaírrus 'gentle', ON kvirr 'quiet, paceful', Arm. aor. koreay 'die out'",
+      "forms": {
+        "luwian": "?/kar(a)i-(di)/, (“SIGNACULUM+*195”)ka-ri+i- ‘to sacrifice’",
+        "hittite": "karuššiya-; karuššiyantili",
+        "lydian": "? karol(i)- ‘offering (?)’"
+      },
+      "has_luwian": true
+    },
+    {
+      "id": "anat_emotion:044",
+      "lemma": "šallakartae-",
+      "domain": "enmity",
+      "semantics": "arrogance",
+      "translation": "arrogant",
+      "semantic_derivation": "heart → big heart → arrogant",
+      "proto_anatolian": "*šalli-/šallai- ‘big’ + *ker/kard(i)- ‘heart *sl̥H-éi̯-/*solH-i-/oi/*sélH-i-",
+      "pie": null,
+      "ie_cognates": "Gk. ὅλος ‘whole, entire, complete’, ved. sárva- ‘whole, entire, all, every’",
+      "forms": {
+        "luwian": "šalḫa(/i)- ‘great’",
+        "hittite": "šallakartae- ‘to be arrogant, presumptuous’",
+        "lycian_a": "*hle/i- ‘great",
+        "lycian_b": "*hle/i- ‘great"
+      },
+      "has_luwian": true
+    },
+    {
+      "id": "anat_emotion:045",
+      "lemma": "werite-",
+      "domain": "fear",
+      "semantics": "fear, horror",
+      "translation": "fright",
+      "semantic_derivation": "*u̯er-eh1- 'notice, attention' + *deh1- 'put' → to focus attention (on something) → to be wary of something → to be afraid of something (→ “to frighten, to scare”)",
+      "proto_anatolian": "*u̯er-eh1- + suffix *deh1-",
+      "pie": "*u̯(e)rh1-i- + *dheh1-",
+      "ie_cognates": "Lat. vereor ‘show respect, OIr. cóir, coair ‘proper, just’, Wel. cyweir ‘prepared’ < Proto-Celt. *ko(m)-wari-; Goth. wars (hapax legomena), OIsl. varr, OEng. wœr- ‘accurate, attentive’ (Proto-Germ. *wara-), Goth. warei ‘sly’, OEng. waru, OHGerm. wara ‘attention’.",
+      "forms": {
+        "hittite": "werite-/warite-; uritema-"
+      },
+      "has_luwian": false
+    },
+    {
+      "id": "anat_emotion:046",
+      "lemma": "tekri-",
+      "domain": "enmity",
+      "semantics": "shame",
+      "translation": "condemnation, shame",
+      "semantic_derivation": "express praise or blame → shame",
+      "proto_anatolian": "*do/ei̯ḱ-ri-",
+      "pie": "*dei̯ḱ-",
+      "ie_cognates": "NPhryg. (-)τετικμενος; PGmc. *teihan ‘to accuse’",
+      "forms": {
+        "hittite": "tekri ‘derogation, condemnation’"
+      },
+      "has_luwian": false
+    },
+    {
+      "id": "anat_emotion:047",
+      "lemma": "talliya-",
+      "domain": "comfort",
+      "semantics": "peace",
+      "translation": "to pray; calm (?), pacify (?); be pleasant",
+      "semantic_derivation": "to speak → to speak with the gods → to invoke, call upon the gods; to speak → to speak something good → good, pleasant (words)",
+      "proto_anatolian": "*doll-",
+      "pie": "*delH-e/o- ~ *dolH-e/o- (for Hittite specifically, *dolH-e/o- is plausible if you want an o-grade source",
+      "ie_cognates": null,
+      "forms": {
+        "hittite": "talliya- 'invoke'; talli- ‘pleasant(?)’; tallišš- ‘to be pleasant(?)’ (see s.v. talli-); talleškeddu -"
+      },
+      "has_luwian": false
+    },
+    {
+      "id": "anat_emotion:048",
+      "lemma": "takš-",
+      "domain": "comfort",
+      "semantics": "peace",
+      "translation": "right; to unite; to reconcile",
+      "semantic_derivation": "right → oath; right → peaceful, positive → unite, reconcile",
+      "proto_anatolian": "PLyd Téks-os-to- or -ti-",
+      "pie": "*dék̑s right’, PIE *dek̑- ‘to accept, perceive'",
+      "ie_cognates": "Ved. dákṣa- ‘able, fit’ , YAv. dašina- ‘on the right, southern’ Gk. δεξίτερος ‘on the right’ Lat. dexter ‘on the right’, Umbr. acc. sg. f. destram=e, etc., Osc. destrst ‘on the right’, Goth. taíhswa ‘on the right’, OHG zeso, zesawer ‘id.’ Lith. dẽšinas ‘on the right’, OCS desnŭ ‘on the right’, etc. Alb. *djathë, djathtë ‘on the right’",
+      "forms": {
+        "hittite": "takš-(mi) ‘to unite, reconcile’; takšul- 'peace'",
+        "lydian": "tesast(i)-",
+        "lycian_a": "tese- n. ‘oath’"
+      },
+      "has_luwian": false
+    },
+    {
+      "id": "anat_emotion:049",
+      "lemma": "šulliya-",
+      "domain": "anger",
+      "semantics": "anger",
+      "translation": "to be angry; arrogant",
+      "semantic_derivation": "get swallen → be angry",
+      "proto_anatolian": null,
+      "pie": "*su̯elH-to swell",
+      "ie_cognates": "Norv. svella to swell, Eng. swell. Lat. īnsolēscō",
+      "forms": {
+        "hittite": "šulle-; šullai-, šullēzi ‘to be arrogant’; šullatar, šullann- (n.) with the meaning; ‘a swelling state’ (in figurative meaning), ‘unjustifiable arrogance’"
+      },
+      "has_luwian": false
+    },
+    {
+      "id": "anat_emotion:050",
+      "lemma": "šāe-",
+      "domain": "anger",
+      "semantics": "anger",
+      "translation": "to be angry",
+      "semantic_derivation": "be sick → be in anger",
+      "proto_anatolian": "*sā",
+      "pie": "*seh2i-",
+      "ie_cognates": "Lat. saevus ‘wild, furious, ferocious’, Goth. sair, OHG sēr ‘pain’. Gk aἰ-aνήs- печальный, Lith. saiz̃ùs 'harsh, rough'",
+      "forms": {
+        "hittite": "šā(i/e)-, šānt-, šā(u)war Neumann: ?šā(i)- ‘to become sullen, to be angry’; Melchert: ?"
+      },
+      "has_luwian": false
+    },
+    {
+      "id": "anat_emotion:051",
+      "lemma": "pukk-",
+      "domain": "enmity",
+      "semantics": "hate",
+      "translation": "to hate; to despise; hateful",
+      "semantic_derivation": "to hate (basic verb) → to despise",
+      "proto_anatolian": "*Peu̯KH- ‘to hate, to despise’",
+      "pie": "*bheu̯-g",
+      "ie_cognates": "Gk. φεύγω, Lat. fugiō ‘flee’",
+      "forms": {
+        "hittite": "pukk-/ pugga- '‘to be hateful, to be repulsive'",
+        "lycian_b": "puke-(ti) ‘to hate’"
+      },
+      "has_luwian": false
+    },
+    {
+      "id": "anat_emotion:052",
+      "lemma": "pittuliya-",
+      "domain": "fear",
+      "semantics": "fear, tenseness; anxiety",
+      "translation": "fear of a body; anxiety",
+      "semantic_derivation": "to spread out → to spread out one's arms → to hug → to intertwine → a loop, to tighten (physically) → metaphorical shift → a difficult state, depression, feeling of being constrained by circumstances → (physical, in the body) restlessness → fear",
+      "proto_anatolian": "*peth2-ul-",
+      "pie": "*peth2- ‘to spread out",
+      "ie_cognates": "Goth. faþa ‘fence, Slav. petъlja loop",
+      "forms": {
+        "hittite": "pittuliya-"
+      },
+      "has_luwian": false
+    },
+    {
+      "id": "anat_emotion:053",
+      "lemma": "nakki-",
+      "domain": "distress / respect",
+      "semantics": "anxiety",
+      "translation": "to trouble, worry; to weigh on someone; to be difficult; honoured, revered; hence valuable, important; to treat with respect, show respect",
+      "semantic_derivation": "to weigh a lot, to be heavy (physically) → to carry weight (figuratively) → to be important (shift: heavy burden → heavy → important); weight, heaviness → strength → power, influence → importance → respect, esteem, attentiveness, love",
+      "proto_anatolian": "*nakki- (from Instr.)",
+      "pie": "*h1nek̑-, *h1nok̑-",
+      "ie_cognates": "Gk. ἐνεγκ-ε/ο-, ἐνήνοχα, carry, Lith. naštà 'weight, burden'",
+      "forms": {
+        "hittite": "nakkiyaḫḫ-; nakki- 'important'; nakkiyaḫḫ-, nakki-: nakkušatar, nakkušann-; nakkiya-; nakkešš- (together with a synonym dassu- can be written DUGUD)"
+      },
+      "has_luwian": false
+    },
+    {
+      "id": "anat_emotion:054",
+      "lemma": "mimma-",
+      "domain": "mercy",
+      "semantics": null,
+      "translation": "to regard, to look upon with favor",
+      "semantic_derivation": "to think → to regard with favor",
+      "proto_anatolian": "*mnā-",
+      "pie": "*mnéh2‑/*mn̥h2‑´ ‘to think of’",
+      "ie_cognates": "Ved. ā-mnāta- ‘mentioned, cited’, Gk. μιμνήσκω ‘think of, commemorate, take care of, remember, remind’, μνάομαι ‘to be mindful of; to woo, court, win’",
+      "forms": {
+        "hittite": "mimma- ‘to regard, to look upon with favor, manā- ‘to see, look upon"
+      },
+      "has_luwian": false
+    },
+    {
+      "id": "anat_emotion:055",
+      "lemma": "markištae-",
+      "domain": "fear",
+      "semantics": "surprise",
+      "translation": "surprise",
+      "semantic_derivation": "surprise",
+      "proto_anatolian": "*m(e/o)rḱ-es-to-",
+      "pie": "*merḱ- Rieken (1999a: 224)",
+      "ie_cognates": "Skt. marś- ‘to touch, to handle, Lat. mulceō ‘to brush, to stroke ( PIE *melḱ)-,",
+      "forms": {
+        "hittite": "markištae-, markištaḫḫ-"
+      },
+      "has_luwian": false
+    },
+    {
+      "id": "anat_emotion:056",
+      "lemma": "markia-",
+      "domain": "enmity",
+      "semantics": "disapproval",
+      "translation": "to disapprove",
+      "semantic_derivation": "to hurt, to damage → to disapprove of",
+      "proto_anatolian": "*mork-iye/o- 'hurt'",
+      "pie": "*mork-iye/o- 'hurt'",
+      "ie_cognates": "Lat. murcus ‘mutilated’. Skt. marcáyati < *morkéyeti 'make hurt'",
+      "forms": {
+        "hittite": "markie/a-zi"
+      },
+      "has_luwian": false
+    },
+    {
+      "id": "anat_emotion:057",
+      "lemma": "luriyaḫ-",
+      "domain": "enmity",
+      "semantics": "oppression",
+      "translation": "humiliation",
+      "semantic_derivation": "loss → betrayal → humiliation",
+      "proto_anatolian": null,
+      "pie": "*léh1u-ri-s, *léh1u-ri-m, *lh1u-réi-s ?",
+      "ie_cognates": "Goth. lewjan ‘to betray’, Lith. liáutis ‘to stop’, Ukr. livýty ‘to omit, to neglect’",
+      "forms": {
+        "hittite": "luriyaḫ- 'to humilate, embarrass'"
+      },
+      "has_luwian": false
+    },
+    {
+      "id": "anat_emotion:058",
+      "lemma": "lēlaniya-",
+      "domain": "anger",
+      "semantics": "anger",
+      "translation": "to anger",
+      "semantic_derivation": "go up the stairs → escalate, get tension up → be angry",
+      "proto_anatolian": "*ila(n)- + reduplication",
+      "pie": null,
+      "ie_cognates": "Gk. ελαω- 'drive; harass",
+      "forms": {
+        "hittite": "lēlaniya-"
+      },
+      "has_luwian": false
+    },
+    {
+      "id": "anat_emotion:059",
+      "lemma": "kurur-",
+      "domain": "enmity",
+      "semantics": "hostile",
+      "translation": "hostile",
+      "semantic_derivation": "to be savage → to rage → to be hostile",
+      "proto_anatolian": "kūr",
+      "pie": "*ĝhuh1r-ur-",
+      "ie_cognates": "Ved. hvarate 'deviate', Avest. zurah- 'iniquity'",
+      "forms": {
+        "hittite": "kūrur- (n.) ‘enmity, hostility, war(fare)’, kūrura- (c.) ‘enemy’:"
+      },
+      "has_luwian": false
+    },
+    {
+      "id": "anat_emotion:060",
+      "lemma": "kurkuriya-",
+      "domain": "fear",
+      "semantics": "fear, tremble",
+      "translation": "to scare",
+      "semantic_derivation": "a ball (made from a cut-off piece?) → a scarecrow → to be afraid — development within the Hittite language",
+      "proto_anatolian": "PHitt. ku̯er-/kur 'cut' (Hitt.) OR onomatopeia with reduplication",
+      "pie": null,
+      "ie_cognates": "The similar metaphor: Arm.kosfkocjel- 'smash'",
+      "forms": {
+        "hittite": "kurkuriye-"
+      },
+      "has_luwian": false
+    },
+    {
+      "id": "anat_emotion:061",
+      "lemma": "katkattiya-",
+      "domain": "fear",
+      "semantics": "fear, tremble",
+      "translation": "to tremble",
+      "semantic_derivation": "earthquake → shaking, tremor → fear",
+      "proto_anatolian": "katta- (Hitt.) + reduplication in the meaning of shaking of soil",
+      "pie": null,
+      "ie_cognates": null,
+      "forms": {
+        "hittite": "katkattiya-"
+      },
+      "has_luwian": false
+    },
+    {
+      "id": "anat_emotion:062",
+      "lemma": "kari-",
+      "domain": "mercy",
+      "semantics": "mercy",
+      "translation": "have mercy",
+      "semantic_derivation": "desire, impulse → pleasant impulse → joy",
+      "proto_anatolian": "For PA, if palatovelars were distinct, PA *ĝor- > *kar-.",
+      "pie": "*ĝher-/*ĝhor-/*ĝhr-",
+      "ie_cognates": "Gk. χαίρω ‘I rejoice’ is to χάρις , χαρά ‘grace/joy’, Ved. hā́ryati ‘finds pleasure, delights, likes’, Av. zara- ‘aim, goal(?), Lat. horior ‘to urge on’; OHG ger ‘desirous’, gerōn ‘to desire’",
+      "forms": {
+        "hittite": "kari tiya; kariyasha-; kariye/a-, kariyatta-"
+      },
+      "has_luwian": false
+    },
+    {
+      "id": "anat_emotion:063",
+      "lemma": "ḫuwāi-",
+      "domain": "love",
+      "semantics": "respect",
+      "translation": "to take care of a tomb = show respect",
+      "semantic_derivation": "take care of a tomb → show respect (to cause to be thriving → to hand over in a thriving state → to hand over reverently, with care)",
+      "proto_anatolian": "Yakubovich 2022 (JLR): *χwisr-; or *kʷisr- ‘(welfare, thriving, good state)’ → causative verb *kʷisr-ey(o)- ‘to make thrive, take care (of)’); *PA *traw- ‘to pass, hand over’; (Lydian innovation built on PA pieces): PA compound *kʷisr-traw- ‘to hand over in good/thriving state’ (→ ‘hand over reverently/with care’)",
+      "pie": null,
+      "ie_cognates": null,
+      "forms": {
+        "hittite": "Hitt. ḫuwāi-/ḫuiya- (i) ‘to move’ and HL hwiya- ‘id.’ are formally suitable as cognates of Lyd. *qi-šr (Yakub. 2022, JLR)",
+        "lydian": "qišre-(d) ‘to take care (?)’, qištori- ‘to hand over with care (?)’"
+      },
+      "has_luwian": false
+    },
+    {
+      "id": "anat_emotion:064",
+      "lemma": "ḫatuk-",
+      "domain": "fear",
+      "semantics": "terror",
+      "translation": "horror; terror, terrified, terrifying",
+      "semantic_derivation": "to be crazed with fear, to be terrified, to hate → to be terrified → terror → terrifying, fearsome, formidable",
+      "proto_anatolian": "*h2tug-",
+      "pie": "*h2teu̯g-",
+      "ie_cognates": "Gk. (pres) *ὀδύσσoμαι 'be wroth' (Одиссей) , Lat. odium 'hatred', Arm. ateam 'I hate', OB atol, ON atall 'fierce, terrible",
+      "forms": {
+        "hittite": "ḫatuk-"
+      },
+      "has_luwian": false
+    },
+    {
+      "id": "anat_emotion:065",
+      "lemma": "ḫaḫreske-",
+      "domain": "joy",
+      "semantics": "laugh",
+      "translation": "смеяться",
+      "semantic_derivation": "onomatopoeic: ha-ha",
+      "proto_anatolian": "onomatopeia emerged possibly on Proto-Anatolian or even Proto-Hittite level, as there are no PIE cognates",
+      "pie": null,
+      "ie_cognates": "Lat. hahae, cachinno, Gk. καχάζω, Skt. kakhati Arm. xaxanc, OHG. (huoch) ; Germ. (häher) , (heher) ; Eng. (cackle) Old Church Slavonic chochotati \"laugh,\" Lithuanian klagėti \"to cackle\"",
+      "forms": {
+        "hittite": "hahreške/a-; ḫaḫḫarš-"
+      },
+      "has_luwian": false
+    },
+    {
+      "id": "anat_emotion:066",
+      "lemma": "genzu-",
+      "domain": "mercy",
+      "semantics": "mercy",
+      "translation": "kindness, mercy",
+      "semantic_derivation": "internal body part (spleen) → seat of emotions → kindness",
+      "proto_anatolian": "?? *ĝenh1-su- (Kloekhorst, Rieken); *ĝems-u-/ĝens-u- (Laroche)",
+      "pie": "ĝenh1-",
+      "ie_cognates": "Skt. jani ‘to procreate, Lat. ntus ‘born’, etc.; for the meaning ‘kindness’, cf. Lat. gentilis ‘gentle",
+      "forms": {
+        "hittite": "genzu-"
+      },
+      "has_luwian": false
+    },
+    {
+      "id": "anat_emotion:067",
+      "lemma": "galank-",
+      "domain": "comfort",
+      "semantics": "peace",
+      "translation": "to calm down",
+      "semantic_derivation": "milk → poppy milk → drowsy → soothing",
+      "proto_anatolian": "*gl̥(n)ĝ-",
+      "pie": "*glo-n-ĝh-ei",
+      "ie_cognates": "Gk. γάλα(κτ)-, γλάγος 'milk', Lat. lac(t)- 'milk', Vedic jálāṣa- 'soothing' , Lith. glẽžnas, ON kløkkr 'slack, tender'",
+      "forms": {
+        "hittite": "galank- / kalank-"
+      },
+      "has_luwian": false
+    },
+    {
+      "id": "anat_emotion:068",
+      "lemma": "dušk-",
+      "domain": "joy",
+      "semantics": "happiness",
+      "translation": "happiness, joy",
+      "semantic_derivation": "joy, happiness → amusement, entertainment",
+      "proto_anatolian": "*TusK-",
+      "pie": "*T(e)usK",
+      "ie_cognates": null,
+      "forms": {
+        "hittite": "dušk-/tusk-/tuskiya- 'be happy; enjoy; rejoice; amuse, entertain'"
+      },
+      "has_luwian": false
+    },
+    {
+      "id": "anat_emotion:069",
+      "lemma": "impa-",
+      "domain": "distress",
+      "semantics": "burden",
+      "translation": "weight, burden, depression",
+      "semantic_derivation": "weight → burden → depression",
+      "proto_anatolian": null,
+      "pie": "borrowing indep. into Hit. and Greek",
+      "ie_cognates": "Gk. ἶπος 'weight, press'",
+      "forms": {
+        "hittite": "(a)impa- 'weight, burden, depression'"
+      },
+      "has_luwian": false
+    },
+    {
+      "id": "anat_emotion:070",
+      "lemma": "*un-",
+      "domain": "love",
+      "semantics": "love",
+      "translation": "loving, beloved",
+      "semantic_derivation": "to honour → to hold dear, to cherish → to love",
+      "proto_anatolian": null,
+      "pie": "*u̯enH- ‘liebgewinnen’, *u̯en- ‘überwältigen",
+      "ie_cognates": "Ved van- ‘to love; to honour, worship",
+      "forms": {
+        "carian": "*ynem < *un-"
+      },
+      "has_luwian": false
+    },
+    {
+      "id": "anat_emotion:071",
+      "lemma": "law-",
+      "domain": "love",
+      "semantics": "respect",
+      "translation": "to show reverence, respect (?)",
+      "semantic_derivation": "to admire, to be in raptures, to revere → respect",
+      "proto_anatolian": "PLuw *lau̯- ‘to show reverence, honor (?)’",
+      "pie": "*lau̯-",
+      "ie_cognates": "Lat. laus, laudis ‘praise’ laudāre ‘to praise, speak well of; to name’ OIr. lúaidid ‘to celebrate, mention’ PGerm. *leu̯þa- ‘song’, cf. Goth. compound awi‑liuþ n. ‘acknowledgements’, ON ljóð ‘stanza of a song’, OE lēođ ‘song, poem’, OHG liod ‘song, praise’",
+      "forms": {
+        "lydian": "lawa-(d) ti[be (3–4 знака)]; lo-(d) ‘to honor (?)’; *láu̯-tori > Lyd. lodaλ",
+        "lycian_a": "*law- ‘to show reverence, honor (?)’"
+      },
+      "has_luwian": false
+    },
+    {
+      "id": "anat_emotion:072",
+      "lemma": "priya-",
+      "domain": "mercy",
+      "semantics": "generosity",
+      "translation": "to be nice, generous, of one’s free will, willing(ly)",
+      "semantic_derivation": "voluntarily (of one’s own free will) → generously → pleasantly, agreeably",
+      "proto_anatolian": "*prei̯-",
+      "pie": "*prei̯H- ‘to be friendly’",
+      "ie_cognates": "Russ. priyatny pleasant , ved. priyás \"dear\", рríуаtē \"satisfied\" rīṇāti \"please\", avest. frya \"dear\", frīnāiti \"to love\", goth. frijôn \"to love\",frijônds \"friend\" germ. freien \"to woo\", Gk. Πρᾶος gentle\", latv priêks \"joy\"",
+      "forms": {
+        "lycian_b": "prija-(ti) ‘to be nice, generous (vel sim.)’ , prijeli(je)- 2643 - hapax, prijẽli"
+      },
+      "has_luwian": false
+    }
+  ]
+}

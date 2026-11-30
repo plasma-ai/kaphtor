@@ -14,6 +14,7 @@ are not rendered.
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 
 from .markdown import escape as esc
@@ -527,27 +528,520 @@ def cypro_minoan(folder: Path) -> dict[str, str]:
     return collect(out)
 
 
+# ---------------------------------------------------------------- Cretan Hieroglyphic
+
+CH = "wiki/aegean/cretan-hieroglyphic"
+CH_SIGN_RE = re.compile(r"(?<![A-Za-z0-9])(\d{3})(?![A-Za-z0-9])")
+CH_BUCKETS = {
+    "KN": ("Knossos", "Knossos"),
+    "MA": ("Malia", "Malia (Palace, Quartier Mu, and environs)"),
+    "CR": ("Crete (unprovenanced)", "Crete (unprovenanced or uncertain provenance)"),
+    "PE": ("Petras", "Petras"),
+    "PYR": ("Pyrgos", "Pyrgos"),
+    "ZA": ("Zakros", "Zakros"),
+    "PK": ("Palaikastro", "Palaikastro"),
+    "ARKH": ("Archanes", "Archanes"),
+    "CMS": ("CMS seals", "CMS seals without site-specific CHIC code"),
+    "MIRABELO": ("Mirabello", "Mirabello region"),
+    "SITIA": ("Siteia", "Siteia"),
+    "SAM": ("Samothrace", "Samothrace"),
+    "LASITHI": ("Lasithi", "Lasithi"),
+}
+
+
+def _ch_sign_key(sign_id: str) -> str:
+    s = str(sign_id).strip().replace(" ", "_").upper()
+    if s.startswith("CH_"):
+        num, _, rest = s[3:].partition("_")
+        digits = len(num) - len(num.lstrip("0123456789"))
+        return "CH_" + num[:digits].zfill(3) + num[digits:] + (f"_{rest}" if rest else "")
+    return slug(s).upper()
+
+
+def _ch_sign_path(sign_id: str) -> str:
+    return f"{CH}/signs/{_ch_sign_key(sign_id)}"
+
+
+def _ch_bucket(rec: dict) -> str:
+    raw = (rec.get("site_code") or "").strip().upper()
+    raw = re.sub(r"[<>]", "", raw)
+    raw = re.sub(r"\s*\(\?\)", "", raw).strip()
+    if raw.startswith("MA/") or raw == "MA":
+        return "MA"
+    if raw in CH_BUCKETS:
+        return raw
+    return "other"
+
+
+def _ch_inscr_path(rec: dict) -> str:
+    return f"{CH}/inscriptions/{_ch_bucket(rec)}/{slug(rec['id'])}"
+
+
+def _ch_cms_lookup(folder: Path) -> dict[str, dict]:
+    path = Path(folder).parent / "ane" / "cms-chic-seals" / "cms_chic_seals.jsonl"
+    if not path.exists():
+        return {}
+    by_cms: dict[str, dict] = {}
+    for line in path.read_text(encoding="utf-8").splitlines():
+        if not line.strip():
+            continue
+        row = json.loads(line)
+        title = row.get("title") or ""
+        m = re.search(r"CMS\s+([A-Za-z0-9,.\s/-]+)$", title)
+        if m:
+            norm = re.sub(r"\s+", " ", m.group(1)).strip().casefold()
+            by_cms.setdefault(norm, row)
+    return by_cms
+
+
+def _extract_ch_nums(rec: dict, known_nums: set[str]) -> list[str]:
+    found: list[str] = []
+    seen: set[str] = set()
+    for seq in rec.get("sign_sequences") or []:
+        text = seq.get("sequence") if isinstance(seq, dict) else str(seq)
+        for m in CH_SIGN_RE.finditer(text or ""):
+            num = m.group(1)
+            if num in known_nums and num not in seen:
+                seen.add(num)
+                found.append(num)
+    return found
+
+
+def cretan_hieroglyphic(folder: Path) -> dict[str, str]:
+    ch_dir = Path(folder) / "cretan-hieroglyphic"
+    signs_doc = _read(ch_dir, "cretan_hieroglyphic_signs.json")
+    if not signs_doc:
+        return {}
+    signs = signs_doc.get("records") or []
+    if not signs:
+        return {}
+
+    inscr_doc = _read(ch_dir, "cretan_hieroglyphic_inscriptions.json") or {}
+    inscriptions = inscr_doc.get("records") or []
+    values_map = (_read(ch_dir, "cretan_hieroglyphic_sign_values.json") or {}).get("signs") or {}
+    models_doc = _read(ch_dir, "inscribe_3d_models.json") or {}
+    models_by_chic: dict[str, list[dict]] = {}
+    for mod in models_doc.get("models") or []:
+        for cid in mod.get("chic_record_matches") or []:
+            models_by_chic.setdefault(cid, []).append(mod)
+    cms_by_ref = _ch_cms_lookup(folder)
+
+    disc = _read(folder, "phaistos_disc.json")
+    pd_sign_names: dict[int, str] = {}
+    if disc:
+        pd_sign_names = {
+            s["number"]: sign_name(k, s)
+            for k, s in (disc.get("signs") or {}).items()
+            if isinstance(s.get("number"), int)
+        }
+
+    sign_by_num: dict[str, dict] = {}
+    for s in signs:
+        num = str(s.get("ch_number") or "").strip()
+        if num:
+            sign_by_num[num.zfill(3) if num.isdigit() else num] = s
+    known_nums = set(sign_by_num)
+
+    # Pre-index sign -> attesting inscriptions
+    inscr_by_sign: dict[str, list[dict]] = {}
+    inscr_signs: dict[str, list[str]] = {}
+    for rec in inscriptions:
+        nums = _extract_ch_nums(rec, known_nums)
+        inscr_signs[rec["id"]] = nums
+        for n in nums:
+            inscr_by_sign.setdefault(n, []).append(rec)
+
+    out: list[tuple[str, str]] = []
+
+    # 1. Individual Cretan Hieroglyphic sign pages (129 signs)
+    for s in sorted(signs, key=lambda r: natural(_ch_sign_key(r["id"]))):
+        key = _ch_sign_key(s["id"])
+        num = str(s.get("ch_number") or "").strip()
+        num3 = num.zfill(3) if num.isdigit() else num
+        label = (s.get("label") or "").strip()
+        val_rec = values_map.get(num3) or values_map.get(num) or {}
+        cs = s.get("corpus_stats") or {}
+
+        val_str = f"/{val_rec['value']}/ ({val_rec['tier']})" if val_rec.get("value") else ""
+        fields = {
+            "title": f"{key}: {label}" if label else key,
+            "desc": (
+                f"Cretan Hieroglyphic sign {key} ({label or 'unlabelled'}), "
+                f"CHIC G-series PUA {s.get('douros_pua') or 'unmapped'}; "
+                f"{cs.get('total_occurrences', 0)} corpus occurrences."
+            ),
+            "tags": ["aegean", "cretan-hieroglyphic", "sign"],
+            "kind": "cretan_hieroglyphic_sign",
+            "id": key,
+            "sign": key,
+            "value": val_rec.get("value"),
+            "status": val_rec.get("tier"),
+        }
+
+        variants = s.get("douros_g_series_variants") or []
+        if isinstance(variants, list):
+            var_text = "; ".join(
+                f"{v.get('glyph_name', '?')} ({v.get('pua_codepoint', '?')}, {v.get('variant_medium', '?')})"
+                for v in variants
+                if isinstance(v, dict)
+            )
+        elif isinstance(variants, dict):
+            var_text = "; ".join(f"{k}: {v}" for k, v in variants.items())
+        else:
+            var_text = str(variants)
+
+        fmv = s.get("fmv_2021_status")
+        if isinstance(fmv, dict):
+            parts = [str(fmv.get("status") or "")]
+            if fmv.get("merged_from"):
+                parts.append(f"merged from {', '.join(str(x) for x in fmv['merged_from'])}")
+            if fmv.get("merged_into"):
+                parts.append(f"merged into {fmv['merged_into']}")
+            if fmv.get("source"):
+                parts.append(str(fmv["source"]))
+            fmv_text = "; ".join(p for p in parts if p)
+        else:
+            fmv_text = str(fmv or "")
+
+        rec_rows = [
+            [name, esc(val)]
+            for name, val in (
+                ("CHIC sign", key),
+                ("CHIC number", num3),
+                ("Visual label (CHIC p. 17)", label),
+                ("Pictographic description", s.get("pictographic_description")),
+                ("CHIC G-series PUA", s.get("douros_pua")),
+                ("Seal / clay glyph variants", var_text),
+                ("CHIC reference", s.get("chic_reference")),
+                ("FMV 2021 status", fmv_text),
+                ("Ferrara 2024 status", s.get("ferrara_2024_status")),
+                ("Proposed value (tiered)", val_str),
+            )
+            if val
+        ]
+        body = ["## Sign", ""] + table(["Field", "Value"], rec_rows) + [""]
+
+        if cs:
+            stat_rows = [
+                ["Total occurrences", str(cs.get("total_occurrences", 0))],
+                ["Seal / clay / other", f"{cs.get('seal_occurrences', 0)} / {cs.get('clay_occurrences', 0)} / {cs.get('other_occurrences', 0)}"],
+                ["Initial / medial / final / sole", f"{cs.get('initial', 0)} / {cs.get('medial', 0)} / {cs.get('final', 0)} / {cs.get('sole', 0)}"],
+                ["Positional rates (init / med / fin / sole)", f"{cs.get('p_init', 0):.2f} / {cs.get('p_med', 0):.2f} / {cs.get('p_fin', 0):.2f} / {cs.get('p_sole', 0):.2f}"],
+            ]
+            top_l = cs.get("top_left") or []
+            top_r = cs.get("top_right") or []
+            if top_l:
+                stat_rows.append([
+                    "Top left neighbours",
+                    ", ".join(
+                        (link(_ch_sign_path(f"CH_{x['ch_number']}"), esc(f"CH_{x['ch_number']}"))
+                         if x.get("ch_number") in known_nums else esc(str(x.get("ch_number"))))
+                        + f" ({x.get('count', 0)})"
+                        for x in top_l[:6]
+                    ),
+                ])
+            if top_r:
+                stat_rows.append([
+                    "Top right neighbours",
+                    ", ".join(
+                        (link(_ch_sign_path(f"CH_{x['ch_number']}"), esc(f"CH_{x['ch_number']}"))
+                         if x.get("ch_number") in known_nums else esc(str(x.get("ch_number"))))
+                        + f" ({x.get('count', 0)})"
+                        for x in top_r[:6]
+                    ),
+                ])
+            body += ["## Corpus distribution", ""] + table(["Metric", "Value"], stat_rows) + [""]
+
+        if val_rec:
+            val_rows = [
+                [name, esc(val)]
+                for name, val in (
+                    ("Proposed value", val_rec.get("value")),
+                    ("Tier", val_rec.get("tier")),
+                    ("Pictograph note", val_rec.get("pictograph")),
+                    ("Evidence", val_rec.get("evidence")),
+                    ("Sources", _value(val_rec.get("sources")) if val_rec.get("sources") else ""),
+                )
+                if val
+            ]
+            body += ["## Proposed phonetic / logographic value", ""] + table(["Field", "Value"], val_rows) + [""]
+
+        la_corr = s.get("linear_a_correspondences") or []
+        if la_corr:
+            body += ["## Linear A correspondences", ""] + table(
+                ["Linear A sign", "Confidence", "Basis", "Notes"],
+                [
+                    [
+                        esc(c.get("linear_a_sign") or ""),
+                        esc(c.get("confidence") or ""),
+                        esc(c.get("basis") or ""),
+                        esc(c.get("notes") or ""),
+                    ]
+                    for c in la_corr
+                ],
+            ) + [""]
+
+        pd_corr = s.get("phaistos_disc_correspondences") or []
+        if pd_corr:
+            pd_rows = []
+            for c in pd_corr:
+                raw_pd = str(c.get("pd_sign") or "")
+                m = re.search(r"(\d+)", raw_pd)
+                pd_num = int(m.group(1)) if m else None
+                pd_cell = (
+                    link(f"wiki/aegean/phaistos_disc/signs/{pd_sign_names[pd_num]}", esc(raw_pd))
+                    if pd_num in pd_sign_names
+                    else esc(raw_pd)
+                )
+                pd_rows.append([
+                    pd_cell,
+                    esc(c.get("pd_name") or ""),
+                    esc(c.get("confidence") or ""),
+                    esc(c.get("source") or ""),
+                    esc(c.get("basis") or ""),
+                ])
+            body += ["## Phaistos Disc comparanda", ""] + table(
+                ["PD sign", "Name", "Confidence", "Source", "Basis"], pd_rows
+            ) + [""]
+
+        attested = sorted(inscr_by_sign.get(num3, []), key=lambda r: natural(r["id"]))
+        if attested:
+            links = ", ".join(link(_ch_inscr_path(r), esc(r["id"])) for r in attested)
+            body += ["## Inscriptions attesting this sign", "", f"Attested in {len(attested)} inscription(s): {links}.", ""]
+
+        if s.get("notes"):
+            body += ["## Notes", "", esc(s["notes"]), ""]
+
+        out.append(_page(_ch_sign_path(key), fields, body))
+
+    # 2. Individual Cretan Hieroglyphic inscription pages (387 inscriptions)
+    by_bucket: dict[str, list[dict]] = {}
+    by_category: dict[str, list[dict]] = {}
+    for rec in sorted(inscriptions, key=lambda r: natural(r["id"])):
+        bucket = _ch_bucket(rec)
+        by_bucket.setdefault(bucket, []).append(rec)
+        cat = (rec.get("category") or rec.get("corpus_layer") or "other").strip()
+        by_category.setdefault(cat, []).append(rec)
+
+        title = re.sub(r"\s+", " ", str(rec.get("common_name") or rec["id"])).strip()
+        site_str = re.sub(r"\s+", " ", str(rec.get("site") or CH_BUCKETS.get(bucket, (bucket, bucket))[0])).strip()
+        obj_str = re.sub(r"\s+", " ", str(rec.get("object_type") or "inscription")).strip()
+        if len(obj_str) > 120:
+            obj_str = obj_str[:117].rstrip() + "…"
+        date_str = re.sub(r"\s+", " ", str(rec.get("date") or "date unspecified")).strip()
+        fields = {
+            "title": f"{rec['id']} — {title}" if title != rec["id"] else rec["id"],
+            "desc": f"Cretan Hieroglyphic inscription {rec['id']} ({obj_str}), {site_str}, {date_str}.",
+            "tags": ["aegean", "cretan-hieroglyphic", "inscription", bucket.lower()],
+            "kind": "cretan_hieroglyphic_inscription",
+            "id": rec["id"],
+            "site": site_str,
+            "period": rec.get("date"),
+            "status": rec.get("review_status") or rec.get("transcription_confidence"),
+        }
+
+        rec_rows = [
+            [name, esc(val)]
+            for name, val in (
+                ("ID", rec["id"]),
+                ("CHIC number(s)", _value(rec.get("chic_numbers")) if rec.get("chic_numbers") else ""),
+                ("Common name", rec.get("common_name")),
+                ("Object type", rec.get("object_type")),
+                ("Category / layer", cat),
+                ("Material", rec.get("material")),
+                ("Site", rec.get("site")),
+                ("Site code", rec.get("site_code")),
+                ("Date", rec.get("date")),
+                ("Museum", rec.get("museum")),
+                ("CMS reference", rec.get("cms_ref")),
+                ("Edition / page ref", rec.get("edition_ref") or rec.get("page_ref")),
+                ("Transcription confidence", rec.get("transcription_confidence")),
+                ("Review status", rec.get("review_status")),
+            )
+            if val
+        ]
+        body = ["## Record", ""] + table(["Field", "Value"], rec_rows) + [""]
+
+        seqs = rec.get("sign_sequences") or []
+        if seqs:
+            seq_rows = []
+            for seq in seqs:
+                if isinstance(seq, dict):
+                    seq_rows.append([
+                        esc(seq.get("face") or ""),
+                        f"`{esc(seq.get('sequence') or '')}`" if seq.get("sequence") else "",
+                        esc(seq.get("direction") or ""),
+                        esc(seq.get("state") or ""),
+                        esc(seq.get("reading") or seq.get("notes") or ""),
+                    ])
+                else:
+                    seq_rows.append(["", f"`{esc(str(seq))}`", "", "", ""])
+            body += ["## Sign sequences", ""] + table(["Face", "Sequence", "Direction", "State", "Notes / reading"], seq_rows) + [""]
+
+        nums = inscr_signs.get(rec["id"], [])
+        if nums:
+            sign_links = ", ".join(
+                link(_ch_sign_path(f"CH_{n}"), esc(f"CH_{n}"))
+                + (f" ({esc(sign_by_num[n].get('label') or '')})" if sign_by_num[n].get("label") else "")
+                for n in nums
+            )
+            body += ["## Signs attested", "", sign_links + ".", ""]
+
+        # External pointers: ERC INSCRIBE 3D models & CMS Arachne seals
+        ext_rows = []
+        for mod in models_by_chic.get(rec["id"], []):
+            ext_rows.append(["ERC INSCRIBE 3D viewer", esc(mod.get("identification") or rec["id"]), esc(mod.get("inscribe_page") or "")])
+        cms_raw = (rec.get("cms_ref") or "").strip()
+        if cms_raw:
+            cms_key = re.sub(r"^CMS\s+", "", cms_raw, flags=re.IGNORECASE)
+            cms_key = re.sub(r"\s+", " ", cms_key).strip().casefold()
+            cms_hit = cms_by_ref.get(cms_key)
+            if cms_hit:
+                ext_rows.append(["DAI / CMS Arachne", esc(cms_hit.get("title") or cms_raw), esc(cms_hit.get("arachne_url") or "")])
+        if ext_rows:
+            body += ["## External viewers and seal records", ""] + table(["Resource", "Label", "URL"], ext_rows) + [""]
+
+        for heading, field_key in (
+            ("Significance", "significance"),
+            ("Scholarly debate", "scholarly_debate"),
+            ("Apparatus", "apparatus"),
+            ("Notes", "transcription_note"),
+        ):
+            val = rec.get(field_key)
+            if val:
+                body += [f"## {heading}", "", _value(val), ""]
+
+        if rec.get("source"):
+            body += ["## Source", "", _value(rec["source"]), ""]
+
+        out.append(_page(_ch_inscr_path(rec), fields, body))
+
+    # 3. Indexes
+    sign_idx_rows = []
+    for s in sorted(signs, key=lambda r: natural(_ch_sign_key(r["id"]))):
+        key = _ch_sign_key(s["id"])
+        num = str(s.get("ch_number") or "").strip()
+        num3 = num.zfill(3) if num.isdigit() else num
+        val_rec = values_map.get(num3) or values_map.get(num) or {}
+        val_str = f"/{val_rec['value']}/ ({val_rec['tier']})" if val_rec.get("value") else ""
+        la_str = ", ".join(c.get("linear_a_sign") or "" for c in (s.get("linear_a_correspondences") or []) if c.get("linear_a_sign"))
+        sign_idx_rows.append([
+            link(_ch_sign_path(key), esc(key)),
+            esc(s.get("label") or ""),
+            esc(s.get("douros_pua") or ""),
+            str((s.get("corpus_stats") or {}).get("total_occurrences", 0)),
+            esc(val_str),
+            esc(la_str),
+        ])
+    out.append(
+        _page(
+            f"{CH}/sign_index",
+            {
+                "title": "Cretan Hieroglyphic signary index",
+                "desc": f"All {len(signs)} Cretan Hieroglyphic signs with CHIC p. 17 labels, exact G-series PUA codepoints, corpus frequencies, and Linear A correspondences.",
+                "tags": ["aegean", "cretan-hieroglyphic", "index"],
+                "kind": "cretan_hieroglyphic_index",
+            },
+            table(["Sign", "Label (CHIC p. 17)", "G-series PUA", "Occurrences", "Proposed value", "Linear A"], sign_idx_rows) + [""],
+        )
+    )
+
+    site_rows = [
+        [
+            esc(bucket),
+            esc(CH_BUCKETS.get(bucket, ("Other sites", "Other sites"))[0]),
+            str(len(items)),
+            ", ".join(link(_ch_inscr_path(r), esc(r["id"])) for r in items),
+        ]
+        for bucket, items in sorted(by_bucket.items())
+    ]
+    out.append(
+        _page(
+            f"{CH}/by_site",
+            {
+                "title": "Cretan Hieroglyphic inscriptions by site",
+                "desc": f"All {len(inscriptions)} Cretan Hieroglyphic inscriptions grouped by site code.",
+                "tags": ["aegean", "cretan-hieroglyphic", "index"],
+                "kind": "cretan_hieroglyphic_index",
+            },
+            table(["Code", "Site", "Inscriptions", "Records"], site_rows) + [""],
+        )
+    )
+
+    cat_rows = [
+        [
+            esc(cat),
+            str(len(items)),
+            ", ".join(link(_ch_inscr_path(r), esc(r["id"])) for r in items),
+        ]
+        for cat, items in sorted(by_category.items())
+    ]
+    out.append(
+        _page(
+            f"{CH}/by_category",
+            {
+                "title": "Cretan Hieroglyphic inscriptions by category",
+                "desc": f"All {len(inscriptions)} Cretan Hieroglyphic inscriptions grouped by CHIC support category and corpus layer.",
+                "tags": ["aegean", "cretan-hieroglyphic", "index"],
+                "kind": "cretan_hieroglyphic_index",
+            },
+            table(["Category", "Inscriptions", "Records"], cat_rows) + [""],
+        )
+    )
+
+    return collect(out)
+
+
 def descs(folder: Path) -> dict[str, str]:
     """Folder -> the desc its `_index.md` takes when the build makes it."""
+    out: dict[str, str] = {}
+    if _read(folder, "phaistos_disc.json"):
+        out["wiki/aegean/phaistos_disc"] = (
+            "The Phaistos Disc transcription (61 sign groups, 45 distinct signs) and exploratory sign bridge to Linear A."
+        )
+        out["wiki/aegean/phaistos_disc/signs"] = (
+            "One generated page for each of the 45 Phaistos Disc signs (PD01–PD45) plus the combining oblique stroke."
+        )
+
+    ch_dir = Path(folder) / "cretan-hieroglyphic"
+    ch_signs = (_read(ch_dir, "cretan_hieroglyphic_signs.json") or {}).get("records") or []
+    ch_inscr = (_read(ch_dir, "cretan_hieroglyphic_inscriptions.json") or {}).get("records") or []
+    if ch_signs:
+        out[CH] = (
+            f"The Cretan Hieroglyphic reference layer: {len(ch_signs)} sign pages with CHIC p. 17 labels and exact "
+            f"G-series PUA mappings, {len(ch_inscr)} CHIC and post-CHIC inscriptions, and cross-linked indexes."
+        )
+        out[f"{CH}/signs"] = (
+            f"All {len(ch_signs)} Cretan Hieroglyphic signs (CH_001–CH_309) with CHIC p. 17 visual labels, "
+            "G-series PUA codepoints, corpus distributions, and attesting inscriptions."
+        )
+    if ch_inscr:
+        out[f"{CH}/inscriptions"] = (
+            f"All {len(ch_inscr)} Cretan Hieroglyphic inscriptions (CHIC and post-CHIC finds), filed by site code "
+            "with sign sequences linked back to every sign page."
+        )
+        for bucket in sorted({_ch_bucket(r) for r in ch_inscr}):
+            label = CH_BUCKETS.get(bucket, ("other Cretan sites", "other Cretan and Aegean sites"))[1]
+            out[f"{CH}/inscriptions/{bucket}"] = f"Cretan Hieroglyphic inscriptions from {label}."
+
     catalogue = _cm_catalogue(folder)
-    if not catalogue:
-        return {}
-    out = {CM: "The Cypro-Minoan texts, one catalogue page per text with its site, object type, edition of record "
-               "and the statements of held works with their pages, translated readings word by word, and indexes by "
-               "site, object type, grammar hypotheses, lexicon, onomasticon, and 72-sign grid."}
-    for r in catalogue.values():
-        code = r["site_code"]
-        if code:
-            place = next((x["site"] for x in catalogue.values() if x["site_code"] == code and x["site"]), None)
-            out[f"{CM}/{code}"] = f"The Cypro-Minoan texts of {place}, site code {code}." if place else \
-                f"The Cypro-Minoan texts under the site code {code}."
-        else:
-            out[f"{CM}/{CM_OTHER}"] = ("The Cypro-Minoan texts with no site code, keyed by find name or by another "
-                                       "script's siglum.")
+    if catalogue:
+        out[CM] = ("The Cypro-Minoan texts, one catalogue page per text with its site, object type, edition of record "
+                   "and the statements of held works with their pages, translated readings word by word, and indexes by "
+                   "site, object type, grammar hypotheses, lexicon, onomasticon, and 72-sign grid.")
+        for r in catalogue.values():
+            code = r["site_code"]
+            if code:
+                place = next((x["site"] for x in catalogue.values() if x["site_code"] == code and x["site"]), None)
+                out[f"{CM}/{code}"] = f"The Cypro-Minoan texts of {place}, site code {code}." if place else \
+                    f"The Cypro-Minoan texts under the site code {code}."
+            else:
+                out[f"{CM}/{CM_OTHER}"] = ("The Cypro-Minoan texts with no site code, keyed by find name or by another "
+                                           "script's siglum.")
     return out
 
 
 def pages(folder: Path) -> dict[str, str]:
     """Path -> text for every Aegean page the folder's files support."""
     return collect([*eteocretan(Path(folder)).items(), *phaistos(Path(folder)).items(),
-                    *cypro_minoan(Path(folder)).items()])
+                    *cretan_hieroglyphic(Path(folder)).items(), *cypro_minoan(Path(folder)).items()])

@@ -1,0 +1,63 @@
+---
+name: wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_053
+title: "CHIC_053 — Four-sided bar #053"
+desc: "Cretan Hieroglyphic inscription CHIC_053 (Barre à 4 faces (Hh)), Knossos, [MA II]."
+tags: ["aegean", "cretan-hieroglyphic", "inscription", "kn"]
+kind: "cretan_hieroglyphic_inscription"
+id: "CHIC_053"
+site: "Knossos"
+period: "[MA II]"
+status: "SOURCE_BACKED"
+created: 2026-11-30T18:47:11Z
+updated: 2026-11-30T18:47:11Z
+---
+
+# CHIC_053 — Four-sided bar #053
+
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/_index|..]]
+
+***
+
+<!-- BEGIN kaphtor:record -->
+
+## Record
+
+| Field | Value |
+|---|---|
+| ID | CHIC_053 |
+| CHIC number(s) | #053 |
+| Common name | Four-sided bar #053 |
+| Object type | Barre à 4 faces (Hh) |
+| Category / layer | archives |
+| Material | clay |
+| Site | Knossos |
+| Site code | KN |
+| Date | \[MA II\] |
+| Museum | HM 1296 |
+| Edition / page ref | SM I, P. 101. |
+| Transcription confidence | HIGH |
+| Review status | SOURCE_BACKED |
+
+## Sign sequences
+
+| Face | Sequence | Direction | State | Notes / reading |
+|---|---|---|---|---|
+| alpha | `\]X 028-049-041-003 \| \]•-058-031-056` | unmarked | signs |  |
+| beta | `\]X \*160 170 X \*176 160` | unmarked | signs |  |
+| gamma | `\]• X 016-057-013-074-075\[` | unmarked | signs |  |
+| delta | `\]\*160 110\[ \]X \*176 170\[` | unmarked | signs |  |
+| epsilon | `X 058-002 22` | unmarked | signs |  |
+
+## Signs attested
+
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_028|CH_028]] (three-pronged plant / branch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_041|CH_041]] (frame with diagonal), [[wiki/aegean/cretan-hieroglyphic/signs/CH_003|CH_003]] (seated/squatting human figure), [[wiki/aegean/cretan-hieroglyphic/signs/CH_058|CH_058]] (hatched oval / shield or loom-weight), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (handled vessel / pot), [[wiki/aegean/cretan-hieroglyphic/signs/CH_016|CH_016]] (bird in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_013|CH_013]] (bull/calf head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_074|CH_074]] (dotted circle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_075|CH_075]] (dotted circle / face-like disc), [[wiki/aegean/cretan-hieroglyphic/signs/CH_002|CH_002]] (waisted two-lobed outline (bust or jar)).
+
+## Apparatus
+
+Comme il porte ce que nous pensons être des logogrammes, ce document devrait entrer dans la catégorie Hh (08) : ses particularités physiques ont cependant fait que nous avons préféré le placer ici.
+
+## Source
+
+CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+
+<!-- END kaphtor:record -->

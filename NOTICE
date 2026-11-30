@@ -161,5 +161,62 @@ Linear B tokens of Pylos and Knossos (data/share-alike/linear-b/)
   checked tablet by tablet against DAMOS. For non-commercial use; anything derived from this file carries the
   same terms.
 
-Noto Sans Linear A, Noto Sans Linear B and Noto Sans Cypro-Minoan (assets/fonts/)
+Noto Sans Linear A, Noto Sans Linear B, Noto Sans Cypro-Minoan and Noto Sans Anatolian Hieroglyphs (assets/fonts/)
   SIL Open Font License 1.1 (assets/fonts/OFL.txt).
+
+Anatolian Hieroglyphs signary (data/ane/anatolian-hieroglyphs/)
+  Compiled under CC BY 4.0 from: The Unicode Consortium, The Unicode Standard, Version 18.0.0, Anatolian
+  Hieroglyphs (U+14400–U+1467F), NamesList.txt and UnicodeData.txt, Copyright © 1991–2026 Unicode, Inc.,
+  Unicode License v3; Caio Geraldes, pieoffice-js (src/converters/luwian.ts,
+  https://github.com/caiogeraldes/pieoffice-js), MIT License; Jonathan Walls, LuwianType v1.3 (luwiantype.sty,
+  https://ctan.org/pkg/luwiantype), LaTeX Project Public License 1.3c.
+
+Hittite Monuments Site Index (data/ane/hittite-monuments/)
+  Tayfun Bilgin, Hittite Monuments Site Index (HMSI), Zenodo, doi:10.5281/zenodo.7755994
+  (https://www.hittitemonuments.com/), CC BY 4.0.
+
+Open Anatolian comparative lexica (data/ane/anatolian-lexica/)
+  Paul Heggarty, Cormac Anderson, Matthew Scarborough et al., Indo-European Cognate Relationships (IE-CoR) v1.1,
+  Max Planck Institute for Evolutionary Anthropology / Lexibank (https://github.com/lexibank/iecor), CC BY 4.0;
+  Maria Molina and Maria Uvarova, Emotion Vocabulary in Anatolian Languages (2026), Zenodo,
+  doi:10.5281/zenodo.19477826, CC BY 4.0.
+
+BONUS_SCRIBA Hittite & Luwian hieroglyphic seal names (data/share-alike/bonus-scriba/)
+  Shai Gordin (DigitalPasts), BONUS_SCRIBA (Names_in_seals.csv, https://github.com/DigitalPasts/BONUS_SCRIBA),
+  CC BY-SA 3.0. Anything derived from this dataset carries the same share-alike terms.
+
+Open Hittite & Anatolian lexica (data/ane/hittite-open-lexicon/)
+  Gerfrid G. W. Müller, Elisabeth Rieken, Daniel Schwemer et al., Thesaurus Linguarum Hethaeorum digitalis
+  (TLHdig), Beta 0.4, Zenodo, doi:10.5281/zenodo.24373727, CC BY 4.0 (the lemma inventory);
+  Edgar H. Sturtevant, A Hittite Glossary: Words of Known or Conjectured Meaning with Sumerian and Akkadian
+  Words Occurring in Hittite Texts, 2nd ed. (Philadelphia: Linguistic Society of America, 1936), Internet
+  Archive item hittiteglossary00stur, public domain.
+
+Hittite Divine Names (data/share-alike/hittite-divine-names/)
+  Michele Cammarosano (comp. and ed.), Hittite Divine Names, version 0.2 (2018), Cuneiform Titbits
+  (https://cuneiform.neocities.org/HDN/outline) and OSF (https://osf.io/ghazk/), CC BY-SA 4.0. Anything
+  derived from this dataset carries the same share-alike terms.
+
+ERC PALaC Working Data (data/ane/palac-anatolian-contact/)
+  ERC PALaC Project (Pre-Classical Anatolian Languages in Contact), Working Data, Zenodo,
+  doi:10.5281/zenodo.2602874, CC BY 4.0.
+
+LuwianSiteAtlas (data/ane/luwian-site-atlas/)
+  Luwian Studies Foundation, LuwianSiteAtlas (Western Anatolian Bronze Age archaeological sites), Zenodo,
+  doi:10.5281/zenodo.17128262, CC BY 4.0.
+
+CMS Heidelberg / DAI Arachne CHIC Seals Metadata (data/ane/cms-chic-seals/)
+  Open bibliographic metadata and external iDAI.objects Arachne entity/thumbnail URL pointers harvested from the
+  DAI Arachne REST API (https://arachne.dainst.org/); zero images are redistributed.
+
+Cretan Hieroglyphic reference layer (data/linear-a/cretan-hieroglyphic/)
+  Curated signary, inscriptions, and cross-script concordances under CC BY 4.0, citing Olivier and Godart (1996),
+  CHIC; Ferrara, Montecchi and Valério (2021), Kadmos 60; and Meissner and Salgarella (2024), Table 7.1.
+  cretan_hieroglyphic_font_map.json records CHIC G-series Private Use Area codepoints from George Douros's
+  CretanHieroglyphs.ttf (Unicode Fonts for Ancient Scripts); no font binary is redistributed.
+  inscribe_3d_models.json holds external viewer URL pointers to the ERC INSCRIBE Project (University of Bologna,
+  https://www.inscribercproject.com/Cretan_Hieroglyphic.php); no 3D meshes are redistributed.
+
+Phaistos Disc corpus and sign map (data/linear-a/phaistos_disc.json, phaistos_disc_sign_map.json)
+  Transcription verified against hp4k1h5/phaistos-disc (MIT License) and the Evans/GORILA standard; sign bridge
+  and annotations CC BY 4.0.

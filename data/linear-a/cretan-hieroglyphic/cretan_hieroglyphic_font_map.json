@@ -1,0 +1,3597 @@
+{
+  "font": "CretanHieroglyphs.ttf",
+  "encoding": "Supplementary Private Use Area-A / Douros CHIC G-series (U+F20E0–U+F21B7)",
+  "generated_at": "2026-11-30T18:00:03+00:00",
+  "count": 148,
+  "entries": [
+    {
+      "ch_sign": "CH_001",
+      "g_series_key": "G001",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F20E0",
+      "glyph": "󲃠",
+      "clay_pua_codepoint": "U+F20E1",
+      "clay_glyph": "󲃡",
+      "glyph_label": "walking man / pedestrian",
+      "variants": [
+        {
+          "glyph_name": "G001",
+          "pua_codepoint": "U+F20E0",
+          "codepoint_int": 991456,
+          "glyph": "󲃠",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G001.1",
+          "pua_codepoint": "U+F20E1",
+          "codepoint_int": 991457,
+          "glyph": "󲃡",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_002",
+      "g_series_key": "G002",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F20E2",
+      "glyph": "󲃢",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "waisted two-lobed outline (bust or jar)",
+      "variants": [
+        {
+          "glyph_name": "G002",
+          "pua_codepoint": "U+F20E2",
+          "codepoint_int": 991458,
+          "glyph": "󲃢",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_003",
+      "g_series_key": "G003",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F20E3",
+      "glyph": "󲃣",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "seated/squatting human figure",
+      "variants": [
+        {
+          "glyph_name": "G003",
+          "pua_codepoint": "U+F20E3",
+          "codepoint_int": 991459,
+          "glyph": "󲃣",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_004",
+      "g_series_key": "G004",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F20E4",
+      "glyph": "󲃤",
+      "clay_pua_codepoint": "U+F20E5",
+      "clay_glyph": "󲃥",
+      "glyph_label": "standing robed human figure",
+      "variants": [
+        {
+          "glyph_name": "G004",
+          "pua_codepoint": "U+F20E4",
+          "codepoint_int": 991460,
+          "glyph": "󲃤",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G004.1",
+          "pua_codepoint": "U+F20E5",
+          "codepoint_int": 991461,
+          "glyph": "󲃥",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_005",
+      "g_series_key": "G005",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F20E6",
+      "glyph": "󲃦",
+      "clay_pua_codepoint": "U+F20E7",
+      "clay_glyph": "󲃧",
+      "glyph_label": "spined oval with side strokes (leaf or eye)",
+      "variants": [
+        {
+          "glyph_name": "G005",
+          "pua_codepoint": "U+F20E6",
+          "codepoint_int": 991462,
+          "glyph": "󲃦",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G005.1",
+          "pua_codepoint": "U+F20E7",
+          "codepoint_int": 991463,
+          "glyph": "󲃧",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_006",
+      "g_series_key": "G006",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F20E8",
+      "glyph": "󲃨",
+      "clay_pua_codepoint": "U+F20E9",
+      "clay_glyph": "󲃩",
+      "glyph_label": "toothed bar over forked legs",
+      "variants": [
+        {
+          "glyph_name": "G006",
+          "pua_codepoint": "U+F20E8",
+          "codepoint_int": 991464,
+          "glyph": "󲃨",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G006.1",
+          "pua_codepoint": "U+F20E9",
+          "codepoint_int": 991465,
+          "glyph": "󲃩",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_007",
+      "g_series_key": "G007",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F20EA",
+      "glyph": "󲃪",
+      "clay_pua_codepoint": "U+F20EB",
+      "clay_glyph": "󲃫",
+      "glyph_label": "bent arm",
+      "variants": [
+        {
+          "glyph_name": "G007",
+          "pua_codepoint": "U+F20EA",
+          "codepoint_int": 991466,
+          "glyph": "󲃪",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G007.1",
+          "pua_codepoint": "U+F20EB",
+          "codepoint_int": 991467,
+          "glyph": "󲃫",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_008",
+      "g_series_key": "G008",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F20EC",
+      "glyph": "󲃬",
+      "clay_pua_codepoint": "U+F20ED",
+      "clay_glyph": "󲃭",
+      "glyph_label": "hand",
+      "variants": [
+        {
+          "glyph_name": "G008",
+          "pua_codepoint": "U+F20EC",
+          "codepoint_int": 991468,
+          "glyph": "󲃬",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G008.1",
+          "pua_codepoint": "U+F20ED",
+          "codepoint_int": 991469,
+          "glyph": "󲃭",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_009",
+      "g_series_key": "G009",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F20EE",
+      "glyph": "󲃮",
+      "clay_pua_codepoint": "U+F20EF",
+      "clay_glyph": "󲃯",
+      "glyph_label": "mitten",
+      "variants": [
+        {
+          "glyph_name": "G009",
+          "pua_codepoint": "U+F20EE",
+          "codepoint_int": 991470,
+          "glyph": "󲃮",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G009.1",
+          "pua_codepoint": "U+F20EF",
+          "codepoint_int": 991471,
+          "glyph": "󲃯",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_010",
+      "g_series_key": "G010",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F20F0",
+      "glyph": "󲃰",
+      "clay_pua_codepoint": "U+F20F1",
+      "clay_glyph": "󲃱",
+      "glyph_label": "curved stroke",
+      "variants": [
+        {
+          "glyph_name": "G010",
+          "pua_codepoint": "U+F20F0",
+          "codepoint_int": 991472,
+          "glyph": "󲃰",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G010.1",
+          "pua_codepoint": "U+F20F1",
+          "codepoint_int": 991473,
+          "glyph": "󲃱",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_011",
+      "g_series_key": "G011",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F20F2",
+      "glyph": "󲃲",
+      "clay_pua_codepoint": "U+F20F3",
+      "clay_glyph": "󲃳",
+      "glyph_label": "frontal horned head",
+      "variants": [
+        {
+          "glyph_name": "G011",
+          "pua_codepoint": "U+F20F2",
+          "codepoint_int": 991474,
+          "glyph": "󲃲",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G011.1",
+          "pua_codepoint": "U+F20F3",
+          "codepoint_int": 991475,
+          "glyph": "󲃳",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_012",
+      "g_series_key": "G012",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F20F4",
+      "glyph": "󲃴",
+      "clay_pua_codepoint": "U+F20F5",
+      "clay_glyph": "󲃵",
+      "glyph_label": "animal head in profile",
+      "variants": [
+        {
+          "glyph_name": "G012",
+          "pua_codepoint": "U+F20F4",
+          "codepoint_int": 991476,
+          "glyph": "󲃴",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G012.1",
+          "pua_codepoint": "U+F20F5",
+          "codepoint_int": 991477,
+          "glyph": "󲃵",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_013",
+      "g_series_key": "G013",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F20F6",
+      "glyph": "󲃶",
+      "clay_pua_codepoint": "U+F20F7",
+      "clay_glyph": "󲃷",
+      "glyph_label": "bull/calf head in profile",
+      "variants": [
+        {
+          "glyph_name": "G013",
+          "pua_codepoint": "U+F20F6",
+          "codepoint_int": 991478,
+          "glyph": "󲃶",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G013.1",
+          "pua_codepoint": "U+F20F7",
+          "codepoint_int": 991479,
+          "glyph": "󲃷",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_014",
+      "g_series_key": "G014",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F20F8",
+      "glyph": "󲃸",
+      "clay_pua_codepoint": "U+F20F8",
+      "clay_glyph": "󲃸",
+      "glyph_label": "bucranium / frontal horned bull head",
+      "variants": [
+        {
+          "glyph_name": "G014.1",
+          "pua_codepoint": "U+F20F8",
+          "codepoint_int": 991480,
+          "glyph": "󲃸",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_015",
+      "g_series_key": "G015",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F20F9",
+      "glyph": "󲃹",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "long-horned goat/agrimi head",
+      "variants": [
+        {
+          "glyph_name": "G015",
+          "pua_codepoint": "U+F20F9",
+          "codepoint_int": 991481,
+          "glyph": "󲃹",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_016",
+      "g_series_key": "G016",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F20FA",
+      "glyph": "󲃺",
+      "clay_pua_codepoint": "U+F20FB",
+      "clay_glyph": "󲃻",
+      "glyph_label": "bird in profile",
+      "variants": [
+        {
+          "glyph_name": "G016",
+          "pua_codepoint": "U+F20FA",
+          "codepoint_int": 991482,
+          "glyph": "󲃺",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G016.1",
+          "pua_codepoint": "U+F20FB",
+          "codepoint_int": 991483,
+          "glyph": "󲃻",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_017",
+      "g_series_key": "G017",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F20FC",
+      "glyph": "󲃼",
+      "clay_pua_codepoint": "U+F20FD",
+      "clay_glyph": "󲃽",
+      "glyph_label": "animal head in profile",
+      "variants": [
+        {
+          "glyph_name": "G017",
+          "pua_codepoint": "U+F20FC",
+          "codepoint_int": 991484,
+          "glyph": "󲃼",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G017.1",
+          "pua_codepoint": "U+F20FD",
+          "codepoint_int": 991485,
+          "glyph": "󲃽",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_018",
+      "g_series_key": "G018",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F20FE",
+      "glyph": "󲃾",
+      "clay_pua_codepoint": "U+F20FF",
+      "clay_glyph": "󲃿",
+      "glyph_label": "animal head in profile with pointed ear (feline/canid)",
+      "variants": [
+        {
+          "glyph_name": "G018",
+          "pua_codepoint": "U+F20FE",
+          "codepoint_int": 991486,
+          "glyph": "󲃾",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G018.1",
+          "pua_codepoint": "U+F20FF",
+          "codepoint_int": 991487,
+          "glyph": "󲃿",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_019",
+      "g_series_key": "G019",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F2100",
+      "glyph": "󲄀",
+      "clay_pua_codepoint": "U+F2101",
+      "clay_glyph": "󲄁",
+      "glyph_label": "forked Y",
+      "variants": [
+        {
+          "glyph_name": "G019",
+          "pua_codepoint": "U+F2100",
+          "codepoint_int": 991488,
+          "glyph": "󲄀",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G019.1",
+          "pua_codepoint": "U+F2101",
+          "codepoint_int": 991489,
+          "glyph": "󲄁",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_020",
+      "g_series_key": "G020",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F2102",
+      "glyph": "󲄂",
+      "clay_pua_codepoint": "U+F2103",
+      "clay_glyph": "󲄃",
+      "glyph_label": "bee",
+      "variants": [
+        {
+          "glyph_name": "G020",
+          "pua_codepoint": "U+F2102",
+          "codepoint_int": 991490,
+          "glyph": "󲄂",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G020.1",
+          "pua_codepoint": "U+F2103",
+          "codepoint_int": 991491,
+          "glyph": "󲄃",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_021",
+      "g_series_key": "G021",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F2104",
+      "glyph": "󲄄",
+      "clay_pua_codepoint": "U+F2105",
+      "clay_glyph": "󲄅",
+      "glyph_label": "spread-winged creature / triangular pictogram",
+      "variants": [
+        {
+          "glyph_name": "G021",
+          "pua_codepoint": "U+F2104",
+          "codepoint_int": 991492,
+          "glyph": "󲄄",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G021.1",
+          "pua_codepoint": "U+F2105",
+          "codepoint_int": 991493,
+          "glyph": "󲄅",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_022",
+      "g_series_key": "G022",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F2106",
+      "glyph": "󲄆",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "horned insect/spider-like pictogram",
+      "variants": [
+        {
+          "glyph_name": "G022",
+          "pua_codepoint": "U+F2106",
+          "codepoint_int": 991494,
+          "glyph": "󲄆",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_023",
+      "g_series_key": "G023",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F2107",
+      "glyph": "󲄇",
+      "clay_pua_codepoint": "U+F2108",
+      "clay_glyph": "󲄈",
+      "glyph_label": "crab/insect-like pictogram",
+      "variants": [
+        {
+          "glyph_name": "G023",
+          "pua_codepoint": "U+F2107",
+          "codepoint_int": 991495,
+          "glyph": "󲄇",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G023.1",
+          "pua_codepoint": "U+F2108",
+          "codepoint_int": 991496,
+          "glyph": "󲄈",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_024",
+      "g_series_key": "G024",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F2109",
+      "glyph": "󲄉",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "fig leaf / plant",
+      "variants": [
+        {
+          "glyph_name": "G024",
+          "pua_codepoint": "U+F2109",
+          "codepoint_int": 991497,
+          "glyph": "󲄉",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_025",
+      "g_series_key": "G025",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F210A",
+      "glyph": "󲄊",
+      "clay_pua_codepoint": "U+F210B",
+      "clay_glyph": "󲄋",
+      "glyph_label": "leafy branch",
+      "variants": [
+        {
+          "glyph_name": "G025",
+          "pua_codepoint": "U+F210A",
+          "codepoint_int": 991498,
+          "glyph": "󲄊",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G025.1",
+          "pua_codepoint": "U+F210B",
+          "codepoint_int": 991499,
+          "glyph": "󲄋",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_026",
+      "g_series_key": "G026",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F210C",
+      "glyph": "󲄌",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "upright leafy twig / branch",
+      "variants": [
+        {
+          "glyph_name": "G026",
+          "pua_codepoint": "U+F210C",
+          "codepoint_int": 991500,
+          "glyph": "󲄌",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_027",
+      "g_series_key": "G027",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F210D",
+      "glyph": "󲄍",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "bent leafy spray / branch",
+      "variants": [
+        {
+          "glyph_name": "G027",
+          "pua_codepoint": "U+F210D",
+          "codepoint_int": 991501,
+          "glyph": "󲄍",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_028",
+      "g_series_key": "G028",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F210E",
+      "glyph": "󲄎",
+      "clay_pua_codepoint": "U+F210F",
+      "clay_glyph": "󲄏",
+      "glyph_label": "three-pronged plant / branch",
+      "variants": [
+        {
+          "glyph_name": "G028",
+          "pua_codepoint": "U+F210E",
+          "codepoint_int": 991502,
+          "glyph": "󲄎",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G028.1",
+          "pua_codepoint": "U+F210F",
+          "codepoint_int": 991503,
+          "glyph": "󲄏",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_029",
+      "g_series_key": "G029",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F2110",
+      "glyph": "󲄐",
+      "clay_pua_codepoint": "U+F2111",
+      "clay_glyph": "󲄑",
+      "glyph_label": "branching fern / palm frond",
+      "variants": [
+        {
+          "glyph_name": "G029",
+          "pua_codepoint": "U+F2110",
+          "codepoint_int": 991504,
+          "glyph": "󲄐",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G029.1",
+          "pua_codepoint": "U+F2111",
+          "codepoint_int": 991505,
+          "glyph": "󲄑",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_030",
+      "g_series_key": "G030",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F2112",
+      "glyph": "󲄒",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "six-petaled rosette / flower",
+      "variants": [
+        {
+          "glyph_name": "G030",
+          "pua_codepoint": "U+F2112",
+          "codepoint_int": 991506,
+          "glyph": "󲄒",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_031",
+      "g_series_key": "G031",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F2113",
+      "glyph": "󲄓",
+      "clay_pua_codepoint": "U+F2114",
+      "clay_glyph": "󲄔",
+      "glyph_label": "knobbed three-pronged stem (Ψ)",
+      "variants": [
+        {
+          "glyph_name": "G031",
+          "pua_codepoint": "U+F2113",
+          "codepoint_int": 991507,
+          "glyph": "󲄓",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G031.1",
+          "pua_codepoint": "U+F2114",
+          "codepoint_int": 991508,
+          "glyph": "󲄔",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_032",
+      "g_series_key": "G032",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F2115",
+      "glyph": "󲄕",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "trefoil / floral bud on stem",
+      "variants": [
+        {
+          "glyph_name": "G032",
+          "pua_codepoint": "U+F2115",
+          "codepoint_int": 991509,
+          "glyph": "󲄕",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_033",
+      "g_series_key": "G033",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F2116",
+      "glyph": "󲄖",
+      "clay_pua_codepoint": "U+F2117",
+      "clay_glyph": "󲄗",
+      "glyph_label": "pinwheel / spiral cross (swastika)",
+      "variants": [
+        {
+          "glyph_name": "G033",
+          "pua_codepoint": "U+F2116",
+          "codepoint_int": 991510,
+          "glyph": "󲄖",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G033.1",
+          "pua_codepoint": "U+F2117",
+          "codepoint_int": 991511,
+          "glyph": "󲄗",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_034",
+      "g_series_key": "G034",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F2118",
+      "glyph": "󲄘",
+      "clay_pua_codepoint": "U+F2119",
+      "clay_glyph": "󲄙",
+      "glyph_label": "twin peaks / mountain",
+      "variants": [
+        {
+          "glyph_name": "G034",
+          "pua_codepoint": "U+F2118",
+          "codepoint_int": 991512,
+          "glyph": "󲄘",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G034.1",
+          "pua_codepoint": "U+F2119",
+          "codepoint_int": 991513,
+          "glyph": "󲄙",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_035",
+      "g_series_key": "G035",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F211A",
+      "glyph": "󲄚",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "open rectilinear spiral / meander",
+      "variants": [
+        {
+          "glyph_name": "G035",
+          "pua_codepoint": "U+F211A",
+          "codepoint_int": 991514,
+          "glyph": "󲄚",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_036",
+      "g_series_key": "G036",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F211B",
+      "glyph": "󲄛",
+      "clay_pua_codepoint": "U+F211C",
+      "clay_glyph": "󲄜",
+      "glyph_label": "gate / portal / arch",
+      "variants": [
+        {
+          "glyph_name": "G036",
+          "pua_codepoint": "U+F211B",
+          "codepoint_int": 991515,
+          "glyph": "󲄛",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G036.1",
+          "pua_codepoint": "U+F211C",
+          "codepoint_int": 991516,
+          "glyph": "󲄜",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_037",
+      "g_series_key": "G037",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F211D",
+      "glyph": "󲄝",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "domed shrine / hut",
+      "variants": [
+        {
+          "glyph_name": "G037",
+          "pua_codepoint": "U+F211D",
+          "codepoint_int": 991517,
+          "glyph": "󲄝",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_038",
+      "g_series_key": "G038",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F211E",
+      "glyph": "󲄞",
+      "clay_pua_codepoint": "U+F211F",
+      "clay_glyph": "󲄟",
+      "glyph_label": "barred rectangle",
+      "variants": [
+        {
+          "glyph_name": "G038",
+          "pua_codepoint": "U+F211E",
+          "codepoint_int": 991518,
+          "glyph": "󲄞",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G038.1",
+          "pua_codepoint": "U+F211F",
+          "codepoint_int": 991519,
+          "glyph": "󲄟",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_039",
+      "g_series_key": "G039",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F2120",
+      "glyph": "󲄠",
+      "clay_pua_codepoint": "U+F2121",
+      "clay_glyph": "󲄡",
+      "glyph_label": "cross-hatched vertical strip / ladder",
+      "variants": [
+        {
+          "glyph_name": "G039",
+          "pua_codepoint": "U+F2120",
+          "codepoint_int": 991520,
+          "glyph": "󲄠",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G039.1",
+          "pua_codepoint": "U+F2121",
+          "codepoint_int": 991521,
+          "glyph": "󲄡",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_040",
+      "g_series_key": "G040",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F2122",
+      "glyph": "󲄢",
+      "clay_pua_codepoint": "U+F2123",
+      "clay_glyph": "󲄣",
+      "glyph_label": "ship",
+      "variants": [
+        {
+          "glyph_name": "G040",
+          "pua_codepoint": "U+F2122",
+          "codepoint_int": 991522,
+          "glyph": "󲄢",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G040.1",
+          "pua_codepoint": "U+F2123",
+          "codepoint_int": 991523,
+          "glyph": "󲄣",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_041",
+      "g_series_key": "G041",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F2124",
+      "glyph": "󲄤",
+      "clay_pua_codepoint": "U+F2125",
+      "clay_glyph": "󲄥",
+      "glyph_label": "frame with diagonal",
+      "variants": [
+        {
+          "glyph_name": "G041",
+          "pua_codepoint": "U+F2124",
+          "codepoint_int": 991524,
+          "glyph": "󲄤",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G041.1",
+          "pua_codepoint": "U+F2125",
+          "codepoint_int": 991525,
+          "glyph": "󲄥",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_042",
+      "g_series_key": "G042",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F2126",
+      "glyph": "󲄦",
+      "clay_pua_codepoint": "U+F2127",
+      "clay_glyph": "󲄧",
+      "glyph_label": "double-axe / labrys",
+      "variants": [
+        {
+          "glyph_name": "G042",
+          "pua_codepoint": "U+F2126",
+          "codepoint_int": 991526,
+          "glyph": "󲄦",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G042.1",
+          "pua_codepoint": "U+F2127",
+          "codepoint_int": 991527,
+          "glyph": "󲄧",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_043",
+      "g_series_key": "G043",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F2128",
+      "glyph": "󲄨",
+      "clay_pua_codepoint": "U+F2129",
+      "clay_glyph": "󲄩",
+      "glyph_label": "axe-like head on a shaft",
+      "variants": [
+        {
+          "glyph_name": "G043",
+          "pua_codepoint": "U+F2128",
+          "codepoint_int": 991528,
+          "glyph": "󲄨",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G043.1",
+          "pua_codepoint": "U+F2129",
+          "codepoint_int": 991529,
+          "glyph": "󲄩",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_044",
+      "g_series_key": "G044",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F212A",
+      "glyph": "󲄪",
+      "clay_pua_codepoint": "U+F212B",
+      "clay_glyph": "󲄫",
+      "glyph_label": "trowel",
+      "variants": [
+        {
+          "glyph_name": "G044",
+          "pua_codepoint": "U+F212A",
+          "codepoint_int": 991530,
+          "glyph": "󲄪",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G044.1",
+          "pua_codepoint": "U+F212B",
+          "codepoint_int": 991531,
+          "glyph": "󲄫",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_045",
+      "g_series_key": "G045",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F212C",
+      "glyph": "󲄬",
+      "clay_pua_codepoint": "U+F212D",
+      "clay_glyph": "󲄭",
+      "glyph_label": "serrated toothed blade / saw",
+      "variants": [
+        {
+          "glyph_name": "G045",
+          "pua_codepoint": "U+F212C",
+          "codepoint_int": 991532,
+          "glyph": "󲄬",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G045.1",
+          "pua_codepoint": "U+F212D",
+          "codepoint_int": 991533,
+          "glyph": "󲄭",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_046",
+      "g_series_key": "G046",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F212E",
+      "glyph": "󲄮",
+      "clay_pua_codepoint": "U+F212F",
+      "clay_glyph": "󲄯",
+      "glyph_label": "limb-like outline",
+      "variants": [
+        {
+          "glyph_name": "G046",
+          "pua_codepoint": "U+F212E",
+          "codepoint_int": 991534,
+          "glyph": "󲄮",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G046.1",
+          "pua_codepoint": "U+F212F",
+          "codepoint_int": 991535,
+          "glyph": "󲄯",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_047",
+      "g_series_key": "G047",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F2130",
+      "glyph": "󲄰",
+      "clay_pua_codepoint": "U+F2131",
+      "clay_glyph": "󲄱",
+      "glyph_label": "ring / circular loop with handle",
+      "variants": [
+        {
+          "glyph_name": "G047",
+          "pua_codepoint": "U+F2130",
+          "codepoint_int": 991536,
+          "glyph": "󲄰",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G047.1",
+          "pua_codepoint": "U+F2131",
+          "codepoint_int": 991537,
+          "glyph": "󲄱",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_048",
+      "g_series_key": "G048",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F2132",
+      "glyph": "󲄲",
+      "clay_pua_codepoint": "U+F2132",
+      "clay_glyph": "󲄲",
+      "glyph_label": "cruciform / dagger-like cross",
+      "variants": [
+        {
+          "glyph_name": "G048.1",
+          "pua_codepoint": "U+F2132",
+          "codepoint_int": 991538,
+          "glyph": "󲄲",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_049",
+      "g_series_key": "G049",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F2133",
+      "glyph": "󲄳",
+      "clay_pua_codepoint": "U+F2134",
+      "clay_glyph": "󲄴",
+      "glyph_label": "arrow-like stem with drooping arms",
+      "variants": [
+        {
+          "glyph_name": "G049",
+          "pua_codepoint": "U+F2133",
+          "codepoint_int": 991539,
+          "glyph": "󲄳",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G049.1",
+          "pua_codepoint": "U+F2134",
+          "codepoint_int": 991540,
+          "glyph": "󲄴",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_050",
+      "g_series_key": "G050",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F2135",
+      "glyph": "󲄵",
+      "clay_pua_codepoint": "U+F2136",
+      "clay_glyph": "󲄶",
+      "glyph_label": "upright arrow / spear",
+      "variants": [
+        {
+          "glyph_name": "G050",
+          "pua_codepoint": "U+F2135",
+          "codepoint_int": 991541,
+          "glyph": "󲄵",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G050.1",
+          "pua_codepoint": "U+F2136",
+          "codepoint_int": 991542,
+          "glyph": "󲄶",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_051",
+      "g_series_key": "G051",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F2137",
+      "glyph": "󲄷",
+      "clay_pua_codepoint": "U+F2138",
+      "clay_glyph": "󲄸",
+      "glyph_label": "spindle / pointed plumb-bob",
+      "variants": [
+        {
+          "glyph_name": "G051",
+          "pua_codepoint": "U+F2137",
+          "codepoint_int": 991543,
+          "glyph": "󲄷",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G051.1",
+          "pua_codepoint": "U+F2138",
+          "codepoint_int": 991544,
+          "glyph": "󲄸",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_052",
+      "g_series_key": "G052",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F2139",
+      "glyph": "󲄹",
+      "clay_pua_codepoint": "U+F213A",
+      "clay_glyph": "󲄺",
+      "glyph_label": "stemmed cup",
+      "variants": [
+        {
+          "glyph_name": "G052",
+          "pua_codepoint": "U+F2139",
+          "codepoint_int": 991545,
+          "glyph": "󲄹",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G052.1",
+          "pua_codepoint": "U+F213A",
+          "codepoint_int": 991546,
+          "glyph": "󲄺",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_053",
+      "g_series_key": "G053",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F213B",
+      "glyph": "󲄻",
+      "clay_pua_codepoint": "U+F213C",
+      "clay_glyph": "󲄼",
+      "glyph_label": "two-handled jug / amphora",
+      "variants": [
+        {
+          "glyph_name": "G053",
+          "pua_codepoint": "U+F213B",
+          "codepoint_int": 991547,
+          "glyph": "󲄻",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G053.1",
+          "pua_codepoint": "U+F213C",
+          "codepoint_int": 991548,
+          "glyph": "󲄼",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_054",
+      "g_series_key": "G054",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F213D",
+      "glyph": "󲄽",
+      "clay_pua_codepoint": "U+F213E",
+      "clay_glyph": "󲄾",
+      "glyph_label": "ewer / spouted pitcher with handle",
+      "variants": [
+        {
+          "glyph_name": "G054",
+          "pua_codepoint": "U+F213D",
+          "codepoint_int": 991549,
+          "glyph": "󲄽",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G054.1",
+          "pua_codepoint": "U+F213E",
+          "codepoint_int": 991550,
+          "glyph": "󲄾",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_055",
+      "g_series_key": "G055",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F213F",
+      "glyph": "󲄿",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "horned/winged motif or lyre",
+      "variants": [
+        {
+          "glyph_name": "G055",
+          "pua_codepoint": "U+F213F",
+          "codepoint_int": 991551,
+          "glyph": "󲄿",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_056",
+      "g_series_key": "G056",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F2140",
+      "glyph": "󲅀",
+      "clay_pua_codepoint": "U+F2141",
+      "clay_glyph": "󲅁",
+      "glyph_label": "handled vessel / pot",
+      "variants": [
+        {
+          "glyph_name": "G056",
+          "pua_codepoint": "U+F2140",
+          "codepoint_int": 991552,
+          "glyph": "󲅀",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G056.1",
+          "pua_codepoint": "U+F2141",
+          "codepoint_int": 991553,
+          "glyph": "󲅁",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_057",
+      "g_series_key": "G057",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F2142",
+      "glyph": "󲅂",
+      "clay_pua_codepoint": "U+F2143",
+      "clay_glyph": "󲅃",
+      "glyph_label": "plow / crooked implement",
+      "variants": [
+        {
+          "glyph_name": "G057",
+          "pua_codepoint": "U+F2142",
+          "codepoint_int": 991554,
+          "glyph": "󲅂",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G057.1",
+          "pua_codepoint": "U+F2143",
+          "codepoint_int": 991555,
+          "glyph": "󲅃",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_058",
+      "g_series_key": "G058",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F2144",
+      "glyph": "󲅄",
+      "clay_pua_codepoint": "U+F2145",
+      "clay_glyph": "󲅅",
+      "glyph_label": "hatched oval / shield or loom-weight",
+      "variants": [
+        {
+          "glyph_name": "G058",
+          "pua_codepoint": "U+F2144",
+          "codepoint_int": 991556,
+          "glyph": "󲅄",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G058.1",
+          "pua_codepoint": "U+F2145",
+          "codepoint_int": 991557,
+          "glyph": "󲅅",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_059",
+      "g_series_key": "G059",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F2146",
+      "glyph": "󲅆",
+      "clay_pua_codepoint": "U+F2147",
+      "clay_glyph": "󲅇",
+      "glyph_label": "crooked staff / hook",
+      "variants": [
+        {
+          "glyph_name": "G059",
+          "pua_codepoint": "U+F2146",
+          "codepoint_int": 991558,
+          "glyph": "󲅆",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G059.1",
+          "pua_codepoint": "U+F2147",
+          "codepoint_int": 991559,
+          "glyph": "󲅇",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_060",
+      "g_series_key": "G060",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F2148",
+      "glyph": "󲅈",
+      "clay_pua_codepoint": "U+F2149",
+      "clay_glyph": "󲅉",
+      "glyph_label": "right-angle crook / carpenter's square",
+      "variants": [
+        {
+          "glyph_name": "G060",
+          "pua_codepoint": "U+F2148",
+          "codepoint_int": 991560,
+          "glyph": "󲅈",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G060.1",
+          "pua_codepoint": "U+F2149",
+          "codepoint_int": 991561,
+          "glyph": "󲅉",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_061",
+      "g_series_key": "G061",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F214A",
+      "glyph": "󲅊",
+      "clay_pua_codepoint": "U+F214B",
+      "clay_glyph": "󲅋",
+      "glyph_label": "zigzag / lightning bolt",
+      "variants": [
+        {
+          "glyph_name": "G061",
+          "pua_codepoint": "U+F214A",
+          "codepoint_int": 991562,
+          "glyph": "󲅊",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G061.1",
+          "pua_codepoint": "U+F214B",
+          "codepoint_int": 991563,
+          "glyph": "󲅋",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_062",
+      "g_series_key": "G062",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F214C",
+      "glyph": "󲅌",
+      "clay_pua_codepoint": "U+F214D",
+      "clay_glyph": "󲅍",
+      "glyph_label": "vertical shaft with dot",
+      "variants": [
+        {
+          "glyph_name": "G062",
+          "pua_codepoint": "U+F214C",
+          "codepoint_int": 991564,
+          "glyph": "󲅌",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G062.1",
+          "pua_codepoint": "U+F214D",
+          "codepoint_int": 991565,
+          "glyph": "󲅍",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_063",
+      "g_series_key": "G063",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F214E",
+      "glyph": "󲅎",
+      "clay_pua_codepoint": "U+F214F",
+      "clay_glyph": "󲅏",
+      "glyph_label": "vertical shaft with central bulge",
+      "variants": [
+        {
+          "glyph_name": "G063",
+          "pua_codepoint": "U+F214E",
+          "codepoint_int": 991566,
+          "glyph": "󲅎",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G063.1",
+          "pua_codepoint": "U+F214F",
+          "codepoint_int": 991567,
+          "glyph": "󲅏",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_064",
+      "g_series_key": "G064",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F2150",
+      "glyph": "󲅐",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "staff with paired central rings",
+      "variants": [
+        {
+          "glyph_name": "G064",
+          "pua_codepoint": "U+F2150",
+          "codepoint_int": 991568,
+          "glyph": "󲅐",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_065",
+      "g_series_key": "G065",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F2151",
+      "glyph": "󲅑",
+      "clay_pua_codepoint": "U+F2152",
+      "clay_glyph": "󲅒",
+      "glyph_label": "vertical rod with top and bottom dots",
+      "variants": [
+        {
+          "glyph_name": "G065",
+          "pua_codepoint": "U+F2151",
+          "codepoint_int": 991569,
+          "glyph": "󲅑",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G065.1",
+          "pua_codepoint": "U+F2152",
+          "codepoint_int": 991570,
+          "glyph": "󲅒",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_066",
+      "g_series_key": "G066",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F2153",
+      "glyph": "󲅓",
+      "clay_pua_codepoint": "U+F2154",
+      "clay_glyph": "󲅔",
+      "glyph_label": "double vertical strokes (stiktogram)",
+      "variants": [
+        {
+          "glyph_name": "G066",
+          "pua_codepoint": "U+F2153",
+          "codepoint_int": 991571,
+          "glyph": "󲅓",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G066.1",
+          "pua_codepoint": "U+F2154",
+          "codepoint_int": 991572,
+          "glyph": "󲅔",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_067",
+      "g_series_key": "G067",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F2155",
+      "glyph": "󲅕",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "triple vertical strokes with bar",
+      "variants": [
+        {
+          "glyph_name": "G067",
+          "pua_codepoint": "U+F2155",
+          "codepoint_int": 991573,
+          "glyph": "󲅕",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_068",
+      "g_series_key": "G068",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F2156",
+      "glyph": "󲅖",
+      "clay_pua_codepoint": "U+F2157",
+      "clay_glyph": "󲅗",
+      "glyph_label": "herringbone / feathered vertical",
+      "variants": [
+        {
+          "glyph_name": "G068",
+          "pua_codepoint": "U+F2156",
+          "codepoint_int": 991574,
+          "glyph": "󲅖",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G068.1",
+          "pua_codepoint": "U+F2157",
+          "codepoint_int": 991575,
+          "glyph": "󲅗",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_069",
+      "g_series_key": "G069",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F2158",
+      "glyph": "󲅘",
+      "clay_pua_codepoint": "U+F2159",
+      "clay_glyph": "󲅙",
+      "glyph_label": "doubled zigzag band",
+      "variants": [
+        {
+          "glyph_name": "G069",
+          "pua_codepoint": "U+F2158",
+          "codepoint_int": 991576,
+          "glyph": "󲅘",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G069.1",
+          "pua_codepoint": "U+F2159",
+          "codepoint_int": 991577,
+          "glyph": "󲅙",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_070",
+      "g_series_key": "G070",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F215A",
+      "glyph": "󲅚",
+      "clay_pua_codepoint": "U+F215B",
+      "clay_glyph": "󲅛",
+      "glyph_label": "knobbed cross",
+      "variants": [
+        {
+          "glyph_name": "G070",
+          "pua_codepoint": "U+F215A",
+          "codepoint_int": 991578,
+          "glyph": "󲅚",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G070.1",
+          "pua_codepoint": "U+F215B",
+          "codepoint_int": 991579,
+          "glyph": "󲅛",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_071",
+      "g_series_key": "G071",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F215C",
+      "glyph": "󲅜",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "triple wavy vertical lines (water)",
+      "variants": [
+        {
+          "glyph_name": "G071",
+          "pua_codepoint": "U+F215C",
+          "codepoint_int": 991580,
+          "glyph": "󲅜",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_072",
+      "g_series_key": "G072",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F215D",
+      "glyph": "󲅝",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "triangle",
+      "variants": [
+        {
+          "glyph_name": "G072",
+          "pua_codepoint": "U+F215D",
+          "codepoint_int": 991581,
+          "glyph": "󲅝",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_073",
+      "g_series_key": "G073",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F215E",
+      "glyph": "󲅞",
+      "clay_pua_codepoint": "U+F215F",
+      "clay_glyph": "󲅟",
+      "glyph_label": "circle / ring",
+      "variants": [
+        {
+          "glyph_name": "G073",
+          "pua_codepoint": "U+F215E",
+          "codepoint_int": 991582,
+          "glyph": "󲅞",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G073.1",
+          "pua_codepoint": "U+F215F",
+          "codepoint_int": 991583,
+          "glyph": "󲅟",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_074",
+      "g_series_key": "G074",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F2160",
+      "glyph": "󲅠",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "dotted circle",
+      "variants": [
+        {
+          "glyph_name": "G074",
+          "pua_codepoint": "U+F2160",
+          "codepoint_int": 991584,
+          "glyph": "󲅠",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_075",
+      "g_series_key": "G075",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F2161",
+      "glyph": "󲅡",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "dotted circle / face-like disc",
+      "variants": [
+        {
+          "glyph_name": "G075",
+          "pua_codepoint": "U+F2161",
+          "codepoint_int": 991585,
+          "glyph": "󲅡",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_076",
+      "g_series_key": "G076",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F2162",
+      "glyph": "󲅢",
+      "clay_pua_codepoint": "U+F2162",
+      "clay_glyph": "󲅢",
+      "glyph_label": "arched dome outline",
+      "variants": [
+        {
+          "glyph_name": "G076.1",
+          "pua_codepoint": "U+F2162",
+          "codepoint_int": 991586,
+          "glyph": "󲅢",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_077",
+      "g_series_key": "G077",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F2163",
+      "glyph": "󲅣",
+      "clay_pua_codepoint": "U+F2164",
+      "clay_glyph": "󲅤",
+      "glyph_label": "trefoil / cluster of three circles",
+      "variants": [
+        {
+          "glyph_name": "G077",
+          "pua_codepoint": "U+F2163",
+          "codepoint_int": 991587,
+          "glyph": "󲅣",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G077.1",
+          "pua_codepoint": "U+F2164",
+          "codepoint_int": 991588,
+          "glyph": "󲅤",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_078",
+      "g_series_key": "G078",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F2165",
+      "glyph": "󲅥",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "looped pin / key",
+      "variants": [
+        {
+          "glyph_name": "G078",
+          "pua_codepoint": "U+F2165",
+          "codepoint_int": 991589,
+          "glyph": "󲅥",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_079",
+      "g_series_key": "G079",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F2166",
+      "glyph": "󲅦",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "stemmed cross / dagger",
+      "variants": [
+        {
+          "glyph_name": "G079",
+          "pua_codepoint": "U+F2166",
+          "codepoint_int": 991590,
+          "glyph": "󲅦",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_080",
+      "g_series_key": "G080",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F2167",
+      "glyph": "󲅧",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "diagonal zigzag / Z-stroke",
+      "variants": [
+        {
+          "glyph_name": "G080",
+          "pua_codepoint": "U+F2167",
+          "codepoint_int": 991591,
+          "glyph": "󲅧",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_081",
+      "g_series_key": "G081",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F2168",
+      "glyph": "󲅨",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "radiate / starred disc",
+      "variants": [
+        {
+          "glyph_name": "G081",
+          "pua_codepoint": "U+F2168",
+          "codepoint_int": 991592,
+          "glyph": "󲅨",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_082",
+      "g_series_key": "G082",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F2169",
+      "glyph": "󲅩",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "barred circle / horizontal oval",
+      "variants": [
+        {
+          "glyph_name": "G082",
+          "pua_codepoint": "U+F2169",
+          "codepoint_int": 991593,
+          "glyph": "󲅩",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_083",
+      "g_series_key": "G083",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F216A",
+      "glyph": "󲅪",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "double-horned / winged motif",
+      "variants": [
+        {
+          "glyph_name": "G083",
+          "pua_codepoint": "U+F216A",
+          "codepoint_int": 991594,
+          "glyph": "󲅪",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_084",
+      "g_series_key": "G084",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F216B",
+      "glyph": "󲅫",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "stemmed chalice / T-cup",
+      "variants": [
+        {
+          "glyph_name": "G084",
+          "pua_codepoint": "U+F216B",
+          "codepoint_int": 991595,
+          "glyph": "󲅫",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_085",
+      "g_series_key": "G085",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F216C",
+      "glyph": "󲅬",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "A-frame / pointed tent",
+      "variants": [
+        {
+          "glyph_name": "G085",
+          "pua_codepoint": "U+F216C",
+          "codepoint_int": 991596,
+          "glyph": "󲅬",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_086",
+      "g_series_key": "G086",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F216D",
+      "glyph": "󲅭",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "inverted-U / arched bag",
+      "variants": [
+        {
+          "glyph_name": "G086",
+          "pua_codepoint": "U+F216D",
+          "codepoint_int": 991597,
+          "glyph": "󲅭",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_087",
+      "g_series_key": "G087",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F216E",
+      "glyph": "󲅮",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "looped ribbon / R-scroll",
+      "variants": [
+        {
+          "glyph_name": "G087",
+          "pua_codepoint": "U+F216E",
+          "codepoint_int": 991598,
+          "glyph": "󲅮",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_088",
+      "g_series_key": "G088",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F216F",
+      "glyph": "󲅯",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "curved horn / ladle",
+      "variants": [
+        {
+          "glyph_name": "G088",
+          "pua_codepoint": "U+F216F",
+          "codepoint_int": 991599,
+          "glyph": "󲅯",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_089",
+      "g_series_key": "G089",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F2170",
+      "glyph": "󲅰",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "crossed diagonal strokes",
+      "variants": [
+        {
+          "glyph_name": "G089",
+          "pua_codepoint": "U+F2170",
+          "codepoint_int": 991600,
+          "glyph": "󲅰",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_090",
+      "g_series_key": "G090",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F2171",
+      "glyph": "󲅱",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "six-pointed asterisk / star",
+      "variants": [
+        {
+          "glyph_name": "G090",
+          "pua_codepoint": "U+F2171",
+          "codepoint_int": 991601,
+          "glyph": "󲅱",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_091",
+      "g_series_key": "G091",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F2172",
+      "glyph": "󲅲",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "triple-peaked zigzag / waves",
+      "variants": [
+        {
+          "glyph_name": "G091",
+          "pua_codepoint": "U+F2172",
+          "codepoint_int": 991602,
+          "glyph": "󲅲",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_092",
+      "g_series_key": "G092",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F2173",
+      "glyph": "󲅳",
+      "clay_pua_codepoint": "U+F2174",
+      "clay_glyph": "󲅴",
+      "glyph_label": "paired lobes on a stem",
+      "variants": [
+        {
+          "glyph_name": "G092",
+          "pua_codepoint": "U+F2173",
+          "codepoint_int": 991603,
+          "glyph": "󲅳",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G092.1",
+          "pua_codepoint": "U+F2174",
+          "codepoint_int": 991604,
+          "glyph": "󲅴",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_093",
+      "g_series_key": "G093",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F2175",
+      "glyph": "󲅵",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "tall narrow arch",
+      "variants": [
+        {
+          "glyph_name": "G093",
+          "pua_codepoint": "U+F2175",
+          "codepoint_int": 991605,
+          "glyph": "󲅵",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_094",
+      "g_series_key": "G094",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F2176",
+      "glyph": "󲅶",
+      "clay_pua_codepoint": "U+F2177",
+      "clay_glyph": "󲅷",
+      "glyph_label": "barred arch",
+      "variants": [
+        {
+          "glyph_name": "G094",
+          "pua_codepoint": "U+F2176",
+          "codepoint_int": 991606,
+          "glyph": "󲅶",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G094.1",
+          "pua_codepoint": "U+F2177",
+          "codepoint_int": 991607,
+          "glyph": "󲅷",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_095",
+      "g_series_key": "G095",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F2178",
+      "glyph": "󲅸",
+      "clay_pua_codepoint": "U+F2178",
+      "clay_glyph": "󲅸",
+      "glyph_label": "hooked curl",
+      "variants": [
+        {
+          "glyph_name": "G095.1",
+          "pua_codepoint": "U+F2178",
+          "codepoint_int": 991608,
+          "glyph": "󲅸",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_096",
+      "g_series_key": "G096",
+      "sign_class": "syllabogram",
+      "pua_codepoint": "U+F2179",
+      "glyph": "󲅹",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "stemmed trefoil / small plant",
+      "variants": [
+        {
+          "glyph_name": "G096",
+          "pua_codepoint": "U+F2179",
+          "codepoint_int": 991609,
+          "glyph": "󲅹",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_151",
+      "g_series_key": "G151",
+      "sign_class": "logogram",
+      "pua_codepoint": "U+F217A",
+      "glyph": "󲅺",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "horned quadruped head logogram (CHIC *151)",
+      "variants": [
+        {
+          "glyph_name": "G151",
+          "pua_codepoint": "U+F217A",
+          "codepoint_int": 991610,
+          "glyph": "󲅺",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_152",
+      "g_series_key": "G152",
+      "sign_class": "logogram",
+      "pua_codepoint": "U+F217B",
+      "glyph": "󲅻",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "ovoid / animal head logogram (CHIC *152)",
+      "variants": [
+        {
+          "glyph_name": "G152",
+          "pua_codepoint": "U+F217B",
+          "codepoint_int": 991611,
+          "glyph": "󲅻",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_153",
+      "g_series_key": "G153",
+      "sign_class": "logogram",
+      "pua_codepoint": "U+F217C",
+      "glyph": "󲅼",
+      "clay_pua_codepoint": "U+F217D",
+      "clay_glyph": "󲅽",
+      "glyph_label": "grain / wheat logogram (GRA, CHIC *153)",
+      "variants": [
+        {
+          "glyph_name": "G153",
+          "pua_codepoint": "U+F217C",
+          "codepoint_int": 991612,
+          "glyph": "󲅼",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G153.1",
+          "pua_codepoint": "U+F217D",
+          "codepoint_int": 991613,
+          "glyph": "󲅽",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_154",
+      "g_series_key": "G154",
+      "sign_class": "logogram",
+      "pua_codepoint": "U+F217E",
+      "glyph": "󲅾",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "olive / fruit cluster logogram (CHIC *154)",
+      "variants": [
+        {
+          "glyph_name": "G154",
+          "pua_codepoint": "U+F217E",
+          "codepoint_int": 991614,
+          "glyph": "󲅾",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_155",
+      "g_series_key": "G155",
+      "sign_class": "logogram",
+      "pua_codepoint": "U+F217F",
+      "glyph": "󲅿",
+      "clay_pua_codepoint": "U+F2180",
+      "clay_glyph": "󲆀",
+      "glyph_label": "fig branch logogram (FIC, CHIC *155)",
+      "variants": [
+        {
+          "glyph_name": "G155",
+          "pua_codepoint": "U+F217F",
+          "codepoint_int": 991615,
+          "glyph": "󲅿",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G155.1",
+          "pua_codepoint": "U+F2180",
+          "codepoint_int": 991616,
+          "glyph": "󲆀",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_156",
+      "g_series_key": "G156",
+      "sign_class": "logogram",
+      "pua_codepoint": "U+F2181",
+      "glyph": "󲆁",
+      "clay_pua_codepoint": "U+F2182",
+      "clay_glyph": "󲆂",
+      "glyph_label": "wine logogram (VIN, CHIC *156)",
+      "variants": [
+        {
+          "glyph_name": "G156",
+          "pua_codepoint": "U+F2181",
+          "codepoint_int": 991617,
+          "glyph": "󲆁",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G156.1",
+          "pua_codepoint": "U+F2182",
+          "codepoint_int": 991618,
+          "glyph": "󲆂",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_157",
+      "g_series_key": "G157",
+      "sign_class": "logogram",
+      "pua_codepoint": "U+F2183",
+      "glyph": "󲆃",
+      "clay_pua_codepoint": "U+F2183",
+      "clay_glyph": "󲆃",
+      "glyph_label": "vessel / jar with neck logogram (CHIC *157)",
+      "variants": [
+        {
+          "glyph_name": "G157.1",
+          "pua_codepoint": "U+F2183",
+          "codepoint_int": 991619,
+          "glyph": "󲆃",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_158",
+      "g_series_key": "G158",
+      "sign_class": "logogram",
+      "pua_codepoint": "U+F2184",
+      "glyph": "󲆄",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "saffron / crocus spray logogram (CHIC *158)",
+      "variants": [
+        {
+          "glyph_name": "G158",
+          "pua_codepoint": "U+F2184",
+          "codepoint_int": 991620,
+          "glyph": "󲆄",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_159",
+      "g_series_key": "G159",
+      "sign_class": "logogram",
+      "pua_codepoint": "U+F2185",
+      "glyph": "󲆅",
+      "clay_pua_codepoint": "U+F2186",
+      "clay_glyph": "󲆆",
+      "glyph_label": "barley / grain stalk logogram (HORD, CHIC *159)",
+      "variants": [
+        {
+          "glyph_name": "G159",
+          "pua_codepoint": "U+F2185",
+          "codepoint_int": 991621,
+          "glyph": "󲆅",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G159.1",
+          "pua_codepoint": "U+F2186",
+          "codepoint_int": 991622,
+          "glyph": "󲆆",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_160",
+      "g_series_key": "G160",
+      "sign_class": "logogram",
+      "pua_codepoint": "U+F2187",
+      "glyph": "󲆇",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "logogram *160",
+      "variants": [
+        {
+          "glyph_name": "G160",
+          "pua_codepoint": "U+F2187",
+          "codepoint_int": 991623,
+          "glyph": "󲆇",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_161",
+      "g_series_key": "G161",
+      "sign_class": "logogram",
+      "pua_codepoint": "U+F2188",
+      "glyph": "󲆈",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "logogram *161",
+      "variants": [
+        {
+          "glyph_name": "G161",
+          "pua_codepoint": "U+F2188",
+          "codepoint_int": 991624,
+          "glyph": "󲆈",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_162",
+      "g_series_key": "G162",
+      "sign_class": "logogram",
+      "pua_codepoint": "U+F2189",
+      "glyph": "󲆉",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "logogram *162",
+      "variants": [
+        {
+          "glyph_name": "G162",
+          "pua_codepoint": "U+F2189",
+          "codepoint_int": 991625,
+          "glyph": "󲆉",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_163",
+      "g_series_key": "G163",
+      "sign_class": "logogram",
+      "pua_codepoint": "U+F218A",
+      "glyph": "󲆊",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "logogram *163",
+      "variants": [
+        {
+          "glyph_name": "G163",
+          "pua_codepoint": "U+F218A",
+          "codepoint_int": 991626,
+          "glyph": "󲆊",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_164",
+      "g_series_key": "G164",
+      "sign_class": "logogram",
+      "pua_codepoint": "U+F218B",
+      "glyph": "󲆋",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "logogram *164",
+      "variants": [
+        {
+          "glyph_name": "G164",
+          "pua_codepoint": "U+F218B",
+          "codepoint_int": 991627,
+          "glyph": "󲆋",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_165",
+      "g_series_key": "G165",
+      "sign_class": "logogram",
+      "pua_codepoint": "U+F218C",
+      "glyph": "󲆌",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "logogram *165",
+      "variants": [
+        {
+          "glyph_name": "G165",
+          "pua_codepoint": "U+F218C",
+          "codepoint_int": 991628,
+          "glyph": "󲆌",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_166",
+      "g_series_key": "G166",
+      "sign_class": "logogram",
+      "pua_codepoint": "U+F218D",
+      "glyph": "󲆍",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "logogram *166",
+      "variants": [
+        {
+          "glyph_name": "G166",
+          "pua_codepoint": "U+F218D",
+          "codepoint_int": 991629,
+          "glyph": "󲆍",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_167",
+      "g_series_key": "G167",
+      "sign_class": "logogram",
+      "pua_codepoint": "U+F218E",
+      "glyph": "󲆎",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "logogram *167",
+      "variants": [
+        {
+          "glyph_name": "G167",
+          "pua_codepoint": "U+F218E",
+          "codepoint_int": 991630,
+          "glyph": "󲆎",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_168",
+      "g_series_key": "G168",
+      "sign_class": "logogram",
+      "pua_codepoint": "U+F218F",
+      "glyph": "󲆏",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "logogram *168",
+      "variants": [
+        {
+          "glyph_name": "G168",
+          "pua_codepoint": "U+F218F",
+          "codepoint_int": 991631,
+          "glyph": "󲆏",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_169",
+      "g_series_key": "G169",
+      "sign_class": "logogram",
+      "pua_codepoint": "U+F2190",
+      "glyph": "󲆐",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "logogram *169",
+      "variants": [
+        {
+          "glyph_name": "G169",
+          "pua_codepoint": "U+F2190",
+          "codepoint_int": 991632,
+          "glyph": "󲆐",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_170",
+      "g_series_key": "G170",
+      "sign_class": "logogram",
+      "pua_codepoint": "U+F2191",
+      "glyph": "󲆑",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "logogram *170",
+      "variants": [
+        {
+          "glyph_name": "G170",
+          "pua_codepoint": "U+F2191",
+          "codepoint_int": 991633,
+          "glyph": "󲆑",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_171",
+      "g_series_key": "G171",
+      "sign_class": "logogram",
+      "pua_codepoint": "U+F2192",
+      "glyph": "󲆒",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "logogram *171",
+      "variants": [
+        {
+          "glyph_name": "G171",
+          "pua_codepoint": "U+F2192",
+          "codepoint_int": 991634,
+          "glyph": "󲆒",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_172",
+      "g_series_key": "G172",
+      "sign_class": "logogram",
+      "pua_codepoint": "U+F2193",
+      "glyph": "󲆓",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "logogram *172",
+      "variants": [
+        {
+          "glyph_name": "G172",
+          "pua_codepoint": "U+F2193",
+          "codepoint_int": 991635,
+          "glyph": "󲆓",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_173",
+      "g_series_key": "G173",
+      "sign_class": "logogram",
+      "pua_codepoint": "U+F2194",
+      "glyph": "󲆔",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "logogram *173",
+      "variants": [
+        {
+          "glyph_name": "G173",
+          "pua_codepoint": "U+F2194",
+          "codepoint_int": 991636,
+          "glyph": "󲆔",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_174",
+      "g_series_key": "G174",
+      "sign_class": "logogram",
+      "pua_codepoint": "U+F2195",
+      "glyph": "󲆕",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "logogram *174",
+      "variants": [
+        {
+          "glyph_name": "G174",
+          "pua_codepoint": "U+F2195",
+          "codepoint_int": 991637,
+          "glyph": "󲆕",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_175",
+      "g_series_key": "G175",
+      "sign_class": "logogram",
+      "pua_codepoint": "U+F2196",
+      "glyph": "󲆖",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "double-axe logogram (CHIC *175)",
+      "variants": [
+        {
+          "glyph_name": "G175",
+          "pua_codepoint": "U+F2196",
+          "codepoint_int": 991638,
+          "glyph": "󲆖",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_176",
+      "g_series_key": "G176",
+      "sign_class": "logogram",
+      "pua_codepoint": "U+F2197",
+      "glyph": "󲆗",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "logogram *176",
+      "variants": [
+        {
+          "glyph_name": "G176",
+          "pua_codepoint": "U+F2197",
+          "codepoint_int": 991639,
+          "glyph": "󲆗",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_177",
+      "g_series_key": "G177",
+      "sign_class": "logogram",
+      "pua_codepoint": "U+F2198",
+      "glyph": "󲆘",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "logogram *177",
+      "variants": [
+        {
+          "glyph_name": "G177",
+          "pua_codepoint": "U+F2198",
+          "codepoint_int": 991640,
+          "glyph": "󲆘",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_178",
+      "g_series_key": "G178",
+      "sign_class": "logogram",
+      "pua_codepoint": "U+F2199",
+      "glyph": "󲆙",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "logogram *178",
+      "variants": [
+        {
+          "glyph_name": "G178",
+          "pua_codepoint": "U+F2199",
+          "codepoint_int": 991641,
+          "glyph": "󲆙",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_179",
+      "g_series_key": "G179",
+      "sign_class": "logogram",
+      "pua_codepoint": "U+F219A",
+      "glyph": "󲆚",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "logogram *179",
+      "variants": [
+        {
+          "glyph_name": "G179",
+          "pua_codepoint": "U+F219A",
+          "codepoint_int": 991642,
+          "glyph": "󲆚",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_180",
+      "g_series_key": "G180",
+      "sign_class": "logogram",
+      "pua_codepoint": "U+F219B",
+      "glyph": "󲆛",
+      "clay_pua_codepoint": "U+F219C",
+      "clay_glyph": "󲆜",
+      "glyph_label": "logogram *180",
+      "variants": [
+        {
+          "glyph_name": "G180",
+          "pua_codepoint": "U+F219B",
+          "codepoint_int": 991643,
+          "glyph": "󲆛",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G180.1",
+          "pua_codepoint": "U+F219C",
+          "codepoint_int": 991644,
+          "glyph": "󲆜",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_181",
+      "g_series_key": "G181",
+      "sign_class": "logogram",
+      "pua_codepoint": "U+F219D",
+      "glyph": "󲆝",
+      "clay_pua_codepoint": "U+F219D",
+      "clay_glyph": "󲆝",
+      "glyph_label": "logogram *181",
+      "variants": [
+        {
+          "glyph_name": "G181.1",
+          "pua_codepoint": "U+F219D",
+          "codepoint_int": 991645,
+          "glyph": "󲆝",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_182",
+      "g_series_key": "G182",
+      "sign_class": "logogram",
+      "pua_codepoint": "U+F219E",
+      "glyph": "󲆞",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "logogram *182",
+      "variants": [
+        {
+          "glyph_name": "G182",
+          "pua_codepoint": "U+F219E",
+          "codepoint_int": 991646,
+          "glyph": "󲆞",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_301",
+      "g_series_key": "G301",
+      "sign_class": "klasmatogram_fraction",
+      "pua_codepoint": "U+F219F",
+      "glyph": "󲆟",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "CHIC G301 (klasmatogram_fraction)",
+      "variants": [
+        {
+          "glyph_name": "G301",
+          "pua_codepoint": "U+F219F",
+          "codepoint_int": 991647,
+          "glyph": "󲆟",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_302",
+      "g_series_key": "G302",
+      "sign_class": "klasmatogram_fraction",
+      "pua_codepoint": "U+F21A0",
+      "glyph": "󲆠",
+      "clay_pua_codepoint": "U+F21A1",
+      "clay_glyph": "󲆡",
+      "glyph_label": "CHIC G302 (klasmatogram_fraction)",
+      "variants": [
+        {
+          "glyph_name": "G302",
+          "pua_codepoint": "U+F21A0",
+          "codepoint_int": 991648,
+          "glyph": "󲆠",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G302.1",
+          "pua_codepoint": "U+F21A1",
+          "codepoint_int": 991649,
+          "glyph": "󲆡",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_303",
+      "g_series_key": "G303",
+      "sign_class": "klasmatogram_fraction",
+      "pua_codepoint": "U+F21A2",
+      "glyph": "󲆢",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "CHIC G303 (klasmatogram_fraction)",
+      "variants": [
+        {
+          "glyph_name": "G303",
+          "pua_codepoint": "U+F21A2",
+          "codepoint_int": 991650,
+          "glyph": "󲆢",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_304",
+      "g_series_key": "G304",
+      "sign_class": "klasmatogram_fraction",
+      "pua_codepoint": "U+F21A3",
+      "glyph": "󲆣",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "CHIC G304 (klasmatogram_fraction)",
+      "variants": [
+        {
+          "glyph_name": "G304",
+          "pua_codepoint": "U+F21A3",
+          "codepoint_int": 991651,
+          "glyph": "󲆣",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_305",
+      "g_series_key": "G305",
+      "sign_class": "klasmatogram_fraction",
+      "pua_codepoint": "U+F21A4",
+      "glyph": "󲆤",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "CHIC G305 (klasmatogram_fraction)",
+      "variants": [
+        {
+          "glyph_name": "G305",
+          "pua_codepoint": "U+F21A4",
+          "codepoint_int": 991652,
+          "glyph": "󲆤",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_306",
+      "g_series_key": "G306",
+      "sign_class": "klasmatogram_fraction",
+      "pua_codepoint": "U+F21A5",
+      "glyph": "󲆥",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "CHIC G306 (klasmatogram_fraction)",
+      "variants": [
+        {
+          "glyph_name": "G306",
+          "pua_codepoint": "U+F21A5",
+          "codepoint_int": 991653,
+          "glyph": "󲆥",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_307",
+      "g_series_key": "G307",
+      "sign_class": "klasmatogram_fraction",
+      "pua_codepoint": "U+F21A6",
+      "glyph": "󲆦",
+      "clay_pua_codepoint": "U+F21A7",
+      "clay_glyph": "󲆧",
+      "glyph_label": "CHIC G307 (klasmatogram_fraction)",
+      "variants": [
+        {
+          "glyph_name": "G307",
+          "pua_codepoint": "U+F21A6",
+          "codepoint_int": 991654,
+          "glyph": "󲆦",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G307.1",
+          "pua_codepoint": "U+F21A7",
+          "codepoint_int": 991655,
+          "glyph": "󲆧",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_308",
+      "g_series_key": "G308",
+      "sign_class": "klasmatogram_fraction",
+      "pua_codepoint": "U+F21A8",
+      "glyph": "󲆨",
+      "clay_pua_codepoint": "U+F21A8",
+      "clay_glyph": "󲆨",
+      "glyph_label": "CHIC G308 (klasmatogram_fraction)",
+      "variants": [
+        {
+          "glyph_name": "G308.1",
+          "pua_codepoint": "U+F21A8",
+          "codepoint_int": 991656,
+          "glyph": "󲆨",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_309",
+      "g_series_key": "G309",
+      "sign_class": "klasmatogram_fraction",
+      "pua_codepoint": "U+F21A9",
+      "glyph": "󲆩",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "CHIC G309 (klasmatogram_fraction)",
+      "variants": [
+        {
+          "glyph_name": "G309",
+          "pua_codepoint": "U+F21A9",
+          "codepoint_int": 991657,
+          "glyph": "󲆩",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_401",
+      "g_series_key": "G401",
+      "sign_class": "arithmogram_or_ligature",
+      "pua_codepoint": "U+F21AA",
+      "glyph": "󲆪",
+      "clay_pua_codepoint": "U+F21AB",
+      "clay_glyph": "󲆫",
+      "glyph_label": "CHIC G401 (arithmogram_or_ligature)",
+      "variants": [
+        {
+          "glyph_name": "G401",
+          "pua_codepoint": "U+F21AA",
+          "codepoint_int": 991658,
+          "glyph": "󲆪",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G401.1",
+          "pua_codepoint": "U+F21AB",
+          "codepoint_int": 991659,
+          "glyph": "󲆫",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_402",
+      "g_series_key": "G402",
+      "sign_class": "arithmogram_or_ligature",
+      "pua_codepoint": "U+F21AC",
+      "glyph": "󲆬",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "CHIC G402 (arithmogram_or_ligature)",
+      "variants": [
+        {
+          "glyph_name": "G402",
+          "pua_codepoint": "U+F21AC",
+          "codepoint_int": 991660,
+          "glyph": "󲆬",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_403",
+      "g_series_key": "G403",
+      "sign_class": "arithmogram_or_ligature",
+      "pua_codepoint": "U+F21AD",
+      "glyph": "󲆭",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "CHIC G403 (arithmogram_or_ligature)",
+      "variants": [
+        {
+          "glyph_name": "G403",
+          "pua_codepoint": "U+F21AD",
+          "codepoint_int": 991661,
+          "glyph": "󲆭",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_404",
+      "g_series_key": "G404",
+      "sign_class": "arithmogram_or_ligature",
+      "pua_codepoint": "U+F21AE",
+      "glyph": "󲆮",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "CHIC G404 (arithmogram_or_ligature)",
+      "variants": [
+        {
+          "glyph_name": "G404",
+          "pua_codepoint": "U+F21AE",
+          "codepoint_int": 991662,
+          "glyph": "󲆮",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_405",
+      "g_series_key": "G405",
+      "sign_class": "arithmogram_or_ligature",
+      "pua_codepoint": "U+F21AF",
+      "glyph": "󲆯",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "CHIC G405 (arithmogram_or_ligature)",
+      "variants": [
+        {
+          "glyph_name": "G405",
+          "pua_codepoint": "U+F21AF",
+          "codepoint_int": 991663,
+          "glyph": "󲆯",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_501",
+      "g_series_key": "G501",
+      "sign_class": "arithmogram_or_ligature",
+      "pua_codepoint": "U+F21B0",
+      "glyph": "󲆰",
+      "clay_pua_codepoint": "U+F21B1",
+      "clay_glyph": "󲆱",
+      "glyph_label": "CHIC G501 (arithmogram_or_ligature)",
+      "variants": [
+        {
+          "glyph_name": "G501",
+          "pua_codepoint": "U+F21B0",
+          "codepoint_int": 991664,
+          "glyph": "󲆰",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G501.1",
+          "pua_codepoint": "U+F21B1",
+          "codepoint_int": 991665,
+          "glyph": "󲆱",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_502",
+      "g_series_key": "G502",
+      "sign_class": "arithmogram_or_ligature",
+      "pua_codepoint": "U+F21B2",
+      "glyph": "󲆲",
+      "clay_pua_codepoint": "U+F21B3",
+      "clay_glyph": "󲆳",
+      "glyph_label": "CHIC G502 (arithmogram_or_ligature)",
+      "variants": [
+        {
+          "glyph_name": "G502",
+          "pua_codepoint": "U+F21B2",
+          "codepoint_int": 991666,
+          "glyph": "󲆲",
+          "variant_medium": "seal_canonical"
+        },
+        {
+          "glyph_name": "G502.1",
+          "pua_codepoint": "U+F21B3",
+          "codepoint_int": 991667,
+          "glyph": "󲆳",
+          "variant_medium": "incised_clay"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_601",
+      "g_series_key": "G601",
+      "sign_class": "stiktogram_or_other",
+      "pua_codepoint": "U+F21B4",
+      "glyph": "󲆴",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "CHIC G601 (stiktogram_or_other)",
+      "variants": [
+        {
+          "glyph_name": "G601",
+          "pua_codepoint": "U+F21B4",
+          "codepoint_int": 991668,
+          "glyph": "󲆴",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_602",
+      "g_series_key": "G602",
+      "sign_class": "stiktogram_or_other",
+      "pua_codepoint": "U+F21B5",
+      "glyph": "󲆵",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "CHIC G602 (stiktogram_or_other)",
+      "variants": [
+        {
+          "glyph_name": "G602",
+          "pua_codepoint": "U+F21B5",
+          "codepoint_int": 991669,
+          "glyph": "󲆵",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_603",
+      "g_series_key": "G603",
+      "sign_class": "stiktogram_or_other",
+      "pua_codepoint": "U+F21B6",
+      "glyph": "󲆶",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "CHIC G603 (stiktogram_or_other)",
+      "variants": [
+        {
+          "glyph_name": "G603",
+          "pua_codepoint": "U+F21B6",
+          "codepoint_int": 991670,
+          "glyph": "󲆶",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    },
+    {
+      "ch_sign": "CH_604",
+      "g_series_key": "G604",
+      "sign_class": "stiktogram_or_other",
+      "pua_codepoint": "U+F21B7",
+      "glyph": "󲆷",
+      "clay_pua_codepoint": null,
+      "clay_glyph": null,
+      "glyph_label": "CHIC G604 (stiktogram_or_other)",
+      "variants": [
+        {
+          "glyph_name": "G604",
+          "pua_codepoint": "U+F21B7",
+          "codepoint_int": 991671,
+          "glyph": "󲆷",
+          "variant_medium": "seal_canonical"
+        }
+      ],
+      "source": "CretanHieroglyphs.ttf G-series cmap (Olivier & Godart 1996 CHIC numbering)",
+      "status": "verified_g_series"
+    }
+  ],
+  "limitations": [
+    "CHIC *159bis lacks a dedicated G159bis codepoint in CretanHieroglyphs.ttf and falls back to G159.",
+    "Earlier 20-entry map accidentally used Evans E-series offsets (0xF2000+N); migrated cleanly to true CHIC G-series."
+  ],
+  "font_source": "CretanHieroglyphs.ttf (George Douros Unicode Fonts for Ancient Scripts; non-commercial font binary not redistributed in this repository)"
+}

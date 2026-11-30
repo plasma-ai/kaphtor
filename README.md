@@ -6,7 +6,7 @@
 <p align="center">
   <a href="wiki/linear-a/inscriptions/_index.md"><img alt="corpus: 1,719 records" src="https://img.shields.io/badge/corpus-1,719%20records-e8d9bd?style=flat-square&labelColor=0b0a08"></a>
   <a href="wiki/linear-a/inscriptions/_index.md"><img alt="translations: 530" src="https://img.shields.io/badge/translations-530-e8d9bd?style=flat-square&labelColor=0b0a08"></a>
-  <a href="wiki/linear-a/words/_index.md"><img alt="lexicon: 736 entries" src="https://img.shields.io/badge/lexicon-736%20entries-e8d9bd?style=flat-square&labelColor=0b0a08"></a>
+  <a href="wiki/linear-a/words/_index.md"><img alt="lexicon: 737 entries" src="https://img.shields.io/badge/lexicon-737%20entries-e8d9bd?style=flat-square&labelColor=0b0a08"></a>
   <a href="wiki/linear-a/words/_index.md"><img alt="names: 384" src="https://img.shields.io/badge/names-384-e8d9bd?style=flat-square&labelColor=0b0a08"></a>
   <a href="wiki/semitic-roots/_index.md"><img alt="Semitic roots: 5,189" src="https://img.shields.io/badge/Semitic%20roots-5,189-e8d9bd?style=flat-square&labelColor=0b0a08"></a>
   <a href="wiki/linear-a/signs/_index.md"><img alt="sign values: 42" src="https://img.shields.io/badge/sign%20values-42-e8d9bd?style=flat-square&labelColor=0b0a08"></a>

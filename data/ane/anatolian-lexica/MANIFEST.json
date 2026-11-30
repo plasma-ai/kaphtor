@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "corpus_id": "anatolian-lexica",
+  "license": "CC BY 4.0",
+  "policy": {
+    "merge_into_linear_a": false,
+    "promotion_allowed": false,
+    "scope": "Open CC BY 4.0 comparative Anatolian lexical datasets: IE-CoR v1.1 Anatolian core vocabulary (79 Luvian + 137 Hittite forms with cognate sets, etymological justifications, and loan flags) and Molina & Uvarova (2026) Emotion Vocabulary in Anatolian Languages (72 etymological entries across Luwian, Hittite, Palaic, Lydian, Lycian A/B, and Carian). Never merged into Linear A data."
+  },
+  "records": 288,
+  "summary": {
+    "iecor": {
+      "total_forms": 216,
+      "by_language": {
+        "Hittite": 137,
+        "Luvian": 79
+      },
+      "luwian_varieties": {
+        "both_cl_hl": 1,
+        "cuneiform_luwian": 64,
+        "hieroglyphic_luwian": 14
+      },
+      "distinct_concepts": 142,
+      "loan_flagged": 3
+    },
+    "emotions": {
+      "total_entries": 72,
+      "with_luwian": 44,
+      "with_hittite": 65,
+      "domain_counts": {
+        "anger": 8,
+        "comfort": 8,
+        "desire": 4,
+        "distress": 8,
+        "distress / respect": 1,
+        "enmity": 17,
+        "fear": 8,
+        "joy": 3,
+        "love": 9,
+        "mercy": 6
+      }
+    }
+  },
+  "files": {
+    "iecor_anatolian.json": {
+      "sha256": "1798ac7f92552f8ff8b7b6da0d00f97e1f6018704489a150cf1a6c8888a789f2",
+      "bytes": 274536,
+      "records": 216
+    },
+    "anatolian_emotions.json": {
+      "sha256": "0942af24376911485369fc9b765875c78110e014dda49076fa71a828b979ccfa",
+      "bytes": 57251,
+      "records": 72
+    }
+  },
+  "works": {
+    "IE-CoR v1.1": "Heggarty, Paul; Anderson, Cormac; Scarborough, Matthew et al., Indo-European Cognate Relationships (IE-CoR), v1.1, Max Planck Institute for Evolutionary Anthropology / Lexibank, https://github.com/lexibank/iecor (CC BY 4.0).",
+    "Molina & Uvarova 2026": "Molina, Maria; Uvarova, Maria, Emotion Vocabulary in Anatolian Languages, Journal of Open Humanities Data / Zenodo, 2026, doi:10.5281/zenodo.19477826 (CC BY 4.0)."
+  }
+}

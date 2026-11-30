@@ -48,12 +48,13 @@ KN Zf 13, signs 9–11. PA-JA writes the diphthong bay-, as PA-JA-RE Payare writ
 | Language | Comparison |
 |---|---|
 | Ugaritic | bt (II), pl. bhtm 'house' (DULAT 243–247) |
+| Moabite | byt, with the y written, in bbyth 'in his house' (Mesha 25), beside bt (Mesha 23) |
 | Hebrew | bayit 'house' (HALOT 124) |
 | Akkadian | bītu 'house' |
 
 ### Source
 
-di Mino; DULAT; HALOT; Hoch 1994; GlOS
+di Mino; DULAT; HALOT; Hoch 1994; GlOS; Compston 1919
 
 ## Attestations
 

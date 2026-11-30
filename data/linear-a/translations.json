@@ -1551,9 +1551,10 @@
         },
         {
           "linear_a": "SA-RU",
-          "reading": "šarru",
-          "gloss": "king, prince; rival 'barley'",
-          "confidence": "CANDIDATE"
+          "reading": "śaʿru",
+          "gloss": "barley",
+          "confidence": "CANDIDATE",
+          "note": "Rival: šarru 'king'."
         },
         {
           "linear_a": "KU-NI-SU",
@@ -1574,7 +1575,7 @@
           "confidence": "CANDIDATE"
         }
       ],
-      "translation": "Settlement(s): grain. Blood (ritual category) 10, count/reckoning 10, king/royal establishment 20, emmer 10, nobles/council 10, parched grain 7.",
+      "translation": "Settlement(s): grain. Blood (ritual category) 10, count/reckoning 10, barley 20, emmer 10, nobles/council 10, parched grain 7.",
       "confidence": "CANDIDATE",
       "notes": "Context: Grain allocation—administrative tablet with GRA ideogram and commodity distributions. DA-ME is read damʿu, the sanctuary's share of the produce (Hebrew demaʿ, Exod 22:28), a recurring quantified due; rivals damu 'blood', dimtu 'district', Aramaic dmy 'value'. KU-NI-SU is kunīšu 'emmer', an Akkadian loan (Nuzi ku-ni-šu, CAD K 537). With QE-RA₂-U /qelwu/ 'parched grain' it is one of two grain products in the set.",
       "source": {
@@ -1806,9 +1807,10 @@
         },
         {
           "linear_a": "SA-RU",
-          "reading": "šarru",
-          "gloss": "king, prince; rival 'barley'",
-          "confidence": "CANDIDATE"
+          "reading": "śaʿru",
+          "gloss": "barley",
+          "confidence": "CANDIDATE",
+          "note": "Rival: šarru 'king'."
         },
         {
           "linear_a": "DI-DE-RU",
@@ -1843,7 +1845,7 @@
           "note": "√q-l-w with RA₂=/la/: stands in the slot of QE-RA₂-U qelwu 'parched grain' in the HT95a/b set. Rival: Ugaritic qrwn 'offering' (DULAT 703; disputed as a PN)."
         }
       ],
-      "translation": "Section 1—Agaru: emmer, GRA+K+L: 20; king/royal establishment: 20; nobles/council: 20; parched grain: 10. Section 2—Rations: blood (ritual category), GRA+B: 20; count/reckoning: 20.",
+      "translation": "Section 1—Agaru: emmer, GRA+K+L: 20; barley: 20; nobles/council: 20; parched grain: 10. Section 2—Rations: blood (ritual category), GRA+B: 20; count/reckoning: 20.",
       "confidence": "CANDIDATE",
       "notes": "Context: Two-section Haghia Triada allocation ledger, Casa Room 7. The preserved integer entries sum to 110; the GRA+K+L and GRA+B ligatures carry metrological riders and are not securely distinct grain species. DA-ME is read damʿu, the sanctuary's share of the produce (Hebrew demaʿ, Exod 22:28), a recurring quantified due; rivals damu 'blood', dimtu 'district' and Imperial Aramaic dmy nksyʾ 'the value of the property' (TAD B2.6 R.14), a later comparison. QA-RA₂-WA is read qalwa 'parched grain' (√q-l-w): it closes the HT95a/b set where QE-RA₂-U qelwu stands; rivals Ugaritic qrwn 'offering' and Linear B qa-ra₂-wo, a personal name. KU-NI-SU is kunīšu 'emmer', an Akkadian loan (Nuzi ku-ni-šu, CAD K 537), with the grain sign on its line. HT86b is an erased draft of the opening lines, not an independent witness.",
       "source": {
@@ -1879,12 +1881,13 @@
         },
         {
           "linear_a": "SA-RU",
-          "reading": "šarru",
-          "gloss": "king, prince; rival 'barley'",
-          "confidence": "CANDIDATE"
+          "reading": "śaʿru",
+          "gloss": "barley",
+          "confidence": "CANDIDATE",
+          "note": "Rival: šarru 'king'."
         }
       ],
-      "translation": "[Erased draft of HT86a lines 1–3:] Agaru: emmer, GRA+K+L: 20; king/royal establishment: 20; DI-DE[…].",
+      "translation": "[Erased draft of HT86a lines 1–3:] Agaru: emmer, GRA+K+L: 20; barley: 20; DI-DE[…].",
       "confidence": "CANDIDATE",
       "notes": "Side b is an erased first text: GORILA I 135 sets every line in erasure brackets, 'texte actuel sur premier palimpseste'. It repeats HT86a lines 1–3 (A-KA-RU · KU-NI-SU GRA+K+L 20, SA-RU 20, DI-DE-RU 20) and is not an independent witness. DI-DE is the start of side a's DI-DE-RU; the erased text ends there.",
       "source": {
@@ -2458,9 +2461,10 @@
         },
         {
           "linear_a": "SA-RU",
-          "reading": "šarru",
-          "gloss": "king, prince; rival 'barley'",
-          "confidence": "CANDIDATE"
+          "reading": "śaʿru",
+          "gloss": "barley",
+          "confidence": "CANDIDATE",
+          "note": "Rival: šarru 'king'."
         },
         {
           "linear_a": "DA-ME",
@@ -2494,7 +2498,7 @@
           "confidence": "CANDIDATE"
         }
       ],
-      "translation": "Rations: king/royal establishment 10, [break], blood (ritual category) 10, count/reckoning 10, emmer 10, nobles/council 10, parched grain 10.",
+      "translation": "Rations: barley 10, [break], blood (ritual category) 10, count/reckoning 10, emmer 10, nobles/council 10, parched grain 10.",
       "notes": "Context: Ration ledger headed A-DU adû 'work assignment, ration'—same six category words as recto (HT95a) with adjusted quantities, all standardized to 10 units except possible lost entry at break\n\nVerso of HT95a. Same six allocation categories as recto but with different quantities—recto has SA-RU 20 and QE-RA₂-U 7; verso standardizes all to 10. The recto header DA-DU-MA-TA · GRA names the institution and commodity (grain); the verso header A-DU adû names the rations account (CAD A/1 135; Draffkorn 1959, 152–54). Together the two sides set one list under two headings, a district (recto) and the rations (verso). The fragment markers between SA-RU and DA-ME indicate at least one lost entry. All six categories match exactly between recto and verso—the same allocation vocabulary in a different fiscal context.",
       "source": {
         "di Mino": [

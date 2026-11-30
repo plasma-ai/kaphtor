@@ -69,13 +69,13 @@ Unicode (Linear A block):
 
 **CANDIDATE**, complete.
 
-> Section 1—Agaru: emmer, GRA+K+L: 20; king/royal establishment: 20; nobles/council: 20; parched grain: 10. Section 2—Rations: blood (ritual category), GRA+B: 20; count/reckoning: 20.
+> Section 1—Agaru: emmer, GRA+K+L: 20; barley: 20; nobles/council: 20; parched grain: 10. Section 2—Rations: blood (ritual category), GRA+B: 20; count/reckoning: 20.
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
 | [[wiki/linear-a/words/A/A_KA_RU\|A-KA-RU]] | Agaru | field or estate heading (section 1); possibly the deified Ugaritic 'Field' | PROBABLE | PROBABLE (lexicon) |
 | [[wiki/linear-a/words/K/KU_NI_SU\|KU-NI-SU]] | kunīšu | emmer | PROBABLE | PROBABLE (lexicon) |
-| [[wiki/linear-a/words/S/SA_RU\|SA-RU]] | šarru | king, prince; rival 'barley' | CANDIDATE | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/S/SA_RU\|SA-RU]] | śaʿru | barley | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/D/DI_DE_RU\|DI-DE-RU]] | ʾaddīru | nobles, council of elders | PROBABLE | PROBABLE (lexicon) |
 | [[wiki/linear-a/words/A/A_DU\|A-DU]] | adû | work assignment, ration (section 2 heading) | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/D/DA_ME\|DA-ME]] | damʿu | the sanctuary's share of the produce | SPECULATIVE | SPECULATIVE (lexicon) |

@@ -1,0 +1,24 @@
+{
+  "dataset": "luwian-site-atlas",
+  "title": "LuwianSiteAtlas (Western Anatolian Bronze Age Sites)",
+  "created_at": "2026-11-30T18:12:09Z",
+  "license": "CC BY 4.0",
+  "doi": "10.5281/zenodo.17128262",
+  "source_url": "https://zenodo.org/records/17128262",
+  "policy": {
+    "merge_into_linear_a": false,
+    "promotion_allowed": false,
+    "notes": "Comparative Anatolian Bronze Age archaeological geography; never enters Linear A data or kernels."
+  },
+  "summary": {
+    "total_sites": 483,
+    "distinct_provinces": 25
+  },
+  "files": {
+    "luwian_sites.jsonl": {
+      "records": 483,
+      "bytes": 188766,
+      "sha256": "37ee02391c066410c30267b62892cb8093b94b677715438e98edc3c3e83089fe"
+    }
+  }
+}

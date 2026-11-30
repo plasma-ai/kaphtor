@@ -310,7 +310,7 @@ updated: 2026-11-11T23:39:03Z
 | [[wiki/names/semitic/names/SA_RA2\|SA-RA₂]] | šarra: queen/princess; by metonymy the queen's or royal establishment (recipient/institutional heading) | Semitic title | [[wiki/names/semitic/roots/sh-r-r\|š-r-r]] | CANDIDATE | 20 |
 | [[wiki/names/semitic/names/SA_RE_JU\|SA-RE-JU]] | Šarr-ēlu: personal name, 'El is king' | Semitic personal name | [[wiki/names/semitic/roots/sl-r-r\|ŝ-r-r]] + [[wiki/names/semitic/roots/alef-l\|ʾ-l]] | SPECULATIVE | 1 |
 | [[wiki/names/semitic/names/SA_RO\|SA-RO]] | šarr: king; the king's account (heading and recipient) | Semitic title | [[wiki/names/semitic/roots/sh-r-r\|š-r-r]] | CANDIDATE | 4 |
-| [[wiki/names/semitic/names/SA_RU\|SA-RU]] | šarru: king, prince (administrative title/category) | Semitic title | [[wiki/names/semitic/roots/sh-r-r\|š-r-r]] | CANDIDATE | 6 |
+| [[wiki/names/semitic/names/SA_RU\|SA-RU]] | šarru: king, official (title of an account-holder) | Semitic title | [[wiki/names/semitic/roots/sh-r-r\|š-r-r]] | CANDIDATE | 2 |
 | [[wiki/names/hurrian/names/SA_TA\|SA-TA]] | Šata: Šata (personal name, heading the second section) | Hurrian personal name |  | SPECULATIVE | 1 |
 | [[wiki/names/semitic/names/SA_star301_RI\|SA-\*301-RI]] | šannāri: Cat (personal name) | Semitic personal name | [[wiki/names/semitic/roots/sh-n-r\|š-n-r]] | SPECULATIVE | 1 |
 | [[wiki/names/unread/names/SA_star323_MI\|SA-\*323-MI]] | no reading | Unread personal name |  |  | 1 |

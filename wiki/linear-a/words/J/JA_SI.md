@@ -41,19 +41,20 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-KN Zb 4 \]-JU · JA-SI · SI\[ and PE Zc 4 A-JA · JA-SI. yašīʿ 'salvation', √y-š-ʿ 'to help, save' (semitic_roots 3332): Heb. yēšaʿ 'help, salvation' (HALOT 449), Amorite yiṯʿu 'salvation' (Buck 2019, 335). SI writes the ṯ as cuneiform writes it in the Amorite names, ia-aš-ḫa (GlOS 2, 379). On KN Zb 4 inside the votive frame JU · JA-SI · SI, l(u) 'for' + yašīʿ + šay 'tribute'; on PE Zc 4 after A-JA: 'Living One!—Salvation!'; JA-SI-E on the lamp KE Zb 4 is its vocative, 'O Salvation!'. Rivals: yāṯiʿ 'saviour', Amorite yāṯiʿa (Buck 2019, 335), and the verb 'he saves', Heb. hôšîaʿ (HALOT 448). Gordon's ya-ne 'wine' (Gordon 1966 §123, his text II,3) is this KN Zb 4 group; its second sign reads SI (Packard 1974, 260; GORILA IV).
+KN Zb 4 \]-JU · JA-SI · SI\[ and PE Zc 4 A-JA · JA-SI. yašīʿ 'salvation', √y-š-ʿ 'to help, save' (semitic_roots 3332): Heb. yēšaʿ 'help, salvation' (HALOT 449), Amorite yiṯʿu 'salvation' (Buck 2019, 335). In the Mesha inscription the high place for Kemosh is made with the same root, ky hšʿny 'for he saved me' (Mesha 4). SI writes the ṯ as cuneiform writes it in the Amorite names, ia-aš-ḫa (GlOS 2, 379). On KN Zb 4 inside the votive frame JU · JA-SI · SI, l(u) 'for' + yašīʿ + šay 'tribute'; on PE Zc 4 after A-JA: 'Living One!—Salvation!'; JA-SI-E on the lamp KE Zb 4 is its vocative, 'O Salvation!'. Rivals: yāṯiʿ 'saviour', Amorite yāṯiʿa (Buck 2019, 335), and the verb 'he saves', Heb. hôšîaʿ (HALOT 448). Gordon's ya-ne 'wine' (Gordon 1966 §123, his text II,3) is this KN Zb 4 group; its second sign reads SI (Packard 1974, 260; GORILA IV).
 
 ### Cognates
 
 | Language | Comparison |
 |---|---|
 | Hebrew | yēšaʿ 'salvation'; yōšīaʿ 'he saves' |
+| Moabite | hšʿny 'he saved me', of the high place made for Kemosh (Mesha 4) |
 | Ugaritic | yṯʿ in PNs |
 | Amorite | ia-še-ia, ia-ši-iḫ-ìl; Alalakh zu-ia-še-ia; the noun in iš-ḫa, iš-a-ti (GlOS 2, 379); jišʿum 'help' (Gelb 1980, glossary) |
 
 ### Source
 
-di Mino; HALOT; Buck 2019; GlOS 2; Gordon 1966; Packard 1974; GORILA IV
+di Mino; HALOT; Buck 2019; GlOS 2; Gordon 1966; Packard 1974; GORILA IV; Compston 1919
 
 ## Attestations
 

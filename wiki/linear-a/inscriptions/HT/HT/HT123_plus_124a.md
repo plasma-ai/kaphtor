@@ -9,7 +9,7 @@ site: "Haghia Triada"
 support: "Tablet"
 period: "LMIB"
 translation: "complete"
-words: ["*308", "DA-TU", "KI-RO", "KI-TA-I", "KU-RO", "OLIV", "PU-VIN", "SA-RU"]
+words: ["*308", "DA-TU", "KI-RO", "KI-TA-I", "KU-RO", "OLIV", "PU-VIN", "SA-RU (HT94b, HT123+124a)"]
 created: 2026-10-24T16:17:50Z
 updated: 2026-10-24T16:17:50Z
 ---
@@ -107,7 +107,7 @@ GORILA I, 210–211: olive and oil account on two joining fragments, written ove
 
 ## Lexicon words citing this document
 
-[[wiki/linear-a/words/star/star308|\*308]], [[wiki/linear-a/words/D/DA_TU|DA-TU]], [[wiki/linear-a/words/K/KI_RO|KI-RO]], [[wiki/linear-a/words/K/KI_TA_I|KI-TA-I]], [[wiki/linear-a/words/K/KU_RO|KU-RO]], [[wiki/linear-a/words/O/OLIV|OLIV]], [[wiki/linear-a/words/P/PU_VIN|PU-VIN]], [[wiki/linear-a/words/S/SA_RU|SA-RU]].
+[[wiki/linear-a/words/star/star308|\*308]], [[wiki/linear-a/words/D/DA_TU|DA-TU]], [[wiki/linear-a/words/K/KI_RO|KI-RO]], [[wiki/linear-a/words/K/KI_TA_I|KI-TA-I]], [[wiki/linear-a/words/K/KU_RO|KU-RO]], [[wiki/linear-a/words/O/OLIV|OLIV]], [[wiki/linear-a/words/P/PU_VIN|PU-VIN]], [[wiki/linear-a/words/S/SA_RU_HT94b_HT123_plus_124a|SA-RU (HT94b, HT123+124a)]].
 
 ## Edition differences
 

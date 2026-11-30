@@ -313,6 +313,7 @@ Entries grouped by a consonantal key of their `root` field. The key is lossy: it
 | śdy | ś-d-y | [[wiki/linear-a/words/S/SI_DI_JA\|SI-DI-JA]] |
 | śkr | ś-k-r | [[wiki/linear-a/words/A/A_SI_KI_RA\|A-SI-KI-RA]], [[wiki/linear-a/words/S/SI_KI_RA\|SI-KI-RA]] |
 | śym | ś-y-m | [[wiki/linear-a/words/S/SA_JA_MA\|SA-JA-MA]], [[wiki/linear-a/words/S/SI_MI_TA\|SI-MI-TA]] |
+| śʕr | ś-ʿ-r | [[wiki/linear-a/words/S/SA_RU\|SA-RU]] |
 | śṭy | √ś-ṭ-y | [[wiki/linear-a/words/S/S3T\|S3T]] |
 | ŝrrʔl | ŝ-r-r + ʾ-l | [[wiki/linear-a/words/S/SA_RE_JU\|SA-RE-JU]] |
 | š | š | [[wiki/linear-a/words/star/star47\|\*47]] |
@@ -328,7 +329,7 @@ Entries grouped by a consonantal key of their `root` field. The key is lossy: it
 | šql | š-q-l | [[wiki/linear-a/words/S/SA_QE_RI\|SA-QE-RI]] |
 | šqy | š-q-y | [[wiki/linear-a/words/S/SI_KA_IOZa6\|SI-KA (IOZa6)]] |
 | šrk | š-r-k | [[wiki/linear-a/words/S/SI_plus_SE_RA_plus_KA\|SI+SE-RA+KA]] |
-| šrr | š-r-r | [[wiki/linear-a/words/S/SA_RA2\|SA-RA₂]], [[wiki/linear-a/words/S/SA_RO\|SA-RO]], [[wiki/linear-a/words/S/SA_RU\|SA-RU]] |
+| šrr | š-r-r | [[wiki/linear-a/words/S/SA_RA2\|SA-RA₂]], [[wiki/linear-a/words/S/SA_RO\|SA-RO]], [[wiki/linear-a/words/S/SA_RU_HT94b_HT123_plus_124a\|SA-RU (HT94b, HT123+124a)]] |
 | štl | š-t-l | [[wiki/linear-a/words/S/SI_TU_RA2\|SI-TU-RA₂]] |
 | šty | š-t-y | [[wiki/linear-a/words/S/SI_TE_TU\|SI-TE-TU]] |
 | šwq | š-w-q | [[wiki/linear-a/words/A/A_SI_JA_KA\|A-SI-JA-KA]] |

@@ -1,0 +1,55 @@
+---
+name: wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_214
+title: "CHIC_214 — Three-sided prism #214"
+desc: "Cretan Hieroglyphic inscription CHIC_214 (Prisme a 3 faces (S)), Crete (provenance unknown), date unspecified."
+tags: ["aegean", "cretan-hieroglyphic", "inscription", "cr"]
+kind: "cretan_hieroglyphic_inscription"
+id: "CHIC_214"
+site: "Crete (provenance unknown)"
+period: null
+status: "SOURCE_BACKED"
+created: 2026-11-30T18:47:11Z
+updated: 2026-11-30T18:47:11Z
+---
+
+# CHIC_214 — Three-sided prism #214
+
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/_index|..]]
+
+***
+
+<!-- BEGIN kaphtor:record -->
+
+## Record
+
+| Field | Value |
+|---|---|
+| ID | CHIC_214 |
+| CHIC number(s) | #214 |
+| Common name | Three-sided prism #214 |
+| Object type | Prisme a 3 faces (S) |
+| Category / layer | sceaux |
+| Material | Steatite brune |
+| Site | Crete (provenance unknown) |
+| Site code | CR |
+| Museum | HM 1304 |
+| CMS reference | CMS XI, 299 |
+| Edition / page ref | CMS XI, 299. |
+| Transcription confidence | HIGH |
+| Review status | SOURCE_BACKED |
+
+## Sign sequences
+
+| Face | Sequence | Direction | State | Notes / reading |
+|---|---|---|---|---|
+| alpha | `038-010` | unmarked | signs |  |
+
+## Signs attested
+
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (curved stroke).
+
+## Source
+
+CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+
+<!-- END kaphtor:record -->

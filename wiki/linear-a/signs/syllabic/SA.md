@@ -93,7 +93,8 @@ Davis takes the s-series for Minoan /s/ or /ʃ/, pronounced \[ʃ\] (2026b, 153, 
 | [[wiki/linear-a/words/S/SA_RA2\|SA-RA₂]] | šarra | CANDIDATE |
 | [[wiki/linear-a/words/S/SA_RE_JU\|SA-RE-JU]] | Šarr-ēlu | SPECULATIVE |
 | [[wiki/linear-a/words/S/SA_RO\|SA-RO]] | šarr | CANDIDATE |
-| [[wiki/linear-a/words/S/SA_RU\|SA-RU]] | šarru | CANDIDATE |
+| [[wiki/linear-a/words/S/SA_RU\|SA-RU]] | śaʿru | CANDIDATE |
+| [[wiki/linear-a/words/S/SA_RU_HT94b_HT123_plus_124a\|SA-RU (HT94b, HT123+124a)]] | šarru | CANDIDATE |
 | [[wiki/linear-a/words/S/SA_SA_ME\|SA-SA-ME]] | šašamā | PROBABLE |
 | [[wiki/linear-a/words/S/SA_TA\|SA-TA]] | Šata | SPECULATIVE |
 | [[wiki/linear-a/words/S/SE_SA_PA3\|SE-SA-PA₃]] | Zizapa | SPECULATIVE |

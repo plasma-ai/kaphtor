@@ -1,13 +1,13 @@
 ---
 name: models/language-id-kernel/reference
-title: "Reference Documentation: Ten-Kernel Probabilistic Language Identification of Linear A"
-desc: "Complete mathematical specification, calibration gates, signed Linear A results, stress-test ablations, and methodological limits."
+title: "Reference Documentation: Twelve-Kernel Probabilistic Language Identification of Linear A"
+desc: "Mathematical specification, calibration gates, signed A–D Linear A baseline, extended E–J ledgers, stress-test ablations, and methodological limits (see kernels/k-fractions.md and l-homomorph.md for Kernels K & L)."
 tags: [linear-a, reference, statistics, preregistration]
 created: 2026-11-22T00:00:00Z
-updated: 2026-11-23T15:13:53Z
+updated: 2026-12-01T18:15:00Z
 ---
 
-# Reference Documentation: Ten-Kernel Probabilistic Language Identification of Linear A
+# Reference Documentation: Twelve-Kernel Probabilistic Language Identification of Linear A
 
 ## 1. Design Principles & Anti-Circularity Guarantees
 
@@ -53,7 +53,7 @@ updated: 2026-11-23T15:13:53Z
 
 ## 4. Signed Linear A Results (`2026-11-22`, Strict Linear B Values Only)
 
-Run record: `runs/kaphtor-kernel-linear-a-20261122T222434Z.json` (505 distinct undamaged Linear A types across 340 documents; 164.9 s; manifest SHA-256 unchanged).
+Run record: `runs/kaphtor-kernel-linear-a-20261122T222434Z.json` (505 distinct undamaged Linear A types across 340 documents; 164.9 s; `SIGNATURE.txt` records the original `2026-11-22` pre-port SHA-256 manifest verified at run time—in this standalone `kaphtor` port, the 3 `render/*.json` sign/series tables retain byte-identical SHA-256 digests, while 7 scripts/docs were subsequently adapted for standalone relative paths, YAML frontmatter, and shipped CC0/CC-BY input loaders without altering the A–D scoring algorithms).
 
 | Channel | Role | Winner | Semitic / Hebrew Score | Runner-Up | $Z_{\text{perm}}$ (cons. grid) | $p_{\text{perm}}$ |
 |---|---|---|---|---|---:|---:|
@@ -86,10 +86,10 @@ Run record: `runs/kaphtor-kernel-linear-a-20261122T222434Z.json` (505 distinct u
 |---|---|---|---|---|---:|---:|
 | **E. Verbal Edge-Frames** (`verbs_e.py`) | **5/5 (100%)** (`dev` `>=4`-sign verbs/words) | 46 votive `>=4`-sign words (`Za/Zb/Zc/Zf/Zg`) | **Semitic verbs** | `M = +1.056` bits/word | `+0.85` *(perm mean `+0.16`)* | `0.208` |
 | **F. Commodity Ligature Acrophony** (`acrophony_f.py`) | **PASS** (Linear B → Greek `Z = +4.31, p = 0.00070`; rivals rejected) | 10 `GRA/OLE/VIN` ligatures | **Semitic** | **`ΔLL = +28.17`** | **`+5.53`** | **`0.00010`** *(0/10,000)* |
-| **G. Palaikastro Dialect Coherence** (`dialect_g.py`) | 10,000 random 4-rule bundles | 5 Central ↔ PK minimal pairs | **NWS isogloss bundle** | `5 / 5` hits | **`+50.05`** | **`0.00010`** |
-| **H. Roster Onomastics** (`onomastics_h.py`) | Size-equalized (`1,200`/arm) | 57 roster names (`WORD 1`) | **Mycenaean LB** *(shared Cretan names)* | Amorite #2 (`6.75` vs. Hurr `7.09`, Anat `7.27`) | `+1.30` (Amorite) | `0.094` |
+| **G. Formula Variant Coherence** (`dialect_g.py`) | 10,000 random 4-rule bundles | 5 variant pairs (`PK Za 11` vs. common; `[U-NA-RU-KA-NA-SI]` restoration) | **No rival scored** *(4-rule bundle)* | `5 / 5` hits | **`+50.05`** | **`0.00010`** |
+| **H. Roster Onomastics** (`onomastics_h.py`) | Size-equalized (`1,314`/arm standalone; `1,200` pre-standalone Amorite) | 57 roster slots (`WORD 1`) | **Mycenaean LB words** *(general tablet words)* | Levant Semitic #2 (`6.14` vs. Kassite `6.93`, Hurr `7.19`, Anat `7.43`) | `+1.56` (Levant Sem.) | `0.0649` |
 
-*Notes on E–H:* Kernel F's Semitic commodity synsets were compiled from *Ya Diktu* App. C.5 alongside standard rival qualifiers (so an independent blind-builder synset audit remains the gold standard). Kernel H reflects shared Bronze Age Cretan personal names carried over from Linear A into Knossos Linear B, with Amorite Semitic placing second ahead of Hurrian and Anatolian.
+*Notes on E–H:* Kernel F's Semitic commodity synsets were compiled from *Ya Diktu* App. C.5 alongside standard rival qualifiers (so an independent blind-builder synset audit remains the gold standard). Kernel G tests 4-rule compression on `PK Za 11` without scoring any rival language and does not establish a two-region dialect split. Kernel H compares 57 syntactic `WORD 1` slots against general Linear B, Hurrian, and Hittite tablet words alongside Levantine Semitic and Kassite personal-name rosters.
 
 ### 4.4 Kernels I–J (`2026-11-23`, Bound Morphology & Zero-Curation Dictionary Audit)
 
@@ -98,12 +98,12 @@ Run record: `runs/kaphtor-kernel-linear-a-20261122T222434Z.json` (505 distinct u
 | **I. Bound Affix Morphology** (`morphology_i.py`, `runs/morphology-i-2026-11-23.json`) | **PASS** (7/7 dev `p_cv=0.00050`; Linear B → Greek `M=+472.95, p_M=0.02679` standalone, 5/5 seeds `p_M=0.0015–0.0485` full) | 505 strict Linear A types (`p_pre=0.419` vs Semitic `0.393–0.404`) | **Semitic** *(5/5 seeds `omission`)* | **`M = +40.03`** *(standalone ANE Semitic)* / **`mean M = +32.35`** *(full 7-member)* | `Z_cv = +2.55, p_cv = 0.00040` *(standalone)* / `p_cv = 0.01920` *(full)* | Margin null: **`Z_M = +2.63, p_M = 0.00360`** *(standalone)* / **`mean p_M = 0.0385`** *(full)* |
 | **J. Zero-Curation Dict Audit** (`auto_anchors_j.py`, `runs/auto-anchors-j-standalone-2026-11-23.json` & `runs/auto-anchors-j-2026-11-23.json`) | **PASS** (Linear B → Greek `p_perm=0.00010, p_concept=0.01389` standalone vs Sumerian `p_perm=0.061` & Semitic `0.170 / 0.775`) | Linear A `FULL_8` (`cap=40`) | **Semitic** | **`ΔLL = +4.05`** *(standalone vs ePSD2 Sumerian & LSJ Greek)* / **`+2.34`** *(pre-Sumerian 5-lang)* | **`Z_perm = +3.75–+4.85, p_perm = 0.00010`** | Concept shuffle (`5,040` perms): **`p_concept = 0.02520`** *(standalone)* / **`0.00893`** *(full; Sumerian `0.637`, Greek `0.588`)* |
 
-See [replication-guide.md](replication-guide.md) for the complete 10-kernel master scoreboard and fresh-clone commands.
+See [README.md](README.md) and [replication-guide.md](replication-guide.md) for the complete 12-kernel master scoreboard (including Kernels K & L) and fresh-clone commands.
 
 ---
 
 ## 5. Honest Scope & Methodological Limits
 
-1. **Consonant-specific phonetic proof resides in Kernels D, J, F, G, I, and C (`IO Za 2`), not A and B:** While Kernels A (`+0.623`) and B (`+2.288`) both rank Semitic #1 in raw bits across the 505-type corpus, their lead persists under random consonant permutation (`perm_mean = +0.643` and `+2.770`, yielding `Z_perm = -0.21` and `-1.09`). Thus A and B reflect **vowel-core and syllabic macro-typology** (`/a, i, u/` dominance), whereas **Kernel D (`Z = +7.37, p = 0.00010`)**, **Kernel J (`p_perm = 0.00010, p_concept = 0.00893`)**, **Kernel F (`Z = +5.53, p = 0.00010`)**, **Kernel G (`5/5, p = 0.00010`)**, **Kernel I (`M = +27.11, p_M = 0.0436`)**, and **Kernel C on `IO Za 2` (`Z = +2.91–3.05, p = 0.027–0.032`)** carry consonant-specific signal that survives consonant-grid permutation.
+1. **Consonant-specific phonetic/grammatical signal resides in Kernels D, J, K, I, F, and C (`IO Za 2`)—plus regularity in G—not A and B:** While Kernels A (`+0.623`) and B (`+2.288`) both rank Semitic #1 in raw bits across the 505-type corpus, their lead persists under random consonant permutation (`perm_mean = +0.643` and `+2.770`, yielding `Z_perm = -0.21` and `-1.09`). Thus A and B reflect **vowel-core and syllabic macro-typology** (`/a, i, u/` dominance), whereas **Kernel D (`Z = +7.37, p = 0.00010`)**, **Kernel J (`LA_DEDUP_9`: `p_perm = 0.00010, p_concept = 0.00390`)**, **Kernel K (`KU-RO/KI-RO`: `Z = +3.15, p = 0.01480`)**, **Kernel I (`M = +40.03, p_M = 0.00360` standalone; 5-seed full `mean p_M = 0.0385`)**, **Kernel F (`Z = +5.53, p = 0.00010`, auxiliary)**, and **Kernel C on `IO Za 2` (`Z = +3.04, p = 0.02697`)** carry consonant-specific signal that survives consonant-grid permutation.
 2. **Pre-linguistic anchors (`Kernel D`) survive trade-loanword removal:** Dropping `A-KA-NU`, `KU-NI-SU`, and `KA-DI` still leaves a ~1,860 : 1 Bayes Factor (`Z = +6.22, p = 0.00010`), and pure arithmetic (`KU-RO`, `KI-RO`) alone yields `Z = +4.59, p = 0.00640`.
 3. **What remains untested:** An unmodeled extinct language family (outside Semitic, Greek, Anatolian, Hurrian, Hattic, and Latin) is bounded only by the consonant-grid permutation null and the Sumerian isolate control, not by a direct language model.

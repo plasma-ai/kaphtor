@@ -55,7 +55,7 @@ LINEAR_B = Path(
         str(HERE.parents[3] / "data/share-alike/linear-b/linear_b_tokens.jsonl"),
     )
 )
-ACLT = HERE.parents[3] / "artifacts/jss-rejection-research-2026-10-09/acquisitions/A1-luwian/texts"
+ACLT = Path(os.environ.get("KAPHTOR_ACLT_DIR", ""))
 ACLT_TEXTS = ("KARATEPE1", "KARKAMIS_A11A", "KARKAMIS_A11BC", "KARKAMIS_A6", "SULTANHAN", "TOPADA")
 LANGUAGES = ("ugaritic", "hebrew", "greek", "luwian", "egyptian", "hurrian")
 

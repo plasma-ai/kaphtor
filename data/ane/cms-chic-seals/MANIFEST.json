@@ -1,0 +1,24 @@
+{
+  "dataset": "cms-chic-seals",
+  "title": "CMS Heidelberg / DAI Arachne Cretan Hieroglyphic Seals Metadata",
+  "created_at": "2026-11-30T18:12:09Z",
+  "license": "Open bibliographic metadata (DAI iDAI.objects Arachne REST API; external URL pointers only, zero images redistributed)",
+  "source_url": "https://arachne.dainst.org/",
+  "policy": {
+    "merge_into_linear_a": false,
+    "promotion_allowed": false,
+    "images_redistributed": false,
+    "notes": "Catalogue metadata and Arachne entity/thumbnail URL pointers only; comparative Aegean epigraphy reference."
+  },
+  "summary": {
+    "total_seals": 339,
+    "georeferenced": 268
+  },
+  "files": {
+    "cms_chic_seals.jsonl": {
+      "records": 339,
+      "bytes": 154594,
+      "sha256": "56cbde7636f5e7531b3c35f1800e5e33bdb9ed2073e5333b4a73b9c8276eaac0"
+    }
+  }
+}

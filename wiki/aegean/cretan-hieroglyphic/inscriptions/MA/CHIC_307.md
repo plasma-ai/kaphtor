@@ -1,0 +1,61 @@
+---
+name: wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_307
+title: "CHIC_307 — Four-sided prism #307"
+desc: "Cretan Hieroglyphic inscription CHIC_307 (Prisme à 4 faces (S)), Malia, date unspecified."
+tags: ["aegean", "cretan-hieroglyphic", "inscription", "ma"]
+kind: "cretan_hieroglyphic_inscription"
+id: "CHIC_307"
+site: "Malia"
+period: null
+status: "SOURCE_BACKED"
+created: 2026-11-30T18:47:11Z
+updated: 2026-11-30T18:47:11Z
+---
+
+# CHIC_307 — Four-sided prism #307
+
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/_index|..]]
+
+***
+
+<!-- BEGIN kaphtor:record -->
+
+## Record
+
+| Field | Value |
+|---|---|
+| ID | CHIC_307 |
+| CHIC number(s) | #307 |
+| Common name | Four-sided prism #307 |
+| Object type | Prisme à 4 faces (S) |
+| Category / layer | sceaux |
+| Material | Stéatite noire tachée de vert |
+| Site | Malia |
+| Site code | &lt;MA&gt; |
+| Museum | HM/Coll. G. — |
+| Edition / page ref | CMS •, •. |
+| Transcription confidence | MEDIUM |
+| Review status | SOURCE_BACKED |
+
+## Sign sequences
+
+| Face | Sequence | Direction | State | Notes / reading |
+|---|---|---|---|---|
+| alpha | `X 019-013-049` | unmarked | signs |  |
+| beta | `070-028-031 &gt;?` | uncertain | signs |  |
+| gamma | `070-031-056 &gt;&lt;` | boustrophedon_or_rtl | signs |  |
+| delta | `X 041-031-044 X &gt;&lt;` | boustrophedon_or_rtl | signs |  |
+
+## Signs attested
+
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_013|CH_013]] (bull/calf head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross), [[wiki/aegean/cretan-hieroglyphic/signs/CH_028|CH_028]] (three-pronged plant / branch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (handled vessel / pot), [[wiki/aegean/cretan-hieroglyphic/signs/CH_041|CH_041]] (frame with diagonal), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel).
+
+## Apparatus
+
+Doutes sur l'authenticité de la pièce : dimensions inusitées ; puérilité de la gravure ; caractère atypique du texte (mais sur ce dernier point, cf. #294) ; dans ces conditions, nous avons préféré donner les dessins de Chapouthier 1946.
+
+## Source
+
+CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+
+<!-- END kaphtor:record -->

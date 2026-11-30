@@ -20,7 +20,7 @@ Every number on this page is computed from the data files.
 
 | Site | Records | Documents | Translated (complete) | Lexicon words attested |
 |---|---|---|---|---|
-| Haghia Triada | 1,111 | 1,053 | 366 | 412 |
+| Haghia Triada | 1,111 | 1,053 | 366 | 413 |
 | Khania | 226 | 223 | 44 | 93 |
 | Phaistos | 66 | 48 | 13 | 47 |
 | Knossos | 57 | 51 | 20 | 59 |

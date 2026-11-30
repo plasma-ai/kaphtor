@@ -49,10 +49,11 @@ HT Wc 3017, a roundel, face a QA-KU-RE · DI-\*306 ·, face b CYP+D · \*304+PA,
 |---|---|
 | Akkadian | kakkaru, Qatna \[q\]a-a\[q\]-q\[a\]-r\[u\] (EA 53:32), Alalakh ka-qa-ru (CAD K 49–50) |
 | Ugaritic | kkr /kakkaru/ 'talent' (UVST 136) |
+| Hittite | kak(k)ari- 'round (shape), disk' (of bread or metal): 1 ᵁᴿᵁᴰᵁgaggarīš \[1\] MA.NA AN.BAR 'one disk \[= talent?\] of copper, one mina of iron' (KBo 22.142 IV 3–4; Puhvel, HED 4, 15–16) |
 
 ### Source
 
-di Mino; DULAT; CAD
+di Mino; DULAT; CAD; Puhvel 1997
 
 ## Attestations
 

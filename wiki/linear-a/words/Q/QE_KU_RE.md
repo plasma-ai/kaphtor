@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-HT 20 .2–.3 QE-KU-RE · DI ½, whole and undotted, the second entry under PA-RO-SU in a list where every entry takes a fraction (GORILA I 37). kik-kᵊrē, a construct before the commodity sign DI, as Hebrew kikkᵊrê kesep 'talents of silver' (2 Kgs 5:5). QE at its k value; Ugarit writes the word with ka₄, the QA sign (DULAT 430–31). Rival: the name Qaqqaru, spelled QA-QA-RU elsewhere at Haghia Triada. One witness. See QA-KU-RE, KI-KI-RA-JA and KE-KI-RU.
+HT 20 .2–.3 QE-KU-RE · DI ½, whole and undotted, the second entry under PA-RO-SU in a list where every entry takes a fraction (GORILA I 37). kik-kᵊrē, a construct before the commodity sign DI, as Hebrew kikkᵊrê kesep 'talents of silver' (2 Kgs 5:5). QE at its k value; Ugarit writes the word with ka₄, the QA sign (DULAT 430–31). The Hittite texts have kak(k)ari- for the round loaf and the metal disk, 'probably transmitted via Hurrian from Akk. kakkar(t)u' (Puhvel, HED 4, 16). Rival: the name Qaqqaru, spelled QA-QA-RU elsewhere at Haghia Triada. One witness. See QA-KU-RE, KI-KI-RA-JA and KE-KI-RU.
 
 ### Cognates
 
@@ -50,10 +50,11 @@ HT 20 .2–.3 QE-KU-RE · DI ½, whole and undotted, the second entry under PA-R
 | Hebrew | kikkᵊrê, construct pl., 'talents of' (2 Kgs 5:5) |
 | Ugaritic | kkr 'talent' (DULAT 430–31); kkr ḥlb 'a talent of cheese' (DULAT 355) |
 | Emar | ka-ak-ka-ri, ka-ak-ka-ru kakkaru 'talent, loaf of bread' (Emar 387:5; Pentiuc 2001, 91) |
+| Hittite | kak(k)ari- 'round (shape), disk' (of bread or metal): 1 ᵁᴿᵁᴰᵁgaggarīš \[1\] MA.NA AN.BAR 'one disk \[= talent?\] of copper, one mina of iron' (KBo 22.142 IV 3–4; Puhvel, HED 4, 15–16) |
 
 ### Source
 
-di Mino; DULAT; Pentiuc 2001
+di Mino; DULAT; Pentiuc 2001; Puhvel 1997
 
 ## Attestations
 

@@ -238,7 +238,7 @@ def loose_key(s: str) -> str:
 # bare query letter stands for any marked form of it but a marked one only for itself. Stored values are
 # compared with case, the aleph/ayin signs, sibilant indexes and separators folded and every mark kept, by
 # string operations only, so aneq's SQL twin (sql_marks_kept) matches marks_kept exactly.
-SIGNS = re.compile("[ʾʔʼʿʕ‘`ᶜ'’]")
+SIGNS = re.compile(f"[{re.escape(ALEPHS + AYINS + AMBIGUOUS)}]")
 INDEX = re.compile("s[123¹²³₁₂₃]")
 SEPARATOR = re.compile("[-. ⸗=^:√*]")
 MARK_BLOCKS = ((0x0300, 0x036F), (0x0591, 0x05C7), (0x0610, 0x061A), (0x064B, 0x065F), (0x0670, 0x0670),

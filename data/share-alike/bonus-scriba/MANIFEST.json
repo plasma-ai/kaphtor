@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "corpus_id": "bonus-scriba",
+  "license": "CC BY-SA 3.0",
+  "policy": {
+    "merge_into_linear_a": false,
+    "promotion_allowed": false,
+    "scope": "1,350 Hittite and Luwian personal-name attestations (622 distinct personal owners; 12 upstream blank separator rows skipped and 21 citation-continuation rows merged onto preceding seals) from Late Bronze Age hieroglyphic seal impressions digitized in Shai Gordin's BONUS_SCRIBA repository (CC BY-SA 3.0). Anonymous Tabarna legend 'Na4 KISIB' and verbatim upstream duplicate blocks are flagged explicitly. Never merged into Linear A data."
+  },
+  "records": 1350,
+  "summary": {
+    "total_attestations": 1350,
+    "raw_csv_rows": 1383,
+    "skipped_blank_rows": 12,
+    "merged_continuation_rows": 21,
+    "distinct_owner_names": 622,
+    "explicit_name_rows": 642,
+    "formula_legend_rows": 2,
+    "upstream_duplicate_rows": 176,
+    "with_hieroglyphic_reading": 82,
+    "with_primary_title": 1089,
+    "top_corpora": {
+      "Nis": 848,
+      "StMe VI": 250,
+      "SBo II": 120,
+      "Glyptik": 79,
+      "RS": 5,
+      "Bo": 4,
+      "AA 1991": 4,
+      "AuOr suppl": 3,
+      "Ashm": 3,
+      "SBo I": 3,
+      "SMEA": 2,
+      "Tars. II": 2
+    }
+  },
+  "files": {
+    "names_in_seals.json": {
+      "sha256": "2a912c204bdb8769c3244fcb99296f22f3c1d3a75fbbbb9e2354659dea6acf32",
+      "bytes": 961356,
+      "records": 1350
+    }
+  },
+  "works": {
+    "Gordin (BONUS_SCRIBA)": "Gordin, Shai (DigitalPasts), BONUS_SCRIBA: A digitized list of Hittite names contained in cuneiform texts and in hieroglyphic seal inscriptions (Names_in_seals.csv), https://github.com/DigitalPasts/BONUS_SCRIBA (CC BY-SA 3.0).",
+    "Herbordt 2005": "Herbordt, Suzanne, Die Prinzen- und Beamtensiegel der hethitischen Großreichszeit auf Tonbullen aus dem Nişantepe-Archiv in Hattusa (BoHa XIX), Mainz, 2005.",
+    "Mora 1987": "Mora, Clelia, La glittica anatolica del II millennio A.C.: Classificazione tipologica. I. I sigilli a iscrizione geroglifica (StMed VI), Pavia, 1987."
+  }
+}

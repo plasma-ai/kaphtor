@@ -1,0 +1,23 @@
+{
+  "generated_at": "2026-05-25T14:36:26+00:00",
+  "status": "SOURCE_BLOCKED_OBJECT_METADATA_NOT_IMPORTED",
+  "records": [],
+  "schema": "Goal 54 CHIC object/support row schema",
+  "reason": "Object/support metadata requires CHIC/source-table extraction before becoming queryable records.",
+  "source_blocked": {
+    "blocked_source_families": [
+      "CHIC 1996",
+      "museum catalogues",
+      "seal/object image crosswalks"
+    ],
+    "required_to_import": [
+      "object id",
+      "support",
+      "site",
+      "findspot",
+      "date context",
+      "sign sequence links",
+      "image/facsimile refs"
+    ]
+  }
+}

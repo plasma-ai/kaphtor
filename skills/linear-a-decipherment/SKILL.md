@@ -24,7 +24,10 @@ clone made with Git LFS installed.
 | A Semitic root | `wiki/semitic-roots/<radical>/` | `data/semitic-roots/semitic_roots.json` |
 | What the corpus holds | `docs/corpus-census.md` | `data/linear-a/corpus.json` |
 | SigLA's reading of a document (word division, unread signs) | `data/linear-a/sigla_db.md` | `data/linear-a/sigla_db.json` |
-| An Eteocretan inscription or word | `wiki/aegean/` | `data/linear-a/eteocretan_inscriptions.json`, `eteocretan_word_analysis.json` |
+| An Eteocretan inscription or word | `wiki/aegean/eteocretan/` | `data/linear-a/eteocretan_inscriptions.json`, `eteocretan_word_analysis.json` |
+| A Cretan Hieroglyphic sign or CHIC inscription | `wiki/aegean/cretan-hieroglyphic/` | `data/linear-a/cretan-hieroglyphic/` |
+| A Phaistos Disc sign or group | `wiki/aegean/phaistos_disc/` | `data/linear-a/phaistos_disc.json`, `phaistos_disc_sign_map.json` |
+| An Anatolian (Luwian) Hieroglyph or Hittite/Luwian monument | `wiki/anatolian/` | `data/ane/anatolian-hieroglyphs/`, `data/ane/hittite-monuments/` |
 
 Each dataset has a datasheet in its folder with its schema, licence and counts: most as `<name>.md`, the
 rival-language roots in `rival-roots.md`, the sign maps in `sign-maps.md`, the Eteocretan files in `eteocretan.md`,

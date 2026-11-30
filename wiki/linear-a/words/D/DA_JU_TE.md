@@ -41,19 +41,19 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-HT 34 .1 DA-JU-TE · SI-\*516 ·, the header of a grain tablet with E · GRA 200 and KI-RO 30. With JU at the proposed value lu, DA-JU-TE writes d-l-t: Ugaritic dlt /daltu/ 'door' (Huehnergard 2012, 41), BH dēlet, Akk. daltu. A header in first position names a location or distribution point: the door, doorway. One attestation.
+HT 34 .1 DA-JU-TE · SI-\*516 ·, the header of a grain tablet with E · GRA 200 and KI-RO 30. With JU at the proposed value lu, DA-JU-TE writes d-l-t: Ugaritic dlt /daltu/ 'door' (Huehnergard 2012, 41), BH dēlet, Akk. daltu. In a Lachish letter the dlt is what is written on, ktbty ʿl hdlt 'I have written on the dlt' (Lachish 4:3; AHI 1.004), as DA-JU-TE stands before SI-\*516 'the account'. A header in first position names a location or distribution point: the door, doorway. One attestation.
 
 ### Cognates
 
 | Language | Comparison |
 |---|---|
 | Ugaritic | dlt "door" (Huehnergard 2012) |
-| Hebrew | dēlet דֶּלֶת |
+| Hebrew | dēlet דֶּלֶת; ktbty ʿl hdlt 'I have written on the dlt' (Lachish 4:3; AHI 1.004) |
 | Akkadian | daltu |
 
 ### Source
 
-di Mino; Huehnergard 2012
+di Mino; Huehnergard 2012; Davies 1991
 
 ## Attestations
 

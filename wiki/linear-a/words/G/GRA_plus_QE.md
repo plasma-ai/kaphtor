@@ -48,12 +48,12 @@ GRA with the adjunct QE on four Haghia Triada tablets, in dry-measure quantities
 | Language | Comparison |
 |---|---|
 | Akkadian | qēmu 'flour' (CAD Q 204) |
-| Hebrew | qemaḥ 'flour' (HALOT 1107) |
+| Hebrew | qemaḥ 'flour' (HALOT 1107); qmḥ issued by the homer to make bread, 1 qmḥ lʿśt lhm lḥm (Arad 1:7–9; AHI 2.001) |
 | Ugaritic | qmḥ 'flour' (DULAT 692) |
 
 ### Source
 
-di Mino
+di Mino; Davies 1991
 
 ## Attestations
 

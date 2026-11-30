@@ -6,11 +6,11 @@
     "documents": 1603
   },
   "lexicon": {
-    "entries": 736,
+    "entries": 737,
     "tiers": {
       "CONFIRMED": 19,
       "PROBABLE": 79,
-      "CANDIDATE": 278,
+      "CANDIDATE": 279,
       "SPECULATIVE": 360
     }
   },

@@ -132,7 +132,7 @@ Every number on this page is computed from the data files.
 
 ## CANDIDATE
 
-278 entries.
+279 entries.
 
 | Word | Reading | Meaning | Score |
 |---|---|---|---|
@@ -353,7 +353,8 @@ Every number on this page is computed from the data files.
 | [[wiki/linear-a/words/S/SA_RA_DI\|SA-RA-DI]] | šalardi | group of daughters (Hurrian collective) | 0.40 |
 | [[wiki/linear-a/words/S/SA_RA2\|SA-RA₂]] | šarra | queen/princess; by metonymy the queen's or royal establishment (recipient/institutional heading) | 0.55 |
 | [[wiki/linear-a/words/S/SA_RO\|SA-RO]] | šarr | king; the king's account (heading and recipient) | 0.55 |
-| [[wiki/linear-a/words/S/SA_RU\|SA-RU]] | šarru | king, prince (administrative title/category) | 0.50 |
+| [[wiki/linear-a/words/S/SA_RU\|SA-RU]] | śaʿru | barley (a grain kind in grain lists) | 0.50 |
+| [[wiki/linear-a/words/S/SA_RU_HT94b_HT123_plus_124a\|SA-RU (HT94b, HT123+124a)]] | šarru | king, official (title of an account-holder) | 0.50 |
 | [[wiki/linear-a/words/S/SI_star516\|SI-\*516]] | si-SIPRU | the account/record (phonetic complement + logogram) | 0.50 |
 | [[wiki/linear-a/words/S/SI_JA_SE\|SI-JA-SE]] | šī-yāṣē | which goes out (disbursement marker)—relative particle šī + 3ms imperfect √y-ṣ-ʾ "to go out" | 0.50 |
 | [[wiki/linear-a/words/S/SI_KA\|SI-KA]] | šikā | office of the steward or prefect (√s-k-n) | 0.55 |

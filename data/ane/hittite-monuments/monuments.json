@@ -1,0 +1,4123 @@
+{
+  "schema_version": 1,
+  "dataset": "hittite_monuments_site_index",
+  "license": "CC BY 4.0",
+  "source_doi": "10.5281/zenodo.7755994",
+  "source_url": "https://zenodo.org/records/7755994",
+  "epistemic_boundary": "Comparative Anatolian archaeological/epigraphic metadata only; never merged into Linear A data.",
+  "summary": {
+    "total_monuments": 163,
+    "luwian_inscribed": 122,
+    "uninscribed_or_unlabelled": 36,
+    "period_counts": {
+      "Empire Period": 40,
+      "Neo-Hittite Period": 126
+    },
+    "language_counts": {
+      "aramaic": 4,
+      "assyrian": 2,
+      "greek": 2,
+      "hittite": 1,
+      "luwian": 122,
+      "phoenician": 7,
+      "roman": 1
+    }
+  },
+  "monuments": [
+    {
+      "id": "hmsi:1",
+      "object_id": 1,
+      "name": "Karabel",
+      "periods": [
+        "Empire Period"
+      ],
+      "monument_types": [
+        "rock relief",
+        "inscription"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 27.4559994,
+      "latitude": 38.3706017,
+      "coordinate_accuracy": "representative",
+      "museum": null,
+      "dimensions_cm": null,
+      "in_situ": null,
+      "url": "https://www.hittitemonuments.com/karabel/"
+    },
+    {
+      "id": "hmsi:2",
+      "object_id": 2,
+      "name": "Hemite",
+      "periods": [
+        "Empire Period"
+      ],
+      "monument_types": [
+        "rock relief",
+        "inscription"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 36.0936012,
+      "latitude": 37.1865997,
+      "coordinate_accuracy": "certain",
+      "museum": null,
+      "dimensions_cm": null,
+      "in_situ": null,
+      "url": "https://www.hittitemonuments.com/hemite/"
+    },
+    {
+      "id": "hmsi:3",
+      "object_id": 3,
+      "name": "Ermenek",
+      "periods": [
+        "Empire Period"
+      ],
+      "monument_types": [
+        "rock relief"
+      ],
+      "languages": [],
+      "has_luwian": false,
+      "longitude": 32.9109993,
+      "latitude": 36.6292992,
+      "coordinate_accuracy": "representative",
+      "museum": null,
+      "dimensions_cm": null,
+      "in_situ": null,
+      "url": "https://www.hittitemonuments.com/ermenek/"
+    },
+    {
+      "id": "hmsi:4",
+      "object_id": 4,
+      "name": "Sirkeli Höyük",
+      "periods": [
+        "Empire Period"
+      ],
+      "monument_types": [
+        "rock relief",
+        "inscription"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 35.7458,
+      "latitude": 37.0040016,
+      "coordinate_accuracy": "certain",
+      "museum": null,
+      "dimensions_cm": null,
+      "in_situ": null,
+      "url": "https://www.hittitemonuments.com/sirkeli/"
+    },
+    {
+      "id": "hmsi:5",
+      "object_id": 5,
+      "name": "Fraktin",
+      "periods": [
+        "Empire Period"
+      ],
+      "monument_types": [
+        "rock relief",
+        "inscription"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 35.6315994,
+      "latitude": 38.271801,
+      "coordinate_accuracy": "representative",
+      "museum": null,
+      "dimensions_cm": null,
+      "in_situ": null,
+      "url": "https://www.hittitemonuments.com/fraktin/"
+    },
+    {
+      "id": "hmsi:6",
+      "object_id": 6,
+      "name": "Taşçı",
+      "periods": [
+        "Empire Period"
+      ],
+      "monument_types": [
+        "rock relief",
+        "inscription"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 35.7812004,
+      "latitude": 38.1988983,
+      "coordinate_accuracy": "representative",
+      "museum": null,
+      "dimensions_cm": null,
+      "in_situ": null,
+      "url": "https://www.hittitemonuments.com/tasci/"
+    },
+    {
+      "id": "hmsi:7",
+      "object_id": 7,
+      "name": "İmamkulu",
+      "periods": [
+        "Empire Period"
+      ],
+      "monument_types": [
+        "rock relief",
+        "inscription"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 35.9291,
+      "latitude": 38.2461014,
+      "coordinate_accuracy": "representative",
+      "museum": null,
+      "dimensions_cm": null,
+      "in_situ": null,
+      "url": "https://www.hittitemonuments.com/imamkulu/"
+    },
+    {
+      "id": "hmsi:8",
+      "object_id": 8,
+      "name": "Gezbeli/Hanyeri",
+      "periods": [
+        "Empire Period"
+      ],
+      "monument_types": [
+        "rock relief",
+        "inscription"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 36.0154991,
+      "latitude": 38.2136993,
+      "coordinate_accuracy": "representative",
+      "museum": null,
+      "dimensions_cm": null,
+      "in_situ": null,
+      "url": "https://www.hittitemonuments.com/hanyeri/"
+    },
+    {
+      "id": "hmsi:9",
+      "object_id": 9,
+      "name": "Tell Açana",
+      "periods": [
+        "Empire Period"
+      ],
+      "monument_types": [
+        "orthostat",
+        "statue",
+        "inscription"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 36.3834,
+      "latitude": 36.2380981,
+      "coordinate_accuracy": "certain",
+      "museum": null,
+      "dimensions_cm": null,
+      "in_situ": null,
+      "url": "https://www.hittitemonuments.com/tellacana/"
+    },
+    {
+      "id": "hmsi:10",
+      "object_id": 10,
+      "name": "Afyon/Kocaoğuz",
+      "periods": [
+        "Empire Period"
+      ],
+      "monument_types": [
+        "stele",
+        "inscription"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 30.5375004,
+      "latitude": 38.7573013,
+      "coordinate_accuracy": "representative",
+      "museum": null,
+      "dimensions_cm": null,
+      "in_situ": null,
+      "url": "https://www.hittitemonuments.com/kocaoguz/"
+    },
+    {
+      "id": "hmsi:11",
+      "object_id": 11,
+      "name": "Beyköy",
+      "periods": [
+        "Empire Period"
+      ],
+      "monument_types": [
+        "rock relief",
+        "inscription"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 30.4669991,
+      "latitude": 39.0471001,
+      "coordinate_accuracy": "tentative",
+      "museum": null,
+      "dimensions_cm": null,
+      "in_situ": null,
+      "url": "https://www.hittitemonuments.com/beykoy/"
+    },
+    {
+      "id": "hmsi:12",
+      "object_id": 12,
+      "name": "Gavurkale",
+      "periods": [
+        "Empire Period"
+      ],
+      "monument_types": [
+        "rock relief"
+      ],
+      "languages": [],
+      "has_luwian": false,
+      "longitude": 32.5592995,
+      "latitude": 39.5312996,
+      "coordinate_accuracy": "representative",
+      "museum": null,
+      "dimensions_cm": null,
+      "in_situ": null,
+      "url": "https://www.hittitemonuments.com/gavurkale/"
+    },
+    {
+      "id": "hmsi:13",
+      "object_id": 13,
+      "name": "Eflatun Pinar",
+      "periods": [
+        "Empire Period"
+      ],
+      "monument_types": [
+        "complex"
+      ],
+      "languages": [],
+      "has_luwian": false,
+      "longitude": 31.6749992,
+      "latitude": 37.8260002,
+      "coordinate_accuracy": "certain",
+      "museum": null,
+      "dimensions_cm": null,
+      "in_situ": null,
+      "url": "https://www.hittitemonuments.com/eflatunpinar/"
+    },
+    {
+      "id": "hmsi:14",
+      "object_id": 14,
+      "name": "Fasıllar",
+      "periods": [
+        "Empire Period"
+      ],
+      "monument_types": [
+        "statue"
+      ],
+      "languages": [],
+      "has_luwian": false,
+      "longitude": 31.9001007,
+      "latitude": 37.657299,
+      "coordinate_accuracy": "representative",
+      "museum": null,
+      "dimensions_cm": null,
+      "in_situ": null,
+      "url": "https://www.hittitemonuments.com/fasillar/"
+    },
+    {
+      "id": "hmsi:15",
+      "object_id": 15,
+      "name": "Emirgazi",
+      "periods": [
+        "Empire Period"
+      ],
+      "monument_types": [
+        "altar"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 33.8353996,
+      "latitude": 37.9048996,
+      "coordinate_accuracy": "representative",
+      "museum": null,
+      "dimensions_cm": null,
+      "in_situ": null,
+      "url": "https://www.hittitemonuments.com/emirgazi/"
+    },
+    {
+      "id": "hmsi:16",
+      "object_id": 16,
+      "name": "Hatip",
+      "periods": [
+        "Empire Period"
+      ],
+      "monument_types": [
+        "rock relief",
+        "inscription"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 32.4189987,
+      "latitude": 37.7678986,
+      "coordinate_accuracy": "representative",
+      "museum": null,
+      "dimensions_cm": null,
+      "in_situ": null,
+      "url": "https://www.hittitemonuments.com/"
+    },
+    {
+      "id": "hmsi:17",
+      "object_id": 17,
+      "name": "Yalburt",
+      "periods": [
+        "Empire Period"
+      ],
+      "monument_types": [
+        "complex",
+        "inscription"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 31.9789009,
+      "latitude": 38.4546013,
+      "coordinate_accuracy": "representative",
+      "museum": null,
+      "dimensions_cm": null,
+      "in_situ": null,
+      "url": "https://www.hittitemonuments.com/yalburt/"
+    },
+    {
+      "id": "hmsi:18",
+      "object_id": 18,
+      "name": "Köylütolu",
+      "periods": [
+        "Empire Period"
+      ],
+      "monument_types": [
+        "orthostat",
+        "inscription"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 32.1091003,
+      "latitude": 38.2607002,
+      "coordinate_accuracy": "representative",
+      "museum": null,
+      "dimensions_cm": null,
+      "in_situ": null,
+      "url": "https://www.hittitemonuments.com/koylutolu/"
+    },
+    {
+      "id": "hmsi:19",
+      "object_id": 19,
+      "name": "Ortaköy/Šapinuva",
+      "periods": [
+        "Empire Period"
+      ],
+      "monument_types": [
+        "orthostat",
+        "inscription"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 35.2370987,
+      "latitude": 40.2547989,
+      "coordinate_accuracy": "certain",
+      "museum": null,
+      "dimensions_cm": null,
+      "in_situ": null,
+      "url": "https://www.hittitemonuments.com/ortakoy/"
+    },
+    {
+      "id": "hmsi:20",
+      "object_id": 20,
+      "name": "Alacahöyük",
+      "periods": [
+        "Empire Period"
+      ],
+      "monument_types": [
+        "orthostat",
+        "statue",
+        "stele",
+        "inscription"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 34.6954002,
+      "latitude": 40.2346001,
+      "coordinate_accuracy": "certain",
+      "museum": null,
+      "dimensions_cm": null,
+      "in_situ": null,
+      "url": "https://www.hittitemonuments.com/alacahoyuk/"
+    },
+    {
+      "id": "hmsi:21",
+      "object_id": 21,
+      "name": "Ḫattuša",
+      "periods": [
+        "Empire Period"
+      ],
+      "monument_types": [
+        "orthostat",
+        "statue",
+        "stele",
+        "inscription"
+      ],
+      "languages": [
+        "luwian",
+        "hittite"
+      ],
+      "has_luwian": true,
+      "longitude": 34.6150017,
+      "latitude": 40.0158005,
+      "coordinate_accuracy": "certain",
+      "museum": null,
+      "dimensions_cm": null,
+      "in_situ": null,
+      "url": null
+    },
+    {
+      "id": "hmsi:22",
+      "object_id": 22,
+      "name": "Karakız",
+      "periods": [
+        "Empire Period"
+      ],
+      "monument_types": [
+        "statue"
+      ],
+      "languages": [],
+      "has_luwian": false,
+      "longitude": 35.3582001,
+      "latitude": 39.800499,
+      "coordinate_accuracy": "representative",
+      "museum": null,
+      "dimensions_cm": null,
+      "in_situ": null,
+      "url": "https://www.hittitemonuments.com/karakiz/"
+    },
+    {
+      "id": "hmsi:23",
+      "object_id": 23,
+      "name": "Kayalıpınar",
+      "periods": [
+        "Empire Period"
+      ],
+      "monument_types": [
+        "statue"
+      ],
+      "languages": [],
+      "has_luwian": false,
+      "longitude": 36.5103989,
+      "latitude": 39.6109009,
+      "coordinate_accuracy": "representative",
+      "museum": null,
+      "dimensions_cm": null,
+      "in_situ": null,
+      "url": "https://www.hittitemonuments.com/kayalipinar/"
+    },
+    {
+      "id": "hmsi:24",
+      "object_id": 24,
+      "name": "Altınyayla",
+      "periods": [
+        "Empire Period"
+      ],
+      "monument_types": [
+        "stele"
+      ],
+      "languages": [],
+      "has_luwian": false,
+      "longitude": 36.7579994,
+      "latitude": 39.2513008,
+      "coordinate_accuracy": "representative",
+      "museum": null,
+      "dimensions_cm": null,
+      "in_situ": null,
+      "url": "https://www.hittitemonuments.com/altinyayla/"
+    },
+    {
+      "id": "hmsi:25",
+      "object_id": 25,
+      "name": "Savcılı",
+      "periods": [
+        "Empire Period"
+      ],
+      "monument_types": [
+        "statue"
+      ],
+      "languages": [],
+      "has_luwian": false,
+      "longitude": 33.6503983,
+      "latitude": 39.1871986,
+      "coordinate_accuracy": "representative",
+      "museum": null,
+      "dimensions_cm": null,
+      "in_situ": null,
+      "url": "https://www.hittitemonuments.com/savcili/"
+    },
+    {
+      "id": "hmsi:26",
+      "object_id": 26,
+      "name": "Yağrı",
+      "periods": [
+        "Empire Period"
+      ],
+      "monument_types": [
+        "stele",
+        "inscription"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 31.8922005,
+      "latitude": 39.3830986,
+      "coordinate_accuracy": "representative",
+      "museum": null,
+      "dimensions_cm": null,
+      "in_situ": null,
+      "url": "https://www.hittitemonuments.com/yagri/"
+    },
+    {
+      "id": "hmsi:27",
+      "object_id": 27,
+      "name": "Torbalı",
+      "periods": [
+        "Empire Period"
+      ],
+      "monument_types": [
+        "stele",
+        "inscription"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 27.3822994,
+      "latitude": 38.1629982,
+      "coordinate_accuracy": "representative",
+      "museum": null,
+      "dimensions_cm": null,
+      "in_situ": null,
+      "url": "https://www.hittitemonuments.com/torbali/"
+    },
+    {
+      "id": "hmsi:28",
+      "object_id": 28,
+      "name": "Malkaya",
+      "periods": [
+        "Empire Period"
+      ],
+      "monument_types": [
+        "rock inscription"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 34.0130005,
+      "latitude": 39.1543007,
+      "coordinate_accuracy": "representative",
+      "museum": null,
+      "dimensions_cm": null,
+      "in_situ": null,
+      "url": "https://www.hittitemonuments.com/malkaya/"
+    },
+    {
+      "id": "hmsi:29",
+      "object_id": 29,
+      "name": "Akpınar",
+      "periods": [
+        "Empire Period"
+      ],
+      "monument_types": [
+        "rock relief",
+        "inscription"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 27.4999008,
+      "latitude": 38.5979004,
+      "coordinate_accuracy": "representative",
+      "museum": null,
+      "dimensions_cm": null,
+      "in_situ": null,
+      "url": "https://www.hittitemonuments.com/akpinar/"
+    },
+    {
+      "id": "hmsi:30",
+      "object_id": 30,
+      "name": "Suratkaya",
+      "periods": [
+        "Empire Period"
+      ],
+      "monument_types": [
+        "rock relief",
+        "inscription"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 27.5832996,
+      "latitude": 37.4999008,
+      "coordinate_accuracy": "representative",
+      "museum": null,
+      "dimensions_cm": null,
+      "in_situ": null,
+      "url": "https://www.hittitemonuments.com/suratkaya/"
+    },
+    {
+      "id": "hmsi:31",
+      "object_id": 31,
+      "name": "Karga",
+      "periods": [
+        "Empire Period"
+      ],
+      "monument_types": [
+        "orthostat",
+        "inscription"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 34.9888,
+      "latitude": 39.7013016,
+      "coordinate_accuracy": "representative",
+      "museum": null,
+      "dimensions_cm": null,
+      "in_situ": null,
+      "url": "https://www.hittitemonuments.com/karga/"
+    },
+    {
+      "id": "hmsi:32",
+      "object_id": 32,
+      "name": "Karakuyu",
+      "periods": [
+        "Empire Period"
+      ],
+      "monument_types": [
+        "orthostat",
+        "inscription"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 36.7345009,
+      "latitude": 38.9123993,
+      "coordinate_accuracy": "representative",
+      "museum": null,
+      "dimensions_cm": null,
+      "in_situ": null,
+      "url": "https://www.hittitemonuments.com/karakuyu/"
+    },
+    {
+      "id": "hmsi:33",
+      "object_id": 33,
+      "name": "Çağdın",
+      "periods": [
+        "Empire Period"
+      ],
+      "monument_types": [
+        "stele",
+        "inscription"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 37.6058998,
+      "latitude": 37.0541992,
+      "coordinate_accuracy": "representative",
+      "museum": null,
+      "dimensions_cm": null,
+      "in_situ": null,
+      "url": "https://www.hittitemonuments.com/cagdin/"
+    },
+    {
+      "id": "hmsi:34",
+      "object_id": 34,
+      "name": "Karaören",
+      "periods": [
+        "Empire Period"
+      ],
+      "monument_types": [
+        "orthostat",
+        "inscription"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 33.8149986,
+      "latitude": 37.8465996,
+      "coordinate_accuracy": "representative",
+      "museum": null,
+      "dimensions_cm": null,
+      "in_situ": null,
+      "url": "https://www.hittitemonuments.com/karaoren/"
+    },
+    {
+      "id": "hmsi:35",
+      "object_id": 35,
+      "name": "Taçın",
+      "periods": [
+        "Empire Period"
+      ],
+      "monument_types": [
+        "rock inscription"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 36.0728989,
+      "latitude": 38.8207016,
+      "coordinate_accuracy": "representative",
+      "museum": null,
+      "dimensions_cm": null,
+      "in_situ": null,
+      "url": "https://www.hittitemonuments.com/tacin/"
+    },
+    {
+      "id": "hmsi:36",
+      "object_id": 36,
+      "name": "Delihasanlı",
+      "periods": [
+        "Empire Period"
+      ],
+      "monument_types": [
+        "stele",
+        "inscription"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 34.5195007,
+      "latitude": 39.9664001,
+      "coordinate_accuracy": "representative",
+      "museum": null,
+      "dimensions_cm": null,
+      "in_situ": null,
+      "url": "https://www.hittitemonuments.com/delihasanli/"
+    },
+    {
+      "id": "hmsi:37",
+      "object_id": 37,
+      "name": "Yazılıkaya",
+      "periods": [
+        "Empire Period"
+      ],
+      "monument_types": [
+        "complex",
+        "rock relief",
+        "inscription"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 34.6329002,
+      "latitude": 40.0253983,
+      "coordinate_accuracy": "representative",
+      "museum": null,
+      "dimensions_cm": null,
+      "in_situ": null,
+      "url": "https://www.hittitemonuments.com/yazilikaya/"
+    },
+    {
+      "id": "hmsi:38",
+      "object_id": 38,
+      "name": "Aleppo",
+      "periods": [
+        "Empire Period",
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "orthostat",
+        "stele",
+        "complex",
+        "storm-god",
+        "image",
+        "inscription",
+        "king",
+        "winged-genie",
+        "bull-man"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 37.1627007,
+      "latitude": 36.1992989,
+      "coordinate_accuracy": "certain",
+      "museum": "unclear; Aleppo Museum; Istanbul Archaeology Museum",
+      "dimensions_cm": null,
+      "in_situ": "yes; no",
+      "url": "https://www.hittitemonuments.com/aleppo/"
+    },
+    {
+      "id": "hmsi:39",
+      "object_id": 39,
+      "name": "Yesemek",
+      "periods": [
+        "Empire Period",
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "statue",
+        "building inscription?",
+        "inscription",
+        "image",
+        "fragment"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 36.7434006,
+      "latitude": 36.899601,
+      "coordinate_accuracy": "certain",
+      "museum": "in situ",
+      "dimensions_cm": null,
+      "in_situ": null,
+      "url": "https://www.hittitemonuments.com/yesemek/"
+    },
+    {
+      "id": "hmsi:40",
+      "object_id": 40,
+      "name": "Havuzköy",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "statue",
+        "portal-lion"
+      ],
+      "languages": [],
+      "has_luwian": false,
+      "longitude": 37.1092987,
+      "latitude": 39.2103004,
+      "coordinate_accuracy": "representative",
+      "museum": "Anatolian Civilizations Museum in Ankara",
+      "dimensions_cm": "200x130x75",
+      "in_situ": "?",
+      "url": "https://www.hittitemonuments.com/havuzkoy/"
+    },
+    {
+      "id": "hmsi:41",
+      "object_id": 41,
+      "name": "Göstesin",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "fragment",
+        "inscription",
+        "rock inscription?"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 34.2913017,
+      "latitude": 38.6352997,
+      "coordinate_accuracy": "representative",
+      "museum": null,
+      "dimensions_cm": null,
+      "in_situ": "no",
+      "url": "https://www.hittitemonuments.com/gostesin/"
+    },
+    {
+      "id": "hmsi:42",
+      "object_id": 42,
+      "name": "Eğriköy",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele",
+        "inscription"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 35.2178001,
+      "latitude": 38.2274017,
+      "coordinate_accuracy": "representative",
+      "museum": "Kayseri Museum",
+      "dimensions_cm": "43x23",
+      "in_situ": "?",
+      "url": "https://www.hittitemonuments.com/egrikoy/"
+    },
+    {
+      "id": "hmsi:43",
+      "object_id": 43,
+      "name": "Karatepe Aslantaş",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "orthostat",
+        "statue",
+        "inscription",
+        "complex",
+        "image",
+        "portal-lion",
+        "fragment",
+        "storm-god",
+        "bull-base",
+        "sphinx",
+        "king?",
+        "building inscription",
+        "portal-sphinx?"
+      ],
+      "languages": [
+        "luwian",
+        "phoenician"
+      ],
+      "has_luwian": true,
+      "longitude": 36.2487984,
+      "latitude": 37.2972984,
+      "coordinate_accuracy": "representative",
+      "museum": null,
+      "dimensions_cm": null,
+      "in_situ": "yes",
+      "url": "https://www.hittitemonuments.com/karatepe/"
+    },
+    {
+      "id": "hmsi:44",
+      "object_id": 44,
+      "name": "Domuztepe",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "orthostat?",
+        "statue",
+        "inscription",
+        "complex",
+        "bull-base",
+        "storm-god",
+        "image",
+        "portal-lion",
+        "stele",
+        "deity?"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 36.2551994,
+      "latitude": 37.2901001,
+      "coordinate_accuracy": "representative",
+      "museum": "in situ",
+      "dimensions_cm": null,
+      "in_situ": "?",
+      "url": "https://www.hittitemonuments.com/domuztepe/"
+    },
+    {
+      "id": "hmsi:45",
+      "object_id": 45,
+      "name": "Çineköy",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "statue",
+        "inscription",
+        "bull-base",
+        "storm-god"
+      ],
+      "languages": [
+        "luwian",
+        "phoenician"
+      ],
+      "has_luwian": true,
+      "longitude": 35.2605019,
+      "latitude": 36.7979012,
+      "coordinate_accuracy": "representative",
+      "museum": "Adana Museum",
+      "dimensions_cm": "250",
+      "in_situ": "?",
+      "url": "https://www.hittitemonuments.com/cinekoy/"
+    },
+    {
+      "id": "hmsi:46",
+      "object_id": 46,
+      "name": "Bulgarmaden",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "rock inscription"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 34.6264,
+      "latitude": 37.4393997,
+      "coordinate_accuracy": "representative",
+      "museum": "in situ",
+      "dimensions_cm": "150x130",
+      "in_situ": "yes",
+      "url": "https://www.hittitemonuments.com/bulgarmaden/"
+    },
+    {
+      "id": "hmsi:47",
+      "object_id": 47,
+      "name": "Porsuk",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "orthostat?",
+        "inscription",
+        "building inscription?"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 34.5810013,
+      "latitude": 37.5149002,
+      "coordinate_accuracy": "certain",
+      "museum": "Niğde Museum",
+      "dimensions_cm": "130x75x50",
+      "in_situ": "?",
+      "url": "https://www.hittitemonuments.com/porsuk/"
+    },
+    {
+      "id": "hmsi:48",
+      "object_id": 48,
+      "name": "İvriz",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "rock relief",
+        "inscription",
+        "stele",
+        "statue",
+        "image",
+        "king",
+        "storm-god",
+        "fragment"
+      ],
+      "languages": [
+        "luwian",
+        "phoenician"
+      ],
+      "has_luwian": true,
+      "longitude": 34.1722984,
+      "latitude": 37.4104004,
+      "coordinate_accuracy": "certain",
+      "museum": "in situ; Ereğli Museum",
+      "dimensions_cm": "420x240",
+      "in_situ": "yes; ?",
+      "url": "https://www.hittitemonuments.com/ivriz/"
+    },
+    {
+      "id": "hmsi:49",
+      "object_id": 49,
+      "name": "Keben",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "rock relief",
+        "image",
+        "queen?"
+      ],
+      "languages": [],
+      "has_luwian": false,
+      "longitude": 33.7327995,
+      "latitude": 36.4337997,
+      "coordinate_accuracy": "representative",
+      "museum": "in situ",
+      "dimensions_cm": "150x100",
+      "in_situ": "yes",
+      "url": "https://www.hittitemonuments.com/keben/"
+    },
+    {
+      "id": "hmsi:50",
+      "object_id": 50,
+      "name": "Gökbez",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "rock relief?",
+        "image",
+        "storm-god"
+      ],
+      "languages": [],
+      "has_luwian": false,
+      "longitude": 34.6595001,
+      "latitude": 37.7504997,
+      "coordinate_accuracy": "representative",
+      "museum": null,
+      "dimensions_cm": "300x200",
+      "in_situ": "yes?",
+      "url": "https://www.hittitemonuments.com/gokbez/"
+    },
+    {
+      "id": "hmsi:51",
+      "object_id": 51,
+      "name": "Niğde",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele",
+        "inscription",
+        "image",
+        "storm-god",
+        "base",
+        "statue-base?"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 34.6343994,
+      "latitude": 37.9592018,
+      "coordinate_accuracy": "representative",
+      "museum": "Niğde Museum; Istanbul Ancient Orient Museum",
+      "dimensions_cm": null,
+      "in_situ": "no",
+      "url": "https://www.hittitemonuments.com/nigde/"
+    },
+    {
+      "id": "hmsi:52",
+      "object_id": 52,
+      "name": "Bor",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele",
+        "inscription",
+        "image",
+        "king",
+        "storm-god",
+        "fragment"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 34.5602989,
+      "latitude": 37.8894997,
+      "coordinate_accuracy": "representative",
+      "museum": "Niğde Museum",
+      "dimensions_cm": "200; 235x100",
+      "in_situ": "no",
+      "url": "https://www.hittitemonuments.com/bor/"
+    },
+    {
+      "id": "hmsi:53",
+      "object_id": 53,
+      "name": "Çiftlik",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele",
+        "image",
+        "inscription",
+        "king?",
+        "deity?"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 35.1941986,
+      "latitude": 38.2372017,
+      "coordinate_accuracy": "representative",
+      "museum": "Kayseri Museum",
+      "dimensions_cm": "71x43",
+      "in_situ": "no",
+      "url": "https://www.hittitemonuments.com/ciftlik/"
+    },
+    {
+      "id": "hmsi:54",
+      "object_id": 54,
+      "name": "Andaval",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele",
+        "inscription",
+        "image"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 34.7703018,
+      "latitude": 38.0255013,
+      "coordinate_accuracy": "representative",
+      "museum": "Anatolian Civilizations Museum in Ankara",
+      "dimensions_cm": "50",
+      "in_situ": "no",
+      "url": "https://www.hittitemonuments.com/andaval/"
+    },
+    {
+      "id": "hmsi:55",
+      "object_id": 55,
+      "name": "Göllü Dağ",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "statue",
+        "portal-lion",
+        "base",
+        "lion-base",
+        "sphinx",
+        "fragment",
+        "column-base",
+        "complex"
+      ],
+      "languages": [],
+      "has_luwian": false,
+      "longitude": 34.5714989,
+      "latitude": 38.2771988,
+      "coordinate_accuracy": "representative",
+      "museum": "Niğde Museum; Kayseri Museum; Göllüdağ (in situ)",
+      "dimensions_cm": "150x200; 88x100",
+      "in_situ": "yes",
+      "url": "https://www.hittitemonuments.com/golludag/"
+    },
+    {
+      "id": "hmsi:56",
+      "object_id": 56,
+      "name": "Aksaray",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele",
+        "inscription",
+        "storm-god",
+        "fragment",
+        "image"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 34.0298004,
+      "latitude": 38.3685989,
+      "coordinate_accuracy": "representative",
+      "museum": "Aksaray Museum",
+      "dimensions_cm": "88x90x39",
+      "in_situ": "?",
+      "url": "https://www.hittitemonuments.com/aksaray/"
+    },
+    {
+      "id": "hmsi:57",
+      "object_id": 57,
+      "name": "Kayseri",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele",
+        "inscription"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 35.4788017,
+      "latitude": 38.7300987,
+      "coordinate_accuracy": "representative",
+      "museum": "Anatolian Civilizations Museum in Ankara",
+      "dimensions_cm": null,
+      "in_situ": "no",
+      "url": "https://www.hittitemonuments.com/kayseri/"
+    },
+    {
+      "id": "hmsi:58",
+      "object_id": 58,
+      "name": "Kurubel",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "base",
+        "fragment",
+        "inscription",
+        "image",
+        "lion-base?"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 36.1419983,
+      "latitude": 38.3793983,
+      "coordinate_accuracy": "representative",
+      "museum": "Kayseri Museum",
+      "dimensions_cm": null,
+      "in_situ": "?",
+      "url": "https://www.hittitemonuments.com/kurubel/"
+    },
+    {
+      "id": "hmsi:59",
+      "object_id": 59,
+      "name": "Kululu",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele",
+        "statue",
+        "inscription",
+        "fragment",
+        "funerary-stele",
+        "image",
+        "sphinx?",
+        "lion?",
+        "deity"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 36.1386986,
+      "latitude": 38.976799,
+      "coordinate_accuracy": "representative",
+      "museum": "Kayseri Museum",
+      "dimensions_cm": null,
+      "in_situ": "yes; no; ?",
+      "url": "https://www.hittitemonuments.com/kululu/"
+    },
+    {
+      "id": "hmsi:60",
+      "object_id": 60,
+      "name": "Gemerek",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele",
+        "inscription",
+        "fragment"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 36.0704002,
+      "latitude": 39.1809006,
+      "coordinate_accuracy": "representative",
+      "museum": "Sivas Museum",
+      "dimensions_cm": "150",
+      "in_situ": "?",
+      "url": "https://www.hittitemonuments.com/gemerek/"
+    },
+    {
+      "id": "hmsi:61",
+      "object_id": 61,
+      "name": "Sultanhanı",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele",
+        "base",
+        "inscription"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 35.8964996,
+      "latitude": 38.9729004,
+      "coordinate_accuracy": "representative",
+      "museum": "Anatolian Civilizations Museum in Ankara.",
+      "dimensions_cm": null,
+      "in_situ": "?",
+      "url": "https://www.hittitemonuments.com/sultanhani/"
+    },
+    {
+      "id": "hmsi:62",
+      "object_id": 62,
+      "name": "Karaburna",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "rock inscription"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 34.4604988,
+      "latitude": 38.8785019,
+      "coordinate_accuracy": "representative",
+      "museum": "in situ",
+      "dimensions_cm": null,
+      "in_situ": "yes",
+      "url": "https://www.hittitemonuments.com/karaburna/"
+    },
+    {
+      "id": "hmsi:63",
+      "object_id": 63,
+      "name": "Tell Tayinat",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "complex",
+        "orthostat",
+        "column-base",
+        "statue",
+        "inscription",
+        "fragment",
+        "building inscription",
+        "king",
+        "base",
+        "queen?",
+        "portal-lion",
+        "lion-base",
+        "sphinx-base"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 36.3759003,
+      "latitude": 36.2491989,
+      "coordinate_accuracy": "certain",
+      "museum": "Antakya Museum; Oriental Institute of Chicago",
+      "dimensions_cm": null,
+      "in_situ": "yes",
+      "url": "https://www.hittitemonuments.com/telltainat/"
+    },
+    {
+      "id": "hmsi:64",
+      "object_id": 64,
+      "name": "Tuleil",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "orthostat?",
+        "stele?",
+        "building inscription?",
+        "fragment",
+        "inscription",
+        "image"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 36.3429985,
+      "latitude": 36.2286987,
+      "coordinate_accuracy": "representative",
+      "museum": "Oriental Institute of Chicago",
+      "dimensions_cm": "27x35; 40x87x23",
+      "in_situ": "no; ?",
+      "url": "https://www.hittitemonuments.com/tuleil/"
+    },
+    {
+      "id": "hmsi:65",
+      "object_id": 65,
+      "name": "Zincirli",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "complex",
+        "orthostat",
+        "statue",
+        "stele",
+        "inscription",
+        "fragment",
+        "image",
+        "portal-lion?",
+        "lion-base?",
+        "base",
+        "winged-genie",
+        "sphinx",
+        "king?",
+        "winged-lion",
+        "lion-man",
+        "lion",
+        "bull",
+        "deity",
+        "winged-lion?",
+        "storm-god",
+        "kubaba",
+        "portal-lion",
+        "portal-sphinx",
+        "winged-sun-disk",
+        "horse-base",
+        "lion-base",
+        "sphinx-base",
+        "column-base",
+        "statue-base",
+        "funerary-stele",
+        "horse-statue?"
+      ],
+      "languages": [
+        "luwian",
+        "phoenician"
+      ],
+      "has_luwian": true,
+      "longitude": 36.6763992,
+      "latitude": 37.1055984,
+      "coordinate_accuracy": "certain",
+      "museum": "Istanbul Archeology Museum; Vorderasiatisches Museum in Berlin; Adana Museum; Gaziantep Museum; Louvre",
+      "dimensions_cm": "113x115; 120x54; 130x100x46; 154x250x65; 100x155x125; 144x75; 113x115; 114; 170x275; 170x263; 120x70x12",
+      "in_situ": "yes; ?",
+      "url": "https://www.hittitemonuments.com/zincirli/"
+    },
+    {
+      "id": "hmsi:66",
+      "object_id": 66,
+      "name": "Örtülü",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele",
+        "image",
+        "fragment"
+      ],
+      "languages": [],
+      "has_luwian": false,
+      "longitude": 36.7187996,
+      "latitude": 37.0558014,
+      "coordinate_accuracy": "representative",
+      "museum": "Gaziantep Archaeology Museum",
+      "dimensions_cm": "56x90",
+      "in_situ": "?",
+      "url": "https://www.hittitemonuments.com/ortulu/"
+    },
+    {
+      "id": "hmsi:67",
+      "object_id": 67,
+      "name": "Afrin",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele",
+        "inscription",
+        "storm-god",
+        "fragment",
+        "image"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 36.862999,
+      "latitude": 36.5113983,
+      "coordinate_accuracy": "representative",
+      "museum": "?",
+      "dimensions_cm": "50",
+      "in_situ": "no",
+      "url": "https://www.hittitemonuments.com/afrin/"
+    },
+    {
+      "id": "hmsi:68",
+      "object_id": 68,
+      "name": "ʿAin Dārā",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "complex",
+        "statue",
+        "orthostat",
+        "lion",
+        "sphinx",
+        "portal-lion",
+        "inscription",
+        "base",
+        "portal-lion",
+        "mountain-god",
+        "bull-man",
+        "winged-genie",
+        "ishtar",
+        "image"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 36.8535995,
+      "latitude": 36.4606018,
+      "coordinate_accuracy": "certain",
+      "museum": "unclear; Aleppo Museum",
+      "dimensions_cm": null,
+      "in_situ": "yes",
+      "url": "https://www.hittitemonuments.com/aindara/"
+    },
+    {
+      "id": "hmsi:69",
+      "object_id": 69,
+      "name": "Kırçoğlu",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "statue",
+        "inscription",
+        "fragment"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 36.5301018,
+      "latitude": 36.3759995,
+      "coordinate_accuracy": "representative",
+      "museum": "Vorderasiatisches Museum Berlin",
+      "dimensions_cm": null,
+      "in_situ": "?",
+      "url": "https://www.hittitemonuments.com/kircoglu/"
+    },
+    {
+      "id": "hmsi:70",
+      "object_id": 70,
+      "name": "Karkamış",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "orthostat",
+        "statue",
+        "inscription",
+        "image",
+        "complex",
+        "portal-lion",
+        "bull-base",
+        "lion-base",
+        "statue-base",
+        "storm-god",
+        "column-base",
+        "winged-bull",
+        "sphinx",
+        "king",
+        "kubaba",
+        "fragment",
+        "funerary-stele",
+        "building inscription",
+        "deity?",
+        "queen",
+        "bull-man",
+        "lion-man",
+        "sun-god",
+        "moon-god",
+        "winged-goddess",
+        "winged-genie",
+        "master-of-the-beasts",
+        "scorpion-man",
+        "gilgamesh",
+        "enkidu",
+        "humbaba"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 38.0168991,
+      "latitude": 36.8288994,
+      "coordinate_accuracy": "representative",
+      "museum": "Anatolian Civilizations Museum in Ankara; British Museum; Gaziantep Archaeology Museum; Bible Lands Museum in Jerusalem; Vatican Museum; Aleppo Museum; Ashmolean Museum, Adana Museum",
+      "dimensions_cm": "122; 82; 135x265; 100; 81x79; 160; 85x175; 135; 120x100; 140x120; 120x240; 70/50x90x20; 80x77; 80; 100x125; 60x35x20; 125x64; 107x65x38; 100x70; 56x28; 20x23x20; 100x40; 43x80; 200; 70x35; 80; 120x70",
+      "in_situ": "yes; ?",
+      "url": "https://www.hittitemonuments.com/karkamis/"
+    },
+    {
+      "id": "hmsi:71",
+      "object_id": 71,
+      "name": "Tell Ahmar",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "complex",
+        "stele",
+        "statue",
+        "orthostat",
+        "inscription",
+        "fragment",
+        "image",
+        "orthostat",
+        "storm-god",
+        "winged-sun-disk",
+        "portal-lion",
+        "king?"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 38.1213989,
+      "latitude": 36.6749001,
+      "coordinate_accuracy": "certain",
+      "museum": "National Museum Aleppo; Louvre; Bible Lands Museum in Jerusalem",
+      "dimensions_cm": null,
+      "in_situ": "yes; no; ?",
+      "url": "https://www.hittitemonuments.com/tellahmar/"
+    },
+    {
+      "id": "hmsi:72",
+      "object_id": 72,
+      "name": "Arslan Tash",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "orthostat",
+        "statue",
+        "portal-lion",
+        "image",
+        "portal-bull",
+        "storm-god",
+        "stele",
+        "inscription",
+        "bull-base",
+        "fragment",
+        "king",
+        "complex"
+      ],
+      "languages": [
+        "aramaic",
+        "assyrian",
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 38.4084015,
+      "latitude": 36.8488998,
+      "coordinate_accuracy": "certain",
+      "museum": "Aleppo Museum; Louvre; Ancient Orient Museum of Istanbul; Raqqa Museum",
+      "dimensions_cm": "100x108x150; 145; 200; 260x360; 156x240",
+      "in_situ": "yes; no",
+      "url": "https://www.hittitemonuments.com/arslantas2/"
+    },
+    {
+      "id": "hmsi:73",
+      "object_id": 73,
+      "name": "Birecik",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele",
+        "base",
+        "deity",
+        "kubaba",
+        "inscription",
+        "image"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 37.9772987,
+      "latitude": 37.0252991,
+      "coordinate_accuracy": "representative",
+      "museum": "British Museum",
+      "dimensions_cm": "124+48+24 (?); 125x48; 42x81x33",
+      "in_situ": "no",
+      "url": "https://www.hittitemonuments.com/birecik/; https://www.britishmuseum.org/collection/object/W_SOC-14"
+    },
+    {
+      "id": "hmsi:74",
+      "object_id": 74,
+      "name": "Tell Halaf",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "complex",
+        "orthostat",
+        "statue",
+        "image",
+        "fragment",
+        "winged-sun-disk",
+        "lion-base",
+        "king",
+        "portal-sphinx",
+        "bull",
+        "lion",
+        "deity",
+        "sphinx",
+        "winged-bull",
+        "winged-genie",
+        "winged-lion",
+        "lammaššu"
+      ],
+      "languages": [],
+      "has_luwian": false,
+      "longitude": 40.0396996,
+      "latitude": 36.8264999,
+      "coordinate_accuracy": "certain",
+      "museum": "Vorderasiatisches Museum Berlin; Aleppo Museum; Louvre; Metropolitan Museum",
+      "dimensions_cm": null,
+      "in_situ": "yes",
+      "url": "https://www.hittitemonuments.com/tellhalaf/"
+    },
+    {
+      "id": "hmsi:75",
+      "object_id": 75,
+      "name": "Arslantepe",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "orthostat",
+        "statue",
+        "inscription",
+        "complex",
+        "image",
+        "portal-lion",
+        "king",
+        "fragment",
+        "storm-god",
+        "stele",
+        "stag-god",
+        "karhuha",
+        "kubaba",
+        "lion-man",
+        "winged-genie",
+        "bird-man",
+        "šarruma",
+        "šauška",
+        "deity",
+        "moon-god",
+        "sun-god"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 38.3610001,
+      "latitude": 38.3823013,
+      "coordinate_accuracy": "certain",
+      "museum": "Anatolian Civilizations Museum in Ankara; Malatya Museum; Louvre",
+      "dimensions_cm": "60x40x20: 40; 320 (360); 130x90; 42x77x16; 53x123x30; 83x51x43; 87x195; 70x100; 68x82; 74x42; 73x47/38/50; 49x56; 46x81; 100x46; 45x53",
+      "in_situ": "yes; no",
+      "url": "https://www.hittitemonuments.com/arslantepe/"
+    },
+    {
+      "id": "hmsi:76",
+      "object_id": 76,
+      "name": "Kürtül",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele",
+        "inscription",
+        "image",
+        "storm-god"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 36.7401009,
+      "latitude": 37.6353989,
+      "coordinate_accuracy": "representative",
+      "museum": "Kahramanmaraş Museum",
+      "dimensions_cm": null,
+      "in_situ": "?",
+      "url": "https://www.hittitemonuments.com/kurtul/"
+    },
+    {
+      "id": "hmsi:77",
+      "object_id": 77,
+      "name": "Kahramanmaraş",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele",
+        "statue",
+        "inscription",
+        "funerary-stele",
+        "portal-lion",
+        "king",
+        "image",
+        "orthostat",
+        "sphinx",
+        "bull-base",
+        "column-base?",
+        "building inscription",
+        "complex?",
+        "storm-god"
+      ],
+      "languages": [
+        "luwian",
+        "roman"
+      ],
+      "has_luwian": true,
+      "longitude": 36.9365997,
+      "latitude": 37.5844994,
+      "coordinate_accuracy": "certain",
+      "museum": "Kahramanmaraş Museum; New York Metropolitan Museum of Art; Louvre; Vorderasiatisches Museum in Berlin; Simon Janashia Museum of Georgia (Tibilisi); Hermitage Museum in St. Petersburg; Boston Museum of Fine Arts; Bible Lands Museum in Jerusalem; Istanbul Archaeology Museum; Adana Archaeology Museum; Antakya Museum; Anatolian Civilizations Museum in Ankara",
+      "dimensions_cm": "67x52; 44x45; 29/21x28; 42x61; 48x32; 100x56; 76x55x31; 61x31; 80x28x16; 60x50; 107x70; 36x44; 90x44; 110x56; 127x40; 100x60; 35x22; 27x52; 76x56x26; 73x41x25; 50x25; 134x32; 32x32; 87x40; 42x62; 55x31; 128x85x35; 46x28; 24x42; 60x85; 20x15; 42x31; 84x79; 60x60; 65x29; 58x57; 94x81; 106x65; 71x78; 56x50; 80x60; 90x90; 61x39x12; 123x87; 38x66",
+      "in_situ": "no; yes",
+      "url": "https://www.hittitemonuments.com/maras/"
+    },
+    {
+      "id": "hmsi:78",
+      "object_id": 78,
+      "name": "Karaburçlu",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele",
+        "inscription",
+        "image"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 36.7002983,
+      "latitude": 37.1439018,
+      "coordinate_accuracy": "representative",
+      "museum": "Istanbul Archaeology Museum",
+      "dimensions_cm": "110x90x45",
+      "in_situ": "?",
+      "url": "https://www.hittitemonuments.com/karaburclu/"
+    },
+    {
+      "id": "hmsi:79",
+      "object_id": 79,
+      "name": "Gözlühöyük",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "orthostat",
+        "image",
+        "storm-god",
+        "fragment",
+        "stele",
+        "funerary-stele?"
+      ],
+      "languages": [],
+      "has_luwian": false,
+      "longitude": 36.7806015,
+      "latitude": 37.1404991,
+      "coordinate_accuracy": "representative",
+      "museum": "Gaziantep Archaeology Museum",
+      "dimensions_cm": "140x100x67",
+      "in_situ": "?",
+      "url": "https://www.hittitemonuments.com/gozluhoyuk/"
+    },
+    {
+      "id": "hmsi:80",
+      "object_id": 80,
+      "name": "Sakçagözü",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "compelx",
+        "statue",
+        "orthostat",
+        "image",
+        "portal-lion",
+        "base",
+        "winged-sundisk",
+        "fragment",
+        "deity",
+        "winged-genie",
+        "lammaššu",
+        "king?",
+        "sphinx-base",
+        "column-base"
+      ],
+      "languages": [],
+      "has_luwian": false,
+      "longitude": 36.9342003,
+      "latitude": 37.1716995,
+      "coordinate_accuracy": "representative",
+      "museum": "Anatolian Civilizations Museum in Ankara; Vorderasiatisches Museum Berlin",
+      "dimensions_cm": "116x265x50",
+      "in_situ": "yes; no",
+      "url": "https://www.hittitemonuments.com/sakcagozu/"
+    },
+    {
+      "id": "hmsi:81",
+      "object_id": 81,
+      "name": "Gaziantep",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele",
+        "funerary-stele",
+        "statue",
+        "image",
+        "storm-god",
+        "portal-lion",
+        "complex?",
+        "base",
+        "king?",
+        "inscription"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 37.3771019,
+      "latitude": 37.0691986,
+      "coordinate_accuracy": "certain",
+      "museum": "Gaziantep Archaeology Museum",
+      "dimensions_cm": "50; 85x78; 104x76x35; 69x55x19; 86x94x70; 76x46x15; 72x27x20; 60x30x83",
+      "in_situ": "yes; no",
+      "url": "https://www.hittitemonuments.com/gaziantep/"
+    },
+    {
+      "id": "hmsi:82",
+      "object_id": 82,
+      "name": "Körkün",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele",
+        "inscription",
+        "image",
+        "storm-god"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 37.4408989,
+      "latitude": 36.9667015,
+      "coordinate_accuracy": "representative",
+      "museum": "Gaziantep Archaeology Museum",
+      "dimensions_cm": null,
+      "in_situ": "?",
+      "url": "https://www.hittitemonuments.com/korkun/"
+    },
+    {
+      "id": "hmsi:83",
+      "object_id": 83,
+      "name": "Tünp",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele",
+        "inscription",
+        "fragment"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 37.4597015,
+      "latitude": 36.8471985,
+      "coordinate_accuracy": "representative",
+      "museum": "Gaziantep Archaeology Museum",
+      "dimensions_cm": "90",
+      "in_situ": "no; ?",
+      "url": "https://www.hittitemonuments.com/tunp/"
+    },
+    {
+      "id": "hmsi:84",
+      "object_id": 84,
+      "name": "Ekinveren/Tilsevet",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "funerary-stele",
+        "inscription"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 37.6596985,
+      "latitude": 36.8762016,
+      "coordinate_accuracy": "representative",
+      "museum": "Gaziantep Archaeology Museum",
+      "dimensions_cm": "160",
+      "in_situ": "?",
+      "url": "https://www.hittitemonuments.com/tilsevet/"
+    },
+    {
+      "id": "hmsi:85",
+      "object_id": 85,
+      "name": "Kelekli",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele",
+        "inscription",
+        "image",
+        "fragment",
+        "storm-god?",
+        "king?"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 37.9901009,
+      "latitude": 36.9151001,
+      "coordinate_accuracy": "representative",
+      "museum": "Vorderasiatisches Museum Berlin",
+      "dimensions_cm": "120",
+      "in_situ": "?",
+      "url": "https://www.hittitemonuments.com/kelekli/"
+    },
+    {
+      "id": "hmsi:86",
+      "object_id": 86,
+      "name": "Asmacık",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele",
+        "inscription",
+        "image",
+        "fragment",
+        "storm-god",
+        "orthostat"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 37.6287994,
+      "latitude": 36.7621994,
+      "coordinate_accuracy": "representative",
+      "museum": "Gaziantep Archaeology Museum; Anatolian Civilizations Museum of Ankara",
+      "dimensions_cm": "80x41x20; 73x44x29; 130x70x50",
+      "in_situ": "no",
+      "url": "https://www.hittitemonuments.com/asmacik/"
+    },
+    {
+      "id": "hmsi:87",
+      "object_id": 87,
+      "name": "Cekke",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele",
+        "storm-god",
+        "image",
+        "inscription"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 37.2952995,
+      "latitude": 36.607399,
+      "coordinate_accuracy": "representative",
+      "museum": "Aleppo Museum",
+      "dimensions_cm": "160",
+      "in_situ": "?",
+      "url": "https://www.hittitemonuments.com/cekke/"
+    },
+    {
+      "id": "hmsi:88",
+      "object_id": 88,
+      "name": "Karasu",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "rock relief",
+        "image",
+        "deity?"
+      ],
+      "languages": [],
+      "has_luwian": false,
+      "longitude": 37.9081993,
+      "latitude": 37.4306984,
+      "coordinate_accuracy": "representative",
+      "museum": "in situ",
+      "dimensions_cm": null,
+      "in_situ": "yes",
+      "url": "https://www.hittitemonuments.com/karasu/"
+    },
+    {
+      "id": "hmsi:89",
+      "object_id": 89,
+      "name": "Izgın",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele",
+        "inscription"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 37.0964012,
+      "latitude": 38.2386017,
+      "coordinate_accuracy": "representative",
+      "museum": "Istanbul Archaeology Museum",
+      "dimensions_cm": "245",
+      "in_situ": "no",
+      "url": "https://www.hittitemonuments.com/izgin/"
+    },
+    {
+      "id": "hmsi:90",
+      "object_id": 90,
+      "name": "Bahçe",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele",
+        "inscription"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 34.9457016,
+      "latitude": 38.7731018,
+      "coordinate_accuracy": "representative",
+      "museum": "Kayseri Museum",
+      "dimensions_cm": null,
+      "in_situ": "?",
+      "url": "https://www.hittitemonuments.com/bahcekoy/"
+    },
+    {
+      "id": "hmsi:91",
+      "object_id": 91,
+      "name": "Sivasa",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "rock inscription"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 34.3019981,
+      "latitude": 38.6576004,
+      "coordinate_accuracy": "representative",
+      "museum": "in situ",
+      "dimensions_cm": "400x560x310",
+      "in_situ": "yes",
+      "url": "https://www.hittitemonuments.com/sivasa/"
+    },
+    {
+      "id": "hmsi:92",
+      "object_id": 92,
+      "name": "Topada",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "rock inscription"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 34.5060005,
+      "latitude": 38.4743004,
+      "coordinate_accuracy": "representative",
+      "museum": "in situ",
+      "dimensions_cm": null,
+      "in_situ": "yes",
+      "url": "https://www.hittitemonuments.com/topada/"
+    },
+    {
+      "id": "hmsi:93",
+      "object_id": 93,
+      "name": "Burunkaya",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "rock inscription"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 34.1301994,
+      "latitude": 38.3946991,
+      "coordinate_accuracy": "representative",
+      "museum": null,
+      "dimensions_cm": null,
+      "in_situ": "no",
+      "url": "https://www.hittitemonuments.com/burunkaya/"
+    },
+    {
+      "id": "hmsi:94",
+      "object_id": 94,
+      "name": "Keşlik Yayla",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele",
+        "inscription",
+        "image",
+        "storm-god"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 34.4065018,
+      "latitude": 38.0323982,
+      "coordinate_accuracy": "tentative",
+      "museum": "Niğde Museum",
+      "dimensions_cm": "150",
+      "in_situ": "?",
+      "url": "https://www.hittitemonuments.com/keslik/"
+    },
+    {
+      "id": "hmsi:95",
+      "object_id": 95,
+      "name": "Darende",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele",
+        "inscription",
+        "image",
+        "Hepat",
+        "deity",
+        "sharruma",
+        "king"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 37.4924011,
+      "latitude": 38.5553017,
+      "coordinate_accuracy": "representative",
+      "museum": "Anatolian Civilizations Museum in Ankara",
+      "dimensions_cm": "79x30x20",
+      "in_situ": "no",
+      "url": "https://www.hittitemonuments.com/darende/"
+    },
+    {
+      "id": "hmsi:96",
+      "object_id": 96,
+      "name": "Gürün",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "rock inscription"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 37.2711983,
+      "latitude": 38.7212982,
+      "coordinate_accuracy": "representative",
+      "museum": "in situ",
+      "dimensions_cm": null,
+      "in_situ": "yes",
+      "url": "https://www.hittitemonuments.com/gurun/"
+    },
+    {
+      "id": "hmsi:97",
+      "object_id": 97,
+      "name": "Şırzı",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "rock inscription?",
+        "fragment"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 37.9174004,
+      "latitude": 38.8857002,
+      "coordinate_accuracy": "representative",
+      "museum": "in situ?",
+      "dimensions_cm": null,
+      "in_situ": "?",
+      "url": "https://www.hittitemonuments.com/sirzi/"
+    },
+    {
+      "id": "hmsi:98",
+      "object_id": 98,
+      "name": "Kötükale",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "rock inscription"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 37.6547012,
+      "latitude": 38.4832993,
+      "coordinate_accuracy": "representative",
+      "museum": "in situ",
+      "dimensions_cm": null,
+      "in_situ": "yes",
+      "url": "https://www.hittitemonuments.com/kotukale/"
+    },
+    {
+      "id": "hmsi:99",
+      "object_id": 99,
+      "name": "Ancoz",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "fragment",
+        "building inscription",
+        "image",
+        "relief",
+        "Kubaba?"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 38.7677994,
+      "latitude": 37.6869011,
+      "coordinate_accuracy": "representative",
+      "museum": "Adıyaman Museum; Adana Museum; unclear",
+      "dimensions_cm": null,
+      "in_situ": "no",
+      "url": "https://www.hittitemonuments.com/ancoz/"
+    },
+    {
+      "id": "hmsi:100",
+      "object_id": 100,
+      "name": "Malpinarı",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "rock relief",
+        "inscription",
+        "image",
+        "king?"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 38.1352997,
+      "latitude": 37.5754013,
+      "coordinate_accuracy": "representative",
+      "museum": "in situ",
+      "dimensions_cm": "180x90",
+      "in_situ": "yes",
+      "url": "https://www.hittitemonuments.com/malpinari/"
+    },
+    {
+      "id": "hmsi:101",
+      "object_id": 101,
+      "name": "Boybeypınarı",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "building inscription"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 37.8685989,
+      "latitude": 37.5284004,
+      "coordinate_accuracy": "representative",
+      "museum": "Anatolian Civilizations Museum in Ankara",
+      "dimensions_cm": null,
+      "in_situ": "no",
+      "url": "https://www.hittitemonuments.com/boybeypinari/"
+    },
+    {
+      "id": "hmsi:102",
+      "object_id": 102,
+      "name": "Gölpınar",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele",
+        "image",
+        "storm-god",
+        "stag-god",
+        "statue",
+        "fragment"
+      ],
+      "languages": [
+        "aramaic"
+      ],
+      "has_luwian": false,
+      "longitude": 38.8179016,
+      "latitude": 37.3326988,
+      "coordinate_accuracy": "representative",
+      "museum": "Museum",
+      "dimensions_cm": "116x42; 116x75x20",
+      "in_situ": "?; no",
+      "url": "https://www.hittitemonuments.com/golpinar/"
+    },
+    {
+      "id": "hmsi:103",
+      "object_id": 103,
+      "name": "Kabahaydar",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "statue",
+        "bull-base",
+        "portal-bull",
+        "statue-base"
+      ],
+      "languages": [],
+      "has_luwian": false,
+      "longitude": 38.9095001,
+      "latitude": 37.5079002,
+      "coordinate_accuracy": "representative",
+      "museum": "Şanlıurfa Museum",
+      "dimensions_cm": "120x84x60; 150x34x60",
+      "in_situ": "?",
+      "url": "https://www.hittitemonuments.com/kabahaydar/"
+    },
+    {
+      "id": "hmsi:104",
+      "object_id": 104,
+      "name": "Haçgöz",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "statue",
+        "inscription",
+        "bull-base",
+        "lion"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 39.3186989,
+      "latitude": 37.7538986,
+      "coordinate_accuracy": "representative",
+      "museum": null,
+      "dimensions_cm": "110x82x72; 310x226x53",
+      "in_situ": "?",
+      "url": "https://www.hittitemonuments.com/hacgoz/"
+    },
+    {
+      "id": "hmsi:105",
+      "object_id": 105,
+      "name": "Karahöyük",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele",
+        "inscription"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 37.1879997,
+      "latitude": 38.3017006,
+      "coordinate_accuracy": "representative",
+      "museum": "Anatolian Civilizations Museum in Ankara",
+      "dimensions_cm": "270",
+      "in_situ": "yes",
+      "url": "https://www.hittitemonuments.com/karahoyuk/"
+    },
+    {
+      "id": "hmsi:106",
+      "object_id": 106,
+      "name": "Tanır",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "rock inscription"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 36.9194984,
+      "latitude": 38.3774986,
+      "coordinate_accuracy": "representative",
+      "museum": "in situ",
+      "dimensions_cm": "270",
+      "in_situ": "yes",
+      "url": "https://www.hittitemonuments.com/tanir/"
+    },
+    {
+      "id": "hmsi:107",
+      "object_id": 107,
+      "name": "Arslantaş",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "statue",
+        "portal-lion"
+      ],
+      "languages": [],
+      "has_luwian": false,
+      "longitude": 37.2999001,
+      "latitude": 38.4916,
+      "coordinate_accuracy": "representative",
+      "museum": "Yeniköy village of Darende",
+      "dimensions_cm": null,
+      "in_situ": "yes",
+      "url": "https://www.hittitemonuments.com/arslantas/"
+    },
+    {
+      "id": "hmsi:108",
+      "object_id": 108,
+      "name": "Palanga",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "statue",
+        "inscription"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 37.3970985,
+      "latitude": 38.5256004,
+      "coordinate_accuracy": "representative",
+      "museum": "Ancient Orient Museum Instanbul",
+      "dimensions_cm": "130",
+      "in_situ": "?",
+      "url": "https://www.hittitemonuments.com/palanga/"
+    },
+    {
+      "id": "hmsi:109",
+      "object_id": 109,
+      "name": "Eğrek",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele",
+        "inscription",
+        "funerary-stele?"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 35.6917,
+      "latitude": 38.6834984,
+      "coordinate_accuracy": "representative",
+      "museum": "Istanbul Archaeology Museum",
+      "dimensions_cm": null,
+      "in_situ": "no",
+      "url": "https://www.hittitemonuments.com/egrek/"
+    },
+    {
+      "id": "hmsi:110",
+      "object_id": 110,
+      "name": "Erkilet",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "fragment",
+        "inscription",
+        "building inscription?"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 35.4504013,
+      "latitude": 38.8238983,
+      "coordinate_accuracy": "representative",
+      "museum": "Kayseri Museum",
+      "dimensions_cm": "89x76; 81x63",
+      "in_situ": "?",
+      "url": "https://www.hittitemonuments.com/erkilet/"
+    },
+    {
+      "id": "hmsi:111",
+      "object_id": 111,
+      "name": "Tekirderbent",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele?",
+        "building inscription?",
+        "orthostat?",
+        "fragment",
+        "inscription"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 35.5238991,
+      "latitude": 38.5479012,
+      "coordinate_accuracy": "representative",
+      "museum": "Kayseri Museum",
+      "dimensions_cm": null,
+      "in_situ": "no",
+      "url": "https://www.hittitemonuments.com/tekirderbent/"
+    },
+    {
+      "id": "hmsi:112",
+      "object_id": 112,
+      "name": "İspekçür",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele",
+        "inscription",
+        "image",
+        "king?"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 37.7274017,
+      "latitude": 38.5141983,
+      "coordinate_accuracy": "representative",
+      "museum": "Sivas Museum",
+      "dimensions_cm": "200(?)",
+      "in_situ": "?",
+      "url": "https://www.hittitemonuments.com/ispekcur/"
+    },
+    {
+      "id": "hmsi:113",
+      "object_id": 113,
+      "name": "Kızıldağ",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "rock relief",
+        "inscription",
+        "image",
+        "king",
+        "complex"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 33.0783005,
+      "latitude": 37.4956017,
+      "coordinate_accuracy": "representative",
+      "museum": null,
+      "dimensions_cm": null,
+      "in_situ": "yes",
+      "url": "https://www.hittitemonuments.com/kizildag/"
+    },
+    {
+      "id": "hmsi:114",
+      "object_id": 114,
+      "name": "Hisarcık",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele",
+        "inscription",
+        "rock inscription"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 35.5135002,
+      "latitude": 38.6408997,
+      "coordinate_accuracy": "representative",
+      "museum": "Ancient Orient Museum Instanbul",
+      "dimensions_cm": "60c60",
+      "in_situ": "yes; no",
+      "url": "https://www.hittitemonuments.com/hisarcik/"
+    },
+    {
+      "id": "hmsi:115",
+      "object_id": 115,
+      "name": "Karadağ",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "rock inscription"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 33.1576004,
+      "latitude": 37.3717003,
+      "coordinate_accuracy": "representative",
+      "museum": "in situ",
+      "dimensions_cm": null,
+      "in_situ": "yes",
+      "url": "https://www.hittitemonuments.com/karadag/"
+    },
+    {
+      "id": "hmsi:116",
+      "object_id": 116,
+      "name": "Veliisa",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele",
+        "inscription",
+        "fragment"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 34.7123985,
+      "latitude": 38.2187996,
+      "coordinate_accuracy": "representative",
+      "museum": "Niğde Museum",
+      "dimensions_cm": null,
+      "in_situ": "?",
+      "url": "https://www.hittitemonuments.com/veliisa/"
+    },
+    {
+      "id": "hmsi:117",
+      "object_id": 117,
+      "name": "Ereğli",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "base",
+        "inscription",
+        "fragment"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 34.0475998,
+      "latitude": 37.5149994,
+      "coordinate_accuracy": "representative",
+      "museum": "Ereğli Museum",
+      "dimensions_cm": "55x33x27",
+      "in_situ": "no",
+      "url": "https://www.hittitemonuments.com/eregli/"
+    },
+    {
+      "id": "hmsi:118",
+      "object_id": 118,
+      "name": "Türkmen-Karahöyük",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "orthostat?",
+        "stele",
+        "fragment",
+        "inscription"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 32.448101,
+      "latitude": 37.8204994,
+      "coordinate_accuracy": "representative",
+      "museum": "Konya Museum",
+      "dimensions_cm": null,
+      "in_situ": "?",
+      "url": "https://www.hittitemonuments.com/turkmen/"
+    },
+    {
+      "id": "hmsi:119",
+      "object_id": 119,
+      "name": "Cebelireis Dağı",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "inscription",
+        "fragment"
+      ],
+      "languages": [
+        "phoenician"
+      ],
+      "has_luwian": false,
+      "longitude": 32.1651993,
+      "latitude": 36.5102997,
+      "coordinate_accuracy": "representative",
+      "museum": "Alanya Museum",
+      "dimensions_cm": "54x31x17",
+      "in_situ": "no",
+      "url": "https://www.hittitemonuments.com/cebelireis/"
+    },
+    {
+      "id": "hmsi:120",
+      "object_id": 120,
+      "name": "Yumurtalık",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "funerary-stele",
+        "stele",
+        "fragment",
+        "image",
+        "winged-sun-disk"
+      ],
+      "languages": [],
+      "has_luwian": false,
+      "longitude": 35.7900009,
+      "latitude": 36.7683983,
+      "coordinate_accuracy": "representative",
+      "museum": "Adana Museum",
+      "dimensions_cm": "110x51x20",
+      "in_situ": "?",
+      "url": "https://www.hittitemonuments.com/yumurtalik/"
+    },
+    {
+      "id": "hmsi:121",
+      "object_id": 121,
+      "name": "Arsuz",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele",
+        "inscription",
+        "image",
+        "storm-god",
+        "king?"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 35.8824005,
+      "latitude": 36.412899,
+      "coordinate_accuracy": "representative",
+      "museum": "Hatay Museum",
+      "dimensions_cm": "220x50; 220x50",
+      "in_situ": null,
+      "url": "https://www.hittitemonuments.com/arsuz/"
+    },
+    {
+      "id": "hmsi:122",
+      "object_id": 122,
+      "name": "Jisr El Hadid",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele?",
+        "inscription",
+        "fragment",
+        "orthostat?",
+        "image?",
+        "statue-base"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 36.3526993,
+      "latitude": 36.2477989,
+      "coordinate_accuracy": "representative",
+      "museum": "Oriental Institute of Chicago; Antakya Museum",
+      "dimensions_cm": "25x35; 103x70x40",
+      "in_situ": "no; ?",
+      "url": "https://www.hittitemonuments.com/jisrelhadid/"
+    },
+    {
+      "id": "hmsi:123",
+      "object_id": 123,
+      "name": "Gözecik",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele?",
+        "statue",
+        "portal-lion"
+      ],
+      "languages": [],
+      "has_luwian": false,
+      "longitude": 38.1230011,
+      "latitude": 39.2504005,
+      "coordinate_accuracy": "representative",
+      "museum": "Sivas Museum",
+      "dimensions_cm": "200x150",
+      "in_situ": "?",
+      "url": "https://www.hittitemonuments.com/gozecik/"
+    },
+    {
+      "id": "hmsi:124",
+      "object_id": 124,
+      "name": "Kültepe",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "orthostat",
+        "image",
+        "fragment",
+        "deity"
+      ],
+      "languages": [],
+      "has_luwian": false,
+      "longitude": 35.6348,
+      "latitude": 38.8508987,
+      "coordinate_accuracy": "certain",
+      "museum": "Kayseri Museum",
+      "dimensions_cm": "90x70",
+      "in_situ": "yes",
+      "url": "https://www.hittitemonuments.com/kultepe/"
+    },
+    {
+      "id": "hmsi:125",
+      "object_id": 125,
+      "name": "Kuşçu-Boyacı",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "rock relief",
+        "inscription",
+        "image",
+        "portal-lion"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 35.4883995,
+      "latitude": 38.9499016,
+      "coordinate_accuracy": "representative",
+      "museum": "in situ",
+      "dimensions_cm": "135x86;",
+      "in_situ": "yes",
+      "url": "https://www.hittitemonuments.com/kuscu/"
+    },
+    {
+      "id": "hmsi:126",
+      "object_id": 126,
+      "name": "Tavşantepe",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele",
+        "fragment",
+        "base",
+        "image",
+        "deity?",
+        "winged-genie",
+        "inscription"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 34.4248009,
+      "latitude": 38.087101,
+      "coordinate_accuracy": "tentative",
+      "museum": "Niğde Museum",
+      "dimensions_cm": "210x100; 125x80;",
+      "in_situ": "?; yes",
+      "url": "https://www.hittitemonuments.com/tavsantepe/"
+    },
+    {
+      "id": "hmsi:127",
+      "object_id": 127,
+      "name": "Şekerli",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele",
+        "inscription",
+        "fragment",
+        "storm-god",
+        "image",
+        "winged-sun-disk"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 39.3875999,
+      "latitude": 37.5677986,
+      "coordinate_accuracy": "representative",
+      "museum": "Şanlıurfa Museum",
+      "dimensions_cm": null,
+      "in_situ": "?",
+      "url": "https://www.hittitemonuments.com/sekerli/"
+    },
+    {
+      "id": "hmsi:128",
+      "object_id": 128,
+      "name": "Sevdili",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "statue",
+        "portal-lion"
+      ],
+      "languages": [],
+      "has_luwian": false,
+      "longitude": 37.5651016,
+      "latitude": 38.2575989,
+      "coordinate_accuracy": "representative",
+      "museum": "Kahramanmaraş Museum",
+      "dimensions_cm": null,
+      "in_situ": "yes",
+      "url": "https://www.hittitemonuments.com/sevdili/"
+    },
+    {
+      "id": "hmsi:129",
+      "object_id": 129,
+      "name": "Adıyaman",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele",
+        "inscription",
+        "storm-god",
+        "fragment",
+        "image"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 38.2672997,
+      "latitude": 37.7626991,
+      "coordinate_accuracy": "representative",
+      "museum": "Adıyaman Museum",
+      "dimensions_cm": "100x30x20; 72x50",
+      "in_situ": "no",
+      "url": "https://www.hittitemonuments.com/adiyaman/"
+    },
+    {
+      "id": "hmsi:130",
+      "object_id": 130,
+      "name": "Samsat",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele",
+        "inscription",
+        "imgae",
+        "fragment",
+        "column-base",
+        "king"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 38.4903984,
+      "latitude": 37.5082016,
+      "coordinate_accuracy": "representative",
+      "museum": "Adıyaman Museum",
+      "dimensions_cm": "200x61x40;17x21; 30x32",
+      "in_situ": "yes",
+      "url": "https://www.hittitemonuments.com/samsat/"
+    },
+    {
+      "id": "hmsi:131",
+      "object_id": 131,
+      "name": "Kırık Bayır",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "orthostat",
+        "image",
+        "fragment"
+      ],
+      "languages": [],
+      "has_luwian": false,
+      "longitude": 38.3837013,
+      "latitude": 37.5441017,
+      "coordinate_accuracy": "representative",
+      "museum": "Urfa Museum",
+      "dimensions_cm": "83x55x17",
+      "in_situ": "?",
+      "url": "https://www.hittitemonuments.com/kirikbayir/"
+    },
+    {
+      "id": "hmsi:132",
+      "object_id": 132,
+      "name": "Sefalı",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "statue",
+        "bull-base",
+        "statue-base",
+        "fragment",
+        "stele",
+        "image",
+        "portal-bull?"
+      ],
+      "languages": [],
+      "has_luwian": false,
+      "longitude": 39.3324013,
+      "latitude": 37.2624016,
+      "coordinate_accuracy": "representative",
+      "museum": "Şanlıurfa Museum",
+      "dimensions_cm": "100x95x85; 90x61x59",
+      "in_situ": "?",
+      "url": "https://www.hittitemonuments.com/sefali/"
+    },
+    {
+      "id": "hmsi:133",
+      "object_id": 133,
+      "name": "Şanlıurfa",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "statue",
+        "orthostat",
+        "image",
+        "deity?",
+        "sphinx-base?",
+        "portal-sphinx?",
+        "lion-base?",
+        "portal-lion?",
+        "fragment"
+      ],
+      "languages": [],
+      "has_luwian": false,
+      "longitude": 38.790699,
+      "latitude": 37.1484985,
+      "coordinate_accuracy": "representative",
+      "museum": "Şanlıurfa Museum",
+      "dimensions_cm": "75x110",
+      "in_situ": "?",
+      "url": "https://www.hittitemonuments.com/urfa/"
+    },
+    {
+      "id": "hmsi:134",
+      "object_id": 134,
+      "name": "Külaflı Tepe",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "base?",
+        "inscription",
+        "fragment"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 38.8675995,
+      "latitude": 37.3739014,
+      "coordinate_accuracy": "representative",
+      "museum": "Şanlıurfa Muse",
+      "dimensions_cm": "60x37",
+      "in_situ": "?",
+      "url": "https://www.hittitemonuments.com/kulafli/"
+    },
+    {
+      "id": "hmsi:135",
+      "object_id": 135,
+      "name": "İncirli",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele",
+        "inscription, image",
+        "king?"
+      ],
+      "languages": [
+        "luwian",
+        "assyrian",
+        "phoenician",
+        "greek"
+      ],
+      "has_luwian": true,
+      "longitude": 36.9552002,
+      "latitude": 37.2588997,
+      "coordinate_accuracy": "representative",
+      "museum": "Gaziantep Archaeology Museum",
+      "dimensions_cm": null,
+      "in_situ": "?",
+      "url": "https://www.hittitemonuments.com/incirli/"
+    },
+    {
+      "id": "hmsi:136",
+      "object_id": 136,
+      "name": "Söğütlü",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele",
+        "fragment",
+        "image"
+      ],
+      "languages": [],
+      "has_luwian": false,
+      "longitude": 37.1986008,
+      "latitude": 37.4883995,
+      "coordinate_accuracy": "representative",
+      "museum": "Adana Museum",
+      "dimensions_cm": "120x56",
+      "in_situ": "?",
+      "url": "https://www.hittitemonuments.com/sogutlu/"
+    },
+    {
+      "id": "hmsi:137",
+      "object_id": 137,
+      "name": "Hacıbebekli",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele",
+        "inscription",
+        "image",
+        "deity",
+        "stag-god?"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 36.9124985,
+      "latitude": 37.3470993,
+      "coordinate_accuracy": "representative",
+      "museum": "Adana Museum",
+      "dimensions_cm": "120x65x34",
+      "in_situ": "?",
+      "url": "https://www.hittitemonuments.com/hacibebekli/"
+    },
+    {
+      "id": "hmsi:138",
+      "object_id": 138,
+      "name": "Germiş",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "funerary-stele",
+        "image"
+      ],
+      "languages": [],
+      "has_luwian": false,
+      "longitude": 37.8403015,
+      "latitude": 36.8194008,
+      "coordinate_accuracy": "representative",
+      "museum": "Anatolian Civilizations Museum of Ankara",
+      "dimensions_cm": "100",
+      "in_situ": "?",
+      "url": "https://www.hittitemonuments.com/germis/"
+    },
+    {
+      "id": "hmsi:139",
+      "object_id": 139,
+      "name": "A‘zāz",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele?",
+        "inscription",
+        "fragment"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 37.0463982,
+      "latitude": 36.587101,
+      "coordinate_accuracy": "representative",
+      "museum": "Aleppo Museum",
+      "dimensions_cm": "36x34",
+      "in_situ": "?",
+      "url": "https://www.hittitemonuments.com/azaz/"
+    },
+    {
+      "id": "hmsi:140",
+      "object_id": 140,
+      "name": "Sıkızlar",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "complex(?)",
+        "statue",
+        "fragment",
+        "portal-lion?",
+        "lion-base?",
+        "portal-sphinx?",
+        "sphinx-base?",
+        "base",
+        "column-base",
+        "lion-base"
+      ],
+      "languages": [],
+      "has_luwian": false,
+      "longitude": 37.5984993,
+      "latitude": 36.6178017,
+      "coordinate_accuracy": "representative",
+      "museum": null,
+      "dimensions_cm": "360x140;",
+      "in_situ": "yes",
+      "url": "https://www.hittitemonuments.com/sikizlar/index.htm"
+    },
+    {
+      "id": "hmsi:141",
+      "object_id": 141,
+      "name": "Islahiye",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele",
+        "image",
+        "storm-god",
+        "funerary-stele?"
+      ],
+      "languages": [],
+      "has_luwian": false,
+      "longitude": 36.6344986,
+      "latitude": 37.0264015,
+      "coordinate_accuracy": "representative",
+      "museum": "Adana Museum; Gaziantep Archaeology Museum",
+      "dimensions_cm": "50x70; 70x140; 95x62x39",
+      "in_situ": "no",
+      "url": "https://www.hittitemonuments.com/islahiye/index.htm"
+    },
+    {
+      "id": "hmsi:142",
+      "object_id": 142,
+      "name": "Qal'at el Mudiq/Apamea",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele",
+        "inscription"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 36.4016991,
+      "latitude": 35.4194984,
+      "coordinate_accuracy": "representative",
+      "museum": "Aleppo Museum",
+      "dimensions_cm": "117x70x38",
+      "in_situ": "yes",
+      "url": "https://www.hittitemonuments.com/qalatelmudiq/"
+    },
+    {
+      "id": "hmsi:143",
+      "object_id": 143,
+      "name": "Mhardeh; Meharde",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele",
+        "inscription",
+        "image",
+        "deity?"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 36.5703011,
+      "latitude": 35.2490997,
+      "coordinate_accuracy": "representative",
+      "museum": "Aleppo Museum; Beirut Museum; Hama Museum",
+      "dimensions_cm": "200",
+      "in_situ": "?",
+      "url": "https://www.hittitemonuments.com/meharde/"
+    },
+    {
+      "id": "hmsi:144",
+      "object_id": 144,
+      "name": "Al-Hamah/Hamath",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "statue",
+        "orthostat",
+        "inscription",
+        "portal-lion",
+        "complex",
+        "stele",
+        "image",
+        "building inscription"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 36.7494011,
+      "latitude": 35.135601,
+      "coordinate_accuracy": "representative",
+      "museum": "Hama Museum; Aleppo Museum; Copenhagen; Istanbul Archaeology Museum",
+      "dimensions_cm": null,
+      "in_situ": "yes; no",
+      "url": "https://www.hittitemonuments.com/hama/"
+    },
+    {
+      "id": "hmsi:145",
+      "object_id": 145,
+      "name": "Restan",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele",
+        "inscription",
+        "fragment"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 36.7321014,
+      "latitude": 34.9286003,
+      "coordinate_accuracy": "representative",
+      "museum": "Louvre",
+      "dimensions_cm": null,
+      "in_situ": "?",
+      "url": "https://www.hittitemonuments.com/restan/"
+    },
+    {
+      "id": "hmsi:146",
+      "object_id": 146,
+      "name": "Tall Šṭīb",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele",
+        "inscription",
+        "fragment"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 37.0985985,
+      "latitude": 35.3181,
+      "coordinate_accuracy": "representative",
+      "museum": null,
+      "dimensions_cm": "76x66x38",
+      "in_situ": "?",
+      "url": "https://www.hittitemonuments.com/tallstib/"
+    },
+    {
+      "id": "hmsi:147",
+      "object_id": 147,
+      "name": "Hasanbeyli",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele",
+        "inscription",
+        "fragment"
+      ],
+      "languages": [
+        "phoenician",
+        "greek"
+      ],
+      "has_luwian": false,
+      "longitude": 36.5558014,
+      "latitude": 37.1314011,
+      "coordinate_accuracy": "representative",
+      "museum": "Vorderasiatisches Museum Berlin",
+      "dimensions_cm": "42x34x23",
+      "in_situ": "no",
+      "url": "https://www.hittitemonuments.com/hasanbeyli/"
+    },
+    {
+      "id": "hmsi:148",
+      "object_id": 148,
+      "name": "Çolaklı",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "statue",
+        "portal-lion"
+      ],
+      "languages": [],
+      "has_luwian": false,
+      "longitude": 36.5466995,
+      "latitude": 37.1651993,
+      "coordinate_accuracy": "representative",
+      "museum": "Adana Museum",
+      "dimensions_cm": "105x80",
+      "in_situ": "?",
+      "url": "https://www.hittitemonuments.com/colakli/"
+    },
+    {
+      "id": "hmsi:149",
+      "object_id": 149,
+      "name": "Atabey",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele",
+        "storm-god",
+        "image",
+        "fragment",
+        "king?"
+      ],
+      "languages": [],
+      "has_luwian": false,
+      "longitude": 38.405159,
+      "latitude": 38.481203,
+      "coordinate_accuracy": "tentative",
+      "museum": "Anatolian Civilizations Museum in Ankara",
+      "dimensions_cm": "153x57x33",
+      "in_situ": "?",
+      "url": "https://www.hittitemonuments.com/atabey/"
+    },
+    {
+      "id": "hmsi:150",
+      "object_id": 150,
+      "name": "Dokurcun",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele",
+        "deity",
+        "Kubaba",
+        "image",
+        "funerary-stele?"
+      ],
+      "languages": [],
+      "has_luwian": false,
+      "longitude": 37.205546,
+      "latitude": 36.905762,
+      "coordinate_accuracy": "tentative",
+      "museum": "Gaziantep Archaeology Museum",
+      "dimensions_cm": "120x52x30",
+      "in_situ": "?",
+      "url": "https://www.hittitemonuments.com/dokurcun/"
+    },
+    {
+      "id": "hmsi:151",
+      "object_id": 151,
+      "name": "Elbistan Höyük",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "orthostat",
+        "stele",
+        "fragment",
+        "image",
+        "sphinx"
+      ],
+      "languages": [],
+      "has_luwian": false,
+      "longitude": 36.745964,
+      "latitude": 37.078528,
+      "coordinate_accuracy": "certain",
+      "museum": "Istanbul Archaeology Museum",
+      "dimensions_cm": null,
+      "in_situ": "?",
+      "url": "https://www.hittitemonuments.com/elbistan/"
+    },
+    {
+      "id": "hmsi:152",
+      "object_id": 152,
+      "name": "Kayabaşı",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele",
+        "image"
+      ],
+      "languages": [],
+      "has_luwian": false,
+      "longitude": 36.51534,
+      "latitude": 36.926683,
+      "coordinate_accuracy": "representative",
+      "museum": "Gaziantep Archaeology Museum",
+      "dimensions_cm": "40x85x67",
+      "in_situ": "?",
+      "url": "https://www.hittitemonuments.com/kayabasi/"
+    },
+    {
+      "id": "hmsi:153",
+      "object_id": 153,
+      "name": "Aydınkaya",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele",
+        "storm-god",
+        "image"
+      ],
+      "languages": [],
+      "has_luwian": false,
+      "longitude": 37.526309,
+      "latitude": 36.833129,
+      "coordinate_accuracy": "representative",
+      "museum": "Gaziantep Archaeology Museum",
+      "dimensions_cm": "105x54x35",
+      "in_situ": "?",
+      "url": "https://www.hittitemonuments.com/aydinkaya/"
+    },
+    {
+      "id": "hmsi:154",
+      "object_id": 154,
+      "name": "Gerçin",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "statue",
+        "storm-god",
+        "inscription",
+        "king",
+        "fragment",
+        "hadad",
+        "lion-base"
+      ],
+      "languages": [
+        "aramaic"
+      ],
+      "has_luwian": false,
+      "longitude": 36.751585,
+      "latitude": 37.135196,
+      "coordinate_accuracy": "certain",
+      "museum": "Vorderasiatisches Museum Berlin; Istanbul Archaeology Museum",
+      "dimensions_cm": "354x113/92; 190x88",
+      "in_situ": "yes; no",
+      "url": "https://www.hittitemonuments.com/gercin/"
+    },
+    {
+      "id": "hmsi:155",
+      "object_id": 155,
+      "name": "Ördekburnu",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "funerary-stele",
+        "fragment",
+        "image",
+        "inscription",
+        "stele"
+      ],
+      "languages": [
+        "aramaic"
+      ],
+      "has_luwian": false,
+      "longitude": 36.627774,
+      "latitude": 36.94082,
+      "coordinate_accuracy": "representative",
+      "museum": "Istanbul Archaeology Museum",
+      "dimensions_cm": "120x54",
+      "in_situ": "?",
+      "url": "https://www.hittitemonuments.com/ordekburnu/"
+    },
+    {
+      "id": "hmsi:156",
+      "object_id": 156,
+      "name": "Ankara",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "fragment",
+        "inscription"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 32.861984,
+      "latitude": 39.937952,
+      "coordinate_accuracy": "representative",
+      "museum": "Anatolian Civilizations Museum in Ankara",
+      "dimensions_cm": "35x45x33",
+      "in_situ": "no",
+      "url": "https://www.hittitemonuments.com/ankara/"
+    },
+    {
+      "id": "hmsi:157",
+      "object_id": 157,
+      "name": "Dülük Baba",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele",
+        "fragment",
+        "inscription",
+        "image",
+        "deity",
+        "kubaba?"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 37.343957,
+      "latitude": 37.128139,
+      "coordinate_accuracy": "representative",
+      "museum": "Gaziantep Archaeology Museum",
+      "dimensions_cm": "40x29x19",
+      "in_situ": "no",
+      "url": "https://www.hittitemonuments.com/duluk/"
+    },
+    {
+      "id": "hmsi:158",
+      "object_id": 158,
+      "name": "Gürçay",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele",
+        "fragment",
+        "inscription",
+        "image",
+        "storm-god?",
+        "deity?",
+        "Kubaba?"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 38.03111,
+      "latitude": 36.882501,
+      "coordinate_accuracy": "representative",
+      "museum": null,
+      "dimensions_cm": "200x85x50",
+      "in_situ": "?",
+      "url": "https://www.hittitemonuments.com/gurcay/"
+    },
+    {
+      "id": "hmsi:159",
+      "object_id": 159,
+      "name": "Istanbul",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "fragment",
+        "inscription",
+        "stele"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 28.94966,
+      "latitude": 41.013841,
+      "coordinate_accuracy": "representative",
+      "museum": "Istanbul Archeology Museum",
+      "dimensions_cm": "39x25x21; 37x22x42",
+      "in_situ": "?",
+      "url": "https://www.hittitemonuments.com/istanbul/"
+    },
+    {
+      "id": "hmsi:160",
+      "object_id": 160,
+      "name": "Kâhta",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "fragment",
+        "inscription"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 38.63119,
+      "latitude": 37.794771,
+      "coordinate_accuracy": "representative",
+      "museum": "private collection",
+      "dimensions_cm": "24x20",
+      "in_situ": "?",
+      "url": "https://www.hittitemonuments.com/kahta/"
+    },
+    {
+      "id": "hmsi:161",
+      "object_id": 161,
+      "name": "Pancarlı",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "orthostat",
+        "storm-god",
+        "fragment",
+        "base",
+        "image",
+        "inscription",
+        "statue-base?"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 36.685281,
+      "latitude": 37.093157,
+      "coordinate_accuracy": "representative",
+      "museum": "Adana Museum",
+      "dimensions_cm": "108x103",
+      "in_situ": "?",
+      "url": "https://www.hittitemonuments.com/pancarli/"
+    },
+    {
+      "id": "hmsi:162",
+      "object_id": 162,
+      "name": "Saraga",
+      "periods": [
+        "Neo-Hittite Period"
+      ],
+      "monument_types": [
+        "stele",
+        "inscription",
+        "fragment"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 38.001012,
+      "latitude": 36.919583,
+      "coordinate_accuracy": "certain",
+      "museum": "Gaziantep Archaeology Museum",
+      "dimensions_cm": "55x34",
+      "in_situ": "?",
+      "url": "https://www.hittitemonuments.com/saraga/"
+    },
+    {
+      "id": "hmsi:163",
+      "object_id": 163,
+      "name": "Çalapverdi",
+      "periods": [
+        "Neo-Hittite Period",
+        "Empire Period"
+      ],
+      "monument_types": [
+        "stele",
+        "inscription",
+        "building inscription",
+        "orthostat?"
+      ],
+      "languages": [
+        "luwian"
+      ],
+      "has_luwian": true,
+      "longitude": 35.3049011,
+      "latitude": 39.2308998,
+      "coordinate_accuracy": "representative",
+      "museum": "Anatolian Civilizations Museum in Ankara; Yozgat Museum",
+      "dimensions_cm": "71x96; 66x84",
+      "in_situ": "no",
+      "url": "https://www.hittitemonuments.com/calapverdi/"
+    }
+  ]
+}

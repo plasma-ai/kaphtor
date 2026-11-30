@@ -5,7 +5,7 @@ desc: The confidence tiers, the tests a reading passes to rise a tier, and what 
 tags: [docs, linear-a]
 authors: "di Mino"
 created: 2026-10-22T18:14:10Z
-updated: 2026-11-03T00:00:00Z
+updated: 2026-11-30T14:36:44Z
 ---
 
 # Confidence
@@ -42,9 +42,10 @@ Four tests decide a reading's tier. They are judgments recorded on the reading's
 4. **Structural fit:** the value fits the CV grid and the Proto-Semitic consonant inventory.
 
 Tests 1 and 4 assume a Semitic language: they rank readings within that hypothesis and do not test it. The tests of
-the hypothesis itself are `shoresh-preregistration.md` (with Amendments A24–A25) and the deterministic, zero-LLM
-ten-kernel probabilistic suite in `models/language-id-kernel/` (`preregistration-draft.md`, `kernel-specs.md`,
-`reference.md` and `replication-guide.md`), which runs under strict Linear B sign values alone and supersedes the
+the hypothesis itself are `shoresh-preregistration.md` (Amendments A1–A23, plus code addenda A24–A25 in
+`tools/core/shoresh_cv.py` and `tools/core/shoresh_kernel_bridge.py`) and the deterministic, zero-LLM
+twelve-kernel probabilistic suite (Kernels A–L) in `models/language-id-kernel/` (`preregistration-draft.md`,
+`kernel-specs.md`, `reference.md` and `replication-guide.md`), which runs under strict Linear B sign values alone and supersedes the
 earlier standalone pre-registrations preserved in git history (`paradigm-b`, `meaning-shuffle`, `protocol-c` and
 `d7-structural`).
 

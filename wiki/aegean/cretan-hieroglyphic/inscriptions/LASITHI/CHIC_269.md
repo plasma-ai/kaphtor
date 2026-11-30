@@ -1,0 +1,57 @@
+---
+name: wiki/aegean/cretan-hieroglyphic/inscriptions/LASITHI/CHIC_269
+title: "CHIC_269 — Three-sided prism #269"
+desc: "Cretan Hieroglyphic inscription CHIC_269 (Prisme à 3 faces (S)), Lasithi (region), date unspecified."
+tags: ["aegean", "cretan-hieroglyphic", "inscription", "lasithi"]
+kind: "cretan_hieroglyphic_inscription"
+id: "CHIC_269"
+site: "Lasithi (region)"
+period: null
+status: "SOURCE_BACKED"
+created: 2026-11-30T18:47:11Z
+updated: 2026-11-30T18:47:11Z
+---
+
+# CHIC_269 — Three-sided prism #269
+
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/LASITHI/_index|..]]
+
+***
+
+<!-- BEGIN kaphtor:record -->
+
+## Record
+
+| Field | Value |
+|---|---|
+| ID | CHIC_269 |
+| CHIC number(s) | #269 |
+| Common name | Three-sided prism #269 |
+| Object type | Prisme à 3 faces (S) |
+| Category / layer | sceaux |
+| Material | Calcédoine |
+| Site | Lasithi (region) |
+| Site code | LASITHI |
+| Museum | HM/Coll. G. 3373 |
+| CMS reference | CMS III, • |
+| Edition / page ref | CMS III, •. |
+| Transcription confidence | HIGH |
+| Review status | SOURCE_BACKED |
+
+## Sign sequences
+
+| Face | Sequence | Direction | State | Notes / reading |
+|---|---|---|---|---|
+| alpha | `038-010-031\[` | unmarked | signs |  |
+| beta | `049-049\[` | unmarked | signs |  |
+| gamma | `\]046-044` | unmarked | signs |  |
+
+## Signs attested
+
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (curved stroke), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_046|CH_046]] (limb-like outline), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel).
+
+## Source
+
+CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+
+<!-- END kaphtor:record -->

@@ -1,18 +1,18 @@
 ---
 name: wiki/linear-a/words/S/SA_RU
 title: "SA-RU"
-desc: "šarru: king, prince (administrative title/category). Lexicon, CANDIDATE (tier 2)."
-tags: ["linear-a", "word", "tier-2", "noun", "personnel", "title"]
+desc: "śaʿru: barley (a grain kind in grain lists). Lexicon, CANDIDATE (tier 2)."
+tags: ["linear-a", "word", "tier-2", "commodity", "grain", "noun"]
 kind: "word"
 form: "SA-RU"
 datasets: ["lexicon", "onomasticon"]
 tier: 2
 confidence: "CANDIDATE"
 confidence_score: 0.5
-reading: "šarru"
-attestations: ["HT86a", "HT86b", "HT95a", "HT95b", "HT123+124a", "HT94b"]
+reading: "śaʿru"
+attestations: ["HT86a", "HT86b", "HT95a", "HT95b", "HT94b", "HT123+124a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-11-30T14:49:44Z
 ---
 
 # SA-RU
@@ -31,30 +31,31 @@ updated: 2026-10-24T16:17:50Z
 
 | Field | Value |
 |---|---|
-| Reading | šarru |
-| Meaning | king, prince (administrative title/category) |
-| Root | š-r-r |
-| Proto-Semitic | \*ŝarr- (#3463) |
+| Reading | śaʿru |
+| Meaning | barley (a grain kind in grain lists) |
+| Root | ś-ʿ-r |
+| Proto-Semitic | \*ŝaʕVr- (#2314) |
 | Language layer | Semitic |
-| Tags | noun, personnel, title |
-| Semantic field | personnel |
+| Tags | commodity, grain, noun |
+| Semantic field | commodity |
 
 ### Note
 
-HT 86a and 86b (A-KA-RU · KU-NI-SU GRA+K+L 20, SA-RU 20, DI-DE-RU 20, QA-RA₂-WA 10), HT 95a (DA-DU-MA-TA · GRA, SA-RU 20 among DA-ME, MI-NU-TE, KU-NI-SU, DI-DE-RU and QE-RA₂-U) and HT 95b (A-DU · SA-RU 10, the same list): an entry in grain lists. HT 123+124a SA-RU OLIV 16, \*308 4, beside KI-TA-I, PU-VIN and DA-TU; HT 94b SA-RU 1, one of five entries totalled KU-RO 5. šarru 'king', Akk. šarru (CAD Š/2 76), Heb. śar 'official, prince' (HALOT 1350): a title or category. Rivals: Ug. srn 'prince' (DULAT 759) and Heb. sərānîm, the governors of the five Philistine cities (HALOT 770); śaʿru 'barley' (Woudhuizen 2016, 226; Heb. śəʿōrâ, Ug. šʿrm, Old Aramaic šʿrh), ʿ unwritten, a grain kind beside QE-RA₂-U 'parched grain', which fits the four grain lists but not the olive and roster entries. See SA-RA₂.
+HT 86a (A-KA-RU · KU-NI-SU GRA+K+L 20, SA-RU 20, DI-DE-RU 20, QA-RA₂-WA 10), HT 95a (DA-DU-MA-TA · GRA, SA-RU 20 among DA-ME, MI-NU-TE, KU-NI-SU, DI-DE-RU and QE-RA₂-U) and HT 95b (A-DU · SA-RU 10, the same list, every entry 10): a grain kind beside KU-NI-SU 'emmer' and QE-RA₂-U 'parched grain'. HT 86b is the erased draft of HT 86a. śaʿru 'barley' (Woudhuizen 2016, 226), ʿ unwritten: Heb. śəʿōrâ (HALOT 1345), Ug. šʿrm (DULAT 787); the word is lacking in Akkadian. Rival: šarru 'king', beside DI-DE-RU 'nobles' in the same lists. See SA-RU (HT94b, HT123+124a).
 
 ### Cognates
 
 | Language | Comparison |
 |---|---|
-| Akkadian | šarru 'king' |
-| Ugaritic | srn 'prince' (DULAT 759) |
-| Hebrew | sǝrānīm 'city-princes' (KB 727); śar 'prince, chief' belongs with Akkadian šarru |
-| Arabic | sarw- 'chief, prince'; sarīr- 'royal dignity' (BK I 1076) |
+| Hebrew | śəʿōrâ 'barley' (HALOT 1345) |
+| Ugaritic | šʿrm 'barley' (DULAT 787) |
+| Aramaic | Old Aramaic šʿrh, pl. šʿrn 'barley' (HALOT 1345) |
+| Sabaic | s²ʿr 'barley' (HALOT 1345) |
+| Arabic | šaʿīr 'barley' (HALOT 1345) |
 
 ### Source
 
-di Mino
+di Mino; Woudhuizen 2016
 
 ## Attestations
 
@@ -64,18 +65,18 @@ di Mino
 | [[wiki/linear-a/inscriptions/HT/HT/HT86b\|HT86b]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT95a\|HT95a]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT95b\|HT95b]] | Haghia Triada | Tablet | complete |
-| [[wiki/linear-a/inscriptions/HT/HT/HT123_plus_124a\|HT123+124a]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT94b\|HT94b]] | Haghia Triada | Tablet | complete |
+| [[wiki/linear-a/inscriptions/HT/HT/HT123_plus_124a\|HT123+124a]] | Haghia Triada | Tablet | complete |
 
 ## In translations
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT86a\|HT86a]] | šarru | king, prince; rival 'barley' | CANDIDATE |
-| [[wiki/linear-a/inscriptions/HT/HT/HT86b\|HT86b]] | šarru | king, prince; rival 'barley' | CANDIDATE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT86a\|HT86a]] | śaʿru | barley | CANDIDATE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT86b\|HT86b]] | śaʿru | barley | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT94b\|HT94b]] | šarru | king/official (title) | CANDIDATE |
-| [[wiki/linear-a/inscriptions/HT/HT/HT95a\|HT95a]] | šarru | king, prince; rival 'barley' | CANDIDATE |
-| [[wiki/linear-a/inscriptions/HT/HT/HT95b\|HT95b]] | šarru | king, prince; rival 'barley' | CANDIDATE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT95a\|HT95a]] | śaʿru | barley | CANDIDATE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT95b\|HT95b]] | śaʿru | barley | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT123_plus_124a\|HT123+124a]] | šarru | king, prince (recipient category) | CANDIDATE |
 
 ## Onomasticon
@@ -86,9 +87,9 @@ di Mino
 | Affiliation | semitic (CANDIDATE) |
 | Evidence | lexicon_reading |
 | Entry | manual |
-| Occurrences | 6 in 6 documents |
+| Occurrences | 2 in 2 documents |
 | Sites | Haghia Triada |
-| Supports | Tablet 6 |
+| Supports | Tablet 2 |
 
 ### Note
 
@@ -96,6 +97,6 @@ Reading from the lexicon (di Mino).
 
 ### Co-occurring lexicon words
 
-Readings from the lexicon as it stands: [[wiki/linear-a/words/A/A_DU|A-DU]] adû, [[wiki/linear-a/words/A/A_KA_RU|A-KA-RU]] Agaru, DE-ME-TE, [[wiki/linear-a/words/K/KE_KI_RU|KE-KI-RU]] Kikkaru, [[wiki/linear-a/words/K/KI_RO|KI-RO]] kilʾu, [[wiki/linear-a/words/K/KU_NI_SU|KU-NI-SU]] kunīšu, [[wiki/linear-a/words/K/KU_RO|KU-RO]] kull.
+Readings from the lexicon as it stands: DE-ME-TE, [[wiki/linear-a/words/K/KE_KI_RU|KE-KI-RU]] Kikkaru, [[wiki/linear-a/words/K/KI_RO|KI-RO]] kilʾu, [[wiki/linear-a/words/K/KU_RO|KU-RO]] kull.
 
 <!-- END kaphtor:record -->

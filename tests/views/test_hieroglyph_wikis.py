@@ -1,0 +1,86 @@
+"""Tests for the Cretan Hieroglyphic, Phaistos Disc, and Anatolian wiki view builders."""
+from __future__ import annotations
+
+import re
+from pathlib import Path
+
+import pytest
+
+from tools.views import aegean, anatolian
+
+REPO = Path(__file__).resolve().parents[2]
+LINEAR_A = REPO / "data" / "linear-a"
+ANE = REPO / "data" / "ane"
+WIKI = REPO / "wiki"
+
+FORBIDDEN_RE = re.compile(r"(?i)(?:anthropic|opus\s*4|openai|di\s+mino\s*&\s*claude|claude\s+vision|/Users/tomdimino)")
+
+
+def test_builders_return_empty_when_optional_data_absent(tmp_path: Path) -> None:
+    assert aegean.cretan_hieroglyphic(tmp_path) == {}
+    assert anatolian.pages(tmp_path) == {}
+    assert anatolian.descs(tmp_path) == {}
+
+
+@pytest.mark.data
+def test_cretan_hieroglyphic_pages_counts_and_crosslinks() -> None:
+    pages = aegean.cretan_hieroglyphic(LINEAR_A)
+    sign_pages = [p for p in pages if p.startswith("wiki/aegean/cretan-hieroglyphic/signs/")]
+    inscr_pages = [p for p in pages if p.startswith("wiki/aegean/cretan-hieroglyphic/inscriptions/")]
+    assert len(sign_pages) == 129
+    assert len(inscr_pages) == 387
+    assert {
+        "wiki/aegean/cretan-hieroglyphic/sign_index",
+        "wiki/aegean/cretan-hieroglyphic/by_site",
+        "wiki/aegean/cretan-hieroglyphic/by_category",
+    } <= set(pages)
+
+    ch042 = pages["wiki/aegean/cretan-hieroglyphic/signs/CH_042"]
+    assert "U+F2126" in ch042
+    assert "double-axe" in ch042.lower()
+    assert "[[wiki/aegean/cretan-hieroglyphic/inscriptions/" in ch042
+
+    chic049 = pages["wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_049"]
+    assert "[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]]" in chic049
+
+
+@pytest.mark.data
+def test_anatolian_pages_counts_and_crosslinks() -> None:
+    pages = anatolian.pages(ANE)
+    hiero_pages = [p for p in pages if p.startswith("wiki/anatolian/hieroglyphs/") and not p.endswith("/by_category")]
+    mon_pages = [
+        p for p in pages
+        if p.startswith("wiki/anatolian/monuments/")
+        and not p.endswith(("/by_period", "/luwian_inscribed"))
+    ]
+    assert len(hiero_pages) == 583
+    assert len(mon_pages) == 163
+    assert {
+        "wiki/anatolian/hieroglyphs/by_category",
+        "wiki/anatolian/monuments/by_period",
+        "wiki/anatolian/monuments/luwian_inscribed",
+    } <= set(pages)
+
+    a001 = pages["wiki/anatolian/hieroglyphs/A/A001"]
+    assert "U+14400" in a001 and "EGO" in a001 and "𔐀" in a001
+
+    karabel = pages["wiki/anatolian/monuments/HMSI_001"]
+    assert "Karabel" in karabel
+    assert "LuwianSiteAtlas cross-reference" in karabel
+    assert "hittitemonuments.com/karabel" in karabel
+
+
+@pytest.mark.data
+def test_generated_wiki_files_exist_and_have_no_leaks() -> None:
+    targets = [
+        WIKI / "aegean" / "phaistos_disc" / "disc.md",
+        WIKI / "aegean" / "phaistos_disc" / "signs" / "PD02.md",
+        WIKI / "aegean" / "cretan-hieroglyphic" / "signs" / "CH_042.md",
+        WIKI / "aegean" / "cretan-hieroglyphic" / "inscriptions" / "KN" / "CHIC_049.md",
+        WIKI / "anatolian" / "hieroglyphs" / "A" / "A001.md",
+        WIKI / "anatolian" / "monuments" / "HMSI_001.md",
+    ]
+    for path in targets:
+        assert path.exists(), f"Missing generated page {path}"
+        m = FORBIDDEN_RE.search(path.read_text(encoding="utf-8"))
+        assert m is None, f"Forbidden token {m.group(0)!r} in {path}"

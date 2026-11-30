@@ -47,13 +47,13 @@ PK Za 12, the complete final group, and PK Za 11, after I-NA. yapqaḥ, 3ms yaqt
 
 | Language | Comparison |
 |---|---|
-| Hebrew | פָּקַח pāqaḥ "to open (eyes)" (Isa 42:7 lipqōaḥ ʿēnayim ʿiwwərōt "to open blind eyes") |
+| Hebrew | פָּקַח pāqaḥ "to open (eyes)" (Isa 42:7 lipqōaḥ ʿēnayim ʿiwwərōt "to open blind eyes"); hpqḥ nʾ ʾt ʾzn ʿbdk 'open, I beg you, the ear of your servant', in a Lachish letter (Lachish 3:4–5; AHI 1.003) |
 | Aramaic | pqḥ 'to open (the eyes)' |
 | Eblaite | ib-ga-il yipqaḥ-ʾIl 'ʾIl opened', a name (Pagan 1998, row 2878) |
 
 ### Source
 
-di Mino; HALOT; Tropper 2000; GKC
+di Mino; HALOT; Tropper 2000; GKC; Davies 1991
 
 ## Attestations
 

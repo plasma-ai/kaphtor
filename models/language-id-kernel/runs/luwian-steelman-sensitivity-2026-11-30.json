@@ -1,0 +1,477 @@
+{
+  "_meta": {
+    "study": "Luwian Steelman Sensitivity Study (Shipped Open Corpora)",
+    "frozen_baselines_unchanged": true,
+    "signature_sha256": "19ced99c5e05a0a93ec943b50d92dc501433b17f3d36dbe27021c730c53ee5c6",
+    "bonus_scriba_sha256": "2a912c204bdb8769c3244fcb99296f22f3c1d3a75fbbbb9e2354659dea6acf32",
+    "hdn_list_sha256": "61f815f9a146304747e857e08f9726795ee832302abe5046c991cb13c6219fb6",
+    "tlhdig_lemmas_sha256": "e16a552505cb01ab4c312397cf61eb0586e8b2eb3dcf66a1c17bd0e9af6e218f",
+    "sturtevant_sha256": "1239926a4f82409a2b4cf776e85224dfceab2dacf9ed02f741c9a4f6f9c8ed43",
+    "iecor_sha256": "1798ac7f92552f8ff8b7b6da0d00f97e1f6018704489a150cf1a6c8888a789f2",
+    "emotions_sha256": "0942af24376911485369fc9b765875c78110e014dda49076fa71a828b979ccfa"
+  },
+  "kernel_h_onomastics": {
+    "n_roster_names": 57,
+    "n_perm": 1000,
+    "baseline_hittite_proxy": {
+      "pool_sizes": {
+        "levant_semitic": 1314,
+        "kassite": 1500,
+        "mycenaean_lb": 2363,
+        "hurrian": 4694,
+        "anatolian_hittite_proxy": 17378
+      },
+      "budget_per_arm": 1314,
+      "winner": "mycenaean_lb",
+      "bits": {
+        "mycenaean_lb": 5.8791,
+        "levant_semitic": 6.1407,
+        "kassite": 6.9268,
+        "hurrian": 7.1879,
+        "anatolian_hittite_proxy": 7.4262
+      },
+      "margin_levant_semitic": -0.2617,
+      "perm_mean": -0.7662,
+      "z_perm": 1.56,
+      "p_perm": 0.06494
+    },
+    "fortified_high_budget": {
+      "pool_sizes": {
+        "levant_semitic": 1314,
+        "kassite": 1500,
+        "mycenaean_lb": 2363,
+        "hurrian": 4694,
+        "anatolian_hittite_proxy": 17378,
+        "luwian_seals_plus_hdn": 982
+      },
+      "budget_per_arm": 982,
+      "winner": "mycenaean_lb",
+      "bits": {
+        "mycenaean_lb": 5.9632,
+        "levant_semitic": 6.0867,
+        "luwian_seals_plus_hdn": 6.2125,
+        "kassite": 6.7735,
+        "hurrian": 6.9605,
+        "anatolian_hittite_proxy": 7.1715
+      },
+      "margin_levant_semitic": -0.1235,
+      "perm_mean": -0.6504,
+      "z_perm": 1.789,
+      "p_perm": 0.04296
+    },
+    "fortified_split_arms": {
+      "pool_sizes": {
+        "levant_semitic": 1314,
+        "kassite": 1500,
+        "mycenaean_lb": 2363,
+        "hurrian": 4694,
+        "anatolian_hittite_proxy": 17378,
+        "luwian_seals_bonus_scriba": 219,
+        "anatolian_divine_hdn": 770,
+        "luwian_seals_plus_hdn": 982
+      },
+      "budget_per_arm": 219,
+      "winner": "levant_semitic",
+      "bits": {
+        "levant_semitic": 5.8795,
+        "mycenaean_lb": 6.0641,
+        "luwian_seals_plus_hdn": 6.1464,
+        "anatolian_divine_hdn": 6.2467,
+        "kassite": 6.4073,
+        "luwian_seals_bonus_scriba": 6.4702,
+        "anatolian_hittite_proxy": 6.5211,
+        "hurrian": 6.5427
+      },
+      "margin_levant_semitic": 0.1846,
+      "perm_mean": -0.2577,
+      "z_perm": 2.211,
+      "p_perm": 0.01399
+    }
+  },
+  "kernel_j_auto_anchors": {
+    "n_perm": 2000,
+    "open_anatolian_concept_counts": {
+      "TOTAL": 12,
+      "DEFICIT": 7,
+      "BOWL": 10,
+      "JAR": 19,
+      "WHEAT": 2,
+      "TRIPOD": 1,
+      "SWORD": 1,
+      "WOOL": 8,
+      "OIL": 6,
+      "WINE": 1
+    },
+    "open_anatolian_concepts_covered": 10,
+    "open_anatolian_total_hits": 67,
+    "shipped_synset_counts": {
+      "TOTAL": {
+        "greek": 1047,
+        "semitic": 19,
+        "sumerian": 9
+      },
+      "DEFICIT": {
+        "greek": 366,
+        "semitic": 12,
+        "sumerian": 1
+      },
+      "BOWL": {
+        "greek": 193,
+        "semitic": 19,
+        "sumerian": 12
+      },
+      "JAR": {
+        "greek": 248,
+        "semitic": 25,
+        "sumerian": 33
+      },
+      "WHEAT": {
+        "greek": 601,
+        "semitic": 33,
+        "sumerian": 13
+      },
+      "TRIPOD": {
+        "greek": 21,
+        "semitic": 1,
+        "sumerian": 1
+      },
+      "SWORD": {
+        "greek": 80,
+        "semitic": 6,
+        "sumerian": 4
+      },
+      "WOOL": {
+        "greek": 350,
+        "semitic": 46,
+        "sumerian": 40
+      },
+      "OIL": {
+        "greek": 393,
+        "semitic": 16,
+        "sumerian": 9
+      },
+      "WINE": {
+        "greek": 1776,
+        "semitic": 3,
+        "sumerian": 2
+      }
+    },
+    "batteries": {
+      "LB_ANCHORS_EXT9_calibration": {
+        "winner": "greek",
+        "runner_up": "anatolian",
+        "delta_ll": 3.6827,
+        "languages": {
+          "semitic": {
+            "ll": -41.7029,
+            "null_mean": -43.5989,
+            "null_sd": 1.4377,
+            "z_perm": 1.319,
+            "p_perm": 0.09745,
+            "n_concept_perms": 10000,
+            "concept_null_mean": -42.2826,
+            "concept_null_sd": 1.1149,
+            "z_concept": 0.52,
+            "p_concept": 0.28797
+          },
+          "greek": {
+            "ll": -34.1821,
+            "null_mean": -40.1279,
+            "null_sd": 1.1653,
+            "z_perm": 5.103,
+            "p_perm": 0.0005,
+            "n_concept_perms": 10000,
+            "concept_null_mean": -37.7113,
+            "concept_null_sd": 0.8257,
+            "z_concept": 4.274,
+            "p_concept": 0.0001
+          },
+          "sumerian": {
+            "ll": -40.3589,
+            "null_mean": -41.9646,
+            "null_sd": 1.4316,
+            "z_perm": 1.122,
+            "p_perm": 0.13893,
+            "n_concept_perms": 10000,
+            "concept_null_mean": -42.4194,
+            "concept_null_sd": 1.6027,
+            "z_concept": 1.286,
+            "p_concept": 0.10969
+          },
+          "anatolian": {
+            "ll": -37.8648,
+            "null_mean": -43.0904,
+            "null_sd": 1.4124,
+            "z_perm": 3.7,
+            "p_perm": 0.0005,
+            "n_concept_perms": 10000,
+            "concept_null_mean": -41.2066,
+            "concept_null_sd": 1.819,
+            "z_concept": 1.837,
+            "p_concept": 0.0431
+          }
+        }
+      },
+      "LA_ANCHORS_8": {
+        "winner": "semitic",
+        "runner_up": "sumerian",
+        "delta_ll": 4.054,
+        "languages": {
+          "semitic": {
+            "ll": -29.1866,
+            "null_mean": -36.8778,
+            "null_sd": 2.0246,
+            "z_perm": 3.799,
+            "p_perm": 0.0005,
+            "n_concept_perms": 5040,
+            "concept_null_mean": -30.9851,
+            "concept_null_sd": 0.934,
+            "z_concept": 1.926,
+            "p_concept": 0.0252
+          },
+          "greek": {
+            "ll": -33.2868,
+            "null_mean": -36.8411,
+            "null_sd": 1.4278,
+            "z_perm": 2.489,
+            "p_perm": 0.01099,
+            "n_concept_perms": 5040,
+            "concept_null_mean": -33.1762,
+            "concept_null_sd": 0.4249,
+            "z_concept": -0.26,
+            "p_concept": 0.58849
+          },
+          "sumerian": {
+            "ll": -33.2406,
+            "null_mean": -38.8216,
+            "null_sd": 1.6787,
+            "z_perm": 3.325,
+            "p_perm": 0.0035,
+            "n_concept_perms": 5040,
+            "concept_null_mean": -32.5476,
+            "concept_null_sd": 1.3846,
+            "z_concept": -0.5,
+            "p_concept": 0.63651
+          },
+          "anatolian": {
+            "ll": -35.6933,
+            "null_mean": -37.2977,
+            "null_sd": 1.3211,
+            "z_perm": 1.214,
+            "p_perm": 0.12844,
+            "n_concept_perms": 5040,
+            "concept_null_mean": -35.1024,
+            "concept_null_sd": 0.976,
+            "z_concept": -0.605,
+            "p_concept": 0.75972
+          }
+        }
+      },
+      "LA_DEDUP_9": {
+        "winner": "semitic",
+        "runner_up": "greek",
+        "delta_ll": 3.8626,
+        "languages": {
+          "semitic": {
+            "ll": -33.8825,
+            "null_mean": -41.6105,
+            "null_sd": 1.9515,
+            "z_perm": 3.96,
+            "p_perm": 0.0005,
+            "n_concept_perms": 10000,
+            "concept_null_mean": -35.9879,
+            "concept_null_sd": 0.8656,
+            "z_concept": 2.432,
+            "p_concept": 0.0032
+          },
+          "greek": {
+            "ll": -37.7451,
+            "null_mean": -41.2552,
+            "null_sd": 1.3534,
+            "z_perm": 2.594,
+            "p_perm": 0.01099,
+            "n_concept_perms": 10000,
+            "concept_null_mean": -37.5537,
+            "concept_null_sd": 0.4913,
+            "z_concept": -0.389,
+            "p_concept": 0.62904
+          },
+          "sumerian": {
+            "ll": -38.7218,
+            "null_mean": -43.3657,
+            "null_sd": 1.6395,
+            "z_perm": 2.833,
+            "p_perm": 0.007,
+            "n_concept_perms": 10000,
+            "concept_null_mean": -37.9367,
+            "concept_null_sd": 1.5069,
+            "z_concept": -0.521,
+            "p_concept": 0.65273
+          },
+          "anatolian": {
+            "ll": -39.9077,
+            "null_mean": -41.8879,
+            "null_sd": 1.3103,
+            "z_perm": 1.511,
+            "p_perm": 0.07346,
+            "n_concept_perms": 10000,
+            "concept_null_mean": -39.4411,
+            "concept_null_sd": 1.0627,
+            "z_concept": -0.439,
+            "p_concept": 0.69013
+          }
+        }
+      }
+    }
+  },
+  "kernel_e_verbs": {
+    "train_pool_sizes": {
+      "semitic_verbs": 2840,
+      "greek": 7496,
+      "anatolian_hittite": 9422,
+      "hurrian": 1986,
+      "latin": 198091,
+      "luwian_shipped": 266
+    },
+    "budget_per_arm": 266,
+    "n_linear_a_votive_long": 46,
+    "n_perm": 1000,
+    "calibration": {
+      "semitic_verbs": {
+        "n_dev": 80,
+        "winner": "semitic_verbs",
+        "fits": {
+          "semitic_verbs": 19.405,
+          "greek": 27.523,
+          "anatolian_hittite": 26.465,
+          "hurrian": 26.441,
+          "latin": 27.391,
+          "luwian_shipped": 27.696
+        }
+      },
+      "greek": {
+        "n_dev": 80,
+        "winner": "greek",
+        "fits": {
+          "semitic_verbs": 25.348,
+          "greek": 17.193,
+          "anatolian_hittite": 26.732,
+          "hurrian": 27.017,
+          "latin": 24.76,
+          "luwian_shipped": 28.492
+        }
+      },
+      "anatolian_hittite": {
+        "n_dev": 80,
+        "winner": "anatolian_hittite",
+        "fits": {
+          "semitic_verbs": 24.644,
+          "greek": 25.698,
+          "anatolian_hittite": 18.009,
+          "hurrian": 20.134,
+          "latin": 24.976,
+          "luwian_shipped": 20.37
+        }
+      },
+      "hurrian": {
+        "n_dev": 80,
+        "winner": "hurrian",
+        "fits": {
+          "semitic_verbs": 24.145,
+          "greek": 26.154,
+          "anatolian_hittite": 21.025,
+          "hurrian": 18.931,
+          "latin": 25.027,
+          "luwian_shipped": 21.554
+        }
+      },
+      "latin": {
+        "n_dev": 80,
+        "winner": "latin",
+        "fits": {
+          "semitic_verbs": 25.23,
+          "greek": 26.005,
+          "anatolian_hittite": 25.04,
+          "hurrian": 24.68,
+          "latin": 17.281,
+          "luwian_shipped": 26.853
+        }
+      },
+      "luwian_shipped": {
+        "n_dev": 80,
+        "winner": "luwian_shipped",
+        "fits": {
+          "semitic_verbs": 25.29,
+          "greek": 26.081,
+          "anatolian_hittite": 17.527,
+          "hurrian": 19.75,
+          "latin": 25.408,
+          "luwian_shipped": 15.474
+        }
+      }
+    },
+    "winner": "hurrian",
+    "fits": {
+      "hurrian": 24.1319,
+      "semitic_verbs": 24.2628,
+      "anatolian_hittite": 24.8635,
+      "luwian_shipped": 25.4869,
+      "latin": 26.8309,
+      "greek": 27.3549
+    },
+    "margin_semitic_verbs": -0.1309,
+    "perm_mean": -0.8199,
+    "z_perm": 0.854,
+    "p_perm": 0.2038
+  },
+  "kernel_c_liturgy": {
+    "k_top": 300,
+    "vocab_sizes": {
+      "hebrew_lit": 300,
+      "akkadian_lit": 300,
+      "anatolian_lit": 300,
+      "hurrian_lit": 300,
+      "greek_lit": 300,
+      "luwian_only_lit": 300
+    },
+    "n_perm": 1000,
+    "io_za_2_scores": {
+      "akkadian_lit": {
+        "score": 0.1088,
+        "perm_mean": 0.0405,
+        "z_perm": 1.665,
+        "p_perm": 0.06294
+      },
+      "hebrew_lit": {
+        "score": 0.102,
+        "perm_mean": 0.0181,
+        "z_perm": 3.045,
+        "p_perm": 0.02697
+      },
+      "hurrian_lit": {
+        "score": 0.0612,
+        "perm_mean": 0.0286,
+        "z_perm": 1.035,
+        "p_perm": 0.18681
+      },
+      "luwian_only_lit": {
+        "score": 0.0204,
+        "perm_mean": 0.0219,
+        "z_perm": -0.052,
+        "p_perm": 0.43057
+      },
+      "anatolian_lit": {
+        "score": 0.0136,
+        "perm_mean": 0.0227,
+        "z_perm": -0.309,
+        "p_perm": 0.48052
+      },
+      "greek_lit": {
+        "score": 0.0,
+        "perm_mean": 0.016,
+        "z_perm": -0.659,
+        "p_perm": 1.0
+      }
+    }
+  }
+}

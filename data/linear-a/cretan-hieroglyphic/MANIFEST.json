@@ -1,0 +1,73 @@
+{
+  "dataset": "cretan-hieroglyphic",
+  "title": "Cretan Hieroglyphic Signary, Corpus & Reference Layer",
+  "created_at": "2026-11-30T18:12:09Z",
+  "license": "CC BY 4.0 (curated reference tables and indices; ERC INSCRIBE 3D manifest contains external URL pointers only; George Douros font binary is not redistributed)",
+  "policy": {
+    "merge_into_linear_a": false,
+    "promotion_allowed": false,
+    "font_binary_redistributed": false,
+    "notes": "Comparative Cretan Hieroglyphic reference layer; never mutates Linear A corpus readings or language-identification kernels."
+  },
+  "sources": [
+    "Olivier & Godart (1996), Corpus Hieroglyphicarum Inscriptionum Cretae (CHIC), Études Crétoises 31",
+    "Ferrara, Montecchi & Valério (2021), Cretan Hieroglyphic sign list (FMV 2021)",
+    "Meissner & Salgarella (2024), Table 7.1 Cretan Hieroglyphic–Linear A correspondences",
+    "George Douros, CretanHieroglyphs.ttf CHIC G-series PUA codepoint mapping (JSON map only; font binary not shipped)",
+    "ERC INSCRIBE Project (University of Bologna), 3D model web viewer pointer index (inscribercproject.com)"
+  ],
+  "summary": {
+    "ch_la_correspondences": 40,
+    "font_map_entries": 148,
+    "inscriptions": 387,
+    "objects": 0,
+    "sign_values": 40,
+    "signs": 129,
+    "signs_with_gseries_pua": 129,
+    "signs_with_corpus_stats": 129,
+    "fmv2021_signs": 98,
+    "inscribe_3d_model_links": 29
+  },
+  "files": {
+    "cretan_hieroglyphic_ch_la_correspondences.json": {
+      "bytes": 41092,
+      "sha256": "16a451d13fe92e94073e809c129e6c2a18a2e5f6ef301eb30e8c646cae4d95b5"
+    },
+    "cretan_hieroglyphic_font_map.json": {
+      "bytes": 107617,
+      "sha256": "096dd920a51632aa2704c14092a6feabb232bade36610557e8c6f0fcc48d7a8b"
+    },
+    "cretan_hieroglyphic_inscriptions.json": {
+      "bytes": 588026,
+      "sha256": "770749ae47a8f370654ba73c831aab79a8a3f60d9807fd5be6a55675fd13db2d"
+    },
+    "cretan_hieroglyphic_objects.json": {
+      "bytes": 624,
+      "sha256": "bf0d1e332243e84d797718c60f47bd53606a1e1bfdcd2dece93317341f5cd2e5"
+    },
+    "cretan_hieroglyphic_sign_values.json": {
+      "bytes": 24772,
+      "sha256": "1ebe009a8c48ed7e20add91510098b39a843f87710f1da0032b7e6e10eb3df74"
+    },
+    "cretan_hieroglyphic_signs.index.json": {
+      "bytes": 40392,
+      "sha256": "39d4bcb80e5f13dd134be7b463309c4047ece76db9fbb6129fb28678d41aafc5"
+    },
+    "cretan_hieroglyphic_signs.json": {
+      "bytes": 704423,
+      "sha256": "4c08201cb842d079c88011ef00718d3219b82435dfa233adbf90b89c0efe8bd3"
+    },
+    "cretan_hieroglyphic_source_manifest.json": {
+      "bytes": 25423,
+      "sha256": "dc53cefbbf1ec417fb30659d539e6b1c16fa323f568ca1ffd5c92080f5bd074a"
+    },
+    "fmv2021_signlist.json": {
+      "bytes": 19643,
+      "sha256": "fd365eddf324a00b6f92ed801b4f0aa85143b70b07654127f3fd2afd6d45cf07"
+    },
+    "inscribe_3d_models.json": {
+      "bytes": 11524,
+      "sha256": "da563ea63343be672242d085398b6d34cef5a664abcc3edb8059697dd3d46a77"
+    }
+  }
+}

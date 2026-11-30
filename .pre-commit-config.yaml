@@ -31,7 +31,7 @@ repos:
           (?x)
           ^(\.claude-plugin|\.github|\.wiki|assets|data|docs|models|skills|tests|tools|wiki)/
           |^(_index\.md|\.gitattributes|\.gitignore|\.lfsconfig|\.pre-commit-config\.yaml|\.python-version|\.zenodo\.json)$
-          |^(AGENTS\.md|CITATION\.cff|CLAUDE\.md|CONTRIBUTING\.md|LICENSE|LICENSE-CC-BY-4\.0|NOTICE)$
+          |^(AGENTS\.md|CITATION\.cff|CLAUDE\.md|CONTRIBUTING\.md|GEMINI\.md|LICENSE|LICENSE-CC-BY-4\.0|NOTICE)$
           |^(README\.md|SECURITY\.md|codemeta\.json|llms\.txt|pyproject\.toml|uv\.lock)$
       # private paths, private source ids and model credits never ship; this hook checks and rewrites nothing
       - id: reject-private-traces

@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-HT 115a, a GRA+BOSm list: RI-SU-MA, then SU 2 ⅕, after KA-PO-RU 1; HT 81: RI-SU-MA with the fraction L4, after A-SE · MI+JA+RU ≈ ⅙. rīšum 'head, first quality', with the nominative mimation -um: Ug. rỉš /raʾšu/ 'head' (Huehnergard 2012, 41–42), Heb. rōʾš, Akk. rēšum. Cf. RE-SU (HT 37) and A-RI-SU (HT 118, in a list summing to KU-RO 30). Two attestations. See RO.
+HT 115a, a GRA+BOSm list: RI-SU-MA, then SU 2 ⅕, after KA-PO-RU 1; HT 81: RI-SU-MA with the fraction L4, after A-SE · MI+JA+RU ≈ ⅙. rīšum 'head, first quality', with the nominative mimation -um: Ug. rỉš /raʾšu/ 'head' (Huehnergard 2012, 41–42), Heb. rōʾš, Akk. rēšum. An Arad letter orders a ration drawn from hqmḥ hrʾšn 'the first flour' (Arad 1:5–6; AHI 2.001), the same word grading a grain product. Cf. RE-SU (HT 37) and A-RI-SU (HT 118, in a list summing to KU-RO 30). Two attestations. See RO.
 
 ### Cognates
 
@@ -49,11 +49,12 @@ HT 115a, a GRA+BOSm list: RI-SU-MA, then SU 2 ⅕, after KA-PO-RU 1; HT 81: RI-S
 |---|---|
 | Eblaite | SAG.KI.TÚM = rí-še₆ KI.TÚM, rīš 'head, chief' (GlOS 2, 149) |
 | Ugaritic | rỉš 'head, chief, top, first(fruit)' (GlOS 2, 149) |
+| Hebrew | hqmḥ hrʾšn 'the first flour', issued by the homer to make bread: wmʿwd hqmḥ hrʾšn 'and from what is left of the first flour' (Arad 1:5–6; AHI 2.001) |
 | Akkadian | rāšu 'head, chief' OAkk, rēšu OB on (AHw 973) |
 
 ### Source
 
-di Mino; GlOS 2; Huehnergard 2012
+di Mino; GlOS 2; Huehnergard 2012; Davies 1991
 
 ## Attestations
 

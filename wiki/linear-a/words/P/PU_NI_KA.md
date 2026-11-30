@@ -40,18 +40,19 @@ updated: 2026-11-08T14:07:12Z
 
 ### Note
 
-ZA 14 .2 PU-NI-KA-\*363 3, after \*21F-\*118 1 ḥiṭṭa 'wheat' (GORILA III 181): wheat, then pannag, as in Ezek 27:17. KA writes ga: punniga, the u-form punnigu (CAD P 83). The scribe wrote PU-NI-\*363 and added KA small (GORILA III 181). \*363 occurs nowhere else and closes the entry before the numeral: the loaf, as Akkadian counts this bread by NINDA. The wheat, measured, takes no such sign. Rival: a personal name. One attestation.
+ZA 14 .2 PU-NI-KA-\*363 3, after \*21F-\*118 1 ḥiṭṭa 'wheat' (GORILA III 181): wheat, then pannag, as in Ezek 27:17. KA writes ga: punniga, the u-form punnigu (CAD P 83). The scribe wrote PU-NI-\*363 and added KA small (GORILA III 181). \*363 occurs nowhere else and closes the entry before the numeral: the loaf, as Akkadian counts this bread by NINDA. The Hittite texts have the same bread, ᴺᴵᴺᴰᴬpunniki-, with u and the determinative NINDA; Puhvel compares Akkadian pannigu, punnigu and Hebrew pannag (HED 9, 119). The wheat, measured, takes no such sign. Rival: a personal name. One attestation.
 
 ### Cognates
 
 | Language | Comparison |
 |---|---|
 | Akkadian | pannigu, punnigu, punnugu 'a type of bread', counted in loaves: 2 NINDA pan-ni-gu (Or. NS 36 25:14); NINDA.MEŠ pu-ni-gu, 190 loaves (VAS 19 7:4, MA); NINDA pu-ni-kum (Emar 6 472:31) (CAD P 83–84) |
+| Hittite | ᴺᴵᴺᴰᴬpun(n)iki-, a bread product: 1 ᴺᴵᴺᴰᴬpunnikiš (KBo 4.3 III 12; Puhvel, HED 9, 119) |
 | Hebrew | pannag, traded with wheat: ḥiṭṭê minnît ûpannag 'wheat of Minnith and pannag' (Ezek 27:17) |
 
 ### Source
 
-di Mino; CAD P; GORILA III
+di Mino; CAD P; GORILA III; Puhvel 2013
 
 ## Attestations
 

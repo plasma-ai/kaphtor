@@ -47,7 +47,8 @@ updated: 2026-10-24T16:17:50Z
 
 | Language | Comparison |
 |---|---|
-| Hebrew | hinnēh (הִנֵּה) "behold" (&lt; \*han + emphatic); ha- definite article (&lt; \*han with n-assimilation) |
+| Hebrew | hinnēh (הִנֵּה) "behold" (&lt; \*han + emphatic); ha- definite article (&lt; \*han with n-assimilation); whnh dbry 'and behold, the words of', in a Lachish letter (Lachish 6:5; AHI 1.006) |
+| Moabite | whn 'and lo', before a first-person verb: whn ʿśty 'and lo, I made' (el-Kerak 3; Mnamon) |
 | Arabic | hanna/hānnā (هَنّا) "behold, here is"; al- article (&lt; \*hal?) |
 | Aramaic | -ā definite suffix (&lt; \*han postposed) |
 | Akkadian | annû "this" (demonstrative, same \*han base) |
@@ -55,7 +56,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Source
 
-di Mino; GlOS 1
+di Mino; GlOS 1; Mnamon; Davies 1991
 
 ## Attestations
 

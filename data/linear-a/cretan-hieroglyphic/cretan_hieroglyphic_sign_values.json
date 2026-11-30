@@ -1,0 +1,456 @@
+{
+  "title": "Cretan Hieroglyphic sign values — tiered synthesis",
+  "authors": "Tom di Mino",
+  "generated": "2026-07-03",
+  "tier_rule": "PROBABLE = >=2 independent evidence streams (published palaeographic/syllabotactic pedigree; corpus battery at p<0.05; formula alignment) — CONFIRMED is unreachable for CH by design (no bilingual, no mathematical check yet). CANDIDATE = single stream at p<0.05. SPECULATIVE = published chain with corpus-INDETERMINATE support, or near-miss. REJECTED = corpus CONTRA_INDICATED or discriminating-context rejection (kills value-inheritance at tested strength, NOT graphic descent). UNRESOLVED = data-blocked (<5 occurrences) or no value hypothesis.",
+  "evidence_sources": "Goals 25-27 (artifacts/ch-chain-validation/, ch-brute-force/, ch-second-generation/, ch-g27-loop-a/); Ferrara-Montecchi-Valerio 2022; Davis 2024; CHIC 1996 plates",
+  "caveats": "Loop A constraints apply: language attribution two-staged via Ya Diktu; PROBABLE trio support is syllabotactic-dependent (042 alone component-independent). Signs absent here have no value hypothesis (60+ of 96 syllabograms).",
+  "resolution_summary": {
+    "total_with_hypotheses": 40,
+    "PROBABLE": 4,
+    "CANDIDATE": 8,
+    "SPECULATIVE": 14,
+    "REJECTED": 14,
+    "readable_core": [
+      "042=a",
+      "019=sa",
+      "095=ra",
+      "052=ne"
+    ]
+  },
+  "signs": {
+    "002": {
+      "value": "ko",
+      "tier": "REJECTED",
+      "pictograph": "waisted two-lobed outline (bust or jar)",
+      "evidence": "published chain (palaeographic CH->Linear A correspondence...); Goal 26 verdict CONTRA_INDICATED",
+      "sources": [
+        "Ferrara-Montecchi-Valerio 2022 Appendix 1; local s"
+      ]
+    },
+    "005": {
+      "value": "zu",
+      "tier": "REJECTED",
+      "pictograph": "spined oval with side strokes (leaf or eye)",
+      "evidence": "published chain (Davis 2024 syllabotactic homomorph analysis (Table 8.2, trio...); Goal 26 verdict CONTRA_INDICATED",
+      "sources": [
+        "Davis 2024 in Civitillo, Ferrara & Meissner (eds.)"
+      ]
+    },
+    "006": {
+      "value": "nwa",
+      "tier": "REJECTED",
+      "pictograph": "toothed bar over forked legs",
+      "evidence": "published chain (Davis 2024 syllabotactic homomorph analysis (Table 8.2, trio...); Goal 26 verdict CONTRA_INDICATED",
+      "sources": [
+        "Davis 2024 in Civitillo, Ferrara & Meissner (eds.)"
+      ]
+    },
+    "007": {
+      "value": "se",
+      "tier": "REJECTED",
+      "pictograph": "bent arm",
+      "evidence": "published chain (palaeographic CH->Linear A correspondence...); Goal 26 verdict INDETERMINATE; Goal 27 REJECTED",
+      "sources": [
+        "Ferrara-Montecchi-Valerio 2022 Appendix 1; local s"
+      ]
+    },
+    "008": {
+      "value": "i",
+      "tier": "SPECULATIVE",
+      "pictograph": "hand",
+      "evidence": "published chain (palaeographic CH->Linear A correspondence...); Goal 26 verdict INDETERMINATE",
+      "sources": [
+        "Ferrara-Montecchi-Valerio 2022 Appendix 1; local s"
+      ]
+    },
+    "009": {
+      "value": "o",
+      "tier": "REJECTED",
+      "pictograph": "mitten",
+      "evidence": "published chain (palaeographic CH->Linear A correspondence...); Goal 26 verdict CONTRA_INDICATED",
+      "sources": [
+        "Ferrara-Montecchi-Valerio 2022 Appendix 1; local s"
+      ]
+    },
+    "010": {
+      "value": "ri",
+      "tier": "SPECULATIVE",
+      "pictograph": "curved stroke",
+      "evidence": "published chain (palaeographic CH->Linear A correspondence...); Goal 26 verdict INDETERMINATE",
+      "sources": [
+        "Ferrara-Montecchi-Valerio 2022 Appendix 1; local s"
+      ]
+    },
+    "011": {
+      "value": "si",
+      "tier": "SPECULATIVE",
+      "pictograph": "frontal horned head",
+      "evidence": "published chain (palaeographic CH->Linear A correspondence...); Goal 26 verdict INDETERMINATE",
+      "sources": [
+        "Ferrara-Montecchi-Valerio 2022 Appendix 1; local s"
+      ]
+    },
+    "012": {
+      "value": "mu",
+      "tier": "REJECTED",
+      "pictograph": "animal head in profile",
+      "evidence": "published chain (palaeographic CH->Linear A correspondence...); Goal 26 verdict CONTRA_INDICATED",
+      "sources": [
+        "Ferrara-Montecchi-Valerio 2022 Appendix 1; local s"
+      ]
+    },
+    "013": {
+      "value": "re",
+      "tier": "CANDIDATE",
+      "pictograph": "cat/feline",
+      "evidence": "Merger 013+031=re joint p=0.008; alone p=0.027. Animal-head-profile sign; no published chain. GRAPHIC_FILTER_PENDING.",
+      "sources": [
+        "Goal 27 merger"
+      ]
+    },
+    "017": {
+      "value": "au",
+      "tier": "REJECTED",
+      "pictograph": "animal head in profile",
+      "evidence": "published chain (Davis 2024 syllabotactic homomorph analysis (Table 8.2, trio...); Goal 26 verdict CONTRA_INDICATED",
+      "sources": [
+        "Davis 2024 in Civitillo, Ferrara & Meissner (eds.)"
+      ]
+    },
+    "019": {
+      "value": "sa",
+      "tier": "PROBABLE",
+      "pictograph": "forked Y",
+      "evidence": "Ferrara 2022 palaeographic + corpus battery SUPPORTED p=0.0271 + Archanes alignment",
+      "sources": [
+        "Ferrara 2022",
+        "Goal 26"
+      ],
+      "younger_convergence_2026_07_03": "Younger independently proposes SA (value-identity with our PROBABLE); single-sibilant rendering weakly diagnostic (lexical p=0.086) — convergence on value identity."
+    },
+    "020": {
+      "value": "me",
+      "tier": "REJECTED",
+      "pictograph": "bee",
+      "evidence": "published chain (palaeographic CH->Linear A correspondence...); Goal 26 verdict CONTRA_INDICATED",
+      "sources": [
+        "Ferrara-Montecchi-Valerio 2022 Appendix 1; local s"
+      ]
+    },
+    "021": {
+      "value": "pi",
+      "tier": "SPECULATIVE",
+      "pictograph": "horn/horns of consecration",
+      "evidence": "published chain (Table 7.1 PD/CH/LA comparison (Meissner & Salgarella 2024); Goal 26 verdict INDETERMINATE",
+      "sources": [
+        "Meissner & Salgarella 2024, ch. 7 Table 7.1 (p. 145), in Civitillo, Ferrara & Meissner (eds.)"
+      ]
+    },
+    "024": {
+      "value": "ni",
+      "tier": "SPECULATIVE",
+      "pictograph": "fig leaf / plant",
+      "evidence": "published chain (palaeographic CH->Linear A correspondence...); Goal 26 verdict INDETERMINATE",
+      "sources": [
+        "Ferrara-Montecchi-Valerio 2022 Appendix 1; local s"
+      ]
+    },
+    "025": {
+      "value": "te",
+      "tier": "SPECULATIVE",
+      "pictograph": "leafy branch",
+      "evidence": "published chain (palaeographic CH->Linear A correspondence...); Goal 26 verdict INDETERMINATE",
+      "sources": [
+        "Ferrara-Montecchi-Valerio 2022 Appendix 1; local s"
+      ]
+    },
+    "027": {
+      "value": "da",
+      "tier": "SPECULATIVE",
+      "pictograph": "arrow",
+      "evidence": "published chain (Table 7.1 PD/CH/LA comparison (Meissner & Salgarella 2024); Goal 26 verdict INDETERMINATE",
+      "sources": [
+        "Meissner & Salgarella 2024, ch. 7 Table 7.1 (p. 145), in Civitillo, Ferrara & Meissner (eds.)"
+      ]
+    },
+    "028": {
+      "value": "e",
+      "tier": "REJECTED",
+      "pictograph": "fence/barrier",
+      "evidence": "published chain (palaeographic CH->Linear A correspondence...); Goal 26 verdict CONTRA_INDICATED",
+      "sources": [
+        "Ferrara-Montecchi-Valerio 2022 Appendix 1; local s"
+      ]
+    },
+    "031": {
+      "value": "re",
+      "tier": "CANDIDATE",
+      "pictograph": "knobbed three-pronged stem (Ψ)",
+      "evidence": "Merger 013+031=re joint p=0.008 (corpus) + Ferrara 2022 palaeographic chain to AB27; alone INDETERMINATE p=0.087/0.053. Held at CANDIDATE pending merger palaeography.",
+      "sources": [
+        "Ferrara 2022",
+        "Goal 27 merger"
+      ],
+      "younger_convergence_2026_07_03": "Younger independently proposes RE; G29 lexical battery p=0.021 — full convergence with the 013+031 merger value."
+    },
+    "034": {
+      "value": "ta",
+      "tier": "SPECULATIVE",
+      "pictograph": "cross/intersecting lines",
+      "evidence": "published chain (palaeographic CH->Linear A correspondence...); Goal 26 verdict INDETERMINATE",
+      "sources": [
+        "Ferrara-Montecchi-Valerio 2022 Appendix 1; local s"
+      ]
+    },
+    "035": {
+      "value": "su",
+      "tier": "SPECULATIVE",
+      "pictograph": "pig/boar",
+      "evidence": "published chain (palaeographic CH->Linear A correspondence...); Goal 26 verdict INDETERMINATE",
+      "sources": [
+        "Ferrara-Montecchi-Valerio 2022 Appendix 1; local s"
+      ]
+    },
+    "037": {
+      "value": "wa",
+      "tier": "SPECULATIVE",
+      "pictograph": "serpent/snake",
+      "evidence": "published chain (palaeographic CH->Linear A correspondence...); Goal 26 verdict INDETERMINATE",
+      "sources": [
+        "Ferrara-Montecchi-Valerio 2022 Appendix 1; local s"
+      ]
+    },
+    "038": {
+      "value": "ja",
+      "tier": "CANDIDATE",
+      "pictograph": "barred rectangle",
+      "evidence": "published chain (palaeographic CH->Linear A correspondence...); Goal 26 verdict INDETERMINATE; G29 rival battery (2026-07-03): Younger independently proposes JA (= the published Ferrara chain value); lexical battery p=0.04995 — exactly at threshold, BORDERLINE (see 016 caveat). Distributional verdict remains INDETERMINATE; promoted on the lexical stream only.",
+      "sources": [
+        "Ferrara-Montecchi-Valerio 2022 Appendix 1; local s"
+      ],
+      "reading_robustness_2026_07_03": "FRAGILE (reading-level, G30 gauntlet): renders too few/too short groups to carry a diagnostic reading and does not beat its top rejected rivals at reading level. This is a READING-PRIVILEGE verdict — the value-level CANDIDATE tier (G29 battery) stands; readings through this sign are quarantined pending more attestations or palaeography."
+    },
+    "041": {
+      "value": "wa",
+      "tier": "REJECTED",
+      "pictograph": "frame with diagonal",
+      "evidence": "published chain (Davis 2024 syllabotactic homomorph analysis (Table 8.2, trio...); Goal 26 verdict CONTRA_INDICATED",
+      "sources": [
+        "Davis 2024 in Civitillo, Ferrara & Meissner (eds.)"
+      ]
+    },
+    "042": {
+      "value": "a",
+      "tier": "PROBABLE",
+      "pictograph": "double-axe / labrys",
+      "evidence": "Ferrara 2022 palaeographic + corpus battery SUPPORTED p=0.0093 (survives all 4 ablations) + Archanes alignment",
+      "sources": [
+        "Ferrara 2022",
+        "Goal 26"
+      ],
+      "younger_convergence_2026_07_03": "Younger independently proposes A (value-identity with our PROBABLE); his lexical battery is non-diagnostic for bare vowels (nws=control) — convergence stands on value identity, not the lexical p."
+    },
+    "043": {
+      "value": "da",
+      "tier": "SPECULATIVE",
+      "pictograph": "axe-like head on a shaft",
+      "evidence": "published chain (palaeographic CH->Linear A correspondence...); Goal 26 verdict INDETERMINATE",
+      "sources": [
+        "Ferrara-Montecchi-Valerio 2022 Appendix 1; local s"
+      ]
+    },
+    "045": {
+      "value": "ze",
+      "tier": "REJECTED",
+      "pictograph": "double vessel / vase pair",
+      "evidence": "published chain (palaeographic CH->Linear A correspondence...); Goal 26 verdict INDETERMINATE; corpus re-test at n=5 (2026-07-03, expanded corpus, frozen Goal 26 battery): CONTRA-INDICATED (p=1.0, composite 0.2057) — data-block lifted by the post-CHIC expansion, verdict flipped SPECULATIVE→REJECTED",
+      "sources": [
+        "Ferrara-Montecchi-Valerio 2022 Appendix 1; local s"
+      ]
+    },
+    "047": {
+      "value": "ka",
+      "tier": "REJECTED",
+      "pictograph": "curved shape",
+      "evidence": "published chain (Table 7.1 PD/CH/LA comparison (Meissner & Salgarella 2024); Goal 26 verdict CONTRA_INDICATED",
+      "sources": [
+        "Meissner & Salgarella 2024, ch. 7 Table 7.1 (p. 145), in Civitillo, Ferrara & Meissner (eds.)"
+      ]
+    },
+    "049": {
+      "value": "ti",
+      "tier": "SPECULATIVE",
+      "pictograph": "arrow-like stem with drooping arms",
+      "evidence": "published chain (Davis 2024 syllabotactic homomorph analysis (Table 8.2, trio...); Goal 26 verdict INDETERMINATE",
+      "sources": [
+        "Davis 2024 in Civitillo, Ferrara & Meissner (eds.)"
+      ]
+    },
+    "052": {
+      "value": "ne",
+      "tier": "PROBABLE",
+      "pictograph": "stemmed cup",
+      "evidence": "THREE independent streams: FMV 2021b graphic + Davis 2024 syllabotactic + corpus rescore p=0.011 (beam calibration also rediscovers ne blind). Borderline note: corpus stream was CANDIDATE-ceilinged inside Goal 27; tier here applies the standing cross-goal rule (>=2 streams + p<0.05).",
+      "sources": [
+        "FMV 2021b",
+        "Davis 2024",
+        "Goal 27"
+      ],
+      "younger_convergence_2026_07_03": "Younger independently proposes NE; G29 lexical battery p=0.020 — full convergence."
+    },
+    "054": {
+      "value": "ma",
+      "tier": "CANDIDATE",
+      "pictograph": "sign 054 (unidentified pictogram)",
+      "evidence": "Near-miss p=0.059 (NWS 0.920 vs 0.741); feline-form sign per CHIC plates ~ AB80 cat-face; predicted Egyptian-loan acrophone mjw. One palaeographic stream from PROBABLE-eligibility; pre-registered retest at expanded-corpus counts (2026-07-03): p=0.0459 — the 0.059 near-miss now passes. Feline-form palaeography check (Tom) still pending and still decisive; note FMV 2021 cat-mask + Del Freo on Pyrgos #309 as converging scholarly voices.",
+      "sources": [
+        "Goal 26 checkpoint",
+        "Goal 27"
+      ],
+      "reading_robustness_2026_07_03": "FRAGILE (reading-level, G30 gauntlet): renders too few/too short groups to carry a diagnostic reading and does not beat its top rejected rivals at reading level. This is a READING-PRIVILEGE verdict — the value-level CANDIDATE tier (G29 battery) stands; readings through this sign are quarantined pending more attestations or palaeography."
+    },
+    "056": {
+      "value": "du",
+      "tier": "CANDIDATE",
+      "pictograph": "sign 056 (unidentified pictogram)",
+      "evidence": "Single stream: 96x60 similarity matrix -> battery p=0.028 (NWS 0.989 vs 0.747). Novel to literature; jar/flask sign per CHIC plates. GRAPHIC_FILTER_PENDING.",
+      "sources": [
+        "Goal 27"
+      ]
+    },
+    "062": {
+      "value": "na",
+      "tier": "REJECTED",
+      "pictograph": "sign 062 (unidentified pictogram)",
+      "evidence": "published chain (Table 7.1 PD/CH/LA comparison (Meissner & Salgarella 2024); Goal 26 verdict CONTRA_INDICATED",
+      "sources": [
+        "Meissner & Salgarella 2024, ch. 7 Table 7.1 (p. 145), in Civitillo, Ferrara & Meissner (eds.)"
+      ]
+    },
+    "070": {
+      "value": "ro",
+      "tier": "REJECTED",
+      "pictograph": "knobbed cross",
+      "evidence": "published chain (Davis 2024 syllabotactic homomorph analysis (Table 8.2, trio...); Goal 26 verdict CONTRA_INDICATED",
+      "sources": [
+        "Davis 2024 in Civitillo, Ferrara & Meissner (eds.)"
+      ]
+    },
+    "092": {
+      "value": "ru",
+      "tier": "SPECULATIVE",
+      "pictograph": "paired lobes on a stem",
+      "evidence": "published chain (Davis 2024 syllabotactic homomorph analysis (Table 8.2, trio...); Goal 26 verdict INDETERMINATE",
+      "sources": [
+        "Davis 2024 in Civitillo, Ferrara & Meissner (eds.)"
+      ]
+    },
+    "094": {
+      "value": "e",
+      "tier": "SPECULATIVE",
+      "pictograph": "barred arch",
+      "evidence": "published chain (Davis 2024 syllabotactic homomorph analysis (Table 8.2, trio...); Goal 26 verdict INDETERMINATE",
+      "sources": [
+        "Davis 2024 in Civitillo, Ferrara & Meissner (eds.)"
+      ]
+    },
+    "095": {
+      "value": "ra",
+      "tier": "PROBABLE",
+      "pictograph": "hooked curl",
+      "evidence": "Davis 2024 syllabotactic + corpus battery SUPPORTED p=0.0477 + ra-vs-u adjudication (FMV u at chance) + Archanes alignment; formula-bound (9/9 occurrences in 019-095-052)",
+      "sources": [
+        "Davis 2024",
+        "Goal 26 3b"
+      ],
+      "younger_convergence_2026_07_03": "Younger independently proposes RA; G29 lexical battery p=0.015 — full convergence."
+    },
+    "077": {
+      "value": "ru",
+      "tier": "CANDIDATE",
+      "pictograph": "(pending label audit)",
+      "evidence": "Younger proposal battery-tested (2026-07-03, expanded corpus): lexical-rendering battery p=0.013, NWS 0.812 beats best control 0.781; provenance younger_proposal_battery_tested. Suggestive prior echo: the (quarantined-era) proposer's top non-du ranking for 077 was also ru. AUDIT NOTE (2026-07-03): the three control languages scored identically (0.781) — no lexical matches existed in the Luwian/Egyptian/Hurrian databases, so nws_beats_controls reduces to 'NWS has some lexical signal', not a genuine four-way comparison.",
+      "sources": [
+        "Younger SignNotes (Wayback recovery); G29 battery"
+      ],
+      "reading_robustness_2026_07_03": "FRAGILE (reading-level, G30 gauntlet): renders too few/too short groups to carry a diagnostic reading and does not beat its top rejected rivals at reading level. This is a READING-PRIVILEGE verdict — the value-level CANDIDATE tier (G29 battery) stands; readings through this sign are quarantined pending more attestations or palaeography."
+    },
+    "016": {
+      "value": "ki",
+      "tier": "CANDIDATE",
+      "pictograph": "(pending label audit)",
+      "evidence": "Younger proposal battery-tested (2026-07-03): p=0.04995 — EXACTLY at the frozen threshold (50/1001 shuffles), one shuffle from failing; NWS 0.917 vs control 0.806. BORDERLINE: ~3 false positives expected among 56 rival tests at alpha=0.05. Treat as weak CANDIDATE. AUDIT NOTE (2026-07-03): the three control languages scored identically (0.806) — no lexical matches existed in the Luwian/Egyptian/Hurrian databases, so nws_beats_controls reduces to 'NWS has some lexical signal', not a genuine four-way comparison.",
+      "sources": [
+        "Younger SignNotes (Wayback recovery); G29 battery"
+      ],
+      "reading_robustness_2026_07_03": "FRAGILE (reading-level, G30 gauntlet): renders too few/too short groups to carry a diagnostic reading and does not beat its top rejected rivals at reading level. This is a READING-PRIVILEGE verdict — the value-level CANDIDATE tier (G29 battery) stands; readings through this sign are quarantined pending more attestations or palaeography."
+    },
+    "068": {
+      "value": "*28b",
+      "tier": "CANDIDATE",
+      "pictograph": "(pending label audit)",
+      "evidence": "Second-generation structural sweep over the expanded 387-record corpus (2026-07-03): p=0.022. Matches the G27b proposer's top ranking for 068 (*28b) — that run's non-du rankings were never themselves invalidated by the quarantine, but this is the first battery-grade support.",
+      "sources": [
+        "G29 second-generation sweep"
+      ],
+      "reading_robustness_2026_07_03": "FRAGILE (reading-level, G30 gauntlet): renders too few/too short groups to carry a diagnostic reading and does not beat its top rejected rivals at reading level. This is a READING-PRIVILEGE verdict — the value-level CANDIDATE tier (G29 battery) stands; readings through this sign are quarantined pending more attestations or palaeography."
+    }
+  },
+  "sign_classes_2026_07_03": {
+    "note": "LB-calibrated distributional triage (artifacts/ch-g27b-full-arsenal/). Non-syllabic classes explain chain-resistance as category error, not missing data.",
+    "KLASMATOGRAM_like": [
+      "005",
+      "023",
+      "029",
+      "036",
+      "044",
+      "046",
+      "061",
+      "072"
+    ],
+    "SYLLABOGRAM_like": [
+      "016",
+      "047",
+      "050",
+      "057"
+    ],
+    "klasmatogram_value_note_2026_07_03": "Value assignment attempted and closed: Corazza-style constraint solving (validated on Linear A HT104 J=1/2 and JE=J+E=3/4 before touching CH) leaves all 8 KLASMATOGRAM_like signs UNBOUNDED — INSUFFICIENT_CONSTRAINTS, pre-registered and confirmed. Root cause is the standing no-total-marker result: CH lacks the summation lines the method requires. Do not re-attempt without new arithmetic-bearing documents. Evidence: Thera-Knossos-Minos-Paper/artifacts/g33-computational-probes/ (KLASMATOGRAM_CONSTRAINTS.json); campaign finding g33_computational_probes_2026_07."
+  },
+  "held_hypotheses": [
+    {
+      "hypothesis": "044=ku + 049=ro — the ledger pair reads KU-RO 'total'",
+      "status": "HELD (not a tier)",
+      "support": "top joint-pair candidate over all admissible value pairs; machinery passed blind KU-RO recovery from masked LA corpus (p=0.001)",
+      "conflicts": "049→AB37/ti (Davis 2024, INDETERMINATE); 070→AB02/ro chain; 044 triaged KLASMATOGRAM-like; KU-RO was the calibration target (prior-shaping)",
+      "next": "arithmetic path exhausted at full-corpus scale; only palaeography (plate audit) or newly published documents can move this",
+      "arithmetic_test_2026_07_03": {
+        "design": "sum-check battery, LA-calibrated (4/4 known-good tablets hit, 4/4 curated failed-sum tablets miss) before any CH run",
+        "result": "NEGATIVE — 4 testable CH documents (044-049 adjacent to a numeral amid >=2 other numeral entries); 0 sum hits; p=1.0 vs permutation null",
+        "verdict": "NO_SUMCHECK_SIGNAL; hypothesis remains HELD. Corollary finding: CH documents do not exhibit LA-style totaling grammar in the testable set",
+        "paradigm_044_005": "NOT_INTERPRETABLE_WITHOUT_044_049_TOTAL",
+        "positional_homology": "PARTIAL_POSITIONAL_HOMOLOGY_ONLY"
+      },
+      "arithmetic_retest_expanded_corpus_2026_07_03": {
+        "corpus": "387 records (331 CHIC + 54 post-CHIC incl. Petras clay bars PE_Hh_016/017; attribution_debated excluded)",
+        "result": "NEGATIVE again — testable documents still 4 (the 044-049 pair does not occur numeral-adjacent in ANY post-CHIC document; only two seals carry both signs, without numerals); 0 hits, p=1.0",
+        "verdict": "NO_SUMCHECK_SIGNAL / NO_PROMOTION. The arithmetic path is now exhausted against the full known transcribed corpus, not just CHIC. Remaining escalation: plate-audit palaeography or genuinely new documents (Malia Pi, unpublished)."
+      },
+      "younger_note_2026_07_03": "Younger independently read 049 as RO (his 044 = KO, not KU) — half-convergent with the held pair on the 049 slot; his RO failed the G29 lexical battery (p=0.25). Recorded as convergence-of-hypothesis, not evidence."
+    }
+  ],
+  "quarantined": {
+    "date": "2026-07-03",
+    "items": "13 sign_proposer promotions (nine /du/ assignments, 054=pa₃, 068=*28b, 051=ki, 077=ru)",
+    "reason": "du-attractor artifact: penalty stage not ported → single-consonant skeleton inflation. Do NOT rediscover these as valid; see artifacts/ch-g27b-full-arsenal/SUPERVISOR_AUDIT.md"
+  },
+  "quarantine_housekeeping_2026_07_03": {
+    "note": "sign_proposer penalty stage restored and validated on clean seeds: re-ranks known sign sanely, /du/ top assignments reduced to 1 (was 9+ in the quarantined run). Beam G4 on clean seeds ran dry: 0 promotions, confirming the 13 quarantined promotions were scorer artifacts, not signal.",
+    "word_adjudication": "First-words pass over the readable core (10 group types, 38 tokens, 590-token unreadable remainder): every NWS score tied its best Luwian/Egyptian/Hurrian control (margin 0.0) — 2-consonant skeletons are language-non-diagnostic. SA-RE vs sarr-/śarr- title scored 0.64 vs 0.82 control (disfavored). A-DU-RE vs ʔ-d-r and A-SA-RE vs ʔ-s-r: exact ties, untestable at this skeleton length. No tier changes."
+  },
+  "younger_adjudication_2026_07_03": {
+    "summary": "All 81 Younger values adjudicated through a frozen lexical-rendering battery over the expanded corpus: 5 value-identity convergences with the validated core (042/019/031/052/095), 50 rejected with p-values, 25 data-blocked, 3 survivors on unvalued signs (077=ru CANDIDATE; 016=ki, 038=ja borderline CANDIDATEs at exactly p=0.04995).",
+    "source": "artifacts/g29-rival-adjudication/ (three-way concordance in G29_RESULTS.json)"
+  },
+  "g30_readings_note_2026_07_03": "First-readings pass over 387 records with 12 values: 101 readable group types (13 via mixed logogram-mode) but only 3 diagnostic readings (>=3 consonants): SA-RA-NE, A-DU-RE, A-SA-RE — the latter two weakest-sign-flagged. Pre-registered alternative PARTLY AFFIRMED: CH readings are data-limited at current value coverage. k-n-s at Knossos: NEGATIVE. No -ME mimation counterpart internally. No LB KU-RO-class admin survivor (consistent with the enumerative-grammar finding). All five G29 CANDIDATEs graded reading-FRAGILE. CH polyvalent scan PRELIMINARY only (diversity-only port, arbitrary ceiling 5 — do not use the 27-sign HIGH list without re-derivation)."
+}

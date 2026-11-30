@@ -1,0 +1,60 @@
+---
+name: wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_166
+title: "CHIC_166 — Nodule #166"
+desc: "Cretan Hieroglyphic inscription CHIC_166 (Nodule (I)), Knossos, [MM II]."
+tags: ["aegean", "cretan-hieroglyphic", "inscription", "kn"]
+kind: "cretan_hieroglyphic_inscription"
+id: "CHIC_166"
+site: "Knossos"
+period: "[MM II]"
+status: "SOURCE_BACKED"
+created: 2026-11-30T18:47:11Z
+updated: 2026-11-30T18:47:11Z
+---
+
+# CHIC_166 — Nodule #166
+
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/_index|..]]
+
+***
+
+<!-- BEGIN kaphtor:record -->
+
+## Record
+
+| Field | Value |
+|---|---|
+| ID | CHIC_166 |
+| CHIC number(s) | #166 |
+| Common name | Nodule #166 |
+| Object type | Nodule (I) |
+| Category / layer | empreintes |
+| Material | clay |
+| Site | Knossos |
+| Site code | KN |
+| Date | \[MM II\] |
+| Museum | HM 192 |
+| CMS reference | CMS II, 8, 73 |
+| Edition / page ref | CMS II, 8, 73. |
+| Transcription confidence | MEDIUM |
+| Review status | SOURCE_BACKED |
+
+## Sign sequences
+
+| Face | Sequence | Direction | State | Notes / reading |
+|---|---|---|---|---|
+| alpha | `056-047-031` | unmarked | signs |  |
+
+## Signs attested
+
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (handled vessel / pot), [[wiki/aegean/cretan-hieroglyphic/signs/CH_047|CH_047]] (ring / circular loop with handle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)).
+
+## Apparatus
+
+Avec #011 et #165.
+
+## Source
+
+CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+
+<!-- END kaphtor:record -->

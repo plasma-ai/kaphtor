@@ -85,6 +85,6 @@ HT 123+124a .6 DA-TU OLIV 15, the fourth olive-and-oil holder (GORILA I 211). �
 
 ### Co-occurring lexicon words
 
-Readings from the lexicon as it stands: [[wiki/linear-a/words/K/KI_TA_I|KI-TA-I]] gittī, [[wiki/linear-a/words/S/SA_RU|SA-RU]] šarru.
+Readings from the lexicon as it stands: [[wiki/linear-a/words/K/KI_TA_I|KI-TA-I]] gittī, [[wiki/linear-a/words/S/SA_RU|SA-RU]] śaʿru.
 
 <!-- END kaphtor:record -->

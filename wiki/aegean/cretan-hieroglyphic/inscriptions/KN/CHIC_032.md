@@ -1,0 +1,64 @@
+---
+name: wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_032
+title: "CHIC_032 — Medallion #032"
+desc: "Cretan Hieroglyphic inscription CHIC_032 (Médaillon (He)), Knossos, [MM II]."
+tags: ["aegean", "cretan-hieroglyphic", "inscription", "kn"]
+kind: "cretan_hieroglyphic_inscription"
+id: "CHIC_032"
+site: "Knossos"
+period: "[MM II]"
+status: "SOURCE_BACKED"
+created: 2026-11-30T18:47:11Z
+updated: 2026-11-30T18:47:11Z
+---
+
+# CHIC_032 — Medallion #032
+
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/_index|..]]
+
+***
+
+<!-- BEGIN kaphtor:record -->
+
+## Record
+
+| Field | Value |
+|---|---|
+| ID | CHIC_032 |
+| CHIC number(s) | #032 |
+| Common name | Medallion #032 |
+| Object type | Médaillon (He) |
+| Category / layer | archives |
+| Material | clay |
+| Site | Knossos |
+| Site code | KN |
+| Date | \[MM II\] |
+| Museum | AM 1938.853 |
+| Edition / page ref | SM I, P. 94. |
+| Transcription confidence | HIGH |
+| Review status | SOURCE_BACKED |
+
+## Sign sequences
+
+| Face | Sequence | Direction | State | Notes / reading |
+|---|---|---|---|---|
+| a | `X 056-047-031 X 050-016` | unmarked | signs |  |
+| b | `X 057-047-061` | unmarked | signs |  |
+
+## Signs attested
+
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (handled vessel / pot), [[wiki/aegean/cretan-hieroglyphic/signs/CH_047|CH_047]] (ring / circular loop with handle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_050|CH_050]] (upright arrow / spear), [[wiki/aegean/cretan-hieroglyphic/signs/CH_016|CH_016]] (bird in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt).
+
+## Significance
+
+Three to five sequences. Uses initial-x stiktogram to differentiate 'words' in presence of logograms and arithmograms.
+
+## Apparatus
+
+b Toute la zone centrale effacée.
+
+## Source
+
+Civitillo et al. 2024 Ch.6 Table, pair #6; Ch.3 p. 63 \| CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+
+<!-- END kaphtor:record -->

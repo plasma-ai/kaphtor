@@ -49,11 +49,11 @@ A pointed form over a hanging loop, alone on the Khania roundel KH Wc 2028, a se
 | Hebrew | kôbaʿ, qôbaʿ 'helmet' (HALOT 463) |
 | Geʿez | qobeʿ (HALOT 463) |
 | Syriac | qubbʿā 'cap, hood' (HALOT 463) |
-| Hittite | kupaḫ(ḫ)i 'headgear' (HALOT 463) |
+| Hittite | kupaḫi- 'headgear, headcloth': kupaḫin tarnai 'doffs the headgear' (KBo 5.1 II 10; Puhvel, HED 4, 257); Hurrian kuwaḫi, Teššub's headdress (ibid.) |
 
 ### Source
 
-di Mino; Nosch and Weilhartner 2026; Salgarella 2020; HALOT
+di Mino; Nosch and Weilhartner 2026; Salgarella 2020; HALOT; Puhvel 1997
 
 ## Attestations
 

@@ -37,7 +37,7 @@ if __package__ in (None, ""):
     __package__ = "tools.views"
 
 from ..paths import BACKUPS, NotInCheckout
-from . import aegean, indexes, markdown, model, names, pregreek, render, roots, summaries
+from . import aegean, anatolian, indexes, markdown, model, names, pregreek, render, roots, summaries
 
 INDEX = "_index.md"
 SHOWN = 10
@@ -81,9 +81,11 @@ def git_dirty(out: Path) -> list[str] | None:
 def plan(data: Path, out: Path) -> dict:
     """What a write would do, worked out without writing anything."""
     loaded = model.load(data)
-    # the repository's layout: data/linear-a, data/semitic-roots, data/pre-greek
+    # the repository's layout: data/linear-a, data/semitic-roots, data/pre-greek, data/ane
     roots_data, pregreek_data = Path(data).parent / "semitic-roots", Path(data).parent / "pre-greek"
+    ane_data = Path(data).parent / "ane"
     pages = render.collect([*render.pages(loaded).items(), *aegean.pages(data).items(),
+                            *anatolian.pages(ane_data).items(),
                             *names.pages(loaded).items(),
                             *roots.pages(roots_data, pregreek.by_root(pregreek_data)).items(),
                             *pregreek.pages(pregreek_data, roots_data).items()])
@@ -98,7 +100,7 @@ def plan(data: Path, out: Path) -> dict:
         if not target.exists() or target.read_text(encoding="utf-8") != text:
             result["assets"][target] = text
     for folder, desc in {**indexes.descs(loaded), **roots.descs(roots_data), **pregreek.descs(pregreek_data),
-                         **names.descs(loaded), **aegean.descs(data)}.items():
+                         **names.descs(loaded), **aegean.descs(data), **anatolian.descs(ane_data)}.items():
         target = file_for(out, folder + "/" + INDEX.removesuffix(".md"))
         if not target.exists():
             result["indexes"][target] = markdown.frontmatter({"desc": desc}) + "\n"

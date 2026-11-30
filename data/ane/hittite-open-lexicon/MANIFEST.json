@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "corpus_id": "hittite-open-lexicon",
+  "license": "CC BY 4.0 (TLHdig 0.3) / Public Domain (Sturtevant 1936)",
+  "policy": {
+    "merge_into_linear_a": false,
+    "promotion_allowed": false,
+    "scope": "Open-licensed and Public Domain Hittite/Anatolian lexical references: TLHdig 0.4 tablet-attested lemma inventory (CC BY 4.0) and Sturtevant (1936) A Hittite Glossary 2nd ed. (Public Domain). Contains zero copyrighted or CC BY-NC-ND dictionary text. Never merged into Linear A data."
+  },
+  "records": 10883,
+  "summary": {
+    "tlhdig_lemmas": {
+      "total_lemmas": 9367,
+      "by_language": {
+        "Hittite": 8960,
+        "Palaic": 291,
+        "Hurrian": 63,
+        "Cuneiform Luwian": 36,
+        "Hattic": 17
+      },
+      "with_gloss_de": 9113,
+      "total_tokens_covered": 266708
+    },
+    "sturtevant_1936": {
+      "total_entries": 1516,
+      "lexemes": 1233,
+      "cross_references": 283
+    }
+  },
+  "files": {
+    "tlhdig_lemmas.jsonl": {
+      "sha256": "e16a552505cb01ab4c312397cf61eb0586e8b2eb3dcf66a1c17bd0e9af6e218f",
+      "bytes": 4661718,
+      "records": 9367
+    },
+    "sturtevant_1936_glossary.jsonl": {
+      "sha256": "1239926a4f82409a2b4cf776e85224dfceab2dacf9ed02f741c9a4f6f9c8ed43",
+      "bytes": 724690,
+      "records": 1516
+    }
+  },
+  "works": {
+    "TLHdig 0.4": "Gerfrid G. W. Müller, Elisabeth Rieken, Daniel Schwemer et al., Thesaurus Linguarum Hethaeorum digitalis (TLHdig), Beta 0.4, Zenodo, doi:10.5281/zenodo.24373727 (CC BY 4.0).",
+    "Sturtevant 1936": "Edgar H. Sturtevant, A Hittite Glossary: Words of Known or Conjectured Meaning with Sumerian and Akkadian Words Occurring in Hittite Texts, 2nd ed. (Philadelphia: Linguistic Society of America, 1936); Internet Archive item hittiteglossary00stur; Public Domain (HathiTrust rights review)."
+  }
+}

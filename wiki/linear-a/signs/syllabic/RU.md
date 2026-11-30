@@ -83,7 +83,8 @@ updated: 2026-10-24T16:17:50Z
 | [[wiki/linear-a/words/R/RU_NI\|RU-NI]] | Runni | SPECULATIVE |
 | [[wiki/linear-a/words/R/RU_SA\|RU-SA]] | Rusa | SPECULATIVE |
 | [[wiki/linear-a/words/R/RU_ZU_NA\|RU-ZU-NA]] | rāzin(a) | SPECULATIVE |
-| [[wiki/linear-a/words/S/SA_RU\|SA-RU]] | šarru | CANDIDATE |
+| [[wiki/linear-a/words/S/SA_RU\|SA-RU]] | śaʿru | CANDIDATE |
+| [[wiki/linear-a/words/S/SA_RU_HT94b_HT123_plus_124a\|SA-RU (HT94b, HT123+124a)]] | šarru | CANDIDATE |
 | [[wiki/linear-a/words/S/SI_RU\|SI-RU]] | ṣillu | CANDIDATE |
 | [[wiki/linear-a/words/S/SI_RU_TE\|SI-RU-TE]] | šīrūt | PROBABLE |
 | [[wiki/linear-a/words/T/TI_MA_RU_WI_TE\|TI-MA-RU-WI-TE]] | Tīmar-luwwīt | SPECULATIVE |

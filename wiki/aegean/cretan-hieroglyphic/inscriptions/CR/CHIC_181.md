@@ -1,0 +1,55 @@
+---
+name: wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_181
+title: "CHIC_181 — Round stamp seal #181"
+desc: "Cretan Hieroglyphic inscription CHIC_181 (Cachet rond (S)), Crete (provenance uncertain), date unspecified."
+tags: ["aegean", "cretan-hieroglyphic", "inscription", "cr"]
+kind: "cretan_hieroglyphic_inscription"
+id: "CHIC_181"
+site: "Crete (provenance uncertain)"
+period: null
+status: "SOURCE_BACKED"
+created: 2026-11-30T18:47:11Z
+updated: 2026-11-30T18:47:11Z
+---
+
+# CHIC_181 — Round stamp seal #181
+
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/_index|..]]
+
+***
+
+<!-- BEGIN kaphtor:record -->
+
+## Record
+
+| Field | Value |
+|---|---|
+| ID | CHIC_181 |
+| CHIC number(s) | #181 |
+| Common name | Round stamp seal #181 |
+| Object type | Cachet rond (S) |
+| Category / layer | sceaux |
+| Material | Jaspe vert |
+| Site | Crete (provenance uncertain) |
+| Site code | CR (?) |
+| Museum | Anc. coll. Erl. — |
+| CMS reference | CMS III, • |
+| Edition / page ref | CMS VII, 255. |
+| Transcription confidence | MEDIUM |
+| Review status | SOURCE_BACKED |
+
+## Sign sequences
+
+| Face | Sequence | Direction | State | Notes / reading |
+|---|---|---|---|---|
+| α | `X 038-010` | unmarked | signs |  |
+
+## Signs attested
+
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (curved stroke).
+
+## Source
+
+CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+
+<!-- END kaphtor:record -->

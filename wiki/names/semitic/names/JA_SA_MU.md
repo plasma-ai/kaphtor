@@ -32,7 +32,7 @@ updated: 2026-11-11T23:39:03Z
 | Reading's standing | CANDIDATE |
 | Standing as a personal name | CANDIDATE |
 | Standing of the layer | CANDIDATE (lexicon_reading) |
-| Source | di Mino |
+| Source | di Mino; Davies 1991 |
 
 ## Note
 
@@ -46,7 +46,7 @@ ZA 15a, a Zakros wine allocation list: JA-SA-MU 5, beside SI-PI-KI and SA-MI-DA-
 
 | Language | Comparison |
 |---|---|
-| Hebrew | יִשְׁמָעֵאל (Yišmāʿēl / Ishmael) = "El hears"—√š-m-ʿ + ʾēl; שִׁמְעוֹן (Šimʿōn / Simeon) = "hearing"; שְׁמוּאֵל (Šəmūʾēl / Samuel) = "name/heard of El" |
+| Hebrew | יִשְׁמָעֵאל (Yišmāʿēl / Ishmael) = "El hears"—√š-m-ʿ + ʾēl; שִׁמְעוֹן (Šimʿōn / Simeon) = "hearing"; שְׁמוּאֵל (Šəmūʾēl / Samuel) = "name/heard of El"; šmʿyhw, a name in a Lachish letter (Lachish 4:6; AHI 1.004) |
 | Ugaritic | yšmʿ—theophoric PN element in KTU personal names; šmʿ "to hear" in Ba'al cycle |
 | Akkadian | šemû "to hear"; Šamû-Adda (EA 325) = "Addu has heard"—same root reversed |
 | Punic | √š-m-ʿ in ŠMʿ-BʿL "Baal has heard" (Benz 1972); one of the productive PN roots in Carthaginian epigraphy |

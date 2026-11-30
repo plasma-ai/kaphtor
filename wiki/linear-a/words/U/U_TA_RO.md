@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-HT 116a: U-TA-RO · TE ·, the heading over six entries of grain, oil, olives and \*304 (KU-PA-JA, PU-RA₂, SI+SE, PI-\*34-TE, SI-KI-NE, QA-NU-MA). watru 'surplus', U writing wa and RO a dead vowel: Akk. watru 'in excess, additional' (CAD A/2 499), watartu 'excess, surplus' (CAD A/2 485; Huehnergard 1997, §10.1). Rival: Heb. √ʿ-t-r 'entreat' (Gen 25:21; Judg 13:8), an agent noun \*ʿattār 'supplicant', unattested. One attestation. See TE-RI.
+HT 116a: U-TA-RO · TE ·, the heading over six entries of grain, oil, olives and \*304 (KU-PA-JA, PU-RA₂, SI+SE, PI-\*34-TE, SI-KI-NE, QA-NU-MA). watru 'surplus', U writing wa and RO a dead vowel: Akk. watru 'in excess, additional' (CAD A/2 499), watartu 'excess, surplus' (CAD A/2 485; Huehnergard 1997, §10.1). An Arad ration order has the root for what is left over, wmytr 'and from the remainder' (Arad 5; AHI 2.005). Rival: Heb. √ʿ-t-r 'entreat' (Gen 25:21; Judg 13:8), an agent noun \*ʿattār 'supplicant', unattested. One attestation. See TE-RI.
 
 ### Cognates
 
@@ -49,11 +49,12 @@ HT 116a: U-TA-RO · TE ·, the heading over six entries of grain, oil, olives an
 |---|---|
 | Akkadian | watrum 'additional, in excess'; watartum 'excess, surplus' (Huehnergard 1997, §10.1) |
 | Eblaite | a-BAN(tarₓ) watār 'abundance' (GlOS 2, 363) |
+| Hebrew | wmytr 'and from the remainder', in a ration order (Arad 5; AHI 2.005) |
 | Alalakh | at-rù 'excellent; too much' (GlOS 2, 363) |
 
 ### Source
 
-di Mino; CAD A/2; Huehnergard 1997; GlOS 2
+di Mino; CAD A/2; Huehnergard 1997; GlOS 2; Davies 1991
 
 ## Attestations
 

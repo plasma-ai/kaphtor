@@ -1,0 +1,1025 @@
+{
+  "metadata": {
+    "title": "Phaistos Disc → Linear A Sign Bridge",
+    "authors": "Tom di Mino",
+    "version": "2.0",
+    "created": "2026-06-25",
+    "updated": "2026-10-19",
+    "methodology": "PD signs take a Linear A value only where held scholarship proposes a PD/LA homomorph: Duhoux 1983, 34 n. 2 (src_366); Younger's eight equations in Meissner & Salgarella 2024, Table 7.1, 145 (src_135); Montecchi, Streccioni & Ferrara 2024, 275, 280 (src_337); Davis 2026, Table 8.2, 318 (src_057). Each sign's `scholarly_homomorphs` lists them. The earlier semantic chains through CH pictograph labels (sign-evolution-map.json) are withdrawn where held sources contradict them; Gordon's acrophonic values stay as rival input.",
+    "sources": {
+      "Davis 2026": "Davis, Brent. The Undeciphered Aegean Scripts: Linguistic Investigations into the Languages They Encode. Cambridge University Press, 2026 (src_057). Used here: Table 8.2 (fourteen PD/LB/LA trios) and n. 802, p. 318; the syllabotactic test of ch. 8, pp. 318–336; Table 9.2 (twenty-one CH/LB/LA trios), p. 343.",
+      "Duhoux 1983": "Duhoux, Yves. Les langues du linéaire A et du disque de Phaestos. Minos 18 (1983): 33–68; used here 34 n. 2 (src_366).",
+      "Meissner & Salgarella 2024": "Meissner, Torsten, and Ester Salgarella. The Relationship between Cretan Hieroglyphic and the Other Cretan Scripts, ch. 7 in Civitillo, Ferrara & Meissner (eds.), Cretan Hieroglyphic, Cambridge University Press 2024; used here 144–146 and Table 7.1, Younger's eight equations (src_135).",
+      "Montecchi et al. 2024": "Montecchi, Barbara, Maria Streccioni and Silvia Ferrara. A Linear A Offspring or a Multi-source Creation? Some Remarks on the Origin of the Phaistos Disk and the Arkalochori Axe. Pasiphae 18 (2024); used here 275, 277–280 (src_337)."
+    },
+    "confidence_framework": {
+      "EXPLORATORY-ADOPTED": "PD/LA homomorph proposed by at least one held source and consistent with Davis's syllabotactic test (Davis 2026, ch. 8); transliteration only",
+      "EXPLORATORY-OPEN": "PD/LA homomorph proposed by one held source or disputed; printed with '?', never used for claims",
+      "UNRESOLVABLE": "No held source proposes a Linear A homomorph"
+    },
+    "critical_caveat": "Single document, 242 sign positions: no value here supports a reading, a root or a translation. Duhoux himself calls his matches 'isolés et de valeur très inégale' (1983, 34 n. 2). Meissner & Salgarella doubt PD 12, 14, 23 and 34 among Younger's eight (2024, 145), and Montecchi et al. conclude the script is 'the result of a multi-source inspiration … rather than a direct Linear A offspring' (2024, 280).",
+    "statistics": {
+      "total_pd_signs": 45,
+      "adopted": 11,
+      "open": 8,
+      "unresolvable": 26,
+      "adopted_token_coverage_pct": 40.1,
+      "adopted_plus_open_token_coverage_pct": 50.8,
+      "davis_test_adopted_set": "13 of 17 PD pairs shared with the LA benchmark, z 2.68, p 0.005 (100,000 shuffles), on Davis's syllabotactic test (Davis 2026, ch. 8, 318–336)"
+    },
+    "withdrawn_2026_10_19": "Values withdrawn: 08 te, 20 o, 24 me, 25 ko, 28 mu, 34 me, 35 se, 44 a, 45 re; 37 sa moved to open. They came through CH pictograph labels; held sources give other homomorphs or none, and CH 042 (labrys) does not occur on the Disc (Meissner & Salgarella 2024, 146).",
+    "g31_rescore_note_2026_07_03": "6 correspondences contra-indicated via REJECTED CH values (2026-07-03); strengthening annotations in PD_BRIDGE_RESCORE.json; EXPLORATORY ceiling unchanged.",
+    "gordon_review_2026_07_03": "Gordon's complete PD position (EML 1966 ch. XIV: 17 provisional acrophonic values, LTR center-outward direction, ritual-text genre, su-pe-'i-ti reading, pa-i-to toponym attempt, LIONESS=ma via Egyptian m'it) reviewed with per-source citations at Thera-Knossos-Minos-Paper/artifacts/gordon-phaistos-disc-review/GORDON_PD_REVIEW.md. 8 of his values already recorded on sign_bridge entries as alternative inputs; 5 more (LIONESS=ma, MOUTH=pe, CORNER=pi, BREAST=ha, HOUSE=pa) await PD-number mapping."
+  },
+  "sign_bridge": [
+    {
+      "pd_sign": 1,
+      "pd_name": "PEDESTRIAN",
+      "ch_correspondent": null,
+      "ch_source": null,
+      "la_correspondent": null,
+      "la_source": null,
+      "la_phonetic_value": null,
+      "la_confidence": null,
+      "bridge_confidence": "UNRESOLVABLE",
+      "bridge_basis": "No CH ancestor for 'walking man' in sign-evolution-map. No direct LA graphic parallel.",
+      "alternative_readings": [
+        {
+          "source": "Gordon",
+          "value": "pu/bu",
+          "basis": "Acrophonic from Ug. bunušu 'man'"
+        }
+      ]
+    },
+    {
+      "pd_sign": 2,
+      "pd_name": "PLUMED HEAD",
+      "ch_correspondent": null,
+      "ch_source": null,
+      "la_correspondent": null,
+      "la_source": null,
+      "la_phonetic_value": null,
+      "la_confidence": null,
+      "bridge_confidence": "UNRESOLVABLE",
+      "bridge_basis": "Most frequent sign on the Disc (19 occurrences), always group-initial (19 of 19). No held source proposes a secure LA homomorph.",
+      "alternative_readings": [
+        {
+          "source": "Gordon",
+          "value": null,
+          "basis": "Not explicitly identified in EML Ch.XIV"
+        },
+        {
+          "source": "Anastasiadou 2016 via Montecchi et al. 2024, 277, 280 (src_337)",
+          "value": "i (AB28)",
+          "basis": "Rival to PD 08 for AB28; Montecchi et al. find it hard to decide between PD 2 and PD 8. Same sign as Arkalochori AA 01 (Meissner & Salgarella 2024, 144)."
+        }
+      ]
+    },
+    {
+      "pd_sign": 3,
+      "pd_name": "TATTOOED HEAD",
+      "ch_correspondent": null,
+      "ch_source": null,
+      "la_correspondent": null,
+      "la_source": null,
+      "la_phonetic_value": null,
+      "la_confidence": null,
+      "bridge_confidence": "UNRESOLVABLE",
+      "bridge_basis": "No CH/LA comparandum for 'tattooed/marked head'.",
+      "alternative_readings": []
+    },
+    {
+      "pd_sign": 4,
+      "pd_name": "CAPTIVE",
+      "ch_correspondent": null,
+      "ch_source": null,
+      "la_correspondent": null,
+      "la_source": null,
+      "la_phonetic_value": null,
+      "la_confidence": null,
+      "bridge_confidence": "UNRESOLVABLE",
+      "bridge_basis": "No CH/LA comparandum for 'bound figure'.",
+      "alternative_readings": []
+    },
+    {
+      "pd_sign": 5,
+      "pd_name": "CHILD",
+      "ch_correspondent": null,
+      "ch_source": null,
+      "la_correspondent": null,
+      "la_source": null,
+      "la_phonetic_value": null,
+      "la_confidence": null,
+      "bridge_confidence": "UNRESOLVABLE",
+      "bridge_basis": "No CH/LA comparandum for 'child figure'.",
+      "alternative_readings": []
+    },
+    {
+      "pd_sign": 6,
+      "pd_name": "WOMAN",
+      "ch_correspondent": null,
+      "ch_source": null,
+      "la_correspondent": null,
+      "la_source": null,
+      "la_phonetic_value": null,
+      "la_confidence": null,
+      "bridge_confidence": "UNRESOLVABLE",
+      "bridge_basis": "LA has MULIER logogram but no syllabic value from female-figure sign. No CH chain.",
+      "alternative_readings": []
+    },
+    {
+      "pd_sign": 7,
+      "pd_name": "HELMET",
+      "ch_correspondent": null,
+      "ch_source": null,
+      "la_correspondent": "AB37",
+      "la_source": "Davis 2026, Table 8.2 trio 14, 318 n. 802",
+      "la_phonetic_value": "ti",
+      "la_confidence": "PROBABLE",
+      "bridge_confidence": "EXPLORATORY-ADOPTED",
+      "bridge_basis": "PD 07 / LA *37 / LB *37 (Davis trio 14). Pairs 5 of 8 shared with the LA benchmark. Disc positions 4 initial, 6 medial, 8 final: final-heavy, like LA TI.",
+      "scholarly_homomorphs": [
+        {
+          "source": "Davis 2026, Table 8.2, 318 n. 802",
+          "ab": "AB37",
+          "value": "ti"
+        }
+      ],
+      "alternative_readings": [
+        {
+          "source": "Gordon",
+          "value": "te",
+          "basis": "Form similarity (vertical line crossed by horizontals)"
+        }
+      ]
+    },
+    {
+      "pd_sign": 8,
+      "pd_name": "GAUNTLET",
+      "ch_correspondent": "CH_009",
+      "ch_source": "Younger in Meissner & Salgarella 2024, Table 7.1, 145",
+      "la_correspondent": "AB28",
+      "la_source": "Younger in Meissner & Salgarella 2024, 145; Montecchi et al. 2024, 280; Davis 2026, Table 8.2 trio 9",
+      "la_phonetic_value": "i",
+      "la_confidence": "CONFIRMED",
+      "bridge_confidence": "EXPLORATORY-ADOPTED",
+      "bridge_basis": "PD 08 / CH 009 / AB28 i. Montecchi et al. list PD 8 to AB 28 among the signs 'closely comparable to Linear A signs only'. Flag: Disc positions 0 initial, 1 medial, 4 final, against LA I, which is mostly word-initial.",
+      "scholarly_homomorphs": [
+        {
+          "source": "Younger in Meissner & Salgarella 2024, Table 7.1, 145",
+          "ch": "CH_009",
+          "ab": "AB28",
+          "value": "i"
+        },
+        {
+          "source": "Montecchi et al. 2024, 280",
+          "ab": "AB28",
+          "value": "i"
+        },
+        {
+          "source": "Davis 2026, Table 8.2 trio 9, 318 n. 802",
+          "ab": "AB28",
+          "value": "i"
+        }
+      ],
+      "withdrawn": {
+        "value": "te",
+        "via": "CH_025 read as 'hand/palm'",
+        "reason": "Younger pairs CH 025 with PD 35 and AB04 te (Meissner & Salgarella 2024, 145), not with PD 08."
+      },
+      "alternative_readings": [
+        {
+          "source": "Gordon",
+          "value": "no",
+          "basis": "Acrophonic from Sem. naʿl 'shoe/sandal'"
+        }
+      ]
+    },
+    {
+      "pd_sign": 9,
+      "pd_name": "TIARA",
+      "ch_correspondent": null,
+      "ch_source": null,
+      "la_correspondent": null,
+      "la_source": null,
+      "la_phonetic_value": null,
+      "la_confidence": null,
+      "bridge_confidence": "UNRESOLVABLE",
+      "bridge_basis": "No CH/LA comparandum for 'tiara/crown'.",
+      "alternative_readings": []
+    },
+    {
+      "pd_sign": 10,
+      "pd_name": "ARROW",
+      "ch_correspondent": null,
+      "ch_source": null,
+      "la_correspondent": "AB79",
+      "la_source": "Montecchi et al. 2024, 280",
+      "la_phonetic_value": "zu?",
+      "la_confidence": null,
+      "bridge_confidence": "EXPLORATORY-OPEN",
+      "bridge_basis": "Single source: Montecchi et al. list PD 10 to AB 79 among the signs 'closely comparable to Linear A signs only'. 4 tokens (A14, A20, A28, A31).",
+      "scholarly_homomorphs": [
+        {
+          "source": "Montecchi et al. 2024, 280",
+          "ab": "AB79",
+          "value": "zu"
+        }
+      ],
+      "alternative_readings": []
+    },
+    {
+      "pd_sign": 11,
+      "pd_name": "BOW",
+      "ch_correspondent": null,
+      "ch_source": null,
+      "la_correspondent": null,
+      "la_source": null,
+      "la_phonetic_value": null,
+      "la_confidence": null,
+      "bridge_confidence": "UNRESOLVABLE",
+      "bridge_basis": "No CH/LA 'bow' sign in the evolution map.",
+      "alternative_readings": []
+    },
+    {
+      "pd_sign": 12,
+      "pd_name": "SHIELD",
+      "ch_correspondent": "CH_047",
+      "ch_source": "Younger in Meissner & Salgarella 2024, Table 7.1, 145",
+      "la_correspondent": "AB78",
+      "la_source": "Duhoux 1983, 34 n. 2; Montecchi et al. 2024, 275; Davis 2026, Table 8.2 trio 4",
+      "la_phonetic_value": "qe",
+      "la_confidence": "PROBABLE",
+      "bridge_confidence": "EXPLORATORY-ADOPTED",
+      "bridge_basis": "PD 12 / AB78 qe in Duhoux, Younger, Montecchi et al. ('easily compared') and Davis. Meissner & Salgarella are sceptical and call Younger's alternative AB77 ka 'implausible' (2024, 145). 17 occurrences; follows PD 02 in 13, so its position says little.",
+      "scholarly_homomorphs": [
+        {
+          "source": "Duhoux 1983, 34 n. 2",
+          "ab": "AB78",
+          "value": "qe"
+        },
+        {
+          "source": "Younger in Meissner & Salgarella 2024, Table 7.1, 145",
+          "ch": "CH_047",
+          "ab": "AB77 or AB78",
+          "value": "ka or qe"
+        },
+        {
+          "source": "Montecchi et al. 2024, 275",
+          "ab": "AB78",
+          "value": "qe"
+        },
+        {
+          "source": "Davis 2026, Table 8.2 trio 4, 318 n. 802",
+          "ab": "AB78",
+          "value": "qe"
+        }
+      ],
+      "alternative_readings": []
+    },
+    {
+      "pd_sign": 13,
+      "pd_name": "CLUB",
+      "ch_correspondent": null,
+      "ch_source": null,
+      "la_correspondent": null,
+      "la_source": null,
+      "la_phonetic_value": null,
+      "la_confidence": null,
+      "bridge_confidence": "UNRESOLVABLE",
+      "bridge_basis": "No CH/LA 'club/mace' sign in the evolution map.",
+      "alternative_readings": []
+    },
+    {
+      "pd_sign": 14,
+      "pd_name": "MANACLES",
+      "ch_correspondent": "CH_034",
+      "ch_source": "Younger in Meissner & Salgarella 2024, Table 7.1, 145",
+      "la_correspondent": "AB59",
+      "la_source": "Younger in Meissner & Salgarella 2024, 145",
+      "la_phonetic_value": "ta?",
+      "la_confidence": null,
+      "bridge_confidence": "EXPLORATORY-OPEN",
+      "bridge_basis": "Single route (Younger), and Meissner & Salgarella are sceptical of it (2024, 145).",
+      "scholarly_homomorphs": [
+        {
+          "source": "Younger in Meissner & Salgarella 2024, Table 7.1, 145",
+          "ch": "CH_034",
+          "ab": "AB59",
+          "value": "ta"
+        }
+      ],
+      "alternative_readings": []
+    },
+    {
+      "pd_sign": 15,
+      "pd_name": "MATTOCK",
+      "ch_correspondent": null,
+      "ch_source": null,
+      "la_correspondent": null,
+      "la_source": null,
+      "la_phonetic_value": null,
+      "la_confidence": null,
+      "bridge_confidence": "UNRESOLVABLE",
+      "bridge_basis": "Younger pairs it with CH 043 and LB *12 so, a sign with no Linear A homomorph, so no LA value follows. Meissner & Salgarella: 'self-evidently an axe' (2024, 144).",
+      "scholarly_homomorphs": [
+        {
+          "source": "Younger in Meissner & Salgarella 2024, Table 7.1, 145",
+          "ch": "CH_043",
+          "ab": "B12 (Linear B only)",
+          "value": "so"
+        }
+      ],
+      "alternative_readings": []
+    },
+    {
+      "pd_sign": 16,
+      "pd_name": "SAW",
+      "ch_correspondent": null,
+      "ch_source": null,
+      "la_correspondent": "AB67",
+      "la_source": "Davis 2026, Table 8.2 trio 10, 318 n. 802",
+      "la_phonetic_value": "ki?",
+      "la_confidence": null,
+      "bridge_confidence": "EXPLORATORY-OPEN",
+      "bridge_basis": "Davis reads the sign as a horn rhyton with a handle, matching AB67 (trio 10). Timm 2004 reads a saw, matching AB74 ze (via Montecchi et al. 2024, 275). Two rival referents.",
+      "scholarly_homomorphs": [
+        {
+          "source": "Davis 2026, Table 8.2 trio 10, 318 n. 802",
+          "ab": "AB67",
+          "value": "ki"
+        },
+        {
+          "source": "Timm 2004 via Montecchi et al. 2024, 275",
+          "ab": "AB74",
+          "value": "ze"
+        }
+      ],
+      "alternative_readings": []
+    },
+    {
+      "pd_sign": 17,
+      "pd_name": "LID",
+      "ch_correspondent": null,
+      "ch_source": null,
+      "la_correspondent": null,
+      "la_source": null,
+      "la_phonetic_value": null,
+      "la_confidence": null,
+      "bridge_confidence": "UNRESOLVABLE",
+      "bridge_basis": "PD 'lid' semantically related to vessels but no direct CH/LA pictographic match.",
+      "alternative_readings": []
+    },
+    {
+      "pd_sign": 18,
+      "pd_name": "BOOMERANG",
+      "ch_correspondent": null,
+      "ch_source": null,
+      "la_correspondent": null,
+      "la_source": null,
+      "la_phonetic_value": null,
+      "la_confidence": null,
+      "bridge_confidence": "UNRESOLVABLE",
+      "bridge_basis": "No CH/LA 'boomerang/throw stick' sign.",
+      "alternative_readings": []
+    },
+    {
+      "pd_sign": 19,
+      "pd_name": "CARPENTRY PLANE",
+      "ch_correspondent": "CH_027",
+      "ch_source": "Younger in Meissner & Salgarella 2024, Table 7.1, 145",
+      "la_correspondent": "AB01",
+      "la_source": "Duhoux 1983, 34 n. 2; Younger in Meissner & Salgarella 2024, 145; Montecchi et al. 2024, 275, 280; Davis 2026, Table 8.2 trio 1",
+      "la_phonetic_value": "da",
+      "la_confidence": "CONFIRMED",
+      "bridge_confidence": "EXPLORATORY-ADOPTED",
+      "bridge_basis": "PD 19 / CH 027 / AB01 da in all four held sources; Montecchi et al.: 'easily compared' (275) and 'closely comparable to Linear A signs only' (280). Same sign as Arkalochori AA 02 (Meissner & Salgarella 2024, 144).",
+      "scholarly_homomorphs": [
+        {
+          "source": "Duhoux 1983, 34 n. 2",
+          "ab": "AB01",
+          "value": "da"
+        },
+        {
+          "source": "Younger in Meissner & Salgarella 2024, Table 7.1, 145",
+          "ch": "CH_027",
+          "ab": "AB01",
+          "value": "da"
+        },
+        {
+          "source": "Montecchi et al. 2024, 275, 280",
+          "ab": "AB01",
+          "value": "da"
+        },
+        {
+          "source": "Davis 2026, Table 8.2 trio 1, 318 n. 802",
+          "ab": "AB01",
+          "value": "da"
+        }
+      ],
+      "alternative_readings": []
+    },
+    {
+      "pd_sign": 20,
+      "pd_name": "DOLIUM",
+      "ch_correspondent": null,
+      "ch_source": null,
+      "la_correspondent": null,
+      "la_source": null,
+      "la_phonetic_value": null,
+      "la_confidence": null,
+      "bridge_confidence": "UNRESOLVABLE",
+      "bridge_basis": "No held source proposes an LA homomorph. Montecchi et al. compare it graphically with CH 053 (2024, 278).",
+      "withdrawn": {
+        "value": "o",
+        "via": "CH_009 read as a vessel",
+        "reason": "CH 009 = o is REJECTED in the CH sign values, and Younger pairs CH 009 with PD 08 and AB28 (Meissner & Salgarella 2024, 145)."
+      },
+      "alternative_readings": []
+    },
+    {
+      "pd_sign": 21,
+      "pd_name": "COMB",
+      "ch_correspondent": null,
+      "ch_source": null,
+      "la_correspondent": null,
+      "la_source": null,
+      "la_phonetic_value": null,
+      "la_confidence": null,
+      "bridge_confidence": "UNRESOLVABLE",
+      "bridge_basis": "No CH/LA 'comb' sign.",
+      "alternative_readings": []
+    },
+    {
+      "pd_sign": 22,
+      "pd_name": "SLING",
+      "ch_correspondent": null,
+      "ch_source": null,
+      "la_correspondent": "AB31",
+      "la_source": "Duhoux 1983, 34 n. 2; Davis 2026, Table 8.2 trio 6",
+      "la_phonetic_value": "sa?",
+      "la_confidence": null,
+      "bridge_confidence": "EXPLORATORY-OPEN",
+      "bridge_basis": "Y-form against Y-form (Duhoux; Davis trio 6). PD 37 is the rival claimant for sa; on Davis's syllabotactic test (Davis 2026, ch. 8) PD 22 and PD 37 score alike (16 of 23 against 16 of 22), so the test does not decide. Leans to PD 22 on the held sources.",
+      "scholarly_homomorphs": [
+        {
+          "source": "Duhoux 1983, 34 n. 2",
+          "ab": "AB31",
+          "value": "sa"
+        },
+        {
+          "source": "Davis 2026, Table 8.2 trio 6, 318 n. 802",
+          "ab": "AB31",
+          "value": "sa"
+        }
+      ],
+      "alternative_readings": []
+    },
+    {
+      "pd_sign": 23,
+      "pd_name": "COLUMN",
+      "ch_correspondent": "CH_062",
+      "ch_source": "Younger in Meissner & Salgarella 2024, Table 7.1, 145",
+      "la_correspondent": "AB06",
+      "la_source": "Younger in Meissner & Salgarella 2024, 145; Montecchi et al. 2024, 275, 280; Davis 2026, Table 8.2 trio 12",
+      "la_phonetic_value": "na",
+      "la_confidence": "CONFIRMED",
+      "bridge_confidence": "EXPLORATORY-ADOPTED",
+      "bridge_basis": "PD 23 / CH 062 / AB06 na (Younger; Timm 2004 via Davis; Montecchi et al.: 'easily compared', 'closely comparable to Linear A signs only'). Meissner & Salgarella are sceptical of the CH 062 link (2024, 145). Pairs 5 of 7 shared. Disc positions 1 initial, 9 medial, 1 final.",
+      "scholarly_homomorphs": [
+        {
+          "source": "Younger in Meissner & Salgarella 2024, Table 7.1, 145",
+          "ch": "CH_062",
+          "ab": "AB06",
+          "value": "na"
+        },
+        {
+          "source": "Montecchi et al. 2024, 275, 280",
+          "ab": "AB06",
+          "value": "na"
+        },
+        {
+          "source": "Davis 2026, Table 8.2 trio 12, 318 n. 802",
+          "ab": "AB06",
+          "value": "na"
+        }
+      ],
+      "alternative_readings": []
+    },
+    {
+      "pd_sign": 24,
+      "pd_name": "BEEHIVE",
+      "ch_correspondent": null,
+      "ch_source": null,
+      "la_correspondent": null,
+      "la_source": null,
+      "la_phonetic_value": null,
+      "la_confidence": null,
+      "bridge_confidence": "UNRESOLVABLE",
+      "bridge_basis": "Duhoux pairs it with LA *321 and Schwartz 1959 with *54; Davis rejects both on shape (2026, 318 n. 802). Montecchi et al. compare it graphically with CH 037 (2024, 278).",
+      "scholarly_homomorphs": [
+        {
+          "source": "Duhoux 1983, 34 n. 2 (as restated by Davis 2026, 318 n. 802)",
+          "ab": "*321",
+          "value": null
+        },
+        {
+          "source": "Schwartz 1959 via Davis 2026, 318 n. 802",
+          "ab": "AB54",
+          "value": "wa"
+        }
+      ],
+      "withdrawn": {
+        "value": "me",
+        "via": "CH_020 read as 'bee'",
+        "reason": "Semantic link only, and CH 020 = me is REJECTED in the CH sign values."
+      },
+      "alternative_readings": []
+    },
+    {
+      "pd_sign": 25,
+      "pd_name": "SHIP",
+      "ch_correspondent": null,
+      "ch_source": null,
+      "la_correspondent": "AB86",
+      "la_source": "Duhoux 1983, 34 n. 2; Davis 2026, Table 8.2 trio 8",
+      "la_phonetic_value": "*86",
+      "la_confidence": "PROBABLE",
+      "bridge_confidence": "EXPLORATORY-ADOPTED",
+      "bridge_basis": "PD 25 / LA *86 (Duhoux; Davis trio 8). Transliterated *86: the project's *86 = na (PROBABLE 0.7) would give it the same value as PD 23, so the sign number is kept. Davis's CH trio 21 sets CH 040 against the same *86 (Davis 2026, Table 9.2, 343).",
+      "scholarly_homomorphs": [
+        {
+          "source": "Duhoux 1983, 34 n. 2",
+          "ab": "AB86",
+          "value": null
+        },
+        {
+          "source": "Davis 2026, Table 8.2 trio 8, 318 n. 802",
+          "ab": "AB86",
+          "value": null
+        }
+      ],
+      "withdrawn": {
+        "value": "ko",
+        "via": "CH_002 read as 'ship/vessel'",
+        "reason": "CH 002 = ko is REJECTED in the CH sign values; the held sources pair PD 25 with *86."
+      },
+      "alternative_readings": [
+        {
+          "source": "Gordon",
+          "value": "su",
+          "basis": "Acrophonic from Heb. sefinā 'boat'."
+        }
+      ]
+    },
+    {
+      "pd_sign": 26,
+      "pd_name": "HORN",
+      "ch_correspondent": null,
+      "ch_source": null,
+      "la_correspondent": null,
+      "la_source": null,
+      "la_phonetic_value": null,
+      "la_confidence": null,
+      "bridge_confidence": "UNRESOLVABLE",
+      "bridge_basis": "No CH 'horn' sign in evolution map. CH_012 is bull HEAD (bucranium→mu), not horn specifically.",
+      "alternative_readings": [
+        {
+          "source": "Gordon",
+          "value": "kr",
+          "basis": "From Sem. karn- 'horn'; used as logographic abbreviation for 'town' (kr-ku)"
+        }
+      ]
+    },
+    {
+      "pd_sign": 27,
+      "pd_name": "HIDE",
+      "ch_correspondent": null,
+      "ch_source": null,
+      "la_correspondent": null,
+      "la_source": null,
+      "la_phonetic_value": null,
+      "la_confidence": null,
+      "bridge_confidence": "UNRESOLVABLE",
+      "bridge_basis": "No CH/LA 'hide/skin' sign in evolution map. LA has oxhide ingot logogram but no syllabic value from hide.",
+      "alternative_readings": []
+    },
+    {
+      "pd_sign": 28,
+      "pd_name": "BULLS LEG",
+      "ch_correspondent": null,
+      "ch_source": null,
+      "la_correspondent": null,
+      "la_source": null,
+      "la_phonetic_value": null,
+      "la_confidence": null,
+      "bridge_confidence": "UNRESOLVABLE",
+      "bridge_basis": "No held source proposes an LA homomorph. Montecchi et al. compare it with Egyptian hieroglyph F25 (2024, 278).",
+      "withdrawn": {
+        "value": "mu",
+        "via": "CH_012 (bull head)",
+        "reason": "Head against leg, and CH 012 = mu is REJECTED in the CH sign values."
+      },
+      "alternative_readings": []
+    },
+    {
+      "pd_sign": 29,
+      "pd_name": "CAT",
+      "ch_correspondent": null,
+      "ch_source": null,
+      "la_correspondent": "AB80",
+      "la_source": "Davis 2026, Table 8.2 trio 11, 318 n. 802",
+      "la_phonetic_value": "ma",
+      "la_confidence": "CONFIRMED",
+      "bridge_confidence": "EXPLORATORY-ADOPTED",
+      "bridge_basis": "PD 29 / LA *80 ma: a feline head in both (Davis trio 11; Godart 1995 via Davis). Gordon's LIONESS = ma agrees. Pairs 4 of 6 shared. Flag: Disc positions 8 initial, 3 medial, 0 final, against LA MA, which is spread across all positions.",
+      "scholarly_homomorphs": [
+        {
+          "source": "Davis 2026, Table 8.2 trio 11, 318 n. 802",
+          "ab": "AB80",
+          "value": "ma"
+        },
+        {
+          "source": "Gordon 1966 (gordon_values_2026_07_03 below)",
+          "ab": "AB80",
+          "value": "ma"
+        }
+      ],
+      "alternative_readings": []
+    },
+    {
+      "pd_sign": 30,
+      "pd_name": "RAM",
+      "ch_correspondent": null,
+      "ch_source": null,
+      "la_correspondent": null,
+      "la_source": null,
+      "la_phonetic_value": null,
+      "la_confidence": null,
+      "bridge_confidence": "UNRESOLVABLE",
+      "bridge_basis": "No CH/LA 'ram' sign in evolution map. LA has OVIs logogram but no phonemic value from ram pictograph.",
+      "alternative_readings": []
+    },
+    {
+      "pd_sign": 31,
+      "pd_name": "EAGLE",
+      "ch_correspondent": null,
+      "ch_source": null,
+      "la_correspondent": "AB81",
+      "la_source": "Duhoux 1983, 34 n. 2; Davis 2026, Table 8.2 trio 2",
+      "la_phonetic_value": "ku",
+      "la_confidence": "PROBABLE",
+      "bridge_confidence": "EXPLORATORY-ADOPTED",
+      "bridge_basis": "PD 31 / LA *81 ku (Duhoux; Davis trio 2). Gordon's acrophonic ku agrees.",
+      "scholarly_homomorphs": [
+        {
+          "source": "Duhoux 1983, 34 n. 2",
+          "ab": "AB81",
+          "value": "ku"
+        },
+        {
+          "source": "Davis 2026, Table 8.2 trio 2, 318 n. 802",
+          "ab": "AB81",
+          "value": "ku"
+        }
+      ],
+      "alternative_readings": [
+        {
+          "source": "Gordon",
+          "value": "ku",
+          "basis": "Acrophonic from Ug./Syriac kudr- 'vulture/raptor'"
+        }
+      ]
+    },
+    {
+      "pd_sign": 32,
+      "pd_name": "DOVE",
+      "ch_correspondent": null,
+      "ch_source": null,
+      "la_correspondent": null,
+      "la_source": null,
+      "la_phonetic_value": null,
+      "la_confidence": null,
+      "bridge_confidence": "UNRESOLVABLE",
+      "bridge_basis": "No CH/LA 'dove' sign. Dove is distinct from eagle in PD inventory.",
+      "alternative_readings": []
+    },
+    {
+      "pd_sign": 33,
+      "pd_name": "TUNNY",
+      "ch_correspondent": null,
+      "ch_source": null,
+      "la_correspondent": null,
+      "la_source": null,
+      "la_phonetic_value": null,
+      "la_confidence": null,
+      "bridge_confidence": "UNRESOLVABLE",
+      "bridge_basis": "No CH/LA 'fish/tunny' sign in evolution map.",
+      "alternative_readings": []
+    },
+    {
+      "pd_sign": 34,
+      "pd_name": "BEE",
+      "ch_correspondent": "CH_021",
+      "ch_source": "Younger in Meissner & Salgarella 2024, Table 7.1, 145",
+      "la_correspondent": "AB39",
+      "la_source": "Duhoux 1983, 34 n. 2; Younger in Meissner & Salgarella 2024, 145; Montecchi et al. 2024, 280; Davis 2026, Table 8.2 trio 3",
+      "la_phonetic_value": "pi",
+      "la_confidence": "PROBABLE",
+      "bridge_confidence": "EXPLORATORY-ADOPTED",
+      "bridge_basis": "PD 34 / CH 021 / AB39 pi in all four held sources ('34 to AB 39', Montecchi et al. 2024, 280). Meissner & Salgarella are sceptical of the CH 021 link (2024, 145). Pairs PI 2 of 2 shared; ME 0 of 2.",
+      "scholarly_homomorphs": [
+        {
+          "source": "Duhoux 1983, 34 n. 2",
+          "ab": "AB39",
+          "value": "pi"
+        },
+        {
+          "source": "Younger in Meissner & Salgarella 2024, Table 7.1, 145",
+          "ch": "CH_021",
+          "ab": "AB39",
+          "value": "pi"
+        },
+        {
+          "source": "Montecchi et al. 2024, 280",
+          "ab": "AB39",
+          "value": "pi"
+        },
+        {
+          "source": "Davis 2026, Table 8.2 trio 3, 318 n. 802",
+          "ab": "AB39",
+          "value": "pi"
+        }
+      ],
+      "withdrawn": {
+        "value": "me",
+        "via": "CH_020 read as 'bee'",
+        "reason": "Every held source gives AB39 pi, and CH 020 = me is REJECTED in the CH sign values."
+      },
+      "alternative_readings": []
+    },
+    {
+      "pd_sign": 35,
+      "pd_name": "PLANE TREE",
+      "ch_correspondent": "CH_025",
+      "ch_source": "Younger in Meissner & Salgarella 2024, Table 7.1, 145",
+      "la_correspondent": "AB04",
+      "la_source": "Duhoux 1983, 34 n. 2; Younger in Meissner & Salgarella 2024, 145; Davis 2026, Table 8.2 trio 7",
+      "la_phonetic_value": "te",
+      "la_confidence": "PROBABLE",
+      "bridge_confidence": "EXPLORATORY-ADOPTED",
+      "bridge_basis": "PD 35 / CH 025 / AB04 te (Duhoux; Younger; Davis trio 7). Disc positions 0 initial, 4 medial, 7 final, matching LA TE, which is mostly word-final.",
+      "scholarly_homomorphs": [
+        {
+          "source": "Duhoux 1983, 34 n. 2",
+          "ab": "AB04",
+          "value": "te"
+        },
+        {
+          "source": "Younger in Meissner & Salgarella 2024, Table 7.1, 145",
+          "ch": "CH_025",
+          "ab": "AB04",
+          "value": "te"
+        },
+        {
+          "source": "Davis 2026, Table 8.2 trio 7, 318 n. 802",
+          "ab": "AB04",
+          "value": "te"
+        }
+      ],
+      "withdrawn": {
+        "value": "se",
+        "via": "CH_007 read as 'branch/tree'",
+        "reason": "The held sources give AB04 te through CH 025, and CH 007 = se is REJECTED in the CH sign values."
+      },
+      "alternative_readings": [
+        {
+          "source": "Gordon",
+          "value": "ʾi",
+          "basis": "Reads as BARLEY (from Egyptian it)."
+        }
+      ]
+    },
+    {
+      "pd_sign": 36,
+      "pd_name": "VINE",
+      "ch_correspondent": null,
+      "ch_source": null,
+      "la_correspondent": "AB30",
+      "la_source": "Davis 2026, Table 8.2 trio 13, 318 n. 802",
+      "la_phonetic_value": "ni?",
+      "la_confidence": null,
+      "bridge_confidence": "EXPLORATORY-OPEN",
+      "bridge_basis": "Davis trio 13 only (PD 36 / LA *30 / LB *30). Pairs 1 of 2 shared. Montecchi et al. compare it graphically with CH 029 (2024, 278).",
+      "scholarly_homomorphs": [
+        {
+          "source": "Davis 2026, Table 8.2 trio 13, 318 n. 802",
+          "ab": "AB30",
+          "value": "ni"
+        }
+      ],
+      "alternative_readings": []
+    },
+    {
+      "pd_sign": 37,
+      "pd_name": "PAPYRUS",
+      "ch_correspondent": "CH_019",
+      "ch_source": "Semantic: plant (project chain, no held source)",
+      "la_correspondent": "AB31",
+      "la_source": "sign-evolution-map (CH_019→AB31)",
+      "la_phonetic_value": "sa?",
+      "la_confidence": null,
+      "bridge_confidence": "EXPLORATORY-OPEN",
+      "bridge_basis": "The PD 37 → CH 019 link is semantic (plant), and no held source proposes it. Duhoux and Davis give sa to PD 22 instead. Kept open until the CHIC plates are checked.",
+      "withdrawn": {
+        "value": "sa (adopted)",
+        "via": "CH_019 read as 'plant/papyrus'",
+        "reason": "No held source; PD 22 is the sourced claimant for sa."
+      },
+      "alternative_readings": []
+    },
+    {
+      "pd_sign": 38,
+      "pd_name": "ROSETTE",
+      "ch_correspondent": null,
+      "ch_source": null,
+      "la_correspondent": null,
+      "la_source": null,
+      "la_phonetic_value": null,
+      "la_confidence": null,
+      "bridge_confidence": "UNRESOLVABLE",
+      "bridge_basis": "No CH/LA 'rosette/flower' sign in evolution map. Rosette is a common Minoan decorative motif but not in the 20-sign CH→LA chain.",
+      "alternative_readings": []
+    },
+    {
+      "pd_sign": 39,
+      "pd_name": "LILY",
+      "ch_correspondent": null,
+      "ch_source": null,
+      "la_correspondent": "AB27",
+      "la_source": "Duhoux 1983, 34 n. 2",
+      "la_phonetic_value": "re?",
+      "la_confidence": null,
+      "bridge_confidence": "EXPLORATORY-OPEN",
+      "bridge_basis": "Duhoux only; Davis leaves it out of Table 8.2 because it forms no secure pair (2026, 318 n. 802). Montecchi et al. list PD 39 among the signs with no evident graphic derivation (2024, 280). Disc positions 1 initial, 3 medial, 0 final.",
+      "scholarly_homomorphs": [
+        {
+          "source": "Duhoux 1983, 34 n. 2",
+          "ab": "AB27",
+          "value": "re"
+        }
+      ],
+      "alternative_readings": []
+    },
+    {
+      "pd_sign": 40,
+      "pd_name": "OX BACK",
+      "ch_correspondent": null,
+      "ch_source": null,
+      "la_correspondent": null,
+      "la_source": null,
+      "la_phonetic_value": null,
+      "la_confidence": null,
+      "bridge_confidence": "UNRESOLVABLE",
+      "bridge_basis": "No CH/LA 'ox back' sign. Resembles oxhide ingot shape but no syllabic value derived from it.",
+      "alternative_readings": []
+    },
+    {
+      "pd_sign": 41,
+      "pd_name": "FLUTE",
+      "ch_correspondent": null,
+      "ch_source": null,
+      "la_correspondent": null,
+      "la_source": null,
+      "la_phonetic_value": null,
+      "la_confidence": null,
+      "bridge_confidence": "UNRESOLVABLE",
+      "bridge_basis": "No CH/LA 'flute' sign in evolution map.",
+      "alternative_readings": []
+    },
+    {
+      "pd_sign": 42,
+      "pd_name": "GRATER",
+      "ch_correspondent": null,
+      "ch_source": null,
+      "la_correspondent": null,
+      "la_source": null,
+      "la_phonetic_value": null,
+      "la_confidence": null,
+      "bridge_confidence": "UNRESOLVABLE",
+      "bridge_basis": "No CH/LA 'grater' sign.",
+      "alternative_readings": []
+    },
+    {
+      "pd_sign": 43,
+      "pd_name": "STRAINER",
+      "ch_correspondent": null,
+      "ch_source": null,
+      "la_correspondent": "AB66",
+      "la_source": "Duhoux 1983, 34 n. 2, as restated by Davis 2026, 318 n. 802",
+      "la_phonetic_value": "ta₂?",
+      "la_confidence": null,
+      "bridge_confidence": "EXPLORATORY-OPEN",
+      "bridge_basis": "Davis restates Duhoux's match as LA *66 (2026, 318 n. 802); Duhoux's own table writes '86', which may mean an LA sign without an LB homomorph. 1 token (B6).",
+      "scholarly_homomorphs": [
+        {
+          "source": "Duhoux 1983, 34 n. 2 (as restated by Davis 2026, 318 n. 802)",
+          "ab": "AB66",
+          "value": "ta₂"
+        }
+      ],
+      "alternative_readings": []
+    },
+    {
+      "pd_sign": 44,
+      "pd_name": "SMALL AXE",
+      "ch_correspondent": null,
+      "ch_source": null,
+      "la_correspondent": null,
+      "la_source": null,
+      "la_phonetic_value": null,
+      "la_confidence": null,
+      "bridge_confidence": "UNRESOLVABLE",
+      "bridge_basis": "CH 042 (labrys) is 'not actually found in the Phaistos Disk inventory at all' (Meissner & Salgarella 2024, 146), and Montecchi et al. list PD 44 among the signs with no evident graphic derivation (2024, 280).",
+      "withdrawn": {
+        "value": "a",
+        "via": "CH_042 read as the same labrys",
+        "reason": "Meissner & Salgarella 2024, 146; Montecchi et al. 2024, 280."
+      },
+      "alternative_readings": []
+    },
+    {
+      "pd_sign": 45,
+      "pd_name": "WAVY BAND",
+      "ch_correspondent": null,
+      "ch_source": null,
+      "la_correspondent": "AB76",
+      "la_source": "Duhoux 1983, 34 n. 2; Davis 2026, Table 8.2 trio 5",
+      "la_phonetic_value": "ra₂",
+      "la_confidence": "PROBABLE",
+      "bridge_confidence": "EXPLORATORY-ADOPTED",
+      "bridge_basis": "PD 45 / LA *76 ra₂ (project value /la/, 0.85), from Duhoux and Davis trio 5. Davis's CH trio 20 sets CH 069 against the same *76 (Davis 2026, Table 9.2, 343). Flag: Disc positions 1 initial, 5 medial, 0 final, against LA RA₂, which is mostly word-final; every PD 45 is followed by PD 07.",
+      "scholarly_homomorphs": [
+        {
+          "source": "Duhoux 1983, 34 n. 2",
+          "ab": "AB76",
+          "value": "ra₂"
+        },
+        {
+          "source": "Davis 2026, Table 8.2 trio 5, 318 n. 802",
+          "ab": "AB76",
+          "value": "ra₂"
+        }
+      ],
+      "withdrawn": {
+        "value": "re",
+        "via": "CH_031 read as 'flowing water'",
+        "reason": "The held sources give AB76 ra₂ for PD 45."
+      },
+      "alternative_readings": []
+    }
+  ],
+  "phase6_regrade": {
+    "date": "2026-07-03",
+    "method": "Goal 26 Phase 6: CH intermediary re-graded on corpus chain verdicts",
+    "translation_attempt_ceiling": "EXPLORATORY — unchanged and not negotiable (single document, information-theoretic limit)"
+  },
+  "gordon_values_2026_07_03": {
+    "source": "Gordon, Evidence for the Minoan Language (1966) ch. XIV + Plate XII; full review with citations at Thera-Knossos-Minos-Paper/artifacts/gordon-phaistos-disc-review/GORDON_PD_REVIEW.md",
+    "status": "RIVAL/ALTERNATIVE INPUT — acrophonic derivations, never battery-validated; EXPLORATORY ceiling applies",
+    "proposed_mapping": [
+      {
+        "pd_sign": 29,
+        "pd_name_ours": "CAT",
+        "gordon_name": "LIONESS",
+        "value": "ma",
+        "basis": "Egyptian m'it 'lioness' acrophone; Gordon: 'The profile LIONESS head turns out to correspond to the Linear A ma-sign'",
+        "mapping_confidence": "PROPOSED — PD 29 is the only feline head in the 45-sign inventory; identification unverified against plates",
+        "note": "Method-convergent with our CH 054=ma (cat-face via Egyptian mjw) — see artifacts/g31-audit-dossiers/dossiers/CH_054_FELINE.md"
+      }
+    ],
+    "unmapped_values": [
+      {
+        "gordon_name": "MOUTH",
+        "value": "pe",
+        "basis": "Heb. pe 'mouth'"
+      },
+      {
+        "gordon_name": "CORNER",
+        "value": "pi/bi",
+        "basis": "Heb. pinnā 'corner'"
+      },
+      {
+        "gordon_name": "BREAST",
+        "value": "ha",
+        "basis": "EML §174 grid"
+      },
+      {
+        "gordon_name": "HOUSE",
+        "value": "ba/pa",
+        "basis": "Sem. bayt 'house'; carries Gordon's pa-i-to 'Phaistos' toponym attempt"
+      }
+    ],
+    "variance_note": "BOAT/SHIP (PD 25): Gordon gives su (sefina, EML) but si (sipinatu) in Ugarit and Minoan Crete — internal variance. Duhoux and Davis pair PD 25 with LA *86 instead."
+  }
+}

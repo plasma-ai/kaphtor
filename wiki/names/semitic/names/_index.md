@@ -3,7 +3,7 @@ name: wiki/names/semitic/names
 title: "Semitic names"
 desc: "The Semitic names, one page each."
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-24T16:33:49Z
+updated: 2026-11-30T14:49:44Z
 ---
 
 # Semitic names
@@ -498,7 +498,7 @@ updated: 2026-11-24T16:33:49Z
 
 [[wiki/names/semitic/names/SA_RO|SA_RO]]: šarr: king; the king's account (heading and recipient). Semitic, CANDIDATE.
 
-[[wiki/names/semitic/names/SA_RU|SA_RU]]: šarru: king, prince (administrative title/category). Semitic, CANDIDATE.
+[[wiki/names/semitic/names/SA_RU|SA_RU]]: šarru: king, official (title of an account-holder). Semitic, CANDIDATE.
 
 [[wiki/names/semitic/names/SA_star301_RI|SA_star301_RI]]: šannāri: Cat (personal name). Semitic, SPECULATIVE.
 

@@ -1,9 +1,9 @@
 # kaphtor: agent guide
 
 kaphtor is an open record of Linear A (corpus, signs, lexicon, translations) with a Semitic root database and
-query tools for the ancient Near East corpora. Python 3.11+, managed with uv; the
-tools run on the standard library. The README says what the record holds; [docs/anatomy.md](docs/anatomy.md) says
-how it is laid out and named.
+query tools for the ancient Near East corpora. Python 3.11+, managed with uv; the query tools run on the standard
+library, with optional extras in `pyproject.toml` (`sql`, `fetch`, `render`, `paradigm`, `protocol-c`). The README says
+what the record holds; [docs/anatomy.md](docs/anatomy.md) says how it is laid out and named.
 
 ## Commands
 
@@ -12,6 +12,9 @@ Run from the repository root.
 - Set up: `uv sync --all-groups`, then `uv run --no-sync pre-commit install`
 - Gate (everything): `uv run --no-sync kaphtor gate`; `kaphtor gate --list` names each step and whether it is built
 - Tests: `PYTHONDONTWRITEBYTECODE=1 uv run --no-sync python -m pytest` (`-m unit` for inline-input tests only)
+- Model tests (outside default `testpaths = ["tests"]`):
+  - Linear A (`Kernels A–L`): `PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=models/language-id-kernel uv run --no-sync python -m pytest -q models/language-id-kernel/tests/`
+  - Cypro-Minoan (`CM-G/E/O/B/I/H`): `PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=models/cypro-minoan-kernel uv run --no-sync python -m pytest -q models/cypro-minoan-kernel/tests/`
 - Check the generated pages: `uv run --no-sync python -m tools.views.build --data data/linear-a --out wiki`
   (`--write` writes them, after a backup)
 - Check the census blocks: `uv run --no-sync python -m tools.views.census_doc --data data/linear-a`
@@ -28,10 +31,12 @@ Run from the repository root.
 - `data/`: the datasets, each with a datasheet `<name>.md` or a manifest giving its licence (the gate checks it)
 - `wiki/`: pages generated from `data/` by `tools/views/`
 - `docs/`: rules, methods and corpus guides
+- `models/`: deterministic, zero-LLM probabilistic suites (`models/language-id-kernel/` twelve-kernel Linear A suite `Kernels A–L`; `models/cypro-minoan-kernel/` six-kernel T3-isolated Cypro-Minoan suite `CM-G/E/O/B/I/H`)
 - `tools/`: the `tools` package behind `kaphtor`: `tools/core/` (the shared library), `tools/linear_a/`
   (the Linear A tools and validation scripts), `tools/ane/` (the query clients), `tools/views/` (the page builder), `tools/cli/` (the command); data paths in `tools/paths.py`
+- `assets/`: Noto Sans Aegean fonts and README artwork
 - `skills/`: the two agent skills; `.claude-plugin/`: their Claude Code plugin manifests
-- `tests/`: `tests/linear_a/`, `tests/ane/`, `tests/views/`, and the repository checks at the top level
+- `tests/`: `tests/linear_a/`, `tests/ane/`, `tests/pre_greek/`, `tests/views/`, `tests/fixtures/`, and the repository checks at the top level
 
 ## Conventions
 
@@ -84,6 +89,9 @@ To find names in `data/linear-a/onomasticon.json` that split like DA-MI-NU (ḏ�
 - **Never weaken a test to pass a run:** fix the code, or show that the expectation is wrong.
 - **Never put an absolute or home-folder path in the tree:** use `tools/paths.py`, or `KAPHTOR_DATA` for data kept
   elsewhere (a pre-commit hook rejects such paths).
+- **Never break the T3 anti-circularity firewall:** Linear A kernels never read `lexicon.json`, `translations.json`,
+  `onomasticon.json`, or Cypro-Minoan datasets; Cypro-Minoan kernels never read `data/linear-a/` or
+  `models/language-id-kernel/`.
 - **Never let a reading skip a tier:** it rises one tier at a time, by that tier's test.
 
 ## Troubleshooting

@@ -1,0 +1,60 @@
+---
+name: wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_172
+title: "CHIC_172 — Nodules #172"
+desc: "Cretan Hieroglyphic inscription CHIC_172 (Nodules (I)), Malia, MM II."
+tags: ["aegean", "cretan-hieroglyphic", "inscription", "ma"]
+kind: "cretan_hieroglyphic_inscription"
+id: "CHIC_172"
+site: "Malia"
+period: "MM II"
+status: "SOURCE_BACKED"
+created: 2026-11-30T18:47:11Z
+updated: 2026-11-30T18:47:11Z
+---
+
+# CHIC_172 — Nodules #172
+
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/_index|..]]
+
+***
+
+<!-- BEGIN kaphtor:record -->
+
+## Record
+
+| Field | Value |
+|---|---|
+| ID | CHIC_172 |
+| CHIC number(s) | #172 |
+| Common name | Nodules #172 |
+| Object type | Nodules (I) |
+| Category / layer | empreintes |
+| Material | clay |
+| Site | Malia |
+| Site code | MA |
+| Date | MM II |
+| Museum | HM 1083-1085, 1088 |
+| CMS reference | CMS II, 6, • |
+| Edition / page ref | CMS II, 6, •. |
+| Transcription confidence | MEDIUM |
+| Review status | SOURCE_BACKED |
+
+## Sign sequences
+
+| Face | Sequence | Direction | State | Notes / reading |
+|---|---|---|---|---|
+| alpha | `010-092-028 &gt;&lt;` | boustrophedon_or_rtl | signs |  |
+
+## Signs attested
+
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (curved stroke), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (paired lobes on a stem), [[wiki/aegean/cretan-hieroglyphic/signs/CH_028|CH_028]] (three-pronged plant / branch).
+
+## Apparatus
+
+HM 1083 porte également une empreinte non H (R 30 = CMS II, 6, •).
+
+## Source
+
+CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+
+<!-- END kaphtor:record -->

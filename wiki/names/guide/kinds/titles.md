@@ -56,7 +56,7 @@ updated: 2026-11-11T23:39:03Z
 | [[wiki/names/semitic/names/SA_DI\|SA-DI]] | šadī | field worker, Ug. šdy 'land labourer' or 'weaver, spinner' | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/SA_RA2\|SA-RA₂]] | šarra | queen/princess; by metonymy the queen's or royal establishment (recipient/institutional heading) | [[wiki/names/semitic/_index\|Semitic]] | 20 |
 | [[wiki/names/semitic/names/SA_RO\|SA-RO]] | šarr | king; the king's account (heading and recipient) | [[wiki/names/semitic/_index\|Semitic]] | 4 |
-| [[wiki/names/semitic/names/SA_RU\|SA-RU]] | šarru | king, prince (administrative title/category) | [[wiki/names/semitic/_index\|Semitic]] | 6 |
+| [[wiki/names/semitic/names/SA_RU\|SA-RU]] | šarru | king, official (title of an account-holder) | [[wiki/names/semitic/_index\|Semitic]] | 2 |
 | [[wiki/names/semitic/names/SI_KI_NE\|SI-KI-NE]] | Sikinet | stewardess, female administrator | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/TA_PA\|TA-PA]] | tappāʾu | partners, the heading of a shares account | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/TA_RA\|TA-RA]] | ṯa(ġ)ra | gatekeepers (of the sanctuary) | [[wiki/names/semitic/_index\|Semitic]] | 1 |

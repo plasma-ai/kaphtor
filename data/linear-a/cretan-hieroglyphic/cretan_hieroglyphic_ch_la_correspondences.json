@@ -1,0 +1,997 @@
+{
+  "generated_at": "2026-06-25T19:54:23.122176",
+  "count": 40,
+  "sources": [
+    "Ferrara, Montecchi & Valério 2022, Appendix 1 (20 correspondences)",
+    "Davis 2024 in Civitillo, Ferrara & Meissner (eds.) Cretan Hieroglyphic, Ch.8 Table 8.2 (21 trios, 12 new + 1 alternative)",
+    "Meissner & Salgarella 2024, ch. 7 Table 7.1 (p. 145), in Civitillo, Ferrara & Meissner (eds.) (4 PD-mediated correspondences)",
+    "CHIC 1996 (Olivier & Godart) — base sign numbering"
+  ],
+  "notes": "Combined CH→LA/LB correspondence table. Includes alternative readings where scholars disagree. Confidence: HIGH = Ferrara palaeographic chain or a graphic trio in Davis's syllabotactic test (the test covers the 21 trios as a set; Davis credits them to CHIC 1996, 19, Documents² and Younger: Davis 2024, 168 n. 10; Davis 2026, 342 n. 824); MEDIUM = one source or minor uncertainty; LOW = authors themselves skeptical. | Goal 26 (2026-07-03): all 37 chains carry corpus-distributional verdicts (goal26_verdict field). SUPPORTED: CH 042→a, CH 019→sa, CH 095→ra (the Archanes formula trio). CH 095 ra-vs-u adjudicated for ra (FMV 2021b dissent closed on corpus evidence). Archanes formula aligned to LA A-SA-SA-RA-ME: PROBABLE. | Goal 27 (2026-07-03): 052=ne firmed (p=0.011); 007 se AND mi both REJECTED; new corpus-derived chains 056=du (CANDIDATE), 013+031=re merger (CANDIDATE), 054=ma (near-miss). Loop A constraints: language attribution of the Archanes string is two-staged via Ya Diktu (Luwian hassar- matches 4/5 phonetically); trio support is syllabotactic-dependent, 042 component-independent.",
+  "discrepancies": [
+    {
+      "ch_number": "007",
+      "ferrara_2022": "AB09 (se)",
+      "davis_2024": "AB73 (mi)",
+      "note": "Ferrara palaeographic analysis vs Davis syllabotactic homomorph identification disagree on this sign."
+    },
+    {
+      "ch_number_pair": [
+        "037",
+        "041"
+      ],
+      "target": "AB54 (wa)",
+      "note": "Ferrara 2022 maps CH 037→AB54; Davis 2024 maps CH 041→AB54. Different CH signs proposed as the ancestor of LA wa."
+    },
+    {
+      "ch_number_pair": [
+        "028",
+        "094"
+      ],
+      "target": "AB38 (e)",
+      "note": "Ferrara 2022 maps CH 028→AB38; Davis 2024 maps CH 094→AB38. Different CH signs proposed as the ancestor of LA e."
+    }
+  ],
+  "records": [
+    {
+      "id": "CH_002_AB70",
+      "ch_sign": "CH_002",
+      "ch_number": "002",
+      "linear_a_sign": "AB70",
+      "linear_a_unicode": "U+10634",
+      "linear_a_name": "ko",
+      "linear_b_sign": "B 70",
+      "linear_b_value": "ko",
+      "basis": "palaeographic CH->Linear A correspondence",
+      "confidence": "HIGH",
+      "source": "Ferrara-Montecchi-Valerio 2022 Appendix 1; local sign-evolution-map.json",
+      "graphic_development_type": [
+        "a",
+        "b"
+      ],
+      "notes": "Source-backed graphic chain; downstream phonetic use requires Linear A corpus-internal support.",
+      "goal26_verdict": {
+        "verdict": "CONTRA_INDICATED",
+        "p_value": 0.6256,
+        "composite": 0.4811,
+        "occurrences": 7,
+        "battery": "Goal 26 Phase 3 (artifacts/ch-chain-validation/, 2026-07-03)"
+      }
+    },
+    {
+      "id": "CH_005_AB79",
+      "ch_sign": "CH_005",
+      "ch_number": "005",
+      "linear_a_sign": "AB79",
+      "linear_a_unicode": "U+10636",
+      "linear_a_name": "zu",
+      "linear_b_sign": "B 79",
+      "linear_b_value": "zu",
+      "basis": "graphic trio in Davis's 21-trio syllabotactic test (Davis 2024, Table 8.2, trio #17)",
+      "confidence": "HIGH",
+      "source": "Davis 2024 in Civitillo, Ferrara & Meissner (eds.) Cretan Hieroglyphic, ch. 8, Table 8.2, 169; Davis 2026, Table 9.2, 343",
+      "proposed_by": "CHIC 1996, 19 (Davis 2024, 168 n. 10; Davis 2026, 342 n. 824)",
+      "graphic_development_type": [],
+      "notes": "Not in Ferrara 2022 Appendix 1. Davis tests the 21 trios as a set; no trio has a statistic of its own.",
+      "goal26_verdict": {
+        "verdict": "CONTRA_INDICATED",
+        "p_value": 0.8126,
+        "composite": 0.4772,
+        "occurrences": 48,
+        "battery": "Goal 26 Phase 3 (artifacts/ch-chain-validation/, 2026-07-03)"
+      }
+    },
+    {
+      "id": "CH_006_AB48",
+      "ch_sign": "CH_006",
+      "ch_number": "006",
+      "linear_a_sign": "AB48",
+      "linear_a_unicode": "U+1061F",
+      "linear_a_name": "nwa",
+      "linear_b_sign": "B 48",
+      "linear_b_value": "nwa",
+      "basis": "graphic trio in Davis's 21-trio syllabotactic test (Davis 2024, Table 8.2, trio #19)",
+      "confidence": "HIGH",
+      "source": "Davis 2024 in Civitillo, Ferrara & Meissner (eds.) Cretan Hieroglyphic, ch. 8, Table 8.2, 169; Davis 2026, Table 9.2, 343",
+      "proposed_by": "CHIC 1996, 19, Linear B form only (Davis 2024, 168 n. 10; Davis 2026, 342 n. 824)",
+      "graphic_development_type": [],
+      "notes": "Not in Ferrara 2022 Appendix 1. Davis tests the 21 trios as a set; no trio has a statistic of its own. nwa is a rare CV value.",
+      "goal26_verdict": {
+        "verdict": "CONTRA_INDICATED",
+        "p_value": 1.0,
+        "composite": 0.3402,
+        "occurrences": 12,
+        "battery": "Goal 26 Phase 3 (artifacts/ch-chain-validation/, 2026-07-03)"
+      }
+    },
+    {
+      "id": "CH_007_AB09",
+      "ch_sign": "CH_007",
+      "ch_number": "007",
+      "linear_a_sign": "AB09",
+      "linear_a_unicode": "U+10608",
+      "linear_a_name": "se",
+      "linear_b_sign": "B 09",
+      "linear_b_value": "se",
+      "basis": "palaeographic CH->Linear A correspondence",
+      "confidence": "HIGH",
+      "source": "Ferrara-Montecchi-Valerio 2022 Appendix 1; local sign-evolution-map.json",
+      "graphic_development_type": [
+        "a",
+        "e",
+        "c"
+      ],
+      "notes": "Source-backed graphic chain; downstream phonetic use requires Linear A corpus-internal support.",
+      "goal26_verdict": {
+        "verdict": "INDETERMINATE",
+        "p_value": 0.1426,
+        "composite": 0.6821,
+        "occurrences": 9,
+        "battery": "Goal 26 Phase 3 (artifacts/ch-chain-validation/, 2026-07-03)"
+      },
+      "goal27_verdict": {
+        "verdict": "REJECTED",
+        "p_value": 0.476,
+        "note": "both competing values rejected in discriminating-context rescore; question reopened",
+        "battery": "Goal 27 computational loop (artifacts/ch-second-generation/, 2026-07-03)"
+      }
+    },
+    {
+      "id": "CH_007_AB73_alt",
+      "ch_sign": "CH_007",
+      "ch_number": "007",
+      "linear_a_sign": "AB73",
+      "linear_a_unicode": "U+10630",
+      "linear_a_name": "mi",
+      "linear_b_sign": "B 73",
+      "linear_b_value": "mi",
+      "basis": "graphic trio in Davis's 21-trio syllabotactic test (Davis 2024, Table 8.2, trio #5)",
+      "confidence": "MEDIUM",
+      "source": "Davis 2024 in Civitillo, Ferrara & Meissner (eds.) Cretan Hieroglyphic, ch. 8, Table 8.2, 169; Davis 2026, Table 9.2, 343",
+      "proposed_by": "Ventris & Chadwick, Documents², 33 fig. 6 (Davis 2024, 168 n. 10; Davis 2026, 342 n. 824); CHIC p. 19 draws no comparandum",
+      "graphic_development_type": [],
+      "notes": "ALTERNATIVE to Ferrara 2022 CH 007→AB09 (se). Documents² pair CH 007 with AB73 mi; Davis takes the pairing into his test of the 21 trios as a set.",
+      "goal26_verdict": {
+        "verdict": "INDETERMINATE",
+        "p_value": 0.1122,
+        "composite": 0.6955,
+        "occurrences": 9,
+        "battery": "Goal 26 Phase 3 (artifacts/ch-chain-validation/, 2026-07-03)"
+      },
+      "goal27_verdict": {
+        "verdict": "REJECTED",
+        "p_value": 0.421,
+        "note": "both competing values rejected in discriminating-context rescore; question reopened",
+        "battery": "Goal 27 computational loop (artifacts/ch-second-generation/, 2026-07-03)"
+      }
+    },
+    {
+      "id": "CH_008_AB28",
+      "ch_sign": "CH_008",
+      "ch_number": "008",
+      "proposed_by": "CHIC 1996, 19 (Davis 2024, 168 n. 10; Davis 2026, 342 n. 824)",
+      "davis_trio": "Davis 2024, Table 8.2, 169, trio #3; Davis 2026, Table 9.2, 343",
+      "linear_a_sign": "AB28",
+      "linear_a_unicode": "U+10615",
+      "linear_a_name": "i",
+      "linear_b_sign": "B 28",
+      "linear_b_value": "i",
+      "basis": "palaeographic CH->Linear A correspondence",
+      "confidence": "HIGH",
+      "source": "Ferrara-Montecchi-Valerio 2022 Appendix 1; local sign-evolution-map.json",
+      "graphic_development_type": [
+        "a",
+        "e"
+      ],
+      "notes": "Source-backed graphic chain; downstream phonetic use requires Linear A corpus-internal support.",
+      "goal26_verdict": {
+        "verdict": "INDETERMINATE",
+        "p_value": 0.0796,
+        "composite": 0.7366,
+        "occurrences": 10,
+        "battery": "Goal 26 Phase 3 (artifacts/ch-chain-validation/, 2026-07-03)"
+      }
+    },
+    {
+      "id": "CH_009_AB61",
+      "ch_sign": "CH_009",
+      "ch_number": "009",
+      "linear_a_sign": "AB61",
+      "linear_a_unicode": "U+1062F",
+      "linear_a_name": "o",
+      "linear_b_sign": "B 61",
+      "linear_b_value": "o",
+      "basis": "palaeographic CH->Linear A correspondence",
+      "confidence": "HIGH",
+      "source": "Ferrara-Montecchi-Valerio 2022 Appendix 1; local sign-evolution-map.json",
+      "graphic_development_type": [
+        "a",
+        "d"
+      ],
+      "notes": "Source-backed graphic chain; downstream phonetic use requires Linear A corpus-internal support.",
+      "goal26_verdict": {
+        "verdict": "CONTRA_INDICATED",
+        "p_value": 0.5736,
+        "composite": 0.59,
+        "occurrences": 14,
+        "battery": "Goal 26 Phase 3 (artifacts/ch-chain-validation/, 2026-07-03)"
+      }
+    },
+    {
+      "id": "CH_010_AB53",
+      "ch_sign": "CH_010",
+      "ch_number": "010",
+      "proposed_by": "Younger 2013, Sign 010 (Davis 2024, 168 n. 10); CHIC p. 19 draws no comparandum",
+      "davis_trio": "Davis 2024, Table 8.2, 169, trio #10; Davis 2026, Table 9.2, 343",
+      "linear_a_sign": "AB53",
+      "linear_a_unicode": "U+10627",
+      "linear_a_name": "ri",
+      "linear_b_sign": "B 53",
+      "linear_b_value": "ri",
+      "basis": "palaeographic CH->Linear A correspondence",
+      "confidence": "HIGH",
+      "source": "Ferrara-Montecchi-Valerio 2022 Appendix 1; local sign-evolution-map.json",
+      "graphic_development_type": [
+        "a",
+        "d",
+        "e"
+      ],
+      "notes": "Source-backed graphic chain; downstream phonetic use requires Linear A corpus-internal support.",
+      "goal26_verdict": {
+        "verdict": "INDETERMINATE",
+        "p_value": 0.3075,
+        "composite": 0.6062,
+        "occurrences": 53,
+        "battery": "Goal 26 Phase 3 (artifacts/ch-chain-validation/, 2026-07-03)"
+      }
+    },
+    {
+      "id": "CH_011_AB41",
+      "ch_sign": "CH_011",
+      "ch_number": "011",
+      "linear_a_sign": "AB41",
+      "linear_a_unicode": "U+1061E",
+      "linear_a_name": "si",
+      "linear_b_sign": "B 41",
+      "linear_b_value": "si",
+      "basis": "palaeographic CH->Linear A correspondence",
+      "confidence": "MEDIUM",
+      "source": "Ferrara-Montecchi-Valerio 2022 Appendix 1; local sign-evolution-map.json",
+      "graphic_development_type": [
+        "a",
+        "d"
+      ],
+      "notes": "Source-backed graphic chain; downstream phonetic use requires Linear A corpus-internal support.",
+      "goal26_verdict": {
+        "verdict": "INDETERMINATE",
+        "p_value": 0.1794,
+        "composite": 0.7475,
+        "occurrences": 26,
+        "battery": "Goal 26 Phase 3 (artifacts/ch-chain-validation/, 2026-07-03)"
+      }
+    },
+    {
+      "id": "CH_012_AB23",
+      "ch_sign": "CH_012",
+      "ch_number": "012",
+      "proposed_by": "Ventris & Chadwick, Documents², 33 fig. 6 (Davis 2024, 168 n. 10; Davis 2026, 342 n. 824); also drawn on CHIC 1996, 19",
+      "davis_trio": "Davis 2024, Table 8.2, 169, trio #6; Davis 2026, Table 9.2, 343",
+      "linear_a_sign": "AB23",
+      "linear_a_unicode": "U+10611",
+      "linear_a_name": "mu",
+      "linear_b_sign": "B 23",
+      "linear_b_value": "mu",
+      "basis": "palaeographic CH->Linear A correspondence",
+      "confidence": "HIGH",
+      "source": "Ferrara-Montecchi-Valerio 2022 Appendix 1; local sign-evolution-map.json",
+      "graphic_development_type": [
+        "a",
+        "e",
+        "d"
+      ],
+      "notes": "Source-backed graphic chain; downstream phonetic use requires Linear A corpus-internal support.",
+      "goal26_verdict": {
+        "verdict": "CONTRA_INDICATED",
+        "p_value": 0.7742,
+        "composite": 0.4092,
+        "occurrences": 5,
+        "battery": "Goal 26 Phase 3 (artifacts/ch-chain-validation/, 2026-07-03)"
+      }
+    },
+    {
+      "id": "CH_017_AB85",
+      "ch_sign": "CH_017",
+      "ch_number": "017",
+      "linear_a_sign": "AB85",
+      "linear_a_unicode": "U+1063C",
+      "linear_a_name": "au",
+      "linear_b_sign": "B 85",
+      "linear_b_value": "au",
+      "basis": "graphic trio in Davis's 21-trio syllabotactic test (Davis 2024, Table 8.2, trio #18)",
+      "confidence": "HIGH",
+      "source": "Davis 2024 in Civitillo, Ferrara & Meissner (eds.) Cretan Hieroglyphic, ch. 8, Table 8.2, 169; Davis 2026, Table 9.2, 343",
+      "proposed_by": "CHIC 1996, 19 (Davis 2024, 168 n. 10; Davis 2026, 342 n. 824)",
+      "graphic_development_type": [],
+      "notes": "Not in Ferrara 2022 Appendix 1. Davis tests the 21 trios as a set; no trio has a statistic of its own.",
+      "goal26_verdict": {
+        "verdict": "CONTRA_INDICATED",
+        "p_value": 0.8971,
+        "composite": 0.4385,
+        "occurrences": 6,
+        "battery": "Goal 26 Phase 3 (artifacts/ch-chain-validation/, 2026-07-03)"
+      }
+    },
+    {
+      "id": "CH_019_AB31",
+      "ch_sign": "CH_019",
+      "ch_number": "019",
+      "proposed_by": "CHIC 1996, 19 (Davis 2024, 168 n. 10; Davis 2026, 342 n. 824)",
+      "davis_trio": "Davis 2024, Table 8.2, 169, trio #13; Davis 2026, Table 9.2, 343",
+      "linear_a_sign": "AB31",
+      "linear_a_unicode": "U+10618",
+      "linear_a_name": "sa",
+      "linear_b_sign": "B 31",
+      "linear_b_value": "sa",
+      "basis": "palaeographic CH->Linear A correspondence",
+      "confidence": "HIGH",
+      "source": "Ferrara-Montecchi-Valerio 2022 Appendix 1; local sign-evolution-map.json",
+      "graphic_development_type": [
+        "a",
+        "b"
+      ],
+      "notes": "Source-backed graphic chain; downstream phonetic use requires Linear A corpus-internal support.",
+      "goal26_verdict": {
+        "verdict": "SUPPORTED",
+        "p_value": 0.0271,
+        "composite": 0.8353,
+        "occurrences": 62,
+        "battery": "Goal 26 Phase 3 (artifacts/ch-chain-validation/, 2026-07-03)"
+      }
+    },
+    {
+      "id": "CH_020_AB13",
+      "ch_sign": "CH_020",
+      "ch_number": "020",
+      "linear_a_sign": "AB13",
+      "linear_a_unicode": "U+1060B",
+      "linear_a_name": "me",
+      "linear_b_sign": "B 13",
+      "linear_b_value": "me",
+      "basis": "palaeographic CH->Linear A correspondence",
+      "confidence": "HIGH",
+      "source": "Ferrara-Montecchi-Valerio 2022 Appendix 1; local sign-evolution-map.json",
+      "graphic_development_type": [
+        "a",
+        "e"
+      ],
+      "notes": "Source-backed graphic chain; downstream phonetic use requires Linear A corpus-internal support.",
+      "goal26_verdict": {
+        "verdict": "CONTRA_INDICATED",
+        "p_value": 0.8752,
+        "composite": 0.5271,
+        "occurrences": 10,
+        "battery": "Goal 26 Phase 3 (artifacts/ch-chain-validation/, 2026-07-03)"
+      }
+    },
+    {
+      "id": "CH_021_AB39",
+      "ch_sign": "CH_021",
+      "ch_number": "021",
+      "linear_a_sign": "AB39",
+      "linear_a_unicode": "U+1061C",
+      "linear_a_name": "pi",
+      "linear_b_sign": "B 39",
+      "linear_b_value": "pi",
+      "basis": "Table 7.1 PD/CH/LA comparison (Meissner & Salgarella 2024)",
+      "confidence": "LOW",
+      "source": "Meissner & Salgarella 2024, ch. 7 Table 7.1 (p. 145), in Civitillo, Ferrara & Meissner (eds.); cf. Owens (Daidalika)",
+      "graphic_development_type": [],
+      "notes": "PD 34 ↔ CH 021 ↔ AB39 (pi). Authors explicitly skeptical.",
+      "goal26_verdict": {
+        "verdict": "INDETERMINATE",
+        "p_value": null,
+        "composite": null,
+        "occurrences": 4,
+        "battery": "Goal 26 Phase 3 (artifacts/ch-chain-validation/, 2026-07-03)"
+      }
+    },
+    {
+      "id": "CH_024_AB30",
+      "ch_sign": "CH_024",
+      "ch_number": "024",
+      "linear_a_sign": "AB30",
+      "linear_a_unicode": "U+10617",
+      "linear_a_name": "ni",
+      "linear_b_sign": "B 30",
+      "linear_b_value": "ni",
+      "basis": "palaeographic CH->Linear A correspondence",
+      "confidence": "HIGH",
+      "source": "Ferrara-Montecchi-Valerio 2022 Appendix 1; local sign-evolution-map.json",
+      "graphic_development_type": [
+        "a",
+        "e"
+      ],
+      "notes": "Source-backed graphic chain; downstream phonetic use requires Linear A corpus-internal support.",
+      "goal26_verdict": {
+        "verdict": "INDETERMINATE",
+        "p_value": null,
+        "composite": null,
+        "occurrences": 1,
+        "battery": "Goal 26 Phase 3 (artifacts/ch-chain-validation/, 2026-07-03)"
+      }
+    },
+    {
+      "id": "CH_025_AB04",
+      "ch_sign": "CH_025",
+      "ch_number": "025",
+      "proposed_by": "CHIC 1996, 19 (Davis 2024, 168 n. 10; Davis 2026, 342 n. 824)",
+      "davis_trio": "Davis 2024, Table 8.2, 169, trio #14; Davis 2026, Table 9.2, 343",
+      "linear_a_sign": "AB04",
+      "linear_a_unicode": "U+10603",
+      "linear_a_name": "te",
+      "linear_b_sign": "B 04",
+      "linear_b_value": "te",
+      "basis": "palaeographic CH->Linear A correspondence",
+      "confidence": "HIGH",
+      "source": "Ferrara-Montecchi-Valerio 2022 Appendix 1; local sign-evolution-map.json",
+      "graphic_development_type": [
+        "a",
+        "e"
+      ],
+      "notes": "Source-backed graphic chain; downstream phonetic use requires Linear A corpus-internal support.",
+      "goal26_verdict": {
+        "verdict": "INDETERMINATE",
+        "p_value": 0.1967,
+        "composite": 0.712,
+        "occurrences": 13,
+        "battery": "Goal 26 Phase 3 (artifacts/ch-chain-validation/, 2026-07-03)"
+      }
+    },
+    {
+      "id": "CH_027_AB01",
+      "ch_sign": "CH_027",
+      "ch_number": "027",
+      "linear_a_sign": "AB01",
+      "linear_a_unicode": "U+10600",
+      "linear_a_name": "da",
+      "linear_b_sign": "B 01",
+      "linear_b_value": "da",
+      "basis": "Table 7.1 PD/CH/LA comparison (Meissner & Salgarella 2024)",
+      "confidence": "MEDIUM",
+      "source": "Meissner & Salgarella 2024, ch. 7 Table 7.1 (p. 145), in Civitillo, Ferrara & Meissner (eds.); cf. Owens (Daidalika)",
+      "graphic_development_type": [],
+      "notes": "PD 19 ↔ CH 027 ↔ AB01 (da). Alternative CH sign for AB01; our Ferrara 2022 data has CH 043→AB01.",
+      "goal26_verdict": {
+        "verdict": "INDETERMINATE",
+        "p_value": null,
+        "composite": null,
+        "occurrences": 3,
+        "battery": "Goal 26 Phase 3 (artifacts/ch-chain-validation/, 2026-07-03)"
+      }
+    },
+    {
+      "id": "CH_028_AB38",
+      "ch_sign": "CH_028",
+      "ch_number": "028",
+      "linear_a_sign": "AB38",
+      "linear_a_unicode": "U+1061B",
+      "linear_a_name": "e",
+      "linear_b_sign": "B 38",
+      "linear_b_value": "e",
+      "basis": "palaeographic CH->Linear A correspondence",
+      "confidence": "HIGH",
+      "source": "Ferrara-Montecchi-Valerio 2022 Appendix 1; local sign-evolution-map.json",
+      "graphic_development_type": [
+        "a",
+        "b"
+      ],
+      "notes": "Source-backed graphic chain; downstream phonetic use requires Linear A corpus-internal support.",
+      "goal26_verdict": {
+        "verdict": "CONTRA_INDICATED",
+        "p_value": 0.8555,
+        "composite": 0.525,
+        "occurrences": 25,
+        "battery": "Goal 26 Phase 3 (artifacts/ch-chain-validation/, 2026-07-03)"
+      }
+    },
+    {
+      "id": "CH_031_AB27",
+      "ch_sign": "CH_031",
+      "ch_number": "031",
+      "proposed_by": "CHIC 1996, 19 (Davis 2024, 168 n. 10; Davis 2026, 342 n. 824)",
+      "davis_trio": "Davis 2024, Table 8.2, 169, trio #9; Davis 2026, Table 9.2, 343",
+      "linear_a_sign": "AB27",
+      "linear_a_unicode": "U+10614",
+      "linear_a_name": "re",
+      "linear_b_sign": "B 27",
+      "linear_b_value": "re",
+      "basis": "palaeographic CH->Linear A correspondence",
+      "confidence": "HIGH",
+      "source": "Ferrara-Montecchi-Valerio 2022 Appendix 1; local sign-evolution-map.json",
+      "graphic_development_type": [
+        "b",
+        "d"
+      ],
+      "notes": "Source-backed graphic chain; downstream phonetic use requires Linear A corpus-internal support.",
+      "goal26_verdict": {
+        "verdict": "INDETERMINATE",
+        "p_value": 0.087,
+        "composite": 0.7054,
+        "occurrences": 71,
+        "battery": "Goal 26 Phase 3 (artifacts/ch-chain-validation/, 2026-07-03)"
+      }
+    },
+    {
+      "id": "CH_034_AB59",
+      "ch_sign": "CH_034",
+      "ch_number": "034",
+      "linear_a_sign": "AB59",
+      "linear_a_unicode": "U+1062D",
+      "linear_a_name": "ta",
+      "linear_b_sign": "B 59",
+      "linear_b_value": "ta",
+      "basis": "palaeographic CH->Linear A correspondence",
+      "confidence": "HIGH",
+      "source": "Ferrara-Montecchi-Valerio 2022 Appendix 1; local sign-evolution-map.json",
+      "graphic_development_type": [
+        "b",
+        "c"
+      ],
+      "notes": "Source-backed graphic chain; downstream phonetic use requires Linear A corpus-internal support.",
+      "goal26_verdict": {
+        "verdict": "INDETERMINATE",
+        "p_value": 0.2483,
+        "composite": 0.7191,
+        "occurrences": 41,
+        "battery": "Goal 26 Phase 3 (artifacts/ch-chain-validation/, 2026-07-03)"
+      }
+    },
+    {
+      "id": "CH_035_AB58",
+      "ch_sign": "CH_035",
+      "ch_number": "035",
+      "linear_a_sign": "AB58",
+      "linear_a_unicode": "U+1062C",
+      "linear_a_name": "su",
+      "linear_b_sign": "B 58",
+      "linear_b_value": "su",
+      "basis": "palaeographic CH->Linear A correspondence",
+      "confidence": "HIGH",
+      "source": "Ferrara-Montecchi-Valerio 2022 Appendix 1; local sign-evolution-map.json",
+      "graphic_development_type": [
+        "a",
+        "e"
+      ],
+      "notes": "Source-backed graphic chain; downstream phonetic use requires Linear A corpus-internal support.",
+      "goal26_verdict": {
+        "verdict": "INDETERMINATE",
+        "p_value": null,
+        "composite": null,
+        "occurrences": 3,
+        "battery": "Goal 26 Phase 3 (artifacts/ch-chain-validation/, 2026-07-03)"
+      }
+    },
+    {
+      "id": "CH_037_AB54",
+      "ch_sign": "CH_037",
+      "ch_number": "037",
+      "linear_a_sign": "AB54",
+      "linear_a_unicode": "U+10628",
+      "linear_a_name": "wa",
+      "linear_b_sign": "B 54",
+      "linear_b_value": "wa",
+      "basis": "palaeographic CH->Linear A correspondence",
+      "confidence": "HIGH",
+      "source": "Ferrara-Montecchi-Valerio 2022 Appendix 1; local sign-evolution-map.json",
+      "graphic_development_type": [
+        "a",
+        "e"
+      ],
+      "notes": "Source-backed graphic chain; downstream phonetic use requires Linear A corpus-internal support.",
+      "goal26_verdict": {
+        "verdict": "INDETERMINATE",
+        "p_value": null,
+        "composite": null,
+        "occurrences": 3,
+        "battery": "Goal 26 Phase 3 (artifacts/ch-chain-validation/, 2026-07-03)"
+      }
+    },
+    {
+      "id": "CH_038_AB57",
+      "ch_sign": "CH_038",
+      "ch_number": "038",
+      "proposed_by": "CHIC 1996, 19 (Davis 2024, 168 n. 10; Davis 2026, 342 n. 824)",
+      "davis_trio": "Davis 2024, Table 8.2, 169, trio #4; Davis 2026, Table 9.2, 343",
+      "linear_a_sign": "AB57",
+      "linear_a_unicode": "U+1062B",
+      "linear_a_name": "ja",
+      "linear_b_sign": "B 57",
+      "linear_b_value": "ja",
+      "basis": "palaeographic CH->Linear A correspondence",
+      "confidence": "HIGH",
+      "source": "Ferrara-Montecchi-Valerio 2022 Appendix 1; local sign-evolution-map.json",
+      "graphic_development_type": [
+        "a",
+        "b"
+      ],
+      "notes": "Source-backed graphic chain; downstream phonetic use requires Linear A corpus-internal support.",
+      "goal26_verdict": {
+        "verdict": "INDETERMINATE",
+        "p_value": 0.4234,
+        "composite": 0.547,
+        "occurrences": 84,
+        "battery": "Goal 26 Phase 3 (artifacts/ch-chain-validation/, 2026-07-03)"
+      }
+    },
+    {
+      "id": "CH_040_AB86",
+      "ch_sign": "CH_040",
+      "ch_number": "040",
+      "linear_a_sign": "AB86",
+      "linear_a_unicode": "U+1063D",
+      "linear_a_name": "?",
+      "linear_b_sign": "B 86",
+      "linear_b_value": "?",
+      "basis": "graphic trio in Davis's 21-trio syllabotactic test (Davis 2024, Table 8.2, trio #21)",
+      "confidence": "MEDIUM",
+      "source": "Davis 2024 in Civitillo, Ferrara & Meissner (eds.) Cretan Hieroglyphic, ch. 8, Table 8.2, 169; Davis 2026, Table 9.2, 343",
+      "proposed_by": "CHIC 1996, 19 (Davis 2024, 168 n. 10; Davis 2026, 342 n. 824)",
+      "graphic_development_type": [],
+      "notes": "CHIC p. 19 sets the ship against the A and B ships (*86). *86 has no agreed Linear B value; Davis leaves it unvalued. Davis tests the 21 trios as a set; no trio has a statistic of its own.",
+      "goal26_verdict": {
+        "verdict": "DEFERRED",
+        "p_value": null,
+        "composite": null,
+        "occurrences": 17,
+        "battery": "Goal 26 Phase 3 (artifacts/ch-chain-validation/, 2026-07-03)"
+      }
+    },
+    {
+      "id": "CH_041_AB54",
+      "ch_sign": "CH_041",
+      "ch_number": "041",
+      "linear_a_sign": "AB54",
+      "linear_a_unicode": "U+10623",
+      "linear_a_name": "wa",
+      "linear_b_sign": "B 54",
+      "linear_b_value": "wa",
+      "basis": "graphic trio in Davis's 21-trio syllabotactic test (Davis 2024, Table 8.2, trio #16)",
+      "confidence": "HIGH",
+      "source": "Davis 2024 in Civitillo, Ferrara & Meissner (eds.) Cretan Hieroglyphic, ch. 8, Table 8.2, 169; Davis 2026, Table 9.2, 343",
+      "proposed_by": "CHIC 1996, 19 (Davis 2024, 168 n. 10; Davis 2026, 342 n. 824)",
+      "graphic_development_type": [],
+      "notes": "Alternative to Ferrara 2022 CH 037→AB54. CHIC p. 19 sets CH 041 against AB54. Both may represent valid graphic chains from different CH sign variants. Davis tests the 21 trios as a set; no trio has a statistic of its own.",
+      "goal26_verdict": {
+        "verdict": "CONTRA_INDICATED",
+        "p_value": 0.7367,
+        "composite": 0.6138,
+        "occurrences": 24,
+        "battery": "Goal 26 Phase 3 (artifacts/ch-chain-validation/, 2026-07-03)"
+      }
+    },
+    {
+      "id": "CH_042_AB08",
+      "ch_sign": "CH_042",
+      "ch_number": "042",
+      "proposed_by": "CHIC 1996, 19 (Davis 2024, 168 n. 10; Davis 2026, 342 n. 824)",
+      "davis_trio": "Davis 2024, Table 8.2, 169, trio #1; Davis 2026, Table 9.2, 343",
+      "linear_a_sign": "AB08",
+      "linear_a_unicode": "U+10607",
+      "linear_a_name": "a",
+      "linear_b_sign": "B 08",
+      "linear_b_value": "a",
+      "basis": "palaeographic CH->Linear A correspondence",
+      "confidence": "HIGH",
+      "source": "Ferrara-Montecchi-Valerio 2022 Appendix 1; local sign-evolution-map.json",
+      "graphic_development_type": [
+        "e",
+        "b"
+      ],
+      "notes": "Source-backed graphic chain; downstream phonetic use requires Linear A corpus-internal support.",
+      "goal26_verdict": {
+        "verdict": "SUPPORTED",
+        "p_value": 0.0093,
+        "composite": 0.9806,
+        "occurrences": 71,
+        "battery": "Goal 26 Phase 3 (artifacts/ch-chain-validation/, 2026-07-03)"
+      }
+    },
+    {
+      "id": "CH_043_AB01",
+      "ch_sign": "CH_043",
+      "ch_number": "043",
+      "linear_a_sign": "AB01",
+      "linear_a_unicode": "U+10600",
+      "linear_a_name": "da",
+      "linear_b_sign": "B 01",
+      "linear_b_value": "da",
+      "basis": "palaeographic CH->Linear A correspondence",
+      "confidence": "HIGH",
+      "source": "Davis 1964, in Ferrara-Montecchi-Valerio 2022 Appendix 1 (Ferrara-Montecchi-Valerio derive LA 01 from CH 009, §1.1); local sign-evolution-map.json",
+      "graphic_development_type": [
+        "e",
+        "b",
+        "c"
+      ],
+      "notes": "Source-backed graphic chain; downstream phonetic use requires Linear A corpus-internal support.",
+      "goal26_verdict": {
+        "verdict": "INDETERMINATE",
+        "p_value": 0.1134,
+        "composite": 0.7055,
+        "occurrences": 6,
+        "battery": "Goal 26 Phase 3 (artifacts/ch-chain-validation/, 2026-07-03)"
+      }
+    },
+    {
+      "id": "CH_045_AB74",
+      "ch_sign": "CH_045",
+      "ch_number": "045",
+      "linear_a_sign": "AB74",
+      "linear_a_unicode": "U+10636",
+      "linear_a_name": "ze",
+      "linear_b_sign": "B 74",
+      "linear_b_value": "ze",
+      "basis": "palaeographic CH->Linear A correspondence",
+      "confidence": "MEDIUM",
+      "source": "Ferrara-Montecchi-Valerio 2022 Appendix 1; local sign-evolution-map.json",
+      "graphic_development_type": [
+        "a"
+      ],
+      "notes": "Source-backed graphic chain; downstream phonetic use requires Linear A corpus-internal support.",
+      "goal26_verdict": {
+        "verdict": "INDETERMINATE",
+        "p_value": null,
+        "composite": null,
+        "occurrences": 4,
+        "battery": "Goal 26 Phase 3 (artifacts/ch-chain-validation/, 2026-07-03)"
+      },
+      "goal28_verdict": "CONTRA_INDICATED at n=5 (2026-07-03 expanded-corpus re-test; was INDETERMINATE data-blocked at n=4)"
+    },
+    {
+      "id": "CH_047_AB77",
+      "ch_sign": "CH_047",
+      "ch_number": "047",
+      "linear_a_sign": "AB77",
+      "linear_a_unicode": "U+10634",
+      "linear_a_name": "ka",
+      "linear_b_sign": "B 77",
+      "linear_b_value": "ka",
+      "basis": "Table 7.1 PD/CH/LA comparison (Meissner & Salgarella 2024)",
+      "confidence": "LOW",
+      "source": "Meissner & Salgarella 2024, ch. 7 Table 7.1 (p. 145), in Civitillo, Ferrara & Meissner (eds.); cf. Owens (Daidalika)",
+      "graphic_development_type": [],
+      "notes": "PD 12 ↔ CH 047 ↔ AB77 (ka). Authors explicitly skeptical: 'implausible in our view'. Alternative: AB78 (qe).",
+      "goal26_verdict": {
+        "verdict": "CONTRA_INDICATED",
+        "p_value": 0.6898,
+        "composite": 0.5931,
+        "occurrences": 23,
+        "battery": "Goal 26 Phase 3 (artifacts/ch-chain-validation/, 2026-07-03)"
+      }
+    },
+    {
+      "id": "CH_049_AB37",
+      "ch_sign": "CH_049",
+      "ch_number": "049",
+      "linear_a_sign": "AB37",
+      "linear_a_unicode": "U+1061A",
+      "linear_a_name": "ti",
+      "linear_b_sign": "B 37",
+      "linear_b_value": "ti",
+      "basis": "graphic trio in Davis's 21-trio syllabotactic test (Davis 2024, Table 8.2, trio #15)",
+      "confidence": "HIGH",
+      "source": "Davis 2024 in Civitillo, Ferrara & Meissner (eds.) Cretan Hieroglyphic, ch. 8, Table 8.2, 169; Davis 2026, Table 9.2, 343",
+      "proposed_by": "CHIC 1996, 19, Linear B form only (Davis 2024, 168 n. 10; Davis 2026, 342 n. 824)",
+      "graphic_development_type": [],
+      "notes": "Not in Ferrara 2022 Appendix 1. Davis tests the 21 trios as a set; no trio has a statistic of its own.",
+      "goal26_verdict": {
+        "verdict": "INDETERMINATE",
+        "p_value": 0.315,
+        "composite": 0.6936,
+        "occurrences": 132,
+        "battery": "Goal 26 Phase 3 (artifacts/ch-chain-validation/, 2026-07-03)"
+      },
+      "goal27b_note": "Rival HELD hypothesis 049=ro (KU-RO joint-pair; see cretan_hieroglyphic_sign_values.json held_hypotheses); ti remains the published chain, INDETERMINATE p=0.315. Unresolved."
+    },
+    {
+      "id": "CH_052_AB24",
+      "ch_sign": "CH_052",
+      "ch_number": "052",
+      "linear_a_sign": "AB24",
+      "linear_a_unicode": "U+10613",
+      "linear_a_name": "ne",
+      "linear_b_sign": "B 24",
+      "linear_b_value": "ne",
+      "basis": "graphic trio in Davis's 21-trio syllabotactic test (Davis 2024, Table 8.2, trio #7)",
+      "confidence": "HIGH",
+      "source": "Davis 2024 in Civitillo, Ferrara & Meissner (eds.) Cretan Hieroglyphic, ch. 8, Table 8.2, 169; Davis 2026, Table 9.2, 343",
+      "proposed_by": "CHIC 1996, 19 (Davis 2024, 168 n. 10; Davis 2026, 342 n. 824)",
+      "graphic_development_type": [],
+      "notes": "Not in Ferrara 2022 Appendix 1. Davis tests the 21 trios as a set; no trio has a statistic of its own.",
+      "goal26_verdict": {
+        "verdict": "INDETERMINATE",
+        "p_value": 0.1067,
+        "composite": 0.6841,
+        "occurrences": 12,
+        "battery": "Goal 26 Phase 3 (artifacts/ch-chain-validation/, 2026-07-03)"
+      },
+      "goal27_verdict": {
+        "verdict": "CANDIDATE",
+        "p_value": 0.011,
+        "note": "re-scored with expanded seeds; formula-final -ne firmed (was p=0.107)",
+        "battery": "Goal 27 computational loop (artifacts/ch-second-generation/, 2026-07-03)"
+      }
+    },
+    {
+      "id": "CH_062_AB06",
+      "ch_sign": "CH_062",
+      "ch_number": "062",
+      "linear_a_sign": "AB06",
+      "linear_a_unicode": "U+10605",
+      "linear_a_name": "na",
+      "linear_b_sign": "B 06",
+      "linear_b_value": "na",
+      "basis": "Table 7.1 PD/CH/LA comparison (Meissner & Salgarella 2024)",
+      "confidence": "LOW",
+      "source": "Meissner & Salgarella 2024, ch. 7 Table 7.1 (p. 145), in Civitillo, Ferrara & Meissner (eds.); cf. Owens (Daidalika)",
+      "graphic_development_type": [],
+      "notes": "PD 23 ↔ CH 062 ↔ AB06 (na). Authors explicitly skeptical.",
+      "goal26_verdict": {
+        "verdict": "CONTRA_INDICATED",
+        "p_value": 0.7621,
+        "composite": 0.5837,
+        "occurrences": 13,
+        "battery": "Goal 26 Phase 3 (artifacts/ch-chain-validation/, 2026-07-03)"
+      }
+    },
+    {
+      "id": "CH_069_AB76",
+      "ch_sign": "CH_069",
+      "ch_number": "069",
+      "linear_a_sign": "AB76",
+      "linear_a_unicode": "U+10633",
+      "linear_a_name": "?",
+      "linear_b_sign": "B 76",
+      "linear_b_value": "?",
+      "basis": "graphic trio in Davis's 21-trio syllabotactic test (Davis 2024, Table 8.2, trio #20)",
+      "confidence": "MEDIUM",
+      "source": "Davis 2024 in Civitillo, Ferrara & Meissner (eds.) Cretan Hieroglyphic, ch. 8, Table 8.2, 169; Davis 2026, Table 9.2, 343",
+      "proposed_by": "CHIC 1996, 19 (Davis 2024, 168 n. 10; Davis 2026, 342 n. 824)",
+      "graphic_development_type": [],
+      "notes": "CHIC p. 19 sets the doubled zigzag band against the A and B doubled wavy sign (*76). Davis tests the 21 trios as a set; no trio has a statistic of its own.",
+      "goal26_verdict": {
+        "verdict": "DEFERRED",
+        "p_value": null,
+        "composite": null,
+        "occurrences": 4,
+        "battery": "Goal 26 Phase 3 (artifacts/ch-chain-validation/, 2026-07-03)"
+      }
+    },
+    {
+      "id": "CH_070_AB02",
+      "ch_sign": "CH_070",
+      "ch_number": "070",
+      "linear_a_sign": "AB02",
+      "linear_a_unicode": "U+10601",
+      "linear_a_name": "ro",
+      "linear_b_sign": "B 02",
+      "linear_b_value": "ro",
+      "basis": "graphic trio in Davis's 21-trio syllabotactic test (Davis 2024, Table 8.2, trio #11)",
+      "confidence": "HIGH",
+      "source": "Davis 2024 in Civitillo, Ferrara & Meissner (eds.) Cretan Hieroglyphic, ch. 8, Table 8.2, 169; Davis 2026, Table 9.2, 343",
+      "proposed_by": "CHIC 1996, 19 (Davis 2024, 168 n. 10; Davis 2026, 342 n. 824)",
+      "graphic_development_type": [],
+      "notes": "Not in Ferrara 2022 Appendix 1. Davis tests the 21 trios as a set; no trio has a statistic of its own.",
+      "goal26_verdict": {
+        "verdict": "CONTRA_INDICATED",
+        "p_value": 0.6101,
+        "composite": 0.6495,
+        "occurrences": 69,
+        "battery": "Goal 26 Phase 3 (artifacts/ch-chain-validation/, 2026-07-03)"
+      }
+    },
+    {
+      "id": "CH_092_AB26",
+      "ch_sign": "CH_092",
+      "ch_number": "092",
+      "linear_a_sign": "AB26",
+      "linear_a_unicode": "U+10614",
+      "linear_a_name": "ru",
+      "linear_b_sign": "B 26",
+      "linear_b_value": "ru",
+      "basis": "graphic trio in Davis's 21-trio syllabotactic test (Davis 2024, Table 8.2, trio #12)",
+      "confidence": "HIGH",
+      "source": "Davis 2024 in Civitillo, Ferrara & Meissner (eds.) Cretan Hieroglyphic, ch. 8, Table 8.2, 169; Davis 2026, Table 9.2, 343",
+      "proposed_by": "CHIC 1996, 19 (Davis 2024, 168 n. 10; Davis 2026, 342 n. 824)",
+      "graphic_development_type": [],
+      "notes": "Not in Ferrara 2022 Appendix 1. Davis tests the 21 trios as a set; no trio has a statistic of its own.",
+      "goal26_verdict": {
+        "verdict": "INDETERMINATE",
+        "p_value": 0.3982,
+        "composite": 0.665,
+        "occurrences": 37,
+        "battery": "Goal 26 Phase 3 (artifacts/ch-chain-validation/, 2026-07-03)"
+      }
+    },
+    {
+      "id": "CH_094_AB38",
+      "ch_sign": "CH_094",
+      "ch_number": "094",
+      "linear_a_sign": "AB38",
+      "linear_a_unicode": "U+1061B",
+      "linear_a_name": "e",
+      "linear_b_sign": "B 38",
+      "linear_b_value": "e",
+      "basis": "graphic trio in Davis's 21-trio syllabotactic test (Davis 2024, Table 8.2, trio #2)",
+      "confidence": "HIGH",
+      "source": "Davis 2024 in Civitillo, Ferrara & Meissner (eds.) Cretan Hieroglyphic, ch. 8, Table 8.2, 169; Davis 2026, Table 9.2, 343",
+      "proposed_by": "CHIC 1996, 19 (Davis 2024, 168 n. 10; Davis 2026, 342 n. 824)",
+      "graphic_development_type": [],
+      "notes": "Alternative to Ferrara 2022 CH 028→AB38; CHIC p. 19 sets CH 094 against AB38 e. Both correspondences may be valid (sign variants). Davis tests the 21 trios as a set; no trio has a statistic of its own.",
+      "goal26_verdict": {
+        "verdict": "INDETERMINATE",
+        "p_value": null,
+        "composite": null,
+        "occurrences": 3,
+        "battery": "Goal 26 Phase 3 (artifacts/ch-chain-validation/, 2026-07-03)"
+      }
+    },
+    {
+      "id": "CH_095_AB60",
+      "ch_sign": "CH_095",
+      "ch_number": "095",
+      "linear_a_sign": "AB60",
+      "linear_a_unicode": "U+10629",
+      "linear_a_name": "ra",
+      "linear_b_sign": "B 60",
+      "linear_b_value": "ra",
+      "basis": "graphic trio in Davis's 21-trio syllabotactic test (Davis 2024, Table 8.2, trio #8)",
+      "confidence": "HIGH",
+      "source": "Davis 2024 in Civitillo, Ferrara & Meissner (eds.) Cretan Hieroglyphic, ch. 8, Table 8.2, 169; Davis 2026, Table 9.2, 343",
+      "proposed_by": "CHIC 1996, 19 per Davis 2024, 168 n. 10 and Davis 2026, 342 n. 824; CHIC p. 19 draws no comparandum for 095",
+      "graphic_development_type": [],
+      "notes": "Not in Ferrara 2022 Appendix 1. Davis tests the 21 trios as a set; no trio has a statistic of its own.",
+      "goal26_verdict": {
+        "verdict": "SUPPORTED",
+        "p_value": 0.0477,
+        "composite": 0.6462,
+        "occurrences": 9,
+        "battery": "Goal 26 Phase 3 (artifacts/ch-chain-validation/, 2026-07-03)"
+      }
+    },
+    {
+      "id": "chla_corpus_056",
+      "ch_sign": "CH 056",
+      "ch_number": "056",
+      "linear_a_sign": "AB51",
+      "linear_b_value": "du",
+      "basis": "corpus-distributional (96x60 similarity matrix -> battery, p=0.028, NWS 0.989 vs best control 0.747)",
+      "confidence": "CANDIDATE",
+      "source": "Goal 27 computational loop (artifacts/ch-second-generation/, 2026-07-03)",
+      "notes": "Novel chain absent from all published literature. CH 056 = jar/flask per CHIC plates (Goal 26 checkpoint). GRAPHIC_FILTER_PENDING: no palaeographic track yet."
+    },
+    {
+      "id": "chla_corpus_013_031_merger",
+      "ch_sign": "CH 013 + CH 031",
+      "ch_number": "013",
+      "linear_a_sign": "AB27",
+      "linear_b_value": "re",
+      "basis": "corpus-distributional merger test: joint 013+031=re (p=0.008) beats 013 alone (p=0.027) and 031 alone (p=0.053)",
+      "confidence": "CANDIDATE",
+      "source": "Goal 27 computational loop (artifacts/ch-second-generation/, 2026-07-03)",
+      "notes": "First corpus-supported two-CH-signs-one-LA-value merger. 013 = animal-head profile, 031 = Ferrara's flowing-water sign; both feed AB27/re. GRAPHIC_FILTER_PENDING."
+    },
+    {
+      "id": "chla_corpus_054",
+      "ch_sign": "CH 054",
+      "ch_number": "054",
+      "linear_a_sign": "AB80",
+      "linear_b_value": "ma",
+      "basis": "corpus-distributional near-miss (p=0.059, NWS 0.920 vs 0.741); feline-form sign per CHIC plates (Goal 26 checkpoint); predicted Egyptian-loan acrophone mjw 'cat'",
+      "confidence": "NEAR_MISS_PENDING_PALAEOGRAPHY",
+      "source": "Goal 27 computational loop (artifacts/ch-second-generation/, 2026-07-03)",
+      "notes": "One independent stream (P2a palaeographic comparison vs AB80 forms) from PROBABLE-eligibility.",
+      "goal29_verdict": "NEAR_MISS resolved: pre-registered retest at expanded-corpus counts p=0.0459 — CANDIDATE (was p=0.059); palaeography pending"
+    }
+  ]
+}

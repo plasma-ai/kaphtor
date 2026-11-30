@@ -1,0 +1,57 @@
+---
+name: wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_271
+title: "CHIC_271 — Seal #271"
+desc: "Cretan Hieroglyphic inscription CHIC_271 ((S)), Malia, MM II."
+tags: ["aegean", "cretan-hieroglyphic", "inscription", "ma"]
+kind: "cretan_hieroglyphic_inscription"
+id: "CHIC_271"
+site: "Malia"
+period: "MM II"
+status: "SOURCE_BACKED"
+created: 2026-11-30T18:47:11Z
+updated: 2026-11-30T18:47:11Z
+---
+
+# CHIC_271 — Seal #271
+
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/_index|..]]
+
+***
+
+<!-- BEGIN kaphtor:record -->
+
+## Record
+
+| Field | Value |
+|---|---|
+| ID | CHIC_271 |
+| CHIC number(s) | #271 |
+| Common name | Seal #271 |
+| Object type | (S) |
+| Category / layer | sceaux |
+| Site | Malia |
+| Site code | MA |
+| Date | MM II |
+| Museum | HM 97 |
+| CMS reference | CMS II, 2, 244 |
+| Edition / page ref | 269 |
+| Transcription confidence | HIGH |
+| Review status | SOURCE_BACKED |
+
+## Sign sequences
+
+| Face | Sequence | Direction | State | Notes / reading |
+|---|---|---|---|---|
+| alpha | `012-016-062-018 &gt;&lt;` | boustrophedon_or_rtl | signs |  |
+| beta | `041-031-011 &gt;&lt;` | boustrophedon_or_rtl | signs |  |
+| gamma | `060-044-056 &gt;&lt;` | boustrophedon_or_rtl | signs |  |
+
+## Signs attested
+
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_012|CH_012]] (animal head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_016|CH_016]] (bird in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_062|CH_062]] (vertical shaft with dot), [[wiki/aegean/cretan-hieroglyphic/signs/CH_018|CH_018]] (animal head in profile with pointed ear (feline/canid)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_041|CH_041]] (frame with diagonal), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_011|CH_011]] (frontal horned head), [[wiki/aegean/cretan-hieroglyphic/signs/CH_060|CH_060]] (right-angle crook / carpenter's square), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (handled vessel / pot).
+
+## Source
+
+CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+
+<!-- END kaphtor:record -->

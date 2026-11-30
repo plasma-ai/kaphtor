@@ -1,0 +1,60 @@
+---
+name: wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_324
+title: "CHIC_324 — Chamaizi vase #324"
+desc: "Cretan Hieroglyphic inscription CHIC_324 (« Vase de Chamaizi » (Yb)), Malia N., [MM II]."
+tags: ["aegean", "cretan-hieroglyphic", "inscription", "ma"]
+kind: "cretan_hieroglyphic_inscription"
+id: "CHIC_324"
+site: "Malia N."
+period: "[MM II]"
+status: "SOURCE_BACKED"
+created: 2026-11-30T18:47:11Z
+updated: 2026-11-30T18:47:11Z
+---
+
+# CHIC_324 — Chamaizi vase #324
+
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/_index|..]]
+
+***
+
+<!-- BEGIN kaphtor:record -->
+
+## Record
+
+| Field | Value |
+|---|---|
+| ID | CHIC_324 |
+| CHIC number(s) | #324 |
+| Common name | Chamaizi vase #324 |
+| Object type | « Vase de Chamaizi » (Yb) |
+| Category / layer | autres |
+| Site | Malia N. |
+| Site code | MA/N |
+| Date | \[MM II\] |
+| Museum | HM 11149 |
+| Edition / page ref | 311 |
+| Transcription confidence | MEDIUM |
+| Review status | SOURCE_BACKED |
+
+## Sign sequences
+
+| Face | Sequence | Direction | State | Notes / reading |
+|---|---|---|---|---|
+| a | `X 057-023-070-018` | unmarked | signs |  |
+
+## Signs attested
+
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_023|CH_023]] (crab/insect-like pictogram), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross), [[wiki/aegean/cretan-hieroglyphic/signs/CH_018|CH_018]] (animal head in profile with pointed ear (feline/canid)).
+
+## External viewers and seal records
+
+| Resource | Label | URL |
+|---|---|---|
+| ERC INSCRIBE 3D viewer | Yb 02 | https://www.inscribercproject.com/Clay_vessel_MA_N_Yb_02.php |
+
+## Source
+
+CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+
+<!-- END kaphtor:record -->

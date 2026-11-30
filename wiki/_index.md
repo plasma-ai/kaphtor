@@ -1,16 +1,18 @@
 ---
 name: wiki
 title: Wiki
-desc: "The record, generated from the data: Linear A, the Semitic roots, the Pre-Greek lexicon and the Aegean scripts."
+desc: "The record, generated from the data: Linear A, the Semitic roots, the Pre-Greek lexicon, the Aegean scripts, and comparative Anatolian hieroglyphs and monuments."
 created: 2026-10-22T18:14:10Z
-updated: 2026-11-27T22:39:43Z
+updated: 2026-11-30T18:47:11Z
 ---
 
 # Wiki
 
 [[_index|..]]
 
-[[wiki/aegean/_index|aegean/]]: The Eteocretan inscriptions and the Cypro-Minoan catalogue.
+[[wiki/aegean/_index|aegean/]]: The Cretan Hieroglyphic reference layer, the Cypro-Minoan catalogue, the Eteocretan inscriptions, and the Phaistos Disc.
+
+[[wiki/anatolian/_index|anatolian/]]: Comparative Anatolian script and epigraphic records: Unicode 18.0.0 Anatolian (Luwian) Hieroglyphic signs and HMSI Hittite/Luwian monuments.
 
 [[wiki/linear-a/_index|linear-a/]]: Inscriptions, words and signs, with the generated ledgers.
 

@@ -23,7 +23,7 @@ updated: 2026-11-25T02:10:00Z
 
 [[models/language-id-kernel/kernels/f-acrophony|f-acrophony]]: Tests whether Linear A commodity adjunct signs (GRA/OLE/VIN) match initial CV acrophones of Semitic qualifiers, calibrated on Linear B.
 
-[[models/language-id-kernel/kernels/g-dialect|g-dialect]]: Tests whether five Central Crete vs Palaikastro libation-formula minimal pairs conform to a single 4-rule Northwest Semitic isogloss bundle.
+[[models/language-id-kernel/kernels/g-dialect|g-dialect]]: Tests whether five variant spelling pairs between the common libation formula and PK Za 11 (with PK Za 10/12) compress into a 4-rule phonological bundle rather than random scribal noise.
 
 [[models/language-id-kernel/kernels/h-onomastics|h-onomastics]]: Compares 57 structurally-identified Linear A personal-name slots (WORD 1) against shipped Bronze Age onomastic pools without dictionary peeking.
 

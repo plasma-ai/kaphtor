@@ -603,8 +603,17 @@ def verify_critical_terms(
 
 def load_all_contact_indexes(
     contact_dir: Path | None = None,
+    *,
+    include_bulk_hittite: bool = False,
 ) -> dict[str, dict[str, list[dict[str, Any]]]]:
-    """Load and index all contact lexicons from the data/contact/ directory."""
+    """Load and index all contact lexicons from the data/contact/ directory.
+
+    By default, `include_bulk_hittite=False` excludes bulk machine-imported
+    Hittite dictionary entries (`anat:hit:*`) from the Anatolian contact-matching
+    index so Linear A contact/propagation scripts are not flooded by short
+    Hittite lexical collisions; Luwian (`cluvian`/`hluvian`/`Luwian`) and all
+    curated baseline Anatolian/Hittite Aegean-interface rows remain indexed.
+    """
     d = contact_dir or _CONTACT_DIR
     indexes: dict[str, dict[str, list[dict[str, Any]]]] = {}
 
@@ -626,6 +635,11 @@ def load_all_contact_indexes(
     anatolian_path = d / "anatolian_lexicon.jsonl"
     if anatolian_path.exists():
         entries = load_lexicon(anatolian_path)
+        if not include_bulk_hittite:
+            entries = [
+                e for e in entries
+                if not (e.get("language") == "Hittite" and str(e.get("id", "")).startswith("anat:hit:"))
+            ]
         indexes["anatolian"] = build_contact_index(entries)
 
     hurrian_path = d / "hurrian_lexicon.jsonl"

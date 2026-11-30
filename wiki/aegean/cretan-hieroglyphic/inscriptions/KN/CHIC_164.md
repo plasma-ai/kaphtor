@@ -1,0 +1,60 @@
+---
+name: wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_164
+title: "CHIC_164 — Nodule & pastille #164"
+desc: "Cretan Hieroglyphic inscription CHIC_164 (Nodule & Pastille (I)), Knossos, [MM II] + [MM III]."
+tags: ["aegean", "cretan-hieroglyphic", "inscription", "kn"]
+kind: "cretan_hieroglyphic_inscription"
+id: "CHIC_164"
+site: "Knossos"
+period: "[MM II] + [MM III]"
+status: "SOURCE_BACKED"
+created: 2026-11-30T18:47:11Z
+updated: 2026-11-30T18:47:11Z
+---
+
+# CHIC_164 — Nodule & pastille #164
+
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/_index|..]]
+
+***
+
+<!-- BEGIN kaphtor:record -->
+
+## Record
+
+| Field | Value |
+|---|---|
+| ID | CHIC_164 |
+| CHIC number(s) | #164 |
+| Common name | Nodule & pastille #164 |
+| Object type | Nodule & Pastille (I) |
+| Category / layer | empreintes |
+| Material | clay |
+| Site | Knossos |
+| Site code | KN |
+| Date | \[MM II\] + \[MM III\] |
+| Museum | HM 198 |
+| CMS reference | CMS II, 8, 79 |
+| Edition / page ref | CMS II, 8, 79. |
+| Transcription confidence | MEDIUM |
+| Review status | SOURCE_BACKED |
+
+## Sign sequences
+
+| Face | Sequence | Direction | State | Notes / reading |
+|---|---|---|---|---|
+| alpha | `038-049-013-077 &gt;&lt;` | boustrophedon_or_rtl | signs |  |
+
+## Signs attested
+
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_013|CH_013]] (bull/calf head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_077|CH_077]] (trefoil / cluster of three circles).
+
+## Apparatus
+
+Rem. : sur HM 185 α, également notre #176 (et pas d'inscription gravée).
+
+## Source
+
+CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+
+<!-- END kaphtor:record -->

@@ -48,7 +48,7 @@ ZA 1b \]RO GRA 47 and KH 100 RO VIN\[, before the commodity: 'principal grain', 
 | Language | Comparison |
 |---|---|
 | Akkadian | rūštu 'fine quality of oil', written Ì.SAG (CAD R 430); rēštû 'first, firstborn' (CAD R 274) |
-| Hebrew | rōʾš 'head; first, best'; bəśāmîm rōʾš 'the finest spices', Exod 30:23 (HALOT 1164) |
+| Hebrew | rōʾš 'head; first, best'; bəśāmîm rōʾš 'the finest spices', Exod 30:23 (HALOT 1164); hqmḥ hrʾšn 'the first flour', a ration grade (Arad 1:5–6; AHI 2.001) |
 | Ugaritic | riš 'head; authority; top; firstfruits' (DULAT 713) |
 | Phoenician | rʾš 'head, leader, capital' (Krahmalkov 436) |
 | Linear B | RO, a quarter of the preceding weight on the Knossos saffron tablets (KN Np 267; Killen 2024, 141) |
@@ -56,7 +56,7 @@ ZA 1b \]RO GRA 47 and KH 100 RO VIN\[, before the commodity: 'principal grain', 
 
 ### Source
 
-di Mino
+di Mino; Davies 1991
 
 ## Attestations
 

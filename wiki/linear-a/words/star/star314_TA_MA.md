@@ -41,13 +41,13 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-PH Wc 38, a Phaistos roundel (MM II), the sole word on it; TA is dotted (GORILA II 94). ḥatam 'seal', √ḥ-t-m 'to seal, stamp', on a sealed receipt: Heb. ḥōtām (חותם) 'seal, signet ring' (HALOT 300); Phoenician, Ammonite and Hebrew ḥtm 'seal', the verb 'to seal (up)' a document, and Phoenician ḥtm, a function or profession (DNWSI 413–414); Arb. ḫatama 'he sealed' (Lane 702). Egyptian ḫtm 'seal' is the source of the Semitic word (HALOT 300); Ugaritic has ḫtm as a personal name (DULAT 408), and Akk. ḫatāmu means only 'to muzzle, block' (CAD Ḫ 152). \*314 is ḤA in its other words too: see DU-\*314-RE, KA-\*314-SI, RA-\*314-RA. One attestation.
+PH Wc 38, a Phaistos roundel (MM II), the sole word on it; TA is dotted (GORILA II 94). ḥatam 'seal', √ḥ-t-m 'to seal, stamp', on a sealed receipt: Heb. ḥōtām (חותם) 'seal, signet ring' (HALOT 300); Phoenician, Ammonite and Hebrew ḥtm 'seal', the verb 'to seal (up)' a document, and Phoenician ḥtm, a function or profession (DNWSI 413–414); Arb. ḫatama 'he sealed' (Lane 702). Egyptian ḫtm 'seal' is the source of the Semitic word (HALOT 300); Ugaritic has ḫtm as a personal name (DULAT 408), and Akk. ḫatāmu means only 'to muzzle, block' (CAD Ḫ 152). In an Arad letter an oil delivery is to be sealed: šmn 1 ḥtm 'oil 1, seal (it)' (Arad 4:1–2; AHI 2.004). \*314 is ḤA in its other words too: see DU-\*314-RE, KA-\*314-SI, RA-\*314-RA. One attestation.
 
 ### Cognates
 
 | Language | Comparison |
 |---|---|
-| Hebrew | ḥôtām 'seal, signet', Judah's ḥōtāmkā, Gen 38:18 (HALOT 300); ḥātam 'to seal' (HALOT 364) |
+| Hebrew | ḥôtām 'seal, signet', Judah's ḥōtāmkā, Gen 38:18 (HALOT 300); ḥātam 'to seal' (HALOT 364); šmn 1 ḥtm 'oil 1, seal (it)' (Arad 4:1–2; AHI 2.004), bḥtmk 'with your seal' (Arad 13:3; AHI 2.013) |
 | Phoenician | ḥtm 'signet-ring, seal'; hḥtm 'the seal-keeper' (Krahmalkov 200) |
 | Ugaritic | ḫtm, a personal name (DULAT 408) |
 | Arabic | ḫatm, ḫātam 'seal, signet ring' (HALOT 300) |
@@ -55,7 +55,7 @@ PH Wc 38, a Phaistos roundel (MM II), the sole word on it; TA is dotted (GORILA 
 
 ### Source
 
-di Mino
+di Mino; Davies 1991
 
 ## Attestations
 

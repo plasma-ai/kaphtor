@@ -332,6 +332,13 @@ class TestFoldPattern:
         assert re.fullmatch(keys.fold_pattern("sapaqu(?)"), keys.marks_kept("s^apaqu(?)"))
         assert not re.fullmatch(keys.fold_pattern("ab?"), keys.marks_kept("a"))
 
+    @pytest.mark.parametrize("sign", list(keys.ALEPHS + keys.AYINS + keys.AMBIGUOUS))
+    def test_every_aleph_ayin_sign_folds_and_matches_sql_marks_kept(self, sign):
+        sample = f"{sign}dd"
+        assert keys.marks_kept(sample) == "'dd"
+        sql = duckdb.connect().execute(f"SELECT {aneq.sql_marks_kept('v')} FROM (SELECT ? AS v)", [sample]).fetchone()[0]
+        assert sql == keys.marks_kept(sample)
+
 
 class TestExpandProperNames:
     @pytest.mark.parametrize("q,key", [

@@ -1,0 +1,835 @@
+{
+  "title": "FMV 2021 rationalized Cretan Hieroglyphic sign-list",
+  "source": "Ferrara, S., Montecchi, B. & Valério, M. 2021. 'Rationalising the sign-list of Cretan Hieroglyphic', Kadmos 60(1/2): 5–32. DOI 10.1515/kadmos-2021-0003. Open access: https://d-nb.info/1263043224/34",
+  "local_copy": "Thera-Knossos-Minos-Paper/sources/fmv-2021/ (PDF + Mistral OCR markdown)",
+  "generated_at": "2026-07-03T17:43:47+00:00",
+  "generated_by": "Tom di Mino — build_fmv2021_signlist.py",
+  "summary": {
+    "chic_syllabograms_logograms": 144,
+    "fmv_rationalized_minimum": 98,
+    "table1_retained_entries": 98,
+    "hapax_reduction": "33 -> as few as 18",
+    "key_methodological_note": "FMV abandon CHIC's syllabogram/logogram split: sign function should be investigated, not assumed by class (Kadmos 60: 9-10).",
+    "cat_mask_note": "The 'cat mask' (Evans SM 74) is NOT in Table 1 but flagged as a probable script sign awaiting formal addition (Kadmos 60: 29-30) — bears on the CH 054 feline-form question."
+  },
+  "signs": {
+    "001": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": true
+    },
+    "002": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "003": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": "possibly a compound of 002 + 026 (Table 1: '003 (= 002 + 026?)')",
+      "seal_only": false
+    },
+    "004": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "005": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "006": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "007": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "008": {
+      "status": "RETAINED",
+      "merged_from": [
+        "079"
+      ],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "009": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "010": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "011": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "012": {
+      "status": "RETAINED",
+      "merged_from": [
+        "015"
+      ],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "013": {
+      "status": "RETAINED",
+      "merged_from": [
+        "152"
+      ],
+      "tentative_note": "logogram identification 013 (= 152) given parenthetically in Table 1",
+      "seal_only": false
+    },
+    "014": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": true
+    },
+    "016": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "017": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "018": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "019": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "020": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "021": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "022": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "023": {
+      "status": "RETAINED",
+      "merged_from": [
+        "159bis"
+      ],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "024": {
+      "status": "RETAINED",
+      "merged_from": [
+        "155"
+      ],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "025": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "026": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "027": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "028": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "029": {
+      "status": "RETAINED",
+      "merged_from": [
+        "030"
+      ],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "031": {
+      "status": "RETAINED",
+      "merged_from": [
+        "174"
+      ],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "032": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "033": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "034": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "035": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "036": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "037": {
+      "status": "RETAINED",
+      "merged_from": [
+        "085",
+        "094"
+      ],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "038": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "039": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "040": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "041": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "042": {
+      "status": "RETAINED",
+      "merged_from": [
+        "175"
+      ],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "043": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "044": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "045": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "046": {
+      "status": "RETAINED",
+      "merged_from": [
+        "080",
+        "087"
+      ],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "047": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "048": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": "possible allograph of 089 — considered (Jasink 2009) but NOT merged for lack of bridging variants",
+      "seal_only": true
+    },
+    "049": {
+      "status": "RETAINED",
+      "merged_from": [
+        "093"
+      ],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "050": {
+      "status": "RETAINED",
+      "merged_from": [
+        "176"
+      ],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "051": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "052": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "053": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "054": {
+      "status": "RETAINED",
+      "merged_from": [
+        "160"
+      ],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "055": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "056": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "057": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "058": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "059": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "060": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "061": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "062": {
+      "status": "RETAINED",
+      "merged_from": [
+        "177"
+      ],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "063": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "064": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "065": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "068": {
+      "status": "RETAINED",
+      "merged_from": [
+        "067",
+        "086"
+      ],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "069": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "070": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "071": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "072": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "073": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "076": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": true
+    },
+    "077": {
+      "status": "RETAINED",
+      "merged_from": [
+        "074",
+        "075"
+      ],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "078": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "081": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "082": {
+      "status": "RETAINED",
+      "merged_from": [
+        "083"
+      ],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "084": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "088": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "089": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": "possible allograph of 048 — considered but NOT merged",
+      "seal_only": false
+    },
+    "090": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "092": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "095": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": true
+    },
+    "096": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "153": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "156": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "157": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "158": {
+      "status": "RETAINED",
+      "merged_from": [
+        "171"
+      ],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "161": {
+      "status": "RETAINED",
+      "merged_from": [
+        "162"
+      ],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "163": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "166": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "167": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": "possibly a ligature of 061 + 072 (Table 1: '167 (= 061 + 072?)')",
+      "seal_only": false
+    },
+    "168": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "169": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "170": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": "possibly a ligature of 070 + 028 (Table 1: '170 (= 070 + 028?)')",
+      "seal_only": false
+    },
+    "172": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "173": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "179": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "180": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    },
+    "181": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": true
+    },
+    "182": {
+      "status": "RETAINED",
+      "merged_from": [],
+      "tentative_note": null,
+      "seal_only": false
+    }
+  },
+  "eliminated": {
+    "066": {
+      "verdict": "RECLASSIFIED_STIKTOGRAM",
+      "note": "Not a syllabogram: shape identical to the double-stroke divider on #305.δ; isolates CH 042 on #095.a and #305.α (§3.6, after Younger 2000–2021)."
+    },
+    "091": {
+      "verdict": "SUPPRESSED_GHOST_SIGN",
+      "note": "Only attested on missing Chamaizi pot #331, known solely from Evans 1909 drawing; may be two or three signs (e.g. 034-049 or 072-049-049) (§3.12)."
+    },
+    "154": {
+      "verdict": "REMOVED_AS_LA",
+      "note": "Effectively a hapax on #006.γ once dubitanda excluded; comparable to stemless AB 122 (OLIVES); CH 023/159bis may be the true CH counterpart of AB 122 (§3.14)."
+    },
+    "164": {
+      "verdict": "REMOVED_AS_LA",
+      "note": "Only on #048 (doubtful CH/LA); ligature of commodity logogram + fraction, matching LA 180 ligatures on MA 4/6 — early LA, not CH (§3.17)."
+    },
+    "165": {
+      "verdict": "REMOVED_AS_LA",
+      "note": "Only on #048; ligature matching LA 180 + LA 709/L-like fraction — early LA (§3.17)."
+    },
+    "151": {
+      "verdict": "MERGED",
+      "into": "003",
+      "note": "CHIC dual-function pair *151 = 003."
+    },
+    "152": {
+      "verdict": "MERGED",
+      "into": "013",
+      "note": "CHIC dual-function pair *152 = 013."
+    },
+    "155": {
+      "verdict": "MERGED",
+      "into": "024",
+      "note": "CHIC dual-function pair *155 = 024."
+    },
+    "159bis": {
+      "verdict": "MERGED",
+      "into": "023",
+      "note": "CHIC dual-function pair *159bis = 023."
+    },
+    "160": {
+      "verdict": "MERGED",
+      "into": "054",
+      "note": "CHIC dual-function pair *160 = 054."
+    },
+    "174": {
+      "verdict": "MERGED",
+      "into": "031",
+      "note": "CHIC dual-function pair *174 = 031."
+    },
+    "175": {
+      "verdict": "MERGED",
+      "into": "042",
+      "note": "CHIC dual-function pair *175 = 042."
+    },
+    "176": {
+      "verdict": "MERGED",
+      "into": "050",
+      "note": "CHIC dual-function pair *176 = 050."
+    },
+    "177": {
+      "verdict": "MERGED",
+      "into": "062",
+      "note": "CHIC dual-function pair *177 = 062."
+    },
+    "178": {
+      "verdict": "MERGED",
+      "into": "077",
+      "note": "CHIC dual-function pair *178 = 077."
+    },
+    "015": {
+      "verdict": "MERGED",
+      "into": "012",
+      "note": "Palaeographic merger (§ mergers list)."
+    },
+    "030": {
+      "verdict": "MERGED",
+      "into": "029",
+      "note": "Palaeographic merger."
+    },
+    "067": {
+      "verdict": "MERGED",
+      "into": "068",
+      "note": "Palaeographic merger (067 = 068 = 086)."
+    },
+    "074": {
+      "verdict": "MERGED",
+      "into": "077",
+      "note": "Palaeographic merger (074 = 075 = 077)."
+    },
+    "075": {
+      "verdict": "MERGED",
+      "into": "077",
+      "note": "Palaeographic merger."
+    },
+    "079": {
+      "verdict": "MERGED",
+      "into": "008",
+      "note": "Palaeographic merger."
+    },
+    "080": {
+      "verdict": "MERGED",
+      "into": "046",
+      "note": "Palaeographic merger (046 = 080 = 087)."
+    },
+    "083": {
+      "verdict": "MERGED",
+      "into": "082",
+      "note": "Palaeographic merger."
+    },
+    "085": {
+      "verdict": "MERGED",
+      "into": "037",
+      "note": "Palaeographic merger (037 = 085 = 094)."
+    },
+    "086": {
+      "verdict": "MERGED",
+      "into": "068",
+      "note": "Palaeographic merger."
+    },
+    "087": {
+      "verdict": "MERGED",
+      "into": "046",
+      "note": "Palaeographic merger."
+    },
+    "093": {
+      "verdict": "MERGED",
+      "into": "049",
+      "note": "Palaeographic merger."
+    },
+    "094": {
+      "verdict": "MERGED",
+      "into": "037",
+      "note": "Palaeographic merger; doubtful instances re-read as 011 (#241.a) and 019 (#251.γ)."
+    },
+    "162": {
+      "verdict": "MERGED",
+      "into": "161",
+      "note": "Palaeographic merger (same vessel logogram, foot shape non-diagnostic)."
+    },
+    "171": {
+      "verdict": "MERGED",
+      "into": "158",
+      "note": "Palaeographic merger."
+    }
+  },
+  "new_readings": [
+    {
+      "document": "#041.b",
+      "chic_reading": "001",
+      "fmv_reading": "040",
+      "note": "Damaged sign read as CH 001 since Evans 1909, reinterpreted as CH 040."
+    },
+    {
+      "document": "#110.b",
+      "chic_reading": "085",
+      "fmv_reading": "057",
+      "note": "Damaged shape tentatively read as CH 085, reinterpreted as CH 057."
+    },
+    {
+      "document": "#241.a",
+      "chic_reading": "094 (doubtful)",
+      "fmv_reading": "011",
+      "note": "Doubtful CH 094 re-read as CH 011."
+    },
+    {
+      "document": "#251.γ",
+      "chic_reading": "094 (doubtful)",
+      "fmv_reading": "019",
+      "note": "Doubtful CH 094 tentatively re-read as CH 019."
+    },
+    {
+      "document": "PE Hh 017.a",
+      "chic_reading": "080",
+      "fmv_reading": "069 (?)",
+      "note": "Tsipopoulou & Hallager 2010 reading of CH 080 might be CH 069 instead."
+    }
+  ],
+  "rejected_mergers": [
+    {
+      "pair": [
+        "048",
+        "089"
+      ],
+      "note": "Jasink 2009 allograph hypothesis discussed but rejected for lack of bridging palaeographic variants."
+    }
+  ]
+}

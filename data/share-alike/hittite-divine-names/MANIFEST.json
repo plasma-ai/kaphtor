@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "corpus_id": "hittite-divine-names",
+  "license": "CC BY-SA 4.0",
+  "policy": {
+    "merge_into_linear_a": false,
+    "promotion_allowed": false,
+    "scope": "Michele Cammarosano (2018), Hittite Divine Names v0.2 (CC BY-SA 4.0): general list of Hittite/Anatolian divine names and cuneiform attestations with epithets, writings (phonetic, Sumerographic, Akkadographic), and reading correspondences. Isolated in data/share-alike/ per CC BY-SA 4.0; never merged into Linear A data."
+  },
+  "records": 5558,
+  "summary": {
+    "general_list_entries": 1176,
+    "general_list_by_writing": {
+      "sum": 106,
+      "akk": 58,
+      "phon": 1012
+    },
+    "attestation_rows": 4382,
+    "attestations_by_writing": {
+      "sum": 2157,
+      "akk": 272
+    },
+    "distinct_normalized_dns_in_attestations": 769
+  },
+  "files": {
+    "hdn_list.jsonl": {
+      "sha256": "61f815f9a146304747e857e08f9726795ee832302abe5046c991cb13c6219fb6",
+      "bytes": 444883,
+      "records": 1176
+    },
+    "hdn_attestations.jsonl": {
+      "sha256": "203e14262752f2131e57f6bc08924defde008d2810c8be811158672ac7393aec",
+      "bytes": 1381330,
+      "records": 4382
+    }
+  },
+  "works": {
+    "Cammarosano 2018 (HDN 0.2)": "Michele Cammarosano (comp. and ed.), Hittite Divine Names, version 0.2, digital publication, 2018, Cuneiform Titbits (https://cuneiform.neocities.org/HDN/outline) and OSF (https://osf.io/ghazk/), CC BY-SA 4.0."
+  }
+}

@@ -4,12 +4,12 @@ title: kaphtor
 desc: Tools and data for Linear A research and comparative Semitics.
 tags: [root]
 created: 2026-10-22T18:14:10Z
-updated: 2026-11-23T12:53:04Z
+updated: 2026-11-30T14:36:44Z
 ---
 
 # kaphtor
 
-[[assets/_index|assets/]]: Noto Sans fonts for the Aegean scripts, and the README banners.
+[[assets/_index|assets/]]: Noto Sans fonts for the Aegean scripts and Anatolian Hieroglyphs, and the README banners.
 
 [[codemeta.json|codemeta.json]]: The software's CodeMeta record, for research-software indexes.
 
@@ -21,7 +21,7 @@ updated: 2026-11-23T12:53:04Z
 
 [[models/_index|models/]]: Replicable computational and probabilistic models for Linear A language identification and Cypro-Minoan statistical analysis.
 
-[[wiki/_index|wiki/]]: The record, generated from the data: Linear A, the Semitic roots, the Pre-Greek lexicon and the Aegean scripts.
+[[wiki/_index|wiki/]]: The record, generated from the data: Linear A, the Semitic roots, the Pre-Greek lexicon, the Aegean scripts, and comparative Anatolian hieroglyphs and monuments.
 
 ***
 

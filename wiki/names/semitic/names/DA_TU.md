@@ -8,7 +8,7 @@ form: "DA-TU"
 reading: "ḏātu"
 attestations: ["HT123+124a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-11-30T14:49:44Z
 ---
 
 # DA-TU
@@ -67,6 +67,6 @@ Read words on the same documents.
 | Word | Reading | Meaning |
 |---|---|---|
 | KI-TA-I | gittī | of the (olive-)press, press-estate (nisbe -ī on gitt- 'press; farmstead, estate') |
-| [[wiki/names/semitic/names/SA_RU\|SA-RU]] | šarru | king, prince (administrative title/category) |
+| [[wiki/names/semitic/names/SA_RU\|SA-RU]] | šarru | king, official (title of an account-holder) |
 
 <!-- END kaphtor:record -->

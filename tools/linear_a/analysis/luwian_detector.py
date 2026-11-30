@@ -141,15 +141,29 @@ def load_luwian_roots() -> list[str]:
     return sorted(set(roots))
 
 
-def load_anatolian_lexicon() -> list[dict]:
-    """Load the Anatolian reference lexicon (known Anatolian forms); [] when it is not in the checkout."""
+def load_anatolian_lexicon(include_hittite: bool = False) -> list[dict]:
+    """Load the Anatolian reference lexicon (known Anatolian forms); [] when it is not in the checkout.
+
+    Precision guardrail: by default excludes bulk machine-imported Hittite
+    dictionary lemmas (`anat:hit:*`) so expanding the centralized Hittite
+    dictionary aggregation does not inflate false-positive consonantal-skeleton
+    matches in Luwian detection. Preserves all Luwian (`cluvian`, `hluvian`,
+    `Luwian`), Lydian, Anatolian, and curated Aegean-interface Hittite entries.
+    Pass `include_hittite=True` (--include-hittite) for pan-Anatolian scans.
+    """
     if not ANATOLIAN_LEXICON_PATH.exists():
         return []
     entries = []
     for line in ANATOLIAN_LEXICON_PATH.read_text(encoding="utf-8").strip().splitlines():
         line = line.strip()
-        if line:
-            entries.append(json.loads(line))
+        if not line:
+            continue
+        entry = json.loads(line)
+        if not include_hittite:
+            eid = entry.get("id", "")
+            if entry.get("language") == "Hittite" and eid.startswith("anat:hit:"):
+                continue
+        entries.append(entry)
     return entries
 
 
@@ -229,6 +243,7 @@ def classify_word(
 def run_detector(
     threshold: float = 0.5,
     min_advantage: float = 0.0,
+    include_hittite: bool = False,
 ) -> list[dict]:
     """Run the Luwian detector pipeline.
 
@@ -237,6 +252,8 @@ def run_detector(
         min_advantage: Minimum (luwian_dist - nws_dist) gap. Negative values
             mean "Luwian must be at least this much closer than NWS."
             Default 0.0 means any word where Luwian distance < NWS distance.
+        include_hittite: If True, also match against bulk Hittite dictionary
+            entries (`anat:hit:*`) in anatolian_lexicon.jsonl (default: False).
 
     Returns list of identification dicts, sorted by Luwian distance ascending.
     """
@@ -244,7 +261,7 @@ def run_detector(
     word_info = extract_unique_words(corpus)
     nws_roots = load_nws_roots()
     luwian_roots = load_luwian_roots()
-    lexicon = load_anatolian_lexicon()
+    lexicon = load_anatolian_lexicon(include_hittite=include_hittite)
 
     flagged: list[dict] = []
 
@@ -391,11 +408,17 @@ def _run() -> None:
         default=0.0,
         help="Min (luwian - nws) gap; negative means Luwian must be closer by at least this much (default: 0.0).",
     )
+    parser.add_argument(
+        "--include-hittite",
+        action="store_true",
+        help="Also match against bulk Hittite dictionary lemmas (anat:hit:*) in anatolian_lexicon.jsonl.",
+    )
     args = parser.parse_args()
 
     flagged = run_detector(
         threshold=args.threshold,
         min_advantage=args.min_advantage,
+        include_hittite=args.include_hittite,
     )
 
     if args.json:

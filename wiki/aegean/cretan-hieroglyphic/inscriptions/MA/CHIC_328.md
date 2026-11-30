@@ -1,0 +1,64 @@
+---
+name: wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_328
+title: "CHIC_328 — Table a offrandes #328"
+desc: "Cretan Hieroglyphic inscription CHIC_328 (Table a offrandes (Ya)), Malia V., date unspecified."
+tags: ["aegean", "cretan-hieroglyphic", "inscription", "ma"]
+kind: "cretan_hieroglyphic_inscription"
+id: "CHIC_328"
+site: "Malia V."
+period: null
+status: "SOURCE_BACKED"
+created: 2026-11-30T18:47:11Z
+updated: 2026-11-30T18:47:11Z
+---
+
+# CHIC_328 — Table a offrandes #328
+
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/_index|..]]
+
+***
+
+<!-- BEGIN kaphtor:record -->
+
+## Record
+
+| Field | Value |
+|---|---|
+| ID | CHIC_328 |
+| CHIC number(s) | #328 |
+| Common name | Table a offrandes #328 |
+| Object type | Table a offrandes (Ya) |
+| Category / layer | autres |
+| Material | Calcaire bleu |
+| Site | Malia V. |
+| Site code | MA/V |
+| Museum | HM E 415 |
+| Edition / page ref | 321 |
+| Transcription confidence | MEDIUM |
+| Review status | SOURCE_BACKED |
+
+## Sign sequences
+
+| Face | Sequence | Direction | State | Notes / reading |
+|---|---|---|---|---|
+| a | `062-034-002-056-070-025-019-051-070-094-034-056-077-049-038-029` | unmarked | signs |  |
+
+## Signs attested
+
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_062|CH_062]] (vertical shaft with dot), [[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]] (twin peaks / mountain), [[wiki/aegean/cretan-hieroglyphic/signs/CH_002|CH_002]] (waisted two-lobed outline (bust or jar)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (handled vessel / pot), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross), [[wiki/aegean/cretan-hieroglyphic/signs/CH_025|CH_025]] (leafy branch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_051|CH_051]] (spindle / pointed plumb-bob), [[wiki/aegean/cretan-hieroglyphic/signs/CH_094|CH_094]] (barred arch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_077|CH_077]] (trefoil / cluster of three circles), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_029|CH_029]] (branching fern / palm frond).
+
+## External viewers and seal records
+
+| Resource | Label | URL |
+|---|---|---|
+| ERC INSCRIBE 3D viewer | Ya 01 | https://www.inscribercproject.com/Stone_receptacle_MA_V_Ya_01.php |
+
+## Apparatus
+
+Un eclat portant l'extremite gauche du premier signe a disparu depuis la decouverte : une lecture 065 serait donc theoriquement possible (mais cf. dessin Marinatos \[JdI 52 (1937), col. 229-230\] et Chapouthier 1938 ; dans Chapouthier 1937 = &lt;&lt; trait initial &gt;&gt;).
+
+## Source
+
+CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+
+<!-- END kaphtor:record -->

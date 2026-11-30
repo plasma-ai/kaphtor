@@ -19,12 +19,13 @@ The readings follow a Semitic decipherment of Linear A. Each carries a tier (CON
 - [Counts](https://github.com/plasma-ai/kaphtor/blob/main/wiki/linear-a/counts.md): headline counts computed from the data
 - [Semitic roots](https://github.com/plasma-ai/kaphtor/blob/main/wiki/semitic-roots/_index.md): one page per root, with reflexes and sources
 - [Pre-Greek words](https://github.com/plasma-ai/kaphtor/blob/main/wiki/pre-greek/_index.md): one page per Greek word classed as Pre-Greek or as an early Semitic loan, with its sources, features and Semitic comparisons
-- [Aegean scripts](https://github.com/plasma-ai/kaphtor/blob/main/wiki/aegean/_index.md): the Eteocretan inscriptions, and one catalogue page per Cypro-Minoan text with its site, object type, date, script, edition of record and sources, and a translated text's reading word by word
+- [Aegean scripts](https://github.com/plasma-ai/kaphtor/blob/main/wiki/aegean/_index.md): the Cretan Hieroglyphic reference layer (129 signs with CHIC p. 17 labels and exact G-series PUA mappings, 387 CHIC and post-CHIC inscriptions), the Phaistos Disc (61 sign groups, 45 signs), the Eteocretan inscriptions, and one catalogue page per Cypro-Minoan text with its site, object type, date, script, edition of record and sources, and a translated text's reading word by word
+- [Anatolian Hieroglyphs & Monuments](https://github.com/plasma-ai/kaphtor/blob/main/wiki/anatolian/_index.md): all 583 Unicode 18.0.0 Anatolian (Luwian) Hieroglyphic signs (U+14400–U+14646, Laroche categories A–M) and all 163 HMSI Hittite and Neo-Hittite stone monuments (122 Luwian-inscribed), cross-referenced against LuwianSiteAtlas
 
 ## Data and tools
 
 - [Data](https://github.com/plasma-ai/kaphtor/blob/main/data/_index.md): the datasets, each with a datasheet naming its licence
-- [Probabilistic Language-ID Kernel](https://github.com/plasma-ai/kaphtor/blob/main/models/language-id-kernel/README.md): twelve-kernel zero-LLM probabilistic language identification suite (Kernels A–L) under strict Linear B sign values
+- [Probabilistic Language-ID Kernel](https://github.com/plasma-ai/kaphtor/blob/main/models/language-id-kernel/README.md): twelve-kernel zero-LLM probabilistic language identification suite (Kernels A–L) under strict Linear B sign values, plus exploratory sensitivity studies ([Kernel D′](https://github.com/plasma-ai/kaphtor/blob/main/models/language-id-kernel/kernel-d-sensitivity-expansion.md) and [Luwian Steelman Sensitivity](https://github.com/plasma-ai/kaphtor/blob/main/models/language-id-kernel/luwian-steelman-sensitivity.md))
 - [Linear A Lexicon API & MCP](https://github.com/plasma-ai/kaphtor/blob/main/docs/lexicon-api.md): read-only REST API (`api.linear-a.ai/v1`), MCP server (`mcp.linear-a.ai/mcp`), and live probabilistic kernel endpoints
 - [Linear A Lexicon plugin](https://github.com/plasma-ai/kaphtor/blob/main/docs/lexicon-plugin.md): the plugin that connects Claude and ChatGPT to the MCP server, with one skill for giving a reading as a proposal
 - [Tools](https://github.com/plasma-ai/kaphtor/blob/main/tools/README.md): the Python package behind the `kaphtor` command

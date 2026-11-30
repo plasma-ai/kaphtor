@@ -66,12 +66,12 @@ Unicode (Linear A block):
 
 **SPECULATIVE**, complete.
 
-> Rations: king/royal establishment 10, \[break\], blood (ritual category) 10, count/reckoning 10, emmer 10, nobles/council 10, parched grain 10.
+> Rations: barley 10, \[break\], blood (ritual category) 10, count/reckoning 10, emmer 10, nobles/council 10, parched grain 10.
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
 | [[wiki/linear-a/words/A/A_DU\|A-DU]] | adû | work assignment, ration (heading) | CANDIDATE | CANDIDATE (lexicon) |
-| [[wiki/linear-a/words/S/SA_RU\|SA-RU]] | šarru | king, prince; rival 'barley' | CANDIDATE | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/S/SA_RU\|SA-RU]] | śaʿru | barley | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/D/DA_ME\|DA-ME]] | damʿu | the sanctuary's share of the produce | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/M/MI_NU_TE\|MI-NU-TE]] | minūt | amount, number; counting or reckoning | PROBABLE | PROBABLE (lexicon) |
 | [[wiki/linear-a/words/K/KU_NI_SU\|KU-NI-SU]] | kunīšu | emmer | PROBABLE | PROBABLE (lexicon) |

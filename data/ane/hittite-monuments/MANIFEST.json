@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "corpus_id": "hittite-monuments",
+  "license": "CC BY 4.0",
+  "policy": {
+    "merge_into_linear_a": false,
+    "promotion_allowed": false,
+    "scope": "Georeferenced index of 163 Hittite and Neo-Hittite stone monuments (122 Luwian-inscribed) from Tayfun Bilgin's Hittite Monuments Site Index (Zenodo 10.5281/zenodo.7755994). Comparative Anatolian epigraphic geography only; never merged into Linear A data."
+  },
+  "records": 163,
+  "summary": {
+    "total_monuments": 163,
+    "luwian_inscribed": 122,
+    "uninscribed_or_unlabelled": 36,
+    "period_counts": {
+      "Empire Period": 40,
+      "Neo-Hittite Period": 126
+    },
+    "language_counts": {
+      "aramaic": 4,
+      "assyrian": 2,
+      "greek": 2,
+      "hittite": 1,
+      "luwian": 122,
+      "phoenician": 7,
+      "roman": 1
+    }
+  },
+  "files": {
+    "monuments.json": {
+      "sha256": "6a7543f212dd6cfc99d5c8b82de9d9850737d704e0440b4da629f46e3d26a9cf",
+      "bytes": 99388,
+      "records": 163
+    }
+  },
+  "works": {
+    "Bilgin 2023 (HMSI)": "Bilgin, Tayfun, Hittite Monuments Site Index (HMSI), Zenodo, 2023, doi:10.5281/zenodo.7755994, https://www.hittitemonuments.com/ (CC BY 4.0)."
+  }
+}

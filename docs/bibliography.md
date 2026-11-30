@@ -5,7 +5,7 @@ desc: The full references for the works the Linear A data, the Semitic roots and
 tags: [docs, linear-a, semitic-roots, pre-greek]
 authors: "di Mino"
 created: 2026-11-02T15:00:00Z
-updated: 2026-11-18T19:00:00Z
+updated: 2026-11-30T15:00:00Z
 ---
 
 # Bibliography
@@ -81,6 +81,9 @@ Baranowski, Krzysztof J. 2014. *The Verb in the Amarna Letters from Canaan*. PhD
 
 **Bartoněk 2003**
 Bartoněk, Antonín. 2003. *Handbuch des mykenischen Griechisch*. Heidelberg: Universitätsverlag Winter.
+
+**Bean et al. 2018**
+Bean, Adam L., Christopher A. Rollston, P. Kyle McCarter and Stefan J. Wimmer. 2018. "An Inscribed Altar from the Khirbat Ataruz Moabite Sanctuary." *Levant* 50 (2): 211–236. https://doi.org/10.1080/00758914.2019.1619971. Pages cited are those of the online-first version.
 
 **Beekes 2000**
 Beekes, Robert S. P. 2000. "European substratum words in Greek." In Michaela Ofitsch and Christian Zinko (eds.), *125 Jahre Indogermanistik in Graz*, Leykam, Graz, 21–31. https://www.robertbeekes.nl/wp-content/uploads/2019/08/b99.pdf.
@@ -166,6 +169,9 @@ Cline, Eric H., and Steven M. Stannish. 2011. "Sailing the Great Green Sea? Amen
 **Cohen et al. 1970–**
 Cohen, David. 1970. *Dictionnaire des racines sémitiques ou attestées dans les langues sémitiques*. Paris; La Haye; Leuven: Mouton; Peeters.
 
+**Compston 1919**
+Compston, Herbert Fuller Bright. 1919. *The Inscription on the Stele of Méšaʿ Commonly Called the Moabite Stone: The Text in Moabite and Hebrew, with Translation*. Texts for Students. London: Society for Promoting Christian Knowledge; New York: The Macmillan Company.
+
 **Conti Rossini 1931**
 Conti Rossini, K. 1931. *Chrestomathia arabica meridionalis epigraphica edita et glossario instructa*. Roma: Istituto per l'Oriente.
 
@@ -180,6 +186,9 @@ Cross, Frank Moore, Jr., and David Noel Freedman. 1997. *Studies in Ancient Yahw
 
 **Dautais & Gabolde 2025**
 Dautais, Louis, and Marc Gabolde. 2025. "“Crossing the Wine-Dark Sea” from Knossos to Memphis: Hellenized Cretans in Egypt in the Mid-Eighteenth Dynasty (BM EA 5647)." *Journal of Ancient Egyptian Interconnections* 47: 7–28.
+
+**Davies 1991** (cited as AHI)
+Davies, G. I. 1991. *Ancient Hebrew Inscriptions: Corpus and Concordance*. Cambridge: Cambridge University Press.
 
 **Davis 2008**
 Davis, Brent. 2008. "A New Reading of PK Zb 21." *Kadmos* 47: 55–56. https://doi.org/10.1515/kadmos.2008.005.
@@ -385,6 +394,12 @@ Greenfield, Jonas C. 2001. "Three Related Roots: KMS, KNS, and KNŠ." In *ʿAl K
 
 **Grube 1994**
 Grube, Nikolai. 1994. "Observations on the History of Maya Hieroglyphic Writing." In *Seventh Palenque Round Table, 1989*, edited by Virginia M. Fields. Electronic version. Pre-Columbian Art Research Institute, San Francisco. https://www.mesoweb.com/pari/publications/RT09/Observations.pdf.
+
+**Güterbock and Hoffner 1989** (cited as CHD L–N)
+Güterbock, Hans G. and Harry A. Hoffner (eds.). 1989. *The Hittite Dictionary of the Oriental Institute of the University of Chicago, Volume L-N*. Chicago: The Oriental Institute of the University of Chicago.
+
+**Güterbock and Hoffner 1997** (cited as CHD P)
+Güterbock, Hans G. and Harry A. Hoffner (eds.). 1997. *The Hittite Dictionary of the Oriental Institute of the University of Chicago, Volume P*. Chicago: The Oriental Institute of the University of Chicago.
 
 **Haas 1994**
 Haas, Volkert. 1994. *Geschichte der hethitischen Religion*. E. J. Brill, Leiden (Handbuch der Orientalistik I/15).
@@ -662,6 +677,9 @@ Milik, Joseph Thadée. 1972. *Recherches d'épigraphie proche-orientale I. Dédi
 **Minunno 2022**
 Minunno, Giuseppe. 2022. "Phoenician Animal Names." *Rivista di Studi Fenici* 50: 141–164. https://doi.org/10.19282/rsf.50.2022.07.
 
+**Mnamon**
+*Mnamon: Ancient Writing Systems in the Mediterranean*. Scuola Normale Superiore, Pisa. "Moabite: Examples of writing." https://mnamon.sns.it/index.php?page=Esempi&id=44&lang=en.
+
 **Montecchi 2008**
 Montecchi, Barbara. 2008. "Note d'analisi testuale delle tavolette in Lineare A di Haghia Triada." *Annuario della Scuola Archeologica di Atene e delle Missioni Italiane in Oriente* 86, Serie III, 8: 313–326.
 
@@ -838,6 +856,15 @@ Pugliese Carratelli, Giovanni. 1945. "Le iscrizioni preelleniche di Haghia Triad
 
 **Pugliese Carratelli 1957**
 Pugliese Carratelli, Giovanni. 1957. "Sulle epigrafi in lineare A di carattere sacrale." *Minos* 5: 163–173. https://revistas.usal.es/dos/index.php/0544-3733/article/view/2714.
+
+**Puhvel 1984**
+Puhvel, Jaan. 1984. *Hittite Etymological Dictionary, Vol. 1: Words beginning with A; Vol. 2: Words beginning with E and I*. Trends in Linguistics, Documentation 1. Berlin, New York and Amsterdam: Mouton Publishers.
+
+**Puhvel 1997**
+Puhvel, Jaan. 1997. *Hittite Etymological Dictionary, Volume 4: Words beginning with K*. Trends in Linguistics, Documentation 14. Berlin and New York: Mouton de Gruyter.
+
+**Puhvel 2013**
+Puhvel, Jaan. 2013. *Hittite Etymological Dictionary, Volume 9: Words beginning with PE, PI, PU*. Trends in Linguistics, Documentation 32. Berlin and Boston: De Gruyter Mouton.
 
 **Rabin 1963**
 Rabin, Chaim. 1963. "Hittite Words in Hebrew." *Orientalia* NS 32: 113–139. https://www.jstor.org/stable/43073741

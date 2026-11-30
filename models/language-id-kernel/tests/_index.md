@@ -1,9 +1,9 @@
 ---
 name: models/language-id-kernel/tests
 title: tests
-desc: Unit tests for Kernels B, C, D, F, G, H, I, J, K, and L and for the unified kaphtor_kernel.py command line.
+desc: Unit tests (36 total across 13 files) for Kernels B–L, the unified kaphtor_kernel.py CLI, and exploratory Kernel D′ & Luwian steelman sensitivity runners.
 created: 2026-11-22T00:00:00Z
-updated: 2026-11-27T11:08:00Z
+updated: 2026-11-30T19:35:44Z
 ---
 
 # tests
@@ -34,6 +34,8 @@ updated: 2026-11-27T11:08:00Z
 
 [[models/language-id-kernel/tests/test_sensitivity_d_prime.py|test_sensitivity_d_prime.py]]: ...
 
+[[models/language-id-kernel/tests/test_sensitivity_luwian_steelman.py|test_sensitivity_luwian_steelman.py]]: ...
+
 ***
 
-Unit tests for Kernels B, C, D, and the unified `kaphtor_kernel.py` CLI (`test_kober_b.py`, `test_liturgy_c.py`, `test_anchors_d.py`, `test_kaphtor_kernel.py`).
+36 unit tests across 13 files covering Kernels B–L, `kaphtor_kernel.py`, and exploratory sensitivity runners (`test_sensitivity_d_prime.py`, `test_sensitivity_luwian_steelman.py`); paired with 8 shipped-input guards in `tests/test_kernel_shipped_inputs.py` (44 total).

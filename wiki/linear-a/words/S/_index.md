@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/S
 desc: "Words whose first sign begins with S."
 created: 2026-10-24T16:17:50Z
-updated: 2026-11-24T16:33:50Z
+updated: 2026-11-30T14:49:44Z
 ---
 
 # wiki/linear-a/words/S
@@ -49,7 +49,9 @@ updated: 2026-11-24T16:33:50Z
 
 [[wiki/linear-a/words/S/SA_RO_QE_broken_end|SA_RO_QE_broken_end]]: Unread (edge overlap): personal name; 1 occurrence(s).
 
-[[wiki/linear-a/words/S/SA_RU|SA_RU]]: šarru: king, prince (administrative title/category). Lexicon, CANDIDATE (tier 2).
+[[wiki/linear-a/words/S/SA_RU|SA_RU]]: śaʿru: barley (a grain kind in grain lists). Lexicon, CANDIDATE (tier 2).
+
+[[wiki/linear-a/words/S/SA_RU_HT94b_HT123_plus_124a|SA_RU_HT94b_HT123_plus_124a]]: šarru: king, official (title of an account-holder). Lexicon, CANDIDATE (tier 2).
 
 [[wiki/linear-a/words/S/SA_SA_ME|SA_SA_ME]]: šašamā: sesame (seed-spice commodity). Lexicon, PROBABLE (tier 3).
 

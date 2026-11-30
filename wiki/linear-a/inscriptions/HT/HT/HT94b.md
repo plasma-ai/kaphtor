@@ -9,7 +9,7 @@ site: "Haghia Triada"
 support: "Tablet"
 period: "LMIB"
 translation: "complete"
-words: ["*86", "DE-DI", "KE-KI-RU", "KI-RO", "KU-RO", "PA-TA-NE", "SA-RU", "TU-MA"]
+words: ["*86", "DE-DI", "KE-KI-RU", "KI-RO", "KU-RO", "PA-TA-NE", "SA-RU (HT94b, HT123+124a)", "TU-MA"]
 created: 2026-10-24T16:17:50Z
 updated: 2026-10-24T16:17:50Z
 ---
@@ -100,7 +100,7 @@ Context: Debt register—KI-RO header with 5 one-unit entries, names or titles, 
 
 ## Lexicon words citing this document
 
-[[wiki/linear-a/words/star/star86|\*86]], [[wiki/linear-a/words/D/DE_DI|DE-DI]], [[wiki/linear-a/words/K/KE_KI_RU|KE-KI-RU]], [[wiki/linear-a/words/K/KI_RO|KI-RO]], [[wiki/linear-a/words/K/KU_RO|KU-RO]], [[wiki/linear-a/words/P/PA_TA_NE|PA-TA-NE]], [[wiki/linear-a/words/S/SA_RU|SA-RU]], [[wiki/linear-a/words/T/TU_MA|TU-MA]].
+[[wiki/linear-a/words/star/star86|\*86]], [[wiki/linear-a/words/D/DE_DI|DE-DI]], [[wiki/linear-a/words/K/KE_KI_RU|KE-KI-RU]], [[wiki/linear-a/words/K/KI_RO|KI-RO]], [[wiki/linear-a/words/K/KU_RO|KU-RO]], [[wiki/linear-a/words/P/PA_TA_NE|PA-TA-NE]], [[wiki/linear-a/words/S/SA_RU_HT94b_HT123_plus_124a|SA-RU (HT94b, HT123+124a)]], [[wiki/linear-a/words/T/TU_MA|TU-MA]].
 
 ## Corpus note
 

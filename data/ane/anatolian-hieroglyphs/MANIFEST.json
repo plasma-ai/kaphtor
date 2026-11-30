@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "corpus_id": "anatolian-hieroglyphs",
+  "license": "CC BY 4.0",
+  "upstream_licenses": {
+    "unicode_ucd": "Unicode License v3",
+    "pieoffice_js": "MIT",
+    "luwiantype": "LPPL 1.3c",
+    "noto_sans_anatolian_hieroglyphs": "OFL-1.1"
+  },
+  "policy": {
+    "merge_into_linear_a": false,
+    "promotion_allowed": false,
+    "scope": "Complete 583-sign Unicode 18.0.0 Anatolian Hieroglyphs signary (U+14400–U+14646) with Laroche/Hawkins/Herbordt A-numbers, thematic categories, UCD syllabic/logosyllabic/logographic annotations, pieoffice-js transliteration aliases, and LuwianType macro cross-references. Comparative Anatolian script reference only; never counted with Linear A and never evidence for a Linear A sign value.",
+    "copyright_hygiene": "Derived strictly from open-licensed Unicode UCD, MIT pieoffice-js, LPPL 1.3c LuwianType macro tables, and OFL-1.1 Noto font. No copyrighted text from CHLI, Laroche 1960, Marazzi 1998, or Payne 2014 is reproduced; chli3_verified marks whether a sign has been audited against Hawkins & Weeden 2024."
+  },
+  "records": 583,
+  "summary": {
+    "total_signs": 583,
+    "unicode_range": "U+14400–U+14646",
+    "with_syllabic_value": 145,
+    "with_logosyllabic_value": 15,
+    "with_logogram": 236,
+    "with_numeral": 12,
+    "with_pieoffice_alias": 583,
+    "with_luwiantype_macro": 579,
+    "unannotated": 243,
+    "chli3_verified": 0,
+    "function_counts": {
+      "catalog_reference": 1,
+      "determinative": 1,
+      "logogram": 236,
+      "logosyllabogram": 15,
+      "numeral": 12,
+      "punctuation_or_marker": 4,
+      "syllabogram": 145,
+      "unannotated": 243
+    },
+    "category_counts": {
+      "A: The human body and clothing": 106,
+      "B: Animals": 70,
+      "C: Plants": 33,
+      "D: Nature": 49,
+      "E: Buildings": 46,
+      "F: Arms, tools, furniture, and other instruments": 71,
+      "G: Vases and receptacles": 31,
+      "H: Symbols": 23,
+      "J: Lines, numbers, and geometric shapes": 57,
+      "K: Varia": 67,
+      "M: Additional signs": 30
+    }
+  },
+  "files": {
+    "signary.json": {
+      "sha256": "a9714abc8b692b8183615859453102df38ab5458369b1c1883cf4e41a29d68f3",
+      "bytes": 592744,
+      "records": 583
+    }
+  },
+  "upstream": {
+    "unicode_names_list": {
+      "source": "https://www.unicode.org/Public/UCD/latest/ucd/NamesList.txt",
+      "version": "The Unicode Standard 18.0.0",
+      "license": "Unicode License v3",
+      "sha256": "e0732f7cb47a08ee2186c83a18a91ae277126e8099b53c432b4c3e32488dac9b"
+    },
+    "unicode_data": {
+      "source": "https://www.unicode.org/Public/UCD/latest/ucd/UnicodeData.txt",
+      "version": "The Unicode Standard 18.0.0",
+      "license": "Unicode License v3",
+      "sha256": "0736451de439ae7baf1425136617da495e09ee5afbe6e394374db7009ea08950"
+    },
+    "pieoffice_luwian": {
+      "source": "https://raw.githubusercontent.com/caiogeraldes/pieoffice-js/main/src/converters/luwian.ts",
+      "license": "MIT",
+      "sha256": "5b36e6a4411acd5e4bfdb2eb7fa70b100868f3affcfad0efb4bdb11a440da21f"
+    },
+    "luwiantype_sty": {
+      "source": "https://mirrors.ctan.org/fonts/luwiantype/luwiantype.sty",
+      "version": "1.3 (2025-02-01)",
+      "license": "LPPL 1.3c",
+      "sha256": "0e2622d274c9b39a7f975ca951b1b6b91693f02cac4ab6a83b0ad2a6bdbd2dc8"
+    },
+    "noto_font": {
+      "source": "https://github.com/notofonts/anatolian-hieroglyphs",
+      "license": "OFL-1.1",
+      "file": "NotoSansAnatolianHieroglyphs-Regular.ttf",
+      "sha256": "c7ca66d66264d27f9995a061d4045b4e4a25ea1958acae0f414d0e22992a3546",
+      "bytes": 228120,
+      "anatolian_codepoints_covered": 583
+    }
+  },
+  "works": {
+    "Unicode 18.0.0": "The Unicode Consortium, The Unicode Standard, Version 18.0.0: Anatolian Hieroglyphs (U+14400–U+1467F), NamesList.txt and UnicodeData.txt, 2026 (Unicode License v3).",
+    "Everson 2012 (N4282)": "Everson, Michael, Final proposal to encode Anatolian Hieroglyphs in the SMP of the UCS, ISO/IEC JTC1/SC2/WG2 N4282 / UTC L2/12-213, 2012-07-15.",
+    "Laroche 1960": "Laroche, Emmanuel, Les hiéroglyphes hittites. Première partie: L'écriture, Éditions du CNRS, Paris, 1960.",
+    "Marazzi 1998": "Marazzi, Massimiliano; Bolatti Guzzo, Natalia; Dardano, Paola (eds.), Il geroglifico anatolico: sviluppi della ricerca a venti anni dalla sua 'ridecifrazione', Istituto Universitario Orientale, Naples, 1998.",
+    "Hawkins 2000": "Hawkins, J. David, Corpus of Hieroglyphic Luwian Inscriptions, Vol. I: Inscriptions of the Iron Age, Walter de Gruyter, Berlin/New York, 2000.",
+    "Herbordt 2005": "Herbordt, Suzanne, Die Prinzen- und Beamtensiegel der hethitischen Großreichszeit auf Tonbullen aus dem Nişantepe-Archiv in Hattusa, BoHa 19, Philipp von Zabern, Mainz, 2005.",
+    "Geraldes (pieoffice-js)": "Geraldes, Caio, pieoffice-js: src/converters/luwian.ts, https://github.com/caiogeraldes/pieoffice-js (MIT License).",
+    "Walls 2025 (LuwianType)": "Walls, Jonathan, LuwianType v1.3 (luwiantype.sty), CTAN, 2025-02-01, https://ctan.org/pkg/luwiantype (LPPL 1.3c).",
+    "Noto Anatolian Hieroglyphs": "The Noto Project Authors, Noto Sans Anatolian Hieroglyphs, https://github.com/notofonts/anatolian-hieroglyphs (SIL OFL 1.1)."
+  }
+}

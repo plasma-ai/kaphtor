@@ -45,20 +45,21 @@ KU-RO closes a list with the sum of its entries. HT 89 is the control: 23+22+24+
 
 kull 'all, the whole': RO writes l, and the doubled consonant is written once (Gordon 1966 §§143, 145). Hebrew closes its lists with the word. Joshua 12 counts the conquered kings 'one' apiece and ends kol-məlākîm šəlōšîm wəʾeḥād 'all the kings, thirty-one' (Josh 12:24), as HT 88 ends six names at 1 in KU-RO 6 (Gordon 1966 §117; Rendsburg 1996, 42); so kōl šəlōšîm wəšibʿāh 'in all, thirty-seven' (2 Sam 23:39) and hakkōl 'the total' (Ezra 2:42). Ugaritic kl /kull-/ 'totality' (Tropper 2000, 244) counts the same way: l klhm 'according to the total (number)' (KTU 1.43:26), and wine 'assigned in its entirety', klh (KTU 4.230:1; DULAT 432–433). Old Assyrian keeps the u, nominative kulu beside kalu (CAD K 87), and Akkadian kullatu is 'all, totality' (CAD K 504). KU alone is its short form, KU-RA its -a form, PO-TO-KU-RO its compound. KI-RO kilʾu (√k-l-ʾ) differs in vowel and third radical.
 
-Alice Kober set KU-RO, PO-TO-KU-RO and KI-RO apart by context before Linear B was read (Schoep 2002, 159). For Schoep the position leaves no doubt of 'total', though KU-RO need not match Linear B to-so, which never stands opposite o-pe-ro as KU-RO stands opposite KI-RO (Schoep 2002, 160–162). Gordon read kull- from HT 88 (1966 §117), and Rendsburg reads ku-ro /kull-/ 'all' (Rendsburg 2026, 203 n. 4). For Duhoux KU-RO and PO-TO-KU-RO are the two clearest words of the corpus, and the Lycian reading cannot account for them (Duhoux 2012, 18). Rival: a loanword. Davis holds the meaning secure whatever the language, and the Semitic loan the most widely accepted etymology, its source West Semitic: Arabic kull, Hebrew kol and Geʿez kʷəllu against Akkadian kalû (2026b, 8 and n. 28). Thirty-seven occurrences on 34 tablet faces, at Haghia Triada, Zakros and Phaistos. See KU, KU-RA, PO-TO-KU-RO, KI-RO.
+Alice Kober set KU-RO, PO-TO-KU-RO and KI-RO apart by context before Linear B was read (Schoep 2002, 159). For Schoep the position leaves no doubt of 'total', though KU-RO need not match Linear B to-so, which never stands opposite o-pe-ro as KU-RO stands opposite KI-RO (Schoep 2002, 160–162). Gordon read kull- from HT 88 (1966 §117), and Rendsburg reads ku-ro /kull-/ 'all' (Rendsburg 2026, 203 n. 4). For Duhoux KU-RO and PO-TO-KU-RO are the two clearest words of the corpus, and the Lycian reading cannot account for them (Duhoux 2012, 18). The Ataruz altar closes a tally with the same word: 8, then 2, then kl 10, where kl is 'surely to be read as the word kl, "total"', 'the sum of the previously mentioned quantities' (Bean et al. 2018, 6). Rival: a loanword. Davis holds the meaning secure whatever the language, and the Semitic loan the most widely accepted etymology, its source West Semitic: Arabic kull, Hebrew kol and Geʿez kʷəllu against Akkadian kalû (2026b, 8 and n. 28). Thirty-seven occurrences on 34 tablet faces, at Haghia Triada, Zakros and Phaistos. See KU, KU-RA, PO-TO-KU-RO, KI-RO.
 
 ### Cognates
 
 | Language | Comparison |
 |---|---|
-| Hebrew | kōl (כֹּל) 'the whole, all, every' (HALOT 474–475); kol-məlākîm šəlōšîm wəʾeḥād 'all the kings, thirty-one' (Josh 12:24); hakkōl 'the total' (Ezra 2:42) |
+| Hebrew | kōl (כֹּל) 'the whole, all, every' (HALOT 474–475); kol-məlākîm šəlōšîm wəʾeḥād 'all the kings, thirty-one' (Josh 12:24); hakkōl 'the total' (Ezra 2:42); kkl 4 'as the total: 4', on an Arad ostracon (Arad 60; AHI 2.060) |
+| Moabite | kl 'total', closing a tally on the Ataruz altar: 8, then 2, then kl 10 (Ataruz A 1–3; Bean et al. 2018, 6) |
 | Ugaritic | kl 'totality (of)' (DULAT 432–433), vocalized /kull-/ (Tropper 2000, 244); l klhm 'according to the total (number)' (KTU 1.43:26) |
 | Akkadian | kulu 'whole, entirety, all', the Old Assyrian nominative of kalu (CAD K 87); kullatu 'all, totality' (CAD K 504) |
 | Eblaite | kull 'totality', written gú-lu-ma kull=um=ma; kullat 'totality', written kul-a (GlOS 1, 305) |
 
 ### Source
 
-Corpus-internal arithmetic; Gordon 1966 for the Semitic comparison; Schoep 2002; Rendsburg 1996; Rendsburg 2026; Duhoux 2012; Davis 2026b; Tropper 2000; HALOT; DULAT; CAD K; GlOS 1
+Corpus-internal arithmetic; Gordon 1966 for the Semitic comparison; Schoep 2002; Rendsburg 1996; Rendsburg 2026; Duhoux 2012; Davis 2026b; Tropper 2000; HALOT; DULAT; CAD K; GlOS 1; Bean et al. 2018; Davies 1991
 
 ### Review
 

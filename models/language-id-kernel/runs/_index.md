@@ -3,7 +3,7 @@ name: models/language-id-kernel/runs
 title: runs
 desc: Timestamped JSON ledgers of the signed Linear A multi-kernel run, Kernel C and D stress-test ablations, and Kernels I, J, K, and L runs.
 created: 2026-11-22T00:00:00Z
-updated: 2026-11-27T11:08:00Z
+updated: 2026-11-30T19:35:44Z
 ---
 
 # runs
@@ -21,6 +21,8 @@ updated: 2026-11-27T11:08:00Z
 [[models/language-id-kernel/runs/kernel-d-sensitivity-2026-11-27.json|kernel-d-sensitivity-2026-11-27.json]]: ...
 
 [[models/language-id-kernel/runs/kernels-kl-2026-11-24.json|kernels-kl-2026-11-24.json]]: ...
+
+[[models/language-id-kernel/runs/luwian-steelman-sensitivity-2026-11-30.json|luwian-steelman-sensitivity-2026-11-30.json]]: ...
 
 [[models/language-id-kernel/runs/morphology-i-2026-11-23.json|morphology-i-2026-11-23.json]]: ...
 

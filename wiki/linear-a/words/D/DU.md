@@ -48,13 +48,14 @@ updated: 2026-10-24T16:17:50Z
 | Language | Comparison |
 |---|---|
 | Ugaritic | d 'who, which, that of' |
+| Moabite | z, the relative, on the Ataruz altar (Ataruz B 3; Bean et al. 2018, 15) |
 | Hebrew | zû (זוּ) 'which, who' (poetic relative) |
 | Aramaic | dī (דִּי) 'which, that, of' |
 | Arabic | ḏū (ذو) 'possessor of' |
 
 ### Source
 
-Gordon 1966 §156; Pagan 1998; Gelb 1980
+Gordon 1966 §156; Pagan 1998; Gelb 1980; Bean et al. 2018
 
 ### Review
 

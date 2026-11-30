@@ -50,10 +50,11 @@ HT 26 (Haghia Triada, Villa Magazine, LM IB): a vessel ideogram with the phoneti
 | Akkadian | kāsu 'goblet, cup; cup as measure' (CAD K 253) |
 | Hebrew | kôs 'cup, goblet' (HALOT 466) |
 | Ugaritic | ks (I) 'cup, goblet' (DULAT 454) |
+| Hittite | ᴰᵁᴳkazzi-, a container for liquids (KUB 11.31 I 24, 27), of Hurrian origin, 'which in turn reflects Akk. kāsu "cup"' (Puhvel, HED 4, 141–142) |
 
 ### Source
 
-di Mino
+di Mino; Puhvel 1997
 
 ## Attestations
 

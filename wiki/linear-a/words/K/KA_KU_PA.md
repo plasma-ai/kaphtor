@@ -42,13 +42,14 @@ updated: 2026-10-24T16:17:50Z
 
 HT 16 KA-KU-PA ·, the heading over DI-NA-U ⅛, WA ⅓, \*188+KU ⅜ and SA-PO ZE 1⁄16; on the roundels HT Wc 3015 KA-KU-PA with CYP and HT Wc 3016 with \*304+PA and CYP+D. kakkub 'flask': Akk. kukkubu, a small container of metal, glass or clay serving as alabastron, libation jar and drinking flask (CAD K 499). The Amarna gift lists fill it with perfume, and Alašia is asked for two, 'send me two k.'s of perfume' (EA 35:25; CAD K 499); Ras Shamra has bronze vessels 'with their flagons', ku-ku-bi-ši-na (RS 16.146+:32). The flask heads what goes into it: cyperus, an aromatic, and fat on the roundels, small fractions of terebinth (\*188) and three other items on HT 16.
 
-Ugarit has the name kkbn, 'shaped like a k.-vessel' (Watson 1993, 216), 'flask(-shaped)' after Xella (Watson 1995, 223). KA writes ka where Akkadian has ku. Rival: kawkab 'Star', a place name, as Mari's town Kabkab (MTT I/1, s.v. Kabkab): Hebrew kôkāb (HALOT 463), Ugaritic kkbm 'stars', assimilated from kbkbm (KTU 1.10 I 4; DULAT 422–23), Punic kkb 'star' (DULAT 422), KKB, Kakkabe, a Sidonian colony (Krahmalkov 2000, 225), and the name kkb (KTU 4.767:1). Also compared: Hitt. kakkapa- (Watson 1996b, 100); the Linear B name ka-ka-po (West, in DULAT 429). Three attestations, all Haghia Triada. See PA-KU.
+Ugarit has the name kkbn, 'shaped like a k.-vessel' (Watson 1993, 216), 'flask(-shaped)' after Xella (Watson 1995, 223). KA writes ka where Akkadian has ku. Rival: kawkab 'Star', a place name, as Mari's town Kabkab (MTT I/1, s.v. Kabkab): Hebrew kôkāb (HALOT 463), Ugaritic kkbm 'stars', assimilated from kbkbm (KTU 1.10 I 4; DULAT 422–23), Punic kkb 'star' (DULAT 422), KKB, Kakkabe, a Sidonian colony (Krahmalkov 2000, 225), and the name kkb (KTU 4.767:1). Also compared: Hitt. kakkapa-, a bird name, 'partridge' (Watson 1996b, 100; Puhvel, HED 4, 15); the Linear B name ka-ka-po (West, in DULAT 429). Three attestations, all Haghia Triada. See PA-KU.
 
 ### Cognates
 
 | Language | Comparison |
 |---|---|
 | Akkadian | kukkubu, a small container of metal, glass or clay serving as alabastron, libation jar and drinking flask; two k.'s of perfume from Alašia (EA 35:25; CAD K 499) |
+| Hittite | ᴰᵁᴳKU-KU-UB, the Akkadian word under the vessel determinative: 1 ᴰᵁᴳKU-KU-UB KAŠ 1 ᴰᵁᴳKU-KU-UB GEŠTIN 'one jar of beer, one jar of wine' (KUB 38.25 I; Puhvel, HED 4, 15) |
 | Ugaritic | PN kkbn 'shaped like a k.-vessel' (KTU 4.734:2; Watson 1993, 216), 'flask(-shaped)' after Xella (Watson 1995, 223); ku-ku-bi-ši-na 'their flagons', Ras Shamra (RS 16.146+:32; CAD K 499) |
 | Ugaritic (rival) | kbkb 'star' (GlOS 1, 297), assim. pl. kkbm (KTU 1.10 I 4; DULAT 422–23); PN kkb (KTU 4.767:1) |
 | Phoenician (rival) | KKB, Kakkabe, a Sidonian colony (Krahmalkov 2000, 225); Punic kkb 'star' (DULAT 422) |
@@ -57,7 +58,7 @@ Ugarit has the name kkbn, 'shaped like a k.-vessel' (Watson 1993, 216), 'flask(-
 
 ### Source
 
-di Mino; CAD K; Watson 1993; Watson 1995; Watson 1996b; DULAT; HALOT; MTT I/1; GlOS 1; FM II; Krahmalkov 2000
+di Mino; CAD K; Watson 1993; Watson 1995; Watson 1996b; DULAT; HALOT; MTT I/1; GlOS 1; FM II; Krahmalkov 2000; Puhvel 1997
 
 ## Attestations
 

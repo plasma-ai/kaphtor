@@ -1,0 +1,337 @@
+{
+  "title": "ERC INSCRIBE Cretan Hieroglyphic 3D model manifest",
+  "source": "https://www.inscribercproject.com/Cretan_Hieroglyphic.php",
+  "generated_at": "2026-07-03T17:51:59+00:00",
+  "generated_by": "Tom di Mino — build_inscribe_3d_manifest.py",
+  "license": "Scientific, non-profit use only; all rights reserved; reproduction/publication/commercial use prohibited without written permission; acknowledge the ERC INSCRIBE Project (U. Bologna); contact Prof Silvia Ferrara (s.ferrara@unibo.it).",
+  "viewer_note": "Models render via the Nexus/3DHOP web viewer on each inscribe_page; the .nxz URL is the raw mesh stream consumed by that viewer.",
+  "model_count": 29,
+  "models": [
+    {
+      "inscribe_page": "https://www.inscribercproject.com/Clay_bar_KN_Hg_01.php",
+      "object_type": "clay bar",
+      "site_code": "KN",
+      "identification": "Hg 01",
+      "cms_ref": null,
+      "nexus_model": "https://www.inscribercproject.com/models/P-N_1303.nxz",
+      "chic_record_matches": [
+        "CHIC_048"
+      ]
+    },
+    {
+      "inscribe_page": "https://www.inscribercproject.com/Clay_bar_KN_Hh_%2804%29_03.php",
+      "object_type": "clay bar",
+      "site_code": "KN",
+      "identification": "Hh (04) 03",
+      "cms_ref": null,
+      "nexus_model": "https://www.inscribercproject.com/models/P-N_1287.nxz",
+      "chic_record_matches": [
+        "CHIC_058"
+      ]
+    },
+    {
+      "inscribe_page": "https://www.inscribercproject.com/Clay_bar_KN_Hh_%2808%29_02.php",
+      "object_type": "clay bar",
+      "site_code": "KN",
+      "identification": "Hh (08) 02",
+      "cms_ref": null,
+      "nexus_model": "https://www.inscribercproject.com/models/P-N_1292.nxz",
+      "chic_record_matches": [
+        "CHIC_066"
+      ]
+    },
+    {
+      "inscribe_page": "https://www.inscribercproject.com/Clay_bar_MA_M_Hf_%2801%29_01.php",
+      "object_type": "clay bar",
+      "site_code": "MA/M",
+      "identification": "Hf (01) 01",
+      "cms_ref": null,
+      "nexus_model": "https://www.inscribercproject.com/models/P-N_1680.nxz",
+      "chic_record_matches": [
+        "CHIC_085"
+      ]
+    },
+    {
+      "inscribe_page": "https://www.inscribercproject.com/Clay_bar_MA_M_Hf_%2804%29_01.php",
+      "object_type": "clay bar",
+      "site_code": "MA/M",
+      "identification": "Hf (04) 01",
+      "cms_ref": null,
+      "nexus_model": "https://www.inscribercproject.com/models/P-N_1676.nxz",
+      "chic_record_matches": [
+        "CHIC_089"
+      ]
+    },
+    {
+      "inscribe_page": "https://www.inscribercproject.com/Clay_nodule_KN_Ha_%2803%29_01.php",
+      "object_type": "clay nodule",
+      "site_code": "KN",
+      "identification": "Ha (03) 01",
+      "cms_ref": null,
+      "nexus_model": "https://www.inscribercproject.com/models/S-T_170.nxz",
+      "chic_record_matches": [
+        "CHIC_016"
+      ]
+    },
+    {
+      "inscribe_page": "https://www.inscribercproject.com/Clay_nodule_MA_M_I_%281_1%29_02.php",
+      "object_type": "clay nodule",
+      "site_code": "MA/M",
+      "identification": "I (1/1) 02",
+      "cms_ref": null,
+      "nexus_model": "https://www.inscribercproject.com/models/S-T_1053.nxz",
+      "chic_record_matches": [
+        "CHIC_127"
+      ]
+    },
+    {
+      "inscribe_page": "https://www.inscribercproject.com/Clay_tablet_KN_Hi_01.php",
+      "object_type": "clay tablet",
+      "site_code": "KN",
+      "identification": "Hi 01",
+      "cms_ref": null,
+      "nexus_model": "https://www.inscribercproject.com/models/P-N_1268.nxz",
+      "chic_record_matches": [
+        "CHIC_068"
+      ]
+    },
+    {
+      "inscribe_page": "https://www.inscribercproject.com/Clay_tablet_PH_Hi_01.php",
+      "object_type": "clay tablet",
+      "site_code": "PH",
+      "identification": "Hi 01",
+      "cms_ref": null,
+      "nexus_model": "https://www.inscribercproject.com/models/P-N_1.nxz",
+      "chic_record_matches": [
+        "CHIC_122"
+      ]
+    },
+    {
+      "inscribe_page": "https://www.inscribercproject.com/Clay_vessel_MA_M_Yb_01.php",
+      "object_type": "clay vessel",
+      "site_code": "MA/M",
+      "identification": "Yb 01",
+      "cms_ref": null,
+      "nexus_model": "https://www.inscribercproject.com/models/P_18382.nxz",
+      "chic_record_matches": [
+        "CHIC_316",
+        "CHIC_323",
+        "CHIC_325",
+        "CHIC_329"
+      ]
+    },
+    {
+      "inscribe_page": "https://www.inscribercproject.com/Clay_vessel_MA_N_Yb_02.php",
+      "object_type": "clay vessel",
+      "site_code": "MA/N",
+      "identification": "Yb 02",
+      "cms_ref": null,
+      "nexus_model": "https://www.inscribercproject.com/models/P_11149.nxz",
+      "chic_record_matches": [
+        "CHIC_317",
+        "CHIC_324",
+        "CHIC_326",
+        "CHIC_330"
+      ]
+    },
+    {
+      "inscribe_page": "https://www.inscribercproject.com/Seal_ADROMILI_S_%284_4%29_01_%28CMS_II%2C2_256%29.php",
+      "object_type": "seal",
+      "site_code": "ADROMILI",
+      "identification": "S (4/4) 01",
+      "cms_ref": "CMS II,2 256",
+      "nexus_model": "https://www.inscribercproject.com/models/S-K_1694.nxz",
+      "chic_record_matches": [
+        "CHIC_293"
+      ]
+    },
+    {
+      "inscribe_page": "https://www.inscribercproject.com/Seal_ARKH_S_%282_14%29_01_%28CMS_II%2C1_391%29.php",
+      "object_type": "seal",
+      "site_code": "ARKH",
+      "identification": "S (2 14) 01",
+      "cms_ref": "CMS II,1 391",
+      "nexus_model": "https://www.inscribercproject.com/models/S-K_2260.nxz",
+      "chic_record_matches": []
+    },
+    {
+      "inscribe_page": "https://www.inscribercproject.com/Seal_ARKH_S_%282_2%29_01_%28CMS_II%2C1_394%29.php",
+      "object_type": "seal",
+      "site_code": "ARKH",
+      "identification": "S (2/2) 01",
+      "cms_ref": "CMS II,1 394",
+      "nexus_model": "https://www.inscribercproject.com/models/S-K_2245.nxz",
+      "chic_record_matches": [
+        "CHIC_202"
+      ]
+    },
+    {
+      "inscribe_page": "https://www.inscribercproject.com/Seal_ARKH_S_%283_3%29_02_%28CMS_II%2C1_393%29.php",
+      "object_type": "seal",
+      "site_code": "ARKH",
+      "identification": "S (3/3) 02",
+      "cms_ref": "CMS II,1 393",
+      "nexus_model": "https://www.inscribercproject.com/models/S-K_2266.nxz",
+      "chic_record_matches": []
+    },
+    {
+      "inscribe_page": "https://www.inscribercproject.com/Seal_CMS_II%2C1_064.php",
+      "object_type": "seal",
+      "site_code": null,
+      "identification": "CMS II,1 064",
+      "cms_ref": null,
+      "nexus_model": "https://www.inscribercproject.com/models/S-K_492.nxz",
+      "chic_record_matches": []
+    },
+    {
+      "inscribe_page": "https://www.inscribercproject.com/Seal_CMS_II%2C2_221.php",
+      "object_type": "seal",
+      "site_code": null,
+      "identification": "CMS II,2 221",
+      "cms_ref": null,
+      "nexus_model": "https://www.inscribercproject.com/models/S-K_1558.nxz",
+      "chic_record_matches": []
+    },
+    {
+      "inscribe_page": "https://www.inscribercproject.com/Seal_CR_S_%281_1%29_01_%28CMS_III_103%29.php",
+      "object_type": "seal",
+      "site_code": "CR",
+      "identification": "S (1/1) 01",
+      "cms_ref": "CMS III 103",
+      "nexus_model": "https://www.inscribercproject.com/models/S-G_3454.nxz",
+      "chic_record_matches": [
+        "CHIC_180",
+        "CHIC_194",
+        "CHIC_201",
+        "CHIC_279"
+      ]
+    },
+    {
+      "inscribe_page": "https://www.inscribercproject.com/Seal_CR_S_%283_4%29_01_%28CMS_II%2C2_315%29.php",
+      "object_type": "seal",
+      "site_code": "CR",
+      "identification": "S (3/4) 01",
+      "cms_ref": "CMS II,2 315",
+      "nexus_model": "https://www.inscribercproject.com/models/S-K_1269.nxz",
+      "chic_record_matches": [
+        "CHIC_260",
+        "CHIC_287",
+        "CHIC_291"
+      ]
+    },
+    {
+      "inscribe_page": "https://www.inscribercproject.com/Seal_CR_S_%284_4%29_02_%28CMS_II%2C2_316%29.php",
+      "object_type": "seal",
+      "site_code": "CR",
+      "identification": "S (4/4) 02",
+      "cms_ref": "CMS II,2 316",
+      "nexus_model": "https://www.inscribercproject.com/models/S-K_1537.nxz",
+      "chic_record_matches": [
+        "CHIC_295"
+      ]
+    },
+    {
+      "inscribe_page": "https://www.inscribercproject.com/Seal_MA_M_S_%281_1%29_01.php",
+      "object_type": "seal",
+      "site_code": "MA/M",
+      "identification": "S (1/1) 01",
+      "cms_ref": null,
+      "nexus_model": "https://www.inscribercproject.com/models/S-K_2390.nxz",
+      "chic_record_matches": [
+        "CHIC_187",
+        "CHIC_188",
+        "CHIC_197",
+        "CHIC_199"
+      ]
+    },
+    {
+      "inscribe_page": "https://www.inscribercproject.com/Seal_MA_N_S_%282_2%29_01_%28CMS_II%2C1_420%29.php",
+      "object_type": "seal",
+      "site_code": "MA/N",
+      "identification": "S (2/2) 01",
+      "cms_ref": "CMS II,1 420",
+      "nexus_model": "https://www.inscribercproject.com/models/S-K_1442.nxz",
+      "chic_record_matches": [
+        "CHIC_207"
+      ]
+    },
+    {
+      "inscribe_page": "https://www.inscribercproject.com/Seal_MA_S_%284_4%29_01_%28CMS_III_234%29.php",
+      "object_type": "seal",
+      "site_code": "MA",
+      "identification": "S (4/4) 01",
+      "cms_ref": "CMS III 234",
+      "nexus_model": "https://www.inscribercproject.com/models/S-K_3325.nxz",
+      "chic_record_matches": [
+        "CHIC_306"
+      ]
+    },
+    {
+      "inscribe_page": "https://www.inscribercproject.com/Seal_MA_V_S_%281_3%29_01_%28CMS_II%2C2_078%29.php",
+      "object_type": "seal",
+      "site_code": "MA/V",
+      "identification": "S (1/3) 01",
+      "cms_ref": "CMS II,2 078",
+      "nexus_model": "https://www.inscribercproject.com/models/S-K_1304.nxz",
+      "chic_record_matches": [
+        "CHIC_228",
+        "CHIC_231",
+        "CHIC_236"
+      ]
+    },
+    {
+      "inscribe_page": "https://www.inscribercproject.com/Seal_MA_V_S_%283_4%29_01.php",
+      "object_type": "seal",
+      "site_code": "MA/V",
+      "identification": "S (3/4) 01",
+      "cms_ref": null,
+      "nexus_model": "https://www.inscribercproject.com/models/S-K_2184.nxz",
+      "chic_record_matches": [
+        "CHIC_286",
+        "CHIC_288"
+      ]
+    },
+    {
+      "inscribe_page": "https://www.inscribercproject.com/Seal_MONI_OD._S_%282_6%29_01.php",
+      "object_type": "seal",
+      "site_code": "MONI/OD.",
+      "identification": "S (2/6) 01",
+      "cms_ref": null,
+      "nexus_model": "https://www.inscribercproject.com/models/S-K_2850.nxz",
+      "chic_record_matches": [
+        "CHIC_313"
+      ]
+    },
+    {
+      "inscribe_page": "https://www.inscribercproject.com/Seal_PYR_S_%284_4%29_01.php",
+      "object_type": "seal",
+      "site_code": "PYR",
+      "identification": "S (4/4) 01",
+      "cms_ref": null,
+      "nexus_model": "https://www.inscribercproject.com/models/S-K_2595.nxz",
+      "chic_record_matches": [
+        "CHIC_309"
+      ]
+    },
+    {
+      "inscribe_page": "https://www.inscribercproject.com/Seal_VRY_S_%284_4%29_01.php",
+      "object_type": "seal",
+      "site_code": "VRY",
+      "identification": "S (4/4) 01",
+      "cms_ref": null,
+      "nexus_model": "https://www.inscribercproject.com/models/VRY_S_4-4_01.nxz",
+      "chic_record_matches": []
+    },
+    {
+      "inscribe_page": "https://www.inscribercproject.com/Stone_receptacle_MA_V_Ya_01.php",
+      "object_type": "stone receptacle",
+      "site_code": "MA/V",
+      "identification": "Ya 01",
+      "cms_ref": null,
+      "nexus_model": "https://www.inscribercproject.com/models/L-E_415.nxz",
+      "chic_record_matches": [
+        "CHIC_328"
+      ]
+    }
+  ]
+}

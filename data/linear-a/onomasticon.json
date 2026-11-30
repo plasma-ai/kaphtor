@@ -364,16 +364,12 @@
       "affiliation_confidence": "CANDIDATE",
       "affiliation_evidence": "lexicon_reading",
       "contact_ref": null,
-      "lexicon_ref": "SA-RU",
+      "lexicon_ref": "SA-RU (HT94b, HT123+124a)",
       "reading": "šarru",
-      "meaning": "king, prince (administrative title/category)",
-      "frequency": 6,
+      "meaning": "king, official (title of an account-holder)",
+      "frequency": 2,
       "attestations": [
-        "HT86a",
-        "HT86b",
         "HT94b",
-        "HT95a",
-        "HT95b",
         "HT123+124a"
       ],
       "sites": [
@@ -381,34 +377,15 @@
       ],
       "cross_site": false,
       "genre_supports": {
-        "Tablet": 6
+        "Tablet": 2
       },
       "position_summary": {
         "follows": {
-          "numeral": 5,
-          "ideogram": 1
+          "numeral": 2
         },
         "heads_document": 0
       },
       "co_occurring_known": [
-        {
-          "word": "A-KA-RU",
-          "reading": "Agaru",
-          "meaning": "field, estate (heading)",
-          "category": "administrative"
-        },
-        {
-          "word": "KU-NI-SU",
-          "reading": "kunīšu",
-          "meaning": "emmer (Akkadian loan)",
-          "category": "vocabulary"
-        },
-        {
-          "word": "A-DU",
-          "reading": "adû",
-          "meaning": "work assignment; the ration allotted to it (heading of personnel and ration lists)",
-          "category": "administrative"
-        },
         {
           "word": "KI-RO",
           "reading": "kilʾu",
@@ -6728,7 +6705,7 @@
         {
           "word": "SA-RU",
           "reading": "šarru",
-          "meaning": "king, prince (administrative title/category)",
+          "meaning": "king, official (title of an account-holder)",
           "category": "title"
         }
       ],

@@ -29,6 +29,6 @@ updated: 2026-11-11T23:39:03Z
 |---|---|---|---|
 | [[wiki/names/semitic/names/SA_RA2\|SA-RA₂]] | šarra | queen/princess; by metonymy the queen's or royal establishment (recipient/institutional heading) | 20 |
 | [[wiki/names/semitic/names/SA_RO\|SA-RO]] | šarr | king; the king's account (heading and recipient) | 4 |
-| [[wiki/names/semitic/names/SA_RU\|SA-RU]] | šarru | king, prince (administrative title/category) | 6 |
+| [[wiki/names/semitic/names/SA_RU\|SA-RU]] | šarru | king, official (title of an account-holder) | 2 |
 
 <!-- END kaphtor:record -->
