@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "corpus_id": "amarna-cuneiform-egyptian",
+  "license": "CC BY-SA 3.0",
+  "policy": {
+    "merge_into_linear_a": false,
+    "promotion_allowed": false,
+    "scope": "Cuneiform-vocalized Late Bronze Age Egyptian slice derived from data/share-alike/oracc-levant/ (ORACC aemw/amarna & aemw/myamarna, CC BY-SA 3.0): 16 deduplicated egy-020 tokens + complete 1,552-token EA 014 gift inventory with line labels and token refs. Isolated comparative reference; never merged into Linear A data."
+  },
+  "records": 1568,
+  "summary": {
+    "amarna_egy_tagged_tokens": 16,
+    "unique_egyptian_lemmas": 8,
+    "ea014_tokens": 1552,
+    "ea014_unlemmatized_tokens": 406,
+    "source_projects": [
+      "aemw/amarna",
+      "aemw/myamarna"
+    ],
+    "ea014_canonical_id": "P271097"
+  },
+  "files": {
+    "amarna_egy_tagged_tokens.jsonl": {
+      "sha256": "aa1c6144b06e3811d703eddf8c522b8c014eedcadad854ffb1466416f63ceb34",
+      "bytes": 5552,
+      "records": 16
+    },
+    "ea014_tokens.jsonl": {
+      "sha256": "98dc710086235f76eed2d1ffc8175e6b8355b139cc9d38c7b8bdaa2a693a3609",
+      "bytes": 366779,
+      "records": 1552
+    }
+  },
+  "works": {
+    "ORACC aemw/amarna & aemw/myamarna": "ORACC aemw/amarna and aemw/myamarna (Amarna Letters, edition by Jacob Lauinger and Tyler Yoder on transliterations by Shlomo Izre'el), derived from data/share-alike/oracc-levant/, CC BY-SA 3.0."
+  }
+}

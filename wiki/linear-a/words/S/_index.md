@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/S
 desc: "Words whose first sign begins with S."
 created: 2026-10-24T16:17:50Z
-updated: 2026-11-30T14:49:44Z
+updated: 2026-12-02T12:57:44Z
 ---
 
 # wiki/linear-a/words/S
@@ -115,7 +115,7 @@ updated: 2026-11-30T14:49:44Z
 
 [[wiki/linear-a/words/S/SI_KA|SI_KA]]: šikā: office of the steward or prefect (√s-k-n). Lexicon, CANDIDATE (tier 2).
 
-[[wiki/linear-a/words/S/SI_KA_IOZa6|SI_KA_IOZa6]]: šiqā: Who Gives Drink (proposed second member of a divine epithet; participial/verbal noun of √š-q-y). Lexicon, CANDIDATE (tier 2).
+[[wiki/linear-a/words/S/SI_KA_IOZa6|SI_KA_IOZa6]]: šiqā: libation, drink (genitive second member of ṯudī-šiqā 'Breast of Libation', √š-q-y). Lexicon, CANDIDATE (tier 2).
 
 [[wiki/linear-a/words/S/SI_KI_NE|SI_KI_NE]]: Sikinet: stewardess, female administrator. Lexicon, CANDIDATE (tier 2).
 

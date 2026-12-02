@@ -12,7 +12,7 @@ confidence_score: 0.55
 reading: "šikā"
 attestations: ["HTWa1014", "HTWa1015", "HTWa1016", "HTWa1017", "HTWa1018", "HTWa1028"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-02T12:57:44Z
 ---
 
 # SI-KA
@@ -77,6 +77,6 @@ di Mino
 | [[wiki/linear-a/inscriptions/HT/HTWa/HTWa1017\|HTWa1017]] | šikā | office of the steward or prefect (√s-k-n) | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HTWa/HTWa1018\|HTWa1018]] | šikā | office of the steward or prefect (√s-k-n) | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HTWa/HTWa1028\|HTWa1028]] | šikā | office of the steward or prefect (√s-k-n) | CANDIDATE |
-| [[wiki/linear-a/inscriptions/IO/IOZa/IOZa6\|IOZa6]] | šiqā | Who Gives Drink (second member of a divine epithet) | CANDIDATE |
+| [[wiki/linear-a/inscriptions/IO/IOZa/IOZa6\|IOZa6]] | šiqā | Libation (second member of a divine epithet) | CANDIDATE |
 
 <!-- END kaphtor:record -->

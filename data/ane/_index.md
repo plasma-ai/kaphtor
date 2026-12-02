@@ -1,10 +1,10 @@
 ---
 name: data/ane
 title: Ancient Near East data
-desc: "Open-licence and public-domain ANE & Aegean datasets: Akkadian literary glossary, Anatolian Hieroglyphs, IE-CoR & Molina–Uvarova Anatolian lexica, HMSI monuments, TLHdig 0.4 & Sturtevant 1936, LuwianSiteAtlas, ERC PALaC, CMS CHIC seals, DIANA I–II, PNM v6, ProM, Gauthier DNG, Kassite concordances, Pleiades, Ugarit, ELiSiR, IG XV 1, Cypro-Minoan, I.Sicily, Palmyra, and Hatra."
+desc: "Open-licence and public-domain ANE & Aegean datasets: Akkadian, Anatolian/Egyptian hieroglyphs (Unikemet 18.0.0, JSesh), HPDB hieratic, Kilani group writing, DRAT ritual texts, ORAEC Coptic etymologies, Egyptology databases, IE-CoR, HMSI, TLHdig 0.4, Sturtevant, LuwianSiteAtlas, PALaC, CMS CHIC, DIANA I–II, PNM v6, ProM, Gauthier, Kassite, Pleiades, Ugarit, ELiSiR, IG XV 1, Cypro-Minoan, I.Sicily, Palmyra, and Hatra."
 tags: [data, ane]
 created: 2026-10-22T18:14:10Z
-updated: 2026-11-30T18:12:09Z
+updated: 2026-12-01T18:28:41Z
 ---
 
 # Ancient Near East data
@@ -17,7 +17,7 @@ updated: 2026-11-30T18:12:09Z
 
 [[data/ane/akkadian_literary.jsonl|akkadian_literary.jsonl]]: The Akkadian literary glossary (vocabulary and proper nouns), from ORACC CAMS/GKAB, CC0 1.0.
 
-[[data/ane/anatolian-hieroglyphs/_index|anatolian-hieroglyphs/]]: Complete 583-sign Unicode 18.0.0 Anatolian (Luwian) Hieroglyphs signary (U+14400–U+14646) with Laroche/Hawkins/Herbordt A-numbers, thematic categories, UCD syllabic/logosyllabic/logographic annotations, pieoffice-js aliases, and LuwianType macro cross-references; CC BY 4.0.
+[[data/ane/anatolian-hieroglyphs/_index|anatolian-hieroglyphs/]]: Complete 583-sign Unicode 18.0.0 Anatolian (Luwian) Hieroglyphs signary (U+14400–U+14646) with visual annotations (583/583), Unicode N4282 cross-refs (96), filtered ACLT2 HLuw attestations (240), HPM 2012 mappings (282), and open Luwian/Hittite lexical readings across all 583 signs; CC BY 4.0.
 
 [[data/ane/anatolian-lexica/_index|anatolian-lexica/]]: Open CC BY 4.0 comparative Anatolian lexical datasets: IE-CoR v1.1 core vocabulary (79 Luvian and 137 Hittite forms with cognate sets and loan flags) and Molina & Uvarova (2026) Emotion Vocabulary in Anatolian Languages (72 etymological entries across Luwian, Hittite, Palaic, Lydian, Lycian A/B, and Carian); CC BY 4.0.
 
@@ -29,11 +29,19 @@ updated: 2026-11-30T18:12:09Z
 
 [[data/ane/diana2-taymanitic/_index|diana2-taymanitic/]]: The 556 headwords of Al-Jallad's Dictionary of the Inscriptions of Ancient North Arabia II (Taymanitic), the dictionary, toponyms, group names and onomasticon, each with its gloss, compared forms, attestations and printed page, CC BY-NC 4.0.
 
+[[data/ane/drat-ritual-alchemical/_index|drat-ritual-alchemical/]]: 1,362 ritual, medical-magical, and alchemical recipes across 440 Hieratic, Demotic, Coptic, and Greek manuscripts from Olivier Dufault's DRAT v1 (Zenodo 5967736); CC BY 4.0.
+
+[[data/ane/egyptian-hieroglyphs/_index|egyptian-hieroglyphs/]]: Complete 5,067-sign Unicode 18.0.0 Egyptian Hieroglyphs database (UAX #57 Unikemet, U+13000–U+143FF) with Gardiner/JSesh/Hieroglyphica/IFAO catalog indices, 4,395 visual descriptions, functional classifier roles, and 4,218 Gardiner phonetic values; CC BY 4.0 / Unicode License v3.
+
+[[data/ane/egyptology-databases/_index|egyptology-databases/]]: 209 catalogued digital Egyptological databases, corpora, sign lists, and lexical datasets compiled by Alexander Ilin-Tomich and Tobias Konrad (Zenodo doi:10.5281/zenodo.10691757); CC0 1.0.
+
 [[data/ane/elisir-eblaite/_index|elisir-eblaite/]]: The 37 published entries of Erica Scarpa's ELiSiR, a linked-data lexicon of Eblaite, each with its forms, senses and editorial note, CC BY 4.0.
 
 [[data/ane/gauthier-dng/_index|gauthier-dng/]]: 7,443 entries, cross-references and addenda of Gauthier's Dictionnaire des noms géographiques, t. 1–6 (1925–1929), read from the scans' OCR text layer as a page finder, public domain.
 
 [[data/ane/hatra-marcato/_index|hatra-marcato/]]: The 407 entries of Enrico Marcato's catalogue of personal names in the Aramaic inscriptions of Hatra (376 names, 31 incomplete), each with his translation, other readings, analysis, inscription numbers and printed page, CC BY 4.0.
+
+[[data/ane/hieratic-palaeography/_index|hieratic-palaeography/]]: 2,065 Egyptian hieratic sign entries and 937 Möller–Gardiner–Unicode–JSesh–IFAO–Thot Sign List concordance rows from the University of Tsukuba Hieratische Paläographie DB (zero images); CC BY 4.0.
 
 [[data/ane/hittite-monuments/_index|hittite-monuments/]]: Georeferenced index of 163 Hittite and Neo-Hittite stone monuments (122 Luwian-inscribed) from Tayfun Bilgin's Hittite Monuments Site Index (Zenodo 10.5281/zenodo.7755994), with period, monument type, languages, coordinates, museum, and site links; CC BY 4.0.
 
@@ -43,9 +51,15 @@ updated: 2026-11-30T18:12:09Z
 
 [[data/ane/isicily-semitic/_index|isicily-semitic/]]: The 73 inscriptions of I.Sicily whose language is Punic, Phoenician or Hebrew, with findspot, object, date and the edition where the source gives one, CC BY 4.0.
 
+[[data/ane/jsesh-sign-descriptions/_index|jsesh-sign-descriptions/]]: 6,800 Egyptian hieroglyph sign descriptions parsed from Serge Rosmorduc's JSesh signs_description.xml (1,667 with phonetic/ideographic values, 6,686 with visual tags, 2,797 with variant links); CC BY 4.0.
+
 [[data/ane/kassite-concordances/_index|kassite-concordances/]]: 9,621 entries of the name indexes in seven volumes of Kassite-period and kudurru texts (Clay, Hinke, Radau, King, 1906–1912), as OCR leads to the printed page, public domain.
 
+[[data/ane/kilani-group-writing/_index|kilani-group-writing/]]: 101 dated Egyptian group-writing vocalized attestations (56 with Semitic cognates, 101 with Coptic/IPA), 63 syllabic groups, and 125 word-index entries from Marwan Kilani (2019); CC BY 4.0.
+
 [[data/ane/luwian-site-atlas/_index|luwian-site-atlas/]]: Georeferenced catalogue of 483 Middle and Late Bronze Age Western Anatolian archaeological sites across 25 Turkish provinces from LuwianSiteAtlas (Zenodo 10.5281/zenodo.17128262), with coordinates, bibliography, and GeoNames/Luwian Studies URLs; CC BY 4.0.
+
+[[data/ane/oraec-coptic-etymologies/_index|oraec-coptic-etymologies/]]: 2,177 public-domain concordance rows linking Coptic Dictionary Online lemma IDs to ORAEC/TLA Earlier Egyptian (1,695) and TLA Demotic (1,827) lemma IDs; CC0 1.0.
 
 [[data/ane/palac-anatolian-contact/_index|palac-anatolian-contact/]]: ERC PALaC (Pre-Classical Anatolian Languages in Contact) comparative working dataset: 10,230 structured contact-etymology and evaluation rows across 40 topical sections (Anatolian, Greek, Semitic, Hurrian, Hattic, Etruscan, Egyptian; Zenodo 10.5281/zenodo.2602874); CC BY 4.0.
 

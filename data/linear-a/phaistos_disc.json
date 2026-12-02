@@ -24,7 +24,7 @@
       "status": "CONVENTIONAL_VIEW_RETAINED",
       "challenge": "Revesz 2022 (Mediterranean Archaeology and Archaeometry 22.1, pp. 79-96) argues experimental evidence for a left-to-right reading direction",
       "assessment": "Claimant challenge from the Finno-Ugric decipherment program; the rim-to-center right-to-left convention rests on sign overprinting/crowding stratigraphy and is retained. Any reading produced by this layer would invert under his ordering—flag if a future translation attempt becomes direction-sensitive.",
-      "source": "sources/computational-decipherment/braovic-2024 (Thera-Knossos-Minos-Paper repo), reference list",
+      "source": "sources/computational-decipherment/braovic-2024, reference list",
       "recorded": "2026-07-15"
     },
     "total_signs": 45,
@@ -56,7 +56,7 @@
         "method": "Normalized Weighted Sign Position histograms + multivariate segmentation trees (same statistical-epigraphy toolkit as his Indus work with Wells)",
         "status": "METHODS_EVALUABLE_READINGS_UNVERIFIED",
         "verdict_basis": "The mixed logo-syllabic structural conclusion converges with this layer's working model independently of his readings; the 45-sign/241-occurrence corpus is power-starved for his confidence claims. Volume print-only, acquisition queued—readings never cited as evidence without passing this skill's gates.",
-        "citations": "Fuls 2019 (ISBN 9783748259190); sources/fuls/INDEX.md (Thera-Knossos-Minos-Paper repo)"
+        "citations": "Fuls 2019 (ISBN 9783748259190); sources/fuls/INDEX.md"
       },
       {
         "claimant": "Reczko, Wolfgang (2009)",
@@ -64,7 +64,7 @@
         "method": "Structural analysis of box counts/groupings against Saros-cycle eclipse tables computed for the Phaistos coordinates",
         "status": "STRUCTURAL_CLAIM_NOT_A_READING",
         "verdict_basis": "No sign values proposed, so nothing competes with this layer's phonetic work; the structural claim rests on numerological fit between ~30 boxes/side and eclipse counts, with no control corpus and no stated false-positive rate. Useful as a dated peer-reviewed witness that the structure-only research line exists; the −1377 date is not evidence for the disk's manufacture date.",
-        "citations": "Reczko 2009, Archaeol Anthropol Sci 1:241–245, doi:10.1007/s12520-009-0015-2 (Gold OA; erratum doi:10.1007/s12520-009-0020-5); sources/reczko/ (Thera-Knossos-Minos-Paper repo)"
+        "citations": "Reczko 2009, Archaeol Anthropol Sci 1:241–245, doi:10.1007/s12520-009-0015-2 (Gold OA; erratum doi:10.1007/s12520-009-0020-5); sources/reczko/"
       }
     ],
     "translation_attempt": {
@@ -88,10 +88,32 @@
       }
     },
     "sources": {
-      "Davis 2026": "Davis, Brent. The Undeciphered Aegean Scripts: Linguistic Investigations into the Languages They Encode. Cambridge University Press, 2026 (src_057). Used here: Disc date, p. 22; Table 8.2 and n. 802, p. 318; ch. 8 syllabotactic test.",
-      "Duhoux 1983": "Duhoux, Yves. Les langues du linéaire A et du disque de Phaestos. Minos 18 (1983): 33–68; 34 n. 2 (src_366).",
-      "Meissner & Salgarella 2024": "Meissner, Torsten, and Ester Salgarella. The Relationship between Cretan Hieroglyphic and the Other Cretan Scripts, ch. 7 in Civitillo, Ferrara & Meissner (eds.), Cretan Hieroglyphic, Cambridge University Press 2024; 142, 144–146, Table 7.1 (src_135).",
-      "Montecchi et al. 2024": "Montecchi, Barbara, Maria Streccioni and Silvia Ferrara. A Linear A Offspring or a Multi-source Creation? Some Remarks on the Origin of the Phaistos Disk and the Arkalochori Axe. Pasiphae 18 (2024); 275, 277–280 (src_337)."
+      "Davis 2026": "Davis, Brent. The Undeciphered Aegean Scripts: Linguistic Investigations into the Languages They Encode. Cambridge University Press, 2026. Used here: Disc date, p. 22; Table 8.2 and n. 802, p. 318; ch. 8 syllabotactic test.",
+      "Duhoux 1983": "Duhoux, Yves. Les langues du linéaire A et du disque de Phaestos. Minos 18 (1983): 33–68; 34 n. 2.",
+      "Meissner & Salgarella 2024": "Meissner, Torsten, and Ester Salgarella. The Relationship between Cretan Hieroglyphic and the Other Cretan Scripts, ch. 7 in Civitillo, Ferrara & Meissner (eds.), Cretan Hieroglyphic, Cambridge University Press 2024; 142, 144–146, Table 7.1.",
+      "Montecchi et al. 2024": "Montecchi, Barbara, Maria Streccioni and Silvia Ferrara. A Linear A Offspring or a Multi-source Creation? Some Remarks on the Origin of the Phaistos Disk and the Arkalochori Axe. Pasiphae 18 (2024); 275, 277–280."
+    },
+    "acrophonic_connections_audit": {
+      "date": "2026-11-30",
+      "revision": "v2-symmetric-lexical-review",
+      "source_report": "artifacts/hieroglyph-comparative-system/dossiers/PD_SYSTEMATIC_STAGES_0_TO_3_2026_11_30.md",
+      "epistemic_status": "OBSERVED_SIGN_WORD_ACROPHONIC_CONNECTIONS",
+      "global_verdict": "Under symmetric grading across local SED/DULAT/Egyptian/Hittite lexica, Semitic + Middle Egyptian sign/word connections outnumber Hittite on both CH (4/4 unambiguous pictographic CH bridge signs + 5 motif-contingent) and PD (5/9 clear Adopted signs in Semitic + 2/9 exact CV in Middle Egyptian mꜣj/mꜣt and bjt, vs. 4/9 Hittite). Caveat: broader synonym lookup inflates baseline hit rates, and pure acrophonic grids still fail text-level controls on the Disc against inherited Aegean values. PD45=ra₂ (*riw-/*rVhVṭ-) is excluded from credit because project AB76 value is /la/."
+    },
+    "k1_k4_speculative_audit": {
+      "updated": "2026-12-01",
+      "source": "AEG-K1-K4 (2026-12-01)",
+      "firewall": "STRICTLY_EXPLORATORY (N2=53 statistical-power wall; K3 Part 3B clean NULL across all 36 cells)",
+      "annotated_signs": [
+        "PD06",
+        "PD12",
+        "PD13",
+        "PD18",
+        "PD26",
+        "PD27",
+        "PD33",
+        "PD40"
+      ]
     }
   },
   "signs": {
@@ -188,7 +210,14 @@
         "ch_intermediary": null,
         "bridge_confidence": "UNRESOLVABLE",
         "bridge_basis": "LA has MULIER logogram but no syllabic value from female-figure sign. No CH chain.",
-        "alternative_readings": []
+        "alternative_readings": [
+          {
+            "source": "AEG-K1-K4 (2026-12-01)",
+            "value": "si / pa",
+            "status": "EXPLORATORY_SPECULATIVE",
+            "basis": "K1 Semitic *šitt- / bʿlt 'lady'; K3 Linear_A picked si (11/15 & 7/15) inside Hybrid pool; K4 pa net=+0.5 (K3 clean NULL, N2=53 firewall)."
+          }
+        ]
       }
     },
     "07": {
@@ -209,6 +238,28 @@
             "basis": "Form similarity (vertical line crossed by horizontals)"
           }
         ]
+      },
+      "observed_acrophonic_connections": {
+        "la_value": "ti",
+        "pictograph_contingency": "COMPETING_REFERENT (dual-VLM consensus favors domed jar/container over breast/helmet; breast acrophony fails if jar referent holds)",
+        "connections": [
+          {
+            "language": "Hittite",
+            "word": "tita-",
+            "gloss": "breast",
+            "match_type": "exact_cv",
+            "status": "CONTINGENT_ON_BREAST_REFERENT",
+            "note": "Exact CV match to ti if PD07 depicts a breast; fails under domed jar (Hittite ḫarši-)."
+          },
+          {
+            "language": "Proto-Semitic",
+            "word": "*ṯady-",
+            "gloss": "breast",
+            "match_type": "consonant_onset",
+            "status": "CONTINGENT_ON_BREAST_REFERENT",
+            "note": "Dental onset match if PD07 depicts a breast; fails under domed jar (*karp-)."
+          }
+        ]
       }
     },
     "08": {
@@ -227,6 +278,22 @@
             "source": "Gordon",
             "value": "no",
             "basis": "Acrophonic from Sem. naʿl 'shoe/sandal'"
+          }
+        ]
+      },
+      "observed_acrophonic_connections": {
+        "la_value": "i",
+        "pictograph_contingency": "CONFIRMED_MODERATE (strapped hand / gauntlet)",
+        "connections": [
+          {
+            "language": "Proto-Semitic / NW Semitic",
+            "word": "*ʾid- ~ *yad-",
+            "gloss": "hand",
+            "source_ref": "SED:2046",
+            "match_type": "vowel_or_glide_onset",
+            "status": "OBSERVED_SIGN_WORD_CONNECTION",
+            "cross_script_parallel": "CH_038=ja (*yad- under legacy arm/hand motif)",
+            "note": "Matches *ʾid- variant for 'hand'; note PD08 positional distribution (0 initial, 4 final) conflicts with Linear A AB28 i."
           }
         ]
       }
@@ -255,7 +322,7 @@
         "la_value": "zu?",
         "ch_intermediary": null,
         "bridge_confidence": "EXPLORATORY-OPEN",
-        "bridge_basis": "PD 10 to AB 79, single source (Montecchi et al. 2024, 280).",
+        "bridge_basis": "PD 10 to AB 79, single source (Montecchi et al. 2024, 280). Anatolian *285 IACULUM, a javelin, reads zu?/zuwa.",
         "alternative_readings": []
       }
     },
@@ -283,8 +350,44 @@
         "la_value": "qe",
         "ch_intermediary": "CH_047",
         "bridge_confidence": "EXPLORATORY-ADOPTED",
-        "bridge_basis": "PD 12 / AB78 qe (Duhoux 1983, 34 n. 2; Younger in Meissner & Salgarella 2024, Table 7.1, 145, who doubt it; Montecchi et al. 2024, 275; Davis 2026, Table 8.2 trio 4, 318 n. 802). 17 occurrences, 13 of them after PD 02.",
-        "alternative_readings": []
+        "bridge_basis": "PD 12 / AB78 qe (Duhoux 1983, 34 n. 2; Younger in Meissner & Salgarella 2024, Table 7.1, 145, who doubt it; Montecchi et al. 2024, 275; Davis 2026, Table 8.2 trio 4, 318 n. 802). 17 occurrences, 13 of them after PD 02. Flag: 0/17 group-initial on the Disc (vs. 54% initial for LA QE, 0 LA -QE/-TE pairs, 1/3 Davis-13 hits); 13x after PD 02 (5x clause-medial, refuting Wackernagel), 4x word-final (0/19 co-occurrence with PD 02), 4/4 stem overlap with PD 35 (-te, p = 0.0001).",
+        "alternative_readings": [
+          {
+            "source": "AEG-K1-K4",
+            "value": "ka",
+            "status": "EXPLORATORY_RIVAL",
+            "basis": "2x4 matrix rival to Adopted qe/ke (2/2 vs 1/2 Davis bigrams; K4 dual-sensitivity tied; Semitic Ug. qlʿ 'shield')."
+          },
+          {
+            "source": "PD-STRUCT-2026-12-01",
+            "value": "se / ru / re",
+            "status": "EXPLORATORY_SYLLABOTACTIC",
+            "basis": "2-3/3 Davis-13 LA bigrams + low init (12-21%) / high fin (42-55%) profile matching PD 12."
+          }
+        ]
+      },
+      "observed_acrophonic_connections": {
+        "la_value": "qe / ka (velar competition)",
+        "pictograph_contingency": "CONFIRMED_CLEAR (round bossed shield)",
+        "connections": [
+          {
+            "language": "Ugaritic (NW Semitic)",
+            "word": "qlʿ",
+            "gloss": "shield; shield-bearer",
+            "source_ref": "DULAT 689–690 (ugaritic_lexicon.jsonl)",
+            "match_type": "consonant_onset_velar",
+            "status": "OBSERVED_SIGN_WORD_CONNECTION",
+            "note": "Direct Bronze Age NW Semitic word for 'shield' with velar/uvular onset matching AB78 qe / AB77 ka (symmetric grade to Hittite kurša-)."
+          },
+          {
+            "language": "Hittite",
+            "word": "kurša-",
+            "gloss": "shield / hunting-bag / fleece",
+            "match_type": "consonant_onset_velar",
+            "status": "OBSERVED_SIGN_WORD_CONNECTION",
+            "note": "Velar onset k- matches both AB78 qe and AB77 ka (and promoted CH_047=ka); vowel differs."
+          }
+        ]
       }
     },
     "13": {
@@ -298,7 +401,14 @@
         "ch_intermediary": null,
         "bridge_confidence": "UNRESOLVABLE",
         "bridge_basis": "No CH/LA 'club/mace' sign in the evolution map.",
-        "alternative_readings": []
+        "alternative_readings": [
+          {
+            "source": "AEG-K1-K4 (2026-12-01)",
+            "value": "a / mi",
+            "status": "EXPLORATORY_SPECULATIVE",
+            "basis": "K1 Semitic *ʾal- / Egyptian ꜣryt 'club/staff' -> a (K3 9/15 Det12); K4 unconstrained mi unlocks ma-i-mi (LA: ma-i-mi; K3 clean NULL)."
+          }
+        ]
       }
     },
     "14": {
@@ -368,7 +478,20 @@
         "ch_intermediary": null,
         "bridge_confidence": "UNRESOLVABLE",
         "bridge_basis": "No CH/LA 'boomerang/throw stick' sign.",
-        "alternative_readings": []
+        "alternative_readings": [
+          {
+            "source": "AEG-K1-K4",
+            "value": "ka / pa",
+            "status": "EXPLORATORY_SPECULATIVE",
+            "basis": "K1 Semitic *ḫarmaṯ- 'sickle' / Egyptian bḥnt 'knife'; K3 Linear_A picked ka (9/15 both parses); K4 pa net=+0.5 (K3 clean NULL)."
+          },
+          {
+            "source": "PD-STRUCT-2026-12-01",
+            "value": "ne / nu",
+            "status": "EXPLORATORY_SYLLABOTACTIC",
+            "basis": "4/4 Davis-14 LA bigram hits (TI-X, X-TI, X-TE, NA-X) with low LA initial rate (8-18%) matching PD 18 (0% init)."
+          }
+        ]
       }
     },
     "19": {
@@ -439,6 +562,20 @@
         "bridge_confidence": "EXPLORATORY-ADOPTED",
         "bridge_basis": "PD 23 / CH 062 / AB06 na (Younger in Meissner & Salgarella 2024, Table 7.1, 145, who doubt the CH link; Montecchi et al. 2024, 275, 280; Davis 2026, Table 8.2 trio 12, 318 n. 802).",
         "alternative_readings": []
+      },
+      "observed_acrophonic_connections": {
+        "la_value": "na",
+        "pictograph_contingency": "CONFIRMED_CLEAR (pillar / column / mallet)",
+        "connections": [
+          {
+            "language": "NW / South Semitic",
+            "word": "√n-ṣ-b (Heb. nᵉṣîb; Sabaic nṣb)",
+            "gloss": "pillar (Gen 19:26); memorial stone / stele",
+            "match_type": "consonant_onset",
+            "status": "OBSERVED_SIGN_WORD_CONNECTION",
+            "note": "Unprefixed n-initial noun from the same root as m-prefixed *maṣṣēb-at- 'pillar'."
+          }
+        ]
       }
     },
     "24": {
@@ -471,6 +608,12 @@
             "source": "Gordon",
             "value": "su",
             "basis": "Acrophonic from Heb. sefinā 'boat'."
+          },
+          {
+            "source": "PD-STRUCT-2026-12-01",
+            "value": "ma?",
+            "status": "EXPLORATORY_SYLLABOTACTIC",
+            "basis": "2/2 Davis-14 LA bigram hits (13 tokens: SA-MA 6x, NA-MA 7x vs. 0/2 for *86); exact positional complement to PD 29 ma (0/11 final vs. PD 25 0/7 initial)."
           }
         ]
       }
@@ -491,6 +634,18 @@
             "source": "Gordon",
             "value": "kr",
             "basis": "From Sem. karn- 'horn'; used as logographic abbreviation for 'town' (kr-ku)"
+          },
+          {
+            "source": "AEG-K1-K4",
+            "value": "sa / re",
+            "status": "EXPLORATORY_SPECULATIVE",
+            "basis": "K1 Semitic *špr 'horn' -> sa (net=+1.0); K4 unconstrained re unlocks ke-ku-re (LA: ke-ku-re; K3 clean NULL)."
+          },
+          {
+            "source": "PD-STRUCT-2026-12-01",
+            "value": "ro / ru / ri / nu",
+            "status": "EXPLORATORY_SYLLABOTACTIC",
+            "basis": "4/4 Davis-14 LA bigram hits (KU-X, X-QE, X-TE, X-NI); RO (init=6%, fin=84%) mirrors PD 26 (0% init, 50% fin) and yields LA KU-RO."
           }
         ]
       }
@@ -505,8 +660,15 @@
         "la_value": null,
         "ch_intermediary": null,
         "bridge_confidence": "UNRESOLVABLE",
-        "bridge_basis": "No CH/LA 'hide/skin' sign in evolution map. LA has oxhide ingot logogram but no syllabic value from hide.",
-        "alternative_readings": []
+        "bridge_basis": "No CH/LA 'hide/skin' sign in evolution map. LA has oxhide ingot logogram but no syllabic value from hide. True initial rate 5/15 (33.3%); geminated 27-27 in A17/A29 blocks bare-vowel i (0 V-V geminations in LA corpus; collides with PD 08 MA-I 5x).",
+        "alternative_readings": [
+          {
+            "source": "AEG-K1-K4",
+            "value": "mi",
+            "status": "REJECTED_BIGRAM",
+            "basis": "Convergent K2 Kober partner m (PD29=ma) + K1 Semitic *ma/išk- / Egyptian mskꜣ 'hide/skin' (#1 unlocked CV; 0 exact LA/Sem unlocks on 2 frames; K3 clean NULL). Fails unbiased LA bigram solver (2/7 hits; pa likewise 2/7)."
+          }
+        ]
       }
     },
     "28": {
@@ -535,6 +697,31 @@
         "bridge_confidence": "EXPLORATORY-ADOPTED",
         "bridge_basis": "PD 29 / LA *80 ma, a feline head in both (Davis 2026, Table 8.2 trio 11, 318 n. 802); Gordon's LIONESS = ma agrees. Flag: never group-final on the Disc.",
         "alternative_readings": []
+      },
+      "observed_acrophonic_connections": {
+        "la_value": "ma",
+        "pictograph_contingency": "CONFIRMED_CLEAR (cat / lion head)",
+        "connections": [
+          {
+            "language": "Middle Egyptian (loan-acrophony)",
+            "word": "mꜣj / mꜣt",
+            "gloss": "lion / lioness",
+            "source_ref": "EGY:236, EGY:244",
+            "match_type": "exact_cv",
+            "status": "RECURRING_CROSS_SCRIPT_LOAN",
+            "cross_script_parallel": "LA AB80=ma; CH_054=ma (contingent on feline-mask plate audit)",
+            "note": "Exact ma match (stronger vowel fit than mjw/mjwt 'cat', which gives mi); cf. Gordon 1966 LIONESS=ma."
+          },
+          {
+            "language": "Middle Egyptian (loan-acrophony)",
+            "word": "mjwt / mjw",
+            "gloss": "cat",
+            "source_ref": "EGY:235, EGY:1270",
+            "match_type": "consonant_onset",
+            "status": "RECURRING_CROSS_SCRIPT_LOAN",
+            "note": "Onset parallel (gives mi rather than exact ma)."
+          }
+        ]
       }
     },
     "30": {
@@ -569,6 +756,29 @@
             "basis": "Acrophonic from Ug./Syriac kudr- 'vulture/raptor'"
           }
         ]
+      },
+      "observed_acrophonic_connections": {
+        "la_value": "ku",
+        "pictograph_contingency": "CONFIRMED_CLEAR (flying eagle / raptor)",
+        "connections": [
+          {
+            "language": "Proto-Semitic",
+            "word": "*ɣVrVn- (Arab. ɣaran-, Akk. urinnu)",
+            "gloss": "eagle",
+            "source_ref": "SED:2207",
+            "match_type": "consonant_onset_velar_uvular",
+            "status": "OBSERVED_SIGN_WORD_CONNECTION",
+            "note": "Admitted by the same velar/fricative onset rule as Hittite ḫara(n)-; likely a shared Bronze Age Wanderwort across Semitic and Anatolian."
+          },
+          {
+            "language": "Hittite",
+            "word": "ḫara(n)-",
+            "gloss": "eagle",
+            "match_type": "consonant_onset_velar_laryngeal",
+            "status": "OBSERVED_SIGN_WORD_CONNECTION",
+            "note": "Velar/laryngeal ḫ- ~ k- onset match; probable Wanderwort parallel to PS *ɣVrVn-."
+          }
+        ]
       }
     },
     "32": {
@@ -596,7 +806,14 @@
         "ch_intermediary": null,
         "bridge_confidence": "UNRESOLVABLE",
         "bridge_basis": "No CH/LA 'fish/tunny' sign in evolution map.",
-        "alternative_readings": []
+        "alternative_readings": [
+          {
+            "source": "AEG-K1-K4 (2026-12-01)",
+            "value": "ta / nu",
+            "status": "EXPLORATORY_SPECULATIVE",
+            "basis": "K1 Ugaritic dg 'fish' -> ta (K3 14/15 both parses) and PS *nūn- 'fish' -> nu (K3 clean NULL, N2=53 firewall)."
+          }
+        ]
       }
     },
     "34": {
@@ -611,6 +828,22 @@
         "bridge_confidence": "EXPLORATORY-ADOPTED",
         "bridge_basis": "PD 34 / CH 021 / AB39 pi (Duhoux 1983, 34 n. 2; Younger in Meissner & Salgarella 2024, Table 7.1, 145, who doubt the CH link; Montecchi et al. 2024, 280; Davis 2026, Table 8.2 trio 3, 318 n. 802). Withdrawn: me via CH 020.",
         "alternative_readings": []
+      },
+      "observed_acrophonic_connections": {
+        "la_value": "pi",
+        "pictograph_contingency": "CONFIRMED_CLEAR (bee / honey-insect)",
+        "connections": [
+          {
+            "language": "Middle Egyptian (loan-acrophony)",
+            "word": "bjt",
+            "gloss": "honey bee",
+            "source_ref": "EGY:444",
+            "match_type": "exact_cv",
+            "status": "RECURRING_CROSS_SCRIPT_LOAN",
+            "cross_script_parallel": "LA AB39=pi (via PD34/AB39 homomorph)",
+            "note": "Exact labial+i CV match (Aegean p/b neutralized) recurring across LA AB39 and PD34."
+          }
+        ]
       }
     },
     "35": {
@@ -629,6 +862,29 @@
             "source": "Gordon",
             "value": "ʾi",
             "basis": "Reads as BARLEY (from Egyptian it)."
+          }
+        ]
+      },
+      "observed_acrophonic_connections": {
+        "la_value": "te",
+        "pictograph_contingency": "CONFIRMED_CLEAR (leafy branch / tree)",
+        "connections": [
+          {
+            "language": "Hittite",
+            "word": "taru- / daru-",
+            "gloss": "tree / wood (generic)",
+            "match_type": "consonant_onset_dental",
+            "status": "OBSERVED_SIGN_WORD_CONNECTION",
+            "note": "Generic 'tree/wood' dental onset match; vowel differs."
+          },
+          {
+            "language": "Proto-Semitic / Ugaritic",
+            "word": "*tiʔaššur- (Ug. tišr) / *tiʾin- / *tam(V)r-",
+            "gloss": "cypress / fig-tree / palm tree (species)",
+            "source_ref": "SED:4712 (cf. Hitt. GIŠ.TIR/tieššar 'forest'), SED:2324, SED:737",
+            "match_type": "consonant_onset_dental",
+            "status": "SECONDARY_SPECIES_ONSET_PARALLEL",
+            "note": "Listed for symmetric grading alongside Hittite taru-, but note: (1) species nouns rather than generic 'tree', and (2) tree acrophony (təʾēnāh/tāmār) was ruled out on the Linear A AB04 registry entry (2026-10-24)."
           }
         ]
       }
@@ -700,7 +956,20 @@
         "ch_intermediary": null,
         "bridge_confidence": "UNRESOLVABLE",
         "bridge_basis": "No CH/LA 'ox back' sign. Resembles oxhide ingot shape but no syllabic value derived from it.",
-        "alternative_readings": []
+        "alternative_readings": [
+          {
+            "source": "AEG-K1-K4",
+            "value": "mi",
+            "status": "EXPLORATORY_SPECULATIVE",
+            "basis": "K1 Semitic *ma/išk- 'skin/hide' -> mi (K3 Linear_A picked mi 15/15 & 11/15 inside Hybrid pool; K3 clean NULL)."
+          },
+          {
+            "source": "PD-STRUCT-2026-12-01",
+            "value": "ta / na / ja",
+            "status": "EXPLORATORY_SYLLABOTACTIC",
+            "basis": "5/5 Davis-14 LA bigram hits (SA-X, NI-X, X-TI, X-QE, X-TE)."
+          }
+        ]
       }
     },
     "41": {

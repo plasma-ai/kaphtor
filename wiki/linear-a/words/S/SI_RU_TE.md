@@ -12,7 +12,7 @@ confidence_score: 0.75
 reading: "šīrūt"
 attestations: ["IOZa2", "IOZa14", "IOZa15", "KOZa1", "SYZa3", "TLZa1", "VRYZa1"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-02T11:48:21Z
 ---
 
 # SI-RU-TE
@@ -49,7 +49,7 @@ updated: 2026-10-24T16:17:50Z
 |---|---|
 | Hebrew | šîr (שִׁיר) "song" and šîrâ (שִׁירָה) "song"; plural šîrôt (Amos 8:3) |
 | Ugaritic | syllabic ši-i-ru /šīru/ "song" (Huehnergard 2012, 158) |
-| Akkadian | non-cognate semantic and morphological controls in -ūtu: kalûtu "the lament-singer's craft/repertoire," zammārūtu "music," and Old Babylonian nārūtu "musicianship" |
+| Akkadian | non-cognate semantic and morphological controls in -ūtu: kalûtu "the lament-singer's craft/repertoire," zammārūtu "music" (SAA 20 51 r. ii 11′), and Old Babylonian nārūtu "musicianship" |
 
 ### Source
 

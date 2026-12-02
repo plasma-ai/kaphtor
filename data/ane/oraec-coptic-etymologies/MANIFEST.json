@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "corpus_id": "oraec-coptic-etymologies",
+  "license": "CC0 1.0",
+  "policy": {
+    "merge_into_linear_a": false,
+    "promotion_allowed": false,
+    "scope": "ORAEC Coptic Etymologies concordance (commit 95d6316ab7bf65f8b594d94991f72125866ad843, CC0-1.0): links Coptic Dictionary Online IDs to ORAEC/TLA Earlier Egyptian and TLA Demotic lemma IDs. Comparative Egyptian-Coptic reference; never merged into Linear A data."
+  },
+  "records": 2177,
+  "summary": {
+    "total_rows": 2177,
+    "with_oraec_earlier_egyptian_id": 1695,
+    "with_tla_demotic_id": 1827,
+    "with_both_earlier_and_demotic": 1345,
+    "upstream_commit": "95d6316ab7bf65f8b594d94991f72125866ad843"
+  },
+  "files": {
+    "coptic_etymologies.jsonl": {
+      "sha256": "3daa5173784b970c18385b589961f47a7d8ac8273db8a6ac360ec7ec62792f9c",
+      "bytes": 152934,
+      "records": 2177
+    }
+  },
+  "works": {
+    "ORAEC Coptic Etymologies (2024)": "Open Richly Annotated Egyptian Corpus (ORAEC), coptic_etymologies, https://github.com/oraec/coptic_etymologies (commit 95d6316a) and https://oraec.github.io/2024/08/17/digitization-of-coptic-etymologies.html, CC0 1.0."
+  }
+}

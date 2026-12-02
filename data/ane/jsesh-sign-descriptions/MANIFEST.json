@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "corpus_id": "jsesh-sign-descriptions",
+  "license": "CC BY 4.0",
+  "policy": {
+    "merge_into_linear_a": false,
+    "promotion_allowed": false,
+    "scope": "JSesh Egyptian hieroglyph sign descriptions (signs_description.xml, commit 99e9732c, CC BY 4.0): phonetic/ideographic values with use/type metadata, visual shape tags, determinative categories, descriptions, and variant links. Isolated comparative epigraphic reference; never merged into Linear A data."
+  },
+  "records": 6800,
+  "summary": {
+    "signs": 6800,
+    "with_values": 1667,
+    "with_descriptions": 502,
+    "with_determinatives": 0,
+    "with_tags": 6686,
+    "with_variants": 2797,
+    "upstream_commit": "99e9732c93277fa3ba34361488183fbcbb9c8c95"
+  },
+  "files": {
+    "jsesh_signs.jsonl": {
+      "sha256": "920dea344143a264a7ef1b339d9ebb47528fa94a2f742160e26bcddc2bed6429",
+      "bytes": 1668511,
+      "records": 6800
+    }
+  },
+  "works": {
+    "JSesh signs_description.xml (Rosmorduc)": "Serge Rosmorduc, JSesh (jsesh/src/main/resources/jsesh/glyphs/resources/signs_description.xml, commit 99e9732c), https://github.com/rosmord/jsesh, CC BY 4.0."
+  }
+}

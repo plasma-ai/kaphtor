@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "corpus_id": "egyptian-hieroglyphs",
+  "license": "CC BY 4.0 (compilation); Unicode License v3 (upstream Unicode 18.0.0 UCD Unikemet.txt)",
+  "policy": {
+    "merge_into_linear_a": false,
+    "promotion_allowed": false,
+    "scope": "Unicode 18.0.0 Egyptian Hieroglyphs sign database (UAX #57 Unikemet-18.0.0.txt, U+13000-U+143FF): catalog IDs, descriptions, functional roles, and Gardiner phonetic values. Isolated comparative epigraphic reference; never merged into Linear A data or language-identification kernels."
+  },
+  "records": 5067,
+  "summary": {
+    "total_signs": 5067,
+    "basic_block_signs": 1072,
+    "extended_a_signs": 3995,
+    "with_description": 4395,
+    "with_function": 4384,
+    "with_phonetic_value": 4218,
+    "core_set_C": 4402,
+    "unicode_version": "18.0.0"
+  },
+  "files": {
+    "unikemet_signs.jsonl": {
+      "sha256": "6f87b80dfa568a8ad4a776a670c0c6452728003e82b71e3084fb79228227e0aa",
+      "bytes": 2062657,
+      "records": 5067
+    }
+  },
+  "works": {
+    "Unicode UAX #57 (Unikemet 18.0.0)": "Unicode Consortium, Unicode Standard Annex #57: Unicode Egyptian Hieroglyph Database (Unikemet-18.0.0.txt, 2026-05-19), https://unicode.org/Public/UNIDATA/Unikemet.txt and https://unicode.org/reports/tr57/, Unicode License v3."
+  }
+}

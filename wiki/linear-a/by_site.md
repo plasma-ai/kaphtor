@@ -5,7 +5,7 @@ desc: "Records, documents, translations and lexicon words for every site."
 tags: ["linear-a", "ledger"]
 kind: "ledger"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-02T11:48:21Z
 ---
 
 # By site
@@ -23,7 +23,7 @@ Every number on this page is computed from the data files.
 | Haghia Triada | 1,111 | 1,053 | 366 | 413 |
 | Khania | 226 | 223 | 44 | 93 |
 | Phaistos | 66 | 48 | 13 | 47 |
-| Knossos | 57 | 51 | 20 | 59 |
+| Knossos | 57 | 51 | 20 | 58 |
 | Zakros | 53 | 40 | 8 | 102 |
 | Palaikastro | 25 | 25 | 10 | 40 |
 | Malia | 22 | 11 | 5 | 12 |

@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """ANE query: DuckDB SQL across the ancient Near East corpora.
 
-Two views read data this repository ships: `akkadian` (data/ane/akkadian_literary.jsonl, the ORACC CAMS/GKAB
-glossary) and `egytext_docs` (data/share-alike/egyptian/egyptian_documents.jsonl, the ORAEC/TLA documents). Every
-other view reads a corpus built locally under data/ (data/ingest/ for the raw and derived layers); a command whose
-corpus is not in the checkout stops with exit 2 and names the path it looked for.
+Shipped views read data under `data/ane/` and `data/share-alike/` (`akkadian`, `egytext_docs`, the ORACC Levant
+cuneiform layer `cuneiform_oracc`/`cuneiform_tokens`/`cuneiform_translations`/`cuneiform_excavation`, `isicily`,
+`palmyra`, `diana`, `diana2`, `elisir`, `ugaritdb`, and `cypriot_syllabic`). Every other view reads a corpus built
+locally under `data/ingest/` (and overrides the shipped subset when present); a command whose corpus is not in the
+checkout stops with exit 2 and names the path it looked for.
 
 Views:
     akkadian         ORACC CAMS/GKAB literary glossary (lemmata)
@@ -56,6 +57,8 @@ Usage:
     python3 tools/ane/aneq.py aramaic mlk --tokens --corpus dss --preserved-only
     python3 tools/ane/aneq.py aramaic "Genesis 1:1" --corpus etcbc_targum_59_neofiti_base
     python3 tools/ane/aneq.py cuneiform P338317
+    python3 tools/ane/aneq.py cuneiform "RS 16.156" --translation
+    python3 tools/ane/aneq.py cuneiform "RS 16.156" --text
     python3 tools/ane/aneq.py cuneiform šemû --tokens
     python3 tools/ane/aneq.py seal šēmû --tokens
     python3 tools/ane/aneq.py ociana 'l mnt' --script Safaitic
@@ -699,6 +702,8 @@ STATS = (
     ("egytext (sentences)", "egytext_sents", "count(*)", ""),
     ("cuneiform (ORACC editions)", "cuneiform_oracc", "count(*)", ""),
     ("cuneiform (ORACC tokens)", "cuneiform_tokens", "count(*)", ""),
+    ("cuneiform (ORACC translation units)", "cuneiform_translations", "count(*)", ""),
+    ("cuneiform (ORACC translated texts)", "cuneiform_translations", "count(DISTINCT project || ':' || text_id)", ""),
     ("cuneiform (CDLI texts)", "cuneiform_cdli_texts", "count(*)", ""),
     ("cuneiform (CDLI catalogue)", "cdli_catalogue", "count(*)", ""),
     ("cuneiform (SEAL records)", "seal", "count(*)", ""),
@@ -791,10 +796,13 @@ def main() -> int:
 
     p = sub.add_parser("cuneiform", help="Local ORACC/CDLI/SEAL texts by ID, metadata, transliteration, or lemma")
     p.add_argument("query", nargs="?", default="")
-    p.add_argument("--tokens", action="store_true", help="search annotated ORACC tokens/lemmata")
-    p.add_argument("--translation", action="store_true",
-                   help="the ORACC translation of the texts found, unit by unit, or of texts whose translation "
-                        "holds the query")
+    cmode = p.add_mutually_exclusive_group()
+    cmode.add_argument("--tokens", action="store_true", help="search annotated ORACC tokens/lemmata")
+    cmode.add_argument("--translation", action="store_true",
+                       help="the ORACC translation of the texts found, unit by unit, or of texts whose translation "
+                            "holds the query")
+    cmode.add_argument("--text", action="store_true",
+                       help="print the full transliteration of matched documents instead of a 120-character preview")
     p.add_argument("--project", help="restrict to an ORACC project (substring)")
     p.add_argument("--period", help="restrict by period (substring)")
     p.add_argument("--genre", help="restrict by genre (substring)")
@@ -1219,11 +1227,52 @@ def query(args: argparse.Namespace) -> None:
                 held = "(t.text_id, t.project) IN (SELECT canonical_id, source_project FROM cuneiform_docs WHERE {})"
                 in_text = (f" OR (t.translation ILIKE '%{q}%' ESCAPE '\\' AND {held.format(by_metadata)})"
                            if args.query else "")
-                run(con, f"""SELECT t.text_id, t.project, t.label, t.line_labels, t.translation, t.url
+                # Also reach ATF-only translations (present in oracc_translations.jsonl without a corpusjson doc row)
+                # whenever no cuneiform_docs-only metadata filter (--period/--genre/--provenience) is set.
+                direct = ""
+                if not (args.period or args.genre or args.provenience):
+                    proj_ok = f"t.project ILIKE '%{esc(args.project)}%' ESCAPE '\\'" if args.project else "TRUE"
+                    if args.query:
+                        exc_direct = (f" OR t.text_id IN (SELECT canonical_id FROM cuneiform_excavation WHERE {in_sidecar})"
+                                      if sidecar else "")
+                        direct = f" OR ({proj_ok} AND (t.text_id = upper('{q}') OR t.translation ILIKE '%{q}%' ESCAPE '\\'{exc_direct}))"
+                    else:
+                        direct = f" OR ({proj_ok})"
+                cols, rows = fetch(con, f"""SELECT t.text_id, t.project, t.label, t.line_labels, t.translation, t.url
                                FROM cuneiform_translations t
-                               WHERE {held.format(where)}{in_text}
+                               WHERE {held.format(where)}{in_text}{direct}
                                ORDER BY t.project, t.text_id, CAST(regexp_extract(t.id, '\\.(\\d+)$', 1) AS INTEGER)
-                               LIMIT {args.limit}""", args.json)
+                               LIMIT {args.limit}""")
+                show(cols, rows, args.json)
+                if not rows and not args.json:
+                    _, missing_projs = fetch(con, f"""SELECT source_project, count(*) AS n
+                                                      FROM cuneiform_docs
+                                                      WHERE source_family = 'ORACC' AND ({where})
+                                                        AND source_project NOT IN (SELECT DISTINCT project FROM cuneiform_translations)
+                                                      GROUP BY 1 ORDER BY 2 DESC LIMIT 5""")
+                    if missing_projs:
+                        plist = ", ".join(f"{p} ({n})" for p, n in missing_projs)
+                        print(f"note: matching ORACC project(s) have no local translations in "
+                              f"{shown(ORACC_TRANSLATIONS)}: {plist}.", file=sys.stderr)
+                return
+            if args.text:
+                cols, rows = fetch(con, f"""SELECT id, canonical_id, source_family, source_project,
+                                      designation, language, period, provenience, genre,
+                                      transliteration
+                               FROM cuneiform_docs WHERE {where}
+                               ORDER BY canonical_id LIMIT {args.limit}""")
+                if args.json:
+                    show(cols, rows, True)
+                elif not rows:
+                    print("(no results)")
+                else:
+                    for i, r in enumerate(rows):
+                        _id, cid, fam, proj, desig, lang, per, prov, gen, text = r
+                        meta = ", ".join(x for x in (lang, per, prov, gen) if x)
+                        if i:
+                            print()
+                        print(f"=== {cid} | {proj or fam} | {desig or _id}" + (f" ({meta})" if meta else "") + " ===")
+                        print(text or "(no transliteration)")
                 return
             run(con, f"""SELECT id, canonical_id, source_family, source_project,
                                   designation, language, period, provenience, genre,

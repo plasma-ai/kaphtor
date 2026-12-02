@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/A
 desc: "Words whose first sign begins with A."
 created: 2026-10-24T16:17:50Z
-updated: 2026-11-24T16:33:50Z
+updated: 2026-12-02T13:37:57Z
 ---
 
 # wiki/linear-a/words/A
@@ -161,8 +161,6 @@ updated: 2026-11-24T16:33:50Z
 
 [[wiki/linear-a/words/A/A_RE_NE|A_RE_NE]]: ʾAren: Aren, a man's name, the owner of the ring. Lexicon, SPECULATIVE (tier 1).
 
-[[wiki/linear-a/words/A/A_RE_NE_SI_DI_star301_PI_KE_PA_JA_TA_RI_SE_TE_RI_MU_A_JA_KU|A_RE_NE_SI_DI_star301_PI_KE_PA_JA_TA_RI_SE_TE_RI_MU_A_JA_KU]]: ʾAren Ṣidna bikē bayta rēšī tarīmu ʾAyaku: 'Aren of Sidon. There is weeping in the house. You lift up my head, O ʾAyaku': a lament. Lexicon, SPECULATIVE (tier 1).
-
 [[wiki/linear-a/words/A/A_RE_PI_RE_NA|A_RE_PI_RE_NA]]: ʾa-repiʾ-rennā: Healer of Jubilation (Eshmun epithet). Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/A/A_RE_SA_NA|A_RE_SA_NA]]: ʾAriš-ān: 'The Requested One', personal name from √ʾ-r-š 'to request, desire' with -ān. Lexicon, CANDIDATE (tier 2).
@@ -233,7 +231,7 @@ updated: 2026-11-24T16:33:50Z
 
 [[wiki/linear-a/words/A/A_TA|A_TA]]: Unread (role only): personal name; 1 occurrence(s).
 
-[[wiki/linear-a/words/A/A_TA_DE|A_TA_DE]]: ʾaʿtid(u): I make ready (1cs prefix form). Lexicon, SPECULATIVE (tier 1).
+[[wiki/linear-a/words/A/A_TA_DE|A_TA_DE]]: ʾaʿattid: I make ready (1cs D-stem prefix form). Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/A/A_TA_I_star301_DE_KA|A_TA_I_star301_DE_KA]]: ʾataʿinā dēka: I humble myself for you (1cs t-stem of √ʿ-n-w, with dē + 2ms -ka). Lexicon, CANDIDATE (tier 2).
 

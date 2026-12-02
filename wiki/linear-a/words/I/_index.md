@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/I
 desc: "Words whose first sign begins with I."
 created: 2026-10-24T16:17:50Z
-updated: 2026-11-23T01:41:13Z
+updated: 2026-12-02T12:57:43Z
 ---
 
 # wiki/linear-a/words/I
@@ -73,7 +73,7 @@ updated: 2026-11-23T01:41:13Z
 
 [[wiki/linear-a/words/I/I_NA_TA_I|I_NA_TA_I]]: ʿInatī: my Anat—theonym plus 1cs -ī; proposed "She Who Answers" (√ʿ-n-y). Lexicon, CANDIDATE (tier 2).
 
-[[wiki/linear-a/words/I/I_NA_TA_I_ZU_DI_SI_KA|I_NA_TA_I_ZU_DI_SI_KA]]: ʿInatī ṯudī-šiqā: my Anat, Breast-Who-Gives-Drink—theonym plus compound divine epithet. Lexicon, SPECULATIVE (tier 1).
+[[wiki/linear-a/words/I/I_NA_TA_I_ZU_DI_SI_KA|I_NA_TA_I_ZU_DI_SI_KA]]: ʿInatī ṯudī-šiqā: my Anat, Breast of Libation—theonym plus genitive-construct divine epithet. Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/I/I_NA_WA|I_NA_WA]]: ʾi-nawā: the dwelling, abode (sanctuary as divine habitation). Lexicon, CANDIDATE (tier 2).
 

@@ -12,7 +12,7 @@ confidence_score: 0.7
 reading: "kunīšu"
 attestations: ["HT10a", "HT86a", "HT86b", "HT95a", "HT95b"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-01T22:12:38Z
 ---
 
 # KU-NI-SU
@@ -49,7 +49,7 @@ HT 10a KU-NI-SU · heads a list of issues with no commodity logogram (SA-MA 4, D
 |---|---|
 | Akkadian | kunāšu (kunīšu, kunšu) 'emmer' (CAD K 536); Nuzi ku-ni-šu, ku-ni-ši (HSS 14 163:1ff.; HSS 16 114:1; JEN 427:9; CAD K 537); Boğazköy ZÍD ku-ni-ši 'emmer flour' (AfO 16 48:21) |
 | Ugaritic | polyglot \[ÁŠ = ku-na\]-šu = Hurrian ut-te = Ugaritic ku-sú-mu (GlOS 1, 323) |
-| Aramaic | Official Aramaic knt 'emmer' (DNWSI 521) |
+| Aramaic | Official Aramaic knt 'emmer' (DNWSI 521); kntn prs\[n\] 'emmer, \[#\] peras', a grain memorandum from Elephantine (TAD D3.1, l. 3′; Moore 2022, 181) |
 
 ### Source
 

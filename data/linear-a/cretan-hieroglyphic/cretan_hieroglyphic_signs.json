@@ -3239,7 +3239,31 @@
           "confidence": "MEDIUM",
           "source": "Ferrara-Montecchi-Valerio 2022 Appendix 1; local sign-evolution-map.json"
         }
-      ]
+      ],
+      "observed_acrophonic_connections": {
+        "ch_bridge_value": "si",
+        "ch_bridge_status": "CLEAN_6_LOAD_BEARING (AB41; All LOO +0.48)",
+        "pictograph_contingency": "CONTINGENT_ON_MOTIF_RESOLUTION (holds under legacy sign-evolution-map 'vessel/jug with handle'; fails under CHIC 1996 p. 17 canonical label 'frontal horned head')",
+        "connections": [
+          {
+            "language": "NW Semitic",
+            "word": "*sīr-",
+            "gloss": "pot / vessel (Heb. sîr, Ug. sr)",
+            "match_type": "exact_cv",
+            "status": "CONTINGENT_ON_VESSEL_MOTIF",
+            "note": "Exact CV match to si if CH_011 depicts a handled vessel/jug; invalid if CHIC 1996 'frontal horned head' holds."
+          },
+          {
+            "language": "Proto-Semitic / NW Semitic",
+            "word": "*sipVl- (Heb. sēpel)",
+            "gloss": "bowl, boat",
+            "source_ref": "SED:1103",
+            "match_type": "exact_cv",
+            "status": "CONTINGENT_ON_VESSEL_MOTIF",
+            "note": "Exact CV match under legacy vessel/jug motif only; invalid if CHIC 1996 'frontal horned head' holds."
+          }
+        ]
+      }
     },
     {
       "id": "CH_012",
@@ -4846,7 +4870,33 @@
           "confidence": "HIGH",
           "source": "Ferrara-Montecchi-Valerio 2022 Appendix 1; local sign-evolution-map.json"
         }
-      ]
+      ],
+      "observed_acrophonic_connections": {
+        "ch_bridge_value": "sa",
+        "ch_bridge_status": "PROBABLE_ANCHOR (AB31)",
+        "pictograph_contingency": "CANONICAL_CHIC_LABEL ('forked Y', CHIC 1996, 17; legacy motif 'plant/papyrus')",
+        "connections": [
+          {
+            "language": "Proto-Semitic / NW Semitic",
+            "word": "*sVʕVp- (Heb. sāʿîp)",
+            "gloss": "branch, cleft; lop off",
+            "source_ref": "SED:2928",
+            "match_type": "consonant_onset",
+            "status": "OBSERVED_SIGN_WORD_CONNECTION",
+            "note": "Onset match directly fitting CHIC 1996's 'forked Y' label (PS vowel not reconstructed)."
+          },
+          {
+            "language": "Middle Egyptian",
+            "word": "zḫn.t",
+            "gloss": "pole; support",
+            "source_ref": "TLA lemma 142500 (Wb 3, 471.15-472.7); Gardiner O30, a forked pole for supporting a roof, is its logogram (Unikemet, as sḫn.t)",
+            "match_type": "consonant_onset",
+            "status": "CONTINGENT_ON_FORKED_POLE_MOTIF",
+            "cross_script_parallel": "PD22=sa? (open), if a forked implement",
+            "note": "O30, a forked pole, fits the label 'forked Y'; a branch or a papyrus umbel fits it as well. Sibilant onset; the vowel is unwritten."
+          }
+        ]
+      }
     },
     {
       "id": "CH_020",
@@ -5396,7 +5446,24 @@
           "confidence": "LOW",
           "source": "Meissner & Salgarella 2024, ch. 7 Table 7.1 (p. 145), in Civitillo, Ferrara & Meissner (eds.); cf. Owens (Daidalika)"
         }
-      ]
+      ],
+      "observed_acrophonic_connections": {
+        "ch_bridge_value": "pi",
+        "ch_bridge_status": "SPECULATIVE (AB39)",
+        "pictograph_contingency": "CONTINGENT_ON_MOTIF_RESOLUTION (holds if the 'spread-winged creature' is a flying bird; fails if it is an insect seen from above, or under 'triangular pictogram')",
+        "connections": [
+          {
+            "language": "Middle Egyptian",
+            "word": "pꜣj",
+            "gloss": "to fly",
+            "source_ref": "TLA lemma 58780 (Wb 1, 494.1-12); Gardiner G40, a goose flying with a wing at either side, writes pꜣ (Unikemet)",
+            "match_type": "consonant_onset",
+            "status": "CONTINGENT_ON_FLYING_BIRD_MOTIF",
+            "cross_script_parallel": "PD34=pi by the same Linear A sign AB39, there a bee (bjt)",
+            "note": "The p of pi; the vowel is unwritten. A verb, where the ordinary Egyptian word for bird, ꜣpd, opens with ꜣ. As an insect the sign would take bjt 'bee', which opens with b."
+          }
+        ]
+      }
     },
     {
       "id": "ch_022",
@@ -7821,7 +7888,23 @@
           "confidence": "HIGH",
           "source": "Ferrara-Montecchi-Valerio 2022 Appendix 1; local sign-evolution-map.json"
         }
-      ]
+      ],
+      "observed_acrophonic_connections": {
+        "ch_bridge_value": "re",
+        "ch_bridge_status": "CLEAN_6_LOAD_BEARING (AB27; Clay LOO +0.68, All LOO +0.65)",
+        "pictograph_contingency": "CONTINGENT_ON_MOTIF_RESOLUTION (holds under legacy sign-evolution-map 'flowing water / stream'; fails under CHIC 1996 p. 17 canonical label 'knobbed three-pronged stem (Ψ)')",
+        "connections": [
+          {
+            "language": "Proto-Semitic / NW Semitic",
+            "word": "*riw-/*rwy-; *rVhVṭ- (Akk. rāṭu)",
+            "gloss": "abundant water; trough, channel",
+            "source_ref": "SED:715, SED:2822",
+            "match_type": "consonant_onset",
+            "status": "CONTINGENT_ON_WATER_MOTIF",
+            "note": "Onset match under legacy 'flowing water / stream' label only; invalid under CHIC 1996 'knobbed three-pronged stem (Ψ)'."
+          }
+        ]
+      }
     },
     {
       "id": "ch_032",
@@ -8495,7 +8578,32 @@
           "confidence": "HIGH",
           "source": "Ferrara-Montecchi-Valerio 2022 Appendix 1; local sign-evolution-map.json"
         }
-      ]
+      ],
+      "observed_acrophonic_connections": {
+        "ch_bridge_value": "ta",
+        "ch_bridge_status": "CLEAN_6_LOAD_BEARING (AB59; DirL LOO +0.14, All LOO +0.48)",
+        "pictograph_contingency": "CONTINGENT_ON_MOTIF_RESOLUTION (holds under legacy sign-evolution-map 'cross/intersecting lines'; fails under current label 'twin peaks / mountain')",
+        "connections": [
+          {
+            "language": "Proto-Semitic / NW Semitic",
+            "word": "*taw- (Heb. tāw)",
+            "gloss": "mark, sign (cross-mark)",
+            "source_ref": "SED:4445",
+            "match_type": "exact_cv",
+            "status": "CONTINGENT_ON_CROSS_MOTIF",
+            "note": "Exact CV match to ta if CH_034 depicts intersecting cross-lines (like Paleo-Hebrew tāw); invalid under 'twin peaks / mountain'."
+          },
+          {
+            "language": "Middle Egyptian",
+            "word": "ḏw",
+            "gloss": "mountain",
+            "source_ref": "TLA lemma 182830 (Wb 5, 541.7-545.1); Gardiner N26, a mountain, writes ḏw (Unikemet)",
+            "match_type": "consonant_onset_affricate",
+            "status": "CONTINGENT_ON_MOUNTAIN_MOTIF",
+            "note": "N26, a mountain, fits the label 'twin peaks / mountain'. ḏ is an affricate that the script writes in the d-series, so it meets ta only if voicing is set aside; Coptic has toou."
+          }
+        ]
+      }
     },
     {
       "id": "CH_035",
@@ -8914,7 +9022,32 @@
           "confidence": "HIGH",
           "source": "Ferrara-Montecchi-Valerio 2022 Appendix 1; local sign-evolution-map.json"
         }
-      ]
+      ],
+      "observed_acrophonic_connections": {
+        "ch_bridge_value": "su",
+        "ch_bridge_status": "SPECULATIVE (AB58)",
+        "pictograph_contingency": "CONTINGENT_ON_MOTIF_RESOLUTION (holds if the 'open rectilinear spiral / meander' is the ground plan of a shelter; fails if it is ornament)",
+        "connections": [
+          {
+            "language": "Proto-Semitic",
+            "word": "*suk-",
+            "gloss": "hut, den; to cover",
+            "source_ref": "semitic_roots 1477 (Ugaritic sk 'den, cove', DULAT 745; Hebrew skk, HALOT 754)",
+            "match_type": "exact_cv",
+            "status": "CONTINGENT_ON_SHELTER_PLAN_MOTIF",
+            "note": "Gives su. Egyptian O4, the plan of a courtyard or reed shelter (Unikemet), is the nearest drawing."
+          },
+          {
+            "language": "Middle Egyptian",
+            "word": "zḥ",
+            "gloss": "booth; hall",
+            "source_ref": "TLA lemma 140250 (Wb 3, 464.3-21)",
+            "match_type": "consonant_onset",
+            "status": "CONTINGENT_ON_SHELTER_PLAN_MOTIF",
+            "note": "Sibilant onset; the vowel is unwritten. O4 itself writes h."
+          }
+        ]
+      }
     },
     {
       "id": "ch_036",
@@ -9898,7 +10031,24 @@
           "confidence": "HIGH",
           "source": "Ferrara-Montecchi-Valerio 2022 Appendix 1; local sign-evolution-map.json"
         }
-      ]
+      ],
+      "observed_acrophonic_connections": {
+        "ch_bridge_value": "ja",
+        "ch_bridge_status": "CLEAN_6_LOAD_BEARING (AB57; All LOO +0.64)",
+        "pictograph_contingency": "CONTINGENT_ON_MOTIF_RESOLUTION (holds under legacy sign-evolution-map 'arm/hand gesture'; fails under CHIC 1996 p. 17 canonical label 'barred rectangle')",
+        "connections": [
+          {
+            "language": "Proto-Semitic / NW Semitic",
+            "word": "*yad-",
+            "gloss": "hand / arm",
+            "source_ref": "SED:2046",
+            "match_type": "exact_cv",
+            "status": "CONTINGENT_ON_HAND_MOTIF",
+            "cross_script_parallel": "PD08=i (*ʾid- ~ *yad- 'hand')",
+            "note": "Exact CV match to ja if CH_038 depicts a hand/arm gesture; invalid if CHIC 1996 'barred rectangle' holds."
+          }
+        ]
+      }
     },
     {
       "id": "ch_039",
@@ -10730,7 +10880,40 @@
           "confidence": "HIGH",
           "source": "Ferrara-Montecchi-Valerio 2022 Appendix 1; local sign-evolution-map.json"
         }
-      ]
+      ],
+      "observed_acrophonic_connections": {
+        "ch_bridge_value": "a",
+        "ch_bridge_status": "PROBABLE_ANCHOR (AB08)",
+        "pictograph_contingency": "UNAMBIGUOUS (double-axe / labrys)",
+        "connections": [
+          {
+            "language": "Hittite",
+            "word": "ateš-",
+            "gloss": "axe / adze",
+            "match_type": "exact_cv",
+            "status": "OBSERVED_SIGN_WORD_CONNECTION",
+            "note": "Exact initial vowel match on unambiguous double-axe / labrys pictograph."
+          },
+          {
+            "language": "Proto-Semitic",
+            "word": "*(ʾa-)ku/al- (Akk. akkullu, Syr. ʾaklā)",
+            "gloss": "a hammer/axe-like tool",
+            "source_ref": "SED:1809",
+            "match_type": "exact_cv",
+            "status": "OBSERVED_SIGN_WORD_CONNECTION",
+            "note": "Exact vowel-initial match (ʾ unwritten in Aegean CV); shows Hittite ateš- is not unique."
+          },
+          {
+            "language": "Middle Egyptian",
+            "word": "jqḥw / ꜣqḥw",
+            "gloss": "battle axe",
+            "source_ref": "EGY:1938, EGY:1939",
+            "match_type": "vowel_initial",
+            "status": "OBSERVED_SIGN_WORD_CONNECTION",
+            "note": "Vowel-initial (ꜣ-/j-) Egyptian 'battle axe' parallel alongside Hittite ateš- and Semitic *(ʾa-)ku/al-."
+          }
+        ]
+      }
     },
     {
       "id": "CH_043",
@@ -12580,7 +12763,23 @@
           "confidence": "HIGH",
           "source": "Davis 2024 in Civitillo, Ferrara & Meissner (eds.) Cretan Hieroglyphic, ch. 8, Table 8.2, 169; Davis 2026, Table 9.2, 343"
         }
-      ]
+      ],
+      "observed_acrophonic_connections": {
+        "ch_bridge_value": "ne",
+        "ch_bridge_status": "PROBABLE_ANCHOR (AB24)",
+        "pictograph_contingency": "CANONICAL_CHIC_LABEL ('stemmed cup', CHIC 1996, 17)",
+        "connections": [
+          {
+            "language": "Proto-Semitic / NW Semitic",
+            "word": "*nabl- (Heb. nēbel, Neo-Punic nbl)",
+            "gloss": "jar, wineskin, vessel",
+            "source_ref": "SED:S27",
+            "match_type": "consonant_onset",
+            "status": "OBSERVED_SIGN_WORD_CONNECTION",
+            "note": "Onset match under canonical CHIC 'stemmed cup' label; Hebrew/Geʿez show nē- (PS vowel is *a; Neo-Punic nbl is late)."
+          }
+        ]
+      }
     },
     {
       "id": "ch_053",
@@ -12830,7 +13029,33 @@
           "confidence": "NEAR_MISS_PENDING_PALAEOGRAPHY",
           "source": "Goal 27 computational loop (artifacts/ch-second-generation/, 2026-07-03)"
         }
-      ]
+      ],
+      "observed_acrophonic_connections": {
+        "ch_bridge_value": "ma",
+        "ch_bridge_status": "PROMOTED_SUPPORTIVE (Expanded-14; All LOO +0.10, Clay LOO +0.07)",
+        "pictograph_contingency": "CONTINGENT_ON_PLATE_AUDIT (holds under Goal 27/29 feline-mask ~ AB80 identification; fails under Younger/CHIC 'ewer / spouted pitcher with handle')",
+        "connections": [
+          {
+            "language": "Middle Egyptian (loan-acrophony)",
+            "word": "mꜣj / mꜣt",
+            "gloss": "lion / lioness",
+            "source_ref": "EGY:236, EGY:244",
+            "match_type": "exact_cv",
+            "status": "CONTINGENT_RECURRING_CROSS_SCRIPT_LOAN",
+            "cross_script_parallel": "LA AB80=ma; PD29=ma",
+            "note": "Exact ma match (stronger vowel fit than mjw 'cat' -> mi) if plate-level audit confirms feline-mask form over spouted ewer."
+          },
+          {
+            "language": "Middle Egyptian (loan-acrophony)",
+            "word": "mjw / mjwt",
+            "gloss": "cat",
+            "source_ref": "EGY:235, EGY:1270",
+            "match_type": "consonant_onset",
+            "status": "CONTINGENT_RECURRING_CROSS_SCRIPT_LOAN",
+            "note": "Onset parallel (mjw gives mi) under feline-mask identification."
+          }
+        ]
+      }
     },
     {
       "id": "ch_055",
@@ -13059,7 +13284,23 @@
           "confidence": "CANDIDATE",
           "source": "Goal 27 computational loop (artifacts/ch-second-generation/, 2026-07-03)"
         }
-      ]
+      ],
+      "observed_acrophonic_connections": {
+        "ch_bridge_value": "tu / du",
+        "ch_bridge_status": "CLEAN_6_LOAD_BEARING (AB69; Clay LOO +0.46, All LOO +0.60)",
+        "pictograph_contingency": "CANONICAL_LABEL ('handled vessel / pot')",
+        "connections": [
+          {
+            "language": "Proto-Semitic / NW Semitic",
+            "word": "*dūd- (Akk. dūdu, Heb. dûd, Ug. dd)",
+            "gloss": "pot, cauldron; cauldronful / cruet",
+            "source_ref": "SED:2415; ugaritic_lexicon.jsonl (dd)",
+            "match_type": "exact_cv_voiced",
+            "status": "OBSERVED_SIGN_WORD_CONNECTION",
+            "note": "Exact CV match for du (Aegean neutralizes t/d, cf. LA DA-DU-*301); nothing matches voiceless tu specifically."
+          }
+        ]
+      }
     },
     {
       "id": "ch_057",
@@ -14032,7 +14273,7 @@
           "target_label": "A319",
           "relationship_type": "direct_source_claim",
           "source_label": "Meissner & Salgarella in Civitillo, Ferrara & Meissner 2024",
-          "source_locator": "Table 7.2, p. 152 (src_135)",
+          "source_locator": "Table 7.2, p. 152",
           "confidence": "HIGH",
           "notes": "Table 7.2 pairs CH 065 with A 319 and gives no referent.",
           "source_access_status": "local",
@@ -15355,6 +15596,22 @@
           {
             "ch_number": "034",
             "count": 1
+          }
+        ]
+      },
+      "observed_acrophonic_connections": {
+        "ch_bridge_value": "ru",
+        "ch_bridge_status": "CANDIDATE",
+        "pictograph_contingency": "CONTINGENT_ON_MOTIF_RESOLUTION (holds if the 'trefoil / cluster of three circles', with the dotted circles 074 and 075, is round seeded fruit)",
+        "connections": [
+          {
+            "language": "Proto-Semitic",
+            "word": "*rummān-",
+            "gloss": "pomegranate",
+            "source_ref": "semitic_roots 2699 (Ugaritic lrmn, DULAT 499; Hebrew rimmōn, HALOT 1241; Akkadian nurmû, CAD N/2 345; Arabic rummān-)",
+            "match_type": "exact_cv",
+            "status": "CONTINGENT_ON_SEEDED_FRUIT_MOTIF",
+            "note": "Gives ru. Egyptian jnhmn (TLA 27690) is the same word, borrowed. CH_092, also ru by AB26, could take the word as well."
           }
         ]
       }
@@ -18565,6 +18822,9 @@
             "count": 2
           }
         ]
+      },
+      "logogram_semitic_egyptian_note": {
+        "contextual_accounting_class": "CONTEXTUAL_COMMODITY_PAIR: paired with *165 on Knossos clay bar CHIC_048:alpha (*164 2 *165 2[); notched profile differentiated by cross vs. chevron (FMV 2021 also compares *164/*165 to Linear A transfers). Referent open; zero forced etymology."
       }
     },
     {
@@ -18650,6 +18910,9 @@
           }
         ],
         "top_right": []
+      },
+      "logogram_semitic_egyptian_note": {
+        "contextual_accounting_class": "CONTEXTUAL_COMMODITY_PAIR: paired with *164 on Knossos clay bar CHIC_048:alpha (*164 2 *165 2[) and CHIC_048:beta (*165 2[); notched profile with chevron (FMV 2021 compares *164/*165 to Linear A transfers). Referent open; zero forced etymology."
       }
     },
     {
@@ -18990,6 +19253,9 @@
         "right_entropy": 0.0,
         "top_left": [],
         "top_right": []
+      },
+      "logogram_semitic_egyptian_note": {
+        "contextual_accounting_class": "WHOLE_INTEGER_ACCOUNTING_LOGOGRAM: counted in whole integers on Malia clay bar CHIC_108:a (*169 5[); paired looped-handle bow motif. Referent open; zero forced etymology."
       }
     },
     {
@@ -19092,6 +19358,9 @@
             "count": 1
           }
         ]
+      },
+      "logogram_semitic_egyptian_note": {
+        "contextual_accounting_class": "WHOLE_INTEGER_ACCOUNTING_LOGOGRAM: counted in whole integers on Malia clay bar CHIC_112:c (*170 10); circle enclosing chevron motif. Referent open; zero forced etymology."
       }
     },
     {
@@ -19360,6 +19629,9 @@
           }
         ],
         "top_right": []
+      },
+      "logogram_semitic_egyptian_note": {
+        "contextual_accounting_class": "MEASURED_BULK_COMMODITY: counted with Aegean fractional measure 2∆ directly beside *177 1Γ on Malia Palace bar CHIC_118:b (040-057 *177 1Γ *173 2∆), proving a fractionable bulk agricultural/dry/liquid good rather than an indivisible object. Referent open; zero forced etymology."
       }
     },
     {
@@ -20075,6 +20347,9 @@
             "count": 1
           }
         ]
+      },
+      "logogram_semitic_egyptian_note": {
+        "contextual_accounting_class": "SEAL_VESSEL_EMBLEM_LIGATURE: attested only on seals (Lastros CHIC_305:delta X *181 | *180; CMS_II_1392:a *181-*134), never with clay accounting numerals; U-shaped double-barred cauldron/stand motif (compare Egyptian W11 𓎼 jar-stand). Referent open; zero forced etymology."
       }
     },
     {
@@ -20151,5 +20426,12 @@
     "legacy_evans_pua_migrated": 20,
     "chic_p17_labels_corrected": 78,
     "font": "CretanHieroglyphs.ttf"
+  },
+  "acrophonic_connections_audit": {
+    "date": "2026-11-30",
+    "revision": "v2-symmetric-lexical-review",
+    "source_report": "artifacts/hieroglyph-comparative-system/dossiers/PD_SYSTEMATIC_STAGES_0_TO_3_2026_11_30.md",
+    "epistemic_status": "OBSERVED_SIGN_WORD_ACROPHONIC_CONNECTIONS",
+    "global_verdict": "Under symmetric grading across local SED/DULAT/Egyptian/Hittite lexica, Semitic + Middle Egyptian sign/word connections outnumber Hittite on both CH (4/4 unambiguous pictographic CH bridge signs + 5 motif-contingent) and PD (5/9 clear Adopted signs in Semitic + 2/9 exact CV in Middle Egyptian mꜣj/mꜣt and bjt, vs. 4/9 Hittite). Caveat: broader synonym lookup inflates baseline hit rates, and pure acrophonic grids still fail text-level controls on the Disc against inherited Aegean values. PD45=ra₂ (*riw-/*rVhVṭ-) is excluded from credit because project AB76 value is /la/."
   }
 }

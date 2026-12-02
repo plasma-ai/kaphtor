@@ -2,7 +2,7 @@
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/other
 desc: "Cretan Hieroglyphic inscriptions from other Cretan and Aegean sites."
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T19:15:18Z
+updated: 2026-12-01T22:12:38Z
 ---
 
 # wiki/aegean/cretan-hieroglyphic/inscriptions/other
@@ -11,7 +11,7 @@ updated: 2026-11-30T19:15:18Z
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/ARCHANES_FORMULA|ARCHANES_FORMULA]]: Cretan Hieroglyphic inscription ARCHANES_FORMULA (seals (6)), Archanes/Phourni (4), Knossos (1), Moni Odigitria (1), EM III – MM IA (c. 2100–1900 BCE).
 
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/other/ARKALOCHORI_AXE|ARKALOCHORI_AXE]]: Cretan Hieroglyphic inscription ARKALOCHORI_AXE (bronze double axe), Arkalochori cave, central Crete, MM III or LM I (c. 1700–1500 BCE), debated.
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/other/ARKALOCHORI_AXE|ARKALOCHORI_AXE]]: Cretan Hieroglyphic inscription ARKALOCHORI_AXE (bronze double axe), Arkalochori cave, central Crete, MM III–LM IA (c. 1700–1500 BCE; cave votive hoard, unstratified).
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_122|CHIC_122]]: Cretan Hieroglyphic inscription CHIC_122 (Tablette (Hi)), Phaistos, [MM II].
 

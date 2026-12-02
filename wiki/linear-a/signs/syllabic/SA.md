@@ -10,7 +10,7 @@ sign_number: "AB31"
 status: "conventional"
 value: "sa"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-02T11:48:21Z
 ---
 
 # SA
@@ -67,7 +67,7 @@ Davis takes the s-series for Minoan /s/ or /ʃ/, pronounced \[ʃ\] (2026b, 153, 
 | [[wiki/linear-a/words/I/I_TI_NI_SA\|I-TI-NI-SA]] | ʾItniša | SPECULATIVE |
 | [[wiki/linear-a/words/J/JA_SA\|JA-SA]] | yašar | CANDIDATE |
 | [[wiki/linear-a/words/J/JA_SA_JA\|JA-SA-JA]] | Yašʿaya | SPECULATIVE |
-| [[wiki/linear-a/words/J/JA_SA_MU\|JA-SA-MU]] | yaśmaʿū | CANDIDATE |
+| [[wiki/linear-a/words/J/JA_SA_MU\|JA-SA-MU]] | yaśmaʿu | CANDIDATE |
 | [[wiki/linear-a/words/J/JA_SA_RA\|JA-SA-RA]] | yašara | CANDIDATE |
 | [[wiki/linear-a/words/J/JA_SA_SA_RA\|JA-SA-SA-RA]] | yaššar- | CANDIDATE |
 | [[wiki/linear-a/words/J/JA_SA_SA_RA_MA_NA\|JA-SA-SA-RA-MA-NA]] | yaššaram=na | CANDIDATE |

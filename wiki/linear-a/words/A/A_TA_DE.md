@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-a/words/A/A_TA_DE
 title: "A-TA-DE"
-desc: "ʾaʿtid(u): I make ready (1cs prefix form). Lexicon, SPECULATIVE (tier 1)."
+desc: "ʾaʿattid: I make ready (1cs D-stem prefix form). Lexicon, SPECULATIVE (tier 1)."
 tags: ["linear-a", "word", "tier-1", "hapax", "ritual", "verb"]
 kind: "word"
 form: "A-TA-DE"
@@ -9,10 +9,10 @@ datasets: ["lexicon"]
 tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.25
-reading: "ʾaʿtid(u)"
+reading: "ʾaʿattid"
 attestations: ["CRZf1"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-02T13:37:57Z
 ---
 
 # A-TA-DE
@@ -31,8 +31,8 @@ updated: 2026-10-24T16:17:50Z
 
 | Field | Value |
 |---|---|
-| Reading | ʾaʿtid(u) |
-| Meaning | I make ready (1cs prefix form) |
+| Reading | ʾaʿattid |
+| Meaning | I make ready (1cs D-stem prefix form) |
 | Root | ʿ-t-d |
 | Proto-Semitic | \*ʕVtVd- (#2962) |
 | Language layer | Semitic |
@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-CR Zf 1, the gold pin, divider-bounded, the last group after QA-KI-SE-NU-TI. ʾaʿtid(u) 'I make ready', 1cs prefix form of √ʿ-t-d 'be ready, prepare' (HALOT 901), the ʿ dropped. A suffix-form 1cs needs -t- (Heb. ʿātadtî). Aramaic sets the verb on statues a man prepared (DNWSI 897). GORILA V's AB45 variant table gives the final DE. Cf. AU-TA-DE (KO(?) Zf 2), inside an undivided sequence. Rival: \*watid- 'peg, pin' (Heb. yātēd, the loom's pin, Judg 16:14; Ar. watid), which needs the initial w written A, where A-MA-WA-SI writes WA. One attestation.
+CR Zf 1, the gold pin, divider-bounded, the last group after QA-KI-SE-NU-TI. ʾaʿattid 'I make ready', 1cs D-stem prefix form of √ʿ-t-d 'make ready' (HALOT 901), the ʿ dropped and the doubled t unwritten. Rival: the G stem ʾaʿtid(u), spelled the same. A suffix-form 1cs needs -t- (Heb. ʿātadtî). Aramaic sets the verb on statues a man prepared (DNWSI 897). GORILA V's AB45 variant table gives the final DE. Cf. AU-TA-DE (KO(?) Zf 2), inside an undivided sequence. Rival: \*watid- 'peg, pin' (Heb. yātēd, the loom's pin, Judg 16:14; Ar. watid), which needs the initial w written A, where A-MA-WA-SI writes WA. One attestation.
 
 ### Cognates
 
@@ -65,6 +65,6 @@ di Mino; HALOT; DNWSI
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/CR/CRZf/CRZf1\|CRZf1]] | ʾaʿtid(u) | I make (this) ready | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/CR/CRZf/CRZf1\|CRZf1]] | ʾaʿattid | I make (this) ready | SPECULATIVE |
 
 <!-- END kaphtor:record -->

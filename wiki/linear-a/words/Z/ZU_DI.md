@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-a/words/Z/ZU_DI
 title: "ZU-DI"
-desc: "ṯudī: breast; the first member of ZU-DI SI-KA ṯudī-šiqā 'Breast-Who-Gives-Drink'. Lexicon, PROBABLE (tier 3)."
+desc: "ṯudī: breast; first member of ZU-DI SI-KA ṯudī-šiqā 'Breast of Libation'. Lexicon, PROBABLE (tier 3)."
 tags: ["linear-a", "word", "tier-3", "body", "epithet", "hapax", "libation_formula", "noun", "ritual"]
 kind: "word"
 form: "ZU-DI"
@@ -12,7 +12,7 @@ confidence_score: 0.7
 reading: "ṯudī"
 attestations: ["IOZa6"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-02T12:57:44Z
 ---
 
 # ZU-DI
@@ -32,7 +32,7 @@ updated: 2026-10-24T16:17:50Z
 | Field | Value |
 |---|---|
 | Reading | ṯudī |
-| Meaning | breast; the first member of ZU-DI SI-KA ṯudī-šiqā 'Breast-Who-Gives-Drink' |
+| Meaning | breast; first member of ZU-DI SI-KA ṯudī-šiqā 'Breast of Libation' |
 | Root | ṯ-d |
 | Proto-Semitic | \*ṯa/ud- (#2036) |
 | Language layer | Semitic |
@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-IO Za 6 I-NA-TA-I-ZU-DI-SI-KA: ZU-DI is the first member of the compound epithet ZU-DI SI-KA ṯudī-šiqā 'Breast-Who-Gives-Drink', after I-NA-TA-I ʿInatī 'my Anat'; its -ī is the construct vowel binding it to SI-KA. ṯudī 'breast': Ug. ṯd (DULAT 886), Arab. ṯady-, Mehri ṯódi, Harsusi ṯōdi (SED I, no. 280). Ugarit has the nursing at Athirat's breast, ynqm b ảp zd ảṯrt 'who suck at the nipples of Athirat' (KTU 1.23:24), zd an allomorph of ṯd (DULAT 983). ZU-DI-RA occurs on HT Wc 3011–3012. See ZU-DU.
+IO Za 6 I-NA-TA-I-ZU-DI-SI-KA: ZU-DI is the first member of the compound epithet ZU-DI SI-KA ṯudī-šiqā 'Breast of Libation', after I-NA-TA-I ʿInatī 'my Anat'; its -ī is the construct vowel binding it to SI-KA. ṯudī 'breast': Ug. ṯd (DULAT 886), Arab. ṯady-, Mehri ṯódi, Harsusi ṯōdi (SED I, no. 280). Ugarit has the nursing at Athirat's breast, ynqm b ảp zd ảṯrt 'who suck at the nipples of Athirat' (KTU 1.23:24), zd an allomorph of ṯd (DULAT 983). ZU-DI-RA occurs on HT Wc 3011–3012. See ZU-DU.
 
 ### Cognates
 

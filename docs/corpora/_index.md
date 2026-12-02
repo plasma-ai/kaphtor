@@ -4,7 +4,7 @@ title: Corpus guides
 desc: What each local ancient Near East corpus holds, its rights and gaps, and how to query it.
 tags: [corpora, docs]
 created: 2026-10-22T18:14:10Z
-updated: 2026-11-18T19:59:52Z
+updated: 2026-12-01T18:00:39Z
 ---
 
 # Corpus guides
@@ -31,7 +31,7 @@ updated: 2026-11-18T19:59:52Z
 
 [[docs/corpora/cypriot-scripts|cypriot-scripts]]: Cypro-Minoan, the Cypriot syllabary and Eteocypriot as controls for Linear A, with their editions, the signary dispute, the proposed sign values and language proposals, the Eteocypriot corpus, and what this repository ships and how to query it.
 
-[[docs/corpora/egyptian-corpora|egyptian-corpora]]: Acquisition routes, file formats and gaps for the Egyptian texts layer, built on the open ORAEC/TLA corpus, with the texts that name Keftiu or the Levant.
+[[docs/corpora/egyptian-corpora|egyptian-corpora]]: Acquisition routes, file formats and gaps for all 14 open Egyptian and Coptic corpora in kaphtor (Waves 1–3), including ORAEC/TLA Earlier/Late Egyptian and Demotic, UD_Egyptian-PC, Kilani 2019 group writing, SAE Leipzig glossary, DRAT, Amarna cuneiform-vocalized Egyptian, Coptic Lexicon v1.2, Wiktionary IPA, Unikemet 18.0.0, JSesh, and HPDB hieratic.
 
 [[docs/corpora/hathitrust-search-only-volumes|hathitrust-search-only-volumes]]: Find the pages of an in-copyright HathiTrust book that hold a word, through the HTRC Extracted Features file of its scan.
 

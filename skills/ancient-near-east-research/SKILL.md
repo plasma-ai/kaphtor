@@ -1,6 +1,6 @@
 ---
 name: ancient-near-east-research
-description: Query the ancient Near East corpora and place and name authorities that kaphtor reads, locally where the data ships and one cited page at a time where it does not. Use for an Akkadian, Ugaritic, Aramaic or other ancient Near East personal or divine name, an ancient place (Pleiades, Trismegistos, iDAI.gazetteer), a DEAPS, DiCoNab, Elephantine or RSTI record, or which corpus holds a text and under what licence.
+description: Query the ancient Near East, Egyptian/Coptic, and Anatolian corpora and place and name authorities that kaphtor reads, locally where the data ships and one cited page at a time where it does not. Use for an Akkadian, Ugaritic, Aramaic, Egyptian, Coptic, Anatolian Hieroglyphic, or other ancient Near East word, sign, personal or divine name, an ancient place (Pleiades, Trismegistos, iDAI.gazetteer), a DEAPS, DiCoNab, Elephantine, TLA, Unikemet, Kilani, or RSTI record, or which corpus holds a text and under what licence.
 ---
 
 # Ancient Near East research

@@ -9,7 +9,7 @@ site: "Petras"
 period: null
 status: "SOURCE_BLOCKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T19:15:18Z
+updated: 2026-12-01T22:12:38Z
 ---
 
 # PE_Hx_028 — PE Hx 028
@@ -26,7 +26,7 @@ updated: 2026-11-30T19:15:18Z
 |---|---|
 | ID | PE_Hx_028 |
 | Common name | PE Hx 028 |
-| Object type | (ME 96/Misc 4D), fragment (Tsipopoulou & Hallager  2010, 73, 120 & 165-66). |
+| Object type | (ME 96/Misc 4D), fragment (Tsipopoulou & Hallager 2010, 73, 120 & 165-66). |
 | Category / layer | post_chic |
 | Site code | PE |
 | Transcription confidence | source_blocked |

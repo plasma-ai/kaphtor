@@ -3,7 +3,7 @@ name: wiki/names/semitic/names
 title: "Semitic names"
 desc: "The Semitic names, one page each."
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-30T14:49:44Z
+updated: 2026-12-02T11:54:09Z
 ---
 
 # Semitic names
@@ -244,7 +244,7 @@ updated: 2026-11-30T14:49:44Z
 
 [[wiki/names/semitic/names/JA_SA_JA|JA_SA_JA]]: Yašʿaya: personal name '(DN) has helped', hypocoristic. Semitic, SPECULATIVE.
 
-[[wiki/names/semitic/names/JA_SA_MU|JA_SA_MU]]: yaśmaʿū: 'He hears'—yaqtal hypocoristic personal name with frozen nominative -ū. Semitic, CANDIDATE.
+[[wiki/names/semitic/names/JA_SA_MU|JA_SA_MU]]: yaśmaʿu: 'He hears'—yaqtal hypocoristic personal name with nominative -u. Semitic, CANDIDATE.
 
 [[wiki/names/semitic/names/JA_SU_MA_TU|JA_SU_MA_TU]]: yā Šumāt: O Šumāt! (vocative yā + divine name, plural of *šum- 'name'). Semitic, CANDIDATE.
 

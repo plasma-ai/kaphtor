@@ -1,0 +1,830 @@
+{
+  "schema": "cretan_hieroglyphic_missing_sound_values_v1",
+  "title": "Cretan Hieroglyphic Missing Sound Values Map (vs. Complete Linear A Syllabary)",
+  "date": "2026-12-01",
+  "policy": {
+    "merge_into_linear_a": false,
+    "promotion_allowed": false,
+    "notes": "Diagnostic coverage primitive comparing Linear A syllabic inventory against Cretan Hieroglyphic verified & speculative sign values."
+  },
+  "summary": {
+    "total_linear_a_distinct_values": 52,
+    "total_linear_a_syllabic_signs": 53,
+    "total_linear_a_corpus_tokens": 4612,
+    "covered_expanded14_values": 14,
+    "coarse_merged_tu_du": 1,
+    "unverified_hypothesis_only_values": 10,
+    "missing_completely_values": 27,
+    "la_token_mass_covered_by_expanded14_strict_pct": 47.3,
+    "la_token_mass_covered_by_expanded14_coarse_pct": 48.9,
+    "la_token_mass_covered_incl_unverified_pct": 70.6,
+    "la_token_mass_completely_missing_pct": 29.4
+  },
+  "values": [
+    {
+      "sound_value": "ku",
+      "linear_a_signs": [
+        "AB81"
+      ],
+      "linear_a_corpus_freq": 306,
+      "ch_coverage_status": "COVERED_EXPANDED14",
+      "ch_expanded14": "CH_073",
+      "ch_active_sign_values_json": [],
+      "ch_rejected_historical": [],
+      "k1_sem_egy_unvalued_ch_candidates": [],
+      "k1_k5_leads_and_notes": []
+    },
+    {
+      "sound_value": "ka",
+      "linear_a_signs": [
+        "AB77"
+      ],
+      "linear_a_corpus_freq": 282,
+      "ch_coverage_status": "COVERED_EXPANDED14",
+      "ch_expanded14": "CH_047",
+      "ch_active_sign_values_json": [],
+      "ch_rejected_historical": [
+        "CH_047 (REJECTED)"
+      ],
+      "k1_sem_egy_unvalued_ch_candidates": [],
+      "k1_k5_leads_and_notes": []
+    },
+    {
+      "sound_value": "si",
+      "linear_a_signs": [
+        "AB41"
+      ],
+      "linear_a_corpus_freq": 237,
+      "ch_coverage_status": "COVERED_EXPANDED14",
+      "ch_expanded14": "CH_011",
+      "ch_active_sign_values_json": [
+        "CH_011 (SPECULATIVE)"
+      ],
+      "ch_rejected_historical": [],
+      "k1_sem_egy_unvalued_ch_candidates": [],
+      "k1_k5_leads_and_notes": []
+    },
+    {
+      "sound_value": "a",
+      "linear_a_signs": [
+        "AB08"
+      ],
+      "linear_a_corpus_freq": 199,
+      "ch_coverage_status": "COVERED_EXPANDED14",
+      "ch_expanded14": "CH_042",
+      "ch_active_sign_values_json": [
+        "CH_042 (PROBABLE)"
+      ],
+      "ch_rejected_historical": [],
+      "k1_sem_egy_unvalued_ch_candidates": [],
+      "k1_k5_leads_and_notes": []
+    },
+    {
+      "sound_value": "ro",
+      "linear_a_signs": [
+        "AB02"
+      ],
+      "linear_a_corpus_freq": 192,
+      "ch_coverage_status": "MISSING_NO_ACTIVE_CH_SIGN",
+      "ch_expanded14": null,
+      "ch_active_sign_values_json": [],
+      "ch_rejected_historical": [
+        "CH_070 (REJECTED)"
+      ],
+      "k1_sem_egy_unvalued_ch_candidates": [],
+      "k1_k5_leads_and_notes": []
+    },
+    {
+      "sound_value": "i",
+      "linear_a_signs": [
+        "AB28"
+      ],
+      "linear_a_corpus_freq": 189,
+      "ch_coverage_status": "UNVERIFIED_HYPOTHESIS_ONLY",
+      "ch_expanded14": null,
+      "ch_active_sign_values_json": [
+        "CH_008 (SPECULATIVE)"
+      ],
+      "ch_rejected_historical": [],
+      "k1_sem_egy_unvalued_ch_candidates": [
+        "CH_013* (bull/calf head in profile)",
+        "CH_057* (plow / crooked implement)",
+        "CH_009* (mitten / hand)",
+        "CH_018 (feline/canid head with pointed ear)",
+        "CH_008 (hand)"
+      ],
+      "k1_k5_leads_and_notes": [
+        "CH_009 (K1 *ʾid-, K3 93% Clay pick, held q_J=0.158)",
+        "CH_057 (K1 *ʾin(V)g-, K3 93% Clay pick, held q_J=0.158)"
+      ]
+    },
+    {
+      "sound_value": "ja",
+      "linear_a_signs": [
+        "AB57"
+      ],
+      "linear_a_corpus_freq": 167,
+      "ch_coverage_status": "COVERED_EXPANDED14",
+      "ch_expanded14": "CH_038",
+      "ch_active_sign_values_json": [
+        "CH_038 (CANDIDATE)"
+      ],
+      "ch_rejected_historical": [],
+      "k1_sem_egy_unvalued_ch_candidates": [],
+      "k1_k5_leads_and_notes": []
+    },
+    {
+      "sound_value": "na",
+      "linear_a_signs": [
+        "AB06",
+        "AB86"
+      ],
+      "linear_a_corpus_freq": 167,
+      "ch_coverage_status": "MISSING_NO_ACTIVE_CH_SIGN",
+      "ch_expanded14": null,
+      "ch_active_sign_values_json": [],
+      "ch_rejected_historical": [
+        "CH_062 (REJECTED)"
+      ],
+      "k1_sem_egy_unvalued_ch_candidates": [
+        "CH_028* (three-pronged plant / branch)"
+      ],
+      "k1_k5_leads_and_notes": [
+        "CH_028 (K1 *naniḳ-, K3 clay -0.26)",
+        "CH_070 (K5 Clay/All LA argmax, null)"
+      ]
+    },
+    {
+      "sound_value": "ta",
+      "linear_a_signs": [
+        "AB59"
+      ],
+      "linear_a_corpus_freq": 163,
+      "ch_coverage_status": "COVERED_EXPANDED14",
+      "ch_expanded14": "CH_034",
+      "ch_active_sign_values_json": [
+        "CH_034 (SPECULATIVE)"
+      ],
+      "ch_rejected_historical": [],
+      "k1_sem_egy_unvalued_ch_candidates": [],
+      "k1_k5_leads_and_notes": []
+    },
+    {
+      "sound_value": "te",
+      "linear_a_signs": [
+        "AB04"
+      ],
+      "linear_a_corpus_freq": 154,
+      "ch_coverage_status": "UNVERIFIED_HYPOTHESIS_ONLY",
+      "ch_expanded14": null,
+      "ch_active_sign_values_json": [
+        "CH_025 (SPECULATIVE)"
+      ],
+      "ch_rejected_historical": [],
+      "k1_sem_egy_unvalued_ch_candidates": [],
+      "k1_k5_leads_and_notes": [
+        "CH_061 (K5 Clay/All LA argmax, null; K1 Hittite rival)"
+      ]
+    },
+    {
+      "sound_value": "sa",
+      "linear_a_signs": [
+        "AB31"
+      ],
+      "linear_a_corpus_freq": 139,
+      "ch_coverage_status": "COVERED_EXPANDED14",
+      "ch_expanded14": "CH_019",
+      "ch_active_sign_values_json": [
+        "CH_019 (PROBABLE)"
+      ],
+      "ch_rejected_historical": [],
+      "k1_sem_egy_unvalued_ch_candidates": [],
+      "k1_k5_leads_and_notes": []
+    },
+    {
+      "sound_value": "da",
+      "linear_a_signs": [
+        "AB01"
+      ],
+      "linear_a_corpus_freq": 135,
+      "ch_coverage_status": "UNVERIFIED_HYPOTHESIS_ONLY",
+      "ch_expanded14": null,
+      "ch_active_sign_values_json": [
+        "CH_027 (SPECULATIVE)",
+        "CH_043 (SPECULATIVE)"
+      ],
+      "ch_rejected_historical": [],
+      "k1_sem_egy_unvalued_ch_candidates": [],
+      "k1_k5_leads_and_notes": []
+    },
+    {
+      "sound_value": "ni",
+      "linear_a_signs": [
+        "AB30"
+      ],
+      "linear_a_corpus_freq": 133,
+      "ch_coverage_status": "UNVERIFIED_HYPOTHESIS_ONLY",
+      "ch_expanded14": null,
+      "ch_active_sign_values_json": [
+        "CH_024 (SPECULATIVE)"
+      ],
+      "ch_rejected_historical": [],
+      "k1_sem_egy_unvalued_ch_candidates": [],
+      "k1_k5_leads_and_notes": []
+    },
+    {
+      "sound_value": "ki",
+      "linear_a_signs": [
+        "AB67"
+      ],
+      "linear_a_corpus_freq": 125,
+      "ch_coverage_status": "UNVERIFIED_HYPOTHESIS_ONLY",
+      "ch_expanded14": null,
+      "ch_active_sign_values_json": [
+        "CH_016 (CANDIDATE)"
+      ],
+      "ch_rejected_historical": [],
+      "k1_sem_egy_unvalued_ch_candidates": [],
+      "k1_k5_leads_and_notes": [
+        "CH_070 (K4 unlocks clay ki-re-sa, Sum=0; abstract f=74)"
+      ]
+    },
+    {
+      "sound_value": "re",
+      "linear_a_signs": [
+        "AB27"
+      ],
+      "linear_a_corpus_freq": 124,
+      "ch_coverage_status": "COVERED_EXPANDED14",
+      "ch_expanded14": "CH_031",
+      "ch_active_sign_values_json": [
+        "CH_013 (CANDIDATE)",
+        "CH_031 (CANDIDATE)"
+      ],
+      "ch_rejected_historical": [],
+      "k1_sem_egy_unvalued_ch_candidates": [],
+      "k1_k5_leads_and_notes": []
+    },
+    {
+      "sound_value": "ra",
+      "linear_a_signs": [
+        "AB60"
+      ],
+      "linear_a_corpus_freq": 118,
+      "ch_coverage_status": "COVERED_EXPANDED14",
+      "ch_expanded14": "CH_095",
+      "ch_active_sign_values_json": [
+        "CH_095 (PROBABLE)"
+      ],
+      "ch_rejected_historical": [],
+      "k1_sem_egy_unvalued_ch_candidates": [],
+      "k1_k5_leads_and_notes": []
+    },
+    {
+      "sound_value": "ma",
+      "linear_a_signs": [
+        "AB80"
+      ],
+      "linear_a_corpus_freq": 114,
+      "ch_coverage_status": "COVERED_EXPANDED14",
+      "ch_expanded14": "CH_054",
+      "ch_active_sign_values_json": [
+        "CH_054 (CANDIDATE)"
+      ],
+      "ch_rejected_historical": [],
+      "k1_sem_egy_unvalued_ch_candidates": [],
+      "k1_k5_leads_and_notes": []
+    },
+    {
+      "sound_value": "di",
+      "linear_a_signs": [
+        "AB07"
+      ],
+      "linear_a_corpus_freq": 108,
+      "ch_coverage_status": "MISSING_NO_ACTIVE_CH_SIGN",
+      "ch_expanded14": null,
+      "ch_active_sign_values_json": [],
+      "ch_rejected_historical": [],
+      "k1_sem_egy_unvalued_ch_candidates": [],
+      "k1_k5_leads_and_notes": []
+    },
+    {
+      "sound_value": "ti",
+      "linear_a_signs": [
+        "AB37"
+      ],
+      "linear_a_corpus_freq": 105,
+      "ch_coverage_status": "COVERED_EXPANDED14",
+      "ch_expanded14": "CH_049",
+      "ch_active_sign_values_json": [
+        "CH_049 (SPECULATIVE)"
+      ],
+      "ch_rejected_historical": [],
+      "k1_sem_egy_unvalued_ch_candidates": [],
+      "k1_k5_leads_and_notes": []
+    },
+    {
+      "sound_value": "pa",
+      "linear_a_signs": [
+        "AB03"
+      ],
+      "linear_a_corpus_freq": 101,
+      "ch_coverage_status": "MISSING_NO_ACTIVE_CH_SIGN",
+      "ch_expanded14": null,
+      "ch_active_sign_values_json": [],
+      "ch_rejected_historical": [],
+      "k1_sem_egy_unvalued_ch_candidates": [
+        "CH_013* (bull/calf head in profile)",
+        "CH_028* (three-pronged plant / branch)",
+        "CH_053 (two-handled jug / amphora)",
+        "CH_046 (limb-like outline)"
+      ],
+      "k1_k5_leads_and_notes": []
+    },
+    {
+      "sound_value": "mi",
+      "linear_a_signs": [
+        "AB73"
+      ],
+      "linear_a_corpus_freq": 96,
+      "ch_coverage_status": "MISSING_NO_ACTIVE_CH_SIGN",
+      "ch_expanded14": null,
+      "ch_active_sign_values_json": [],
+      "ch_rejected_historical": [],
+      "k1_sem_egy_unvalued_ch_candidates": [
+        "CH_018 (feline/canid head with pointed ear)"
+      ],
+      "k1_k5_leads_and_notes": [
+        "CH_007 (K3 DEMOTED low-power p=0.170)",
+        "CH_018 (K1 Egy. mjwt 'cat')",
+        "CH_023 (K5 All LA argmax, null)"
+      ]
+    },
+    {
+      "sound_value": "ru",
+      "linear_a_signs": [
+        "AB26"
+      ],
+      "linear_a_corpus_freq": 90,
+      "ch_coverage_status": "COVERED_EXPANDED14",
+      "ch_expanded14": "CH_077",
+      "ch_active_sign_values_json": [
+        "CH_077 (CANDIDATE)",
+        "CH_092 (SPECULATIVE)"
+      ],
+      "ch_rejected_historical": [],
+      "k1_sem_egy_unvalued_ch_candidates": [],
+      "k1_k5_leads_and_notes": []
+    },
+    {
+      "sound_value": "du",
+      "linear_a_signs": [
+        "AB51"
+      ],
+      "linear_a_corpus_freq": 78,
+      "ch_coverage_status": "COVERED_EXPANDED14",
+      "ch_expanded14": "CH_056",
+      "ch_active_sign_values_json": [
+        "CH_056 (CANDIDATE)"
+      ],
+      "ch_rejected_historical": [],
+      "k1_sem_egy_unvalued_ch_candidates": [],
+      "k1_k5_leads_and_notes": []
+    },
+    {
+      "sound_value": "tu",
+      "linear_a_signs": [
+        "AB69"
+      ],
+      "linear_a_corpus_freq": 73,
+      "ch_coverage_status": "COARSE_MERGED_WITH_DU",
+      "ch_expanded14": "CH_056 (coarse t/d)",
+      "ch_active_sign_values_json": [],
+      "ch_rejected_historical": [],
+      "k1_sem_egy_unvalued_ch_candidates": [],
+      "k1_k5_leads_and_notes": []
+    },
+    {
+      "sound_value": "ri",
+      "linear_a_signs": [
+        "AB53"
+      ],
+      "linear_a_corpus_freq": 72,
+      "ch_coverage_status": "UNVERIFIED_HYPOTHESIS_ONLY",
+      "ch_expanded14": null,
+      "ch_active_sign_values_json": [
+        "CH_010 (SPECULATIVE)"
+      ],
+      "ch_rejected_historical": [],
+      "k1_sem_egy_unvalued_ch_candidates": [
+        "CH_046 (limb-like outline)"
+      ],
+      "k1_k5_leads_and_notes": []
+    },
+    {
+      "sound_value": "se",
+      "linear_a_signs": [
+        "AB09"
+      ],
+      "linear_a_corpus_freq": 68,
+      "ch_coverage_status": "MISSING_NO_ACTIVE_CH_SIGN",
+      "ch_expanded14": null,
+      "ch_active_sign_values_json": [],
+      "ch_rejected_historical": [
+        "CH_007 (REJECTED)"
+      ],
+      "k1_sem_egy_unvalued_ch_candidates": [],
+      "k1_k5_leads_and_notes": [
+        "CH_057 (K4 unlocks clay a-se-ja)",
+        "CH_029 (K4 unlocks clay si-ja-se)"
+      ]
+    },
+    {
+      "sound_value": "u",
+      "linear_a_signs": [
+        "AB10"
+      ],
+      "linear_a_corpus_freq": 68,
+      "ch_coverage_status": "MISSING_NO_ACTIVE_CH_SIGN",
+      "ch_expanded14": null,
+      "ch_active_sign_values_json": [],
+      "ch_rejected_historical": [],
+      "k1_sem_egy_unvalued_ch_candidates": [],
+      "k1_k5_leads_and_notes": []
+    },
+    {
+      "sound_value": "ne",
+      "linear_a_signs": [
+        "AB24"
+      ],
+      "linear_a_corpus_freq": 60,
+      "ch_coverage_status": "COVERED_EXPANDED14",
+      "ch_expanded14": "CH_052",
+      "ch_active_sign_values_json": [
+        "CH_052 (PROBABLE)"
+      ],
+      "ch_rejected_historical": [],
+      "k1_sem_egy_unvalued_ch_candidates": [],
+      "k1_k5_leads_and_notes": []
+    },
+    {
+      "sound_value": "nu",
+      "linear_a_signs": [
+        "AB55"
+      ],
+      "linear_a_corpus_freq": 60,
+      "ch_coverage_status": "MISSING_NO_ACTIVE_CH_SIGN",
+      "ch_expanded14": null,
+      "ch_active_sign_values_json": [],
+      "ch_rejected_historical": [],
+      "k1_sem_egy_unvalued_ch_candidates": [
+        "CH_020 (bee)"
+      ],
+      "k1_k5_leads_and_notes": [
+        "CH_020 (K1 Ug. /nubtu/ 'honey' -> nu; 0 su frames)"
+      ]
+    },
+    {
+      "sound_value": "pi",
+      "linear_a_signs": [
+        "AB39"
+      ],
+      "linear_a_corpus_freq": 58,
+      "ch_coverage_status": "UNVERIFIED_HYPOTHESIS_ONLY",
+      "ch_expanded14": null,
+      "ch_active_sign_values_json": [
+        "CH_021 (SPECULATIVE)"
+      ],
+      "ch_rejected_historical": [],
+      "k1_sem_egy_unvalued_ch_candidates": [
+        "CH_020 (bee)",
+        "CH_032 (trefoil / floral bud on stem)"
+      ],
+      "k1_k5_leads_and_notes": [
+        "CH_020 (K1 Egy. bjt 'bee' -> pi, cf. AB39/PD34; 0 su frames)"
+      ]
+    },
+    {
+      "sound_value": "su",
+      "linear_a_signs": [
+        "AB58"
+      ],
+      "linear_a_corpus_freq": 55,
+      "ch_coverage_status": "UNVERIFIED_HYPOTHESIS_ONLY",
+      "ch_expanded14": null,
+      "ch_active_sign_values_json": [
+        "CH_035 (SPECULATIVE)"
+      ],
+      "ch_rejected_historical": [],
+      "k1_sem_egy_unvalued_ch_candidates": [
+        "CH_050 (upright arrow / spear)",
+        "CH_018 (feline/canid head with pointed ear)"
+      ],
+      "k1_k5_leads_and_notes": []
+    },
+    {
+      "sound_value": "ra2",
+      "linear_a_signs": [
+        "AB76"
+      ],
+      "linear_a_corpus_freq": 51,
+      "ch_coverage_status": "MISSING_NO_ACTIVE_CH_SIGN",
+      "ch_expanded14": null,
+      "ch_active_sign_values_json": [],
+      "ch_rejected_historical": [],
+      "k1_sem_egy_unvalued_ch_candidates": [],
+      "k1_k5_leads_and_notes": []
+    },
+    {
+      "sound_value": "wa",
+      "linear_a_signs": [
+        "AB54"
+      ],
+      "linear_a_corpus_freq": 49,
+      "ch_coverage_status": "UNVERIFIED_HYPOTHESIS_ONLY",
+      "ch_expanded14": null,
+      "ch_active_sign_values_json": [
+        "CH_037 (SPECULATIVE)"
+      ],
+      "ch_rejected_historical": [
+        "CH_041 (REJECTED)"
+      ],
+      "k1_sem_egy_unvalued_ch_candidates": [
+        "CH_016* (long-horned goat / agrimi head)",
+        "CH_046 (limb-like outline)",
+        "CH_060 (right-angle crook / carpenter's square)",
+        "CH_032 (trefoil / floral bud on stem)"
+      ],
+      "k1_k5_leads_and_notes": []
+    },
+    {
+      "sound_value": "ze",
+      "linear_a_signs": [
+        "AB74"
+      ],
+      "linear_a_corpus_freq": 47,
+      "ch_coverage_status": "MISSING_NO_ACTIVE_CH_SIGN",
+      "ch_expanded14": null,
+      "ch_active_sign_values_json": [],
+      "ch_rejected_historical": [
+        "CH_045 (REJECTED)"
+      ],
+      "k1_sem_egy_unvalued_ch_candidates": [],
+      "k1_k5_leads_and_notes": []
+    },
+    {
+      "sound_value": "qe",
+      "linear_a_signs": [
+        "AB78"
+      ],
+      "linear_a_corpus_freq": 46,
+      "ch_coverage_status": "MISSING_NO_ACTIVE_CH_SIGN",
+      "ch_expanded14": null,
+      "ch_active_sign_values_json": [],
+      "ch_rejected_historical": [],
+      "k1_sem_egy_unvalued_ch_candidates": [],
+      "k1_k5_leads_and_notes": []
+    },
+    {
+      "sound_value": "qa",
+      "linear_a_signs": [
+        "AB16"
+      ],
+      "linear_a_corpus_freq": 45,
+      "ch_coverage_status": "MISSING_NO_ACTIVE_CH_SIGN",
+      "ch_expanded14": null,
+      "ch_active_sign_values_json": [],
+      "ch_rejected_historical": [],
+      "k1_sem_egy_unvalued_ch_candidates": [],
+      "k1_k5_leads_and_notes": []
+    },
+    {
+      "sound_value": "me",
+      "linear_a_signs": [
+        "AB13"
+      ],
+      "linear_a_corpus_freq": 40,
+      "ch_coverage_status": "MISSING_NO_ACTIVE_CH_SIGN",
+      "ch_expanded14": null,
+      "ch_active_sign_values_json": [],
+      "ch_rejected_historical": [
+        "CH_020 (REJECTED)"
+      ],
+      "k1_sem_egy_unvalued_ch_candidates": [],
+      "k1_k5_leads_and_notes": []
+    },
+    {
+      "sound_value": "za",
+      "linear_a_signs": [
+        "AB17"
+      ],
+      "linear_a_corpus_freq": 38,
+      "ch_coverage_status": "MISSING_NO_ACTIVE_CH_SIGN",
+      "ch_expanded14": null,
+      "ch_active_sign_values_json": [],
+      "ch_rejected_historical": [],
+      "k1_sem_egy_unvalued_ch_candidates": [],
+      "k1_k5_leads_and_notes": []
+    },
+    {
+      "sound_value": "de",
+      "linear_a_signs": [
+        "AB45"
+      ],
+      "linear_a_corpus_freq": 34,
+      "ch_coverage_status": "MISSING_NO_ACTIVE_CH_SIGN",
+      "ch_expanded14": null,
+      "ch_active_sign_values_json": [],
+      "ch_rejected_historical": [],
+      "k1_sem_egy_unvalued_ch_candidates": [],
+      "k1_k5_leads_and_notes": []
+    },
+    {
+      "sound_value": "ṯu",
+      "linear_a_signs": [
+        "AB79"
+      ],
+      "linear_a_corpus_freq": 31,
+      "ch_coverage_status": "MISSING_NO_ACTIVE_CH_SIGN",
+      "ch_expanded14": null,
+      "ch_active_sign_values_json": [],
+      "ch_rejected_historical": [],
+      "k1_sem_egy_unvalued_ch_candidates": [],
+      "k1_k5_leads_and_notes": []
+    },
+    {
+      "sound_value": "e",
+      "linear_a_signs": [
+        "AB38"
+      ],
+      "linear_a_corpus_freq": 30,
+      "ch_coverage_status": "UNVERIFIED_HYPOTHESIS_ONLY",
+      "ch_expanded14": null,
+      "ch_active_sign_values_json": [
+        "CH_094 (SPECULATIVE)"
+      ],
+      "ch_rejected_historical": [
+        "CH_028 (REJECTED)"
+      ],
+      "k1_sem_egy_unvalued_ch_candidates": [],
+      "k1_k5_leads_and_notes": []
+    },
+    {
+      "sound_value": "o",
+      "linear_a_signs": [
+        "AB61"
+      ],
+      "linear_a_corpus_freq": 29,
+      "ch_coverage_status": "MISSING_NO_ACTIVE_CH_SIGN",
+      "ch_expanded14": null,
+      "ch_active_sign_values_json": [],
+      "ch_rejected_historical": [
+        "CH_009 (REJECTED)"
+      ],
+      "k1_sem_egy_unvalued_ch_candidates": [],
+      "k1_k5_leads_and_notes": []
+    },
+    {
+      "sound_value": "pu",
+      "linear_a_signs": [
+        "AB50"
+      ],
+      "linear_a_corpus_freq": 23,
+      "ch_coverage_status": "MISSING_NO_ACTIVE_CH_SIGN",
+      "ch_expanded14": null,
+      "ch_active_sign_values_json": [],
+      "ch_rejected_historical": [],
+      "k1_sem_egy_unvalued_ch_candidates": [
+        "CH_029* (branching fern / palm frond)"
+      ],
+      "k1_k5_leads_and_notes": []
+    },
+    {
+      "sound_value": "wi",
+      "linear_a_signs": [
+        "AB40"
+      ],
+      "linear_a_corpus_freq": 23,
+      "ch_coverage_status": "MISSING_NO_ACTIVE_CH_SIGN",
+      "ch_expanded14": null,
+      "ch_active_sign_values_json": [],
+      "ch_rejected_historical": [],
+      "k1_sem_egy_unvalued_ch_candidates": [
+        "CH_040 (ship)"
+      ],
+      "k1_k5_leads_and_notes": []
+    },
+    {
+      "sound_value": "ke",
+      "linear_a_signs": [
+        "AB44"
+      ],
+      "linear_a_corpus_freq": 16,
+      "ch_coverage_status": "MISSING_NO_ACTIVE_CH_SIGN",
+      "ch_expanded14": null,
+      "ch_active_sign_values_json": [],
+      "ch_rejected_historical": [],
+      "k1_sem_egy_unvalued_ch_candidates": [],
+      "k1_k5_leads_and_notes": []
+    },
+    {
+      "sound_value": "mu",
+      "linear_a_signs": [
+        "AB23"
+      ],
+      "linear_a_corpus_freq": 16,
+      "ch_coverage_status": "MISSING_NO_ACTIVE_CH_SIGN",
+      "ch_expanded14": null,
+      "ch_active_sign_values_json": [],
+      "ch_rejected_historical": [
+        "CH_012 (REJECTED)"
+      ],
+      "k1_sem_egy_unvalued_ch_candidates": [],
+      "k1_k5_leads_and_notes": []
+    },
+    {
+      "sound_value": "to",
+      "linear_a_signs": [
+        "AB05"
+      ],
+      "linear_a_corpus_freq": 16,
+      "ch_coverage_status": "MISSING_NO_ACTIVE_CH_SIGN",
+      "ch_expanded14": null,
+      "ch_active_sign_values_json": [],
+      "ch_rejected_historical": [],
+      "k1_sem_egy_unvalued_ch_candidates": [
+        "CH_013* (bull/calf head in profile)"
+      ],
+      "k1_k5_leads_and_notes": []
+    },
+    {
+      "sound_value": "je",
+      "linear_a_signs": [
+        "AB46"
+      ],
+      "linear_a_corpus_freq": 15,
+      "ch_coverage_status": "MISSING_NO_ACTIVE_CH_SIGN",
+      "ch_expanded14": null,
+      "ch_active_sign_values_json": [],
+      "ch_rejected_historical": [],
+      "k1_sem_egy_unvalued_ch_candidates": [],
+      "k1_k5_leads_and_notes": []
+    },
+    {
+      "sound_value": "ko",
+      "linear_a_signs": [
+        "AB70"
+      ],
+      "linear_a_corpus_freq": 14,
+      "ch_coverage_status": "MISSING_NO_ACTIVE_CH_SIGN",
+      "ch_expanded14": null,
+      "ch_active_sign_values_json": [],
+      "ch_rejected_historical": [
+        "CH_002 (REJECTED)"
+      ],
+      "k1_sem_egy_unvalued_ch_candidates": [],
+      "k1_k5_leads_and_notes": []
+    },
+    {
+      "sound_value": "po",
+      "linear_a_signs": [
+        "AB11"
+      ],
+      "linear_a_corpus_freq": 8,
+      "ch_coverage_status": "MISSING_NO_ACTIVE_CH_SIGN",
+      "ch_expanded14": null,
+      "ch_active_sign_values_json": [],
+      "ch_rejected_historical": [],
+      "k1_sem_egy_unvalued_ch_candidates": [],
+      "k1_k5_leads_and_notes": []
+    },
+    {
+      "sound_value": "bu",
+      "linear_a_signs": [
+        "A325"
+      ],
+      "linear_a_corpus_freq": 4,
+      "ch_coverage_status": "MISSING_NO_ACTIVE_CH_SIGN",
+      "ch_expanded14": null,
+      "ch_active_sign_values_json": [],
+      "ch_rejected_historical": [],
+      "k1_sem_egy_unvalued_ch_candidates": [],
+      "k1_k5_leads_and_notes": []
+    },
+    {
+      "sound_value": "nwa",
+      "linear_a_signs": [
+        "AB48"
+      ],
+      "linear_a_corpus_freq": 1,
+      "ch_coverage_status": "MISSING_NO_ACTIVE_CH_SIGN",
+      "ch_expanded14": null,
+      "ch_active_sign_values_json": [],
+      "ch_rejected_historical": [
+        "CH_006 (REJECTED)"
+      ],
+      "k1_sem_egy_unvalued_ch_candidates": [],
+      "k1_k5_leads_and_notes": []
+    }
+  ]
+}

@@ -107,6 +107,6 @@ di Mino; GlOS 2; Rabin 1963
 | [[wiki/linear-a/inscriptions/ZA/ZA/ZA11a\|ZA11a]] |  | wayn 'wine' | PROBABLE |
 | [[wiki/linear-a/inscriptions/ZA/ZA/ZA15a\|ZA15a]] |  | wayn 'wine' | PROBABLE |
 | [[wiki/linear-a/inscriptions/ZA/ZA/ZA15b\|ZA15b]] |  | wayn 'wine' | PROBABLE |
-| [[wiki/linear-a/inscriptions/ZA/ZAZb/ZAZb3\|ZAZb3]] | wine | wine | PROBABLE |
+| [[wiki/linear-a/inscriptions/ZA/ZAZb/ZAZb3\|ZAZb3]] | wayn | wine | PROBABLE |
 
 <!-- END kaphtor:record -->

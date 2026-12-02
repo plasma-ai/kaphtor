@@ -8,7 +8,7 @@ form: "RU-RA₂"
 datasets: ["unread_words"]
 attestations: ["HT11b"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-01T22:12:38Z
 ---
 
 # RU-RA₂
@@ -37,6 +37,6 @@ updated: 2026-10-24T16:17:50Z
 
 Status **unread** (nothing known).
 
-HT 11b .1 RU-RA₂ after \]DE-NU, heading the KA list; GORILA reads RU and calls SA-RA₂ practically impossible (I 23); Younger (Linear A Texts) and Uchitel (2016b, 16) read SA-RA₂. No reading.
+HT 11b .1 RU-RA₂ after \]DE-NU, heading the KA list; GORILA reads RU and calls SA-RA₂ practically impossible (I 23); Younger (Linear A Texts) and Uchitel (2016b, 16) read SA-RA₂. HT 11a .1 opens with A-RU-RA. No reading.
 
 <!-- END kaphtor:record -->

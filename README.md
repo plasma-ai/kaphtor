@@ -6,7 +6,7 @@
 <p align="center">
   <a href="wiki/linear-a/inscriptions/_index.md"><img alt="corpus: 1,719 records" src="https://img.shields.io/badge/corpus-1,719%20records-e8d9bd?style=flat-square&labelColor=0b0a08"></a>
   <a href="wiki/linear-a/inscriptions/_index.md"><img alt="translations: 530" src="https://img.shields.io/badge/translations-530-e8d9bd?style=flat-square&labelColor=0b0a08"></a>
-  <a href="wiki/linear-a/words/_index.md"><img alt="lexicon: 737 entries" src="https://img.shields.io/badge/lexicon-737%20entries-e8d9bd?style=flat-square&labelColor=0b0a08"></a>
+  <a href="wiki/linear-a/words/_index.md"><img alt="lexicon: 736 entries" src="https://img.shields.io/badge/lexicon-736%20entries-e8d9bd?style=flat-square&labelColor=0b0a08"></a>
   <a href="wiki/linear-a/words/_index.md"><img alt="names: 384" src="https://img.shields.io/badge/names-384-e8d9bd?style=flat-square&labelColor=0b0a08"></a>
   <a href="wiki/semitic-roots/_index.md"><img alt="Semitic roots: 5,189" src="https://img.shields.io/badge/Semitic%20roots-5,189-e8d9bd?style=flat-square&labelColor=0b0a08"></a>
   <a href="wiki/linear-a/signs/_index.md"><img alt="sign values: 42" src="https://img.shields.io/badge/sign%20values-42-e8d9bd?style=flat-square&labelColor=0b0a08"></a>
@@ -84,7 +84,8 @@ every inscription where it recurs.
 | Names | Every name on the tablets (people, places, gods, titles, peoples), filed by the language it is read through, with the roots the names are built from and a guide across the layers | [names](wiki/names/_index.md) |
 | Semitic roots | One page per root, with its reconstruction and its reflexes across the Semitic languages, each with its sources | [roots](wiki/semitic-roots/_index.md) |
 | Pre-Greek words | One page per Greek word classed as Pre-Greek or as an early Semitic loan, with the works that treat it, its Pre-Greek features and the Semitic comparisons proposed for it | [Pre-Greek](wiki/pre-greek/_index.md) |
-| Aegean scripts | The Eteocretan inscriptions and the analysis of their words, and the Cypro-Minoan catalogue (one page per text with its site, object type, date, script, edition of record and sources, plus translated readings word by word, grammar hypotheses, read-word lexicon, onomasticon, and 72-sign grid) | [Aegean](wiki/aegean/_index.md) |
+| Aegean scripts | The Cretan Hieroglyphic reference layer (129 CHIC signs, 387 inscriptions, comparative sign-value proposals and picture-words), the Phaistos Disc corpus and sign map, the Eteocretan inscriptions and word analysis, and the Cypro-Minoan catalogue (one page per text with its site, object type, date, script, edition of record and sources, plus translated readings word by word, grammar hypotheses, read-word lexicon, onomasticon, and 72-sign grid) | [Aegean](wiki/aegean/_index.md) |
+| Anatolian scripts | Complete 583-sign Unicode 18.0.0 Anatolian (Luwian) Hieroglyphs signary with open Luwian/Hittite lexical and corpus annotations, plus the Hittite Monuments catalogue | [Anatolian](wiki/anatolian/_index.md) |
 | Corpus guides | What each ancient Near East corpus holds, its licence and its gaps, and how to query it | [guides](docs/corpora/_index.md) |
 
 The pages are built from the [data](data/_index.md), where each dataset has a datasheet or manifest naming its
@@ -321,10 +322,11 @@ python3 models/language-id-kernel/kaphtor_kernel.py calibrate --n-perm 10000
     guide (`guide/ledger.md`, `guide/kinds/`, `guide/how_to.md`, `guide/map.md` with its map of Crete, `guide/crete.svg`)
   - `semitic-roots/`: one page per root, `<radical>/<id>_<slug>.md`
   - `pre-greek/`: one page per word, `<initial>/<key>.md`, with the ledgers `by_feature.md` and `semitic.md`
-  - `aegean/`: `eteocretan/`, and `cypro-minoan/<site code>/<siglum>.md` with `by_site.md`, `by_type.md`,
+  - `aegean/`: `cretan-hieroglyphic/`, `phaistos_disc/`, `eteocretan/`, and `cypro-minoan/<site code>/<siglum>.md` with `by_site.md`, `by_type.md`,
     `translated.md`, `grammar.md`, `lexicon.md`, `onomasticon.md` and `grid.md`
+  - `anatolian/`: `hieroglyphs/` (583 Unicode 18.0.0 Anatolian Hieroglyphs sign pages by Laroche category) and `monuments/`
 - `data/`: the datasets, each with a datasheet or manifest giving its licence and sources
-  - `linear-a/`: the corpus, sign values, lexicon, onomasticon, translations, unread words, the Eteocretan sets and
+  - `linear-a/`: the corpus, sign values, lexicon, onomasticon, translations, unread words, the Cretan Hieroglyphic reference layer, the Phaistos Disc corpus and sign map, the Eteocretan sets and
     the rival-language root keys
   - `semitic-roots/`: the root database
   - `pre-greek/`: the Pre-Greek lexicon, Beekes's Pre-Greek features and a sidecar of Wiktionary glosses
@@ -332,15 +334,20 @@ python3 models/language-id-kernel/kaphtor_kernel.py calibrate --n-perm 10000
     Syriac, Akkadian)
   - `ane/`: open-licence and public-domain ancient Near East datasets, such as the ORACC Akkadian literary glossary,
     PNM v6, Prosopographia Memphitica, Gauthier's DNG, the Kassite name concordances, the Ugarit Texts Database's
-    catalogue, the ELiSiR Eblaite lexicon, the Cypriot syllabic inscriptions of IG XV 1, a catalogue of the
+    catalogue, the ELiSiR Eblaite lexicon, the 583-sign Anatolian Hieroglyphs signary and open lexical layer, the
+    open Egyptian and Coptic reference sets (Unikemet 18.0.0 hieroglyphs, JSesh descriptions, Hieratic Palaeography
+    Database, Egyptology databases, DRAT ritual/alchemical recipes, Kilani group writing, ORAEC Coptic etymologies),
+    the Cypriot syllabic inscriptions of IG XV 1, a catalogue of the
     Cypro-Minoan texts with di Mino's readings and read-word analytical layers—grammar hypotheses, lexicon,
     onomasticon and 72-sign grid (no transcription beyond the sign groups of the words read), I.Sicily's
     Semitic inscriptions, the public inscriptions of Palmyra
     (catalogue rows and names), Marcato's Hatra names and Al-Jallad's DIANA, Safaitic and Taymanitic
     (non-commercial)
   - `share-alike/`: open-licensed reference datasets kept apart by terms—ORAEC/TLA Egyptian, TLA v18 names,
-    Trismegistos Geo, LSJ headwords and glosses, Perseus Diodorus Books 1–5, EUPT Ugaritic and LiLa LatInfLexi Latin
-    (CC BY-SA 4.0); ORACC Ugarit, Amarna and Idrimi editions (CC BY-SA 3.0); OSHB Hebrew and TLHdig 0.3
+    TLA Late Egyptian v19, TLA Demotic v18, Coptic Lexicon v1.2, UD Egyptian-PC, SAE Egyptian medical/botanical
+    glossary, Amarna cuneiform Egyptian glosses, Wiktionary Egyptian (with dated IPA), Trismegistos Geo, LSJ
+    headwords and glosses, Perseus Diodorus Books 1–5, EUPT Ugaritic and LiLa LatInfLexi Latin
+    (CC BY-SA 4.0 / CC BY 4.0 / CC0 1.0); ORACC Ugarit, Amarna and Idrimi editions (CC BY-SA 3.0); OSHB Hebrew and TLHdig 0.3
     Anatolian/Hurrian/Hattic (CC BY 4.0); ORACC Akkadian/Sumerian and ePSD2 Sumerian lexicon (CC0 1.0); and
     Pylos/Knossos Linear B tokens (CC BY-NC-SA 4.0, non-commercial)
 - `docs/`: the repository's rules and methods, and the corpus guides, starting with [docs/anatomy.md](docs/anatomy.md)

@@ -1,7 +1,7 @@
 {
   "dataset": "cretan-hieroglyphic",
   "title": "Cretan Hieroglyphic Signary, Corpus & Reference Layer",
-  "created_at": "2026-11-30T18:12:09Z",
+  "created_at": "2026-12-01T00:34:57Z",
   "license": "CC BY 4.0 (curated reference tables and indices; ERC INSCRIBE 3D manifest contains external URL pointers only; George Douros font binary is not redistributed)",
   "policy": {
     "merge_into_linear_a": false,
@@ -13,6 +13,9 @@
     "Olivier & Godart (1996), Corpus Hieroglyphicarum Inscriptionum Cretae (CHIC), Études Crétoises 31",
     "Ferrara, Montecchi & Valério (2021), Cretan Hieroglyphic sign list (FMV 2021)",
     "Meissner & Salgarella (2024), Table 7.1 Cretan Hieroglyphic–Linear A correspondences",
+    "Corazza, Ferrara & Montecchi (2024), Table 7.2 Cretan Hieroglyphic iconographic identifications",
+    "The Unicode Consortium, Unikemet 18.0.0 Egyptian Hieroglyphs database (Unicode License v3)",
+    "Kilani (2019), Vocalisation in Group Writing (open academic reference) & Thesaurus Linguae Aegyptiae (TLA)",
     "George Douros, CretanHieroglyphs.ttf CHIC G-series PUA codepoint mapping (JSON map only; font binary not shipped)",
     "ERC INSCRIBE Project (University of Bologna), 3D model web viewer pointer index (inscribercproject.com)"
   ],
@@ -21,12 +24,18 @@
     "font_map_entries": 148,
     "inscriptions": 387,
     "objects": 0,
-    "sign_values": 40,
+    "sign_values": 41,
     "signs": 129,
     "signs_with_gseries_pua": 129,
     "signs_with_corpus_stats": 129,
     "fmv2021_signs": 98,
-    "inscribe_3d_model_links": 29
+    "inscribe_3d_model_links": 29,
+    "linear_a_sound_values_tracked": 52,
+    "sign_values_active": 28,
+    "egyptian_picture_bridges": 56,
+    "syllabogram_comparative_words": 96,
+    "syllabogram_words_pictured": 86,
+    "syllabogram_words_abstract": 10
   },
   "files": {
     "cretan_hieroglyphic_ch_la_correspondences.json": {
@@ -34,40 +43,53 @@
       "sha256": "16a451d13fe92e94073e809c129e6c2a18a2e5f6ef301eb30e8c646cae4d95b5"
     },
     "cretan_hieroglyphic_font_map.json": {
-      "bytes": 107617,
-      "sha256": "096dd920a51632aa2704c14092a6feabb232bade36610557e8c6f0fcc48d7a8b"
+      "bytes": 108503,
+      "sha256": "5a4ead5ce7eeb992cc247b9791413797e1adaa637b70327d92773586d70da345"
     },
     "cretan_hieroglyphic_inscriptions.json": {
-      "bytes": 588026,
-      "sha256": "770749ae47a8f370654ba73c831aab79a8a3f60d9807fd5be6a55675fd13db2d"
+      "bytes": 590729,
+      "sha256": "89a790ea223522bd6337796d2b6fd7d5f07d2a51d2409a721de2ee4c58b922fc"
+    },
+    "cretan_hieroglyphic_missing_sound_values.json": {
+      "bytes": 23250,
+      "sha256": "b9a6318910d5ab109c40ee9067cfd8d52933c9a5975ff51afbf605438ea87622"
     },
     "cretan_hieroglyphic_objects.json": {
       "bytes": 624,
       "sha256": "bf0d1e332243e84d797718c60f47bd53606a1e1bfdcd2dece93317341f5cd2e5"
     },
     "cretan_hieroglyphic_sign_values.json": {
-      "bytes": 24772,
-      "sha256": "1ebe009a8c48ed7e20add91510098b39a843f87710f1da0032b7e6e10eb3df74"
+      "bytes": 55634,
+      "sha256": "3708c7c13df0b9550fa55cc3d570b7c7acd0954eb6781e4cadae5e7b0ab778c4"
     },
     "cretan_hieroglyphic_signs.index.json": {
-      "bytes": 40392,
-      "sha256": "39d4bcb80e5f13dd134be7b463309c4047ece76db9fbb6129fb28678d41aafc5"
+      "bytes": 41278,
+      "sha256": "afd456288ea427499597bdeab19af0209ea7c57100418d73b0f9a4a811d103b4"
     },
     "cretan_hieroglyphic_signs.json": {
-      "bytes": 704423,
-      "sha256": "4c08201cb842d079c88011ef00718d3219b82435dfa233adbf90b89c0efe8bd3"
+      "bytes": 720234,
+      "sha256": "fb369a79b43f907faedfaea0c5a442ce7c5f406061c658d50346b389a1db7fcc"
     },
     "cretan_hieroglyphic_source_manifest.json": {
-      "bytes": 25423,
-      "sha256": "dc53cefbbf1ec417fb30659d539e6b1c16fa323f568ca1ffd5c92080f5bd074a"
+      "bytes": 19960,
+      "sha256": "8a9b3c2afc0dc2b3ebeee0e78baf2cb6b6e397beaaab522aa96e0153727bf25e"
+    },
+    "cretan_syllabogram_semitic_egyptian_words.json": {
+      "bytes": 98571,
+      "sha256": "1a242af2500777300fb7e6622647c783ba2a245cd08ce6b4dbe0c225ee718666"
     },
     "fmv2021_signlist.json": {
-      "bytes": 19643,
-      "sha256": "fd365eddf324a00b6f92ed801b4f0aa85143b70b07654127f3fd2afd6d45cf07"
+      "bytes": 19617,
+      "sha256": "cdba2615b57da0d01eb240ce4698b01ca6be910e09ba3ff3edd433ebdc3b708f"
     },
     "inscribe_3d_models.json": {
       "bytes": 11524,
       "sha256": "da563ea63343be672242d085398b6d34cef5a664abcc3edb8059697dd3d46a77"
+    },
+    "phaistos_cretan_egyptian_sign_bridge.json": {
+      "bytes": 60872,
+      "sha256": "b47706961d7c2540ce02cb9f3549df74965ef2a75ad919b4f32dad1c789a7056"
     }
-  }
+  },
+  "updated_at": "2026-12-01T22:10:18Z"
 }

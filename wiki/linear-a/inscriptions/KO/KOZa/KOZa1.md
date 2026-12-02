@@ -61,7 +61,7 @@ Unicode (Linear A block):
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
-| [[wiki/linear-a/words/A/A_TA_I_star301_WA_JA\|A-TA-I-\*301-WA-JA]] | ʾata-inawaya | I make myself a dwelling | CONFIRMED | CONFIRMED (lexicon) |
+| [[wiki/linear-a/words/A/A_TA_I_star301_WA_JA\|A-TA-I-\*301-WA-JA]] | ʾatainawaya | I make myself a dwelling | CONFIRMED | CONFIRMED (lexicon) |
 | [[wiki/linear-a/words/T/TU_RU_SA\|TU-RU-SA]] | Tursa | Shield, Protector; the name Tursha | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/D/DU_star314_RE\|DU-\*314-RE]] | ḏū har | the One of the mountain | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/I/I_DA_A\|I-DA-A]] | ʾIda | of Ida; alternatively, toward Ida | PROBABLE | PROBABLE (lexicon) |

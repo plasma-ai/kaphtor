@@ -5,7 +5,7 @@ desc: "All 129 Cretan Hieroglyphic signs with CHIC p. 17 labels, exact G-series 
 tags: ["aegean", "cretan-hieroglyphic", "index"]
 kind: "cretan_hieroglyphic_index"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-01T22:12:38Z
 ---
 
 # Cretan Hieroglyphic signary index
@@ -64,7 +64,7 @@ updated: 2026-11-30T18:47:11Z
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_044\|CH_044]] | trowel | U+F212A | 133 |  |  |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_045\|CH_045]] | serrated toothed blade / saw | U+F212C | 5 | /ze/ (REJECTED) | AB74 |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_046\|CH_046]] | limb-like outline | U+F212E | 11 |  |  |
-| [[wiki/aegean/cretan-hieroglyphic/signs/CH_047\|CH_047]] | ring / circular loop with handle | U+F2130 | 21 | /ka/ (REJECTED) | AB77 |
+| [[wiki/aegean/cretan-hieroglyphic/signs/CH_047\|CH_047]] | ring / circular loop with handle | U+F2130 | 21 | /ka/ (CANDIDATE) | AB77 |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_048\|CH_048]] | cruciform / dagger-like cross | U+F2132 | 1 |  |  |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_049\|CH_049]] | arrow-like stem with drooping arms | U+F2133 | 128 | /ti/ (SPECULATIVE) | AB37 |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_050\|CH_050]] | upright arrow / spear | U+F2135 | 28 |  |  |
@@ -90,7 +90,7 @@ updated: 2026-11-30T18:47:11Z
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_070\|CH_070]] | knobbed cross | U+F215A | 66 | /ro/ (REJECTED) | AB02 |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_071\|CH_071]] | triple wavy vertical lines (water) | U+F215C | 2 |  |  |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_072\|CH_072]] | triangle | U+F215D | 8 |  |  |
-| [[wiki/aegean/cretan-hieroglyphic/signs/CH_073\|CH_073]] | circle / ring | U+F215E | 4 |  |  |
+| [[wiki/aegean/cretan-hieroglyphic/signs/CH_073\|CH_073]] | circle / ring | U+F215E | 4 | /ku/ (CANDIDATE) |  |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_074\|CH_074]] | dotted circle | U+F2160 | 1 |  |  |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_075\|CH_075]] | dotted circle / face-like disc | U+F2161 | 0 |  |  |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_076\|CH_076]] | arched dome outline | U+F2162 | 3 |  |  |

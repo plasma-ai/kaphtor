@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "corpus_id": "ud-egyptian-pc",
+  "license": "CC BY-SA 4.0",
+  "policy": {
+    "merge_into_linear_a": false,
+    "promotion_allowed": false,
+    "scope": "Old and Middle Egyptian morphosyntactic dependency treebank of Pyramid Texts and Coffin Texts (UniversalDependencies/UD_Egyptian-PC, commit 1d3ac884, CC BY-SA 4.0). Isolated comparative corpus; never merged into Linear A data."
+  },
+  "records": 3764,
+  "summary": {
+    "sentences": 3764,
+    "tokens": 42926,
+    "multiword_tokens": 1730,
+    "lemmas": 2093,
+    "splits": {
+      "train": 2290,
+      "dev": 235,
+      "test": 1239
+    },
+    "upstream_commit": "1d3ac884bb91fbd227858e701b4225d5c62c534d"
+  },
+  "files": {
+    "ud_sentences.jsonl": {
+      "sha256": "741a6850af2c72d540ab864aa96cdb5df8608df9630730076ec6774a0537e04b",
+      "bytes": 11403585,
+      "records": 3764
+    },
+    "ud_lemmas.jsonl": {
+      "sha256": "423d9163ea1a732488917acac4cfbe0b3608f4bb3712d3ce662b60de4b7b8344",
+      "bytes": 144762,
+      "records": 2093
+    }
+  },
+  "works": {
+    "UD_Egyptian-PC": "Universal Dependencies UD_Egyptian-PC contributors (Pyramid Texts & Coffin Texts treebank, commit 1d3ac884), https://github.com/UniversalDependencies/UD_Egyptian-PC, CC BY-SA 4.0."
+  }
+}

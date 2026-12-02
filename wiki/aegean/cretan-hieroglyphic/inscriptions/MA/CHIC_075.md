@@ -9,7 +9,7 @@ site: "Malia"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-01T22:12:38Z
 ---
 
 # CHIC_075 — Medallion #075
@@ -51,7 +51,7 @@ updated: 2026-11-30T18:47:11Z
 
 ## Apparatus
 
-a &#91;&#91;  &#93;&#93; accidentel ou non (peut-etre tout sur &#91;&#91;  &#93;&#93;).
+a &#91;&#91; &#93;&#93; accidentel ou non (peut-etre tout sur &#91;&#91; &#93;&#93;).
 
 ## Source
 

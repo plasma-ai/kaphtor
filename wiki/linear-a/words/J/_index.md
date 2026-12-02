@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/J
 desc: "Words whose first sign begins with J."
 created: 2026-10-24T16:17:50Z
-updated: 2026-11-20T14:16:38Z
+updated: 2026-12-02T11:48:21Z
 ---
 
 # wiki/linear-a/words/J
@@ -65,7 +65,7 @@ updated: 2026-11-20T14:16:38Z
 
 [[wiki/linear-a/words/J/JA_SA_JA|JA_SA_JA]]: Yašʿaya: personal name '(DN) has helped', hypocoristic. Lexicon, SPECULATIVE (tier 1).
 
-[[wiki/linear-a/words/J/JA_SA_MU|JA_SA_MU]]: yaśmaʿū: 'He hears'—yaqtal hypocoristic personal name with frozen nominative -ū. Lexicon, CANDIDATE (tier 2).
+[[wiki/linear-a/words/J/JA_SA_MU|JA_SA_MU]]: yaśmaʿu: 'He hears'—yaqtal hypocoristic personal name with nominative -u. Lexicon, CANDIDATE (tier 2).
 
 [[wiki/linear-a/words/J/JA_SA_RA|JA_SA_RA]]: yašara: righteous is (predicate before A-NA-NE ḥanān 'grace'). Lexicon, CANDIDATE (tier 2).
 

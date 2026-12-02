@@ -5,7 +5,7 @@ desc: "Headline counts of the Linear A record, computed from the data files."
 tags: ["linear-a", "ledger"]
 kind: "ledger"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-02T11:48:21Z
 ---
 
 # Counts
@@ -27,7 +27,7 @@ Every number on this page is computed from the data files.
 | Translations incomplete | 125 |
 | Corpus records | 1,719 |
 | Documents | 1,603 |
-| Lexicon entries | 737 |
+| Lexicon entries | 736 |
 | Resolved signs (syllabic + logogram) | 5 (2 + 3) |
 | Fraction values resolved | 3 |
 | Onomasticon entries | 384 |
@@ -56,7 +56,7 @@ GORILA 1,427 and RILA-S1 107 documents are published to the end of 2023 (1,534 i
 | CONFIRMED | 4 | 19 |
 | PROBABLE | 3 | 79 |
 | CANDIDATE | 2 | 279 |
-| SPECULATIVE | 1 | 360 |
+| SPECULATIVE | 1 | 359 |
 
 ## Signs by status
 
@@ -94,7 +94,7 @@ Sites with ten or more records; every site is in [[wiki/linear-a/by_site|by site
 | Haghia Triada | 1,111 | 1,053 | 366 | 413 |
 | Khania | 226 | 223 | 44 | 93 |
 | Phaistos | 66 | 48 | 13 | 47 |
-| Knossos | 57 | 51 | 20 | 59 |
+| Knossos | 57 | 51 | 20 | 58 |
 | Zakros | 53 | 40 | 8 | 102 |
 | Palaikastro | 25 | 25 | 10 | 40 |
 | Malia | 22 | 11 | 5 | 12 |

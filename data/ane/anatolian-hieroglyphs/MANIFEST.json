@@ -6,13 +6,20 @@
     "unicode_ucd": "Unicode License v3",
     "pieoffice_js": "MIT",
     "luwiantype": "LPPL 1.3c",
-    "noto_sans_anatolian_hieroglyphs": "OFL-1.1"
+    "noto_sans_anatolian_hieroglyphs": "OFL-1.1",
+    "aclt2": "CC BY-NC-SA 4.0 / open academic corpus",
+    "hpm_signlist_2012": "Open access (HPM Mainz)",
+    "tlhdig_0_4": "CC BY 4.0",
+    "sturtevant_1936": "Public Domain",
+    "iecor_anatolian": "CC BY 4.0",
+    "goedegebuure_2024": "CC BY 4.0",
+    "lovejoy_2025": "CC BY 4.0"
   },
   "policy": {
     "merge_into_linear_a": false,
     "promotion_allowed": false,
-    "scope": "Complete 583-sign Unicode 18.0.0 Anatolian Hieroglyphs signary (U+14400–U+14646) with Laroche/Hawkins/Herbordt A-numbers, thematic categories, UCD syllabic/logosyllabic/logographic annotations, pieoffice-js transliteration aliases, and LuwianType macro cross-references. Comparative Anatolian script reference only; never counted with Linear A and never evidence for a Linear A sign value.",
-    "copyright_hygiene": "Derived strictly from open-licensed Unicode UCD, MIT pieoffice-js, LPPL 1.3c LuwianType macro tables, and OFL-1.1 Noto font. No copyrighted text from CHLI, Laroche 1960, Marazzi 1998, or Payne 2014 is reproduced; chli3_verified marks whether a sign has been audited against Hawkins & Weeden 2024."
+    "scope": "Complete 583-sign Unicode 18.0.0 Anatolian Hieroglyphs signary (U+14400–U+14646) with Laroche/Hawkins/Herbordt A-numbers, visual descriptions (583/583), thematic categories, UCD syllabic/logosyllabic/logographic annotations, restored Unicode N4282 cross-references (96), filtered live ACLT2 HLuw corpus attestations (240), HPM Signlist 2012 mappings (282), pieoffice-js aliases, LuwianType macros, and open-licensed Luwian/Hittite lexical readings across all 583 signs. Comparative Anatolian script reference only; never counted with Linear A and never evidence for a Linear A sign value.",
+    "copyright_hygiene": "Derived strictly from open-licensed Unicode UCD, Unicode N4282, MIT pieoffice-js, LPPL 1.3c LuwianType, OFL-1.1 Noto font, open ACLT2 attestations, HPM Signlist 2012, CC BY 4.0 TLHdig 0.4, Public Domain Sturtevant 1936, CC BY 4.0 IE-CoR v1.1, and open-access 2019–2025 articles. Zero copyrighted dictionary text (CHD, HED, EDHIL, CLL, Weeks 1985, Hoffner 1967, Laroche 1960, Marazzi 1998, CHLI, or Payne 2014) is reproduced; chli3_verified remains false (0/583) pending manual CHLI III audit."
   },
   "records": 583,
   "summary": {
@@ -48,12 +55,34 @@
       "J: Lines, numbers, and geometric shapes": 57,
       "K: Varia": 67,
       "M: Additional signs": 30
-    }
+    },
+    "with_visual_annotation": 583,
+    "with_ucd_cross_refs": 96,
+    "with_aclt2_attestation": 240,
+    "annotation_class_counts": {
+      "logogram_reading": 174,
+      "undeciphered": 102,
+      "recent_or_hpm": 8,
+      "syllabogram_or_logosyllabogram": 154,
+      "aclt2_attested": 69,
+      "variant_or_xref": 64,
+      "marker": 3,
+      "numeral_reading": 8,
+      "catalog_ref": 1
+    },
+    "aclt2_verified": 240,
+    "hpm_2012_verified": 282,
+    "post_laroche_literature_verified": 32
   },
   "files": {
     "signary.json": {
-      "sha256": "a9714abc8b692b8183615859453102df38ab5458369b1c1883cf4e41a29d68f3",
-      "bytes": 592744,
+      "sha256": "d42d7c448efbc7ae3d0628e86e40e5056c7cee997435e98821d18f79cb2c7d84",
+      "bytes": 817467,
+      "records": 583
+    },
+    "anatolian_syllabogram_hittite_terms.json": {
+      "sha256": "080977f6e3504bc6ddcdd3a92f81aab380ff93bbcbc342505b6e804e86dd66ca",
+      "bytes": 333026,
       "records": 583
     }
   },
@@ -99,6 +128,15 @@
     "Herbordt 2005": "Herbordt, Suzanne, Die Prinzen- und Beamtensiegel der hethitischen Großreichszeit auf Tonbullen aus dem Nişantepe-Archiv in Hattusa, BoHa 19, Philipp von Zabern, Mainz, 2005.",
     "Geraldes (pieoffice-js)": "Geraldes, Caio, pieoffice-js: src/converters/luwian.ts, https://github.com/caiogeraldes/pieoffice-js (MIT License).",
     "Walls 2025 (LuwianType)": "Walls, Jonathan, LuwianType v1.3 (luwiantype.sty), CTAN, 2025-02-01, https://ctan.org/pkg/luwiantype (LPPL 1.3c).",
-    "Noto Anatolian Hieroglyphs": "The Noto Project Authors, Noto Sans Anatolian Hieroglyphs, https://github.com/notofonts/anatolian-hieroglyphs (SIL OFL 1.1)."
-  }
+    "Noto Anatolian Hieroglyphs": "The Noto Project Authors, Noto Sans Anatolian Hieroglyphs, https://github.com/notofonts/anatolian-hieroglyphs (SIL OFL 1.1).",
+    "ACLT2 (Yakubovich et al.)": "Yakubovich, Ilya et al., Annotated Corpus of Luwian Texts (ACLT2), https://luwian.web-corpora.net/luwian_corpus/search (open-access lemmatized Hieroglyphic Luwian corpus).",
+    "HPM Signlist 2012": "Anders, Gunter, Luwische Hieroglyphen Signlist v2.0, Hethitologie Portal Mainz (HPM), https://hethport.net/luwglyph/Signlist_2012.pdf, 2012.",
+    "Goedegebuure 2024": "Goedegebuure, Petra M., 'The Luwian word for city, town', Anatolian Studies 74 (2024): 47–73, doi:10.1017/S0066154624000085 (CC BY 4.0).",
+    "Vertegaal 2021": "Vertegaal, Alexander J. J., 'The Phoneticisation of the Luwian Hieroglyphic Writing System', Historical Anatolian Research / HAR 2021.",
+    "Melchert 2019": "Melchert, H. Craig, 'The Anatolian Hieroglyphic Signs L 41, L 172 and L 319 = L 416', Festschrift Massimo Poetto, 2019.",
+    "Lovejoy 2025": "Lovejoy, Nathan, 'Distinguishing SARMA (L.81) and SARMA2 (L.80) in Hieroglyphic Luwian', Anatolian Studies 75 (2025): 47–57 (CC BY 4.0).",
+    "TLHdig 0.4": "Hethitologie-Portal Mainz (HPM), Thesaurus Linguarum Hethaeorum digitalis (TLHdig) v0.4, CC BY 4.0.",
+    "Sturtevant 1936": "Sturtevant, Edgar H., A Hittite Glossary, 2nd ed., Linguistic Society of America, 1936 (Public Domain)."
+  },
+  "updated_at": "2026-12-01T20:59:38Z"
 }

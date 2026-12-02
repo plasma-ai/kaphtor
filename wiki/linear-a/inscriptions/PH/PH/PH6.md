@@ -64,7 +64,7 @@ Unicode (Linear A block):
 |---|---|---|---|---|
 | [[wiki/linear-a/words/I/I_NA_WA\|I-NA-WA]] | ʾi-nawā | the dwelling, abode (nominal core of the libation formula verb ʾata-i-nawa-ya; heading, set off by 𐄁) | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/A/A_RI\|A-RI]] | harrī | mountain of (construct genitive; PS \*har(r)-, h- carried by plain vowel sign) | CANDIDATE | CANDIDATE (lexicon) |
-| [[wiki/linear-a/words/I/I_ZU_RI_NI_TA\|I-ZU-RI-NI-TA]] | ṯawrīnīta | She-of-the-Bull (feminine divine name; sister form A-RI-NI-TA 'She-of-the-Lion', HT25a/ZA8) | CANDIDATE | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/I/I_ZU_RI_NI_TA\|I-ZU-RI-NI-TA]] | ʾi-ṯawrīnīta | She-of-the-Bull (feminine divine name; sister form A-RI-NI-TA 'She-of-the-Lion', HT25a/ZA8) | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/A/A_RI\|A-RI]] | harrī | mountain of (repeated frame) | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/I/I_DA_PA3_I_SA_RI\|I-DA-PA₃-I-SA-RI]] | ʾIdā bi-ʾišarī | Ida, in righteousness (toponym + b= prepositional phrase written as one word; b- with the a of the Megiddo gloss ba-di-ú, EA 245) | CANDIDATE | CANDIDATE (lexicon) |
 

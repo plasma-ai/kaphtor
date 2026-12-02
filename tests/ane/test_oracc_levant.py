@@ -76,6 +76,44 @@ def test_the_translation_of_a_found_tablet_is_shown_unit_by_unit():
 
 
 @pytest.mark.data
+def test_atf_only_ugarit_translation_is_reachable():
+    units = aneq("P347842", "--translation", "--limit", "100")
+    assert len(units) == 50
+    assert {u["project"] for u in units} == {"aemw/ugarit"}
+
+
+@pytest.mark.data
+def test_missing_translation_reports_untranslated_project():
+    done = run("-m", "tools.ane.aneq", "cuneiform", "EA 1", "--translation")
+    assert done.returncode == 0
+    assert "(no results)" in done.stdout
+    assert "aemw/myamarna" in done.stderr
+
+
+@pytest.mark.data
+def test_cuneiform_text_prints_full_transliteration():
+    rows = aneq("RS 16.156", "--text")
+    assert len(rows) == 1
+    assert rows[0]["canonical_id"] == "P503399"
+    assert len(rows[0]["transliteration"]) > 120
+    plain = run("-m", "tools.ane.aneq", "cuneiform", "RS 16.156", "--text")
+    assert plain.returncode == 0
+    assert "=== P503399 | aemw/ugarit |" in plain.stdout
+    assert rows[0]["transliteration"] in plain.stdout
+    bad = run("-m", "tools.ane.aneq", "cuneiform", "RS 16.156", "--text", "--translation")
+    assert bad.returncode == 2
+
+
+@pytest.mark.data
+def test_stats_reports_oracc_translation_counts():
+    done = run("-m", "tools.ane.aneq", "--json", "stats")
+    assert done.returncode == 0, done.stderr
+    counts = {row["view"]: row["rows"] for row in json.loads(done.stdout)}
+    assert counts["cuneiform (ORACC translation units)"] == 7122
+    assert counts["cuneiform (ORACC translated texts)"] == 1376
+
+
+@pytest.mark.data
 def test_a_name_occurrence_of_the_layer_is_found():
     done = run("tools/ane/query_proper_names.py", "Niqmaddu", "--source", "oracc-levant", "--json", "--limit", "5")
     assert done.returncode == 0, done.stderr

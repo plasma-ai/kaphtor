@@ -10,7 +10,7 @@ sign_number: "AB44"
 status: "conventional"
 value: "ke"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-02T11:48:21Z
 ---
 
 # KE
@@ -50,7 +50,6 @@ updated: 2026-10-24T16:17:50Z
 |---|---|---|
 | [[wiki/linear-a/words/star/star364_KE_MA_SE\|\*364-KE-MA-SE]] | Šakma-se | SPECULATIVE |
 | [[wiki/linear-a/words/star/star406VAS_plus_KE\|\*406VAS+KE]] | kās | CANDIDATE |
-| [[wiki/linear-a/words/A/A_RE_NE_SI_DI_star301_PI_KE_PA_JA_TA_RI_SE_TE_RI_MU_A_JA_KU\|A-RE-NE-SI-DI-\*301-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU]] | ʾAren Ṣidna bikē bayta rēšī tarīmu ʾAyaku | SPECULATIVE |
 | [[wiki/linear-a/words/D/DI_DI_ZA_KE\|DI-DI-ZA-KE]] | Dīdī-zakī | SPECULATIVE |
 | [[wiki/linear-a/words/K/KE_KI_RU\|KE-KI-RU]] | Kikkaru | SPECULATIVE |
 | [[wiki/linear-a/words/P/PI_KE\|PI-KE]] | bikē | SPECULATIVE |

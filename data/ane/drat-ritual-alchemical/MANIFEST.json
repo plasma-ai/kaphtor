@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "corpus_id": "drat-ritual-alchemical",
+  "license": "CC BY 4.0",
+  "policy": {
+    "merge_into_linear_a": false,
+    "promotion_allowed": false,
+    "scope": "Catalog of 1,362 ritual, medical-magical, and alchemical recipes across 440 Egyptian/Greco-Roman manuscripts (Dufault 2022, Zenodo 5967736, CC BY 4.0). Isolated comparative reference; never merged into Linear A data."
+  },
+  "records": 1362,
+  "summary": {
+    "recipes": 1362,
+    "distinct_manuscripts": 440,
+    "hieratic_recipes": 146,
+    "demotic_recipes": 140,
+    "coptic_recipes": 281,
+    "zenodo_record": 5967736,
+    "doi": "10.5281/zenodo.5967736",
+    "source_xlsx_sha256": "5b1eaacf67d4f48f1d7d8452a2c9ba7ddcf30e180759a23a0dde75702a8efb04"
+  },
+  "files": {
+    "drat_records.jsonl": {
+      "sha256": "6191ca8ed2224948ab538cc2911da74d6bcc67d81961742dda9b07ecc3c99d7c",
+      "bytes": 1057212,
+      "records": 1362
+    },
+    "drat_info.json": {
+      "sha256": "c63c5c7e3c2993a31610c1bdcfde7d638b8ef91e47e81cb10b9aee44d880c11b",
+      "bytes": 8278
+    }
+  },
+  "works": {
+    "DRAT v1 (Dufault 2022)": "Olivier Dufault (2022), Database of Ritual and Alchemical Texts (DRAT), Version 1, Zenodo, doi:10.5281/zenodo.5967736, CC BY 4.0."
+  }
+}

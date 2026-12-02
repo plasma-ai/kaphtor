@@ -6,7 +6,7 @@ tags: ["names", "root", "semitic"]
 kind: "name_root"
 id: "semitic:š-m-ʿ"
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-02T11:54:09Z
 ---
 
 # š-m-ʿ
@@ -27,6 +27,6 @@ updated: 2026-11-11T23:39:03Z
 
 | Name | Reading | Meaning | Documents |
 |---|---|---|---|
-| [[wiki/names/semitic/names/JA_SA_MU\|JA-SA-MU]] | yaśmaʿū | 'He hears'—yaqtal hypocoristic personal name with frozen nominative -ū | 1 |
+| [[wiki/names/semitic/names/JA_SA_MU\|JA-SA-MU]] | yaśmaʿu | 'He hears'—yaqtal hypocoristic personal name with nominative -u | 1 |
 
 <!-- END kaphtor:record -->

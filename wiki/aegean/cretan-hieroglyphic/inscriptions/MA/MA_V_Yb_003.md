@@ -9,7 +9,7 @@ site: "Malia"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T19:15:18Z
+updated: 2026-12-01T22:12:38Z
 ---
 
 # MA_V_Yb_003 — MA/V Yb 03
@@ -26,7 +26,7 @@ updated: 2026-11-30T19:15:18Z
 |---|---|
 | ID | MA_V_Yb_003 |
 | Common name | MA/V Yb 03 |
-| Object type | MASM 93.0540.28, amphora handle  (Schoep, Ilse. 1995. "A New Cretan  Hieroglyphi |
+| Object type | MASM 93.0540.28, amphora handle (Schoep, Ilse. 1995. "A New Cretan Hieroglyphi |
 | Category / layer | post_chic |
 | Site code | MA |
 | Transcription confidence | medium |

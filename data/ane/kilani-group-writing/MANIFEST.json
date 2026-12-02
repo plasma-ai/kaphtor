@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "corpus_id": "kilani-group-writing",
+  "license": "CC BY 4.0",
+  "policy": {
+    "merge_into_linear_a": false,
+    "promotion_allowed": false,
+    "scope": "Structured tables extracted from Marwan Kilani (2019), Vocalisation in Group Writing: A New Proposal (LingAeg StudMon 20, doi:10.37011/studmon.20, CC BY 4.0). Isolated comparative vocalization reference; never merged into Linear A data."
+  },
+  "records": 289,
+  "summary": {
+    "attestations": 101,
+    "period_1": 26,
+    "period_2": 52,
+    "period_3": 23,
+    "with_semitic_refs": 56,
+    "groups": 63,
+    "word_index": 125,
+    "doi": "10.37011/studmon.20",
+    "source_pdf_sha256": "028eb36fdeb217177250c7f7ca0ce3099336698ffaa1410d0183ed64922d9973"
+  },
+  "files": {
+    "kilani_attestations.jsonl": {
+      "sha256": "4de7d624cc270b57fe962487f39884d6498262ce0e169e6af030f5a4050ff690",
+      "bytes": 92152,
+      "records": 101
+    },
+    "kilani_groups.jsonl": {
+      "sha256": "6904dda69bf6c58972483a92e1fba1b00b09d469380464b5fecb1e7fd97df200",
+      "bytes": 16309,
+      "records": 63
+    },
+    "kilani_word_index.jsonl": {
+      "sha256": "157ae22d340f69c38590e4fc76d5bdb2d1cd91f5dbcf55564af0fa196fb5d120",
+      "bytes": 28231,
+      "records": 125
+    }
+  },
+  "works": {
+    "Kilani 2019 (LingAeg StudMon 20)": "Marwan Kilani (2019), Vocalisation in Group Writing: A New Proposal, Lingua Aegyptia – Studia Monographica 20 (Hamburg: Widmaier Verlag), doi:10.37011/studmon.20, CC BY 4.0."
+  }
+}

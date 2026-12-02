@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "dādu-nā-…"
 attestations: ["DRAZg1"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-02T11:48:21Z
 ---
 
 # DA-DU-*301
@@ -41,7 +41,11 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-DRA Zg 1, a five-sign retrograde graffito on a clay reel from Drama-Kajrjaka, Bulgaria: DA-DU-\*301̣-\[?\]-\[?\], the last two signs unread; RILA-S1 D 24 classes the inscription as doubtful. DA-DU opens DA-DU-MI-NE on KN Zf 31 and DA-DU-MA-TA on HT 95a. With \*301 = na, dādu-nā 'our beloved': Amorite dādum, dawdum 'beloved' (DAWD-UM, Gelb 1980, no. 1437), with Ugaritic -nā 'our' after the case vowel, as malku-nā 'our king'. No divider follows \*301, so the word runs on into the two lost signs. Rival: the Amorite name type dawdān- (Gelb 1980, nos. 1397, 1407–1408, 1416–1419; Da-da-nu-um, Huffmon 1965, 28). See DA-DU-MI-NE and TA-DI.
+DRA Zg 1, a five-sign retrograde graffito on a clay reel from Drama-Kajrjaka, Bulgaria: DA-DU-\*301̣-\[?\]-\[?\], the last two signs unread; RILA-S1 D 24 classes the inscription as doubtful, as Del Freo and Zurbach's list does (2011, 86).
+
+DA-DU opens DA-DU-MI-NE on KN Zf 31 and DA-DU-MA-TA on HT 95a. With \*301 = na, dādu-nā 'our beloved': Amorite dādum, dawdum 'beloved' (DAWD-UM, Gelb 1980, no. 1437), with Ugaritic -nā 'our' after the case vowel, as malku-nā 'our king'; WI-DI-NA Widdinā 'our Beloved' (HT 28b) sets the same suffix on a word of the same sense. No divider follows \*301, so the word runs on into the two lost signs.
+
+Rival: the Amorite name type dawdān- (Gelb 1980, nos. 1397, 1407–1408, 1416–1419; Da-da-nu-um, Huffmon 1965, 28), at Mari Dadanum (FM V, 282) and at Ugarit the man's name ddn (KTU 4.760:5), beside which DULAT sets syllabic du-du-nu (Ug 5 86:9; DULAT 264, 280). See DA-DU-MI-NE and TA-DI.
 
 ### Cognates
 
@@ -54,7 +58,7 @@ DRA Zg 1, a five-sign retrograde graffito on a clay reel from Drama-Kajrjaka, Bu
 
 ### Source
 
-Fol and Schmitt 2000, 56–62; Gelb 1980; Huffmon 1965; Huehnergard 2012, 33–34; RILA-S1 D 24
+Fol and Schmitt 2000, 56–62; Gelb 1980; Huffmon 1965; Huehnergard 2012, 33–34; RILA-S1 D 24; Del Freo and Zurbach 2011; DULAT
 
 ## Attestations
 

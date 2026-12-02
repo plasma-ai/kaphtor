@@ -12,7 +12,7 @@ confidence_score: 0.45
 reading: "ʾi-ṯawrīnīta"
 attestations: ["PH6"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-02T12:57:43Z
 ---
 
 # I-ZU-RI-NI-TA
@@ -67,7 +67,7 @@ di Mino; Pagan 1998; GlOS 2; Huehnergard 2012; Tropper 2000; Fischer 2002
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/PH/PH/PH6\|PH6]] | ṯawrīnīta | She-of-the-Bull (feminine divine name; sister form A-RI-NI-TA 'She-of-the-Lion', HT25a/ZA8) | CANDIDATE |
+| [[wiki/linear-a/inscriptions/PH/PH/PH6\|PH6]] | ʾi-ṯawrīnīta | She-of-the-Bull (feminine divine name; sister form A-RI-NI-TA 'She-of-the-Lion', HT25a/ZA8) | CANDIDATE |
 
 ## Onomasticon
 

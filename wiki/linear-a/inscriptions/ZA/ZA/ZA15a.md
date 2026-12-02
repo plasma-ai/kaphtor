@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "complete"
 words: ["*47-KU-NA", "*364-KE-MA-SE", "I-TI-NI-SA", "JA-SA-MU", "JI-NU-MA-RE", "ME-VIN", "MI-ZA-SE", "QE-SI-ZU-E", "SA", "SA-MI-DA-E", "SI-PI-KI"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-02T11:48:21Z
 ---
 
 # ZA15a
@@ -70,7 +70,7 @@ Unicode (Linear A block):
 
 **SPECULATIVE**, complete.
 
-> The prefect: wine-beer (SA-VIN). Gift for the Heroes 57; ʾItniša 10. Mixed wine: for the corvée gang 3; wine-stewards 6; libation portions 2½; Yaśmaʿū 5; groats 4; the one of Shechem 5.
+> The prefect: wine-beer (SA-VIN). Gift for the Heroes 57; ʾItniša 10. Mixed wine: for the corvée gang 3; wine-stewards 6; libation portions 2½; Yaśmaʿu 5; groats 4; the one of Shechem 5.
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
@@ -81,9 +81,9 @@ Unicode (Linear A block):
 | [[wiki/linear-a/words/I/I_TI_NI_SA\|I-TI-NI-SA]] | ʾItniša | ʾItniša (personal name), the Mari name IT-NU-ŠA | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/M/ME_VIN\|ME-VIN]] | mesek | mixed wine (wine-section heading) | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/M/MI_ZA_SE\|MI-ZA-SE]] | mizza-se | for the corvée gang (terminative -SE) | SPECULATIVE | SPECULATIVE (lexicon) |
-| [[wiki/linear-a/words/star/star28B_NU_MA_RE\|\*28B-NU-MA-RE]] | yinumare | wine-lords, wine-stewards (personnel category) | CANDIDATE |  |
+| [[wiki/linear-a/words/star/star28B_NU_MA_RE\|\*28B-NU-MA-RE]] | yīnu-mārē | wine-lords, wine-stewards (personnel category) | CANDIDATE |  |
 | [[wiki/linear-a/words/S/SI_PI_KI\|SI-PI-KI]] | šipkī | pourings, libation portions (wine administration term) | CANDIDATE | CANDIDATE (lexicon) |
-| [[wiki/linear-a/words/J/JA_SA_MU\|JA-SA-MU]] | yaśmaʿū | 'He hears'—yaqtal hypocoristic personal name with frozen nominative -ū | CANDIDATE | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/J/JA_SA_MU\|JA-SA-MU]] | yaśmaʿu | 'He hears'—yaqtal hypocoristic personal name with nominative -u | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/S/SA_MI_DA_E\|SA-MI-DA-E]] | samidē | groats, semolina, processed grain | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/star/star364_KE_MA_SE\|\*364-KE-MA-SE]] | Šakma-se | the one of Šakmu (Shechem) (gentilic in -SE on the toponym) | SPECULATIVE | SPECULATIVE (lexicon) |
 

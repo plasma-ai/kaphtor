@@ -9,7 +9,7 @@ site: "Petras"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T19:15:18Z
+updated: 2026-12-01T22:12:38Z
 ---
 
 # PE_Hx_027 — PE Hx 027
@@ -26,7 +26,7 @@ updated: 2026-11-30T19:15:18Z
 |---|---|
 | ID | PE_Hx_027 |
 | Common name | PE Hx 027 |
-| Object type | (ME 97/0051F), fragment (Tsipopoulou & Hallager 2010,  73, 119 & 165-66). |
+| Object type | (ME 97/0051F), fragment (Tsipopoulou & Hallager 2010, 73, 119 & 165-66). |
 | Category / layer | post_chic |
 | Site code | PE |
 | Transcription confidence | medium |

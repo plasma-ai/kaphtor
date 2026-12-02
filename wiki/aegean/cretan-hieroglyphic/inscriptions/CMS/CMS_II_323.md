@@ -9,7 +9,7 @@ site: "CMS seals"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T19:15:18Z
+updated: 2026-12-01T22:12:38Z
 ---
 
 # CMS_II_323 — CMS II 3.23
@@ -26,7 +26,7 @@ updated: 2026-11-30T19:15:18Z
 |---|---|
 | ID | CMS_II_323 |
 | Common name | CMS II 3.23 |
-| Object type | amygdaloid of black steatite, from Knossos, a  "house south of  the palace," per |
+| Object type | amygdaloid of black steatite, from Knossos, a "house south of the palace," per |
 | Category / layer | post_chic |
 | Site code | CMS |
 | Transcription confidence | medium |

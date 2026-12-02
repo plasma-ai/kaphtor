@@ -1,0 +1,224 @@
+{
+  "sheet": "Info",
+  "rows": [
+    [
+      "Databse of Ritual and Alchemical Texts (DRAT)"
+    ],
+    [
+      "Version 1"
+    ],
+    [
+      "3 February 2022"
+    ],
+    [
+      "Summary"
+    ],
+    [
+      "Includes ritual and alchemical recipes as well as “fixed ritual” also known as “applied texts” (e.g. amulets) that were written on various supports between 2000 BCE and 1100 CE."
+    ],
+    [
+      "Version 1 contains 440 ritual and alchemical texts from Egypt dating from the Middle Kingdom to the last years of the Fatimid dynasty."
+    ],
+    [
+      "Recipes were collected from the following collections (exceptions below):"
+    ],
+    [
+      "K. Preisendanz et al. (ed.), Papiry Graecae Magicae, 2nd ed., 2. vol., Stuttgart, 1973–4."
+    ],
+    [
+      "J. F. Borghouts. 1978: Ancient Egyptian Magical Texts, Leiden."
+    ],
+    [
+      "R. Halleux. 1981: Papyrus de Leyde, Papyrus de Stockholm, Fragments de recettes. Les alchimistes grecs 1, Paris."
+    ],
+    [
+      "R. W. Daniel and F. Maltomini. 1990–92: Supplementum magicum, 2 vols, Opladen."
+    ],
+    [
+      "H. D. Betz (ed.), The Greek Magical Papyri in Translation, Including the Demotic Spells, 2nd ed., The University of Chicago Press, 1992"
+    ],
+    [
+      "M. W. Meyer and R. Smith. 1994: Ancient Christian Magic: Coptic Texts of Ritual Power, San Francisco."
+    ],
+    [
+      "K. A. Worp, J. E. G. Whitehorne and R. W. Daniel (eds) 1995: Greek Papyri from Kellis, Volume 1, Oxford."
+    ],
+    [
+      "W.-P. Funk, A. Alcock, and I Gardner (eds) 1999: Coptic documentary texts from Kellis, Volume 1, Oxford."
+    ],
+    [
+      "V. H. Sederholm, V. H. 2006: Papyrus British Museum 10808 and Its Cultural and Religious Setting, Leiden."
+    ],
+    [
+      "Recipes discarded (following Dieleman 2019: 289n13)"
+    ],
+    [
+      "PGM XXVI (fragment of the Sortes Astrampsychi)"
+    ],
+    [
+      "PGM XXXVII (Greek translation of Egyptian priestly oath as contained in the Book of the Temple)"
+    ],
+    [
+      "PGM XXXa–f"
+    ],
+    [
+      "PGM XXXIa–c,"
+    ],
+    [
+      "PGM LXXIII-LXXVI (oracle tickets)"
+    ],
+    [
+      "Also discarded"
+    ],
+    [
+      "PGM XXIII (from the Kestoi of Africanus)"
+    ],
+    [
+      "PGM XXVa-d (unpublished)"
+    ],
+    [
+      "PGM XXIX (poem)"
+    ],
+    [
+      "PGM CXXVa-f (too fragmentary)"
+    ],
+    [
+      "PGM XXXIV (prob. from a novel)"
+    ],
+    [
+      "PGM LIII-LVI (unpublished)"
+    ],
+    [
+      "PGM CXVIII (unpublished)"
+    ],
+    [
+      "Sources for the archive hypotheses (column AB)"
+    ],
+    [
+      "K. Dosoo, K. 2016: \"A History of the Theban Magical Library,\" Bulletin of the American Society of Papyrologists 53, 251–274."
+    ],
+    [
+      "K. Dosoo, K. 2016: \"Magical Discourses, Ritual Collections: Cultural Trends and Private Interests in Egyptian Handbooks and Archives,\" in T. Derda, A. Łajtar, and J. Urbanik (eds), Proceedings of the 27th International Congress of Papyrology Warsaw, 29 July – 3 August 2013, Warsaw, 699–716."
+    ],
+    [
+      "Sources for information regarding handwriting proficiency (columns AE–AH)"
+    ],
+    [
+      "Nodar, A. 2017: ‘El aprendizaje y la escritura de la magia’, in I. Canzobre, E. Chronopoulou, M. Blanco Cesteros, and E. Suárez Mansilla (eds), Magikè Téchne: Formación y Consideración Social Del Mago En El Mundo Antiguo, 215–224. Available from <https://doi.org/10.2307/j.ctt22p7gz1>."
+    ],
+    [
+      "SuppMag"
+    ],
+    [
+      "Abbreviations"
+    ],
+    [
+      "Bagnall 2009",
+      "R. S. Bagnall. 2009: Early Christian Books in Egypt, Oxford."
+    ],
+    [
+      "Borghouts 1978",
+      "J. F. Borghouts. 1978: Ancient Egyptian Magical Texts, Leiden."
+    ],
+    [
+      "Brashear 1995",
+      "W. M. Brashear. 1995: \"The Greek Magical Papyri. An Introduction and Survey; Annotated Bibliography (1928-1994),\" in W. Haase (ed.), Aufstieg Und Niedergang Der Römischen Welt 2.18.5, Berlin."
+    ],
+    [
+      "Chronopoulou 2017",
+      "E. Chronopoulou. 2017: \"PGM VI: A Lost Part of PGM II,\" Symbolae Osloenses 91, 118–125."
+    ],
+    [
+      "Dieleman 2011",
+      "J. Dieleman. 2011: \"Scribal Practices in The Production of Magic Handbooks in Egypt,\" in G. Bohak, Y. Harari, and S. Shaked (eds), Continuity and Innovation in the Magical Tradition, Leiden, p. 85–118."
+    ],
+    [
+      "Dieleman 2019",
+      "J. Dieleman. 2019: \"The Greco-Egyptian Magical Papyri,\" in D. Frankfurter (ed.), Guide to the Study of Ancient Magic, Leiden."
+    ],
+    [
+      "Faraone 2000",
+      "Faraone, C. A. 2000: ‘Handbooks and Anthologies: The Collection of Greek and Egyptian Incantations in Hellenistic Egypt’, Archiv Für Religionsgeschichte 2, 195–214."
+    ],
+    [
+      "Funk et al. 1999",
+      "W.-P. Funk, A. Alcock, and I. Gardner (eds) 1999: Coptic documentary texts from Kellis, Volume 1, Oxford."
+    ],
+    [
+      "GMP",
+      "H. D. Betz. (ed.) 1992: The Greek magical papyri in translation : including the Demotic spells, 2nd ed., Chicago."
+    ],
+    [
+      "Halleux 1981",
+      "R. Halleux. 1981: Papyrus de Leyde, Papyrus de Stockholm, Fragments de recettes. Les alchimistes grecs 1, Paris."
+    ],
+    [
+      "Kambitsis 1976",
+      "S. Kambitsis. 1976: \"Une nouvelle tablette magique d’Égypte. Musée du Louvre, inv. E 27145 - IIIe/Ive siècle,\" Bulletin de l’Institut Français d’Archéologie Orientale 76, 213–223."
+    ],
+    [
+      "Kenyon 1893",
+      "F. G. Kenyon. 1893: Greek Papyri in the British Museum. Catalogue with Text., Vol. 1, London."
+    ],
+    [
+      "Love 2016",
+      "E. O. D. Love. 2016: Code-Switching with the Gods: The Bilingual (Old Coptic-Greek) Spells of PGM IV (P. Bibliothèque Nationale Supplément Grec. 574) and Their Linguistic, Religious, and Socio-Cultural Context in Late Roman Egypt, Berlin."
+    ],
+    [
+      "Maltomini 1995",
+      "F. Maltomini. 1995: \"P.Lond. 121 (= PGM VII), 1-221: Homeromanteion,\" Zeitschrift Für Papyrologie Und Epigraphik 106, 107–122."
+    ],
+    [
+      "Martín Hernández 2015",
+      "R. Martín Hernández. 2015: \"A Coherent Division of a Magical Handbook. Using Lectional Signs in P.Lond. I 121 (PGM VII),\" Segno e Testo 13, 147–164."
+    ],
+    [
+      "Meyer and Smith 1994",
+      "M. W. Meyer and R. Smith. 1994: Ancient Christian Magic: Coptic Texts of Ritual Power, San Francisco."
+    ],
+    [
+      "Monte 2015",
+      "A. Monte. 2015: \"Un manuale di magia greco a Berlino: il Papyrus Berolinensis Inv. 5026,\" in M. de Haro Sanchez (ed.), Écrire la magie dans l’antiquité, Liège."
+    ],
+    [
+      "Nodar Dominguez 2017",
+      "A. Nodar Domínguez, \"El aprendizaje y la escritura de la magia,\" in E. Suárez et al. Magikè Téchne: Formación y consideración social del mago en el Mundo Antiguo, Madrid, p. 215-224"
+    ],
+    [
+      "PGM",
+      "K. Preisendanz et al. (ed.), Papiry Graecae Magicae, 2nd ed., 2. vol., Stuttgart, 1973–4."
+    ],
+    [
+      "Poethke et al. 2012",
+      "G. Poethke, S. Prignitz, and V. Vaelske. 2012: Das Aktenbuch des Aurelios Philammon Prozessberichte, annona militaris und Magie in BGU iv 1024-1027. Archiv für Papyrusforschung und verwandte Gebiete 34, Berlin."
+    ],
+    [
+      "Preisendanz 1933",
+      "K. Preisendanz. 1933: Papyrusfunde und Papyrusforschung, Leipzig."
+    ],
+    [
+      "Sederholm 2006",
+      "V. H. Sederholm, V. H. 2006: Papyrus British Museum 10808 and Its Cultural and Religious Setting, Leiden."
+    ],
+    [
+      "SGD",
+      "D. R. Jordan. 1985. \"A Survey of Greek Defixiones Not Included in the Special Corpora,\" Greek, Roman, and Byzantine Studies 26.2, 151–97."
+    ],
+    [
+      "SuppMag",
+      "R. W. Daniel and F. Maltomini. 1990–92: Supplementum magicum, 2 vols, Opladen."
+    ],
+    [
+      "Wessely 1893",
+      "C. Wessely. 1893: Neue Griechische Zauberpapyri. Denkschriften der Kaiserlichen Akademie der Wissenschaften in Wien - Philosophisch-Historische Classe 42, Vienna."
+    ],
+    [
+      "Worp et al. 1995",
+      "K. A. Worp, J. E. G. Whitehorne and R. W. Daniel (eds) 1995: Greek Papyri from Kellis, Volume 1, Oxford."
+    ],
+    [
+      "Wortmann 1968",
+      "D. Wortmann, \"Neue magische Texte,\" Bonner Jahrbucher 168 (1968)"
+    ]
+  ]
+}

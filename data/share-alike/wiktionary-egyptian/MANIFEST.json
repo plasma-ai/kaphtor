@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "corpus_id": "wiktionary-egyptian",
+  "license": "CC BY-SA 4.0",
+  "policy": {
+    "merge_into_linear_a": false,
+    "promotion_allowed": false,
+    "scope": "English Wiktionary Ancient Egyptian lexical entries extracted via Kaikki.org / Wiktextract (CC BY-SA 4.0): English glosses, dated Old/Middle/Late Egyptian IPA vocalization reconstructions, grammatical forms, and etymology notes. Secondary heuristic vocalization layer; verify against primary Coptic, cuneiform transcriptions, or TLA/AED. Isolated in data/share-alike/; never merged into Linear A data."
+  },
+  "records": 5459,
+  "summary": {
+    "entries": 5459,
+    "entries_with_ipa": 4321,
+    "entries_with_etymology": 2516
+  },
+  "files": {
+    "wiktionary_egyptian.jsonl": {
+      "sha256": "dda0359e0a31b7b8f4c88aab062082faac66dff2d2f5833f068b1e7f54b27490",
+      "bytes": 3579055,
+      "records": 5459
+    }
+  },
+  "works": {
+    "Wiktionary Ancient Egyptian (via Kaikki.org)": "English Wiktionary contributors, Ancient Egyptian entries, extracted via Tatu Ylonen's Wiktextract / Kaikki.org (https://kaikki.org/dictionary/Egyptian/), CC BY-SA 4.0."
+  }
+}

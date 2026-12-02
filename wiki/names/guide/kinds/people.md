@@ -5,7 +5,7 @@ desc: "The personal names, across every layer."
 tags: ["names", "kind"]
 kind: "ledger"
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-02T11:54:09Z
 ---
 
 # People
@@ -112,7 +112,7 @@ updated: 2026-11-11T23:39:03Z
 | [[wiki/names/semitic/names/JA_RE_MI\|JA-RE-MI]] | Yarīm | personal name, '(DN) is exalted' (Amorite type) | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/JA_RU_MA_NE\|JA-RU-MA-NE]] | Yarīmān | personal name, '(DN) is exalted', with hypocoristic -ān (Amorite type) | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/JA_SA_JA\|JA-SA-JA]] | Yašʿaya | personal name '(DN) has helped', hypocoristic | [[wiki/names/semitic/_index\|Semitic]] | 1 |
-| [[wiki/names/semitic/names/JA_SA_MU\|JA-SA-MU]] | yaśmaʿū | 'He hears'—yaqtal hypocoristic personal name with frozen nominative -ū | [[wiki/names/semitic/_index\|Semitic]] | 1 |
+| [[wiki/names/semitic/names/JA_SA_MU\|JA-SA-MU]] | yaśmaʿu | 'He hears'—yaqtal hypocoristic personal name with nominative -u | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/JA_WA_PI\|JA-WA-PI]] | Yawpiʿ | Yawpiʿ 'He has shone forth' (personal name) | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/JA_WI\|JA-WI]] | Yawī | personal name, '(he) gives life', the bare form of the Amorite Yawi-DN names | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/unread/names/JA_star345\|JA-\*345]] |  |  | [[wiki/names/unread/_index\|Unread]] | 1 |

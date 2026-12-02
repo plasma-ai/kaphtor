@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "ʾabkī"
 attestations: ["KNZb40"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-01T22:12:38Z
 ---
 
 # A-PA-KI
@@ -51,7 +51,7 @@ KN Zb 40 .1 A-PA-KI, then U-NA-A, incised on a pithoid jar from the Unexplored M
 | Akkadian | bakû 'weep' (ORACC CAMS; 3cs preterite ibki, so 1cs abki); a-bak-ki = G present 1cs abakki (ORACC P273162, P338383) |
 | Ugaritic | bky 'weeping, lament'; G prefix ỉbky, ảky, tbky, ybky (DULAT 217f.) |
 | Eblaite | da-ba-ga tabkay, G prefix; ib-gi yibkī, a name (GlOS 1, 115) |
-| Geʿez | bäkäyä 'flere, plorare, lamentari' (Dillmann 1865, no. 4035), imperfect of the yəqättəl type |
+| Geʿez | bäkäyä 'flere, plorare, lamentari' (Dillmann 1865, no. 4035); 1cs imperfect ʾəbakki 'I weep', እበኪ (Kəbra nagaśt 60) |
 
 ### Source
 

@@ -2,7 +2,7 @@
   "generated_at": "2026-05-25T14:36:26+00:00",
   "local_files": [
     {
-      "path": "research-archive/images/scripts/cretan-hieroglyphic/Anastasiadou-Seals-2016.pdf",
+      "path": "[local reference]",
       "relative_path": "images/scripts/cretan-hieroglyphic/Anastasiadou-Seals-2016.pdf",
       "exists": true,
       "size_bytes": 3368921,
@@ -10,7 +10,7 @@
       "kind": "pdf"
     },
     {
-      "path": "research-archive/images/scripts/cretan-hieroglyphic/CretanHieroglyphs-guide.pdf",
+      "path": "[local reference]",
       "relative_path": "images/scripts/cretan-hieroglyphic/CretanHieroglyphs-guide.pdf",
       "exists": true,
       "size_bytes": 1627147,
@@ -18,7 +18,7 @@
       "kind": "pdf"
     },
     {
-      "path": "research-archive/images/scripts/cretan-hieroglyphic/Ferrara-CH-Sign-Repertoires-2024.pdf",
+      "path": "[local reference]",
       "relative_path": "images/scripts/cretan-hieroglyphic/Ferrara-CH-Sign-Repertoires-2024.pdf",
       "exists": true,
       "size_bytes": 901713,
@@ -26,7 +26,7 @@
       "kind": "pdf"
     },
     {
-      "path": "research-archive/sources/Ferrara-Montecchi-Valerio-CH-LA-2022.pdf",
+      "path": "[local reference]",
       "relative_path": "sources/Ferrara-Montecchi-Valerio-CH-LA-2022.pdf",
       "exists": true,
       "size_bytes": 1796224,
@@ -34,7 +34,7 @@
       "kind": "pdf"
     },
     {
-      "path": "linear-a-research/assets/scripts/fonts/CretanHieroglyphs.ttf",
+      "path": "[local reference]",
       "relative_path": "assets/scripts/fonts/CretanHieroglyphs.ttf",
       "exists": true,
       "size_bytes": 1421828,
@@ -104,7 +104,7 @@
       "label": "CHIC Cretan Hieroglyphic corpus inscriptions Olivier Godart",
       "use": "Goal 54 live Exa source discovery",
       "access_status": "search_metadata",
-      "local_or_remote_locator": "research-archive/artifacts/linear-a-cretan-hieroglyphic-cross-script-metadata-completion/source_raw/exa_chic_cretan_hieroglyphic_corpus_inscriptions_olivier_godart.json",
+      "local_or_remote_locator": "[local reference]",
       "top_urls": [
         "https://editions.efa.gr/?id=216&r=publication",
         "https://www.torrossa.com/it/resources/an/4797550",
@@ -118,7 +118,7 @@
       "label": "Ferrara 2024 Cretan Hieroglyphic sign repertoires",
       "use": "Goal 54 live Exa source discovery",
       "access_status": "search_metadata",
-      "local_or_remote_locator": "research-archive/artifacts/linear-a-cretan-hieroglyphic-cross-script-metadata-completion/source_raw/exa_ferrara_2024_cretan_hieroglyphic_sign_repertoires.json",
+      "local_or_remote_locator": "[local reference]",
       "top_urls": [
         "https://cris.unibo.it/retrieve/e402b108-7d20-4ae3-b3e5-79c872eb53e4/Cretan%20Hieroglyphic_CUP.pdf",
         "https://cris.unibo.it/handle/11585/991456",
@@ -132,7 +132,7 @@
       "label": "Ferrara Montecchi Valerio 2022 relationship Cretan Hieroglyphic Linear A",
       "use": "Goal 54 live Exa source discovery",
       "access_status": "search_metadata",
-      "local_or_remote_locator": "research-archive/artifacts/linear-a-cretan-hieroglyphic-cross-script-metadata-completion/source_raw/exa_ferrara_montecchi_valerio_2022_relationship_cretan_hieroglyphic_linear_a.json",
+      "local_or_remote_locator": "[local reference]",
       "top_urls": [
         "https://cris.unibo.it/retrieve/e1dcb339-0791-7715-e053-1705fe0a6cc9/FERRARA%20et%20al%202022%20Relationship%20Cretan%20Hieroglyphic%20Linear%20A%20OA.pdf",
         "https://flore.unifi.it/retrieve/handle/2158/1265265/660757/Ferrara-Montecchi-Val%C3%A9rio_Pasiphae_2022.pdf",
@@ -146,7 +146,7 @@
       "label": "Anastasiadou Cretan Hieroglyphic seals 2016",
       "use": "Goal 54 live Exa source discovery",
       "access_status": "search_metadata",
-      "local_or_remote_locator": "research-archive/artifacts/linear-a-cretan-hieroglyphic-cross-script-metadata-completion/source_raw/exa_anastasiadou_cretan_hieroglyphic_seals_2016.json",
+      "local_or_remote_locator": "[local reference]",
       "top_urls": [
         "https://e-l.unifi.it/pluginfile.php/1186801/mod_resource/content/1/Anastasiadou%202016%20protopal%20seals.pdf",
         "https://www.academia.edu/24058091/2016_Drawing_the_Line_Seals_Script_and_Regionalism_in_Protopalatial_Crete_AJA_120_2_159_93",
@@ -160,7 +160,7 @@
       "label": "Jasink Decorte Schoep Cretan Hieroglyphic inscriptions database",
       "use": "Goal 54 live Exa source discovery",
       "access_status": "search_metadata",
-      "local_or_remote_locator": "research-archive/artifacts/linear-a-cretan-hieroglyphic-cross-script-metadata-completion/source_raw/exa_jasink_decorte_schoep_cretan_hieroglyphic_inscriptions_database.json",
+      "local_or_remote_locator": "[local reference]",
       "top_urls": [
         "https://www.sagas.unifi.it/p394.html",
         "https://cris.unibo.it/retrieve/e402b108-7d20-4ae3-b3e5-79c872eb53e4/Cretan%20Hieroglyphic_CUP.pdf",
@@ -174,7 +174,7 @@
       "label": "George Douros CretanHieroglyphs font guide",
       "use": "Goal 54 live Exa source discovery",
       "access_status": "search_metadata",
-      "local_or_remote_locator": "research-archive/artifacts/linear-a-cretan-hieroglyphic-cross-script-metadata-completion/source_raw/exa_george_douros_cretanhieroglyphs_font_guide.json",
+      "local_or_remote_locator": "[local reference]",
       "top_urls": [
         "https://dn-works.com/wp-content/uploads/2021/UFAS121921/Preview.pdf",
         "https://fontinfo.opensuse.org/fonts/CretanHieroglyphsRegular.html",
@@ -188,7 +188,7 @@
       "label": "Cretan Hieroglyphic Phaistos Disc sign comparison",
       "use": "Goal 54 live Exa source discovery",
       "access_status": "search_metadata",
-      "local_or_remote_locator": "research-archive/artifacts/linear-a-cretan-hieroglyphic-cross-script-metadata-completion/source_raw/exa_cretan_hieroglyphic_phaistos_disc_sign_comparison.json",
+      "local_or_remote_locator": "[local reference]",
       "top_urls": [
         "https://www.academia.edu/127116192/Ferrara_s_Montecchi_s_Val%C3%A9rio_s_Younger_s_and_Whalen_s_Values_for_Cretan_Hieroglyphic_Signs_Applied_to_the_Phaistos_Disc",
         "https://wseas.org/multimedia/journals/information/2017/a285909-084.pdf",
@@ -202,7 +202,7 @@
       "label": "Cretan Hieroglyphic Egyptian hieroglyphic sign comparison",
       "use": "Goal 54 live Exa source discovery",
       "access_status": "search_metadata",
-      "local_or_remote_locator": "research-archive/artifacts/linear-a-cretan-hieroglyphic-cross-script-metadata-completion/source_raw/exa_cretan_hieroglyphic_egyptian_hieroglyphic_sign_comparison.json",
+      "local_or_remote_locator": "[local reference]",
       "top_urls": [
         "https://www.journals.uchicago.edu/doi/10.1086/716098",
         "https://www.degruyterbrill.com/document/doi/10.1515/kadm.1997.36.2.97/html?lang=en",
@@ -216,7 +216,7 @@
       "label": "Cretan Hieroglyphic Phoenician Proto-Sinaitic sign comparison",
       "use": "Goal 54 live Exa source discovery",
       "access_status": "search_metadata",
-      "local_or_remote_locator": "research-archive/artifacts/linear-a-cretan-hieroglyphic-cross-script-metadata-completion/source_raw/exa_cretan_hieroglyphic_phoenician_proto_sinaitic_sign_comparison.json",
+      "local_or_remote_locator": "[local reference]",
       "top_urls": [
         "https://poeticsarchaicalphabets.blogspot.com/2022/09/cretan-scripts.html",
         "https://digi.ub.uni-heidelberg.de/diglit/evans1909/0098?ft_query=On+the+Reading+of+Sign&navmode=fulltextsearch&nixda=1",
@@ -230,9 +230,9 @@
       "label": "Gardiner sign list Egyptian hieroglyphic pictorial signs",
       "use": "Goal 54 live Exa source discovery",
       "access_status": "search_metadata",
-      "local_or_remote_locator": "research-archive/artifacts/linear-a-cretan-hieroglyphic-cross-script-metadata-completion/source_raw/exa_gardiner_sign_list_egyptian_hieroglyphic_pictorial_signs.json",
+      "local_or_remote_locator": "[local reference]",
       "top_urls": [
-        "https://pharalex.app/guide/gardiner-sign-list",
+        "https://www.unicode.org/Public/UCD/latest/ucd/Unikemet.txt",
         "https://ancientegyptonline.co.uk/gardiner-sign-list/",
         "https://www.ganino.com/anteanus/gardiner_s_sign_list_of_egyptian_hieroglyphs",
         "https://mals.org.au/wp-content/uploads/2016/11/Ancient-Egyptian-Beginners-Sign-List.pdf",
@@ -244,7 +244,7 @@
       "label": "Phaistos Disc sign list Cretan Hieroglyphic",
       "use": "Goal 54 live Exa source discovery",
       "access_status": "search_metadata",
-      "local_or_remote_locator": "research-archive/artifacts/linear-a-cretan-hieroglyphic-cross-script-metadata-completion/source_raw/exa_phaistos_disc_sign_list_cretan_hieroglyphic.json",
+      "local_or_remote_locator": "[local reference]",
       "top_urls": [
         "https://omniglot.com/writing/phaistos.htm",
         "https://en.wikipedia.org/wiki/Phaistos_Disc?wprov=sfla1",
@@ -258,7 +258,7 @@
       "label": "CHIC / Olivier-Godart",
       "use": "Goal 54 Firecrawl extraction",
       "access_status": "open_access",
-      "local_or_remote_locator": "research-archive/artifacts/linear-a-cretan-hieroglyphic-cross-script-metadata-completion/source_raw/firecrawl_efa_chic.md",
+      "local_or_remote_locator": "[local reference]",
       "url": "https://editions.efa.gr/?id=216&r=publication"
     },
     {
@@ -266,7 +266,7 @@
       "label": "Mnamon Cretan Hieroglyphic overview",
       "use": "Goal 54 Firecrawl extraction",
       "access_status": "open_access",
-      "local_or_remote_locator": "research-archive/artifacts/linear-a-cretan-hieroglyphic-cross-script-metadata-completion/source_raw/firecrawl_mnamon_ch.md",
+      "local_or_remote_locator": "[local reference]",
       "url": "https://mnamon.sns.it/index.php?id=35&lang=en&page=Scrittura"
     },
     {
@@ -274,7 +274,7 @@
       "label": "Ferrara-Montecchi-Valerio cross-comparison methodology",
       "use": "Goal 54 Firecrawl extraction",
       "access_status": "open_access",
-      "local_or_remote_locator": "research-archive/artifacts/linear-a-cretan-hieroglyphic-cross-script-metadata-completion/source_raw/firecrawl_uchicago_making_script.md",
+      "local_or_remote_locator": "[local reference]",
       "url": "https://www.journals.uchicago.edu/doi/10.1086/716098"
     },
     {
@@ -282,7 +282,7 @@
       "label": "Gardiner Egyptian sign-list control",
       "use": "Goal 54 Firecrawl extraction",
       "access_status": "open_access",
-      "local_or_remote_locator": "research-archive/artifacts/linear-a-cretan-hieroglyphic-cross-script-metadata-completion/source_raw/firecrawl_wikipedia_gardiner.md",
+      "local_or_remote_locator": "[local reference]",
       "url": "https://en.wikipedia.org/wiki/List_of_Egyptian_hieroglyphs"
     },
     {
@@ -290,7 +290,7 @@
       "label": "Phaistos Disc sign-list control",
       "use": "Goal 54 Firecrawl extraction",
       "access_status": "open_access",
-      "local_or_remote_locator": "research-archive/artifacts/linear-a-cretan-hieroglyphic-cross-script-metadata-completion/source_raw/firecrawl_wikipedia_phaistos.md",
+      "local_or_remote_locator": "[local reference]",
       "url": "https://en.wikipedia.org/wiki/Phaistos_Disc"
     },
     {
@@ -298,7 +298,7 @@
       "label": "CH to Linear A correspondence source",
       "use": "Goal 54 Firecrawl extraction",
       "access_status": "open_access",
-      "local_or_remote_locator": "research-archive/artifacts/linear-a-cretan-hieroglyphic-cross-script-metadata-completion/source_raw/firecrawl_ferrara_montecchi_valerio_2022.md",
+      "local_or_remote_locator": "[local reference]",
       "url": "https://cris.unibo.it/retrieve/e1dcb339-0791-7715-e053-1705fe0a6cc9/FERRARA%20et%20al%202022%20Relationship%20Cretan%20Hieroglyphic%20Linear%20A%20OA.pdf"
     },
     {
@@ -306,7 +306,7 @@
       "label": "Ferrara, Montecchi & Valério 2021, Rationalizing the Cretan Hieroglyphic sign-list (Kadmos 60)",
       "use": "third label layer (fmv2021_signlist.json) + per-sign fmv_2021_status; plate-audit comparandum",
       "access_status": "open_access_acquired_and_ocr",
-      "local_or_remote_locator": "research-archive/sources/fmv-2021/"
+      "local_or_remote_locator": "[local reference]"
     },
     {
       "source_id": "inscribe_3d_models",
@@ -320,49 +320,49 @@
       "label": "Del Freo, rapport on Aegean inscriptions 2016-2021 (Ariadne, DOI 10.26248/ariadne.vi.1843)",
       "use": "post-CHIC find census: 14 CH finds extracted (staged-finds/del_freo_finds.json)",
       "access_status": "open_access_acquired_and_ocr",
-      "local_or_remote_locator": "research-archive/sources/del-freo-rapport-2016-2021/"
+      "local_or_remote_locator": "[local reference]"
     },
     {
       "source_id": "petras_archive_modia9",
       "label": "Tsipopoulou & Hallager 2010, The Hieroglyphic Archive at Petras (MoDIA 9)",
       "use": "35-document post-CHIC archive; all transcriptions OCR'd (CHIC notation); Hallager inscriptions chapter via ILL only",
       "access_status": "open_access_28_of_29_chapters",
-      "local_or_remote_locator": "research-archive/sources/petras-archive-modia9/"
+      "local_or_remote_locator": "[local reference]"
     },
     {
       "source_id": "younger_wayback_corpus",
       "label": "Younger, U. Kansas CH corpus (Wayback Machine recovery, terminal 2022-2023 state)",
       "use": "de facto CHIC supplement: 43 post-CHIC documents parsed + 81 RIVAL sign values (comparandum only, never a value seed)",
       "access_status": "wayback_recovered_and_parsed",
-      "local_or_remote_locator": "research-archive/artifacts/ch-g27c/staged-finds/younger-wayback/"
+      "local_or_remote_locator": "[local reference]"
     },
     {
       "source_id": "dbas_chs_florence",
       "label": "DBAS-CHS Cretan Hieroglyphic Seals database (U. Florence / aegean-museum.it)",
       "use": "193 seal records fully scraped (dbas_chs_records.json, 1.7 MB): CHIC+CMS cross-refs, 466 faces, 72-element iconography-to-CHIC concordance, MinoSignsWeb fonts; sign_group_raw awaits font ASCII-to-CHIC decode",
       "access_status": "fully_scraped",
-      "local_or_remote_locator": "research-archive/artifacts/ch-g27c/staged-finds/dbas-chs/"
+      "local_or_remote_locator": "[local reference]"
     },
     {
       "source_id": "civitillo_2021_polygraphia",
       "label": "Civitillo 2021 (Polygraphia 4) — corpus census",
       "use": "the ~366-document census source (verbatim confirmed in OCR)",
       "access_status": "open_access_acquired_and_ocr",
-      "local_or_remote_locator": "research-archive/sources/civitillo-2021-polygraphia/"
+      "local_or_remote_locator": "[local reference]"
     }
   ],
   "exa_raw_files": [
-    "research-archive/artifacts/linear-a-cretan-hieroglyphic-cross-script-metadata-completion/source_raw/exa_anastasiadou_cretan_hieroglyphic_seals_2016.json",
-    "research-archive/artifacts/linear-a-cretan-hieroglyphic-cross-script-metadata-completion/source_raw/exa_chic_cretan_hieroglyphic_corpus_inscriptions_olivier_godart.json",
-    "research-archive/artifacts/linear-a-cretan-hieroglyphic-cross-script-metadata-completion/source_raw/exa_cretan_hieroglyphic_egyptian_hieroglyphic_sign_comparison.json",
-    "research-archive/artifacts/linear-a-cretan-hieroglyphic-cross-script-metadata-completion/source_raw/exa_cretan_hieroglyphic_phaistos_disc_sign_comparison.json",
-    "research-archive/artifacts/linear-a-cretan-hieroglyphic-cross-script-metadata-completion/source_raw/exa_cretan_hieroglyphic_phoenician_proto_sinaitic_sign_comparison.json",
-    "research-archive/artifacts/linear-a-cretan-hieroglyphic-cross-script-metadata-completion/source_raw/exa_ferrara_2024_cretan_hieroglyphic_sign_repertoires.json",
-    "research-archive/artifacts/linear-a-cretan-hieroglyphic-cross-script-metadata-completion/source_raw/exa_ferrara_montecchi_valerio_2022_relationship_cretan_hieroglyphic_linear_a.json",
-    "research-archive/artifacts/linear-a-cretan-hieroglyphic-cross-script-metadata-completion/source_raw/exa_gardiner_sign_list_egyptian_hieroglyphic_pictorial_signs.json",
-    "research-archive/artifacts/linear-a-cretan-hieroglyphic-cross-script-metadata-completion/source_raw/exa_george_douros_cretanhieroglyphs_font_guide.json",
-    "research-archive/artifacts/linear-a-cretan-hieroglyphic-cross-script-metadata-completion/source_raw/exa_jasink_decorte_schoep_cretan_hieroglyphic_inscriptions_database.json",
-    "research-archive/artifacts/linear-a-cretan-hieroglyphic-cross-script-metadata-completion/source_raw/exa_phaistos_disc_sign_list_cretan_hieroglyphic.json",
+    "[local reference]",
+    "[local reference]",
+    "[local reference]",
+    "[local reference]",
+    "[local reference]",
+    "[local reference]",
+    "[local reference]",
+    "[local reference]",
+    "[local reference]",
+    "[local reference]",
+    "[local reference]",
     "source_raw/exa_anastasiadou_seals.json",
     "source_raw/exa_ch_la_2022.json",
     "source_raw/exa_chic_corpus.json",
@@ -374,12 +374,12 @@
     "source_raw/exa_mnamon_ch.json"
   ],
   "firecrawl_raw_files": [
-    "research-archive/artifacts/linear-a-cretan-hieroglyphic-cross-script-metadata-completion/source_raw/firecrawl_efa_chic.md",
-    "research-archive/artifacts/linear-a-cretan-hieroglyphic-cross-script-metadata-completion/source_raw/firecrawl_ferrara_montecchi_valerio_2022.md",
-    "research-archive/artifacts/linear-a-cretan-hieroglyphic-cross-script-metadata-completion/source_raw/firecrawl_mnamon_ch.md",
-    "research-archive/artifacts/linear-a-cretan-hieroglyphic-cross-script-metadata-completion/source_raw/firecrawl_uchicago_making_script.md",
-    "research-archive/artifacts/linear-a-cretan-hieroglyphic-cross-script-metadata-completion/source_raw/firecrawl_wikipedia_gardiner.md",
-    "research-archive/artifacts/linear-a-cretan-hieroglyphic-cross-script-metadata-completion/source_raw/firecrawl_wikipedia_phaistos.md",
+    "[local reference]",
+    "[local reference]",
+    "[local reference]",
+    "[local reference]",
+    "[local reference]",
+    "[local reference]",
     "source_raw/firecrawl_anastasiadou_pdf.json",
     "source_raw/firecrawl_cris_ferrara_2024.json",
     "source_raw/firecrawl_ferrara_montecchi_valerio_2022_pdf.json",
@@ -393,11 +393,11 @@
     "Douros Cretan Hieroglyphs uses PUA and is not standard Unicode for CH."
   ],
   "goal54_completion": {
-    "artifact_root": "research-archive/artifacts/linear-a-cretan-hieroglyphic-cross-script-metadata-completion",
-    "source_registry": "research-archive/artifacts/linear-a-cretan-hieroglyphic-cross-script-metadata-completion/SOURCE_REGISTRY.json",
-    "exa_live_results": "research-archive/artifacts/linear-a-cretan-hieroglyphic-cross-script-metadata-completion/EXA_SOURCE_SURVEY_LIVE_RESULTS.json",
-    "firecrawl_log": "research-archive/artifacts/linear-a-cretan-hieroglyphic-cross-script-metadata-completion/FIRECRAWL_EXTRACTION_LOG.jsonl",
+    "artifact_root": "[local reference]",
+    "source_registry": "[local reference]",
+    "exa_live_results": "[local reference]",
+    "firecrawl_log": "[local reference]",
     "notes": "Goal 54 completed field-level CH cross-script metadata and source-blocked unavailable CHIC row/object data."
   },
-  "post_chic_staging_note_2026_07_03": "Post-CHIC documents and rival data are STAGED under Thera-Knossos-Minos-Paper/artifacts/ch-g27c/staged-finds/ (census: artifacts/ch-g27c/POST_CHIC_FINDS.md) — never merged into corpus files without a gated expansion run."
+  "post_chic_staging_note_2026_07_03": "Post-CHIC documents and rival data are STAGED under [working archive] (census: artifacts/ch-g27c/POST_CHIC_FINDS.md) — never merged into corpus files without a gated expansion run."
 }

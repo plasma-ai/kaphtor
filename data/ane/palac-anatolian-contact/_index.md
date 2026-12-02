@@ -4,8 +4,8 @@ title: ERC PALaC Working Data (Anatolian Languages in Contact)
 desc: "ERC PALaC (Pre-Classical Anatolian Languages in Contact) comparative working dataset: 10,230 structured contact-etymology and evaluation rows across 40 topical sections (Anatolian, Greek, Semitic, Hurrian, Hattic, Etruscan, Egyptian; Zenodo 10.5281/zenodo.2602874); CC BY 4.0."
 tags: [data, ane, anatolian, luwian, hittite, contact, etymology]
 license: CC BY 4.0
-created: 2026-11-30T18:12:09Z
-updated: 2026-11-30T18:12:09Z
+created: 2026-12-01T00:34:57Z
+updated: 2026-12-01T00:34:57Z
 ---
 
 # ERC PALaC Working Data (Anatolian Languages in Contact)

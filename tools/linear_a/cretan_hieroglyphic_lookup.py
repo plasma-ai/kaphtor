@@ -21,7 +21,9 @@ def load(name: str):
 
 
 PD_TARGET = "phaistos disc"
+AH_TARGET = "anatolian hieroglyphs"
 PD_FIELD = "phaistos_disc_correspondences"
+AH_OVERLAP_FIELD = "anatolian_hieroglyphic_overlaps"
 PROJECT_BRIDGE_SOURCE = "di Mino sign bridge"   # the source the CH data gives the project's own sign bridge
 TABLE_7_1_SOURCE = "Meissner & Salgarella 2024 Table 7.1"
 
@@ -52,6 +54,7 @@ def comparanda_for(sign: dict) -> dict:
             "phoenician": sign.get("scholarly_phoenician_comparanda", []),
             "egyptian": sign.get("scholarly_egyptian_comparanda", []),
             "phaistos_disc": sign.get("scholarly_phaistos_disc_comparanda", []),
+            "anatolian_hieroglyphs": sign.get("scholarly_anatolian_hieroglyphic_comparanda", []),
         },
         "llm_opinion": {
             "visual": sign.get("llm_visual_comparanda_opinion", []),
@@ -59,6 +62,8 @@ def comparanda_for(sign: dict) -> dict:
             "rationale": sign.get("llm_palaeographic_rationale"),
         },
         PD_FIELD: field_rows(sign, PD_FIELD),
+        AH_OVERLAP_FIELD: field_rows(sign, AH_OVERLAP_FIELD),
+        "anatolian_overlap_audit": sign.get("anatolian_overlap_audit"),
     }
 
 
@@ -87,7 +92,28 @@ def _run() -> None:
     parser.add_argument("--chic-row", help="Lookup an imported CHIC inscription/object row by id")
     parser.add_argument("--3d", dest="three_d", metavar="CHIC_NNN",
                         help="Lookup ERC INSCRIBE 3D models for a CHIC record id (or --3d all for the manifest)")
+    parser.add_argument("--missing-sounds", dest="missing_sounds", metavar="MODE_OR_SOUND",
+                        help="Query CH missing sound values vs Linear A: 'all', 'missing', 'unverified', 'covered', or a sound value (e.g. ro, na, pa, i)")
     args = parser.parse_args()
+
+    if args.missing_sounds:
+        ms = load("cretan_hieroglyphic_missing_sound_values.json")
+        q = args.missing_sounds.strip().lower()
+        if q == "all":
+            print(json.dumps(ms, indent=2, ensure_ascii=False))
+            return
+        status_map = {
+            "missing": {"MISSING_NO_ACTIVE_CH_SIGN"},
+            "unverified": {"UNVERIFIED_HYPOTHESIS_ONLY", "COARSE_MERGED_WITH_DU"},
+            "covered": {"COVERED_EXPANDED14"},
+        }
+        if q in status_map:
+            rows = [r for r in ms["values"] if r["ch_coverage_status"] in status_map[q]]
+            print(json.dumps({"query": q, "summary": ms["summary"], "count": len(rows), "values": rows}, indent=2, ensure_ascii=False))
+            return
+        hits = [r for r in ms["values"] if r["sound_value"].lower() == q or q in [a.lower() for a in r["linear_a_signs"]]]
+        print(json.dumps({"query": q, "matched": hits}, indent=2, ensure_ascii=False))
+        return
 
     signs = load("cretan_hieroglyphic_signs.json")["records"]
     inscriptions = load("cretan_hieroglyphic_inscriptions.json")
@@ -193,6 +219,7 @@ def _run() -> None:
             "scholarly_phoenician_comparanda",
             "scholarly_egyptian_comparanda",
             "scholarly_phaistos_disc_comparanda",
+            "scholarly_anatolian_hieroglyphic_comparanda",
         ]
         llm_fields = ["llm_visual_comparanda_opinion", "llm_phaistos_disc_visual_opinion"]
         fields = []
@@ -208,6 +235,9 @@ def _run() -> None:
                         item = dict(rec)
                         item["field"] = field
                         matches.append(item)
+            if target == AH_TARGET and not args.scholarly_only and not args.llm_opinion_only:
+                for rec in field_rows(sign, AH_OVERLAP_FIELD):
+                    matches.append({**rec, "field": AH_OVERLAP_FIELD})
             # Disc correspondence rows carry no target_system: Table 7.1 rows are scholarly, the project's own
             # bridge rows show only without a filter, and none are LLM opinion.
             if target == PD_TARGET and not args.llm_opinion_only:

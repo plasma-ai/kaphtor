@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "corpus_id": "egyptology-databases",
+  "license": "CC0 1.0",
+  "policy": {
+    "merge_into_linear_a": false,
+    "promotion_allowed": false,
+    "scope": "Alexander Ilin-Tomich & Tobias Konrad (2024), Bibliography of Egyptological databases and datasets (Zenodo doi:10.5281/zenodo.10691757, CC0 1.0): 209 catalogued Egyptological digital resources. Discovery metadata only; never merged into Linear A data."
+  },
+  "records": 209,
+  "summary": {
+    "entries": 209,
+    "doi": "10.5281/zenodo.10691757"
+  },
+  "files": {
+    "egyptology_databases.jsonl": {
+      "sha256": "cc42f599284b8b3fa7024a0b0ec390a76142f09ae2a1affefe6bbd1875a35495",
+      "bytes": 159545,
+      "records": 209
+    }
+  },
+  "works": {
+    "Ilin-Tomich & Konrad (2024)": "Alexander Ilin-Tomich and Tobias Konrad, Bibliography of Egyptological databases and datasets, Zenodo, 2024, https://doi.org/10.5281/zenodo.10691757, CC0 1.0."
+  }
+}

@@ -8,7 +8,7 @@ form: "RI-*305"
 datasets: ["onomasticon", "unread_words"]
 attestations: ["HT146"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-01T22:12:38Z
 ---
 
 # RI-*305
@@ -47,6 +47,6 @@ HT 146 .3 RI-\*305 30, in a list of 30s (GORILA I 241). No reading.
 
 Status **role only** (classed by role only (onomasticon type or translation label), no reading); role personal name.
 
-HT146 .3 RI-\*305 30, whole and undotted (GORILA I 241). Second entry of a list of 30s: \]QẸ\[ \]30, RI-\*305 30, MA 30, RI-KA-TA 30. \*305 holds only a CANDIDATE syllabic value (da). No reading.
+HT146 .3 RI-\*305 30, whole and undotted (GORILA I 241). Second entry of a list of 30s: \]QẸ\[ \]30, RI-\*305 30, MA 30, RI-KA-TA 30. \*305 holds only a CANDIDATE syllabic value (da). With da, RI-DA; cf. RI-DA-U (LACH Za 1). No reading.
 
 <!-- END kaphtor:record -->

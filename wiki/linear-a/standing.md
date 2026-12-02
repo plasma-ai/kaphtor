@@ -5,7 +5,7 @@ desc: "Every reading in the lexicon, by confidence tier, with its score."
 tags: ["linear-a", "ledger"]
 kind: "ledger"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-02T11:48:21Z
 ---
 
 # Standing
@@ -128,7 +128,7 @@ Every number on this page is computed from the data files.
 | [[wiki/linear-a/words/V/VIR_plus_star307\|VIR+\*307]] | VIR-dubur | sanctuary personnel | 0.75 |
 | [[wiki/linear-a/words/V/VIR_plus_q_broken_end\|VIR+&#91;?&#93;]] | (logogram) | men, a counted personnel class (the person sign with an unnamed element) | 0.70 |
 | [[wiki/linear-a/words/Y/Y3_Y_D33\|Y3-Y-D33]] | yaṣʾa | go out! (3ms volitive yaqtula—disease expulsion command) | 0.65 |
-| [[wiki/linear-a/words/Z/ZU_DI\|ZU-DI]] | ṯudī | breast; the first member of ZU-DI SI-KA ṯudī-šiqā 'Breast-Who-Gives-Drink' | 0.70 |
+| [[wiki/linear-a/words/Z/ZU_DI\|ZU-DI]] | ṯudī | breast; first member of ZU-DI SI-KA ṯudī-šiqā 'Breast of Libation' | 0.70 |
 
 ## CANDIDATE
 
@@ -257,7 +257,7 @@ Every number on this page is computed from the data files.
 | [[wiki/linear-a/words/J/JA_PA_RA_JA_SE\|JA-PA-RA-JA-SE]] | yapra yāṣē | may what comes forth bear fruit—volitive √p-r-y + √y-ṣ-ʾ participle/imperfect | 0.40 |
 | [[wiki/linear-a/words/J/JA_RU_MA_NE\|JA-RU-MA-NE]] | Yarīmān | personal name, '(DN) is exalted', with hypocoristic -ān (Amorite type) | 0.40 |
 | [[wiki/linear-a/words/J/JA_SA\|JA-SA]] | yašar | righteous, upright (clipped form of yasaramu) | 0.50 |
-| [[wiki/linear-a/words/J/JA_SA_MU\|JA-SA-MU]] | yaśmaʿū | 'He hears'—yaqtal hypocoristic personal name with frozen nominative -ū | 0.45 |
+| [[wiki/linear-a/words/J/JA_SA_MU\|JA-SA-MU]] | yaśmaʿu | 'He hears'—yaqtal hypocoristic personal name with nominative -u | 0.45 |
 | [[wiki/linear-a/words/J/JA_SA_RA\|JA-SA-RA]] | yašara | righteous is (predicate before A-NA-NE ḥanān 'grace') | 0.55 |
 | [[wiki/linear-a/words/J/JA_SA_SA_RA\|JA-SA-SA-RA]] | yaššar- | in righteousness (JA-SA-SA-RA-ME broken across a line) | 0.55 |
 | [[wiki/linear-a/words/J/JA_SA_SA_RA_MA_NA\|JA-SA-SA-RA-MA-NA]] | yaššaram=na | in righteousness indeed | 0.55 |
@@ -358,7 +358,7 @@ Every number on this page is computed from the data files.
 | [[wiki/linear-a/words/S/SI_star516\|SI-\*516]] | si-SIPRU | the account/record (phonetic complement + logogram) | 0.50 |
 | [[wiki/linear-a/words/S/SI_JA_SE\|SI-JA-SE]] | šī-yāṣē | which goes out (disbursement marker)—relative particle šī + 3ms imperfect √y-ṣ-ʾ "to go out" | 0.50 |
 | [[wiki/linear-a/words/S/SI_KA\|SI-KA]] | šikā | office of the steward or prefect (√s-k-n) | 0.55 |
-| [[wiki/linear-a/words/S/SI_KA_IOZa6\|SI-KA (IOZa6)]] | šiqā | Who Gives Drink (proposed second member of a divine epithet; participial/verbal noun of √š-q-y) | 0.40 |
+| [[wiki/linear-a/words/S/SI_KA_IOZa6\|SI-KA (IOZa6)]] | šiqā | libation, drink (genitive second member of ṯudī-šiqā 'Breast of Libation', √š-q-y) | 0.40 |
 | [[wiki/linear-a/words/S/SI_KI_NE\|SI-KI-NE]] | Sikinet | stewardess, female administrator | 0.68 |
 | [[wiki/linear-a/words/S/SI_MA\|SI-MA]] | šima | name, renown, progeny; also the personal name Šima, Shem | 0.55 |
 | [[wiki/linear-a/words/S/SI_PI_KI\|SI-PI-KI]] | šipkī | pourings, libation portions (wine administration term) | 0.50 |
@@ -418,7 +418,7 @@ Every number on this page is computed from the data files.
 
 ## SPECULATIVE
 
-360 entries.
+359 entries.
 
 | Word | Reading | Meaning | Score |
 |---|---|---|---|
@@ -470,7 +470,6 @@ Every number on this page is computed from the data files.
 | [[wiki/linear-a/words/A/A_RA_U_DA\|A-RA-U-DA]] | ʾArwada | Arwad (island city of the Phoenician coast), the home of the man named before it | 0.30 |
 | [[wiki/linear-a/words/A/A_RE_DA_I\|A-RE-DA-I]] | Ar-tae | Ar-tae (personal name; Hurrian ar- 'give') | 0.30 |
 | [[wiki/linear-a/words/A/A_RE_NE\|A-RE-NE]] | ʾAren | Aren, a man's name, the owner of the ring | 0.20 |
-| [[wiki/linear-a/words/A/A_RE_NE_SI_DI_star301_PI_KE_PA_JA_TA_RI_SE_TE_RI_MU_A_JA_KU\|A-RE-NE-SI-DI-\*301-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU]] | ʾAren Ṣidna bikē bayta rēšī tarīmu ʾAyaku | 'Aren of Sidon. There is weeping in the house. You lift up my head, O ʾAyaku': a lament | 0.20 |
 | [[wiki/linear-a/words/A/A_RE_PI_RE_NA\|A-RE-PI-RE-NA]] | ʾa-repiʾ-rennā | Healer of Jubilation (Eshmun epithet) | 0.30 |
 | [[wiki/linear-a/words/A/A_RO_TE\|A-RO-TE]] | Ḫaluti | Ḫaluti (woman's name, seal owner) | 0.30 |
 | [[wiki/linear-a/words/A/A_RU\|A-RU]] | Ḫaru | Ḫaru (Hurrian personal name) | 0.30 |
@@ -484,7 +483,7 @@ Every number on this page is computed from the data files.
 | [[wiki/linear-a/words/A/A_SU_JA\|A-SU-JA]] | Azzuya | Azzuya (woman's name; Hurrian hypocoristic on az(z)-) | 0.30 |
 | [[wiki/linear-a/words/A/A_SU_PU_WA\|A-SU-PU-WA]] | ʾasuppūa | store(house), an entry under SI-DA-TE 'provisions' | 0.30 |
 | [[wiki/linear-a/words/A/A_TA_star350\|A-TA-\*350]] | ʾatāwu | what has come in, receipt (heading of the last section of KH 11) | 0.30 |
-| [[wiki/linear-a/words/A/A_TA_DE\|A-TA-DE]] | ʾaʿtid(u) | I make ready (1cs prefix form) | 0.25 |
+| [[wiki/linear-a/words/A/A_TA_DE\|A-TA-DE]] | ʾaʿattid | I make ready (1cs D-stem prefix form) | 0.25 |
 | [[wiki/linear-a/words/A/A_TA_RE\|A-TA-RE]] | ʿAṯtar | ʿAṯtar (the god), receiving figs | 0.20 |
 | [[wiki/linear-a/words/A/A_TI_KA\|A-TI-KA]] | ʿAtīqa | personal name, 'enduring'; compare Linear B a-ti-ka | 0.30 |
 | [[wiki/linear-a/words/A/A_TI_RU\|A-TI-RU]] | ʿAttiru | ʿAttiru, personal name, the nisbe 'man of ʿAṯtar' | 0.30 |
@@ -531,7 +530,7 @@ Every number on this page is computed from the data files.
 | [[wiki/linear-a/words/I/I_KU_JU_TI\|I-KU-JU-TI]] | ʾukulti | food, provisions (section heading) | 0.30 |
 | [[wiki/linear-a/words/I/I_KU_TA\|I-KU-TA]] | Ḥikuptaḥ | place name: Memphis, the seat of Kothar (Ug. Ḥkpt), a recipient of cyperus | 0.30 |
 | [[wiki/linear-a/words/I/I_NA_JA_RE_TA\|I-NA-JA-RE-TA]] | hinna yarēʾat-\[…\] | behold, she who reveres… (broken) | 0.25 |
-| [[wiki/linear-a/words/I/I_NA_TA_I_ZU_DI_SI_KA\|I-NA-TA-I-ZU-DI-SI-KA]] | ʿInatī ṯudī-šiqā | my Anat, Breast-Who-Gives-Drink—theonym plus compound divine epithet | 0.35 |
+| [[wiki/linear-a/words/I/I_NA_TA_I_ZU_DI_SI_KA\|I-NA-TA-I-ZU-DI-SI-KA]] | ʿInatī ṯudī-šiqā | my Anat, Breast of Libation—theonym plus genitive-construct divine epithet | 0.35 |
 | [[wiki/linear-a/words/I/I_PA_SA_JA\|I-PA-SA-JA]] | Ipšaja | Ipšaja (personal name; Hurrian hypocoristic) | 0.25 |
 | [[wiki/linear-a/words/I/I_QA_star118\|I-QA-\*118]] | iqṭaʿ | divide! (imperative of √q-ṭ-ʿ), heading over mixed commodities | 0.30 |
 | [[wiki/linear-a/words/I/I_RA2\|I-RA₂]] | ʾilā(t) | goddess | 0.30 |

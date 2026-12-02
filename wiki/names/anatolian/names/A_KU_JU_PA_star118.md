@@ -8,7 +8,7 @@ form: "A-KU-JU-PA-*118"
 reading: "ʾakulpa"
 attestations: ["PA1"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-01T22:12:38Z
 ---
 
 # A-KU-JU-PA-*118
@@ -35,7 +35,7 @@ updated: 2026-11-11T23:39:03Z
 
 ## Note
 
-PA 1: A-KU-JU-PA-\*118 35, the tablet's only entry (GORILA I 284). \*118 closes the group before the numeral, as in SI+ME-KI-\*118 1¾ and \*539-\*118 1 on HT 24b, where it takes fractions; Linear B writes the talent with \*118. KU-JU writes kul, as in I-KU-JU-TI ʾukulti (ZA 6b), SU-JU-TA sulta (KN 22a) and ZU-JU-PU₂ ṯulpu (HT 25a). Hittite ᵁᴿᵁᴰᵁkullupi, a copper cutting tool (KBo 3.33 II 10′), and Aramaic kulbā share the kul-; Akk. kalappu has kal-. Puhvel (HED 4, 244–245) renders it 'pruning-knife', between Laroche's 'straw-chopper' and Otten's 'sickle'; KUB 7.41 I 5–6 lists it beside the pick and the spade. Rabin 1963, 124 reads Hebrew \*kulappôt, with kul-, and leaves the loan's direction open: if Akkadian kalabu is old, Hittite too took it from a third language. A Wanderwort of the metal trade. One attestation. Rivals: a personal name, \*kVlūb- 'basket'.
+PA 1: A-KU-JU-PA-\*118 35, the tablet's only entry (GORILA I 284). \*118 closes the group before the numeral, as in SI+ME-KI-\*118 1¾ and \*539-\*118 1 on HT 24b, where it takes fractions; Linear B writes the talent with \*118. KU-JU writes kul, as in I-KU-JU-TI ʾukulti (ZA 6b), SU-JU-TA sulta (KN 22a) and ZU-JU-PU₂ ṯulpu (HT 25a). Hittite ᵁᴿᵁᴰᵁkullupi, a copper cutting tool (KBo 3.33 II 10′), and Aramaic kulbā share the kul-; Akk. kalappu has kal-. Old Hittite has it in the king's hand, LUGAL-uš kullupi ḫarzi (KBo 17.3 II 13′), and Kültepe an Old Assyrian kulupinnum; Puhvel (HED 4, 244–245) renders it 'pruning-knife', between Laroche's 'straw-chopper' and Otten's 'sickle'; KUB 7.41 I 5–6 lists it beside the pick and the spade. Rabin 1963, 124 reads Hebrew \*kulappôt, with kul-, and leaves the loan's direction open: if Akkadian kalabu is old, Hittite too took it from a third language. A Wanderwort of the metal trade. One attestation. Rivals: a personal name, \*kVlūb- 'basket'.
 
 ## As a name
 

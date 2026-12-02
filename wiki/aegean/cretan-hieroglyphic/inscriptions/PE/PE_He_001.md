@@ -9,7 +9,7 @@ site: "Petras"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T19:15:18Z
+updated: 2026-12-01T22:12:38Z
 ---
 
 # PE_He_001 — PE He 001
@@ -26,7 +26,7 @@ updated: 2026-11-30T19:15:18Z
 |---|---|
 | ID | PE_He_001 |
 | Common name | PE He 001 |
-| Object type | -- Medallion from E-W corridor of the N. magazines  \[LM IB destruction context?\] |
+| Object type | -- Medallion from E-W corridor of the N. magazines \[LM IB destruction context?\] |
 | Category / layer | post_chic |
 | Site code | PE |
 | Transcription confidence | medium |

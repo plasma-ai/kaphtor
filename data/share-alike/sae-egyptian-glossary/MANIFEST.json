@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "corpus_id": "sae-egyptian-glossary",
+  "license": "CC BY-SA 4.0",
+  "policy": {
+    "merge_into_linear_a": false,
+    "promotion_allowed": false,
+    "scope": "Complete 178-article scholarly glossary from Science in Ancient Egypt (Sächsische Akademie der Wissenschaften zu Leipzig, CC BY-SA 4.0), parsed cleanly from #content-core with separated Wb/MedWb/Brugsch citations and validated Gardiner mentions. Isolated comparative reference; never merged into Linear A data."
+  },
+  "records": 178,
+  "summary": {
+    "articles": 178,
+    "with_wb_refs": 95,
+    "with_medwb_refs": 5,
+    "with_brugsch_wb_refs": 8,
+    "with_tla_ids": 15,
+    "with_gardiner_mentions": 53,
+    "portal": "https://sae.saw-leipzig.de/de/glossar"
+  },
+  "files": {
+    "sae_glossary.jsonl": {
+      "sha256": "5882012acafaf4ed849307319ac8dc491483ed689316ba402c10a641e2e93cb4",
+      "bytes": 727967,
+      "records": 178
+    }
+  },
+  "works": {
+    "SAW Leipzig SAE Glossary": "Sächsische Akademie der Wissenschaften zu Leipzig, Strukturen und Transformationen des Wortschatzes der ägyptischen Sprache / Science in Ancient Egypt (https://sae.saw-leipzig.de/de/glossar), CC BY-SA 4.0."
+  }
+}

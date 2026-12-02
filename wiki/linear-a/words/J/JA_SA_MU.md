@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-a/words/J/JA_SA_MU
 title: "JA-SA-MU"
-desc: "yaśmaʿū: 'He hears'—yaqtal hypocoristic personal name with frozen nominative -ū. Lexicon, CANDIDATE (tier 2)."
+desc: "yaśmaʿu: 'He hears'—yaqtal hypocoristic personal name with nominative -u. Lexicon, CANDIDATE (tier 2)."
 tags: ["linear-a", "word", "tier-2", "hapax", "personal_name"]
 kind: "word"
 form: "JA-SA-MU"
@@ -9,10 +9,10 @@ datasets: ["lexicon", "onomasticon"]
 tier: 2
 confidence: "CANDIDATE"
 confidence_score: 0.45
-reading: "yaśmaʿū"
+reading: "yaśmaʿu"
 attestations: ["ZA15a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-02T11:48:21Z
 ---
 
 # JA-SA-MU
@@ -31,8 +31,8 @@ updated: 2026-10-24T16:17:50Z
 
 | Field | Value |
 |---|---|
-| Reading | yaśmaʿū |
-| Meaning | 'He hears'—yaqtal hypocoristic personal name with frozen nominative -ū |
+| Reading | yaśmaʿu |
+| Meaning | 'He hears'—yaqtal hypocoristic personal name with nominative -u |
 | Root | š-m-ʿ |
 | Proto-Semitic | \*šVmaʕ- (#216) |
 | Language layer | Semitic |
@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-ZA 15a, a Zakros wine allocation list: JA-SA-MU 5, beside SI-PI-KI and SA-MI-DA-E. yaśmaʿū 'he hears', √š-m-ʿ, the bare verbal element of a sentence name, as Yišmāʿēl 'El hears' without the god; SA writes s and š alike, and the final ʿ is unwritten. Cuneiform writes the guttural (Ya-ás-ma-aḫ-{d}IM) and Linear A drops it: JA-SA-MU is the Linear A shape of the Yašmaʿ hypocoristicon, Ya-ás-ma-ḫu-u\[m\] (Huffmon 1965, 132). The form is the yaqtal theme-vowel class with the frozen nominative -ū, the citation form of an independent name (Huffmon 1965, 104–15); the yaqtul yašmuʿ is the rival parse, both G imperfects with one Linear A surface. Rivals: yasamu with sāmek; Ya-ʾAšmu, an Eshmun short form, though the short forms of ʾŠMN write ʾŠM-, not \*YŠM-. Davis (2026b, 216) sees a possible counterpart in A-SA-MU-NE (ZA Zb 3). One attestation.
+ZA 15a, a Zakros wine allocation list: JA-SA-MU 5, beside SI-PI-KI and SA-MI-DA-E. yaśmaʿu 'he hears', √š-m-ʿ, the bare verbal element of a sentence name, as Yišmāʿēl 'El hears' without the god; SA writes s and š alike, and the final ʿ is unwritten. Cuneiform writes the guttural (Ya-ás-ma-aḫ-{d}IM) and Linear A drops it: JA-SA-MU is the Linear A shape of the Yašmaʿ hypocoristicon, Ya-ás-ma-ḫu-u\[m\] (Huffmon 1965, 132). The form is the yaqtal theme-vowel class with the nominative -u of the hypocoristic suffix -u(m) (Huffmon 1965, 132); the yaqtul yašmuʿ is the rival parse, both G imperfects with one Linear A surface. Rivals: yasamu with sāmek; Ya-ʾAšmu, an Eshmun short form, though the short forms of ʾŠMN write ʾŠM-, not \*YŠM-. Davis (2026b, 216) sees a possible counterpart in A-SA-MU-NE (ZA Zb 3). One attestation.
 
 ### Cognates
 
@@ -68,7 +68,7 @@ di Mino; Davies 1991
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/ZA/ZA/ZA15a\|ZA15a]] | yaśmaʿū | 'He hears'—yaqtal hypocoristic personal name with frozen nominative -ū | CANDIDATE |
+| [[wiki/linear-a/inscriptions/ZA/ZA/ZA15a\|ZA15a]] | yaśmaʿu | 'He hears'—yaqtal hypocoristic personal name with nominative -u | CANDIDATE |
 
 ## Onomasticon
 

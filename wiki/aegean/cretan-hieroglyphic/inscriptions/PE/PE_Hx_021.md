@@ -9,7 +9,7 @@ site: "Petras"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T19:15:18Z
+updated: 2026-12-01T22:12:38Z
 ---
 
 # PE_Hx_021 — PE Hx 021
@@ -26,7 +26,7 @@ updated: 2026-11-30T19:15:18Z
 |---|---|
 | ID | PE_Hx_021 |
 | Common name | PE Hx 021 |
-| Object type | (ME 96/0430D), fragment (Tsipopoulou & Hallager 2010,  73, 118 & 165-66). |
+| Object type | (ME 96/0430D), fragment (Tsipopoulou & Hallager 2010, 73, 118 & 165-66). |
 | Category / layer | post_chic |
 | Site code | PE |
 | Transcription confidence | medium |

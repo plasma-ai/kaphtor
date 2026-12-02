@@ -5,7 +5,7 @@ desc: "Every name in one table: reading, layer, kind, root, standing and documen
 tags: ["names", "ledger"]
 kind: "ledger"
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-02T11:54:09Z
 ---
 
 # Ledger
@@ -152,7 +152,7 @@ updated: 2026-11-11T23:39:03Z
 | [[wiki/names/semitic/names/JA_RE_MI\|JA-RE-MI]] | Yarīm: personal name, '(DN) is exalted' (Amorite type) | Semitic personal name | [[wiki/names/semitic/roots/r-w-m\|r-w-m]] | SPECULATIVE | 1 |
 | [[wiki/names/semitic/names/JA_RU_MA_NE\|JA-RU-MA-NE]] | Yarīmān: personal name, '(DN) is exalted', with hypocoristic -ān (Amorite type) | Semitic personal name | [[wiki/names/semitic/roots/r-w-m\|r-w-m]] | CANDIDATE | 1 |
 | [[wiki/names/semitic/names/JA_SA_JA\|JA-SA-JA]] | Yašʿaya: personal name '(DN) has helped', hypocoristic | Semitic personal name | [[wiki/names/semitic/roots/y-sh-ayin\|y-š-ʿ]] | SPECULATIVE | 1 |
-| [[wiki/names/semitic/names/JA_SA_MU\|JA-SA-MU]] | yaśmaʿū: 'He hears'—yaqtal hypocoristic personal name with frozen nominative -ū | Semitic personal name | [[wiki/names/semitic/roots/sh-m-ayin\|š-m-ʿ]] | CANDIDATE | 1 |
+| [[wiki/names/semitic/names/JA_SA_MU\|JA-SA-MU]] | yaśmaʿu: 'He hears'—yaqtal hypocoristic personal name with nominative -u | Semitic personal name | [[wiki/names/semitic/roots/sh-m-ayin\|š-m-ʿ]] | CANDIDATE | 1 |
 | [[wiki/names/semitic/names/JA_SU_MA_TU\|JA-SU-MA-TU]] | yā Šumāt: O Šumāt! (vocative yā + divine name, plural of \*šum- 'name') | Semitic divine name | [[wiki/names/semitic/roots/sh-m\|š-m]] | CANDIDATE | 1 |
 | [[wiki/names/semitic/names/JA_WA_PI\|JA-WA-PI]] | Yawpiʿ: Yawpiʿ 'He has shone forth' (personal name) | Semitic personal name | [[wiki/names/semitic/roots/w-p-ayin\|w-p-ʿ]] | SPECULATIVE | 1 |
 | [[wiki/names/semitic/names/JA_WI\|JA-WI]] | Yawī: personal name, '(he) gives life', the bare form of the Amorite Yawi-DN names | Semitic personal name | [[wiki/names/semitic/roots/hh-w-y\|ḥ-w-y]] | CANDIDATE | 1 |

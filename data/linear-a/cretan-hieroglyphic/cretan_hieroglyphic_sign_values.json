@@ -1,21 +1,36 @@
 {
   "title": "Cretan Hieroglyphic sign values — tiered synthesis",
   "authors": "Tom di Mino",
-  "generated": "2026-07-03",
   "tier_rule": "PROBABLE = >=2 independent evidence streams (published palaeographic/syllabotactic pedigree; corpus battery at p<0.05; formula alignment) — CONFIRMED is unreachable for CH by design (no bilingual, no mathematical check yet). CANDIDATE = single stream at p<0.05. SPECULATIVE = published chain with corpus-INDETERMINATE support, or near-miss. REJECTED = corpus CONTRA_INDICATED or discriminating-context rejection (kills value-inheritance at tested strength, NOT graphic descent). UNRESOLVED = data-blocked (<5 occurrences) or no value hypothesis.",
   "evidence_sources": "Goals 25-27 (artifacts/ch-chain-validation/, ch-brute-force/, ch-second-generation/, ch-g27-loop-a/); Ferrara-Montecchi-Valerio 2022; Davis 2024; CHIC 1996 plates",
   "caveats": "Loop A constraints apply: language attribution two-staged via Ya Diktu; PROBABLE trio support is syllabotactic-dependent (042 alone component-independent). Signs absent here have no value hypothesis (60+ of 96 syllabograms).",
   "resolution_summary": {
-    "total_with_hypotheses": 40,
+    "total_with_hypotheses": 41,
     "PROBABLE": 4,
-    "CANDIDATE": 8,
+    "CANDIDATE": 10,
     "SPECULATIVE": 14,
-    "REJECTED": 14,
+    "REJECTED": 13,
     "readable_core": [
       "042=a",
       "019=sa",
       "095=ra",
       "052=ne"
+    ],
+    "expanded_14_bridge": [
+      "042=a",
+      "019=sa",
+      "052=ne",
+      "095=ra",
+      "031=re",
+      "038=ja",
+      "056=du",
+      "049=ti",
+      "034=ta",
+      "011=si",
+      "047=ka",
+      "054=ma",
+      "077=ru",
+      "073=ku"
     ]
   },
   "signs": {
@@ -23,7 +38,7 @@
       "value": "ko",
       "tier": "REJECTED",
       "pictograph": "waisted two-lobed outline (bust or jar)",
-      "evidence": "published chain (palaeographic CH->Linear A correspondence...); Goal 26 verdict CONTRA_INDICATED",
+      "evidence": "Published correspondence of the sign's form with Linear A. The corpus test speaks against the value.",
       "sources": [
         "Ferrara-Montecchi-Valerio 2022 Appendix 1; local s"
       ]
@@ -32,16 +47,17 @@
       "value": "zu",
       "tier": "REJECTED",
       "pictograph": "spined oval with side strokes (leaf or eye)",
-      "evidence": "published chain (Davis 2024 syllabotactic homomorph analysis (Table 8.2, trio...); Goal 26 verdict CONTRA_INDICATED",
+      "evidence": "Davis's syllabotactic analysis (2024, Table 8.2). The corpus test speaks against the value.",
       "sources": [
         "Davis 2024 in Civitillo, Ferrara & Meissner (eds.)"
-      ]
+      ],
+      "notes": "Bound to the emblem formula 044-005, so kept out of the syllabogram tests. Egyptian jrt 'eye' is a parallel for the picture only."
     },
     "006": {
       "value": "nwa",
       "tier": "REJECTED",
       "pictograph": "toothed bar over forked legs",
-      "evidence": "published chain (Davis 2024 syllabotactic homomorph analysis (Table 8.2, trio...); Goal 26 verdict CONTRA_INDICATED",
+      "evidence": "Davis's syllabotactic analysis (2024, Table 8.2). The corpus test speaks against the value.",
       "sources": [
         "Davis 2024 in Civitillo, Ferrara & Meissner (eds.)"
       ]
@@ -50,16 +66,18 @@
       "value": "se",
       "tier": "REJECTED",
       "pictograph": "bent arm",
-      "evidence": "published chain (palaeographic CH->Linear A correspondence...); Goal 26 verdict INDETERMINATE; Goal 27 REJECTED",
+      "evidence": "Published correspondence of the sign's form with Linear A. The corpus test was indeterminate; a second test rejected the value.",
       "sources": [
         "Ferrara-Montecchi-Valerio 2022 Appendix 1; local s"
-      ]
+      ],
+      "notes": "Davis's rival mi (AB73) is not significant: on clay p = 0.170, on all texts p = 0.089, with only 3 whole clay types."
     },
     "008": {
       "value": "i",
       "tier": "SPECULATIVE",
       "pictograph": "hand",
-      "evidence": "published chain (palaeographic CH->Linear A correspondence...); Goal 26 verdict INDETERMINATE",
+      "notes": "Luwian is(sa)ra/i- 'hand' gives i, as Semitic *ʾid- does; Hittite keššar gives ke.",
+      "evidence": "Published correspondence of the sign's form with Linear A. The corpus test is indeterminate.",
       "sources": [
         "Ferrara-Montecchi-Valerio 2022 Appendix 1; local s"
       ]
@@ -68,16 +86,17 @@
       "value": "o",
       "tier": "REJECTED",
       "pictograph": "mitten",
-      "evidence": "published chain (palaeographic CH->Linear A correspondence...); Goal 26 verdict CONTRA_INDICATED",
+      "evidence": "Published correspondence of the sign's form with Linear A. The corpus test speaks against the value.",
       "sources": [
         "Ferrara-Montecchi-Valerio 2022 Appendix 1; local s"
-      ]
+      ],
+      "notes": "Rival i, speculative: Semitic *ʾid- 'hand', Younger's AB28 i and Phaistos 08 = i. Chosen in 93% of clay runs, and on all texts p = 0.020, but not after correction for the number of tests (q = 0.158); no clay word of three or more signs has it as the only unknown."
     },
     "010": {
       "value": "ri",
       "tier": "SPECULATIVE",
       "pictograph": "curved stroke",
-      "evidence": "published chain (palaeographic CH->Linear A correspondence...); Goal 26 verdict INDETERMINATE",
+      "evidence": "Published correspondence of the sign's form with Linear A. The corpus test is indeterminate.",
       "sources": [
         "Ferrara-Montecchi-Valerio 2022 Appendix 1; local s"
       ]
@@ -86,16 +105,17 @@
       "value": "si",
       "tier": "SPECULATIVE",
       "pictograph": "frontal horned head",
-      "evidence": "published chain (palaeographic CH->Linear A correspondence...); Goal 26 verdict INDETERMINATE",
+      "evidence": "Published correspondence of the sign's form with Linear A. The corpus test is indeterminate.",
       "sources": [
         "Ferrara-Montecchi-Valerio 2022 Appendix 1; local s"
-      ]
+      ],
+      "notes": "Semitic *sīr- or *sipVl- fits only if the sign is a jug or vessel; it may be a horned head seen from the front (cf. *151 BOS/OVIS)."
     },
     "012": {
       "value": "mu",
       "tier": "REJECTED",
       "pictograph": "animal head in profile",
-      "evidence": "published chain (palaeographic CH->Linear A correspondence...); Goal 26 verdict CONTRA_INDICATED",
+      "evidence": "Published correspondence of the sign's form with Linear A. The corpus test speaks against the value.",
       "sources": [
         "Ferrara-Montecchi-Valerio 2022 Appendix 1; local s"
       ]
@@ -104,16 +124,28 @@
       "value": "re",
       "tier": "CANDIDATE",
       "pictograph": "cat/feline",
-      "evidence": "Merger 013+031=re joint p=0.008; alone p=0.027. Animal-head-profile sign; no published chain. GRAPHIC_FILTER_PENDING.",
+      "evidence": "Alone, p = 0.027; counted with 031 as one sign re, p = 0.008. An animal's head in profile. No published correspondence; the form has yet to be checked.",
       "sources": [
         "Goal 27 merger"
-      ]
+      ],
+      "notes": "Bull and calf words tested: Ugaritic /ʔalpu/, *ʕigl-, /tōru/, Egyptian jḥ 'ox' (cf. logogram *151 BOS/OVIS). Neither i nor pa fits the corpus."
+    },
+    "016": {
+      "value": "ki",
+      "tier": "CANDIDATE",
+      "pictograph": "(pending label audit)",
+      "evidence": "Younger's proposal. Word-match test: p = 0.04995 (50 of 1,001 shuffles), at the threshold of 0.05; among 56 rival tests about 3 pass by chance. Northwest Semitic scores 0.917 against 0.806 for each control. The Luwian, Egyptian and Hurrian lists had no matching words, so the controls show only that Northwest Semitic has some. A weak candidate.",
+      "sources": [
+        "Younger SignNotes (Wayback recovery); G29 battery"
+      ],
+      "reading_robustness": "Its groups are too few and too short to test a reading. The value stays a candidate; readings through this sign are held.",
+      "notes": "Goat and ibex word tested: *waʕil- gives wa (cf. logogram *151). It fails on clay, chosen in 7% of runs."
     },
     "017": {
       "value": "au",
       "tier": "REJECTED",
       "pictograph": "animal head in profile",
-      "evidence": "published chain (Davis 2024 syllabotactic homomorph analysis (Table 8.2, trio...); Goal 26 verdict CONTRA_INDICATED",
+      "evidence": "Davis's syllabotactic analysis (2024, Table 8.2). The corpus test speaks against the value.",
       "sources": [
         "Davis 2024 in Civitillo, Ferrara & Meissner (eds.)"
       ]
@@ -122,27 +154,30 @@
       "value": "sa",
       "tier": "PROBABLE",
       "pictograph": "forked Y",
-      "evidence": "Ferrara 2022 palaeographic + corpus battery SUPPORTED p=0.0271 + Archanes alignment",
+      "evidence": "Ferrara's correspondence of the sign's form (2022), the corpus test (p = 0.0271) and its place in the Archanes formula.",
       "sources": [
         "Ferrara 2022",
         "Goal 26"
       ],
-      "younger_convergence_2026_07_03": "Younger independently proposes SA (value-identity with our PROBABLE); single-sibilant rendering weakly diagnostic (lexical p=0.086) — convergence on value identity."
+      "younger_convergence": "Younger independently proposes SA (value-identity with our PROBABLE); single-sibilant rendering weakly diagnostic (lexical p=0.086) — convergence on value identity.",
+      "notes": "Semitic *sVʕVp- 'branch, cleft' (Hebrew sāʿîp) opens with s and suits a forked Y. If a forked pole: Egyptian O30 writes zḫn.t 'pole, support', with a sibilant onset."
     },
     "020": {
       "value": "me",
       "tier": "REJECTED",
       "pictograph": "bee",
-      "evidence": "published chain (palaeographic CH->Linear A correspondence...); Goal 26 verdict CONTRA_INDICATED",
+      "evidence": "Published correspondence of the sign's form with Linear A. The corpus test speaks against the value.",
       "sources": [
         "Ferrara-Montecchi-Valerio 2022 Appendix 1; local s"
-      ]
+      ],
+      "notes": "Rivals pi and nu, speculative: Middle Egyptian bjt 'honey bee' gives pi (as AB39 = pi and Phaistos 34 = pi), Ugaritic /nubtu/ 'honey' gives nu. No clay word of three or more signs has it as the only unknown, so neither can be tested."
     },
     "021": {
       "value": "pi",
       "tier": "SPECULATIVE",
       "pictograph": "horn/horns of consecration",
-      "evidence": "published chain (Table 7.1 PD/CH/LA comparison (Meissner & Salgarella 2024); Goal 26 verdict INDETERMINATE",
+      "notes": "If the spread-winged creature is a flying bird: Egyptian G40, the flying goose, writes pꜣ, from pꜣj 'to fly'. As an insect it would take bjt 'bee'.",
+      "evidence": "Meissner and Salgarella's comparison of Phaistos Disc, Cretan Hieroglyphic and Linear A signs (2024, Table 7.1). The corpus test is indeterminate.",
       "sources": [
         "Meissner & Salgarella 2024, ch. 7 Table 7.1 (p. 145), in Civitillo, Ferrara & Meissner (eds.)"
       ]
@@ -151,7 +186,7 @@
       "value": "ni",
       "tier": "SPECULATIVE",
       "pictograph": "fig leaf / plant",
-      "evidence": "published chain (palaeographic CH->Linear A correspondence...); Goal 26 verdict INDETERMINATE",
+      "evidence": "Published correspondence of the sign's form with Linear A. The corpus test is indeterminate.",
       "sources": [
         "Ferrara-Montecchi-Valerio 2022 Appendix 1; local s"
       ]
@@ -160,7 +195,7 @@
       "value": "te",
       "tier": "SPECULATIVE",
       "pictograph": "leafy branch",
-      "evidence": "published chain (palaeographic CH->Linear A correspondence...); Goal 26 verdict INDETERMINATE",
+      "evidence": "Published correspondence of the sign's form with Linear A. The corpus test is indeterminate.",
       "sources": [
         "Ferrara-Montecchi-Valerio 2022 Appendix 1; local s"
       ]
@@ -169,7 +204,7 @@
       "value": "da",
       "tier": "SPECULATIVE",
       "pictograph": "arrow",
-      "evidence": "published chain (Table 7.1 PD/CH/LA comparison (Meissner & Salgarella 2024); Goal 26 verdict INDETERMINATE",
+      "evidence": "Meissner and Salgarella's comparison of Phaistos Disc, Cretan Hieroglyphic and Linear A signs (2024, Table 7.1). The corpus test is indeterminate.",
       "sources": [
         "Meissner & Salgarella 2024, ch. 7 Table 7.1 (p. 145), in Civitillo, Ferrara & Meissner (eds.)"
       ]
@@ -178,36 +213,40 @@
       "value": "e",
       "tier": "REJECTED",
       "pictograph": "fence/barrier",
-      "evidence": "published chain (palaeographic CH->Linear A correspondence...); Goal 26 verdict CONTRA_INDICATED",
+      "evidence": "Published correspondence of the sign's form with Linear A. The corpus test speaks against the value.",
       "sources": [
         "Ferrara-Montecchi-Valerio 2022 Appendix 1; local s"
-      ]
+      ],
+      "notes": "On clay all 6 occurrences open a word. *naniḳ- (na) and Egyptian bꜣt (pa) both fail on clay."
     },
     "031": {
       "value": "re",
       "tier": "CANDIDATE",
       "pictograph": "knobbed three-pronged stem (Ψ)",
-      "evidence": "Merger 013+031=re joint p=0.008 (corpus) + Ferrara 2022 palaeographic chain to AB27; alone INDETERMINATE p=0.087/0.053. Held at CANDIDATE pending merger palaeography.",
+      "evidence": "Counted with 013 as one sign re, p = 0.008, and Ferrara's correspondence of its form with AB27 (2022). Alone the corpus test is indeterminate (p = 0.087 and 0.053). Held at candidate until the forms of the two signs are compared.",
       "sources": [
         "Ferrara 2022",
         "Goal 27 merger"
       ],
-      "younger_convergence_2026_07_03": "Younger independently proposes RE; G29 lexical battery p=0.021 — full convergence with the 013+031 merger value."
+      "younger_convergence": "Younger independently proposes RE; G29 lexical battery p=0.021 — full convergence with the 013+031 merger value.",
+      "notes": "Semitic water and channel words (*riw-, *rVhVṭ-) fit only if the sign shows water."
     },
     "034": {
       "value": "ta",
       "tier": "SPECULATIVE",
       "pictograph": "cross/intersecting lines",
-      "evidence": "published chain (palaeographic CH->Linear A correspondence...); Goal 26 verdict INDETERMINATE",
+      "evidence": "Published correspondence of the sign's form with Linear A. The corpus test is indeterminate.",
       "sources": [
         "Ferrara-Montecchi-Valerio 2022 Appendix 1; local s"
-      ]
+      ],
+      "notes": "Semitic *taw- 'mark, sign' fits if the sign is a cross. Under the label 'twin peaks / mountain', Egyptian N26, a mountain, writes ḏw, an affricate onset that meets ta only if voicing is set aside."
     },
     "035": {
       "value": "su",
       "tier": "SPECULATIVE",
       "pictograph": "pig/boar",
-      "evidence": "published chain (palaeographic CH->Linear A correspondence...); Goal 26 verdict INDETERMINATE",
+      "notes": "If the meander is the ground plan of a shelter: Semitic *suk- 'hut, den' gives su, and Egyptian zḥ 'booth' opens with a sibilant.",
+      "evidence": "Published correspondence of the sign's form with Linear A. The corpus test is indeterminate.",
       "sources": [
         "Ferrara-Montecchi-Valerio 2022 Appendix 1; local s"
       ]
@@ -216,26 +255,28 @@
       "value": "wa",
       "tier": "SPECULATIVE",
       "pictograph": "serpent/snake",
-      "evidence": "published chain (palaeographic CH->Linear A correspondence...); Goal 26 verdict INDETERMINATE",
+      "evidence": "Published correspondence of the sign's form with Linear A. The corpus test is indeterminate.",
       "sources": [
         "Ferrara-Montecchi-Valerio 2022 Appendix 1; local s"
-      ]
+      ],
+      "notes": "Non-acrophonic wa leads rejected/downgraded (2026-12-01): Egyptian ḥw.t (O6) had shifted to Middle Egyptian /ħaːjiʔ/ (no -w-) and depicts a walled manor rather than a domed hut; Ugaritic ḥwy means storehouse rather than hut; 0/12 valued CH signs with guttural-initial words match via onset-skipping; n- in *nwy (nawa) is a strong root radical."
     },
     "038": {
       "value": "ja",
       "tier": "CANDIDATE",
       "pictograph": "barred rectangle",
-      "evidence": "published chain (palaeographic CH->Linear A correspondence...); Goal 26 verdict INDETERMINATE; G29 rival battery (2026-07-03): Younger independently proposes JA (= the published Ferrara chain value); lexical battery p=0.04995 — exactly at threshold, BORDERLINE (see 016 caveat). Distributional verdict remains INDETERMINATE; promoted on the lexical stream only.",
+      "evidence": "Published correspondence of the sign's form with Linear A; Younger proposes ja independently. Word-match test: p = 0.04995, at the threshold of 0.05 (see 016). The distributional test is indeterminate, so the value rests on the word matches alone.",
       "sources": [
         "Ferrara-Montecchi-Valerio 2022 Appendix 1; local s"
       ],
-      "reading_robustness_2026_07_03": "FRAGILE (reading-level, G30 gauntlet): renders too few/too short groups to carry a diagnostic reading and does not beat its top rejected rivals at reading level. This is a READING-PRIVILEGE verdict — the value-level CANDIDATE tier (G29 battery) stands; readings through this sign are quarantined pending more attestations or palaeography."
+      "reading_robustness": "Its groups are too few and too short to test a reading. The value stays a candidate; readings through this sign are held.",
+      "notes": "Semitic *yad- 'hand' fits only under the older reading as a hand or arm; CHIC draws a barred rectangle."
     },
     "041": {
       "value": "wa",
       "tier": "REJECTED",
       "pictograph": "frame with diagonal",
-      "evidence": "published chain (Davis 2024 syllabotactic homomorph analysis (Table 8.2, trio...); Goal 26 verdict CONTRA_INDICATED",
+      "evidence": "Davis's syllabotactic analysis (2024, Table 8.2). The corpus test speaks against the value.",
       "sources": [
         "Davis 2024 in Civitillo, Ferrara & Meissner (eds.)"
       ]
@@ -244,18 +285,19 @@
       "value": "a",
       "tier": "PROBABLE",
       "pictograph": "double-axe / labrys",
-      "evidence": "Ferrara 2022 palaeographic + corpus battery SUPPORTED p=0.0093 (survives all 4 ablations) + Archanes alignment",
+      "evidence": "Ferrara's correspondence of the sign's form (2022), the corpus test (p = 0.0093, holding with each of its four parts removed in turn) and its place in the Archanes formula.",
       "sources": [
         "Ferrara 2022",
         "Goal 26"
       ],
-      "younger_convergence_2026_07_03": "Younger independently proposes A (value-identity with our PROBABLE); his lexical battery is non-diagnostic for bare vowels (nws=control) — convergence stands on value identity, not the lexical p."
+      "younger_convergence": "Younger independently proposes A (value-identity with our PROBABLE); his lexical battery is non-diagnostic for bare vowels (nws=control) — convergence stands on value identity, not the lexical p.",
+      "notes": "Its logogram counterpart is *175, the double axe. Axe words: Semitic *(ʾa-)ku/al-, *paʾs-, *ḳaddum- (-> Egyptian qrḏn, Hoch:162060), Egyptian jqḥw/ꜣqḥw 'battle axe', Hittite ateš-."
     },
     "043": {
       "value": "da",
       "tier": "SPECULATIVE",
       "pictograph": "axe-like head on a shaft",
-      "evidence": "published chain (palaeographic CH->Linear A correspondence...); Goal 26 verdict INDETERMINATE",
+      "evidence": "Published correspondence of the sign's form with Linear A. The corpus test is indeterminate.",
       "sources": [
         "Ferrara-Montecchi-Valerio 2022 Appendix 1; local s"
       ]
@@ -264,84 +306,123 @@
       "value": "ze",
       "tier": "REJECTED",
       "pictograph": "double vessel / vase pair",
-      "evidence": "published chain (palaeographic CH->Linear A correspondence...); Goal 26 verdict INDETERMINATE; corpus re-test at n=5 (2026-07-03, expanded corpus, frozen Goal 26 battery): CONTRA-INDICATED (p=1.0, composite 0.2057) — data-block lifted by the post-CHIC expansion, verdict flipped SPECULATIVE→REJECTED",
+      "evidence": "Published correspondence of the sign's form with Linear A. The corpus test was indeterminate at first; on the larger corpus, with 5 occurrences, it speaks against the value (p = 1.0).",
       "sources": [
         "Ferrara-Montecchi-Valerio 2022 Appendix 1; local s"
       ]
     },
     "047": {
       "value": "ka",
-      "tier": "REJECTED",
-      "pictograph": "curved shape",
-      "evidence": "published chain (Table 7.1 PD/CH/LA comparison (Meissner & Salgarella 2024); Goal 26 verdict CONTRA_INDICATED",
+      "tier": "CANDIDATE",
+      "pictograph": "ring / circular loop with handle",
+      "evidence": "In the fourteen-sign test ka beats ke and qe and holds with each sign left out in turn (clay, Z = +3.16). Meissner and Salgarella compare the sign with AB77 (2024, Table 7.1). An earlier corpus test spoke against the value, and the doubt over the form stands.",
       "sources": [
         "Meissner & Salgarella 2024, ch. 7 Table 7.1 (p. 145), in Civitillo, Ferrara & Meissner (eds.)"
-      ]
+      ],
+      "notes": "Semitic *ḫatm- 'ring, seal on a ring' opens with the same consonant."
     },
     "049": {
       "value": "ti",
       "tier": "SPECULATIVE",
       "pictograph": "arrow-like stem with drooping arms",
-      "evidence": "published chain (Davis 2024 syllabotactic homomorph analysis (Table 8.2, trio...); Goal 26 verdict INDETERMINATE",
+      "evidence": "Davis's syllabotactic analysis (2024, Table 8.2). The corpus test is indeterminate.",
       "sources": [
         "Davis 2024 in Civitillo, Ferrara & Meissner (eds.)"
-      ]
+      ],
+      "notes": "With 044 it forms the emblem formula 044-049, which stands before numerals in all 9 whole clay occurrences."
     },
     "052": {
       "value": "ne",
       "tier": "PROBABLE",
       "pictograph": "stemmed cup",
-      "evidence": "THREE independent streams: FMV 2021b graphic + Davis 2024 syllabotactic + corpus rescore p=0.011 (beam calibration also rediscovers ne blind). Borderline note: corpus stream was CANDIDATE-ceilinged inside Goal 27; tier here applies the standing cross-goal rule (>=2 streams + p<0.05).",
+      "evidence": "Three independent lines: the sign's form (Ferrara, Montecchi and Valério 2021b), Davis's syllabotactic analysis (2024) and the corpus test (p = 0.011); a blind search also returns ne. The corpus test alone supports no more than candidate; the tier follows the rule of two lines and p < 0.05.",
       "sources": [
         "FMV 2021b",
         "Davis 2024",
         "Goal 27"
       ],
-      "younger_convergence_2026_07_03": "Younger independently proposes NE; G29 lexical battery p=0.020 — full convergence."
+      "younger_convergence": "Younger independently proposes NE; G29 lexical battery p=0.020 — full convergence.",
+      "notes": "A stemmed cup: Semitic *nabl- 'jar, cup'. Cf. the chalice logogram *166 (Ugaritic /gullu/, Emar qubbaʿu, Egyptian ꞽkn/ꜥꞽ/kṯ < *kās-)."
     },
     "054": {
       "value": "ma",
       "tier": "CANDIDATE",
       "pictograph": "sign 054 (unidentified pictogram)",
-      "evidence": "Near-miss p=0.059 (NWS 0.920 vs 0.741); feline-form sign per CHIC plates ~ AB80 cat-face; predicted Egyptian-loan acrophone mjw. One palaeographic stream from PROBABLE-eligibility; pre-registered retest at expanded-corpus counts (2026-07-03): p=0.0459 — the 0.059 near-miss now passes. Feline-form palaeography check (Tom) still pending and still decisive; note FMV 2021 cat-mask + Del Freo on Pyrgos #309 as converging scholarly voices.",
+      "evidence": "Word-match test: p = 0.059 at first, p = 0.0459 on the larger corpus (Northwest Semitic 0.920 against 0.741). The sign is feline in form on the CHIC plates, like the cat face of AB80, which predicts the Egyptian loan word mjw. The 2021 sign list (cat mask) and Del Freo on Pyrgos #309 agree. The check of the feline form is still to be made and decides it.",
       "sources": [
         "Goal 26 checkpoint",
         "Goal 27"
       ],
-      "reading_robustness_2026_07_03": "FRAGILE (reading-level, G30 gauntlet): renders too few/too short groups to carry a diagnostic reading and does not beat its top rejected rivals at reading level. This is a READING-PRIVILEGE verdict — the value-level CANDIDATE tier (G29 battery) stands; readings through this sign are quarantined pending more attestations or palaeography."
+      "reading_robustness": "Its groups are too few and too short to test a reading. The value stays a candidate; readings through this sign are held.",
+      "notes": "In the fourteen-sign test ma holds with each sign left out in turn. If a feline mask: Middle Egyptian mꜣj/mꜣt 'lion, lioness' gives ma exactly. Under the label 'ewer', no ordinary Egyptian vessel word opens with m."
     },
     "056": {
       "value": "du",
       "tier": "CANDIDATE",
       "pictograph": "sign 056 (unidentified pictogram)",
-      "evidence": "Single stream: 96x60 similarity matrix -> battery p=0.028 (NWS 0.989 vs 0.747). Novel to literature; jar/flask sign per CHIC plates. GRAPHIC_FILTER_PENDING.",
+      "evidence": "One line: a similarity matrix of 96 by 60 signs, then the word-match test, p = 0.028 (Northwest Semitic 0.989 against 0.747). Not proposed in the literature. A jar or flask on the CHIC plates; the form has yet to be checked.",
       "sources": [
         "Goal 27"
-      ]
+      ],
+      "notes": "Semitic *dūd- 'pot, cauldron' gives du exactly (cf. the vessel logograms *157 and *160, Ugaritic /kaddu/, Egyptian msḫ/mḏq.t)."
     },
     "062": {
       "value": "na",
       "tier": "REJECTED",
       "pictograph": "sign 062 (unidentified pictogram)",
-      "evidence": "published chain (Table 7.1 PD/CH/LA comparison (Meissner & Salgarella 2024); Goal 26 verdict CONTRA_INDICATED",
+      "evidence": "Meissner and Salgarella's comparison of Phaistos Disc, Cretan Hieroglyphic and Linear A signs (2024, Table 7.1). The corpus test speaks against the value.",
       "sources": [
         "Meissner & Salgarella 2024, ch. 7 Table 7.1 (p. 145), in Civitillo, Ferrara & Meissner (eds.)"
       ]
+    },
+    "068": {
+      "value": "*28b",
+      "tier": "CANDIDATE",
+      "pictograph": "(pending label audit)",
+      "evidence": "Structural test over the 387-record corpus: p = 0.022.",
+      "sources": [
+        "G29 second-generation sweep"
+      ],
+      "reading_robustness": "Its groups are too few and too short to test a reading. The value stays a candidate; readings through this sign are held."
     },
     "070": {
       "value": "ro",
       "tier": "REJECTED",
       "pictograph": "knobbed cross",
-      "evidence": "published chain (Davis 2024 syllabotactic homomorph analysis (Table 8.2, trio...); Goal 26 verdict CONTRA_INDICATED",
+      "evidence": "Davis's syllabotactic analysis (2024, Table 8.2). The corpus test speaks against the value.",
       "sources": [
         "Davis 2024 in Civitillo, Ferrara & Meissner (eds.)"
-      ]
+      ],
+      "notes": "Lead ki, speculative, against Davis's rejected ro (AB02). The most frequent sign without a value (74 occurrences), and abstract. ki gives ki-re-sa on clay (Linear A ki-re-sa, Egyptian qrs), but the joint test of four signs found nothing (clay Z = -0.60, choosing na)."
+    },
+    "073": {
+      "value": "ku",
+      "tier": "CANDIDATE",
+      "pictograph": "circle / ring",
+      "evidence": "In the fourteen-sign test ku holds with each sign left out in turn (Z = +2.72), and Younger proposes ku independently. Semitic *kakkar- 'disk, circle' opens with k.",
+      "sources": [
+        "Younger (KU4)",
+        "Expanded-14 CH bridge"
+      ],
+      "notes": "Younger's KU4. Hittite ḫurki- 'wheel' and Luwian *kuwalut(i)- 'ring (?)' give ku."
+    },
+    "077": {
+      "value": "ru",
+      "tier": "CANDIDATE",
+      "pictograph": "(pending label audit)",
+      "evidence": "Younger's proposal. Word-match test on the larger corpus: p = 0.013. Northwest Semitic scores 0.812 against 0.781 for each control, which had no matching words (see 016).",
+      "sources": [
+        "Younger SignNotes (Wayback recovery); G29 battery"
+      ],
+      "reading_robustness": "Its groups are too few and too short to test a reading. The value stays a candidate; readings through this sign are held.",
+      "notes": "In the fourteen-sign test ru holds with each sign left out in turn (clay, Z = +3.16) and does better here than on 092. If the dotted round bodies are seeded fruit: Semitic *rummān- 'pomegranate' (Ug. lrmn) gives ru."
     },
     "092": {
       "value": "ru",
       "tier": "SPECULATIVE",
       "pictograph": "paired lobes on a stem",
-      "evidence": "published chain (Davis 2024 syllabotactic homomorph analysis (Table 8.2, trio...); Goal 26 verdict INDETERMINATE",
+      "notes": "Read as a plant with curling tendrils or a volute ornament; no Semitic or Egyptian flower word opens with r, nor does Hittite alel- 'flower'.",
+      "evidence": "Davis's syllabotactic analysis (2024, Table 8.2). The corpus test is indeterminate.",
       "sources": [
         "Davis 2024 in Civitillo, Ferrara & Meissner (eds.)"
       ]
@@ -350,7 +431,7 @@
       "value": "e",
       "tier": "SPECULATIVE",
       "pictograph": "barred arch",
-      "evidence": "published chain (Davis 2024 syllabotactic homomorph analysis (Table 8.2, trio...); Goal 26 verdict INDETERMINATE",
+      "evidence": "Davis's syllabotactic analysis (2024, Table 8.2). The corpus test is indeterminate.",
       "sources": [
         "Davis 2024 in Civitillo, Ferrara & Meissner (eds.)"
       ]
@@ -359,45 +440,16 @@
       "value": "ra",
       "tier": "PROBABLE",
       "pictograph": "hooked curl",
-      "evidence": "Davis 2024 syllabotactic + corpus battery SUPPORTED p=0.0477 + ra-vs-u adjudication (FMV u at chance) + Archanes alignment; formula-bound (9/9 occurrences in 019-095-052)",
+      "evidence": "Davis's syllabotactic analysis (2024), the corpus test (p = 0.0477) and its place in the Archanes formula. The rival u of Ferrara, Montecchi and Valério scores at chance. All 9 occurrences stand in the formula 019-095-052.",
       "sources": [
         "Davis 2024",
         "Goal 26 3b"
       ],
-      "younger_convergence_2026_07_03": "Younger independently proposes RA; G29 lexical battery p=0.015 — full convergence."
-    },
-    "077": {
-      "value": "ru",
-      "tier": "CANDIDATE",
-      "pictograph": "(pending label audit)",
-      "evidence": "Younger proposal battery-tested (2026-07-03, expanded corpus): lexical-rendering battery p=0.013, NWS 0.812 beats best control 0.781; provenance younger_proposal_battery_tested. Suggestive prior echo: the (quarantined-era) proposer's top non-du ranking for 077 was also ru. AUDIT NOTE (2026-07-03): the three control languages scored identically (0.781) — no lexical matches existed in the Luwian/Egyptian/Hurrian databases, so nws_beats_controls reduces to 'NWS has some lexical signal', not a genuine four-way comparison.",
-      "sources": [
-        "Younger SignNotes (Wayback recovery); G29 battery"
-      ],
-      "reading_robustness_2026_07_03": "FRAGILE (reading-level, G30 gauntlet): renders too few/too short groups to carry a diagnostic reading and does not beat its top rejected rivals at reading level. This is a READING-PRIVILEGE verdict — the value-level CANDIDATE tier (G29 battery) stands; readings through this sign are quarantined pending more attestations or palaeography."
-    },
-    "016": {
-      "value": "ki",
-      "tier": "CANDIDATE",
-      "pictograph": "(pending label audit)",
-      "evidence": "Younger proposal battery-tested (2026-07-03): p=0.04995 — EXACTLY at the frozen threshold (50/1001 shuffles), one shuffle from failing; NWS 0.917 vs control 0.806. BORDERLINE: ~3 false positives expected among 56 rival tests at alpha=0.05. Treat as weak CANDIDATE. AUDIT NOTE (2026-07-03): the three control languages scored identically (0.806) — no lexical matches existed in the Luwian/Egyptian/Hurrian databases, so nws_beats_controls reduces to 'NWS has some lexical signal', not a genuine four-way comparison.",
-      "sources": [
-        "Younger SignNotes (Wayback recovery); G29 battery"
-      ],
-      "reading_robustness_2026_07_03": "FRAGILE (reading-level, G30 gauntlet): renders too few/too short groups to carry a diagnostic reading and does not beat its top rejected rivals at reading level. This is a READING-PRIVILEGE verdict — the value-level CANDIDATE tier (G29 battery) stands; readings through this sign are quarantined pending more attestations or palaeography."
-    },
-    "068": {
-      "value": "*28b",
-      "tier": "CANDIDATE",
-      "pictograph": "(pending label audit)",
-      "evidence": "Second-generation structural sweep over the expanded 387-record corpus (2026-07-03): p=0.022. Matches the G27b proposer's top ranking for 068 (*28b) — that run's non-du rankings were never themselves invalidated by the quarantine, but this is the first battery-grade support.",
-      "sources": [
-        "G29 second-generation sweep"
-      ],
-      "reading_robustness_2026_07_03": "FRAGILE (reading-level, G30 gauntlet): renders too few/too short groups to carry a diagnostic reading and does not beat its top rejected rivals at reading level. This is a READING-PRIVILEGE verdict — the value-level CANDIDATE tier (G29 battery) stands; readings through this sign are quarantined pending more attestations or palaeography."
+      "younger_convergence": "Younger independently proposes RA; G29 lexical battery p=0.015 — full convergence.",
+      "notes": "Of 20 words of two or more signs, 6 match a Linear A word exactly (Z = +5.15) and 7 a Semitic word (Z = +3.66). Lead: as a head in profile, Semitic *raʾ(i)š- gives ra."
     }
   },
-  "sign_classes_2026_07_03": {
+  "sign_classes": {
     "note": "LB-calibrated distributional triage (artifacts/ch-g27b-full-arsenal/). Non-syllabic classes explain chain-resistance as category error, not missing data.",
     "KLASMATOGRAM_like": [
       "005",
@@ -415,7 +467,7 @@
       "050",
       "057"
     ],
-    "klasmatogram_value_note_2026_07_03": "Value assignment attempted and closed: Corazza-style constraint solving (validated on Linear A HT104 J=1/2 and JE=J+E=3/4 before touching CH) leaves all 8 KLASMATOGRAM_like signs UNBOUNDED — INSUFFICIENT_CONSTRAINTS, pre-registered and confirmed. Root cause is the standing no-total-marker result: CH lacks the summation lines the method requires. Do not re-attempt without new arithmetic-bearing documents. Evidence: Thera-Knossos-Minos-Paper/artifacts/g33-computational-probes/ (KLASMATOGRAM_CONSTRAINTS.json); campaign finding g33_computational_probes_2026_07."
+    "klasmatogram_value_note": "Value assignment attempted and closed: Corazza-style constraint solving (validated on Linear A HT104 J=1/2 and JE=J+E=3/4 before touching CH) leaves all 8 KLASMATOGRAM_like signs UNBOUNDED — INSUFFICIENT_CONSTRAINTS, pre-registered and confirmed. Root cause is the standing no-total-marker result: CH lacks the summation lines the method requires. Do not re-attempt without new arithmetic-bearing documents. Evidence: [working archive] (KLASMATOGRAM_CONSTRAINTS.json); campaign finding g33_computational_probes_2026_07."
   },
   "held_hypotheses": [
     {
@@ -424,33 +476,675 @@
       "support": "top joint-pair candidate over all admissible value pairs; machinery passed blind KU-RO recovery from masked LA corpus (p=0.001)",
       "conflicts": "049→AB37/ti (Davis 2024, INDETERMINATE); 070→AB02/ro chain; 044 triaged KLASMATOGRAM-like; KU-RO was the calibration target (prior-shaping)",
       "next": "arithmetic path exhausted at full-corpus scale; only palaeography (plate audit) or newly published documents can move this",
-      "arithmetic_test_2026_07_03": {
+      "arithmetic_test": {
         "design": "sum-check battery, LA-calibrated (4/4 known-good tablets hit, 4/4 curated failed-sum tablets miss) before any CH run",
         "result": "NEGATIVE — 4 testable CH documents (044-049 adjacent to a numeral amid >=2 other numeral entries); 0 sum hits; p=1.0 vs permutation null",
         "verdict": "NO_SUMCHECK_SIGNAL; hypothesis remains HELD. Corollary finding: CH documents do not exhibit LA-style totaling grammar in the testable set",
         "paradigm_044_005": "NOT_INTERPRETABLE_WITHOUT_044_049_TOTAL",
         "positional_homology": "PARTIAL_POSITIONAL_HOMOLOGY_ONLY"
       },
-      "arithmetic_retest_expanded_corpus_2026_07_03": {
+      "arithmetic_retest_expanded_corpus": {
         "corpus": "387 records (331 CHIC + 54 post-CHIC incl. Petras clay bars PE_Hh_016/017; attribution_debated excluded)",
         "result": "NEGATIVE again — testable documents still 4 (the 044-049 pair does not occur numeral-adjacent in ANY post-CHIC document; only two seals carry both signs, without numerals); 0 hits, p=1.0",
         "verdict": "NO_SUMCHECK_SIGNAL / NO_PROMOTION. The arithmetic path is now exhausted against the full known transcribed corpus, not just CHIC. Remaining escalation: plate-audit palaeography or genuinely new documents (Malia Pi, unpublished)."
       },
-      "younger_note_2026_07_03": "Younger independently read 049 as RO (his 044 = KO, not KU) — half-convergent with the held pair on the 049 slot; his RO failed the G29 lexical battery (p=0.25). Recorded as convergence-of-hypothesis, not evidence."
+      "younger_note": "Younger independently read 049 as RO (his 044 = KO, not KU) — half-convergent with the held pair on the 049 slot; his RO failed the G29 lexical battery (p=0.25). Recorded as convergence-of-hypothesis, not evidence."
     }
   ],
   "quarantined": {
-    "date": "2026-07-03",
     "items": "13 sign_proposer promotions (nine /du/ assignments, 054=pa₃, 068=*28b, 051=ki, 077=ru)",
     "reason": "du-attractor artifact: penalty stage not ported → single-consonant skeleton inflation. Do NOT rediscover these as valid; see artifacts/ch-g27b-full-arsenal/SUPERVISOR_AUDIT.md"
   },
-  "quarantine_housekeeping_2026_07_03": {
+  "quarantine_housekeeping": {
     "note": "sign_proposer penalty stage restored and validated on clean seeds: re-ranks known sign sanely, /du/ top assignments reduced to 1 (was 9+ in the quarantined run). Beam G4 on clean seeds ran dry: 0 promotions, confirming the 13 quarantined promotions were scorer artifacts, not signal.",
     "word_adjudication": "First-words pass over the readable core (10 group types, 38 tokens, 590-token unreadable remainder): every NWS score tied its best Luwian/Egyptian/Hurrian control (margin 0.0) — 2-consonant skeletons are language-non-diagnostic. SA-RE vs sarr-/śarr- title scored 0.64 vs 0.82 control (disfavored). A-DU-RE vs ʔ-d-r and A-SA-RE vs ʔ-s-r: exact ties, untestable at this skeleton length. No tier changes."
   },
-  "younger_adjudication_2026_07_03": {
+  "younger_adjudication": {
     "summary": "All 81 Younger values adjudicated through a frozen lexical-rendering battery over the expanded corpus: 5 value-identity convergences with the validated core (042/019/031/052/095), 50 rejected with p-values, 25 data-blocked, 3 survivors on unvalued signs (077=ru CANDIDATE; 016=ki, 038=ja borderline CANDIDATEs at exactly p=0.04995).",
     "source": "artifacts/g29-rival-adjudication/ (three-way concordance in G29_RESULTS.json)"
   },
-  "g30_readings_note_2026_07_03": "First-readings pass over 387 records with 12 values: 101 readable group types (13 via mixed logogram-mode) but only 3 diagnostic readings (>=3 consonants): SA-RA-NE, A-DU-RE, A-SA-RE — the latter two weakest-sign-flagged. Pre-registered alternative PARTLY AFFIRMED: CH readings are data-limited at current value coverage. k-n-s at Knossos: NEGATIVE. No -ME mimation counterpart internally. No LB KU-RO-class admin survivor (consistent with the enumerative-grammar finding). All five G29 CANDIDATEs graded reading-FRAGILE. CH polyvalent scan PRELIMINARY only (diversity-only port, arbitrary ceiling 5 — do not use the 27-sign HIGH list without re-derivation)."
+  "g30_readings_note": "First-readings pass over 387 records with 12 values: 101 readable group types (13 via mixed logogram-mode) but only 3 diagnostic readings (>=3 consonants): SA-RA-NE, A-DU-RE, A-SA-RE — the latter two weakest-sign-flagged. Pre-registered alternative PARTLY AFFIRMED: CH readings are data-limited at current value coverage. k-n-s at Knossos: NEGATIVE. No -ME mimation counterpart internally. No LB KU-RO-class admin survivor (consistent with the enumerative-grammar finding). All five G29 CANDIDATEs graded reading-FRAGILE. CH polyvalent scan PRELIMINARY only (diversity-only port, arbitrary ceiling 5 — do not use the 27-sign HIGH list without re-derivation).",
+  "notes": {
+    "source": "AEG-K1-K5 + CH Logogram Semitic/Egyptian Catalog",
+    "verified_bridge": "Expanded-14 holds as the exact statistical decipherment ceiling of the surviving CH corpus (042=a, 019=sa, 052=ne, 095=ra, 031=re, 038=ja, 056=tu/du, 049=ti, 034=ta, 011=si, 047=ka, 054=ma, 077=ru, 073=ku; Clay Linear_A Z=+3.16, Sum=+0.07; all_len_ge2 exact LA 6/20 Z=+5.15 p=0.0005 q=0.022, Semitic_NWS 7/20 Z=+3.66 p=0.002).",
+    "empirical_ceiling": "Zero additional CH syllabograms cleared K3 paired-seed BH-FDR + Sumerian_Null contrast (R=30) or K5 exact exhaustive joint 4-hub global optimization on (070, 057, 061, 023) across 358,800 4V / 1,413,720 5V tuples (Clay Linear_A Z=-0.60, p=0.717; 0/16 unlocked clay words hit LA; Gate 0 Linear B recovery ceiling 1.0/4).",
+    "acrophony_calibration": "Under v3-hardened ANE/NWS noun-only STRICT_TOP3 calibration (B=10,000), Hybrid Semitic+Middle Egyptian clears p<0.05 on CH (7/9 onset Z=+2.62 p=0.0132, 4/9 exact p=0.0113) and Combined-13 (9/13 onset Z=+2.42 p=0.0183, Egy exact 3/13 p=0.0088), while Hittite (p=0.061) and Sumerian_Null (p=0.247) remain non-significant.",
+    "logogram_catalog_summary": "All 33 starred CH logograms (*151–*182) audited against SED/DULAT/Emar/Watson Semitic, Berlin TLA-v18 Egyptian, and Hoch 1994/Schneider 2023 Semitic->Egyptian trade loans: 17 Tier-1 iconic commodities (notably shared trade loans ḏt olive < *zayt-, ḥbrḏt saffron, kṯ chalice < *kās-, sꜥr.t wool, msḫ amphora, qrḏn axe, ḥny.t/mrḥ spear; plus *155 FIC = AB30 ni matching Cretan nikyleon & Egyptian nht/nqꜥ.wt rather than Semitic *tiʾin-), 10 Tier-2 motif-contingent/graded series (including *179/*180/*182 2–4 crossbar crooks parallel to Egyptian ḥqꜣ.t heqat-measure / ꜥw.t crook, *167 loom-weight/shekel/dbn, *171 pod/carob nḏm), and 6 Tier-3 abstract signs (*164,*165,*169,*170,*173,*181) held out.",
+    "emblem_quarantine": "CH_044, CH_005, CH_036 remain quarantined as non-syllabic formulaic emblems (044-049 precedes numerals on 9/9 [100%] intact clay occurrences; 042-054-061 on 2/3 intact + 2 broken CHIC_062 cross-face pairs).",
+    "unlisted_speculative_leads": {
+      "057": "Leads i and se, speculative. *ʾin(V)g- gives i, chosen in 93% of clay runs but not after correction for the number of tests (q = 0.158). The rival se gives a-se-ja on clay; cf. Egyptian U13 𓍁 skꜣ 'plough' and Semitic *śikkat- 'ploughshare', both opening with s.",
+      "029": "Lead se, speculative: it gives si-ja-se on clay. Semitic *sinsin- 'date-palm branch' opens with s. Cf. Egyptian (Kilani 2019 I.3) bʕyt₁ *bvʕˈi:/u:y(wv) > Coptic ⲃⲁⲉⲓⲏ 'branch of date-palm'.",
+      "050": "Comparative leads: Kilani 2019 I.6/II.14 mrḥ *mˈi/urḥv (< Sem. *murḥv / Ug. mrḥ 'spear, javelin' > Coptic ⲙⲉⲣ(ⲉ)ϩ) -> mu/ma, alongside Egyptian T11 𓌕 swn 'arrow' -> su and Semitic *ḥiẓẓu 'arrow'.",
+      "036": "Bound to a formula, an emblem (cf. Anatolian A239 PORTA2): perhaps a logogram for a palace, shrine or gate title. Compare Egyptian O32 𓊀 sbꜣ 'gateway', O31 𓉿 ꜥꜣ 'gate', and Kilani 2019 III.23 dbr *dvbˈi:/u:r (< Sem. *dəbīr 'inner sanctuary').",
+      "040": "Tri-script Aegean ship-sign anchor (CH_040 ↔ PD25 ↔ Linear A/B *86): compare Egyptian P1 𓊛 (dp.t / kbn.t 'Byblos-ship') and Semitic *ʾaniy(y)- (Ug. ảny) / *sappīn-at-.",
+      "044": "The most frequent sign (133 occurrences), bound to the formulas 044-005 and 044-049 (cf. Anatolian A370 BONUS2 = su): a logogram for an institution or title, kept out of the syllabogram tests. Compare Egyptian U19 𓍇 nw 'adze', U23 𓍋 ꜣb/mr 'burin', and Kilani 2019 II.40 kp *kˈop 'blade/palm'."
+    }
+  },
+  "logogram_semitic_egyptian_candidates": {
+    "epistemic_boundary": "Logograms write commodities/referents directly rather than phonological strings. Cited Semitic (SED/DULAT/Emar/Watson), Egyptian (Berlin TLA-v18 + Hoch 1994/Schneider 2023 loans), and Hittite forms document Bronze Age trade vocabulary—not proof of phonetic pronunciation.",
+    "tier_counts": {
+      "TIER_1_ICONIC_COMMODITY": 17,
+      "TIER_2_MOTIF_CONTINGENT": 10,
+      "TIER_3_ABSTRACT_HELD_OUT": 6
+    },
+    "logograms": {
+      "*153": {
+        "tier": "TIER_1_ICONIC_COMMODITY",
+        "aegean_id": "GRA (AB120)",
+        "label": "grain / wheat logogram (GRA, CHIC *153)",
+        "semitic": [
+          "ḥṭt (wheat)",
+          "*barr- (wheat)",
+          "*kunaṯ- (emmer)"
+        ],
+        "egyptian": [
+          "`bd.t` 𓃀𓂧𓏏𓇣 'emmer' (TLA:58430)",
+          "`zw.t` 𓊃𓅱𓏏𓇠 '[a kind of wheat]' (TLA:129420)",
+          "`ꜥdn` 𓉻𓏛𓂧𓏭𓈖𓄿𓈒𓏥 '[a cereal (wheat?) (Sem. loan word)]' (TLA:41850 [Hoch/Sem. loan])",
+          "bdt (emmer)",
+          "sšr (grain, corn)"
+        ],
+        "hittite_rival": [
+          "kant (wheat)",
+          "karas (wheat)"
+        ],
+        "notes": "Emar WS `hittu` 'wheat' (cf. Ug. `ḥṭt`, PS `*ḥinṭ-at-`)"
+      },
+      "*154": {
+        "tier": "TIER_1_ICONIC_COMMODITY",
+        "aegean_id": "OLIV (AB122)",
+        "label": "olive / fruit cluster logogram (CHIC *154)",
+        "semitic": [
+          "*zayt- (olive, olive tree)",
+          "/zētu/ (olive; olive tree; olive gro)",
+          "/gittu/ (wine or olive press; farmste)"
+        ],
+        "egyptian": [
+          "`ḏt` 𓆓𓂧𓏏𓏲𓆭 'olive tree; olives; olive oil (Sem. loan w' (TLA:185770 [Hoch/Sem. loan])",
+          "`nḥḥ` 𓅘𓎛𓇳𓎛𓏊𓏥 'olive oil' (TLA:86600)"
+        ],
+        "hittite_rival": [
+          "pittalwa(n) (plain, simple, unadulterated)"
+        ],
+        "notes": "PS `*zayt-` / Ug. `/zētu/` 'olive, olive tree' (-> loaned into Egyptian as `ḏt` TLA:185770!)"
+      },
+      "*155": {
+        "tier": "TIER_1_ICONIC_COMMODITY",
+        "aegean_id": "FIC (AB30 ni)",
+        "label": "fig branch logogram (FIC, CHIC *155)",
+        "semitic": [
+          "*balas- (fig)",
+          "*tiʾin- (fig-tree)",
+          "*šiḳm- (sycamore-fig tree)"
+        ],
+        "egyptian": [
+          "`nqꜥ.wt` 𓈖𓈎𓂝𓅱𓏏𓂷𓈒𓏥 'notched sycamore fig' (TLA:89040)",
+          "`kwnt` 𓎡𓍯𓏌𓍘𓆭 'fig tree' (TLA:163910)",
+          "nht (sycamore)",
+          "dꜣb (fig (fruit))"
+        ],
+        "hittite_rival": [
+          "marsikka (sycamore)",
+          "allayani (fig-tree)"
+        ],
+        "notes": "Note: Linear A/B `FIC = AB30 ni` fits Cretan *nikýleon* (and compare Egy. `nht`/`nqꜥ.wt` `n-`), NOT Semitic `*tiʾin-`."
+      },
+      "*156": {
+        "tier": "TIER_1_ICONIC_COMMODITY",
+        "aegean_id": "VIN (AB131)",
+        "label": "wine logogram (VIN, CHIC *156)",
+        "semitic": [
+          "/yēnu/ (wine)",
+          "*karan- (vine)",
+          "ġnb (grape(s))"
+        ],
+        "egyptian": [
+          "`ꞽrp` 𓇋𓂋𓊪𓏋 'wine' (TLA:29740)",
+          "`ꞽnm.t` 𓇋𓆛𓈖𓐝𓏏𓏋 '[a vintage (?)]; [wine jug (?)]' (TLA:27430)",
+          "`mrsw` 𓌸𓂋𓇓𓏲𓏊 'new wine (Sem. loan word)' (TLA:72940 [Hoch/Sem. loan])",
+          "jrp (wine)",
+          "jmtj (a vintage of wine from buto )"
+        ],
+        "hittite_rival": [
+          "maddu (wine)",
+          "wiyan (wine)"
+        ],
+        "notes": "Ug. `/yēnu/` (`*wayn-`, Mediterranean *Wanderwort* with Hitt. `wiyan-` & Gr. *oînos*); Emar WS `hamru` 'wine'."
+      },
+      "*158": {
+        "tier": "TIER_1_ICONIC_COMMODITY",
+        "aegean_id": "CROC (AB144?)",
+        "label": "saffron / crocus spray logogram (CHIC *158)",
+        "semitic": [
+          "*kurkum- (saffron)",
+          "*ʾamūm- (kind of spice)",
+          "*ḫVbVṣ(ṣ)il-at- (reed shoot; asphodel, meadow)"
+        ],
+        "egyptian": [
+          "`ḥbrḏt` 'meadow saffron ' (Hoch:900080 [Sem. loan])",
+          "`kṯ` 𓎡𓄿𓅷𓏤𓆰𓏥 '[a plant (safflower)]' (TLA:165920)"
+        ],
+        "hittite_rival": [],
+        "notes": "PS/ANE `*kurkum-` 'saffron' (Akk. *kurkanû*, Heb. *karkōm* -> Gr. *krókos*); NWS *ḥăbaṣṣelet* (-> Egy. `ḥbrḏt` 'meadow saffron' Hoch:900080!)."
+      },
+      "*159": {
+        "tier": "TIER_1_ICONIC_COMMODITY",
+        "aegean_id": "HORD (AB121)",
+        "label": "barley / grain stalk logogram (HORD, CHIC *159)",
+        "semitic": [
+          "*ŝₓabar- (grain)",
+          "/daganu/ (grain)",
+          "šʿrm (barley)"
+        ],
+        "egyptian": [
+          "`ꞽt` 𓇋𓏏𓇠 'barley; grain (gen.)' (TLA:32830)",
+          "`ꞽt-mḥ.ï` 𓇠𓎔 'Lower Egyptian barley' (TLA:550096)",
+          "`ꞽt-šmꜥ` 𓇠𓇗 'Upper Egyptian barley' (TLA:550215)",
+          "sšr (grain, corn)",
+          "ꜥgt (roasted grain)"
+        ],
+        "hittite_rival": [
+          "e(u)wa(n) (barley)",
+          "sep(p)e/it ((a grain))"
+        ],
+        "notes": null
+      },
+      "*159bis": {
+        "tier": "TIER_1_ICONIC_COMMODITY",
+        "aegean_id": "HORD var.",
+        "label": "barley / grain stalk variant logogram (CHIC *159bis)",
+        "semitic": [
+          "bql (malt)",
+          "*kus(s)Vm- (spelt)",
+          "šʿrm (barley)"
+        ],
+        "egyptian": [
+          "`bšꜣ` 𓃀𓈙𓄿𓇠 '[malted barley (?) (for making beer)]' (TLA:57570)",
+          "`hrn.t` 𓉔𓄿𓏭𓂋𓏤𓈖𓄿𓍘𓇋𓌽𓏥 '[a variety of spelt]' (TLA:99230 [Hoch/Sem. loan])",
+          "jt-šmꜥ (upper egyptian barley)",
+          "šmꜥ (barley of some kind; see the)"
+        ],
+        "hittite_rival": [
+          "e(u)wa(n) (barley)",
+          "ewan (kind of barley (?))"
+        ],
+        "notes": null
+      },
+      "*163": {
+        "tier": "TIER_1_ICONIC_COMMODITY",
+        "aegean_id": "TELA (AB159)",
+        "label": "fringed rectangular textile / cloth logogram (TELA, CHIC *163)",
+        "semitic": [
+          "*ṣ̂Vmr- (wool)",
+          "/piṯtu/ (linen)",
+          "ḫll (a garment)"
+        ],
+        "egyptian": [
+          "`ꞽfd.ï` 𓇋𓆑𓂧𓋳 'sheet; garment (of linen)' (TLA:24590)",
+          "`ꞽns.ï` 𓇋𓆛𓈖𓋴𓏭𓋳 'red(-dyed) linen; red(-dyed) bandages' (TLA:27840)",
+          "`sꜥr.t` 𓐠𓏤𓉻𓏛𓂋𓏤𓍘𓇋𓁸𓏥 'wool (Sem. loan word)' (TLA:129060 [Hoch/Sem. loan])",
+          "sšrw (linen cloth)",
+          "jdmj (fine red linen)"
+        ],
+        "hittite_rival": [
+          "ali (wool)",
+          "lani (wool)"
+        ],
+        "notes": "Ug. `/piṯtu/` 'linen', PS `*ṣ̂Vmr-` 'wool', NWS `*kuttān-` (-> Gr. *khitṓn*); note Ug. `kdwṯ` is a Hurrian loan (Watson §16a)."
+      },
+      "*151": {
+        "tier": "TIER_1_ICONIC_COMMODITY",
+        "aegean_id": "BOS/CAP/OVIS?",
+        "label": "horned quadruped head logogram (CHIC *151)",
+        "semitic": [
+          "/ʔalpu/ (ox)",
+          "*ʾayl- (ram)",
+          "*kabŝ- (ram)"
+        ],
+        "egyptian": [
+          "jḥ (ox)",
+          "nfrwt (cows, cattle)"
+        ],
+        "hittite_rival": [
+          "hursalami (ox)",
+          "masgal (ram)"
+        ],
+        "notes": null
+      },
+      "*157": {
+        "tier": "TIER_1_ICONIC_COMMODITY",
+        "aegean_id": "VAS (jar)",
+        "label": "vessel / jar with neck logogram (CHIC *157)",
+        "semitic": [
+          "*karp- (jar)",
+          "*diḳar- (pot)",
+          "/kaddu/ (pitcher)"
+        ],
+        "egyptian": [
+          "`ḏḥr.t` '[a vessel (Sem. loan word)]' (TLA:185310 [Hoch/Sem. loan])",
+          "`šwb.tï` 𓆷𓍯𓃀𓏏𓏭𓎸 '[a jar (Sem. loan word?)]' (TLA:153130 [Hoch/Sem. loan])",
+          "hnw (jar)",
+          "bꜣs (jar)"
+        ],
+        "hittite_rival": [
+          "hupuwai (pot)",
+          "lelhuntai (pitcher)"
+        ],
+        "notes": null
+      },
+      "*160": {
+        "tier": "TIER_1_ICONIC_COMMODITY",
+        "aegean_id": "VAS (amphora)",
+        "label": "two-handled spotted amphora / vessel logogram (CHIC *160)",
+        "semitic": [
+          "*karp- (jar)",
+          "/šamnu/ (oil)",
+          "*ḫabiʾ/y- (jug, bowl)"
+        ],
+        "egyptian": [
+          "`msḫ` 𓅓𓂝𓐠𓏤𓐍𓏭𓏊 '[a large vessel, for oil and wine (Sem. lo' (TLA:75630 [Hoch/Sem. loan])",
+          "`mḏq.t` 𓅓𓂝𓆓𓈎𓍘𓇋𓏊 '[a large vessel, for beer and oil (Sem. lo' (TLA:78760 [Hoch/Sem. loan])",
+          "`ꞽḏrt` 𓇋𓀁𓍑𓄿𓏭𓂋𓏤𓍘𓇋𓏊 '[an oil jar (Sem. loan word)]' (TLA:34300 [Hoch/Sem. loan])",
+          "hnw (jar)",
+          "bꜣs (jar)"
+        ],
+        "hittite_rival": [
+          "dain (oil)",
+          "sakan (oil, fat)"
+        ],
+        "notes": null
+      },
+      "*161": {
+        "tier": "TIER_1_ICONIC_COMMODITY",
+        "aegean_id": "VAS+PLANT (oil/unguent)",
+        "label": "two-handled vessel with plant sprig logogram (CHIC *161)",
+        "semitic": [
+          "/šamnu/ (oil)",
+          "smm (perfume)",
+          "*bśm (balsam-oil)"
+        ],
+        "egyptian": [
+          "`ꞽbr` 𓇋𓃀𓂋𓎯𓏌𓏥 '[an unguent]' (TLA:23780)",
+          "`ꜥnḏ.w` 𓂝𓈖𓈋𓏋𓈓 '[an unguent]' (TLA:39120)",
+          "`mdd` 𓌳𓄿𓂧𓏭𓂧𓏭𓏊 '[a vessel for wine; for milk (Sem. loan wo' (TLA:78330 [Hoch/Sem. loan])",
+          "mrḥt (oil)",
+          "snṯr (incense)"
+        ],
+        "hittite_rival": [
+          "dain (oil)",
+          "sakan (oil, fat)"
+        ],
+        "notes": null
+      },
+      "*162": {
+        "tier": "TIER_1_ICONIC_COMMODITY",
+        "aegean_id": "VAS+PLANT var.",
+        "label": "V-shaped vessel with plant sprig logogram (CHIC *162)",
+        "semitic": [
+          "/šamnu/ (oil)",
+          "nbt (honey)",
+          "*dVbš- (honey)"
+        ],
+        "egyptian": [
+          "`ꞽbꜣ.t` 𓇋𓃀𓄿𓏏 '[an unguent]' (TLA:23550)",
+          "`nkftr` 𓈖𓎡𓆑𓏭𓍘𓇋𓏭𓂋𓏤𓏊𓏥 '[an oil (Sem. loan word)]' (TLA:89320 [Hoch/Sem. loan])",
+          "mrḥt (oil)",
+          "wrḥ (ointment)"
+        ],
+        "hittite_rival": [
+          "dain (oil)",
+          "mallit (honey)"
+        ],
+        "notes": null
+      },
+      "*166": {
+        "tier": "TIER_1_ICONIC_COMMODITY",
+        "aegean_id": "VAS (chalice)",
+        "label": "pedestaled chalice / horned vessel logogram (CHIC *166)",
+        "semitic": [
+          "mšq (cup)",
+          "*ḥVzūr- (cup)",
+          "/gullu/ (cup)"
+        ],
+        "egyptian": [
+          "`ꞽkn` 𓇋𓎡𓈖𓎺 'cup; jar' (TLA:32610)",
+          "`ꜥꞽ` 𓂝𓎺 'cup; bowl' (TLA:34370)",
+          "`kṯ` 𓂓𓏤𓅷𓏤𓈔 '[a metal drinking vessel (Sem. loan word)]' (TLA:165930 [Hoch/Sem. loan])",
+          "ḥnw (pot, bowl)",
+          "ꜣꜥꜥbw (alternative form of jꜥb (“bo)"
+        ],
+        "hittite_rival": [
+          "zeri (cup)",
+          "hup (bowl)"
+        ],
+        "notes": "Ug. `/gullu/` 'cup', Emar WS `qubbaʿu` 'cup, goblet', NWS `*kās-` (-> Egy. `kṯ` 'metal drinking vessel' Hoch:165930!)."
+      },
+      "*168": {
+        "tier": "TIER_1_ICONIC_COMMODITY",
+        "aegean_id": "AVIS?",
+        "label": "flying bird in profile logogram (CHIC *168)",
+        "semitic": [
+          "*yawn- ~ *wanay- (dove)",
+          "/ʾūzu/ (goose)",
+          "*ʾaw(a)z- ~ *waz(z)- (goose)"
+        ],
+        "egyptian": [
+          "rꜣ (goose)",
+          "ꜣpdwt (birds, fowl)"
+        ],
+        "hittite_rival": [
+          "zinzapu (dove)",
+          "wattai (bird)"
+        ],
+        "notes": null
+      },
+      "*175": {
+        "tier": "TIER_1_ICONIC_COMMODITY",
+        "aegean_id": "LABRYS (CH_042)",
+        "label": "double-axe logogram (CHIC *175)",
+        "semitic": [
+          "*paʾs- (axe)",
+          "*ḫaṣṣ- (axe)",
+          "*ḳaddum- (axe, adze)"
+        ],
+        "egyptian": [
+          "`qrḏn` 𓈎𓄿𓂋𓏤𓆓𓏭𓈖𓄿𓈔 'ax; pick ax (Sem. loan word)' (TLA:162060 [Hoch/Sem. loan])",
+          "`bšꜣ` 𓃀𓆷𓄿𓌪𓂡 'ax (Sem. loan word)' (TLA:57580 [Hoch/Sem. loan])",
+          "mjnb (axe)",
+          "jqḥw (battle axe)"
+        ],
+        "hittite_rival": [
+          "sum(m)ittant (ax)",
+          "ates (axe)"
+        ],
+        "notes": "PS `*(ʾa-)ku/al-`, `*paʾs-`, `*ḳaddum-` (-> Egy. `ḳrḏn` 'pickax' Hoch:162060!); matches CH_042=`a` acrophony."
+      },
+      "*176": {
+        "tier": "TIER_1_ICONIC_COMMODITY",
+        "aegean_id": "SAGITTA (CH_050)",
+        "label": "upright arrow / spear logogram (CHIC *176)",
+        "semitic": [
+          "ḥẓ (arrow)",
+          "*ḥVẓ- (arrow)",
+          "*daʾim- (spear)"
+        ],
+        "egyptian": [
+          "`ḥny.t` 𓎛𓆰𓈖𓇋𓇋𓏏𓊤 'spear; javelin (Sem. loan word)' (TLA:106190 [Hoch/Sem. loan])",
+          "`mrḥ` 𓅓𓂝𓏭𓂋𓏤𓄑𓏛𓈔 'lance (Sem. loan word)' (TLA:72830 [Hoch/Sem. loan])",
+          "šsr (arrow)",
+          "zwn (arrow)"
+        ],
+        "hittite_rival": [
+          "turi (spear)",
+          "natatt (reed(?), arrow(?); wr. gi-at)"
+        ],
+        "notes": "Ug. `ḥẓ` (`*ḥiẓẓ-`) 'arrow', NWS `*ḥănīt` & `*rmḥ` (-> Egy. `ḥny.t`, `mrḥ` 'spear' Hoch:106190/72830)."
+      },
+      "*152": {
+        "tier": "TIER_2_MOTIF_CONTINGENT",
+        "aegean_id": "ANIM/HEAD?",
+        "label": "ovoid / animal head logogram (CHIC *152)",
+        "semitic": [
+          "*ḫV(n)zīr- (pig)",
+          "/qudqudu/ (head)",
+          "*raʾ(i)š- {} *raʾ(i)s- (head)"
+        ],
+        "egyptian": [
+          "tp (head)",
+          "ḏꜣḏꜣ (head)"
+        ],
+        "hittite_rival": [
+          "harsar (head)",
+          "halant (head)"
+        ],
+        "notes": null
+      },
+      "*167": {
+        "tier": "TIER_2_MOTIF_CONTINGENT",
+        "aegean_id": "WEIGHT/LOOM?",
+        "label": "triangular loom-weight with S-loop logogram (CHIC *167)",
+        "semitic": [
+          "*ṣ̂Vmr- (wool)",
+          "s̄ql (shekel)",
+          "/tɪqlu/ (shekel)"
+        ],
+        "egyptian": [
+          "`dbn` 𓄲𓈖𓊌 'deben (weight); deben (measure, ca. 91g)' (TLA:178610)",
+          "šnꜥtj (a measure of weight equivale)",
+          "qdt (a qite, a measure of weight )"
+        ],
+        "hittite_rival": [
+          "ali (wool)",
+          "lani (wool)"
+        ],
+        "notes": "Ug. `/ṯiqlu/` (`s̄ql`) 'shekel/weight', Emar WS `kakkaru` 'talent'."
+      },
+      "*171": {
+        "tier": "TIER_2_MOTIF_CONTINGENT",
+        "aegean_id": "POD/LEGUM?",
+        "label": "curved three-lobed pod / wavy band logogram (CHIC *171)",
+        "semitic": [
+          "*ʕadaš- (lentil)",
+          "*kišan- (bean)",
+          "*gargir- (bean, grain)"
+        ],
+        "egyptian": [
+          "`nḏm` 𓇛𓆭 'carob tree' (TLA:91400)"
+        ],
+        "hittite_rival": [
+          "parasteha (husk, pod, shell)",
+          "sumes ((a foodstuff, possibly broad)"
+        ],
+        "notes": null
+      },
+      "*172": {
+        "tier": "TIER_2_MOTIF_CONTINGENT",
+        "aegean_id": "SHRINE/GRANARY?",
+        "label": "gabled arch / roofed canopy logogram (CHIC *172)",
+        "semitic": [
+          "ḫmt (tent)",
+          "*zar- (tent)",
+          "/hématu/ (tent)"
+        ],
+        "egyptian": [
+          "`ꞽtr.t` 𓇋𓏏𓂋𓏏 'shrine (for images of the gods); row of ch' (TLA:33290)",
+          "`pr-wr` 𓉐𓅨𓂋𓉭 'portable shrine' (TLA:60520)",
+          "`ꜥꜣy.t` 𓉻𓂝𓇋𓇋𓏏𓉐 'temple; shrine (gen.)' (TLA:35100)",
+          "jmꜣw (tent)",
+          "jwyt (house)"
+        ],
+        "hittite_rival": [
+          "suhha (roof)",
+          "kultaru (tent)"
+        ],
+        "notes": null
+      },
+      "*174": {
+        "tier": "TIER_2_MOTIF_CONTINGENT",
+        "aegean_id": "ALLIUM/FLAX?",
+        "label": "three-pronged bulbous plant fork logogram (CHIC *174)",
+        "semitic": [
+          "*karaṯ- (leek)",
+          "*baṣal- (onion)",
+          "*piṯt- (flax, linen)"
+        ],
+        "egyptian": [
+          "`ḫṯn` 𓐍𓏭𓅷𓏤𓈖𓄿𓆰𓏥 '[a vegetable (lettuce? garlic?) (Sem. loan' (TLA:121920 [Hoch/Sem. loan])",
+          "`nw.t` 𓈖𓍇𓏌𓅱𓏏𓍢𓏤 'bundle (of flax)' (TLA:81010)",
+          "mḥꜥw (flax)",
+          "ḥḏw (any allium species; garlic o)"
+        ],
+        "hittite_rival": [
+          "suppiuashar (onion)",
+          "washar (onion(?))"
+        ],
+        "notes": null
+      },
+      "*177": {
+        "tier": "TIER_2_MOTIF_CONTINGENT",
+        "aegean_id": "PIN/STAFF?",
+        "label": "upright knobbed pin / staff logogram (CHIC *177)",
+        "semitic": [
+          "*šVbVṭ- (rod)",
+          "šbr (stick, staff)",
+          "*ḫuṭr- (rod, staff, stick)"
+        ],
+        "egyptian": [
+          "ꜣryt (staff)",
+          "tjsw (staff (of wood))"
+        ],
+        "hittite_rival": [
+          "dawani (staff)",
+          "irimpit (cedar-(staff))"
+        ],
+        "notes": null
+      },
+      "*178": {
+        "tier": "TIER_2_MOTIF_CONTINGENT",
+        "aegean_id": "PAIRED SACKS?",
+        "label": "paired spotted ovoid sacks / vessels on loop logogram (CHIC *178)",
+        "semitic": [
+          "*zVmVl- (sack)",
+          "ḥmt (wineskin)",
+          "*tuŝar- (bag)"
+        ],
+        "egyptian": [
+          "`pdr` 𓊪𓂧𓏭𓂋𓏤𓌒𓎅 'sack (or measure) (Sem. loan word)' (TLA:63090 [Hoch/Sem. loan])",
+          "`krs` 𓂓𓏤𓂋𓏤𓐠𓏤𓍱 'sack' (TLA:165100 [Hoch/Sem. loan])",
+          "`sg` 𓂝𓏤𓈖𓐠𓎼𓄿𓁸 'sack linen' (TLA:34680 [Hoch/Sem. loan])",
+          "qrft (sack, bag)",
+          "qꜣr (bag, bundle)"
+        ],
+        "hittite_rival": [
+          "tisnit (bag)",
+          "kapittassamman (bag, sack)"
+        ],
+        "notes": null
+      },
+      "*179": {
+        "tier": "TIER_2_MOTIF_CONTINGENT",
+        "aegean_id": "CROOK_2BAR",
+        "label": "crooked staff with two crossbars logogram (CHIC *179)",
+        "semitic": [
+          "*ṣ̂Vmr- (wool)",
+          "kmsk (measure)",
+          "prśs (dry measure)"
+        ],
+        "egyptian": [
+          "`ḥqꜣ.t` 𓋾𓏏𓏤 '(crook-like) scepter' (TLA:110380)",
+          "`ꜥw.t` 𓂝𓋿𓅱𓏏 'crook (of a shepherd); scepter' (TLA:35860)",
+          "ꜣryt (staff)",
+          "tjsw (staff (of wood))"
+        ],
+        "hittite_rival": [
+          "ali (wool)",
+          "lani (wool)"
+        ],
+        "notes": null
+      },
+      "*180": {
+        "tier": "TIER_2_MOTIF_CONTINGENT",
+        "aegean_id": "CROOK_3BAR",
+        "label": "hooked staff with three crossbars logogram (CHIC *180)",
+        "semitic": [
+          "*ṣ̂Vmr- (wool)",
+          "kmsk (measure)",
+          "prśs (dry measure)"
+        ],
+        "egyptian": [
+          "`ḥqꜣ.t` 𓋾𓏏𓏤 '(crook-like) scepter' (TLA:110380)",
+          "`ꜥw.t` 𓂝𓋿𓅱𓏏 'crook (of a shepherd); scepter' (TLA:35860)",
+          "ꜣryt (staff)",
+          "tjsw (staff (of wood))"
+        ],
+        "hittite_rival": [
+          "ali (wool)",
+          "lani (wool)"
+        ],
+        "notes": null
+      },
+      "*182": {
+        "tier": "TIER_2_MOTIF_CONTINGENT",
+        "aegean_id": "CROOK_4BAR",
+        "label": "hooked staff with four crossbars logogram (CHIC *182)",
+        "semitic": [
+          "*ṣ̂Vmr- (wool)",
+          "kmsk (measure)",
+          "prśs (dry measure)"
+        ],
+        "egyptian": [
+          "`ḥqꜣ.t` 𓋾𓏏𓏤 '(crook-like) scepter' (TLA:110380)",
+          "`ꜥw.t` 𓂝𓋿𓅱𓏏 'crook (of a shepherd); scepter' (TLA:35860)",
+          "ꜣryt (staff)",
+          "tjsw (staff (of wood))"
+        ],
+        "hittite_rival": [
+          "ali (wool)",
+          "lani (wool)"
+        ],
+        "notes": null
+      },
+      "*164": {
+        "tier": "TIER_3_ABSTRACT_HELD_OUT",
+        "aegean_id": "UNKNOWN",
+        "label": "vertical notched profile with cross logogram (CHIC *164)",
+        "semitic": [],
+        "egyptian": [],
+        "hittite_rival": [],
+        "notes": "Held out — no established pictographic referent; zero forced etymologies.",
+        "contextual_accounting_class": "CONTEXTUAL_COMMODITY_PAIR: paired with *165 on Knossos clay bar CHIC_048:alpha (*164 2 *165 2[); notched profile differentiated by cross vs. chevron (FMV 2021 also compares *164/*165 to Linear A transfers). Referent open; zero forced etymology."
+      },
+      "*165": {
+        "tier": "TIER_3_ABSTRACT_HELD_OUT",
+        "aegean_id": "UNKNOWN",
+        "label": "vertical notched profile with chevron logogram (CHIC *165)",
+        "semitic": [],
+        "egyptian": [],
+        "hittite_rival": [],
+        "notes": "Held out — no established pictographic referent; zero forced etymologies.",
+        "contextual_accounting_class": "CONTEXTUAL_COMMODITY_PAIR: paired with *164 on Knossos clay bar CHIC_048:alpha (*164 2 *165 2[) and CHIC_048:beta (*165 2[); notched profile with chevron (FMV 2021 compares *164/*165 to Linear A transfers). Referent open; zero forced etymology."
+      },
+      "*169": {
+        "tier": "TIER_3_ABSTRACT_HELD_OUT",
+        "aegean_id": "UNKNOWN",
+        "label": "paired looped-handle bow motif logogram (CHIC *169)",
+        "semitic": [],
+        "egyptian": [],
+        "hittite_rival": [],
+        "notes": "Held out — no established pictographic referent; zero forced etymologies.",
+        "contextual_accounting_class": "WHOLE_INTEGER_ACCOUNTING_LOGOGRAM: counted in whole integers on Malia clay bar CHIC_108:a (*169 5[); paired looped-handle bow motif. Referent open; zero forced etymology."
+      },
+      "*170": {
+        "tier": "TIER_3_ABSTRACT_HELD_OUT",
+        "aegean_id": "UNKNOWN",
+        "label": "circle enclosing chevron logogram (CHIC *170)",
+        "semitic": [],
+        "egyptian": [],
+        "hittite_rival": [],
+        "notes": "Held out — no established pictographic referent; zero forced etymologies.",
+        "contextual_accounting_class": "WHOLE_INTEGER_ACCOUNTING_LOGOGRAM: counted in whole integers on Malia clay bar CHIC_112:c (*170 10); circle enclosing chevron motif. Referent open; zero forced etymology."
+      },
+      "*173": {
+        "tier": "TIER_3_ABSTRACT_HELD_OUT",
+        "aegean_id": "UNKNOWN",
+        "label": "pointed chevron / hooked triangle logogram (CHIC *173)",
+        "semitic": [],
+        "egyptian": [],
+        "hittite_rival": [],
+        "notes": "Held out — no established pictographic referent; zero forced etymologies.",
+        "contextual_accounting_class": "MEASURED_BULK_COMMODITY: counted with Aegean fractional measure 2∆ directly beside *177 1Γ on Malia Palace bar CHIC_118:b (040-057 *177 1Γ *173 2∆), proving a fractionable bulk agricultural/dry/liquid good rather than an indivisible object. Referent open; zero forced etymology."
+      },
+      "*181": {
+        "tier": "TIER_3_ABSTRACT_HELD_OUT",
+        "aegean_id": "UNKNOWN",
+        "label": "U-shaped double-barred vessel/motif logogram (CHIC *181)",
+        "semitic": [],
+        "egyptian": [],
+        "hittite_rival": [],
+        "notes": "Held out — no established pictographic referent; zero forced etymologies.",
+        "contextual_accounting_class": "SEAL_VESSEL_EMBLEM_LIGATURE: attested only on seals (Lastros CHIC_305:delta X *181 | *180; CMS_II_1392:a *181-*134), never with clay accounting numerals; U-shaped double-barred cauldron/stand motif (compare Egyptian W11 𓎼 jar-stand). Referent open; zero forced etymology."
+      }
+    }
+  },
+  "updated_at": "2026-12-01T18:27:38Z"
 }

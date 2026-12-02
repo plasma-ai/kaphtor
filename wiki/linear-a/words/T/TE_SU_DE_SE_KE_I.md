@@ -65,6 +65,6 @@ di Mino; DULAT; Huehnergard 2012; KTU 1.17
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/KN/KNZf/KNZf31\|KNZf31]] | tesʾad šeqī | 'she serves; give (him) drink!': tesʾad, 3fs of √s-ʔ-d 'to serve, comfort', the U of SU standing for the ʾ, + šeqī, 2fs imperative of √š-q-y 'to offer drink' (DULAT 740, 827) | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/KN/KNZf/KNZf31\|KNZf31]] | tesʾad šeqī | 'she serves; give (him) drink!': tesʾad, 3fs of √s-ʔ-d 'to support, comfort', the U of SU standing for the ʾ, + šeqī, 2fs imperative of √š-q-y 'to offer drink' (DULAT 740, 827) | SPECULATIVE |
 
 <!-- END kaphtor:record -->

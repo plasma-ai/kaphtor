@@ -135,7 +135,7 @@ di Mino; Neumann 1957, 157–58; Montecchi 2024, 178; Salgarella et al. 2025, 38
 | [[wiki/linear-a/inscriptions/HT/HT/HT6a\|HT6a]] |  | figs, 15 | CONFIRMED |
 | [[wiki/linear-a/inscriptions/HT/HT/HT6a\|HT6a]] |  | figs, 15½ | CONFIRMED |
 | [[wiki/linear-a/inscriptions/HT/HT/HT12\|HT12]] | \*nikuleon | figs | CONFIRMED |
-| [[wiki/linear-a/inscriptions/HT/HT/HT18\|HT18]] | \*nikuleon | figs | CONFIRMED |
+| [[wiki/linear-a/inscriptions/HT/HT/HT18\|HT18]] |  | figs | CONFIRMED |
 | [[wiki/linear-a/inscriptions/HT/HT/HT27a\|HT27a]] |  | figs | CONFIRMED |
 | [[wiki/linear-a/inscriptions/HT/HT/HT28b\|HT28b]] | \*nikuleon | figs | CONFIRMED |
 | [[wiki/linear-a/inscriptions/HT/HT/HT30\|HT30]] |  | figs—commodity ideogram (FIC) | CONFIRMED |
@@ -155,7 +155,7 @@ di Mino; Neumann 1957, 157–58; Montecchi 2024, 178; Salgarella et al. 2025, 38
 | [[wiki/linear-a/inscriptions/HT/HT/HT110a\|HT110a]] |  | figs—commodity ideogram (FIC) | CONFIRMED |
 | [[wiki/linear-a/inscriptions/HT/HT/HT114a\|HT114a]] | \*nikuleon | figs | CONFIRMED |
 | [[wiki/linear-a/inscriptions/HT/HT/HT121\|HT121]] | \*nikuleon | figs | CONFIRMED |
-| [[wiki/linear-a/inscriptions/HT/HT/HT129\|HT129]] | \*nikuleon | figs | CONFIRMED |
+| [[wiki/linear-a/inscriptions/HT/HT/HT129\|HT129]] |  | figs | CONFIRMED |
 | [[wiki/linear-a/inscriptions/HT/HT/HT130\|HT130]] |  | figs—commodity ideogram (FIC) | CONFIRMED |
 | [[wiki/linear-a/inscriptions/HT/HT/HT131a\|HT131a]] | \*nikuleon | figs | CONFIRMED |
 | [[wiki/linear-a/inscriptions/HT/HT/HT131b\|HT131b]] | \*nikuleon | figs | CONFIRMED |

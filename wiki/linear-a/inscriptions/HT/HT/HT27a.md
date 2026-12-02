@@ -85,7 +85,7 @@ Unicode (Linear A block):
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
 | [[wiki/linear-a/words/T/TI_NI_TA\|TI-NI-TA]] | Tinit | Tinit (goddess), heading | CONFIRMED | CONFIRMED (lexicon) |
-| [[wiki/linear-a/words/star/star307\|\*307]] | dubur | sanctuary | CONFIRMED | PROBABLE (lexicon) |
+| [[wiki/linear-a/words/star/star307\|\*307]] | dubur | sanctuary | PROBABLE | PROBABLE (lexicon) |
 | [[wiki/linear-a/words/V/VIR_plus_q_broken_end\|VIR+&#91;?&#93;]] |  | men | PROBABLE | PROBABLE (lexicon) |
 | [[wiki/linear-a/words/star/star86\|\*86]] | (logogram) | ship: its crew, counted after the men, as on HT 94a | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/R/RE\|RE]] |  | counted entry |  | CONFIRMED (lexicon) |

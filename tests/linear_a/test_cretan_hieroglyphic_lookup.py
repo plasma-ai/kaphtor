@@ -116,3 +116,10 @@ def test_cli_live_queries() -> None:
     models = _run("--3d", "all")
     assert models.returncode == 0, models.stderr
     assert json.loads(models.stdout)["model_count"] == 29
+
+    missing = _run("--missing-sounds", "missing")
+    assert missing.returncode == 0, missing.stderr
+    ms_doc = json.loads(missing.stdout)
+    assert ms_doc["summary"]["total_linear_a_distinct_values"] == 52
+    assert ms_doc["count"] == 27
+    assert ms_doc["values"][0]["sound_value"] == "ro"

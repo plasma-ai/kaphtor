@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "corpus_id": "coptic-lexicon",
+  "license": "CC BY-SA 4.0",
+  "policy": {
+    "merge_into_linear_a": false,
+    "promotion_allowed": false,
+    "scope": "Comprehensive Coptic Lexicon v1.2 (KELLIA / BBAW / DDGLC, Refubium DOI 10.17169/refubium-27566, CC BY-SA 4.0), enriched with CC0 ORAEC Earlier Egyptian and Demotic TLA lemma ID links. Isolated in data/share-alike/ per CC BY-SA 4.0; never merged into Linear A data."
+  },
+  "records": 11283,
+  "summary": {
+    "total_entries": 11283,
+    "entries_with_tei_etym_node": 3382,
+    "entries_joined_to_oraec_bridge": 2177,
+    "kellia_commit": "f365e2d239bd12b6897f3a761487e40d384b2b24",
+    "doi": "10.17169/refubium-27566"
+  },
+  "files": {
+    "coptic_lemmas.jsonl": {
+      "sha256": "c0faac809f8deb9835dc06c79544ed7670b7b4d630d8b7c042962aba0791192e",
+      "bytes": 9093289,
+      "records": 11283
+    }
+  },
+  "works": {
+    "Comprehensive Coptic Lexicon v1.2 (2020)": "Dylan M. Burns, Frank Feder, Katrin John, and Maxim Kupreyev, Comprehensive Coptic Lexicon: Including Loanwords from Ancient Greek v1.2, Freie Universität Berlin / BBAW, 2020, https://doi.org/10.17169/refubium-27566 and https://github.com/KELLIA/dictionary, CC BY-SA 4.0.",
+    "ORAEC Coptic Etymologies (2024)": "Open Richly Annotated Egyptian Corpus (ORAEC), coptic_etymologies, https://github.com/oraec/coptic_etymologies, CC0 1.0."
+  }
+}

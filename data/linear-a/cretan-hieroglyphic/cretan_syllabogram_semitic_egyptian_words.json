@@ -1,0 +1,3592 @@
+{
+  "schema_version": 1,
+  "dataset": "cretan_syllabogram_semitic_egyptian_words",
+  "license": "CC BY 4.0",
+  "policy": {
+    "merge_into_linear_a": false,
+    "promotion_allowed": false
+  },
+  "statuses": {
+    "fits": "fits",
+    "consonant": "consonant only",
+    "none": "no match",
+    "open": "candidate value",
+    "abstract": "nothing to name"
+  },
+  "counts": {
+    "open": 61,
+    "fits": 8,
+    "none": 6,
+    "consonant": 11,
+    "abstract": 10
+  },
+  "signs": {
+    "001": {
+      "label": "walking man / pedestrian",
+      "value": null,
+      "tier": null,
+      "kind": "picture",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*ʾiš-",
+          "gloss": "man",
+          "gives": "i",
+          "match": "open",
+          "ref": "Semitic roots file #5",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "bnš /bunūšu/",
+          "gloss": "man (Ugaritic)",
+          "gives": "pu",
+          "match": "open",
+          "ref": "Ugaritic lexicon ug_hg_0121",
+          "ordinary": false
+        },
+        {
+          "fam": "Egyptian",
+          "word": "z",
+          "gloss": "man",
+          "gives": "s-",
+          "match": "open",
+          "ref": "TLA lemma 125010 (Wb 3, 404.6)",
+          "ordinary": true
+        },
+        {
+          "fam": "Egyptian",
+          "word": "šmj",
+          "gloss": "to go, walk",
+          "gives": "s-",
+          "match": "open",
+          "ref": "Egyptian roots file #708",
+          "ordinary": false
+        }
+      ],
+      "note": "One impression only."
+    },
+    "002": {
+      "label": "waisted two-lobed outline (bust or jar)",
+      "value": null,
+      "tier": null,
+      "kind": "unsure",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*ṣalm-",
+          "gloss": "image, statue, likeness",
+          "gives": "sa",
+          "match": "open",
+          "ref": "Semitic roots file #2768",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "*gawp-",
+          "gloss": "body; chest, belly",
+          "gives": "ka",
+          "match": "open",
+          "ref": "Semitic roots file #189",
+          "ordinary": false
+        },
+        {
+          "fam": "Semitic",
+          "word": "*ʾiš-",
+          "gloss": "man",
+          "gives": "i",
+          "match": "open",
+          "ref": "Semitic roots file #5",
+          "ordinary": false
+        },
+        {
+          "fam": "Egyptian",
+          "word": "twt",
+          "gloss": "statue, likeness, image (A53 𓀾)",
+          "gives": "t-",
+          "match": "open",
+          "ref": "TLA lemma 170470 (Wb 5, 255.8)",
+          "ordinary": true
+        },
+        {
+          "fam": "Egyptian",
+          "word": "z",
+          "gloss": "man",
+          "gives": "s-",
+          "match": "open",
+          "ref": "TLA lemma 125010 (Wb 3, 404.6)",
+          "ordinary": false
+        }
+      ],
+      "note": "CHIC 001–010 Human Body block; CFM 2024 Table 7.2 identifies 'man's bust' (Karnava compares votive clay figurines). Douros label also allows a jar."
+    },
+    "003": {
+      "label": "seated/squatting human figure",
+      "value": null,
+      "tier": null,
+      "kind": "picture",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*wṯb",
+          "gloss": "sit (Akk. wašābu, Heb. yāšab)",
+          "gives": "w-",
+          "match": "open",
+          "ref": "Semitic roots file #2537",
+          "ordinary": true
+        },
+        {
+          "fam": "Egyptian",
+          "word": "ḥmsj",
+          "gloss": "to sit",
+          "gives": "V-",
+          "match": "open",
+          "ref": "TLA lemma 105780 (Wb 3, 96.13)",
+          "ordinary": true
+        }
+      ],
+      "note": ""
+    },
+    "004": {
+      "label": "standing robed human figure",
+      "value": null,
+      "tier": null,
+      "kind": "unsure",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*ʾanṯ-at-",
+          "gloss": "woman",
+          "gives": "a",
+          "match": "open",
+          "ref": "Semitic roots file #2566",
+          "ordinary": true
+        },
+        {
+          "fam": "Egyptian",
+          "word": "zt",
+          "gloss": "woman",
+          "gives": "s-",
+          "match": "open",
+          "ref": "Egyptian roots file #182",
+          "ordinary": true
+        }
+      ],
+      "note": "Only if the robed figure is a woman."
+    },
+    "005": {
+      "label": "spined oval with side strokes (leaf or eye)",
+      "value": null,
+      "tier": null,
+      "kind": "unsure",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*ʕayn-",
+          "gloss": "eye (Ug. /ʿēnu/)",
+          "gives": "a",
+          "match": "open",
+          "ref": "Semitic roots file #208",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "*ʕāl-",
+          "gloss": "leaf, foliage",
+          "gives": "a",
+          "match": "open",
+          "ref": "Semitic roots file #752",
+          "ordinary": false
+        },
+        {
+          "fam": "Egyptian",
+          "word": "jrt",
+          "gloss": "eye",
+          "gives": "V-",
+          "match": "open",
+          "ref": "Egyptian roots file #38",
+          "ordinary": true
+        },
+        {
+          "fam": "Egyptian",
+          "word": "gꜣbt",
+          "gloss": "leaf",
+          "gives": "k-",
+          "match": "open",
+          "ref": "Egyptian roots file #1409",
+          "ordinary": false
+        }
+      ],
+      "note": "Eye or leaf: the Semitic word for either begins with a guttural and a, so both readings give a."
+    },
+    "006": {
+      "label": "toothed bar over forked legs; bold form crossed limbs",
+      "value": null,
+      "tier": null,
+      "kind": "unsure",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*ḏVrāʕ-",
+          "gloss": "(fore)arm (Ug. ḏrʿ)",
+          "gives": "d-",
+          "match": "open",
+          "ref": "Semitic roots file #1893",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "*ḥabaq-",
+          "gloss": "embrace",
+          "gives": "a",
+          "match": "open",
+          "ref": "Semitic roots file #K0712",
+          "ordinary": false
+        },
+        {
+          "fam": "Egyptian",
+          "word": "ḥpt",
+          "gloss": "embrace; armful (D32 𓂘)",
+          "gives": "V-",
+          "match": "open",
+          "ref": "TLA lemma 104220 (Wb 3, 71.14)",
+          "ordinary": true
+        },
+        {
+          "fam": "Egyptian",
+          "word": "ꜥ",
+          "gloss": "arm; hand",
+          "gives": "V-",
+          "match": "open",
+          "ref": "TLA lemma 34320 (Wb 1, 156.1)",
+          "ordinary": false
+        }
+      ],
+      "note": "CHIC 001–010 Human Body block; CFM 2024 Table 7.2 identifies 'crossed arms' (clear on the clay form; cf. Egyptian D32 𓂘 two embracing arms). Seal form is schematized as a toothed bar over forked legs."
+    },
+    "007": {
+      "label": "bent arm with hand",
+      "value": null,
+      "tier": null,
+      "kind": "picture",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*ḏVrāʕ-",
+          "gloss": "(fore)arm (Ug. ḏrʿ)",
+          "gives": "d-",
+          "match": "open",
+          "ref": "Semitic roots file #1893",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "*ʾamm-at-",
+          "gloss": "elbow, forearm",
+          "gives": "a",
+          "match": "open",
+          "ref": "Semitic roots file #1156",
+          "ordinary": false
+        },
+        {
+          "fam": "Egyptian",
+          "word": "ꜥ",
+          "gloss": "arm; hand",
+          "gives": "V-",
+          "match": "open",
+          "ref": "TLA lemma 34320 (Wb 1, 156.1)",
+          "ordinary": true
+        },
+        {
+          "fam": "Egyptian",
+          "word": "qꜥḥ",
+          "gloss": "arm, shoulder; to bend the arm",
+          "gives": "k-",
+          "match": "open",
+          "ref": "TLA lemma 159830 (Wb 5, 19.6)",
+          "ordinary": false
+        }
+      ],
+      "note": "Its Linear A counterparts are AB09 and AB73."
+    },
+    "008": {
+      "label": "hand, fingers raised",
+      "value": "i",
+      "tier": "SPECULATIVE",
+      "kind": "picture",
+      "status": "fits",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*yad- ~ *ʾid-",
+          "gloss": "hand (Akk. idu)",
+          "gives": "ja / i",
+          "match": "CV",
+          "ref": "Semitic roots file #2046",
+          "ordinary": true
+        },
+        {
+          "fam": "Egyptian",
+          "word": "ꜥ",
+          "gloss": "arm; hand",
+          "gives": "V-",
+          "match": "C",
+          "ref": "TLA lemma 34320 (Wb 1, 156.1)",
+          "ordinary": false
+        },
+        {
+          "fam": "Semitic",
+          "word": "*kapp-",
+          "gloss": "palm of the hand",
+          "gives": "ka",
+          "match": "none",
+          "ref": "Semitic roots file #1945",
+          "ordinary": false
+        },
+        {
+          "fam": "Egyptian",
+          "word": "ḏrt",
+          "gloss": "hand",
+          "gives": "d-",
+          "match": "none",
+          "ref": "TLA lemma 184630 (Wb 5, 580.3)",
+          "ordinary": true
+        }
+      ],
+      "note": "The value i is met only by the form *ʾid- (Akkadian idu); the West Semitic form yad- gives ja."
+    },
+    "009": {
+      "label": "mitten, thumb apart",
+      "value": null,
+      "tier": null,
+      "kind": "picture",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*yad- ~ *ʾid-",
+          "gloss": "hand (Akk. idu)",
+          "gives": "ja / i",
+          "match": "open",
+          "ref": "Semitic roots file #2046",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "*ḥupn-",
+          "gloss": "hollow of the hand, fist",
+          "gives": "u",
+          "match": "open",
+          "ref": "Semitic roots file #2356",
+          "ordinary": false
+        },
+        {
+          "fam": "Semitic",
+          "word": "*kapp-",
+          "gloss": "palm of the hand",
+          "gives": "ka",
+          "match": "open",
+          "ref": "Semitic roots file #1945",
+          "ordinary": false
+        },
+        {
+          "fam": "Egyptian",
+          "word": "ꜣmmt",
+          "gloss": "grip, fist",
+          "gives": "V-",
+          "match": "open",
+          "ref": "Egyptian roots file #1542",
+          "ordinary": true
+        }
+      ],
+      "note": ""
+    },
+    "010": {
+      "label": "curved stroke; bold form kinked S",
+      "value": "ri",
+      "tier": "SPECULATIVE",
+      "kind": "unsure",
+      "status": "fits",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*rigl-",
+          "gloss": "foot, leg",
+          "gives": "ri",
+          "match": "CV",
+          "ref": "Semitic roots file #211",
+          "ordinary": true
+        },
+        {
+          "fam": "Egyptian",
+          "word": "rd",
+          "gloss": "foot, leg",
+          "gives": "r-",
+          "match": "C",
+          "ref": "Egyptian roots file #83",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "pʿn /paʿnu/",
+          "gloss": "foot (Ugaritic)",
+          "gives": "pa",
+          "match": "none",
+          "ref": "Ugaritic lexicon ug_codex_0009",
+          "ordinary": false
+        },
+        {
+          "fam": "Semitic",
+          "word": "*šāḳ-",
+          "gloss": "thigh, leg",
+          "gives": "sa",
+          "match": "none",
+          "ref": "Semitic roots file #199",
+          "ordinary": false
+        },
+        {
+          "fam": "Egyptian",
+          "word": "wꜥrt",
+          "gloss": "leg",
+          "gives": "w-",
+          "match": "none",
+          "ref": "Egyptian roots file #1132",
+          "ordinary": false
+        }
+      ],
+      "note": "CHIC 001–010 Human Body block; Evans SM I #11, CHIC, and CFM 2024 (pp. 54, 57, 78, Table 7.2 p. 150) identify 'leg' (straight leg on seals, bent leg with foot on clay, cf. Egyptian D56 𓂾), though the Douros/skill label reads 'curved stroke'. Both ordinary words—Semitic *rigl- (→ ri) and Egyptian rd (→ r-)—match the speculative value ri."
+    },
+    "011": {
+      "label": "frontal horned head",
+      "value": "si",
+      "tier": "SPECULATIVE",
+      "kind": "picture",
+      "status": "none",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*ṯawr-",
+          "gloss": "bull, ox (Ug. /tōru/)",
+          "gives": "ta",
+          "match": "none",
+          "ref": "Semitic roots file #269",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "*ʾalp-",
+          "gloss": "ox, cattle (Ug. /ʾalpu/)",
+          "gives": "a",
+          "match": "none",
+          "ref": "Semitic roots file #2113",
+          "ordinary": false
+        },
+        {
+          "fam": "Semitic",
+          "word": "*ḳarn-",
+          "gloss": "horn",
+          "gives": "ka",
+          "match": "none",
+          "ref": "Semitic roots file #1959",
+          "ordinary": false
+        },
+        {
+          "fam": "Egyptian",
+          "word": "jḥ",
+          "gloss": "ox",
+          "gives": "V-",
+          "match": "none",
+          "ref": "Egyptian roots file #543",
+          "ordinary": true
+        }
+      ],
+      "note": "No word for bull, ox or horn begins with s."
+    },
+    "012": {
+      "label": "animal head in profile",
+      "value": null,
+      "tier": null,
+      "kind": "unsure",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*ḥay(aw)-",
+          "gloss": "animal",
+          "gives": "a",
+          "match": "open",
+          "ref": "Semitic roots file #252",
+          "ordinary": true
+        },
+        {
+          "fam": "Egyptian",
+          "word": "ꜥwt",
+          "gloss": "four-legged animals, flocks",
+          "gives": "V-",
+          "match": "open",
+          "ref": "Egyptian roots file #226",
+          "ordinary": true
+        }
+      ],
+      "note": "The animal is not identified, so only the general words can be set against it."
+    },
+    "013": {
+      "label": "bull/calf head in profile",
+      "value": "re",
+      "tier": "CANDIDATE",
+      "kind": "picture",
+      "status": "consonant",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*rVʾVm-",
+          "gloss": "wild bull (Akk. rīmu, Ug. rum, Heb. rəʾēm)",
+          "gives": "ri",
+          "match": "C",
+          "ref": "Semitic roots file #K0369",
+          "ordinary": false
+        },
+        {
+          "fam": "Semitic",
+          "word": "*raʾ(i)š-",
+          "gloss": "head",
+          "gives": "ra",
+          "match": "C",
+          "ref": "Semitic roots file #2000",
+          "ordinary": false
+        },
+        {
+          "fam": "Semitic",
+          "word": "*ṯawr-",
+          "gloss": "bull, ox (Ug. /tōru/)",
+          "gives": "ta",
+          "match": "none",
+          "ref": "Semitic roots file #269",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "*ʾalp-",
+          "gloss": "ox, cattle (Ug. /ʾalpu/)",
+          "gives": "a",
+          "match": "none",
+          "ref": "Semitic roots file #2113",
+          "ordinary": false
+        },
+        {
+          "fam": "Semitic",
+          "word": "*ʕigl-",
+          "gloss": "calf",
+          "gives": "i",
+          "match": "none",
+          "ref": "Semitic roots file #1824",
+          "ordinary": false
+        },
+        {
+          "fam": "Egyptian",
+          "word": "jḥ",
+          "gloss": "ox",
+          "gives": "V-",
+          "match": "none",
+          "ref": "Egyptian roots file #543",
+          "ordinary": true
+        },
+        {
+          "fam": "Egyptian",
+          "word": "bḥz",
+          "gloss": "calf",
+          "gives": "p-",
+          "match": "none",
+          "ref": "Egyptian roots file #484",
+          "ordinary": false
+        }
+      ],
+      "note": "The ordinary words for bull, ox and calf begin with t, a and i. Only the wild bull (Akkadian rīmu, Hebrew rəʾēm) and 'head' share r."
+    },
+    "014": {
+      "label": "bucranium / frontal horned bull head",
+      "value": null,
+      "tier": null,
+      "kind": "picture",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*ṯawr-",
+          "gloss": "bull, ox (Ug. /tōru/)",
+          "gives": "ta",
+          "match": "open",
+          "ref": "Semitic roots file #269",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "*ʾalp-",
+          "gloss": "ox, cattle (Ug. /ʾalpu/)",
+          "gives": "a",
+          "match": "open",
+          "ref": "Semitic roots file #2113",
+          "ordinary": false
+        },
+        {
+          "fam": "Semitic",
+          "word": "*rVʾVm-",
+          "gloss": "wild bull (Akk. rīmu, Ug. rum, Heb. rəʾēm)",
+          "gives": "ri",
+          "match": "open",
+          "ref": "Semitic roots file #K0369",
+          "ordinary": false
+        },
+        {
+          "fam": "Egyptian",
+          "word": "jḥ",
+          "gloss": "ox",
+          "gives": "V-",
+          "match": "open",
+          "ref": "Egyptian roots file #543",
+          "ordinary": true
+        }
+      ],
+      "note": ""
+    },
+    "015": {
+      "label": "calf / horned animal head in frontal-profile view",
+      "value": null,
+      "tier": null,
+      "kind": "picture",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*ʕigl-",
+          "gloss": "calf",
+          "gives": "i",
+          "match": "open",
+          "ref": "Semitic roots file #1824",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "*parr-",
+          "gloss": "young of large cattle (Heb. par)",
+          "gives": "pa",
+          "match": "open",
+          "ref": "Semitic roots file #2262",
+          "ordinary": false
+        },
+        {
+          "fam": "Egyptian",
+          "word": "bḥz",
+          "gloss": "calf",
+          "gives": "p-",
+          "match": "open",
+          "ref": "Egyptian roots file #484",
+          "ordinary": true
+        }
+      ],
+      "note": ""
+    },
+    "016": {
+      "label": "long-horned goat / agrimi head in profile",
+      "value": "ki",
+      "tier": "CANDIDATE",
+      "kind": "picture",
+      "status": "consonant",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*gady-",
+          "gloss": "kid",
+          "gives": "ka",
+          "match": "C",
+          "ref": "Semitic roots file #1834",
+          "ordinary": false
+        },
+        {
+          "fam": "Semitic",
+          "word": "*ʕVnz-",
+          "gloss": "goat (Ug. ʿz /ʿizzu/)",
+          "gives": "i",
+          "match": "none",
+          "ref": "Semitic roots file #1823",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "*waʕil-",
+          "gloss": "ibex (Ug. yʿl)",
+          "gives": "wa",
+          "match": "none",
+          "ref": "Semitic roots file #1822",
+          "ordinary": false
+        }
+      ],
+      "note": "The words for goat and ibex begin with a guttural or w. 'Kid' (gady-) shares k, but the long horns are an adult's."
+    },
+    "017": {
+      "label": "small pointed animal head in profile",
+      "value": null,
+      "tier": null,
+      "kind": "unsure",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*ḥay(aw)-",
+          "gloss": "animal",
+          "gives": "a",
+          "match": "open",
+          "ref": "Semitic roots file #252",
+          "ordinary": true
+        },
+        {
+          "fam": "Egyptian",
+          "word": "ꜥwt",
+          "gloss": "four-legged animals, flocks",
+          "gives": "V-",
+          "match": "open",
+          "ref": "Egyptian roots file #226",
+          "ordinary": true
+        }
+      ],
+      "note": "As 012."
+    },
+    "018": {
+      "label": "animal head in profile with pointed ear (feline/canid)",
+      "value": null,
+      "tier": null,
+      "kind": "unsure",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*kalb-",
+          "gloss": "dog",
+          "gives": "ka",
+          "match": "open",
+          "ref": "Semitic roots file #2173",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "*labVʾ-",
+          "gloss": "lion(ess) (Ug. lbu)",
+          "gives": "ra",
+          "match": "open",
+          "ref": "Semitic roots file #2240",
+          "ordinary": false
+        },
+        {
+          "fam": "Semitic",
+          "word": "*šVn(n)ār- ~ *šurān-",
+          "gloss": "cat",
+          "gives": "su",
+          "match": "open",
+          "ref": "Semitic roots file #2190",
+          "ordinary": false
+        },
+        {
+          "fam": "Egyptian",
+          "word": "ṯzm",
+          "gloss": "hound",
+          "gives": "t-",
+          "match": "open",
+          "ref": "TLA lemma 177290 (Wb 5, 409.13)",
+          "ordinary": true
+        },
+        {
+          "fam": "Egyptian",
+          "word": "mjw",
+          "gloss": "cat",
+          "gives": "m-",
+          "match": "open",
+          "ref": "TLA lemma 68250 (Wb 2, 42.1)",
+          "ordinary": false
+        },
+        {
+          "fam": "Egyptian",
+          "word": "rw",
+          "gloss": "lion",
+          "gives": "r-",
+          "match": "open",
+          "ref": "Egyptian roots file #208",
+          "ordinary": false
+        },
+        {
+          "fam": "Egyptian",
+          "word": "mꜣj",
+          "gloss": "lion",
+          "gives": "m-",
+          "match": "open",
+          "ref": "Egyptian roots file #236",
+          "ordinary": false
+        }
+      ],
+      "note": "Dog, lion or cat: each gives a different value."
+    },
+    "019": {
+      "label": "forked Y on a stem",
+      "value": "sa",
+      "tier": "PROBABLE",
+      "kind": "unsure",
+      "status": "consonant",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*sVʕVp-",
+          "gloss": "branch; to lop off (Heb. sāʿîp)",
+          "gives": "s-",
+          "match": "C",
+          "ref": "Semitic roots file #2928",
+          "ordinary": false
+        },
+        {
+          "fam": "Egyptian",
+          "word": "zḫn.t",
+          "gloss": "pole; support",
+          "gives": "s-",
+          "match": "C",
+          "ref": "TLA lemma 142500 (Wb 3, 471.15); Gardiner O30, a forked pole",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "*ʕVnVp-",
+          "gloss": "branch, twigs",
+          "gives": "a-",
+          "match": "none",
+          "ref": "Semitic roots file #3015",
+          "ordinary": true
+        }
+      ],
+      "note": "Only if the fork is a forked branch or pole. The Egyptian forked-pole sign O30 writes zḫn.t 'pole, support', which shares the sibilant."
+    },
+    "020": {
+      "label": "bee",
+      "value": null,
+      "tier": null,
+      "kind": "picture",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*nūb(-at)-",
+          "gloss": "bee; honey (Akk. nūbtu, Ug. /nubtu/)",
+          "gives": "nu",
+          "match": "open",
+          "ref": "Semitic roots file #2180",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "*dVb(V)r-",
+          "gloss": "bee (Heb. dəbôrāh)",
+          "gives": "d-",
+          "match": "open",
+          "ref": "Semitic roots file #2154",
+          "ordinary": false
+        },
+        {
+          "fam": "Egyptian",
+          "word": "bjt",
+          "gloss": "honey bee",
+          "gives": "p-",
+          "match": "open",
+          "ref": "Egyptian roots file #444",
+          "ordinary": true
+        }
+      ],
+      "note": "Its Linear A counterpart AB13 is me; none of the three words gives m."
+    },
+    "021": {
+      "label": "spread-winged creature / triangular pictogram",
+      "value": "pi",
+      "tier": "SPECULATIVE",
+      "kind": "unsure",
+      "status": "consonant",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*pur-pūr-",
+          "gloss": "butterfly",
+          "gives": "pu",
+          "match": "C",
+          "ref": "Semitic roots file #275",
+          "ordinary": false
+        },
+        {
+          "fam": "Semitic",
+          "word": "*parḫ-",
+          "gloss": "chick, brood; to fly",
+          "gives": "pa",
+          "match": "C",
+          "ref": "Semitic roots file #2261",
+          "ordinary": false
+        },
+        {
+          "fam": "Egyptian",
+          "word": "pꜣj",
+          "gloss": "to fly",
+          "gives": "p-",
+          "match": "C",
+          "ref": "TLA lemma 58780 (Wb 1, 494.1)",
+          "ordinary": false
+        },
+        {
+          "fam": "Semitic",
+          "word": "*ʕawp-",
+          "gloss": "bird; to fly (Ug. ʿp)",
+          "gives": "a",
+          "match": "none",
+          "ref": "Semitic roots file #2135",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "*ṣVp(p)Vr-",
+          "gloss": "(small) bird (Ug. ṣpr)",
+          "gives": "s-",
+          "match": "none",
+          "ref": "Semitic roots file #2281",
+          "ordinary": false
+        },
+        {
+          "fam": "Egyptian",
+          "word": "ꜣpd",
+          "gloss": "bird",
+          "gives": "V-",
+          "match": "none",
+          "ref": "Egyptian roots file #432",
+          "ordinary": true
+        }
+      ],
+      "note": "Only if the winged creature is flying: Egyptian pꜣj 'to fly' and Semitic *parḫ- share p. The ordinary words for bird begin otherwise."
+    },
+    "022": {
+      "label": "horned insect/spider-like pictogram",
+      "value": null,
+      "tier": null,
+      "kind": "unsure",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*ʕankab(īṯ)-",
+          "gloss": "spider",
+          "gives": "a",
+          "match": "open",
+          "ref": "Semitic roots file #2131",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "*ʕaqrab-",
+          "gloss": "scorpion",
+          "gives": "a",
+          "match": "open",
+          "ref": "Semitic roots file #2789",
+          "ordinary": false
+        },
+        {
+          "fam": "Egyptian",
+          "word": "ḫprr",
+          "gloss": "dung beetle, scarab",
+          "gives": "k-",
+          "match": "open",
+          "ref": "TLA lemma 116410 (Wb 3, 267.5)",
+          "ordinary": true
+        }
+      ],
+      "note": ""
+    },
+    "023": {
+      "label": "crab/insect-like pictogram",
+      "value": null,
+      "tier": null,
+      "kind": "unsure",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*ʕaqrab-",
+          "gloss": "scorpion",
+          "gives": "a",
+          "match": "open",
+          "ref": "Semitic roots file #2789",
+          "ordinary": true
+        },
+        {
+          "fam": "Egyptian",
+          "word": "ḫprr",
+          "gloss": "dung beetle, scarab",
+          "gives": "k-",
+          "match": "open",
+          "ref": "TLA lemma 116410 (Wb 3, 267.5)",
+          "ordinary": true
+        }
+      ],
+      "note": "No crab word is in the root file."
+    },
+    "024": {
+      "label": "fig leaf / plant",
+      "value": "ni",
+      "tier": "SPECULATIVE",
+      "kind": "picture",
+      "status": "consonant",
+      "words": [
+        {
+          "fam": "Egyptian",
+          "word": "nht",
+          "gloss": "sycamore fig",
+          "gives": "n-",
+          "match": "C",
+          "ref": "Egyptian roots file #1406",
+          "ordinary": false
+        },
+        {
+          "fam": "Semitic",
+          "word": "*tiʾn-",
+          "gloss": "fig",
+          "gives": "ti",
+          "match": "none",
+          "ref": "acrophony lineage file",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "*balas-",
+          "gloss": "fig",
+          "gives": "pa",
+          "match": "none",
+          "ref": "Semitic roots file #2793",
+          "ordinary": false
+        },
+        {
+          "fam": "Semitic",
+          "word": "*ʕāl-",
+          "gloss": "leaf, foliage",
+          "gives": "a",
+          "match": "none",
+          "ref": "Semitic roots file #752",
+          "ordinary": false
+        },
+        {
+          "fam": "Egyptian",
+          "word": "dꜣb",
+          "gloss": "fig",
+          "gives": "d-",
+          "match": "none",
+          "ref": "Egyptian roots file #1557",
+          "ordinary": true
+        }
+      ],
+      "note": "One impression only. Egyptian nht 'sycamore fig' shares n; the Semitic fig words begin with t and b."
+    },
+    "025": {
+      "label": "leafy branch",
+      "value": "te",
+      "tier": "SPECULATIVE",
+      "kind": "picture",
+      "status": "consonant",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*ṭarpaʾ-",
+          "gloss": "leaf, fresh shoot; tamarisk",
+          "gives": "ta",
+          "match": "C",
+          "ref": "Semitic roots file #1424",
+          "ordinary": false
+        },
+        {
+          "fam": "Semitic",
+          "word": "*tam(V)r-",
+          "gloss": "palm tree",
+          "gives": "ta",
+          "match": "C",
+          "ref": "Semitic roots file #737",
+          "ordinary": false
+        },
+        {
+          "fam": "Semitic",
+          "word": "*ʕVnVp-",
+          "gloss": "branch, twigs",
+          "gives": "a-",
+          "match": "none",
+          "ref": "Semitic roots file #3015",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "*pur-",
+          "gloss": "branch",
+          "gives": "pu",
+          "match": "none",
+          "ref": "Semitic roots file #734",
+          "ordinary": false
+        },
+        {
+          "fam": "Semitic",
+          "word": "*sVʕVp-",
+          "gloss": "branch; to lop off (Heb. sāʿîp)",
+          "gives": "s-",
+          "match": "none",
+          "ref": "Semitic roots file #2928",
+          "ordinary": false
+        }
+      ],
+      "note": "*ṭarpaʾ- 'fresh leaf' and *tamr- 'palm' share t. The palm word was set aside for the Linear A sign on Tom's ruling that the syllabary's signs were mostly not named in Semitic."
+    },
+    "026": {
+      "label": "upright leafy twig / branch",
+      "value": null,
+      "tier": null,
+      "kind": "picture",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*ʾary-",
+          "gloss": "twig",
+          "gives": "a",
+          "match": "open",
+          "ref": "Semitic roots file #1456",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "*ʕVnVp-",
+          "gloss": "branch, twigs",
+          "gives": "a-",
+          "match": "open",
+          "ref": "Semitic roots file #3015",
+          "ordinary": false
+        },
+        {
+          "fam": "Semitic",
+          "word": "*pirɣ-",
+          "gloss": "shoot",
+          "gives": "pi",
+          "match": "open",
+          "ref": "Semitic roots file #3194",
+          "ordinary": false
+        }
+      ],
+      "note": "One impression only."
+    },
+    "027": {
+      "label": "bent leafy spray / branch",
+      "value": "da",
+      "tier": "SPECULATIVE",
+      "kind": "picture",
+      "status": "consonant",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*dilVb-",
+          "gloss": "plane tree",
+          "gives": "di",
+          "match": "C",
+          "ref": "Semitic roots file #1280",
+          "ordinary": false
+        },
+        {
+          "fam": "Semitic",
+          "word": "*ʕVnVp-",
+          "gloss": "branch, twigs",
+          "gives": "a-",
+          "match": "none",
+          "ref": "Semitic roots file #3015",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "*pur-",
+          "gloss": "branch",
+          "gives": "pu",
+          "match": "none",
+          "ref": "Semitic roots file #734",
+          "ordinary": false
+        }
+      ],
+      "note": "No branch word begins with d; *dilb- is the plane tree."
+    },
+    "028": {
+      "label": "three-pronged plant / branch",
+      "value": null,
+      "tier": null,
+      "kind": "unsure",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*baḳʷal-",
+          "gloss": "plant, vegetation",
+          "gives": "pa",
+          "match": "open",
+          "ref": "Semitic roots file #2600",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "*diṯʾ-",
+          "gloss": "grass, new grass",
+          "gives": "di",
+          "match": "open",
+          "ref": "Semitic roots file #757",
+          "ordinary": false
+        },
+        {
+          "fam": "Egyptian",
+          "word": "smw",
+          "gloss": "plant",
+          "gives": "s-",
+          "match": "open",
+          "ref": "Egyptian roots file #1037",
+          "ordinary": true
+        }
+      ],
+      "note": "The plant is not identified."
+    },
+    "029": {
+      "label": "branching fern / palm frond",
+      "value": null,
+      "tier": null,
+      "kind": "picture",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*tam(V)r-",
+          "gloss": "palm tree",
+          "gives": "ta",
+          "match": "open",
+          "ref": "Semitic roots file #737",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "*sinsin-",
+          "gloss": "date-palm branch (Ug. ssn)",
+          "gives": "si",
+          "match": "open",
+          "ref": "Semitic roots file #4252",
+          "ordinary": false
+        },
+        {
+          "fam": "Semitic",
+          "word": "*kapp-",
+          "gloss": "palm of the hand",
+          "gives": "ka",
+          "match": "open",
+          "ref": "Semitic roots file #1945",
+          "ordinary": false
+        }
+      ],
+      "note": "Hebrew kappôt are palm fronds, the same word as 'palm of the hand'."
+    },
+    "030": {
+      "label": "six-petaled rosette / flower",
+      "value": null,
+      "tier": null,
+      "kind": "picture",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*piraḫ-",
+          "gloss": "sprout; flower",
+          "gives": "pi",
+          "match": "open",
+          "ref": "Semitic roots file #1735",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "*šūšān-",
+          "gloss": "lotus, lily",
+          "gives": "su",
+          "match": "open",
+          "ref": "Semitic roots file #1403",
+          "ordinary": false
+        },
+        {
+          "fam": "Egyptian",
+          "word": "zšn",
+          "gloss": "lotus blossom",
+          "gives": "s-",
+          "match": "open",
+          "ref": "TLA lemma 145220 (Wb 3, 485)",
+          "ordinary": true
+        },
+        {
+          "fam": "Egyptian",
+          "word": "wnb",
+          "gloss": "flower",
+          "gives": "w-",
+          "match": "open",
+          "ref": "Egyptian roots file #155",
+          "ordinary": false
+        }
+      ],
+      "note": ""
+    },
+    "031": {
+      "label": "three-pronged stem with knobbed tips",
+      "value": "re",
+      "tier": "CANDIDATE",
+      "kind": "unsure",
+      "status": "none",
+      "words": [
+        {
+          "fam": "Egyptian",
+          "word": "wꜣḏ",
+          "gloss": "papyrus stem",
+          "gives": "w-",
+          "match": "none",
+          "ref": "TLA lemma 43530 (Wb 1, 263.7)",
+          "ordinary": true
+        }
+      ],
+      "note": "A knobbed three-pronged stem; if a papyrus clump, Egyptian wꜣḏ begins with w (CFM 2024 Table 7.2 suggests flax plant). Nothing gives r."
+    },
+    "032": {
+      "label": "trefoil / floral bud on stem",
+      "value": null,
+      "tier": null,
+      "kind": "picture",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*piraḫ-",
+          "gloss": "sprout; flower",
+          "gives": "pi",
+          "match": "open",
+          "ref": "Semitic roots file #1735",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "ib",
+          "gloss": "bud, flower (Ugaritic)",
+          "gives": "i",
+          "match": "open",
+          "ref": "Ugaritic lexicon ug_cuc_1174",
+          "ordinary": false
+        },
+        {
+          "fam": "Egyptian",
+          "word": "wnb",
+          "gloss": "flower",
+          "gives": "w-",
+          "match": "open",
+          "ref": "Egyptian roots file #155",
+          "ordinary": true
+        }
+      ],
+      "note": ""
+    },
+    "033": {
+      "label": "pinwheel / spiral cross (swastika)",
+      "value": null,
+      "tier": null,
+      "kind": "unsure",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*ŝam(ŝam)-",
+          "gloss": "sun (Ug. /šapšu/)",
+          "gives": "sa",
+          "match": "open",
+          "ref": "Semitic roots file #1407",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "*kabkab-",
+          "gloss": "star (Ug. /kabkabu/)",
+          "gives": "ka",
+          "match": "open",
+          "ref": "Semitic roots file #2548",
+          "ordinary": false
+        },
+        {
+          "fam": "Egyptian",
+          "word": "rꜥ",
+          "gloss": "sun; Re",
+          "gives": "r-",
+          "match": "open",
+          "ref": "Egyptian roots file #1",
+          "ordinary": true
+        },
+        {
+          "fam": "Egyptian",
+          "word": "sbꜣ",
+          "gloss": "star",
+          "gives": "s-",
+          "match": "open",
+          "ref": "TLA lemma 131180 (Wb 4, 82.7)",
+          "ordinary": false
+        }
+      ],
+      "note": "CFM 2024 p. 64 compares CH 033 to the 'sun, star or whirl' motif on CMS II.1 308 (Platanos); referent left blank in Table 7.2."
+    },
+    "034": {
+      "label": "twin peaks / mountain",
+      "value": "ta",
+      "tier": "SPECULATIVE",
+      "kind": "picture",
+      "status": "fits",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*tall-/*till-",
+          "gloss": "hill, mound",
+          "gives": "ta",
+          "match": "CV",
+          "ref": "Semitic roots file #873",
+          "ordinary": false
+        },
+        {
+          "fam": "Semitic",
+          "word": "*har-",
+          "gloss": "mountain",
+          "gives": "a",
+          "match": "none",
+          "ref": "Semitic roots file #K0084",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "ġr /ġūru/",
+          "gloss": "mountain (Ugaritic)",
+          "gives": "ku",
+          "match": "none",
+          "ref": "Ugaritic lexicon ug_hg_0160",
+          "ordinary": false
+        },
+        {
+          "fam": "Semitic",
+          "word": "*šad(d)-",
+          "gloss": "mountain (Akk. šadû)",
+          "gives": "sa",
+          "match": "none",
+          "ref": "Semitic roots file #2514",
+          "ordinary": false
+        },
+        {
+          "fam": "Egyptian",
+          "word": "ḏw",
+          "gloss": "mountain",
+          "gives": "d-",
+          "match": "none",
+          "ref": "TLA lemma 182830 (Wb 5, 541.7)",
+          "ordinary": true
+        }
+      ],
+      "note": "*tall- 'hill, mound' gives ta, but the ordinary words for mountain begin otherwise. Egyptian ḏw 'mountain' has a dental (Coptic toou)."
+    },
+    "035": {
+      "label": "open rectilinear spiral / meander",
+      "value": "su",
+      "tier": "SPECULATIVE",
+      "kind": "unsure",
+      "status": "fits",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*suk-",
+          "gloss": "hut, den; to cover (Heb. sukkāh)",
+          "gives": "su",
+          "match": "CV",
+          "ref": "Semitic roots file #1477",
+          "ordinary": true
+        },
+        {
+          "fam": "Egyptian",
+          "word": "zḥ",
+          "gloss": "booth; hall",
+          "gives": "s-",
+          "match": "C",
+          "ref": "TLA lemma 140250 (Wb 3, 464.3)",
+          "ordinary": true
+        }
+      ],
+      "note": "Only if the meander is the ground plan of a shelter, as Egyptian O4 is. The Semitic word then gives su, and the Egyptian booth word shares the sibilant."
+    },
+    "036": {
+      "label": "gate / portal / arch",
+      "value": null,
+      "tier": null,
+      "kind": "picture",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*bāb-",
+          "gloss": "door, gate",
+          "gives": "pa",
+          "match": "open",
+          "ref": "Semitic roots file #646",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "*dal-t-",
+          "gloss": "door (Ug. /daltu/)",
+          "gives": "da",
+          "match": "open",
+          "ref": "Semitic roots file #1120",
+          "ordinary": false
+        },
+        {
+          "fam": "Semitic",
+          "word": "ṯġr /ṯaġru/",
+          "gloss": "gate (Ugaritic; PS *ŝaʕar-)",
+          "gives": "ta",
+          "match": "open",
+          "ref": "Ugaritic lexicon ug_codex_0014",
+          "ordinary": false
+        },
+        {
+          "fam": "Egyptian",
+          "word": "rwt",
+          "gloss": "door, gate",
+          "gives": "r-",
+          "match": "open",
+          "ref": "Egyptian roots file #842",
+          "ordinary": true
+        },
+        {
+          "fam": "Egyptian",
+          "word": "ꜥrrwt",
+          "gloss": "gate",
+          "gives": "V-",
+          "match": "open",
+          "ref": "Egyptian roots file #1595",
+          "ordinary": false
+        },
+        {
+          "fam": "Egyptian",
+          "word": "sbꜣ",
+          "gloss": "door, doorway, portal (O32 𓊀)",
+          "gives": "s-",
+          "match": "open",
+          "ref": "TLA lemma 131200 (Wb 4, 83.9)",
+          "ordinary": false
+        }
+      ],
+      "note": "Gate/doorway (Egyptian O32 𓊀 sbꜣ alongside rwt/ꜥrrwt); K2 emblematic formula-bound sign (cf. AH A239 PORTA2)."
+    },
+    "037": {
+      "label": "domed shrine / hut",
+      "value": "wa",
+      "tier": "SPECULATIVE",
+      "kind": "picture",
+      "status": "none",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*bayt-",
+          "gloss": "house (Ug. /bētu/)",
+          "gives": "pa",
+          "match": "none",
+          "ref": "Semitic roots file #652",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "*suk-",
+          "gloss": "hut, den; to cover (Heb. sukkāh)",
+          "gives": "su",
+          "match": "none",
+          "ref": "Semitic roots file #1477",
+          "ordinary": false
+        },
+        {
+          "fam": "Semitic",
+          "word": "áhl /ʾahlu/",
+          "gloss": "tent, dwelling (Ugaritic)",
+          "gives": "a",
+          "match": "none",
+          "ref": "Ugaritic lexicon ug_hg_0014",
+          "ordinary": false
+        },
+        {
+          "fam": "Egyptian",
+          "word": "pr",
+          "gloss": "house",
+          "gives": "p-",
+          "match": "none",
+          "ref": "Egyptian roots file #15",
+          "ordinary": true
+        },
+        {
+          "fam": "Egyptian",
+          "word": "kꜣr",
+          "gloss": "chapel, shrine",
+          "gives": "k-",
+          "match": "none",
+          "ref": "Egyptian roots file #1701",
+          "ordinary": false
+        }
+      ],
+      "note": "No word for house, hut or shrine begins with w."
+    },
+    "038": {
+      "label": "barred rectangle, ladder-like",
+      "value": "ja",
+      "tier": "CANDIDATE",
+      "kind": "abstract",
+      "status": "abstract",
+      "words": [],
+      "note": "A barred rectangle (CFM 2024 Table 7.2 referent blank). The hand word *yad-, sought under an earlier picture, names nothing here; Evans's old 'gate/door' reading (CFM 2024 p. 78; *bāb-/*dal-t-/ꜥꜣ/sbꜣ) also gives no j-."
+    },
+    "039": {
+      "label": "cross-hatched vertical strip / ladder",
+      "value": null,
+      "tier": null,
+      "kind": "unsure",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*sullam-",
+          "gloss": "ladder, stairs",
+          "gives": "su",
+          "match": "open",
+          "ref": "Semitic roots file #3898",
+          "ordinary": true
+        },
+        {
+          "fam": "Egyptian",
+          "word": "mꜣqt",
+          "gloss": "ladder",
+          "gives": "m-",
+          "match": "open",
+          "ref": "TLA lemma 67450 (Wb 2, 33.6)",
+          "ordinary": true
+        }
+      ],
+      "note": "Only if the hatched strip is a ladder."
+    },
+    "040": {
+      "label": "ship with rigging",
+      "value": null,
+      "tier": null,
+      "kind": "picture",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*ʾaniy(y)-",
+          "gloss": "ship (Ug. any)",
+          "gives": "a",
+          "match": "open",
+          "ref": "Semitic roots file #2664",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "*sappīn-at-",
+          "gloss": "ship, large vessel",
+          "gives": "sa",
+          "match": "open",
+          "ref": "Semitic roots file #2668",
+          "ordinary": false
+        },
+        {
+          "fam": "Egyptian",
+          "word": "dpt",
+          "gloss": "boat",
+          "gives": "d-",
+          "match": "open",
+          "ref": "TLA lemma 179040 (Wb 5, 446.1)",
+          "ordinary": true
+        },
+        {
+          "fam": "Egyptian",
+          "word": "jmw",
+          "gloss": "boat",
+          "gives": "V-",
+          "match": "open",
+          "ref": "TLA lemma 25990 (Wb 1, 78.8)",
+          "ordinary": false
+        },
+        {
+          "fam": "Egyptian",
+          "word": "wjꜣ",
+          "gloss": "ship, processional bark",
+          "gives": "w-",
+          "match": "open",
+          "ref": "TLA lemma 44020 (Wb 1, 271.8)",
+          "ordinary": false
+        }
+      ],
+      "note": ""
+    },
+    "041": {
+      "label": "frame with diagonal, fringe below",
+      "value": null,
+      "tier": null,
+      "kind": "unsure",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*ʾVrVg-",
+          "gloss": "plait, weave (Heb. ʾereg 'loom, fabric')",
+          "gives": "a",
+          "match": "open",
+          "ref": "Semitic roots file #368",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "*nyr",
+          "gloss": "yoke; weaver's beam (Heb. nîr)",
+          "gives": "n-",
+          "match": "open",
+          "ref": "Semitic roots file #3515",
+          "ordinary": false
+        },
+        {
+          "fam": "Semitic",
+          "word": "*libš-",
+          "gloss": "garment, clothing (Ug. lbš)",
+          "gives": "ri",
+          "match": "open",
+          "ref": "Semitic roots file #2682",
+          "ordinary": false
+        },
+        {
+          "fam": "Semitic",
+          "word": "*kitn-",
+          "gloss": "linen, tunic (Ug. ktn)",
+          "gives": "ki",
+          "match": "open",
+          "ref": "Semitic roots file #2678",
+          "ordinary": false
+        },
+        {
+          "fam": "Egyptian",
+          "word": "mnḫ.t",
+          "gloss": "cloth, garment",
+          "gives": "m-",
+          "match": "open",
+          "ref": "TLA lemma 71170 (Wb 2, 87.13)",
+          "ordinary": true
+        },
+        {
+          "fam": "Egyptian",
+          "word": "ḥbs",
+          "gloss": "garment, clothing (S28 𓋳 fringed cloth)",
+          "gives": "V-",
+          "match": "open",
+          "ref": "TLA lemma 103750 (Wb 3, 65.18)",
+          "ordinary": false
+        },
+        {
+          "fam": "Egyptian",
+          "word": "wnḫ.t",
+          "gloss": "clothing; strip of cloth",
+          "gives": "w-",
+          "match": "open",
+          "ref": "TLA lemma 46970 (Wb 1, 324.5)",
+          "ordinary": false
+        },
+        {
+          "fam": "Egyptian",
+          "word": "sḫt",
+          "gloss": "to weave",
+          "gives": "s-",
+          "match": "open",
+          "ref": "TLA lemma 143060 (Wb 4, 263.6)",
+          "ordinary": false
+        }
+      ],
+      "note": "CFM 2024 p. 64 & Table 7.2 p. 152 identify a warp-weighted loom with cloth and hanging fringe/weights (forerunner of Linear A AB 54 TELA/wa; Nosch & Ulanowska 2021; skill label 'frame with diagonal, fringe below'). Note: CH_041 = wa is REJECTED in cretan_hieroglyphic_sign_values.json. Egyptian wnḫ.t 'strip of cloth' opens with w-, while S28 𓋳 writes ḥbs."
+    },
+    "042": {
+      "label": "double-axe / labrys",
+      "value": "a",
+      "tier": "PROBABLE",
+      "kind": "picture",
+      "status": "fits",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*(ʾa-)ku/al-",
+          "gloss": "pick, hammer-axe (Akk. akkullu, Syr. ʾaklā)",
+          "gives": "a",
+          "match": "CV",
+          "ref": "acrophony lineage file",
+          "ordinary": false
+        },
+        {
+          "fam": "Egyptian",
+          "word": "jqḥw / ꜣqḥw",
+          "gloss": "battle axe",
+          "gives": "V-",
+          "match": "C",
+          "ref": "Egyptian roots file #1938",
+          "ordinary": false
+        },
+        {
+          "fam": "Semitic",
+          "word": "*ḫaṣṣ-",
+          "gloss": "axe",
+          "gives": "ka",
+          "match": "none",
+          "ref": "Semitic roots file #1570",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "*paʾs-",
+          "gloss": "axe",
+          "gives": "pa",
+          "match": "none",
+          "ref": "Semitic roots file #384",
+          "ordinary": false
+        },
+        {
+          "fam": "Semitic",
+          "word": "*ḳaddum-",
+          "gloss": "axe, adze",
+          "gives": "ka",
+          "match": "none",
+          "ref": "Semitic roots file #2720",
+          "ordinary": false
+        },
+        {
+          "fam": "Egyptian",
+          "word": "mjnb",
+          "gloss": "axe",
+          "gives": "m-",
+          "match": "none",
+          "ref": "Egyptian roots file #123",
+          "ordinary": true
+        }
+      ],
+      "note": "Akkadian akkullu and Egyptian jqḥw begin with a vowel; the commoner Semitic axe words begin with ḫ, p and q."
+    },
+    "043": {
+      "label": "axe-like head on a shaft",
+      "value": "da",
+      "tier": "SPECULATIVE",
+      "kind": "picture",
+      "status": "none",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*ḫaṣṣ-",
+          "gloss": "axe",
+          "gives": "ka",
+          "match": "none",
+          "ref": "Semitic roots file #1570",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "*paʾs-",
+          "gloss": "axe",
+          "gives": "pa",
+          "match": "none",
+          "ref": "Semitic roots file #384",
+          "ordinary": false
+        },
+        {
+          "fam": "Semitic",
+          "word": "*ḳaddum-",
+          "gloss": "axe, adze",
+          "gives": "ka",
+          "match": "none",
+          "ref": "Semitic roots file #2720",
+          "ordinary": false
+        },
+        {
+          "fam": "Egyptian",
+          "word": "mjnb",
+          "gloss": "axe",
+          "gives": "m-",
+          "match": "none",
+          "ref": "Egyptian roots file #123",
+          "ordinary": true
+        }
+      ],
+      "note": "No axe word begins with d."
+    },
+    "044": {
+      "label": "trowel",
+      "value": null,
+      "tier": null,
+      "kind": "unsure",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*ḫatm-",
+          "gloss": "ring; seal on a ring",
+          "gives": "ka",
+          "match": "open",
+          "ref": "Semitic roots file #378",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "*kunukk-",
+          "gloss": "seal, stamp",
+          "gives": "ku",
+          "match": "open",
+          "ref": "Semitic roots file #2702",
+          "ordinary": false
+        },
+        {
+          "fam": "Semitic",
+          "word": "ulṯ",
+          "gloss": "tool for moulding or mixing clay (trowel/float?) (Ugaritic)",
+          "gives": "u",
+          "match": "open",
+          "ref": "Ugaritic lexicon ug_dulat_0078",
+          "ordinary": false
+        },
+        {
+          "fam": "Egyptian",
+          "word": "ḫtm",
+          "gloss": "seal; sealing cylinder (S20 𓋩)",
+          "gives": "k-",
+          "match": "open",
+          "ref": "TLA lemma 121690 (Wb 3, 350.3)",
+          "ordinary": true
+        },
+        {
+          "fam": "Egyptian",
+          "word": "ḏbꜥwt",
+          "gloss": "signet ring, seal",
+          "gives": "d-",
+          "match": "open",
+          "ref": "Egyptian roots file #1919",
+          "ordinary": false
+        }
+      ],
+      "note": "Ferrara & Cristiani 2016 and CFM 2024 (p. 53 Fig. 2.17, Table 7.2 p. 152) re-identify Evans's 'trowel' as a Minoan Petschaft stamp seal (*ḫatm-, *kunukk-, Egyptian S20 𓋩 ḫtm, ḏbꜥwt; note Semitic *ḫatm- is widely analyzed as a loanword from Egyptian ḫtm, not an independent convergence). Under Evans's older 'trowel' reading, Ugaritic ulṯ names a clay-moulding trowel/float. #1 CH sign (occ=133), K2 emblematic formula-bound (044-005, 044-049)."
+    },
+    "045": {
+      "label": "serrated toothed blade / saw",
+      "value": null,
+      "tier": null,
+      "kind": "picture",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*nasār-",
+          "gloss": "saw",
+          "gives": "na",
+          "match": "open",
+          "ref": "Semitic roots file #K0208",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "*wVŝVr-",
+          "gloss": "saw (Heb. maśśôr)",
+          "gives": "w-",
+          "match": "open",
+          "ref": "Semitic roots file #551",
+          "ordinary": false
+        }
+      ],
+      "note": "Its Linear A counterpart AB74 is ze; neither word gives z."
+    },
+    "046": {
+      "label": "bent limb-like outline",
+      "value": null,
+      "tier": null,
+      "kind": "unsure",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*rigl-",
+          "gloss": "foot, leg",
+          "gives": "ri",
+          "match": "open",
+          "ref": "Semitic roots file #211",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "pʿn /paʿnu/",
+          "gloss": "foot (Ugaritic)",
+          "gives": "pa",
+          "match": "open",
+          "ref": "Ugaritic lexicon ug_codex_0009",
+          "ordinary": false
+        },
+        {
+          "fam": "Semitic",
+          "word": "*šāḳ-",
+          "gloss": "thigh, leg",
+          "gives": "sa",
+          "match": "open",
+          "ref": "Semitic roots file #199",
+          "ordinary": false
+        },
+        {
+          "fam": "Egyptian",
+          "word": "rd",
+          "gloss": "foot, leg",
+          "gives": "r-",
+          "match": "open",
+          "ref": "Egyptian roots file #83",
+          "ordinary": true
+        },
+        {
+          "fam": "Egyptian",
+          "word": "wꜥrt",
+          "gloss": "leg",
+          "gives": "w-",
+          "match": "open",
+          "ref": "Egyptian roots file #1132",
+          "ordinary": false
+        }
+      ],
+      "note": "Semitic *rigl- and Egyptian rd, the ordinary words for foot and leg, both begin with r."
+    },
+    "047": {
+      "label": "ring / circular loop with handle",
+      "value": "ka",
+      "tier": "CANDIDATE",
+      "kind": "unsure",
+      "status": "fits",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*ḫatm-",
+          "gloss": "ring; seal on a ring",
+          "gives": "ka",
+          "match": "CV",
+          "ref": "Semitic roots file #378",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "*ʾāpan-",
+          "gloss": "wheel (Ug. ảpn, Heb. ʾôpān)",
+          "gives": "a",
+          "match": "none",
+          "ref": "Semitic roots file #4030",
+          "ordinary": false
+        },
+        {
+          "fam": "Egyptian",
+          "word": "šnw",
+          "gloss": "circle",
+          "gives": "s-",
+          "match": "none",
+          "ref": "Egyptian roots file #566",
+          "ordinary": true
+        },
+        {
+          "fam": "Egyptian",
+          "word": "ḏbꜥwt",
+          "gloss": "signet ring, seal",
+          "gives": "d-",
+          "match": "none",
+          "ref": "Egyptian roots file #1919",
+          "ordinary": false
+        }
+      ],
+      "note": "Its Linear A counterpart AB77 is ka. *ḫatm- 'ring, seal' would give ka; 'wheel' would not."
+    },
+    "048": {
+      "label": "cruciform / dagger-like cross",
+      "value": null,
+      "tier": null,
+      "kind": "unsure",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*ḥereb-",
+          "gloss": "sword, knife (Ug. /ḥarbu/)",
+          "gives": "a",
+          "match": "open",
+          "ref": "Semitic roots file #K0743",
+          "ordinary": true
+        },
+        {
+          "fam": "Egyptian",
+          "word": "bꜣgsw",
+          "gloss": "dagger",
+          "gives": "p-",
+          "match": "open",
+          "ref": "Egyptian roots file #1560",
+          "ordinary": true
+        }
+      ],
+      "note": "One impression only."
+    },
+    "049": {
+      "label": "upright stem with two drooping arms",
+      "value": "ti",
+      "tier": "SPECULATIVE",
+      "kind": "unsure",
+      "status": "none",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*ḥVẓ-",
+          "gloss": "arrow (Ug. /ḥiẓẓu/)",
+          "gives": "i",
+          "match": "none",
+          "ref": "Semitic roots file #K0767",
+          "ordinary": true
+        },
+        {
+          "fam": "Egyptian",
+          "word": "šsr",
+          "gloss": "arrow",
+          "gives": "s-",
+          "match": "none",
+          "ref": "TLA lemma 157560 (Wb 4, 546.7)",
+          "ordinary": true
+        }
+      ],
+      "note": "Only if the stem is an arrow. Nothing gives t."
+    },
+    "050": {
+      "label": "upright arrow / spear",
+      "value": null,
+      "tier": null,
+      "kind": "picture",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*ḥVẓ-",
+          "gloss": "arrow (Ug. /ḥiẓẓu/)",
+          "gives": "i",
+          "match": "open",
+          "ref": "Semitic roots file #K0767",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "*rVmaḥ-",
+          "gloss": "spear (Heb. rōmaḥ; Ug. mrḥ)",
+          "gives": "r-",
+          "match": "open",
+          "ref": "Semitic roots file #1172",
+          "ordinary": false
+        },
+        {
+          "fam": "Semitic",
+          "word": "ḥnt /ḥanītu/",
+          "gloss": "spear (Ugaritic)",
+          "gives": "a",
+          "match": "open",
+          "ref": "Ugaritic lexicon ug_codex_0017",
+          "ordinary": false
+        },
+        {
+          "fam": "Egyptian",
+          "word": "šsr",
+          "gloss": "arrow",
+          "gives": "s-",
+          "match": "open",
+          "ref": "TLA lemma 157560 (Wb 4, 546.7)",
+          "ordinary": true
+        }
+      ],
+      "note": ""
+    },
+    "051": {
+      "label": "spindle / pointed plumb-bob",
+      "value": null,
+      "tier": null,
+      "kind": "unsure",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*pelek-",
+          "gloss": "spindle (Ug. plk, Akk. pilakku)",
+          "gives": "pi",
+          "match": "open",
+          "ref": "Semitic roots file #K0248",
+          "ordinary": true
+        },
+        {
+          "fam": "Egyptian",
+          "word": "ḫsf",
+          "gloss": "spindle",
+          "gives": "k-",
+          "match": "open",
+          "ref": "TLA lemma 120780 (Wb 3, 335.4)",
+          "ordinary": true
+        }
+      ],
+      "note": ""
+    },
+    "052": {
+      "label": "stemmed cup with handle",
+      "value": "ne",
+      "tier": "PROBABLE",
+      "kind": "picture",
+      "status": "consonant",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*nabl-",
+          "gloss": "jar, wineskin (Heb. nēbel, Ug. nbl)",
+          "gives": "na",
+          "match": "C",
+          "ref": "Semitic roots file #S27",
+          "ordinary": false
+        },
+        {
+          "fam": "Semitic",
+          "word": "*kaʾs-",
+          "gloss": "cup (Ug. ks)",
+          "gives": "ka",
+          "match": "none",
+          "ref": "Semitic roots file #297",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "gl /gullu/",
+          "gloss": "cup (Ugaritic)",
+          "gives": "ku",
+          "match": "none",
+          "ref": "Ugaritic lexicon ug_hg_0151",
+          "ordinary": false
+        },
+        {
+          "fam": "Egyptian",
+          "word": "ꜥj",
+          "gloss": "cup; bowl",
+          "gives": "V-",
+          "match": "none",
+          "ref": "TLA lemma 34370 (Wb 1, 158.13)",
+          "ordinary": true
+        }
+      ],
+      "note": "The cup words begin with k. Hebrew nēbel shares n and its vowel, but it is a storage jar or skin, not a stemmed cup. The Egyptian cup word is ꜥj."
+    },
+    "053": {
+      "label": "two-handled jug / amphora",
+      "value": null,
+      "tier": null,
+      "kind": "picture",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*kad-",
+          "gloss": "jug, pitcher (Ug. /kaddu/)",
+          "gives": "ka",
+          "match": "open",
+          "ref": "Semitic roots file #319",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "rḥbt /raḥabu/",
+          "gloss": "amphora, jar (Ugaritic)",
+          "gives": "ra",
+          "match": "open",
+          "ref": "Ugaritic lexicon ug_cuc_0908",
+          "ordinary": false
+        },
+        {
+          "fam": "Semitic",
+          "word": "*nabl-",
+          "gloss": "jar, wineskin (Heb. nēbel, Ug. nbl)",
+          "gives": "na",
+          "match": "open",
+          "ref": "Semitic roots file #S27",
+          "ordinary": false
+        },
+        {
+          "fam": "Egyptian",
+          "word": "hnw",
+          "gloss": "jar",
+          "gives": "V-",
+          "match": "open",
+          "ref": "Egyptian roots file #250",
+          "ordinary": true
+        }
+      ],
+      "note": ""
+    },
+    "054": {
+      "label": "ewer / spouted pitcher with handle",
+      "value": "ma",
+      "tier": "CANDIDATE",
+      "kind": "picture",
+      "status": "consonant",
+      "words": [
+        {
+          "fam": "Egyptian",
+          "word": "mhr",
+          "gloss": "milk jar",
+          "gives": "m-",
+          "match": "C",
+          "ref": "TLA lemma 73210 (Wb 2, 115.5)",
+          "ordinary": false
+        },
+        {
+          "fam": "Semitic",
+          "word": "*kad-",
+          "gloss": "jug, pitcher (Ug. /kaddu/)",
+          "gives": "ka",
+          "match": "none",
+          "ref": "Semitic roots file #319",
+          "ordinary": true
+        },
+        {
+          "fam": "Egyptian",
+          "word": "hnw",
+          "gloss": "jar",
+          "gives": "V-",
+          "match": "none",
+          "ref": "Egyptian roots file #250",
+          "ordinary": true
+        }
+      ],
+      "note": "No Semitic jug word begins with m. Egyptian mhr 'milk jar' shares m."
+    },
+    "055": {
+      "label": "horned/winged motif or lyre",
+      "value": null,
+      "tier": null,
+      "kind": "unsure",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*kinor-",
+          "gloss": "lyre (Ug. knr)",
+          "gives": "ki",
+          "match": "open",
+          "ref": "Semitic roots file #K0097",
+          "ordinary": true
+        }
+      ],
+      "note": "Only if the motif is a lyre."
+    },
+    "056": {
+      "label": "handled vessel / pot",
+      "value": "du",
+      "tier": "CANDIDATE",
+      "kind": "picture",
+      "status": "fits",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*dūd-",
+          "gloss": "pot, cauldron (Akk. dūdu, Heb. dûd, Ug. dd)",
+          "gives": "du",
+          "match": "CV",
+          "ref": "Semitic roots file #2415",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "*diḳar-",
+          "gloss": "pot",
+          "gives": "di",
+          "match": "C",
+          "ref": "Semitic roots file #1655",
+          "ordinary": false
+        },
+        {
+          "fam": "Egyptian",
+          "word": "ḏꜣḏꜣw",
+          "gloss": "pot",
+          "gives": "d-",
+          "match": "C",
+          "ref": "Egyptian roots file #1925",
+          "ordinary": true
+        }
+      ],
+      "note": "*dūd- 'pot, cauldron' gives the whole value, in Akkadian, Hebrew and Ugaritic."
+    },
+    "057": {
+      "label": "plow / crooked implement",
+      "value": null,
+      "tier": null,
+      "kind": "picture",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "mḥrṯt /maḥraṯatu/",
+          "gloss": "ploughshare, ploughed field (Ugaritic; PS *ḥVruṯ-)",
+          "gives": "ma",
+          "match": "open",
+          "ref": "Ugaritic lexicon ug_codex_0086",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "*ḥVruṯ-",
+          "gloss": "to till, plow",
+          "gives": "V-",
+          "match": "open",
+          "ref": "Semitic roots file #1561",
+          "ordinary": false
+        },
+        {
+          "fam": "Semitic",
+          "word": "*sikk-at-",
+          "gloss": "harrowed land; ploughshare",
+          "gives": "si",
+          "match": "open",
+          "ref": "Semitic roots file #1814",
+          "ordinary": false
+        },
+        {
+          "fam": "Egyptian",
+          "word": "hb",
+          "gloss": "plough",
+          "gives": "V-",
+          "match": "open",
+          "ref": "Egyptian roots file #491",
+          "ordinary": true
+        },
+        {
+          "fam": "Egyptian",
+          "word": "ḥnn",
+          "gloss": "hoe",
+          "gives": "V-",
+          "match": "open",
+          "ref": "TLA lemma 106790 (Wb 3, 114.16)",
+          "ordinary": false
+        },
+        {
+          "fam": "Egyptian",
+          "word": "skꜣ",
+          "gloss": "to plough (U13 𓍁)",
+          "gives": "s-",
+          "match": "open",
+          "ref": "TLA lemma 146610 (Wb 4, 315)",
+          "ordinary": false
+        }
+      ],
+      "note": "Semitic *sikk-at- and Egyptian U13 𓍁 skꜣ both open with s-, alongside *maḥraṯatu and hb."
+    },
+    "058": {
+      "label": "hatched oval / shield or loom-weight",
+      "value": null,
+      "tier": null,
+      "kind": "unsure",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*mVgVn-",
+          "gloss": "shield",
+          "gives": "m-",
+          "match": "open",
+          "ref": "Semitic roots file #K0145",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "*ʾarīt-",
+          "gloss": "shield (Akk. arītu)",
+          "gives": "a",
+          "match": "open",
+          "ref": "Semitic roots file #4025",
+          "ordinary": false
+        },
+        {
+          "fam": "Egyptian",
+          "word": "jkm",
+          "gloss": "shield",
+          "gives": "V-",
+          "match": "open",
+          "ref": "TLA lemma 32550 (Wb 1, 139.13)",
+          "ordinary": true
+        }
+      ],
+      "note": "Shield or loom-weight."
+    },
+    "059": {
+      "label": "crooked staff / hook",
+      "value": null,
+      "tier": null,
+      "kind": "picture",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*ḫuṭr-",
+          "gloss": "rod, staff (Ug. ḫṭ)",
+          "gives": "ku",
+          "match": "open",
+          "ref": "Semitic roots file #3251",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "*ma/iṭ(ṭ/w)-",
+          "gloss": "staff, rod (Ug. mṭ, Heb. maṭṭeh)",
+          "gives": "ma",
+          "match": "open",
+          "ref": "Semitic roots file #1842",
+          "ordinary": false
+        },
+        {
+          "fam": "Egyptian",
+          "word": "ḥqꜣt",
+          "gloss": "crook-like scepter",
+          "gives": "V-",
+          "match": "open",
+          "ref": "TLA lemma 110380 (Wb 3, 170.2)",
+          "ordinary": true
+        },
+        {
+          "fam": "Egyptian",
+          "word": "ꜥwt",
+          "gloss": "shepherd's crook",
+          "gives": "V-",
+          "match": "open",
+          "ref": "TLA lemma 35860 (Wb 1, 170.6)",
+          "ordinary": false
+        },
+        {
+          "fam": "Egyptian",
+          "word": "mdw",
+          "gloss": "staff",
+          "gives": "m-",
+          "match": "open",
+          "ref": "TLA lemma 78130 (Wb 2, 178.1)",
+          "ordinary": false
+        }
+      ],
+      "note": "Semitic *maṭṭ- and Egyptian mdw 'staff' both begin with m."
+    },
+    "060": {
+      "label": "right-angle crook / carpenter's square",
+      "value": null,
+      "tier": null,
+      "kind": "unsure",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*waw-",
+          "gloss": "peg, hook",
+          "gives": "wa",
+          "match": "open",
+          "ref": "Semitic roots file #4430",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "*pinn-at-",
+          "gloss": "corner",
+          "gives": "pi",
+          "match": "open",
+          "ref": "Semitic roots file #4339",
+          "ordinary": false
+        }
+      ],
+      "note": ""
+    },
+    "061": {
+      "label": "zigzag / lightning bolt",
+      "value": null,
+      "tier": null,
+      "kind": "unsure",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*bariḳ-",
+          "gloss": "lightning (Ug. /baraqu/)",
+          "gives": "pa",
+          "match": "open",
+          "ref": "Semitic roots file #1627",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "*raʕd-",
+          "gloss": "thunder",
+          "gives": "ra",
+          "match": "open",
+          "ref": "Semitic roots file #3187",
+          "ordinary": false
+        },
+        {
+          "fam": "Egyptian",
+          "word": "sšd",
+          "gloss": "thunderbolt",
+          "gives": "s-",
+          "match": "open",
+          "ref": "TLA lemma 145830 (Wb 4, 300.8)",
+          "ordinary": true
+        }
+      ],
+      "note": "Only if the zigzag is lightning."
+    },
+    "062": {
+      "label": "vertical shaft with dot",
+      "value": null,
+      "tier": null,
+      "kind": "unsure",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*pelek-",
+          "gloss": "spindle (Ug. plk, Akk. pilakku)",
+          "gives": "pi",
+          "match": "open",
+          "ref": "Semitic roots file #K0248",
+          "ordinary": true
+        },
+        {
+          "fam": "Egyptian",
+          "word": "ḫsf",
+          "gloss": "spindle",
+          "gives": "k-",
+          "match": "open",
+          "ref": "TLA lemma 120780 (Wb 3, 335.4)",
+          "ordinary": true
+        }
+      ],
+      "note": "Nosch & Ulanowska 2021 and CFM 2024 (Table 7.2 p. 152, case study pp. 159–160) identify a drop spindle with top whorl, paired with CH 063 (mid-shaft whorl) and logogram CH *177."
+    },
+    "063": {
+      "label": "vertical shaft with central bulge",
+      "value": null,
+      "tier": null,
+      "kind": "unsure",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*pelek-",
+          "gloss": "spindle (Ug. plk, Akk. pilakku)",
+          "gives": "pi",
+          "match": "open",
+          "ref": "Semitic roots file #K0248",
+          "ordinary": true
+        },
+        {
+          "fam": "Egyptian",
+          "word": "ḫsf",
+          "gloss": "spindle",
+          "gives": "k-",
+          "match": "open",
+          "ref": "TLA lemma 120780 (Wb 3, 335.4)",
+          "ordinary": true
+        }
+      ],
+      "note": "A shaft with a swelling at its middle, built like a spindle with its whorl (Egyptian sign U34)."
+    },
+    "064": {
+      "label": "staff with paired central rings",
+      "value": null,
+      "tier": null,
+      "kind": "unsure",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*pelek-",
+          "gloss": "spindle (Ug. plk, Akk. pilakku)",
+          "gives": "pi",
+          "match": "open",
+          "ref": "Semitic roots file #K0248",
+          "ordinary": true
+        },
+        {
+          "fam": "Egyptian",
+          "word": "ḫsf",
+          "gloss": "spindle",
+          "gives": "k-",
+          "match": "open",
+          "ref": "TLA lemma 120780 (Wb 3, 335.4)",
+          "ordinary": true
+        }
+      ],
+      "note": "Only if a double-whorl spindle variant beside 062 and 063 in the CHIC sequence (Table 7.2 leaves referent blank)."
+    },
+    "065": {
+      "label": "vertical rod with top and bottom dots",
+      "value": null,
+      "tier": null,
+      "kind": "abstract",
+      "status": "abstract",
+      "words": [],
+      "note": "One occurrence only; vertical rod with top and bottom dots (Table 7.2 referent blank)."
+    },
+    "066": {
+      "label": "double vertical strokes (stiktogram)",
+      "value": null,
+      "tier": null,
+      "kind": "abstract",
+      "status": "abstract",
+      "words": [],
+      "note": "Reclassified as a stiktogram (punctuation, not a syllabogram) in FMV 2021."
+    },
+    "067": {
+      "label": "triple vertical strokes with bar",
+      "value": null,
+      "tier": null,
+      "kind": "abstract",
+      "status": "abstract",
+      "words": [],
+      "note": "Merged into 068 in FMV 2021 (see 068 for feather/ear-of-grain words)."
+    },
+    "068": {
+      "label": "herringbone / feathered vertical",
+      "value": null,
+      "tier": null,
+      "kind": "unsure",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*nāṣ(y)-",
+          "gloss": "feathers, plumage (Heb. nōṣā)",
+          "gives": "na",
+          "match": "open",
+          "ref": "Semitic roots file #1984",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "*šu(n)bul-at-",
+          "gloss": "ear of corn (Ug. šblt)",
+          "gives": "su",
+          "match": "open",
+          "ref": "Semitic roots file #3195",
+          "ordinary": false
+        },
+        {
+          "fam": "Egyptian",
+          "word": "šwt",
+          "gloss": "feather",
+          "gives": "s-",
+          "match": "open",
+          "ref": "TLA lemma 152830 (Wb 4, 423.10)",
+          "ordinary": true
+        }
+      ],
+      "note": "Feather or ear of grain. The value on file, *28b, is a Linear A sign number, not a sound."
+    },
+    "069": {
+      "label": "doubled zigzag band with internal marks",
+      "value": null,
+      "tier": null,
+      "kind": "unsure",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*maʾ-/*may-",
+          "gloss": "water (Ug. my, Heb. mayim)",
+          "gives": "ma",
+          "match": "open",
+          "ref": "Semitic roots file #711",
+          "ordinary": true
+        },
+        {
+          "fam": "Egyptian",
+          "word": "mw",
+          "gloss": "water",
+          "gives": "m-",
+          "match": "open",
+          "ref": "TLA lemma 69000 (Wb 2, 50.7)",
+          "ordinary": true
+        }
+      ],
+      "note": "Only if the doubled zigzag band is water/stream, matching its N35/N35A water bridge alongside 071 and 091 (Table 7.2 leaves referent blank)."
+    },
+    "070": {
+      "label": "cross with knobbed ends; bold form X",
+      "value": null,
+      "tier": null,
+      "kind": "unsure",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*taw-",
+          "gloss": "mark, sign (X-mark)",
+          "gives": "ta",
+          "match": "open",
+          "ref": "Semitic roots file #4445",
+          "ordinary": true
+        }
+      ],
+      "note": "Highest-frequency unvalued geometric sign (occ=66; clay form X with knobbed ends). Only if a mark/cross like Semitic *taw- 'mark, sign' (cf. Egyptian Z9 𓏴 psš); K4–K5 computational lead ki returned null in K5."
+    },
+    "071": {
+      "label": "triple wavy vertical lines (water)",
+      "value": null,
+      "tier": null,
+      "kind": "picture",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*maʾ-/*may-",
+          "gloss": "water (Ug. my, Heb. mayim)",
+          "gives": "ma",
+          "match": "open",
+          "ref": "Semitic roots file #711",
+          "ordinary": true
+        },
+        {
+          "fam": "Egyptian",
+          "word": "mw",
+          "gloss": "water",
+          "gives": "m-",
+          "match": "open",
+          "ref": "TLA lemma 69000 (Wb 2, 50.7)",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "nhr /naharu/",
+          "gloss": "river (Ugaritic)",
+          "gives": "na",
+          "match": "open",
+          "ref": "Ugaritic lexicon ug_hg_0332",
+          "ordinary": false
+        }
+      ],
+      "note": "The Semitic and the Egyptian word for water both begin with m. The value ma is on file for 054."
+    },
+    "072": {
+      "label": "triangle",
+      "value": null,
+      "tier": null,
+      "kind": "abstract",
+      "status": "abstract",
+      "words": [],
+      "note": "Plain equilateral triangle (Table 7.2 referent blank). Purely geometric; conical loaf (Egyptian X8 𓏙 tʾ) or mound (*tall-) would be visual guesses only."
+    },
+    "073": {
+      "label": "circle / ring",
+      "value": "ku",
+      "tier": "CANDIDATE",
+      "kind": "unsure",
+      "status": "consonant",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*kakkar-",
+          "gloss": "round loaf, disk; talent",
+          "gives": "ka",
+          "match": "C",
+          "ref": "Semitic roots file #1097",
+          "ordinary": true
+        }
+      ],
+      "note": "A plain circle. If a disc or round loaf, *kakkar- begins with k, the consonant of the lead ku. The ring words (*ḫatm-, *ḥalḳ-, Egyptian šq, dbn) do not."
+    },
+    "074": {
+      "label": "dotted circle",
+      "value": null,
+      "tier": null,
+      "kind": "unsure",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*ŝam(ŝam)-",
+          "gloss": "sun (Ug. /šapšu/)",
+          "gives": "sa",
+          "match": "open",
+          "ref": "Semitic roots file #1407",
+          "ordinary": true
+        },
+        {
+          "fam": "Egyptian",
+          "word": "rꜥ",
+          "gloss": "sun; Re",
+          "gives": "r-",
+          "match": "open",
+          "ref": "Egyptian roots file #1",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "*ʕayn-",
+          "gloss": "eye (Ug. /ʿēnu/)",
+          "gives": "a",
+          "match": "open",
+          "ref": "Semitic roots file #208",
+          "ordinary": false
+        }
+      ],
+      "note": "One impression only. A circle with a dot is how Egyptian writes rꜥ 'sun'."
+    },
+    "075": {
+      "label": "dotted circle / face-like disc",
+      "value": null,
+      "tier": null,
+      "kind": "unsure",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*ŝam(ŝam)-",
+          "gloss": "sun (Ug. /šapšu/)",
+          "gives": "sa",
+          "match": "open",
+          "ref": "Semitic roots file #1407",
+          "ordinary": true
+        },
+        {
+          "fam": "Egyptian",
+          "word": "rꜥ",
+          "gloss": "sun; Re",
+          "gives": "r-",
+          "match": "open",
+          "ref": "Egyptian roots file #1",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "*pan-",
+          "gloss": "face",
+          "gives": "pa",
+          "match": "open",
+          "ref": "Semitic roots file #144",
+          "ordinary": false
+        }
+      ],
+      "note": "Not attested in the corpus."
+    },
+    "076": {
+      "label": "arched dome outline",
+      "value": null,
+      "tier": null,
+      "kind": "abstract",
+      "status": "abstract",
+      "words": [],
+      "note": "Attested on 3 seals only (CFM 2024 p. 159; Table 7.2 referent blank). Note visual mismatch: the CHIC/Douros glyph is a solid rectangular block with a diagonal top-left stem (cf. Egyptian O39 𓊌 ḏb.t brick/ingot or Semitic *labint-), not an arched dome."
+    },
+    "077": {
+      "label": "trefoil / cluster of three circles",
+      "value": "ru",
+      "tier": "CANDIDATE",
+      "kind": "unsure",
+      "status": "fits",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*rummān-",
+          "gloss": "pomegranate (Ug. lrmn, Heb. rimmōn)",
+          "gives": "ru",
+          "match": "CV",
+          "ref": "Semitic roots file #2699",
+          "ordinary": true
+        },
+        {
+          "fam": "Egyptian",
+          "word": "jnhmn",
+          "gloss": "pomegranate (Semitic loan)",
+          "gives": "V-",
+          "match": "none",
+          "ref": "TLA lemma 27690 (Wb 1, 98.14)",
+          "ordinary": true
+        }
+      ],
+      "note": "Only if the round, dotted bodies are seeded fruit. *rummān- then gives ru; the Egyptian word is the same word, borrowed."
+    },
+    "078": {
+      "label": "looped pin / key",
+      "value": null,
+      "tier": null,
+      "kind": "unsure",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "mptḥ",
+          "gloss": "key (Ugaritic)",
+          "gives": "m-",
+          "match": "open",
+          "ref": "Ugaritic lexicon ug_dulat_0509",
+          "ordinary": true
+        }
+      ],
+      "note": ""
+    },
+    "079": {
+      "label": "stemmed cross / dagger",
+      "value": null,
+      "tier": null,
+      "kind": "unsure",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*ḥereb-",
+          "gloss": "sword, knife (Ug. /ḥarbu/)",
+          "gives": "a",
+          "match": "open",
+          "ref": "Semitic roots file #K0743",
+          "ordinary": true
+        },
+        {
+          "fam": "Egyptian",
+          "word": "bꜣgsw",
+          "gloss": "dagger",
+          "gives": "p-",
+          "match": "open",
+          "ref": "Egyptian roots file #1560",
+          "ordinary": true
+        }
+      ],
+      "note": "One impression only."
+    },
+    "080": {
+      "label": "diagonal zigzag / Z-stroke",
+      "value": null,
+      "tier": null,
+      "kind": "abstract",
+      "status": "abstract",
+      "words": [],
+      "note": "Merged into 046 in FMV 2021 (see 046)."
+    },
+    "081": {
+      "label": "radiate / starred disc",
+      "value": null,
+      "tier": null,
+      "kind": "unsure",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*ŝam(ŝam)-",
+          "gloss": "sun (Ug. /šapšu/)",
+          "gives": "sa",
+          "match": "open",
+          "ref": "Semitic roots file #1407",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "*kabkab-",
+          "gloss": "star (Ug. /kabkabu/)",
+          "gives": "ka",
+          "match": "open",
+          "ref": "Semitic roots file #2548",
+          "ordinary": false
+        },
+        {
+          "fam": "Egyptian",
+          "word": "sbꜣ",
+          "gloss": "star",
+          "gives": "s-",
+          "match": "open",
+          "ref": "TLA lemma 131180 (Wb 4, 82.7)",
+          "ordinary": true
+        },
+        {
+          "fam": "Egyptian",
+          "word": "rꜥ",
+          "gloss": "sun; Re",
+          "gives": "r-",
+          "match": "open",
+          "ref": "Egyptian roots file #1",
+          "ordinary": false
+        }
+      ],
+      "note": "One impression only."
+    },
+    "082": {
+      "label": "barred circle / horizontal oval",
+      "value": null,
+      "tier": null,
+      "kind": "unsure",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*kaʾs-",
+          "gloss": "cup (Ug. ks)",
+          "gives": "ka",
+          "match": "open",
+          "ref": "Semitic roots file #297",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "gl /gullu/",
+          "gloss": "cup (Ugaritic)",
+          "gives": "ku",
+          "match": "open",
+          "ref": "Ugaritic lexicon ug_hg_0151",
+          "ordinary": false
+        },
+        {
+          "fam": "Egyptian",
+          "word": "ꜥj",
+          "gloss": "cup; bowl",
+          "gives": "V-",
+          "match": "open",
+          "ref": "TLA lemma 34370 (Wb 1, 158.13)",
+          "ordinary": true
+        }
+      ],
+      "note": "A round bowl, open above, with a bar across (Egyptian sign W10, a wide cup). One impression only."
+    },
+    "083": {
+      "label": "double-horned / winged motif",
+      "value": null,
+      "tier": null,
+      "kind": "unsure",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*kaʾs-",
+          "gloss": "cup (Ug. ks)",
+          "gives": "ka",
+          "match": "open",
+          "ref": "Semitic roots file #297",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "gl /gullu/",
+          "gloss": "cup (Ugaritic)",
+          "gives": "ku",
+          "match": "open",
+          "ref": "Ugaritic lexicon ug_hg_0151",
+          "ordinary": false
+        },
+        {
+          "fam": "Egyptian",
+          "word": "ꜥj",
+          "gloss": "cup; bowl",
+          "gives": "V-",
+          "match": "open",
+          "ref": "TLA lemma 34370 (Wb 1, 158.13)",
+          "ordinary": true
+        }
+      ],
+      "note": "A barred bowl on a short stem; the 2021 sign list counts it as 082."
+    },
+    "084": {
+      "label": "stemmed chalice / T-cup",
+      "value": null,
+      "tier": null,
+      "kind": "picture",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*kaʾs-",
+          "gloss": "cup (Ug. ks)",
+          "gives": "ka",
+          "match": "open",
+          "ref": "Semitic roots file #297",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "gl /gullu/",
+          "gloss": "cup (Ugaritic)",
+          "gives": "ku",
+          "match": "open",
+          "ref": "Ugaritic lexicon ug_hg_0151",
+          "ordinary": false
+        }
+      ],
+      "note": "One impression only."
+    },
+    "085": {
+      "label": "A-frame / pointed tent",
+      "value": null,
+      "tier": null,
+      "kind": "unsure",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "áhl /ʾahlu/",
+          "gloss": "tent, dwelling (Ugaritic)",
+          "gives": "a",
+          "match": "open",
+          "ref": "Ugaritic lexicon ug_hg_0014",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "*ḫaym-",
+          "gloss": "tent, hut",
+          "gives": "ka",
+          "match": "open",
+          "ref": "Semitic roots file #674",
+          "ordinary": false
+        }
+      ],
+      "note": ""
+    },
+    "086": {
+      "label": "inverted-U / arched bag",
+      "value": null,
+      "tier": null,
+      "kind": "unsure",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*śaḳḳ-",
+          "gloss": "sack (Heb. śaq, Akk. saqqu)",
+          "gives": "sa",
+          "match": "open",
+          "ref": "Semitic roots file #3013",
+          "ordinary": true
+        },
+        {
+          "fam": "Egyptian",
+          "word": "ꜥrf",
+          "gloss": "bag",
+          "gives": "V-",
+          "match": "open",
+          "ref": "TLA lemma 39490 (Wb 1, 210.20)",
+          "ordinary": true
+        }
+      ],
+      "note": "Only if a bag tied at its corners. One occurrence; the 2021 sign list counts it under 068."
+    },
+    "087": {
+      "label": "looped ribbon / R-scroll",
+      "value": null,
+      "tier": null,
+      "kind": "abstract",
+      "status": "abstract",
+      "words": [],
+      "note": "Merged into 046 in FMV 2021 (Salgarella 2021 p. 161 n. 96 compares 046/087 to A 301 'nautilus')."
+    },
+    "088": {
+      "label": "curved horn / ladle",
+      "value": null,
+      "tier": null,
+      "kind": "unsure",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*ḳarn-",
+          "gloss": "horn",
+          "gives": "ka",
+          "match": "open",
+          "ref": "Semitic roots file #1959",
+          "ordinary": true
+        },
+        {
+          "fam": "Egyptian",
+          "word": "ꜥb",
+          "gloss": "horn",
+          "gives": "V-",
+          "match": "open",
+          "ref": "TLA lemma 36250 (Wb 1, 173.12)",
+          "ordinary": true
+        }
+      ],
+      "note": "One impression only."
+    },
+    "089": {
+      "label": "crossed diagonal strokes",
+      "value": null,
+      "tier": null,
+      "kind": "unsure",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*ḥereb-",
+          "gloss": "sword, knife (Ug. /ḥarbu/)",
+          "gives": "a",
+          "match": "open",
+          "ref": "Semitic roots file #K0743",
+          "ordinary": true
+        },
+        {
+          "fam": "Egyptian",
+          "word": "bꜣgsw",
+          "gloss": "dagger",
+          "gives": "p-",
+          "match": "open",
+          "ref": "Egyptian roots file #1560",
+          "ordinary": true
+        }
+      ],
+      "note": "Only if a dagger: a leaf-shaped blade and hilt crossed by a guard. Jasink (2009) took it for a form of 048; the 2021 sign list weighed that and kept them apart."
+    },
+    "090": {
+      "label": "six-pointed asterisk / star",
+      "value": null,
+      "tier": null,
+      "kind": "picture",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*kabkab-",
+          "gloss": "star (Ug. /kabkabu/)",
+          "gives": "ka",
+          "match": "open",
+          "ref": "Semitic roots file #2548",
+          "ordinary": true
+        },
+        {
+          "fam": "Egyptian",
+          "word": "sbꜣ",
+          "gloss": "star",
+          "gives": "s-",
+          "match": "open",
+          "ref": "TLA lemma 131180 (Wb 4, 82.7)",
+          "ordinary": true
+        }
+      ],
+      "note": ""
+    },
+    "091": {
+      "label": "triple-peaked zigzag / waves",
+      "value": null,
+      "tier": null,
+      "kind": "unsure",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*gal-",
+          "gloss": "wave",
+          "gives": "ka",
+          "match": "open",
+          "ref": "Semitic roots file #717",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "*maʾ-/*may-",
+          "gloss": "water (Ug. my, Heb. mayim)",
+          "gives": "ma",
+          "match": "open",
+          "ref": "Semitic roots file #711",
+          "ordinary": false
+        },
+        {
+          "fam": "Semitic",
+          "word": "*yamm-",
+          "gloss": "sea",
+          "gives": "ja",
+          "match": "open",
+          "ref": "Semitic roots file #724",
+          "ordinary": false
+        },
+        {
+          "fam": "Egyptian",
+          "word": "mw",
+          "gloss": "water",
+          "gives": "m-",
+          "match": "open",
+          "ref": "TLA lemma 69000 (Wb 2, 50.7)",
+          "ordinary": true
+        }
+      ],
+      "note": "One impression only."
+    },
+    "092": {
+      "label": "paired curled lobes on a stem",
+      "value": "ru",
+      "tier": "SPECULATIVE",
+      "kind": "unsure",
+      "status": "none",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*piraḫ-",
+          "gloss": "sprout; flower",
+          "gives": "pi",
+          "match": "none",
+          "ref": "Semitic roots file #1735",
+          "ordinary": true
+        },
+        {
+          "fam": "Egyptian",
+          "word": "wnb",
+          "gloss": "flower",
+          "gives": "w-",
+          "match": "none",
+          "ref": "Egyptian roots file #155",
+          "ordinary": true
+        }
+      ],
+      "note": "A plant with two curling tendrils or buds, or a volute ornament. No flower word begins with r. Other leads: lungs on windpipe (Egyptian F36 𓄥 zmꜣ, Semitic *riʾ-at- 'lung' shares r), or CFM 2024 Table 7.2 p. 153 & p. 160 n. 89 'lyre?' (Pre-Greek λύρα → ru) / 'scorpion?'."
+    },
+    "093": {
+      "label": "tall narrow arch",
+      "value": null,
+      "tier": null,
+      "kind": "abstract",
+      "status": "abstract",
+      "words": [],
+      "note": "Merged into 049 in FMV 2021 (see 049)."
+    },
+    "094": {
+      "label": "pointed arch with crossbars",
+      "value": "e",
+      "tier": "SPECULATIVE",
+      "kind": "unsure",
+      "status": "consonant",
+      "words": [
+        {
+          "fam": "Egyptian",
+          "word": "ꜥrrwt",
+          "gloss": "gate",
+          "gives": "V-",
+          "match": "C",
+          "ref": "Egyptian roots file #1595",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "ṯġr /ṯaġru/",
+          "gloss": "gate (Ugaritic; PS *ŝaʕar-)",
+          "gives": "ta",
+          "match": "none",
+          "ref": "Ugaritic lexicon ug_codex_0014",
+          "ordinary": true
+        },
+        {
+          "fam": "Semitic",
+          "word": "*dal-t-",
+          "gloss": "door (Ug. /daltu/)",
+          "gives": "da",
+          "match": "none",
+          "ref": "Semitic roots file #1120",
+          "ordinary": false
+        }
+      ],
+      "note": "Only if a barred gateway. Egyptian ꜥrrwt 'gate' opens with a vowel; the Semitic gate and door words do not. The 2021 sign list counts it under 037."
+    },
+    "095": {
+      "label": "hooked curl (bold form only)",
+      "value": "ra",
+      "tier": "PROBABLE",
+      "kind": "abstract",
+      "status": "abstract",
+      "words": [],
+      "note": "Lead: CFM 2024 Table 7.2 p. 153 n. 71 identifies 'man's head' in profile (cf. AB 60/ra on the Knossos ivory sceptre), where Semitic *raʾ(i)š- gives ra (Egyptian D1 𓁶 tp / ḏꜣḏꜣ do not). As an ear (*ʾuḏn- / msḏr), neither word begins with r."
+    },
+    "096": {
+      "label": "stemmed trefoil / small plant",
+      "value": null,
+      "tier": null,
+      "kind": "unsure",
+      "status": "open",
+      "words": [
+        {
+          "fam": "Semitic",
+          "word": "*baḳʷal-",
+          "gloss": "plant, vegetation",
+          "gives": "pa",
+          "match": "open",
+          "ref": "Semitic roots file #2600",
+          "ordinary": true
+        },
+        {
+          "fam": "Egyptian",
+          "word": "smw",
+          "gloss": "plant",
+          "gives": "s-",
+          "match": "open",
+          "ref": "Egyptian roots file #1037",
+          "ordinary": true
+        }
+      ],
+      "note": "One impression only."
+    }
+  },
+  "chance": {
+    "shuffles": 10000,
+    "seed": 20261201,
+    "left_out_value_first": [
+      "035",
+      "077"
+    ],
+    "ordinary_word_only": {
+      "signs": 23,
+      "begins_with_value": {
+        "observed": 4,
+        "chance_mean": 0.91,
+        "p": 0.0064
+      },
+      "shares_consonant": {
+        "observed": 7,
+        "chance_mean": 4.22,
+        "p": 0.0876
+      }
+    },
+    "ordinary_word_without_010": {
+      "signs": 22,
+      "begins_with_value": {
+        "observed": 3,
+        "chance_mean": 0.91,
+        "p": 0.0473
+      },
+      "shares_consonant": {
+        "observed": 6,
+        "chance_mean": 4.25,
+        "p": 0.2137
+      }
+    },
+    "ordinary_word_picture_only": {
+      "signs": 14,
+      "begins_with_value": {
+        "observed": 2,
+        "chance_mean": 0.56,
+        "p": 0.0992
+      },
+      "shares_consonant": {
+        "observed": 2,
+        "chance_mean": 2.98,
+        "p": 0.8783
+      }
+    },
+    "all_listed_words": {
+      "signs": 23,
+      "begins_with_value": {
+        "observed": 6,
+        "chance_mean": 1.78,
+        "p": 0.0017
+      },
+      "shares_consonant": {
+        "observed": 17,
+        "chance_mean": 7.31,
+        "p": 0.0001
+      }
+    },
+    "note": "ordinary_word_only keeps one word per lexicon and sign, the ordinary word for the thing, and is the test to read. ordinary_word_without_010 tests sensitivity to excluding 010 (whose leg iconicity is uncertain/inferred from the CHIC 001–010 block). ordinary_word_picture_only restricts the panel to signs with kind=='picture' (excluding 'unsure'). all_listed_words includes rarer words that were listed because they share the value's consonant, so its count is inflated by the choosing and proves nothing."
+  }
+}

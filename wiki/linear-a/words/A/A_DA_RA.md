@@ -65,6 +65,6 @@ di Mino; Pagan 1998; GlOS 1; DULAT; Watson 2018b
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/KN/KNZf/KNZf31\|KNZf31]] | ʾadra | the fibula, the pin (Ug. adr 'fibula', DULAT 22), first word of the second line | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/KN/KNZf/KNZf31\|KNZf31]] | ʾadra | the fibula, the pin: Ug. adr, DULAT's 'fibula' (?) at KTU 4.4:5 (DULAT 22); first word of the second line | SPECULATIVE |
 
 <!-- END kaphtor:record -->

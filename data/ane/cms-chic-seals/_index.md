@@ -4,8 +4,8 @@ title: CMS Heidelberg / DAI Arachne CHIC Seals Metadata
 desc: "Metadata index of 339 Cretan Hieroglyphic seals and sealings (268 georeferenced) harvested from the DAI iDAI.objects Arachne REST API (CMS Heidelberg), with findspot coordinates and Arachne entity URLs only (zero images redistributed)."
 tags: [data, ane, aegean, cretan-hieroglyphic, seals, cms, epigraphy]
 license: Open metadata (DAI Arachne pointers only)
-created: 2026-11-30T18:12:09Z
-updated: 2026-11-30T18:12:09Z
+created: 2026-12-01T00:34:57Z
+updated: 2026-12-01T00:34:57Z
 ---
 
 # CMS Heidelberg / DAI Arachne CHIC Seals Metadata

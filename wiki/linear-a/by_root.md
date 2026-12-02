@@ -5,7 +5,7 @@ desc: "Lexicon entries grouped by a consonantal browse key of their root."
 tags: ["linear-a", "ledger"]
 kind: "ledger"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-02T11:48:21Z
 ---
 
 # By root
@@ -358,7 +358,6 @@ Entries grouped by a consonantal key of their `root` field. The key is lossy: it
 | ʔnšpsʔnš | ʾ-n-š (PS \*(ʾi-)nVš-) | [[wiki/linear-a/words/E/E_NA_SI\|E-NA-SI]] |
 | ʔp | ʾ-p | [[wiki/linear-a/words/A/A_PI\|A-PI]] |
 | ʔrn | ʾ-r-n | [[wiki/linear-a/words/A/A_RE_NE\|A-RE-NE]] |
-| ʔrnṣdnbkybytrʔšrwmʔy | ʾ-r-n · ṣ-d-n · b-k-y · b-y-t · r-ʾ-š · r-w-m · ʾ-y | [[wiki/linear-a/words/A/A_RE_NE_SI_DI_star301_PI_KE_PA_JA_TA_RI_SE_TE_RI_MU_A_JA_KU\|A-RE-NE-SI-DI-\*301-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU]] |
 | ʔrr | ʾArura | [[wiki/linear-a/words/A/A_RU_RA\|A-RU-RA]] |
 | ʔrwdnnsmtcprnthhltsmtcprwtsn | ʾArwad (non-Semitic per Noth, HALOT 85; Semitic per Watson 2001, 111) | [[wiki/linear-a/words/A/A_RA_U_DA\|A-RA-U-DA]] |
 | ʔry | ʾ-r-y; ʾArāyu | [[wiki/linear-a/words/A/A_RA_JU\|A-RA-JU]], [[wiki/linear-a/words/A/A_RI_NI_TA\|A-RI-NI-TA]] |

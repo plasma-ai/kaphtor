@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/Z
 desc: "Words whose first sign begins with Z."
 created: 2026-10-24T16:17:50Z
-updated: 2026-11-20T14:16:48Z
+updated: 2026-12-02T12:57:44Z
 ---
 
 # wiki/linear-a/words/Z
@@ -23,7 +23,7 @@ updated: 2026-11-20T14:16:48Z
 
 [[wiki/linear-a/words/Z/ZU|ZU]]: ṯūm: garlic (logographic abbreviation). Lexicon, CANDIDATE (tier 2).
 
-[[wiki/linear-a/words/Z/ZU_DI|ZU_DI]]: ṯudī: breast; the first member of ZU-DI SI-KA ṯudī-šiqā 'Breast-Who-Gives-Drink'. Lexicon, PROBABLE (tier 3).
+[[wiki/linear-a/words/Z/ZU_DI|ZU_DI]]: ṯudī: breast; first member of ZU-DI SI-KA ṯudī-šiqā 'Breast of Libation'. Lexicon, PROBABLE (tier 3).
 
 [[wiki/linear-a/words/Z/ZU_DI_RA|ZU_DI_RA]]: ṯudira: waitress, girl (Ug. ṯdr, a Hurro-Hittite loan from šiduri). Lexicon, CANDIDATE (tier 2).
 

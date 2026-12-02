@@ -703,6 +703,14 @@ def cretan_hieroglyphic(folder: Path) -> dict[str, str]:
         else:
             fmv_text = str(fmv or "")
 
+        ik2 = s.get("functional_role_ik2") or {}
+        ik2_role = ik2.get("predicted_role")
+        ik2_str = (
+            f"{ik2_role} (P_logo={ik2['p_logogram_lb_calibrated']:.3f}, {ik2.get('confidence', '')})"
+            if ik2_role and ik2.get("p_logogram_lb_calibrated") is not None
+            else (str(ik2_role) if ik2_role else "")
+        )
+
         rec_rows = [
             [name, esc(val)]
             for name, val in (
@@ -715,6 +723,7 @@ def cretan_hieroglyphic(folder: Path) -> dict[str, str]:
                 ("CHIC reference", s.get("chic_reference")),
                 ("FMV 2021 status", fmv_text),
                 ("Ferrara 2024 status", s.get("ferrara_2024_status")),
+                ("Functional role (CH-IK2)", ik2_str),
                 ("Proposed value (tiered)", val_str),
             )
             if val
@@ -802,6 +811,51 @@ def cretan_hieroglyphic(folder: Path) -> dict[str, str]:
                 ])
             body += ["## Phaistos Disc comparanda", ""] + table(
                 ["PD sign", "Name", "Confidence", "Source", "Basis"], pd_rows
+            ) + [""]
+
+        ah_overlaps = s.get("anatolian_hieroglyphic_overlaps") or []
+        if ah_overlaps:
+            ah_rows = []
+            for ov in ah_overlaps:
+                tid = str(ov.get("target_sign") or "")
+                ah_link = link(f"wiki/anatolian/signs/{tid}", esc(tid)) if tid else ""
+                vals = ", ".join((ov.get("target_logograms") or []) + (ov.get("target_syllabic_values") or []))
+                vm = ov.get("visual_metrics") or {}
+                sa = ov.get("structural_audit") or {}
+                rc = ov.get("rivals_and_controls") or {}
+                vlm_s = (
+                    f"Rank {vm['blinded_vlm_rank']} ({vm.get('blinded_vlm_verdict', '')})"
+                    if vm.get("blinded_vlm_rank")
+                    else str(vm.get("blinded_vlm_verdict") or "")
+                )
+                ah_rows.append([
+                    ah_link,
+                    esc(vals or tid),
+                    esc(ov.get("epistemic_tier") or ""),
+                    esc(", ".join(ov.get("overlap_axes") or [])),
+                    esc(vlm_s),
+                    str(sa.get("bonus_scriba_seal_hits", 0)),
+                    esc(rc.get("adjudication_rationale") or ""),
+                ])
+            body += ["## Anatolian Hieroglyphic comparanda & overlaps", ""] + table(
+                ["AH sign", "Values", "Tier", "Axes", "Blinded VLM", "Seal hits", "Adjudication & controls"], ah_rows
+            ) + [""]
+
+        ah_sch = s.get("scholarly_anatolian_hieroglyphic_comparanda") or []
+        if ah_sch:
+            sch_rows = []
+            for sc_row in ah_sch:
+                tid = str(sc_row.get("target_sign") or "")
+                ah_link = link(f"wiki/anatolian/signs/{tid}", esc(tid)) if tid else ""
+                sch_rows.append([
+                    ah_link,
+                    esc(sc_row.get("relationship_type") or ""),
+                    esc(sc_row.get("scholarly_standing") or ""),
+                    esc(sc_row.get("source_label") or ""),
+                    esc(sc_row.get("notes") or ""),
+                ])
+            body += ["## Scholarly Anatolian Hieroglyphic citations", ""] + table(
+                ["AH sign", "Relationship", "Standing", "Source", "Notes"], sch_rows
             ) + [""]
 
         attested = sorted(inscr_by_sign.get(num3, []), key=lambda r: natural(r["id"]))

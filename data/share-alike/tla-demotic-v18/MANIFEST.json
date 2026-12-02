@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "corpus_id": "tla-demotic-v18",
+  "license": "CC BY-SA 4.0",
+  "policy": {
+    "merge_into_linear_a": false,
+    "promotion_allowed": false,
+    "scope": "Thesaurus Linguae Aegyptiae, Demotic sentences, corpus v18, premium (CC BY-SA 4.0): 13,383 Demotic sentences and derived 5,683-lemma index. Isolated in data/share-alike/ per CC BY-SA 4.0; never merged into Linear A data."
+  },
+  "records": 19066,
+  "summary": {
+    "sentences": 13383,
+    "unique_lemmas": 5683,
+    "hf_commit": "c02baaaddaf0e2b6b9d128874df23c655eedfe7c",
+    "archival_urn": "urn:nbn:de:kobv:b4-opus4-53998"
+  },
+  "files": {
+    "sentences.jsonl": {
+      "sha256": "787e9ce8b5005a056f4579723ccffeaa5db1ed0bd7f42b7e5d5ec34d6867a63f",
+      "bytes": 7284199,
+      "records": 13383
+    },
+    "lemmas.jsonl": {
+      "sha256": "dca65b5d11067c9bfd1be37343630680b9aea94f46537357a550fc62dc9eed9b",
+      "bytes": 800875,
+      "records": 5683
+    }
+  },
+  "works": {
+    "TLA Demotic v18 (2024)": "Tonio Sebastian Richter & Daniel A. Werning (BBAW), Hans-Werner Fischer-Elfert & Peter Dils (SAW Leipzig), Thesaurus Linguae Aegyptiae, Demotic sentences, corpus v18, premium, v1.1, 2024, https://huggingface.co/datasets/thesaurus-linguae-aegyptiae/tla-demotic-v18-premium (urn:nbn:de:kobv:b4-opus4-53998), CC BY-SA 4.0."
+  }
+}

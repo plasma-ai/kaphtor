@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import re
 import struct
 from pathlib import Path
 
@@ -13,8 +14,15 @@ from tools.paths import ANE_DATA, REPO, NotInCheckout
 
 SIGNARY_DIR = ANE_DATA / "anatolian-hieroglyphs"
 SIGNARY_PATH = SIGNARY_DIR / "signary.json"
+TERMS_PATH = SIGNARY_DIR / "anatolian_syllabogram_hittite_terms.json"
 MANIFEST_PATH = SIGNARY_DIR / "MANIFEST.json"
 FONT_PATH = REPO / "assets/fonts/NotoSansAnatolianHieroglyphs-Regular.ttf"
+
+FORBIDDEN_T5_RE = re.compile(
+    r"\b(?:CHD|HED|HEG|EDHIL|CLL|HWHT)\b|Puhvel|Kloekhorst|Weeks\s+1985|Hoffner\s+1967|"
+    r"Cuneiform\s+Luvian\s+Lexicon|\banat:|\bluw_root:|\{\s*'|/Users/|Thera-Knossos-Minos-Paper",
+    re.IGNORECASE,
+)
 
 
 def _ttf_anatolian_codepoints(path: Path) -> set[int]:
@@ -54,6 +62,19 @@ def test_signary_completeness_and_manifest_pin():
     assert manifest["records"] == 583
     assert manifest["files"]["signary.json"]["sha256"] == hashlib.sha256(raw).hexdigest()
     assert len(raw) < (1 << 20), "signary.json exceeds 1 MB LFS boundary without LFS rule"
+
+    terms_raw = TERMS_PATH.read_bytes()
+    terms_payload = json.loads(terms_raw.decode("utf-8"))
+    assert len(terms_payload["signs"]) == 583
+    assert manifest["files"]["anatolian_syllabogram_hittite_terms.json"]["sha256"] == hashlib.sha256(terms_raw).hexdigest()
+    assert len(terms_raw) < (1 << 20), "anatolian_syllabogram_hittite_terms.json exceeds 1 MB LFS boundary"
+    assert terms_payload["policy"]["merge_into_linear_a"] is False
+    assert terms_payload["policy"]["promotion_allowed"] is False
+
+    # T5 copyright & hygiene firewall across both Anatolian JSON payloads
+    for fname, blob in [("signary.json", raw), ("anatolian_syllabogram_hittite_terms.json", terms_raw)]:
+        m = FORBIDDEN_T5_RE.search(blob.decode("utf-8"))
+        assert m is None, f"T5 firewall violation in {fname}: {m.group(0)!r}"
 
     cps = [s["codepoint_int"] for s in signs]
     assert cps == list(range(0x14400, 0x14647))

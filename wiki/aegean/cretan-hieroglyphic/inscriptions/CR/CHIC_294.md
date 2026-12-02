@@ -9,7 +9,7 @@ site: "Crete (provenance unknown)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-01T22:12:38Z
 ---
 
 # CHIC_294 — Four-sided prism #294
@@ -32,7 +32,7 @@ updated: 2026-11-30T18:47:11Z
 | Material | Stéatite blanche |
 | Site | Crete (provenance unknown) |
 | Site code | CR |
-| Museum | HM 8915 |
+| Museum | NMA 8915 |
 | CMS reference | CMS V, Suppl. 1B, 337 |
 | Edition / page ref | CMS •, Suppl. •, •. |
 | Transcription confidence | MEDIUM |

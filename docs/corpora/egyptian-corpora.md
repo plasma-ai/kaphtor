@@ -1,10 +1,10 @@
 ---
 name: docs/corpora/egyptian-corpora
 title: Egyptian Text Corpora
-desc: Acquisition routes, file formats and gaps for the Egyptian texts layer, built on the open ORAEC/TLA corpus, with the texts that name Keftiu or the Levant.
+desc: Acquisition routes, file formats and gaps for all 14 open Egyptian and Coptic corpora in kaphtor (Waves 1–3), including ORAEC/TLA Earlier/Late Egyptian and Demotic, UD_Egyptian-PC, Kilani 2019 group writing, SAE Leipzig glossary, DRAT, Amarna cuneiform-vocalized Egyptian, Coptic Lexicon v1.2, Wiktionary IPA, Unikemet 18.0.0, JSesh, and HPDB hieratic.
 tags: [corpora, docs]
 created: 2026-10-22T18:14:10Z
-updated: 2026-11-16T19:36:33Z
+updated: 2026-12-01T18:00:00Z
 ---
 
 # Egyptian Text Corpora
@@ -23,8 +23,46 @@ This repository ships only the sets under `data/`; each folder's index lists the
 | `egyptian_sentences.jsonl` (not in this repository: 103 MB, waits for LFS or a release asset) | 101,796 sentences | same |
 | `data/ane/pnm-v6/` | 60,488 name attestations plus linked people, spellings, titles, dossiers, inscriptions, and sources | PNM v6, Zenodo DOI 10.5281/zenodo.15806808 |
 | `data/ane/prosopographia-memphitica/` | 2,409 New Kingdom Memphite persons, 1,574 name rows | ProM, release 2024-11-15, Zenodo DOI 10.5281/zenodo.3856410 |
-| `data/share-alike/tla-v18-names/` | 9,186 proper-name tokens, 1,644 lemmas | TLA Original Earlier Egyptian sentences, corpus v18 |
+| `data/share-alike/tla-v18-names/` | 9,186 proper-name tokens, 1,644 lemmas | TLA Original Earlier Egyptian sentences, corpus v18 (CC BY-SA 4.0) |
+| `data/share-alike/tla-late-egyptian-v19/` | 3,606 sentences, 3,030 aggregated lemmas | TLA Late Egyptian sentences, corpus v19, premium (CC BY-SA 4.0) |
+| `data/share-alike/tla-demotic-v18/` | 13,383 sentences, 5,683 aggregated lemmas | TLA Demotic sentences, corpus v18, premium (CC BY-SA 4.0) |
+| `data/share-alike/coptic-lexicon/` | 11,283 vocalized Coptic lexical entries (2,177 joined to ORAEC/TLA IDs) | Comprehensive Coptic Lexicon v1.2, KELLIA / BBAW / DDGLC, Refubium DOI 10.17169/refubium-27566 (CC BY-SA 4.0) |
+| `data/ane/oraec-coptic-etymologies/` | 2,177 CDO ↔ ORAEC/TLA Earlier Egyptian & Demotic lemma links | ORAEC `coptic_etymologies` (CC0 1.0) |
+| `data/ane/egyptian-hieroglyphs/` | 5,067 Unicode 18.0.0 Egyptian hieroglyphs (`U+13000–U+143FF`) with descriptions, classifier roles, and 4,218 Gardiner phonetic values | Unicode UAX #57 `Unikemet-18.0.0.txt` (Unicode License v3 / CC BY 4.0 compilation) |
+| `data/ane/jsesh-sign-descriptions/` | 6,800 Egyptian hieroglyph descriptions, phonetic/ideographic values, visual tags, and variant links | Serge Rosmorduc, JSesh `signs_description.xml` (CC BY 4.0) |
+| `data/ane/hieratic-palaeography/` | 2,065 Möller hieratic sign items and 937 Möller–Gardiner–Unicode–JSesh–IFAO–TSL concordance rows (zero images) | University of Tsukuba Hieratische Paläographie DB (CC BY 4.0) |
+| `data/ane/egyptology-databases/` | 209 catalogued digital Egyptological databases and datasets | Ilin-Tomich & Konrad 2024, Zenodo DOI 10.5281/zenodo.10691757 (CC0 1.0) |
+| `data/ane/drat-ritual-alchemical/` | 1,362 ritual, medical-magical, and alchemical recipes across 440 Hieratic/Demotic/Coptic/Greek manuscripts | Dufault 2022 DRAT v1, Zenodo DOI 10.5281/zenodo.5967736 (CC BY 4.0) |
+| `data/ane/kilani-group-writing/` | 101 dated group-writing vocalized attestations (56 with Semitic cognates, 101 with Coptic), 63 syllabic groups, 125 word-index entries | Kilani 2019, *Vocalisation in Group Writing*, LingAeg StudMon 20, DOI 10.37011/studmon.20 (CC BY 4.0) |
+| `data/share-alike/ud-egyptian-pc/` | 3,764 sentences, 42,926 tokens, 1,730 multiword tokens (with compound TLA IDs & hieroglyphs), 2,093 Earlier Egyptian lemmas (Pyramid & Coffin Texts) | Universal Dependencies `UD_Egyptian-PC` commit `1d3ac884` (CC BY-SA 4.0) |
+| `data/share-alike/sae-egyptian-glossary/` | 178 medical, botanical, mineral, and metrological glossary articles (95 Erman–Grapow Wb, 5 MedWb, 8 Brugsch Wb, 15 TLA IDs) | SAW Leipzig *Science in Ancient Egypt* (CC BY-SA 4.0) |
+| `data/share-alike/amarna-cuneiform-egyptian/` | 16 deduplicated `egy-020`-tagged Amarna cuneiform-vocalized Egyptian tokens + 1,552 line-indexed tokens of EA 014 (`P271097`) gift inventory | Derived from ORACC `aemw/amarna` & `aemw/myamarna` in `data/share-alike/oracc-levant/` (CC BY-SA 3.0) |
+| `data/share-alike/wiktionary-egyptian/` | 5,459 English-glossed Ancient Egyptian entries (4,321 with dated Old/Middle/Late Egyptian IPA vocalizations; secondary heuristic layer) | English Wiktionary via Kaikki.org / Wiktextract (CC BY-SA 4.0) |
 | `data/ane/gauthier-dng/` | 7,443 entries of Gauthier's *Dictionnaire des noms géographiques* t. 1–6, a page finder | archive.org scans, OCR text layer |
+
+Query the open Egyptian signaries, hieratic concordances, group-writing vocalizations, Late Egyptian, Demotic, Earlier Egyptian treebank, SAE medical/botanical glossary, DRAT ritual catalog, Amarna cuneiform-vocalized Egyptian, Coptic lexicon, Wiktionary vocalization layer, and cross-stage etymology bridge locally, or consult the live TLA v20 Text+ LexFCS SRU endpoint one bounded query at a time:
+
+```bash
+python3 tools/ane/query_egyptian_open.py stats
+python3 tools/ane/query_egyptian_open.py sign N35
+python3 tools/ane/query_egyptian_open.py jsesh A1
+python3 tools/ane/query_egyptian_open.py hieratic A26
+python3 tools/ane/query_egyptian_open.py kilani jkn
+python3 tools/ane/query_egyptian_open.py kilani --groups bU
+python3 tools/ane/query_egyptian_open.py drat --language Hieratic
+python3 tools/ane/query_egyptian_open.py ud pr
+python3 tools/ane/query_egyptian_open.py sae kft
+python3 tools/ane/query_egyptian_open.py amarna wr
+python3 tools/ane/query_egyptian_open.py wiktionary gp --ipa-only
+python3 tools/ane/query_egyptian_open.py databases "Thot Sign List"
+python3 tools/ane/query_egyptian_open.py coptic house
+python3 tools/ane/query_egyptian_open.py late pr
+python3 tools/ane/query_egyptian_open.py demotic pr
+python3 tools/ane/query_egyptian_open.py etym 854495
+python3 tools/ane/query_tla_lexfcs.py --lemma pr --limit 10
+```
+
+**Withheld Egyptian lexica (not shipped in kaphtor):** compilations lacking clear open redistribution licenses—such as Vygus (2018) / PharaLex, Aegyptus font tables, iClassifier project exports, AKU-PAL bulk JSON, Coptic WordNet, ThotBank, Ramses-derived models, and SITH Karnak toponym scrapes—remain local-only research caches and never enter `data/`.
 
 The name layers are described in `proper-name-and-place-authorities.md`.
 

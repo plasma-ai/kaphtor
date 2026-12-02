@@ -90,12 +90,12 @@ di Mino; Karetsou, Godart and Olivier 1985; Thomas 2020; Hutton and Marzouk 2012
 | [[wiki/linear-a/inscriptions/IO/IOZa/IOZa2\|IOZa2]] | ʾatainawaya | I make myself a dwelling | CONFIRMED |
 | [[wiki/linear-a/inscriptions/IO/IOZa/IOZa3\|IOZa3]] | ʾata-inawaya | I make myself a dwelling | CONFIRMED |
 | [[wiki/linear-a/inscriptions/IO/IOZa/IOZa7\|IOZa7]] | ʾata-inawaya | I make myself a dwelling | CONFIRMED |
-| [[wiki/linear-a/inscriptions/KO/KOZa/KOZa1\|KOZa1]] | ʾata-inawaya | I make myself a dwelling | CONFIRMED |
+| [[wiki/linear-a/inscriptions/KO/KOZa/KOZa1\|KOZa1]] | ʾatainawaya | I make myself a dwelling | CONFIRMED |
 | [[wiki/linear-a/inscriptions/PK/PKZa/PKZa12\|PKZa12]] | ʾata-inawaya | I make myself a dwelling | CONFIRMED |
 | [[wiki/linear-a/inscriptions/SY/SYZa/SYZa1\|SYZa1]] | ʾata-inawaya | I make myself a dwelling | CONFIRMED |
-| [[wiki/linear-a/inscriptions/SY/SYZa/SYZa2\|SYZa2]] | ʾata-inawaya | I make myself a dwelling | CONFIRMED |
+| [[wiki/linear-a/inscriptions/SY/SYZa/SYZa2\|SYZa2]] | ʾatainawaya | I make myself a dwelling | CONFIRMED |
 | [[wiki/linear-a/inscriptions/SY/SYZa/SYZa4\|SYZa4]] | ʾata-inawaya | I make myself a dwelling | CONFIRMED |
 | [[wiki/linear-a/inscriptions/SY/SYZa/SYZa8\|SYZa8]] | ʾata-inawaya | I make myself a dwelling | CONFIRMED |
-| [[wiki/linear-a/inscriptions/TL/TLZa/TLZa1\|TLZa1]] | ʾata-inawaya | I make myself a dwelling | CONFIRMED |
+| [[wiki/linear-a/inscriptions/TL/TLZa/TLZa1\|TLZa1]] | ʾatainawaya | I make myself a dwelling | CONFIRMED |
 
 <!-- END kaphtor:record -->

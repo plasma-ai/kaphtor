@@ -9,7 +9,7 @@ site: "other"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T19:15:18Z
+updated: 2026-12-01T22:12:38Z
 ---
 
 # SY_Hf_001 — SY Hf 01
@@ -26,7 +26,7 @@ updated: 2026-11-30T19:15:18Z
 |---|---|
 | ID | SY_Hf_001 |
 | Common name | SY Hf 01 |
-| Object type | Lame (MM  IIB context; A. Lebessi, P. Muhly, J.-P. Olivier, "An Inscription in t |
+| Object type | Lame (MM IIB context; A. Lebessi, P. Muhly, J.-P. Olivier, "An Inscription in t |
 | Category / layer | post_chic |
 | Site code | SY |
 | Transcription confidence | medium |

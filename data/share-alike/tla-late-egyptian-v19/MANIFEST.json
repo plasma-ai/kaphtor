@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "corpus_id": "tla-late-egyptian-v19",
+  "license": "CC BY-SA 4.0",
+  "policy": {
+    "merge_into_linear_a": false,
+    "promotion_allowed": false,
+    "scope": "Thesaurus Linguae Aegyptiae, Late Egyptian sentences, corpus v19, premium (CC BY-SA 4.0): 3,606 Late Egyptian sentences and derived 3,030-lemma index. Isolated in data/share-alike/ per CC BY-SA 4.0; never merged into Linear A data."
+  },
+  "records": 6636,
+  "summary": {
+    "sentences": 3606,
+    "unique_lemmas": 3030,
+    "hf_commit": "8af85941783ba575d5a8985c80c688f948c50040",
+    "archival_urn": "urn:nbn:de:kobv:b4-opus4-53989"
+  },
+  "files": {
+    "sentences.jsonl": {
+      "sha256": "dfded75c7d34bc1f2f12e18af6936394dc0c5cadacd1229dc28d46751d6389df",
+      "bytes": 1904138,
+      "records": 3606
+    },
+    "lemmas.jsonl": {
+      "sha256": "683be343fd82a798f7e1b5d25c6b1eb97068761e49f3ef73c5a53ed5cce9d0cd",
+      "bytes": 650276,
+      "records": 3030
+    }
+  },
+  "works": {
+    "TLA Late Egyptian v19 (2025)": "Tonio Sebastian Richter & Daniel A. Werning (BBAW), Hans-Werner Fischer-Elfert & Peter Dils (SAW Leipzig), Thesaurus Linguae Aegyptiae, Late Egyptian sentences, corpus v19, premium, v1.0, 2025, https://huggingface.co/datasets/thesaurus-linguae-aegyptiae/tla-late_egyptian-v19-premium (urn:nbn:de:kobv:b4-opus4-53989), CC BY-SA 4.0."
+  }
+}

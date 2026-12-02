@@ -4,8 +4,8 @@ title: LuwianSiteAtlas (Western Anatolian Bronze Age Sites)
 desc: "Georeferenced catalogue of 483 Middle and Late Bronze Age Western Anatolian archaeological sites across 25 Turkish provinces from LuwianSiteAtlas (Zenodo 10.5281/zenodo.17128262), with coordinates, bibliography, and GeoNames/Luwian Studies URLs; CC BY 4.0."
 tags: [data, ane, anatolian, luwian, geography, archaeology]
 license: CC BY 4.0
-created: 2026-11-30T18:12:09Z
-updated: 2026-11-30T18:12:09Z
+created: 2026-12-01T00:34:57Z
+updated: 2026-12-01T00:34:57Z
 ---
 
 # LuwianSiteAtlas (Western Anatolian Bronze Age Sites)

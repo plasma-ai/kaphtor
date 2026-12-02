@@ -65,6 +65,6 @@ di Mino; DULAT
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/KN/KNZf/KNZf31\|KNZf31]] | taḫsaz | she remembers: 3fs prefix of √ḫ-s-s 'to remember', the Ugaritic prefix form tḫss (DULAT 405), ḫ unwritten as a syllable coda | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/KN/KNZf/KNZf31\|KNZf31]] | taḫsaz | she remembers: 3fs prefix of √ḫ-s-s 'to remember', the Ugaritic prefix form in w tḫss ảṯrt ndrh 'and Athirat remembered his vow' (KTU 1.15 III 25; DULAT 405), ḫ unwritten as a syllable coda | SPECULATIVE |
 
 <!-- END kaphtor:record -->
