@@ -9,7 +9,7 @@ site: "Ziros"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-03T00:51:40Z
 ---
 
 # CHIC_193 — Round stamp seal #193
@@ -47,6 +47,21 @@ updated: 2026-11-30T18:47:11Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_016|CH_016]] (bird in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (handled vessel / pot).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 2 (CANDIDATE) |
+| Focus sequence | α: 016-019-056 |
+| Words | KI-SA-DU |
+| Notes | 100%-Expanded-14 three-syllable green jasper round stamp seal from Ziros matching a well-attested Bronze Age Ugaritic guild title / PN. |
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/KI_SA_DU\|KI-SA-DU]] | `016-019-056` | Tier 2 (CANDIDATE) | textile-craft/miller guild member or personal name (CHIC_193 seal) |
 
 ## Source
 

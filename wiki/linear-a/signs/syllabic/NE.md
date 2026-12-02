@@ -37,6 +37,15 @@ updated: 2026-12-02T11:48:21Z
 
 - DA-KU-SE-NE (Gordon: Hurrian PN)
 
+## Logographic value
+
+| Field | Value |
+|---|---|
+| Reading | nēder |
+| Meaning | vow |
+| Confidence | CONFIRMED |
+| Root | n-d-r |
+
 ## Lexicon words written with this sign
 
 | Word | Reading | Confidence |

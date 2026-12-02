@@ -131,7 +131,7 @@
         "AA46": "Frontal spiky face — compared to AB80 ma (Timm 2004; Montecchi et al. 2024, 277, 280)",
         "AA04": "Compared to PD 23 / AB06 na (Col 1 #4 and Col 2 #9; Flouda 2015, 51)",
         "AA35": "Compared to PD 35 (PLANE TREE / AB04 te) — Col 3 #14",
-        "AA36": "Compared to PD 36 (VINE / AB30 ni?) or PD 35 — Col 2 #12"
+        "AA36": "Compared to PD 36 (VINE / AB30 ni? — open; downgraded to #54 jointly under PD 40=ni?) or PD 35 — Col 2 #12"
       },
       "significance": "Bronze votive double axe (HM X2416) whose 15 signs are cast in relief: carved in negative into one half of a two-part stone mould after its vertical decorative grooves (Flouda 2015, 50). Excavated in the same Arkalochori cave hoard as Linear A gold/silver miniature double axes AR Zf 1 (MFA 58.1009) and AR Zf 2 (HM X-A626), both reading I-DA-MA-TE. Shares clear sign shapes with the Phaistos Disc (esp. AA01=PD02 and AA02=PD19), with 3 column-top overdots.",
       "scholarly_debate": "Whether the axe script belongs to CH, to the PD script, or to a distinct but related system. Duhoux: 'cognate to the Phaestos disc's writing but basically distinct'. Marinatos dated to Neopalatial; others contemporary with PD.",
@@ -167,7 +167,8 @@
       },
       "museum": "HM X2416",
       "dimensions": "24.1 cm length; inscribed zone 65.83-66.55 x 22.55 mm",
-      "layout": "One face above shaft-hole; 3 parallel vertical columns (6 + 6 + 3 = 15 signs), read top-to-bottom, left-to-right; 1 overdot above the top sign of each column (confirmed by 2010 HM microscopic conservation, Flouda 2015, 51)."
+      "layout": "One face above shaft-hole; 3 parallel vertical columns (6 + 6 + 3 = 15 signs), read top-to-bottom, left-to-right; 1 overdot above the top sign of each column (confirmed by 2010 HM microscopic conservation, Flouda 2015, 51).",
+      "pd_hoard_control_note": "Hoard-mates AR Zf 1-2 (I-DA-MA-TE, part of 4/4 cross-regional I-X <-> X directionality) support treating AA01=PD02 as prothetic i- or a [HEAD] determinative; on the Phaistos Disc this snaps consensus PD 12 = qe (#5/48 post-02 LLO L1=0.414) alongside CH 047 = ka (#7/48 L1=0.542, Adopted PMI +0.41 4/4) and cuts PD 02+08 L1 vs LA I by -52.6%. Discourse control: HM X2416 (3x AA01=PD 02 + mirrored AA02 Col 1 #2 <-> Col 3 #15 ring-frame) and MM IIB Phaistos PH 6 (TTR=0.800, 2x A-RI refrain) are the only two Cretan structural twins to PD's internal anaphoric/refrain geometry (all spiral Linear A objects KN Zf 13, KN Zc 6-7 have TTR=1.000, 0 refrains). Cross-corpus Linear A and Semitic audit (56 QE tokens; Tropper UG §§89.4-5, pp. 835-836; §41.221.3-4, pp. 220-221): Semitic lacks a uvular /q/ affix (LA QE resolves as radical -q or accounting +QE; KN Za 17 left-broken ]-JA-QE ·; THE Zg 16 sole non-ledger residual; KTU 4.63 equates Ug. qlʿ = RS Akk. KUŠ kà-ba-bu). Testing Tropper-k (12=ka) yields exploratory Tier 1 triple (27=qa?, 40=ni?, 18=u?) (+0.706 vs N=5,000 random -5.932; ceiling unchanged, [13]-[01] flat plateau) with explicit Ugaritic falsifiers: qrsů (< Hitt. kurša- loanword, 0x CUC, KTU 4.705:4,8), tdnt=0, dnk=0, klk=0 (vs klklk KTU 2.88 I:11), tʿdt (< /w-ʿ-d/, 5/5 KTU 1.2 I royal-envoy formula), and PD 18 L1=1.091 (PD 18=je? falsified; PD 40=ni? beats open PD 36=ni? #2 vs #54)."
     },
     {
       "id": "CHIC_001",

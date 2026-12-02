@@ -31,7 +31,7 @@ The datasets and tools work independently of the proposed decipherment.
 built from this repository, where every word, name and Semitic root opens with its cognates, citations, and commentary.
 Design by [Maxim Kuznetsov](https://github.com/mkuznetsov_plasma) and
 [Vittorio Retrivi](https://github.com/vretrivi_plasma). Programmatic read-only access—18 REST endpoints at
-`api.linear-a.ai/v1`, an MCP server at `mcp.linear-a.ai/mcp`, and live probabilistic kernel endpoints—is documented in
+`api.linear-a.ai/v1`, an MCP server at `mcp.linear-a.ai/mcp`, and live probabilistic language-ID endpoints—is documented in
 [docs/lexicon-api.md](docs/lexicon-api.md). The plugin that connects Claude and ChatGPT to that server is
 [linear-a-plugin](https://github.com/plasma-ai/linear-a-plugin)
 ([docs/lexicon-plugin.md](docs/lexicon-plugin.md)).
@@ -143,7 +143,7 @@ signs are counted apart: 3 resolved (`J`, `E`, `F`) and 11 proposed. The probabi
 below never reads these 37 proposed sign values and scores Linear A strictly on agreed Linear B values.
 
 Linear A has no deductive proof kernel. Instead, [`models/language-id-kernel/`](#probabilistic-language-identification)
-ships a deterministic, zero-LLM twelve-kernel probabilistic suite (`Kernels A–L`) that runs end-to-end from a fresh clone
+ships a deterministic, zero-LLM twelve-test probabilistic suite (`Tests A–L`) that runs end-to-end from a fresh clone
 under strict Linear B values, Linear B Greek calibration gates, consonant-grid and concept-label permutation nulls,
 Corazza–Ferrara (2021) fraction arithmetic, and backward-projection corruption stress-tests.
 Counts, distributions, arithmetic and reproducibility are checked mechanically, while individual segmentations, sound
@@ -221,15 +221,15 @@ the data from another folder.
 
 ## Probabilistic Language Identification
 
-Using strict Linear B sign values alone, zero LLMs, and zero project-lexicon inputs, the twelve-kernel suite
+Using strict Linear B sign values alone, zero LLMs, and zero project-lexicon inputs, the twelve-test suite
 (`models/language-id-kernel/`) establishes consonant-specific phonetic and grammatical matches to Semitic across
 pre-linguistic channels: standalone arithmetic/vessel/grain anchors at a **~794,000 : 1 Bayes Factor** (`ΔLL = +13.58`,
 `Z_perm = +7.37`, `p = 0.00010`, 0/10,000 consonant-grid permutations—holding across all eight leave-one-out
 ablations, after dropping the three trade-loan suspects at `~1,860 : 1`, and on pure arithmetic `KU-RO`/`KI-RO` alone
 at `p = 0.00640`), blind accounting-only discovery from Corazza–Ferrara (2021) fractions (`KU-RO` #1 with `9` exact
 sums; accounting triad ranks Semitic #1 at `Z = +2.86, p = 0.01280`, modest `ΔLL = +0.551` on 3 shared `K–R` words),
-backward-projection stress-testing (`8/8` Kernel D and `7/7` Kernel J leave-one-series-out drops pass `p_perm <= 0.05`;
-`99.67%` Semitic rank-1 win rate at 20% random consonant-series corruption on Kernel D),
+backward-projection stress-testing (`8/8` Test D and `7/7` Test J leave-one-series-out drops pass `p_perm <= 0.05`;
+`99.67%` Semitic rank-1 win rate at 20% random consonant-series corruption on Test D),
 commodity ligature acrophony (`Z_perm = +5.53`, `p = 0.00010`), Palaikastro dialectal sound-law coherence (`5/5` minimal
 pairs, `p = 0.00010`), and an automated size-locked (`K = 300`) Biblical Hebrew liturgical match on `IO Za 2`
 (`Z = +2.91` to `+3.05`, `p = 0.027`–`0.032`). The same anchor, accounting, morphology, and ligature instruments first
@@ -243,9 +243,9 @@ The repository ships two complementary, zero-LLM, deterministic frameworks:
   [2026-11-24 findings](models/language-id-kernel/results-significance-2026-11-24.md),
   [adversarial vetting guide](models/language-id-kernel/ferrara-vetting-guide.md),
   [2026-11-23 baseline report](models/language-id-kernel/results-significance-2026-11-23.md),
-  [per-kernel specs](models/language-id-kernel/kernels/_index.md),
+  [per-test specs](models/language-id-kernel/kernels/_index.md),
   [reference](models/language-id-kernel/reference.md),
-  [replication guide](models/language-id-kernel/replication-guide.md)): self-contained twelve-kernel suite (`Kernels A–L`)
+  [replication guide](models/language-id-kernel/replication-guide.md)): self-contained twelve-test suite (`Tests A–L`)
   under strict Linear B sign values with consonant-grid and concept-label permutation nulls, backward-projection
   stress-tests, and known-language calibration gates:
   - **A (Word-Shape LID)** & **B (Unsupervised Kober Trios):** rank Semitic first across 505 undamaged Linear A types
@@ -291,18 +291,18 @@ The repository ships two complementary, zero-LLM, deterministic frameworks:
     Salgarella (2020) alongside Valério & Ferrara (2020) and Ferrara, Montecchi & Valério (2022) on CH↔LA continuity:
     on Salgarella & Castellan's independent SigLA word segmentation (`sigla_db.json`, `686` words / `495` types),
     Semitic is the sole pass (`M = +35.12, Z_M = +2.66, p_M = 0.00200`; all 6 rivals `0.172–1.000`); across all 12
-    single-series drops on Kernel I, `10/12` pass `p_M <= 0.05` (`drop T` is the #1 deepest collapse at `p_M = 0.26547`;
-    dropping `Q+Z` strengthens Kernel I to `M = +44.33, p_M = 0.00200`); `8/8` Kernel D and `7/7` Kernel J L1SO drops
-    pass `p_perm <= 0.05` (Kernel J `p_concept` `2/7`; `drop K` leaves `n = 1` in J vs `n = 3` in D and `M = +47.30` in
-    I); under 20% / 30% random consonant-series corruption, Kernel D Semitic holds `99.67%` / `95.67%` rank-1 (`90%` /
-    `80%` `p_perm <= 0.05`) and lexicon-free Kernel I holds `86%` / `70%` rank-1; and Stage L4 explicitly logs
-    calibrated nulls (Kernels A/B `Z_perm < 0`, CH→LA pictographic acrophony `3/20, p ≈ 0.31`, and live Linear B
+    single-series drops on Test I, `10/12` pass `p_M <= 0.05` (`drop T` is the #1 deepest collapse at `p_M = 0.26547`;
+    dropping `Q+Z` strengthens Test I to `M = +44.33, p_M = 0.00200`); `8/8` Test D and `7/7` Test J L1SO drops
+    pass `p_perm <= 0.05` (Test J `p_concept` `2/7`; `drop K` leaves `n = 1` in J vs `n = 3` in D and `M = +47.30` in
+    I); under 20% / 30% random consonant-series corruption, Test D Semitic holds `99.67%` / `95.67%` rank-1 (`90%` /
+    `80%` `p_perm <= 0.05`) and lexicon-free Test I holds `86%` / `70%` rank-1; and Stage L4 explicitly logs
+    calibrated nulls (Tests A/B `Z_perm < 0`, CH→LA pictographic acrophony `3/20, p ≈ 0.31`, and live Linear B
     single-sign open-dictionary ligature saturation `p = 0.39521`).
 - **Shoresh (`tools/core/root_match.py`, `shoresh_cv.py`, `shoresh_kernel_bridge.py`):** the per-word root matcher
   used by the skill, upgraded with fast O(1) exact-match retrieval, vocalized CV distance and Bayesian marginal
-  log-likelihood (`ΔLL`, Amendment A24), and Kober-cluster / Kernel C–D domain tagging (Amendment A25).
+  log-likelihood (`ΔLL`, Amendment A24), and Kober-cluster / Test C–D domain tagging (Amendment A25).
 - **`models/cypro-minoan-kernel/`** ([executive summary](models/cypro-minoan-kernel/README.md)): strictly Linear A-isolated
-  (T3), T5-compliant six-kernel Cypro-Minoan suite (`CM-G` subcorpus continuity, `CM-E` 3-regime `013`/`008` *IG XV 1*
+  (T3), T5-compliant six-test Cypro-Minoan suite (`CM-G` subcorpus continuity, `CM-E` 3-regime `013`/`008` *IG XV 1*
   Amathus Eteocypriot alignment, `CM-O` glide/bare-vowel laws, `CM-B` position-preserving stem-extension productivity,
   `CM-I` 7-family bound-affix exclusion & 8-way size-matched Amathus EC discriminative morphology calibrated on *IG XV 1*
   Cypriot Syllabic Greek, and `CM-H` clay-ball roster onomastics & acrophony) running directly on shipped `kaphtor` datasets.
@@ -351,7 +351,7 @@ python3 models/language-id-kernel/kaphtor_kernel.py calibrate --n-perm 10000
     Anatolian/Hurrian/Hattic (CC BY 4.0); ORACC Akkadian/Sumerian and ePSD2 Sumerian lexicon (CC0 1.0); and
     Pylos/Knossos Linear B tokens (CC BY-NC-SA 4.0, non-commercial)
 - `docs/`: the repository's rules and methods, and the corpus guides, starting with [docs/anatomy.md](docs/anatomy.md)
-- `models/`: replicable probabilistic and statistical models, starting with [models/language-id-kernel/_index.md](models/language-id-kernel/_index.md) and [models/cypro-minoan-kernel/_index.md](models/cypro-minoan-kernel/_index.md)
+- `models/`: replicable probabilistic and statistical models, starting with [models/language-id-test/_index.md](models/language-id-kernel/_index.md) and [models/cypro-minoan-test/_index.md](models/cypro-minoan-kernel/_index.md)
 - `assets/`: Noto Sans fonts for the Aegean scripts (OFL 1.1) and the README banner
 - `tools/`: the Python package (`import tools`) behind the `kaphtor` command, described in
   [tools/README.md](tools/README.md)

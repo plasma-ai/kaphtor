@@ -88,6 +88,6 @@ CR Zf 1. See the lexicon entry. One witness.
 
 ### Co-occurring lexicon words
 
-Readings from the lexicon as it stands: [[wiki/linear-a/words/A/A_MA_WA_SI|A-MA-WA-SI]] ʿAmma-wāṣiʾ, [[wiki/linear-a/words/I/I_JA|I-JA]] ʾiya, [[wiki/linear-a/words/Q/QA_KI_SE_NU_TI|QA-KI-SE-NU-TI]] Kaki-šenni-ti.
+Readings from the lexicon as it stands: [[wiki/linear-a/words/A/A_MA_WA_SI|A-MA-WA-SI]] ʿAmma-wāṣiʾ, [[wiki/linear-a/words/I/I_JA|I-JA]] ʾiya, [[wiki/linear-a/words/Q/QA_KI_SE_NU_TI|QA-KI-SE-NU-TI]] Kakki-šenuti.
 
 <!-- END kaphtor:record -->

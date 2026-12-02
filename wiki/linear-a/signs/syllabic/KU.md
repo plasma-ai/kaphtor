@@ -45,6 +45,15 @@ updated: 2026-12-02T11:48:21Z
 - KU-PA₃-NU = Kubānu (Gordon 1966: Gupanu)
 - KU-DO-NI (Gordon PN)
 
+## Logographic value
+
+| Field | Value |
+|---|---|
+| Reading | kull |
+| Meaning | all, total |
+| Confidence | CONFIRMED |
+| Root | k-l-l |
+
 ### Note
 
 No CH ancestor—Linear A innovation, possibly from MM flying bird motif (Ferrara et al. 2022)

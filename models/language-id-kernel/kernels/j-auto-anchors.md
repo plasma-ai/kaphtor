@@ -1,13 +1,13 @@
 ---
 name: models/language-id-kernel/kernels/j-auto-anchors
-title: "Kernel J: Zero-Curation Automated Dictionary Audit"
+title: "Test J: Zero-Curation Automated Dictionary Audit"
 desc: "Audits pre-linguistic anchors with zero hand-picked synsets over shipped open JSONL lexica (including CC0 ePSD2 Sumerian) under dual phonetic and semantic nulls."
 tags: [linear-a, kernel-j, anchors, zero-curation, primary]
 created: 2026-11-23T19:35:00Z
 updated: 2026-11-25T15:15:00Z
 ---
 
-# Kernel J: Zero-Curation Automated Dictionary Audit
+# Test J: Zero-Curation Automated Dictionary Audit
 
 [[models/language-id-kernel/kernels/_index|..]]
 
@@ -18,7 +18,7 @@ updated: 2026-11-25T15:15:00Z
 - **Script:** `models/language-id-kernel/auto_anchors_j.py`
 - **Unit Test:** `models/language-id-kernel/tests/test_auto_anchors_j.py`
 - **Run Ledgers:** `runs/auto-anchors-j-standalone-2026-11-25.json` (`B = 10,000`, incl. deduplicated & expanded pre-linguistic tiers), `runs/auto-anchors-j-standalone-2026-11-23.json`, `runs/auto-anchors-j-2026-11-23.json`
-- **Channel Classification:** **Primary anti-curation-bias audit** of [[models/language-id-kernel/kernels/d-anchors|Kernel D]]
+- **Channel Classification:** **Primary anti-curation-bias audit** of [[models/language-id-kernel/kernels/d-anchors|Test D]]
 - **Command:** `uv run --no-sync python models/language-id-kernel/auto_anchors_j.py --cap 40 --n-perm 10000 --seed 20261125`
 
 ## 2. Method & Statistic
@@ -36,7 +36,7 @@ Every language must pass **two orthogonal nulls simultaneously**:
 - **Linear A `LA_DEDUP_7` (deduplicated baseline):** drops `PO-TO-KU-RO` so `KU-RO` is never double-counted.
 - **Linear A `LA_DEDUP_9` (Tier 1a — purest 100% strict `signs-a5-proposed.json` inventory):** adds `PA-TA-QE` (`HT 31 *402-VS` vessel drawing) and **`DA-RO-PA` (`HT 38 *403-VS` vessel drawing, untranslated blind inclusion absent from the project lexicon)**—zero `PA₃` doublet folding, zero `PA-RA` header inference, zero `MA+RU` monogram.
 - **Linear A `LA_DEDUP_12` (Tier 2a — full `HT 31` + `HT 38` literal vessel drawings, sensitivity tier):** adds `HT 31`'s three literal vessel drawings (`QA-PA₃`, `KA-RO-PA₃`, `SU-PA₃-RA`) by folding GORILA doublet `AB 56` (`PA₃ → PA`, kept opaque in `signs-a5-proposed.json` §15 ruling 3 and Tier 1).
-- **Linear A `LA_DEDUP_11` & `LA_DEDUP_14` (extended sensitivity tiers):** add Kernel D's `PA-RA` (`HT 128a` tablet heading above `GRA` entries—header inference rather than direct ligature) and the `MA+RU` (`A558`/`LANA`) wool monogram (distinct from the `HT 117a` syllabic personal name `MA-RU`); `LA_DEDUP_14` additionally folds `PA₃` on the three `HT 31` vessels.
+- **Linear A `LA_DEDUP_11` & `LA_DEDUP_14` (extended sensitivity tiers):** add Test D's `PA-RA` (`HT 128a` tablet heading above `GRA` entries—header inference rather than direct ligature) and the `MA+RU` (`A558`/`LANA`) wool monogram (distinct from the `HT 117a` syllabic personal name `MA-RU`); `LA_DEDUP_14` additionally folds `PA₃` on the three `HT 31` vessels.
 - **Linear A `LA_DROPK_5` (`K`-series-free subset of `LA_DEDUP_11`):** `SU-PU`, `PA-TA-QE`, `DA-RO-PA`, `PA-RA`, `MA+RU`—tests consonant-grid `p_perm` survival without `K`-series signs (`p_concept` is underpowered at `n = 5` / `60` perms).
 - **Linear B Calibration (`LB_ANCHORS` `n = 6` & `LB_ANCHORS_EXT9` `n = 9`):** `TO-SO`, `O-PE-RO`, `TI-RI-PO`, `A-PI-PO-RE-WE`, `PA-KA-NA`, `SI-TO`, extended with `DI-PA` (`BOWL`), `WO-NO` (`WINE`), and `E-RA-WO` (`OIL`).
 - **Shipped lexica:**

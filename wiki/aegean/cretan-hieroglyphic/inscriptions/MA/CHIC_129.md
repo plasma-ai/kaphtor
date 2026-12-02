@@ -9,7 +9,7 @@ site: "Malia, Quartier Mu"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-03T00:51:40Z
 ---
 
 # CHIC_129 — Clay pellet #129
@@ -48,6 +48,12 @@ updated: 2026-11-30T18:47:11Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_040|CH_040]] (ship), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms).
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_MI_TA_TI\|A-MI\*-TA\*/TI\*]] | `042-040-049` | Tier 1 (SPECULATIVE) | handmaid (of the goddess) or cubit/measure (Malia Quartier Mu CHIC_129; matches LA ZA 10b A-MI-TA) |
 
 ## Source
 

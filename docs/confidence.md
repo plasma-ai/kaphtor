@@ -44,7 +44,7 @@ Four tests decide a reading's tier. They are judgments recorded on the reading's
 Tests 1 and 4 assume a Semitic language: they rank readings within that hypothesis and do not test it. The tests of
 the hypothesis itself are `shoresh-preregistration.md` (Amendments A1–A23, plus code addenda A24–A25 in
 `tools/core/shoresh_cv.py` and `tools/core/shoresh_kernel_bridge.py`) and the deterministic, zero-LLM
-twelve-kernel probabilistic suite (Kernels A–L) in `models/language-id-kernel/` (`preregistration-draft.md`,
+twelve-test probabilistic suite (Tests A–L) in `models/language-id-kernel/` (`preregistration-draft.md`,
 `kernel-specs.md`, `reference.md` and `replication-guide.md`), which runs under strict Linear B sign values alone and supersedes the
 earlier standalone pre-registrations preserved in git history (`paradigm-b`, `meaning-shuffle`, `protocol-c` and
 `d7-structural`).

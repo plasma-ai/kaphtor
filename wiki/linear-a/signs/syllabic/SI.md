@@ -38,6 +38,15 @@ updated: 2026-12-02T11:48:21Z
 - U-NA-KA-NA-SI (CANDIDATE: √k-n-s gathering)
 - The Linear B value, confirmed in Linear A by more than one contextual test (Davis 2026b, 18, Table 1.3, after Duhoux 1989)
 
+## Logographic value
+
+| Field | Value |
+|---|---|
+| Reading | šay |
+| Meaning | tribute, gift |
+| Confidence | CANDIDATE |
+| Root | š-y |
+
 ### Note
 
 No CH ancestor—Linear A innovation, possibly from MM scorpion motif (Ferrara et al. 2022)

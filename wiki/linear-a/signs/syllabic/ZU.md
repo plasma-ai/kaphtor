@@ -56,6 +56,15 @@ Evidence: ṯ 15/21, n and m 16/21; A-ZU-RA yields a root under every rival. ṯ
 - KU-ZU-NI = Kuṯinu (HT 13, HT 85a), the Ugaritic personal name kṯn, syll. ku-ši-nu (DULAT 467)
 - ZU-JU-PU₂ = ṯulpu 'flute(-player)' (HT 25a), sign for sign PS \*ṯulp-, Ugaritic ṯlb (DULAT 892), Akk. ša šulpi (CAD Š/3 257)
 
+## Logographic value
+
+| Field | Value |
+|---|---|
+| Reading | ṯūm |
+| Meaning | garlic |
+| Confidence | CANDIDATE |
+| Root | ṯ-w-m |
+
 ## Lexicon words written with this sign
 
 | Word | Reading | Confidence |

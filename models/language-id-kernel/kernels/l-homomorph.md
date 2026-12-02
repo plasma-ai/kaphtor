@@ -1,13 +1,13 @@
 ---
 name: models/language-id-kernel/kernels/l-homomorph
-title: "Kernel L: Backward-Projection Stress-Testing & Honest Negative Controls"
+title: "Test L: Backward-Projection Stress-Testing & Honest Negative Controls"
 desc: "Operationalizes Steele & Meißner (2017) and Salgarella (2020) backward-projection caution alongside Valério & Ferrara (2020), Ferrara, Montecchi & Valério (2022), and Ottaviano et al. (2026) via homomorph-core ablations, L1SO jackknives, corruption curves, and calibrated negative controls."
 tags: [linear-a, kernel-l, backward-projection, stress-test, negative-controls]
 created: 2026-11-24T00:00:00Z
 updated: 2026-11-25T15:47:00Z
 ---
 
-# Kernel L: Backward-Projection Stress-Testing & Honest Negative Controls
+# Test L: Backward-Projection Stress-Testing & Honest Negative Controls
 
 [[models/language-id-kernel/kernels/_index|..]]
 
@@ -19,17 +19,17 @@ updated: 2026-11-25T15:47:00Z
 - **Unit Test:** `models/language-id-kernel/tests/test_homomorph_l.py`
 - **Run Ledger:** `runs/kernels-kl-2026-11-24.json` (`kernel_l`)
 - **Primary References:** Steele & Meißner (2017) and Salgarella (2020) *(Linear B→Linear A backward-projection caution)*; Valério & Ferrara (2020, *WSR* 11), Ferrara, Montecchi & Valério (2022, *Pasiphae* 16: 81–109), and Ottaviano, Kelley, Cartolano & Ferrara (2026, *Curr. Anthr.* 67.4: 663–689) *(CH↔LA script continuity and code-separation boundaries)*.
-- **Channel Classification:** **Adversarial robustness & negative-control harness** auditing Kernels D, F, I, and J against backward-projection error.
+- **Channel Classification:** **Adversarial robustness & negative-control harness** auditing Tests D, F, I, and J against backward-projection error.
 - **Command:** `uv run --no-sync python models/language-id-kernel/homomorph_l.py --stage all --n-perm 1000 --trials 300`
 
 ## 2. Method & Four Audit Stages
 
-Rather than treating Linear B→Linear A homomorph sign values as infallible, Kernel L explicitly tests whether `kaphtor`'s primary signals survive realistic palaeographic uncertainty and publishes calibrated failure boundaries alongside positive results:
+Rather than treating Linear B→Linear A homomorph sign values as infallible, Test L explicitly tests whether `kaphtor`'s primary signals survive realistic palaeographic uncertainty and publishes calibrated failure boundaries alongside positive results:
 
-1. **Stage L1 (Homomorph-Core, Full 12-Series Ablation & SigLA Word-Division Invariance on Kernel I):** Re-runs lexicon-free [[models/language-id-kernel/kernels/i-morphology|Kernel I]] (`omission` mode, `B = 500`) after removing contested Linear B consonant series (`Q+Z`; `Q+Z+W+J`), runs a complete **12-series single-drop ablation** across every consonant series (`D, J, K, M, N, P, Q, R, S, T, W, Z`), verifies invariance on Salgarella & Castellan's independent SigLA word segmentation (`data/linear-a/sigla_db.json`), and censuses Steele & Meißner's (2017) 11-sign Aegean–Cypriot homomorph core.
-2. **Stage L2 (Leave-One-Consonant-Series-Out Jackknife on Kernels D & J):** Systematically drops every consonant series present in the anchor sets one at a time across [[models/language-id-kernel/kernels/d-anchors|Kernel D]] (`8` active series) and [[models/language-id-kernel/kernels/j-auto-anchors|Kernel J]] (`7` active series) to verify that no single consonant assignment carries the lexical signal.
-3. **Stage L3 (Steele–Meißner Backward-Projection Corruption Curve on Kernels D & I):** Monte Carlo simulation randomly replacing a fraction $\varepsilon \in \{0.0, 0.1, 0.2, 0.3, 0.4, 0.5\}$ of all 12 Linear B consonant-series assignments (vowels intact), measuring Kernel D rank-1 win rates (`300` trials/`ε`), Kernel D permutation-significance survival (`p_perm <= 0.05` over `100` trials × `200` inner perms), and lexicon-free Kernel I morphology rank-1 win rates and mean margins (`100` trials/`ε`).
-4. **Stage L4 (Honest Negative Controls & Code-Separation Boundaries):** Explicitly logs three calibrated null or saturation results alongside the positive channels: (a) macro-typological vowel inventories (Kernels A & B: `Z_perm < 0`), (b) the pre-registered Cretan Hieroglyphic→Linear A pictographic acrophony null (`3/20, p ≈ 0.31`), and (c) a live single-sign open-dictionary ligature saturation test demonstrating that even Linear B fails Greek calibration under open-dictionary single-sign matching.
+1. **Stage L1 (Homomorph-Core, Full 12-Series Ablation & SigLA Word-Division Invariance on Test I):** Re-runs lexicon-free [[models/language-id-kernel/kernels/i-morphology|Test I]] (`omission` mode, `B = 500`) after removing contested Linear B consonant series (`Q+Z`; `Q+Z+W+J`), runs a complete **12-series single-drop ablation** across every consonant series (`D, J, K, M, N, P, Q, R, S, T, W, Z`), verifies invariance on Salgarella & Castellan's independent SigLA word segmentation (`data/linear-a/sigla_db.json`), and censuses Steele & Meißner's (2017) 11-sign Aegean–Cypriot homomorph core.
+2. **Stage L2 (Leave-One-Consonant-Series-Out Jackknife on Tests D & J):** Systematically drops every consonant series present in the anchor sets one at a time across [[models/language-id-kernel/kernels/d-anchors|Test D]] (`8` active series) and [[models/language-id-kernel/kernels/j-auto-anchors|Test J]] (`7` active series) to verify that no single consonant assignment carries the lexical signal.
+3. **Stage L3 (Steele–Meißner Backward-Projection Corruption Curve on Tests D & I):** Monte Carlo simulation randomly replacing a fraction $\varepsilon \in \{0.0, 0.1, 0.2, 0.3, 0.4, 0.5\}$ of all 12 Linear B consonant-series assignments (vowels intact), measuring Test D rank-1 win rates (`300` trials/`ε`), Test D permutation-significance survival (`p_perm <= 0.05` over `100` trials × `200` inner perms), and lexicon-free Test I morphology rank-1 win rates and mean margins (`100` trials/`ε`).
+4. **Stage L4 (Honest Negative Controls & Code-Separation Boundaries):** Explicitly logs three calibrated null or saturation results alongside the positive channels: (a) macro-typological vowel inventories (Tests A & B: `Z_perm < 0`), (b) the pre-registered Cretan Hieroglyphic→Linear A pictographic acrophony null (`3/20, p ≈ 0.31`), and (c) a live single-sign open-dictionary ligature saturation test demonstrating that even Linear B fails Greek calibration under open-dictionary single-sign matching.
 
 ## 3. Data Called Upon
 
@@ -37,7 +37,7 @@ Calls the exact shipped corpora and modules of `anchors_d.py`, `auto_anchors_j.p
 
 ## 4. Verified Results (`runs/kernels-kl-2026-11-24.json` → `kernel_l`, `seed = 20261124`)
 
-### Stage L1 — Contested-Series Drops, Full 12-Series Ablation & SigLA Invariance (Kernel I, `B = 500`)
+### Stage L1 — Contested-Series Drops, Full 12-Series Ablation & SigLA Invariance (Test I, `B = 500`)
 
 | Subset | Dropped / Source | Tokens / Types | Winner | Semitic Margin `M` | `Z_M` | `p_M` |
 | --- | --- | --- | --- | ---: | ---: | ---: |
@@ -54,10 +54,10 @@ Across **all 12 single-series drops**, **`10 / 12`** pass both `p_M <= 0.05` and
 
 ### Stage L2 — Leave-One-Consonant-Series-Out Jackknife (`B = 1,000`)
 
-- **Kernel D L1SO:** **`8 / 8` pass** (`winner = semitic`, `p_perm <= 0.05` across every consonant series removed; dropping `K` leaves `n_anchors = 3`, `Z = +3.98, p = 0.001`).
-- **Kernel J L1SO (`FULL_8`):** **`7 / 7` pass on consonant-grid `p_perm <= 0.05`** (`0.001–0.037`, `winner = semitic` across all 7 series). Under the stricter dual-null `p_concept <= 0.05`, **`2 / 7`** pass (`D` and `T`, both `p_concept = 0.01111`; `N, P, R, S` relax to `0.067–0.289`), and dropping `K` removes 7 of 8 `FULL_8` anchors, leaving only `n_anchors = 1` (`SU-PU`, `p_concept = null`—complemented by Kernel D `drop K` `p = 0.001`, Kernel I `drop K` `M = +47.30, p_M = 0.00399`, and the `2026-11-25` [[models/language-id-kernel/kernels/j-auto-anchors|Kernel J]] `K`-free tier `LA_DROPK_5`, which passes consonant-grid `p_perm = 0.01640`, `p_concept = 0.217` underpowered at `n = 5`).
+- **Test D L1SO:** **`8 / 8` pass** (`winner = semitic`, `p_perm <= 0.05` across every consonant series removed; dropping `K` leaves `n_anchors = 3`, `Z = +3.98, p = 0.001`).
+- **Test J L1SO (`FULL_8`):** **`7 / 7` pass on consonant-grid `p_perm <= 0.05`** (`0.001–0.037`, `winner = semitic` across all 7 series). Under the stricter dual-null `p_concept <= 0.05`, **`2 / 7`** pass (`D` and `T`, both `p_concept = 0.01111`; `N, P, R, S` relax to `0.067–0.289`), and dropping `K` removes 7 of 8 `FULL_8` anchors, leaving only `n_anchors = 1` (`SU-PU`, `p_concept = null`—complemented by Test D `drop K` `p = 0.001`, Test I `drop K` `M = +47.30, p_M = 0.00399`, and the `2026-11-25` [[models/language-id-kernel/kernels/j-auto-anchors|Test J]] `K`-free tier `LA_DROPK_5`, which passes consonant-grid `p_perm = 0.01640`, `p_concept = 0.217` underpowered at `n = 5`).
 
-### Stage L3 — Steele–Meißner Random Corruption Curve on Kernels D & I (`300` / `100` trials/`ε`)
+### Stage L3 — Steele–Meißner Random Corruption Curve on Tests D & I (`300` / `100` trials/`ε`)
 
 *(Note: `ε = 0.0` runs `trials = 1` deterministic baseline; corruption perturbs consonant series only—with replacement, keeping vowels intact.)*
 
@@ -72,10 +72,10 @@ Across **all 12 single-series drops**, **`10 / 12`** pass both `p_M <= 0.05` and
 
 ### Stage L4 — Honest Negative Controls & Code-Separation Boundaries
 
-1. **Macro-typology (`Kernels A & B`, logged prior run):** `/a, i, u/` token frequency (`~81%`) yields `Z_perm < 0` (see [[models/language-id-kernel/kernels/a-word-shape|Kernel A]] and [[models/language-id-kernel/kernels/b-kober-trios|Kernel B]]); consistent with Semitic but non-diagnostic alone.
+1. **Macro-typology (`Tests A & B`, logged prior run):** `/a, i, u/` token frequency (`~81%`) yields `Z_perm < 0` (see [[models/language-id-kernel/kernels/a-word-shape|Test A]] and [[models/language-id-kernel/kernels/b-kober-trios|Test B]]); consistent with Semitic but non-diagnostic alone.
 2. **Cretan Hieroglyphic→Linear A pictographic acrophony (logged prior run):** Pre-registered test yields **`3/20`** matches (`p ≈ 0.31`, null)—aligning with Valério & Ferrara (2020) and Ottaviano et al. (2026) against naive phonocentric derivation.
-3. **Single-sign open-dictionary ligature saturation (computed live):** Live calibration run (`B = 500`) confirms **Linear B fails its own Greek calibration gate** (`Z = +0.503, p = 0.39521`), proving that a ~60-sign syllabary saturates under single-sign open-dictionary matching and keeping [[models/language-id-kernel/kernels/f-acrophony|Kernel F]] strictly auxiliary.
+3. **Single-sign open-dictionary ligature saturation (computed live):** Live calibration run (`B = 500`) confirms **Linear B fails its own Greek calibration gate** (`Z = +0.503, p = 0.39521`), proving that a ~60-sign syllabary saturates under single-sign open-dictionary matching and keeping [[models/language-id-kernel/kernels/f-acrophony|Test F]] strictly auxiliary.
 
 ## 5. What It Proves & Honest Limits
 
-Kernel L shows that `kaphtor`'s lexical and morphological signals do **not** depend on assuming 100% fidelity of Linear B→Linear A homomorphs: Kernels D, I, and J survive contested-series removal (`Q, Z, W, J`), every leave-one-series-out consonant-grid jackknife (`8/8` D, `7/7` J on `p_perm <= 0.05`, with Kernel J's stricter `p_concept <= 0.05` holding on `2/7` and `drop K` leaving `n = 1`), and 20%–30% random consonant-series corruption on Kernel D (`99.67%` / `95.67%` rank-1 win rates). At the same time, Stage L1 honestly logs that the 11-sign Aegean–Cypriot homomorph core alone yields too few Linear A word types (`30` tokens, `< 20` types) to test bound-affix morphology, and Stage L4 draws an explicit empirical line separating multi-syllable anchors and bound morphology from under-constrained single-sign acrophony.
+Test L shows that `kaphtor`'s lexical and morphological signals do **not** depend on assuming 100% fidelity of Linear B→Linear A homomorphs: Tests D, I, and J survive contested-series removal (`Q, Z, W, J`), every leave-one-series-out consonant-grid jackknife (`8/8` D, `7/7` J on `p_perm <= 0.05`, with Test J's stricter `p_concept <= 0.05` holding on `2/7` and `drop K` leaving `n = 1`), and 20%–30% random consonant-series corruption on Test D (`99.67%` / `95.67%` rank-1 win rates). At the same time, Stage L1 honestly logs that the 11-sign Aegean–Cypriot homomorph core alone yields too few Linear A word types (`30` tokens, `< 20` types) to test bound-affix morphology, and Stage L4 draws an explicit empirical line separating multi-syllable anchors and bound morphology from under-constrained single-sign acrophony.

@@ -40,6 +40,19 @@ updated: 2026-10-24T16:17:50Z
 - KA-U-ZU-NI, KU-ZU-NI (Gordon 1966 §163: ka-u-do-ni, ku-do-ni, after Brice's edition)
 - The Linear B value, confirmed in Linear A by one contextual test (Davis 2026b, 18, Table 1.3, after Duhoux 1989)
 
+## Logographic value
+
+| Field | Value |
+|---|---|
+| Reading | \*nikuleon |
+| Meaning | figs (FIC commodity ideogram) |
+| Confidence | CONFIRMED |
+| Root | substrate—Athenaeus 3.76e νικύλεον 'fig' (Cretan); acrophonic /ni/ |
+
+### Logographic note
+
+Commodity identity CONFIRMED on four lines—LB ideogram continuity (su-za = σῦκον descriptor, KN F 841; Fs ration series HORD+NI+OLE+VIN), acrophony (\*nikuleon exact; honey candidates predict NU/NO), small-fraction food-measure metrology (20 NI+fraction co-occurrences), botanical pictograph (AB30 fig leaf/plant). Not nūb(at) 'honey' (a bee→honey metonymy): no Northwest Semitic inscription supports the metonymy. Two pathways reconcile NI/FIC with a Minoan Semitic hypothesis (where inherited Semitic 'fig' is \*tiʾn-at-): (1) an Aegean substrate botanical loanword (\*nikul-, cf. Hermonax's Cretan gloss νικύλεον) into Minoan Semitic, parallel to Pre-Greek flora loans in Greek (σῦκον/τῦκον, κυπάρισσος, μίνθη) and Sumerian commodity loans in Akkadian; or (2) script-layer inheritance from an earlier Cretan acrophonic stratum, matching Linear B's own retention of AB30 as both NI and FIC despite Greek sūkon. Either way, NI/FIC belongs to local Aegean botanical or script vocabulary rather than core Semitic morphology or accounting terms (KU-RO, KI-RO).
+
 ## Lexicon words written with this sign
 
 | Word | Reading | Confidence |

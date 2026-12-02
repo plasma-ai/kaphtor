@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/J
 desc: "Words whose first sign begins with J."
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-02T11:48:21Z
+updated: 2026-12-02T15:15:54Z
 ---
 
 # wiki/linear-a/words/J
@@ -73,7 +73,7 @@ updated: 2026-12-02T11:48:21Z
 
 [[wiki/linear-a/words/J/JA_SA_SA_RA_MA_NA|JA_SA_SA_RA_MA_NA]]: yaššaram=na: in righteousness indeed. Lexicon, CANDIDATE (tier 2).
 
-[[wiki/linear-a/words/J/JA_SA_SA_RA_ME|JA_SA_SA_RA_ME]]: yaššaram: in righteousness (adverbial accusative in -am of √y-š-r; also 'righteously'). Polysemic layer: masculine divine name Yasharam (Akk. Mīšarum, Phoen. Misor). Lexicon, CONFIRMED (tier 4).
+[[wiki/linear-a/words/J/JA_SA_SA_RA_ME|JA_SA_SA_RA_ME]]: yaššaram: in righteousness (adverbial accusative in -am of √y-š-r; also 'righteously'). Lexicon, CONFIRMED (tier 4).
 
 [[wiki/linear-a/words/J/JA_SA_SA_broken_end|JA_SA_SA_broken_end]]: Unread (unread): no role; 1 occurrence(s).
 

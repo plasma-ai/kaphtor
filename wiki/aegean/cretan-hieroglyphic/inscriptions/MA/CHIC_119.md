@@ -9,7 +9,7 @@ site: "Malia, Palais"
 period: "MM III"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-03T00:51:40Z
 ---
 
 # CHIC_119 — Tablet #119
@@ -49,6 +49,12 @@ updated: 2026-11-30T18:47:11Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_050|CH_050]] (upright arrow / spear), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (handled vessel / pot), [[wiki/aegean/cretan-hieroglyphic/signs/CH_073|CH_073]] (circle / ring), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_013|CH_013]] (bull/calf head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_035|CH_035]] (open rectilinear spiral / meander), [[wiki/aegean/cretan-hieroglyphic/signs/CH_068|CH_068]] (herringbone / feathered vertical), [[wiki/aegean/cretan-hieroglyphic/signs/CH_009|CH_009]] (mitten), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross).
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/KU_TA_TI_RE\|KU-TA\*/TI\*-RE]] | `073-049-013` | Tier 1 (SPECULATIVE) | craftsman/guild title or Kothar variant (Malia Palace tablets CHIC_119 \[49 units\] & CHIC_120; pairs with CHIC_312 ka-ta\*/ti\*-re) |
 
 ## Source
 

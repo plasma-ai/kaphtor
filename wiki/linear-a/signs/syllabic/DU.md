@@ -44,6 +44,15 @@ updated: 2026-10-24T16:17:50Z
 - DU = 'that of' (Gordon 1966 §163)
 - A-DU = Addu (Gordon: storm god)
 
+## Logographic value
+
+| Field | Value |
+|---|---|
+| Reading | du |
+| Meaning | that, of (relative pronoun) |
+| Confidence | CONFIRMED |
+| Root | d |
+
 ## Lexicon words written with this sign
 
 | Word | Reading | Confidence |

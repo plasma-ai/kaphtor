@@ -9,7 +9,7 @@ site: "Adromili"
 period: "Géom."
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-03T00:51:40Z
 ---
 
 # CHIC_293 — Four-sided prism #293
@@ -51,6 +51,22 @@ updated: 2026-11-30T18:47:11Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_077|CH_077]] (trefoil / cluster of three circles), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (curved stroke), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_054|CH_054]] (ewer / spouted pitcher with handle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | alpha: 077-038 &gt;&lt; |
+| Words | RU-JA, JA-\[010\]-RE, A-MA-\[061\], \[044\]-\[049\] |
+| Notes | 4-sided Adromili prism uniting a Knossos-attested Minoan personal name (RU-JA) with the palatial emblem (044-049), formula 038-010-031, and bulk bar term 042-054-061. |
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/RU_JA\|RU-JA]] | `077-038` | Tier 1 (SPECULATIVE) | exact match to Linear A KN Wc 26 RU-JA (speculative; possibly PN or vessel/commodity tag on 4-sided prism CHIC_293) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_MA_061\|A-MA-&#91;061&#93;]] | `042-054-061` | Tier 0 (UNASSIGNED) | unassigned Knossos bulk-commodity accounting header (counted 250\[ on CHIC_050 alpha & 1,640 on CHIC_058 a; exploratory DULAT pp. 71–72 ảmt 'cubit' if CH_061=-t/-ti) |
 
 ## External viewers and seal records
 

@@ -9,7 +9,7 @@ site: "Malia"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-03T00:51:40Z
 ---
 
 # CHIC_072 — Medallion #072
@@ -48,6 +48,12 @@ updated: 2026-11-30T18:47:11Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_011|CH_011]] (frontal horned head), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_029|CH_029]] (branching fern / palm frond).
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/I_JA_TE\|I\*-JA-TE\*]] | `011-038-029` | Tier 1 (SPECULATIVE) | exact match to Linear A PH Zb 4 I-JA-TE ('island' genitive in Linear A lexicon, or Sem. ḥyt 'life'; Malia CHIC_072) |
 
 ## Apparatus
 

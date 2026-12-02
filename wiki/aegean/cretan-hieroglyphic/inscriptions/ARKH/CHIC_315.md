@@ -9,7 +9,7 @@ site: "Archanes"
 period: "MM I A"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-03T00:51:40Z
 ---
 
 # CHIC_315 — Four-sided bar #315
@@ -49,6 +49,13 @@ updated: 2026-11-30T18:47:11Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_095|CH_095]] (hooked curl), [[wiki/aegean/cretan-hieroglyphic/signs/CH_052|CH_052]] (stemmed cup).
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_SA\|A-SA]] | `042-019` | Tier 2 (CANDIDATE) | opening segment of the Archanes formula / sacral or administrative stem (extended as a-sa-re on CHIC_301) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/SA_RA_NE\|SA-RA-NE]] | `019-095-052` | Tier 2 (CANDIDATE) | second segment of the Archanes formula (attested standalone on Archanes ivory 4-sided bar seal CHIC_315 face H) |
 
 ## Apparatus
 

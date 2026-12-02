@@ -5,7 +5,7 @@ desc: "Every reading in the lexicon, by confidence tier, with its score."
 tags: ["linear-a", "ledger"]
 kind: "ledger"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-02T11:48:21Z
+updated: 2026-12-02T15:15:56Z
 ---
 
 # Standing
@@ -29,7 +29,7 @@ Every number on this page is computed from the data files.
 | [[wiki/linear-a/words/A/A_TA_I_star301_WA_E\|A-TA-I-\*301-WA-E]] | ʾatainawē | I make myself a dwelling (1cs tG-stem middle-reflexive denominative of √NWY, Palaikastro spelling) | 0.85 |
 | [[wiki/linear-a/words/A/A_TA_I_star301_WA_JA\|A-TA-I-\*301-WA-JA]] | ʾatainawaya | I make myself a dwelling (1cs tG-stem middle-reflexive denominative of √NWY) | 0.95 |
 | [[wiki/linear-a/words/D/DU\|DU]] | du | that, of (relative pronoun) | 0.85 |
-| [[wiki/linear-a/words/J/JA_SA_SA_RA_ME\|JA-SA-SA-RA-ME]] | yaššaram | in righteousness (adverbial accusative in -am of √y-š-r; also 'righteously'). Polysemic layer: masculine divine name Yasharam (Akk. Mīšarum, Phoen. Misor) | 0.92 |
+| [[wiki/linear-a/words/J/JA_SA_SA_RA_ME\|JA-SA-SA-RA-ME]] | yaššaram | in righteousness (adverbial accusative in -am of √y-š-r; also 'righteously') | 0.92 |
 | [[wiki/linear-a/words/J/JU_plus_star317_plus_QE\|JU+\*317+QE]] |  | a counted class of men, the composite A542 | 0.85 |
 | [[wiki/linear-a/words/K/KA_DU_MA_NE\|KA-DU-MA-NE]] | Qadmān | the Easterner, √q-d-m + -ān (Gordon: Cadmos + -ān) | 0.85 |
 | [[wiki/linear-a/words/K/KI_RE_TA_NA\|KI-RE-TA-NA]] | Kretan | Cretan (gentilic: 'of Crete') | 0.85 |
@@ -654,7 +654,7 @@ Every number on this page is computed from the data files.
 | [[wiki/linear-a/words/P/PU2_RE_JA\|PU₂-RE-JA]] | burē(t)yā | my Creatress (divine epithet) | 0.30 |
 | [[wiki/linear-a/words/Q/QA_star118\|QA-\*118]] | qaṭṭ(u) | flax, linseed—field-crop commodity | 0.30 |
 | [[wiki/linear-a/words/Q/QA_star118_SA\|QA-\*118-SA]] | qaṭʿ-ša | its portion (a measured share) | 0.25 |
-| [[wiki/linear-a/words/Q/QA_KI_SE_NU_TI\|QA-KI-SE-NU-TI]] | Kaki-šenni-ti | personal name, Hurrian type in -šenni 'brother' | 0.30 |
+| [[wiki/linear-a/words/Q/QA_KI_SE_NU_TI\|QA-KI-SE-NU-TI]] | Kakki-šenuti | personal name, the Hurrian name Kakki-šenni with Semitic -u and the name suffix -ti | 0.30 |
 | [[wiki/linear-a/words/Q/QA_KU_RE\|QA-KU-RE]] | kakkarē | rounds of (a commodity); talent | 0.30 |
 | [[wiki/linear-a/words/Q/QA_MI_star47_NA_RA\|QA-MI-\*47-NA-RA]] | qāmī šū-nāra | personal name, 'who stands: He is fire' | 0.25 |
 | [[wiki/linear-a/words/Q/QA_QA_DA\|QA-QA-DA]] | qaqqadu | head, top, capital (Akkadian qaqqadu(m)) | 0.30 |

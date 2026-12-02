@@ -15,6 +15,20 @@ rival analysis sits beside the reading it contests; it does not replace it.
 Change the data, not the pages: everything in `wiki/` is generated from `data/` (see
 [docs/anatomy.md](docs/anatomy.md)).
 
+## Live vetting and revision review
+
+When making or reviewing revisions alongside a terminal agent, run the built-in side-by-side scratchpad companion:
+
+```sh
+uv run --no-sync python -m tools.scratchpad
+```
+
+It opens a narrow companion window beside your terminal (`http://127.0.0.1:4317`) that streams every `edit_file` and
+`write_file` call live with word-level inline diffs for single-line JSON/prose notes and unified diffs for code, plus a
+two-way synced Markdown scratchpad. Use **Mark Baseline** before a revision pass, push working-tree snapshots with
+`python3 -m tools.scratchpad git-diff .`, or sync review notes with `python3 -m tools.scratchpad note "Title" "Body"`
+(see [tools/scratchpad/README.md](tools/scratchpad/README.md)).
+
 ## Copyright
 
 No copyrighted work enters verbatim. Cite a closed source by siglum and page, and say what it holds in your own

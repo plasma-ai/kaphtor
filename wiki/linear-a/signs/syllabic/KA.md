@@ -46,6 +46,15 @@ updated: 2026-10-24T16:17:50Z
 - KA-RO-PA₃ = karpu (Gordon: 'vase')
 - KA-DU-MA-NE (Gordon PN)
 
+## Logographic value
+
+| Field | Value |
+|---|---|
+| Reading | kapp |
+| Meaning | palm (measure) |
+| Confidence | CONFIRMED |
+| Root | k-p-p |
+
 ### Note
 
 No CH ancestor—Linear A innovation, possibly from MM seal whirl motif (Ferrara et al. 2022)

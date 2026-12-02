@@ -27,21 +27,33 @@ def test_cretan_hieroglyphic_pages_counts_and_crosslinks() -> None:
     pages = aegean.cretan_hieroglyphic(LINEAR_A)
     sign_pages = [p for p in pages if p.startswith("wiki/aegean/cretan-hieroglyphic/signs/")]
     inscr_pages = [p for p in pages if p.startswith("wiki/aegean/cretan-hieroglyphic/inscriptions/")]
+    lex_pages = [p for p in pages if p.startswith("wiki/aegean/cretan-hieroglyphic/lexicon/")]
     assert len(sign_pages) == 129
     assert len(inscr_pages) == 387
+    assert len(lex_pages) == 30
     assert {
         "wiki/aegean/cretan-hieroglyphic/sign_index",
         "wiki/aegean/cretan-hieroglyphic/by_site",
         "wiki/aegean/cretan-hieroglyphic/by_category",
+        "wiki/aegean/cretan-hieroglyphic/lexicon_index",
+        "wiki/aegean/cretan-hieroglyphic/translations",
     } <= set(pages)
 
     ch042 = pages["wiki/aegean/cretan-hieroglyphic/signs/CH_042"]
     assert "U+F2126" in ch042
     assert "double-axe" in ch042.lower()
     assert "[[wiki/aegean/cretan-hieroglyphic/inscriptions/" in ch042
+    assert "[[wiki/aegean/cretan-hieroglyphic/lexicon/A_JA\\|A-JA]]" in ch042
 
     chic049 = pages["wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_049"]
     assert "[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]]" in chic049
+    assert "[[wiki/aegean/cretan-hieroglyphic/lexicon/SU_DU\\|SU\\*-DU]]" in chic049
+
+    sarute = pages["wiki/aegean/cretan-hieroglyphic/lexicon/SA_RU_TE"]
+    assert "[[wiki/aegean/cretan-hieroglyphic/signs/CH_029\\|CH_029]]" in sarute
+    assert "[[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_038\\|CHIC_038]]" in sarute
+    assert "[[wiki/linear-a/inscriptions/IO/IOZa/IOZa14|IOZa14]]" in sarute
+    assert "[[wiki/linear-a/words/S/SI_RU_TE|SI-RU-TE]]" in sarute
 
 
 @pytest.mark.data
@@ -77,6 +89,9 @@ def test_generated_wiki_files_exist_and_have_no_leaks() -> None:
         WIKI / "aegean" / "phaistos_disc" / "signs" / "PD02.md",
         WIKI / "aegean" / "cretan-hieroglyphic" / "signs" / "CH_042.md",
         WIKI / "aegean" / "cretan-hieroglyphic" / "inscriptions" / "KN" / "CHIC_049.md",
+        WIKI / "aegean" / "cretan-hieroglyphic" / "lexicon" / "SA_RU_TE.md",
+        WIKI / "aegean" / "cretan-hieroglyphic" / "lexicon_index.md",
+        WIKI / "aegean" / "cretan-hieroglyphic" / "translations.md",
         WIKI / "anatolian" / "hieroglyphs" / "A" / "A001.md",
         WIKI / "anatolian" / "monuments" / "HMSI_001.md",
     ]

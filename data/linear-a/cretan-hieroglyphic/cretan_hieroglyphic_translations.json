@@ -1,0 +1,535 @@
+{
+  "schema_version": "1.0.0",
+  "updated": "2026-12-02",
+  "description": "Strictly tiered Cretan Hieroglyphic (CHIC) translation & reading ledger mirroring Linear A translations.json and lexicon.json ascending tier conventions (tier 1 SPECULATIVE -> tier 4 CONFIRMED). Separates 100%-Expanded-14 primary-source locks (tier 2–3) from exploratory MC-LLO formulaic parses (tier 1).",
+  "confidence_levels": {
+    "CONFIRMED": "tier 4 — Ideographic + phonetic + cross-script bilingual convergence",
+    "PROBABLE": "tier 3 — Cross-script CH->LA bilingual/formulaic anchor independently verified in both scripts",
+    "CANDIDATE": "tier 2 — 100% Expanded-14 phonetic sequence with exact Linear A tier-2+ lock or exact primary Bronze Age syllabic/textual match and symmetric rival check",
+    "SPECULATIVE": "tier 1 — 100% Expanded-14 hapax, Linear A tier-1 parallel, or partial sequence invoking MC-LLO leads (p_MC < 0.05) pending clay-only confirmation"
+  },
+  "summary": {
+    "total_entries": 19,
+    "tier_3_probable": 1,
+    "tier_2_candidate": 10,
+    "tier_1_speculative": 8
+  },
+  "translations": {
+    "ARCHANES_FORMULA": {
+      "site": "Archanes/Phourni (4), Knossos (1), Moni Odigitria (1)",
+      "support": "seals (6)",
+      "material": "bone, soft stone",
+      "date": "EM III – MM IA (c. 2100–1900 BCE)",
+      "sign_sequences_raw": [
+        "?: 042-019",
+        "?: 019-095-052"
+      ],
+      "words": [
+        "A-SA-SA-RA-NE"
+      ],
+      "expanded14_pct": 100.0,
+      "translation": "In righteousness / Asherah-formula (cultic-seal dedication)",
+      "confidence": "PROBABLE",
+      "tier": 3,
+      "primary_sources": [
+        "CHIC #202, #203, #205, #251, #252, #292, #315 (Archanes, Knossos, Gouves)",
+        "Linear A parallel: (J)A-SA-SA-RA-ME across 13+ libation tables (IO Za 2, PK Za 11, TL Za 1, etc.)"
+      ],
+      "symmetric_rivals": "Cross-script CH->LA phonetic anchor (042=a, 019=sa, 095=ra, 052=ne); lexical etymology competes between NWS *ʾaššaram / Asherah and substrate theonym.",
+      "notes": "Foundational Cretan Hieroglyphic -> Linear A bilingual anchor spanning EM III/MM IA Archanes bone seals to LM IB Linear A libation tables.",
+      "source": "Comparative CH corpus validation (CHIC + post-CHIC)"
+    },
+    "CHIC_154": {
+      "site": "Malia",
+      "support": "Pastille (I)",
+      "material": "clay",
+      "date": "MM II",
+      "sign_sequences_raw": [
+        "alpha: 042-038 ><"
+      ],
+      "words": [
+        "A-JA"
+      ],
+      "expanded14_pct": 100.0,
+      "focus_sequence": "042-038 ><",
+      "translation": "'the Living One' (Goddess epithet / divine title, cf. Linear A SY Za 2 & PE Zc 4 A-JA)",
+      "confidence": "CANDIDATE",
+      "tier": 2,
+      "primary_sources": [
+        "Linear A lexicon (tier 2 CANDIDATE): A-JA on SY Za 2 (Syme stone libation table) & PE Zc 4 (Petras inked cup)",
+        "Expanded-14: CH 042=a (PROBABLE), CH 038=ja (CANDIDATE)"
+      ],
+      "symmetric_rivals": "Possible short personal name or interjection; direct CH->LA spelling identity (042-038 = A-JA) is independent of Semitic √ḥ-y-y etymology.",
+      "notes": "Malia clay pastille; standalone 042-038 ><.",
+      "source": "Comparative CH corpus validation (CHIC + post-CHIC)"
+    },
+    "CHIC_276": {
+      "site": "Pinakiano",
+      "support": "Prisme à 3 faces (S)",
+      "material": "Stéatite brune",
+      "date": "",
+      "sign_sequences_raw": [
+        "alpha: 042-038 ><",
+        "beta: 031-006-034 ><",
+        "gamma: 005-044-049 ><"
+      ],
+      "words": [
+        "A-JA"
+      ],
+      "expanded14_pct": null,
+      "focus_sequence": "042-038 ><",
+      "translation": "'the Living One' (Goddess epithet / divine title, cf. Linear A SY Za 2 & PE Zc 4 A-JA)",
+      "confidence": "CANDIDATE",
+      "tier": 2,
+      "primary_sources": [
+        "Linear A lexicon (tier 2 CANDIDATE): A-JA on SY Za 2 (Syme stone libation table) & PE Zc 4 (Petras inked cup)",
+        "Expanded-14: CH 042=a (PROBABLE), CH 038=ja (CANDIDATE)"
+      ],
+      "symmetric_rivals": "Possible short personal name or interjection; direct CH->LA spelling identity (042-038 = A-JA) is independent of Semitic √ḥ-y-y etymology.",
+      "notes": "Pinakiano 3-sided prism, face alpha: 042-038 ><.",
+      "source": "Comparative CH corpus validation (CHIC + post-CHIC)"
+    },
+    "CHIC_310": {
+      "site": "Siteia",
+      "support": "Prisme à 4 faces (S)",
+      "material": "Cornaline",
+      "date": "",
+      "sign_sequences_raw": [
+        "alpha: 057-034-056",
+        "beta: 017-050 ><",
+        "gamma: 046-044",
+        "delta: 042-038 ><"
+      ],
+      "words": [
+        "A-JA"
+      ],
+      "expanded14_pct": null,
+      "focus_sequence": "042-038 ><",
+      "translation": "'the Living One' (Goddess epithet / divine title, cf. Linear A SY Za 2 & PE Zc 4 A-JA)",
+      "confidence": "CANDIDATE",
+      "tier": 2,
+      "primary_sources": [
+        "Linear A lexicon (tier 2 CANDIDATE): A-JA on SY Za 2 (Syme stone libation table) & PE Zc 4 (Petras inked cup)",
+        "Expanded-14: CH 042=a (PROBABLE), CH 038=ja (CANDIDATE)"
+      ],
+      "symmetric_rivals": "Possible short personal name or interjection; direct CH->LA spelling identity (042-038 = A-JA) is independent of Semitic √ḥ-y-y etymology.",
+      "notes": "Siteia 4-sided prism: delta 042-038 >< paired with alpha 057-034-056 and gamma 046-044.",
+      "source": "Comparative CH corpus validation (CHIC + post-CHIC)"
+    },
+    "CHIC_061": {
+      "site": "Knossos",
+      "support": "Barre à 4 faces (Hh)",
+      "material": "clay",
+      "date": "[MM II]",
+      "sign_sequences_raw": [
+        "a: ]023-032 1 | 042-056-031 1",
+        "b: ]•-034-056 1 | X 037-011-029 1",
+        "c: ]•[ 1 ]| 070-019-009 1",
+        "d: ]092-049 1 | 034-056-019-049 1",
+        "e: 056-070-070 12"
+      ],
+      "words": [
+        "A-DU-RE 1",
+        "SU*-DU 1",
+        "SU*-DU-SA-TA*/TI* 1",
+        "DU-[070]-[070] 12"
+      ],
+      "focus_sequence": "a: 042-056-031 1",
+      "translation": "a-du-re 1 ('1 granary / threshing-floor' or '1 noble/notable', exact syllabic Ug. a-du-rù) | [other 1-unit & 12-unit entries]",
+      "confidence": "CANDIDATE",
+      "tier": 2,
+      "primary_sources": [
+        "DULAT p. 21 s.v. ảdr (I) & ảdr (II): syll. Ug. a-du-rù (Ug 5 137 = RS 20.123+ II:34), EA Akk. a-du-ri (EA 256:24)",
+        "KTU 4.195:5 l ảḥd ảdr ('for 1 granary'), KTU 4.246:7 yn ... l ảdrm ('wine for the nobles'); CAD A/1 129 f. adru",
+        "Expanded-14: CH 042=a (PROBABLE), CH 056=du (CANDIDATE), CH 031=re (CANDIDATE)"
+      ],
+      "symmetric_rivals": "Luwian *atr(i)- ('person/soul', #226, voiceless -t- vs CH 056 du); 0 Hurrian, 0 Egyptian hits.",
+      "notes": "Only face a's 042-056-031 1 is 100% Expanded-14; face e's 056-070-070 12 displays a reduplicated final syllable (du-su-su / du-ri-ri?).",
+      "source": "Comparative CH corpus validation (CHIC + post-CHIC)"
+    },
+    "CHIC_032": {
+      "site": "Knossos",
+      "support": "Médaillon (He)",
+      "material": "clay",
+      "date": "[MM II]",
+      "sign_sequences_raw": [
+        "a: X 056-047-031 X 050-016",
+        "b: X 057-047-061"
+      ],
+      "words": [
+        "DU-KA-RE"
+      ],
+      "focus_sequence": "056-047-031",
+      "translation": "du-ka-re ('male [animal / person]' or memorial/record, cf. syllabic Ug. da-ka-rù / Akk. zikaru)",
+      "confidence": "CANDIDATE",
+      "tier": 2,
+      "primary_sources": [
+        "DULAT p. 267 s.v. dkr: quadrilingual Ug 5 137 (RS 20.123+) III:5 NÍTA = zi-ka-rù = tu-ru-ḫi = da-ka-rù",
+        "CUC 0.3.0: dkr 2/2 preserved (KTU 1.86:2 ảlp dkr 'male bovine', KTU 1.119:31 dkr bʿl nšqdš); Ebla VE 1112a,b ša-ḫa-lum; CAD Z 23, 110 ff.",
+        "Expanded-14: CH 056=du (CANDIDATE), CH 047=ka (CANDIDATE), CH 031=re (CANDIDATE)"
+      ],
+      "symmetric_rivals": "0 Luwian, 0 Hurrian, 0 Egyptian hits. Vowel friction kept explicit: syl 1 du- vs da-ka-rù / zi-ka-rù.",
+      "notes": "Knossos clay medallion: face a X 056-047-031 X 050-016 || face b X 057-047-061.",
+      "source": "Comparative CH corpus validation (CHIC + post-CHIC)"
+    },
+    "CHIC_166": {
+      "site": "Knossos",
+      "support": "Nodule (I)",
+      "material": "clay",
+      "date": "[MM II]",
+      "sign_sequences_raw": [
+        "alpha: 056-047-031"
+      ],
+      "words": [
+        "DU-KA-RE"
+      ],
+      "focus_sequence": "056-047-031",
+      "translation": "du-ka-re ('male [animal / person]' or memorial/record, cf. syllabic Ug. da-ka-rù / Akk. zikaru)",
+      "confidence": "CANDIDATE",
+      "tier": 2,
+      "primary_sources": [
+        "DULAT p. 267 s.v. dkr: quadrilingual Ug 5 137 (RS 20.123+) III:5 NÍTA = zi-ka-rù = tu-ru-ḫi = da-ka-rù",
+        "CUC 0.3.0: dkr 2/2 preserved (KTU 1.86:2 ảlp dkr 'male bovine', KTU 1.119:31 dkr bʿl nšqdš); Ebla VE 1112a,b ša-ḫa-lum; CAD Z 23, 110 ff.",
+        "Expanded-14: CH 056=du (CANDIDATE), CH 047=ka (CANDIDATE), CH 031=re (CANDIDATE)"
+      ],
+      "symmetric_rivals": "0 Luwian, 0 Hurrian, 0 Egyptian hits. Vowel friction kept explicit: syl 1 du- vs da-ka-rù / zi-ka-rù.",
+      "notes": "Knossos clay nodule: standalone 056-047-031.",
+      "source": "Comparative CH corpus validation (CHIC + post-CHIC)"
+    },
+    "CHIC_134": {
+      "site": "Knossos",
+      "support": "Pendule (I)",
+      "material": "clay",
+      "date": "",
+      "sign_sequences_raw": [
+        "a: 042-019"
+      ],
+      "words": [
+        "A-SA"
+      ],
+      "expanded14_pct": 100.0,
+      "focus_sequence": "042-019",
+      "translation": "a-sa (abbreviated opening of Archanes formula a-sa-sa-ra-ne; also on Samothrace roundels CHIC_135–137 & Linear A SAM Wa 1)",
+      "confidence": "CANDIDATE",
+      "tier": 2,
+      "primary_sources": [
+        "CHIC_134 (Knossos), CHIC_135–137 (Samothrace), CHIC_179 (Knossos), CHIC_201–203, CHIC_292, CHIC_315 (14 intact tokens)",
+        "Linear A lexicon (tier 2 CANDIDATE): SAM Wa 1 A-SA"
+      ],
+      "symmetric_rivals": "Short administrative seal-tag or cultic abbreviation; exact CH->LA identity across Samothrace CHIC_135–137 and SAM Wa 1.",
+      "notes": "Representative entry for the 14× attested 042-019 (a-sa) seal/nodule/roundel group.",
+      "source": "Comparative CH corpus validation (CHIC + post-CHIC)"
+    },
+    "Vrysinas_prism": {
+      "site": "Mt. Vrysinas (Peak Sanctuary)",
+      "support": "Four-sided rectangular prism (4RPr) of dark brown-red jasper",
+      "material": "Dark brown-red jasper",
+      "date": "",
+      "sign_sequences_raw": [
+        "a: 044-005",
+        "b: 044-049",
+        "c: 049-072",
+        "d: 042-038"
+      ],
+      "words": [
+        "A-JA",
+        "[044]-[005]",
+        "[044]-[049]",
+        "[049]-[072]"
+      ],
+      "focus_sequence": "d: 042-038",
+      "translation": "'the Living One' (Goddess epithet / divine title on a peak-sanctuary jasper prism, cf. Linear A SY Za 2 & PE Zc 4 A-JA) | [emblems 044-005, 044-049]",
+      "confidence": "CANDIDATE",
+      "tier": 2,
+      "primary_sources": [
+        "Post-CHIC #43 (Mt. Vrysinas Peak Sanctuary): 4-sided jasper prism carrying both major palatial emblems (044-005, 044-049) and face d 042-038 = A-JA",
+        "CHIC parallels: CHIC_154 (Malia), CHIC_276 (Pinakiano), CHIC_310 (Siteia) 042-038 ><; Linear A tier 2 CANDIDATE SY Za 2 (Kato Syme) & PE Zc 4 A-JA",
+        "Expanded-14: CH 042=a (PROBABLE), CH 038=ja (CANDIDATE)"
+      ],
+      "symmetric_rivals": "Possible short personal name; out-of-sample peak-sanctuary provenance independently strengthens the ritual-epithet continuity with Kato Syme SY Za 2.",
+      "notes": "Fourth attestation of 042-038 (a-ja) in Cretan Hieroglyphic and first from a peak sanctuary.",
+      "source": "Comparative CH corpus validation (CHIC + post-CHIC)"
+    },
+    "PE_He_007": {
+      "site": "Petras",
+      "support": "Clay medallion (He)",
+      "material": "Clay",
+      "date": "",
+      "sign_sequences_raw": [
+        "a: 056-031",
+        "b: 30["
+      ],
+      "words": [
+        "DU-RE",
+        "30["
+      ],
+      "expanded14_pct": 100.0,
+      "focus_sequence": "a: X 056-031 | b: 30[",
+      "translation": "du-re 30[ ('association, chapter, circle' or 'fortress/wall', cf. Ug. dr / Ebla du-lum / Akk. dūru)",
+      "confidence": "CANDIDATE",
+      "tier": 2,
+      "primary_sources": [
+        "Post-CHIC #18 (Petras MM IIB archive, MoDIA 9 ch. 8 & Younger high-confidence dual-channel agreement): a: X 056-031 | b: 30[",
+        "DULAT p. 277 s.v. dr ('circle; association, chapter', e.g. dr khnm 'chapter of priests' KTU 4.357:24; dr il KTU 1.15 III:19); Ebla VE 629 A.NÍGIN = du-lum; Amorite /dūrum/; Akk. dūru (CAD D 197)",
+        "Expanded-14: CH 056=du (CANDIDATE), CH 031=re (CANDIDATE)"
+      ],
+      "symmetric_rivals": "Short 2-sign administrative word (also compatible with a personal name or toponym; cf. Linear A DU-RE-ZA-SE).",
+      "notes": "Out-of-sample 100%-Expanded-14 Petras clay accounting medallion with high-confidence dual-channel transcription.",
+      "source": "Comparative CH corpus validation (CHIC + post-CHIC)"
+    },
+    "CHIC_193": {
+      "site": "Ziros",
+      "support": "Cachet rond (S)",
+      "material": "Jaspe vert. ▲",
+      "date": "",
+      "sign_sequences_raw": [
+        "α: 016-019-056 0"
+      ],
+      "words": [
+        "KI-SA-DU"
+      ],
+      "expanded14_pct": 100.0,
+      "focus_sequence": "α: 016-019-056",
+      "translation": "ki-sa-du (occupational/guild title or personal name, cf. Ug. ksd 'textile craftsperson / miller' & PN bn ksd; or Akk. kišādu 'collar/neck')",
+      "confidence": "CANDIDATE",
+      "tier": 2,
+      "primary_sources": [
+        "CHIC #193 (p. 228; Ziros green jasper round stamp seal, AM 1938.936): α: 016-019-056",
+        "DULAT pp. 456–457 s.v. ksd (I) ('an occupation or social group', textile manufacture or Sum.-Akk. kaṣṣidakku 'miller': KTU 4.286:1, 9 PN ksd; 4.125:8 ʕšr ksdm yd lmdhm; 4.99, 4.126, 4.332, 4.837) & ksd (II) (PN bn ksd 4.69 II:18, 4.807:24, 4.860:20); Akk. kišādu",
+        "Expanded-14: CH 016=ki (CANDIDATE), CH 019=sa (PROBABLE), CH 056=du (CANDIDATE)"
+      ],
+      "symmetric_rivals": "0 Luwian, 0 Hurrian, 0 Egyptian hits. Exact etymology of Ugaritic ksd (I) is debated between textile guild (Van Soldt) and Akk. kaṣṣidakku 'miller' (Dietrich-Loretz).",
+      "notes": "100%-Expanded-14 three-syllable green jasper round stamp seal from Ziros matching a well-attested Bronze Age Ugaritic guild title / PN.",
+      "source": "Comparative CH corpus validation (CHIC + post-CHIC)"
+    },
+    "CHIC_293": {
+      "site": "Adromili",
+      "support": "Prisme à 4 faces (S)",
+      "material": "Jaspe vert",
+      "date": "Géom.",
+      "sign_sequences_raw": [
+        "alpha: 077-038 ><",
+        "beta: 038-010-031",
+        "gamma: 042-054-061",
+        "delta: 044-049"
+      ],
+      "words": [
+        "RU-JA",
+        "JA-[010]-RE",
+        "A-MA-[061]",
+        "[044]-[049]"
+      ],
+      "focus_sequence": "alpha: 077-038 ><",
+      "translation": "Ru-ja (personal name, exact Linear A KN Wc 26 RU-JA, tier 1 SPECULATIVE) | [seal title ja-[010]-re] | [bulk bar term a-ma-[061]] | [emblem 044-049]",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "Linear A lexicon (tier 1 SPECULATIVE): KN Wc 26 RU-JA (personal name, receiver on Knossos roundel; Ug. rwy DULAT p. 738)",
+        "Expanded-14: CH 077=ru (CANDIDATE), CH 038=ja (CANDIDATE); CHIC_050/058 parallel for 042-054-061"
+      ],
+      "symmetric_rivals": "Face alpha (077-038 = ru-ja) is 100% Expanded-14 and matches KN Wc 26 RU-JA verbatim, but Linear A RU-JA itself is tier 1 SPECULATIVE (etym. unc. in DULAT p. 738); faces beta/gamma/delta remain partial/emblematic.",
+      "notes": "4-sided Adromili prism uniting a Knossos-attested Minoan personal name (RU-JA) with the palatial emblem (044-049), formula 038-010-031, and bulk bar term 042-054-061.",
+      "source": "Comparative CH corpus validation (CHIC + post-CHIC)"
+    },
+    "CHIC_122": {
+      "site": "Phaistos",
+      "support": "Tablette (Hi)",
+      "material": "clay",
+      "date": "[MM II]",
+      "sign_sequences_raw": [
+        "r.1: 038-047-047 *153 20∆ *158 20∆ *154 20∆ *155 20∆",
+        "r.2: *153 25∆Σ *158 25∆Σ ⟦⟧ *154 25Σ *155 25",
+        "v.: vacat"
+      ],
+      "words": [
+        "JA-KA-KA",
+        "*153 20∆",
+        "*158 20∆",
+        "*154 20∆",
+        "*155 20∆"
+      ],
+      "focus_sequence": "r.1: 038-047-047",
+      "translation": "ja-ka-ka [reduplicated accounting header governing 4 equal rations of 20∆ / 25∆Σ each — lexical gloss open]",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "Only Cretan Hieroglyphic clay tablet (Hi) from Phaistos; 100% Expanded-14 header (038=ja, 047=ka, 047=ka)"
+      ],
+      "symmetric_rivals": "Exact phonetic readout ja-ka-ka is 100% Expanded-14, but lexical meaning is unassigned (possible distributive/reduplicated header or PN).",
+      "notes": "Structurally bridges MM II Phaistos CH tablets to MM IIB Phaistos Linear A tablets. Note: word-level lexicon holds JA-KA-KA at tier 0 UNASSIGNED as an honest 5-family negative control.",
+      "source": "Comparative CH corpus validation (CHIC + post-CHIC)"
+    },
+    "CHIC_294": {
+      "site": "Crete (provenance unknown)",
+      "support": "Prisme à 4 faces (S)",
+      "material": "Stéatite blanche",
+      "date": "",
+      "sign_sequences_raw": [
+        "alpha: X 025-049 (•?) 040 (•?)",
+        "beta: X 059-057-014-041-019-047-070-092-019-044-050-019-028-056",
+        "gamma1: X •-056-061-077",
+        "gamma2: X 025-025-•-•",
+        "delta: 092-057 (•?) 034 (•?) 016-056 ><"
+      ],
+      "words": [
+        "KI-DU"
+      ],
+      "focus_sequence": "delta: 016-056 ><",
+      "translation": "ki-du ('jar / liquid measure ~22 L'?, cf. Ug. kd / syll. ka-du-ma; or PN kd) — face delta excerpt only",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "DULAT pp. 424–426 s.v. kd (I) ('jar, ~22 L measure', syll. ka-du-mameš RS 19.127:1) & kd (III) (PN 4.244:25, cf. Hurr./Anat. kid-/kat-)",
+        "Expanded-14: CH 016=ki (CANDIDATE), CH 056=du (CANDIDATE)"
+      ],
+      "symmetric_rivals": "DULAT p. 426 kd (III) explicitly cites Hurrian/Anatolian PN elements (kit=, kid=, kadu=); vowel ki- vs ka-du.",
+      "notes": "Isolated 100%-Expanded-14 bigram 016-056 >< on face delta of a 4-sided prism.",
+      "source": "Comparative CH corpus validation (CHIC + post-CHIC)"
+    },
+    "CHIC_058": {
+      "site": "Knossos",
+      "support": "Barre à 4 faces (Hh)",
+      "material": "clay",
+      "date": "[MM II]",
+      "sign_sequences_raw": [
+        "a: X 042-054-061 1640",
+        "b: 047-070-031 80 078-032-034 50",
+        "c: 010-070-005 60 X 034-002 20",
+        "d: 028-038-002 90 078-032-070-023-045 30"
+      ],
+      "words": [
+        "A-MA-[061] 1640",
+        "KA-[070]-RE 80",
+        "SU*-[002] 20"
+      ],
+      "focus_sequence": "a: X 042-054-061 1640",
+      "translation": "a-ma-[061] 1,640 [bulk measure/commodity; -061 is 5/5 bulk >=250 on clay bars, Fisher p = 0.000822; cf. Ug. ʾmt 'cubit'?]",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC_050 alpha (042-054-061 250[), CHIC_058 a (042-054-061 1640), CHIC_049 gamma (019-040-061 1300[), CHIC_050 delta (049-021-061 1240[), CHIC_052 beta (057-092-061 290)",
+        "CUC 0.3.0: amt 14/14 preserved; Linear A lexicon: A-MA (tier 2 CANDIDATE 'people/kinfolk')"
+      ],
+      "symmetric_rivals": "CH 061 phonetic value unresolved (LLO #1 je p_MC=0.0040 is rare-je PMI-inflated; #5 ti L1=0.53); could be bulk-measure suffix or determinative.",
+      "notes": "Key Knossos 4-sided bulk accounting bar; face c's standalone 034-002 20 also matches Malia Altar CHIC_328 pos 2–3. Note: word-level lexicon holds A-MA-[061] at tier 0 UNASSIGNED pending CH_061 phonetic lock.",
+      "source": "Comparative CH corpus validation (CHIC + post-CHIC)"
+    },
+    "CHIC_257": {
+      "site": "Crete (provenance unknown)",
+      "support": "Prisme à 3 faces (S)",
+      "material": "Cornaline rouge",
+      "date": "",
+      "sign_sequences_raw": [
+        "alpha: 038-010-031",
+        "beta: 036-092-031",
+        "gamma: X 046-044"
+      ],
+      "words": [
+        "JA-[010]-RE",
+        "[036]-[092]-RE",
+        "[046]-[044]"
+      ],
+      "focus_sequence": "alpha: 038-010-031 | beta: 036-092-031 | gamma: X 046-044",
+      "translation": "Exploratory prism template: ja-ta?-re (cf. syll. Ug. ia-ta-ri / KTU 1.6 ytr?) | da-ta?-re (cf. Linear A HT 88 DA-TA-RE PN?) | [emblem 046-044]",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "DULAT p. 977 ytr (syll. ia-ta-ri RS 15.42+ I:13), CUC KTU 1.6 ytr . kṯr . w ḫss (1/1 pres.)",
+        "DULAT p. 269 dlt (I) ('door' -> CH 036=da p_MC=0.0305); Linear A HT 88 DA-TA-RE 1 (UNREAD_LEX PN)"
+      ],
+      "symmetric_rivals": "CH 010=ri falsified (p_MC=0.57, 0x JA-RI in LA), but 010=ta and 092=ta (vs rare-bigram #1 ko) are exploratory pending clay-only controls.",
+      "notes": "Canonical 3-sided prism architecture pairing Slot 1 emblem + Slot 2 (038-010[-031], 37x) + Slot 3 (036-092-031, 9x; mutually exclusive with 057-034-056, 9x). Note: CH_010=ri and CH_092=ru remain listed as SPECULATIVE in sign_values.json pending formal rejection review.",
+      "source": "Comparative CH corpus validation (CHIC + post-CHIC)"
+    },
+    "CHIC_192": {
+      "site": "Neapolis",
+      "support": "Cachet rond (S)",
+      "material": "Métal. ▲",
+      "date": "",
+      "sign_sequences_raw": [
+        "α: X 019-013-040 0"
+      ],
+      "words": [
+        "SA-RE-MI*"
+      ],
+      "focus_sequence": "α: X 019-013-040",
+      "translation": "sa-re-mi* ('peace, well-being, pure' or DN Shalim, cf. Ug. šlm / syll. dša-li-mu / Ebla sá-li-mu) — contingent on hub-proof CH 040=mi* (p_MC=0.0225)",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC #192 (Neapolis round stamp seal): α: X 019-013-040; pairs in a final minimal pair with CHIC_307 (Malia 4-sided prism X 019-013-049 = sa-re-ti*)",
+        "DULAT pp. 806–809 s.v. /š-l-m/ & šlm (I–IV): syll. Ug. dša10?(SA)-li-mu (Ug 5 18 = RS 20.24:33), ša-li-ma (Ug 5 96 = RS 20.12:1); Ebla ARET 8 532 XIV 11 sá-li-mu; CAD Š/1 208 ff.",
+        "Expanded-14 (019=sa PROBABLE, 013=re CANDIDATE) + hub-proof #1/48 MC-LLO lead CH 040=mi* (4/4 hits, 3 distinct positive-PMI bigrams, p_MC=0.0225)"
+      ],
+      "symmetric_rivals": "Only 1 distant Luwian compound (*sarmiyazza-, #1427); 0 Hurrian, 0 Egyptian hits. Held at tier 1 SPECULATIVE pending formal promotion of CH 040=mi.",
+      "notes": "CH 040=mi* also aligns across CHIC_049 gamma (019-040-061 1300[ = sa-mi*-[061]?, cf. Ug. šmn/šmt), CHIC_129 (042-040-049 = a-mi*-ta*/ti* (cf. ZA 10b A-MI-TA)), and CHIC_118 (040-057 = mi*-da* before fractional measures).",
+      "source": "Comparative CH corpus validation (CHIC + post-CHIC)"
+    },
+    "CHIC_312": {
+      "site": "Xida",
+      "support": "Prisme à 4 faces (S)",
+      "material": "Jaspe vert foncé",
+      "date": "",
+      "sign_sequences_raw": [
+        "alpha: 038-010-031",
+        "beta: 036-092-031",
+        "gamma: 047-049-013 ><",
+        "delta: X 076-013"
+      ],
+      "words": [
+        "JA-[010]-RE",
+        "[036]-[092]-RE",
+        "KA-TA*/TI*-RE",
+        "[076]-RE"
+      ],
+      "focus_sequence": "gamma: 047-049-013 ><",
+      "translation": "ka-ti*-re (a-grade counterpart of CHIC_120 ku-ti*-re: cf. Ugaritic craft-god Kothar kṯr / Ebla dkà-ša-lu & guild ktr / Hitt. SAL katra-) — contingent on CH 049=ti",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC #312 (Xida 4-sided prism): gamma 047-049-013 >< paired with alpha 038-010-031 and beta 036-092-031; forms an exact ka-/ku- vowel-alternating minimal pair with CHIC_120 (073-049-013)",
+        "DULAT pp. 467–468 s.v. kṯr (I–III) (Kothar, craft-god of Kaphtor KTU 1.100:46; syll. Ug. ku-šar-ru RS 20.123+ IV a 19; Ebla dkà-ša-lu; PNN /kōtar-/) & DULAT p. 465 s.v. ktr (KTU 4.126:29 ktrm 'group/profession', Akk. kitru, Alalakh kutturu, Hitt. SAL katra-, Gk. kithára)",
+        "Expanded-14 (047=ka CANDIDATE, 013=re CANDIDATE) + emblem-stripped graphic/positional lead CH 049=ti (AB37=ti, L1=0.13 on clay; bigram PMI alone p_MC=0.4053)"
+      ],
+      "symmetric_rivals": "0 Luwian, 0 Hurrian, 0 Egyptian root hits (Hitt. SAL katra- cultic title already cited in DULAT p. 465). Held strictly at tier 1 SPECULATIVE pending an independent bigram lock on CH 049=ti.",
+      "notes": "Forms a ka-/ku- alternating pair with Malia Palace tablet CHIC_120 (073-049-013 = ku-ti*-re). Ventris 1-slot crossword (p=1/48) singles out CH_049=ta -> KH 41 KA-TA-RE alongside ZA 10b A-MI-TA.",
+      "source": "Comparative CH corpus validation (CHIC + post-CHIC)"
+    },
+    "CHIC_120": {
+      "site": "Malia, Palais",
+      "support": "Tablette (Hi)",
+      "material": "clay",
+      "date": "MM III",
+      "sign_sequences_raw": [
+        "r.A: 073-049-013 | 050[",
+        "r.B: 038-031-025-073[",
+        "l.i.: 016[",
+        "v.A: X 008-019-013 |",
+        "v.B: 050-057-056 |",
+        "v.A-B: ]300"
+      ],
+      "words": [
+        "KU-TA*/TI*-RE",
+        "TI*-DA*-DU",
+        "[008]-SA-RE"
+      ],
+      "focus_sequence": "r.A: 073-049-013",
+      "translation": "ku-ti*-re (u-grade counterpart of CHIC_312 ka-ti*-re: cf. syll. Ug. ku-šar-ru / Kothar kṯr & Alalakh Akk. kutturu / Ug. ktr) — contingent on CH 049=ti",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC #120 (Malia Palace clay tablet Hi): r.A 073-049-013 | 050[; forms an exact ka-/ku- minimal pair with Xida prism CHIC_312 (047-049-013)",
+        "DULAT pp. 467–468 s.v. kṯr (III) (syll. Ug. dA.A. = e-ia-an = ku-šar-ru, Ug 5 137 = RS 20.123+ IV a 19; KTU 1.100:46 kṯr w ḫss kptrh) & DULAT p. 465 s.v. ktr (Alalakh Akk. kutturu, Akk. kitru, Hitt. SAL katra-)",
+        "Expanded-14 (073=ku CANDIDATE, 013=re CANDIDATE) + emblem-stripped graphic/positional lead CH 049=ti (AB37=ti, L1=0.13 on clay; bigram PMI alone p_MC=0.4053)"
+      ],
+      "symmetric_rivals": "0 Luwian, 0 Hurrian, 0 Egyptian root hits. Held strictly at tier 1 SPECULATIVE pending an independent bigram lock on CH 049=ti.",
+      "notes": "Malia Palace clay tablet attesting the u-grade partner of Xida prism CHIC_312 (047-049-013).",
+      "source": "Comparative CH corpus validation (CHIC + post-CHIC)"
+    }
+  },
+  "updated_at": "2026-12-02",
+  "policy": {
+    "merge_into_linear_a": false,
+    "promotion_allowed": false
+  }
+}

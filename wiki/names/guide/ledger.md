@@ -268,7 +268,7 @@ updated: 2026-12-02T11:54:09Z
 | [[wiki/names/semitic/names/PI_TE_RI\|PI-TE-RI]] | piṭrī: Piṭrī, personal name, 'my release' | Semitic personal name | [[wiki/names/semitic/roots/p-tt-r\|p-ṭ-r]] | CANDIDATE | 1 |
 | [[wiki/names/semitic/names/PU2_RE_JA\|PU₂-RE-JA]] | burē(t)yā: my Creatress (divine epithet) | Semitic divine name | [[wiki/names/semitic/roots/b-r-alef\|b-r-ʾ]] | SPECULATIVE | 1 |
 | [[wiki/names/semitic/names/PU_RA2\|PU-RA₂]] | Bōl: Baʿal, 'Lord' (recipient in allocation lists) | Semitic divine name | [[wiki/names/semitic/roots/b-ayin-l\|b-ʿ-l]] | CANDIDATE | 2 |
-| [[wiki/names/hurrian/names/QA_KI_SE_NU_TI\|QA-KI-SE-NU-TI]] | Kaki-šenni-ti: personal name, Hurrian type in -šenni 'brother' | Hurrian personal name |  | SPECULATIVE | 1 |
+| [[wiki/names/hurrian/names/QA_KI_SE_NU_TI\|QA-KI-SE-NU-TI]] | Kakki-šenuti: personal name, Hurrian type in -šenni 'brother' | Hurrian personal name |  | SPECULATIVE | 1 |
 | [[wiki/names/semitic/names/QA_MI_star47_NA_RA\|QA-MI-\*47-NA-RA]] | Qāmī-šū-nāra: personal name, 'who stands: He is fire' | Semitic personal name | [[wiki/names/semitic/roots/q-w-m\|q-w-m]] + [[wiki/names/semitic/roots/n-w-r\|n-w-r]] | SPECULATIVE | 1 |
 | [[wiki/names/semitic/names/QA_QA_RU\|QA-QA-RU]] | Qaqqaru: personal name, 'Ground' (Akkadian qaqqarum) | Semitic personal name | [[wiki/names/semitic/roots/q-q-r\|q-q-r]] | CANDIDATE | 3 |
 | [[wiki/names/hurrian/names/QA_TI_DA_TE\|QA-TI-DA-TE]] | Kati-tati: Kati-tati (Hurrian personal name) | Hurrian personal name |  | SPECULATIVE | 1 |

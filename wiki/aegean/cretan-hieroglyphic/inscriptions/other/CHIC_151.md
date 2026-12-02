@@ -9,7 +9,7 @@ site: "Phaistos"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-03T00:51:40Z
 ---
 
 # CHIC_151 — Sealing #151
@@ -48,6 +48,12 @@ updated: 2026-11-30T18:47:11Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_053|CH_053]] (two-handled jug / amphora).
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_SI\|A-SI\*]] | `042-053` | Tier 1 (SPECULATIVE) | exact match to Linear A HT 9b A-SI (counted '3' on Haghia Triada tablet; Phaistos clay sealing CHIC_151) |
 
 ## Apparatus
 

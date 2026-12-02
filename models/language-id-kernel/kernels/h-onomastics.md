@@ -1,13 +1,13 @@
 ---
 name: models/language-id-kernel/kernels/h-onomastics
-title: "Kernel H: Structurally-Gated Roster Onomastics"
+title: "Test H: Structurally-Gated Roster Onomastics"
 desc: "Compares 57 structurally-identified Linear A personal-name slots (WORD 1) against shipped Bronze Age onomastic pools without dictionary peeking."
 tags: [linear-a, kernel-h, onomastics, names]
 created: 2026-11-23T19:35:00Z
 updated: 2026-11-23T19:35:00Z
 ---
 
-# Kernel H: Structurally-Gated Roster Onomastics
+# Test H: Structurally-Gated Roster Onomastics
 
 [[models/language-id-kernel/kernels/_index|..]]
 

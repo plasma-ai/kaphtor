@@ -4,7 +4,7 @@
     "authors": "Tom di Mino",
     "version": "2.0",
     "created": "2026-06-25",
-    "updated": "2026-10-19",
+    "updated": "2026-12-02",
     "methodology": "PD signs take a Linear A value only where held scholarship proposes a PD/LA homomorph: Duhoux 1983, 34 n. 2; Younger's eight equations in Meissner & Salgarella 2024, Table 7.1, 145; Montecchi, Streccioni & Ferrara 2024, 275, 280; Davis 2026, Table 8.2, 318. Each sign's `scholarly_homomorphs` lists them. The earlier semantic chains through CH pictograph labels (sign-evolution-map.json) are withdrawn where held sources contradict them; Gordon's acrophonic values stay as rival input.",
     "sources": {
       "Davis 2026": "Davis, Brent. The Undeciphered Aegean Scripts: Linguistic Investigations into the Languages They Encode. Cambridge University Press, 2026. Used here: Table 8.2 (fourteen PD/LB/LA trios) and n. 802, p. 318; the syllabotactic test of ch. 8, pp. 318–336; Table 9.2 (twenty-one CH/LB/LA trios), p. 343.",
@@ -72,6 +72,12 @@
           "source": "Anastasiadou 2016 via Montecchi et al. 2024, 277, 280",
           "value": "i (AB28)",
           "basis": "Rival to PD 08 for AB28; Montecchi et al. find it hard to decide between PD 2 and PD 8. Same sign as Arkalochori AA 01 (Meissner & Salgarella 2024, 144)."
+        },
+        {
+          "source": "di Mino (Arkalochori lock)",
+          "value": "[HEAD] det. / prothetic i-",
+          "status": "EXPLORATORY_STRUCTURAL_LOCK",
+          "basis": "Arkalochori hoard (HM X2416 AA01 + AR Zf 1-2 I-DA-MA-TE): stripping PD 02 snaps consensus PD 12 = qe #39/47 -> #6/47 (#5/48, L1 1.286 -> 0.414-0.429, -66.6%) and merging PD 02 + PD 08 cuts L1 vs LLO LA I by -52.6% (1.171 -> 0.555)."
         }
       ]
     },
@@ -275,7 +281,15 @@
           "value": "qe"
         }
       ],
-      "alternative_readings": []
+      "qe_cross_corpus_note": "Post-PD 02 (Arkalochori lock), PD 12 = qe jumps #39/47 -> #6/47 (#5/48, L1 1.286 -> 0.414-0.429, +Leads #3) and PD 12 = ka ranks #7/48 (L1 0.542, Adopted PMI +0.41 4/4, matching CH 047 = ka Z=+3.16), while override se drops #10 -> #35 (falsified). Cross-corpus Linear A and Semitic audit (56 QE tokens; Tropper UG §§89.4-5, pp. 835-836; §41.221.3-4, pp. 220-221): Semitic has no uvular /q/ affix (Ugaritic enclitic -k [§89.4: hnk, hnkt, mnk, mnkm, idk] attaches to pronouns/adverbs paired with -t [§89.5], and 2s /-ka~-ki/ uses K-series KA/KE in LA: ZA Zb 3 -DE-KA, PH 54 I-SA-RI-KE). On KTU 4.63, Ug. qlʿ 'shield; shield-bearer' (DULAT pp. 689-690; KTU 1.162 I:2 pres.; dissent: 'sling') is equated with RS Akk. KUŠ kà-ba-bu 'shield'. Under QE = /q/ (19/21 LA lexicon), LA QE- is >=10/13 root-initial /q/ and LA -QE resolves as radical -q + dead -e (PA-TA-QE, PA-NU-QE, PH Wg 45 E-TA₂-QE) or accounting +QE (KU-MI-NA-QE, KA-PA-QE, SA-RO-QE[, GRA+QE); KN Za 17 is left-broken ]-JA-QE ·; THE Zg 16 is the sole non-ledger residual.",
+      "alternative_readings": [
+        {
+          "source": "di Mino (Tropper-k exploratory)",
+          "value": "ka?",
+          "status": "EXPLORATORY_TIER1",
+          "basis": "Post-PD 02 LLO #7/48 (L1 0.542, Adopted PMI +0.41 4/4), matching CH 047 = ka (Z=+3.16) and RS Akk. KUŠ kà-ba-bu (= qlʿ on KTU 4.63). Unifies 13x [02]-k- (12/13 Side A, p=0.0011) and 4/4 -k <-> -t (Tropper UG §§89.4-5 pp. 835-836, §41.221.3-4 pp. 220-221); falsifier: klk = 0 in CUC (vs klklk KTU 2.88 I:11)."
+        }
+      ]
     },
     {
       "pd_sign": 13,
@@ -381,7 +395,14 @@
       "la_confidence": null,
       "bridge_confidence": "UNRESOLVABLE",
       "bridge_basis": "No CH/LA 'boomerang/throw stick' sign.",
-      "alternative_readings": []
+      "alternative_readings": [
+        {
+          "source": "di Mino (Tropper-k exploratory)",
+          "value": "u?",
+          "status": "EXPLORATORY_TIER1",
+          "basis": "Collision-free #1 LLO free candidate (+0.50, 7/9 all hits: LA na-u 6x, u-te 1x, u-ti 2x, u-di 1x) when PD 40 takes ni? under Tropper-k (12=ka); rival je? falsified (uni=11 low-count artifact, 0 hits on ti-je/je-te/je-ti, L1=0.985, weak Ug. tyt DULAT p. 871). Reads B23 ti-u?-te = Ug. tʿdt (< /w-ʿ-d/, DULAT p. 843, 'embassy, accreditation', 5/5 exclusively in KTU 1.2 I:26,28,30,41[part.],44 royal-envoy formula). Falsifier: severe positional clash (L1=1.091: PD 18 0% init vs LA u 54.5% init); non-u rivals ne?/si? stay open."
+        }
+      ]
     },
     {
       "pd_sign": 19,
@@ -473,7 +494,14 @@
           "value": "sa"
         }
       ],
-      "alternative_readings": []
+      "alternative_readings": [
+        {
+          "source": "di Mino (LLO bijection lead)",
+          "value": "pu?",
+          "status": "EXPLORATORY_TIER1",
+          "basis": "#1 single-sign LLO (+2.30, PMI +3.22: qe-pu 2x, pu-ma 1x, pu-wa 1x) and #1-#3 joint bijection (10/15 top triples; PD 22 80% init vs LA pu 62% init); yields B21/B26 pu?-ma-[36]-ti-i/ (*bi-) and B1 [02]-ka/qe-pu?-ni?-ti."
+        }
+      ]
     },
     {
       "pd_sign": 23,
@@ -534,7 +562,14 @@
         "via": "CH_020 read as 'bee'",
         "reason": "Semantic link only, and CH 020 = me is REJECTED in the CH sign values."
       },
-      "alternative_readings": []
+      "alternative_readings": [
+        {
+          "source": "di Mino (LLO bijection lead)",
+          "value": "di?",
+          "status": "EXPLORATORY_TIER1",
+          "basis": "#1 LLO bijection lead (3/3 hits, 9 LLO tokens: ma-di 6x, ti-di 1x, di-di 2x; geminates in B13 ma-di?-di?-[20]-te); unlocks A2 di?-ni?-ka <-> B10 ti-di?-ni?-te under Tropper-k."
+        }
+      ]
     },
     {
       "pd_sign": 25,
@@ -588,6 +623,12 @@
           "source": "Gordon",
           "value": "kr",
           "basis": "From Sem. karn- 'horn'; used as logographic abbreviation for 'town' (kr-ku)"
+        },
+        {
+          "source": "di Mino (LLO bijection lead)",
+          "value": "ro?",
+          "status": "EXPLORATORY_TIER1",
+          "basis": "#1 LLO bijection lead by landslide (2/3 hits, 38 LLO tokens: ku-ro 37x, ro-te 1x; PD 26 0%/50%/50% vs LA ro 5%/7%/88%); unlocks A9 ku-ro?-te, A25 ku-ro?-ka, and 3x period-3 refrain A16/19/22 [02]-ka-ku-ro?/."
         }
       ]
     },
@@ -602,7 +643,14 @@
       "la_confidence": null,
       "bridge_confidence": "UNRESOLVABLE",
       "bridge_basis": "No CH/LA 'hide/skin' sign in evolution map. LA has oxhide ingot logogram but no syllabic value from hide.",
-      "alternative_readings": []
+      "alternative_readings": [
+        {
+          "source": "di Mino (Tropper-k exploratory)",
+          "value": "qa?",
+          "status": "EXPLORATORY_TIER1",
+          "basis": "#1 LLO candidate under 12=qe (+0.21, 4/10) and Tropper-k 12=ka (+0.81, PMI +0.99, 7/10, L1 0.176, LA qa-qa 4x; wins 8/8 global top-8 triples; all Semitic verbal prefixes/prepositions score <0 by >1.2 pts; B4 √p-n-q dropped 0 BA hits). Tail-sharing control: 2-sign -ra2-ti paradox dissolved (LA 2-sign tails group unrelated roots), but 3-sign B22 qa?-pi-na-*86 <-> B29 ma-pi-na-*86 remains a real morphological tension (9/10 LA 3-sign tails are prefixes/compounds; Ug. mpnm = 0). Acrophony caveat: Ug. qrsů 'fleece, skin' (DULAT p. 701; 0x CUC; KTU 4.705:4,8) is a Hittite loanword (< Hitt. kurša-), not native NWS."
+        }
+      ]
     },
     {
       "pd_sign": 28,
@@ -818,7 +866,14 @@
           "value": "ni"
         }
       ],
-      "alternative_readings": []
+      "alternative_readings": [
+        {
+          "source": "di Mino (Tropper-k exploratory)",
+          "value": "za? / ta? / ne? (OPEN)",
+          "status": "EXPLORATORY_TIER1",
+          "basis": "Joint (PD 36, PD 40) LLO collision crack: Davis's open PD 36 = ni? crashes to #54 (-2.213) vs PD 40 = ni? at #2/#5/#6/#8 (-0.882 to -1.265, -1.33 behind). Freeing PD 36 (100% medial, all pairs negative) gives za? (-0.71, 6/6), ta? (-1.16, 7/8: Canaanite *bi-mattatī / LA MA-TI-TI; Ug. mṭt 'bed' DULAT p. 595 != mṯt 'lady' p. 598 != mtt 'you died' KTU 1.2 IV:1), or ne? (-1.48, 6/6: mnḥt 0x CUC, KTU 4.709/4.808, poetic mnḥy 1.2 I:38)."
+        }
+      ]
     },
     {
       "pd_sign": 37,
@@ -882,7 +937,14 @@
       "la_confidence": null,
       "bridge_confidence": "UNRESOLVABLE",
       "bridge_basis": "No CH/LA 'ox back' sign. Resembles oxhide ingot shape but no syllabic value derived from it.",
-      "alternative_readings": []
+      "alternative_readings": [
+        {
+          "source": "di Mino (Tropper-k exploratory)",
+          "value": "ni?",
+          "status": "EXPLORATORY_TIER1",
+          "basis": "Under 12=qe all candidates score <0 (#3 ni -0.38, 5/7); under Tropper-k 12=ka, ni? becomes sole positive free candidate (+0.04, PMI +0.58, 6/7, L1 0.542) and beats Davis's open PD 36 = ni? jointly (#2/#5/#6/#8 vs #54, +1.33). Reads A2 di?-ni?-ka <-> B10 ti-di?-ni?-te (Ug. /d-n/ DULAT pp. 273-274, KTU 1.16 VI:33,45-46, 1.17 V:7-8; falsifiers: tdnt = 0, dnk = 0, dyn = 0 in CUC/DULAT) and B1 [02]-ka-pu?-ni?-ti (Ug. sg. 'daughter' is bt 192x, pl. bnt 29x, bnt (I) 'construction' DULAT pp. 229-230)."
+        }
+      ]
     },
     {
       "pd_sign": 41,

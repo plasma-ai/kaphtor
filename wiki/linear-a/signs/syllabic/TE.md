@@ -44,6 +44,15 @@ updated: 2026-12-02T11:48:21Z
 - MI-NU-TE = minut (CANDIDATE: Minut)
 - The Linear B value, confirmed in Linear A by one contextual test (Davis 2026b, 18, Table 1.3, after Duhoux 1989)
 
+## Logographic value
+
+| Field | Value |
+|---|---|
+| Reading | terūmā |
+| Meaning | offering/contribution |
+| Confidence | CONFIRMED |
+| Root | r-w-m |
+
 ## Lexicon words written with this sign
 
 | Word | Reading | Confidence |

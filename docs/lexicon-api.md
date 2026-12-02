@@ -1,7 +1,7 @@
 ---
 name: docs/lexicon-api
 title: Linear A Lexicon API & MCP
-desc: Reference for the read-only Linear A Lexicon REST API (api.linear-a.ai), MCP server (mcp.linear-a.ai/mcp), and Markdown/llms.txt endpoints exported from kaphtor, including live probabilistic kernel endpoints.
+desc: Reference for the read-only Linear A Lexicon REST API (api.linear-a.ai), MCP server (mcp.linear-a.ai/mcp), and Markdown/llms.txt endpoints exported from kaphtor, including live probabilistic language-ID endpoints.
 tags: [docs, linear-a, api, mcp, probabilistic-model]
 authors: "di Mino"
 created: 2026-11-23T00:00:00Z
@@ -10,7 +10,7 @@ updated: 2026-11-24T00:00:00Z
 
 # Linear A Lexicon API & MCP
 
-The Linear A Lexicon at [linear-a.ai](https://linear-a.ai/) exposes the committed `kaphtor` research record—words, names, corpus documents, Proto-Semitic roots, signs, research wiki, and live deterministic probabilistic language-identification kernels—through a read-only **REST API**, a **Model Context Protocol (MCP)** server, and plain **Markdown / `llms.txt`** endpoints.
+The Linear A Lexicon at [linear-a.ai](https://linear-a.ai/) exposes the committed `kaphtor` research record—words, names, corpus documents, Proto-Semitic roots, signs, research wiki, and live deterministic probabilistic language-identification tests—through a read-only **REST API**, a **Model Context Protocol (MCP)** server, and plain **Markdown / `llms.txt`** endpoints.
 
 ## Base Endpoints
 
@@ -33,15 +33,15 @@ The Linear A Lexicon at [linear-a.ai](https://linear-a.ai/) exposes the committe
 
 Every REST route maps one-to-one to an MCP tool with identical input and output schemas.
 
-### 1. Live Probabilistic Language-ID Kernels
+### 1. Live Probabilistic Language-ID Evaluation Suite
 
-Backed by the zero-LLM, deterministic twelve-kernel suite in [`models/language-id-kernel/`](../models/language-id-kernel/README.md) under strict Linear B sign values:
+Backed by the zero-LLM, deterministic twelve-test suite in [`models/language-id-kernel/`](../models/language-id-kernel/README.md) under strict Linear B sign values:
 
 | REST Route (`GET`) | MCP Tool | Parameters | Purpose |
 | --- | --- | --- | --- |
-| `/v1/kernel/summary` | `kernel_summary` | *(none)* | Signed twelve-kernel scoreboard (`Kernels A–L`), calibration gates, Bayes factors, backward-projection stress-tests, and permutation p-values |
-| `/v1/kernel/anchors` | `run_anchor_kernel` | `subset` (`full_8`, `drop_3_trade_loans`, `arithmetic_only_2`, `linear_b_cal`), `drop` (comma-separated words), `perms`, `seed`, `beta` | Runs live **Kernel D** consonant-series grid permutations on Linear A pre-linguistic anchors, custom leave-any-out ablations, or the Mycenaean Linear B Greek calibration control |
-| `/v1/kernel/ligatures` | `run_ligature_kernel` | `target` (`linear_a`, `linear_b_cal`), `perms`, `seed`, `beta` | Runs live **Kernel F** commodity ligature acrophony permutations (`GRA`/`OLE`/`VIN`) or the Linear B Greek calibration control |
+| `/v1/kernel/summary` | `kernel_summary` | *(none)* | Signed twelve-test scoreboard (`Tests A–L`), calibration gates, Bayes factors, backward-projection stress-tests, and permutation p-values |
+| `/v1/kernel/anchors` | `run_anchor_kernel` | `subset` (`full_8`, `drop_3_trade_loans`, `arithmetic_only_2`, `linear_b_cal`), `drop` (comma-separated words), `perms`, `seed`, `beta` | Runs live **Test D** consonant-series grid permutations on Linear A pre-linguistic anchors, custom leave-any-out ablations, or the Mycenaean Linear B Greek calibration control |
+| `/v1/kernel/ligatures` | `run_ligature_kernel` | `target` (`linear_a`, `linear_b_cal`), `perms`, `seed`, `beta` | Runs live **Test F** commodity ligature acrophony permutations (`GRA`/`OLE`/`VIN`) or the Linear B Greek calibration control |
 
 ### 2. Direct Record Lookups
 

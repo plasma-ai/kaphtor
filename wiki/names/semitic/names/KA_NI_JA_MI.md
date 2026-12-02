@@ -71,6 +71,6 @@ Read words on the same documents.
 |---|---|---|
 | [[wiki/names/semitic/names/A_MA_WA_SI\|A-MA-WA-SI]] | ʿAmma-wāṣiʾ | the Kinsman who comes forth (El epithet) |
 | I-JA | ʾiya | island |
-| [[wiki/names/hurrian/names/QA_KI_SE_NU_TI\|QA-KI-SE-NU-TI]] | Kaki-šenni-ti | personal name, Hurrian type in -šenni 'brother' |
+| [[wiki/names/hurrian/names/QA_KI_SE_NU_TI\|QA-KI-SE-NU-TI]] | Kakki-šenuti | personal name, Hurrian type in -šenni 'brother' |
 
 <!-- END kaphtor:record -->

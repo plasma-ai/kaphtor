@@ -1,7 +1,7 @@
 ---
 name: models/language-id-kernel/runs
 title: runs
-desc: Timestamped JSON ledgers of the signed Linear A multi-kernel run, Kernel C and D stress-test ablations, and Kernels I, J, K, and L runs.
+desc: Timestamped JSON ledgers of the signed Linear A multi-test run, Test C and D stress-test ablations, and Tests I, J, K, and L runs.
 created: 2026-11-22T00:00:00Z
 updated: 2026-11-30T19:35:44Z
 ---
@@ -32,4 +32,4 @@ updated: 2026-11-30T19:35:44Z
 
 ***
 
-Timestamped, SHA-256-referenced JSON ledgers from the signed Linear A multi-kernel run (`kaphtor-kernel-linear-a-20261122T222434Z.json`), Kernel C/D/I/J/K/L runs, and the exploratory Kernel D′ sensitivity ladder (`kernel-d-sensitivity-2026-11-27.json`).
+Timestamped, SHA-256-referenced JSON ledgers from the signed Linear A multi-test run (`kaphtor-kernel-linear-a-20261122T222434Z.json`), Test C/D/I/J/K/L runs, and the exploratory Test D′ sensitivity ladder (`kernel-d-sensitivity-2026-11-27.json`).

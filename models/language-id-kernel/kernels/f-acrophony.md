@@ -1,13 +1,13 @@
 ---
 name: models/language-id-kernel/kernels/f-acrophony
-title: "Kernel F: Commodity Ligature Acrophony"
+title: "Test F: Commodity Ligature Acrophony"
 desc: "Tests whether Linear A commodity adjunct signs (GRA/OLE/VIN) match initial CV acrophones of Semitic qualifiers, calibrated on Linear B."
 tags: [linear-a, kernel-f, acrophony, ligatures]
 created: 2026-11-23T19:35:00Z
 updated: 2026-11-23T19:35:00Z
 ---
 
-# Kernel F: Commodity Ligature Acrophony
+# Test F: Commodity Ligature Acrophony
 
 [[models/language-id-kernel/kernels/_index|..]]
 
@@ -49,4 +49,4 @@ Tests whether single-sign syllabic adjuncts ligatured onto `GRA` (grain), `OLE` 
 
 ## 6. What It Proves & Honest Limits
 
-Shows strong consonant-specific acrophonic alignment on Linear A commodity adjuncts. However, Kernel J's `--ligatures` check demonstrated that single-syllable acrophones saturate a large uncapped open dictionary (Greek hits 46–48 of ~55 CV syllables, causing Linear B to miss its Greek gate at `p = 0.348`). Kernel F is therefore classified as an **auxiliary** channel behind multi-syllable anchors ([[models/language-id-kernel/kernels/d-anchors|D]] + [[models/language-id-kernel/kernels/j-auto-anchors|J]]) and morphology ([[models/language-id-kernel/kernels/i-morphology|I]]).
+Shows strong consonant-specific acrophonic alignment on Linear A commodity adjuncts. However, Test J's `--ligatures` check demonstrated that single-syllable acrophones saturate a large uncapped open dictionary (Greek hits 46–48 of ~55 CV syllables, causing Linear B to miss its Greek gate at `p = 0.348`). Test F is therefore classified as an **auxiliary** channel behind multi-syllable anchors ([[models/language-id-kernel/kernels/d-anchors|D]] + [[models/language-id-kernel/kernels/j-auto-anchors|J]]) and morphology ([[models/language-id-kernel/kernels/i-morphology|I]]).

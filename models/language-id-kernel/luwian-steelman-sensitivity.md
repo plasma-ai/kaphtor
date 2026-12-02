@@ -1,13 +1,13 @@
 ---
 name: models/language-id-kernel/luwian-steelman-sensitivity
-title: "Luwian Steelman Sensitivity Study (Kernels H, J, E, C)"
-desc: "Exploratory post-registration sensitivity study fortifying the Luwian and Anatolian rival arms across Kernels H, J, E, and C using strictly shipped open-licensed corpora (BONUS_SCRIBA seals, Cammarosano HDN, TLHdig 0.4 lemmas, Sturtevant 1936, IE-CoR, and Molina–Uvarova) without altering any frozen baseline."
+title: "Luwian Steelman Sensitivity Study (Tests H, J, E, C)"
+desc: "Exploratory post-registration sensitivity study fortifying the Luwian and Anatolian rival arms across Tests H, J, E, and C using strictly shipped open-licensed corpora (BONUS_SCRIBA seals, Cammarosano HDN, TLHdig 0.4 lemmas, Sturtevant 1936, IE-CoR, and Molina–Uvarova) without altering any frozen baseline."
 tags: [linear-a, luwian, anatolian, sensitivity-analysis, language-identification, preregistration]
 created: 2026-11-30T19:35:00Z
 updated: 2026-11-30T19:35:00Z
 ---
 
-# Luwian Steelman Sensitivity Study (Kernels H, J, E, C)
+# Luwian Steelman Sensitivity Study (Tests H, J, E, C)
 
 [[models/language-id-kernel/_index|..]]
 
@@ -15,9 +15,9 @@ updated: 2026-11-30T19:35:00Z
 
 ## 1. Motivation & Epistemic Boundary
 
-In the frozen `2026-11-23` multi-kernel baseline, the shipped Anatolian corpus (`data/share-alike/anatolian/tlhdig_docs.jsonl`, TLHdig 0.3) is `99.7%` Hittite (`17,631` Hittite documents / `441,200` words vs. `140` Luwian documents / `1,330` words), Kernel H uses generic Hittite tablet tokens rather than personal names, Kernel E trains its Anatolian arm on Hittite alone, and Kernel J's standalone open-checkout run lacks a shipped open Anatolian dictionary.
+In the frozen `2026-11-23` multi-test baseline, the shipped Anatolian corpus (`data/share-alike/anatolian/tlhdig_docs.jsonl`, TLHdig 0.3) is `99.7%` Hittite (`17,631` Hittite documents / `441,200` words vs. `140` Luwian documents / `1,330` words), Test H uses generic Hittite tablet tokens rather than personal names, Test E trains its Anatolian arm on Hittite alone, and Test J's standalone open-checkout run lacks a shipped open Anatolian dictionary.
 
-This **exploratory post-registration sensitivity study** (`sensitivity_luwian_steelman.py`, pinned ledger [`runs/luwian-steelman-sensitivity-2026-11-30.json`](runs/luwian-steelman-sensitivity-2026-11-30.json)) strengthens the Anatolian/Luwian rival across **Kernels H, J, E, and C** using **100% open-licensed datasets already shipped in `kaphtor`**, while leaving every signed baseline file (`SIGNATURE.txt`, `anchors_d.py`, `onomastics_h.py`, `auto_anchors_j.py`, `verbs_e.py`, `liturgy_c.py`, and `data/share-alike/anatolian/tlhdig_docs.jsonl`) completely untouched.
+This **exploratory post-registration sensitivity study** (`sensitivity_luwian_steelman.py`, pinned ledger [`runs/luwian-steelman-sensitivity-2026-11-30.json`](runs/luwian-steelman-sensitivity-2026-11-30.json)) strengthens the Anatolian/Luwian rival across **Tests H, J, E, and C** using **100% open-licensed datasets already shipped in `kaphtor`**, while leaving every signed baseline file (`SIGNATURE.txt`, `anchors_d.py`, `onomastics_h.py`, `auto_anchors_j.py`, `verbs_e.py`, `liturgy_c.py`, and `data/share-alike/anatolian/tlhdig_docs.jsonl`) completely untouched.
 
 ### Open Shipped Inputs Used
 - `data/share-alike/bonus-scriba/names_in_seals.json` (`1,350` seal attestations / `622` Hittite & Luwian personal-name owners → `219` distinct rendered `≥3`-sign CV forms, CC BY-SA 3.0)
@@ -36,7 +36,7 @@ uv run --no-sync python models/language-id-kernel/sensitivity_luwian_steelman.py
   --check models/language-id-kernel/runs/luwian-steelman-sensitivity-2026-11-30.json
 ```
 
-### 2.1 Kernel H—Structurally-Gated Roster Onomastics (`n = 57` Linear A names, `B = 1,000` perms)
+### 2.1 Test H—Structurally-Gated Roster Onomastics (`n = 57` Linear A names, `B = 1,000` perms)
 
 | Run | Budget/arm | Winner | Ranking (bits/sign, lower is better) | `M(levant_semitic)` | `Z_perm` | `p_perm` |
 |---|---|---|---|---:|---:|---:|
@@ -46,7 +46,7 @@ uv run --no-sync python models/language-id-kernel/sensitivity_luwian_steelman.py
 
 **Interpretation:** Replacing generic Hittite tablet tokens with authentic Late Bronze Age Anatolian/Luwian seal personal names and divine names genuinely improves Anatolian from dead last to **3rd place** (ahead of Kassite and Hurrian), yet Anatolian still trails both shared Cretan Mycenaean Linear B and LBA Levantine Semitic at both `budget = 982` and `budget = 219`.
 
-### 2.2 Kernel J—Zero-Curation Open Dictionary Audit (`B = 2,000` grid perms, `5,040–10,000` concept perms)
+### 2.2 Test J—Zero-Curation Open Dictionary Audit (`B = 2,000` grid perms, `5,040–10,000` concept perms)
 
 Because `auto_anchors_j.py`'s `CONCEPT_PATTERNS` already include German gloss regexes, the four open Anatolian datasets ship **`67` distinct CV concept hits covering all `10/10` concepts** (`TOTAL=12`, `DEFICIT=7`, `BOWL=10`, `JAR=19`, `WHEAT=2`, `TRIPOD=1`, `SWORD=1`, `WOOL=8`, `OIL=6`, `WINE=1`).
 
@@ -58,12 +58,12 @@ Because `auto_anchors_j.py`'s `CONCEPT_PATTERNS` already include German gloss re
 
 **Key diagnostic finding:** On Mycenaean Linear B (`LB_ANCHORS_EXT9`), the open Anatolian dictionary has sufficient Indo-European lexical power to register **Greek's Indo-European cousin relationship** as #2 (`p_perm = 0.0005`, `p_concept = 0.0431`) while rejecting Semitic (`p_concept = 0.288`). On Linear A, the exact same open Anatolian dictionary collapses completely to null (`p_concept = 0.690–0.760`), while **Semitic remains the sole dual-null pass**.
 
-### 2.3 Kernel E—Verbal Edge Frames (`n = 46` Linear A votive `≥4`-sign words, `B = 1,000` perms)
+### 2.3 Test E—Verbal Edge Frames (`n = 46` Linear A votive `≥4`-sign words, `B = 1,000` perms)
 
 - **Dev calibration (`6/6` pass, `budget = 266`):** Every arm self-identifies on held-out dev words, including **`luwian_shipped`** (`15.474` bits/word on Luwian dev vs. `17.527` Hittite and `25.290` Semitic).
 - **Linear A target (`budget = 266`):** `luwian_shipped` places **4th** (`25.4869` bits/word), worse than `hurrian` (`24.1319`), `semitic_verbs` (`24.2628`), and `anatolian_hittite` (`24.8635`), ahead only of `latin` (`26.8309`) and `greek` (`27.3549`). *(Honest limit: shrinking the equalized budget from `1,986` down to `266` to accommodate the small shipped Luwian training pool introduces variance that lets Hurrian edge Semitic by `0.13` bits; in the higher-budget `TLHdig 0.4 + Yates` supplementary run at `budget = 449`, `semitic_verbs` remains #1 at `24.1380` while Luwian remains 4th at `25.7945`.)*
 
-### 2.4 Kernel C—Liturgical Cohesion on `IO Za 2` (`K = 300`, `B = 1,000` perms)
+### 2.4 Test C—Liturgical Cohesion on `IO Za 2` (`K = 300`, `B = 1,000` perms)
 
 | Arm (`K = 300`) | Score | `perm_mean` | `Z_perm` | `p_perm` |
 |---|---:|---:|---:|---:|
@@ -82,6 +82,6 @@ Isolating pure Luwian tokens from Hittite slightly lifts the raw score (`0.0204`
 
 An offline supplementary run incorporating non-redistributed/local resources (the 5,765-row centralized Anatolian dictionary, a 1,182-row pure Cuneiform/Hieroglyphic Luwian slice from Melchert CLL + ACLT + eDiAna, full TLHdig 0.4 `Luw` tokens [`2,116` rendered tokens], and Yates Luwian verbal clauses) yields the same conclusion:
 
-- **Kernel J (`5,765`-row Anatolian, `188` hits across `9/10` concepts):** `LA_ANCHORS_8` reaches `LL = -32.33, p_perm = 0.0002, p_concept = 0.0718` (`LA_DEDUP_9`: `p_concept = 0.171`)—still non-significant on concept specificity, while **pure Luwian (`1,182` rows)** drops to `LL = -40.32, p_concept = 0.557`.
-- **Kernel E (`TLHdig 0.4 + Yates`, `budget = 449`):** `6/6` dev calibration passes (`15.129` on Luwian dev); `semitic_verbs` wins Linear A (`24.1380`), `luwian` places 4th (`25.7945`).
-- **Kernel C (`TLHdig 0.4` top-300 `Luw`):** `score = 0.0306, Z_perm = +0.337, p_perm = 0.334` (still null behind `hebrew_lit`, `p = 0.027`).
+- **Test J (`5,765`-row Anatolian, `188` hits across `9/10` concepts):** `LA_ANCHORS_8` reaches `LL = -32.33, p_perm = 0.0002, p_concept = 0.0718` (`LA_DEDUP_9`: `p_concept = 0.171`)—still non-significant on concept specificity, while **pure Luwian (`1,182` rows)** drops to `LL = -40.32, p_concept = 0.557`.
+- **Test E (`TLHdig 0.4 + Yates`, `budget = 449`):** `6/6` dev calibration passes (`15.129` on Luwian dev); `semitic_verbs` wins Linear A (`24.1380`), `luwian` places 4th (`25.7945`).
+- **Test C (`TLHdig 0.4` top-300 `Luw`):** `score = 0.0306, Z_perm = +0.337, p_perm = 0.334` (still null behind `hebrew_lit`, `p = 0.027`).

@@ -9,7 +9,7 @@ site: "Malia, Palais"
 period: "MM III"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-03T00:51:40Z
 ---
 
 # CHIC_120 — Tablet #120 (Malia)
@@ -52,6 +52,21 @@ updated: 2026-11-30T18:47:11Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_073|CH_073]] (circle / ring), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_013|CH_013]] (bull/calf head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_050|CH_050]] (upright arrow / spear), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_025|CH_025]] (leafy branch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_016|CH_016]] (bird in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_008|CH_008]] (hand), [[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (handled vessel / pot).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | r.A: 073-049-013 |
+| Words | KU-TA\*/TI\*-RE, TI\*-DA\*-DU, \[008\]-SA-RE |
+| Notes | Malia Palace clay tablet attesting the u-grade partner of Xida prism CHIC_312 (047-049-013). |
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/KU_TA_TI_RE\|KU-TA\*/TI\*-RE]] | `073-049-013` | Tier 1 (SPECULATIVE) | craftsman/guild title or Kothar variant (Malia Palace tablets CHIC_119 \[49 units\] & CHIC_120; pairs with CHIC_312 ka-ta\*/ti\*-re) |
 
 ## Significance
 

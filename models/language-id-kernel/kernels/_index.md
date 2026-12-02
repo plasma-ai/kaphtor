@@ -1,13 +1,13 @@
 ---
 name: models/language-id-kernel/kernels
-title: "Individual Kernel Reference Docs (Kernels A–L)"
-desc: "Per-kernel technical specifications covering method, corpora called, calibration gates, verified Linear A ledgers, and honest limits for all twelve probabilistic kernels (A–L)."
+title: "Individual Test Reference Docs (Tests A–L)"
+desc: "Per-test technical specifications covering method, corpora called, calibration gates, verified Linear A ledgers, and honest limits for all twelve probabilistic tests (A–L)."
 tags: [linear-a, probabilistic-model, kernels, reference]
 created: 2026-11-23T19:35:00Z
 updated: 2026-11-25T02:10:00Z
 ---
 
-# Individual Kernel Reference Docs (Kernels A–L)
+# Individual Test Reference Docs (Tests A–L)
 
 [[models/language-id-kernel/_index|..]]
 
@@ -37,19 +37,19 @@ updated: 2026-11-25T02:10:00Z
 
 ***
 
-Each document below isolates one kernel in `models/language-id-kernel/`, recording its exact script, statistical model, shipped reference corpora, known-language calibration gate, verbatim Linear A run numbers, and methodological limits. All twelve kernels run deterministically with zero LLMs, zero project-lexicon inputs, and strict Linear B sign values alone.
+Each document below isolates one test in `models/language-id-kernel/`, recording its exact script, statistical model, shipped reference corpora, known-language calibration gate, verbatim Linear A run numbers, and methodological limits. All twelve tests run deterministically with zero LLMs, zero project-lexicon inputs, and strict Linear B sign values alone.
 
-| Channel Group | Kernel | Script | Role |
+| Channel Group | Test | Script | Role |
 | --- | --- | --- | --- |
 | Macro-Typology | [[models/language-id-kernel/kernels/a-word-shape|Kernel A: Word-Shape LID]] | `lid.py` + `pilot_fix1.py` | Primary macro-typology (`A+B+D`) |
-| Macro-Typology | [[models/language-id-kernel/kernels/b-kober-trios|Kernel B: Unsupervised Kober Trios]] | `kober_b.py` | Primary macro-typology (`A+B+D`) |
-| Register | [[models/language-id-kernel/kernels/c-liturgy|Kernel C: Liturgical Cohesion]] | `liturgy_c.py` | Supporting (`IO Za 2` & vessel family) |
+| Macro-Typology | [[models/language-id-kernel/kernels/b-kober-trios|Test B: Unsupervised Kober Trios]] | `kober_b.py` | Primary macro-typology (`A+B+D`) |
+| Register | [[models/language-id-kernel/kernels/c-liturgy|Test C: Liturgical Cohesion]] | `liturgy_c.py` | Supporting (`IO Za 2` & vessel family) |
 | Lexical Anchors | [[models/language-id-kernel/kernels/d-anchors|Kernel D: Pre-Linguistic Anchors]] | `anchors_d.py` | **Primary phonetic proof** (`A+B+D`) |
 | Morphology | [[models/language-id-kernel/kernels/e-verbal-frames|Kernel E: Verbal Edge-Frames]] | `verbs_e.py` | Exploratory (votive `>=4`-sign) |
-| Lexical Anchors | [[models/language-id-kernel/kernels/f-acrophony|Kernel F: Ligature Acrophony]] | `acrophony_f.py` | Auxiliary phonetic |
-| Dialect | [[models/language-id-kernel/kernels/g-dialect|Kernel G: Palaikastro Dialect]] | `dialect_g.py` | Supporting phonological coherence |
-| Onomastics | [[models/language-id-kernel/kernels/h-onomastics|Kernel H: Roster Onomastics]] | `onomastics_h.py` | Cultural/onomastic milieu |
-| Morphology | [[models/language-id-kernel/kernels/i-morphology|Kernel I: Bound Affix Morphology]] | `morphology_i.py` | **Primary grammatical proof** |
+| Lexical Anchors | [[models/language-id-kernel/kernels/f-acrophony|Test F: Ligature Acrophony]] | `acrophony_f.py` | Auxiliary phonetic |
+| Dialect | [[models/language-id-kernel/kernels/g-dialect|Test G: Palaikastro Dialect]] | `dialect_g.py` | Supporting phonological coherence |
+| Onomastics | [[models/language-id-kernel/kernels/h-onomastics|Test H: Roster Onomastics]] | `onomastics_h.py` | Cultural/onomastic milieu |
+| Morphology | [[models/language-id-kernel/kernels/i-morphology|Test I: Bound Affix Morphology]] | `morphology_i.py` | **Primary grammatical proof** |
 | Lexical Anchors | [[models/language-id-kernel/kernels/j-auto-anchors|Kernel J: Zero-Curation Dict Audit]] | `auto_anchors_j.py` | **Primary anti-bias audit** |
-| Metrology | [[models/language-id-kernel/kernels/k-fractions|Kernel K: Corazza–Ferrara Fractions]] | `fractions_k.py` | **Accounting-only confirmation + 3D ledger** |
+| Metrology | [[models/language-id-kernel/kernels/k-fractions|Test K: Corazza–Ferrara Fractions]] | `fractions_k.py` | **Accounting-only confirmation + 3D ledger** |
 | Robustness | [[models/language-id-kernel/kernels/l-homomorph|Kernel L: Backward-Projection Audit]] | `homomorph_l.py` | **Adversarial stress-test & negative controls** |

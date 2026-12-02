@@ -1,13 +1,13 @@
 ---
 name: models/language-id-kernel/kernels/b-kober-trios
-title: "Kernel B: Unsupervised Kober Trios"
+title: "Test B: Unsupervised Kober Trios"
 desc: "Unsupervised extraction and hierarchical Witten-Bell modeling of stem-sharing paradigm transitions (Kober pairs and trios) over strict-Linear-B words."
 tags: [linear-a, kernel-b, kober-trios, typology]
 created: 2026-11-23T19:35:00Z
 updated: 2026-11-23T19:35:00Z
 ---
 
-# Kernel B: Unsupervised Kober Trios
+# Test B: Unsupervised Kober Trios
 
 [[models/language-id-kernel/kernels/_index|..]]
 
@@ -27,7 +27,7 @@ Automatically extracts stem-sharing word pairs and connected components ("Kober 
 ## 3. Data Called Upon
 
 - **Target:** Unsupervised transitions extracted from the 505 distinct undamaged strict-Linear-B Linear A word types (`data/linear-a/corpus.json`).
-- **Training arms:** The same 6 shipped family arms (`MIN_ARM = 800`) and DAMOS-verified Linear B control described in [[models/language-id-kernel/kernels/a-word-shape|Kernel A]].
+- **Training arms:** The same 6 shipped family arms (`MIN_ARM = 800`) and DAMOS-verified Linear B control described in [[models/language-id-kernel/kernels/a-word-shape|Test A]].
 
 ## 4. Calibration Gate (`pilot_kober_b.py`, `plene`, $N_{\text{tr}} = 2{,}900$)
 
@@ -47,4 +47,4 @@ Automatically extracts stem-sharing word pairs and connected components ("Kober 
 
 ## 6. What It Proves & Honest Limits
 
-Kernel B confirms that Linear A's unsupervised stem-alternation profile aligns best with Semitic in raw bits per transition, while its consonant-grid null (`Z_perm = -1.087`) shows that this broad transition statistic captures vowel/length typology rather than consonant-specific affix identity (which is isolated by [[models/language-id-kernel/kernels/i-morphology|Kernel I]]).
+Test B confirms that Linear A's unsupervised stem-alternation profile aligns best with Semitic in raw bits per transition, while its consonant-grid null (`Z_perm = -1.087`) shows that this broad transition statistic captures vowel/length typology rather than consonant-specific affix identity (which is isolated by [[models/language-id-kernel/kernels/i-morphology|Test I]]).

@@ -1,13 +1,13 @@
 ---
 name: models/language-id-kernel/kernels/a-word-shape
-title: "Kernel A: Word-Shape Forward LID"
+title: "Test A: Word-Shape Forward LID"
 desc: "Pooled sign-parity Witten-Bell 3-gram CV language identification across all 505 undamaged strict-Linear-B Linear A word types."
 tags: [linear-a, kernel-a, phonotactics, typology]
 created: 2026-11-23T19:35:00Z
 updated: 2026-11-23T19:35:00Z
 ---
 
-# Kernel A: Word-Shape Forward LID
+# Test A: Word-Shape Forward LID
 
 [[models/language-id-kernel/kernels/_index|..]]
 
@@ -55,4 +55,4 @@ Trains pooled family Witten-Bell 3-gram models over CV sign keys `(series, vowel
 
 ## 6. What It Proves & Honest Limits
 
-Kernel A establishes that Linear A's corpus-wide **syllabic and `/a, i, u/` vowel-core phonotactics** fit Semitic best among modeled families, while proving via the consonant-grid null (`Z_perm = -0.213`) that whole-corpus 3-gram fit alone reflects vowel-core macro-typology rather than consonant-specific identity.
+Test A establishes that Linear A's corpus-wide **syllabic and `/a, i, u/` vowel-core phonotactics** fit Semitic best among modeled families, while proving via the consonant-grid null (`Z_perm = -0.213`) that whole-corpus 3-gram fit alone reflects vowel-core macro-typology rather than consonant-specific identity.

@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-CR Zf 1 A-MA-WA-SI · KA-NI-JA-MI · I-JA · QA-KI-SE-NU-TI · A-TA-DE: I-JA complete, after KA-NI-JA-MI qāniy-yammi 'Creator of the Sea', sea and island as a pair. KN Za 10b I-JA\[ breaks after JA (GORILA IV, 9). ʾiy 'island', as Hebrew ʾî Kaptôr, Crete itself (Jer 47:4), and Phoenician ʾy ʾlšy, Cyprus. Rivals: the vocative yā; the name element ʾIyya 'where?' (Emar i-ia; GlOS 1, 59). See A-JE.
+CR Zf 1 A-MA-WA-SI · KA-NI-JA-MI · I-JA · QA-KI-SE-NU-TI · A-TA-DE: I-JA complete, after KA-NI-JA-MI qāniy-yammi 'Creator of the Sea', which it completes: 'the Sea of the Isle', the isle perhaps Crete itself. KN Za 10b I-JA\[ breaks after JA (GORILA IV, 9). ʾiy 'island', as Hebrew ʾî Kaptôr, Crete itself (Jer 47:4), and Phoenician ʾy ʾlšy, Cyprus. Rivals: the vocative yā; the name element ʾIyya 'where?' (Emar i-ia; GlOS 1, 59). See A-JE.
 
 ### Cognates
 
@@ -66,6 +66,6 @@ di Mino; DULAT; GlOS 1; Krahmalkov 2000; GORILA IV
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/CR/CRZf/CRZf1\|CRZf1]] | ʾiya | island | CANDIDATE |
+| [[wiki/linear-a/inscriptions/CR/CRZf/CRZf1\|CRZf1]] | ʾiya | of the isle, perhaps Crete itself | CANDIDATE |
 
 <!-- END kaphtor:record -->

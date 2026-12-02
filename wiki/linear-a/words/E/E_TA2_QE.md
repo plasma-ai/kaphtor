@@ -31,6 +31,6 @@ updated: 2026-10-24T16:17:50Z
 
 Status **role only** (classed by role only (onomasticon type or translation label), no reading); role personal name.
 
-PH Wg 45 (formerly PH Wc 45), an MM II nodule from Vano 25. GORILA's drawing shows the strokes as broken outlines (GORILA II 96). Younger marks all three signs doubtful and calls the reading very doubtful (Younger, Linear A Texts). Not readable.
+PH Wg 45 (formerly PH Wc 45), an MM II nodule from Vano 25. The photograph shows no legible sign, and GORILA's drawing gives three broken outlines (GORILA II 96). Younger marks all three signs doubtful (Younger, Linear A Texts). Not readable.
 
 <!-- END kaphtor:record -->

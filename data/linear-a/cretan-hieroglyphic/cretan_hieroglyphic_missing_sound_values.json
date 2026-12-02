@@ -1,11 +1,11 @@
 {
   "schema": "cretan_hieroglyphic_missing_sound_values_v1",
   "title": "Cretan Hieroglyphic Missing Sound Values Map (vs. Complete Linear A Syllabary)",
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "policy": {
     "merge_into_linear_a": false,
     "promotion_allowed": false,
-    "notes": "Diagnostic coverage primitive comparing Linear A syllabic inventory against Cretan Hieroglyphic verified & speculative sign values."
+    "notes": "Diagnostic coverage primitive comparing Linear A syllabic inventory against Cretan Hieroglyphic verified & speculative sign values. Homophony note (2026-12-02): given ~98 retained CH signs (FMV 2021) and the 013+031=re precedent, unvalued m- leads (CH_071 water, CH_059 staff) may represent ma/ma₂ homophones or rivals to CANDIDATE CH_054=ma as well as missing me/mi/mu. Phonemic-collapse note (2026-12-02): MC-LLO controls across CHIC and post-CHIC archives indicate two independent CH->LA series splits where distinct co-occurring CH signs project onto one Linear A syllable: dental CH_036 (gate, *dal-t-) vs CH_057 (plow) -> LA da, and labial CH_020 (bee, Eg. bjt) vs CH_050 (arrow/spear) -> LA pi."
   },
   "summary": {
     "total_linear_a_distinct_values": 52,
@@ -18,7 +18,15 @@
     "la_token_mass_covered_by_expanded14_strict_pct": 47.3,
     "la_token_mass_covered_by_expanded14_coarse_pct": 48.9,
     "la_token_mass_covered_incl_unverified_pct": 70.6,
-    "la_token_mass_completely_missing_pct": 29.4
+    "la_token_mass_completely_missing_pct": 29.4,
+    "covered_expanded14": 12,
+    "coarse_only": 1,
+    "unverified_hypothesis_only": 13,
+    "missing_no_active_ch_sign": 26,
+    "covered_or_hypothesized_la_tokens": 3226,
+    "total_la_tokens": 4612,
+    "covered_or_hypothesized_pct": 69.9,
+    "missing_pct": 30.1
   },
   "values": [
     {
@@ -29,7 +37,9 @@
       "linear_a_corpus_freq": 306,
       "ch_coverage_status": "COVERED_EXPANDED14",
       "ch_expanded14": "CH_073",
-      "ch_active_sign_values_json": [],
+      "ch_active_sign_values_json": [
+        "CH_073 (CANDIDATE)"
+      ],
       "ch_rejected_historical": [],
       "k1_sem_egy_unvalued_ch_candidates": [],
       "k1_k5_leads_and_notes": []
@@ -42,9 +52,11 @@
       "linear_a_corpus_freq": 282,
       "ch_coverage_status": "COVERED_EXPANDED14",
       "ch_expanded14": "CH_047",
-      "ch_active_sign_values_json": [],
+      "ch_active_sign_values_json": [
+        "CH_047 (CANDIDATE)"
+      ],
       "ch_rejected_historical": [
-        "CH_047 (REJECTED)"
+        "CH_047 (REJECTED prior to Expanded-14)"
       ],
       "k1_sem_egy_unvalued_ch_candidates": [],
       "k1_k5_leads_and_notes": []
@@ -55,14 +67,19 @@
         "AB41"
       ],
       "linear_a_corpus_freq": 237,
-      "ch_coverage_status": "COVERED_EXPANDED14",
-      "ch_expanded14": "CH_011",
+      "ch_coverage_status": "UNVERIFIED_HYPOTHESIS_ONLY",
+      "ch_expanded14": null,
       "ch_active_sign_values_json": [
-        "CH_011 (SPECULATIVE)"
+        "CH_053 (SPECULATIVE)"
       ],
       "ch_rejected_historical": [],
       "k1_sem_egy_unvalued_ch_candidates": [],
-      "k1_k5_leads_and_notes": []
+      "k1_k5_leads_and_notes": [
+        "MC-LLO check: CH_011=si ranks #3/36 Clay (p_MC=0.1119) & #4/36 ALL-CHIC (p_MC=0.1924), trailing CH_011=i (#1, p_MC=0.0420). CH_053 (amphora) scores #1 si on ALL-CHIC (4/5, p_MC=0.0245; Clay prefers qa). Note: CH_011 remains SPECULATIVE in cretan_hieroglyphic_sign_values.json.",
+        "Full-48 Hub / Domino (Exp18): CH_053 (two-handled jug/amphora) ranks #1/32 free=si (5/6, 5 dist+, p_MC=0.0220; Full-48 #1 sa p=0.0060, #2 si—both s-series!). Ideographic-phonetic double check: CHIC_065 a 047-053 1 = ka-si* 1 (Knossos wine/vessel bar) <-> LA HT Wa 1027 KA-SI & DULAT pp.454-455 ks ('cup, goblet') / p.466 kṯ ('flask, jar, measure'), plus CHIC_151 042-053 = a-si* <-> LA HT 9b A-SI.",
+        "Cross-media & word-level control: CH_053=si Clay #3/48 (L1=0.23, 3/3) & Seals #5/48 (2/2), ALL L1=0.08; 2/3 exact LA word hits (KA-SI, A-SI; max possible in 32 free syls, 5-sign p_word=0.0320) -> added locally as SPECULATIVE (replaces old CH_011=si)."
+      ],
+      "ch_expanded14_historical": "CH_011"
     },
     {
       "sound_value": "a",
@@ -91,8 +108,12 @@
       "ch_rejected_historical": [
         "CH_070 (REJECTED)"
       ],
-      "k1_sem_egy_unvalued_ch_candidates": [],
-      "k1_k5_leads_and_notes": []
+      "k1_sem_egy_unvalued_ch_candidates": [
+        "CH_046 (bent leg/limb)"
+      ],
+      "k1_k5_leads_and_notes": [
+        "CH_046 (untested acrophonic lead: convergent Sem. *rigl- + Eg. rd -> r-)"
+      ]
     },
     {
       "sound_value": "i",
@@ -103,7 +124,8 @@
       "ch_coverage_status": "UNVERIFIED_HYPOTHESIS_ONLY",
       "ch_expanded14": null,
       "ch_active_sign_values_json": [
-        "CH_008 (SPECULATIVE)"
+        "CH_008 (SPECULATIVE)",
+        "CH_011 (SPECULATIVE)"
       ],
       "ch_rejected_historical": [],
       "k1_sem_egy_unvalued_ch_candidates": [
@@ -115,7 +137,11 @@
       ],
       "k1_k5_leads_and_notes": [
         "CH_009 (K1 *ʾid-, K3 93% Clay pick, held q_J=0.158)",
-        "CH_057 (K1 *ʾin(V)g-, K3 93% Clay pick, held q_J=0.158)"
+        "CH_057 (K1 *ʾin(V)g-, K3 93% Clay pick, held q_J=0.158)",
+        "Arkalochori Axe hoard control (AR Zf 1-2 I-DA-MA-TE backs AA01/PD02=i)",
+        "MC-LLO (2,000 shuffles): CH_011 (frontal horned head) wins #1/36 i on ALL-CHIC (7/7 hits, p_MC=0.0420) & Clay (5/5, L1=0.12, p_MC=0.0565; cf. Eg. jḥ 'ox'), outscoring both CH_008=i (p_MC=0.14–0.18) and CH_011=si (p_MC=0.11–0.19); alternates with CH_049 word-finally in Petras minimal pair PE_Ha_003 (042-023-011) vs PE_He_006 (042-023-049).",
+        "Full-48 Hub / Domino (Exp18): CH_011 (frontal horned head) snaps to #1/48 BOTH full- & free-pool (9/9 hits, 4 dist+ da-i/i-du/i-ja/i-pi, comb=+0.23, p_MC=0.0080, beating every hub!); unlocks 011-056 i*-du (CHIC_024/297), 011-038-016 i*-ja-ki, and locks clay-only 042-...-011 circumfix (p=0.00476) as a-...-i (PE_Ha_003 a-ri*-i*). Honest collision: emblem-stripped CH_044 also ranks #1/48=i (5/6, p_MC=0.0325, weaker).",
+        "Cross-media & word-level control: CH_011=i Clay #1/48 (L1=0.29, 5/5) & Seals #6/48 (1/1); resolves CH_044 collision (fails clay #13/48); 5-sign bundle LA p_word=0.0320 -> added locally as SPECULATIVE."
       ]
     },
     {
@@ -147,11 +173,15 @@
         "CH_062 (REJECTED)"
       ],
       "k1_sem_egy_unvalued_ch_candidates": [
-        "CH_028* (three-pronged plant / branch)"
+        "CH_028* (three-pronged plant / branch)",
+        "CH_045 (serrated saw)",
+        "CH_053 (amphora)",
+        "CH_068 (feather)"
       ],
       "k1_k5_leads_and_notes": [
         "CH_028 (K1 *naniḳ-, K3 clay -0.26)",
-        "CH_070 (K5 Clay/All LA argmax, null)"
+        "CH_070 (K5 Clay/All LA argmax, null)",
+        "Untested Sem. acrophonic leads CH_045 (*nasār-), CH_053 (*nabl-), CH_068 (*nāṣ(y)-)"
       ]
     },
     {
@@ -160,14 +190,17 @@
         "AB59"
       ],
       "linear_a_corpus_freq": 163,
-      "ch_coverage_status": "COVERED_EXPANDED14",
-      "ch_expanded14": "CH_034",
-      "ch_active_sign_values_json": [
-        "CH_034 (SPECULATIVE)"
-      ],
+      "ch_coverage_status": "MISSING_NO_ACTIVE_CH_SIGN",
+      "ch_expanded14": null,
+      "ch_active_sign_values_json": [],
       "ch_rejected_historical": [],
       "k1_sem_egy_unvalued_ch_candidates": [],
-      "k1_k5_leads_and_notes": []
+      "k1_k5_leads_and_notes": [
+        "MC-LLO check: CH_034=ta fails LLO (#9/36 Clay p_MC=0.4333, #10/36 ALL p_MC=0.5622; remains SPECULATIVE in sign_values.json). Alternative ta leads: CH_010 (#1 Clay & ALL, 66/67 hits -> 038-010-031 ja-ta-re?), CH_092 (14/14 hits, L1=0.13 -> 036-092-031 da-ta-re?, cf. LA HT 88 DA-TA-RE), and CH_070 (#3 Clay, 16/20, Sem. *taw-).",
+        "Full-48 Hub Stress-Test: CH_063 wins #1/48 ta (5/5, 4 dist+, p_MC=0.0490).",
+        "Full-48 Hub / Ventris C-Grid: CH_049 (drooping arrow) wins #1/48 exact >=3-syl LA crossword fill for ta (p=1/48=0.0208: ZA 10b A-MI-TA & KH 41 KA-TA-RE) and locks t-series 6/11 (p_C_grid=0.0425), matching 12-doc co-occurrence with CH_050=ti (adjacent 049-050 = ta-ti on CHIC_178/180). Active ti-vs-ta adjudication."
+      ],
+      "ch_expanded14_historical": "CH_034"
     },
     {
       "sound_value": "te",
@@ -178,12 +211,15 @@
       "ch_coverage_status": "UNVERIFIED_HYPOTHESIS_ONLY",
       "ch_expanded14": null,
       "ch_active_sign_values_json": [
-        "CH_025 (SPECULATIVE)"
+        "CH_025 (SPECULATIVE)",
+        "CH_029 (SPECULATIVE)"
       ],
       "ch_rejected_historical": [],
       "k1_sem_egy_unvalued_ch_candidates": [],
       "k1_k5_leads_and_notes": [
-        "CH_061 (K5 Clay/All LA argmax, null; K1 Hittite rival)"
+        "CH_061 (K5 Clay/All LA argmax, null; K1 Hittite rival)",
+        "Full-48 Hub / Ventris C-Grid: Blind discovery CH_029 (branching fern / palm frond) = te! Locks 4/4 (100%) >=3-syl Exp23 frames in the t-series (p_C_grid=0.0475: PH Zb 4 I-JA-TE, ARKH 2 SI-DA-TE, IO Za 14/15 SI-RU-TE, PK 1 MA-TE-TI) + blind graphic identity with AB 04 = te -> added locally as SPECULATIVE.",
+        "Full-48 Hub / Semantic Note: CH_029=te reads CHIC_038 a 019-077-029 as sa-ru-te* <-> Semitic -ūt abstract *ŝarrūt- / Akk. šarrūtu 'kingship, queenship, sovereignty' (DULAT p.829 šr III, SED 3463 *ŝarr-), forming an a/i minimal pair with Linear A IO Za 14/15 SI-RU-TE (šīrūt 'hymnody' in -ūt); CHIC_072 i*-ja-te* <-> LA PH Zb 4 I-JA-TE (0 non-Semitic rivals)."
       ]
     },
     {
@@ -211,11 +247,18 @@
       "ch_expanded14": null,
       "ch_active_sign_values_json": [
         "CH_027 (SPECULATIVE)",
-        "CH_043 (SPECULATIVE)"
+        "CH_043 (SPECULATIVE)",
+        "CH_057 (SPECULATIVE)"
       ],
       "ch_rejected_historical": [],
       "k1_sem_egy_unvalued_ch_candidates": [],
-      "k1_k5_leads_and_notes": []
+      "k1_k5_leads_and_notes": [
+        "MC-LLO (2,000 shuffles): CH_057 (plow) wins #1/36 da on Clay (8/9 hits, p_MC=0.0150) & ALL-CHIC (11/12, p_MC=0.0145) + Petras out-of-sample PE_Hh_016 (re-da 1/1).",
+        "MC-LLO (2,000 shuffles): CH_036 (gate/portal) wins #1/36 da on Clay (2/2, p_MC=0.0175) & ALL-CHIC (5/6, p_MC=0.0305), matching Sem. *dal-t- (DULAT p. 269 dlt (I) 'door'). Co-occurs with CH_057 (CHIC_112, CHIC_306) -> CH dental-series split collapsing onto LA AB01 da.",
+        "Full-48 Hub Stress-Test: CH_057=da survives #1/48 against all locked hubs (12/13, 5 dist+, p_MC=0.0140); CH_036 yields to locked hub ma (p_MC=0.0035) when hubs are unlocked.",
+        "Cross-media hold-out: Clay #1/48 (+0.67 over #2 su, 9/10) -> added locally as SPECULATIVE in sign_values.json (p_word=0.3198 caps at SPECULATIVE).",
+        "Full-48 Hub / Stratigraphy: CH_057=da skews 80% (8/10) to BULK 100+ clay headers; seal rival CH_036 (gate) is an elite hard-stone marker (15/57 HARD vs 2/46 SOFT, p=0.00292; 036-092[-031] 8.9x HARD, p=0.01079)."
+      ]
     },
     {
       "sound_value": "ni",
@@ -238,8 +281,8 @@
         "AB67"
       ],
       "linear_a_corpus_freq": 125,
-      "ch_coverage_status": "UNVERIFIED_HYPOTHESIS_ONLY",
-      "ch_expanded14": null,
+      "ch_coverage_status": "COVERED_EXPANDED14",
+      "ch_expanded14": "CH_016",
       "ch_active_sign_values_json": [
         "CH_016 (CANDIDATE)"
       ],
@@ -256,7 +299,7 @@
       ],
       "linear_a_corpus_freq": 124,
       "ch_coverage_status": "COVERED_EXPANDED14",
-      "ch_expanded14": "CH_031",
+      "ch_expanded14": "CH_013/CH_031",
       "ch_active_sign_values_json": [
         "CH_013 (CANDIDATE)",
         "CH_031 (CANDIDATE)"
@@ -278,7 +321,9 @@
       ],
       "ch_rejected_historical": [],
       "k1_sem_egy_unvalued_ch_candidates": [],
-      "k1_k5_leads_and_notes": []
+      "k1_k5_leads_and_notes": [
+        "Full-48 Hub / Stratigraphy: CH_095=ra is the ONLY seal sign significantly enriched on soft steatite/ivory (6/46 SOFT vs 1/57 HARD, Fisher p=0.04299), matching the Prepalatial EM III–MM IA Archanes horizon."
+      ]
     },
     {
       "sound_value": "ma",
@@ -305,8 +350,13 @@
       "ch_expanded14": null,
       "ch_active_sign_values_json": [],
       "ch_rejected_historical": [],
-      "k1_sem_egy_unvalued_ch_candidates": [],
-      "k1_k5_leads_and_notes": []
+      "k1_sem_egy_unvalued_ch_candidates": [
+        "CH_006 (crossed arms)",
+        "CH_007 (bent arm)"
+      ],
+      "k1_k5_leads_and_notes": [
+        "Untested Sem. acrophonic leads CH_006/CH_007 (*ḏVrāʕ- 'forearm' -> d-)"
+      ]
     },
     {
       "sound_value": "ti",
@@ -314,14 +364,22 @@
         "AB37"
       ],
       "linear_a_corpus_freq": 105,
-      "ch_coverage_status": "COVERED_EXPANDED14",
-      "ch_expanded14": "CH_049",
+      "ch_coverage_status": "UNVERIFIED_HYPOTHESIS_ONLY",
+      "ch_expanded14": null,
       "ch_active_sign_values_json": [
-        "CH_049 (SPECULATIVE)"
+        "CH_049 (SPECULATIVE)",
+        "CH_050 (SPECULATIVE)"
       ],
       "ch_rejected_historical": [],
       "k1_sem_egy_unvalued_ch_candidates": [],
-      "k1_k5_leads_and_notes": []
+      "k1_k5_leads_and_notes": [
+        "Emblem-isolation & MC-LLO check: CH_049 is 64.9% free on Clay (24/37 outside frozen 044-049); stripping 044-049 tightens #1/36 ti to L1=0.13 (21/33/46%, 8/12 hits; bigram PMI alone p_MC=0.4053 -> graphic AB37 + positional convergence, not standalone PMI lock). Unlocks ka-/ku- pair CHIC_312 (047-049-013) vs CHIC_120 (073-049-013) (cf. DULAT kṯr/ktr). Note: CH_049 remains SPECULATIVE in sign_values.json.",
+        "Cross-media hold-out: Clay #2/48 (L1=0.10, 8/12, behind hub ra only), Seals #16/48 (fails) -> stays SPECULATIVE.",
+        "Full-48 Hub / Domino (Exp18): CH_050 (upright arrow/spear) flips off hub ja to #1/48 BOTH full- & free-pool (11/14 hits, 9 dist+, p_MC=0.0110), unlocking CHIC_264 013-050 re-ti* <-> LA MA 2b/MI Zb 3 RE-TI (2x) and CHIC_120 ti*-da-du. Crucial paleographic proof: CH_049 and CH_050 co-occur on 12 CHIC docs incl. direct adjacency 049-050 (CHIC_178, CHIC_180) and Malia tablets CHIC_119-120 -> distinct phonemes (e.g. ti vs ti2/dental split), NOT allographs. CH_061 (bulk clay-bar final p=0.000822) also flips to free#1=ti (14/20) with Knossos semantic cluster (CHIC_032 a: du-ka-re dkr vs b: da-ka-ti* DULAT p.276 dqt; a-ma-ti* 1640; sa-mi-ti* 1300[), but p_MC=0.2049 is NOT statistically significant—do not promote.",
+        "Cross-media & positional split: CH_050=ti Clay #3/48 & ALL #1/48 (9 dist+, MA 2b RE-TI, 40.0% initial vs CH_049 55.6% final) -> added locally as SPECULATIVE alongside CH_049. CH_061 is #1 clay word-final sign (75.0%), snapping to #1/32 ti final-only (pmi=+0.13, 10/12) vs #10/32 non-final (-0.98)—matches final -t/-ti marker; not promoted.",
+        "Full-48 Hub / Ventris C-Grid: CH_049 locks t-series 6/11 (p_C_grid=0.0425) with exact ta crossword (ZA 10b A-MI-TA, KH 41 KA-TA-RE) vs CH_050=ti; CH_061 borderline t-series 4/6 (p_C_grid=0.0880, 5/5 BULK 100+)."
+      ],
+      "ch_expanded14_historical": "CH_049"
     },
     {
       "sound_value": "pa",
@@ -339,7 +397,9 @@
         "CH_053 (two-handled jug / amphora)",
         "CH_046 (limb-like outline)"
       ],
-      "k1_k5_leads_and_notes": []
+      "k1_k5_leads_and_notes": [
+        "CH_046 (Anatolian rival *pata- -> pa gives clay te-pa, tied with 7 syllables)"
+      ]
     },
     {
       "sound_value": "mi",
@@ -347,17 +407,25 @@
         "AB73"
       ],
       "linear_a_corpus_freq": 96,
-      "ch_coverage_status": "MISSING_NO_ACTIVE_CH_SIGN",
+      "ch_coverage_status": "UNVERIFIED_HYPOTHESIS_ONLY",
       "ch_expanded14": null,
-      "ch_active_sign_values_json": [],
+      "ch_active_sign_values_json": [
+        "CH_040 (SPECULATIVE)"
+      ],
       "ch_rejected_historical": [],
       "k1_sem_egy_unvalued_ch_candidates": [
-        "CH_018 (feline/canid head with pointed ear)"
+        "CH_018 (feline/canid head with pointed ear)",
+        "CH_071 (water)",
+        "CH_059 (crooked staff)"
       ],
       "k1_k5_leads_and_notes": [
         "CH_007 (K3 DEMOTED low-power p=0.170)",
         "CH_018 (K1 Egy. mjwt 'cat')",
-        "CH_023 (K5 All LA argmax, null)"
+        "CH_023 (K5 All LA argmax, null)",
+        "Untested convergent Sem.+Eg. m- leads CH_071 (*maʾ-/*may- + mw), CH_059 (*maṭṭ- + mdw)",
+        "MC-LLO (2,000 shuffles): CH_040 (ship, AB86) wins #1/36 mi on ALL-CHIC (4/4 hits, p_MC=0.0260; Clay 2/2 p_MC=0.0580).",
+        "Full-48 Hub Stress-Test: CH_040 (ship, AB86) survives #1/48 mi (4/4, 3 dist+, comb=+0.91, p_MC=0.0225) and unlocks CHIC_192 019-013-040 = sa-re-mi* (cf. DULAT pp. 806–809 šlm / syll. ša-li-mu / Ebla sá-li-mu).",
+        "Cross-media hold-out: Clay #4/48 (L1=0.24, 2/2) & Seals #6/48 (1/1) -> added locally as SPECULATIVE in sign_values.json (p_word=0.3198 caps at SPECULATIVE)."
       ]
     },
     {
@@ -397,8 +465,8 @@
         "AB69"
       ],
       "linear_a_corpus_freq": 73,
-      "ch_coverage_status": "COARSE_MERGED_WITH_DU",
-      "ch_expanded14": "CH_056 (coarse t/d)",
+      "ch_coverage_status": "COARSE_ONLY_TU_DU",
+      "ch_expanded14": null,
       "ch_active_sign_values_json": [],
       "ch_rejected_historical": [],
       "k1_sem_egy_unvalued_ch_candidates": [],
@@ -413,13 +481,20 @@
       "ch_coverage_status": "UNVERIFIED_HYPOTHESIS_ONLY",
       "ch_expanded14": null,
       "ch_active_sign_values_json": [
-        "CH_010 (SPECULATIVE)"
+        "CH_010 (SPECULATIVE)",
+        "CH_023 (SPECULATIVE)"
       ],
       "ch_rejected_historical": [],
       "k1_sem_egy_unvalued_ch_candidates": [
         "CH_046 (limb-like outline)"
       ],
-      "k1_k5_leads_and_notes": []
+      "k1_k5_leads_and_notes": [
+        "CH_010 re-id 'leg' (CHIC/CFM 2024; *rigl- + Eg. rd -> ri, p=0.0064)",
+        "CH_046 convergent *rigl- + rd lead",
+        "MC-LLO FALSIFICATION: CH_010=ri fails LLO (#12/36 Clay p_MC=0.3468, #14/36 ALL 26/67 hits p_MC=0.5707; JA-RI occurs 0x across all 1,719 LA docs; 010 prefers ta 66/67 hits). Alternative clay lead: CH_070 ranks #2/36 ri on Clay (15/20, p_MC=0.0320).",
+        "Full-48 Hub / Domino (Exp18): CH_023 (crab/insect) ranks #1/32 free=ri on BOTH Clay (8/9, p_MC=0.0100) and ALL (10/11, 4 dist+ a-ri/da-ri/du-ri/sa-ri, p_MC=0.0125; Full-48 top-3 are #1 ra, #2 re, #3 ri—all r-series!); unlocks CHIC_049/243 da-ri* (20), CHIC_039 du-ri*, and Petras minimal pair PE_Ha_003 a-ri*-i* <-> PE_He_006 a-ri*-ti0*.",
+        "Cross-media & word-level control: CH_023=ri Clay #2/48 (8/9, p_MC=0.0100; 0 seal Exp18 nbrs; top-3 Full-48 all r-series) -> added locally as SPECULATIVE."
+      ]
     },
     {
       "sound_value": "se",
@@ -493,15 +568,22 @@
       "ch_coverage_status": "UNVERIFIED_HYPOTHESIS_ONLY",
       "ch_expanded14": null,
       "ch_active_sign_values_json": [
-        "CH_021 (SPECULATIVE)"
+        "CH_021 (SPECULATIVE)",
+        "CH_020 (SPECULATIVE)"
       ],
       "ch_rejected_historical": [],
       "k1_sem_egy_unvalued_ch_candidates": [
         "CH_020 (bee)",
-        "CH_032 (trefoil / floral bud on stem)"
+        "CH_032 (trefoil / floral bud on stem)",
+        "CH_051/062/063/064 (drop-spindle series)"
       ],
       "k1_k5_leads_and_notes": [
-        "CH_020 (K1 Egy. bjt 'bee' -> pi, cf. AB39/PD34; 0 su frames)"
+        "CH_020 (K1 Egy. bjt 'bee' -> pi, cf. AB39/PD34; 0 su frames)",
+        "Untested Sem. acrophonic leads CH_051/062/063/064 (*pelek- 'spindle' -> pi; Eg. ḫsf -> k-)",
+        "MC-LLO (2,000 shuffles): CH_020 (bee) wins #1/36 pi on Clay & ALL-CHIC (4/5 hits, 3 distinct positive-PMI bigrams, p_MC=0.0380) matching Middle Egyptian bjt 'bee' -> bi/pi.",
+        "MC-LLO (2,000 shuffles): CH_050 (upright arrow/spear) wins #1/36 pi on Clay (3/3, p_MC=0.0115) & ALL-CHIC (7/10, 6 distinct positive-PMI bigrams, p_MC=0.0055). Co-occurs with CH_020 on CHIC_003 -> CH labial voicing split (020 bi vs. 050 pi) collapsing onto LA AB39 pi; CH_021 (n=3) is 3/3 bound before bulk-suffix -061.",
+        "Full-48 Hub Stress-Test: CH_020 (bee, Eg. bjt) survives #1/48 pi/bi against all locked hubs (4/5, 3 dist+, p_MC=0.0435); CH_050 yields to locked hub ja (p_MC=0.0320) when hubs are unlocked.",
+        "Cross-media hold-out: Clay & ALL #1/48 (4/5), triple bridge CH 020 <-> PD 34 BEE=pi <-> Eg. bjt -> added locally as SPECULATIVE in sign_values.json (p_word=0.3198 caps at SPECULATIVE)."
       ]
     },
     {
@@ -513,14 +595,21 @@
       "ch_coverage_status": "UNVERIFIED_HYPOTHESIS_ONLY",
       "ch_expanded14": null,
       "ch_active_sign_values_json": [
-        "CH_035 (SPECULATIVE)"
+        "CH_035 (SPECULATIVE)",
+        "CH_034 (SPECULATIVE)"
       ],
       "ch_rejected_historical": [],
       "k1_sem_egy_unvalued_ch_candidates": [
         "CH_050 (upright arrow / spear)",
         "CH_018 (feline/canid head with pointed ear)"
       ],
-      "k1_k5_leads_and_notes": []
+      "k1_k5_leads_and_notes": [
+        "MC-LLO (2,000 shuffles): CH_070 (knobbed cross/X, REJ:ro) wins #1/36 su on Clay (14/20 hits, L1=0.15, p_MC=0.0170; reduplicated CHIC_061 e: 056-070-070 12).",
+        "MC-LLO (2,000 shuffles): CH_034 (twin peaks) wins #1/36 su on Clay (L1=0.02, 7/10, p_MC=0.0670; unlocks 034-056 = su-du?, cf. LA HT 42+59 SU-DU) while failing LLO for SPEC ta.",
+        "Full-48 Hub Stress-Test: CH_039 wins #1/48 su (5/6, 5 dist+, p_MC=0.0290); CH_070 yields to high-connectivity hub ra (27/34, p_MC=0.0170) when locked hubs are unlocked.",
+        "Full-48 Hub / Domino (Exp18): CH_034 (twin peaks) ranks #1/32 free=su on BOTH Clay (8/11, 5 dist+, p_MC=0.0420) and ALL (27/31, 6 dist+, p_MC=0.0415; Full-48 #1 locked hub ra -0.08, #2 su -0.15); unlocks CHIC_049 034-056 6400 = su*-du 6400 <-> LA HT 42+59 SU-DU & DULAT pp.795-798 šd ('measured field/plot'; 0 Hurrian/Egyptian) + 9x prism formula 057-034-056 da-su*-du.",
+        "Cross-media & word-level control: CH_034=su Clay #2/48 (L1=0.02, 8/11) & Seals #2/48 (18/18); unlocks HT 42+59 SU-DU (5-sign p_word=0.0320) -> added locally as SPECULATIVE (replaces falsified ta)."
+      ]
     },
     {
       "sound_value": "ra2",
@@ -555,7 +644,11 @@
         "CH_060 (right-angle crook / carpenter's square)",
         "CH_032 (trefoil / floral bud on stem)"
       ],
-      "k1_k5_leads_and_notes": []
+      "k1_k5_leads_and_notes": [
+        "Anatolian rival CH_071 (*wātar 'water' -> wa, untested)",
+        "MC-LLO check: CH_041=wa fails LLO (#28/48 Clay, #14/48 ALL); CH_037 (n=3) has 0 Expanded-14 neighbors.",
+        "Full-48 Hub Stress-Test: 3-way wa cluster CH_025 (p_MC=0.0030), CH_008 (p_MC=0.0085), CH_034 (16/21, p_MC=0.0230)."
+      ]
     },
     {
       "sound_value": "ze",
@@ -596,7 +689,9 @@
       "ch_active_sign_values_json": [],
       "ch_rejected_historical": [],
       "k1_sem_egy_unvalued_ch_candidates": [],
-      "k1_k5_leads_and_notes": []
+      "k1_k5_leads_and_notes": [
+        "MC-LLO (2,000 shuffles): CH_053 (amphora) wins #1/36 qa on Clay (3/4 hits, p_MC=0.0075; ALL-CHIC shifts #1 to si p_MC=0.0245)."
+      ]
     },
     {
       "sound_value": "me",
@@ -610,8 +705,14 @@
       "ch_rejected_historical": [
         "CH_020 (REJECTED)"
       ],
-      "k1_sem_egy_unvalued_ch_candidates": [],
-      "k1_k5_leads_and_notes": []
+      "k1_sem_egy_unvalued_ch_candidates": [
+        "CH_071 (water)",
+        "CH_059 (crooked staff)"
+      ],
+      "k1_k5_leads_and_notes": [
+        "Untested convergent Sem.+Eg. m- leads CH_071 (*maʾ-/*may- + mw), CH_059 (*maṭṭ- + mdw)",
+        "MC-LLO (2,000 shuffles): CH_023 (crab/insect) wins #1/36 me on Clay & ALL-CHIC (2/3 hits, p_MC=0.0425; low neighbor count n=3)."
+      ]
     },
     {
       "sound_value": "za",
@@ -619,12 +720,17 @@
         "AB17"
       ],
       "linear_a_corpus_freq": 38,
-      "ch_coverage_status": "MISSING_NO_ACTIVE_CH_SIGN",
+      "ch_coverage_status": "UNVERIFIED_HYPOTHESIS_ONLY",
       "ch_expanded14": null,
-      "ch_active_sign_values_json": [],
+      "ch_active_sign_values_json": [
+        "CH_005 (SPECULATIVE)"
+      ],
       "ch_rejected_historical": [],
       "k1_sem_egy_unvalued_ch_candidates": [],
-      "k1_k5_leads_and_notes": []
+      "k1_k5_leads_and_notes": [
+        "Full-48 Hub Stress-Test (emblem-stripped): CH_005 (eye/leaf, outside frozen 044-005) wins #1/48 za (5/6 hits, 4 distinct positive-PMI bigrams du-za/ma-za/re-za/za-re, comb=+0.98, p_MC=0.0125) — same z- affricate series as graphic descendant AB79 zu/ṯu.",
+        "Cross-media hold-out: Clay #4/48 (L1=0.00, 2/3) & Seals #2/48 (PMI=+3.72, 1/1) -> added locally as SPECULATIVE in sign_values.json (word-level LA control p_word=0.3198 caps at SPECULATIVE)."
+      ]
     },
     {
       "sound_value": "de",
@@ -636,8 +742,13 @@
       "ch_expanded14": null,
       "ch_active_sign_values_json": [],
       "ch_rejected_historical": [],
-      "k1_sem_egy_unvalued_ch_candidates": [],
-      "k1_k5_leads_and_notes": []
+      "k1_sem_egy_unvalued_ch_candidates": [
+        "CH_006 (crossed arms)",
+        "CH_007 (bent arm)"
+      ],
+      "k1_k5_leads_and_notes": [
+        "Untested Sem. acrophonic leads CH_006/CH_007 (*ḏVrāʕ- 'forearm' -> d-)"
+      ]
     },
     {
       "sound_value": "ṯu",
@@ -667,7 +778,10 @@
         "CH_028 (REJECTED)"
       ],
       "k1_sem_egy_unvalued_ch_candidates": [],
-      "k1_k5_leads_and_notes": []
+      "k1_k5_leads_and_notes": [
+        "MC-LLO FALSIFICATION: Both CH_028=e (#36/48 Clay, #47/48 ALL, 0/5 hits) and CH_094=e (#40/48 ALL, 0/1 hits) fail LLO completely.",
+        "Full-48 Hub / Domino (Exp18): CH_069 (doubled zigzag band) ranks #1/48=e (3/3 hits, 2 dist+, comb=+2.36, p_MC=0.0130), yielding CHIC_050 beta 057-069 407 = da-e* 407; small sample (n=4, nbr=3)—watchlist only."
+      ]
     },
     {
       "sound_value": "o",
@@ -739,8 +853,13 @@
       "ch_rejected_historical": [
         "CH_012 (REJECTED)"
       ],
-      "k1_sem_egy_unvalued_ch_candidates": [],
-      "k1_k5_leads_and_notes": []
+      "k1_sem_egy_unvalued_ch_candidates": [
+        "CH_071 (water)",
+        "CH_059 (crooked staff)"
+      ],
+      "k1_k5_leads_and_notes": [
+        "Untested convergent Sem.+Eg. m- leads CH_071 (*maʾ-/*may- + mw), CH_059 (*maṭṭ- + mdw)"
+      ]
     },
     {
       "sound_value": "to",
@@ -768,7 +887,9 @@
       "ch_active_sign_values_json": [],
       "ch_rejected_historical": [],
       "k1_sem_egy_unvalued_ch_candidates": [],
-      "k1_k5_leads_and_notes": []
+      "k1_k5_leads_and_notes": [
+        "MC-LLO (2,000 shuffles): CH_061 (zigzag/lightning) scores #1/36 je on Clay (6/10 hits, p_MC=0.0040) — rare-je PMI-inflation caveat. On clay accounting bars, final -061 is 5/5 (100%) bulk >=250 vs. 13/63 (20.6%) for all other finals (Fisher exact p=0.000822), indicating a bulk-measure / collective-plural suffix (e.g. -at/-ti)."
+      ]
     },
     {
       "sound_value": "ko",
@@ -783,7 +904,9 @@
         "CH_002 (REJECTED)"
       ],
       "k1_sem_egy_unvalued_ch_candidates": [],
-      "k1_k5_leads_and_notes": []
+      "k1_k5_leads_and_notes": [
+        "MC-LLO (2,000 shuffles): CH_092 (paired curled lobes) scores #1/36 ko on ALL-CHIC (13/14 hits, p_MC=0.0080) — PMI-inflation caveat: driven by 11x 092-031 against 1x LLO ko-re (whereas #3 ta gets 14/14 hits, L1=0.13)."
+      ]
     },
     {
       "sound_value": "po",
@@ -826,5 +949,6 @@
       "k1_sem_egy_unvalued_ch_candidates": [],
       "k1_k5_leads_and_notes": []
     }
-  ]
+  ],
+  "updated_at": "2026-12-02"
 }

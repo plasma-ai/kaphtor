@@ -44,6 +44,7 @@ recorded it where the next reviewer sees it.
 | Edition crops at 400 dpi | What the editor printed: the transcription, the copie tabulaire, the apparatus note and its dotted candidates | the edition page rendered at 400 dpi and cropped |
 | Blind second reader | Does an independent reader see the same strokes? | a second model or person reads the same crops before seeing the first reading, then agrees or disagrees point by point |
 | Rulings ledger and checker | What was decided, and does the data still agree after the change? | `rulings` in the page's spec; `tools/linear_a/validation/check_unread_words.py` after every edit |
+| Live diff & scratchpad companion | What exact words, JSON notes, or lines did an agent just add, edit, or delete before commit? | `uv run --no-sync python -m tools.scratchpad` (`tools/scratchpad/`) |
 
 What made the pages work:
 

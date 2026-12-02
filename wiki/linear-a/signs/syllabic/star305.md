@@ -41,6 +41,15 @@ Evidence: d reads SE-\*305 ṣēdā, KA-\*305 ka-ḏā 'thus', \*305-RU ḏarʿ 
 - \*305-RU = ḏarʿ 'seed-grain' (HT10a), Ug. d/ḏrʕ (DULAT 277–278)
 - \*305-WA-NA = Dawana (ZA6a), Linear B da-wa-no (DMic I 159)
 
+## Logographic value
+
+| Field | Value |
+|---|---|
+| Reading | ḎABBĀḤŪ |
+| Meaning | sacrificers |
+| Confidence | PROBABLE |
+| Root | ḏ-b-ḥ |
+
 ### Note
 
 Dual-function. Logogram ḎABBĀḤŪ 'sacrificers' (personnel category) for standalone-with-quantity contexts (HT89 \*305 23 in 23+22+24+13+5 = 87 = KU-RO; HT100 VIR+KA sub-category). Syllabic da, a second d-sign beside DA: the two co-occur on five tablets and never alternate in one word. d reads every legible syllabic word; ḏ gives no root in SE-\*305 and \*305-WA-NA. Like DA, \*305 also writes PS \*ḏ (class T): ḏarʿ, ka-ḏā, as DA-TU ḏātu. ḏa rested on acrophony from the logogram, and sign acrophony is not Semitic.

@@ -387,6 +387,15 @@ def sign_page(model: Model, kind: str, key: str) -> tuple[str, str]:
                 for a in described]) + [""]
         if record.get("confirmed_by"):
             body += ["### Forms cited for the value", ""] + [f"- {esc(x)}" for x in record["confirmed_by"]] + [""]
+        logographic = record.get("logographic_value")
+        if isinstance(logographic, dict) and logographic:
+            logo_rows = [[name, esc(logographic[f])] for name, f in (
+                ("Reading", "reading"), ("Meaning", "meaning"), ("Confidence", "confidence"), ("Root", "root"),
+            ) if logographic.get(f)]
+            if logo_rows:
+                body += ["## Logographic value", ""] + table(["Field", "Value"], logo_rows) + [""]
+            if logographic.get("note"):
+                body += ["### Logographic note", "", paragraphs(logographic["note"]), ""]
     elif kind == "logograms":
         rows = [[name, esc(record[f])] for name, f in (("Gloss", "gloss"), ("Commodity", "commodity"),
                                                        ("Semitic term", "semitic_term"), ("Root", "root"))

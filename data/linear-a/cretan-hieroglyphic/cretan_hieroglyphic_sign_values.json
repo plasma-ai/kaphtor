@@ -2,14 +2,14 @@
   "title": "Cretan Hieroglyphic sign values — tiered synthesis",
   "authors": "Tom di Mino",
   "tier_rule": "PROBABLE = >=2 independent evidence streams (published palaeographic/syllabotactic pedigree; corpus battery at p<0.05; formula alignment) — CONFIRMED is unreachable for CH by design (no bilingual, no mathematical check yet). CANDIDATE = single stream at p<0.05. SPECULATIVE = published chain with corpus-INDETERMINATE support, or near-miss. REJECTED = corpus CONTRA_INDICATED or discriminating-context rejection (kills value-inheritance at tested strength, NOT graphic descent). UNRESOLVED = data-blocked (<5 occurrences) or no value hypothesis.",
-  "evidence_sources": "Goals 25-27 (artifacts/ch-chain-validation/, ch-brute-force/, ch-second-generation/, ch-g27-loop-a/); Ferrara-Montecchi-Valerio 2022; Davis 2024; CHIC 1996 plates",
+  "evidence_sources": "Goals 25-27 (, ch-brute-force/, ch-second-generation/, ch-g27-loop-a/); Phaistos cross-script audit ; Ferrara-Montecchi-Valerio 2022; Davis 2024; CHIC 1996 plates",
   "caveats": "Loop A constraints apply: language attribution two-staged via Ya Diktu; PROBABLE trio support is syllabotactic-dependent (042 alone component-independent). Signs absent here have no value hypothesis (60+ of 96 syllabograms).",
   "resolution_summary": {
-    "total_with_hypotheses": 41,
+    "total_with_hypotheses": 47,
     "PROBABLE": 4,
     "CANDIDATE": 10,
-    "SPECULATIVE": 14,
-    "REJECTED": 13,
+    "SPECULATIVE": 22,
+    "REJECTED": 11,
     "readable_core": [
       "042=a",
       "019=sa",
@@ -19,19 +19,20 @@
     "expanded_14_bridge": [
       "042=a",
       "019=sa",
-      "052=ne",
       "095=ra",
-      "031=re",
-      "038=ja",
+      "052=ne",
       "056=du",
-      "049=ti",
-      "034=ta",
-      "011=si",
-      "047=ka",
+      "013=re",
+      "031=re",
       "054=ma",
       "077=ru",
+      "068=*28b",
+      "016=ki",
+      "038=ja",
+      "047=ka",
       "073=ku"
-    ]
+    ],
+    "historical_expanded_14_note": "Historical 14-sign bridge previously included SPECULATIVE 034=ta, 011=si, and 049=ti; 034=ta was falsified by MC-LLO (superseded by SPECULATIVE 034=su) and vessel-based 011=si was superseded by SPECULATIVE 011=i (with amphora 053=si). The 14 entries above are the exact 4 PROBABLE + 10 CANDIDATE core signs."
   },
   "signs": {
     "002": {
@@ -40,18 +41,20 @@
       "pictograph": "waisted two-lobed outline (bust or jar)",
       "evidence": "Published correspondence of the sign's form with Linear A. The corpus test speaks against the value.",
       "sources": [
-        "Ferrara-Montecchi-Valerio 2022 Appendix 1; local s"
+        "Ferrara-Montecchi-Valerio 2022 Appendix 1"
       ]
     },
     "005": {
-      "value": "zu",
-      "tier": "REJECTED",
+      "value": "za",
+      "tier": "SPECULATIVE",
       "pictograph": "spined oval with side strokes (leaf or eye)",
-      "evidence": "Davis's syllabotactic analysis (2024, Table 8.2). The corpus test speaks against the value.",
+      "previous_rejected_value": "zu",
+      "evidence": "Emblem-stripped Full-48 LLO cross-media convergence (#1/48 ALL, comb=+0.98, 5/6 hits, 4 distinct positive-PMI bigrams du-za/ma-za/re-za/za-re, p_MC=0.0125; Clay #4/48 L1=0.00; Seals #2/48 PMI=+3.72). Same z- affricate series as graphic descendant AB79 (Davis 2024 Table 8.2) + Semitic *zayt- ('olive leaf/tree', Ug. zt).",
       "sources": [
-        "Davis 2024 in Civitillo, Ferrara & Meissner (eds.)"
+        "Davis 2024 in Civitillo, Ferrara & Meissner (eds.)",
+        "Full-48 LLO emblem-stripped hub stress-test"
       ],
-      "notes": "Bound to the emblem formula 044-005, so kept out of the syllabogram tests. Egyptian jrt 'eye' is a parallel for the picture only."
+      "notes": "80.0% (36/45) bound to frozen emblem 044-005 (prior value zu rejected). Once 044-005 is stripped, the 12 free tokens converge on za across both clay and seals (unlocking CHIC_290 051-031-005 [051]-re-za, cf. LA HT 13/88 RE-ZA). Held at SPECULATIVE because the independent 4-sign word-level LA control is null (p_word=0.3198). Seal prestige stratigraphy: hard-stone elite marker (CH_005: 22/57 HARD vs 5/46 SOFT, p=0.00156; emblem 044-005: 35.1% HARD vs 8.7% SOFT, Fisher p=0.00199)."
     },
     "006": {
       "value": "nwa",
@@ -68,7 +71,7 @@
       "pictograph": "bent arm",
       "evidence": "Published correspondence of the sign's form with Linear A. The corpus test was indeterminate; a second test rejected the value.",
       "sources": [
-        "Ferrara-Montecchi-Valerio 2022 Appendix 1; local s"
+        "Ferrara-Montecchi-Valerio 2022 Appendix 1"
       ],
       "notes": "Davis's rival mi (AB73) is not significant: on clay p = 0.170, on all texts p = 0.089, with only 3 whole clay types."
     },
@@ -79,7 +82,7 @@
       "notes": "Luwian is(sa)ra/i- 'hand' gives i, as Semitic *ʾid- does; Hittite keššar gives ke.",
       "evidence": "Published correspondence of the sign's form with Linear A. The corpus test is indeterminate.",
       "sources": [
-        "Ferrara-Montecchi-Valerio 2022 Appendix 1; local s"
+        "Ferrara-Montecchi-Valerio 2022 Appendix 1"
       ]
     },
     "009": {
@@ -88,28 +91,31 @@
       "pictograph": "mitten",
       "evidence": "Published correspondence of the sign's form with Linear A. The corpus test speaks against the value.",
       "sources": [
-        "Ferrara-Montecchi-Valerio 2022 Appendix 1; local s"
+        "Ferrara-Montecchi-Valerio 2022 Appendix 1"
       ],
       "notes": "Rival i, speculative: Semitic *ʾid- 'hand', Younger's AB28 i and Phaistos 08 = i. Chosen in 93% of clay runs, and on all texts p = 0.020, but not after correction for the number of tests (q = 0.158); no clay word of three or more signs has it as the only unknown."
     },
     "010": {
       "value": "ri",
       "tier": "SPECULATIVE",
-      "pictograph": "curved stroke",
+      "pictograph": "leg (curved stroke in Douros)",
       "evidence": "Published correspondence of the sign's form with Linear A. The corpus test is indeterminate.",
       "sources": [
-        "Ferrara-Montecchi-Valerio 2022 Appendix 1; local s"
-      ]
+        "Ferrara-Montecchi-Valerio 2022 Appendix 1"
+      ],
+      "notes": "CHIC 001-010 Human Body block & CFM 2024 Table 7.2 identify 'leg' (straight on seals, bent with foot on clay, cf. Egyptian D56). Both ordinary words—Semitic *rigl- (-> ri) and Egyptian rd (-> r-)—match the speculative value ri (4/23 ordinary-word battery, p = 0.0064)."
     },
     "011": {
-      "value": "si",
+      "value": "i",
       "tier": "SPECULATIVE",
       "pictograph": "frontal horned head",
-      "evidence": "Published correspondence of the sign's form with Linear A. The corpus test is indeterminate.",
+      "previous_speculative_value": "si",
+      "evidence": "Cross-media Exp18 Full-48 LLO lock (#1/48 Clay comb=+1.00 L1=0.29 5/5; #6/48 Seals 1/1; #1/48 ALL comb=+0.82 9/9 hits, 4 dist+ da-i/i-du/i-ja/i-pi, p_MC=0.0080, beating every locked hub). Resolves CH_011 vs CH_044 collision (CH_044 fails on clay #13/48 L1=1.26) and locks clay-only 042-...-011 circumfix (Fisher p=0.00476) as a-...-i (PE_Ha_003 a-ri*-i*).",
       "sources": [
-        "Ferrara-Montecchi-Valerio 2022 Appendix 1; local s"
+        "CHIC 1996 (frontal horned head); prior FMV 2022 si superseded by amphora CH_053=si",
+        "Exp18 Domino & Cross-Media Dossier"
       ],
-      "notes": "Semitic *sīr- or *sipVl- fits only if the sign is a jug or vessel; it may be a horned head seen from the front (cf. *151 BOS/OVIS)."
+      "notes": "Prior speculative value si rested on a vessel/jug reading that actually belongs to amphora CH_053. Unlocks CHIC_024/297 i*-du, CHIC_148 i*-ja-ki, and PE_Ha_003 a-ri*-i*. Part of the 5-sign Exp18 domino bundle passing word-level LA control at p_word=0.0320 (4/22 vs null 1.28), held at SPECULATIVE because all 4 LA word hits are 2-syllable (0/11 >=3-syl). Seal prestige stratigraphy: 100% hard-stone exclusive on seals (6/57 HARD vs 0/46 SOFT, Fisher p=0.03193)."
     },
     "012": {
       "value": "mu",
@@ -117,7 +123,7 @@
       "pictograph": "animal head in profile",
       "evidence": "Published correspondence of the sign's form with Linear A. The corpus test speaks against the value.",
       "sources": [
-        "Ferrara-Montecchi-Valerio 2022 Appendix 1; local s"
+        "Ferrara-Montecchi-Valerio 2022 Appendix 1"
       ]
     },
     "013": {
@@ -163,14 +169,16 @@
       "notes": "Semitic *sVʕVp- 'branch, cleft' (Hebrew sāʿîp) opens with s and suits a forked Y. If a forked pole: Egyptian O30 writes zḫn.t 'pole, support', with a sibilant onset."
     },
     "020": {
-      "value": "me",
-      "tier": "REJECTED",
+      "value": "pi",
+      "tier": "SPECULATIVE",
       "pictograph": "bee",
-      "evidence": "Published correspondence of the sign's form with Linear A. The corpus test speaks against the value.",
+      "previous_rejected_value": "me",
+      "evidence": "Full-48 LLO hub-proof #1/48 on both Clay and ALL-CHIC (4/5 hits, 3 distinct positive-PMI bigrams pi-ki/pi-ru/re-pi, p_MC=0.0435 full / 0.0380 free pool), converging with Middle Egyptian bjt ('honey bee' -> bi/pi) and Phaistos Disc PD 34 BEE = pi.",
       "sources": [
-        "Ferrara-Montecchi-Valerio 2022 Appendix 1; local s"
+        "Ferrara-Montecchi-Valerio 2022 Appendix 1 (prior me rejected)",
+        "Full-48 LLO hub stress-test & cross-script dossier"
       ],
-      "notes": "Rivals pi and nu, speculative: Middle Egyptian bjt 'honey bee' gives pi (as AB39 = pi and Phaistos 34 = pi), Ugaritic /nubtu/ 'honey' gives nu. No clay word of three or more signs has it as the only unknown, so neither can be tested."
+      "notes": "Prior value me (AB13) rejected by corpus test. Triple cross-script bridge: CH 020 (bee) <-> PD 34 (bee = pi) <-> Middle Egyptian bjt ('honey bee', p/b neutralization; possible CH voiced bi partner to voiceless pi candidate CH 050). Held at SPECULATIVE because the independent word-level LA control is null (p_word=0.3198)."
     },
     "021": {
       "value": "pi",
@@ -182,13 +190,23 @@
         "Meissner & Salgarella 2024, ch. 7 Table 7.1 (p. 145), in Civitillo, Ferrara & Meissner (eds.)"
       ]
     },
+    "023": {
+      "value": "ri",
+      "tier": "SPECULATIVE",
+      "pictograph": "crab / insect-like pictogram",
+      "evidence": "Exp18 LLO clay lock (Clay #2/48 Full-48 / #1/32 free, comb=+1.03, 8/9 hits, p_MC=0.0100; ALL #3/48 / #1/32 free, 10/11 hits, 4 dist+ a-ri/da-ri/du-ri/sa-ri, p_MC=0.0125; top-3 Full-48 are all r-series: #1 ra, #2 re, #3 ri).",
+      "sources": [
+        "Exp18 Domino & Cross-Media Dossier"
+      ],
+      "notes": "0 Exp18 neighbors on seals (clay-only statistical lock). Unlocks CHIC_049/243 da-ri* (20), CHIC_039 du-ri*, and the Petras minimal pair PE_Ha_003 a-ri*-i* <-> PE_He_006 a-ri*-ta*/ti*. Held at SPECULATIVE pending >=3-syllable cross-corpus lock or seal confirmation."
+    },
     "024": {
       "value": "ni",
       "tier": "SPECULATIVE",
       "pictograph": "fig leaf / plant",
       "evidence": "Published correspondence of the sign's form with Linear A. The corpus test is indeterminate.",
       "sources": [
-        "Ferrara-Montecchi-Valerio 2022 Appendix 1; local s"
+        "Ferrara-Montecchi-Valerio 2022 Appendix 1"
       ]
     },
     "025": {
@@ -197,7 +215,7 @@
       "pictograph": "leafy branch",
       "evidence": "Published correspondence of the sign's form with Linear A. The corpus test is indeterminate.",
       "sources": [
-        "Ferrara-Montecchi-Valerio 2022 Appendix 1; local s"
+        "Ferrara-Montecchi-Valerio 2022 Appendix 1"
       ]
     },
     "027": {
@@ -215,9 +233,20 @@
       "pictograph": "fence/barrier",
       "evidence": "Published correspondence of the sign's form with Linear A. The corpus test speaks against the value.",
       "sources": [
-        "Ferrara-Montecchi-Valerio 2022 Appendix 1; local s"
+        "Ferrara-Montecchi-Valerio 2022 Appendix 1"
       ],
       "notes": "On clay all 6 occurrences open a word. *naniḳ- (na) and Egyptian bꜣt (pa) both fail on clay."
+    },
+    "029": {
+      "value": "te",
+      "tier": "SPECULATIVE",
+      "pictograph": "branching fern / palm frond",
+      "evidence": "Blind Ventris consonant-skeleton crossword lock (per-sign uncorrected 2,000-shuffle p_C_grid=0.0475): 4/4 (100%) >=3-syllable Exp23 frames match Linear A -TE/-TI words (011-038-029 -> PH Zb 4 I-JA-TE [exact CV], 019-057-029 -> ARKH 2 SI-DA-TE, 019-077-029 [CHIC_038 a] -> IO Za 14/15 SI-RU-TE [6x Juktas Libation Formula], 040-029-029 -> PK 1 MA-TE-TI), independently converging with the exact graphic form of Linear A AB 04 = te / Linear B TE.",
+      "sources": [
+        "CHIC 1996 (branching fern / palm frond); blind graphic match to Linear A AB 04 = te",
+        "Ventris 1-slot & consonant-skeleton crossword grid"
+      ],
+      "notes": "Previously had 0 Linear A/B links and no sign_values entry. Turns Knossos medallion CHIC_038 into a: sa-ru-te* (IO Za 14/15 SI-RU-TE) <-> b: da-re-ta* (HT 4 DU-RI-TE) and Malia Altar CHIC_328 closing 038-029 into ja-te* (cf. PH Zb 4 I-JA-TE). Held at SPECULATIVE pending bigram-level seal/clay confirmation. Semantic note: on Knossos clay medallion CHIC_038 a, sa-ru-te* matches Semitic -ūt abstract *ŝarrūt- / Akk. šarrūtu 'kingship, queenship, sovereignty, royal estate' (DULAT p.829 šr III, SED 3463 *ŝarr-), forming a clean a/i vowel minimal pair with Linear A Juktas IO Za 14/15 SI-RU-TE (šīrūt 'sacred song, hymnody' in -ūt); CHIC_072 i*-ja-te* matches LA PH Zb 4 I-JA-TE (ʾiyyate, 0 non-Semitic rivals)."
     },
     "031": {
       "value": "re",
@@ -232,14 +261,16 @@
       "notes": "Semitic water and channel words (*riw-, *rVhVṭ-) fit only if the sign shows water."
     },
     "034": {
-      "value": "ta",
+      "value": "su",
       "tier": "SPECULATIVE",
-      "pictograph": "cross/intersecting lines",
-      "evidence": "Published correspondence of the sign's form with Linear A. The corpus test is indeterminate.",
+      "pictograph": "twin peaks / mountain",
+      "previous_falsified_value": "ta",
+      "evidence": "Cross-media Exp18 LLO lock (Clay #2/48 Full-48 / #1/32 free, L1=0.02, 8/11 hits, p_MC=0.0420; Seals #2/48 / #2/32 free, 18/18 hits; ALL #3/48 / #2/32 free, 27/31 hits, 6 dist+, p_MC=0.0415). Unlocks CHIC_049 gamma 034-056 6400 = su*-du 6400 <-> LA HT 42+59 SU-DU & DULAT pp.795-798 šd ('measured field/plot', 0 Hurrian/Egyptian) + 9x prism formula 057-034-056 = da-su*-du.",
       "sources": [
-        "Ferrara-Montecchi-Valerio 2022 Appendix 1; local s"
+        "CHIC 1996 (twin peaks / mountain); prior FMV 2022 ta falsified by MC-LLO (p_MC=0.43-0.56)",
+        "Exp18 Domino & Cross-Media Dossier"
       ],
-      "notes": "Semitic *taw- 'mark, sign' fits if the sign is a cross. Under the label 'twin peaks / mountain', Egyptian N26, a mountain, writes ḏw, an affricate onset that meets ta only if voicing is set aside."
+      "notes": "Prior speculative value ta rested on an outdated 'cross' label and failed LLO (p_MC=0.43-0.56). Part of the 5-sign Exp18 domino bundle clearing word-level LA control at p_word=0.0320 (p_2syl=0.0220; caveat: all 4 hits are 2-syllable, 0/11 >=3-syl, so not fully independent of bigram selection). Also turns Malia Altar CHIC_328 segment 4 (034-056-077-049) into exploratory su*-du-ru-ta*/ti* (cf. DULAT p.985 ztr 'cippus, votive stela', which DULAT derives from Hittite šittar(i-)/s/zuttaru). Held at SPECULATIVE."
     },
     "035": {
       "value": "su",
@@ -248,7 +279,7 @@
       "notes": "If the meander is the ground plan of a shelter: Semitic *suk- 'hut, den' gives su, and Egyptian zḥ 'booth' opens with a sibilant.",
       "evidence": "Published correspondence of the sign's form with Linear A. The corpus test is indeterminate.",
       "sources": [
-        "Ferrara-Montecchi-Valerio 2022 Appendix 1; local s"
+        "Ferrara-Montecchi-Valerio 2022 Appendix 1"
       ]
     },
     "037": {
@@ -257,7 +288,7 @@
       "pictograph": "serpent/snake",
       "evidence": "Published correspondence of the sign's form with Linear A. The corpus test is indeterminate.",
       "sources": [
-        "Ferrara-Montecchi-Valerio 2022 Appendix 1; local s"
+        "Ferrara-Montecchi-Valerio 2022 Appendix 1"
       ],
       "notes": "Non-acrophonic wa leads rejected/downgraded (2026-12-01): Egyptian ḥw.t (O6) had shifted to Middle Egyptian /ħaːjiʔ/ (no -w-) and depicts a walled manor rather than a domed hut; Ugaritic ḥwy means storehouse rather than hut; 0/12 valued CH signs with guttural-initial words match via onset-skipping; n- in *nwy (nawa) is a strong root radical."
     },
@@ -267,10 +298,21 @@
       "pictograph": "barred rectangle",
       "evidence": "Published correspondence of the sign's form with Linear A; Younger proposes ja independently. Word-match test: p = 0.04995, at the threshold of 0.05 (see 016). The distributional test is indeterminate, so the value rests on the word matches alone.",
       "sources": [
-        "Ferrara-Montecchi-Valerio 2022 Appendix 1; local s"
+        "Ferrara-Montecchi-Valerio 2022 Appendix 1"
       ],
       "reading_robustness": "Its groups are too few and too short to test a reading. The value stays a candidate; readings through this sign are held.",
       "notes": "Semitic *yad- 'hand' fits only under the older reading as a hand or arm; CHIC draws a barred rectangle."
+    },
+    "040": {
+      "value": "mi",
+      "tier": "SPECULATIVE",
+      "pictograph": "ship",
+      "evidence": "Full-48 LLO cross-media convergence (#1/48 ALL, comb=+0.91, 4/4 hits, 3 distinct positive-PMI bigrams a-mi/re-mi/sa-mi, p_MC=0.0225; Clay #4/48 L1=0.24; Seals #6/48) + 4-context lexical convergence (CHIC_192 019-013-040 sa-re-mi* <-> DULAT šlm / syll. ša-li-mu; CHIC_049 019-040-061 1300[ sa-mi*-[061]?; CHIC_129 a-mi*-ti?; CHIC_118 mi*-da*).",
+      "sources": [
+        "CHIC 1996 p. 17 ('ship'); Davis 2024 Table 8.2 (AB86)",
+        "Full-48 LLO hub stress-test & cross-media dossier"
+      ],
+      "notes": "Survives Full-48 hub competition and ranks top-6 independently on both clay and seals. Held at SPECULATIVE because the independent 4-sign word-level LA control is null (p_word=0.3198) and the graphic link is to undeciphered AB86."
     },
     "041": {
       "value": "wa",
@@ -291,7 +333,7 @@
         "Goal 26"
       ],
       "younger_convergence": "Younger independently proposes A (value-identity with our PROBABLE); his lexical battery is non-diagnostic for bare vowels (nws=control) — convergence stands on value identity, not the lexical p.",
-      "notes": "Its logogram counterpart is *175, the double axe. Axe words: Semitic *(ʾa-)ku/al-, *paʾs-, *ḳaddum- (-> Egyptian qrḏn, Hoch:162060), Egyptian jqḥw/ꜣqḥw 'battle axe', Hittite ateš-."
+      "notes": "Its logogram counterpart is *175, the double axe. Axe words: Semitic *(ʾa-)ku/al-, *paʾs-, *ḳaddum- (-> Egyptian qrḏn, Hoch:162060), Egyptian jqḥw/ꜣqḥw 'battle axe', Hittite ateš-. Clay economic regime: strongly skewed to BULK 100+ clay headers (7/9 = 78% quantified entries)."
     },
     "043": {
       "value": "da",
@@ -299,7 +341,7 @@
       "pictograph": "axe-like head on a shaft",
       "evidence": "Published correspondence of the sign's form with Linear A. The corpus test is indeterminate.",
       "sources": [
-        "Ferrara-Montecchi-Valerio 2022 Appendix 1; local s"
+        "Ferrara-Montecchi-Valerio 2022 Appendix 1"
       ]
     },
     "045": {
@@ -308,7 +350,7 @@
       "pictograph": "double vessel / vase pair",
       "evidence": "Published correspondence of the sign's form with Linear A. The corpus test was indeterminate at first; on the larger corpus, with 5 occurrences, it speaks against the value (p = 1.0).",
       "sources": [
-        "Ferrara-Montecchi-Valerio 2022 Appendix 1; local s"
+        "Ferrara-Montecchi-Valerio 2022 Appendix 1"
       ]
     },
     "047": {
@@ -319,7 +361,8 @@
       "sources": [
         "Meissner & Salgarella 2024, ch. 7 Table 7.1 (p. 145), in Civitillo, Ferrara & Meissner (eds.)"
       ],
-      "notes": "Semitic *ḫatm- 'ring, seal on a ring' opens with the same consonant."
+      "notes": "Semitic *ḫatm- 'ring, seal on a ring' opens with the same consonant.",
+      "qe_cross_script_note_2026_12_02": "While CH 047 = ka beats qe on CH clay (Z = +3.16), on the Phaistos Disc post-PD 02 both qe (#5/48 Pos L1 0.414, +Leads #3) and ka (#7/48 Pos L1 0.542, Adopted PMI +0.41 4/4) rank top-9 on LLO Linear A. Cross-corpus LA + Semitic audit (56 QE tokens; Tropper UG §§89.4-5, pp. 835-836; §41.221.3-4, pp. 220-221): Semitic lacks a uvular /q/ affix (LA QE is 19/21 root/compound/measure +QE), whereas KTU 4.63 explicitly equates Ug. qlʿ 'shield; shield-bearer' (DULAT pp. 689-690, KTU 1.162 I:2 pres.) with RS Akk. KUŠ kà-ba-bu (bridging PD 12 = qe and CH 047 = ka). Testing Tropper-k (12 = ka) unlocks Tier 1 Exploratory triple (27=qa?, 40=ni?, 18=u?) (+0.706 vs N=5,000 random mean -5.932; ceiling unchanged, [13]-[01] flat plateau): PD 27 = qa? (+0.81, LA qa-qa 4x; 2-sign -ra2-ti paradox dissolved, 3-sign B22/B29 -pi-na-*86 tension confirmed real 9/10; Ug. qrsů DULAT p. 701 is < Hitt. kurša- loanword, 0x CUC, KTU 4.705:4,8), PD 40 = ni? (+0.04, beats open PD 36 = ni? #2 vs #54 jointly; A2 di?-ni?-ka <-> B10 ti-di?-ni?-te, Ug. /d-n/ DULAT pp. 273-274 but falsifiers tdnt = 0, dnk = 0, klk = 0 [vs klklk KTU 2.88 I:11]), and PD 18 = u? (+0.50, 7/9 hits, je? falsified uni=11; B23 ti-u?-te = Ug. tʿdt < /w-ʿ-d/ DULAT p. 843, 5/5 in KTU 1.2 I royal-envoy formula; severe L1 = 1.091 positional mismatch)."
     },
     "049": {
       "value": "ti",
@@ -329,7 +372,17 @@
       "sources": [
         "Davis 2024 in Civitillo, Ferrara & Meissner (eds.)"
       ],
-      "notes": "With 044 it forms the emblem formula 044-049, which stands before numerals in all 9 whole clay occurrences."
+      "notes": "With 044 it forms the emblem formula 044-049, which stands before numerals in all 9 whole clay occurrences. Ventris 1-slot crossword & 2,000-shuffle consonant-skeleton grid independently lock CH_049 in the t-series (6/11 frames, per-sign uncorrected p_C_grid=0.0425) and single out ta as #1/48 exact >=3-syl LA fill (p=1/48=0.0208: CHIC_129 042-040-049 -> ZA 10b A-MI-TA & CHIC_312 047-049-013 -> KH 41 KA-TA-RE), consistent with 12-doc co-occurrence with CH_050=ti (adjacent 049-050 = ta-ti on CHIC_178/180) and 55.6% word-final rate. Held under active ti-vs-ta adjudication pending AB37 graphic reconciliation."
+    },
+    "050": {
+      "value": "ti",
+      "tier": "SPECULATIVE",
+      "pictograph": "upright arrow / spear",
+      "evidence": "Exp18 Full-48 hub-proof lock (#1/48 BOTH full- & free-pool on ALL, 11/14 hits, 9 distinct positive-PMI bigrams, p_MC=0.0110; Clay #3/48 / #1/32 free, 5/5 hits, 4 dist+; weaker on seals #11/48). Unlocks CHIC_264 013-050 = re-ti* <-> LA MA 2b (Malia 3-sided clay bar) & MI Zb 3 RE-TI (2x).",
+      "sources": [
+        "Exp18 Domino & Cross-Media Dossier"
+      ],
+      "notes": "Co-occurs with drooping arrow CH_049 on 12 CHIC documents (including direct adjacency 049-050 on CHIC_178 & CHIC_180, and parallel pairing on Malia tablets CHIC_119-120) and shows a 2.4x higher word-initial rate (40.0% initial vs CH_049 55.6% final)—proving CH_049 and CH_050 are distinct phonemes (e.g. root-initial/free ti/ṭi vs word-final suffix -ti/-t), NOT graphic allographs. Held at SPECULATIVE."
     },
     "052": {
       "value": "ne",
@@ -343,6 +396,16 @@
       ],
       "younger_convergence": "Younger independently proposes NE; G29 lexical battery p=0.020 — full convergence.",
       "notes": "A stemmed cup: Semitic *nabl- 'jar, cup'. Cf. the chalice logogram *166 (Ugaritic /gullu/, Emar qubbaʿu, Egyptian ꞽkn/ꜥꞽ/kṯ < *kās-)."
+    },
+    "053": {
+      "value": "si",
+      "tier": "SPECULATIVE",
+      "pictograph": "two-handled jug / amphora",
+      "evidence": "Cross-media Exp18 LLO lock (Clay #3/48 / #1/32 free, comb=+0.89, L1=0.23, 3/3 hits; Seals #5/48 / #4/32 free, 2/2 hits; ALL #2/48 behind only locked sa / #1/32 free, L1=0.08, 5/5 hits, 5 dist+, p_MC=0.0220). Ties max achievable single-sign LA word hits (2/3: CHIC_065 a 047-053 1 = ka-si* 1 <-> LA HT Wa 1027 KA-SI & DULAT pp.454-455 ks 'cup, goblet' / p.466 kṯ 'flask, jar, measure'; CHIC_151 042-053 = a-si* <-> LA HT 9b A-SI).",
+      "sources": [
+        "Exp18 Domino & Cross-Media Dossier"
+      ],
+      "notes": "Ideographic-phonetic double check: ka-si* ('cup/jar') on Knossos wine/vessel bar CHIC_065 a is spelled with the two-handled jug/amphora pictogram CH_053 itself (exact LA HT Wa 1027 KA-SI). Part of the 5-sign Exp18 domino bundle clearing word-level LA control at p_word=0.0320 (caveat: all 4 hits are 2-syllable, 0/11 >=3-syl; DULAT p.454 also cites Hurrian /kazi=/, Hittite kazzi, and Egyptian ku=ṯi₂). Held at SPECULATIVE pending >=3-syl lock."
     },
     "054": {
       "value": "ma",
@@ -365,6 +428,17 @@
         "Goal 27"
       ],
       "notes": "Semitic *dūd- 'pot, cauldron' gives du exactly (cf. the vessel logograms *157 and *160, Ugaritic /kaddu/, Egyptian msḫ/mḏq.t)."
+    },
+    "057": {
+      "value": "da",
+      "tier": "SPECULATIVE",
+      "pictograph": "plow / crooked implement",
+      "evidence": "Strongest clay Full-48 LLO lock (#1/48 Clay, comb=-0.01, 9/10 hits, +0.67 over #2 su; #1/48 ALL, 12/13 hits, 5 distinct positive-PMI bigrams a-da/da-du/da-ka/da-ki/da-re, p_MC=0.0140) + Petras out-of-sample PE_Hh_016 (re-da 1/1) + CHIC_003 057-016 da-ki <-> Linear A HT 6b DA-KI.",
+      "sources": [
+        "FMV 2021 (RETAINED)",
+        "Full-48 LLO hub stress-test & cross-media dossier"
+      ],
+      "notes": "Survives Full-48 hub competition (unlike free-pool rival CH 036, which yields to locked hub ma when hubs compete). Co-occurs with CH 027 (AB01 da) on CHIC_049 beta and CH 036 on CHIC_112/306, indicating a CH dental-series split collapsing onto LA da. Held at SPECULATIVE because the independent word-level LA control is null (p_word=0.3198) and no direct CH->LA graphic chain is established. Clay economic regime: strongly skewed to BULK 100+ clay headers (8/10 = 80%: da-e 407, a-da-ja 483, da-[092]-[061] 290, da-re-[049] 110); seal formula 057-034-056 (da-su*-du) is class-universal (p=1.000)."
     },
     "062": {
       "value": "na",
@@ -393,7 +467,7 @@
       "sources": [
         "Davis 2024 in Civitillo, Ferrara & Meissner (eds.)"
       ],
-      "notes": "Lead ki, speculative, against Davis's rejected ro (AB02). The most frequent sign without a value (74 occurrences), and abstract. ki gives ki-re-sa on clay (Linear A ki-re-sa, Egyptian qrs), but the joint test of four signs found nothing (clay Z = -0.60, choosing na)."
+      "notes": "Lead ki, speculative, against Davis's rejected ro (AB02). The most frequent sign without a value (74 occurrences), and abstract. ki gives ki-re-sa on clay (Linear A ki-re-sa, Egyptian qrs), but the joint test of four signs found nothing (clay Z = -0.60, choosing na). Structural audit: word-splitter hypothesis falsified (2/50 only; behaves as a regular syllabogram incl. reduplicated du-[070]-[070]); FIN_070 skews BULK 100+ (4/6, 0 UNIT); refuses single-CV bigram lock even at 45 Exp23 neighbors (p=0.28–0.44)."
     },
     "073": {
       "value": "ku",
@@ -421,7 +495,7 @@
       "value": "ru",
       "tier": "SPECULATIVE",
       "pictograph": "paired lobes on a stem",
-      "notes": "Read as a plant with curling tendrils or a volute ornament; no Semitic or Egyptian flower word opens with r, nor does Hittite alel- 'flower'.",
+      "notes": "Read as a plant with curling tendrils or a volute ornament; no Semitic or Egyptian flower word opens with r, nor does Hittite alel- 'flower'. Seal prestige stratigraphy: hard-stone elite marker (CH_092: 12/57 HARD vs 2/46 SOFT, p=0.01905; Slot-3 formula 036-092[-031]: 19.3% HARD vs 2.2% SOFT, Fisher p=0.01079, 8.9x elite enrichment).",
       "evidence": "Davis's syllabotactic analysis (2024, Table 8.2). The corpus test is indeterminate.",
       "sources": [
         "Davis 2024 in Civitillo, Ferrara & Meissner (eds.)"
@@ -446,11 +520,11 @@
         "Goal 26 3b"
       ],
       "younger_convergence": "Younger independently proposes RA; G29 lexical battery p=0.015 — full convergence.",
-      "notes": "Of 20 words of two or more signs, 6 match a Linear A word exactly (Z = +5.15) and 7 a Semitic word (Z = +3.66). Lead: as a head in profile, Semitic *raʾ(i)š- gives ra."
+      "notes": "Of 20 words of two or more signs, 6 match a Linear A word exactly (Z = +5.15) and 7 a Semitic word (Z = +3.66). Lead: as a head in profile, Semitic *raʾ(i)š- gives ra. Seal prestige stratigraphy: ONLY sign significantly enriched on soft steatite/ivory (6/46 SOFT vs 1/57 HARD, Fisher p=0.04299), independently confirming the Prepalatial EM III–MM IA Archanes-script horizon."
     }
   },
   "sign_classes": {
-    "note": "LB-calibrated distributional triage (artifacts/ch-g27b-full-arsenal/). Non-syllabic classes explain chain-resistance as category error, not missing data.",
+    "note": "LB-calibrated distributional triage . Non-syllabic classes explain chain-resistance as category error, not missing data.",
     "KLASMATOGRAM_like": [
       "005",
       "023",
@@ -467,7 +541,7 @@
       "050",
       "057"
     ],
-    "klasmatogram_value_note": "Value assignment attempted and closed: Corazza-style constraint solving (validated on Linear A HT104 J=1/2 and JE=J+E=3/4 before touching CH) leaves all 8 KLASMATOGRAM_like signs UNBOUNDED — INSUFFICIENT_CONSTRAINTS, pre-registered and confirmed. Root cause is the standing no-total-marker result: CH lacks the summation lines the method requires. Do not re-attempt without new arithmetic-bearing documents. Evidence: [working archive] (KLASMATOGRAM_CONSTRAINTS.json); campaign finding g33_computational_probes_2026_07."
+    "klasmatogram_value_note": "Value assignment attempted and closed: Corazza-style constraint solving (validated on Linear A HT104 J=1/2 and JE=J+E=3/4 before touching CH) leaves all 8 KLASMATOGRAM_like signs UNBOUNDED — INSUFFICIENT_CONSTRAINTS, pre-registered and confirmed. Root cause is the standing no-total-marker result: CH lacks the summation lines the method requires. Do not re-attempt without new arithmetic-bearing documents. Evidence: comparative corpus validation (KLASMATOGRAM_CONSTRAINTS.json); campaign finding g33_computational_probes_2026_07."
   },
   "held_hypotheses": [
     {
@@ -493,7 +567,7 @@
   ],
   "quarantined": {
     "items": "13 sign_proposer promotions (nine /du/ assignments, 054=pa₃, 068=*28b, 051=ki, 077=ru)",
-    "reason": "du-attractor artifact: penalty stage not ported → single-consonant skeleton inflation. Do NOT rediscover these as valid; see artifacts/ch-g27b-full-arsenal/SUPERVISOR_AUDIT.md"
+    "reason": "du-attractor artifact: penalty stage not ported → single-consonant skeleton inflation. Do NOT rediscover these as valid; see"
   },
   "quarantine_housekeeping": {
     "note": "sign_proposer penalty stage restored and validated on clean seeds: re-ranks known sign sanely, /du/ top assignments reduced to 1 (was 9+ in the quarantined run). Beam G4 on clean seeds ran dry: 0 promotions, confirming the 13 quarantined promotions were scorer artifacts, not signal.",
@@ -501,23 +575,22 @@
   },
   "younger_adjudication": {
     "summary": "All 81 Younger values adjudicated through a frozen lexical-rendering battery over the expanded corpus: 5 value-identity convergences with the validated core (042/019/031/052/095), 50 rejected with p-values, 25 data-blocked, 3 survivors on unvalued signs (077=ru CANDIDATE; 016=ki, 038=ja borderline CANDIDATEs at exactly p=0.04995).",
-    "source": "artifacts/g29-rival-adjudication/ (three-way concordance in G29_RESULTS.json)"
+    "source": "(three-way concordance in G29_RESULTS.json)"
   },
   "g30_readings_note": "First-readings pass over 387 records with 12 values: 101 readable group types (13 via mixed logogram-mode) but only 3 diagnostic readings (>=3 consonants): SA-RA-NE, A-DU-RE, A-SA-RE — the latter two weakest-sign-flagged. Pre-registered alternative PARTLY AFFIRMED: CH readings are data-limited at current value coverage. k-n-s at Knossos: NEGATIVE. No -ME mimation counterpart internally. No LB KU-RO-class admin survivor (consistent with the enumerative-grammar finding). All five G29 CANDIDATEs graded reading-FRAGILE. CH polyvalent scan PRELIMINARY only (diversity-only port, arbitrary ceiling 5 — do not use the 27-sign HIGH list without re-derivation).",
   "notes": {
     "source": "AEG-K1-K5 + CH Logogram Semitic/Egyptian Catalog",
-    "verified_bridge": "Expanded-14 holds as the exact statistical decipherment ceiling of the surviving CH corpus (042=a, 019=sa, 052=ne, 095=ra, 031=re, 038=ja, 056=tu/du, 049=ti, 034=ta, 011=si, 047=ka, 054=ma, 077=ru, 073=ku; Clay Linear_A Z=+3.16, Sum=+0.07; all_len_ge2 exact LA 6/20 Z=+5.15 p=0.0005 q=0.022, Semitic_NWS 7/20 Z=+3.66 p=0.002).",
+    "verified_bridge": "Core 14 PROBABLE+CANDIDATE signs (042=a, 019=sa, 095=ra, 052=ne, 056=du, 013=re, 031=re, 054=ma, 077=ru, 068=*28b, 016=ki, 038=ja, 047=ka, 073=ku) plus 22 SPECULATIVE hypotheses (incl. cross-media hub-proof 005=za, 020=pi, 040=mi, 057=da, 011=i, 023=ri, 034=su, 050=ti, 053=si, and Ventris C-grid 029=te; historical 034=ta & 011=si superseded).",
     "empirical_ceiling": "Zero additional CH syllabograms cleared K3 paired-seed BH-FDR + Sumerian_Null contrast (R=30) or K5 exact exhaustive joint 4-hub global optimization on (070, 057, 061, 023) across 358,800 4V / 1,413,720 5V tuples (Clay Linear_A Z=-0.60, p=0.717; 0/16 unlocked clay words hit LA; Gate 0 Linear B recovery ceiling 1.0/4).",
     "acrophony_calibration": "Under v3-hardened ANE/NWS noun-only STRICT_TOP3 calibration (B=10,000), Hybrid Semitic+Middle Egyptian clears p<0.05 on CH (7/9 onset Z=+2.62 p=0.0132, 4/9 exact p=0.0113) and Combined-13 (9/13 onset Z=+2.42 p=0.0183, Egy exact 3/13 p=0.0088), while Hittite (p=0.061) and Sumerian_Null (p=0.247) remain non-significant.",
     "logogram_catalog_summary": "All 33 starred CH logograms (*151–*182) audited against SED/DULAT/Emar/Watson Semitic, Berlin TLA-v18 Egyptian, and Hoch 1994/Schneider 2023 Semitic->Egyptian trade loans: 17 Tier-1 iconic commodities (notably shared trade loans ḏt olive < *zayt-, ḥbrḏt saffron, kṯ chalice < *kās-, sꜥr.t wool, msḫ amphora, qrḏn axe, ḥny.t/mrḥ spear; plus *155 FIC = AB30 ni matching Cretan nikyleon & Egyptian nht/nqꜥ.wt rather than Semitic *tiʾin-), 10 Tier-2 motif-contingent/graded series (including *179/*180/*182 2–4 crossbar crooks parallel to Egyptian ḥqꜣ.t heqat-measure / ꜥw.t crook, *167 loom-weight/shekel/dbn, *171 pod/carob nḏm), and 6 Tier-3 abstract signs (*164,*165,*169,*170,*173,*181) held out.",
-    "emblem_quarantine": "CH_044, CH_005, CH_036 remain quarantined as non-syllabic formulaic emblems (044-049 precedes numerals on 9/9 [100%] intact clay occurrences; 042-054-061 on 2/3 intact + 2 broken CHIC_062 cross-face pairs).",
+    "emblem_quarantine": "CH_044 (88.4% bound in 044-049/044-005/046-044) remains emblem-quarantined; CH_005 is 80.0% bound in hard-stone elite emblem 044-005 (p=0.0020) but carries active SPECULATIVE value za from its 12 emblem-stripped tokens (cross-media Clay #4/48 & Seals #2/48, ALL #1/48 p_MC=0.0125).",
     "unlisted_speculative_leads": {
-      "057": "Leads i and se, speculative. *ʾin(V)g- gives i, chosen in 93% of clay runs but not after correction for the number of tests (q = 0.158). The rival se gives a-se-ja on clay; cf. Egyptian U13 𓍁 skꜣ 'plough' and Semitic *śikkat- 'ploughshare', both opening with s.",
-      "029": "Lead se, speculative: it gives si-ja-se on clay. Semitic *sinsin- 'date-palm branch' opens with s. Cf. Egyptian (Kilani 2019 I.3) bʕyt₁ *bvʕˈi:/u:y(wv) > Coptic ⲃⲁⲉⲓⲏ 'branch of date-palm'.",
-      "050": "Comparative leads: Kilani 2019 I.6/II.14 mrḥ *mˈi/urḥv (< Sem. *murḥv / Ug. mrḥ 'spear, javelin' > Coptic ⲙⲉⲣ(ⲉ)ϩ) -> mu/ma, alongside Egyptian T11 𓌕 swn 'arrow' -> su and Semitic *ḥiẓẓu 'arrow'.",
-      "036": "Bound to a formula, an emblem (cf. Anatolian A239 PORTA2): perhaps a logogram for a palace, shrine or gate title. Compare Egyptian O32 𓊀 sbꜣ 'gateway', O31 𓉿 ꜥꜣ 'gate', and Kilani 2019 III.23 dbr *dvbˈi:/u:r (< Sem. *dəbīr 'inner sanctuary').",
-      "040": "Tri-script Aegean ship-sign anchor (CH_040 ↔ PD25 ↔ Linear A/B *86): compare Egyptian P1 𓊛 (dp.t / kbn.t 'Byblos-ship') and Semitic *ʾaniy(y)- (Ug. ảny) / *sappīn-at-.",
-      "044": "The most frequent sign (133 occurrences), bound to the formulas 044-005 and 044-049 (cf. Anatolian A370 BONUS2 = su): a logogram for an institution or title, kept out of the syllabogram tests. Compare Egyptian U19 𓍇 nw 'adze', U23 𓍋 ꜣb/mr 'burin', and Kilani 2019 II.40 kp *kˈop 'blade/palm'."
+      "036": "Bound to a formula, an emblem (cf. Anatolian A239 PORTA2): perhaps a logogram for a palace, shrine or gate title. Compare Egyptian O32 𓊀 sbꜣ 'gateway', O31 𓉿 ꜥꜣ 'gate', and Kilani 2019 III.23 dbr *dvbˈi:/u:r (< Sem. *dəbīr 'inner sanctuary'). Seal prestige stratigraphy: elite hard-stone marker (CH_036: 15/57 HARD vs 2/46 SOFT, p=0.00292; Slot-3 formula 036-092[-031]: 19.3% HARD vs 2.2% SOFT, p=0.01079, 8.9x elite enrichment).",
+      "044": "The most frequent sign (133 occurrences), bound to the formulas 044-005 and 044-049 (cf. Anatolian A370 BONUS2 = su): a logogram for an institution or title, kept out of the syllabogram tests. Compare Egyptian U19 𓍇 nw 'adze', U23 𓍋 ꜣb/mr 'burin', and Kilani 2019 II.40 kp *kˈop 'blade/palm'. Seal prestige stratigraphy: emblem 044-005 (35.1% HARD vs 8.7% SOFT, p=0.00199) and 046-044 (10.5% HARD vs 0% SOFT, p=0.03193) are hard-stone elite markers, while 044-049 is class-universal (p=1.000).",
+      "046": "Untested acrophonic lead r- (ri/ro; Anatolian rival pa from *pata- gives te-pa on clay, tied with 7 other syllables): independent ordinary-word convergence of Semitic *rigl- 'foot, leg' (-> ri) and Egyptian rd (-> r-); targets #1 missing CH sound ro. Seal prestige stratigraphy: 100% hard-stone exclusive (CH_046: 7/57 HARD vs 0/46 SOFT, p=0.01605; emblem 046-044: 6/57 HARD vs 0/46 SOFT, p=0.03193).",
+      "059": "Untested acrophonic lead m- (ma/ma₂ homophone or me/mi/mu; 054=ma is CANDIDATE only): independent ordinary-word convergence of Semitic *maṭṭ- 'staff, rod' (Ug. mṭ) and Egyptian mdw 'staff'.",
+      "071": "Untested acrophonic lead m- (ma/ma₂ homophone or me/mi/mu; 054=ma is CANDIDATE only; Anatolian rival wa from *wātar): independent ordinary-word convergence of Semitic *maʾ-/*may- 'water' and Egyptian mw 'water' (069/091 share the water motif if confirmed)."
     }
   },
   "logogram_semitic_egyptian_candidates": {
@@ -1146,5 +1219,5 @@
       }
     }
   },
-  "updated_at": "2026-12-01T18:27:38Z"
+  "updated_at": "2026-12-02"
 }

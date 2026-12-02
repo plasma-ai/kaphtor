@@ -3,7 +3,7 @@ name: wiki/names/hurrian/names
 title: "Hurrian names"
 desc: "The Hurrian names, one page each."
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-20T14:16:51Z
+updated: 2026-12-02T22:48:00Z
 ---
 
 # Hurrian names
@@ -54,7 +54,7 @@ updated: 2026-11-20T14:16:51Z
 
 [[wiki/names/hurrian/names/PA_SE_JA|PA_SE_JA]]: Paššiya: Paššiya (personal name; Hurrian hypocoristic on pašš- 'send'). Hurrian, SPECULATIVE.
 
-[[wiki/names/hurrian/names/QA_KI_SE_NU_TI|QA_KI_SE_NU_TI]]: Kaki-šenni-ti: personal name, Hurrian type in -šenni 'brother'. Hurrian, SPECULATIVE.
+[[wiki/names/hurrian/names/QA_KI_SE_NU_TI|QA_KI_SE_NU_TI]]: Kakki-šenuti: personal name, Hurrian type in -šenni 'brother'. Hurrian, SPECULATIVE.
 
 [[wiki/names/hurrian/names/QA_TI_DA_TE|QA_TI_DA_TE]]: Kati-tati: Kati-tati (Hurrian personal name). Hurrian, SPECULATIVE.
 

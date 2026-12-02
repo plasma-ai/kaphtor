@@ -39,6 +39,15 @@ updated: 2026-10-24T16:17:50Z
 - KU-NI-SU
 - The Linear B value, confirmed in Linear A by one contextual test (Davis 2026b, 18, Table 1.3, after Duhoux 1989)
 
+## Logographic value
+
+| Field | Value |
+|---|---|
+| Reading | šaḫū |
+| Meaning | pig (livestock commodity) |
+| Confidence | CANDIDATE |
+| Root | š-ḫ-w |
+
 ## Lexicon words written with this sign
 
 | Word | Reading | Confidence |

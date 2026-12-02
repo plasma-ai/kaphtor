@@ -4,7 +4,7 @@ title: Docs
 desc: The repository's rules and methods, and the guides to its corpora.
 tags: [docs]
 created: 2026-10-22T18:14:10Z
-updated: 2026-11-24T00:00:00Z
+updated: 2026-12-02T23:00:00Z
 ---
 
 # Docs
@@ -21,9 +21,11 @@ updated: 2026-11-24T00:00:00Z
 
 [[docs/corpus-census|corpus-census]]: How many Linear A documents GORILA and RILA-S1 publish, which of them corpus.json holds and under which keys, and why the corpus holds more.
 
+[[docs/cretan-hieroglyphic-guide|cretan-hieroglyphic-guide]]: How the Cretan Hieroglyphic reference layer (129 signs, 387 inscriptions, 47 sign values, 30-entry lexicon, 19 tiered translations) is structured, which data files to study and update, and the anti-circularity, hub-control, Ventris C-grid, and tiering rules enforced by kaphtor gate.
+
 [[docs/human-review/_index|human-review/]]: The kinds of artifact that serve a person making the final call on a Linear A reading, what question each settles, and the two review pages with their templates, worked examples and screenshots.
 
-[[docs/lexicon-api|lexicon-api]]: Reference for the read-only Linear A Lexicon REST API (api.linear-a.ai), MCP server (mcp.linear-a.ai/mcp), and Markdown/llms.txt endpoints exported from kaphtor, including live probabilistic kernel endpoints.
+[[docs/lexicon-api|lexicon-api]]: Reference for the read-only Linear A Lexicon REST API (api.linear-a.ai), MCP server (mcp.linear-a.ai/mcp), and Markdown/llms.txt endpoints exported from kaphtor, including live probabilistic language-ID endpoints.
 
 [[docs/lexicon-plugin|lexicon-plugin]]: The plugin that connects Claude and ChatGPT to the Linear A Lexicon's public MCP server, the repository it lives in, how to install it, what it sends, and how it differs from the kaphtor plugin.
 

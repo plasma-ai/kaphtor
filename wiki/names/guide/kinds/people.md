@@ -185,7 +185,7 @@ updated: 2026-12-02T11:54:09Z
 | [[wiki/names/semitic/names/PI_SA\|PI-SA]] | Pīsa | personal name, '(a bird)', Akk. būṣu | [[wiki/names/semitic/_index\|Semitic]] | 2 |
 | [[wiki/names/semitic/names/PI_TA_JA\|PI-TA-JA]] | Bittaya | personal name, 'daughter of Ya' | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/PI_TE_RI\|PI-TE-RI]] | piṭrī | Piṭrī, personal name, 'my release' | [[wiki/names/semitic/_index\|Semitic]] | 1 |
-| [[wiki/names/hurrian/names/QA_KI_SE_NU_TI\|QA-KI-SE-NU-TI]] | Kaki-šenni-ti | personal name, Hurrian type in -šenni 'brother' | [[wiki/names/hurrian/_index\|Hurrian]] | 1 |
+| [[wiki/names/hurrian/names/QA_KI_SE_NU_TI\|QA-KI-SE-NU-TI]] | Kakki-šenuti | personal name, Hurrian type in -šenni 'brother' | [[wiki/names/hurrian/_index\|Hurrian]] | 1 |
 | [[wiki/names/semitic/names/QA_MI_star47_NA_RA\|QA-MI-\*47-NA-RA]] | Qāmī-šū-nāra | personal name, 'who stands: He is fire' | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/QA_QA_RU\|QA-QA-RU]] | Qaqqaru | personal name, 'Ground' (Akkadian qaqqarum) | [[wiki/names/semitic/_index\|Semitic]] | 3 |
 | [[wiki/names/hurrian/names/QA_TI_DA_TE\|QA-TI-DA-TE]] | Kati-tati | Kati-tati (Hurrian personal name) | [[wiki/names/hurrian/_index\|Hurrian]] | 1 |

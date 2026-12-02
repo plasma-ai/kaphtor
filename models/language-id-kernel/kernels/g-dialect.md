@@ -1,13 +1,13 @@
 ---
 name: models/language-id-kernel/kernels/g-dialect
-title: "Kernel G: Libation-Formula Variant Coherence (PK Za 11)"
+title: "Test G: Libation-Formula Variant Coherence (PK Za 11)"
 desc: "Tests whether five variant spelling pairs between the common libation formula and PK Za 11 (with PK Za 10/12) compress into a 4-rule phonological bundle rather than random scribal noise."
 tags: [linear-a, kernel-g, dialect, palaikastro]
 created: 2026-11-23T19:35:00Z
 updated: 2026-12-01T18:15:00Z
 ---
 
-# Kernel G: Libation-Formula Variant Coherence (PK Za 11)
+# Test G: Libation-Formula Variant Coherence (PK Za 11)
 
 [[models/language-id-kernel/kernels/_index|..]]
 
@@ -46,4 +46,4 @@ Evaluates five author-selected minimal pairs contrasting the common libation for
 
 ## 6. What It Proves & Honest Limits
 
-Shows only that the five variant spellings compress into four regular sign-substitution rules rather than scattered scribal errors. Three strict limits apply: (1) **not a two-region dialect split**—all five right-hand forms come from one inscription (`PK Za 11`), while common forms occur at Palaikastro (`PK Za 8, 12, 15, 27`) and `A-SA-SA-RA-ME` occurs in Central Crete (`IO Zb 10`) and at Praisos (`PR Za 1`); (2) **`[U-NA-RU-KA-NA-SI]` is an unattested restoration** (`corpus.json` attests `U-NA-KA-NA-SI` on `KO Za 1, SY Za 2, TL Za 1, PK Za 8`, `U-NA-RU-KA[` on `IO Za 16`, and `U-NA-RU-KA-[?]-JA-SI` on `PK Za 12`); and (3) **no rival language is scored** and the pairs/rules are author-selected, so Kernel G is excluded from language-comparison tallies (`9 of 10` language tests).
+Shows only that the five variant spellings compress into four regular sign-substitution rules rather than scattered scribal errors. Three strict limits apply: (1) **not a two-region dialect split**—all five right-hand forms come from one inscription (`PK Za 11`), while common forms occur at Palaikastro (`PK Za 8, 12, 15, 27`) and `A-SA-SA-RA-ME` occurs in Central Crete (`IO Zb 10`) and at Praisos (`PR Za 1`); (2) **`[U-NA-RU-KA-NA-SI]` is an unattested restoration** (`corpus.json` attests `U-NA-KA-NA-SI` on `KO Za 1, SY Za 2, TL Za 1, PK Za 8`, `U-NA-RU-KA[` on `IO Za 16`, and `U-NA-RU-KA-[?]-JA-SI` on `PK Za 12`); and (3) **no rival language is scored** and the pairs/rules are author-selected, so Test G is excluded from language-comparison tallies (`9 of 10` language tests).

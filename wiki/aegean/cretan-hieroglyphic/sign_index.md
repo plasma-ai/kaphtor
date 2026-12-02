@@ -22,13 +22,13 @@ updated: 2026-12-01T22:12:38Z
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_002\|CH_002]] | waisted two-lobed outline (bust or jar) | U+F20E2 | 6 | /ko/ (REJECTED) | AB70 |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_003\|CH_003]] | seated/squatting human figure | U+F20E3 | 2 |  |  |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_004\|CH_004]] | standing robed human figure | U+F20E4 | 1 |  |  |
-| [[wiki/aegean/cretan-hieroglyphic/signs/CH_005\|CH_005]] | spined oval with side strokes (leaf or eye) | U+F20E6 | 52 | /zu/ (REJECTED) | AB79 |
+| [[wiki/aegean/cretan-hieroglyphic/signs/CH_005\|CH_005]] | spined oval with side strokes (leaf or eye) | U+F20E6 | 52 | /za/ (SPECULATIVE) | AB79 |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_006\|CH_006]] | toothed bar over forked legs | U+F20E8 | 11 | /nwa/ (REJECTED) | AB48 |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_007\|CH_007]] | bent arm | U+F20EA | 9 | /se/ (REJECTED) | AB09, AB73 |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_008\|CH_008]] | hand | U+F20EC | 10 | /i/ (SPECULATIVE) | AB28 |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_009\|CH_009]] | mitten | U+F20EE | 13 | /o/ (REJECTED) | AB61 |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_010\|CH_010]] | curved stroke | U+F20F0 | 59 | /ri/ (SPECULATIVE) | AB53 |
-| [[wiki/aegean/cretan-hieroglyphic/signs/CH_011\|CH_011]] | frontal horned head | U+F20F2 | 29 | /si/ (SPECULATIVE) | AB41 |
+| [[wiki/aegean/cretan-hieroglyphic/signs/CH_011\|CH_011]] | frontal horned head | U+F20F2 | 29 | /i/ (SPECULATIVE) | AB41 |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_012\|CH_012]] | animal head in profile | U+F20F4 | 8 | /mu/ (REJECTED) | AB23 |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_013\|CH_013]] | bull/calf head in profile | U+F20F6 | 33 | /re/ (CANDIDATE) |  |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_014\|CH_014]] | bucranium / frontal horned bull head | U+F20F8 | 5 |  |  |
@@ -37,27 +37,27 @@ updated: 2026-12-01T22:12:38Z
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_017\|CH_017]] | animal head in profile | U+F20FC | 6 | /au/ (REJECTED) | AB85 |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_018\|CH_018]] | animal head in profile with pointed ear (feline/canid) | U+F20FE | 12 |  |  |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_019\|CH_019]] | forked Y | U+F2100 | 68 | /sa/ (PROBABLE) | AB31 |
-| [[wiki/aegean/cretan-hieroglyphic/signs/CH_020\|CH_020]] | bee | U+F2102 | 16 | /me/ (REJECTED) | AB13 |
+| [[wiki/aegean/cretan-hieroglyphic/signs/CH_020\|CH_020]] | bee | U+F2102 | 16 | /pi/ (SPECULATIVE) | AB13 |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_021\|CH_021]] | spread-winged creature / triangular pictogram | U+F2104 | 4 | /pi/ (SPECULATIVE) | AB39 |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_022\|CH_022]] | horned insect/spider-like pictogram | U+F2106 | 2 |  |  |
-| [[wiki/aegean/cretan-hieroglyphic/signs/CH_023\|CH_023]] | crab/insect-like pictogram | U+F2107 | 14 |  |  |
+| [[wiki/aegean/cretan-hieroglyphic/signs/CH_023\|CH_023]] | crab/insect-like pictogram | U+F2107 | 14 | /ri/ (SPECULATIVE) |  |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_024\|CH_024]] | fig leaf / plant | U+F2109 | 1 | /ni/ (SPECULATIVE) | AB30 |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_025\|CH_025]] | leafy branch | U+F210A | 18 | /te/ (SPECULATIVE) | AB04 |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_026\|CH_026]] | upright leafy twig / branch | U+F210C | 1 |  |  |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_027\|CH_027]] | bent leafy spray / branch | U+F210D | 5 | /da/ (SPECULATIVE) | AB01 |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_028\|CH_028]] | three-pronged plant / branch | U+F210E | 22 | /e/ (REJECTED) | AB38 |
-| [[wiki/aegean/cretan-hieroglyphic/signs/CH_029\|CH_029]] | branching fern / palm frond | U+F2110 | 18 |  |  |
+| [[wiki/aegean/cretan-hieroglyphic/signs/CH_029\|CH_029]] | branching fern / palm frond | U+F2110 | 18 | /te/ (SPECULATIVE) |  |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_030\|CH_030]] | six-petaled rosette / flower | U+F2112 | 4 |  |  |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_031\|CH_031]] | knobbed three-pronged stem (Ψ) | U+F2113 | 71 | /re/ (CANDIDATE) | AB27 |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_032\|CH_032]] | trefoil / floral bud on stem | U+F2115 | 10 |  |  |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_033\|CH_033]] | pinwheel / spiral cross (swastika) | U+F2116 | 6 |  |  |
-| [[wiki/aegean/cretan-hieroglyphic/signs/CH_034\|CH_034]] | twin peaks / mountain | U+F2118 | 39 | /ta/ (SPECULATIVE) | AB59 |
+| [[wiki/aegean/cretan-hieroglyphic/signs/CH_034\|CH_034]] | twin peaks / mountain | U+F2118 | 39 | /su/ (SPECULATIVE) | AB59 |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_035\|CH_035]] | open rectilinear spiral / meander | U+F211A | 2 | /su/ (SPECULATIVE) | AB58 |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_036\|CH_036]] | gate / portal / arch | U+F211B | 29 |  |  |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_037\|CH_037]] | domed shrine / hut | U+F211D | 3 | /wa/ (SPECULATIVE) | AB54 |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_038\|CH_038]] | barred rectangle | U+F211E | 80 | /ja/ (CANDIDATE) | AB57 |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_039\|CH_039]] | cross-hatched vertical strip / ladder | U+F2120 | 11 |  |  |
-| [[wiki/aegean/cretan-hieroglyphic/signs/CH_040\|CH_040]] | ship | U+F2122 | 20 |  | AB86 |
+| [[wiki/aegean/cretan-hieroglyphic/signs/CH_040\|CH_040]] | ship | U+F2122 | 20 | /mi/ (SPECULATIVE) | AB86 |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_041\|CH_041]] | frame with diagonal | U+F2124 | 25 | /wa/ (REJECTED) | AB54 |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_042\|CH_042]] | double-axe / labrys | U+F2126 | 72 | /a/ (PROBABLE) | AB08 |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_043\|CH_043]] | axe-like head on a shaft | U+F2128 | 6 | /da/ (SPECULATIVE) | AB01 |
@@ -67,14 +67,14 @@ updated: 2026-12-01T22:12:38Z
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_047\|CH_047]] | ring / circular loop with handle | U+F2130 | 21 | /ka/ (CANDIDATE) | AB77 |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_048\|CH_048]] | cruciform / dagger-like cross | U+F2132 | 1 |  |  |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_049\|CH_049]] | arrow-like stem with drooping arms | U+F2133 | 128 | /ti/ (SPECULATIVE) | AB37 |
-| [[wiki/aegean/cretan-hieroglyphic/signs/CH_050\|CH_050]] | upright arrow / spear | U+F2135 | 28 |  |  |
+| [[wiki/aegean/cretan-hieroglyphic/signs/CH_050\|CH_050]] | upright arrow / spear | U+F2135 | 28 | /ti/ (SPECULATIVE) |  |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_051\|CH_051]] | spindle / pointed plumb-bob | U+F2137 | 9 |  |  |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_052\|CH_052]] | stemmed cup | U+F2139 | 14 | /ne/ (PROBABLE) | AB24 |
-| [[wiki/aegean/cretan-hieroglyphic/signs/CH_053\|CH_053]] | two-handled jug / amphora | U+F213B | 12 |  |  |
+| [[wiki/aegean/cretan-hieroglyphic/signs/CH_053\|CH_053]] | two-handled jug / amphora | U+F213B | 12 | /si/ (SPECULATIVE) |  |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_054\|CH_054]] | ewer / spouted pitcher with handle | U+F213D | 21 | /ma/ (CANDIDATE) |  |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_055\|CH_055]] | horned/winged motif or lyre | U+F213F | 5 |  |  |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_056\|CH_056]] | handled vessel / pot | U+F2140 | 62 | /du/ (CANDIDATE) |  |
-| [[wiki/aegean/cretan-hieroglyphic/signs/CH_057\|CH_057]] | plow / crooked implement | U+F2142 | 44 |  |  |
+| [[wiki/aegean/cretan-hieroglyphic/signs/CH_057\|CH_057]] | plow / crooked implement | U+F2142 | 44 | /da/ (SPECULATIVE) |  |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_058\|CH_058]] | hatched oval / shield or loom-weight | U+F2144 | 4 |  |  |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_059\|CH_059]] | crooked staff / hook | U+F2146 | 5 |  |  |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_060\|CH_060]] | right-angle crook / carpenter's square | U+F2148 | 13 |  |  |

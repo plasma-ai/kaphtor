@@ -11,7 +11,7 @@ period: "MM III–LM I"
 translation: "complete"
 words: ["JA-SA-SA-RA-ME", "TA-NA-I-*301-U-TI-NU"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-02T14:55:25Z
 ---
 
 # PSZa2
@@ -96,7 +96,7 @@ The middle group's \]JA-TI stands beside JA-TI-\*321\[ of IO Za 7, which follows
 
 Steatite offering table from the Psykhro (Dictaean) Cave, MM III–LM I, in three pieces: a fragment in the Louvre, I.P.S. 352, and two in the Ashmolean Museum, the left corner AN1923.661 and AE 1 (GORILA IV, xxv, 52; V, 112). PS Za 2.1 \]-RE-I-KE runs along the opposite edge, broken at its start. PS Za 2.2 begins at the table's corner, so TA-NA-I-\*301-(TI/E) is whole and opens the line.
 
-On the corner fragment, NA's stem is three drilled dots and I has five prongs. The sign after \*301 is an arch whose legs are joined by a V-shaped bar, with no stroke from the apex. E (LA 38) has a bar between the legs and TI (LA 37) has none, so the stone supports sign E (Ferrara, Montecchi, and Valério 2022, 87) over GORILA's uncertain TI.
+On the corner fragment, NA's stem is three drilled dots and I has five prongs. The sign after \*301 is an arch whose legs are joined by a V-shaped bar, with no stroke from the apex. E (LA 38) has a bar between the legs and TI (LA 37) has none, so the evidence supports sign E (Ferrara, Montecchi, and Valério 2022, 87) over GORILA's uncertain TI.
 
 After the divider, the break cuts the first sign of the middle group: a long upright with two short bars to its right, low down. Its identity is open. The drawing on the museum's record restores a whole sign there and closes the V of the arch, but the stone shows neither.
 

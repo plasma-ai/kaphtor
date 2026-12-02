@@ -8,6 +8,9 @@ repository layout, editorial conventions, compound-name methodology, and hard bo
 - **Skills:** `.claude-plugin/` does not auto-load in Gemini or Antigravity. Read
   [skills/linear-a-decipherment/SKILL.md](skills/linear-a-decipherment/SKILL.md) or
   [skills/ancient-near-east-research/SKILL.md](skills/ancient-near-east-research/SKILL.md) directly when a task fits.
+- **Cretan Hieroglyphic work:** Read [docs/cretan-hieroglyphic-guide.md](docs/cretan-hieroglyphic-guide.md) before
+  analyzing CH signs or proposing readings; update `cretan_hieroglyphic_missing_sound_values.json`,
+  `cretan_hieroglyphic_translations.json`, `MANIFEST.json`, and `_index.md` in lockstep.
 - **Model test suites:** `pyproject.toml` sets `testpaths = ["tests"]`, so `kaphtor gate` and default `pytest` do not
   run the probabilistic model suites. When modifying `models/`, run them explicitly:
   - Linear A (`Kernels A–L`): `PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=models/language-id-kernel uv run --no-sync python -m pytest -q models/language-id-kernel/tests/`

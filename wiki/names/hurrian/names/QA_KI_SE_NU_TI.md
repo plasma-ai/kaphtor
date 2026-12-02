@@ -1,14 +1,14 @@
 ---
 name: wiki/names/hurrian/names/QA_KI_SE_NU_TI
 title: "QA-KI-SE-NU-TI"
-desc: "Kaki-šenni-ti: personal name, Hurrian type in -šenni 'brother'. Hurrian, SPECULATIVE."
+desc: "Kakki-šenuti: personal name, Hurrian type in -šenni 'brother'. Hurrian, SPECULATIVE."
 tags: ["names", "personal-name", "hurrian"]
 kind: "name"
 form: "QA-KI-SE-NU-TI"
-reading: "Kaki-šenni-ti"
+reading: "Kakki-šenuti"
 attestations: ["CRZf1"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-02T22:48:00Z
 ---
 
 # QA-KI-SE-NU-TI
@@ -19,12 +19,12 @@ updated: 2026-11-11T23:39:03Z
 
 <!-- BEGIN kaphtor:record -->
 
-**Kaki-šenni-ti** · personal name, Hurrian type in -šenni 'brother'
+**Kakki-šenuti** · personal name, Hurrian type in -šenni 'brother'
 
 | Field | Value |
 |---|---|
 | Kind | [[wiki/names/guide/kinds/people\|Personal name]] |
-| Reading | Kaki-šenni-ti |
+| Reading | Kakki-šenuti |
 | Meaning | personal name, Hurrian type in -šenni 'brother' |
 | Language layer | [[wiki/names/hurrian/_index\|Hurrian]] |
 | Reading's standing | SPECULATIVE |
@@ -34,7 +34,7 @@ updated: 2026-11-11T23:39:03Z
 
 ## Note
 
-CR(?) Zf 1, a gold pin: A-MA-WA-SI · KA-NI-JA-MI · I-JA · QA-KI-SE-NU-TI · A-TA-DE. The name stands before the 1cs verb A-TA-DE, as the one who makes the pin ready. The second sign is KI, with GORILA IV 146–147, Younger and the photograph. KN Wb 33 joins QA-KI\[ (a) and NU-SE (b, read leftward) as QA-KI-SE-NU-\[ (Younger, Linear A Texts, other texts). The pattern is DA-KU-SE-NE Takušenni (HT 103) beside DA-KU-SE-NE-TI (HT 104), with the same final -TI; the second element is written SE-NU, where DA-KU-SE-NE writes SE-NE. The first element is Hurrian Kakki (Mari, Kaneš), with Kakki-še at Karana (Monti 2017, 252, 453, 388). Rival: an Amorite name on kakka 'weapon', as KAKK-A+MANN-U (Gelb 1980, nos. 3905–3912). QA for the k as Nuzi Qa-ak-ki, var. Ka-ak-ki, Ga-ak-ki, and Kakkiše, Ka-ak-ki-še, ᶠQa-ak-ki-še (NPN 78). Two attestations.
+CR(?) Zf 1, a gold pin: A-MA-WA-SI · KA-NI-JA-MI · I-JA · QA-KI-SE-NU-TI · A-TA-DE. The name stands before the 1cs verb A-TA-DE, as the one who makes the pin ready. The second sign is KI, with GORILA IV 146–147, Younger and the photograph. KN Wb 33 joins QA-KI\[ (a) and NU-SE (b, read leftward) as QA-KI-SE-NU-\[ (Younger, Linear A Texts, other texts). The pattern is DA-KU-SE-NE Takušenni (HT 103) beside DA-KU-SE-NE-TI (HT 104), with the same final -TI; the second element is written SE-NU, where DA-KU-SE-NE writes SE-NE. The first element is Hurrian Kakki (Mari, Kaneš), with Kakki-še at Karana (Monti 2017, 252, 453, 388). Rival: an Amorite name on kakka 'weapon', as KAKK-A+MANN-U (Gelb 1980, nos. 3905–3912). QA for the k as Nuzi Qa-ak-ki, var. Ka-ak-ki, Ga-ak-ki, and Kakkiše, Ka-ak-ki-še, ᶠQa-ak-ki-še (NPN 78). SE-NU writes -šenu, the Semitic nominative, as Mari a-dal-še-nu for Atal-šenni (Monti 2017, 230); -TI is the name suffix of JA-KU-TI Yaqūti (Gelb 1980, nos. 3764, 3787). One attestation, and possibly KN Wb 33.
 
 ## As a name
 

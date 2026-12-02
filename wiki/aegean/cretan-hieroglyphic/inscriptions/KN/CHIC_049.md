@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-03T00:51:40Z
 ---
 
 # CHIC_049 — Four-sided bar #049
@@ -50,6 +50,13 @@ updated: 2026-11-30T18:47:11Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_046|CH_046]] (limb-like outline), [[wiki/aegean/cretan-hieroglyphic/signs/CH_063|CH_063]] (vertical shaft with central bulge), [[wiki/aegean/cretan-hieroglyphic/signs/CH_028|CH_028]] (three-pronged plant / branch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_023|CH_023]] (crab/insect-like pictogram), [[wiki/aegean/cretan-hieroglyphic/signs/CH_027|CH_027]] (bent leafy spray / branch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]] (twin peaks / mountain), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (handled vessel / pot), [[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_040|CH_040]] (ship), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt), [[wiki/aegean/cretan-hieroglyphic/signs/CH_004|CH_004]] (standing robed human figure), [[wiki/aegean/cretan-hieroglyphic/signs/CH_088|CH_088]] (curved horn / ladle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_003|CH_003]] (seated/squatting human figure).
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_RI\|DA\*-RI\*]] | `057-023` | Tier 1 (SPECULATIVE) | administrative entry or guild/title (counted '20' on Knossos bar CHIC_049 beta; also seal CHIC_243) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/SU_DU\|SU\*-DU]] | `034-056` | Tier 1 (SPECULATIVE) | open field, measured plot of cultivated land (counted 6,400 on Knossos bulk bar CHIC_049 gamma; matches LA HT 42+59 SU-DU) |
 
 ## Apparatus
 

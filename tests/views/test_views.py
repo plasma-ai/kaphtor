@@ -433,6 +433,25 @@ def test_a_sign_page_writes_alternates_and_linear_b_as_text(data):
         assert "Unicode names list" not in body
 
 
+def test_a_syllabic_sign_page_renders_its_logographic_value_when_present(data):
+    model, render = views("model"), views("render")
+    m = model.load(data)
+    m.sign_values["signs"]["E"]["logographic_value"] = {
+        "reading": "*nikuleon",
+        "meaning": "figs (FIC)",
+        "confidence": "CONFIRMED",
+        "root": "substrate",
+        "note": "First paragraph.\n\nSecond paragraph.",
+    }
+    _, with_logo = render.sign_page(m, "syllabic", "E")
+    _, without_logo = render.sign_page(m, "syllabic", "*21F")
+    assert "## Logographic value" in with_logo
+    assert "| Reading | \\*nikuleon |" in with_logo or "| Reading | *nikuleon |" in with_logo
+    assert "| Meaning | figs (FIC) |" in with_logo
+    assert "### Logographic note" in with_logo and "Second paragraph." in with_logo
+    assert "## Logographic value" not in without_logo
+
+
 def test_a_linear_b_counterpart_without_a_value_gives_its_number_alone(data):
     model, render = views("model"), views("render")
     m = model.load(data)

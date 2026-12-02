@@ -1,13 +1,13 @@
 ---
 name: models/language-id-kernel/kernels/e-verbal-frames
-title: "Kernel E: Verbal Edge-Frames"
+title: "Test E: Verbal Edge-Frames"
 desc: "Equal-budget Witten-Bell word-edge model (pre1, pre2, suf1, suf2) comparing Semitic finite verbs against long-word rivals on 46 Linear A votive words."
 tags: [linear-a, kernel-e, morphology, votive]
 created: 2026-11-23T19:35:00Z
 updated: 2026-11-23T19:35:00Z
 ---
 
-# Kernel E: Verbal Edge-Frames
+# Test E: Verbal Edge-Frames
 
 [[models/language-id-kernel/kernels/_index|..]]
 
@@ -44,4 +44,4 @@ Trains equal-budget Witten-Bell edge-frame models $P_L(\text{pre}_1, \text{pre}_
 
 ## 6. What It Proves & Honest Limits
 
-Directionally consistent with Semitic prefix+suffix verbal frames on long votive words, but statistically underpowered at `n = 46` types (`p = 0.208`). Treated as exploratory rather than decisive; corpus-wide bound-affix grammar is tested with far higher statistical power by [[models/language-id-kernel/kernels/i-morphology|Kernel I]].
+Directionally consistent with Semitic prefix+suffix verbal frames on long votive words, but statistically underpowered at `n = 46` types (`p = 0.208`). Treated as exploratory rather than decisive; corpus-wide bound-affix grammar is tested with far higher statistical power by [[models/language-id-kernel/kernels/i-morphology|Test I]].

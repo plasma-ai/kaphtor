@@ -4,7 +4,7 @@
     "authors": "Tom di Mino",
     "version": "1.4",
     "created": "2026-06-25",
-    "updated": "2026-10-19",
+    "updated": "2026-12-02",
     "discovery": {
       "date": "1908-07-03",
       "excavator": "Luigi Pernier"
@@ -153,6 +153,12 @@
             "source": "Gordon",
             "value": null,
             "basis": "Not explicitly identified in EML Ch.XIV"
+          },
+          {
+            "source": "di Mino (Arkalochori lock)",
+            "value": "[HEAD] det. / prothetic i-",
+            "status": "EXPLORATORY_STRUCTURAL_LOCK",
+            "basis": "Arkalochori hoard (HM X2416 AA01 + AR Zf 1-2 I-DA-MA-TE): stripping PD 02 snaps consensus PD 12 = qe #39/47 -> #6/47 (#5/48, L1 1.286 -> 0.414-0.429, -66.6%) and merging PD 02 + PD 08 cuts L1 vs LLO LA I by -52.6% (1.171 -> 0.555)."
           }
         ]
       }
@@ -272,7 +278,7 @@
         "la_value": "i",
         "ch_intermediary": "CH_009",
         "bridge_confidence": "EXPLORATORY-ADOPTED",
-        "bridge_basis": "PD 08 / CH 009 / AB28 i (Younger in Meissner & Salgarella 2024, Table 7.1, 145; Montecchi et al. 2024, 280; Davis 2026, Table 8.2 trio 9, 318 n. 802). Flag: no group-initial occurrence on the Disc. Withdrawn: te via CH 025.",
+        "bridge_basis": "PD 08 / CH 009 / AB28 i (Younger in Meissner & Salgarella 2024, Table 7.1, 145; Montecchi et al. 2024, 280; Davis 2026, Table 8.2 trio 9, 318 n. 802). Flag: no group-initial occurrence on the Disc; merging PD 02 (19/19 init, Arkalochori lock) with PD 08 (0/5 init) cuts L1 vs LLO LA I by -52.6% (1.171 -> 0.555). Withdrawn: te via CH 025.",
         "alternative_readings": [
           {
             "source": "Gordon",
@@ -356,15 +362,22 @@
             "source": "AEG-K1-K4",
             "value": "ka",
             "status": "EXPLORATORY_RIVAL",
-            "basis": "2x4 matrix rival to Adopted qe/ke (2/2 vs 1/2 Davis bigrams; K4 dual-sensitivity tied; Semitic Ug. qlʿ 'shield')."
+            "basis": "2x4 matrix rival to Adopted qe/ke (2/2 vs 1/2 Davis bigrams; K4 dual-sensitivity tied; k- onset matches RS Akk. KUŠ kà-ba-bu 'shield', equated with uvular Ug. qlʿ on KTU 4.63, DULAT pp. 689-690, and CH 047 = ka Z=+3.16)."
           },
           {
             "source": "PD-STRUCT-2026-12-01",
             "value": "se / ru / re",
-            "status": "EXPLORATORY_SYLLABOTACTIC",
-            "basis": "2-3/3 Davis-13 LA bigrams + low init (12-21%) / high fin (42-55%) profile matching PD 12."
+            "status": "QUARANTINED_FALSIFIED",
+            "basis": "Override PD 12 = se falsified post-PD 02 Arkalochori lock (#10/47 -> #35/47, L1 0.706 -> 1.235) and quarantined under matched-null / LLO ceiling controls."
+          },
+          {
+            "source": "di Mino (Tropper-k exploratory)",
+            "value": "ka?",
+            "status": "EXPLORATORY_TIER1",
+            "basis": "Post-PD 02 LLO #7/48 (L1 0.542, Adopted PMI +0.41 4/4), matching CH 047 = ka (Z=+3.16) and RS Akk. KUŠ kà-ba-bu (= qlʿ on KTU 4.63). Unifies 13x [02]-k- (12/13 Side A, p=0.0011) and 4/4 -k <-> -t (Tropper UG §§89.4-5 pp. 835-836, §41.221.3-4 pp. 220-221); falsifier: klk = 0 in CUC (vs klklk KTU 2.88 I:11)."
           }
-        ]
+        ],
+        "qe_cross_corpus_note": "Arkalochori PD 02 strip (19/19 init) snaps consensus PD 12 = qe from #39/47 (L1=1.286) to #6/47 (#5/48, L1=0.414-0.429, -66.6%, +Leads #3) and places PD 12 = ka at #7/48 (L1=0.542, Adopted PMI +0.41 4/4) on LLO Linear A, while rival se drops #10 -> #35 (falsified). Cross-corpus Linear A and Semitic audit (56 LA QE tokens; Tropper UG §§89.4-5, pp. 835-836; §41.221.3-4, pp. 220-221): Semitic has no uvular /q/ affix (Ugaritic enclitic -k [§89.4: hnk, hnkt, mnk, mnkm, idk] attaches to pronouns/adverbs paired with -t [§89.5], while 2s /-ka~-ki/ uses K-series KA/KE in LA: ZA Zb 3 -DE-KA, PH 54 I-SA-RI-KE; klk = 0 in CUC vs reduplicated klklk KTU 2.88 I:11). Under strict QE = /q/ (19/21 in LA lexicon), LA QE- is >=10/13 root-initial /q/ and LA -QE resolves as radical /q/ codas (PA-TA-QE pitqē, PA-NU-QE Panūq, PH Wg 45 MM IIB nodule E-TA₂-QE √ʿ-t-q?) or accounting +QE (HT Wc 3014 KU-MI-NA | QE <-> HT 54a ]-KU-MI-NA-QE-[, HT 6a KA-PA-QE 5 ¾, HT 62+73 SA-RO-QE[, GRA+QE). KN Za 17 is left-broken ]-JA-QE ·; Thera triton THE Zg 16 (QE | I-KI-RU-QE) is the sole intact non-ledger residual."
       },
       "observed_acrophonic_connections": {
         "la_value": "qe / ka (velar competition)",
@@ -374,10 +387,10 @@
             "language": "Ugaritic (NW Semitic)",
             "word": "qlʿ",
             "gloss": "shield; shield-bearer",
-            "source_ref": "DULAT 689–690 (ugaritic_lexicon.jsonl)",
+            "source_ref": "DULAT pp. 689–690 (CUC: KTU 1.162 I:2 pres.; Admin: KTU 4.63, 4.167:10, 4.169:3, 4.624:3)",
             "match_type": "consonant_onset_velar",
             "status": "OBSERVED_SIGN_WORD_CONNECTION",
-            "note": "Direct Bronze Age NW Semitic word for 'shield' with velar/uvular onset matching AB78 qe / AB77 ka (symmetric grade to Hittite kurša-)."
+            "note": "Direct Bronze Age NW Semitic word for 'shield; shield-bearer' with uvular q- onset matching AB78 qe; on KTU 4.63 RS Akk. summary explicitly equates qlʿ with KUŠ kà-ba-bu 'shield' (k- onset matching CH 047 = ka / Tropper-k). Dissent: Dahood & Dietrich-Loretz read 'sling'."
           },
           {
             "language": "Hittite",
@@ -490,6 +503,12 @@
             "value": "ne / nu",
             "status": "EXPLORATORY_SYLLABOTACTIC",
             "basis": "4/4 Davis-14 LA bigram hits (TI-X, X-TI, X-TE, NA-X) with low LA initial rate (8-18%) matching PD 18 (0% init)."
+          },
+          {
+            "source": "di Mino (Tropper-k exploratory)",
+            "value": "u?",
+            "status": "EXPLORATORY_TIER1",
+            "basis": "Collision-free #1 LLO free candidate (+0.50, 7/9 all hits: LA na-u 6x, u-te 1x, u-ti 2x, u-di 1x) when PD 40 takes ni? under Tropper-k (12=ka); rival je? falsified (uni=11 low-count artifact, 0 hits on ti-je/je-te/je-ti, L1=0.985, weak Ug. tyt DULAT p. 871). Reads B23 ti-u?-te = Ug. tʿdt (< /w-ʿ-d/, DULAT p. 843, 'embassy, accreditation', 5/5 exclusively in KTU 1.2 I:26,28,30,41[part.],44 royal-envoy formula). Falsifier: severe positional clash (L1=1.091: PD 18 0% init vs LA u 54.5% init); non-u rivals ne?/si? stay open."
           }
         ]
       }
@@ -547,7 +566,14 @@
         "ch_intermediary": null,
         "bridge_confidence": "EXPLORATORY-OPEN",
         "bridge_basis": "PD 22 / AB31 sa (Duhoux 1983, 34 n. 2; Davis 2026, Table 8.2 trio 6, 318 n. 802). PD 37 is the rival claimant.",
-        "alternative_readings": []
+        "alternative_readings": [
+          {
+            "source": "di Mino (LLO bijection lead)",
+            "value": "pu?",
+            "status": "EXPLORATORY_TIER1",
+            "basis": "#1 single-sign LLO (+2.30, PMI +3.22: qe-pu 2x, pu-ma 1x, pu-wa 1x) and #1-#3 joint bijection (10/15 top triples; PD 22 80% init vs LA pu 62% init); yields B21/B26 pu?-ma-[36]-ti-i/ (*bi-) and B1 [02]-ka/qe-pu?-ni?-ti."
+          }
+        ]
       }
     },
     "23": {
@@ -589,7 +615,14 @@
         "ch_intermediary": null,
         "bridge_confidence": "UNRESOLVABLE",
         "bridge_basis": "Duhoux's *321 and Schwartz's *54 are both rejected on shape (Davis 2026, 318 n. 802). Withdrawn: me via CH 020 (bee), a semantic link only.",
-        "alternative_readings": []
+        "alternative_readings": [
+          {
+            "source": "di Mino (LLO bijection lead)",
+            "value": "di?",
+            "status": "EXPLORATORY_TIER1",
+            "basis": "#1 LLO bijection lead (3/3 hits, 9 LLO tokens: ma-di 6x, ti-di 1x, di-di 2x; geminates in B13 ma-di?-di?-[20]-te); unlocks A2 di?-ni?-ka <-> B10 ti-di?-ni?-te under Tropper-k."
+          }
+        ]
       }
     },
     "25": {
@@ -612,8 +645,8 @@
           {
             "source": "PD-STRUCT-2026-12-01",
             "value": "ma?",
-            "status": "EXPLORATORY_SYLLABOTACTIC",
-            "basis": "2/2 Davis-14 LA bigram hits (13 tokens: SA-MA 6x, NA-MA 7x vs. 0/2 for *86); exact positional complement to PD 29 ma (0/11 final vs. PD 25 0/7 initial)."
+            "status": "QUARANTINED_FALSIFIED",
+            "basis": "Positional doublet PD 25 = ma quarantined under strict bijection and matched-null / LLO ceiling controls."
           }
         ]
       }
@@ -646,6 +679,12 @@
             "value": "ro / ru / ri / nu",
             "status": "EXPLORATORY_SYLLABOTACTIC",
             "basis": "4/4 Davis-14 LA bigram hits (KU-X, X-QE, X-TE, X-NI); RO (init=6%, fin=84%) mirrors PD 26 (0% init, 50% fin) and yields LA KU-RO."
+          },
+          {
+            "source": "di Mino (LLO bijection lead)",
+            "value": "ro?",
+            "status": "EXPLORATORY_TIER1",
+            "basis": "#1 LLO bijection lead by landslide (2/3 hits, 38 LLO tokens: ku-ro 37x, ro-te 1x); unlocks A9 ku-ro?-te, A25 ku-ro?-ka, and 3x period-3 refrain A16/19/22 [02]-ka-ku-ro?/."
           }
         ]
       }
@@ -667,6 +706,12 @@
             "value": "mi",
             "status": "REJECTED_BIGRAM",
             "basis": "Convergent K2 Kober partner m (PD29=ma) + K1 Semitic *ma/išk- / Egyptian mskꜣ 'hide/skin' (#1 unlocked CV; 0 exact LA/Sem unlocks on 2 frames; K3 clean NULL). Fails unbiased LA bigram solver (2/7 hits; pa likewise 2/7)."
+          },
+          {
+            "source": "di Mino (Tropper-k exploratory)",
+            "value": "qa?",
+            "status": "EXPLORATORY_TIER1",
+            "basis": "#1 LLO candidate under 12=qe (+0.21, 4/10) and Tropper-k 12=ka (+0.81, PMI +0.99, 7/10, L1 0.176, LA qa-qa 4x; wins 8/8 global top-8 triples; all Semitic verbal prefixes/prepositions score <0 by >1.2 pts; B4 √p-n-q dropped 0 BA hits). Tail-sharing control: 2-sign -ra2-ti paradox dissolved, but 3-sign B22 qa?-pi-na-*86 <-> B29 ma-pi-na-*86 stays a real morphological tension (9/10 LA 3-sign tails are prefixes/compounds; Ug. mpnm = 0). Acrophony caveat: Ug. qrsů 'fleece, skin' (DULAT p. 701; 0x CUC; KTU 4.705:4,8) is a Hittite loanword (< Hitt. kurša-), not native NWS."
           }
         ]
       }
@@ -900,7 +945,14 @@
         "ch_intermediary": null,
         "bridge_confidence": "EXPLORATORY-OPEN",
         "bridge_basis": "PD 36 / LA *30 ni, Davis only (Davis 2026, Table 8.2 trio 13, 318 n. 802).",
-        "alternative_readings": []
+        "alternative_readings": [
+          {
+            "source": "di Mino (Tropper-k exploratory)",
+            "value": "za? / ta? / ne? (OPEN)",
+            "status": "EXPLORATORY_TIER1",
+            "basis": "Joint (PD 36, PD 40) LLO collision crack: Davis's open PD 36 = ni? crashes to #54 (-2.213) vs PD 40 = ni? at #2/#5/#6/#8 (-0.882 to -1.265, -1.33 behind). Freeing PD 36 (100% medial, all pairs negative) gives za? (-0.71, 6/6), ta? (-1.16, 7/8: Canaanite *bi-mattatī / LA MA-TI-TI; Ug. mṭt 'bed' DULAT p. 595 != mṯt 'lady' p. 598 != mtt 'you died' KTU 1.2 IV:1), or ne? (-1.48, 6/6: mnḥt 0x CUC, KTU 4.709/4.808, poetic mnḥy 1.2 I:38)."
+          }
+        ]
       }
     },
     "37": {
@@ -968,6 +1020,12 @@
             "value": "ta / na / ja",
             "status": "EXPLORATORY_SYLLABOTACTIC",
             "basis": "5/5 Davis-14 LA bigram hits (SA-X, NI-X, X-TI, X-QE, X-TE)."
+          },
+          {
+            "source": "di Mino (Tropper-k exploratory)",
+            "value": "ni?",
+            "status": "EXPLORATORY_TIER1",
+            "basis": "Under 12=qe all candidates score <0 (#3 ni -0.38, 5/7); under Tropper-k 12=ka, ni? becomes sole positive free candidate (+0.04, PMI +0.58, 6/7, L1 0.542) and beats Davis's open PD 36 = ni? jointly (#2/#5/#6/#8 vs #54, +1.33). Reads A2 di?-ni?-ka <-> B10 ti-di?-ni?-te (Ug. /d-n/ DULAT pp. 273-274, KTU 1.16 VI:33,45-46, 1.17 V:7-8; falsifiers: tdnt = 0, dnk = 0, dyn = 0 in CUC/DULAT) and B1 [02]-ka-pu?-ni?-ti (Ug. sg. 'daughter' is bt 192x, pl. bnt 29x, bnt (I) 'construction' DULAT pp. 229-230)."
           }
         ]
       }

@@ -31,6 +31,6 @@ updated: 2026-10-24T16:17:50Z
 
 Status **unread** (nothing known).
 
-THE Zg 16, a faience triton fragment from the House of the Benches at Akrotiri (excavated 2019), painted on the rim and unpublished. The report reads \]AB 78, AB 28-67-26-78 (\]QE, I-KI-RU-QE) from a photograph: the second sign is followed by a small gap and is uncertain, AB 67 (KI) the report's preference and AB 81 (KU) its alternative (Del Freo, Rapport 2016–2021, 106–107). Not readable.
+THE Zg 16, a faience triton fragment from the House of the Benches at Akrotiri, painted on the rim (Doumas, PAE 2019, 295, fig. 9): \]QE · I-KI-RU-QE (\]AB 78, AB 28-67-26-78). The word begins after a divider and the rim is blank after its last sign. The second sign is uncertain, AB 67 (KI) preferred and AB 81 (KU) the alternative (Del Freo, Rapport 2016–2021, 106–107). Not readable.
 
 <!-- END kaphtor:record -->

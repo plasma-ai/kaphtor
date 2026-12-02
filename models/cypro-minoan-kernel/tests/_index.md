@@ -11,9 +11,9 @@ updated: 2026-11-25T15:40:00Z
 
 [[models/cypro-minoan-kernel/_index|..]]
 
-[[models/cypro-minoan-kernel/tests/test_cm_kernel.py|test_cm_kernel.py]]: Unit tests for Kernels CM-G, CM-E, CM-O, and CM-B.
+[[models/cypro-minoan-kernel/tests/test_cm_kernel.py|test_cm_kernel.py]]: Unit tests for Tests CM-G, CM-E, CM-O, and CM-B.
 
-[[models/cypro-minoan-kernel/tests/test_cm_kernel_ih.py|test_cm_kernel_ih.py]]: Unit tests for Kernels CM-I1, CM-I2, and CM-H.
+[[models/cypro-minoan-kernel/tests/test_cm_kernel_ih.py|test_cm_kernel_ih.py]]: Unit tests for Tests CM-I1, CM-I2, and CM-H.
 
 ***
 

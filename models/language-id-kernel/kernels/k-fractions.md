@@ -1,13 +1,13 @@
 ---
 name: models/language-id-kernel/kernels/k-fractions
-title: "Kernel K: Corazza–Ferrara Fractions & Blind Accounting Discovery"
+title: "Test K: Corazza–Ferrara Fractions & Blind Accounting Discovery"
 desc: "Applies Corazza, Ferrara, Montecchi, Tamburini & Valério (2021) A700 fraction values to raw Unicode glyphs to emit a 3D/RTI conflict ledger, blindly discover KU-RO at rank #1, and score only the accounting triad under Linear B Greek calibration."
 tags: [linear-a, kernel-k, metrology, fractions, corazza-2021]
 created: 2026-11-24T00:00:00Z
 updated: 2026-11-24T00:00:00Z
 ---
 
-# Kernel K: Corazza–Ferrara Fractions & Blind Accounting Discovery
+# Test K: Corazza–Ferrara Fractions & Blind Accounting Discovery
 
 [[models/language-id-kernel/kernels/_index|..]]
 
@@ -19,7 +19,7 @@ updated: 2026-11-24T00:00:00Z
 - **Unit Test:** `models/language-id-kernel/tests/test_fractions_k.py`
 - **Run Ledger:** `runs/kernels-kl-2026-11-24.json` (`kernel_k`)
 - **Primary Reference:** Corazza, M., S. Ferrara, B. Montecchi, F. Tamburini, & M. Valério (2021), "The mathematical values of fraction signs in the Linear A script: A computational, statistical and typological approach", *Journal of Archaeological Science* 125: 105214 (`10.1016/j.jas.2020.105214`).
-- **Channel Classification:** **Independent accounting-only channel** bridging language-free Aegean metrology to [[models/language-id-kernel/kernels/j-auto-anchors|Kernel J]]'s zero-curation open dictionaries.
+- **Channel Classification:** **Independent accounting-only channel** bridging language-free Aegean metrology to [[models/language-id-kernel/kernels/j-auto-anchors|Test J]]'s zero-curation open dictionaries.
 - **Commands:**
   ```bash
   uv run --no-sync python models/language-id-kernel/fractions_k.py --no-lid
@@ -29,11 +29,11 @@ updated: 2026-11-24T00:00:00Z
 
 ## 2. Method & Statistic
 
-Kernel K separates language-free epigraphic arithmetic from probabilistic language identification into three strictly insulated stages:
+Test K separates language-free epigraphic arithmetic from probabilistic language identification into three strictly insulated stages:
 
 1. **Stage K0 (Language-Free Arithmetic & 3D Autopsy Ledger):** Parses raw Aegean Unicode numerals (`U+10107..U+1012A`) and Linear A fraction glyphs (`U+10740..U+10755`) directly from `data/linear-a/corpus.json` using Corazza et al. (2021) Table 4 optimal values (`J=1/2, E=1/4, F=1/8, D=1/6, B=1/5, K=1/10, H=1/16, A=1/24, L2=1/20, L3=1/30, L4=1/40, L6=1/60, X=1/12, W=2/5, JE=3/4, DD=1/3`), compares exact sum balances against the older Bennett/GORILA convention, and emits a machine-readable conflict ledger (`--autopsy-conflicts`) targeting residual epigraphic anomalies for 3D/RTI re-examination.
 2. **Stage K1 (Blind Sum-Word Discovery):** Scans all 1,719 Linear A records with zero lexicon, etymology, or linguistic assumptions for any token followed by a numeral ($\ge 4$) equal to the exact contiguous sum of two or more preceding quantities.
-3. **Stage K2 (Calibrated Accounting-Register LID):** Strips every cult text, vessel word, grain word, and ligature, evaluating *only* the mathematically discovered accounting triad (`KU-RO`, `PO-TO-KU-RO`, `KI-RO`) against [[models/language-id-kernel/kernels/j-auto-anchors|Kernel J]]'s zero-curation open JSONL dictionaries (`cap = 40`, `B = 5,000` consonant-series grid permutations), gated by `SIGNATURE.txt` and calibrated first on Mycenaean Linear B's accounting pair (`TO-SO`, `O-PE-RO`).
+3. **Stage K2 (Calibrated Accounting-Register LID):** Strips every cult text, vessel word, grain word, and ligature, evaluating *only* the mathematically discovered accounting triad (`KU-RO`, `PO-TO-KU-RO`, `KI-RO`) against [[models/language-id-kernel/kernels/j-auto-anchors|Test J]]'s zero-curation open JSONL dictionaries (`cap = 40`, `B = 5,000` consonant-series grid permutations), gated by `SIGNATURE.txt` and calibrated first on Mycenaean Linear B's accounting pair (`TO-SO`, `O-PE-RO`).
 
 ## 3. Data Called Upon
 
@@ -84,4 +84,4 @@ Kernel K separates language-free epigraphic arithmetic from probabilistic langua
 
 ## 6. What It Proves & Honest Limits
 
-Even when every cult inscription, vessel name, grain word, and commodity ligature is stripped from the test—retaining only accounting words whose mathematical role follows directly from Corazza et al.'s language-independent fraction equations—Linear B calibrates cleanly as **Greek** (`p = 0.01440`, Semitic rejected at `p = 0.40132`) while Linear A's deduplicated accounting pair (`KU-RO`, `KI-RO`, removing the double-counting of `KU-RO` inside `PO-TO-KU-RO`) ranks **Semitic #1** at **`Z = +3.15, p = 0.01480, ΔLL = +1.190`** (~3.29:1 BF) and **rejects LSJ Greek (`p = 0.05439`)**. Including `PO-TO-KU-RO` keeps Semitic #1 (`LL = -11.239, Z = +2.86, p = 0.01280, ΔLL = +0.551`) while inflating Greek (`p = 0.00840`) and Sumerian (`p = 0.01660`) through repeated `K–R`. Because Stage K2 tests only 2–3 accounting words (2 concepts), it serves as a targeted metrology-to-accounting bridge alongside [[models/language-id-kernel/kernels/d-anchors|Kernel D]], [[models/language-id-kernel/kernels/i-morphology|Kernel I]], and [[models/language-id-kernel/kernels/j-auto-anchors|Kernel J]].
+Even when every cult inscription, vessel name, grain word, and commodity ligature is stripped from the test—retaining only accounting words whose mathematical role follows directly from Corazza et al.'s language-independent fraction equations—Linear B calibrates cleanly as **Greek** (`p = 0.01440`, Semitic rejected at `p = 0.40132`) while Linear A's deduplicated accounting pair (`KU-RO`, `KI-RO`, removing the double-counting of `KU-RO` inside `PO-TO-KU-RO`) ranks **Semitic #1** at **`Z = +3.15, p = 0.01480, ΔLL = +1.190`** (~3.29:1 BF) and **rejects LSJ Greek (`p = 0.05439`)**. Including `PO-TO-KU-RO` keeps Semitic #1 (`LL = -11.239, Z = +2.86, p = 0.01280, ΔLL = +0.551`) while inflating Greek (`p = 0.00840`) and Sumerian (`p = 0.01660`) through repeated `K–R`. Because Stage K2 tests only 2–3 accounting words (2 concepts), it serves as a targeted metrology-to-accounting bridge alongside [[models/language-id-kernel/kernels/d-anchors|Test D]], [[models/language-id-kernel/kernels/i-morphology|Test I]], and [[models/language-id-kernel/kernels/j-auto-anchors|Test J]].

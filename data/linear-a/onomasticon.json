@@ -10882,7 +10882,7 @@
       "affiliation_evidence": "lexicon_reading",
       "contact_ref": null,
       "lexicon_ref": "QA-KI-SE-NU-TI",
-      "reading": "Kaki-šenni-ti",
+      "reading": "Kakki-šenuti",
       "meaning": "personal name, Hurrian type in -šenni 'brother'",
       "frequency": 1,
       "attestations": [
@@ -17686,7 +17686,7 @@
         },
         {
           "word": "QA-KI-SE-NU-TI",
-          "reading": "Kaki-šenni-ti",
+          "reading": "Kakki-šenuti",
           "meaning": "personal name, Hurrian type in -šenni 'brother'",
           "category": "personal_name"
         }

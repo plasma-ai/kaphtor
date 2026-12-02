@@ -19,7 +19,7 @@ from pathlib import Path
 
 from .markdown import escape as esc
 from .markdown import link, table
-from .model import natural, slug
+from .model import doc_path, natural, slug, word_path
 from .render import _page, _words, collect
 
 # relationship_to_linear_a -> (the desc's name, the tag) of the control texts the Eteocretan file also holds.
@@ -577,6 +577,40 @@ def _ch_inscr_path(rec: dict) -> str:
     return f"{CH}/inscriptions/{_ch_bucket(rec)}/{slug(rec['id'])}"
 
 
+def _ch_lex_slug(word: str) -> str:
+    cleaned = word.replace("*", "")
+    return re.sub(r"[^A-Za-z0-9]+", "_", cleaned).strip("_")
+
+
+def _ch_lex_path(word: str) -> str:
+    return f"{CH}/lexicon/{_ch_lex_slug(word)}"
+
+
+def _ch_la_parallel_link(raw: str, la_corpus_keys: set[str], la_lex_words: set[str]) -> str:
+    """Link a Linear A parallel string to its verified inscription and/or word page in wiki/linear-a/."""
+    text = raw.strip()
+    if not text:
+        return ""
+    m = re.match(r"^([A-Za-z0-9+]+)(?:\s*\((.+)\))?$", text)
+    if not m:
+        return esc(text)
+    head, paren = m.group(1), m.group(2)
+    head_link = link(doc_path(head), esc(head)) if head in la_corpus_keys else (
+        link(word_path(head), esc(head)) if head in la_lex_words else esc(head)
+    )
+    if not paren:
+        return head_link
+    # Check if the parenthetical opens with a Linear A word or corpus key (e.g. 'SI-RU-TE minimal pair')
+    parts = paren.split(" ", 1)
+    first = parts[0]
+    rest = f" {esc(parts[1])}" if len(parts) > 1 else ""
+    if first in la_lex_words:
+        return f"{head_link} ({link(word_path(first), esc(first))}{rest})"
+    if first in la_corpus_keys:
+        return f"{head_link} ({link(doc_path(first), esc(first))}{rest})"
+    return f"{head_link} ({esc(paren)})"
+
+
 def _ch_cms_lookup(folder: Path) -> dict[str, dict]:
     path = Path(folder).parent / "ane" / "cms-chic-seals" / "cms_chic_seals.jsonl"
     if not path.exists():
@@ -619,7 +653,17 @@ def cretan_hieroglyphic(folder: Path) -> dict[str, str]:
     inscr_doc = _read(ch_dir, "cretan_hieroglyphic_inscriptions.json") or {}
     inscriptions = inscr_doc.get("records") or []
     values_map = (_read(ch_dir, "cretan_hieroglyphic_sign_values.json") or {}).get("signs") or {}
+    lex_doc = _read(ch_dir, "cretan_hieroglyphic_lexicon.json") or {}
+    lex_entries = lex_doc.get("entries") or []
+    tr_doc = _read(ch_dir, "cretan_hieroglyphic_translations.json") or {}
+    tr_map = tr_doc.get("translations") or {}
     models_doc = _read(ch_dir, "inscribe_3d_models.json") or {}
+
+    # Optional Linear A keys & words for verified cross-script wikilinks (never guesses broken targets)
+    la_corpus_raw = _read(folder, "corpus.json") or {}
+    la_corpus_keys = set(la_corpus_raw.keys()) if isinstance(la_corpus_raw, dict) else set()
+    la_lex_raw = _read(folder, "lexicon.json") or {}
+    la_lex_words = {e["word"] for e in (la_lex_raw.get("entries") or []) if isinstance(e, dict) and e.get("word")}
     models_by_chic: dict[str, list[dict]] = {}
     for mod in models_doc.get("models") or []:
         for cid in mod.get("chic_record_matches") or []:
@@ -642,7 +686,8 @@ def cretan_hieroglyphic(folder: Path) -> dict[str, str]:
             sign_by_num[num.zfill(3) if num.isdigit() else num] = s
     known_nums = set(sign_by_num)
 
-    # Pre-index sign -> attesting inscriptions
+    # Pre-index sign -> attesting inscriptions & lexicon entries
+    inscr_by_id: dict[str, dict] = {rec["id"]: rec for rec in inscriptions}
     inscr_by_sign: dict[str, list[dict]] = {}
     inscr_signs: dict[str, list[str]] = {}
     for rec in inscriptions:
@@ -650,6 +695,19 @@ def cretan_hieroglyphic(folder: Path) -> dict[str, str]:
         inscr_signs[rec["id"]] = nums
         for n in nums:
             inscr_by_sign.setdefault(n, []).append(rec)
+
+    lex_by_sign: dict[str, list[dict]] = {}
+    lex_by_inscr: dict[str, list[dict]] = {}
+    for entry in lex_entries:
+        seq = str(entry.get("ch_sequence") or "")
+        seen_s: set[str] = set()
+        for m in CH_SIGN_RE.finditer(seq):
+            n = m.group(1)
+            if n in known_nums and n not in seen_s:
+                seen_s.add(n)
+                lex_by_sign.setdefault(n, []).append(entry)
+        for att_id in entry.get("attestations") or []:
+            lex_by_inscr.setdefault(att_id, []).append(entry)
 
     out: list[tuple[str, str]] = []
 
@@ -858,6 +916,21 @@ def cretan_hieroglyphic(folder: Path) -> dict[str, str]:
                 ["AH sign", "Relationship", "Standing", "Source", "Notes"], sch_rows
             ) + [""]
 
+        sign_lex = lex_by_sign.get(num3, [])
+        if sign_lex:
+            lex_rows = [
+                [
+                    link(_ch_lex_path(e["word"]), esc(e["word"])),
+                    f"`{esc(e.get('ch_sequence') or '')}`",
+                    f"Tier {e.get('tier', 0)} ({esc(e.get('confidence') or '')})",
+                    esc(e.get("meaning") or ""),
+                ]
+                for e in sign_lex
+            ]
+            body += ["## Lexicon entries using this sign", ""] + table(
+                ["Word", "Sequence", "Tier", "Meaning"], lex_rows
+            ) + [""]
+
         attested = sorted(inscr_by_sign.get(num3, []), key=lambda r: natural(r["id"]))
         if attested:
             links = ", ".join(link(_ch_inscr_path(r), esc(r["id"])) for r in attested)
@@ -941,6 +1014,37 @@ def cretan_hieroglyphic(folder: Path) -> dict[str, str]:
             )
             body += ["## Signs attested", "", sign_links + ".", ""]
 
+        tr_rec = tr_map.get(rec["id"])
+        if tr_rec:
+            tr_rows = [
+                [name, esc(val)]
+                for name, val in (
+                    ("Tier", f"Tier {tr_rec.get('tier')} ({tr_rec.get('confidence') or ''})"),
+                    ("Focus sequence", tr_rec.get("focus_sequence")),
+                    ("Words", ", ".join(tr_rec.get("words") or [])),
+                    ("Gloss", tr_rec.get("translation_gloss") or tr_rec.get("gloss")),
+                    ("Notes", tr_rec.get("notes")),
+                )
+                if val
+            ]
+            if tr_rows:
+                body += ["## Tiered reading / translation", ""] + table(["Field", "Value"], tr_rows) + [""]
+
+        inscr_lex = lex_by_inscr.get(rec["id"], [])
+        if inscr_lex:
+            il_rows = [
+                [
+                    link(_ch_lex_path(e["word"]), esc(e["word"])),
+                    f"`{esc(e.get('ch_sequence') or '')}`",
+                    f"Tier {e.get('tier', 0)} ({esc(e.get('confidence') or '')})",
+                    esc(e.get("meaning") or ""),
+                ]
+                for e in inscr_lex
+            ]
+            body += ["## Lexicon entries attested", ""] + table(
+                ["Word", "Sequence", "Tier", "Meaning"], il_rows
+            ) + [""]
+
         # External pointers: ERC INSCRIBE 3D models & CMS Arachne seals
         ext_rows = []
         for mod in models_by_chic.get(rec["id"], []):
@@ -969,6 +1073,101 @@ def cretan_hieroglyphic(folder: Path) -> dict[str, str]:
             body += ["## Source", "", _value(rec["source"]), ""]
 
         out.append(_page(_ch_inscr_path(rec), fields, body))
+
+    # 2b. Individual Cretan Hieroglyphic lexicon pages (wiki/aegean/cretan-hieroglyphic/lexicon/<word>.md)
+    for entry in lex_entries:
+        word = entry["word"]
+        seq = str(entry.get("ch_sequence") or "")
+        tier = entry.get("tier", 0)
+        conf = str(entry.get("confidence") or "")
+        meaning = str(entry.get("meaning") or "")
+        short_meaning = meaning if len(meaning) <= 130 else meaning[:127].rstrip() + "…"
+        atts = entry.get("attestations") or []
+        desc_meaning = short_meaning.rstrip(".")
+        fields = {
+            "title": f"{word} ({seq})",
+            "desc": f"Cretan Hieroglyphic word {word} [{seq}], Tier {tier} {conf}: {desc_meaning}.",
+            "tags": ["aegean", "cretan-hieroglyphic", "lexicon", conf.lower()] if conf else ["aegean", "cretan-hieroglyphic", "lexicon"],
+            "kind": "cretan_hieroglyphic_word",
+            "form": word,
+            "tier": tier,
+            "confidence": conf,
+            "confidence_score": entry.get("confidence_score"),
+            "reading": entry.get("reading"),
+            "attestations": entry.get("attestation_count", len(atts)),
+            "status": conf,
+        }
+        seq_parts = []
+        for tok in seq.split("-"):
+            if tok in known_nums:
+                seq_parts.append(link(_ch_sign_path(f"CH_{tok}"), esc(f"CH_{tok}")))
+            elif tok:
+                seq_parts.append(esc(tok))
+        seq_linked = " - ".join(seq_parts) if seq_parts else f"`{esc(seq)}`"
+        ps = entry.get("proto_semitic")
+        ps_str = f"{ps.get('form', '')} (ID {ps.get('id', '')})" if isinstance(ps, dict) else (str(ps) if ps else "")
+        entry_rows = [
+            [label, val]
+            for label, val in (
+                ("Headword", esc(word)),
+                ("CH sequence", f"`{esc(seq)}` ({seq_linked})"),
+                ("Sign-value basis", esc(entry.get("sign_value_basis") or "")),
+                ("Proposed reading", esc(entry.get("reading") or "")),
+                ("Meaning", esc(meaning)),
+                ("Root", esc(entry.get("root") or "")),
+                ("Proto-Semitic", esc(ps_str)),
+                ("Tier / Confidence", f"Tier {tier} ({esc(conf)}, score {entry.get('confidence_score')})"),
+                ("Semantic field", esc(entry.get("semantic_field") or "")),
+                ("Language layer / family", esc(" / ".join(x for x in (entry.get("language_layer"), entry.get("language_family")) if x))),
+            )
+            if val
+        ]
+        body = ["## Entry", ""] + table(["Field", "Value"], entry_rows) + [""]
+
+        cognates = entry.get("cognates") or {}
+        if cognates:
+            body += ["## Cognates & primary sources", ""] + table(
+                ["Language", "Citation"], [[esc(lang), esc(cit)] for lang, cit in cognates.items()]
+            ) + [""]
+
+        rivals = entry.get("symmetric_rivals") or {}
+        if rivals:
+            body += ["## Symmetric multi-family rivals", ""] + table(
+                ["Family", "Assessment"], [[esc(fam), esc(note)] for fam, note in rivals.items()]
+            ) + [""]
+
+        la_pars = entry.get("linear_a_parallels") or []
+        if la_pars:
+            la_links = ", ".join(_ch_la_parallel_link(p, la_corpus_keys, la_lex_words) for p in la_pars)
+            body += ["## Linear A parallels", "", la_links + ".", ""]
+
+        dets = entry.get("attestation_details") or []
+        if dets:
+            att_rows = [
+                [
+                    link(_ch_inscr_path(inscr_by_id[d["id"]]), esc(d["id"])) if d.get("id") in inscr_by_id else esc(d.get("id") or ""),
+                    esc(d.get("site") or ""),
+                    esc(d.get("object_type") or ""),
+                    esc(d.get("material") or ""),
+                    esc(d.get("face") or ""),
+                    f"`{esc(d.get('raw_sequence') or '')}`" if d.get("raw_sequence") else "",
+                ]
+                for d in dets
+            ]
+            body += ["## Attestations", ""] + table(
+                ["Inscription", "Site", "Object", "Material", "Face", "Sequence"], att_rows
+            ) + [""]
+        elif atts:
+            att_links = ", ".join(
+                link(_ch_inscr_path(inscr_by_id[aid]), esc(aid)) if aid in inscr_by_id else esc(aid)
+                for aid in atts
+            )
+            body += ["## Attestations", "", att_links + ".", ""]
+
+        if entry.get("note"):
+            body += ["## Notes", "", esc(entry["note"]), ""]
+
+        out.append(_page(_ch_lex_path(word), fields, body))
 
     # 3. Indexes
     sign_idx_rows = []
@@ -1043,6 +1242,69 @@ def cretan_hieroglyphic(folder: Path) -> dict[str, str]:
         )
     )
 
+    if lex_entries:
+        lex_idx_rows = [
+            [
+                link(_ch_lex_path(e["word"]), esc(e["word"])),
+                f"`{esc(e.get('ch_sequence') or '')}`",
+                f"T{e.get('tier', 0)} {esc(e.get('confidence') or '')}",
+                esc(e.get("reading") or "—"),
+                esc(e.get("meaning") or ""),
+                ", ".join(
+                    link(_ch_inscr_path(inscr_by_id[aid]), esc(aid)) if aid in inscr_by_id else esc(aid)
+                    for aid in (e.get("attestations") or [])[:4]
+                ),
+            ]
+            for e in lex_entries
+        ]
+        out.append(
+            _page(
+                f"{CH}/lexicon_index",
+                {
+                    "title": "Cretan Hieroglyphic lexicon index",
+                    "desc": f"All {len(lex_entries)} tiered Cretan Hieroglyphic word-level lexicon entries (Tier 3 PROBABLE to Tier 0 UNASSIGNED controls), linked to sign, inscription, and Linear A pages.",
+                    "tags": ["aegean", "cretan-hieroglyphic", "lexicon", "index"],
+                    "kind": "cretan_hieroglyphic_index",
+                },
+                [
+                    "Strictly isolated from Linear A (`merge_into_linear_a: false`, `promotion_allowed: false`); ascending tier scale (`0 UNASSIGNED` → `4 CONFIRMED`).",
+                    "",
+                    *table(["Word", "Sequence", "Tier", "Reading", "Meaning", "Attestations"], lex_idx_rows),
+                    "",
+                ],
+            )
+        )
+
+    if tr_map:
+        tr_sorted = sorted(tr_map.items(), key=lambda kv: (-int(kv[1].get("tier") or 0), natural(kv[0])))
+        tr_rows = [
+            [
+                link(_ch_inscr_path(inscr_by_id[rid]), esc(rid)) if rid in inscr_by_id else esc(rid),
+                f"T{rec.get('tier', 0)} {esc(rec.get('confidence') or '')}",
+                f"`{esc(rec.get('focus_sequence') or '')}`" if rec.get("focus_sequence") else "",
+                esc(", ".join(rec.get("words") or [])),
+                esc(rec.get("translation_gloss") or rec.get("gloss") or ""),
+            ]
+            for rid, rec in tr_sorted
+        ]
+        out.append(
+            _page(
+                f"{CH}/translations",
+                {
+                    "title": "Cretan Hieroglyphic tiered translations",
+                    "desc": f"All {len(tr_map)} tiered Cretan Hieroglyphic inscription readings and exploratory parses (Tier 3 PROBABLE to Tier 1 SPECULATIVE).",
+                    "tags": ["aegean", "cretan-hieroglyphic", "translations", "index"],
+                    "kind": "cretan_hieroglyphic_index",
+                },
+                [
+                    "Ascending tier scale matching Linear A (`tier 1 SPECULATIVE` → `tier 4 CONFIRMED`); no CH reading mutates Linear A.",
+                    "",
+                    *table(["Inscription", "Tier", "Focus sequence", "Words", "Gloss"], tr_rows),
+                    "",
+                ],
+            )
+        )
+
     return collect(out)
 
 
@@ -1060,14 +1322,23 @@ def descs(folder: Path) -> dict[str, str]:
     ch_dir = Path(folder) / "cretan-hieroglyphic"
     ch_signs = (_read(ch_dir, "cretan_hieroglyphic_signs.json") or {}).get("records") or []
     ch_inscr = (_read(ch_dir, "cretan_hieroglyphic_inscriptions.json") or {}).get("records") or []
+    ch_lex = (_read(ch_dir, "cretan_hieroglyphic_lexicon.json") or {}).get("entries") or []
+    ch_tr = (_read(ch_dir, "cretan_hieroglyphic_translations.json") or {}).get("translations") or {}
     if ch_signs:
         out[CH] = (
             f"The Cretan Hieroglyphic reference layer: {len(ch_signs)} sign pages with CHIC p. 17 labels and exact "
-            f"G-series PUA mappings, {len(ch_inscr)} CHIC and post-CHIC inscriptions, and cross-linked indexes."
+            f"G-series PUA mappings, {len(ch_inscr)} CHIC and post-CHIC inscriptions, {len(ch_lex)} lexicon entries, "
+            f"{len(ch_tr)} tiered translations, and cross-linked indexes."
         )
         out[f"{CH}/signs"] = (
             f"All {len(ch_signs)} Cretan Hieroglyphic signs (CH_001–CH_309) with CHIC p. 17 visual labels, "
             "G-series PUA codepoints, corpus distributions, and attesting inscriptions."
+        )
+    if ch_lex:
+        out[f"{CH}/lexicon"] = (
+            f"All {len(ch_lex)} tiered Cretan Hieroglyphic lexicon entries (Tier 3 PROBABLE to Tier 0 UNASSIGNED controls), "
+            "each cross-linked to component CH sign pages, CHIC/post-CHIC inscriptions, primary ANE sources, symmetric rivals, "
+            "and verified Linear A parallels."
         )
     if ch_inscr:
         out[f"{CH}/inscriptions"] = (

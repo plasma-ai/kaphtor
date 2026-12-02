@@ -2,10 +2,10 @@
 """ANE query: DuckDB SQL across the ancient Near East corpora.
 
 Shipped views read data under `data/ane/` and `data/share-alike/` (`akkadian`, `egytext_docs`, the ORACC Levant
-cuneiform layer `cuneiform_oracc`/`cuneiform_tokens`/`cuneiform_translations`/`cuneiform_excavation`, `isicily`,
-`palmyra`, `diana`, `diana2`, `elisir`, `ugaritdb`, and `cypriot_syllabic`). Every other view reads a corpus built
-locally under `data/ingest/` (and overrides the shipped subset when present); a command whose corpus is not in the
-checkout stops with exit 2 and names the path it looked for.
+cuneiform layer `cuneiform_docs`/`cuneiform_oracc`/`cuneiform_tokens`/`cuneiform_translations`/`cuneiform_excavation`,
+`isicily`, `palmyra`, `diana`, `diana2`, `elisir`, `ugaritdb`, and `cypriot_syllabic`). Every other view reads a
+corpus built locally under `data/` (`data/ingest/` for the raw and derived layers, overriding any shipped subset when
+present); a command whose corpus is not in the checkout stops with exit 2 and names the path it looked for.
 
 Views:
     akkadian         ORACC CAMS/GKAB literary glossary (lemmata)
@@ -1245,11 +1245,11 @@ def query(args: argparse.Namespace) -> None:
                                LIMIT {args.limit}""")
                 show(cols, rows, args.json)
                 if not rows and not args.json:
-                    _, missing_projs = fetch(con, f"""SELECT source_project, count(*) AS n
-                                                      FROM cuneiform_docs
-                                                      WHERE source_family = 'ORACC' AND ({where})
-                                                        AND source_project NOT IN (SELECT DISTINCT project FROM cuneiform_translations)
-                                                      GROUP BY 1 ORDER BY 2 DESC LIMIT 5""")
+                    missing_projs = con.execute(f"""SELECT source_project, count(*) AS n
+                                                    FROM cuneiform_docs
+                                                    WHERE source_family = 'ORACC' AND ({where})
+                                                      AND source_project NOT IN (SELECT DISTINCT project FROM cuneiform_translations)
+                                                    GROUP BY 1 ORDER BY 2 DESC LIMIT 5""").fetchall()
                     if missing_projs:
                         plist = ", ".join(f"{p} ({n})" for p, n in missing_projs)
                         print(f"note: matching ORACC project(s) have no local translations in "

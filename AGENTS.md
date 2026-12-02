@@ -13,7 +13,7 @@ Run from the repository root.
 - Gate (everything): `uv run --no-sync kaphtor gate`; `kaphtor gate --list` names each step and whether it is built
 - Tests: `PYTHONDONTWRITEBYTECODE=1 uv run --no-sync python -m pytest` (`-m unit` for inline-input tests only)
 - Model tests (outside default `testpaths = ["tests"]`):
-  - Linear A (`Kernels A–L`): `PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=models/language-id-kernel uv run --no-sync python -m pytest -q models/language-id-kernel/tests/`
+  - Linear A (`Tests A–L`): `PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=models/language-id-kernel uv run --no-sync python -m pytest -q models/language-id-kernel/tests/`
   - Cypro-Minoan (`CM-G/E/O/B/I/H`): `PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=models/cypro-minoan-kernel uv run --no-sync python -m pytest -q models/cypro-minoan-kernel/tests/`
 - Check the generated pages: `uv run --no-sync python -m tools.views.build --data data/linear-a --out wiki`
   (`--write` writes them, after a backup)
@@ -25,15 +25,18 @@ Run from the repository root.
   the folder and each parent up to the root. Never write an `_index.md` link line by hand: the line is the child
   page's `desc`, and wiki lint fails on any other wording.
 - Query an ANE corpus: `python3 tools/ane/<client>.py --help` (the clients are listed in `tools/ane/README.md`)
+- Live diff & scratchpad companion (vetting revisions beside the terminal): `uv run --no-sync python -m tools.scratchpad` (auto-tails active transcripts; push notes with `note "Title" "Body"`, append to `scratchpad.md` with `pad --append "..."`, or snapshot uncommitted repo diffs with `git-diff .`)
 
 ## Structure
 
 - `data/`: the datasets, each with a datasheet `<name>.md` or a manifest giving its licence (the gate checks it)
 - `wiki/`: pages generated from `data/` by `tools/views/`
 - `docs/`: rules, methods and corpus guides
-- `models/`: deterministic, zero-LLM probabilistic suites (`models/language-id-kernel/` twelve-kernel Linear A suite `Kernels A–L`; `models/cypro-minoan-kernel/` six-kernel T3-isolated Cypro-Minoan suite `CM-G/E/O/B/I/H`)
+- `models/`: deterministic, zero-LLM probabilistic suites (`models/language-id-kernel/` twelve-test Linear A suite `Tests A–L`; `models/cypro-minoan-kernel/` six-test T3-isolated Cypro-Minoan suite `CM-G/E/O/B/I/H`)
 - `tools/`: the `tools` package behind `kaphtor`: `tools/core/` (the shared library), `tools/linear_a/`
-  (the Linear A tools and validation scripts), `tools/ane/` (the query clients), `tools/views/` (the page builder), `tools/cli/` (the command); data paths in `tools/paths.py`
+  (the Linear A tools and validation scripts), `tools/ane/` (the query clients), `tools/views/` (the page builder),
+  `tools/scratchpad/` (the live diff feed and two-way Markdown scratchpad companion), `tools/cli/` (the command); data
+  paths in `tools/paths.py`
 - `assets/`: Noto Sans Aegean fonts and README artwork
 - `skills/`: the two agent skills; `.claude-plugin/`: their Claude Code plugin manifests
 - `tests/`: `tests/linear_a/`, `tests/ane/`, `tests/pre_greek/`, `tests/views/`, `tests/fixtures/`, and the repository checks at the top level
@@ -42,6 +45,10 @@ Run from the repository root.
 
 - Readings carry their tier and their rivals; the tiers and promotion tests are in
   [docs/confidence.md](docs/confidence.md).
+- Cretan Hieroglyphic sign analysis, missing sound-value tracking (`cretan_hieroglyphic_missing_sound_values.json`),
+  and tiered readings (`cretan_hieroglyphic_translations.json`) follow
+  [docs/cretan-hieroglyphic-guide.md](docs/cretan-hieroglyphic-guide.md) (keep `MANIFEST.json` SHA-256 pins and
+  `_index.md` synced after every edit).
 - Corpus prose is timeless: no as-of dates, change logs or run logs.
 - The project's own readings and notes are attributed to "di Mino".
 - Cite a closed source by siglum and page, in your own words.
@@ -89,8 +96,8 @@ To find names in `data/linear-a/onomasticon.json` that split like DA-MI-NU (ḏ�
 - **Never weaken a test to pass a run:** fix the code, or show that the expectation is wrong.
 - **Never put an absolute or home-folder path in the tree:** use `tools/paths.py`, or `KAPHTOR_DATA` for data kept
   elsewhere (a pre-commit hook rejects such paths).
-- **Never break the T3 anti-circularity firewall:** Linear A kernels never read `lexicon.json`, `translations.json`,
-  `onomasticon.json`, or Cypro-Minoan datasets; Cypro-Minoan kernels never read `data/linear-a/` or
+- **Never break the T3 anti-circularity firewall:** Linear A tests never read `lexicon.json`, `translations.json`,
+  `onomasticon.json`, or Cypro-Minoan datasets; Cypro-Minoan tests never read `data/linear-a/` or
   `models/language-id-kernel/`.
 - **Never let a reading skip a tier:** it rises one tier at a time, by that tier's test.
 

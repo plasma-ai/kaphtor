@@ -1,37 +1,37 @@
 ---
 name: models/language-id-kernel/replication-guide
-title: "Replication & Objectivity Guide (Kernels A–L)"
-desc: "Master scoreboard, objectivity audit, shipped reference inputs, and fresh-clone reproduction instructions for all twelve probabilistic language-identification kernels."
+title: "Replication & Objectivity Guide (Tests A–L)"
+desc: "Master scoreboard, objectivity audit, shipped reference inputs, and fresh-clone reproduction instructions for all twelve probabilistic language-identification tests."
 tags: [linear-a, probabilistic-model, replication, preregistration]
 created: 2026-11-23T00:00:00Z
 updated: 2026-11-25T15:47:00Z
 ---
 
-# Replication & Objectivity Guide (Kernels A–L)
+# Replication & Objectivity Guide (Tests A–L)
 
 [[models/language-id-kernel/_index|..]]
 
-This guide documents how to replicate every kernel in `models/language-id-kernel/` from a fresh `kaphtor` clone with zero external folders, which optional environment variables override or extend the shipped corpora, and the exact objectivity and calibration boundaries of all twelve kernels.
+This guide documents how to replicate every test in `models/language-id-kernel/` from a fresh `kaphtor` clone with zero external folders, which optional environment variables override or extend the shipped corpora, and the exact objectivity and calibration boundaries of all twelve tests.
 
 ---
 
 ## 1. Anti-Circularity & Objectivity Guarantees
 
 1. **Zero project-lexicon leakage:** No script in `models/language-id-kernel/` reads `lexicon.json`, `translations.json`, or `onomasticon.json`. Every Linear A target is read strictly from `data/linear-a/corpus.json` (GORILA/SigLA transliterations) using only agreed Linear B sign values (`render/series.json`, `render/signs-a5-proposed.json`; any sensitivity tier folding GORILA doublet `AB 56 / PA₃` is explicitly flagged).
-2. **Zero LLMs & 100% deterministic:** All twelve kernels run in pure Python with fixed PRNG seeds (`seed = 20261122` / `20261123` / `20261124` / `20261125`). Rerunning any command reproduces the JSON ledgers in `runs/` bit-for-bit.
-3. **Mandatory known-language calibration gates:** Every primary or high-impact kernel is first calibrated on known ancient languages (including real Linear B tablets, where **Greek** must win and **Semitic** must be rejected) before scoring Linear A.
-4. **Honest negative/weak reporting:** Kernels whose raw-bit lead is driven by `/a, i, u/` vowel-core macro-typology rather than consonant identity (**A, B**) are explicitly labeled as typological (`Z_perm < 0`), not consonant-specific proof.
+2. **Zero LLMs & 100% deterministic:** All twelve tests run in pure Python with fixed PRNG seeds (`seed = 20261122` / `20261123` / `20261124` / `20261125`). Rerunning any command reproduces the JSON ledgers in `runs/` bit-for-bit.
+3. **Mandatory known-language calibration gates:** Every primary or high-impact test is first calibrated on known ancient languages (including real Linear B tablets, where **Greek** must win and **Semitic** must be rejected) before scoring Linear A.
+4. **Honest negative/weak reporting:** Tests whose raw-bit lead is driven by `/a, i, u/` vowel-core macro-typology rather than consonant identity (**A, B**) are explicitly labeled as typological (`Z_perm < 0`), not consonant-specific proof.
 
 ---
 
-## 2. Twelve-Kernel Master Scoreboard (Strict Linear B Values Only)
+## 2. Twelve-Test Master Scoreboard (Strict Linear B Values Only)
 
-| Kernel | Script | Runs on Fresh Clone? | Calibration Gate | Null Model(s) | Linear A Result | Honest Scope / Caveat |
+| Test | Script | Runs on Fresh Clone? | Calibration Gate | Null Model(s) | Linear A Result | Honest Scope / Caveat |
 |---|---|---|---|---|---|---|
 | **A. Word-Shape LID** | `lid.py` + `pilot_fix1.py` | **YES** | Linear B → Greek (1.0/1.0) | Consonant-grid swaps | Semitic #1 (`M = +0.623` bits/sign, `Z_perm = -0.21`) | Vowel-core `/a, i, u/` typology |
 | **B. Unsupervised Kober Trios** | `kober_b.py` | **YES** | 62/62 (100%) dev accuracy | Consonant-grid swaps | Semitic #1 (`M = +2.288` bits/tr, `Z_perm = -1.09`) | Vowel-core `/a, i, u/` typology |
 | **C. Liturgical Cohesion** | `liturgy_c.py` | **YES** | 104 Protocol D v3 controls (Heb +2.15, FAB 0/10) | Size-locked `K=300` + consonant swaps | `IO Za 2`: Heb #1 (`Z = +3.04`, `p = 0.02697`); 33-vessel family (`n=41`): Heb #1 (`p = 0.231`) | Strong on `IO Za 2`, weaker diluted across all 41 formula words |
-| **D. Pre-Linguistic Anchors** | `anchors_d.py` | **YES** | **PASS** (Linear B → Greek `Z = +7.97, p = 0.00010`; Semitic `p = 0.111`) | 10,000 consonant-grid swaps + 11-way ablations | **Semitic wins** (`ΔLL = +13.58`, **~794,000:1 BF**, `Z = +7.37`, `p = 0.00010`; `NO_LOANS_5` ~1,860:1; `ARITH_2` `p = 0.00640`) | Curated equal-size synsets (audited blind by Kernel J) |
+| **D. Pre-Linguistic Anchors** | `anchors_d.py` | **YES** | **PASS** (Linear B → Greek `Z = +7.97, p = 0.00010`; Semitic `p = 0.111`) | 10,000 consonant-grid swaps + 11-way ablations | **Semitic wins** (`ΔLL = +13.58`, **~794,000:1 BF**, `Z = +7.37`, `p = 0.00010`; `NO_LOANS_5` ~1,860:1; `ARITH_2` `p = 0.00640`) | Curated equal-size synsets (audited blind by Test J) |
 | **E. Verbal Edge-Frames** | `verbs_e.py` | **YES** | 5/5 (100%) dev calibration | Consonant-grid swaps | Semitic verbs #1 (`M = +1.056`, `Z = +0.85`, `p = 0.208`) | Positive direction, underpowered at `n = 46` votive words |
 | **F. Ligature Acrophony** | `acrophony_f.py` | **YES** | **PASS** (Linear B → Greek `Z = +4.31, p = 0.00070`; Semitic `p = 0.362`) | 10,000 consonant-grid swaps | **Semitic wins** (`ΔLL = +28.17`, `Z = +5.53`, `p = 0.00010`) | Curated single-syllable qualifier synsets; auxiliary channel |
 | **G. Formula Variants** | `dialect_g.py` | **YES** | 10,000 random 4-rule bundles | Random 4-rule phonological bundles *(no rival language)* | **5/5 pairs (`PK Za 11` vs. common)** match 4-rule bundle (`p = 0.00010`) | Small sample (`n = 5`); `[U-NA-RU-KA-NA-SI]` restoration; not a regional split |
@@ -45,7 +45,7 @@ This guide documents how to replicate every kernel in `models/language-id-kernel
 
 ## 3. Running Out-of-the-Box on Any Fresh `kaphtor` Clone
 
-All twelve kernels run directly from the shipped, open-licensed inputs in `data/` with zero external folders:
+All twelve tests run directly from the shipped, open-licensed inputs in `data/` with zero external folders:
 
 ```bash
 # 1. Full kernel unit test suite (36) + shipped-input count guards (8) = 44 total

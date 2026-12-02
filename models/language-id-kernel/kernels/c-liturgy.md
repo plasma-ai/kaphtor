@@ -1,13 +1,13 @@
 ---
 name: models/language-id-kernel/kernels/c-liturgy
-title: "Kernel C: Size-Locked Liturgical Cohesion"
+title: "Test C: Size-Locked Liturgical Cohesion"
 desc: "Dirichlet log-odds Biblical Hebrew cultic vocabulary and shipped CC0 Akkadian vs size-locked K=300 rival vocabularies scored on IO Za 2 and the 33-vessel formula family."
 tags: [linear-a, kernel-c, liturgy, io-za-2]
 created: 2026-11-23T19:35:00Z
 updated: 2026-11-23T19:35:00Z
 ---
 
-# Kernel C: Size-Locked Liturgical Cohesion
+# Test C: Size-Locked Liturgical Cohesion
 
 [[models/language-id-kernel/kernels/_index|..]]
 

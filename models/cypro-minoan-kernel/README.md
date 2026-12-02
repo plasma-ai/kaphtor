@@ -1,21 +1,23 @@
 ---
 name: models/cypro-minoan-kernel/README
-title: "Cypro-Minoan Deterministic Statistical Kernel Suite (CM-G, CM-E, CM-O, CM-B, CM-I, CM-H)"
-desc: "Zero-LLM, T5-compliant six-kernel statistical suite for Cypro-Minoan running strictly on shipped kaphtor datasets with V-vs-CV and consonant-series discriminative margin permutation nulls, in-script Cypriot Greek calibration, and CM 3 / Linear B controls."
+title: "Cypro-Minoan Deterministic Statistical Evaluation Suite (CM-G, CM-E, CM-O, CM-B, CM-I, CM-H)"
+desc: "Zero-LLM, T5-compliant six-test statistical suite for Cypro-Minoan running strictly on shipped kaphtor datasets with V-vs-CV and consonant-series discriminative margin permutation nulls, in-script Cypriot Greek calibration, and CM 3 / Linear B controls."
 tags: [cypro-minoan, probabilistic-model, eteocypriot, readme]
 created: 2026-11-25T13:25:00Z
 updated: 2026-11-25T20:40:25Z
 ---
 
-# Cypro-Minoan Deterministic Statistical Kernel Suite (CM-G, CM-E, CM-O, CM-B, CM-I, CM-H)
+# Cypro-Minoan Deterministic Statistical Evaluation Suite (CM-G, CM-E, CM-O, CM-B, CM-I, CM-H)
 
-Using **zero LLMs**, **zero external folders**, and **zero Linear A inputs** (strict T3 isolation—no file under `data/linear-a/` or `models/language-id-kernel/` is ever read), `models/cypro-minoan-kernel/` runs six cross-process deterministic, seed-locked statistical kernels directly on shipped `kaphtor` datasets (`data/ane/cypro-minoan/`, `data/ane/ig-xv-1-cypriot/records.jsonl`, `data/ane/kassite-concordances/entries.jsonl`, and `data/share-alike/`).
+Using **zero LLMs**, **zero external folders**, and **zero Linear A inputs** (strict T3 isolation—no file under `data/linear-a/` or `models/language-id-kernel/` is ever read), `models/cypro-minoan-kernel/` runs six cross-process deterministic, seed-locked statistical tests directly on shipped `kaphtor` datasets (`data/ane/cypro-minoan/`, `data/ane/ig-xv-1-cypriot/records.jsonl`, `data/ane/kassite-concordances/entries.jsonl`, and `data/share-alike/`).
 
 All inputs are T5-compliant (published CC BY 4.0 readings and metadata only; zero raw Valério 2016 Appendix A sign-group transcriptions and zero canonical §7 held-out texts).
 
+> *Terminology note:* The directory path `models/cypro-minoan-kernel/` and script names (`cm_kernel.py`, `cm_kernel_ih.py`) retain their legacy `kernel` identifiers for URL and ledger stability; each CM channel is a statistical hypothesis test, not an SVM/Mercer kernel.
+
 ## Scoreboard (Pinned Ledgers: `runs/cm-kernel-2026-11-25.json` & `runs/cm-kernel-ih-2026-11-25.json`, `B = 2,000` [`1,000` `CM-B`/`CM-H`], `seed = 20261125`)
 
-| Kernel | Test & Corpus | Observed | Strict Null (`p_vcv` / `p_M` / exact) | Controls & Sensitivity |
+| Test | Scope & Corpus | Observed | Strict Null (`p_vcv` / `p_M` / exact) | Controls & Sensitivity |
 | --- | --- | --- | --- | --- |
 | **CM-G** | Subcorpus word-final cosine vs. *IG XV 1* Amathus EC (`92` confirmed types; `90` `L >= 2`) | CM 1+2 `0.7906`; CM 1 `0.7297`; CM 2 `0.6043` | CM 1+2 **`p_vcv = 0.0005`**; CM 2 `p_vcv = 0.0125`; CM 1 `p_vcv = 0.0740` | CM 3 (Ugarit) `0.3655` (`p_vcv = 0.3498`); Linear B Greek `0.370` (`median p_vcv = 0.2834`) |
 | **CM-E** | 3-regime `013`/`008` alignment vs. Amathus EC (`92` confirmed / `66` undotted) | Valério: `3` exact (`a-na`, `ta-na`, `ta-ra-wo`), `9` `suf2`, `2` `csk` stems (`3` forms); Davis: `11` `suf2`, `end1_cos = 0.8147` | Valério confirmed: `suf2` `p_vcv = 0.0685`; Valério undotted: `suf2` **`p_vcv = 0.0285`**, `csk_forms` **`p_vcv = 0.0135`**, `end1_cos` **`p_vcv = 0.0010`**; Davis confirmed: `suf2` **`p_vcv = 0.0110`**, `end1_cos` **`p_vcv = 0.0005`** | HoChyMin unsplit (`013 = to`) collapses (`end1_cos = 0.6473, p_vcv = 0.0580`; `csk_stems = 1, p_vcv = 0.4073`; `exact = 1`); CM 3 `0` stems (`p = 1.0`); Linear B `suf2` `median p_vcv = 0.5070`, `csk_stems` `1.0000` |

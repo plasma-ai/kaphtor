@@ -8,6 +8,7 @@ The Python package behind the `kaphtor` command.
 | `ane/` | Query clients for the ancient Near East corpora |
 | `linear_a/` | Linear A command-line tools, described in [linear_a/README.md](linear_a/README.md) |
 | `views/` | The builder that writes `wiki/` from `data/`, and the generated blocks of `docs/corpus-census.md` |
+| `scratchpad/` | Live side-by-side diff feed and two-way Markdown scratchpad companion, described in [scratchpad/README.md](scratchpad/README.md) |
 | `cli/` | The `kaphtor` command: the gate and its index and licence checks |
 
 `paths.py` names every data folder once (`DATA`, `ANE_DATA`, `SHARE_ALIKE`, `LINEAR_A_DATA`, `CONTACT_DATA`,
