@@ -129,7 +129,7 @@ Corpus-internal arithmetic; Gordon 1966 for the Semitic comparison; Schoep 2002;
 | [[wiki/linear-a/inscriptions/HT/HT/HT109\|HT109]] | kull | total | CONFIRMED |
 | [[wiki/linear-a/inscriptions/HT/HT/HT110a\|HT110a]] | kull | total, sum (accounting term) | CONFIRMED |
 | [[wiki/linear-a/inscriptions/HT/HT/HT116b\|HT116b]] | kull | total, sum |  |
-| [[wiki/linear-a/inscriptions/HT/HT/HT117a\|HT117a]] | kull | total, sum | CONFIRMED |
+| [[wiki/linear-a/inscriptions/HT/HT/HT117a\|HT117a]] | kull | total | CONFIRMED |
 | [[wiki/linear-a/inscriptions/HT/HT/HT118\|HT118]] | kull | total, sum | CONFIRMED |
 | [[wiki/linear-a/inscriptions/HT/HT/HT119\|HT119]] | kull | total | CONFIRMED |
 | [[wiki/linear-a/inscriptions/HT/HT/HT122a\|HT122a]] | kull | total | CONFIRMED |

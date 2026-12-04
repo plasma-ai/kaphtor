@@ -12,7 +12,7 @@ reading: "kāsu / *kVṯ-"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-03T00:51:40Z
-updated: 2026-12-03T00:51:40Z
+updated: 2026-12-04T02:02:51Z
 ---
 
 # KA-SI* (047-053)
@@ -44,7 +44,6 @@ updated: 2026-12-03T00:51:40Z
 |---|---|
 | Ugaritic | ks (I) 'cup, goblet' (DULAT pp. 454–455); kṯ (I) 'flask, bottle, jar; a measure and a container' (DULAT p. 466, SED 3866) |
 | Akkadian | kāsu 'cup, goblet' (CAD K 253) |
-| Linear A | KA-SI on Haghia Triada nodule HT Wa 1027 |
 
 ## Symmetric multi-family rivals
 
@@ -54,10 +53,6 @@ updated: 2026-12-03T00:51:40Z
 | Hurrian | Hurrian /kazi=/ (KBo 32 14 I 56, &lt; Akk. kāsu, cited in DULAT p. 454) |
 | Egyptian | Egyptian ku=ṯi₂ 'cup, goblet' (cited in DULAT p. 454) |
 
-## Linear A parallels
-
-[[wiki/linear-a/inscriptions/HT/HTWa/HTWa1027|HTWa1027]].
-
 ## Attestations
 
 | Inscription | Site | Object | Material | Face | Sequence |
@@ -66,6 +61,6 @@ updated: 2026-12-03T00:51:40Z
 
 ## Notes
 
-Ideographic-phonetic double check on Knossos wine/vessel bar CHIC_065 a: ka-si\* 'cup/jar' ends in the two-handled jug/amphora sign CH_053 itself! Cross-regional ANE vessel term attested in Akkadian, Ugaritic, Hurrian (/kazi=/), Hittite (kazzi), and Egyptian (ku=ṯi₂). Part of the 5-sign Exp18 domino bundle clearing word-level LA control at p_word=0.0320 (4/22 vs null 1.28; caveat: all 4 hits are 2-syllable, 0/11 &gt;=3-syl).
+Ideographic-phonetic double check on Knossos wine/vessel bar CHIC_065 a: ka-si\* 'cup/jar' ends in the two-handled jug/amphora sign CH_053 itself! Cross-regional ANE vessel term attested in Akkadian, Ugaritic, Hurrian (/kazi=/), Hittite (kazzi), and Egyptian (ku=ṯi₂). Linear A KA-SI is not a word: HT Wa 1027 has KA and SI on separate faces (GORILA II 9).
 
 <!-- END kaphtor:record -->

@@ -68,7 +68,7 @@ di Mino; DULAT
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT13\|HT13]] | (ʾa)raz | cedar, 5½; rival Luwian aruza, a measure | SPECULATIVE |
-| [[wiki/linear-a/inscriptions/HT/HT/HT88\|HT88]] | (ʾa)raz | cedar (commodity); rival Luwian aruza, a measure | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT13\|HT13]] | (ʾa)raz | cedar, 5½ | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT88\|HT88]] | (ʾa)raz | cedar (commodity) | SPECULATIVE |
 
 <!-- END kaphtor:record -->

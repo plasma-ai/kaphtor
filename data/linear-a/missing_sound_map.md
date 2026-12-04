@@ -5,7 +5,7 @@ desc: The phonemic gaps of the Linear A syllabary against the Proto-Semitic cons
 tags: [data, linear-a, signs, phonology]
 license: CC BY 4.0
 created: 2026-10-24T15:42:46Z
-updated: 2026-10-24T15:42:46Z
+updated: 2026-12-03T19:34:22Z
 ---
 
 The standard Aegean CV grid writes 12 consonant series, 11 once D and T are taken as one voicing pair; Proto-Semitic
@@ -34,7 +34,8 @@ logograms (the talent, OVISf).
 **Gap status.** `FILLED`: conventional signs write the gap (the vowel signs write aleph). `PROPOSED`: a proposed value
 writes it (ʿ, h, the interdentals). `LIKELY_NEUTRALIZED`: the grid writes it with a neighbouring series (ṣ in S, g and
 ġ in K). `POLYVALENT`: each guttural and emphatic sign serves every vowel. `SPECULATIVE`: further VC signs. `OPEN`: a
-slot with a speculative candidate (/bu/ *325, /bi/ *333).
+slot with a speculative candidate (/bu/ *325, /bi/ *333; AB 22 is listed for /bi/ by its Linear B value, with no
+Linear A value assigned).
 
 **Positions.** A word token is split at "-" into sign positions and at "+" into the signs of a ligature; a token of
 one position stands alone. Brackets, quotation marks and the dot under a damaged sign are ignored.

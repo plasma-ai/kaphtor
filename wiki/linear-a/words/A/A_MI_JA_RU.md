@@ -41,19 +41,20 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-ZA Zg 35, a bone or ivory rod: \]A-MI-JA-RU · SE-WA-AU-DE. The first sign is cut by the break; its first edition prints \]ME, doubtful, in a group of at least four signs (Kopaka 1989, 9–11), and the drawing favours A. ʿAmmī-yarūm 'My kinsman is exalted': A-MI ʿammī, as A-MI stands beside \*306+MI, and JA-RU yarūm, the yaqtul of √r-w-m as in JA-RU-MA-NE, the final m unwritten. Amorite joins the two both ways: Yarīm-ʿAmmu, ʿAmmu-rāma (Gelb 1980, nos. 3436, 2154). One attestation. See JA-RU-MA-NE.
+ZA Zg 35, a bone or ivory rod: \]A-MI-JA-RU · SE-WA-AU-DE. The first sign is cut by the break; its first edition prints \]ME, doubtful, in a group of at least four signs (Kopaka 1989, 9–11), and the drawing favours A. ʿAmmī-yarūm 'My kinsman is exalted': A-MI ʿammī, as A-MI stands beside \*306+MI, and JA-RU yarūm, the yaqtul of √r-w-m as in JA-RU-MA-NE, the one other place Kopaka finds JA-RU (1989, 11), the final m unwritten. Amorite joins the two both ways: Yarīm-ʿAmmu, ʿAmmu-rāma (Gelb 1980, nos. 3436, 2154), and Hebrew has ʿAmrām (Exod 6:18; HALOT 850). The kinsman stands before a prefix verb in ʿAmmī-yištamar (Gelb 1980, nos. 742, 1895), the royal name ʿmṯtmr at Ugarit, once ʿmyḏtmr with the y written (KTU 6.23:2; DULAT 164). Rival: \]A the end of a lost word and MI-JA-RU miyāru 'purple dye', the ligature MI+JA+RU written out on ivory, as Younger sets the two side by side (2023). One attestation. See JA-RU-MA-NE, MI+JA+RU.
 
 ### Cognates
 
 | Language | Comparison |
 |---|---|
-| Amorite | IA-RI-IM-ḪA-AM-MU Yarīm-ʿAmmu, ḪA-MU-RA-MA ʿAmmu-rāma, ḪA-MU-L\[A\]-RI-IM ʿAmmu-la-rīm (Gelb 1980, nos. 3436, 2154, 2150) |
-| Ugaritic | yrm, yrmn PN (Kinlaw 1967, 132) |
+| Amorite | IA-RI-IM-ḪA-AM-MU Yarīm-ʿAmmu, ḪA-MU-RA-MA ʿAmmu-rāma, ḪA-MU-L\[A\]-RI-IM ʿAmmu-la-rīm (Gelb 1980, nos. 3436, 2154, 2150); AM-MI-IŠ-TA-MAR, ḪA-AM-MI-IŠ-TA-MAR ʿAmmī-yištamar (nos. 742, 1895) |
+| Ugaritic | yrm, yrmn PN (Kinlaw 1967, 132); ʿmṯtmr, var. ʿmyḏtmr, PN, king of Ugarit (KTU 6.23:2; DULAT 164) |
+| Hebrew | ʿAmrām, ʿam + rām (Exod 6:18; HALOT 850) |
 | Phoenician | YRM, element RM 'to be high, exalted' (Benz 1972, 408) |
 
 ### Source
 
-di Mino; Gelb 1980; Kinlaw 1967; Benz 1972
+di Mino; Kopaka 1989; Gelb 1980; Kinlaw 1967; Benz 1972; DULAT; HALOT; Younger 2023
 
 ## Attestations
 
@@ -82,6 +83,6 @@ di Mino; Gelb 1980; Kinlaw 1967; Benz 1972
 
 ### Note
 
-ZA Zg 35, a bone or ivory rod: \]A-MI-JA-RU · SE-WA-AU-DE, the first sign cut by the break, printed \]ME, doubtful, in its first edition (Kopaka 1989, 9–11) and A by the drawing. ʿAmmī-yarūm 'My kinsman is exalted', as Amorite Yarīm-ʿAmmu and ʿAmmu-rāma (Gelb 1980, nos. 3436, 2154). See the lexicon entry.
+ZA Zg 35, a bone or ivory rod: \]A-MI-JA-RU · SE-WA-AU-DE, the first sign cut by the break, printed \]ME, doubtful, in its first edition (Kopaka 1989, 9–11) and A by the drawing. ʿAmmī-yarūm 'My kinsman is exalted', as Amorite Yarīm-ʿAmmu and ʿAmmu-rāma (Gelb 1980, nos. 3436, 2154). The kinsman stands before a prefix verb in ʿAmmī-yištamar (nos. 742, 1895), the royal name ʿmṯtmr at Ugarit, once ʿmyḏtmr with the y written (KTU 6.23:2; DULAT 164). Rival: \]A the end of a lost word and MI-JA-RU miyāru 'purple dye', the ligature MI+JA+RU written out. See the lexicon entry.
 
 <!-- END kaphtor:record -->

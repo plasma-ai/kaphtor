@@ -9,9 +9,9 @@ site: "Iouktas"
 support: "Stone vessel"
 period: "LMI"
 translation: "complete"
-words: ["A-TA-I-*301-WA-JA"]
+words: ["A-TA-I-*301-WA-JA", "JA-TI-*321["]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-03T19:34:22Z
 ---
 
 # IOZa7
@@ -51,12 +51,12 @@ Unicode (Linear A block):
 
 **CANDIDATE**, complete.
 
-> I make myself a dwelling · JA-TI-\*321\[…\]
+> I make myself a dwelling · O Teššub \[…\]
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
 | [[wiki/linear-a/words/A/A_TA_I_star301_WA_JA\|A-TA-I-\*301-WA-JA]] | ʾata-inawaya | I make myself a dwelling | CONFIRMED | CONFIRMED (lexicon) |
-| [[wiki/linear-a/words/J/JA_TI_star321_broken_end\|JA-TI-\*321&#91;]] |  | broken word after the formula verb; \*321 has no value |  | unread |
+| [[wiki/linear-a/words/J/JA_TI_star321_broken_end\|JA-TI-\*321&#91;]] | yā Tiṯub\[a\] | O Teššub, restored JA-TI-ZU-\[PA\] | SPECULATIVE | SPECULATIVE (lexicon) |
 
 ### Notes
 
@@ -64,10 +64,10 @@ Libation table, left end intact, broken after \*321 (GORILA V 28–29). The divi
 
 ### Source
 
-- di Mino: A-TA-I-\*301-WA-JA
+- di Mino: A-TA-I-\*301-WA-JA, JA-TI-\*321\[
 
 ## Lexicon words citing this document
 
-[[wiki/linear-a/words/A/A_TA_I_star301_WA_JA|A-TA-I-\*301-WA-JA]].
+[[wiki/linear-a/words/A/A_TA_I_star301_WA_JA|A-TA-I-\*301-WA-JA]], [[wiki/linear-a/words/J/JA_TI_star321_broken_end|JA-TI-\*321&#91;]].
 
 <!-- END kaphtor:record -->

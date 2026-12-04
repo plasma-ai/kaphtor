@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MR]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-04T02:02:51Z
 ---
 
 # CHIC_169 — Sealing #169
@@ -48,6 +48,12 @@ updated: 2026-11-30T18:47:11Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (curved stroke), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)).
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_RI_RE\|JA-RI\*-RE]] | `038-010-031` | Tier 1 (SPECULATIVE) | one who reveres the god (a status term on seals) |
 
 ## Apparatus
 

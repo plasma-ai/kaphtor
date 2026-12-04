@@ -1,0 +1,18 @@
+---
+name: models/cretan-hieroglyphic-kernel/tests
+title: tests
+desc: Unit tests for ch_kernel.py covering CH sign-group parsing, phonetics-free affix extraction, corpus splits, policy guards, determinism, and SHA-256 ledger checking.
+tags: [cretan-hieroglyphic, probabilistic-model, tests]
+created: 2026-12-03T15:50:00Z
+updated: 2026-12-03T15:55:00Z
+---
+
+# tests
+
+[[models/cretan-hieroglyphic-kernel/_index|..]]
+
+[[models/cretan-hieroglyphic-kernel/tests/test_ch_kernel.py|test_ch_kernel.py]]: Unit tests for `ch_kernel.py` (`CH-Calibrate`, `CH-Test I`, `CH-Test L3`, `CH-Holdout`, and policy/manifest verification).
+
+***
+
+Unit tests for `ch_kernel.py` verifying undamaged CH sign-group parsing, phonetics-free raw bound-affix transition extraction, `CHIC` vs. `post_chic` and clay-archive corpus splits, deterministic `BoundAffixModel` projection, policy guardrails (`merge_into_linear_a: false`, `promotion_allowed: false`), and SHA-256 ledger validation.

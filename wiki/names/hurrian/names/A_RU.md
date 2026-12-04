@@ -8,7 +8,7 @@ form: "A-RU"
 reading: "Ḫaru"
 attestations: ["HT9a", "HT49a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-03T19:34:22Z
 ---
 
 # A-RU
@@ -38,7 +38,7 @@ HT 9a A-RU 4¼, the last recipient of the wine list under SA-RO · TE · VIN, be
 
 ## As a name
 
-Ḫaru, the Nuzi name Ḫa-a-ru (NPN 55), beside TU-SU-PU₂ Tešub on HT 49a. Rival: the Eblaite name ha-ru₁₂ ḫayru 'excellent' (Pagan 1998, row 2259).
+Ḫaru, the Nuzi name Ḫa-a-ru (NPN 55), on HT 49a. Rival: the Eblaite name ha-ru₁₂ ḫayru 'excellent' (Pagan 1998, row 2259).
 
 ## Cognates
 

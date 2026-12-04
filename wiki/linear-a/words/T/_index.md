@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/T
 desc: "Words whose first sign begins with T."
 created: 2026-10-24T16:17:50Z
-updated: 2026-11-21T15:34:40Z
+updated: 2026-12-03T19:34:22Z
 ---
 
 # wiki/linear-a/words/T
@@ -195,7 +195,7 @@ updated: 2026-11-21T15:34:40Z
 
 [[wiki/linear-a/words/T/TU_SU|TU_SU]]: Unread (role only): personal name; 1 occurrence(s).
 
-[[wiki/linear-a/words/T/TU_SU_PU2|TU_SU_PU2]]: Tešub: Teshub (Hurrian storm god theophoric PN). Lexicon, CANDIDATE (tier 2).
+[[wiki/linear-a/words/T/TU_SU_PU2|TU_SU_PU2]]: Duššupu: Sweet (personal name). Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/T/TU_q_broken_both|TU_q_broken_both]]: Unread (unread): no role; 1 occurrence(s).
 

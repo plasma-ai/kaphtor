@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-03T00:51:40Z
+updated: 2026-12-04T02:02:51Z
 ---
 
 # CHIC_003 — Crescent-shaped nodule #003
@@ -56,7 +56,9 @@ updated: 2026-12-03T00:51:40Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_KI\|DA\*-KI]] | `057-016` | Tier 1 (SPECULATIVE) | fine, small (or PN/commodity; Knossos nodule CHIC_003 delta1; exact match to Linear A HT 6b DA-KI) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_KI_TI\|A-KI-TI\*]] | `042-016-050` | Tier 1 (SPECULATIVE) | the akītu, the festival of barley harvest and sowing (a Sumerian loanword by way of Akkadian) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_KI\|DA\*-KI]] | `057-016` | Tier 1 (SPECULATIVE) | fine (meal), a flour or powder (Knossos crescent CHIC_003 delta1, beside KI-MA 'flour' on face beta) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/KI_MA\|KI-MA]] | `016-054` | Tier 1 (SPECULATIVE) | flour |
 
 ## Significance
 

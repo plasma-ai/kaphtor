@@ -10,7 +10,7 @@ sign_number: "AB69"
 status: "conventional"
 value: "tu"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-03T19:34:22Z
 ---
 
 # TU
@@ -97,6 +97,6 @@ updated: 2026-10-24T16:17:50Z
 | [[wiki/linear-a/words/T/TU_QE_NU\|TU-QE-NU]] | Tuqnu | CANDIDATE |
 | [[wiki/linear-a/words/T/TU_RU_NU_SE_ME\|TU-RU-NU-SE-ME]] | Ṯ̣ūr-nušme | SPECULATIVE |
 | [[wiki/linear-a/words/T/TU_RU_SA\|TU-RU-SA]] | Tursa | SPECULATIVE |
-| [[wiki/linear-a/words/T/TU_SU_PU2\|TU-SU-PU₂]] | Tešub | CANDIDATE |
+| [[wiki/linear-a/words/T/TU_SU_PU2\|TU-SU-PU₂]] | Duššupu | SPECULATIVE |
 
 <!-- END kaphtor:record -->

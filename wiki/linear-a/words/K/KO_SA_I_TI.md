@@ -64,7 +64,7 @@ di Mino; Kilani 2020; GlOS 1; AED; Watson 2018b; Vycichl 1983
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT117a\|HT117a]] | Kōšayīt | the Kushite woman (origin label); rival kusītu 'robe' | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT117a\|HT117a]] | Kōšayīt | the Kushite woman (origin label) | SPECULATIVE |
 
 ## Onomasticon
 

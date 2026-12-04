@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-03T00:51:40Z
+updated: 2026-12-04T02:02:51Z
 ---
 
 # CHIC_050 — Four-sided bar #050
@@ -55,7 +55,8 @@ updated: 2026-12-03T00:51:40Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_MA_061\|A-MA-&#91;061&#93;]] | `042-054-061` | Tier 0 (UNASSIGNED) | unassigned Knossos bulk-commodity accounting header (counted 250\[ on CHIC_050 alpha & 1,640 on CHIC_058 a; exploratory DULAT pp. 71–72 ảmt 'cubit' if CH_061=-t/-ti) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_MA_061\|A-MA-&#91;061&#93;]] | `042-054-061` | Tier 1 (SPECULATIVE) | maidservant, handmaid; maidservants where counted (6 docs: Knossos medallion #037, bulk bars #050 \[250\[\], #058 \[1,640\], #062 \[140/30/540\], & elite 4-sided prisms #293 \[Adromyloi\] & #303—2/2 paired with 044-049 on face delta) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA_TI\|&#91;044&#93;-TA\*/TI\*]] | `044-049` | Tier 0 (UNASSIGNED) | class-universal institutional allotment/portion/share formula (46.4% of multi-face prisms, p=1.000 HARD vs SOFT); assessed at ~10% on all 4 bulk rows of Knossos bar CHIC_056 (258/2,623=9.84%, p=0.00030) |
 
 ## Apparatus
 

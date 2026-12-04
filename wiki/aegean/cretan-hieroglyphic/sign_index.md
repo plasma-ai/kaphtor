@@ -5,7 +5,7 @@ desc: "All 129 Cretan Hieroglyphic signs with CHIC p. 17 labels, exact G-series 
 tags: ["aegean", "cretan-hieroglyphic", "index"]
 kind: "cretan_hieroglyphic_index"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-01T22:12:38Z
+updated: 2026-12-04T02:02:51Z
 ---
 
 # Cretan Hieroglyphic signary index
@@ -40,7 +40,7 @@ updated: 2026-12-01T22:12:38Z
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_020\|CH_020]] | bee | U+F2102 | 16 | /pi/ (SPECULATIVE) | AB13 |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_021\|CH_021]] | spread-winged creature / triangular pictogram | U+F2104 | 4 | /pi/ (SPECULATIVE) | AB39 |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_022\|CH_022]] | horned insect/spider-like pictogram | U+F2106 | 2 |  |  |
-| [[wiki/aegean/cretan-hieroglyphic/signs/CH_023\|CH_023]] | crab/insect-like pictogram | U+F2107 | 14 | /ri/ (SPECULATIVE) |  |
+| [[wiki/aegean/cretan-hieroglyphic/signs/CH_023\|CH_023]] | 3-leaved flowering sprig on a sinuous stem | U+F2107 | 14 | /ri/ (SPECULATIVE) |  |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_024\|CH_024]] | fig leaf / plant | U+F2109 | 1 | /ni/ (SPECULATIVE) | AB30 |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_025\|CH_025]] | leafy branch | U+F210A | 18 | /te/ (SPECULATIVE) | AB04 |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_026\|CH_026]] | upright leafy twig / branch | U+F210C | 1 |  |  |
@@ -66,7 +66,7 @@ updated: 2026-12-01T22:12:38Z
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_046\|CH_046]] | limb-like outline | U+F212E | 11 |  |  |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_047\|CH_047]] | ring / circular loop with handle | U+F2130 | 21 | /ka/ (CANDIDATE) | AB77 |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_048\|CH_048]] | cruciform / dagger-like cross | U+F2132 | 1 |  |  |
-| [[wiki/aegean/cretan-hieroglyphic/signs/CH_049\|CH_049]] | arrow-like stem with drooping arms | U+F2133 | 128 | /ti/ (SPECULATIVE) | AB37 |
+| [[wiki/aegean/cretan-hieroglyphic/signs/CH_049\|CH_049]] | arrow-like stem with drooping arms | U+F2133 | 128 | /ta/ (SPECULATIVE) | AB37 |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_050\|CH_050]] | upright arrow / spear | U+F2135 | 28 | /ti/ (SPECULATIVE) |  |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_051\|CH_051]] | spindle / pointed plumb-bob | U+F2137 | 9 |  |  |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_052\|CH_052]] | stemmed cup | U+F2139 | 14 | /ne/ (PROBABLE) | AB24 |
@@ -78,7 +78,7 @@ updated: 2026-12-01T22:12:38Z
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_058\|CH_058]] | hatched oval / shield or loom-weight | U+F2144 | 4 |  |  |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_059\|CH_059]] | crooked staff / hook | U+F2146 | 5 |  |  |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_060\|CH_060]] | right-angle crook / carpenter's square | U+F2148 | 13 |  |  |
-| [[wiki/aegean/cretan-hieroglyphic/signs/CH_061\|CH_061]] | zigzag / lightning bolt | U+F214A | 42 |  |  |
+| [[wiki/aegean/cretan-hieroglyphic/signs/CH_061\|CH_061]] | zigzag / lightning bolt | U+F214A | 42 | /-t/ (SPECULATIVE) |  |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_062\|CH_062]] | vertical shaft with dot | U+F214C | 12 | /na/ (REJECTED) | AB06 |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_063\|CH_063]] | vertical shaft with central bulge | U+F214E | 8 |  |  |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_064\|CH_064]] | staff with paired central rings | U+F2150 | 2 |  |  |
@@ -87,7 +87,7 @@ updated: 2026-12-01T22:12:38Z
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_067\|CH_067]] | triple vertical strokes with bar | U+F2155 | 1 |  |  |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_068\|CH_068]] | herringbone / feathered vertical | U+F2156 | 12 | /\*28b/ (CANDIDATE) |  |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_069\|CH_069]] | doubled zigzag band | U+F2158 | 4 |  | AB76 |
-| [[wiki/aegean/cretan-hieroglyphic/signs/CH_070\|CH_070]] | knobbed cross | U+F215A | 66 | /ro/ (REJECTED) | AB02 |
+| [[wiki/aegean/cretan-hieroglyphic/signs/CH_070\|CH_070]] | knobbed cross | U+F215A | 66 | /na/ (SPECULATIVE) | AB02 |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_071\|CH_071]] | triple wavy vertical lines (water) | U+F215C | 2 |  |  |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_072\|CH_072]] | triangle | U+F215D | 8 |  |  |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_073\|CH_073]] | circle / ring | U+F215E | 4 | /ku/ (CANDIDATE) |  |

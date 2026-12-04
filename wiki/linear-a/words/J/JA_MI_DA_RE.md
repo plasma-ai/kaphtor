@@ -62,7 +62,7 @@ Gordon 1966a, 31 (§127); DMic I; Davis 2026b
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT122a\|HT122a]] | Yamidare | personal name (Egyptian Re-theophoric) | PROBABLE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT122a\|HT122a]] | Yamidare | Yamidare (personal name) | PROBABLE |
 
 ## Onomasticon
 

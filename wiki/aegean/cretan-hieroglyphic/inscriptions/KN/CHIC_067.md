@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-04T02:02:51Z
 ---
 
 # CHIC_067 — Four-sided bar #067
@@ -50,6 +50,12 @@ updated: 2026-11-30T18:47:11Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (paired lobes on a stem), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)).
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/RU_RE\|RU\*-RE]] | `092-031` | Tier 1 (SPECULATIVE) | Reuel, 'friend of El' (personal name) |
 
 ## Apparatus
 

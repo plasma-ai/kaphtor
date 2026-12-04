@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "Ḫaru"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-03T19:34:22Z
 ---
 
 # A-RU
@@ -80,7 +80,7 @@ di Mino; Pagan 1998; NPN
 
 ### Note
 
-Ḫaru, the Nuzi name Ḫa-a-ru (NPN 55), beside TU-SU-PU₂ Tešub on HT 49a. Rival: the Eblaite name ha-ru₁₂ ḫayru 'excellent' (Pagan 1998, row 2259).
+Ḫaru, the Nuzi name Ḫa-a-ru (NPN 55), on HT 49a. Rival: the Eblaite name ha-ru₁₂ ḫayru 'excellent' (Pagan 1998, row 2259).
 
 ### Co-occurring lexicon words
 

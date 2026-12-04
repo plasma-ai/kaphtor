@@ -5,7 +5,7 @@ desc: "Records, documents, translations and lexicon words for every site."
 tags: ["linear-a", "ledger"]
 kind: "ledger"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-02T11:48:21Z
+updated: 2026-12-03T19:34:22Z
 ---
 
 # By site
@@ -28,7 +28,7 @@ Every number on this page is computed from the data files.
 | Palaikastro | 25 | 25 | 10 | 40 |
 | Malia | 22 | 11 | 5 | 12 |
 | Thera | 19 | 18 | 3 | 6 |
-| Iouktas | 16 | 16 | 11 | 17 |
+| Iouktas | 16 | 16 | 11 | 18 |
 | Arkhanes | 12 | 9 | 3 | 25 |
 | Syme | 12 | 12 | 8 | 16 |
 | Petras | 11 | 11 | 3 | 17 |

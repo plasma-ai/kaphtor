@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-04T02:02:51Z
 ---
 
 # CHIC_015 — Nodule #015
@@ -50,6 +50,12 @@ updated: 2026-11-30T18:47:11Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_011|CH_011]] (frontal horned head), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (handled vessel / pot).
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/I_DU\|I\*-DU]] | `011-056` | Tier 1 (SPECULATIVE) | Knossos \*153 (GRA wheat) crescent transaction/department term recurring across 3 Knossos crescents (#013, #015 \[both stamped by seal #167 049-070-070\], #024 \[\*153 grain\]) & stone seal #297 |
 
 ## Apparatus
 

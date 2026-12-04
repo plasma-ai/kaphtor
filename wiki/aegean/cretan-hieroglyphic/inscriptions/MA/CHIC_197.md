@@ -9,7 +9,7 @@ site: "Malia, Quartier Mu"
 period: "MM II ?"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-04T02:02:51Z
 ---
 
 # CHIC_197 — Elliptical stamp seal #197
@@ -48,6 +48,12 @@ updated: 2026-11-30T18:47:11Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_021|CH_021]] (spread-winged creature / triangular pictogram), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt).
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/RE_PI_061\|RE-PI\*-&#91;061&#93;]] | `031-021-061` | Tier 1 (SPECULATIVE) | the Lady, the Great Lady: a title (sole legend of the Malia seal CHIC_197; nodule CHIC_149; Knossos bar CHIC_059) |
 
 ## External viewers and seal records
 

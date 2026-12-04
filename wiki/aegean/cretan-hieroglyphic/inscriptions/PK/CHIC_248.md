@@ -9,7 +9,7 @@ site: "Palaikastro"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-03T00:51:40Z
+updated: 2026-12-04T02:02:51Z
 ---
 
 # CHIC_248 — Three-sided prism #248
@@ -54,6 +54,7 @@ updated: 2026-12-03T00:51:40Z
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_SU_DU\|DA\*-SU\*-DU]] | `057-034-056` | Tier 1 (SPECULATIVE) | canonical Slot-3 seal formula (9x across Crete; class-universal across hard stone and soft steatite, mutually exclusive with elite hard-stone 036-092-031) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_RI_RE\|JA-RI\*-RE]] | `038-010-031` | Tier 1 (SPECULATIVE) | one who reveres the god (a status term on seals) |
 
 ## Source
 

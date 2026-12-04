@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-04T02:02:51Z
 ---
 
 # CHIC_018 — Crescent-shaped nodule #018
@@ -50,6 +50,21 @@ updated: 2026-11-30T18:47:11Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_009|CH_009]] (mitten), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (handled vessel / pot), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt), [[wiki/aegean/cretan-hieroglyphic/signs/CH_020|CH_020]] (bee), [[wiki/aegean/cretan-hieroglyphic/signs/CH_047|CH_047]] (ring / circular loop with handle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (spined oval with side strokes (leaf or eye)).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | alpha: sigillum_H (#158 X 044-005 & #140 044-005) \| beta: X 009-056-061 \| gamma: X 020-047 X 044-005 |
+| Words | \[009\]-DU-\[061\], PI\*-\[047\], \[044\]-ZA\* |
+| Notes | Keystone proof that elite hard-stone seal formula 044-005 (2.4x enriched on clay sealings, p=0.0267) functioned simultaneously as stamped office credential and incised administrative category. |
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_ZA\|&#91;044&#93;-ZA\*]] | `044-005` | Tier 0 (UNASSIGNED) | elite hard-stone palatial formula (35.1% HARD vs 8.7% SOFT, p=0.0020) and #1 active clay-sealing stamping face (47.1% of Protopalatial formula sealings vs 19.7% stone faces, 2.4x enrichment p=0.0267); counted 40\[ on Knossos bar CHIC_059 |
 
 ## Apparatus
 

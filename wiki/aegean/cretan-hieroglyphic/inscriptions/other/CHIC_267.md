@@ -9,7 +9,7 @@ site: "Kythera"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-04T03:09:08Z
 ---
 
 # CHIC_267 — Three-sided prism #267
@@ -49,6 +49,12 @@ updated: 2026-11-30T18:47:11Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_054|CH_054]] (ewer / spouted pitcher with handle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (curved stroke), [[wiki/aegean/cretan-hieroglyphic/signs/CH_036|CH_036]] (gate / portal / arch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (paired lobes on a stem), [[wiki/aegean/cretan-hieroglyphic/signs/CH_050|CH_050]] (upright arrow / spear), [[wiki/aegean/cretan-hieroglyphic/signs/CH_011|CH_011]] (frontal horned head).
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/MA_RI_MA\|MA-RI\*-MA]] | `054-010-054` | Tier 1 (SPECULATIVE) | Marima (personal name, a seal owner) |
 
 ## Source
 

@@ -9,7 +9,7 @@ site: "Neapolis"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-03T00:51:40Z
+updated: 2026-12-04T02:02:51Z
 ---
 
 # CHIC_192 — Round stamp seal #192
@@ -55,7 +55,7 @@ updated: 2026-12-03T00:51:40Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | α: X 019-013-040 |
 | Words | SA-RE-MI\* |
-| Notes | CH 040=mi\* also aligns across CHIC_049 gamma (019-040-061 1300\[ = sa-mi\*-\[061\]?, cf. Ug. šmn/šmt), CHIC_129 (042-040-049 = a-mi\*-ta\*/ti\* (cf. ZA 10b A-MI-TA)), and CHIC_118 (040-057 = mi\*-da\* before fractional measures). |
+| Notes | CH 040=mi\* also aligns across CHIC_049 gamma (019-040-061 1300\[ = sa-mi\*-\[061\]?, cf. Ug. šmn/šmt), CHIC_129 (042-040-049 = a-mi\*-ti?), and CHIC_118 (040-057 = mi\*-da\* before fractional measures). |
 
 ## Lexicon entries attested
 

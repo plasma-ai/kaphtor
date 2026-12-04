@@ -9,7 +9,7 @@ site: "Xida"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-03T00:51:40Z
+updated: 2026-12-04T02:02:51Z
 ---
 
 # CHIC_312 — Four-sided prism #312
@@ -57,13 +57,14 @@ updated: 2026-12-03T00:51:40Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | gamma: 047-049-013 &gt;&lt; |
-| Words | JA-\[010\]-RE, \[036\]-\[092\]-RE, KA-TA\*/TI\*-RE, \[076\]-RE |
-| Notes | Forms a ka-/ku- alternating pair with Malia Palace tablet CHIC_120 (073-049-013 = ku-ti\*-re). Ventris 1-slot crossword (p=1/48) singles out CH_049=ta -&gt; KH 41 KA-TA-RE alongside ZA 10b A-MI-TA. |
+| Words | JA-\[010\]-RE, \[036\]-\[092\]-RE, KA-TI\*-RE, \[076\]-RE |
+| Notes | Forms a ka-/ku- alternating pair with Malia Palace tablet CHIC_120 (073-049-013 = ku-ti\*-re). |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_RI_RE\|JA-RI\*-RE]] | `038-010-031` | Tier 1 (SPECULATIVE) | one who reveres the god (a status term on seals) |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/KA_TA_TI_RE\|KA-TA\*/TI\*-RE]] | `047-049-013` | Tier 1 (SPECULATIVE) | craftsman/guild title, DN Kothar, or Cretan TN Katara (Xida 4-sided prism CHIC_312; ka-/ku- minimal pair with CHIC_120 ku-ta\*/ti\*-re) |
 
 ## Source

@@ -77,7 +77,7 @@ di Mino; Rendsburg 2026; HALOT; SED II; CAD B; DULAT; Benz 1972; Minunno 2022; H
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/HT/HT/HT94b\|HT94b]] | Patne | PN, 'Viper' | CANDIDATE |
-| [[wiki/linear-a/inscriptions/HT/HT/HT122a\|HT122a]] | Patne | personal name, 'Viper' | CANDIDATE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT122a\|HT122a]] | Patne | Patne, 'Viper' (personal name) | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HTWa/HTWa1019\|HTWa1019]] | Patne | personal name, 'Viper' |  |
 
 ## Onomasticon

@@ -37,9 +37,9 @@
       "aegean": 8,
       "anatolian": 2,
       "egyptian": 11,
-      "hurrian": 38,
+      "hurrian": 37,
       "indo_european": 1,
-      "semitic": 315,
+      "semitic": 316,
       "sumerian": 1,
       "unknown": {
         "total": 8,
@@ -52,9 +52,9 @@
     },
     "by_family": {
       "Egyptian": 11,
-      "Hurro-Urartian": 38,
+      "Hurro-Urartian": 37,
       "Indo-European": 2,
-      "Semitic": 316,
+      "Semitic": 317,
       "Sumerian": 1,
       "unassigned": 16
     },
@@ -1760,7 +1760,7 @@
       "provenance": "manual",
       "bucket": "onomastic",
       "weak_cognates": [],
-      "note": "Ḫaru, the Nuzi name Ḫa-a-ru (NPN 55), beside TU-SU-PU₂ Tešub on HT 49a. Rival: the Eblaite name ha-ru₁₂ ḫayru 'excellent' (Pagan 1998, row 2259)."
+      "note": "Ḫaru, the Nuzi name Ḫa-a-ru (NPN 55), on HT 49a. Rival: the Eblaite name ha-ru₁₂ ḫayru 'excellent' (Pagan 1998, row 2259)."
     },
     {
       "token": "TA-I",
@@ -13783,14 +13783,14 @@
       "normalized": "tusupu2",
       "type": "personal_name",
       "type_confidence": "CANDIDATE",
-      "affiliation": "hurrian",
-      "language_family": "Hurro-Urartian",
-      "affiliation_confidence": "CANDIDATE",
+      "affiliation": "semitic",
+      "language_family": "Semitic",
+      "affiliation_confidence": "SPECULATIVE",
       "affiliation_evidence": "lexicon_reading",
       "contact_ref": null,
       "lexicon_ref": "TU-SU-PU₂",
-      "reading": "Tešub",
-      "meaning": "Teshub (Hurrian storm god theophoric PN)",
+      "reading": "Duššupu",
+      "meaning": "Sweet (personal name)",
       "frequency": 1,
       "attestations": [
         "HT49a"
@@ -16475,7 +16475,7 @@
       "provenance": "manual",
       "bucket": "onomastic",
       "weak_cognates": [],
-      "note": "ZA Zg 35, a bone or ivory rod: ]A-MI-JA-RU · SE-WA-AU-DE, the first sign cut by the break, printed ]ME, doubtful, in its first edition (Kopaka 1989, 9–11) and A by the drawing. ʿAmmī-yarūm 'My kinsman is exalted', as Amorite Yarīm-ʿAmmu and ʿAmmu-rāma (Gelb 1980, nos. 3436, 2154). See the lexicon entry."
+      "note": "ZA Zg 35, a bone or ivory rod: ]A-MI-JA-RU · SE-WA-AU-DE, the first sign cut by the break, printed ]ME, doubtful, in its first edition (Kopaka 1989, 9–11) and A by the drawing. ʿAmmī-yarūm 'My kinsman is exalted', as Amorite Yarīm-ʿAmmu and ʿAmmu-rāma (Gelb 1980, nos. 3436, 2154). The kinsman stands before a prefix verb in ʿAmmī-yištamar (nos. 742, 1895), the royal name ʿmṯtmr at Ugarit, once ʿmyḏtmr with the y written (KTU 6.23:2; DULAT 164). Rival: ]A the end of a lost word and MI-JA-RU miyāru 'purple dye', the ligature MI+JA+RU written out. See the lexicon entry."
     },
     {
       "token": "DA-I-PI-TA",

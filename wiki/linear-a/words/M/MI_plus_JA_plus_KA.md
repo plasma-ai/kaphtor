@@ -60,4 +60,10 @@ di Mino; Salgarella 2022; GlOS 1; DULAT; HALOT; Stieglitz 1994
 | [[wiki/linear-a/inscriptions/HT/HT/HT33\|HT33]] | Haghia Triada | Tablet | incomplete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT34\|HT34]] | Haghia Triada | Tablet | incomplete |
 
+## In translations
+
+| Document | Reading there | Gloss there | Confidence |
+|---|---|---|---|
+| [[wiki/linear-a/inscriptions/HT/HT/HT34\|HT34]] |  | purple dye of the KA kind, 'fermenting' | SPECULATIVE |
+
 <!-- END kaphtor:record -->

@@ -232,7 +232,7 @@
 <circle cx="374.3" cy="318.9" r="2.1" fill="#e8e4dc"/>
 <circle cx="407.7" cy="238.8" r="2.1" fill="#e8e4dc"/>
 <circle cx="437.3" cy="320.7" r="2.1" fill="#e8e4dc"/>
-<circle cx="359.9" cy="280.2" r="2.1" fill="#87bfab"/>
+<circle cx="359.9" cy="280.2" r="2.1" fill="#e8e4dc"/>
 <circle cx="444.6" cy="257.7" r="2.1" fill="#87bfab"/>
 <circle cx="397.2" cy="331.6" r="2.1" fill="#87bfab"/>
 <circle cx="382.1" cy="244.9" r="2.1" fill="#87bfab"/>
@@ -451,9 +451,9 @@
 <text x="780.4" y="231.4" fill="#ffffff" fill-opacity="0.92" stroke="#0f1012" stroke-width="3" stroke-opacity="0.85" paint-order="stroke" stroke-linejoin="round" font-size="15" font-weight="500" text-anchor="end">Petras <tspan fill-opacity="0.55">4</tspan></text>
 <text x="511.1" y="344.6" fill="#ffffff" fill-opacity="0.66" stroke="#0f1012" stroke-width="3" stroke-opacity="0.85" paint-order="stroke" stroke-linejoin="round" font-size="12.5" font-weight="400" text-anchor="start">Kophinas <tspan fill-opacity="0.55">3</tspan></text>
 <circle cx="30" cy="432" r="4" fill="#e8e4dc"/>
-<text x="40" y="436" fill="#ffffff" fill-opacity="0.8" font-size="13">Semitic 315</text>
+<text x="40" y="436" fill="#ffffff" fill-opacity="0.8" font-size="13">Semitic 316</text>
 <circle cx="134.3" cy="432" r="4" fill="#87bfab"/>
-<text x="144.3" y="436" fill="#ffffff" fill-opacity="0.8" font-size="13">Hurrian 38</text>
+<text x="144.3" y="436" fill="#ffffff" fill-opacity="0.8" font-size="13">Hurrian 37</text>
 <circle cx="231.3" cy="432" r="4" fill="#d69897"/>
 <text x="241.3" y="436" fill="#ffffff" fill-opacity="0.8" font-size="13">Egyptian 11</text>
 <circle cx="335.6" cy="432" r="4" fill="#89afd6"/>

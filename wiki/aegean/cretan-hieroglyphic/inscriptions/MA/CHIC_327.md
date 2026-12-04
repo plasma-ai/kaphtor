@@ -9,7 +9,7 @@ site: "Malia, Palais"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-04T02:02:51Z
 ---
 
 # CHIC_327 — Chamaizi vase #327
@@ -46,6 +46,12 @@ updated: 2026-11-30T18:47:11Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_041|CH_041]] (frame with diagonal), [[wiki/aegean/cretan-hieroglyphic/signs/CH_006|CH_006]] (toothed bar over forked legs), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement).
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/TA_041_006_TE_DA\|TA\*-&#91;041&#93;-&#91;006&#93;-TE\*/DA\*]] | `049-041-006-025` | Tier 0 (UNASSIGNED) | inter-site Protopalatial ceramic-vessel formula (Vases de Chamaizi at Malia Quartier Mu #316 & Gournia GO_Yb_001; commutes final sign with Malia Palace #327 049-041-006-057) |
 
 ## Significance
 

@@ -3,7 +3,7 @@ name: wiki/names/semitic
 title: "Semitic"
 desc: "Names read through a Semitic root or a name in a Semitic catalogue."
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:49:15Z
+updated: 2026-12-03T19:34:22Z
 ---
 
 # Semitic
@@ -19,11 +19,11 @@ updated: 2026-11-11T23:49:15Z
 <!-- BEGIN kaphtor:summary -->
 | Field | Value |
 |---|---|
-| Names | 315 |
-| Kinds | personal names 196, titles 50, divine names 30, place names 24, gentilics 11, place names or gentilics 4 |
-| Roots | 236 |
-| Sites | Haghia Triada 182, Zakros 42, Khania 17, Knossos 17, Palaikastro 11, Phaistos 11, Arkhanes 8, Syme 6, Malia 5, Petras 4, Crete 3, Thera 2, Kophinas 2, Iouktas 2, Tylissos 2, Platanos 2, Nerokurou 1, Milos 1, Skoteino Cave 1, Inatos 1, Kamilari 1, Lachish 1, Prassa 1, Gournia 1, Miletos 1, Pyrgos 1, Kophinas (?) 1, Poros Herakleiou 1, Mokhlos 1 |
-| Standing | SPECULATIVE 192, CANDIDATE 97, PROBABLE 23, CONFIRMED 3 |
+| Names | 316 |
+| Kinds | personal names 197, titles 50, divine names 30, place names 24, gentilics 11, place names or gentilics 4 |
+| Roots | 237 |
+| Sites | Haghia Triada 183, Zakros 42, Khania 17, Knossos 17, Palaikastro 11, Phaistos 11, Arkhanes 8, Syme 6, Malia 5, Petras 4, Crete 3, Thera 2, Kophinas 2, Iouktas 2, Tylissos 2, Platanos 2, Nerokurou 1, Milos 1, Skoteino Cave 1, Inatos 1, Kamilari 1, Lachish 1, Prassa 1, Gournia 1, Miletos 1, Pyrgos 1, Kophinas (?) 1, Poros Herakleiou 1, Mokhlos 1 |
+| Standing | SPECULATIVE 193, CANDIDATE 97, PROBABLE 23, CONFIRMED 3 |
 
 ## Roots that carry more than one name
 

@@ -9,7 +9,7 @@ site: "Pinakiano"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-03T00:51:40Z
+updated: 2026-12-04T02:02:51Z
 ---
 
 # CHIC_276 — Three-sided prism #276
@@ -64,6 +64,7 @@ updated: 2026-12-03T00:51:40Z
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/A_JA\|A-JA]] | `042-038` | Tier 2 (CANDIDATE) | ritual/votive invocation or divine epithet (peak-sanctuary & seal formula; matches Linear A SY Za 2 A-JA) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA_TI\|&#91;044&#93;-TA\*/TI\*]] | `044-049` | Tier 0 (UNASSIGNED) | class-universal institutional allotment/portion/share formula (46.4% of multi-face prisms, p=1.000 HARD vs SOFT); assessed at ~10% on all 4 bulk rows of Knossos bar CHIC_056 (258/2,623=9.84%, p=0.00030) |
 
 ## Apparatus
 

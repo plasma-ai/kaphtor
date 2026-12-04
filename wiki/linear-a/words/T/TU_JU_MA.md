@@ -65,7 +65,7 @@ di Mino; HALOT; Kinlaw 1967; Watson 2016
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT117a\|HT117a]] | Tuʿluma | personal name, 'hidden one' | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT117a\|HT117a]] | Tuʿluma | personal name, 'Hidden one' | SPECULATIVE |
 
 ## Onomasticon
 

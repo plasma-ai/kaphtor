@@ -3,7 +3,7 @@ name: wiki/names
 title: "Linear A Names"
 desc: "The names of the Linear A tablets (people, places, gods, titles, peoples), filed by language layer, with the roots beneath them."
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:49:15Z
+updated: 2026-12-03T19:34:22Z
 ---
 
 # Linear A Names
@@ -35,8 +35,8 @@ The tablets of Minoan Crete carry 384 names: 257 personal names, 29 place names,
 
 | Layer | Names | Roots | Chief sites |
 |---|---|---|---|
-| [[wiki/names/semitic/_index\|Semitic]] | 315 | 236 | Haghia Triada 182, Zakros 42, Khania 17 |
-| [[wiki/names/hurrian/_index\|Hurrian]] | 38 | 1 | Haghia Triada 23, Khania 5, Palaikastro 4 |
+| [[wiki/names/semitic/_index\|Semitic]] | 316 | 237 | Haghia Triada 183, Zakros 42, Khania 17 |
+| [[wiki/names/hurrian/_index\|Hurrian]] | 37 | 1 | Haghia Triada 22, Khania 5, Palaikastro 4 |
 | [[wiki/names/egyptian/_index\|Egyptian]] | 11 | 5 | Haghia Triada 7, Zakros 4, Troullos 1 |
 | [[wiki/names/aegean/_index\|Aegean]] | 8 | 2 | Haghia Triada 6, Khania 1, Zakros 1 |
 | [[wiki/names/anatolian/_index\|Anatolian]] | 2 | 1 | Papourou 1, Haghia Triada 1 |
@@ -46,7 +46,7 @@ The tablets of Minoan Crete carry 384 names: 257 personal names, 29 place names,
 
 | Kind | Names | Layers |
 |---|---|---|
-| [[wiki/names/guide/kinds/people\|People]] | 257 | Semitic 196, Hurrian 37, Egyptian 9, Unread 8, Aegean 4, Anatolian 2, Indo-European 1 |
+| [[wiki/names/guide/kinds/people\|People]] | 257 | Semitic 197, Hurrian 36, Egyptian 9, Unread 8, Aegean 4, Anatolian 2, Indo-European 1 |
 | [[wiki/names/guide/kinds/places\|Places]] | 29 | Semitic 24, Aegean 4, Egyptian 1 |
 | [[wiki/names/guide/kinds/gods\|Gods]] | 32 | Semitic 30, Sumerian 1, Egyptian 1 |
 | [[wiki/names/guide/kinds/titles\|Titles]] | 51 | Semitic 50, Hurrian 1 |

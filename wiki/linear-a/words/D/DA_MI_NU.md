@@ -60,6 +60,12 @@ di Mino; DULAT; Fischer 2002
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/HT/HT/HT117a\|HT117a]] | Haghia Triada | Tablet | complete |
 
+## In translations
+
+| Document | Reading there | Gloss there | Confidence |
+|---|---|---|---|
+| [[wiki/linear-a/inscriptions/HT/HT/HT117a\|HT117a]] | Ḏā-Mīnu | personal name, 'He of the Portion' | SPECULATIVE |
+
 ## Onomasticon
 
 | Field | Value |

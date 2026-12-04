@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-HT 122a, after KU-RO 31: KU-DA 1, the one man that brings the two faces to PO-TO-KU-RO 97 (HT 122b; 31 + 65 + 1), a name added below the total. Amorite GUʾUD-A, written GU-U₂-DA (Gelb 1980, no. 1791), sign for sign with the glottal stop unwritten; KU writes gu. Sanmartín files gu-ú-da under gudd, gūd 'luck; DN' (GlOS 1, 175). 'Luck' is a man's name at Hatra, gdʾ, gdy and gdw, short forms of a Gad name, and in Neo-Assyrian Gaddâ, ᵐga-da-a (Marcato 2018, 46). Rivals: Kutta, Ku-ut-ta, a name NPN marks H.? (NPN 231); qāʾid 'chief' (#51; Sabaic qwd, Beeston 1982, 110). One witness.
+HT 122a, after KU-RO 31: KU-DA 1, the one man that brings the two faces to PO-TO-KU-RO 97 (HT 122b; 31 + 65 + 1), a name added below the total. With the KU-RO 65 of face b it makes 66, the KU-RO of HT 85a, a match Montecchi notes without deciding whether it is chance (2010, 22). Amorite GUʾUD-A, written GU-U₂-DA (Gelb 1980, no. 1791), sign for sign with the glottal stop unwritten; KU writes gu. Sanmartín files gu-ú-da under gudd, gūd 'luck; DN' (GlOS 1, 175). 'Luck' is a man's name at Hatra, gdʾ, gdy and gdw, short forms of a Gad name, and in Neo-Assyrian Gaddâ, ᵐga-da-a (Marcato 2018, 46). Rivals: Kutta, Ku-ut-ta, a name NPN marks H.? (NPN 231); qāʾid 'chief' (#51; Sabaic qwd, Beeston 1982, 110). One witness.
 
 ### Cognates
 
@@ -53,7 +53,7 @@ HT 122a, after KU-RO 31: KU-DA 1, the one man that brings the two faces to PO-TO
 
 ### Source
 
-di Mino; Gelb 1980; NPN; GlOS 1; Marcato 2018
+di Mino; Gelb 1980; NPN; GlOS 1; Marcato 2018; Montecchi 2010
 
 ## Attestations
 
@@ -65,7 +65,7 @@ di Mino; Gelb 1980; NPN; GlOS 1; Marcato 2018
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT122a\|HT122a]] | Gūda | personal name, 1, added below the total and counted in PO-TO-KU-RO 97 (HT122b); Amorite Guʾuda (Gelb 1980, no. 1791); rivals Kutta, qāʾid 'chief' | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT122a\|HT122a]] | Gūda | Gūda, 'Luck' (personal name), entered after the total | SPECULATIVE |
 
 ## Onomasticon
 

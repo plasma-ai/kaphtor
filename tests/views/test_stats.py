@@ -108,7 +108,10 @@ def test_the_counts_hold_every_key_of_schema_1_with_the_data_s_values(data):
                     reason="the Linear A data or the root database is not in this checkout")
 def test_the_live_counts_agree_with_the_readme_badges_own_computation():
     flat = stats().flatten(stats().compute(LINEAR_A_DATA))
-    assert {badge: flat[key] for badge, key in BADGE_KEYS.items()} == computed()
+    readme = computed()
+    # The README also has badges that stats.json does not carry (CH lexicon); tests/test_readme_counts.py checks those.
+    assert set(BADGE_KEYS) <= set(readme)
+    assert {badge: flat[key] for badge, key in BADGE_KEYS.items()} == {badge: readme[badge] for badge in BADGE_KEYS}
 
 
 def test_a_confidence_outside_the_four_tiers_is_refused(tmp_path):

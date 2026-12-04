@@ -5,7 +5,7 @@ desc: "The personal names, across every layer."
 tags: ["names", "kind"]
 kind: "ledger"
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-02T11:54:09Z
+updated: 2026-12-03T19:34:22Z
 ---
 
 # People
@@ -247,7 +247,7 @@ updated: 2026-12-02T11:54:09Z
 | [[wiki/names/hurrian/names/TU_NU\|TU-NU]] | Tunu | Tunu (Hurrian personal name, owner's name on a double axe) | [[wiki/names/hurrian/_index\|Hurrian]] | 1 |
 | [[wiki/names/semitic/names/TU_QE_NU\|TU-QE-NU]] | Tuqnu | personal name: tuqnu 'good order, safety'; the flute-player of ZU-JU-PU₂ | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/TU_RU_NU_SE_ME\|TU-RU-NU-SE-ME]] | Ṯ̣ūr-nušme | personal name, 'Rock of the people' | [[wiki/names/semitic/_index\|Semitic]] | 1 |
-| [[wiki/names/hurrian/names/TU_SU_PU2\|TU-SU-PU₂]] | Tešub | Teshub (Hurrian storm god theophoric PN) | [[wiki/names/hurrian/_index\|Hurrian]] | 1 |
+| [[wiki/names/semitic/names/TU_SU_PU2\|TU-SU-PU₂]] | Duššupu | Sweet (personal name) | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/U_DE_ZA\|U-DE-ZA]] | Ḥudeṯ | personal name, 'New Moon'; Ḥudeṯ of ʾArāyu on HT 122b | [[wiki/names/semitic/_index\|Semitic]] | 2 |
 | [[wiki/names/semitic/names/U_MI_NA_SI\|U-MI-NA-SI]] | Ummī-naśiʾ | My mother is chief/exalted (sentence name) | [[wiki/names/semitic/_index\|Semitic]] | 2 |
 | [[wiki/names/semitic/names/U_QE_TI\|U-QE-TI]] | wōqedt | the burning one (f.); name or epithet | [[wiki/names/semitic/_index\|Semitic]] | 1 |

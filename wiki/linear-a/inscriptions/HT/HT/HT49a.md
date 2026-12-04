@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "incomplete"
 words: ["*312", "A-RU", "KU-PA₃-NU", "TA-NA-TI", "TU", "TU-SU-PU₂"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-03T19:34:22Z
 ---
 
 # HT49a
@@ -92,7 +92,7 @@ Unicode (Linear A block):
 
 **SPECULATIVE**, incomplete (status: incomplete).
 
-> \[…\]-RA₂-DU\[…\]; \[…\]Tanāti 1; \[…\]RI 1; SU-KI \[…\] 1; TI-DU-NI 1\[…\]; \[…\]SI-RA 1; Ḫaru 1; \*370 1; the daughter (\*312) 1; Kubānu 1; Tešub 1; KI 1 — \[…\] 5; cattle 4; KI 1 \[…\]
+> \[…\]-RA₂-DU\[…\]; \[…\]Tanāti 1; \[…\]RI 1; SU-KI \[…\] 1; TI-DU-NI 1\[…\]; \[…\]SI-RA 1; Ḫaru 1; \*370 1; the daughter (\*312) 1; Kubānu 1; Duššupu 1; KI 1 — \[…\] 5; cattle 4; KI 1 \[…\]
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
@@ -106,7 +106,7 @@ Unicode (Linear A block):
 | [[wiki/linear-a/words/star/star370\|\*370]] |  | sign with 1 |  |  |
 | [[wiki/linear-a/words/star/star312\|\*312]] | bitt(u) | the daughter (the sign BI, short for bitt), 1 | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/K/KU_PA3_NU\|KU-PA₃-NU]] | Kubānu | devotee of Kubaba, personal name or title, 1 | PROBABLE | PROBABLE (lexicon) |
-| [[wiki/linear-a/words/T/TU_SU_PU2\|TU-SU-PU₂]] | Tešub | Teshub (Hurrian theophoric personal name), 1; rival tōṯabu 'resident, sojourner' | CANDIDATE | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/T/TU_SU_PU2\|TU-SU-PU₂]] | Duššupu | Duššupu 'Sweet' (personal name), 1 | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/K/KI\|KI]] |  | single sign with 1 |  | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/T/TU\|TU]] | ṯawr | cattle (logographic abbreviation), 4 | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/K/KI\|KI]] |  | single sign with 1 |  | CANDIDATE (lexicon) |

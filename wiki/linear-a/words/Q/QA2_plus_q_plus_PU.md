@@ -77,5 +77,6 @@ di Mino; GORILA V; Schoep 2002; HALOT; CAD Q
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/HT/HT/HT23a\|HT23a]] |  | qab of PU (QA in the \*402 cup, A 510) | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT23b\|HT23b]] |  | qab of PU (A 510?) |  |
+| [[wiki/linear-a/inscriptions/HT/HT/HT34\|HT34]] |  | a qab of PU (the measuring cup with its commodity) | CANDIDATE |
 
 <!-- END kaphtor:record -->

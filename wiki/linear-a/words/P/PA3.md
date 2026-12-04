@@ -68,6 +68,7 @@ di Mino; GORILA I; Tropper 2000; Krahmalkov 2000; Huehnergard 2012; Killen 2024;
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/HT/HT/HT9b\|HT9b]] |  | transaction sign, divider-bounded |  |
+| [[wiki/linear-a/inscriptions/HT/HT/HT34\|HT34]] |  | delivered (transaction sign) | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT103\|HT103]] | bi= | in, with, by (proclitic b-); rival bād(i) 'in the charge of' | CANDIDATE |
 
 <!-- END kaphtor:record -->

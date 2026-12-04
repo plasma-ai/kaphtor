@@ -88,12 +88,12 @@ di Mino; Schoep 2002; Schrijver 2014; Uchitel 2016b; HALOT; Hoch 1994; CAD K; DN
 | [[wiki/linear-a/inscriptions/HT/HT/HT1\|HT1]] | kilʾu | owed / outstanding balance (deficit) | CONFIRMED |
 | [[wiki/linear-a/inscriptions/HT/HT/HT15\|HT15]] | kilʾu | owed / outstanding balance (deficit): 400 | CONFIRMED |
 | [[wiki/linear-a/inscriptions/HT/HT/HT30\|HT30]] | kilʾu | owed, outstanding balance (deficit)—transaction term heading deficit sections | CONFIRMED |
-| [[wiki/linear-a/inscriptions/HT/HT/HT34\|HT34]] | kilʾu | owed, outstanding balance (deficit)—transaction term heading deficit sections | CONFIRMED |
+| [[wiki/linear-a/inscriptions/HT/HT/HT34\|HT34]] | kilʾu | owed, outstanding | CONFIRMED |
 | [[wiki/linear-a/inscriptions/HT/HT/HT37\|HT37]] | kilʾu | owed | CONFIRMED |
 | [[wiki/linear-a/inscriptions/HT/HT/HT88\|HT88]] | kilʾu | owed / outstanding balance (deficit) | CONFIRMED |
 | [[wiki/linear-a/inscriptions/HT/HT/HT93b\|HT93b]] | kilʾu | owed, outstanding | CONFIRMED |
 | [[wiki/linear-a/inscriptions/HT/HT/HT94b\|HT94b]] | kilʾu | owed (transaction header) | CONFIRMED |
-| [[wiki/linear-a/inscriptions/HT/HT/HT117a\|HT117a]] | kilʾu | owed / outstanding balance (deficit) | CONFIRMED |
+| [[wiki/linear-a/inscriptions/HT/HT/HT117a\|HT117a]] | kilʾu | owed, outstanding (heading) | CONFIRMED |
 | [[wiki/linear-a/inscriptions/HT/HT/HT123_plus_124a\|HT123+124a]] | kilʾu | owed, outstanding balance | CONFIRMED |
 | [[wiki/linear-a/inscriptions/HT/HT/HT123_plus_124b\|HT123+124b]] | kilʾu | owed, outstanding balance | CONFIRMED |
 

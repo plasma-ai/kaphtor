@@ -16,7 +16,7 @@ updated: 2026-12-01T18:28:40Z
 
 [[data/linear-a/corpus.json|corpus.json]]: The inscriptions, one record per inscription or face; datasheet `corpus.md`; CC BY-NC-SA 4.0 and CC BY 4.0.
 
-[[data/linear-a/cretan-hieroglyphic/_index|cretan-hieroglyphic/]]: Cretan Hieroglyphic reference layer: 129 CHIC signs (G-series PUA map, no .ttf), 387 inscriptions, 47 sign-value proposals (36 active across PROBABLE/CANDIDATE/SPECULATIVE), 30-entry word-level lexicon, 19 tiered translations, 40 CH–LA links, 96 syllabogram Semitic/Egyptian words, 56 Phaistos–Cretan–Egyptian picture bridges, FMV 2021 (98 signs), and 29 INSCRIBE 3D links; CC BY 4.0.
+[[data/linear-a/cretan-hieroglyphic/_index|cretan-hieroglyphic/]]: Cretan Hieroglyphic reference layer: 129 CHIC signs (G-series PUA map, no .ttf), 387 inscriptions, 48 sign-value proposals (38 active across PROBABLE/CANDIDATE/SPECULATIVE), 58-entry word-level lexicon, 27 tiered translations, 40 CH–LA links, 96 syllabogram Semitic/Egyptian words, 56 Phaistos–Cretan–Egyptian picture bridges, FMV 2021 (98 signs), and 29 INSCRIBE 3D links; CC BY 4.0.
 
 [[data/linear-a/egyptian_roots.json|egyptian_roots.json]]: The Egyptian root keys of the competitor null, with forms and citations; datasheet `rival-roots.md`; CC BY-SA 4.0.
 

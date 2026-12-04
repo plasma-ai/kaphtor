@@ -9,7 +9,7 @@ site: "Malia"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-03T00:51:40Z
+updated: 2026-12-04T02:02:51Z
 ---
 
 # CHIC_072 — Medallion #072
@@ -48,6 +48,15 @@ updated: 2026-12-03T00:51:40Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_011|CH_011]] (frontal horned head), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_029|CH_029]] (branching fern / palm frond).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | alpha: 011-038-029 |
+| Words | I\*-JA-TE\* |
+| Notes | Direct Malia Quartier Mu &lt;-&gt; Phaistos Linear A exact 3-syllable word bridge. |
 
 ## Lexicon entries attested
 

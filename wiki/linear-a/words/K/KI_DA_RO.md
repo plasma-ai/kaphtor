@@ -66,7 +66,7 @@ di Mino; DMic I; Davis 2026b
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT117a\|HT117a]] | Qidaru | Qidaru (personal name, 'Dark') | PROBABLE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT117a\|HT117a]] | Qidaru | personal name, 'Dark' | PROBABLE |
 
 ## Onomasticon
 

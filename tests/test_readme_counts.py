@@ -29,6 +29,9 @@ def computed() -> dict[str, int]:
     m = model.load(LINEAR_A_DATA)
     complete, _ = counts.translation_counts({k: t["raw"] for k, t in m.translations.items()})
     roots = json.loads((SEMITIC_ROOTS_DATA / "semitic_roots.json").read_text(encoding="utf-8"))["roots"]
+    ch_lexicon = json.loads(
+        (LINEAR_A_DATA / "cretan-hieroglyphic" / "cretan_hieroglyphic_lexicon.json").read_text(encoding="utf-8")
+    )["entries"]
     return {
         "corpus": len(m.corpus),
         "translations": complete,
@@ -36,6 +39,7 @@ def computed() -> dict[str, int]:
         "names": len(m.onomasticon),
         "Semitic roots": len(roots),
         "sign values": counts.sign_value_counts(m.sign_values["resolution_summary"])["total"],
+        "CH lexicon": len(ch_lexicon),
     }
 
 

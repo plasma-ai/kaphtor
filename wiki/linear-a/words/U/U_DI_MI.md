@@ -66,7 +66,7 @@ di Mino; DULAT; HALOT; Huehnergard 2008; Watson 2001; RGTC 12/2
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT117a\|HT117a]] | ʾUdmī | the Udumite, a man of Udum (King Pabil's city in the Kirta epic) | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT117a\|HT117a]] | ʾUdmī | the Udumite (origin label) | SPECULATIVE |
 
 ## Onomasticon
 

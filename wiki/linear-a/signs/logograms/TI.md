@@ -10,7 +10,7 @@ sign_number: "AB37"
 status: "proposed"
 value: "figs (abbreviation of tiʔin)"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-03T19:34:22Z
 ---
 
 # TI
@@ -61,6 +61,7 @@ Dual-function sign: syllabogram /ti/ (AB37) + logogram TIʔIN when standalone wi
 | [[wiki/linear-a/words/J/JA_DU_RA_TI\|JA-DU-RA-TI]] | Yadurati | CANDIDATE |
 | [[wiki/linear-a/words/J/JA_KU_TI\|JA-KU-TI]] | Yaqūti | SPECULATIVE |
 | [[wiki/linear-a/words/J/JA_MA_U_TI\|JA-MA-U-TI]] | Yamwuti | SPECULATIVE |
+| [[wiki/linear-a/words/J/JA_TI_star321_broken_end\|JA-TI-\*321&#91;]] | yā Tiṯub\[a\] | SPECULATIVE |
 | [[wiki/linear-a/words/K/KA_NA_NI_TI\|KA-NA-NI-TI]] | kanaʿanītī | CANDIDATE |
 | [[wiki/linear-a/words/K/KA_NA_TI\|KA-NA-TI]] | kanasti | SPECULATIVE |
 | [[wiki/linear-a/words/K/KA_NU_TI\|KA-NU-TI]] | Ganuti | SPECULATIVE |

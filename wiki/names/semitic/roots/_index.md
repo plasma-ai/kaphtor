@@ -3,7 +3,7 @@ name: wiki/names/semitic/roots
 title: "Semitic roots"
 desc: "The roots under the Semitic names, each with the names it carries."
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-24T16:33:49Z
+updated: 2026-12-03T19:34:22Z
 ---
 
 # Semitic roots
@@ -121,6 +121,8 @@ updated: 2026-11-24T16:33:49Z
 [[wiki/names/semitic/roots/d-r-d-ayin|d-r-d-ayin]]: 1 name: DA-RI-DA.
 
 [[wiki/names/semitic/roots/d-r-r|d-r-r]]: 1 name: MI-RU-TA-RA-RE.
+
+[[wiki/names/semitic/roots/d-sh-p|d-sh-p]]: 1 name: TU-SU-PU₂.
 
 [[wiki/names/semitic/roots/d-th-r|d-th-r]]: 3 names: DA-SE-RA-TE, DA-TA-RA, DA-TA-RE.
 

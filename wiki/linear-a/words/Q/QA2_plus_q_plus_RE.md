@@ -75,5 +75,6 @@ di Mino; GORILA V; Schoep 2002; HALOT; CAD Q
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/HT/HT/HT23a\|HT23a]] |  | qab of RE (QA in the \*402 cup, A 508) | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT23b\|HT23b]] |  | qab of RE (A 508) |  |
+| [[wiki/linear-a/inscriptions/HT/HT/HT34\|HT34]] |  | a qab of RE (the measuring cup with its commodity) | CANDIDATE |
 
 <!-- END kaphtor:record -->

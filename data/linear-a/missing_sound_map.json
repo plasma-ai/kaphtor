@@ -787,10 +787,11 @@
       "description": "/bi/ CV slot: PA/PA₃ prove the script splits p/b in the a-row; no i-row sign carries the voiced labial. Sister gap of voiced_labial_bu.",
       "priority": "MEDIUM",
       "candidate_signs": [
+        "AB22",
         "*312",
         "*333"
       ],
-      "candidate_note": "*333 = BI (speculative): renders bīdi Našūka / bīdi Sūka (Ugaritic bd custody formula) on the HTWc3009/3010 roundel pair and biśāmu 'balsam' (√b-ś-m, pre-Canaanite-shift bōśem) on MOZf1. PI-DI unattested corpus-wide (no collision).",
+      "candidate_note": "*333 = BI (speculative): renders bīdi Našūka / bīdi Sūka (Ugaritic bd custody formula) on the HTWc3009/3010 roundel pair and biśāmu 'balsam' (√b-ś-m, pre-Canaanite-shift bōśem) on MOZf1. PI-DI unattested corpus-wide (no collision). AB22 (CAP, the goat logogram) is the candidate with proof outside Linear A: Linear B *22 writes /bi ~ ᵐbi/ (Melena) in ko-du-*22-je on nine Thebes Fq tablets and stands before j at Knossos (*22-ja-ro, *22-je-mi, -*22-jo). In Linear A SigLA tags 10 of its 11 positions logogram; its one syllabic use is ZU-*22F-DI, the heading of HT 101, which /bi/ reads ZU-BI-DI. One word sets no Linear A value, so none is assigned, and *333 may write the same syllable.",
       "status": "OPEN"
     }
   ],

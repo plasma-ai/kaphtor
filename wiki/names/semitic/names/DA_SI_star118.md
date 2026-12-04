@@ -36,7 +36,7 @@ updated: 2026-11-11T23:39:03Z
 
 ## Note
 
-HT 13 DA-SI-\*118 19 (wine list, beside KU-ZU-NI 18); HT 85a 24 (men, under A-DU · \*307+\*307, beside KU-ZU-NI 5); HT 122a 2 (men); HT 99b 2. Three scribes count it as a unit. HT 85a and HT 122 are one hand's pair from one room, listing the same units (Montecchi 2010, 22). ḏā 'those of', as in DA-NA-SI Ḏā-Naśiʾ, + ši-ṭa, Heb. šiṭṭâ 'acacia' (HALOT 1473), from \*šint-, the n unwritten or assimilated. \*118 = ṭa: s-t and s-d give no acacia. Weak point: \*118 = ṭa is a proposed value. Four attestations.
+HT 13 DA-SI-\*118 19 (wine list, beside KU-ZU-NI 18); HT 85a 24 (men, under A-DU · \*307+\*307, beside KU-ZU-NI 5); HT 122a 2 (men); HT 99b 2. Three scribes count it as a unit. HT 85a and HT 122 are one hand's pair from one room, listing the same units (Montecchi 2010, 22). ḏā 'those of', as in DA-NA-SI Ḏā-Naśiʾ, + ši-ṭa, Heb. šiṭṭâ 'acacia' (HALOT 1473), from \*šint-, the n unwritten or assimilated. \*118 = ṭa: s-t and s-d give no acacia. Weak point: \*118 = ṭa is a proposed value; Montecchi writes the word da-si-dwo (2010, 22). Four attestations.
 
 ## As a name
 

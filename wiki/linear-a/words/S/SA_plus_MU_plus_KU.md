@@ -66,6 +66,6 @@ Peruzzi 1958; di Mino; GlOS 2; DULAT; HALOT; Davies 1991
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT34\|HT34]] | ṣammūqu | raisins (a commodity ligature spelling the word) | CANDIDATE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT34\|HT34]] | ṣammūqu | raisins | CANDIDATE |
 
 <!-- END kaphtor:record -->

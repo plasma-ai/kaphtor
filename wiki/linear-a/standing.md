@@ -5,7 +5,7 @@ desc: "Every reading in the lexicon, by confidence tier, with its score."
 tags: ["linear-a", "ledger"]
 kind: "ledger"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-02T15:15:56Z
+updated: 2026-12-03T19:34:22Z
 ---
 
 # Standing
@@ -107,7 +107,7 @@ Every number on this page is computed from the data files.
 | [[wiki/linear-a/words/P/PA3_NI_NA\|PA₃-NI-NA]] | banīna | our builder | 0.70 |
 | [[wiki/linear-a/words/P/PO_TO_KU_RO\|PO-TO-KU-RO]] | pūt kull | grand total (lit. 'the full extent of the total') | 0.70 |
 | [[wiki/linear-a/words/Q/QA_star118_RA_RE\|QA-\*118-RA-RE]] | qaṭara(re) | incense, incense-offering (Semitic cultic term) | 0.70 |
-| [[wiki/linear-a/words/Q/QA_star310_I\|QA-\*310-I]] | qaynī | smith or cultic administrator; occupational title | 0.70 |
+| [[wiki/linear-a/words/Q/QA_star310_I\|QA-\*310-I]] | qaynī | smith (occupational title) | 0.70 |
 | [[wiki/linear-a/words/Q/QA_PA3\|QA-PA₃]] | qab | qab, measuring cup (vessel term on the HT 31 inventory) and the capacity measure it holds | 0.65 |
 | [[wiki/linear-a/words/Q/QI_TI_RI\|QI-TI-RI]] | qiṭrī | my incense (ritual term) | 0.70 |
 | [[wiki/linear-a/words/R/RO\|RO]] | rōš | principal, primary, capital (quality/grade marker on sealed goods and commodity allocations) | 0.70 |
@@ -132,7 +132,7 @@ Every number on this page is computed from the data files.
 
 ## CANDIDATE
 
-279 entries.
+278 entries.
 
 | Word | Reading | Meaning | Score |
 |---|---|---|---|
@@ -206,7 +206,7 @@ Every number on this page is computed from the data files.
 | [[wiki/linear-a/words/C/CAP\|CAP]] | (logogram) | goat (livestock logogram) | 0.40 |
 | [[wiki/linear-a/words/D/DA_DU_MA_TA\|DA-DU-MA-TA]] | dadmatu | settlement(s), district (heading of a grain list) | 0.50 |
 | [[wiki/linear-a/words/D/DA_I\|DA-I]] | dayu | good, sufficient—commodity quality designation on oil/fat allocation tablets | 0.35 |
-| [[wiki/linear-a/words/D/DA_JU_TE\|DA-JU-TE]] | dalut | door, doorway | 0.50 |
+| [[wiki/linear-a/words/D/DA_JU_TE\|DA-JU-TE]] | dalut | writing tablet, the document naming itself in its heading | 0.50 |
 | [[wiki/linear-a/words/D/DA_KA\|DA-KA]] | dāgā | fish (collective, as a foodstuff) | 0.50 |
 | [[wiki/linear-a/words/D/DA_KU_SE_NE_TI\|DA-KU-SE-NE-TI]] | Takušenni-ti | the Hurrian name Takušenni with TI: a partner's share of 45½ | 0.40 |
 | [[wiki/linear-a/words/D/DA_MA_TE\|DA-MA-TE]] | damat | the Tower; the unprefixed base of I-DA-MA-TE | 0.60 |
@@ -298,7 +298,7 @@ Every number on this page is computed from the data files.
 | [[wiki/linear-a/words/M/MA_TI_TI\|MA-TI-TI]] | mattitt(u) | gift | 0.50 |
 | [[wiki/linear-a/words/M/ME_ZA\|ME-ZA]] | massu | corvée gang, labour gang (personnel term); the word of MA-ZA | 0.40 |
 | [[wiki/linear-a/words/M/MI_plus_JA_plus_RU\|MI+JA+RU]] | miyāru | purple dye, the murex dye liquor (a commodity ligature spelling the word) | 0.40 |
-| [[wiki/linear-a/words/M/MI_DA_RU_RA\|MI-DA-RU-RA]] | midrara | dust, ashes, dry earth (second accusative after √k-s-y 'cover') | 0.50 |
+| [[wiki/linear-a/words/M/MI_DA_RU_RA\|MI-DA-RU-RA]] | midrara | dust, dry earth (second accusative after √k-s-y 'cover') | 0.50 |
 | [[wiki/linear-a/words/M/MI_JA\|MI-JA]] | mayya | water | 0.50 |
 | [[wiki/linear-a/words/M/MI_TA\|MI-TA]] | mitta | personal name (Mitanni Indo-Aryan type) | 0.50 |
 | [[wiki/linear-a/words/M/MU\|MU]] | mūru | head of cattle (livestock logogram, the ox sign without the mark of sex) | 0.45 |
@@ -393,7 +393,6 @@ Every number on this page is computed from the data files.
 | [[wiki/linear-a/words/T/TU_ME_I\|TU-ME-I]] | tummī | my wholeness, my completeness (noun \*tumm- + 1cs -ī) | 0.50 |
 | [[wiki/linear-a/words/T/TU_PI_TA\|TU-PI-TA]] | ṯūpiṭa | judge (title) | 0.50 |
 | [[wiki/linear-a/words/T/TU_QE_NU\|TU-QE-NU]] | Tuqnu | personal name: tuqnu 'good order, safety'; the flute-player of ZU-JU-PU₂ | 0.45 |
-| [[wiki/linear-a/words/T/TU_SU_PU2\|TU-SU-PU₂]] | Tešub | Teshub (Hurrian storm god theophoric PN) | 0.45 |
 | [[wiki/linear-a/words/U/U\|U]] | u | and (conjunction) | 0.50 |
 | [[wiki/linear-a/words/U/U_star325_ZA\|U-\*325-ZA]] | ʾubūs(a) | the stall, storehouse | 0.40 |
 | [[wiki/linear-a/words/U/U_DE_ZA\|U-DE-ZA]] | Ḥudeṯ | personal name, 'New Moon'; Ḥudeṯ of ʾArāyu on HT 122b | 0.45 |
@@ -418,7 +417,7 @@ Every number on this page is computed from the data files.
 
 ## SPECULATIVE
 
-359 entries.
+361 entries.
 
 | Word | Reading | Meaning | Score |
 |---|---|---|---|
@@ -551,6 +550,7 @@ Every number on this page is computed from the data files.
 | [[wiki/linear-a/words/J/JA_RA\|JA-RA]] | Yaraḫ | Moon (personal name, after the moon god) | 0.30 |
 | [[wiki/linear-a/words/J/JA_RE_MI\|JA-RE-MI]] | Yarīm | personal name, '(DN) is exalted' (Amorite type) | 0.30 |
 | [[wiki/linear-a/words/J/JA_SA_JA\|JA-SA-JA]] | Yašʿaya | personal name '(DN) has helped', hypocoristic | 0.25 |
+| [[wiki/linear-a/words/J/JA_TI_star321_broken_end\|JA-TI-\*321&#91;]] | yā Tiṯub\[a\] | O Teššub! (vocative yā + the Hurrian storm god), restored JA-TI-ZU-\[PA\] | 0.25 |
 | [[wiki/linear-a/words/J/JA_WA_PI\|JA-WA-PI]] | Yawpiʿ | Yawpiʿ 'He has shone forth' (personal name) | 0.30 |
 | [[wiki/linear-a/words/K/KA_star305\|KA-\*305]] | ka-ḏā | thus, likewise (ditto heading) | 0.30 |
 | [[wiki/linear-a/words/K/KA_I_RO\|KA-I-RO]] | kāʾil | Measurer (professional-title PN), of grain | 0.25 |
@@ -757,6 +757,7 @@ Every number on this page is computed from the data files.
 | [[wiki/linear-a/words/T/TU_PA_DI_DA\|TU-PA-DI-DA]] | ṭūb-dida | the best of beer (compound; ṭūb 'the best of' + dida 'beer extract') | 0.30 |
 | [[wiki/linear-a/words/T/TU_RU_NU_SE_ME\|TU-RU-NU-SE-ME]] | Ṯ̣ūr-nušme | personal name, 'Rock of the people' | 0.20 |
 | [[wiki/linear-a/words/T/TU_RU_SA\|TU-RU-SA]] | Tursa | Shield, a god invoked as 'the One of Mount Ida'; the name Tursha | 0.30 |
+| [[wiki/linear-a/words/T/TU_SU_PU2\|TU-SU-PU₂]] | Duššupu | Sweet (personal name) | 0.30 |
 | [[wiki/linear-a/words/U/U_star34_SI\|U-\*34-SI]] | u-qīš | and the gift (heading over oil and grain amounts) | 0.25 |
 | [[wiki/linear-a/words/U/U_star49\|U-\*49]] | ʾummi | mother | 0.30 |
 | [[wiki/linear-a/words/U/U_DI_MI\|U-DI-MI]] | ʾUdmī | the Udumite—man of Udum (King Pabil's city in the Kirta epic), 'red (land)' | 0.30 |

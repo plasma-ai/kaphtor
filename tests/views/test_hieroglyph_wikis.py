@@ -30,7 +30,7 @@ def test_cretan_hieroglyphic_pages_counts_and_crosslinks() -> None:
     lex_pages = [p for p in pages if p.startswith("wiki/aegean/cretan-hieroglyphic/lexicon/")]
     assert len(sign_pages) == 129
     assert len(inscr_pages) == 387
-    assert len(lex_pages) == 30
+    assert len(lex_pages) == 58
     assert {
         "wiki/aegean/cretan-hieroglyphic/sign_index",
         "wiki/aegean/cretan-hieroglyphic/by_site",

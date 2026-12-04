@@ -95,7 +95,7 @@ di Mino; Montecchi 2008; Schoep 2002; CAD Š/2; HALOT; Gelb 1980; Ziegler 1999; 
 | [[wiki/linear-a/inscriptions/HT/HT/HT30\|HT30]] | šarra | queen/princess | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT32\|HT32]] | šarra | queen/princess | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT33\|HT33]] | šarra | queen/princess | CANDIDATE |
-| [[wiki/linear-a/inscriptions/HT/HT/HT34\|HT34]] | šarra | queen/princess | CANDIDATE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT34\|HT34]] | šarra | the queen, her establishment (section heading) | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT90\|HT90]] | šarra | queen/princess or royal establishment |  |
 | [[wiki/linear-a/inscriptions/HT/HT/HT93a\|HT93a]] | šarra | queen/princess or royal establishment | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT94a\|HT94a]] | šarra | queen / royal establishment | CANDIDATE |

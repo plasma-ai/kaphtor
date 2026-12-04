@@ -64,7 +64,7 @@ di Mino
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT117a\|HT117a]] | ʾUšu | man of Ušu (origin-labeled worker) | CANDIDATE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT117a\|HT117a]] | ʾUšu | the man of Ušu (origin label) | CANDIDATE |
 
 ## Onomasticon
 

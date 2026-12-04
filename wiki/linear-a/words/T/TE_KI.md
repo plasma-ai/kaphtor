@@ -64,7 +64,7 @@ di Mino; Laroche 1980; Monti 2017; Hess 1993; Peruzzi 1957
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/HT/HT/HT13\|HT13]] | Tegi | personal name 'Beautiful', 27½; Hurrian tegi | SPECULATIVE |
-| [[wiki/linear-a/inscriptions/HT/HT/HT122a\|HT122a]] | Tegi | personal name; Hurrian tegi 'beautiful' | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT122a\|HT122a]] | Tegi | Tegi, 'Beautiful' (personal name), with 2 | SPECULATIVE |
 
 ## Onomasticon
 

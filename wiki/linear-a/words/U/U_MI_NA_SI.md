@@ -69,7 +69,7 @@ di Mino
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/HT/HT/HT28b\|HT28b]] | Ummī-naśiʾ | My mother is exalted (sentence name); heading |  |
-| [[wiki/linear-a/inscriptions/HT/HT/HT117a\|HT117a]] | Ummī-naśiʾ | My mother is exalted (sentence name); roster heading, outside the count | CANDIDATE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT117a\|HT117a]] | Ummī-naśiʾ | Ummī-naśiʾ, 'My mother is exalted' (sentence name; in the heading, outside the count) | CANDIDATE |
 
 ## Onomasticon
 

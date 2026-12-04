@@ -1,7 +1,7 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/SU_DU
 title: "SU*-DU (034-056)"
-desc: "Cretan Hieroglyphic word SU*-DU [034-056], Tier 1 SPECULATIVE: open field, measured plot of cultivated land (counted 6,400 on Knossos bulk bar CHIC_049 gamma; matches LA HT 42+59 SU-DU)."
+desc: "Cretan Hieroglyphic word SU*-DU [034-056], Tier 1 SPECULATIVE: open field, measured plot of cultivated land (counted 6,400 on Knossos bulk bar CHIC_049 gamma)."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
 form: "SU*-DU"
@@ -12,7 +12,7 @@ reading: "ŝadū / *ŝady-"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-03T00:51:40Z
-updated: 2026-12-03T00:51:40Z
+updated: 2026-12-04T02:02:51Z
 ---
 
 # SU*-DU (034-056)
@@ -31,7 +31,7 @@ updated: 2026-12-03T00:51:40Z
 | CH sequence | `034-056` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_034\|CH_034]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_056\|CH_056]]) |
 | Sign-value basis | Exp23 (034=su SPECULATIVE; 056=du CANDIDATE) |
 | Proposed reading | ŝadū / \*ŝady- |
-| Meaning | open field, measured plot of cultivated land (counted 6,400 on Knossos bulk bar CHIC_049 gamma; matches LA HT 42+59 SU-DU) |
+| Meaning | open field, measured plot of cultivated land (counted 6,400 on Knossos bulk bar CHIC_049 gamma) |
 | Root | ŝ-d-y |
 | Proto-Semitic | \*ŝady- (ID 1804) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
@@ -44,7 +44,6 @@ updated: 2026-12-03T00:51:40Z
 |---|---|
 | Ugaritic | šd (I–II) 'open field, stretch of cultivated land, measured plot' (DULAT pp. 795–798, SED 1804) |
 | Hebrew | śādeh 'field, land' (HALOT 1307) |
-| Linear A | SU-DU on Haghia Triada tablet HT 42+59 |
 
 ## Symmetric multi-family rivals
 
@@ -54,10 +53,6 @@ updated: 2026-12-03T00:51:40Z
 | Hurrian | 0 exact matches |
 | Egyptian | 0 exact matches |
 
-## Linear A parallels
-
-[[wiki/linear-a/inscriptions/HT/HT/HT42_plus_59|HT42+59]].
-
 ## Attestations
 
 | Inscription | Site | Object | Material | Face | Sequence |
@@ -66,6 +61,6 @@ updated: 2026-12-03T00:51:40Z
 
 ## Notes
 
-Unprefixed clay-bar counterpart (6,400 units!) to the 9x prism formula 057-034-056 (da-su\*-du); note u/a first-vowel friction against syllabic Ugaritic ša-du-ú. Cross-media lock CH_034=su (Clay #2/48 L1=0.02, Seals #2/48 18/18); part of p_word=0.0320 bundle (caveat: all 4 hits are 2-syllable, 0/11 &gt;=3-syl).
+Unprefixed clay-bar counterpart (6,400 units!) to the 9x prism formula 057-034-056 (da-su\*-du); note u/a first-vowel friction against syllabic Ugaritic ša-du-ú. Cross-media lock CH_034=su (Clay #2/48 L1=0.02, Seals #2/48 18/18); the word-level Linear A control on the bundle is null (0/22 without the unreadable matches). Rival: sūdu 'council' (Hebrew sôd, HALOT 745; Ugaritic sd 'council (?)', DULAT 742), which fits the vowels and the seal formula da-su-du, while 'field' fits the count of 6,400. Linear A SU-DU\[ (HT 42+59 .5) is broken after DU (GORILA I 80–81).
 
 <!-- END kaphtor:record -->

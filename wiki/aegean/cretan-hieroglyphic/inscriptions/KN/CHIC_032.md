@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-03T00:51:40Z
+updated: 2026-12-04T02:02:51Z
 ---
 
 # CHIC_032 — Medallion #032
@@ -55,14 +55,15 @@ updated: 2026-12-03T00:51:40Z
 |---|---|
 | Tier | Tier 2 (CANDIDATE) |
 | Focus sequence | 056-047-031 |
-| Words | DU-KA-RE |
-| Notes | Knossos clay medallion: face a X 056-047-031 X 050-016 \|\| face b X 057-047-061. |
+| Words | DU-KA-RE, TI\*-KI, DA\*-KA-\[061\] |
+| Notes | Knossos clay medallion: face a X 056-047-031 X 050-016 \|\| face b X 057-047-061, the central zone of b erased (CHIC p. 87). The two faces set a male beside a female. da-ka-t is tier 1 SPECULATIVE and rests on 061 = final -t (SPECULATIVE); rival for it the goddess Daqqat (dqt, DULAT p. 276, sense 3). ti-ki has no reading. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/DU_KA_RE\|DU-KA-RE]] | `056-047-031` | Tier 2 (CANDIDATE) | male (animal or person; on Knossos medallion CHIC_032 a opposite reverse 057-047-061 da-ka-\[061\]) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_KA_061\|DA\*-KA-&#91;061&#93;]] | `057-047-061` | Tier 1 (SPECULATIVE) | ewe, a female head of small livestock (Knossos medallion CHIC_032 b, opposite du-ka-re 'male animal' on face a) |
 
 ## Significance
 

@@ -5,7 +5,7 @@ desc: "Every name in one table: reading, layer, kind, root, standing and documen
 tags: ["names", "ledger"]
 kind: "ledger"
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-02T11:54:09Z
+updated: 2026-12-03T19:34:22Z
 ---
 
 # Ledger
@@ -362,7 +362,7 @@ updated: 2026-12-02T11:54:09Z
 | [[wiki/names/semitic/names/TU_QE_NU\|TU-QE-NU]] | Tuqnu: personal name: tuqnu 'good order, safety'; the flute-player of ZU-JU-PU₂ | Semitic personal name | [[wiki/names/semitic/roots/t-q-n\|t-q-n]] | CANDIDATE | 1 |
 | [[wiki/names/semitic/names/TU_RU_NU_SE_ME\|TU-RU-NU-SE-ME]] | Ṯ̣ūr-nušme: personal name, 'Rock of the people' | Semitic personal name | [[wiki/names/semitic/roots/th-w-r-2\|ṯ̣-w-r]] + [[wiki/names/semitic/roots/n-sh-m\|n-š-m]] | SPECULATIVE | 1 |
 | [[wiki/names/semitic/names/TU_RU_SA\|TU-RU-SA]] | Tursa: Shield, a god invoked as 'the One of Mount Ida'; the name Tursha | Semitic divine name | [[wiki/names/semitic/roots/t-r-s\|t-r-s]] | SPECULATIVE | 1 |
-| [[wiki/names/hurrian/names/TU_SU_PU2\|TU-SU-PU₂]] | Tešub: Teshub (Hurrian storm god theophoric PN) | Hurrian personal name |  | CANDIDATE | 1 |
+| [[wiki/names/semitic/names/TU_SU_PU2\|TU-SU-PU₂]] | Duššupu: Sweet (personal name) | Semitic personal name | [[wiki/names/semitic/roots/d-sh-p\|d-š-p]] | SPECULATIVE | 1 |
 | [[wiki/names/semitic/names/U_DE_ZA\|U-DE-ZA]] | Ḥudeṯ: personal name, 'New Moon'; Ḥudeṯ of ʾArāyu on HT 122b | Semitic personal name | [[wiki/names/semitic/roots/hh-d-th\|ḥ-d-ṯ]] | CANDIDATE | 2 |
 | [[wiki/names/semitic/names/U_DI_MI\|U-DI-MI]] | ʾUdmī: the Udumite—man of Udum (King Pabil's city in the Kirta epic), 'red (land)' | Semitic place name or gentilic | [[wiki/names/semitic/roots/udm\|udm]] | SPECULATIVE | 1 |
 | [[wiki/names/semitic/names/U_MI_NA_SI\|U-MI-NA-SI]] | Ummī-naśiʾ: My mother is chief/exalted (sentence name) | Semitic personal name | [[wiki/names/semitic/roots/alef-m-m\|ʾ-m-m]] + [[wiki/names/semitic/roots/n-sl-alef\|n-ś-ʾ]] | CANDIDATE | 2 |

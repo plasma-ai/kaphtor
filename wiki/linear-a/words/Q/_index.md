@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/Q
 desc: "Words whose first sign begins with Q, and words that open with an illegible sign."
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-02T22:47:59Z
+updated: 2026-12-04T13:53:41Z
 ---
 
 # wiki/linear-a/words/Q
@@ -55,7 +55,7 @@ updated: 2026-12-02T22:47:59Z
 
 [[wiki/linear-a/words/Q/QA_star305|QA_star305]]: Unread (role only): personal name; 1 occurrence(s).
 
-[[wiki/linear-a/words/Q/QA_star310_I|QA_star310_I]]: qaynī: smith or cultic administrator; occupational title. Lexicon, PROBABLE (tier 3).
+[[wiki/linear-a/words/Q/QA_star310_I|QA_star310_I]]: qaynī: smith (occupational title). Lexicon, PROBABLE (tier 3).
 
 [[wiki/linear-a/words/Q/QE|QE]]: qê: a measure of capacity, about 1.2 litres (logographic abbreviation); after a holder, qē(pu) 'commissioner'. Lexicon, SPECULATIVE (tier 1).
 

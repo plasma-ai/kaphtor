@@ -66,7 +66,7 @@ di Mino; DMic II; Davis 2026b
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/HT/HT/HT17\|HT17]] | Siddāri | personal name: 'the arranger/steward' (√s-d-r); recurs on HT122a | SPECULATIVE |
-| [[wiki/linear-a/inscriptions/HT/HT/HT122a\|HT122a]] | Siddāri | personal name ('arranger') | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT122a\|HT122a]] | Siddāri | Siddāri, 'Arranger' (personal name) | SPECULATIVE |
 
 ## Onomasticon
 

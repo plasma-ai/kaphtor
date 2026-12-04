@@ -36,7 +36,7 @@ updated: 2026-11-11T23:39:03Z
 
 ## Note
 
-A recipient in the HT 9a/9b wine lists under SA-RO · TE · VIN (2½, 2) and on HT 122a (1), one roster in three copies, among names and titles. \*324 = ṮA, the sign SigLA reads A364 at Zakros. ṮA-DI-RA = ṯadira, Ug. ṯdr 'waitress, girl' (DULAT 886–887), a Hurrian loan (Watson 2018, 336), on a wine issue.
+A recipient in the HT 9a/9b wine lists under SA-RO · TE · VIN (2½, 2) and on HT 122a (1), beside PA-DE and \*306-TU on all three, among names and titles. \*324 = ṮA, the sign SigLA reads A364 at Zakros. ṮA-DI-RA = ṯadira, Ug. ṯdr 'waitress, girl' (DULAT 886–887), a Hurrian loan (Watson 2018, 336), on a wine issue.
 
 ## Cognates
 

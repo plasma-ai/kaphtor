@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/RE_TI
 title: "RE-TI* (013-050)"
-desc: "Cretan Hieroglyphic word RE-TI* [013-050], Tier 1 SPECULATIVE: exact match to Linear A MA 2b (Malia 3-sided clay bar) & MI Zb 3 RE-TI."
-tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
+desc: "Cretan Hieroglyphic word RE-TI* [013-050], Tier 0 UNASSIGNED: a term of the Aegean (Cycladic) layer, meaning unknown; the same sign group as Linear A RE-TI (on the three-sided prism CHIC_26…."
+tags: ["aegean", "cretan-hieroglyphic", "lexicon", "unassigned"]
 kind: "cretan_hieroglyphic_word"
 form: "RE-TI*"
-tier: 1
-confidence: "SPECULATIVE"
-confidence_score: 0.3
-reading: "reti / *re-ti"
+tier: 0
+confidence: "UNASSIGNED"
+confidence_score: 0.0
+reading: null
 attestations: 1
-status: "SPECULATIVE"
+status: "UNASSIGNED"
 created: 2026-12-03T00:51:40Z
-updated: 2026-12-03T00:51:40Z
+updated: 2026-12-04T02:02:51Z
 ---
 
 # RE-TI* (013-050)
@@ -30,17 +30,10 @@ updated: 2026-12-03T00:51:40Z
 | Headword | RE-TI\* |
 | CH sequence | `013-050` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_013\|CH_013]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_050\|CH_050]]) |
 | Sign-value basis | Exp23 (013=re CANDIDATE; 050=ti SPECULATIVE) |
-| Proposed reading | reti / \*re-ti |
-| Meaning | exact match to Linear A MA 2b (Malia 3-sided clay bar) & MI Zb 3 RE-TI |
-| Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
+| Meaning | a term of the Aegean (Cycladic) layer, meaning unknown; the same sign group as Linear A RE-TI (on the three-sided prism CHIC_264, beside 044-049 and 044-005) |
+| Tier / Confidence | Tier 0 (UNASSIGNED, score 0.0) |
 | Semantic field | administrative |
-| Language layer / family | Unassigned / Unassigned |
-
-## Cognates & primary sources
-
-| Language | Citation |
-|---|---|
-| Linear A | RE-TI on Malia 3-sided clay bar MA 2b (RE-TI 4) and Milos clay vessel MI Zb 3 |
+| Language layer / family | Aegean (Cycladic) / Aegean (Cycladic) |
 
 ## Symmetric multi-family rivals
 
@@ -52,7 +45,7 @@ updated: 2026-12-03T00:51:40Z
 
 ## Linear A parallels
 
-[[wiki/linear-a/inscriptions/MA/MA/MA2b|MA2b]], [[wiki/linear-a/inscriptions/MI/MIZb/MIZb3|MIZb3]].
+\]-RE-TI 4 (MA 2b .1, Malia, broken before RE), RE-TI (MI Zb 3, a jug handle from Melos, a doubtful inscription).
 
 ## Attestations
 
@@ -62,6 +55,6 @@ updated: 2026-12-03T00:51:40Z
 
 ## Notes
 
-Herakleion 3-sided prism CHIC_264 paired with 044-049 & 044-005; matches Linear A MA 2b (a Malia 3-sided bar, the direct Linear A administrative successor to CH clay bars). Part of p_word=0.0320 bundle.
+The sign group recurs in Linear A, so the two scripts write one word, and no Semitic reading is on record: marked as likely a term of the Aegean layer, called Cycladic. One of the two Linear A witnesses is from Melos. Both are weak: MA 2b .1 is broken before RE (GORILA I 271), so the word there may be longer, and MI Zb 3 is a doubtful inscription that Donnelly reads as Cypro-Minoan (2026, 71–72). 013 = re is CANDIDATE with ra held against it; with ra the group is ra-ti and the match goes.
 
 <!-- END kaphtor:record -->

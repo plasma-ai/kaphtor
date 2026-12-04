@@ -75,7 +75,7 @@ di Mino; DULAT; Huehnergard 2008; Watson 1996b; GlOS 1; DNWSI; Benz 1972; Krahma
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT122a\|HT122a]] | Ḥudeṯ | personal name, 'New Moon', 2 (cf. A-RA-JU-U-DE-ZA, HT122b) | CANDIDATE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT122a\|HT122a]] | Ḥudeṯ | Ḥudeṯ, 'New Moon' (personal name), with 2 | CANDIDATE |
 
 ## Onomasticon
 

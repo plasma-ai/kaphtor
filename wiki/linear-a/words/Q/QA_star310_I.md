@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-a/words/Q/QA_star310_I
 title: "QA-*310-I"
-desc: "qaynī: smith or cultic administrator; occupational title. Lexicon, PROBABLE (tier 3)."
+desc: "qaynī: smith (occupational title). Lexicon, PROBABLE (tier 3)."
 tags: ["linear-a", "word", "tier-3", "noun", "occupation", "personnel"]
 kind: "word"
 form: "QA-*310-I"
@@ -32,7 +32,7 @@ updated: 2026-10-24T16:17:50Z
 | Field | Value |
 |---|---|
 | Reading | qaynī |
-| Meaning | smith or cultic administrator; occupational title |
+| Meaning | smith (occupational title) |
 | Root | q-y-n |
 | Proto-Semitic | \*ḳVyVn- (#572) |
 | Language layer | Semitic |
@@ -41,19 +41,20 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-Four Haghia Triada lists: HT 8a, HT 8b, HT 85b, the last of its roster of single units, and HT 122a, QA-\*310-I 3 after TE-KI 2. QA-IN-I qaynī, with \*310 in its proposed value in. Arb. qayn 'smith' (HALOT 1097), Sabaic qyn 'administrator, governor', of a god or a king as well (Biella 1982, 454): a recurring occupational or administrative title. Cf. Heb. qênî 'Kenite' (HALOT 1097). Four attestations.
+Four Haghia Triada lists: HT 8a, HT 8b, HT 85b, the last of its roster of single units, and HT 122a, QA-\*310-I 3 after TE-KI 2. QA-IN-I qaynī, with \*310 in its proposed value in. Aramaic names the trade with this nisbe: Palmyrene qynyʾ 'smiths', workers of gold and silver (CIS ii 3945), and Hatran qyny (DNWSI 1009), Jewish Aramaic qênāʾâ 'metal-worker, smith' and Syriac qaynāyā 'smith, goldsmith', beside Arabic qayn 'smith' (HALOT 1097). Hebrew has the word in the names Qayin and Tubal-Qayin and in qênî 'Kenite' (HALOT 1097). HT 122a counts three of them, and HT 85b one among single men. Rival: Sabaic qyn 'administrator, governor', of a god or a king as well (Biella 1982, 454), the 'title of an administrative official, factor' (Beeston 1982, 112). Four attestations.
 
 ### Cognates
 
 | Language | Comparison |
 |---|---|
 | Sabaic | qyn 'administrator, governor,' including an administrator of a god or king (Biella 1982, 454) |
-| Arabic | qayn 'smith, artisan' |
-| Hebrew | qēnî 'Kenite' (formal comparison; semantic relationship uncertain) |
+| Arabic | qayn 'smith' (HALOT 1097) |
+| Aramaic | Palmyrene qynyʾ 'smiths', workers of gold and silver (CIS ii 3945), Hatran qyny (DNWSI 1009); Jewish Aramaic qênāʾâ 'metal-worker, smith'; Syriac qaynāyā 'smith, goldsmith' (HALOT 1097) |
+| Hebrew | Qayin and Tubal-Qayin, names; qênî 'Kenite' (HALOT 1097) |
 
 ### Source
 
-di Mino; HALOT; Biella 1982
+di Mino; HALOT; DNWSI; Biella 1982; Beeston 1982
 
 ## Attestations
 
@@ -71,7 +72,7 @@ di Mino; HALOT; Biella 1982
 | [[wiki/linear-a/inscriptions/HT/HT/HT8a\|HT8a]] | qaynī | the smith or administrator | PROBABLE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT8b\|HT8b]] | qaynī | smith or administrator (occupational title) | PROBABLE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT85b\|HT85b]] | qaynī | smith or cultic administrator; occupational title | PROBABLE |
-| [[wiki/linear-a/inscriptions/HT/HT/HT122a\|HT122a]] | qaynī | smith or cultic administrator; occupational title | PROBABLE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT122a\|HT122a]] | qaynī | smiths, 3 | PROBABLE |
 
 ## Onomasticon
 

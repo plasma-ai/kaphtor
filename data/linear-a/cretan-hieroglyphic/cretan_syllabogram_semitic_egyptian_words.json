@@ -1007,7 +1007,7 @@
       "note": ""
     },
     "023": {
-      "label": "crab/insect-like pictogram",
+      "label": "3-leaved flowering sprig on a sinuous stem",
       "value": null,
       "tier": null,
       "kind": "unsure",
@@ -1015,24 +1015,42 @@
       "words": [
         {
           "fam": "Semitic",
-          "word": "*ʕaqrab-",
-          "gloss": "scorpion",
-          "gives": "a",
+          "word": "*larVy-",
+          "gloss": "twig",
+          "gives": "ra",
           "match": "open",
-          "ref": "Semitic roots file #2789",
+          "ref": "Semitic roots file #1682",
+          "ordinary": false
+        },
+        {
+          "fam": "Semitic",
+          "word": "*piraḫ-",
+          "gloss": "sprout, flower (Ug. prḫ)",
+          "gives": "pi",
+          "match": "open",
+          "ref": "Semitic roots file #1735; DULAT p. 669",
           "ordinary": true
         },
         {
           "fam": "Egyptian",
-          "word": "ḫprr",
-          "gloss": "dung beetle, scarab",
-          "gives": "k-",
+          "word": "rnp.t",
+          "gloss": "palm branch, fresh shoot (Gardiner M4)",
+          "gives": "r-",
           "match": "open",
-          "ref": "TLA lemma 116410 (Wb 3, 267.5)",
+          "ref": "TLA lemma 865379 / 94860 (Wb 2, 434–435)",
+          "ordinary": true
+        },
+        {
+          "fam": "Egyptian",
+          "word": "rd",
+          "gloss": "to grow, sprout",
+          "gives": "r-",
+          "match": "open",
+          "ref": "TLA lemma 872558",
           "ordinary": true
         }
       ],
-      "note": "No crab word is in the root file."
+      "note": "CHIC p. 394 shows a 3-leaved flowering sprig on a sinuous stem (botanical block 023–033), not a crab or insect; r-/l- botanical words are non-diagnostic for the speculative vowel ri."
     },
     "024": {
       "label": "fig leaf / plant",

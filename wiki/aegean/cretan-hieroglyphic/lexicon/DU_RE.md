@@ -12,7 +12,7 @@ reading: "dūru / *dūr-"
 attestations: 1
 status: "CANDIDATE"
 created: 2026-12-03T00:51:40Z
-updated: 2026-12-03T00:51:40Z
+updated: 2026-12-04T02:02:51Z
 ---
 
 # DU-RE (056-031)
@@ -67,6 +67,6 @@ DU-RE-ZA-SE (ZA10b stem).
 
 ## Notes
 
-Out-of-sample post-CHIC lock on Petras clay medallion PE_He_007 (a: X 056-031 \| b: 30\[). Forms an exact prefixal minimal pair with CHIC_061 a 042-056-031 (a-du-re).
+Out-of-sample post-CHIC lock on Petras clay medallion PE_He_007 (a: X 056-031 \| b: 30\[). Forms an exact prefixal minimal pair with CHIC_061 a 042-056-031 (a-du-re). Rival: Ḏū-ʾil 'He of El', a personal name with 031 as ʾil: Amorite ḎU+ʾIL-A, written ZU-I-LA and ZU-Ú-I-LA, beside ḎU+ʿADN-I and ḎU+DAWD-A (Gelb 1980); the same ḏū opens DU-NA\*-MI\*.
 
 <!-- END kaphtor:record -->

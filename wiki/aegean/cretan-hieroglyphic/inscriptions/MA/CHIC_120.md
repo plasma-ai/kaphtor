@@ -9,7 +9,7 @@ site: "Malia, Palais"
 period: "MM III"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-03T00:51:40Z
+updated: 2026-12-04T02:02:51Z
 ---
 
 # CHIC_120 — Tablet #120 (Malia)
@@ -59,14 +59,15 @@ updated: 2026-12-03T00:51:40Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | r.A: 073-049-013 |
-| Words | KU-TA\*/TI\*-RE, TI\*-DA\*-DU, \[008\]-SA-RE |
-| Notes | Malia Palace clay tablet attesting the u-grade partner of Xida prism CHIC_312 (047-049-013). |
+| Words | KU-TI\*-RE, \[050\]-DA\*-DU, \[008\]-SA-RE |
+| Notes | Malia Palace clay tablet attesting the u-grade partner of Xida prism CHIC_312 (047-049-013); shares both ku-ta\*-re and ti\*-da\*-du (050-057-056) with twin rectangular tablet CHIC_119, and uses Linear A circle-100 numerals (\]300). |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/KU_TA_TI_RE\|KU-TA\*/TI\*-RE]] | `073-049-013` | Tier 1 (SPECULATIVE) | craftsman/guild title or Kothar variant (Malia Palace tablets CHIC_119 \[49 units\] & CHIC_120; pairs with CHIC_312 ka-ta\*/ti\*-re) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/TI_DA_DU\|TI\*-DA\*-DU]] | `050-057-056` | Tier 1 (SPECULATIVE) | administrative entry paired in reversed order with ku-ta\*-re on BOTH Malia Palace rectangular clay tablets (CHIC_119 & CHIC_120) |
 
 ## Significance
 

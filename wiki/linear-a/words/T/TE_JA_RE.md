@@ -66,7 +66,7 @@ di Mino; AHw 1304; CAD T 59–60; ORACC aemw/ugarit; HALOT 1708; DULAT 862
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT117a\|HT117a]] | Teyar | personal name, 'Merciful (god)' (Ugarit Tiyaru); rival tayyār 'trader' | CANDIDATE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT117a\|HT117a]] | Teyar | personal name, 'Merciful (god)' | CANDIDATE |
 
 ## Onomasticon
 

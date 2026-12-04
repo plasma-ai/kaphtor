@@ -66,7 +66,7 @@ di Mino; Gelb 1980; DULAT; Buck 2018; GlOS 2
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT117a\|HT117a]] | Maruʾ | personal name, 'Fattened'; rival Maru 'Wool' | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT117a\|HT117a]] | Maruʾ | personal name, 'Fattened' | SPECULATIVE |
 
 ## Onomasticon
 

@@ -71,7 +71,7 @@ With \*301 = NA, TA-NA-I-\*301-(TI/E) is the N-stem of √ʿ-n-y 'answer', the b
 
 JA-SA-SA-RA-ME, yaššaram 'in righteousness', closes the sentence, as at Iouktas, Troullos and Palaikastro. The Psalter prays with both words: beʾĕmunātəkā ʿănēnî bəṣidqātekā 'in your faithfulness answer me, in your righteousness' (Ps 143:1), and bəṣedeq taʿănēnû 'in righteousness you answer us' (Ps 65:6).
 
-The middle group's \]JA-TI stands beside JA-TI-\*321\[ of IO Za 7, which follows the formula's first word there, and JA-TI-TU-KU, twice on LA Zb 1 (Karetsou, Godart and Olivier 1985, 140). \]-RE-I-KE is broken at its start and stays unread.
+The middle group's \]JA-TI stands beside JA-TI-\*321\[ of IO Za 7, which follows the formula's first word there, and JA-TI-TU-KU, twice on LA Zb 1 (Karetsou, Godart and Olivier 1985, 140).
 
 ### Source
 

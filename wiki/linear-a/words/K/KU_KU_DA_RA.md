@@ -62,7 +62,7 @@ di Mino; NPN; Laroche GLH; Monti 2017
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT117a\|HT117a]] | Kukkadal | Kukkadal (Hurrian personal name), kukk- + adal 'strong'; rival ḳdr 'dark' | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT117a\|HT117a]] | Kukkadal | Kukkadal (Hurrian personal name) | SPECULATIVE |
 
 ## Onomasticon
 

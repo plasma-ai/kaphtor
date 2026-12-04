@@ -70,7 +70,7 @@ di Mino; HALOT; Montecchi 2010; Kogan 2011
 | [[wiki/linear-a/inscriptions/HT/HT/HT10a\|HT10a]] | Dardaʿ | personal name, 8 | SPECULATIVE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT85a\|HT85a]] | Dardaʿ | personal name | SPECULATIVE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT93a\|HT93a]] | Dardaʿ | personal name | SPECULATIVE |
-| [[wiki/linear-a/inscriptions/HT/HT/HT122a\|HT122a]] | Dardaʿ | personal name | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT122a\|HT122a]] | Dardaʿ | Dardaʿ (personal name) | SPECULATIVE |
 
 ## Onomasticon
 

@@ -4,7 +4,7 @@ title: kaphtor
 desc: Tools and data for Linear A research and comparative Semitics.
 tags: [root]
 created: 2026-10-22T18:14:10Z
-updated: 2026-11-30T14:36:44Z
+updated: 2026-12-03T19:34:22Z
 ---
 
 # kaphtor
@@ -19,7 +19,7 @@ updated: 2026-11-30T14:36:44Z
 
 [[llms.txt|llms.txt]]: A map of the repository for language-model readers.
 
-[[models/_index|models/]]: Replicable computational and probabilistic models for Linear A language identification and Cypro-Minoan statistical analysis.
+[[models/_index|models/]]: Replicable computational and probabilistic models for Linear A language identification, Cretan Hieroglyphic evaluation, and Cypro-Minoan statistical analysis.
 
 [[wiki/_index|wiki/]]: The record, generated from the data: Linear A, the Semitic roots, the Pre-Greek lexicon, the Aegean scripts, and comparative Anatolian hieroglyphs and monuments.
 

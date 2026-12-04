@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/D
 desc: "Words whose first sign begins with D."
 created: 2026-10-24T16:17:50Z
-updated: 2026-11-23T03:42:58Z
+updated: 2026-12-04T13:53:41Z
 ---
 
 # wiki/linear-a/words/D
@@ -23,7 +23,7 @@ updated: 2026-11-23T03:42:58Z
 
 [[wiki/linear-a/words/D/DA_I_PI_TA|DA_I_PI_TA]]: Ṭayyibat: Good (f.) (personal name). Lexicon, SPECULATIVE (tier 1).
 
-[[wiki/linear-a/words/D/DA_JU_TE|DA_JU_TE]]: dalut: door, doorway. Lexicon, CANDIDATE (tier 2).
+[[wiki/linear-a/words/D/DA_JU_TE|DA_JU_TE]]: dalut: writing tablet, the document naming itself in its heading. Lexicon, CANDIDATE (tier 2).
 
 [[wiki/linear-a/words/D/DA_KA|DA_KA]]: dāgā: fish (collective, as a foodstuff). Lexicon, CANDIDATE (tier 2).
 

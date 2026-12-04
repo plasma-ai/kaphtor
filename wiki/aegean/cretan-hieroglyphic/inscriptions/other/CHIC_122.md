@@ -9,7 +9,7 @@ site: "Phaistos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-03T00:51:40Z
+updated: 2026-12-04T02:02:51Z
 ---
 
 # CHIC_122 — Tablet #122
@@ -58,7 +58,7 @@ updated: 2026-12-03T00:51:40Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | r.1: 038-047-047 |
 | Words | JA-KA-KA, \*153 20∆, \*158 20∆, \*154 20∆, \*155 20∆ |
-| Notes | Structurally bridges MM II Phaistos CH tablets to MM IIB Phaistos Linear A tablets. Note: word-level lexicon holds JA-KA-KA at tier 0 UNASSIGNED as an honest 5-family negative control. |
+| Notes | Structurally bridges MM II Phaistos CH tablets to MM IIB Phaistos Linear A tablets. |
 
 ## Lexicon entries attested
 

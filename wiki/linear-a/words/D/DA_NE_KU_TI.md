@@ -64,7 +64,7 @@ di Mino; HALOT; Harding 1971; GlOS 2; DULAT
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT117a\|HT117a]] | Ḏā-naquddi | He of the speckled (flock) (personal name); rival 'He of the head shepherd' | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT117a\|HT117a]] | Ḏā-naquddi | personal name, 'He of the speckled (flock)' | SPECULATIVE |
 
 ## Onomasticon
 

@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-03T00:51:40Z
+updated: 2026-12-04T02:02:51Z
 ---
 
 # CHIC_065 — Four-sided bar #065
@@ -56,6 +56,7 @@ updated: 2026-12-03T00:51:40Z
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/KA_SI\|KA-SI\*]] | `047-053` | Tier 1 (SPECULATIVE) | cup, goblet, flask, or jar-measure (counted '1' on Knossos wine/vessel bar CHIC_065 a, spelled with amphora pictogram CH_053 itself!) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/RU_RE\|RU\*-RE]] | `092-031` | Tier 1 (SPECULATIVE) | Reuel, 'friend of El' (personal name) |
 
 ## Apparatus
 

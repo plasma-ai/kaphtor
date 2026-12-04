@@ -3,7 +3,7 @@ name: wiki/names/hurrian/names
 title: "Hurrian names"
 desc: "The Hurrian names, one page each."
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-02T22:48:00Z
+updated: 2026-12-03T19:34:22Z
 ---
 
 # Hurrian names
@@ -79,8 +79,6 @@ updated: 2026-12-02T22:48:00Z
 [[wiki/names/hurrian/names/TE_KI|TE_KI]]: Tegi: Tegi 'Beautiful' (personal name; Hurrian tagi/tegi 'beautiful'). Hurrian, SPECULATIVE.
 
 [[wiki/names/hurrian/names/TU_NU|TU_NU]]: Tunu: Tunu (Hurrian personal name, owner's name on a double axe). Hurrian, SPECULATIVE.
-
-[[wiki/names/hurrian/names/TU_SU_PU2|TU_SU_PU2]]: Tešub: Teshub (Hurrian storm god theophoric PN). Hurrian, CANDIDATE.
 
 [[wiki/names/hurrian/names/U_TI|U_TI]]: Utti: Utti (Hurrian personal name), stem utt-. Hurrian, SPECULATIVE.
 

@@ -62,7 +62,7 @@ di Mino; NPN
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT117a\|HT117a]] | Šata | Šata (personal name, heading the second section; Nuzi Ša-ta); rival śadā '(those of) the field' | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT117a\|HT117a]] | Šata | Šata (personal name, heading the second list) | SPECULATIVE |
 
 ## Onomasticon
 

@@ -24,20 +24,20 @@
     "font_map_entries": 148,
     "inscriptions": 387,
     "objects": 0,
-    "sign_values": 47,
+    "sign_values": 48,
     "signs": 129,
     "signs_with_gseries_pua": 129,
     "signs_with_corpus_stats": 129,
     "fmv2021_signs": 98,
     "inscribe_3d_model_links": 29,
     "linear_a_sound_values_tracked": 52,
-    "sign_values_active": 36,
+    "sign_values_active": 38,
     "egyptian_picture_bridges": 56,
     "syllabogram_comparative_words": 96,
     "syllabogram_words_pictured": 86,
     "syllabogram_words_abstract": 10,
-    "translations": 19,
-    "lexicon_entries": 30
+    "translations": 27,
+    "lexicon_entries": 58
   },
   "files": {
     "cretan_hieroglyphic_ch_la_correspondences.json": {
@@ -49,44 +49,44 @@
       "sha256": "5a4ead5ce7eeb992cc247b9791413797e1adaa637b70327d92773586d70da345"
     },
     "cretan_hieroglyphic_inscriptions.json": {
-      "bytes": 592229,
-      "sha256": "3b832ad12f3719a030f6ca13f8be84765c3966967ef6b6210bdff1849ac55c47"
+      "bytes": 592523,
+      "sha256": "6788060257544875f53421cac5c7733a2393a44974661f816545f78625079a31"
     },
     "cretan_hieroglyphic_lexicon.json": {
-      "bytes": 67151,
-      "sha256": "c180dcedf8adf4c538cd1596416b216813e2675dfb0da3e47d81bb8ed79d330e"
+      "bytes": 162525,
+      "sha256": "6635ee153efb7eaa4a9492a49c1d1e74307838cdc3736b99b793f33355afc7f9"
     },
     "cretan_hieroglyphic_missing_sound_values.json": {
-      "bytes": 38105,
-      "sha256": "920c4d9ed05c4ff4554d5c34be9964fca2504b636eae6249663bea183a577f27"
+      "bytes": 40444,
+      "sha256": "03a39235fea75027cb95731b8b94a3abe854a411fde21ca9600b0e460e3a4b51"
     },
     "cretan_hieroglyphic_objects.json": {
       "bytes": 624,
       "sha256": "bf0d1e332243e84d797718c60f47bd53606a1e1bfdcd2dece93317341f5cd2e5"
     },
     "cretan_hieroglyphic_sign_values.json": {
-      "bytes": 67842,
-      "sha256": "a8295d65e0c528e6dcbb02cf765dfddf1280c1a380ed65c33090b4526c7bc88c"
+      "bytes": 94777,
+      "sha256": "16c7f2bf73d38171958a8e954130392955e8870a003029475ae9df626a51194c"
     },
     "cretan_hieroglyphic_signs.index.json": {
-      "bytes": 41278,
-      "sha256": "afd456288ea427499597bdeab19af0209ea7c57100418d73b0f9a4a811d103b4"
+      "bytes": 41294,
+      "sha256": "d2e3a14fc50b3348db2c63b3fbac9b7c91056db68ad502720d96ab98d39e67c4"
     },
     "cretan_hieroglyphic_signs.json": {
-      "bytes": 720234,
-      "sha256": "fb369a79b43f907faedfaea0c5a442ce7c5f406061c658d50346b389a1db7fcc"
+      "bytes": 720266,
+      "sha256": "c08cacd47c0ae6e7dba70112994ca6518879de617bfa7a9d2131378b69c1c5ec"
     },
     "cretan_hieroglyphic_source_manifest.json": {
       "bytes": 19960,
       "sha256": "8a9b3c2afc0dc2b3ebeee0e78baf2cb6b6e397beaaab522aa96e0153727bf25e"
     },
     "cretan_hieroglyphic_translations.json": {
-      "bytes": 26869,
-      "sha256": "096595f7d3d991b3a92fbc883e154e43ad02dc9b38d9a35f78a881ebcfd3edbe"
+      "bytes": 40015,
+      "sha256": "855e59c41cae996645fba05579b90ab76a8895b381516821d9ff4686801f4950"
     },
     "cretan_syllabogram_semitic_egyptian_words.json": {
-      "bytes": 98571,
-      "sha256": "1a242af2500777300fb7e6622647c783ba2a245cd08ce6b4dbe0c225ee718666"
+      "bytes": 99259,
+      "sha256": "87700e6ae15d8773f12fcf040861844fb5769c409d9b293a69ab4a09f30a00ee"
     },
     "fmv2021_signlist.json": {
       "bytes": 19617,
@@ -101,5 +101,5 @@
       "sha256": "b47706961d7c2540ce02cb9f3549df74965ef2a75ad919b4f32dad1c789a7056"
     }
   },
-  "updated_at": "2026-12-02T23:15:00Z"
+  "updated_at": "2026-12-04T15:39:24Z"
 }

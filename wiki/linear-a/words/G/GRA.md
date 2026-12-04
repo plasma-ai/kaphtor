@@ -80,7 +80,7 @@ di Mino
 | [[wiki/linear-a/inscriptions/HT/HT/HT21\|HT21]] |  | dagān 'grain, cereal' | PROBABLE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT27b\|HT27b]] |  | grain | PROBABLE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT28b\|HT28b]] | dagān | grain, cereal |  |
-| [[wiki/linear-a/inscriptions/HT/HT/HT34\|HT34]] |  | dagān 'grain, cereal' | PROBABLE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT34\|HT34]] |  | grain (dagān) | PROBABLE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT40\|HT40]] | \[ideogram\] | grain (dagān) | PROBABLE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT40\|HT40]] | \[ideogram\] | grain (dagān) | PROBABLE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT44a\|HT44a]] | \[ideogram\] | grain |  |

@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/M
 desc: "Words whose first sign begins with M."
 created: 2026-10-24T16:17:50Z
-updated: 2026-11-23T01:41:13Z
+updated: 2026-12-04T13:53:41Z
 ---
 
 # wiki/linear-a/words/M
@@ -85,7 +85,7 @@ updated: 2026-11-23T01:41:13Z
 
 [[wiki/linear-a/words/M/MI_DA_RA|MI_DA_RA]]: Unread (role only): personal or place name; 1 occurrence(s).
 
-[[wiki/linear-a/words/M/MI_DA_RU_RA|MI_DA_RU_RA]]: midrara: dust, ashes, dry earth (second accusative after √k-s-y 'cover'). Lexicon, CANDIDATE (tier 2).
+[[wiki/linear-a/words/M/MI_DA_RU_RA|MI_DA_RU_RA]]: midrara: dust, dry earth (second accusative after √k-s-y 'cover'). Lexicon, CANDIDATE (tier 2).
 
 [[wiki/linear-a/words/M/MI_DA_broken_start|MI_DA_broken_start]]: Unread (unread): no role; 1 occurrence(s).
 

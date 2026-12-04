@@ -65,6 +65,6 @@ di Mino; Huehnergard 2012
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT34\|HT34]] | si-SIPRU | the account/record (phonetic complement + logogram) | CANDIDATE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT34\|HT34]] | si-SIPRU | account, register (logogram with its phonetic complement) | CANDIDATE |
 
 <!-- END kaphtor:record -->

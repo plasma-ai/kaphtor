@@ -65,7 +65,7 @@ di Mino; Gordon (Egyptian PN); GlOS 2; Marcato 2018; DMic I; Davis 2026b
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT117a\|HT117a]] | Nadr | personal name, 'Vow' (or Egyptian PN) | PROBABLE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT117a\|HT117a]] | Nadr | personal name, 'Vow' | PROBABLE |
 
 ## Onomasticon
 

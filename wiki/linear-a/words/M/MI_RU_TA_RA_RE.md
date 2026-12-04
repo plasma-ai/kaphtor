@@ -65,7 +65,7 @@ di Mino; CAD M/2; CAD D; Huehnergard 1997
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT117a\|HT117a]] | Mīru-darār | personal name, 'Free-running Bull' (a bull that roams free); rival Murr-darār 'Flowing Myrrh' | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT117a\|HT117a]] | Mīru-darār | personal name, 'Free-running Bull' | SPECULATIVE |
 
 ## Onomasticon
 

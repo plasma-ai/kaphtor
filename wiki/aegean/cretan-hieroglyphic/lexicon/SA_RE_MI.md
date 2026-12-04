@@ -12,7 +12,7 @@ reading: "šalīmu / *š-l-m"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-03T00:51:40Z
-updated: 2026-12-03T00:51:40Z
+updated: 2026-12-04T03:09:08Z
 ---
 
 # SA-RE-MI* (019-013-040)
@@ -61,6 +61,6 @@ updated: 2026-12-03T00:51:40Z
 
 ## Notes
 
-Unlocked by hub-proof cross-media sign CH_040=mi (#1/48 ALL p_MC=0.0225). Forms a word-final minimal pair with CHIC_307 (019-013-049 = sa-re-ta\*/ti\*). Held at tier 1 SPECULATIVE because CH_040=mi is SPECULATIVE.
+Unlocked by hub-proof cross-media sign CH_040=mi (#1/48 ALL p_MC=0.0225). Forms a word-final minimal pair with CHIC_307 (019-013-049 = sa-re-ta\*/ti\*), a prism whose authenticity CHIC doubts (1996, 285) and whose 013 is uncertain, so the pair has no weight. Held at tier 1 SPECULATIVE because CH_040=mi is SPECULATIVE.
 
 <!-- END kaphtor:record -->

@@ -73,6 +73,7 @@ di Mino; Schoep 2002; DULAT; Stieglitz 1994; HALOT; Nosch 2024
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
+| [[wiki/linear-a/inscriptions/HT/HT/HT34\|HT34]] |  | purple dye of the I kind, ʾiqnaʾu 'violet purple' | SPECULATIVE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT37\|HT37]] |  | purple dye of the I kind | SPECULATIVE |
 
 <!-- END kaphtor:record -->

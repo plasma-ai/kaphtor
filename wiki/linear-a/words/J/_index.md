@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/J
 desc: "Words whose first sign begins with J."
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-02T15:15:54Z
+updated: 2026-12-03T19:34:22Z
 ---
 
 # wiki/linear-a/words/J
@@ -93,7 +93,7 @@ updated: 2026-12-02T15:15:54Z
 
 [[wiki/linear-a/words/J/JA_TI_TU_KU|JA_TI_TU_KU]]: Unread (role only): personal name; 1 occurrence(s).
 
-[[wiki/linear-a/words/J/JA_TI_star321_broken_end|JA_TI_star321_broken_end]]: Unread (unread): no role; 1 occurrence(s).
+[[wiki/linear-a/words/J/JA_TI_star321_broken_end|JA_TI_star321_broken_end]]: yā Tiṯub[a]: O Teššub! (vocative yā + the Hurrian storm god), restored JA-TI-ZU-[PA]. Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/J/JA_TO_JA|JA_TO_JA]]: Unread (unread): no role; 1 occurrence(s).
 

@@ -6,10 +6,11 @@
 <p align="center">
   <a href="wiki/linear-a/inscriptions/_index.md"><img alt="corpus: 1,719 records" src="https://img.shields.io/badge/corpus-1,719%20records-e8d9bd?style=flat-square&labelColor=0b0a08"></a>
   <a href="wiki/linear-a/inscriptions/_index.md"><img alt="translations: 530" src="https://img.shields.io/badge/translations-530-e8d9bd?style=flat-square&labelColor=0b0a08"></a>
-  <a href="wiki/linear-a/words/_index.md"><img alt="lexicon: 736 entries" src="https://img.shields.io/badge/lexicon-736%20entries-e8d9bd?style=flat-square&labelColor=0b0a08"></a>
+  <a href="wiki/linear-a/words/_index.md"><img alt="lexicon: 737 entries" src="https://img.shields.io/badge/lexicon-737%20entries-e8d9bd?style=flat-square&labelColor=0b0a08"></a>
   <a href="wiki/linear-a/words/_index.md"><img alt="names: 384" src="https://img.shields.io/badge/names-384-e8d9bd?style=flat-square&labelColor=0b0a08"></a>
   <a href="wiki/semitic-roots/_index.md"><img alt="Semitic roots: 5,189" src="https://img.shields.io/badge/Semitic%20roots-5,189-e8d9bd?style=flat-square&labelColor=0b0a08"></a>
   <a href="wiki/linear-a/signs/_index.md"><img alt="sign values: 42" src="https://img.shields.io/badge/sign%20values-42-e8d9bd?style=flat-square&labelColor=0b0a08"></a>
+  <a href="wiki/aegean/cretan-hieroglyphic/lexicon_index.md"><img alt="CH lexicon: 58 entries" src="https://img.shields.io/badge/CH%20lexicon-58%20entries-e8d9bd?style=flat-square&labelColor=0b0a08"></a>
   <br>
   <a href="https://github.com/plasma-ai/kaphtor/actions/workflows/gate.yml"><img alt="gate" src="https://github.com/plasma-ai/kaphtor/actions/workflows/gate.yml/badge.svg"></a>
   <a href="LICENSE"><img alt="code: Apache-2.0" src="https://img.shields.io/badge/code-Apache--2.0-3a3229?style=flat-square&labelColor=0b0a08"></a>
@@ -30,11 +31,11 @@ The datasets and tools work independently of the proposed decipherment.
 **Explore it live at [linear-a.ai](https://linear-a.ai/):** the Linear A Lexicon, an interactive dictionary of Minoan
 built from this repository, where every word, name and Semitic root opens with its cognates, citations, and commentary.
 Design by [Maxim Kuznetsov](https://github.com/mkuznetsov_plasma) and
-[Vittorio Retrivi](https://github.com/vretrivi_plasma). Programmatic read-only access—18 REST endpoints at
+[Vittorio Retrivi](https://github.com/vretrivi_plasma).
+
+Programmatic read-only access—18 REST endpoints at
 `api.linear-a.ai/v1`, an MCP server at `mcp.linear-a.ai/mcp`, and live probabilistic language-ID endpoints—is documented in
-[docs/lexicon-api.md](docs/lexicon-api.md). The plugin that connects Claude and ChatGPT to that server is
-[linear-a-plugin](https://github.com/plasma-ai/linear-a-plugin)
-([docs/lexicon-plugin.md](docs/lexicon-plugin.md)).
+[the Lexicon API](docs/lexicon-api.md).
 
 The case for the readings is set out in [Opening Linear A](https://plasma.ai/research/linear-a) and in
 [*Ya Diktu*](https://www.minoanmystery.org/linear-a/ya-diktu-grammar-tom-di-mino.pdf), the grammar of the peak
@@ -90,6 +91,17 @@ every inscription where it recurs.
 
 The pages are built from the [data](data/_index.md), where each dataset has a datasheet or manifest naming its
 licence. [Repository guidance](docs/_index.md) covers how to read, contribute to and verify the record.
+
+## Cretan Hieroglyphic
+
+Beside Linear A, kaphtor maintains a structured **Cretan Hieroglyphic** reference layer
+([browse wiki](wiki/aegean/cretan-hieroglyphic/_index.md), [data](data/linear-a/cretan-hieroglyphic/_index.md)):
+129 signs with CHIC p. 17 labels and PUA codepoints, 387 inscriptions (331 CHIC + 54 post-CHIC finds, Archanes formula,
+and Arkalochori axe), a [58-entry tiered lexicon](wiki/aegean/cretan-hieroglyphic/lexicon_index.md) (1 `PROBABLE`, 7
+`CANDIDATE`, 44 `SPECULATIVE`, 6 `UNASSIGNED` controls), and [27 tiered readings](wiki/aegean/cretan-hieroglyphic/translations.md).
+An isolated, zero-LLM evaluation suite ([`models/cretan-hieroglyphic-kernel/`](models/cretan-hieroglyphic-kernel/README.md))
+benchmarks Cretan Hieroglyphic on the 7-family bound-affix ruler with `n = 281` power ceilings, anchor corruption curves,
+and a `CHIC → Post-CHIC` holdout while keeping `merge_into_linear_a: false` and `promotion_allowed: false`.
 
 ## Run your first query
 

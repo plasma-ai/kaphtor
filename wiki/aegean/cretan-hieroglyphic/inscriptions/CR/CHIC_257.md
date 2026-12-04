@@ -9,7 +9,7 @@ site: "Crete (provenance unknown)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-03T00:51:40Z
+updated: 2026-12-04T02:02:51Z
 ---
 
 # CHIC_257 — Three-sided prism #257
@@ -57,7 +57,13 @@ updated: 2026-12-03T00:51:40Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: 038-010-031 \| beta: 036-092-031 \| gamma: X 046-044 |
 | Words | JA-\[010\]-RE, \[036\]-\[092\]-RE, \[046\]-\[044\] |
-| Notes | Canonical 3-sided prism architecture pairing Slot 1 emblem + Slot 2 (038-010\[-031\], 37x) + Slot 3 (036-092-031, 9x; mutually exclusive with 057-034-056, 9x). Note: CH_010=ri and CH_092=ru remain listed as SPECULATIVE in sign_values.json pending formal rejection review. |
+| Notes | Canonical 3-sided prism architecture pairing Slot 1 emblem + Slot 2 (038-010\[-031\], 37x) + Slot 3 (036-092-031, 9x; mutually exclusive with 057-034-056, 9x). |
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_RI_RE\|JA-RI\*-RE]] | `038-010-031` | Tier 1 (SPECULATIVE) | one who reveres the god (a status term on seals) |
 
 ## Source
 

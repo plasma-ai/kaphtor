@@ -66,7 +66,7 @@ di Mino; McAffee 2019; Tugendhaft 2018
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT117a\|HT117a]] | mītu | dead one (PN) | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT117a\|HT117a]] | mītu | personal name, 'Dead one' | SPECULATIVE |
 
 ## Onomasticon
 

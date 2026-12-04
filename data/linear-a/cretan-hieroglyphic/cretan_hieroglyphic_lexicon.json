@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "description": "Cretan Hieroglyphic word-level lexicon modeled directly on Linear A lexicon.json: one entry per verified or exploratory CH sign-group, with CH sign sequence, sign-value basis (Expanded-14 vs. Exp24 SPECULATIVE), reading, meaning, root, Proto-Semitic root, primary-source cognates, explicit symmetric 5-family rivals (Luwian/Hurrian/Egyptian), Linear A parallels, auto-populated corpus attestations from cretan_hieroglyphic_inscriptions.json, and ascending tier (0 UNASSIGNED, 1 SPECULATIVE, 2 CANDIDATE, 3 PROBABLE, 4 CONFIRMED).",
   "policy": {
     "merge_into_linear_a": false,
@@ -16,12 +16,12 @@
     "UNASSIGNED": "Tier 0: Structurally or economically anchored CH sign-group kept honestly unassigned as a negative control"
   },
   "summary": {
-    "total_entries": 30,
+    "total_entries": 58,
     "by_tier": {
       "tier_3_PROBABLE": 1,
       "tier_2_CANDIDATE": 7,
-      "tier_1_SPECULATIVE": 20,
-      "tier_0_UNASSIGNED": 2
+      "tier_1_SPECULATIVE": 44,
+      "tier_0_UNASSIGNED": 6
     }
   },
   "entries": [
@@ -503,7 +503,7 @@
           "raw_sequence": "056-031"
         }
       ],
-      "note": "Out-of-sample post-CHIC lock on Petras clay medallion PE_He_007 (a: X 056-031 | b: 30[). Forms an exact prefixal minimal pair with CHIC_061 a 042-056-031 (a-du-re)."
+      "note": "Out-of-sample post-CHIC lock on Petras clay medallion PE_He_007 (a: X 056-031 | b: 30[). Forms an exact prefixal minimal pair with CHIC_061 a 042-056-031 (a-du-re). Rival: Ḏū-ʾil 'He of El', a personal name with 031 as ʾil: Amorite ḎU+ʾIL-A, written ZU-I-LA and ZU-Ú-I-LA, beside ḎU+ʿADN-I and ḎU+DAWD-A (Gelb 1980); the same ḏū opens DU-NA*-MI*."
     },
     {
       "word": "KI-SA-DU",
@@ -679,6 +679,257 @@
       "note": "100% PROBABLE-core 3-sign sequence attested standalone on Archanes ivory 4-sided bar seal CHIC_315 (face I: a-sa || face H: sa-ra-ne) and as the second half of continuous KN_S_4_4_001 (042-019-019-095-052)."
     },
     {
+      "word": "A-DA*-JA",
+      "ch_sequence": "042-057-038",
+      "sign_value_basis": "042=a PROBABLE; 057=da SPECULATIVE; 038=ja CANDIDATE",
+      "reading": "ʾAdaya",
+      "meaning": "Adaya (personal name, the holder of an account)",
+      "root": "ʾ-d",
+      "proto_semitic": null,
+      "cognates": {
+        "Amarna Canaanite": "¹a-da-ya (EA 287:49); ad-da-ia (EA 254:37)",
+        "Ugaritic": "Bin-Addaya (Kinlaw 1967, 35); ảd 'father' (DULAT 15)",
+        "Akkadian (Old Babylonian)": "Adāya, Addaya, personal names",
+        "Amorite": "/ʔad/ 'lord, father' (Huffmon, as DULAT 15 cites it)"
+      },
+      "symmetric_rivals": {
+        "Luwian": "0 exact matches",
+        "Hurrian": "0 exact matches",
+        "Egyptian": "0 exact matches"
+      },
+      "linear_a_parallels": [
+        "A-DE 'Father', the hypocoristic ʾAdday (ZA 10b)"
+      ],
+      "tier": 1,
+      "confidence": "SPECULATIVE",
+      "confidence_score": 0.3,
+      "semantic_field": "personal_name",
+      "tags": [
+        "bulk_accounting",
+        "clay_bar",
+        "personal_name"
+      ],
+      "language_layer": "Semitic",
+      "language_family": "Semitic",
+      "attestation_count": 1,
+      "attestations": [
+        "CHIC_056"
+      ],
+      "attestation_details": [
+        {
+          "id": "CHIC_056",
+          "site": "Knossos",
+          "object_type": "Barre à 4 faces (Hh)",
+          "material": "clay",
+          "face": "delta",
+          "raw_sequence": "X 042-057-038 483 | 044-049 46"
+        }
+      ],
+      "note": "Knossos bar CHIC_056, face d: X a-da-ja 483, then 044-049 46, the share of about a tenth that each account on the bar pays (CHIC 1996, 108–109). The bar has three accounts: a-da-ja, na-re-sa (800 and 540) and a-da-na (800). A hypocoristic in -aya on ʾad 'father'. Rival: ʾadī-ya 'my father', a kin title. 057 is SPECULATIVE. One attestation."
+    },
+    {
+      "word": "A-DA*-NA*",
+      "ch_sequence": "042-057-070",
+      "sign_value_basis": "042=a PROBABLE; 057=da, 070=na SPECULATIVE",
+      "reading": "ʾadān-",
+      "meaning": "lord, master (the heading of an account)",
+      "root": "ʾ-d-n",
+      "proto_semitic": "*ʾadōn- 'lord, master (divine and secular)'",
+      "cognates": {
+        "Ugaritic": "ảdn (I) 'lord, master; noble father' (DULAT 19–20)",
+        "Amorite": "/ʔadanum/ 'lord, master' (Gelb, as DULAT 19 cites it)",
+        "Hebrew": "ʾādôn 'lord, master' (HALOT 12–13)",
+        "Linear A": "WA-DU-NI-MI 'and (to) the lord(s)' (HT 6b, HT 85b), the same noun in the genitive"
+      },
+      "symmetric_rivals": {
+        "Luwian": "*Attanawan(ni)- 'of Adana' (#231)",
+        "Hurrian": "Nuzi names A-ta-na, At-ta-nu (#434, #436)",
+        "Egyptian": "dn 'to sever, cut off' (#405)"
+      },
+      "linear_a_parallels": [],
+      "tier": 1,
+      "confidence": "SPECULATIVE",
+      "confidence_score": 0.3,
+      "semantic_field": "title",
+      "tags": [
+        "bulk_accounting",
+        "clay_bar",
+        "title"
+      ],
+      "language_layer": "Semitic",
+      "language_family": "Semitic",
+      "attestation_count": 1,
+      "attestations": [
+        "CHIC_056"
+      ],
+      "attestation_details": [
+        {
+          "id": "CHIC_056",
+          "site": "Knossos",
+          "object_type": "Barre à 4 faces (Hh)",
+          "material": "clay",
+          "face": "beta-epsilon",
+          "raw_sequence": "X 042-057-070 800 X 044-049 83"
+        }
+      ],
+      "note": "Knossos bar CHIC_056, face b-e: X a-da-na 800, then X 044-049 83, the portion of about a tenth that each heading on the bar pays (CHIC 1996, 109). The heading above it, 042-057-038 a-da-ja 483, differs in the last sign alone. Weak points: 070 = na is SPECULATIVE and fails the distributional tests, and 057 is SPECULATIVE. Rival: ʾadatt- 'lady' with 070 = ta (Ug. ảdt, syllabic a-da-ta-ya, DULAT 23); the town Adana. Rival: the personal name Adānu (Ug. ảdn II, DULAT 20; syllabic a-da-nu-um-mu), since a-da-ja beside it is the name Adaya. One attestation."
+    },
+    {
+      "word": "A-KI-TI*",
+      "ch_sequence": "042-016-050",
+      "sign_value_basis": "042=a PROBABLE; 016=ki CANDIDATE; 050=ti SPECULATIVE",
+      "reading": "akīti",
+      "meaning": "the akītu, the festival of barley harvest and sowing (a Sumerian loanword by way of Akkadian)",
+      "root": "akītu (Akkadian, from Sumerian á-ki-ti)",
+      "proto_semitic": null,
+      "cognates": {
+        "Sumerian": "a₂-ki-ti 'a festival at new year; month name', from Early Dynastic IIIa (ePSD2, akiti)",
+        "Akkadian": "akītu 'a festival and the temple in which the festival is celebrated', a foreign word (CAD A/1 267); a-ki-tum iš-ša-ka-an, ana a-ki-tim, Šamšī-Adad to Yasmaḫ-Addu at Mari (ARM 1 50:7, 13); rebīt a-ki-it DN at Terqa (MAOG 4 2:7, OB Hana; CAD A/1 270)"
+      },
+      "symmetric_rivals": {
+        "Luwian": "0 headword matches",
+        "Hurrian": "Nuzi names A-ki-it-ti-ir-wi, A-ki-id-du-ru (#154, #155), longer than the word",
+        "Egyptian": "ꜥgt 'roasted grain' (#1693)"
+      },
+      "linear_a_parallels": [],
+      "tier": 1,
+      "confidence": "SPECULATIVE",
+      "confidence_score": 0.3,
+      "semantic_field": "cult",
+      "tags": [
+        "nodule",
+        "festival",
+        "loanword"
+      ],
+      "language_layer": "Akkadian loanword (Sumerian origin)",
+      "language_family": "Semitic",
+      "attestation_count": 1,
+      "attestations": [
+        "CHIC_003"
+      ],
+      "attestation_details": [
+        {
+          "id": "CHIC_003",
+          "site": "Knossos",
+          "object_type": "Nodule (Ha)",
+          "material": "clay",
+          "face": "delta2",
+          "raw_sequence": "X 042-016-050"
+        }
+      ],
+      "note": "Face delta2 of the Knossos crescent CHIC_003, which also has KI-MA 'flour' (beta) and DA*-KI 'fine (meal)' (delta1): flour for the akītu. The Mari letter and the Terqa text are of the eighteenth century, the time of the Mari records of Kaptara; Linear A takes Akkadian words too (TE-RI tēri). Weak points: 050 is SPECULATIVE, and the word has no West Semitic or Aegean attestation. Rival: Egyptian ꜥgt 'roasted grain', which also suits a flour label. One attestation."
+    },
+    {
+      "word": "A-MA-[061]",
+      "ch_sequence": "042-054-061",
+      "sign_value_basis": "Expanded-14 + unvalued CH_061 (042=a PROBABLE, 054=ma CANDIDATE, 061=final -t/-ti?)",
+      "reading": "ʾamat / *a-ma-t",
+      "meaning": "maidservant, handmaid; maidservants where counted (6 docs: Knossos medallion #037, bulk bars #050 [250[], #058 [1,640], #062 [140/30/540], & elite 4-sided prisms #293 [Adromyloi] & #303—2/2 paired with 044-049 on face delta)",
+      "root": "ʾ-m-t",
+      "proto_semitic": {
+        "id": "2783",
+        "form": "*ʾam(a)t-"
+      },
+      "cognates": {
+        "Ugaritic": "ảmt (I) '(female) slave, maidservant'; ảmt yrḫ, ảmt ảṯrt, KTU 1.12 I 15–16 (DULAT 71)",
+        "Akkadian": "amtu 'slave girl, servant girl', written GEMÉ and totalled in lists (CAD A/2 80–85)",
+        "Hebrew": "ʾāmāh 'slave woman, maid' (HALOT 61)",
+        "Phoenician": "ʾmt 'slave-girl, servant' (DNWSI 70); names ʾMTBʿL, ʾMTʿŠTRT, ʾMTMLQRT (Benz 1972, 270)",
+        "Amorite": "ʾamtum 'slave girl'; names A-MA-AT-D-BA-A-LA, A-MA-TA-AN (Gelb 1980)"
+      },
+      "symmetric_rivals": {
+        "Luwian": "Compare Proto-Luwian *amatt(a)- (#68, Hieroglyphic Luwian) if 061=t-",
+        "Hurrian": "Compare Hurrian ammati 'grandfather' (Laroche GLH 47, cited in DULAT p. 71)",
+        "Egyptian": "0 direct Egyptian matches (mt #87 if 061=t-)"
+      },
+      "linear_a_parallels": [
+        "ZA 10b A-MI-TA 3 'handmaid'",
+        "KH 14 A-MA-JA (if 061 = ju)",
+        "HS Zg 1 / MA 1b / ZA 7b A-MA"
+      ],
+      "tier": 1,
+      "confidence": "SPECULATIVE",
+      "confidence_score": 0.3,
+      "semantic_field": "personnel",
+      "tags": [
+        "bulk_accounting",
+        "final_061",
+        "clay_seal_prosopography",
+        "title",
+        "shared_with_linear_a"
+      ],
+      "language_layer": "Semitic",
+      "language_family": "Semitic",
+      "attestation_count": 7,
+      "attestations": [
+        "CHIC_037",
+        "CHIC_050",
+        "CHIC_058",
+        "CHIC_062",
+        "CHIC_293",
+        "CHIC_303"
+      ],
+      "attestation_details": [
+        {
+          "id": "CHIC_037",
+          "site": "Knossos",
+          "object_type": "Médaillon (He)",
+          "material": "clay",
+          "face": "a",
+          "raw_sequence": "X 042-054-061"
+        },
+        {
+          "id": "CHIC_050",
+          "site": "Knossos",
+          "object_type": "Barre à 4 faces (Hh)",
+          "material": "clay",
+          "face": "alpha",
+          "raw_sequence": "X 042-054-061 250["
+        },
+        {
+          "id": "CHIC_058",
+          "site": "Knossos",
+          "object_type": "Barre à 4 faces (Hh)",
+          "material": "clay",
+          "face": "a",
+          "raw_sequence": "X 042-054-061 1640"
+        },
+        {
+          "id": "CHIC_062",
+          "site": "Knossos",
+          "object_type": "Barre à 4 faces (Hh)",
+          "material": "▲",
+          "face": "cB",
+          "raw_sequence": "]042-054-061"
+        },
+        {
+          "id": "CHIC_062",
+          "site": "Knossos",
+          "object_type": "Barre à 4 faces (Hh)",
+          "material": "▲",
+          "face": "dB",
+          "raw_sequence": "]042-054-061"
+        },
+        {
+          "id": "CHIC_293",
+          "site": "Adromili",
+          "object_type": "Prisme à 4 faces (S)",
+          "material": "Jaspe vert",
+          "face": "gamma",
+          "raw_sequence": "042-054-061"
+        },
+        {
+          "id": "CHIC_303",
+          "site": "Crete (provenance uncertain)",
+          "object_type": "Prisme à 4 faces (S)",
+          "material": "Calcédoine",
+          "face": "beta",
+          "raw_sequence": "042-054-061"
+        }
+      ],
+      "note": "6x attested across Clay and Stone Seals (Knossos #037, #050 [250[], #058 [1,640 dominant header], #062 [3 faces: 140/30/540]; prisms #293 & #303 both pairing 042-054-061 with 044-049 on delta). CH_061 has no entered value: it fails open-CV bigram significance (p_MC=0.205; FMV22 po null #17/52), though split-position LLO shows CH_061 is the #1 clay word-final sign (75.0%) snapping to #1/32 ti final-only. On CHIC_058 the six rows of faces b–d sum to 330 against 1,640 on face a, so the word there is the largest entry and no total of the others. The reading rests on the held 061 = final -t and is entered on the word's own evidence. Linear A has the word as A-MI-TA 3 (ZA 10b), with i for a, in a list counted by head. The word is a religious title in ảmt yrḫ and ảmt ảṯrt (KTU 1.12 I 15–16) and the first element of names of the type 'maidservant of DN', which suits the two seals, where it stands beside a name in -re. The feminine -t can go unwritten in the absolute, as in Linear A A-ZU-RA /ʾAṯirat/ (KN Zc 7) and in Middle Egyptian; it is kept in the construct and in the plural -āt, the two settings of this word: before a name on the seals, with counts on the bars. The bare ]042-054[ on the Malia seal CHIC_189 is broken at both ends. Rival: ʾammat 'cubit' (ảlp ảmt, KTU 4.247:30), which suits the counts and leaves the seals unexplained. Rival: 061 = ju, giving Linear A A-MA-JA (KH 14). Tested alone under firm anchors, 061 gives no significant value: ta ranks third on the crossword (p = 0.21), ju fifth."
+    },
+    {
       "word": "A-MI*-TA*/TI*",
       "ch_sequence": "042-040-049",
       "sign_value_basis": "Exp18 + Ventris crossword (042=a PROBABLE, 040=mi SPECULATIVE, 049=ta/ti SPECULATIVE)",
@@ -778,6 +1029,56 @@
       "note": "Out-of-sample Petras clay nodule PE_Ha_003 anchoring the clay-only 042-...-011 (a-...-i) circumfix (4/4 clay vs 0/6 seals, Fisher p=0.00476) and Kober-style minimal pair with Petras medallion PE_He_006 (042-023-049)."
     },
     {
+      "word": "A-RI*-TA*/TI*",
+      "ch_sequence": "042-023-049",
+      "sign_value_basis": "Exp24 (042=a PROBABLE; 023=ri SPECULATIVE p_MC=0.0125; 049=ta/ti SPECULATIVE t-row p_C_grid=0.0425)",
+      "reading": "ʾary-at / ʾarīti (Petras out-of-sample inflected stem)",
+      "meaning": "Petras clay-medallion entry partnering PE_Ha_003 c a-ri*-i* & PE_Hh_016 a …-a-ri*-[041] in an out-of-sample 3-way inflectional paradigm",
+      "root": "ʾ-r-y (tentative)",
+      "proto_semitic": null,
+      "cognates": {
+        "Ugaritic": "ảry (I) 'fellow, friend, kin' (DULAT p. 108)"
+      },
+      "symmetric_rivals": {
+        "Luwian": "No exact 3-syl match; short V-r-t stems possible",
+        "Hurrian": "ar- 'to give' + suffix",
+        "Egyptian": "jrt 'eye / deed'"
+      },
+      "linear_a_parallels": [
+        "PH 6 A-RI (2x)",
+        "HT 25a / ZA 8 A-RI-NI-TA",
+        "HT 118 A-RI-SU",
+        "PE 2 A-RI-PA"
+      ],
+      "tier": 1,
+      "confidence": "SPECULATIVE",
+      "confidence_score": 0.25,
+      "semantic_field": "administrative",
+      "tags": [
+        "post_chic",
+        "petras",
+        "inflection_paradigm",
+        "a_i_ti_alternation"
+      ],
+      "language_layer": "Semitic (tentative)",
+      "language_family": "Semitic",
+      "attestation_count": 1,
+      "attestations": [
+        "PE_He_006"
+      ],
+      "attestation_details": [
+        {
+          "id": "PE_He_006",
+          "site": "PE",
+          "object_type": "",
+          "material": "",
+          "face": "a",
+          "raw_sequence": "042-023-049"
+        }
+      ],
+      "note": "Out-of-sample Petras archive replication: PE_He_006 a 042-023-049 (a-ri*-ti*/ta*) pairs directly with PE_Ha_003 c 042-023-011 (a-ri*-i*) and PE_Hh_016 a …-042-023-041, independently replicating the CHIC clay-only a-…-i/ti circumfix alternation."
+    },
+    {
       "word": "A-SA-RE",
       "ch_sequence": "042-019-031",
       "sign_value_basis": "Expanded-14 (042=a PROBABLE, 019=sa PROBABLE, 031=re CANDIDATE)",
@@ -829,32 +1130,35 @@
       "word": "A-SI*",
       "ch_sequence": "042-053",
       "sign_value_basis": "Exp23 (042=a PROBABLE; 053=si SPECULATIVE)",
-      "reading": "ʾasi / *a-si",
-      "meaning": "exact match to Linear A HT 9b A-SI (counted '3' on Haghia Triada tablet; Phaistos clay sealing CHIC_151)",
-      "root": null,
-      "proto_semitic": null,
+      "reading": "ʾāsiy / *a-si",
+      "meaning": "physician, a title (seal impression on the Phaistos clay sealing CHIC_151, stamped three times)",
+      "root": "ʾ-s-y",
+      "proto_semitic": {
+        "id": "4409",
+        "form": "*ʾsy"
+      },
       "cognates": {
-        "Linear A": "A-SI on Haghia Triada tablet HT 9b (A-SI 3)"
+        "Akkadian": "asû 'physician', from Old Akkadian on (CAD A/2, s.v. asû A)",
+        "Amorite": "ʔāsiy 'physician'",
+        "Aramaic": "ʾsy 'physician' (DNWSI 88)"
       },
       "symmetric_rivals": {
         "Luwian": "Compare *asiya- (#197 'love')",
         "Hurrian": "0 exact matches",
         "Egyptian": "0 exact matches"
       },
-      "linear_a_parallels": [
-        "HT9b"
-      ],
+      "linear_a_parallels": [],
       "tier": 1,
       "confidence": "SPECULATIVE",
       "confidence_score": 0.3,
-      "semantic_field": "administrative",
+      "semantic_field": "title",
       "tags": [
         "sealing",
         "exp23",
-        "linear_a_match"
+        "title"
       ],
-      "language_layer": "Unassigned",
-      "language_family": "Unassigned",
+      "language_layer": "Semitic",
+      "language_family": "Semitic",
       "attestation_count": 1,
       "attestations": [
         "CHIC_151"
@@ -869,14 +1173,65 @@
           "raw_sequence": "042-053 ><"
         }
       ],
-      "note": "Second exact Linear A hit for cross-media lock CH_053=si (giving CH_053 2/3 exact LA word hits, tying the maximum possible in all 32 free syllables; 5-sign p_word=0.0320)."
+      "note": "A seal carries a title or a name, and the group belongs with the two-sign seal groups that open with 042 (a-sa 16 times, a-ja 5). 053 = si serves this reading and ka-si 'cup'. CHIC marks the direction as open, so si-a is not excluded. Rival: the personal name Asi (Ebla a-si and a-si ma-lik; Amorite A-SI-IM, Gelb 1980; Ugaritic ảsyy, DULAT 111, etymology uncertain). Linear A A-SI gives no support: HT 9b .2–3 has both signs dotted and A-RU is not excluded (GORILA I 19)."
+    },
+    {
+      "word": "DA*-KA-[061]",
+      "ch_sequence": "057-047-061",
+      "sign_value_basis": "057=da SPECULATIVE, 047=ka CANDIDATE, 061=final -t (held)",
+      "reading": "daqqat / *da-ka-t",
+      "meaning": "ewe, a female head of small livestock (Knossos medallion CHIC_032 b, opposite du-ka-re 'male animal' on face a)",
+      "root": "d-q-q",
+      "proto_semitic": {
+        "id": "1654",
+        "form": "*diḳ(ḳ)-"
+      },
+      "cognates": {
+        "Ugaritic": "dqt (I) 'small, fine'; 'sacrificial ewe, sheep', passim in cultic texts, dqt l DN; dqt w gdlt (DULAT 276)",
+        "Hebrew": "dqq 'to become fine' (HALOT 229)"
+      },
+      "symmetric_rivals": {
+        "Luwian": "0 exact matches",
+        "Hurrian": "Hurro-Akkadian da-ki-tum, a goddess, itself the Semitic word (cited DULAT 276)",
+        "Egyptian": "dqw 'flour' (Watson, cited DULAT 276)"
+      },
+      "linear_a_parallels": [
+        "DA-KI-TI, JA-DI-KI-TU (Diqqitu, the goddess; the same root)"
+      ],
+      "tier": 1,
+      "confidence": "SPECULATIVE",
+      "confidence_score": 0.3,
+      "semantic_field": "livestock",
+      "tags": [
+        "medallion",
+        "final_061",
+        "feminine",
+        "male_female_pair"
+      ],
+      "language_layer": "Semitic",
+      "language_family": "Semitic",
+      "attestation_count": 1,
+      "attestations": [
+        "CHIC_032"
+      ],
+      "attestation_details": [
+        {
+          "id": "CHIC_032",
+          "site": "Knossos",
+          "object_type": "Médaillon (He)",
+          "material": "clay",
+          "face": "b",
+          "raw_sequence": "X 057-047-061"
+        }
+      ],
+      "note": "CHIC_032 has X du-ka-re X ti-ki on face a and X da-ka-[061] alone on face b, where the central zone is erased (CHIC p. 87). du-ka-re is dakaru 'male animal' (DULAT 267), so the two faces set a male beside a female, as the cultic lists set dqt beside gdlt. q is written with the k-sign, as in da-ki. Rival: the goddess Daqqat, 'the Little One' (dqt, DULAT 276, sense 3), the Diqqitu of Linear A JA-DI-KI-TU. The reading rests on the held 061 = final -t."
     },
     {
       "word": "DA*-KI",
       "ch_sequence": "057-016",
       "sign_value_basis": "Exp18 (057=da SPECULATIVE, 016=ki CANDIDATE)",
       "reading": "daqq- / *da-ki",
-      "meaning": "fine, small (or PN/commodity; Knossos nodule CHIC_003 delta1; exact match to Linear A HT 6b DA-KI)",
+      "meaning": "fine (meal), a flour or powder (Knossos crescent CHIC_003 delta1, beside KI-MA 'flour' on face beta)",
       "root": "d-q-q",
       "proto_semitic": {
         "id": "1654",
@@ -884,24 +1239,23 @@
       },
       "cognates": {
         "Ugaritic": "dq (I) 'small, fine' (DULAT p. 275; feminine dqt p. 276)",
-        "Linear A": "DA-KI on Haghia Triada tablet HT 6b (also compound DA-KI-TI-PA-KU on KN Zc 6)"
+        "Eblaite": "du-gu/gúm, duqqum, 'a kind of flour or powder' (Bonechi NABU 1992/13, cited DULAT p. 275)",
+        "Akkadian": "daqqu 'small, fine'; saḥlê daqqātim 'cress-seeds, finely ground' (CAD D 107, OB)"
       },
       "symmetric_rivals": {
         "Luwian": "0 exact matches",
         "Hurrian": "0 exact matches",
         "Egyptian": "0 exact matches"
       },
-      "linear_a_parallels": [
-        "HT6b"
-      ],
+      "linear_a_parallels": [],
       "tier": 1,
       "confidence": "SPECULATIVE",
       "confidence_score": 0.3,
-      "semantic_field": "administrative",
+      "semantic_field": "commodity",
       "tags": [
         "nodule",
         "exp18",
-        "linear_a_match"
+        "commodity"
       ],
       "language_layer": "Semitic",
       "language_family": "Semitic",
@@ -919,7 +1273,117 @@
           "raw_sequence": "X 057-016"
         }
       ],
-      "note": "Exact Linear A match (HT 6b DA-KI) from the Exp18 quartet (CH_057=da #1/48 Clay & ALL, p_MC=0.0140)."
+      "note": "From the Exp18 quartet (CH_057=da #1/48 Clay & ALL, p_MC=0.0140). Linear A DA-KI gives no support: HT 6b .5 has both signs dotted on a palimpsest face (GORILA I 13). See KI-MA."
+    },
+    {
+      "word": "DA*-NA*",
+      "ch_sequence": "043-070",
+      "sign_value_basis": "043=da, 070=na SPECULATIVE",
+      "reading": "dann-",
+      "meaning": "vat, storage jar",
+      "root": "d-n-n",
+      "proto_semitic": "*dann- 'barrel'",
+      "cognates": {
+        "Ugaritic": "dn (II) 'vessel, vat' (DULAT 273)",
+        "Akkadian": "dannu 'vat' (CAD D 98, as DULAT cites it)",
+        "Arabic": "dann 'wine-jar' (Lane 918, as DULAT cites it)"
+      },
+      "symmetric_rivals": {
+        "Luwian": "*tan(i)- 'soul' (#1573), *tannas(a)- 'a type of bread' (#1582)",
+        "Hurrian": "tan- 'to do, to make' (#815)",
+        "Egyptian": "dn 'to sever, cut off' (#405)"
+      },
+      "linear_a_parallels": [],
+      "tier": 1,
+      "confidence": "SPECULATIVE",
+      "confidence_score": 0.25,
+      "semantic_field": "vessel",
+      "tags": [
+        "bulk_accounting",
+        "clay_bar",
+        "medallion"
+      ],
+      "language_layer": "Semitic",
+      "language_family": "Semitic",
+      "attestation_count": 2,
+      "attestations": [
+        "CHIC_039",
+        "CHIC_042"
+      ],
+      "attestation_details": [
+        {
+          "id": "CHIC_039",
+          "site": "Knossos",
+          "object_type": "Médaillon (He)",
+          "material": "clay",
+          "face": "a",
+          "raw_sequence": "X 056-023 X 043-070 X 020-077"
+        },
+        {
+          "id": "CHIC_042",
+          "site": "Knossos",
+          "object_type": "(He)",
+          "material": "clay",
+          "face": "alpha",
+          "raw_sequence": "X 037-011-029 X 043-070 100"
+        }
+      ],
+      "note": "CHIC_042 alpha: X 037-011-029 X da-na 100, the 100 lightly incised (CHIC apparatus); CHIC_039 a: X du-ri* X da-na X pi*-ru, with no number. Weak points: two signs, both SPECULATIVE; 070 = na fails the distributional tests. Rival: Ug. dn (I) 'judgment, case' (DULAT 273). Two documents, one site."
+    },
+    {
+      "word": "DA*-RE-TA*/TI*",
+      "ch_sequence": "057-013-049",
+      "sign_value_basis": "057=da, 049=ta SPECULATIVE; 013=re CANDIDATE",
+      "reading": "dārat- / dār + TI",
+      "meaning": "estate, household",
+      "root": "d-w-r",
+      "proto_semitic": null,
+      "cognates": {
+        "Hebrew": "dôr 'dwelling' (Isa 38:12)",
+        "Arabic": "dār 'house'",
+        "Linear A": "DA-RE (seven documents); TI after each partner's name on HT 104 (I-DU-TI)"
+      },
+      "symmetric_rivals": {
+        "Luwian": "0 headword matches",
+        "Hurrian": "0 headword matches",
+        "Egyptian": "ḏrt 'hand' (#222), ṯrt 'willow' (#1480)"
+      },
+      "linear_a_parallels": [],
+      "tier": 1,
+      "confidence": "SPECULATIVE",
+      "confidence_score": 0.3,
+      "semantic_field": "administrative",
+      "tags": [
+        "bulk_accounting",
+        "clay_bar",
+        "medallion"
+      ],
+      "language_layer": "Semitic",
+      "language_family": "Semitic",
+      "attestation_count": 2,
+      "attestations": [
+        "CHIC_038",
+        "CHIC_054"
+      ],
+      "attestation_details": [
+        {
+          "id": "CHIC_038",
+          "site": "Knossos",
+          "object_type": "Médaillon (He)",
+          "material": "clay",
+          "face": "b",
+          "raw_sequence": "X 057-013-049 X 057-069-070 110"
+        },
+        {
+          "id": "CHIC_054",
+          "site": "Knossos",
+          "object_type": "Barre à 4 faces (Hh)",
+          "material": "clay",
+          "face": "alpha",
+          "raw_sequence": "]042-061[ ]110 X 057-013-049 170"
+        }
+      ],
+      "note": "Both attestations stand among bulk counts (110, 170). With 049 = ta the word is DA-RE with the feminine ending -at; with the published ti it is DA-RE and TI (a share). Weak points: 057 and 049 are SPECULATIVE. Rival: Ug. dr 'circle, association' (DULAT p. 277). Two documents, one site."
     },
     {
       "word": "DA*-RI*",
@@ -975,6 +1439,51 @@
         }
       ],
       "note": "Cross-media attestation (Knossos clay bar CHIC_049 beta: 20 & seal CHIC_243); also extended on Knossos medallion CHIC_039 b as 057-023-051 (da*-ri*-[051] 120, cf. LA DA-RI-DA)."
+    },
+    {
+      "word": "DA*-RU*-[061]",
+      "ch_sequence": "057-092-061",
+      "sign_value_basis": "057=da SPECULATIVE, 092=ru SPECULATIVE, 061=final -t (held)",
+      "reading": "dart / *da-ru-t",
+      "meaning": "bran, chaff (counted 290 on Knossos bar CHIC_052 b)",
+      "root": "d-r-y",
+      "proto_semitic": null,
+      "cognates": {
+        "Ugaritic": "drt (I) 'bran, chaff', counted beside seed in KTU 4.243 and issued for the cattle, drt l ảlpm, KTU 4.636 (DULAT 280)"
+      },
+      "symmetric_rivals": {
+        "Luwian": "0 exact matches",
+        "Hurrian": "0 exact matches",
+        "Egyptian": "0 exact matches"
+      },
+      "linear_a_parallels": [],
+      "tier": 1,
+      "confidence": "SPECULATIVE",
+      "confidence_score": 0.25,
+      "semantic_field": "commodity",
+      "tags": [
+        "clay_bar",
+        "final_061",
+        "feminine",
+        "bulk_accounting"
+      ],
+      "language_layer": "Semitic",
+      "language_family": "Semitic",
+      "attestation_count": 1,
+      "attestations": [
+        "CHIC_052"
+      ],
+      "attestation_details": [
+        {
+          "id": "CHIC_052",
+          "site": "Knossos",
+          "object_type": "Barre à 4 faces (Hh)",
+          "material": "clay",
+          "face": "beta",
+          "raw_sequence": "]X 057-092-061 290"
+        }
+      ],
+      "note": "CHIC_052 b reads ]X da-ru-[061] 290, with the bar broken before the X (CHIC p. 105). A bulk fodder item suits the count and the company of entries in the hundreds. The stem occurs without 061 after 006: ]006-057-092 | 105[ (CHIC_063) and 006-057-092 (seal CHIC_243). Rival: Aramaic dārtā 'dwelling, court'. The u of ru is the empty vowel of the cluster. The reading rests on the held 061 = final -t."
     },
     {
       "word": "DA*-SU*-DU",
@@ -1094,6 +1603,113 @@
       "note": "Prefixal da- extension of su*-du (CHIC_049: 6400). Unlike elite hard-stone Slot-3 rival 036-092-031 (8.9x HARD, p=0.0108), da-su*-du is class-universal (4/57 HARD vs 4/46 SOFT, p=1.000)."
     },
     {
+      "word": "DU-NA*-MI*",
+      "ch_sequence": "056-070-040",
+      "sign_value_basis": "056=du CANDIDATE; 070=na, 040=mi SPECULATIVE",
+      "reading": "ḏū-naʿmi",
+      "meaning": "He of Grace (personal name)",
+      "root": "n-ʿ-m",
+      "proto_semitic": "*nʕm 'to be good'",
+      "cognates": {
+        "Linear A": "DU-NE-MI ḏū-naʿmi, one man on HT 127a",
+        "Ugaritic": "nʿm (II) 'grace, elegance, comeliness; delight' (DULAT 605–606)",
+        "Amorite": "NA-MI-ᵈDA-GAN, NA-AḪ-MI (Gelb 1980, nos. 4999, 4893)"
+      },
+      "symmetric_rivals": {
+        "Luwian": "0 headword matches",
+        "Hurrian": "0 headword matches",
+        "Egyptian": "ṯnm 'a kind of drink' (#671), tnm 'to go astray' (#673)"
+      },
+      "linear_a_parallels": [
+        "HT 127a DU-NE-MI"
+      ],
+      "tier": 1,
+      "confidence": "SPECULATIVE",
+      "confidence_score": 0.3,
+      "semantic_field": "personal_name",
+      "tags": [
+        "seal",
+        "prism",
+        "personal_name"
+      ],
+      "language_layer": "Semitic",
+      "language_family": "Semitic",
+      "attestation_count": 1,
+      "attestations": [
+        "CHIC_298"
+      ],
+      "attestation_details": [
+        {
+          "id": "CHIC_298",
+          "site": "Crete (provenance unknown)",
+          "object_type": "Prisme à 4 faces (S)",
+          "material": "Cornaline",
+          "face": "alpha",
+          "raw_sequence": "X 056-070-040"
+        }
+      ],
+      "note": "Face alpha of the four-sided carnelian prism CHIC_298, after X; the other faces have 038-010-031 ja-ri*-re, 044-005 and 044-049, and one unread group. A name stands where a name can stand, beside the status formulas. Linear A writes the same name with NE, the ʿ colouring the vowel. Weak points: 070 and 040 are SPECULATIVE. One attestation."
+    },
+    {
+      "word": "I*-DU",
+      "ch_sequence": "011-056",
+      "sign_value_basis": "Exp24 (011=i SPECULATIVE p_MC=0.0080; 056=du CANDIDATE)",
+      "reading": "yadu / idu (Knossos *153 grain-administration crescent & seal term)",
+      "meaning": "Knossos *153 (GRA wheat) crescent transaction/department term recurring across 3 Knossos crescents (#013, #015 [both stamped by seal #167 049-070-070], #024 [*153 grain]) & stone seal #297",
+      "root": "y-d (tentative; short 2-syl form)",
+      "proto_semitic": null,
+      "cognates": {
+        "Ugaritic": "yd (I) 'hand; portion, share, side' (DULAT pp. 939–941; Heb. yād, Akk. idu 'arm, wage, hire')"
+      },
+      "symmetric_rivals": {
+        "Luwian": "Compare Proto-Luwian *aya-(di) (#254)",
+        "Hurrian": "0 exact Hurrian root hits",
+        "Egyptian": "0 exact Middle Egyptian root hits"
+      },
+      "linear_a_parallels": [
+        "HT 104 I-DU-TI",
+        "HT 13 I-DU-NE-SI"
+      ],
+      "tier": 1,
+      "confidence": "SPECULATIVE",
+      "confidence_score": 0.25,
+      "semantic_field": "administrative",
+      "tags": [
+        "knossos_crescent",
+        "grain_153",
+        "clay_seal_prosopography",
+        "exp24"
+      ],
+      "language_layer": "Semitic (tentative)",
+      "language_family": "Semitic",
+      "attestation_count": 4,
+      "attestations": [
+        "CHIC_015",
+        "CHIC_013",
+        "CHIC_024",
+        "CHIC_297"
+      ],
+      "attestation_details": [
+        {
+          "id": "CHIC_024",
+          "site": "Knossos",
+          "object_type": "Nodule (Ha)",
+          "material": "clay",
+          "face": "gamma",
+          "raw_sequence": "X 011-056"
+        },
+        {
+          "id": "CHIC_297",
+          "site": "Crete (provenance unknown)",
+          "object_type": "Prisme à 4 faces (S)",
+          "material": "Cornaline blanche",
+          "face": "gamma",
+          "raw_sequence": "011-056 ><"
+        }
+      ],
+      "note": "Knossos *153 grain-administration triad (comparative pass–27): #013 (•-062-011-056) & #015 (]011-056[) are both stamped by the exact same seal #167 (049-070-070), #024 pairs X 011-056 directly with *153 GRA under seal #142 (matching #026 X 011-092 + *153), and #297 engraves 011-056 on a stone prism. Held tier 1 due to short 2-syllable length and SPECULATIVE 011=i."
+    },
+    {
       "word": "I*-JA-TE*",
       "ch_sequence": "011-038-029",
       "sign_value_basis": "Exp24 (011=i SPECULATIVE, 038=ja CANDIDATE, 029=te SPECULATIVE)",
@@ -1144,6 +1760,353 @@
       "note": "Exact 3-syllable Linear A match (PH Zb 4 I-JA-TE) unlocked by blind Ventris C-grid discovery CH_029=te (4/4 t-row p_C_grid=0.0475, matching graphic AB 04 = te) + cross-media lock CH_011=i (p_MC=0.0080). 0 Luwian, 0 Hurrian, 0 Egyptian rivals."
     },
     {
+      "word": "JA-RI*-RE",
+      "ch_sequence": "038-010-031",
+      "sign_value_basis": "038=ja CANDIDATE; 010=ri SPECULATIVE; 031=re CANDIDATE",
+      "reading": "yariʾ ʾil",
+      "meaning": "one who reveres the god (a status term on seals)",
+      "root": "y-r-ʾ",
+      "proto_semitic": "*yarVʾ- 'to fear, be afraid, revere'",
+      "cognates": {
+        "Hebrew": "yārēʾ 'fearing', with the god in the genitive: yᵉrēʾ YHWH, pl. yirʾê YHWH (HALOT 433)",
+        "Ugaritic": "/y-r-ʔ/ 'to be afraid, frightened' (DULAT 962)"
+      },
+      "symmetric_rivals": {
+        "Luwian": "*Yariri- (man's name, an official and ruler of Carchemish, #2150), the whole word; *i(ya)rri(ya)- 'representation' (#710)",
+        "Hurrian": "0 headword matches",
+        "Egyptian": "jrj 'keeper' in the titles jrj-ꜥt 'room-keeper' (#591) and jrj-pꜥt 'hereditary nobleman' (#1367)"
+      },
+      "linear_a_parallels": [],
+      "tier": 1,
+      "confidence": "SPECULATIVE",
+      "confidence_score": 0.3,
+      "semantic_field": "title",
+      "tags": [
+        "seal_formula",
+        "prism",
+        "title"
+      ],
+      "language_layer": "Semitic",
+      "language_family": "Semitic",
+      "attestation_count": 23,
+      "attestations": [
+        "CHIC_162",
+        "CHIC_169",
+        "CHIC_195",
+        "CHIC_218",
+        "CHIC_242",
+        "CHIC_248",
+        "CHIC_250",
+        "CHIC_257",
+        "CHIC_261",
+        "CHIC_262",
+        "CHIC_263",
+        "CHIC_272",
+        "CHIC_274",
+        "CHIC_279",
+        "CHIC_284",
+        "CHIC_293",
+        "CHIC_298",
+        "CHIC_299",
+        "CHIC_300",
+        "CHIC_302",
+        "CHIC_309",
+        "CHIC_312",
+        "CHIC_314"
+      ],
+      "attestation_details": [
+        {
+          "id": "CHIC_162",
+          "site": "Knossos",
+          "object_type": "Nodule (I)",
+          "material": "clay",
+          "face": "alpha",
+          "raw_sequence": "X 038-010-031"
+        },
+        {
+          "id": "CHIC_169",
+          "site": "Knossos",
+          "object_type": "Scellé (I)",
+          "material": "clay",
+          "face": "alpha",
+          "raw_sequence": "038-010-031"
+        },
+        {
+          "id": "CHIC_195",
+          "site": "Crete (provenance uncertain)",
+          "object_type": "Cachet elliptique (S)",
+          "material": "Jaspe vert. ▲",
+          "face": "α",
+          "raw_sequence": "038-010-031"
+        },
+        {
+          "id": "CHIC_218",
+          "site": "Crete (provenance unknown)",
+          "object_type": "Prisme a 3 faces (S)",
+          "material": "Steatite brunatre",
+          "face": "gamma",
+          "raw_sequence": "038-010-031"
+        },
+        {
+          "id": "CHIC_242",
+          "site": "Crete (provenance unknown)",
+          "object_type": "(S)",
+          "material": "",
+          "face": "beta",
+          "raw_sequence": "038-010-031"
+        },
+        {
+          "id": "CHIC_248",
+          "site": "Palaikastro",
+          "object_type": "Prisme à 3 faces (S)",
+          "material": "Stéatite blanche",
+          "face": "alpha",
+          "raw_sequence": "038-010-031"
+        },
+        {
+          "id": "CHIC_250",
+          "site": "Zakros",
+          "object_type": "Prisme à 3 faces (S)",
+          "material": "Stéatite brunâtre",
+          "face": "gamma",
+          "raw_sequence": "038-010-031"
+        },
+        {
+          "id": "CHIC_257",
+          "site": "Crete (provenance unknown)",
+          "object_type": "Prisme à 3 faces (S)",
+          "material": "Cornaline rouge",
+          "face": "alpha",
+          "raw_sequence": "038-010-031"
+        },
+        {
+          "id": "CHIC_261",
+          "site": "Crete (provenance unknown)",
+          "object_type": "Prisme à 3 faces (S)",
+          "material": "Agate blanche ou calcédoine",
+          "face": "beta",
+          "raw_sequence": "038-010-031"
+        },
+        {
+          "id": "CHIC_262",
+          "site": "Crete (provenance unknown)",
+          "object_type": "Prisme à 3 faces (S)",
+          "material": "Basalte ?",
+          "face": "beta",
+          "raw_sequence": "038-010-031"
+        },
+        {
+          "id": "CHIC_263",
+          "site": "Crete (provenance unknown)",
+          "object_type": "Prisme à 3 faces (S)",
+          "material": "Jaspe vert",
+          "face": "beta",
+          "raw_sequence": "038-010-031"
+        },
+        {
+          "id": "CHIC_272",
+          "site": "Mirabello (region)",
+          "object_type": "(S)",
+          "material": "",
+          "face": "alpha",
+          "raw_sequence": "X 038-010-031"
+        },
+        {
+          "id": "CHIC_274",
+          "site": "Mirabello (region)",
+          "object_type": "(S)",
+          "material": "",
+          "face": "gamma",
+          "raw_sequence": "038-010-031"
+        },
+        {
+          "id": "CHIC_279",
+          "site": "Crete (provenance uncertain)",
+          "object_type": "Prisme à 4 faces (S)",
+          "material": "Stéatite vert clair",
+          "face": "gamma",
+          "raw_sequence": "038-010-031"
+        },
+        {
+          "id": "CHIC_284",
+          "site": "Crete (provenance uncertain)",
+          "object_type": "Prisme à 4 faces (S)",
+          "material": "Stéatite crème",
+          "face": "beta",
+          "raw_sequence": "038-010-031"
+        },
+        {
+          "id": "CHIC_293",
+          "site": "Adromili",
+          "object_type": "Prisme à 4 faces (S)",
+          "material": "Jaspe vert",
+          "face": "beta",
+          "raw_sequence": "038-010-031"
+        },
+        {
+          "id": "CHIC_298",
+          "site": "Crete (provenance unknown)",
+          "object_type": "Prisme à 4 faces (S)",
+          "material": "Cornaline",
+          "face": "gamma",
+          "raw_sequence": "X 038-010-031"
+        },
+        {
+          "id": "CHIC_299",
+          "site": "Crete (provenance uncertain)",
+          "object_type": "Prisme à 4 faces (S)",
+          "material": "Jaspe vert",
+          "face": "delta",
+          "raw_sequence": "038-010-031"
+        },
+        {
+          "id": "CHIC_300",
+          "site": "Crete (provenance uncertain)",
+          "object_type": "Prisme à 4 faces (S)",
+          "material": "Stéatite jaune pâle",
+          "face": "beta",
+          "raw_sequence": "038-010-031"
+        },
+        {
+          "id": "CHIC_302",
+          "site": "Crete (provenance uncertain)",
+          "object_type": "Prisme à 4 faces (S)",
+          "material": "Calcédoine",
+          "face": "delta",
+          "raw_sequence": "038-010-031"
+        },
+        {
+          "id": "CHIC_309",
+          "site": "Pyrgos",
+          "object_type": "Prisme à 4 faces (S)",
+          "material": "Jaspe vert",
+          "face": "gamma",
+          "raw_sequence": "038-010-031"
+        },
+        {
+          "id": "CHIC_312",
+          "site": "Xida",
+          "object_type": "Prisme à 4 faces (S)",
+          "material": "Jaspe vert foncé",
+          "face": "alpha",
+          "raw_sequence": "038-010-031"
+        },
+        {
+          "id": "CHIC_314",
+          "site": "Neapolis",
+          "object_type": "Prisme à 8 faces (S)",
+          "material": "Agate veinée",
+          "face": "epsilon",
+          "raw_sequence": "038-010-031"
+        }
+      ],
+      "note": "A formula of stone seals from Knossos to Sitia and Zakros, most of them prisms; 14 more seals have the short form 038-010 ja-ri* 'one who reveres', and no seal has both. It shares seals with 044-049, 044-005 and 036-092(-031). Linear A's pairs X / X-RE are names whose longer form ends in a god (PA-JA / PA-JA-RE). Weak points: 010 is SPECULATIVE; the Linear A tablets, some centuries later, write final ʾil as -RO and -RE-JU (DI-NA-RO, SA-RE-JU); Linear A has no JA-RI. On the 11 seals that also have 036-092, -031 ends both formulas or neither on 8 (Fisher p = 0.28). Rival: Luwian *Yariri-, a man's name, which takes the three signs as one word and leaves the short form unexplained; Ug. yrṯ 'heir' (DULAT 967–968)."
+    },
+    {
+      "word": "KA-NA*",
+      "ch_sequence": "047-070",
+      "sign_value_basis": "047=ka CANDIDATE; 070=na SPECULATIVE",
+      "reading": "Qanay",
+      "meaning": "Qanay (personal name, the short form of Qanāʾil)",
+      "root": "q-n-y",
+      "proto_semitic": "*qVnVy- 'acquire, create'",
+      "cognates": {
+        "Phoenician": "QNY II 'Qanay, short form of qnʾl' (Krahmalkov 2000, 429)",
+        "Ugaritic": "qny 'to acquire; to create; to procreate' (DULAT 696)"
+      },
+      "symmetric_rivals": {
+        "Luwian": "no headword",
+        "Hurrian": "no headword",
+        "Egyptian": "no headword"
+      },
+      "linear_a_parallels": [
+        "KA-NA (HT 23a, HT 123+124b), 'aromatic reed'"
+      ],
+      "tier": 1,
+      "confidence": "SPECULATIVE",
+      "confidence_score": 0.25,
+      "semantic_field": "personal_name",
+      "tags": [
+        "personal_name",
+        "hypocoristic",
+        "seal"
+      ],
+      "language_layer": "Semitic",
+      "language_family": "Semitic",
+      "attestation_count": 2,
+      "attestations": [
+        "CHIC_286",
+        "PE_S_1_1_002"
+      ],
+      "attestation_details": [
+        {
+          "id": "CHIC_286",
+          "site": "Malia",
+          "object_type": "Prisme à 4 faces (S)",
+          "material": "Jaspe vert",
+          "face": "beta",
+          "raw_sequence": "047-070 ><"
+        },
+        {
+          "id": "PE_S_1_1_002",
+          "site": "PE",
+          "object_type": "Seal (PTSK15.2079) with oval base in pink-orange carnelian, 'foliate back seal' category. Found summer 2015 by Tsipopoulou in the Protopalatial cemetery. Face divided by three horizontal lines; upper half inscribed with sequence 047-070, also attested on #286.beta (four-faced steatite prism, possibly from Malia, CMS III 1, no. 235).",
+          "material": "",
+          "face": "a",
+          "raw_sequence": "047-070"
+        }
+      ],
+      "note": "CHIC_286 beta, a green jasper prism with ja-ri* on face alpha; PE_S_1_1_002, a carnelian seal from the Petras cemetery. The full name KA-NA*-RE is an entry of 80 on the Knossos bar CHIC_058. Weak point: 070 = na fails the distributional tests. Rival: Linear A KA-NA 'aromatic reed', a commodity, which a seal face does not suit. Two documents, two sites."
+    },
+    {
+      "word": "KA-NA*-RE",
+      "ch_sequence": "047-070-031",
+      "sign_value_basis": "047=ka CANDIDATE; 070=na SPECULATIVE; 031=re CANDIDATE",
+      "reading": "Qanāʾil",
+      "meaning": "Qanāʾil, 'El has created' (personal name)",
+      "root": "q-n-y + ʾil",
+      "proto_semitic": "*qVnVy- 'acquire, create'",
+      "cognates": {
+        "Phoenician": "QNʾL 'Qano-ʾIl, God created' (Krahmalkov 2000, 428; Benz 1972, 266)",
+        "Akkadian": "Qanā-ilu, Ilu-qanā (Tallqvist, Names 99, 183, as HALOT 60 cites them)",
+        "Hebrew": "אֶלְקָנָה 'God created' (HALOT 60); קנואל (KAI 215)",
+        "Ugaritic": "qny 'to acquire; to create; to procreate' (DULAT 696); qnmlk, PN (KTU 4.63 I 21; DULAT 695)"
+      },
+      "symmetric_rivals": {
+        "Luwian": "no headword",
+        "Hurrian": "no headword",
+        "Egyptian": "no headword"
+      },
+      "linear_a_parallels": [],
+      "tier": 1,
+      "confidence": "SPECULATIVE",
+      "confidence_score": 0.25,
+      "semantic_field": "personal_name",
+      "tags": [
+        "personal_name",
+        "theophoric",
+        "clay_bar",
+        "bulk_accounting"
+      ],
+      "language_layer": "Semitic",
+      "language_family": "Semitic",
+      "attestation_count": 1,
+      "attestations": [
+        "CHIC_058"
+      ],
+      "attestation_details": [
+        {
+          "id": "CHIC_058",
+          "site": "Knossos",
+          "object_type": "Barre à 4 faces (Hh)",
+          "material": "clay",
+          "face": "b",
+          "raw_sequence": "047-070-031 80 078-032-034 50"
+        }
+      ],
+      "note": "CHIC_058 b: ka-na-re 80, an entry on a Knossos bar. The short form KA-NA* stands on two seals. 031 is the one ending of CH that is added to standing stems more often than chance (5 of the 12 word types whose stem stands alone, Fisher p = 0.0003), and it is read ʾil as in JA-RI*-RE. Weak point: 070 = na fails the distributional tests. Rival: kn 'fixed, immutable' (DULAT 443) with ʾil. One document."
+    },
+    {
       "word": "KA-SI*",
       "ch_sequence": "047-053",
       "sign_value_basis": "Exp23 (047=ka CANDIDATE; 053=si SPECULATIVE)",
@@ -1156,17 +2119,14 @@
       },
       "cognates": {
         "Ugaritic": "ks (I) 'cup, goblet' (DULAT pp. 454–455); kṯ (I) 'flask, bottle, jar; a measure and a container' (DULAT p. 466, SED 3866)",
-        "Akkadian": "kāsu 'cup, goblet' (CAD K 253)",
-        "Linear A": "KA-SI on Haghia Triada nodule HT Wa 1027"
+        "Akkadian": "kāsu 'cup, goblet' (CAD K 253)"
       },
       "symmetric_rivals": {
         "Luwian": "Hittite kazzi (container, cited in DULAT p. 454); compare Luw. *kasi-",
         "Hurrian": "Hurrian /kazi=/ (KBo 32 14 I 56, < Akk. kāsu, cited in DULAT p. 454)",
         "Egyptian": "Egyptian ku=ṯi₂ 'cup, goblet' (cited in DULAT p. 454)"
       },
-      "linear_a_parallels": [
-        "HTWa1027"
-      ],
+      "linear_a_parallels": [],
       "tier": 1,
       "confidence": "SPECULATIVE",
       "confidence_score": 0.3,
@@ -1175,8 +2135,7 @@
         "vessel",
         "ideographic_phonetic",
         "clay_bar",
-        "exp23",
-        "linear_a_match"
+        "exp23"
       ],
       "language_layer": "Semitic / ANE Kulturwort",
       "language_family": "Semitic / Hurrian / Hittite",
@@ -1194,7 +2153,7 @@
           "raw_sequence": "X 072-049-071-050-005-063 1 X 047-053 1"
         }
       ],
-      "note": "Ideographic-phonetic double check on Knossos wine/vessel bar CHIC_065 a: ka-si* 'cup/jar' ends in the two-handled jug/amphora sign CH_053 itself! Cross-regional ANE vessel term attested in Akkadian, Ugaritic, Hurrian (/kazi=/), Hittite (kazzi), and Egyptian (ku=ṯi₂). Part of the 5-sign Exp18 domino bundle clearing word-level LA control at p_word=0.0320 (4/22 vs null 1.28; caveat: all 4 hits are 2-syllable, 0/11 >=3-syl)."
+      "note": "Ideographic-phonetic double check on Knossos wine/vessel bar CHIC_065 a: ka-si* 'cup/jar' ends in the two-handled jug/amphora sign CH_053 itself! Cross-regional ANE vessel term attested in Akkadian, Ugaritic, Hurrian (/kazi=/), Hittite (kazzi), and Egyptian (ku=ṯi₂). Linear A KA-SI is not a word: HT Wa 1027 has KA and SI on separate faces (GORILA II 9)."
     },
     {
       "word": "KA-TA*/TI*-RE",
@@ -1294,6 +2253,102 @@
       "note": "100% Expanded-14 2-syllable sequence on CHIC_294 delta; short length keeps etymology strictly SPECULATIVE."
     },
     {
+      "word": "KI-KI-RU",
+      "ch_sequence": "016-016-077",
+      "sign_value_basis": "Expanded-14 core (016=ki CANDIDATE, 077=ru CANDIDATE) embedded in Malia Palace twin-bar sequence 042-049-016-016[-056]-077",
+      "reading": "kikkāru / kakkaru (embedded in a-ta*-ki-ki[-du]-ru)",
+      "meaning": "talent (weight unit, ~30 kg) or loaf/disc (exploratory; embedded inside longer Malia Palace bar sequence)",
+      "root": "k-k-r",
+      "proto_semitic": null,
+      "cognates": {
+        "Ugaritic": "kkr 'talent' (DULAT pp. 430–431)",
+        "Akkadian": "kakkaru 'talent (weight), round loaf, metal disc' (CAD K 49)",
+        "Hebrew": "kikkār 'talent, round loaf' (HALOT 473)"
+      },
+      "symmetric_rivals": {
+        "Luwian": "0 Proto-Luwian k-k-r root hits (n=1,677)",
+        "Hurrian": "0 Hurrian k-k-r root hits (n=129)",
+        "Egyptian": "0 Middle Egyptian k-k-r root hits (n=3,053)"
+      },
+      "linear_a_parallels": [],
+      "tier": 1,
+      "confidence": "SPECULATIVE",
+      "confidence_score": 0.25,
+      "semantic_field": "metrology",
+      "tags": [
+        "malia_palace",
+        "twin_bar_112_113",
+        "metrology",
+        "embedded_stem"
+      ],
+      "language_layer": "Semitic (tentative)",
+      "language_family": "Semitic",
+      "attestation_count": 2,
+      "attestations": [
+        "CHIC_113",
+        "CHIC_112"
+      ],
+      "attestation_details": [
+        {
+          "id": "CHIC_112",
+          "site": "Malia",
+          "object_type": "Barre à 4 faces (Hh)",
+          "material": "clay",
+          "face": "a",
+          "raw_sequence": "]•-042-049-016-016-077 | 057-070-061-005-019"
+        }
+      ],
+      "note": "Embedded in twin Malia Palace bars CHIC_112 a (]•-042-049-016-016-077, with erased 056 under 2nd 016), CHIC_112 b (]077-042-049-016-016-056-077), and CHIC_113 cA (042-049-016-016[). Held tier 1 pending explanation of prefix a-ta*- and face-b infix -du-. CHIC_113 b2 ]•-056-077 20 fits the end of ki-ki-du-ru, so the longer form is counted."
+    },
+    {
+      "word": "KI-MA",
+      "ch_sequence": "016-054",
+      "sign_value_basis": "Expanded-14 (016=ki, 054=ma CANDIDATE)",
+      "reading": "qimḥ-",
+      "meaning": "flour",
+      "root": "q-m-ḥ",
+      "proto_semitic": null,
+      "cognates": {
+        "Ugaritic": "qmḥ 'flour' (DULAT pp. 692–693)",
+        "Eblaite": "ga-ma-um, VE 169 (cited DULAT p. 692)",
+        "Akkadian": "qēmu 'flour' (CAD Q 204)",
+        "Hebrew": "qemaḥ 'flour' (Gen 18:6)",
+        "Linear A": "GRA+QE qemāḥu; q written with KI in DI-KI-TU"
+      },
+      "symmetric_rivals": {
+        "Luwian": "0 headword matches",
+        "Hurrian": "0 headword matches",
+        "Egyptian": "km 'to complete' (#82), gm 'black ibis' (#138), qmꜣ 'to throw' (#1141)"
+      },
+      "linear_a_parallels": [],
+      "tier": 1,
+      "confidence": "SPECULATIVE",
+      "confidence_score": 0.3,
+      "semantic_field": "commodity",
+      "tags": [
+        "nodule",
+        "expanded_14",
+        "commodity"
+      ],
+      "language_layer": "Semitic",
+      "language_family": "Semitic",
+      "attestation_count": 1,
+      "attestations": [
+        "CHIC_003"
+      ],
+      "attestation_details": [
+        {
+          "id": "CHIC_003",
+          "site": "Knossos",
+          "object_type": "Nodule (Ha)",
+          "material": "clay",
+          "face": "beta",
+          "raw_sequence": "X 016-054"
+        }
+      ],
+      "note": "Face delta1 of the same crescent has DA*-KI 'fine (meal)'. Weak point: Linear A writes flour GRA+QE. Rival: kīma 'like, as' (Ug. km, DULAT pp. 438–440). One attestation."
+    },
+    {
       "word": "KU-TA*/TI*-RE",
       "ch_sequence": "073-049-013",
       "sign_value_basis": "Expanded-14 + CH_049 (073=ku, 013=re CANDIDATE; 049=ta/ti SPECULATIVE)",
@@ -1349,6 +2404,99 @@
       "note": "Exact ku- vocalized counterpart to CHIC_312 ka-ta*/ti*-re, directly paralleling syllabic Ugaritic ku-šar-ru (RS 20.123+ IV a 19) alongside Ebla dkà-ša-lu. Co-occurs on both CHIC_119 and CHIC_120 with CH_050 (050-057-056 = ti*-da*-du)."
     },
     {
+      "word": "MA-RI*",
+      "ch_sequence": "054-010",
+      "sign_value_basis": "054=ma CANDIDATE; 010=ri SPECULATIVE",
+      "reading": "Mari",
+      "meaning": "Mari (place name)",
+      "root": null,
+      "proto_semitic": null,
+      "cognates": {
+        "Linear A": "MA-RI (HT 128a), from the same site",
+        "Linear B": "ma-ri, KN Dl 947.B, 948.B (DMic I 425–426)"
+      },
+      "symmetric_rivals": {
+        "Luwian": "*mari 'during' (#997), *mariyan(i)- 'grain-pit' (#998)",
+        "Hurrian": "māri 'young man, youth; son (possible Akkadian loan)' (#896), maryannu (#90)",
+        "Egyptian": "mr 'to be ill' (#19)"
+      },
+      "linear_a_parallels": [
+        "HT128a"
+      ],
+      "tier": 1,
+      "confidence": "SPECULATIVE",
+      "confidence_score": 0.3,
+      "semantic_field": "toponym",
+      "tags": [
+        "sealing",
+        "toponym",
+        "linear_a_match"
+      ],
+      "language_layer": "Unassigned",
+      "language_family": "Unassigned",
+      "attestation_count": 1,
+      "attestations": [
+        "CHIC_155"
+      ],
+      "attestation_details": [
+        {
+          "id": "CHIC_155",
+          "site": "Agia Triada",
+          "object_type": "Pendules (I)",
+          "material": "clay",
+          "face": "alpha",
+          "raw_sequence": "054-010 ><"
+        }
+      ],
+      "note": "Weak point: 010 is SPECULATIVE. See CHIC_267 alpha 054-010-054 (Kythera). One attestation."
+    },
+    {
+      "word": "MA-RI*-MA",
+      "ch_sequence": "054-010-054",
+      "sign_value_basis": "054=ma CANDIDATE; 010=ri SPECULATIVE",
+      "reading": "Marima",
+      "meaning": "Marima (personal name, a seal owner)",
+      "root": null,
+      "proto_semitic": null,
+      "cognates": {
+        "Ugaritic": "Marimana, a personal name (Kinlaw 1967, 79); mrm 'height', beside mrym (DULAT 569)",
+        "Linear A": "MA-RI Mari (place name; Linear B ma-ri)"
+      },
+      "symmetric_rivals": {
+        "Luwian": "0 exact matches",
+        "Hurrian": "maryannu, mariyanni 'chariot warrior'",
+        "Egyptian": "0 exact matches"
+      },
+      "linear_a_parallels": [
+        "MA-RI"
+      ],
+      "tier": 1,
+      "confidence": "SPECULATIVE",
+      "confidence_score": 0.3,
+      "semantic_field": "personal_name",
+      "tags": [
+        "seal",
+        "personal_name"
+      ],
+      "language_layer": "Semitic",
+      "language_family": "Semitic",
+      "attestation_count": 1,
+      "attestations": [
+        "CHIC_267"
+      ],
+      "attestation_details": [
+        {
+          "id": "CHIC_267",
+          "site": "Kythera",
+          "object_type": "Prisme à 3 faces (S)",
+          "material": "Agate jaune",
+          "face": "alpha",
+          "raw_sequence": "054-010-054"
+        }
+      ],
+      "note": "Face alpha of the three-sided Kythera prism CHIC_267, the one free group beside X 036-092 and X 050-011 (CHIC 1996, 261). A name stands where a name can stand, beside a status formula. 054-010 ma-ri* is a whole legend at Agia Triada (CHIC_155). Weak points: the group reads the same in both directions, so its direction cannot be tested, and a vessel on each side of a leg can be a symmetric composition; 010 is SPECULATIVE; one seal. Rival: Hurrian marya- 'chariot warrior'."
+    },
+    {
       "word": "MI*-DA*",
       "ch_sequence": "040-057",
       "sign_value_basis": "Exp18 (040=mi SPECULATIVE, 057=da SPECULATIVE)",
@@ -1395,51 +2543,183 @@
       "note": "Appears on Malia Palace bar CHIC_118 face b directly introducing fractional measures (*177 1Γ *173 2∆), paired on face a with grain/barley logograms (*159, *153)."
     },
     {
-      "word": "RE-TI*",
-      "ch_sequence": "013-050",
-      "sign_value_basis": "Exp23 (013=re CANDIDATE; 050=ti SPECULATIVE)",
-      "reading": "reti / *re-ti",
-      "meaning": "exact match to Linear A MA 2b (Malia 3-sided clay bar) & MI Zb 3 RE-TI",
-      "root": null,
+      "word": "NE-MA-JA",
+      "ch_sequence": "052-054-038",
+      "sign_value_basis": "Expanded-14 (052=ne PROBABLE; 054=ma, 038=ja CANDIDATE)",
+      "reading": "Niʿmaya",
+      "meaning": "Niʿmaya (personal name, hypocoristic of √n-ʿ-m 'grace')",
+      "root": "n-ʿ-m",
       "proto_semitic": null,
       "cognates": {
-        "Linear A": "RE-TI on Malia 3-sided clay bar MA 2b (RE-TI 4) and Milos clay vessel MI Zb 3"
+        "Ugaritic": "nʿmy (II), PN, KTU 4.75 V 6, syll. nu-ú-ma-ya, RS 20.07:1 (DULAT p. 607)",
+        "Amorite": "/niʿma/ 'pleasant' (Gelb CAAA 26, cited DULAT p. 607)",
+        "Linear A": "NA-MA (HT Zd 155), TA-NA-MA-JE (PE 6); the ending as in A-MA-JA (KH 14)"
       },
       "symmetric_rivals": {
-        "Luwian": "Short 2-syllable form",
-        "Hurrian": "Short 2-syllable form",
-        "Egyptian": "Short 2-syllable form"
+        "Luwian": "*nimiyann(a/i)- (#1153, meaning unknown)",
+        "Hurrian": "0 headword matches",
+        "Egyptian": "nmj 'to traverse' (#640)"
       },
-      "linear_a_parallels": [
-        "MA2b",
-        "MIZb3"
-      ],
+      "linear_a_parallels": [],
       "tier": 1,
       "confidence": "SPECULATIVE",
       "confidence_score": 0.3,
-      "semantic_field": "administrative",
+      "semantic_field": "personal_name",
       "tags": [
-        "seal",
-        "exp23",
-        "linear_a_match"
+        "clay_ball",
+        "expanded_14",
+        "personal_name"
       ],
-      "language_layer": "Unassigned",
-      "language_family": "Unassigned",
+      "language_layer": "Semitic",
+      "language_family": "Semitic",
       "attestation_count": 1,
       "attestations": [
-        "CHIC_264"
+        "CHIC_130"
       ],
       "attestation_details": [
         {
-          "id": "CHIC_264",
-          "site": "Iraklio (Herakleion)",
-          "object_type": "Prisme à 3 faces (S)",
-          "material": "Jaspe vert",
-          "face": "alpha",
-          "raw_sequence": "X 013-050"
+          "id": "CHIC_130",
+          "site": "Malia, Quartier Mu",
+          "object_type": "Boulette (I)",
+          "material": "clay",
+          "face": "a",
+          "raw_sequence": "052-054-038 0"
         }
       ],
-      "note": "Herakleion 3-sided prism CHIC_264 paired with 044-049 & 044-005; matches Linear A MA 2b (a Malia 3-sided bar, the direct Linear A administrative successor to CH clay bars). Part of p_word=0.0320 bundle."
+      "note": "A clay ball from Malia Quartier Mu with the one word. Weak point: ne where Linear A writes NA. Rival: Luwian *nimiyann(a/i)-. One attestation."
+    },
+    {
+      "word": "RE-PI*-[061]",
+      "ch_sequence": "031-021-061",
+      "sign_value_basis": "031=re CANDIDATE, 021=pi SPECULATIVE, 061=final -t (held)",
+      "reading": "rabīt / *re-pi-t",
+      "meaning": "the Lady, the Great Lady: a title (sole legend of the Malia seal CHIC_197; nodule CHIC_149; Knossos bar CHIC_059)",
+      "root": "r-b-b",
+      "proto_semitic": {
+        "id": "2477",
+        "form": "*rabb-"
+      },
+      "cognates": {
+        "Ugaritic": "rbt (I) 'Lady, (Great) Lady', divine epithet: rbt ảṯrt ym, rbt špš (DULAT 720)",
+        "Akkadian": "rabītu, in the texts from Ugarit (CAD R 26, cited DULAT 720)",
+        "Egyptian (Semitic loan)": "rabīt(u) 'Great' (Hoch 1994, 204, cited DULAT 720)",
+        "Punic": "rbt 'Lady'"
+      },
+      "symmetric_rivals": {
+        "Luwian": "0 exact matches",
+        "Hurrian": "0 exact matches",
+        "Egyptian": "the form above is a loan from Semitic"
+      },
+      "linear_a_parallels": [
+        "RA 'the Lady' (rabbat written by its first sign)",
+        "MA-RI-TA₂ 'the Lady'"
+      ],
+      "tier": 1,
+      "confidence": "SPECULATIVE",
+      "confidence_score": 0.25,
+      "semantic_field": "title",
+      "tags": [
+        "seal",
+        "nodule",
+        "clay_bar",
+        "final_061",
+        "feminine",
+        "title"
+      ],
+      "language_layer": "Semitic",
+      "language_family": "Semitic",
+      "attestation_count": 3,
+      "attestations": [
+        "CHIC_059",
+        "CHIC_149",
+        "CHIC_197"
+      ],
+      "attestation_details": [
+        {
+          "id": "CHIC_149",
+          "site": "Malia, Quartier Mu",
+          "object_type": "Nodule (I)",
+          "material": "clay",
+          "face": "a",
+          "raw_sequence": "031-021-061"
+        },
+        {
+          "id": "CHIC_197",
+          "site": "Malia, Quartier Mu",
+          "object_type": "Cachet elliptique (S)",
+          "material": "Stéatite noire",
+          "face": "α",
+          "raw_sequence": "X 031-021-061"
+        }
+      ],
+      "note": "Three attestations on three supports: the stamp seal CHIC_197 from Quartier Mu, which carries X re-pi-[061] and nothing else (CHIC p. 224); the nodule CHIC_149 from the same quarter; and ]re-pi-[061] X 044-049[ on the Knossos bar CHIC_059 cB. A word that is the whole legend of a seal is a title or a name. b is written with the p-sign (Gordon 1966, §139), and re stands where ra is expected. Rival: rāpiʾat 'healer' (rpủ, DULAT 731–732; Canaanite ripûtu), beside a-si 'physician'. The reading rests on the held 061 = final -t."
+    },
+    {
+      "word": "RU*-RE",
+      "ch_sequence": "092-031",
+      "sign_value_basis": "092=ru SPECULATIVE; 031=re CANDIDATE",
+      "reading": "Ruʿ-ʾil",
+      "meaning": "Reuel, 'friend of El' (personal name)",
+      "root": "r-ʿ-y + ʾil",
+      "proto_semitic": {
+        "id": "61",
+        "form": "*rīʕ- 'friend', 'associate with'"
+      },
+      "cognates": {
+        "Hebrew": "רְעוּאֵל Reuel, 'a friend is God' or 'friend, confidant of God' (HALOT 1264–1265; Gen 36:4, Exod 2:18, Num 10:29)",
+        "Edomite": "rʿʾl, on an ostracon (Weippert, Edom 249, as HALOT cites it)",
+        "Thamudic": "rʿʾl (Ryckmans, Noms propres 1:249a, as HALOT cites it)",
+        "Safaitic": "rʿyʾl (Ryckmans, Noms propres 1:249a, as HALOT cites it)",
+        "Punic": "rʿmlk (Benz, Names 179, 409, as HALOT cites it)",
+        "Aramaic (Elephantine)": "rʿwyh, rʿybl (Kornfeld, Onomastica 71, as HALOT cites it)",
+        "West Semitic in cuneiform": "Raʾū (Tallqvist, Personal Names 186, as HALOT cites it)",
+        "Ugaritic": "rʿ 'companion, friend' (DULAT 715)",
+        "Amorite": "/riʿum/ 'friend' (Gelb CAAA 30, as DULAT cites it); RIʿAJ-HU in LU₂-RI-ḪU (Gelb 1980)",
+        "Akkadian": "rūʾu 'friend, companion' (CAD R 439, as DULAT cites it)",
+        "Eblaite": "la-ù-um /raʿum/ (VE 1061, as DULAT cites it)"
+      },
+      "symmetric_rivals": {
+        "Luwian": "no headword",
+        "Hurrian": "no headword",
+        "Egyptian": "no headword",
+        "Hattic": "lul (#136)"
+      },
+      "linear_a_parallels": [],
+      "tier": 1,
+      "confidence": "SPECULATIVE",
+      "confidence_score": 0.25,
+      "semantic_field": "personal_name",
+      "tags": [
+        "personal_name",
+        "theophoric",
+        "clay_bar"
+      ],
+      "language_layer": "Semitic",
+      "language_family": "Semitic",
+      "attestation_count": 2,
+      "attestations": [
+        "CHIC_065",
+        "CHIC_067"
+      ],
+      "attestation_details": [
+        {
+          "id": "CHIC_065",
+          "site": "Knossos",
+          "object_type": "Barre à 4 faces (Hh)",
+          "material": "clay",
+          "face": "b",
+          "raw_sequence": "X 092-031 1 042 *161 Θ *161 300 089 *152 1"
+        },
+        {
+          "id": "CHIC_067",
+          "site": "Knossos",
+          "object_type": "Barre à 4 faces (Hh)",
+          "material": "clay",
+          "face": "c",
+          "raw_sequence": "]*152 1 X 092-031 1"
+        }
+      ],
+      "note": "CHIC_065 b: X ru-re 1, before a list of commodities; CHIC_067 c: X ru-re 1. Both are Knossos bars. On CHIC_065 the group is one of three marked with X and counted 1; another is ka-si*, read as a cup, so the count does not decide between a person and an item. The editors note that the group on CHIC_065 is written right to left, perhaps over an erasure. CHIC_065 and CHIC_067 belong to one series of bars, Hh (08), and *152 counted 1 stands on the same face as the group on both. The Hebrew form keeps -û- between the two parts, the vowel of the CH spelling. Weak points: 092 = ru is SPECULATIVE; the Amorite names have the element as riʿ- and none with El; the same two signs end the seal formula 036-092-031. Two documents, one site."
     },
     {
       "word": "RU-JA",
@@ -1488,6 +2768,57 @@
       "note": "100% Expanded-14 sign-group on Adromili 4-sided prism CHIC_293 alpha paired with canonical formulas 044-049 & 038-010-031; held at tier 1 SPECULATIVE matching Linear A KN Wc 26 RU-JA."
     },
     {
+      "word": "SA-NA*-[061]",
+      "ch_sequence": "019-070-061",
+      "sign_value_basis": "019=sa PROBABLE, 070=na SPECULATIVE, 061=final -t (held)",
+      "reading": "šanat / *sa-na-t",
+      "meaning": "year (heading of Knossos medallion CHIC_040, above two counted entries)",
+      "root": "š-n",
+      "proto_semitic": {
+        "id": "1058",
+        "form": "*šan-"
+      },
+      "cognates": {
+        "Ugaritic": "šnt (I) 'year', syllabic ša-an-tu₄; ảlp šnt 'a head of cattle of one year', KTU 1.86:1–2; ʿglm dt šnt 'bullocks of one year', KTU 1.22 I 13 (DULAT 821–822)",
+        "Hebrew": "šānāh 'year' (HALOT 1600)",
+        "Akkadian": "šattu, šantu 'year' (CAD Š/2 197)",
+        "Phoenician": "št 'year' (DNWSI 1170)"
+      },
+      "symmetric_rivals": {
+        "Luwian": "0 exact matches",
+        "Hurrian": "0 exact matches",
+        "Egyptian": "0 exact matches"
+      },
+      "linear_a_parallels": [],
+      "tier": 1,
+      "confidence": "SPECULATIVE",
+      "confidence_score": 0.3,
+      "semantic_field": "time",
+      "tags": [
+        "medallion",
+        "final_061",
+        "feminine",
+        "heading"
+      ],
+      "language_layer": "Semitic",
+      "language_family": "Semitic",
+      "attestation_count": 1,
+      "attestations": [
+        "CHIC_040"
+      ],
+      "attestation_details": [
+        {
+          "id": "CHIC_040",
+          "site": "Knossos",
+          "object_type": "Médaillon (He)",
+          "material": "clay",
+          "face": "a",
+          "raw_sequence": "X 019-070-061 X 072-039"
+        }
+      ],
+      "note": "CHIC_040 a reads X sa-na-[061] X 072-039 with no numeral; face b has two entries counted 2 and 4 (the 4 dotted, CHIC p. 93). The word stands where a date or an age class belongs: 'year of 072-039', or 'yearling(s)' as in ảlp šnt. Rival: šnt (II) 'sleep' (DULAT 822), which no account suits. The stem sa-na recurs in other words (042-019-070-009, CHIC_222; 072-019-070, PE_He_009) and is not shown bare. The reading rests on the held 061 = final -t."
+    },
+    {
       "word": "SA-RE-MI*",
       "ch_sequence": "019-013-040",
       "sign_value_basis": "Exp18 (019=sa, 013=re CANDIDATE; 040=mi SPECULATIVE)",
@@ -1533,7 +2864,7 @@
           "raw_sequence": "X 019-013-040 0"
         }
       ],
-      "note": "Unlocked by hub-proof cross-media sign CH_040=mi (#1/48 ALL p_MC=0.0225). Forms a word-final minimal pair with CHIC_307 (019-013-049 = sa-re-ta*/ti*). Held at tier 1 SPECULATIVE because CH_040=mi is SPECULATIVE."
+      "note": "Unlocked by hub-proof cross-media sign CH_040=mi (#1/48 ALL p_MC=0.0225). Forms a word-final minimal pair with CHIC_307 (019-013-049 = sa-re-ta*/ti*), a prism whose authenticity CHIC doubts (1996, 285) and whose 013 is uncertain, so the pair has no weight. Held at tier 1 SPECULATIVE because CH_040=mi is SPECULATIVE."
     },
     {
       "word": "SA-RU-TE*",
@@ -1595,7 +2926,7 @@
       "ch_sequence": "034-056",
       "sign_value_basis": "Exp23 (034=su SPECULATIVE; 056=du CANDIDATE)",
       "reading": "ŝadū / *ŝady-",
-      "meaning": "open field, measured plot of cultivated land (counted 6,400 on Knossos bulk bar CHIC_049 gamma; matches LA HT 42+59 SU-DU)",
+      "meaning": "open field, measured plot of cultivated land (counted 6,400 on Knossos bulk bar CHIC_049 gamma)",
       "root": "ŝ-d-y",
       "proto_semitic": {
         "id": "1804",
@@ -1603,17 +2934,14 @@
       },
       "cognates": {
         "Ugaritic": "šd (I–II) 'open field, stretch of cultivated land, measured plot' (DULAT pp. 795–798, SED 1804)",
-        "Hebrew": "śādeh 'field, land' (HALOT 1307)",
-        "Linear A": "SU-DU on Haghia Triada tablet HT 42+59"
+        "Hebrew": "śādeh 'field, land' (HALOT 1307)"
       },
       "symmetric_rivals": {
         "Luwian": "Only non-matching compounds",
         "Hurrian": "0 exact matches",
         "Egyptian": "0 exact matches"
       },
-      "linear_a_parallels": [
-        "HT42+59"
-      ],
+      "linear_a_parallels": [],
       "tier": 1,
       "confidence": "SPECULATIVE",
       "confidence_score": 0.3,
@@ -1622,8 +2950,7 @@
         "bulk_accounting",
         "land_or_crop",
         "clay_bar",
-        "exp23",
-        "linear_a_match"
+        "exp23"
       ],
       "language_layer": "Semitic",
       "language_family": "Semitic",
@@ -1641,7 +2968,7 @@
           "raw_sequence": "X 034-056 6400 | X 019-040-061 1300["
         }
       ],
-      "note": "Unprefixed clay-bar counterpart (6,400 units!) to the 9x prism formula 057-034-056 (da-su*-du); note u/a first-vowel friction against syllabic Ugaritic ša-du-ú. Cross-media lock CH_034=su (Clay #2/48 L1=0.02, Seals #2/48 18/18); part of p_word=0.0320 bundle (caveat: all 4 hits are 2-syllable, 0/11 >=3-syl)."
+      "note": "Unprefixed clay-bar counterpart (6,400 units!) to the 9x prism formula 057-034-056 (da-su*-du); note u/a first-vowel friction against syllabic Ugaritic ša-du-ú. Cross-media lock CH_034=su (Clay #2/48 L1=0.02, Seals #2/48 18/18); the word-level Linear A control on the bundle is null (0/22 without the unreadable matches). Rival: sūdu 'council' (Hebrew sôd, HALOT 745; Ugaritic sd 'council (?)', DULAT 742), which fits the vowels and the seal formula da-su-du, while 'field' fits the count of 6,400. Linear A SU-DU[ (HT 42+59 .5) is broken after DU (GORILA I 80–81)."
     },
     {
       "word": "SU*-DU-RU-TA*/TI*",
@@ -1687,6 +3014,154 @@
         }
       ],
       "note": "Segment 4 of the monumental Malia Stone Altar (CHIC_328). Matches Ugaritic ztr ('cippus, votive stela', DULAT p. 985), which DULAT itself derives from Hittite šittar(i-)/s/zuttaru ('votive emblem'; cf. Akk. ziturru). Strictly exploratory pending 034=su/049=ta stabilization and analysis of trailing -049."
+    },
+    {
+      "word": "TA*-NA*-NA*",
+      "ch_sequence": "049-070-070",
+      "sign_value_basis": "049=ta, 070=na SPECULATIVE",
+      "reading": "tannan-",
+      "meaning": "Tannan, 'Dragon' (personal name, a seal owner)",
+      "root": "t-n-n",
+      "proto_semitic": "*tVnnVn- '(mythical) snake, dragon'",
+      "cognates": {
+        "Ugaritic": "tnn (I) 'dragon', syllabic tu-un-na-nu; tnn (II), a man's name (DULAT 860)",
+        "Hebrew": "tannîn 'sea-monster, sea-dragon, serpent' (HALOT 1764–1765)",
+        "Linear A": "TA-NA-TI Tanāti, on the same root (HT 7a, HT 10b, HT 49a, HT 98a)"
+      },
+      "symmetric_rivals": {
+        "Luwian": "0 headword matches",
+        "Hurrian": "0 headword matches",
+        "Egyptian": "0 headword matches"
+      },
+      "linear_a_parallels": [],
+      "tier": 1,
+      "confidence": "SPECULATIVE",
+      "confidence_score": 0.3,
+      "semantic_field": "personal_name",
+      "tags": [
+        "nodule",
+        "seal_impression",
+        "personal_name"
+      ],
+      "language_layer": "Semitic",
+      "language_family": "Semitic",
+      "attestation_count": 1,
+      "attestations": [
+        "CHIC_167"
+      ],
+      "attestation_details": [
+        {
+          "id": "CHIC_167",
+          "site": "Knossos",
+          "object_type": "Nodule (I)",
+          "material": "clay",
+          "face": "alpha",
+          "raw_sequence": "049-070-070 ><"
+        }
+      ],
+      "note": "The whole legend of a seal impressed on the Knossos nodule CHIC_167; the same seal stamps the crescents CHIC_013 and CHIC_015, which carry 011-056 i*-du. The vowels follow Linear A TA-NA-TI, against tu-un-na-nu at Ugarit. Weak points: both signs are SPECULATIVE, 070 = na fails the distributional tests, and the same sign twice at the end of a word also ends 056-070-070 (CHIC_061), which this reading does not explain. One seal."
+    },
+    {
+      "word": "TE*-RI*",
+      "ch_sequence": "025-010",
+      "sign_value_basis": "025=te, 010=ri (both SPECULATIVE)",
+      "reading": "tēri",
+      "meaning": "attendant, courtier",
+      "root": "tīru (Akkadian)",
+      "proto_semitic": null,
+      "cognates": {
+        "Akkadian": "tīru A (tēru), te-i-rum 'courtier, attendant' (CAD T 429)",
+        "Linear A": "TE-RI (ARKH 6, HT 91, PH(?) 31b)"
+      },
+      "symmetric_rivals": {
+        "Luwian": "0 headword matches",
+        "Hurrian": "0 headword matches",
+        "Egyptian": "tr 'point or span of time' (#99)"
+      },
+      "linear_a_parallels": [
+        "ARKH6",
+        "HT91",
+        "PH(?)31b"
+      ],
+      "tier": 1,
+      "confidence": "SPECULATIVE",
+      "confidence_score": 0.3,
+      "semantic_field": "title",
+      "tags": [
+        "medallion",
+        "title",
+        "linear_a_match"
+      ],
+      "language_layer": "Semitic",
+      "language_family": "Semitic",
+      "attestation_count": 1,
+      "attestations": [
+        "CHIC_043"
+      ],
+      "attestation_details": [
+        {
+          "id": "CHIC_043",
+          "site": "Knossos",
+          "object_type": "(He)",
+          "material": "clay",
+          "face": "alpha",
+          "raw_sequence": "007-010-006-023 | 025-010 | 024-050 >?"
+        }
+      ],
+      "note": "Face beta of the medallion records 32 of grain (*153). Weak points: both values are SPECULATIVE, and 025 has wa as a second proposal. One attestation."
+    },
+    {
+      "word": "TI*-DA*-DU",
+      "ch_sequence": "050-057-056",
+      "sign_value_basis": "Exp24 (050=ti SPECULATIVE p_MC=0.0110 & AB37 DOCS2/Younger; 057=da SPECULATIVE p_MC=0.0140; 056=du CANDIDATE)",
+      "reading": "tidadu / tidtu (Malia Palace rectangular tablet term)",
+      "meaning": "administrative entry paired in reversed order with ku-ta*-re on BOTH Malia Palace rectangular clay tablets (CHIC_119 & CHIC_120)",
+      "root": "t-d-t (uncertain; multi-family rivals)",
+      "proto_semitic": null,
+      "cognates": {
+        "Ugaritic": "tdt 'sixth' (DULAT)"
+      },
+      "symmetric_rivals": {
+        "Luwian": "5 Proto-Luwian t-d-d roots (*tidid-, *titita-, *tatta-(i), *atti-(di))",
+        "Hurrian": "tide / tite",
+        "Egyptian": "0 Middle Egyptian t-d-d root hits"
+      },
+      "linear_a_parallels": [],
+      "tier": 1,
+      "confidence": "SPECULATIVE",
+      "confidence_score": 0.2,
+      "semantic_field": "administrative",
+      "tags": [
+        "malia_palace",
+        "rectangular_tablet",
+        "multi_family_rivals"
+      ],
+      "language_layer": "Uncertain",
+      "language_family": "Uncertain",
+      "attestation_count": 2,
+      "attestations": [
+        "CHIC_119",
+        "CHIC_120"
+      ],
+      "attestation_details": [
+        {
+          "id": "CHIC_119",
+          "site": "Malia, Palais",
+          "object_type": "Tablette (Hi)",
+          "material": "clay",
+          "face": "r.",
+          "raw_sequence": "050-057-056[ ]073-049-013 49"
+        },
+        {
+          "id": "CHIC_120",
+          "site": "Malia, Palais",
+          "object_type": "Tablette (Hi)",
+          "material": "clay",
+          "face": "v.B",
+          "raw_sequence": "050-057-056 |"
+        }
+      ],
+      "note": "Primary plates CHIC #119 r. (p.172) & #120 v.B (p.174) show narrow arrow 050 (ti*) side-by-side with wide 049 (ta*) in ku-ta*-re; also compares with CHIC_103 a ]070-055-057-056. Held tier 1 due to symmetric Semitic/Luwian/Hurrian rivals."
     },
     {
       "word": "TI*-RE-SU*",
@@ -1741,105 +3216,6 @@
       "note": "Companion word on Neapolis 8-sided prism CHIC_314 alongside all 5 canonical formulas. Matches DULAT p. 867 trṯ (Ebla ti-ri-su, Heb. tîrôš) as well as Hieroglyphic Luwian tuwarsa 'vine' / Gk. thyrsus (Mediterranean wine Wanderwort). Held at tier 1 SPECULATIVE because 050=ti & 034=su are SPECULATIVE."
     },
     {
-      "word": "A-MA-[061]",
-      "ch_sequence": "042-054-061",
-      "sign_value_basis": "Expanded-14 + unvalued CH_061 (042=a PROBABLE, 054=ma CANDIDATE, 061=final -t/-ti?)",
-      "reading": null,
-      "meaning": "unassigned Knossos bulk-commodity accounting header (counted 250[ on CHIC_050 alpha & 1,640 on CHIC_058 a; exploratory DULAT pp. 71–72 ảmt 'cubit' if CH_061=-t/-ti)",
-      "root": null,
-      "proto_semitic": null,
-      "cognates": {
-        "Ugaritic": "Exploratory only (pending CH_061): ảmt (II) 'elbow, forearm, cubit' (DULAT pp. 71–72, SED 1156)"
-      },
-      "symmetric_rivals": {
-        "Luwian": "Compare *amatt(a)- (#68) if 061=t-",
-        "Hurrian": "0 exact matches",
-        "Egyptian": "mt (#87) if 061=t-"
-      },
-      "linear_a_parallels": [
-        "ZA10b (A-MI-TA if 061=t-)"
-      ],
-      "tier": 0,
-      "confidence": "UNASSIGNED",
-      "confidence_score": 0.0,
-      "semantic_field": "commodity",
-      "tags": [
-        "unassigned_control",
-        "bulk_accounting",
-        "final_061"
-      ],
-      "language_layer": "Unassigned",
-      "language_family": "Unassigned",
-      "attestation_count": 7,
-      "attestations": [
-        "CHIC_037",
-        "CHIC_050",
-        "CHIC_058",
-        "CHIC_062",
-        "CHIC_293",
-        "CHIC_303"
-      ],
-      "attestation_details": [
-        {
-          "id": "CHIC_037",
-          "site": "Knossos",
-          "object_type": "Médaillon (He)",
-          "material": "clay",
-          "face": "a",
-          "raw_sequence": "X 042-054-061"
-        },
-        {
-          "id": "CHIC_050",
-          "site": "Knossos",
-          "object_type": "Barre à 4 faces (Hh)",
-          "material": "clay",
-          "face": "alpha",
-          "raw_sequence": "X 042-054-061 250["
-        },
-        {
-          "id": "CHIC_058",
-          "site": "Knossos",
-          "object_type": "Barre à 4 faces (Hh)",
-          "material": "clay",
-          "face": "a",
-          "raw_sequence": "X 042-054-061 1640"
-        },
-        {
-          "id": "CHIC_062",
-          "site": "Knossos",
-          "object_type": "Barre à 4 faces (Hh)",
-          "material": "▲",
-          "face": "cB",
-          "raw_sequence": "]042-054-061"
-        },
-        {
-          "id": "CHIC_062",
-          "site": "Knossos",
-          "object_type": "Barre à 4 faces (Hh)",
-          "material": "▲",
-          "face": "dB",
-          "raw_sequence": "]042-054-061"
-        },
-        {
-          "id": "CHIC_293",
-          "site": "Adromili",
-          "object_type": "Prisme à 4 faces (S)",
-          "material": "Jaspe vert",
-          "face": "gamma",
-          "raw_sequence": "042-054-061"
-        },
-        {
-          "id": "CHIC_303",
-          "site": "Crete (provenance uncertain)",
-          "object_type": "Prisme à 4 faces (S)",
-          "material": "Calcédoine",
-          "face": "beta",
-          "raw_sequence": "042-054-061"
-        }
-      ],
-      "note": "5x attested (Knossos clay bars CHIC_050 [250[] & CHIC_058 [1,640], medallion CHIC_037, prisms CHIC_293 & CHIC_303). Held UNASSIGNED because CH_061 fails open-CV bigram significance (p_MC=0.205), though split-position LLO shows CH_061 is the #1 clay word-final sign (75.0%) snapping to #1/32 ti final-only (+0.13 PMI) and 5/5 BULK 100+."
-    },
-    {
       "word": "JA-KA-KA",
       "ch_sequence": "038-047-047",
       "sign_value_basis": "Expanded-14 (038=ja CANDIDATE, 047=ka CANDIDATE)",
@@ -1881,6 +3257,1282 @@
         }
       ],
       "note": "Honest negative control (100% Expanded-14 yet 0 lexical hits across Semitic, Linear A, Luwian, Hurrian, and Egyptian). Economically anchored by its cross-palace minimal pair with Knossos CHIC_043 beta ([070]-ka-ka *153 GRAIN 32)—both reduplicated -ka-ka headers govern *153 GRAIN."
+    },
+    {
+      "word": "RE-TI*",
+      "ch_sequence": "013-050",
+      "sign_value_basis": "Exp23 (013=re CANDIDATE; 050=ti SPECULATIVE)",
+      "reading": null,
+      "meaning": "a term of the Aegean (Cycladic) layer, meaning unknown; the same sign group as Linear A RE-TI (on the three-sided prism CHIC_264, beside 044-049 and 044-005)",
+      "root": null,
+      "proto_semitic": null,
+      "cognates": {},
+      "symmetric_rivals": {
+        "Luwian": "Short 2-syllable form",
+        "Hurrian": "Short 2-syllable form",
+        "Egyptian": "Short 2-syllable form"
+      },
+      "linear_a_parallels": [
+        "]-RE-TI 4 (MA 2b .1, Malia, broken before RE)",
+        "RE-TI (MI Zb 3, a jug handle from Melos, a doubtful inscription)"
+      ],
+      "tier": 0,
+      "confidence": "UNASSIGNED",
+      "confidence_score": 0.0,
+      "semantic_field": "administrative",
+      "tags": [
+        "seal",
+        "exp23",
+        "unassigned_control",
+        "cycladic",
+        "shared_with_linear_a"
+      ],
+      "language_layer": "Aegean (Cycladic)",
+      "language_family": "Aegean (Cycladic)",
+      "attestation_count": 1,
+      "attestations": [
+        "CHIC_264"
+      ],
+      "attestation_details": [
+        {
+          "id": "CHIC_264",
+          "site": "Iraklio (Herakleion)",
+          "object_type": "Prisme à 3 faces (S)",
+          "material": "Jaspe vert",
+          "face": "alpha",
+          "raw_sequence": "X 013-050"
+        }
+      ],
+      "note": "The sign group recurs in Linear A, so the two scripts write one word, and no Semitic reading is on record: marked as likely a term of the Aegean layer, called Cycladic. One of the two Linear A witnesses is from Melos. Both are weak: MA 2b .1 is broken before RE (GORILA I 271), so the word there may be longer, and MI Zb 3 is a doubtful inscription that Donnelly reads as Cypro-Minoan (2026, 71–72). 013 = re is CANDIDATE with ra held against it; with ra the group is ra-ti and the match goes."
+    },
+    {
+      "word": "TA*-[041]-[006]-TE*/DA*",
+      "ch_sequence": "049-041-006-025",
+      "sign_value_basis": "CH_049=ta* (SPECULATIVE), CH_025=te* (SPECULATIVE); CH_041 & CH_006 unvalued",
+      "reading": "ta*-[041]-[006]-te* (variant ta*-[041]-[006]-da* on CHIC_327)",
+      "meaning": "inter-site Protopalatial ceramic-vessel formula (Vases de Chamaizi at Malia Quartier Mu #316 & Gournia GO_Yb_001; commutes final sign with Malia Palace #327 049-041-006-057)",
+      "root": null,
+      "proto_semitic": null,
+      "cognates": {},
+      "symmetric_rivals": {
+        "Luwian": "Unassigned (2 central signs unvalued)",
+        "Hurrian": "Unassigned",
+        "Egyptian": "Unassigned"
+      },
+      "linear_a_parallels": [],
+      "tier": 0,
+      "confidence": "UNASSIGNED",
+      "confidence_score": 0.0,
+      "semantic_field": "ritual_ceramic",
+      "tags": [
+        "unassigned_control",
+        "ceramic_formula",
+        "chamaizi_vase",
+        "inter_site"
+      ],
+      "language_layer": "Unassigned",
+      "language_family": "Unassigned",
+      "attestation_count": 3,
+      "attestations": [
+        "CHIC_327",
+        "CHIC_316",
+        "GO_Yb_001"
+      ],
+      "attestation_details": [
+        {
+          "id": "CHIC_316",
+          "site": "Malia, Quartier Mu",
+          "object_type": "« Vase de Chamaizi » (Yb)",
+          "material": "",
+          "face": "a",
+          "raw_sequence": "X 049-041-006-025"
+        },
+        {
+          "id": "GO_Yb_001",
+          "site": "GO",
+          "object_type": "*312",
+          "material": "",
+          "face": "x",
+          "raw_sequence": "049-041-006-025"
+        }
+      ],
+      "note": "Proves an independent Protopalatial ceramic dedication/workshop formula spanning Malia Quartier Mu (#316, plate p.295), Gournia (GO_Yb_001), and Malia Palace (#327, commuting final 025=te* <-> 057=da*), distinct from seal formulas and the Neopalatial Linear A Libation Formula."
+    },
+    {
+      "word": "[044]-TA*/TI*",
+      "ch_sequence": "044-049",
+      "sign_value_basis": "CH_044 unvalued (Petschaft stamp seal, n=133); CH_049=ta/ti (SPECULATIVE t-row p_C_grid=0.0425)",
+      "reading": "[044]-ta*/ti* (exploratory unpromoted: ma/mi-ta/ti < mnt 'portion, ration' / mt 'man, member')",
+      "meaning": "class-universal institutional allotment/portion/share formula (46.4% of multi-face prisms, p=1.000 HARD vs SOFT); assessed at ~10% on all 4 bulk rows of Knossos bar CHIC_056 (258/2,623=9.84%, p=0.00030)",
+      "root": null,
+      "proto_semitic": null,
+      "cognates": {
+        "Ugaritic": "Exploratory if 044=ma/mi: mnt (I) 'portion, ration' (DULAT p.558, SED 643 *mVnVw-); mt (III) 'man, individual, member' (DULAT pp.590–591, Akk. mutu)"
+      },
+      "symmetric_rivals": {
+        "Luwian": "2 Proto-Luwian m(n)t roots (*imani-(ti), *mana-(di))",
+        "Hurrian": "0 Hurrian m(n)t hits",
+        "Egyptian": "11 Egyptian m(n)t roots (mꜣꜥt, mt, mnt)",
+        "Other": "Rival /re/ (RE-TI 2x, plate-cleaned LLO #4 p=0.0415) & non-phonetic institutional logogram; /me/ FALSIFIED (#38–47/48, HT 51b is ]KU-ME-TA) & Younger AB70=ko FALSIFIED (#46/48, p=0.80)."
+      },
+      "linear_a_parallels": [
+        "MI+*301 (PROBABLE tier 3: 'portion, ration')",
+        "HT 61 MI-TI",
+        "HT 128a MI-TA",
+        "PK 1 MA-TE-TI (cf. CHIC_266 044-025-049)",
+        "PH 15a MA-TE-RE (cf. CHIC_089 044-049-023)"
+      ],
+      "tier": 0,
+      "confidence": "UNASSIGNED",
+      "confidence_score": 0.0,
+      "semantic_field": "administrative",
+      "tags": [
+        "unassigned_control",
+        "seal_formula",
+        "knossos_accounting",
+        "tithe_ledger"
+      ],
+      "language_layer": "Unassigned",
+      "language_family": "Unassigned",
+      "attestation_count": 77,
+      "attestations": [
+        "CHIC_040",
+        "CHIC_042",
+        "CHIC_049",
+        "CHIC_050",
+        "CHIC_056",
+        "CHIC_059",
+        "CHIC_063",
+        "CHIC_089",
+        "CHIC_150",
+        "CHIC_157",
+        "CHIC_159",
+        "CHIC_161",
+        "CHIC_170",
+        "CHIC_180",
+        "CHIC_188",
+        "CHIC_207",
+        "CHIC_208",
+        "CHIC_209",
+        "CHIC_210",
+        "CHIC_211",
+        "CHIC_213",
+        "CHIC_215",
+        "CHIC_216",
+        "CHIC_217",
+        "CHIC_219",
+        "CHIC_220",
+        "CHIC_221",
+        "CHIC_223",
+        "CHIC_226",
+        "CHIC_227",
+        "CHIC_230",
+        "CHIC_231",
+        "CHIC_233",
+        "CHIC_235",
+        "CHIC_237",
+        "CHIC_240",
+        "CHIC_244",
+        "CHIC_247",
+        "CHIC_249",
+        "CHIC_253",
+        "CHIC_258",
+        "CHIC_259",
+        "CHIC_260",
+        "CHIC_261",
+        "CHIC_264",
+        "CHIC_266",
+        "CHIC_270",
+        "CHIC_274",
+        "CHIC_276",
+        "CHIC_277",
+        "CHIC_278",
+        "CHIC_283",
+        "CHIC_284",
+        "CHIC_285",
+        "CHIC_287",
+        "CHIC_290",
+        "CHIC_293",
+        "CHIC_295",
+        "CHIC_296",
+        "CHIC_297",
+        "CHIC_298",
+        "CHIC_299",
+        "CHIC_300",
+        "CHIC_301",
+        "CHIC_302",
+        "CHIC_303",
+        "CHIC_305",
+        "CHIC_308",
+        "CHIC_311",
+        "CHIC_314",
+        "CMS_XII_9D",
+        "Vrysinas_prism"
+      ],
+      "attestation_details": [
+        {
+          "id": "CHIC_040",
+          "site": "Knossos",
+          "object_type": "Médaillon (He)",
+          "material": "clay",
+          "face": "b1",
+          "raw_sequence": "X 044-049 2"
+        },
+        {
+          "id": "CHIC_042",
+          "site": "Knossos",
+          "object_type": "(He)",
+          "material": "clay",
+          "face": "beta",
+          "raw_sequence": "X 044-049 634 | 243"
+        },
+        {
+          "id": "CHIC_049",
+          "site": "Knossos",
+          "object_type": "Barre à 4 faces (Hh)",
+          "material": "clay",
+          "face": "alpha",
+          "raw_sequence": "X 046-063[ ]| X 028-•-049 200[ ]| X 044-049 40"
+        },
+        {
+          "id": "CHIC_049",
+          "site": "Knossos",
+          "object_type": "Barre à 4 faces (Hh)",
+          "material": "clay",
+          "face": "beta",
+          "raw_sequence": "X 057-023 20 | X 044-049 300 | X 027-• 550"
+        },
+        {
+          "id": "CHIC_050",
+          "site": "Knossos",
+          "object_type": "Barre à 4 faces (Hh)",
+          "material": "clay",
+          "face": "gamma",
+          "raw_sequence": "044-049 420["
+        },
+        {
+          "id": "CHIC_056",
+          "site": "Knossos",
+          "object_type": "Barre à 4 faces (Hh)",
+          "material": "clay",
+          "face": "alpha",
+          "raw_sequence": "X 070-031-019 X 044-049 85 | 800 540 044 44"
+        },
+        {
+          "id": "CHIC_056",
+          "site": "Knossos",
+          "object_type": "Barre à 4 faces (Hh)",
+          "material": "clay",
+          "face": "beta-epsilon",
+          "raw_sequence": "X 042-057-070 800 X 044-049 83"
+        },
+        {
+          "id": "CHIC_056",
+          "site": "Knossos",
+          "object_type": "Barre à 4 faces (Hh)",
+          "material": "clay",
+          "face": "delta",
+          "raw_sequence": "X 042-057-038 483 | 044-049 46"
+        },
+        {
+          "id": "CHIC_059",
+          "site": "Knossos",
+          "object_type": "Barre à 4 faces (Hh)",
+          "material": "clay",
+          "face": "cB",
+          "raw_sequence": "]031-021-061 X 044-049["
+        },
+        {
+          "id": "CHIC_059",
+          "site": "Knossos",
+          "object_type": "Barre à 4 faces (Hh)",
+          "material": "clay",
+          "face": "dA",
+          "raw_sequence": "072-049 11 X 044-049 6 X 092-036[ ]YYYYY["
+        },
+        {
+          "id": "CHIC_063",
+          "site": "Knossos",
+          "object_type": "Barre à 4 faces (Hh)",
+          "material": "clay",
+          "face": "a2",
+          "raw_sequence": "]041-006 3 | 044-049["
+        },
+        {
+          "id": "CHIC_089",
+          "site": "Malia, Quartier Mu",
+          "object_type": "Lame à 2 faces (Hf)",
+          "material": "clay",
+          "face": "a",
+          "raw_sequence": "X 044-049-023 | vacat"
+        },
+        {
+          "id": "CHIC_150",
+          "site": "Malia, Quartier Mu",
+          "object_type": "Anse d'amphore (I)",
+          "material": "clay",
+          "face": "a",
+          "raw_sequence": "044-049"
+        },
+        {
+          "id": "CHIC_157",
+          "site": "Knossos",
+          "object_type": "Scellé (I)",
+          "material": "clay",
+          "face": "alpha",
+          "raw_sequence": "044-049"
+        },
+        {
+          "id": "CHIC_159",
+          "site": "Knossos",
+          "object_type": "Nodule (I)",
+          "material": "clay",
+          "face": "alpha",
+          "raw_sequence": "]044-049"
+        },
+        {
+          "id": "CHIC_161",
+          "site": "Knossos",
+          "object_type": "Nodule (I)",
+          "material": "clay",
+          "face": "alpha",
+          "raw_sequence": "044-049"
+        },
+        {
+          "id": "CHIC_170",
+          "site": "Knossos",
+          "object_type": "Scellé (I)",
+          "material": "clay",
+          "face": "alpha",
+          "raw_sequence": "044-049"
+        },
+        {
+          "id": "CHIC_180",
+          "site": "Crete (provenance unknown)",
+          "object_type": "Cachet rond (S)",
+          "material": "Stéatite",
+          "face": "α",
+          "raw_sequence": "044-049-050-056 0"
+        },
+        {
+          "id": "CHIC_188",
+          "site": "Malia, Quartier Mu",
+          "object_type": "Cachet rond (S)",
+          "material": "Stéatite noire",
+          "face": "α",
+          "raw_sequence": "044-049["
+        },
+        {
+          "id": "CHIC_207",
+          "site": "Malia N.",
+          "object_type": "Cylindre aplati à base ellipsoïdale (S)",
+          "material": "Ivoire",
+          "face": "β",
+          "raw_sequence": "X 044-049"
+        },
+        {
+          "id": "CHIC_208",
+          "site": "Avdou",
+          "object_type": "(S)",
+          "material": "",
+          "face": "alpha",
+          "raw_sequence": "044-049"
+        },
+        {
+          "id": "CHIC_209",
+          "site": "Crete (provenance unknown)",
+          "object_type": "(S)",
+          "material": "",
+          "face": "alpha",
+          "raw_sequence": "]044-049"
+        },
+        {
+          "id": "CHIC_210",
+          "site": "Crete (provenance unknown)",
+          "object_type": "(S)",
+          "material": "",
+          "face": "alpha",
+          "raw_sequence": "044-049"
+        },
+        {
+          "id": "CHIC_211",
+          "site": "Crete (provenance unknown)",
+          "object_type": "(S)",
+          "material": "",
+          "face": "alpha",
+          "raw_sequence": "X 044-049"
+        },
+        {
+          "id": "CHIC_213",
+          "site": "Crete (provenance unknown)",
+          "object_type": "Prisme a 3 faces (S)",
+          "material": "Steatite brun noir",
+          "face": "alpha",
+          "raw_sequence": "044-049"
+        },
+        {
+          "id": "CHIC_215",
+          "site": "Crete (provenance unknown)",
+          "object_type": "Prisme a 3 faces (S)",
+          "material": "Steatite jaune",
+          "face": "alpha",
+          "raw_sequence": "044-049"
+        },
+        {
+          "id": "CHIC_216",
+          "site": "Crete (provenance unknown)",
+          "object_type": "Prisme a 3 faces (S)",
+          "material": "Steatite creme et verte",
+          "face": "alpha",
+          "raw_sequence": "044-049"
+        },
+        {
+          "id": "CHIC_217",
+          "site": "Crete (provenance unknown)",
+          "object_type": "Prisme a 3 faces (S)",
+          "material": "Steatite gris jaune",
+          "face": "beta",
+          "raw_sequence": "044-049"
+        },
+        {
+          "id": "CHIC_219",
+          "site": "Crete (provenance unknown)",
+          "object_type": "Prisme a 3 faces (S)",
+          "material": "Steatite brun sombre",
+          "face": "beta",
+          "raw_sequence": "X 044-049"
+        },
+        {
+          "id": "CHIC_220",
+          "site": "Crete (provenance unknown)",
+          "object_type": "Prisme a 3 faces (S)",
+          "material": "Steatite brune",
+          "face": "alpha",
+          "raw_sequence": "044-049"
+        },
+        {
+          "id": "CHIC_221",
+          "site": "Crete (provenance unknown)",
+          "object_type": "Prisme a 3 faces (S)",
+          "material": "Steatite vert olive clair",
+          "face": "beta",
+          "raw_sequence": "044-049"
+        },
+        {
+          "id": "CHIC_223",
+          "site": "Crete (provenance unknown)",
+          "object_type": "Prisme a 3 faces (S)",
+          "material": "Steatite verte",
+          "face": "gamma",
+          "raw_sequence": "044-049"
+        },
+        {
+          "id": "CHIC_226",
+          "site": "Lasithi (region)",
+          "object_type": "Prisme a 3 faces (S)",
+          "material": "Steatite blanche",
+          "face": "alpha",
+          "raw_sequence": "044-049"
+        },
+        {
+          "id": "CHIC_227",
+          "site": "Lithines",
+          "object_type": "Prisme a 3 faces (S)",
+          "material": "Steatite miel",
+          "face": "alpha",
+          "raw_sequence": "044-049"
+        },
+        {
+          "id": "CHIC_230",
+          "site": "Malia",
+          "object_type": "Prisme a 3 faces (S)",
+          "material": "Steatite verte",
+          "face": "alpha",
+          "raw_sequence": "044-049"
+        },
+        {
+          "id": "CHIC_231",
+          "site": "Malia",
+          "object_type": "Prisme a 3 faces (S)",
+          "material": "Steatite jaunatre",
+          "face": "alpha",
+          "raw_sequence": "044-049"
+        },
+        {
+          "id": "CHIC_233",
+          "site": "Malia",
+          "object_type": "Prisme a 3 faces (S)",
+          "material": "Steatite brun clair",
+          "face": "alpha",
+          "raw_sequence": "044-049"
+        },
+        {
+          "id": "CHIC_235",
+          "site": "Malia",
+          "object_type": "Prisme a 3 faces (S)",
+          "material": "Steatite blanche",
+          "face": "alpha",
+          "raw_sequence": "X 044-049"
+        },
+        {
+          "id": "CHIC_237",
+          "site": "Mirabello (region)",
+          "object_type": "Prisme a 3 faces (S)",
+          "material": "Steatite vert olive",
+          "face": "alpha",
+          "raw_sequence": "044-049"
+        },
+        {
+          "id": "CHIC_240",
+          "site": "Siteia",
+          "object_type": "(S)",
+          "material": "",
+          "face": "alpha",
+          "raw_sequence": "044-049"
+        },
+        {
+          "id": "CHIC_244",
+          "site": "Crete (provenance unknown)",
+          "object_type": "Prisme à 3 faces (S)",
+          "material": "Stéatite brunâtre. ▲",
+          "face": "alpha",
+          "raw_sequence": "044-049"
+        },
+        {
+          "id": "CHIC_247",
+          "site": "Malia",
+          "object_type": "Prisme à 3 faces (S)",
+          "material": "Jaspe vert. ▲",
+          "face": "beta",
+          "raw_sequence": "044-049"
+        },
+        {
+          "id": "CHIC_249",
+          "site": "Siteia",
+          "object_type": "Prisme à 3 faces (S)",
+          "material": "Jaspe vert",
+          "face": "b",
+          "raw_sequence": "044-049"
+        },
+        {
+          "id": "CHIC_253",
+          "site": "Crete (provenance unknown)",
+          "object_type": "Prisme à 3 faces (S)",
+          "material": "Onyx",
+          "face": "beta",
+          "raw_sequence": "044-049"
+        },
+        {
+          "id": "CHIC_258",
+          "site": "Crete (provenance unknown)",
+          "object_type": "Prisme à 3 faces (S)",
+          "material": "Cornaline jaune brun",
+          "face": "gamma",
+          "raw_sequence": "X 044-049"
+        },
+        {
+          "id": "CHIC_259",
+          "site": "Crete (provenance unknown)",
+          "object_type": "Prisme à 3 faces (S)",
+          "material": "Stéatite blanche",
+          "face": "beta-alpha",
+          "raw_sequence": "044-049"
+        },
+        {
+          "id": "CHIC_260",
+          "site": "Crete (provenance unknown)",
+          "object_type": "Prisme à 3 faces (S)",
+          "material": "Jaspe rouge et noir",
+          "face": "alpha",
+          "raw_sequence": "044-049"
+        },
+        {
+          "id": "CHIC_261",
+          "site": "Crete (provenance unknown)",
+          "object_type": "Prisme à 3 faces (S)",
+          "material": "Agate blanche ou calcédoine",
+          "face": "gamma",
+          "raw_sequence": "044-049"
+        },
+        {
+          "id": "CHIC_264",
+          "site": "Iraklio (Herakleion)",
+          "object_type": "Prisme à 3 faces (S)",
+          "material": "Jaspe vert",
+          "face": "beta",
+          "raw_sequence": "044-049"
+        },
+        {
+          "id": "CHIC_266",
+          "site": "Kordakia",
+          "object_type": "Prisme à 3 faces (S)",
+          "material": "Jaspe vert",
+          "face": "c",
+          "raw_sequence": "044-049"
+        },
+        {
+          "id": "CHIC_270",
+          "site": "Lasithi (region)",
+          "object_type": "Prisme à 3 faces (S)",
+          "material": "Cristal de roche",
+          "face": "beta",
+          "raw_sequence": "044-049"
+        },
+        {
+          "id": "CHIC_274",
+          "site": "Mirabello (region)",
+          "object_type": "(S)",
+          "material": "",
+          "face": "alpha",
+          "raw_sequence": "X 044-049"
+        },
+        {
+          "id": "CHIC_276",
+          "site": "Pinakiano",
+          "object_type": "Prisme à 3 faces (S)",
+          "material": "Stéatite brune",
+          "face": "gamma",
+          "raw_sequence": "005-044-049 ><"
+        },
+        {
+          "id": "CHIC_277",
+          "site": "Ziros",
+          "object_type": "Prisme à 3 faces (S)",
+          "material": "Jaspe vert",
+          "face": "gamma",
+          "raw_sequence": "044-049"
+        },
+        {
+          "id": "CHIC_278",
+          "site": "Crete (provenance uncertain)",
+          "object_type": "Prisme à 4 faces (S)",
+          "material": "Calcédoine jaune pâle",
+          "face": "gamma",
+          "raw_sequence": "044-049"
+        },
+        {
+          "id": "CHIC_283",
+          "site": "Crete (provenance unknown)",
+          "object_type": "Prisme à 4 faces (S)",
+          "material": "Jaspe vert",
+          "face": "alpha2",
+          "raw_sequence": "X 044-049"
+        },
+        {
+          "id": "CHIC_284",
+          "site": "Crete (provenance uncertain)",
+          "object_type": "Prisme à 4 faces (S)",
+          "material": "Stéatite crème",
+          "face": "alpha",
+          "raw_sequence": "044-049"
+        },
+        {
+          "id": "CHIC_285",
+          "site": "Crete (provenance uncertain)",
+          "object_type": "Prisme à 4 faces (S)",
+          "material": "Stéatite crème",
+          "face": "beta",
+          "raw_sequence": "]044-049[ ><"
+        },
+        {
+          "id": "CHIC_287",
+          "site": "Crete (provenance uncertain)",
+          "object_type": "Prisme à 4 faces (S)",
+          "material": "Cornaline brun sombre",
+          "face": "alpha",
+          "raw_sequence": "044-049"
+        },
+        {
+          "id": "CHIC_290",
+          "site": "Siteia",
+          "object_type": "Prisme à 4 faces (S)",
+          "material": "Jaspe vert",
+          "face": "beta",
+          "raw_sequence": "044-049"
+        },
+        {
+          "id": "CHIC_293",
+          "site": "Adromili",
+          "object_type": "Prisme à 4 faces (S)",
+          "material": "Jaspe vert",
+          "face": "delta",
+          "raw_sequence": "044-049"
+        },
+        {
+          "id": "CHIC_295",
+          "site": "Crete (provenance unknown)",
+          "object_type": "Prisme à 4 faces (S)",
+          "material": "Jaspe gris sombre",
+          "face": "alpha",
+          "raw_sequence": "044-049"
+        },
+        {
+          "id": "CHIC_296",
+          "site": "Crete (provenance unknown)",
+          "object_type": "Prisme à 4 faces (S)",
+          "material": "Cornaline rouge",
+          "face": "gamma",
+          "raw_sequence": "044-049"
+        },
+        {
+          "id": "CHIC_297",
+          "site": "Crete (provenance unknown)",
+          "object_type": "Prisme à 4 faces (S)",
+          "material": "Cornaline blanche",
+          "face": "delta",
+          "raw_sequence": "044-049 | 044-005"
+        },
+        {
+          "id": "CHIC_298",
+          "site": "Crete (provenance unknown)",
+          "object_type": "Prisme à 4 faces (S)",
+          "material": "Cornaline",
+          "face": "delta",
+          "raw_sequence": "044-005 | 044-049"
+        },
+        {
+          "id": "CHIC_299",
+          "site": "Crete (provenance uncertain)",
+          "object_type": "Prisme à 4 faces (S)",
+          "material": "Jaspe vert",
+          "face": "alpha",
+          "raw_sequence": "X 044-049"
+        },
+        {
+          "id": "CHIC_300",
+          "site": "Crete (provenance uncertain)",
+          "object_type": "Prisme à 4 faces (S)",
+          "material": "Stéatite jaune pâle",
+          "face": "alpha",
+          "raw_sequence": "044-049"
+        },
+        {
+          "id": "CHIC_301",
+          "site": "Crete (provenance uncertain)",
+          "object_type": "Prisme à 4 faces (S)",
+          "material": "Agate blanche et grise",
+          "face": "alpha",
+          "raw_sequence": "X 044-049"
+        },
+        {
+          "id": "CHIC_302",
+          "site": "Crete (provenance uncertain)",
+          "object_type": "Prisme à 4 faces (S)",
+          "material": "Calcédoine",
+          "face": "alpha",
+          "raw_sequence": "057-034-044-049 ><"
+        },
+        {
+          "id": "CHIC_303",
+          "site": "Crete (provenance uncertain)",
+          "object_type": "Prisme à 4 faces (S)",
+          "material": "Calcédoine",
+          "face": "delta",
+          "raw_sequence": "044-049"
+        },
+        {
+          "id": "CHIC_305",
+          "site": "Lastros",
+          "object_type": "Prisme à 4 faces (S)",
+          "material": "Jaspe vert",
+          "face": "beta",
+          "raw_sequence": "044-049"
+        },
+        {
+          "id": "CHIC_308",
+          "site": "Palaikastro",
+          "object_type": "Prisme à 4 faces (S)",
+          "material": "Jaspe vert foncé",
+          "face": "gamma",
+          "raw_sequence": "044-049"
+        },
+        {
+          "id": "CHIC_311",
+          "site": "Siteia",
+          "object_type": "(S)",
+          "material": "",
+          "face": "delta",
+          "raw_sequence": "044-049"
+        },
+        {
+          "id": "CHIC_314",
+          "site": "Neapolis",
+          "object_type": "Prisme à 8 faces (S)",
+          "material": "Agate veinée",
+          "face": "beta",
+          "raw_sequence": "044-049"
+        },
+        {
+          "id": "CHIC_314",
+          "site": "Neapolis",
+          "object_type": "Prisme à 8 faces (S)",
+          "material": "Agate veinée",
+          "face": "eta",
+          "raw_sequence": "044-049 | 018-043"
+        },
+        {
+          "id": "CMS_XII_9D",
+          "site": "CMS",
+          "object_type": "3-sided prism of black steatite",
+          "material": "",
+          "face": "a",
+          "raw_sequence": "044-049"
+        },
+        {
+          "id": "Vrysinas_prism",
+          "site": "Vrysinas",
+          "object_type": "Four-sided rectangular prism (4RPr) of dark brown-red jasper",
+          "material": "",
+          "face": "b",
+          "raw_sequence": "044-049"
+        }
+      ],
+      "note": "Primary-plate verified on CHIC #056 (pp.108–109): all 4 bulk entries pair with ~10% 044-049 (46/483, 85/800, 44/540, 83/800; 258/2,623=9.84%, 10,000-trial MC p=0.00030). Tightly coupled with 044-005 on seals (22 co-occ vs 13.9 exp, p=0.00064). Kept UNASSIGNED because CH_044 ma/mi is non-sig. on 10 plate-cleaned LLO neighbors (mi #5 p=0.107, ma #9 p=0.178)."
+    },
+    {
+      "word": "[044]-ZA*",
+      "ch_sequence": "044-005",
+      "sign_value_basis": "CH_044 unvalued (Petschaft stamp seal); CH_005=za (SPECULATIVE z-series, p_MC=0.0125)",
+      "reading": "[044]-za* (exploratory unpromoted: ma/mi-zV < massu 'corvée gang' / mṯ 'male dependent')",
+      "meaning": "elite hard-stone palatial formula (35.1% HARD vs 8.7% SOFT, p=0.0020) and #1 active clay-sealing stamping face (47.1% of Protopalatial formula sealings vs 19.7% stone faces, 2.4x enrichment p=0.0267); counted 40[ on Knossos bar CHIC_059",
+      "root": null,
+      "proto_semitic": null,
+      "cognates": {
+        "Ugaritic": "Exploratory if 044=ma/mi: mṯ (I) (DULAT pp.595–596, SED 1702 *ma/iṯ- 'child, twin, man, male')",
+        "Akkadian": "massu 'corvée worker' (CAD M/1 327; Heb. mas)"
+      },
+      "symmetric_rivals": {
+        "Luwian": "3 Proto-Luwian ms/mš roots (**308-mis-, *Musa-)",
+        "Hurrian": "1 Hurrian hit (muša)",
+        "Egyptian": "8 Egyptian ms/mṯ roots",
+        "Other": "Rival /re/ (RE-ZA 'cedar' commodity); CH_044=me FALSIFIED by LLO (#38–47/48)."
+      },
+      "linear_a_parallels": [
+        "HT 10a / HT 85b ME-ZA (CANDIDATE: 'corvée gang')",
+        "ZA 10b MA-ZA",
+        "HT 102 MA-ZU (with AB79 < CH_005)"
+      ],
+      "tier": 0,
+      "confidence": "UNASSIGNED",
+      "confidence_score": 0.0,
+      "semantic_field": "administrative",
+      "tags": [
+        "unassigned_control",
+        "seal_formula",
+        "hard_stone_elite",
+        "active_sealing"
+      ],
+      "language_layer": "Unassigned",
+      "language_family": "Unassigned",
+      "attestation_count": 40,
+      "attestations": [
+        "CHIC_018",
+        "CHIC_059",
+        "CHIC_138",
+        "CHIC_140",
+        "CHIC_144",
+        "CHIC_145",
+        "CHIC_147",
+        "CHIC_158",
+        "CHIC_165",
+        "CHIC_174",
+        "CHIC_194",
+        "CHIC_246",
+        "CHIC_247",
+        "CHIC_250",
+        "CHIC_253",
+        "CHIC_254",
+        "CHIC_259",
+        "CHIC_261",
+        "CHIC_262",
+        "CHIC_263",
+        "CHIC_264",
+        "CHIC_266",
+        "CHIC_268",
+        "CHIC_274",
+        "CHIC_277",
+        "CHIC_283",
+        "CHIC_287",
+        "CHIC_288",
+        "CHIC_295",
+        "CHIC_297",
+        "CHIC_298",
+        "CHIC_299",
+        "CHIC_301",
+        "CHIC_305",
+        "CHIC_308",
+        "CHIC_309",
+        "CHIC_311",
+        "CHIC_314",
+        "CMS_XII_9D",
+        "Vrysinas_prism"
+      ],
+      "attestation_details": [
+        {
+          "id": "CHIC_018",
+          "site": "Knossos",
+          "object_type": "Nodule (Ha)",
+          "material": "clay",
+          "face": "gamma",
+          "raw_sequence": "X 020-047 X 044-005"
+        },
+        {
+          "id": "CHIC_059",
+          "site": "Knossos",
+          "object_type": "Barre à 4 faces (Hh)",
+          "material": "clay",
+          "face": "aA",
+          "raw_sequence": "X 028-049-049 X 044-005 40["
+        },
+        {
+          "id": "CHIC_138",
+          "site": "Zakros",
+          "object_type": "Scellés (I)",
+          "material": "clay",
+          "face": "a",
+          "raw_sequence": "X 044-005"
+        },
+        {
+          "id": "CHIC_140",
+          "site": "Knossos",
+          "object_type": "Nodule (I)",
+          "material": "clay",
+          "face": "a",
+          "raw_sequence": "044-005"
+        },
+        {
+          "id": "CHIC_144",
+          "site": "Knossos",
+          "object_type": "Nodule (I)",
+          "material": "clay",
+          "face": "a",
+          "raw_sequence": "]044-005"
+        },
+        {
+          "id": "CHIC_145",
+          "site": "Knossos",
+          "object_type": "Nodule (I)",
+          "material": "clay",
+          "face": "a",
+          "raw_sequence": "044-005"
+        },
+        {
+          "id": "CHIC_147",
+          "site": "Knossos",
+          "object_type": "Nodule (I)",
+          "material": "clay",
+          "face": "a",
+          "raw_sequence": "044-005"
+        },
+        {
+          "id": "CHIC_158",
+          "site": "Knossos",
+          "object_type": "Nodule (I)",
+          "material": "clay",
+          "face": "alpha",
+          "raw_sequence": "X 044-005"
+        },
+        {
+          "id": "CHIC_165",
+          "site": "Knossos",
+          "object_type": "Nodule (I)",
+          "material": "clay",
+          "face": "alpha",
+          "raw_sequence": "]044-005"
+        },
+        {
+          "id": "CHIC_174",
+          "site": "Palaikastro",
+          "object_type": "Peson discoïde à 2 trous (I)",
+          "material": "clay",
+          "face": "alpha",
+          "raw_sequence": "044-005"
+        },
+        {
+          "id": "CHIC_194",
+          "site": "Crete (provenance unknown)",
+          "object_type": "Cachet elliptique (S)",
+          "material": "Calcédoine. ▲",
+          "face": "α",
+          "raw_sequence": "X 044-005"
+        },
+        {
+          "id": "CHIC_246",
+          "site": "Kritsa",
+          "object_type": "Prisme à 3 faces (S)",
+          "material": "Stéatite brun noirâtre. ▲",
+          "face": "alpha",
+          "raw_sequence": "044-005"
+        },
+        {
+          "id": "CHIC_247",
+          "site": "Malia",
+          "object_type": "Prisme à 3 faces (S)",
+          "material": "Jaspe vert. ▲",
+          "face": "gamma",
+          "raw_sequence": "X 044-005"
+        },
+        {
+          "id": "CHIC_250",
+          "site": "Zakros",
+          "object_type": "Prisme à 3 faces (S)",
+          "material": "Stéatite brunâtre",
+          "face": "alpha",
+          "raw_sequence": "044-005"
+        },
+        {
+          "id": "CHIC_253",
+          "site": "Crete (provenance unknown)",
+          "object_type": "Prisme à 3 faces (S)",
+          "material": "Onyx",
+          "face": "gamma",
+          "raw_sequence": "044-005"
+        },
+        {
+          "id": "CHIC_254",
+          "site": "Crete (provenance unknown)",
+          "object_type": "Prisme à 3 faces (S)",
+          "material": "Jaspe gris et brun",
+          "face": "beta",
+          "raw_sequence": "044-005"
+        },
+        {
+          "id": "CHIC_259",
+          "site": "Crete (provenance unknown)",
+          "object_type": "Prisme à 3 faces (S)",
+          "material": "Stéatite blanche",
+          "face": "beta-gamma",
+          "raw_sequence": "044-005"
+        },
+        {
+          "id": "CHIC_261",
+          "site": "Crete (provenance unknown)",
+          "object_type": "Prisme à 3 faces (S)",
+          "material": "Agate blanche ou calcédoine",
+          "face": "alpha",
+          "raw_sequence": "044-005"
+        },
+        {
+          "id": "CHIC_262",
+          "site": "Crete (provenance unknown)",
+          "object_type": "Prisme à 3 faces (S)",
+          "material": "Basalte ?",
+          "face": "gamma",
+          "raw_sequence": "044-005"
+        },
+        {
+          "id": "CHIC_263",
+          "site": "Crete (provenance unknown)",
+          "object_type": "Prisme à 3 faces (S)",
+          "material": "Jaspe vert",
+          "face": "gamma",
+          "raw_sequence": "044-005"
+        },
+        {
+          "id": "CHIC_264",
+          "site": "Iraklio (Herakleion)",
+          "object_type": "Prisme à 3 faces (S)",
+          "material": "Jaspe vert",
+          "face": "gamma",
+          "raw_sequence": "044-005"
+        },
+        {
+          "id": "CHIC_266",
+          "site": "Kordakia",
+          "object_type": "Prisme à 3 faces (S)",
+          "material": "Jaspe vert",
+          "face": "a",
+          "raw_sequence": "044-005"
+        },
+        {
+          "id": "CHIC_268",
+          "site": "Lakonia",
+          "object_type": "Prisme à 3 faces (S)",
+          "material": "Jaspe vert",
+          "face": "alpha",
+          "raw_sequence": "044-005"
+        },
+        {
+          "id": "CHIC_274",
+          "site": "Mirabello (region)",
+          "object_type": "(S)",
+          "material": "",
+          "face": "beta",
+          "raw_sequence": "044-005"
+        },
+        {
+          "id": "CHIC_277",
+          "site": "Ziros",
+          "object_type": "Prisme à 3 faces (S)",
+          "material": "Jaspe vert",
+          "face": "alpha",
+          "raw_sequence": "044-005"
+        },
+        {
+          "id": "CHIC_283",
+          "site": "Crete (provenance unknown)",
+          "object_type": "Prisme à 4 faces (S)",
+          "material": "Jaspe vert",
+          "face": "alpha1",
+          "raw_sequence": "X 044-005 |"
+        },
+        {
+          "id": "CHIC_287",
+          "site": "Crete (provenance uncertain)",
+          "object_type": "Prisme à 4 faces (S)",
+          "material": "Cornaline brun sombre",
+          "face": "delta",
+          "raw_sequence": "044-005"
+        },
+        {
+          "id": "CHIC_288",
+          "site": "Malia V.",
+          "object_type": "Prisme à 4 faces (S)",
+          "material": "Stéatite blanche",
+          "face": "beta",
+          "raw_sequence": "044-005"
+        },
+        {
+          "id": "CHIC_295",
+          "site": "Crete (provenance unknown)",
+          "object_type": "Prisme à 4 faces (S)",
+          "material": "Jaspe gris sombre",
+          "face": "delta",
+          "raw_sequence": "X 044-005"
+        },
+        {
+          "id": "CHIC_297",
+          "site": "Crete (provenance unknown)",
+          "object_type": "Prisme à 4 faces (S)",
+          "material": "Cornaline blanche",
+          "face": "delta",
+          "raw_sequence": "044-049 | 044-005"
+        },
+        {
+          "id": "CHIC_298",
+          "site": "Crete (provenance unknown)",
+          "object_type": "Prisme à 4 faces (S)",
+          "material": "Cornaline",
+          "face": "delta",
+          "raw_sequence": "044-005 | 044-049"
+        },
+        {
+          "id": "CHIC_299",
+          "site": "Crete (provenance uncertain)",
+          "object_type": "Prisme à 4 faces (S)",
+          "material": "Jaspe vert",
+          "face": "beta",
+          "raw_sequence": "X 044-005"
+        },
+        {
+          "id": "CHIC_301",
+          "site": "Crete (provenance uncertain)",
+          "object_type": "Prisme à 4 faces (S)",
+          "material": "Agate blanche et grise",
+          "face": "beta",
+          "raw_sequence": "X 044-005"
+        },
+        {
+          "id": "CHIC_305",
+          "site": "Lastros",
+          "object_type": "Prisme à 4 faces (S)",
+          "material": "Jaspe vert",
+          "face": "gamma",
+          "raw_sequence": "044-005"
+        },
+        {
+          "id": "CHIC_308",
+          "site": "Palaikastro",
+          "object_type": "Prisme à 4 faces (S)",
+          "material": "Jaspe vert foncé",
+          "face": "delta",
+          "raw_sequence": "044-005"
+        },
+        {
+          "id": "CHIC_309",
+          "site": "Pyrgos",
+          "object_type": "Prisme à 4 faces (S)",
+          "material": "Jaspe vert",
+          "face": "alpha",
+          "raw_sequence": "X 044-005"
+        },
+        {
+          "id": "CHIC_311",
+          "site": "Siteia",
+          "object_type": "(S)",
+          "material": "",
+          "face": "gamma",
+          "raw_sequence": "044-005"
+        },
+        {
+          "id": "CHIC_314",
+          "site": "Neapolis",
+          "object_type": "Prisme à 8 faces (S)",
+          "material": "Agate veinée",
+          "face": "theta",
+          "raw_sequence": "018-043 | 044-005"
+        },
+        {
+          "id": "CMS_XII_9D",
+          "site": "CMS",
+          "object_type": "3-sided prism of black steatite",
+          "material": "",
+          "face": "b",
+          "raw_sequence": "044-005"
+        },
+        {
+          "id": "Vrysinas_prism",
+          "site": "Vrysinas",
+          "object_type": "Four-sided rectangular prism (4RPr) of dark brown-red jasper",
+          "material": "",
+          "face": "a",
+          "raw_sequence": "044-005"
+        }
+      ],
+      "note": "Hard-stone elite marker (p=0.0020) tightly coupled with 044-049 (p=0.00064) and 036-092[-031] (p=0.0243); disproportionately stamped onto palace clay nodules (CHIC #138, 140, 144, 145, 147, 158, 165, 174; p=0.0267). Kept UNASSIGNED pending phonetic lock on CH_044."
+    },
+    {
+      "word": "[070]-KA-KA",
+      "ch_sequence": "070-047-047",
+      "sign_value_basis": "Expanded-14 (047=ka CANDIDATE) + unvalued CLAY-enriched CH_070 (p=0.0021; Exp24+ LLO p_MC=0.0570)",
+      "reading": null,
+      "meaning": "unassigned Knossos *153 (GRA wheat) ration header (CHIC_043 beta: 070-047-047 | *153 32), forming an exact inter-palace minimal pair with Phaistos CHIC_122 r.1 038-047-047 (JA-KA-KA | *153/*158/*154/*155)",
+      "root": null,
+      "proto_semitic": null,
+      "cognates": {},
+      "symmetric_rivals": {
+        "Luwian": "Unassigned (initial CH_070 unvalued)",
+        "Hurrian": "Unassigned",
+        "Egyptian": "Unassigned"
+      },
+      "linear_a_parallels": [],
+      "tier": 0,
+      "confidence": "UNASSIGNED",
+      "confidence_score": 0.0,
+      "semantic_field": "administrative",
+      "tags": [
+        "unassigned_control",
+        "grain_header",
+        "reduplicated",
+        "inter_palace_minimal_pair"
+      ],
+      "language_layer": "Unassigned",
+      "language_family": "Unassigned",
+      "attestation_count": 1,
+      "attestations": [
+        "CHIC_043"
+      ],
+      "attestation_details": [
+        {
+          "id": "CHIC_043",
+          "site": "Knossos",
+          "object_type": "(He)",
+          "material": "clay",
+          "face": "beta",
+          "raw_sequence": "070-047-047 | *153 32"
+        }
+      ],
+      "note": "Forms an exact inter-palace syntactic minimal pair with Phaistos tablet CHIC_122 r.1 (038-047-047 *153 20∆ ...), proving 038- (ja-) <-> 070- alternate as prefixes on the reduplicated -047-047 (-ka-ka) grain-ration stem across Knossos and Phaistos (comparative pass–29)."
     }
   ]
 }

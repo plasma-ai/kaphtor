@@ -112,7 +112,9 @@
         "CH_046 (bent leg/limb)"
       ],
       "k1_k5_leads_and_notes": [
-        "CH_046 (untested acrophonic lead: convergent Sem. *rigl- + Eg. rd -> r-)"
+        "CH_046 (untested acrophonic lead: convergent Sem. *rigl- + Eg. rd -> r-)",
+        "FMV 2022 audit: CH_070=ro (#41/52, p=0.49; watchlist only for A-DA-RO) and CH_063=ro (#36/52, p=0.38) both fail LLO.",
+        "Exp24+ frontier (comparative pass–25): CH_070 (CLAY p=0.0021) hits borderline LLO p_MC=0.0570 (ni/ma/ra/re/ru; r-series #1 Ventris 4/9 with A-DA-RA/A-DA-RO), while CH_031=ro fails formula-stripped LLO (#39/49)."
       ]
     },
     {
@@ -306,7 +308,9 @@
       ],
       "ch_rejected_historical": [],
       "k1_sem_egy_unvalued_ch_candidates": [],
-      "k1_k5_leads_and_notes": []
+      "k1_k5_leads_and_notes": [
+        "Formula-stripped morphological & LLO snap (comparative pass–25): CH_031 is the #1 detachable suffix in CH (5 bare-stem pairs vs <=2 for every other sign; 74.6% final). Stripping 038-010-031 & 036-092-031 across 31 non-formula words (21 edges) snaps re (AB 27) to #1/49 (+0.38, 17/21, 11 dist+, p_MC=0.1414), beating ti #8, me #19, ne #23, ra2 #38, ro #39—kept SPECULATIVE."
+      ]
     },
     {
       "sound_value": "ra",
@@ -377,7 +381,9 @@
         "Cross-media hold-out: Clay #2/48 (L1=0.10, 8/12, behind hub ra only), Seals #16/48 (fails) -> stays SPECULATIVE.",
         "Full-48 Hub / Domino (Exp18): CH_050 (upright arrow/spear) flips off hub ja to #1/48 BOTH full- & free-pool (11/14 hits, 9 dist+, p_MC=0.0110), unlocking CHIC_264 013-050 re-ti* <-> LA MA 2b/MI Zb 3 RE-TI (2x) and CHIC_120 ti*-da-du. Crucial paleographic proof: CH_049 and CH_050 co-occur on 12 CHIC docs incl. direct adjacency 049-050 (CHIC_178, CHIC_180) and Malia tablets CHIC_119-120 -> distinct phonemes (e.g. ti vs ti2/dental split), NOT allographs. CH_061 (bulk clay-bar final p=0.000822) also flips to free#1=ti (14/20) with Knossos semantic cluster (CHIC_032 a: du-ka-re dkr vs b: da-ka-ti* DULAT p.276 dqt; a-ma-ti* 1640; sa-mi-ti* 1300[), but p_MC=0.2049 is NOT statistically significant—do not promote.",
         "Cross-media & positional split: CH_050=ti Clay #3/48 & ALL #1/48 (9 dist+, MA 2b RE-TI, 40.0% initial vs CH_049 55.6% final) -> added locally as SPECULATIVE alongside CH_049. CH_061 is #1 clay word-final sign (75.0%), snapping to #1/32 ti final-only (pmi=+0.13, 10/12) vs #10/32 non-final (-0.98)—matches final -t/-ti marker; not promoted.",
-        "Full-48 Hub / Ventris C-Grid: CH_049 locks t-series 6/11 (p_C_grid=0.0425) with exact ta crossword (ZA 10b A-MI-TA, KH 41 KA-TA-RE) vs CH_050=ti; CH_061 borderline t-series 4/6 (p_C_grid=0.0880, 5/5 BULK 100+)."
+        "Full-48 Hub / Ventris C-Grid: CH_049 locks t-series 6/11 (p_C_grid=0.0425) with exact ta crossword (ZA 10b A-MI-TA, KH 41 KA-TA-RE) vs CH_050=ti; CH_061 borderline t-series 4/6 (p_C_grid=0.0880, 5/5 BULK 100+).",
+        "Plate & FMV 2022 convergence (comparative pass, comparative pass): primary plates #112/#273 confirm CH_050 is narrow vertical arrow ↑ (DOCS2/Younger AB 37 ti, LLO p=0.0110), while FMV 2022 CH_049=ti fails LLO (#27/52, p=0.96)—reinforcing 049=ta vs 050=ti.",
+        "Malia Palace transition (comparative pass, comparative pass): CH_050 (AB 37 ti) flips from 4:25 vs CH_049 at Knossos to 4:2 in Malia Palace (Fisher p=0.01609), co-occurring with 049 on Hi tablets #119/#120 & prism #300 a/d."
       ],
       "ch_expanded14_historical": "CH_049"
     },
@@ -711,7 +717,9 @@
       ],
       "k1_k5_leads_and_notes": [
         "Untested convergent Sem.+Eg. m- leads CH_071 (*maʾ-/*may- + mw), CH_059 (*maṭṭ- + mdw)",
-        "MC-LLO (2,000 shuffles): CH_023 (crab/insect) wins #1/36 me on Clay & ALL-CHIC (2/3 hits, p_MC=0.0425; low neighbor count n=3)."
+        "MC-LLO (2,000 shuffles): CH_023 (crab/insect) wins #1/36 me on Clay & ALL-CHIC (2/3 hits, p_MC=0.0425; low neighbor count n=3).",
+        "Adversarial drill (comparative pass–20): CH_044=me FALSIFIED (LLO #38–47/48, p=0.29–0.90; HT 51b is ]KU-ME-TA, 0 standalone ME-TA in LA); FMV 2022 CH_020=me also falsified (#45/52, 1/5, p=0.47). /me/ remains genuinely missing in CH.",
+        "Suffix-pairing check (comparative pass–25): despite LA -me matching CH_031's high final% (68% vs 75%, L1=0.171), CH_031=me fails formula-stripped Exp24+ LLO (#19/49, -0.43, 7/21)—/me/ remains missing in CH."
       ]
     },
     {
@@ -729,7 +737,8 @@
       "k1_sem_egy_unvalued_ch_candidates": [],
       "k1_k5_leads_and_notes": [
         "Full-48 Hub Stress-Test (emblem-stripped): CH_005 (eye/leaf, outside frozen 044-005) wins #1/48 za (5/6 hits, 4 distinct positive-PMI bigrams du-za/ma-za/re-za/za-re, comb=+0.98, p_MC=0.0125) — same z- affricate series as graphic descendant AB79 zu/ṯu.",
-        "Cross-media hold-out: Clay #4/48 (L1=0.00, 2/3) & Seals #2/48 (PMI=+3.72, 1/1) -> added locally as SPECULATIVE in sign_values.json (word-level LA control p_word=0.3198 caps at SPECULATIVE)."
+        "Cross-media hold-out: Clay #4/48 (L1=0.00, 2/3) & Seals #2/48 (PMI=+3.72, 1/1) -> added locally as SPECULATIVE in sign_values.json (word-level LA control p_word=0.3198 caps at SPECULATIVE).",
+        "Full-series note (CH_005): Like its graphic descendant AB 79 (which covers the full ṯ/z-series vowel-agnostically, cf. Old Babylonian PI for wV; documented in Ya Diktu, Appendix A), CH 005 za may represent the full z/interdental series rather than a single a-vowel syllable, reconciling the older zu proposal."
       ]
     },
     {
@@ -905,7 +914,8 @@
       ],
       "k1_sem_egy_unvalued_ch_candidates": [],
       "k1_k5_leads_and_notes": [
-        "MC-LLO (2,000 shuffles): CH_092 (paired curled lobes) scores #1/36 ko on ALL-CHIC (13/14 hits, p_MC=0.0080) — PMI-inflation caveat: driven by 11x 092-031 against 1x LLO ko-re (whereas #3 ta gets 14/14 hits, L1=0.13)."
+        "MC-LLO (2,000 shuffles): CH_092 (paired curled lobes) scores #1/36 ko on ALL-CHIC (13/14 hits, p_MC=0.0080) — PMI-inflation caveat: driven by 11x 092-031 against 1x LLO ko-re (whereas #3 ta gets 14/14 hits, L1=0.13).",
+        "FMV 2022 & CH_044 audits (comparative pass–20): Younger CH_044=ko (#46/48, 1/10, p=0.80) and FMV 2022 CH_002=ko (#53/52, 0/6, p=1.00) both cleanly falsified."
       ]
     },
     {
@@ -919,7 +929,9 @@
       "ch_active_sign_values_json": [],
       "ch_rejected_historical": [],
       "k1_sem_egy_unvalued_ch_candidates": [],
-      "k1_k5_leads_and_notes": []
+      "k1_k5_leads_and_notes": [
+        "FMV 2022 audit: new proposal CH_061=po (AB 11) ranks #17/52 (5/15, meanPMI=-0.90, 0/6 sk3)—weak/null."
+      ]
     },
     {
       "sound_value": "bu",
@@ -950,5 +962,5 @@
       "k1_k5_leads_and_notes": []
     }
   ],
-  "updated_at": "2026-12-02"
+  "updated_at": "2026-12-03"
 }

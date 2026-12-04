@@ -41,7 +41,7 @@ updated: 2026-11-09T22:54:29Z
 
 ### Note
 
-AP Za 1, a stone vessel from Apodoulou: the only word on the fragment, whole, then a divider and the break. The formula verb A-TA-I-\*301-WA-JA in the third person, whose reading and cognates it shares: JA-TA- for A-TA- is the 3ms prefix ya- where the formula has the 1cs ʾa-, and -U-JA stands for the formula's -WA-JA. See A-TA-I-\*301-WA-JA.
+AP Za 1, a stone vessel from Apodoulou: the only word on the fragment, whole, then a divider and the break. The formula verb A-TA-I-\*301-WA-JA in the third person, whose reading and cognates it shares: JA-TA- for A-TA- is the 3ms prefix ya- where the formula has the 1cs ʾa-, and -U-JA stands for the formula's -WA-JA. U and WA thus interchange, so U-NA can spell wa-na, wannā 'so, behold' (U-NA-KA-NA-SI). See A-TA-I-\*301-WA-JA.
 
 ### Cognates
 

@@ -2,7 +2,7 @@
 name: wiki/aegean/cretan-hieroglyphic/signs
 desc: "All 129 Cretan Hieroglyphic signs (CH_001–CH_309) with CHIC p. 17 visual labels, G-series PUA codepoints, corpus distributions, and attesting inscriptions."
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-04T15:34:26Z
 ---
 
 # wiki/aegean/cretan-hieroglyphic/signs
@@ -53,7 +53,7 @@ updated: 2026-11-30T18:47:11Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_022|CH_022]]: Cretan Hieroglyphic sign CH_022 (horned insect/spider-like pictogram), CHIC G-series PUA U+F2106; 2 corpus occurrences.
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_023|CH_023]]: Cretan Hieroglyphic sign CH_023 (crab/insect-like pictogram), CHIC G-series PUA U+F2107; 14 corpus occurrences.
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_023|CH_023]]: Cretan Hieroglyphic sign CH_023 (3-leaved flowering sprig on a sinuous stem), CHIC G-series PUA U+F2107; 14 corpus occurrences.
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_024|CH_024]]: Cretan Hieroglyphic sign CH_024 (fig leaf / plant), CHIC G-series PUA U+F2109; 1 corpus occurrences.
 

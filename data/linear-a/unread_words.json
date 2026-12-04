@@ -9,16 +9,16 @@
   "stats": {
     "corpus_words": 719,
     "read": 560,
-    "unread_listed": 358,
+    "unread_listed": 357,
     "by_status": {
       "edge_overlap": 18,
-      "unread": 148,
+      "unread": 147,
       "role_only": 192
     },
-    "hapax": 348,
+    "hapax": 347,
     "repeated": 10,
     "cross_site": 4,
-    "surface_damaged": 275,
+    "surface_damaged": 274,
     "excluded_tokens": {
       "single-sign": 1369,
       "numeral/punct": 1545,
@@ -5648,25 +5648,6 @@
         ]
       },
       "note": "PH 7a .4 JA-SỊ-DA-RẠ[, the left edge original: RA dotted in both GORILA transcriptions, SI in the second, and the break cuts into RA (GORILA I 295). Personal name Yaśdara (√s-d-r) was the proposed reading. Not readable."
-    },
-    {
-      "word": "JA-TI-*321[",
-      "signs": 3,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "IOZa7"
-      ],
-      "sites": [
-        "Iouktas"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "IOZa7": [
-          "end"
-        ]
-      },
-      "note": "IO Za 7 (HM 3784, libation table, Iouktas): A-TA-I-*301-WA-JA · JA-TI-*321[, the left end intact, broken after *321 (GORILA V 28–29). The divider is cut over an erased JA. *321 has no value. Not readable."
     },
     {
       "word": "PU-RA",

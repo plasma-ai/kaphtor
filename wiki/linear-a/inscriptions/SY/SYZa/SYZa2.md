@@ -39,14 +39,14 @@ updated: 2026-10-24T16:17:50Z
 
 Transliteration, line by line:
 
-1. A-TA-I-\*301-WA-JA 𐄁 JA-SU-MA-TU-OLIV 1
+1. A-TA-I-\*301-WA-JA 𐄁 JA-SU-MA-TU-OLIV 𐄁
 2. U-NA-KA-NA-SI-OLE
 3. A-JA
 
 Unicode (Linear A block):
 
 ```text
-𐘇𐘳𐘚𐙕𐘮𐘱𐄁𐘱𐘲𐙁𐘹𐙋𐄇
+𐘇𐘳𐘚𐙕𐘮𐘱𐄁𐘱𐘲𐙁𐘹𐙋𐄁
 𐘉𐘅𐘾𐘅𐘤𐙖
 𐘇𐘱
 ```
@@ -55,23 +55,40 @@ Unicode (Linear A block):
 
 **CANDIDATE**, complete.
 
-> I make myself a dwelling. O Šumāt! Olive, 1. So, behold my gathering: oil. \[Haya?/the Living One?/Aya?\]
+> I make myself a dwelling, O Šumāt, with olives. So, behold my gathering of oil, Living One!
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
 | [[wiki/linear-a/words/A/A_TA_I_star301_WA_JA\|A-TA-I-\*301-WA-JA]] | ʾatainawaya | I make myself a dwelling | CONFIRMED | CONFIRMED (lexicon) |
-| JA-SU-MA-TU-OLIV | yā Šumāt \| OLIV | O Šumāt! Olive (vocative + proper name + commodity ideogram) | CANDIDATE |  |
-| 1 | 1 | quantity: 1 | CONFIRMED |  |
-| U-NA-KA-NA-SI-OLE | wannā kanāsī + OLE | so, behold my gathering + oil (ideogram) | CANDIDATE |  |
-| [[wiki/linear-a/words/A/A_JA\|A-JA]] | ḥayyā | possible divine name or liturgical predicate; untranslated | CANDIDATE | CANDIDATE (lexicon) |
+| JA-SU-MA-TU-OLIV | yā Šumāt \| OLIV | O Šumāt, with olives (vocative + divine name + commodity logogram) | CANDIDATE |  |
+| U-NA-KA-NA-SI-OLE | wannā kanāsī + OLE | so, behold my gathering of oil (verbal noun + its object, the oil logogram) | CANDIDATE |  |
+| [[wiki/linear-a/words/A/A_JA\|A-JA]] | ḥayyā | Living One | CANDIDATE | CANDIDATE (lexicon) |
 
 ### Notes
 
-Context: Syme dialect libation formula with OLIV and OLE commodity ideograms. The sign immediately after SU-MA-TU is epigraphically disputed: GORILA V 64–65 and Davis read OLIV; Metaxa-Muhly 1984 and Finkelberg 1990 read RE. Final A-JA is complete, but its interpretation remains open: Haya, a √ḥ-y-y predicate or epithet, Aya, and Davis's "much" are rivals.
+SY Za 2 (HM 3429) is a square libation table of serpentine from Building U, room 8, of the sanctuary at Kato Syme, MM IIIB–LM I (GORILA V, 64–65; Muhly and Olivier 2008, 203–5; Younger 2023). Line a runs across the top: the verb, a divider, JA-SU-MA-TU, the olive sign and a second divider. Down the right side, line b has U-NA-KA-NA-SI and the oil sign, its last two signs touching (GORILA V, 65). A-JA stands alone at the left corner, and the fourth side is blank. Each logogram follows its word with no divider and no numeral.
+
+OLIV stands where the formula has JA-SA-SA-RA-ME, and OLE where it has I-PI-NA-MA SI-RU-TE (Davis 2026, 207–8). JA-SA-SA-RA-ME is yaššaram 'in righteousness', an adverbial accusative, and the olives take its place and its case: 'I make myself a dwelling, O Šumāt, with olives'. KA-NA-SI kanāsī 'my gathering' is a verbal noun, and the oil is its object, as in ʿēt kənôs ʾăbānîm 'a time of gathering stones' (Eccl 3:5) and ʾispû yayin wəqayiṣ wəšemen 'gather wine and summer fruit and oil' (Jer 40:10). Fruit comes first and its oil second, the order of ʾattâ tidrōk-zayit wəlōʾ-tāsûk šemen 'you will tread the olive and not anoint yourself with oil' (Mic 6:15).
+
+KTU 1.119 presents oil in a prayer with the same particle, hn šmn šlm bʿl 'behold the pure oil of Baal', and a libation follows, mtk mlkm rỉšyt (1.119:24–25; DULAT 592, 816). Jacob pours both on a stone: wayyassēk ʿālêhā nesek wayyiṣōq ʿālêhā šāmen 'he poured a libation on it and poured oil on it' (Gen 35:14). In Nehemiah the storerooms for first fruits and tithes are there liknôs 'to gather' (12:44), and Judah brings them the tithe of oil (13:12).
+
+Kato Syme cannot be reached in winter, so Davis takes the olives for early green ones, a first-fruits offering brought in autumn before the pressing (2026, 208–9). Ugaritic sets dm zt ḫrpnt 'juice of autumnal olive' (KTU 1.114:31) against zt mm 'winter olive' (KTU 2.89:19; DULAT 984). A-JA ḥayyā 'the Living One' closes the prayer as the one addressed.
+
+Rivals: Duhoux reads the olive sign as RE and the second word as a dedicant's name, JA-SU-MA-TU-RE (1992, 78), and Finkelberg reads jasumature, 'a proper name?' (1990, 64). Olivier grants that a logogram is strange on a libation table and that the sign could be an elaborate RE, as on KO Za 1; the oil sign at the end of line b decided GORILA's editors (Muhly and Olivier 2008, 205). Davis takes JA-SU-MA-TU for the dedicant, the olives for the gift and the second clause for a request of 'much oil', A-JA 'much' (2026, 208–10). For Younger the text blends administrative information with the formula (2023).
+
+On first fruits Harrison quotes Aristotle: 'the most ancient sacrifices and meetings seem to be as it were offerings of first-fruits after the gathering in of the various harvests' (Prolegomena, 82).
 
 ### Source
 
-- di Mino: A-TA-I-\*301-WA-JA, JA-SU-MA-TU
+- di Mino: A-TA-I-\*301-WA-JA, JA-SU-MA-TU, U-NA-KA-NA-SI, A-JA
+- GORILA V, 64–65: JA-SU-MA-TU-OLIV, U-NA-KA-NA-SI-OLE
+- Muhly and Olivier 2008, 203–5: JA-SU-MA-TU-OLIV, U-NA-KA-NA-SI-OLE
+- Davis 2026, 207–10: JA-SU-MA-TU-OLIV, U-NA-KA-NA-SI-OLE, A-JA
+- Younger 2023: JA-SU-MA-TU-OLIV
+- DULAT 592, 816, 984: U-NA-KA-NA-SI-OLE, JA-SU-MA-TU-OLIV
+- Duhoux 1992, 78: JA-SU-MA-TU-OLIV
+- Finkelberg 1990, 64: JA-SU-MA-TU-OLIV
+- Harrison, Prolegomena, 82: JA-SU-MA-TU-OLIV
 
 ## Lexicon words citing this document
 

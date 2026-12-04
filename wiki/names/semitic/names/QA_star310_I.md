@@ -32,11 +32,11 @@ updated: 2026-11-11T23:39:03Z
 | Reading's standing | PROBABLE |
 | Standing as a title | PROBABLE |
 | Standing of the layer | PROBABLE (lexicon_reading) |
-| Source | di Mino; HALOT; Biella 1982 |
+| Source | di Mino; HALOT; DNWSI; Biella 1982; Beeston 1982 |
 
 ## Note
 
-Four Haghia Triada lists: HT 8a, HT 8b, HT 85b, the last of its roster of single units, and HT 122a, QA-\*310-I 3 after TE-KI 2. QA-IN-I qaynī, with \*310 in its proposed value in. Arb. qayn 'smith' (HALOT 1097), Sabaic qyn 'administrator, governor', of a god or a king as well (Biella 1982, 454): a recurring occupational or administrative title. Cf. Heb. qênî 'Kenite' (HALOT 1097). Four attestations.
+Four Haghia Triada lists: HT 8a, HT 8b, HT 85b, the last of its roster of single units, and HT 122a, QA-\*310-I 3 after TE-KI 2. QA-IN-I qaynī, with \*310 in its proposed value in. Aramaic names the trade with this nisbe: Palmyrene qynyʾ 'smiths', workers of gold and silver (CIS ii 3945), and Hatran qyny (DNWSI 1009), Jewish Aramaic qênāʾâ 'metal-worker, smith' and Syriac qaynāyā 'smith, goldsmith', beside Arabic qayn 'smith' (HALOT 1097). Hebrew has the word in the names Qayin and Tubal-Qayin and in qênî 'Kenite' (HALOT 1097). HT 122a counts three of them, and HT 85b one among single men. Rival: Sabaic qyn 'administrator, governor', of a god or a king as well (Biella 1982, 454), the 'title of an administrative official, factor' (Beeston 1982, 112). Four attestations.
 
 ## As a name
 
@@ -47,8 +47,9 @@ Recurring Haghia Triada personnel or recipient label. Arabic qayn 'smith, artisa
 | Language | Comparison |
 |---|---|
 | Sabaic | qyn 'administrator, governor,' including an administrator of a god or king (Biella 1982, 454) |
-| Arabic | qayn 'smith, artisan' |
-| Hebrew | qēnî 'Kenite' (formal comparison; semantic relationship uncertain) |
+| Arabic | qayn 'smith' (HALOT 1097) |
+| Aramaic | Palmyrene qynyʾ 'smiths', workers of gold and silver (CIS ii 3945), Hatran qyny (DNWSI 1009); Jewish Aramaic qênāʾâ 'metal-worker, smith'; Syriac qaynāyā 'smith, goldsmith' (HALOT 1097) |
+| Hebrew | Qayin and Tubal-Qayin, names; qênî 'Kenite' (HALOT 1097) |
 
 ## Attestations
 

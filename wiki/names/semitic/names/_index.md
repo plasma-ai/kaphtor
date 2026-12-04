@@ -3,7 +3,7 @@ name: wiki/names/semitic/names
 title: "Semitic names"
 desc: "The Semitic names, one page each."
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-02T11:54:09Z
+updated: 2026-12-03T19:34:22Z
 ---
 
 # Semitic names
@@ -575,6 +575,8 @@ updated: 2026-12-02T11:54:09Z
 [[wiki/names/semitic/names/TU_RU_NU_SE_ME|TU_RU_NU_SE_ME]]: Ṯ̣ūr-nušme: personal name, 'Rock of the people'. Semitic, SPECULATIVE.
 
 [[wiki/names/semitic/names/TU_RU_SA|TU_RU_SA]]: Tursa: Shield, a god invoked as 'the One of Mount Ida'; the name Tursha. Semitic, SPECULATIVE.
+
+[[wiki/names/semitic/names/TU_SU_PU2|TU_SU_PU2]]: Duššupu: Sweet (personal name). Semitic, SPECULATIVE.
 
 [[wiki/names/semitic/names/U_DE_ZA|U_DE_ZA]]: Ḥudeṯ: personal name, 'New Moon'; Ḥudeṯ of ʾArāyu on HT 122b. Semitic, CANDIDATE.
 
