@@ -12,7 +12,7 @@ reading: "tannan-"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-04T02:02:51Z
-updated: 2026-12-04T02:02:51Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # TA*-NA*-NA* (049-070-070)
@@ -29,7 +29,7 @@ updated: 2026-12-04T02:02:51Z
 |---|---|
 | Headword | TA\*-NA\*-NA\* |
 | CH sequence | `049-070-070` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_049\|CH_049]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_070\|CH_070]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_070\|CH_070]]) |
-| Sign-value basis | 049=ta, 070=na SPECULATIVE |
+| Sign-value basis | 049=ta SPECULATIVE; 070=na SPECULATIVE |
 | Proposed reading | tannan- |
 | Meaning | Tannan, 'Dragon' (personal name, a seal owner) |
 | Root | t-n-n |
@@ -58,10 +58,10 @@ updated: 2026-12-04T02:02:51Z
 
 | Inscription | Site | Object | Material | Face | Sequence |
 |---|---|---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_167\|CHIC_167]] | Knossos | Nodule (I) | clay | alpha | `049-070-070 &gt;&lt;` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_167\|CHIC_167]] | Knossos |  |  | alpha | `049-070-070 &gt;&lt;` |
 
 ## Notes
 
-The whole legend of a seal impressed on the Knossos nodule CHIC_167; the same seal stamps the crescents CHIC_013 and CHIC_015, which carry 011-056 i\*-du. The vowels follow Linear A TA-NA-TI, against tu-un-na-nu at Ugarit. Weak points: both signs are SPECULATIVE, 070 = na fails the distributional tests, and the same sign twice at the end of a word also ends 056-070-070 (CHIC_061), which this reading does not explain. One seal.
+The whole legend of a seal impressed on the Knossos nodule CHIC_167; the same seal stamps the crescents CHIC_013 and CHIC_015, which carry 011-056 i\*-du. The vowels follow Linear A TA-NA-TI, against tu-un-na-nu at Ugarit.
 
 <!-- END kaphtor:record -->

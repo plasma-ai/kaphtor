@@ -10,7 +10,7 @@ sign_number: "*412"
 status: "proposed"
 value: "bowl, basin (large open vessel for liquids)"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # *412
@@ -36,12 +36,14 @@ Evidence: \*412+E beside \*412+F (MA10a/c): the slot takes a fraction sign
 
 ### Note
 
-Commodity ideogram on MA10 4-sided bar (all 4 faces) alongside \*413+SU, \*405+Ω, \*404+A, \*414+F—a catalog of complemented ideograms. PS \*ʔigān- 'cup, bowl': Arabic preserves /i/-class vowel (ʔiggānat-); NWS /i/→/ē/ lowering yields /ʔēgān/; aleph drops → complement E = /ʔē-/. Hebrew shifted to /a/ (ʔaggān, Exod 24:6, Song 7:3, Isa 22:24). PH9b \*412-VS-VIN = wine bowl. Distinct from \*406VAS=KĀS (cup)—ʔaggān is larger basin type. TI+\*412VAS = subtype (TI prefix, cf. Linear B variety marking).
+Vessel ideogram on MA10 4-sided bar (MA10a/b/c) matching Linear B \*205VAS (a-te-we one-handled ewer, PY Tn 996.3), plus PH9b \*412-VS-VIN. PALAEOGRAPHIC CORRECTION (SigLA MA 10a_3 vs. MA 10a_4): \*412+E (A 658) inscribes hook fraction A 704 (E = 1/4) paired in descending order with A 705 (F = 1/8) in \*412+F (A 659)—NOT syllabogram AB 38 (E). The legacy phonetic-complement claim (E = /ʔē-/ for PS \*ʔigān- #1358) is therefore falsified, and \*412's narrow-necked ewer profile stands in tension with wide open basin ʾigān; retain ʾigān only as an uncomplemented rival beside LB \*205 a-te-we pending tier review.
 
 ## Lexicon words written with this sign
 
 | Word | Reading | Confidence |
 |---|---|---|
 | [[wiki/linear-a/words/star/star412\|\*412]] | ʾigān | CANDIDATE |
+| [[wiki/linear-a/words/star/star412_plus_E\|\*412+E]] | (logogram) | CANDIDATE |
+| [[wiki/linear-a/words/star/star412_plus_F\|\*412+F]] | (logogram) | CANDIDATE |
 
 <!-- END kaphtor:record -->

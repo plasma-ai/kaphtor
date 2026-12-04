@@ -12,7 +12,7 @@ confidence_score: 0.4
 reading: "TU-qualified olive product"
 attestations: ["HT50a", "HT101", "HT116a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # *OLIV+TU
@@ -49,8 +49,14 @@ di Mino
 
 | Document | Site | Support | Translation |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT50a\|HT50a]] | Haghia Triada | Tablet | none |
+| [[wiki/linear-a/inscriptions/HT/HT/HT50a\|HT50a]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT101\|HT101]] | Haghia Triada | Tablet | incomplete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT116a\|HT116a]] | Haghia Triada | Tablet | complete |
+
+## In translations
+
+| Document | Reading there | Gloss there | Confidence |
+|---|---|---|---|
+| [[wiki/linear-a/inscriptions/HT/HT/HT50a\|HT50a]] |  | olive product qualified by TU (cf. OLE+TU ṭuhūru 'purified') | CANDIDATE |
 
 <!-- END kaphtor:record -->

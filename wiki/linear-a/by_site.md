@@ -5,7 +5,7 @@ desc: "Records, documents, translations and lexicon words for every site."
 tags: ["linear-a", "ledger"]
 kind: "ledger"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-03T19:34:22Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # By site
@@ -20,20 +20,20 @@ Every number on this page is computed from the data files.
 
 | Site | Records | Documents | Translated (complete) | Lexicon words attested |
 |---|---|---|---|---|
-| Haghia Triada | 1,111 | 1,053 | 366 | 413 |
-| Khania | 226 | 223 | 44 | 93 |
-| Phaistos | 66 | 48 | 13 | 47 |
-| Knossos | 57 | 51 | 20 | 58 |
-| Zakros | 53 | 40 | 8 | 102 |
-| Palaikastro | 25 | 25 | 10 | 40 |
-| Malia | 22 | 11 | 5 | 12 |
-| Thera | 19 | 18 | 3 | 6 |
+| Haghia Triada | 1,111 | 1,053 | 390 | 441 |
+| Khania | 226 | 223 | 60 | 101 |
+| Phaistos | 66 | 48 | 16 | 51 |
+| Knossos | 57 | 51 | 21 | 64 |
+| Zakros | 53 | 40 | 12 | 107 |
+| Palaikastro | 25 | 25 | 11 | 40 |
+| Malia | 22 | 11 | 9 | 24 |
+| Thera | 19 | 18 | 5 | 10 |
 | Iouktas | 16 | 16 | 11 | 18 |
-| Arkhanes | 12 | 9 | 3 | 25 |
+| Arkhanes | 12 | 9 | 5 | 25 |
 | Syme | 12 | 12 | 8 | 16 |
-| Petras | 11 | 11 | 3 | 17 |
+| Petras | 11 | 11 | 5 | 17 |
 | Kea | 8 | 8 | 1 | 2 |
-| Tylissos | 6 | 5 | 1 | 12 |
+| Tylissos | 6 | 5 | 2 | 15 |
 | Gournia | 5 | 3 | 0 | 6 |
 | Miletos | 4 | 4 | 2 | 2 |
 | Pyrgos | 4 | 4 | 2 | 4 |
@@ -43,17 +43,17 @@ Every number on this page is computed from the data files.
 | Mokhlos | 3 | 3 | 1 | 1 |
 | Vrysinas | 3 | 3 | 1 | 2 |
 | Arkhalkhori | 2 | 2 | 2 | 1 |
-| Kythera | 2 | 2 | 1 | 1 |
+| Kythera | 2 | 2 | 1 | 2 |
 | Mycenae | 2 | 2 | 0 | 0 |
 | Poros Herakleiou | 2 | 2 | 2 | 2 |
 | Pseira | 2 | 2 | 0 | 1 |
 | Samothrace | 2 | 2 | 1 | 2 |
 | Skoteino Cave | 2 | 2 | 1 | 1 |
 | Troy | 2 | 2 | 0 | 0 |
-| Zominthos | 2 | 2 | 0 | 1 |
+| Zominthos | 2 | 2 | 1 | 1 |
 | Anemospilia | 1 | 1 | 1 | 1 |
 | Argos | 1 | 1 | 0 | 0 |
-| Armenoi | 1 | 1 | 0 | 0 |
+| Armenoi | 1 | 1 | 0 | 1 |
 | Crete (?) | 1 | 1 | 1 | 2 |
 | Drama-Kajrjaka, Bulgaria | 1 | 1 | 1 | 1 |
 | Haghios Stephanos | 1 | 1 | 1 | 1 |

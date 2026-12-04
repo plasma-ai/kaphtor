@@ -1,7 +1,7 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/signs/CH_159BIS
-title: "CH_159BIS: barley / grain stalk variant logogram (CHIC *159bis)"
-desc: "Cretan Hieroglyphic sign CH_159BIS (barley / grain stalk variant logogram (CHIC *159bis)), CHIC G-series PUA U+F2185; 1 corpus occurrences."
+title: "CH_159BIS: three-leaved flowering sprig logogram (CHIC *159bis = CH 023 ri)"
+desc: "Cretan Hieroglyphic sign CH_159BIS (three-leaved flowering sprig logogram (CHIC *159bis = CH 023 ri)), CHIC G-series PUA U+F2185; 1 corpus occurrences."
 tags: ["aegean", "cretan-hieroglyphic", "sign"]
 kind: "cretan_hieroglyphic_sign"
 id: "CH_159BIS"
@@ -9,10 +9,10 @@ sign: "CH_159BIS"
 value: null
 status: null
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-07T02:29:41Z
 ---
 
-# CH_159BIS: barley / grain stalk variant logogram (CHIC *159bis)
+# CH_159BIS: three-leaved flowering sprig logogram (CHIC *159bis = CH 023 ri)
 
 [[wiki/aegean/cretan-hieroglyphic/signs/_index|..]]
 
@@ -26,8 +26,8 @@ updated: 2026-11-30T18:47:11Z
 |---|---|
 | CHIC sign | CH_159BIS |
 | CHIC number | \*159bis |
-| Visual label (CHIC p. 17) | barley / grain stalk variant logogram (CHIC \*159bis) |
-| Pictographic description | barley / grain stalk variant logogram (CHIC \*159bis) |
+| Visual label (CHIC p. 17) | three-leaved flowering sprig logogram (CHIC \*159bis = CH 023 ri) |
+| Pictographic description | three-leaved flowering sprig on a sinuous stem (CHIC \*159bis = CH 023) |
 | CHIC G-series PUA | U+F2185 |
 | Seal / clay glyph variants | G159 (U+F2185, seal_canonical); G159.1 (U+F2186, incised_clay) |
 | CHIC reference | CHIC 1996 |
@@ -45,6 +45,6 @@ updated: 2026-11-30T18:47:11Z
 
 ## Notes
 
-Stub entry from MNAMON/CHIC sign list. Awaiting detailed palaeographic analysis.
+Unquantified hapax on Knossos crescent #023 δ. Merged into syllabogram CH 023 (ri, SPECULATIVE) in FMV 2021 (rather than \*154 OLIV); no r-initial barley term exists across the five comparative families.
 
 <!-- END kaphtor:record -->

@@ -8,7 +8,7 @@ form: "A-DU-[?]-ZA"
 datasets: ["unread_words"]
 attestations: ["KH11"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # A-DU-[?]-ZA
@@ -25,7 +25,13 @@ updated: 2026-10-24T16:17:50Z
 
 | Document | Site | Support | Translation |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/KH/KH/KH11\|KH11]] | Khania | Tablet | none |
+| [[wiki/linear-a/inscriptions/KH/KH/KH11\|KH11]] | Khania | Tablet | complete |
+
+## In translations
+
+| Document | Reading there | Gloss there | Confidence |
+|---|---|---|---|
+| [[wiki/linear-a/inscriptions/KH/KH/KH11\|KH11]] |  | broken word |  |
 
 ## Unread
 

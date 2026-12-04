@@ -12,7 +12,7 @@ confidence_score: 0.7
 reading: "šaḫū"
 attestations: ["HT115a", "HT37", "KH11", "KH22", "KH24", "KH63", "ZA16"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # SU
@@ -63,7 +63,7 @@ di Mino; Ferrara 2022; GlOS 1; CAD; AHw
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/HT/HT/HT115a\|HT115a]] | Haghia Triada | Tablet | incomplete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT37\|HT37]] | Haghia Triada | Tablet | incomplete; form not in transliteration |
-| [[wiki/linear-a/inscriptions/KH/KH/KH11\|KH11]] | Khania | Tablet | none |
+| [[wiki/linear-a/inscriptions/KH/KH/KH11\|KH11]] | Khania | Tablet | complete |
 | [[wiki/linear-a/inscriptions/KH/KH/KH22\|KH22]] | Khania | Tablet | none |
 | [[wiki/linear-a/inscriptions/KH/KH/KH24\|KH24]] | Khania | Tablet | none |
 | [[wiki/linear-a/inscriptions/KH/KH/KH63\|KH63]] | Khania | Tablet | complete |
@@ -74,6 +74,7 @@ di Mino; Ferrara 2022; GlOS 1; CAD; AHw
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/HT/HT/HT115a\|HT115a]] | šaḫū | pig, 2 ⅙\[ | PROBABLE |
+| [[wiki/linear-a/inscriptions/KH/KH/KH11\|KH11]] | šaḫū | pig (livestock commodity) | PROBABLE |
 | [[wiki/linear-a/inscriptions/KH/KH/KH63\|KH63]] | šaḫū | pigs (logogram) | PROBABLE |
 
 <!-- END kaphtor:record -->

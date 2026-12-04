@@ -12,7 +12,7 @@ confidence_score: 0.7
 reading: "tamir"
 attestations: ["PE2", "HT126a", "ZA10b", "HT120"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # TAMIR
@@ -60,7 +60,7 @@ di Mino; HALOT; Lane
 
 | Document | Site | Support | Translation |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/PE/PE/PE2\|PE2]] | Petras | Tablet | none; form not in transliteration |
+| [[wiki/linear-a/inscriptions/PE/PE/PE2\|PE2]] | Petras | Tablet | complete; form not in transliteration |
 | [[wiki/linear-a/inscriptions/HT/HT/HT126a\|HT126a]] | Haghia Triada | Tablet | complete; form not in transliteration |
 | [[wiki/linear-a/inscriptions/ZA/ZA/ZA10b\|ZA10b]] | Zakros | Tablet | incomplete; form not in transliteration |
 | [[wiki/linear-a/inscriptions/HT/HT/HT120\|HT120]] | Haghia Triada | Tablet | complete; form not in transliteration |

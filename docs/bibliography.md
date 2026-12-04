@@ -5,7 +5,7 @@ desc: The full references for the works the Linear A data, the Semitic roots and
 tags: [docs, linear-a, semitic-roots, pre-greek]
 authors: "di Mino"
 created: 2026-11-02T15:00:00Z
-updated: 2026-11-30T15:00:00Z
+updated: 2026-12-07T03:27:58Z
 ---
 
 # Bibliography
@@ -228,6 +228,9 @@ Del Freo, Maurizio. 2024. "Rapport 2016-2021 sur les textes en écriture hiérog
 
 **Dever 2005**
 Dever, William G. 2005. *Did God Have a Wife? Archaeology and Folk Religion in Ancient Israel*. Grand Rapids, MI: William B. Eerdmans Publishing Company.
+
+**Di Giovine et al. 2027**
+Di Giovine, Paolo, Maria Carmela Benvenuto, Claudia A. Ciancaglini, Artemij Keidan, Flavia Pompeo, and Marianna Pozza, eds. 2027. *Ancient Languages and Writing Systems in Contact*. Ancient Languages and Civilizations 14. Leiden–Boston: Brill. https://doi.org/10.1163/9789004774810.
 
 **Dillmann 1865** (cited as LLA)
 Dillmann, August. 1865. *Lexicon Linguae Aethiopicae*. GitHub (DillmannData).
@@ -554,14 +557,17 @@ Kaufman, Stephen A. 1974. *The Akkadian Influences on Aramaic*. Assyriological S
 **Keel 1977**
 Keel, Othmar. 1977. *Vögel als Boten: Studien zu Ps 68,12-14, Gen 8,6-12, Koh 10,20 und dem Aussenden von Botenvögeln in Ägypten. Mit einem Beitrag von Urs Winter zu Ps 56,1 und zur Ikonographie der Göttin mit der Taube*. Orbis Biblicus et Orientalis 14. Freiburg (Schweiz): Universitätsverlag; Göttingen: Vandenhoeck & Ruprecht.
 
+**Kerr 2027**
+Kerr, Robert M. 2027. "Latino- and Græco-Punic Inscriptions: A General Survey of the Textual Evidence." In P. Di Giovine et al., eds., *Ancient Languages and Writing Systems in Contact*, 155–169. Ancient Languages and Civilizations 14. Leiden–Boston: Brill. https://doi.org/10.1163/9789004774810-005.
+
+**Kettunen and Helmke 2020**
+Kettunen, Harri, and Christophe Helmke. 2020. *Introduction to Maya Hieroglyphs*. Seventeenth Revised Edition. Wayeb. https://wayeb.org/download/Kettunen_Helmke_2020_Introduction_to_Maya_Hieroglyphs_17th_ed.pdf.
+
 **Kilani 2019**
 Kilani, Marwan. 2019. *Vocalisation in Group Writing: A New Proposal*. Lingua Aegyptia Studia Monographica 20. Hamburg: Widmaier Verlag. https://doi.org/10.37011/studmon.20.
 
 **Kilani 2020** (cited as ThotBank)
 Kilani, Marwan. 2020. *Madùwwe Project - ThotBank dataset*. GitHub. https://github.com/MKilani/Maduwwe/tree/master/ThotBank.
-
-**Kettunen and Helmke 2020**
-Kettunen, Harri, and Christophe Helmke. 2020. *Introduction to Maya Hieroglyphs*. Seventeenth Revised Edition. Wayeb. https://wayeb.org/download/Kettunen_Helmke_2020_Introduction_to_Maya_Hieroglyphs_17th_ed.pdf.
 
 **Killen 2024**
 Killen, J. T., ed. 2024. *The New Documents in Mycenaean Greek*. 2 vols. Cambridge: Cambridge University Press. https://doi.org/10.1017/9781139029049.
@@ -638,6 +644,12 @@ Louden, Bruce. 2011. *Homer's Odyssey and the Near East*. Cambridge University P
 **MacGillivray, Driessen et al. 1998**
 MacGillivray, J. A., L. H. Sackett, and J. M. Driessen. 1998. "Excavations at Palaikastro, 1994 and 1996." *The Annual of the British School at Athens* 93: 221–268. https://doi.org/10.1017/s0068245400003440.
 
+**Maras 2027**
+Maras, Daniele F. 2027. "Intangible Elements in Material Culture: Writing as a Medium for Cultural Exchange in Archaic Etruria." In P. Di Giovine et al., eds., *Ancient Languages and Writing Systems in Contact*, 198–216. Ancient Languages and Civilizations 14. Leiden–Boston: Brill. https://doi.org/10.1163/9789004774810-007.
+
+**Marazzi 2027**
+Marazzi, Massimiliano. 2027. "The Anatolian Hieroglyphic … Also Extemporaneous Writing?" In P. Di Giovine et al., eds., *Ancient Languages and Writing Systems in Contact*, 103–154. Ancient Languages and Civilizations 14. Leiden–Boston: Brill. https://doi.org/10.1163/9789004774810-004.
+
 **Marcato 2018**
 Marcato, Enrico. 2018. *Personal Names in the Aramaic Inscriptions of Hatra*. Antichistica 17, Studi orientali 7. Venezia: Edizioni Ca' Foscari. https://doi.org/10.30687/978-88-6969-231-4.
 
@@ -652,6 +664,9 @@ Meissner, Torsten, and Ester Salgarella. 2024. "The Relationship Between Cretan 
 
 **Melchert 1993**
 Melchert, H. Craig. 1993. *Cuneiform Luvian Lexicon*. Lexica Anatolica 2. Chapel Hill, N.C.: the author.
+
+**Melchert 2027**
+Melchert, H. Craig. 2027. "The Carian Alphabet of Egypt and Related Issues." In P. Di Giovine et al., eds., *Ancient Languages and Writing Systems in Contact*, 89–102. Ancient Languages and Civilizations 14. Leiden–Boston: Brill. https://doi.org/10.1163/9789004774810-003.
 
 **Melena 2014**
 Melena, José L. 2014. "Mycenaean Writing." In *A Companion to Linear B: Mycenaean Greek Texts and their World, vol. 3*, edited by Y. Duhoux and A. Morpurgo Davies, 1–186. Bibliothèque des Cahiers de l'Institut de Linguistique de Louvain 133. Louvain-la-Neuve – Walpole, MA: Peeters.
@@ -806,6 +821,9 @@ Pentiuc, Eugen J. 2001. *West Semitic Vocabulary in the Akkadian Texts from Emar
 **Perna, Kanta and Tyree 2005**
 Perna, M., A. Kanta, and L. Tyree. 2005. "An Unpublished Inscription in Linear A from the Skoteino Cave, Crete (SKO Zc 1)." In *Studi in onore di Enrica Fiandra: Contributi di archeologia egea e vicinorientale*, edited by M. Perna, 321–333. Studi Egei e Vicinorientali 3. Paris: De Boccard.
 
+**Persig 2027**
+Persig, Anna. 2027. "Lexical Borrowings in the Latin Translations of 1 Corinthians." In P. Di Giovine et al., eds., *Ancient Languages and Writing Systems in Contact*, 219–239. Ancient Languages and Civilizations 14. Leiden–Boston: Brill. https://doi.org/10.1163/9789004774810-008.
+
 **Peruzzi 1957**
 Peruzzi, Emilio. 1957. "L'iscrizione HT 13." *Minos* 5: 35–40. https://revistas.usal.es/dos/index.php/0544-3733/article/view/2649.
 
@@ -887,6 +905,9 @@ Rendsburg, Gary A. 1989. "Black Athena: An Etymological Response." *Arethusa* 22
 **Rendsburg 1996**
 Rendsburg, Gary A. 1996. ""Someone Will Succeed in Deciphering Minoan": Cyrus H. Gordon and Minoan Linear A." *The Biblical Archaeologist* 59(1): 36–43.
 
+**Rendsburg 1999**
+Rendsburg, Gary A. 1999. "Hebrew Philological Notes (I)." *Hebrew Studies* 40: 27–32.
+
 **Rendsburg 2022**
 Rendsburg, Gary A. 2022. "The Etymology of Sabaic brṯ 'Place'." *Journal of Semitic Studies* 67: 317–335. https://doi.org/10.1093/jss/fgab033.
 
@@ -940,6 +961,9 @@ Sasson, Jack M. 1974. "Hurrians and Hurrian Names in the Mari Texts." *Ugarit-Fo
 
 **Scarpa 2020**
 Scarpa, Erica. 2020. *Social History through Textual Patterns: Study on the Social Organization at Ebla during the Age of the Archives (Syria, 24th century BCE)*. Università Ca' Foscari Venezia (PhD thesis, supervisor Lucio Milano).
+
+**Schirru 2027**
+Schirru, Giancarlo. 2027. "Phenomena of Nominal Morphology in Nara and North Eastern Sudanic Languages." In P. Di Giovine et al., eds., *Ancient Languages and Writing Systems in Contact*, 170–197. Ancient Languages and Civilizations 14. Leiden–Boston: Brill. https://doi.org/10.1163/9789004774810-006.
 
 **Schmidt 1902**
 Schmidt, Hubert. 1902. *Heinrich Schliemann's Sammlung trojanischer Altertümer*. Georg Reimer (Berlin), Königliche Museen zu Berlin.
@@ -1051,6 +1075,9 @@ Tour, Emily. 2026. "Coded in clay: Understanding the relationships between the L
 
 **Trémouille 2014**
 Trémouille, Marie-Claude. 2014. *Répertoire onomastique*. Hethitologie Portal Mainz, prepared by G. G. W. Müller. https://wres-hatti.adwudlit.uni-mainz.de/hetonom/reponomast.php.
+
+**Tronci 2027**
+Tronci, Liana. 2027. "Participial Syntax in Biblical Greek: The New Testament Compared to the Septuagint." In P. Di Giovine et al., eds., *Ancient Languages and Writing Systems in Contact*, 240–276. Ancient Languages and Civilizations 14. Leiden–Boston: Brill. https://doi.org/10.1163/9789004774810-009.
 
 **Tropper 2000** (cited as Tropper UG)
 Tropper, Josef. 2000. *Ugaritische Grammatik*. Alter Orient und Altes Testament 273. Münster: Ugarit-Verlag.

@@ -29,8 +29,8 @@ def test_cretan_hieroglyphic_pages_counts_and_crosslinks() -> None:
     inscr_pages = [p for p in pages if p.startswith("wiki/aegean/cretan-hieroglyphic/inscriptions/")]
     lex_pages = [p for p in pages if p.startswith("wiki/aegean/cretan-hieroglyphic/lexicon/")]
     assert len(sign_pages) == 129
-    assert len(inscr_pages) == 387
-    assert len(lex_pages) == 58
+    assert len(inscr_pages) == 397
+    assert len(lex_pages) == 98
     assert {
         "wiki/aegean/cretan-hieroglyphic/sign_index",
         "wiki/aegean/cretan-hieroglyphic/by_site",
@@ -47,7 +47,7 @@ def test_cretan_hieroglyphic_pages_counts_and_crosslinks() -> None:
 
     chic049 = pages["wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_049"]
     assert "[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]]" in chic049
-    assert "[[wiki/aegean/cretan-hieroglyphic/lexicon/SU_DU\\|SU\\*-DU]]" in chic049
+    assert "[[wiki/aegean/cretan-hieroglyphic/lexicon/SU_DU\\|SU-DU]]" in chic049
 
     sarute = pages["wiki/aegean/cretan-hieroglyphic/lexicon/SA_RU_TE"]
     assert "[[wiki/aegean/cretan-hieroglyphic/signs/CH_029\\|CH_029]]" in sarute

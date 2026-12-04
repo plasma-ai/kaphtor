@@ -2,7 +2,7 @@
 name: wiki/linear-a/inscriptions/THE/THEZb
 desc: "Inscriptions from Thera, series THEZb."
 created: 2026-10-24T16:17:50Z
-updated: 2026-11-13T13:31:15Z
+updated: 2026-12-07T02:29:41Z
 ---
 
 # wiki/linear-a/inscriptions/THE/THEZb
@@ -11,7 +11,7 @@ updated: 2026-11-13T13:31:15Z
 
 [[wiki/linear-a/inscriptions/THE/THEZb/THEZb1|THEZb1]]: Clay vessel, Thera. Translation: none.
 
-[[wiki/linear-a/inscriptions/THE/THEZb/THEZb13|THEZb13]]: Clay vessel, Thera, LCI. Translation: none.
+[[wiki/linear-a/inscriptions/THE/THEZb/THEZb13|THEZb13]]: Clay vessel, Thera, LCI. Translation: complete (SPECULATIVE).
 
 [[wiki/linear-a/inscriptions/THE/THEZb/THEZb15|THEZb15]]: Clay vessel, Thera. Translation: none.
 

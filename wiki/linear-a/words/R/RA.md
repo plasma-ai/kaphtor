@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.25
 reading: "rabbat"
 created: 2026-11-12T00:26:03Z
-updated: 2026-11-12T00:26:03Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # RA
@@ -69,6 +69,7 @@ di Mino; DULAT; Krahmalkov
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/KH/KH/KH47\|KH47]] | rabbat | the Lady: rabbat written by its first sign | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/KN/KNZg/KNZg57b\|KNZg57b]] | rabbat | the Lady (abbreviation of rabbat) | SPECULATIVE |
 | [[wiki/linear-a/inscriptions/ZA/ZA/ZA9\|ZA9]] |  | broken word, \]-RA; QI+SI 5 |  |
 
 ## Onomasticon

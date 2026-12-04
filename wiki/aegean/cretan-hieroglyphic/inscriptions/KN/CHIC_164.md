@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II] + [MM III]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-07T03:27:58Z
 ---
 
 # CHIC_164 — Nodule & pastille #164
@@ -47,14 +47,14 @@ updated: 2026-11-30T18:47:11Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_013|CH_013]] (bull/calf head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_077|CH_077]] (trefoil / cluster of three circles).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_013|CH_013]] (bull/calf head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_077|CH_077]] (pomegranate (paired dotted/seeded lobes / twin hanging fruits)).
 
 ## Apparatus
 
-Rem. : sur HM 185 α, également notre #176 (et pas d'inscription gravée).
+Rem.: sur HM 185 α, également notre #176 (et pas d'inscription gravée).; CHIC p. 207 transcribes 038-049-013̣-077̣ &gt;&lt; (013 and 077 dotted/worn on HM 185 & HM 195).
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

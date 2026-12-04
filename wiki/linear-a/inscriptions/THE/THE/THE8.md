@@ -9,9 +9,9 @@ site: "Thera"
 support: "Tablet"
 period: ""
 translation: "none"
-words: []
+words: ["TELA+SE"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # THE8
@@ -41,6 +41,10 @@ updated: 2026-10-24T16:17:50Z
 Transliteration, line by line:
 
 1. TELA+SE 200
+
+## Lexicon words citing this document
+
+[[wiki/linear-a/words/T/TELA_plus_SE|TELA+SE]].
 
 ## Corpus note
 

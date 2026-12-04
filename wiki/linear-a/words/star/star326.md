@@ -12,7 +12,7 @@ confidence_score: 0.45
 reading: null
 attestations: ["HT35", "HT91", "HT128a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # *326
@@ -50,7 +50,7 @@ di Mino
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/HT/HT/HT35\|HT35]] | Haghia Triada | Tablet | incomplete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT91\|HT91]] | Haghia Triada | Tablet | complete |
-| [[wiki/linear-a/inscriptions/HT/HT/HT128a\|HT128a]] | Haghia Triada | Tablet | none |
+| [[wiki/linear-a/inscriptions/HT/HT/HT128a\|HT128a]] | Haghia Triada | Tablet | complete |
 
 ## In translations
 
@@ -58,5 +58,6 @@ di Mino
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/HT/HT/HT35\|HT35]] |  | administrative heading or transaction marker | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT91\|HT91]] |  | administrative heading or transaction marker |  |
+| [[wiki/linear-a/inscriptions/HT/HT/HT128a\|HT128a]] |  | administrative heading or transaction marker | CANDIDATE |
 
 <!-- END kaphtor:record -->

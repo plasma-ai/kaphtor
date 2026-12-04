@@ -8,7 +8,7 @@ form: "*371"
 datasets: ["unread_signs"]
 attestations: ["KHWa1018"]
 created: 2026-11-12T00:26:03Z
-updated: 2026-11-12T00:26:03Z
+updated: 2026-12-05T23:03:04Z
 ---
 
 # *371
@@ -30,5 +30,7 @@ updated: 2026-11-12T00:26:03Z
 ## Unread sign
 
 A sign. Status **unread** (nothing on file).
+
+Khania nodule countermark (chevroned barley-ear/branch) alone on KH Wa 1018 (CMS V, Supp. 1A no. 155, "goat with suckling baby", single-use seal). Data-blocked hapax; no reading.
 
 <!-- END kaphtor:record -->

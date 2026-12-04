@@ -12,7 +12,7 @@ confidence: "CANDIDATE"
 confidence_score: 0.5
 reading: "(logogram)"
 created: 2026-11-12T00:26:03Z
-updated: 2026-11-12T00:26:03Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # *409-VS
@@ -49,10 +49,19 @@ di Mino; Schoep 2002
 
 | Document | Site | Support | Translation |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/KH/KHWc/KHWc2010\|KHWc2010]] | Khania | Roundel | none |
-| [[wiki/linear-a/inscriptions/KH/KHWc/KHWc2020\|KHWc2020]] | Khania | Roundel | none |
-| [[wiki/linear-a/inscriptions/KH/KHWc/KHWc2021\|KHWc2021]] | Khania | Roundel | none |
+| [[wiki/linear-a/inscriptions/KH/KHWc/KHWc2010\|KHWc2010]] | Khania | Roundel | complete |
+| [[wiki/linear-a/inscriptions/KH/KHWc/KHWc2020\|KHWc2020]] | Khania | Roundel | complete |
+| [[wiki/linear-a/inscriptions/KH/KHWc/KHWc2021\|KHWc2021]] | Khania | Roundel | complete |
 | [[wiki/linear-a/inscriptions/KH/KHWc/KHWc2025\|KHWc2025]] | Khania | Roundel | none |
-| [[wiki/linear-a/inscriptions/ZO/ZO/ZO1\|ZO1]] | Zominthos | Tablet | none |
+| [[wiki/linear-a/inscriptions/ZO/ZO/ZO1\|ZO1]] | Zominthos | Tablet | complete |
+
+## In translations
+
+| Document | Reading there | Gloss there | Confidence |
+|---|---|---|---|
+| [[wiki/linear-a/inscriptions/KH/KHWc/KHWc2010\|KHWc2010]] | (logogram) | tripod vessel without handles (vessel logogram) | CANDIDATE |
+| [[wiki/linear-a/inscriptions/KH/KHWc/KHWc2020\|KHWc2020]] | (logogram) | tripod vessel without handles (vessel logogram) | CANDIDATE |
+| [[wiki/linear-a/inscriptions/KH/KHWc/KHWc2021\|KHWc2021]] | (logogram) | tripod vessel without handles (vessel logogram) | CANDIDATE |
+| [[wiki/linear-a/inscriptions/ZO/ZO/ZO1\|ZO1]] | (logogram) | tripod vessel without handles (vessel logogram) | CANDIDATE |
 
 <!-- END kaphtor:record -->

@@ -9,9 +9,9 @@ site: "Haghia Triada"
 support: "Tablet"
 period: "LMIB"
 translation: "incomplete"
-words: ["*86", "*306", "*318", "CYP", "KA-PA", "KU-RO", "NI", "SA-RA₂", "TA", "VIR+*313", "VIR+[?]"]
+words: ["*86", "*306", "*318", "CYP", "KA-PA", "KU-RO", "NI", "SA-RA₂", "TA", "TI+A", "VIR+*313", "VIR+[?]"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # HT94a
@@ -86,7 +86,7 @@ Unicode (Linear A block):
 | [[wiki/linear-a/words/K/KA_PA\|KA-PA]] | kapa(r) | village, settlement | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/V/VIR_plus_q_broken_end\|VIR+&#91;?&#93;]] | \[ideogram\] | men (personnel class) | PROBABLE | PROBABLE (lexicon) |
 | [[wiki/linear-a/words/star/star86\|\*86]] | \[logogram\] | ship: its crew, counted after the men | CANDIDATE | CANDIDATE (lexicon) |
-| [[wiki/linear-a/words/T/TI_plus_A\|TI+A]] |  | unidentified (unread) |  |  |
+| [[wiki/linear-a/words/T/TI_plus_A\|TI+A]] |  | unidentified (unread) |  | SPECULATIVE (lexicon) |
 | VIR+\*313b | \[ideogram\] | a counted class of men, VIR qualified by \*313 | CONFIRMED |  |
 | [[wiki/linear-a/words/T/TA\|TA]] | ṯa(ġ)ra | wardens, work-group supervisors | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/K/KU_RO\|KU-RO]] | kull | total | CONFIRMED | CONFIRMED (lexicon) |
@@ -107,6 +107,6 @@ GORILA
 
 ## Lexicon words citing this document
 
-[[wiki/linear-a/words/star/star86|\*86]], [[wiki/linear-a/words/star/star306|\*306]], [[wiki/linear-a/words/star/star318|\*318]], [[wiki/linear-a/words/C/CYP|CYP]], [[wiki/linear-a/words/K/KA_PA|KA-PA]], [[wiki/linear-a/words/K/KU_RO|KU-RO]], [[wiki/linear-a/words/N/NI|NI]], [[wiki/linear-a/words/S/SA_RA2|SA-RA₂]], [[wiki/linear-a/words/T/TA|TA]], [[wiki/linear-a/words/V/VIR_plus_star313|VIR+\*313]], [[wiki/linear-a/words/V/VIR_plus_q_broken_end|VIR+&#91;?&#93;]].
+[[wiki/linear-a/words/star/star86|\*86]], [[wiki/linear-a/words/star/star306|\*306]], [[wiki/linear-a/words/star/star318|\*318]], [[wiki/linear-a/words/C/CYP|CYP]], [[wiki/linear-a/words/K/KA_PA|KA-PA]], [[wiki/linear-a/words/K/KU_RO|KU-RO]], [[wiki/linear-a/words/N/NI|NI]], [[wiki/linear-a/words/S/SA_RA2|SA-RA₂]], [[wiki/linear-a/words/T/TA|TA]], [[wiki/linear-a/words/T/TI_plus_A|TI+A]], [[wiki/linear-a/words/V/VIR_plus_star313|VIR+\*313]], [[wiki/linear-a/words/V/VIR_plus_q_broken_end|VIR+&#91;?&#93;]].
 
 <!-- END kaphtor:record -->

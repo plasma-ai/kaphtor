@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "ʾaripāʾ"
 attestations: ["PE2"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # A-RI-PA
@@ -59,7 +59,13 @@ di Mino; McAffee 2019
 
 | Document | Site | Support | Translation |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/PE/PE/PE2\|PE2]] | Petras | Tablet | none |
+| [[wiki/linear-a/inscriptions/PE/PE/PE2\|PE2]] | Petras | Tablet | complete |
+
+## In translations
+
+| Document | Reading there | Gloss there | Confidence |
+|---|---|---|---|
+| [[wiki/linear-a/inscriptions/PE/PE/PE2\|PE2]] | ʾaripāʾ | healer, of the Rephaim (√r-p-ʾ) | CANDIDATE |
 
 ## Onomasticon
 

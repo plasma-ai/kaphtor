@@ -12,7 +12,7 @@ confidence_score: 0.4
 reading: "samm-"
 attestations: ["HT10a", "HT52a", "HT6b", "ZA10b"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # SA-MA
@@ -60,7 +60,7 @@ di Mino
 | Document | Site | Support | Translation |
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/HT/HT/HT10a\|HT10a]] | Haghia Triada | Tablet | complete |
-| [[wiki/linear-a/inscriptions/HT/HT/HT52a\|HT52a]] | Haghia Triada | Tablet | none |
+| [[wiki/linear-a/inscriptions/HT/HT/HT52a\|HT52a]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT6b\|HT6b]] | Haghia Triada | Tablet | incomplete |
 | [[wiki/linear-a/inscriptions/ZA/ZA/ZA10b\|ZA10b]] | Zakros | Tablet | incomplete |
 
@@ -70,5 +70,6 @@ di Mino
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/HT/HT/HT6b\|HT6b]] | samm- | herb, aromatic plant, 35; rival a place name | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT10a\|HT10a]] | samm- | herbs, aromatic plants, 4 | CANDIDATE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT52a\|HT52a]] | samm- | herb, aromatic plant (commodity term in allocation lists) | CANDIDATE |
 
 <!-- END kaphtor:record -->

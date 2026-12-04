@@ -9,7 +9,7 @@ site: "Malia, Quartier Mu"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-04T02:02:51Z
+updated: 2026-12-07T17:00:05Z
 ---
 
 # CHIC_316 — Chamaizi vase #316
@@ -45,13 +45,13 @@ updated: 2026-12-04T02:02:51Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_041|CH_041]] (frame with diagonal), [[wiki/aegean/cretan-hieroglyphic/signs/CH_006|CH_006]] (toothed bar over forked legs), [[wiki/aegean/cretan-hieroglyphic/signs/CH_025|CH_025]] (leafy branch).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_041|CH_041]] (fringed rectangular frame with diagonal (textile/banner)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_006|CH_006]] (toothed bar over forked legs), [[wiki/aegean/cretan-hieroglyphic/signs/CH_025|CH_025]] (single upright leafy branch / stalk).
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/TA_041_006_TE_DA\|TA\*-&#91;041&#93;-&#91;006&#93;-TE\*/DA\*]] | `049-041-006-025` | Tier 0 (UNASSIGNED) | inter-site Protopalatial ceramic-vessel formula (Vases de Chamaizi at Malia Quartier Mu #316 & Gournia GO_Yb_001; commutes final sign with Malia Palace #327 049-041-006-057) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/TA_041_006_TE_DA\|TA\*-&#91;041&#93;-&#91;006&#93;-TE\*/DA\*]] | `049-041-006-025` | Tier 0 (UNASSIGNED) | Protopalatial ceramic-vessel formula (Malia) |
 
 ## External viewers and seal records
 
@@ -69,6 +69,6 @@ Cf. #327.
 
 ## Source
 
-Civitillo et al. 2024 Ch.6 Table, variable pair #6 \| CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

@@ -10,7 +10,7 @@ sign_number: "AB53"
 status: "conventional"
 value: "ri"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-02T11:48:21Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # RI
@@ -80,6 +80,7 @@ updated: 2026-12-02T11:48:21Z
 | [[wiki/linear-a/words/R/RI_TA_MA\|RI-TA-MA]] | Ritmā | SPECULATIVE |
 | [[wiki/linear-a/words/S/SA_star301_RI\|SA-\*301-RI]] | šannāri | SPECULATIVE |
 | [[wiki/linear-a/words/S/SA_QE_RI\|SA-QE-RI]] | Šaqeli | CANDIDATE |
+| [[wiki/linear-a/words/S/SI_RU_MA_RI_TA2\|SI-RU-MA-RI-TA₂]] | šīru marʾ(i)tā | SPECULATIVE |
 | [[wiki/linear-a/words/S/SU_KI_RI_TA\|SU-KI-RI-TA]] | Sukrita | CANDIDATE |
 | [[wiki/linear-a/words/S/SU_KI_RI_TE_I_JA\|SU-KI-RI-TE-I-JA]] | Sukritēya | SPECULATIVE |
 | [[wiki/linear-a/words/T/TA_RI_NA\|TA-RI-NA]] | Tarinna | SPECULATIVE |

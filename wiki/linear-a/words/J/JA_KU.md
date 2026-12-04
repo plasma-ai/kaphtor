@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "Yaqū"
 attestations: ["MA2b"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # JA-KU
@@ -59,7 +59,13 @@ di Mino
 
 | Document | Site | Support | Translation |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/MA/MA/MA2b\|MA2b]] | Malia | 3-sided bar | none |
+| [[wiki/linear-a/inscriptions/MA/MA/MA2b\|MA2b]] | Malia | 3-sided bar | complete |
+
+## In translations
+
+| Document | Reading there | Gloss there | Confidence |
+|---|---|---|---|
+| [[wiki/linear-a/inscriptions/MA/MA/MA2b\|MA2b]] | Yaqū | personal name, Amorite type (yaqtul of QWJ) | SPECULATIVE |
 
 ## Onomasticon
 

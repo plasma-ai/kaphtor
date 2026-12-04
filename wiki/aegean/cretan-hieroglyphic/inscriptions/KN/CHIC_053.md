@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MA II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # CHIC_053 — Four-sided bar #053
@@ -50,14 +50,14 @@ updated: 2026-11-30T18:47:11Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_028|CH_028]] (three-pronged plant / branch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_041|CH_041]] (frame with diagonal), [[wiki/aegean/cretan-hieroglyphic/signs/CH_003|CH_003]] (seated/squatting human figure), [[wiki/aegean/cretan-hieroglyphic/signs/CH_058|CH_058]] (hatched oval / shield or loom-weight), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (handled vessel / pot), [[wiki/aegean/cretan-hieroglyphic/signs/CH_016|CH_016]] (bird in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_013|CH_013]] (bull/calf head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_074|CH_074]] (dotted circle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_075|CH_075]] (dotted circle / face-like disc), [[wiki/aegean/cretan-hieroglyphic/signs/CH_002|CH_002]] (waisted two-lobed outline (bust or jar)).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_028|CH_028]] (three-pronged plant / branch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_041|CH_041]] (fringed rectangular frame with diagonal (textile/banner)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_003|CH_003]] (profile human head (VIR = \*151)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_058|CH_058]] (hatched oval / shield or loom-weight), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar), [[wiki/aegean/cretan-hieroglyphic/signs/CH_016|CH_016]] (long-horned goat / agrimi head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_013|CH_013]] (bull/calf head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_074|CH_074]] (dotted circle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_075|CH_075]] (dotted circle / face-like disc), [[wiki/aegean/cretan-hieroglyphic/signs/CH_002|CH_002]] (waisted two-lobed outline (bust or jar)).
 
 ## Apparatus
 
-Comme il porte ce que nous pensons être des logogrammes, ce document devrait entrer dans la catégorie Hh (08) : ses particularités physiques ont cependant fait que nous avons préféré le placer ici.
+Comme il porte ce que nous pensons être des logogrammes, ce document devrait entrer dans la catégorie Hh (08): ses particularités physiques ont cependant fait que nous avons préféré le placer ici.
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

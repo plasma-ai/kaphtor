@@ -9,7 +9,7 @@ site: "Phaistos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-04T02:02:51Z
+updated: 2026-12-05T20:16:48Z
 ---
 
 # CHIC_122 — Tablet #122
@@ -64,7 +64,7 @@ updated: 2026-12-04T02:02:51Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_KA_KA\|JA-KA-KA]] | `038-047-047` | Tier 0 (UNASSIGNED) | unassigned Phaistos grain/commodity allocation header governing \*153 GRAIN 20∆ \*158 SAFFRON 20∆ \*154 OLIVE 20∆ \*155 FIG 20∆ (pairs with Knossos CHIC_043 \[070\]-ka-ka \*153 32) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_KA_KA\|JA-KA-KA]] | `038-047-047` | Tier 1 (SPECULATIVE) | he allots, it is allotted (heading a row of four commodities at 20 each) |
 
 ## External viewers and seal records
 
@@ -74,6 +74,6 @@ updated: 2026-12-04T02:02:51Z
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

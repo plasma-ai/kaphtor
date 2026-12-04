@@ -2,16 +2,16 @@
 name: wiki/linear-a/inscriptions/MA/MA
 desc: "Inscriptions from Malia, series MA."
 created: 2026-10-24T16:17:50Z
-updated: 2026-11-21T04:16:26Z
+updated: 2026-12-07T02:29:41Z
 ---
 
 # wiki/linear-a/inscriptions/MA/MA
 
 [[wiki/linear-a/inscriptions/MA/_index|..]]
 
-[[wiki/linear-a/inscriptions/MA/MA/MA10a|MA10a]]: 4-sided bar, Malia, MMIIIB. Translation: none.
+[[wiki/linear-a/inscriptions/MA/MA/MA10a|MA10a]]: 4-sided bar, Malia, MMIIIB. Translation: complete (SPECULATIVE).
 
-[[wiki/linear-a/inscriptions/MA/MA/MA10b|MA10b]]: 4-sided bar, Malia, MMIIIB. Translation: none.
+[[wiki/linear-a/inscriptions/MA/MA/MA10b|MA10b]]: 4-sided bar, Malia, MMIIIB. Translation: complete (SPECULATIVE).
 
 [[wiki/linear-a/inscriptions/MA/MA/MA10c|MA10c]]: 4-sided bar, Malia, MMIIIB. Translation: none.
 
@@ -25,11 +25,11 @@ updated: 2026-11-21T04:16:26Z
 
 [[wiki/linear-a/inscriptions/MA/MA/MA2a|MA2a]]: 3-sided bar, Malia, MMIIIB. Translation: none.
 
-[[wiki/linear-a/inscriptions/MA/MA/MA2b|MA2b]]: 3-sided bar, Malia, MMIIIB. Translation: none.
+[[wiki/linear-a/inscriptions/MA/MA/MA2b|MA2b]]: 3-sided bar, Malia, MMIIIB. Translation: complete (SPECULATIVE).
 
 [[wiki/linear-a/inscriptions/MA/MA/MA2c|MA2c]]: 3-sided bar, Malia, MMIIIB. Translation: none.
 
-[[wiki/linear-a/inscriptions/MA/MA/MA4a|MA4a]]: Tablet, Malia, MMIIIB. Translation: none.
+[[wiki/linear-a/inscriptions/MA/MA/MA4a|MA4a]]: Tablet, Malia, MMIIIB. Translation: complete (SPECULATIVE).
 
 [[wiki/linear-a/inscriptions/MA/MA/MA4b|MA4b]]: Tablet, Malia, MMIIIB. Translation: none.
 

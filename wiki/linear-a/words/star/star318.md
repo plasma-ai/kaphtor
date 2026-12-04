@@ -12,7 +12,7 @@ confidence: "CANDIDATE"
 confidence_score: 0.35
 reading: "(logogram)"
 created: 2026-11-12T00:26:03Z
-updated: 2026-11-12T00:26:03Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # *318
@@ -56,8 +56,8 @@ di Mino; Uchitel 2016b; Schoep 2002; DULAT
 
 | Document | Site | Support | Translation |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT45a\|HT45a]] | Haghia Triada | Tablet | none |
-| [[wiki/linear-a/inscriptions/HT/HT/HT45b\|HT45b]] | Haghia Triada | Tablet | none |
+| [[wiki/linear-a/inscriptions/HT/HT/HT45a\|HT45a]] | Haghia Triada | Tablet | complete |
+| [[wiki/linear-a/inscriptions/HT/HT/HT45b\|HT45b]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT94a\|HT94a]] | Haghia Triada | Tablet | incomplete; form not in transliteration |
 | [[wiki/linear-a/inscriptions/HT/HT/HT126a\|HT126a]] | Haghia Triada | Tablet | complete |
 
@@ -65,6 +65,8 @@ di Mino; Uchitel 2016b; Schoep 2002; DULAT
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
+| [[wiki/linear-a/inscriptions/HT/HT/HT45a\|HT45a]] |  | table (logogram): people counted to the table, the household's board | CANDIDATE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT45b\|HT45b]] |  | table (logogram): people counted to the table, the household's board | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT126a\|HT126a]] | (logogram) | table: the people counted to the household's board |  |
 
 <!-- END kaphtor:record -->

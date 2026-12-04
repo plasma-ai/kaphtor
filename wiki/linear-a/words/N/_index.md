@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/N
 desc: "Words whose first sign begins with N."
 created: 2026-10-24T16:17:50Z
-updated: 2026-11-24T19:55:11Z
+updated: 2026-12-07T02:29:41Z
 ---
 
 # wiki/linear-a/words/N
@@ -31,7 +31,7 @@ updated: 2026-11-24T19:55:11Z
 
 [[wiki/linear-a/words/N/NA_star21F_NE_broken_end|NA_star21F_NE_broken_end]]: Unread (unread): no role; 1 occurrence(s).
 
-[[wiki/linear-a/words/N/NE|NE]]: Unread sign (syllabogram, unread); 3 occurrence(s).
+[[wiki/linear-a/words/N/NE|NE]]: Unread sign (syllabogram, unread); 1 occurrence(s).
 
 [[wiki/linear-a/words/N/NE_KI|NE_KI]]: Unread (role only): personal name; 1 occurrence(s).
 

@@ -9,7 +9,7 @@ site: "Malia"
 period: "MM III"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-05T20:16:48Z
 ---
 
 # CHIC_106 — Two-faced lame #106
@@ -51,10 +51,10 @@ updated: 2026-11-30T18:47:11Z
 
 ## Apparatus
 
-b Trace de ce qui pourrait être un trou de suspension inachevé : ne traverse que la moitié de l'épaisseur, au niveau de la cassure.
+b Trace de ce qui pourrait être un trou de suspension inachevé: ne traverse que la moitié de l'épaisseur, au niveau de la cassure.
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

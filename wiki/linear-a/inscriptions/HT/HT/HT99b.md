@@ -9,9 +9,9 @@ site: "Haghia Triada"
 support: "Tablet"
 period: "LMIB"
 translation: "complete"
-words: ["DA-SI-*118", "RU-MA-TA", "SI+SE", "ZU-DU"]
+words: ["DA-SI-*118", "RU-MA-TA", "SI+SE", "SI+SE-NI", "ZU-DU"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # HT99b
@@ -63,7 +63,7 @@ Unicode (Linear A block):
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
-| SI+SE-NI | ṣiṣe | the salt-works, with the fig sign NI: figs | SPECULATIVE |  |
+| [[wiki/linear-a/words/S/SI_plus_SE_NI\|SI+SE-NI]] | ṣiṣe | the salt-works, with the fig sign NI: figs | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/D/DA_SI_star118\|DA-SI-\*118]] | Ḏā-šiṭṭa | those of Acacia (gentilic / roster unit) | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/Z/ZU_DU\|ZU-DU]] | ṯudu | breast | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/R/RU_MA_TA\|RU-MA-TA]] | rūmatā | the Height (toponym) | CANDIDATE | CANDIDATE (lexicon) |
@@ -78,7 +78,7 @@ GORILA
 
 ## Lexicon words citing this document
 
-[[wiki/linear-a/words/D/DA_SI_star118|DA-SI-\*118]], [[wiki/linear-a/words/R/RU_MA_TA|RU-MA-TA]], [[wiki/linear-a/words/S/SI_plus_SE|SI+SE]], [[wiki/linear-a/words/Z/ZU_DU|ZU-DU]].
+[[wiki/linear-a/words/D/DA_SI_star118|DA-SI-\*118]], [[wiki/linear-a/words/R/RU_MA_TA|RU-MA-TA]], [[wiki/linear-a/words/S/SI_plus_SE|SI+SE]], [[wiki/linear-a/words/S/SI_plus_SE_NI|SI+SE-NI]], [[wiki/linear-a/words/Z/ZU_DU|ZU-DU]].
 
 ## Edition differences
 

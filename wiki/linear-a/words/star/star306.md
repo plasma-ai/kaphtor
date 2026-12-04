@@ -12,7 +12,7 @@ confidence: "CANDIDATE"
 confidence_score: 0.4
 reading: "ʿabdu"
 created: 2026-11-12T00:26:03Z
-updated: 2026-11-12T00:26:03Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # *306
@@ -62,7 +62,7 @@ di Mino; Uchitel 2003; Schoep 2002; DULAT; Bartoněk 2003; DNWSI; Salgarella 202
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/KH/KH/KH4\|KH4]] | Khania | Tablet | none |
 | [[wiki/linear-a/inscriptions/KH/KH/KH6\|KH6]] | Khania | Tablet | incomplete |
-| [[wiki/linear-a/inscriptions/KH/KH/KH11\|KH11]] | Khania | Tablet | none |
+| [[wiki/linear-a/inscriptions/KH/KH/KH11\|KH11]] | Khania | Tablet | complete |
 | [[wiki/linear-a/inscriptions/KH/KH/KH19\|KH19]] | Khania | Tablet | none; form not in transliteration |
 | [[wiki/linear-a/inscriptions/KH/KH/KH47\|KH47]] | Khania | Tablet | incomplete |
 | [[wiki/linear-a/inscriptions/KH/KH/KH84\|KH84]] | Khania | Tablet | none |
@@ -73,6 +73,7 @@ di Mino; Uchitel 2003; Schoep 2002; DULAT; Bartoněk 2003; DNWSI; Salgarella 202
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
+| [[wiki/linear-a/inscriptions/KH/KH/KH11\|KH11]] | ʿabdu | servants (ʿabdu written by its first sign) | CANDIDATE |
 | [[wiki/linear-a/inscriptions/KH/KH/KH47\|KH47]] | ʿabdu | servants | CANDIDATE |
 
 <!-- END kaphtor:record -->

@@ -9,9 +9,9 @@ site: "Zakros"
 support: "Tablet"
 period: "LMIB"
 translation: "incomplete"
-words: ["*21F", "WI-RA-RE-MI-TE"]
+words: ["*21F", "QI+SI", "WI-RA-RE-MI-TE"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # ZA9
@@ -88,7 +88,7 @@ GORILA III 166–167: allocations under the \]-NU-TI heading, the ligature QI+SI
 
 ## Lexicon words citing this document
 
-[[wiki/linear-a/words/star/star21F|\*21F]], [[wiki/linear-a/words/W/WI_RA_RE_MI_TE|WI-RA-RE-MI-TE]].
+[[wiki/linear-a/words/star/star21F|\*21F]], [[wiki/linear-a/words/Q/QI_plus_SI|QI+SI]], [[wiki/linear-a/words/W/WI_RA_RE_MI_TE|WI-RA-RE-MI-TE]].
 
 ## Corpus note
 

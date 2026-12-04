@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "Dīnāyu"
 attestations: ["HT9a", "HT9b", "HT16", "HT25a", "KNZb27"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # DI-NA-U
@@ -62,7 +62,7 @@ di Mino; Uchitel 2016b
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/HT/HT/HT9a\|HT9a]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT9b\|HT9b]] | Haghia Triada | Tablet | incomplete |
-| [[wiki/linear-a/inscriptions/HT/HT/HT16\|HT16]] | Haghia Triada | Tablet | none |
+| [[wiki/linear-a/inscriptions/HT/HT/HT16\|HT16]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT25a\|HT25a]] | Haghia Triada | Tablet | incomplete |
 | [[wiki/linear-a/inscriptions/KN/KNZb/KNZb27\|KNZb27]] | Knossos | Clay vessel | complete |
 
@@ -72,6 +72,7 @@ di Mino; Uchitel 2016b
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/HT/HT/HT9a\|HT9a]] | Dīnāyu | personal name: hypocoristic of a √d-y-n name ('Judge') | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT9b\|HT9b]] | Dīnāyu | personal name: hypocoristic of a √d-y-n name ('Judge') | CANDIDATE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT16\|HT16]] | Dīnāyu | personal name: hypocoristic of a √d-y-n name ('Judge') | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT25a\|HT25a]] | Dīnāyu | personal name, hypocoristic of a √d-y-n name ('Judge') | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT25a\|HT25a]] | Dīnāyu | personal name, 1 | CANDIDATE |
 | [[wiki/linear-a/inscriptions/KN/KNZb/KNZb27\|KNZb27]] | Dīnāyu | personal name: hypocoristic of a √d-y-n name ('Judge') |  |

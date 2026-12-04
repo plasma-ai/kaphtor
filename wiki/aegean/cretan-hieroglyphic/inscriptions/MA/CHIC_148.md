@@ -9,7 +9,7 @@ site: "Malia, Quartier Mu"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-07T17:00:05Z
 ---
 
 # CHIC_148 — Boulettes #148
@@ -47,10 +47,16 @@ updated: 2026-11-30T18:47:11Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_011|CH_011]] (frontal horned head), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_016|CH_016]] (bird in profile).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_011|CH_011]] (frontal horned head), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_016|CH_016]] (long-horned goat / agrimi head in profile).
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/I_JA_KI\|I\*-JA-KI]] | `011-038-016` | Tier 0 (UNASSIGNED) | Unassigned single-stop boulette legend (Malia Quartier Mu, CHIC_148) |
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

@@ -9,7 +9,7 @@ site: "Zakros"
 period: "MR I B"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-05T20:16:48Z
 ---
 
 # CHIC_153 — Sealing #153
@@ -46,7 +46,7 @@ updated: 2026-11-30T18:47:11Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_054|CH_054]] (ewer / spouted pitcher with handle).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_054|CH_054]] (frontal feline / cat mask).
 
 ## Apparatus
 
@@ -54,6 +54,6 @@ Peut-être pas H.
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

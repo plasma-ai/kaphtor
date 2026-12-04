@@ -9,9 +9,9 @@ site: "Knossos"
 support: "ivory object"
 period: ""
 translation: "incomplete"
-words: ["*304", "*401", "*401+RU", "*418+L2", "NI"]
+words: ["*304", "*401", "*401+*304", "*401+RO", "*401+RU", "*410-VS", "*418+L2", "NI"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # KNZg57a
@@ -51,16 +51,16 @@ Unicode (Linear A block):
 
 **CANDIDATE**, incomplete (status: incomplete).
 
-> \[Vessel list:\] \*401+RO (2), \*401+\*304, perfumed-oil vessel (\*401+RU), vessel-\*418 1/20 \[…\] figs \[…\] vessel \[…\]
+> \[Vessel list:\] \*401+RO (2), \*401+\*304, perfumed-oil vessel (\*401+RU), vessel-\*418 1/20 \[…\] figs \[…\] tripod cauldron (\*410-VS) \[…\]
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
-| [[wiki/linear-a/words/star/star401_plus_RO\|\*401+RO]] | \*401+RO | vessel-ligature (unvalued complement RO) | CANDIDATE |  |
-| [[wiki/linear-a/words/star/star401_plus_star304\|\*401+\*304]] | \*401+\*304 | vessel-ligature (\*304 complement) | CANDIDATE |  |
+| [[wiki/linear-a/words/star/star401_plus_RO\|\*401+RO]] | \*401+RO | vessel-ligature (unvalued complement RO) | CANDIDATE | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/star/star401_plus_star304\|\*401+\*304]] | \*401+\*304 | vessel-ligature (\*304 complement) | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/star/star401_plus_RU\|\*401+RU]] | ruqqû | perfumed-oil vessel (lexicon \*401+RU; first Knossos attestation—all six prior at Khania) | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/star/star418_plus_L2\|\*418+L2]] | \*418+L2 | vessel ideogram + 1/20 fraction | CANDIDATE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/N/NI\|NI]] | NI | figs (CONFIRMED ideogram) | CONFIRMED | CONFIRMED (lexicon) |
-| VAS | VAS | vessel ideogram | CONFIRMED |  |
+| [[wiki/linear-a/words/star/star410_VS\|\*410-VS]] | (logogram) | two-handled tripod cauldron (vessel logogram) | CANDIDATE | CANDIDATE (lexicon) |
 
 ### Notes
 
@@ -68,7 +68,7 @@ Unicode (Linear A block):
 
 ## Lexicon words citing this document
 
-[[wiki/linear-a/words/star/star304|\*304]], [[wiki/linear-a/words/star/star401|\*401]], [[wiki/linear-a/words/star/star401_plus_RU|\*401+RU]], [[wiki/linear-a/words/star/star418_plus_L2|\*418+L2]], [[wiki/linear-a/words/N/NI|NI]].
+[[wiki/linear-a/words/star/star304|\*304]], [[wiki/linear-a/words/star/star401|\*401]], [[wiki/linear-a/words/star/star401_plus_star304|\*401+\*304]], [[wiki/linear-a/words/star/star401_plus_RO|\*401+RO]], [[wiki/linear-a/words/star/star401_plus_RU|\*401+RU]], [[wiki/linear-a/words/star/star410_VS|\*410-VS]], [[wiki/linear-a/words/star/star418_plus_L2|\*418+L2]], [[wiki/linear-a/words/N/NI|NI]].
 
 ## Corpus note
 

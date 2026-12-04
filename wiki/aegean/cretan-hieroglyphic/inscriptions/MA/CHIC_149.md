@@ -9,7 +9,7 @@ site: "Malia, Quartier Mu"
 period: "MM II ?"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-04T02:02:51Z
+updated: 2026-12-07T03:27:58Z
 ---
 
 # CHIC_149 — Nodule #149
@@ -47,16 +47,16 @@ updated: 2026-12-04T02:02:51Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_021|CH_021]] (spread-winged creature / triangular pictogram), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_021|CH_021]] (winged insect / moth with triangular wings), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt).
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/RE_PI_061\|RE-PI\*-&#91;061&#93;]] | `031-021-061` | Tier 1 (SPECULATIVE) | the Lady, the Great Lady: a title (sole legend of the Malia seal CHIC_197; nodule CHIC_149; Knossos bar CHIC_059) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/RE_PI_061\|RE-PI\*-&#91;061&#93;]] | `031-021-061` | Tier 1 (SPECULATIVE) | the Lady, the Great Lady (a title) |
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

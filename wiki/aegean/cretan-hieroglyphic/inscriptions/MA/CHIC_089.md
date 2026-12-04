@@ -9,7 +9,7 @@ site: "Malia, Quartier Mu"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-04T02:02:51Z
+updated: 2026-12-07T03:27:58Z
 ---
 
 # CHIC_089 — Two-faced lame #089
@@ -47,13 +47,13 @@ updated: 2026-12-04T02:02:51Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_023|CH_023]] (3-leaved flowering sprig on a sinuous stem), [[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]] (twin peaks / mountain), [[wiki/aegean/cretan-hieroglyphic/signs/CH_041|CH_041]] (frame with diagonal), [[wiki/aegean/cretan-hieroglyphic/signs/CH_084|CH_084]] (stemmed chalice / T-cup), [[wiki/aegean/cretan-hieroglyphic/signs/CH_051|CH_051]] (spindle / pointed plumb-bob).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_023|CH_023]] (3-leaved flowering sprig on a sinuous stem), [[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]] (twin peaks / mountain), [[wiki/aegean/cretan-hieroglyphic/signs/CH_041|CH_041]] (fringed rectangular frame with diagonal (textile/banner)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_084|CH_084]] (stemmed chalice / T-cup), [[wiki/aegean/cretan-hieroglyphic/signs/CH_051|CH_051]] (upright dagger / spearhead with tang and pommel).
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA_TI\|&#91;044&#93;-TA\*/TI\*]] | `044-049` | Tier 0 (UNASSIGNED) | class-universal institutional allotment/portion/share formula (46.4% of multi-face prisms, p=1.000 HARD vs SOFT); assessed at ~10% on all 4 bulk rows of Knossos bar CHIC_056 (258/2,623=9.84%, p=0.00030) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA_TI\|&#91;044&#93;-TA\*/TI\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
 
 ## External viewers and seal records
 
@@ -63,6 +63,6 @@ updated: 2026-12-04T02:02:51Z
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

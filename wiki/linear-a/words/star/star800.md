@@ -8,7 +8,7 @@ form: "*800"
 datasets: ["unread_signs"]
 attestations: ["SAMWe4"]
 created: 2026-11-12T00:26:03Z
-updated: 2026-11-12T00:26:03Z
+updated: 2026-12-05T23:03:04Z
 ---
 
 # *800
@@ -30,5 +30,7 @@ updated: 2026-11-12T00:26:03Z
 ## Unread sign
 
 A sign. Status **unread** (nothing on file).
+
+Standalone hapax on the Samothrace nodulus SAM We 4. Data-blocked; no reading.
 
 <!-- END kaphtor:record -->

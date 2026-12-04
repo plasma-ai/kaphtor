@@ -9,7 +9,7 @@ site: "Neapolis"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-04T02:02:51Z
+updated: 2026-12-07T17:00:05Z
 ---
 
 # CHIC_314 — Prisme à 8 faces #314
@@ -53,19 +53,19 @@ updated: 2026-12-04T02:02:51Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_050|CH_050]] (upright arrow / spear), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]] (twin peaks / mountain), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_007|CH_007]] (bent arm), [[wiki/aegean/cretan-hieroglyphic/signs/CH_018|CH_018]] (animal head in profile with pointed ear (feline/canid)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_046|CH_046]] (limb-like outline), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (curved stroke), [[wiki/aegean/cretan-hieroglyphic/signs/CH_036|CH_036]] (gate / portal / arch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (paired lobes on a stem), [[wiki/aegean/cretan-hieroglyphic/signs/CH_043|CH_043]] (axe-like head on a shaft), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (spined oval with side strokes (leaf or eye)).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_050|CH_050]] (upright arrow / spear), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]] (twin peaks / mountain), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_007|CH_007]] (bent arm), [[wiki/aegean/cretan-hieroglyphic/signs/CH_018|CH_018]] (animal head in profile with pointed ear (feline/canid)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_046|CH_046]] (limb-like outline), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (leg (curved stroke in Douros)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_036|CH_036]] (gate / portal / arch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (paired lobes on a stem), [[wiki/aegean/cretan-hieroglyphic/signs/CH_043|CH_043]] (axe-like head on a shaft), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)).
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_RI_RE\|JA-RI\*-RE]] | `038-010-031` | Tier 1 (SPECULATIVE) | one who reveres the god (a status term on seals) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/TI_RE_SU\|TI\*-RE-SU\*]] | `050-031-034` | Tier 1 (SPECULATIVE) | new wine, must, freshly pressed grape juice (Neapolis 8-sided prism CHIC_314 alpha) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA_TI\|&#91;044&#93;-TA\*/TI\*]] | `044-049` | Tier 0 (UNASSIGNED) | class-universal institutional allotment/portion/share formula (46.4% of multi-face prisms, p=1.000 HARD vs SOFT); assessed at ~10% on all 4 bulk rows of Knossos bar CHIC_056 (258/2,623=9.84%, p=0.00030) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_ZA\|&#91;044&#93;-ZA\*]] | `044-005` | Tier 0 (UNASSIGNED) | elite hard-stone palatial formula (35.1% HARD vs 8.7% SOFT, p=0.0020) and #1 active clay-sealing stamping face (47.1% of Protopalatial formula sealings vs 19.7% stone faces, 2.4x enrichment p=0.0267); counted 40\[ on Knossos bar CHIC_059 |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/TI_RE_SU\|TI\*-RE-SU]] | `050-031-034` | Tier 1 (SPECULATIVE) | new wine, must (Neapolis prism CHIC_314) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA_TI\|&#91;044&#93;-TA\*/TI\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_ZA\|&#91;044&#93;-ZA]] | `044-005` | Tier 0 (UNASSIGNED) | palatial hard-stone seal and clay-sealing formula |
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

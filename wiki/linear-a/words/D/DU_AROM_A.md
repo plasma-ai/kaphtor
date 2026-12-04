@@ -8,7 +8,7 @@ form: "DU-AROM-A"
 datasets: ["unread_signs"]
 attestations: ["HT15"]
 created: 2026-11-12T00:26:03Z
-updated: 2026-11-12T00:26:03Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # DU-AROM-A
@@ -38,5 +38,7 @@ updated: 2026-11-12T00:26:03Z
 A compound. Status **component read** (a combined sign with a component the lexicon reads).
 
 The lexicon reads [[wiki/linear-a/words/D/DU|DU]].
+
+HT 15 .1 DU-\*123-A 684 (undotted; SigLA HT 15_5-7 classes all three signs as Syllabogram). Bulk grain-scale quantity 684 beside GRA/GRA+L4+L4 argues against a compositional 'aromatics' compound; hold for cross-word \*123 syllabic-value audit alongside TA-I-\*123 and A-ME-\*123.
 
 <!-- END kaphtor:record -->

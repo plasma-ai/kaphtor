@@ -1415,27 +1415,37 @@
         {
           "consonant": "s",
           "vowel": "a",
-          "evidence": ["Second value of the same sign, not a rival: ME-ZA massu, MA-ZA mazza, U-*325-ZA ʾubūs, MI-ZA-SE, O-KA-MI-ZA-SI-I-NA Ukammis-Sîn. Cuneiform ZA writes ṣa, za, sà (Huehnergard 2011, 574); at Ugarit Z-signs write z, s and ṣ (Huehnergard 2008, 199)"]
+          "evidence": [
+            "Second value of the same sign, not a rival: ME-ZA massu, MA-ZA mazza, U-*325-ZA ʾubūs, MI-ZA-SE, O-KA-MI-ZA-SI-I-NA Ukammis-Sîn. Cuneiform ZA writes ṣa, za, sà (Huehnergard 2011, 574); at Ugarit Z-signs write z, s and ṣ (Huehnergard 2008, 199)"
+          ]
         },
         {
           "consonant": "ṣ",
           "vowel": "a",
-          "evidence": ["Second value of the same sign: one cuneiform sign writes za and ṣa (Huehnergard 2011, 2; 574); Ugarit ZA writes ṣ (Huehnergard 2008, 199)"]
+          "evidence": [
+            "Second value of the same sign: one cuneiform sign writes za and ṣa (Huehnergard 2011, 2; 574); Ugarit ZA writes ṣ (Huehnergard 2008, 199)"
+          ]
         },
         {
           "consonant": "š",
           "vowel": "a",
-          "evidence": ["Second value of the same sign: the S-class sibilants share signs, as SA writes s and š; one letter writes š and ś in Hebrew (Steiner 1997, 148)"]
+          "evidence": [
+            "Second value of the same sign: the S-class sibilants share signs, as SA writes s and š; one letter writes š and ś in Hebrew (Steiner 1997, 148)"
+          ]
         },
         {
           "consonant": "ṯ",
           "vowel": "a",
-          "evidence": ["Second value of the same sign: U-DE-ZA Ḥudeṯ (Ugar. PN ḥdṯ, DULAT 351). The Z-row writes ṯ, as ZU does; sibilant signs write Ugaritic ṯ, ḥdθn = ḫu-ud!-ša-nu (Huehnergard 2008, 230); ṯ merged with š in Phoenician (Huehnergard 2012, 20; Steiner 1997, 147)"]
+          "evidence": [
+            "Second value of the same sign: U-DE-ZA Ḥudeṯ (Ugar. PN ḥdṯ, DULAT 351). The Z-row writes ṯ, as ZU does; sibilant signs write Ugaritic ṯ, ḥdθn = ḫu-ud!-ša-nu (Huehnergard 2008, 230); ṯ merged with š in Phoenician (Huehnergard 2012, 20; Steiner 1997, 147)"
+          ]
         },
         {
           "consonant": "ḏ",
           "vowel": "a",
-          "evidence": ["Second value of the same sign: ZA-TI zāt. Ugarit amḏy = ᵘʳᵘam-mi-ZA (Huehnergard 2008, 224); *ḏ > z in Akkadian and Hebrew (Huehnergard 2011, 587; Steiner 1997, 147)"]
+          "evidence": [
+            "Second value of the same sign: ZA-TI zāt. Ugarit amḏy = ᵘʳᵘam-mi-ZA (Huehnergard 2008, 224); *ḏ > z in Akkadian and Hebrew (Huehnergard 2011, 587; Steiner 1997, 147)"
+          ]
         }
       ],
       "neutralization_class": "S",
@@ -2728,18 +2738,24 @@
           "consonant": "z",
           "vowel": "u",
           "confidence": 0.5,
-          "evidence": ["RU-ZU-NA = rāzin 'dignitary' (HALOT 1210), PS *z; Linear B *79 zu (Davis 2026b, 174 n. 641)"]
+          "evidence": [
+            "RU-ZU-NA = rāzin 'dignitary' (HALOT 1210), PS *z; Linear B *79 zu (Davis 2026b, 174 n. 641)"
+          ]
         },
         {
           "consonant": "ḏ",
           "vowel": "u",
-          "evidence": ["ZU writes the interdental range: voiced ḏ beside ṯ (di Mino)"]
+          "evidence": [
+            "ZU writes the interdental range: voiced ḏ beside ṯ (di Mino)"
+          ]
         },
         {
           "consonant": "ẓ",
           "vowel": "u",
           "value": "ṯ̣u",
-          "evidence": ["ZU writes the interdental range: emphatic ṯ̣, keyed ẓ (di Mino)"]
+          "evidence": [
+            "ZU writes the interdental range: emphatic ṯ̣, keyed ẓ (di Mino)"
+          ]
         }
       ],
       "confirmed_by": [
@@ -3695,7 +3711,8 @@
       "standalone_count": 0,
       "embedded_count": 0,
       "compound_forms": [
-        "*412+E (×3, MA10a/b/c Malia)",
+        "*412+E (×3, MA10a/b/c Malia; fraction A 704 = 1/4)",
+        "*412+F (×2, MA10a/c Malia; fraction A 705 = 1/8)",
         "TI+*412VAS (×1, MA10b Malia)",
         "*412-VS-VIN (×1, PH9b Phaistos)"
       ],
@@ -3706,7 +3723,7 @@
       "confidence": 0.45,
       "tier": 2,
       "status": "CANDIDATE",
-      "note": "Commodity ideogram on MA10 4-sided bar (all 4 faces) alongside *413+SU, *405+Ω, *404+A, *414+F—a catalog of complemented ideograms. PS *ʔigān- 'cup, bowl': Arabic preserves /i/-class vowel (ʔiggānat-); NWS /i/→/ē/ lowering yields /ʔēgān/; aleph drops → complement E = /ʔē-/. Hebrew shifted to /a/ (ʔaggān, Exod 24:6, Song 7:3, Isa 22:24). PH9b *412-VS-VIN = wine bowl. Distinct from *406VAS=KĀS (cup)—ʔaggān is larger basin type. TI+*412VAS = subtype (TI prefix, cf. Linear B variety marking).",
+      "note": "Vessel ideogram on MA10 4-sided bar (MA10a/b/c) matching Linear B *205VAS (a-te-we one-handled ewer, PY Tn 996.3), plus PH9b *412-VS-VIN. PALAEOGRAPHIC CORRECTION (SigLA MA 10a_3 vs. MA 10a_4): *412+E (A 658) inscribes hook fraction A 704 (E = 1/4) paired in descending order with A 705 (F = 1/8) in *412+F (A 659)—NOT syllabogram AB 38 (E). The legacy phonetic-complement claim (E = /ʔē-/ for PS *ʔigān- #1358) is therefore falsified, and *412's narrow-necked ewer profile stands in tension with wide open basin ʾigān; retain ʾigān only as an uncomplemented rival beside LB *205 a-te-we pending tier review.",
       "sign_number": "*412"
     },
     "*316": {
@@ -3754,9 +3771,7 @@
       "standalone_count": 10,
       "embedded_count": 0,
       "compound_forms": [
-        "CYP+E (14×)",
-        "OLE+E (4×)",
-        "GRA+E (2×)"
+        "OLE+E (4×)"
       ],
       "semitic_terms": [
         {
@@ -3768,7 +3783,7 @@
         }
       ],
       "confidence": "CANDIDATE",
-      "note": "Pure vowel sign — no consonant skeleton, so standard root-matching inapplicable. Identified via distributional analysis: 80% numeral-following (8/10), 3 sites (HT, KN, ZA), late position in oil-heavy commodity sequences. Cross-commodity modifier (CYP+E, OLE+E, GRA+E) consistent with dairy fat as parallel fat category to olive oil. Cognate attested across all major Semitic branches. Deut 32:14 ḥemʾat bāqār is the exact construct form this logogram would abbreviate. Clarified butter (ghee) is the natural stored dairy commodity in warm-climate palace economies."
+      "note": "Pure vowel sign — no consonant skeleton, so standard root-matching inapplicable. Identified via distributional analysis: 80% numeral-following (8/10), 3 sites (HT, KN, ZA), late position in oil-heavy commodity sequences. PALAEOGRAPHIC CORRECTION (SigLA crop audit): ONLY OLE+E (A 613, HT 2_6 / HT 21_8, cf. Salgarella 2020, 124) fuses syllabogram AB 38 (E); CYP+E (A 626, KH 5_14), GRA+E (A 581, KY Zg 1_1 / MA Wc <5b>_1), and *412+E (A 658, MA 10a_3) all carry hook fraction A 704 (E = 1/4) and have been removed from AB 38's compound list. Cognate attested across all major Semitic branches (PS #2751 *ḫimʔ-at-). Clarified butter (ghee) is the natural stored dairy commodity in warm-climate palace economies."
     },
     "TI": {
       "commodity": "TIʔIN",
@@ -4007,7 +4022,7 @@
         "status": "PROBABLE",
         "tier": 3,
         "confidence": 0.8,
-        "note": "Corazza C1 consensus; anchors indeterminate (HT9a residual = -(J+E), omitted-entry class)."
+        "note": "Corazza C1 consensus; anchors indeterminate (HT9a residual = -(J+E), omitted-entry class). Confirmed by SigLA crop audit as the fraction rider in CYP+E (A 626, KH 5_14), GRA+E (A 581, KY Zg 1_1 / MA Wc <5b>_1), and *412+E (A 658, MA 10a_3; paired in descending order with A 705 F = 1/8 in *412+F)."
       },
       "F": {
         "a_number": "A705",

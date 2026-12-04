@@ -9,7 +9,7 @@ site: "Malia, Palais"
 period: "MM III"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-03T00:51:40Z
+updated: 2026-12-07T03:27:58Z
 ---
 
 # CHIC_118 — Four-sided bar #118
@@ -49,16 +49,26 @@ updated: 2026-12-03T00:51:40Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (handled vessel / pot), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross), [[wiki/aegean/cretan-hieroglyphic/signs/CH_040|CH_040]] (ship), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross), [[wiki/aegean/cretan-hieroglyphic/signs/CH_040|CH_040]] (ship), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | 056-070 \*159 10Λ ... \| 040-057 \*177 1Γ \*173 2Δ \| \*155 4ΛΔ \*156 20Λ |
+| Words | DU-NA\*, \*159 10Λ, \*171 1Γ, \*153 1Γ, MI\*-DA\*, \*177 1Γ, \*173 2Δ, \*155 4ΛΔ, \*156 20Λ, \*179 240, \*161 1, \*162 1 |
+| Notes | Malia Palace's richest multi-commodity clay bar. Binary fraction hierarchy (304 Λ = 1/2, 302 Δ = 1/4) yields exact quarter-unit readings (10 1/2 barley, 2 1/4 \*173, 4 3/4 figs, 20 1/2 wine). |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/MI_DA\|MI\*-DA\*]] | `040-057` | Tier 1 (SPECULATIVE) | measure, measured quota/ration (Malia Palace bar CHIC_118 b immediately before fractional logogram quantities \*177 1Γ \*173 2∆) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/DU_NA\|DU-NA\*]] | `056-070` | Tier 1 (SPECULATIVE) | vat, storage vessel (heading a list of commodities) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/MI_DA\|MI\*-DA\*]] | `040-057` | Tier 1 (SPECULATIVE) | measure, measured quota or ration |
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

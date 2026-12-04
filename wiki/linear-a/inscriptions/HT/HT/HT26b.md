@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-a/inscriptions/HT/HT/HT26b
 title: "HT26b"
-desc: "Tablet, Haghia Triada, LMIB. Translation: none."
-tags: ["linear-a", "inscription", "translation-none", "tablet"]
+desc: "Tablet, Haghia Triada, LMIB. Translation: complete (SPECULATIVE)."
+tags: ["linear-a", "inscription", "translation-complete", "tablet"]
 kind: "inscription"
 id: "HT26b"
 site: "Haghia Triada"
 support: "Tablet"
 period: "LMIB"
-translation: "none"
+translation: "complete"
 words: ["*188", "*308", "*406VAS+KE", "KA-U-ZU-NI", "KI+MU", "VIR+[?]"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # HT26b
@@ -60,6 +60,31 @@ Unicode (Linear A block):
 𐙓𐙅𐄍𐝫
 𐝫
 ```
+
+## Translation
+
+**SPECULATIVE**, complete.
+
+> · Vessels (\*406VAS+KE) · men (VIR+\[?\]) 9; \[…\]RO-NI 3; Kawṯuni 4; priests (KI+MU) 12; I-\*308 2; \*188-\*86 7 \[…\].
+
+| Word | Reading | Gloss | Confidence | Lexicon |
+|---|---|---|---|---|
+| [[wiki/linear-a/words/star/star406VAS_plus_KE\|\*406VAS+KE]] | kās | cup, drinking vessel (commodity ideogram with KE phonetic complement) | CANDIDATE | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/V/VIR_plus_q_broken_end\|VIR+&#91;?&#93;]] |  | men, a counted personnel class | PROBABLE | PROBABLE (lexicon) |
+| [[wiki/linear-a/words/R/RO_NI\|RO-NI]] |  | unread |  | unread |
+| [[wiki/linear-a/words/K/KA_U_ZU_NI\|KA-U-ZU-NI]] | Kawṯuni | Kawṯuni (Hurrian personal name Kaw-šuni) | SPECULATIVE | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/K/KI_plus_MU\|KI+MU]] | kumru | priest(s) (personnel category, ligatured onset abbreviation) | CANDIDATE | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/I/I_star308\|I-\*308]] |  | unread |  | unread |
+| [[wiki/linear-a/words/star/star188_star86\|\*188-\*86]] |  | unread |  | unread |
+
+### Notes
+
+Verso of HT26a, by HT Scribe 3 from the Villa Magazine (GORILA I 47), opening with the same vessel heading \*406VAS+KE (kās). RO-NI is broken before RO (GORILA prints \]-RO-NI 3), and I-\*308 2 and \*188-\*86 7\[ stand in damaged context above the lower break; all three remain unread. No total is preserved (extant counts sum to 37).
+
+### Source
+
+- di Mino: \*406VAS+KE, VIR+\[?\], KA-U-ZU-NI, KI+MU
+- GORILA: HT26b
 
 ## Lexicon words citing this document
 

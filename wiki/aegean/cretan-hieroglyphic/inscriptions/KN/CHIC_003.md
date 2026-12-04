@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-04T02:02:51Z
+updated: 2026-12-07T03:27:58Z
 ---
 
 # CHIC_003 — Crescent-shaped nodule #003
@@ -50,14 +50,24 @@ updated: 2026-12-04T02:02:51Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_016|CH_016]] (bird in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_054|CH_054]] (ewer / spouted pitcher with handle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_009|CH_009]] (mitten), [[wiki/aegean/cretan-hieroglyphic/signs/CH_077|CH_077]] (trefoil / cluster of three circles), [[wiki/aegean/cretan-hieroglyphic/signs/CH_013|CH_013]] (bull/calf head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_020|CH_020]] (bee), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_050|CH_050]] (upright arrow / spear).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_016|CH_016]] (long-horned goat / agrimi head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_054|CH_054]] (frontal feline / cat mask), [[wiki/aegean/cretan-hieroglyphic/signs/CH_009|CH_009]] (mitten), [[wiki/aegean/cretan-hieroglyphic/signs/CH_077|CH_077]] (pomegranate (paired dotted/seeded lobes / twin hanging fruits)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_013|CH_013]] (bull/calf head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_020|CH_020]] (bee), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_050|CH_050]] (upright arrow / spear).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | beta: X 016-054 \| delta1: X 057-016 \| delta2: X 042-016-050 |
+| Words | KI-MA, I\*-RU-RA\*-PI\*, DA\*-KI, A-KI-TI\* |
+| Notes | CH 054=ma is now PROBABLE. Face gamma \[009\]-ru-re-pi\* recurs verbatim on Knossos boulette CHIC_139 (under watchlist 009=i: i?-ru-re-pi\*). Primary plate verified (CHIC p. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/A_KI_TI\|A-KI-TI\*]] | `042-016-050` | Tier 1 (SPECULATIVE) | the akītu, the festival of barley harvest and sowing (a Sumerian loanword by way of Akkadian) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_KI\|DA\*-KI]] | `057-016` | Tier 1 (SPECULATIVE) | fine (meal), a flour or powder (Knossos crescent CHIC_003 delta1, beside KI-MA 'flour' on face beta) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_KI\|DA\*-KI]] | `057-016` | Tier 1 (SPECULATIVE) | fine (meal), flour or powder |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/I_RU_RA_PI\|I\*-RU-RA\*-PI\*]] | `009-077-013-020` | Tier 1 (SPECULATIVE) | ʾIlu-rapiʾ 'El has healed' (personal name, a seal owner) |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/KI_MA\|KI-MA]] | `016-054` | Tier 1 (SPECULATIVE) | flour |
 
 ## Significance
@@ -70,6 +80,6 @@ Three to five sequences. Paired with seal #139 in sign group analysis.
 
 ## Source
 
-Civitillo et al. 2024 Ch.6 Table, pair #4 \| CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

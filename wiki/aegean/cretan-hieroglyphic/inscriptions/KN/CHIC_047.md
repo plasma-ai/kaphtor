@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # CHIC_047 — Medallion #047
@@ -47,7 +47,7 @@ updated: 2026-11-30T18:47:11Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_053|CH_053]] (two-handled jug / amphora), [[wiki/aegean/cretan-hieroglyphic/signs/CH_077|CH_077]] (trefoil / cluster of three circles), [[wiki/aegean/cretan-hieroglyphic/signs/CH_089|CH_089]] (crossed diagonal strokes), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_053|CH_053]] (two-handled jug / amphora), [[wiki/aegean/cretan-hieroglyphic/signs/CH_077|CH_077]] (pomegranate (paired dotted/seeded lobes / twin hanging fruits)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_089|CH_089]] (crossed diagonal strokes), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel).
 
 ## Apparatus
 
@@ -55,6 +55,6 @@ a et b gravés avec le trou de suspension en bas, sauf \*156 441 avec le trou à
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

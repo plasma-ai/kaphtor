@@ -12,7 +12,7 @@ confidence_score: 0.45
 reading: "kīnu"
 attestations: ["HT8a", "HT18", "HT28a", "HT42+59", "HT44a", "HT50a", "HT50b", "HT56b", "HT91", "HT101", "HT116a", "HT125a", "HT129", "HT140", "TY3a", "TY3b", "ZA18a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # OLE+KI
@@ -65,18 +65,18 @@ di Mino; CAD K; HALOT
 | [[wiki/linear-a/inscriptions/HT/HT/HT28a\|HT28a]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT42_plus_59\|HT42+59]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT44a\|HT44a]] | Haghia Triada | Tablet | complete |
-| [[wiki/linear-a/inscriptions/HT/HT/HT50a\|HT50a]] | Haghia Triada | Tablet | none |
+| [[wiki/linear-a/inscriptions/HT/HT/HT50a\|HT50a]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT50b\|HT50b]] | Haghia Triada | Tablet | none |
-| [[wiki/linear-a/inscriptions/HT/HT/HT56b\|HT56b]] | Haghia Triada | Tablet | none |
+| [[wiki/linear-a/inscriptions/HT/HT/HT56b\|HT56b]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT91\|HT91]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT101\|HT101]] | Haghia Triada | Tablet | incomplete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT116a\|HT116a]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT125a\|HT125a]] | Haghia Triada | Tablet | incomplete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT129\|HT129]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT140\|HT140]] | Haghia Triada | Tablet | complete |
-| [[wiki/linear-a/inscriptions/TY/TY/TY3a\|TY3a]] | Tylissos | Tablet | none |
+| [[wiki/linear-a/inscriptions/TY/TY/TY3a\|TY3a]] | Tylissos | Tablet | complete |
 | [[wiki/linear-a/inscriptions/TY/TY/TY3b\|TY3b]] | Tylissos | Tablet | complete |
-| [[wiki/linear-a/inscriptions/ZA/ZA/ZA18a\|ZA18a]] | Zakros | Tablet | none |
+| [[wiki/linear-a/inscriptions/ZA/ZA/ZA18a\|ZA18a]] | Zakros | Tablet | complete |
 
 ## In translations
 
@@ -85,8 +85,12 @@ di Mino; CAD K; HALOT
 | [[wiki/linear-a/inscriptions/HT/HT/HT18\|HT18]] | — | standard oil (logogram) | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT42_plus_59\|HT42+59]] | šamnu kīnu | genuine oil (standard grade). 8 + 8 + ³⁄₄ units across three sections | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT44a\|HT44a]] | \[ideogram\] | olive oil subtype KI |  |
+| [[wiki/linear-a/inscriptions/HT/HT/HT50a\|HT50a]] | kīnu | genuine, standard-grade oil (kīnu) | CANDIDATE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT56b\|HT56b]] | kīnu | genuine, standard-grade oil (kīnu) | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT91\|HT91]] | kīnu | oil subtype; perhaps standard or genuine-grade oil |  |
 | [[wiki/linear-a/inscriptions/HT/HT/HT129\|HT129]] | — | standard oil (compound logogram) | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT140\|HT140]] | kīnu | standard-grade oil: 1½ | CANDIDATE |
+| [[wiki/linear-a/inscriptions/TY/TY/TY3a\|TY3a]] | kīnu | genuine, standard-grade oil (kīnu) | CANDIDATE |
+| [[wiki/linear-a/inscriptions/ZA/ZA/ZA18a\|ZA18a]] | kīnu | genuine, standard-grade oil | CANDIDATE |
 
 <!-- END kaphtor:record -->

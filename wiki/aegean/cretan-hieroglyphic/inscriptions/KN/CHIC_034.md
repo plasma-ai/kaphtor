@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-05T20:16:48Z
 ---
 
 # CHIC_034 — Medallion #034
@@ -47,10 +47,10 @@ updated: 2026-11-30T18:47:11Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_054|CH_054]] (ewer / spouted pitcher with handle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt), [[wiki/aegean/cretan-hieroglyphic/signs/CH_013|CH_013]] (bull/calf head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_072|CH_072]] (triangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_054|CH_054]] (frontal feline / cat mask), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt), [[wiki/aegean/cretan-hieroglyphic/signs/CH_013|CH_013]] (bull/calf head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_072|CH_072]] (open triangle / wedge (△/▽)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms).
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

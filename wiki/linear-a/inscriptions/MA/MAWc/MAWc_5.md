@@ -9,9 +9,9 @@ site: "Malia"
 support: "Roundel"
 period: ""
 translation: "complete"
-words: ["A-SA-DA-KA"]
+words: ["A-SA-DA-KA", "GRA+E"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # MAWc<5>
@@ -71,7 +71,7 @@ Face b: four unit strokes, whole. Face a: GORILA draws a dotted unit stroke afte
 
 ## Lexicon words citing this document
 
-[[wiki/linear-a/words/A/A_SA_DA_KA|A-SA-DA-KA]].
+[[wiki/linear-a/words/A/A_SA_DA_KA|A-SA-DA-KA]], [[wiki/linear-a/words/G/GRA_plus_E|GRA+E]].
 
 ## Corpus note
 

@@ -12,7 +12,7 @@ confidence_score: 0.25
 reading: "tepa"
 attestations: ["THEZg5"]
 created: 2026-11-21T15:34:40Z
-updated: 2026-11-21T15:34:40Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # TE (THEZg5)
@@ -61,6 +61,6 @@ di Mino; Killen 2024; Nosch and Weilhartner 2026; Ventris and Chadwick 1956; Bee
 
 | Document | Site | Support | Translation |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/THE/THEZg/THEZg5\|THEZg5]] | Thera | Ostracon | none; form not in transliteration |
+| [[wiki/linear-a/inscriptions/THE/THEZg/THEZg5\|THEZg5]] | Thera | Ostracon | complete; form not in transliteration |
 
 <!-- END kaphtor:record -->

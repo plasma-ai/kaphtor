@@ -1,7 +1,7 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/RE_PI_061
 title: "RE-PI*-[061] (031-021-061)"
-desc: "Cretan Hieroglyphic word RE-PI*-[061] [031-021-061], Tier 1 SPECULATIVE: the Lady, the Great Lady: a title (sole legend of the Malia seal CHIC_197; nodule CHIC_149; Knossos bar CHIC_059)."
+desc: "Cretan Hieroglyphic word RE-PI*-[061] [031-021-061], Tier 1 SPECULATIVE: the Lady, the Great Lady (a title)."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
 form: "RE-PI*-[061]"
@@ -9,10 +9,10 @@ tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.25
 reading: "rabīt / *re-pi-t"
-attestations: 3
+attestations: 4
 status: "SPECULATIVE"
 created: 2026-12-04T02:02:51Z
-updated: 2026-12-04T02:02:51Z
+updated: 2026-12-07T03:27:58Z
 ---
 
 # RE-PI*-[061] (031-021-061)
@@ -29,9 +29,9 @@ updated: 2026-12-04T02:02:51Z
 |---|---|
 | Headword | RE-PI\*-\[061\] |
 | CH sequence | `031-021-061` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_031\|CH_031]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_021\|CH_021]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_061\|CH_061]]) |
-| Sign-value basis | 031=re CANDIDATE, 021=pi SPECULATIVE, 061=final -t (held) |
+| Sign-value basis | 031=re PROBABLE; 021=pi SPECULATIVE; 061=-t SPECULATIVE |
 | Proposed reading | rabīt / \*re-pi-t |
-| Meaning | the Lady, the Great Lady: a title (sole legend of the Malia seal CHIC_197; nodule CHIC_149; Knossos bar CHIC_059) |
+| Meaning | the Lady, the Great Lady (a title) |
 | Root | r-b-b |
 | Proto-Semitic | \*rabb- (ID 2477) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.25) |
@@ -51,9 +51,8 @@ updated: 2026-12-04T02:02:51Z
 
 | Family | Assessment |
 |---|---|
-| Luwian | 0 exact matches |
-| Hurrian | 0 exact matches |
 | Egyptian | the form above is a loan from Semitic |
+| Luwian/Hurrian | No exact matches |
 
 ## Linear A parallels
 
@@ -63,11 +62,12 @@ RA 'the Lady' (rabbat written by its first sign), MA-RI-TA₂ 'the Lady'.
 
 | Inscription | Site | Object | Material | Face | Sequence |
 |---|---|---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_149\|CHIC_149]] | Malia, Quartier Mu | Nodule (I) | clay | a | `031-021-061` |
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_197\|CHIC_197]] | Malia, Quartier Mu | Cachet elliptique (S) | Stéatite noire | α | `X 031-021-061` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_149\|CHIC_149]] | Malia, Quartier Mu |  |  | a | `031-021-061` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_197\|CHIC_197]] | Malia, Quartier Mu |  |  | α | `X 031-021-061` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_S_3_4_002\|PE_S_3_4_002]] | Petras (House Tomb 2, Room 3) |  |  | d | `031-021-061 &gt;&lt;` |
 
 ## Notes
 
-Three attestations on three supports: the stamp seal CHIC_197 from Quartier Mu, which carries X re-pi-\[061\] and nothing else (CHIC p. 224); the nodule CHIC_149 from the same quarter; and \]re-pi-\[061\] X 044-049\[ on the Knossos bar CHIC_059 cB. A word that is the whole legend of a seal is a title or a name. b is written with the p-sign (Gordon 1966, §139), and re stands where ra is expected. Rival: rāpiʾat 'healer' (rpủ, DULAT 731–732; Canaanite ripûtu), beside a-si 'physician'. The reading rests on the held 061 = final -t.
+Four documents across three supports: Malia Quartier Mu stamp seal CHIC_197 (sole legend X re-pi-\[061\], CHIC 1996, 224), nodule CHIC_149 from the same quarter, Knossos bar CHIC_059 cB (\]re-pi-\[061\] X 044-049\[), and Petras hard-stone prism PE_S_3_4_002, face d (paired with a robed female figure on face a).
 
 <!-- END kaphtor:record -->

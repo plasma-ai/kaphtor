@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "mitta"
 attestations: ["HT128a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # MI-TA
@@ -56,7 +56,13 @@ di Mino; Gelb, Purves, and MacRae 1943; Gentile 2019; Clay 1912; Pinches 1917
 
 | Document | Site | Support | Translation |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT128a\|HT128a]] | Haghia Triada | Tablet | none |
+| [[wiki/linear-a/inscriptions/HT/HT/HT128a\|HT128a]] | Haghia Triada | Tablet | complete |
+
+## In translations
+
+| Document | Reading there | Gloss there | Confidence |
+|---|---|---|---|
+| [[wiki/linear-a/inscriptions/HT/HT/HT128a\|HT128a]] | mitta | personal name (Mitanni Indo-Aryan type) | CANDIDATE |
 
 ## Onomasticon
 

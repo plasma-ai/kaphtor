@@ -11,78 +11,84 @@
   },
   "sources": [
     "Olivier & Godart (1996), Corpus Hieroglyphicarum Inscriptionum Cretae (CHIC), Études Crétoises 31",
+    "Tsipopoulou & Hallager (2010), The Hieroglyphic Archive at Petras, Siteia (MoDIA 9)",
+    "Krzyszkowska (2012), Seals from the Petras Cemetery (MoDIA 16)",
+    "Younger (2019), Appendix A: Inscriptions in Cretan Hieroglyphic on Seal 484",
+    "Del Freo (2024), Rapport 2016–2021 sur les textes en écriture hiéroglyphique crétoise, en linéaire A et en linéaire B",
     "Ferrara, Montecchi & Valério (2021), Cretan Hieroglyphic sign list (FMV 2021)",
     "Meissner & Salgarella (2024), Table 7.1 Cretan Hieroglyphic–Linear A correspondences",
     "Corazza, Ferrara & Montecchi (2024), Table 7.2 Cretan Hieroglyphic iconographic identifications",
     "The Unicode Consortium, Unikemet 18.0.0 Egyptian Hieroglyphs database (Unicode License v3)",
-    "Kilani (2019), Vocalisation in Group Writing (open academic reference) & Thesaurus Linguae Aegyptiae (TLA)",
+    "Kilani (2019), Vocalisation in Group Writing & Thesaurus Linguae Aegyptiae (TLA)",
     "George Douros, CretanHieroglyphs.ttf CHIC G-series PUA codepoint mapping (JSON map only; font binary not shipped)",
-    "ERC INSCRIBE Project (University of Bologna), 3D model web viewer pointer index (inscribercproject.com)"
+    "ERC INSCRIBE Project (University of Bologna), 3D model web viewer pointer index (inscribercproject.com)",
+    "Melchert, H. C. (2027), 'The Carian Alphabet of Egypt and Related Issues', Table 2.4, in Di Giovine et al. (eds.), Ancient Languages and Writing Systems in Contact (Brill ALAC 14), 89–102",
+    "Marazzi, M. (2027), 'The Anatolian Hieroglyphic … Also Extemporaneous Writing?', §2.3 & Plate 3.VIII, in Di Giovine et al. (eds.), Ancient Languages and Writing Systems in Contact (Brill ALAC 14), 103–154",
+    "Krzyszkowska (2017), Further seals from the cemetery at Petras (MoDIA 21, 143–157)",
+    "Del Freo (2017), Rapport 2011–2015 sur les textes en écriture hiéroglyphique crétoise, en linéaire A et en linéaire B (Aegean Scripts, Incunabula Graeca 105)"
   ],
   "summary": {
     "ch_la_correspondences": 40,
     "font_map_entries": 148,
-    "inscriptions": 387,
+    "inscriptions": 397,
     "objects": 0,
-    "sign_values": 48,
+    "sign_values": 50,
     "signs": 129,
     "signs_with_gseries_pua": 129,
     "signs_with_corpus_stats": 129,
     "fmv2021_signs": 98,
     "inscribe_3d_model_links": 29,
     "linear_a_sound_values_tracked": 52,
-    "sign_values_active": 38,
+    "sign_values_active": 42,
     "egyptian_picture_bridges": 56,
     "syllabogram_comparative_words": 96,
     "syllabogram_words_pictured": 86,
     "syllabogram_words_abstract": 10,
-    "translations": 27,
-    "lexicon_entries": 58
+    "translations": 75,
+    "lexicon_entries": 98,
+    "regional_sign_matrix_rows": 105,
+    "regional_sign_matrix_corpora": 10
   },
   "files": {
     "cretan_hieroglyphic_ch_la_correspondences.json": {
-      "bytes": 41092,
-      "sha256": "16a451d13fe92e94073e809c129e6c2a18a2e5f6ef301eb30e8c646cae4d95b5"
+      "bytes": 39569,
+      "sha256": "da76020014409bc7e7a80bd078e29293936fa11f28ed5260994504af84963601"
     },
     "cretan_hieroglyphic_font_map.json": {
       "bytes": 108503,
       "sha256": "5a4ead5ce7eeb992cc247b9791413797e1adaa637b70327d92773586d70da345"
     },
     "cretan_hieroglyphic_inscriptions.json": {
-      "bytes": 592523,
-      "sha256": "6788060257544875f53421cac5c7733a2393a44974661f816545f78625079a31"
+      "bytes": 581776,
+      "sha256": "c22f16a34ff7051597145073a0a384f53eef7ace54950f3c5c4a363f4a143de8"
     },
     "cretan_hieroglyphic_lexicon.json": {
-      "bytes": 162525,
-      "sha256": "6635ee153efb7eaa4a9492a49c1d1e74307838cdc3736b99b793f33355afc7f9"
+      "bytes": 201899,
+      "sha256": "77f68c6033692cf059446a7a9bc07f97b19092a50f97c4fa98cbea4e4c8552f7"
     },
     "cretan_hieroglyphic_missing_sound_values.json": {
-      "bytes": 40444,
-      "sha256": "03a39235fea75027cb95731b8b94a3abe854a411fde21ca9600b0e460e3a4b51"
-    },
-    "cretan_hieroglyphic_objects.json": {
-      "bytes": 624,
-      "sha256": "bf0d1e332243e84d797718c60f47bd53606a1e1bfdcd2dece93317341f5cd2e5"
+      "bytes": 28547,
+      "sha256": "754aa237c40d029224fe4ec6ce30c22c2ec64f59dc951f424be6c1395452530c"
     },
     "cretan_hieroglyphic_sign_values.json": {
-      "bytes": 94777,
-      "sha256": "16c7f2bf73d38171958a8e954130392955e8870a003029475ae9df626a51194c"
-    },
-    "cretan_hieroglyphic_signs.index.json": {
-      "bytes": 41294,
-      "sha256": "d2e3a14fc50b3348db2c63b3fbac9b7c91056db68ad502720d96ab98d39e67c4"
+      "bytes": 33394,
+      "sha256": "459b60af47c0abb624e2a6f9615999c42238fdd10216ab7869d1cb057341b7c5"
     },
     "cretan_hieroglyphic_signs.json": {
-      "bytes": 720266,
-      "sha256": "c08cacd47c0ae6e7dba70112994ca6518879de617bfa7a9d2131378b69c1c5ec"
+      "bytes": 353615,
+      "sha256": "194df83b00ac32d3300c2a5e54acf5c385e426905bfbef0224ca0ec64c043d13"
     },
     "cretan_hieroglyphic_source_manifest.json": {
-      "bytes": 19960,
-      "sha256": "8a9b3c2afc0dc2b3ebeee0e78baf2cb6b6e397beaaab522aa96e0153727bf25e"
+      "bytes": 20040,
+      "sha256": "6d63944a3d4903d3d1119fb87d2d867d0a91eea685d885d5bb838552484bc8cc"
     },
     "cretan_hieroglyphic_translations.json": {
-      "bytes": 40015,
-      "sha256": "855e59c41cae996645fba05579b90ab76a8895b381516821d9ff4686801f4950"
+      "bytes": 105003,
+      "sha256": "167ca4d95714acb013a815cfd01449939a91a37e5c0893ff11145ef0fb8fe4e5"
+    },
+    "cretan_regional_sign_matrix.json": {
+      "bytes": 167315,
+      "sha256": "173a9c7edf27139b51e79efbe4f9ad66c2a8fe3d0bdf44400e071681361a3ef7"
     },
     "cretan_syllabogram_semitic_egyptian_words.json": {
       "bytes": 99259,
@@ -101,5 +107,5 @@
       "sha256": "b47706961d7c2540ce02cb9f3549df74965ef2a75ad919b4f32dad1c789a7056"
     }
   },
-  "updated_at": "2026-12-04T15:39:24Z"
+  "updated_at": "2026-12-07T16:50:00Z"
 }

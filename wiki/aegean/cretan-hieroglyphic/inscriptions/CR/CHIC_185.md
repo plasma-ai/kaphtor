@@ -9,7 +9,7 @@ site: "Crete (provenance uncertain)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-07T17:00:05Z
 ---
 
 # CHIC_185 — Round stamp seal #185
@@ -32,8 +32,8 @@ updated: 2026-11-30T18:47:11Z
 | Material | Jaspe vert |
 | Site | Crete (provenance uncertain) |
 | Site code | &lt;CR (?)&gt; |
-| Museum | AM 1938.932 |
-| CMS reference | CMS •, •, (CS 138) |
+| Museum | Coll. part.? (Dessin ÉM) |
+| CMS reference | CMS •, • |
 | Edition / page ref | CMS •, •. |
 | Transcription confidence | MEDIUM |
 | Review status | SOURCE_BACKED |
@@ -46,7 +46,22 @@ updated: 2026-11-30T18:47:11Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (handled vessel / pot), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_011|CH_011]] (frontal horned head).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_011|CH_011]] (frontal horned head).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | alpha: X 070-056-057-011 &gt;&lt; |
+| Words | NA\*-DU-DA\*-I\* |
+| Notes | Known only from Chapouthier's drawing; museum attribution corrected from the shifted AM 1938.932 entry to Coll. part.? (Dessin ÉM) per CHIC p. 218. |
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/NA_DU_DA_I\|NA\*-DU-DA\*-I\*]] | `070-056-057-011` | Tier 1 (SPECULATIVE) | reversed i\*-da\*-du-na\* compares Ugaritic ddn/dtn (Amorite Ditan(um), deified dynastic ancestor) and dd 'beloved'; forward compares Ug. /n-d-d/ 'to go' and Akk. nādu 'to praise' |
 
 ## Apparatus
 
@@ -54,6 +69,6 @@ Les « hiéroglyphes plus petits » \[049 et 092\] (ÉM, p. 15) sont des motifs 
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

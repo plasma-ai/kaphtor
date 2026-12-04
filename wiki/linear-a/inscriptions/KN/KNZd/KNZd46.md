@@ -9,9 +9,9 @@ site: "Knossos"
 support: "Graffito"
 period: ""
 translation: "none"
-words: []
+words: ["PU"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-05T23:03:04Z
 ---
 
 # KNZd46
@@ -46,5 +46,9 @@ Unicode (Linear A block):
 ```text
 𐝫𐘫𐝫
 ```
+
+## Lexicon words citing this document
+
+[[wiki/linear-a/words/P/PU|PU]].
 
 <!-- END kaphtor:record -->

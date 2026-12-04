@@ -9,7 +9,7 @@ site: "Gouves"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-03T00:51:40Z
+updated: 2026-12-07T03:27:58Z
 ---
 
 # CHIC_292 — Four-sided prism #292
@@ -33,7 +33,7 @@ updated: 2026-12-03T00:51:40Z
 | Site | Gouves |
 | Site code | GOUVES |
 | Museum | HM 1868 |
-| CMS reference | CMS V, Suppl. 1B, 337 |
+| CMS reference | CMS II, 2, 217 |
 | Edition / page ref | CMS II, 2, 217. |
 | Transcription confidence | HIGH |
 | Review status | SOURCE_BACKED |
@@ -55,8 +55,8 @@ updated: 2026-12-03T00:51:40Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_SA\|A-SA]] | `042-019` | Tier 2 (CANDIDATE) | opening segment of the Archanes formula / sacral or administrative stem (extended as a-sa-re on CHIC_301) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/SA_RA_NE\|SA-RA-NE]] | `019-095-052` | Tier 2 (CANDIDATE) | second segment of the Archanes formula (attested standalone on Archanes ivory 4-sided bar seal CHIC_315 face H) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_SA\|A-SA]] | `042-019` | Tier 2 (CANDIDATE) | opening segment of the Archanes formula, or short seal stem |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/SA_RA_NE\|SA-RA-NE]] | `019-095-052` | Tier 2 (CANDIDATE) | second segment of the Archanes formula |
 
 ## Apparatus
 
@@ -64,6 +64,6 @@ Cf. #206 et #291.
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

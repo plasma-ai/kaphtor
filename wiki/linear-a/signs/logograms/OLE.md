@@ -10,7 +10,7 @@ sign_number: null
 status: "proposed"
 value: null
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # OLE
@@ -31,10 +31,15 @@ Evidence: the meaning is given; no SA rider in about 100
 |---|---|---|
 | [[wiki/linear-a/words/O/OLE\|OLE]] |  | PROBABLE |
 | [[wiki/linear-a/words/O/OLE_plus_DI\|OLE+DI]] | dišpu | CANDIDATE |
+| [[wiki/linear-a/words/O/OLE_plus_E\|OLE+E]] | šamnu + E | SPECULATIVE |
 | [[wiki/linear-a/words/O/OLE_plus_KI\|OLE+KI]] | kīnu | CANDIDATE |
+| [[wiki/linear-a/words/O/OLE_plus_KI_plus_ME\|OLE+KI+ME]] | šamnu kīnu + ME | SPECULATIVE |
+| [[wiki/linear-a/words/O/OLE_plus_KI_plus_U\|OLE+KI+U]] | šamnu kīnu ʿuṣār | SPECULATIVE |
 | [[wiki/linear-a/words/O/OLE_plus_MI\|OLE+MI]] | mišḥā | CANDIDATE |
 | [[wiki/linear-a/words/O/OLE_plus_NE\|OLE+NE]] | neseku | CANDIDATE |
 | [[wiki/linear-a/words/O/OLE_plus_QE_plus_DI\|OLE+QE+DI]] |  | SPECULATIVE |
+| [[wiki/linear-a/words/O/OLE_plus_QIf\|OLE+QIf]] | (logogram) | SPECULATIVE |
+| [[wiki/linear-a/words/O/OLE_plus_RA\|OLE+RA]] | šamnu raqḥ | SPECULATIVE |
 | [[wiki/linear-a/words/O/OLE_plus_RI\|OLE+RI]] | riqqu | CANDIDATE |
 | [[wiki/linear-a/words/O/OLE_plus_TA\|OLE+TA]] | ṭābu | CANDIDATE |
 | [[wiki/linear-a/words/O/OLE_plus_TU\|OLE+TU]] |  | SPECULATIVE |

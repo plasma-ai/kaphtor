@@ -9,9 +9,9 @@ site: "Haghia Triada"
 support: "Tablet"
 period: "LMIB"
 translation: "none"
-words: ["NI"]
+words: ["GRA+F", "NI"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # HT44b
@@ -62,7 +62,7 @@ Unicode (Linear A block):
 
 ## Lexicon words citing this document
 
-[[wiki/linear-a/words/N/NI|NI]].
+[[wiki/linear-a/words/G/GRA_plus_F|GRA+F]], [[wiki/linear-a/words/N/NI|NI]].
 
 ## Edition differences
 

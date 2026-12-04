@@ -9,7 +9,7 @@ site: "Samothrace"
 period: "MM II ?-[III]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-03T00:51:40Z
+updated: 2026-12-07T03:27:58Z
 ---
 
 # CHIC_136 — Roundel #136
@@ -53,14 +53,14 @@ updated: 2026-12-03T00:51:40Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_SA\|A-SA]] | `042-019` | Tier 2 (CANDIDATE) | opening segment of the Archanes formula / sacral or administrative stem (extended as a-sa-re on CHIC_301) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_SA\|A-SA]] | `042-019` | Tier 2 (CANDIDATE) | opening segment of the Archanes formula, or short seal stem |
 
 ## Apparatus
 
-2 impressions identiques sur l'objet (et 4 autres impressions non H, dont 3 différentes : CMS V, Suppl. 1B, 322-324). Sans doute partie de 042-019/019-095-052 vel sim.
+2 impressions identiques sur l'objet (et 4 autres impressions non H, dont 3 différentes: CMS V, Suppl. 1B, 322-324). Sans doute partie de 042-019/019-095-052 vel sim.
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

@@ -1,7 +1,7 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/MI_DA
 title: "MI*-DA* (040-057)"
-desc: "Cretan Hieroglyphic word MI*-DA* [040-057], Tier 1 SPECULATIVE: measure, measured quota/ration (Malia Palace bar CHIC_118 b immediately before fractional logogram quantities *177 1Γ *173 2∆)."
+desc: "Cretan Hieroglyphic word MI*-DA* [040-057], Tier 1 SPECULATIVE: measure, measured quota or ration."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
 form: "MI*-DA*"
@@ -12,7 +12,7 @@ reading: "middat- / *m-d-d"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-03T00:51:40Z
-updated: 2026-12-03T00:51:40Z
+updated: 2026-12-07T03:27:58Z
 ---
 
 # MI*-DA* (040-057)
@@ -29,9 +29,9 @@ updated: 2026-12-03T00:51:40Z
 |---|---|
 | Headword | MI\*-DA\* |
 | CH sequence | `040-057` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_040\|CH_040]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_057\|CH_057]]) |
-| Sign-value basis | Exp18 (040=mi SPECULATIVE, 057=da SPECULATIVE) |
+| Sign-value basis | 040=mi SPECULATIVE; 057=da SPECULATIVE |
 | Proposed reading | middat- / \*m-d-d |
-| Meaning | measure, measured quota/ration (Malia Palace bar CHIC_118 b immediately before fractional logogram quantities \*177 1Γ \*173 2∆) |
+| Meaning | measure, measured quota or ration |
 | Root | m-d-d |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
 | Semantic field | measure |
@@ -56,10 +56,10 @@ updated: 2026-12-03T00:51:40Z
 
 | Inscription | Site | Object | Material | Face | Sequence |
 |---|---|---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_118\|CHIC_118]] | Malia, Palais | Barre à 4 faces (Hh) | clay | b | `040-057 \*177 1Γ \*173 2∆` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_118\|CHIC_118]] | Malia, Palais |  |  | b | `040-057 \*177 1Γ \*173 2∆` |
 
 ## Notes
 
-Appears on Malia Palace bar CHIC_118 face b directly introducing fractional measures (\*177 1Γ \*173 2∆), paired on face a with grain/barley logograms (\*159, \*153).
+Malia Palace bar CHIC_118, face b (040-057), directly before fractional commodity entries (\*177 1Γ \*173 2Δ) and paired with grain logograms (\*159, \*153) on face a. Matches Hebrew middâ 'measure, quota' (HALOT 547) and Akkadian mindatu / middatu (CAD M/2 84). One attestation.
 
 <!-- END kaphtor:record -->

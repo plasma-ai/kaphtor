@@ -2,7 +2,7 @@
   "schema_version": 2,
   "description": "Linear A inscription translations, keyed by inscription id. Each entry gives the composite translation and a word-by-word analysis with readings, glosses and confidence.",
   "dialect_notes": {
-    "description": "Two NWS sub-dialects attested in the libation formula corpus. Suffix variation is NOT free variation—it encodes genuine phonological differences between proto-Canaanite/Hebrew (standard, central/south Crete) and proto-Phoenician (Palaikastro, eastern Crete).",
+    "description": "Two regional NWS dialect bundles attested in the libation formula corpus: a standard central/south Cretan pattern and an eastern Cretan (Palaikastro) pattern showing diphthong contraction (-WA-E) and distinct verbal/enclitic morphology. Comparative NWS dialect geography cautions against collapsing these eastern markers under 'proto-Phoenician' (Rendsburg 1982, 83–84; 2003, 10–14; Amadasi Guzzo and Rendsburg 2013, 72–74; Rendsburg 2021, 7–13).",
     "dialects": {
       "standard": {
         "label": "proto-Canaanite/Hebrew",
@@ -16,29 +16,28 @@
           "Psychro"
         ],
         "markers": {
-          "article": "JA- retained",
-          "sibilant": "-SI (*ṯ > š)",
+          "article": "JA- retained (vocative/preformative)",
+          "sibilant": "-SI (1cs kanāsī on U-NA-KA-NA-SI)",
           "suffix": "-TE retained",
           "mimation": "-MA (bound)",
           "diphthong": "-WA-JA (*-waya preserved)"
         }
       },
       "palaikastro": {
-        "label": "proto-Phoenician",
+        "label": "eastern Cretan (northern coastal Canaanite / Phoenician–Israelian-type isogloss bundle)",
         "sites": [
           "Palaikastro"
         ],
         "markers": {
-          "article": "JA- dropped (anarthrous)",
-          "sibilant": "-TI (*ṯ > t)",
-          "suffix": "-TE dropped",
-          "mimation": "-MI-NA (analytic)",
-          "diphthong": "-WA-E (*-aya > -ē contracted)"
+          "article": "JA- absent on formula-initial A-DI-KI-TE (vocative/preformative alternation, not definite article; PK Za 11 retains A-KO-A-NE /ha-kōhan/)",
+          "sibilant": "-TI (morphosyntactic 2fs SC -tī on KA-NA-TI rather than Phoenician *ṯ > t: both Hebrew and Phoenician merge *ṯ > š, whereas *ṯ > t and 2fs -tī are northern Israelian Hebrew / Aramaic isoglosses unattested in Phoenician-Punic; Rendsburg 1988, 76 n. 10; 2003, 10–12; 2007, 94; 2021, 11–13)",
+          "mimation": "-MI-NA (enclitic expansion; parallels cultic repetition-with-variation, Rendsburg 2015, 435–463)",
+          "diphthong": "-WA-E (*-aya > -ē contracted—the cleanest genuinely Phoenician / northern Canaanite phonological isogloss: Tel Aphek ye-nu, Samaria yn, Gezer qṣ; Rendsburg 2003, 11; 2013, EHLL 1:338–340; Amadasi Guzzo and Rendsburg 2013, 73–74; Rendsburg 2021, 7–10)"
         }
       }
     },
-    "chronological_significance": "If the formula dates to MM III–LM IA (~1700–1500 BCE), this is the earliest attestation of the Canaanite dialect split—400+ years before the Ahiram inscription (Byblos, ~1000 BCE).",
-    "decipherment_implication": "Any proposed formula reading must yield valid NWS morphology in BOTH dialects simultaneously. This is a powerful constraint for testing candidates."
+    "chronological_significance": "If the formula dates to MM III–LM IA (~1700–1500 BCE), the regional split—anchored most securely by eastern Cretan monophthongization (-WA-E) alongside morphosyntactic variation—predates the earliest Iron Age coastal Canaanite inscriptions by 400+ years.",
+    "decipherment_implication": "Any proposed formula reading must yield valid NWS morphology in BOTH regional patterns simultaneously. This is a powerful constraint for testing candidates."
   },
   "translations": {
     "IOZa2": {
@@ -3749,10 +3748,11 @@
           "note": "GORILA I 73 reads the PA only if its oblique stroke is accidental. Duhoux sets the word with the HT 31 vessel names in -a (2002, 49)."
         },
         {
-          "linear_a": "AU",
+          "linear_a": "SUS",
           "reading": "pig",
           "gloss": "pig (logogram): 1",
-          "confidence": "PROBABLE"
+          "confidence": "PROBABLE",
+          "note": "AB 85 (AU) used logographically as SUS."
         },
         {
           "linear_a": "*21",
@@ -4867,9 +4867,9 @@
         },
         {
           "linear_a": "*171",
-          "reading": null,
-          "gloss": "unread logogram, 19",
-          "confidence": null
+          "reading": "(logogram)",
+          "gloss": "agricultural commodity / fodder bundle (logogram, LB *171), 19",
+          "confidence": "CANDIDATE"
         },
         {
           "linear_a": "*34-JU-TE-MI[",
@@ -10735,10 +10735,10 @@
         },
         {
           "linear_a": "SI-RU-MA-RI-TA₂",
-          "reading": "Ṣill-marʾita",
-          "gloss": "PN 'Shade of the Lady'",
+          "reading": "šīru marʾ(i)tā",
+          "gloss": "song of the Lady (cultic allocation; rival: PN Ṣill-marʾita 'Shade of the Lady')",
           "confidence": "SPECULATIVE",
-          "note": "GORILA I 143 prints SI-RU-MA-RI-TA₂ as one word, the second recipient. SI-RU ṣillu 'shade, protection' (Amorite Ṣill-Haddu) + MA-RI-TA₂ marʾ(i)tā 'the Lady' (Sabaic mrʾt 'lady, divine or human')."
+          "note": "GORILA I 143 prints SI-RU-MA-RI-TA₂ with no divider (zero dividers on HT 90). Two-word construct šīru marʾ(i)tā 'song of the Lady' (SI-RU šīru, DULAT 828 ši-i-ru, cf. SI-RU-TE & KTU 4.168:4 + MA-RI-TA₂ marʾ(i)tā 'the Lady', Biella 1982, 283); rival: PN Ṣill-marʾita 'Shade of the Lady'."
         },
         {
           "linear_a": "OLE+MI",
@@ -10752,9 +10752,9 @@
           "confidence": "CANDIDATE"
         }
       ],
-      "translation": "At the horn: for the queen/royal establishment—grain 20, figs 10, honey-oil 3. Ṣill-marʾita, 'Shade of the Lady' (personal name)—grain 1, figs 1, anointing oil 1, unidentified commodity 1",
+      "translation": "At the horn: for the queen/royal establishment—grain 20, figs 10, honey-oil 3; for the song of the Lady (rival: PN Ṣill-marʾita)—grain 1, figs 1, anointing oil 1, unidentified commodity 1",
       "confidence": "CANDIDATE",
-      "notes": "Two-recipient commodity allocation under a toponym heading. SA-RA₂ receives the bulk allocation and is treated as a royal recipient or establishment, not 'remainder.' SI-RU-MA-RI-TA₂ is one word (GORILA I 143), the second recipient, with token quantities. OLE+MI occurs only in its line, versus OLE+DI in the main line. *304 is an unidentified commodity ideogram in the oil/fat register; pidru(?) 'fat, tallow' is tentative.",
+      "notes": "Two-recipient commodity allocation under a toponym heading. SA-RA₂ receives the bulk allocation (royal recipient or establishment). SI-RU-MA-RI-TA₂ (GORILA I 143, zero word dividers on HT 90) receives token cultic quantities (including anointing oil OLE+MI and *304, contrasting with OLE+DI in the main line): read succinctly as šīru marʾ(i)tā 'song of the Lady' (cultic hymn/festival allocation; rival: PN Ṣill-marʾita 'Shade of the Lady'). *304 is an oil/fat-register ideogram (pidru? 'fat, tallow').",
       "source": "GORILA"
     },
     "HT91": {
@@ -14143,10 +14143,10 @@
         },
         {
           "linear_a": "E-*82",
-          "reading": "ʿasī(s)",
-          "gloss": "must, new wine—the bulk lot, 50 units",
-          "confidence": "SPECULATIVE",
-          "note": "Hebrew ʿāsīs (Joel 1:5 parallel to yayin; Amos 9:13), PS *ʿ-s-s 'press'; Ugaritic's own must-words are mrṯ/trṯ—no Ugaritic cognate, the reading is Hebrew-anchored. Contingent on *82 = SI₂; the rival ʾēpā 'ephah' fails against the verso wine total (a dry measure inside VIN 104 is incoherent)."
+          "reading": "?ʿasī(s)",
+          "gloss": "unread commodity lot, 50 units (tentative ʿasī(s) 'must' frozen pending *82 palaeographic split)",
+          "confidence": null,
+          "note": "Frozen: a tentative gloss ʿasī(s) 'must, new wine' (Joel 1:5; Amos 9:13) relied on *82 = SI₂, but direct comparison of the photographs separates ticked AB 82 on ZA 4a from the unbranched double-lined glyphs on KH Wa 1003–1004 (stamped by CMS V Supp. 1A no. 153 alongside legume *316+KI), and two-consonant readings cannot be isolated above chance. Tracked in unread_words.json."
         },
         {
           "linear_a": "KA-DI",
@@ -14156,7 +14156,7 @@
           "note": "Ug. kd /kaddu/ 'pitcher, jar', the standard wine-jar unit (kd yn); ZA15b pairs KA-DI directly with VIN 3. Kvashilava 2014b independently identifies KA-DI on ZA 4/ZA 15 as a vessel name from a rival (Kartvelian) framework—identification-level convergence."
         }
       ],
-      "translation": "[…] 5; JA-TO-JA[…] 3; ʿAttiru 4; Yapaʿu 1[; [?]-TU-ME-SE 18; gift for the Heroes 4; wine-stewards 13; pourings 5; must 50; jars 3. (Verso ZA4b: WINE 104.)",
+      "translation": "[…] 5; JA-TO-JA[…] 3; ʿAttiru 4; Yapaʿu 1[; [?]-TU-ME-SE 18; gift for the Heroes 4; wine-stewards 13; pourings 5; [unread: E-*82] 50; jars 3. (Verso ZA4b: WINE 104.)",
       "status": "incomplete",
       "notes": "Context: LM IB clay tablet (HM 1615+2 frr., found by N. Platon in 1963; GORILA III, XIII), ZA Scribe 1. Recto: damaged opening, then a three-name Semitic roster with small allocations, then a commodity block of wine forms and vessels. Verso (ZA4b) reads VIN 104—visible recto numerals sum to 106 with two damaged numerals inside the margin, framing every entry as wine-denominated. Vocabulary trio QE-SI-ZU-E / *28B-NU-MA-RE / SI-PI-KI shared with ZA15a (explicit VIN carrier).",
       "source": "di Mino"
@@ -14683,13 +14683,13 @@
           "confidence": "CONFIRMED"
         },
         {
-          "linear_a": "VAS",
-          "reading": "VAS",
-          "meaning": "vessel ideogram",
-          "confidence": "CONFIRMED"
+          "linear_a": "*410-VS",
+          "reading": "(logogram)",
+          "meaning": "two-handled tripod cauldron (vessel logogram)",
+          "confidence": "CANDIDATE"
         }
       ],
-      "translation": "[Vessel list:] *401+RO (2), *401+*304, perfumed-oil vessel (*401+RU), vessel-*418 1/20 […] figs […] vessel […]",
+      "translation": "[Vessel list:] *401+RO (2), *401+*304, perfumed-oil vessel (*401+RU), vessel-*418 1/20 […] figs […] tripod cauldron (*410-VS) […]",
       "confidence": "CANDIDATE",
       "status": "incomplete",
       "notes": "2025 Knossos ivory scepter ring; heavy lacunae (𐝫 runs)—list order per surviving signs. Extends *401+RU beyond Khania onto a ritual object. The corpus glyph stream shows A652/A653 where the transliteration reads *401+RU."
@@ -15315,7 +15315,7 @@
         {
           "linear_a": "*346",
           "reading": null,
-          "meaning": "sign in heading (unread)"
+          "meaning": "heading transaction sign (unread; GORILA V 304; Salgarella 2020: 309–312)"
         },
         {
           "linear_a": "VIR+[?]",
@@ -15458,8 +15458,9 @@
         },
         {
           "linear_a": "*406-VS",
-          "reading": null,
-          "meaning": "vessel sign"
+          "reading": "kās (logogram)",
+          "meaning": "cup, drinking vessel (kāsu, √k-ʾ-s): 2",
+          "confidence": "CANDIDATE"
         },
         {
           "linear_a": "PA₃-NI-NA",
@@ -15481,7 +15482,7 @@
           "note": "Broken before. Not readable."
         }
       ],
-      "translation": "Our builder (PA₃-NI-NA) · grain PA₃ · RE+SE 12. Households (DI-RI-NA) · DA+RE+SE 43½. Kidinni 5 J H. Physician (A-SE) · ration: GRA+PA 26¾. The queen's establishment 20. Qaqqaru · ration: GRA+PA 5. Men-I 6. Dalqu 1½. O-TI-[…] 3. Dardaʿ vessel 2, *343 2. Our builder (PA₃-NI-NA) · […]PA-SE-JA 20. Men 10 F[…] […]KA 4.",
+      "translation": "Our builder (PA₃-NI-NA) · grain PA₃ · RE+SE 12. Households (DI-RI-NA) · DA+RE+SE 43½. Kidinni 5 J H. Physician (A-SE) · ration: GRA+PA 26¾. The queen's establishment 20. Qaqqaru · ration: GRA+PA 5. Men-I 6. Dalqu 1½. O-TI-[…] 3. Dardaʿ cup (*406-VS) 2, *343 2. Our builder (PA₃-NI-NA) · […]PA-SE-JA 20. Men 10 F[…] […]KA 4.",
       "confidence": "SPECULATIVE",
       "status": "incomplete",
       "notes": "Mixed grain, vessel and personnel ledger in two sections, the first opened by PA₃-NI-NA and the second by PA₃-NI-NA again. No KU-RO on this face. Face b ]165 H is the apparent total: the preserved entries reach 161⅜ + H, and breaks on .6–.9 hold the rest. Ligatures RE+SE, DA+RE+SE, GRA+PA unread; GRA PA₃ and I GRA+PA are pairs of separate signs.",
@@ -16784,7 +16785,7 @@
           "reading": null,
           "gloss": "logogram, 4",
           "confidence": null,
-          "note": "No reading."
+          "note": "Animate ration-recipient class (livestock or personnel receiving ~¼–½ CYP+D per unit, parallel to *22M, MU, and VIR+*313b in KH Scribe 2). Species/class open; no reading."
         },
         {
           "linear_a": "CYP+D",
@@ -19538,7 +19539,7 @@
           "confidence": "CANDIDATE"
         }
       ],
-      "translation": "The village […] men 234. The queen: men 235.",
+      "translation": "The village […] men 234. The queen/royal establishment: men 235.",
       "notes": "The entry after KA-PA is lost at the upper break, which reaches the hundreds of 234. 235 is whole.",
       "source": {
         "di Mino": [
@@ -19618,7 +19619,7 @@
           "confidence": "PROBABLE"
         }
       ],
-      "translation": "[…] Tribute 3. The queen: cyperus […] RA₂. Total: SI-CYP 8; figs 6; wine 3.",
+      "translation": "[…] Tribute 3. The queen/royal establishment: cyperus […] RA₂. Total: SI-CYP 8; figs 6; wine 3.",
       "notes": "The top is lost, and the surface is abraded at SA, at RA₂ and across KU-RO. The last numeral stands above the lower edge.",
       "source": {
         "di Mino": [
@@ -19746,7 +19747,7 @@
           "confidence": "CONFIRMED"
         }
       ],
-      "translation": "Tribute 4. The queen: cyperus […] 14½; figs 7⅕; wine 8½; fine oil, a fraction; qab of PU ⅕; bundles ½; young bull 1. Owed: cyperus 8; figs, a fraction; wine ½; young bull 1 […] ⅕; fine oil ⅕ […]",
+      "translation": "Tribute 4. The queen/royal establishment: cyperus […] 14½; figs 7⅕; wine 8½; fine oil, a fraction; qab of PU ⅕; bundles ½; young bull 1. Owed: cyperus 8; figs, a fraction; wine ½; young bull 1 […] ⅕; fine oil ⅕ […]",
       "notes": "Surface is lost after the first CYP, before 14½, and again in the owed section after the young bull. Traces follow the last entry.",
       "source": {
         "di Mino": [
@@ -19802,7 +19803,7 @@
           "confidence": "CANDIDATE"
         }
       ],
-      "translation": "The sanctuary. The queen: pressed oil (*308) ½; libation oil, a fraction; qab of PU 1¹⁄₁₆; qab of RE 1; purple dye 1; SU-RE 108; honey 65; libation oil […] RE 104; honey 53.",
+      "translation": "The sanctuary. The queen/royal establishment: pressed oil (*308) ½; libation oil, a fraction; qab of PU 1¹⁄₁₆; qab of RE 1; purple dye 1; SU-RE 108; honey 65; libation oil […] RE 104; honey 53.",
       "notes": "A third tablet under the queen, by the hand of HT 33 (Montecchi 2010, 22). SU-RE has its second sign dotted. Each honey figure follows a larger one as a sub-entry.",
       "source": {
         "di Mino": [
@@ -19881,7 +19882,7 @@
           "confidence": "PROBABLE"
         }
       ],
-      "translation": "The queen: *401+*304; qab of RE and PU 1¼; qab of RE, a fraction […] 3; E+KA, a fraction; fermenting dye (MI+JA+KA) ⅕; personnel (*305) 90; *341+PI 100; PA₃+QE 100.",
+      "translation": "The queen/royal establishment: *401+*304; qab of RE and PU 1¼; qab of RE, a fraction […] 3; E+KA, a fraction; fermenting dye (MI+JA+KA) ⅕; personnel (*305) 90; *341+PI 100; PA₃+QE 100.",
       "notes": "The upper left is broken. The 3 stands at a break; 90 and the two hundreds are whole.",
       "source": {
         "di Mino": [
@@ -19984,9 +19985,15 @@
           "gloss": "owed, outstanding",
           "confidence": "CONFIRMED",
           "note": "kilʾu 'what is held back', √k-l-ʾ. The 30 is the balance of 100 less 70."
+        },
+        {
+          "linear_a": "PU",
+          "reading": "puwat (abbr.)",
+          "gloss": "madder (Rubia tinctorum, red dye; abbreviation), 1/8",
+          "confidence": "CANDIDATE"
         }
       ],
-      "translation": "Tablet of the account. The queen: fermenting purple […]; […] ⅓. Ghee; grain 200[…]; E+[…] 2 and a fraction; a qab of PU ≈⅙; a qab of RE ¼; violet purple 245; raisins 100, delivered 70, owed 30; E+KA ¹⁄₁₆; PU ⅛.",
+      "translation": "Tablet of the account. The queen/royal establishment: fermenting purple […]; […] ⅓. Ghee; grain 200[…]; E+[…] 2 and a fraction; a qab of PU ≈⅙; a qab of RE ¼; violet purple 245; raisins 100, delivered 70, owed 30; E+KA ¹⁄₁₆; PU ⅛.",
       "notes": "Page tablet HM 22, 5.0 × 7.6 × 0.9 cm, from magazine 59 of the Villa, LM IB (GORILA I, 64–65). Seven lines on one face. Montecchi groups it with HT 12, 23, 28, 30, 32, 33, 35, 38 and 60, Villa tablets of mixed goods in small quantities (2010, 18, 34). A large flake is lost from the upper middle, taking the end of the second line. Of the 200 one hundred-circle is whole and the other stands at the edge of the lost surface. On line 6 the 70 is written over an erasure, and seven unit strokes under the 30 are erased.\n\nDA-JU-TE · SI-*516 · stand on line 1 with no numeral, and SA-RA₂ opens the first section after them. In these two words the tablet names itself: dalt- 'tablet' before SIPRU 'account, register', as lists at Ugarit open with spr 'list, inventory' (DULAT 756). √d-l-t is the door leaf and, of written matter, the tablet. Phoenician has hdlt hnḥšt … ktbt 'this bronze tablet I inscribed' (KAI 43:12–13), and Punic enters a man bdlt 'in the tablet' of a household (CIS i 5522) and knows a spr hdlht 'scribe of the tablets' (CIS i 3104; Krahmalkov 2000, 149), dlt and spr together as here. A Lachish letter reports ktbty ʿl hdlt 'I have written on the dlt' (4:3; AHI 1.004), and the dĕlātôt of Jeremiah's scroll are its columns (Jer 36:23; HALOT 223–24). Ugarit has a school tablet labelled dlt on its reverse, and Greek took the word as δέλτος 'writing tablet', Cypriot δάλτος (Masson 1967, 61–65).\n\nUnder SA-RA₂ 'the queen' come the two purples, ghee, grain and two measured goods. MI+JA+KA has lost its quantity with the flake; MI+JA+I is booked whole at 245, as Ugarit counts its violet purple by the hundred, and the qab entries take fractions of the cup. E on line 3 is followed by a divider and no numeral, before a list of logograms that includes E again (Schoep 2002, 133). Line 6 balances: raisins 100, PA₃ 70, KI-RO 30. Peruzzi read PA₃ from this line as the delivery, Linear B a-pu-do-si, 70 handed over and 30 remaining (apud Schrijver 2014, 7); Killen doubted the 30, since the strokes under it may not be erased (Montecchi 2008, 317). SA-RA₂ and KI-RO hold parallel positions on HT 30 and HT 34 (Schoep 2002, 164): what is due to the queen, and the part of it withheld. A hundred of raisins is the gift Abigail brings David (1 Sam 25:18).\n\nRivals: 'door', a place of issue, and 'gate'. The dual of dlt is a town's gates (Deut 3:5; HALOT 223) and a Neo-Babylonian prebend is counted by the 'door' (CAD D 56), but the gate itself is another word, Ugaritic ṯġr (DULAT 888), and a Phoenician builder sets hšʿr z whdlht 'this gate and its doors' apart (KAI 18:3). Younger takes DA-JU-TE as 'from DA-JU', a place he compares with Linear B da-wo in the Mesara, and the tablet as assessments sent to SA-RA₂ (2023).",
       "source": {
         "di Mino": [
@@ -20519,9 +20526,15 @@
           "reading": "VIR-dubur",
           "gloss": "sanctuary personnel",
           "confidence": "PROBABLE"
+        },
+        {
+          "linear_a": "*336",
+          "reading": "(logogram)",
+          "gloss": "quadruped / equid or canine livestock (logogram): 2",
+          "confidence": "CANDIDATE"
         }
       ],
-      "translation": "[…]RA · ʿAmmaya: cyperus 6; cyperus ¼; *336 2; cyperus ¹⁄₁₆; figs ¼; sanctuary personnel 2; cyperus […]",
+      "translation": "[…]RA · ʿAmmaya: cyperus 6; cyperus ¼; quadruped livestock (*336) 2; cyperus ¹⁄₁₆; figs ¼; sanctuary personnel 2; cyperus […]",
       "notes": "The left edge and the bottom are broken; the 6 meets the upper break and the last CYP is cut.",
       "source": {
         "di Mino": [
@@ -21447,6 +21460,2697 @@
       "translation": "WA-O-MI · Raḥal.",
       "notes": "A roundel with a word on each side, WA-O-MI on side a and RA-*314-RA on side b (GORILA II 73), and no logogram. WA-O-MI is unread.",
       "source": "GORILA"
+    },
+    "KHWc2006": {
+      "site": "Khania",
+      "support": "Roundel",
+      "genre": "roundel receipt",
+      "words": [
+        {
+          "linear_a": "*417-VS",
+          "reading": "(logogram)",
+          "gloss": "basket (vessel logogram)",
+          "confidence": "SPECULATIVE"
+        }
+      ],
+      "translation": "Basket [roundel receipt].",
+      "confidence": "SPECULATIVE",
+      "notes": "Sealed Khania roundel receipt (KH Wc Scribe 53); unit count follows rim seal-impressions (Hallager's convention—eight impressions of the same seal as KHWc2007, Papapostolou 1977, 160), unrecorded in GORILA/SigLA transcriptions.\n\nPictographic form: broad-topped tapering triangular body with interior lattice, loops or hooks at either end of the rim, and a lower stroke (A 417VAS; Vandenabeele's basket identification, Schoep 2002, 127 n. 138). Rival: triangular harp.",
+      "source": {
+        "di Mino": [
+          "*417-VS"
+        ],
+        "GORILA": [
+          "KHWc2006"
+        ]
+      }
+    },
+    "KHWc2007": {
+      "site": "Khania",
+      "support": "Roundel",
+      "genre": "roundel receipt",
+      "words": [
+        {
+          "linear_a": "*417-VS",
+          "reading": "(logogram)",
+          "gloss": "basket (vessel logogram)",
+          "confidence": "SPECULATIVE"
+        }
+      ],
+      "translation": "Basket [roundel receipt].",
+      "confidence": "SPECULATIVE",
+      "notes": "Sealed Khania roundel receipt (KH Wc Scribe 53); unit count follows rim seal-impressions (Hallager's convention—two impressions of the same seal as KHWc2006, Papapostolou 1977, 160), unrecorded in GORILA/SigLA transcriptions.\n\nPictographic form: broad-topped tapering triangular body with interior lattice, loops or hooks at either end of the rim, and a lower stroke (A 417VAS, basket; rival: triangular harp). Companion to KHWc2006.",
+      "source": {
+        "di Mino": [
+          "*417-VS"
+        ],
+        "GORILA": [
+          "KHWc2007"
+        ]
+      }
+    },
+    "KHWc2010": {
+      "site": "Khania",
+      "support": "Roundel",
+      "genre": "roundel receipt",
+      "words": [
+        {
+          "linear_a": "*409-VS",
+          "reading": "(logogram)",
+          "gloss": "tripod vessel without handles (vessel logogram)",
+          "confidence": "CANDIDATE"
+        }
+      ],
+      "translation": "Tripod vessel without handles [roundel receipt].",
+      "confidence": "CANDIDATE",
+      "notes": "Sealed Khania roundel receipt; unit count follows rim seal-impressions (Hallager's convention), unrecorded in GORILA/SigLA transcriptions.\n\nPictographic form: bowl on three legs without lateral handles (A 409VAS), distinguished from the handled tripod cauldron *411-VS (KHWc2008) solely by the absence of side handles. Attested on four Khania roundels (KHWc2010, 2020, 2021, 2025) and counted at 217 on Zominthos tablet ZO1; cf. Linear B *201 TRIPOD.",
+      "source": {
+        "di Mino": [
+          "*409-VS"
+        ],
+        "GORILA": [
+          "KHWc2010"
+        ]
+      }
+    },
+    "KHWc2020": {
+      "site": "Khania",
+      "support": "Roundel",
+      "genre": "roundel receipt",
+      "words": [
+        {
+          "linear_a": "*409-VS",
+          "reading": "(logogram)",
+          "gloss": "tripod vessel without handles (vessel logogram)",
+          "confidence": "CANDIDATE"
+        }
+      ],
+      "translation": "Tripod vessel without handles [roundel receipt].",
+      "confidence": "CANDIDATE",
+      "notes": "Sealed Khania roundel receipt; unit count follows rim seal-impressions (Hallager's convention), unrecorded in GORILA/SigLA transcriptions.\n\nPictographic form: bowl on three legs without lateral handles (A 409VAS), distinguished from the handled tripod cauldron *411-VS (KHWc2008) by the absence of side handles. Companion to KHWc2010, KHWc2021, KHWc2025, and Zominthos tablet ZO1.",
+      "source": {
+        "di Mino": [
+          "*409-VS"
+        ],
+        "GORILA": [
+          "KHWc2020"
+        ]
+      }
+    },
+    "KHWc2021": {
+      "site": "Khania",
+      "support": "Roundel",
+      "genre": "roundel receipt",
+      "words": [
+        {
+          "linear_a": "*409-VS",
+          "reading": "(logogram)",
+          "gloss": "tripod vessel without handles (vessel logogram)",
+          "confidence": "CANDIDATE"
+        }
+      ],
+      "translation": "Tripod vessel without handles [roundel receipt].",
+      "confidence": "CANDIDATE",
+      "notes": "Sealed Khania roundel receipt; unit count follows rim seal-impressions (Hallager's convention), unrecorded in GORILA/SigLA transcriptions.\n\nPictographic form: bowl on three legs without lateral handles (A 409VAS), distinguished from the handled tripod cauldron *411-VS (KHWc2008) by the absence of side handles. Companion to KHWc2010, KHWc2020, KHWc2025, and Zominthos tablet ZO1.",
+      "source": {
+        "di Mino": [
+          "*409-VS"
+        ],
+        "GORILA": [
+          "KHWc2021"
+        ]
+      }
+    },
+    "KHWc2084": {
+      "site": "Khania",
+      "support": "Roundel",
+      "genre": "roundel receipt",
+      "words": [
+        {
+          "linear_a": "*408-VS",
+          "reading": "(logogram)",
+          "gloss": "handled vessel on three legs with a tapering body (vessel logogram)",
+          "confidence": "CANDIDATE"
+        }
+      ],
+      "translation": "Handled tapering tripod vessel [roundel receipt].",
+      "confidence": "CANDIDATE",
+      "notes": "Sealed Khania roundel receipt; unit count follows rim seal-impressions (Hallager's convention—three impressions of the same seal as KHWc2103, Papapostolou 1977, 163–164), unrecorded in GORILA/SigLA transcriptions.\n\nPictographic form: top bar over a body tapering to a point, curled lateral handles, and three legs below (A 408VAS; only one corner survives on KHWc2084). Distinguished from the round-bodied tripod cauldron *411-VS by its tapering profile; cf. Linear B *201 TRIPOD and the tripod-amphora of KN K 740.",
+      "source": {
+        "di Mino": [
+          "*408-VS"
+        ],
+        "GORILA": [
+          "KHWc2084"
+        ]
+      }
+    },
+    "KHWc2103": {
+      "site": "Khania",
+      "support": "Roundel",
+      "genre": "roundel receipt",
+      "words": [
+        {
+          "linear_a": "*408-VS",
+          "reading": "(logogram)",
+          "gloss": "handled vessel on three legs with a tapering body (vessel logogram)",
+          "confidence": "CANDIDATE"
+        }
+      ],
+      "translation": "Handled tapering tripod vessel [roundel receipt].",
+      "confidence": "CANDIDATE",
+      "notes": "Sealed Khania roundel receipt; unit count follows rim seal-impressions (Hallager's convention—five impressions of the same seal as KHWc2084, Papapostolou 1977, 163–164), unrecorded in GORILA/SigLA transcriptions.\n\nPictographic form: top bar over a body tapering to a point, curled lateral handles, and three legs below (A 408VAS), distinguished from the round-bodied cauldron *411-VS by its pointed body. Companion to KHWc2084, KHWc2114, and KHWc2122.",
+      "source": {
+        "di Mino": [
+          "*408-VS"
+        ],
+        "GORILA": [
+          "KHWc2103"
+        ]
+      }
+    },
+    "KHWc2122": {
+      "site": "Khania",
+      "support": "Roundel",
+      "genre": "roundel receipt",
+      "words": [
+        {
+          "linear_a": "*408-VS",
+          "reading": "(logogram)",
+          "gloss": "handled vessel on three legs with a tapering body (vessel logogram)",
+          "confidence": "CANDIDATE"
+        }
+      ],
+      "translation": "Handled tapering tripod vessel [roundel receipt].",
+      "confidence": "CANDIDATE",
+      "notes": "Sealed Khania roundel receipt; unit count follows rim seal-impressions (Hallager's convention), unrecorded in GORILA/SigLA transcriptions.\n\nPictographic form: top bar over a body tapering to a point, curled lateral handles, and three legs below (A 408VAS), matching KHWc2103 and distinguished from the round-bodied cauldron *411-VS by its tapering profile. Companion to KHWc2084, KHWc2103, and KHWc2114.",
+      "source": {
+        "di Mino": [
+          "*408-VS"
+        ],
+        "GORILA": [
+          "KHWc2122"
+        ]
+      }
+    },
+    "ZO1": {
+      "site": "Zominthos",
+      "support": "Tablet",
+      "words": [
+        {
+          "linear_a": "*409-VS",
+          "reading": "(logogram)",
+          "gloss": "tripod vessel without handles (vessel logogram)",
+          "confidence": "CANDIDATE"
+        }
+      ],
+      "translation": "Tripod vessels without handles: 217.",
+      "confidence": "CANDIDATE",
+      "notes": "Single-entry inventory tablet from Zominthos counting 217 units of *409-VS (A 409VAS), the handleless tripod bowl also attested on four Khania roundels (KHWc2010, 2020, 2021, 2025). As Schoep (2002, 127) notes, a vessel logogram may denote the vessels themselves, their contents, or a standard container measure.",
+      "source": {
+        "di Mino": [
+          "*409-VS"
+        ],
+        "Archaeological Society of Athens": [
+          "ZO1"
+        ]
+      }
+    },
+    "HTWa1021bis": {
+      "site": "Haghia Triada",
+      "support": "Nodule",
+      "words": [
+        {
+          "linear_a": "*304+PA",
+          "reading": "pidru + PA",
+          "gloss": "fat (*304) with the PA adjunct, a qualified grade",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "CYP+D",
+          "reading": "(logogram)",
+          "gloss": "cyperus with fraction-sign D adjunct (commodity logogram)",
+          "confidence": "PROBABLE"
+        }
+      ],
+      "translation": "Qualified fat (*304+PA); cyperus (CYP+D): 3.",
+      "confidence": "CANDIDATE",
+      "notes": "LM IB hanging nodule from Portico 11 and Room 13 pairing the fat-register ligature *304+PA (A 629) with the cyperus ligature CYP+D and the numeral 3. The same pair CYP+D and *304+PA appears on face b of Haghia Triada roundel HTWc3017; cf. companion nodule HTWa1021 (*188-DU ¾, levy).",
+      "source": {
+        "di Mino": [
+          "*304+PA",
+          "CYP+D"
+        ],
+        "GORILA": [
+          "HTWa1021bis"
+        ]
+      }
+    },
+    "HTWa1029": {
+      "site": "Haghia Triada",
+      "support": "Nodule",
+      "words": [
+        {
+          "linear_a": "*301",
+          "reading": "nawā",
+          "gloss": "encampment, pastoral camp / shrine unit (face α)",
+          "confidence": "PROBABLE"
+        },
+        {
+          "linear_a": "*301",
+          "reading": "nawā",
+          "gloss": "encampment, pastoral camp / shrine unit (face γ)",
+          "confidence": "PROBABLE"
+        }
+      ],
+      "translation": "Encampment / camp unit (*301) // encampment / camp unit (*301).",
+      "confidence": "CANDIDATE",
+      "notes": "LM IB hanging nodule from Portico 11 and Room 13 incised with *301 (nawā) on face α and again on face γ (GORILA II 9). The two signs stand on separate faces as repeated administrative countermarks and form no sign-group, though corpus tokenization joins them as *301-*301. Identical twin to HTWa1030; *301 is the most frequent hanging-nodule sign at Haghia Triada (229 solo attestations).",
+      "source": {
+        "di Mino": [
+          "*301"
+        ],
+        "GORILA": [
+          "HTWa1029"
+        ]
+      }
+    },
+    "HTWa1030": {
+      "site": "Haghia Triada",
+      "support": "Nodule",
+      "words": [
+        {
+          "linear_a": "*301",
+          "reading": "nawā",
+          "gloss": "encampment, pastoral camp / shrine unit (face α)",
+          "confidence": "PROBABLE"
+        },
+        {
+          "linear_a": "*301",
+          "reading": "nawā",
+          "gloss": "encampment, pastoral camp / shrine unit (face γ)",
+          "confidence": "PROBABLE"
+        }
+      ],
+      "translation": "Encampment / camp unit (*301) // encampment / camp unit (*301).",
+      "confidence": "CANDIDATE",
+      "notes": "LM IB hanging nodule from Portico 11 and Room 13 incised with *301 (nawā) on face α and again on face γ (GORILA II 9). The two signs stand on separate faces as repeated administrative countermarks and form no sign-group, though corpus tokenization joins them as *301-*301. Identical twin to HTWa1029.",
+      "source": {
+        "di Mino": [
+          "*301"
+        ],
+        "GORILA": [
+          "HTWa1030"
+        ]
+      }
+    },
+    "HTWb229": {
+      "site": "Haghia Triada",
+      "support": "Sealing",
+      "words": [
+        {
+          "linear_a": "*188",
+          "reading": "buṭnu",
+          "gloss": "commodity ideogram, a Pistacia/terebinth product (resin, mastic or nuts)",
+          "confidence": "PROBABLE"
+        },
+        {
+          "linear_a": "CYP+D",
+          "reading": "(logogram)",
+          "gloss": "cyperus with fraction-sign D adjunct (commodity logogram)",
+          "confidence": "PROBABLE"
+        }
+      ],
+      "translation": "Terebinth product (*188); cyperus (CYP+D).",
+      "confidence": "CANDIDATE",
+      "notes": "LM IB clay sealing from Haghia Triada (Halbherr) pairing the terebinth-product ideogram *188 (buṭnu) with the cyperus ligature CYP+D. Both aromatic/botanical commodities recur together across the Haghia Triada and Khania sealing archives; the rival identification of CYP as barley remains open.",
+      "source": {
+        "di Mino": [
+          "*188",
+          "CYP+D"
+        ],
+        "Halbherr": [
+          "HTWb229"
+        ]
+      }
+    },
+    "HTWc<3018>": {
+      "site": "Haghia Triada",
+      "support": "Roundel",
+      "genre": "roundel receipt",
+      "words": [
+        {
+          "linear_a": "KA",
+          "reading": "kapp",
+          "gloss": "palm-measure, bowl (unit of dry/liquid measure; administrative commodity category)",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "CYP+D",
+          "reading": "(logogram)",
+          "gloss": "cyperus with fraction-sign D adjunct (commodity logogram)",
+          "confidence": "PROBABLE"
+        }
+      ],
+      "translation": "Bowl-measure (KA); cyperus (CYP+D) [roundel receipt].",
+      "confidence": "CANDIDATE",
+      "notes": "LM IB roundel from Haghia Triada pairing KA (kapp 'bowl, palm-measure', a counted dry/liquid measure or commodity category) with the cyperus ligature CYP+D. As a sealed roundel receipt, unit count follows rim seal-impressions (Hallager's convention); the angle-bracketed inventory number marks a piece recorded in archival documentation.",
+      "source": {
+        "di Mino": [
+          "KA",
+          "CYP+D"
+        ],
+        "GORILA": [
+          "HTWc<3018>"
+        ]
+      }
+    },
+    "KHWa1001": {
+      "site": "Khania",
+      "support": "Nodule",
+      "words": [
+        {
+          "linear_a": "*316+KI",
+          "reading": "kiššanu",
+          "gloss": "bean/legume (*316 kiššanu with phonetic complement KI confirming /ki-/ onset; A 640)",
+          "confidence": "SPECULATIVE"
+        },
+        {
+          "linear_a": "DA+RO",
+          "reading": "damʿu rōʾš",
+          "gloss": "first-grade/principal share (A 501, nodule countermark paired with *316+KI legume)",
+          "confidence": "SPECULATIVE"
+        }
+      ],
+      "translation": "Legume (*316+KI) // principal share (DA+RO).",
+      "confidence": "SPECULATIVE",
+      "notes": "LM IB hanging nodule from Khania stamped by seal CMS V Supp. 1A no. 153 ('bull'), pairing *316+KI (A 640, kiššanu 'legume' with phonetic complement KI confirming the /ki-/ onset) on face α with DA+RO (A 501, damʿu rōʾš 'first-grade/principal share') on face γ. Together with its identical twin KHWa1002, it defines Khania's legume-bureau nodule pairing. GORILA (III 104) prints the two faces as one group A-KI-DA-RO, while Salgarella (2020, 63 n. 50, 93, 131) notes the two-sign classification A 640 + A 501; rivals treat KI as a grade adjunct (kīnu 'standard-grade') or DA+RO as an unidentified official or toponym monogram.",
+      "source": {
+        "di Mino": [
+          "*316+KI",
+          "DA+RO"
+        ],
+        "GORILA": [
+          "KHWa1001"
+        ]
+      }
+    },
+    "KHWa1002": {
+      "site": "Khania",
+      "support": "Nodule",
+      "words": [
+        {
+          "linear_a": "*316+KI",
+          "reading": "kiššanu",
+          "gloss": "bean/legume (*316 kiššanu with phonetic complement KI confirming /ki-/ onset; A 640)",
+          "confidence": "SPECULATIVE"
+        },
+        {
+          "linear_a": "DA+RO",
+          "reading": "damʿu rōʾš",
+          "gloss": "first-grade/principal share (A 501, nodule countermark paired with *316+KI legume)",
+          "confidence": "SPECULATIVE"
+        }
+      ],
+      "translation": "Legume (*316+KI) // principal share (DA+RO).",
+      "confidence": "SPECULATIVE",
+      "notes": "Hanging nodule from Khania stamped by seal CMS V Supp. 1A no. 153 ('bull'), identical twin to KHWa1001 in Khania's legume-bureau pairing: *316+KI (A 640, kiššanu 'legume') on face α and DA+RO (A 501, damʿu rōʾš 'first-grade/principal share') on face γ (GORILA III 104; Salgarella 2020, 93, 131). See KHWa1001.",
+      "source": {
+        "di Mino": [
+          "*316+KI",
+          "DA+RO"
+        ],
+        "GORILA": [
+          "KHWa1002"
+        ]
+      }
+    },
+    "HT114b": {
+      "site": "Haghia Triada",
+      "support": "Tablet",
+      "words": [
+        {
+          "linear_a": "SA-VIN",
+          "reading": "śakaru-wayn",
+          "gloss": "strong drink and wine, or SA-qualified wine (SA juxtaposed with VIN)",
+          "confidence": "SPECULATIVE"
+        }
+      ],
+      "translation": "Strong drink and wine / SA-qualified wine: 9.",
+      "confidence": "SPECULATIVE",
+      "notes": "Verso of HT114a (HT Scribe 4, Casa Room 9, LM IB), recording a single entry SA-VIN 9 (A 522) opposite the recto's five-commodity disbursement for Kret(a) and the queen / royal establishment (grain 10, oil 7, figs 1, wine 1, young bull 3). SA-VIN recurs intact at Zakros (ZA15a .1, contrasting with ME-VIN .3); whether SA here reads śakaru 'strong drink/beer' or marks a cross-commodity administrative grade (as in HIDE+SA on MA4a) remains open.",
+      "source": {
+        "di Mino": [
+          "SA-VIN"
+        ],
+        "GORILA": [
+          "HT114b"
+        ]
+      }
+    },
+    "MA4a": {
+      "site": "Malia",
+      "support": "Tablet",
+      "words": [
+        {
+          "linear_a": "TA-HIDE+B",
+          "reading": "(logogram)",
+          "gloss": "TA-prefixed hide (AB 180) with B (⅕, A 702) sub-unit weight/size or grade rider (A 602)",
+          "confidence": "SPECULATIVE"
+        },
+        {
+          "linear_a": "HIDE+L",
+          "reading": "(logogram)",
+          "gloss": "hide (AB 180) with L (A 709) sub-unit weight/size or grade rider (A 603)",
+          "confidence": "SPECULATIVE"
+        },
+        {
+          "linear_a": "HIDE+SA+L",
+          "reading": "(logogram)",
+          "gloss": "SA-graded hide (AB 180 + infixed SA) with L (A 709) rider (A 601)",
+          "confidence": "SPECULATIVE"
+        },
+        {
+          "linear_a": "HIDE+SA+B",
+          "reading": "(logogram)",
+          "gloss": "SA-graded hide (AB 180 + infixed SA) with B (⅕, A 702) rider (A 600)",
+          "confidence": "SPECULATIVE"
+        }
+      ],
+      "translation": "TA-prefixed hide (+B): 15; hide (+L): 120; SA-graded hide (+L): 53; SA-graded hide (+B): 30.",
+      "confidence": "SPECULATIVE",
+      "notes": "Intact MM IIIB Malia hide ledger totaling 218 hides across four lines (no KU-RO total line), exhibiting Malia's complete 2×2 hide-grading matrix (±SA × {B, L}, GORILA A 600–603; Salgarella 2020, 121): TA-HIDE+B 15, HIDE+L 120, HIDE+SA+L 53, HIDE+SA+B 30. Plain HIDE+B (without TA) appears on companion tablets MA6a (35) and MA6c (4). Because all four categories are counted in whole integers, the fraction riders B (A 702, ⅕) and L (A 709, value open) likely mark standardized cut, weight, or quality grades rather than partial skins; the initial TA on line 1 may denote a wardens'/supervisors' (ṯa(ġ)ra) allocation or a finishing grade.",
+      "source": {
+        "di Mino": [
+          "TA-HIDE+B",
+          "HIDE+L",
+          "HIDE+SA+L",
+          "HIDE+SA+B"
+        ],
+        "GORILA": [
+          "MA4a"
+        ]
+      }
+    },
+    "HT146": {
+      "site": "Haghia Triada",
+      "support": "Tablet",
+      "words": [
+        {
+          "linear_a": "]-QE-[",
+          "reading": null,
+          "gloss": "broken word",
+          "confidence": null
+        },
+        {
+          "linear_a": "RI-*305",
+          "reading": null,
+          "gloss": "personal name (unread)",
+          "confidence": null
+        },
+        {
+          "linear_a": "MA",
+          "reading": "maru",
+          "gloss": "wool: MA-RU written by its first sign",
+          "confidence": "SPECULATIVE"
+        },
+        {
+          "linear_a": "RI-KA-TA",
+          "reading": "Likata",
+          "gloss": "Lyktos (place name); compare Egyptian Ri-ka-ta",
+          "confidence": "SPECULATIVE"
+        }
+      ],
+      "translation": "[…]; […]-QE-[…]: 30; RI-*305 (personal name, unread): 30; wool (MA): 30; Lyktos (RI-KA-TA): 30.",
+      "confidence": "SPECULATIVE",
+      "notes": "Fragmentary LM IB tablet from the Casa del Lebete (GORILA I 241), broken at the top and on both sides of line 2 (]-QE-[ 30), preserving four equal entries of 30 units (120 surviving; no KU-RO total line). RI-*305 is held unread as a personal name; even with *305 provisionally read as da, the two-sign sequence lacks an independent lexical anchor. MA matches the wool abbreviation maru (MA-RU), though its parallel slot beside a personal name and a toponym leaves an abbreviated recipient open. RI-KA-TA (with dotted TA) compares with Egyptian Ri-ka-ta in Amenhotep III's Kom el-Hetan list, widely identified with Lyktos (Astour 1966, 317).",
+      "source": {
+        "di Mino": [
+          "MA",
+          "RI-KA-TA"
+        ],
+        "GORILA": [
+          "HT146"
+        ]
+      }
+    },
+    "MA10a": {
+      "site": "Malia",
+      "support": "4-sided bar",
+      "words": [
+        {
+          "linear_a": "RU",
+          "reading": "lurmû",
+          "gloss": "pomegranates: the pomegranate word written by its first sign",
+          "confidence": "SPECULATIVE",
+          "note": "Stands before a word divider at the head of face a, functioning as a commodity or abbreviated heading before the vessel counts."
+        },
+        {
+          "linear_a": "*413+SU",
+          "reading": null,
+          "gloss": "one-handled spouted/beaked pouring jug (*413VAS) with inscribed SU (A 660, vessel logogram)",
+          "confidence": "SPECULATIVE"
+        },
+        {
+          "linear_a": "*412+E",
+          "reading": null,
+          "gloss": "one-handled ewer (*412VAS, LB *205VAS a-te-we profile) of E (¼, A 704) capacity size (A 658)",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "*412+F",
+          "reading": null,
+          "gloss": "one-handled ewer (*412VAS, LB *205VAS a-te-we profile) of F (⅛, A 705) capacity size (A 659)",
+          "confidence": "CANDIDATE"
+        }
+      ],
+      "translation": "Pomegranates (RU): SU-jugs (*413+SU) 2; ¼-capacity ewers (*412+E) 4; ⅛-capacity ewers (*412+F) 4.",
+      "confidence": "SPECULATIVE",
+      "notes": "Face a of the MM IIIB four-sided clay bar MA 10 from Malia (paired with MA 10b and MA 10c; GORILA V 52–53). RU stands before a word divider at the head of the face—paralleling the unread personal name DU-PI-TE-WA on face b—followed by three intact vessel counts (2 + 4 + 4 = 10 vessels). The paired ewers *412+E (A 658) and *412+F (A 659) inscribe the capacity fractions E (¼, A 704) and F (⅛, A 705) in descending order.",
+      "source": {
+        "di Mino": [
+          "RU",
+          "*413+SU",
+          "*412+E",
+          "*412+F"
+        ],
+        "GORILA": [
+          "MA10a"
+        ]
+      }
+    },
+    "MA10b": {
+      "site": "Malia",
+      "support": "4-sided bar",
+      "words": [
+        {
+          "linear_a": "DU-PI-TE-WA",
+          "reading": null,
+          "gloss": "personal name (unread)",
+          "confidence": null,
+          "note": "Broken before DU with DU and PI dotted (GORILA V 52–53); sole attestation. No reading."
+        },
+        {
+          "linear_a": "*405+Ω",
+          "reading": null,
+          "gloss": "two-handled tapering bucket/hydria (*405VAS, LB *212VAS u-do-ro profile) with inscribed Ω (A 655, vessel logogram)",
+          "confidence": "SPECULATIVE"
+        },
+        {
+          "linear_a": "*412+E",
+          "reading": null,
+          "gloss": "one-handled ewer (*412VAS, LB *205VAS a-te-we profile) of E (¼, A 704) capacity size (A 658)",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "*404+A",
+          "reading": null,
+          "gloss": "one-handled tapering cup/beaker (*404VAS) with inscribed A (A 654, vessel logogram)",
+          "confidence": "SPECULATIVE"
+        },
+        {
+          "linear_a": "TI+*412VAS",
+          "reading": null,
+          "gloss": "TI-qualified one-handled ewer (AB 37 TI juxtaposed with *412VAS, A 524)",
+          "confidence": "SPECULATIVE"
+        }
+      ],
+      "translation": "DU-PI-TE-WA: Ω-hydria (*405+Ω) 1; ¼-capacity ewers (*412+E) 3[…]; […]4; A-cups (*404+A) 2; TI-ewers (TI+*412VAS) 2.",
+      "confidence": "SPECULATIVE",
+      "notes": "Face b of the MM IIIB four-sided clay bar MA 10 from Malia (paired with MA 10a and MA 10c; GORILA V 52–53). The opening personal name DU-PI-TE-WA—broken at the left edge with DU and PI dotted—is a sole attestation and remains unread. Damage interrupts the middle register between the incomplete numeral 3[ after *412+E and ]4 on the following line, leaving it uncertain whether ]4 continues that count or belongs to a lost vessel entry.",
+      "source": {
+        "di Mino": [
+          "*405+Ω",
+          "*412+E",
+          "*404+A",
+          "TI+*412VAS"
+        ],
+        "GORILA": [
+          "MA10b"
+        ]
+      }
+    },
+    "HT50a": {
+      "site": "Haghia Triada",
+      "support": "Tablet",
+      "words": [
+        {
+          "linear_a": "GRA",
+          "reading": null,
+          "gloss": "dagān 'grain, cereal'",
+          "confidence": "PROBABLE"
+        },
+        {
+          "linear_a": "OLE+KI",
+          "reading": "kīnu",
+          "gloss": "genuine, standard-grade oil (kīnu)",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "OLE+MI",
+          "reading": "mišḥā",
+          "gloss": "anointing oil (mišḥā)",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "OLE+E",
+          "reading": "šamnu + E",
+          "gloss": "E-qualified olive oil (OLE ligatured with syllabogram AB 38 E, not fraction A 704)",
+          "confidence": "SPECULATIVE"
+        },
+        {
+          "linear_a": "*304",
+          "reading": "pidru",
+          "gloss": "fat, tallow (oil/fat-register commodity)",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "OLIV",
+          "reading": null,
+          "gloss": "zayt 'olive (fruit)'",
+          "confidence": "PROBABLE"
+        },
+        {
+          "linear_a": "*OLIV+TU",
+          "reading": null,
+          "gloss": "olive product qualified by TU (cf. OLE+TU ṭuhūru 'purified')",
+          "confidence": "CANDIDATE"
+        }
+      ],
+      "translation": "[…] Grain ¼; standard-grade oil (OLE+KI) ¼; anointing oil (OLE+MI) ½; E-qualified oil (OLE+E) ½; fat/tallow (*304) 1½; olives 3; TU-qualified olives (*OLIV+TU) ⅜.",
+      "confidence": "SPECULATIVE",
+      "notes": "Commodity ledger from the Villa Magazine (LM IB), broken at the top above a horizontal ruling line where the heading is lost. Seven agricultural and oil-register entries survive with complete fractional and integer quantities: grain ¼, three qualified olive oils (OLE+KI ¼, OLE+MI ½, OLE+E ½), fat/tallow (*304, pidru) 1½, olives 3, and TU-qualified olives (*OLIV+TU) ⅜. In OLE+E (A 613), OLE fuses with syllabogram AB 38 E rather than the capacity fraction A 704.",
+      "source": {
+        "di Mino": [
+          "GRA",
+          "OLE+KI",
+          "OLE+MI",
+          "OLE+E",
+          "*304",
+          "OLIV",
+          "*OLIV+TU"
+        ],
+        "GORILA": [
+          "HT50a"
+        ]
+      }
+    },
+    "HT45a": {
+      "site": "Haghia Triada",
+      "support": "Tablet",
+      "words": [
+        {
+          "linear_a": "PA",
+          "reading": "barr",
+          "gloss": "wheat, threshed grain (barr-)",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "*86",
+          "reading": null,
+          "gloss": "ship (logogram); counted with men, the ship's crew",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "*305",
+          "reading": null,
+          "gloss": "personnel-category logogram, a counted class of persons",
+          "confidence": "PROBABLE"
+        },
+        {
+          "linear_a": "*318",
+          "reading": null,
+          "gloss": "table (logogram): people counted to the table, the household's board",
+          "confidence": "CANDIDATE"
+        }
+      ],
+      "translation": "[…] L2 (¹⁄₂₀); wheat (PA); ship (*86): personnel (*305) 2; table (*318): personnel (*305) 2.",
+      "confidence": "CANDIDATE",
+      "notes": "Recto of HT 45b (HT Scribe 14, Villa Magazine, LM IB). Broken at the top, where fraction sign L2 (¹⁄₂₀, A 709-2) survives at the fracture before PA (wheat, with no numeral preserved). The lower lines pair two institutional logograms—*86 (ship) and *318 (table, household board)—with the personnel logogram *305, 2 each; the same *318 · *305 pairing recurs on the verso (HT 45b) with count 7.",
+      "source": {
+        "di Mino": [
+          "PA",
+          "*86",
+          "*305",
+          "*318"
+        ],
+        "GORILA": [
+          "HT45a"
+        ]
+      }
+    },
+    "HT45b": {
+      "site": "Haghia Triada",
+      "support": "Tablet",
+      "words": [
+        {
+          "linear_a": "QA2+[?]+RE+PU",
+          "reading": null,
+          "gloss": "qab-measure cup ligature (QA inside *402 cup with RE and PU; measured commodity unread)",
+          "confidence": "CANDIDATE",
+          "note": "Variant of QA2+[?]+RE (qab measuring cup QA-PA₃) with additional PU element, counted twice with fraction L2 (¹⁄₂₀)."
+        },
+        {
+          "linear_a": "KU",
+          "reading": "kull",
+          "gloss": "all, totality, everything (administrative category: miscellaneous/general allocation; section subtotal)",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "*318",
+          "reading": null,
+          "gloss": "table (logogram): people counted to the table, the household's board",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "*305",
+          "reading": null,
+          "gloss": "personnel-category logogram, a counted class of persons",
+          "confidence": "PROBABLE"
+        },
+        {
+          "linear_a": "PA-[?]-A",
+          "reading": null,
+          "gloss": "broken word",
+          "confidence": null,
+          "note": "Written over an erasure with a damaged middle sign (GORILA I 87 allows SI); followed by 20⅓. Not readable."
+        }
+      ],
+      "translation": "[…] 8 double-mina units; qab-cup (QA2+[?]+RE+PU) L2 (¹⁄₂₀); miscellaneous (KU) ¼. Table (*318): personnel (*305) 7; qab-cup (QA2+[?]+RE+PU) L2 (¹⁄₂₀); PA-[…]-A 20⅓; miscellaneous (KU) ¼; miscellaneous (KU) ¼.",
+      "confidence": "SPECULATIVE",
+      "notes": "Verso of HT 45a (HT Scribe 14, Villa Magazine, LM IB), broken at the top above a horizontal ruling line and separated into two registers by a second horizontal rule. The notation 'double mina' after 8 is a metrological weight unit rather than a lexical word. Both registers list the measuring-cup ligature QA2+[?]+RE+PU with fraction L2 (¹⁄₂₀, A 709-2) and KU ¼. The lower register repeats the *318 · *305 (table personnel) heading from the recto with count 7; PA-[?]-A (followed by 20⅓) is written over an erasure with a damaged middle sign (GORILA I 87) and remains unread.",
+      "source": {
+        "di Mino": [
+          "QA2+[?]+RE+PU",
+          "KU",
+          "*318",
+          "*305"
+        ],
+        "GORILA": [
+          "HT45b"
+        ]
+      }
+    },
+    "HT52a": {
+      "site": "Haghia Triada",
+      "support": "Tablet",
+      "words": [
+        {
+          "linear_a": "SA-MA",
+          "reading": "samm-",
+          "gloss": "herb, aromatic plant (commodity term in allocation lists)",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "TE",
+          "reading": "terûmā",
+          "gloss": "contribution, offering (terûmā), a transaction marker",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "DI-KA-KI",
+          "reading": null,
+          "gloss": "personal name (unread)",
+          "confidence": null,
+          "note": "Stands after numeral 4 with KI dotted and a break immediately following (GORILA I 101 notes DI-KA-TỤ[ as less probable); sole attestation. No reading."
+        }
+      ],
+      "translation": "Aromatics (SA-MA), contribution (TE): 4; DI-KA-KI […].",
+      "confidence": "SPECULATIVE",
+      "notes": "Upper portion of a tablet by HT Scribe 23 from the Villa Magazine (LM IB); the lower lines are lost. The intact heading SA-MA · TE names aromatic plants/herbs under a contribution transaction, followed by 4. On line 2, DI-KA-KI stands before the break with KI dotted (GORILA I 101 notes DI-KA-TỤ[ as less probable); it occupies a personal-name slot as a sole attestation and remains unread.",
+      "source": {
+        "di Mino": [
+          "SA-MA",
+          "TE"
+        ],
+        "GORILA": [
+          "HT52a"
+        ]
+      }
+    },
+    "HT22": {
+      "site": "Haghia Triada",
+      "support": "Tablet",
+      "words": [
+        {
+          "linear_a": "GRA+L2",
+          "reading": null,
+          "gloss": "grain (GRA) measured/graded in the L2 (¹⁄₂₀, A 709-2) sub-unit ration scale (A 585)",
+          "confidence": "SPECULATIVE"
+        },
+        {
+          "linear_a": "*330+DA",
+          "reading": null,
+          "gloss": "*330+DA (unread)",
+          "confidence": null,
+          "note": "Unread ligature combining unresolved sign *330 with DA."
+        }
+      ],
+      "translation": "[…] Grain (GRA+L2) 230. *330+DA (unread) 113.",
+      "confidence": "SPECULATIVE",
+      "notes": "Two-register commodity ledger from the Villa Magazine (LM IB), broken at the top above GRA+L2 230 and divided by a horizontal ruling line before *330+DA 113. GRA+L2 (A 585) pairs grain with the L2 (¹⁄₂₀, A 709-2) sub-unit ration scale. The second entry, *330+DA, combines unresolved sign *330 with DA and remains unread.",
+      "source": {
+        "di Mino": [
+          "GRA+L2"
+        ],
+        "GORILA": [
+          "HT22"
+        ]
+      }
+    },
+    "HT56b": {
+      "site": "Haghia Triada",
+      "support": "Tablet",
+      "words": [
+        {
+          "linear_a": "OLE+KI",
+          "reading": "kīnu",
+          "gloss": "genuine, standard-grade oil (kīnu)",
+          "confidence": "CANDIDATE"
+        }
+      ],
+      "translation": "Standard-grade oil (OLE+KI) 20 […].",
+      "confidence": "CANDIDATE",
+      "notes": "Verso of HT 56a from the Villa Magazine (LM IB). Only the top register survives above a horizontal ruling line, recording 20 units of standard-grade olive oil (OLE+KI, kīnu); the lower surface is lost.",
+      "source": {
+        "di Mino": [
+          "OLE+KI"
+        ],
+        "GORILA": [
+          "HT56b"
+        ]
+      }
+    },
+    "ZA12a": {
+      "site": "Zakros",
+      "support": "Tablet",
+      "words": [
+        {
+          "linear_a": "PA",
+          "reading": "barr",
+          "gloss": "wheat, threshed grain (barr-)",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "TI",
+          "reading": "tiʾin",
+          "gloss": "figs (logographic abbreviation of tiʾin)",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "RU",
+          "reading": "lurmû",
+          "gloss": "pomegranates: the pomegranate word written by its first sign",
+          "confidence": "SPECULATIVE"
+        }
+      ],
+      "translation": "[…] Wheat (PA) 64; figs (TI) 13; pomegranates (RU) 28; 6.",
+      "confidence": "SPECULATIVE",
+      "notes": "Recto of ZA 12b from Zakros (LM IB), broken at the top. Three single-sign agricultural commodity abbreviations follow in the same sequence as on the verso (PA, TI, RU): wheat (PA) 64, figs (TI) 13, and pomegranates (RU) 28, followed by a standalone numeral 6 on the final line without a preserved commodity sign (compare ]-TU-[ 6 at the top of ZA 12b).",
+      "source": {
+        "di Mino": [
+          "PA",
+          "TI",
+          "RU"
+        ],
+        "GORILA": [
+          "ZA12a"
+        ]
+      }
+    },
+    "ZA12b": {
+      "site": "Zakros",
+      "support": "Tablet",
+      "words": [
+        {
+          "linear_a": "]-TU-[",
+          "reading": null,
+          "gloss": "broken word",
+          "confidence": null,
+          "note": "Broken on both sides, preserving only medial TU before the numeral 6."
+        },
+        {
+          "linear_a": "PA",
+          "reading": "barr",
+          "gloss": "wheat, threshed grain (barr-)",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "TI",
+          "reading": "tiʾin",
+          "gloss": "figs (logographic abbreviation of tiʾin)",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "RU",
+          "reading": "lurmû",
+          "gloss": "pomegranates: the pomegranate word written by its first sign",
+          "confidence": "SPECULATIVE"
+        }
+      ],
+      "translation": "[…] ]-TU-[…] 6; wheat (PA) 40; figs (TI) 13; pomegranates (RU) 26.",
+      "confidence": "SPECULATIVE",
+      "notes": "Verso of ZA 12a from Zakros (LM IB), broken at the top. A damaged sequence ]-TU-[ precedes 6, followed by the same three-commodity sequence as on the recto: wheat (PA) 40 (versus 64 on the recto), figs (TI) 13 (identical on both faces), and pomegranates (RU) 26 (versus 28 on the recto).",
+      "source": {
+        "di Mino": [
+          "PA",
+          "TI",
+          "RU"
+        ],
+        "GORILA": [
+          "ZA12b"
+        ]
+      }
+    },
+    "KH12": {
+      "site": "Khania",
+      "support": "Tablet",
+      "words": [
+        {
+          "linear_a": "CYP",
+          "reading": null,
+          "gloss": "cyperus, aromatic sedge (commodity logogram)",
+          "confidence": "PROBABLE"
+        },
+        {
+          "linear_a": "*308",
+          "reading": "šamnu",
+          "gloss": "pressed oil, oil derivative—commodity modifier indicating oil extraction from base commodity",
+          "confidence": "PROBABLE"
+        },
+        {
+          "linear_a": "MI+JA+RU",
+          "reading": "miyāru",
+          "gloss": "purple dye, murex dye liquor (commodity ligature)",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "*335[",
+          "reading": null,
+          "gloss": "broken word",
+          "confidence": null,
+          "note": "Damaged sign *335[ at a break before ⅓."
+        },
+        {
+          "linear_a": "*516",
+          "reading": "šipru",
+          "gloss": "account, register (šipru), a transaction logogram",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "*401+*304",
+          "reading": "ruqqû pidri",
+          "gloss": "aromatic preparation (*401) compounded with fat/tallow (*304), or a *401 vessel carrying *304",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "*401+RU",
+          "reading": null,
+          "gloss": "ruqqû-ru 'aromatic preparation (with phonetic complement RU confirming /ru-/ onset)'",
+          "confidence": "CANDIDATE"
+        }
+      ],
+      "translation": "Cyperus 2; pressed oil (*308) ½; purple dye (MI+JA+RU) ½; ⅓; *335[…] ⅓; account (*516) ¹⁄₁₆; aromatic fat/tallow preparation (*401+*304) ⅕; aromatic preparation (*401+RU) W […]; aromatic preparation (*401+RU) W […].",
+      "confidence": "CANDIDATE",
+      "notes": "Aromatic and dye-commodity ledger by KH Scribe 1 from Khania (LM IB), damaged along the right edge and broken at the bottom. Records cyperus 2, pressed oil (*308) ½, murex purple dye (MI+JA+RU) ½, an orphaned fraction ⅓, damaged *335[ with ⅓, the transaction logogram *516 (šipru 'account') before ¹⁄₁₆, the compound aromatic fat/tallow preparation *401+*304 (ruqqû pidri) ⅕, and two entries of *401+RU (aromatic preparation with phonetic complement RU), each followed by fraction sign W (A 710) at a surface break.",
+      "source": {
+        "di Mino": [
+          "CYP",
+          "*308",
+          "MI+JA+RU",
+          "*516",
+          "*401+*304",
+          "*401+RU"
+        ],
+        "GORILA": [
+          "KH12"
+        ]
+      }
+    },
+    "KH61": {
+      "site": "Khania",
+      "support": "Tablet",
+      "words": [
+        {
+          "linear_a": "MA",
+          "reading": "maru",
+          "gloss": "wool: MA-RU written by its first sign",
+          "confidence": "SPECULATIVE"
+        },
+        {
+          "linear_a": "OLE+TA",
+          "reading": "ṭābu",
+          "gloss": "fine-grade olive oil ('good oil' as an administrative quality designation)",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "CYP",
+          "reading": null,
+          "gloss": "cyperus, aromatic sedge (commodity logogram)",
+          "confidence": "PROBABLE"
+        },
+        {
+          "linear_a": "GRA",
+          "reading": null,
+          "gloss": "dagān 'grain, cereal'",
+          "confidence": "PROBABLE"
+        }
+      ],
+      "translation": "[…] 20; 1; wool (MA) ⅓; fine-grade oil (OLE+TA) L2 (¹⁄₂₀)[…]; cyperus 2; grain 1 W.",
+      "confidence": "SPECULATIVE",
+      "notes": "Commodity ledger by KH Scribe 1 from Khania (LM IB), broken at the top where two orphaned numerals (20 and 1) survive without their preceding commodity signs. Below them stand wool (MA) ⅓, fine-grade olive oil (OLE+TA, ṭābu) with fraction L2 (¹⁄₂₀, A 709-2) at a damaged surface patch, cyperus 2, and grain 1 plus fraction sign W (A 710).",
+      "source": {
+        "di Mino": [
+          "MA",
+          "OLE+TA",
+          "CYP",
+          "GRA"
+        ],
+        "GORILA": [
+          "KH61"
+        ]
+      }
+    },
+    "PEZb7": {
+      "site": "Petras",
+      "support": "Clay vessel",
+      "words": [
+        {
+          "linear_a": "JA-WA-PI",
+          "reading": "Yawpiʿ",
+          "gloss": "Yawpiʿ 'He has shone forth' (personal name)",
+          "confidence": "SPECULATIVE",
+          "note": "Semitic √w-p-ʿ; cf. Amorite *wpʿ 'be brilliant' (Huffmon, APNM 212; MU-WPIʿ-I, Gelb 1980, no. 4729) and Hebrew PN Yāpîaʿ (Josh 10:3)."
+        },
+        {
+          "linear_a": "JA-[?]",
+          "reading": null,
+          "gloss": "broken word",
+          "confidence": null,
+          "note": "Broken after initial JA (RILA-S1 p. 112)."
+        }
+      ],
+      "translation": "Yawpiʿ · JA-[…].",
+      "confidence": "SPECULATIVE",
+      "notes": "Inscribed clay vessel from Petras (LM IB; RILA-S1 p. 112), preserving an intact personal name JA-WA-PI closed by a word divider before a broken second word JA-[…]; no numeral follows. Yawpiʿ ('He has shone forth', √w-p-ʿ) compares with Amorite *wpʿ 'be brilliant' (Huffmon, APNM 212; MU-WPIʿ-I, Gelb 1980, no. 4729) and Biblical Hebrew Yāpîaʿ (Josh 10:3).",
+      "source": {
+        "di Mino": [
+          "JA-WA-PI"
+        ],
+        "RILA-S1": [
+          "PE Zb 7"
+        ]
+      }
+    },
+    "PH1a": {
+      "site": "Phaistos",
+      "support": "Tablet",
+      "words": [
+        {
+          "linear_a": "DI-RA-DI-NA",
+          "reading": null,
+          "gloss": "personal name (unread)",
+          "confidence": null,
+          "note": "Cleanly broken at the left edge of DI (GORILA I 286–287); sole attestation. No reading."
+        },
+        {
+          "linear_a": "*316",
+          "reading": "kiššanu",
+          "gloss": "bean or legume; food commodity in ration allocations",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "JA",
+          "reading": null,
+          "gloss": "unread",
+          "confidence": null,
+          "note": "Preceded by a left-edge break on line 2 (]JA · *316 1, GORILA I 286–287). No reading."
+        },
+        {
+          "linear_a": "CYP",
+          "reading": null,
+          "gloss": "cyperus, aromatic sedge (commodity logogram)",
+          "confidence": "PROBABLE"
+        }
+      ],
+      "translation": "DI-RA-DI-NA: legumes (*316) L2 (¹⁄₂₀); JA: legumes (*316) 1; cyperus ≈⅙ […].",
+      "confidence": "SPECULATIVE",
+      "notes": "Recto of PH 1b from Phaistos (Building 101, Room 8, found beside the Phaistos Disc; MM IIIB; GORILA I 286–287), broken at the left edge and bottom. Both the opening personal name DI-RA-DI-NA (cleanly broken before DI; sole attestation) and the isolated sign JA before the word divider on line 2 (]JA · *316 1) remain unread. The preserved commodity entries record legumes (*316, kiššanu) in quantities L2 (¹⁄₂₀, A 709-2) and 1, followed by cyperus (≈⅙).",
+      "source": {
+        "di Mino": [
+          "*316",
+          "CYP"
+        ],
+        "GORILA": [
+          "PH1a"
+        ]
+      }
+    },
+    "PH8a": {
+      "site": "Phaistos",
+      "support": "Tablet",
+      "words": [
+        {
+          "linear_a": "*417+L2",
+          "reading": null,
+          "gloss": "vessel (*417+L2, unread)",
+          "confidence": null,
+          "note": "Hatched vessel logogram *417VAS with fraction sign L2 (¹⁄₂₀, A 709-2) beneath (GORILA A 663; I 296; V 315, 322)."
+        },
+        {
+          "linear_a": "VIR+[?]",
+          "reading": null,
+          "gloss": "men, a counted personnel class (the person sign with an unnamed element)",
+          "confidence": "PROBABLE"
+        },
+        {
+          "linear_a": "*304",
+          "reading": "pidru",
+          "gloss": "fat, tallow (oil/fat-register commodity)",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "*418+L2",
+          "reading": null,
+          "gloss": "animal-head rhyton with the measure sign L2 (¹⁄₂₀) beneath (vessel logogram)",
+          "confidence": "SPECULATIVE"
+        }
+      ],
+      "translation": "[…] Vessel (*417+L2, unread) 7. Men (VIR+[?]) 11; fat/tallow (*304) 2. 16; animal-head rhyton (*418+L2) 1 […].",
+      "confidence": "SPECULATIVE",
+      "notes": "Protopalatial (MM IIB) ruled accounting tablet from Phaistos (GORILA I 296), broken at the top and bottom and divided into registers by horizontal ruling lines. The first surviving register counts 7 units of the unread hatched vessel ligature *417+L2 (A 663, with fraction sign L2 = ¹⁄₂₀ beneath); the second counts 11 men (VIR+[?]) and 2 units of fat/tallow (*304, pidru); the third opens with a standalone numeral 16 before 1 animal-head rhyton qualified by L2 (*418+L2), followed by a final ruling line above the lower break.",
+      "source": {
+        "di Mino": [
+          "VIR+[?]",
+          "*304",
+          "*418+L2"
+        ],
+        "GORILA": [
+          "PH8a"
+        ]
+      }
+    },
+    "HT128a": {
+      "site": "Haghia Triada",
+      "support": "Tablet",
+      "words": [
+        {
+          "linear_a": "*326",
+          "reading": null,
+          "gloss": "administrative heading or transaction marker",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "PA-RA",
+          "reading": "barr",
+          "gloss": "grain, threshed grain",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "TU-RU-NU-SE-ME",
+          "reading": "Ṯ̣ūr-nušme",
+          "gloss": "personal name, 'Rock of the people'",
+          "confidence": "SPECULATIVE",
+          "note": "TU dotted (GORILA I 221)."
+        },
+        {
+          "linear_a": "GRA",
+          "reading": null,
+          "gloss": "grain, cereal (dagān)",
+          "confidence": "PROBABLE"
+        },
+        {
+          "linear_a": "WA-TU-MA-RE",
+          "reading": null,
+          "gloss": "personal name (unread)",
+          "confidence": null,
+          "note": "MA underdotted in both copies (GORILA I 221). Recipient slot; no reading."
+        },
+        {
+          "linear_a": "GRA+KU",
+          "reading": null,
+          "gloss": "emmer wheat (kunāšu, logographic abbreviation)",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "MI-TA",
+          "reading": "mitta",
+          "gloss": "personal name (Mitanni Indo-Aryan type)",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "GRA+PA",
+          "reading": "parīsu",
+          "gloss": "parīsu, the half-gur grain measure",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "DI-[",
+          "reading": null,
+          "gloss": "broken word",
+          "confidence": null
+        },
+        {
+          "linear_a": "MA-RI",
+          "reading": "Mari",
+          "gloss": "Mari (place name; Linear B ma-ri)",
+          "confidence": "SPECULATIVE",
+          "note": "Its allocation (GRA+KU 6) carries over to the head of HT128b (GORILA I 221)."
+        }
+      ],
+      "translation": "*326 · Threshed grain (barr): Ṯ̣ūr-nušme: grain 10; WA-TU-MA-RE: emmer wheat (GRA+KU) 12; Mitta: parīsu-measure ½, emmer wheat (GRA+KU) 6; DI-[…]: emmer wheat (GRA+KU) 4; Mari […].",
+      "confidence": "SPECULATIVE",
+      "notes": "Grain ledger from the Casa del Lebete by HT Scribe 9 (GORILA I 221), headed by *326 · PA-RA. TU in TU-RU-NU-SE-ME and MA in WA-TU-MA-RE are dotted; WA-TU-MA-RE occupies a recipient slot and remains unread. DI-[ is broken before GRA+KU 4, and MA-RI stands at the broken lower edge with its GRA+KU 6 opening face b (HT128b). Preserved quantities on face a: GRA 10, GRA+PA ½, and GRA+KU 22 (12 + 6 + 4).",
+      "source": {
+        "di Mino": [
+          "*326",
+          "PA-RA",
+          "TU-RU-NU-SE-ME",
+          "GRA",
+          "GRA+KU",
+          "MI-TA",
+          "GRA+PA",
+          "MA-RI"
+        ],
+        "GORILA": [
+          "HT128a"
+        ]
+      }
+    },
+    "HT128b": {
+      "site": "Haghia Triada",
+      "support": "Tablet",
+      "words": [
+        {
+          "linear_a": "GRA+KU",
+          "reading": null,
+          "gloss": "emmer wheat (kunāšu, logographic abbreviation)",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "VIR+[?]-*329",
+          "reading": null,
+          "gloss": "unidentified",
+          "confidence": null,
+          "note": "Fracture crosses the first sign (GORILA I 221); indexed as 21f-329 in GORILA V 176, though the drawing shows lower bent feet like VIR. No reading."
+        },
+        {
+          "linear_a": "RU-[?]-[?]",
+          "reading": null,
+          "gloss": "broken word",
+          "confidence": null
+        }
+      ],
+      "translation": "Emmer wheat (GRA+KU) 6; VIR+[?]-*329: emmer wheat (GRA+KU) 1; RU-[…]: emmer wheat (GRA+KU) 6[…] […].",
+      "confidence": "SPECULATIVE",
+      "notes": "Verso of HT128a, by HT Scribe 9 (GORILA I 221). The opening GRA+KU 6 continues the MA-RI entry at the foot of face a. VIR+[?]-*329 is crossed by a fracture and remains unread. Both RU-[?]-[?] and its numeral 6[ are cut by the lower break; preserved emmer-wheat entries on face b total at least 13 (6 + 1 + 6[).",
+      "source": {
+        "di Mino": [
+          "GRA+KU"
+        ],
+        "GORILA": [
+          "HT128b"
+        ]
+      }
+    },
+    "HT25b": {
+      "site": "Haghia Triada",
+      "support": "Tablet",
+      "words": [
+        {
+          "linear_a": "KU-RO",
+          "reading": "kull",
+          "gloss": "total, sum (accounting term)",
+          "confidence": "CONFIRMED"
+        },
+        {
+          "linear_a": "WI-TE-RO",
+          "reading": null,
+          "gloss": "personal name (unread)",
+          "confidence": null,
+          "note": "WI underdotted in both copies (GORILA I 45). Personnel supervisor heading; no reading."
+        },
+        {
+          "linear_a": "I-TI",
+          "reading": "ʾitti",
+          "gloss": "with, at (comitative preposition)",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "VIR+[?]",
+          "reading": null,
+          "gloss": "men, a counted personnel class",
+          "confidence": "PROBABLE"
+        }
+      ],
+      "translation": "[…] Total: 16. WI-TE-RO · with men (VIR+[?]) 28; men (VIR+[?]) 24. Total: 52.",
+      "confidence": "SPECULATIVE",
+      "notes": "Verso of HT25a from the Villa Magazine (GORILA I 45). Broken at the top above KU-RO 16, which sums the lost upper entries (and possibly the unit-by-unit roster begun on HT25a). In the lower register, WI-TE-RO (WI underdotted in both copies) occupies the personnel-supervisor slot and remains unread; the two counted classes sum exactly to the recorded total (28 + 24 = 52).",
+      "source": {
+        "di Mino": [
+          "KU-RO",
+          "I-TI",
+          "VIR+[?]"
+        ],
+        "GORILA": [
+          "HT25b"
+        ]
+      }
+    },
+    "HT16": {
+      "site": "Haghia Triada",
+      "support": "Tablet",
+      "words": [
+        {
+          "linear_a": "KA-KU-PA",
+          "reading": "kakkub",
+          "gloss": "flask, a small container for perfumed oil",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "DI-NA-U",
+          "reading": "Dīnāyu",
+          "gloss": "personal name: hypocoristic of a √d-y-n name ('Judge')",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "WA",
+          "reading": null,
+          "gloss": "cloth (logogram)",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "*188+KU",
+          "reading": "buṭnu + KU",
+          "gloss": "KU-qualified terebinth/pistachio product",
+          "confidence": "SPECULATIVE"
+        },
+        {
+          "linear_a": "SA-PO",
+          "reading": null,
+          "gloss": "personal name (unread)",
+          "confidence": null,
+          "note": "PO underdotted and written over an erasure (GORILA I 33). GORILA notes SA, divider, and fraction E as a weaker alternative. No reading."
+        },
+        {
+          "linear_a": "ZE",
+          "reading": "zēru",
+          "gloss": "seed-grain (planting-stock category marker)",
+          "confidence": "CANDIDATE"
+        }
+      ],
+      "translation": "Flask (kakkub) · Dīnāyu ⅛; · cloth (WA) ⅓; KU-qualified terebinth product (*188+KU) ⅜; SA-PO: seed-grain (ZE) ¹⁄₁₆.",
+      "confidence": "SPECULATIVE",
+      "notes": "Intact fractional ledger by HT Scribe 10 from the Villa Magazine (GORILA I 33), headed by KA-KU-PA (kakkub 'flask'). SA-PO (PO dotted over an erasure) stands in the final entry slot before ZE ¹⁄₁₆ and remains unread; GORILA records SA · E as a weaker reading.",
+      "source": {
+        "di Mino": [
+          "KA-KU-PA",
+          "DI-NA-U",
+          "WA",
+          "*188+KU",
+          "ZE"
+        ],
+        "GORILA": [
+          "HT16"
+        ]
+      }
+    },
+    "HT26b": {
+      "site": "Haghia Triada",
+      "support": "Tablet",
+      "words": [
+        {
+          "linear_a": "*406VAS+KE",
+          "reading": "kās",
+          "gloss": "cup, drinking vessel (commodity ideogram with KE phonetic complement)",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "VIR+[?]",
+          "reading": null,
+          "gloss": "men, a counted personnel class",
+          "confidence": "PROBABLE"
+        },
+        {
+          "linear_a": "RO-NI",
+          "reading": null,
+          "gloss": "unread",
+          "confidence": null,
+          "note": "Broken at the left (]-RO-NI 3, GORILA I 47; GORILA allows ]TE- or ]PA-RO-NI; Peruzzi 1957, 35 considers ]pa-ro NI 3). No reading."
+        },
+        {
+          "linear_a": "KA-U-ZU-NI",
+          "reading": "Kawṯuni",
+          "gloss": "Kawṯuni (Hurrian personal name Kaw-šuni)",
+          "confidence": "SPECULATIVE"
+        },
+        {
+          "linear_a": "KI+MU",
+          "reading": "kumru",
+          "gloss": "priest(s) (personnel category, ligatured onset abbreviation)",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "I-*308",
+          "reading": null,
+          "gloss": "unread",
+          "confidence": null,
+          "note": "I, *308, and the numeral 2 are all dotted (GORILA I 47; Uchitel 2016b, 16 n. 15 reads I-KA). Sole attestation; no reading."
+        },
+        {
+          "linear_a": "*188-*86",
+          "reading": null,
+          "gloss": "unread",
+          "confidence": null,
+          "note": "*188 and 7[ are dotted above the broken lower edge (GORILA I 47). Sole attestation; no reading."
+        }
+      ],
+      "translation": "· Vessels (*406VAS+KE) · men (VIR+[?]) 9; […]RO-NI 3; Kawṯuni 4; priests (KI+MU) 12; I-*308 2; *188-*86 7 […].",
+      "confidence": "SPECULATIVE",
+      "notes": "Verso of HT26a, by HT Scribe 3 from the Villa Magazine (GORILA I 47), opening with the same vessel heading *406VAS+KE (kās). RO-NI is broken before RO (GORILA prints ]-RO-NI 3), and I-*308 2 and *188-*86 7[ stand in damaged context above the lower break; all three remain unread. No total is preserved (extant counts sum to 37).",
+      "source": {
+        "di Mino": [
+          "*406VAS+KE",
+          "VIR+[?]",
+          "KA-U-ZU-NI",
+          "KI+MU"
+        ],
+        "GORILA": [
+          "HT26b"
+        ]
+      }
+    },
+    "KH11": {
+      "site": "Khania",
+      "support": "Tablet",
+      "words": [
+        {
+          "linear_a": "A-DU-[?]-ZA",
+          "reading": null,
+          "gloss": "broken word",
+          "confidence": null,
+          "note": "Third sign lost in damage (GORILA III 39 finds A-DU-RE-ZA possible; cf. KH4 .2 A-DU-RE[). No reading."
+        },
+        {
+          "linear_a": "CYP",
+          "reading": null,
+          "gloss": "cyperus, aromatic sedge (commodity logogram)",
+          "confidence": "PROBABLE"
+        },
+        {
+          "linear_a": "SU",
+          "reading": "šaḫū",
+          "gloss": "pig (livestock commodity)",
+          "confidence": "PROBABLE"
+        },
+        {
+          "linear_a": "CYP+E",
+          "reading": null,
+          "gloss": "cyperus, aromatic sedge (E-qualified commodity logogram)",
+          "confidence": "PROBABLE"
+        },
+        {
+          "linear_a": "VIN",
+          "reading": null,
+          "gloss": "wine (wayn)",
+          "confidence": "PROBABLE"
+        },
+        {
+          "linear_a": "*306",
+          "reading": "ʿabdu",
+          "gloss": "servants (ʿabdu written by its first sign)",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "*348",
+          "reading": null,
+          "gloss": "transaction sign",
+          "confidence": null,
+          "note": "Stands before CYP 𐝇𐝉 (composite A 647, Salgarella 2020, 75, 318) in exact columnar parallelism with .6 SI CYP 𐝇𐝉 (GORILA III 39). Lexical reading open."
+        },
+        {
+          "linear_a": "A-TO-*349-TO-I",
+          "reading": null,
+          "gloss": "unread",
+          "confidence": null,
+          "note": "Written over an erasure with second TO dotted (GORILA III 39); *349 is a hapax (single serpentine line, Salgarella 2020, 157, 291–292). No reading."
+        },
+        {
+          "linear_a": "NI",
+          "reading": null,
+          "gloss": "figs (commodity ideogram)",
+          "confidence": "CONFIRMED"
+        },
+        {
+          "linear_a": "A-TA-*350",
+          "reading": "ʾatāwu",
+          "gloss": "what has come in, receipt",
+          "confidence": "SPECULATIVE"
+        },
+        {
+          "linear_a": "*301",
+          "reading": "nawā",
+          "gloss": "abode, encampment (pastoral camp unit)",
+          "confidence": "PROBABLE"
+        },
+        {
+          "linear_a": "SI",
+          "reading": "šay",
+          "gloss": "tribute, gift (administrative category marker)",
+          "confidence": "PROBABLE"
+        }
+      ],
+      "translation": "A-DU-[…]-ZA: cyperus ¹⁄₁₆; pigs (SU) 3; cyperus (CYP+E) 𐝇𐝉; wine ≈ ⅙; servants (*306) 4; cyperus ⅓; *348: cyperus 𐝇𐝉. A-TO-*349-TO-I: cyperus (CYP+E) 3; figs 1; wine 3. Receipt (ʾatāwu): encampment (*301) 1; servant (*306) 1; tribute (SI): cyperus 𐝇𐝉.",
+      "confidence": "SPECULATIVE",
+      "notes": "Three-section mixed-commodity tablet by KH Scribe 2 (GORILA III 39). The opening heading A-DU-[…]-ZA is missing its third sign (GORILA allows A-DU-RE-ZA). On line 3, *348 precedes CYP 𐝇𐝉 (composite A 647) in exact columnar parallelism with SI ('tribute') before CYP 𐝇𐝉 on line 6, fixing *348 as a transaction or allocation marker while its lexical value stays open. A-TO-*349-TO-I is written over an erasure, contains the hapax *349, and remains unread.",
+      "source": {
+        "di Mino": [
+          "CYP",
+          "SU",
+          "CYP+E",
+          "VIN",
+          "*306",
+          "NI",
+          "A-TA-*350",
+          "*301",
+          "SI"
+        ],
+        "GORILA": [
+          "KH11"
+        ]
+      }
+    },
+    "PE2": {
+      "site": "Petras",
+      "support": "Tablet",
+      "words": [
+        {
+          "linear_a": "RU-PI-[?]-*305-MI",
+          "reading": null,
+          "gloss": "broken word",
+          "confidence": null,
+          "note": "Fragmentary marks stand in the break between PI and *305 (Tsipopoulou and Hallager 1996, 30, Fig. 12). No reading."
+        },
+        {
+          "linear_a": "A-*325-ZA",
+          "reading": "ʾabūs(a)",
+          "gloss": "the stall, storehouse",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "A-RI-PA",
+          "reading": "ʾaripāʾ",
+          "gloss": "healer, of the Rephaim (√r-p-ʾ)",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "QA-QA-DA",
+          "reading": "qaqqadu",
+          "gloss": "head, top, capital (Akkadian qaqqadu(m))",
+          "confidence": "SPECULATIVE"
+        },
+        {
+          "linear_a": "TO-ME",
+          "reading": null,
+          "gloss": "personal name (unread)",
+          "confidence": null,
+          "note": "ME marked doubtful; sole attestation. No reading."
+        },
+        {
+          "linear_a": "TO-*49-RE",
+          "reading": "tōmir",
+          "gloss": "date palm, its produce",
+          "confidence": "CANDIDATE"
+        }
+      ],
+      "translation": "[…] 3⅓; RU-PI-[…]-*305-MI 1⅛; the storehouse (ʾabūs) ¼; ʾAripāʾ ¼; head / capital (qaqqadu) ½; TO-ME ⅓; date-palm produce (tōmir) 1 […].",
+      "confidence": "SPECULATIVE",
+      "notes": "Fractional ledger from Petras broken at top and bottom (Tsipopoulou and Hallager 1996, 30, Fig. 12). An orphan 3⅓ survives below the upper break. RU-PI-[…]-*305-MI is damaged in its middle sign, and TO-ME (ME doubtful, sole attestation) remains unread. TO-*49-RE writes the word elsewhere attested as TO-MI-RE (tōmir, date-palm produce).",
+      "source": {
+        "di Mino": [
+          "A-*325-ZA",
+          "A-RI-PA",
+          "QA-QA-DA",
+          "TO-*49-RE"
+        ],
+        "Tsipopoulou and Hallager 1996": [
+          "PE2"
+        ]
+      }
+    },
+    "TY3a": {
+      "site": "Tylissos",
+      "support": "Tablet",
+      "words": [
+        {
+          "linear_a": "]ZA-*321",
+          "reading": null,
+          "gloss": "broken word",
+          "confidence": null
+        },
+        {
+          "linear_a": "OLE+KI",
+          "reading": "kīnu",
+          "gloss": "genuine, standard-grade oil (kīnu)",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "OLE+U",
+          "reading": "ʿuṣār",
+          "gloss": "pressed oil (ʿuṣār)",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "NE-KI",
+          "reading": null,
+          "gloss": "unread",
+          "confidence": null,
+          "note": "GORILA I 327 prints NE at the end of line 1 and a damaged OLE+KI ligature with dotted 5 at the head of line 2 (Younger reads NE · KI+[ ] 5). Not a single word."
+        },
+        {
+          "linear_a": "OLE+QIf",
+          "reading": null,
+          "gloss": "olive oil subtype (A 611, OLE ligatured with QIf)",
+          "confidence": "SPECULATIVE"
+        },
+        {
+          "linear_a": "OLE+MI",
+          "reading": "mišḥā",
+          "gloss": "anointing oil (mišḥā)",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "A-DU-[?]-[?]",
+          "reading": null,
+          "gloss": "broken word",
+          "confidence": null
+        },
+        {
+          "linear_a": "OLE+KI+U",
+          "reading": "šamnu kīnu ʿuṣār",
+          "gloss": "standard-grade pressed olive oil (compound of OLE+KI and OLE+U)",
+          "confidence": "SPECULATIVE"
+        },
+        {
+          "linear_a": "OLE+KI+ME",
+          "reading": "šamnu kīnu + ME",
+          "gloss": "standard-grade olive oil (OLE+KI) qualified by ME",
+          "confidence": "SPECULATIVE"
+        },
+        {
+          "linear_a": "OLIV",
+          "reading": null,
+          "gloss": "olive fruit (zayt)",
+          "confidence": "PROBABLE"
+        },
+        {
+          "linear_a": "A-DA",
+          "reading": null,
+          "gloss": "unread",
+          "confidence": null,
+          "note": "A dotted in both copies (GORILA I 327). Sole attestation; no reading."
+        },
+        {
+          "linear_a": "KO-A-DU-WA",
+          "reading": "Qō-Addua",
+          "gloss": "personal name, 'Hope in Addu' (Amorite Quwi-Haddu)",
+          "confidence": "SPECULATIVE"
+        },
+        {
+          "linear_a": "OLE",
+          "reading": null,
+          "gloss": "oil, olive oil (šamnu)",
+          "confidence": "PROBABLE"
+        },
+        {
+          "linear_a": "A-KU-TU-*361[",
+          "reading": null,
+          "gloss": "broken word",
+          "confidence": null
+        },
+        {
+          "linear_a": "KI",
+          "reading": "kilʾu",
+          "gloss": "owed, outstanding balance (abbreviation of KI-RO)",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "OLE+TU",
+          "reading": null,
+          "gloss": "purified/ritually clean oil (ṭuhūru)",
+          "confidence": "SPECULATIVE"
+        }
+      ],
+      "translation": "[…]ZA-*321: standard oil (OLE+KI) 15¼; pressed oil (OLE+U) 22; NE-KI 5; oil (OLE+QIf) 3½; anointing oil (OLE+MI); pressed oil (OLE+U) 7½. A-DU-[…]: standard oil (OLE+KI) 51; standard pressed oil (OLE+KI+U) 2⅕; standard oil (OLE+KI+ME) 1; oil (OLE+QIf) 4½; olives 4. A-DA: pressed oil (OLE+U) 21; anointing oil (OLE+MI) 2; Qō-Addua: oil 7⅕. A-KU-TU-*361[…]: owed (KI) 5; purified oil (OLE+TU) 1.",
+      "confidence": "SPECULATIVE",
+      "notes": "Recto of TY3b, an oil ledger divided into four ruled registers (GORILA I 327). Alongside the oil grades on TY3b (OLE+KI, OLE+MI, OLE+NE), face a records OLE+U, OLE+QIf, OLE+KI+U, OLE+KI+ME, OLE+TU, and OLIV. NE-KI reflects a line-break join: GORILA prints NE at the end of line 1 and a damaged OLE+KI with dotted 5 at the start of line 2. A-DA (A dotted in both copies) is a sole attestation and remains unread; the headings ]ZA-*321, A-DU-[?]-[?], and A-KU-TU-*361[ are broken, and OLE+MI in the first section lacks a preserved numeral.",
+      "source": {
+        "di Mino": [
+          "OLE+KI",
+          "OLE+U",
+          "OLE+QIf",
+          "OLE+MI",
+          "OLE+KI+U",
+          "OLE+KI+ME",
+          "OLIV",
+          "KO-A-DU-WA",
+          "OLE",
+          "KI",
+          "OLE+TU"
+        ],
+        "GORILA": [
+          "TY3a"
+        ]
+      }
+    },
+    "KH8": {
+      "site": "Khania",
+      "support": "Tablet",
+      "words": [
+        {
+          "linear_a": "RE",
+          "reading": "le-",
+          "gloss": "to, for, as (preposition)",
+          "confidence": "CONFIRMED"
+        },
+        {
+          "linear_a": "TA",
+          "reading": "ṯa(ġ)ra",
+          "gloss": "wardens, work-group supervisors (abbreviation of TA-RA)",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "CYP+D",
+          "reading": null,
+          "gloss": "cyperus, aromatic sedge (D-qualified commodity logogram)",
+          "confidence": "PROBABLE"
+        },
+        {
+          "linear_a": "GRA",
+          "reading": null,
+          "gloss": "grain, cereal (dagān)",
+          "confidence": "PROBABLE"
+        },
+        {
+          "linear_a": "*304",
+          "reading": "pidru",
+          "gloss": "fat, tallow (oil/fat-register commodity)",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "CYP",
+          "reading": null,
+          "gloss": "cyperus, aromatic sedge (commodity logogram)",
+          "confidence": "PROBABLE"
+        },
+        {
+          "linear_a": "VIR+[?]",
+          "reading": null,
+          "gloss": "men, a counted personnel class",
+          "confidence": "PROBABLE"
+        },
+        {
+          "linear_a": "NI",
+          "reading": null,
+          "gloss": "figs (commodity ideogram)",
+          "confidence": "CONFIRMED"
+        },
+        {
+          "linear_a": "*312",
+          "reading": "bitt(u)",
+          "gloss": "a length of cloth",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "QA2+[?]+PU",
+          "reading": null,
+          "gloss": "qab-measure of PU (measuring cup QA-PA₃ with PU adjunct)",
+          "confidence": "CANDIDATE"
+        }
+      ],
+      "translation": "[…] for (le-); wardens (TA) 2; cyperus (CYP+D) ½; […] grain ½; fat (*304) ¼; cyperus ¼; men (VIR+[?]); figs ¼; cloth length (*312) 1; qab-measure of PU (QA2+[?]+PU) 1.",
+      "confidence": "CANDIDATE",
+      "notes": "Fragmentary mixed-commodity and personnel ledger by KH Scribe 1, broken at the top above RE. Between CYP+D ½ and GRA ½, the scribe erased [[NI]] [[½]] (figs ½). VIR+[?] stands without a numeral before NI ¼. QA2+[?]+PU writes QA inside the *402 measuring cup (qab) with an unread PU commodity adjunct.",
+      "source": {
+        "di Mino": [
+          "RE",
+          "TA",
+          "CYP+D",
+          "GRA",
+          "*304",
+          "CYP",
+          "VIR+[?]",
+          "NI",
+          "*312",
+          "QA2+[?]+PU"
+        ],
+        "GORILA": [
+          "KH8"
+        ]
+      }
+    },
+    "KH73": {
+      "site": "Khania",
+      "support": "Tablet",
+      "words": [
+        {
+          "linear_a": "A[",
+          "reading": null,
+          "gloss": "broken word",
+          "confidence": null
+        },
+        {
+          "linear_a": "NI",
+          "reading": null,
+          "gloss": "figs (commodity ideogram)",
+          "confidence": "CONFIRMED"
+        },
+        {
+          "linear_a": "*304+PA",
+          "reading": "pidru + PA",
+          "gloss": "fat (*304) with the PA adjunct, a qualified grade",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "A-[",
+          "reading": null,
+          "gloss": "broken word",
+          "confidence": null
+        }
+      ],
+      "translation": "[…] 𐝉; A[…] 1; figs 1; PA-qualified fat (*304+PA) 1; ¹⁄₁₆; A-[…] […].",
+      "confidence": "CANDIDATE",
+      "notes": "Small tablet fragment by KH Scribe 1, broken at top, right, and bottom. A fraction sign 𐝉 survives at the upper break, and both A[ and A-[ are cut off before completion, leaving NI 1, *304+PA 1, and an isolated ¹⁄₁₆ intact.",
+      "source": {
+        "di Mino": [
+          "NI",
+          "*304+PA"
+        ],
+        "GORILA": [
+          "KH73"
+        ]
+      }
+    },
+    "KH75": {
+      "site": "Khania",
+      "support": "Tablet",
+      "words": [
+        {
+          "linear_a": "CYP",
+          "reading": null,
+          "gloss": "cyperus, aromatic sedge (commodity logogram)",
+          "confidence": "PROBABLE"
+        },
+        {
+          "linear_a": "NI",
+          "reading": null,
+          "gloss": "figs (commodity ideogram)",
+          "confidence": "CONFIRMED"
+        }
+      ],
+      "translation": "[…] ½; cyperus 𐝇𐝉; figs ⅓ […].",
+      "confidence": "PROBABLE",
+      "notes": "Small fractional commodity fragment from Khania, broken above and below, preserving an orphan ½, CYP with the compound fraction pair 𐝇𐝉, and NI ⅓.",
+      "source": {
+        "di Mino": [
+          "CYP",
+          "NI"
+        ],
+        "GORILA": [
+          "KH75"
+        ]
+      }
+    },
+    "ARKH4b": {
+      "site": "Arkhanes",
+      "support": "Tablet",
+      "words": [
+        {
+          "linear_a": "RE",
+          "reading": "le-",
+          "gloss": "to, for, as (preposition)",
+          "confidence": "CONFIRMED"
+        },
+        {
+          "linear_a": "U",
+          "reading": "u",
+          "gloss": "and (conjunction)",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "DE-MI",
+          "reading": null,
+          "gloss": "personal name (unread)",
+          "confidence": null,
+          "note": "Broken before DE (]DE-MI 10, GORILA III 15). Sole attestation; no reading."
+        },
+        {
+          "linear_a": "I-*47[",
+          "reading": null,
+          "gloss": "broken word",
+          "confidence": null
+        },
+        {
+          "linear_a": "A-KI-RO",
+          "reading": "ʾAkiru",
+          "gloss": "ʾAkiru (personal name; Amorite ʾAkir-, cf. ʾikkār 'plowman')",
+          "confidence": "SPECULATIVE"
+        },
+        {
+          "linear_a": "ZA-SI-ZU[",
+          "reading": null,
+          "gloss": "broken word",
+          "confidence": null
+        }
+      ],
+      "translation": "[…] for (RE) 10; and (u); […]DE-MI 10; I-*47[…] 9; ʾAkiru 3; ZA-SI-ZU[…] […]3 […].",
+      "confidence": "SPECULATIVE",
+      "notes": "Verso of ARKH4, broken at top, bottom, and margins (GORILA III 14–15). RE 10 stands immediately below the upper break and may be the preserved ending of a truncated word rather than standalone le-. ]DE-MI is broken at the left and remains unread; I-*47[ and ZA-SI-ZU[ break off at the right, and the final ]3 is incomplete. A-KI-RO (ʾAkiru) is the sole intact multi-syllabic name on the face.",
+      "source": {
+        "di Mino": [
+          "RE",
+          "U",
+          "A-KI-RO"
+        ],
+        "GORILA": [
+          "ARKH4b"
+        ]
+      }
+    },
+    "ARKH7": {
+      "site": "Arkhanes",
+      "support": "Tablet",
+      "words": [
+        {
+          "linear_a": "*308",
+          "reading": "šamnu",
+          "gloss": "pressed oil, oil derivative (commodity modifier)",
+          "confidence": "PROBABLE"
+        }
+      ],
+      "translation": "[…] pressed oil (*308) ⅕ […].",
+      "confidence": "PROBABLE",
+      "notes": "Small tablet fragment from Arkhanes, broken above and below, preserving a horizontal ruling and a single fractional entry: *308 (šamnu, pressed oil) ⅕.",
+      "source": {
+        "di Mino": [
+          "*308"
+        ],
+        "GORILA": [
+          "ARKH7"
+        ]
+      }
+    },
+    "MA2b": {
+      "site": "Malia",
+      "support": "3-sided bar",
+      "words": [
+        {
+          "linear_a": "RE-TI",
+          "reading": null,
+          "gloss": "personal name (unread)",
+          "confidence": null,
+          "note": "Broken before RE (]-RE-TI 4, GORILA I 271), the word running into the break. No reading."
+        },
+        {
+          "linear_a": "TI",
+          "reading": "tiʾin",
+          "gloss": "figs (logographic abbreviation of tiʾin)",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "JA-KU",
+          "reading": "Yaqū",
+          "gloss": "personal name, Amorite type (yaqtul of QWJ)",
+          "confidence": "SPECULATIVE"
+        }
+      ],
+      "translation": "[…]-RE-TI 4; figs (TI) 1; Yaqū 2; figs (TI).",
+      "confidence": "SPECULATIVE",
+      "notes": "Side b of the MM IIIB three-sided clay bar MA2 (GORILA I 271). ]-RE-TI runs into the left break and remains unread. JA-KU (Yaqū, comparing Amorite ia-ku-ú) stands between two TI (tiʾin, figs) entries, the second lacking a numeral.",
+      "source": {
+        "di Mino": [
+          "TI",
+          "JA-KU"
+        ],
+        "GORILA": [
+          "MA2b"
+        ]
+      }
+    },
+    "KNZg57b": {
+      "site": "Knossos",
+      "support": "Ivory object",
+      "words": [
+        {
+          "linear_a": "I",
+          "reading": "ḥipru",
+          "gloss": "ration (abbreviation of ḥipru)",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "KU",
+          "reading": "kull",
+          "gloss": "all, totality; miscellaneous/general allocation",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "WI",
+          "reading": null,
+          "gloss": "unidentified",
+          "confidence": null,
+          "note": "Structurally fixed as a counted personnel or recipient class on HT 102 (summed in the total between MA-ZU 3 and I-KA 5, distinct from Linear B wi-ri-no 'leather'); its function on KN Zg 57b and KH 37 remains open. No reading."
+        },
+        {
+          "linear_a": "RA",
+          "reading": "rabbat",
+          "gloss": "the Lady (abbreviation of rabbat)",
+          "confidence": "SPECULATIVE"
+        },
+        {
+          "linear_a": "KA",
+          "reading": "kapp",
+          "gloss": "palm-measure, bowl (measure or commodity category)",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "DU",
+          "reading": "du",
+          "gloss": "that, of (relative pronoun)",
+          "confidence": "CONFIRMED"
+        },
+        {
+          "linear_a": "GRA",
+          "reading": null,
+          "gloss": "grain, cereal (dagān)",
+          "confidence": "PROBABLE"
+        },
+        {
+          "linear_a": "GRA",
+          "reading": null,
+          "gloss": "grain, cereal (dagān)",
+          "confidence": "PROBABLE"
+        },
+        {
+          "linear_a": "OLIV",
+          "reading": null,
+          "gloss": "olive (zayt)",
+          "confidence": "PROBABLE"
+        }
+      ],
+      "translation": "Ration (I), miscellaneous (KU), WI, the Lady (RA), palm-measure (KA), of (DU) […] grain, grain, olives.",
+      "confidence": "SPECULATIVE",
+      "notes": "Companion face of the Knossos ivory scepter ring (KN Zg 57a), preserving six unquantified single syllabograms before a surface break followed by commodity logograms (GRA, GRA, OLIV). Without numerals or word-dividers, the single-sign readings remain provisional. WI is held unread; on HT 102 it denotes a counted entry summed into the total, whereas its role here and on KH 37 remains open.",
+      "source": {
+        "di Mino": [
+          "I",
+          "KU",
+          "RA",
+          "KA",
+          "DU",
+          "GRA",
+          "OLIV"
+        ]
+      }
+    },
+    "THEZg5": {
+      "site": "Thera",
+      "support": "Ostracon",
+      "words": [
+        {
+          "linear_a": "MA",
+          "reading": "maru",
+          "gloss": "wool (abbreviation of MA-RU)",
+          "confidence": "SPECULATIVE"
+        },
+        {
+          "linear_a": "PU",
+          "reading": "puwat (abbr.)",
+          "gloss": "madder (Rubia tinctorum, red dye)",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "TE",
+          "reading": "terûmā",
+          "gloss": "contribution, offering (transaction marker)",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "ZO",
+          "reading": null,
+          "gloss": "unidentified",
+          "confidence": null,
+          "note": "Single-sign textile-type abbreviation on this Akrotiri ostracon (and KH 57 .2), parallel to Linear B TELA+ZO, whose underlying word remains unknown (Killen 2024, 724). No reading."
+        },
+        {
+          "linear_a": "TA",
+          "reading": "ṯa(ġ)ra",
+          "gloss": "wardens, work-group supervisors (abbreviation of TA-RA)",
+          "confidence": "CANDIDATE"
+        }
+      ],
+      "translation": "Wool (MA) 40, madder (PU) 5; contribution (TE) 7, ZO 9, wardens (TA) 4.",
+      "confidence": "SPECULATIVE",
+      "notes": "Akrotiri ostracon tallying five single signs before numerals (MA 40, PU 5 / TE 7, ZO 9, TA 4), widely interpreted as a textile-workshop record (Michailidou 1992–1993; Boulotis 1998; Burke 2010, 49). ZO is a textile-type abbreviation parallel to Linear B TELA+ZO, whose underlying term remains unidentified (Killen 2024, 724). While TE and TA carry standard administrative readings in the general lexicon, textile-name abbreviations remain an alternative in this context.",
+      "source": {
+        "di Mino": [
+          "MA",
+          "PU",
+          "TE",
+          "TA"
+        ],
+        "Michailidou 1992–1993": [
+          "THEZg5"
+        ]
+      }
+    },
+    "THEZb13": {
+      "site": "Thera",
+      "support": "Clay vessel",
+      "words": [
+        {
+          "linear_a": "QI",
+          "reading": null,
+          "gloss": "unidentified",
+          "confidence": null,
+          "note": "Doubtful AB 21 rim mark standing apart before VIN+TE 120; elsewhere AB 21 serves as the sheep logogram (*21). No reading."
+        },
+        {
+          "linear_a": "VIN+TE",
+          "reading": "wayn terûmā",
+          "gloss": "contribution/offering wine (VIN ligatured with TE)",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "KA-A-SI-[?]-[?]-TE",
+          "reading": null,
+          "gloss": "broken word",
+          "confidence": null,
+          "note": "Personal-name slot, heavily damaged (77-08-41-[[?-?-04]]): KA doubtful (Olivier reads the numeral 100), SI tentative, two signs lost in a clay distortion, and TE half-erased (Karnava & Nikolakopoulou, SMEA 47, 220–221). No reading."
+        }
+      ],
+      "translation": "QI (doubtful): contribution wine (VIN+TE) 120; KA-A-SI-[…]-TE.",
+      "confidence": "SPECULATIVE",
+      "notes": "Pithos from Akrotiri (trench 64A, south of Xeste 2; LC I). A doubtful AB 21 (QI) rim mark stands apart before VIN+TE 120; on Cretan tablets and roundels AB 21 functions as the sheep logogram (*21). Karnava and Nikolakopoulou (SMEA 47, 220–221) transcribe the damaged sequence as 77-08-41-[[?-?-04]], with KA doubtful (Olivier reads 100), SI tentative, two signs lost in a clay distortion, and TE half-erased.",
+      "source": {
+        "di Mino": [
+          "VIN+TE"
+        ],
+        "Karnava & Nikolakopoulou 2005": [
+          "THEZb13"
+        ]
+      }
+    },
+    "HT110b": {
+      "site": "Haghia Triada",
+      "support": "Tablet",
+      "words": [
+        {
+          "linear_a": "GRA",
+          "reading": null,
+          "gloss": "grain, cereal (dagān)",
+          "confidence": "PROBABLE"
+        },
+        {
+          "linear_a": "RO",
+          "reading": "rōš",
+          "gloss": "principal, primary grade (quality marker)",
+          "confidence": "PROBABLE"
+        },
+        {
+          "linear_a": "*648",
+          "reading": null,
+          "gloss": "unidentified",
+          "confidence": null,
+          "note": "Vessel ligature GORILA A 648 (footed cup 400VAS with a sign above the rim, read 400VAS+RI dotted or 400VAS+E; GORILA V 311, 318). No reading."
+        },
+        {
+          "linear_a": "MA",
+          "reading": "maru",
+          "gloss": "wool (abbreviation of MA-RU)",
+          "confidence": "SPECULATIVE"
+        },
+        {
+          "linear_a": "NI",
+          "reading": null,
+          "gloss": "figs (FIC)",
+          "confidence": "CONFIRMED"
+        },
+        {
+          "linear_a": "MA",
+          "reading": "maru",
+          "gloss": "wool (abbreviation of MA-RU)",
+          "confidence": "SPECULATIVE"
+        },
+        {
+          "linear_a": "*301",
+          "reading": "nawā",
+          "gloss": "abode, encampment (counted pastoral or shrine unit)",
+          "confidence": "PROBABLE"
+        }
+      ],
+      "translation": "Grain; principal-grade (RO) 20; vessel *648 3; 1; wool (MA) 5½; 2; figs 1½; 1; wool (MA) 2; encampment (*301) ¾.",
+      "confidence": "SPECULATIVE",
+      "notes": "Verso of HT 110a from Casa Room 7 (GORILA I 180–181). Three bare numerals (1, 2, 1) occupy separate lines between commodity entries without preserved sign headings. *648 is an unread vessel ligature (footed cup 400VAS with an added sign above the rim; GORILA V 311, 318).",
+      "source": {
+        "di Mino": [
+          "GRA",
+          "RO",
+          "MA",
+          "NI",
+          "*301"
+        ],
+        "GORILA": [
+          "HT110b"
+        ]
+      }
+    },
+    "HT58": {
+      "site": "Haghia Triada",
+      "support": "Tablet",
+      "words": [
+        {
+          "linear_a": "QE-TI-RA-DU",
+          "reading": null,
+          "gloss": "personal name (unread)",
+          "confidence": null,
+          "note": "Heading personal name; QE is dotted on both GORILA copies, and GORILA I 113 allows KẠ-TI-RA-DU as an alternative. No reading."
+        },
+        {
+          "linear_a": "VIR+[?]",
+          "reading": null,
+          "gloss": "men, a counted personnel class (VIR with an unnamed element)",
+          "confidence": "PROBABLE"
+        },
+        {
+          "linear_a": "OLE+U",
+          "reading": "ʿuṣār",
+          "gloss": "pressed oil",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "OLE+MI",
+          "reading": "mišḥā",
+          "gloss": "anointing oil",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "OLE+E",
+          "reading": "šamnu + E",
+          "gloss": "E-qualified olive oil (OLE ligatured with AB 38 E)",
+          "confidence": "SPECULATIVE"
+        },
+        {
+          "linear_a": "OLIV",
+          "reading": null,
+          "gloss": "olive (zayt)",
+          "confidence": "PROBABLE"
+        },
+        {
+          "linear_a": "U-KI",
+          "reading": null,
+          "gloss": "personal name (unread)",
+          "confidence": null,
+          "note": "Line .4 U-KỊ[ breaks after the dotted second sign with traces of two or three signs to the right; GORILA I 113 notes U-SỤ[ as less likely. Sole attestation. No reading."
+        }
+      ],
+      "translation": "QE-TI-RA-DU · men (VIR+[?]) […]: pressed oil (OLE+U) 19; anointing oil (OLE+MI) […]; E-qualified oil (OLE+E) 3; olives 41; U-KI[…] […].",
+      "confidence": "SPECULATIVE",
+      "notes": "Villa Magazine oil and olive tablet by HT Scribe 8 (GORILA I 112–113). The heading personal name QẸ-TI-RA-DU has its initial sign dotted on both copies, with KẠ-TI-RA-DU permitted as an alternative (GORILA I 113); it lacks secure onomastic parallels and remains unread. VIR+[?] and OLE+MI have no preserved numerals. On line .4, U-KỊ[ (less likely U-SỤ[) breaks after the second sign with traces of two or three further signs before the lower break.",
+      "source": {
+        "di Mino": [
+          "VIR+[?]",
+          "OLE+U",
+          "OLE+MI",
+          "OLE+E",
+          "OLIV"
+        ],
+        "GORILA": [
+          "HT58"
+        ]
+      }
+    },
+    "HT113": {
+      "site": "Haghia Triada",
+      "support": "Tablet",
+      "words": [
+        {
+          "linear_a": "RA-RI-DE",
+          "reading": null,
+          "gloss": "personal name (unread)",
+          "confidence": null,
+          "note": "Line .1 RA-RI-DE[ breaks after DE (GORILA I 185); sole attestation. No reading."
+        },
+        {
+          "linear_a": "WI-SA",
+          "reading": "Wisa",
+          "gloss": "Wisa (personal name)",
+          "confidence": "SPECULATIVE",
+          "note": "Recipient entry; compare Linear B wi-so (KN Ap 639.4) and wi-sa[ (PY Cn 328.12)."
+        },
+        {
+          "linear_a": "O",
+          "reading": null,
+          "gloss": "unidentified",
+          "confidence": null,
+          "note": "Quantified positively (2½) here and tied across eleven Khania roundels (CMS V 236; V Suppl. 1A 144, 163, 182) to the tripod-vessel bureau, ruling out Linear B o-pe-ro ('deficit', written KI-RO in Linear A). Lexical identity remains open. No reading."
+        }
+      ],
+      "translation": "RA-RI-DE[…]; Wisa · […] 30; O 2½ […].",
+      "confidence": "SPECULATIVE",
+      "notes": "Fragmentary tablet from Casa Room 7 (GORILA I 184–185). RA-RI-DE[ breaks after the third sign and is a sole attestation; WI-SA stands in a recipient slot (cf. Linear B wi-so, wi-sa[). The positive quantity O 2½—together with the Khania seal network linking all eleven standalone O roundels to tripod-vessel receipts (CMS V 236; V Suppl. 1A 144, 163, 182)—is incompatible with Linear B o-pe-ro ('deficit', filled by KI-RO in Linear A), indicating a delivered or measured commodity or container whose lexical reading remains open.",
+      "source": {
+        "di Mino": [
+          "WI-SA"
+        ],
+        "GORILA": [
+          "HT113"
+        ]
+      }
+    },
+    "HT39": {
+      "site": "Haghia Triada",
+      "support": "Tablet",
+      "words": [
+        {
+          "linear_a": "TA-I-AROM",
+          "reading": "Taḫe + AROM",
+          "gloss": "Taḫe (Hurrian personal name, 'Man'), with aromatics logogram (AROM)",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "KU-RE-JU",
+          "reading": "Kull-ēlu",
+          "gloss": "Kull-ēlu (personal name, 'El is all')",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "KU",
+          "reading": "kull",
+          "gloss": "all, totality; miscellaneous/general allocation",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "SA-MA-TI",
+          "reading": "Ṣamidi",
+          "gloss": "Ṣamidi (personal name, 'Harnessed')",
+          "confidence": "SPECULATIVE"
+        },
+        {
+          "linear_a": "KU-RE",
+          "reading": null,
+          "gloss": "personal name (unread)",
+          "confidence": null,
+          "note": "Line .3 KU-RẸ[ breaks after a dotted RE with no numeral preserved (GORILA I 75); may be the start of a longer name such as KU-RE-JU on line .2. No reading."
+        },
+        {
+          "linear_a": "KU-RO",
+          "reading": "kull",
+          "gloss": "total, sum",
+          "confidence": "CONFIRMED"
+        },
+        {
+          "linear_a": "*407+A",
+          "reading": null,
+          "gloss": "broad shallow two-handled boiling-pan/basin (*407VAS) with A above rim",
+          "confidence": "SPECULATIVE",
+          "note": "Predecessor of Linear B *200VAS (pi-je-ra₃) with AB 08 A above the rim."
+        },
+        {
+          "linear_a": "KU+[ ]",
+          "reading": null,
+          "gloss": "broken word",
+          "confidence": null,
+          "note": "Damaged ligature before numeral 2."
+        },
+        {
+          "linear_a": "DU+[ ]",
+          "reading": null,
+          "gloss": "broken word",
+          "confidence": null,
+          "note": "Damaged ligature at the lower break."
+        }
+      ],
+      "translation": "Taḫe, aromatics (AROM) 10; Kull-ēlu 8; miscellaneous (KU) […]; Ṣamidi 10; KU-RE[…] […]. Total: boiling-pan/basin (*407+A) 100; KU+[…] 2; DU+[…] […].",
+      "confidence": "SPECULATIVE",
+      "notes": "Villa Magazine tablet by HT Scribe 12 (GORILA I 74–75). The preserved entries before KU-RO sum to 28 (10 + 8 + 10) against the 100 recorded after KU-RO *407+A, leaving 72 unaccounted for across the missing numerals after KU and broken KU-RẸ[ (or indicating a lost numeral after KU-RO before a separate vessel entry). KU-RẸ[ breaks after a dotted RE and may belong to a longer name such as KU-RE-JU on line .2. *407+A depicts the broad shallow two-handled boiling-pan or basin (*407VAS, predecessor of Linear B *200VAS pi-je-ra₃) with A above the rim. The final two ligatures (KU+[ ], DU+[ ]) are damaged before the lower break.",
+      "source": {
+        "di Mino": [
+          "TA-I",
+          "KU-RE-JU",
+          "KU",
+          "SA-MA-TI",
+          "KU-RO",
+          "*407+A"
+        ],
+        "GORILA": [
+          "HT39"
+        ]
+      }
+    },
+    "HT107": {
+      "site": "Haghia Triada",
+      "support": "Tablet",
+      "words": [
+        {
+          "linear_a": "TE",
+          "reading": "terûmā",
+          "gloss": "contribution, offering (transaction marker)",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "*332",
+          "reading": null,
+          "gloss": "unidentified",
+          "confidence": null,
+          "note": "Intact cross-site sign (slanting stem with two short strokes at upper left; GORILA I 175), also attested at Akrotiri (SE-*332 2). No reading."
+        }
+      ],
+      "translation": "[…] 3 […] contribution (TE) 86; *332 7.",
+      "confidence": "SPECULATIVE",
+      "notes": "Fragmentary tablet from Casa Room 7 (GORILA I 174–175). Upper lines are lost except for a lone numeral 3. On the final intact line, TE stands without a word-divider before 86 and is followed by *332 7. The cross-site sign *332 (also attested at Akrotiri in SE-*332 2) remains unread.",
+      "source": {
+        "di Mino": [
+          "TE"
+        ],
+        "GORILA": [
+          "HT107"
+        ]
+      }
+    },
+    "HTZf168": {
+      "site": "Haghia Triada",
+      "support": "Metal object",
+      "words": [
+        {
+          "linear_a": "NE",
+          "reading": null,
+          "gloss": "unidentified",
+          "confidence": null,
+          "note": "Sole remaining attestation of standalone NE after the two dotted signs on HT Zd 156 (GORILA IV 133) were reclassified as *319 (Schrijver 2014, 14; Corazza et al. 2021, 3). No reading."
+        },
+        {
+          "linear_a": "DA",
+          "reading": "damʿu",
+          "gloss": "the sanctuary's share (short form of DA-ME)",
+          "confidence": "SPECULATIVE",
+          "note": "Isolated without numerals on a metal object; administrative reading provisional here."
+        }
+      ],
+      "translation": "NE / sanctuary's share (DA).",
+      "confidence": "SPECULATIVE",
+      "notes": "Isolated two-sign mark (NE / DA) on a metal object from Villa Room 7 (GORILA IV). NE remains unread—it is the sole surviving attestation of standalone NE after the two dotted tokens on HT Zd 156 (GORILA IV 133) were reclassified as *319 (Schrijver 2014, 14; Corazza et al. 2021, 3). Without numerals or accounting context, the administrative reading of DA (damʿu) is provisional.",
+      "source": {
+        "di Mino": [
+          "DA"
+        ],
+        "GORILA": [
+          "HTZf168"
+        ]
+      }
+    },
+    "ZA18a": {
+      "site": "Zakros",
+      "support": "Tablet",
+      "words": [
+        {
+          "linear_a": "DA-RE-KU[",
+          "reading": null,
+          "gloss": "broken word",
+          "confidence": null,
+          "note": "Personal-name slot, broken after KU with traces before the word-divider (GORILA III 191). No reading."
+        },
+        {
+          "linear_a": "KU-*321",
+          "reading": null,
+          "gloss": "unread",
+          "confidence": null,
+          "note": "Undotted between two dividers (GORILA III 191); the hoop-sistrum sign *321 is exclusively word-final across its five corpus attestations and has no resolved phonetic value. No reading."
+        },
+        {
+          "linear_a": "GRA+PA",
+          "reading": "parīsu",
+          "gloss": "parīsu grain measure (half-gur)",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "GRA",
+          "reading": null,
+          "gloss": "grain, cereal (dagān)",
+          "confidence": "PROBABLE"
+        },
+        {
+          "linear_a": "OLE+KI",
+          "reading": "kīnu",
+          "gloss": "genuine, standard-grade oil",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "OLIV",
+          "reading": null,
+          "gloss": "olive (zayt)",
+          "confidence": "PROBABLE"
+        }
+      ],
+      "translation": "DA-RE-KU[…] · KU-*321 · parīsu-measure grain (GRA+PA) 2 (double mina); grain 2 (double mina); standard-grade oil (OLE+KI) […]; olives ¼ […].",
+      "confidence": "SPECULATIVE",
+      "notes": "Zakros agricultural ledger by ZA Scribe 1 (GORILA III 190–191). Line .1 opens with broken DA-RE-KU[ (with traces before the divider) followed by intact KU-*321 between two dividers; the hoop-sistrum sign *321 occurs exclusively in word-final position (five attestations) and remains unread. Both grain entries (GRA+PA 2 and GRA 2) carry the double-mina (ZZ) weight notation. The numeral after OLE+KI is lost, and the tablet breaks below OLIV ¼.",
+      "source": {
+        "di Mino": [
+          "GRA+PA",
+          "GRA",
+          "OLE+KI",
+          "OLIV"
+        ],
+        "GORILA": [
+          "ZA18a"
+        ]
+      }
+    },
+    "ZA1a": {
+      "site": "Zakros",
+      "support": "Tablet",
+      "words": [
+        {
+          "linear_a": "*516",
+          "reading": "šipru",
+          "gloss": "account, register (transaction logogram)",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "KI-RE-ZA",
+          "reading": null,
+          "gloss": "unread",
+          "confidence": null,
+          "note": "All three signs dotted on both copies (KỊ-RẸ-ZẠ, GORILA I 333); sole attestation. Davis (2026b, 158–159) compares KI-RE-TA₂ (HT 85b, HT 129, also before NI), calling the support weak on so damaged a surface. No reading."
+        },
+        {
+          "linear_a": "NI",
+          "reading": null,
+          "gloss": "figs (FIC)",
+          "confidence": "CONFIRMED",
+          "note": "Dotted (NỊ) in GORILA I 333."
+        },
+        {
+          "linear_a": "ZA",
+          "reading": null,
+          "gloss": "unidentified",
+          "confidence": null,
+          "note": "Dotted (ZẠ) before numeral 5, with vacant lines below (GORILA I 333); Zakros uses standard OLIV for olives elsewhere (ZA 6a, ZA 11a, ZA 18a). No reading."
+        }
+      ],
+      "translation": "Register (*516) · KI-RE-ZA · figs 42½; ZA 5 […].",
+      "confidence": "SPECULATIVE",
+      "notes": "Heavily damaged tablet from Hogarth's House A at Zakros (GORILA I 332–333): KỊ-RẸ-ZẠ, NỊ, and ZẠ are all dotted in GORILA. KI-RE-ZA is a sole attestation and remains unread; Davis (2026b, 158–159) cautiously compares KI-RE-TA₂ (HT 85b, HT 129, likewise followed by NI) while noting the severe surface wear. Standalone ZẠ 5 is also unread (Zakros writes standard OLIV on ZA 6a, ZA 11a, and ZA 18a), with vacant lines below before the break.",
+      "source": {
+        "di Mino": [
+          "*516",
+          "NI"
+        ],
+        "GORILA": [
+          "ZA1a"
+        ]
+      }
+    },
+    "PH28b": {
+      "site": "Phaistos",
+      "support": "Tablet",
+      "words": [
+        {
+          "linear_a": "*304",
+          "reading": "pidru",
+          "gloss": "fat, tallow (oil/fat-register commodity)",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "*811",
+          "reading": null,
+          "gloss": "unidentified",
+          "confidence": null,
+          "note": "Dry-clay non-script graffito in double brackets, dotted (GORILA I 315: 'graffito peut-être inscrit lorsque l'argile était sèche?'); omitted by Younger."
+        }
+      ],
+      "translation": "[…] 102, 2; fat/tallow (*304) 6; […] 6, *811 (graffito).",
+      "confidence": "SPECULATIVE",
+      "notes": "Verso of PH 28a (MM IIB; GORILA I 314–315). Upper lines are lost, leaving numerals 102 and 2 before *304 6 and a dotted ]6 on line .3. The final mark recorded as *811 stands in double brackets with dotting and is flagged by the GORILA editors as a dry-clay non-script graffito; Younger omits it from the text.",
+      "source": {
+        "di Mino": [
+          "*304"
+        ],
+        "GORILA": [
+          "PH28b"
+        ]
+      }
+    },
+    "PK3": {
+      "site": "Palaikastro",
+      "support": "4-sided bar",
+      "words": [
+        {
+          "linear_a": "]-QE",
+          "reading": null,
+          "gloss": "broken word",
+          "confidence": null,
+          "note": "Broken at the left edge before numeral 3."
+        },
+        {
+          "linear_a": "JA",
+          "reading": null,
+          "gloss": "unidentified",
+          "confidence": null,
+          "note": "Single sign before numeral 20 on a bar whose script attribution is debated; also isolated on unprovenanced metal object CR Zf 5. No reading."
+        },
+        {
+          "linear_a": "DA-RE",
+          "reading": "dār",
+          "gloss": "estate, household (administrative unit)",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "TI",
+          "reading": "tiʾin",
+          "gloss": "figs (abbreviation of tiʾin)",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "KU",
+          "reading": "kull",
+          "gloss": "all, totality; miscellaneous/general allocation",
+          "confidence": "CANDIDATE"
+        }
+      ],
+      "translation": "[…]-QE 3; JA 20; 31; estate (DA-RE) 72; figs (TI) 2; miscellaneous (KU) 3; 3.",
+      "confidence": "SPECULATIVE",
+      "notes": "Four-sided clay bar from Palaikastro (MM III–LM I; GORILA III 106–107) whose script attribution (Cretan Hieroglyphic vs. Linear A) is debated; the four-sided bar format is characteristic of Cretan Hieroglyphic accounting. Under a Linear A reading, DA-RE 72, TI 2, and KU 3 match standard administrative terms, while ]-QE 3 is broken at the left and JA 20 remains unread.",
+      "source": {
+        "di Mino": [
+          "DA-RE",
+          "TI",
+          "KU"
+        ],
+        "GORILA": [
+          "PK3"
+        ]
+      }
     }
   }
 }

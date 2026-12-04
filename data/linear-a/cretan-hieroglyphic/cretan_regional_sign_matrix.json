@@ -1,0 +1,7031 @@
+{
+  "schema_version": "1.0.0",
+  "dataset": "cretan_regional_sign_matrix",
+  "title": "Unified Cretan Regional Sign Matrix (Cretan Hieroglyphic <-> Linear A)",
+  "generated_at": "2026-12-05T23:19:58Z",
+  "license": "CC BY 4.0",
+  "policy": {
+    "merge_into_linear_a": false,
+    "promotion_allowed": false,
+    "zero_redundancy_design": "References canonical IDs in sign-registry.json, sign_values.json, cretan_hieroglyphic_signs.json, and cretan_hieroglyphic_ch_la_correspondences.json without duplicating glyphs, descriptions, or notes."
+  },
+  "methodology": {
+    "regional_matrix_and_classes": "Melchert (2027, Table 2.4, pp. 97-101) in Di Giovine et al. (eds., Brill ALAC 14): cross-regional local-repertoire matrix separating pan-regional anchors (shaded), local graphic adaptations (!), divergent regional/graphic-phonetic splits (!!), and site/media-restricted signs without positing a single monolithic 'Uralphabet'.",
+    "synchronic_ductus_and_media": "Marazzi (2027, §2.3 & Plate 3.VIII, pp. 133-138, 145-147) in Di Giovine et al. (eds., Brill ALAC 14): multi-media stratigraphy distinguishing synchronic iconic/linear coexistence across seals, clay archives, ritual stone/metal, and ceramic/extemporaneous supports."
+  },
+  "columns": {
+    "CH_KN": {
+      "script": "CH",
+      "label": "Knossos (CH)",
+      "documents": 103
+    },
+    "CH_MA_MU": {
+      "script": "CH",
+      "label": "Malia Quartier Mu (CH)",
+      "documents": 31
+    },
+    "CH_MA_PAL": {
+      "script": "CH",
+      "label": "Malia Palace & Town (CH)",
+      "documents": 78
+    },
+    "CH_PE": {
+      "script": "CH",
+      "label": "Petras (CH)",
+      "documents": 43
+    },
+    "CH_OTHER": {
+      "script": "CH",
+      "label": "Other Crete & Seals (CH)",
+      "documents": 140
+    },
+    "LA_EARLY": {
+      "script": "LA",
+      "label": "Phaistos/Malia/Petras/Knossos/Arkhanes (LA)",
+      "documents": 168
+    },
+    "LA_HT": {
+      "script": "LA",
+      "label": "Haghia Triada (LA)",
+      "documents": 1111
+    },
+    "LA_KH": {
+      "script": "LA",
+      "label": "Khania (LA)",
+      "documents": 226
+    },
+    "LA_ZA_EAST": {
+      "script": "LA",
+      "label": "Zakros & East Crete Admin (LA)",
+      "documents": 118
+    },
+    "LA_PEAK_AEG": {
+      "script": "LA",
+      "label": "Peak Sanctuaries & Aegean (LA)",
+      "documents": 96
+    }
+  },
+  "summary": {
+    "total_rows": 105,
+    "la_linked_or_la_rows": 86,
+    "ch_only_rows": 19,
+    "rows_with_both_ch_and_la": 43,
+    "melchert_classes": {
+      "regional_split": 32,
+      "pan_cretan_anchor": 11,
+      "local_adaptation": 23,
+      "restricted": 39
+    },
+    "marazzi_ductus": {
+      "synchronic_coexistence": 37,
+      "linearised_continuation": 6,
+      "la_emergent": 43,
+      "seal_hypergraphic_only": 3,
+      "ch_archival_only": 16
+    },
+    "distinct_signs_per_column": {
+      "CH_KN": 59,
+      "CH_MA_MU": 37,
+      "CH_MA_PAL": 54,
+      "CH_PE": 36,
+      "CH_OTHER": 55,
+      "LA_EARLY": 64,
+      "LA_HT": 72,
+      "LA_KH": 62,
+      "LA_ZA_EAST": 66,
+      "LA_PEAK_AEG": 56
+    },
+    "tokens_per_column": {
+      "CH_KN": 668,
+      "CH_MA_MU": 113,
+      "CH_MA_PAL": 405,
+      "CH_PE": 114,
+      "CH_OTHER": 852,
+      "LA_EARLY": 671,
+      "LA_HT": 3164,
+      "LA_KH": 457,
+      "LA_ZA_EAST": 778,
+      "LA_PEAK_AEG": 568
+    }
+  },
+  "rows": [
+    {
+      "row_id": "AB01",
+      "role": "syllabogram",
+      "la_sign_id": "AB01",
+      "la_label": "DA",
+      "ch_sign_ids": [
+        "CH_027",
+        "CH_043",
+        "CH_057"
+      ],
+      "correspondence_ids": [
+        "CH_027_AB01",
+        "CH_043_AB01"
+      ],
+      "active_ch_values": [
+        {
+          "ch_sign": "CH_027",
+          "value": "da",
+          "tier": "SPECULATIVE"
+        },
+        {
+          "ch_sign": "CH_043",
+          "value": "da",
+          "tier": "SPECULATIVE"
+        },
+        {
+          "ch_sign": "CH_057",
+          "value": "da",
+          "tier": "SPECULATIVE"
+        }
+      ],
+      "fmv_2022_dev_types": [
+        "b",
+        "c",
+        "e"
+      ],
+      "melchert_class": "regional_split",
+      "melchert_marker": "!!",
+      "marazzi_ductus": "synchronic_coexistence",
+      "graphic_phonetic_split": true,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 56,
+        "la_tokens": 143,
+        "ch_corpora": 5,
+        "la_corpora": 5
+      },
+      "regional_tokens": {
+        "CH_KN": 19,
+        "CH_MA_MU": 2,
+        "CH_MA_PAL": 14,
+        "CH_PE": 3,
+        "CH_OTHER": 18,
+        "LA_EARLY": 17,
+        "LA_HT": 78,
+        "LA_KH": 10,
+        "LA_ZA_EAST": 26,
+        "LA_PEAK_AEG": 12
+      },
+      "regional_docs": {
+        "CH_KN": 14,
+        "CH_MA_MU": 2,
+        "CH_MA_PAL": 13,
+        "CH_PE": 3,
+        "CH_OTHER": 15,
+        "LA_EARLY": 15,
+        "LA_HT": 53,
+        "LA_KH": 9,
+        "LA_ZA_EAST": 21,
+        "LA_PEAK_AEG": 10
+      },
+      "media_tokens": {
+        "ch_clay": 29,
+        "ch_seal": 20,
+        "ch_ceramic_stone": 4,
+        "la_admin_clay": 110,
+        "la_ritual_stone_metal": 26,
+        "la_ceramic_extemp": 5
+      },
+      "concentration": {
+        "ch_hhi": 0.2851,
+        "la_hhi": 0.3566,
+        "ch_clay_share": 0.518,
+        "la_ritual_share": 0.182
+      }
+    },
+    {
+      "row_id": "AB02",
+      "role": "syllabogram",
+      "la_sign_id": "AB02",
+      "la_label": "RO",
+      "ch_sign_ids": [
+        "CH_070"
+      ],
+      "correspondence_ids": [
+        "CH_070_AB02"
+      ],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "regional_split",
+      "melchert_marker": "!!",
+      "marazzi_ductus": "synchronic_coexistence",
+      "graphic_phonetic_split": true,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 76,
+        "la_tokens": 200,
+        "ch_corpora": 5,
+        "la_corpora": 5
+      },
+      "regional_tokens": {
+        "CH_KN": 27,
+        "CH_MA_MU": 5,
+        "CH_MA_PAL": 23,
+        "CH_PE": 6,
+        "CH_OTHER": 15,
+        "LA_EARLY": 9,
+        "LA_HT": 169,
+        "LA_KH": 9,
+        "LA_ZA_EAST": 11,
+        "LA_PEAK_AEG": 2
+      },
+      "regional_docs": {
+        "CH_KN": 19,
+        "CH_MA_MU": 5,
+        "CH_MA_PAL": 17,
+        "CH_PE": 6,
+        "CH_OTHER": 13,
+        "LA_EARLY": 8,
+        "LA_HT": 148,
+        "LA_KH": 8,
+        "LA_ZA_EAST": 11,
+        "LA_PEAK_AEG": 2
+      },
+      "media_tokens": {
+        "ch_clay": 46,
+        "ch_seal": 21,
+        "ch_ceramic_stone": 4,
+        "la_admin_clay": 191,
+        "la_ritual_stone_metal": 5,
+        "la_ceramic_extemp": 3
+      },
+      "concentration": {
+        "ch_hhi": 0.2673,
+        "la_hhi": 0.7212,
+        "ch_clay_share": 0.605,
+        "la_ritual_share": 0.025
+      }
+    },
+    {
+      "row_id": "AB03",
+      "role": "syllabogram",
+      "la_sign_id": "AB03",
+      "la_label": "PA",
+      "ch_sign_ids": [
+        "CH_072"
+      ],
+      "correspondence_ids": [],
+      "active_ch_values": [
+        {
+          "ch_sign": "CH_072",
+          "value": "pa",
+          "tier": "SPECULATIVE"
+        }
+      ],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "pan_cretan_anchor",
+      "melchert_marker": "shaded",
+      "marazzi_ductus": "linearised_continuation",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 9,
+        "la_tokens": 135,
+        "ch_corpora": 4,
+        "la_corpora": 5
+      },
+      "regional_tokens": {
+        "CH_KN": 6,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 1,
+        "CH_PE": 1,
+        "CH_OTHER": 1,
+        "LA_EARLY": 16,
+        "LA_HT": 73,
+        "LA_KH": 13,
+        "LA_ZA_EAST": 26,
+        "LA_PEAK_AEG": 7
+      },
+      "regional_docs": {
+        "CH_KN": 5,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 1,
+        "CH_PE": 1,
+        "CH_OTHER": 1,
+        "LA_EARLY": 12,
+        "LA_HT": 57,
+        "LA_KH": 11,
+        "LA_ZA_EAST": 19,
+        "LA_PEAK_AEG": 5
+      },
+      "media_tokens": {
+        "ch_clay": 7,
+        "ch_seal": 0,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 123,
+        "la_ritual_stone_metal": 8,
+        "la_ceramic_extemp": 3
+      },
+      "concentration": {
+        "ch_hhi": 0.4815,
+        "la_hhi": 0.3555,
+        "ch_clay_share": 0.778,
+        "la_ritual_share": 0.059
+      }
+    },
+    {
+      "row_id": "AB04",
+      "role": "syllabogram",
+      "la_sign_id": "AB04",
+      "la_label": "TE",
+      "ch_sign_ids": [
+        "CH_025",
+        "CH_029"
+      ],
+      "correspondence_ids": [
+        "CH_025_AB04"
+      ],
+      "active_ch_values": [
+        {
+          "ch_sign": "CH_025",
+          "value": "te",
+          "tier": "SPECULATIVE"
+        },
+        {
+          "ch_sign": "CH_029",
+          "value": "te",
+          "tier": "SPECULATIVE"
+        }
+      ],
+      "fmv_2022_dev_types": [
+        "a",
+        "e"
+      ],
+      "melchert_class": "regional_split",
+      "melchert_marker": "!!",
+      "marazzi_ductus": "synchronic_coexistence",
+      "graphic_phonetic_split": true,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 39,
+        "la_tokens": 158,
+        "ch_corpora": 5,
+        "la_corpora": 5
+      },
+      "regional_tokens": {
+        "CH_KN": 15,
+        "CH_MA_MU": 2,
+        "CH_MA_PAL": 7,
+        "CH_PE": 3,
+        "CH_OTHER": 12,
+        "LA_EARLY": 24,
+        "LA_HT": 75,
+        "LA_KH": 4,
+        "LA_ZA_EAST": 26,
+        "LA_PEAK_AEG": 29
+      },
+      "regional_docs": {
+        "CH_KN": 13,
+        "CH_MA_MU": 2,
+        "CH_MA_PAL": 6,
+        "CH_PE": 2,
+        "CH_OTHER": 9,
+        "LA_EARLY": 22,
+        "LA_HT": 69,
+        "LA_KH": 3,
+        "LA_ZA_EAST": 19,
+        "LA_PEAK_AEG": 22
+      },
+      "media_tokens": {
+        "ch_clay": 18,
+        "ch_seal": 11,
+        "ch_ceramic_stone": 6,
+        "la_admin_clay": 113,
+        "la_ritual_stone_metal": 25,
+        "la_ceramic_extemp": 14
+      },
+      "concentration": {
+        "ch_hhi": 0.2834,
+        "la_hhi": 0.3098,
+        "ch_clay_share": 0.462,
+        "la_ritual_share": 0.158
+      }
+    },
+    {
+      "row_id": "AB05",
+      "role": "syllabogram",
+      "la_sign_id": "AB05",
+      "la_label": "TO",
+      "ch_sign_ids": [],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "local_adaptation",
+      "melchert_marker": "!",
+      "marazzi_ductus": "la_emergent",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 0,
+        "la_tokens": 16,
+        "ch_corpora": 0,
+        "la_corpora": 5
+      },
+      "regional_tokens": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 4,
+        "LA_HT": 5,
+        "LA_KH": 2,
+        "LA_ZA_EAST": 3,
+        "LA_PEAK_AEG": 2
+      },
+      "regional_docs": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 3,
+        "LA_HT": 5,
+        "LA_KH": 1,
+        "LA_ZA_EAST": 3,
+        "LA_PEAK_AEG": 2
+      },
+      "media_tokens": {
+        "ch_clay": 0,
+        "ch_seal": 0,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 12,
+        "la_ritual_stone_metal": 3,
+        "la_ceramic_extemp": 0
+      },
+      "concentration": {
+        "ch_hhi": null,
+        "la_hhi": 0.2266,
+        "ch_clay_share": null,
+        "la_ritual_share": 0.188
+      }
+    },
+    {
+      "row_id": "AB06",
+      "role": "syllabogram",
+      "la_sign_id": "AB06",
+      "la_label": "NA",
+      "ch_sign_ids": [
+        "CH_062",
+        "CH_070"
+      ],
+      "correspondence_ids": [
+        "CH_062_AB06"
+      ],
+      "active_ch_values": [
+        {
+          "ch_sign": "CH_070",
+          "value": "na",
+          "tier": "SPECULATIVE"
+        }
+      ],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "regional_split",
+      "melchert_marker": "!!",
+      "marazzi_ductus": "synchronic_coexistence",
+      "graphic_phonetic_split": true,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": {
+        "column": "LA_PEAK_AEG",
+        "tokens": 43,
+        "share": 0.279,
+        "ratio_to_baseline": 3.11
+      },
+      "totals": {
+        "ch_tokens": 90,
+        "la_tokens": 154,
+        "ch_corpora": 5,
+        "la_corpora": 5
+      },
+      "regional_tokens": {
+        "CH_KN": 29,
+        "CH_MA_MU": 8,
+        "CH_MA_PAL": 26,
+        "CH_PE": 7,
+        "CH_OTHER": 20,
+        "LA_EARLY": 25,
+        "LA_HT": 61,
+        "LA_KH": 12,
+        "LA_ZA_EAST": 13,
+        "LA_PEAK_AEG": 43
+      },
+      "regional_docs": {
+        "CH_KN": 21,
+        "CH_MA_MU": 8,
+        "CH_MA_PAL": 19,
+        "CH_PE": 6,
+        "CH_OTHER": 18,
+        "LA_EARLY": 23,
+        "LA_HT": 48,
+        "LA_KH": 11,
+        "LA_ZA_EAST": 9,
+        "LA_PEAK_AEG": 22
+      },
+      "media_tokens": {
+        "ch_clay": 52,
+        "ch_seal": 27,
+        "ch_ceramic_stone": 5,
+        "la_admin_clay": 95,
+        "la_ritual_stone_metal": 37,
+        "la_ceramic_extemp": 11
+      },
+      "concentration": {
+        "ch_hhi": 0.2506,
+        "la_hhi": 0.2744,
+        "ch_clay_share": 0.578,
+        "la_ritual_share": 0.24
+      }
+    },
+    {
+      "row_id": "AB07",
+      "role": "syllabogram",
+      "la_sign_id": "AB07",
+      "la_label": "DI",
+      "ch_sign_ids": [
+        "CH_039"
+      ],
+      "correspondence_ids": [],
+      "active_ch_values": [
+        {
+          "ch_sign": "CH_039",
+          "value": "di",
+          "tier": "SPECULATIVE"
+        }
+      ],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "pan_cretan_anchor",
+      "melchert_marker": "shaded",
+      "marazzi_ductus": "synchronic_coexistence",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 11,
+        "la_tokens": 123,
+        "ch_corpora": 4,
+        "la_corpora": 5
+      },
+      "regional_tokens": {
+        "CH_KN": 3,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 1,
+        "CH_PE": 4,
+        "CH_OTHER": 3,
+        "LA_EARLY": 14,
+        "LA_HT": 85,
+        "LA_KH": 3,
+        "LA_ZA_EAST": 12,
+        "LA_PEAK_AEG": 9
+      },
+      "regional_docs": {
+        "CH_KN": 3,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 1,
+        "CH_PE": 3,
+        "CH_OTHER": 3,
+        "LA_EARLY": 12,
+        "LA_HT": 61,
+        "LA_KH": 3,
+        "LA_ZA_EAST": 9,
+        "LA_PEAK_AEG": 9
+      },
+      "media_tokens": {
+        "ch_clay": 3,
+        "ch_seal": 4,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 103,
+        "la_ritual_stone_metal": 12,
+        "la_ceramic_extemp": 8
+      },
+      "concentration": {
+        "ch_hhi": 0.2893,
+        "la_hhi": 0.506,
+        "ch_clay_share": 0.273,
+        "la_ritual_share": 0.098
+      }
+    },
+    {
+      "row_id": "AB08",
+      "role": "syllabogram",
+      "la_sign_id": "AB08",
+      "la_label": "A",
+      "ch_sign_ids": [
+        "CH_042"
+      ],
+      "correspondence_ids": [
+        "CH_042_AB08"
+      ],
+      "active_ch_values": [
+        {
+          "ch_sign": "CH_042",
+          "value": "a",
+          "tier": "PROBABLE"
+        }
+      ],
+      "fmv_2022_dev_types": [
+        "b",
+        "e"
+      ],
+      "melchert_class": "pan_cretan_anchor",
+      "melchert_marker": "shaded",
+      "marazzi_ductus": "synchronic_coexistence",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 82,
+        "la_tokens": 208,
+        "ch_corpora": 5,
+        "la_corpora": 5
+      },
+      "regional_tokens": {
+        "CH_KN": 31,
+        "CH_MA_MU": 7,
+        "CH_MA_PAL": 12,
+        "CH_PE": 7,
+        "CH_OTHER": 25,
+        "LA_EARLY": 49,
+        "LA_HT": 55,
+        "LA_KH": 28,
+        "LA_ZA_EAST": 42,
+        "LA_PEAK_AEG": 34
+      },
+      "regional_docs": {
+        "CH_KN": 26,
+        "CH_MA_MU": 5,
+        "CH_MA_PAL": 9,
+        "CH_PE": 5,
+        "CH_OTHER": 25,
+        "LA_EARLY": 34,
+        "LA_HT": 48,
+        "LA_KH": 22,
+        "LA_ZA_EAST": 27,
+        "LA_PEAK_AEG": 25
+      },
+      "media_tokens": {
+        "ch_clay": 48,
+        "ch_seal": 23,
+        "ch_ceramic_stone": 3,
+        "la_admin_clay": 137,
+        "la_ritual_stone_metal": 35,
+        "la_ceramic_extemp": 29
+      },
+      "concentration": {
+        "ch_hhi": 0.2719,
+        "la_hhi": 0.211,
+        "ch_clay_share": 0.585,
+        "la_ritual_share": 0.168
+      }
+    },
+    {
+      "row_id": "AB09",
+      "role": "syllabogram",
+      "la_sign_id": "AB09",
+      "la_label": "SE",
+      "ch_sign_ids": [
+        "CH_007"
+      ],
+      "correspondence_ids": [
+        "CH_007_AB09"
+      ],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [
+        "a",
+        "c",
+        "e"
+      ],
+      "melchert_class": "regional_split",
+      "melchert_marker": "!!",
+      "marazzi_ductus": "synchronic_coexistence",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": {
+        "column": "LA_ZA_EAST",
+        "tokens": 23,
+        "share": 0.303,
+        "ratio_to_baseline": 2.29
+      },
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 9,
+        "la_tokens": 76,
+        "ch_corpora": 4,
+        "la_corpora": 5
+      },
+      "regional_tokens": {
+        "CH_KN": 2,
+        "CH_MA_MU": 1,
+        "CH_MA_PAL": 3,
+        "CH_PE": 0,
+        "CH_OTHER": 3,
+        "LA_EARLY": 8,
+        "LA_HT": 31,
+        "LA_KH": 7,
+        "LA_ZA_EAST": 23,
+        "LA_PEAK_AEG": 7
+      },
+      "regional_docs": {
+        "CH_KN": 2,
+        "CH_MA_MU": 1,
+        "CH_MA_PAL": 3,
+        "CH_PE": 0,
+        "CH_OTHER": 3,
+        "LA_EARLY": 7,
+        "LA_HT": 26,
+        "LA_KH": 7,
+        "LA_ZA_EAST": 18,
+        "LA_PEAK_AEG": 7
+      },
+      "media_tokens": {
+        "ch_clay": 6,
+        "ch_seal": 3,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 58,
+        "la_ritual_stone_metal": 8,
+        "la_ceramic_extemp": 8
+      },
+      "concentration": {
+        "ch_hhi": 0.284,
+        "la_hhi": 0.286,
+        "ch_clay_share": 0.667,
+        "la_ritual_share": 0.105
+      }
+    },
+    {
+      "row_id": "AB10",
+      "role": "syllabogram",
+      "la_sign_id": "AB10",
+      "la_label": "U",
+      "ch_sign_ids": [
+        "CH_012"
+      ],
+      "correspondence_ids": [],
+      "active_ch_values": [
+        {
+          "ch_sign": "CH_012",
+          "value": "u",
+          "tier": "SPECULATIVE"
+        }
+      ],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "local_adaptation",
+      "melchert_marker": "!",
+      "marazzi_ductus": "synchronic_coexistence",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 5,
+        "la_tokens": 90,
+        "ch_corpora": 2,
+        "la_corpora": 5
+      },
+      "regional_tokens": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 4,
+        "CH_PE": 0,
+        "CH_OTHER": 1,
+        "LA_EARLY": 8,
+        "LA_HT": 53,
+        "LA_KH": 4,
+        "LA_ZA_EAST": 9,
+        "LA_PEAK_AEG": 16
+      },
+      "regional_docs": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 4,
+        "CH_PE": 0,
+        "CH_OTHER": 1,
+        "LA_EARLY": 7,
+        "LA_HT": 37,
+        "LA_KH": 4,
+        "LA_ZA_EAST": 6,
+        "LA_PEAK_AEG": 15
+      },
+      "media_tokens": {
+        "ch_clay": 2,
+        "ch_seal": 3,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 69,
+        "la_ritual_stone_metal": 16,
+        "la_ceramic_extemp": 3
+      },
+      "concentration": {
+        "ch_hhi": 0.68,
+        "la_hhi": 0.3983,
+        "ch_clay_share": 0.4,
+        "la_ritual_share": 0.178
+      }
+    },
+    {
+      "row_id": "AB11",
+      "role": "syllabogram",
+      "la_sign_id": "AB11",
+      "la_label": "PO",
+      "ch_sign_ids": [],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "restricted",
+      "melchert_marker": "site",
+      "marazzi_ductus": "la_emergent",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 0,
+        "la_tokens": 8,
+        "ch_corpora": 0,
+        "la_corpora": 5
+      },
+      "regional_tokens": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 1,
+        "LA_HT": 4,
+        "LA_KH": 1,
+        "LA_ZA_EAST": 1,
+        "LA_PEAK_AEG": 1
+      },
+      "regional_docs": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 1,
+        "LA_HT": 4,
+        "LA_KH": 1,
+        "LA_ZA_EAST": 1,
+        "LA_PEAK_AEG": 1
+      },
+      "media_tokens": {
+        "ch_clay": 0,
+        "ch_seal": 0,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 6,
+        "la_ritual_stone_metal": 0,
+        "la_ceramic_extemp": 1
+      },
+      "concentration": {
+        "ch_hhi": null,
+        "la_hhi": 0.3125,
+        "ch_clay_share": null,
+        "la_ritual_share": 0.0
+      }
+    },
+    {
+      "row_id": "AB12",
+      "role": "syllabogram",
+      "la_sign_id": "AB12",
+      "la_label": "SO",
+      "ch_sign_ids": [],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "restricted",
+      "melchert_marker": "site",
+      "marazzi_ductus": "la_emergent",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 0,
+        "la_tokens": 0,
+        "ch_corpora": 0,
+        "la_corpora": 0
+      },
+      "regional_tokens": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "regional_docs": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "media_tokens": {
+        "ch_clay": 0,
+        "ch_seal": 0,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 0,
+        "la_ritual_stone_metal": 0,
+        "la_ceramic_extemp": 0
+      },
+      "concentration": {
+        "ch_hhi": null,
+        "la_hhi": null,
+        "ch_clay_share": null,
+        "la_ritual_share": null
+      }
+    },
+    {
+      "row_id": "AB13",
+      "role": "syllabogram",
+      "la_sign_id": "AB13",
+      "la_label": "ME",
+      "ch_sign_ids": [
+        "CH_020"
+      ],
+      "correspondence_ids": [
+        "CH_020_AB13"
+      ],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [
+        "a",
+        "e"
+      ],
+      "melchert_class": "regional_split",
+      "melchert_marker": "!!",
+      "marazzi_ductus": "synchronic_coexistence",
+      "graphic_phonetic_split": true,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": {
+        "column": "LA_PEAK_AEG",
+        "tokens": 13,
+        "share": 0.302,
+        "ratio_to_baseline": 3.37
+      },
+      "totals": {
+        "ch_tokens": 10,
+        "la_tokens": 43,
+        "ch_corpora": 3,
+        "la_corpora": 5
+      },
+      "regional_tokens": {
+        "CH_KN": 5,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 3,
+        "CH_PE": 0,
+        "CH_OTHER": 2,
+        "LA_EARLY": 1,
+        "LA_HT": 18,
+        "LA_KH": 2,
+        "LA_ZA_EAST": 9,
+        "LA_PEAK_AEG": 13
+      },
+      "regional_docs": {
+        "CH_KN": 5,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 3,
+        "CH_PE": 0,
+        "CH_OTHER": 2,
+        "LA_EARLY": 1,
+        "LA_HT": 15,
+        "LA_KH": 2,
+        "LA_ZA_EAST": 9,
+        "LA_PEAK_AEG": 13
+      },
+      "media_tokens": {
+        "ch_clay": 8,
+        "ch_seal": 2,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 28,
+        "la_ritual_stone_metal": 13,
+        "la_ceramic_extemp": 1
+      },
+      "concentration": {
+        "ch_hhi": 0.38,
+        "la_hhi": 0.3131,
+        "ch_clay_share": 0.8,
+        "la_ritual_share": 0.302
+      }
+    },
+    {
+      "row_id": "AB14",
+      "role": "syllabogram",
+      "la_sign_id": "AB14",
+      "la_label": "DO",
+      "ch_sign_ids": [],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "restricted",
+      "melchert_marker": "site",
+      "marazzi_ductus": "la_emergent",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 0,
+        "la_tokens": 0,
+        "ch_corpora": 0,
+        "la_corpora": 0
+      },
+      "regional_tokens": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "regional_docs": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "media_tokens": {
+        "ch_clay": 0,
+        "ch_seal": 0,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 0,
+        "la_ritual_stone_metal": 0,
+        "la_ceramic_extemp": 0
+      },
+      "concentration": {
+        "ch_hhi": null,
+        "la_hhi": null,
+        "ch_clay_share": null,
+        "la_ritual_share": null
+      }
+    },
+    {
+      "row_id": "AB15",
+      "role": "syllabogram",
+      "la_sign_id": "AB15",
+      "la_label": "MO",
+      "ch_sign_ids": [],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "restricted",
+      "melchert_marker": "site",
+      "marazzi_ductus": "la_emergent",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 0,
+        "la_tokens": 0,
+        "ch_corpora": 0,
+        "la_corpora": 0
+      },
+      "regional_tokens": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "regional_docs": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "media_tokens": {
+        "ch_clay": 0,
+        "ch_seal": 0,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 0,
+        "la_ritual_stone_metal": 0,
+        "la_ceramic_extemp": 0
+      },
+      "concentration": {
+        "ch_hhi": null,
+        "la_hhi": null,
+        "ch_clay_share": null,
+        "la_ritual_share": null
+      }
+    },
+    {
+      "row_id": "AB16",
+      "role": "syllabogram",
+      "la_sign_id": "AB16",
+      "la_label": "QA",
+      "ch_sign_ids": [],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "local_adaptation",
+      "melchert_marker": "!",
+      "marazzi_ductus": "la_emergent",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 0,
+        "la_tokens": 45,
+        "ch_corpora": 0,
+        "la_corpora": 5
+      },
+      "regional_tokens": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 7,
+        "LA_HT": 24,
+        "LA_KH": 4,
+        "LA_ZA_EAST": 4,
+        "LA_PEAK_AEG": 6
+      },
+      "regional_docs": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 5,
+        "LA_HT": 19,
+        "LA_KH": 4,
+        "LA_ZA_EAST": 4,
+        "LA_PEAK_AEG": 6
+      },
+      "media_tokens": {
+        "ch_clay": 0,
+        "ch_seal": 0,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 34,
+        "la_ritual_stone_metal": 8,
+        "la_ceramic_extemp": 1
+      },
+      "concentration": {
+        "ch_hhi": null,
+        "la_hhi": 0.3422,
+        "ch_clay_share": null,
+        "la_ritual_share": 0.178
+      }
+    },
+    {
+      "row_id": "AB17",
+      "role": "syllabogram",
+      "la_sign_id": "AB17",
+      "la_label": "ZA",
+      "ch_sign_ids": [
+        "CH_005"
+      ],
+      "correspondence_ids": [],
+      "active_ch_values": [
+        {
+          "ch_sign": "CH_005",
+          "value": "za",
+          "tier": "CANDIDATE"
+        }
+      ],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "regional_split",
+      "melchert_marker": "!!",
+      "marazzi_ductus": "synchronic_coexistence",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": {
+        "column": "LA_ZA_EAST",
+        "tokens": 16,
+        "share": 0.421,
+        "ratio_to_baseline": 3.18
+      },
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 53,
+        "la_tokens": 38,
+        "ch_corpora": 4,
+        "la_corpora": 4
+      },
+      "regional_tokens": {
+        "CH_KN": 12,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 4,
+        "CH_PE": 2,
+        "CH_OTHER": 35,
+        "LA_EARLY": 7,
+        "LA_HT": 10,
+        "LA_KH": 5,
+        "LA_ZA_EAST": 16,
+        "LA_PEAK_AEG": 0
+      },
+      "regional_docs": {
+        "CH_KN": 12,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 4,
+        "CH_PE": 1,
+        "CH_OTHER": 34,
+        "LA_EARLY": 5,
+        "LA_HT": 8,
+        "LA_KH": 5,
+        "LA_ZA_EAST": 12,
+        "LA_PEAK_AEG": 0
+      },
+      "media_tokens": {
+        "ch_clay": 15,
+        "ch_seal": 33,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 32,
+        "la_ritual_stone_metal": 3,
+        "la_ceramic_extemp": 2
+      },
+      "concentration": {
+        "ch_hhi": 0.4945,
+        "la_hhi": 0.2978,
+        "ch_clay_share": 0.283,
+        "la_ritual_share": 0.079
+      }
+    },
+    {
+      "row_id": "AB23",
+      "role": "syllabogram",
+      "la_sign_id": "AB23",
+      "la_label": "MU",
+      "ch_sign_ids": [
+        "CH_012"
+      ],
+      "correspondence_ids": [
+        "CH_012_AB23"
+      ],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [
+        "a",
+        "d",
+        "e"
+      ],
+      "melchert_class": "regional_split",
+      "melchert_marker": "!!",
+      "marazzi_ductus": "synchronic_coexistence",
+      "graphic_phonetic_split": true,
+      "la_regional_peak": {
+        "column": "LA_ZA_EAST",
+        "tokens": 6,
+        "share": 0.3,
+        "ratio_to_baseline": 2.27
+      },
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 5,
+        "la_tokens": 20,
+        "ch_corpora": 2,
+        "la_corpora": 5
+      },
+      "regional_tokens": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 4,
+        "CH_PE": 0,
+        "CH_OTHER": 1,
+        "LA_EARLY": 2,
+        "LA_HT": 9,
+        "LA_KH": 1,
+        "LA_ZA_EAST": 6,
+        "LA_PEAK_AEG": 2
+      },
+      "regional_docs": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 4,
+        "CH_PE": 0,
+        "CH_OTHER": 1,
+        "LA_EARLY": 2,
+        "LA_HT": 8,
+        "LA_KH": 1,
+        "LA_ZA_EAST": 6,
+        "LA_PEAK_AEG": 2
+      },
+      "media_tokens": {
+        "ch_clay": 2,
+        "ch_seal": 3,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 12,
+        "la_ritual_stone_metal": 3,
+        "la_ceramic_extemp": 3
+      },
+      "concentration": {
+        "ch_hhi": 0.68,
+        "la_hhi": 0.315,
+        "ch_clay_share": 0.4,
+        "la_ritual_share": 0.15
+      }
+    },
+    {
+      "row_id": "AB24",
+      "role": "syllabogram",
+      "la_sign_id": "AB24",
+      "la_label": "NE",
+      "ch_sign_ids": [
+        "CH_052"
+      ],
+      "correspondence_ids": [
+        "CH_052_AB24"
+      ],
+      "active_ch_values": [
+        {
+          "ch_sign": "CH_052",
+          "value": "ne",
+          "tier": "PROBABLE"
+        }
+      ],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "pan_cretan_anchor",
+      "melchert_marker": "shaded",
+      "marazzi_ductus": "synchronic_coexistence",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 14,
+        "la_tokens": 65,
+        "ch_corpora": 5,
+        "la_corpora": 5
+      },
+      "regional_tokens": {
+        "CH_KN": 4,
+        "CH_MA_MU": 1,
+        "CH_MA_PAL": 1,
+        "CH_PE": 1,
+        "CH_OTHER": 7,
+        "LA_EARLY": 11,
+        "LA_HT": 36,
+        "LA_KH": 6,
+        "LA_ZA_EAST": 9,
+        "LA_PEAK_AEG": 3
+      },
+      "regional_docs": {
+        "CH_KN": 4,
+        "CH_MA_MU": 1,
+        "CH_MA_PAL": 1,
+        "CH_PE": 1,
+        "CH_OTHER": 7,
+        "LA_EARLY": 9,
+        "LA_HT": 31,
+        "LA_KH": 6,
+        "LA_ZA_EAST": 8,
+        "LA_PEAK_AEG": 3
+      },
+      "media_tokens": {
+        "ch_clay": 4,
+        "ch_seal": 10,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 50,
+        "la_ritual_stone_metal": 6,
+        "la_ceramic_extemp": 6
+      },
+      "concentration": {
+        "ch_hhi": 0.3469,
+        "la_hhi": 0.3652,
+        "ch_clay_share": 0.286,
+        "la_ritual_share": 0.092
+      }
+    },
+    {
+      "row_id": "AB26",
+      "role": "syllabogram",
+      "la_sign_id": "AB26",
+      "la_label": "RU",
+      "ch_sign_ids": [
+        "CH_077",
+        "CH_092"
+      ],
+      "correspondence_ids": [
+        "CH_092_AB26"
+      ],
+      "active_ch_values": [
+        {
+          "ch_sign": "CH_077",
+          "value": "ru",
+          "tier": "CANDIDATE"
+        },
+        {
+          "ch_sign": "CH_092",
+          "value": "ru",
+          "tier": "SPECULATIVE"
+        }
+      ],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "regional_split",
+      "melchert_marker": "!!",
+      "marazzi_ductus": "synchronic_coexistence",
+      "graphic_phonetic_split": true,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 61,
+        "la_tokens": 114,
+        "ch_corpora": 5,
+        "la_corpora": 5
+      },
+      "regional_tokens": {
+        "CH_KN": 18,
+        "CH_MA_MU": 4,
+        "CH_MA_PAL": 12,
+        "CH_PE": 4,
+        "CH_OTHER": 23,
+        "LA_EARLY": 12,
+        "LA_HT": 66,
+        "LA_KH": 12,
+        "LA_ZA_EAST": 11,
+        "LA_PEAK_AEG": 13
+      },
+      "regional_docs": {
+        "CH_KN": 18,
+        "CH_MA_MU": 3,
+        "CH_MA_PAL": 10,
+        "CH_PE": 4,
+        "CH_OTHER": 21,
+        "LA_EARLY": 12,
+        "LA_HT": 48,
+        "LA_KH": 10,
+        "LA_ZA_EAST": 10,
+        "LA_PEAK_AEG": 11
+      },
+      "media_tokens": {
+        "ch_clay": 27,
+        "ch_seal": 29,
+        "ch_ceramic_stone": 1,
+        "la_admin_clay": 96,
+        "la_ritual_stone_metal": 10,
+        "la_ceramic_extemp": 2
+      },
+      "concentration": {
+        "ch_hhi": 0.2765,
+        "la_hhi": 0.3797,
+        "ch_clay_share": 0.443,
+        "la_ritual_share": 0.088
+      }
+    },
+    {
+      "row_id": "AB27",
+      "role": "syllabogram",
+      "la_sign_id": "AB27",
+      "la_label": "RE",
+      "ch_sign_ids": [
+        "CH_013",
+        "CH_031"
+      ],
+      "correspondence_ids": [
+        "CH_031_AB27",
+        "chla_corpus_013_031_merger"
+      ],
+      "active_ch_values": [
+        {
+          "ch_sign": "CH_031",
+          "value": "re",
+          "tier": "CANDIDATE"
+        }
+      ],
+      "fmv_2022_dev_types": [
+        "b",
+        "d"
+      ],
+      "melchert_class": "regional_split",
+      "melchert_marker": "!!",
+      "marazzi_ductus": "synchronic_coexistence",
+      "graphic_phonetic_split": true,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 114,
+        "la_tokens": 136,
+        "ch_corpora": 5,
+        "la_corpora": 5
+      },
+      "regional_tokens": {
+        "CH_KN": 29,
+        "CH_MA_MU": 5,
+        "CH_MA_PAL": 20,
+        "CH_PE": 8,
+        "CH_OTHER": 52,
+        "LA_EARLY": 12,
+        "LA_HT": 75,
+        "LA_KH": 12,
+        "LA_ZA_EAST": 24,
+        "LA_PEAK_AEG": 13
+      },
+      "regional_docs": {
+        "CH_KN": 25,
+        "CH_MA_MU": 4,
+        "CH_MA_PAL": 14,
+        "CH_PE": 7,
+        "CH_OTHER": 39,
+        "LA_EARLY": 12,
+        "LA_HT": 57,
+        "LA_KH": 10,
+        "LA_ZA_EAST": 20,
+        "LA_PEAK_AEG": 13
+      },
+      "media_tokens": {
+        "ch_clay": 48,
+        "ch_seal": 58,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 113,
+        "la_ritual_stone_metal": 11,
+        "la_ceramic_extemp": 11
+      },
+      "concentration": {
+        "ch_hhi": 0.3104,
+        "la_hhi": 0.36,
+        "ch_clay_share": 0.421,
+        "la_ritual_share": 0.081
+      }
+    },
+    {
+      "row_id": "AB28",
+      "role": "syllabogram",
+      "la_sign_id": "AB28",
+      "la_label": "I",
+      "ch_sign_ids": [
+        "CH_008",
+        "CH_009",
+        "CH_011"
+      ],
+      "correspondence_ids": [
+        "CH_008_AB28"
+      ],
+      "active_ch_values": [
+        {
+          "ch_sign": "CH_008",
+          "value": "i",
+          "tier": "SPECULATIVE"
+        },
+        {
+          "ch_sign": "CH_009",
+          "value": "i",
+          "tier": "SPECULATIVE"
+        },
+        {
+          "ch_sign": "CH_011",
+          "value": "i",
+          "tier": "SPECULATIVE"
+        }
+      ],
+      "fmv_2022_dev_types": [
+        "a",
+        "e"
+      ],
+      "melchert_class": "regional_split",
+      "melchert_marker": "!!",
+      "marazzi_ductus": "synchronic_coexistence",
+      "graphic_phonetic_split": true,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": {
+        "column": "LA_PEAK_AEG",
+        "tokens": 44,
+        "share": 0.227,
+        "ratio_to_baseline": 2.53
+      },
+      "totals": {
+        "ch_tokens": 57,
+        "la_tokens": 194,
+        "ch_corpora": 5,
+        "la_corpora": 5
+      },
+      "regional_tokens": {
+        "CH_KN": 19,
+        "CH_MA_MU": 6,
+        "CH_MA_PAL": 11,
+        "CH_PE": 5,
+        "CH_OTHER": 16,
+        "LA_EARLY": 18,
+        "LA_HT": 87,
+        "LA_KH": 14,
+        "LA_ZA_EAST": 31,
+        "LA_PEAK_AEG": 44
+      },
+      "regional_docs": {
+        "CH_KN": 17,
+        "CH_MA_MU": 6,
+        "CH_MA_PAL": 11,
+        "CH_PE": 3,
+        "CH_OTHER": 14,
+        "LA_EARLY": 14,
+        "LA_HT": 81,
+        "LA_KH": 13,
+        "LA_ZA_EAST": 21,
+        "LA_PEAK_AEG": 30
+      },
+      "media_tokens": {
+        "ch_clay": 34,
+        "ch_seal": 17,
+        "ch_ceramic_stone": 1,
+        "la_admin_clay": 131,
+        "la_ritual_stone_metal": 53,
+        "la_ceramic_extemp": 5
+      },
+      "concentration": {
+        "ch_hhi": 0.2459,
+        "la_hhi": 0.2919,
+        "ch_clay_share": 0.596,
+        "la_ritual_share": 0.273
+      }
+    },
+    {
+      "row_id": "AB28B",
+      "role": "syllabogram",
+      "la_sign_id": "AB28B",
+      "la_label": "*28B",
+      "ch_sign_ids": [
+        "CH_068"
+      ],
+      "correspondence_ids": [],
+      "active_ch_values": [
+        {
+          "ch_sign": "CH_068",
+          "value": "*28b",
+          "tier": "CANDIDATE"
+        }
+      ],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "local_adaptation",
+      "melchert_marker": "!",
+      "marazzi_ductus": "synchronic_coexistence",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 12,
+        "la_tokens": 5,
+        "ch_corpora": 5,
+        "la_corpora": 2
+      },
+      "regional_tokens": {
+        "CH_KN": 4,
+        "CH_MA_MU": 1,
+        "CH_MA_PAL": 4,
+        "CH_PE": 1,
+        "CH_OTHER": 2,
+        "LA_EARLY": 0,
+        "LA_HT": 1,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 4,
+        "LA_PEAK_AEG": 0
+      },
+      "regional_docs": {
+        "CH_KN": 4,
+        "CH_MA_MU": 1,
+        "CH_MA_PAL": 4,
+        "CH_PE": 1,
+        "CH_OTHER": 2,
+        "LA_EARLY": 0,
+        "LA_HT": 1,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 4,
+        "LA_PEAK_AEG": 0
+      },
+      "media_tokens": {
+        "ch_clay": 8,
+        "ch_seal": 2,
+        "ch_ceramic_stone": 1,
+        "la_admin_clay": 5,
+        "la_ritual_stone_metal": 0,
+        "la_ceramic_extemp": 0
+      },
+      "concentration": {
+        "ch_hhi": 0.2639,
+        "la_hhi": 0.68,
+        "ch_clay_share": 0.667,
+        "la_ritual_share": 0.0
+      }
+    },
+    {
+      "row_id": "AB29",
+      "role": "syllabogram",
+      "la_sign_id": "AB29",
+      "la_label": "PU₂",
+      "ch_sign_ids": [],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "restricted",
+      "melchert_marker": "site",
+      "marazzi_ductus": "la_emergent",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": {
+        "column": "LA_PEAK_AEG",
+        "tokens": 6,
+        "share": 0.429,
+        "ratio_to_baseline": 4.78
+      },
+      "totals": {
+        "ch_tokens": 0,
+        "la_tokens": 14,
+        "ch_corpora": 0,
+        "la_corpora": 3
+      },
+      "regional_tokens": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 0,
+        "LA_HT": 6,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 2,
+        "LA_PEAK_AEG": 6
+      },
+      "regional_docs": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 0,
+        "LA_HT": 6,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 2,
+        "LA_PEAK_AEG": 6
+      },
+      "media_tokens": {
+        "ch_clay": 0,
+        "ch_seal": 0,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 6,
+        "la_ritual_stone_metal": 4,
+        "la_ceramic_extemp": 4
+      },
+      "concentration": {
+        "ch_hhi": null,
+        "la_hhi": 0.3878,
+        "ch_clay_share": null,
+        "la_ritual_share": 0.286
+      }
+    },
+    {
+      "row_id": "AB30",
+      "role": "syllabogram",
+      "la_sign_id": "AB30",
+      "la_label": "NI",
+      "ch_sign_ids": [
+        "CH_024"
+      ],
+      "correspondence_ids": [
+        "CH_024_AB30"
+      ],
+      "active_ch_values": [
+        {
+          "ch_sign": "CH_024",
+          "value": "ni",
+          "tier": "SPECULATIVE"
+        }
+      ],
+      "fmv_2022_dev_types": [
+        "a",
+        "e"
+      ],
+      "melchert_class": "local_adaptation",
+      "melchert_marker": "!",
+      "marazzi_ductus": "linearised_continuation",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 1,
+        "la_tokens": 134,
+        "ch_corpora": 1,
+        "la_corpora": 5
+      },
+      "regional_tokens": {
+        "CH_KN": 1,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 12,
+        "LA_HT": 75,
+        "LA_KH": 28,
+        "LA_ZA_EAST": 15,
+        "LA_PEAK_AEG": 4
+      },
+      "regional_docs": {
+        "CH_KN": 1,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 12,
+        "LA_HT": 59,
+        "LA_KH": 25,
+        "LA_ZA_EAST": 11,
+        "LA_PEAK_AEG": 4
+      },
+      "media_tokens": {
+        "ch_clay": 1,
+        "ch_seal": 0,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 117,
+        "la_ritual_stone_metal": 7,
+        "la_ceramic_extemp": 9
+      },
+      "concentration": {
+        "ch_hhi": 1.0,
+        "la_hhi": 0.3784,
+        "ch_clay_share": 1.0,
+        "la_ritual_share": 0.052
+      }
+    },
+    {
+      "row_id": "AB31",
+      "role": "syllabogram",
+      "la_sign_id": "AB31",
+      "la_label": "SA",
+      "ch_sign_ids": [
+        "CH_019"
+      ],
+      "correspondence_ids": [
+        "CH_019_AB31"
+      ],
+      "active_ch_values": [
+        {
+          "ch_sign": "CH_019",
+          "value": "sa",
+          "tier": "PROBABLE"
+        }
+      ],
+      "fmv_2022_dev_types": [
+        "a",
+        "b"
+      ],
+      "melchert_class": "pan_cretan_anchor",
+      "melchert_marker": "shaded",
+      "marazzi_ductus": "synchronic_coexistence",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": {
+        "column": "LA_PEAK_AEG",
+        "tokens": 34,
+        "share": 0.238,
+        "ratio_to_baseline": 2.65
+      },
+      "totals": {
+        "ch_tokens": 67,
+        "la_tokens": 143,
+        "ch_corpora": 5,
+        "la_corpora": 5
+      },
+      "regional_tokens": {
+        "CH_KN": 22,
+        "CH_MA_MU": 1,
+        "CH_MA_PAL": 7,
+        "CH_PE": 1,
+        "CH_OTHER": 36,
+        "LA_EARLY": 15,
+        "LA_HT": 69,
+        "LA_KH": 7,
+        "LA_ZA_EAST": 18,
+        "LA_PEAK_AEG": 34
+      },
+      "regional_docs": {
+        "CH_KN": 18,
+        "CH_MA_MU": 1,
+        "CH_MA_PAL": 7,
+        "CH_PE": 1,
+        "CH_OTHER": 27,
+        "LA_EARLY": 13,
+        "LA_HT": 59,
+        "LA_KH": 4,
+        "LA_ZA_EAST": 12,
+        "LA_PEAK_AEG": 22
+      },
+      "media_tokens": {
+        "ch_clay": 30,
+        "ch_seal": 35,
+        "ch_ceramic_stone": 1,
+        "la_admin_clay": 94,
+        "la_ritual_stone_metal": 33,
+        "la_ceramic_extemp": 7
+      },
+      "concentration": {
+        "ch_hhi": 0.4079,
+        "la_hhi": 0.3186,
+        "ch_clay_share": 0.448,
+        "la_ritual_share": 0.231
+      }
+    },
+    {
+      "row_id": "AB34",
+      "role": "syllabogram",
+      "la_sign_id": "AB34",
+      "la_label": "*34",
+      "ch_sign_ids": [],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "restricted",
+      "melchert_marker": "site",
+      "marazzi_ductus": "la_emergent",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 0,
+        "la_tokens": 7,
+        "ch_corpora": 0,
+        "la_corpora": 3
+      },
+      "regional_tokens": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 1,
+        "LA_HT": 5,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 1,
+        "LA_PEAK_AEG": 0
+      },
+      "regional_docs": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 1,
+        "LA_HT": 4,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 1,
+        "LA_PEAK_AEG": 0
+      },
+      "media_tokens": {
+        "ch_clay": 0,
+        "ch_seal": 0,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 6,
+        "la_ritual_stone_metal": 0,
+        "la_ceramic_extemp": 1
+      },
+      "concentration": {
+        "ch_hhi": null,
+        "la_hhi": 0.551,
+        "ch_clay_share": null,
+        "la_ritual_share": 0.0
+      }
+    },
+    {
+      "row_id": "AB37",
+      "role": "syllabogram",
+      "la_sign_id": "AB37",
+      "la_label": "TI",
+      "ch_sign_ids": [
+        "CH_049",
+        "CH_050"
+      ],
+      "correspondence_ids": [
+        "CH_049_AB37"
+      ],
+      "active_ch_values": [
+        {
+          "ch_sign": "CH_050",
+          "value": "ti",
+          "tier": "SPECULATIVE"
+        }
+      ],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "regional_split",
+      "melchert_marker": "!!",
+      "marazzi_ductus": "synchronic_coexistence",
+      "graphic_phonetic_split": true,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 170,
+        "la_tokens": 107,
+        "ch_corpora": 5,
+        "la_corpora": 5
+      },
+      "regional_tokens": {
+        "CH_KN": 51,
+        "CH_MA_MU": 5,
+        "CH_MA_PAL": 31,
+        "CH_PE": 5,
+        "CH_OTHER": 78,
+        "LA_EARLY": 21,
+        "LA_HT": 50,
+        "LA_KH": 3,
+        "LA_ZA_EAST": 24,
+        "LA_PEAK_AEG": 9
+      },
+      "regional_docs": {
+        "CH_KN": 34,
+        "CH_MA_MU": 5,
+        "CH_MA_PAL": 21,
+        "CH_PE": 5,
+        "CH_OTHER": 65,
+        "LA_EARLY": 17,
+        "LA_HT": 38,
+        "LA_KH": 3,
+        "LA_ZA_EAST": 19,
+        "LA_PEAK_AEG": 9
+      },
+      "media_tokens": {
+        "ch_clay": 71,
+        "ch_seal": 87,
+        "ch_ceramic_stone": 4,
+        "la_admin_clay": 76,
+        "la_ritual_stone_metal": 15,
+        "la_ceramic_extemp": 15
+      },
+      "concentration": {
+        "ch_hhi": 0.3355,
+        "la_hhi": 0.315,
+        "ch_clay_share": 0.418,
+        "la_ritual_share": 0.14
+      }
+    },
+    {
+      "row_id": "AB38",
+      "role": "syllabogram",
+      "la_sign_id": "AB38",
+      "la_label": "E",
+      "ch_sign_ids": [
+        "CH_028",
+        "CH_094"
+      ],
+      "correspondence_ids": [
+        "CH_028_AB38",
+        "CH_094_AB38"
+      ],
+      "active_ch_values": [
+        {
+          "ch_sign": "CH_094",
+          "value": "e",
+          "tier": "SPECULATIVE"
+        }
+      ],
+      "fmv_2022_dev_types": [
+        "a",
+        "b"
+      ],
+      "melchert_class": "regional_split",
+      "melchert_marker": "!!",
+      "marazzi_ductus": "synchronic_coexistence",
+      "graphic_phonetic_split": true,
+      "la_regional_peak": {
+        "column": "LA_KH",
+        "tokens": 15,
+        "share": 0.263,
+        "ratio_to_baseline": 2.5
+      },
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 29,
+        "la_tokens": 57,
+        "ch_corpora": 5,
+        "la_corpora": 5
+      },
+      "regional_tokens": {
+        "CH_KN": 12,
+        "CH_MA_MU": 1,
+        "CH_MA_PAL": 7,
+        "CH_PE": 1,
+        "CH_OTHER": 8,
+        "LA_EARLY": 12,
+        "LA_HT": 17,
+        "LA_KH": 15,
+        "LA_ZA_EAST": 9,
+        "LA_PEAK_AEG": 4
+      },
+      "regional_docs": {
+        "CH_KN": 9,
+        "CH_MA_MU": 1,
+        "CH_MA_PAL": 7,
+        "CH_PE": 1,
+        "CH_OTHER": 8,
+        "LA_EARLY": 12,
+        "LA_HT": 13,
+        "LA_KH": 10,
+        "LA_ZA_EAST": 6,
+        "LA_PEAK_AEG": 4
+      },
+      "media_tokens": {
+        "ch_clay": 16,
+        "ch_seal": 9,
+        "ch_ceramic_stone": 3,
+        "la_admin_clay": 53,
+        "la_ritual_stone_metal": 3,
+        "la_ceramic_extemp": 1
+      },
+      "concentration": {
+        "ch_hhi": 0.308,
+        "la_hhi": 0.2324,
+        "ch_clay_share": 0.552,
+        "la_ritual_share": 0.053
+      }
+    },
+    {
+      "row_id": "AB39",
+      "role": "syllabogram",
+      "la_sign_id": "AB39",
+      "la_label": "PI",
+      "ch_sign_ids": [
+        "CH_020",
+        "CH_021"
+      ],
+      "correspondence_ids": [
+        "CH_021_AB39"
+      ],
+      "active_ch_values": [
+        {
+          "ch_sign": "CH_020",
+          "value": "pi",
+          "tier": "SPECULATIVE"
+        },
+        {
+          "ch_sign": "CH_021",
+          "value": "pi",
+          "tier": "SPECULATIVE"
+        }
+      ],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "regional_split",
+      "melchert_marker": "!!",
+      "marazzi_ductus": "synchronic_coexistence",
+      "graphic_phonetic_split": true,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 15,
+        "la_tokens": 59,
+        "ch_corpora": 5,
+        "la_corpora": 5
+      },
+      "regional_tokens": {
+        "CH_KN": 7,
+        "CH_MA_MU": 2,
+        "CH_MA_PAL": 3,
+        "CH_PE": 1,
+        "CH_OTHER": 2,
+        "LA_EARLY": 15,
+        "LA_HT": 12,
+        "LA_KH": 5,
+        "LA_ZA_EAST": 16,
+        "LA_PEAK_AEG": 11
+      },
+      "regional_docs": {
+        "CH_KN": 7,
+        "CH_MA_MU": 2,
+        "CH_MA_PAL": 3,
+        "CH_PE": 1,
+        "CH_OTHER": 2,
+        "LA_EARLY": 14,
+        "LA_HT": 11,
+        "LA_KH": 5,
+        "LA_ZA_EAST": 14,
+        "LA_PEAK_AEG": 9
+      },
+      "media_tokens": {
+        "ch_clay": 11,
+        "ch_seal": 3,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 38,
+        "la_ritual_stone_metal": 12,
+        "la_ceramic_extemp": 6
+      },
+      "concentration": {
+        "ch_hhi": 0.2978,
+        "la_hhi": 0.2215,
+        "ch_clay_share": 0.733,
+        "la_ritual_share": 0.203
+      }
+    },
+    {
+      "row_id": "AB40",
+      "role": "syllabogram",
+      "la_sign_id": "AB40",
+      "la_label": "WI",
+      "ch_sign_ids": [],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "local_adaptation",
+      "melchert_marker": "!",
+      "marazzi_ductus": "la_emergent",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 0,
+        "la_tokens": 25,
+        "ch_corpora": 0,
+        "la_corpora": 5
+      },
+      "regional_tokens": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 5,
+        "LA_HT": 10,
+        "LA_KH": 5,
+        "LA_ZA_EAST": 4,
+        "LA_PEAK_AEG": 1
+      },
+      "regional_docs": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 5,
+        "LA_HT": 9,
+        "LA_KH": 3,
+        "LA_ZA_EAST": 4,
+        "LA_PEAK_AEG": 1
+      },
+      "media_tokens": {
+        "ch_clay": 0,
+        "ch_seal": 0,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 19,
+        "la_ritual_stone_metal": 3,
+        "la_ceramic_extemp": 3
+      },
+      "concentration": {
+        "ch_hhi": null,
+        "la_hhi": 0.2672,
+        "ch_clay_share": null,
+        "la_ritual_share": 0.12
+      }
+    },
+    {
+      "row_id": "AB41",
+      "role": "syllabogram",
+      "la_sign_id": "AB41",
+      "la_label": "SI",
+      "ch_sign_ids": [
+        "CH_011",
+        "CH_053"
+      ],
+      "correspondence_ids": [
+        "CH_011_AB41"
+      ],
+      "active_ch_values": [
+        {
+          "ch_sign": "CH_053",
+          "value": "si",
+          "tier": "SPECULATIVE"
+        }
+      ],
+      "fmv_2022_dev_types": [
+        "a",
+        "d"
+      ],
+      "melchert_class": "regional_split",
+      "melchert_marker": "!!",
+      "marazzi_ductus": "synchronic_coexistence",
+      "graphic_phonetic_split": true,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 46,
+        "la_tokens": 248,
+        "ch_corpora": 5,
+        "la_corpora": 5
+      },
+      "regional_tokens": {
+        "CH_KN": 19,
+        "CH_MA_MU": 3,
+        "CH_MA_PAL": 6,
+        "CH_PE": 5,
+        "CH_OTHER": 13,
+        "LA_EARLY": 24,
+        "LA_HT": 153,
+        "LA_KH": 21,
+        "LA_ZA_EAST": 25,
+        "LA_PEAK_AEG": 25
+      },
+      "regional_docs": {
+        "CH_KN": 16,
+        "CH_MA_MU": 3,
+        "CH_MA_PAL": 6,
+        "CH_PE": 3,
+        "CH_OTHER": 13,
+        "LA_EARLY": 20,
+        "LA_HT": 140,
+        "LA_KH": 17,
+        "LA_ZA_EAST": 16,
+        "LA_PEAK_AEG": 21
+      },
+      "media_tokens": {
+        "ch_clay": 26,
+        "ch_seal": 14,
+        "ch_ceramic_stone": 1,
+        "la_admin_clay": 205,
+        "la_ritual_stone_metal": 22,
+        "la_ceramic_extemp": 18
+      },
+      "concentration": {
+        "ch_hhi": 0.2836,
+        "la_hhi": 0.4175,
+        "ch_clay_share": 0.565,
+        "la_ritual_share": 0.089
+      }
+    },
+    {
+      "row_id": "AB43",
+      "role": "syllabogram",
+      "la_sign_id": "AB43",
+      "la_label": "*43",
+      "ch_sign_ids": [],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "restricted",
+      "melchert_marker": "site",
+      "marazzi_ductus": "la_emergent",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 0,
+        "la_tokens": 0,
+        "ch_corpora": 0,
+        "la_corpora": 0
+      },
+      "regional_tokens": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "regional_docs": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "media_tokens": {
+        "ch_clay": 0,
+        "ch_seal": 0,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 0,
+        "la_ritual_stone_metal": 0,
+        "la_ceramic_extemp": 0
+      },
+      "concentration": {
+        "ch_hhi": null,
+        "la_hhi": null,
+        "ch_clay_share": null,
+        "la_ritual_share": null
+      }
+    },
+    {
+      "row_id": "AB44",
+      "role": "syllabogram",
+      "la_sign_id": "AB44",
+      "la_label": "KE",
+      "ch_sign_ids": [],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "regional_split",
+      "melchert_marker": "!!",
+      "marazzi_ductus": "la_emergent",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": {
+        "column": "LA_EARLY",
+        "tokens": 6,
+        "share": 0.333,
+        "ratio_to_baseline": 2.75
+      },
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 0,
+        "la_tokens": 18,
+        "ch_corpora": 0,
+        "la_corpora": 5
+      },
+      "regional_tokens": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 6,
+        "LA_HT": 7,
+        "LA_KH": 1,
+        "LA_ZA_EAST": 3,
+        "LA_PEAK_AEG": 1
+      },
+      "regional_docs": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 5,
+        "LA_HT": 7,
+        "LA_KH": 1,
+        "LA_ZA_EAST": 3,
+        "LA_PEAK_AEG": 1
+      },
+      "media_tokens": {
+        "ch_clay": 0,
+        "ch_seal": 0,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 11,
+        "la_ritual_stone_metal": 6,
+        "la_ceramic_extemp": 1
+      },
+      "concentration": {
+        "ch_hhi": null,
+        "la_hhi": 0.2963,
+        "ch_clay_share": null,
+        "la_ritual_share": 0.333
+      }
+    },
+    {
+      "row_id": "AB45",
+      "role": "syllabogram",
+      "la_sign_id": "AB45",
+      "la_label": "DE",
+      "ch_sign_ids": [],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "local_adaptation",
+      "melchert_marker": "!",
+      "marazzi_ductus": "la_emergent",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 0,
+        "la_tokens": 35,
+        "ch_corpora": 0,
+        "la_corpora": 4
+      },
+      "regional_tokens": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 7,
+        "LA_HT": 18,
+        "LA_KH": 2,
+        "LA_ZA_EAST": 8,
+        "LA_PEAK_AEG": 0
+      },
+      "regional_docs": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 7,
+        "LA_HT": 16,
+        "LA_KH": 2,
+        "LA_ZA_EAST": 7,
+        "LA_PEAK_AEG": 0
+      },
+      "media_tokens": {
+        "ch_clay": 0,
+        "ch_seal": 0,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 29,
+        "la_ritual_stone_metal": 2,
+        "la_ceramic_extemp": 2
+      },
+      "concentration": {
+        "ch_hhi": null,
+        "la_hhi": 0.36,
+        "ch_clay_share": null,
+        "la_ritual_share": 0.057
+      }
+    },
+    {
+      "row_id": "AB46",
+      "role": "syllabogram",
+      "la_sign_id": "AB46",
+      "la_label": "JE",
+      "ch_sign_ids": [],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "local_adaptation",
+      "melchert_marker": "!",
+      "marazzi_ductus": "la_emergent",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 0,
+        "la_tokens": 15,
+        "ch_corpora": 0,
+        "la_corpora": 4
+      },
+      "regional_tokens": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 3,
+        "LA_HT": 5,
+        "LA_KH": 3,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 4
+      },
+      "regional_docs": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 3,
+        "LA_HT": 5,
+        "LA_KH": 3,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 4
+      },
+      "media_tokens": {
+        "ch_clay": 0,
+        "ch_seal": 0,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 10,
+        "la_ritual_stone_metal": 1,
+        "la_ceramic_extemp": 4
+      },
+      "concentration": {
+        "ch_hhi": null,
+        "la_hhi": 0.2622,
+        "ch_clay_share": null,
+        "la_ritual_share": 0.067
+      }
+    },
+    {
+      "row_id": "AB47",
+      "role": "syllabogram",
+      "la_sign_id": "AB47",
+      "la_label": "*47",
+      "ch_sign_ids": [],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "regional_split",
+      "melchert_marker": "!!",
+      "marazzi_ductus": "la_emergent",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": {
+        "column": "LA_EARLY",
+        "tokens": 5,
+        "share": 0.5,
+        "ratio_to_baseline": 4.12
+      },
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 0,
+        "la_tokens": 10,
+        "ch_corpora": 0,
+        "la_corpora": 5
+      },
+      "regional_tokens": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 5,
+        "LA_HT": 2,
+        "LA_KH": 1,
+        "LA_ZA_EAST": 1,
+        "LA_PEAK_AEG": 1
+      },
+      "regional_docs": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 5,
+        "LA_HT": 2,
+        "LA_KH": 1,
+        "LA_ZA_EAST": 1,
+        "LA_PEAK_AEG": 1
+      },
+      "media_tokens": {
+        "ch_clay": 0,
+        "ch_seal": 0,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 8,
+        "la_ritual_stone_metal": 1,
+        "la_ceramic_extemp": 1
+      },
+      "concentration": {
+        "ch_hhi": null,
+        "la_hhi": 0.32,
+        "ch_clay_share": null,
+        "la_ritual_share": 0.1
+      }
+    },
+    {
+      "row_id": "AB48",
+      "role": "syllabogram",
+      "la_sign_id": "AB48",
+      "la_label": "NWA",
+      "ch_sign_ids": [
+        "CH_006"
+      ],
+      "correspondence_ids": [
+        "CH_006_AB48"
+      ],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "regional_split",
+      "melchert_marker": "!!",
+      "marazzi_ductus": "linearised_continuation",
+      "graphic_phonetic_split": true,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 14,
+        "la_tokens": 1,
+        "ch_corpora": 5,
+        "la_corpora": 1
+      },
+      "regional_tokens": {
+        "CH_KN": 4,
+        "CH_MA_MU": 1,
+        "CH_MA_PAL": 2,
+        "CH_PE": 1,
+        "CH_OTHER": 6,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 1
+      },
+      "regional_docs": {
+        "CH_KN": 2,
+        "CH_MA_MU": 1,
+        "CH_MA_PAL": 2,
+        "CH_PE": 1,
+        "CH_OTHER": 6,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 1
+      },
+      "media_tokens": {
+        "ch_clay": 4,
+        "ch_seal": 5,
+        "ch_ceramic_stone": 3,
+        "la_admin_clay": 0,
+        "la_ritual_stone_metal": 1,
+        "la_ceramic_extemp": 0
+      },
+      "concentration": {
+        "ch_hhi": 0.2959,
+        "la_hhi": 1.0,
+        "ch_clay_share": 0.286,
+        "la_ritual_share": 1.0
+      }
+    },
+    {
+      "row_id": "AB50",
+      "role": "syllabogram",
+      "la_sign_id": "AB50",
+      "la_label": "PU",
+      "ch_sign_ids": [],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "local_adaptation",
+      "melchert_marker": "!",
+      "marazzi_ductus": "la_emergent",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 0,
+        "la_tokens": 36,
+        "ch_corpora": 0,
+        "la_corpora": 5
+      },
+      "regional_tokens": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 4,
+        "LA_HT": 24,
+        "LA_KH": 2,
+        "LA_ZA_EAST": 4,
+        "LA_PEAK_AEG": 2
+      },
+      "regional_docs": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 4,
+        "LA_HT": 20,
+        "LA_KH": 2,
+        "LA_ZA_EAST": 2,
+        "LA_PEAK_AEG": 2
+      },
+      "media_tokens": {
+        "ch_clay": 0,
+        "ch_seal": 0,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 33,
+        "la_ritual_stone_metal": 0,
+        "la_ceramic_extemp": 2
+      },
+      "concentration": {
+        "ch_hhi": null,
+        "la_hhi": 0.4753,
+        "ch_clay_share": null,
+        "la_ritual_share": 0.0
+      }
+    },
+    {
+      "row_id": "AB51",
+      "role": "syllabogram",
+      "la_sign_id": "AB51",
+      "la_label": "DU",
+      "ch_sign_ids": [
+        "CH_056"
+      ],
+      "correspondence_ids": [
+        "chla_corpus_056"
+      ],
+      "active_ch_values": [
+        {
+          "ch_sign": "CH_056",
+          "value": "du",
+          "tier": "CANDIDATE"
+        }
+      ],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "pan_cretan_anchor",
+      "melchert_marker": "shaded",
+      "marazzi_ductus": "synchronic_coexistence",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 71,
+        "la_tokens": 79,
+        "ch_corpora": 5,
+        "la_corpora": 5
+      },
+      "regional_tokens": {
+        "CH_KN": 18,
+        "CH_MA_MU": 3,
+        "CH_MA_PAL": 19,
+        "CH_PE": 6,
+        "CH_OTHER": 25,
+        "LA_EARLY": 11,
+        "LA_HT": 45,
+        "LA_KH": 6,
+        "LA_ZA_EAST": 13,
+        "LA_PEAK_AEG": 4
+      },
+      "regional_docs": {
+        "CH_KN": 15,
+        "CH_MA_MU": 3,
+        "CH_MA_PAL": 16,
+        "CH_PE": 5,
+        "CH_OTHER": 21,
+        "LA_EARLY": 11,
+        "LA_HT": 41,
+        "LA_KH": 6,
+        "LA_ZA_EAST": 10,
+        "LA_PEAK_AEG": 4
+      },
+      "media_tokens": {
+        "ch_clay": 33,
+        "ch_seal": 28,
+        "ch_ceramic_stone": 3,
+        "la_admin_clay": 68,
+        "la_ritual_stone_metal": 7,
+        "la_ceramic_extemp": 3
+      },
+      "concentration": {
+        "ch_hhi": 0.2688,
+        "la_hhi": 0.3793,
+        "ch_clay_share": 0.465,
+        "la_ritual_share": 0.089
+      }
+    },
+    {
+      "row_id": "AB52",
+      "role": "syllabogram",
+      "la_sign_id": "AB52",
+      "la_label": "NO",
+      "ch_sign_ids": [],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "restricted",
+      "melchert_marker": "site",
+      "marazzi_ductus": "la_emergent",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 0,
+        "la_tokens": 0,
+        "ch_corpora": 0,
+        "la_corpora": 0
+      },
+      "regional_tokens": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "regional_docs": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "media_tokens": {
+        "ch_clay": 0,
+        "ch_seal": 0,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 0,
+        "la_ritual_stone_metal": 0,
+        "la_ceramic_extemp": 0
+      },
+      "concentration": {
+        "ch_hhi": null,
+        "la_hhi": null,
+        "ch_clay_share": null,
+        "la_ritual_share": null
+      }
+    },
+    {
+      "row_id": "AB53",
+      "role": "syllabogram",
+      "la_sign_id": "AB53",
+      "la_label": "RI",
+      "ch_sign_ids": [
+        "CH_010",
+        "CH_023"
+      ],
+      "correspondence_ids": [
+        "CH_010_AB53"
+      ],
+      "active_ch_values": [
+        {
+          "ch_sign": "CH_010",
+          "value": "ri",
+          "tier": "SPECULATIVE"
+        },
+        {
+          "ch_sign": "CH_023",
+          "value": "ri",
+          "tier": "SPECULATIVE"
+        }
+      ],
+      "fmv_2022_dev_types": [
+        "a",
+        "d",
+        "e"
+      ],
+      "melchert_class": "regional_split",
+      "melchert_marker": "!!",
+      "marazzi_ductus": "synchronic_coexistence",
+      "graphic_phonetic_split": true,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 72,
+        "la_tokens": 79,
+        "ch_corpora": 5,
+        "la_corpora": 5
+      },
+      "regional_tokens": {
+        "CH_KN": 15,
+        "CH_MA_MU": 2,
+        "CH_MA_PAL": 7,
+        "CH_PE": 4,
+        "CH_OTHER": 44,
+        "LA_EARLY": 19,
+        "LA_HT": 43,
+        "LA_KH": 5,
+        "LA_ZA_EAST": 9,
+        "LA_PEAK_AEG": 3
+      },
+      "regional_docs": {
+        "CH_KN": 11,
+        "CH_MA_MU": 2,
+        "CH_MA_PAL": 7,
+        "CH_PE": 4,
+        "CH_OTHER": 43,
+        "LA_EARLY": 14,
+        "LA_HT": 35,
+        "LA_KH": 5,
+        "LA_ZA_EAST": 8,
+        "LA_PEAK_AEG": 3
+      },
+      "media_tokens": {
+        "ch_clay": 19,
+        "ch_seal": 47,
+        "ch_ceramic_stone": 2,
+        "la_admin_clay": 68,
+        "la_ritual_stone_metal": 4,
+        "la_ceramic_extemp": 5
+      },
+      "concentration": {
+        "ch_hhi": 0.4302,
+        "la_hhi": 0.3725,
+        "ch_clay_share": 0.264,
+        "la_ritual_share": 0.051
+      }
+    },
+    {
+      "row_id": "AB54",
+      "role": "syllabogram",
+      "la_sign_id": "AB54",
+      "la_label": "WA",
+      "ch_sign_ids": [
+        "CH_037",
+        "CH_041"
+      ],
+      "correspondence_ids": [
+        "CH_037_AB54",
+        "CH_041_AB54"
+      ],
+      "active_ch_values": [
+        {
+          "ch_sign": "CH_037",
+          "value": "wa",
+          "tier": "SPECULATIVE"
+        }
+      ],
+      "fmv_2022_dev_types": [
+        "a",
+        "e"
+      ],
+      "melchert_class": "regional_split",
+      "melchert_marker": "!!",
+      "marazzi_ductus": "synchronic_coexistence",
+      "graphic_phonetic_split": true,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": {
+        "column": "LA_PEAK_AEG",
+        "tokens": 15,
+        "share": 0.306,
+        "ratio_to_baseline": 3.41
+      },
+      "totals": {
+        "ch_tokens": 31,
+        "la_tokens": 49,
+        "ch_corpora": 5,
+        "la_corpora": 5
+      },
+      "regional_tokens": {
+        "CH_KN": 10,
+        "CH_MA_MU": 5,
+        "CH_MA_PAL": 8,
+        "CH_PE": 3,
+        "CH_OTHER": 5,
+        "LA_EARLY": 10,
+        "LA_HT": 14,
+        "LA_KH": 1,
+        "LA_ZA_EAST": 9,
+        "LA_PEAK_AEG": 15
+      },
+      "regional_docs": {
+        "CH_KN": 10,
+        "CH_MA_MU": 4,
+        "CH_MA_PAL": 8,
+        "CH_PE": 2,
+        "CH_OTHER": 5,
+        "LA_EARLY": 9,
+        "LA_HT": 13,
+        "LA_KH": 1,
+        "LA_ZA_EAST": 9,
+        "LA_PEAK_AEG": 15
+      },
+      "media_tokens": {
+        "ch_clay": 18,
+        "ch_seal": 6,
+        "ch_ceramic_stone": 3,
+        "la_admin_clay": 22,
+        "la_ritual_stone_metal": 20,
+        "la_ceramic_extemp": 3
+      },
+      "concentration": {
+        "ch_hhi": 0.232,
+        "la_hhi": 0.2511,
+        "ch_clay_share": 0.581,
+        "la_ritual_share": 0.408
+      }
+    },
+    {
+      "row_id": "AB55",
+      "role": "syllabogram",
+      "la_sign_id": "AB55",
+      "la_label": "NU",
+      "ch_sign_ids": [],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "local_adaptation",
+      "melchert_marker": "!",
+      "marazzi_ductus": "la_emergent",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 0,
+        "la_tokens": 60,
+        "ch_corpora": 0,
+        "la_corpora": 5
+      },
+      "regional_tokens": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 11,
+        "LA_HT": 28,
+        "LA_KH": 4,
+        "LA_ZA_EAST": 12,
+        "LA_PEAK_AEG": 5
+      },
+      "regional_docs": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 10,
+        "LA_HT": 24,
+        "LA_KH": 4,
+        "LA_ZA_EAST": 11,
+        "LA_PEAK_AEG": 5
+      },
+      "media_tokens": {
+        "ch_clay": 0,
+        "ch_seal": 0,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 42,
+        "la_ritual_stone_metal": 10,
+        "la_ceramic_extemp": 8
+      },
+      "concentration": {
+        "ch_hhi": null,
+        "la_hhi": 0.3028,
+        "ch_clay_share": null,
+        "la_ritual_share": 0.167
+      }
+    },
+    {
+      "row_id": "AB56",
+      "role": "syllabogram",
+      "la_sign_id": "AB56",
+      "la_label": "PA₃",
+      "ch_sign_ids": [],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "local_adaptation",
+      "melchert_marker": "!",
+      "marazzi_ductus": "la_emergent",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 0,
+        "la_tokens": 46,
+        "ch_corpora": 0,
+        "la_corpora": 4
+      },
+      "regional_tokens": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 8,
+        "LA_HT": 31,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 1,
+        "LA_PEAK_AEG": 6
+      },
+      "regional_docs": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 7,
+        "LA_HT": 24,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 1,
+        "LA_PEAK_AEG": 6
+      },
+      "media_tokens": {
+        "ch_clay": 0,
+        "ch_seal": 0,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 38,
+        "la_ritual_stone_metal": 3,
+        "la_ceramic_extemp": 4
+      },
+      "concentration": {
+        "ch_hhi": null,
+        "la_hhi": 0.5019,
+        "ch_clay_share": null,
+        "la_ritual_share": 0.065
+      }
+    },
+    {
+      "row_id": "AB57",
+      "role": "syllabogram",
+      "la_sign_id": "AB57",
+      "la_label": "JA",
+      "ch_sign_ids": [
+        "CH_038"
+      ],
+      "correspondence_ids": [
+        "CH_038_AB57"
+      ],
+      "active_ch_values": [
+        {
+          "ch_sign": "CH_038",
+          "value": "ja",
+          "tier": "CANDIDATE"
+        }
+      ],
+      "fmv_2022_dev_types": [
+        "a",
+        "b"
+      ],
+      "melchert_class": "pan_cretan_anchor",
+      "melchert_marker": "shaded",
+      "marazzi_ductus": "synchronic_coexistence",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": {
+        "column": "LA_PEAK_AEG",
+        "tokens": 52,
+        "share": 0.284,
+        "ratio_to_baseline": 3.17
+      },
+      "totals": {
+        "ch_tokens": 88,
+        "la_tokens": 183,
+        "ch_corpora": 5,
+        "la_corpora": 5
+      },
+      "regional_tokens": {
+        "CH_KN": 18,
+        "CH_MA_MU": 5,
+        "CH_MA_PAL": 14,
+        "CH_PE": 2,
+        "CH_OTHER": 49,
+        "LA_EARLY": 44,
+        "LA_HT": 54,
+        "LA_KH": 11,
+        "LA_ZA_EAST": 22,
+        "LA_PEAK_AEG": 52
+      },
+      "regional_docs": {
+        "CH_KN": 17,
+        "CH_MA_MU": 5,
+        "CH_MA_PAL": 14,
+        "CH_PE": 2,
+        "CH_OTHER": 47,
+        "LA_EARLY": 34,
+        "LA_HT": 42,
+        "LA_KH": 11,
+        "LA_ZA_EAST": 17,
+        "LA_PEAK_AEG": 32
+      },
+      "media_tokens": {
+        "ch_clay": 32,
+        "ch_seal": 52,
+        "ch_ceramic_stone": 1,
+        "la_admin_clay": 92,
+        "la_ritual_stone_metal": 66,
+        "la_ceramic_extemp": 22
+      },
+      "concentration": {
+        "ch_hhi": 0.3809,
+        "la_hhi": 0.2437,
+        "ch_clay_share": 0.364,
+        "la_ritual_share": 0.361
+      }
+    },
+    {
+      "row_id": "AB58",
+      "role": "syllabogram",
+      "la_sign_id": "AB58",
+      "la_label": "SU",
+      "ch_sign_ids": [
+        "CH_034",
+        "CH_035"
+      ],
+      "correspondence_ids": [
+        "CH_035_AB58"
+      ],
+      "active_ch_values": [
+        {
+          "ch_sign": "CH_034",
+          "value": "su",
+          "tier": "SPECULATIVE"
+        },
+        {
+          "ch_sign": "CH_035",
+          "value": "su",
+          "tier": "SPECULATIVE"
+        }
+      ],
+      "fmv_2022_dev_types": [
+        "a",
+        "e"
+      ],
+      "melchert_class": "regional_split",
+      "melchert_marker": "!!",
+      "marazzi_ductus": "synchronic_coexistence",
+      "graphic_phonetic_split": true,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 48,
+        "la_tokens": 57,
+        "ch_corpora": 5,
+        "la_corpora": 5
+      },
+      "regional_tokens": {
+        "CH_KN": 13,
+        "CH_MA_MU": 4,
+        "CH_MA_PAL": 12,
+        "CH_PE": 2,
+        "CH_OTHER": 17,
+        "LA_EARLY": 10,
+        "LA_HT": 31,
+        "LA_KH": 6,
+        "LA_ZA_EAST": 6,
+        "LA_PEAK_AEG": 4
+      },
+      "regional_docs": {
+        "CH_KN": 11,
+        "CH_MA_MU": 4,
+        "CH_MA_PAL": 10,
+        "CH_PE": 2,
+        "CH_OTHER": 15,
+        "LA_EARLY": 10,
+        "LA_HT": 27,
+        "LA_KH": 6,
+        "LA_ZA_EAST": 5,
+        "LA_PEAK_AEG": 4
+      },
+      "media_tokens": {
+        "ch_clay": 24,
+        "ch_seal": 19,
+        "ch_ceramic_stone": 3,
+        "la_admin_clay": 49,
+        "la_ritual_stone_metal": 5,
+        "la_ceramic_extemp": 3
+      },
+      "concentration": {
+        "ch_hhi": 0.27,
+        "la_hhi": 0.3536,
+        "ch_clay_share": 0.5,
+        "la_ritual_share": 0.088
+      }
+    },
+    {
+      "row_id": "AB59",
+      "role": "syllabogram",
+      "la_sign_id": "AB59",
+      "la_label": "TA",
+      "ch_sign_ids": [
+        "CH_034",
+        "CH_049"
+      ],
+      "correspondence_ids": [
+        "CH_034_AB59"
+      ],
+      "active_ch_values": [
+        {
+          "ch_sign": "CH_049",
+          "value": "ta",
+          "tier": "SPECULATIVE"
+        }
+      ],
+      "fmv_2022_dev_types": [
+        "b",
+        "c"
+      ],
+      "melchert_class": "regional_split",
+      "melchert_marker": "!!",
+      "marazzi_ductus": "synchronic_coexistence",
+      "graphic_phonetic_split": true,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 187,
+        "la_tokens": 171,
+        "ch_corpora": 5,
+        "la_corpora": 5
+      },
+      "regional_tokens": {
+        "CH_KN": 57,
+        "CH_MA_MU": 9,
+        "CH_MA_PAL": 30,
+        "CH_PE": 7,
+        "CH_OTHER": 84,
+        "LA_EARLY": 20,
+        "LA_HT": 79,
+        "LA_KH": 22,
+        "LA_ZA_EAST": 30,
+        "LA_PEAK_AEG": 20
+      },
+      "regional_docs": {
+        "CH_KN": 35,
+        "CH_MA_MU": 8,
+        "CH_MA_PAL": 26,
+        "CH_PE": 7,
+        "CH_OTHER": 68,
+        "LA_EARLY": 18,
+        "LA_HT": 69,
+        "LA_KH": 18,
+        "LA_ZA_EAST": 21,
+        "LA_PEAK_AEG": 18
+      },
+      "media_tokens": {
+        "ch_clay": 78,
+        "ch_seal": 92,
+        "ch_ceramic_stone": 7,
+        "la_admin_clay": 131,
+        "la_ritual_stone_metal": 27,
+        "la_ceramic_extemp": 9
+      },
+      "concentration": {
+        "ch_hhi": 0.3241,
+        "la_hhi": 0.2881,
+        "ch_clay_share": 0.417,
+        "la_ritual_share": 0.158
+      }
+    },
+    {
+      "row_id": "AB60",
+      "role": "syllabogram",
+      "la_sign_id": "AB60",
+      "la_label": "RA",
+      "ch_sign_ids": [
+        "CH_013",
+        "CH_095"
+      ],
+      "correspondence_ids": [
+        "CH_095_AB60"
+      ],
+      "active_ch_values": [
+        {
+          "ch_sign": "CH_013",
+          "value": "ra",
+          "tier": "SPECULATIVE"
+        },
+        {
+          "ch_sign": "CH_095",
+          "value": "ra",
+          "tier": "PROBABLE"
+        }
+      ],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "regional_split",
+      "melchert_marker": "!!",
+      "marazzi_ductus": "synchronic_coexistence",
+      "graphic_phonetic_split": true,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 47,
+        "la_tokens": 127,
+        "ch_corpora": 5,
+        "la_corpora": 5
+      },
+      "regional_tokens": {
+        "CH_KN": 14,
+        "CH_MA_MU": 1,
+        "CH_MA_PAL": 12,
+        "CH_PE": 3,
+        "CH_OTHER": 17,
+        "LA_EARLY": 20,
+        "LA_HT": 57,
+        "LA_KH": 10,
+        "LA_ZA_EAST": 21,
+        "LA_PEAK_AEG": 19
+      },
+      "regional_docs": {
+        "CH_KN": 13,
+        "CH_MA_MU": 1,
+        "CH_MA_PAL": 11,
+        "CH_PE": 3,
+        "CH_OTHER": 14,
+        "LA_EARLY": 17,
+        "LA_HT": 45,
+        "LA_KH": 10,
+        "LA_ZA_EAST": 18,
+        "LA_PEAK_AEG": 18
+      },
+      "media_tokens": {
+        "ch_clay": 25,
+        "ch_seal": 20,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 92,
+        "la_ritual_stone_metal": 22,
+        "la_ceramic_extemp": 9
+      },
+      "concentration": {
+        "ch_hhi": 0.2893,
+        "la_hhi": 0.2822,
+        "ch_clay_share": 0.532,
+        "la_ritual_share": 0.173
+      }
+    },
+    {
+      "row_id": "AB61",
+      "role": "syllabogram",
+      "la_sign_id": "AB61",
+      "la_label": "O",
+      "ch_sign_ids": [
+        "CH_009"
+      ],
+      "correspondence_ids": [
+        "CH_009_AB61"
+      ],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [
+        "a",
+        "d"
+      ],
+      "melchert_class": "regional_split",
+      "melchert_marker": "!!",
+      "marazzi_ductus": "synchronic_coexistence",
+      "graphic_phonetic_split": true,
+      "la_regional_peak": {
+        "column": "LA_KH",
+        "tokens": 11,
+        "share": 0.379,
+        "ratio_to_baseline": 3.61
+      },
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 14,
+        "la_tokens": 29,
+        "ch_corpora": 4,
+        "la_corpora": 5
+      },
+      "regional_tokens": {
+        "CH_KN": 6,
+        "CH_MA_MU": 2,
+        "CH_MA_PAL": 3,
+        "CH_PE": 0,
+        "CH_OTHER": 3,
+        "LA_EARLY": 5,
+        "LA_HT": 8,
+        "LA_KH": 11,
+        "LA_ZA_EAST": 4,
+        "LA_PEAK_AEG": 1
+      },
+      "regional_docs": {
+        "CH_KN": 6,
+        "CH_MA_MU": 2,
+        "CH_MA_PAL": 3,
+        "CH_PE": 0,
+        "CH_OTHER": 3,
+        "LA_EARLY": 5,
+        "LA_HT": 8,
+        "LA_KH": 11,
+        "LA_ZA_EAST": 3,
+        "LA_PEAK_AEG": 1
+      },
+      "media_tokens": {
+        "ch_clay": 11,
+        "ch_seal": 3,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 27,
+        "la_ritual_stone_metal": 1,
+        "la_ceramic_extemp": 1
+      },
+      "concentration": {
+        "ch_hhi": 0.2959,
+        "la_hhi": 0.2699,
+        "ch_clay_share": 0.786,
+        "la_ritual_share": 0.034
+      }
+    },
+    {
+      "row_id": "AB65",
+      "role": "syllabogram",
+      "la_sign_id": "AB65",
+      "la_label": "JU",
+      "ch_sign_ids": [],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "regional_split",
+      "melchert_marker": "!!",
+      "marazzi_ductus": "la_emergent",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": {
+        "column": "LA_ZA_EAST",
+        "tokens": 13,
+        "share": 0.351,
+        "ratio_to_baseline": 2.66
+      },
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 0,
+        "la_tokens": 37,
+        "ch_corpora": 0,
+        "la_corpora": 3
+      },
+      "regional_tokens": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 6,
+        "LA_HT": 18,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 13,
+        "LA_PEAK_AEG": 0
+      },
+      "regional_docs": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 6,
+        "LA_HT": 17,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 9,
+        "LA_PEAK_AEG": 0
+      },
+      "media_tokens": {
+        "ch_clay": 0,
+        "ch_seal": 0,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 33,
+        "la_ritual_stone_metal": 1,
+        "la_ceramic_extemp": 3
+      },
+      "concentration": {
+        "ch_hhi": null,
+        "la_hhi": 0.3864,
+        "ch_clay_share": null,
+        "la_ritual_share": 0.027
+      }
+    },
+    {
+      "row_id": "AB66",
+      "role": "syllabogram",
+      "la_sign_id": "AB66",
+      "la_label": "TA2",
+      "ch_sign_ids": [],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "local_adaptation",
+      "melchert_marker": "!",
+      "marazzi_ductus": "la_emergent",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 0,
+        "la_tokens": 18,
+        "ch_corpora": 0,
+        "la_corpora": 4
+      },
+      "regional_tokens": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 1,
+        "LA_HT": 10,
+        "LA_KH": 3,
+        "LA_ZA_EAST": 4,
+        "LA_PEAK_AEG": 0
+      },
+      "regional_docs": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 1,
+        "LA_HT": 10,
+        "LA_KH": 3,
+        "LA_ZA_EAST": 3,
+        "LA_PEAK_AEG": 0
+      },
+      "media_tokens": {
+        "ch_clay": 0,
+        "ch_seal": 0,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 18,
+        "la_ritual_stone_metal": 0,
+        "la_ceramic_extemp": 0
+      },
+      "concentration": {
+        "ch_hhi": null,
+        "la_hhi": 0.3889,
+        "ch_clay_share": null,
+        "la_ritual_share": 0.0
+      }
+    },
+    {
+      "row_id": "AB67",
+      "role": "syllabogram",
+      "la_sign_id": "AB67",
+      "la_label": "KI",
+      "ch_sign_ids": [
+        "CH_016"
+      ],
+      "correspondence_ids": [],
+      "active_ch_values": [
+        {
+          "ch_sign": "CH_016",
+          "value": "ki",
+          "tier": "CANDIDATE"
+        }
+      ],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "pan_cretan_anchor",
+      "melchert_marker": "shaded",
+      "marazzi_ductus": "synchronic_coexistence",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 27,
+        "la_tokens": 157,
+        "ch_corpora": 5,
+        "la_corpora": 5
+      },
+      "regional_tokens": {
+        "CH_KN": 6,
+        "CH_MA_MU": 2,
+        "CH_MA_PAL": 13,
+        "CH_PE": 2,
+        "CH_OTHER": 4,
+        "LA_EARLY": 14,
+        "LA_HT": 93,
+        "LA_KH": 11,
+        "LA_ZA_EAST": 29,
+        "LA_PEAK_AEG": 10
+      },
+      "regional_docs": {
+        "CH_KN": 4,
+        "CH_MA_MU": 2,
+        "CH_MA_PAL": 9,
+        "CH_PE": 2,
+        "CH_OTHER": 4,
+        "LA_EARLY": 12,
+        "LA_HT": 65,
+        "LA_KH": 10,
+        "LA_ZA_EAST": 21,
+        "LA_PEAK_AEG": 10
+      },
+      "media_tokens": {
+        "ch_clay": 20,
+        "ch_seal": 6,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 135,
+        "la_ritual_stone_metal": 9,
+        "la_ceramic_extemp": 11
+      },
+      "concentration": {
+        "ch_hhi": 0.3141,
+        "la_hhi": 0.4019,
+        "ch_clay_share": 0.741,
+        "la_ritual_share": 0.057
+      }
+    },
+    {
+      "row_id": "AB69",
+      "role": "syllabogram",
+      "la_sign_id": "AB69",
+      "la_label": "TU",
+      "ch_sign_ids": [],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "local_adaptation",
+      "melchert_marker": "!",
+      "marazzi_ductus": "la_emergent",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 0,
+        "la_tokens": 80,
+        "ch_corpora": 0,
+        "la_corpora": 5
+      },
+      "regional_tokens": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 4,
+        "LA_HT": 49,
+        "LA_KH": 5,
+        "LA_ZA_EAST": 14,
+        "LA_PEAK_AEG": 8
+      },
+      "regional_docs": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 4,
+        "LA_HT": 40,
+        "LA_KH": 5,
+        "LA_ZA_EAST": 10,
+        "LA_PEAK_AEG": 8
+      },
+      "media_tokens": {
+        "ch_clay": 0,
+        "ch_seal": 0,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 68,
+        "la_ritual_stone_metal": 7,
+        "la_ceramic_extemp": 3
+      },
+      "concentration": {
+        "ch_hhi": null,
+        "la_hhi": 0.4222,
+        "ch_clay_share": null,
+        "la_ritual_share": 0.087
+      }
+    },
+    {
+      "row_id": "AB70",
+      "role": "syllabogram",
+      "la_sign_id": "AB70",
+      "la_label": "KO",
+      "ch_sign_ids": [
+        "CH_002"
+      ],
+      "correspondence_ids": [
+        "CH_002_AB70"
+      ],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [
+        "a",
+        "b"
+      ],
+      "melchert_class": "regional_split",
+      "melchert_marker": "!!",
+      "marazzi_ductus": "linearised_continuation",
+      "graphic_phonetic_split": true,
+      "la_regional_peak": {
+        "column": "LA_ZA_EAST",
+        "tokens": 6,
+        "share": 0.429,
+        "ratio_to_baseline": 3.24
+      },
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 7,
+        "la_tokens": 14,
+        "ch_corpora": 2,
+        "la_corpora": 4
+      },
+      "regional_tokens": {
+        "CH_KN": 4,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 3,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 0,
+        "LA_HT": 6,
+        "LA_KH": 1,
+        "LA_ZA_EAST": 6,
+        "LA_PEAK_AEG": 1
+      },
+      "regional_docs": {
+        "CH_KN": 3,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 3,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 0,
+        "LA_HT": 6,
+        "LA_KH": 1,
+        "LA_ZA_EAST": 6,
+        "LA_PEAK_AEG": 1
+      },
+      "media_tokens": {
+        "ch_clay": 6,
+        "ch_seal": 0,
+        "ch_ceramic_stone": 1,
+        "la_admin_clay": 11,
+        "la_ritual_stone_metal": 1,
+        "la_ceramic_extemp": 1
+      },
+      "concentration": {
+        "ch_hhi": 0.5102,
+        "la_hhi": 0.3776,
+        "ch_clay_share": 0.857,
+        "la_ritual_share": 0.071
+      }
+    },
+    {
+      "row_id": "AB72",
+      "role": "syllabogram",
+      "la_sign_id": "AB72",
+      "la_label": "PE",
+      "ch_sign_ids": [],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "restricted",
+      "melchert_marker": "site",
+      "marazzi_ductus": "la_emergent",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 0,
+        "la_tokens": 0,
+        "ch_corpora": 0,
+        "la_corpora": 0
+      },
+      "regional_tokens": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "regional_docs": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "media_tokens": {
+        "ch_clay": 0,
+        "ch_seal": 0,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 0,
+        "la_ritual_stone_metal": 0,
+        "la_ceramic_extemp": 0
+      },
+      "concentration": {
+        "ch_hhi": null,
+        "la_hhi": null,
+        "ch_clay_share": null,
+        "la_ritual_share": null
+      }
+    },
+    {
+      "row_id": "AB73",
+      "role": "syllabogram",
+      "la_sign_id": "AB73",
+      "la_label": "MI",
+      "ch_sign_ids": [
+        "CH_007",
+        "CH_040"
+      ],
+      "correspondence_ids": [
+        "CH_007_AB73_alt"
+      ],
+      "active_ch_values": [
+        {
+          "ch_sign": "CH_040",
+          "value": "mi",
+          "tier": "SPECULATIVE"
+        }
+      ],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "regional_split",
+      "melchert_marker": "!!",
+      "marazzi_ductus": "synchronic_coexistence",
+      "graphic_phonetic_split": true,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 28,
+        "la_tokens": 135,
+        "ch_corpora": 5,
+        "la_corpora": 5
+      },
+      "regional_tokens": {
+        "CH_KN": 5,
+        "CH_MA_MU": 3,
+        "CH_MA_PAL": 10,
+        "CH_PE": 2,
+        "CH_OTHER": 8,
+        "LA_EARLY": 19,
+        "LA_HT": 65,
+        "LA_KH": 13,
+        "LA_ZA_EAST": 33,
+        "LA_PEAK_AEG": 5
+      },
+      "regional_docs": {
+        "CH_KN": 4,
+        "CH_MA_MU": 3,
+        "CH_MA_PAL": 9,
+        "CH_PE": 1,
+        "CH_OTHER": 8,
+        "LA_EARLY": 16,
+        "LA_HT": 52,
+        "LA_KH": 13,
+        "LA_ZA_EAST": 25,
+        "LA_PEAK_AEG": 5
+      },
+      "media_tokens": {
+        "ch_clay": 18,
+        "ch_seal": 8,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 115,
+        "la_ritual_stone_metal": 13,
+        "la_ceramic_extemp": 1
+      },
+      "concentration": {
+        "ch_hhi": 0.2577,
+        "la_hhi": 0.322,
+        "ch_clay_share": 0.643,
+        "la_ritual_share": 0.096
+      }
+    },
+    {
+      "row_id": "AB74",
+      "role": "syllabogram",
+      "la_sign_id": "AB74",
+      "la_label": "ZE",
+      "ch_sign_ids": [
+        "CH_045"
+      ],
+      "correspondence_ids": [
+        "CH_045_AB74"
+      ],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [
+        "a"
+      ],
+      "melchert_class": "local_adaptation",
+      "melchert_marker": "!",
+      "marazzi_ductus": "linearised_continuation",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 6,
+        "la_tokens": 48,
+        "ch_corpora": 3,
+        "la_corpora": 2
+      },
+      "regional_tokens": {
+        "CH_KN": 3,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 1,
+        "CH_OTHER": 2,
+        "LA_EARLY": 0,
+        "LA_HT": 41,
+        "LA_KH": 7,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "regional_docs": {
+        "CH_KN": 3,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 1,
+        "CH_OTHER": 2,
+        "LA_EARLY": 0,
+        "LA_HT": 41,
+        "LA_KH": 7,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "media_tokens": {
+        "ch_clay": 3,
+        "ch_seal": 1,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 48,
+        "la_ritual_stone_metal": 0,
+        "la_ceramic_extemp": 0
+      },
+      "concentration": {
+        "ch_hhi": 0.3889,
+        "la_hhi": 0.7509,
+        "ch_clay_share": 0.5,
+        "la_ritual_share": 0.0
+      }
+    },
+    {
+      "row_id": "AB75",
+      "role": "syllabogram",
+      "la_sign_id": "AB75",
+      "la_label": "WE",
+      "ch_sign_ids": [],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "restricted",
+      "melchert_marker": "site",
+      "marazzi_ductus": "la_emergent",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 0,
+        "la_tokens": 0,
+        "ch_corpora": 0,
+        "la_corpora": 0
+      },
+      "regional_tokens": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "regional_docs": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "media_tokens": {
+        "ch_clay": 0,
+        "ch_seal": 0,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 0,
+        "la_ritual_stone_metal": 0,
+        "la_ceramic_extemp": 0
+      },
+      "concentration": {
+        "ch_hhi": null,
+        "la_hhi": null,
+        "ch_clay_share": null,
+        "la_ritual_share": null
+      }
+    },
+    {
+      "row_id": "AB76",
+      "role": "syllabogram",
+      "la_sign_id": "AB76",
+      "la_label": "RA2",
+      "ch_sign_ids": [
+        "CH_069"
+      ],
+      "correspondence_ids": [
+        "CH_069_AB76"
+      ],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "local_adaptation",
+      "melchert_marker": "!",
+      "marazzi_ductus": "linearised_continuation",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 4,
+        "la_tokens": 51,
+        "ch_corpora": 2,
+        "la_corpora": 3
+      },
+      "regional_tokens": {
+        "CH_KN": 3,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 1,
+        "LA_EARLY": 2,
+        "LA_HT": 45,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 4,
+        "LA_PEAK_AEG": 0
+      },
+      "regional_docs": {
+        "CH_KN": 3,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 1,
+        "LA_EARLY": 2,
+        "LA_HT": 41,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 4,
+        "LA_PEAK_AEG": 0
+      },
+      "media_tokens": {
+        "ch_clay": 3,
+        "ch_seal": 1,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 48,
+        "la_ritual_stone_metal": 2,
+        "la_ceramic_extemp": 1
+      },
+      "concentration": {
+        "ch_hhi": 0.625,
+        "la_hhi": 0.7862,
+        "ch_clay_share": 0.75,
+        "la_ritual_share": 0.039
+      }
+    },
+    {
+      "row_id": "AB77",
+      "role": "syllabogram",
+      "la_sign_id": "AB77",
+      "la_label": "KA",
+      "ch_sign_ids": [
+        "CH_047"
+      ],
+      "correspondence_ids": [
+        "CH_047_AB77"
+      ],
+      "active_ch_values": [
+        {
+          "ch_sign": "CH_047",
+          "value": "ka",
+          "tier": "CANDIDATE"
+        }
+      ],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "pan_cretan_anchor",
+      "melchert_marker": "shaded",
+      "marazzi_ductus": "synchronic_coexistence",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 24,
+        "la_tokens": 300,
+        "ch_corpora": 5,
+        "la_corpora": 5
+      },
+      "regional_tokens": {
+        "CH_KN": 14,
+        "CH_MA_MU": 1,
+        "CH_MA_PAL": 3,
+        "CH_PE": 1,
+        "CH_OTHER": 5,
+        "LA_EARLY": 14,
+        "LA_HT": 239,
+        "LA_KH": 11,
+        "LA_ZA_EAST": 19,
+        "LA_PEAK_AEG": 17
+      },
+      "regional_docs": {
+        "CH_KN": 11,
+        "CH_MA_MU": 1,
+        "CH_MA_PAL": 3,
+        "CH_PE": 1,
+        "CH_OTHER": 4,
+        "LA_EARLY": 13,
+        "LA_HT": 219,
+        "LA_KH": 11,
+        "LA_ZA_EAST": 15,
+        "LA_PEAK_AEG": 16
+      },
+      "media_tokens": {
+        "ch_clay": 19,
+        "ch_seal": 5,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 277,
+        "la_ritual_stone_metal": 13,
+        "la_ceramic_extemp": 8
+      },
+      "concentration": {
+        "ch_hhi": 0.4028,
+        "la_hhi": 0.6454,
+        "ch_clay_share": 0.792,
+        "la_ritual_share": 0.043
+      }
+    },
+    {
+      "row_id": "AB78",
+      "role": "syllabogram",
+      "la_sign_id": "AB78",
+      "la_label": "QE",
+      "ch_sign_ids": [],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "local_adaptation",
+      "melchert_marker": "!",
+      "marazzi_ductus": "la_emergent",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 0,
+        "la_tokens": 56,
+        "ch_corpora": 0,
+        "la_corpora": 5
+      },
+      "regional_tokens": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 6,
+        "LA_HT": 39,
+        "LA_KH": 2,
+        "LA_ZA_EAST": 7,
+        "LA_PEAK_AEG": 2
+      },
+      "regional_docs": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 6,
+        "LA_HT": 36,
+        "LA_KH": 2,
+        "LA_ZA_EAST": 7,
+        "LA_PEAK_AEG": 1
+      },
+      "media_tokens": {
+        "ch_clay": 0,
+        "ch_seal": 0,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 50,
+        "la_ritual_stone_metal": 2,
+        "la_ceramic_extemp": 1
+      },
+      "concentration": {
+        "ch_hhi": null,
+        "la_hhi": 0.5147,
+        "ch_clay_share": null,
+        "la_ritual_share": 0.036
+      }
+    },
+    {
+      "row_id": "AB79",
+      "role": "syllabogram",
+      "la_sign_id": "AB79",
+      "la_label": "ZU",
+      "ch_sign_ids": [
+        "CH_005"
+      ],
+      "correspondence_ids": [
+        "CH_005_AB79"
+      ],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "regional_split",
+      "melchert_marker": "!!",
+      "marazzi_ductus": "synchronic_coexistence",
+      "graphic_phonetic_split": true,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 53,
+        "la_tokens": 31,
+        "ch_corpora": 4,
+        "la_corpora": 5
+      },
+      "regional_tokens": {
+        "CH_KN": 12,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 4,
+        "CH_PE": 2,
+        "CH_OTHER": 35,
+        "LA_EARLY": 7,
+        "LA_HT": 18,
+        "LA_KH": 2,
+        "LA_ZA_EAST": 3,
+        "LA_PEAK_AEG": 1
+      },
+      "regional_docs": {
+        "CH_KN": 12,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 4,
+        "CH_PE": 1,
+        "CH_OTHER": 34,
+        "LA_EARLY": 7,
+        "LA_HT": 18,
+        "LA_KH": 2,
+        "LA_ZA_EAST": 3,
+        "LA_PEAK_AEG": 1
+      },
+      "media_tokens": {
+        "ch_clay": 15,
+        "ch_seal": 33,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 27,
+        "la_ritual_stone_metal": 1,
+        "la_ceramic_extemp": 3
+      },
+      "concentration": {
+        "ch_hhi": 0.4945,
+        "la_hhi": 0.4027,
+        "ch_clay_share": 0.283,
+        "la_ritual_share": 0.032
+      }
+    },
+    {
+      "row_id": "AB80",
+      "role": "syllabogram",
+      "la_sign_id": "AB80",
+      "la_label": "MA",
+      "ch_sign_ids": [
+        "CH_054"
+      ],
+      "correspondence_ids": [
+        "chla_corpus_054"
+      ],
+      "active_ch_values": [
+        {
+          "ch_sign": "CH_054",
+          "value": "ma",
+          "tier": "CANDIDATE"
+        }
+      ],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "pan_cretan_anchor",
+      "melchert_marker": "shaded",
+      "marazzi_ductus": "synchronic_coexistence",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 23,
+        "la_tokens": 126,
+        "ch_corpora": 4,
+        "la_corpora": 5
+      },
+      "regional_tokens": {
+        "CH_KN": 12,
+        "CH_MA_MU": 2,
+        "CH_MA_PAL": 1,
+        "CH_PE": 0,
+        "CH_OTHER": 8,
+        "LA_EARLY": 19,
+        "LA_HT": 59,
+        "LA_KH": 6,
+        "LA_ZA_EAST": 31,
+        "LA_PEAK_AEG": 11
+      },
+      "regional_docs": {
+        "CH_KN": 9,
+        "CH_MA_MU": 2,
+        "CH_MA_PAL": 1,
+        "CH_PE": 0,
+        "CH_OTHER": 7,
+        "LA_EARLY": 15,
+        "LA_HT": 43,
+        "LA_KH": 6,
+        "LA_ZA_EAST": 23,
+        "LA_PEAK_AEG": 11
+      },
+      "media_tokens": {
+        "ch_clay": 16,
+        "ch_seal": 7,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 101,
+        "la_ritual_stone_metal": 14,
+        "la_ceramic_extemp": 6
+      },
+      "concentration": {
+        "ch_hhi": 0.4026,
+        "la_hhi": 0.3124,
+        "ch_clay_share": 0.696,
+        "la_ritual_share": 0.111
+      }
+    },
+    {
+      "row_id": "AB81",
+      "role": "syllabogram",
+      "la_sign_id": "AB81",
+      "la_label": "KU",
+      "ch_sign_ids": [
+        "CH_073"
+      ],
+      "correspondence_ids": [],
+      "active_ch_values": [
+        {
+          "ch_sign": "CH_073",
+          "value": "ku",
+          "tier": "CANDIDATE"
+        }
+      ],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "pan_cretan_anchor",
+      "melchert_marker": "shaded",
+      "marazzi_ductus": "synchronic_coexistence",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 8,
+        "la_tokens": 322,
+        "ch_corpora": 3,
+        "la_corpora": 5
+      },
+      "regional_tokens": {
+        "CH_KN": 2,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 5,
+        "CH_PE": 0,
+        "CH_OTHER": 1,
+        "LA_EARLY": 15,
+        "LA_HT": 274,
+        "LA_KH": 8,
+        "LA_ZA_EAST": 22,
+        "LA_PEAK_AEG": 3
+      },
+      "regional_docs": {
+        "CH_KN": 1,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 4,
+        "CH_PE": 0,
+        "CH_OTHER": 1,
+        "LA_EARLY": 10,
+        "LA_HT": 231,
+        "LA_KH": 7,
+        "LA_ZA_EAST": 19,
+        "LA_PEAK_AEG": 3
+      },
+      "media_tokens": {
+        "ch_clay": 6,
+        "ch_seal": 2,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 311,
+        "la_ritual_stone_metal": 4,
+        "la_ceramic_extemp": 5
+      },
+      "concentration": {
+        "ch_hhi": 0.4688,
+        "la_hhi": 0.7316,
+        "ch_clay_share": 0.75,
+        "la_ritual_share": 0.012
+      }
+    },
+    {
+      "row_id": "AB082",
+      "role": "syllabogram",
+      "la_sign_id": "AB082",
+      "la_label": "*82",
+      "ch_sign_ids": [],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "restricted",
+      "melchert_marker": "site",
+      "marazzi_ductus": "la_emergent",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 0,
+        "la_tokens": 3,
+        "ch_corpora": 0,
+        "la_corpora": 2
+      },
+      "regional_tokens": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 2,
+        "LA_ZA_EAST": 1,
+        "LA_PEAK_AEG": 0
+      },
+      "regional_docs": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 2,
+        "LA_ZA_EAST": 1,
+        "LA_PEAK_AEG": 0
+      },
+      "media_tokens": {
+        "ch_clay": 0,
+        "ch_seal": 0,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 3,
+        "la_ritual_stone_metal": 0,
+        "la_ceramic_extemp": 0
+      },
+      "concentration": {
+        "ch_hhi": null,
+        "la_hhi": 0.5556,
+        "ch_clay_share": null,
+        "la_ritual_share": 0.0
+      }
+    },
+    {
+      "row_id": "AB85",
+      "role": "syllabogram",
+      "la_sign_id": "AB85",
+      "la_label": "AU",
+      "ch_sign_ids": [
+        "CH_017"
+      ],
+      "correspondence_ids": [
+        "CH_017_AB85"
+      ],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "regional_split",
+      "melchert_marker": "!!",
+      "marazzi_ductus": "synchronic_coexistence",
+      "graphic_phonetic_split": true,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 6,
+        "la_tokens": 8,
+        "ch_corpora": 4,
+        "la_corpora": 5
+      },
+      "regional_tokens": {
+        "CH_KN": 3,
+        "CH_MA_MU": 1,
+        "CH_MA_PAL": 1,
+        "CH_PE": 0,
+        "CH_OTHER": 1,
+        "LA_EARLY": 2,
+        "LA_HT": 2,
+        "LA_KH": 1,
+        "LA_ZA_EAST": 2,
+        "LA_PEAK_AEG": 1
+      },
+      "regional_docs": {
+        "CH_KN": 3,
+        "CH_MA_MU": 1,
+        "CH_MA_PAL": 1,
+        "CH_PE": 0,
+        "CH_OTHER": 1,
+        "LA_EARLY": 2,
+        "LA_HT": 2,
+        "LA_KH": 1,
+        "LA_ZA_EAST": 2,
+        "LA_PEAK_AEG": 1
+      },
+      "media_tokens": {
+        "ch_clay": 4,
+        "ch_seal": 2,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 5,
+        "la_ritual_stone_metal": 1,
+        "la_ceramic_extemp": 0
+      },
+      "concentration": {
+        "ch_hhi": 0.3333,
+        "la_hhi": 0.2188,
+        "ch_clay_share": 0.667,
+        "la_ritual_share": 0.125
+      }
+    },
+    {
+      "row_id": "AB86",
+      "role": "syllabogram",
+      "la_sign_id": "AB86",
+      "la_label": "*86",
+      "ch_sign_ids": [
+        "CH_040"
+      ],
+      "correspondence_ids": [
+        "CH_040_AB86"
+      ],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "regional_split",
+      "melchert_marker": "!!",
+      "marazzi_ductus": "synchronic_coexistence",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": {
+        "column": "LA_KH",
+        "tokens": 14,
+        "share": 0.583,
+        "ratio_to_baseline": 5.55
+      },
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 19,
+        "la_tokens": 24,
+        "ch_corpora": 5,
+        "la_corpora": 3
+      },
+      "regional_tokens": {
+        "CH_KN": 3,
+        "CH_MA_MU": 2,
+        "CH_MA_PAL": 7,
+        "CH_PE": 2,
+        "CH_OTHER": 5,
+        "LA_EARLY": 0,
+        "LA_HT": 9,
+        "LA_KH": 14,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 1
+      },
+      "regional_docs": {
+        "CH_KN": 2,
+        "CH_MA_MU": 2,
+        "CH_MA_PAL": 7,
+        "CH_PE": 1,
+        "CH_OTHER": 5,
+        "LA_EARLY": 0,
+        "LA_HT": 8,
+        "LA_KH": 14,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 1
+      },
+      "media_tokens": {
+        "ch_clay": 12,
+        "ch_seal": 5,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 23,
+        "la_ritual_stone_metal": 0,
+        "la_ceramic_extemp": 1
+      },
+      "concentration": {
+        "ch_hhi": 0.2521,
+        "la_hhi": 0.4826,
+        "ch_clay_share": 0.632,
+        "la_ritual_share": 0.0
+      }
+    },
+    {
+      "row_id": "AB118",
+      "role": "syllabogram",
+      "la_sign_id": "AB118",
+      "la_label": "*118",
+      "ch_sign_ids": [],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "local_adaptation",
+      "melchert_marker": "!",
+      "marazzi_ductus": "la_emergent",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 0,
+        "la_tokens": 26,
+        "ch_corpora": 0,
+        "la_corpora": 4
+      },
+      "regional_tokens": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 4,
+        "LA_HT": 14,
+        "LA_KH": 3,
+        "LA_ZA_EAST": 5,
+        "LA_PEAK_AEG": 0
+      },
+      "regional_docs": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 4,
+        "LA_HT": 12,
+        "LA_KH": 3,
+        "LA_ZA_EAST": 5,
+        "LA_PEAK_AEG": 0
+      },
+      "media_tokens": {
+        "ch_clay": 0,
+        "ch_seal": 0,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 24,
+        "la_ritual_stone_metal": 2,
+        "la_ceramic_extemp": 0
+      },
+      "concentration": {
+        "ch_hhi": null,
+        "la_hhi": 0.3639,
+        "ch_clay_share": null,
+        "la_ritual_share": 0.077
+      }
+    },
+    {
+      "row_id": "AB164",
+      "role": "syllabogram",
+      "la_sign_id": "AB164",
+      "la_label": "*164",
+      "ch_sign_ids": [],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "regional_split",
+      "melchert_marker": "!!",
+      "marazzi_ductus": "la_emergent",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": {
+        "column": "LA_KH",
+        "tokens": 12,
+        "share": 0.8,
+        "ratio_to_baseline": 7.61
+      },
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 0,
+        "la_tokens": 15,
+        "ch_corpora": 0,
+        "la_corpora": 3
+      },
+      "regional_tokens": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 0,
+        "LA_HT": 2,
+        "LA_KH": 12,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 1
+      },
+      "regional_docs": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 0,
+        "LA_HT": 2,
+        "LA_KH": 12,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 1
+      },
+      "media_tokens": {
+        "ch_clay": 0,
+        "ch_seal": 0,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 14,
+        "la_ritual_stone_metal": 0,
+        "la_ceramic_extemp": 0
+      },
+      "concentration": {
+        "ch_hhi": null,
+        "la_hhi": 0.6622,
+        "ch_clay_share": null,
+        "la_ritual_share": 0.0
+      }
+    },
+    {
+      "row_id": "A21F",
+      "role": "syllabogram",
+      "la_sign_id": "A21F",
+      "la_label": "*21F",
+      "ch_sign_ids": [],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "local_adaptation",
+      "melchert_marker": "!",
+      "marazzi_ductus": "la_emergent",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 0,
+        "la_tokens": 33,
+        "ch_corpora": 0,
+        "la_corpora": 5
+      },
+      "regional_tokens": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 5,
+        "LA_HT": 16,
+        "LA_KH": 2,
+        "LA_ZA_EAST": 9,
+        "LA_PEAK_AEG": 1
+      },
+      "regional_docs": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 4,
+        "LA_HT": 16,
+        "LA_KH": 2,
+        "LA_ZA_EAST": 6,
+        "LA_PEAK_AEG": 1
+      },
+      "media_tokens": {
+        "ch_clay": 0,
+        "ch_seal": 0,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 33,
+        "la_ritual_stone_metal": 0,
+        "la_ceramic_extemp": 0
+      },
+      "concentration": {
+        "ch_hhi": null,
+        "la_hhi": 0.337,
+        "ch_clay_share": null,
+        "la_ritual_share": 0.0
+      }
+    },
+    {
+      "row_id": "A301",
+      "role": "syllabogram",
+      "la_sign_id": "A301",
+      "la_label": "*301",
+      "ch_sign_ids": [],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "local_adaptation",
+      "melchert_marker": "!",
+      "marazzi_ductus": "la_emergent",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 0,
+        "la_tokens": 306,
+        "ch_corpora": 0,
+        "la_corpora": 5
+      },
+      "regional_tokens": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 4,
+        "LA_HT": 257,
+        "LA_KH": 21,
+        "LA_ZA_EAST": 7,
+        "LA_PEAK_AEG": 17
+      },
+      "regional_docs": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 4,
+        "LA_HT": 247,
+        "LA_KH": 21,
+        "LA_ZA_EAST": 7,
+        "LA_PEAK_AEG": 17
+      },
+      "media_tokens": {
+        "ch_clay": 0,
+        "ch_seal": 0,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 283,
+        "la_ritual_stone_metal": 18,
+        "la_ceramic_extemp": 3
+      },
+      "concentration": {
+        "ch_hhi": null,
+        "la_hhi": 0.7139,
+        "ch_clay_share": null,
+        "la_ritual_share": 0.059
+      }
+    },
+    {
+      "row_id": "A305",
+      "role": "syllabogram",
+      "la_sign_id": "A305",
+      "la_label": "*305",
+      "ch_sign_ids": [],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "local_adaptation",
+      "melchert_marker": "!",
+      "marazzi_ductus": "la_emergent",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 0,
+        "la_tokens": 20,
+        "ch_corpora": 0,
+        "la_corpora": 4
+      },
+      "regional_tokens": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 2,
+        "LA_HT": 16,
+        "LA_KH": 1,
+        "LA_ZA_EAST": 1,
+        "LA_PEAK_AEG": 0
+      },
+      "regional_docs": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 2,
+        "LA_HT": 15,
+        "LA_KH": 1,
+        "LA_ZA_EAST": 1,
+        "LA_PEAK_AEG": 0
+      },
+      "media_tokens": {
+        "ch_clay": 0,
+        "ch_seal": 0,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 19,
+        "la_ritual_stone_metal": 0,
+        "la_ceramic_extemp": 1
+      },
+      "concentration": {
+        "ch_hhi": null,
+        "la_hhi": 0.655,
+        "ch_clay_share": null,
+        "la_ritual_share": 0.0
+      }
+    },
+    {
+      "row_id": "A306",
+      "role": "syllabogram",
+      "la_sign_id": "A306",
+      "la_label": "*306",
+      "ch_sign_ids": [],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "regional_split",
+      "melchert_marker": "!!",
+      "marazzi_ductus": "la_emergent",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": {
+        "column": "LA_KH",
+        "tokens": 12,
+        "share": 0.522,
+        "ratio_to_baseline": 4.96
+      },
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 0,
+        "la_tokens": 23,
+        "ch_corpora": 0,
+        "la_corpora": 3
+      },
+      "regional_tokens": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 1,
+        "LA_HT": 10,
+        "LA_KH": 12,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "regional_docs": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 1,
+        "LA_HT": 9,
+        "LA_KH": 11,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "media_tokens": {
+        "ch_clay": 0,
+        "ch_seal": 0,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 22,
+        "la_ritual_stone_metal": 0,
+        "la_ceramic_extemp": 1
+      },
+      "concentration": {
+        "ch_hhi": null,
+        "la_hhi": 0.4631,
+        "ch_clay_share": null,
+        "la_ritual_share": 0.0
+      }
+    },
+    {
+      "row_id": "A310",
+      "role": "syllabogram",
+      "la_sign_id": "A310",
+      "la_label": "*310",
+      "ch_sign_ids": [],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "restricted",
+      "melchert_marker": "site",
+      "marazzi_ductus": "la_emergent",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 0,
+        "la_tokens": 10,
+        "ch_corpora": 0,
+        "la_corpora": 3
+      },
+      "regional_tokens": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 2,
+        "LA_HT": 7,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 1,
+        "LA_PEAK_AEG": 0
+      },
+      "regional_docs": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 2,
+        "LA_HT": 7,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 1,
+        "LA_PEAK_AEG": 0
+      },
+      "media_tokens": {
+        "ch_clay": 0,
+        "ch_seal": 0,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 9,
+        "la_ritual_stone_metal": 1,
+        "la_ceramic_extemp": 0
+      },
+      "concentration": {
+        "ch_hhi": null,
+        "la_hhi": 0.54,
+        "ch_clay_share": null,
+        "la_ritual_share": 0.1
+      }
+    },
+    {
+      "row_id": "A312",
+      "role": "syllabogram",
+      "la_sign_id": "A312",
+      "la_label": "*312",
+      "ch_sign_ids": [],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "restricted",
+      "melchert_marker": "site",
+      "marazzi_ductus": "la_emergent",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 0,
+        "la_tokens": 9,
+        "ch_corpora": 0,
+        "la_corpora": 4
+      },
+      "regional_tokens": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 1,
+        "LA_HT": 6,
+        "LA_KH": 1,
+        "LA_ZA_EAST": 1,
+        "LA_PEAK_AEG": 0
+      },
+      "regional_docs": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 1,
+        "LA_HT": 6,
+        "LA_KH": 1,
+        "LA_ZA_EAST": 1,
+        "LA_PEAK_AEG": 0
+      },
+      "media_tokens": {
+        "ch_clay": 0,
+        "ch_seal": 0,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 9,
+        "la_ritual_stone_metal": 0,
+        "la_ceramic_extemp": 0
+      },
+      "concentration": {
+        "ch_hhi": null,
+        "la_hhi": 0.4815,
+        "ch_clay_share": null,
+        "la_ritual_share": 0.0
+      }
+    },
+    {
+      "row_id": "A314",
+      "role": "syllabogram",
+      "la_sign_id": "A314",
+      "la_label": "*314",
+      "ch_sign_ids": [],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "restricted",
+      "melchert_marker": "site",
+      "marazzi_ductus": "la_emergent",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 0,
+        "la_tokens": 6,
+        "ch_corpora": 0,
+        "la_corpora": 3
+      },
+      "regional_tokens": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 4,
+        "LA_HT": 1,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 1
+      },
+      "regional_docs": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 4,
+        "LA_HT": 1,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 1
+      },
+      "media_tokens": {
+        "ch_clay": 0,
+        "ch_seal": 0,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 5,
+        "la_ritual_stone_metal": 1,
+        "la_ceramic_extemp": 0
+      },
+      "concentration": {
+        "ch_hhi": null,
+        "la_hhi": 0.5,
+        "ch_clay_share": null,
+        "la_ritual_share": 0.167
+      }
+    },
+    {
+      "row_id": "A320",
+      "role": "syllabogram",
+      "la_sign_id": "A320",
+      "la_label": "*320",
+      "ch_sign_ids": [],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "restricted",
+      "melchert_marker": "site",
+      "marazzi_ductus": "la_emergent",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 0,
+        "la_tokens": 5,
+        "ch_corpora": 0,
+        "la_corpora": 1
+      },
+      "regional_tokens": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 5,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "regional_docs": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 4,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "media_tokens": {
+        "ch_clay": 0,
+        "ch_seal": 0,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 5,
+        "la_ritual_stone_metal": 0,
+        "la_ceramic_extemp": 0
+      },
+      "concentration": {
+        "ch_hhi": null,
+        "la_hhi": 1.0,
+        "ch_clay_share": null,
+        "la_ritual_share": 0.0
+      }
+    },
+    {
+      "row_id": "A324",
+      "role": "syllabogram",
+      "la_sign_id": "A324",
+      "la_label": "*324",
+      "ch_sign_ids": [],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "restricted",
+      "melchert_marker": "site",
+      "marazzi_ductus": "la_emergent",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 0,
+        "la_tokens": 3,
+        "ch_corpora": 0,
+        "la_corpora": 1
+      },
+      "regional_tokens": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 0,
+        "LA_HT": 3,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "regional_docs": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 0,
+        "LA_HT": 3,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "media_tokens": {
+        "ch_clay": 0,
+        "ch_seal": 0,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 3,
+        "la_ritual_stone_metal": 0,
+        "la_ceramic_extemp": 0
+      },
+      "concentration": {
+        "ch_hhi": null,
+        "la_hhi": 1.0,
+        "ch_clay_share": null,
+        "la_ritual_share": 0.0
+      }
+    },
+    {
+      "row_id": "A325",
+      "role": "syllabogram",
+      "la_sign_id": "A325",
+      "la_label": "*325",
+      "ch_sign_ids": [],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "restricted",
+      "melchert_marker": "site",
+      "marazzi_ductus": "la_emergent",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 0,
+        "la_tokens": 4,
+        "ch_corpora": 0,
+        "la_corpora": 2
+      },
+      "regional_tokens": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 1,
+        "LA_HT": 3,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "regional_docs": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 1,
+        "LA_HT": 2,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "media_tokens": {
+        "ch_clay": 0,
+        "ch_seal": 0,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 4,
+        "la_ritual_stone_metal": 0,
+        "la_ceramic_extemp": 0
+      },
+      "concentration": {
+        "ch_hhi": null,
+        "la_hhi": 0.625,
+        "ch_clay_share": null,
+        "la_ritual_share": 0.0
+      }
+    },
+    {
+      "row_id": "A329",
+      "role": "syllabogram",
+      "la_sign_id": "A329",
+      "la_label": "*329",
+      "ch_sign_ids": [],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "restricted",
+      "melchert_marker": "site",
+      "marazzi_ductus": "la_emergent",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 0,
+        "la_tokens": 2,
+        "ch_corpora": 0,
+        "la_corpora": 1
+      },
+      "regional_tokens": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 0,
+        "LA_HT": 2,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "regional_docs": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 0,
+        "LA_HT": 2,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "media_tokens": {
+        "ch_clay": 0,
+        "ch_seal": 0,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 2,
+        "la_ritual_stone_metal": 0,
+        "la_ceramic_extemp": 0
+      },
+      "concentration": {
+        "ch_hhi": null,
+        "la_hhi": 1.0,
+        "ch_clay_share": null,
+        "la_ritual_share": 0.0
+      }
+    },
+    {
+      "row_id": "A333",
+      "role": "syllabogram",
+      "la_sign_id": "A333",
+      "la_label": "*333",
+      "ch_sign_ids": [],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "restricted",
+      "melchert_marker": "site",
+      "marazzi_ductus": "la_emergent",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 0,
+        "la_tokens": 3,
+        "ch_corpora": 0,
+        "la_corpora": 2
+      },
+      "regional_tokens": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 0,
+        "LA_HT": 2,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 1,
+        "LA_PEAK_AEG": 0
+      },
+      "regional_docs": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 0,
+        "LA_HT": 2,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 1,
+        "LA_PEAK_AEG": 0
+      },
+      "media_tokens": {
+        "ch_clay": 0,
+        "ch_seal": 0,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 2,
+        "la_ritual_stone_metal": 0,
+        "la_ceramic_extemp": 0
+      },
+      "concentration": {
+        "ch_hhi": null,
+        "la_hhi": 0.5556,
+        "ch_clay_share": null,
+        "la_ritual_share": 0.0
+      }
+    },
+    {
+      "row_id": "A350",
+      "role": "syllabogram",
+      "la_sign_id": "A350",
+      "la_label": "*350",
+      "ch_sign_ids": [],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "restricted",
+      "melchert_marker": "site",
+      "marazzi_ductus": "la_emergent",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 0,
+        "la_tokens": 1,
+        "ch_corpora": 0,
+        "la_corpora": 1
+      },
+      "regional_tokens": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 1,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "regional_docs": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 1,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "media_tokens": {
+        "ch_clay": 0,
+        "ch_seal": 0,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 1,
+        "la_ritual_stone_metal": 0,
+        "la_ceramic_extemp": 0
+      },
+      "concentration": {
+        "ch_hhi": null,
+        "la_hhi": 1.0,
+        "ch_clay_share": null,
+        "la_ritual_share": 0.0
+      }
+    },
+    {
+      "row_id": "A362",
+      "role": "syllabogram",
+      "la_sign_id": "A362",
+      "la_label": "*362",
+      "ch_sign_ids": [],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "restricted",
+      "melchert_marker": "site",
+      "marazzi_ductus": "la_emergent",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 0,
+        "la_tokens": 1,
+        "ch_corpora": 0,
+        "la_corpora": 1
+      },
+      "regional_tokens": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 1,
+        "LA_PEAK_AEG": 0
+      },
+      "regional_docs": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 1,
+        "LA_PEAK_AEG": 0
+      },
+      "media_tokens": {
+        "ch_clay": 0,
+        "ch_seal": 0,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 1,
+        "la_ritual_stone_metal": 0,
+        "la_ceramic_extemp": 0
+      },
+      "concentration": {
+        "ch_hhi": null,
+        "la_hhi": 1.0,
+        "ch_clay_share": null,
+        "la_ritual_share": 0.0
+      }
+    },
+    {
+      "row_id": "A364",
+      "role": "syllabogram",
+      "la_sign_id": "A364",
+      "la_label": "*364",
+      "ch_sign_ids": [],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "restricted",
+      "melchert_marker": "site",
+      "marazzi_ductus": "la_emergent",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 0,
+        "la_tokens": 1,
+        "ch_corpora": 0,
+        "la_corpora": 1
+      },
+      "regional_tokens": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 1,
+        "LA_PEAK_AEG": 0
+      },
+      "regional_docs": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 1,
+        "LA_PEAK_AEG": 0
+      },
+      "media_tokens": {
+        "ch_clay": 0,
+        "ch_seal": 0,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 1,
+        "la_ritual_stone_metal": 0,
+        "la_ceramic_extemp": 0
+      },
+      "concentration": {
+        "ch_hhi": null,
+        "la_hhi": 1.0,
+        "ch_clay_share": null,
+        "la_ritual_share": 0.0
+      }
+    },
+    {
+      "row_id": "A802",
+      "role": "syllabogram",
+      "la_sign_id": "A802",
+      "la_label": "*802",
+      "ch_sign_ids": [],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "restricted",
+      "melchert_marker": "site",
+      "marazzi_ductus": "la_emergent",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 0,
+        "la_tokens": 0,
+        "ch_corpora": 0,
+        "la_corpora": 0
+      },
+      "regional_tokens": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "regional_docs": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "media_tokens": {
+        "ch_clay": 0,
+        "ch_seal": 0,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 0,
+        "la_ritual_stone_metal": 0,
+        "la_ceramic_extemp": 0
+      },
+      "concentration": {
+        "ch_hhi": null,
+        "la_hhi": null,
+        "ch_clay_share": null,
+        "la_ritual_share": null
+      }
+    },
+    {
+      "row_id": "CH_014",
+      "role": "ch_syllabogram_or_emblem",
+      "la_sign_id": null,
+      "la_label": null,
+      "ch_sign_ids": [
+        "CH_014"
+      ],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "restricted",
+      "melchert_marker": "site",
+      "marazzi_ductus": "seal_hypergraphic_only",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 5,
+        "la_tokens": 0,
+        "ch_corpora": 2,
+        "la_corpora": 0
+      },
+      "regional_tokens": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 1,
+        "CH_PE": 0,
+        "CH_OTHER": 4,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "regional_docs": {
+        "CH_KN": 0,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 1,
+        "CH_PE": 0,
+        "CH_OTHER": 4,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "media_tokens": {
+        "ch_clay": 0,
+        "ch_seal": 5,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 0,
+        "la_ritual_stone_metal": 0,
+        "la_ceramic_extemp": 0
+      },
+      "concentration": {
+        "ch_hhi": 0.68,
+        "la_hhi": null,
+        "ch_clay_share": 0.0,
+        "la_ritual_share": null
+      }
+    },
+    {
+      "row_id": "CH_018",
+      "role": "ch_syllabogram_or_emblem",
+      "la_sign_id": null,
+      "la_label": null,
+      "ch_sign_ids": [
+        "CH_018"
+      ],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "restricted",
+      "melchert_marker": "site",
+      "marazzi_ductus": "seal_hypergraphic_only",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 12,
+        "la_tokens": 0,
+        "ch_corpora": 3,
+        "la_corpora": 0
+      },
+      "regional_tokens": {
+        "CH_KN": 2,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 3,
+        "CH_PE": 0,
+        "CH_OTHER": 7,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "regional_docs": {
+        "CH_KN": 2,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 3,
+        "CH_PE": 0,
+        "CH_OTHER": 5,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "media_tokens": {
+        "ch_clay": 2,
+        "ch_seal": 9,
+        "ch_ceramic_stone": 1,
+        "la_admin_clay": 0,
+        "la_ritual_stone_metal": 0,
+        "la_ceramic_extemp": 0
+      },
+      "concentration": {
+        "ch_hhi": 0.4306,
+        "la_hhi": null,
+        "ch_clay_share": 0.167,
+        "la_ritual_share": null
+      }
+    },
+    {
+      "row_id": "CH_032",
+      "role": "ch_syllabogram_or_emblem",
+      "la_sign_id": null,
+      "la_label": null,
+      "ch_sign_ids": [
+        "CH_032"
+      ],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "restricted",
+      "melchert_marker": "site",
+      "marazzi_ductus": "ch_archival_only",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 9,
+        "la_tokens": 0,
+        "ch_corpora": 3,
+        "la_corpora": 0
+      },
+      "regional_tokens": {
+        "CH_KN": 7,
+        "CH_MA_MU": 1,
+        "CH_MA_PAL": 1,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "regional_docs": {
+        "CH_KN": 5,
+        "CH_MA_MU": 1,
+        "CH_MA_PAL": 1,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "media_tokens": {
+        "ch_clay": 9,
+        "ch_seal": 0,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 0,
+        "la_ritual_stone_metal": 0,
+        "la_ceramic_extemp": 0
+      },
+      "concentration": {
+        "ch_hhi": 0.6296,
+        "la_hhi": null,
+        "ch_clay_share": 1.0,
+        "la_ritual_share": null
+      }
+    },
+    {
+      "row_id": "CH_033",
+      "role": "ch_syllabogram_or_emblem",
+      "la_sign_id": null,
+      "la_label": null,
+      "ch_sign_ids": [
+        "CH_033"
+      ],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "restricted",
+      "melchert_marker": "site",
+      "marazzi_ductus": "ch_archival_only",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 8,
+        "la_tokens": 0,
+        "ch_corpora": 3,
+        "la_corpora": 0
+      },
+      "regional_tokens": {
+        "CH_KN": 2,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 5,
+        "CH_OTHER": 1,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "regional_docs": {
+        "CH_KN": 2,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 3,
+        "CH_OTHER": 1,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "media_tokens": {
+        "ch_clay": 2,
+        "ch_seal": 2,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 0,
+        "la_ritual_stone_metal": 0,
+        "la_ceramic_extemp": 0
+      },
+      "concentration": {
+        "ch_hhi": 0.4688,
+        "la_hhi": null,
+        "ch_clay_share": 0.25,
+        "la_ritual_share": null
+      }
+    },
+    {
+      "row_id": "CH_036",
+      "role": "ch_syllabogram_or_emblem",
+      "la_sign_id": null,
+      "la_label": null,
+      "ch_sign_ids": [
+        "CH_036"
+      ],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "local_adaptation",
+      "melchert_marker": "!",
+      "marazzi_ductus": "seal_hypergraphic_only",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 31,
+        "la_tokens": 0,
+        "ch_corpora": 5,
+        "la_corpora": 0
+      },
+      "regional_tokens": {
+        "CH_KN": 1,
+        "CH_MA_MU": 2,
+        "CH_MA_PAL": 5,
+        "CH_PE": 2,
+        "CH_OTHER": 21,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "regional_docs": {
+        "CH_KN": 1,
+        "CH_MA_MU": 2,
+        "CH_MA_PAL": 5,
+        "CH_PE": 2,
+        "CH_OTHER": 20,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "media_tokens": {
+        "ch_clay": 5,
+        "ch_seal": 25,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 0,
+        "la_ritual_stone_metal": 0,
+        "la_ceramic_extemp": 0
+      },
+      "concentration": {
+        "ch_hhi": 0.4943,
+        "la_hhi": null,
+        "ch_clay_share": 0.161,
+        "la_ritual_share": null
+      }
+    },
+    {
+      "row_id": "CH_044",
+      "role": "ch_syllabogram_or_emblem",
+      "la_sign_id": null,
+      "la_label": null,
+      "ch_sign_ids": [
+        "CH_044"
+      ],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "local_adaptation",
+      "melchert_marker": "!",
+      "marazzi_ductus": "ch_archival_only",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 139,
+        "la_tokens": 0,
+        "ch_corpora": 5,
+        "la_corpora": 0
+      },
+      "regional_tokens": {
+        "CH_KN": 26,
+        "CH_MA_MU": 3,
+        "CH_MA_PAL": 12,
+        "CH_PE": 2,
+        "CH_OTHER": 96,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "regional_docs": {
+        "CH_KN": 20,
+        "CH_MA_MU": 3,
+        "CH_MA_PAL": 11,
+        "CH_PE": 2,
+        "CH_OTHER": 70,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "media_tokens": {
+        "ch_clay": 33,
+        "ch_seal": 101,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 0,
+        "la_ritual_stone_metal": 0,
+        "la_ceramic_extemp": 0
+      },
+      "concentration": {
+        "ch_hhi": 0.5201,
+        "la_hhi": null,
+        "ch_clay_share": 0.237,
+        "la_ritual_share": null
+      }
+    },
+    {
+      "row_id": "CH_046",
+      "role": "ch_syllabogram_or_emblem",
+      "la_sign_id": null,
+      "la_label": null,
+      "ch_sign_ids": [
+        "CH_046"
+      ],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "restricted",
+      "melchert_marker": "site",
+      "marazzi_ductus": "ch_archival_only",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 11,
+        "la_tokens": 0,
+        "ch_corpora": 2,
+        "la_corpora": 0
+      },
+      "regional_tokens": {
+        "CH_KN": 3,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 8,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "regional_docs": {
+        "CH_KN": 3,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 8,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "media_tokens": {
+        "ch_clay": 3,
+        "ch_seal": 8,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 0,
+        "la_ritual_stone_metal": 0,
+        "la_ceramic_extemp": 0
+      },
+      "concentration": {
+        "ch_hhi": 0.6033,
+        "la_hhi": null,
+        "ch_clay_share": 0.273,
+        "la_ritual_share": null
+      }
+    },
+    {
+      "row_id": "CH_051",
+      "role": "ch_syllabogram_or_emblem",
+      "la_sign_id": null,
+      "la_label": null,
+      "ch_sign_ids": [
+        "CH_051"
+      ],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "restricted",
+      "melchert_marker": "site",
+      "marazzi_ductus": "ch_archival_only",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 9,
+        "la_tokens": 0,
+        "ch_corpora": 4,
+        "la_corpora": 0
+      },
+      "regional_tokens": {
+        "CH_KN": 2,
+        "CH_MA_MU": 5,
+        "CH_MA_PAL": 1,
+        "CH_PE": 0,
+        "CH_OTHER": 1,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "regional_docs": {
+        "CH_KN": 2,
+        "CH_MA_MU": 3,
+        "CH_MA_PAL": 1,
+        "CH_PE": 0,
+        "CH_OTHER": 1,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "media_tokens": {
+        "ch_clay": 6,
+        "ch_seal": 1,
+        "ch_ceramic_stone": 1,
+        "la_admin_clay": 0,
+        "la_ritual_stone_metal": 0,
+        "la_ceramic_extemp": 0
+      },
+      "concentration": {
+        "ch_hhi": 0.3827,
+        "la_hhi": null,
+        "ch_clay_share": 0.667,
+        "la_ritual_share": null
+      }
+    },
+    {
+      "row_id": "CH_055",
+      "role": "ch_syllabogram_or_emblem",
+      "la_sign_id": null,
+      "la_label": null,
+      "ch_sign_ids": [
+        "CH_055"
+      ],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "restricted",
+      "melchert_marker": "site",
+      "marazzi_ductus": "ch_archival_only",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 6,
+        "la_tokens": 0,
+        "ch_corpora": 3,
+        "la_corpora": 0
+      },
+      "regional_tokens": {
+        "CH_KN": 2,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 3,
+        "CH_PE": 0,
+        "CH_OTHER": 1,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "regional_docs": {
+        "CH_KN": 2,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 3,
+        "CH_PE": 0,
+        "CH_OTHER": 1,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "media_tokens": {
+        "ch_clay": 5,
+        "ch_seal": 0,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 0,
+        "la_ritual_stone_metal": 0,
+        "la_ceramic_extemp": 0
+      },
+      "concentration": {
+        "ch_hhi": 0.3889,
+        "la_hhi": null,
+        "ch_clay_share": 0.833,
+        "la_ritual_share": null
+      }
+    },
+    {
+      "row_id": "CH_058",
+      "role": "ch_syllabogram_or_emblem",
+      "la_sign_id": null,
+      "la_label": null,
+      "ch_sign_ids": [
+        "CH_058"
+      ],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "restricted",
+      "melchert_marker": "site",
+      "marazzi_ductus": "ch_archival_only",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 5,
+        "la_tokens": 0,
+        "ch_corpora": 2,
+        "la_corpora": 0
+      },
+      "regional_tokens": {
+        "CH_KN": 4,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 1,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "regional_docs": {
+        "CH_KN": 3,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 1,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "media_tokens": {
+        "ch_clay": 4,
+        "ch_seal": 1,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 0,
+        "la_ritual_stone_metal": 0,
+        "la_ceramic_extemp": 0
+      },
+      "concentration": {
+        "ch_hhi": 0.68,
+        "la_hhi": null,
+        "ch_clay_share": 0.8,
+        "la_ritual_share": null
+      }
+    },
+    {
+      "row_id": "CH_059",
+      "role": "ch_syllabogram_or_emblem",
+      "la_sign_id": null,
+      "la_label": null,
+      "ch_sign_ids": [
+        "CH_059"
+      ],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "restricted",
+      "melchert_marker": "site",
+      "marazzi_ductus": "ch_archival_only",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 5,
+        "la_tokens": 0,
+        "ch_corpora": 3,
+        "la_corpora": 0
+      },
+      "regional_tokens": {
+        "CH_KN": 2,
+        "CH_MA_MU": 1,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 2,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "regional_docs": {
+        "CH_KN": 2,
+        "CH_MA_MU": 1,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 2,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "media_tokens": {
+        "ch_clay": 2,
+        "ch_seal": 2,
+        "ch_ceramic_stone": 1,
+        "la_admin_clay": 0,
+        "la_ritual_stone_metal": 0,
+        "la_ceramic_extemp": 0
+      },
+      "concentration": {
+        "ch_hhi": 0.36,
+        "la_hhi": null,
+        "ch_clay_share": 0.4,
+        "la_ritual_share": null
+      }
+    },
+    {
+      "row_id": "CH_060",
+      "role": "ch_syllabogram_or_emblem",
+      "la_sign_id": null,
+      "la_label": null,
+      "ch_sign_ids": [
+        "CH_060"
+      ],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "restricted",
+      "melchert_marker": "site",
+      "marazzi_ductus": "ch_archival_only",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 10,
+        "la_tokens": 0,
+        "ch_corpora": 2,
+        "la_corpora": 0
+      },
+      "regional_tokens": {
+        "CH_KN": 2,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 8,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "regional_docs": {
+        "CH_KN": 2,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 7,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "media_tokens": {
+        "ch_clay": 9,
+        "ch_seal": 1,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 0,
+        "la_ritual_stone_metal": 0,
+        "la_ceramic_extemp": 0
+      },
+      "concentration": {
+        "ch_hhi": 0.68,
+        "la_hhi": null,
+        "ch_clay_share": 0.9,
+        "la_ritual_share": null
+      }
+    },
+    {
+      "row_id": "CH_061",
+      "role": "ch_syllabogram_or_emblem",
+      "la_sign_id": null,
+      "la_label": null,
+      "ch_sign_ids": [
+        "CH_061"
+      ],
+      "correspondence_ids": [],
+      "active_ch_values": [
+        {
+          "ch_sign": "CH_061",
+          "value": "-t",
+          "tier": "SPECULATIVE"
+        }
+      ],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "local_adaptation",
+      "melchert_marker": "!",
+      "marazzi_ductus": "ch_archival_only",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 46,
+        "la_tokens": 0,
+        "ch_corpora": 5,
+        "la_corpora": 0
+      },
+      "regional_tokens": {
+        "CH_KN": 26,
+        "CH_MA_MU": 4,
+        "CH_MA_PAL": 5,
+        "CH_PE": 2,
+        "CH_OTHER": 9,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "regional_docs": {
+        "CH_KN": 19,
+        "CH_MA_MU": 4,
+        "CH_MA_PAL": 4,
+        "CH_PE": 2,
+        "CH_OTHER": 9,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "media_tokens": {
+        "ch_clay": 34,
+        "ch_seal": 10,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 0,
+        "la_ritual_stone_metal": 0,
+        "la_ceramic_extemp": 0
+      },
+      "concentration": {
+        "ch_hhi": 0.379,
+        "la_hhi": null,
+        "ch_clay_share": 0.739,
+        "la_ritual_share": null
+      }
+    },
+    {
+      "row_id": "CH_063",
+      "role": "ch_syllabogram_or_emblem",
+      "la_sign_id": null,
+      "la_label": null,
+      "ch_sign_ids": [
+        "CH_063"
+      ],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "restricted",
+      "melchert_marker": "site",
+      "marazzi_ductus": "ch_archival_only",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 9,
+        "la_tokens": 0,
+        "ch_corpora": 2,
+        "la_corpora": 0
+      },
+      "regional_tokens": {
+        "CH_KN": 6,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 3,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "regional_docs": {
+        "CH_KN": 6,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 2,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "media_tokens": {
+        "ch_clay": 9,
+        "ch_seal": 0,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 0,
+        "la_ritual_stone_metal": 0,
+        "la_ceramic_extemp": 0
+      },
+      "concentration": {
+        "ch_hhi": 0.5556,
+        "la_hhi": null,
+        "ch_clay_share": 1.0,
+        "la_ritual_share": null
+      }
+    },
+    {
+      "row_id": "CH_100",
+      "role": "ch_syllabogram_or_emblem",
+      "la_sign_id": null,
+      "la_label": null,
+      "ch_sign_ids": [
+        "CH_100"
+      ],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "restricted",
+      "melchert_marker": "site",
+      "marazzi_ductus": "ch_archival_only",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 6,
+        "la_tokens": 0,
+        "ch_corpora": 2,
+        "la_corpora": 0
+      },
+      "regional_tokens": {
+        "CH_KN": 5,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 1,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "regional_docs": {
+        "CH_KN": 5,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 1,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "media_tokens": {
+        "ch_clay": 6,
+        "ch_seal": 0,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 0,
+        "la_ritual_stone_metal": 0,
+        "la_ceramic_extemp": 0
+      },
+      "concentration": {
+        "ch_hhi": 0.7222,
+        "la_hhi": null,
+        "ch_clay_share": 1.0,
+        "la_ritual_share": null
+      }
+    },
+    {
+      "row_id": "CH_153",
+      "role": "ch_syllabogram_or_emblem",
+      "la_sign_id": null,
+      "la_label": null,
+      "ch_sign_ids": [
+        "CH_153"
+      ],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "restricted",
+      "melchert_marker": "site",
+      "marazzi_ductus": "ch_archival_only",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 10,
+        "la_tokens": 0,
+        "ch_corpora": 3,
+        "la_corpora": 0
+      },
+      "regional_tokens": {
+        "CH_KN": 7,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 1,
+        "CH_PE": 0,
+        "CH_OTHER": 2,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "regional_docs": {
+        "CH_KN": 7,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 1,
+        "CH_PE": 0,
+        "CH_OTHER": 1,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "media_tokens": {
+        "ch_clay": 10,
+        "ch_seal": 0,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 0,
+        "la_ritual_stone_metal": 0,
+        "la_ceramic_extemp": 0
+      },
+      "concentration": {
+        "ch_hhi": 0.54,
+        "la_hhi": null,
+        "ch_clay_share": 1.0,
+        "la_ritual_share": null
+      }
+    },
+    {
+      "row_id": "CH_155",
+      "role": "ch_syllabogram_or_emblem",
+      "la_sign_id": null,
+      "la_label": null,
+      "ch_sign_ids": [
+        "CH_155"
+      ],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "restricted",
+      "melchert_marker": "site",
+      "marazzi_ductus": "ch_archival_only",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 10,
+        "la_tokens": 0,
+        "ch_corpora": 3,
+        "la_corpora": 0
+      },
+      "regional_tokens": {
+        "CH_KN": 3,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 2,
+        "CH_PE": 0,
+        "CH_OTHER": 5,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "regional_docs": {
+        "CH_KN": 3,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 2,
+        "CH_PE": 0,
+        "CH_OTHER": 4,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "media_tokens": {
+        "ch_clay": 7,
+        "ch_seal": 2,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 0,
+        "la_ritual_stone_metal": 0,
+        "la_ceramic_extemp": 0
+      },
+      "concentration": {
+        "ch_hhi": 0.38,
+        "la_hhi": null,
+        "ch_clay_share": 0.7,
+        "la_ritual_share": null
+      }
+    },
+    {
+      "row_id": "CH_156",
+      "role": "ch_syllabogram_or_emblem",
+      "la_sign_id": null,
+      "la_label": null,
+      "ch_sign_ids": [
+        "CH_156"
+      ],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "restricted",
+      "melchert_marker": "site",
+      "marazzi_ductus": "ch_archival_only",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 8,
+        "la_tokens": 0,
+        "ch_corpora": 3,
+        "la_corpora": 0
+      },
+      "regional_tokens": {
+        "CH_KN": 6,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 1,
+        "CH_PE": 0,
+        "CH_OTHER": 1,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "regional_docs": {
+        "CH_KN": 6,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 1,
+        "CH_PE": 0,
+        "CH_OTHER": 1,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "media_tokens": {
+        "ch_clay": 7,
+        "ch_seal": 1,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 0,
+        "la_ritual_stone_metal": 0,
+        "la_ceramic_extemp": 0
+      },
+      "concentration": {
+        "ch_hhi": 0.5938,
+        "la_hhi": null,
+        "ch_clay_share": 0.875,
+        "la_ritual_share": null
+      }
+    },
+    {
+      "row_id": "CH_160",
+      "role": "ch_syllabogram_or_emblem",
+      "la_sign_id": null,
+      "la_label": null,
+      "ch_sign_ids": [
+        "CH_160"
+      ],
+      "correspondence_ids": [],
+      "active_ch_values": [],
+      "fmv_2022_dev_types": [],
+      "melchert_class": "restricted",
+      "melchert_marker": "site",
+      "marazzi_ductus": "ch_archival_only",
+      "graphic_phonetic_split": false,
+      "la_regional_peak": null,
+      "la_ritual_enrichment": null,
+      "totals": {
+        "ch_tokens": 5,
+        "la_tokens": 0,
+        "ch_corpora": 1,
+        "la_corpora": 0
+      },
+      "regional_tokens": {
+        "CH_KN": 5,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "regional_docs": {
+        "CH_KN": 3,
+        "CH_MA_MU": 0,
+        "CH_MA_PAL": 0,
+        "CH_PE": 0,
+        "CH_OTHER": 0,
+        "LA_EARLY": 0,
+        "LA_HT": 0,
+        "LA_KH": 0,
+        "LA_ZA_EAST": 0,
+        "LA_PEAK_AEG": 0
+      },
+      "media_tokens": {
+        "ch_clay": 5,
+        "ch_seal": 0,
+        "ch_ceramic_stone": 0,
+        "la_admin_clay": 0,
+        "la_ritual_stone_metal": 0,
+        "la_ceramic_extemp": 0
+      },
+      "concentration": {
+        "ch_hhi": 1.0,
+        "la_hhi": null,
+        "ch_clay_share": 1.0,
+        "la_ritual_share": null
+      }
+    }
+  ]
+}

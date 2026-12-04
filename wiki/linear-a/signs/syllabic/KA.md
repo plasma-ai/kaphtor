@@ -10,7 +10,7 @@ sign_number: "AB77"
 status: "conventional"
 value: "ka"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # KA
@@ -76,6 +76,7 @@ No CH ancestor—Linear A innovation, possibly from MM seal whirl motif (Ferrara
 | [[wiki/linear-a/words/A/A_TI_KA\|A-TI-KA]] | ʿAtīqa | SPECULATIVE |
 | [[wiki/linear-a/words/D/DA_KA\|DA-KA]] | dāgā | CANDIDATE |
 | [[wiki/linear-a/words/D/DI_DI_KA_SE\|DI-DI-KA-SE]] | Djed-ka(.s) | SPECULATIVE |
+| [[wiki/linear-a/words/E/E_plus_KA\|E+KA]] | ḥemʾat + KA | SPECULATIVE |
 | [[wiki/linear-a/words/I/I_KA\|I-KA]] | ʾikkār | SPECULATIVE |
 | [[wiki/linear-a/words/I/I_NA_TA_I_ZU_DI_SI_KA\|I-NA-TA-I-ZU-DI-SI-KA]] | ʿInatī ṯudī-šiqā | SPECULATIVE |
 | [[wiki/linear-a/words/K/KA\|KA]] | kapp | CANDIDATE |
@@ -118,6 +119,7 @@ No CH ancestor—Linear A innovation, possibly from MM seal whirl motif (Ferrara
 | [[wiki/linear-a/words/P/PU_NI_KA\|PU-NI-KA]] | punniga | SPECULATIVE |
 | [[wiki/linear-a/words/Q/QE_KA\|QE-KA]] | Qēqa | SPECULATIVE |
 | [[wiki/linear-a/words/R/RI_KA_TA\|RI-KA-TA]] | Likata | SPECULATIVE |
+| [[wiki/linear-a/words/R/RO_VIR_plus_KA\|RO-VIR+KA]] | rōš kāribū | SPECULATIVE |
 | [[wiki/linear-a/words/R/RU_KA\|RU-KA]] | ruqāq | SPECULATIVE |
 | [[wiki/linear-a/words/S/SI_plus_SE_RA_plus_KA\|SI+SE-RA+KA]] | šeraka | SPECULATIVE |
 | [[wiki/linear-a/words/S/SI_KA\|SI-KA]] | šikā | CANDIDATE |
@@ -129,5 +131,6 @@ No CH ancestor—Linear A innovation, possibly from MM seal whirl motif (Ferrara
 | [[wiki/linear-a/words/U/U_NA_RU_KA_NA_TI\|U-NA-RU-KA-NA-TI]] | wannā lū kanasti / winnā lū kanasti | CANDIDATE |
 | [[wiki/linear-a/words/V/VIN_plus_KA\|VIN+KA]] | ḫamr | SPECULATIVE |
 | [[wiki/linear-a/words/V/VIR_plus_KA\|VIR+KA]] | VIR+KA | CANDIDATE |
+| [[wiki/linear-a/words/V/VIR_plus_KA_VIN\|VIR+KA-VIN]] | kāribū wayn | SPECULATIVE |
 
 <!-- END kaphtor:record -->

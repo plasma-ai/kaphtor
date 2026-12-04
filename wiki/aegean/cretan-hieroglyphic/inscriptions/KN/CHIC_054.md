@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-04T02:02:51Z
+updated: 2026-12-07T03:43:13Z
 ---
 
 # CHIC_054 — Four-sided bar #054
@@ -52,14 +52,27 @@ updated: 2026-12-04T02:02:51Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_013|CH_013]] (bull/calf head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_029|CH_029]] (branching fern / palm frond), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y).
 
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | a: X 057-013-049 170 \| e: X 070-031-019 60 |
+| Words | \]A-T\*\[ \]110, DA\*-RA-TA\* 170, \]TE\*-TA\* 450, NA\*-RE-SA 60 |
+| Notes | Links Knossos bulk bars CHIC_054 and CHIC_056 through the shared account heading X 070-031-019 (na\*-re-sa), while replicating da\*-ra-ta\* (CHIC_038 b) with bulk count 170. |
+
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_RE_TA_TI\|DA\*-RE-TA\*/TI\*]] | `057-013-049` | Tier 1 (SPECULATIVE) | estate, household |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_RA_TA\|DA\*-RA\*-TA\*]] | `057-013-049` | Tier 1 (SPECULATIVE) | bran, chaff (a counted commodity on Knossos accounts) |
+
+## Apparatus
+
+CHIC p. 107 dots face d \]029̣-049 450 (faces a and e undotted).
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

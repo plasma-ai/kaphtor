@@ -11,7 +11,7 @@ period: ""
 translation: "complete"
 words: ["A-TA-I-*301-WA-JA"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-05T23:03:04Z
 ---
 
 # IOZa3
@@ -39,7 +39,7 @@ updated: 2026-10-24T16:17:50Z
 
 Transliteration, line by line:
 
-1. 𐄁 A-TA-I-\*301-WA-JA 𐄁 AU
+1. 𐄁 A-TA-I-\*301-WA-JA 𐄁 AU\[
 
 Unicode (Linear A block):
 

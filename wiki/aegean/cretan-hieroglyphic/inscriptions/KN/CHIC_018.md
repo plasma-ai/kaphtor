@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-04T02:02:51Z
+updated: 2026-12-07T17:00:05Z
 ---
 
 # CHIC_018 — Crescent-shaped nodule #018
@@ -49,7 +49,7 @@ updated: 2026-12-04T02:02:51Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_009|CH_009]] (mitten), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (handled vessel / pot), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt), [[wiki/aegean/cretan-hieroglyphic/signs/CH_020|CH_020]] (bee), [[wiki/aegean/cretan-hieroglyphic/signs/CH_047|CH_047]] (ring / circular loop with handle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (spined oval with side strokes (leaf or eye)).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_009|CH_009]] (mitten), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt), [[wiki/aegean/cretan-hieroglyphic/signs/CH_020|CH_020]] (bee), [[wiki/aegean/cretan-hieroglyphic/signs/CH_047|CH_047]] (ring / circular loop with handle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)).
 
 ## Tiered reading / translation
 
@@ -57,21 +57,22 @@ updated: 2026-12-04T02:02:51Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: sigillum_H (#158 X 044-005 & #140 044-005) \| beta: X 009-056-061 \| gamma: X 020-047 X 044-005 |
-| Words | \[009\]-DU-\[061\], PI\*-\[047\], \[044\]-ZA\* |
+| Words | I\*-DU-T\*, PI\*-KA, \[044\]-ZA |
 | Notes | Keystone proof that elite hard-stone seal formula 044-005 (2.4x enriched on clay sealings, p=0.0267) functioned simultaneously as stamped office credential and incised administrative category. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_ZA\|&#91;044&#93;-ZA\*]] | `044-005` | Tier 0 (UNASSIGNED) | elite hard-stone palatial formula (35.1% HARD vs 8.7% SOFT, p=0.0020) and #1 active clay-sealing stamping face (47.1% of Protopalatial formula sealings vs 19.7% stone faces, 2.4x enrichment p=0.0267); counted 40\[ on Knossos bar CHIC_059 |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/I_DU_T\|I\*-DU-T\*]] | `009-056-061` | Tier 1 (SPECULATIVE) | personal name Yidu with -t suffix (matching Linear A HT 104 I-DU-TI), or 'wages, hire, share' (Akk. idū/idātu) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_ZA\|&#91;044&#93;-ZA]] | `044-005` | Tier 0 (UNASSIGNED) | palatial hard-stone seal and clay-sealing formula |
 
 ## Apparatus
 
-α CMS II, 8, 65 (#158) et CMS II, 8, 64 (#140).; Rem. : le groupe 044-005 se trouve sur les deux empreintes et en γ.
+α CMS II, 8, 65 (#158) et CMS II, 8, 64 (#140).; Rem.: le groupe 044-005 se trouve sur les deux empreintes et en γ.
 
 ## Source
 
-Civitillo et al. 2024 Ch.6 Table, pair #3 \| CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

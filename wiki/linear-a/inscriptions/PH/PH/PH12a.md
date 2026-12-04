@@ -9,9 +9,9 @@ site: "Phaistos"
 support: "Lames (short thin tablet)"
 period: "MMIIB"
 translation: "none"
-words: []
+words: ["HIDE"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-05T23:29:02Z
 ---
 
 # PH12a
@@ -47,5 +47,9 @@ Unicode (Linear A block):
 ```text
 𐙇𐙿𐙒𐄐𐝫𐝈𐝈
 ```
+
+## Lexicon words citing this document
+
+[[wiki/linear-a/words/H/HIDE|HIDE]].
 
 <!-- END kaphtor:record -->

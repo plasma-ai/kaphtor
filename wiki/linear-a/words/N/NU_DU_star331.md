@@ -8,7 +8,7 @@ form: "NU-DU-*331"
 datasets: ["onomasticon", "unread_words"]
 attestations: ["HT40"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # NU-DU-*331
@@ -47,7 +47,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-HT 40 .1 NU-DU-\*331 · TE · GRA 207, heading the tablet (GORILA I 77). \*331 has no resolved value. No reading.
+HT 40 .1 NU-DU-\*331 · TE · GRA 207, intact undotted heading (GORILA I 77). \*331 has no established phonetic value. No reading.
 
 ### Co-occurring lexicon words
 

@@ -9,7 +9,7 @@ site: "Malia, Palais"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-05T20:16:48Z
 ---
 
 # CHIC_326 — Chamaizi vase #326
@@ -55,10 +55,10 @@ updated: 2026-11-30T18:47:11Z
 
 ## Apparatus
 
-Pour le signe a droite de la &lt;&lt; cruche &gt;&gt;, cf. Chapouthier 1946, p. 89, qui ne convainc guere (&lt;&lt; double corne &gt;&gt; : en fait le signe 036 du syllabaire qu'Evans appelle &lt;&lt; temple &gt;&gt; et dont nous faisons — tout a fait speculativement — une &lt;&lt; structure architecturale &gt;&gt;).
+Pour le signe a droite de la &lt;&lt; cruche &gt;&gt;, cf. Chapouthier 1946, p. 89, qui ne convainc guere (&lt;&lt; double corne &gt;&gt;: en fait le signe 036 du syllabaire qu'Evans appelle &lt;&lt; temple &gt;&gt; et dont nous faisons — tout a fait speculativement — une &lt;&lt; structure architecturale &gt;&gt;).
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

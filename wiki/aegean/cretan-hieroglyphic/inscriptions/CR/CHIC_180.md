@@ -9,7 +9,7 @@ site: "Crete (provenance unknown)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-04T02:02:51Z
+updated: 2026-12-07T17:00:05Z
 ---
 
 # CHIC_180 — Round stamp seal #180
@@ -32,7 +32,7 @@ updated: 2026-12-04T02:02:51Z
 | Material | Stéatite |
 | Site | Crete (provenance unknown) |
 | Site code | CR |
-| Museum | Liv. CM B.209 |
+| Museum | HM/Coll. G. 3454 |
 | CMS reference | CMS III, • |
 | Edition / page ref | CMS III, •. |
 | Transcription confidence | MEDIUM |
@@ -46,13 +46,13 @@ updated: 2026-12-04T02:02:51Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_050|CH_050]] (upright arrow / spear), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (handled vessel / pot).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_050|CH_050]] (upright arrow / spear), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar).
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA_TI\|&#91;044&#93;-TA\*/TI\*]] | `044-049` | Tier 0 (UNASSIGNED) | class-universal institutional allotment/portion/share formula (46.4% of multi-face prisms, p=1.000 HARD vs SOFT); assessed at ~10% on all 4 bulk rows of Knossos bar CHIC_056 (258/2,623=9.84%, p=0.00030) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA_TI\|&#91;044&#93;-TA\*/TI\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
 
 ## External viewers and seal records
 
@@ -66,6 +66,6 @@ Couper 044-049 050-056 ou 044-049 056-050 ?
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

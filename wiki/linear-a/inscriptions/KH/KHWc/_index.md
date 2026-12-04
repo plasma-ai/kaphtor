@@ -2,7 +2,7 @@
 name: wiki/linear-a/inscriptions/KH/KHWc
 desc: "Inscriptions from Khania, series KHWc."
 created: 2026-10-24T16:17:50Z
-updated: 2026-11-19T04:09:42Z
+updated: 2026-12-07T02:29:41Z
 ---
 
 # wiki/linear-a/inscriptions/KH/KHWc
@@ -19,15 +19,15 @@ updated: 2026-11-19T04:09:42Z
 
 [[wiki/linear-a/inscriptions/KH/KHWc/KHWc2005|KHWc2005]]: Roundel, Khania. Translation: complete (CANDIDATE).
 
-[[wiki/linear-a/inscriptions/KH/KHWc/KHWc2006|KHWc2006]]: Roundel, Khania, LMIB. Translation: none.
+[[wiki/linear-a/inscriptions/KH/KHWc/KHWc2006|KHWc2006]]: Roundel, Khania, LMIB. Translation: complete (SPECULATIVE).
 
-[[wiki/linear-a/inscriptions/KH/KHWc/KHWc2007|KHWc2007]]: Roundel, Khania, LMIB. Translation: none.
+[[wiki/linear-a/inscriptions/KH/KHWc/KHWc2007|KHWc2007]]: Roundel, Khania, LMIB. Translation: complete (SPECULATIVE).
 
 [[wiki/linear-a/inscriptions/KH/KHWc/KHWc2008|KHWc2008]]: Roundel, Khania, LMIB. Translation: complete (CANDIDATE).
 
 [[wiki/linear-a/inscriptions/KH/KHWc/KHWc2009|KHWc2009]]: Roundel, Khania, LMIB. Translation: complete (CANDIDATE).
 
-[[wiki/linear-a/inscriptions/KH/KHWc/KHWc2010|KHWc2010]]: Roundel, Khania, LMIB. Translation: none.
+[[wiki/linear-a/inscriptions/KH/KHWc/KHWc2010|KHWc2010]]: Roundel, Khania, LMIB. Translation: complete (CANDIDATE).
 
 [[wiki/linear-a/inscriptions/KH/KHWc/KHWc2011|KHWc2011]]: Roundel, Khania, LMIB. Translation: complete (CANDIDATE).
 
@@ -47,9 +47,9 @@ updated: 2026-11-19T04:09:42Z
 
 [[wiki/linear-a/inscriptions/KH/KHWc/KHWc2019|KHWc2019]]: Roundel, Khania, LMIB. Translation: complete (CANDIDATE).
 
-[[wiki/linear-a/inscriptions/KH/KHWc/KHWc2020|KHWc2020]]: Roundel, Khania, LMIB. Translation: none.
+[[wiki/linear-a/inscriptions/KH/KHWc/KHWc2020|KHWc2020]]: Roundel, Khania, LMIB. Translation: complete (CANDIDATE).
 
-[[wiki/linear-a/inscriptions/KH/KHWc/KHWc2021|KHWc2021]]: Roundel, Khania, LMIB. Translation: none.
+[[wiki/linear-a/inscriptions/KH/KHWc/KHWc2021|KHWc2021]]: Roundel, Khania, LMIB. Translation: complete (CANDIDATE).
 
 [[wiki/linear-a/inscriptions/KH/KHWc/KHWc2022|KHWc2022]]: Roundel, Khania, LMIB. Translation: complete (CANDIDATE).
 
@@ -153,7 +153,7 @@ updated: 2026-11-19T04:09:42Z
 
 [[wiki/linear-a/inscriptions/KH/KHWc/KHWc2079|KHWc2079]]: Roundel, Khania, LMIB. Translation: complete (CANDIDATE).
 
-[[wiki/linear-a/inscriptions/KH/KHWc/KHWc2084|KHWc2084]]: Roundel, Khania, LMIB. Translation: none.
+[[wiki/linear-a/inscriptions/KH/KHWc/KHWc2084|KHWc2084]]: Roundel, Khania, LMIB. Translation: complete (CANDIDATE).
 
 [[wiki/linear-a/inscriptions/KH/KHWc/KHWc2088|KHWc2088]]: Roundel, Khania. Translation: none.
 
@@ -177,7 +177,7 @@ updated: 2026-11-19T04:09:42Z
 
 [[wiki/linear-a/inscriptions/KH/KHWc/KHWc2102|KHWc2102]]: Roundel, Khania, LMIB. Translation: none.
 
-[[wiki/linear-a/inscriptions/KH/KHWc/KHWc2103|KHWc2103]]: Roundel, Khania, LMIB. Translation: none.
+[[wiki/linear-a/inscriptions/KH/KHWc/KHWc2103|KHWc2103]]: Roundel, Khania, LMIB. Translation: complete (CANDIDATE).
 
 [[wiki/linear-a/inscriptions/KH/KHWc/KHWc2104|KHWc2104]]: Roundel, Khania, LMIB. Translation: none.
 
@@ -203,7 +203,7 @@ updated: 2026-11-19T04:09:42Z
 
 [[wiki/linear-a/inscriptions/KH/KHWc/KHWc2121|KHWc2121]]: Roundel, Khania. Translation: none.
 
-[[wiki/linear-a/inscriptions/KH/KHWc/KHWc2122|KHWc2122]]: Roundel, Khania, LMIB. Translation: none.
+[[wiki/linear-a/inscriptions/KH/KHWc/KHWc2122|KHWc2122]]: Roundel, Khania, LMIB. Translation: complete (CANDIDATE).
 
 [[wiki/linear-a/inscriptions/KH/KHWc/KHWc2123|KHWc2123]]: Roundel, Khania, Geometric. Translation: none.
 

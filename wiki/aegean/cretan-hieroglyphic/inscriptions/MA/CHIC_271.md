@@ -9,7 +9,7 @@ site: "Malia"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-05T20:16:48Z
 ---
 
 # CHIC_271 — Seal #271
@@ -48,10 +48,10 @@ updated: 2026-11-30T18:47:11Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_012|CH_012]] (animal head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_016|CH_016]] (bird in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_062|CH_062]] (vertical shaft with dot), [[wiki/aegean/cretan-hieroglyphic/signs/CH_018|CH_018]] (animal head in profile with pointed ear (feline/canid)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_041|CH_041]] (frame with diagonal), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_011|CH_011]] (frontal horned head), [[wiki/aegean/cretan-hieroglyphic/signs/CH_060|CH_060]] (right-angle crook / carpenter's square), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (handled vessel / pot).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_012|CH_012]] (horned bull/ox head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_016|CH_016]] (long-horned goat / agrimi head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_062|CH_062]] (headed pin / vertical stylus), [[wiki/aegean/cretan-hieroglyphic/signs/CH_018|CH_018]] (animal head in profile with pointed ear (feline/canid)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_041|CH_041]] (fringed rectangular frame with diagonal (textile/banner)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_011|CH_011]] (frontal horned head), [[wiki/aegean/cretan-hieroglyphic/signs/CH_060|CH_060]] (right-angle crook / carpenter's square), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar).
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

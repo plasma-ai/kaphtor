@@ -3,7 +3,7 @@ name: wiki/names/semitic/names
 title: "Semitic names"
 desc: "The Semitic names, one page each."
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-03T19:34:22Z
+updated: 2026-12-07T02:29:41Z
 ---
 
 # Semitic names
@@ -526,7 +526,7 @@ updated: 2026-12-03T19:34:22Z
 
 [[wiki/names/semitic/names/SI_RU|SI_RU]]: ṣillu: shade, protection (personal-name element). Semitic, CANDIDATE.
 
-[[wiki/names/semitic/names/SI_RU_MA_RI_TA2|SI_RU_MA_RI_TA2]]: Ṣill-marʾita: Shade of the Lady. Semitic, CANDIDATE.
+[[wiki/names/semitic/names/SI_RU_MA_RI_TA2|SI_RU_MA_RI_TA2]]: Ṣill-marʾita: Shade of the Lady. Semitic, SPECULATIVE.
 
 [[wiki/names/semitic/names/SI_TE|SI_TE]]: Ṣīt: the East, lit. 'the going-out (of the sun)', a name for eastern Crete. Semitic, CANDIDATE.
 

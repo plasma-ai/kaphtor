@@ -12,7 +12,7 @@ confidence: "CANDIDATE"
 confidence_score: 0.45
 reading: "(logogram)"
 created: 2026-11-12T00:26:03Z
-updated: 2026-11-12T00:26:03Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # WA
@@ -56,7 +56,7 @@ di Mino; Schoep 2002; Nosch and Weilhartner 2026; Pierini 2022; Luján 2010; Kil
 
 | Document | Site | Support | Translation |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT16\|HT16]] | Haghia Triada | Tablet | none |
+| [[wiki/linear-a/inscriptions/HT/HT/HT16\|HT16]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT20\|HT20]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HTWc/HTWc3019\|HTWc3019]] | Haghia Triada | Roundel | none |
 
@@ -64,6 +64,7 @@ di Mino; Schoep 2002; Nosch and Weilhartner 2026; Pierini 2022; Luján 2010; Kil
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
+| [[wiki/linear-a/inscriptions/HT/HT/HT16\|HT16]] |  | cloth (logogram) | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT20\|HT20]] |  | cloth (logogram), ¼ | SPECULATIVE |
 
 <!-- END kaphtor:record -->

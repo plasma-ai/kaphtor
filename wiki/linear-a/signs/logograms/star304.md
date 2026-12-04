@@ -10,7 +10,7 @@ sign_number: "*304"
 status: "speculative"
 value: "fat, lard, tallow (animal fat)"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # *304
@@ -42,5 +42,6 @@ Commodity ideogram in oil register between OLE and OLIV. The +PA form is A 629 i
 |---|---|---|
 | [[wiki/linear-a/words/star/star304\|\*304]] | pidru | CANDIDATE |
 | [[wiki/linear-a/words/star/star304_plus_PA\|\*304+PA]] | pidru + PA | CANDIDATE |
+| [[wiki/linear-a/words/star/star401_plus_star304\|\*401+\*304]] | ruqqû pidri | CANDIDATE |
 
 <!-- END kaphtor:record -->

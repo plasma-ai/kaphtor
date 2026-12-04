@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-a/inscriptions/HT/HT/HT56b
 title: "HT56b"
-desc: "Tablet, Haghia Triada, LMIB. Translation: none."
-tags: ["linear-a", "inscription", "translation-none", "tablet"]
+desc: "Tablet, Haghia Triada, LMIB. Translation: complete (CANDIDATE)."
+tags: ["linear-a", "inscription", "translation-complete", "tablet"]
 kind: "inscription"
 id: "HT56b"
 site: "Haghia Triada"
 support: "Tablet"
 period: "LMIB"
-translation: "none"
+translation: "complete"
 words: ["OLE+KI"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # HT56b
@@ -53,6 +53,25 @@ Unicode (Linear A block):
 𐝫
 𐝫
 ```
+
+## Translation
+
+**CANDIDATE**, complete.
+
+> Standard-grade oil (OLE+KI) 20 \[…\].
+
+| Word | Reading | Gloss | Confidence | Lexicon |
+|---|---|---|---|---|
+| [[wiki/linear-a/words/O/OLE_plus_KI\|OLE+KI]] | kīnu | genuine, standard-grade oil (kīnu) | CANDIDATE | CANDIDATE (lexicon) |
+
+### Notes
+
+Verso of HT 56a from the Villa Magazine (LM IB). Only the top register survives above a horizontal ruling line, recording 20 units of standard-grade olive oil (OLE+KI, kīnu); the lower surface is lost.
+
+### Source
+
+- di Mino: OLE+KI
+- GORILA: HT56b
 
 ## Lexicon words citing this document
 

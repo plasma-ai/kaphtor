@@ -9,7 +9,7 @@ site: "Kythera"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-04T03:09:08Z
+updated: 2026-12-05T20:16:48Z
 ---
 
 # CHIC_267 — Three-sided prism #267
@@ -48,7 +48,16 @@ updated: 2026-12-04T03:09:08Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_054|CH_054]] (ewer / spouted pitcher with handle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (curved stroke), [[wiki/aegean/cretan-hieroglyphic/signs/CH_036|CH_036]] (gate / portal / arch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (paired lobes on a stem), [[wiki/aegean/cretan-hieroglyphic/signs/CH_050|CH_050]] (upright arrow / spear), [[wiki/aegean/cretan-hieroglyphic/signs/CH_011|CH_011]] (frontal horned head).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_054|CH_054]] (frontal feline / cat mask), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (leg (curved stroke in Douros)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_036|CH_036]] (gate / portal / arch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (paired lobes on a stem), [[wiki/aegean/cretan-hieroglyphic/signs/CH_050|CH_050]] (upright arrow / spear), [[wiki/aegean/cretan-hieroglyphic/signs/CH_011|CH_011]] (frontal horned head).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | alpha: 054-010-054 |
+| Words | MA-RI\*-MA, \[036\]-RU\*, TI\*-I\* |
+| Notes | Cleanly verified on primary plate CHIC p. 261; note co-occurrence of PROBABLE 054=ma (alpha) with unpromoted 036 (beta), constraining 036=ma. |
 
 ## Lexicon entries attested
 
@@ -58,6 +67,6 @@ updated: 2026-12-04T03:09:08Z
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

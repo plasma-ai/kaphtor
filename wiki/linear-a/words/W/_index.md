@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/W
 desc: "Words whose first sign begins with W."
 created: 2026-10-24T16:17:50Z
-updated: 2026-11-20T18:45:39Z
+updated: 2026-12-07T02:29:41Z
 ---
 
 # wiki/linear-a/words/W
@@ -27,13 +27,15 @@ updated: 2026-11-20T18:45:39Z
 
 [[wiki/linear-a/words/W/WBQY|WBQY]]: wa-baqq-: rot, the disease addressed (wa- + baqq-). Lexicon, SPECULATIVE (tier 1).
 
-[[wiki/linear-a/words/W/WI|WI]]: Unread sign (syllabogram, value on file); 3 occurrence(s).
+[[wiki/linear-a/words/W/WI|WI]]: Unread sign (syllabogram, unread); 3 occurrence(s).
 
 [[wiki/linear-a/words/W/WI_DI_NA|WI_DI_NA]]: Widdinā: personal name, 'our Beloved'. Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/W/WI_DU|WI_DU]]: Unread (role only): personal name; 1 occurrence(s).
 
 [[wiki/linear-a/words/W/WI_JA|WI_JA]]: Unread (role only): personal name; 1 occurrence(s).
+
+[[wiki/linear-a/words/W/WI_JA_SU|WI_JA_SU]]: Onomasticon personal name, no reading.
 
 [[wiki/linear-a/words/W/WI_JA_SU_MA_TI_TI_star319|WI_JA_SU_MA_TI_TI_star319]]: Unread (edge overlap): no role; 1 occurrence(s).
 

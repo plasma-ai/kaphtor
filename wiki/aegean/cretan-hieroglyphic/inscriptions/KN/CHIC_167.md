@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-04T02:02:51Z
+updated: 2026-12-05T20:16:48Z
 ---
 
 # CHIC_167 — Nodule #167
@@ -49,6 +49,15 @@ updated: 2026-12-04T02:02:51Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross).
 
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | alpha: 049-070-070 &gt;&lt; |
+| Words | TA\*-NA\*-NA\* |
+| Notes | Prosopographically links Knossos sealing #167 to \*153 wheat crescents #013 and #015 and shares geminate -070-070 with Knossos bar #061 e (du-na\*-na\* 12). |
+
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
@@ -61,6 +70,6 @@ Avec #013 et #124 d'une part, avec #015 d'autre part.
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

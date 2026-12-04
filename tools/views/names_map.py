@@ -26,7 +26,7 @@ IMAGE = "crete.svg"
 # (latitude, longitude)
 SITES = {
     "Haghia Triada": (35.059, 24.793), "Phaistos": (35.051, 24.814), "Kamilari": (35.045, 24.787),
-    "Platanos": (35.020, 24.930), "Kophinas": (34.9615, 25.0796), "Khania": (35.516, 24.019),
+    "Platanos": (35.020, 24.930), "Kophinas": (34.9615, 25.0796), "Larani": (35.098, 25.041), "Khania": (35.516, 24.019),
     "Nerokurou": (35.480, 24.040), "Knossos": (35.298, 25.163), "Poros Herakleiou": (35.340, 25.150),
     "Prassa": (35.320, 25.190), "Tylissos": (35.299, 25.020), "Arkhanes": (35.236, 25.160),
     "Troullos": (35.240, 25.166), "Iouktas": (35.240, 25.142), "Skoteino Cave": (35.300, 25.300),
@@ -35,7 +35,7 @@ SITES = {
     "Mokhlos": (35.183, 25.904), "Petras": (35.197, 26.115), "Palaikastro": (35.1953, 26.2756),
     "Zakros": (35.098, 26.261),
 }
-APPROX = {"Platanos", "Nerokurou", "Poros Herakleiou", "Prassa", "Troullos", "Iouktas", "Skoteino Cave", "Pyrgos"}
+APPROX = {"Platanos", "Larani", "Nerokurou", "Poros Herakleiou", "Prassa", "Troullos", "Iouktas", "Skoteino Cave", "Pyrgos"}
 SAME = {"Kophinas (?)": "Kophinas"}   # a doubtful attribution is drawn at the site it is attributed to
 OFF_CRETE = {"Lachish", "Miletos", "Milos", "Samothrace", "Thera", "Troy"}
 NO_SITE = "Crete"   # a find on Crete with no site on record

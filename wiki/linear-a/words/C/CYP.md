@@ -12,7 +12,7 @@ confidence_score: 0.6
 reading: "(logogram)"
 attestations: ["HT100", "HT106", "HT110a", "HT112b", "HT12", "HT130", "HT23a", "HT23b", "HT27a", "HT30", "HT35", "HT89", "HT94a", "HT99a", "HTWa1021bis", "HTWb229", "HTWc3015", "HTWc3016", "HTWc3017", "HTWc<3018>", "HTWc3020", "KH103", "KH11", "KH12", "KH13", "KH14", "KH15", "KH16", "KH2", "KH20", "KH21", "KH22", "KH23", "KH29", "KH33", "KH34", "KH35", "KH38", "KH4", "KH5", "KH54", "KH57", "KH58", "KH6", "KH60", "KH61", "KH75", "KH76", "KH77", "KH7a", "KH7b", "KH8", "KH84", "KH85", "KH86", "KH9", "PH1a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # CYP
@@ -70,16 +70,16 @@ di Mino; Kamm 1963; Uchitel 2016b
 | [[wiki/linear-a/inscriptions/HT/HT/HT89\|HT89]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT94a\|HT94a]] | Haghia Triada | Tablet | incomplete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT99a\|HT99a]] | Haghia Triada | Tablet | complete |
-| [[wiki/linear-a/inscriptions/HT/HTWa/HTWa1021bis\|HTWa1021bis]] | Haghia Triada | Nodule | none; form not in transliteration |
-| [[wiki/linear-a/inscriptions/HT/HTWb/HTWb229\|HTWb229]] | Haghia Triada | Sealing | none; form not in transliteration |
+| [[wiki/linear-a/inscriptions/HT/HTWa/HTWa1021bis\|HTWa1021bis]] | Haghia Triada | Nodule | complete; form not in transliteration |
+| [[wiki/linear-a/inscriptions/HT/HTWb/HTWb229\|HTWb229]] | Haghia Triada | Sealing | complete; form not in transliteration |
 | [[wiki/linear-a/inscriptions/HT/HTWc/HTWc3015\|HTWc3015]] | Haghia Triada | Roundel | complete |
 | [[wiki/linear-a/inscriptions/HT/HTWc/HTWc3016\|HTWc3016]] | Haghia Triada | Roundel | complete; form not in transliteration |
 | [[wiki/linear-a/inscriptions/HT/HTWc/HTWc3017\|HTWc3017]] | Haghia Triada | Roundel | complete; form not in transliteration |
-| [[wiki/linear-a/inscriptions/HT/HTWc/HTWc_3018\|HTWc&lt;3018&gt;]] | Haghia Triada | Roundel | none; form not in transliteration |
+| [[wiki/linear-a/inscriptions/HT/HTWc/HTWc_3018\|HTWc&lt;3018&gt;]] | Haghia Triada | Roundel | complete; form not in transliteration |
 | [[wiki/linear-a/inscriptions/HT/HTWc/HTWc3020\|HTWc3020]] | Haghia Triada | Roundel | complete; form not in transliteration |
 | [[wiki/linear-a/inscriptions/KH/KH/KH103\|KH103]] | Khania | Tablet | none; form not in transliteration |
-| [[wiki/linear-a/inscriptions/KH/KH/KH11\|KH11]] | Khania | Tablet | none |
-| [[wiki/linear-a/inscriptions/KH/KH/KH12\|KH12]] | Khania | Tablet | none |
+| [[wiki/linear-a/inscriptions/KH/KH/KH11\|KH11]] | Khania | Tablet | complete |
+| [[wiki/linear-a/inscriptions/KH/KH/KH12\|KH12]] | Khania | Tablet | complete |
 | [[wiki/linear-a/inscriptions/KH/KH/KH13\|KH13]] | Khania | Tablet | incomplete; form not in transliteration |
 | [[wiki/linear-a/inscriptions/KH/KH/KH14\|KH14]] | Khania | Tablet | incomplete |
 | [[wiki/linear-a/inscriptions/KH/KH/KH15\|KH15]] | Khania | Tablet | complete |
@@ -101,18 +101,18 @@ di Mino; Kamm 1963; Uchitel 2016b
 | [[wiki/linear-a/inscriptions/KH/KH/KH58\|KH58]] | Khania | Tablet | none; form not in transliteration |
 | [[wiki/linear-a/inscriptions/KH/KH/KH6\|KH6]] | Khania | Tablet | incomplete |
 | [[wiki/linear-a/inscriptions/KH/KH/KH60\|KH60]] | Khania | Tablet | none; form not in transliteration |
-| [[wiki/linear-a/inscriptions/KH/KH/KH61\|KH61]] | Khania | Tablet | none |
-| [[wiki/linear-a/inscriptions/KH/KH/KH75\|KH75]] | Khania | Tablet | none |
+| [[wiki/linear-a/inscriptions/KH/KH/KH61\|KH61]] | Khania | Tablet | complete |
+| [[wiki/linear-a/inscriptions/KH/KH/KH75\|KH75]] | Khania | Tablet | complete |
 | [[wiki/linear-a/inscriptions/KH/KH/KH76\|KH76]] | Khania | Tablet | none |
 | [[wiki/linear-a/inscriptions/KH/KH/KH77\|KH77]] | Khania | Tablet | none |
 | [[wiki/linear-a/inscriptions/KH/KH/KH7a\|KH7a]] | Khania | Tablet | incomplete; form not in transliteration |
 | [[wiki/linear-a/inscriptions/KH/KH/KH7b\|KH7b]] | Khania | Tablet | incomplete; form not in transliteration |
-| [[wiki/linear-a/inscriptions/KH/KH/KH8\|KH8]] | Khania | Tablet | none |
+| [[wiki/linear-a/inscriptions/KH/KH/KH8\|KH8]] | Khania | Tablet | complete |
 | [[wiki/linear-a/inscriptions/KH/KH/KH84\|KH84]] | Khania | Tablet | none |
 | [[wiki/linear-a/inscriptions/KH/KH/KH85\|KH85]] | Khania | Tablet | none |
 | [[wiki/linear-a/inscriptions/KH/KH/KH86\|KH86]] | Khania | Tablet | none |
 | [[wiki/linear-a/inscriptions/KH/KH/KH9\|KH9]] | Khania | Tablet | incomplete |
-| [[wiki/linear-a/inscriptions/PH/PH/PH1a\|PH1a]] | Phaistos | Tablet | none |
+| [[wiki/linear-a/inscriptions/PH/PH/PH1a\|PH1a]] | Phaistos | Tablet | complete |
 
 ## In translations
 
@@ -131,10 +131,16 @@ di Mino; Kamm 1963; Uchitel 2016b
 | [[wiki/linear-a/inscriptions/HT/HT/HT130\|HT130]] |  | cyperus, aromatic sedge (commodity logogram) | PROBABLE |
 | [[wiki/linear-a/inscriptions/HT/HTWc/HTWc3015\|HTWc3015]] | (logogram) | cyperus, aromatic sedge (commodity logogram) | PROBABLE |
 | [[wiki/linear-a/inscriptions/KH/KH/KH6\|KH6]] |  | cyperus, 2 with a fraction | PROBABLE |
+| [[wiki/linear-a/inscriptions/KH/KH/KH8\|KH8]] |  | cyperus, aromatic sedge (commodity logogram) | PROBABLE |
 | [[wiki/linear-a/inscriptions/KH/KH/KH9\|KH9]] |  | cyperus, aromatic sedge (commodity logogram) | PROBABLE |
+| [[wiki/linear-a/inscriptions/KH/KH/KH11\|KH11]] |  | cyperus, aromatic sedge (commodity logogram) | PROBABLE |
+| [[wiki/linear-a/inscriptions/KH/KH/KH12\|KH12]] |  | cyperus, aromatic sedge (commodity logogram) | PROBABLE |
 | [[wiki/linear-a/inscriptions/KH/KH/KH14\|KH14]] |  | cyperus, aromatic sedge (commodity logogram) | PROBABLE |
 | [[wiki/linear-a/inscriptions/KH/KH/KH15\|KH15]] | (logogram) | cyperus, aromatic sedge | PROBABLE |
 | [[wiki/linear-a/inscriptions/KH/KH/KH23\|KH23]] |  | cyperus, aromatic sedge (commodity logogram) | PROBABLE |
 | [[wiki/linear-a/inscriptions/KH/KH/KH29\|KH29]] |  | cyperus, aromatic sedge (commodity logogram) | PROBABLE |
+| [[wiki/linear-a/inscriptions/KH/KH/KH61\|KH61]] |  | cyperus, aromatic sedge (commodity logogram) | PROBABLE |
+| [[wiki/linear-a/inscriptions/KH/KH/KH75\|KH75]] |  | cyperus, aromatic sedge (commodity logogram) | PROBABLE |
+| [[wiki/linear-a/inscriptions/PH/PH/PH1a\|PH1a]] |  | cyperus, aromatic sedge (commodity logogram) | PROBABLE |
 
 <!-- END kaphtor:record -->

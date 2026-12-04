@@ -9,7 +9,7 @@ site: "CMS seals"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-01T22:12:38Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # CMS_II_1392 — CMS II 1.392
@@ -26,7 +26,7 @@ updated: 2026-12-01T22:12:38Z
 |---|---|
 | ID | CMS_II_1392 |
 | Common name | CMS II 1.392 |
-| Object type | cylinder of bone, from Phournoi Rm I (MM I context), placed by Yule in his Arch |
+| Object type | cylinder of bone, from Phournoi Rm I (MM I  context), placed by Yule in his Arch |
 | Category / layer | post_chic |
 | Site code | CMS |
 | Transcription confidence | medium |
@@ -36,10 +36,10 @@ updated: 2026-12-01T22:12:38Z
 
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
-| a | `\*181-\*134` |  | signs |  |
+| a | `\*181` |  | signs |  |
 
 ## Source
 
-Goal 28 post-CHIC expansion; staged sources under artifacts/ch-g27c and sources/petras-archive-modia9
+CMS; Del Freo 2024
 
 <!-- END kaphtor:record -->

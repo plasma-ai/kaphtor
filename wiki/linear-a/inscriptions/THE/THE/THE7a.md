@@ -11,7 +11,7 @@ period: ""
 translation: "none"
 words: ["*21F"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-05T23:03:04Z
 ---
 
 # THE7a
@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 Transliteration, line by line:
 
 1. 7
-2. OVISf 46
+2. \*21F 46
 
 ## Lexicon words citing this document
 

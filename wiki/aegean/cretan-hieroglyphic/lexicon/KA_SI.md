@@ -1,7 +1,7 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/KA_SI
 title: "KA-SI* (047-053)"
-desc: "Cretan Hieroglyphic word KA-SI* [047-053], Tier 1 SPECULATIVE: cup, goblet, flask, or jar-measure (counted '1' on Knossos wine/vessel bar CHIC_065 a, spelled with amphora pictogram CH_053 it…."
+desc: "Cretan Hieroglyphic word KA-SI* [047-053], Tier 1 SPECULATIVE: cup, goblet, or jar-measure."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
 form: "KA-SI*"
@@ -12,7 +12,7 @@ reading: "kāsu / *kVṯ-"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-03T00:51:40Z
-updated: 2026-12-04T02:02:51Z
+updated: 2026-12-07T03:27:58Z
 ---
 
 # KA-SI* (047-053)
@@ -29,9 +29,9 @@ updated: 2026-12-04T02:02:51Z
 |---|---|
 | Headword | KA-SI\* |
 | CH sequence | `047-053` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_047\|CH_047]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_053\|CH_053]]) |
-| Sign-value basis | Exp23 (047=ka CANDIDATE; 053=si SPECULATIVE) |
+| Sign-value basis | 047=ka CANDIDATE; 053=si SPECULATIVE |
 | Proposed reading | kāsu / \*kVṯ- |
-| Meaning | cup, goblet, flask, or jar-measure (counted '1' on Knossos wine/vessel bar CHIC_065 a, spelled with amphora pictogram CH_053 itself!) |
+| Meaning | cup, goblet, or jar-measure |
 | Root | k-s / k-ṯ |
 | Proto-Semitic | \*kVṯ- / \*kās- (ID 3866) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
@@ -57,10 +57,10 @@ updated: 2026-12-04T02:02:51Z
 
 | Inscription | Site | Object | Material | Face | Sequence |
 |---|---|---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_065\|CHIC_065]] | Knossos | Barre à 4 faces (Hh) | clay | a | `X 072-049-071-050-005-063 1 X 047-053 1` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_065\|CHIC_065]] | Knossos |  |  | a | `X 072-049-071-050-005-063 1 X 047-053 1` |
 
 ## Notes
 
-Ideographic-phonetic double check on Knossos wine/vessel bar CHIC_065 a: ka-si\* 'cup/jar' ends in the two-handled jug/amphora sign CH_053 itself! Cross-regional ANE vessel term attested in Akkadian, Ugaritic, Hurrian (/kazi=/), Hittite (kazzi), and Egyptian (ku=ṯi₂). Linear A KA-SI is not a word: HT Wa 1027 has KA and SI on separate faces (GORILA II 9).
+Knossos bar CHIC_065, face a (X 047-053 1), before a commodity list: the word for cup/jar (Akk. kāsu, Heb. kōs, Linear A \*406VAS+KE) closes with the spouted-jug sign CH 053 itself. One attestation.
 
 <!-- END kaphtor:record -->

@@ -9,7 +9,7 @@ site: "Phaistos"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-04T02:02:51Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # CHIC_151 — Sealing #151
@@ -49,6 +49,15 @@ updated: 2026-12-04T02:02:51Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_053|CH_053]] (two-handled jug / amphora).
 
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | alpha: 042-053 &gt;&lt; |
+| Words | A-SI\* |
+| Notes | Belongs with the two-sign seal legends opening in 042 (a-sa, a-ja); 053=si serves both a-si\* and Knossos amphora ka-si\*. Primary-plate caveat (CHIC pp. 200–201, 409, HM 733): 3 identical impressions ('seule inscription du Deposito delle cretule'); CHIC p. |
+
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
@@ -61,6 +70,6 @@ updated: 2026-12-04T02:02:51Z
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

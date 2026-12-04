@@ -8,7 +8,7 @@ form: "PA-*342-I"
 reading: ""
 attestations: ["HT43"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # PA-*342-I
@@ -30,7 +30,7 @@ No reading. The record files this word as a personal name.
 
 ## As a name
 
-HT 43 .1–2 PA-\*342-I, after MA-SI-DU (GORILA I 83). \*342 has no resolved value. No reading.
+HT 43 .1–2 PA-\*342-I, intact undotted entry after MA-SI-DU (GORILA I 83). \*342 is an unresolved corpus hapax. No reading.
 
 ## Attestations
 

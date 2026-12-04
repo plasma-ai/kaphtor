@@ -10,7 +10,7 @@ sign_number: "*316"
 status: "speculative"
 value: "bean, legume (food commodity in ration allocations)"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # *316
@@ -41,5 +41,6 @@ Commodity ideogram \*316 (6 att., Khania + Phaistos). KI complement on nodules K
 | Word | Reading | Confidence |
 |---|---|---|
 | [[wiki/linear-a/words/star/star316\|\*316]] | kiššanu | CANDIDATE |
+| [[wiki/linear-a/words/star/star316_plus_KI\|\*316+KI]] | kiššanu | SPECULATIVE |
 
 <!-- END kaphtor:record -->

@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-07T17:00:05Z
 ---
 
 # CHIC_156 — Clay pellet #156
@@ -47,7 +47,22 @@ updated: 2026-11-30T18:47:11Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_009|CH_009]] (mitten), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (handled vessel / pot), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_009|CH_009]] (mitten), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | alpha: X 009-056-061 |
+| Words | I\*-DU-T\* |
+| Notes | Establishes a cross-media incised-to-stamped identity with Knossos nodule CHIC_018 and links the same clay boulette to prosopographical partner CHIC_139 (i\*-ru-ra-pi\*). |
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/I_DU_T\|I\*-DU-T\*]] | `009-056-061` | Tier 1 (SPECULATIVE) | personal name Yidu with -t suffix (matching Linear A HT 104 I-DU-TI), or 'wages, hire, share' (Akk. idū/idātu) |
 
 ## Apparatus
 
@@ -55,6 +70,6 @@ Sur la même boulette (non gravée) que #139.
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

@@ -10,7 +10,7 @@ sign_number: "AB08"
 status: "conventional"
 value: "a"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-02T11:48:21Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # A
@@ -43,6 +43,8 @@ updated: 2026-12-02T11:48:21Z
 | Word | Reading | Confidence |
 |---|---|---|
 | [[wiki/linear-a/words/star/star306_TI_KA_A_RE\|\*306-TI-KA-A-RE]] | ʿatīq+are | CANDIDATE |
+| [[wiki/linear-a/words/star/star404_plus_A\|\*404+A]] | (logogram) | SPECULATIVE |
+| [[wiki/linear-a/words/star/star407_plus_A\|\*407+A]] | (logogram) | SPECULATIVE |
 | [[wiki/linear-a/words/A/A_star123_TE\|A-\*123-TE]] | ha-quṭōrt | SPECULATIVE |
 | [[wiki/linear-a/words/A/A_star325_ZA\|A-\*325-ZA]] | ʾabūs(a) | CANDIDATE |
 | [[wiki/linear-a/words/A/A_DA_star21F_RI\|A-DA-\*21F-RI]] | ha-dāhari | CANDIDATE |
@@ -131,6 +133,7 @@ updated: 2026-12-02T11:48:21Z
 | [[wiki/linear-a/words/I/I_DA_A\|I-DA-A]] | ʾIda | PROBABLE |
 | [[wiki/linear-a/words/K/KO_A_DU_WA\|KO-A-DU-WA]] | Qō-Addua | SPECULATIVE |
 | [[wiki/linear-a/words/P/PI_star310_A\|PI-\*310-A]] | pīnā | CANDIDATE |
+| [[wiki/linear-a/words/T/TI_plus_A\|TI+A]] | (logogram) | SPECULATIVE |
 | [[wiki/linear-a/words/U/U_NA_A\|U-NA-A]] | wannā(h) / winnā(h) | SPECULATIVE |
 
 <!-- END kaphtor:record -->

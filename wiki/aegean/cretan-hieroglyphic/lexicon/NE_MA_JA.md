@@ -12,7 +12,7 @@ reading: "Niʿmaya"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-04T02:02:51Z
-updated: 2026-12-04T02:02:51Z
+updated: 2026-12-07T03:27:58Z
 ---
 
 # NE-MA-JA (052-054-038)
@@ -29,7 +29,7 @@ updated: 2026-12-04T02:02:51Z
 |---|---|
 | Headword | NE-MA-JA |
 | CH sequence | `052-054-038` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_052\|CH_052]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_054\|CH_054]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_038\|CH_038]]) |
-| Sign-value basis | Expanded-14 (052=ne PROBABLE; 054=ma, 038=ja CANDIDATE) |
+| Sign-value basis | 052=ne PROBABLE; 054=ma PROBABLE; 038=ja PROBABLE |
 | Proposed reading | Niʿmaya |
 | Meaning | Niʿmaya (personal name, hypocoristic of √n-ʿ-m 'grace') |
 | Root | n-ʿ-m |
@@ -57,10 +57,10 @@ updated: 2026-12-04T02:02:51Z
 
 | Inscription | Site | Object | Material | Face | Sequence |
 |---|---|---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_130\|CHIC_130]] | Malia, Quartier Mu | Boulette (I) | clay | a | `052-054-038 0` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_130\|CHIC_130]] | Malia, Quartier Mu |  |  | a | `052-054-038 0` |
 
 ## Notes
 
-A clay ball from Malia Quartier Mu with the one word. Weak point: ne where Linear A writes NA. Rival: Luwian \*nimiyann(a/i)-. One attestation.
+Malia Quartier Mu clay ball CHIC_130, carrying this word alone. Matches Ugaritic personal name nʿmy, syllabic nu-ú-ma-ya (KTU 4.75 V 6; RS 20.07:1; DULAT 607), and Linear A NA-MA / TA-NA-MA-JE. Weak point: ne where Linear A writes NA. Rival: Luwian \*nimiyann(a/i)-. One attestation.
 
 <!-- END kaphtor:record -->

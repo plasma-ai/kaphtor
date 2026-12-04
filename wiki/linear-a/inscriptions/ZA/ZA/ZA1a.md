@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-a/inscriptions/ZA/ZA/ZA1a
 title: "ZA1a"
-desc: "Tablet, Zakros, LMIB. Translation: none."
-tags: ["linear-a", "inscription", "translation-none", "tablet"]
+desc: "Tablet, Zakros, LMIB. Translation: complete (SPECULATIVE)."
+tags: ["linear-a", "inscription", "translation-complete", "tablet"]
 kind: "inscription"
 id: "ZA1a"
 site: "Zakros"
 support: "Tablet"
 period: "LMIB"
-translation: "none"
+translation: "complete"
 words: ["*516", "NI"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # ZA1a
@@ -53,6 +53,28 @@ Unicode (Linear A block):
 𐘍𐄋
 𐝫
 ```
+
+## Translation
+
+**SPECULATIVE**, complete.
+
+> Register (\*516) · KI-RE-ZA · figs 42½; ZA 5 \[…\].
+
+| Word | Reading | Gloss | Confidence | Lexicon |
+|---|---|---|---|---|
+| [[wiki/linear-a/words/star/star516\|\*516]] | šipru | account, register (transaction logogram) | CANDIDATE | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/K/KI_RE_ZA\|KI-RE-ZA]] |  | unread |  | unread |
+| [[wiki/linear-a/words/N/NI\|NI]] |  | figs (FIC) | CONFIRMED | CONFIRMED (lexicon) |
+| [[wiki/linear-a/words/Z/ZA\|ZA]] |  | unidentified |  |  |
+
+### Notes
+
+Heavily damaged tablet from Hogarth's House A at Zakros (GORILA I 332–333): KỊ-RẸ-ZẠ, NỊ, and ZẠ are all dotted in GORILA. KI-RE-ZA is a sole attestation and remains unread; Davis (2026b, 158–159) cautiously compares KI-RE-TA₂ (HT 85b, HT 129, likewise followed by NI) while noting the severe surface wear. Standalone ZẠ 5 is also unread (Zakros writes standard OLIV on ZA 6a, ZA 11a, and ZA 18a), with vacant lines below before the break.
+
+### Source
+
+- di Mino: \*516, NI
+- GORILA: ZA1a
 
 ## Lexicon words citing this document
 

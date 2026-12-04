@@ -12,7 +12,7 @@ confidence_score: 0.45
 reading: "Kull-ēlu"
 attestations: ["HT39", "HT117b"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # KU-RE-JU
@@ -70,13 +70,14 @@ di Mino; Gelb 1980; Buck 2018; Huffmon 1965; GlOS 1; DULAT; CAD K
 
 | Document | Site | Support | Translation |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT39\|HT39]] | Haghia Triada | Tablet | none |
+| [[wiki/linear-a/inscriptions/HT/HT/HT39\|HT39]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT117b\|HT117b]] | Haghia Triada | Tablet | complete |
 
 ## In translations
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
+| [[wiki/linear-a/inscriptions/HT/HT/HT39\|HT39]] | Kull-ēlu | Kull-ēlu (personal name, 'El is all') | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT117b\|HT117b]] | Kulēlu | personal name, 'little perfect one' | CANDIDATE |
 
 ## Onomasticon

@@ -10,7 +10,7 @@ sign_number: "AB59"
 status: "conventional"
 value: "ta"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-02T11:48:21Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # TA
@@ -110,6 +110,7 @@ Davis makes voicing allophonic in Minoan stops, present 'conditionally or option
 | [[wiki/linear-a/words/S/SU_KI_RI_TA\|SU-KI-RI-TA]] | Sukrita | CANDIDATE |
 | [[wiki/linear-a/words/T/TA\|TA]] | ṯa(ġ)ra | CANDIDATE |
 | [[wiki/linear-a/words/T/TA_DI\|TA-DI]] | dādī | SPECULATIVE |
+| [[wiki/linear-a/words/T/TA_HIDE_plus_B\|TA-HIDE+B]] | (logogram) | SPECULATIVE |
 | [[wiki/linear-a/words/T/TA_I\|TA-I]] | Taḫe | CANDIDATE |
 | [[wiki/linear-a/words/T/TA_I_NU_MA_PA\|TA-I-NU-MA-PA]] | Tainumapa | SPECULATIVE |
 | [[wiki/linear-a/words/T/TA_NA_I_star301_U_TI_NU\|TA-NA-I-\*301-U-TI-NU]] | tan-ʿinā-u-tī-n(u) | PROBABLE |

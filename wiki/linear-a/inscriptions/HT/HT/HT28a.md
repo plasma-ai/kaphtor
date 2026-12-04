@@ -9,9 +9,9 @@ site: "Haghia Triada"
 support: "Tablet"
 period: "LMIB"
 translation: "complete"
-words: ["*304", "A-RU-DA-RA", "A-SI-JA-KA", "GRA+QE", "I-TA-JA", "JA-HA", "NI", "OLE", "OLE+DI", "OLE+KI", "OLE+MI", "OLE+TU", "OLE+U", "SA-RA₂", "VIR+KA"]
+words: ["*304", "A-RU-DA-RA", "A-SI-JA-KA", "GRA+QE", "I-TA-JA", "JA-HA", "NI", "OLE", "OLE+DI", "OLE+KI", "OLE+MI", "OLE+TU", "OLE+U", "SA-RA₂", "VIR+KA", "VIR+KA-VIN"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # HT28a
@@ -99,7 +99,7 @@ Recto of HT28a/b; A-SI-JA-KA heads both faces, and JA-\*21F and SA-RA₂ recur o
 
 ## Lexicon words citing this document
 
-[[wiki/linear-a/words/star/star304|\*304]], [[wiki/linear-a/words/A/A_RU_DA_RA|A-RU-DA-RA]], [[wiki/linear-a/words/A/A_SI_JA_KA|A-SI-JA-KA]], [[wiki/linear-a/words/G/GRA_plus_QE|GRA+QE]], [[wiki/linear-a/words/I/I_TA_JA|I-TA-JA]], [[wiki/linear-a/words/J/JA_HA|JA-HA]], [[wiki/linear-a/words/N/NI|NI]], [[wiki/linear-a/words/O/OLE|OLE]], [[wiki/linear-a/words/O/OLE_plus_DI|OLE+DI]], [[wiki/linear-a/words/O/OLE_plus_KI|OLE+KI]], [[wiki/linear-a/words/O/OLE_plus_MI|OLE+MI]], [[wiki/linear-a/words/O/OLE_plus_TU|OLE+TU]], [[wiki/linear-a/words/O/OLE_plus_U|OLE+U]], [[wiki/linear-a/words/S/SA_RA2|SA-RA₂]], [[wiki/linear-a/words/V/VIR_plus_KA|VIR+KA]].
+[[wiki/linear-a/words/star/star304|\*304]], [[wiki/linear-a/words/A/A_RU_DA_RA|A-RU-DA-RA]], [[wiki/linear-a/words/A/A_SI_JA_KA|A-SI-JA-KA]], [[wiki/linear-a/words/G/GRA_plus_QE|GRA+QE]], [[wiki/linear-a/words/I/I_TA_JA|I-TA-JA]], [[wiki/linear-a/words/J/JA_HA|JA-HA]], [[wiki/linear-a/words/N/NI|NI]], [[wiki/linear-a/words/O/OLE|OLE]], [[wiki/linear-a/words/O/OLE_plus_DI|OLE+DI]], [[wiki/linear-a/words/O/OLE_plus_KI|OLE+KI]], [[wiki/linear-a/words/O/OLE_plus_MI|OLE+MI]], [[wiki/linear-a/words/O/OLE_plus_TU|OLE+TU]], [[wiki/linear-a/words/O/OLE_plus_U|OLE+U]], [[wiki/linear-a/words/S/SA_RA2|SA-RA₂]], [[wiki/linear-a/words/V/VIR_plus_KA|VIR+KA]], [[wiki/linear-a/words/V/VIR_plus_KA_VIN|VIR+KA-VIN]].
 
 ## Edition differences
 

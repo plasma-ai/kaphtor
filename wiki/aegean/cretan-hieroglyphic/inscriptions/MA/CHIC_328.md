@@ -9,7 +9,7 @@ site: "Malia V."
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-03T00:51:40Z
+updated: 2026-12-07T17:00:05Z
 ---
 
 # CHIC_328 — Table a offrandes #328
@@ -45,13 +45,22 @@ updated: 2026-12-03T00:51:40Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_062|CH_062]] (vertical shaft with dot), [[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]] (twin peaks / mountain), [[wiki/aegean/cretan-hieroglyphic/signs/CH_002|CH_002]] (waisted two-lobed outline (bust or jar)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (handled vessel / pot), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross), [[wiki/aegean/cretan-hieroglyphic/signs/CH_025|CH_025]] (leafy branch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_051|CH_051]] (spindle / pointed plumb-bob), [[wiki/aegean/cretan-hieroglyphic/signs/CH_094|CH_094]] (barred arch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_077|CH_077]] (trefoil / cluster of three circles), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_029|CH_029]] (branching fern / palm frond).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_062|CH_062]] (headed pin / vertical stylus), [[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]] (twin peaks / mountain), [[wiki/aegean/cretan-hieroglyphic/signs/CH_002|CH_002]] (waisted two-lobed outline (bust or jar)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross), [[wiki/aegean/cretan-hieroglyphic/signs/CH_025|CH_025]] (single upright leafy branch / stalk), [[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_051|CH_051]] (upright dagger / spearhead with tang and pommel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_094|CH_094]] (barred arch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_077|CH_077]] (pomegranate (paired dotted/seeded lobes / twin hanging fruits)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_029|CH_029]] (branching fern / palm frond).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | closing clause: 034-056-077-049 \| 038-029 |
+| Words | \[062\]-SU-\[002\]-DU-NA\*-TE\*-SA-\[051\]-NA\*-E\*, SU-DU-RU-TA\*, JA-TE\* |
+| Notes | Longest single continuous Cretan Hieroglyphic monumental inscription; honest ceiling demonstration separating the plausible closing ritual clause from the 4 unvalued signs blocking the opening 10 signs. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/SU_DU_RU_TA_TI\|SU\*-DU-RU-TA\*/TI\*]] | `034-056-077-049` | Tier 1 (SPECULATIVE) | exploratory: votive stela, cippus, or stone altar (4th segment of the monumental Malia Stone Altar CHIC_328) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/SU_DU_RU_TA_TI\|SU-DU-RU-TA\*/TI\*]] | `034-056-077-049` | Tier 1 (SPECULATIVE) | votive stela, cippus, or stone altar (Malia Stone Altar CHIC_328) |
 
 ## External viewers and seal records
 
@@ -61,10 +70,10 @@ updated: 2026-12-03T00:51:40Z
 
 ## Apparatus
 
-Un eclat portant l'extremite gauche du premier signe a disparu depuis la decouverte : une lecture 065 serait donc theoriquement possible (mais cf. dessin Marinatos \[JdI 52 (1937), col. 229-230\] et Chapouthier 1938 ; dans Chapouthier 1937 = &lt;&lt; trait initial &gt;&gt;).
+Un eclat portant l'extremite gauche du premier signe a disparu depuis la decouverte: une lecture 065 serait donc theoriquement possible (mais cf. dessin Marinatos \[JdI 52 (1937), col. 229-230\] et Chapouthier 1938; dans Chapouthier 1937 = &lt;&lt; trait initial &gt;&gt;).
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

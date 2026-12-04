@@ -10,7 +10,7 @@ sign_number: "AB78"
 status: "conventional"
 value: "qe"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # QE
@@ -52,6 +52,7 @@ updated: 2026-10-24T16:17:50Z
 
 | Word | Reading | Confidence |
 |---|---|---|
+| [[wiki/linear-a/words/star/star307_plus_star307_GRA_plus_QE\|\*307+\*307-GRA+QE]] | dubur-dubur qemāḥu | SPECULATIVE |
 | [[wiki/linear-a/words/D/DA_QE_RA\|DA-QE-RA]] | ḏā-Qīra | CANDIDATE |
 | [[wiki/linear-a/words/G/GRA_plus_QE\|GRA+QE]] | qemāḥu | CANDIDATE |
 | [[wiki/linear-a/words/J/JU_plus_star317_plus_QE\|JU+\*317+QE]] |  | CONFIRMED |
@@ -60,6 +61,7 @@ updated: 2026-10-24T16:17:50Z
 | [[wiki/linear-a/words/P/PA_NU_QE\|PA-NU-QE]] | Panūq | SPECULATIVE |
 | [[wiki/linear-a/words/P/PA_TA_QE\|PA-TA-QE]] | pitqē | CANDIDATE |
 | [[wiki/linear-a/words/Q/QE\|QE]] | qê | SPECULATIVE |
+| [[wiki/linear-a/words/Q/QE_plus_GRA_plus_PA\|QE+GRA+PA]] | qemāḥu parīsu | SPECULATIVE |
 | [[wiki/linear-a/words/Q/QE_DE_MI_NU\|QE-DE-MI-NU]] | Qēdmīnu | SPECULATIVE |
 | [[wiki/linear-a/words/Q/QE_KA\|QE-KA]] | Qēqa | SPECULATIVE |
 | [[wiki/linear-a/words/Q/QE_KU_RE\|QE-KU-RE]] | kikkᵊrē | SPECULATIVE |

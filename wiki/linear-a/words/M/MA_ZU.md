@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-HT 102 counts MA-ZU 3 in an administrative list, between DI-RI-NA 10 and WI 10, under KU-RO 1060. HT 6a writes MA-\*321 10 under the same KA-PA heading, among ration entries (GORILA I 13). Ugaritic mṯ 'infant', after yld 'give birth' in KTU 1.5 V:22. ZU writes ṯ, a proposed value; the vowels of /maṯu/ come from the Linear A spelling, since alphabetic Ugaritic writes only mṯ. Weak point: the HT 102 sign has ZU's round hoop and two bars, as on HT 1, but stands on a foot, a feature of \*321, perhaps a variant of ZU; GORILA dots it (GORILA I 169).
+HT 102 counts MA-ZU 3 in an administrative list, between DI-RI-NA 10 and WI 10, under KU-RO 1060. HT 6a writes MA-\*321 10 under the same KA-PA heading, among ration entries (GORILA I 13). Ugaritic mṯ 'infant', after yld 'give birth' in KTU 1.5 V:22; Rendsburg and Hoffmeier (2022, 40) analyze Ugaritic mṯ / mṯt ('boy, lad; honored lady', beside Akkadian māšu 'twin') as a West Semitic kinship term possibly Afroasiatic-cognate with Egyptian ms 'child, bear'. ZU writes ṯ, a proposed value; the vowels of /maṯu/ come from the Linear A spelling, since alphabetic Ugaritic writes only mṯ. Weak point: the HT 102 sign has ZU's round hoop and two bars, as on HT 1, but stands on a foot, a feature of \*321, perhaps a variant of ZU; GORILA dots it (GORILA I 169).
 
 ### Cognates
 
@@ -52,7 +52,7 @@ HT 102 counts MA-ZU 3 in an administrative list, between DI-RI-NA 10 and WI 10, 
 
 ### Source
 
-di Mino; DULAT; Buck 2018
+di Mino; DULAT; Buck 2018; Rendsburg and Hoffmeier 2022
 
 ## Attestations
 

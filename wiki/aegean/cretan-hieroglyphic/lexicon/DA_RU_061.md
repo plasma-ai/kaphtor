@@ -12,7 +12,7 @@ reading: "dart / *da-ru-t"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-04T02:02:51Z
-updated: 2026-12-04T02:02:51Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # DA*-RU*-[061] (057-092-061)
@@ -29,7 +29,7 @@ updated: 2026-12-04T02:02:51Z
 |---|---|
 | Headword | DA\*-RU\*-\[061\] |
 | CH sequence | `057-092-061` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_057\|CH_057]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_092\|CH_092]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_061\|CH_061]]) |
-| Sign-value basis | 057=da SPECULATIVE, 092=ru SPECULATIVE, 061=final -t (held) |
+| Sign-value basis | 057=da SPECULATIVE; 092=ru SPECULATIVE; 061=-t SPECULATIVE |
 | Proposed reading | dart / \*da-ru-t |
 | Meaning | bran, chaff (counted 290 on Knossos bar CHIC_052 b) |
 | Root | d-r-y |
@@ -47,18 +47,16 @@ updated: 2026-12-04T02:02:51Z
 
 | Family | Assessment |
 |---|---|
-| Luwian | 0 exact matches |
-| Hurrian | 0 exact matches |
-| Egyptian | 0 exact matches |
+| Luwian/Hurrian/Egyptian | No exact matches |
 
 ## Attestations
 
 | Inscription | Site | Object | Material | Face | Sequence |
 |---|---|---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_052\|CHIC_052]] | Knossos | Barre à 4 faces (Hh) | clay | beta | `\]X 057-092-061 290` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_052\|CHIC_052]] | Knossos |  |  | beta | `\]X 057-092-061 290` |
 
 ## Notes
 
-CHIC_052 b reads \]X da-ru-\[061\] 290, with the bar broken before the X (CHIC p. 105). A bulk fodder item suits the count and the company of entries in the hundreds. The stem occurs without 061 after 006: \]006-057-092 \| 105\[ (CHIC_063) and 006-057-092 (seal CHIC_243). Rival: Aramaic dārtā 'dwelling, court'. The u of ru is the empty vowel of the cluster. The reading rests on the held 061 = final -t.
+CHIC_052 b reads \]X da-ru-\[061\] 290, with the bar broken before the X (CHIC p. 105). A bulk fodder item suits the count and the company of entries in the hundreds.
 
 <!-- END kaphtor:record -->

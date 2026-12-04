@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "qaqqadu"
 attestations: ["PE2"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # QA-QA-DA
@@ -59,6 +59,12 @@ di Mino; GlOS 1
 
 | Document | Site | Support | Translation |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/PE/PE/PE2\|PE2]] | Petras | Tablet | none |
+| [[wiki/linear-a/inscriptions/PE/PE/PE2\|PE2]] | Petras | Tablet | complete |
+
+## In translations
+
+| Document | Reading there | Gloss there | Confidence |
+|---|---|---|---|
+| [[wiki/linear-a/inscriptions/PE/PE/PE2\|PE2]] | qaqqadu | head, top, capital (Akkadian qaqqadu(m)) | SPECULATIVE |
 
 <!-- END kaphtor:record -->

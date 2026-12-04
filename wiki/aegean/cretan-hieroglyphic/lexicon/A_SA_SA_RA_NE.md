@@ -12,7 +12,7 @@ reading: "ʾašarāne / *ʾa-ša-ša-ra-ne"
 attestations: 2
 status: "PROBABLE"
 created: 2026-12-03T00:51:40Z
-updated: 2026-12-03T00:51:40Z
+updated: 2026-12-07T03:27:58Z
 ---
 
 # A-SA-SA-RA-NE (042-019-019-095-052)
@@ -29,7 +29,7 @@ updated: 2026-12-03T00:51:40Z
 |---|---|
 | Headword | A-SA-SA-RA-NE |
 | CH sequence | `042-019-019-095-052` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_042\|CH_042]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_019\|CH_019]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_019\|CH_019]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_095\|CH_095]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_052\|CH_052]]) |
-| Sign-value basis | Expanded-14 (PROBABLE core: 042=a, 019=sa, 095=ra, 052=ne) |
+| Sign-value basis | 042=a PROBABLE; 019=sa PROBABLE; 095=ra PROBABLE; 052=ne PROBABLE |
 | Proposed reading | ʾašarāne / \*ʾa-ša-ša-ra-ne |
 | Meaning | Archanes ritual/libation formula (sacral title or invocation; Prepalatial ancestor of Linear A (J)A-SA-SA-RA-ME) |
 | Root | ʾ-ṯ-r / ʾ-š-r |
@@ -49,8 +49,7 @@ updated: 2026-12-03T00:51:40Z
 | Family | Assessment |
 |---|---|
 | Luwian | Compare proposed Anatolian \*aššara- 'lady' (non-diagnostic) |
-| Hurrian | 0 exact matches |
-| Egyptian | 0 exact matches |
+| Hurrian/Egyptian | No exact matches |
 
 ## Linear A parallels
 
@@ -60,10 +59,10 @@ updated: 2026-12-03T00:51:40Z
 
 | Inscription | Site | Object | Material | Face | Sequence |
 |---|---|---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/KN_S_4_4_001\|KN_S_4_4_001]] | KN | Four-faced seal in glass paste or steatite (Ephorie inv. D 3702), found August 2016 by Athanasia Kanta at Bougada Metochi (terrain Anetaki), Room 3 of a neopalatial religious building. Face alpha has the Archanes formula (042-019 \| 019-095-052); face gamma subdivided into four squares with signs 042, 010, and two signs resembling AB 77 and AB 41; face beta has three klasmatograms (302, 308, 309); face delta has two logograms (\*181 and a variant of \*164/\*165 resembling AB 180). Editio princeps: Kanta, Palaima & Perna in Kadmos 2022. |  | alpha | `042-019-019-095-052` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/KN_S_4_4_001\|KN_S_4_4_001]] | KN |  |  | alpha | `042-019-019-095-052` |
 
 ## Notes
 
-Anchored on Prepalatial EM III–MM IA ivory/bone/steatite seals (CH_095=ra is the only seal sign enriched on soft stone, Fisher p=0.0430), KN_S_4_4_001 (continuous 042-019-019-095-052), ARCHANES_FORMULA (split across faces as 042-019 \| 019-095-052), and Archanes ivory 4-sided bar seal CHIC_315 (a-sa \| sa-ra-ne). All 5 signs belong to the 4-sign PROBABLE core.
+Prepalatial EM III–MM IA ivory, bone and steatite seals (CH 095 = ra is the sole seal sign enriched on soft stone, Fisher p = 0.0430): written whole on KN_S_4_4_001 (042-019-019-095-052) and split across faces on the Archanes seals (042-019 \| 019-095-052). Under √y-š-r, -RA-NE keeps the pre-Canaanite-shift -ān of \*Yaš(š)arān (‘Yasharan’), the form behind Biblical Hebrew yəšūrūn ‘Jeshurun’, the poetic name of Israel (Deut 32:15; 33:5, 26; Isa 44:2), whose -ān &gt; -ōn &gt; -ūn shift matches coastal tribal zəbūlūn in Phoenician and northern Israelian (Rendsburg 1999, 28–29).
 
 <!-- END kaphtor:record -->

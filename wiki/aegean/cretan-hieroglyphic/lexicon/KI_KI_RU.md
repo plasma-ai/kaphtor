@@ -1,7 +1,7 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/KI_KI_RU
 title: "KI-KI-RU (016-016-077)"
-desc: "Cretan Hieroglyphic word KI-KI-RU [016-016-077], Tier 1 SPECULATIVE: talent (weight unit, ~30 kg) or loaf/disc (exploratory; embedded inside longer Malia Palace bar sequence)."
+desc: "Cretan Hieroglyphic word KI-KI-RU [016-016-077], Tier 1 SPECULATIVE: talent (weight unit) or loaf, embedded in a longer Malia sequence."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
 form: "KI-KI-RU"
@@ -12,7 +12,7 @@ reading: "kikkāru / kakkaru (embedded in a-ta*-ki-ki[-du]-ru)"
 attestations: 2
 status: "SPECULATIVE"
 created: 2026-12-04T02:02:51Z
-updated: 2026-12-04T02:02:51Z
+updated: 2026-12-07T03:27:58Z
 ---
 
 # KI-KI-RU (016-016-077)
@@ -29,9 +29,9 @@ updated: 2026-12-04T02:02:51Z
 |---|---|
 | Headword | KI-KI-RU |
 | CH sequence | `016-016-077` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_016\|CH_016]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_016\|CH_016]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_077\|CH_077]]) |
-| Sign-value basis | Expanded-14 core (016=ki CANDIDATE, 077=ru CANDIDATE) embedded in Malia Palace twin-bar sequence 042-049-016-016\[-056\]-077 |
+| Sign-value basis | 016=ki CANDIDATE; 077=ru PROBABLE |
 | Proposed reading | kikkāru / kakkaru (embedded in a-ta\*-ki-ki\[-du\]-ru) |
-| Meaning | talent (weight unit, ~30 kg) or loaf/disc (exploratory; embedded inside longer Malia Palace bar sequence) |
+| Meaning | talent (weight unit) or loaf, embedded in a longer Malia sequence |
 | Root | k-k-r |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.25) |
 | Semantic field | metrology |
@@ -57,10 +57,10 @@ updated: 2026-12-04T02:02:51Z
 
 | Inscription | Site | Object | Material | Face | Sequence |
 |---|---|---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_112\|CHIC_112]] | Malia | Barre à 4 faces (Hh) | clay | a | `\]•-042-049-016-016-077 \| 057-070-061-005-019` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_112\|CHIC_112]] | Malia |  |  | a | `\]•-042-049-016-016-077 \| 057-070-061-005-019` |
 
 ## Notes
 
-Embedded in twin Malia Palace bars CHIC_112 a (\]•-042-049-016-016-077, with erased 056 under 2nd 016), CHIC_112 b (\]077-042-049-016-016-056-077), and CHIC_113 cA (042-049-016-016\[). Held tier 1 pending explanation of prefix a-ta\*- and face-b infix -du-. CHIC_113 b2 \]•-056-077 20 fits the end of ki-ki-du-ru, so the longer form is counted.
+Embedded on twin Malia Palace bars CHIC_112, face a (\]•-042-049-016-016-077, with erased 056 under the second 016) and face b (\]077-042-049-016-016-056-077), and CHIC_113, face cA (042-049-016-016\[). The opening a-ta\*- and face-b infix -du- remain unexplained.
 
 <!-- END kaphtor:record -->

@@ -12,7 +12,7 @@ confidence: "CANDIDATE"
 confidence_score: 0.45
 reading: "ḥipru"
 created: 2026-11-12T00:26:03Z
-updated: 2026-11-12T00:26:03Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # I
@@ -76,5 +76,6 @@ di Mino; CAD I/J; DULAT
 | [[wiki/linear-a/inscriptions/HT/HT/HT93a\|HT93a]] | ḥipru | ration, written by its first sign |  |
 | [[wiki/linear-a/inscriptions/HT/HT/HT115a\|HT115a]] | ḥipru | ration, written by its first sign | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT115b\|HT115b]] | ḥipru | ration, written by its first sign | CANDIDATE |
+| [[wiki/linear-a/inscriptions/KN/KNZg/KNZg57b\|KNZg57b]] | ḥipru | ration (abbreviation of ḥipru) | CANDIDATE |
 
 <!-- END kaphtor:record -->

@@ -12,7 +12,7 @@ confidence: "CANDIDATE"
 confidence_score: 0.4
 reading: "ṯa(ġ)ra"
 created: 2026-11-12T00:26:03Z
-updated: 2026-11-12T00:26:03Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # TA
@@ -71,5 +71,7 @@ di Mino; DULAT; Killen 2024
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/HT/HT/HT94a\|HT94a]] | ṯa(ġ)ra | wardens, work-group supervisors | CANDIDATE |
+| [[wiki/linear-a/inscriptions/KH/KH/KH8\|KH8]] | ṯa(ġ)ra | wardens, work-group supervisors (abbreviation of TA-RA) | CANDIDATE |
+| [[wiki/linear-a/inscriptions/THE/THEZg/THEZg5\|THEZg5]] | ṯa(ġ)ra | wardens, work-group supervisors (abbreviation of TA-RA) | CANDIDATE |
 
 <!-- END kaphtor:record -->

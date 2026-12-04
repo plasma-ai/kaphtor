@@ -9,9 +9,9 @@ site: "Kythera"
 support: "Stone object"
 period: "LMIA"
 translation: "none"
-words: []
+words: ["GRA+E"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # KYZg1
@@ -47,5 +47,9 @@ Unicode (Linear A block):
 ```text
 𐛴𐛴
 ```
+
+## Lexicon words citing this document
+
+[[wiki/linear-a/words/G/GRA_plus_E|GRA+E]].
 
 <!-- END kaphtor:record -->

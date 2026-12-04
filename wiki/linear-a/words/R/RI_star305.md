@@ -8,7 +8,7 @@ form: "RI-*305"
 datasets: ["onomasticon", "unread_words"]
 attestations: ["HT146"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-01T22:12:38Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # RI-*305
@@ -25,7 +25,13 @@ updated: 2026-12-01T22:12:38Z
 
 | Document | Site | Support | Translation |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT146\|HT146]] | Haghia Triada | Tablet | none |
+| [[wiki/linear-a/inscriptions/HT/HT/HT146\|HT146]] | Haghia Triada | Tablet | complete |
+
+## In translations
+
+| Document | Reading there | Gloss there | Confidence |
+|---|---|---|---|
+| [[wiki/linear-a/inscriptions/HT/HT/HT146\|HT146]] |  | personal name (unread) |  |
 
 ## Onomasticon
 
@@ -41,7 +47,7 @@ updated: 2026-12-01T22:12:38Z
 
 ### Note
 
-HT 146 .3 RI-\*305 30, in a list of 30s (GORILA I 241). No reading.
+HT 146 .3 RI-\*305 30, intact undotted entry in a roster of thirties (GORILA I 241). Even with \*305 provisionally read da, a two-syllable stem RI-DA cannot isolate a name or language. No reading.
 
 ## Unread
 

@@ -8,7 +8,7 @@ form: "ZU-*22F-DI"
 datasets: ["onomasticon", "unread_signs"]
 attestations: ["HT101"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # ZU-*22F-DI
@@ -44,6 +44,10 @@ updated: 2026-10-24T16:17:50Z
 | Occurrences | 1 in 1 documents |
 | Sites | Haghia Triada |
 | Supports | Tablet 1 |
+
+### Note
+
+HT 101 .1 ZU-\*22F-DI, intact undotted heading (GORILA I 165). \*22F is otherwise the she-goat logogram; neither Melena's pi₂ nor a rebus reading zu yields an identifiable name. No reading.
 
 ## Unread sign
 

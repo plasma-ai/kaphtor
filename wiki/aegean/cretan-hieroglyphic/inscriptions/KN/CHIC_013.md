@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-04T02:02:51Z
+updated: 2026-12-07T03:27:58Z
 ---
 
 # CHIC_013 — Nodule #013
@@ -49,13 +49,13 @@ updated: 2026-12-04T02:02:51Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_062|CH_062]] (vertical shaft with dot), [[wiki/aegean/cretan-hieroglyphic/signs/CH_011|CH_011]] (frontal horned head), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (handled vessel / pot), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_062|CH_062]] (headed pin / vertical stylus), [[wiki/aegean/cretan-hieroglyphic/signs/CH_011|CH_011]] (frontal horned head), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel).
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/I_DU\|I\*-DU]] | `011-056` | Tier 1 (SPECULATIVE) | Knossos \*153 (GRA wheat) crescent transaction/department term recurring across 3 Knossos crescents (#013, #015 \[both stamped by seal #167 049-070-070\], #024 \[\*153 grain\]) & stone seal #297 |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/I_DU\|I\*-DU]] | `011-056` | Tier 1 (SPECULATIVE) | grain-administration term (Knossos \*153 crescents and seal) |
 
 ## Apparatus
 
@@ -63,6 +63,6 @@ updated: 2026-12-04T02:02:51Z
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

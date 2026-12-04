@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-07T17:00:05Z
 ---
 
 # CHIC_001 — Crescent-shaped nodule #001
@@ -51,6 +51,21 @@ updated: 2026-11-30T18:47:11Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_053|CH_053]] (two-handled jug / amphora), [[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]] (twin peaks / mountain), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross).
 
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | gamma: X 053-034-031-070 |
+| Words | SI\*-SU-RE-NA\* |
+| Notes | First catalogued inscription in CHIC: an unsealed Knossos clay nodule whose four-syllable legend directly tests the Pre-Greek substrate textile lexicon against Semitic commodity and title terms. |
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/SI_SU_RE_NA\|SI\*-SU-RE-NA\*]] | `053-034-031-070` | Tier 1 (SPECULATIVE) | thick goat-fur or fleece cloak (Greek Pre-Greek σίσυρνα), or red pigment / paste (sole legend on Knossos clay nodule CHIC_001) |
+
 ## Significance
 
 Part of the Knossos crescent-shaped nodule series. Contains initial-x stiktogram reading direction marker.
@@ -61,6 +76,6 @@ Part of the Knossos crescent-shaped nodule series. Contains initial-x stiktogram
 
 ## Source
 
-Civitillo et al. 2024 Ch.6 sign group tables \| CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

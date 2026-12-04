@@ -12,7 +12,7 @@ confidence_score: 0.25
 reading: "nōwē"
 attestations: ["HT115a", "HT115b"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # NU-WI
@@ -89,6 +89,6 @@ Qualifier after a personal name: HT115a RI-TA-MA / NU-WI 2; HT115b TI-NU-JA · N
 
 ### Co-occurring lexicon words
 
-Readings from the lexicon as it stands: [[wiki/linear-a/words/G/GRA|GRA]], [[wiki/linear-a/words/G/GRA_plus_BOSm|GRA+BOSm]], [[wiki/linear-a/words/R/RI_TA_MA|RI-TA-MA]] Ritmā, [[wiki/linear-a/words/T/TI_NU_JA|TI-NU-JA]] Ṯinuya.
+Readings from the lexicon as it stands: [[wiki/linear-a/words/G/GRA|GRA]], GRA+BOSm, [[wiki/linear-a/words/R/RI_TA_MA|RI-TA-MA]] Ritmā, [[wiki/linear-a/words/T/TI_NU_JA|TI-NU-JA]] Ṯinuya.
 
 <!-- END kaphtor:record -->

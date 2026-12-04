@@ -10,7 +10,7 @@ sign_number: "AB13"
 status: "conventional"
 value: "me"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # ME
@@ -53,6 +53,7 @@ updated: 2026-10-24T16:17:50Z
 | [[wiki/linear-a/words/M/ME_KI_DI\|ME-KI-DI]] | Majd | SPECULATIVE |
 | [[wiki/linear-a/words/M/ME_VIN\|ME-VIN]] | mesek | SPECULATIVE |
 | [[wiki/linear-a/words/M/ME_ZA\|ME-ZA]] | massu | CANDIDATE |
+| [[wiki/linear-a/words/O/OLE_plus_KI_plus_ME\|OLE+KI+ME]] | šamnu kīnu + ME | SPECULATIVE |
 | [[wiki/linear-a/words/S/SA_SA_ME\|SA-SA-ME]] | šašamā | PROBABLE |
 | [[wiki/linear-a/words/T/TU_ME_I\|TU-ME-I]] | tummī | CANDIDATE |
 | [[wiki/linear-a/words/T/TU_RU_NU_SE_ME\|TU-RU-NU-SE-ME]] | Ṯ̣ūr-nušme | SPECULATIVE |

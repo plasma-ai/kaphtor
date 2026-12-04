@@ -1,15 +1,15 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/MA/MA_V_Yb_003
 title: "MA_V_Yb_003 — MA/V Yb 03"
-desc: "Cretan Hieroglyphic inscription MA_V_Yb_003 (MASM 93.0540.28, amphora handle (Schoep, Ilse. 1995. \"A New Cretan Hieroglyphi), Malia, date unspecified."
+desc: "Cretan Hieroglyphic inscription MA_V_Yb_003 (Amphora handle (MASM 93.0540.28)), Malia, Town, date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "ma"]
 kind: "cretan_hieroglyphic_inscription"
 id: "MA_V_Yb_003"
-site: "Malia"
+site: "Malia, Town"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-01T22:12:38Z
+updated: 2026-12-07T17:00:05Z
 ---
 
 # MA_V_Yb_003 — MA/V Yb 03
@@ -26,20 +26,26 @@ updated: 2026-12-01T22:12:38Z
 |---|---|
 | ID | MA_V_Yb_003 |
 | Common name | MA/V Yb 03 |
-| Object type | MASM 93.0540.28, amphora handle (Schoep, Ilse. 1995. "A New Cretan Hieroglyphi |
+| Object type | Amphora handle (MASM 93.0540.28) |
 | Category / layer | post_chic |
+| Material | clay |
+| Site | Malia, Town |
 | Site code | MA |
-| Transcription confidence | medium |
+| Transcription confidence | high |
 | Review status | SOURCE_BACKED |
 
 ## Sign sequences
 
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
-| \] \[ | `\] A- KU 2 \[` |  | unknown |  |
+| x | `\]042-028\[` |  | signs |  |
+
+## Signs attested
+
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_028|CH_028]] (three-pronged plant / branch).
 
 ## Source
 
-Goal 28 post-CHIC expansion; staged sources under artifacts/ch-g27c and sources/petras-archive-modia9
+Schoep 1995 (Kadmos 34, 63-77); Younger Wayback
 
 <!-- END kaphtor:record -->

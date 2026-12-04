@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/D
 desc: "Words whose first sign begins with D."
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-04T13:53:41Z
+updated: 2026-12-07T03:43:13Z
 ---
 
 # wiki/linear-a/words/D
@@ -39,7 +39,7 @@ updated: 2026-12-04T13:53:41Z
 
 [[wiki/linear-a/words/D/DA_KU_SE_NE_TI|DA_KU_SE_NE_TI]]: Takušenni-ti: the Hurrian name Takušenni with TI: a partner's share of 45½. Lexicon, CANDIDATE (tier 2).
 
-[[wiki/linear-a/words/D/DA_MA_TE|DA_MA_TE]]: damat: the Tower; the unprefixed base of I-DA-MA-TE. Lexicon, CANDIDATE (tier 2).
+[[wiki/linear-a/words/D/DA_MA_TE|DA_MA_TE]]: damat: the Tower (sacred title; the unprefixed base of I-DA-MA-TE). Lexicon, CANDIDATE (tier 2).
 
 [[wiki/linear-a/words/D/DA_ME|DA_ME]]: damʿu: the sanctuary's share of the produce (a due on grain). Lexicon, SPECULATIVE (tier 1).
 
@@ -87,7 +87,7 @@ updated: 2026-12-04T13:53:41Z
 
 [[wiki/linear-a/words/D/DA_plus_RE_plus_SE|DA_plus_RE_plus_SE]]: Unread sign (ligature, component read); 1 occurrence(s).
 
-[[wiki/linear-a/words/D/DA_plus_RO|DA_plus_RO]]: Unread sign (ligature, component read); 2 occurrence(s).
+[[wiki/linear-a/words/D/DA_plus_RO|DA_plus_RO]]: damʿu rōʾš: first-grade or principal share (nodule countermark). Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/D/DA_plus_star301|DA_plus_star301]]: damʿ nawā: the abode's due. Lexicon, SPECULATIVE (tier 1).
 

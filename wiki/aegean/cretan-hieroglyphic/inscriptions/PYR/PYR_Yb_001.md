@@ -9,7 +9,7 @@ site: "Pyrgos"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-05T20:16:48Z
 ---
 
 # PYR_Yb_001 — PYR Yb 01 (?)
@@ -36,14 +36,14 @@ updated: 2026-11-30T18:47:11Z
 
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
-| a | `025-056-025-019-027-056-027-019` |  | signs |  |
+| a | `\]025-056\[` |  | signs |  |
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_025|CH_025]] (leafy branch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (handled vessel / pot), [[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_027|CH_027]] (bent leafy spray / branch).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_025|CH_025]] (single upright leafy branch / stalk), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar).
 
 ## Source
 
-Goal 28 post-CHIC expansion; staged sources under artifacts/ch-g27c and sources/petras-archive-modia9
+Ferrara et al. 2015, 87-88, 94-95, Fig. 7
 
 <!-- END kaphtor:record -->

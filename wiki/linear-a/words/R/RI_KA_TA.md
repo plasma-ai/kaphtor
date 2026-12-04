@@ -12,7 +12,7 @@ confidence_score: 0.35
 reading: "Likata"
 attestations: ["HT146"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # RI-KA-TA
@@ -56,7 +56,13 @@ di Mino
 
 | Document | Site | Support | Translation |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT146\|HT146]] | Haghia Triada | Tablet | none |
+| [[wiki/linear-a/inscriptions/HT/HT/HT146\|HT146]] | Haghia Triada | Tablet | complete |
+
+## In translations
+
+| Document | Reading there | Gloss there | Confidence |
+|---|---|---|---|
+| [[wiki/linear-a/inscriptions/HT/HT/HT146\|HT146]] | Likata | Lyktos (place name); compare Egyptian Ri-ka-ta | SPECULATIVE |
 
 ## Onomasticon
 

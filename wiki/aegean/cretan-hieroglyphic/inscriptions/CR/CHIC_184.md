@@ -9,7 +9,7 @@ site: "Crete (provenance uncertain)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-07T17:00:05Z
 ---
 
 # CHIC_184 — Round stamp seal #184
@@ -32,8 +32,8 @@ updated: 2026-11-30T18:47:11Z
 | Material | Jaspe brun |
 | Site | Crete (provenance uncertain) |
 | Site code | CR (?) |
-| Museum | Coll. part.? Dessin |
-| CMS reference | CMS III, • |
+| Museum | Met. Mus. 26.31.168 |
+| CMS reference | CMS XII, 102 |
 | Edition / page ref | CMS XII, 102. |
 | Transcription confidence | MEDIUM |
 | Review status | SOURCE_BACKED |
@@ -50,6 +50,6 @@ updated: 2026-11-30T18:47:11Z
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

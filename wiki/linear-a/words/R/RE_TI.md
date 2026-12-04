@@ -8,7 +8,7 @@ form: "RE-TI"
 datasets: ["unread_words"]
 attestations: ["MA2b", "MIZb3"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # RE-TI
@@ -25,8 +25,14 @@ updated: 2026-10-24T16:17:50Z
 
 | Document | Site | Support | Translation |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/MA/MA/MA2b\|MA2b]] | Malia | 3-sided bar | none |
+| [[wiki/linear-a/inscriptions/MA/MA/MA2b\|MA2b]] | Malia | 3-sided bar | complete |
 | [[wiki/linear-a/inscriptions/MI/MIZb/MIZb3\|MIZb3]] | Milos | Clay vessel | none |
+
+## In translations
+
+| Document | Reading there | Gloss there | Confidence |
+|---|---|---|---|
+| [[wiki/linear-a/inscriptions/MA/MA/MA2b\|MA2b]] |  | personal name (unread) |  |
 
 ## Unread
 

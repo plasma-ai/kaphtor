@@ -8,7 +8,7 @@ form: "DI-RA-DI-NA"
 datasets: ["unread_words"]
 attestations: ["PH1a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # DI-RA-DI-NA
@@ -25,12 +25,18 @@ updated: 2026-10-24T16:17:50Z
 
 | Document | Site | Support | Translation |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/PH/PH/PH1a\|PH1a]] | Phaistos | Tablet | none |
+| [[wiki/linear-a/inscriptions/PH/PH/PH1a\|PH1a]] | Phaistos | Tablet | complete |
+
+## In translations
+
+| Document | Reading there | Gloss there | Confidence |
+|---|---|---|---|
+| [[wiki/linear-a/inscriptions/PH/PH/PH1a\|PH1a]] |  | personal name (unread) |  |
 
 ## Unread
 
 Status **role only** (classed by role only (onomasticon type or translation label), no reading); role personal name.
 
-PH 1a .1 \]DI-RA-DI-NA \*316, broken before the first DI (GORILA I 287). Sole attestation. Not readable.
+PH 1a .1 \]DI-RA-DI-NA \*316 (Building 101, Room 8 beside the Phaistos Disc), cleanly broken at the left edge of DI with no hyphen (GORILA I 286–287; cf. Ugaritic PN/title trd/tn 'supervisor', DULAT 865, 867). Sole attestation. Not readable.
 
 <!-- END kaphtor:record -->

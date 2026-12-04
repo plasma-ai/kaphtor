@@ -9,9 +9,9 @@ site: "Haghia Triada"
 support: "Tablet"
 period: "LMIB"
 translation: "incomplete"
-words: ["*188", "*188-*308", "*308", "*312", "DU-MA-I-NA", "KA-NA", "KI-RO", "KU-RO", "PI-SA", "TI-DA-TA", "TU-PA-DI-DA"]
+words: ["*188", "*188-*308", "*188-DU", "*308", "*312", "DU-MA-I-NA", "KA-NA", "KI-RO", "KU-RO", "PI-SA", "TI-DA-TA", "TU-PA-DI-DA"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # HT123+124b
@@ -83,7 +83,7 @@ Unicode (Linear A block):
 | [[wiki/linear-a/words/T/TI_DA_TA\|TI-DA-TA]] | ṯidṯīta | sixth, the sixth section | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/P/PI_SA\|PI-SA]] | Pīsa | recipient name | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/star/star188\|\*188]] | buṭnu | Pistacia/terebinth product(?) | PROBABLE | PROBABLE (lexicon) |
-| \*188-DU | \[commodity subtype\] | DU-qualified \*188 product | CANDIDATE |  |
+| [[wiki/linear-a/words/star/star188_DU\|\*188-DU]] | \[commodity subtype\] | DU-qualified \*188 product | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/T/TU_PA_DI_DA\|TU-PA-DI-DA]] | ṭūb-dida | the best of beer (beer extract), J+L2 | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/K/KA_NA\|KA-NA]] | qānā / qanû | sweet cane or reed(?) | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/S/SI_DU\|SI-DU]] |  | broken word, \]SI-DU, A701. Not readable. |  | unread |
@@ -106,7 +106,7 @@ GORILA I, 212–213. The tablet is broken through line 4 after KA-NA, and the mi
 
 ## Lexicon words citing this document
 
-[[wiki/linear-a/words/star/star188|\*188]], [[wiki/linear-a/words/star/star188_star308|\*188-\*308]], [[wiki/linear-a/words/star/star308|\*308]], [[wiki/linear-a/words/star/star312|\*312]], [[wiki/linear-a/words/D/DU_MA_I_NA|DU-MA-I-NA]], [[wiki/linear-a/words/K/KA_NA|KA-NA]], [[wiki/linear-a/words/K/KI_RO|KI-RO]], [[wiki/linear-a/words/K/KU_RO|KU-RO]], [[wiki/linear-a/words/P/PI_SA|PI-SA]], [[wiki/linear-a/words/T/TI_DA_TA|TI-DA-TA]], [[wiki/linear-a/words/T/TU_PA_DI_DA|TU-PA-DI-DA]].
+[[wiki/linear-a/words/star/star188|\*188]], [[wiki/linear-a/words/star/star188_star308|\*188-\*308]], [[wiki/linear-a/words/star/star188_DU|\*188-DU]], [[wiki/linear-a/words/star/star308|\*308]], [[wiki/linear-a/words/star/star312|\*312]], [[wiki/linear-a/words/D/DU_MA_I_NA|DU-MA-I-NA]], [[wiki/linear-a/words/K/KA_NA|KA-NA]], [[wiki/linear-a/words/K/KI_RO|KI-RO]], [[wiki/linear-a/words/K/KU_RO|KU-RO]], [[wiki/linear-a/words/P/PI_SA|PI-SA]], [[wiki/linear-a/words/T/TI_DA_TA|TI-DA-TA]], [[wiki/linear-a/words/T/TU_PA_DI_DA|TU-PA-DI-DA]].
 
 ## Edition differences
 

@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-04T03:09:08Z
+updated: 2026-12-07T17:00:05Z
 ---
 
 # CHIC_061 — Four-sided bar #061
@@ -50,7 +50,7 @@ updated: 2026-12-04T03:09:08Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_023|CH_023]] (3-leaved flowering sprig on a sinuous stem), [[wiki/aegean/cretan-hieroglyphic/signs/CH_032|CH_032]] (trefoil / floral bud on stem), [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (handled vessel / pot), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]] (twin peaks / mountain), [[wiki/aegean/cretan-hieroglyphic/signs/CH_037|CH_037]] (domed shrine / hut), [[wiki/aegean/cretan-hieroglyphic/signs/CH_011|CH_011]] (frontal horned head), [[wiki/aegean/cretan-hieroglyphic/signs/CH_029|CH_029]] (branching fern / palm frond), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross), [[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_009|CH_009]] (mitten), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (paired lobes on a stem), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_023|CH_023]] (3-leaved flowering sprig on a sinuous stem), [[wiki/aegean/cretan-hieroglyphic/signs/CH_032|CH_032]] (trefoil / floral bud on stem), [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]] (twin peaks / mountain), [[wiki/aegean/cretan-hieroglyphic/signs/CH_037|CH_037]] (peaked / gabled hut or shrine), [[wiki/aegean/cretan-hieroglyphic/signs/CH_011|CH_011]] (frontal horned head), [[wiki/aegean/cretan-hieroglyphic/signs/CH_029|CH_029]] (branching fern / palm frond), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross), [[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_009|CH_009]] (mitten), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (paired lobes on a stem), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms).
 
 ## Tiered reading / translation
 
@@ -58,14 +58,17 @@ updated: 2026-12-04T03:09:08Z
 |---|---|
 | Tier | Tier 2 (CANDIDATE) |
 | Focus sequence | a: 042-056-031 1 |
-| Words | A-DU-RE 1, \[034\]-DU 1, \[034\]-DU-SA-\[049\] 1, DU-\[070\]-\[070\] 12 |
-| Notes | Only face a's 042-056-031 1 is 100% Expanded-14. Every entry on faces a to d counts 1; each face keeps two entries and is broken at the left. Face e, the end of the bar, has 056-070-070 du-na\*-na\* 12 alone: three entries a face on four faces give 12, so face e reads as the bar's total or the receiver of all twelve (the third entry of each face is inferred from the break). Ugaritic dnn, a personal name written da-na-nu (DULAT 274), is a comparison for du-na\*-na\*; its vowels differ. The same doubled 070 ends 049-070-070 on the seal CHIC_167. |
+| Words | A-DU-RE 1, SU-DU 1, WA\*-I\*-TE\* 1, NA\*-SA-I\* 1, RU\*-TA\* 1, SU-DU-SA-TA\* 1, DU-NA\*-NA\* 12 |
+| Notes | Only face a's 042-056-031 1 is 100% 14-sign core. Every entry on faces a to d counts 1; each face keeps two entries and is broken at the left. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_DU_RE\|A-DU-RE]] | `042-056-031` | Tier 2 (CANDIDATE) | noble, magnificent, great (official/status title or estate; counted '1' on Knossos clay bar CHIC_061 a) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_DU_RE\|A-DU-RE]] | `042-056-031` | Tier 2 (CANDIDATE) | noble, great (an official title or estate) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/DU_NA_NA\|DU-NA\*-NA\*]] | `056-070-070` | Tier 1 (SPECULATIVE) | vats (plural of du-na\*, with the bar's count of 12) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/NA_SA_I\|NA\*-SA-I\*]] | `070-019-009` | Tier 1 (SPECULATIVE) | suffixed form of na\*-sa ('offering, tribute; palace retainers', counted 1 on Knossos bar CHIC_061) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/SU_DU_SA_TA\|SU-DU-SA-TA\*]] | `034-056-019-049` | Tier 1 (SPECULATIVE) | sixth (feminine ordinal), an entry counted 1 on the Knossos bar CHIC_061 |
 
 ## Apparatus
 
@@ -73,6 +76,6 @@ d Trace dans la cassure.
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

@@ -10,7 +10,7 @@ sign_number: "AB58"
 status: "conventional"
 value: "su"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-03T19:34:22Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # SU
@@ -54,6 +54,7 @@ updated: 2026-12-03T19:34:22Z
 |---|---|---|
 | [[wiki/linear-a/words/star/star333_DI_NA_SU_KA\|\*333-DI-NA-SU-KA]] | bīdi Našūka | SPECULATIVE |
 | [[wiki/linear-a/words/star/star333_DI_SU_KA\|\*333-DI-SU-KA]] | bīdi Sūka | SPECULATIVE |
+| [[wiki/linear-a/words/star/star413_plus_SU\|\*413+SU]] | (logogram) | SPECULATIVE |
 | [[wiki/linear-a/words/A/A_RI_SU\|A-RI-SU]] | ḥārišu | CANDIDATE |
 | [[wiki/linear-a/words/A/A_SI_SU_PO_A\|A-SI-SU-PO-A]] | ʾassuppōa | SPECULATIVE |
 | [[wiki/linear-a/words/A/A_SU_JA\|A-SU-JA]] | Azzuya | SPECULATIVE |

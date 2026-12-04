@@ -1,7 +1,7 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/DA_KI
 title: "DA*-KI (057-016)"
-desc: "Cretan Hieroglyphic word DA*-KI [057-016], Tier 1 SPECULATIVE: fine (meal), a flour or powder (Knossos crescent CHIC_003 delta1, beside KI-MA 'flour' on face beta)."
+desc: "Cretan Hieroglyphic word DA*-KI [057-016], Tier 1 SPECULATIVE: fine (meal), flour or powder."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
 form: "DA*-KI"
@@ -12,7 +12,7 @@ reading: "daqq- / *da-ki"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-03T00:51:40Z
-updated: 2026-12-04T02:02:51Z
+updated: 2026-12-07T03:27:58Z
 ---
 
 # DA*-KI (057-016)
@@ -29,9 +29,9 @@ updated: 2026-12-04T02:02:51Z
 |---|---|
 | Headword | DA\*-KI |
 | CH sequence | `057-016` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_057\|CH_057]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_016\|CH_016]]) |
-| Sign-value basis | Exp18 (057=da SPECULATIVE, 016=ki CANDIDATE) |
+| Sign-value basis | 057=da SPECULATIVE; 016=ki CANDIDATE |
 | Proposed reading | daqq- / \*da-ki |
-| Meaning | fine (meal), a flour or powder (Knossos crescent CHIC_003 delta1, beside KI-MA 'flour' on face beta) |
+| Meaning | fine (meal), flour or powder |
 | Root | d-q-q |
 | Proto-Semitic | \*diḳ(ḳ)- (ID 1654) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
@@ -50,18 +50,16 @@ updated: 2026-12-04T02:02:51Z
 
 | Family | Assessment |
 |---|---|
-| Luwian | 0 exact matches |
-| Hurrian | 0 exact matches |
-| Egyptian | 0 exact matches |
+| Luwian/Hurrian/Egyptian | No exact matches |
 
 ## Attestations
 
 | Inscription | Site | Object | Material | Face | Sequence |
 |---|---|---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_003\|CHIC_003]] | Knossos | Nodule (Ha) | clay | delta1 | `X 057-016` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_003\|CHIC_003]] | Knossos |  |  | delta1 | `X 057-016` |
 
 ## Notes
 
-From the Exp18 quartet (CH_057=da #1/48 Clay & ALL, p_MC=0.0140). Linear A DA-KI gives no support: HT 6b .5 has both signs dotted on a palimpsest face (GORILA I 13). See KI-MA.
+Knossos crescent CHIC_003, face delta1, beside KI-MA 'flour' on face beta and A-KI-TI\* on delta2: fine flour for the festival. Linear A DA-KI (HT 6b .5, both signs dotted over an erasure, GORILA I 13) gives no independent support. See KI-MA.
 
 <!-- END kaphtor:record -->

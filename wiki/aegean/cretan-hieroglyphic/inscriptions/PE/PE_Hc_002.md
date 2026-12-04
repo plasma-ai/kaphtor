@@ -9,7 +9,7 @@ site: "Petras"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-01T22:12:38Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # PE_Hc_002 — PE Hc 002
@@ -26,7 +26,7 @@ updated: 2026-12-01T22:12:38Z
 |---|---|
 | ID | PE_Hc_002 |
 | Common name | PE Hc 002 |
-| Object type | roundel (Tsipopoulou & Hallager 2010, 80 & 157). This (and possibly ME 96/0444A |
+| Object type | roundel (Tsipopoulou & Hallager 2010, 80 & 157).  This (and possibly ME 96/0444A |
 | Category / layer | post_chic |
 | Site code | PE |
 | Transcription confidence | medium |
@@ -36,11 +36,11 @@ updated: 2026-12-01T22:12:38Z
 
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
-| a | `sigillum , supra sigillum 1` |  | unknown |  |
-| b | `cat` |  | vacat |  |
+| a | `sigillum, supra sigillum 1` |  | unknown |  |
+| b | `vacat` |  | vacat |  |
 
 ## Source
 
-Goal 28 post-CHIC expansion; staged sources under artifacts/ch-g27c and sources/petras-archive-modia9
+Tsipopoulou & Hallager 2010 (MoDIA 9)
 
 <!-- END kaphtor:record -->

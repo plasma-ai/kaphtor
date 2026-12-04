@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/R
 desc: "Words whose first sign begins with R."
 created: 2026-10-24T16:17:50Z
-updated: 2026-11-21T23:22:54Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # wiki/linear-a/words/R
@@ -99,7 +99,7 @@ updated: 2026-11-21T23:22:54Z
 
 [[wiki/linear-a/words/R/RO_SI_RA|RO_SI_RA]]: Unread (unread): no role; 1 occurrence(s).
 
-[[wiki/linear-a/words/R/RO_VIR_plus_KA|RO_VIR_plus_KA]]: Unread sign (compound, component read); 1 occurrence(s).
+[[wiki/linear-a/words/R/RO_VIR_plus_KA|RO_VIR_plus_KA]]: rōš kāribū: chief allocation of the VIR+KA personnel. Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/R/RP_33_Y|RP_33_Y]]: my Healer (deity invocation—divine title of Rapʾu). Lexicon, CONFIRMED (tier 4).
 

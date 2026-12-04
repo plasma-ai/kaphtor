@@ -12,7 +12,7 @@ confidence_score: 0.25
 reading: "Ṣamidi"
 attestations: ["HT39"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # SA-MA-TI
@@ -59,7 +59,13 @@ di Mino; Gelb 1980; DULAT; CAD S
 
 | Document | Site | Support | Translation |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT39\|HT39]] | Haghia Triada | Tablet | none |
+| [[wiki/linear-a/inscriptions/HT/HT/HT39\|HT39]] | Haghia Triada | Tablet | complete |
+
+## In translations
+
+| Document | Reading there | Gloss there | Confidence |
+|---|---|---|---|
+| [[wiki/linear-a/inscriptions/HT/HT/HT39\|HT39]] | Ṣamidi | Ṣamidi (personal name, 'Harnessed') | SPECULATIVE |
 
 ## Onomasticon
 

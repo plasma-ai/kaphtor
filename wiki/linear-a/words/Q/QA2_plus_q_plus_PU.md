@@ -12,7 +12,7 @@ confidence: "CANDIDATE"
 confidence_score: 0.5
 reading: null
 created: 2026-11-12T00:26:03Z
-updated: 2026-11-12T00:26:03Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # QA2+[?]+PU
@@ -69,7 +69,7 @@ di Mino; GORILA V; Schoep 2002; HALOT; CAD Q
 | [[wiki/linear-a/inscriptions/HT/HT/HT34\|HT34]] | Haghia Triada | Tablet | incomplete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT35\|HT35]] | Haghia Triada | Tablet | incomplete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT60\|HT60]] | Haghia Triada | Tablet | none |
-| [[wiki/linear-a/inscriptions/KH/KH/KH8\|KH8]] | Khania | Tablet | none |
+| [[wiki/linear-a/inscriptions/KH/KH/KH8\|KH8]] | Khania | Tablet | complete |
 
 ## In translations
 
@@ -78,5 +78,6 @@ di Mino; GORILA V; Schoep 2002; HALOT; CAD Q
 | [[wiki/linear-a/inscriptions/HT/HT/HT23a\|HT23a]] |  | qab of PU (QA in the \*402 cup, A 510) | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT23b\|HT23b]] |  | qab of PU (A 510?) |  |
 | [[wiki/linear-a/inscriptions/HT/HT/HT34\|HT34]] |  | a qab of PU (the measuring cup with its commodity) | CANDIDATE |
+| [[wiki/linear-a/inscriptions/KH/KH/KH8\|KH8]] |  | qab-measure of PU (measuring cup QA-PA₃ with PU adjunct) | CANDIDATE |
 
 <!-- END kaphtor:record -->

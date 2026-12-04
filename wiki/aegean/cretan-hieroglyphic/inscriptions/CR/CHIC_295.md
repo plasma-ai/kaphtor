@@ -9,7 +9,7 @@ site: "Crete (provenance unknown)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-04T02:02:51Z
+updated: 2026-12-07T17:00:05Z
 ---
 
 # CHIC_295 — Four-sided prism #295
@@ -33,7 +33,7 @@ updated: 2026-12-04T02:02:51Z
 | Site | Crete (provenance unknown) |
 | Site code | CR |
 | Museum | NMA 1537 |
-| CMS reference | CMS V, Suppl. 1B, 337 |
+| CMS reference | CMS II, 2, 316 |
 | Edition / page ref | CMS II, 2, 316. |
 | Transcription confidence | HIGH |
 | Review status | SOURCE_BACKED |
@@ -49,15 +49,25 @@ updated: 2026-12-04T02:02:51Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_029|CH_029]] (branching fern / palm frond), [[wiki/aegean/cretan-hieroglyphic/signs/CH_077|CH_077]] (trefoil / cluster of three circles), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]] (twin peaks / mountain), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (handled vessel / pot), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (spined oval with side strokes (leaf or eye)).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_029|CH_029]] (branching fern / palm frond), [[wiki/aegean/cretan-hieroglyphic/signs/CH_077|CH_077]] (pomegranate (paired dotted/seeded lobes / twin hanging fruits)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]] (twin peaks / mountain), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | alpha: 044-049 \| beta: X 029-077-049 \| gamma: X 057-034-056 \| delta: X 044-005 |
+| Words | \[044\]-TA\*, TE\*-RU-TA\*, DA\*-SU-DU, \[044\]-ZA |
+| Notes | Elite four-sided hard-stone prism uniting both canonical formulas (044-049 and 044-005 with frontal cat mask SM 74), the nine-seal formula da\*-su-du, and the Semitic-skewed free face te\*-ru-ta\*. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_SU_DU\|DA\*-SU\*-DU]] | `057-034-056` | Tier 1 (SPECULATIVE) | canonical Slot-3 seal formula (9x across Crete; class-universal across hard stone and soft steatite, mutually exclusive with elite hard-stone 036-092-031) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA_TI\|&#91;044&#93;-TA\*/TI\*]] | `044-049` | Tier 0 (UNASSIGNED) | class-universal institutional allotment/portion/share formula (46.4% of multi-face prisms, p=1.000 HARD vs SOFT); assessed at ~10% on all 4 bulk rows of Knossos bar CHIC_056 (258/2,623=9.84%, p=0.00030) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_ZA\|&#91;044&#93;-ZA\*]] | `044-005` | Tier 0 (UNASSIGNED) | elite hard-stone palatial formula (35.1% HARD vs 8.7% SOFT, p=0.0020) and #1 active clay-sealing stamping face (47.1% of Protopalatial formula sealings vs 19.7% stone faces, 2.4x enrichment p=0.0267); counted 40\[ on Knossos bar CHIC_059 |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_SU_DU\|DA\*-SU-DU]] | `057-034-056` | Tier 1 (SPECULATIVE) | seal formula (prefixal da- extension of su-du) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/TE_RU_TA\|TE\*-RU-TA\*]] | `029-077-049` | Tier 1 (SPECULATIVE) | abundance, fertility (Ug. ṯrt), or new wine, must (Ug. trṯ; four-sided jasper prism CHIC_295) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA_TI\|&#91;044&#93;-TA\*/TI\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_ZA\|&#91;044&#93;-ZA]] | `044-005` | Tier 0 (UNASSIGNED) | palatial hard-stone seal and clay-sealing formula |
 
 ## External viewers and seal records
 
@@ -71,6 +81,6 @@ updated: 2026-12-04T02:02:51Z
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

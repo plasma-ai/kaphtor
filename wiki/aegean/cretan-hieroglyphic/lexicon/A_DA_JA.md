@@ -12,7 +12,7 @@ reading: "ʾAdaya"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-04T02:02:51Z
-updated: 2026-12-04T02:02:51Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # A-DA*-JA (042-057-038)
@@ -29,7 +29,7 @@ updated: 2026-12-04T02:02:51Z
 |---|---|
 | Headword | A-DA\*-JA |
 | CH sequence | `042-057-038` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_042\|CH_042]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_057\|CH_057]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_038\|CH_038]]) |
-| Sign-value basis | 042=a PROBABLE; 057=da SPECULATIVE; 038=ja CANDIDATE |
+| Sign-value basis | 042=a PROBABLE; 057=da SPECULATIVE; 038=ja PROBABLE |
 | Proposed reading | ʾAdaya |
 | Meaning | Adaya (personal name, the holder of an account) |
 | Root | ʾ-d |
@@ -50,9 +50,7 @@ updated: 2026-12-04T02:02:51Z
 
 | Family | Assessment |
 |---|---|
-| Luwian | 0 exact matches |
-| Hurrian | 0 exact matches |
-| Egyptian | 0 exact matches |
+| Luwian/Hurrian/Egyptian | No exact matches |
 
 ## Linear A parallels
 
@@ -62,10 +60,10 @@ A-DE 'Father', the hypocoristic ʾAdday (ZA 10b).
 
 | Inscription | Site | Object | Material | Face | Sequence |
 |---|---|---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_056\|CHIC_056]] | Knossos | Barre à 4 faces (Hh) | clay | delta | `X 042-057-038 483 \| 044-049 46` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_056\|CHIC_056]] | Knossos |  |  | delta | `X 042-057-038 483 \| 044-049 46` |
 
 ## Notes
 
-Knossos bar CHIC_056, face d: X a-da-ja 483, then 044-049 46, the share of about a tenth that each account on the bar pays (CHIC 1996, 108–109). The bar has three accounts: a-da-ja, na-re-sa (800 and 540) and a-da-na (800). A hypocoristic in -aya on ʾad 'father'. Rival: ʾadī-ya 'my father', a kin title. 057 is SPECULATIVE. One attestation.
+Knossos bar CHIC_056, face d: X a-da-ja 483, then 044-049 46, the share of about a tenth that each account on the bar pays (CHIC 1996, 108–109). The bar has three accounts: a-da-ja, na-re-sa (800 and 540) and a-da-na (800).
 
 <!-- END kaphtor:record -->

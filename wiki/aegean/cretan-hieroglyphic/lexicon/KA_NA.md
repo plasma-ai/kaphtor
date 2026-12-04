@@ -12,7 +12,7 @@ reading: "Qanay"
 attestations: 2
 status: "SPECULATIVE"
 created: 2026-12-04T02:02:51Z
-updated: 2026-12-04T02:02:51Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # KA-NA* (047-070)
@@ -61,11 +61,11 @@ KA-NA (HT 23a, HT 123+124b), 'aromatic reed'.
 
 | Inscription | Site | Object | Material | Face | Sequence |
 |---|---|---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_286\|CHIC_286]] | Malia | Prisme à 4 faces (S) | Jaspe vert | beta | `047-070 &gt;&lt;` |
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_S_1_1_002\|PE_S_1_1_002]] | PE | Seal (PTSK15.2079) with oval base in pink-orange carnelian, 'foliate back seal' category. Found summer 2015 by Tsipopoulou in the Protopalatial cemetery. Face divided by three horizontal lines; upper half inscribed with sequence 047-070, also attested on #286.beta (four-faced steatite prism, possibly from Malia, CMS III 1, no. 235). |  | a | `047-070` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_286\|CHIC_286]] | Malia |  |  | beta | `047-070 &gt;&lt;` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_S_1_1_002\|PE_S_1_1_002]] | PE |  |  | a | `047-070` |
 
 ## Notes
 
-CHIC_286 beta, a green jasper prism with ja-ri\* on face alpha; PE_S_1_1_002, a carnelian seal from the Petras cemetery. The full name KA-NA\*-RE is an entry of 80 on the Knossos bar CHIC_058. Weak point: 070 = na fails the distributional tests. Rival: Linear A KA-NA 'aromatic reed', a commodity, which a seal face does not suit. Two documents, two sites.
+CHIC_286 beta, a green jasper prism with ja-ri\* on face alpha; PE_S_1_1_002, a carnelian seal from the Petras cemetery. The full name KA-NA\*-RE is an entry of 80 on the Knossos bar CHIC_058. Weak point: 070 = na fails the distributional tests.
 
 <!-- END kaphtor:record -->

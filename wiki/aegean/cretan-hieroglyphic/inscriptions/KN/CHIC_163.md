@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-07T03:43:13Z
 ---
 
 # CHIC_163 — Nodule #163
@@ -49,12 +49,27 @@ updated: 2026-11-30T18:47:11Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle).
 
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | alpha: 042-070-038 &gt;&lt; |
+| Words | A-NA\*-JA |
+| Notes | Two of three signs are PROBABLE, linking Knossos sealing #163 directly to clay crescent CHIC_022 (gamma X 055-070-049\[). |
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_NA_JA\|A-NA\*-JA]] | `042-070-038` | Tier 1 (SPECULATIVE) | personal name (a Knossos seal owner stamping crescent CHIC_022 twice) |
+
 ## Apparatus
 
 2 empreintes identiques sur l'objet.; Avec #022.
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

@@ -9,7 +9,7 @@ site: "Xida"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-04T02:02:51Z
+updated: 2026-12-07T03:27:58Z
 ---
 
 # CHIC_312 — Four-sided prism #312
@@ -49,7 +49,7 @@ updated: 2026-12-04T02:02:51Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (curved stroke), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_036|CH_036]] (gate / portal / arch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (paired lobes on a stem), [[wiki/aegean/cretan-hieroglyphic/signs/CH_047|CH_047]] (ring / circular loop with handle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_013|CH_013]] (bull/calf head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_076|CH_076]] (arched dome outline).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (leg (curved stroke in Douros)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_036|CH_036]] (gate / portal / arch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (paired lobes on a stem), [[wiki/aegean/cretan-hieroglyphic/signs/CH_047|CH_047]] (ring / circular loop with handle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_013|CH_013]] (bull/calf head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_076|CH_076]] (arched dome outline).
 
 ## Tiered reading / translation
 
@@ -57,18 +57,18 @@ updated: 2026-12-04T02:02:51Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | gamma: 047-049-013 &gt;&lt; |
-| Words | JA-\[010\]-RE, \[036\]-\[092\]-RE, KA-TI\*-RE, \[076\]-RE |
-| Notes | Forms a ka-/ku- alternating pair with Malia Palace tablet CHIC_120 (073-049-013 = ku-ti\*-re). |
+| Words | JA-RI\*-RE, \[036\]-RU\*-RE, KA-TA\*-RA\*, \[076\]-RA\* |
+| Notes | Forms a ka-/ku- alternating pair with Malia Palace tablet CHIC_120 (073-049-013 ku-ta\*-ra); delta X 076-013 is the unsuffixed partner of CHIC_304 delta 076-013-031. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_RI_RE\|JA-RI\*-RE]] | `038-010-031` | Tier 1 (SPECULATIVE) | one who reveres the god (a status term on seals) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/KA_TA_TI_RE\|KA-TA\*/TI\*-RE]] | `047-049-013` | Tier 1 (SPECULATIVE) | craftsman/guild title, DN Kothar, or Cretan TN Katara (Xida 4-sided prism CHIC_312; ka-/ku- minimal pair with CHIC_120 ku-ta\*/ti\*-re) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/KA_TA_RA\|KA-TA\*-RA\*]] | `047-049-013` | Tier 1 (SPECULATIVE) | craftsman title, Kothar, or Cretan toponym Katara |
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

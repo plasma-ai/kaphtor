@@ -12,7 +12,7 @@ confidence: "CANDIDATE"
 confidence_score: 0.4
 reading: "Taḫe"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # TA-I
@@ -58,7 +58,7 @@ di Mino; Monti 2017; Gelb 1980
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/HT/HT/HT9a\|HT9a]] | Haghia Triada | Tablet | complete; form not in transliteration |
 | [[wiki/linear-a/inscriptions/HT/HT/HT9b\|HT9b]] | Haghia Triada | Tablet | incomplete; form not in transliteration |
-| [[wiki/linear-a/inscriptions/HT/HT/HT39\|HT39]] | Haghia Triada | Tablet | none; form not in transliteration |
+| [[wiki/linear-a/inscriptions/HT/HT/HT39\|HT39]] | Haghia Triada | Tablet | complete; form not in transliteration |
 
 ## Onomasticon
 

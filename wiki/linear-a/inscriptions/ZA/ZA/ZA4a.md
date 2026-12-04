@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "incomplete"
 words: ["A-TI-RU", "JA-PA", "JI-NU-MA-RE", "KA-DI", "QE-SI-ZU-E", "SI-PI-KI"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # ZA4a
@@ -76,7 +76,7 @@ Unicode (Linear A block):
 
 **SPECULATIVE**, incomplete (status: incomplete).
 
-> \[…\] 5; JA-TO-JA\[…\] 3; ʿAttiru 4; Yapaʿu 1\[; \[?\]-TU-ME-SE 18; gift for the Heroes 4; wine-stewards 13; pourings 5; must 50; jars 3. (Verso ZA4b: WINE 104.)
+> \[…\] 5; JA-TO-JA\[…\] 3; ʿAttiru 4; Yapaʿu 1\[; \[?\]-TU-ME-SE 18; gift for the Heroes 4; wine-stewards 13; pourings 5; \[unread: E-\*82\] 50; jars 3. (Verso ZA4b: WINE 104.)
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
@@ -89,7 +89,7 @@ Unicode (Linear A block):
 | [[wiki/linear-a/words/Q/QE_SI_ZU_E\|QE-SI-ZU-E]] | qīši ṯuʿē | gift for the Heroes, 4 units; rival 'the noble's gift' | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/star/star28B_NU_MA_RE\|\*28B-NU-MA-RE]] | yīnu-mārē | wine-stewards (personnel category), 13 units | CANDIDATE |  |
 | [[wiki/linear-a/words/S/SI_PI_KI\|SI-PI-KI]] | šipkī | pourings (libation portions), 5 units | CANDIDATE | CANDIDATE (lexicon) |
-| E-\*82 | ʿasī(s) | must, new wine—the bulk lot, 50 units | SPECULATIVE |  |
+| [[wiki/linear-a/words/E/E_star82\|E-\*82]] | ?ʿasī(s) | unread commodity lot, 50 units (tentative ʿasī(s) 'must' frozen pending \*82 palaeographic split) |  | unread |
 | [[wiki/linear-a/words/K/KA_DI\|KA-DI]] | kaddū | jars, 3 units—closes the list | PROBABLE | PROBABLE (lexicon) |
 
 ### Notes

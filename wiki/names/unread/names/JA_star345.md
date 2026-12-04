@@ -8,7 +8,7 @@ form: "JA-*345"
 reading: ""
 attestations: ["HT119"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # JA-*345
@@ -30,7 +30,7 @@ No reading. The record files this word as a personal name.
 
 ## As a name
 
-HT 119 .4 JA-\*345 10, a personnel entry after KU-PA₃-NA-TU 7 (GORILA I 203). \*345 has no resolved value. No reading.
+HT 87 .2 JA-\*345 1 (GORILA I 137), an undotted entry in a personnel roster of ones alongside MA-KA-RI-TE and PI-TA-KA-SE. \*345 is an unresolved corpus hapax. No reading.
 
 ## Attestations
 

@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "dār"
 attestations: ["HT10a", "HT10b", "HT122b", "HT7a", "HT85a", "PK3", "KH104"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # DA-RE
@@ -64,7 +64,7 @@ di Mino; DULAT
 | [[wiki/linear-a/inscriptions/HT/HT/HT122b\|HT122b]] | Haghia Triada | Tablet | incomplete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT7a\|HT7a]] | Haghia Triada | Tablet | incomplete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT85a\|HT85a]] | Haghia Triada | Tablet | complete |
-| [[wiki/linear-a/inscriptions/PK/PK/PK3\|PK3]] | Palaikastro | 4-sided bar | none |
+| [[wiki/linear-a/inscriptions/PK/PK/PK3\|PK3]] | Palaikastro | 4-sided bar | complete |
 | [[wiki/linear-a/inscriptions/KH/KH/KH104\|KH104]] | Khania | Tablet | complete |
 
 ## In translations
@@ -77,5 +77,6 @@ di Mino; DULAT
 | [[wiki/linear-a/inscriptions/HT/HT/HT85a\|HT85a]] | dār | the estate, household | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT122b\|HT122b]] | dār | estate, household | CANDIDATE |
 | [[wiki/linear-a/inscriptions/KH/KH/KH104\|KH104]] | dār | estate, household | CANDIDATE |
+| [[wiki/linear-a/inscriptions/PK/PK/PK3\|PK3]] | dār | estate, household (administrative unit) | CANDIDATE |
 
 <!-- END kaphtor:record -->

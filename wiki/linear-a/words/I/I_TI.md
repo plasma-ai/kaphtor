@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "ʾitti"
 attestations: ["HT25b", "IOZa12"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # I-TI
@@ -60,13 +60,14 @@ di Mino; Huehnergard 2019; CAD I/J; HALOT; DNWSI; Leslau 1987
 
 | Document | Site | Support | Translation |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT25b\|HT25b]] | Haghia Triada | Tablet | none |
+| [[wiki/linear-a/inscriptions/HT/HT/HT25b\|HT25b]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/IO/IOZa/IOZa12\|IOZa12]] | Iouktas | Stone vessel | complete |
 
 ## In translations
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
+| [[wiki/linear-a/inscriptions/HT/HT/HT25b\|HT25b]] | ʾitti | with, at (comitative preposition) | CANDIDATE |
 | [[wiki/linear-a/inscriptions/IO/IOZa/IOZa12\|IOZa12]] | ʾitti | with (me)—comitative preposition | CANDIDATE |
 
 <!-- END kaphtor:record -->

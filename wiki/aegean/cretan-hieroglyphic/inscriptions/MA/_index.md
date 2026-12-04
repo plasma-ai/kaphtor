@@ -2,7 +2,7 @@
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/MA
 desc: "Cretan Hieroglyphic inscriptions from Malia (Palace, Quartier Mu, and environs)."
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T19:15:18Z
+updated: 2026-12-07T17:00:05Z
 ---
 
 # wiki/aegean/cretan-hieroglyphic/inscriptions/MA
@@ -223,8 +223,8 @@ updated: 2026-11-30T19:15:18Z
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/MA_V_S_1_3_002|MA_V_S_1_3_002]]: Cretan Hieroglyphic inscription MA_V_S_1_3_002 (Three-faced prism with one inscribed face, from Batiment Pi. Previously signalled in Rapports 2006-2010 and 2011-2015…), Malia, date unspecified.
 
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/MA_V_Yb_003|MA_V_Yb_003]]: Cretan Hieroglyphic inscription MA_V_Yb_003 (MASM 93.0540.28, amphora handle (Schoep, Ilse. 1995. "A New Cretan Hieroglyphi), Malia, date unspecified.
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/MA_V_Yb_003|MA_V_Yb_003]]: Cretan Hieroglyphic inscription MA_V_Yb_003 (Amphora handle (MASM 93.0540.28)), Malia, Town, date unspecified.
 
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/MA_V_Yb_004|MA_V_Yb_004]]: Cretan Hieroglyphic inscription MA_V_Yb_004 (pot from Building Π, Court 25 (Protopalatial) (AR 58, 2011-2012, 72 [no illustra), Malia, date unspecified.
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/MA_V_Yb_004|MA_V_Yb_004]]: Cretan Hieroglyphic inscription MA_V_Yb_004 (Ceramic vessel fragment (inv. 5076.12, Building Π Court 25)), Malia, Town (Building Π, Court 25), Protopalatial.
 
 ***

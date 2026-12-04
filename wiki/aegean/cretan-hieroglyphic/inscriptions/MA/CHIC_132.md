@@ -9,7 +9,7 @@ site: "Malia, Quartier Mu"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-07T17:00:05Z
 ---
 
 # CHIC_132 — Trefoil-mouthed jug handle #132
@@ -47,10 +47,25 @@ updated: 2026-11-30T18:47:11Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_008|CH_008]] (hand), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (handled vessel / pot), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_008|CH_008]] (hand), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | a: X 008-056-070 0 |
+| Words | I\*-DU-NA\* |
+| Notes | Stamped Quartier Mu vessel handle reinforcing CHIC_076 (i\*-du-ra) in favoring 008=i over rival 008=wa on Malia clay documents. |
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/I_DU_NA\|I\*-DU-NA\*]] | `008-056-070` | Tier 1 (SPECULATIVE) | personal name Yidūna ('our strength', Eblaite i-du-na), 'lord, master' (Ug. ảdn), or 'authorisation' (Ug. ỉdn) on Malia Quartier Mu jug handle CHIC_132 |
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

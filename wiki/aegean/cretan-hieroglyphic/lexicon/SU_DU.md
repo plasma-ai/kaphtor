@@ -1,10 +1,10 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/SU_DU
-title: "SU*-DU (034-056)"
-desc: "Cretan Hieroglyphic word SU*-DU [034-056], Tier 1 SPECULATIVE: open field, measured plot of cultivated land (counted 6,400 on Knossos bulk bar CHIC_049 gamma)."
+title: "SU-DU (034-056)"
+desc: "Cretan Hieroglyphic word SU-DU [034-056], Tier 1 SPECULATIVE: open field, measured plot of cultivated land."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
-form: "SU*-DU"
+form: "SU-DU"
 tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.3
@@ -12,10 +12,10 @@ reading: "ŝadū / *ŝady-"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-03T00:51:40Z
-updated: 2026-12-04T02:02:51Z
+updated: 2026-12-07T17:00:05Z
 ---
 
-# SU*-DU (034-056)
+# SU-DU (034-056)
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/_index|..]]
 
@@ -27,11 +27,11 @@ updated: 2026-12-04T02:02:51Z
 
 | Field | Value |
 |---|---|
-| Headword | SU\*-DU |
+| Headword | SU-DU |
 | CH sequence | `034-056` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_034\|CH_034]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_056\|CH_056]]) |
-| Sign-value basis | Exp23 (034=su SPECULATIVE; 056=du CANDIDATE) |
+| Sign-value basis | 034=su CANDIDATE; 056=du CANDIDATE |
 | Proposed reading | ŝadū / \*ŝady- |
-| Meaning | open field, measured plot of cultivated land (counted 6,400 on Knossos bulk bar CHIC_049 gamma) |
+| Meaning | open field, measured plot of cultivated land |
 | Root | ŝ-d-y |
 | Proto-Semitic | \*ŝady- (ID 1804) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
@@ -50,17 +50,16 @@ updated: 2026-12-04T02:02:51Z
 | Family | Assessment |
 |---|---|
 | Luwian | Only non-matching compounds |
-| Hurrian | 0 exact matches |
-| Egyptian | 0 exact matches |
+| Hurrian/Egyptian | No exact matches |
 
 ## Attestations
 
 | Inscription | Site | Object | Material | Face | Sequence |
 |---|---|---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_049\|CHIC_049]] | Knossos | Barre à 4 faces (Hh) | clay | gamma | `X 034-056 6400 \| X 019-040-061 1300\[` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_049\|CHIC_049]] | Knossos |  |  | gamma | `X 034-056 6400 \| X 019-040-061 1300\[` |
 
 ## Notes
 
-Unprefixed clay-bar counterpart (6,400 units!) to the 9x prism formula 057-034-056 (da-su\*-du); note u/a first-vowel friction against syllabic Ugaritic ša-du-ú. Cross-media lock CH_034=su (Clay #2/48 L1=0.02, Seals #2/48 18/18); the word-level Linear A control on the bundle is null (0/22 without the unreadable matches). Rival: sūdu 'council' (Hebrew sôd, HALOT 745; Ugaritic sd 'council (?)', DULAT 742), which fits the vowels and the seal formula da-su-du, while 'field' fits the count of 6,400. Linear A SU-DU\[ (HT 42+59 .5) is broken after DU (GORILA I 80–81).
+Knossos four-sided bar CHIC_049, face gamma (X 034-056 6,400, the largest word-labeled count in the corpus), unprefixed counterpart to the nine-seal formula 057-034-056 (da\*-su-du). Weak point: u in the first syllable against syllabic Ugaritic ša-du-ú. One attestation.
 
 <!-- END kaphtor:record -->

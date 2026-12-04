@@ -12,7 +12,7 @@ confidence_score: 0.55
 reading: "kumru"
 attestations: ["HT127b", "HT26b"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # KI+MU
@@ -61,12 +61,13 @@ di Mino; Pentiuc 2001; GlOS 1; CAD K; HALOT
 | Document | Site | Support | Translation |
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/HT/HT/HT127b\|HT127b]] | Haghia Triada | Tablet | complete |
-| [[wiki/linear-a/inscriptions/HT/HT/HT26b\|HT26b]] | Haghia Triada | Tablet | none |
+| [[wiki/linear-a/inscriptions/HT/HT/HT26b\|HT26b]] | Haghia Triada | Tablet | complete |
 
 ## In translations
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
+| [[wiki/linear-a/inscriptions/HT/HT/HT26b\|HT26b]] | kumru | priest(s) (personnel category, ligatured onset abbreviation) | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT127b\|HT127b]] | kumru | priests(?), 15; erased entry 14 | CANDIDATE |
 
 ## Onomasticon

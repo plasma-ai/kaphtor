@@ -8,7 +8,7 @@ form: "RA₂"
 datasets: ["unread_signs"]
 attestations: ["KNWc23"]
 created: 2026-11-12T00:26:03Z
-updated: 2026-11-12T00:26:03Z
+updated: 2026-12-05T23:03:04Z
 ---
 
 # RA₂
@@ -31,6 +31,6 @@ updated: 2026-11-12T00:26:03Z
 
 A syllabogram. Status **unread** (nothing on file).
 
-Alone on the roundel KN Wc 23. HT 125a .1 and HT 130 .3 have \]RA₂\[, the sign dotted and broken on both sides (GORILA I 215, 225), on tablets that also spell SA-RA₂.
+Alone on the roundel KN Wc 23. HT 125a .1 and HT 130 .3 have \]RA₂\[, the sign dotted and broken on both sides (GORILA I 215, 225), on tablets that also spell SA-RA₂. At RA₂ = /la/, unresolvable bare at n = 1 across DULAT lbš "garment", lbn "incense", lḥm "bread/grain", or clipped SA-RA₂. No reading.
 
 <!-- END kaphtor:record -->

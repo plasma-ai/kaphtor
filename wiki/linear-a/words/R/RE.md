@@ -12,7 +12,7 @@ confidence_score: 0.85
 reading: "le-"
 attestations: ["ARKH4a", "ARKH4b", "GO2v", "HT109", "HT32", "HT41a", "HT66", "KH8", "PKZbX"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # RE
@@ -66,21 +66,23 @@ Gordon 1966; HALOT
 | Document | Site | Support | Translation |
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/ARKH/ARKH/ARKH4a\|ARKH4a]] | Arkhanes | Tablet | none |
-| [[wiki/linear-a/inscriptions/ARKH/ARKH/ARKH4b\|ARKH4b]] | Arkhanes | Tablet | none |
+| [[wiki/linear-a/inscriptions/ARKH/ARKH/ARKH4b\|ARKH4b]] | Arkhanes | Tablet | complete |
 | [[wiki/linear-a/inscriptions/GO/GO/GO2v\|GO2v]] | Gournia | Tablet | none |
 | [[wiki/linear-a/inscriptions/HT/HT/HT109\|HT109]] | Haghia Triada | Tablet | incomplete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT32\|HT32]] | Haghia Triada | Tablet | incomplete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT41a\|HT41a]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT66\|HT66]] | Haghia Triada | Tablet | none |
-| [[wiki/linear-a/inscriptions/KH/KH/KH8\|KH8]] | Khania | Tablet | none |
+| [[wiki/linear-a/inscriptions/KH/KH/KH8\|KH8]] | Khania | Tablet | complete |
 | [[wiki/linear-a/inscriptions/PK/PKZb/PKZbX\|PKZbX]] | Palaikastro | Clay vessel | complete |
 
 ## In translations
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
+| [[wiki/linear-a/inscriptions/ARKH/ARKH/ARKH4b\|ARKH4b]] | le- | to, for, as (preposition) | CONFIRMED |
 | [[wiki/linear-a/inscriptions/HT/HT/HT27a\|HT27a]] |  | counted entry |  |
 | [[wiki/linear-a/inscriptions/HT/HT/HT27b\|HT27b]] |  | transaction sign, paired with SA |  |
+| [[wiki/linear-a/inscriptions/KH/KH/KH8\|KH8]] | le- | to, for, as (preposition) | CONFIRMED |
 | [[wiki/linear-a/inscriptions/PK/PKZb/PKZbX\|PKZbX]] | le- | to, for (preposition) |  |
 
 <!-- END kaphtor:record -->

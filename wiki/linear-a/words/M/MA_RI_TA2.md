@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "marʾ(i)tā"
 attestations: ["HT90"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # MA-RI-TA₂
@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-Second element of HT 90 SI-RU-MA-RI-TA₂, written as one word (GORILA I 143): Ṣill-marʾita 'Shade of the Lady', the Amorite pattern of Ṣill-Haddu (Gelb 1980, no. 6482) and Ṣill-ʿAnat, with a goddess (no. 4716). Feminine of marʾ- 'lord': Sabaic mrʾt 'woman, girl; lady, divine or human' (Biella 1982, 283), Akkadian mārtu (marʾatu, merʾatu) (CAD M/1 300), Aramaic mārtā 'lady' (the name Martha), Arabic marʾat-. The glottal stop is unwritten, and TA₂ gives final -ta as in KI-RE-TA₂. See MA-RE.
+Second element of HT 90 SI-RU-MA-RI-TA₂ (GORILA I 143): primary reading šīru marʾ(i)tā 'song of the Lady' (cultic hymn/festival allocation, see SI-RU-MA-RI-TA₂); rival PN Ṣill-marʾita 'Shade of the Lady' (Amorite pattern Ṣill-Haddu, Gelb 1980, no. 6482; Ṣill-ʿAnat, no. 4716). Feminine of marʾ- 'lord': Sabaic mrʾt 'woman, girl; lady, divine or human' (Biella 1982, 283), Akkadian mārtu (marʾatu, merʾatu) (CAD M/1 300), Aramaic mārtā 'lady', Arabic marʾat-. The glottal stop is unwritten, and TA₂ gives final -ta as in KI-RE-TA₂. See MA-RE and SI-RU-MA-RI-TA₂.
 
 ### Cognates
 

@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-04T02:02:51Z
+updated: 2026-12-07T03:43:13Z
 ---
 
 # CHIC_050 — Four-sided bar #050
@@ -49,14 +49,24 @@ updated: 2026-12-04T02:02:51Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_054|CH_054]] (ewer / spouted pitcher with handle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_069|CH_069]] (doubled zigzag band), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (paired lobes on a stem), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_021|CH_021]] (spread-winged creature / triangular pictogram).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_054|CH_054]] (frontal feline / cat mask), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_069|CH_069]] (doubled zigzag band), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (paired lobes on a stem), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_021|CH_021]] (winged insect / moth with triangular wings).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | a: X 042-054-061 250\[ \| c: 044-049 420\[ \| d: 049-021-061 1240\[ |
+| Words | A-MA-T\* 250\[, DA\*-\[069\] 407, \[044\]-TA\* 420\[, TA\*-PI\*-T\* 1240\[ |
+| Notes | Knossos bulk bar pairing maidservants (250\[) with the allotment category 044-049 (420\[) and bulk -061 heading ta\*-pi\*-t\* (1,240\[). |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_MA_061\|A-MA-&#91;061&#93;]] | `042-054-061` | Tier 1 (SPECULATIVE) | maidservant, handmaid; maidservants where counted (6 docs: Knossos medallion #037, bulk bars #050 \[250\[\], #058 \[1,640\], #062 \[140/30/540\], & elite 4-sided prisms #293 \[Adromyloi\] & #303—2/2 paired with 044-049 on face delta) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA_TI\|&#91;044&#93;-TA\*/TI\*]] | `044-049` | Tier 0 (UNASSIGNED) | class-universal institutional allotment/portion/share formula (46.4% of multi-face prisms, p=1.000 HARD vs SOFT); assessed at ~10% on all 4 bulk rows of Knossos bar CHIC_056 (258/2,623=9.84%, p=0.00030) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_MA_061\|A-MA-&#91;061&#93;]] | `042-054-061` | Tier 1 (SPECULATIVE) | maidservant, handmaid (plural where counted in bulk) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/TA_PI_061\|TA\*-PI\*-&#91;061&#93;]] | `049-021-061` | Tier 0 (UNASSIGNED) | unassigned bulk-counted entry (Knossos bar CHIC_050) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA_TI\|&#91;044&#93;-TA\*/TI\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
 
 ## Apparatus
 
@@ -64,6 +74,6 @@ Peut-être \[+\] #051 (a \[+\] d, b \[+\] a, c \[+\] b, d \[+\] c).; a Barre de 
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

@@ -12,7 +12,7 @@ confidence_score: 0.4
 reading: "miyāru"
 attestations: ["HT23a", "HT23b", "HT32", "HT35", "HT81", "KH12", "KH36", "KH60"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # MI+JA+RU
@@ -76,7 +76,7 @@ di Mino; Salgarella 2022; Killen 2024; EDG; Stieglitz 1994; HALOT; CAD Ṣ; Salg
 | [[wiki/linear-a/inscriptions/HT/HT/HT32\|HT32]] | Haghia Triada | Tablet | incomplete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT35\|HT35]] | Haghia Triada | Tablet | incomplete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT81\|HT81]] | Haghia Triada | Tablet | incomplete |
-| [[wiki/linear-a/inscriptions/KH/KH/KH12\|KH12]] | Khania | Tablet | none |
+| [[wiki/linear-a/inscriptions/KH/KH/KH12\|KH12]] | Khania | Tablet | complete |
 | [[wiki/linear-a/inscriptions/KH/KH/KH36\|KH36]] | Khania | Tablet | none |
 | [[wiki/linear-a/inscriptions/KH/KH/KH60\|KH60]] | Khania | Tablet | none |
 
@@ -89,5 +89,6 @@ di Mino; Salgarella 2022; Killen 2024; EDG; Stieglitz 1994; HALOT; CAD Ṣ; Salg
 | [[wiki/linear-a/inscriptions/HT/HT/HT32\|HT32]] | miyāru | purple dye, 1 | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT35\|HT35]] | miyāru | purple dye, the murex dye liquor | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT81\|HT81]] | miyāru | purple dye, the murex dye liquor | CANDIDATE |
+| [[wiki/linear-a/inscriptions/KH/KH/KH12\|KH12]] | miyāru | purple dye, murex dye liquor (commodity ligature) | CANDIDATE |
 
 <!-- END kaphtor:record -->

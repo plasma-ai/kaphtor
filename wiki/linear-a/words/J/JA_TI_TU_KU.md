@@ -5,10 +5,10 @@ desc: "Unread (role only): personal name; 1 occurrence(s)."
 tags: ["linear-a", "word", "unread"]
 kind: "word"
 form: "JA-TI-TU-KU"
-datasets: ["unread_words"]
+datasets: ["onomasticon", "unread_words"]
 attestations: ["LAZb1(bis)"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # JA-TI-TU-KU
@@ -26,6 +26,22 @@ updated: 2026-10-24T16:17:50Z
 | Document | Site | Support | Translation |
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/LA/LAZb/LAZb1_bis\|LAZb1(bis)]] | Larani | Clay vessel | none |
+
+## Onomasticon
+
+| Field | Value |
+|---|---|
+| Type | personal name (SPECULATIVE) |
+| Affiliation | unknown (SPECULATIVE) |
+| Evidence | none |
+| Entry | manual |
+| Occurrences | 1 in 1 documents |
+| Sites | Larani |
+| Supports | Clay vessel 1 |
+
+### Note
+
+LA Zb 1 (bis), a pithos fragment from Larani (Metaxas collection) bearing the four-sign group twice across a damaged area (GORILA IV 86–87). The copie tabulaire dots TI in both instances (the copie normalisée does not), and the first instance stacks TI-KU above TU, allowing either JA-TI-TU-KU or JA-TI-KU-TU (Younger, Linear A Texts). No attested Bronze Age parallel under either reading order. No reading.
 
 ## Unread
 

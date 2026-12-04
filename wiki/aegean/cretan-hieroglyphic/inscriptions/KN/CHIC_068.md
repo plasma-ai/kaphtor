@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # CHIC_068 — Tablet #068
@@ -46,6 +46,15 @@ updated: 2026-11-30T18:47:11Z
 | r.B | `\*153 15 \*154 8 ΠΠΠ` | unmarked | signs |  |
 | v. | `vacat` | unmarked | vacat |  |
 
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 2 (CANDIDATE) |
+| Focus sequence | \*156 10 \*151 5 \*175 1 ΠΠΠ \| \*153 15 \*154 8 ΠΠΠ |
+| Words | \*156 10, \*151 5, \*175 1 ΠΠΠ, \*153 15, \*154 8 ΠΠΠ |
+| Notes | Correcting \*151 from 'horned quadruped' to profile human head (= CH 003, VIR) turns CHIC #068 into a classic Minoan personnel-ration or banquet ledger (5 men paired with 10 wine, 15 wheat, 8 olives, and 1 double-axe)… |
+
 ## External viewers and seal records
 
 | Resource | Label | URL |
@@ -54,6 +63,6 @@ updated: 2026-11-30T18:47:11Z
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

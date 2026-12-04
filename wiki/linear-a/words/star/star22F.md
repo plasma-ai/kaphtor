@@ -10,9 +10,9 @@ tier: 3
 confidence: "PROBABLE"
 confidence_score: 0.6
 reading: "(logogram)"
-attestations: ["HTWc3024", "KN28a", "PH(?)31b"]
+attestations: ["HTWc3024", "KN28a", "PH(?)31b", "THE12"]
 created: 2026-11-12T00:26:03Z
-updated: 2026-11-12T00:26:03Z
+updated: 2026-12-05T23:03:04Z
 ---
 
 # *22F
@@ -39,7 +39,7 @@ updated: 2026-11-12T00:26:03Z
 
 ### Note
 
-The she-goat: KN 28a \*22F 1, and PH(?) 31b \*22F 2 and \*22F 5 beside \*22M. The roundel HT Wc 3024 sets it after A-RA-TU-ME. Linear B CAPᶠ. Cf. Heb. ʿēz 'she-goat' (HALOT 804–805), Ug. ʿz 'goat' (DULAT 193). Weak point: no witness spells the word.
+The she-goat: KN 28a \*22F 1, and PH(?) 31b \*22F 2 and \*22F 5 beside \*22M. The roundel HT Wc 3024 sets it after A-RA-TU-ME. Linear B CAPᶠ. Cf. Heb. ʿēz 'she-goat' (HALOT 804–805), Ug. ʿz 'goat' (DULAT 193). On Thera, the fragment THE 12 (Akrotiri Δ18) is coded AB 22f (\*22F) in SigLA, while Younger reads \]OLE\[; the drawing shows three unjoined strokes and neither reading is confirmed. Weak point: no witness spells the word.
 
 ### Cognates
 
@@ -59,6 +59,7 @@ di Mino; HALOT; DULAT
 | [[wiki/linear-a/inscriptions/HT/HTWc/HTWc3024\|HTWc3024]] | Haghia Triada | Roundel | complete |
 | [[wiki/linear-a/inscriptions/KN/KN/KN28a\|KN28a]] | Knossos | Tablet | none |
 | [[wiki/linear-a/inscriptions/PH/PH/PH_q_31b\|PH(?)31b]] | Phaistos | Tablet | incomplete |
+| [[wiki/linear-a/inscriptions/THE/THE/THE12\|THE12]] | Thera | Tablet | none |
 
 ## In translations
 

@@ -10,7 +10,7 @@ sign_number: "AB01"
 status: "conventional"
 value: "da"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # DA
@@ -64,6 +64,7 @@ Rival for the d-series: a dental fricative /θ/, said \[θ\] or \[ð\], from DU-
 | [[wiki/linear-a/words/A/A_SI_DA_TO_I\|A-SI-DA-TO-I]] | ʾAšdōdī | CANDIDATE |
 | [[wiki/linear-a/words/D/DA\|DA]] | damʿu | SPECULATIVE |
 | [[wiki/linear-a/words/D/DA_plus_star301\|DA+\*301]] | damʿ nawā | SPECULATIVE |
+| [[wiki/linear-a/words/D/DA_plus_RO\|DA+RO]] | damʿu rōʾš | SPECULATIVE |
 | [[wiki/linear-a/words/D/DA_DU_star301\|DA-DU-\*301]] | dādu-nā-… | SPECULATIVE |
 | [[wiki/linear-a/words/D/DA_DU_MA_TA\|DA-DU-MA-TA]] | dadmatu | CANDIDATE |
 | [[wiki/linear-a/words/D/DA_DU_MI_NE\|DA-DU-MI-NE]] | dādu-Mīnō | SPECULATIVE |
@@ -92,6 +93,7 @@ Rival for the d-series: a dental fricative /θ/, said \[θ\] or \[ð\], from DU-
 | [[wiki/linear-a/words/D/DA_TU\|DA-TU]] | ḏātu | SPECULATIVE |
 | [[wiki/linear-a/words/D/DA_U_MI\|DA-U-MI]] | dawmi | CANDIDATE |
 | [[wiki/linear-a/words/D/DU_DA_MA\|DU-DA-MA]] | Dūdāma | CANDIDATE |
+| [[wiki/linear-a/words/G/GRA_plus_DA\|GRA+DA]] | dagān damʿi | SPECULATIVE |
 | [[wiki/linear-a/words/I/I_DA\|I-DA]] | ʾIda | PROBABLE |
 | [[wiki/linear-a/words/I/I_DA_A\|I-DA-A]] | ʾIda | PROBABLE |
 | [[wiki/linear-a/words/I/I_DA_DA\|I-DA-DA]] | dādā | SPECULATIVE |

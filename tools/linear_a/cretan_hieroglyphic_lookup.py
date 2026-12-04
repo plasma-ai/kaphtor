@@ -117,7 +117,6 @@ def _run() -> None:
 
     signs = load("cretan_hieroglyphic_signs.json")["records"]
     inscriptions = load("cretan_hieroglyphic_inscriptions.json")
-    objects = load("cretan_hieroglyphic_objects.json")
     if args.source_manifest:
         print(json.dumps(load("cretan_hieroglyphic_source_manifest.json"), indent=2, ensure_ascii=False))
         return
@@ -155,8 +154,6 @@ def _run() -> None:
             },
             "inscription_rows": len(inscriptions.get("records", [])),
             "inscription_status": inscriptions.get("status"),
-            "object_rows": len(objects.get("records", [])),
-            "object_status": objects.get("status"),
         }
         print(json.dumps(summary, indent=2, ensure_ascii=False))
         return
@@ -180,13 +177,12 @@ def _run() -> None:
     if args.chic_row:
         wanted = args.chic_row
         hits = []
-        for dataset_name, dataset in [("inscriptions", inscriptions), ("objects", objects)]:
-            for row in dataset.get("records", []):
-                ids = {str(row.get(k, "")) for k in ["id", "source_id", "object_id"]}
-                if wanted in ids:
-                    item = dict(row)
-                    item["_dataset"] = dataset_name
-                    hits.append(item)
+        for row in inscriptions.get("records", []):
+            ids = {str(row.get(k, "")) for k in ["id", "source_id", "object_id"]}
+            if wanted in ids:
+                item = dict(row)
+                item["_dataset"] = "inscriptions"
+                hits.append(item)
         if hits:
             print(json.dumps(hits, indent=2, ensure_ascii=False))
         else:
@@ -194,10 +190,8 @@ def _run() -> None:
                 "query": wanted,
                 "status": "not_imported_or_source_blocked",
                 "inscription_status": inscriptions.get("status"),
-                "object_status": objects.get("status"),
                 "acquisition_requirements": {
                     "inscriptions": inscriptions.get("source_acquisition_queue") or inscriptions.get("source_blocked", {}),
-                    "objects": objects.get("source_blocked", {}),
                 },
             }, indent=2, ensure_ascii=False))
         return

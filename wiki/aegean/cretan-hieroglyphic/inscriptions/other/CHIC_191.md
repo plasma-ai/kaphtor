@@ -9,7 +9,7 @@ site: "Mochlos"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-07T17:00:05Z
 ---
 
 # CHIC_191 — Round stamp seal #191
@@ -33,7 +33,7 @@ updated: 2026-11-30T18:47:11Z
 | Site | Mochlos |
 | Site code | MOHLOS |
 | Museum | HM 748 |
-| CMS reference | CMS II, Suppl. 1, • |
+| CMS reference | CMS II, 2, 249 |
 | Edition / page ref | CMS II, 2, 249. |
 | Transcription confidence | MEDIUM |
 | Review status | SOURCE_BACKED |
@@ -50,6 +50,6 @@ updated: 2026-11-30T18:47:11Z
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

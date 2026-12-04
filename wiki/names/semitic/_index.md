@@ -3,7 +3,7 @@ name: wiki/names/semitic
 title: "Semitic"
 desc: "Names read through a Semitic root or a name in a Semitic catalogue."
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-03T19:34:22Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # Semitic
@@ -21,9 +21,9 @@ updated: 2026-12-03T19:34:22Z
 |---|---|
 | Names | 316 |
 | Kinds | personal names 197, titles 50, divine names 30, place names 24, gentilics 11, place names or gentilics 4 |
-| Roots | 237 |
+| Roots | 238 |
 | Sites | Haghia Triada 183, Zakros 42, Khania 17, Knossos 17, Palaikastro 11, Phaistos 11, Arkhanes 8, Syme 6, Malia 5, Petras 4, Crete 3, Thera 2, Kophinas 2, Iouktas 2, Tylissos 2, Platanos 2, Nerokurou 1, Milos 1, Skoteino Cave 1, Inatos 1, Kamilari 1, Lachish 1, Prassa 1, Gournia 1, Miletos 1, Pyrgos 1, Kophinas (?) 1, Poros Herakleiou 1, Mokhlos 1 |
-| Standing | SPECULATIVE 193, CANDIDATE 97, PROBABLE 23, CONFIRMED 3 |
+| Standing | SPECULATIVE 194, CANDIDATE 96, PROBABLE 23, CONFIRMED 3 |
 
 ## Roots that carry more than one name
 
@@ -97,6 +97,5 @@ updated: 2026-12-03T19:34:22Z
 | [[wiki/names/semitic/roots/ayin-th-t-r\|ʿ-ṯ-t-r]] | [[wiki/names/semitic/names/A_TA_RE\|A-TA-RE]], [[wiki/names/semitic/names/A_TI_RU\|A-TI-RU]] |
 | [[wiki/names/semitic/roots/hh-y-y\|ḥ-y-y]] | [[wiki/names/semitic/names/A_JA\|A-JA]], [[wiki/names/semitic/names/A_JU\|A-JU]] |
 | [[wiki/names/semitic/roots/ss-d-q\|ṣ-d-q]] | [[wiki/names/semitic/names/A_SA_DA_KA\|A-SA-DA-KA]], [[wiki/names/semitic/names/SI_DU_star34_KU_MI\|SI-DU-\*34-KU-MI]] |
-| [[wiki/names/semitic/roots/ss-l-l\|ṣ-l-l]] | [[wiki/names/semitic/names/SI_RU\|SI-RU]], [[wiki/names/semitic/names/SI_RU_MA_RI_TA2\|SI-RU-MA-RI-TA₂]] |
 | [[wiki/names/semitic/roots/th-w-r\|ṯ-w-r]] | [[wiki/names/semitic/names/I_ZU_RI_NI_TA\|I-ZU-RI-NI-TA]], [[wiki/names/semitic/names/ZU_RI_NI_MA\|ZU-RI-NI-MA]] |
 <!-- END kaphtor:summary -->

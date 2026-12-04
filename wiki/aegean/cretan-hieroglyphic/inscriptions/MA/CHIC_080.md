@@ -9,7 +9,7 @@ site: "Malia"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-05T20:16:48Z
 ---
 
 # CHIC_080 — Medallion #080
@@ -47,14 +47,14 @@ updated: 2026-11-30T18:47:11Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_012|CH_012]] (animal head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_082|CH_082]] (barred circle / horizontal oval).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_012|CH_012]] (horned bull/ox head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_082|CH_082]] (barred circle / horizontal oval).
 
 ## Apparatus
 
-a 031 sans &lt;&lt; tige &gt;&gt; (cf. #077); 082 : cf. 083 ?
+a 031 sans &lt;&lt; tige &gt;&gt; (cf. #077); 082: cf. 083 ?
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

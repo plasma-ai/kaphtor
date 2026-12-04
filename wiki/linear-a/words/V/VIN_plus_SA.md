@@ -8,7 +8,7 @@ form: "VIN+SA"
 datasets: ["unread_signs"]
 attestations: ["HT131b"]
 created: 2026-11-12T00:26:03Z
-updated: 2026-11-12T00:26:03Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # VIN+SA
@@ -38,5 +38,7 @@ updated: 2026-11-12T00:26:03Z
 A ligature. Status **component read** (a combined sign with a component the lexicon reads).
 
 The lexicon reads [[wiki/linear-a/words/V/VIN|VIN]], [[wiki/linear-a/words/S/SA|SA]].
+
+HT 131b: GORILA A 589 (VIN+SA), incorporated reversed-order counterpart of cross-site lexicon entry SA-VIN (A 522, HT 114b, ZA 15a).
 
 <!-- END kaphtor:record -->

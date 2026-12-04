@@ -8,7 +8,7 @@ form: "*346"
 datasets: ["unread_signs"]
 attestations: ["HT122b"]
 created: 2026-11-12T00:26:03Z
-updated: 2026-11-12T00:26:03Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # *346
@@ -31,12 +31,12 @@ updated: 2026-11-12T00:26:03Z
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT122b\|HT122b]] |  | sign in heading (unread) |  |
+| [[wiki/linear-a/inscriptions/HT/HT/HT122b\|HT122b]] |  | heading transaction sign (unread; GORILA V 304; Salgarella 2020: 309–312) |  |
 
 ## Unread sign
 
 A sign. Status **unread** (nothing on file).
 
-A transaction sign alone on HT 122b.1 (Salgarella 2020, 309–12): JE-DI · \*346 · and the man sign at the break, the sign a tall upright with a narrow closed foot to its right (GORILA I 209). The sign index has it here alone, as a transaction sign, \[3\] (V 304).
+Heading transaction sign framed by dividers on HT 122b .1 (JE-DI · \*346 · VIR+\[?\]\[; GORILA I 209, V 304 \[3\]; Salgarella 2020, 309–312), shaped as an upright L-form or seat with a narrow closed foot to its right. Hapax; lexical reading remains open. No reading.
 
 <!-- END kaphtor:record -->

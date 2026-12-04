@@ -12,7 +12,7 @@ confidence: "CANDIDATE"
 confidence_score: 0.4
 reading: "(logogram)"
 created: 2026-11-12T00:26:03Z
-updated: 2026-11-12T00:26:03Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # *408-VS
@@ -49,9 +49,17 @@ di Mino; Papapostolou 1977
 
 | Document | Site | Support | Translation |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/KH/KHWc/KHWc2084\|KHWc2084]] | Khania | Roundel | none |
-| [[wiki/linear-a/inscriptions/KH/KHWc/KHWc2103\|KHWc2103]] | Khania | Roundel | none |
+| [[wiki/linear-a/inscriptions/KH/KHWc/KHWc2084\|KHWc2084]] | Khania | Roundel | complete |
+| [[wiki/linear-a/inscriptions/KH/KHWc/KHWc2103\|KHWc2103]] | Khania | Roundel | complete |
 | [[wiki/linear-a/inscriptions/KH/KHWc/KHWc2114\|KHWc2114]] | Khania | Roundel | none |
-| [[wiki/linear-a/inscriptions/KH/KHWc/KHWc2122\|KHWc2122]] | Khania | Roundel | none |
+| [[wiki/linear-a/inscriptions/KH/KHWc/KHWc2122\|KHWc2122]] | Khania | Roundel | complete |
+
+## In translations
+
+| Document | Reading there | Gloss there | Confidence |
+|---|---|---|---|
+| [[wiki/linear-a/inscriptions/KH/KHWc/KHWc2084\|KHWc2084]] | (logogram) | handled vessel on three legs with a tapering body (vessel logogram) | CANDIDATE |
+| [[wiki/linear-a/inscriptions/KH/KHWc/KHWc2103\|KHWc2103]] | (logogram) | handled vessel on three legs with a tapering body (vessel logogram) | CANDIDATE |
+| [[wiki/linear-a/inscriptions/KH/KHWc/KHWc2122\|KHWc2122]] | (logogram) | handled vessel on three legs with a tapering body (vessel logogram) | CANDIDATE |
 
 <!-- END kaphtor:record -->

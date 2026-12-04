@@ -8,7 +8,7 @@ form: "*368"
 datasets: ["unread_signs"]
 attestations: ["HTWa1852"]
 created: 2026-11-12T00:26:03Z
-updated: 2026-11-12T00:26:03Z
+updated: 2026-12-05T23:03:04Z
 ---
 
 # *368
@@ -31,6 +31,6 @@ updated: 2026-11-12T00:26:03Z
 
 A sign. Status **unread** (nothing on file).
 
-GORILA's countermark, alone on the nodule HT Wa 1852, one of A 365–370 on HT Wa 1849–1854 (Salgarella 2020, 309–12).
+GORILA countermark alone on HT Wa 1852 (CMS II,6 no. 76, "dog scratching", single-use seal; Salgarella 2020, 309–312). Data-blocked hapax; no reading.
 
 <!-- END kaphtor:record -->

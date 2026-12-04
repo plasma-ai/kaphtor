@@ -2,7 +2,7 @@
 name: wiki/linear-a/inscriptions/KH/KH
 desc: "Inscriptions from Khania, series KH."
 created: 2026-10-24T16:17:50Z
-updated: 2026-11-23T03:42:58Z
+updated: 2026-12-07T02:29:41Z
 ---
 
 # wiki/linear-a/inscriptions/KH/KH
@@ -25,9 +25,9 @@ updated: 2026-11-23T03:42:58Z
 
 [[wiki/linear-a/inscriptions/KH/KH/KH105|KH105]]: Tablet, Khania. Translation: none.
 
-[[wiki/linear-a/inscriptions/KH/KH/KH11|KH11]]: Tablet, Khania, LMIB. Translation: none.
+[[wiki/linear-a/inscriptions/KH/KH/KH11|KH11]]: Tablet, Khania, LMIB. Translation: complete (SPECULATIVE).
 
-[[wiki/linear-a/inscriptions/KH/KH/KH12|KH12]]: Tablet, Khania, LMIB. Translation: none.
+[[wiki/linear-a/inscriptions/KH/KH/KH12|KH12]]: Tablet, Khania, LMIB. Translation: complete (CANDIDATE).
 
 [[wiki/linear-a/inscriptions/KH/KH/KH13|KH13]]: Tablet, Khania, LMIB. Translation: incomplete (CANDIDATE).
 
@@ -133,7 +133,7 @@ updated: 2026-11-23T03:42:58Z
 
 [[wiki/linear-a/inscriptions/KH/KH/KH60|KH60]]: Tablet, Khania, LMIB. Translation: none.
 
-[[wiki/linear-a/inscriptions/KH/KH/KH61|KH61]]: Tablet, Khania, LMIB. Translation: none.
+[[wiki/linear-a/inscriptions/KH/KH/KH61|KH61]]: Tablet, Khania, LMIB. Translation: complete (SPECULATIVE).
 
 [[wiki/linear-a/inscriptions/KH/KH/KH62|KH62]]: Tablet, Khania, LMIB. Translation: none.
 
@@ -155,11 +155,11 @@ updated: 2026-11-23T03:42:58Z
 
 [[wiki/linear-a/inscriptions/KH/KH/KH72|KH72]]: Tablet, Khania, LMIB. Translation: none.
 
-[[wiki/linear-a/inscriptions/KH/KH/KH73|KH73]]: Tablet, Khania, LMIB. Translation: none.
+[[wiki/linear-a/inscriptions/KH/KH/KH73|KH73]]: Tablet, Khania, LMIB. Translation: complete (CANDIDATE).
 
 [[wiki/linear-a/inscriptions/KH/KH/KH74|KH74]]: Tablet, Khania, LMIB. Translation: incomplete (SPECULATIVE).
 
-[[wiki/linear-a/inscriptions/KH/KH/KH75|KH75]]: Tablet, Khania, LMIB. Translation: none.
+[[wiki/linear-a/inscriptions/KH/KH/KH75|KH75]]: Tablet, Khania, LMIB. Translation: complete (PROBABLE).
 
 [[wiki/linear-a/inscriptions/KH/KH/KH76|KH76]]: Tablet, Khania, LMIB. Translation: none.
 
@@ -173,7 +173,7 @@ updated: 2026-11-23T03:42:58Z
 
 [[wiki/linear-a/inscriptions/KH/KH/KH7b|KH7b]]: Tablet, Khania, LMIB. Translation: incomplete (SPECULATIVE).
 
-[[wiki/linear-a/inscriptions/KH/KH/KH8|KH8]]: Tablet, Khania, LMIB. Translation: none.
+[[wiki/linear-a/inscriptions/KH/KH/KH8|KH8]]: Tablet, Khania, LMIB. Translation: complete (CANDIDATE).
 
 [[wiki/linear-a/inscriptions/KH/KH/KH80|KH80]]: Tablet, Khania, LMIB. Translation: none.
 

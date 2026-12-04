@@ -9,7 +9,7 @@ site: "Petras"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # PE_Hh_017 — PE Hh 017
@@ -38,7 +38,7 @@ updated: 2026-11-30T18:47:11Z
 | a | `080-057-070-740` |  | signs |  |
 | b | `042-350` |  | signs |  |
 | c | `X vest.–\[•\]–vest.` |  | vest |  |
-| d | `cat` |  | vacat |  |
+| d | `vacat` |  | vacat |  |
 
 ## Signs attested
 
@@ -46,6 +46,6 @@ updated: 2026-11-30T18:47:11Z
 
 ## Source
 
-Goal 28 post-CHIC expansion; staged sources under artifacts/ch-g27c and sources/petras-archive-modia9
+Tsipopoulou & Hallager 2010 (MoDIA 9)
 
 <!-- END kaphtor:record -->

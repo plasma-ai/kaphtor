@@ -9,7 +9,7 @@ site: "Malia"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-07T03:27:58Z
 ---
 
 # CHIC_076 — Medallion #076
@@ -47,10 +47,25 @@ updated: 2026-11-30T18:47:11Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_008|CH_008]] (hand), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (handled vessel / pot), [[wiki/aegean/cretan-hieroglyphic/signs/CH_013|CH_013]] (bull/calf head in profile).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_008|CH_008]] (hand), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar), [[wiki/aegean/cretan-hieroglyphic/signs/CH_013|CH_013]] (bull/calf head in profile).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | a: 008-056-013 &gt;&lt; |
+| Words | I\*-DU-RA |
+| Notes | Malia Quartier Mu clay medallion forming an administrative minimal pair with Knossos clay bar CHIC_061 a-du-re and disfavoring rival 008=wa on clay. |
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/I_DU_RA\|I\*-DU-RA]] | `008-056-013` | Tier 1 (SPECULATIVE) | granary, threshing-floor, estate, or flock |
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

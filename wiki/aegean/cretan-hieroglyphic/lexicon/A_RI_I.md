@@ -1,7 +1,7 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/A_RI_I
 title: "A-RI*-I* (042-023-011)"
-desc: "Cretan Hieroglyphic word A-RI*-I* [042-023-011], Tier 1 SPECULATIVE: Petras clay-nodule entry in the clay-only a-...-i circumfixal frame (minimal pair with Petras medallion PE_He_006 042-023-049 =…."
+desc: "Cretan Hieroglyphic word A-RI*-I* [042-023-011], Tier 1 SPECULATIVE: clay-archive entry in the a-…-i frame (Petras nodule PE_Ha_003)."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
 form: "A-RI*-I*"
@@ -12,7 +12,7 @@ reading: "ʾarī / *harr-ī"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-03T00:51:40Z
-updated: 2026-12-03T00:51:40Z
+updated: 2026-12-07T03:27:58Z
 ---
 
 # A-RI*-I* (042-023-011)
@@ -29,9 +29,9 @@ updated: 2026-12-03T00:51:40Z
 |---|---|
 | Headword | A-RI\*-I\* |
 | CH sequence | `042-023-011` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_042\|CH_042]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_023\|CH_023]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_011\|CH_011]]) |
-| Sign-value basis | Exp23 (042=a PROBABLE, 023=ri SPECULATIVE, 011=i SPECULATIVE) |
+| Sign-value basis | 042=a PROBABLE; 023=ri SPECULATIVE; 011=i SPECULATIVE |
 | Proposed reading | ʾarī / \*harr-ī |
-| Meaning | Petras clay-nodule entry in the clay-only a-...-i circumfixal frame (minimal pair with Petras medallion PE_He_006 042-023-049 = a-ri\*-ta\*/ti\*) |
+| Meaning | clay-archive entry in the a-…-i frame (Petras nodule PE_Ha_003) |
 | Root | ʾ-r-y / h-r |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
 | Semantic field | administrative |
@@ -49,8 +49,7 @@ updated: 2026-12-03T00:51:40Z
 | Family | Assessment |
 |---|---|
 | Luwian | Compare \*ari- |
-| Hurrian | 0 exact matches |
-| Egyptian | 0 exact matches |
+| Hurrian/Egyptian | No exact matches |
 
 ## Linear A parallels
 
@@ -64,6 +63,6 @@ updated: 2026-12-03T00:51:40Z
 
 ## Notes
 
-Out-of-sample Petras clay nodule PE_Ha_003 anchoring the clay-only 042-...-011 (a-...-i) circumfix (4/4 clay vs 0/6 seals, Fisher p=0.00476) and Kober-style minimal pair with Petras medallion PE_He_006 (042-023-049).
+Petras clay nodule PE_Ha_003, face c (042-023-011). Stands in the clay-only 042-…-011 (a-…-i) frame and forms a minimal pair with Petras medallion PE_He_006 (042-023-049 a-ri\*-ta\*). One attestation.
 
 <!-- END kaphtor:record -->

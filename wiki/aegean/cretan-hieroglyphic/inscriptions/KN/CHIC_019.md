@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-05T20:16:48Z
 ---
 
 # CHIC_019 — Nodule #019
@@ -49,14 +49,14 @@ updated: 2026-11-30T18:47:11Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_025|CH_025]] (leafy branch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_046|CH_046]] (limb-like outline).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_025|CH_025]] (single upright leafy branch / stalk), [[wiki/aegean/cretan-hieroglyphic/signs/CH_046|CH_046]] (limb-like outline).
 
 ## Apparatus
 
-α CMS II, 8, 124 (et peut-être trace d'un second).; γ Entièrement sur ⟦ ⟧ et signe au bord de la lacune à moitié effacé seulement, lors d'un second processus; « point » entre les deux derniers signes inexplicable et « lectures » très difficiles.; Linéaire A ? : \]⟦A 07⟧ , A 10-53-04 pas inconcevable.
+α CMS II, 8, 124 (et peut-être trace d'un second).; γ Entièrement sur ⟦ ⟧ et signe au bord de la lacune à moitié effacé seulement, lors d'un second processus; « point » entre les deux derniers signes inexplicable et « lectures » très difficiles.; Linéaire A ?: \]⟦A 07⟧, A 10-53-04 pas inconcevable.
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

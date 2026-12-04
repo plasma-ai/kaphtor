@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-04T02:02:51Z
+updated: 2026-12-07T17:00:05Z
 ---
 
 # CHIC_049 — Four-sided bar #049
@@ -49,15 +49,25 @@ updated: 2026-12-04T02:02:51Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_046|CH_046]] (limb-like outline), [[wiki/aegean/cretan-hieroglyphic/signs/CH_063|CH_063]] (vertical shaft with central bulge), [[wiki/aegean/cretan-hieroglyphic/signs/CH_028|CH_028]] (three-pronged plant / branch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_023|CH_023]] (3-leaved flowering sprig on a sinuous stem), [[wiki/aegean/cretan-hieroglyphic/signs/CH_027|CH_027]] (bent leafy spray / branch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]] (twin peaks / mountain), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (handled vessel / pot), [[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_040|CH_040]] (ship), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt), [[wiki/aegean/cretan-hieroglyphic/signs/CH_004|CH_004]] (standing robed human figure), [[wiki/aegean/cretan-hieroglyphic/signs/CH_088|CH_088]] (curved horn / ladle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_003|CH_003]] (seated/squatting human figure).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_046|CH_046]] (limb-like outline), [[wiki/aegean/cretan-hieroglyphic/signs/CH_063|CH_063]] (vertical shaft with central bulge), [[wiki/aegean/cretan-hieroglyphic/signs/CH_028|CH_028]] (three-pronged plant / branch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_023|CH_023]] (3-leaved flowering sprig on a sinuous stem), [[wiki/aegean/cretan-hieroglyphic/signs/CH_027|CH_027]] (angled leafy spray / plant branch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]] (twin peaks / mountain), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar), [[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_040|CH_040]] (ship), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt), [[wiki/aegean/cretan-hieroglyphic/signs/CH_004|CH_004]] (standing robed human figure), [[wiki/aegean/cretan-hieroglyphic/signs/CH_088|CH_088]] (curved horn / ladle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_003|CH_003]] (profile human head (VIR = \*151)).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | beta: X 057-023 20 \| gamma: X 034-056 6400 \| X 019-040-061 1300\[ |
+| Words | \[044\]-TA\* 40, DA\*-RI\* 20, \[044\]-TA\* 300, SU-DU 6400, SA-MI\*-T\* 1300\[ |
+| Notes | Key bulk clay bar uniting unprefixed su-du (6,400) against the 9× seal formula da\*-su-du (057-034-056), bulk -061 word sa-mi\*-t\* (1,300\[), and two 044-049 entries (40 and 300). |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_RI\|DA\*-RI\*]] | `057-023` | Tier 1 (SPECULATIVE) | administrative entry or guild/title (counted '20' on Knossos bar CHIC_049 beta; also seal CHIC_243) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/SU_DU\|SU\*-DU]] | `034-056` | Tier 1 (SPECULATIVE) | open field, measured plot of cultivated land (counted 6,400 on Knossos bulk bar CHIC_049 gamma) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA_TI\|&#91;044&#93;-TA\*/TI\*]] | `044-049` | Tier 0 (UNASSIGNED) | class-universal institutional allotment/portion/share formula (46.4% of multi-face prisms, p=1.000 HARD vs SOFT); assessed at ~10% on all 4 bulk rows of Knossos bar CHIC_056 (258/2,623=9.84%, p=0.00030) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_RI\|DA\*-RI\*]] | `057-023` | Tier 1 (SPECULATIVE) | administrative entry or guild title |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/SA_MI_061\|SA-MI\*-&#91;061&#93;]] | `019-040-061` | Tier 1 (SPECULATIVE) | fine flour, groats, or bulk counted commodity |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/SU_DU\|SU-DU]] | `034-056` | Tier 1 (SPECULATIVE) | open field, measured plot of cultivated land |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA_TI\|&#91;044&#93;-TA\*/TI\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
 
 ## Apparatus
 
@@ -65,6 +75,6 @@ a 046 et 028 sur ⟦ ⟧.; b 023 sur ⟦ ⟧.
 
 ## Source
 
-Civitillo et al. 2024 Ch.6 Tables, pairs #4 and #7 \| CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

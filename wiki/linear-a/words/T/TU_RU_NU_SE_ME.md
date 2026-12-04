@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.2
 reading: "Ṯ̣ūr-nušme"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # TU-RU-NU-SE-ME
@@ -61,7 +61,13 @@ di Mino; HALOT; DULAT; Buck 2018; Gelb 1980; Huffmon 1965; Hess 1993; Harding 19
 
 | Document | Site | Support | Translation |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT128a\|HT128a]] | Haghia Triada | Tablet | none |
+| [[wiki/linear-a/inscriptions/HT/HT/HT128a\|HT128a]] | Haghia Triada | Tablet | complete |
+
+## In translations
+
+| Document | Reading there | Gloss there | Confidence |
+|---|---|---|---|
+| [[wiki/linear-a/inscriptions/HT/HT/HT128a\|HT128a]] | Ṯ̣ūr-nušme | personal name, 'Rock of the people' | SPECULATIVE |
 
 ## Onomasticon
 

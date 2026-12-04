@@ -9,9 +9,9 @@ site: "Zakros"
 support: "Tablet"
 period: "LMIB"
 translation: "complete"
-words: ["*47-KU-NA", "*364-KE-MA-SE", "I-TI-NI-SA", "JA-SA-MU", "JI-NU-MA-RE", "ME-VIN", "MI-ZA-SE", "QE-SI-ZU-E", "SA", "SA-MI-DA-E", "SI-PI-KI"]
+words: ["*47-KU-NA", "*364-KE-MA-SE", "I-TI-NI-SA", "JA-SA-MU", "JI-NU-MA-RE", "ME-VIN", "MI-ZA-SE", "QE-SI-ZU-E", "SA", "SA-MI-DA-E", "SA-VIN", "SI-PI-KI"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-02T11:48:21Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # ZA15a
@@ -98,7 +98,7 @@ The first and last groups stand at preserved margins. A cavity damages PI and KI
 
 ## Lexicon words citing this document
 
-[[wiki/linear-a/words/star/star47_KU_NA|\*47-KU-NA]], [[wiki/linear-a/words/star/star364_KE_MA_SE|\*364-KE-MA-SE]], [[wiki/linear-a/words/I/I_TI_NI_SA|I-TI-NI-SA]], [[wiki/linear-a/words/J/JA_SA_MU|JA-SA-MU]], [[wiki/linear-a/words/J/JI_NU_MA_RE|JI-NU-MA-RE]], [[wiki/linear-a/words/M/ME_VIN|ME-VIN]], [[wiki/linear-a/words/M/MI_ZA_SE|MI-ZA-SE]], [[wiki/linear-a/words/Q/QE_SI_ZU_E|QE-SI-ZU-E]], [[wiki/linear-a/words/S/SA|SA]], [[wiki/linear-a/words/S/SA_MI_DA_E|SA-MI-DA-E]], [[wiki/linear-a/words/S/SI_PI_KI|SI-PI-KI]].
+[[wiki/linear-a/words/star/star47_KU_NA|\*47-KU-NA]], [[wiki/linear-a/words/star/star364_KE_MA_SE|\*364-KE-MA-SE]], [[wiki/linear-a/words/I/I_TI_NI_SA|I-TI-NI-SA]], [[wiki/linear-a/words/J/JA_SA_MU|JA-SA-MU]], [[wiki/linear-a/words/J/JI_NU_MA_RE|JI-NU-MA-RE]], [[wiki/linear-a/words/M/ME_VIN|ME-VIN]], [[wiki/linear-a/words/M/MI_ZA_SE|MI-ZA-SE]], [[wiki/linear-a/words/Q/QE_SI_ZU_E|QE-SI-ZU-E]], [[wiki/linear-a/words/S/SA|SA]], [[wiki/linear-a/words/S/SA_MI_DA_E|SA-MI-DA-E]], [[wiki/linear-a/words/S/SA_VIN|SA-VIN]], [[wiki/linear-a/words/S/SI_PI_KI|SI-PI-KI]].
 
 ## Edition differences
 

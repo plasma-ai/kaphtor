@@ -12,7 +12,7 @@ confidence_score: 0.65
 reading: null
 attestations: ["HT50a", "HT91", "HT101", "HT116a", "HT123+124a", "HTW231a", "ZA6a", "ARKH3a", "HT131b", "HT14", "HT154a", "HT21", "HT44a", "HT58", "TY3a", "ZA11a", "ZA11b", "ZA18a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # OLIV
@@ -59,7 +59,7 @@ di Mino
 
 | Document | Site | Support | Translation |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT50a\|HT50a]] | Haghia Triada | Tablet | none |
+| [[wiki/linear-a/inscriptions/HT/HT/HT50a\|HT50a]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT91\|HT91]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT101\|HT101]] | Haghia Triada | Tablet | incomplete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT116a\|HT116a]] | Haghia Triada | Tablet | complete |
@@ -72,11 +72,11 @@ di Mino
 | [[wiki/linear-a/inscriptions/HT/HT/HT154a\|HT154a]] | Haghia Triada | Tablet | none |
 | [[wiki/linear-a/inscriptions/HT/HT/HT21\|HT21]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT44a\|HT44a]] | Haghia Triada | Tablet | complete |
-| [[wiki/linear-a/inscriptions/HT/HT/HT58\|HT58]] | Haghia Triada | Tablet | none |
-| [[wiki/linear-a/inscriptions/TY/TY/TY3a\|TY3a]] | Tylissos | Tablet | none |
+| [[wiki/linear-a/inscriptions/HT/HT/HT58\|HT58]] | Haghia Triada | Tablet | complete |
+| [[wiki/linear-a/inscriptions/TY/TY/TY3a\|TY3a]] | Tylissos | Tablet | complete |
 | [[wiki/linear-a/inscriptions/ZA/ZA/ZA11a\|ZA11a]] | Zakros | Tablet | incomplete |
 | [[wiki/linear-a/inscriptions/ZA/ZA/ZA11b\|ZA11b]] | Zakros | Tablet | incomplete |
-| [[wiki/linear-a/inscriptions/ZA/ZA/ZA18a\|ZA18a]] | Zakros | Tablet | none |
+| [[wiki/linear-a/inscriptions/ZA/ZA/ZA18a\|ZA18a]] | Zakros | Tablet | complete |
 
 ## In translations
 
@@ -86,12 +86,17 @@ di Mino
 | [[wiki/linear-a/inscriptions/HT/HT/HT14\|HT14]] | \[ideogram\] | olives |  |
 | [[wiki/linear-a/inscriptions/HT/HT/HT21\|HT21]] |  | zayt 'olive (fruit)' | PROBABLE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT44a\|HT44a]] | \[ideogram\] | olives |  |
+| [[wiki/linear-a/inscriptions/HT/HT/HT50a\|HT50a]] |  | zayt 'olive (fruit)' | PROBABLE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT58\|HT58]] |  | olive (zayt) | PROBABLE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT91\|HT91]] | zayt | olives |  |
 | [[wiki/linear-a/inscriptions/HT/HT/HT123_plus_124a\|HT123+124a]] | \[ideogram\] | olives |  |
 | [[wiki/linear-a/inscriptions/HT/HT/HT131b\|HT131b]] | zayt | olive (fruit) |  |
 | [[wiki/linear-a/inscriptions/HT/HTW/HTW231a\|HTW231a]] | zayt | olive fruit |  |
+| [[wiki/linear-a/inscriptions/KN/KNZg/KNZg57b\|KNZg57b]] |  | olive (zayt) | PROBABLE |
+| [[wiki/linear-a/inscriptions/TY/TY/TY3a\|TY3a]] |  | olive fruit (zayt) | PROBABLE |
 | [[wiki/linear-a/inscriptions/ZA/ZA/ZA6a\|ZA6a]] | zayt | olives | PROBABLE |
 | [[wiki/linear-a/inscriptions/ZA/ZA/ZA11a\|ZA11a]] |  | zayt 'olive (fruit)' | PROBABLE |
 | [[wiki/linear-a/inscriptions/ZA/ZA/ZA11b\|ZA11b]] |  | zayt 'olive (fruit)' | PROBABLE |
+| [[wiki/linear-a/inscriptions/ZA/ZA/ZA18a\|ZA18a]] |  | olive (zayt) | PROBABLE |
 
 <!-- END kaphtor:record -->

@@ -9,7 +9,7 @@ site: "Crete (provenance unknown)"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-03T00:51:40Z
+updated: 2026-12-07T03:27:58Z
 ---
 
 # CHIC_243 — Seal #243
@@ -53,10 +53,10 @@ updated: 2026-12-03T00:51:40Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_RI\|DA\*-RI\*]] | `057-023` | Tier 1 (SPECULATIVE) | administrative entry or guild/title (counted '20' on Knossos bar CHIC_049 beta; also seal CHIC_243) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_RI\|DA\*-RI\*]] | `057-023` | Tier 1 (SPECULATIVE) | administrative entry or guild title |
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

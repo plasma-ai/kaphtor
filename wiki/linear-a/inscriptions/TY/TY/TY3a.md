@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-a/inscriptions/TY/TY/TY3a
 title: "TY3a"
-desc: "Tablet, Tylissos, LMIB. Translation: none."
-tags: ["linear-a", "inscription", "translation-none", "tablet"]
+desc: "Tablet, Tylissos, LMIB. Translation: complete (SPECULATIVE)."
+tags: ["linear-a", "inscription", "translation-complete", "tablet"]
 kind: "inscription"
 id: "TY3a"
 site: "Tylissos"
 support: "Tablet"
 period: "LMIB"
-translation: "none"
-words: ["KO-A-DU-WA", "OLE+KI", "OLE+MI", "OLE+TU", "OLE+U", "OLIV"]
+translation: "complete"
+words: ["KO-A-DU-WA", "OLE+KI", "OLE+KI+ME", "OLE+KI+U", "OLE+MI", "OLE+QIf", "OLE+TU", "OLE+U", "OLIV"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # TY3a
@@ -88,9 +88,43 @@ Unicode (Linear A block):
 —
 ```
 
+## Translation
+
+**SPECULATIVE**, complete.
+
+> \[…\]ZA-\*321: standard oil (OLE+KI) 15¼; pressed oil (OLE+U) 22; NE-KI 5; oil (OLE+QIf) 3½; anointing oil (OLE+MI); pressed oil (OLE+U) 7½. A-DU-\[…\]: standard oil (OLE+KI) 51; standard pressed oil (OLE+KI+U) 2⅕; standard oil (OLE+KI+ME) 1; oil (OLE+QIf) 4½; olives 4. A-DA: pressed oil (OLE+U) 21; anointing oil (OLE+MI) 2; Qō-Addua: oil 7⅕. A-KU-TU-\*361\[…\]: owed (KI) 5; purified oil (OLE+TU) 1.
+
+| Word | Reading | Gloss | Confidence | Lexicon |
+|---|---|---|---|---|
+| \]ZA-\*321 |  | broken word |  |  |
+| [[wiki/linear-a/words/O/OLE_plus_KI\|OLE+KI]] | kīnu | genuine, standard-grade oil (kīnu) | CANDIDATE | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/O/OLE_plus_U\|OLE+U]] | ʿuṣār | pressed oil (ʿuṣār) | CANDIDATE | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/N/NE_KI\|NE-KI]] |  | unread |  | unread |
+| [[wiki/linear-a/words/O/OLE_plus_QIf\|OLE+QIf]] |  | olive oil subtype (A 611, OLE ligatured with QIf) | SPECULATIVE | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/O/OLE_plus_MI\|OLE+MI]] | mišḥā | anointing oil (mišḥā) | CANDIDATE | CANDIDATE (lexicon) |
+| A-DU-\[?\]-\[?\] |  | broken word |  |  |
+| [[wiki/linear-a/words/O/OLE_plus_KI_plus_U\|OLE+KI+U]] | šamnu kīnu ʿuṣār | standard-grade pressed olive oil (compound of OLE+KI and OLE+U) | SPECULATIVE | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/O/OLE_plus_KI_plus_ME\|OLE+KI+ME]] | šamnu kīnu + ME | standard-grade olive oil (OLE+KI) qualified by ME | SPECULATIVE | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/O/OLIV\|OLIV]] |  | olive fruit (zayt) | PROBABLE | PROBABLE (lexicon) |
+| [[wiki/linear-a/words/A/A_DA\|A-DA]] |  | unread |  | unread |
+| [[wiki/linear-a/words/K/KO_A_DU_WA\|KO-A-DU-WA]] | Qō-Addua | personal name, 'Hope in Addu' (Amorite Quwi-Haddu) | SPECULATIVE | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/O/OLE\|OLE]] |  | oil, olive oil (šamnu) | PROBABLE | PROBABLE (lexicon) |
+| A-KU-TU-\*361\[ |  | broken word |  |  |
+| [[wiki/linear-a/words/K/KI\|KI]] | kilʾu | owed, outstanding balance (abbreviation of KI-RO) | CANDIDATE | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/O/OLE_plus_TU\|OLE+TU]] |  | purified/ritually clean oil (ṭuhūru) | SPECULATIVE | SPECULATIVE (lexicon) |
+
+### Notes
+
+Recto of TY3b, an oil ledger divided into four ruled registers (GORILA I 327). Alongside the oil grades on TY3b (OLE+KI, OLE+MI, OLE+NE), face a records OLE+U, OLE+QIf, OLE+KI+U, OLE+KI+ME, OLE+TU, and OLIV. NE-KI reflects a line-break join: GORILA prints NE at the end of line 1 and a damaged OLE+KI with dotted 5 at the start of line 2. A-DA (A dotted in both copies) is a sole attestation and remains unread; the headings \]ZA-\*321, A-DU-\[?\]-\[?\], and A-KU-TU-\*361\[ are broken, and OLE+MI in the first section lacks a preserved numeral.
+
+### Source
+
+- di Mino: OLE+KI, OLE+U, OLE+QIf, OLE+MI, OLE+KI+U, OLE+KI+ME, OLIV, KO-A-DU-WA, OLE, KI, OLE+TU
+- GORILA: TY3a
+
 ## Lexicon words citing this document
 
-[[wiki/linear-a/words/K/KO_A_DU_WA|KO-A-DU-WA]], [[wiki/linear-a/words/O/OLE_plus_KI|OLE+KI]], [[wiki/linear-a/words/O/OLE_plus_MI|OLE+MI]], [[wiki/linear-a/words/O/OLE_plus_TU|OLE+TU]], [[wiki/linear-a/words/O/OLE_plus_U|OLE+U]], [[wiki/linear-a/words/O/OLIV|OLIV]].
+[[wiki/linear-a/words/K/KO_A_DU_WA|KO-A-DU-WA]], [[wiki/linear-a/words/O/OLE_plus_KI|OLE+KI]], [[wiki/linear-a/words/O/OLE_plus_KI_plus_ME|OLE+KI+ME]], [[wiki/linear-a/words/O/OLE_plus_KI_plus_U|OLE+KI+U]], [[wiki/linear-a/words/O/OLE_plus_MI|OLE+MI]], [[wiki/linear-a/words/O/OLE_plus_QIf|OLE+QIf]], [[wiki/linear-a/words/O/OLE_plus_TU|OLE+TU]], [[wiki/linear-a/words/O/OLE_plus_U|OLE+U]], [[wiki/linear-a/words/O/OLIV|OLIV]].
 
 ## Corpus note
 

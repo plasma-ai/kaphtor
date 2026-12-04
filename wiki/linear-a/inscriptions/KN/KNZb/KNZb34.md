@@ -9,9 +9,9 @@ site: "Knossos"
 support: "Clay vessel"
 period: ""
 translation: "none"
-words: []
+words: ["VIN+TE"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # KNZb34
@@ -47,5 +47,9 @@ Unicode (Linear A block):
 ```text
 𐛻
 ```
+
+## Lexicon words citing this document
+
+[[wiki/linear-a/words/V/VIN_plus_TE|VIN+TE]].
 
 <!-- END kaphtor:record -->

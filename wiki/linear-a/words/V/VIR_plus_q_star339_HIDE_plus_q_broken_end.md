@@ -8,7 +8,7 @@ form: "VIR+[?]-*339-HIDE+[?]"
 datasets: ["unread_signs"]
 attestations: ["PH12a"]
 created: 2026-11-12T00:26:03Z
-updated: 2026-11-12T00:26:03Z
+updated: 2026-12-05T23:29:02Z
 ---
 
 # VIR+[?]-*339-HIDE+[?]
@@ -33,6 +33,6 @@ A compound. Status **component read** (a combined sign with a component the lexi
 
 The lexicon reads [[wiki/linear-a/words/H/HIDE|HIDE]].
 
-PH 12a, before 10 and fractions; a fracture crosses the last sign.
+PH 12a (GORILA I pp. 336–337): primary inspection of Godart & Olivier's tabular edition shows a wide column break separating the header (\[·\]-AB 100 VIR-\[A 339?\]) from standalone commodity logogram AB 180 (HIDE) + 10 \[, falsifying SigLA's single 3-sign syllabic word transcription. AB 180 is 100% logographic here; \*339 sits in the VIR personnel header governing a HIDE disbursement. No reading.
 
 <!-- END kaphtor:record -->

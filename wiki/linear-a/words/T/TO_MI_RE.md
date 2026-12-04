@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "tōmir"
 attestations: ["PE2"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # TO-MI-RE
@@ -59,6 +59,6 @@ di Mino; HALOT; DULAT
 
 | Document | Site | Support | Translation |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/PE/PE/PE2\|PE2]] | Petras | Tablet | none; form not in transliteration |
+| [[wiki/linear-a/inscriptions/PE/PE/PE2\|PE2]] | Petras | Tablet | complete; form not in transliteration |
 
 <!-- END kaphtor:record -->

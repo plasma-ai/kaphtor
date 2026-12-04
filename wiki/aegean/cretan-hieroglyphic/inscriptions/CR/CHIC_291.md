@@ -9,7 +9,7 @@ site: "Crete (provenance unknown)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # CHIC_291 — Four-sided prism #291
@@ -33,7 +33,7 @@ updated: 2026-11-30T18:47:11Z
 | Site | Crete (provenance unknown) |
 | Site code | CR |
 | Museum | HM 1269 |
-| CMS reference | CMS V, Suppl. 1B, 337 |
+| CMS reference | CMS II, 2, 315 |
 | Edition / page ref | CMS II, 2, 315. |
 | Transcription confidence | HIGH |
 | Review status | SOURCE_BACKED |
@@ -58,6 +58,6 @@ updated: 2026-11-30T18:47:11Z
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

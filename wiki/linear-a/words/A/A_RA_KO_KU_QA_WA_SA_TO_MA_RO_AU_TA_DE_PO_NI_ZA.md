@@ -8,7 +8,7 @@ form: "A-RA-KO-KU-QA-WA-SA-TO-MA-RO-AU-TA-DE-PO-NI-ZA"
 datasets: ["unread_words"]
 attestations: ["KO(?)Zf2"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # A-RA-KO-KU-QA-WA-SA-TO-MA-RO-AU-TA-DE-PO-NI-ZA
@@ -31,6 +31,6 @@ updated: 2026-10-24T16:17:50Z
 
 Status **unread** (nothing known).
 
-GORILA IV 158–159 prints this sixteen-sign bronze-bowl inscription without dividers and dots the initial A, RA, and KO. TO-MA-RO within it reads Tōmar, a personal name (see the lexicon). Not readable.
+GORILA IV 158–159 prints this sixteen-sign bronze-bowl inscription without dividers and dots the corroded initial A, RA, and KO (with QA/ZU also disputed). TO-MA-RO within it recalls Tōmar, a personal name (see the lexicon), and A-RA-KO / PO-NI-ZA recall Greek ἄρακις / Linear B a-ra-ko and φοῖνιξ / po-ni-za, but scriptio continua without dividers leaves segmentation unprovable. Not readable.
 
 <!-- END kaphtor:record -->

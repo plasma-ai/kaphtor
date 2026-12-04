@@ -12,7 +12,7 @@ confidence_score: 0.45
 reading: "terûmā"
 attestations: ["HT6a", "HT9a", "HT13", "HT14", "HT17", "HT19", "HT21", "HT40", "HT42+59", "HT51a", "HT52a", "HT62+73", "HT63", "HT67", "HT70", "HT92", "HT96a", "HT107", "HT116a", "HT133", "KN28b", "KN32b", "PH27", "SAMWa1", "ZA29", "HTWa1122", "HTWa1123", "HTWa1124", "HTWa1125", "HTWa1126", "HTWa1127", "HTWa1128", "HTWa1129", "HTWa1130", "HTWa1131", "HTWa1132", "HTWa1133", "HTWa1134", "HTWa1135", "HTWa1136", "HTWa1137", "HTWa1138", "HTWa1139", "HTWa1140", "HTWa1141", "HTWa1142", "HTWa1143", "HTWa1144", "HTWa1145", "HTWa1146", "ANZb1", "KNWc48", "PH12c", "PHWb36"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # TE
@@ -72,14 +72,14 @@ di Mino; Montecchi 2010; Schoep 2002; HALOT; DULAT; Pierini 2022
 | [[wiki/linear-a/inscriptions/HT/HT/HT40\|HT40]] | Haghia Triada | Tablet | incomplete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT42_plus_59\|HT42+59]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT51a\|HT51a]] | Haghia Triada | Tablet | incomplete |
-| [[wiki/linear-a/inscriptions/HT/HT/HT52a\|HT52a]] | Haghia Triada | Tablet | none |
+| [[wiki/linear-a/inscriptions/HT/HT/HT52a\|HT52a]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT62_plus_73\|HT62+73]] | Haghia Triada | Tablet | incomplete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT63\|HT63]] | Haghia Triada | Tablet | incomplete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT67\|HT67]] | Haghia Triada | Tablet | incomplete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT70\|HT70]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT92\|HT92]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT96a\|HT96a]] | Haghia Triada | Tablet | incomplete |
-| [[wiki/linear-a/inscriptions/HT/HT/HT107\|HT107]] | Haghia Triada | Tablet | none |
+| [[wiki/linear-a/inscriptions/HT/HT/HT107\|HT107]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT116a\|HT116a]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT133\|HT133]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/KN/KN/KN28b\|KN28b]] | Knossos | Tablet | none |
@@ -132,12 +132,14 @@ di Mino; Montecchi 2010; Schoep 2002; HALOT; DULAT; Pierini 2022
 | [[wiki/linear-a/inscriptions/HT/HT/HT40\|HT40]] | terûmā | contribution, offering | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT42_plus_59\|HT42+59]] | terûmā | offering, contribution | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT51a\|HT51a]] |  | transaction sign | CANDIDATE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT52a\|HT52a]] | terûmā | contribution, offering (terûmā), a transaction marker | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT62_plus_73\|HT62+73]] | terûmā | contribution, offering (terûmā), a transaction marker | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT63\|HT63]] | terûmā | contribution, offering (terûmā), a transaction marker | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT67\|HT67]] | terûmā | sacred contribution, heave-offering | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT70\|HT70]] | terûmā | transaction or category sign; perhaps contribution | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT92\|HT92]] | terûmā | contribution / transaction marker | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT96a\|HT96a]] | terûmā | transaction or category sign; perhaps contribution | CANDIDATE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT107\|HT107]] | terûmā | contribution, offering (transaction marker) | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT133\|HT133]] | terûmā | contribution, sacred offering | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HTWa/HTWa1122\|HTWa1122]] | terûmā | contribution, sacred offering (logographic TE &lt; √r-w-m) |  |
 | [[wiki/linear-a/inscriptions/HT/HTWa/HTWa1123\|HTWa1123]] | terûmā | contribution, sacred offering (logographic TE &lt; √r-w-m) |  |
@@ -168,5 +170,6 @@ di Mino; Montecchi 2010; Schoep 2002; HALOT; DULAT; Pierini 2022
 | [[wiki/linear-a/inscriptions/PH/PH/PH12c\|PH12c]] | terûmā | contribution, sacred offering (logographic TE &lt; √r-w-m) |  |
 | [[wiki/linear-a/inscriptions/PH/PHWb/PHWb36\|PHWb36]] | terûmā | contribution, sacred offering (logographic TE &lt; √r-w-m) |  |
 | [[wiki/linear-a/inscriptions/SAM/SAMWa/SAMWa1\|SAMWa1]] | terûmā | contribution, sacred offering | CANDIDATE |
+| [[wiki/linear-a/inscriptions/THE/THEZg/THEZg5\|THEZg5]] | terûmā | contribution, offering (transaction marker) | CANDIDATE |
 
 <!-- END kaphtor:record -->

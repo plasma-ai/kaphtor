@@ -9,9 +9,9 @@ site: "Malia"
 support: "4-sided bar"
 period: "MMIIIB"
 translation: "none"
-words: ["*412"]
+words: ["*412", "*412+E", "*412+F"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # MA10c
@@ -54,7 +54,7 @@ Unicode (Linear A block):
 
 ## Lexicon words citing this document
 
-[[wiki/linear-a/words/star/star412|\*412]].
+[[wiki/linear-a/words/star/star412|\*412]], [[wiki/linear-a/words/star/star412_plus_E|\*412+E]], [[wiki/linear-a/words/star/star412_plus_F|\*412+F]].
 
 ## Corpus note
 

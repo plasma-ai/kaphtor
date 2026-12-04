@@ -5,7 +5,7 @@ desc: "Every name in one table: reading, layer, kind, root, standing and documen
 tags: ["names", "ledger"]
 kind: "ledger"
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-03T19:34:22Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # Ledger
@@ -45,6 +45,7 @@ updated: 2026-12-03T19:34:22Z
 | [[wiki/names/semitic/names/A_NA_NU_SI_JA_SE\|A-NA-NU-SI-JA-SE]] | Ḥanānu: gracious (personal name), in the vessel-label form -SI-JA-SE | Semitic personal name | [[wiki/names/semitic/roots/hh-n-n\|ḥ-n-n]] | SPECULATIVE | 1 |
 | [[wiki/names/semitic/names/A_PA3_DI\|A-PA₃-DI]] | ʿAbdī: personal name, ʿAbdī 'my servant' | Semitic personal name | [[wiki/names/semitic/roots/ayin-b-d\|ʿ-b-d]] | CANDIDATE | 1 |
 | [[wiki/names/semitic/names/A_PA_RA_NE\|A-PA-RA-NE]] | ʿAbrān: personal name, 'the crosser, the one from beyond' (√ʿ-b-r), Alalakh Ap-ra-an | Semitic personal name | [[wiki/names/semitic/roots/ayin-b-r\|ʿ-b-r]] | CANDIDATE | 2 |
+| [[wiki/names/unread/names/A_PU2_NA_DU\|A-PU₂-NA-DU]] | no reading | Unread personal name |  |  | 1 |
 | [[wiki/names/semitic/names/A_RA_JU\|A-RA-JU]] | ʾArāyu: a town of the kingdom of Ugarit, on the Ugarit–Alalakh border (toponym) | Semitic place name | [[wiki/names/semitic/roots/alefarayu\|ʾArāyu]] | SPECULATIVE | 1 |
 | [[wiki/names/hurrian/names/A_RA_NA_RE\|A-RA-NA-RE]] | Aranare: personal name; Ugaritic ålnr (Hurrian), Linear B a-ra-na-ro | Hurrian personal name |  | CANDIDATE | 1 |
 | [[wiki/names/semitic/names/A_RA_U_DA\|A-RA-U-DA]] | ʾArwada: Arwad (island city of the Phoenician coast), the home of the man named before it | Semitic place name | [[wiki/names/semitic/roots/alefarwad\|ʾArwad]] | SPECULATIVE | 1 |
@@ -154,6 +155,7 @@ updated: 2026-12-03T19:34:22Z
 | [[wiki/names/semitic/names/JA_SA_JA\|JA-SA-JA]] | Yašʿaya: personal name '(DN) has helped', hypocoristic | Semitic personal name | [[wiki/names/semitic/roots/y-sh-ayin\|y-š-ʿ]] | SPECULATIVE | 1 |
 | [[wiki/names/semitic/names/JA_SA_MU\|JA-SA-MU]] | yaśmaʿu: 'He hears'—yaqtal hypocoristic personal name with nominative -u | Semitic personal name | [[wiki/names/semitic/roots/sh-m-ayin\|š-m-ʿ]] | CANDIDATE | 1 |
 | [[wiki/names/semitic/names/JA_SU_MA_TU\|JA-SU-MA-TU]] | yā Šumāt: O Šumāt! (vocative yā + divine name, plural of \*šum- 'name') | Semitic divine name | [[wiki/names/semitic/roots/sh-m\|š-m]] | CANDIDATE | 1 |
+| [[wiki/names/unread/names/JA_TI_TU_KU\|JA-TI-TU-KU]] | no reading | Unread personal name |  |  | 1 |
 | [[wiki/names/semitic/names/JA_WA_PI\|JA-WA-PI]] | Yawpiʿ: Yawpiʿ 'He has shone forth' (personal name) | Semitic personal name | [[wiki/names/semitic/roots/w-p-ayin\|w-p-ʿ]] | SPECULATIVE | 1 |
 | [[wiki/names/semitic/names/JA_WI\|JA-WI]] | Yawī: personal name, '(he) gives life', the bare form of the Amorite Yawi-DN names | Semitic personal name | [[wiki/names/semitic/roots/hh-w-y\|ḥ-w-y]] | CANDIDATE | 1 |
 | [[wiki/names/semitic/names/JA_star21F\|JA-\*21F]] | Yāh(a): Yāh, divine name; deity receiving offerings alongside Baʿal on HT28b | Semitic divine name | [[wiki/names/semitic/roots/y-h-w\|y-h-w]] | SPECULATIVE | 2 |
@@ -221,11 +223,13 @@ updated: 2026-12-03T19:34:22Z
 | [[wiki/names/semitic/names/MA_RE\|MA-RE]] | mārē: lord, master (title, an entry in a KI-RO roster) | Semitic title | [[wiki/names/semitic/roots/m-r-alef\|m-r-ʾ]] | SPECULATIVE | 1 |
 | [[wiki/names/aegean/names/MA_RI\|MA-RI]] | Mari: Mari (place name; Linear B ma-ri) | Aegean place name |  | SPECULATIVE | 1 |
 | [[wiki/names/semitic/names/MA_RU\|MA-RU]] | Maruʾ: Fattened (personal name), the bare stem of the Amorite MARUʾ- names | Semitic personal name | [[wiki/names/semitic/roots/m-r-alef\|m-r-ʾ]] | SPECULATIVE | 1 |
+| [[wiki/names/unread/names/MA_TE_TI\|MA-TE-TI]] | no reading | Unread personal name |  |  | 1 |
 | [[wiki/names/semitic/names/MA_TI_ZA_I_TE\|MA-TI-ZA-I-TE]] | Matiʿ-zayti: Protector of the olive trees (personal name; matiʿ 'protector' + zayt 'olive tree') | Semitic personal name | [[wiki/names/semitic/roots/m-t-ayin\|m-t-ʿ]] + [[wiki/names/semitic/roots/z-y-t\|z-y-t]] | SPECULATIVE | 1 |
 | [[wiki/names/semitic/names/MA_ZA\|MA-ZA]] | mazza: corvée workers, labour gang (personnel term) | Semitic title | [[wiki/names/semitic/roots/m-s-s\|m-s-s]] | SPECULATIVE | 1 |
 | [[wiki/names/semitic/names/MA_star321\|MA-\*321]] | maṯu: infants or young dependents (personnel category) | Semitic personal name | [[wiki/names/semitic/roots/m-th\|m-ṯ]] | SPECULATIVE | 1 |
 | [[wiki/names/semitic/names/ME_KI_DI\|ME-KI-DI]] | Majd: personal name, 'glory' (masculine) | Semitic personal name | [[wiki/names/semitic/roots/m-g-d\|m-g-d]] | SPECULATIVE | 1 |
 | [[wiki/names/semitic/names/ME_ZA\|ME-ZA]] | massu: corvée gang, labour gang (personnel term); the word of MA-ZA | Semitic title | [[wiki/names/semitic/roots/m-s-s\|m-s-s]] | CANDIDATE | 2 |
+| [[wiki/names/unread/names/MI_DA_RA\|MI-DA-RA]] | no reading | Unread personal name |  |  | 1 |
 | [[wiki/names/semitic/names/MI_RU_TA_RA_RE\|MI-RU-TA-RA-RE]] | Mīru-darār: Free-running Bull, a bull that roams free (personal name) | Semitic personal name | [[wiki/names/semitic/roots/m-r-alef\|m-r-ʾ]] + [[wiki/names/semitic/roots/d-r-r\|d-r-r]] | SPECULATIVE | 1 |
 | [[wiki/names/indo-european/names/MI_TA\|MI-TA]] | mitta: personal name (Mitanni Indo-Aryan type) | Indo-European personal name |  | CANDIDATE | 1 |
 | [[wiki/names/semitic/names/MI_TU\|MI-TU]] | mītu: personal name, 'dead one' | Semitic personal name | [[wiki/names/semitic/roots/m-w-t\|m-w-t]] | SPECULATIVE | 1 |
@@ -240,6 +244,7 @@ updated: 2026-12-03T19:34:22Z
 | [[wiki/names/semitic/names/O_KA_MI_ZA_SI_I_NA\|O-KA-MI-ZA-SI-I-NA]] | Ukammis-Sîn: personal name: 'Sîn has gathered in / laid up (the child)'—verb + DN sentence name | Semitic personal name | [[wiki/names/semitic/roots/k-m-s\|k-m-s]] + [[wiki/names/semitic/roots/dn-sin\|DN Sîn]] | SPECULATIVE | 1 |
 | [[wiki/names/semitic/names/O_RA2_DI_NE\|O-RA₂-DI-NE]] | ʾŌl-dīn: personal name, 'the Foremost is judge' (Ugaritic PN ảwldn) | Semitic personal name | [[wiki/names/semitic/roots/alef-w-l\|ʾ-w-l]] + [[wiki/names/semitic/roots/d-y-n\|d-y-n]] | SPECULATIVE | 1 |
 | [[wiki/names/egyptian/names/O_SU_QA_RE\|O-SU-QA-RE]] | ʾō Sōkar: O Sokar (Egyptian Skr 𓊃𓎡𓂋𓅆) | Egyptian divine name | [[wiki/names/egyptian/roots/s-k-r\|s-k-r]] | CANDIDATE | 1 |
+| [[wiki/names/unread/names/O_TA_NI_ZA_SE\|O-TA-NI-ZA-SE]] | no reading | Unread gentilic |  |  | 1 |
 | [[wiki/names/hurrian/names/O_TE_JA\|O-TE-JA]] | Ḫuteya: personal name, Hurrian Ḫutiya | Hurrian personal name |  | SPECULATIVE | 1 |
 | [[wiki/names/semitic/names/PA3_NI\|PA₃-NI]] | bānī: builder (a personnel class) | Semitic title | [[wiki/names/semitic/roots/b-n-y\|b-n-y]] | CANDIDATE | 2 |
 | [[wiki/names/semitic/names/PA3_NI_NA\|PA₃-NI-NA]] | banīna: our builder | Semitic title | [[wiki/names/semitic/roots/b-n-y\|b-n-y]] | PROBABLE | 2 |
@@ -279,6 +284,7 @@ updated: 2026-12-03T19:34:22Z
 | [[wiki/names/semitic/names/QE_KA\|QE-KA]] | Qēqa: personal name | Semitic personal name |  | SPECULATIVE | 2 |
 | [[wiki/names/semitic/names/QE_PU\|QE-PU]] | qēpu: official, commissioner (title) | Semitic title | [[wiki/names/semitic/roots/q-y-p\|q-y-p]] | SPECULATIVE | 2 |
 | [[wiki/names/semitic/names/QE_SU_PU\|QE-SU-PU]] | qaššāpu: sorcerer, diviner (occupational title or PN) | Semitic title | [[wiki/names/semitic/roots/q-sh-p\|q-š-p]] | CANDIDATE | 1 |
+| [[wiki/names/unread/names/QE_TI_RA_DU\|QE-TI-RA-DU]] | no reading | Unread personal name |  |  | 1 |
 | [[wiki/names/semitic/names/RA\|RA]] | rabbat: the Lady: rabbat written by its first sign | Semitic title | [[wiki/names/semitic/roots/rabb-great\|\*rabb- 'great']] | SPECULATIVE | 1 |
 | [[wiki/names/semitic/names/RA2_RO_RE\|RA₂-RO-RE]] | Lallor: personal name, 'Mourner' (Akk. lallaru) | Semitic personal name | [[wiki/names/semitic/roots/l-l-r\|l-l-r]] | SPECULATIVE | 1 |
 | [[wiki/names/semitic/names/RA_NA_TU_SU\|RA-NA-TU-SU]] | Rannatušu: personal name, 'his shout of joy' | Semitic personal name | [[wiki/names/semitic/roots/r-n-n\|r-n-n]] | SPECULATIVE | 1 |
@@ -327,7 +333,7 @@ updated: 2026-12-03T19:34:22Z
 | [[wiki/names/semitic/names/SI_MA\|SI-MA]] | Šima: šima 'name of' (common noun in construct); also the personal name Šima, Shem, 'Name, Renown' | Semitic personal name | [[wiki/names/semitic/roots/sh-m\|š-m]] | CANDIDATE | 1 |
 | [[wiki/names/semitic/names/SI_MI_TA\|SI-MI-TA]] | Śīmat: personal name (f.), on √ś-y-m 'to place, fix' | Semitic personal name | [[wiki/names/semitic/roots/sl-y-m\|ś-y-m]] | SPECULATIVE | 1 |
 | [[wiki/names/semitic/names/SI_RU\|SI-RU]] | ṣillu: shade, protection (personal-name element) | Semitic personal name | [[wiki/names/semitic/roots/ss-l-l\|ṣ-l-l]] | CANDIDATE | 1 |
-| [[wiki/names/semitic/names/SI_RU_MA_RI_TA2\|SI-RU-MA-RI-TA₂]] | Ṣill-marʾita: Shade of the Lady | Semitic personal name | [[wiki/names/semitic/roots/ss-l-l\|ṣ-l-l]] | CANDIDATE | 1 |
+| [[wiki/names/semitic/names/SI_RU_MA_RI_TA2\|SI-RU-MA-RI-TA₂]] | Ṣill-marʾita: Shade of the Lady | Semitic personal name | [[wiki/names/semitic/roots/sh-y-r\|š-y-r]] | SPECULATIVE | 1 |
 | [[wiki/names/semitic/names/SI_TE\|SI-TE]] | Ṣīt: the East, lit. 'the going-out (of the sun)', a name for eastern Crete | Semitic place name | [[wiki/names/semitic/roots/y-ss-alef\|y-ṣ-ʾ]] | CANDIDATE | 2 |
 | [[wiki/names/semitic/names/SU_KI_RI_TA\|SU-KI-RI-TA]] | Sukrita: Sukrita (place name; Linear B su-ki-ri-ta) | Semitic place name | [[wiki/names/semitic/roots/s-g-r\|s-g-r]] | CANDIDATE | 1 |
 | [[wiki/names/semitic/names/SU_KI_RI_TE_I_JA\|SU-KI-RI-TE-I-JA]] | Sukritēya: of Sukrita (Sybrita): origin label on a jar | Semitic place name or gentilic | [[wiki/names/semitic/roots/s-g-r\|s-g-r]] | SPECULATIVE | 1 |
@@ -351,6 +357,7 @@ updated: 2026-12-03T19:34:22Z
 | [[wiki/names/semitic/names/TE_RI\|TE-RI]] | tēri: attendant, courtier (recipient) | Semitic title | [[wiki/names/semitic/roots/tiru\|tīru]] | CANDIDATE | 3 |
 | [[wiki/names/semitic/names/TE_TU\|TE-TU]] | Tetu: personal name; Ugaritic tt, syllabic te-et-te, tu-tu | Semitic personal name | [[wiki/names/semitic/roots/tetu\|Tetu]] | SPECULATIVE | 3 |
 | [[wiki/names/semitic/names/TE_star301\|TE-\*301]] | Tēnā: Fig (personal name); a recipient in allocation lists | Semitic personal name | [[wiki/names/semitic/roots/t-alef-n\|t-ʾ-n]] | CANDIDATE | 2 |
+| [[wiki/names/unread/names/TI_DU_NI\|TI-DU-NI]] | no reading | Unread personal name |  |  | 1 |
 | [[wiki/names/semitic/names/TI_MA_RU_WI_TE\|TI-MA-RU-WI-TE]] | Tīmar-luwwīt: Timar the Levite (f.), priestess (woman's name and title) | Semitic personal name | [[wiki/names/semitic/roots/t-m-r\|t-m-r]] + [[wiki/names/semitic/roots/l-w-y\|l-w-y]] | SPECULATIVE | 1 |
 | [[wiki/names/semitic/names/TI_NI_TA\|TI-NI-TA]] | Tinit: Tinit (goddess, = Phoenician Tanit) | Semitic divine name | [[wiki/names/semitic/roots/t-n-n\|t-n-n]] | CONFIRMED | 1 |
 | [[wiki/names/semitic/names/TI_NU_JA\|TI-NU-JA]] | Ṯinuya: personal name, 'Second(-born)' | Semitic personal name | [[wiki/names/semitic/roots/th-n-y\|ṯ-n-y]] | SPECULATIVE | 1 |
@@ -376,12 +383,16 @@ updated: 2026-12-03T19:34:22Z
 | [[wiki/names/semitic/names/WA_DI_NI\|WA-DI-NI]] | Waḏnī: personal name, as Ugaritic wḏny | Semitic personal name |  | SPECULATIVE | 2 |
 | [[wiki/names/semitic/names/WA_DU_NI_MI\|WA-DU-NI-MI]] | ʾadunim / ʾadunīm: (to) the lord / lords—recipient entry; written only as WA-DU-NI-MI 'and (to) the lord(s)' | Semitic title | [[wiki/names/semitic/roots/alef-d-n\|ʾ-d-n]] | CANDIDATE | 2 |
 | [[wiki/names/unread/names/WA_O_MI\|WA-O-MI]] | no reading | Unread personal name |  |  | 1 |
+| [[wiki/names/unread/names/WA_PI_TI_NA_RA2\|WA-PI-TI-NA-RA₂]] | no reading | Unread personal name |  |  | 1 |
+| [[wiki/names/unread/names/WA_TU_MA_RE\|WA-TU-MA-RE]] | no reading | Unread personal name |  |  | 1 |
 | [[wiki/names/semitic/names/WI_DI_NA\|WI-DI-NA]] | Widdinā: personal name, 'our Beloved' | Semitic personal name | [[wiki/names/semitic/roots/w-d-d\|w-d-d]] | SPECULATIVE | 1 |
+| [[wiki/names/unread/names/WI_JA_SU\|WI-JA-SU]] | no reading | Unread personal name |  |  | 1 |
 | [[wiki/names/aegean/names/WI_NA_DU\|WI-NA-DU]] | Winadu: Inatos (place name on the south coast; Linear B wi-na-to) | Aegean place name |  | SPECULATIVE | 1 |
 | [[wiki/names/semitic/names/WI_RA_RE_MI_TE\|WI-RA-RE-MI-TE]] | Wild-rēmti: Calf of the Wild Cow (personal name, compound; wild 'young one' + rēmtu 'wild cow') | Semitic personal name | [[wiki/names/semitic/roots/w-l-d\|w-l-d]] + [[wiki/names/semitic/roots/r-alef-m\|r-ʾ-m]] | SPECULATIVE | 1 |
 | [[wiki/names/aegean/names/WI_SA\|WI-SA]] | Wisa: Wisa (personal name) | Aegean personal name |  | SPECULATIVE | 1 |
 | [[wiki/names/semitic/names/WI_SA_SA_NE\|WI-SA-SA-NE]] | Wiššān: Sleepy (personal name) | Semitic personal name | [[wiki/names/semitic/roots/w-sh-n\|w-š-n]] | SPECULATIVE | 1 |
 | [[wiki/names/semitic/names/WI_TE_JA_MU\|WI-TE-JA-MU]] | Widd-tiyāmu: Beloved of the Deep (title or name) | Semitic personal name | [[wiki/names/semitic/roots/w-d-d\|w-d-d]] + [[wiki/names/semitic/roots/t-h-m\|t-h-m]] | SPECULATIVE | 1 |
+| [[wiki/names/unread/names/WI_TE_RO\|WI-TE-RO]] | no reading | Unread personal name |  |  | 1 |
 | [[wiki/names/hurrian/names/ZU_DI_RA\|ZU-DI-RA]] | ṯudira: waitress, girl (Ug. ṯdr, a Hurro-Hittite loan from šiduri) | Hurrian title | [[wiki/names/hurrian/roots/th-d-r\|ṯ-d-r]] | CANDIDATE | 2 |
 | [[wiki/names/semitic/names/ZU_JU_PU2\|ZU-JU-PU₂]] | ṯulpu: flute; here the flute-player, the trade of TU-QE-NU Tuqnu | Semitic title | [[wiki/names/semitic/roots/th-l-p\|ṯ-l-p]] | CANDIDATE | 1 |
 | [[wiki/names/semitic/names/ZU_RI_NI_MA\|ZU-RI-NI-MA]] | Ṯūrinima: He-of-the-Bull (personal name) | Semitic personal name | [[wiki/names/semitic/roots/th-w-r\|ṯ-w-r]] | SPECULATIVE | 1 |

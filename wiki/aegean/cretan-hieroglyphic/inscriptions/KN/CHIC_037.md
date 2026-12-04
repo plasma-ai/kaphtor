@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-04T02:02:51Z
+updated: 2026-12-07T03:27:58Z
 ---
 
 # CHIC_037 — Medallion #037
@@ -47,13 +47,13 @@ updated: 2026-12-04T02:02:51Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_054|CH_054]] (ewer / spouted pitcher with handle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt), [[wiki/aegean/cretan-hieroglyphic/signs/CH_017|CH_017]] (animal head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_039|CH_039]] (cross-hatched vertical strip / ladder).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_054|CH_054]] (frontal feline / cat mask), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt), [[wiki/aegean/cretan-hieroglyphic/signs/CH_017|CH_017]] (animal head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_039|CH_039]] (tall vertical cross-hatched lattice / stacked-X panel).
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_MA_061\|A-MA-&#91;061&#93;]] | `042-054-061` | Tier 1 (SPECULATIVE) | maidservant, handmaid; maidservants where counted (6 docs: Knossos medallion #037, bulk bars #050 \[250\[\], #058 \[1,640\], #062 \[140/30/540\], & elite 4-sided prisms #293 \[Adromyloi\] & #303—2/2 paired with 044-049 on face delta) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_MA_061\|A-MA-&#91;061&#93;]] | `042-054-061` | Tier 1 (SPECULATIVE) | maidservant, handmaid (plural where counted in bulk) |
 
 ## Apparatus
 
@@ -61,6 +61,6 @@ a Trace de ⟦ ⟧ à droite de 061 ?; b 1 moins vraisemblable.
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

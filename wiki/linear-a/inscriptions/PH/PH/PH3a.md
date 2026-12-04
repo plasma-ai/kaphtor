@@ -9,9 +9,9 @@ site: "Phaistos"
 support: "Tablet"
 period: "MMIIIB. GORILA I 291: .1 ]*556̣ 1̣ · TẠ[, .2 ]*557 1 · *563 𐝓, .3 ]MA+RU 𐝓 · PẠ-RẠ 𐝓, .4 ]PẠ[ … ]1̣. MA+RU is the wool ligature in its *558 form; *556, *557 and *563 are further MA ligatures, MA+[•], MA+A and MA+MA (Younger)."
 translation: "incomplete"
-words: ["PA-RA"]
+words: ["MA+MA", "PA-RA"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # PH3a
@@ -83,7 +83,7 @@ The left side and the bottom are broken. GORILA dots the first and the last unit
 
 ## Lexicon words citing this document
 
-[[wiki/linear-a/words/P/PA_RA|PA-RA]].
+[[wiki/linear-a/words/M/MA_plus_MA|MA+MA]], [[wiki/linear-a/words/P/PA_RA|PA-RA]].
 
 ## Corpus note
 

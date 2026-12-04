@@ -12,7 +12,7 @@ reading: "Qanāʾil"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-04T02:02:51Z
-updated: 2026-12-04T02:02:51Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # KA-NA*-RE (047-070-031)
@@ -29,7 +29,7 @@ updated: 2026-12-04T02:02:51Z
 |---|---|
 | Headword | KA-NA\*-RE |
 | CH sequence | `047-070-031` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_047\|CH_047]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_070\|CH_070]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_031\|CH_031]]) |
-| Sign-value basis | 047=ka CANDIDATE; 070=na SPECULATIVE; 031=re CANDIDATE |
+| Sign-value basis | 047=ka CANDIDATE; 070=na SPECULATIVE; 031=re PROBABLE |
 | Proposed reading | Qanāʾil |
 | Meaning | Qanāʾil, 'El has created' (personal name) |
 | Root | q-n-y + ʾil |
@@ -59,10 +59,10 @@ updated: 2026-12-04T02:02:51Z
 
 | Inscription | Site | Object | Material | Face | Sequence |
 |---|---|---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_058\|CHIC_058]] | Knossos | Barre à 4 faces (Hh) | clay | b | `047-070-031 80 078-032-034 50` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_058\|CHIC_058]] | Knossos |  |  | b | `047-070-031 80 078-032-034 50` |
 
 ## Notes
 
-CHIC_058 b: ka-na-re 80, an entry on a Knossos bar. The short form KA-NA\* stands on two seals. 031 is the one ending of CH that is added to standing stems more often than chance (5 of the 12 word types whose stem stands alone, Fisher p = 0.0003), and it is read ʾil as in JA-RI\*-RE. Weak point: 070 = na fails the distributional tests. Rival: kn 'fixed, immutable' (DULAT 443) with ʾil. One document.
+CHIC_058 b: ka-na-re 80, an entry on a Knossos bar. The short form KA-NA\* stands on two seals.
 
 <!-- END kaphtor:record -->

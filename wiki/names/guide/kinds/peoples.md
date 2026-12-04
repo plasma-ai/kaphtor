@@ -5,7 +5,7 @@ desc: "The gentilics, across every layer."
 tags: ["names", "kind"]
 kind: "ledger"
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # Peoples
@@ -26,6 +26,7 @@ updated: 2026-11-11T23:39:03Z
 | [[wiki/names/semitic/names/KA_NA_NI_TI\|KA-NA-NI-TI]] | kanaʿanītī | the Canaanite (ethnonymic designation) | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/KI_KI_RA_JA\|KI-KI-RA-JA]] | kikkarāya | (men) of the Kikkar, 'round district' (gentilic heading of a head-count roster) | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/KI_RE_TA_NA\|KI-RE-TA-NA]] | Kretan | Cretan (gentilic: 'of Crete') | [[wiki/names/semitic/_index\|Semitic]] | 4 |
+| [[wiki/names/unread/names/O_TA_NI_ZA_SE\|O-TA-NI-ZA-SE]] |  |  | [[wiki/names/unread/_index\|Unread]] | 1 |
 | [[wiki/names/semitic/names/PA_SA_RI_JA\|PA-SA-RI-JA]] | Baṣriya | the Baṣirean, gentilic of Baṣīru, a town of Ugarit (Ug. bṣry): a wool section heading | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/RU_MA_TA_SE\|RU-MA-TA-SE]] | rūmatā-se | of / from Rūmatā (-SE derivative) | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/star364_KE_MA_SE\|\*364-KE-MA-SE]] | Šakma-se | the one of Šakmu (Shechem) (gentilic in -SE on the toponym) | [[wiki/names/semitic/_index\|Semitic]] | 1 |

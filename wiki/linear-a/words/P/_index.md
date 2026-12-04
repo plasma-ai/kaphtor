@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/P
 desc: "Words whose first sign begins with P."
 created: 2026-10-24T16:17:50Z
-updated: 2026-11-21T15:34:40Z
+updated: 2026-12-05T23:03:04Z
 ---
 
 # wiki/linear-a/words/P
@@ -137,7 +137,7 @@ updated: 2026-11-21T15:34:40Z
 
 [[wiki/linear-a/words/P/PO_TO_KU_RO|PO_TO_KU_RO]]: pūt kull: grand total (lit. 'the full extent of the total'). Lexicon, PROBABLE (tier 3).
 
-[[wiki/linear-a/words/P/PU|PU]]: Unread sign (syllabogram, unread); 3 occurrence(s).
+[[wiki/linear-a/words/P/PU|PU]]: puwat (abbr.): madder (Rubia tinctorum, red dye; abbreviation). Lexicon, CANDIDATE (tier 2).
 
 [[wiki/linear-a/words/P/PU2|PU2]]: Unread sign (syllabogram, unread); 1 occurrence(s).
 

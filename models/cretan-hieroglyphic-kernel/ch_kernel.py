@@ -35,8 +35,8 @@ Cretan Hieroglyphic is evaluated on the exact same ruler as Linear A and Linear 
 
 Subcommands:
   python3 models/cretan-hieroglyphic-kernel/ch_kernel.py manifest
-  python3 models/cretan-hieroglyphic-kernel/ch_kernel.py run [--out runs/ch-kernel-2026-12-03.json]
-  python3 models/cretan-hieroglyphic-kernel/ch_kernel.py check --ledger runs/ch-kernel-2026-12-03.json
+  python3 models/cretan-hieroglyphic-kernel/ch_kernel.py run [--out runs/ch-kernel-ledger.json]
+  python3 models/cretan-hieroglyphic-kernel/ch_kernel.py check --ledger runs/ch-kernel-ledger.json
 
 Policy:
   `merge_into_linear_a: false`, `promotion_allowed: false` (observational verification only).

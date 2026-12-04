@@ -2,7 +2,7 @@
 name: wiki/linear-a/inscriptions/HT/HT
 desc: "Inscriptions from Haghia Triada, series HT."
 created: 2026-10-24T16:17:50Z
-updated: 2026-11-24T16:33:51Z
+updated: 2026-12-07T02:29:41Z
 ---
 
 # wiki/linear-a/inscriptions/HT/HT
@@ -25,7 +25,7 @@ updated: 2026-11-24T16:33:51Z
 
 [[wiki/linear-a/inscriptions/HT/HT/HT106|HT106]]: Tablet, Haghia Triada, LMIB. Translation: complete (CANDIDATE).
 
-[[wiki/linear-a/inscriptions/HT/HT/HT107|HT107]]: Tablet, Haghia Triada, LMIB. Translation: none.
+[[wiki/linear-a/inscriptions/HT/HT/HT107|HT107]]: Tablet, Haghia Triada, LMIB. Translation: complete (SPECULATIVE).
 
 [[wiki/linear-a/inscriptions/HT/HT/HT108|HT108]]: Tablet, Haghia Triada, LMIB. Translation: incomplete (CANDIDATE).
 
@@ -37,7 +37,7 @@ updated: 2026-11-24T16:33:51Z
 
 [[wiki/linear-a/inscriptions/HT/HT/HT110a|HT110a]]: Tablet, Haghia Triada, LMIB. Translation: incomplete (SPECULATIVE).
 
-[[wiki/linear-a/inscriptions/HT/HT/HT110b|HT110b]]: Tablet, Haghia Triada, LMIB. Translation: none.
+[[wiki/linear-a/inscriptions/HT/HT/HT110b|HT110b]]: Tablet, Haghia Triada, LMIB. Translation: complete (SPECULATIVE).
 
 [[wiki/linear-a/inscriptions/HT/HT/HT111a|HT111a]]: Tablet, Haghia Triada, LMIB. Translation: none.
 
@@ -47,13 +47,13 @@ updated: 2026-11-24T16:33:51Z
 
 [[wiki/linear-a/inscriptions/HT/HT/HT112b|HT112b]]: Tablet, Haghia Triada, LMIB. Translation: none.
 
-[[wiki/linear-a/inscriptions/HT/HT/HT113|HT113]]: Tablet, Haghia Triada, LMIB. Translation: none.
+[[wiki/linear-a/inscriptions/HT/HT/HT113|HT113]]: Tablet, Haghia Triada, LMIB. Translation: complete (SPECULATIVE).
 
 [[wiki/linear-a/inscriptions/HT/HT/HT113ter|HT113ter]]: Tablet, Haghia Triada, LMIB. Translation: none.
 
 [[wiki/linear-a/inscriptions/HT/HT/HT114a|HT114a]]: Tablet, Haghia Triada, LMIB. Translation: complete (CANDIDATE).
 
-[[wiki/linear-a/inscriptions/HT/HT/HT114b|HT114b]]: Tablet, Haghia Triada, LMIB. Translation: none.
+[[wiki/linear-a/inscriptions/HT/HT/HT114b|HT114b]]: Tablet, Haghia Triada, LMIB. Translation: complete (SPECULATIVE).
 
 [[wiki/linear-a/inscriptions/HT/HT/HT115a|HT115a]]: Tablet, Haghia Triada, LMIB. Translation: incomplete (SPECULATIVE).
 
@@ -101,9 +101,9 @@ updated: 2026-11-24T16:33:51Z
 
 [[wiki/linear-a/inscriptions/HT/HT/HT127b|HT127b]]: Tablet, Haghia Triada, LMIB. Translation: complete (CANDIDATE).
 
-[[wiki/linear-a/inscriptions/HT/HT/HT128a|HT128a]]: Tablet, Haghia Triada, LMIB. Translation: none.
+[[wiki/linear-a/inscriptions/HT/HT/HT128a|HT128a]]: Tablet, Haghia Triada, LMIB. Translation: complete (SPECULATIVE).
 
-[[wiki/linear-a/inscriptions/HT/HT/HT128b|HT128b]]: Tablet, Haghia Triada, LMIB. Translation: none.
+[[wiki/linear-a/inscriptions/HT/HT/HT128b|HT128b]]: Tablet, Haghia Triada, LMIB. Translation: complete (SPECULATIVE).
 
 [[wiki/linear-a/inscriptions/HT/HT/HT129|HT129]]: Tablet, Haghia Triada, LMIB. Translation: complete (CANDIDATE).
 
@@ -141,7 +141,7 @@ updated: 2026-11-24T16:33:51Z
 
 [[wiki/linear-a/inscriptions/HT/HT/HT144|HT144]]: Tablet, Haghia Triada, LMIB. Translation: none.
 
-[[wiki/linear-a/inscriptions/HT/HT/HT146|HT146]]: Tablet, Haghia Triada, LMIB. Translation: none.
+[[wiki/linear-a/inscriptions/HT/HT/HT146|HT146]]: Tablet, Haghia Triada, LMIB. Translation: complete (SPECULATIVE).
 
 [[wiki/linear-a/inscriptions/HT/HT/HT147|HT147]]: Tablet, Haghia Triada, LMIB. Translation: none.
 
@@ -171,7 +171,7 @@ updated: 2026-11-24T16:33:51Z
 
 [[wiki/linear-a/inscriptions/HT/HT/HT154n|HT154n]]: Tablet, Haghia Triada, LMIB. Translation: none.
 
-[[wiki/linear-a/inscriptions/HT/HT/HT16|HT16]]: Tablet, Haghia Triada, LMIB. Translation: none.
+[[wiki/linear-a/inscriptions/HT/HT/HT16|HT16]]: Tablet, Haghia Triada, LMIB. Translation: complete (SPECULATIVE).
 
 [[wiki/linear-a/inscriptions/HT/HT/HT17|HT17]]: Tablet, Haghia Triada, LMIB. Translation: complete (SPECULATIVE).
 
@@ -185,7 +185,7 @@ updated: 2026-11-24T16:33:51Z
 
 [[wiki/linear-a/inscriptions/HT/HT/HT21|HT21]]: Tablet, Haghia Triada, LMIB. Translation: complete (SPECULATIVE).
 
-[[wiki/linear-a/inscriptions/HT/HT/HT22|HT22]]: Tablet, Haghia Triada, LMIB. Translation: none.
+[[wiki/linear-a/inscriptions/HT/HT/HT22|HT22]]: Tablet, Haghia Triada, LMIB. Translation: complete (SPECULATIVE).
 
 [[wiki/linear-a/inscriptions/HT/HT/HT23a|HT23a]]: Tablet, Haghia Triada, LMIB. Translation: complete (CANDIDATE).
 
@@ -197,11 +197,11 @@ updated: 2026-11-24T16:33:51Z
 
 [[wiki/linear-a/inscriptions/HT/HT/HT25a|HT25a]]: Tablet, Haghia Triada, LMIB. Translation: incomplete (SPECULATIVE).
 
-[[wiki/linear-a/inscriptions/HT/HT/HT25b|HT25b]]: Tablet, Haghia Triada, LMIB. Translation: none.
+[[wiki/linear-a/inscriptions/HT/HT/HT25b|HT25b]]: Tablet, Haghia Triada, LMIB. Translation: complete (SPECULATIVE).
 
 [[wiki/linear-a/inscriptions/HT/HT/HT26a|HT26a]]: Tablet, Haghia Triada, LMIB. Translation: complete (SPECULATIVE).
 
-[[wiki/linear-a/inscriptions/HT/HT/HT26b|HT26b]]: Tablet, Haghia Triada, LMIB. Translation: none.
+[[wiki/linear-a/inscriptions/HT/HT/HT26b|HT26b]]: Tablet, Haghia Triada, LMIB. Translation: complete (SPECULATIVE).
 
 [[wiki/linear-a/inscriptions/HT/HT/HT27a|HT27a]]: Tablet, Haghia Triada, LMIB. Translation: incomplete (CANDIDATE).
 
@@ -233,7 +233,7 @@ updated: 2026-11-24T16:33:51Z
 
 [[wiki/linear-a/inscriptions/HT/HT/HT38|HT38]]: Tablet, Haghia Triada, LMIB. Translation: complete (CANDIDATE).
 
-[[wiki/linear-a/inscriptions/HT/HT/HT39|HT39]]: Tablet, Haghia Triada, LMIB. Translation: none.
+[[wiki/linear-a/inscriptions/HT/HT/HT39|HT39]]: Tablet, Haghia Triada, LMIB. Translation: complete (SPECULATIVE).
 
 [[wiki/linear-a/inscriptions/HT/HT/HT4|HT4]]: Tablet, Haghia Triada, LMIB. Translation: none.
 
@@ -251,9 +251,9 @@ updated: 2026-11-24T16:33:51Z
 
 [[wiki/linear-a/inscriptions/HT/HT/HT44b|HT44b]]: Tablet, Haghia Triada, LMIB. Translation: none.
 
-[[wiki/linear-a/inscriptions/HT/HT/HT45a|HT45a]]: Tablet, Haghia Triada, LMIB. Translation: none.
+[[wiki/linear-a/inscriptions/HT/HT/HT45a|HT45a]]: Tablet, Haghia Triada, LMIB. Translation: complete (CANDIDATE).
 
-[[wiki/linear-a/inscriptions/HT/HT/HT45b|HT45b]]: Tablet, Haghia Triada, LMIB. Translation: none.
+[[wiki/linear-a/inscriptions/HT/HT/HT45b|HT45b]]: Tablet, Haghia Triada, LMIB. Translation: complete (SPECULATIVE).
 
 [[wiki/linear-a/inscriptions/HT/HT/HT46a|HT46a]]: Tablet, Haghia Triada, LMIB. Translation: incomplete (CANDIDATE).
 
@@ -269,7 +269,7 @@ updated: 2026-11-24T16:33:51Z
 
 [[wiki/linear-a/inscriptions/HT/HT/HT5|HT5]]: Tablet, Haghia Triada, LMIB. Translation: none.
 
-[[wiki/linear-a/inscriptions/HT/HT/HT50a|HT50a]]: Tablet, Haghia Triada, LMIB. Translation: none.
+[[wiki/linear-a/inscriptions/HT/HT/HT50a|HT50a]]: Tablet, Haghia Triada, LMIB. Translation: complete (SPECULATIVE).
 
 [[wiki/linear-a/inscriptions/HT/HT/HT50b|HT50b]]: Tablet, Haghia Triada, LMIB. Translation: none.
 
@@ -277,7 +277,7 @@ updated: 2026-11-24T16:33:51Z
 
 [[wiki/linear-a/inscriptions/HT/HT/HT51b|HT51b]]: Tablet, Haghia Triada, LMIB. Translation: incomplete (SPECULATIVE).
 
-[[wiki/linear-a/inscriptions/HT/HT/HT52a|HT52a]]: Tablet, Haghia Triada, LMIB. Translation: none.
+[[wiki/linear-a/inscriptions/HT/HT/HT52a|HT52a]]: Tablet, Haghia Triada, LMIB. Translation: complete (SPECULATIVE).
 
 [[wiki/linear-a/inscriptions/HT/HT/HT52b|HT52b]]: Tablet, Haghia Triada, LMIB. Translation: none.
 
@@ -295,13 +295,13 @@ updated: 2026-11-24T16:33:51Z
 
 [[wiki/linear-a/inscriptions/HT/HT/HT56a|HT56a]]: Tablet, Haghia Triada, LMIB. Translation: none.
 
-[[wiki/linear-a/inscriptions/HT/HT/HT56b|HT56b]]: Tablet, Haghia Triada, LMIB. Translation: none.
+[[wiki/linear-a/inscriptions/HT/HT/HT56b|HT56b]]: Tablet, Haghia Triada, LMIB. Translation: complete (CANDIDATE).
 
 [[wiki/linear-a/inscriptions/HT/HT/HT57a|HT57a]]: Tablet, Haghia Triada, LMIB. Translation: incomplete (CANDIDATE).
 
 [[wiki/linear-a/inscriptions/HT/HT/HT57b|HT57b]]: Tablet, Haghia Triada, LMIB. Translation: none.
 
-[[wiki/linear-a/inscriptions/HT/HT/HT58|HT58]]: Tablet, Haghia Triada, LMIB. Translation: none.
+[[wiki/linear-a/inscriptions/HT/HT/HT58|HT58]]: Tablet, Haghia Triada, LMIB. Translation: complete (SPECULATIVE).
 
 [[wiki/linear-a/inscriptions/HT/HT/HT60|HT60]]: Tablet, Haghia Triada, LMIB. Translation: none.
 

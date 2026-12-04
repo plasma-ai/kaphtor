@@ -8,7 +8,7 @@ form: "I-*47"
 datasets: ["unread_words"]
 attestations: ["ARKH4b"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # I-*47
@@ -25,7 +25,7 @@ updated: 2026-10-24T16:17:50Z
 
 | Document | Site | Support | Translation |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/ARKH/ARKH/ARKH4b\|ARKH4b]] | Arkhanes | Tablet | none; form not in transliteration |
+| [[wiki/linear-a/inscriptions/ARKH/ARKH/ARKH4b\|ARKH4b]] | Arkhanes | Tablet | complete; restored |
 
 ## Unread
 

@@ -12,7 +12,7 @@ reading: "tēri"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-04T02:02:51Z
-updated: 2026-12-04T02:02:51Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # TE*-RI* (025-010)
@@ -29,7 +29,7 @@ updated: 2026-12-04T02:02:51Z
 |---|---|
 | Headword | TE\*-RI\* |
 | CH sequence | `025-010` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_025\|CH_025]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_010\|CH_010]]) |
-| Sign-value basis | 025=te, 010=ri (both SPECULATIVE) |
+| Sign-value basis | 025=te SPECULATIVE; 010=ri SPECULATIVE |
 | Proposed reading | tēri |
 | Meaning | attendant, courtier |
 | Root | tīru (Akkadian) |
@@ -60,7 +60,7 @@ updated: 2026-12-04T02:02:51Z
 
 | Inscription | Site | Object | Material | Face | Sequence |
 |---|---|---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_043\|CHIC_043]] | Knossos | (He) | clay | alpha | `007-010-006-023 \| 025-010 \| 024-050 &gt;?` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_043\|CHIC_043]] | Knossos |  |  | alpha | `007-010-006-023 \| 025-010 \| 024-050 &gt;?` |
 
 ## Notes
 

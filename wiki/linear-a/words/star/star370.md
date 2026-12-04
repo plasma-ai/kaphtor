@@ -8,7 +8,7 @@ form: "*370"
 datasets: ["unread_signs"]
 attestations: ["HT49a", "HTWa1854"]
 created: 2026-11-12T00:26:03Z
-updated: 2026-11-12T00:26:03Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # *370
@@ -38,6 +38,6 @@ updated: 2026-11-12T00:26:03Z
 
 A sign. Status **unread** (nothing on file).
 
-GORILA's countermark, alone on the nodule HT Wa 1854, one of A 365–370 on HT Wa 1849–1854 (Salgarella 2020, 309–12). The corpus also has it on HT 49a .6, \*370 1 between A-RU 1 and \*312 1, which SigLA leaves unread and Salgarella does not list: the transcription draws a dotted sign there, a flag on a staff (GORILA I 93), and the sign index has 370 on HT Wa 1854 alone (V 310).
+GORILA's countermark, alone on the nodule HT Wa 1854 (flag or banner on a staff, stamped by single-use seal CMS II,6 no. 23 'woman standing'), one of A 365–370 on HT Wa 1849–1854 (Salgarella 2020, 309–12). The corpus also lists it on HT 49a .6 (\*370 1 between A-RU 1 and \*312 1), which SigLA leaves unread and Salgarella omits: GORILA I 93 draws a dotted sign there and the sign index records 370 on HT Wa 1854 alone (V 310). No reading.
 
 <!-- END kaphtor:record -->

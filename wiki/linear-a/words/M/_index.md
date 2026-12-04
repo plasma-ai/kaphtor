@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/M
 desc: "Words whose first sign begins with M."
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-04T13:53:41Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # wiki/linear-a/words/M
@@ -63,7 +63,7 @@ updated: 2026-12-04T13:53:41Z
 
 [[wiki/linear-a/words/M/MA_ZU|MA_ZU]]: maṯu: infants or young dependents (personnel category). Lexicon, SPECULATIVE (tier 1).
 
-[[wiki/linear-a/words/M/MA_plus_MA|MA_plus_MA]]: Unread sign (ligature, component read); 1 occurrence(s).
+[[wiki/linear-a/words/M/MA_plus_MA|MA_plus_MA]]: (logogram): wool grade or subtype (doubled MA beside MA+RU 'wool'). Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/M/MA_plus_RU|MA_plus_RU]]: maru: wool (commodity logogram, the ligature of MA and RU). Lexicon, PROBABLE (tier 3).
 

@@ -10,7 +10,7 @@ sign_number: "AB50"
 status: "conventional"
 value: "pu"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-05T23:03:04Z
 ---
 
 # PU
@@ -48,6 +48,7 @@ updated: 2026-10-24T16:17:50Z
 | Word | Reading | Confidence |
 |---|---|---|
 | [[wiki/linear-a/words/A/A_SU_PU_WA\|A-SU-PU-WA]] | ʾasuppūa | SPECULATIVE |
+| [[wiki/linear-a/words/P/PU\|PU]] | puwat (abbr.) | CANDIDATE |
 | [[wiki/linear-a/words/P/PU_DE\|PU-DE]] | buddē | CANDIDATE |
 | [[wiki/linear-a/words/P/PU_KO\|PU-KO]] | pūqū | CANDIDATE |
 | [[wiki/linear-a/words/P/PU_NI_KA\|PU-NI-KA]] | punniga | SPECULATIVE |

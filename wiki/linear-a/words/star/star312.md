@@ -12,7 +12,7 @@ confidence: "CANDIDATE"
 confidence_score: 0.4
 reading: "bitt(u)"
 created: 2026-11-12T00:26:03Z
-updated: 2026-11-12T00:26:03Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # *312
@@ -64,7 +64,7 @@ di Mino; DULAT; HALOT; Nosch and Weilhartner 2026; Melena 2014; Schoep 2002
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/HT/HT/HT49a\|HT49a]] | Haghia Triada | Tablet | incomplete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT123_plus_124b\|HT123+124b]] | Haghia Triada | Tablet | incomplete |
-| [[wiki/linear-a/inscriptions/KH/KH/KH8\|KH8]] | Khania | Tablet | none |
+| [[wiki/linear-a/inscriptions/KH/KH/KH8\|KH8]] | Khania | Tablet | complete |
 | [[wiki/linear-a/inscriptions/ARKH/ARKH/ARKH3a\|ARKH3a]] | Arkhanes | Tablet | complete |
 
 ## In translations
@@ -74,5 +74,6 @@ di Mino; DULAT; HALOT; Nosch and Weilhartner 2026; Melena 2014; Schoep 2002
 | [[wiki/linear-a/inscriptions/ARKH/ARKH/ARKH3a\|ARKH3a]] | bitt(u) | a length of cloth (the sign BI, short for bitt), 2 | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT49a\|HT49a]] | bitt(u) | the daughter (the sign BI, short for bitt), 1 | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT123_plus_124b\|HT123+124b]] | bitt(u) | a length of cloth (the sign BI, short for bitt), 1¾ | CANDIDATE |
+| [[wiki/linear-a/inscriptions/KH/KH/KH8\|KH8]] | bitt(u) | a length of cloth | CANDIDATE |
 
 <!-- END kaphtor:record -->

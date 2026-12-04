@@ -5,10 +5,10 @@ desc: "Unread (edge overlap): personal name; 1 occurrence(s)."
 tags: ["linear-a", "word", "unread"]
 kind: "word"
 form: "QE-TI-RA-DU"
-datasets: ["unread_words"]
+datasets: ["onomasticon", "unread_words"]
 attestations: ["HT58"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # QE-TI-RA-DU
@@ -25,7 +25,29 @@ updated: 2026-10-24T16:17:50Z
 
 | Document | Site | Support | Translation |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT58\|HT58]] | Haghia Triada | Tablet | none |
+| [[wiki/linear-a/inscriptions/HT/HT/HT58\|HT58]] | Haghia Triada | Tablet | complete |
+
+## In translations
+
+| Document | Reading there | Gloss there | Confidence |
+|---|---|---|---|
+| [[wiki/linear-a/inscriptions/HT/HT/HT58\|HT58]] |  | personal name (unread) |  |
+
+## Onomasticon
+
+| Field | Value |
+|---|---|
+| Type | personal name (SPECULATIVE) |
+| Affiliation | unknown (SPECULATIVE) |
+| Evidence | none |
+| Entry | manual |
+| Occurrences | 1 in 1 documents |
+| Sites | Haghia Triada |
+| Supports | Tablet 1 |
+
+### Note
+
+HT 58 .1 QẸ-TI-RA-DU · VIR+\[?\]\[ (QE dotted in both copies; GORILA I 113 also allows KẠ-TI-RA-DU). Heading personal name with no attested Bronze Age compound parallel under either reading. No reading.
 
 ## Unread
 

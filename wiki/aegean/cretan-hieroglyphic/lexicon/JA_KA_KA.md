@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/JA_KA_KA
 title: "JA-KA-KA (038-047-047)"
-desc: "Cretan Hieroglyphic word JA-KA-KA [038-047-047], Tier 0 UNASSIGNED: unassigned Phaistos grain/commodity allocation header governing *153 GRAIN 20∆ *158 SAFFRON 20∆ *154 OLIVE 20∆ *155 FIG 20∆ (pa…."
-tags: ["aegean", "cretan-hieroglyphic", "lexicon", "unassigned"]
+desc: "Cretan Hieroglyphic word JA-KA-KA [038-047-047], Tier 1 SPECULATIVE: he allots, it is allotted (heading a row of four commodities at 20 each)."
+tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
 form: "JA-KA-KA"
-tier: 0
-confidence: "UNASSIGNED"
-confidence_score: 0.0
-reading: null
+tier: 1
+confidence: "SPECULATIVE"
+confidence_score: 0.2
+reading: "yaḥaqq- / *ja-ka-ka"
 attestations: 1
-status: "UNASSIGNED"
+status: "SPECULATIVE"
 created: 2026-12-03T00:51:40Z
-updated: 2026-12-03T00:51:40Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # JA-KA-KA (038-047-047)
@@ -29,28 +29,37 @@ updated: 2026-12-03T00:51:40Z
 |---|---|
 | Headword | JA-KA-KA |
 | CH sequence | `038-047-047` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_038\|CH_038]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_047\|CH_047]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_047\|CH_047]]) |
-| Sign-value basis | Expanded-14 (038=ja CANDIDATE, 047=ka CANDIDATE) |
-| Meaning | unassigned Phaistos grain/commodity allocation header governing \*153 GRAIN 20∆ \*158 SAFFRON 20∆ \*154 OLIVE 20∆ \*155 FIG 20∆ (pairs with Knossos CHIC_043 \[070\]-ka-ka \*153 32) |
-| Tier / Confidence | Tier 0 (UNASSIGNED, score 0.0) |
+| Sign-value basis | 038=ja PROBABLE; 047=ka CANDIDATE |
+| Proposed reading | yaḥaqq- / \*ja-ka-ka |
+| Meaning | he allots, it is allotted (heading a row of four commodities at 20 each) |
+| Root | ḥ-q-q |
+| Proto-Semitic | \*ḥaqaq- 'engrave', 'correct' |
+| Tier / Confidence | Tier 1 (SPECULATIVE, score 0.2) |
 | Semantic field | administrative |
-| Language layer / family | Unassigned / Unassigned |
+| Language layer / family | Semitic / Semitic |
+
+## Cognates & primary sources
+
+| Language | Citation |
+|---|---|
+| Hebrew | ḥōq 'statute, portion' (HALOT 346), a ration of food: ḥōq la-kōhănîm mēʾēt parʿōh (Gen 47:22), leḥem ḥuqqî (Prov 30:8), ḥōq lə-naʿărōtêhā (Prov 31:15) |
+| Ugaritic | ḥq, unexplained (DULAT 362; KTU 6.79:1) |
+| Linear A | A-SA-DA-KA ʾaṣdaqa, q written with KA; SA-RA-RA (HT 30), a root with the same second and third consonant, the sign written twice |
 
 ## Symmetric multi-family rivals
 
 | Family | Assessment |
 |---|---|
-| Luwian | 0 exact matches |
-| Hurrian | 0 exact matches |
-| Egyptian | 0 exact matches |
+| Luwian/Hurrian/Egyptian | No exact matches |
 
 ## Attestations
 
 | Inscription | Site | Object | Material | Face | Sequence |
 |---|---|---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_122\|CHIC_122]] | Phaistos | Tablette (Hi) | clay | r.1 | `038-047-047 \*153 20∆ \*158 20∆ \*154 20∆ \*155 20∆` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_122\|CHIC_122]] | Phaistos |  |  | r.1 | `038-047-047 \*153 20∆ \*158 20∆ \*154 20∆ \*155 20∆` |
 
 ## Notes
 
-Honest negative control (100% Expanded-14 yet 0 lexical hits across Semitic, Linear A, Luwian, Hurrian, and Egyptian). Economically anchored by its cross-palace minimal pair with Knossos CHIC_043 beta (\[070\]-ka-ka \*153 GRAIN 32)—both reduplicated -ka-ka headers govern \*153 GRAIN.
+Opens the first row of the Phaistos tablet CHIC_122, before \*153 and three more commodities at 20 each; the second row, at 25 each, has no heading (CHIC 1996, 182).
 
 <!-- END kaphtor:record -->

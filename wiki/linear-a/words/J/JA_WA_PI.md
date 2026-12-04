@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "Yawpiʿ"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # JA-WA-PI
@@ -59,7 +59,13 @@ di Mino; Huffmon 1965; Gelb 1980; Kinlaw 1967
 
 | Document | Site | Support | Translation |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/PE/PEZb/PEZb7\|PEZb7]] | Petras | Clay vessel | none |
+| [[wiki/linear-a/inscriptions/PE/PEZb/PEZb7\|PEZb7]] | Petras | Clay vessel | complete |
+
+## In translations
+
+| Document | Reading there | Gloss there | Confidence |
+|---|---|---|---|
+| [[wiki/linear-a/inscriptions/PE/PEZb/PEZb7\|PEZb7]] | Yawpiʿ | Yawpiʿ 'He has shone forth' (personal name) | SPECULATIVE |
 
 ## Onomasticon
 

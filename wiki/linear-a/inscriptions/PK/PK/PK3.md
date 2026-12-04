@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-a/inscriptions/PK/PK/PK3
 title: "PK3"
-desc: "4-sided bar, Palaikastro, MM III–LM I. Translation: none."
-tags: ["linear-a", "inscription", "translation-none", "4-sided-bar"]
+desc: "4-sided bar, Palaikastro, MM III–LM I. Translation: complete (SPECULATIVE)."
+tags: ["linear-a", "inscription", "translation-complete", "4-sided-bar"]
 kind: "inscription"
 id: "PK3"
 site: "Palaikastro"
 support: "4-sided bar"
 period: "MM III–LM I"
-translation: "none"
+translation: "complete"
 words: ["DA-RE", "KU", "TI"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # PK3
@@ -58,6 +58,29 @@ Unicode (Linear A block):
 𐝫𐙂𐄉
 𐝫𐄉
 ```
+
+## Translation
+
+**SPECULATIVE**, complete.
+
+> \[…\]-QE 3; JA 20; 31; estate (DA-RE) 72; figs (TI) 2; miscellaneous (KU) 3; 3.
+
+| Word | Reading | Gloss | Confidence | Lexicon |
+|---|---|---|---|---|
+| \]-QE |  | broken word |  |  |
+| [[wiki/linear-a/words/J/JA\|JA]] |  | unidentified |  |  |
+| [[wiki/linear-a/words/D/DA_RE\|DA-RE]] | dār | estate, household (administrative unit) | CANDIDATE | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/T/TI\|TI]] | tiʾin | figs (abbreviation of tiʾin) | CANDIDATE | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/K/KU\|KU]] | kull | all, totality; miscellaneous/general allocation | CANDIDATE | CANDIDATE (lexicon) |
+
+### Notes
+
+Four-sided clay bar from Palaikastro (MM III–LM I; GORILA III 106–107) whose script attribution (Cretan Hieroglyphic vs. Linear A) is debated; the four-sided bar format is characteristic of Cretan Hieroglyphic accounting. Under a Linear A reading, DA-RE 72, TI 2, and KU 3 match standard administrative terms, while \]-QE 3 is broken at the left and JA 20 remains unread.
+
+### Source
+
+- di Mino: DA-RE, TI, KU
+- GORILA: PK3
 
 ## Lexicon words citing this document
 

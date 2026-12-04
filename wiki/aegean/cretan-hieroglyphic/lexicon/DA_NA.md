@@ -12,7 +12,7 @@ reading: "dann-"
 attestations: 2
 status: "SPECULATIVE"
 created: 2026-12-04T02:02:51Z
-updated: 2026-12-04T02:02:51Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # DA*-NA* (043-070)
@@ -29,7 +29,7 @@ updated: 2026-12-04T02:02:51Z
 |---|---|
 | Headword | DA\*-NA\* |
 | CH sequence | `043-070` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_043\|CH_043]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_070\|CH_070]]) |
-| Sign-value basis | 043=da, 070=na SPECULATIVE |
+| Sign-value basis | 043=da SPECULATIVE; 070=na SPECULATIVE |
 | Proposed reading | dann- |
 | Meaning | vat, storage jar |
 | Root | d-n-n |
@@ -58,11 +58,11 @@ updated: 2026-12-04T02:02:51Z
 
 | Inscription | Site | Object | Material | Face | Sequence |
 |---|---|---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_039\|CHIC_039]] | Knossos | Médaillon (He) | clay | a | `X 056-023 X 043-070 X 020-077` |
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_042\|CHIC_042]] | Knossos | (He) | clay | alpha | `X 037-011-029 X 043-070 100` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_039\|CHIC_039]] | Knossos |  |  | a | `X 056-023 X 043-070 X 020-077` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_042\|CHIC_042]] | Knossos |  |  | alpha | `X 037-011-029 X 043-070 100` |
 
 ## Notes
 
-CHIC_042 alpha: X 037-011-029 X da-na 100, the 100 lightly incised (CHIC apparatus); CHIC_039 a: X du-ri\* X da-na X pi\*-ru, with no number. Weak points: two signs, both SPECULATIVE; 070 = na fails the distributional tests. Rival: Ug. dn (I) 'judgment, case' (DULAT 273). Two documents, one site.
+CHIC_042 alpha: X 037-011-029 X da-na 100, the 100 lightly incised (CHIC apparatus); CHIC_039 a: X du-ri\* X da-na X pi\*-ru, with no number. Weak points: two signs, both SPECULATIVE; 070 = na fails the distributional tests.
 
 <!-- END kaphtor:record -->

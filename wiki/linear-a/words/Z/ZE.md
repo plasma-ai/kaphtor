@@ -12,7 +12,7 @@ confidence_score: 0.4
 reading: "zēru"
 attestations: ["HT16", "HTWa1282", "HTWa1283", "HTWa1284", "HTWa1285", "HTWa1286", "HTWa1287", "HTWa1288", "HTWa1289", "HTWa1290", "HTWa1291", "HTWa1292", "HTWa1293", "HTWa1294", "HTWa1295", "HTWa1296", "HTWa1297", "HTWa1298", "HTWa1299", "HTWa1300", "HTWa1301", "HTWa1302", "HTWa1303", "HTWa1304", "HTWa1305", "HTWa1306", "HTWa1307", "HTWa1308", "HTWa1309", "HTWa1310", "HTWa1311", "HTWa1312", "HTWa1313", "HTWa1314", "HTWa1315", "HTWa1316", "HTWa1317", "HTWa1318", "HTWa1319", "HTWa1320", "HTWa1321", "KHWa1005", "KHWa1006", "KHWa1007", "KHWa1008", "KHWa1009", "KHWa1010"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # ZE
@@ -63,7 +63,7 @@ di Mino; CAD Z; HALOT; DULAT; Krahmalkov 2000; Gelb 1980
 
 | Document | Site | Support | Translation |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT16\|HT16]] | Haghia Triada | Tablet | none |
+| [[wiki/linear-a/inscriptions/HT/HT/HT16\|HT16]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HTWa/HTWa1282\|HTWa1282]] | Haghia Triada | Nodule | none |
 | [[wiki/linear-a/inscriptions/HT/HTWa/HTWa1283\|HTWa1283]] | Haghia Triada | Nodule | none |
 | [[wiki/linear-a/inscriptions/HT/HTWa/HTWa1284\|HTWa1284]] | Haghia Triada | Nodule | none |
@@ -110,5 +110,11 @@ di Mino; CAD Z; HALOT; DULAT; Krahmalkov 2000; Gelb 1980
 | [[wiki/linear-a/inscriptions/KH/KHWa/KHWa1008\|KHWa1008]] | Khania | Nodule | none |
 | [[wiki/linear-a/inscriptions/KH/KHWa/KHWa1009\|KHWa1009]] | Khania | Nodule | none |
 | [[wiki/linear-a/inscriptions/KH/KHWa/KHWa1010\|KHWa1010]] | Khania | Nodule | none |
+
+## In translations
+
+| Document | Reading there | Gloss there | Confidence |
+|---|---|---|---|
+| [[wiki/linear-a/inscriptions/HT/HT/HT16\|HT16]] | zēru | seed-grain (planting-stock category marker) | CANDIDATE |
 
 <!-- END kaphtor:record -->

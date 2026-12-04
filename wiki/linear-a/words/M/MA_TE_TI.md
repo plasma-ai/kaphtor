@@ -5,10 +5,10 @@ desc: "Unread (role only): personal name; 1 occurrence(s)."
 tags: ["linear-a", "word", "unread"]
 kind: "word"
 form: "MA-TE-TI"
-datasets: ["unread_words"]
+datasets: ["onomasticon", "unread_words"]
 attestations: ["PK1"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # MA-TE-TI
@@ -32,6 +32,22 @@ updated: 2026-10-24T16:17:50Z
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/PK/PK/PK1\|PK1]] |  | personal name (unread), 1 |  |
+
+## Onomasticon
+
+| Field | Value |
+|---|---|
+| Type | personal name (SPECULATIVE) |
+| Affiliation | unknown (SPECULATIVE) |
+| Evidence | none |
+| Entry | manual |
+| Occurrences | 1 in 1 documents |
+| Sites | Palaikastro |
+| Supports | Tablet 1 |
+
+### Note
+
+PK 1 .8 MẠ-TẸ-TI 1 (MA and TE dotted in both copies; GORILA I 281 allows MA-DA-TI), an entry in a personal-name roster counted 1 each. No attested Bronze Age parallel under either variant (not to be conflated with MA-TI-TI across e~i). No reading.
 
 ## Unread
 

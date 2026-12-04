@@ -12,7 +12,7 @@ confidence_score: 0.7
 reading: null
 attestations: ["HT12", "HT14", "HT28a", "HT50a", "HT100", "ZA18a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # OLE
@@ -62,9 +62,9 @@ di Mino
 | [[wiki/linear-a/inscriptions/HT/HT/HT12\|HT12]] | Haghia Triada | Tablet | incomplete; form not in transliteration |
 | [[wiki/linear-a/inscriptions/HT/HT/HT14\|HT14]] | Haghia Triada | Tablet | complete; form not in transliteration |
 | [[wiki/linear-a/inscriptions/HT/HT/HT28a\|HT28a]] | Haghia Triada | Tablet | complete; form not in transliteration |
-| [[wiki/linear-a/inscriptions/HT/HT/HT50a\|HT50a]] | Haghia Triada | Tablet | none; form not in transliteration |
+| [[wiki/linear-a/inscriptions/HT/HT/HT50a\|HT50a]] | Haghia Triada | Tablet | complete; form not in transliteration |
 | [[wiki/linear-a/inscriptions/HT/HT/HT100\|HT100]] | Haghia Triada | Tablet | complete; form not in transliteration |
-| [[wiki/linear-a/inscriptions/ZA/ZA/ZA18a\|ZA18a]] | Zakros | Tablet | none; form not in transliteration |
+| [[wiki/linear-a/inscriptions/ZA/ZA/ZA18a\|ZA18a]] | Zakros | Tablet | complete; form not in transliteration |
 
 ## In translations
 
@@ -78,5 +78,6 @@ di Mino
 | [[wiki/linear-a/inscriptions/HT/HT/HT121\|HT121]] | šamnu | oil, olive oil | PROBABLE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT129\|HT129]] | šamnu | oil (logogram, damaged/incomplete) | PROBABLE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT131a\|HT131a]] | šamnu | oil, olive oil |  |
+| [[wiki/linear-a/inscriptions/TY/TY/TY3a\|TY3a]] |  | oil, olive oil (šamnu) | PROBABLE |
 
 <!-- END kaphtor:record -->

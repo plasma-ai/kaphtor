@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "damʿu"
 created: 2026-11-12T00:26:03Z
-updated: 2026-11-12T00:26:03Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # DA
@@ -70,5 +70,6 @@ di Mino; GORILA I; Salgarella 2020; HALOT; Jastrow 1903
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/GO/GO/GO2r\|GO2r]] | damʿu | the sanctuary's share (short form of DA-ME) | SPECULATIVE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT3\|HT3]] | damʿu | the sanctuary's share (short form of DA-ME) | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/HT/HTZf/HTZf168\|HTZf168]] | damʿu | the sanctuary's share (short form of DA-ME) | SPECULATIVE |
 
 <!-- END kaphtor:record -->

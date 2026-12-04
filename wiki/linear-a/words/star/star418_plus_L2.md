@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "(logogram)"
 created: 2026-11-12T00:26:03Z
-updated: 2026-11-12T00:26:03Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # *418+L2
@@ -50,7 +50,7 @@ di Mino; Salgarella 2020; Schoep 2002; CAD Q
 | Document | Site | Support | Translation |
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/KN/KNZg/KNZg57a\|KNZg57a]] | Knossos | ivory object | incomplete |
-| [[wiki/linear-a/inscriptions/PH/PH/PH8a\|PH8a]] | Phaistos | Tablet | none |
+| [[wiki/linear-a/inscriptions/PH/PH/PH8a\|PH8a]] | Phaistos | Tablet | complete |
 | [[wiki/linear-a/inscriptions/PK/PKZa/PKZa28\|PKZa28]] | Palaikastro | Stone vessel | incomplete |
 
 ## In translations
@@ -58,6 +58,7 @@ di Mino; Salgarella 2020; Schoep 2002; CAD Q
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/KN/KNZg/KNZg57a\|KNZg57a]] | \*418+L2 | vessel ideogram + 1/20 fraction | CANDIDATE |
+| [[wiki/linear-a/inscriptions/PH/PH/PH8a\|PH8a]] |  | animal-head rhyton with the measure sign L2 (¹⁄₂₀) beneath (vessel logogram) | SPECULATIVE |
 | [[wiki/linear-a/inscriptions/PK/PKZa/PKZa28\|PKZa28]] | — | vessel ideogram + 1/20 fraction | CONFIRMED |
 
 <!-- END kaphtor:record -->

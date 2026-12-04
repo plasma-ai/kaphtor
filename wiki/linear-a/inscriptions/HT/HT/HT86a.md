@@ -9,9 +9,9 @@ site: "Haghia Triada"
 support: "Tablet"
 period: "LMIB"
 translation: "complete"
-words: ["A-DU", "A-KA-RU", "DA-ME", "DI-DE-RU", "GRA", "KU-NI-SU", "MI-NU-TE", "QA-RA₂-WA", "SA-RU"]
+words: ["A-DU", "A-KA-RU", "DA-ME", "DI-DE-RU", "GRA", "GRA+B", "GRA+K+L", "KU-NI-SU", "MI-NU-TE", "QA-RA₂-WA", "SA-RU"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # HT86a
@@ -93,7 +93,7 @@ Context: Two-section Haghia Triada allocation ledger, Casa Room 7. The preserved
 
 ## Lexicon words citing this document
 
-[[wiki/linear-a/words/A/A_DU|A-DU]], [[wiki/linear-a/words/A/A_KA_RU|A-KA-RU]], [[wiki/linear-a/words/D/DA_ME|DA-ME]], [[wiki/linear-a/words/D/DI_DE_RU|DI-DE-RU]], [[wiki/linear-a/words/G/GRA|GRA]], [[wiki/linear-a/words/K/KU_NI_SU|KU-NI-SU]], [[wiki/linear-a/words/M/MI_NU_TE|MI-NU-TE]], [[wiki/linear-a/words/Q/QA_RA2_WA|QA-RA₂-WA]], [[wiki/linear-a/words/S/SA_RU|SA-RU]].
+[[wiki/linear-a/words/A/A_DU|A-DU]], [[wiki/linear-a/words/A/A_KA_RU|A-KA-RU]], [[wiki/linear-a/words/D/DA_ME|DA-ME]], [[wiki/linear-a/words/D/DI_DE_RU|DI-DE-RU]], [[wiki/linear-a/words/G/GRA|GRA]], [[wiki/linear-a/words/G/GRA_plus_B|GRA+B]], [[wiki/linear-a/words/G/GRA_plus_K_plus_L|GRA+K+L]], [[wiki/linear-a/words/K/KU_NI_SU|KU-NI-SU]], [[wiki/linear-a/words/M/MI_NU_TE|MI-NU-TE]], [[wiki/linear-a/words/Q/QA_RA2_WA|QA-RA₂-WA]], [[wiki/linear-a/words/S/SA_RU|SA-RU]].
 
 ## Edition differences
 

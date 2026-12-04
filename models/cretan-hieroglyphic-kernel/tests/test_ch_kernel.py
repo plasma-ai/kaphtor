@@ -14,8 +14,8 @@ if str(SUITE_DIR) not in sys.path:
 
 import ch_kernel
 
-LEDGER_PATH = SUITE_DIR / "runs" / "ch-kernel-2026-12-03.json"
-FULL_ANE_LEDGER_PATH = SUITE_DIR / "runs" / "ch-kernel-full-ane-2026-12-03.json"
+LEDGER_PATH = SUITE_DIR / "runs" / "ch-kernel-ledger.json"
+FULL_ANE_LEDGER_PATH = SUITE_DIR / "runs" / "ch-kernel-full-ane-ledger.json"
 
 
 def test_parse_ch_words_filters_damaged_and_logograms() -> None:
@@ -53,30 +53,30 @@ def test_extract_raw_ch_affix_pairs_containment_and_alternation() -> None:
 def test_load_ch_split_counts_and_emblem_exclusion() -> None:
     """Shipped CH corpus splits into exact audited counts with emblems and Archanes/Arkalochori excluded."""
     exp14, exp24, ch_all, ch_clay, ch_chic, ch_post = ch_kernel.load_ch_split()
-    assert len(exp14) == 13
-    assert len(exp24) == 23
+    assert len(exp14) == 16
+    assert len(exp24) == 24
     assert set(exp14).issubset(set(exp24))
-    assert len(ch_all) == 281
+    assert len(ch_all) == 289
     assert len(ch_clay) == 171
     assert len(ch_chic) == 266
-    assert len(ch_post) == 19
+    assert len(ch_post) == 32
     emblems = {("044", "049"), ("044", "005"), ("046", "044")}
     assert emblems.isdisjoint(set(ch_all))
 
 
 def test_raw_ch_polarity_matches_audited_counts() -> None:
-    """Zero-phonetics View A yields exact 27 transitions (10 pre, 17 suf) and deterministic tie-breaking."""
+    """Zero-phonetics View A yields exact 32 transitions (12 pre, 20 suf) and deterministic tie-breaking."""
     _, _, ch_all, ch_clay, _, _ = ch_kernel.load_ch_split()
     raw_all = ch_kernel.extract_raw_ch_affix_pairs(ch_all)
     raw_clay = ch_kernel.extract_raw_ch_affix_pairs(ch_clay)
-    assert raw_all["n_transitions"] == 27
-    assert raw_all["n_pre"] == 10
-    assert raw_all["n_suf"] == 17
-    assert raw_all["pre_rate"] == 0.3704
+    assert raw_all["n_transitions"] == 32
+    assert raw_all["n_pre"] == 12
+    assert raw_all["n_suf"] == 20
+    assert raw_all["pre_rate"] == 0.375
     assert raw_all["top_prefix_signs"][0] == ("042", 2)
     assert raw_all["top_suffix_signs"][0] == ("031", 5)
-    assert raw_clay["n_transitions"] == 11
-    assert raw_clay["pre_rate"] == 0.4545
+    assert raw_clay["n_transitions"] == 12
+    assert raw_clay["pre_rate"] == 0.5
 
 
 def test_manifest_policy_guards_and_ledger_check() -> None:
@@ -129,5 +129,5 @@ def test_projected_affix_scoring_is_seed_deterministic() -> None:
     res2 = ch_kernel.score_projected_affix_feats(raw_all, exp14, syl_to_key, models, n_perm=200, seed=12345)
     assert json.dumps(res1, sort_keys=True) == json.dumps(res2, sort_keys=True)
     assert res1["winner_joint_cv"] == "semitic"
-    assert res1["mapped_pre_affix_tokens"] == "3/10"
-    assert res1["mapped_suf_affix_tokens"] == "6/18"
+    assert res1["mapped_pre_affix_tokens"] == "3/12"
+    assert res1["mapped_suf_affix_tokens"] == "7/21"

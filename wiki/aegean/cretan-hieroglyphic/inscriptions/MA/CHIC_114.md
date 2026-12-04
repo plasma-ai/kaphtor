@@ -9,7 +9,7 @@ site: "Malia"
 period: "MM III"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-05T20:16:48Z
 ---
 
 # CHIC_114 — Four-sided bar #114
@@ -57,6 +57,6 @@ c Peut-être \]057-023\[ (cf. face suivante), mais peut-être × entre les deux 
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

@@ -1,7 +1,7 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/I_JA_TE
 title: "I*-JA-TE* (011-038-029)"
-desc: "Cretan Hieroglyphic word I*-JA-TE* [011-038-029], Tier 1 SPECULATIVE: exact match to Linear A PH Zb 4 I-JA-TE ('island' genitive in Linear A lexicon, or Sem. ḥyt 'life'; Malia CHIC_072)."
+desc: "Cretan Hieroglyphic word I*-JA-TE* [011-038-029], Tier 1 SPECULATIVE: matches Linear A I-JA-TE (PH Zb 4)."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
 form: "I*-JA-TE*"
@@ -12,7 +12,7 @@ reading: "ʾiyyate / *ḥyt"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-03T00:51:40Z
-updated: 2026-12-03T00:51:40Z
+updated: 2026-12-07T03:27:58Z
 ---
 
 # I*-JA-TE* (011-038-029)
@@ -29,9 +29,9 @@ updated: 2026-12-03T00:51:40Z
 |---|---|
 | Headword | I\*-JA-TE\* |
 | CH sequence | `011-038-029` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_011\|CH_011]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_038\|CH_038]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_029\|CH_029]]) |
-| Sign-value basis | Exp24 (011=i SPECULATIVE, 038=ja CANDIDATE, 029=te SPECULATIVE) |
+| Sign-value basis | 011=i SPECULATIVE; 038=ja PROBABLE; 029=te SPECULATIVE |
 | Proposed reading | ʾiyyate / \*ḥyt |
-| Meaning | exact match to Linear A PH Zb 4 I-JA-TE ('island' genitive in Linear A lexicon, or Sem. ḥyt 'life'; Malia CHIC_072) |
+| Meaning | matches Linear A I-JA-TE (PH Zb 4) |
 | Root | ʾ-y / ḥ-y |
 | Proto-Semitic | \*ʾVy- (ID K0604) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
@@ -49,9 +49,7 @@ updated: 2026-12-03T00:51:40Z
 
 | Family | Assessment |
 |---|---|
-| Luwian | 0 exact matches |
-| Hurrian | 0 exact matches |
-| Egyptian | 0 exact matches |
+| Luwian/Hurrian/Egyptian | No exact matches |
 
 ## Linear A parallels
 
@@ -61,10 +59,10 @@ updated: 2026-12-03T00:51:40Z
 
 | Inscription | Site | Object | Material | Face | Sequence |
 |---|---|---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_072\|CHIC_072]] | Malia | Medaillon (He) | clay | alpha | `011-038-029 &gt;&lt;` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_072\|CHIC_072]] | Malia |  |  | alpha | `011-038-029 &gt;&lt;` |
 
 ## Notes
 
-Exact 3-syllable Linear A match (PH Zb 4 I-JA-TE) unlocked by blind Ventris C-grid discovery CH_029=te (4/4 t-row p_C_grid=0.0475, matching graphic AB 04 = te) + cross-media lock CH_011=i (p_MC=0.0080). 0 Luwian, 0 Hurrian, 0 Egyptian rivals.
+Malia document CHIC_072 (011-038-029): exact three-syllable match to Linear A PH Zb 4 I-JA-TE (read as 'island' or Semitic ḥyt 'life' in the Linear A lexicon). One attestation.
 
 <!-- END kaphtor:record -->

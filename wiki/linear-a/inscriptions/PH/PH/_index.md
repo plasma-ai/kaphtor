@@ -2,7 +2,7 @@
 name: wiki/linear-a/inscriptions/PH/PH
 desc: "Inscriptions from Phaistos, series PH."
 created: 2026-10-24T16:17:50Z
-updated: 2026-11-22T02:43:24Z
+updated: 2026-12-07T02:29:41Z
 ---
 
 # wiki/linear-a/inscriptions/PH/PH
@@ -47,7 +47,7 @@ updated: 2026-11-22T02:43:24Z
 
 [[wiki/linear-a/inscriptions/PH/PH/PH19|PH19]]: Tablet, Phaistos, MMIIB. Translation: none.
 
-[[wiki/linear-a/inscriptions/PH/PH/PH1a|PH1a]]: Tablet, Phaistos, MMIIIB. Translation: none.
+[[wiki/linear-a/inscriptions/PH/PH/PH1a|PH1a]]: Tablet, Phaistos, MMIIIB. Translation: complete (SPECULATIVE).
 
 [[wiki/linear-a/inscriptions/PH/PH/PH1b|PH1b]]: Tablet, Phaistos, MMIIIB. Translation: none.
 
@@ -67,7 +67,7 @@ updated: 2026-11-22T02:43:24Z
 
 [[wiki/linear-a/inscriptions/PH/PH/PH28a|PH28a]]: Tablet, Phaistos, MMIIB. Translation: incomplete.
 
-[[wiki/linear-a/inscriptions/PH/PH/PH28b|PH28b]]: Tablet, Phaistos, MMIIB. GORILA I 315: on .3, after ]6 with the numeral dotted, the last sign stands in double brackets, each dotted; the editors' note: 'graffito peut-être inscrit lorsque l'argile était sèche?'. The label *811 is the record's.. Translation: none.
+[[wiki/linear-a/inscriptions/PH/PH/PH28b|PH28b]]: Tablet, Phaistos, MMIIB. GORILA I 315: on .3, after ]6 with the numeral dotted, the last sign stands in double brackets, each dotted; the editors' note: 'graffito peut-être inscrit lorsque l'argile était sèche?'. The label *811 is the record's.. Translation: complete (SPECULATIVE).
 
 [[wiki/linear-a/inscriptions/PH/PH/PH29a|PH29a]]: Tablet, Phaistos. Translation: none.
 
@@ -87,7 +87,7 @@ updated: 2026-11-22T02:43:24Z
 
 [[wiki/linear-a/inscriptions/PH/PH/PH7b|PH7b]]: Tablet, Phaistos, MMIIB. Translation: none.
 
-[[wiki/linear-a/inscriptions/PH/PH/PH8a|PH8a]]: Tablet, Phaistos, MMIIB. Translation: none.
+[[wiki/linear-a/inscriptions/PH/PH/PH8a|PH8a]]: Tablet, Phaistos, MMIIB. Translation: complete (SPECULATIVE).
 
 [[wiki/linear-a/inscriptions/PH/PH/PH8b|PH8b]]: Tablet, Phaistos, MMIIB. Translation: none.
 

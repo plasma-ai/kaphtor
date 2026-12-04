@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-a/inscriptions/ARKH/ARKH/ARKH4b
 title: "ARKH4b"
-desc: "Tablet, Arkhanes, LMI. Translation: none."
-tags: ["linear-a", "inscription", "translation-none", "tablet"]
+desc: "Tablet, Arkhanes, LMI. Translation: complete (SPECULATIVE)."
+tags: ["linear-a", "inscription", "translation-complete", "tablet"]
 kind: "inscription"
 id: "ARKH4b"
 site: "Arkhanes"
 support: "Tablet"
 period: "LMI"
-translation: "none"
+translation: "complete"
 words: ["A-KI-RO", "RE", "U"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # ARKH4b
@@ -63,6 +63,30 @@ Unicode (Linear A block):
 𐘍𐘤𐙀𐝫𐝫𐄉
 𐝫
 ```
+
+## Translation
+
+**SPECULATIVE**, complete.
+
+> \[…\] for (RE) 10; and (u); \[…\]DE-MI 10; I-\*47\[…\] 9; ʾAkiru 3; ZA-SI-ZU\[…\] \[…\]3 \[…\].
+
+| Word | Reading | Gloss | Confidence | Lexicon |
+|---|---|---|---|---|
+| [[wiki/linear-a/words/R/RE\|RE]] | le- | to, for, as (preposition) | CONFIRMED | CONFIRMED (lexicon) |
+| [[wiki/linear-a/words/U/U\|U]] | u | and (conjunction) | CANDIDATE | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/D/DE_MI\|DE-MI]] |  | personal name (unread) |  | unread |
+| I-\*47\[ |  | broken word |  |  |
+| [[wiki/linear-a/words/A/A_KI_RO\|A-KI-RO]] | ʾAkiru | ʾAkiru (personal name; Amorite ʾAkir-, cf. ʾikkār 'plowman') | SPECULATIVE | SPECULATIVE (lexicon) |
+| ZA-SI-ZU\[ |  | broken word |  |  |
+
+### Notes
+
+Verso of ARKH4, broken at top, bottom, and margins (GORILA III 14–15). RE 10 stands immediately below the upper break and may be the preserved ending of a truncated word rather than standalone le-. \]DE-MI is broken at the left and remains unread; I-\*47\[ and ZA-SI-ZU\[ break off at the right, and the final \]3 is incomplete. A-KI-RO (ʾAkiru) is the sole intact multi-syllabic name on the face.
+
+### Source
+
+- di Mino: RE, U, A-KI-RO
+- GORILA: ARKH4b
 
 ## Lexicon words citing this document
 

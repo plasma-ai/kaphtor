@@ -9,7 +9,7 @@ site: "other"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-05T20:16:48Z
 ---
 
 # ZO_Hi_001 — ZO Hi 01 (?)
@@ -40,6 +40,6 @@ updated: 2026-11-30T18:47:11Z
 
 ## Source
 
-Goal 28 post-CHIC expansion; staged sources under artifacts/ch-g27c and sources/petras-archive-modia9
+Petrakos 2020, 56-57; Sapouna-Sakellaraki 2020, 320-323, Fig. 17, Pls. 21-22
 
 <!-- END kaphtor:record -->

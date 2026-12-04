@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-a/inscriptions/ZA/ZA/ZA18a
 title: "ZA18a"
-desc: "Tablet, Zakros, LMIB. Translation: none."
-tags: ["linear-a", "inscription", "translation-none", "tablet"]
+desc: "Tablet, Zakros, LMIB. Translation: complete (SPECULATIVE)."
+tags: ["linear-a", "inscription", "translation-complete", "tablet"]
 kind: "inscription"
 id: "ZA18a"
 site: "Zakros"
 support: "Tablet"
 period: "LMIB"
-translation: "none"
+translation: "complete"
 words: ["GRA+PA", "OLE", "OLE+KI", "OLIV"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # ZA18a
@@ -57,6 +57,30 @@ Unicode (Linear A block):
 𐙋𐝃
 𐝫
 ```
+
+## Translation
+
+**SPECULATIVE**, complete.
+
+> DA-RE-KU\[…\] · KU-\*321 · parīsu-measure grain (GRA+PA) 2 (double mina); grain 2 (double mina); standard-grade oil (OLE+KI) \[…\]; olives ¼ \[…\].
+
+| Word | Reading | Gloss | Confidence | Lexicon |
+|---|---|---|---|---|
+| [[wiki/linear-a/words/D/DA_RE_KU_broken_end\|DA-RE-KU&#91;]] |  | broken word |  | unread |
+| [[wiki/linear-a/words/K/KU_star321\|KU-\*321]] |  | unread |  | unread |
+| [[wiki/linear-a/words/G/GRA_plus_PA\|GRA+PA]] | parīsu | parīsu grain measure (half-gur) | CANDIDATE | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/G/GRA\|GRA]] |  | grain, cereal (dagān) | PROBABLE | PROBABLE (lexicon) |
+| [[wiki/linear-a/words/O/OLE_plus_KI\|OLE+KI]] | kīnu | genuine, standard-grade oil | CANDIDATE | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/O/OLIV\|OLIV]] |  | olive (zayt) | PROBABLE | PROBABLE (lexicon) |
+
+### Notes
+
+Zakros agricultural ledger by ZA Scribe 1 (GORILA III 190–191). Line .1 opens with broken DA-RE-KU\[ (with traces before the divider) followed by intact KU-\*321 between two dividers; the hoop-sistrum sign \*321 occurs exclusively in word-final position (five attestations) and remains unread. Both grain entries (GRA+PA 2 and GRA 2) carry the double-mina (ZZ) weight notation. The numeral after OLE+KI is lost, and the tablet breaks below OLIV ¼.
+
+### Source
+
+- di Mino: GRA+PA, GRA, OLE+KI, OLIV
+- GORILA: ZA18a
 
 ## Lexicon words citing this document
 

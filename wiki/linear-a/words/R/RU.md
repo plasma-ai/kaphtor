@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.25
 reading: "lurmû"
 created: 2026-11-12T00:26:03Z
-updated: 2026-11-12T00:26:03Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # RU
@@ -63,13 +63,16 @@ di Mino; CAD L; DULAT; HALOT
 
 | Document | Site | Support | Translation |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/ZA/ZA/ZA12a\|ZA12a]] | Zakros | Tablet | none |
-| [[wiki/linear-a/inscriptions/ZA/ZA/ZA12b\|ZA12b]] | Zakros | Tablet | none |
+| [[wiki/linear-a/inscriptions/ZA/ZA/ZA12a\|ZA12a]] | Zakros | Tablet | complete |
+| [[wiki/linear-a/inscriptions/ZA/ZA/ZA12b\|ZA12b]] | Zakros | Tablet | complete |
 
 ## In translations
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/HT/HT/HT3\|HT3]] |  | unread |  |
+| [[wiki/linear-a/inscriptions/MA/MA/MA10a\|MA10a]] | lurmû | pomegranates: the pomegranate word written by its first sign | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/ZA/ZA/ZA12a\|ZA12a]] | lurmû | pomegranates: the pomegranate word written by its first sign | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/ZA/ZA/ZA12b\|ZA12b]] | lurmû | pomegranates: the pomegranate word written by its first sign | SPECULATIVE |
 
 <!-- END kaphtor:record -->

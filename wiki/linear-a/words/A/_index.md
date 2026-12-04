@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/A
 desc: "Words whose first sign begins with A."
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-02T13:37:57Z
+updated: 2026-12-05T23:03:04Z
 ---
 
 # wiki/linear-a/words/A
@@ -10,8 +10,6 @@ updated: 2026-12-02T13:37:57Z
 [[wiki/linear-a/words/_index|..]]
 
 [[wiki/linear-a/words/A/A|A]]: Unread sign (syllabogram, unread); 7 occurrence(s).
-
-[[wiki/linear-a/words/A/AU|AU]]: Unread sign (syllabogram, value on file); 2 occurrence(s).
 
 [[wiki/linear-a/words/A/AU_RE_TE|AU_RE_TE]]: ʾawrēt: luminous one (feminine). Lexicon, CANDIDATE (tier 2).
 

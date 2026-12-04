@@ -8,7 +8,7 @@ form: "WA-O-MI"
 datasets: ["onomasticon", "unread_words"]
 attestations: ["HTWc3006"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # WA-O-MI
@@ -47,7 +47,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-HT Wc 3006 a WA-O-MI, RA-\*314-RA on side b (GORILA II 73). No reading.
+HT Wc 3006 side a WA-O-MI, paired with RA-\*314-RA on side b (GORILA II 73; undotted). Two-consonant skeleton with no Bronze Age name parallel. No reading.
 
 ## Unread
 

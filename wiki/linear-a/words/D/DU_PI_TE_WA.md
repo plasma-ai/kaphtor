@@ -8,7 +8,7 @@ form: "DU-PI-TE-WA"
 datasets: ["unread_words"]
 attestations: ["MA10b"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # DU-PI-TE-WA
@@ -25,7 +25,13 @@ updated: 2026-10-24T16:17:50Z
 
 | Document | Site | Support | Translation |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/MA/MA/MA10b\|MA10b]] | Malia | 4-sided bar | none |
+| [[wiki/linear-a/inscriptions/MA/MA/MA10b\|MA10b]] | Malia | 4-sided bar | complete |
+
+## In translations
+
+| Document | Reading there | Gloss there | Confidence |
+|---|---|---|---|
+| [[wiki/linear-a/inscriptions/MA/MA/MA10b\|MA10b]] |  | personal name (unread) |  |
 
 ## Unread
 

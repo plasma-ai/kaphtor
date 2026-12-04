@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "mišḥā"
 attestations: ["HT14", "HT28a", "HT42+59", "HT50a", "HT58", "HT90", "HT91", "HT100", "HT101", "HT116a", "HT125a", "HT137", "TY3a", "TY3b"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # OLE+MI
@@ -63,8 +63,8 @@ Hebrew Bible, Exod 25:6; 29:7; 30:25, 31; 31:11; DULAT 582; GlOS 2; Malamat 1998
 | [[wiki/linear-a/inscriptions/HT/HT/HT14\|HT14]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT28a\|HT28a]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT42_plus_59\|HT42+59]] | Haghia Triada | Tablet | complete; form not in transliteration |
-| [[wiki/linear-a/inscriptions/HT/HT/HT50a\|HT50a]] | Haghia Triada | Tablet | none |
-| [[wiki/linear-a/inscriptions/HT/HT/HT58\|HT58]] | Haghia Triada | Tablet | none |
+| [[wiki/linear-a/inscriptions/HT/HT/HT50a\|HT50a]] | Haghia Triada | Tablet | complete |
+| [[wiki/linear-a/inscriptions/HT/HT/HT58\|HT58]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT90\|HT90]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT91\|HT91]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT100\|HT100]] | Haghia Triada | Tablet | complete |
@@ -72,7 +72,7 @@ Hebrew Bible, Exod 25:6; 29:7; 30:25, 31; 31:11; DULAT 582; GlOS 2; Malamat 1998
 | [[wiki/linear-a/inscriptions/HT/HT/HT116a\|HT116a]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT125a\|HT125a]] | Haghia Triada | Tablet | incomplete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT137\|HT137]] | Haghia Triada | Tablet | none |
-| [[wiki/linear-a/inscriptions/TY/TY/TY3a\|TY3a]] | Tylissos | Tablet | none |
+| [[wiki/linear-a/inscriptions/TY/TY/TY3a\|TY3a]] | Tylissos | Tablet | complete |
 | [[wiki/linear-a/inscriptions/TY/TY/TY3b\|TY3b]] | Tylissos | Tablet | complete |
 
 ## In translations
@@ -81,8 +81,11 @@ Hebrew Bible, Exod 25:6; 29:7; 30:25, 31; 31:11; DULAT 582; GlOS 2; Malamat 1998
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/HT/HT/HT14\|HT14]] | mišḥā | anointing oil | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT42_plus_59\|HT42+59]] | šamnu mišḥā | anointing oil (sacred/ceremonial grade). 2 units | CANDIDATE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT50a\|HT50a]] | mišḥā | anointing oil (mišḥā) | CANDIDATE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT58\|HT58]] | mišḥā | anointing oil | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT90\|HT90]] | mišḥā | oil for anointing, sacred oil |  |
 | [[wiki/linear-a/inscriptions/HT/HT/HT91\|HT91]] | mišḥā | oil subtype; perhaps anointing or ceremonial oil |  |
 | [[wiki/linear-a/inscriptions/HT/HT/HT100\|HT100]] | mišḥā | anointing oil | CANDIDATE |
+| [[wiki/linear-a/inscriptions/TY/TY/TY3a\|TY3a]] | mišḥā | anointing oil (mišḥā) | CANDIDATE |
 
 <!-- END kaphtor:record -->

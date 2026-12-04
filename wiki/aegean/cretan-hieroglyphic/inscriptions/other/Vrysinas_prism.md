@@ -9,7 +9,7 @@ site: "other"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-04T02:02:51Z
+updated: 2026-12-07T03:27:58Z
 ---
 
 # Vrysinas_prism — Vrysinas prism
@@ -43,7 +43,7 @@ updated: 2026-12-04T02:02:51Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (spined oval with side strokes (leaf or eye)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_072|CH_072]] (triangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_072|CH_072]] (open triangle / wedge (△/▽)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle).
 
 ## Tiered reading / translation
 
@@ -51,19 +51,19 @@ updated: 2026-12-04T02:02:51Z
 |---|---|
 | Tier | Tier 2 (CANDIDATE) |
 | Focus sequence | d: 042-038 |
-| Words | A-JA, \[044\]-\[005\], \[044\]-\[049\], \[049\]-\[072\] |
-| Notes | Fourth attestation of 042-038 (a-ja) in Cretan Hieroglyphic and first from a peak sanctuary. |
+| Words | A-JA, \[044\]-ZA, \[044\]-TA\*, TA\*-PA\* |
+| Notes | Fourth attestation of 042-038 (a-ja) in Cretan Hieroglyphic and first from a peak sanctuary. Face c 049-072 reads ta\*-pa\* (exact Linear A TA-PA; 072=pa SPECULATIVE), and emblems read \[044\]-za (005=za CANDIDATE) and \[044\]-ta\* (049=ta SPECULATIVE). |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_JA\|A-JA]] | `042-038` | Tier 2 (CANDIDATE) | ritual/votive invocation or divine epithet (peak-sanctuary & seal formula; matches Linear A SY Za 2 A-JA) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA_TI\|&#91;044&#93;-TA\*/TI\*]] | `044-049` | Tier 0 (UNASSIGNED) | class-universal institutional allotment/portion/share formula (46.4% of multi-face prisms, p=1.000 HARD vs SOFT); assessed at ~10% on all 4 bulk rows of Knossos bar CHIC_056 (258/2,623=9.84%, p=0.00030) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_ZA\|&#91;044&#93;-ZA\*]] | `044-005` | Tier 0 (UNASSIGNED) | elite hard-stone palatial formula (35.1% HARD vs 8.7% SOFT, p=0.0020) and #1 active clay-sealing stamping face (47.1% of Protopalatial formula sealings vs 19.7% stone faces, 2.4x enrichment p=0.0267); counted 40\[ on Knossos bar CHIC_059 |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_JA\|A-JA]] | `042-038` | Tier 2 (CANDIDATE) | ritual invocation or divine epithet (peak-sanctuary and seal formula) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA_TI\|&#91;044&#93;-TA\*/TI\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_ZA\|&#91;044&#93;-ZA]] | `044-005` | Tier 0 (UNASSIGNED) | palatial hard-stone seal and clay-sealing formula |
 
 ## Source
 
-Goal 28 post-CHIC expansion; staged sources under artifacts/ch-g27c and sources/petras-archive-modia9
+Del Freo 2024
 
 <!-- END kaphtor:record -->

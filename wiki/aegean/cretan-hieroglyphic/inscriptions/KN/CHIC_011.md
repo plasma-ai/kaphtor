@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-05T20:16:48Z
 ---
 
 # CHIC_011 — Nodule #011
@@ -53,10 +53,10 @@ updated: 2026-11-30T18:47:11Z
 
 ## Apparatus
 
-α CMS II, 8, 76 (#165) et CMS II, 8, 73 (#166).; β Marque d'ongle.; γ Effacement non accidentel : commence sous -049.
+α CMS II, 8, 76 (#165) et CMS II, 8, 73 (#166).; β Marque d'ongle.; γ Effacement non accidentel: commence sous -049.
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

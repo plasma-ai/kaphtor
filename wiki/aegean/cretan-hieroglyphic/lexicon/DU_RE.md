@@ -1,7 +1,7 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/DU_RE
 title: "DU-RE (056-031)"
-desc: "Cretan Hieroglyphic word DU-RE [056-031], Tier 2 CANDIDATE: circle, association, guild/chapter, or walled precinct (out-of-sample Petras medallion PE_He_007, counted 30[)."
+desc: "Cretan Hieroglyphic word DU-RE [056-031], Tier 2 CANDIDATE: circle, guild, or walled precinct."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "candidate"]
 kind: "cretan_hieroglyphic_word"
 form: "DU-RE"
@@ -12,7 +12,7 @@ reading: "dūru / *dūr-"
 attestations: 1
 status: "CANDIDATE"
 created: 2026-12-03T00:51:40Z
-updated: 2026-12-04T02:02:51Z
+updated: 2026-12-07T03:27:58Z
 ---
 
 # DU-RE (056-031)
@@ -29,9 +29,9 @@ updated: 2026-12-04T02:02:51Z
 |---|---|
 | Headword | DU-RE |
 | CH sequence | `056-031` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_056\|CH_056]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_031\|CH_031]]) |
-| Sign-value basis | Expanded-14 (056=du CANDIDATE, 031=re CANDIDATE) |
+| Sign-value basis | 056=du CANDIDATE; 031=re PROBABLE |
 | Proposed reading | dūru / \*dūr- |
-| Meaning | circle, association, guild/chapter, or walled precinct (out-of-sample Petras medallion PE_He_007, counted 30\[) |
+| Meaning | circle, guild, or walled precinct |
 | Root | d-w-r |
 | Proto-Semitic | \*dawr- / \*dūr- (ID 1671) |
 | Tier / Confidence | Tier 2 (CANDIDATE, score 0.5) |
@@ -52,8 +52,8 @@ updated: 2026-12-04T02:02:51Z
 | Family | Assessment |
 |---|---|
 | Luwian | Compare \*duri- (non-specific 2-cons) |
-| Hurrian | 0 exact matches |
 | Egyptian | dr (2-cons) |
+| Hurrian | No exact matches |
 
 ## Linear A parallels
 
@@ -67,6 +67,6 @@ DU-RE-ZA-SE (ZA10b stem).
 
 ## Notes
 
-Out-of-sample post-CHIC lock on Petras clay medallion PE_He_007 (a: X 056-031 \| b: 30\[). Forms an exact prefixal minimal pair with CHIC_061 a 042-056-031 (a-du-re). Rival: Ḏū-ʾil 'He of El', a personal name with 031 as ʾil: Amorite ḎU+ʾIL-A, written ZU-I-LA and ZU-Ú-I-LA, beside ḎU+ʿADN-I and ḎU+DAWD-A (Gelb 1980); the same ḏū opens DU-NA\*-MI\*.
+Petras clay medallion PE_He_007 (face a: X 056-031; face b: 30\[). Forms a prefixal minimal pair with Knossos bar CHIC_061 a 042-056-031 (a-du-re). One attestation.
 
 <!-- END kaphtor:record -->

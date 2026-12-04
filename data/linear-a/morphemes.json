@@ -120,7 +120,8 @@
       "evidence": [
         "JA-SA-SA-RA-MA-NA: provisional /yašaram=na/, compared with Ugaritic -n or -(Vn)na"
       ],
-      "strips_to": true
+      "strips_to": true,
+      "note": "Phonotactic control (Schirru 2027): in intact len>=3 Linear A words, -NA follows front {e,i} stems in 19/29 (65.5%) vs. -NE in 4/14 (28.6%, exact Fisher p = 0.04834)."
     },
     {
       "form": "-NU",
@@ -142,7 +143,21 @@
         "DA-KU-SE-NE = Takušenni",
         "KA-DU-MA-NE = Qadmān"
       ],
-      "strips_to": true
+      "strips_to": true,
+      "note": "Phonotactic control (Schirru 2027): favors back/low {a,o,u} penultimate vowels (10/14 = 71.4%) in contrast to -NA (10/29 = 34.5%, exact Fisher p = 0.04834)."
+    },
+    {
+      "form": "-RE",
+      "value": "-re",
+      "function": "nominal/onomastic suffix conditioned strictly after back/low {a,o,u} penultimate vowels; exact grammatical function unresolved",
+      "confidence": "CANDIDATE",
+      "evidence": [
+        "22/22 intact len>=3 Linear A words ending in -RE follow back/low {a,o,u} (17 /a/, 3 /u/, 2 /o/, 0 /e,i/; exact Fisher p = 0.00004 vs. corpus baseline; p = 0.00342 vs. -RI; p = 0.01552 vs. -RA with intact pair DA-TA-RA ~ DA-TA-RE)",
+        "Replicates across Cretan Hieroglyphic CH -031 (-re): 9/10 intact len>=3 valued penultimate vowels are back/low (7 /a/, 2 /u/)",
+        "Davis (2026b, 204, Hypothesis 23) lists final -re among the primary candidate Minoan suffixes"
+      ],
+      "strips_to": false,
+      "note": "Held unstripped (strips_to: false) pending resolution of grammatical function; phonotactic test follows Schirru (2027, §§3–5)."
     },
     {
       "form": "-ME",

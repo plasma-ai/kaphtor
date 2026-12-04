@@ -8,7 +8,7 @@ form: "RU-PI-[?]-*305-MI"
 datasets: ["unread_words"]
 attestations: ["PE2"]
 created: 2026-11-17T18:32:59Z
-updated: 2026-11-17T18:32:59Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # RU-PI-[?]-*305-MI
@@ -25,7 +25,13 @@ updated: 2026-11-17T18:32:59Z
 
 | Document | Site | Support | Translation |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/PE/PE/PE2\|PE2]] | Petras | Tablet | none |
+| [[wiki/linear-a/inscriptions/PE/PE/PE2\|PE2]] | Petras | Tablet | complete |
+
+## In translations
+
+| Document | Reading there | Gloss there | Confidence |
+|---|---|---|---|
+| [[wiki/linear-a/inscriptions/PE/PE/PE2\|PE2]] |  | broken word |  |
 
 ## Unread
 

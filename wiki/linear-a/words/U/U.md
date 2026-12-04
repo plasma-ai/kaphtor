@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "u"
 attestations: ["ARKH4b", "HT56a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # U
@@ -60,7 +60,13 @@ Gordon 1966 §§121, 162
 
 | Document | Site | Support | Translation |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/ARKH/ARKH/ARKH4b\|ARKH4b]] | Arkhanes | Tablet | none |
+| [[wiki/linear-a/inscriptions/ARKH/ARKH/ARKH4b\|ARKH4b]] | Arkhanes | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT56a\|HT56a]] | Haghia Triada | Tablet | none |
+
+## In translations
+
+| Document | Reading there | Gloss there | Confidence |
+|---|---|---|---|
+| [[wiki/linear-a/inscriptions/ARKH/ARKH/ARKH4b\|ARKH4b]] | u | and (conjunction) | CANDIDATE |
 
 <!-- END kaphtor:record -->

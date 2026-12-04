@@ -12,7 +12,7 @@ confidence_score: 0.25
 reading: null
 attestations: ["HT23a", "HT28a", "TY3a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # OLE+TU
@@ -60,12 +60,13 @@ di Mino; Huehnergard 2012; GlOS 2; DNWSI; Beeston 1982; Biella 1982
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/HT/HT/HT23a\|HT23a]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT28a\|HT28a]] | Haghia Triada | Tablet | complete |
-| [[wiki/linear-a/inscriptions/TY/TY/TY3a\|TY3a]] | Tylissos | Tablet | none |
+| [[wiki/linear-a/inscriptions/TY/TY/TY3a\|TY3a]] | Tylissos | Tablet | complete |
 
 ## In translations
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/HT/HT/HT23a\|HT23a]] | ṭuhūru | purified oil | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/TY/TY/TY3a\|TY3a]] |  | purified/ritually clean oil (ṭuhūru) | SPECULATIVE |
 
 <!-- END kaphtor:record -->

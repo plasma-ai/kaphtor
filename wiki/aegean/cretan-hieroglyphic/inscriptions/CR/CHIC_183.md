@@ -9,7 +9,7 @@ site: "Crete (provenance uncertain)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-07T17:00:05Z
 ---
 
 # CHIC_183 — Round stamp seal #183
@@ -32,8 +32,8 @@ updated: 2026-11-30T18:47:11Z
 | Material | Jaspe vert |
 | Site | Crete (provenance uncertain) |
 | Site code | CR (?) |
-| Museum | Met. Mus. 26.31.168 |
-| CMS reference | CMS III, • |
+| Museum | Met. Mus. 26.31.169 |
+| CMS reference | CMS XII, 101 |
 | Edition / page ref | CMS XII, 101. |
 | Transcription confidence | MEDIUM |
 | Review status | SOURCE_BACKED |
@@ -48,8 +48,23 @@ updated: 2026-11-30T18:47:11Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross), [[wiki/aegean/cretan-hieroglyphic/signs/CH_011|CH_011]] (frontal horned head).
 
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | alpha: X 038-070-011 &gt;&lt; |
+| Words | JA-NA\*-I\* |
+| Notes | Single-face green jasper round signet; museum and CMS attribution corrected to Met. Mus. 26.31.169 / CMS XII, 101 from CHIC p. 216. |
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_NA_I\|JA-NA\*-I\*]] | `038-070-011` | Tier 1 (SPECULATIVE) | 'wine' (Ug. yn), 'eye / spring' (Ug. ʕn), or reversed i\*-na\*-ja matching Linear A I-NA-JA-PA-QA opening and Ug. /ʕ-n-y/ 'to answer; praise' |
+
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

@@ -2,7 +2,7 @@
 name: wiki/linear-a/inscriptions/HT/HTWa
 desc: "Inscriptions from Haghia Triada, series HTWa."
 created: 2026-10-24T16:17:50Z
-updated: 2026-11-13T13:31:15Z
+updated: 2026-12-07T02:29:41Z
 ---
 
 # wiki/linear-a/inscriptions/HT/HTWa
@@ -51,7 +51,7 @@ updated: 2026-11-13T13:31:15Z
 
 [[wiki/linear-a/inscriptions/HT/HTWa/HTWa1021|HTWa1021]]: Nodule, Haghia Triada, LMIB. Translation: complete (SPECULATIVE).
 
-[[wiki/linear-a/inscriptions/HT/HTWa/HTWa1021bis|HTWa1021bis]]: Nodule, Haghia Triada, LMIB. Translation: none.
+[[wiki/linear-a/inscriptions/HT/HTWa/HTWa1021bis|HTWa1021bis]]: Nodule, Haghia Triada, LMIB. Translation: complete (CANDIDATE).
 
 [[wiki/linear-a/inscriptions/HT/HTWa/HTWa1022|HTWa1022]]: Nodule, Haghia Triada, LMIB. Translation: none.
 
@@ -67,9 +67,9 @@ updated: 2026-11-13T13:31:15Z
 
 [[wiki/linear-a/inscriptions/HT/HTWa/HTWa1028|HTWa1028]]: Nodule, Haghia Triada, LMIB. Translation: complete (CANDIDATE).
 
-[[wiki/linear-a/inscriptions/HT/HTWa/HTWa1029|HTWa1029]]: Nodule, Haghia Triada, LMIB. Translation: none.
+[[wiki/linear-a/inscriptions/HT/HTWa/HTWa1029|HTWa1029]]: Nodule, Haghia Triada, LMIB. Translation: complete (CANDIDATE).
 
-[[wiki/linear-a/inscriptions/HT/HTWa/HTWa1030|HTWa1030]]: Nodule, Haghia Triada, LMIB. Translation: none.
+[[wiki/linear-a/inscriptions/HT/HTWa/HTWa1030|HTWa1030]]: Nodule, Haghia Triada, LMIB. Translation: complete (CANDIDATE).
 
 [[wiki/linear-a/inscriptions/HT/HTWa/HTWa1031|HTWa1031]]: Nodule, Haghia Triada, LMIB. Translation: none.
 

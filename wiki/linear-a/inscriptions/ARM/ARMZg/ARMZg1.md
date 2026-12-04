@@ -9,9 +9,9 @@ site: "Armenoi"
 support: "Stone object"
 period: "MMII"
 translation: "none"
-words: []
+words: ["*301+*311"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # ARMZg1
@@ -46,5 +46,9 @@ Unicode (Linear A block):
 ```text
 𐜈
 ```
+
+## Lexicon words citing this document
+
+[[wiki/linear-a/words/star/star301_plus_star311|\*301+\*311]].
 
 <!-- END kaphtor:record -->

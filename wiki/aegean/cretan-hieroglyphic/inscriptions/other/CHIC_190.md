@@ -9,7 +9,7 @@ site: "Mesara (region)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-07T17:00:05Z
 ---
 
 # CHIC_190 — Round stamp seal #190
@@ -32,8 +32,8 @@ updated: 2026-11-30T18:47:11Z
 | Material | Pierre brune tachetée |
 | Site | Mesara (region) |
 | Site code | MESARA |
-| Museum | Coll. Met. — |
-| CMS reference | CMS II, Suppl. 1, • |
+| Museum | Coll. Met. 1126 |
+| CMS reference | CMS IV, 131 |
 | Edition / page ref | CMS IV, 131. |
 | Transcription confidence | MEDIUM |
 | Review status | SOURCE_BACKED |
@@ -50,6 +50,6 @@ updated: 2026-11-30T18:47:11Z
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

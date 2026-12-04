@@ -12,7 +12,7 @@ confidence: "CANDIDATE"
 confidence_score: 0.45
 reading: "(logogram)"
 created: 2026-11-12T00:26:03Z
-updated: 2026-11-12T00:26:03Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # *86
@@ -57,7 +57,7 @@ di Mino; Uchitel 2016b; DULAT
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/HT/HT/HT11b\|HT11b]] | Haghia Triada | Tablet | incomplete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT27a\|HT27a]] | Haghia Triada | Tablet | incomplete |
-| [[wiki/linear-a/inscriptions/HT/HT/HT45a\|HT45a]] | Haghia Triada | Tablet | none |
+| [[wiki/linear-a/inscriptions/HT/HT/HT45a\|HT45a]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT94a\|HT94a]] | Haghia Triada | Tablet | incomplete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT94b\|HT94b]] | Haghia Triada | Tablet | complete |
 
@@ -67,6 +67,7 @@ di Mino; Uchitel 2016b; DULAT
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/HT/HT/HT11b\|HT11b]] | (logogram) | ship, heading the KA entries | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT27a\|HT27a]] | (logogram) | ship: its crew, counted after the men, as on HT 94a | CANDIDATE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT45a\|HT45a]] |  | ship (logogram); counted with men, the ship's crew | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT94a\|HT94a]] | \[logogram\] | ship: its crew, counted after the men | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT94b\|HT94b]] | (logogram) | ship, heading two names counted 1 each | CANDIDATE |
 

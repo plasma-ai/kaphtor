@@ -8,7 +8,7 @@ form: "TI-E"
 datasets: ["unread_words"]
 attestations: ["PEWs"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # TI-E
@@ -31,6 +31,6 @@ updated: 2026-10-24T16:17:50Z
 
 Status **unread** (nothing known).
 
-PE Ws GRA+TI E 1, a nodule in Heraklion (Younger, Linear A Texts). TI is the second element of the ligature GRA+TI, and E follows the logogram. Younger gives no inventory number or publication citation for the piece. Not a word.
+PE Ws GRA+TI E 1, a nodule reported in Heraklion (Younger, Linear A Texts). TI is the second element of the ligature GRA+TI, and E follows the logogram. Younger gives no inventory number or publication citation, and the piece is absent from GORILA and post-GORILA Petras indexes. Not a word.
 
 <!-- END kaphtor:record -->

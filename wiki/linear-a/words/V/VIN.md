@@ -12,7 +12,7 @@ confidence_score: 0.7
 reading: null
 attestations: ["HT27b", "HT14", "HT99a", "ZA15b", "ZA6b", "KH11", "PH9b", "KH103", "HT89"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # VIN
@@ -64,7 +64,7 @@ di Mino; GlOS 2; Rabin 1963
 | [[wiki/linear-a/inscriptions/HT/HT/HT99a\|HT99a]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/ZA/ZA/ZA15b\|ZA15b]] | Zakros | Tablet | complete |
 | [[wiki/linear-a/inscriptions/ZA/ZA/ZA6b\|ZA6b]] | Zakros | Tablet | incomplete; form not in transliteration |
-| [[wiki/linear-a/inscriptions/KH/KH/KH11\|KH11]] | Khania | Tablet | none |
+| [[wiki/linear-a/inscriptions/KH/KH/KH11\|KH11]] | Khania | Tablet | complete |
 | [[wiki/linear-a/inscriptions/PH/PH/PH9b\|PH9b]] | Phaistos | Tablet | none; form not in transliteration |
 | [[wiki/linear-a/inscriptions/KH/KH/KH103\|KH103]] | Khania | Tablet | none; form not in transliteration |
 | [[wiki/linear-a/inscriptions/HT/HT/HT89\|HT89]] | Haghia Triada | Tablet | complete |
@@ -94,6 +94,7 @@ di Mino; GlOS 2; Rabin 1963
 | [[wiki/linear-a/inscriptions/HT/HT/HT121\|HT121]] | wayn | wine | PROBABLE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT130\|HT130]] |  | wayn 'wine' | PROBABLE |
 | [[wiki/linear-a/inscriptions/KH/KH/KH9\|KH9]] |  | wayn 'wine' | PROBABLE |
+| [[wiki/linear-a/inscriptions/KH/KH/KH11\|KH11]] |  | wine (wayn) | PROBABLE |
 | [[wiki/linear-a/inscriptions/KH/KH/KH91\|KH91]] | wayn | wine (logogram) | PROBABLE |
 | [[wiki/linear-a/inscriptions/KN/KNZb/KNZb27\|KNZb27]] | wayn | wine |  |
 | [[wiki/linear-a/inscriptions/KN/KNZb/KNZb36\|KNZb36]] | wayn | wine |  |

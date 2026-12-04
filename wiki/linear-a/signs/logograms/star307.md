@@ -10,7 +10,7 @@ sign_number: "*307"
 status: "proposed"
 value: "sanctuary, inner sanctum"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # *307
@@ -45,6 +45,7 @@ Value from a spelling variant: JA-DI-KI-TE-TE-\*307-PU₂-RE (PK Za 8) and JA-DI
 | [[wiki/linear-a/words/star/star307\|\*307]] | dubur | PROBABLE |
 | [[wiki/linear-a/words/star/star307_plus_star301\|\*307+\*301]] | dubur nawā | SPECULATIVE |
 | [[wiki/linear-a/words/star/star307_plus_star307\|\*307+\*307]] |  | CANDIDATE |
+| [[wiki/linear-a/words/star/star307_plus_star307_GRA_plus_QE\|\*307+\*307-GRA+QE]] | dubur-dubur qemāḥu | SPECULATIVE |
 | [[wiki/linear-a/words/A/A_DU_star307_plus_star307\|A-DU \*307+\*307]] | adû dubur-dubur | CANDIDATE |
 | [[wiki/linear-a/words/O/OLE_star307\|OLE-\*307]] | OLE-dubur | PROBABLE |
 | [[wiki/linear-a/words/T/TI_NI_TA_star307\|TI-NI-TA \*307]] | Tinit Dubur | PROBABLE |

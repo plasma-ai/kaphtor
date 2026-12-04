@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "maru"
 created: 2026-11-12T00:26:03Z
-updated: 2026-11-12T00:26:03Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # MA
@@ -57,9 +57,9 @@ di Mino; Bartoněk 2003
 
 | Document | Site | Support | Translation |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT110b\|HT110b]] | Haghia Triada | Tablet | none |
-| [[wiki/linear-a/inscriptions/KH/KH/KH61\|KH61]] | Khania | Tablet | none |
-| [[wiki/linear-a/inscriptions/THE/THEZg/THEZg5\|THEZg5]] | Thera | Ostracon | none |
+| [[wiki/linear-a/inscriptions/HT/HT/HT110b\|HT110b]] | Haghia Triada | Tablet | complete |
+| [[wiki/linear-a/inscriptions/KH/KH/KH61\|KH61]] | Khania | Tablet | complete |
+| [[wiki/linear-a/inscriptions/THE/THEZg/THEZg5\|THEZg5]] | Thera | Ostracon | complete |
 | [[wiki/linear-a/inscriptions/ZA/ZA/ZA29\|ZA29]] | Zakros | Tablet | none |
 
 ## In translations
@@ -67,5 +67,10 @@ di Mino; Bartoněk 2003
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/HT/HT/HT3\|HT3]] |  | unread |  |
+| [[wiki/linear-a/inscriptions/HT/HT/HT110b\|HT110b]] | maru | wool (abbreviation of MA-RU) | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT110b\|HT110b]] | maru | wool (abbreviation of MA-RU) | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT146\|HT146]] | maru | wool: MA-RU written by its first sign | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/KH/KH/KH61\|KH61]] | maru | wool: MA-RU written by its first sign | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/THE/THEZg/THEZg5\|THEZg5]] | maru | wool (abbreviation of MA-RU) | SPECULATIVE |
 
 <!-- END kaphtor:record -->

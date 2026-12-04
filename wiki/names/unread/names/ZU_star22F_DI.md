@@ -8,7 +8,7 @@ form: "ZU-*22F-DI"
 reading: ""
 attestations: ["HT101"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # ZU-*22F-DI
@@ -27,6 +27,10 @@ No reading. The record files this word as a personal name.
 | Language layer | [[wiki/names/unread/_index\|Unread]] |
 | Standing as a personal name | SPECULATIVE |
 | Standing of the layer | SPECULATIVE (none) |
+
+## As a name
+
+HT 101 .1 ZU-\*22F-DI, intact undotted heading (GORILA I 165). \*22F is otherwise the she-goat logogram; neither Melena's pi₂ nor a rebus reading zu yields an identifiable name. No reading.
 
 ## Attestations
 

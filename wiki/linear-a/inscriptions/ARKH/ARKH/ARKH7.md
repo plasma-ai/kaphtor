@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-a/inscriptions/ARKH/ARKH/ARKH7
 title: "ARKH7"
-desc: "Tablet, Arkhanes, LMI. Translation: none."
-tags: ["linear-a", "inscription", "translation-none", "tablet"]
+desc: "Tablet, Arkhanes, LMI. Translation: complete (PROBABLE)."
+tags: ["linear-a", "inscription", "translation-complete", "tablet"]
 kind: "inscription"
 id: "ARKH7"
 site: "Arkhanes"
 support: "Tablet"
 period: "LMI"
-translation: "none"
+translation: "complete"
 words: ["*308"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # ARKH7
@@ -53,6 +53,25 @@ Unicode (Linear A block):
 𐙜𐝂
 𐝫
 ```
+
+## Translation
+
+**PROBABLE**, complete.
+
+> \[…\] pressed oil (\*308) ⅕ \[…\].
+
+| Word | Reading | Gloss | Confidence | Lexicon |
+|---|---|---|---|---|
+| [[wiki/linear-a/words/star/star308\|\*308]] | šamnu | pressed oil, oil derivative (commodity modifier) | PROBABLE | PROBABLE (lexicon) |
+
+### Notes
+
+Small tablet fragment from Arkhanes, broken above and below, preserving a horizontal ruling and a single fractional entry: \*308 (šamnu, pressed oil) ⅕.
+
+### Source
+
+- di Mino: \*308
+- GORILA: ARKH7
 
 ## Lexicon words citing this document
 

@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-07T03:43:13Z
 ---
 
 # CHIC_139 — Clay pellet #139
@@ -47,7 +47,22 @@ updated: 2026-11-30T18:47:11Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_009|CH_009]] (mitten), [[wiki/aegean/cretan-hieroglyphic/signs/CH_077|CH_077]] (trefoil / cluster of three circles), [[wiki/aegean/cretan-hieroglyphic/signs/CH_013|CH_013]] (bull/calf head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_020|CH_020]] (bee).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_009|CH_009]] (mitten), [[wiki/aegean/cretan-hieroglyphic/signs/CH_077|CH_077]] (pomegranate (paired dotted/seeded lobes / twin hanging fruits)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_013|CH_013]] (bull/calf head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_020|CH_020]] (bee).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | a: X 009-077-013-020 |
+| Words | I\*-RU-RA-PI\* |
+| Notes | Locks a three-document Knossos prosopographical triangle: boulette #139+#156 bears stamped impressions of both X 009-077-013-020 (incised on crescent CHIC_003 gamma) and 009-056-061 (incised on crescent CHIC_018 beta). |
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/I_RU_RA_PI\|I\*-RU-RA\*-PI\*]] | `009-077-013-020` | Tier 1 (SPECULATIVE) | ʾIlu-rapiʾ 'El has healed' (personal name, a seal owner) |
 
 ## Apparatus
 
@@ -55,6 +70,6 @@ Sur la même boulette (non gravée) que #156.
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

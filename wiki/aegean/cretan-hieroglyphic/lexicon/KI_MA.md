@@ -12,7 +12,7 @@ reading: "qimḥ-"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-04T02:02:51Z
-updated: 2026-12-04T02:02:51Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # KI-MA (016-054)
@@ -29,7 +29,7 @@ updated: 2026-12-04T02:02:51Z
 |---|---|
 | Headword | KI-MA |
 | CH sequence | `016-054` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_016\|CH_016]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_054\|CH_054]]) |
-| Sign-value basis | Expanded-14 (016=ki, 054=ma CANDIDATE) |
+| Sign-value basis | 016=ki CANDIDATE; 054=ma PROBABLE |
 | Proposed reading | qimḥ- |
 | Meaning | flour |
 | Root | q-m-ḥ |
@@ -59,7 +59,7 @@ updated: 2026-12-04T02:02:51Z
 
 | Inscription | Site | Object | Material | Face | Sequence |
 |---|---|---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_003\|CHIC_003]] | Knossos | Nodule (Ha) | clay | beta | `X 016-054` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_003\|CHIC_003]] | Knossos |  |  | beta | `X 016-054` |
 
 ## Notes
 

@@ -10,7 +10,7 @@ sign_number: "A301"
 status: "proposed"
 value: "na"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-02T11:48:21Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # *301
@@ -57,6 +57,7 @@ Allograph of NA (AB06). Second sign writing /na/. 288 corpus occurrences (240 st
 | Word | Reading | Confidence |
 |---|---|---|
 | [[wiki/linear-a/words/star/star301\|\*301]] | nawā | PROBABLE |
+| [[wiki/linear-a/words/star/star301_plus_star311\|\*301+\*311]] | (logogram) | SPECULATIVE |
 | [[wiki/linear-a/words/star/star301_U_RA\|\*301-U-RA]] | naura | CANDIDATE |
 | [[wiki/linear-a/words/star/star307_plus_star301\|\*307+\*301]] | dubur nawā | SPECULATIVE |
 | [[wiki/linear-a/words/A/A_TA_I_star301_DE_KA\|A-TA-I-\*301-DE-KA]] | ʾataʿinā dēka | CANDIDATE |

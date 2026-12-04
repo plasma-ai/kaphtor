@@ -12,7 +12,7 @@ confidence: "CANDIDATE"
 confidence_score: 0.5
 reading: "kilʾu"
 created: 2026-11-12T00:26:03Z
-updated: 2026-11-12T00:26:03Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # KI
@@ -74,5 +74,6 @@ di Mino; Peruzzi 1958; Montecchi 2008; HALOT; Hoch 1994; CAD K; DNWSI; Lane
 | [[wiki/linear-a/inscriptions/HT/HT/HT97a\|HT97a]] |  | roster entry (abbreviation), 3 | SPECULATIVE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT100\|HT100]] |  | administrative category or logogram: 2 |  |
 | [[wiki/linear-a/inscriptions/HT/HT/HT118\|HT118]] |  | owed(?), abbreviation of KI-RO | CANDIDATE |
+| [[wiki/linear-a/inscriptions/TY/TY/TY3a\|TY3a]] | kilʾu | owed, outstanding balance (abbreviation of KI-RO) | CANDIDATE |
 
 <!-- END kaphtor:record -->

@@ -9,7 +9,7 @@ site: "Crete (provenance unknown)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # CHIC_206 — Flattened cylinder #206
@@ -32,8 +32,8 @@ updated: 2026-11-30T18:47:11Z
 | Material | Onyx |
 | Site | Crete (provenance unknown) |
 | Site code | CR |
-| Museum | BM (GR/R) 1921.7-11.2 |
-| CMS reference | CMS VII, 35 |
+| Museum | HM/Coll. G. 3082 |
+| CMS reference | CMS III, • |
 | Edition / page ref | CMS III, •. |
 | Transcription confidence | MEDIUM |
 | Review status | SOURCE_BACKED |
@@ -42,7 +42,7 @@ updated: 2026-11-30T18:47:11Z
 
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
-| α | `⊙\|ʒ\|Σ\|∆\|I` | unmarked | signs |  |
+| α | `Ϙ \| ⋋ \| Σ \| Δ` | unmarked | signs |  |
 | β | `\*155 \| \*156` | unmarked | signs |  |
 
 ## Apparatus
@@ -51,6 +51,6 @@ Cf. #291 et #292.
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

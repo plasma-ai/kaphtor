@@ -12,7 +12,7 @@ confidence_score: 0.4
 reading: "kapp"
 attestations: ["HT11b", "HT140", "HT85b", "HT93a", "HT49b", "GO2r", "KH36", "MI2"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # KA
@@ -84,5 +84,7 @@ di Mino; CAD K; GlOS 1; Montecchi 2010; Uchitel 2016b; Puhvel 1997
 | [[wiki/linear-a/inscriptions/HT/HT/HT11b\|HT11b]] | kapp | palm-measure, bowl (unit) | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT85b\|HT85b]] |  | roster category logogram (unread) |  |
 | [[wiki/linear-a/inscriptions/HT/HT/HT140\|HT140]] | kapp | bowl, palm-measure; rival a vessel for liquids | CANDIDATE |
+| [[wiki/linear-a/inscriptions/HT/HTWc/HTWc_3018\|HTWc&lt;3018&gt;]] | kapp | palm-measure, bowl (unit of dry/liquid measure; administrative commodity category) | CANDIDATE |
+| [[wiki/linear-a/inscriptions/KN/KNZg/KNZg57b\|KNZg57b]] | kapp | palm-measure, bowl (measure or commodity category) | CANDIDATE |
 
 <!-- END kaphtor:record -->

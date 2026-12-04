@@ -1,14 +1,18 @@
 ---
 name: wiki/linear-a/words/M/MA_plus_MA
 title: "MA+MA"
-desc: "Unread sign (ligature, component read); 1 occurrence(s)."
-tags: ["linear-a", "word", "unread"]
+desc: "(logogram): wool grade or subtype (doubled MA beside MA+RU 'wool'). Lexicon, SPECULATIVE (tier 1)."
+tags: ["linear-a", "word", "tier-1", "commodity", "hapax", "ligature", "logogram", "textile", "wool"]
 kind: "word"
 form: "MA+MA"
-datasets: ["unread_signs"]
+datasets: ["lexicon"]
 attestations: ["PH3a"]
+tier: 1
+confidence: "SPECULATIVE"
+confidence_score: 0.3
+reading: "(logogram)"
 created: 2026-11-22T02:43:24Z
-updated: 2026-11-22T02:43:24Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # MA+MA
@@ -21,18 +25,36 @@ updated: 2026-11-22T02:43:24Z
 
 **Signs.** [[wiki/linear-a/signs/syllabic/MA|MA]] · [[wiki/linear-a/signs/syllabic/MA|MA]]
 
+## Lexicon
+
+**SPECULATIVE**, tier 1 of 4, score 0.30
+
+| Field | Value |
+|---|---|
+| Reading | (logogram) |
+| Meaning | wool grade or subtype (doubled MA beside MA+RU 'wool') |
+| Language layer | logogram |
+| Tags | commodity, hapax, ligature, logogram, textile, wool |
+| Semantic field | commodity |
+
+### Note
+
+Doubled MA (A 563) on MM III Phaistos tablet PH 3a .2 (\]MA+\[?\] 1 / TA\[ / \]MA+A 1 / MA+MA DD / \]MA+RU DD / PA-RA DD; GORILA V xxv dots the first sign for mid-sign abrasion). Stands inside a four-item MA+ wool series immediately before MA+RU ('wool', compare Greek μαλλός, Beekes 2010, 899) and PA-RA ('lye, fuller's alkali'), weighed in A 717 (DD = ⅓ wool unit, graphically identical to Linear B M double mina, Del Freo 2020, 56–57 n. 13; Nosch and Weilhartner 2026, 131; compare wool grading in CAD Š/3 57–61). One tablet.
+
+### Cognates
+
+| Language | Comparison |
+|---|---|
+| Linear B | LANA (MA+RU descendant); M (DOUBLE MINA = 1/3 wool unit, Del Freo 2020, 57 n. 13) |
+
+### Source
+
+di Mino; GORILA I; GORILA V; SigLA; Del Freo 2020; Nosch and Weilhartner 2026; Beekes 2010; CAD Š/3
+
 ## Attestations
 
 | Document | Site | Support | Translation |
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/PH/PH/PH3a\|PH3a]] | Phaistos | Tablet | incomplete |
-
-## Unread sign
-
-A ligature. Status **component read** (a combined sign with a component the lexicon reads).
-
-The lexicon reads [[wiki/linear-a/words/M/MA|MA]].
-
-GORILA A 563, \]80+80, the 80 dotted (GORILA V xxv): PH 3a .2, after \]MA+A 1 and before a fraction; the tabular copy sets \] before it and the line transcription none (GORILA I 291), and on the drawing the surface between the numeral and the sign is whole (I 290). The tablet lists four ligatures of MA in a row: \]MA+\[·\] 1 (A 556), \]MA+A 1 (A 557), MA+MA and \]MA+RU (A 558), the last the lexicon's wool.
 
 <!-- END kaphtor:record -->

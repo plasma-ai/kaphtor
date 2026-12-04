@@ -14,7 +14,7 @@ from ..core import scribes
 from ..core.semitic_root_schema import normalize_root_browse_key
 from ..linear_a.validation import check_unread_signs as sign_check
 from ..linear_a.validation import check_unread_words as word_check
-from . import counts
+from . import counts, names
 from .markdown import escape as esc
 from .markdown import link, table
 from .model import (
@@ -95,6 +95,35 @@ def counts_page(model: Model) -> tuple[str, str]:
         ["Onomasticon entries", f"{len(model.onomasticon):,}"],
         ["Unread words listed", f"{len(model.unread):,}"],
     ]) + [""]
+    cov = counts.intact_coverage(
+        model.corpus, model.lexicon, model.onomasticon, model.translations,
+        unread_signs=model.unread_signs, excluded_words=model.unread_excluded,
+    )
+
+    def _pct(num: int, den: int) -> str:
+        return f"{num:,} / {den:,} ({100 * num / den:.1f}%)" if den else "0 / 0 (0.0%)"
+
+    st_l, st_c, st_n = cov["syllabic_types"]
+    sk_l, sk_c, sk_n = cov["syllabic_tokens"]
+    at_l, at_c, at_n = cov["all_types"]
+    ak_l, ak_c, ak_n = cov["all_tokens"]
+    sr_l, sr_n = cov["syllabic_records"]
+    tr_n, corp_n, pool_n = cov["translated_records"]
+    body += [
+        "## Intact corpus coverage", "",
+        ("Share of intact, unbracketed non-numeral tokens in `corpus.json` covered by `lexicon.json` alone and "
+         "combined with `onomasticon.json` and `translations.json`. For the full stratification of the remaining "
+         "intact backlog, bottlenecks, falsification gates and empirical ceiling, see `docs/linear-a-unread.md`"
+         + (f" (and {link('wiki/linear-a/unread_signs', 'unread signs')} for the per-sign sole-blocker ledger)."
+            if model.unread_signs else ".")), "",
+    ] + table(["Unit", "Lexicon only", "Combined (lexicon + onomasticon + translations)"], [
+        ["Intact syllabic word types (len >= 2)", _pct(st_l, st_n), _pct(st_c, st_n)],
+        ["Intact syllabic word tokens (len >= 2)", _pct(sk_l, sk_n), _pct(sk_c, sk_n)],
+        ["All intact non-numeral types", _pct(at_l, at_n), _pct(at_c, at_n)],
+        ["All intact non-numeral tokens", _pct(ak_l, ak_n), _pct(ak_c, ak_n)],
+        ["Records with >= 1 intact syllabic word (lexicon hit)", _pct(sr_l, sr_n), "—"],
+        ["Translated corpus records (all / intact-bearing pool)", _pct(tr_n, corp_n), _pct(tr_n, pool_n)],
+    ]) + [""]
     census = counts.census(model.corpus, model.census_classes)
     body += ["## Documents against the published census", "",
              ("GORILA 1,427 and RILA-S1 107 documents are published to the end of 2023 (1,534 in all). Each document "
@@ -113,6 +142,12 @@ def counts_page(model: Model) -> tuple[str, str]:
     types = Counter(o.get("type") or "(none)" for o in model.onomasticon.values())
     body += ["## Onomasticon by type", ""] + table(["Type", "Entries"], [
         [esc(_words(t)), str(n)] for t, n in sorted(types.items(), key=lambda kv: (-kv[1], kv[0]))]) + [""]
+    layers = Counter(o.get("affiliation") or "unknown" for o in model.onomasticon.values())
+    ono_total = len(model.onomasticon)
+    body += ["## Onomasticon by language layer", ""] + table(["Layer", "Entries", "Share"], [
+        [esc(names.LAYERS[a][1] if a in names.LAYERS else _words(a)), f"{n:,}",
+         f"{100 * n / ono_total:.1f}%" if ono_total else "0.0%"]
+        for a, n in sorted(layers.items(), key=lambda kv: (-kv[1], kv[0]))]) + [""]
     statuses = Counter(u["status"] for u in model.unread.values())
     body += ["## Unread words by status", ""] + table(["Status", "Words", "Meaning"], [
         [esc(_words(s)), str(statuses[s]), esc(model.unread_statuses.get(s, ""))] for s in sorted(statuses)]) + [""]

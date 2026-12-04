@@ -838,6 +838,19 @@ def test_the_counts_page_gives_the_one_sign_sealing_labels_among_the_complete(da
     assert "| of which one-sign sealing labels | 2 |" in dict(ledgers.pages(m))["wiki/linear-a/counts"]
 
 
+def test_the_counts_page_gives_intact_corpus_coverage(data):
+    model, ledgers, counts_mod = views("model"), views("ledgers"), views("counts")
+    m = model.load(data)
+    cov = counts_mod.intact_coverage(m.corpus, m.lexicon, m.onomasticon, m.translations)
+    # Fixture corpus has intact syllabic words KU-PA3-NU (15 docs) and A-DU, KU-RO (HT9b): 2/3 in lexicon (KU-RO unread)
+    assert cov["syllabic_types"] == (2, 2, 3)
+    assert cov["all_types"] == (3, 3, 4)
+    text = dict(ledgers.pages(m))["wiki/linear-a/counts"]
+    assert "## Intact corpus coverage" in text
+    assert "| Intact syllabic word types (len >= 2) | 2 / 3 (66.7%) | 2 / 3 (66.7%) |" in text
+    assert "`docs/linear-a-unread.md`" in text
+
+
 def test_the_standing_table_lists_every_entry_once_by_tier(data):
     model, ledgers = views("model"), views("ledgers")
     text = dict(ledgers.pages(model.load(data)))["wiki/linear-a/standing"]

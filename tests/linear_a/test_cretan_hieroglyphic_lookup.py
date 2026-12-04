@@ -110,7 +110,7 @@ def test_cli_live_queries() -> None:
     assert audit.returncode == 0, audit.stderr
     summary = json.loads(audit.stdout)
     assert summary["sign_records_total"] == 129
-    assert summary["inscription_rows"] == 387
+    assert summary["inscription_rows"] == 397
     assert summary["missing_required_by_sign"] == {}
 
     models = _run("--3d", "all")
@@ -121,5 +121,6 @@ def test_cli_live_queries() -> None:
     assert missing.returncode == 0, missing.stderr
     ms_doc = json.loads(missing.stdout)
     assert ms_doc["summary"]["total_linear_a_distinct_values"] == 52
-    assert ms_doc["count"] == 26
+    assert ms_doc["count"] == 21
+    assert ms_doc["count"] == ms_doc["summary"]["missing_completely_values"]
     assert ms_doc["values"][0]["sound_value"] == "ro"

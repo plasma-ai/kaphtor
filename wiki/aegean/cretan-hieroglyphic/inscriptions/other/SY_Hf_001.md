@@ -9,7 +9,7 @@ site: "other"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-01T22:12:38Z
+updated: 2026-12-05T20:16:48Z
 ---
 
 # SY_Hf_001 — SY Hf 01
@@ -26,7 +26,7 @@ updated: 2026-12-01T22:12:38Z
 |---|---|
 | ID | SY_Hf_001 |
 | Common name | SY Hf 01 |
-| Object type | Lame (MM IIB context; A. Lebessi, P. Muhly, J.-P. Olivier, "An Inscription in t |
+| Object type | Lame (MM  IIB context; A. Lebessi, P. Muhly, J.-P. Olivier, "An Inscription in t |
 | Category / layer | post_chic |
 | Site code | SY |
 | Transcription confidence | medium |
@@ -40,6 +40,6 @@ updated: 2026-12-01T22:12:38Z
 
 ## Source
 
-Goal 28 post-CHIC expansion; staged sources under artifacts/ch-g27c and sources/petras-archive-modia9
+Del Freo 2024
 
 <!-- END kaphtor:record -->

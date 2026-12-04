@@ -9,9 +9,9 @@ site: "Phaistos"
 support: "Tablet"
 period: ""
 translation: "incomplete"
-words: ["*21F", "*21M", "KU-PA₃-NU", "KU-RO", "MA-DI", "PA-TA-DA"]
+words: ["*21F", "*21M", "CAPm+KU", "KU-PA₃-NU", "KU-RO", "MA-DI", "PA-TA-DA", "SUS+SI+RE"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # PH(?)31a
@@ -97,7 +97,7 @@ The top and the left side are broken. GORILA prints PA-TA-DA\[ (I 319); the edge
 
 ## Lexicon words citing this document
 
-[[wiki/linear-a/words/star/star21F|\*21F]], [[wiki/linear-a/words/star/star21M|\*21M]], [[wiki/linear-a/words/K/KU_PA3_NU|KU-PA₃-NU]], [[wiki/linear-a/words/K/KU_RO|KU-RO]], [[wiki/linear-a/words/M/MA_DI|MA-DI]], [[wiki/linear-a/words/P/PA_TA_DA|PA-TA-DA]].
+[[wiki/linear-a/words/star/star21F|\*21F]], [[wiki/linear-a/words/star/star21M|\*21M]], [[wiki/linear-a/words/C/CAPm_plus_KU|CAPm+KU]], [[wiki/linear-a/words/K/KU_PA3_NU|KU-PA₃-NU]], [[wiki/linear-a/words/K/KU_RO|KU-RO]], [[wiki/linear-a/words/M/MA_DI|MA-DI]], [[wiki/linear-a/words/P/PA_TA_DA|PA-TA-DA]], [[wiki/linear-a/words/S/SUS_plus_SI_plus_RE|SUS+SI+RE]].
 
 ## Corpus note
 

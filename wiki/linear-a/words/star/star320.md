@@ -8,7 +8,7 @@ form: "*320"
 datasets: ["unread_signs"]
 attestations: ["PH16b", "PHWc37"]
 created: 2026-11-12T00:26:03Z
-updated: 2026-11-12T00:26:03Z
+updated: 2026-12-05T23:03:04Z
 ---
 
 # *320
@@ -36,6 +36,6 @@ A sign. Status **value on file** (sign_values.json or a translation gives it a v
 |---|---|---|---|
 | sign_values.json | \*320 | TI (CANDIDATE), the Phaistos MM II form of AB37 |  |
 
-A ring on a Λ in GORILA's drawings. It also opens \*320-NA (PH 16a) and is doubled in \*320-\*320-MA (PH Wc 40), each counted with its word.
+A ring on a Λ in GORILA's drawings. It also opens \*320-NA (PH 16a) and is doubled in \*320-\*320-MA (PH Wc 40), each counted with its word. If the MM II Phaistos allograph holds, standalone \*320 on PH Wc 37 maps onto lexicon TI (T2 figs, tiʾin). No lexicon entry.
 
 <!-- END kaphtor:record -->

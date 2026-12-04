@@ -1,7 +1,7 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/SA_RU_TE
 title: "SA-RU-TE* (019-077-029)"
-desc: "Cretan Hieroglyphic word SA-RU-TE* [019-077-029], Tier 1 SPECULATIVE: kingship, queenship, sovereignty, or royal status/estate (Semitic -ūt abstract; Knossos clay medallion CHIC_038 a)."
+desc: "Cretan Hieroglyphic word SA-RU-TE* [019-077-029], Tier 1 SPECULATIVE: kingship, queenship, or royal estate (Semitic -ūt abstract)."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
 form: "SA-RU-TE*"
@@ -12,7 +12,7 @@ reading: "ŝarrūt(e) / šarrūtu"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-03T00:51:40Z
-updated: 2026-12-03T00:51:40Z
+updated: 2026-12-07T03:27:58Z
 ---
 
 # SA-RU-TE* (019-077-029)
@@ -29,9 +29,9 @@ updated: 2026-12-03T00:51:40Z
 |---|---|
 | Headword | SA-RU-TE\* |
 | CH sequence | `019-077-029` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_019\|CH_019]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_077\|CH_077]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_029\|CH_029]]) |
-| Sign-value basis | Exp24 (019=sa PROBABLE, 077=ru CANDIDATE, 029=te SPECULATIVE) |
+| Sign-value basis | 019=sa PROBABLE; 077=ru PROBABLE; 029=te SPECULATIVE |
 | Proposed reading | ŝarrūt(e) / šarrūtu |
-| Meaning | kingship, queenship, sovereignty, or royal status/estate (Semitic -ūt abstract; Knossos clay medallion CHIC_038 a) |
+| Meaning | kingship, queenship, or royal estate (Semitic -ūt abstract) |
 | Root | ŝ-r-r |
 | Proto-Semitic | \*ŝarr- (+ abstract -ūt) (ID 3463) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
@@ -52,8 +52,8 @@ updated: 2026-12-03T00:51:40Z
 | Family | Assessment |
 |---|---|
 | Luwian | Compare \*asr(a)i- (#198, consonantal only; does not explain -ūt contrast) |
-| Hurrian | 0 exact matches |
 | Egyptian | srt (#688, consonantal only) |
+| Hurrian | No exact matches |
 
 ## Linear A parallels
 
@@ -63,10 +63,10 @@ updated: 2026-12-03T00:51:40Z
 
 | Inscription | Site | Object | Material | Face | Sequence |
 |---|---|---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_038\|CHIC_038]] | Knossos | Médaillon (He) | clay | a | `X 019-077-029` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_038\|CHIC_038]] | Knossos |  |  | a | `X 019-077-029` |
 
 ## Notes
 
-Forms a striking a/i vocalic minimal pair across Crete with Linear A IO Za 14/15 SI-RU-TE (šīrūt 'hymnody'): both spell the Semitic -ūt abstract suffix as -ru-te, with sa-ru-te\* matching Akkadian -ūt abstract šarrūtu ('kingship/queenship/royal estate'; note Ugaritic attests šr III \*ŝarr- but not \*šrt 'kingship') on an administrative Knossos medallion (CHIC_038 a). Held at tier 1 SPECULATIVE pending CH_029=te promotion.
+Knossos clay medallion CHIC_038, face a (X 019-077-029). Pairs across Crete with Linear A SI-RU-TE (IO Za 14–15, šīrūt 'hymnody'): both spell the Semitic -ūt abstract ending as -ru-te, matching Akkadian šarrūtu 'kingship, royal status' (CAD Š/2 105). One attestation.
 
 <!-- END kaphtor:record -->

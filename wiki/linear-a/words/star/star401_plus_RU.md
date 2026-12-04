@@ -12,7 +12,7 @@ confidence_score: 0.45
 reading: null
 attestations: ["KH12", "KH63", "KH83", "KH84", "KH85", "KH91", "KNZg57a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # *401+RU
@@ -59,7 +59,7 @@ di Mino; CAD R
 
 | Document | Site | Support | Translation |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/KH/KH/KH12\|KH12]] | Khania | Tablet | none |
+| [[wiki/linear-a/inscriptions/KH/KH/KH12\|KH12]] | Khania | Tablet | complete |
 | [[wiki/linear-a/inscriptions/KH/KH/KH63\|KH63]] | Khania | Tablet | complete |
 | [[wiki/linear-a/inscriptions/KH/KH/KH83\|KH83]] | Khania | Tablet | none |
 | [[wiki/linear-a/inscriptions/KH/KH/KH84\|KH84]] | Khania | Tablet | none |
@@ -71,6 +71,7 @@ di Mino; CAD R
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
+| [[wiki/linear-a/inscriptions/KH/KH/KH12\|KH12]] |  | ruqqû-ru 'aromatic preparation (with phonetic complement RU confirming /ru-/ onset)' | CANDIDATE |
 | [[wiki/linear-a/inscriptions/KH/KH/KH63\|KH63]] | ruqqû | aromatic preparation | CANDIDATE |
 | [[wiki/linear-a/inscriptions/KH/KH/KH91\|KH91]] | ruqqû | aromatic preparation | CANDIDATE |
 | [[wiki/linear-a/inscriptions/KN/KNZg/KNZg57a\|KNZg57a]] | ruqqû | perfumed-oil vessel (lexicon \*401+RU; first Knossos attestation—all six prior at Khania) | CANDIDATE |

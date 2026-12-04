@@ -9,7 +9,7 @@ site: "Malia"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-07T17:00:05Z
 ---
 
 # CHIC_187 — Round stamp seal #187
@@ -33,7 +33,7 @@ updated: 2026-11-30T18:47:11Z
 | Site | Malia |
 | Site code | MA |
 | Date | MM II |
-| Museum | AM 2465 |
+| Museum | HM/Coll. G. 3344 |
 | CMS reference | CMS III, • |
 | Edition / page ref | CMS III, •. |
 | Transcription confidence | MEDIUM |
@@ -57,6 +57,6 @@ updated: 2026-11-30T18:47:11Z
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

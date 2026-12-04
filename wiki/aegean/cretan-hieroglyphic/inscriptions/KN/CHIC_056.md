@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-04T02:02:51Z
+updated: 2026-12-07T03:27:58Z
 ---
 
 # CHIC_056 — Four-sided bar #056
@@ -58,7 +58,7 @@ updated: 2026-12-04T02:02:51Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | 2-column ledger: 483-&gt;46, 800-&gt;85, 540-&gt;44, 800-&gt;83 (sum 258/2,623 = 9.84%) |
 | Words | \[026\]-\[061\], A-DA\*-JA 483, \[044\]-TA\* 46, NA\*-RE-SA 800, \[044\]-TA\* 85, 540 \[044\] 44, A-DA\*-NA\* 800, \[044\]-TA\* 83 |
-| Notes | Header face c X 026-061 maps 026 to AB09 se in FMV 2022 p. 104; with 061 = final -t (SPECULATIVE) the heading is a feminine noun. The layout follows CHIC's own table (p. 109), which attaches the 800 of face aB to na-re-sa and understands the same group before 540. a-da-ja is the name Adaya (EA 287:49 ¹a-da-ya); na-re-sa has no reading. |
+| Notes | Header face c X 026-061 maps 026 to AB09 se in FMV 2022 p. 104; with 061 = final -t (SPECULATIVE) the heading is a feminine noun. The layout follows CHIC's own table (p. |
 
 ## Lexicon entries attested
 
@@ -66,7 +66,7 @@ updated: 2026-12-04T02:02:51Z
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/A_DA_JA\|A-DA\*-JA]] | `042-057-038` | Tier 1 (SPECULATIVE) | Adaya (personal name, the holder of an account) |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/A_DA_NA\|A-DA\*-NA\*]] | `042-057-070` | Tier 1 (SPECULATIVE) | lord, master (the heading of an account) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA_TI\|&#91;044&#93;-TA\*/TI\*]] | `044-049` | Tier 0 (UNASSIGNED) | class-universal institutional allotment/portion/share formula (46.4% of multi-face prisms, p=1.000 HARD vs SOFT); assessed at ~10% on all 4 bulk rows of Knossos bar CHIC_056 (258/2,623=9.84%, p=0.00030) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA_TI\|&#91;044&#93;-TA\*/TI\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
 
 ## Apparatus
 
@@ -74,6 +74,6 @@ aB 044 pour 044-&lt;049&gt; ?; aB On peut songer à rattacher 800 à 070-031-019
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

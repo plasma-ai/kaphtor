@@ -2,7 +2,7 @@
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/other
 desc: "Cretan Hieroglyphic inscriptions from other Cretan and Aegean sites."
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-01T22:12:38Z
+updated: 2026-12-07T17:00:05Z
 ---
 
 # wiki/aegean/cretan-hieroglyphic/inscriptions/other
@@ -69,14 +69,16 @@ updated: 2026-12-01T22:12:38Z
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_331|CHIC_331]]: Cretan Hieroglyphic inscription CHIC_331 (Vase de Chamaizi (Yb)), Prodromos Botsanou, date unspecified.
 
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/other/GO_Yb_001|GO_Yb_001]]: Cretan Hieroglyphic inscription GO_Yb_001 (*312), other, date unspecified.
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/other/GO_Yb_001|GO_Yb_001]]: Cretan Hieroglyphic inscription GO_Yb_001 (Potter's wheel/batt fragment (Yb / Yg)), Gournia (Area 106NE, TR 99/3), MM II-III.
+
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/other/IO_S_2_2_001|IO_S_2_2_001]]: Cretan Hieroglyphic inscription IO_S_2_2_001 (Cushion seal / flattened cylinder (S 2/2)), Mount Juktas (Terrace I, near altar), MM IB-II.
+
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/other/KATALIMATA_Yb_001|KATALIMATA_Yb_001]]: Cretan Hieroglyphic inscription KATALIMATA_Yb_001 (Chamaizi vase (incised horizontally on body)), Katalimata (near Monastiraki, E of Vasiliki), MM II.
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/SY_Hf_001|SY_Hf_001]]: Cretan Hieroglyphic inscription SY_Hf_001 (Lame (MM IIB context; A. Lebessi, P. Muhly, J.-P. Olivier, "An Inscription in t), other, date unspecified.
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/Vrysinas_prism|Vrysinas_prism]]: Cretan Hieroglyphic inscription Vrysinas_prism (Four-sided rectangular prism (4RPr) of dark brown-red jasper), other, date unspecified.
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/ZO_Hi_001|ZO_Hi_001]]: Cretan Hieroglyphic inscription ZO_Hi_001 (Fragment of an archival document identified in 2019 among sherds from 2013 excavation in the SW sector of Room 28 (zo…), other, date unspecified.
-
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/other/n_282_309_133_175_PYR_I_1_1_002|n_282_309_133_175_PYR_I_1_1_002]]: Cretan Hieroglyphic inscription 282_309_133_175_PYR_I_1_1_002 (Republication of all known Pyrgos CH inscriptions (seals #282 and #309, impressions #133, #175, PYR I (1/1) 02) with…), other, date unspecified.
 
 ***

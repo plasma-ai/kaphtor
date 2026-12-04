@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/Q
 desc: "Words whose first sign begins with Q, and words that open with an illegible sign."
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-04T13:53:41Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # wiki/linear-a/words/Q
@@ -87,13 +87,13 @@ updated: 2026-12-04T13:53:41Z
 
 [[wiki/linear-a/words/Q/QE_TU_NE|QE_TU_NE]]: qaṭunē: small, fine (amounts)—quality term over the QA₂-ligature entry. Lexicon, SPECULATIVE (tier 1).
 
-[[wiki/linear-a/words/Q/QE_plus_GRA_plus_PA|QE_plus_GRA_plus_PA]]: Unread sign (ligature, component read); 1 occurrence(s).
+[[wiki/linear-a/words/Q/QE_plus_GRA_plus_PA|QE_plus_GRA_plus_PA]]: qemāḥu parīsu: parīsu-measure of flour (QE with GRA+PA). Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/Q/QI|QI]]: Unread sign (syllabogram, unread); 1 occurrence(s).
 
 [[wiki/linear-a/words/Q/QI_TI_RI|QI_TI_RI]]: qiṭrī: my incense (ritual term). Lexicon, PROBABLE (tier 3).
 
-[[wiki/linear-a/words/Q/QI_plus_SI|QI_plus_SI]]: Unread sign (ligature, component read); 3 occurrence(s).
+[[wiki/linear-a/words/Q/QI_plus_SI|QI_plus_SI]]: (logogram): fattened sheep (OVIS/AB 21 ligatured with SI). Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/Q/q_KI_TA_broken_start|q_KI_TA_broken_start]]: Unread (role only): personal name; 1 occurrence(s).
 

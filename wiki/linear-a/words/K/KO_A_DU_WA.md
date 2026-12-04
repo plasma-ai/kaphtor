@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.2
 reading: "Qō-Addua"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # KO-A-DU-WA
@@ -60,7 +60,13 @@ di Mino; Gelb 1980; HALOT; DULAT; Watson 2012; CAD Q
 
 | Document | Site | Support | Translation |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/TY/TY/TY3a\|TY3a]] | Tylissos | Tablet | none |
+| [[wiki/linear-a/inscriptions/TY/TY/TY3a\|TY3a]] | Tylissos | Tablet | complete |
+
+## In translations
+
+| Document | Reading there | Gloss there | Confidence |
+|---|---|---|---|
+| [[wiki/linear-a/inscriptions/TY/TY/TY3a\|TY3a]] | Qō-Addua | personal name, 'Hope in Addu' (Amorite Quwi-Haddu) | SPECULATIVE |
 
 ## Onomasticon
 

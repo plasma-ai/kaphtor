@@ -126,3 +126,174 @@ def sign_value_counts(summary: Mapping[str, Any]) -> dict[str, int]:
             "resolved": summary["total"],
             "phonemic": summary["phonemic_count"] + proposed["phonemic_count"],
             "logographic": summary["logogram_count"] + proposed["logogram_count"]}
+
+
+from ..linear_a.validation import check_unread_signs as _cus
+from ..linear_a.validation import check_unread_words as _cuw
+
+_SUBSCRIPTS = str.maketrans("₀₁₂₃₄₅₆₇₈₉", "0123456789")
+_NUMERAL_RE = re.compile(r"[\d/\.]+")
+_DAMAGED_CHARS = ("[", "]", "?", "…", "(", "\U0001076b")
+_AEGEAN_NUM_RE = re.compile(r"[\U00010100-\U0001013F]+")
+_NON_LEX_EXCLUDED = frozenset({"DOUBLE MINA", "|||||||||||||", "*811"})
+
+
+def _norm_token(token: str) -> str:
+    return token.strip().translate(_SUBSCRIPTS).upper()
+
+
+def _in_lex_or_split(nw: str, lex_forms: set[str]) -> bool:
+    """True if `nw` matches `lex_forms` directly, after stripping a vessel/logogram prefix or suffix, splitting
+    on an embedded Aegean numeral, or greedily segmenting into `>= 2`-sign lexicon words (mirroring
+    `check_unread_words.py`)."""
+    if nw in lex_forms:
+        return True
+    if "+" in nw or "-" not in nw:
+        return False
+    stripped = _cuw.PREFIX.sub("", nw)
+    if stripped != nw and stripped in lex_forms:
+        return True
+    parts = [p for p in nw.split("-") if p and not _AEGEAN_NUM_RE.fullmatch(p)]
+    core = [p for p in parts if p not in _cuw.LOGO]
+    if len(core) >= 2 and "-".join(core) in lex_forms:
+        return True
+    if len(parts) >= 4:
+        # Dynamic-programming segmentation into >= 2-sign words in lex_forms
+        n = len(parts)
+        dp = [False] * (n + 1)
+        dp[0] = True
+        for i in range(n):
+            if not dp[i]:
+                continue
+            for j in range(i + 2, n + 1):
+                if "-".join(parts[i:j]) in lex_forms:
+                    dp[j] = True
+        if dp[n]:
+            return True
+    return False
+
+
+def intact_coverage(
+    corpus: Mapping[str, Mapping[str, Any]],
+    lexicon: Mapping[str, Mapping[str, Any]],
+    onomasticon: Mapping[str, Mapping[str, Any]],
+    translations: Mapping[str, Mapping[str, Any]],
+    unread_signs: Mapping[str, Mapping[str, Any]] | None = None,
+    excluded_words: Mapping[str, Any] | None = None,
+) -> dict[str, tuple[int, ...]]:
+    """Live intact-corpus coverage over `corpus.json` aligned with `check_unread_words.py` and
+    `check_unread_signs.py`: excludes numerals, Unicode Linear A fractions, dividers, non-lexical artifacts,
+    curated `word_parts` / `excluded` line-break stubs, and damaged tokens (including `\\U0001076b` in raw
+    or aligned `words` arrays), and counts onomasticon entries only when they carry a non-empty `reading`.
+
+    Returns exact `(lexicon_covered, combined_covered, total)` tuples for intact syllabic types/tokens and all intact
+    non-numeral types/tokens, plus `(records_with_lex_syllabic, records_with_intact_syllabic)` and
+    `(translated_corpus_records, total_corpus_records, intact_bearing_pool)`.
+    """
+    lex_forms: set[str] = set()
+    for word, entry in lexicon.items():
+        if (entry.get("confidence") or "").upper() == "REJECTED":
+            continue
+        lex_forms.add(_norm_token(word))
+        for cf in entry.get("corpus_forms") or ():
+            lex_forms.add(_norm_token(cf))
+
+    ono_forms: set[str] = set()
+    for tok, entry in onomasticon.items():
+        rd = (entry.get("reading") or "").strip()
+        if not rd or _cuw.NO_READING.search(rd):
+            continue
+        ono_forms.add(_norm_token(tok))
+        if entry.get("normalized"):
+            ono_forms.add(_norm_token(entry["normalized"]))
+
+    tr_forms: set[str] = set()
+    for rec in translations.values():
+        raw = rec.get("raw") if isinstance(rec.get("raw"), Mapping) else rec
+        words = raw.get("words") or ()
+        items = words if isinstance(words, list) else ()
+        for w in items:
+            if not isinstance(w, Mapping):
+                continue
+            la = w.get("linear_a") or ""
+            rd = (w.get("reading") or "").strip()
+            gl = (w.get("gloss") or "").strip()
+            if la and rd and rd not in ("?", "…", "—", "-") and not rd.startswith("?") and "unread" not in gl.lower():
+                tr_forms.add(_norm_token(la))
+
+    combined_forms = lex_forms | ono_forms | tr_forms
+    excl_word_norm = {_norm_token(w) for w in (excluded_words or ())}
+    word_parts_by_doc: dict[str, set[str]] = collections.defaultdict(set)
+    for sign, entry in (unread_signs or {}).items():
+        for doc_id in entry.get("word_parts") or ():
+            word_parts_by_doc[doc_id].add(_norm_token(sign))
+
+    syl_types: set[str] = set()
+    all_types: set[str] = set()
+    syl_lex_tok = syl_comb_tok = syl_tot_tok = 0
+    all_lex_tok = all_comb_tok = all_tot_tok = 0
+    rec_with_syl = rec_with_syl_lex = 0
+    untranslated_intact_docs = 0
+
+    for doc_key, rec in corpus.items():
+        raw_list = rec.get("transliteratedWords") or ()
+        uni_list = rec.get("words") or ()
+        aligned = len(uni_list) == len(raw_list)
+        doc_word_parts = word_parts_by_doc.get(doc_key, ())
+        intact_items: list[str] = []
+        for idx, raw_tok in enumerate(raw_list):
+            if not raw_tok or _cus.is_counted(raw_tok) or _NUMERAL_RE.fullmatch(raw_tok):
+                continue
+            if "⁄" in raw_tok or "≈" in raw_tok:
+                continue
+            uni_tok = uni_list[idx] if aligned else ""
+            if any(c in raw_tok for c in _DAMAGED_CHARS) or "\U0001076b" in uni_tok:
+                continue
+            nw = _norm_token(raw_tok)
+            if not nw or _NUMERAL_RE.fullmatch(nw) or nw in _NON_LEX_EXCLUDED or nw in excl_word_norm:
+                continue
+            if nw in doc_word_parts:
+                continue
+            intact_items.append(nw)
+
+        has_syl = False
+        has_syl_lex = False
+        for nw in intact_items:
+            in_lex = _in_lex_or_split(nw, lex_forms)
+            in_comb = in_lex or (nw in combined_forms)
+            all_types.add(nw)
+            all_tot_tok += 1
+            if in_lex:
+                all_lex_tok += 1
+            if in_comb:
+                all_comb_tok += 1
+            if "+" not in nw and "-" in nw:
+                has_syl = True
+                syl_types.add(nw)
+                syl_tot_tok += 1
+                if in_lex:
+                    has_syl_lex = True
+                    syl_lex_tok += 1
+                if in_comb:
+                    syl_comb_tok += 1
+
+        if has_syl:
+            rec_with_syl += 1
+            if has_syl_lex:
+                rec_with_syl_lex += 1
+        if doc_key not in translations and (len(intact_items) >= 2 or has_syl):
+            untranslated_intact_docs += 1
+
+    translated_in_corpus = sum(1 for k in corpus if k in translations)
+    return {
+        "syllabic_types": (sum(1 for w in syl_types if _in_lex_or_split(w, lex_forms)),
+                           sum(1 for w in syl_types if _in_lex_or_split(w, lex_forms) or w in combined_forms),
+                           len(syl_types)),
+        "syllabic_tokens": (syl_lex_tok, syl_comb_tok, syl_tot_tok),
+        "all_types": (sum(1 for w in all_types if _in_lex_or_split(w, lex_forms)),
+                      sum(1 for w in all_types if _in_lex_or_split(w, lex_forms) or w in combined_forms),
+                      len(all_types)),
+        "all_tokens": (all_lex_tok, all_comb_tok, all_tot_tok),
+        "syllabic_records": (rec_with_syl_lex, rec_with_syl),
+        "translated_records": (translated_in_corpus, len(corpus), translated_in_corpus + untranslated_intact_docs),
+    }

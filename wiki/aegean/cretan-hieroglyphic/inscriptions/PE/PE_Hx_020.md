@@ -9,7 +9,7 @@ site: "Petras"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-01T22:12:38Z
+updated: 2026-12-05T20:16:48Z
 ---
 
 # PE_Hx_020 — PE Hx 020
@@ -26,7 +26,7 @@ updated: 2026-12-01T22:12:38Z
 |---|---|
 | ID | PE_Hx_020 |
 | Common name | PE Hx 020 |
-| Object type | (ME 96/0433C), fragment (Tsipopoulou & Hallager 2010, 73, 118 & 165-66). |
+| Object type | (ME 96/0433C), fragment (Tsipopoulou & Hallager 2010,  73, 118 & 165-66). |
 | Category / layer | post_chic |
 | Site code | PE |
 | Transcription confidence | medium |
@@ -40,6 +40,6 @@ updated: 2026-12-01T22:12:38Z
 
 ## Source
 
-Goal 28 post-CHIC expansion; staged sources under artifacts/ch-g27c and sources/petras-archive-modia9
+Tsipopoulou & Hallager 2010 (MoDIA 9)
 
 <!-- END kaphtor:record -->

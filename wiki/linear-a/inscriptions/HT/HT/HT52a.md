@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-a/inscriptions/HT/HT/HT52a
 title: "HT52a"
-desc: "Tablet, Haghia Triada, LMIB. Translation: none."
-tags: ["linear-a", "inscription", "translation-none", "tablet"]
+desc: "Tablet, Haghia Triada, LMIB. Translation: complete (SPECULATIVE)."
+tags: ["linear-a", "inscription", "translation-complete", "tablet"]
 kind: "inscription"
 id: "HT52a"
 site: "Haghia Triada"
 support: "Tablet"
 period: "LMIB"
-translation: "none"
+translation: "complete"
 words: ["SA-MA", "TE"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # HT52a
@@ -55,6 +55,27 @@ Unicode (Linear A block):
 𐝫
 𐝫
 ```
+
+## Translation
+
+**SPECULATIVE**, complete.
+
+> Aromatics (SA-MA), contribution (TE): 4; DI-KA-KI \[…\].
+
+| Word | Reading | Gloss | Confidence | Lexicon |
+|---|---|---|---|---|
+| [[wiki/linear-a/words/S/SA_MA\|SA-MA]] | samm- | herb, aromatic plant (commodity term in allocation lists) | CANDIDATE | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/T/TE\|TE]] | terûmā | contribution, offering (terûmā), a transaction marker | CANDIDATE | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/D/DI_KA_KI\|DI-KA-KI]] |  | personal name (unread) |  | unread |
+
+### Notes
+
+Upper portion of a tablet by HT Scribe 23 from the Villa Magazine (LM IB); the lower lines are lost. The intact heading SA-MA · TE names aromatic plants/herbs under a contribution transaction, followed by 4. On line 2, DI-KA-KI stands before the break with KI dotted (GORILA I 101 notes DI-KA-TỤ\[ as less probable); it occupies a personal-name slot as a sole attestation and remains unread.
+
+### Source
+
+- di Mino: SA-MA, TE
+- GORILA: HT52a
 
 ## Lexicon words citing this document
 

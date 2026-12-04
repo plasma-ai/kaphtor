@@ -3,9 +3,9 @@
   "type": "SoftwareSourceCode",
   "name": "kaphtor",
   "description": "An open record of Linear A, and a toolkit for comparative Semitics: the reconciled Linear A corpus, proposed readings with their evidence and confidence tiers, tools for testing them, a database of Semitic roots, and query tools for the corpora of the ancient Near East.",
-  "version": "1.3.2",
+  "version": "1.4.0",
   "datePublished": "2026-10-22",
-  "dateModified": "2026-11-24",
+  "dateModified": "2026-12-04",
   "codeRepository": "https://github.com/plasma-ai/kaphtor",
   "issueTracker": "https://github.com/plasma-ai/kaphtor/issues",
   "url": "https://www.plasma.ai/research/linear-a",
@@ -56,7 +56,9 @@
   "referencePublication": {
     "type": "ScholarlyArticle",
     "name": "Ya Diktu: Grammar of the Minoan Peak Sanctuary Libation Formula",
-    "identifier": "https://doi.org/10.5281/zenodo.21903481"
+    "version": "2.7",
+    "identifier": "https://doi.org/10.5281/zenodo.24841119",
+    "sameAs": "https://doi.org/10.5281/zenodo.21903481"
   },
   "relatedLink": [
     "https://www.plasma.ai/research/linear-a",

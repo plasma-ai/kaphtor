@@ -12,7 +12,7 @@ confidence_score: 0.4
 reading: "kiššanu"
 attestations: ["KH91", "KHWa1001", "KHWa1002", "PH1a", "PH8b"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # *316
@@ -58,9 +58,9 @@ di Mino
 | Document | Site | Support | Translation |
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/KH/KH/KH91\|KH91]] | Khania | Tablet | complete; form not in transliteration |
-| [[wiki/linear-a/inscriptions/KH/KHWa/KHWa1001\|KHWa1001]] | Khania | Nodule | none; form not in transliteration |
-| [[wiki/linear-a/inscriptions/KH/KHWa/KHWa1002\|KHWa1002]] | Khania | Nodule | none; form not in transliteration |
-| [[wiki/linear-a/inscriptions/PH/PH/PH1a\|PH1a]] | Phaistos | Tablet | none |
+| [[wiki/linear-a/inscriptions/KH/KHWa/KHWa1001\|KHWa1001]] | Khania | Nodule | complete; form not in transliteration |
+| [[wiki/linear-a/inscriptions/KH/KHWa/KHWa1002\|KHWa1002]] | Khania | Nodule | complete; form not in transliteration |
+| [[wiki/linear-a/inscriptions/PH/PH/PH1a\|PH1a]] | Phaistos | Tablet | complete |
 | [[wiki/linear-a/inscriptions/PH/PH/PH8b\|PH8b]] | Phaistos | Tablet | none |
 
 ## In translations
@@ -68,5 +68,6 @@ di Mino
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/KH/KH/KH91\|KH91]] | kiššanu | beans, legumes | CANDIDATE |
+| [[wiki/linear-a/inscriptions/PH/PH/PH1a\|PH1a]] | kiššanu | bean or legume; food commodity in ration allocations | CANDIDATE |
 
 <!-- END kaphtor:record -->

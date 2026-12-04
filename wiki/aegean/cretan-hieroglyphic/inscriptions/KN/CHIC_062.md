@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MA II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-04T02:02:51Z
+updated: 2026-12-07T17:00:05Z
 ---
 
 # CHIC_062 — Four-sided bar #062
@@ -52,13 +52,22 @@ updated: 2026-12-04T02:02:51Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_054|CH_054]] (ewer / spouted pitcher with handle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt), [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]] (twin peaks / mountain), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_054|CH_054]] (frontal feline / cat mask), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt), [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]] (twin peaks / mountain), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | a: \]054-061 X 042-034-049 \| b–d: \]042-054-061 (140, 30, 540) |
+| Words | \]MA-T\*, A-SU-TA\*, A-MA-T\* 140, A-MA-T\* 30, A-MA-T\* 540 |
+| Notes | CH 054=ma is now PROBABLE. Face a directly contrasts 061=-t (in \]054-061) with 049=ta\* (in 042-034-049) on the same surface. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_MA_061\|A-MA-&#91;061&#93;]] | `042-054-061` | Tier 1 (SPECULATIVE) | maidservant, handmaid; maidservants where counted (6 docs: Knossos medallion #037, bulk bars #050 \[250\[\], #058 \[1,640\], #062 \[140/30/540\], & elite 4-sided prisms #293 \[Adromyloi\] & #303—2/2 paired with 044-049 on face delta) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_MA_061\|A-MA-&#91;061&#93;]] | `042-054-061` | Tier 1 (SPECULATIVE) | maidservant, handmaid (plural where counted in bulk) |
 
 ## Apparatus
 
@@ -66,6 +75,6 @@ P. 117 (#063) \[+\] P. 118 (#062) (Bennett 1958, p. 37-38) rejeté.; a Moitié d
 
 ## Source
 
-Civitillo et al. 2024 Ch.6 Table, extended pairs #1 \| CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

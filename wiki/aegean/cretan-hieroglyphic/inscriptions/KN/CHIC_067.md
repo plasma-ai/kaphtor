@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-04T02:02:51Z
+updated: 2026-12-05T20:16:48Z
 ---
 
 # CHIC_067 — Four-sided bar #067
@@ -63,6 +63,6 @@ c Marque d'ongle après le second 1.; d Trace d'un ou de deux signes.
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

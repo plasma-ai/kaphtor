@@ -12,7 +12,7 @@ confidence_score: 0.85
 reading: "du"
 attestations: ["ZA10b", "ZA31"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # DU
@@ -73,6 +73,7 @@ Gordon 1966 §156; Pagan 1998; Gelb 1980; Bean et al. 2018
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
+| [[wiki/linear-a/inscriptions/KN/KNZg/KNZg57b\|KNZg57b]] | du | that, of (relative pronoun) | CONFIRMED |
 | [[wiki/linear-a/inscriptions/ZA/ZA/ZA10b\|ZA10b]] | du | that, of (relative pronoun) | CONFIRMED |
 
 <!-- END kaphtor:record -->

@@ -12,7 +12,7 @@ confidence_score: 0.75
 reading: null
 attestations: ["HT89", "HT33", "HT100", "HT132", "HT126b", "HT57b", "HT63", "HT41a", "HT45a", "HT45b"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # *305
@@ -65,8 +65,8 @@ Uchitel 2003; Uchitel 2006; Uchitel 2016b; Montecchi 2008
 | [[wiki/linear-a/inscriptions/HT/HT/HT57b\|HT57b]] | Haghia Triada | Tablet | none |
 | [[wiki/linear-a/inscriptions/HT/HT/HT63\|HT63]] | Haghia Triada | Tablet | incomplete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT41a\|HT41a]] | Haghia Triada | Tablet | complete |
-| [[wiki/linear-a/inscriptions/HT/HT/HT45a\|HT45a]] | Haghia Triada | Tablet | none |
-| [[wiki/linear-a/inscriptions/HT/HT/HT45b\|HT45b]] | Haghia Triada | Tablet | none |
+| [[wiki/linear-a/inscriptions/HT/HT/HT45a\|HT45a]] | Haghia Triada | Tablet | complete |
+| [[wiki/linear-a/inscriptions/HT/HT/HT45b\|HT45b]] | Haghia Triada | Tablet | complete |
 
 ## In translations
 
@@ -74,6 +74,8 @@ Uchitel 2003; Uchitel 2006; Uchitel 2016b; Montecchi 2008
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/HT/HT/HT33\|HT33]] |  | personnel-category logogram, a counted class of persons | PROBABLE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT41a\|HT41a]] |  | personnel category; exact class unknown | PROBABLE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT45a\|HT45a]] |  | personnel-category logogram, a counted class of persons | PROBABLE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT45b\|HT45b]] |  | personnel-category logogram, a counted class of persons | PROBABLE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT63\|HT63]] |  | personnel-category logogram, a counted class of persons | PROBABLE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT100\|HT100]] |  | personnel category; exact class unknown | PROBABLE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT132\|HT132]] |  | personnel-category logogram, a counted class of persons | PROBABLE |

@@ -9,9 +9,9 @@ site: "Thera"
 support: "Tablet"
 period: ""
 translation: "none"
-words: []
+words: ["*22F"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-05T23:03:04Z
 ---
 
 # THE12
@@ -40,7 +40,11 @@ updated: 2026-10-24T16:17:50Z
 
 Transliteration, line by line:
 
-1. CAPf
+1. \*22F
+
+## Lexicon words citing this document
+
+[[wiki/linear-a/words/star/star22F|\*22F]].
 
 ## Edition differences
 

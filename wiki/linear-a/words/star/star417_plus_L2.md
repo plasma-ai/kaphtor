@@ -8,7 +8,7 @@ form: "*417+L2"
 datasets: ["unread_signs"]
 attestations: ["PH8a"]
 created: 2026-11-20T22:04:27Z
-updated: 2026-11-20T22:04:27Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # *417+L2
@@ -25,7 +25,13 @@ updated: 2026-11-20T22:04:27Z
 
 | Document | Site | Support | Translation |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/PH/PH/PH8a\|PH8a]] | Phaistos | Tablet | none |
+| [[wiki/linear-a/inscriptions/PH/PH/PH8a\|PH8a]] | Phaistos | Tablet | complete |
+
+## In translations
+
+| Document | Reading there | Gloss there | Confidence |
+|---|---|---|---|
+| [[wiki/linear-a/inscriptions/PH/PH/PH8a\|PH8a]] |  | vessel (\*417+L2, unread) |  |
 
 ## Unread sign
 

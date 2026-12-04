@@ -8,7 +8,7 @@ form: "JU"
 datasets: ["unread_signs"]
 attestations: ["HT97a", "ZA11a"]
 created: 2026-11-12T00:26:03Z
-updated: 2026-11-12T00:26:03Z
+updated: 2026-12-05T23:03:04Z
 ---
 
 # JU
@@ -42,5 +42,7 @@ A syllabogram. Status **value on file** (sign_values.json or a translation gives
 | On file in | Record | Value | Standing |
 |---|---|---|---|
 | translations.json | KNZb4 | to/for (dedicatory preposition) or asseverative lū |  |
+
+Already CONFIRMED /lu/ in sign_values.json (dedicatory particle lū on KN Zb 4); standalone HT 97a JU 1 and ZA 11a JU 1 remain open. No lexicon entry for standalone JU.
 
 <!-- END kaphtor:record -->

@@ -9,9 +9,9 @@ site: "Khania"
 support: "Tablet"
 period: "LMIB"
 translation: "incomplete"
-words: ["*304", "*304+PA", "CYP", "PA-NA-TU", "SI", "U-TA-I-SE"]
+words: ["*304", "*304+PA", "CYP", "CYP+K", "PA-NA-TU", "SI", "U-TA-I-SE"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # KH7b
@@ -74,7 +74,7 @@ Unicode (Linear A block):
 | CYP+D |  | cyperus, with the fraction sign D, ½ | PROBABLE |  |
 | [[wiki/linear-a/words/star/star304_plus_PA\|\*304+PA]] |  | logogram, 1 |  | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/S/SI\|SI]] |  | logogram SI, 14 |  | PROBABLE (lexicon) |
-| [[wiki/linear-a/words/C/CYP_plus_K\|CYP+K]] |  | cyperus with K, 2 |  |  |
+| [[wiki/linear-a/words/C/CYP_plus_K\|CYP+K]] |  | cyperus with K, 2 |  | SPECULATIVE (lexicon) |
 
 ### Notes
 
@@ -86,6 +86,6 @@ Face b of KH 7 (Scribe 2), cyperus issues to two recipients, then \*304+PA, SI a
 
 ## Lexicon words citing this document
 
-[[wiki/linear-a/words/star/star304|\*304]], [[wiki/linear-a/words/star/star304_plus_PA|\*304+PA]], [[wiki/linear-a/words/C/CYP|CYP]], [[wiki/linear-a/words/P/PA_NA_TU|PA-NA-TU]], [[wiki/linear-a/words/S/SI|SI]], [[wiki/linear-a/words/U/U_TA_I_SE|U-TA-I-SE]].
+[[wiki/linear-a/words/star/star304|\*304]], [[wiki/linear-a/words/star/star304_plus_PA|\*304+PA]], [[wiki/linear-a/words/C/CYP|CYP]], [[wiki/linear-a/words/C/CYP_plus_K|CYP+K]], [[wiki/linear-a/words/P/PA_NA_TU|PA-NA-TU]], [[wiki/linear-a/words/S/SI|SI]], [[wiki/linear-a/words/U/U_TA_I_SE|U-TA-I-SE]].
 
 <!-- END kaphtor:record -->

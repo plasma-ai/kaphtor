@@ -8,7 +8,7 @@ form: "TA-MA-PI"
 datasets: ["unread_words"]
 attestations: ["ZA21a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # TA-MA-PI
@@ -31,6 +31,6 @@ updated: 2026-10-24T16:17:50Z
 
 Status **role only** (classed by role only (onomasticon type or translation label), no reading); role personal name.
 
-ZA 21a .6 TA-MA-PỊ, after the numeral 5, PI dotted, at the end of the line (GORILA III 195). Sole attestation. Not readable.
+ZA 21a .6 TA-MA-PỊ\[, immediately after numeral 5 with intact word-initial TA- (zero left break), PI dotted at the right tablet edge (GORILA III 194–195; commutes structurally with Phaistos Disc A4 MA-MA-PI). Sole attestation. Not readable.
 
 <!-- END kaphtor:record -->

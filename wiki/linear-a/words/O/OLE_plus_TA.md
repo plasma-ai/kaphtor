@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "ṭābu"
 attestations: ["HT30", "HT35", "KH19", "KH39", "KH55", "KH61", "KH85"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # OLE+TA
@@ -65,7 +65,7 @@ di Mino; GlOS 2
 | [[wiki/linear-a/inscriptions/KH/KH/KH19\|KH19]] | Khania | Tablet | none |
 | [[wiki/linear-a/inscriptions/KH/KH/KH39\|KH39]] | Khania | Tablet | none |
 | [[wiki/linear-a/inscriptions/KH/KH/KH55\|KH55]] | Khania | Tablet | complete |
-| [[wiki/linear-a/inscriptions/KH/KH/KH61\|KH61]] | Khania | Tablet | none |
+| [[wiki/linear-a/inscriptions/KH/KH/KH61\|KH61]] | Khania | Tablet | complete |
 | [[wiki/linear-a/inscriptions/KH/KH/KH85\|KH85]] | Khania | Tablet | none |
 
 ## In translations
@@ -75,5 +75,6 @@ di Mino; GlOS 2
 | [[wiki/linear-a/inscriptions/HT/HT/HT30\|HT30]] | ṭābu | fine-grade olive oil | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT35\|HT35]] | ṭābu | fine-grade olive oil | CANDIDATE |
 | [[wiki/linear-a/inscriptions/KH/KH/KH55\|KH55]] | ṭābu | fine-grade olive oil ('good oil') | CANDIDATE |
+| [[wiki/linear-a/inscriptions/KH/KH/KH61\|KH61]] | ṭābu | fine-grade olive oil ('good oil' as an administrative quality designation) | CANDIDATE |
 
 <!-- END kaphtor:record -->

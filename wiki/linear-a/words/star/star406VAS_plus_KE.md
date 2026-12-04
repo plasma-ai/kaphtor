@@ -12,7 +12,7 @@ confidence_score: 0.45
 reading: "kās"
 attestations: ["HT26a", "HT26b"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # *406VAS+KE
@@ -61,12 +61,13 @@ di Mino; Puhvel 1997
 | Document | Site | Support | Translation |
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/HT/HT/HT26a\|HT26a]] | Haghia Triada | Tablet | complete |
-| [[wiki/linear-a/inscriptions/HT/HT/HT26b\|HT26b]] | Haghia Triada | Tablet | none |
+| [[wiki/linear-a/inscriptions/HT/HT/HT26b\|HT26b]] | Haghia Triada | Tablet | complete |
 
 ## In translations
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/HT/HT/HT26a\|HT26a]] | (logogram) | vessel sign with KE |  |
+| [[wiki/linear-a/inscriptions/HT/HT/HT26b\|HT26b]] | kās | cup, drinking vessel (commodity ideogram with KE phonetic complement) | CANDIDATE |
 
 <!-- END kaphtor:record -->

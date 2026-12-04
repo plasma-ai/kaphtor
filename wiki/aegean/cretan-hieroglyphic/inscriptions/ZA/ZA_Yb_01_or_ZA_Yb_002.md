@@ -9,7 +9,7 @@ site: "Zakros"
 period: null
 status: "SOURCE_BLOCKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-05T20:16:48Z
 ---
 
 # ZA_Yb_01_or_ZA_Yb_002 — ZA Yb 01 or ZA Yb 02
@@ -34,6 +34,6 @@ updated: 2026-11-30T18:47:11Z
 
 ## Source
 
-Goal 28 post-CHIC expansion; staged sources under artifacts/ch-g27c and sources/petras-archive-modia9
+Platonos-Giota & Christofi 2020, 612, 673, Pl. 129; cf. Rapport 1996-2000, 188
 
 <!-- END kaphtor:record -->

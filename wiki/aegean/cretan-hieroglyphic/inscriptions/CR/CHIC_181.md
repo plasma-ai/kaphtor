@@ -9,7 +9,7 @@ site: "Crete (provenance uncertain)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-07T17:00:05Z
 ---
 
 # CHIC_181 — Round stamp seal #181
@@ -32,8 +32,8 @@ updated: 2026-11-30T18:47:11Z
 | Material | Jaspe vert |
 | Site | Crete (provenance uncertain) |
 | Site code | CR (?) |
-| Museum | Anc. coll. Erl. — |
-| CMS reference | CMS III, • |
+| Museum | Liv. CM B.209 |
+| CMS reference | CMS VII, 255 |
 | Edition / page ref | CMS VII, 255. |
 | Transcription confidence | MEDIUM |
 | Review status | SOURCE_BACKED |
@@ -46,10 +46,10 @@ updated: 2026-11-30T18:47:11Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (curved stroke).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (leg (curved stroke in Douros)).
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

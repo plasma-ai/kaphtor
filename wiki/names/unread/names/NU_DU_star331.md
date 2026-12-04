@@ -8,7 +8,7 @@ form: "NU-DU-*331"
 reading: ""
 attestations: ["HT40"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # NU-DU-*331
@@ -30,7 +30,7 @@ No reading. The record files this word as a personal name.
 
 ## As a name
 
-HT 40 .1 NU-DU-\*331 · TE · GRA 207, heading the tablet (GORILA I 77). \*331 has no resolved value. No reading.
+HT 40 .1 NU-DU-\*331 · TE · GRA 207, intact undotted heading (GORILA I 77). \*331 has no established phonetic value. No reading.
 
 ## Attestations
 

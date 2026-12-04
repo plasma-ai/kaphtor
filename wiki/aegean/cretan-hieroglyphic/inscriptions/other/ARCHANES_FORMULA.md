@@ -9,7 +9,7 @@ site: "Archanes/Phourni (4), Knossos (1), Moni Odigitria (1)"
 period: "EM III – MM IA (c. 2100–1900 BCE)"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-03T00:51:40Z
+updated: 2026-12-07T03:27:58Z
 ---
 
 # ARCHANES_FORMULA — Archanes Formula Seals
@@ -58,9 +58,9 @@ updated: 2026-12-03T00:51:40Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_SA\|A-SA]] | `042-019` | Tier 2 (CANDIDATE) | opening segment of the Archanes formula, or short seal stem |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/A_SA_SA_RA_NE\|A-SA-SA-RA-NE]] | `042-019-019-095-052` | Tier 3 (PROBABLE) | Archanes ritual/libation formula (sacral title or invocation; Prepalatial ancestor of Linear A (J)A-SA-SA-RA-ME) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_SA\|A-SA]] | `042-019` | Tier 2 (CANDIDATE) | opening segment of the Archanes formula / sacral or administrative stem (extended as a-sa-re on CHIC_301) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/SA_RA_NE\|SA-RA-NE]] | `019-095-052` | Tier 2 (CANDIDATE) | second segment of the Archanes formula (attested standalone on Archanes ivory 4-sided bar seal CHIC_315 face H) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/SA_RA_NE\|SA-RA-NE]] | `019-095-052` | Tier 2 (CANDIDATE) | second segment of the Archanes formula |
 
 ## Significance
 
@@ -72,6 +72,6 @@ CHIC treats as earliest CH; others argue separate 'Archanes script' ancestral to
 
 ## Source
 
-Civitillo, Ferrara & Meissner 2024, Ch.2 (Valério), pp. 30-50; Godart Preface p. xix
+CHIC 1996; Civitillo, Ferrara & Meissner 2024
 
 <!-- END kaphtor:record -->

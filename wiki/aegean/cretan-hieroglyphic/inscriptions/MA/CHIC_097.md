@@ -9,7 +9,7 @@ site: "Malia, Palais"
 period: "MM III"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-07T17:00:05Z
 ---
 
 # CHIC_097 — Nodule #097
@@ -51,12 +51,27 @@ updated: 2026-11-30T18:47:11Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_040|CH_040]] (ship), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle).
 
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | gamma: 040-070-038 |
+| Words | MI\*-NA\*-JA |
+| Notes | Malia Palace clay nodule completing the three-way prefix commutation on 070-038 (na\*-ja / a-na\*-ja / mi\*-na\*-ja). |
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/MI_NA_JA\|MI\*-NA\*-JA]] | `040-070-038` | Tier 1 (SPECULATIVE) | counted portion, share, or personal name Mny (Malia Palace nodule CHIC_097; 040- prefix partner of a-na\*-ja) |
+
 ## Apparatus
 
 α CMS II, 6, \* & \*.
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

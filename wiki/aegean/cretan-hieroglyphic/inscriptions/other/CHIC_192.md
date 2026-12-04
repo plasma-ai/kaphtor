@@ -9,7 +9,7 @@ site: "Neapolis"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-04T02:02:51Z
+updated: 2026-12-07T03:27:58Z
 ---
 
 # CHIC_192 — Round stamp seal #192
@@ -54,17 +54,17 @@ updated: 2026-12-04T02:02:51Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | α: X 019-013-040 |
-| Words | SA-RE-MI\* |
-| Notes | CH 040=mi\* also aligns across CHIC_049 gamma (019-040-061 1300\[ = sa-mi\*-\[061\]?, cf. Ug. šmn/šmt), CHIC_129 (042-040-049 = a-mi\*-ti?), and CHIC_118 (040-057 = mi\*-da\* before fractional measures). |
+| Words | SA-RA\*-MI\* |
+| Notes | CH 040=mi\* also aligns across CHIC_049 gamma (019-040-061 1300\[ = sa-mi\*-t\*, cf. Ug. šmt), CHIC_129 (042-040-049 = a-mi\*-ta\*, Linear A ZA 10b A-MI-TA), and CHIC_118 (040-057 = mi\*-da\*). Primary-plate caveat (CHIC pp. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/SA_RE_MI\|SA-RE-MI\*]] | `019-013-040` | Tier 1 (SPECULATIVE) | peace, well-being, intact/pure, or DN Shalim (Neapolis round stamp CHIC_192) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/SA_RA_MI\|SA-RA\*-MI\*]] | `019-013-040` | Tier 1 (SPECULATIVE) | peace, well-being, intact, or divine name Shalim |
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

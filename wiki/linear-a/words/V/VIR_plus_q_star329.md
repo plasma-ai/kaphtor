@@ -8,7 +8,7 @@ form: "VIR+[?]-*329"
 datasets: ["unread_signs"]
 attestations: ["HT128b"]
 created: 2026-11-12T00:26:03Z
-updated: 2026-11-12T00:26:03Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # VIR+[?]-*329
@@ -25,7 +25,13 @@ updated: 2026-11-12T00:26:03Z
 
 | Document | Site | Support | Translation |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT128b\|HT128b]] | Haghia Triada | Tablet | none |
+| [[wiki/linear-a/inscriptions/HT/HT/HT128b\|HT128b]] | Haghia Triada | Tablet | complete |
+
+## In translations
+
+| Document | Reading there | Gloss there | Confidence |
+|---|---|---|---|
+| [[wiki/linear-a/inscriptions/HT/HT/HT128b\|HT128b]] |  | unidentified |  |
 
 ## Unread sign
 

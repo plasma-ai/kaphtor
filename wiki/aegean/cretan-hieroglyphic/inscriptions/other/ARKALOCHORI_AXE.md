@@ -9,7 +9,7 @@ site: "Arkalochori cave, central Crete"
 period: "MM III–LM IA (c. 1700–1500 BCE; cave votive hoard, unstratified)"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-01T22:12:38Z
+updated: 2026-12-05T20:16:48Z
 ---
 
 # ARKALOCHORI_AXE — Arkalochori Axe (AA)
@@ -53,10 +53,10 @@ Whether the axe script belongs to CH, to the PD script, or to a distinct but rel
 
 ## Notes
 
-Updated 2026-11-30 to Flouda 2015 Fig. 5 / Montecchi et al. 2024 3-column (6+6+3) layout. Sign IDs use AA/PD cross-referenced numbering (Godart 1994/1995; Coleman & Owens 2017 rows 46–50 for axe-only signs); no phonetic values are asserted as confirmed.
+Updated to Flouda 2015 Fig. 5 / Montecchi et al. 2024 3-column (6+6+3) layout. Sign IDs use AA/PD cross-referenced numbering (Godart 1994/1995; Coleman & Owens 2017 rows 46–50 for axe-only signs); no phonetic values are asserted as confirmed.
 
 ## Source
 
-Flouda 2015, SMEA n.s. 1, 43–56 (esp. 49–52, Figs. 5–6); Montecchi, Streccioni & Ferrara 2024, Pasiphae 18, 272–280; Meissner & Salgarella in Civitillo et al. 2024, Ch. 7, 142–144; Coleman & Owens 2017, 7, 10; Marinatos 1935
+Meissner & Salgarella 2024
 
 <!-- END kaphtor:record -->

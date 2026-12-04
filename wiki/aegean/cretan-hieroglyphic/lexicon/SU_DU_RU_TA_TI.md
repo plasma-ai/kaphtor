@@ -1,10 +1,10 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/SU_DU_RU_TA_TI
-title: "SU*-DU-RU-TA*/TI* (034-056-077-049)"
-desc: "Cretan Hieroglyphic word SU*-DU-RU-TA*/TI* [034-056-077-049], Tier 1 SPECULATIVE: exploratory: votive stela, cippus, or stone altar (4th segment of the monumental Malia Stone Altar CHIC_328)."
+title: "SU-DU-RU-TA*/TI* (034-056-077-049)"
+desc: "Cretan Hieroglyphic word SU-DU-RU-TA*/TI* [034-056-077-049], Tier 1 SPECULATIVE: votive stela, cippus, or stone altar (Malia Stone Altar CHIC_328)."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
-form: "SU*-DU-RU-TA*/TI*"
+form: "SU-DU-RU-TA*/TI*"
 tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.3
@@ -12,10 +12,10 @@ reading: "ztr(+t) / *su-du-ru-ta"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-03T00:51:40Z
-updated: 2026-12-03T00:51:40Z
+updated: 2026-12-07T17:00:05Z
 ---
 
-# SU*-DU-RU-TA*/TI* (034-056-077-049)
+# SU-DU-RU-TA*/TI* (034-056-077-049)
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/_index|..]]
 
@@ -27,11 +27,11 @@ updated: 2026-12-03T00:51:40Z
 
 | Field | Value |
 |---|---|
-| Headword | SU\*-DU-RU-TA\*/TI\* |
+| Headword | SU-DU-RU-TA\*/TI\* |
 | CH sequence | `034-056-077-049` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_034\|CH_034]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_056\|CH_056]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_077\|CH_077]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_049\|CH_049]]) |
-| Sign-value basis | Exp23 + CH_049 (034=su SPECULATIVE, 056=du CANDIDATE, 077=ru CANDIDATE, 049=ta/ti SPECULATIVE) |
+| Sign-value basis | 034=su CANDIDATE; 056=du CANDIDATE; 077=ru PROBABLE; 049=ta SPECULATIVE |
 | Proposed reading | ztr(+t) / \*su-du-ru-ta |
-| Meaning | exploratory: votive stela, cippus, or stone altar (4th segment of the monumental Malia Stone Altar CHIC_328) |
+| Meaning | votive stela, cippus, or stone altar (Malia Stone Altar CHIC_328) |
 | Root | z-t-r |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
 | Semantic field | ritual |
@@ -48,17 +48,16 @@ updated: 2026-12-03T00:51:40Z
 | Family | Assessment |
 |---|---|
 | Luwian | Hittite šittar(i-) / s/zuttaru 'sun-disk, votive emblem' (Friedrich HW 194; cited in DULAT p. 985 as the likely Anatolian source of Ug. ztr) |
-| Hurrian | 0 exact matches |
-| Egyptian | 0 exact matches |
+| Hurrian/Egyptian | No exact matches |
 
 ## Attestations
 
 | Inscription | Site | Object | Material | Face | Sequence |
 |---|---|---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_328\|CHIC_328]] | Malia V. | Table a offrandes (Ya) | Calcaire bleu | a | `062-034-002-056-070-025-019-051-070-094-034-056-077-049-038-029` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_328\|CHIC_328]] | Malia V. |  |  | a | `062-034-002-056-070-025-019-051-070-094-034-056-077-049-038-029` |
 
 ## Notes
 
-Segment 4 of the monumental Malia Stone Altar (CHIC_328). Matches Ugaritic ztr ('cippus, votive stela', DULAT p. 985), which DULAT itself derives from Hittite šittar(i-)/s/zuttaru ('votive emblem'; cf. Akk. ziturru). Strictly exploratory pending 034=su/049=ta stabilization and analysis of trailing -049.
+Fourth segment of the monumental Malia Stone Altar CHIC_328 (034-056-077-049). Matches Ugaritic ztr 'cippus, votive stela' (DULAT 985, itself a loan from Hittite šittar(i-) / zuttaru 'votive emblem'; compare Akkadian ziturru). One attestation.
 
 <!-- END kaphtor:record -->

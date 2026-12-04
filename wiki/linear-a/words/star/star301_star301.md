@@ -8,7 +8,7 @@ form: "*301-*301"
 datasets: ["unread_words"]
 attestations: ["HTWa1029", "HTWa1030"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # *301-*301
@@ -25,8 +25,8 @@ updated: 2026-10-24T16:17:50Z
 
 | Document | Site | Support | Translation |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HTWa/HTWa1029\|HTWa1029]] | Haghia Triada | Nodule | none |
-| [[wiki/linear-a/inscriptions/HT/HTWa/HTWa1030\|HTWa1030]] | Haghia Triada | Nodule | none |
+| [[wiki/linear-a/inscriptions/HT/HTWa/HTWa1029\|HTWa1029]] | Haghia Triada | Nodule | complete |
+| [[wiki/linear-a/inscriptions/HT/HTWa/HTWa1030\|HTWa1030]] | Haghia Triada | Nodule | complete |
 
 ## Unread
 

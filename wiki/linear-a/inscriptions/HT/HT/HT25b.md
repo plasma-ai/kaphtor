@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-a/inscriptions/HT/HT/HT25b
 title: "HT25b"
-desc: "Tablet, Haghia Triada, LMIB. Translation: none."
-tags: ["linear-a", "inscription", "translation-none", "tablet"]
+desc: "Tablet, Haghia Triada, LMIB. Translation: complete (SPECULATIVE)."
+tags: ["linear-a", "inscription", "translation-complete", "tablet"]
 kind: "inscription"
 id: "HT25b"
 site: "Haghia Triada"
 support: "Tablet"
 period: "LMIB"
-translation: "none"
+translation: "complete"
 words: ["I-TI", "KU-RO", "VIR+[?]"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # HT25b
@@ -57,6 +57,28 @@ Unicode (Linear A block):
 𐙇𐄑𐄊
 𐙂𐘁𐄔𐄈
 ```
+
+## Translation
+
+**SPECULATIVE**, complete.
+
+> \[…\] Total: 16. WI-TE-RO · with men (VIR+\[?\]) 28; men (VIR+\[?\]) 24. Total: 52.
+
+| Word | Reading | Gloss | Confidence | Lexicon |
+|---|---|---|---|---|
+| [[wiki/linear-a/words/K/KU_RO\|KU-RO]] | kull | total, sum (accounting term) | CONFIRMED | CONFIRMED (lexicon) |
+| [[wiki/linear-a/words/W/WI_TE_RO\|WI-TE-RO]] |  | personal name (unread) |  | unread |
+| [[wiki/linear-a/words/I/I_TI\|I-TI]] | ʾitti | with, at (comitative preposition) | CANDIDATE | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/V/VIR_plus_q_broken_end\|VIR+&#91;?&#93;]] |  | men, a counted personnel class | PROBABLE | PROBABLE (lexicon) |
+
+### Notes
+
+Verso of HT25a from the Villa Magazine (GORILA I 45). Broken at the top above KU-RO 16, which sums the lost upper entries (and possibly the unit-by-unit roster begun on HT25a). In the lower register, WI-TE-RO (WI underdotted in both copies) occupies the personnel-supervisor slot and remains unread; the two counted classes sum exactly to the recorded total (28 + 24 = 52).
+
+### Source
+
+- di Mino: KU-RO, I-TI, VIR+\[?\]
+- GORILA: HT25b
 
 ## Lexicon words citing this document
 

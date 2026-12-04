@@ -8,7 +8,7 @@ form: "SA-*323-MI"
 reading: ""
 attestations: ["HT29"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # SA-*323-MI
@@ -30,7 +30,7 @@ No reading. The record files this word as a personal name.
 
 ## As a name
 
-HT 29 .4 SA-\*323-MI 1, after DI-JA-I 2 (GORILA I 55). \*323 has no value. No reading.
+HT 29 .4 SA-\*323-MI 1, written over an erasure after DI-JA-I 2 (\*323 underdotted in copie tabulaire, GORILA I 55). \*323 has no established phonetic value and elsewhere functions as a transaction sign (HT 96a). No reading.
 
 ## Attestations
 

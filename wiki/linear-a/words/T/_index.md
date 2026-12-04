@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/T
 desc: "Words whose first sign begins with T."
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-03T19:34:22Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # wiki/linear-a/words/T
@@ -23,7 +23,7 @@ updated: 2026-12-03T19:34:22Z
 
 [[wiki/linear-a/words/T/TA_DI|TA_DI]]: dādī: my beloved, a name and name element. Lexicon, SPECULATIVE (tier 1).
 
-[[wiki/linear-a/words/T/TA_HIDE_plus_B|TA_HIDE_plus_B]]: Unread sign (compound, component read); 1 occurrence(s).
+[[wiki/linear-a/words/T/TA_HIDE_plus_B|TA_HIDE_plus_B]]: (logogram): TA-prefixed HIDE+B (MA 4a opening hide entry). Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/T/TA_I|TA_I]]: Taḫe: Taḫe 'Man' (Hurrian personal name). Lexicon, CANDIDATE (tier 2).
 
@@ -83,13 +83,13 @@ updated: 2026-12-03T19:34:22Z
 
 [[wiki/linear-a/words/T/TELA_plus_KU|TELA_plus_KU]]: (logogram): a kind of cloth: the cloth sign with KU. Lexicon, CANDIDATE (tier 2).
 
-[[wiki/linear-a/words/T/TELA_plus_SE|TELA_plus_SE]]: Unread sign (ligature, component read); 1 occurrence(s).
+[[wiki/linear-a/words/T/TELA_plus_SE|TELA_plus_SE]]: (logogram): cloth or textile of the SE kind (TELA with inscribed SE). Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/T/TELA_plus_TE|TELA_plus_TE]]: (logogram): a cloth contribution: the cloth sign with TE, short for terûmā 'contribution'. Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/T/TELA_plus_star312|TELA_plus_star312]]: (logogram): a kind of cloth: the cloth sign with *312 (BI), short for bitt 'a length of cloth'. Lexicon, CANDIDATE (tier 2).
 
-[[wiki/linear-a/words/T/TE_AROM|TE_AROM]]: Unread sign (compound, component read); 1 occurrence(s).
+[[wiki/linear-a/words/T/TE_AROM|TE_AROM]]: terûmā + AROM: contribution of aromatics (TE terûmā + aromatics ideogram *123/AROM). Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/T/TE_GRA_plus_F|TE_GRA_plus_F]]: Unread sign (compound, component read); 1 occurrence(s).
 
@@ -119,7 +119,7 @@ updated: 2026-12-03T19:34:22Z
 
 [[wiki/linear-a/words/T/TE_ZU|TE_ZU]]: Unread (role only): personal name; 1 occurrence(s).
 
-[[wiki/linear-a/words/T/TE_plus_RO|TE_plus_RO]]: Unread sign (ligature, component read); 1 occurrence(s).
+[[wiki/linear-a/words/T/TE_plus_RO|TE_plus_RO]]: terûmā rōš: principal contribution (TE ligatured with RO under TA-PA 'partners'). Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/T/TE_star301|TE_star301]]: Tēnā: Fig (personal name); a recipient in allocation lists. Lexicon, CANDIDATE (tier 2).
 
@@ -131,7 +131,7 @@ updated: 2026-12-03T19:34:22Z
 
 [[wiki/linear-a/words/T/TI_DU|TI_DU]]: ṭiṭṭu: malt, a jar's contents beside honey. Lexicon, SPECULATIVE (tier 1).
 
-[[wiki/linear-a/words/T/TI_DU_NI|TI_DU_NI]]: Unread (unread): no role; 1 occurrence(s).
+[[wiki/linear-a/words/T/TI_DU_NI|TI_DU_NI]]: Unread (role only): personal name; 1 occurrence(s).
 
 [[wiki/linear-a/words/T/TI_E|TI_E]]: Unread (unread): no role; 1 occurrence(s).
 
@@ -149,9 +149,9 @@ updated: 2026-12-03T19:34:22Z
 
 [[wiki/linear-a/words/T/TI_TI_KU|TI_TI_KU]]: tittuk(u) / tittōk: outpouring, pouring-out—(header) disbursed; (libation) may it be poured. Lexicon, CANDIDATE (tier 2).
 
-[[wiki/linear-a/words/T/TI_plus_A|TI_plus_A]]: Unread sign (ligature, component read); 2 occurrence(s).
+[[wiki/linear-a/words/T/TI_plus_A|TI_plus_A]]: (logogram): counted personnel class (summed into KU-RO workforce totals). Lexicon, SPECULATIVE (tier 1).
 
-[[wiki/linear-a/words/T/TI_plus_star412VAS|TI_plus_star412VAS]]: Unread sign (ligature, component read); 1 occurrence(s).
+[[wiki/linear-a/words/T/TI_plus_star412VAS|TI_plus_star412VAS]]: (logogram): TI-qualified one-handled ewer (*412VAS). Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/T/TO_MA_RO|TO_MA_RO]]: Tōmar: personal name, 'palm'. Lexicon, CANDIDATE (tier 2).
 

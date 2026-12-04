@@ -31,8 +31,8 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.24375017"
     description: "kaphtor 1.0.0"
-version: "1.3.2"
-date-released: "2026-11-24"
+version: "1.4.0"
+date-released: "2026-12-04"
 license:
   - Apache-2.0
   - CC-BY-4.0
@@ -52,7 +52,16 @@ references:
       - family-names: "di Mino"
         given-names: "Tom"
     year: 2026
-    doi: "10.5281/zenodo.21903481"
+    version: "2.7"
+    date-published: "2026-12-04"
+    doi: "10.5281/zenodo.24841119"
+    identifiers:
+      - type: doi
+        value: "10.5281/zenodo.24841119"
+        description: "Ya Diktu v2.7 (2026-12-04)"
+      - type: doi
+        value: "10.5281/zenodo.21903481"
+        description: "Ya Diktu, all versions"
     url: "https://www.minoanmystery.org/linear-a/ya-diktu-grammar-tom-di-mino.pdf"
   - type: blog
     title: "Opening Linear A"

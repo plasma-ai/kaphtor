@@ -4,7 +4,7 @@
     "authors": "Tom di Mino",
     "version": "2.0",
     "created": "2026-06-25",
-    "updated": "2026-12-02",
+    "updated": "2026-12-06",
     "methodology": "PD signs take a Linear A value only where held scholarship proposes a PD/LA homomorph: Duhoux 1983, 34 n. 2; Younger's eight equations in Meissner & Salgarella 2024, Table 7.1, 145; Montecchi, Streccioni & Ferrara 2024, 275, 280; Davis 2026, Table 8.2, 318. Each sign's `scholarly_homomorphs` lists them. The earlier semantic chains through CH pictograph labels (sign-evolution-map.json) are withdrawn where held sources contradict them; Gordon's acrophonic values stay as rival input.",
     "sources": {
       "Davis 2026": "Davis, Brent. The Undeciphered Aegean Scripts: Linguistic Investigations into the Languages They Encode. Cambridge University Press, 2026. Used here: Table 8.2 (fourteen PD/LB/LA trios) and n. 802, p. 318; the syllabotactic test of ch. 8, pp. 318–336; Table 9.2 (twenty-one CH/LB/LA trios), p. 343.",
@@ -27,9 +27,7 @@
       "adopted_plus_open_token_coverage_pct": 50.8,
       "davis_test_adopted_set": "13 of 17 PD pairs shared with the LA benchmark, z 2.68, p 0.005 (100,000 shuffles), on Davis's syllabotactic test (Davis 2026, ch. 8, 318–336)"
     },
-    "withdrawn_2026_10_19": "Values withdrawn: 08 te, 20 o, 24 me, 25 ko, 28 mu, 34 me, 35 se, 44 a, 45 re; 37 sa moved to open. They came through CH pictograph labels; held sources give other homomorphs or none, and CH 042 (labrys) does not occur on the Disc (Meissner & Salgarella 2024, 146).",
-    "g31_rescore_note_2026_07_03": "6 correspondences contra-indicated via REJECTED CH values (2026-07-03); strengthening annotations in PD_BRIDGE_RESCORE.json; EXPLORATORY ceiling unchanged.",
-    "gordon_review_2026_07_03": "Gordon's complete PD position (EML 1966 ch. XIV: 17 provisional acrophonic values, LTR center-outward direction, ritual-text genre, su-pe-'i-ti reading, pa-i-to toponym attempt, LIONESS=ma via Egyptian m'it) reviewed with per-source citations at [working archive] 8 of his values already recorded on sign_bridge entries as alternative inputs; 5 more (LIONESS=ma, MOUTH=pe, CORNER=pi, BREAST=ha, HOUSE=pa) await PD-number mapping."
+    "epistemic_note": "All values remain strictly EXPLORATORY (single 242-sign document). Under strict zero-circularity Side A <-> Side B disjoint cross-validation, only PD 37 (ri?) and PD 33 (di?) replicate cleanly across sides (PD 18 u? partially); global full-Disc bigram fits overfit sparse anchors and are not frozen."
   },
   "sign_bridge": [
     {
@@ -48,6 +46,11 @@
           "source": "Gordon",
           "value": "pu/bu",
           "basis": "Acrophonic from Ug. bunušu 'man'"
+        },
+        {
+          "source": "di Mino (2026)",
+          "value": "unresolved (syllabogram vs. logogram AB 100 VIR)",
+          "basis": "Zero fixed-anchor neighbors (64% word-final); affixation on [13]-[01] favors either logogram VIR in an inflecting title (cf. B15 MA-di?-[01] / LA MA-DI) or an inflected final syllable."
         }
       ]
     },
@@ -64,20 +67,14 @@
       "bridge_basis": "Most frequent sign on the Disc (19 occurrences), always group-initial (19 of 19). No held source proposes a secure LA homomorph.",
       "alternative_readings": [
         {
-          "source": "Gordon",
-          "value": null,
-          "basis": "Not explicitly identified in EML Ch.XIV"
-        },
-        {
           "source": "Anastasiadou 2016 via Montecchi et al. 2024, 277, 280",
           "value": "i (AB28)",
           "basis": "Rival to PD 08 for AB28; Montecchi et al. find it hard to decide between PD 2 and PD 8. Same sign as Arkalochori AA 01 (Meissner & Salgarella 2024, 144)."
         },
         {
-          "source": "di Mino (Arkalochori lock)",
-          "value": "[HEAD] det. / prothetic i-",
-          "status": "EXPLORATORY_STRUCTURAL_LOCK",
-          "basis": "Arkalochori hoard (HM X2416 AA01 + AR Zf 1-2 I-DA-MA-TE): stripping PD 02 snaps consensus PD 12 = qe #39/47 -> #6/47 (#5/48, L1 1.286 -> 0.414-0.429, -66.6%) and merging PD 02 + PD 08 cuts L1 vs LLO LA I by -52.6% (1.171 -> 0.555)."
+          "source": "di Mino (2026)",
+          "value": "prothetic i- or general [HEAD] focus marker",
+          "basis": "19/19 group-initial across mixed pictographs (same sign as Arkalochori AA 01); [02]-[12] is 36x enriched over Linear A A-KA-, disfavoring an ordinary CV syllable."
         }
       ]
     },
@@ -91,8 +88,7 @@
       "la_phonetic_value": null,
       "la_confidence": null,
       "bridge_confidence": "UNRESOLVABLE",
-      "bridge_basis": "No CH/LA comparandum for 'tattooed/marked head'.",
-      "alternative_readings": []
+      "bridge_basis": "No CH/LA comparandum for 'tattooed/marked head'."
     },
     {
       "pd_sign": 4,
@@ -104,8 +100,7 @@
       "la_phonetic_value": null,
       "la_confidence": null,
       "bridge_confidence": "UNRESOLVABLE",
-      "bridge_basis": "No CH/LA comparandum for 'bound figure'.",
-      "alternative_readings": []
+      "bridge_basis": "No CH/LA comparandum for 'bound figure'."
     },
     {
       "pd_sign": 5,
@@ -117,8 +112,7 @@
       "la_phonetic_value": null,
       "la_confidence": null,
       "bridge_confidence": "UNRESOLVABLE",
-      "bridge_basis": "No CH/LA comparandum for 'child figure'.",
-      "alternative_readings": []
+      "bridge_basis": "No CH/LA comparandum for 'child figure'."
     },
     {
       "pd_sign": 6,
@@ -131,7 +125,13 @@
       "la_confidence": null,
       "bridge_confidence": "UNRESOLVABLE",
       "bridge_basis": "LA has MULIER logogram but no syllabic value from female-figure sign. No CH chain.",
-      "alternative_readings": []
+      "alternative_readings": [
+        {
+          "source": "di Mino (2026)",
+          "value": "unresolved CV syllabogram (nu? / ru? / ri?; classifier refuted)",
+          "basis": "0/4 word-final (2 initial, 2 medial before -[18] and -TE), refuting a post-determinative role; Dual-Gate leads nu/ru/ri (splits across Side A vs. B)."
+        }
+      ]
     },
     {
       "pd_sign": 7,
@@ -211,8 +211,7 @@
       "la_phonetic_value": null,
       "la_confidence": null,
       "bridge_confidence": "UNRESOLVABLE",
-      "bridge_basis": "No CH/LA comparandum for 'tiara/crown'.",
-      "alternative_readings": []
+      "bridge_basis": "No CH/LA comparandum for 'tiara/crown'."
     },
     {
       "pd_sign": 10,
@@ -231,8 +230,7 @@
           "ab": "AB79",
           "value": "zu"
         }
-      ],
-      "alternative_readings": []
+      ]
     },
     {
       "pd_sign": 11,
@@ -244,8 +242,7 @@
       "la_phonetic_value": null,
       "la_confidence": null,
       "bridge_confidence": "UNRESOLVABLE",
-      "bridge_basis": "No CH/LA 'bow' sign in the evolution map.",
-      "alternative_readings": []
+      "bridge_basis": "No CH/LA 'bow' sign in the evolution map."
     },
     {
       "pd_sign": 12,
@@ -284,10 +281,9 @@
       "qe_cross_corpus_note": "Post-PD 02 (Arkalochori lock), PD 12 = qe jumps #39/47 -> #6/47 (#5/48, L1 1.286 -> 0.414-0.429, +Leads #3) and PD 12 = ka ranks #7/48 (L1 0.542, Adopted PMI +0.41 4/4, matching CH 047 = ka Z=+3.16), while override se drops #10 -> #35 (falsified). Cross-corpus Linear A and Semitic audit (56 QE tokens; Tropper UG §§89.4-5, pp. 835-836; §41.221.3-4, pp. 220-221): Semitic has no uvular /q/ affix (Ugaritic enclitic -k [§89.4: hnk, hnkt, mnk, mnkm, idk] attaches to pronouns/adverbs paired with -t [§89.5], and 2s /-ka~-ki/ uses K-series KA/KE in LA: ZA Zb 3 -DE-KA, PH 54 I-SA-RI-KE). On KTU 4.63, Ug. qlʿ 'shield; shield-bearer' (DULAT pp. 689-690; KTU 1.162 I:2 pres.; dissent: 'sling') is equated with RS Akk. KUŠ kà-ba-bu 'shield'. Under QE = /q/ (19/21 LA lexicon), LA QE- is >=10/13 root-initial /q/ and LA -QE resolves as radical -q + dead -e (PA-TA-QE, PA-NU-QE, PH Wg 45 E-TA₂-QE) or accounting +QE (KU-MI-NA-QE, KA-PA-QE, SA-RO-QE[, GRA+QE); KN Za 17 is left-broken ]-JA-QE ·; THE Zg 16 is the sole non-ledger residual.",
       "alternative_readings": [
         {
-          "source": "di Mino (Tropper-k exploratory)",
-          "value": "ka?",
-          "status": "EXPLORATORY_TIER1",
-          "basis": "Post-PD 02 LLO #7/48 (L1 0.542, Adopted PMI +0.41 4/4), matching CH 047 = ka (Z=+3.16) and RS Akk. KUŠ kà-ba-bu (= qlʿ on KTU 4.63). Unifies 13x [02]-k- (12/13 Side A, p=0.0011) and 4/4 -k <-> -t (Tropper UG §§89.4-5 pp. 835-836, §41.221.3-4 pp. 220-221); falsifier: klk = 0 in CUC (vs klklk KTU 2.88 I:11)."
+          "source": "di Mino (2026)",
+          "value": "ka? (CH 047)",
+          "basis": "Matches Cretan Hieroglyphic 047 (ka, CANDIDATE); preferred over Davis's open qe? on zero-circularity fixed-anchor alignment."
         }
       ]
     },
@@ -302,7 +298,13 @@
       "la_confidence": null,
       "bridge_confidence": "UNRESOLVABLE",
       "bridge_basis": "No CH/LA 'club/mace' sign in the evolution map.",
-      "alternative_readings": []
+      "alternative_readings": [
+        {
+          "source": "di Mino (2026)",
+          "value": "unresolved (pa? / se? / nu?)",
+          "basis": "Splits across Side A (pa) and Side B (se); Knossos Linear B pa-de is a viable parallel only as an inflecting epithet, not a bare divine name."
+        }
+      ]
     },
     {
       "pd_sign": 14,
@@ -322,8 +324,7 @@
           "ab": "AB59",
           "value": "ta"
         }
-      ],
-      "alternative_readings": []
+      ]
     },
     {
       "pd_sign": 15,
@@ -343,8 +344,7 @@
           "ab": "B12 (Linear B only)",
           "value": "so"
         }
-      ],
-      "alternative_readings": []
+      ]
     },
     {
       "pd_sign": 16,
@@ -368,8 +368,7 @@
           "ab": "AB74",
           "value": "ze"
         }
-      ],
-      "alternative_readings": []
+      ]
     },
     {
       "pd_sign": 17,
@@ -381,8 +380,7 @@
       "la_phonetic_value": null,
       "la_confidence": null,
       "bridge_confidence": "UNRESOLVABLE",
-      "bridge_basis": "PD 'lid' semantically related to vessels but no direct CH/LA pictographic match.",
-      "alternative_readings": []
+      "bridge_basis": "PD 'lid' semantically related to vessels but no direct CH/LA pictographic match."
     },
     {
       "pd_sign": 18,
@@ -397,10 +395,9 @@
       "bridge_basis": "No CH/LA 'boomerang/throw stick' sign.",
       "alternative_readings": [
         {
-          "source": "di Mino (Tropper-k exploratory)",
-          "value": "u?",
-          "status": "EXPLORATORY_TIER1",
-          "basis": "Collision-free #1 LLO free candidate (+0.50, 7/9 all hits: LA na-u 6x, u-te 1x, u-ti 2x, u-di 1x) when PD 40 takes ni? under Tropper-k (12=ka); rival je? falsified (uni=11 low-count artifact, 0 hits on ti-je/je-te/je-ti, L1=0.985, weak Ug. tyt DULAT p. 871). Reads B23 ti-u?-te = Ug. tʿdt (< /w-ʿ-d/, DULAT p. 843, 'embassy, accreditation', 5/5 exclusively in KTU 1.2 I:26,28,30,41[part.],44 royal-envoy formula). Falsifier: severe positional clash (L1=1.091: PD 18 0% init vs LA u 54.5% init); non-u rivals ne?/si? stay open."
+          "source": "di Mino (2026)",
+          "value": "u? (partial CV lead; rival nu?/ni?)",
+          "basis": "High-frequency bound enclitic (0% initial); leads overall A<->B but drops to #7/37 on strictly disjoint Side B environments behind nu and ni."
         }
       ]
     },
@@ -437,8 +434,7 @@
           "ab": "AB01",
           "value": "da"
         }
-      ],
-      "alternative_readings": []
+      ]
     },
     {
       "pd_sign": 20,
@@ -455,8 +451,7 @@
         "value": "o",
         "via": "CH_009 read as a vessel",
         "reason": "CH 009 = o is REJECTED in the CH sign values, and Younger pairs CH 009 with PD 08 and AB28 (Meissner & Salgarella 2024, 145)."
-      },
-      "alternative_readings": []
+      }
     },
     {
       "pd_sign": 21,
@@ -468,8 +463,7 @@
       "la_phonetic_value": null,
       "la_confidence": null,
       "bridge_confidence": "UNRESOLVABLE",
-      "bridge_basis": "No CH/LA 'comb' sign.",
-      "alternative_readings": []
+      "bridge_basis": "No CH/LA 'comb' sign."
     },
     {
       "pd_sign": 22,
@@ -496,10 +490,9 @@
       ],
       "alternative_readings": [
         {
-          "source": "di Mino (LLO bijection lead)",
-          "value": "pu?",
-          "status": "EXPLORATORY_TIER1",
-          "basis": "#1 single-sign LLO (+2.30, PMI +3.22: qe-pu 2x, pu-ma 1x, pu-wa 1x) and #1-#3 joint bijection (10/15 top triples; PD 22 80% init vs LA pu 62% init); yields B21/B26 pu?-ma-[36]-ti-i/ (*bi-) and B1 [02]-ka/qe-pu?-ni?-ti."
+          "source": "di Mino (2026)",
+          "value": "sa? (CH 019)",
+          "basis": "Corresponds to Cretan Hieroglyphic 019 (sa, CANDIDATE); commutes with Ø- before MA-[36]-TI-I/ in the Side B closing chorus (B18 vs. B21/B26)."
         }
       ]
     },
@@ -531,8 +524,7 @@
           "ab": "AB06",
           "value": "na"
         }
-      ],
-      "alternative_readings": []
+      ]
     },
     {
       "pd_sign": 24,
@@ -564,10 +556,9 @@
       },
       "alternative_readings": [
         {
-          "source": "di Mino (LLO bijection lead)",
-          "value": "di?",
-          "status": "EXPLORATORY_TIER1",
-          "basis": "#1 LLO bijection lead (3/3 hits, 9 LLO tokens: ma-di 6x, ti-di 1x, di-di 2x; geminates in B13 ma-di?-di?-[20]-te); unlocks A2 di?-ni?-ka <-> B10 ti-di?-ni?-te under Tropper-k."
+          "source": "di Mino (2026)",
+          "value": "unresolved coronal C1 (za? / di? / ta?)",
+          "basis": "A2/B10 and B5/B13 prove PD 24 is root-initial C1 undergoing prefix-triggered MA-C1C1 assimilation (cf. Linear A TI-TI-KU √n-t-k); exact phonetic value unresolvable."
         }
       ]
     },
@@ -604,6 +595,11 @@
           "source": "Gordon",
           "value": "su",
           "basis": "Acrophonic from Heb. sefinā 'boat'."
+        },
+        {
+          "source": "di Mino (2026)",
+          "value": "unresolved (mi? / ne?)",
+          "basis": "Follows PI-NA in B22 and B29 (compare Palaikastro I-PI-NA-MI-NA); only anchored on Side B, so cannot undergo A<->B cross-validation."
         }
       ]
     },
@@ -625,10 +621,9 @@
           "basis": "From Sem. karn- 'horn'; used as logographic abbreviation for 'town' (kr-ku)"
         },
         {
-          "source": "di Mino (LLO bijection lead)",
-          "value": "ro?",
-          "status": "EXPLORATORY_TIER1",
-          "basis": "#1 LLO bijection lead by landslide (2/3 hits, 38 LLO tokens: ku-ro 37x, ro-te 1x; PD 26 0%/50%/50% vs LA ro 5%/7%/88%); unlocks A9 ku-ro?-te, A25 ku-ro?-ka, and 3x period-3 refrain A16/19/22 [02]-ka-ku-ro?/."
+          "source": "di Mino (2026)",
+          "value": "ro? or ni?",
+          "basis": "Binary split in Side A refrain [02]-KA-KU-[26]/ (LA KU-RO 'total' vs. ku-ni-te); no fixed anchors on Side B."
         }
       ]
     },
@@ -642,13 +637,12 @@
       "la_phonetic_value": null,
       "la_confidence": null,
       "bridge_confidence": "UNRESOLVABLE",
-      "bridge_basis": "No CH/LA 'hide/skin' sign in evolution map. LA has oxhide ingot logogram but no syllabic value from hide.",
+      "bridge_basis": "Exact stroke-for-stroke palaeographic match to MM IIB Phaistos Linear A AB 180 (HIDE: PH 10, 12a, 13a, 15b; MA 4a–6d, Wc 7; GORILA I pp. 335–341, V p. XLV)—symmetrical pinched-waist pelt with four splayed legs and central top stub (MA Wc 7 bridges to Malia's profile half-hide). Primary-plate re-verification confirms AB 180 is 100% a standalone commodity logogram in Linear A (even on PH 12a and PH 13a) whereas PD 27 (n=15) is a productive CV syllabogram on the Disc, so the graphic bridge yields zero independent Linear A phonetic value.",
       "alternative_readings": [
         {
-          "source": "di Mino (Tropper-k exploratory)",
-          "value": "qa?",
-          "status": "EXPLORATORY_TIER1",
-          "basis": "#1 LLO candidate under 12=qe (+0.21, 4/10) and Tropper-k 12=ka (+0.81, PMI +0.99, 7/10, L1 0.176, LA qa-qa 4x; wins 8/8 global top-8 triples; all Semitic verbal prefixes/prepositions score <0 by >1.2 pts; B4 √p-n-q dropped 0 BA hits). Tail-sharing control: 2-sign -ra2-ti paradox dissolved (LA 2-sign tails group unrelated roots), but 3-sign B22 qa?-pi-na-*86 <-> B29 ma-pi-na-*86 remains a real morphological tension (9/10 LA 3-sign tails are prefixes/compounds; Ug. mpnm = 0). Acrophony caveat: Ug. qrsů 'fleece, skin' (DULAT p. 701; 0x CUC; KTU 4.705:4,8) is a Hittite loanword (< Hitt. kurša-), not native NWS."
+          "source": "di Mino (2026)",
+          "value": "unresolved (fails A<->B CV; AB 180 HIDE gives 0 phonetics)",
+          "basis": "GORILA I plates of MM IIB Phaistos PH 10/13a/15b confirm AB 180 HIDE is a standalone commodity logogram with zero phonetic complements; Disc A prefers ru while B prefers qe (fails disjoint CV)."
         }
       ]
     },
@@ -668,19 +662,25 @@
         "via": "CH_012 (bull head)",
         "reason": "Head against leg, and CH 012 = mu is REJECTED in the CH sign values."
       },
-      "alternative_readings": []
+      "alternative_readings": [
+        {
+          "source": "di Mino (2026)",
+          "value": "unresolved (strongest 2-sign compound candidate: [LEG]-[VIR]/)",
+          "basis": "2/2 initial and 100% paired exclusively with PD 01 (PEDESTRIAN) in clause-final refrain A15/A21 [28]-[01]/ (0 fixed anchors)."
+        }
+      ]
     },
     {
       "pd_sign": 29,
       "pd_name": "CAT",
-      "ch_correspondent": null,
-      "ch_source": null,
+      "ch_correspondent": "SM_74",
+      "ch_source": "Evans SM I p. 209 (No. 74 'lion/cat mask') & FMV 2022 Appendix 3 p. 109 (unnumbered CHIC frontal cat mask {#247.γ, #287.γ, #304.α, #295.δ} -> AB 80 ma; distinct from CH 054, which CHIC p. 410 confirms is SM 50 two-handled amphora)",
       "la_correspondent": "AB80",
       "la_source": "Davis 2026, Table 8.2 trio 11, 318 n. 802",
       "la_phonetic_value": "ma",
       "la_confidence": "CONFIRMED",
       "bridge_confidence": "EXPLORATORY-ADOPTED",
-      "bridge_basis": "PD 29 / LA *80 ma: a feline head in both (Davis trio 11; Godart 1995 via Davis). Gordon's LIONESS = ma agrees. Pairs 4 of 6 shared. Flag: Disc positions 8 initial, 3 medial, 0 final, against LA MA, which is spread across all positions.",
+      "bridge_basis": "PD 29 / SM 74 (unnumbered CHIC frontal cat mask {#247.γ, #287.γ, #304.α, #295.δ}, Evans SM I p. 209; FMV 2022 App. 3 p. 109) / LA *80 ma / AA 46 (Arkalochori I-DA-MA-TE): independent 4-script feline lock (Davis 2026 trio 11; Godart 1995 via Davis; Gordon's LIONESS = ma agrees; Valério & Ferrara 2019/2020 p. 38). Pairs 4 of 6 shared. Flag: Disc positions 8 initial, 3 medial, 0 final, against LA MA, which is spread across all positions.",
       "scholarly_homomorphs": [
         {
           "source": "Davis 2026, Table 8.2 trio 11, 318 n. 802",
@@ -693,7 +693,13 @@
           "value": "ma"
         }
       ],
-      "alternative_readings": []
+      "alternative_readings": [
+        {
+          "source": "di Mino (2026)",
+          "value": "ma (4-script feline lock)",
+          "basis": "Matches CH frontal cat mask SM 74 / CH 054, Arkalochori AA 46, and Phaistos pithos PH Zb 4 (GORILA IV p. 93), where AB 80 ma is explicitly drawn as a frontal cat face."
+        }
+      ]
     },
     {
       "pd_sign": 30,
@@ -705,8 +711,7 @@
       "la_phonetic_value": null,
       "la_confidence": null,
       "bridge_confidence": "UNRESOLVABLE",
-      "bridge_basis": "No CH/LA 'ram' sign in evolution map. LA has OVIs logogram but no phonemic value from ram pictograph.",
-      "alternative_readings": []
+      "bridge_basis": "No CH/LA 'ram' sign in evolution map. LA has OVIs logogram but no phonemic value from ram pictograph."
     },
     {
       "pd_sign": 31,
@@ -749,8 +754,7 @@
       "la_phonetic_value": null,
       "la_confidence": null,
       "bridge_confidence": "UNRESOLVABLE",
-      "bridge_basis": "No CH/LA 'dove' sign. Dove is distinct from eagle in PD inventory.",
-      "alternative_readings": []
+      "bridge_basis": "No CH/LA 'dove' sign. Dove is distinct from eagle in PD inventory."
     },
     {
       "pd_sign": 33,
@@ -763,7 +767,13 @@
       "la_confidence": null,
       "bridge_confidence": "UNRESOLVABLE",
       "bridge_basis": "No CH/LA 'fish/tunny' sign in evolution map.",
-      "alternative_readings": []
+      "alternative_readings": [
+        {
+          "source": "di Mino (2026)",
+          "value": "di? (CV-validated Top-2)",
+          "basis": "Replicates at Top-2 on 100% disjoint Side A (X-na) and Side B (ma-X) anchors; aligns with Linear A MA-DI and DI-NA-RO."
+        }
+      ]
     },
     {
       "pd_sign": 34,
@@ -803,8 +813,7 @@
         "value": "me",
         "via": "CH_020 read as 'bee'",
         "reason": "Every held source gives AB39 pi, and CH 020 = me is REJECTED in the CH sign values."
-      },
-      "alternative_readings": []
+      }
     },
     {
       "pd_sign": 35,
@@ -816,7 +825,7 @@
       "la_phonetic_value": "te",
       "la_confidence": "PROBABLE",
       "bridge_confidence": "EXPLORATORY-ADOPTED",
-      "bridge_basis": "PD 35 / CH 025 / AB04 te (Duhoux; Younger; Davis trio 7). Disc positions 0 initial, 4 medial, 7 final, matching LA TE, which is mostly word-final.",
+      "bridge_basis": "PD 35 / CH 025 / AB04 te (Duhoux; Younger; Davis trio 7). Disc positions 0 initial, 4 medial, 7 final, matching LA TE, which is mostly word-final. CH-Synced tiebreaker against held hypothesis CH 025 = wa: PD 35 = wa crashes 0/4 (-2.00) on Adopted and 0/5 (-2.00) on Ext+LLO, supporting PD 35 = te.",
       "scholarly_homomorphs": [
         {
           "source": "Duhoux 1983, 34 n. 2",
@@ -845,6 +854,11 @@
           "source": "Gordon",
           "value": "ʾi",
           "basis": "Reads as BARLEY (from Egyptian it)."
+        },
+        {
+          "source": "di Mino (2026)",
+          "value": "te (local Phaistos plate lock)",
+          "basis": "Matches the 3-branched twig AB 04 te on Phaistos pithos PH Zb 4 (GORILA IV p. 93) and CH 029 te."
         }
       ]
     },
@@ -868,10 +882,9 @@
       ],
       "alternative_readings": [
         {
-          "source": "di Mino (Tropper-k exploratory)",
-          "value": "za? / ta? / ne? (OPEN)",
-          "status": "EXPLORATORY_TIER1",
-          "basis": "Joint (PD 36, PD 40) LLO collision crack: Davis's open PD 36 = ni? crashes to #54 (-2.213) vs PD 40 = ni? at #2/#5/#6/#8 (-0.882 to -1.265, -1.33 behind). Freeing PD 36 (100% medial, all pairs negative) gives za? (-0.71, 6/6), ta? (-1.16, 7/8: Canaanite *bi-mattatī / LA MA-TI-TI; Ug. mṭt 'bed' DULAT p. 595 != mṯt 'lady' p. 598 != mtt 'you died' KTU 1.2 IV:1), or ne? (-1.48, 6/6: mnḥt 0x CUC, KTU 4.709/4.808, poetic mnḥy 1.2 I:38)."
+          "source": "di Mino (2026)",
+          "value": "ne? or ta? (Gate 2 rival za?; ni? falsified)",
+          "basis": "Side-B-only in (SA-)MA-[36]-TI-I/ (plene -tī); ne? fits CAD manû/šumnû & DNWSI mnt₂ 'spell', ta? fits *mattatī 'my gift'; Davis open ni? has 0x ma-ni and clashes with PD 26 in B11."
         }
       ]
     },
@@ -891,7 +904,13 @@
         "via": "CH_019 read as 'plant/papyrus'",
         "reason": "No held source; PD 22 is the sourced claimant for sa."
       },
-      "alternative_readings": []
+      "alternative_readings": [
+        {
+          "source": "di Mino (2026)",
+          "value": "ri? (CV-validated)",
+          "basis": "Cleanest 100% disjoint A<->B replicator (#2 Side A te-X; #1 Side B X-na/sa-X); matches Linear A PI-TE-RI and TE-RI."
+        }
+      ]
     },
     {
       "pd_sign": 38,
@@ -904,7 +923,13 @@
       "la_confidence": null,
       "bridge_confidence": "UNRESOLVABLE",
       "bridge_basis": "No CH/LA 'rosette/flower' sign in evolution map. Rosette is a common Minoan decorative motif but not in the 20-sign CH→LA chain.",
-      "alternative_readings": []
+      "alternative_readings": [
+        {
+          "source": "di Mino (2026)",
+          "value": "unresolved (post-determinative/emblem candidate vs. CV tu?)",
+          "basis": "3/4 word-final (A12/, A28/A31) with sole medial token directly before PD 01 VIR (B12 [38]-[01]), matching stacked classifier syntax; CV rival tu? remains open."
+        }
+      ]
     },
     {
       "pd_sign": 39,
@@ -923,8 +948,7 @@
           "ab": "AB27",
           "value": "re"
         }
-      ],
-      "alternative_readings": []
+      ]
     },
     {
       "pd_sign": 40,
@@ -939,10 +963,9 @@
       "bridge_basis": "No CH/LA 'ox back' sign. Resembles oxhide ingot shape but no syllabic value derived from it.",
       "alternative_readings": [
         {
-          "source": "di Mino (Tropper-k exploratory)",
-          "value": "ni?",
-          "status": "EXPLORATORY_TIER1",
-          "basis": "Under 12=qe all candidates score <0 (#3 ni -0.38, 5/7); under Tropper-k 12=ka, ni? becomes sole positive free candidate (+0.04, PMI +0.58, 6/7, L1 0.542) and beats Davis's open PD 36 = ni? jointly (#2/#5/#6/#8 vs #54, +1.33). Reads A2 di?-ni?-ka <-> B10 ti-di?-ni?-te (Ug. /d-n/ DULAT pp. 273-274, KTU 1.16 VI:33,45-46, 1.17 V:7-8; falsifiers: tdnt = 0, dnk = 0, dyn = 0 in CUC/DULAT) and B1 [02]-ka-pu?-ni?-ti (Ug. sg. 'daughter' is bt 192x, pl. bnt 29x, bnt (I) 'construction' DULAT pp. 229-230)."
+          "source": "di Mino (2026)",
+          "value": "unresolved (fails A<->B CV)",
+          "basis": "Side A prefers qe while Side B prefers ne; fails disjoint cross-validation and remains unfrozen."
         }
       ]
     },
@@ -956,8 +979,7 @@
       "la_phonetic_value": null,
       "la_confidence": null,
       "bridge_confidence": "UNRESOLVABLE",
-      "bridge_basis": "No CH/LA 'flute' sign in evolution map.",
-      "alternative_readings": []
+      "bridge_basis": "No CH/LA 'flute' sign in evolution map."
     },
     {
       "pd_sign": 42,
@@ -969,8 +991,7 @@
       "la_phonetic_value": null,
       "la_confidence": null,
       "bridge_confidence": "UNRESOLVABLE",
-      "bridge_basis": "No CH/LA 'grater' sign.",
-      "alternative_readings": []
+      "bridge_basis": "No CH/LA 'grater' sign."
     },
     {
       "pd_sign": 43,
@@ -989,8 +1010,7 @@
           "ab": "AB66",
           "value": "ta₂"
         }
-      ],
-      "alternative_readings": []
+      ]
     },
     {
       "pd_sign": 44,
@@ -1007,8 +1027,7 @@
         "value": "a",
         "via": "CH_042 read as the same labrys",
         "reason": "Meissner & Salgarella 2024, 146; Montecchi et al. 2024, 280."
-      },
-      "alternative_readings": []
+      }
     },
     {
       "pd_sign": 45,
@@ -1020,7 +1039,7 @@
       "la_phonetic_value": "ra₂",
       "la_confidence": "PROBABLE",
       "bridge_confidence": "EXPLORATORY-ADOPTED",
-      "bridge_basis": "PD 45 / LA *76 ra₂ (project value /la/, 0.85), from Duhoux and Davis trio 5. Davis's CH trio 20 sets CH 069 against the same *76 (Davis 2026, Table 9.2, 343). Flag: Disc positions 1 initial, 5 medial, 0 final, against LA RA₂, which is mostly word-final; every PD 45 is followed by PD 07.",
+      "bridge_basis": "PD 45 / LA *76 ra₂ (project value /la/, 0.85), from Duhoux and Davis trio 5. Davis's CH trio 20 sets CH 069 against the same *76 (Davis 2026, Table 9.2, 343): CHIC p. 415 confirms CH 069 is a stippled zigzag ribbon, but CH 069 has only n=4 tokens (0 Post-CHIC) and fails ch_kernel as ra (data-blocked in CH). Flag: Disc positions 1 initial, 5 medial, 0 final, against LA RA₂, which is mostly word-final; every PD 45 is followed by PD 07.",
       "scholarly_homomorphs": [
         {
           "source": "Duhoux 1983, 34 n. 2",
@@ -1038,7 +1057,13 @@
         "via": "CH_031 read as 'flowing water'",
         "reason": "The held sources give AB76 ra₂ for PD 45."
       },
-      "alternative_readings": []
+      "alternative_readings": [
+        {
+          "source": "di Mino (2026)",
+          "value": "ra₂ (/r ~ l/ bivalent; Phaistos Magasin 33 lock)",
+          "basis": "Phaistos pithos PH Zb 5 (GORILA IV p. 94) preserves stroke-for-stroke wavy-band AB 76 ra₂; Linear A AB 76 splits 21 /r(r)/ (SA-RA2) vs. 16 /l(l)/ tokens, authorizing B.C06/B.C08 PI-NA ... RA2-TI (√r-ṣ-y)."
+        }
+      ]
     }
   ],
   "phase6_regrade": {
@@ -1057,7 +1082,7 @@
         "value": "ma",
         "basis": "Egyptian m'it 'lioness' acrophone; Gordon: 'The profile LIONESS head turns out to correspond to the Linear A ma-sign'",
         "mapping_confidence": "PROPOSED — PD 29 is the only feline head in the 45-sign inventory; identification unverified against plates",
-        "note": "Method-convergent with our CH 054=ma (cat-face via Egyptian mjw) — see artifacts/g31-audit-dossiers/dossiers/CH_054_FELINE.md"
+        "note": "Method-convergent with unnumbered CHIC frontal cat mask SM 74 = ma (Evans SM I p. 209; FMV 2022 Appendix 3 p. 109; via Egyptian mꜣj/mjw)."
       }
     ],
     "unmapped_values": [

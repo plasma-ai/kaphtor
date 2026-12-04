@@ -5,7 +5,7 @@ desc: "Lexicon entries grouped by a consonantal browse key of their root."
 tags: ["linear-a", "ledger"]
 kind: "ledger"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-03T19:34:22Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # By root
@@ -44,15 +44,17 @@ Entries grouped by a consonantal key of their `root` field. The key is lossy: it
 | bʕl | b-ʿ-l | [[wiki/linear-a/words/P/PU_RA2\|PU-RA₂]] |
 | bṣ | b-ṣ | [[wiki/linear-a/words/P/PI_SA\|PI-SA]] |
 | bṣr | b-ṣ-r | [[wiki/linear-a/words/P/PA_SA_RI_JA\|PA-SA-RI-JA]] |
-| bṭn | b-ṭ-n | [[wiki/linear-a/words/star/star86_plus_star188\|\*86+\*188]], [[wiki/linear-a/words/star/star188\|\*188]], [[wiki/linear-a/words/star/star337_plus_star188\|\*337+\*188]], [[wiki/linear-a/words/P/PA3_star188\|PA₃-\*188]] |
+| bṭn | b-ṭ-n | [[wiki/linear-a/words/star/star86_plus_star188\|\*86+\*188]], [[wiki/linear-a/words/star/star188\|\*188]], [[wiki/linear-a/words/star/star188_plus_KU\|\*188+KU]], [[wiki/linear-a/words/star/star188_DU\|\*188-DU]], [[wiki/linear-a/words/star/star337_plus_star188\|\*337+\*188]], [[wiki/linear-a/words/P/PA3_star188\|PA₃-\*188]] |
 | bṭnšmn | b-ṭ-n + š-m-n | [[wiki/linear-a/words/star/star188_star308\|\*188-\*308]] |
 | dbb | d-b-b | [[wiki/linear-a/words/D/DU_PA3_NA\|DU-PA₃-NA]] |
 | dbr | d-b-r | [[wiki/linear-a/words/star/star307\|\*307]], [[wiki/linear-a/words/star/star307_plus_star307\|\*307+\*307]], [[wiki/linear-a/words/A/A_DU_star307_plus_star307\|A-DU \*307+\*307]], [[wiki/linear-a/words/D/DU_PU2_RE\|DU-PU₂-RE]], [[wiki/linear-a/words/O/OLE_star307\|OLE-\*307]], [[wiki/linear-a/words/V/VIR_plus_star307\|VIR+\*307]] |
 | dbrnwy | d-b-r + n-w-y | [[wiki/linear-a/words/star/star307_plus_star301\|\*307+\*301]] |
+| dbrqmḥ | d-b-r + q-m-ḥ | [[wiki/linear-a/words/star/star307_plus_star307_GRA_plus_QE\|\*307+\*307-GRA+QE]] |
 | dbš | d-b-š | [[wiki/linear-a/words/D/DI\|DI]] |
 | ddmpsdmdm | d-d-m (PS \*damdam-) | [[wiki/linear-a/words/D/DA_DU_MA_TA\|DA-DU-MA-TA]] |
 | dg | d-g | [[wiki/linear-a/words/D/DA_KA\|DA-KA]] |
 | dgn | d-g-n | [[wiki/linear-a/words/D/DA_KU_NA\|DA-KU-NA]], [[wiki/linear-a/words/G/GRA\|GRA]] |
+| dgndmʕ | d-g-n + d-m-ʿ | [[wiki/linear-a/words/G/GRA_plus_DA\|GRA+DA]] |
 | dhr | d-h-r | [[wiki/linear-a/words/A/A_DA_star21F_RI\|A-DA-\*21F-RI]] |
 | dkkdnsmrnlndddcd | adû (Akkadian, a Sumerian loan: á.du = ad-du-ú, CAD A/1 135) | [[wiki/linear-a/words/A/A_DU\|A-DU]] |
 | dlq | d-l-q | [[wiki/linear-a/words/D/DE_JU_KU\|DE-JU-KU]] |
@@ -60,6 +62,7 @@ Entries grouped by a consonantal key of their `root` field. The key is lossy: it
 | dmnsb | udm + -ī (nisbe) | [[wiki/linear-a/words/U/U_DI_MI\|U-DI-MI]] |
 | dmt | d-m-t | [[wiki/linear-a/words/D/DA_MA_TE\|DA-MA-TE]], [[wiki/linear-a/words/I/I_DA_MA_TE\|I-DA-MA-TE]] |
 | dmʕ | d-m-ʿ | [[wiki/linear-a/words/D/DA\|DA]], [[wiki/linear-a/words/D/DA_plus_star301\|DA+\*301]], [[wiki/linear-a/words/D/DA_ME\|DA-ME]] |
+| dmʕrʔš | d-m-ʿ + r-ʾ-š | [[wiki/linear-a/words/D/DA_plus_RO\|DA+RO]] |
 | dqq | d-q-q | [[wiki/linear-a/words/A/A_DI_KI_TE_TE\|A-DI-KI-TE-TE]], [[wiki/linear-a/words/D/DA_KI_TI\|DA-KI-TI]], [[wiki/linear-a/words/J/JA_DI_KI_TE_TE\|JA-DI-KI-TE-TE]], [[wiki/linear-a/words/J/JA_DI_KI_TU\|JA-DI-KI-TU]] |
 | drdʕ | d-r-d-ʿ | [[wiki/linear-a/words/D/DA_RI_DA\|DA-RI-DA]] |
 | drk | d-r-k | [[wiki/linear-a/words/U/U_DI_RI_KI\|U-DI-RI-KI]] |
@@ -116,6 +119,7 @@ Entries grouped by a consonantal key of their `root` field. The key is lossy: it
 | kpr | k-p-r | [[wiki/linear-a/words/K/KA_PA\|KA-PA]], [[wiki/linear-a/words/K/KA_PO_RU\|KA-PO-RU]], [[wiki/linear-a/words/K/KU_PA_RI\|KU-PA-RI]] |
 | kprqyp | k-p-r + q-y-p | [[wiki/linear-a/words/K/KA_PA_QE\|KA-PA-QE]] |
 | krb | k-r-b | [[wiki/linear-a/words/V/VIR_plus_KA\|VIR+KA]] |
+| krbwyn | k-r-b + w-y-n | [[wiki/linear-a/words/V/VIR_plus_KA_VIN\|VIR+KA-VIN]] |
 | krk | k-r-k | [[wiki/linear-a/words/K/KU_RU_KU\|KU-RU-KU]] |
 | krm | k-r-m | [[wiki/linear-a/words/K/KU_RU_MA\|KU-RU-MA]] |
 | krmpskrm | k-r-m (PS \*karm-) | [[wiki/linear-a/words/K/KU_RA_MU\|KU-RA-MU]] |
@@ -131,8 +135,8 @@ Entries grouped by a consonantal key of their `root` field. The key is lossy: it
 | ktr | k-t-r | [[wiki/linear-a/words/K/KA_TA_RE\|KA-TA-RE]] |
 | kwn | k-w-n | [[wiki/linear-a/words/K/KI_NU\|KI-NU]], [[wiki/linear-a/words/O/OLE_plus_KI\|OLE+KI]] |
 | kyl | k-y-l | [[wiki/linear-a/words/K/KA_I_RO\|KA-I-RO]] |
-| kšn | k-š-n | [[wiki/linear-a/words/star/star316\|\*316]] |
-| kʔs | k-ʾ-s | [[wiki/linear-a/words/star/star406VAS_plus_KE\|\*406VAS+KE]] |
+| kšn | k-š-n | [[wiki/linear-a/words/star/star316\|\*316]], [[wiki/linear-a/words/star/star316_plus_KI\|\*316+KI]] |
+| kʔs | k-ʾ-s | [[wiki/linear-a/words/star/star406_VS\|\*406-VS]], [[wiki/linear-a/words/star/star406VAS_plus_KE\|\*406VAS+KE]] |
 | kḏ | k + ḏ | [[wiki/linear-a/words/K/KA_star305\|KA-\*305]] |
 | kḥṯ | k-ḥ-ṯ | [[wiki/linear-a/words/K/KA_star314_SI\|KA-\*314-SI]] |
 | kṯn | Kuṯinu | [[wiki/linear-a/words/K/KU_ZU_NI\|KU-ZU-NI]] |
@@ -168,7 +172,7 @@ Entries grouped by a consonantal key of their `root` field. The key is lossy: it
 | ntk | n-t-k | [[wiki/linear-a/words/I/I_TI_TI_KU_NI\|I-TI-TI-KU-NI]], [[wiki/linear-a/words/T/TI_TI_KU\|TI-TI-KU]] |
 | ntn | n-t-n | [[wiki/linear-a/words/M/MA_TI_TI\|MA-TI-TI]], [[wiki/linear-a/words/N/NA_TU_star301_NE\|NA-TU-\*301-NE]] |
 | nwr | n-w-r | [[wiki/linear-a/words/star/star47_NU_RA_JA\|\*47-NU-RA-JA]], [[wiki/linear-a/words/star/star301_U_RA\|\*301-U-RA]], [[wiki/linear-a/words/J/JA_I_NWA_RO\|JA-I-NWA-RO]], [[wiki/linear-a/words/N/NU_RO\|NU-RO]] |
-| nwy | n-w-y | [[wiki/linear-a/words/star/star301\|\*301]], [[wiki/linear-a/words/A/A_TA_I_star301_WA_E\|A-TA-I-\*301-WA-E]], [[wiki/linear-a/words/A/A_TA_I_star301_WA_JA\|A-TA-I-\*301-WA-JA]], [[wiki/linear-a/words/I/I_NA_WA\|I-NA-WA]], [[wiki/linear-a/words/J/JA_TA_I_star301_U_JA\|JA-TA-I-\*301-U-JA]], [[wiki/linear-a/words/N/NU_WI\|NU-WI]] |
+| nwy | n-w-y | [[wiki/linear-a/words/star/star301\|\*301]], [[wiki/linear-a/words/star/star301_plus_star311\|\*301+\*311]], [[wiki/linear-a/words/A/A_TA_I_star301_WA_E\|A-TA-I-\*301-WA-E]], [[wiki/linear-a/words/A/A_TA_I_star301_WA_JA\|A-TA-I-\*301-WA-JA]], [[wiki/linear-a/words/I/I_NA_WA\|I-NA-WA]], [[wiki/linear-a/words/J/JA_TA_I_star301_U_JA\|JA-TA-I-\*301-U-JA]], [[wiki/linear-a/words/N/NU_WI\|NU-WI]] |
 | nwḥ | n-w-ḥ | [[wiki/linear-a/words/N/NI_JA_NU\|NI-JA-NU]] |
 | nwḥqyn | n-w-ḥ + q-y-n | [[wiki/linear-a/words/T/TA_NU_NI_KI_NA\|TA-NU-NI-KI-NA]] |
 | nyb | n-y-b | [[wiki/linear-a/words/N/NI_PI\|NI-PI]] |
@@ -196,6 +200,7 @@ Entries grouped by a consonantal key of their `root` field. The key is lossy: it
 | ptq | p-t-q | [[wiki/linear-a/words/P/PA_TA_QE\|PA-TA-QE]] |
 | pwq | p-w-q | [[wiki/linear-a/words/P/PU_KO\|PU-KO]] |
 | pwr | p-w-r | [[wiki/linear-a/words/P/PU_VIN\|PU-VIN]] |
+| pwt | p-w-t | [[wiki/linear-a/words/P/PU\|PU]] |
 | pʔtkll | p-ʾ-t + k-l-l | [[wiki/linear-a/words/P/PO_TO_KU_RO\|PO-TO-KU-RO]] |
 | pṭr | p-ṭ-r | [[wiki/linear-a/words/P/PI_TE_RI\|PI-TE-RI]] |
 | qbb | q-b-b | [[wiki/linear-a/words/Q/QA2_plus_q_plus_PU\|QA2+&#91;?&#93;+PU]], [[wiki/linear-a/words/Q/QA2_plus_q_plus_RE\|QA2+&#91;?&#93;+RE]], [[wiki/linear-a/words/Q/QA_PA3\|QA-PA₃]] |
@@ -204,6 +209,7 @@ Entries grouped by a consonantal key of their `root` field. The key is lossy: it
 | qlw | q-l-w | [[wiki/linear-a/words/Q/QA_RA2_WA\|QA-RA₂-WA]], [[wiki/linear-a/words/Q/QE_RA2_U\|QE-RA₂-U]] |
 | qml | q-m-l | [[wiki/linear-a/words/K/KU_MA_JU\|KU-MA-JU]] |
 | qmḥ | q-m-ḥ | [[wiki/linear-a/words/G/GRA_plus_QE\|GRA+QE]] |
+| qmḥprs | q-m-ḥ + p-r-s | [[wiki/linear-a/words/Q/QE_plus_GRA_plus_PA\|QE+GRA+PA]] |
 | qnw | q-n-w | [[wiki/linear-a/words/Q/QA_NU_MA\|QA-NU-MA]] |
 | qny | q-n-y | [[wiki/linear-a/words/K/KA_NA\|KA-NA]], [[wiki/linear-a/words/Q/QA_NE\|QA-NE]] |
 | qnyym | q-n-y + y-m | [[wiki/linear-a/words/K/KA_NI_JA_MI\|KA-NI-JA-MI]] |
@@ -242,13 +248,17 @@ Entries grouped by a consonantal key of their `root` field. The key is lossy: it
 | rqd | r-q-d | [[wiki/linear-a/words/R/RI_QE_TI\|RI-QE-TI]] |
 | rqq | r-q-q | [[wiki/linear-a/words/R/RU_KA\|RU-KA]] |
 | rqḥ | r-q-ḥ | [[wiki/linear-a/words/star/star401\|\*401]], [[wiki/linear-a/words/star/star401_plus_RU\|\*401+RU]], [[wiki/linear-a/words/O/OLE_plus_RI\|OLE+RI]], [[wiki/linear-a/words/R/RO_KE\|RO-KE]], [[wiki/linear-a/words/R/RO_QA\|RO-QA]], [[wiki/linear-a/words/V/VIN_plus_RA\|VIN+RA]] |
+| rqḥpdr | r-q-ḥ + p-d-r | [[wiki/linear-a/words/star/star401_plus_star304\|\*401+\*304]] |
+| rqḥrʔš | r-q-ḥ + r-ʔ-š | [[wiki/linear-a/words/star/star401_plus_RO\|\*401+RO]] |
 | rtm | r-t-m | [[wiki/linear-a/words/R/RI_TA_MA\|RI-TA-MA]] |
 | rtq | r-t-q | [[wiki/linear-a/words/star/star21F_RI_TU_QA\|\*21F-RI-TU-QA]] |
 | rwd | r-w-d | [[wiki/linear-a/words/R/RU_DI\|RU-DI]] |
-| rwm | r-w-m | [[wiki/linear-a/words/J/JA_RE_MI\|JA-RE-MI]], [[wiki/linear-a/words/J/JA_RU_MA_NE\|JA-RU-MA-NE]], [[wiki/linear-a/words/R/RU_MA\|RU-MA]], [[wiki/linear-a/words/R/RU_MA_TA\|RU-MA-TA]], [[wiki/linear-a/words/T/TE\|TE]], [[wiki/linear-a/words/T/TE_RI_MU\|TE-RI-MU]] |
+| rwm | r-w-m | [[wiki/linear-a/words/J/JA_RE_MI\|JA-RE-MI]], [[wiki/linear-a/words/J/JA_RU_MA_NE\|JA-RU-MA-NE]], [[wiki/linear-a/words/R/RU_MA\|RU-MA]], [[wiki/linear-a/words/R/RU_MA_TA\|RU-MA-TA]], [[wiki/linear-a/words/T/TE\|TE]], [[wiki/linear-a/words/T/TE_AROM\|TE-AROM]], [[wiki/linear-a/words/T/TE_RI_MU\|TE-RI-MU]] |
+| rwmrʔš | r-w-m + r-ʔ-š | [[wiki/linear-a/words/T/TE_plus_RO\|TE+RO]] |
 | rwy | r-w-y | [[wiki/linear-a/words/R/RU_JA\|RU-JA]] |
 | rzn | r-z-n | [[wiki/linear-a/words/R/RU_ZU_NA\|RU-ZU-NA]] |
 | rʔš | r-ʔ-š; r-ʾ-š | [[wiki/linear-a/words/R/RA_star164_TI\|RA-\*164-TI]], [[wiki/linear-a/words/R/RI_SE\|RI-SE]], [[wiki/linear-a/words/R/RI_SU_MA\|RI-SU-MA]], [[wiki/linear-a/words/R/RO\|RO]] |
+| rʔškrb | r-ʔ-š + k-r-b | [[wiki/linear-a/words/R/RO_VIR_plus_KA\|RO-VIR+KA]] |
 | rʕy | r-ʿ-y | [[wiki/linear-a/words/R/RO_E\|RO-E]] |
 | rʕydqq | r-ʿ-y + d-q-q | [[wiki/linear-a/words/R/RA_O_DI_KI\|RA-O-DI-KI]] |
 | rḥl | r-ḥ-l | [[wiki/linear-a/words/R/RA_star314_RA\|RA-\*314-RA]] |
@@ -290,7 +300,8 @@ Entries grouped by a consonantal key of their `root` field. The key is lossy: it
 | wr | wr | [[wiki/linear-a/words/P/P3_WR\|P3-WR]] |
 | wtdtqʕ | w-t-d + t-q-ʿ | [[wiki/linear-a/words/T/TI_DI_TE_QA_TI\|TI-DI-TE-QA-TI]] |
 | wtr | w-t-r | [[wiki/linear-a/words/U/U_TA_RO\|U-TA-RO]] |
-| wyn | w-y-n | [[wiki/linear-a/words/V/VIN\|VIN]], [[wiki/linear-a/words/W/WA_star362\|WA-\*362]] |
+| wyn | w-y-n | [[wiki/linear-a/words/V/VIN\|VIN]], [[wiki/linear-a/words/V/VIN_plus_WA\|VIN+WA]], [[wiki/linear-a/words/V/VINb_plus_WI\|VINb+WI]], [[wiki/linear-a/words/W/WA_star362\|WA-\*362]] |
+| wynrwm | w-y-n + r-w-m | [[wiki/linear-a/words/V/VIN_plus_TE\|VIN+TE]] |
 | wšn | w-š-n | [[wiki/linear-a/words/W/WI_SA_SA_NE\|WI-SA-SA-NE]] |
 | ybm | y-b-m | [[wiki/linear-a/words/I/I_JA_PA_ME\|I-JA-PA-ME]] |
 | yd | y-d; yadu; yidu | [[wiki/linear-a/words/I/I_DA\|I-DA]], [[wiki/linear-a/words/I/I_DA_A\|I-DA-A]], [[wiki/linear-a/words/I/I_DA_MI\|I-DA-MI]], [[wiki/linear-a/words/I/I_DU_TI\|I-DU-TI]], [[wiki/linear-a/words/I/I_DU_WI\|I-DU-WI]], [[wiki/linear-a/words/J/JA_DI\|JA-DI]], [[wiki/linear-a/words/J/JE_DI\|JE-DI]] |
@@ -320,7 +331,10 @@ Entries grouped by a consonantal key of their `root` field. The key is lossy: it
 | škn | š-k-n | [[wiki/linear-a/words/S/SI_KA\|SI-KA]] |
 | škt | š-k-t | [[wiki/linear-a/words/S/SE_KU_TU\|SE-KU-TU]] |
 | šm | š-m | [[wiki/linear-a/words/J/JA_SU_MA_TU\|JA-SU-MA-TU]] |
-| šmn | š-m-n | [[wiki/linear-a/words/star/star308\|\*308]], [[wiki/linear-a/words/O/OLE\|OLE]] |
+| šmn | š-m-n | [[wiki/linear-a/words/star/star308\|\*308]], [[wiki/linear-a/words/O/OLE\|OLE]], [[wiki/linear-a/words/O/OLE_plus_E\|OLE+E]] |
+| šmnkwn | š-m-n + k-w-n | [[wiki/linear-a/words/O/OLE_plus_KI_plus_ME\|OLE+KI+ME]] |
+| šmnkwnʕṣr | š-m-n + k-w-n + ʿ-ṣ-r | [[wiki/linear-a/words/O/OLE_plus_KI_plus_U\|OLE+KI+U]] |
+| šmnrqḥ | š-m-n + r-q-ḥ | [[wiki/linear-a/words/O/OLE_plus_RA\|OLE+RA]] |
 | šmpsʔšm | š-m (PS #621 \*(ʔi-)šim-) | [[wiki/linear-a/words/S/SI_MA\|SI-MA]] |
 | šmr | š-m-r | [[wiki/linear-a/words/S/SA_MA_RO\|SA-MA-RO]] |
 | šmʕ | š-m-ʿ | [[wiki/linear-a/words/J/JA_SA_MU\|JA-SA-MU]] |
@@ -334,8 +348,8 @@ Entries grouped by a consonantal key of their `root` field. The key is lossy: it
 | šty | š-t-y | [[wiki/linear-a/words/S/SI_TE_TU\|SI-TE-TU]] |
 | šwq | š-w-q | [[wiki/linear-a/words/A/A_SI_JA_KA\|A-SI-JA-KA]] |
 | šwyhwd | š-w-y + h-w-d | [[wiki/linear-a/words/S/SE_WA_AU_DE\|SE-WA-AU-DE]] |
-| šy | š-y | [[wiki/linear-a/words/S/SI\|SI]] |
-| šyr | š-y-r | [[wiki/linear-a/words/S/SI_RU_TE\|SI-RU-TE]] |
+| šy | š-y | [[wiki/linear-a/words/S/SI\|SI]], [[wiki/linear-a/words/S/SI_CYP\|SI-CYP]] |
+| šyr | š-y-r | [[wiki/linear-a/words/S/SI_RU_MA_RI_TA2\|SI-RU-MA-RI-TA₂]], [[wiki/linear-a/words/S/SI_RU_TE\|SI-RU-TE]] |
 | šyt | š-y-t | [[wiki/linear-a/words/S/SI_TU\|SI-TU]] |
 | ššm | š-š-m | [[wiki/linear-a/words/S/SA_SA_ME\|SA-SA-ME]] |
 | šḫwsmrnšḫcdš | š-ḫ-w (Sumerian šaḫ; CAD Š/1 102) | [[wiki/linear-a/words/S/SU\|SU]] |
@@ -406,6 +420,7 @@ Entries grouped by a consonantal key of their `root` field. The key is lossy: it
 | ʕṭw | ʿ-ṭ-w | [[wiki/linear-a/words/star/star306_TA_JE\|\*306-TA-JE]] |
 | ʕṯtr | ʿ-ṯ-t-r | [[wiki/linear-a/words/A/A_TA_RE\|A-TA-RE]], [[wiki/linear-a/words/A/A_TI_RU\|A-TI-RU]] |
 | θkr | θ-k-r | [[wiki/linear-a/words/S/SA\|SA]] |
+| θkrwyn | θ-k-r + w-y-n | [[wiki/linear-a/words/S/SA_VIN\|SA-VIN]] |
 | φαιστόςprgrksffxιστbks | Φαιστός (Pre-Greek, suffix -ιστ-; Beekes 2014, 39, 164) | [[wiki/linear-a/words/P/PA_I_TO\|PA-I-TO]] |
 | ḏ | ḏ | [[wiki/linear-a/words/D/DA_TU\|DA-TU]], [[wiki/linear-a/words/D/DU\|DU]], [[wiki/linear-a/words/Z/ZA_TI\|ZA-TI]] |
 | ḏdkꜣ | ḏd-kꜣ | [[wiki/linear-a/words/D/DI_DI_KA_SE\|DI-DI-KA-SE]] |
@@ -435,6 +450,7 @@ Entries grouped by a consonantal key of their `root` field. The key is lossy: it
 | ḥšš | ḥ-š-š | [[wiki/linear-a/words/A/A_SE_SI_NA\|A-SE-SI-NA]] |
 | ḫdkšqy | ḫ-d-k + š-q-y | [[wiki/linear-a/words/A/A_DA_KI_SI_KA\|A-DA-KI-SI-KA]] |
 | ḫmr | ḫ-m-r | [[wiki/linear-a/words/V/VIN_plus_KA\|VIN+KA]] |
+| ḫmʔ | ḫ-m-ʔ | [[wiki/linear-a/words/E/E_plus_KA\|E+KA]] |
 | ḫss | ḫ-s-s | [[wiki/linear-a/words/T/TA_SA_ZA\|TA-SA-ZA]] |
 | ḫtn | ḫ-t-n | [[wiki/linear-a/words/star/star21F_TU_NE\|\*21F-TU-NE]] |
 | ḳdr | ḳ-d-r | [[wiki/linear-a/words/K/KI_DA_RO\|KI-DA-RO]] |
@@ -468,6 +484,6 @@ Entries grouped by a consonantal key of their `root` field. The key is lossy: it
 | ṯwr | ṯ-w-r | [[wiki/linear-a/words/I/I_ZU_RI_NI_TA\|I-ZU-RI-NI-TA]], [[wiki/linear-a/words/T/TU\|TU]], [[wiki/linear-a/words/Z/ZU_RI_NI_MA\|ZU-RI-NI-MA]] |
 | ṯġrgt | \*ṯaġr- 'gate' | [[wiki/linear-a/words/T/TA\|TA]], [[wiki/linear-a/words/T/TA_RA\|TA-RA]] |
 | ṯ̣wrnšm | ṯ̣-w-r + n-š-m | [[wiki/linear-a/words/T/TU_RU_NU_SE_ME\|TU-RU-NU-SE-ME]] |
-| (no root) |  | [[wiki/linear-a/words/star/star21\|\*21]], [[wiki/linear-a/words/star/star21F\|\*21F]], [[wiki/linear-a/words/star/star21M\|\*21M]], [[wiki/linear-a/words/star/star22F\|\*22F]], [[wiki/linear-a/words/star/star22M\|\*22M]], [[wiki/linear-a/words/star/star86\|\*86]], [[wiki/linear-a/words/star/star118\|\*118]], [[wiki/linear-a/words/star/star131C\|\*131C]], [[wiki/linear-a/words/star/star164\|\*164]], [[wiki/linear-a/words/star/star305\|\*305]], [[wiki/linear-a/words/star/star305_WA_NA\|\*305-WA-NA]], [[wiki/linear-a/words/star/star317\|\*317]], [[wiki/linear-a/words/star/star318\|\*318]], [[wiki/linear-a/words/star/star319\|\*319]], [[wiki/linear-a/words/star/star326\|\*326]], [[wiki/linear-a/words/star/star327\|\*327]], [[wiki/linear-a/words/star/star338\|\*338]], [[wiki/linear-a/words/star/star408_VS\|\*408-VS]], [[wiki/linear-a/words/star/star409_VS\|\*409-VS]], [[wiki/linear-a/words/star/star411_VS\|\*411-VS]], [[wiki/linear-a/words/star/star417_VS\|\*417-VS]], [[wiki/linear-a/words/star/star418_plus_L2\|\*418+L2]], [[wiki/linear-a/words/star/starOLIV_plus_TU\|\*OLIV+TU]], [[wiki/linear-a/words/A/A_KI_PI_E_TE\|A-KI-PI-E-TE]], [[wiki/linear-a/words/A/A_RA_NA_RE\|A-RA-NA-RE]], [[wiki/linear-a/words/A/A_RE_DA_I\|A-RE-DA-I]], [[wiki/linear-a/words/A/A_RO_TE\|A-RO-TE]], [[wiki/linear-a/words/A/A_RU\|A-RU]], [[wiki/linear-a/words/A/A_RU_DA_RA\|A-RU-DA-RA]], [[wiki/linear-a/words/A/A_SE_TU_star21F\|A-SE-TU-\*21F]], [[wiki/linear-a/words/A/A_SU_JA\|A-SU-JA]], [[wiki/linear-a/words/C/CAP\|CAP]], [[wiki/linear-a/words/C/CYP\|CYP]], [[wiki/linear-a/words/D/DA_KU_SE_NE\|DA-KU-SE-NE]], [[wiki/linear-a/words/D/DA_KU_SE_NE_TI\|DA-KU-SE-NE-TI]], [[wiki/linear-a/words/D/DI_KI_SE\|DI-KI-SE]], [[wiki/linear-a/words/D/DI_PA_JA\|DI-PA-JA]], [[wiki/linear-a/words/G/GAL\|GAL]], [[wiki/linear-a/words/H/HIDE\|HIDE]], [[wiki/linear-a/words/I/I_KU_TA\|I-KU-TA]], [[wiki/linear-a/words/I/I_PA_SA_JA\|I-PA-SA-JA]], [[wiki/linear-a/words/J/JA_MI_DA_RE\|JA-MI-DA-RE]], [[wiki/linear-a/words/J/JA_TI_star321_broken_end\|JA-TI-\*321&#91;]], [[wiki/linear-a/words/J/JU_plus_star317_plus_QE\|JU+\*317+QE]], [[wiki/linear-a/words/K/KA_KI\|KA-KI]], [[wiki/linear-a/words/K/KA_QA\|KA-QA]], [[wiki/linear-a/words/K/KA_U_DE_TA\|KA-U-DE-TA]], [[wiki/linear-a/words/K/KA_U_ZU_NI\|KA-U-ZU-NI]], [[wiki/linear-a/words/K/KU_KU_DA_RA\|KU-KU-DA-RA]], [[wiki/linear-a/words/K/KU_PA_ZU\|KU-PA-ZU]], [[wiki/linear-a/words/K/KU_TU_KO_RE\|KU-TU-KO-RE]], [[wiki/linear-a/words/M/MA_RI\|MA-RI]], [[wiki/linear-a/words/M/MI_TA\|MI-TA]], [[wiki/linear-a/words/N/NI\|NI]], [[wiki/linear-a/words/O/O_TE_JA\|O-TE-JA]], [[wiki/linear-a/words/O/OLE_plus_QE_plus_DI\|OLE+QE+DI]], [[wiki/linear-a/words/P/PA_JA\|PA-JA]], [[wiki/linear-a/words/P/PA_JA_RE\|PA-JA-RE]], [[wiki/linear-a/words/P/PA_SE\|PA-SE]], [[wiki/linear-a/words/P/PA_SE_JA\|PA-SE-JA]], [[wiki/linear-a/words/P/PA_TA_DA\|PA-TA-DA]], [[wiki/linear-a/words/Q/QA_KI_SE_NU_TI\|QA-KI-SE-NU-TI]], [[wiki/linear-a/words/Q/QA_TI_DA_TE\|QA-TI-DA-TE]], [[wiki/linear-a/words/Q/QA_TI_KI\|QA-TI-KI]], [[wiki/linear-a/words/Q/QE_KA\|QE-KA]], [[wiki/linear-a/words/R/RI_KA_TA\|RI-KA-TA]], [[wiki/linear-a/words/R/RU_SA\|RU-SA]], [[wiki/linear-a/words/S/SA_RA_DI\|SA-RA-DI]], [[wiki/linear-a/words/S/SA_TA\|SA-TA]], [[wiki/linear-a/words/S/SE_SA_PA3\|SE-SA-PA₃]], [[wiki/linear-a/words/S/SUS\|SUS]], [[wiki/linear-a/words/T/TA_I\|TA-I]], [[wiki/linear-a/words/T/TA_I_NU_MA_PA\|TA-I-NU-MA-PA]], [[wiki/linear-a/words/T/TA_RI_NA\|TA-RI-NA]], [[wiki/linear-a/words/T/TA_TA\|TA-TA]], [[wiki/linear-a/words/T/TA_TI\|TA-TI]], [[wiki/linear-a/words/T/TA2_TA_RE\|TA₂-TA-RE]], [[wiki/linear-a/words/T/TA2_TI_TE\|TA₂-TI-TE]], [[wiki/linear-a/words/T/TE_THEZg5\|TE (THEZg5)]], [[wiki/linear-a/words/T/TE_KE\|TE-KE]], [[wiki/linear-a/words/T/TE_KI\|TE-KI]], [[wiki/linear-a/words/T/TELA_plus_star312\|TELA+\*312]], [[wiki/linear-a/words/T/TELA_plus_KU\|TELA+KU]], [[wiki/linear-a/words/T/TELA_plus_TE\|TELA+TE]], [[wiki/linear-a/words/T/TU_NU\|TU-NU]], [[wiki/linear-a/words/U/U_TI\|U-TI]], [[wiki/linear-a/words/U/U_TI_NU\|U-TI-NU]], [[wiki/linear-a/words/V/VIR_plus_star313\|VIR+\*313]], [[wiki/linear-a/words/V/VIR_plus_q_broken_end\|VIR+&#91;?&#93;]], [[wiki/linear-a/words/W/WA\|WA]], [[wiki/linear-a/words/W/WA_DI_NI\|WA-DI-NI]], [[wiki/linear-a/words/W/WI_NA_DU\|WI-NA-DU]], [[wiki/linear-a/words/W/WI_SA\|WI-SA]] |
+| (no root) |  | [[wiki/linear-a/words/star/star21\|\*21]], [[wiki/linear-a/words/star/star21F\|\*21F]], [[wiki/linear-a/words/star/star21M\|\*21M]], [[wiki/linear-a/words/star/star22F\|\*22F]], [[wiki/linear-a/words/star/star22M\|\*22M]], [[wiki/linear-a/words/star/star86\|\*86]], [[wiki/linear-a/words/star/star118\|\*118]], [[wiki/linear-a/words/star/star131C\|\*131C]], [[wiki/linear-a/words/star/star164\|\*164]], [[wiki/linear-a/words/star/star171\|\*171]], [[wiki/linear-a/words/star/star305\|\*305]], [[wiki/linear-a/words/star/star305_WA_NA\|\*305-WA-NA]], [[wiki/linear-a/words/star/star317\|\*317]], [[wiki/linear-a/words/star/star318\|\*318]], [[wiki/linear-a/words/star/star319\|\*319]], [[wiki/linear-a/words/star/star326\|\*326]], [[wiki/linear-a/words/star/star327\|\*327]], [[wiki/linear-a/words/star/star336\|\*336]], [[wiki/linear-a/words/star/star338\|\*338]], [[wiki/linear-a/words/star/star402_VS\|\*402-VS]], [[wiki/linear-a/words/star/star404_plus_A\|\*404+A]], [[wiki/linear-a/words/star/star405_plus\|\*405+Ω]], [[wiki/linear-a/words/star/star407_plus_A\|\*407+A]], [[wiki/linear-a/words/star/star408_VS\|\*408-VS]], [[wiki/linear-a/words/star/star409_VS\|\*409-VS]], [[wiki/linear-a/words/star/star410_VS\|\*410-VS]], [[wiki/linear-a/words/star/star411_VS\|\*411-VS]], [[wiki/linear-a/words/star/star412_plus_E\|\*412+E]], [[wiki/linear-a/words/star/star412_plus_F\|\*412+F]], [[wiki/linear-a/words/star/star413_plus_SU\|\*413+SU]], [[wiki/linear-a/words/star/star417_VS\|\*417-VS]], [[wiki/linear-a/words/star/star418_plus_L2\|\*418+L2]], [[wiki/linear-a/words/star/starOLIV_plus_TU\|\*OLIV+TU]], [[wiki/linear-a/words/A/A_KI_PI_E_TE\|A-KI-PI-E-TE]], [[wiki/linear-a/words/A/A_RA_NA_RE\|A-RA-NA-RE]], [[wiki/linear-a/words/A/A_RE_DA_I\|A-RE-DA-I]], [[wiki/linear-a/words/A/A_RO_TE\|A-RO-TE]], [[wiki/linear-a/words/A/A_RU\|A-RU]], [[wiki/linear-a/words/A/A_RU_DA_RA\|A-RU-DA-RA]], [[wiki/linear-a/words/A/A_SE_TU_star21F\|A-SE-TU-\*21F]], [[wiki/linear-a/words/A/A_SU_JA\|A-SU-JA]], [[wiki/linear-a/words/C/CAP\|CAP]], [[wiki/linear-a/words/C/CAPm_plus_KU\|CAPm+KU]], [[wiki/linear-a/words/C/CYP\|CYP]], [[wiki/linear-a/words/C/CYP_plus_K\|CYP+K]], [[wiki/linear-a/words/D/DA_KU_SE_NE\|DA-KU-SE-NE]], [[wiki/linear-a/words/D/DA_KU_SE_NE_TI\|DA-KU-SE-NE-TI]], [[wiki/linear-a/words/D/DI_KI_SE\|DI-KI-SE]], [[wiki/linear-a/words/D/DI_PA_JA\|DI-PA-JA]], [[wiki/linear-a/words/G/GAL\|GAL]], [[wiki/linear-a/words/G/GRA_plus_B\|GRA+B]], [[wiki/linear-a/words/G/GRA_plus_CAPm\|GRA+CAPm]], [[wiki/linear-a/words/G/GRA_plus_E\|GRA+E]], [[wiki/linear-a/words/G/GRA_plus_F\|GRA+F]], [[wiki/linear-a/words/G/GRA_plus_H\|GRA+H]], [[wiki/linear-a/words/G/GRA_plus_K_plus_L\|GRA+K+L]], [[wiki/linear-a/words/G/GRA_plus_L2\|GRA+L2]], [[wiki/linear-a/words/G/GRA_plus_L4_plus_L4\|GRA+L4+L4]], [[wiki/linear-a/words/H/HIDE\|HIDE]], [[wiki/linear-a/words/H/HIDE_plus_B\|HIDE+B]], [[wiki/linear-a/words/H/HIDE_plus_L\|HIDE+L]], [[wiki/linear-a/words/H/HIDE_plus_SA_plus_B\|HIDE+SA+B]], [[wiki/linear-a/words/H/HIDE_plus_SA_plus_L\|HIDE+SA+L]], [[wiki/linear-a/words/I/I_KU_TA\|I-KU-TA]], [[wiki/linear-a/words/I/I_PA_SA_JA\|I-PA-SA-JA]], [[wiki/linear-a/words/J/JA_MI_DA_RE\|JA-MI-DA-RE]], [[wiki/linear-a/words/J/JA_TI_star321_broken_end\|JA-TI-\*321&#91;]], [[wiki/linear-a/words/J/JU_plus_star317_plus_QE\|JU+\*317+QE]], [[wiki/linear-a/words/K/KA_KI\|KA-KI]], [[wiki/linear-a/words/K/KA_QA\|KA-QA]], [[wiki/linear-a/words/K/KA_U_DE_TA\|KA-U-DE-TA]], [[wiki/linear-a/words/K/KA_U_ZU_NI\|KA-U-ZU-NI]], [[wiki/linear-a/words/K/KU_KU_DA_RA\|KU-KU-DA-RA]], [[wiki/linear-a/words/K/KU_PA_ZU\|KU-PA-ZU]], [[wiki/linear-a/words/K/KU_TU_KO_RE\|KU-TU-KO-RE]], [[wiki/linear-a/words/M/MA_plus_MA\|MA+MA]], [[wiki/linear-a/words/M/MA_RI\|MA-RI]], [[wiki/linear-a/words/M/MI_TA\|MI-TA]], [[wiki/linear-a/words/N/NI\|NI]], [[wiki/linear-a/words/O/O_TE_JA\|O-TE-JA]], [[wiki/linear-a/words/O/OLE_plus_QE_plus_DI\|OLE+QE+DI]], [[wiki/linear-a/words/O/OLE_plus_QIf\|OLE+QIf]], [[wiki/linear-a/words/P/PA_JA\|PA-JA]], [[wiki/linear-a/words/P/PA_JA_RE\|PA-JA-RE]], [[wiki/linear-a/words/P/PA_SE\|PA-SE]], [[wiki/linear-a/words/P/PA_SE_JA\|PA-SE-JA]], [[wiki/linear-a/words/P/PA_TA_DA\|PA-TA-DA]], [[wiki/linear-a/words/Q/QA_KI_SE_NU_TI\|QA-KI-SE-NU-TI]], [[wiki/linear-a/words/Q/QA_TI_DA_TE\|QA-TI-DA-TE]], [[wiki/linear-a/words/Q/QA_TI_KI\|QA-TI-KI]], [[wiki/linear-a/words/Q/QE_KA\|QE-KA]], [[wiki/linear-a/words/Q/QI_plus_SI\|QI+SI]], [[wiki/linear-a/words/R/RI_KA_TA\|RI-KA-TA]], [[wiki/linear-a/words/R/RU_SA\|RU-SA]], [[wiki/linear-a/words/S/SA_RA_DI\|SA-RA-DI]], [[wiki/linear-a/words/S/SA_TA\|SA-TA]], [[wiki/linear-a/words/S/SE_SA_PA3\|SE-SA-PA₃]], [[wiki/linear-a/words/S/SI_plus_SE_NI\|SI+SE-NI]], [[wiki/linear-a/words/S/SUS\|SUS]], [[wiki/linear-a/words/S/SUS_plus_SI_plus_RE\|SUS+SI+RE]], [[wiki/linear-a/words/T/TA_HIDE_plus_B\|TA-HIDE+B]], [[wiki/linear-a/words/T/TA_I\|TA-I]], [[wiki/linear-a/words/T/TA_I_NU_MA_PA\|TA-I-NU-MA-PA]], [[wiki/linear-a/words/T/TA_RI_NA\|TA-RI-NA]], [[wiki/linear-a/words/T/TA_TA\|TA-TA]], [[wiki/linear-a/words/T/TA_TI\|TA-TI]], [[wiki/linear-a/words/T/TA2_TA_RE\|TA₂-TA-RE]], [[wiki/linear-a/words/T/TA2_TI_TE\|TA₂-TI-TE]], [[wiki/linear-a/words/T/TE_THEZg5\|TE (THEZg5)]], [[wiki/linear-a/words/T/TE_KE\|TE-KE]], [[wiki/linear-a/words/T/TE_KI\|TE-KI]], [[wiki/linear-a/words/T/TELA_plus_star312\|TELA+\*312]], [[wiki/linear-a/words/T/TELA_plus_KU\|TELA+KU]], [[wiki/linear-a/words/T/TELA_plus_SE\|TELA+SE]], [[wiki/linear-a/words/T/TELA_plus_TE\|TELA+TE]], [[wiki/linear-a/words/T/TI_plus_star412VAS\|TI+\*412VAS]], [[wiki/linear-a/words/T/TI_plus_A\|TI+A]], [[wiki/linear-a/words/T/TU_NU\|TU-NU]], [[wiki/linear-a/words/U/U_TI\|U-TI]], [[wiki/linear-a/words/U/U_TI_NU\|U-TI-NU]], [[wiki/linear-a/words/V/VIR_plus_star313\|VIR+\*313]], [[wiki/linear-a/words/V/VIR_plus_q_broken_end\|VIR+&#91;?&#93;]], [[wiki/linear-a/words/W/WA\|WA]], [[wiki/linear-a/words/W/WA_DI_NI\|WA-DI-NI]], [[wiki/linear-a/words/W/WI_NA_DU\|WI-NA-DU]], [[wiki/linear-a/words/W/WI_SA\|WI-SA]] |
 
 <!-- END kaphtor:record -->

@@ -2,7 +2,7 @@
 name: wiki/linear-a/inscriptions/HT/HTWc
 desc: "Inscriptions from Haghia Triada, series HTWc."
 created: 2026-10-24T16:17:50Z
-updated: 2026-11-24T04:22:04Z
+updated: 2026-12-07T02:29:41Z
 ---
 
 # wiki/linear-a/inscriptions/HT/HTWc
@@ -55,6 +55,6 @@ updated: 2026-11-24T04:22:04Z
 
 [[wiki/linear-a/inscriptions/HT/HTWc/HTWc3024|HTWc3024]]: Roundel, Haghia Triada, LMIB. Translation: complete (CANDIDATE).
 
-[[wiki/linear-a/inscriptions/HT/HTWc/HTWc_3018|HTWc_3018]]: Roundel, Haghia Triada, LMIB. Translation: none.
+[[wiki/linear-a/inscriptions/HT/HTWc/HTWc_3018|HTWc_3018]]: Roundel, Haghia Triada, LMIB. Translation: complete (CANDIDATE).
 
 ***

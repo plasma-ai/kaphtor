@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "incomplete"
 words: ["*319", "MA-TI-TI"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # HTZd157+156
@@ -40,8 +40,8 @@ updated: 2026-10-24T16:17:50Z
 Transliteration, line by line:
 
 1. WI-JA-SU-MA-TI-TI-\*319
-2. NE 1
-3. NE 1 ¹⁄₂
+2. \*319 1
+3. \*319 1 ¹⁄₂
 4. \*319 2 ¹⁄₄
 5. \*319 3 ³⁄₈
 6. TA-JA ¹⁄₁₆
@@ -50,8 +50,8 @@ Unicode (Linear A block):
 
 ```text
 𐘣𐘱𐘲𐙁𐘠𐘠𐙫
-𐘗𐄇
-𐘗𐄇𐝆
+𐙫𐄇
+𐙫𐄇𐝆
 𐙫𐄈𐝃
 𐙫𐄉𐝃𐝄
 𐘳𐘱𐝇𐝫

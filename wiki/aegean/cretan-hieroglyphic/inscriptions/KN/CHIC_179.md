@@ -9,7 +9,7 @@ site: "Knossos"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-03T00:51:40Z
+updated: 2026-12-07T17:00:05Z
 ---
 
 # CHIC_179 — Sealing #179
@@ -33,7 +33,7 @@ updated: 2026-12-03T00:51:40Z
 | Site | Knossos |
 | Site code | KN |
 | Date | MM II |
-| Museum | HM/Coll. G. 3454 |
+| Museum | HM 372 |
 | CMS reference | CMS II, 8, 29 |
 | Edition / page ref | CMS II, 8, 29. |
 | Transcription confidence | MEDIUM |
@@ -54,10 +54,10 @@ updated: 2026-12-03T00:51:40Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_SA\|A-SA]] | `042-019` | Tier 2 (CANDIDATE) | opening segment of the Archanes formula / sacral or administrative stem (extended as a-sa-re on CHIC_301) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_SA\|A-SA]] | `042-019` | Tier 2 (CANDIDATE) | opening segment of the Archanes formula, or short seal stem |
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

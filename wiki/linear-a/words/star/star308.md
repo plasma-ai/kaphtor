@@ -12,7 +12,7 @@ confidence_score: 0.7
 reading: "šamnu"
 attestations: ["HT123+124a", "HT123+124b", "HT23a", "HT32", "HT35", "HT26b", "HTZf167", "KH12", "KH85", "ARKH7"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # *308
@@ -65,18 +65,20 @@ di Mino; Uchitel 2016b; CAD Š/1; HALOT
 | [[wiki/linear-a/inscriptions/HT/HT/HT23a\|HT23a]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT32\|HT32]] | Haghia Triada | Tablet | incomplete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT35\|HT35]] | Haghia Triada | Tablet | incomplete |
-| [[wiki/linear-a/inscriptions/HT/HT/HT26b\|HT26b]] | Haghia Triada | Tablet | none; form not in transliteration |
+| [[wiki/linear-a/inscriptions/HT/HT/HT26b\|HT26b]] | Haghia Triada | Tablet | complete; form not in transliteration |
 | [[wiki/linear-a/inscriptions/HT/HTZf/HTZf167\|HTZf167]] | Haghia Triada | Metal object | none |
-| [[wiki/linear-a/inscriptions/KH/KH/KH12\|KH12]] | Khania | Tablet | none |
+| [[wiki/linear-a/inscriptions/KH/KH/KH12\|KH12]] | Khania | Tablet | complete |
 | [[wiki/linear-a/inscriptions/KH/KH/KH85\|KH85]] | Khania | Tablet | none |
-| [[wiki/linear-a/inscriptions/ARKH/ARKH/ARKH7\|ARKH7]] | Arkhanes | Tablet | none |
+| [[wiki/linear-a/inscriptions/ARKH/ARKH/ARKH7\|ARKH7]] | Arkhanes | Tablet | complete |
 
 ## In translations
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
+| [[wiki/linear-a/inscriptions/ARKH/ARKH/ARKH7\|ARKH7]] | šamnu | pressed oil, oil derivative (commodity modifier) | PROBABLE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT23a\|HT23a]] | šamnu | pressed oil, oil derivative | PROBABLE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT35\|HT35]] | šamnu | pressed oil, oil derivative—commodity modifier indicating oil extraction from base commodity | PROBABLE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT123_plus_124a\|HT123+124a]] | šamnu | pressed oil, oil derivative | PROBABLE |
+| [[wiki/linear-a/inscriptions/KH/KH/KH12\|KH12]] | šamnu | pressed oil, oil derivative—commodity modifier indicating oil extraction from base commodity | PROBABLE |
 
 <!-- END kaphtor:record -->

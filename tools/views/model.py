@@ -230,6 +230,7 @@ class Model:
     translations: dict[str, dict]
     sign_values: dict
     census_classes: dict
+    unread_excluded: dict[str, str] = field(default_factory=dict)
     sign_status: dict = field(default_factory=dict)
     attested_in: dict = field(default_factory=dict)       # corpus key -> lexicon forms citing it
     in_translations: dict = field(default_factory=dict)   # form -> [(translation id, normalized item)]
@@ -255,6 +256,7 @@ def load(folder: Path) -> Model:
         onomasticon=_keyed("onomasticon.json", _read(folder, "onomasticon.json")["entries"], "token"),
         unread=_keyed("unread_words.json", unread["entries"], "word"),
         unread_statuses=unread.get("statuses", {}),
+        unread_excluded=unread.get("excluded", {}),
         translations={doc: normalize_translation(doc, entry)
                       for doc, entry in _read(folder, "translations.json")["translations"].items()},
         sign_values=sign_values,

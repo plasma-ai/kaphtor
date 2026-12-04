@@ -8,7 +8,7 @@ form: "RI-*305"
 reading: ""
 attestations: ["HT146"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # RI-*305
@@ -30,7 +30,7 @@ No reading. The record files this word as a personal name.
 
 ## As a name
 
-HT 146 .3 RI-\*305 30, in a list of 30s (GORILA I 241). No reading.
+HT 146 .3 RI-\*305 30, intact undotted entry in a roster of thirties (GORILA I 241). Even with \*305 provisionally read da, a two-syllable stem RI-DA cannot isolate a name or language. No reading.
 
 ## Attestations
 

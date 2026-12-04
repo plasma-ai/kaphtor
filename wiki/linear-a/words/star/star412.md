@@ -12,7 +12,7 @@ confidence_score: 0.45
 reading: "ʾigān"
 attestations: ["MA10a", "MA10b", "MA10c", "PH9b"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # *412
@@ -45,6 +45,8 @@ Commodity logogram: \*412+E three times on MA 10, TI+\*412VAS once (MA 10b), \*4
 
 Rival: the E is a measure. MA 10a and MA 10c write the same jar with F inside it, counted after \*412+E each time, and GORILA's sign index lists 412VAS+E again under the fraction E and 412VAS+F under F (V 314, 318, 319). Weak point: the jar has one handle high at the left, a narrow neck and swelling shoulders, the outline of the Linear B ewer \*205, a-te-we (Ventris and Chadwick 1956, 324, 327), and no open bowl. See A-KA-NU.
 
+SigLA crop autopsy (MA 10a_3 vs. MA 10a_4) confirms that \*412+E (A 658) inscribes hook fraction A 704 (E = 1/4) paired in descending order with A 705 (F = 1/8) in \*412+F (A 659), NOT syllabogram AB 38 (E), falsifying the E = /ʔē-/ phonetic-complement argument and favoring the Linear B \*205VAS (a-te-we one-handled ewer) structural identification; see \*412+E and \*412+F.
+
 ### Cognates
 
 | Language | Comparison |
@@ -62,8 +64,8 @@ di Mino
 
 | Document | Site | Support | Translation |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/MA/MA/MA10a\|MA10a]] | Malia | 4-sided bar | none; form not in transliteration |
-| [[wiki/linear-a/inscriptions/MA/MA/MA10b\|MA10b]] | Malia | 4-sided bar | none; form not in transliteration |
+| [[wiki/linear-a/inscriptions/MA/MA/MA10a\|MA10a]] | Malia | 4-sided bar | complete; form not in transliteration |
+| [[wiki/linear-a/inscriptions/MA/MA/MA10b\|MA10b]] | Malia | 4-sided bar | complete; form not in transliteration |
 | [[wiki/linear-a/inscriptions/MA/MA/MA10c\|MA10c]] | Malia | 4-sided bar | none; form not in transliteration |
 | [[wiki/linear-a/inscriptions/PH/PH/PH9b\|PH9b]] | Phaistos | Tablet | none; form not in transliteration |
 

@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-07T03:27:58Z
 ---
 
 # CHIC_046 — Medallion #046
@@ -49,8 +49,23 @@ updated: 2026-11-30T18:47:11Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_023|CH_023]] (3-leaved flowering sprig on a sinuous stem).
 
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | 049-019-023 &gt;&lt; \| \*166 100 |
+| Words | TA\*-SA-RI\*, \*166 100 |
+| Notes | Single-commodity Knossos medallion pairing a 3-syllable heading with 100 vessels (\*166). Kept Tier 1 SPECULATIVE. |
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/TA_SA_RI\|TA\*-SA-RI\*]] | `049-019-023` | Tier 1 (SPECULATIVE) | cypress (resin or oil), heading 100 units of chalice \*166 |
+
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

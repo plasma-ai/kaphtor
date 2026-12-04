@@ -3,7 +3,7 @@ name: wiki/linear-a
 title: Linear A
 desc: Inscriptions, words and signs, with the generated ledgers.
 created: 2026-10-22T18:14:10Z
-updated: 2026-12-03T19:34:22Z
+updated: 2026-12-07T13:19:40Z
 ---
 
 # Linear A
@@ -33,20 +33,20 @@ updated: 2026-12-03T19:34:22Z
 ***
 
 <!-- BEGIN kaphtor:summary -->
-The Kaphtor Lexicon sets out the Linear A record as read in kaphtor: 737 words drawn from 1,719 corpus records
+The Kaphtor Lexicon sets out the Linear A record as read in kaphtor: 797 words drawn from 1,719 corpus records
 at 60 sites, each with its reading, the evidence for it, its tier and its rivals. The readings follow the Semitic
 decipherment of Cyrus Gordon and Tom di Mino, in which Minoan is Tinitic, an archaic branch of Central Semitic written
-in the syllabary whose values Linear B inherited. 632 words read as Semitic, 40 as Hurrian, 13 as
-Egyptian and 14 as Aegean loans or names, and 596 derive their Proto-Semitic root from its associated
+in the syllabary whose values Linear B inherited. 659 words read as Semitic, 40 as Hurrian, 13 as
+Egyptian and 15 as Aegean loans or names, and 623 derive their Proto-Semitic root from its associated
 database, so a reading runs from the tablet to its cognates.
 
 The tier carries the doubt. 19 readings are CONFIRMED, where logogram, sound and arithmetic agree; 79
-are PROBABLE, 278 CANDIDATE and 361 SPECULATIVE, and a reading rises one tier at a time, on new
-evidence. The words are filed by field: personal names (251), commodities (122), administrative
-terms (79), personnel (64), ritual (69), toponyms (44) and divine names
-(36). Beside them stand one page for every inscription, 530 of 655 translations, the
-384 names of the onomasticon, the signs with their 42 resolved and proposed values, and the 357
-legible words that have no reading yet, each with its witnesses. 83 of them are undamaged in every
+are PROBABLE, 294 CANDIDATE and 405 SPECULATIVE, and a reading rises one tier at a time, on new
+evidence. The words are filed by field: personal names (251), commodities (166), administrative
+terms (82), personnel (66), ritual (70), toponyms (44) and divine names
+(36). Beside them stand one page for every inscription, 591 of 716 translations, the
+395 names of the onomasticon, the signs with their 42 resolved and proposed values, and the 358
+legible words that have no reading yet, each with its witnesses. 84 of them are undamaged in every
 witness.
 <!-- END kaphtor:summary -->
 

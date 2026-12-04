@@ -8,7 +8,7 @@ form: "*301-NA"
 datasets: ["unread_words"]
 attestations: ["KH5"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # *301-NA
@@ -37,6 +37,6 @@ updated: 2026-10-24T16:17:50Z
 
 Status **role only** (classed by role only (onomasticon type or translation label), no reading); role personal name.
 
-KH 5 .3 WI-NA-DU · \*301̣-NA ·, \*301 dotted on the copie normalisée, the apparatus finding L48b a less satisfactory reading of the sign (GORILA III 25). Younger marks \*301 doubtful and sets \*301-NA in the logogram column (Younger, Linear A Texts). Sole attestation. Not readable.
+KH 5 .3 WI-NA-DU · \*301̣-NA ·, \*301 dotted on the copie normalisée, the apparatus finding L48b a less satisfactory reading of the sign (GORILA III 25). Younger marks \*301 doubtful and sets \*301-NA in the logogram column (Younger, Linear A Texts), which would also fit a logogram with phonetic complement -NA. Sole attestation. Not readable.
 
 <!-- END kaphtor:record -->

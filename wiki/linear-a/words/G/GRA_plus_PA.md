@@ -12,7 +12,7 @@ confidence_score: 0.45
 reading: "parīsu"
 attestations: ["HT43", "HT93a", "HT102", "HT120", "HT125b", "HT128a", "KH27", "PE1", "ZA6a", "ZA6b", "ZA11a", "ZA11b", "ZA18a", "ZA28"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-01T22:12:38Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # GRA+PA
@@ -65,14 +65,14 @@ di Mino; GlOS 2; Kamm 1963; DNWSI; CHD P
 | [[wiki/linear-a/inscriptions/HT/HT/HT102\|HT102]] | Haghia Triada | Tablet | incomplete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT120\|HT120]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT125b\|HT125b]] | Haghia Triada | Tablet | complete |
-| [[wiki/linear-a/inscriptions/HT/HT/HT128a\|HT128a]] | Haghia Triada | Tablet | none |
+| [[wiki/linear-a/inscriptions/HT/HT/HT128a\|HT128a]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/KH/KH/KH27\|KH27]] | Khania | Tablet | none |
 | [[wiki/linear-a/inscriptions/PE/PE/PE1\|PE1]] | Petras | Tablet | incomplete |
 | [[wiki/linear-a/inscriptions/ZA/ZA/ZA6a\|ZA6a]] | Zakros | Tablet | incomplete |
 | [[wiki/linear-a/inscriptions/ZA/ZA/ZA6b\|ZA6b]] | Zakros | Tablet | incomplete |
 | [[wiki/linear-a/inscriptions/ZA/ZA/ZA11a\|ZA11a]] | Zakros | Tablet | incomplete |
 | [[wiki/linear-a/inscriptions/ZA/ZA/ZA11b\|ZA11b]] | Zakros | Tablet | incomplete |
-| [[wiki/linear-a/inscriptions/ZA/ZA/ZA18a\|ZA18a]] | Zakros | Tablet | none |
+| [[wiki/linear-a/inscriptions/ZA/ZA/ZA18a\|ZA18a]] | Zakros | Tablet | complete |
 | [[wiki/linear-a/inscriptions/ZA/ZA/ZA28\|ZA28]] | Zakros | Tablet | none |
 
 ## In translations
@@ -83,10 +83,12 @@ di Mino; GlOS 2; Kamm 1963; DNWSI; CHD P
 | [[wiki/linear-a/inscriptions/HT/HT/HT93a\|HT93a]] |  | grain composite (unread) |  |
 | [[wiki/linear-a/inscriptions/HT/HT/HT102\|HT102]] | \[ideogram\] | parīsu, the half-gur grain measure |  |
 | [[wiki/linear-a/inscriptions/HT/HT/HT120\|HT120]] | \[ideogram\] | parīsu, the half-gur grain measure |  |
+| [[wiki/linear-a/inscriptions/HT/HT/HT128a\|HT128a]] | parīsu | parīsu, the half-gur grain measure | CANDIDATE |
 | [[wiki/linear-a/inscriptions/PE/PE/PE1\|PE1]] | \[ideogram\] | grain, parīsu measure, 26½ |  |
 | [[wiki/linear-a/inscriptions/PE/PE/PE1\|PE1]] | \[ideogram\] | grain, parīsu measure, 36 |  |
 | [[wiki/linear-a/inscriptions/ZA/ZA/ZA6a\|ZA6a]] | parīsu | grain, the half-gur measure | CANDIDATE |
 | [[wiki/linear-a/inscriptions/ZA/ZA/ZA11a\|ZA11a]] | parīsu | parīsu, the half-gur grain measure (CAD P 186; DULAT 671–672 prś) | CANDIDATE |
 | [[wiki/linear-a/inscriptions/ZA/ZA/ZA11b\|ZA11b]] | parīsu | parīsu, the half-gur grain measure (CAD P 186; DULAT 671–672 prś) | CANDIDATE |
+| [[wiki/linear-a/inscriptions/ZA/ZA/ZA18a\|ZA18a]] | parīsu | parīsu grain measure (half-gur) | CANDIDATE |
 
 <!-- END kaphtor:record -->

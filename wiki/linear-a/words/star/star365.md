@@ -8,7 +8,7 @@ form: "*365"
 datasets: ["unread_signs"]
 attestations: ["HTWa1849"]
 created: 2026-11-12T00:26:03Z
-updated: 2026-11-12T00:26:03Z
+updated: 2026-12-05T23:03:04Z
 ---
 
 # *365
@@ -31,6 +31,6 @@ updated: 2026-11-12T00:26:03Z
 
 A sign. Status **unread** (nothing on file).
 
-GORILA's countermark, alone on the nodule HT Wa 1849, one of A 365–370 on HT Wa 1849–1854 (Salgarella 2020, 309–12).
+GORILA countermark alone on HT Wa 1849 (A 365–370 on HT Wa 1849–1854; Salgarella 2020, 309–312). Seal-network locked via CMS II,6 no. 110 ("bird flying right") into the \*301 / ZE pastoral-camp bureau (13x \*301, 5x ZE, 2x J-\*301, 1x ¼, 1x \*365). Data-blocked hapax; no reading.
 
 <!-- END kaphtor:record -->

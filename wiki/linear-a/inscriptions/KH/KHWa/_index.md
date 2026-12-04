@@ -2,16 +2,16 @@
 name: wiki/linear-a/inscriptions/KH/KHWa
 desc: "Inscriptions from Khania, series KHWa."
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:29:41Z
 ---
 
 # wiki/linear-a/inscriptions/KH/KHWa
 
 [[wiki/linear-a/inscriptions/KH/_index|..]]
 
-[[wiki/linear-a/inscriptions/KH/KHWa/KHWa1001|KHWa1001]]: Nodule, Khania, LMIB. Translation: none.
+[[wiki/linear-a/inscriptions/KH/KHWa/KHWa1001|KHWa1001]]: Nodule, Khania, LMIB. Translation: complete (SPECULATIVE).
 
-[[wiki/linear-a/inscriptions/KH/KHWa/KHWa1002|KHWa1002]]: Nodule, Khania. Translation: none.
+[[wiki/linear-a/inscriptions/KH/KHWa/KHWa1002|KHWa1002]]: Nodule, Khania. Translation: complete (SPECULATIVE).
 
 [[wiki/linear-a/inscriptions/KH/KHWa/KHWa1003|KHWa1003]]: Nodule, Khania, LMIB. Translation: none.
 

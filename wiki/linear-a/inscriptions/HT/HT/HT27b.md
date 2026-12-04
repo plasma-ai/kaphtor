@@ -9,9 +9,9 @@ site: "Haghia Triada"
 support: "Tablet"
 period: "LMIB"
 translation: "incomplete"
-words: ["PA-SE", "SI", "VIN"]
+words: ["PA-SE", "SI", "VIN", "VIN+WA"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # HT27b
@@ -94,7 +94,7 @@ Two sections, headed by MI-DA and PA-SE. Each line names a commodity and then SA
 
 ## Lexicon words citing this document
 
-[[wiki/linear-a/words/P/PA_SE|PA-SE]], [[wiki/linear-a/words/S/SI|SI]], [[wiki/linear-a/words/V/VIN|VIN]].
+[[wiki/linear-a/words/P/PA_SE|PA-SE]], [[wiki/linear-a/words/S/SI|SI]], [[wiki/linear-a/words/V/VIN|VIN]], [[wiki/linear-a/words/V/VIN_plus_WA|VIN+WA]].
 
 ## Corpus note
 

@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-a/inscriptions/PE/PE/PE2
 title: "PE2"
-desc: "Tablet, Petras. Translation: none."
-tags: ["linear-a", "inscription", "translation-none", "tablet"]
+desc: "Tablet, Petras. Translation: complete (SPECULATIVE)."
+tags: ["linear-a", "inscription", "translation-complete", "tablet"]
 kind: "inscription"
 id: "PE2"
 site: "Petras"
 support: "Tablet"
 period: ""
-translation: "none"
+translation: "complete"
 words: ["A-*325-ZA", "A-RI-PA", "QA-QA-DA", "TAMIR", "TO-MI-RE"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # PE2
@@ -64,6 +64,30 @@ Unicode (Linear A block):
 𐘄𐘪𐘙𐄇
 𐝫
 ```
+
+## Translation
+
+**SPECULATIVE**, complete.
+
+> \[…\] 3⅓; RU-PI-\[…\]-\*305-MI 1⅛; the storehouse (ʾabūs) ¼; ʾAripāʾ ¼; head / capital (qaqqadu) ½; TO-ME ⅓; date-palm produce (tōmir) 1 \[…\].
+
+| Word | Reading | Gloss | Confidence | Lexicon |
+|---|---|---|---|---|
+| [[wiki/linear-a/words/R/RU_PI_q_star305_MI\|RU-PI-&#91;?&#93;-\*305-MI]] |  | broken word |  | unread |
+| [[wiki/linear-a/words/A/A_star325_ZA\|A-\*325-ZA]] | ʾabūs(a) | the stall, storehouse | CANDIDATE | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/A/A_RI_PA\|A-RI-PA]] | ʾaripāʾ | healer, of the Rephaim (√r-p-ʾ) | CANDIDATE | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/Q/QA_QA_DA\|QA-QA-DA]] | qaqqadu | head, top, capital (Akkadian qaqqadu(m)) | SPECULATIVE | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/T/TO_ME\|TO-ME]] |  | personal name (unread) |  | unread |
+| TO-\*49-RE | tōmir | date palm, its produce | CANDIDATE |  |
+
+### Notes
+
+Fractional ledger from Petras broken at top and bottom (Tsipopoulou and Hallager 1996, 30, Fig. 12). An orphan 3⅓ survives below the upper break. RU-PI-\[…\]-\*305-MI is damaged in its middle sign, and TO-ME (ME doubtful, sole attestation) remains unread. TO-\*49-RE writes the word elsewhere attested as TO-MI-RE (tōmir, date-palm produce).
+
+### Source
+
+- di Mino: A-\*325-ZA, A-RI-PA, QA-QA-DA, TO-\*49-RE
+- Tsipopoulou and Hallager 1996: PE2
 
 ## Lexicon words citing this document
 

@@ -12,7 +12,7 @@ confidence_score: 0.4
 reading: "kakkub"
 attestations: ["HT16", "HTWc3015", "HTWc3016"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # KA-KU-PA
@@ -64,7 +64,7 @@ di Mino; CAD K; Watson 1993; Watson 1995; Watson 1996b; DULAT; HALOT; MTT I/1; G
 
 | Document | Site | Support | Translation |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT16\|HT16]] | Haghia Triada | Tablet | none |
+| [[wiki/linear-a/inscriptions/HT/HT/HT16\|HT16]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HTWc/HTWc3015\|HTWc3015]] | Haghia Triada | Roundel | complete |
 | [[wiki/linear-a/inscriptions/HT/HTWc/HTWc3016\|HTWc3016]] | Haghia Triada | Roundel | complete |
 
@@ -72,6 +72,7 @@ di Mino; CAD K; Watson 1993; Watson 1995; Watson 1996b; DULAT; HALOT; MTT I/1; G
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
+| [[wiki/linear-a/inscriptions/HT/HT/HT16\|HT16]] | kakkub | flask, a small container for perfumed oil | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HTWc/HTWc3015\|HTWc3015]] | kakkub | flask (for perfumed oil); rival Kawkab 'Star', a place name | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HTWc/HTWc3016\|HTWc3016]] | kakkub | flask (for perfumed oil); rival Kawkab 'Star', a place name | CANDIDATE |
 

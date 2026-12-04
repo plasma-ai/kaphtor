@@ -12,7 +12,7 @@ reading: "Ruʿ-ʾil"
 attestations: 2
 status: "SPECULATIVE"
 created: 2026-12-04T02:02:51Z
-updated: 2026-12-04T02:02:51Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # RU*-RE (092-031)
@@ -29,7 +29,7 @@ updated: 2026-12-04T02:02:51Z
 |---|---|
 | Headword | RU\*-RE |
 | CH sequence | `092-031` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_092\|CH_092]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_031\|CH_031]]) |
-| Sign-value basis | 092=ru SPECULATIVE; 031=re CANDIDATE |
+| Sign-value basis | 092=ru SPECULATIVE; 031=re PROBABLE |
 | Proposed reading | Ruʿ-ʾil |
 | Meaning | Reuel, 'friend of El' (personal name) |
 | Root | r-ʿ-y + ʾil |
@@ -67,11 +67,11 @@ updated: 2026-12-04T02:02:51Z
 
 | Inscription | Site | Object | Material | Face | Sequence |
 |---|---|---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_065\|CHIC_065]] | Knossos | Barre à 4 faces (Hh) | clay | b | `X 092-031 1 042 \*161 Θ \*161 300 089 \*152 1` |
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_067\|CHIC_067]] | Knossos | Barre à 4 faces (Hh) | clay | c | `\]\*152 1 X 092-031 1` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_065\|CHIC_065]] | Knossos |  |  | b | `X 092-031 1 042 \*161 Θ \*161 300 089 \*152 1` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_067\|CHIC_067]] | Knossos |  |  | c | `\]\*152 1 X 092-031 1` |
 
 ## Notes
 
-CHIC_065 b: X ru-re 1, before a list of commodities; CHIC_067 c: X ru-re 1. Both are Knossos bars. On CHIC_065 the group is one of three marked with X and counted 1; another is ka-si\*, read as a cup, so the count does not decide between a person and an item. The editors note that the group on CHIC_065 is written right to left, perhaps over an erasure. CHIC_065 and CHIC_067 belong to one series of bars, Hh (08), and \*152 counted 1 stands on the same face as the group on both. The Hebrew form keeps -û- between the two parts, the vowel of the CH spelling. Weak points: 092 = ru is SPECULATIVE; the Amorite names have the element as riʿ- and none with El; the same two signs end the seal formula 036-092-031. Two documents, one site.
+CHIC_065 b: X ru-re 1, before a list of commodities; CHIC_067 c: X ru-re 1. Both are Knossos bars. On CHIC_065 the group is one of three marked with X and counted 1; another is ka-si\*, read as a cup, so the count does not decide between a person and an item.
 
 <!-- END kaphtor:record -->

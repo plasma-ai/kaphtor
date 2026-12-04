@@ -8,24 +8,24 @@
   },
   "stats": {
     "corpus_words": 719,
-    "read": 560,
-    "unread_listed": 357,
-    "by_status": {
-      "edge_overlap": 18,
-      "unread": 147,
-      "role_only": 192
+    "read": 559,
+    "excluded_tokens": {
+      "single-sign": 1368,
+      "damaged": 1158,
+      "numeral/punct": 1544,
+      "logogram": 340,
+      "ligature/logogram": 428
     },
-    "hapax": 347,
+    "unread_listed": 358,
+    "by_status": {
+      "unread": 147,
+      "role_only": 193,
+      "edge_overlap": 18
+    },
+    "hapax": 348,
     "repeated": 10,
     "cross_site": 4,
-    "surface_damaged": 274,
-    "excluded_tokens": {
-      "single-sign": 1369,
-      "numeral/punct": 1545,
-      "logogram": 340,
-      "damaged": 1157,
-      "ligature/logogram": 428
-    }
+    "surface_damaged": 274
   },
   "excluded": {
     "NU-MA-RE": "corpus splits *28B-NU-MA-RE (ZA4a, ZA5b, ZA15a); the word is lexicon JI-NU-MA-RE",
@@ -35,130 +35,6 @@
     "NA-MA-MA-TI-TI-*319": "corpus runs NA-MA-MA-TI-TI-*319 as one word on HTZd155; translations read NA-MA + MA-TI-TI + A319, the words lexicon NA-MA and MA-TI-TI"
   },
   "entries": [
-    {
-      "word": "*301-*301",
-      "signs": 2,
-      "status": "role_only",
-      "role": "personal_name",
-      "frequency": 2,
-      "attestations": [
-        "HTWa1029",
-        "HTWa1030"
-      ],
-      "sites": [
-        "Haghia Triada"
-      ],
-      "cross_site": false,
-      "note": "HT Wa 1029 and Wa 1030 are nodules with one *301 on face α and one on face γ, filed under nodules with two signs (GORILA II 9). The two signs stand on different faces and form no sign group. Not a word."
-    },
-    {
-      "word": "*805-MI",
-      "signs": 2,
-      "status": "role_only",
-      "role": "personal_name",
-      "frequency": 2,
-      "attestations": [
-        "KHWc2054",
-        "KHWc2055"
-      ],
-      "sites": [
-        "Khania"
-      ],
-      "cross_site": false,
-      "note": "KH Wc 2054 and Wc 2055, roundels: GORILA III 134 prints both as facsimiles only, with no transcription. Each carries one incised figure, a vertical stroke with a zigzag joined to a hooked sign, which Younger reads as the single ligature logogram *301̣+MỊ (*605), both components dotted, in the logogram column, with 5̣ and 6 seal impressions (Younger, Linear A Texts). A logogram on a receipt, not a sign group. Not a word."
-    },
-    {
-      "word": "A-MI",
-      "signs": 2,
-      "status": "role_only",
-      "role": "title",
-      "frequency": 2,
-      "attestations": [
-        "KH102",
-        "PH14b"
-      ],
-      "sites": [
-        "Khania",
-        "Phaistos"
-      ],
-      "cross_site": true,
-      "surface_damage": {
-        "KH102": [
-          "end"
-        ],
-        "PH14b": [
-          "end"
-        ]
-      },
-      "note": "Both attestations are damaged. KH102, a 2.5 × 1.6 cm LM I fragment, preserves two signs in part, A and 'presumably MI' (Hallager et al. 2014, PoDIA 7: 216, Fig. 11). PH14b (MM IIB lame) is retrograde: A-MỊ-[, MI dotted and broken after it (GORILA I 305 prints ]-MỊ-A in left-to-right order, Younger A-MI-[), so A-MI may begin a longer word (cf. A-MI-DA-O, A-MI-TA). Not readable."
-    },
-    {
-      "word": "KU-RE",
-      "signs": 2,
-      "status": "role_only",
-      "role": "personal_name",
-      "frequency": 2,
-      "attestations": [
-        "HT39",
-        "HT53b"
-      ],
-      "sites": [
-        "Haghia Triada"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "HT39": [
-          "end"
-        ],
-        "HT53b": [
-          "start",
-          "end"
-        ]
-      },
-      "note": "Both attestations are damaged. HT39 .3 KU-RẸ[, between SA-MA-TI 10 and KU-RO, RE dotted, broken after, no numeral (GORILA I 75). HT53b .4 ]KỤ-RE[, broken on both sides, KU dotted (GORILA I 103). Either may belong to a longer word: KU-RE-JU (HT39, HT117b), QA-KU-RE, QE-KU-RE. Not readable."
-    },
-    {
-      "word": "RE-TI",
-      "signs": 2,
-      "status": "role_only",
-      "role": "personal_name",
-      "frequency": 2,
-      "attestations": [
-        "MA2b",
-        "MIZb3"
-      ],
-      "sites": [
-        "Malia",
-        "Milos"
-      ],
-      "cross_site": true,
-      "surface_damage": {
-        "MA2b": [
-          "start"
-        ]
-      },
-      "note": "MA 2b .1 ]-RE-TI 4, broken before RE, the word running into the break (GORILA I 271). MI Zb 3, a jug handle, is a doubtful inscription for Younger (Linear A Texts, other texts) and RILA-S1 (D 9), and Donnelly reads its signs as the Cypro-Minoan sequence CM 023-082 (Donnelly 2026, 71–72). Not readable."
-    },
-    {
-      "word": "I-SE",
-      "signs": 2,
-      "status": "role_only",
-      "role": "personal_name",
-      "frequency": 2,
-      "attestations": [
-        "ZA6a"
-      ],
-      "sites": [
-        "Zakros"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "ZA6a": [
-          "end"
-        ]
-      },
-      "note": "ZA 6a .3 I-SẸ[, SE dotted, broken after, OLIV after the break (GORILA III 157). ZA 6a .9 ]20 I-SE at the end of the line, before .10 [·][, which the tabular copy joins to it as I-SE-[ (GORILA III 157). Not readable."
-    },
     {
       "word": "*164-RI-DA",
       "signs": 3,
@@ -171,7 +47,7 @@
         "Thera"
       ],
       "cross_site": false,
-      "note": "THE Zg 15, a discoid clay loom weight from Akrotiri (Pillar Pit 66P, early MM III), signs incised before firing. The report gives Karnava's reading AB 164a-53-01 and states that difficulties of reading leave doubts (Del Freo, Rapport 2016–2021, 106). RILA-S1 lists the piece among its doubtful inscriptions (D 26). *164 has no resolved value. Not readable."
+      "note": "THE Zg 15, a discoid clay loom weight from Akrotiri (Pillar Pit 66P, early MM III), signs incised before firing. The report gives Karnava's reading AB 164a-53-01 and states that difficulties of reading leave doubts (Del Freo, Rapport 2016–2021, 106). RILA-S1 lists the piece among its doubtful inscriptions (D 26). *164 has no resolved value (possibly a cloth logogram before a label RI-DA). Not readable."
     },
     {
       "word": "*188-*86",
@@ -207,25 +83,23 @@
       "note": "PSE Zb 1, a pithos shoulder fragment from Pseira (LM IB), broken at the right. Younger prints *188-DU-SE[ with DU and SE marked doubtful and reports Floyd's alternatives *188-A-I[ and *188-WA-I, the second and third signs doubtful in each (Younger, Linear A Texts). Sole attestation. Not readable."
     },
     {
-      "word": "*28B-TI-[?]",
+      "word": "*21F-JA-DU[",
       "signs": 3,
-      "status": "role_only",
-      "role": "personal_name",
-      "translation_label": "roster entry (unread)",
+      "status": "unread",
       "frequency": 1,
       "attestations": [
-        "HT62+73"
+        "HT84"
       ],
       "sites": [
         "Haghia Triada"
       ],
       "cross_site": false,
       "surface_damage": {
-        "HT62+73": [
+        "HT84": [
           "end"
         ]
       },
-      "note": "HT 62 .3 *28B-TI-[·] 6, a sign lost after TI (GORILA I 117). Not readable."
+      "note": "HT 84 .1 *21F-JA-DỤ[, heading the tablet: DU damaged at the right-hand break, traces of a further sign after it, both copies set [ after DU (GORILA I 129); SigLA sets an unread position there (QI-JA-DU · [?]). A sign is lost. Sole attestation. Not readable."
     },
     {
       "word": "*21F-TU-[?]",
@@ -247,6 +121,43 @@
       "note": "HT 94b .6 *21F-TU-[·] 1[, a sign lost after TU and a trace after the numeral (GORILA I 153). GORILA's note offers *21F-TU-NẸ. Not readable."
     },
     {
+      "word": "*28B-TI-[?]",
+      "signs": 3,
+      "status": "role_only",
+      "role": "personal_name",
+      "translation_label": "roster entry (unread)",
+      "frequency": 1,
+      "attestations": [
+        "HT62+73"
+      ],
+      "sites": [
+        "Haghia Triada"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "HT62+73": [
+          "end"
+        ]
+      },
+      "note": "HT 62 .3 *28B-TI-[·] 6, a sign lost after TI (GORILA I 117). Not readable."
+    },
+    {
+      "word": "*301-*301",
+      "signs": 2,
+      "status": "role_only",
+      "role": "personal_name",
+      "frequency": 2,
+      "attestations": [
+        "HTWa1029",
+        "HTWa1030"
+      ],
+      "sites": [
+        "Haghia Triada"
+      ],
+      "cross_site": false,
+      "note": "HT Wa 1029 and Wa 1030 are nodules with one *301 on face α and one on face γ, filed under nodules with two signs (GORILA II 9). The two signs stand on different faces and form no sign group. Not a word."
+    },
+    {
       "word": "*301-NA",
       "signs": 2,
       "status": "role_only",
@@ -259,7 +170,41 @@
         "Khania"
       ],
       "cross_site": false,
-      "note": "KH 5 .3 WI-NA-DU · *301̣-NA ·, *301 dotted on the copie normalisée, the apparatus finding L48b a less satisfactory reading of the sign (GORILA III 25). Younger marks *301 doubtful and sets *301-NA in the logogram column (Younger, Linear A Texts). Sole attestation. Not readable."
+      "note": "KH 5 .3 WI-NA-DU · *301̣-NA ·, *301 dotted on the copie normalisée, the apparatus finding L48b a less satisfactory reading of the sign (GORILA III 25). Younger marks *301 doubtful and sets *301-NA in the logogram column (Younger, Linear A Texts), which would also fit a logogram with phonetic complement -NA. Sole attestation. Not readable."
+    },
+    {
+      "word": "*301-SI",
+      "signs": 2,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "TIZb1"
+      ],
+      "sites": [
+        "Tiryns"
+      ],
+      "cross_site": false,
+      "note": "RILA-S1 D 16: TI Zb 1 doubtful; the *301 would be dextroverse and turned 90°, and the second sign recalls CM 1 026. The facsimile shows a chevron and a triangle, neither clearly *301 or SI. Not readable."
+    },
+    {
+      "word": "*304+PA-DA-*47-KU",
+      "signs": 4,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "HT127a"
+      ],
+      "sites": [
+        "Haghia Triada"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "HT127a": [
+          "start",
+          "end"
+        ]
+      },
+      "note": "GORILA I 218–219 reads ]*304+PA-DA-*47-KU[ as one group, alternatively ]*629-DA-*47-KU[. No divider licenses DA-*47-KU as an independent word. Not readable."
     },
     {
       "word": "*306-QE-DU",
@@ -302,21 +247,6 @@
       "note": "TY 2 .2 *309-DA-PỤ-[·] 10, DA set on *309, PU dotted, a sign lost after PU and an erasure after the numeral (GORILA I 324–325). Not readable."
     },
     {
-      "word": "*309-RU-JU-KI",
-      "signs": 4,
-      "status": "role_only",
-      "role": "personal_name",
-      "frequency": 1,
-      "attestations": [
-        "TY2"
-      ],
-      "sites": [
-        "Tylissos"
-      ],
-      "cross_site": false,
-      "note": "TY 2 .2–3 PA-DA-*309-RU-JU-KI 100: PA ends line 2, DA opens line 3, RU is written above *309, and the tabular copy sets the six signs as one entry with no divider (GORILA I 325). SigLA orders ru before *309. Every other syllabic entry on the tablet opens with *309, so this is a *309 entry with PA-DA before it, not a name. Not a word."
-    },
-    {
       "word": "*309-RI-JU-[?]",
       "signs": 4,
       "status": "unread",
@@ -334,6 +264,21 @@
         ]
       },
       "note": "TY 2 .3 *309+RI-JU[, RI joined to *309, broken after JU (GORILA I 325). Not readable."
+    },
+    {
+      "word": "*309-RU-JU-KI",
+      "signs": 4,
+      "status": "role_only",
+      "role": "personal_name",
+      "frequency": 1,
+      "attestations": [
+        "TY2"
+      ],
+      "sites": [
+        "Tylissos"
+      ],
+      "cross_site": false,
+      "note": "TY 2 .2–3 PA-DA-*309-RU-JU-KI 100: PA ends line 2, DA opens line 3, RU is written above *309, and the tabular copy sets the six signs as one entry with no divider (GORILA I 325). SigLA orders ru before *309. Every other syllabic entry on the tablet opens with *309, so this is a *309 entry with PA-DA before it, not a name. Not a word."
     },
     {
       "word": "*309-[?]-WA-JU",
@@ -355,6 +300,63 @@
       "note": "TY 2 .5 *309-RI-[·]-WẠ-JU, RI the AB53 hook on *309, a sign lost after it and WA dotted (GORILA I 325). Not readable."
     },
     {
+      "word": "*309B-[?]-KI-PU",
+      "signs": 4,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "TY2"
+      ],
+      "sites": [
+        "Tylissos"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "TY2": [
+          "interior"
+        ]
+      },
+      "note": "TY 2 .2 *309B-[·]-KI-PU 50, the first sign set above *309B lost, only vestiges in the drawing (GORILA I 324–325). Not readable."
+    },
+    {
+      "word": "*309B-[?]-PU-PI",
+      "signs": 4,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "TY2"
+      ],
+      "sites": [
+        "Tylissos"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "TY2": [
+          "interior"
+        ]
+      },
+      "note": "TY 2 .1 *309B-[ ]-PU-PI 5̣00, the sign set above *309B lost, the hundreds dotted, PI dotted in the tabular copy (GORILA I 324–325). The *34 is SigLA's. Not readable."
+    },
+    {
+      "word": "*309C-DA-[?]-JU",
+      "signs": 4,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "TY2"
+      ],
+      "sites": [
+        "Tylissos"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "TY2": [
+          "interior"
+        ]
+      },
+      "note": "TY 2 .4 *309C-DA-[·]-JU 17[, DA-[·]-JU set above *309C, the middle sign lost, the numeral broken after 17 (GORILA I 324–325). Not readable."
+    },
+    {
       "word": "*317-QE-*353",
       "signs": 3,
       "status": "unread",
@@ -369,6 +371,27 @@
       "note": "PH 9a, a pierced MM II tablet from Vano 25: *317, its axis drawn on into a dotted QE, then *353 and, set apart at the right, a fraction (GORILA I 298); the other face carries a vessel logogram and numerals. HT 89 writes *317 and QE as one ligature, JU+*317+QE 22, and ARKH 3a has *317 alone with numerals twice: a logogram with its QE rider. *353 occurs only here. Not a word."
     },
     {
+      "word": "*320-NA",
+      "signs": 2,
+      "status": "role_only",
+      "role": "personal_name",
+      "frequency": 1,
+      "attestations": [
+        "PH16a"
+      ],
+      "sites": [
+        "Phaistos"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "PH16a": [
+          "start",
+          "end"
+        ]
+      },
+      "note": "PH 16a .1 ]*320-NA[, broken on both sides, traces to the right, A 320 drawn as a ring on a Λ (GORILA I 307). Younger prints ]TI-NA-[ (Linear A Texts, other texts). Sole attestation. Not readable."
+    },
+    {
       "word": "*322-RI",
       "signs": 2,
       "status": "unread",
@@ -381,6 +404,20 @@
       ],
       "cross_site": false,
       "note": "HT 11a .3 *322-RI 1, RI written small at the upper right of *322, before KU-RO 10 (GORILA I 23). The copie normalisée leaves both signs undotted, the copie tabulaire dots *322. The HT 11a sign is a tall loop with a small hook on its right; the single sign of the Khania roundels KH Wc 2026, 2027 and 2098, the logogram ṢURRU, is a flat oval with an upright box (GORILA III 124, 141), another sign. *322 has no syllabic value. No reading."
+    },
+    {
+      "word": "*323-*317",
+      "signs": 2,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "HT96a"
+      ],
+      "sites": [
+        "Haghia Triada"
+      ],
+      "cross_site": false,
+      "note": "HT 96a .3 *323 *317 1, after RU-SA 4 (GORILA I 157). The drawing sets a dot between the two signs, and the copie tabulaire sets them in the two logogram columns, as it sets *323 and *344 on .4. Two logograms, not a sign group. Not a word."
     },
     {
       "word": "*323-*344",
@@ -433,25 +470,6 @@
       "note": "ZA 6a .1–2 *34-JU-TE-MI[, *34-JU at the end of .1 after *305-WA-NA *171 19, TE-MI at the start of .2, broken after MI, ]1̣80 after the break (GORILA III 157). Sole attestation. Not readable."
     },
     {
-      "word": "*309B-[?]-PU-PI",
-      "signs": 4,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "TY2"
-      ],
-      "sites": [
-        "Tylissos"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "TY2": [
-          "interior"
-        ]
-      },
-      "note": "TY 2 .1 *309B-[ ]-PU-PI 5̣00, the sign set above *309B lost, the hundreds dotted, PI dotted in the tabular copy (GORILA I 324–325). The *34 is SigLA's. Not readable."
-    },
-    {
       "word": "*355-E-*354",
       "signs": 3,
       "status": "unread",
@@ -479,6 +497,20 @@
       ],
       "cross_site": false,
       "note": "HT 24b .2 *539 *118 1, after ]*118 1¾ (.1, one sign lost on the left) and SI+ME-KI 1¾ (.1–2) (GORILA I 43). The copie tabulaire sets *539 as the entry and *118 in the logogram column before the numeral in all three entries. *118 is the commodity. Not a word."
+    },
+    {
+      "word": "*548-*615",
+      "signs": 2,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "KH103"
+      ],
+      "sites": [
+        "Khania"
+      ],
+      "cross_site": false,
+      "note": "KH 103 reads three logograms, A303 being the cyperus logogram (*303 in Younger's Khania transcriptions), followed by VIN. A run of logograms, not a sign group. Not a word."
     },
     {
       "word": "*554-*118",
@@ -511,6 +543,22 @@
       "note": "KH Wc 2065, roundel: GORILA III 138 prints a facsimile only, with no transcription. Younger reads the incised figure as the ligature logogram *301+*351 (*607), in the logogram column, with two seal impressions (Younger, Linear A Texts). A logogram on a receipt, not a sign group. Not a word."
     },
     {
+      "word": "*805-MI",
+      "signs": 2,
+      "status": "role_only",
+      "role": "personal_name",
+      "frequency": 2,
+      "attestations": [
+        "KHWc2054",
+        "KHWc2055"
+      ],
+      "sites": [
+        "Khania"
+      ],
+      "cross_site": false,
+      "note": "KH Wc 2054 and Wc 2055, roundels: GORILA III 134 prints both as facsimiles only, with no transcription. Each carries one incised figure, a vertical stroke with a zigzag joined to a hooked sign, which Younger reads as the single ligature logogram *301̣+MỊ (*605), both components dotted, in the logogram column, with 5̣ and 6 seal impressions (Younger, Linear A Texts). A logogram on a receipt, not a sign group. Not a word."
+    },
+    {
       "word": "*810-PI-KA",
       "signs": 3,
       "status": "role_only",
@@ -524,6 +572,23 @@
       ],
       "cross_site": false,
       "note": "KH Wc 2123, roundel found out of context in a Geometric levelling deposit: the editors read [[A 373, PI-KA]], all three signs erased before the seal impressions, the first an isolated bird-shaped sign they number A 373 and tentatively take for a new sign and an ideogram, set apart from PI-KA (Andreadaki-Vlasaki & Hallager 2007, 13–14, Fig. 5). Del Freo and Zurbach tentatively take A 373 for a variant of the tripod logogram (Del Freo, Rapport 2016–2021, 100). The listed group joins the isolated sign to PI-KA. Not a word."
+    },
+    {
+      "word": "*86-RO",
+      "signs": 2,
+      "status": "unread",
+      "frequency": 4,
+      "attestations": [
+        "KHWa1013",
+        "KHWa1014",
+        "KHWa1015",
+        "KHWa1016"
+      ],
+      "sites": [
+        "Khania"
+      ],
+      "cross_site": false,
+      "note": "KH Wa 1013, 1014, 1015 and 1016 are LM IB nodules from Khania, each with *86 on face α and RO on face γ, the two signs printed apart (GORILA III 108); SigLA files each face as its own word. On KH Wa 1001–1002 the same faces carry separate items, *316+KI on α and DA+RO on γ. The two signs stand on different faces and form no sign group. Not a word."
     },
     {
       "word": "*86-SI-*118-KA",
@@ -551,7 +616,7 @@
         "Haghia Triada"
       ],
       "cross_site": false,
-      "note": "HT 140 .1 *86-SỊ-NI · 1̣[ ], SI dotted, the numeral dotted and broken after it, after U-*34-SI : (GORILA I 237). The apparatus allows NI to be the logogram, and Uchitel divides *86 SI, the ship sign and SI, from NI 'figs' 1[ (2016b, 12–13). Sole attestation. Not readable."
+      "note": "HT 140 .1 *86-SỊ-NI · 1̣[ ], SI dotted, the numeral dotted and broken after it, after U-*34-SI : (GORILA I 237). The apparatus allows NI to be the logogram, and Uchitel divides *86 SI, the ship sign and SI, from NI 'figs' 1[ (2016b, 12–13), paralleling HT 11b (*86 · KA 40) and KH Wa 1013–1016. Neither syllabic *86 = NA nor Melena's DA-WA yields a secure word. Sole attestation. Not readable."
     },
     {
       "word": "A-*301",
@@ -586,7 +651,7 @@
         "Tylissos"
       ],
       "cross_site": false,
-      "note": "TY Zb 4, pithos, below the rim, the only text: A-*301̣-KI-TA-A, *301 dotted on both copies, an erasure [[ ]] between A and *301 (GORILA IV 109). Younger records the same erasure (Younger, Linear A Texts). Sole attestation. Not readable."
+      "note": "TY Zb 4, pithos, below the rim, the only text: A-*301̣-KI-TA-A, *301 dotted on both copies, an erasure [[ ]] between A and *301 (GORILA IV 109). Younger records the same erasure (Younger, Linear A Texts). Even with *301 read na, A-NA-KI-TA-A has no Bronze Age name parallel. Sole attestation. Not readable."
     },
     {
       "word": "A-DA",
@@ -601,6 +666,25 @@
       ],
       "cross_site": false,
       "note": "TY 3a .5 Ạ-DA OLE+U 21, A dotted on both copies, the first entry below the ruling under .4, before a second oil entry broken at the right (GORILA I 327). Younger marks A doubtful (Younger, Linear A Texts). Sole attestation. Not readable."
+    },
+    {
+      "word": "A-DI-KI-TE-[",
+      "signs": 4,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "PKZa12"
+      ],
+      "sites": [
+        "Palaikastro"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "PKZa12": [
+          "end"
+        ]
+      },
+      "note": "PK Za 12 a A-TA-I-*301-WA-JA · A-DI-KI-TẸ-[, TE damaged, no divider, the surface after it lost to the edge (GORILA IV 36–38). Likely A-DI-KI-TE-TE, whole on PK Za 11; see the lexicon entry. Sole attestation. Not readable."
     },
     {
       "word": "A-DI-NE",
@@ -621,6 +705,25 @@
         ]
       },
       "note": "KH83 .1 A-DI-NE[, signs undotted, broken after NE, preceded by an unidentified trace at the left break (GORILA III 99). The tablet is a palimpsest (GORILA III 98). Sole attestation. Not readable."
+    },
+    {
+      "word": "A-DU-KO-[MI]",
+      "signs": 3,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "ZAWc2"
+      ],
+      "sites": [
+        "Zakros"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "ZAWc2": [
+          "end"
+        ]
+      },
+      "note": "ZA Wc 2 line 1 A-TI-KA-A, line 2 DU-KO-⟦MI⟧ (GORILA II 98). A ends line 1 and DU-KO opens line 2; the division after KA is editorial. DU is dotted and MI stands in erasure brackets. Not readable."
     },
     {
       "word": "A-DU-RE",
@@ -666,6 +769,25 @@
       "note": "KH 11 .1 A-DU-[·]-ZA, CYP and a fraction, the third sign lost; the apparatus finds A-DU-RE-ZA possible (GORILA III 39). It heads issues of cyperus, SU, wine and *306; .3 *306 4 and CYP follow A-DU-RE[ on KH 4 .2 as well (GORILA III 25). On HT 88 .1, A-DU VIR+KA 20 is followed by RE-ZA 6, RE over an erasure (GORILA I 139). Davis writes A-DU-RE-ZA with GORILA's dotted RE and pairs it with DU-RE-ZA-SE as evidence for affixes (2026, 46); Hogan's Table 4.3 makes the list a transfer to A-DU (2026, 81). The facsimile shows one upright in the gap, its top lost in the damage, and no divider. Not readable."
     },
     {
+      "word": "A-DU[",
+      "signs": 2,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "KH23"
+      ],
+      "sites": [
+        "Khania"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "KH23": [
+          "end"
+        ]
+      },
+      "note": "KH 23 .1 A-DU[ and .2 CYP[ ] [, the lower part lost: the editors set [ after DU, at the right-hand fracture, and note traces after CYP (GORILA III 56–57). A-DU[ may begin a longer word, as A-DU-RE[ (KH 4) and A-DU-[?]-ZA (KH 11) at the same site; A-DU stands whole on seven Haghia Triada tablets. Not readable."
+    },
+    {
       "word": "A-I",
       "signs": 2,
       "status": "role_only",
@@ -684,6 +806,25 @@
         ]
       },
       "note": "HT115b .4 A-Ị-[··] 1̣, I dotted, two signs lost after it inside the word, the numeral dotted (GORILA I 191). GORILA's note restores the two lost signs only with doubt. A-I is the start of a longer word. Not readable."
+    },
+    {
+      "word": "A-JA[",
+      "signs": 2,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "KH97a"
+      ],
+      "sites": [
+        "Khania"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "KH97a": [
+          "end"
+        ]
+      },
+      "note": "KH 97a: the editors print .1 ]RE · A-JA[ and .2 ]NẠ[, the end of one group, a divider, a group broken at the right, and one dotted sign on the next line (Andreadaki-Vlasaki & Hallager 2007, 8–9, Fig. 2). A-JA[ may begin a longer word; A-JA stands whole on PE Zc 4 and SY Za 2. Not readable."
     },
     {
       "word": "A-JE-SA",
@@ -725,6 +866,25 @@
       "note": "TY 3a .7 A-KU-TU-*361[, broken after *361, traces after the break in the editors' note (GORILA I 327). Sole attestation. Not readable."
     },
     {
+      "word": "A-MA-RA-NE-[",
+      "signs": 4,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "SKZb1"
+      ],
+      "sites": [
+        "Skhinia"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "SKZb1": [
+          "end"
+        ]
+      },
+      "note": "SK Zb 1, a pithos fragment: A-MA-RA-NẸ-[, intact surface before A, NE damaged at the right-hand break, no divider; both copies set [ after NE (GORILA IV 98–99). Sole attestation. Not readable."
+    },
+    {
       "word": "A-ME",
       "signs": 2,
       "status": "unread",
@@ -742,6 +902,31 @@
         ]
       },
       "note": "KH53 ]Ạ-ME-*123 · NE[, broken before A, A dotted, NE broken after (GORILA III 77). A-ME may be the end of a longer word. Sole attestation. Not readable."
+    },
+    {
+      "word": "A-MI",
+      "signs": 2,
+      "status": "role_only",
+      "role": "title",
+      "frequency": 2,
+      "attestations": [
+        "KH102",
+        "PH14b"
+      ],
+      "sites": [
+        "Khania",
+        "Phaistos"
+      ],
+      "cross_site": true,
+      "surface_damage": {
+        "KH102": [
+          "end"
+        ],
+        "PH14b": [
+          "end"
+        ]
+      },
+      "note": "Both attestations are damaged. KH102, a 2.5 × 1.6 cm LM I fragment, preserves two signs in part, A and 'presumably MI' (Hallager et al. 2014, PoDIA 7: 216, Fig. 11). PH14b (MM IIB lame) is retrograde: A-MỊ-[, MI dotted and broken after it (GORILA I 305 prints ]-MỊ-A in left-to-right order, Younger A-MI-[), so A-MI may begin a longer word (cf. A-MI-DA-O, A-MI-TA). Not readable."
     },
     {
       "word": "A-MI-DA-O",
@@ -785,6 +970,25 @@
       "note": "HT126a .2 A-NA-[·] 1̣, a sign lost after NA inside the word, the numeral dotted, then Ụ[ (GORILA I 217). GORILA's note: a pebble makes the lost sign hard to identify. A-NA is the start of a longer word. Not readable."
     },
     {
+      "word": "A-NE[",
+      "signs": 2,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "THEZb3"
+      ],
+      "sites": [
+        "Thera"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "THEZb3": [
+          "end"
+        ]
+      },
+      "note": "THE Zb 3 A-NE[ on a jug, NE partly effaced, a lacuna of unknown length after it (GORILA IV 103). Not readable."
+    },
+    {
       "word": "A-NU",
       "signs": 2,
       "status": "role_only",
@@ -804,6 +1008,63 @@
         ]
       },
       "note": "PE Zb ]A-NU[, a sherd in Heraklion broken on both sides (Younger, Linear A Texts). Younger gives no inventory number or publication citation for the piece. Both signs are legible, only the edges are broken. No reading."
+    },
+    {
+      "word": "A-PA-DU-PA-[",
+      "signs": 4,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "PKZa12"
+      ],
+      "sites": [
+        "Palaikastro"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "PKZa12": [
+          "end"
+        ]
+      },
+      "note": "PK Za 12 d: A-PA-DU-PA-[, no divider after DU, then a lacuna (Younger). Not readable."
+    },
+    {
+      "word": "A-PA-[",
+      "signs": 2,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "ARKH1a"
+      ],
+      "sites": [
+        "Arkhanes"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "ARKH1a": [
+          "end"
+        ]
+      },
+      "note": "ARKH 1a .5 2 ½ A-PA-[ (GORILA III 2–3): the fraction secures the start, and part of a further sign stands on the broken right edge. Cf. ]A-PA-[ on KN 32a. Not readable."
+    },
+    {
+      "word": "A-PA₃-[",
+      "signs": 2,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "PH28a"
+      ],
+      "sites": [
+        "Phaistos"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "PH28a": [
+          "end"
+        ]
+      },
+      "note": "GORILA I 314–15 reads PH 28a .1 A-PA₃-[: A and PA₃ are dotted, and the photograph and drawing show part of a third sign on the broken right edge. The drawing shows the left edge unbroken, with bare clay before A, while GORILA's normalized text prints ]A-PA₃-[. Semitic ʾab 'father' fits the two signs only as a stem. Not readable."
     },
     {
       "word": "A-PU₂-NA-DU",
@@ -833,7 +1094,53 @@
         "Kophinas (?)"
       ],
       "cross_site": false,
-      "note": "GORILA IV 158–159 prints this sixteen-sign bronze-bowl inscription without dividers and dots the initial A, RA, and KO. TO-MA-RO within it reads Tōmar, a personal name (see the lexicon). Not readable."
+      "note": "GORILA IV 158–159 prints this sixteen-sign bronze-bowl inscription without dividers and dots the corroded initial A, RA, and KO (with QA/ZU also disputed). TO-MA-RO within it recalls Tōmar, a personal name (see the lexicon), and A-RA-KO / PO-NI-ZA recall Greek ἄρακις / Linear B a-ra-ko and φοῖνιξ / po-ni-za, but scriptio continua without dividers leaves segmentation unprovable. Not readable."
+    },
+    {
+      "word": "A-RA-[",
+      "signs": 2,
+      "status": "role_only",
+      "role": "personal_name",
+      "frequency": 2,
+      "attestations": [
+        "ARKH1a",
+        "KH79+89"
+      ],
+      "sites": [
+        "Arkhanes",
+        "Khania"
+      ],
+      "cross_site": true,
+      "surface_damage": {
+        "ARKH1a": [
+          "end"
+        ],
+        "KH79+89": [
+          "end"
+        ]
+      },
+      "note": "Both witnesses run into the break. KH 79+89 .2 ]PA-TA · A-RA-[, the hyphen after RA running into the break (GORILA V 39). ARKH 1a .2 A-RA[, broken after RA (GORILA III 3). A-RA opens longer words: A-RA-NA-RE (HT 1), A-RA-JU (HT 109), A-RA-U-DA (KH 5), A-RA-TU (ZA 7a). Not readable."
+    },
+    {
+      "word": "A-RA-[?]-A-TU",
+      "signs": 5,
+      "status": "role_only",
+      "role": "personal_name",
+      "translation_label": "unread, 1 unit",
+      "frequency": 1,
+      "attestations": [
+        "HT87"
+      ],
+      "sites": [
+        "Haghia Triada"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "HT87": [
+          "interior"
+        ]
+      },
+      "note": "GORILA I 137 .5 A-RA-[·]-A-TU 1̣, the third sign lost, no divider. GORILA's alternative reads two entries, A-RA-[·] 1̣ and A-TU 1̣. Not readable."
     },
     {
       "word": "A-RE",
@@ -855,6 +1162,63 @@
         ]
       },
       "note": "THE Zb 4 ]A-RẸ[, broken on both sides, RE dotted, and the note allows A-SẠ[ instead (GORILA IV 105). Sole attestation. Not readable."
+    },
+    {
+      "word": "A-RI-JA-[",
+      "signs": 3,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "PH28a"
+      ],
+      "sites": [
+        "Phaistos"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "PH28a": [
+          "end"
+        ]
+      },
+      "note": "GORILA I 314–15 reads PH 28a .3 ]1̣ A-RI-JA[: a dotted unit stroke opens the line, and JA sits on the broken right edge, so the end of the word is lost. ʾaryā 'lion' fits the three signs only as a stem. Not readable."
+    },
+    {
+      "word": "A-RI-[",
+      "signs": 2,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "HT141"
+      ],
+      "sites": [
+        "Haghia Triada"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "HT141": [
+          "end"
+        ]
+      },
+      "note": "GORILA I 239 reads HT 141 .1 1̣ A-RI-[ and .2 ]RU-DỊ-[: a dotted unit stroke opens the line, and the group runs into the break after RI. A-RI may begin a longer word; it stands whole twice on PH 6. Not readable."
+    },
+    {
+      "word": "A-SA-SA-RA",
+      "signs": 4,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "PKZa4"
+      ],
+      "sites": [
+        "Palaikastro"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "PKZa4": [
+          "end"
+        ]
+      },
+      "note": "PK Za 4, the rim of a steatite conical cup: A-SA-SA-RA-[, the vessel breaking immediately after RA (GORILA IV, 23). The same signs open the formula word A-SA-SA-RA-ME (IO Zb 10); the ending is lost. Not readable."
     },
     {
       "word": "A-SA-SU-MA-I-SE",
@@ -922,6 +1286,25 @@
       "note": "KH39 .1 A-TA-[, signs undotted, the hyphen before the break marking a group that went on (GORILA III 67). A-TA- opens several longer words, at Khania A-TA-*350 (KH11). Sole attestation. Not readable."
     },
     {
+      "word": "A-TA-NA-[?]",
+      "signs": 3,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "ZA9"
+      ],
+      "sites": [
+        "Zakros"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "ZA9": [
+          "end"
+        ]
+      },
+      "note": "ZA 9 .4 A-TA-NA-[·] QI+SI 2̣, among names with QI+SI and *21F amounts: no divider after NA, then one sign lost with an upright trace (GORILA III 166–67). Sole attestation. Not readable."
+    },
+    {
       "word": "A-TO-*349-TO-I",
       "signs": 5,
       "status": "unread",
@@ -933,42 +1316,45 @@
         "Khania"
       ],
       "cross_site": false,
-      "note": "KH 11 .4 A-TO-*349-TỌ-I, the second TO dotted, the copie tabulaire dotting I as well, written over traces of an erasure, then an erased CYP and CYP+E, its quantity 3 on .5 (GORILA III 39). *349 occurs nowhere else (Younger, Linear A Texts). Melena takes *349 for the ancestor of Linear B jo (Melena 2014a, 84–88); Salgarella counts it among his more convincing o-series proposals, though jo's multi-stroke variants sit uneasily with A 349's single line (Salgarella 2020, 157, 291–92). Sole attestation. Not readable."
+      "note": "KH 11 .4 A-TO-*349-TỌ-I, the second TO dotted, the copie tabulaire dotting I as well, written over traces of an erasure, then an erased CYP and CYP+E, its quantity 3 on .5 (GORILA III 39). *349 occurs nowhere else (Younger, Linear A Texts). Melena takes *349 for the ancestor of Linear B jo (Melena 2014a, 84–88); Salgarella counts it among his more convincing o-series proposals, though jo's multi-stroke variants sit uneasily with A 349's single continuous serpentine line (Salgarella 2020, 157, 291–92), and A-TO-JO-TO-I yields no Semitic or Aegean match. Sole attestation. Not readable."
     },
     {
-      "word": "A-RA-[?]-A-TU",
-      "signs": 5,
-      "status": "role_only",
-      "role": "personal_name",
-      "translation_label": "unread, 1 unit",
-      "frequency": 1,
-      "attestations": [
-        "HT87"
-      ],
-      "sites": [
-        "Haghia Triada"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "HT87": [
-          "interior"
-        ]
-      },
-      "note": "GORILA I 137 .5 A-RA-[·]-A-TU 1̣, the third sign lost, no divider. GORILA's alternative reads two entries, A-RA-[·] 1̣ and A-TU 1̣. Not readable."
-    },
-    {
-      "word": "*548-*615",
-      "signs": 2,
+      "word": "A-[?]-JU",
+      "signs": 3,
       "status": "unread",
       "frequency": 1,
       "attestations": [
-        "KH103"
+        "ARKH4a"
       ],
       "sites": [
-        "Khania"
+        "Arkhanes"
       ],
       "cross_site": false,
-      "note": "KH 103 reads three logograms, A303 being the cyperus logogram (*303 in Younger's Khania transcriptions), followed by VIN. A run of logograms, not a sign group. Not a word."
+      "surface_damage": {
+        "ARKH4a": [
+          "interior"
+        ]
+      },
+      "note": "ARKH 4a .2–3 A-[ ]-JU 4 (GORILA III 12–13). A ends line 2 at the broken right edge and JU opens line 3 at the join of the two fragments, with a short stroke between them. The gap runs over the line break, so more than one sign may be lost. Not readable."
+    },
+    {
+      "word": "A-[?]-[?]-[?]-JA",
+      "signs": 5,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "MA4b"
+      ],
+      "sites": [
+        "Malia"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "MA4b": [
+          "interior"
+        ]
+      },
+      "note": "MA 4b ⟦A-[· · ·]-JA *180 137⟧, the entry in erasure brackets (GORILA I 273). Between A and JA stand faint strokes of about three signs, none legible; the facsimile has a divider after JA. Not readable."
     },
     {
       "word": "DA-*118",
@@ -991,43 +1377,23 @@
       "note": "The end of A-[·]-DA-*118 (GORILA IV 168). Not a word."
     },
     {
-      "word": "*304+PA-DA-*47-KU",
-      "signs": 4,
+      "word": "DA-DU-*301̣-[?]-[?]",
+      "signs": 3,
       "status": "unread",
       "frequency": 1,
       "attestations": [
-        "HT127a"
+        "DRAZg1"
       ],
       "sites": [
-        "Haghia Triada"
+        "Drama-Kajrjaka, Bulgaria"
       ],
       "cross_site": false,
       "surface_damage": {
-        "HT127a": [
-          "start",
+        "DRAZg1": [
           "end"
         ]
       },
-      "note": "GORILA I 218–219 reads ]*304+PA-DA-*47-KU[ as one group, alternatively ]*629-DA-*47-KU[. No divider licenses DA-*47-KU as an independent word. Not readable."
-    },
-    {
-      "word": "*309C-DA-[?]-JU",
-      "signs": 4,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "TY2"
-      ],
-      "sites": [
-        "Tylissos"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "TY2": [
-          "interior"
-        ]
-      },
-      "note": "TY 2 .4 *309C-DA-[·]-JU 17[, DA-[·]-JU set above *309C, the middle sign lost, the numeral broken after 17 (GORILA I 324–325). Not readable."
+      "note": "DRA Zg 1, a retrograde graffito of five signs on a clay reel from Drama-Kajrjaka, Bulgaria. The drawing has three clear signs, compared with DA, DU and *301, then crossed strokes over a hatched patch that give no sign. Doubtful Linear A. Not readable."
     },
     {
       "word": "DA-KI",
@@ -1058,6 +1424,26 @@
       ],
       "cross_site": false,
       "note": "SE Zf 1, a bronze double axe from Selakanos near Kato Symi (Ashmolean AE 85). Younger prints DA-KU with both signs marked doubtful (Younger, Linear A Texts). The piece, published by Raison and Pope (1994), lies outside both GORILA and RILA-S1. Not readable."
+    },
+    {
+      "word": "DA-PA₃[",
+      "signs": 2,
+      "status": "role_only",
+      "role": "personal_name",
+      "frequency": 1,
+      "attestations": [
+        "HT79+83"
+      ],
+      "sites": [
+        "Haghia Triada"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "HT79+83": [
+          "end"
+        ]
+      },
+      "note": "HT 79+83 .1 ]KA · DA-PA₃[, broken after PA₃ at the right edge of the fragment (GORILA I 127). DA-PA₃ also stands inside I-DA-PA₃-I-SA-RI (PH 6). Not readable."
     },
     {
       "word": "DA-RA",
@@ -1115,26 +1501,26 @@
         "Haghia Triada"
       ],
       "cross_site": false,
-      "note": "HT 38 .2 *403VAS with DA-RO-PA ligatured above it, 1, below the vestigia of .1 (GORILA I 73). The third sign has an oblique stroke, and the apparatus reads PA only if the stroke is accidental, and then dotted (DA-RO-PẠ). Duhoux sets it with the HT 31 vessel names in -a, its function unknown (2002, 49). Sole attestation. Not readable."
+      "note": "HT 38 .2 *403VAS (a handleless footed conical cup) with DA-RO-PA ligatured above it, 1, below the vestigia of .1 (GORILA I 73). The third sign has an oblique stroke, and the apparatus reads PA only if the stroke is accidental, and then dotted (DA-RO-PẠ). Duhoux sets it with the HT 31 vessel names in -a, its function unknown (2002, 49); no Bronze Age vessel cognate matches. Sole attestation. Not readable."
     },
     {
-      "word": "RA-[?]-DE-ME-TE",
-      "signs": 5,
+      "word": "DA-WA-[?]-DU-WA-TO",
+      "signs": 6,
       "status": "unread",
       "frequency": 1,
       "attestations": [
-        "HT94b"
+        "KNZa10"
       ],
       "sites": [
-        "Haghia Triada"
+        "Knossos"
       ],
       "cross_site": false,
       "surface_damage": {
-        "HT94b": [
+        "KNZa10": [
           "interior"
         ]
       },
-      "note": "HT 94b .5 *86 · RA-[·]-DẸ-ME-TE 1, a sign lost after RA and DE dotted (GORILA I 153). GORILA's note offers RA-RỊ-DẸ-ME-PA. Not readable."
+      "note": "GORILA IV 9 reads KN Za 10 b DA-WA-[·]-ḌU-WA-ṬO, one sign lost between WA and DU. The top of the gap is chipped, so a lost divider cannot be excluded. Not readable."
     },
     {
       "word": "DE-MI",
@@ -1176,6 +1562,26 @@
         ]
       },
       "note": "HT11b .1 ]DẸ-NỤ, broken before, DE and NU dotted, followed by a stroke that GORILA's tabular copy gives as 1̣ (GORILA I 23). The editors give ]DE-PẠ₃ as less likely. Sole attestation. Not readable."
+    },
+    {
+      "word": "DE-SU-[?]-*47-TE",
+      "signs": 5,
+      "status": "role_only",
+      "role": "personal_name",
+      "frequency": 1,
+      "attestations": [
+        "ARKH4a"
+      ],
+      "sites": [
+        "Arkhanes"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "ARKH4a": [
+          "interior"
+        ]
+      },
+      "note": "ARKH 4a .3–4 DE-SU-[·]-*47-TE 5̣, DE-SU at the broken end of .3, *47-TE at the head of .4, one sign lost between, the numeral dotted (GORILA III 13). GORILA's note .3 offers a dotted sign after SU. Not readable."
     },
     {
       "word": "DI-DE",
@@ -1269,7 +1675,7 @@
           "start"
         ]
       },
-      "note": "PH 1a .1 ]DI-RA-DI-NA *316, broken before the first DI (GORILA I 287). Sole attestation. Not readable."
+      "note": "PH 1a .1 ]DI-RA-DI-NA *316 (Building 101, Room 8 beside the Phaistos Disc), cleanly broken at the left edge of DI with no hyphen (GORILA I 286–287; cf. Ugaritic PN/title trd/tn 'supervisor', DULAT 865, 867). Sole attestation. Not readable."
     },
     {
       "word": "DI-SI",
@@ -1434,6 +1840,25 @@
       "note": "HT4 .2 ]-DU-RỊ-TE 2̣, broken before with the word running into the break, RI dotted, the numeral dotted (GORILA I 9). GORILA's note allows ]SỤ-DU-RỊ-TE or ]TẠ-DU-RỊ-TE. Sole attestation. Not readable."
     },
     {
+      "word": "DU-TI-[?]",
+      "signs": 3,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "PH54"
+      ],
+      "sites": [
+        "Phaistos"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "PH54": [
+          "end"
+        ]
+      },
+      "note": "PH 54 .2 DU-TI-[·], broken at both ends, the signs cut by the lower break. A short upright after TI is a numeral or a damaged sign. Not readable."
+    },
+    {
       "word": "E-*301",
       "signs": 2,
       "status": "role_only",
@@ -1447,6 +1872,23 @@
       ],
       "cross_site": false,
       "note": "HT Wa 1026 is a nodule with one sign on each of two faces, a hooked sign on α (read E), with damage at its foot, and *301 on γ, filed by GORILA under nodules with two signs (GORILA II 9). The faces give no reading order. The same page has *301 alone on a face of Wa 1025, 1029 and 1030, and Wa 1027 KA / SI against Wa 1028 SI / KA. The listed form joins two separate marks into one group. Not a word."
+    },
+    {
+      "word": "E-*82",
+      "signs": 2,
+      "status": "unread",
+      "role": null,
+      "translation_label": "unread commodity lot, 50 units (tentative ʿasī(s) 'must' frozen pending *82 palaeographic split)",
+      "edge_overlap": null,
+      "frequency": 1,
+      "attestations": [
+        "ZA4a"
+      ],
+      "sites": [
+        "Zakros"
+      ],
+      "cross_site": false,
+      "note": "ZA 4a .6 E-*82 50 (GORILA III 148–149), intact inside the wine-denominated commodity block (verso ZA 4b VIN 104). A tentative gloss ʿasī(s) 'must, new wine' (relying on *82 = SI₂) is frozen: direct comparison of the photographs separates ticked AB 82 on ZA 4a from the unbranched double-lined glyphs on KH Wa 1003–1004 (stamped by CMS V Supp. 1A no. 153 alongside legume *316+KI), breaking the cross-site link, and two-consonant readings cannot be isolated above chance. No reading."
     },
     {
       "word": "E-KA",
@@ -1714,26 +2156,6 @@
       "note": "THE Zg 16, a faience triton fragment from the House of the Benches at Akrotiri, painted on the rim (Doumas, PAE 2019, 295, fig. 9): ]QE · I-KI-RU-QE (]AB 78, AB 28-67-26-78). The word begins after a divider and the rim is blank after its last sign. The second sign is uncertain, AB 67 (KI) preferred and AB 81 (KU) the alternative (Del Freo, Rapport 2016–2021, 106–107). Not readable."
     },
     {
-      "word": "]-KU-PA₃-NA-TU-NA-TE-[",
-      "signs": 6,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "APZa2"
-      ],
-      "sites": [
-        "Apodoulou"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "APZa2": [
-          "start",
-          "end"
-        ]
-      },
-      "note": "GORILA IV 5 reads AP Za 2 .1 ]-KU-PA₃-NA-TU-NA-TE[, broken at both ends with a trace before KU, perhaps I. It is a form of KU-PA₃-NA-TU, its ending lost. Not readable."
-    },
-    {
       "word": "I-KU-PI",
       "signs": 3,
       "status": "unread",
@@ -1774,6 +2196,44 @@
       "note": "ZA 6b .5 I-MA[, below PA-ZA-[, broken after MA, traces after MA (GORILA III 159). Sole attestation. Not readable."
     },
     {
+      "word": "I-NA-I-DA-[",
+      "signs": 4,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "IOZa11"
+      ],
+      "sites": [
+        "Iouktas"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "IOZa11": [
+          "end"
+        ]
+      },
+      "note": "IO Za 11 .2, right to left, after ]-TI-NU and a divider: I-NA-I-DA-[, one more sign after DA before the break, with no divider; the editors allow MI (Karetsou, Godart and Olivier 1985, 143, fig. 21). The word continues past the break. Not readable."
+    },
+    {
+      "word": "I-NA-[?]-TE",
+      "signs": 4,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "PE6"
+      ],
+      "sites": [
+        "Petras"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "PE6": [
+          "interior"
+        ]
+      },
+      "note": "PE 6 .1 I-NA-[?]-TE, one word with a sign lost after NA, above the ruling; TA-NA-MA-JE stands alone on .2 (Younger; SigLA runs I-NA-TE). The earlier division I-NA · TE is superseded. Sole attestation. Not readable."
+    },
+    {
       "word": "I-SA-RI-KE",
       "signs": 4,
       "status": "edge_overlap",
@@ -1796,6 +2256,26 @@
         ]
       },
       "note": "PH 54 .1 I-SA-RI-KE[ (AB 28-31-53-44[), the four signs clear and the surface lost directly after KE, the tablet broken on three sides (Militello, ASAtene 92, 2014, 159). Sole attestation. Not readable."
+    },
+    {
+      "word": "I-SE",
+      "signs": 2,
+      "status": "role_only",
+      "role": "personal_name",
+      "frequency": 2,
+      "attestations": [
+        "ZA6a"
+      ],
+      "sites": [
+        "Zakros"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "ZA6a": [
+          "end"
+        ]
+      },
+      "note": "ZA 6a .3 I-SẸ[, SE dotted, broken after, OLIV after the break (GORILA III 157). ZA 6a .9 ]20 I-SE at the end of the line, before .10 [·][, which the tabular copy joins to it as I-SE-[ (GORILA III 157). Not readable."
     },
     {
       "word": "I-[?]-WA-JA",
@@ -1872,6 +2352,25 @@
       "note": "ZA 26a .2 JA-KI[, after *21F 13, broken after KI (GORILA III 203). JA-KI-SI-KI-NU (ARKH Zf 9) begins the same way. Sole attestation. Not readable."
     },
     {
+      "word": "JA-KI-PA₃-[",
+      "signs": 3,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "PH28a"
+      ],
+      "sites": [
+        "Phaistos"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "PH28a": [
+          "end"
+        ]
+      },
+      "note": "GORILA I 314–15 reads PH 28a .2 ]1̣ JA-KI-PA₃[: a dotted unit stroke opens the line, and a trace follows PA₃ on the broken right edge (GORILA: trace à droite). yakīn-ʾab 'may the Father establish' fits the three signs only as a stem. Not readable."
+    },
+    {
       "word": "JA-QE",
       "signs": 2,
       "status": "role_only",
@@ -1912,6 +2411,44 @@
       "note": "ARKH 1b .1 ]JA-RE 3̣[, broken before JA, the numeral dotted and broken after (GORILA III 5). JA-RE may be the end of a longer word: PA-JA-RE (HT 8b, HT 29, HT 88, ZA 10b), TE-JA-RE (HT 117a). Sole attestation. Not readable."
     },
     {
+      "word": "JA-SA-SA-[",
+      "signs": 3,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "PKZa14"
+      ],
+      "sites": [
+        "Palaikastro"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "PKZa14": [
+          "end"
+        ]
+      },
+      "note": "GORILA IV 40 reads PK Za 14b I · JA-SA-SA[: the divider secures the start, and the second SA sits on the broken right edge, its right arm running into the break. JA-SA-SA never stands alone and opens JA-SA-SA-RA-ME wherever the sequence continues (IO Za 6, PS Za 2, TL Za 1, PK Za 27). Not readable."
+    },
+    {
+      "word": "JA-SI-DA-RA[",
+      "signs": 4,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "PH7a"
+      ],
+      "sites": [
+        "Phaistos"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "PH7a": [
+          "end"
+        ]
+      },
+      "note": "PH 7a .4 JA-SỊ-DA-RẠ[, the left edge original: RA dotted in both GORILA transcriptions, SI in the second, and the break cuts into RA (GORILA I 295). Personal name Yaśdara (√s-d-r) was the proposed reading. Not readable."
+    },
+    {
       "word": "JA-SU",
       "signs": 2,
       "status": "role_only",
@@ -1947,26 +2484,23 @@
       "note": "LA Zb 1 (bis), a pithos fragment from Larani (Metaxas collection), the group written twice, each time across a damaged area (GORILA IV 86–87). The copie tabulaire dots TI in both groups and the copie normalisée does not. Younger marks TI doubtful in both and notes that the first group sets TI-KU above TU, so that it reads JA-TI-KU-TU or JA-TI-TU-KU (Younger, Linear A Texts). Not readable."
     },
     {
-      "word": "]-JA-U-PA-MA-I-DA-[?]-DI-[",
-      "signs": 8,
-      "status": "role_only",
-      "role": "personal_name",
+      "word": "JA-TO-JA",
+      "signs": 3,
+      "status": "unread",
       "frequency": 1,
       "attestations": [
-        "PKZa9"
+        "ZA4a"
       ],
       "sites": [
-        "Palaikastro"
+        "Zakros"
       ],
       "cross_site": false,
       "surface_damage": {
-        "PKZa9": [
-          "start",
-          "interior",
+        "ZA4a": [
           "end"
         ]
       },
-      "note": "GORILA IV 28–29: ] JẠ-Ụ-P̣A-ṂA-Ị-DA [·] DI[, one string with no divider, five of six signs dotted, broken before JA, sign 4 drawn as MA and as a triangle, one lost sign after DA, line 1 vestiges only. If the signs hold, PA-MA-I-DA = bamat ʾIdā 'high place of Ida' (PS *bVmVt-, Ug. bmt, Heb. bāmâ), Ida word-final only if the lost sign after DA opens a new word (cf. PK Za 17, PK Za 18). JA-U is either JA ending a word lost at the break with U = u- 'and', or vocative yā + u-, which is unparalleled. Not readable."
+      "note": "ZA 4a .2-3 JA-TO-JA[ ]3[: the group ends .2 against the right edge, the last JA worn, and the start of .3 before the numeral is damaged (GORILA III 148–149; Younger JA-TO-JA[). The word may run onto .3. Personal name Yaṯūʿaya (√y-ṯ-ʿ) was the proposed reading. Not readable."
     },
     {
       "word": "JA-WA-PA₃",
@@ -1987,6 +2521,46 @@
         ]
       },
       "note": "SY Za 5 ]MI-JA · JA-WA-PA₃[, broken after PA₃ (Muhly and Olivier 2008, 209). Sole attestation. Not readable."
+    },
+    {
+      "word": "JA-WA-[",
+      "signs": 2,
+      "status": "role_only",
+      "role": "personal_name",
+      "frequency": 1,
+      "attestations": [
+        "KNZa18"
+      ],
+      "sites": [
+        "Knossos"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "KNZa18": [
+          "end"
+        ]
+      },
+      "note": "GORILA IV 13 reads ][· ·]-JA · [· · ·]-JA · JA-WA-[: JA-WA runs into the break, the opening of a longer word. Possible completions: JA-WA-PA₃ (SY Za 5), JA-WA-PI (PE Zb 7). Not readable."
+    },
+    {
+      "word": "JU-KU-NA-PA-KU-NU-U-[?]-I-ZU",
+      "signs": 10,
+      "status": "role_only",
+      "role": "personal_name",
+      "frequency": 1,
+      "attestations": [
+        "KNZc6"
+      ],
+      "sites": [
+        "Knossos"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "KNZc6": [
+          "interior"
+        ]
+      },
+      "note": "KN Zc 6 .3 JU-KU-NA-PA-KU-NỤ-[ ]-I-ZU ·, NU dotted, the seventh sign partly kept at the edge of an abrasion (note: U possible, dotted), the eighth not identifiable. The continuous transcription prints NỤ-[· ·]-I-ZU (GORILA IV 120–121). Not readable."
     },
     {
       "word": "JU-RA",
@@ -2028,27 +2602,6 @@
         ]
       },
       "note": "Karnava & Nikolakopoulou (SMEA 47, 220–21) read THE Zb 13 as 77-08-41-[[?-?-04]]: KA doubtful (Olivier: numeral 100), SI tentative, two signs lost in a clay distortion, TE half-erased. Not readable."
-    },
-    {
-      "word": "]KA-I-[?]",
-      "signs": 3,
-      "status": "role_only",
-      "role": "personal_name",
-      "frequency": 1,
-      "attestations": [
-        "KNWc3"
-      ],
-      "sites": [
-        "Knossos"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "KNWc3": [
-          "start",
-          "end"
-        ]
-      },
-      "note": "KN Wc 3 ]KA-I-?[, broken both sides, the third sign unidentified (GORILA II 84). Not readable."
     },
     {
       "word": "KA-JE",
@@ -2143,65 +2696,6 @@
       "note": "KN Ze 45, four signs on a lost block of the Isopata Royal Tomb, read 77-41-08-04 by Owens (Minos 25/26, 367–69). Wheel, trident, double axe and branch are the standard masons' marks, and Younger, citing Hood, takes them as such (Younger, Linear A Texts). Not a word."
     },
     {
-      "word": "]-KE-JU-MI-[",
-      "signs": 3,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "KNZa19"
-      ],
-      "sites": [
-        "Knossos"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "KNZa19": [
-          "start",
-          "end"
-        ]
-      },
-      "note": "GORILA IV 14–15 reads KN Za 19 .1 ]-KE-JU-MI[, broken at both ends and followed by a separate lost sign. Not readable."
-    },
-    {
-      "word": "]-*118-MI-NA",
-      "signs": 3,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "KNZa19"
-      ],
-      "sites": [
-        "Knossos"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "KNZa19": [
-          "start"
-        ]
-      },
-      "note": "GORILA IV 15 reads KN Za 19 .2 ]*118-MI-NA, written right to left and broken at its start. Not readable."
-    },
-    {
-      "word": "]-*118-MI-[",
-      "signs": 2,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "ZA21a"
-      ],
-      "sites": [
-        "Zakros"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "ZA21a": [
-          "start",
-          "end"
-        ]
-      },
-      "note": "GORILA III 195 reads ZA 21a .7 ]3̣ Ạ[ ]*118̣-MI[ ]2, *118 dotted, the group broken at both ends, the 2 on the right edge of the tablet. KN Za 19 .2 has ]*118-MI-NA. Not readable."
-    },
-    {
       "word": "KE-SI-TE",
       "signs": 3,
       "status": "role_only",
@@ -2257,6 +2751,25 @@
       "note": "HT27a .4 KI-DA-[, after QE 21, the word running into a break after DA. GORILA's note prefers KI-DA-TẸ[ to KI-DA-RỌ[ (GORILA I 49). KI-DA is the start of a longer word. Not readable."
     },
     {
+      "word": "KI-DA-RO[",
+      "signs": 3,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "HT47a"
+      ],
+      "sites": [
+        "Haghia Triada"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "HT47a": [
+          "end"
+        ]
+      },
+      "note": "HT 47a .4 KI-DA-RO̥[, RO dotted and broken after (GORILA I 91). It fits Qidaru, written whole on HT 117a. Not readable."
+    },
+    {
       "word": "KI-DE-MA-*323-NA[",
       "signs": 5,
       "status": "unread",
@@ -2274,6 +2787,25 @@
         ]
       },
       "note": "HT 31 .4–5 KI-DE-MA-*323-NA[ ]vest.: the word breaks after NA, and the vestiges at the start of .5 are what is left of its number, the lower left unit of an earlier group of 6, with two erased units after them (GORILA I 59); Raison and Pope read 4 or 5. *402-VS 400 is the next entry. Duhoux counts it a vessel name written without its sign, as SA-JA-MA (2002, 37, 42). Gordon read ki-de-ma-pi-na, taking *323 as PI, a masculine plural describing pots (EML §154), then ki-de-ma-wi-na 'gold', Hebrew ketem, a plural adjective paired with sa-ya-ma-n[a] 'silver' (Gordon 1975, n. 13; 1969, apud Duhoux 2002, 58). DE writes d where ketem has t, SA-JA-MA has no NA after it, and the word carries its own number. Not readable."
+    },
+    {
+      "word": "KI-MA+RU-[",
+      "signs": 2,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "HT24a"
+      ],
+      "sites": [
+        "Haghia Triada"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "HT24a": [
+          "end"
+        ]
+      },
+      "note": "GORILA I 42–43 reads HT 24a .1 KU-PA₃-RI-JA · KỊ-MA+RU[: the second sign is the wool ligature MA+RU (A559) that opens every line of the tablet, KI is dotted and was written in after it (note .1), and the ligature sits on the broken right edge, so the end of the group is lost. Not readable."
     },
     {
       "word": "KI-MI-RA₂",
@@ -2297,25 +2829,6 @@
       "note": "HT54a .3 ]KỊ-MỊ-RẠ₂[, broken on both sides, all three signs dotted (GORILA I 105). Sole attestation. Not readable."
     },
     {
-      "word": "*309B-[?]-KI-PU",
-      "signs": 4,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "TY2"
-      ],
-      "sites": [
-        "Tylissos"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "TY2": [
-          "interior"
-        ]
-      },
-      "note": "TY 2 .2 *309B-[·]-KI-PU 50, the first sign set above *309B lost, only vestiges in the drawing (GORILA I 324–325). Not readable."
-    },
-    {
       "word": "KI-RE-ZA",
       "signs": 3,
       "status": "edge_overlap",
@@ -2332,26 +2845,6 @@
       ],
       "cross_site": false,
       "note": "ZA 1a .1–2 KỊ-RẸ-ZẠ · NỊ 42 ∠, after *516 ·, all three signs dotted on both copies (GORILA I 333). Younger marks the same three as doubtful (Younger, Linear A Texts). Davis sets it beside KI-RE-TA₂ (HT 85b, HT 129) as a possible eastern spelling of that word, citing the fig logogram NI after it here and on HT 129, support he calls weak on so damaged a tablet (Davis 2026b, 158–59). Sole attestation. Not readable."
-    },
-    {
-      "word": "[?]-KI-TA",
-      "signs": 2,
-      "status": "role_only",
-      "role": "personal_name",
-      "frequency": 1,
-      "attestations": [
-        "HT29"
-      ],
-      "sites": [
-        "Haghia Triada"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "HT29": [
-          "start"
-        ]
-      },
-      "note": "HT 29 .4–5 [·]-KI-TA 2 in a list of names, a sign lost before KI (GORILA I 55). Not readable."
     },
     {
       "word": "KI-TI",
@@ -2418,7 +2911,26 @@
         "Zakros"
       ],
       "cross_site": false,
-      "note": "ZA 18a .1 DA-RE-KU[ ]vest. · KU-*321 · GRA+PA 2 ZZ, KU-*321 undotted between two dividers (GORILA III 191). *321 has no resolved value. No reading."
+      "note": "ZA 18a .1 DA-RE-KU[ ]vest. · KU-*321 · GRA+PA 2 ZZ, KU-*321 undotted between two dividers (GORILA III 191). *321 is exclusively word-final (5/5 attestations, against 23% for ZU) and remains unresolved; a two-sign hapax cannot settle its value. No reading."
+    },
+    {
+      "word": "KU-PA₃-[…]",
+      "signs": 2,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "HT101"
+      ],
+      "sites": [
+        "Haghia Triada"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "HT101": [
+          "end"
+        ]
+      },
+      "note": "HT 101 .4 KU-PA₃-[ before OLE+U 2, heading the third section (GORILA I 166–167). PA₃ is partly lost and the surface after it is destroyed, so the word may have run on. Not readable."
     },
     {
       "word": "KU-PI",
@@ -2434,6 +2946,31 @@
       ],
       "cross_site": false,
       "note": "ZA 14 .3 KU-PỊ 1, PI dotted on both copies, between QA-TI-JU 8 and TU-MI-TI-ZA-SE (GORILA III 181). Younger underlines PI (Younger, Linear A Texts). Sole attestation. Not readable."
+    },
+    {
+      "word": "KU-RE",
+      "signs": 2,
+      "status": "role_only",
+      "role": "personal_name",
+      "frequency": 2,
+      "attestations": [
+        "HT39",
+        "HT53b"
+      ],
+      "sites": [
+        "Haghia Triada"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "HT39": [
+          "end"
+        ],
+        "HT53b": [
+          "start",
+          "end"
+        ]
+      },
+      "note": "Both attestations are damaged. HT39 .3 KU-RẸ[, between SA-MA-TI 10 and KU-RO, RE dotted, broken after, no numeral (GORILA I 75). HT53b .4 ]KỤ-RE[, broken on both sides, KU dotted (GORILA I 103). Either may belong to a longer word: KU-RE-JU (HT39, HT117b), QA-KU-RE, QE-KU-RE. Not readable."
     },
     {
       "word": "KU-TA",
@@ -2673,6 +3210,26 @@
       "note": "PK Zb 25 MI-DA-RA, the only word on a coarse red handle, probably of an amphora (l. 8.5 cm), a chance find of 2000 at the gate to the Roussolakkos excavations: the first Linear A inscription on a vessel handle. MI and DA are clear; the third sign is tentatively RA, lacking its lower bar and curved right side. The editors leave open whether it names a person or a place (Schoep and Driessen 2003, 77–80). Sole attestation. Not readable."
     },
     {
+      "word": "MI-KA-[",
+      "signs": 2,
+      "status": "role_only",
+      "role": "personal_name",
+      "frequency": 1,
+      "attestations": [
+        "HT135a"
+      ],
+      "sites": [
+        "Haghia Triada"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "HT135a": [
+          "end"
+        ]
+      },
+      "note": "GORILA I 231 reads HT 135a .2 MI-KA[, broken after KA. Not readable."
+    },
+    {
       "word": "MI-NA",
       "signs": 2,
       "status": "role_only",
@@ -2795,6 +3352,27 @@
       "note": "KN Zb 20 ]NA-A-PA₃, broken before NA with a dotted trace at the break (GORILA IV 77). Sole attestation. Not readable."
     },
     {
+      "word": "NA-[?]-DA-DA",
+      "signs": 4,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "IOZa11"
+      ],
+      "sites": [
+        "Iouktas"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "IOZa11": [
+          "start",
+          "interior",
+          "end"
+        ]
+      },
+      "note": "IO Za 11 .1 ]NA-[·]-DA-DA[ ··· ][, no dividers, broken before NA, the second sign lost (the editors allow MI or PI), a lacuna of about three signs after DA, a fifth sign possible within it (Karetsou, Godart and Olivier 1985, 142, fig. 21). Not readable."
+    },
+    {
       "word": "NE-KI",
       "signs": 2,
       "status": "role_only",
@@ -2808,26 +3386,6 @@
       ],
       "cross_site": false,
       "note": "TY 3a .1–2: GORILA prints NE at the end of .1 and, at the head of .2, the oil vase ligatured with KI, its top lost, with a dotted 5 (GORILA I 327). Younger reads NE · KI+[ ] 5 (Younger, Linear A Texts). NE stands alone and KI belongs to the logogram. Not a word."
-    },
-    {
-      "word": "]-NE-MI-NA",
-      "signs": 3,
-      "status": "role_only",
-      "role": "personal_name",
-      "frequency": 1,
-      "attestations": [
-        "HT135a"
-      ],
-      "sites": [
-        "Haghia Triada"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "HT135a": [
-          "start"
-        ]
-      },
-      "note": "GORILA I 231 reads HT 135a .1 ]NẸ-MI-NA 10[: broken before NE, NE dotted. It matches the end of NA-*21F-NE-MI-NA (HT 115a). Not readable."
     },
     {
       "word": "NE-TI",
@@ -2880,47 +3438,6 @@
       "note": "Both signs dotted (GORILA I 41). Not readable."
     },
     {
-      "word": "]-NI-TA[",
-      "signs": 2,
-      "status": "role_only",
-      "role": "personal_name",
-      "frequency": 1,
-      "attestations": [
-        "ARKH4a"
-      ],
-      "sites": [
-        "Arkhanes"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "ARKH4a": [
-          "start",
-          "end"
-        ]
-      },
-      "note": "ARKH 4a .1 ]-NI-TẠ[, broken both sides, TA dotted (GORILA III 13). Not readable."
-    },
-    {
-      "word": "]-NU-RE-[",
-      "signs": 2,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "HT154ja"
-      ],
-      "sites": [
-        "Haghia Triada"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "HT154ja": [
-          "start",
-          "end"
-        ]
-      },
-      "note": "HT 154ja .2 ]NỤ-RẸ[, broken at both ends, both signs dotted; GORILA allows ]NU-TE[ (GORILA I 247). Not readable."
-    },
-    {
       "word": "NU-DU-*331",
       "signs": 3,
       "status": "role_only",
@@ -2955,6 +3472,25 @@
         ]
       },
       "note": "PK Zc 13 ]-NU-RỊ-JA[, broken on both sides, the word running into the break before NU, RI dotted (GORILA IV 127). Sole attestation. Not readable."
+    },
+    {
+      "word": "NU-SE-[",
+      "signs": 2,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "KNWb33"
+      ],
+      "sites": [
+        "Knossos"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "KNWb33": [
+          "end"
+        ]
+      },
+      "note": "KN Wb 33 b NU-SE-[, the other face of the sealing (GORILA II 82). An upright stroke of a third sign stands after SE at the broken right edge. Not readable."
     },
     {
       "word": "O-DA",
@@ -2999,8 +3535,8 @@
       "word": "O-TA-NI-ZA-SE",
       "signs": 5,
       "status": "role_only",
-      "role": "personal or place name",
-      "translation_label": "recipient or toponym (opaque)",
+      "role": "gentilic",
+      "translation_label": "gentilic (opaque)",
       "frequency": 1,
       "attestations": [
         "ZA5a"
@@ -3067,6 +3603,21 @@
       "note": "KH 104 .1 SE · GRA · A707 · PA-*47[, *47 at the right break; DA-RE opens .2 (Hallager & Andreadaki-Vlazaki 2017, 283, fig. 4). Sole attestation. Not readable."
     },
     {
+      "word": "PA-DA",
+      "signs": 2,
+      "status": "role_only",
+      "role": "personal_name",
+      "frequency": 1,
+      "attestations": [
+        "TY2"
+      ],
+      "sites": [
+        "Tylissos"
+      ],
+      "cross_site": false,
+      "note": "TY 2 .2–3: PA ends line 2 and DA opens line 3, then *309 with RU written above it, JU, KI and 100; the tabular copy sets the six signs as one entry with no divider (GORILA I 325). Every other syllabic entry on the tablet opens with *309, so PA-DA stands before a *309 entry and is not set off as a word. Linear B pa-da[ (DMic II) is broken after. Not a word."
+    },
+    {
       "word": "PA-DA-NI",
       "signs": 3,
       "status": "unread",
@@ -3084,21 +3635,6 @@
         ]
       },
       "note": "KH79+89 .3 ]-PẠ-DA-NI, PA dotted, the hyphen after the left break marking a sign lost before PA, a blank after NI before the break (GORILA V 39). Sole attestation. Not readable."
-    },
-    {
-      "word": "PA-DA",
-      "signs": 2,
-      "status": "role_only",
-      "role": "personal_name",
-      "frequency": 1,
-      "attestations": [
-        "TY2"
-      ],
-      "sites": [
-        "Tylissos"
-      ],
-      "cross_site": false,
-      "note": "TY 2 .2–3: PA ends line 2 and DA opens line 3, then *309 with RU written above it, JU, KI and 100; the tabular copy sets the six signs as one entry with no divider (GORILA I 325). Every other syllabic entry on the tablet opens with *309, so PA-DA stands before a *309 entry and is not set off as a word. Linear B pa-da[ (DMic II) is broken after. Not a word."
     },
     {
       "word": "PA-I-KI[",
@@ -3153,7 +3689,7 @@
         "Khania"
       ],
       "cross_site": false,
-      "note": "KH 99, published as KH 98, .1 ]PA-RI-DE [[•]], on a fragment from the upper right corner of a tablet, the break before PA and an erased sign after DE (Andreadaki-Vlasaki & Hallager 2007, 10–11, Fig. 3). The editors find no parallel for the group and note unusual forms of RI and DE. Sole attestation. Not readable."
+      "note": "KH 99, published as KH 98, .1 ]PA-RI-DE [[•]], on a fragment from the upper right corner of a tablet, the break before PA and an erased sign after DE (Andreadaki-Vlasaki and Hallager 2007, 10–11, Fig. 3). The editors find no parallel for the group and note unusual forms of RI and DE. Sole attestation. Not readable."
     },
     {
       "word": "PA-TA",
@@ -3194,6 +3730,25 @@
         ]
       },
       "note": "ZA 6b .4 PA-ZA-[, below the ruling, the word running on into the break. The editors find none of KA, QE or MA satisfactory for the next sign (GORILA III 159). Sole attestation. Not readable."
+    },
+    {
+      "word": "PA-[?]-A",
+      "signs": 3,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "HT45b"
+      ],
+      "sites": [
+        "Haghia Triada"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "HT45b": [
+          "interior"
+        ]
+      },
+      "note": "HT 45b .3–4 PA-[·]-A 20 and a fraction, written over an erasure (GORILA I 87). The middle sign keeps strokes in a damaged patch; the edition allows SI. Not readable."
     },
     {
       "word": "PA₃-PU₂",
@@ -3312,6 +3867,27 @@
       "note": "ARKH 4a .4–5 PI-TI-NE-A-[, broken after (GORILA III 13). Not readable."
     },
     {
+      "word": "PI-[?]-SE[",
+      "signs": 3,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "ZA4a"
+      ],
+      "sites": [
+        "Zakros"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "ZA4a": [
+          "start",
+          "interior",
+          "end"
+        ]
+      },
+      "note": "GORILA III 149 normalizes ZA 4a .2 ]PI-[·]-SE[ ]5: broken before PI and after SE, a middle sign lost, after ]E[ on .1. Sole attestation. Not readable."
+    },
+    {
       "word": "PO-DI-PA₃",
       "signs": 3,
       "status": "role_only",
@@ -3367,6 +3943,46 @@
       "note": "HT139 .1 ]-PU-MA-KU, broken before with the word running into the break (GORILA I 235). PU-MA-KU is the end of a longer word. Not readable."
     },
     {
+      "word": "PU-RA",
+      "signs": 2,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "KN54"
+      ],
+      "sites": [
+        "Knossos"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "KN54": [
+          "start",
+          "end"
+        ]
+      },
+      "note": "KN 54 PU-RA *131C ¹⁄₁₆, the tablet's only entry, at the broken top edge: both signs survive as partial traces, and SigLA leaves the first unread (photograph and facsimile). Distinct from PU-RA₂ and PU₂-RA₂. Linear B ]pu-ra (KN V 958.4) is broken before and no anchor (DMic II, s.v.). Sole attestation. Not readable."
+    },
+    {
+      "word": "PU₂-RA₂",
+      "signs": 2,
+      "status": "role_only",
+      "role": "personal_name",
+      "frequency": 1,
+      "attestations": [
+        "ZA6a"
+      ],
+      "sites": [
+        "Zakros"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "ZA6a": [
+          "start"
+        ]
+      },
+      "note": "ZA 6a ]PU₂-RA₂ GRA+PA 20, broken before PU₂, after I-[…] 2 (GORILA III 157). Distinct from PU-RA₂ and PU-RA. PU-RA₂ (HT 28b, HT 116a) stands in the same name-with-grain slot; with the break before, a longer word is not excluded. Sole attestation. Not readable."
+    },
+    {
       "word": "QA-*305",
       "signs": 2,
       "status": "role_only",
@@ -3387,23 +4003,23 @@
       "note": "Incomplete: QA-*305-[?], QA and *305 dotted, a further sign lost (GORILA IV 95). Not readable."
     },
     {
-      "word": "]QA-QA-RU",
-      "signs": 3,
+      "word": "QA-KI[",
+      "signs": 2,
       "status": "unread",
       "frequency": 1,
       "attestations": [
-        "HT111a"
+        "KNWb33"
       ],
       "sites": [
-        "Haghia Triada"
+        "Knossos"
       ],
       "cross_site": false,
       "surface_damage": {
-        "HT111a": [
-          "start"
+        "KNWb33": [
+          "end"
         ]
       },
-      "note": "HT111a .3 ]QẠ-QA-RU 8, broken before, the first QA dotted (GORILA I 181). The group is QA-QA-RU, whole on HT93a, HT118 and HT122b (.3–4, GORILA I 209). Not readable."
+      "note": "KN Wb 33 a QA-KI[, on a sealing broken at the right (GORILA II 82). KI is dotted in the transcription and its right half meets the break. Not readable."
     },
     {
       "word": "QA-SA",
@@ -3439,6 +4055,25 @@
       ],
       "cross_site": false,
       "note": "SY Za 10, a serpentine libation table from Syme (HM 5531, MM IIIB–LM IA), the signs shallowly scratched on the rim. Younger prints QA-SA-RA-KU with KU marked doubtful (Younger, Linear A Texts). Sole attestation. Not readable."
+    },
+    {
+      "word": "QE-RA₂-JA[",
+      "signs": 3,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "HT3"
+      ],
+      "sites": [
+        "Haghia Triada"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "HT3": [
+          "end"
+        ]
+      },
+      "note": "HT 3 2 QE-RA₂-JA[, damaged after JA (photograph and facsimile); or QE-RI-JA (Younger). PS *qarya- 'city' was the proposed reading. Not readable."
     },
     {
       "word": "QE-TI-RA-DU",
@@ -3566,25 +4201,42 @@
       "note": "HT113 .1 RA-RI-DE[, broken after DE (GORILA I 185). Sole attestation. Not readable."
     },
     {
-      "word": "][?]-RA₂-DU[",
-      "signs": 3,
-      "status": "role_only",
-      "role": "personal_name",
+      "word": "RA-TE-[",
+      "signs": 2,
+      "status": "unread",
       "frequency": 1,
       "attestations": [
-        "HT49a"
+        "ZA19"
+      ],
+      "sites": [
+        "Zakros"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "ZA19": [
+          "end"
+        ]
+      },
+      "note": "GORILA III 192–93 reads ZA 19 RA-TE-[: a tablet fragment broken at top, bottom and right, the hyphen after TE running into the break. The drawing shows the left edge, and the second transcription prints ]RA-TE-[. Not readable."
+    },
+    {
+      "word": "RA-[?]-DE-ME-TE",
+      "signs": 5,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "HT94b"
       ],
       "sites": [
         "Haghia Triada"
       ],
       "cross_site": false,
       "surface_damage": {
-        "HT49a": [
-          "start",
-          "end"
+        "HT94b": [
+          "interior"
         ]
       },
-      "note": "HT 49a .1 ][·]-RA₂-DỤ[, the first sign lost and the word broken after DU (GORILA I 93). Not readable."
+      "note": "HT 94b .5 *86 · RA-[·]-DẸ-ME-TE 1, a sign lost after RA and DE dotted (GORILA I 153). GORILA's note offers RA-RỊ-DẸ-ME-PA. Not readable."
     },
     {
       "word": "RE-*86",
@@ -3602,38 +4254,25 @@
       "note": "MIL Zb 4, a clay vessel from Miletos, the only word. The sherd is broken below: the first sign keeps a stem and one curved arm, the other side in a worn patch, and the second only an angle at the broken lower right (photograph and facsimile). Younger gives MIL Zb 1 alone and reports the other Miletos texts unpublished (Younger, Linear A Texts). Not readable."
     },
     {
-      "word": "A-JA[",
-      "signs": 2,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "KH97a"
-      ],
-      "sites": [
-        "Khania"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "KH97a": [
-          "end"
-        ]
-      },
-      "note": "KH 97a: the editors print .1 ]RE · A-JA[ and .2 ]NẠ[, the end of one group, a divider, a group broken at the right, and one dotted sign on the next line (Andreadaki-Vlasaki & Hallager 2007, 8–9, Fig. 2). A-JA[ may begin a longer word; A-JA stands whole on PE Zc 4 and SY Za 2. Not readable."
-    },
-    {
-      "word": "SE-*332",
+      "word": "RE-JA",
       "signs": 2,
       "status": "role_only",
       "role": "personal_name",
       "frequency": 1,
       "attestations": [
-        "THEZb15"
+        "TRAZb1"
       ],
       "sites": [
-        "Thera"
+        "Traostalos"
       ],
       "cross_site": false,
-      "note": "THE Zb 14 (formerly THE Zb 15), a graffito incised on the lowest ring of a clay high-footed lamp base from Akrotiri (ÉfA V 15), published by Tzachili and Karnava (Minos 39, 2016, 33–34): AB 09-A 332 2, that is SE-*332 2. Only the first sign is readily recognisable, and A 332 is a doubtful identification; doubts still weigh on the reading (Del Freo, Rapport 2016–2021, 105–106). RILA-S1 lists it among its doubtful inscriptions (D 15). Not readable."
+      "surface_damage": {
+        "TRAZb1": [
+          "start",
+          "end"
+        ]
+      },
+      "note": "TRA Zb 1, a sherd: ]RE-JA-[, broken before RE, part of a third sign after JA; ']RE-JA-MA[ possible' (GORILA IV 107). Part of a longer word. Not readable."
     },
     {
       "word": "RE-SU",
@@ -3676,6 +4315,28 @@
       "note": "HT125b .3 ]RẸ-TA₂ GRA+PA 20, broken before, RE dotted (GORILA I 215). Sole attestation. Not readable."
     },
     {
+      "word": "RE-TI",
+      "signs": 2,
+      "status": "role_only",
+      "role": "personal_name",
+      "frequency": 2,
+      "attestations": [
+        "MA2b",
+        "MIZb3"
+      ],
+      "sites": [
+        "Malia",
+        "Milos"
+      ],
+      "cross_site": true,
+      "surface_damage": {
+        "MA2b": [
+          "start"
+        ]
+      },
+      "note": "MA 2b .1 ]-RE-TI 4, broken before RE, the word running into the break (GORILA I 271). MI Zb 3, a jug handle, is a doubtful inscription for Younger (Linear A Texts, other texts) and RILA-S1 (D 9), and Donnelly reads its signs as the Cypro-Minoan sequence CM 023-082 (Donnelly 2026, 71–72). Not readable."
+    },
+    {
       "word": "RI-*305",
       "signs": 2,
       "status": "role_only",
@@ -3689,25 +4350,6 @@
       ],
       "cross_site": false,
       "note": "HT146 .3 RI-*305 30, whole and undotted (GORILA I 241). Second entry of a list of 30s: ]QẸ[ ]30, RI-*305 30, MA 30, RI-KA-TA 30. *305 holds only a CANDIDATE syllabic value (da). With da, RI-DA; cf. RI-DA-U (LACH Za 1). No reading."
-    },
-    {
-      "word": "[?]-RU-MA-TI",
-      "signs": 4,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "PH(?)31b"
-      ],
-      "sites": [
-        "Phaistos"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "PH(?)31b": [
-          "start"
-        ]
-      },
-      "note": "GORILA I 319 prints .4 [·] 1̣ [·]-RU-MA-TI *21M, the first sign lost (facsimile I 318). SigLA reads a worn vertical there as ri (AB53), with no trace of RI's hook. The word stands in a personal-name position receiving OVISm on PH(?)31b. Cf. RI-RU-MA (HT118). Not readable."
     },
     {
       "word": "RO-NI",
@@ -3787,6 +4429,44 @@
         ]
       },
       "note": "KN 2 .1 ]RU-NA 2, broken before RU (GORILA I 259). Sole attestation. Not readable."
+    },
+    {
+      "word": "RU-PI-[?]-*305-MI",
+      "signs": 5,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "PE2"
+      ],
+      "sites": [
+        "Petras"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "PE2": [
+          "middle"
+        ]
+      },
+      "note": "The first edition reads PE 2 .2 3 *702, RU-PI-[ vest ]-*305-MI / *705 and draws four fragmentary marks between PI and *305, three short traces at the break and one long stroke that meets it (Tsipopoulou and Hallager 1996, 30, Fig. 12). SigLA draws a fraction and SA there. Not readable."
+    },
+    {
+      "word": "RU-RA₂",
+      "signs": 2,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "HT11b"
+      ],
+      "sites": [
+        "Haghia Triada"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "HT11b": [
+          "start"
+        ]
+      },
+      "note": "HT 11b .1 RU-RA₂ after ]DE-NU, heading the KA list; GORILA reads RU (confirmed by the upright shaft on the facsimile) and calls SA-RA₂ practically impossible (I 23), against Younger (Linear A Texts) and Uchitel (2016b, 16). HT 11a .1 opens with A-RU-RA, but the same scribe writes RA there against RA₂ here, arguing against simple aphesis. No reading."
     },
     {
       "word": "SA-*323-MI",
@@ -3904,23 +4584,19 @@
       "note": "HT 73 .3 ]8 SA-RO-QE[, broken after, traces to the right (GORILA I 117). Not readable."
     },
     {
-      "word": "]-SA-SA-RA-MI",
-      "signs": 4,
-      "status": "unread",
+      "word": "SE-*332",
+      "signs": 2,
+      "status": "role_only",
+      "role": "personal_name",
       "frequency": 1,
       "attestations": [
-        "KHZc106"
+        "THEZb15"
       ],
       "sites": [
-        "Khania"
+        "Thera"
       ],
       "cross_site": false,
-      "surface_damage": {
-        "KHZc106": [
-          "start"
-        ]
-      },
-      "note": "RILA-S1 reads ][·]-SA-SA-RA-MI, one sign lost before SA, possibly ]J̣Ạ; the formula word JA-SA-SA-RA-ME with MI for ME, on a LM IIIA1 cup. Not readable."
+      "note": "THE Zb 14 (formerly THE Zb 15), a graffito incised on the lowest ring of a clay high-footed lamp base from Akrotiri (ÉfA V 15), published by Tzachili and Karnava (Minos 39, 2016, 33–34): AB 09-A 332 2, that is SE-*332 2. Only the first sign is readily recognisable, and A 332 is a doubtful identification; doubts still weigh on the reading (Del Freo, Rapport 2016–2021, 105–106). RILA-S1 lists it among its doubtful inscriptions (D 15). Not readable."
     },
     {
       "word": "SE-SI",
@@ -4048,6 +4724,27 @@
       "note": "KH40 ]SỊ-NA-[, the only line, broken above and below, SI dotted, the hyphen before the right break marking a group that went on (GORILA III 69). Sole attestation. Not readable."
     },
     {
+      "word": "SI-NI",
+      "signs": 2,
+      "status": "role_only",
+      "role": "personal_name",
+      "frequency": 1,
+      "attestations": [
+        "THEZb1"
+      ],
+      "sites": [
+        "Thera"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "THEZb1": [
+          "start",
+          "end"
+        ]
+      },
+      "note": "THE Zb 1, a pithos rim fragment from Akrotiri (Phira M. AKR P7 633): ]SI-NI-[, both signs whole, broken before SI and after a hyphen; a third, dotted sign after NI is given as possible (GORILA IV 101). Part of a longer word. Not readable."
+    },
+    {
       "word": "SI-PU",
       "signs": 2,
       "status": "role_only",
@@ -4089,23 +4786,23 @@
       "note": "HT49a .5 ]SỊ-RẠ 1, broken before, SI and RA dotted (GORILA I 93). Sole attestation. Not readable."
     },
     {
-      "word": "]SI-ZA-NE-*310",
-      "signs": 4,
+      "word": "SU-DU",
+      "signs": 2,
       "status": "unread",
       "frequency": 1,
       "attestations": [
-        "KNZf31"
+        "HT42+59"
       ],
       "sites": [
-        "Knossos"
+        "Haghia Triada"
       ],
       "cross_site": false,
       "surface_damage": {
-        "KNZf31": [
-          "start"
+        "HT42+59": [
+          "end"
         ]
       },
-      "note": "KN Zf 31 opens with ]SI[ standing alone, then after a gap ]SỊ-ZẠ-NE-*310 · DA-DỤ-MI-NE, SI, ZA and DU dotted (GORILA IV 155). Younger prints the same division (Younger, Linear A Texts, other texts). Broken before SI. Not readable."
+      "note": "GORILA I 80–81 reads HT 42+59 .5 ] OLE+MI 2̣ SU-DU[ on the HT 59 piece: the 2 dotted, no divider, DU's top in the damage, nothing visible after it, and the line end bracketed as broken, as after OLE+KI (.6) and OLE+U (.7). If the word ends at DU, sūdu 'council' (Heb. sôd, Ug. sd, Sab. ms³wd), or the name Sūdu (Heb. Sôdî, Ug. sdy). Sole attestation. Not readable."
     },
     {
       "word": "SU-KI",
@@ -4177,7 +4874,7 @@
         "Haghia Triada"
       ],
       "cross_site": false,
-      "note": "HT Zd 156, last entry TA-JẠ with a fraction broken after it, JA underdotted in both copies and worn in the drawing (GORILA IV 133). Stucco fragment, after two NE entries and two A319 entries. The figures before it run 1, 1½, 2¼, 3⅜, each 1½ times the last, so this line is the fifth term, 5¹⁄₁₆, and Olivier 'tentatively suggests' that the group spells the numeral 5 (1992a, 135–36, apud Schoep 2002, 32). Not readable."
+      "note": "HT Zd 156, last entry TA-JẠ with a fraction broken after it, JA underdotted in both copies and worn in the drawing (GORILA IV 133). Stucco fragment, after four *319 entries running 1, 1½, 2¼, 3⅜, each 1½ times the last, so this line is the fifth term, 5¹⁄₁₆; Olivier 'tentatively suggests' that the group spells the numeral 5 (1992a, 135–36, apud Schoep 2002, 32), but no Semitic, Hurrian, Anatolian, Greek, or Egyptian numeral (dj.w *dīyaw, i vs. a) fits the dotted spelling. Not readable."
     },
     {
       "word": "TA-KE",
@@ -4217,7 +4914,7 @@
           "end"
         ]
       },
-      "note": "ZA 21a .6 TA-MA-PỊ, after the numeral 5, PI dotted, at the end of the line (GORILA III 195). Sole attestation. Not readable."
+      "note": "ZA 21a .6 TA-MA-PỊ[, immediately after numeral 5 with intact word-initial TA- (zero left break), PI dotted at the right tablet edge (GORILA III 194–195; commutes structurally with Phaistos Disc A4 MA-MA-PI). Sole attestation. Not readable."
     },
     {
       "word": "TA-MI",
@@ -4377,6 +5074,20 @@
       "note": "PYR Zb 5 ]TẸ-JA[, a sherd broken on all sides, TE uncertain. Younger allows the inscription to be complete and JA whole if the sign is Linear A (Younger, Linear A Texts, other texts). Ferrara, Weingarten and Cadogan read the two signs as Cretan Hieroglyphic 025-056 with the top of the second sign broken off (Ferrara, Weingarten and Cadogan, SMEA NS 2, 2016, 87–88, 95). Sole attestation. Not readable."
     },
     {
+      "word": "TE-MU-SA-SE",
+      "signs": 4,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "THE9"
+      ],
+      "sites": [
+        "Thera"
+      ],
+      "cross_site": false,
+      "note": "THE 9, an LM IA clay tablet, 4.6 × 3.8 cm, from Akrotiri. RILA-S1 prints TE-MU-SA-SẸ[, SE dotted and broken after it (Del Freo and Zurbach 2024); SigLA reads te-mu-sa-se, the break running down the right side of SE. The tablet may have continued, so the word may be longer. Sole attestation. Not readable."
+    },
+    {
       "word": "TE-NU-RE",
       "signs": 3,
       "status": "role_only",
@@ -4441,7 +5152,7 @@
     {
       "word": "TI-DU-NI",
       "signs": 3,
-      "status": "unread",
+      "status": "role_only",
       "frequency": 1,
       "attestations": [
         "HT49a"
@@ -4450,7 +5161,8 @@
         "Haghia Triada"
       ],
       "cross_site": false,
-      "note": "HT 49a line .4 (GORILA I 93): ]vest. · TỊ-DU-NI · 1[, TI dotted, the quantity broken after 1. Not readable."
+      "note": "HT 49a .4 (GORILA I 93): ]vest. · TỊ-DU-NI · 1[, TI dotted, the quantity broken after 1, in a personnel roster. Amorite Ditānu mismatches the vocalism (i-a-u vs. i-u-i); tracked in onomasticon.json. Not readable.",
+      "role": "personal_name"
     },
     {
       "word": "TI-E",
@@ -4464,7 +5176,7 @@
         "Petras"
       ],
       "cross_site": false,
-      "note": "PE Ws GRA+TI E 1, a nodule in Heraklion (Younger, Linear A Texts). TI is the second element of the ligature GRA+TI, and E follows the logogram. Younger gives no inventory number or publication citation for the piece. Not a word."
+      "note": "PE Ws GRA+TI E 1, a nodule reported in Heraklion (Younger, Linear A Texts). TI is the second element of the ligature GRA+TI, and E follows the logogram. Younger gives no inventory number or publication citation, and the piece is absent from GORILA and post-GORILA Petras indexes. Not a word."
     },
     {
       "word": "TI-MA",
@@ -4482,45 +5194,23 @@
       "note": "HT Zf (HM 767), a gold disc 3.4 mm across on the forehead of a bronze bull from the Piazzale dei Sacelli. Perna reads TI and MA, calls the readings uncertain, considers the vertical stroke between them accidental rather than a divider, reports possible traces of one or two more signs beside an abrasion over the right half, and leaves the script open between Linear A and Linear B (Kanta and Perna 2011, 291–293). RILA-S1 lists the object among its doubtful inscriptions (D 21). LB ti-ma is a man's name at Knossos (KN 317, per Perna). Not readable."
     },
     {
-      "word": "*320-NA",
+      "word": "TI-NI[",
       "signs": 2,
-      "status": "role_only",
-      "role": "personal_name",
+      "status": "unread",
       "frequency": 1,
       "attestations": [
-        "PH16a"
-      ],
-      "sites": [
-        "Phaistos"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "PH16a": [
-          "start",
-          "end"
-        ]
-      },
-      "note": "PH 16a .1 ]*320-NA[, broken on both sides, traces to the right, A 320 drawn as a ring on a Λ (GORILA I 307). Younger prints ]TI-NA-[ (Linear A Texts, other texts). Sole attestation. Not readable."
-    },
-    {
-      "word": "[?]-TI-SA",
-      "signs": 2,
-      "status": "role_only",
-      "role": "personal_name",
-      "frequency": 1,
-      "attestations": [
-        "HT31"
+        "HT51a"
       ],
       "sites": [
         "Haghia Triada"
       ],
       "cross_site": false,
       "surface_damage": {
-        "HT31": [
-          "start"
+        "HT51a": [
+          "end"
         ]
       },
-      "note": "HT 31 .1 [·]-TI-SA · PU-KO · *410-VS[, a sign lost before TI (GORILA I 59); Raison and Pope read I-TI-SA. Duhoux takes it for the heading of the tablet, alone or with PU-KO: no place name, the store being in the Villa, perhaps the official who made the inventory, as Linear B o-wi-de a-ko-so-ta (2002, 34–35, 52). Gordon restored m]i-ti-sa and, after Richard, read mi-ti-sa pu-ko 'Go out from the depot!' (1976, 29–30, apud Duhoux 2002, 58 n. 49); PU-KO stands before the vessel sign *410-VS. Not readable."
+      "note": "HT 51a .2 TI-NI[, broken after, on a fragment broken on all sides (GORILA I 98–99). TI-NI-TA heads HT 27a. PS *tiʔin- 'fig tree' was the proposed reading; NI 'figs' stands on .1 of the same face. Not readable."
     },
     {
       "word": "TO-ME",
@@ -4656,6 +5346,26 @@
       "note": "HT58 .4 U-KỊ[, KI dotted, broken after, traces of two or three signs to the right. GORILA's note gives U-SỤ[ as less likely (GORILA I 113). Sole attestation. Not readable."
     },
     {
+      "word": "U-NA-KA-[",
+      "signs": 3,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "PKZa20"
+      ],
+      "sites": [
+        "Palaikastro"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "PKZa20": [
+          "start",
+          "end"
+        ]
+      },
+      "note": "PK Za 20, a stone vessel fragment: U-NA-KA-[, KA at the broken right edge with damaged surface beyond. The word ran on, perhaps to U-NA-KA-NA-SI, as on PK Za 8 and PK Za 27. Sole attestation. Not readable."
+    },
+    {
       "word": "U-NA-NA",
       "signs": 3,
       "status": "edge_overlap",
@@ -4715,6 +5425,20 @@
       ],
       "cross_site": false,
       "note": "VRY Zb 3, a kyathos fragment from the Vrysinas sanctuary (Rethymnon Museum Π 24605) with two incised signs. The report gives the editors' readings ]AB 37-04[ or ]AB 10-04[, that is ]TI-TE[ or ]U-TE[, the first sign fragmentary, and records that they do not exclude Cretan Hieroglyphic (Del Freo, Rapport 2016–2021, 107–108). RILA-S1 lists it among its doubtful inscriptions (D 18). Not readable."
+    },
+    {
+      "word": "VIR+[?]-*352-JA",
+      "signs": 3,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "KHWc2100"
+      ],
+      "sites": [
+        "Khania"
+      ],
+      "cross_site": false,
+      "note": "KH Wc 2100 (GORILA III), a roundel whole on every side: three signs in a row with no numeral, the person sign with an element the transcription does not name, *352 and JA. *352 has no value. No reading."
     },
     {
       "word": "WA-JA-PI",
@@ -4840,7 +5564,7 @@
         "Haghia Triada"
       ],
       "cross_site": false,
-      "note": "HT Zd 157 WI-JA-SU-MA-TI-TI (GORILA IV 135). The cut WI-JA-SU + MA-TI-TI rests on HT Zd 155 NA-MA-MA-TI-TI-A319, the same run before A319. No divider is drawn before MA, but the stucco is worn there (GORILA IV 135). The fraction list is on HT Zd 156, a separate fragment. GORILA's two transcriptions print every sign undotted. WI-JA-SU, in NA-MA's slot on HT Zd 155, is the only part without a reading. No reading."
+      "note": "HT Zd 157 WI-JA-SU-MA-TI-TI (GORILA IV 135). The cut WI-JA-SU + MA-TI-TI rests on HT Zd 155 NA-MA-MA-TI-TI-A319, the same run before A 319. No divider is drawn before MA, but the stucco is worn there (GORILA IV 135). The fraction list is on HT Zd 156, a separate fragment. GORILA's two transcriptions print every sign undotted. WI-JA-SU, in NA-MA's slot on HT Zd 155, is tracked in onomasticon.json and is the only part without a reading. No reading."
     },
     {
       "word": "WI-PI-[?]",
@@ -4917,506 +5641,24 @@
       "note": "ARKH 4b .5 ZẠ-SỊ-ZỤ[, all three signs dotted, broken after, the numeral ]3 broken before (GORILA III 15). Sole attestation. Not readable."
     },
     {
-      "word": "[?]-TU-ME-SE",
-      "signs": 4,
-      "status": "role_only",
-      "role": "personal_name",
-      "frequency": 1,
-      "attestations": [
-        "ZA4a"
-      ],
-      "sites": [
-        "Zakros"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "ZA4a": [
-          "start"
-        ]
-      },
-      "note": "GORILA III 149 reads .4 [·]-TU-MẸ-SE 18, ME dotted, the first sign lost after JA-PA 1̣[. It ends in -SE like DU-RE-ZA-SE (ZA 10a, 10b, ZA 20). Not readable."
-    },
-    {
-      "word": "JA-WA-[",
+      "word": "[?]-KI-TA",
       "signs": 2,
       "status": "role_only",
       "role": "personal_name",
       "frequency": 1,
       "attestations": [
-        "KNZa18"
-      ],
-      "sites": [
-        "Knossos"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "KNZa18": [
-          "end"
-        ]
-      },
-      "note": "GORILA IV 13 reads ][· ·]-JA · [· · ·]-JA · JA-WA-[: JA-WA runs into the break, the opening of a longer word. Possible completions: JA-WA-PA₃ (SY Za 5), JA-WA-PI (PE Zb 7). Not readable."
-    },
-    {
-      "word": "[?]-RA₂-TI",
-      "signs": 3,
-      "status": "role_only",
-      "role": "personal_name",
-      "frequency": 1,
-      "attestations": [
-        "HT108"
+        "HT29"
       ],
       "sites": [
         "Haghia Triada"
       ],
       "cross_site": false,
       "surface_damage": {
-        "HT108": [
+        "HT29": [
           "start"
         ]
       },
-      "note": "GORILA I 175 reads HT 108 .3 ][·]-RA₂-TI 10, the first sign lost and joined by a hyphen. GORILA's note offers two candidates, neither secure. Not readable."
-    },
-    {
-      "word": "]-KA-NA-[",
-      "signs": 2,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "SYZa3"
-      ],
-      "sites": [
-        "Syme"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "SYZa3": [
-          "start",
-          "end"
-        ]
-      },
-      "note": "SY Za 3 is broken on both sides of KA-NA. GORILA V 66–67, before the joins, prints none of the middle (ca. 20 signs lost). From the joins (Muhly & Olivier 2008), Thomas 2020, 20 distinguishes only ]-KA-NA-[. Younger reads ]•-•-•SE-KA-NA-SI[•]TE[ with SE, SI and TE doubtful, and Hogan (quoted by Thomas) ∙ ∙ ∙ -ṢẸ-KA-NA-ṢI-[∙] ṬẸ-[. No divider is printed in the stretch, so no word boundary is known. KA-NA stands in formula position 4, where the other sites have U-NA-KA-NA-SI of √k-n-s. Not readable."
-    },
-    {
-      "word": "A-PA₃-[",
-      "signs": 2,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "PH28a"
-      ],
-      "sites": [
-        "Phaistos"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "PH28a": [
-          "end"
-        ]
-      },
-      "note": "GORILA I 314–15 reads PH 28a .1 A-PA₃-[: A and PA₃ are dotted, and the photograph and drawing show part of a third sign on the broken right edge. The drawing shows the left edge unbroken, with bare clay before A, while GORILA's normalized text prints ]A-PA₃-[. Semitic ʾab 'father' fits the two signs only as a stem. Not readable."
-    },
-    {
-      "word": "JA-KI-PA₃-[",
-      "signs": 3,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "PH28a"
-      ],
-      "sites": [
-        "Phaistos"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "PH28a": [
-          "end"
-        ]
-      },
-      "note": "GORILA I 314–15 reads PH 28a .2 ]1̣ JA-KI-PA₃[: a dotted unit stroke opens the line, and a trace follows PA₃ on the broken right edge (GORILA: trace à droite). yakīn-ʾab 'may the Father establish' fits the three signs only as a stem. Not readable."
-    },
-    {
-      "word": "A-RI-[",
-      "signs": 2,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "HT141"
-      ],
-      "sites": [
-        "Haghia Triada"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "HT141": [
-          "end"
-        ]
-      },
-      "note": "GORILA I 239 reads HT 141 .1 1̣ A-RI-[ and .2 ]RU-DỊ-[: a dotted unit stroke opens the line, and the group runs into the break after RI. A-RI may begin a longer word; it stands whole twice on PH 6. Not readable."
-    },
-    {
-      "word": "A-RI-JA-[",
-      "signs": 3,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "PH28a"
-      ],
-      "sites": [
-        "Phaistos"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "PH28a": [
-          "end"
-        ]
-      },
-      "note": "GORILA I 314–15 reads PH 28a .3 ]1̣ A-RI-JA[: a dotted unit stroke opens the line, and JA sits on the broken right edge, so the end of the word is lost. ʾaryā 'lion' fits the three signs only as a stem. Not readable."
-    },
-    {
-      "word": "A-PA-[",
-      "signs": 2,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "ARKH1a"
-      ],
-      "sites": [
-        "Arkhanes"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "ARKH1a": [
-          "end"
-        ]
-      },
-      "note": "ARKH 1a .5 2 ½ A-PA-[ (GORILA III 2–3): the fraction secures the start, and part of a further sign stands on the broken right edge. Cf. ]A-PA-[ on KN 32a. Not readable."
-    },
-    {
-      "word": "]A-PA-[",
-      "signs": 2,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "KN32a"
-      ],
-      "sites": [
-        "Knossos"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "KN32a": [
-          "start",
-          "end"
-        ]
-      },
-      "note": "KN 32a .1 ]A-PA-[ (GORILA I 264–65): A and PA dotted, the top of A in the break, part of a third sign on the edge, and GORILA's note allows ]A-PA-*118[. Cf. A-PA-[ on ARKH 1a. Not readable."
-    },
-    {
-      "word": "JA-SA-SA-[",
-      "signs": 3,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "PKZa14"
-      ],
-      "sites": [
-        "Palaikastro"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "PKZa14": [
-          "end"
-        ]
-      },
-      "note": "GORILA IV 40 reads PK Za 14b I · JA-SA-SA[: the divider secures the start, and the second SA sits on the broken right edge, its right arm running into the break. JA-SA-SA never stands alone and opens JA-SA-SA-RA-ME wherever the sequence continues (IO Za 6, PS Za 2, TL Za 1, PK Za 27). Not readable."
-    },
-    {
-      "word": "]-TU-ME-I",
-      "signs": 3,
-      "status": "edge_overlap",
-      "edge_overlap": {
-        "lexicon_word": "TU-ME-I",
-        "tier": "CANDIDATE"
-      },
-      "frequency": 1,
-      "attestations": [
-        "PKZa14"
-      ],
-      "sites": [
-        "Palaikastro"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "PKZa14": [
-          "start"
-        ]
-      },
-      "note": "GORILA IV 40 reads PK Za 14 ]TU-ME̤ I · JA-SA-SA[: the break falls before TU, which is drawn whole, ME is dotted in the second transcription, and I stands across the table's corner with no divider before it, so the group is ]-TU-ME-I. The same signs as TU-ME-I tummī (PK Za 8), with the start lost. Not readable."
-    },
-    {
-      "word": "A-PA-DU-PA-[",
-      "signs": 4,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "PKZa12"
-      ],
-      "sites": [
-        "Palaikastro"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "PKZa12": [
-          "end"
-        ]
-      },
-      "note": "PK Za 12 d: A-PA-DU-PA-[, no divider after DU, then a lacuna (Younger). Not readable."
-    },
-    {
-      "word": "]NA-KI",
-      "signs": 2,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "KH92"
-      ],
-      "sites": [
-        "Khania"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "KH92": [
-          "start"
-        ]
-      },
-      "note": "KH 92 .2 ]NA-KI 1 vest.[, broken before NA (Younger). Not readable."
-    },
-    {
-      "word": "*301-SI",
-      "signs": 2,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "TIZb1"
-      ],
-      "sites": [
-        "Tiryns"
-      ],
-      "cross_site": false,
-      "note": "RILA-S1 D 16: TI Zb 1 doubtful; the *301 would be dextroverse and turned 90°, and the second sign recalls CM 1 026. The facsimile shows a chevron and a triangle, neither clearly *301 or SI. Not readable."
-    },
-    {
-      "word": "KI-MA+RU-[",
-      "signs": 2,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "HT24a"
-      ],
-      "sites": [
-        "Haghia Triada"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "HT24a": [
-          "end"
-        ]
-      },
-      "note": "GORILA I 42–43 reads HT 24a .1 KU-PA₃-RI-JA · KỊ-MA+RU[: the second sign is the wool ligature MA+RU (A559) that opens every line of the tablet, KI is dotted and was written in after it (note .1), and the ligature sits on the broken right edge, so the end of the group is lost. Not readable."
-    },
-    {
-      "word": "]-KU-MA-RO",
-      "signs": 3,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "HT96a"
-      ],
-      "sites": [
-        "Haghia Triada"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "HT96a": [
-          "start"
-        ]
-      },
-      "note": "GORILA I 156–57 reads HT 96a .5 ]KU-MA-RO · TE NI 20: the break runs across the lower left, KU stands partly on its edge, and note .5 records a trace to the left of KU, so the start of the word is lost. The divider after RO secures the end. Not readable."
-    },
-    {
-      "word": "]-DI-NA-[",
-      "signs": 2,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "HT3"
-      ],
-      "sites": [
-        "Haghia Triada"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "HT3": [
-          "start",
-          "end"
-        ]
-      },
-      "note": "GORILA I 6–7 reads HT 3 .1 ]DỊ-NẠ-[: both signs are dotted, the line is broken on both sides, and the hyphen after NA runs into the break. Not readable."
-    },
-    {
-      "word": "]-DI-NA",
-      "signs": 2,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "KH59"
-      ],
-      "sites": [
-        "Khania"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "KH59": [
-          "start"
-        ]
-      },
-      "note": "GORILA III 80–81 reads KH 59 .3 ]-DỊ-NA 5: the hyphen after the bracket marks the end of a longer word, DI is dotted, and the drawing shows a trace before it in the break. Not readable."
-    },
-    {
-      "word": "RA-TE-[",
-      "signs": 2,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "ZA19"
-      ],
-      "sites": [
-        "Zakros"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "ZA19": [
-          "end"
-        ]
-      },
-      "note": "GORILA III 192–93 reads ZA 19 RA-TE-[: a tablet fragment broken at top, bottom and right, the hyphen after TE running into the break. The drawing shows the left edge, and the second transcription prints ]RA-TE-[. Not readable."
-    },
-    {
-      "word": "]-NE-[?]-KI",
-      "signs": 3,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "KH7a"
-      ],
-      "sites": [
-        "Khania"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "KH7a": [
-          "start",
-          "interior"
-        ]
-      },
-      "note": "GORILA III 29 reads KH 7a .1 ]NẸ-[·]-KI *334 4: broken before NE, NE dotted, one sign lost inside the word, KI written small. Not readable."
-    },
-    {
-      "word": "]TU-[?]",
-      "signs": 2,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "HT79+83"
-      ],
-      "sites": [
-        "Haghia Triada"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "HT79+83": [
-          "start",
-          "end"
-        ]
-      },
-      "note": "GORILA I 127 reads HT 79+83 ]TU-[·] 3: broken before TU, the sign after it lost. Not readable."
-    },
-    {
-      "word": "]-MI-TU",
-      "signs": 2,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "HT135a"
-      ],
-      "sites": [
-        "Haghia Triada"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "HT135a": [
-          "start"
-        ]
-      },
-      "note": "GORILA I 231 reads HT 135a .2 ]-MI-TU ·, the hyphen before MI running into the break: the end of a longer word. Not readable."
-    },
-    {
-      "word": "MI-KA-[",
-      "signs": 2,
-      "status": "role_only",
-      "role": "personal_name",
-      "frequency": 1,
-      "attestations": [
-        "HT135a"
-      ],
-      "sites": [
-        "Haghia Triada"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "HT135a": [
-          "end"
-        ]
-      },
-      "note": "GORILA I 231 reads HT 135a .2 MI-KA[, broken after KA. Not readable."
-    },
-    {
-      "word": "]-MI-NU-MI",
-      "signs": 3,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "HT47a"
-      ],
-      "sites": [
-        "Haghia Triada"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "HT47a": [
-          "start"
-        ]
-      },
-      "note": "GORILA I 91 reads HT 47a .6 ]-MI-NU-MI, the hyphen before MI running into the break: the end of a longer word. Not readable."
-    },
-    {
-      "word": "DA-WA-[?]-DU-WA-TO",
-      "signs": 6,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "KNZa10"
-      ],
-      "sites": [
-        "Knossos"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "KNZa10": [
-          "interior"
-        ]
-      },
-      "note": "GORILA IV 9 reads KN Za 10 b DA-WA-[·]-ḌU-WA-ṬO, one sign lost between WA and DU. The top of the gap is chipped, so a lost divider cannot be excluded. Not readable."
+      "note": "HT 29 .4–5 [·]-KI-TA 2 in a list of names, a sign lost before KI (GORILA I 55). Not readable."
     },
     {
       "word": "[?]-RA-KI-[?]-NI-SE-[",
@@ -5440,181 +5682,69 @@
       "note": "Muhly and Olivier 2008, 211 read •-60-67-•-30-09[: only the foot of the first sign's upright survives (DA, A, ME or SA), with no sign lost to the left. The fourth is perhaps ZU over WA over JA. Broken after SE. Earlier transcriptions omit the fourth sign and read RA-KI-NI-SE. Not readable."
     },
     {
-      "word": "TI-NI[",
-      "signs": 2,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "HT51a"
-      ],
-      "sites": [
-        "Haghia Triada"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "HT51a": [
-          "end"
-        ]
-      },
-      "note": "HT 51a .2 TI-NI[, broken after, on a fragment broken on all sides (GORILA I 98–99). TI-NI-TA heads HT 27a. PS *tiʔin- 'fig tree' was the proposed reading; NI 'figs' stands on .1 of the same face. Not readable."
-    },
-    {
-      "word": "]KU-ME-TA",
+      "word": "[?]-RA₂-TI",
       "signs": 3,
-      "status": "unread",
+      "status": "role_only",
+      "role": "personal_name",
       "frequency": 1,
       "attestations": [
-        "HT51b"
+        "HT108"
       ],
       "sites": [
         "Haghia Triada"
       ],
       "cross_site": false,
       "surface_damage": {
-        "HT51b": [
+        "HT108": [
           "start"
         ]
       },
-      "note": "HT 51b .1 ]KU-ME-TA 12[, broken before (GORILA I 98–99), so the word may be longer. Egyptian Kmt 'the black land' was the proposed reading. Not readable."
+      "note": "GORILA I 174–175 reads HT 108 .3 ][·]-RA₂-TI 10, the first sign lost and joined by a hyphen (followed by numeral 10 and JU-[; SigLA merges 10 into [?]-RA₂-TI-JU). GORILA's footnote proposes ZU-RA₂-TI (AB 79) or, less plausibly, ZA-RA₂-TI (AB 17), ruling out MA- or TI-, neither secure. Not readable."
     },
     {
-      "word": "]A-SE-RE-ZA[",
+      "word": "[?]-RU-MA-TI",
       "signs": 4,
       "status": "unread",
       "frequency": 1,
       "attestations": [
-        "KH13"
+        "PH(?)31b"
       ],
       "sites": [
-        "Khania"
+        "Phaistos"
       ],
       "cross_site": false,
       "surface_damage": {
-        "KH13": [
-          "start",
-          "end"
-        ]
-      },
-      "note": "KH 13 .2 ]A-SE-RE-ZA[, broken before and after on a fragment, all four signs read; .3 *304 (GORILA's 'sans doute') and CYP (GORILA III 42–43). The word may be longer at either end. Cf. ]RE-ZA CYP on KH 86. Not readable."
-    },
-    {
-      "word": "]-KA-NE",
-      "signs": 2,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "ARKH3a"
-      ],
-      "sites": [
-        "Arkhanes"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "ARKH3a": [
+        "PH(?)31b": [
           "start"
         ]
       },
-      "note": "ARKH 3a .1 ]-KA-NE · GRA[ (GORILA III 9): GORILA's ]- marks loss inside the word, note .1 records a sign trace to the left, and the facsimile shows a stroke before KA. The end of a longer word. Personal name Qanē (√q-n-y) was the proposed reading. Not readable."
+      "note": "GORILA I 319 prints .4 [·] 1̣ [·]-RU-MA-TI *21M, the first sign lost (facsimile I 318). SigLA reads a worn vertical there as ri (AB53), with no trace of RI's hook. The word stands in a personal-name position receiving OVISm on PH(?)31b. Cf. RI-RU-MA (HT118). Not readable."
     },
     {
-      "word": "]ZU-DU",
+      "word": "[?]-TI-SA",
       "signs": 2,
-      "status": "unread",
+      "status": "role_only",
+      "role": "personal_name",
       "frequency": 1,
       "attestations": [
-        "HT51b"
+        "HT31"
       ],
       "sites": [
         "Haghia Triada"
       ],
       "cross_site": false,
       "surface_damage": {
-        "HT51b": [
+        "HT31": [
           "start"
         ]
       },
-      "note": "HT 51b .2 ]ZU-DU ⅝, broken before (GORILA I 98–99). ZU-DU on HT 99b is a counted list entry. Not readable."
+      "note": "HT 31 .1 [·]-TI-SA · PU-KO · *410-VS[, a sign lost before TI (GORILA I 59); Raison and Pope read I-TI-SA. Duhoux takes it for the heading of the tablet, alone or with PU-KO: no place name, the store being in the Villa, perhaps the official who made the inventory, as Linear B o-wi-de a-ko-so-ta (2002, 34–35, 52). Gordon restored m]i-ti-sa and, after Richard, read mi-ti-sa pu-ko 'Go out from the depot!' (1976, 29–30, apud Duhoux 2002, 58 n. 49); PU-KO stands before the vessel sign *410-VS. Not readable."
     },
     {
-      "word": "KI-DA-RO[",
-      "signs": 3,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "HT47a"
-      ],
-      "sites": [
-        "Haghia Triada"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "HT47a": [
-          "end"
-        ]
-      },
-      "note": "HT 47a .4 KI-DA-RO̥[, RO dotted and broken after (GORILA I 91). It fits Qidaru, written whole on HT 117a. Not readable."
-    },
-    {
-      "word": "]MI-DA",
-      "signs": 2,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "HT27b"
-      ],
-      "sites": [
-        "Haghia Triada"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "HT27b": [
-          "start"
-        ]
-      },
-      "note": "HT 27b .1 ]MI-DA, heading the first section, broken before (Younger); the edge is chipped. Not readable."
-    },
-    {
-      "word": "QE-RA₂-JA[",
-      "signs": 3,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "HT3"
-      ],
-      "sites": [
-        "Haghia Triada"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "HT3": [
-          "end"
-        ]
-      },
-      "note": "HT 3 2 QE-RA₂-JA[, damaged after JA (photograph and facsimile); or QE-RI-JA (Younger). PS *qarya- 'city' was the proposed reading. Not readable."
-    },
-    {
-      "word": "RU-RA₂",
-      "signs": 2,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "HT11b"
-      ],
-      "sites": [
-        "Haghia Triada"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "HT11b": [
-          "start"
-        ]
-      },
-      "note": "HT 11b .1 RU-RA₂ after ]DE-NU, heading the KA list; GORILA reads RU and calls SA-RA₂ practically impossible (I 23); Younger (Linear A Texts) and Uchitel (2016b, 16) read SA-RA₂. HT 11a .1 opens with A-RU-RA. No reading."
-    },
-    {
-      "word": "JA-TO-JA",
-      "signs": 3,
-      "status": "unread",
+      "word": "[?]-TU-ME-SE",
+      "signs": 4,
+      "status": "role_only",
+      "role": "personal_name",
       "frequency": 1,
       "attestations": [
         "ZA4a"
@@ -5625,456 +5755,10 @@
       "cross_site": false,
       "surface_damage": {
         "ZA4a": [
-          "end"
-        ]
-      },
-      "note": "ZA 4a .2-3 JA-TO-JA[ ]3[: the group ends .2 against the right edge, the last JA worn, and the start of .3 before the numeral is damaged (GORILA III 148–149; Younger JA-TO-JA[). The word may run onto .3. Personal name Yaṯūʿaya (√y-ṯ-ʿ) was the proposed reading. Not readable."
-    },
-    {
-      "word": "JA-SI-DA-RA[",
-      "signs": 4,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "PH7a"
-      ],
-      "sites": [
-        "Phaistos"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "PH7a": [
-          "end"
-        ]
-      },
-      "note": "PH 7a .4 JA-SỊ-DA-RẠ[, the left edge original: RA dotted in both GORILA transcriptions, SI in the second, and the break cuts into RA (GORILA I 295). Personal name Yaśdara (√s-d-r) was the proposed reading. Not readable."
-    },
-    {
-      "word": "PU-RA",
-      "signs": 2,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "KN54"
-      ],
-      "sites": [
-        "Knossos"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "KN54": [
-          "start",
-          "end"
-        ]
-      },
-      "note": "KN 54 PU-RA *131C ¹⁄₁₆, the tablet's only entry, at the broken top edge: both signs survive as partial traces, and SigLA leaves the first unread (photograph and facsimile). Distinct from PU-RA₂ and PU₂-RA₂. Linear B ]pu-ra (KN V 958.4) is broken before and no anchor (DMic II, s.v.). Sole attestation. Not readable."
-    },
-    {
-      "word": "SI-NI",
-      "signs": 2,
-      "status": "role_only",
-      "role": "personal_name",
-      "frequency": 1,
-      "attestations": [
-        "THEZb1"
-      ],
-      "sites": [
-        "Thera"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "THEZb1": [
-          "start",
-          "end"
-        ]
-      },
-      "note": "THE Zb 1, a pithos rim fragment from Akrotiri (Phira M. AKR P7 633): ]SI-NI-[, both signs whole, broken before SI and after a hyphen; a third, dotted sign after NI is given as possible (GORILA IV 101). Part of a longer word. Not readable."
-    },
-    {
-      "word": "PU₂-RA₂",
-      "signs": 2,
-      "status": "role_only",
-      "role": "personal_name",
-      "frequency": 1,
-      "attestations": [
-        "ZA6a"
-      ],
-      "sites": [
-        "Zakros"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "ZA6a": [
           "start"
         ]
       },
-      "note": "ZA 6a ]PU₂-RA₂ GRA+PA 20, broken before PU₂, after I-[…] 2 (GORILA III 157). Distinct from PU-RA₂ and PU-RA. PU-RA₂ (HT 28b, HT 116a) stands in the same name-with-grain slot; with the break before, a longer word is not excluded. Sole attestation. Not readable."
-    },
-    {
-      "word": "RE-JA",
-      "signs": 2,
-      "status": "role_only",
-      "role": "personal_name",
-      "frequency": 1,
-      "attestations": [
-        "TRAZb1"
-      ],
-      "sites": [
-        "Traostalos"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "TRAZb1": [
-          "start",
-          "end"
-        ]
-      },
-      "note": "TRA Zb 1, a sherd: ]RE-JA-[, broken before RE, part of a third sign after JA; ']RE-JA-MA[ possible' (GORILA IV 107). Part of a longer word. Not readable."
-    },
-    {
-      "word": "]*309B-[?]-JU",
-      "signs": 3,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "TY2"
-      ],
-      "sites": [
-        "Tylissos"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "TY2": [
-          "start",
-          "interior"
-        ]
-      },
-      "note": "TY 2 .6 [ ]*309B-[ ]-JỤ 2̣50, a lacuna before *309B, the top of the sign set on it lost, JU and the hundreds dotted (GORILA I 324–325). The tabular copy restores the RI hook, as on .3 *309-RI-JU[. Not readable."
-    },
-    {
-      "word": "A-RA-[",
-      "signs": 2,
-      "status": "role_only",
-      "role": "personal_name",
-      "frequency": 2,
-      "attestations": [
-        "ARKH1a",
-        "KH79+89"
-      ],
-      "sites": [
-        "Arkhanes",
-        "Khania"
-      ],
-      "cross_site": true,
-      "surface_damage": {
-        "ARKH1a": [
-          "end"
-        ],
-        "KH79+89": [
-          "end"
-        ]
-      },
-      "note": "Both witnesses run into the break. KH 79+89 .2 ]PA-TA · A-RA-[, the hyphen after RA running into the break (GORILA V 39). ARKH 1a .2 A-RA[, broken after RA (GORILA III 3). A-RA opens longer words: A-RA-NA-RE (HT 1), A-RA-JU (HT 109), A-RA-U-DA (KH 5), A-RA-TU (ZA 7a). Not readable."
-    },
-    {
-      "word": "DE-SU-[?]-*47-TE",
-      "signs": 5,
-      "status": "role_only",
-      "role": "personal_name",
-      "frequency": 1,
-      "attestations": [
-        "ARKH4a"
-      ],
-      "sites": [
-        "Arkhanes"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "ARKH4a": [
-          "interior"
-        ]
-      },
-      "note": "ARKH 4a .3–4 DE-SU-[·]-*47-TE 5̣, DE-SU at the broken end of .3, *47-TE at the head of .4, one sign lost between, the numeral dotted (GORILA III 13). GORILA's note .3 offers a dotted sign after SU. Not readable."
-    },
-    {
-      "word": "]MA+RU-RE",
-      "signs": 2,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "KH43"
-      ],
-      "sites": [
-        "Khania"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "KH43": [
-          "start"
-        ]
-      },
-      "note": "KH 43 .1 ]MA+RU-RE 2, broken before, the wool ligature MA+RU with RE after it, RE perhaps added afterwards (note), then WI+ZE[ with traces after it (GORILA III 71). A logogram with a sign added, not a sign group. Not a word."
-    },
-    {
-      "word": "]A-SU-MI-*118[",
-      "signs": 4,
-      "status": "role_only",
-      "role": "personal_name",
-      "frequency": 1,
-      "attestations": [
-        "ARKH1a"
-      ],
-      "sites": [
-        "Arkhanes"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "ARKH1a": [
-          "start",
-          "end"
-        ]
-      },
-      "note": "ARKH 1a .4 ]A-SU-MI-*118̣[, broken before A and after *118, *118 dotted (GORILA III 3). Not readable."
-    },
-    {
-      "word": "NA-[?]-DA-DA",
-      "signs": 4,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "IOZa11"
-      ],
-      "sites": [
-        "Iouktas"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "IOZa11": [
-          "start",
-          "interior",
-          "end"
-        ]
-      },
-      "note": "IO Za 11 .1 ]NA-[·]-DA-DA[ ··· ][, no dividers, broken before NA, the second sign lost (the editors allow MI or PI), a lacuna of about three signs after DA, a fifth sign possible within it (Karetsou, Godart and Olivier 1985, 142, fig. 21). Not readable."
-    },
-    {
-      "word": "]-U-TI-NU",
-      "signs": 3,
-      "status": "edge_overlap",
-      "edge_overlap": {
-        "lexicon_word": "U-TI-NU",
-        "tier": "CANDIDATE"
-      },
-      "frequency": 1,
-      "attestations": [
-        "IOZa11"
-      ],
-      "sites": [
-        "Iouktas"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "IOZa11": [
-          "start"
-        ]
-      },
-      "note": "IO Za 11 .2, right to left, ]-TI-NU · I-NA-I-DA-[, broken before TI, the first sign probably U (Karetsou, Godart and Olivier 1985, 143, fig. 21). The same signs as the petition ending U-TI-NU (IO Za 2, IO Za 6), with the start lost. Not readable."
-    },
-    {
-      "word": "I-NA-I-DA-[",
-      "signs": 4,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "IOZa11"
-      ],
-      "sites": [
-        "Iouktas"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "IOZa11": [
-          "end"
-        ]
-      },
-      "note": "IO Za 11 .2, right to left, after ]-TI-NU and a divider: I-NA-I-DA-[, one more sign after DA before the break, with no divider; the editors allow MI (Karetsou, Godart and Olivier 1985, 143, fig. 21). The word continues past the break. Not readable."
-    },
-    {
-      "word": "A-SA-SA-RA",
-      "signs": 4,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "PKZa4"
-      ],
-      "sites": [
-        "Palaikastro"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "PKZa4": [
-          "end"
-        ]
-      },
-      "note": "PK Za 4, the rim of a steatite conical cup: A-SA-SA-RA-[, the vessel breaking immediately after RA (GORILA IV, 23). The same signs open the formula word A-SA-SA-RA-ME (IO Zb 10); the ending is lost. Not readable."
-    },
-    {
-      "word": "DA-PA₃[",
-      "signs": 2,
-      "status": "role_only",
-      "role": "personal_name",
-      "frequency": 1,
-      "attestations": [
-        "HT79+83"
-      ],
-      "sites": [
-        "Haghia Triada"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "HT79+83": [
-          "end"
-        ]
-      },
-      "note": "HT 79+83 .1 ]KA · DA-PA₃[, broken after PA₃ at the right edge of the fragment (GORILA I 127). DA-PA₃ also stands inside I-DA-PA₃-I-SA-RI (PH 6). Not readable."
-    },
-    {
-      "word": "JU-KU-NA-PA-KU-NU-U-[?]-I-ZU",
-      "signs": 10,
-      "status": "role_only",
-      "role": "personal_name",
-      "frequency": 1,
-      "attestations": [
-        "KNZc6"
-      ],
-      "sites": [
-        "Knossos"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "KNZc6": [
-          "interior"
-        ]
-      },
-      "note": "KN Zc 6 .3 JU-KU-NA-PA-KU-NỤ-[ ]-I-ZU ·, NU dotted, the seventh sign partly kept at the edge of an abrasion (note: U possible, dotted), the eighth not identifiable. The continuous transcription prints NỤ-[· ·]-I-ZU (GORILA IV 120–121). Not readable."
-    },
-    {
-      "word": "]MI-KI-SA-NE[",
-      "signs": 4,
-      "status": "role_only",
-      "role": "personal_name",
-      "frequency": 1,
-      "attestations": [
-        "ARKH1a"
-      ],
-      "sites": [
-        "Arkhanes"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "ARKH1a": [
-          "start",
-          "end"
-        ]
-      },
-      "note": "ARKH 1a .6 ]MI-KI-SA-NE[, signs undotted, broken on both sides (GORILA III 3). KH 6 has ]KI-SA-NE, also broken before. Not readable."
-    },
-    {
-      "word": "]PI-*314",
-      "signs": 2,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "ARKH3b"
-      ],
-      "sites": [
-        "Arkhanes"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "ARKH3b": [
-          "start"
-        ]
-      },
-      "note": "ARKH 3b .2 ]PI-*314 GRA 1[ ], broken before PI, PI written over an erasure (note .2) (GORILA III 11). Not readable."
-    },
-    {
-      "word": "]RI-JA",
-      "signs": 2,
-      "status": "role_only",
-      "role": "personal_name",
-      "frequency": 1,
-      "attestations": [
-        "HT55b"
-      ],
-      "sites": [
-        "Haghia Triada"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "HT55b": [
-          "start"
-        ]
-      },
-      "note": "HT 55b .2 ]RI-JA 1 I-[, broken before RI, signs undotted (GORILA I 107). RI-JA ends KU-PA₃-RI-JA and PA-SA-RI-JA (HT 24a) and NU-RI-JA (PK Zc 13). Not readable."
-    },
-    {
-      "word": "]-JA-PI",
-      "signs": 2,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "ARKH3b"
-      ],
-      "sites": [
-        "Arkhanes"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "ARKH3b": [
-          "start"
-        ]
-      },
-      "note": "ARKH 3b .1 ]-JA-PI GRA 6[, a sign lost before JA, its traces not incompatible with *306 (note .1), the numeral broken after (GORILA III 11). JA-PI also stands in WA-JA-PI-[ (HT 9b). Not readable."
-    },
-    {
-      "word": "]-SE-I[",
-      "signs": 2,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "KH97b"
-      ],
-      "sites": [
-        "Khania"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "KH97b": [
-          "start",
-          "end"
-        ]
-      },
-      "note": "KH 97b .1 ]-SE-I[ on the reverse of a tablet fragment, .2 vestiges only (Andreadaki-Vlasaki & Hallager 2007, PoDIA 5: 8–9). Too little survives of the sign before SE to read it; SE is clear; I is the editors' conjecture from a small horizontal crossed by a narrow vertical, with room for strokes above. Broken after. Not readable."
-    },
-    {
-      "word": "]-RE-I-KE",
-      "signs": 3,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "PSZa2"
-      ],
-      "sites": [
-        "Psykhro"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "PSZa2": [
-          "start"
-        ]
-      },
-      "note": "PS Za 2, a stone vessel from Psykhro: ]-RE-I-KE opens the text, broken at the left edge, before TA-NA-I-*301-(TI/E). Not readable."
+      "note": "GORILA III 149 reads .4 [·]-TU-MẸ-SE 18, ME dotted, the first sign lost after JA-PA 1̣[. It ends in -SE like DU-RE-ZA-SE (ZA 10a, 10b, ZA 20). Not readable."
     },
     {
       "word": "[…]-JA-(TI/E)",
@@ -6097,249 +5781,420 @@
       "note": "PS Za 2 .2 […]-JA-(TI/E) before JA-SA-SA-RA-ME, damaged before JA; its last sign is the TI or E form of TA-NA-I-*301-(TI/E) (Ferrara, Montecchi and Valério 2022, 87). Not readable."
     },
     {
-      "word": "]A-[…]-NE",
+      "word": "]*301-WA[",
       "signs": 2,
       "status": "unread",
       "frequency": 1,
       "attestations": [
-        "PKZa12"
+        "IOZa4"
       ],
       "sites": [
-        "Palaikastro"
+        "Iouktas"
       ],
       "cross_site": false,
       "surface_damage": {
-        "PKZa12": [
+        "IOZa4": [
           "start",
-          "interior"
+          "end"
         ]
       },
-      "note": "PK Za 12, side c, ]A-[…]-NE before U-NA-RU-KA-[?]-JA-SI, broken before A, traces before NE compatible with A (GORILA IV 38). Not readable."
+      "note": "IO Za 4 ]*301-WA[, a fragment of a libation table broken at both ends, WA dotted, a further stroke in the damaged surface to the right (GORILA V 22–23). *301-WA stands elsewhere only inside A-TA-I-*301-WA-JA and A-NA-TI-*301-WA-JA; see the lexicon entries. Not readable."
     },
     {
-      "word": "]TU-PA-RI",
+      "word": "]*309B-[?]-JU",
       "signs": 3,
       "status": "unread",
       "frequency": 1,
       "attestations": [
-        "HT79+83"
+        "TY2"
       ],
       "sites": [
-        "Haghia Triada"
+        "Tylissos"
       ],
       "cross_site": false,
       "surface_damage": {
-        "HT79+83": [
+        "TY2": [
+          "start",
+          "interior"
+        ]
+      },
+      "note": "TY 2 .6 [ ]*309B-[ ]-JỤ 2̣50, a lacuna before *309B, the top of the sign set on it lost, JU and the hundreds dotted (GORILA I 324–325). The tabular copy restores the RI hook, as on .3 *309-RI-JU[. Not readable."
+    },
+    {
+      "word": "]*358-NI[",
+      "signs": 2,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "PH16a"
+      ],
+      "sites": [
+        "Phaistos"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "PH16a": [
+          "start",
+          "end"
+        ]
+      },
+      "note": "PH 16a .2 ]*358-NI[, below a ruled line, damaged surface on both sides (GORILA I 307). *358 has no value. Not readable."
+    },
+    {
+      "word": "]-*118-MI-NA",
+      "signs": 3,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "KNZa19"
+      ],
+      "sites": [
+        "Knossos"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "KNZa19": [
           "start"
         ]
       },
-      "note": "HT 79+83 .2 ]TU-PẠ-RỊ 1̣[, broken before, PA and RI dotted (GORILA I 127). Not readable."
+      "note": "GORILA IV 15 reads KN Za 19 .2 ]*118-MI-NA, written right to left and broken at its start. Not readable."
     },
     {
-      "word": "]KU-NI[",
+      "word": "]-*118-MI-[",
       "signs": 2,
       "status": "unread",
       "frequency": 1,
       "attestations": [
-        "HT79+83"
-      ],
-      "sites": [
-        "Haghia Triada"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "HT79+83": [
-          "start",
-          "end"
-        ]
-      },
-      "note": "HT 79+83 .3 ]KU-NI[, broken before and after (GORILA I 127). Not readable."
-    },
-    {
-      "word": "]NE-MI[",
-      "signs": 2,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "TRYZb1"
-      ],
-      "sites": [
-        "Trypiti"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "TRYZb1": [
-          "start",
-          "end"
-        ]
-      },
-      "note": "TRY Zb 1, a broken clay larnax fragment from Trypiti: one pair of signs, read NE-MI in one direction or ]MI-NE[ in the other; the edition gives both. Writing may be lost on either side. Not readable."
-    },
-    {
-      "word": "I-NA-[?]-TE",
-      "signs": 4,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "PE6"
-      ],
-      "sites": [
-        "Petras"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "PE6": [
-          "interior"
-        ]
-      },
-      "note": "PE 6 .1 I-NA-[?]-TE, one word with a sign lost after NA, above the ruling; TA-NA-MA-JE stands alone on .2 (Younger; SigLA runs I-NA-TE). The earlier division I-NA · TE is superseded. Sole attestation. Not readable."
-    },
-    {
-      "word": "PI-[?]-SE[",
-      "signs": 3,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "ZA4a"
+        "ZA21a"
       ],
       "sites": [
         "Zakros"
       ],
       "cross_site": false,
       "surface_damage": {
-        "ZA4a": [
+        "ZA21a": [
+          "start",
+          "end"
+        ]
+      },
+      "note": "GORILA III 195 reads ZA 21a .7 ]3̣ Ạ[ ]*118̣-MI[ ]2, *118 dotted, the group broken at both ends, the 2 on the right edge of the tablet. KN Za 19 .2 has ]*118-MI-NA. Not readable."
+    },
+    {
+      "word": "]-DI-NA",
+      "signs": 2,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "KH59"
+      ],
+      "sites": [
+        "Khania"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "KH59": [
+          "start"
+        ]
+      },
+      "note": "GORILA III 80–81 reads KH 59 .3 ]-DỊ-NA 5: the hyphen after the bracket marks the end of a longer word, DI is dotted, and the drawing shows a trace before it in the break. Not readable."
+    },
+    {
+      "word": "]-DI-NA-[",
+      "signs": 2,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "HT3"
+      ],
+      "sites": [
+        "Haghia Triada"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "HT3": [
+          "start",
+          "end"
+        ]
+      },
+      "note": "GORILA I 6–7 reads HT 3 .1 ]DỊ-NẠ-[: both signs are dotted, the line is broken on both sides, and the hyphen after NA runs into the break. Not readable."
+    },
+    {
+      "word": "]-JA-PI",
+      "signs": 2,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "ARKH3b"
+      ],
+      "sites": [
+        "Arkhanes"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "ARKH3b": [
+          "start"
+        ]
+      },
+      "note": "ARKH 3b .1 ]-JA-PI GRA 6[, a sign lost before JA, its traces not incompatible with *306 (note .1), the numeral broken after (GORILA III 11). JA-PI also stands in WA-JA-PI-[ (HT 9b). Not readable."
+    },
+    {
+      "word": "]-JA-U-PA-MA-I-DA-[?]-DI-[",
+      "signs": 8,
+      "status": "role_only",
+      "role": "personal_name",
+      "frequency": 1,
+      "attestations": [
+        "PKZa9"
+      ],
+      "sites": [
+        "Palaikastro"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "PKZa9": [
           "start",
           "interior",
           "end"
         ]
       },
-      "note": "GORILA III 149 normalizes ZA 4a .2 ]PI-[·]-SE[ ]5: broken before PI and after SE, a middle sign lost, after ]E[ on .1. Sole attestation. Not readable."
+      "note": "GORILA IV 28–29: ] JẠ-Ụ-P̣A-ṂA-Ị-DA [·] DI[, one string with no divider, five of six signs dotted, broken before JA, sign 4 drawn as MA and as a triangle, one lost sign after DA, line 1 vestiges only. If the signs hold, PA-MA-I-DA = bamat ʾIdā 'high place of Ida' (PS *bVmVt-, Ug. bmt, Heb. bāmâ), Ida word-final only if the lost sign after DA opens a new word (cf. PK Za 17, PK Za 18). JA-U is either JA ending a word lost at the break with U = u- 'and', or vocative yā + u-, which is unparalleled. Not readable."
     },
     {
-      "word": "TE-MU-SA-SE",
-      "signs": 4,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "THE9"
-      ],
-      "sites": [
-        "Thera"
-      ],
-      "cross_site": false,
-      "note": "THE 9, an LM IA clay tablet, 4.6 × 3.8 cm, from Akrotiri. RILA-S1 prints TE-MU-SA-SẸ[, SE dotted and broken after it (Del Freo and Zurbach 2024); SigLA reads te-mu-sa-se, the break running down the right side of SE. The tablet may have continued, so the word may be longer. Sole attestation. Not readable."
-    },
-    {
-      "word": "*86-RO",
+      "word": "]-KA-NA-[",
       "signs": 2,
       "status": "unread",
-      "frequency": 4,
-      "attestations": [
-        "KHWa1013",
-        "KHWa1014",
-        "KHWa1015",
-        "KHWa1016"
-      ],
-      "sites": [
-        "Khania"
-      ],
-      "cross_site": false,
-      "note": "KH Wa 1013, 1014, 1015 and 1016 are LM IB nodules from Khania, each with *86 on face α and RO on face γ, the two signs printed apart (GORILA III 108); SigLA files each face as its own word. On KH Wa 1001–1002 the same faces carry separate items, *316+KI on α and DA+RO on γ. The two signs stand on different faces and form no sign group. Not a word."
-    },
-    {
-      "word": "]KI-SA-NE",
-      "signs": 3,
-      "status": "unread",
       "frequency": 1,
       "attestations": [
-        "KH6"
+        "SYZa3"
       ],
       "sites": [
-        "Khania"
+        "Syme"
       ],
       "cross_site": false,
       "surface_damage": {
-        "KH6": [
+        "SYZa3": [
+          "start",
+          "end"
+        ]
+      },
+      "note": "SY Za 3 is broken on both sides of KA-NA. GORILA V 66–67, before the joins, prints none of the middle (ca. 20 signs lost). From the joins (Muhly & Olivier 2008), Thomas 2020, 20 distinguishes only ]-KA-NA-[. Younger reads ]•-•-•SE-KA-NA-SI[•]TE[ with SE, SI and TE doubtful, and Hogan (quoted by Thomas) ∙ ∙ ∙ -ṢẸ-KA-NA-ṢI-[∙] ṬẸ-[. No divider is printed in the stretch, so no word boundary is known. KA-NA stands in formula position 4, where the other sites have U-NA-KA-NA-SI of √k-n-s. Not readable."
+    },
+    {
+      "word": "]-KA-NE",
+      "signs": 2,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "ARKH3a"
+      ],
+      "sites": [
+        "Arkhanes"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "ARKH3a": [
           "start"
         ]
       },
-      "note": "KH 6 .3 ]KI-SA-NE CYP+D ½, a cyperus recipient, broken before at the lost left edge of the tablet, which also takes the start of .2 and .4–.7 (GORILA III 26–27), so the word may be longer. Sole attestation. Not readable."
+      "note": "ARKH 3a .1 ]-KA-NE · GRA[ (GORILA III 9): GORILA's ]- marks loss inside the word, note .1 records a sign trace to the left, and the facsimile shows a stroke before KA. The end of a longer word. Personal name Qanē (√q-n-y) was the proposed reading. Not readable."
     },
     {
-      "word": "A-TA-NA-[?]",
+      "word": "]-KE-JU-MI-[",
       "signs": 3,
       "status": "unread",
       "frequency": 1,
       "attestations": [
-        "ZA9"
+        "KNZa19"
       ],
       "sites": [
-        "Zakros"
+        "Knossos"
       ],
       "cross_site": false,
       "surface_damage": {
-        "ZA9": [
+        "KNZa19": [
+          "start",
           "end"
         ]
       },
-      "note": "ZA 9 .4 A-TA-NA-[·] QI+SI 2̣, among names with QI+SI and *21F amounts: no divider after NA, then one sign lost with an upright trace (GORILA III 166–67). Sole attestation. Not readable."
+      "note": "GORILA IV 14–15 reads KN Za 19 .1 ]-KE-JU-MI[, broken at both ends and followed by a separate lost sign. Not readable."
     },
     {
-      "word": "A-DI-KI-TE-[",
-      "signs": 4,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "PKZa12"
-      ],
-      "sites": [
-        "Palaikastro"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "PKZa12": [
-          "end"
-        ]
-      },
-      "note": "PK Za 12 a A-TA-I-*301-WA-JA · A-DI-KI-TẸ-[, TE damaged, no divider, the surface after it lost to the edge (GORILA IV 36–38). Likely A-DI-KI-TE-TE, whole on PK Za 11; see the lexicon entry. Sole attestation. Not readable."
-    },
-    {
-      "word": "A-MA-RA-NE-[",
-      "signs": 4,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "SKZb1"
-      ],
-      "sites": [
-        "Skhinia"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "SKZb1": [
-          "end"
-        ]
-      },
-      "note": "SK Zb 1, a pithos fragment: A-MA-RA-NẸ-[, intact surface before A, NE damaged at the right-hand break, no divider; both copies set [ after NE (GORILA IV 98–99). Sole attestation. Not readable."
-    },
-    {
-      "word": "*21F-JA-DU[",
+      "word": "]-KU-MA-RO",
       "signs": 3,
       "status": "unread",
       "frequency": 1,
       "attestations": [
-        "HT84"
+        "HT96a"
       ],
       "sites": [
         "Haghia Triada"
       ],
       "cross_site": false,
       "surface_damage": {
-        "HT84": [
+        "HT96a": [
+          "start"
+        ]
+      },
+      "note": "GORILA I 156–57 reads HT 96a .5 ]KU-MA-RO · TE NI 20: the break runs across the lower left, KU stands partly on its edge, and note .5 records a trace to the left of KU, so the start of the word is lost. The divider after RO secures the end. Not readable."
+    },
+    {
+      "word": "]-KU-MI-NA-QE-[",
+      "signs": 4,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "HT54a"
+      ],
+      "sites": [
+        "Haghia Triada"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "HT54a": [
+          "start",
           "end"
         ]
       },
-      "note": "HT 84 .1 *21F-JA-DỤ[, heading the tablet: DU damaged at the right-hand break, traces of a further sign after it, both copies set [ after DU (GORILA I 129); SigLA sets an unread position there (QI-JA-DU · [?]). A sign is lost. Sole attestation. Not readable."
+      "note": "HT 54a .1 ]KU-MI-NA-QE[, on a fragment broken on every side, the surface lost before KU and after QE. KU-MI-NA stands whole on HT Wc 3014, with QE beside it; see the lexicon entry. Not readable."
+    },
+    {
+      "word": "]-KU-PA₃-NA-TU-NA-TE-[",
+      "signs": 6,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "APZa2"
+      ],
+      "sites": [
+        "Apodoulou"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "APZa2": [
+          "start",
+          "end"
+        ]
+      },
+      "note": "GORILA IV 5 reads AP Za 2 .1 ]-KU-PA₃-NA-TU-NA-TE[, broken at both ends with a trace before KU, perhaps I. It is a form of KU-PA₃-NA-TU, its ending lost. Not readable."
+    },
+    {
+      "word": "]-MI-NU-MI",
+      "signs": 3,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "HT47a"
+      ],
+      "sites": [
+        "Haghia Triada"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "HT47a": [
+          "start"
+        ]
+      },
+      "note": "GORILA I 91 reads HT 47a .6 ]-MI-NU-MI, the hyphen before MI running into the break: the end of a longer word. Not readable."
+    },
+    {
+      "word": "]-MI-TU",
+      "signs": 2,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "HT135a"
+      ],
+      "sites": [
+        "Haghia Triada"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "HT135a": [
+          "start"
+        ]
+      },
+      "note": "GORILA I 231 reads HT 135a .2 ]-MI-TU ·, the hyphen before MI running into the break: the end of a longer word. Not readable."
+    },
+    {
+      "word": "]-NE-MI-NA",
+      "signs": 3,
+      "status": "role_only",
+      "role": "personal_name",
+      "frequency": 1,
+      "attestations": [
+        "HT135a"
+      ],
+      "sites": [
+        "Haghia Triada"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "HT135a": [
+          "start"
+        ]
+      },
+      "note": "GORILA I 231 reads HT 135a .1 ]NẸ-MI-NA 10[: broken before NE, NE dotted. It matches the end of NA-*21F-NE-MI-NA (HT 115a). Not readable."
+    },
+    {
+      "word": "]-NE-[?]-KI",
+      "signs": 3,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "KH7a"
+      ],
+      "sites": [
+        "Khania"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "KH7a": [
+          "start",
+          "interior"
+        ]
+      },
+      "note": "GORILA III 29 reads KH 7a .1 ]NẸ-[·]-KI *334 4: broken before NE, NE dotted, one sign lost inside the word, KI written small. Not readable."
+    },
+    {
+      "word": "]-NI-TA[",
+      "signs": 2,
+      "status": "role_only",
+      "role": "personal_name",
+      "frequency": 1,
+      "attestations": [
+        "ARKH4a"
+      ],
+      "sites": [
+        "Arkhanes"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "ARKH4a": [
+          "start",
+          "end"
+        ]
+      },
+      "note": "ARKH 4a .1 ]-NI-TẠ[, broken both sides, TA dotted (GORILA III 13). Not readable."
+    },
+    {
+      "word": "]-NU-RE-[",
+      "signs": 2,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "HT154ja"
+      ],
+      "sites": [
+        "Haghia Triada"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "HT154ja": [
+          "start",
+          "end"
+        ]
+      },
+      "note": "HT 154ja .2 ]NỤ-RẸ[, broken at both ends, both signs dotted; GORILA allows ]NU-TE[ (GORILA I 247). Not readable."
     },
     {
       "word": "]-NU-TI",
@@ -6366,23 +6221,43 @@
       "note": "Broken before NU on both witnesses. ZA 9 .1 ]-NU-TI ·, heading the tablet: a trace of a lost sign at the broken left edge, a divider after TI, then ZA-[ (GORILA III 166–167; SigLA [?]-NU-TI). HT 84 .2 ]NU-TI · VIR+[?], NU at the broken left edge, GORILA's copie tabulaire setting ] before it (GORILA I 129). Not readable."
     },
     {
-      "word": "SU-DU",
+      "word": "]-PU₂-RE-[",
       "signs": 2,
       "status": "unread",
       "frequency": 1,
       "attestations": [
-        "HT42+59"
+        "PKZa28"
       ],
       "sites": [
-        "Haghia Triada"
+        "Palaikastro"
       ],
       "cross_site": false,
       "surface_damage": {
-        "HT42+59": [
+        "PKZa28": [
+          "start",
           "end"
         ]
       },
-      "note": "GORILA I 80–81 reads HT 42+59 .5 ] OLE+MI 2̣ SU-DU[ on the HT 59 piece: the 2 dotted, no divider, DU's top in the damage, nothing visible after it, and the line end bracketed as broken, as after OLE+KI (.6) and OLE+U (.7). If the word ends at DU, sūdu 'council' (Heb. sôd, Ug. sd, Sab. ms³wd), or the name Sūdu (Heb. Sôdî, Ug. sdy). Sole attestation. Not readable."
+      "note": "PK Za 28, a stone vessel fragment: PU₂-RE · *418+L2, a fragment of a word, signs lost before and after it in an untold number. Sole attestation. Not readable."
+    },
+    {
+      "word": "]-RE-I-KE",
+      "signs": 3,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "PSZa2"
+      ],
+      "sites": [
+        "Psykhro"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "PSZa2": [
+          "start"
+        ]
+      },
+      "note": "PS Za 2, a stone vessel from Psykhro: ]-RE-I-KE opens the text, broken at the left edge, before TA-NA-I-*301-(TI/E). Not readable."
     },
     {
       "word": "]-RE-TU",
@@ -6404,200 +6279,153 @@
       "note": "HT 42+59, on the HT 59 piece, the line below SU-DU: ]-RE-TU, then A618 (OLE+KI), which may belong to the same entry (GORILA I 80–81). RE is cut by the break; the lost surface before it, to the tablet's original left edge, held at least three or four signs, possibly of the same word. Sole attestation. No reading."
     },
     {
-      "word": "]-PU₂-RE-[",
+      "word": "]-SA-SA-RA-MI",
+      "signs": 4,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "KHZc106"
+      ],
+      "sites": [
+        "Khania"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "KHZc106": [
+          "start"
+        ]
+      },
+      "note": "RILA-S1 reads ][·]-SA-SA-RA-MI, one sign lost before SA, possibly ]J̣Ạ; the formula word JA-SA-SA-RA-ME with MI for ME, on a LM IIIA1 cup. Not readable."
+    },
+    {
+      "word": "]-SE-I[",
       "signs": 2,
       "status": "unread",
       "frequency": 1,
       "attestations": [
-        "PKZa28"
+        "KH97b"
+      ],
+      "sites": [
+        "Khania"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "KH97b": [
+          "start",
+          "end"
+        ]
+      },
+      "note": "KH 97b .1 ]-SE-I[ on the reverse of a tablet fragment, .2 vestiges only (Andreadaki-Vlasaki & Hallager 2007, PoDIA 5: 8–9). Too little survives of the sign before SE to read it; SE is clear; I is the editors' conjecture from a small horizontal crossed by a narrow vertical, with room for strokes above. Broken after. Not readable."
+    },
+    {
+      "word": "]-TU-ME-I",
+      "signs": 3,
+      "status": "edge_overlap",
+      "edge_overlap": {
+        "lexicon_word": "TU-ME-I",
+        "tier": "CANDIDATE"
+      },
+      "frequency": 1,
+      "attestations": [
+        "PKZa14"
       ],
       "sites": [
         "Palaikastro"
       ],
       "cross_site": false,
       "surface_damage": {
-        "PKZa28": [
-          "start",
-          "end"
+        "PKZa14": [
+          "start"
         ]
       },
-      "note": "PK Za 28, a stone vessel fragment: PU₂-RE · *418+L2, a fragment of a word, signs lost before and after it in an untold number. Sole attestation. Not readable."
+      "note": "GORILA IV 40 reads PK Za 14 ]TU-ME̤ I · JA-SA-SA[: the break falls before TU, which is drawn whole, ME is dotted in the second transcription, and I stands across the table's corner with no divider before it, so the group is ]-TU-ME-I. The same signs as TU-ME-I tummī (PK Za 8), with the start lost. Not readable."
     },
     {
-      "word": "U-NA-KA-[",
+      "word": "]-U-TI-NU",
       "signs": 3,
-      "status": "unread",
+      "status": "edge_overlap",
+      "edge_overlap": {
+        "lexicon_word": "U-TI-NU",
+        "tier": "CANDIDATE"
+      },
       "frequency": 1,
       "attestations": [
-        "PKZa20"
+        "IOZa11"
       ],
       "sites": [
-        "Palaikastro"
+        "Iouktas"
       ],
       "cross_site": false,
       "surface_damage": {
-        "PKZa20": [
+        "IOZa11": [
+          "start"
+        ]
+      },
+      "note": "IO Za 11 .2, right to left, ]-TI-NU · I-NA-I-DA-[, broken before TI, the first sign probably U (Karetsou, Godart and Olivier 1985, 143, fig. 21). The same signs as the petition ending U-TI-NU (IO Za 2, IO Za 6), with the start lost. Not readable."
+    },
+    {
+      "word": "]A-PA-[",
+      "signs": 2,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "KN32a"
+      ],
+      "sites": [
+        "Knossos"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "KN32a": [
           "start",
           "end"
         ]
       },
-      "note": "PK Za 20, a stone vessel fragment: U-NA-KA-[, KA at the broken right edge with damaged surface beyond. The word ran on, perhaps to U-NA-KA-NA-SI, as on PK Za 8 and PK Za 27. Sole attestation. Not readable."
+      "note": "KN 32a .1 ]A-PA-[ (GORILA I 264–65): A and PA dotted, the top of A in the break, part of a third sign on the edge, and GORILA's note allows ]A-PA-*118[. Cf. A-PA-[ on ARKH 1a. Not readable."
     },
     {
-      "word": "A-[?]-JU",
-      "signs": 3,
+      "word": "]A-SE-RE-ZA[",
+      "signs": 4,
       "status": "unread",
       "frequency": 1,
       "attestations": [
-        "ARKH4a"
+        "KH13"
+      ],
+      "sites": [
+        "Khania"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "KH13": [
+          "start",
+          "end"
+        ]
+      },
+      "note": "KH 13 .2 ]A-SE-RE-ZA[, broken before and after on a fragment, all four signs read; .3 *304 (GORILA's 'sans doute') and CYP (GORILA III 42–43). The word may be longer at either end. Cf. ]RE-ZA CYP on KH 86. Not readable."
+    },
+    {
+      "word": "]A-SU-MI-*118[",
+      "signs": 4,
+      "status": "role_only",
+      "role": "personal_name",
+      "frequency": 1,
+      "attestations": [
+        "ARKH1a"
       ],
       "sites": [
         "Arkhanes"
       ],
       "cross_site": false,
       "surface_damage": {
-        "ARKH4a": [
-          "interior"
-        ]
-      },
-      "note": "ARKH 4a .2–3 A-[ ]-JU 4 (GORILA III 12–13). A ends line 2 at the broken right edge and JU opens line 3 at the join of the two fragments, with a short stroke between them. The gap runs over the line break, so more than one sign may be lost. Not readable."
-    },
-    {
-      "word": "PA-[?]-A",
-      "signs": 3,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "HT45b"
-      ],
-      "sites": [
-        "Haghia Triada"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "HT45b": [
-          "interior"
-        ]
-      },
-      "note": "HT 45b .3–4 PA-[·]-A 20 and a fraction, written over an erasure (GORILA I 87). The middle sign keeps strokes in a damaged patch; the edition allows SI. Not readable."
-    },
-    {
-      "word": "]-KU-MI-NA-QE-[",
-      "signs": 4,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "HT54a"
-      ],
-      "sites": [
-        "Haghia Triada"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "HT54a": [
+        "ARKH1a": [
           "start",
           "end"
         ]
       },
-      "note": "HT 54a .1 ]KU-MI-NA-QE[, on a fragment broken on every side, the surface lost before KU and after QE. KU-MI-NA stands whole on HT Wc 3014, with QE beside it; see the lexicon entry. Not readable."
+      "note": "ARKH 1a .4 ]A-SU-MI-*118̣[, broken before A and after *118, *118 dotted (GORILA III 3). Not readable."
     },
     {
-      "word": "A-[?]-[?]-[?]-JA",
-      "signs": 5,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "MA4b"
-      ],
-      "sites": [
-        "Malia"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "MA4b": [
-          "interior"
-        ]
-      },
-      "note": "MA 4b ⟦A-[· · ·]-JA *180 137⟧, the entry in erasure brackets (GORILA I 273). Between A and JA stand faint strokes of about three signs, none legible; the facsimile has a divider after JA. Not readable."
-    },
-    {
-      "word": "DU-TI-[?]",
-      "signs": 3,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "PH54"
-      ],
-      "sites": [
-        "Phaistos"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "PH54": [
-          "end"
-        ]
-      },
-      "note": "PH 54 .2 DU-TI-[·], broken at both ends, the signs cut by the lower break. A short upright after TI is a numeral or a damaged sign. Not readable."
-    },
-    {
-      "word": "A-NE[",
-      "signs": 2,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "THEZb3"
-      ],
-      "sites": [
-        "Thera"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "THEZb3": [
-          "end"
-        ]
-      },
-      "note": "THE Zb 3 A-NE[ on a jug, NE partly effaced, a lacuna of unknown length after it (GORILA IV 103). Not readable."
-    },
-    {
-      "word": "A-DU-KO-[MI]",
-      "signs": 3,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "ZAWc2"
-      ],
-      "sites": [
-        "Zakros"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "ZAWc2": [
-          "end"
-        ]
-      },
-      "note": "ZA Wc 2 line 1 A-TI-KA-A, line 2 DU-KO-⟦MI⟧ (GORILA II 98). A ends line 1 and DU-KO opens line 2; the division after KA is editorial. DU is dotted and MI stands in erasure brackets. Not readable."
-    },
-    {
-      "word": "KU-PA₃-[…]",
-      "signs": 2,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "HT101"
-      ],
-      "sites": [
-        "Haghia Triada"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "HT101": [
-          "end"
-        ]
-      },
-      "note": "HT 101 .4 KU-PA₃-[ before OLE+U 2, heading the third section (GORILA I 166–167). PA₃ is partly lost and the surface after it is destroyed, so the word may have run on. Not readable."
-    },
-    {
-      "word": "]RA-ME[",
+      "word": "]A-[…]-NE",
       "signs": 2,
       "status": "unread",
       "frequency": 1,
@@ -6611,102 +6439,10 @@
       "surface_damage": {
         "PKZa12": [
           "start",
-          "end"
+          "interior"
         ]
       },
-      "note": "PK Za 12 b ]RA-ME[, a fragment apart from ]SI[ (GORILA IV 35–38). The surface is lost before RA and abraded after ME. Not readable."
-    },
-    {
-      "word": "]*358-NI[",
-      "signs": 2,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "PH16a"
-      ],
-      "sites": [
-        "Phaistos"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "PH16a": [
-          "start",
-          "end"
-        ]
-      },
-      "note": "PH 16a .2 ]*358-NI[, below a ruled line, damaged surface on both sides (GORILA I 307). *358 has no value. Not readable."
-    },
-    {
-      "word": "*323-*317",
-      "signs": 2,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "HT96a"
-      ],
-      "sites": [
-        "Haghia Triada"
-      ],
-      "cross_site": false,
-      "note": "HT 96a .3 *323 *317 1, after RU-SA 4 (GORILA I 157). The drawing sets a dot between the two signs, and the copie tabulaire sets them in the two logogram columns, as it sets *323 and *344 on .4. Two logograms, not a sign group. Not a word."
-    },
-    {
-      "word": "]*301-WA[",
-      "signs": 2,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "IOZa4"
-      ],
-      "sites": [
-        "Iouktas"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "IOZa4": [
-          "start",
-          "end"
-        ]
-      },
-      "note": "IO Za 4 ]*301-WA[, a fragment of a libation table broken at both ends, WA dotted, a further stroke in the damaged surface to the right (GORILA V 22–23). *301-WA stands elsewhere only inside A-TA-I-*301-WA-JA and A-NA-TI-*301-WA-JA; see the lexicon entries. Not readable."
-    },
-    {
-      "word": "QA-KI[",
-      "signs": 2,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "KNWb33"
-      ],
-      "sites": [
-        "Knossos"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "KNWb33": [
-          "end"
-        ]
-      },
-      "note": "KN Wb 33 a QA-KI[, on a sealing broken at the right (GORILA II 82). KI is dotted in the transcription and its right half meets the break. Not readable."
-    },
-    {
-      "word": "NU-SE-[",
-      "signs": 2,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "KNWb33"
-      ],
-      "sites": [
-        "Knossos"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "KNWb33": [
-          "end"
-        ]
-      },
-      "note": "KN Wb 33 b NU-SE-[, the other face of the sealing (GORILA II 82). An upright stroke of a third sign stands after SE at the broken right edge. Not readable."
+      "note": "PK Za 12, side c, ]A-[…]-NE before U-NA-RU-KA-[?]-JA-SI, broken before A, traces before NE compatible with A (GORILA IV 38). Not readable."
     },
     {
       "word": "]DE-KI-TI[",
@@ -6729,75 +6465,357 @@
       "note": "SKO Zc 2 ]DE-KI-TI[, painted below the rim of a chalice fragment (Scot. 188), broken at the left, at the right and below the signs (Perna, Kanta and Tyree 2005, 330 fig. 10, published there with Scot. 187 as SKO Zc 1). Not readable."
     },
     {
-      "word": "DA-DU-*301̣-[?]-[?]",
+      "word": "]KA-I-[?]",
       "signs": 3,
-      "status": "unread",
+      "status": "role_only",
+      "role": "personal_name",
       "frequency": 1,
       "attestations": [
-        "DRAZg1"
+        "KNWc3"
       ],
       "sites": [
-        "Drama-Kajrjaka, Bulgaria"
+        "Knossos"
       ],
       "cross_site": false,
       "surface_damage": {
-        "DRAZg1": [
+        "KNWc3": [
+          "start",
           "end"
         ]
       },
-      "note": "DRA Zg 1, a retrograde graffito of five signs on a clay reel from Drama-Kajrjaka, Bulgaria. The drawing has three clear signs, compared with DA, DU and *301, then crossed strokes over a hatched patch that give no sign. Doubtful Linear A. Not readable."
+      "note": "KN Wc 3 ]KA-I-?[, broken both sides, the third sign unidentified (GORILA II 84). Not readable."
     },
     {
-      "word": "VIR+[?]-*352-JA",
+      "word": "]KI-SA-NE",
       "signs": 3,
       "status": "unread",
       "frequency": 1,
       "attestations": [
-        "KHWc2100"
+        "KH6"
       ],
       "sites": [
         "Khania"
       ],
       "cross_site": false,
-      "note": "KH Wc 2100 (GORILA III), a roundel whole on every side: three signs in a row with no numeral, the person sign with an element the transcription does not name, *352 and JA. *352 has no value. No reading."
+      "surface_damage": {
+        "KH6": [
+          "start"
+        ]
+      },
+      "note": "KH 6 .3 ]KI-SA-NE CYP+D ½, a cyperus recipient, broken before at the lost left edge of the tablet, which also takes the start of .2 and .4–.7 (GORILA III 26–27), so the word may be longer. Sole attestation. Not readable."
     },
     {
-      "word": "A-DU[",
+      "word": "]KU-ME-TA",
+      "signs": 3,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "HT51b"
+      ],
+      "sites": [
+        "Haghia Triada"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "HT51b": [
+          "start"
+        ]
+      },
+      "note": "HT 51b .1 ]KU-ME-TA 12[, broken before (GORILA I 98–99), so the word may be longer. Egyptian Kmt 'the black land' was the proposed reading. Not readable."
+    },
+    {
+      "word": "]KU-NI[",
       "signs": 2,
       "status": "unread",
       "frequency": 1,
       "attestations": [
-        "KH23"
+        "HT79+83"
+      ],
+      "sites": [
+        "Haghia Triada"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "HT79+83": [
+          "start",
+          "end"
+        ]
+      },
+      "note": "HT 79+83 .3 ]KU-NI[, broken before and after (GORILA I 127). Not readable."
+    },
+    {
+      "word": "]MA+RU-RE",
+      "signs": 2,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "KH43"
       ],
       "sites": [
         "Khania"
       ],
       "cross_site": false,
       "surface_damage": {
-        "KH23": [
-          "end"
+        "KH43": [
+          "start"
         ]
       },
-      "note": "KH 23 .1 A-DU[ and .2 CYP[ ] [, the lower part lost: the editors set [ after DU, at the right-hand fracture, and note traces after CYP (GORILA III 56–57). A-DU[ may begin a longer word, as A-DU-RE[ (KH 4) and A-DU-[?]-ZA (KH 11) at the same site; A-DU stands whole on seven Haghia Triada tablets. Not readable."
+      "note": "KH 43 .1 ]MA+RU-RE 2, broken before, the wool ligature MA+RU with RE after it, RE perhaps added afterwards (note), then WI+ZE[ with traces after it (GORILA III 71). A logogram with a sign added, not a sign group. Not a word."
     },
     {
-      "word": "RU-PI-[?]-*305-MI",
-      "signs": 5,
+      "word": "]MI-DA",
+      "signs": 2,
       "status": "unread",
       "frequency": 1,
       "attestations": [
-        "PE2"
+        "HT27b"
       ],
       "sites": [
-        "Petras"
+        "Haghia Triada"
       ],
       "cross_site": false,
       "surface_damage": {
-        "PE2": [
-          "middle"
+        "HT27b": [
+          "start"
         ]
       },
-      "note": "The first edition reads PE 2 .2 3 *702, RU-PI-[ vest ]-*305-MI / *705 and draws four fragmentary marks between PI and *305, three short traces at the break and one long stroke that meets it (Tsipopoulou and Hallager 1996, 30, Fig. 12). SigLA draws a fraction and SA there. Not readable."
+      "note": "HT 27b .1 ]MI-DA, heading the first section, broken before (Younger); the edge is chipped. Not readable."
+    },
+    {
+      "word": "]MI-KI-SA-NE[",
+      "signs": 4,
+      "status": "role_only",
+      "role": "personal_name",
+      "frequency": 1,
+      "attestations": [
+        "ARKH1a"
+      ],
+      "sites": [
+        "Arkhanes"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "ARKH1a": [
+          "start",
+          "end"
+        ]
+      },
+      "note": "ARKH 1a .6 ]MI-KI-SA-NE[, signs undotted, broken on both sides (GORILA III 3). KH 6 has ]KI-SA-NE, also broken before. Not readable."
+    },
+    {
+      "word": "]NA-KI",
+      "signs": 2,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "KH92"
+      ],
+      "sites": [
+        "Khania"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "KH92": [
+          "start"
+        ]
+      },
+      "note": "KH 92 .2 ]NA-KI 1 vest.[, broken before NA (Younger). Not readable."
+    },
+    {
+      "word": "]NE-MI[",
+      "signs": 2,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "TRYZb1"
+      ],
+      "sites": [
+        "Trypiti"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "TRYZb1": [
+          "start",
+          "end"
+        ]
+      },
+      "note": "TRY Zb 1, a broken clay larnax fragment from Trypiti: one pair of signs, read NE-MI in one direction or ]MI-NE[ in the other; the edition gives both. Writing may be lost on either side. Not readable."
+    },
+    {
+      "word": "]PI-*314",
+      "signs": 2,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "ARKH3b"
+      ],
+      "sites": [
+        "Arkhanes"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "ARKH3b": [
+          "start"
+        ]
+      },
+      "note": "ARKH 3b .2 ]PI-*314 GRA 1[ ], broken before PI, PI written over an erasure (note .2) (GORILA III 11). Not readable."
+    },
+    {
+      "word": "]QA-QA-RU",
+      "signs": 3,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "HT111a"
+      ],
+      "sites": [
+        "Haghia Triada"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "HT111a": [
+          "start"
+        ]
+      },
+      "note": "HT111a .3 ]QẠ-QA-RU 8, broken before, the first QA dotted (GORILA I 181). The group is QA-QA-RU, whole on HT93a, HT118 and HT122b (.3–4, GORILA I 209). Not readable."
+    },
+    {
+      "word": "]RA-ME[",
+      "signs": 2,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "PKZa12"
+      ],
+      "sites": [
+        "Palaikastro"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "PKZa12": [
+          "start",
+          "end"
+        ]
+      },
+      "note": "PK Za 12 b ]RA-ME[, a fragment apart from ]SI[ (GORILA IV 35–38). The surface is lost before RA and abraded after ME. Not readable."
+    },
+    {
+      "word": "]RI-JA",
+      "signs": 2,
+      "status": "role_only",
+      "role": "personal_name",
+      "frequency": 1,
+      "attestations": [
+        "HT55b"
+      ],
+      "sites": [
+        "Haghia Triada"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "HT55b": [
+          "start"
+        ]
+      },
+      "note": "HT 55b .2 ]RI-JA 1 I-[, broken before RI, signs undotted (GORILA I 107). RI-JA ends KU-PA₃-RI-JA and PA-SA-RI-JA (HT 24a) and NU-RI-JA (PK Zc 13). Not readable."
+    },
+    {
+      "word": "]SI-ZA-NE-*310",
+      "signs": 4,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "KNZf31"
+      ],
+      "sites": [
+        "Knossos"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "KNZf31": [
+          "start"
+        ]
+      },
+      "note": "KN Zf 31 opens with ]SI[ standing alone, then after a gap ]SỊ-ZẠ-NE-*310 · DA-DỤ-MI-NE, SI, ZA and DU dotted (GORILA IV 155). Younger prints the same division (Younger, Linear A Texts, other texts). Broken before SI. Not readable."
+    },
+    {
+      "word": "]TU-PA-RI",
+      "signs": 3,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "HT79+83"
+      ],
+      "sites": [
+        "Haghia Triada"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "HT79+83": [
+          "start"
+        ]
+      },
+      "note": "HT 79+83 .2 ]TU-PẠ-RỊ 1̣[, broken before, PA and RI dotted (GORILA I 127). Not readable."
+    },
+    {
+      "word": "]TU-[?]",
+      "signs": 2,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "HT79+83"
+      ],
+      "sites": [
+        "Haghia Triada"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "HT79+83": [
+          "start",
+          "end"
+        ]
+      },
+      "note": "GORILA I 127 reads HT 79+83 ]TU-[·] 3: broken before TU, the sign after it lost. Not readable."
+    },
+    {
+      "word": "]ZU-DU",
+      "signs": 2,
+      "status": "unread",
+      "frequency": 1,
+      "attestations": [
+        "HT51b"
+      ],
+      "sites": [
+        "Haghia Triada"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "HT51b": [
+          "start"
+        ]
+      },
+      "note": "HT 51b .2 ]ZU-DU ⅝, broken before (GORILA I 98–99). ZU-DU on HT 99b is a counted list entry. Not readable."
+    },
+    {
+      "word": "][?]-RA₂-DU[",
+      "signs": 3,
+      "status": "role_only",
+      "role": "personal_name",
+      "frequency": 1,
+      "attestations": [
+        "HT49a"
+      ],
+      "sites": [
+        "Haghia Triada"
+      ],
+      "cross_site": false,
+      "surface_damage": {
+        "HT49a": [
+          "start",
+          "end"
+        ]
+      },
+      "note": "HT 49a .1 ][·]-RA₂-DỤ[, the first sign lost and the word broken after DU (GORILA I 93). Not readable."
     }
   ]
 }

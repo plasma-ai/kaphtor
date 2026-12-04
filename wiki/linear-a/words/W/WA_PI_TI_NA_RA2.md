@@ -5,10 +5,10 @@ desc: "Unread (role only): personal name; 1 occurrence(s)."
 tags: ["linear-a", "word", "unread"]
 kind: "word"
 form: "WA-PI-TI-NA-RA₂"
-datasets: ["unread_words"]
+datasets: ["onomasticon", "unread_words"]
 attestations: ["PHZb5"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # WA-PI-TI-NA-RA₂
@@ -26,6 +26,22 @@ updated: 2026-10-24T16:17:50Z
 | Document | Site | Support | Translation |
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/PH/PHZb/PHZb5\|PHZb5]] | Phaistos | Clay vessel | none |
+
+## Onomasticon
+
+| Field | Value |
+|---|---|
+| Type | personal name (SPECULATIVE) |
+| Affiliation | unknown (SPECULATIVE) |
+| Evidence | none |
+| Entry | manual |
+| Occurrences | 1 in 1 documents |
+| Sites | Phaistos |
+| Supports | Clay vessel 1 |
+
+### Note
+
+PH Zb 5, clay vessel inscribed WA-PỊ-TI-NA-RA₂ (PI dotted in the second transcription, with worn surface stippled around WA, PI, and NA; GORILA IV 94). Vessel owner’s personal name or place of origin; no Bronze Age parallel. No reading.
 
 ## Unread
 

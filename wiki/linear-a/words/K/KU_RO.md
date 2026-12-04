@@ -12,7 +12,7 @@ confidence_score: 0.92
 reading: "kull"
 attestations: ["HT9a", "HT9b", "HT11a", "HT11b", "HT13", "HT25b", "HT27a", "HT39", "HT40", "HT46a", "HT67", "HT74", "HT85a", "HT88", "HT89", "HT94a", "HT94b", "HT100", "HT102", "HT104", "HT109", "HT110a", "HT116b", "HT117a", "HT118", "HT119", "HT122a", "HT122b", "HT123+124a", "HT123+124b", "HT127b", "HT130", "PH(?)31a", "ZA15b"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # KU-RO
@@ -75,9 +75,9 @@ Corpus-internal arithmetic; Gordon 1966 for the Semitic comparison; Schoep 2002;
 | [[wiki/linear-a/inscriptions/HT/HT/HT11a\|HT11a]] | Haghia Triada | Tablet | incomplete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT11b\|HT11b]] | Haghia Triada | Tablet | incomplete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT13\|HT13]] | Haghia Triada | Tablet | complete |
-| [[wiki/linear-a/inscriptions/HT/HT/HT25b\|HT25b]] | Haghia Triada | Tablet | none |
+| [[wiki/linear-a/inscriptions/HT/HT/HT25b\|HT25b]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT27a\|HT27a]] | Haghia Triada | Tablet | incomplete |
-| [[wiki/linear-a/inscriptions/HT/HT/HT39\|HT39]] | Haghia Triada | Tablet | none |
+| [[wiki/linear-a/inscriptions/HT/HT/HT39\|HT39]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT40\|HT40]] | Haghia Triada | Tablet | incomplete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT46a\|HT46a]] | Haghia Triada | Tablet | incomplete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT67\|HT67]] | Haghia Triada | Tablet | incomplete |
@@ -114,7 +114,9 @@ Corpus-internal arithmetic; Gordon 1966 for the Semitic comparison; Schoep 2002;
 | [[wiki/linear-a/inscriptions/HT/HT/HT11a\|HT11a]] |  | total | CONFIRMED |
 | [[wiki/linear-a/inscriptions/HT/HT/HT11b\|HT11b]] | kull | total | CONFIRMED |
 | [[wiki/linear-a/inscriptions/HT/HT/HT13\|HT13]] | kull | total, 130½ | CONFIRMED |
+| [[wiki/linear-a/inscriptions/HT/HT/HT25b\|HT25b]] | kull | total, sum (accounting term) | CONFIRMED |
 | [[wiki/linear-a/inscriptions/HT/HT/HT27a\|HT27a]] | kull | total | CONFIRMED |
+| [[wiki/linear-a/inscriptions/HT/HT/HT39\|HT39]] | kull | total, sum | CONFIRMED |
 | [[wiki/linear-a/inscriptions/HT/HT/HT40\|HT40]] | kull | total | CONFIRMED |
 | [[wiki/linear-a/inscriptions/HT/HT/HT46a\|HT46a]] | kull | total, sum (accounting term) | CONFIRMED |
 | [[wiki/linear-a/inscriptions/HT/HT/HT67\|HT67]] | kull | total, sum (accounting term) | CONFIRMED |

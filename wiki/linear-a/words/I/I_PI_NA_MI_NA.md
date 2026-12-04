@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "ʾippina=mi=na"
 attestations: ["PKZa10", "PKZa11"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-06T00:01:08Z
 ---
 
 # I-PI-NA-MI-NA
@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-PK Za 10 and PK Za 11, Palaikastro stone vessels, beside the formula words A-TA-I-\*301-WA-E and A-SA-SA-RA-ME: a reduplicated expansion of I-PI-NA-MA ʾipinama 'face, presence' (√p-n-m), whose reading and cognates it shares.
+PK Za 10 and PK Za 11, Palaikastro stone vessels, beside the formula words A-TA-I-\*301-WA-E and A-SA-SA-RA-ME: a reduplicated expansion of I-PI-NA-MA ʾippina=ma 'face, presence' (√p-n-m), whose reading and cognates it shares.
 
 ### Cognates
 

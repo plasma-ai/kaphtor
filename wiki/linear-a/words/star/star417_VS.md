@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "(logogram)"
 created: 2026-11-12T00:26:03Z
-updated: 2026-11-12T00:26:03Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # *417-VS
@@ -49,7 +49,14 @@ di Mino; Schoep 2002; Papapostolou 1977; CAD S
 
 | Document | Site | Support | Translation |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/KH/KHWc/KHWc2006\|KHWc2006]] | Khania | Roundel | none |
-| [[wiki/linear-a/inscriptions/KH/KHWc/KHWc2007\|KHWc2007]] | Khania | Roundel | none |
+| [[wiki/linear-a/inscriptions/KH/KHWc/KHWc2006\|KHWc2006]] | Khania | Roundel | complete |
+| [[wiki/linear-a/inscriptions/KH/KHWc/KHWc2007\|KHWc2007]] | Khania | Roundel | complete |
+
+## In translations
+
+| Document | Reading there | Gloss there | Confidence |
+|---|---|---|---|
+| [[wiki/linear-a/inscriptions/KH/KHWc/KHWc2006\|KHWc2006]] | (logogram) | basket (vessel logogram) | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/KH/KHWc/KHWc2007\|KHWc2007]] | (logogram) | basket (vessel logogram) | SPECULATIVE |
 
 <!-- END kaphtor:record -->

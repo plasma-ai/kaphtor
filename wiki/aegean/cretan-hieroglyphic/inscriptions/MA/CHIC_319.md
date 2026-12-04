@@ -9,7 +9,7 @@ site: "Malia, Quartier Mu"
 period: "MM II ?"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-05T20:16:48Z
 ---
 
 # CHIC_319 — Pithos lid #319
@@ -45,7 +45,7 @@ updated: 2026-11-30T18:47:11Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_088|CH_088]] (curved horn / ladle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_087|CH_087]] (looped ribbon / R-scroll), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross), [[wiki/aegean/cretan-hieroglyphic/signs/CH_027|CH_027]] (bent leafy spray / branch).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_088|CH_088]] (curved horn / ladle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_087|CH_087]] (looped ribbon / R-scroll), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross), [[wiki/aegean/cretan-hieroglyphic/signs/CH_027|CH_027]] (angled leafy spray / plant branch).
 
 ## Apparatus
 
@@ -53,6 +53,6 @@ updated: 2026-11-30T18:47:11Z
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

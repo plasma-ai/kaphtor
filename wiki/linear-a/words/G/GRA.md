@@ -12,7 +12,7 @@ confidence_score: 0.7
 reading: null
 attestations: ["HT133", "HT92", "HT86a", "HT99a", "HT21", "HT40", "ARKH3a", "KH104"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # GRA
@@ -84,26 +84,34 @@ di Mino
 | [[wiki/linear-a/inscriptions/HT/HT/HT40\|HT40]] | \[ideogram\] | grain (dagān) | PROBABLE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT40\|HT40]] | \[ideogram\] | grain (dagān) | PROBABLE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT44a\|HT44a]] | \[ideogram\] | grain |  |
+| [[wiki/linear-a/inscriptions/HT/HT/HT50a\|HT50a]] |  | dagān 'grain, cereal' | PROBABLE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT62_plus_73\|HT62+73]] |  | dagān 'grain, cereal' | PROBABLE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT90\|HT90]] | dagān | grain, cereal |  |
 | [[wiki/linear-a/inscriptions/HT/HT/HT91\|HT91]] | dagān | grain |  |
 | [[wiki/linear-a/inscriptions/HT/HT/HT95a\|HT95a]] | GRA | grain (ideogram) | PROBABLE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT96a\|HT96a]] | grain | grain (logogram) | PROBABLE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT96b\|HT96b]] | grain | grain/cereal (commodity ideogram) | PROBABLE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT110b\|HT110b]] |  | grain, cereal (dagān) | PROBABLE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT114a\|HT114a]] | dagān | grain | PROBABLE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT115b\|HT115b]] | grain | grain (logogram), ½ | PROBABLE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT116b\|HT116b]] | dagān | grain, cereal |  |
 | [[wiki/linear-a/inscriptions/HT/HT/HT121\|HT121]] | ašnan | grain | PROBABLE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT125a\|HT125a]] | \[ideogram\] | grain | PROBABLE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT128a\|HT128a]] |  | grain, cereal (dagān) | PROBABLE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT129\|HT129]] | — | grain (logogram) | PROBABLE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT129\|HT129]] | — | grain (logogram) | PROBABLE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT131a\|HT131a]] | dagān | grain, cereal |  |
+| [[wiki/linear-a/inscriptions/KH/KH/KH8\|KH8]] |  | grain, cereal (dagān) | PROBABLE |
 | [[wiki/linear-a/inscriptions/KH/KH/KH10\|KH10]] | grain | grain (logogram), 10 | PROBABLE |
 | [[wiki/linear-a/inscriptions/KH/KH/KH10\|KH10]] | grain | grain (logogram), 90 | PROBABLE |
+| [[wiki/linear-a/inscriptions/KH/KH/KH61\|KH61]] |  | dagān 'grain, cereal' | PROBABLE |
 | [[wiki/linear-a/inscriptions/KH/KH/KH91\|KH91]] | dagān | grain (logogram) | PROBABLE |
 | [[wiki/linear-a/inscriptions/KH/KH/KH104\|KH104]] | dagān | grain (logogram) | PROBABLE |
 | [[wiki/linear-a/inscriptions/KH/KH/KH104\|KH104]] | dagān | grain (logogram) | PROBABLE |
+| [[wiki/linear-a/inscriptions/KN/KNZg/KNZg57b\|KNZg57b]] |  | grain, cereal (dagān) | PROBABLE |
+| [[wiki/linear-a/inscriptions/KN/KNZg/KNZg57b\|KNZg57b]] |  | grain, cereal (dagān) | PROBABLE |
 | [[wiki/linear-a/inscriptions/MA/MAWc/MAWc_5\|MAWc&lt;5&gt;]] |  | dagān 'grain, cereal' | PROBABLE |
+| [[wiki/linear-a/inscriptions/ZA/ZA/ZA18a\|ZA18a]] |  | grain, cereal (dagān) | PROBABLE |
 | [[wiki/linear-a/inscriptions/ZA/ZA/ZA24a\|ZA24a]] |  | dagān 'grain, cereal' | PROBABLE |
 
 <!-- END kaphtor:record -->

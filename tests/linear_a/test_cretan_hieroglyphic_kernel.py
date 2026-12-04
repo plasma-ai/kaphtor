@@ -12,7 +12,7 @@ sys.dont_write_bytecode = True
 
 REPO = Path(__file__).resolve().parents[2]
 KERNEL_DIR = REPO / "models" / "cretan-hieroglyphic-kernel"
-LEDGER_PATH = KERNEL_DIR / "runs" / "ch-kernel-2026-12-03.json"
+LEDGER_PATH = KERNEL_DIR / "runs" / "ch-kernel-ledger.json"
 
 if str(KERNEL_DIR) not in sys.path:
     sys.path.insert(0, str(KERNEL_DIR))
@@ -37,12 +37,12 @@ def test_cretan_hieroglyphic_kernel_policy_calibration_and_counts() -> None:
     assert pol["exp24_status"] == "EXPLORATORY"
 
     counts = ledger["corpora_counts"]
-    assert counts["exp14_core_signs"] == 13
-    assert counts["exp24_exploratory_signs"] == 23
-    assert counts["ch_all_non_emblem_types"] == 281
+    assert counts["exp14_core_signs"] == 16
+    assert counts["exp24_exploratory_signs"] == 24
+    assert counts["ch_all_non_emblem_types"] == 289
     assert counts["ch_clay_types"] == 171
     assert counts["ch_chic_types"] == 266
-    assert counts["ch_post_chic_types"] == 19
+    assert counts["ch_post_chic_types"] == 32
 
     # Linear B calibration gate must pass cleanly
     lb_gate = ledger["ch_calibrate"]["linear_b_full_gate"]
@@ -52,22 +52,22 @@ def test_cretan_hieroglyphic_kernel_policy_calibration_and_counts() -> None:
 
     # View A zero-phonetics polarity
     va = ledger["ch_test_i"]["view_a_raw_polarity_all"]
-    assert va["n_transitions"] == 27
-    assert va["n_pre"] == 10
-    assert va["n_suf"] == 17
-    assert va["pre_rate"] == 0.3704
+    assert va["n_transitions"] == 32
+    assert va["n_pre"] == 12
+    assert va["n_suf"] == 20
+    assert va["pre_rate"] == 0.375
 
-    # View D projected bound-affix morphology (strict Expanded-14 & exploratory Exp24)
+    # View D projected bound-affix morphology (strict core & exploratory Exp24)
     vd14 = ledger["ch_test_i"]["view_d_raw_affix_proj_exp14"]
     vd24 = ledger["ch_test_i"]["view_d_raw_affix_proj_exp24"]
     assert vd14["winner_joint_cv"] == "semitic"
-    assert vd14["mapped_pre_affix_tokens"] == "3/10"
-    assert vd14["mapped_suf_affix_tokens"] == "6/18"
+    assert vd14["mapped_pre_affix_tokens"] == "3/12"
+    assert vd14["mapped_suf_affix_tokens"] == "7/21"
     assert vd24["winner_joint_cv"] == "semitic"
-    assert vd24["mapped_pre_affix_tokens"] == "5/10"
-    assert vd24["mapped_suf_affix_tokens"] == "9/18"
+    assert vd24["mapped_pre_affix_tokens"] == "6/12"
+    assert vd24["mapped_suf_affix_tokens"] == "9/21"
 
-    # CH-Test L3 corruption curve degrades monotonically on Expanded-14 margin
+    # CH-Test L3 corruption curve degrades monotonically on strict core margin
     l3_14 = ledger["ch_test_l3"]["exp14_corruption_curve"]
     margins_14 = [row["test_i_mean_semitic_margin"] for row in l3_14]
     assert margins_14 == sorted(margins_14, reverse=True)
@@ -75,7 +75,7 @@ def test_cretan_hieroglyphic_kernel_policy_calibration_and_counts() -> None:
     # CHIC -> Post-CHIC out-of-sample holdout
     holdout = ledger["ch_holdout"]
     assert holdout["chic_train_types"] == 266
-    assert holdout["post_chic_holdout_types"] == 19
+    assert holdout["post_chic_holdout_types"] == 32
     assert holdout["post_chic_bigram_p"] <= 0.05
 
     # Honest negative controls must remain surfaced

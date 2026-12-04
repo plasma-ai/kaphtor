@@ -9,7 +9,7 @@ site: "Petras"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-04T02:02:51Z
+updated: 2026-12-07T03:27:58Z
 ---
 
 # PE_He_006 — PE He 006
@@ -36,7 +36,7 @@ updated: 2026-12-04T02:02:51Z
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
 | a | `042-023-049` |  | signs |  |
-| b | `cat` |  | vacat |  |
+| b | `vacat` |  | vacat |  |
 
 ## Signs attested
 
@@ -46,10 +46,10 @@ updated: 2026-12-04T02:02:51Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_RI_TA_TI\|A-RI\*-TA\*/TI\*]] | `042-023-049` | Tier 1 (SPECULATIVE) | Petras clay-medallion entry partnering PE_Ha_003 c a-ri\*-i\* & PE_Hh_016 a …-a-ri\*-\[041\] in an out-of-sample 3-way inflectional paradigm |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_RI_TA_TI\|A-RI\*-TA\*/TI\*]] | `042-023-049` | Tier 1 (SPECULATIVE) | inflected stem partnering a-ri\*-i\* (Petras medallion PE_He_006) |
 
 ## Source
 
-Goal 28 post-CHIC expansion; staged sources under artifacts/ch-g27c and sources/petras-archive-modia9
+Tsipopoulou & Hallager 2010 (MoDIA 9)
 
 <!-- END kaphtor:record -->

@@ -9,9 +9,9 @@ site: "Haghia Triada"
 support: "Tablet"
 period: "LMIB"
 translation: "complete"
-words: ["A-KA-RU", "KU-NI-SU", "SA-RU"]
+words: ["A-KA-RU", "GRA+K+L", "KU-NI-SU", "SA-RU"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # HT86b
@@ -78,7 +78,7 @@ Side b is an erased first text: GORILA I 135 sets every line in erasure brackets
 
 ## Lexicon words citing this document
 
-[[wiki/linear-a/words/A/A_KA_RU|A-KA-RU]], [[wiki/linear-a/words/K/KU_NI_SU|KU-NI-SU]], [[wiki/linear-a/words/S/SA_RU|SA-RU]].
+[[wiki/linear-a/words/A/A_KA_RU|A-KA-RU]], [[wiki/linear-a/words/G/GRA_plus_K_plus_L|GRA+K+L]], [[wiki/linear-a/words/K/KU_NI_SU|KU-NI-SU]], [[wiki/linear-a/words/S/SA_RU|SA-RU]].
 
 ## Corpus note
 

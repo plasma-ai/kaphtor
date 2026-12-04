@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-a/inscriptions/HT/HT/HT45a
 title: "HT45a"
-desc: "Tablet, Haghia Triada, LMIB. Translation: none."
-tags: ["linear-a", "inscription", "translation-none", "tablet"]
+desc: "Tablet, Haghia Triada, LMIB. Translation: complete (CANDIDATE)."
+tags: ["linear-a", "inscription", "translation-complete", "tablet"]
 kind: "inscription"
 id: "HT45a"
 site: "Haghia Triada"
 support: "Tablet"
 period: "LMIB"
-translation: "none"
+translation: "complete"
 words: ["*86", "*305", "*318"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # HT45a
@@ -55,6 +55,28 @@ Unicode (Linear A block):
 𐝫𐙅𐄁𐙙𐄈𐝫
 𐝫𐙪𐄁𐙙𐄈
 ```
+
+## Translation
+
+**CANDIDATE**, complete.
+
+> \[…\] L2 (¹⁄₂₀); wheat (PA); ship (\*86): personnel (\*305) 2; table (\*318): personnel (\*305) 2.
+
+| Word | Reading | Gloss | Confidence | Lexicon |
+|---|---|---|---|---|
+| [[wiki/linear-a/words/P/PA\|PA]] | barr | wheat, threshed grain (barr-) | CANDIDATE | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/star/star86\|\*86]] |  | ship (logogram); counted with men, the ship's crew | CANDIDATE | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/star/star305\|\*305]] |  | personnel-category logogram, a counted class of persons | PROBABLE | PROBABLE (lexicon) |
+| [[wiki/linear-a/words/star/star318\|\*318]] |  | table (logogram): people counted to the table, the household's board | CANDIDATE | CANDIDATE (lexicon) |
+
+### Notes
+
+Recto of HT 45b (HT Scribe 14, Villa Magazine, LM IB). Broken at the top, where fraction sign L2 (¹⁄₂₀, A 709-2) survives at the fracture before PA (wheat, with no numeral preserved). The lower lines pair two institutional logograms—\*86 (ship) and \*318 (table, household board)—with the personnel logogram \*305, 2 each; the same \*318 · \*305 pairing recurs on the verso (HT 45b) with count 7.
+
+### Source
+
+- di Mino: PA, \*86, \*305, \*318
+- GORILA: HT45a
 
 ## Lexicon words citing this document
 

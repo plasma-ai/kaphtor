@@ -12,7 +12,7 @@ reading: "Mari"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-04T02:02:51Z
-updated: 2026-12-04T02:02:51Z
+updated: 2026-12-07T03:27:58Z
 ---
 
 # MA-RI* (054-010)
@@ -29,7 +29,7 @@ updated: 2026-12-04T02:02:51Z
 |---|---|
 | Headword | MA-RI\* |
 | CH sequence | `054-010` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_054\|CH_054]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_010\|CH_010]]) |
-| Sign-value basis | 054=ma CANDIDATE; 010=ri SPECULATIVE |
+| Sign-value basis | 054=ma PROBABLE; 010=ri SPECULATIVE |
 | Proposed reading | Mari |
 | Meaning | Mari (place name) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
@@ -59,10 +59,10 @@ updated: 2026-12-04T02:02:51Z
 
 | Inscription | Site | Object | Material | Face | Sequence |
 |---|---|---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_155\|CHIC_155]] | Agia Triada | Pendules (I) | clay | alpha | `054-010 &gt;&lt;` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_155\|CHIC_155]] | Agia Triada |  |  | alpha | `054-010 &gt;&lt;` |
 
 ## Notes
 
-Weak point: 010 is SPECULATIVE. See CHIC_267 alpha 054-010-054 (Kythera). One attestation.
+Agia Triada seal CHIC_155 (054-010 &gt;&lt;, undotted, CHIC 1996, 203). Weak point: 010 is speculative. See CHIC_267 alpha 054-010-054 (Kythera). One attestation.
 
 <!-- END kaphtor:record -->

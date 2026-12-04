@@ -9,9 +9,9 @@ site: "Zakros"
 support: "Tablet"
 period: "LMIB"
 translation: "incomplete"
-words: ["*516", "DI-DI-KO-RA-ME-TA₂", "GRA+PA", "KU-PA", "OLIV", "PI-*310-A"]
+words: ["*516", "DI-DI-KO-RA-ME-TA₂", "GRA+PA", "KU-PA", "OLIV", "PI-*310-A", "QE+GRA+PA"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # ZA11a
@@ -95,7 +95,7 @@ The left margin is original at the first line. The middle lines are broken at th
 
 ## Lexicon words citing this document
 
-[[wiki/linear-a/words/star/star516|\*516]], [[wiki/linear-a/words/D/DI_DI_KO_RA_ME_TA2|DI-DI-KO-RA-ME-TA₂]], [[wiki/linear-a/words/G/GRA_plus_PA|GRA+PA]], [[wiki/linear-a/words/K/KU_PA|KU-PA]], [[wiki/linear-a/words/O/OLIV|OLIV]], [[wiki/linear-a/words/P/PI_star310_A|PI-\*310-A]].
+[[wiki/linear-a/words/star/star516|\*516]], [[wiki/linear-a/words/D/DI_DI_KO_RA_ME_TA2|DI-DI-KO-RA-ME-TA₂]], [[wiki/linear-a/words/G/GRA_plus_PA|GRA+PA]], [[wiki/linear-a/words/K/KU_PA|KU-PA]], [[wiki/linear-a/words/O/OLIV|OLIV]], [[wiki/linear-a/words/P/PI_star310_A|PI-\*310-A]], [[wiki/linear-a/words/Q/QE_plus_GRA_plus_PA|QE+GRA+PA]].
 
 ## Edition differences
 

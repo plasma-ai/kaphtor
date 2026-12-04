@@ -9,7 +9,7 @@ site: "Malia, Quartier Mu"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-03T00:51:40Z
+updated: 2026-12-07T03:27:58Z
 ---
 
 # CHIC_129 — Clay pellet #129
@@ -53,10 +53,10 @@ updated: 2026-12-03T00:51:40Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_MI_TA_TI\|A-MI\*-TA\*/TI\*]] | `042-040-049` | Tier 1 (SPECULATIVE) | handmaid (of the goddess) or cubit/measure (Malia Quartier Mu CHIC_129; matches LA ZA 10b A-MI-TA) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_MI_TA_TI\|A-MI\*-TA\*/TI\*]] | `042-040-049` | Tier 1 (SPECULATIVE) | handmaid, or cubit-measure (Malia Quartier Mu CHIC_129) |
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

@@ -9,9 +9,9 @@ site: "Malia"
 support: "Tablet"
 period: "MMIIIB"
 translation: "none"
-words: ["HIDE"]
+words: ["HIDE", "HIDE+B"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # MA6c
@@ -54,6 +54,6 @@ Unicode (Linear A block):
 
 ## Lexicon words citing this document
 
-[[wiki/linear-a/words/H/HIDE|HIDE]].
+[[wiki/linear-a/words/H/HIDE|HIDE]], [[wiki/linear-a/words/H/HIDE_plus_B|HIDE+B]].
 
 <!-- END kaphtor:record -->

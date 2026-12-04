@@ -9,7 +9,7 @@ site: "Crete (provenance uncertain)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-07T17:00:05Z
 ---
 
 # CHIC_182 — Round stamp seal #182
@@ -32,8 +32,8 @@ updated: 2026-11-30T18:47:11Z
 | Material | Substance métallique |
 | Site | Crete (provenance uncertain) |
 | Site code | CR (?) |
-| Museum | Met. Mus. 26.31.169 |
-| CMS reference | CMS III, • |
+| Museum | Anc. coll. Erl. — |
+| CMS reference | CMS X, 53 |
 | Edition / page ref | CMS X, 53. |
 | Transcription confidence | MEDIUM |
 | Review status | SOURCE_BACKED |
@@ -46,10 +46,16 @@ updated: 2026-11-30T18:47:11Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (handled vessel / pot), [[wiki/aegean/cretan-hieroglyphic/signs/CH_025|CH_025]] (leafy branch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_029|CH_029]] (branching fern / palm frond), [[wiki/aegean/cretan-hieroglyphic/signs/CH_011|CH_011]] (frontal horned head).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar), [[wiki/aegean/cretan-hieroglyphic/signs/CH_025|CH_025]] (single upright leafy branch / stalk), [[wiki/aegean/cretan-hieroglyphic/signs/CH_029|CH_029]] (branching fern / palm frond), [[wiki/aegean/cretan-hieroglyphic/signs/CH_011|CH_011]] (frontal horned head).
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/DU_TE_TE_I\|DU-TE\*-TE\*-I\*]] | `056-025-029-011` | Tier 0 (UNASSIGNED) | Unassigned metallic round signet legend (CHIC_182); circular reading order indeterminate |
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

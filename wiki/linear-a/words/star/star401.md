@@ -12,7 +12,7 @@ confidence_score: 0.7
 reading: "ruqqû"
 attestations: ["KH12", "KH31", "KH63", "KH83", "KH84", "KH85", "KH91", "KH18", "KH68+71", "HT33", "MI2", "KNZg57a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # *401
@@ -60,7 +60,7 @@ di Mino
 
 | Document | Site | Support | Translation |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/KH/KH/KH12\|KH12]] | Khania | Tablet | none; form not in transliteration |
+| [[wiki/linear-a/inscriptions/KH/KH/KH12\|KH12]] | Khania | Tablet | complete; form not in transliteration |
 | [[wiki/linear-a/inscriptions/KH/KH/KH31\|KH31]] | Khania | Tablet | none; form not in transliteration |
 | [[wiki/linear-a/inscriptions/KH/KH/KH63\|KH63]] | Khania | Tablet | complete; form not in transliteration |
 | [[wiki/linear-a/inscriptions/KH/KH/KH83\|KH83]] | Khania | Tablet | none; form not in transliteration |

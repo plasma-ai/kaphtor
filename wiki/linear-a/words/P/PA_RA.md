@@ -12,7 +12,7 @@ confidence_score: 0.35
 reading: "barr"
 attestations: ["HT128a", "PH3a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # PA-RA
@@ -63,13 +63,14 @@ di Mino; HALOT; DULAT; Wiseman 1953
 
 | Document | Site | Support | Translation |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT128a\|HT128a]] | Haghia Triada | Tablet | none |
+| [[wiki/linear-a/inscriptions/HT/HT/HT128a\|HT128a]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/PH/PH/PH3a\|PH3a]] | Phaistos | Tablet | incomplete |
 
 ## In translations
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
+| [[wiki/linear-a/inscriptions/HT/HT/HT128a\|HT128a]] | barr | grain, threshed grain | CANDIDATE |
 | [[wiki/linear-a/inscriptions/PH/PH/PH3a\|PH3a]] | bōr | lye, the alkali that scours wool | SPECULATIVE |
 
 <!-- END kaphtor:record -->

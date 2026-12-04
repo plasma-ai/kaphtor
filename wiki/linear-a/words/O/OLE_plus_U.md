@@ -12,7 +12,7 @@ confidence_score: 0.35
 reading: "ʿuṣār"
 attestations: ["HT2", "HT21", "HT28a", "HT42+59", "HT44a", "HT58", "HT91", "HT96b", "HT100", "HT101", "HT125a", "HT140", "TY3a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # OLE+U
@@ -64,14 +64,14 @@ di Mino; Lane; Payne Smith
 | [[wiki/linear-a/inscriptions/HT/HT/HT28a\|HT28a]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT42_plus_59\|HT42+59]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT44a\|HT44a]] | Haghia Triada | Tablet | complete |
-| [[wiki/linear-a/inscriptions/HT/HT/HT58\|HT58]] | Haghia Triada | Tablet | none |
+| [[wiki/linear-a/inscriptions/HT/HT/HT58\|HT58]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT91\|HT91]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT96b\|HT96b]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT100\|HT100]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT101\|HT101]] | Haghia Triada | Tablet | incomplete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT125a\|HT125a]] | Haghia Triada | Tablet | incomplete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT140\|HT140]] | Haghia Triada | Tablet | complete |
-| [[wiki/linear-a/inscriptions/TY/TY/TY3a\|TY3a]] | Tylissos | Tablet | none |
+| [[wiki/linear-a/inscriptions/TY/TY/TY3a\|TY3a]] | Tylissos | Tablet | complete |
 
 ## In translations
 
@@ -81,9 +81,11 @@ di Mino; Lane; Payne Smith
 | [[wiki/linear-a/inscriptions/HT/HT/HT21\|HT21]] | ʿuṣār | pressed oil (ʿuṣār) | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT42_plus_59\|HT42+59]] | šamnu U | U-grade oil (highest-frequency OLE compound, 22 att.; specific grade TBD). 7 + 2 + \[qty lost\] units | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT44a\|HT44a]] | \[ideogram\] | olive oil subtype U |  |
+| [[wiki/linear-a/inscriptions/HT/HT/HT58\|HT58]] | ʿuṣār | pressed oil | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT91\|HT91]] | ʿuṣār | pressed oil (ʿuṣār) |  |
 | [[wiki/linear-a/inscriptions/HT/HT/HT96b\|HT96b]] | olive oil (U-type) | olive oil variant | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT100\|HT100]] | \[ideogram\] | olive oil subtype U |  |
 | [[wiki/linear-a/inscriptions/HT/HT/HT140\|HT140]] | ʿuṣār | pressed oil: 3, 1, 2, 6½ | CANDIDATE |
+| [[wiki/linear-a/inscriptions/TY/TY/TY3a\|TY3a]] | ʿuṣār | pressed oil (ʿuṣār) | CANDIDATE |
 
 <!-- END kaphtor:record -->

@@ -12,7 +12,7 @@ reading: "ʾadān-"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-04T02:02:51Z
-updated: 2026-12-04T02:02:51Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # A-DA*-NA* (042-057-070)
@@ -29,7 +29,7 @@ updated: 2026-12-04T02:02:51Z
 |---|---|
 | Headword | A-DA\*-NA\* |
 | CH sequence | `042-057-070` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_042\|CH_042]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_057\|CH_057]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_070\|CH_070]]) |
-| Sign-value basis | 042=a PROBABLE; 057=da, 070=na SPECULATIVE |
+| Sign-value basis | 042=a PROBABLE; 057=da SPECULATIVE; 070=na SPECULATIVE |
 | Proposed reading | ʾadān- |
 | Meaning | lord, master (the heading of an account) |
 | Root | ʾ-d-n |
@@ -59,10 +59,10 @@ updated: 2026-12-04T02:02:51Z
 
 | Inscription | Site | Object | Material | Face | Sequence |
 |---|---|---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_056\|CHIC_056]] | Knossos | Barre à 4 faces (Hh) | clay | beta-epsilon | `X 042-057-070 800 X 044-049 83` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_056\|CHIC_056]] | Knossos |  |  | beta-epsilon | `X 042-057-070 800 X 044-049 83` |
 
 ## Notes
 
-Knossos bar CHIC_056, face b-e: X a-da-na 800, then X 044-049 83, the portion of about a tenth that each heading on the bar pays (CHIC 1996, 109). The heading above it, 042-057-038 a-da-ja 483, differs in the last sign alone. Weak points: 070 = na is SPECULATIVE and fails the distributional tests, and 057 is SPECULATIVE. Rival: ʾadatt- 'lady' with 070 = ta (Ug. ảdt, syllabic a-da-ta-ya, DULAT 23); the town Adana. Rival: the personal name Adānu (Ug. ảdn II, DULAT 20; syllabic a-da-nu-um-mu), since a-da-ja beside it is the name Adaya. One attestation.
+Knossos bar CHIC_056, face b-e: X a-da-na 800, then X 044-049 83, the portion of about a tenth that each heading on the bar pays (CHIC 1996, 109). The heading above it, 042-057-038 a-da-ja 483, differs in the last sign alone.
 
 <!-- END kaphtor:record -->

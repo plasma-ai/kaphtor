@@ -8,7 +8,7 @@ form: "PA-*342-I"
 datasets: ["onomasticon", "unread_words"]
 attestations: ["HT43"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # PA-*342-I
@@ -47,7 +47,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-HT 43 .1–2 PA-\*342-I, after MA-SI-DU (GORILA I 83). \*342 has no resolved value. No reading.
+HT 43 .1–2 PA-\*342-I, intact undotted entry after MA-SI-DU (GORILA I 83). \*342 is an unresolved corpus hapax. No reading.
 
 ## Unread
 

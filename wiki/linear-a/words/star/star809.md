@@ -8,7 +8,7 @@ form: "*809"
 datasets: ["unread_signs"]
 attestations: ["GOWc3"]
 created: 2026-11-12T00:26:03Z
-updated: 2026-11-12T00:26:03Z
+updated: 2026-12-05T23:03:04Z
 ---
 
 # *809
@@ -30,5 +30,7 @@ updated: 2026-11-12T00:26:03Z
 ## Unread sign
 
 A sign. Status **unread** (nothing on file).
+
+Standalone hapax on the Gournia roundel GO Wc 3. Data-blocked; no reading.
 
 <!-- END kaphtor:record -->

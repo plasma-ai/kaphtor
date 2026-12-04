@@ -9,7 +9,7 @@ site: "Ziros"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-03T00:51:40Z
+updated: 2026-12-07T03:27:58Z
 ---
 
 # CHIC_193 — Round stamp seal #193
@@ -46,25 +46,25 @@ updated: 2026-12-03T00:51:40Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_016|CH_016]] (bird in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (handled vessel / pot).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_016|CH_016]] (long-horned goat / agrimi head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar).
 
 ## Tiered reading / translation
 
 | Field | Value |
 |---|---|
-| Tier | Tier 2 (CANDIDATE) |
+| Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | α: 016-019-056 |
 | Words | KI-SA-DU |
-| Notes | 100%-Expanded-14 three-syllable green jasper round stamp seal from Ziros matching a well-attested Bronze Age Ugaritic guild title / PN. |
+| Notes | 100%-14-sign core three-syllable green jasper round stamp seal from Ziros matching a well-attested Bronze Age Ugaritic guild title / PN. Primary-plate & 6-way cyclic audit (CHIC pp. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/KI_SA_DU\|KI-SA-DU]] | `016-019-056` | Tier 2 (CANDIDATE) | textile-craft/miller guild member or personal name (CHIC_193 seal) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/KI_SA_DU\|KI-SA-DU]] | `016-019-056` | Tier 1 (SPECULATIVE) | craft or miller guild member, or personal name |
 
 ## Source
 
-CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

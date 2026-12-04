@@ -8,7 +8,7 @@ form: "*328"
 datasets: ["unread_signs"]
 attestations: ["PHWc46", "PHZb<47>"]
 created: 2026-11-12T00:26:03Z
-updated: 2026-11-12T00:26:03Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # *328
@@ -31,5 +31,7 @@ updated: 2026-11-12T00:26:03Z
 ## Unread sign
 
 A sign. Status **unread** (nothing on file).
+
+Archaic MM II Phaistos sign shaped as a three-pronged branch with dots at all three tips (PH Wc 46, PH Wc &lt;47&gt; / PH Zb &lt;47&gt;; and on PH 13a in sinistroverse ledger layout \] A 328 ← AB 180 HIDE ← 𐝃𐝃 \[, GORILA I 338–339, correcting SigLA's syllabic join)—graphically identical to Cretan Hieroglyphic CH 031 (re), confirming Ferrara, Montecchi and Valério (2022, App. 2, 104: CH 031 → AB 27 = A 328). Unlike CH 031, which is purely syllabic in CHIC, MM II Phaistos uses \*328 logographically with ¼ on PH Wc 46 and beside HIDE on PH 13a; the commodity remains open. No reading.
 
 <!-- END kaphtor:record -->

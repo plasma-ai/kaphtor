@@ -12,7 +12,7 @@ reading: "akīti"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-04T02:02:51Z
-updated: 2026-12-04T02:02:51Z
+updated: 2026-12-07T02:51:06Z
 ---
 
 # A-KI-TI* (042-016-050)
@@ -56,10 +56,10 @@ updated: 2026-12-04T02:02:51Z
 
 | Inscription | Site | Object | Material | Face | Sequence |
 |---|---|---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_003\|CHIC_003]] | Knossos | Nodule (Ha) | clay | delta2 | `X 042-016-050` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_003\|CHIC_003]] | Knossos |  |  | delta2 | `X 042-016-050` |
 
 ## Notes
 
-Face delta2 of the Knossos crescent CHIC_003, which also has KI-MA 'flour' (beta) and DA\*-KI 'fine (meal)' (delta1): flour for the akītu. The Mari letter and the Terqa text are of the eighteenth century, the time of the Mari records of Kaptara; Linear A takes Akkadian words too (TE-RI tēri). Weak points: 050 is SPECULATIVE, and the word has no West Semitic or Aegean attestation. Rival: Egyptian ꜥgt 'roasted grain', which also suits a flour label. One attestation.
+Face delta2 of the Knossos crescent CHIC_003, which also has KI-MA 'flour' (beta) and DA\*-KI 'fine (meal)' (delta1): flour for the akītu.
 
 <!-- END kaphtor:record -->

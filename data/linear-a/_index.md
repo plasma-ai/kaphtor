@@ -3,7 +3,7 @@ name: data/linear-a
 title: Linear A data
 desc: The Linear A corpus, SigLA's database, sign values, sign maps and registry, lexicon, affixes, translations, onomasticon and unread words, the rival-language root keys, the Cretan Hieroglyphic reference layer, the Phaistos Disc corpus and sign map, the Eteocretan inscriptions, and the Paradigm B and Protocol C records, each with a datasheet.
 created: 2026-10-22T18:14:10Z
-updated: 2026-12-01T18:28:40Z
+updated: 2026-12-07T17:00:05Z
 ---
 
 # Linear A data
@@ -16,7 +16,7 @@ updated: 2026-12-01T18:28:40Z
 
 [[data/linear-a/corpus.json|corpus.json]]: The inscriptions, one record per inscription or face; datasheet `corpus.md`; CC BY-NC-SA 4.0 and CC BY 4.0.
 
-[[data/linear-a/cretan-hieroglyphic/_index|cretan-hieroglyphic/]]: Cretan Hieroglyphic reference layer: 129 CHIC signs (G-series PUA map, no .ttf), 387 inscriptions, 48 sign-value proposals (38 active across PROBABLE/CANDIDATE/SPECULATIVE), 58-entry word-level lexicon, 27 tiered translations, 40 CH–LA links, 96 syllabogram Semitic/Egyptian words, 56 Phaistos–Cretan–Egyptian picture bridges, FMV 2021 (98 signs), and 29 INSCRIBE 3D links; CC BY 4.0.
+[[data/linear-a/cretan-hieroglyphic/_index|cretan-hieroglyphic/]]: Cretan Hieroglyphic reference layer: 129 CHIC signs (G-series PUA map, no .ttf), 397 inscriptions (331 CHIC + 64 post-CHIC + Archanes + Arkalochori), 50 sign-value proposals (42 active; 83.1% LA token coverage), 98-entry lexicon, 75 translations, 40 CH–LA links, 105-row CH–LA regional sign matrix (10 corpora), 96 syllabogram words, 56 Phaistos–CH–Egyptian bridges, FMV 2021 (98 signs), and 29 INSCRIBE 3D links; CC BY 4.0.
 
 [[data/linear-a/egyptian_roots.json|egyptian_roots.json]]: The Egyptian root keys of the competitor null, with forms and citations; datasheet `rival-roots.md`; CC BY-SA 4.0.
 

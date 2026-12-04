@@ -2,7 +2,7 @@
 name: wiki/linear-a/inscriptions/HT/HTZf
 desc: "Inscriptions from Haghia Triada, series HTZf."
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-07T02:29:41Z
 ---
 
 # wiki/linear-a/inscriptions/HT/HTZf
@@ -19,7 +19,7 @@ updated: 2026-10-24T16:17:50Z
 
 [[wiki/linear-a/inscriptions/HT/HTZf/HTZf167|HTZf167]]: Metal object, Haghia Triada, LMIB. Translation: none.
 
-[[wiki/linear-a/inscriptions/HT/HTZf/HTZf168|HTZf168]]: Metal object, Haghia Triada, LMIB. Translation: none.
+[[wiki/linear-a/inscriptions/HT/HTZf/HTZf168|HTZf168]]: Metal object, Haghia Triada, LMIB. Translation: complete (SPECULATIVE).
 
 [[wiki/linear-a/inscriptions/HT/HTZf/HTZf169|HTZf169]]: Metal object, Haghia Triada, LMIB. Translation: none.
 

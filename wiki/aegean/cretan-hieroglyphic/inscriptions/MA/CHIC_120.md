@@ -9,7 +9,7 @@ site: "Malia, Palais"
 period: "MM III"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-04T02:02:51Z
+updated: 2026-12-07T03:27:58Z
 ---
 
 # CHIC_120 — Tablet #120 (Malia)
@@ -51,23 +51,24 @@ updated: 2026-12-04T02:02:51Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_073|CH_073]] (circle / ring), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_013|CH_013]] (bull/calf head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_050|CH_050]] (upright arrow / spear), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_025|CH_025]] (leafy branch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_016|CH_016]] (bird in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_008|CH_008]] (hand), [[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (handled vessel / pot).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_073|CH_073]] (circle / ring), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_013|CH_013]] (bull/calf head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_050|CH_050]] (upright arrow / spear), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_025|CH_025]] (single upright leafy branch / stalk), [[wiki/aegean/cretan-hieroglyphic/signs/CH_016|CH_016]] (long-horned goat / agrimi head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_008|CH_008]] (hand), [[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar).
 
 ## Tiered reading / translation
 
 | Field | Value |
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
-| Focus sequence | r.A: 073-049-013 |
-| Words | KU-TI\*-RE, \[050\]-DA\*-DU, \[008\]-SA-RE |
-| Notes | Malia Palace clay tablet attesting the u-grade partner of Xida prism CHIC_312 (047-049-013); shares both ku-ta\*-re and ti\*-da\*-du (050-057-056) with twin rectangular tablet CHIC_119, and uses Linear A circle-100 numerals (\]300). |
+| Focus sequence | r.A: 073-049-013 \| v.A: X 008-019-013 \| |
+| Words | KU-TA\*-RA, TI\*-DA\*-DU, I\*-SA-RA |
+| Notes | Malia Palace clay tablet pairing ku-ta\*-ra (u-grade partner of Xida prism CHIC_312) with crisp verso i\*-sa-ra; shares ku-ta\*-ra and ti\*-da\*-du with twin tablet CHIC_119 and uses Linear A circle-100 numerals (\]300). |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/KU_TA_TI_RE\|KU-TA\*/TI\*-RE]] | `073-049-013` | Tier 1 (SPECULATIVE) | craftsman/guild title or Kothar variant (Malia Palace tablets CHIC_119 \[49 units\] & CHIC_120; pairs with CHIC_312 ka-ta\*/ti\*-re) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/TI_DA_DU\|TI\*-DA\*-DU]] | `050-057-056` | Tier 1 (SPECULATIVE) | administrative entry paired in reversed order with ku-ta\*-re on BOTH Malia Palace rectangular clay tablets (CHIC_119 & CHIC_120) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/I_SA_RA\|I\*-SA-RA]] | `008-019-013` | Tier 1 (SPECULATIVE) | upright, straight, or personal name Yišāru |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/KU_TA_RA\|KU-TA\*-RA\*]] | `073-049-013` | Tier 1 (SPECULATIVE) | craftsman title or Kothar variant |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/TI_DA_DU\|TI\*-DA\*-DU]] | `050-057-056` | Tier 1 (SPECULATIVE) | administrative entry paired with ku-ta\*-ra\* on Malia tablets |
 
 ## Significance
 
@@ -79,6 +80,6 @@ r.A 049 et 013 sur ⟦ ⟧ ?; r.B 038-031-025 100\[ également possible.
 
 ## Source
 
-Civitillo et al. 2024 Ch.6 Table, variable pair #2 \| CHIC (Olivier & Godart 1996), dual-channel extraction (Goal 25, 2026-07)
+CHIC (Olivier & Godart 1996)
 
 <!-- END kaphtor:record -->

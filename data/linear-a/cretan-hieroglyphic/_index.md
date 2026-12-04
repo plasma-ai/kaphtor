@@ -1,11 +1,11 @@
 ---
 name: data/linear-a/cretan-hieroglyphic
 title: Cretan Hieroglyphic reference layer
-desc: "Cretan Hieroglyphic reference layer: 129 CHIC signs (G-series PUA map, no .ttf), 387 inscriptions, 48 sign-value proposals (38 active across PROBABLE/CANDIDATE/SPECULATIVE), 58-entry word-level lexicon, 27 tiered translations, 40 CH–LA links, 96 syllabogram Semitic/Egyptian words, 56 Phaistos–Cretan–Egyptian picture bridges, FMV 2021 (98 signs), and 29 INSCRIBE 3D links; CC BY 4.0."
+desc: "Cretan Hieroglyphic reference layer: 129 CHIC signs (G-series PUA map, no .ttf), 397 inscriptions (331 CHIC + 64 post-CHIC + Archanes + Arkalochori), 50 sign-value proposals (42 active; 83.1% LA token coverage), 98-entry lexicon, 75 translations, 40 CH–LA links, 105-row CH–LA regional sign matrix (10 corpora), 96 syllabogram words, 56 Phaistos–CH–Egyptian bridges, FMV 2021 (98 signs), and 29 INSCRIBE 3D links; CC BY 4.0."
 tags: [data, linear-a, cretan-hieroglyphic, aegean, epigraphy]
 license: CC BY 4.0
 created: 2026-12-01T00:34:57Z
-updated: 2026-12-02T23:00:00Z
+updated: 2026-12-07T16:50:00Z
 ---
 
 # Cretan Hieroglyphic reference layer
@@ -18,23 +18,21 @@ updated: 2026-12-02T23:00:00Z
 
 [[data/linear-a/cretan-hieroglyphic/cretan_hieroglyphic_font_map.json|cretan_hieroglyphic_font_map.json]]: Exact 148-entry CHIC `G`-series Private Use Area codepoint table (`U+F20E0–U+F21B7`, including `G301–G604` fractions/stiktograms and clay `.1` variants; no `.ttf` binary is redistributed).
 
-[[data/linear-a/cretan-hieroglyphic/cretan_hieroglyphic_inscriptions.json|cretan_hieroglyphic_inscriptions.json]]: Structured catalogue of 387 CHIC inscriptions with findspots, support classes, and sign sequences.
+[[data/linear-a/cretan-hieroglyphic/cretan_hieroglyphic_inscriptions.json|cretan_hieroglyphic_inscriptions.json]]: Structured catalogue of 397 inscriptions (331 CHIC + 64 post-CHIC including the Petras archive and cemetery seals, Mt. Vrysinas prism, Mt. Juktas cushion seal, Katalimata Chamaizi vase, Knossos Bougada Metochi, and Palaikastro Seal 484 + Archanes formula and Arkalochori axe) with findspots, support classes, and sign sequences.
 
-[[data/linear-a/cretan-hieroglyphic/cretan_hieroglyphic_lexicon.json|cretan_hieroglyphic_lexicon.json]]: Word-level Cretan Hieroglyphic lexicon modeled directly after Linear A `lexicon.json` (`58` entries: `1` tier 3 `PROBABLE`, `7` tier 2 `CANDIDATE`, `44` tier 1 `SPECULATIVE`, `6` tier 0 `UNASSIGNED` controls) with auto-populated corpus attestations, `DULAT`/ANE primary-source cognates, Linear A parallels, and explicit symmetric 5-family rivals.
+[[data/linear-a/cretan-hieroglyphic/cretan_hieroglyphic_lexicon.json|cretan_hieroglyphic_lexicon.json]]: Word-level Cretan Hieroglyphic lexicon modeled directly after Linear A `lexicon.json` (`98` entries: `1` tier 3 `PROBABLE`, `6` tier 2 `CANDIDATE`, `83` tier 1 `SPECULATIVE`, `8` tier 0 `UNASSIGNED` controls) with corpus attestations, `DULAT`/ANE primary-source cognates, Linear A parallels, and explicit symmetric multi-family rivals.
 
-[[data/linear-a/cretan-hieroglyphic/cretan_hieroglyphic_missing_sound_values.json|cretan_hieroglyphic_missing_sound_values.json]]: Complete 52-value Linear A syllabary coverage map for Cretan Hieroglyphic (14 verified `Expanded-14`, active `SPECULATIVE` hypotheses, missing values ranked by Linear A corpus frequency, Full-48 hub stress-test notes, `Exp18` domino pass, Ventris consonant-skeleton grid notes, and hard-stone vs. soft-steatite seal stratigraphy).
+[[data/linear-a/cretan-hieroglyphic/cretan_hieroglyphic_missing_sound_values.json|cretan_hieroglyphic_missing_sound_values.json]]: Complete 52-value Linear A syllabary coverage map for Cretan Hieroglyphic (`15` core `43.4%` strict / `45.0%` coarse + `15` speculative = `31/52` values covering `83.1%` of Linear A token mass; `21` missing values = `17` polyvalency-underspecified `/o/`/`/e/`/series slots + `4` core-3-vowel targets `nu, pu, wi, mu`), tracking full-syllabary hub stress-tests, 5-vowel and 3-vowel archiphonemic calibrations, Ventris consonant-skeleton grids, and hard-stone vs. soft-steatite seal stratigraphy.
 
-[[data/linear-a/cretan-hieroglyphic/cretan_hieroglyphic_objects.json|cretan_hieroglyphic_objects.json]]: Object-level metadata container linked to CHIC inscription records.
+[[data/linear-a/cretan-hieroglyphic/cretan_hieroglyphic_sign_values.json|cretan_hieroglyphic_sign_values.json]]: Fifty comparative phonetic/logographic value proposals for Cretan Hieroglyphic signs (`8` PROBABLE including `031=re`, `038=ja`, `054=ma`, `077=ru`, `9` CANDIDATE including `005=za`, `013=ra`, `034=su`, `039=di`, `047=ka`, `073=ku`, `25` SPECULATIVE including `072=pa`, `012=u`, `009=i`, `070=na`, hapax `035=su`, and word-final `061=-t`, `8` REJECTED; `42` active), plus comparative dual-use logograms and CHIC contextual accounting classes.
 
-[[data/linear-a/cretan-hieroglyphic/cretan_hieroglyphic_sign_values.json|cretan_hieroglyphic_sign_values.json]]: Forty-eight comparative phonetic/logographic value proposals for Cretan Hieroglyphic signs (`4` PROBABLE, `10` CANDIDATE including `047=ka` and `073=ku`, `24` SPECULATIVE including hub-proof cross-media & Ventris C-grid leads and two values entered on readings, `070=na` and word-final `061=-t`, `10` REJECTED; `38` active), plus comparative starred-logogram candidates and CHIC contextual accounting classes.
-
-[[data/linear-a/cretan-hieroglyphic/cretan_hieroglyphic_signs.index.json|cretan_hieroglyphic_signs.index.json]]: Compact lookup index over all 129 Cretan Hieroglyphic sign records.
-
-[[data/linear-a/cretan-hieroglyphic/cretan_hieroglyphic_signs.json|cretan_hieroglyphic_signs.json]]: Full 129-sign Cretan Hieroglyphic signary (`CH_001`–`CH_309`), with CHIC p. 17 verified visual labels, exact `G`-series PUA codepoints, corpus frequency and positional statistics, Linear A correspondences, Phaistos Disc bridge comparanda, and starred-logogram comparative/contextual notes.
+[[data/linear-a/cretan-hieroglyphic/cretan_hieroglyphic_signs.json|cretan_hieroglyphic_signs.json]]: Full 129-sign Cretan Hieroglyphic signary (`CH_001`–`CH_309`), with CHIC 1996 *Planches des signes* verified visual labels (`42/42` active signs audited), exact `G`-series PUA codepoints, corpus frequency and positional statistics, Linear A correspondences, Phaistos Disc bridge comparanda, and starred-logogram comparative/contextual notes.
 
 [[data/linear-a/cretan-hieroglyphic/cretan_hieroglyphic_source_manifest.json|cretan_hieroglyphic_source_manifest.json]]: Source provenance manifest recording primary editions, secondary sign-list tables, and source-blocked items.
 
-[[data/linear-a/cretan-hieroglyphic/cretan_hieroglyphic_translations.json|cretan_hieroglyphic_translations.json]]: Strictly tiered Cretan Hieroglyphic reading and translation ledger (`27` entries: `1` tier 3 `PROBABLE`, `10` tier 2 `CANDIDATE`, `16` tier 1 `SPECULATIVE`) using Linear A's ascending tier convention.
+[[data/linear-a/cretan-hieroglyphic/cretan_hieroglyphic_translations.json|cretan_hieroglyphic_translations.json]]: Strictly tiered Cretan Hieroglyphic reading and translation ledger (`75` entries: `1` tier 3 `PROBABLE`, `10` tier 2 `CANDIDATE`, `64` tier 1 `SPECULATIVE`) using Linear A's ascending tier convention.
+
+[[data/linear-a/cretan-hieroglyphic/cretan_regional_sign_matrix.json|cretan_regional_sign_matrix.json]]: Zero-redundancy `105`-row cross-regional CH↔LA sign-presence and media-stratigraphy matrix across `10` Cretan corpora (`5` CH + `5` LA), linking canonical foreign keys (`sign-registry.json`, `cretan_hieroglyphic_signs.json`, `cretan_hieroglyphic_ch_la_correspondences.json`) under Melchert's (2027, Table 2.4) 4-class local-repertoire taxonomy (`11` pan-Cretan anchors, `23` local adaptations, `32` regional/graphic-phonetic splits, `39` restricted) and Marazzi's (2027, §2.3 & Plate 3.VIII) synchronic ductus stratigraphy (`37/43` shared rows in synchronic coexistence).
 
 [[data/linear-a/cretan-hieroglyphic/cretan_syllabogram_semitic_egyptian_words.json|cretan_syllabogram_semitic_egyptian_words.json]]: Reviewed Semitic, Unikemet 18.0.0 Egyptian, and Kilani (2019) vocalized picture-words for all 96 Cretan Hieroglyphic syllabograms (`001–096`; `86` pictured/unsure + `10` abstract/merged/note-only; permutation `chance` panel included), synced with Expanded-14 promotions `047=ka` and `073=ku` and CFM 2024 Table 7.2 identifications.
 
