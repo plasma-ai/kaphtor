@@ -38,7 +38,9 @@ Programmatic read-only access—18 REST endpoints at
 [the Lexicon API](docs/lexicon-api.md).
 
 The case for the readings is set out in [Opening Linear A](https://plasma.ai/research/linear-a) and in
-[*Ya Diktu*](https://www.minoanmystery.org/linear-a/ya-diktu-grammar-tom-di-mino.pdf), the grammar of the peak
+[*Ya Diktu*](https://www.minoanmystery.org/linear-a/ya-diktu-grammar-tom-di-mino.pdf) (v2.7,
+[10.5281/zenodo.24841119](https://doi.org/10.5281/zenodo.24841119); all versions
+[10.5281/zenodo.21903481](https://doi.org/10.5281/zenodo.21903481)), the grammar of the peak
 sanctuary libation formula.
 
 > I opened this record so that anyone can test the decipherment, inscription by inscription and root by root. Every
