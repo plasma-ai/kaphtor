@@ -12,7 +12,7 @@ confidence_score: 0.4
 reading: "nūr-"
 attestations: ["INZb1", "KAMZb1"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # NU-RO
@@ -85,6 +85,6 @@ di Mino; GlOS 2
 
 ### Note
 
-IN Zb 1 and KAM Zb 1, the sole word on two clay vessels: nūr- 'Light', √n-w-r, addressing a god, as in the epithets of Shamash; Ugaritic nr 'light' (DULAT 633), Akkadian nūru. Rival: a name on nūr, as Mari nu-ur-me-er (GlOS 2, 114). See the lexicon entry.
+IN Zb 1 and KAM Zb 1, the sole word on two clay vessels: nūr- 'Light', √n-w-r, addressing a god, as in the epithets of Shamash; Ugaritic nr 'light' (DULAT 633), Akkadian nūru. Rival: a name on nūr, as Mari nu-ur-me-er (GlOS 2, 114).
 
 <!-- END kaphtor:record -->

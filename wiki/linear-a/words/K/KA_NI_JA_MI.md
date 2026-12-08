@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "qāniy-yammi"
 attestations: ["CRZf1"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # KA-NI-JA-MI
@@ -84,7 +84,7 @@ di Mino; HALOT; Olyan 1988; Gelb 1980; Krahmalkov 2000; Biella 1982; Tugendhaft 
 
 ### Note
 
-CR Zf 1. See the lexicon entry. One witness.
+CR Zf 1. One witness.
 
 ### Co-occurring lexicon words
 

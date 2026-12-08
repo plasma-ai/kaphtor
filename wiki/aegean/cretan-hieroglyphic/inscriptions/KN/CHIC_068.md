@@ -58,7 +58,7 @@ updated: 2026-12-07T22:45:49Z
 | Focus sequence | \*156 10 \*151 5 \*175 1 ΠΠΠ \| \*153 15 \*154 8 ΠΠΠ |
 | Words | \*156 10, \*151 5, \*175 1 ΠΠΠ, \*153 15, \*154 8 ΠΠΠ |
 | Gloss | Wine: 10; Men: 5; Double-axe: 1 + 3/4 (or 3/8); Wheat: 15; Olives: 8 + 3/4 (or 3/8) \[5-man ration / ceremonial banquet ledger\] |
-| Notes | Correcting \*151 from 'horned quadruped' to profile human head (= CH 003, VIR) turns CHIC #068 into a Minoan personnel-ration or banquet ledger (5 men paired with 10 wine, 15 wheat, 8 olives, and 1 double-axe), bridging Cretan Hieroglyphic and Linear A accounting. |
+| Notes | \*151 is a human head in profile, CH 003 (VIR), not a horned quadruped: the tablet pairs five men with 10 wine, 15 wheat, 8 olives and a double axe, a ration or banquet list of the kind Linear A accounts keep. The fraction 306 Π is ¼ or ⅛. |
 
 ## External viewers and seal records
 

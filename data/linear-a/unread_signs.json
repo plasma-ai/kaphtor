@@ -15,22 +15,22 @@
     "compound": "a logogram or sign joined to others by a hyphen"
   },
   "stats": {
-    "listed": 89,
+    "listed": 88,
     "by_status": {
-      "component_read": 31,
+      "component_read": 30,
       "unread": 55,
       "value_on_file": 3
     },
     "by_kind": {
-      "compound": 19,
+      "compound": 18,
       "ligature": 19,
       "logogram": 1,
       "sign": 30,
       "syllabogram": 19,
       "vessel": 1
     },
-    "occurrences": 131,
-    "hapax": 62,
+    "occurrences": 130,
+    "hapax": 61,
     "cross_site": 9
   },
   "excluded": {
@@ -1575,30 +1575,6 @@
       ],
       "cross_site": false,
       "note": "ZA 5a .1: GORILA wine ligature A 593 (VIN+SU; SigLA ZA 5a_3 Logogram), parallel to SA-VIN (A 522) and ME-VIN (A 507) on ZA 15a. SU here is an opaque wine-subtype qualifier (NOT livestock 'pig'); hold without lexical gloss for SU."
-    },
-    {
-      "sign": "ZU-*22F-DI",
-      "kind": "compound",
-      "status": "component_read",
-      "components": [
-        "ZU",
-        "*22F",
-        "DI"
-      ],
-      "read_components": [
-        "ZU",
-        "*22F",
-        "DI"
-      ],
-      "frequency": 1,
-      "attestations": [
-        "HT101"
-      ],
-      "sites": [
-        "Haghia Triada"
-      ],
-      "cross_site": false,
-      "note": "Heads HT 101, before GRA+QE 40 and three oil entries; SA-RA₂ heads the next section. The goat sign *22F stands between ZU and DI, so no run of two syllabic signs is left. Salgarella notes that in Linear A only the gendered variant AB 22f is also used as a syllabogram (2020, 214), and Del Freo's phonographic signary lists AB 22f (Petrakis and Salgarella 2026, 31, Fig. 0.1, after Del Freo 2023, 81); Davis's Linear A grid sets AB 22 at pi₂, unconfirmed (2026b, 18, Table 1.3). Read as a syllabogram, AB 22f makes ZU-*22F-DI a word of three syllabic signs. It stands among the names as a personal name of unknown affiliation, and HT 101 is translated with it as an opaque heading. No reading."
     },
     {
       "sign": "VIR+[?]-*329",

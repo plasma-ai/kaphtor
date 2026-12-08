@@ -9,7 +9,7 @@ site: "Crete (provenance uncertain)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-11T18:48:41Z
 ---
 
 # CHIC_301—Four-sided prism #301
@@ -49,7 +49,7 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_018|CH_018]] (animal head in profile with pointed ear (feline/canid)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_046|CH_046]] (limb-like outline), [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_018|CH_018]] (canid or feline head with protruding tongue), [[wiki/aegean/cretan-hieroglyphic/signs/CH_046|CH_046]] (limb-like outline), [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)).
 
 ## Tiered reading / translation
 
@@ -57,17 +57,17 @@ updated: 2026-12-07T22:45:49Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: X 044-049 \| beta: X 044-005 \| delta: X 042-019-031 |
-| Words | \[044\]-TA\*, \[044\]-ZA, \[018\]-\[046\], A-SA-RE |
-| Gloss | \[044\]-ta\* \| \[044\]-za \| \[018\]-\[046\] \| a-sa-re (100% PROBABLE-8: -re suffixed partner of a-sa; Akk. ašru 'place, sanctuary' / Ug. ảsr) |
-| Notes | Directly pairs both official formulas (X 044-049 and X 044-005) with the 100% PROBABLE-8 suffixed form X 042-019-031 (a-sa-re), obeying the -re back/low-vowel law. |
+| Words | \[044\]-TA\*, \[044\]-Ṯ, \[018\]-\[046\], A-SA-RE |
+| Gloss | \[044\]-ta\* \| \[044\]-ṯ \| \[018\]-\[046\] \| a-sa-re ('place, sanctuary', Akk. ašru) |
+| Notes | Face δ a-sa-re stands with the seal formulas \[044\]-ta\* (α) and \[044\]-ṯ (β) on one prism (CHIC 1996, 281). |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_SA_RE\|A-SA-RE]] | `042-019-031` | Tier 1 (SPECULATIVE) | suffixed form of a-sa (shrine, place, or blessed one) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_ZA\|&#91;044&#93;-ZA]] | `044-005` | Tier 0 (UNASSIGNED) | palatial hard-stone seal and clay-sealing formula |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_SA_RE\|A-SA-RE]] | `042-019-031` | Tier 1 (SPECULATIVE) | place, sanctuary |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | unassigned group of the seals and the Knossos accounts; on the bar CHIC_056 it stands beside each amount at about a tenth of it |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044\|&#91;044&#93;-Ṯ]] | `044-005` | Tier 0 (UNASSIGNED) | unassigned group of the seals and sealings, counted 40\[ on the Knossos bar CHIC_059 |
 
 ## Source
 

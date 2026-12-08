@@ -8,7 +8,7 @@ form: "SA-RO"
 reading: "šarr"
 attestations: ["HT9a", "HT17", "HT19", "HT42+59"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # SA-RO
@@ -40,7 +40,7 @@ HT 9a SA-RO · TE · VIN · heads a wine list, the slot RA-\*164-TI holds on HT 
 
 ## As a name
 
-HT 9a, HT 17, HT 19, HT 42+59. See the lexicon entry.
+HT 9a, HT 17, HT 19, HT 42+59.
 
 ## Cognates
 

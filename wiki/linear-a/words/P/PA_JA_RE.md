@@ -12,7 +12,7 @@ confidence_score: 0.7
 reading: "Payare"
 attestations: ["HT8b", "HT29", "HT88", "ZA10b"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # PA-JA-RE
@@ -85,7 +85,7 @@ di Mino; Gordon 1966a; Ilin-Tomich 2025; DMic II; Davis 2026; Hess 1993
 
 ### Note
 
-Four Linear A attestations behave as a personal name. Linear B pa-ja-ro is a masculine personal name in KN As(2) 1519.6 and is compared with PA-JA-RE by DMic and Davis 2026. Gordon's Egyptian Pꜣy-Rꜥ 'He-of-Re' (Gordon 1966a, 31) is the man's name pꜣ-rꜥ in PNM v6, used from Thutmose III to Amenhotep III and spelled pꜣjj-rꜥ under Hatshepsut (Ilin-Tomich 2025). See the lexicon entry.
+Four Linear A attestations behave as a personal name. Linear B pa-ja-ro is a masculine personal name in KN As(2) 1519.6 and is compared with PA-JA-RE by DMic and Davis 2026. Gordon's Egyptian Pꜣy-Rꜥ 'He-of-Re' (Gordon 1966a, 31) is the man's name pꜣ-rꜥ in PNM v6, used from Thutmose III to Amenhotep III and spelled pꜣjj-rꜥ under Hatshepsut (Ilin-Tomich 2025).
 
 ### Co-occurring lexicon words
 

@@ -8,7 +8,7 @@ form: "DA-RU-*329"
 reading: "Dārum"
 attestations: ["HT7b"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # DA-RU-*329
@@ -40,7 +40,7 @@ HT 7b .2 DA-RU-\*329 2, after \*21F-TU-NE 1, both over an erasure (GORILA I 15);
 
 ## As a name
 
-Second line of HT 7b, after \*21F-TU-NE 1, on a roster of men; \*329 read mo (Montecchi 2024, 173). Amorite dārum 'eternity, eternal' (Gelb 1980, §0.7); DA-RU- recurs in DA-RU-NE-TE (HT 98b). See the lexicon entry. Rival: Arabic Dārim.
+Second line of HT 7b, after \*21F-TU-NE 1, on a roster of men; \*329 read mo (Montecchi 2024, 173). Amorite dārum 'eternity, eternal' (Gelb 1980, §0.7); DA-RU- recurs in DA-RU-NE-TE (HT 98b). Rival: Arabic Dārim.
 
 ## Cognates
 

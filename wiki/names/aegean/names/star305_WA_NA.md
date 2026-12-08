@@ -8,7 +8,7 @@ form: "*305-WA-NA"
 reading: "Dawana"
 attestations: ["ZA6a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # *305-WA-NA
@@ -38,7 +38,7 @@ ZA 6a .1 \*305-WA-NA \*171 19, the first entry of face a, intact and undotted (G
 
 ## As a name
 
-ZA 6a .1 \*305-WA-NA \*171 19, the first entry (GORILA III 157). Linear B da-wa-no, a man's name at Knossos, written da-wa-no \*150 29 on KN Mc 4454.A (DMic I 159); language unknown. See the lexicon entry.
+ZA 6a .1 \*305-WA-NA \*171 19, the first entry (GORILA III 157). Linear B da-wa-no, a man's name at Knossos, written da-wa-no \*150 29 on KN Mc 4454.A (DMic I 159); language unknown.
 
 ## Cognates
 

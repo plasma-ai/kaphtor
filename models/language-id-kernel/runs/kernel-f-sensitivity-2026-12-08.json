@@ -1,0 +1,5367 @@
+{
+  "_meta": {
+    "study": "Hypothetical Tests F' & F'': Post-Registration Ligature Sensitivity & Multi-Domain Model",
+    "date": "2026-12-08",
+    "status": "exploratory_post_registration",
+    "attribution": "di Mino",
+    "frozen_baselines_unchanged": true,
+    "n_perm": 10000,
+    "n_perm_ablation": 2000,
+    "seed": 20261122,
+    "beta": 6.0,
+    "scoring_f2": "unique_acrophone_dedup + exact_partition_normalization (log Z_59 / log Z_3481)",
+    "primary_nulls_f2": "13-series grid (+ZERO), 59-sign CV bijection, domain-assignment shuffle, Uniform-59 substrate",
+    "acrophony_f_sha256": "c01ff2ed5a025b3577ec8cd3722e328c5b8daeb40bfb9c9c600c16154855c4b8",
+    "signature_sha256": "19ced99c5e05a0a93ec943b50d92dc501433b17f3d36dbe27021c730c53ee5c6",
+    "synsets_sha256": "1c3ac7e6d73fe575a3778d76b5c8ce3bd07adf2234b060e25dc6ddac0ee81779"
+  },
+  "part1_frozen_f_prime": {
+    "F_BASE_10": {
+      "tier": "F_BASE_10",
+      "scope": "Signed Test F baseline (n=10; bit-for-bit parity with acrophony_f.py)",
+      "n": 10,
+      "winner": "semitic",
+      "runner_up": "hurrian",
+      "delta_ll": 28.1663,
+      "log10_bf": 12.23,
+      "languages": {
+        "semitic": {
+          "ll": -20.3668,
+          "z_perm": 5.526,
+          "p_perm": 0.0001,
+          "p_domain": 0.0016
+        },
+        "greek": {
+          "ll": -51.5197,
+          "z_perm": -0.089,
+          "p_perm": 0.51035,
+          "p_domain": 0.93501
+        },
+        "anatolian": {
+          "ll": -53.2272,
+          "z_perm": -1.097,
+          "p_perm": 0.89431,
+          "p_domain": 0.84892
+        },
+        "hurrian": {
+          "ll": -48.5331,
+          "z_perm": -0.32,
+          "p_perm": 0.58304,
+          "p_domain": 0.84382
+        }
+      }
+    },
+    "F_NEW_ULTRA_8": {
+      "tier": "F_NEW_ULTRA_8",
+      "scope": "STRICT OOS HELD-OUT: 8 new Zero-LB, Undotted, Non-OLE+E Core-4 only",
+      "n": 8,
+      "winner": "anatolian",
+      "runner_up": "hurrian",
+      "delta_ll": 0.835,
+      "log10_bf": 0.36,
+      "languages": {
+        "semitic": {
+          "ll": -36.3944,
+          "z_perm": 0.675,
+          "p_perm": 0.29507,
+          "p_domain": 0.78182
+        },
+        "greek": {
+          "ll": -36.252,
+          "z_perm": 0.494,
+          "p_perm": 0.33687,
+          "p_domain": 0.35946
+        },
+        "anatolian": {
+          "ll": -31.3483,
+          "z_perm": 1.013,
+          "p_perm": 0.18008,
+          "p_domain": 0.16798
+        },
+        "hurrian": {
+          "ll": -32.1832,
+          "z_perm": 1.004,
+          "p_perm": 0.15518,
+          "p_domain": 0.0245
+        }
+      }
+    },
+    "F_NEW_ONLY_14": {
+      "tier": "F_NEW_ONLY_14",
+      "scope": "STRICT OOS HELD-OUT: all 14 new Tier-1 Core-4 ligatures only",
+      "n": 14,
+      "winner": "anatolian",
+      "runner_up": "hurrian",
+      "delta_ll": 1.4723,
+      "log10_bf": 0.64,
+      "languages": {
+        "semitic": {
+          "ll": -64.5283,
+          "z_perm": 1.157,
+          "p_perm": 0.12389,
+          "p_domain": 0.81302
+        },
+        "greek": {
+          "ll": -55.6517,
+          "z_perm": 1.239,
+          "p_perm": 0.12009,
+          "p_domain": 0.05339
+        },
+        "anatolian": {
+          "ll": -50.067,
+          "z_perm": 2.617,
+          "p_perm": 0.01,
+          "p_domain": 0.0431
+        },
+        "hurrian": {
+          "ll": -51.5393,
+          "z_perm": 2.021,
+          "p_perm": 0.023,
+          "p_domain": 0.0134
+        }
+      }
+    },
+    "F_CORE4_ULTRA_18": {
+      "tier": "F_CORE4_ULTRA_18",
+      "scope": "Base 10 + 8 Ultra-strict new Core-4 (Zero-LB, Undotted, Non-OLE+E)",
+      "n": 18,
+      "winner": "semitic",
+      "runner_up": "hurrian",
+      "delta_ll": 23.9551,
+      "log10_bf": 10.4,
+      "languages": {
+        "semitic": {
+          "ll": -56.7612,
+          "z_perm": 4.744,
+          "p_perm": 0.0001,
+          "p_domain": 0.0013
+        },
+        "greek": {
+          "ll": -87.7717,
+          "z_perm": 0.322,
+          "p_perm": 0.36846,
+          "p_domain": 0.75732
+        },
+        "anatolian": {
+          "ll": -84.5755,
+          "z_perm": 0.034,
+          "p_perm": 0.46955,
+          "p_domain": 0.51355
+        },
+        "hurrian": {
+          "ll": -80.7164,
+          "z_perm": 0.598,
+          "p_perm": 0.27897,
+          "p_domain": 0.68783
+        }
+      }
+    },
+    "F_CORE4_ZERO_LB_20": {
+      "tier": "F_CORE4_ZERO_LB_20",
+      "scope": "Base 10 + 10 Zero-LB Core-4",
+      "n": 20,
+      "winner": "semitic",
+      "runner_up": "hurrian",
+      "delta_ll": 21.916,
+      "log10_bf": 9.52,
+      "languages": {
+        "semitic": {
+          "ll": -65.9708,
+          "z_perm": 4.936,
+          "p_perm": 0.0001,
+          "p_domain": 0.0014
+        },
+        "greek": {
+          "ll": -95.1248,
+          "z_perm": 0.15,
+          "p_perm": 0.42906,
+          "p_domain": 0.66333
+        },
+        "anatolian": {
+          "ll": -93.7345,
+          "z_perm": -0.064,
+          "p_perm": 0.50745,
+          "p_domain": 0.61534
+        },
+        "hurrian": {
+          "ll": -87.8868,
+          "z_perm": 0.952,
+          "p_perm": 0.17508,
+          "p_domain": 0.66583
+        }
+      }
+    },
+    "F_CORE4_ALL_24": {
+      "tier": "F_CORE4_ALL_24",
+      "scope": "Base 10 + all 14 Tier-1 Core-4 single adjuncts",
+      "n": 24,
+      "winner": "semitic",
+      "runner_up": "hurrian",
+      "delta_ll": 15.1773,
+      "log10_bf": 6.59,
+      "languages": {
+        "semitic": {
+          "ll": -84.8951,
+          "z_perm": 4.487,
+          "p_perm": 0.0001,
+          "p_domain": 0.0168
+        },
+        "greek": {
+          "ll": -107.1714,
+          "z_perm": 0.894,
+          "p_perm": 0.18508,
+          "p_domain": 0.31097
+        },
+        "anatolian": {
+          "ll": -103.2942,
+          "z_perm": 1.381,
+          "p_perm": 0.09019,
+          "p_domain": 0.20198
+        },
+        "hurrian": {
+          "ll": -100.0725,
+          "z_perm": 1.531,
+          "p_perm": 0.06529,
+          "p_domain": 0.38766
+        }
+      }
+    },
+    "F_CORE4_COMPOUNDS_26": {
+      "tier": "F_CORE4_COMPOUNDS_26",
+      "scope": "Core-4 All 24 + 2 new unique compound adjuncts (ME, QE on OIL)",
+      "n": 26,
+      "winner": "semitic",
+      "runner_up": "hurrian",
+      "delta_ll": 16.8333,
+      "log10_bf": 7.31,
+      "languages": {
+        "semitic": {
+          "ll": -94.4462,
+          "z_perm": 4.405,
+          "p_perm": 0.0001,
+          "p_domain": 0.0112
+        },
+        "greek": {
+          "ll": -118.3785,
+          "z_perm": 0.671,
+          "p_perm": 0.24768,
+          "p_domain": 0.41626
+        },
+        "anatolian": {
+          "ll": -115.2942,
+          "z_perm": 1.091,
+          "p_perm": 0.14259,
+          "p_domain": 0.30397
+        },
+        "hurrian": {
+          "ll": -111.2796,
+          "z_perm": 1.15,
+          "p_perm": 0.12649,
+          "p_domain": 0.41666
+        }
+      }
+    }
+  },
+  "part2_calibration_gates": {
+    "LB_CAL_BASE_6": {
+      "tier": "LB_CAL_BASE_6",
+      "scope": "Original 6 Linear B ligatures (3 domains)",
+      "n": 6,
+      "n_domains": 3,
+      "winner": "greek",
+      "runner_up": "hurrian",
+      "delta_ll": 9.2974,
+      "log10_bf": 4.04,
+      "ll_unif59": -24.4652,
+      "delta_ll_vs_unif59": 9.1679,
+      "log10_bf_vs_unif59": 3.98,
+      "posterior_6way_1pct_prior": 0.99435,
+      "languages": {
+        "semitic": {
+          "ll": -26.6217,
+          "raw_ll": -23.6347,
+          "z_perm_13": 0.711,
+          "p_perm_13": 0.23838,
+          "z_perm_59": 0.86,
+          "p_perm_59": 0.18408,
+          "z_domain": 0.461,
+          "p_domain": 0.30337
+        },
+        "greek": {
+          "ll": -15.2973,
+          "raw_ll": -12.3496,
+          "z_perm_13": 3.923,
+          "p_perm_13": 0.0005,
+          "z_perm_59": 4.611,
+          "p_perm_59": 0.0001,
+          "z_domain": 2.063,
+          "p_domain": 0.0177
+        },
+        "anatolian": {
+          "ll": -25.6795,
+          "raw_ll": -22.6912,
+          "z_perm_13": 0.795,
+          "p_perm_13": 0.26787,
+          "z_perm_59": 1.324,
+          "p_perm_59": 0.10189,
+          "z_domain": -1.701,
+          "p_domain": 0.9662
+        },
+        "hurrian": {
+          "ll": -24.5947,
+          "raw_ll": -21.8,
+          "z_perm_13": 1.539,
+          "p_perm_13": 0.07479,
+          "z_perm_59": 1.855,
+          "p_perm_59": 0.0409,
+          "z_domain": 0.56,
+          "p_domain": 0.31497
+        },
+        "egyptian": {
+          "ll": -25.2464,
+          "raw_ll": -22.3792,
+          "z_perm_13": 0.887,
+          "p_perm_13": 0.19038,
+          "z_perm_59": 1.583,
+          "p_perm_59": 0.06049,
+          "z_domain": 0.435,
+          "p_domain": 0.34927
+        }
+      }
+    },
+    "LB_CAL_ROCK_SOLID_16": {
+      "tier": "LB_CAL_ROCK_SOLID_16",
+      "scope": "16 rock-solid Greek Linear B ligatures (6 domains)",
+      "n": 16,
+      "n_domains": 6,
+      "winner": "greek",
+      "runner_up": "semitic",
+      "delta_ll": 23.0955,
+      "log10_bf": 10.03,
+      "ll_unif59": -65.2406,
+      "delta_ll_vs_unif59": 25.6449,
+      "log10_bf_vs_unif59": 11.14,
+      "posterior_6way_1pct_prior": 1.0,
+      "languages": {
+        "semitic": {
+          "ll": -62.6912,
+          "raw_ll": -54.6171,
+          "z_perm_13": 2.978,
+          "p_perm_13": 0.0023,
+          "z_perm_59": 3.518,
+          "p_perm_59": 0.0005,
+          "z_domain": 2.309,
+          "p_domain": 0.0093
+        },
+        "greek": {
+          "ll": -39.5957,
+          "raw_ll": -31.6256,
+          "z_perm_13": 6.23,
+          "p_perm_13": 0.0001,
+          "z_perm_59": 7.749,
+          "p_perm_59": 0.0001,
+          "z_domain": 5.181,
+          "p_domain": 0.0001
+        },
+        "anatolian": {
+          "ll": -67.0276,
+          "raw_ll": -59.0032,
+          "z_perm_13": 2.149,
+          "p_perm_13": 0.0158,
+          "z_perm_59": 2.718,
+          "p_perm_59": 0.0043,
+          "z_domain": 0.002,
+          "p_domain": 0.50665
+        },
+        "hurrian": {
+          "ll": -66.769,
+          "raw_ll": -59.6856,
+          "z_perm_13": 2.337,
+          "p_perm_13": 0.0102,
+          "z_perm_59": 2.879,
+          "p_perm_59": 0.0026,
+          "z_domain": 1.649,
+          "p_domain": 0.0473
+        },
+        "egyptian": {
+          "ll": -73.7094,
+          "raw_ll": -66.1526,
+          "z_perm_13": 1.018,
+          "p_perm_13": 0.15828,
+          "z_perm_59": 1.519,
+          "p_perm_59": 0.07249,
+          "z_domain": 0.996,
+          "p_domain": 0.15838
+        }
+      }
+    },
+    "LB_CAL_VERIFIED_18": {
+      "tier": "LB_CAL_VERIFIED_18",
+      "scope": "18 verified Greek Linear B ligatures (6 domains; 16 rock-solid + 2 probable)",
+      "n": 18,
+      "n_domains": 6,
+      "winner": "greek",
+      "runner_up": "semitic",
+      "delta_ll": 22.5887,
+      "log10_bf": 9.81,
+      "ll_unif59": -73.3957,
+      "delta_ll_vs_unif59": 28.7419,
+      "log10_bf_vs_unif59": 12.48,
+      "posterior_6way_1pct_prior": 1.0,
+      "languages": {
+        "semitic": {
+          "ll": -67.2424,
+          "raw_ll": -58.1476,
+          "z_perm_13": 3.219,
+          "p_perm_13": 0.001,
+          "z_perm_59": 4.262,
+          "p_perm_59": 0.0002,
+          "z_domain": 2.714,
+          "p_domain": 0.0024
+        },
+        "greek": {
+          "ll": -44.6537,
+          "raw_ll": -35.7359,
+          "z_perm_13": 6.497,
+          "p_perm_13": 0.0001,
+          "z_perm_59": 8.271,
+          "p_perm_59": 0.0001,
+          "z_domain": 5.555,
+          "p_domain": 0.0001
+        },
+        "anatolian": {
+          "ll": -78.9222,
+          "raw_ll": -69.9071,
+          "z_perm_13": 1.714,
+          "p_perm_13": 0.0439,
+          "z_perm_59": 2.362,
+          "p_perm_59": 0.0116,
+          "z_domain": -0.29,
+          "p_domain": 0.61324
+        },
+        "hurrian": {
+          "ll": -76.9443,
+          "raw_ll": -68.8445,
+          "z_perm_13": 2.41,
+          "p_perm_13": 0.0087,
+          "z_perm_59": 2.737,
+          "p_perm_59": 0.0043,
+          "z_domain": 0.773,
+          "p_domain": 0.22488
+        },
+        "egyptian": {
+          "ll": -81.99,
+          "raw_ll": -73.7317,
+          "z_perm_13": 1.205,
+          "p_perm_13": 0.12239,
+          "z_perm_59": 1.788,
+          "p_perm_59": 0.042,
+          "z_domain": 1.167,
+          "p_domain": 0.11879
+        }
+      }
+    }
+  },
+  "part2_f_double_prime_ladder": {
+    "F2_BASE_10": {
+      "tier": "F2_BASE_10",
+      "scope": "Original 10 Test F ligatures on P0-clean 5-lang Steelman synsets (3 domains)",
+      "n": 10,
+      "n_domains": 3,
+      "winner": "semitic",
+      "runner_up": "hurrian",
+      "delta_ll": 14.6003,
+      "log10_bf": 6.34,
+      "ll_unif59": -40.7754,
+      "delta_ll_vs_unif59": 7.7592,
+      "log10_bf_vs_unif59": 3.37,
+      "posterior_6way_1pct_prior": 0.99161,
+      "languages": {
+        "semitic": {
+          "ll": -33.0162,
+          "raw_ll": -28.102,
+          "z_perm_13": 3.725,
+          "p_perm_13": 0.0004,
+          "z_perm_59": 4.242,
+          "p_perm_59": 0.0001,
+          "z_domain": 2.328,
+          "p_domain": 0.0075
+        },
+        "greek": {
+          "ll": -54.1437,
+          "raw_ll": -49.2921,
+          "z_perm_13": -0.599,
+          "p_perm_13": 0.72133,
+          "z_perm_59": -0.966,
+          "p_perm_59": 0.83122,
+          "z_domain": -0.85,
+          "p_domain": 0.80402
+        },
+        "anatolian": {
+          "ll": -50.4559,
+          "raw_ll": -45.5009,
+          "z_perm_13": -0.314,
+          "p_perm_13": 0.61674,
+          "z_perm_59": -0.269,
+          "p_perm_59": 0.59844,
+          "z_domain": -0.593,
+          "p_domain": 0.69053
+        },
+        "hurrian": {
+          "ll": -47.6165,
+          "raw_ll": -42.6549,
+          "z_perm_13": 0.911,
+          "p_perm_13": 0.19328,
+          "z_perm_59": 0.9,
+          "p_perm_59": 0.18918,
+          "z_domain": 1.223,
+          "p_domain": 0.13599
+        },
+        "egyptian": {
+          "ll": -51.2657,
+          "raw_ll": -46.693,
+          "z_perm_13": -0.253,
+          "p_perm_13": 0.59204,
+          "z_perm_59": -0.249,
+          "p_perm_59": 0.58534,
+          "z_domain": 0.067,
+          "p_domain": 0.38106
+        }
+      }
+    },
+    "F2_OOS_NEW_CORE4_ULTRA_8": {
+      "tier": "F2_OOS_NEW_CORE4_ULTRA_8",
+      "scope": "STRICT OOS HELD-OUT: 8 Zero-LB, Undotted, Non-OLE+E new Core-4 only",
+      "n": 8,
+      "n_domains": 3,
+      "winner": "hurrian",
+      "runner_up": "semitic",
+      "delta_ll": 0.8826,
+      "log10_bf": 0.38,
+      "ll_unif59": -32.6203,
+      "delta_ll_vs_unif59": -3.5739,
+      "log10_bf_vs_unif59": -1.55,
+      "posterior_6way_1pct_prior": 0.00138,
+      "languages": {
+        "semitic": {
+          "ll": -37.0768,
+          "raw_ll": -33.174,
+          "z_perm_13": 0.618,
+          "p_perm_13": 0.27107,
+          "z_perm_59": 1.018,
+          "p_perm_59": 0.16188,
+          "z_domain": 0.453,
+          "p_domain": 0.34447
+        },
+        "greek": {
+          "ll": -40.5711,
+          "raw_ll": -36.6251,
+          "z_perm_13": 0.265,
+          "p_perm_13": 0.40166,
+          "z_perm_59": 0.134,
+          "p_perm_59": 0.43816,
+          "z_domain": 0.121,
+          "p_domain": 0.46525
+        },
+        "anatolian": {
+          "ll": -37.1852,
+          "raw_ll": -33.2722,
+          "z_perm_13": 0.612,
+          "p_perm_13": 0.26507,
+          "z_perm_59": 1.14,
+          "p_perm_59": 0.13289,
+          "z_domain": -0.699,
+          "p_domain": 0.74093
+        },
+        "hurrian": {
+          "ll": -36.1942,
+          "raw_ll": -32.1756,
+          "z_perm_13": 1.427,
+          "p_perm_13": 0.09589,
+          "z_perm_59": 1.5,
+          "p_perm_59": 0.07819,
+          "z_domain": 0.582,
+          "p_domain": 0.28117
+        },
+        "egyptian": {
+          "ll": -43.3823,
+          "raw_ll": -40.099,
+          "z_perm_13": -0.871,
+          "p_perm_13": 0.80442,
+          "z_perm_59": -0.849,
+          "p_perm_59": 0.78732,
+          "z_domain": -1.549,
+          "p_domain": 0.956
+        }
+      }
+    },
+    "F2_OOS_NEW_CORE4_14": {
+      "tier": "F2_OOS_NEW_CORE4_14",
+      "scope": "STRICT OOS HELD-OUT: all 14 new Tier-1 Core-4 ligatures only",
+      "n": 14,
+      "n_domains": 4,
+      "winner": "anatolian",
+      "runner_up": "hurrian",
+      "delta_ll": 0.9041,
+      "log10_bf": 0.39,
+      "ll_unif59": -57.0855,
+      "delta_ll_vs_unif59": -3.8449,
+      "log10_bf_vs_unif59": -1.67,
+      "posterior_6way_1pct_prior": 0.00107,
+      "languages": {
+        "semitic": {
+          "ll": -67.0983,
+          "raw_ll": -60.1886,
+          "z_perm_13": 0.428,
+          "p_perm_13": 0.34007,
+          "z_perm_59": 0.584,
+          "p_perm_59": 0.27457,
+          "z_domain": -0.287,
+          "p_domain": 0.61174
+        },
+        "greek": {
+          "ll": -65.3789,
+          "raw_ll": -58.4676,
+          "z_perm_13": 1.352,
+          "p_perm_13": 0.08939,
+          "z_perm_59": 1.274,
+          "p_perm_59": 0.10649,
+          "z_domain": 0.745,
+          "p_domain": 0.22678
+        },
+        "anatolian": {
+          "ll": -60.9305,
+          "raw_ll": -54.0178,
+          "z_perm_13": 1.5,
+          "p_perm_13": 0.06929,
+          "z_perm_59": 2.15,
+          "p_perm_59": 0.019,
+          "z_domain": 0.152,
+          "p_domain": 0.42736
+        },
+        "hurrian": {
+          "ll": -61.8346,
+          "raw_ll": -55.088,
+          "z_perm_13": 1.894,
+          "p_perm_13": 0.0321,
+          "z_perm_59": 2.123,
+          "p_perm_59": 0.0204,
+          "z_domain": 0.659,
+          "p_domain": 0.26607
+        },
+        "egyptian": {
+          "ll": -75.7963,
+          "raw_ll": -69.5677,
+          "z_perm_13": -1.236,
+          "p_perm_13": 0.88471,
+          "z_perm_59": -1.022,
+          "p_perm_59": 0.84452,
+          "z_domain": -1.685,
+          "p_domain": 0.9528
+        }
+      }
+    },
+    "F2_OOS_NEW_DOMAINS_10": {
+      "tier": "F2_OOS_NEW_DOMAINS_10",
+      "scope": "STRICT OOS HELD-OUT: 10 deduplicated new-domain ligatures only (incl. 2-syl SUS+SI+RE)",
+      "n": 10,
+      "n_domains": 5,
+      "winner": "hurrian",
+      "runner_up": "semitic",
+      "delta_ll": 4.1066,
+      "log10_bf": 1.78,
+      "ll_unif59": -44.8529,
+      "delta_ll_vs_unif59": 1.9408,
+      "log10_bf_vs_unif59": 0.84,
+      "posterior_6way_1pct_prior": 0.22664,
+      "languages": {
+        "semitic": {
+          "ll": -47.0187,
+          "raw_ll": -38.9036,
+          "z_perm_13": 1.726,
+          "p_perm_13": 0.05339,
+          "z_perm_59": 2.079,
+          "p_perm_59": 0.0261,
+          "z_domain": -1.853,
+          "p_domain": 0.9627
+        },
+        "greek": {
+          "ll": -47.5205,
+          "raw_ll": -39.2578,
+          "z_perm_13": 1.761,
+          "p_perm_13": 0.0445,
+          "z_perm_59": 1.676,
+          "p_perm_59": 0.05529,
+          "z_domain": 0.462,
+          "p_domain": 0.33637
+        },
+        "anatolian": {
+          "ll": -49.772,
+          "raw_ll": -41.6243,
+          "z_perm_13": 1.103,
+          "p_perm_13": 0.15278,
+          "z_perm_59": 1.407,
+          "p_perm_59": 0.08669,
+          "z_domain": -0.437,
+          "p_domain": 0.64954
+        },
+        "hurrian": {
+          "ll": -42.9121,
+          "raw_ll": -35.3372,
+          "z_perm_13": 2.523,
+          "p_perm_13": 0.0092,
+          "z_perm_59": 3.061,
+          "p_perm_59": 0.0018,
+          "z_domain": -0.003,
+          "p_domain": 0.48215
+        },
+        "egyptian": {
+          "ll": -49.5825,
+          "raw_ll": -41.9036,
+          "z_perm_13": 0.879,
+          "p_perm_13": 0.17238,
+          "z_perm_59": 1.171,
+          "p_perm_59": 0.12529,
+          "z_domain": 0.804,
+          "p_domain": 0.20218
+        }
+      }
+    },
+    "F2_OOS_NEW_DOMAINS_ZERO_LB_9": {
+      "tier": "F2_OOS_NEW_DOMAINS_ZERO_LB_9",
+      "scope": "STRICT OOS HELD-OUT: 9 deduplicated Zero-LB new-domain ligatures only",
+      "n": 9,
+      "n_domains": 5,
+      "winner": "hurrian",
+      "runner_up": "semitic",
+      "delta_ll": 4.1095,
+      "log10_bf": 1.78,
+      "ll_unif59": -36.6978,
+      "delta_ll_vs_unif59": 1.5737,
+      "log10_bf_vs_unif59": 0.68,
+      "posterior_6way_1pct_prior": 0.17707,
+      "languages": {
+        "semitic": {
+          "ll": -39.2337,
+          "raw_ll": -34.7088,
+          "z_perm_13": 1.646,
+          "p_perm_13": 0.06139,
+          "z_perm_59": 2.007,
+          "p_perm_59": 0.0288,
+          "z_domain": -1.853,
+          "p_domain": 0.9627
+        },
+        "greek": {
+          "ll": -39.8628,
+          "raw_ll": -35.386,
+          "z_perm_13": 1.593,
+          "p_perm_13": 0.06809,
+          "z_perm_59": 1.55,
+          "p_perm_59": 0.07119,
+          "z_domain": 0.462,
+          "p_domain": 0.33637
+        },
+        "anatolian": {
+          "ll": -42.5462,
+          "raw_ll": -38.0016,
+          "z_perm_13": 0.894,
+          "p_perm_13": 0.20258,
+          "z_perm_59": 1.189,
+          "p_perm_59": 0.12819,
+          "z_domain": -0.437,
+          "p_domain": 0.64954
+        },
+        "hurrian": {
+          "ll": -35.1242,
+          "raw_ll": -31.1674,
+          "z_perm_13": 2.467,
+          "p_perm_13": 0.01,
+          "z_perm_59": 3.024,
+          "p_perm_59": 0.0022,
+          "z_domain": -0.003,
+          "p_domain": 0.48215
+        },
+        "egyptian": {
+          "ll": -41.5204,
+          "raw_ll": -37.4416,
+          "z_perm_13": 0.9,
+          "p_perm_13": 0.16758,
+          "z_perm_59": 1.143,
+          "p_perm_59": 0.12789,
+          "z_domain": 0.804,
+          "p_domain": 0.20218
+        }
+      }
+    },
+    "F2_OOS_ALL_NEW_ULTRA_19": {
+      "tier": "F2_OOS_ALL_NEW_ULTRA_19",
+      "scope": "STRICT OOS HELD-OUT: all 19 brand-new Zero-LB Undotted Non-OLE+E ligatures (0/10 Base-10)",
+      "n": 19,
+      "n_domains": 8,
+      "winner": "hurrian",
+      "runner_up": "semitic",
+      "delta_ll": 2.7792,
+      "log10_bf": 1.21,
+      "ll_unif59": -77.4732,
+      "delta_ll_vs_unif59": -6.5278,
+      "log10_bf_vs_unif59": -2.83,
+      "posterior_6way_1pct_prior": 7e-05,
+      "languages": {
+        "semitic": {
+          "ll": -86.7802,
+          "raw_ll": -77.3645,
+          "z_perm_13": 1.467,
+          "p_perm_13": 0.08149,
+          "z_perm_59": 1.91,
+          "p_perm_59": 0.033,
+          "z_domain": -0.032,
+          "p_domain": 0.51755
+        },
+        "greek": {
+          "ll": -89.3044,
+          "raw_ll": -79.9214,
+          "z_perm_13": 1.448,
+          "p_perm_13": 0.07649,
+          "z_perm_59": 1.305,
+          "p_perm_59": 0.09689,
+          "z_domain": 0.828,
+          "p_domain": 0.20428
+        },
+        "anatolian": {
+          "ll": -90.97,
+          "raw_ll": -81.509,
+          "z_perm_13": 0.954,
+          "p_perm_13": 0.17358,
+          "z_perm_59": 1.274,
+          "p_perm_59": 0.10489,
+          "z_domain": -0.174,
+          "p_domain": 0.55694
+        },
+        "hurrian": {
+          "ll": -84.001,
+          "raw_ll": -75.0078,
+          "z_perm_13": 2.365,
+          "p_perm_13": 0.0139,
+          "z_perm_59": 2.595,
+          "p_perm_59": 0.0082,
+          "z_domain": 0.05,
+          "p_domain": 0.47965
+        },
+        "egyptian": {
+          "ll": -95.5698,
+          "raw_ll": -87.2177,
+          "z_perm_13": -0.114,
+          "p_perm_13": 0.53485,
+          "z_perm_59": 0.173,
+          "p_perm_59": 0.42176,
+          "z_domain": -0.297,
+          "p_domain": 0.60814
+        }
+      }
+    },
+    "F2_CORE4_ULTRA_18": {
+      "tier": "F2_CORE4_ULTRA_18",
+      "scope": "Base 10 + 8 Ultra-strict new Core-4 (Zero-LB, Undotted, Non-OLE+E)",
+      "n": 18,
+      "n_domains": 3,
+      "winner": "semitic",
+      "runner_up": "hurrian",
+      "delta_ll": 13.7177,
+      "log10_bf": 5.96,
+      "ll_unif59": -73.3957,
+      "delta_ll_vs_unif59": 3.3027,
+      "log10_bf_vs_unif59": 1.43,
+      "posterior_6way_1pct_prior": 0.57858,
+      "languages": {
+        "semitic": {
+          "ll": -70.093,
+          "raw_ll": -61.276,
+          "z_perm_13": 3.096,
+          "p_perm_13": 0.0017,
+          "z_perm_59": 3.833,
+          "p_perm_59": 0.0003,
+          "z_domain": 2.513,
+          "p_domain": 0.0047
+        },
+        "greek": {
+          "ll": -94.7148,
+          "raw_ll": -85.9172,
+          "z_perm_13": -0.205,
+          "p_perm_13": 0.57664,
+          "z_perm_59": -0.637,
+          "p_perm_59": 0.72943,
+          "z_domain": -0.375,
+          "p_domain": 0.64974
+        },
+        "anatolian": {
+          "ll": -87.6411,
+          "raw_ll": -78.7731,
+          "z_perm_13": 0.304,
+          "p_perm_13": 0.37256,
+          "z_perm_59": 0.62,
+          "p_perm_59": 0.26447,
+          "z_domain": -0.544,
+          "p_domain": 0.70053
+        },
+        "hurrian": {
+          "ll": -83.8107,
+          "raw_ll": -74.8305,
+          "z_perm_13": 1.745,
+          "p_perm_13": 0.0435,
+          "z_perm_59": 1.763,
+          "p_perm_59": 0.044,
+          "z_domain": 1.71,
+          "p_domain": 0.0394
+        },
+        "egyptian": {
+          "ll": -94.648,
+          "raw_ll": -86.7919,
+          "z_perm_13": -0.848,
+          "p_perm_13": 0.79792,
+          "z_perm_59": -0.789,
+          "p_perm_59": 0.78032,
+          "z_domain": -1.016,
+          "p_domain": 0.84742
+        }
+      }
+    },
+    "F2_CORE4_ZERO_LB_20": {
+      "tier": "F2_CORE4_ZERO_LB_20",
+      "scope": "Base 10 + 10 Zero-LB Core-4",
+      "n": 20,
+      "n_domains": 4,
+      "winner": "semitic",
+      "runner_up": "hurrian",
+      "delta_ll": 13.7471,
+      "log10_bf": 5.97,
+      "ll_unif59": -81.5507,
+      "delta_ll_vs_unif59": 1.1643,
+      "log10_bf_vs_unif59": 0.51,
+      "posterior_6way_1pct_prior": 0.13927,
+      "languages": {
+        "semitic": {
+          "ll": -80.3864,
+          "raw_ll": -70.5671,
+          "z_perm_13": 2.986,
+          "p_perm_13": 0.0023,
+          "z_perm_59": 3.566,
+          "p_perm_59": 0.0007,
+          "z_domain": 2.232,
+          "p_domain": 0.0136
+        },
+        "greek": {
+          "ll": -103.5554,
+          "raw_ll": -93.7694,
+          "z_perm_13": 0.054,
+          "p_perm_13": 0.47785,
+          "z_perm_59": -0.377,
+          "p_perm_59": 0.63734,
+          "z_domain": -0.55,
+          "p_domain": 0.70573
+        },
+        "anatolian": {
+          "ll": -96.9232,
+          "raw_ll": -87.0553,
+          "z_perm_13": 0.603,
+          "p_perm_13": 0.26977,
+          "z_perm_59": 0.708,
+          "p_perm_59": 0.23778,
+          "z_domain": -0.695,
+          "p_domain": 0.75162
+        },
+        "hurrian": {
+          "ll": -94.1336,
+          "raw_ll": -84.244,
+          "z_perm_13": 1.779,
+          "p_perm_13": 0.0415,
+          "z_perm_59": 1.645,
+          "p_perm_59": 0.05539,
+          "z_domain": 0.839,
+          "p_domain": 0.20758
+        },
+        "egyptian": {
+          "ll": -103.0056,
+          "raw_ll": -94.1678,
+          "z_perm_13": -0.558,
+          "p_perm_13": 0.70553,
+          "z_perm_59": -0.41,
+          "p_perm_59": 0.65373,
+          "z_domain": -1.042,
+          "p_domain": 0.84932
+        }
+      }
+    },
+    "F2_CORE4_COMPOUNDS_26": {
+      "tier": "F2_CORE4_COMPOUNDS_26",
+      "scope": "Core-4 All 24 + 2 new unique compound adjuncts (ME, QE on OIL)",
+      "n": 26,
+      "n_domains": 4,
+      "winner": "semitic",
+      "runner_up": "hurrian",
+      "delta_ll": 11.5496,
+      "log10_bf": 5.02,
+      "ll_unif59": -106.016,
+      "delta_ll_vs_unif59": -4.5682,
+      "log10_bf_vs_unif59": -1.98,
+      "posterior_6way_1pct_prior": 0.00052,
+      "languages": {
+        "semitic": {
+          "ll": -110.5842,
+          "raw_ll": -97.7723,
+          "z_perm_13": 2.465,
+          "p_perm_13": 0.0097,
+          "z_perm_59": 2.946,
+          "p_perm_59": 0.0026,
+          "z_domain": 1.734,
+          "p_domain": 0.0417
+        },
+        "greek": {
+          "ll": -128.3931,
+          "raw_ll": -115.67,
+          "z_perm_13": 1.015,
+          "p_perm_13": 0.15938,
+          "z_perm_59": 0.516,
+          "p_perm_59": 0.30247,
+          "z_domain": -0.247,
+          "p_domain": 0.58934
+        },
+        "anatolian": {
+          "ll": -122.6249,
+          "raw_ll": -109.7539,
+          "z_perm_13": 1.083,
+          "p_perm_13": 0.14409,
+          "z_perm_59": 1.223,
+          "p_perm_59": 0.11289,
+          "z_domain": -0.371,
+          "p_domain": 0.63944
+        },
+        "hurrian": {
+          "ll": -122.1337,
+          "raw_ll": -109.4077,
+          "z_perm_13": 1.826,
+          "p_perm_13": 0.0346,
+          "z_perm_59": 1.744,
+          "p_perm_59": 0.0446,
+          "z_domain": 1.199,
+          "p_domain": 0.11269
+        },
+        "egyptian": {
+          "ll": -137.7291,
+          "raw_ll": -125.9378,
+          "z_perm_13": -1.37,
+          "p_perm_13": 0.91271,
+          "z_perm_59": -1.018,
+          "p_perm_59": 0.84212,
+          "z_domain": -1.33,
+          "p_domain": 0.91101
+        }
+      }
+    },
+    "F2_ALL_ULTRA_29": {
+      "tier": "F2_ALL_ULTRA_29",
+      "scope": "PRIMARY CLEAN TIER: 29 Zero-LB, Undotted, Non-OLE+E, (A,VESSEL)-dedup across 8 domains",
+      "n": 29,
+      "n_domains": 8,
+      "winner": "semitic",
+      "runner_up": "hurrian",
+      "delta_ll": 11.8212,
+      "log10_bf": 5.13,
+      "ll_unif59": -118.2486,
+      "delta_ll_vs_unif59": -1.5478,
+      "log10_bf_vs_unif59": -0.67,
+      "posterior_6way_1pct_prior": 0.01063,
+      "languages": {
+        "semitic": {
+          "ll": -119.7964,
+          "raw_ll": -105.4665,
+          "z_perm_13": 3.082,
+          "p_perm_13": 0.003,
+          "z_perm_59": 3.99,
+          "p_perm_59": 0.0002,
+          "z_domain": 2.092,
+          "p_domain": 0.0187
+        },
+        "greek": {
+          "ll": -143.4481,
+          "raw_ll": -129.2135,
+          "z_perm_13": 0.999,
+          "p_perm_13": 0.16708,
+          "z_perm_59": 0.543,
+          "p_perm_59": 0.28307,
+          "z_domain": 0.137,
+          "p_domain": 0.44146
+        },
+        "anatolian": {
+          "ll": -141.4259,
+          "raw_ll": -127.0099,
+          "z_perm_13": 0.727,
+          "p_perm_13": 0.23718,
+          "z_perm_59": 0.926,
+          "p_perm_59": 0.17878,
+          "z_domain": -0.555,
+          "p_domain": 0.70883
+        },
+        "hurrian": {
+          "ll": -131.6175,
+          "raw_ll": -117.6627,
+          "z_perm_13": 2.536,
+          "p_perm_13": 0.0073,
+          "z_perm_59": 2.691,
+          "p_perm_59": 0.0056,
+          "z_domain": 0.948,
+          "p_domain": 0.16628
+        },
+        "egyptian": {
+          "ll": -146.8355,
+          "raw_ll": -133.9107,
+          "z_perm_13": -0.232,
+          "p_perm_13": 0.59084,
+          "z_perm_59": -0.004,
+          "p_perm_59": 0.49845,
+          "z_domain": -0.235,
+          "p_domain": 0.59304
+        }
+      },
+      "per_item": [
+        {
+          "token": "GRA+KU",
+          "domain": "GRAIN",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.0,
+            "best_word": "kunīšu",
+            "ll": -2.3078
+          },
+          "greek": {
+            "best_d": 0.35,
+            "best_word": "kritha",
+            "ll": -4.5121
+          },
+          "anatolian": {
+            "best_d": 0.35,
+            "best_word": "kant",
+            "ll": -4.6339
+          },
+          "hurrian": {
+            "best_d": 0.0,
+            "best_word": "kušupha",
+            "ll": -2.2866
+          },
+          "egyptian": {
+            "best_d": 0.35,
+            "best_word": "qꜣw",
+            "ll": -4.5951
+          },
+          "sem_vs_best_rival_dll": -0.0213,
+          "best_rival": "hurrian"
+        },
+        {
+          "token": "GRA+PA",
+          "domain": "GRAIN",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.0,
+            "best_word": "parīsu",
+            "ll": -2.416
+          },
+          "greek": {
+            "best_d": 0.35,
+            "best_word": "pemo",
+            "ll": -3.9042
+          },
+          "anatolian": {
+            "best_d": 0.0,
+            "best_word": "parḫuena",
+            "ll": -2.6468
+          },
+          "hurrian": {
+            "best_d": 0.0,
+            "best_word": "parneški",
+            "ll": -2.3841
+          },
+          "egyptian": {
+            "best_d": 0.35,
+            "best_word": "bdt",
+            "ll": -4.0001
+          },
+          "sem_vs_best_rival_dll": -0.0319,
+          "best_rival": "hurrian"
+        },
+        {
+          "token": "GRA+QE",
+          "domain": "GRAIN",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.85,
+            "best_word": "qemāḥu",
+            "ll": -6.0026
+          },
+          "greek": {
+            "best_d": 0.85,
+            "best_word": "pemo",
+            "ll": -6.0542
+          },
+          "anatolian": {
+            "best_d": 0.85,
+            "best_word": "memal",
+            "ll": -6.0904
+          },
+          "hurrian": {
+            "best_d": 1.0,
+            "best_word": "kade",
+            "ll": -6.4671
+          },
+          "egyptian": {
+            "best_d": 0.85,
+            "best_word": "nḏ",
+            "ll": -6.0455
+          },
+          "sem_vs_best_rival_dll": 0.0429,
+          "best_rival": "egyptian"
+        },
+        {
+          "token": "OLE+KI",
+          "domain": "OIL",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.0,
+            "best_word": "kīnu",
+            "ll": -2.7639
+          },
+          "greek": {
+            "best_d": 0.35,
+            "best_word": "kuparo",
+            "ll": -4.7153
+          },
+          "anatolian": {
+            "best_d": 0.35,
+            "best_word": "kumma",
+            "ll": -4.7122
+          },
+          "hurrian": {
+            "best_d": 0.35,
+            "best_word": "ḥāšari",
+            "ll": -4.5054
+          },
+          "egyptian": {
+            "best_d": 0.35,
+            "best_word": "ḫry",
+            "ll": -4.6421
+          },
+          "sem_vs_best_rival_dll": 1.7415,
+          "best_rival": "hurrian"
+        },
+        {
+          "token": "OLE+MI",
+          "domain": "OIL",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.0,
+            "best_word": "mišḥā",
+            "ll": -2.654
+          },
+          "greek": {
+            "best_d": 0.35,
+            "best_word": "meli",
+            "ll": -4.7153
+          },
+          "anatolian": {
+            "best_d": 0.35,
+            "best_word": "mallit",
+            "ll": -4.7122
+          },
+          "hurrian": {
+            "best_d": 0.85,
+            "best_word": "niri",
+            "ll": -6.1978
+          },
+          "egyptian": {
+            "best_d": 0.35,
+            "best_word": "mrḥt",
+            "ll": -4.6421
+          },
+          "sem_vs_best_rival_dll": 1.9881,
+          "best_rival": "egyptian"
+        },
+        {
+          "token": "OLE+DI",
+          "domain": "OIL",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.0,
+            "best_word": "dišpu",
+            "ll": -2.7639
+          },
+          "greek": {
+            "best_d": 1.0,
+            "best_word": "pakowen",
+            "ll": -6.4801
+          },
+          "anatolian": {
+            "best_d": 0.35,
+            "best_word": "dāin",
+            "ll": -4.7122
+          },
+          "hurrian": {
+            "best_d": 0.85,
+            "best_word": "niri",
+            "ll": -6.1978
+          },
+          "egyptian": {
+            "best_d": 1.0,
+            "best_word": "mrḥt",
+            "ll": -6.495
+          },
+          "sem_vs_best_rival_dll": 1.9483,
+          "best_rival": "anatolian"
+        },
+        {
+          "token": "OLE+TA",
+          "domain": "OIL",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.0,
+            "best_word": "ṭābu",
+            "ll": -2.7639
+          },
+          "greek": {
+            "best_d": 0.35,
+            "best_word": "tuwea",
+            "ll": -4.6665
+          },
+          "anatolian": {
+            "best_d": 0.85,
+            "best_word": "šākan",
+            "ll": -5.7977
+          },
+          "hurrian": {
+            "best_d": 0.0,
+            "best_word": "tagi",
+            "ll": -2.5605
+          },
+          "egyptian": {
+            "best_d": 0.85,
+            "best_word": "mrḥt",
+            "ll": -5.8154
+          },
+          "sem_vs_best_rival_dll": -0.2034,
+          "best_rival": "hurrian"
+        },
+        {
+          "token": "OLE+NE",
+          "domain": "OIL",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.0,
+            "best_word": "neseku",
+            "ll": -2.7745
+          },
+          "greek": {
+            "best_d": 0.85,
+            "best_word": "wearepe",
+            "ll": -6.1169
+          },
+          "anatolian": {
+            "best_d": 1.0,
+            "best_word": "šākan",
+            "ll": -6.5017
+          },
+          "hurrian": {
+            "best_d": 0.35,
+            "best_word": "niri",
+            "ll": -4.5303
+          },
+          "egyptian": {
+            "best_d": 0.0,
+            "best_word": "nḥḥ",
+            "ll": -2.555
+          },
+          "sem_vs_best_rival_dll": -0.2195,
+          "best_rival": "egyptian"
+        },
+        {
+          "token": "OLE+RI",
+          "domain": "OIL",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.0,
+            "best_word": "riqqu",
+            "ll": -2.7639
+          },
+          "greek": {
+            "best_d": 1.0,
+            "best_word": "pakowen",
+            "ll": -6.4801
+          },
+          "anatolian": {
+            "best_d": 0.35,
+            "best_word": "lazzi",
+            "ll": -4.7122
+          },
+          "hurrian": {
+            "best_d": 0.85,
+            "best_word": "niri",
+            "ll": -6.1978
+          },
+          "egyptian": {
+            "best_d": 1.0,
+            "best_word": "mrḥt",
+            "ll": -6.495
+          },
+          "sem_vs_best_rival_dll": 1.9483,
+          "best_rival": "anatolian"
+        },
+        {
+          "token": "VIN+RA",
+          "domain": "WINE",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.85,
+            "best_word": "yaynu",
+            "ll": -5.8057
+          },
+          "greek": {
+            "best_d": 1.0,
+            "best_word": "woinos",
+            "ll": -6.499
+          },
+          "anatolian": {
+            "best_d": 0.85,
+            "best_word": "maddu",
+            "ll": -5.9366
+          },
+          "hurrian": {
+            "best_d": 0.85,
+            "best_word": "ḥaluli",
+            "ll": -6.289
+          },
+          "egyptian": {
+            "best_d": 0.85,
+            "best_word": "nḏm",
+            "ll": -5.9805
+          },
+          "sem_vs_best_rival_dll": 0.1308,
+          "best_rival": "anatolian"
+        },
+        {
+          "token": "GRA+DA",
+          "domain": "GRAIN",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.0,
+            "best_word": "daganu",
+            "ll": -2.416
+          },
+          "greek": {
+            "best_d": 0.85,
+            "best_word": "aleuron",
+            "ll": -6.3231
+          },
+          "anatolian": {
+            "best_d": 0.85,
+            "best_word": "ḫalki",
+            "ll": -5.8072
+          },
+          "hurrian": {
+            "best_d": 0.85,
+            "best_word": "kade",
+            "ll": -5.7529
+          },
+          "egyptian": {
+            "best_d": 0.85,
+            "best_word": "jt",
+            "ll": -6.0455
+          },
+          "sem_vs_best_rival_dll": 3.3369,
+          "best_rival": "hurrian"
+        },
+        {
+          "token": "OLE+TU",
+          "domain": "OIL",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.35,
+            "best_word": "ṭābu",
+            "ll": -4.7045
+          },
+          "greek": {
+            "best_d": 0.0,
+            "best_word": "tuwea",
+            "ll": -2.7571
+          },
+          "anatolian": {
+            "best_d": 0.85,
+            "best_word": "šuppi",
+            "ll": -6.2455
+          },
+          "hurrian": {
+            "best_d": 0.35,
+            "best_word": "tagi",
+            "ll": -4.5303
+          },
+          "egyptian": {
+            "best_d": 1.0,
+            "best_word": "mrḥt",
+            "ll": -6.495
+          },
+          "sem_vs_best_rival_dll": -1.9474,
+          "best_rival": "greek"
+        },
+        {
+          "token": "OLE+U",
+          "domain": "OIL",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.85,
+            "best_word": "murru",
+            "ll": -6.3577
+          },
+          "greek": {
+            "best_d": 0.35,
+            "best_word": "aropa",
+            "ll": -4.0847
+          },
+          "anatolian": {
+            "best_d": 0.35,
+            "best_word": "ḫalāli",
+            "ll": -4.6881
+          },
+          "hurrian": {
+            "best_d": 0.35,
+            "best_word": "aḫri",
+            "ll": -3.9224
+          },
+          "egyptian": {
+            "best_d": 1.0,
+            "best_word": "mrḥt",
+            "ll": -6.495
+          },
+          "sem_vs_best_rival_dll": -2.4353,
+          "best_rival": "hurrian"
+        },
+        {
+          "token": "VIN+KA",
+          "domain": "WINE",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.0,
+            "best_word": "karānu",
+            "ll": -2.2541
+          },
+          "greek": {
+            "best_d": 1.0,
+            "best_word": "woinos",
+            "ll": -6.499
+          },
+          "anatolian": {
+            "best_d": 0.85,
+            "best_word": "maddu",
+            "ll": -5.9366
+          },
+          "hurrian": {
+            "best_d": 0.0,
+            "best_word": "ḥaluli",
+            "ll": -2.2862
+          },
+          "egyptian": {
+            "best_d": 0.85,
+            "best_word": "nḏm",
+            "ll": -5.9805
+          },
+          "sem_vs_best_rival_dll": 0.0321,
+          "best_rival": "hurrian"
+        },
+        {
+          "token": "VIN+SA",
+          "domain": "WINE",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.85,
+            "best_word": "yaynu",
+            "ll": -5.8057
+          },
+          "greek": {
+            "best_d": 1.0,
+            "best_word": "woinos",
+            "ll": -6.499
+          },
+          "anatolian": {
+            "best_d": 0.85,
+            "best_word": "maddu",
+            "ll": -5.9366
+          },
+          "hurrian": {
+            "best_d": 0.35,
+            "best_word": "šuḫi",
+            "ll": -3.6516
+          },
+          "egyptian": {
+            "best_d": 0.35,
+            "best_word": "šdḥ",
+            "ll": -4.12
+          },
+          "sem_vs_best_rival_dll": -2.1542,
+          "best_rival": "hurrian"
+        },
+        {
+          "token": "VIN+TE",
+          "domain": "WINE",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.35,
+            "best_word": "tīrōšu",
+            "ll": -3.6442
+          },
+          "greek": {
+            "best_d": 0.85,
+            "best_word": "methu",
+            "ll": -5.8194
+          },
+          "anatolian": {
+            "best_d": 0.35,
+            "best_word": "tawal",
+            "ll": -4.2799
+          },
+          "hurrian": {
+            "best_d": 0.35,
+            "best_word": "tuli",
+            "ll": -3.6516
+          },
+          "egyptian": {
+            "best_d": 0.85,
+            "best_word": "šdḥ",
+            "ll": -5.9805
+          },
+          "sem_vs_best_rival_dll": 0.0073,
+          "best_rival": "hurrian"
+        },
+        {
+          "token": "VIN+WA",
+          "domain": "WINE",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.85,
+            "best_word": "yaynu",
+            "ll": -5.8057
+          },
+          "greek": {
+            "best_d": 0.35,
+            "best_word": "woinos",
+            "ll": -4.2944
+          },
+          "anatolian": {
+            "best_d": 0.0,
+            "best_word": "walḫi",
+            "ll": -2.1456
+          },
+          "hurrian": {
+            "best_d": 0.85,
+            "best_word": "ḥaluli",
+            "ll": -6.289
+          },
+          "egyptian": {
+            "best_d": 0.35,
+            "best_word": "wnšt",
+            "ll": -4.12
+          },
+          "sem_vs_best_rival_dll": -3.6601,
+          "best_rival": "anatolian"
+        },
+        {
+          "token": "VINb+WI",
+          "domain": "WINE",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.85,
+            "best_word": "tīrōšu",
+            "ll": -6.0889
+          },
+          "greek": {
+            "best_d": 0.35,
+            "best_word": "woinos",
+            "ll": -4.2944
+          },
+          "anatolian": {
+            "best_d": 0.0,
+            "best_word": "wiyana",
+            "ll": -2.1456
+          },
+          "hurrian": {
+            "best_d": 0.85,
+            "best_word": "niri",
+            "ll": -6.1103
+          },
+          "egyptian": {
+            "best_d": 0.35,
+            "best_word": "wnšt",
+            "ll": -4.1458
+          },
+          "sem_vs_best_rival_dll": -3.9432,
+          "best_rival": "anatolian"
+        },
+        {
+          "token": "OLE+KI+ME[ME]",
+          "domain": "OIL",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.35,
+            "best_word": "mišḥā",
+            "ll": -4.1119
+          },
+          "greek": {
+            "best_d": 0.0,
+            "best_word": "meli",
+            "ll": -2.7536
+          },
+          "anatolian": {
+            "best_d": 0.35,
+            "best_word": "mallit",
+            "ll": -4.7369
+          },
+          "hurrian": {
+            "best_d": 0.85,
+            "best_word": "šeḫali",
+            "ll": -6.3413
+          },
+          "egyptian": {
+            "best_d": 0.35,
+            "best_word": "mrḥt",
+            "ll": -4.5686
+          },
+          "sem_vs_best_rival_dll": -1.3584,
+          "best_rival": "greek"
+        },
+        {
+          "token": "OLE+QE+DI[QE]",
+          "domain": "OIL",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.85,
+            "best_word": "neseku",
+            "ll": -6.3577
+          },
+          "greek": {
+            "best_d": 0.85,
+            "best_word": "wearepe",
+            "ll": -6.1169
+          },
+          "anatolian": {
+            "best_d": 1.0,
+            "best_word": "šākan",
+            "ll": -6.5017
+          },
+          "hurrian": {
+            "best_d": 0.85,
+            "best_word": "šeḫali",
+            "ll": -6.3413
+          },
+          "egyptian": {
+            "best_d": 0.85,
+            "best_word": "nḥḥ",
+            "ll": -6.0985
+          },
+          "sem_vs_best_rival_dll": -0.2592,
+          "best_rival": "egyptian"
+        },
+        {
+          "token": "*404/*407+A",
+          "domain": "VESSEL",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.0,
+            "best_word": "ʾagānu",
+            "ll": -2.1009
+          },
+          "greek": {
+            "best_d": 0.0,
+            "best_word": "apiporewe",
+            "ll": -2.3554
+          },
+          "anatolian": {
+            "best_d": 0.35,
+            "best_word": "ḫuppar",
+            "ll": -3.6247
+          },
+          "hurrian": {
+            "best_d": 0.0,
+            "best_word": "aganni",
+            "ll": -2.1594
+          },
+          "egyptian": {
+            "best_d": 0.35,
+            "best_word": "ḥzt",
+            "ll": -3.7412
+          },
+          "sem_vs_best_rival_dll": 0.0584,
+          "best_rival": "hurrian"
+        },
+        {
+          "token": "*406VAS+KE",
+          "domain": "VESSEL",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.35,
+            "best_word": "kāsu",
+            "ll": -3.4949
+          },
+          "greek": {
+            "best_d": 0.35,
+            "best_word": "kararewe",
+            "ll": -4.5548
+          },
+          "anatolian": {
+            "best_d": 0.35,
+            "best_word": "kukupalla",
+            "ll": -4.3028
+          },
+          "hurrian": {
+            "best_d": 0.35,
+            "best_word": "kazi",
+            "ll": -3.5495
+          },
+          "egyptian": {
+            "best_d": 0.0,
+            "best_word": "krr",
+            "ll": -2.4032
+          },
+          "sem_vs_best_rival_dll": -1.0917,
+          "best_rival": "egyptian"
+        },
+        {
+          "token": "*413+SU",
+          "domain": "VESSEL",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.35,
+            "best_word": "sappu",
+            "ll": -4.1131
+          },
+          "greek": {
+            "best_d": 0.85,
+            "best_word": "udoro",
+            "ll": -6.3402
+          },
+          "anatolian": {
+            "best_d": 0.85,
+            "best_word": "ḫuppar",
+            "ll": -6.111
+          },
+          "hurrian": {
+            "best_d": 0.35,
+            "best_word": "šapli",
+            "ll": -4.1594
+          },
+          "egyptian": {
+            "best_d": 1.0,
+            "best_word": "ḥzt",
+            "ll": -6.4791
+          },
+          "sem_vs_best_rival_dll": 0.0464,
+          "best_rival": "hurrian"
+        },
+        {
+          "token": "TI+*412VAS",
+          "domain": "VESSEL",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.85,
+            "best_word": "diqāru",
+            "ll": -6.2523
+          },
+          "greek": {
+            "best_d": 0.0,
+            "best_word": "tripos",
+            "ll": -2.5594
+          },
+          "anatolian": {
+            "best_d": 0.35,
+            "best_word": "tapišana",
+            "ll": -4.2763
+          },
+          "hurrian": {
+            "best_d": 0.85,
+            "best_word": "zizzuḫi",
+            "ll": -6.1728
+          },
+          "egyptian": {
+            "best_d": 0.85,
+            "best_word": "ḥnw",
+            "ll": -6.2897
+          },
+          "sem_vs_best_rival_dll": -3.6929,
+          "best_rival": "greek"
+        },
+        {
+          "token": "*OLIV+TU",
+          "domain": "OLIVE",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 1.0,
+            "best_word": "zaytu",
+            "ll": -6.4518
+          },
+          "greek": {
+            "best_d": 0.85,
+            "best_word": "phutalia",
+            "ll": -6.2532
+          },
+          "anatolian": {
+            "best_d": 0.85,
+            "best_word": "muri",
+            "ll": -6.2523
+          },
+          "hurrian": {
+            "best_d": 0.35,
+            "best_word": "timeri",
+            "ll": -4.1577
+          },
+          "egyptian": {
+            "best_d": 0.35,
+            "best_word": "ḏt",
+            "ll": -4.2392
+          },
+          "sem_vs_best_rival_dll": -2.2941,
+          "best_rival": "hurrian"
+        },
+        {
+          "token": "CAPm+KU",
+          "domain": "LIVESTOCK",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.35,
+            "best_word": "kabru",
+            "ll": -4.3057
+          },
+          "greek": {
+            "best_d": 0.35,
+            "best_word": "kapros",
+            "ll": -4.5208
+          },
+          "anatolian": {
+            "best_d": 0.85,
+            "best_word": "šuppal",
+            "ll": -6.0989
+          },
+          "hurrian": {
+            "best_d": 0.0,
+            "best_word": "ḫubidi",
+            "ll": -2.1724
+          },
+          "egyptian": {
+            "best_d": 0.35,
+            "best_word": "kꜣ",
+            "ll": -4.2561
+          },
+          "sem_vs_best_rival_dll": -2.1333,
+          "best_rival": "hurrian"
+        },
+        {
+          "token": "HIDE+SA[B/L]",
+          "domain": "HIDE",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.85,
+            "best_word": "mašku",
+            "ll": -5.9609
+          },
+          "greek": {
+            "best_d": 0.85,
+            "best_word": "aiza",
+            "ll": -6.2783
+          },
+          "anatolian": {
+            "best_d": 0.0,
+            "best_word": "šāla",
+            "ll": -2.2805
+          },
+          "hurrian": {
+            "best_d": 0.35,
+            "best_word": "šerḫi",
+            "ll": -4.0868
+          },
+          "egyptian": {
+            "best_d": 0.35,
+            "best_word": "šdw",
+            "ll": -4.0856
+          },
+          "sem_vs_best_rival_dll": -3.6804,
+          "best_rival": "anatolian"
+        },
+        {
+          "token": "QI+SI",
+          "domain": "LIVESTOCK",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.35,
+            "best_word": "ṣaʾnu",
+            "ll": -4.2792
+          },
+          "greek": {
+            "best_d": 0.0,
+            "best_word": "sihalos",
+            "ll": -2.5361
+          },
+          "anatolian": {
+            "best_d": 0.35,
+            "best_word": "šuppal",
+            "ll": -3.6402
+          },
+          "hurrian": {
+            "best_d": 0.35,
+            "best_word": "šešwe",
+            "ll": -4.3035
+          },
+          "egyptian": {
+            "best_d": 0.35,
+            "best_word": "šꜣj",
+            "ll": -4.2821
+          },
+          "sem_vs_best_rival_dll": -1.7431,
+          "best_rival": "greek"
+        },
+        {
+          "token": "VIR+KA",
+          "domain": "PERSONNEL",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.0,
+            "best_word": "kāhinu",
+            "ll": -2.2749
+          },
+          "greek": {
+            "best_d": 0.35,
+            "best_word": "korete",
+            "ll": -4.4645
+          },
+          "anatolian": {
+            "best_d": 0.85,
+            "best_word": "antuḫša",
+            "ll": -5.9595
+          },
+          "hurrian": {
+            "best_d": 0.35,
+            "best_word": "ḫuradi",
+            "ll": -4.3626
+          },
+          "egyptian": {
+            "best_d": 0.85,
+            "best_word": "bꜣk",
+            "ll": -5.7443
+          },
+          "sem_vs_best_rival_dll": 2.0877,
+          "best_rival": "hurrian"
+        }
+      ]
+    },
+    "F2_ALL_NO_FRAC_RIVAL_27": {
+      "tier": "F2_ALL_NO_FRAC_RIVAL_27",
+      "scope": "Ultra-29 minus Salgarella (2020) fraction rivals VIN+SA & HIDE+SA (n=27)",
+      "n": 27,
+      "n_domains": 7,
+      "winner": "semitic",
+      "runner_up": "hurrian",
+      "delta_ll": 15.8494,
+      "log10_bf": 6.88,
+      "ll_unif59": -110.0935,
+      "delta_ll_vs_unif59": 2.0638,
+      "log10_bf_vs_unif59": 0.9,
+      "posterior_6way_1pct_prior": 0.28457,
+      "languages": {
+        "semitic": {
+          "ll": -108.0297,
+          "raw_ll": -94.6941,
+          "z_perm_13": 3.682,
+          "p_perm_13": 0.0006,
+          "z_perm_59": 4.404,
+          "p_perm_59": 0.0001,
+          "z_domain": 2.985,
+          "p_domain": 0.0013
+        },
+        "greek": {
+          "ll": -130.6708,
+          "raw_ll": -117.4313,
+          "z_perm_13": 1.312,
+          "p_perm_13": 0.09969,
+          "z_perm_59": 0.929,
+          "p_perm_59": 0.17138,
+          "z_domain": 0.191,
+          "p_domain": 0.41926
+        },
+        "anatolian": {
+          "ll": -133.2088,
+          "raw_ll": -119.7856,
+          "z_perm_13": 0.545,
+          "p_perm_13": 0.29487,
+          "z_perm_59": 0.615,
+          "p_perm_59": 0.26207,
+          "z_domain": -0.528,
+          "p_domain": 0.69833
+        },
+        "hurrian": {
+          "ll": -123.8791,
+          "raw_ll": -110.9395,
+          "z_perm_13": 2.278,
+          "p_perm_13": 0.0147,
+          "z_perm_59": 2.341,
+          "p_perm_59": 0.0126,
+          "z_domain": 0.965,
+          "p_domain": 0.16998
+        },
+        "egyptian": {
+          "ll": -138.6299,
+          "raw_ll": -126.563,
+          "z_perm_13": -0.535,
+          "p_perm_13": 0.70473,
+          "z_perm_59": -0.317,
+          "p_perm_59": 0.61824,
+          "z_domain": -0.191,
+          "p_domain": 0.57144
+        }
+      }
+    },
+    "F2_ALL_STRICT_VESSEL_28": {
+      "tier": "F2_ALL_STRICT_VESSEL_28",
+      "scope": "Ultra-29 minus contents-ambiguous TI+*412VAS (n=28)",
+      "n": 28,
+      "n_domains": 8,
+      "winner": "semitic",
+      "runner_up": "hurrian",
+      "delta_ll": 11.9007,
+      "log10_bf": 5.17,
+      "ll_unif59": -114.171,
+      "delta_ll_vs_unif59": 0.627,
+      "log10_bf_vs_unif59": 0.27,
+      "posterior_6way_1pct_prior": 0.08638,
+      "languages": {
+        "semitic": {
+          "ll": -113.544,
+          "raw_ll": -99.7226,
+          "z_perm_13": 3.189,
+          "p_perm_13": 0.0021,
+          "z_perm_59": 4.196,
+          "p_perm_59": 0.0001,
+          "z_domain": 2.462,
+          "p_domain": 0.0068
+        },
+        "greek": {
+          "ll": -140.8887,
+          "raw_ll": -127.1619,
+          "z_perm_13": 0.703,
+          "p_perm_13": 0.24608,
+          "z_perm_59": 0.165,
+          "p_perm_59": 0.43286,
+          "z_domain": -0.265,
+          "p_domain": 0.60204
+        },
+        "anatolian": {
+          "ll": -137.1496,
+          "raw_ll": -123.241,
+          "z_perm_13": 0.588,
+          "p_perm_13": 0.27547,
+          "z_perm_59": 0.802,
+          "p_perm_59": 0.20888,
+          "z_domain": -0.758,
+          "p_domain": 0.76992
+        },
+        "hurrian": {
+          "ll": -125.4447,
+          "raw_ll": -111.8804,
+          "z_perm_13": 2.688,
+          "p_perm_13": 0.0056,
+          "z_perm_59": 2.855,
+          "p_perm_59": 0.0043,
+          "z_domain": 1.327,
+          "p_domain": 0.09189
+        },
+        "egyptian": {
+          "ll": -140.5458,
+          "raw_ll": -128.1001,
+          "z_perm_13": -0.069,
+          "p_perm_13": 0.52505,
+          "z_perm_59": 0.176,
+          "p_perm_59": 0.42796,
+          "z_domain": -0.248,
+          "p_domain": 0.59754
+        }
+      }
+    },
+    "F2_ALL_ZERO_LB_31": {
+      "tier": "F2_ALL_ZERO_LB_31",
+      "scope": "All 31 Zero-LB deduplicated ligatures across 9 domains",
+      "n": 31,
+      "n_domains": 9,
+      "winner": "semitic",
+      "runner_up": "hurrian",
+      "delta_ll": 11.8506,
+      "log10_bf": 5.15,
+      "ll_unif59": -126.4037,
+      "delta_ll_vs_unif59": -3.6861,
+      "log10_bf_vs_unif59": -1.6,
+      "posterior_6way_1pct_prior": 0.00126,
+      "languages": {
+        "semitic": {
+          "ll": -130.0898,
+          "raw_ll": -114.7576,
+          "z_perm_13": 2.992,
+          "p_perm_13": 0.0032,
+          "z_perm_59": 3.823,
+          "p_perm_59": 0.0004,
+          "z_domain": 1.885,
+          "p_domain": 0.0312
+        },
+        "greek": {
+          "ll": -152.2887,
+          "raw_ll": -137.0657,
+          "z_perm_13": 1.161,
+          "p_perm_13": 0.12649,
+          "z_perm_59": 0.708,
+          "p_perm_59": 0.23328,
+          "z_domain": 0.131,
+          "p_domain": 0.44496
+        },
+        "anatolian": {
+          "ll": -150.7079,
+          "raw_ll": -135.2921,
+          "z_perm_13": 0.895,
+          "p_perm_13": 0.19058,
+          "z_perm_59": 0.997,
+          "p_perm_59": 0.16068,
+          "z_domain": -0.712,
+          "p_domain": 0.76122
+        },
+        "hurrian": {
+          "ll": -141.9404,
+          "raw_ll": -127.0762,
+          "z_perm_13": 2.508,
+          "p_perm_13": 0.009,
+          "z_perm_59": 2.604,
+          "p_perm_59": 0.0067,
+          "z_domain": 0.446,
+          "p_domain": 0.32767
+        },
+        "egyptian": {
+          "ll": -155.1932,
+          "raw_ll": -141.2866,
+          "z_perm_13": -0.038,
+          "p_perm_13": 0.49915,
+          "z_perm_59": 0.26,
+          "p_perm_59": 0.39346,
+          "z_domain": -0.244,
+          "p_domain": 0.58884
+        }
+      }
+    },
+    "F2_FULL_36": {
+      "tier": "F2_FULL_36",
+      "scope": "All 36 clean deduplicated pre-linguistic ligatures across 9 domains (incl. LB overlaps)",
+      "n": 36,
+      "n_domains": 9,
+      "winner": "semitic",
+      "runner_up": "hurrian",
+      "delta_ll": 7.443,
+      "log10_bf": 3.23,
+      "ll_unif59": -150.8689,
+      "delta_ll_vs_unif59": -6.7339,
+      "log10_bf_vs_unif59": -2.92,
+      "posterior_6way_1pct_prior": 6e-05,
+      "languages": {
+        "semitic": {
+          "ll": -157.6028,
+          "raw_ll": -136.6759,
+          "z_perm_13": 2.737,
+          "p_perm_13": 0.0056,
+          "z_perm_59": 3.543,
+          "p_perm_59": 0.0007,
+          "z_domain": 1.501,
+          "p_domain": 0.06659
+        },
+        "greek": {
+          "ll": -175.9136,
+          "raw_ll": -154.9278,
+          "z_perm_13": 1.765,
+          "p_perm_13": 0.0382,
+          "z_perm_59": 1.314,
+          "p_perm_59": 0.09669,
+          "z_domain": 0.437,
+          "p_domain": 0.32587
+        },
+        "anatolian": {
+          "ll": -172.397,
+          "raw_ll": -151.3782,
+          "z_perm_13": 1.403,
+          "p_perm_13": 0.08589,
+          "z_perm_59": 1.755,
+          "p_perm_59": 0.0442,
+          "z_domain": -0.444,
+          "p_domain": 0.67013
+        },
+        "hurrian": {
+          "ll": -165.0458,
+          "raw_ll": -144.7448,
+          "z_perm_13": 2.727,
+          "p_perm_13": 0.0038,
+          "z_perm_59": 3.031,
+          "p_perm_59": 0.0016,
+          "z_domain": 0.843,
+          "p_domain": 0.20368
+        },
+        "egyptian": {
+          "ll": -187.3116,
+          "raw_ll": -167.8414,
+          "z_perm_13": -0.661,
+          "p_perm_13": 0.74183,
+          "z_perm_59": -0.218,
+          "p_perm_59": 0.57594,
+          "z_domain": -0.63,
+          "p_domain": 0.73533
+        }
+      }
+    },
+    "F2_FULL_37_WITH_MARU": {
+      "tier": "F2_FULL_37_WITH_MARU",
+      "scope": "All 37 incl. 2-syl MA+RU (WOOL monogram; anti-circularity disclosure)",
+      "n": 37,
+      "n_domains": 10,
+      "winner": "semitic",
+      "runner_up": "hurrian",
+      "delta_ll": 7.3223,
+      "log10_bf": 3.18,
+      "ll_unif59": -159.024,
+      "delta_ll_vs_unif59": -5.7449,
+      "log10_bf_vs_unif59": -2.49,
+      "posterior_6way_1pct_prior": 0.00016,
+      "languages": {
+        "semitic": {
+          "ll": -164.7689,
+          "raw_ll": -140.2805,
+          "z_perm_13": 2.826,
+          "p_perm_13": 0.0049,
+          "z_perm_59": 3.695,
+          "p_perm_59": 0.0003,
+          "z_domain": 1.501,
+          "p_domain": 0.06659
+        },
+        "greek": {
+          "ll": -182.4285,
+          "raw_ll": -157.6342,
+          "z_perm_13": 2.033,
+          "p_perm_13": 0.0199,
+          "z_perm_59": 1.55,
+          "p_perm_59": 0.06359,
+          "z_domain": 0.437,
+          "p_domain": 0.32587
+        },
+        "anatolian": {
+          "ll": -179.8561,
+          "raw_ll": -155.0782,
+          "z_perm_13": 1.506,
+          "p_perm_13": 0.07159,
+          "z_perm_59": 1.869,
+          "p_perm_59": 0.0351,
+          "z_domain": -0.444,
+          "p_domain": 0.67013
+        },
+        "hurrian": {
+          "ll": -172.0911,
+          "raw_ll": -148.1005,
+          "z_perm_13": 2.844,
+          "p_perm_13": 0.0028,
+          "z_perm_59": 3.189,
+          "p_perm_59": 0.0009,
+          "z_domain": 0.843,
+          "p_domain": 0.20368
+        },
+        "egyptian": {
+          "ll": -195.4808,
+          "raw_ll": -172.4894,
+          "z_perm_13": -0.622,
+          "p_perm_13": 0.73023,
+          "z_perm_59": -0.183,
+          "p_perm_59": 0.56404,
+          "z_domain": -0.63,
+          "p_domain": 0.73533
+        }
+      },
+      "per_item": [
+        {
+          "token": "GRA+KU",
+          "domain": "GRAIN",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.0,
+            "best_word": "kunīšu",
+            "ll": -2.3078
+          },
+          "greek": {
+            "best_d": 0.35,
+            "best_word": "kritha",
+            "ll": -4.5121
+          },
+          "anatolian": {
+            "best_d": 0.35,
+            "best_word": "kant",
+            "ll": -4.6339
+          },
+          "hurrian": {
+            "best_d": 0.0,
+            "best_word": "kušupha",
+            "ll": -2.2866
+          },
+          "egyptian": {
+            "best_d": 0.35,
+            "best_word": "qꜣw",
+            "ll": -4.5951
+          },
+          "sem_vs_best_rival_dll": -0.0213,
+          "best_rival": "hurrian"
+        },
+        {
+          "token": "GRA+PA",
+          "domain": "GRAIN",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.0,
+            "best_word": "parīsu",
+            "ll": -2.416
+          },
+          "greek": {
+            "best_d": 0.35,
+            "best_word": "pemo",
+            "ll": -3.9042
+          },
+          "anatolian": {
+            "best_d": 0.0,
+            "best_word": "parḫuena",
+            "ll": -2.6468
+          },
+          "hurrian": {
+            "best_d": 0.0,
+            "best_word": "parneški",
+            "ll": -2.3841
+          },
+          "egyptian": {
+            "best_d": 0.35,
+            "best_word": "bdt",
+            "ll": -4.0001
+          },
+          "sem_vs_best_rival_dll": -0.0319,
+          "best_rival": "hurrian"
+        },
+        {
+          "token": "GRA+QE",
+          "domain": "GRAIN",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.85,
+            "best_word": "qemāḥu",
+            "ll": -6.0026
+          },
+          "greek": {
+            "best_d": 0.85,
+            "best_word": "pemo",
+            "ll": -6.0542
+          },
+          "anatolian": {
+            "best_d": 0.85,
+            "best_word": "memal",
+            "ll": -6.0904
+          },
+          "hurrian": {
+            "best_d": 1.0,
+            "best_word": "kade",
+            "ll": -6.4671
+          },
+          "egyptian": {
+            "best_d": 0.85,
+            "best_word": "nḏ",
+            "ll": -6.0455
+          },
+          "sem_vs_best_rival_dll": 0.0429,
+          "best_rival": "egyptian"
+        },
+        {
+          "token": "OLE+KI",
+          "domain": "OIL",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.0,
+            "best_word": "kīnu",
+            "ll": -2.7639
+          },
+          "greek": {
+            "best_d": 0.35,
+            "best_word": "kuparo",
+            "ll": -4.7153
+          },
+          "anatolian": {
+            "best_d": 0.35,
+            "best_word": "kumma",
+            "ll": -4.7122
+          },
+          "hurrian": {
+            "best_d": 0.35,
+            "best_word": "ḥāšari",
+            "ll": -4.5054
+          },
+          "egyptian": {
+            "best_d": 0.35,
+            "best_word": "ḫry",
+            "ll": -4.6421
+          },
+          "sem_vs_best_rival_dll": 1.7415,
+          "best_rival": "hurrian"
+        },
+        {
+          "token": "OLE+MI",
+          "domain": "OIL",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.0,
+            "best_word": "mišḥā",
+            "ll": -2.654
+          },
+          "greek": {
+            "best_d": 0.35,
+            "best_word": "meli",
+            "ll": -4.7153
+          },
+          "anatolian": {
+            "best_d": 0.35,
+            "best_word": "mallit",
+            "ll": -4.7122
+          },
+          "hurrian": {
+            "best_d": 0.85,
+            "best_word": "niri",
+            "ll": -6.1978
+          },
+          "egyptian": {
+            "best_d": 0.35,
+            "best_word": "mrḥt",
+            "ll": -4.6421
+          },
+          "sem_vs_best_rival_dll": 1.9881,
+          "best_rival": "egyptian"
+        },
+        {
+          "token": "OLE+DI",
+          "domain": "OIL",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.0,
+            "best_word": "dišpu",
+            "ll": -2.7639
+          },
+          "greek": {
+            "best_d": 1.0,
+            "best_word": "pakowen",
+            "ll": -6.4801
+          },
+          "anatolian": {
+            "best_d": 0.35,
+            "best_word": "dāin",
+            "ll": -4.7122
+          },
+          "hurrian": {
+            "best_d": 0.85,
+            "best_word": "niri",
+            "ll": -6.1978
+          },
+          "egyptian": {
+            "best_d": 1.0,
+            "best_word": "mrḥt",
+            "ll": -6.495
+          },
+          "sem_vs_best_rival_dll": 1.9483,
+          "best_rival": "anatolian"
+        },
+        {
+          "token": "OLE+TA",
+          "domain": "OIL",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.0,
+            "best_word": "ṭābu",
+            "ll": -2.7639
+          },
+          "greek": {
+            "best_d": 0.35,
+            "best_word": "tuwea",
+            "ll": -4.6665
+          },
+          "anatolian": {
+            "best_d": 0.85,
+            "best_word": "šākan",
+            "ll": -5.7977
+          },
+          "hurrian": {
+            "best_d": 0.0,
+            "best_word": "tagi",
+            "ll": -2.5605
+          },
+          "egyptian": {
+            "best_d": 0.85,
+            "best_word": "mrḥt",
+            "ll": -5.8154
+          },
+          "sem_vs_best_rival_dll": -0.2034,
+          "best_rival": "hurrian"
+        },
+        {
+          "token": "OLE+NE",
+          "domain": "OIL",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.0,
+            "best_word": "neseku",
+            "ll": -2.7745
+          },
+          "greek": {
+            "best_d": 0.85,
+            "best_word": "wearepe",
+            "ll": -6.1169
+          },
+          "anatolian": {
+            "best_d": 1.0,
+            "best_word": "šākan",
+            "ll": -6.5017
+          },
+          "hurrian": {
+            "best_d": 0.35,
+            "best_word": "niri",
+            "ll": -4.5303
+          },
+          "egyptian": {
+            "best_d": 0.0,
+            "best_word": "nḥḥ",
+            "ll": -2.555
+          },
+          "sem_vs_best_rival_dll": -0.2195,
+          "best_rival": "egyptian"
+        },
+        {
+          "token": "OLE+RI",
+          "domain": "OIL",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.0,
+            "best_word": "riqqu",
+            "ll": -2.7639
+          },
+          "greek": {
+            "best_d": 1.0,
+            "best_word": "pakowen",
+            "ll": -6.4801
+          },
+          "anatolian": {
+            "best_d": 0.35,
+            "best_word": "lazzi",
+            "ll": -4.7122
+          },
+          "hurrian": {
+            "best_d": 0.85,
+            "best_word": "niri",
+            "ll": -6.1978
+          },
+          "egyptian": {
+            "best_d": 1.0,
+            "best_word": "mrḥt",
+            "ll": -6.495
+          },
+          "sem_vs_best_rival_dll": 1.9483,
+          "best_rival": "anatolian"
+        },
+        {
+          "token": "VIN+RA",
+          "domain": "WINE",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.85,
+            "best_word": "yaynu",
+            "ll": -5.8057
+          },
+          "greek": {
+            "best_d": 1.0,
+            "best_word": "woinos",
+            "ll": -6.499
+          },
+          "anatolian": {
+            "best_d": 0.85,
+            "best_word": "maddu",
+            "ll": -5.9366
+          },
+          "hurrian": {
+            "best_d": 0.85,
+            "best_word": "ḥaluli",
+            "ll": -6.289
+          },
+          "egyptian": {
+            "best_d": 0.85,
+            "best_word": "nḏm",
+            "ll": -5.9805
+          },
+          "sem_vs_best_rival_dll": 0.1308,
+          "best_rival": "anatolian"
+        },
+        {
+          "token": "GRA+DA",
+          "domain": "GRAIN",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.0,
+            "best_word": "daganu",
+            "ll": -2.416
+          },
+          "greek": {
+            "best_d": 0.85,
+            "best_word": "aleuron",
+            "ll": -6.3231
+          },
+          "anatolian": {
+            "best_d": 0.85,
+            "best_word": "ḫalki",
+            "ll": -5.8072
+          },
+          "hurrian": {
+            "best_d": 0.85,
+            "best_word": "kade",
+            "ll": -5.7529
+          },
+          "egyptian": {
+            "best_d": 0.85,
+            "best_word": "jt",
+            "ll": -6.0455
+          },
+          "sem_vs_best_rival_dll": 3.3369,
+          "best_rival": "hurrian"
+        },
+        {
+          "token": "OLE+A",
+          "domain": "OIL",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.85,
+            "best_word": "ṭābu",
+            "ll": -6.0341
+          },
+          "greek": {
+            "best_d": 0.0,
+            "best_word": "aropa",
+            "ll": -2.6465
+          },
+          "anatolian": {
+            "best_d": 0.0,
+            "best_word": "ḫalāli",
+            "ll": -2.7612
+          },
+          "hurrian": {
+            "best_d": 0.0,
+            "best_word": "aḫri",
+            "ll": -2.4502
+          },
+          "egyptian": {
+            "best_d": 0.85,
+            "best_word": "mrḥt",
+            "ll": -5.8154
+          },
+          "sem_vs_best_rival_dll": -3.5839,
+          "best_rival": "hurrian"
+        },
+        {
+          "token": "OLE+E",
+          "domain": "OIL",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.85,
+            "best_word": "neseku",
+            "ll": -6.3577
+          },
+          "greek": {
+            "best_d": 0.0,
+            "best_word": "elaiwon",
+            "ll": -2.6433
+          },
+          "anatolian": {
+            "best_d": 0.35,
+            "best_word": "ḫalāli",
+            "ll": -4.7369
+          },
+          "hurrian": {
+            "best_d": 0.35,
+            "best_word": "aḫri",
+            "ll": -3.9224
+          },
+          "egyptian": {
+            "best_d": 0.85,
+            "best_word": "nḥḥ",
+            "ll": -6.0985
+          },
+          "sem_vs_best_rival_dll": -3.7144,
+          "best_rival": "greek"
+        },
+        {
+          "token": "OLE+RA",
+          "domain": "OIL",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.35,
+            "best_word": "riqqu",
+            "ll": -4.6339
+          },
+          "greek": {
+            "best_d": 0.85,
+            "best_word": "pakowen",
+            "ll": -6.224
+          },
+          "anatolian": {
+            "best_d": 0.0,
+            "best_word": "lazzi",
+            "ll": -2.7612
+          },
+          "hurrian": {
+            "best_d": 0.85,
+            "best_word": "ḥāšari",
+            "ll": -5.9609
+          },
+          "egyptian": {
+            "best_d": 0.85,
+            "best_word": "mrḥt",
+            "ll": -5.8154
+          },
+          "sem_vs_best_rival_dll": -1.8727,
+          "best_rival": "anatolian"
+        },
+        {
+          "token": "OLE+TU",
+          "domain": "OIL",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.35,
+            "best_word": "ṭābu",
+            "ll": -4.7045
+          },
+          "greek": {
+            "best_d": 0.0,
+            "best_word": "tuwea",
+            "ll": -2.7571
+          },
+          "anatolian": {
+            "best_d": 0.85,
+            "best_word": "šuppi",
+            "ll": -6.2455
+          },
+          "hurrian": {
+            "best_d": 0.35,
+            "best_word": "tagi",
+            "ll": -4.5303
+          },
+          "egyptian": {
+            "best_d": 1.0,
+            "best_word": "mrḥt",
+            "ll": -6.495
+          },
+          "sem_vs_best_rival_dll": -1.9474,
+          "best_rival": "greek"
+        },
+        {
+          "token": "OLE+U",
+          "domain": "OIL",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.85,
+            "best_word": "murru",
+            "ll": -6.3577
+          },
+          "greek": {
+            "best_d": 0.35,
+            "best_word": "aropa",
+            "ll": -4.0847
+          },
+          "anatolian": {
+            "best_d": 0.35,
+            "best_word": "ḫalāli",
+            "ll": -4.6881
+          },
+          "hurrian": {
+            "best_d": 0.35,
+            "best_word": "aḫri",
+            "ll": -3.9224
+          },
+          "egyptian": {
+            "best_d": 1.0,
+            "best_word": "mrḥt",
+            "ll": -6.495
+          },
+          "sem_vs_best_rival_dll": -2.4353,
+          "best_rival": "hurrian"
+        },
+        {
+          "token": "TELA+KU",
+          "domain": "TEXTILE",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.35,
+            "best_word": "kitānu",
+            "ll": -4.5048
+          },
+          "greek": {
+            "best_d": 0.35,
+            "best_word": "kito",
+            "ll": -4.5297
+          },
+          "anatolian": {
+            "best_d": 0.0,
+            "best_word": "kureššar",
+            "ll": -2.4426
+          },
+          "hurrian": {
+            "best_d": 0.0,
+            "best_word": "ḫušuḫḫu",
+            "ll": -2.4591
+          },
+          "egyptian": {
+            "best_d": 1.0,
+            "best_word": "mnḫt",
+            "ll": -6.4868
+          },
+          "sem_vs_best_rival_dll": -2.0622,
+          "best_rival": "anatolian"
+        },
+        {
+          "token": "TELA+SE",
+          "domain": "TEXTILE",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.35,
+            "best_word": "ṣubātu",
+            "ll": -3.9357
+          },
+          "greek": {
+            "best_d": 0.85,
+            "best_word": "tepa",
+            "ll": -6.1973
+          },
+          "anatolian": {
+            "best_d": 0.35,
+            "best_word": "šiknu",
+            "ll": -4.5451
+          },
+          "hurrian": {
+            "best_d": 1.0,
+            "best_word": "alali",
+            "ll": -6.4004
+          },
+          "egyptian": {
+            "best_d": 0.0,
+            "best_word": "sšrw",
+            "ll": -2.2591
+          },
+          "sem_vs_best_rival_dll": -1.6766,
+          "best_rival": "egyptian"
+        },
+        {
+          "token": "TELA+TE",
+          "domain": "TEXTILE",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.35,
+            "best_word": "takiltu",
+            "ll": -4.5553
+          },
+          "greek": {
+            "best_d": 0.0,
+            "best_word": "tepa",
+            "ll": -2.5671
+          },
+          "anatolian": {
+            "best_d": 1.0,
+            "best_word": "kureššar",
+            "ll": -6.4982
+          },
+          "hurrian": {
+            "best_d": 0.35,
+            "best_word": "taḫapšu",
+            "ll": -4.4473
+          },
+          "egyptian": {
+            "best_d": 0.85,
+            "best_word": "jdmj",
+            "ll": -5.9388
+          },
+          "sem_vs_best_rival_dll": -1.9882,
+          "best_rival": "greek"
+        },
+        {
+          "token": "VIN+KA",
+          "domain": "WINE",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.0,
+            "best_word": "karānu",
+            "ll": -2.2541
+          },
+          "greek": {
+            "best_d": 1.0,
+            "best_word": "woinos",
+            "ll": -6.499
+          },
+          "anatolian": {
+            "best_d": 0.85,
+            "best_word": "maddu",
+            "ll": -5.9366
+          },
+          "hurrian": {
+            "best_d": 0.0,
+            "best_word": "ḥaluli",
+            "ll": -2.2862
+          },
+          "egyptian": {
+            "best_d": 0.85,
+            "best_word": "nḏm",
+            "ll": -5.9805
+          },
+          "sem_vs_best_rival_dll": 0.0321,
+          "best_rival": "hurrian"
+        },
+        {
+          "token": "VIN+SA",
+          "domain": "WINE",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.85,
+            "best_word": "yaynu",
+            "ll": -5.8057
+          },
+          "greek": {
+            "best_d": 1.0,
+            "best_word": "woinos",
+            "ll": -6.499
+          },
+          "anatolian": {
+            "best_d": 0.85,
+            "best_word": "maddu",
+            "ll": -5.9366
+          },
+          "hurrian": {
+            "best_d": 0.35,
+            "best_word": "šuḫi",
+            "ll": -3.6516
+          },
+          "egyptian": {
+            "best_d": 0.35,
+            "best_word": "šdḥ",
+            "ll": -4.12
+          },
+          "sem_vs_best_rival_dll": -2.1542,
+          "best_rival": "hurrian"
+        },
+        {
+          "token": "VIN+TE",
+          "domain": "WINE",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.35,
+            "best_word": "tīrōšu",
+            "ll": -3.6442
+          },
+          "greek": {
+            "best_d": 0.85,
+            "best_word": "methu",
+            "ll": -5.8194
+          },
+          "anatolian": {
+            "best_d": 0.35,
+            "best_word": "tawal",
+            "ll": -4.2799
+          },
+          "hurrian": {
+            "best_d": 0.35,
+            "best_word": "tuli",
+            "ll": -3.6516
+          },
+          "egyptian": {
+            "best_d": 0.85,
+            "best_word": "šdḥ",
+            "ll": -5.9805
+          },
+          "sem_vs_best_rival_dll": 0.0073,
+          "best_rival": "hurrian"
+        },
+        {
+          "token": "VIN+WA",
+          "domain": "WINE",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.85,
+            "best_word": "yaynu",
+            "ll": -5.8057
+          },
+          "greek": {
+            "best_d": 0.35,
+            "best_word": "woinos",
+            "ll": -4.2944
+          },
+          "anatolian": {
+            "best_d": 0.0,
+            "best_word": "walḫi",
+            "ll": -2.1456
+          },
+          "hurrian": {
+            "best_d": 0.85,
+            "best_word": "ḥaluli",
+            "ll": -6.289
+          },
+          "egyptian": {
+            "best_d": 0.35,
+            "best_word": "wnšt",
+            "ll": -4.12
+          },
+          "sem_vs_best_rival_dll": -3.6601,
+          "best_rival": "anatolian"
+        },
+        {
+          "token": "VINb+WI",
+          "domain": "WINE",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.85,
+            "best_word": "tīrōšu",
+            "ll": -6.0889
+          },
+          "greek": {
+            "best_d": 0.35,
+            "best_word": "woinos",
+            "ll": -4.2944
+          },
+          "anatolian": {
+            "best_d": 0.0,
+            "best_word": "wiyana",
+            "ll": -2.1456
+          },
+          "hurrian": {
+            "best_d": 0.85,
+            "best_word": "niri",
+            "ll": -6.1103
+          },
+          "egyptian": {
+            "best_d": 0.35,
+            "best_word": "wnšt",
+            "ll": -4.1458
+          },
+          "sem_vs_best_rival_dll": -3.9432,
+          "best_rival": "anatolian"
+        },
+        {
+          "token": "OLE+KI+ME[ME]",
+          "domain": "OIL",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.35,
+            "best_word": "mišḥā",
+            "ll": -4.1119
+          },
+          "greek": {
+            "best_d": 0.0,
+            "best_word": "meli",
+            "ll": -2.7536
+          },
+          "anatolian": {
+            "best_d": 0.35,
+            "best_word": "mallit",
+            "ll": -4.7369
+          },
+          "hurrian": {
+            "best_d": 0.85,
+            "best_word": "šeḫali",
+            "ll": -6.3413
+          },
+          "egyptian": {
+            "best_d": 0.35,
+            "best_word": "mrḥt",
+            "ll": -4.5686
+          },
+          "sem_vs_best_rival_dll": -1.3584,
+          "best_rival": "greek"
+        },
+        {
+          "token": "OLE+QE+DI[QE]",
+          "domain": "OIL",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.85,
+            "best_word": "neseku",
+            "ll": -6.3577
+          },
+          "greek": {
+            "best_d": 0.85,
+            "best_word": "wearepe",
+            "ll": -6.1169
+          },
+          "anatolian": {
+            "best_d": 1.0,
+            "best_word": "šākan",
+            "ll": -6.5017
+          },
+          "hurrian": {
+            "best_d": 0.85,
+            "best_word": "šeḫali",
+            "ll": -6.3413
+          },
+          "egyptian": {
+            "best_d": 0.85,
+            "best_word": "nḥḥ",
+            "ll": -6.0985
+          },
+          "sem_vs_best_rival_dll": -0.2592,
+          "best_rival": "egyptian"
+        },
+        {
+          "token": "*404/*407+A",
+          "domain": "VESSEL",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.0,
+            "best_word": "ʾagānu",
+            "ll": -2.1009
+          },
+          "greek": {
+            "best_d": 0.0,
+            "best_word": "apiporewe",
+            "ll": -2.3554
+          },
+          "anatolian": {
+            "best_d": 0.35,
+            "best_word": "ḫuppar",
+            "ll": -3.6247
+          },
+          "hurrian": {
+            "best_d": 0.0,
+            "best_word": "aganni",
+            "ll": -2.1594
+          },
+          "egyptian": {
+            "best_d": 0.35,
+            "best_word": "ḥzt",
+            "ll": -3.7412
+          },
+          "sem_vs_best_rival_dll": 0.0584,
+          "best_rival": "hurrian"
+        },
+        {
+          "token": "*406VAS+KE",
+          "domain": "VESSEL",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.35,
+            "best_word": "kāsu",
+            "ll": -3.4949
+          },
+          "greek": {
+            "best_d": 0.35,
+            "best_word": "kararewe",
+            "ll": -4.5548
+          },
+          "anatolian": {
+            "best_d": 0.35,
+            "best_word": "kukupalla",
+            "ll": -4.3028
+          },
+          "hurrian": {
+            "best_d": 0.35,
+            "best_word": "kazi",
+            "ll": -3.5495
+          },
+          "egyptian": {
+            "best_d": 0.0,
+            "best_word": "krr",
+            "ll": -2.4032
+          },
+          "sem_vs_best_rival_dll": -1.0917,
+          "best_rival": "egyptian"
+        },
+        {
+          "token": "*413+SU",
+          "domain": "VESSEL",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.35,
+            "best_word": "sappu",
+            "ll": -4.1131
+          },
+          "greek": {
+            "best_d": 0.85,
+            "best_word": "udoro",
+            "ll": -6.3402
+          },
+          "anatolian": {
+            "best_d": 0.85,
+            "best_word": "ḫuppar",
+            "ll": -6.111
+          },
+          "hurrian": {
+            "best_d": 0.35,
+            "best_word": "šapli",
+            "ll": -4.1594
+          },
+          "egyptian": {
+            "best_d": 1.0,
+            "best_word": "ḥzt",
+            "ll": -6.4791
+          },
+          "sem_vs_best_rival_dll": 0.0464,
+          "best_rival": "hurrian"
+        },
+        {
+          "token": "TI+*412VAS",
+          "domain": "VESSEL",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.85,
+            "best_word": "diqāru",
+            "ll": -6.2523
+          },
+          "greek": {
+            "best_d": 0.0,
+            "best_word": "tripos",
+            "ll": -2.5594
+          },
+          "anatolian": {
+            "best_d": 0.35,
+            "best_word": "tapišana",
+            "ll": -4.2763
+          },
+          "hurrian": {
+            "best_d": 0.85,
+            "best_word": "zizzuḫi",
+            "ll": -6.1728
+          },
+          "egyptian": {
+            "best_d": 0.85,
+            "best_word": "ḥnw",
+            "ll": -6.2897
+          },
+          "sem_vs_best_rival_dll": -3.6929,
+          "best_rival": "greek"
+        },
+        {
+          "token": "*OLIV+TU",
+          "domain": "OLIVE",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 1.0,
+            "best_word": "zaytu",
+            "ll": -6.4518
+          },
+          "greek": {
+            "best_d": 0.85,
+            "best_word": "phutalia",
+            "ll": -6.2532
+          },
+          "anatolian": {
+            "best_d": 0.85,
+            "best_word": "muri",
+            "ll": -6.2523
+          },
+          "hurrian": {
+            "best_d": 0.35,
+            "best_word": "timeri",
+            "ll": -4.1577
+          },
+          "egyptian": {
+            "best_d": 0.35,
+            "best_word": "ḏt",
+            "ll": -4.2392
+          },
+          "sem_vs_best_rival_dll": -2.2941,
+          "best_rival": "hurrian"
+        },
+        {
+          "token": "CAPm+KU",
+          "domain": "LIVESTOCK",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.35,
+            "best_word": "kabru",
+            "ll": -4.3057
+          },
+          "greek": {
+            "best_d": 0.35,
+            "best_word": "kapros",
+            "ll": -4.5208
+          },
+          "anatolian": {
+            "best_d": 0.85,
+            "best_word": "šuppal",
+            "ll": -6.0989
+          },
+          "hurrian": {
+            "best_d": 0.0,
+            "best_word": "ḫubidi",
+            "ll": -2.1724
+          },
+          "egyptian": {
+            "best_d": 0.35,
+            "best_word": "kꜣ",
+            "ll": -4.2561
+          },
+          "sem_vs_best_rival_dll": -2.1333,
+          "best_rival": "hurrian"
+        },
+        {
+          "token": "HIDE+SA[B/L]",
+          "domain": "HIDE",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.85,
+            "best_word": "mašku",
+            "ll": -5.9609
+          },
+          "greek": {
+            "best_d": 0.85,
+            "best_word": "aiza",
+            "ll": -6.2783
+          },
+          "anatolian": {
+            "best_d": 0.0,
+            "best_word": "šāla",
+            "ll": -2.2805
+          },
+          "hurrian": {
+            "best_d": 0.35,
+            "best_word": "šerḫi",
+            "ll": -4.0868
+          },
+          "egyptian": {
+            "best_d": 0.35,
+            "best_word": "šdw",
+            "ll": -4.0856
+          },
+          "sem_vs_best_rival_dll": -3.6804,
+          "best_rival": "anatolian"
+        },
+        {
+          "token": "QI+SI",
+          "domain": "LIVESTOCK",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.35,
+            "best_word": "ṣaʾnu",
+            "ll": -4.2792
+          },
+          "greek": {
+            "best_d": 0.0,
+            "best_word": "sihalos",
+            "ll": -2.5361
+          },
+          "anatolian": {
+            "best_d": 0.35,
+            "best_word": "šuppal",
+            "ll": -3.6402
+          },
+          "hurrian": {
+            "best_d": 0.35,
+            "best_word": "šešwe",
+            "ll": -4.3035
+          },
+          "egyptian": {
+            "best_d": 0.35,
+            "best_word": "šꜣj",
+            "ll": -4.2821
+          },
+          "sem_vs_best_rival_dll": -1.7431,
+          "best_rival": "greek"
+        },
+        {
+          "token": "SUS+SI+RE",
+          "domain": "LIVESTOCK",
+          "n_syl": 2,
+          "semitic": {
+            "best_d": 0.65,
+            "best_word": "ʾimmeru",
+            "ll": -7.785
+          },
+          "greek": {
+            "best_d": 0.367,
+            "best_word": "sihalos",
+            "ll": -7.6576
+          },
+          "anatolian": {
+            "best_d": 0.35,
+            "best_word": "šalla",
+            "ll": -7.2258
+          },
+          "hurrian": {
+            "best_d": 0.55,
+            "best_word": "šeduili",
+            "ll": -7.7879
+          },
+          "egyptian": {
+            "best_d": 0.5,
+            "best_word": "zr",
+            "ll": -8.0621
+          },
+          "sem_vs_best_rival_dll": -0.5591,
+          "best_rival": "anatolian"
+        },
+        {
+          "token": "VIR+KA",
+          "domain": "PERSONNEL",
+          "n_syl": 1,
+          "semitic": {
+            "best_d": 0.0,
+            "best_word": "kāhinu",
+            "ll": -2.2749
+          },
+          "greek": {
+            "best_d": 0.35,
+            "best_word": "korete",
+            "ll": -4.4645
+          },
+          "anatolian": {
+            "best_d": 0.85,
+            "best_word": "antuḫša",
+            "ll": -5.9595
+          },
+          "hurrian": {
+            "best_d": 0.35,
+            "best_word": "ḫuradi",
+            "ll": -4.3626
+          },
+          "egyptian": {
+            "best_d": 0.85,
+            "best_word": "bꜣk",
+            "ll": -5.7443
+          },
+          "sem_vs_best_rival_dll": 2.0877,
+          "best_rival": "hurrian"
+        },
+        {
+          "token": "MA+RU",
+          "domain": "WOOL",
+          "n_syl": 2,
+          "semitic": {
+            "best_d": 0.367,
+            "best_word": "ṣamru",
+            "ll": -7.166
+          },
+          "greek": {
+            "best_d": 0.175,
+            "best_word": "mallos",
+            "ll": -6.5149
+          },
+          "anatolian": {
+            "best_d": 0.52,
+            "best_word": "malkeššar",
+            "ll": -7.4591
+          },
+          "hurrian": {
+            "best_d": 0.45,
+            "best_word": "tamkarḫu",
+            "ll": -7.0453
+          },
+          "egyptian": {
+            "best_d": 0.6,
+            "best_word": "srt",
+            "ll": -8.1692
+          },
+          "sem_vs_best_rival_dll": -0.6512,
+          "best_rival": "greek"
+        }
+      ]
+    }
+  },
+  "part3a_lodo_ultra29": {
+    "GRAIN": {
+      "tier": "LODO_drop_GRAIN",
+      "scope": "F2_ALL_ULTRA_29 minus GRAIN",
+      "n": 25,
+      "n_domains": 7,
+      "winner": "semitic",
+      "runner_up": "hurrian",
+      "delta_ll": 8.0728,
+      "log10_bf": 3.51,
+      "ll_unif59": -101.9384,
+      "delta_ll_vs_unif59": -4.7156,
+      "log10_bf_vs_unif59": -2.05,
+      "posterior_6way_1pct_prior": 0.00045,
+      "languages": {
+        "semitic": {
+          "ll": -106.654,
+          "raw_ll": -94.2778,
+          "z_perm_13": 2.418,
+          "p_perm_13": 0.01099,
+          "z_perm_59": 3.147,
+          "p_perm_59": 0.0045,
+          "z_domain": 0.894,
+          "p_domain": 0.18391
+        },
+        "greek": {
+          "ll": -122.6545,
+          "raw_ll": -110.3828,
+          "z_perm_13": 1.034,
+          "p_perm_13": 0.15742,
+          "z_perm_59": 0.633,
+          "p_perm_59": 0.26587,
+          "z_domain": 0.363,
+          "p_domain": 0.35582
+        },
+        "anatolian": {
+          "ll": -122.2476,
+          "raw_ll": -109.7788,
+          "z_perm_13": 0.822,
+          "p_perm_13": 0.2099,
+          "z_perm_59": 0.881,
+          "p_perm_59": 0.18391,
+          "z_domain": -0.461,
+          "p_domain": 0.66667
+        },
+        "hurrian": {
+          "ll": -114.7268,
+          "raw_ll": -102.6405,
+          "z_perm_13": 2.322,
+          "p_perm_13": 0.01249,
+          "z_perm_59": 2.296,
+          "p_perm_59": 0.01049,
+          "z_domain": -0.1,
+          "p_domain": 0.54173
+        },
+        "egyptian": {
+          "ll": -126.1493,
+          "raw_ll": -114.8592,
+          "z_perm_13": -0.004,
+          "p_perm_13": 0.49725,
+          "z_perm_59": 0.102,
+          "p_perm_59": 0.44828,
+          "z_domain": -0.021,
+          "p_domain": 0.49925
+        }
+      }
+    },
+    "HIDE": {
+      "tier": "LODO_drop_HIDE",
+      "scope": "F2_ALL_ULTRA_29 minus HIDE",
+      "n": 28,
+      "n_domains": 7,
+      "winner": "semitic",
+      "runner_up": "hurrian",
+      "delta_ll": 13.6952,
+      "log10_bf": 5.95,
+      "ll_unif59": -114.171,
+      "delta_ll_vs_unif59": 0.3356,
+      "log10_bf_vs_unif59": 0.15,
+      "posterior_6way_1pct_prior": 0.06598,
+      "languages": {
+        "semitic": {
+          "ll": -113.8355,
+          "raw_ll": -100.0145,
+          "z_perm_13": 3.372,
+          "p_perm_13": 0.0015,
+          "z_perm_59": 4.285,
+          "p_perm_59": 0.0005,
+          "z_domain": 2.409,
+          "p_domain": 0.0065
+        },
+        "greek": {
+          "ll": -137.1698,
+          "raw_ll": -123.4313,
+          "z_perm_13": 1.182,
+          "p_perm_13": 0.12544,
+          "z_perm_59": 0.696,
+          "p_perm_59": 0.24238,
+          "z_domain": 0.216,
+          "p_domain": 0.41079
+        },
+        "anatolian": {
+          "ll": -139.1454,
+          "raw_ll": -125.2376,
+          "z_perm_13": 0.398,
+          "p_perm_13": 0.34283,
+          "z_perm_59": 0.515,
+          "p_perm_59": 0.29335,
+          "z_domain": -0.783,
+          "p_domain": 0.77861
+        },
+        "hurrian": {
+          "ll": -127.5307,
+          "raw_ll": -114.0843,
+          "z_perm_13": 2.483,
+          "p_perm_13": 0.0085,
+          "z_perm_59": 2.551,
+          "p_perm_59": 0.0085,
+          "z_domain": 0.949,
+          "p_domain": 0.17491
+        },
+        "egyptian": {
+          "ll": -142.7499,
+          "raw_ll": -130.3061,
+          "z_perm_13": -0.391,
+          "p_perm_13": 0.66417,
+          "z_perm_59": -0.199,
+          "p_perm_59": 0.56722,
+          "z_domain": -0.194,
+          "p_domain": 0.58421
+        }
+      }
+    },
+    "LIVESTOCK": {
+      "tier": "LODO_drop_LIVESTOCK",
+      "scope": "F2_ALL_ULTRA_29 minus LIVESTOCK",
+      "n": 27,
+      "n_domains": 7,
+      "winner": "semitic",
+      "runner_up": "hurrian",
+      "delta_ll": 13.9301,
+      "log10_bf": 6.05,
+      "ll_unif59": -110.0935,
+      "delta_ll_vs_unif59": -1.1179,
+      "log10_bf_vs_unif59": -0.49,
+      "posterior_6way_1pct_prior": 0.01625,
+      "languages": {
+        "semitic": {
+          "ll": -111.2114,
+          "raw_ll": -97.9023,
+          "z_perm_13": 3.13,
+          "p_perm_13": 0.003,
+          "z_perm_59": 3.886,
+          "p_perm_59": 0.0005,
+          "z_domain": 2.156,
+          "p_domain": 0.01299
+        },
+        "greek": {
+          "ll": -136.3912,
+          "raw_ll": -123.1044,
+          "z_perm_13": 0.546,
+          "p_perm_13": 0.29135,
+          "z_perm_59": 0.132,
+          "p_perm_59": 0.44528,
+          "z_domain": -0.256,
+          "p_domain": 0.5917
+        },
+        "anatolian": {
+          "ll": -131.6868,
+          "raw_ll": -118.2615,
+          "z_perm_13": 0.65,
+          "p_perm_13": 0.26137,
+          "z_perm_59": 0.817,
+          "p_perm_59": 0.2054,
+          "z_domain": -0.571,
+          "p_domain": 0.71464
+        },
+        "hurrian": {
+          "ll": -125.1416,
+          "raw_ll": -112.2031,
+          "z_perm_13": 2.157,
+          "p_perm_13": 0.01699,
+          "z_perm_59": 2.169,
+          "p_perm_59": 0.01749,
+          "z_domain": 0.574,
+          "p_domain": 0.28086
+        },
+        "egyptian": {
+          "ll": -138.2974,
+          "raw_ll": -126.0741,
+          "z_perm_13": -0.494,
+          "p_perm_13": 0.68466,
+          "z_perm_59": -0.299,
+          "p_perm_59": 0.6087,
+          "z_domain": -0.388,
+          "p_domain": 0.64418
+        }
+      }
+    },
+    "OIL": {
+      "tier": "LODO_drop_OIL",
+      "scope": "F2_ALL_ULTRA_29 minus OIL",
+      "n": 19,
+      "n_domains": 7,
+      "winner": "hurrian",
+      "runner_up": "semitic",
+      "delta_ll": 1.488,
+      "log10_bf": 0.65,
+      "ll_unif59": -77.4732,
+      "delta_ll_vs_unif59": -2.8193,
+      "log10_bf_vs_unif59": -1.22,
+      "posterior_6way_1pct_prior": 0.00296,
+      "languages": {
+        "semitic": {
+          "ll": -81.7805,
+          "raw_ll": -72.39,
+          "z_perm_13": 2.068,
+          "p_perm_13": 0.02499,
+          "z_perm_59": 2.995,
+          "p_perm_59": 0.0015,
+          "z_domain": 0.778,
+          "p_domain": 0.21739
+        },
+        "greek": {
+          "ll": -94.5617,
+          "raw_ll": -85.1279,
+          "z_perm_13": 0.918,
+          "p_perm_13": 0.18491,
+          "z_perm_59": 0.502,
+          "p_perm_59": 0.30885,
+          "z_domain": 0.707,
+          "p_domain": 0.23988
+        },
+        "anatolian": {
+          "ll": -88.1054,
+          "raw_ll": -78.7061,
+          "z_perm_13": 1.209,
+          "p_perm_13": 0.11594,
+          "z_perm_59": 1.944,
+          "p_perm_59": 0.02849,
+          "z_domain": 0.628,
+          "p_domain": 0.26587
+        },
+        "hurrian": {
+          "ll": -80.2925,
+          "raw_ll": -71.4267,
+          "z_perm_13": 2.73,
+          "p_perm_13": 0.0075,
+          "z_perm_59": 3.309,
+          "p_perm_59": 0.002,
+          "z_domain": 1.016,
+          "p_domain": 0.15342
+        },
+        "egyptian": {
+          "ll": -92.534,
+          "raw_ll": -84.5588,
+          "z_perm_13": 0.197,
+          "p_perm_13": 0.42429,
+          "z_perm_59": 0.664,
+          "p_perm_59": 0.24588,
+          "z_domain": 0.246,
+          "p_domain": 0.3953
+        }
+      }
+    },
+    "OLIVE": {
+      "tier": "LODO_drop_OLIVE",
+      "scope": "F2_ALL_ULTRA_29 minus OLIVE",
+      "n": 28,
+      "n_domains": 7,
+      "winner": "semitic",
+      "runner_up": "hurrian",
+      "delta_ll": 14.1153,
+      "log10_bf": 6.13,
+      "ll_unif59": -114.171,
+      "delta_ll_vs_unif59": 0.8265,
+      "log10_bf_vs_unif59": 0.36,
+      "posterior_6way_1pct_prior": 0.10347,
+      "languages": {
+        "semitic": {
+          "ll": -113.3446,
+          "raw_ll": -99.4665,
+          "z_perm_13": 3.252,
+          "p_perm_13": 0.0015,
+          "z_perm_59": 4.262,
+          "p_perm_59": 0.0005,
+          "z_domain": 2.247,
+          "p_domain": 0.0095
+        },
+        "greek": {
+          "ll": -137.1949,
+          "raw_ll": -123.4697,
+          "z_perm_13": 1.244,
+          "p_perm_13": 0.10595,
+          "z_perm_59": 0.681,
+          "p_perm_59": 0.24388,
+          "z_domain": 0.413,
+          "p_domain": 0.33683
+        },
+        "anatolian": {
+          "ll": -135.1736,
+          "raw_ll": -121.266,
+          "z_perm_13": 0.907,
+          "p_perm_13": 0.18741,
+          "z_perm_59": 1.109,
+          "p_perm_59": 0.13693,
+          "z_domain": -0.499,
+          "p_domain": 0.69165
+        },
+        "hurrian": {
+          "ll": -127.4599,
+          "raw_ll": -113.8673,
+          "z_perm_13": 2.391,
+          "p_perm_13": 0.01349,
+          "z_perm_59": 2.547,
+          "p_perm_59": 0.007,
+          "z_domain": 0.868,
+          "p_domain": 0.1964
+        },
+        "egyptian": {
+          "ll": -142.5964,
+          "raw_ll": -130.1676,
+          "z_perm_13": -0.369,
+          "p_perm_13": 0.64818,
+          "z_perm_59": -0.192,
+          "p_perm_59": 0.55722,
+          "z_domain": -0.58,
+          "p_domain": 0.72214
+        }
+      }
+    },
+    "PERSONNEL": {
+      "tier": "LODO_drop_PERSONNEL",
+      "scope": "F2_ALL_ULTRA_29 minus PERSONNEL",
+      "n": 28,
+      "n_domains": 7,
+      "winner": "semitic",
+      "runner_up": "hurrian",
+      "delta_ll": 9.7335,
+      "log10_bf": 4.23,
+      "ll_unif59": -114.171,
+      "delta_ll_vs_unif59": -3.3504,
+      "log10_bf_vs_unif59": -1.46,
+      "posterior_6way_1pct_prior": 0.00177,
+      "languages": {
+        "semitic": {
+          "ll": -117.5215,
+          "raw_ll": -103.7013,
+          "z_perm_13": 3.034,
+          "p_perm_13": 0.0035,
+          "z_perm_59": 3.737,
+          "p_perm_59": 0.0005,
+          "z_domain": 1.905,
+          "p_domain": 0.02599
+        },
+        "greek": {
+          "ll": -138.9836,
+          "raw_ll": -125.2414,
+          "z_perm_13": 1.001,
+          "p_perm_13": 0.16442,
+          "z_perm_59": 0.467,
+          "p_perm_59": 0.31734,
+          "z_domain": 0.228,
+          "p_domain": 0.3983
+        },
+        "anatolian": {
+          "ll": -135.4665,
+          "raw_ll": -121.5579,
+          "z_perm_13": 0.906,
+          "p_perm_13": 0.18091,
+          "z_perm_59": 1.031,
+          "p_perm_59": 0.15342,
+          "z_domain": -0.394,
+          "p_domain": 0.65117
+        },
+        "hurrian": {
+          "ll": -127.255,
+          "raw_ll": -113.8074,
+          "z_perm_13": 2.578,
+          "p_perm_13": 0.008,
+          "z_perm_59": 2.628,
+          "p_perm_59": 0.0085,
+          "z_domain": 1.34,
+          "p_domain": 0.08896
+        },
+        "egyptian": {
+          "ll": -141.0912,
+          "raw_ll": -128.6501,
+          "z_perm_13": 0.031,
+          "p_perm_13": 0.49875,
+          "z_perm_59": 0.089,
+          "p_perm_59": 0.45377,
+          "z_domain": 0.141,
+          "p_domain": 0.45427
+        }
+      }
+    },
+    "VESSEL": {
+      "tier": "LODO_drop_VESSEL",
+      "scope": "F2_ALL_ULTRA_29 minus VESSEL",
+      "n": 25,
+      "n_domains": 7,
+      "winner": "semitic",
+      "runner_up": "hurrian",
+      "delta_ll": 11.7412,
+      "log10_bf": 5.1,
+      "ll_unif59": -101.9384,
+      "delta_ll_vs_unif59": -1.8967,
+      "log10_bf_vs_unif59": -0.82,
+      "posterior_6way_1pct_prior": 0.00752,
+      "languages": {
+        "semitic": {
+          "ll": -103.8352,
+          "raw_ll": -91.5392,
+          "z_perm_13": 2.668,
+          "p_perm_13": 0.0065,
+          "z_perm_59": 3.393,
+          "p_perm_59": 0.0005,
+          "z_domain": 2.071,
+          "p_domain": 0.02149
+        },
+        "greek": {
+          "ll": -127.6383,
+          "raw_ll": -115.435,
+          "z_perm_13": 0.181,
+          "p_perm_13": 0.42679,
+          "z_perm_59": -0.206,
+          "p_perm_59": 0.58321,
+          "z_domain": -0.395,
+          "p_domain": 0.64768
+        },
+        "anatolian": {
+          "ll": -123.1111,
+          "raw_ll": -110.7249,
+          "z_perm_13": 0.408,
+          "p_perm_13": 0.33683,
+          "z_perm_59": 0.566,
+          "p_perm_59": 0.26487,
+          "z_domain": -0.575,
+          "p_domain": 0.71264
+        },
+        "hurrian": {
+          "ll": -115.5764,
+          "raw_ll": -103.1838,
+          "z_perm_13": 2.184,
+          "p_perm_13": 0.01649,
+          "z_perm_59": 2.007,
+          "p_perm_59": 0.02699,
+          "z_domain": 1.422,
+          "p_domain": 0.08346
+        },
+        "egyptian": {
+          "ll": -127.9223,
+          "raw_ll": -116.914,
+          "z_perm_13": -0.409,
+          "p_perm_13": 0.66067,
+          "z_perm_59": -0.268,
+          "p_perm_59": 0.58971,
+          "z_domain": -0.728,
+          "p_domain": 0.76462
+        }
+      }
+    },
+    "WINE": {
+      "tier": "LODO_drop_WINE",
+      "scope": "F2_ALL_ULTRA_29 minus WINE",
+      "n": 23,
+      "n_domains": 7,
+      "winner": "semitic",
+      "runner_up": "hurrian",
+      "delta_ll": 12.948,
+      "log10_bf": 5.62,
+      "ll_unif59": -93.7834,
+      "delta_ll_vs_unif59": 3.3914,
+      "log10_bf_vs_unif59": 1.47,
+      "posterior_6way_1pct_prior": 0.60004,
+      "languages": {
+        "semitic": {
+          "ll": -90.392,
+          "raw_ll": -78.974,
+          "z_perm_13": 3.923,
+          "p_perm_13": 0.0005,
+          "z_perm_59": 4.326,
+          "p_perm_59": 0.0005,
+          "z_domain": 2.379,
+          "p_domain": 0.008
+        },
+        "greek": {
+          "ll": -109.5429,
+          "raw_ll": -98.3024,
+          "z_perm_13": 1.305,
+          "p_perm_13": 0.10245,
+          "z_perm_59": 1.018,
+          "p_perm_59": 0.16242,
+          "z_domain": -0.015,
+          "p_domain": 0.51024
+        },
+        "anatolian": {
+          "ll": -115.045,
+          "raw_ll": -103.5364,
+          "z_perm_13": 0.205,
+          "p_perm_13": 0.4003,
+          "z_perm_59": 0.087,
+          "p_perm_59": 0.45427,
+          "z_domain": -1.258,
+          "p_domain": 0.90005
+        },
+        "hurrian": {
+          "ll": -103.34,
+          "raw_ll": -92.4255,
+          "z_perm_13": 2.345,
+          "p_perm_13": 0.01299,
+          "z_perm_59": 2.358,
+          "p_perm_59": 0.01299,
+          "z_domain": 0.961,
+          "p_domain": 0.17241
+        },
+        "egyptian": {
+          "ll": -116.5081,
+          "raw_ll": -105.845,
+          "z_perm_13": -0.026,
+          "p_perm_13": 0.50075,
+          "z_perm_59": -0.024,
+          "p_perm_59": 0.49725,
+          "z_domain": 0.013,
+          "p_domain": 0.49475
+        }
+      }
+    }
+  },
+  "part3b_beta_sensitivity": {
+    "beta_3.0": {
+      "LB_CAL_VERIFIED_18": {
+        "tier": "LB_CAL_VERIFIED_18",
+        "scope": "beta=3.0",
+        "n": 18,
+        "n_domains": 6,
+        "winner": "greek",
+        "runner_up": "semitic",
+        "delta_ll": 7.5281,
+        "log10_bf": 3.27,
+        "ll_unif59": -73.3957,
+        "delta_ll_vs_unif59": 13.9844,
+        "log10_bf_vs_unif59": 6.07,
+        "posterior_6way_1pct_prior": 0.98887,
+        "languages": {
+          "semitic": {
+            "ll": -66.9393,
+            "raw_ll": -36.6381,
+            "z_perm_13": 3.371,
+            "p_perm_13": 0.001,
+            "z_perm_59": 4.315,
+            "p_perm_59": 0.0005,
+            "z_domain": 2.723,
+            "p_domain": 0.0025
+          },
+          "greek": {
+            "ll": -59.4112,
+            "raw_ll": -29.2476,
+            "z_perm_13": 6.42,
+            "p_perm_13": 0.0005,
+            "z_perm_59": 8.283,
+            "p_perm_59": 0.0005,
+            "z_domain": 5.402,
+            "p_domain": 0.0005
+          },
+          "anatolian": {
+            "ll": -70.8114,
+            "raw_ll": -40.5988,
+            "z_perm_13": 1.812,
+            "p_perm_13": 0.03398,
+            "z_perm_59": 2.437,
+            "p_perm_59": 0.008,
+            "z_domain": -0.229,
+            "p_domain": 0.58021
+          },
+          "hurrian": {
+            "ll": -70.5124,
+            "raw_ll": -40.5808,
+            "z_perm_13": 2.33,
+            "p_perm_13": 0.01049,
+            "z_perm_59": 2.527,
+            "p_perm_59": 0.007,
+            "z_domain": 0.417,
+            "p_domain": 0.33733
+          },
+          "egyptian": {
+            "ll": -71.9634,
+            "raw_ll": -42.0797,
+            "z_perm_13": 1.289,
+            "p_perm_13": 0.10845,
+            "z_perm_59": 1.895,
+            "p_perm_59": 0.02949,
+            "z_domain": 1.304,
+            "p_domain": 0.09545
+          }
+        }
+      },
+      "F2_BASE_10": {
+        "tier": "F2_BASE_10",
+        "scope": "beta=3.0",
+        "n": 10,
+        "n_domains": 3,
+        "winner": "semitic",
+        "runner_up": "hurrian",
+        "delta_ll": 4.3726,
+        "log10_bf": 1.9,
+        "ll_unif59": -40.7754,
+        "delta_ll_vs_unif59": 4.3177,
+        "log10_bf_vs_unif59": 1.88,
+        "posterior_6way_1pct_prior": 0.60236,
+        "languages": {
+          "semitic": {
+            "ll": -36.4577,
+            "raw_ll": -19.7308,
+            "z_perm_13": 3.618,
+            "p_perm_13": 0.001,
+            "z_perm_59": 4.248,
+            "p_perm_59": 0.0005,
+            "z_domain": 2.226,
+            "p_domain": 0.01299
+          },
+          "greek": {
+            "ll": -43.3056,
+            "raw_ll": -26.617,
+            "z_perm_13": -0.71,
+            "p_perm_13": 0.74913,
+            "z_perm_59": -1.166,
+            "p_perm_59": 0.87306,
+            "z_domain": -0.875,
+            "p_domain": 0.81909
+          },
+          "anatolian": {
+            "ll": -42.2386,
+            "raw_ll": -25.4678,
+            "z_perm_13": -0.537,
+            "p_perm_13": 0.68866,
+            "z_perm_59": -0.392,
+            "p_perm_59": 0.64018,
+            "z_domain": -0.693,
+            "p_domain": 0.75362
+          },
+          "hurrian": {
+            "ll": -40.8303,
+            "raw_ll": -24.067,
+            "z_perm_13": 0.787,
+            "p_perm_13": 0.22639,
+            "z_perm_59": 0.79,
+            "p_perm_59": 0.2094,
+            "z_domain": 1.126,
+            "p_domain": 0.15742
+          },
+          "egyptian": {
+            "ll": -42.1889,
+            "raw_ll": -25.5513,
+            "z_perm_13": -0.327,
+            "p_perm_13": 0.61369,
+            "z_perm_59": -0.298,
+            "p_perm_59": 0.5967,
+            "z_domain": 0.254,
+            "p_domain": 0.35082
+          }
+        }
+      },
+      "F2_ALL_ULTRA_29": {
+        "tier": "F2_ALL_ULTRA_29",
+        "scope": "beta=3.0",
+        "n": 29,
+        "n_domains": 8,
+        "winner": "semitic",
+        "runner_up": "hurrian",
+        "delta_ll": 3.3558,
+        "log10_bf": 1.46,
+        "ll_unif59": -118.2486,
+        "delta_ll_vs_unif59": 6.1192,
+        "log10_bf_vs_unif59": 2.66,
+        "posterior_6way_1pct_prior": 0.56927,
+        "languages": {
+          "semitic": {
+            "ll": -112.1294,
+            "raw_ll": -63.547,
+            "z_perm_13": 3.053,
+            "p_perm_13": 0.0025,
+            "z_perm_59": 4.119,
+            "p_perm_59": 0.0005,
+            "z_domain": 1.966,
+            "p_domain": 0.02599
+          },
+          "greek": {
+            "ll": -121.0052,
+            "raw_ll": -72.4755,
+            "z_perm_13": 0.746,
+            "p_perm_13": 0.23288,
+            "z_perm_59": 0.219,
+            "p_perm_59": 0.4073,
+            "z_domain": 0.043,
+            "p_domain": 0.47526
+          },
+          "anatolian": {
+            "ll": -119.1613,
+            "raw_ll": -70.5259,
+            "z_perm_13": 0.765,
+            "p_perm_13": 0.22739,
+            "z_perm_59": 1.102,
+            "p_perm_59": 0.13843,
+            "z_domain": -0.41,
+            "p_domain": 0.65017
+          },
+          "hurrian": {
+            "ll": -115.4852,
+            "raw_ll": -66.9618,
+            "z_perm_13": 2.494,
+            "p_perm_13": 0.009,
+            "z_perm_59": 2.655,
+            "p_perm_59": 0.0075,
+            "z_domain": 0.717,
+            "p_domain": 0.23038
+          },
+          "egyptian": {
+            "ll": -121.2406,
+            "raw_ll": -73.1491,
+            "z_perm_13": -0.216,
+            "p_perm_13": 0.5927,
+            "z_perm_59": 0.05,
+            "p_perm_59": 0.47076,
+            "z_domain": -0.234,
+            "p_domain": 0.58621
+          }
+        }
+      },
+      "F2_ALL_ZERO_LB_31": {
+        "tier": "F2_ALL_ZERO_LB_31",
+        "scope": "beta=3.0",
+        "n": 31,
+        "n_domains": 9,
+        "winner": "semitic",
+        "runner_up": "hurrian",
+        "delta_ll": 3.3509,
+        "log10_bf": 1.46,
+        "ll_unif59": -126.4037,
+        "delta_ll_vs_unif59": 5.8897,
+        "log10_bf_vs_unif59": 2.56,
+        "posterior_6way_1pct_prior": 0.56302,
+        "languages": {
+          "semitic": {
+            "ll": -120.514,
+            "raw_ll": -68.5725,
+            "z_perm_13": 3.05,
+            "p_perm_13": 0.0025,
+            "z_perm_59": 4.03,
+            "p_perm_59": 0.0005,
+            "z_domain": 1.892,
+            "p_domain": 0.02999
+          },
+          "greek": {
+            "ll": -128.9343,
+            "raw_ll": -77.0548,
+            "z_perm_13": 0.916,
+            "p_perm_13": 0.17691,
+            "z_perm_59": 0.396,
+            "p_perm_59": 0.33983,
+            "z_domain": -0.028,
+            "p_domain": 0.51224
+          },
+          "anatolian": {
+            "ll": -127.4839,
+            "raw_ll": -75.4924,
+            "z_perm_13": 0.876,
+            "p_perm_13": 0.1979,
+            "z_perm_59": 1.091,
+            "p_perm_59": 0.14293,
+            "z_domain": -0.669,
+            "p_domain": 0.74863
+          },
+          "hurrian": {
+            "ll": -123.8649,
+            "raw_ll": -72.0147,
+            "z_perm_13": 2.513,
+            "p_perm_13": 0.009,
+            "z_perm_59": 2.619,
+            "p_perm_59": 0.0085,
+            "z_domain": 0.321,
+            "p_domain": 0.38231
+          },
+          "egyptian": {
+            "ll": -128.9444,
+            "raw_ll": -77.5008,
+            "z_perm_13": -0.012,
+            "p_perm_13": 0.48476,
+            "z_perm_59": 0.345,
+            "p_perm_59": 0.36332,
+            "z_domain": -0.242,
+            "p_domain": 0.58621
+          }
+        }
+      },
+      "F2_FULL_36": {
+        "tier": "F2_FULL_36",
+        "scope": "beta=3.0",
+        "n": 36,
+        "n_domains": 9,
+        "winner": "semitic",
+        "runner_up": "hurrian",
+        "delta_ll": 1.8487,
+        "log10_bf": 0.8,
+        "ll_unif59": -150.8689,
+        "delta_ll_vs_unif59": 5.7883,
+        "log10_bf_vs_unif59": 2.51,
+        "posterior_6way_1pct_prior": 0.23194,
+        "languages": {
+          "semitic": {
+            "ll": -145.0806,
+            "raw_ll": -80.6716,
+            "z_perm_13": 2.899,
+            "p_perm_13": 0.003,
+            "z_perm_59": 3.783,
+            "p_perm_59": 0.0005,
+            "z_domain": 1.451,
+            "p_domain": 0.07446
+          },
+          "greek": {
+            "ll": -152.4356,
+            "raw_ll": -87.9797,
+            "z_perm_13": 1.486,
+            "p_perm_13": 0.07346,
+            "z_perm_59": 0.931,
+            "p_perm_59": 0.17641,
+            "z_domain": 0.293,
+            "p_domain": 0.38181
+          },
+          "anatolian": {
+            "ll": -150.1895,
+            "raw_ll": -85.7312,
+            "z_perm_13": 1.379,
+            "p_perm_13": 0.08196,
+            "z_perm_59": 1.842,
+            "p_perm_59": 0.03648,
+            "z_domain": -0.394,
+            "p_domain": 0.65567
+          },
+          "hurrian": {
+            "ll": -146.9293,
+            "raw_ll": -82.6324,
+            "z_perm_13": 2.764,
+            "p_perm_13": 0.004,
+            "z_perm_59": 3.06,
+            "p_perm_59": 0.0025,
+            "z_domain": 0.658,
+            "p_domain": 0.26487
+          },
+          "egyptian": {
+            "ll": -154.8439,
+            "raw_ll": -90.9883,
+            "z_perm_13": -0.6,
+            "p_perm_13": 0.72914,
+            "z_perm_59": -0.057,
+            "p_perm_59": 0.50825,
+            "z_domain": -0.544,
+            "p_domain": 0.70715
+          }
+        }
+      }
+    },
+    "beta_4.5": {
+      "LB_CAL_VERIFIED_18": {
+        "tier": "LB_CAL_VERIFIED_18",
+        "scope": "beta=4.5",
+        "n": 18,
+        "n_domains": 6,
+        "winner": "greek",
+        "runner_up": "semitic",
+        "delta_ll": 14.8001,
+        "log10_bf": 6.43,
+        "ll_unif59": -73.3957,
+        "delta_ll_vs_unif59": 22.9383,
+        "log10_bf_vs_unif59": 9.96,
+        "posterior_6way_1pct_prior": 0.99999,
+        "languages": {
+          "semitic": {
+            "ll": -65.2575,
+            "raw_ll": -48.509,
+            "z_perm_13": 3.358,
+            "p_perm_13": 0.001,
+            "z_perm_59": 4.264,
+            "p_perm_59": 0.0005,
+            "z_domain": 2.725,
+            "p_domain": 0.002
+          },
+          "greek": {
+            "ll": -50.4573,
+            "raw_ll": -33.8987,
+            "z_perm_13": 6.449,
+            "p_perm_13": 0.0005,
+            "z_perm_59": 8.342,
+            "p_perm_59": 0.0005,
+            "z_domain": 5.465,
+            "p_domain": 0.0005
+          },
+          "anatolian": {
+            "ll": -72.922,
+            "raw_ll": -56.273,
+            "z_perm_13": 1.752,
+            "p_perm_13": 0.04048,
+            "z_perm_59": 2.333,
+            "p_perm_59": 0.01249,
+            "z_domain": -0.316,
+            "p_domain": 0.61819
+          },
+          "hurrian": {
+            "ll": -71.7787,
+            "raw_ll": -55.7409,
+            "z_perm_13": 2.411,
+            "p_perm_13": 0.007,
+            "z_perm_59": 2.634,
+            "p_perm_59": 0.006,
+            "z_domain": 0.622,
+            "p_domain": 0.27086
+          },
+          "egyptian": {
+            "ll": -74.7781,
+            "raw_ll": -58.7444,
+            "z_perm_13": 1.263,
+            "p_perm_13": 0.11394,
+            "z_perm_59": 1.851,
+            "p_perm_59": 0.03398,
+            "z_domain": 1.232,
+            "p_domain": 0.10745
+          }
+        }
+      },
+      "F2_BASE_10": {
+        "tier": "F2_BASE_10",
+        "scope": "beta=4.5",
+        "n": 10,
+        "n_domains": 3,
+        "winner": "semitic",
+        "runner_up": "hurrian",
+        "delta_ll": 9.1629,
+        "log10_bf": 3.98,
+        "ll_unif59": -40.7754,
+        "delta_ll_vs_unif59": 6.9366,
+        "log10_bf_vs_unif59": 3.01,
+        "posterior_6way_1pct_prior": 0.97875,
+        "languages": {
+          "semitic": {
+            "ll": -33.8388,
+            "raw_ll": -24.6822,
+            "z_perm_13": 3.75,
+            "p_perm_13": 0.001,
+            "z_perm_59": 4.354,
+            "p_perm_59": 0.0005,
+            "z_domain": 2.308,
+            "p_domain": 0.01249
+          },
+          "greek": {
+            "ll": -47.5039,
+            "raw_ll": -38.4091,
+            "z_perm_13": -0.653,
+            "p_perm_13": 0.74063,
+            "z_perm_59": -1.074,
+            "p_perm_59": 0.85557,
+            "z_domain": -0.886,
+            "p_domain": 0.83258
+          },
+          "anatolian": {
+            "ll": -45.2951,
+            "raw_ll": -36.0883,
+            "z_perm_13": -0.419,
+            "p_perm_13": 0.63968,
+            "z_perm_59": -0.34,
+            "p_perm_59": 0.62419,
+            "z_domain": -0.65,
+            "p_domain": 0.72914
+          },
+          "hurrian": {
+            "ll": -43.0017,
+            "raw_ll": -33.7948,
+            "z_perm_13": 0.86,
+            "p_perm_13": 0.2034,
+            "z_perm_59": 0.845,
+            "p_perm_59": 0.1974,
+            "z_domain": 1.172,
+            "p_domain": 0.14743
+          },
+          "egyptian": {
+            "ll": -45.5103,
+            "raw_ll": -36.5753,
+            "z_perm_13": -0.295,
+            "p_perm_13": 0.6027,
+            "z_perm_59": -0.295,
+            "p_perm_59": 0.6002,
+            "z_domain": 0.1,
+            "p_domain": 0.37981
+          }
+        }
+      },
+      "F2_ALL_ULTRA_29": {
+        "tier": "F2_ALL_ULTRA_29",
+        "scope": "beta=4.5",
+        "n": 29,
+        "n_domains": 8,
+        "winner": "semitic",
+        "runner_up": "hurrian",
+        "delta_ll": 7.3786,
+        "log10_bf": 3.2,
+        "ll_unif59": -118.2486,
+        "delta_ll_vs_unif59": 5.5535,
+        "log10_bf_vs_unif59": 2.41,
+        "posterior_6way_1pct_prior": 0.91821,
+        "languages": {
+          "semitic": {
+            "ll": -112.6951,
+            "raw_ll": -86.0499,
+            "z_perm_13": 3.133,
+            "p_perm_13": 0.0025,
+            "z_perm_59": 4.135,
+            "p_perm_59": 0.0005,
+            "z_domain": 2.101,
+            "p_domain": 0.01999
+          },
+          "greek": {
+            "ll": -128.8188,
+            "raw_ll": -102.2645,
+            "z_perm_13": 0.907,
+            "p_perm_13": 0.18241,
+            "z_perm_59": 0.411,
+            "p_perm_59": 0.33233,
+            "z_domain": 0.11,
+            "p_domain": 0.45277
+          },
+          "anatolian": {
+            "ll": -126.8501,
+            "raw_ll": -100.1198,
+            "z_perm_13": 0.725,
+            "p_perm_13": 0.23588,
+            "z_perm_59": 0.973,
+            "p_perm_59": 0.16592,
+            "z_domain": -0.527,
+            "p_domain": 0.69615
+          },
+          "hurrian": {
+            "ll": -120.0736,
+            "raw_ll": -93.6146,
+            "z_perm_13": 2.507,
+            "p_perm_13": 0.0085,
+            "z_perm_59": 2.654,
+            "p_perm_59": 0.008,
+            "z_domain": 0.839,
+            "p_domain": 0.1949
+          },
+          "egyptian": {
+            "ll": -130.4005,
+            "raw_ll": -104.7558,
+            "z_perm_13": -0.234,
+            "p_perm_13": 0.6032,
+            "z_perm_59": -0.024,
+            "p_perm_59": 0.49925,
+            "z_domain": -0.274,
+            "p_domain": 0.6072
+          }
+        }
+      },
+      "F2_ALL_ZERO_LB_31": {
+        "tier": "F2_ALL_ZERO_LB_31",
+        "scope": "beta=4.5",
+        "n": 31,
+        "n_domains": 9,
+        "winner": "semitic",
+        "runner_up": "hurrian",
+        "delta_ll": 7.3837,
+        "log10_bf": 3.21,
+        "ll_unif59": -126.4037,
+        "delta_ll_vs_unif59": 4.6372,
+        "log10_bf_vs_unif59": 2.01,
+        "posterior_6way_1pct_prior": 0.83051,
+        "languages": {
+          "semitic": {
+            "ll": -121.7664,
+            "raw_ll": -93.2699,
+            "z_perm_13": 3.091,
+            "p_perm_13": 0.0025,
+            "z_perm_59": 4.0,
+            "p_perm_59": 0.0005,
+            "z_domain": 1.969,
+            "p_domain": 0.02549
+          },
+          "greek": {
+            "ll": -136.9673,
+            "raw_ll": -108.5755,
+            "z_perm_13": 1.079,
+            "p_perm_13": 0.14493,
+            "z_perm_59": 0.579,
+            "p_perm_59": 0.27986,
+            "z_domain": 0.069,
+            "p_domain": 0.46777
+          },
+          "anatolian": {
+            "ll": -135.5174,
+            "raw_ll": -106.9388,
+            "z_perm_13": 0.869,
+            "p_perm_13": 0.1969,
+            "z_perm_59": 1.005,
+            "p_perm_59": 0.16492,
+            "z_domain": -0.743,
+            "p_domain": 0.76912
+          },
+          "hurrian": {
+            "ll": -129.1502,
+            "raw_ll": -100.9046,
+            "z_perm_13": 2.509,
+            "p_perm_13": 0.009,
+            "z_perm_59": 2.598,
+            "p_perm_59": 0.008,
+            "z_domain": 0.4,
+            "p_domain": 0.34883
+          },
+          "egyptian": {
+            "ll": -138.1737,
+            "raw_ll": -110.6947,
+            "z_perm_13": -0.027,
+            "p_perm_13": 0.49225,
+            "z_perm_59": 0.26,
+            "p_perm_59": 0.3913,
+            "z_domain": -0.276,
+            "p_domain": 0.6002
+          }
+        }
+      },
+      "F2_FULL_36": {
+        "tier": "F2_FULL_36",
+        "scope": "beta=4.5",
+        "n": 36,
+        "n_domains": 9,
+        "winner": "semitic",
+        "runner_up": "hurrian",
+        "delta_ll": 4.4367,
+        "log10_bf": 1.93,
+        "ll_unif59": -150.8689,
+        "delta_ll_vs_unif59": 3.4876,
+        "log10_bf_vs_unif59": 1.51,
+        "posterior_6way_1pct_prior": 0.54328,
+        "languages": {
+          "semitic": {
+            "ll": -147.3813,
+            "raw_ll": -110.5498,
+            "z_perm_13": 2.893,
+            "p_perm_13": 0.0035,
+            "z_perm_59": 3.704,
+            "p_perm_59": 0.0005,
+            "z_domain": 1.518,
+            "p_domain": 0.06497
+          },
+          "greek": {
+            "ll": -160.1612,
+            "raw_ll": -123.2915,
+            "z_perm_13": 1.69,
+            "p_perm_13": 0.04698,
+            "z_perm_59": 1.16,
+            "p_perm_59": 0.12494,
+            "z_domain": 0.402,
+            "p_domain": 0.34183
+          },
+          "anatolian": {
+            "ll": -157.3633,
+            "raw_ll": -120.4472,
+            "z_perm_13": 1.406,
+            "p_perm_13": 0.07746,
+            "z_perm_59": 1.786,
+            "p_perm_59": 0.03898,
+            "z_domain": -0.455,
+            "p_domain": 0.68066
+          },
+          "hurrian": {
+            "ll": -151.818,
+            "raw_ll": -115.321,
+            "z_perm_13": 2.757,
+            "p_perm_13": 0.0045,
+            "z_perm_59": 3.046,
+            "p_perm_59": 0.0025,
+            "z_domain": 0.786,
+            "p_domain": 0.22639
+          },
+          "egyptian": {
+            "ll": -166.516,
+            "raw_ll": -130.7684,
+            "z_perm_13": -0.627,
+            "p_perm_13": 0.73913,
+            "z_perm_59": -0.185,
+            "p_perm_59": 0.55672,
+            "z_domain": -0.601,
+            "p_domain": 0.72664
+          }
+        }
+      }
+    },
+    "beta_6.0": {
+      "LB_CAL_VERIFIED_18": {
+        "tier": "LB_CAL_VERIFIED_18",
+        "scope": "beta=6.0",
+        "n": 18,
+        "n_domains": 6,
+        "winner": "greek",
+        "runner_up": "semitic",
+        "delta_ll": 22.5887,
+        "log10_bf": 9.81,
+        "ll_unif59": -73.3957,
+        "delta_ll_vs_unif59": 28.7419,
+        "log10_bf_vs_unif59": 12.48,
+        "posterior_6way_1pct_prior": 1.0,
+        "languages": {
+          "semitic": {
+            "ll": -67.2424,
+            "raw_ll": -58.1476,
+            "z_perm_13": 3.328,
+            "p_perm_13": 0.001,
+            "z_perm_59": 4.175,
+            "p_perm_59": 0.0005,
+            "z_domain": 2.703,
+            "p_domain": 0.0025
+          },
+          "greek": {
+            "ll": -44.6537,
+            "raw_ll": -35.7359,
+            "z_perm_13": 6.383,
+            "p_perm_13": 0.0005,
+            "z_perm_59": 8.205,
+            "p_perm_59": 0.0005,
+            "z_domain": 5.435,
+            "p_domain": 0.0005
+          },
+          "anatolian": {
+            "ll": -78.9222,
+            "raw_ll": -69.9071,
+            "z_perm_13": 1.75,
+            "p_perm_13": 0.04198,
+            "z_perm_59": 2.301,
+            "p_perm_59": 0.01299,
+            "z_domain": -0.335,
+            "p_domain": 0.62369
+          },
+          "hurrian": {
+            "ll": -76.9443,
+            "raw_ll": -68.8445,
+            "z_perm_13": 2.47,
+            "p_perm_13": 0.005,
+            "z_perm_59": 2.698,
+            "p_perm_59": 0.0045,
+            "z_domain": 0.763,
+            "p_domain": 0.22889
+          },
+          "egyptian": {
+            "ll": -81.99,
+            "raw_ll": -73.7317,
+            "z_perm_13": 1.247,
+            "p_perm_13": 0.11744,
+            "z_perm_59": 1.809,
+            "p_perm_59": 0.03748,
+            "z_domain": 1.165,
+            "p_domain": 0.11744
+          }
+        }
+      },
+      "F2_BASE_10": {
+        "tier": "F2_BASE_10",
+        "scope": "beta=6.0",
+        "n": 10,
+        "n_domains": 3,
+        "winner": "semitic",
+        "runner_up": "hurrian",
+        "delta_ll": 14.6003,
+        "log10_bf": 6.34,
+        "ll_unif59": -40.7754,
+        "delta_ll_vs_unif59": 7.7592,
+        "log10_bf_vs_unif59": 3.37,
+        "posterior_6way_1pct_prior": 0.99161,
+        "languages": {
+          "semitic": {
+            "ll": -33.0162,
+            "raw_ll": -28.102,
+            "z_perm_13": 3.743,
+            "p_perm_13": 0.001,
+            "z_perm_59": 4.263,
+            "p_perm_59": 0.0005,
+            "z_domain": 2.32,
+            "p_domain": 0.008
+          },
+          "greek": {
+            "ll": -54.1437,
+            "raw_ll": -49.2921,
+            "z_perm_13": -0.58,
+            "p_perm_13": 0.71614,
+            "z_perm_59": -0.983,
+            "p_perm_59": 0.83858,
+            "z_domain": -0.837,
+            "p_domain": 0.8021
+          },
+          "anatolian": {
+            "ll": -50.4559,
+            "raw_ll": -45.5009,
+            "z_perm_13": -0.307,
+            "p_perm_13": 0.6027,
+            "z_perm_59": -0.275,
+            "p_perm_59": 0.5992,
+            "z_domain": -0.569,
+            "p_domain": 0.68766
+          },
+          "hurrian": {
+            "ll": -47.6165,
+            "raw_ll": -42.6549,
+            "z_perm_13": 0.89,
+            "p_perm_13": 0.1989,
+            "z_perm_59": 0.858,
+            "p_perm_59": 0.1954,
+            "z_domain": 1.191,
+            "p_domain": 0.14143
+          },
+          "egyptian": {
+            "ll": -51.2657,
+            "raw_ll": -46.693,
+            "z_perm_13": -0.251,
+            "p_perm_13": 0.5917,
+            "z_perm_59": -0.272,
+            "p_perm_59": 0.5912,
+            "z_domain": 0.068,
+            "p_domain": 0.38981
+          }
+        }
+      },
+      "F2_ALL_ULTRA_29": {
+        "tier": "F2_ALL_ULTRA_29",
+        "scope": "beta=6.0",
+        "n": 29,
+        "n_domains": 8,
+        "winner": "semitic",
+        "runner_up": "hurrian",
+        "delta_ll": 11.8212,
+        "log10_bf": 5.13,
+        "ll_unif59": -118.2486,
+        "delta_ll_vs_unif59": -1.5478,
+        "log10_bf_vs_unif59": -0.67,
+        "posterior_6way_1pct_prior": 0.01063,
+        "languages": {
+          "semitic": {
+            "ll": -119.7964,
+            "raw_ll": -105.4665,
+            "z_perm_13": 3.106,
+            "p_perm_13": 0.0025,
+            "z_perm_59": 4.024,
+            "p_perm_59": 0.0005,
+            "z_domain": 2.102,
+            "p_domain": 0.01899
+          },
+          "greek": {
+            "ll": -143.4481,
+            "raw_ll": -129.2135,
+            "z_perm_13": 0.996,
+            "p_perm_13": 0.16242,
+            "z_perm_59": 0.517,
+            "p_perm_59": 0.29635,
+            "z_domain": 0.153,
+            "p_domain": 0.43378
+          },
+          "anatolian": {
+            "ll": -141.4259,
+            "raw_ll": -127.0099,
+            "z_perm_13": 0.734,
+            "p_perm_13": 0.23338,
+            "z_perm_59": 0.923,
+            "p_perm_59": 0.17941,
+            "z_domain": -0.554,
+            "p_domain": 0.70865
+          },
+          "hurrian": {
+            "ll": -131.6175,
+            "raw_ll": -117.6627,
+            "z_perm_13": 2.515,
+            "p_perm_13": 0.009,
+            "z_perm_59": 2.646,
+            "p_perm_59": 0.0075,
+            "z_domain": 0.915,
+            "p_domain": 0.17291
+          },
+          "egyptian": {
+            "ll": -146.8355,
+            "raw_ll": -133.9107,
+            "z_perm_13": -0.203,
+            "p_perm_13": 0.58771,
+            "z_perm_59": -0.03,
+            "p_perm_59": 0.50475,
+            "z_domain": -0.257,
+            "p_domain": 0.5992
+          }
+        }
+      },
+      "F2_ALL_ZERO_LB_31": {
+        "tier": "F2_ALL_ZERO_LB_31",
+        "scope": "beta=6.0",
+        "n": 31,
+        "n_domains": 9,
+        "winner": "semitic",
+        "runner_up": "hurrian",
+        "delta_ll": 11.8506,
+        "log10_bf": 5.15,
+        "ll_unif59": -126.4037,
+        "delta_ll_vs_unif59": -3.6861,
+        "log10_bf_vs_unif59": -1.6,
+        "posterior_6way_1pct_prior": 0.00126,
+        "languages": {
+          "semitic": {
+            "ll": -130.0898,
+            "raw_ll": -114.7576,
+            "z_perm_13": 3.031,
+            "p_perm_13": 0.0025,
+            "z_perm_59": 3.857,
+            "p_perm_59": 0.0005,
+            "z_domain": 1.925,
+            "p_domain": 0.03098
+          },
+          "greek": {
+            "ll": -152.2887,
+            "raw_ll": -137.0657,
+            "z_perm_13": 1.161,
+            "p_perm_13": 0.12744,
+            "z_perm_59": 0.675,
+            "p_perm_59": 0.25687,
+            "z_domain": 0.122,
+            "p_domain": 0.43878
+          },
+          "anatolian": {
+            "ll": -150.7079,
+            "raw_ll": -135.2921,
+            "z_perm_13": 0.908,
+            "p_perm_13": 0.18691,
+            "z_perm_59": 0.993,
+            "p_perm_59": 0.16492,
+            "z_domain": -0.732,
+            "p_domain": 0.76762
+          },
+          "hurrian": {
+            "ll": -141.9404,
+            "raw_ll": -127.0762,
+            "z_perm_13": 2.505,
+            "p_perm_13": 0.009,
+            "z_perm_59": 2.576,
+            "p_perm_59": 0.0075,
+            "z_domain": 0.449,
+            "p_domain": 0.33133
+          },
+          "egyptian": {
+            "ll": -155.1932,
+            "raw_ll": -141.2866,
+            "z_perm_13": -0.008,
+            "p_perm_13": 0.48276,
+            "z_perm_59": 0.233,
+            "p_perm_59": 0.4033,
+            "z_domain": -0.265,
+            "p_domain": 0.5937
+          }
+        }
+      },
+      "F2_FULL_36": {
+        "tier": "F2_FULL_36",
+        "scope": "beta=6.0",
+        "n": 36,
+        "n_domains": 9,
+        "winner": "semitic",
+        "runner_up": "hurrian",
+        "delta_ll": 7.443,
+        "log10_bf": 3.23,
+        "ll_unif59": -150.8689,
+        "delta_ll_vs_unif59": -6.7339,
+        "log10_bf_vs_unif59": -2.92,
+        "posterior_6way_1pct_prior": 6e-05,
+        "languages": {
+          "semitic": {
+            "ll": -157.6028,
+            "raw_ll": -136.6759,
+            "z_perm_13": 2.818,
+            "p_perm_13": 0.004,
+            "z_perm_59": 3.556,
+            "p_perm_59": 0.0005,
+            "z_domain": 1.48,
+            "p_domain": 0.06997
+          },
+          "greek": {
+            "ll": -175.9136,
+            "raw_ll": -154.9278,
+            "z_perm_13": 1.783,
+            "p_perm_13": 0.03798,
+            "z_perm_59": 1.276,
+            "p_perm_59": 0.10345,
+            "z_domain": 0.455,
+            "p_domain": 0.31884
+          },
+          "anatolian": {
+            "ll": -172.397,
+            "raw_ll": -151.3782,
+            "z_perm_13": 1.448,
+            "p_perm_13": 0.07546,
+            "z_perm_59": 1.774,
+            "p_perm_59": 0.04298,
+            "z_domain": -0.443,
+            "p_domain": 0.67566
+          },
+          "hurrian": {
+            "ll": -165.0458,
+            "raw_ll": -144.7448,
+            "z_perm_13": 2.746,
+            "p_perm_13": 0.0035,
+            "z_perm_59": 3.019,
+            "p_perm_59": 0.0025,
+            "z_domain": 0.853,
+            "p_domain": 0.2024
+          },
+          "egyptian": {
+            "ll": -187.3116,
+            "raw_ll": -167.8414,
+            "z_perm_13": -0.618,
+            "p_perm_13": 0.73463,
+            "z_perm_59": -0.239,
+            "p_perm_59": 0.57371,
+            "z_domain": -0.61,
+            "p_domain": 0.73213
+          }
+        }
+      }
+    }
+  },
+  "part3c_consonant_only_control": {
+    "LB_CAL_VERIFIED_18": {
+      "tier": "LB_CAL_VERIFIED_18_CONSONANT_ONLY",
+      "scope": "Protocol C consonant-series-only (beta=6.0)",
+      "n": 18,
+      "n_domains": 6,
+      "winner": "greek",
+      "runner_up": "semitic",
+      "delta_ll": 15.6972,
+      "log10_bf": 6.82,
+      "ll_unif59": -73.3957,
+      "delta_ll_vs_unif59": 15.1573,
+      "log10_bf_vs_unif59": 6.58,
+      "posterior_6way_1pct_prior": 0.99999,
+      "languages": {
+        "semitic": {
+          "ll": -73.9355,
+          "raw_ll": -44.6662,
+          "z_perm_13": 3.045,
+          "p_perm_13": 0.002,
+          "z_perm_59": 2.891,
+          "p_perm_59": 0.003,
+          "z_domain": 2.312,
+          "p_domain": 0.0085
+        },
+        "greek": {
+          "ll": -58.2383,
+          "raw_ll": -29.4579,
+          "z_perm_13": 4.549,
+          "p_perm_13": 0.0005,
+          "z_perm_59": 4.878,
+          "p_perm_59": 0.0005,
+          "z_domain": 3.563,
+          "p_domain": 0.0005
+        },
+        "anatolian": {
+          "ll": -81.8416,
+          "raw_ll": -52.7437,
+          "z_perm_13": 2.209,
+          "p_perm_13": 0.01299,
+          "z_perm_59": 2.214,
+          "p_perm_59": 0.01199,
+          "z_domain": -0.06,
+          "p_domain": 0.51924
+        },
+        "hurrian": {
+          "ll": -81.2953,
+          "raw_ll": -52.7465,
+          "z_perm_13": 2.461,
+          "p_perm_13": 0.007,
+          "z_perm_59": 2.451,
+          "p_perm_59": 0.008,
+          "z_domain": 1.348,
+          "p_domain": 0.11144
+        },
+        "egyptian": {
+          "ll": -88.7457,
+          "raw_ll": -61.0492,
+          "z_perm_13": 1.388,
+          "p_perm_13": 0.08046,
+          "z_perm_59": 1.453,
+          "p_perm_59": 0.06997,
+          "z_domain": 0.804,
+          "p_domain": 0.17691
+        }
+      }
+    },
+    "F2_BASE_10": {
+      "tier": "F2_BASE_10_CONSONANT_ONLY",
+      "scope": "Protocol C consonant-series-only (beta=6.0)",
+      "n": 10,
+      "n_domains": 3,
+      "winner": "semitic",
+      "runner_up": "anatolian",
+      "delta_ll": 9.3879,
+      "log10_bf": 4.08,
+      "ll_unif59": -40.7754,
+      "delta_ll_vs_unif59": -3.287,
+      "log10_bf_vs_unif59": -1.43,
+      "posterior_6way_1pct_prior": 0.00188,
+      "languages": {
+        "semitic": {
+          "ll": -44.0624,
+          "raw_ll": -28.1799,
+          "z_perm_13": 1.754,
+          "p_perm_13": 0.03848,
+          "z_perm_59": 1.31,
+          "p_perm_59": 0.08196,
+          "z_domain": 1.066,
+          "p_domain": 0.1929
+        },
+        "greek": {
+          "ll": -55.9735,
+          "raw_ll": -40.2827,
+          "z_perm_13": -0.086,
+          "p_perm_13": 0.5927,
+          "z_perm_59": -0.182,
+          "p_perm_59": 0.61819,
+          "z_domain": 0.544,
+          "p_domain": 0.32234
+        },
+        "anatolian": {
+          "ll": -53.4503,
+          "raw_ll": -37.4773,
+          "z_perm_13": 0.082,
+          "p_perm_13": 0.51974,
+          "z_perm_59": -0.178,
+          "p_perm_59": 0.6087,
+          "z_domain": 0.308,
+          "p_domain": 0.46627
+        },
+        "hurrian": {
+          "ll": -55.3699,
+          "raw_ll": -39.3644,
+          "z_perm_13": 0.468,
+          "p_perm_13": 0.36432,
+          "z_perm_59": 0.226,
+          "p_perm_59": 0.45077,
+          "z_domain": 0.984,
+          "p_domain": 0.23538
+        },
+        "egyptian": {
+          "ll": -55.3504,
+          "raw_ll": -39.7307,
+          "z_perm_13": 0.069,
+          "p_perm_13": 0.52424,
+          "z_perm_59": -0.056,
+          "p_perm_59": 0.54923,
+          "z_domain": 0.843,
+          "p_domain": 0.14943
+        }
+      }
+    },
+    "F2_ALL_ULTRA_29": {
+      "tier": "F2_ALL_ULTRA_29_CONSONANT_ONLY",
+      "scope": "Protocol C consonant-series-only (beta=6.0)",
+      "n": 29,
+      "n_domains": 8,
+      "winner": "semitic",
+      "runner_up": "hurrian",
+      "delta_ll": 1.612,
+      "log10_bf": 0.7,
+      "ll_unif59": -118.2486,
+      "delta_ll_vs_unif59": -22.31,
+      "log10_bf_vs_unif59": -9.69,
+      "posterior_6way_1pct_prior": 0.0,
+      "languages": {
+        "semitic": {
+          "ll": -140.5586,
+          "raw_ll": -94.3143,
+          "z_perm_13": 1.908,
+          "p_perm_13": 0.02899,
+          "z_perm_59": 1.787,
+          "p_perm_59": 0.03648,
+          "z_domain": 0.726,
+          "p_domain": 0.22889
+        },
+        "greek": {
+          "ll": -155.237,
+          "raw_ll": -109.2901,
+          "z_perm_13": 0.785,
+          "p_perm_13": 0.22189,
+          "z_perm_59": 0.561,
+          "p_perm_59": 0.30035,
+          "z_domain": 0.292,
+          "p_domain": 0.38231
+        },
+        "anatolian": {
+          "ll": -154.0389,
+          "raw_ll": -107.5307,
+          "z_perm_13": 1.08,
+          "p_perm_13": 0.14743,
+          "z_perm_59": 0.721,
+          "p_perm_59": 0.22989,
+          "z_domain": 0.023,
+          "p_domain": 0.48776
+        },
+        "hurrian": {
+          "ll": -142.1707,
+          "raw_ll": -95.6082,
+          "z_perm_13": 2.495,
+          "p_perm_13": 0.0075,
+          "z_perm_59": 2.446,
+          "p_perm_59": 0.009,
+          "z_domain": 1.371,
+          "p_domain": 0.09095
+        },
+        "egyptian": {
+          "ll": -156.5857,
+          "raw_ll": -111.6657,
+          "z_perm_13": 0.543,
+          "p_perm_13": 0.29985,
+          "z_perm_59": 0.46,
+          "p_perm_59": 0.32234,
+          "z_domain": 0.693,
+          "p_domain": 0.23588
+        }
+      }
+    },
+    "F2_FULL_36": {
+      "tier": "F2_FULL_36_CONSONANT_ONLY",
+      "scope": "Protocol C consonant-series-only (beta=6.0)",
+      "n": 36,
+      "n_domains": 9,
+      "winner": "semitic",
+      "runner_up": "hurrian",
+      "delta_ll": 1.0018,
+      "log10_bf": 0.44,
+      "ll_unif59": -150.8689,
+      "delta_ll_vs_unif59": -26.745,
+      "log10_bf_vs_unif59": -11.62,
+      "posterior_6way_1pct_prior": 0.0,
+      "languages": {
+        "semitic": {
+          "ll": -177.6139,
+          "raw_ll": -118.101,
+          "z_perm_13": 1.828,
+          "p_perm_13": 0.03948,
+          "z_perm_59": 1.753,
+          "p_perm_59": 0.04098,
+          "z_domain": 0.322,
+          "p_domain": 0.37481
+        },
+        "greek": {
+          "ll": -192.5032,
+          "raw_ll": -133.6593,
+          "z_perm_13": 1.115,
+          "p_perm_13": 0.14093,
+          "z_perm_59": 0.915,
+          "p_perm_59": 0.1979,
+          "z_domain": 0.384,
+          "p_domain": 0.35532
+        },
+        "anatolian": {
+          "ll": -185.5747,
+          "raw_ll": -125.8221,
+          "z_perm_13": 1.661,
+          "p_perm_13": 0.05347,
+          "z_perm_59": 1.423,
+          "p_perm_59": 0.08646,
+          "z_domain": 0.019,
+          "p_domain": 0.50725
+        },
+        "hurrian": {
+          "ll": -178.6157,
+          "raw_ll": -119.381,
+          "z_perm_13": 2.568,
+          "p_perm_13": 0.0045,
+          "z_perm_59": 2.62,
+          "p_perm_59": 0.0045,
+          "z_domain": 1.136,
+          "p_domain": 0.14393
+        },
+        "egyptian": {
+          "ll": -205.9509,
+          "raw_ll": -147.6922,
+          "z_perm_13": -0.065,
+          "p_perm_13": 0.52524,
+          "z_perm_59": -0.209,
+          "p_perm_59": 0.57021,
+          "z_domain": 0.035,
+          "p_domain": 0.47926
+        }
+      }
+    }
+  }
+}

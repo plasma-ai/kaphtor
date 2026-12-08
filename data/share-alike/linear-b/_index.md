@@ -1,20 +1,28 @@
 ---
 name: data/share-alike/linear-b
-title: Linear B tokens of Pylos and Knossos
-desc: The syllabic tokens of the Pylos and Knossos Linear B tablets, each with its tablet, line, place and its status against DAMOS, CC BY-NC-SA 4.0.
+title: Linear B control corpus and onomasticon
+desc: Linear B syllabic tokens of Pylos and Knossos plus the firewalled Linear B onomasticon control layer (3,537 entries, 358 curated overrides, 983 source-level comparisons), CC BY-NC-SA 4.0 / CC BY 4.0.
 tags: [data, linear-b]
 license: CC BY-NC-SA 4.0
 created: 2026-11-23T15:30:00Z
-updated: 2026-11-23T15:30:00Z
+updated: 2026-12-11T23:20:53Z
 ---
 
-# Linear B tokens of Pylos and Knossos
+# Linear B control corpus and onomasticon
 
 [[data/share-alike/_index|..]]
+
+[[data/share-alike/linear-b/MANIFEST.json|MANIFEST.json]]: Licence policy, closed-source pointer rules, works cited, counts, and SHA-256 pins.
+
+[[data/share-alike/linear-b/linear_b_onomasticon.json|linear_b_onomasticon.json]]: Firewalled Linear B onomasticon control layer (3,537 entries: 2,664 intact [2,656 active + 8 DMic Supl. 2020 suppressed], 873 fragmentary/editorial; citation pointers only, no closed-source prose).
+
+[[data/share-alike/linear-b/linear_b_onomasticon_overrides.json|linear_b_onomasticon_overrides.json]]: Hand-curated scholarly adjudications, rival etymologies, and source-level `compared_forms` for the Linear B onomasticon (358 overrides—111 affiliation curations and 310 entries carrying 983 compared forms, CC BY 4.0).
 
 [[data/share-alike/linear-b/linear_b_tokens.jsonl|linear_b_tokens.jsonl]]: One row per syllabic token of a Pylos or Knossos tablet, in tablet, line and token order (13,254).
 
 ***
+
+## Linear B tokens (`linear_b_tokens.jsonl`)
 
 `linear_b_tokens.jsonl` holds 13,254 rows from 3,677 tablets: 7,107 from Pylos and 6,147 from Knossos. The language
 identification suite in `models/language-id-kernel/` reads it as its Linear B control: real tablets, whose language
@@ -36,12 +44,38 @@ DAMOS under its number and at least 90% of its tokens match DAMOS's. `DAMOS_VERI
 `ARIADNE_VERIFIED_RTI` (14); those rows keep their place and their marks, and their text is left out. The suite uses
 the 7,883 rows that are both `clean` and verified against DAMOS, and counts the rest as left out.
 
-**Sources.** DAMOS, the Database of Mycenaean at Oslo (Federico Aurora, University of Oslo;
-https://damos.hf.uio.no), CC BY-NC-SA 4.0: cite Aurora, F. (2015), "DAMOS (Database of Mycenaean at Oslo).
-Annotating a fragmentarily attested language", *Procedia - Social and Behavioral Sciences* 198, 21–31. The
-transliterations were first taken from LiBER, Linear B Electronic Resources (Maurizio Del Freo and Francesco Di
-Filippo, CNR; https://liber.cnr.it), which states no licence, and then checked tablet by tablet against DAMOS. For
-non-commercial use; anything derived from this file carries the same terms.
-
 **Build.** `models/language-id-kernel/build_shipped_inputs.py --linear-b` cuts the file from the full token list;
 with `--check` it compares the two and writes nothing.
+
+## Linear B onomasticon (`linear_b_onomasticon.json` & `linear_b_onomasticon_overrides.json`)
+
+A strictly firewalled Mycenaean proper-name baseline ([[docs/linear-b-onomasticon|guide]]): 3,537 entries built from
+the 5-authority union (DMic I–II, DMic Suplemento 2020, Killen 2024 Glossary, Ventris & Chadwick 1956, `linearb.xyz`),
+joined to DAMOS occurrence counts, scribal hands, undeciphered signs (`*18`–`*89`), Nakassis (2013) Pylos
+prosopography (861 entries across 17 social/economic roles), prosopographical strata (`kn_ap`, `kn_da_dg`, `kn_rct`,
+`kn_collectors`, `kn_d_dual_role`, `py_an`, `py_cn`, `py_jn`), 17 morphological registries, human-readable
+`name_categories` (`personal_name`, `place_name`, `theonym`, `ethnonym`, `patronymic`, `ox_name`) and `gender`, and
+read-only Linear A counterparts (`la_counterpart`).
+
+No verbatim prose from closed scholarly works ships: DMic I–II, DMic Supl. 2020, Killen 2024, Nakassis 2013,
+Ventris & Chadwick 1956, and `linearb.xyz` are represented strictly as structured pointers (work, lemma, printed page,
+certainty grade, family tags, roles, places, provinces, and distinct-individual counts). Linear A readings never
+auto-assign Linear B `language_affiliation`.
+
+**Query and validate:**
+
+```bash
+uv run --no-sync python tools/linear_a/linear_b_query.py onomasticon --category theonym --intact-only
+uv run --no-sync python tools/linear_a/linear_b_query.py onomasticon-analyze e-te-wo-ke-re-we-i-jo
+uv run --no-sync python tools/linear_a/linear_b_query.py onomasticon-firth --kn-regions
+uv run --no-sync python tools/linear_a/lq.py lb-overlap
+uv run --no-sync python tools/linear_a/validation/check_linear_b_onomasticon.py
+```
+
+**Sources and licence.** DAMOS, the Database of Mycenaean at Oslo (Federico Aurora, University of Oslo;
+https://damos.hf.uio.no), CC BY-NC-SA 4.0: cite Aurora, F. (2015), "DAMOS (Database of Mycenaean at Oslo).
+Annotating a fragmentarily attested language", *Procedia - Social and Behavioral Sciences* 198, 21–31. The
+transliterations in `linear_b_tokens.jsonl` were first taken from LiBER, Linear B Electronic Resources (Maurizio Del
+Freo and Francesco Di Filippo, CNR; https://liber.cnr.it), which states no licence, and then checked tablet by tablet
+against DAMOS. For non-commercial use; anything derived from the DAMOS telemetry carries CC BY-NC-SA 4.0. The
+onomasticon schema, analytical tags, and `linear_b_onomasticon_overrides.json` are `di Mino`, CC BY 4.0.

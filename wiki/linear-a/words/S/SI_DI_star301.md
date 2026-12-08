@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "Ṣidna"
 attestations: ["KNZf13"]
 created: 2026-11-08T17:23:00Z
-updated: 2026-11-08T17:23:00Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # SI-DI-*301
@@ -89,7 +89,7 @@ di Mino; RGTC 12/2; DULAT; Krahmalkov; Gauthier DNG
 
 ### Note
 
-KN Zf 13, signs 4–6 of the gold ring's spiral, after A-RE-NE ʾAren: 'Aren of Sidon'; rival 'Ark of Sidon'. DI a dead vowel, Ṣidn-a; the -a is Sidon's own spelling, ᵘʳᵘṢi₂-du-na (EA 144:5, 11; RGTC 12/2, 248); Ugaritic ṣdyn /Ṣidyān/ (DULAT 769). See the lexicon entry. Rival: Ṣīd-nā 'our Ṣid'.
+KN Zf 13, signs 4–6 of the gold ring's spiral, after A-RE-NE ʾAren: 'Aren of Sidon'; rival 'Ark of Sidon'. DI a dead vowel, Ṣidn-a; the -a is Sidon's own spelling, ᵘʳᵘṢi₂-du-na (EA 144:5, 11; RGTC 12/2, 248); Ugaritic ṣdyn /Ṣidyān/ (DULAT 769). Rival: Ṣīd-nā 'our Ṣid'.
 
 ### Co-occurring lexicon words
 

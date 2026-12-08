@@ -8,7 +8,7 @@ form: "KA-TA-RE"
 reading: "Katare"
 attestations: ["KH41"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # KA-TA-RE
@@ -40,7 +40,7 @@ KH 41 (Khania, LM IB): .1 \]3, .2 \]KA-TA-RE\[, KA dotted at the broken left edg
 
 ## As a name
 
-KH 41, from Khania. Linear B ka-ta-ra-i heads KN Co 906 as ku-do-ni-ja heads Co 904. See the lexicon entry.
+KH 41, from Khania. Linear B ka-ta-ra-i heads KN Co 906 as ku-do-ni-ja heads Co 904.
 
 ## Cognates
 

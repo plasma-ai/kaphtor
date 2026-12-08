@@ -9,7 +9,7 @@ site: "Malia (Quartier Mu)"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-10T16:50:26Z
 ---
 
 # CHIC_095—Four-sided bar #095
@@ -57,9 +57,9 @@ updated: 2026-12-07T22:45:49Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | a: 042-066-077-042 270\[ \| b: 061-062-042 890\[ |
-| Words | A, RU-A 270\[, -T\*-\[062\]-A 890\[ |
-| Gloss | a \|\| ru-a 270\[ (100% PROBABLE-8 structural parse: double-axe 042 isolated by FMV 066 divider before ru-a) ‖ -t\*-\[062\]-a 890\[ |
-| Notes | Demonstrates how reclassifying CH 066 as a divider resolves face a cleanly into 100% PROBABLE-8 signs (a \|\| ru-a 270\[). |
+| Words | A, RU-A 270\[, -TA₂\*-\[062\]-A 890\[ |
+| Gloss | a \|\| ru-a 270\[, the double axe 042 set off from ru-a by the divider 066 ‖ -ta₂\*-\[062\]-a 890\[ |
+| Notes | With 066 read as a divider (FMV 2021), face a divides into a \|\| ru-a 270\[. |
 
 ## Apparatus
 

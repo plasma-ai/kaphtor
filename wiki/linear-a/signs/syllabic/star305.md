@@ -10,7 +10,7 @@ sign_number: "A305"
 status: "proposed"
 value: "da"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T15:45:56Z
 ---
 
 # *305
@@ -66,6 +66,7 @@ Dual-function. Logogram ḎABBĀḤŪ 'sacrificers' (personnel category) for sta
 | [[wiki/linear-a/words/star/star305_RU\|\*305-RU]] | ḏarʿ(u) | SPECULATIVE |
 | [[wiki/linear-a/words/star/star305_WA_NA\|\*305-WA-NA]] | Dawana | SPECULATIVE |
 | [[wiki/linear-a/words/K/KA_star305\|KA-\*305]] | ka-ḏā | SPECULATIVE |
+| [[wiki/linear-a/words/R/RI_star305\|RI-\*305]] | Ridā | SPECULATIVE |
 | [[wiki/linear-a/words/S/SE_star305\|SE-\*305]] | ṣēdā | SPECULATIVE |
 
 <!-- END kaphtor:record -->

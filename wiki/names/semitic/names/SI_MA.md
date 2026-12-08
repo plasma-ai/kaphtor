@@ -8,7 +8,7 @@ form: "SI-MA"
 reading: "Šima"
 attestations: ["PHZb4"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # SI-MA
@@ -40,7 +40,7 @@ PH Zb 4 (Phaistos, a clay vessel): SI-MA 𐄁 I-JA-TE. Either the common noun š
 
 ## As a name
 
-PH Zb 4 SI-MA 𐄁 I-JA-TE, on a clay vessel: šima ʾiyyate 'name of the island', the common noun in construct. Or the name Šima, Shem, a person named on a commodity vessel as DI-NA-U on KN Zb 27; Amorite ŠU-MU-UM Šumum (Gelb 1980, no. 5941). See the lexicon entry.
+PH Zb 4 SI-MA 𐄁 I-JA-TE, on a clay vessel: šima ʾiyyate 'name of the island', the common noun in construct. Or the name Šima, Shem, a person named on a commodity vessel as DI-NA-U on KN Zb 27; Amorite ŠU-MU-UM Šumum (Gelb 1980, no. 5941).
 
 ## Cognates
 

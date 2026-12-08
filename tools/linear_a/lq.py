@@ -22,7 +22,7 @@ if __package__ in (None, ""):
     __package__ = "tools.linear_a"
 
 from ..core import scribes
-from ..paths import CONTACT_DATA, LINEAR_A_DATA, SEMITIC_ROOTS_DATA, NotInCheckout, require
+from ..paths import CONTACT_DATA, LINEAR_A_DATA, LINEAR_B_DATA, SEMITIC_ROOTS_DATA, NotInCheckout, require
 
 _corpus_cache: dict | None = None
 _translations_cache: dict | None = None
@@ -115,6 +115,7 @@ def _create_unread_table(con: duckdb.DuckDBPyConnection) -> None:
 VIEWS: dict[str, tuple[Path, str]] = {
     "lexicon": (LINEAR_A_DATA / "lexicon.json", "entries"),
     "onomasticon": (LINEAR_A_DATA / "onomasticon.json", "entries"),
+    "linear_b_onomasticon": (LINEAR_B_DATA / "linear_b_onomasticon.json", "entries"),
     "signs": (LINEAR_A_DATA / "sign_values.json", "object"),
     "semitic_roots": (SEMITIC_ROOTS_DATA / "semitic_roots.json", "roots"),
     "egyptian": (CONTACT_DATA / "egyptian_lexicon.jsonl", "lines"),
@@ -177,7 +178,7 @@ def _show(con: duckdb.DuckDBPyConnection, query: str, params=None, as_json: bool
     cols = [d[0] for d in con.description]
     rows = con.fetchall()
     if as_json:
-        print(json.dumps([dict(zip(cols, row)) for row in rows], indent=2, default=str))
+        print(json.dumps([dict(zip(cols, row)) for row in rows], indent=2, ensure_ascii=False, default=str))
     elif not rows:
         print("(no results)")
     else:
@@ -527,6 +528,51 @@ def cmd_unread(args: argparse.Namespace) -> None:
         print()
 
 
+def cmd_lb_overlap(args: argparse.Namespace) -> None:
+    require(LINEAR_B_DATA / "linear_b_onomasticon.json", "linear_b_onomasticon.json")
+    con = _get_connection()
+    clauses = ["lb.la_counterpart IS NOT NULL"]
+    if not getattr(args, "include_suppressed", False):
+        clauses.append("NOT COALESCE(lb.suppressed_in_dmic_supl_2020, FALSE)")
+    params: list[str] = []
+    if args.site:
+        clauses.append("list_contains(lb.sites, ?)")
+        params.append(args.site.strip().upper())
+    if args.match_type:
+        clauses.append("lb.la_counterpart.match_type = ?")
+        params.append(args.match_type.strip().lower())
+    where = " AND ".join(clauses)
+    query = f"""
+        SELECT
+            lb.token AS lb_token,
+            array_to_string(lb.sites, ',') AS lb_sites,
+            array_to_string(lb.name_categories, ',') AS lb_categories,
+            array_to_string(lb.name_type, ',') AS lb_type,
+            lb.greek_certainty AS lb_greek,
+            lb.language_affiliation AS lb_aff,
+            lb.la_counterpart.match_type AS match_type,
+            lb.la_counterpart.la_token AS la_token,
+            COALESCE(la_o.type, lb.la_counterpart.la_type) AS la_type,
+            COALESCE(la_o.affiliation, la_l.language_layer, lb.la_counterpart.la_affiliation) AS la_aff,
+            COALESCE(la_o.reading, la_l.reading) AS la_reading,
+            COALESCE(la_o.meaning, la_l.meaning) AS la_meaning,
+            la_l.confidence AS la_conf
+        FROM linear_b_onomasticon lb
+        LEFT JOIN onomasticon la_o ON lb.la_counterpart.la_onomasticon_ref = la_o.token
+        LEFT JOIN lexicon la_l ON lb.la_counterpart.la_lexicon_ref = la_l.word
+        WHERE {where}
+        ORDER BY
+            CASE lb.la_counterpart.match_type
+                WHEN 'exact' THEN 0
+                WHEN 'exact_lexicon' THEN 1
+                WHEN 'stem_variant' THEN 2
+                ELSE 3
+            END,
+            lb.token
+    """
+    _show(con, query, params=params or None, as_json=getattr(args, "json", False))
+
+
 def main():
     parser = argparse.ArgumentParser(
         prog="lq",
@@ -577,7 +623,16 @@ def main():
     p_scribe.add_argument("--site", help="Site name or inscription substring (e.g., Khania, HTWa)")
     p_scribe.add_argument("--json", action="store_true", default=argparse.SUPPRESS, help="JSON output")
 
-    known_cmds = {"sql", "word", "root", "inscription", "site", "scribe", "xref", "field", "tier", "stats", "audit", "unread", "-h", "--help", "--json"}
+    p_lb_ov = sub.add_parser("lb-overlap", help="Compare Linear B onomasticon ↔ Linear A onomasticon/lexicon overlaps")
+    p_lb_ov.add_argument("--site", help="Filter Linear B site code (e.g., KN, PY, TH)")
+    p_lb_ov.add_argument("--match-type", choices=("exact", "exact_lexicon", "stem_variant"), help="Filter match type")
+    p_lb_ov.add_argument("--include-suppressed", action="store_true", help="Include DMic Supl. 2020 suppressed entries")
+    p_lb_ov.add_argument("--json", action="store_true", default=argparse.SUPPRESS, help="JSON output")
+
+    known_cmds = {
+        "sql", "word", "root", "inscription", "site", "scribe", "xref",
+        "field", "tier", "stats", "audit", "unread", "lb-overlap", "-h", "--help", "--json",
+    }
     if len(sys.argv) > 1 and sys.argv[1] not in known_cmds:
         query_parts = [a for a in sys.argv[1:] if a != "--json"]
         args = argparse.Namespace(command="sql", query=" ".join(query_parts), json="--json" in sys.argv)
@@ -600,6 +655,7 @@ def main():
         "audit": cmd_audit,
         "unread": cmd_unread,
         "scribe": cmd_scribe,
+        "lb-overlap": cmd_lb_overlap,
     }
     try:
         dispatch[args.command](args)

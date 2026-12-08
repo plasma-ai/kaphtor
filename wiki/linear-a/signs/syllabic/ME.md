@@ -10,7 +10,7 @@ sign_number: "AB13"
 status: "conventional"
 value: "me"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-08T05:01:03Z
 ---
 
 # ME
@@ -56,6 +56,6 @@ updated: 2026-12-08T00:04:16Z
 | [[wiki/linear-a/words/O/OLE_plus_KI_plus_ME\|OLE+KI+ME]] | kīnu mesek | SPECULATIVE |
 | [[wiki/linear-a/words/S/SA_SA_ME\|SA-SA-ME]] | šašamā | PROBABLE |
 | [[wiki/linear-a/words/T/TU_ME_I\|TU-ME-I]] | tummī | CANDIDATE |
-| [[wiki/linear-a/words/T/TU_RU_NU_SE_ME\|TU-RU-NU-SE-ME]] | Ṯ̣ūr-nušme | SPECULATIVE |
+| [[wiki/linear-a/words/T/TU_RU_PA3_SE_ME\|TU-RU-PA₃-SE-ME]] | turbaṣim | SPECULATIVE |
 
 <!-- END kaphtor:record -->

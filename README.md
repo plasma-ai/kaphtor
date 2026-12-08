@@ -7,11 +7,11 @@
 <!-- BEGIN kaphtor:badges -->
   <a href="wiki/linear-a/inscriptions/_index.md"><img alt="corpus: 1,719 records" src="assets/badges/corpus.svg"></a>
   <a href="wiki/linear-a/inscriptions/_index.md"><img alt="translations: 591" src="assets/badges/translations.svg"></a>
-  <a href="wiki/linear-a/words/_index.md"><img alt="lexicon: 791 entries" src="assets/badges/lexicon.svg"></a>
+  <a href="wiki/linear-a/words/_index.md"><img alt="lexicon: 799 entries" src="assets/badges/lexicon.svg"></a>
   <a href="wiki/linear-a/words/_index.md"><img alt="names: 396" src="assets/badges/names.svg"></a>
   <a href="wiki/semitic-roots/_index.md"><img alt="Semitic roots: 5,189" src="assets/badges/semitic-roots.svg"></a>
   <a href="wiki/linear-a/signs/_index.md"><img alt="sign values: 42" src="assets/badges/sign-values.svg"></a>
-  <a href="wiki/aegean/cretan-hieroglyphic/lexicon_index.md"><img alt="CH lexicon: 106 entries" src="assets/badges/ch-lexicon.svg"></a>
+  <a href="wiki/aegean/cretan-hieroglyphic/lexicon_index.md"><img alt="CH lexicon: 165 entries" src="assets/badges/ch-lexicon.svg"></a>
   <br>
   <a href="https://github.com/plasma-ai/kaphtor/actions/workflows/gate.yml"><img alt="gate" src="https://github.com/plasma-ai/kaphtor/actions/workflows/gate.yml/badge.svg"></a>
   <a href="LICENSE"><img alt="code: Apache-2.0" src="assets/badges/code.svg"></a>
@@ -101,8 +101,8 @@ licence. [Repository guidance](docs/_index.md) covers how to read, contribute to
 Beside Linear A, kaphtor maintains a structured **Cretan Hieroglyphic** reference layer
 ([browse wiki](wiki/aegean/cretan-hieroglyphic/_index.md), [data](data/linear-a/cretan-hieroglyphic/_index.md)):
 129 signs with CHIC p. 17 labels and PUA codepoints, 397 inscriptions (331 CHIC + 64 post-CHIC finds, Archanes formula,
-and Arkalochori axe), a [106-entry tiered lexicon](wiki/aegean/cretan-hieroglyphic/lexicon_index.md) (1 `PROBABLE`, 6
-`CANDIDATE`, 77 `SPECULATIVE`, 22 `UNASSIGNED` controls), and [74 tiered readings](wiki/aegean/cretan-hieroglyphic/translations.md).
+and Arkalochori axe), a [165-entry tiered lexicon](wiki/aegean/cretan-hieroglyphic/lexicon_index.md) (1 `PROBABLE`, 6
+`CANDIDATE`, 113 `SPECULATIVE`, 45 `UNASSIGNED` controls), and [93 tiered readings](wiki/aegean/cretan-hieroglyphic/translations.md).
 An isolated, zero-LLM evaluation suite ([`models/cretan-hieroglyphic-kernel/`](models/cretan-hieroglyphic-kernel/README.md))
 benchmarks Cretan Hieroglyphic on the 7-family bound-affix ruler with `n = 289` power ceilings, anchor corruption curves,
 and a `CHIC → Post-CHIC` holdout while keeping `merge_into_linear_a: false` and `promotion_allowed: false`.
@@ -212,9 +212,9 @@ $linear-a-decipherment Read IO Za 2 and list the rival readings of each word.
 <details>
 <summary>Set up the environment, run the gate, and find your way around the repository.</summary>
 
-The tooling requires [uv](https://docs.astral.sh/uv/) and Python 3.11 or later. All PDFs, every `.jsonl` data file
-and the JSON data files over 1 MB are stored with Git LFS (the rules are in `.gitattributes`): in a clone made
-before Git LFS was installed, run `git lfs install`, then `git lfs pull`.
+The tooling requires [uv](https://docs.astral.sh/uv/) and Python 3.11 or later; the CI gate runs uv 0.13.15. All
+PDFs, every `.jsonl` data file and the JSON data files over 1 MB are stored with Git LFS (the rules are in
+`.gitattributes`): in a clone made before Git LFS was installed, run `git lfs install`, then `git lfs pull`.
 
 From the repository root, set up the environment and the pre-commit hooks, then run the repository gate:
 
@@ -365,9 +365,11 @@ python3 models/language-id-kernel/kaphtor_kernel.py calibrate --n-perm 10000
     headwords and glosses, Perseus Diodorus Books 1–5, EUPT Ugaritic and LiLa LatInfLexi Latin
     (CC BY-SA 4.0 / CC BY 4.0 / CC0 1.0); ORACC Ugarit, Amarna and Idrimi editions (CC BY-SA 3.0); OSHB Hebrew and TLHdig 0.3
     Anatolian/Hurrian/Hattic (CC BY 4.0); ORACC Akkadian/Sumerian and ePSD2 Sumerian lexicon (CC0 1.0); and
-    Pylos/Knossos Linear B tokens (CC BY-NC-SA 4.0, non-commercial)
+    Pylos/Knossos Linear B tokens plus the firewalled Linear B onomasticon control layer (3,537 entries, 358 curated
+    overrides, 983 source-level comparisons; CC BY-NC-SA 4.0 DAMOS telemetry / CC BY 4.0 schema and overrides,
+    non-commercial)
 - `docs/`: the repository's rules and methods, and the corpus guides, starting with [docs/anatomy.md](docs/anatomy.md)
-- `models/`: replicable probabilistic and statistical models, starting with [models/language-id-test/_index.md](models/language-id-kernel/_index.md) and [models/cypro-minoan-test/_index.md](models/cypro-minoan-kernel/_index.md)
+- `models/`: replicable probabilistic and statistical models, starting with [models/language-id-kernel/_index.md](models/language-id-kernel/_index.md), [models/cypro-minoan-kernel/_index.md](models/cypro-minoan-kernel/_index.md), and [models/cretan-hieroglyphic-kernel/_index.md](models/cretan-hieroglyphic-kernel/_index.md)
 - `assets/`: Noto Sans fonts for the Aegean scripts (OFL 1.1) and the README banner
 - `tools/`: the Python package (`import tools`) behind the `kaphtor` command, described in
   [tools/README.md](tools/README.md)

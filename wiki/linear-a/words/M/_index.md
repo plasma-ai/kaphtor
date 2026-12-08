@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/M
 desc: "Words whose first sign begins with M."
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-08T14:06:02Z
 ---
 
 # wiki/linear-a/words/M
@@ -69,8 +69,6 @@ updated: 2026-12-08T00:04:16Z
 
 [[wiki/linear-a/words/M/MA_plus_RU_RE_broken_start|MA_plus_RU_RE_broken_start]]: Unread (unread): no role; 1 occurrence(s).
 
-[[wiki/linear-a/words/M/MA_star321|MA_star321]]: maṯu: infants or young dependents (personnel category). Onomasticon personal name; lexicon entry MA-ZU.
-
 [[wiki/linear-a/words/M/ME|ME]]: Unread sign (syllabogram, unread); 1 occurrence(s).
 
 [[wiki/linear-a/words/M/ME_KI_DI|ME_KI_DI]]: Majd: personal name, 'glory' (masculine). Lexicon, SPECULATIVE (tier 1).
@@ -83,7 +81,7 @@ updated: 2026-12-08T00:04:16Z
 
 [[wiki/linear-a/words/M/MI_DA_NI|MI_DA_NI]]: mitāni: loins, loin meat (an offering cut). Lexicon, SPECULATIVE (tier 1).
 
-[[wiki/linear-a/words/M/MI_DA_RA|MI_DA_RA]]: Unread (role only): personal or place name; 1 occurrence(s).
+[[wiki/linear-a/words/M/MI_DA_RA|MI_DA_RA]]: Mitra: Mitra (personal name, Mitanni Indo-Aryan type). Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/M/MI_DA_RU_RA|MI_DA_RU_RA]]: midrara: dust, dry earth (second accusative after √k-s-y 'cover'). Lexicon, CANDIDATE (tier 2).
 

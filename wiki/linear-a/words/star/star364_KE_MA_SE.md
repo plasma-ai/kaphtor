@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "Šakma-se"
 attestations: ["ZA15a"]
 created: 2026-11-08T01:07:39Z
-updated: 2026-11-08T01:07:39Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # *364-KE-MA-SE
@@ -83,6 +83,6 @@ di Mino; Gelb 1980; DULAT; Streit 2017; Ferrara, Montecchi & Valério 2022
 
 ### Note
 
-ZA 15a .7 \*364-KE-MA-SE 5, the last entry of a wine issue (GORILA III 183). \*364, the Zakros form of \*324, at its value ṮA: Šakmu (Shechem) with the gentilic -SE of RU-MA-TA-SE. See the lexicon entry.
+ZA 15a .7 \*364-KE-MA-SE 5, the last entry of a wine issue (GORILA III 183). \*364, the Zakros form of \*324, at its value ṮA: Šakmu (Shechem) with the gentilic -SE of RU-MA-TA-SE.
 
 <!-- END kaphtor:record -->

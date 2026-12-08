@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "Katare"
 attestations: ["KH41"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # KA-TA-RE
@@ -82,6 +82,6 @@ di Mino; Uchitel 2016a
 
 ### Note
 
-KH 41, from Khania. Linear B ka-ta-ra-i heads KN Co 906 as ku-do-ni-ja heads Co 904. See the lexicon entry.
+KH 41, from Khania. Linear B ka-ta-ra-i heads KN Co 906 as ku-do-ni-ja heads Co 904.
 
 <!-- END kaphtor:record -->

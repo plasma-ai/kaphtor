@@ -8,7 +8,7 @@ form: "SI-DA-RO"
 reading: "siddāru"
 attestations: ["GO2r"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # SI-DA-RO
@@ -40,7 +40,7 @@ GO 2 recto .3 SI-DA-RO with ¼, broken after the fraction, below single-sign ent
 
 ## As a name
 
-GO 2 recto .3 SI-DA-RO ¼ (Younger, Linear A Texts). SI-DA-RE (HT 17, HT 122a) with final o. See the lexicon entry.
+GO 2 recto .3 SI-DA-RO ¼ (Younger, Linear A Texts). SI-DA-RE (HT 17, HT 122a) with final o.
 
 ## Cognates
 

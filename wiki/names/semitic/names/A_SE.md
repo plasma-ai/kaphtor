@@ -8,7 +8,7 @@ form: "A-SE"
 reading: "ʾāsē"
 attestations: ["HT81", "HT93a", "HT132", "ZAZb3"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # A-SE
@@ -40,7 +40,7 @@ HT 81 A-SE · MI+JA+RU · ≈⅙, HT 93a A-SE · I GRA+PA 26¾, HT 132 A-SE · A
 
 ## As a name
 
-HT 81, HT 93a, HT 132, ZA Zb 3. See the lexicon entry.
+HT 81, HT 93a, HT 132, ZA Zb 3.
 
 ## Cognates
 

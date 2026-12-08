@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/T
 desc: "Words whose first sign begins with T."
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-08T05:01:03Z
 ---
 
 # wiki/linear-a/words/T
@@ -185,7 +185,7 @@ updated: 2026-12-08T00:04:16Z
 
 [[wiki/linear-a/words/T/TU_QE_NU|TU_QE_NU]]: Tuqnu: personal name: tuqnu 'good order, safety'; the flute-player of ZU-JU-PU₂. Lexicon, CANDIDATE (tier 2).
 
-[[wiki/linear-a/words/T/TU_RU_NU_SE_ME|TU_RU_NU_SE_ME]]: Ṯ̣ūr-nušme: personal name, 'Rock of the people'. Lexicon, SPECULATIVE (tier 1).
+[[wiki/linear-a/words/T/TU_RU_PA3_SE_ME|TU_RU_PA3_SE_ME]]: turbaṣim: the (cattle) pen, fold. Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/T/TU_RU_SA|TU_RU_SA]]: Tursa: Shield, a god invoked as 'the One of Mount Ida'; the name Tursha. Lexicon, SPECULATIVE (tier 1).
 

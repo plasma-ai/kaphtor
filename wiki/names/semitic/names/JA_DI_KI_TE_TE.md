@@ -8,7 +8,7 @@ form: "JA-DI-KI-TE-TE"
 reading: "yā Diqqitet"
 attestations: ["PKZa8", "PKZa15"]
 created: 2026-11-21T15:34:41Z
-updated: 2026-11-21T15:34:41Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # JA-DI-KI-TE-TE
@@ -40,7 +40,7 @@ PK Za 8 JA-DI-KI-TE-TE-\*307-PU₂-RE, and PK Za 15 \] · JA-DI-KI-TE-TE-DU-PU�
 
 ## As a name
 
-PK Za 8 JA-DI-KI-TE-TE-\*307-PU₂-RE and PK Za 15 JA-DI-KI-TE-TE-DU-PU₂-RE, one group with dubur each time (GORILA IV 41). JA- and A- spell the one vocative yā: Palaikastro writes JA-DI-KI-TE-TE on PK Za 8 and PK Za 15 and A-DI-KI-TE-TE on PK Za 11 and PK Za 12, the same name before the same dubur, and PK Za 11 writes A-SA-SA-RA-ME for JA-SA-SA-RA-ME as well. See the lexicon entry. Two witnesses.
+PK Za 8 JA-DI-KI-TE-TE-\*307-PU₂-RE and PK Za 15 JA-DI-KI-TE-TE-DU-PU₂-RE, one group with dubur each time (GORILA IV 41). JA- and A- spell the one vocative yā: Palaikastro writes JA-DI-KI-TE-TE on PK Za 8 and PK Za 15 and A-DI-KI-TE-TE on PK Za 11 and PK Za 12, the same name before the same dubur, and PK Za 11 writes A-SA-SA-RA-ME for JA-SA-SA-RA-ME as well. Two witnesses.
 
 ## Cognates
 

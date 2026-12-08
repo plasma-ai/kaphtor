@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "Patada"
 attestations: ["PH(?)31a", "HTZb160"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # PA-TA-DA
@@ -81,7 +81,7 @@ Ilin-Tomich 2025 (PNM v6), s.v. ptḥ-dj⸗f; DULAT 676; di Mino
 
 ### Note
 
-Egyptian ptḥ-dj⸗f 'Ptah gives', a man's name under Thutmose IV–Amenhotep III (PNM v6). Rival: Hurrian pṭḏ, a man at Ugarit (DULAT 676). See the lexicon entry.
+Egyptian ptḥ-dj⸗f 'Ptah gives', a man's name under Thutmose IV–Amenhotep III (PNM v6). Rival: Hurrian pṭḏ, a man at Ugarit (DULAT 676).
 
 ### Co-occurring lexicon words
 

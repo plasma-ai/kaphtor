@@ -8,7 +8,7 @@ form: "PA-TA-DA"
 reading: "Patada"
 attestations: ["PH(?)31a", "HTZb160"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # PA-TA-DA
@@ -38,7 +38,7 @@ PH(?) 31a .3 PA-TA-DA\[, after KU-PA₃-NU SUS+SI+RE 1, broken after DA at the l
 
 ## As a name
 
-Egyptian ptḥ-dj⸗f 'Ptah gives', a man's name under Thutmose IV–Amenhotep III (PNM v6). Rival: Hurrian pṭḏ, a man at Ugarit (DULAT 676). See the lexicon entry.
+Egyptian ptḥ-dj⸗f 'Ptah gives', a man's name under Thutmose IV–Amenhotep III (PNM v6). Rival: Hurrian pṭḏ, a man at Ugarit (DULAT 676).
 
 ## Cognates
 

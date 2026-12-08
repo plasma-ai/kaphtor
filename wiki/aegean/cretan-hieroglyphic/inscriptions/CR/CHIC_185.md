@@ -9,7 +9,7 @@ site: "Crete (provenance uncertain)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-12T16:14:37Z
 ---
 
 # CHIC_185—Round stamp seal #185
@@ -54,15 +54,15 @@ updated: 2026-12-07T22:45:49Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: X 070-056-057-011 &gt;&lt; |
-| Words | NA\*-DU-DA\*-I\* |
-| Gloss | na\*-du-da\*-i\* (reversed i\*-da\*-du-na\*: ancestral name Ditanu, Ugaritic ddn/dtn) |
-| Notes | Known only from Chapouthier's drawing; museum attribution verified as Coll. part. ? (Dessin ÉM) on CHIC p. 218. Rival: Ugaritic dd 'beloved' (DULAT 262), or forward na\*-du-da\*-i\* comparing Ugaritic /n-d-d/ 'to go' (DULAT 611–612) and Akkadian nādu 'to praise' (CAD N/1 101). |
+| Words | SI\*-DA\*-DU-NA\* |
+| Gloss | Ṣid-ʾadun (si\*-da\*-du-na\*) |
+| Notes | Known only from Chapouthier's drawing; CHIC lists it as Coll. part. ? (Dessin ÉM) on p. 218. Direction open, read here from 011; the legend is the owner's name. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/NA_DU_DA_I\|NA\*-DU-DA\*-I\*]] | `070-056-057-011` | Tier 1 (SPECULATIVE) | Ditanu (ancestral name, under reversed reading i\*-da\*-du-na\*) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/SI_DA_DU_NA\|SI\*-DA\*-DU-NA\*]] | `011-057-056-070` | Tier 1 (SPECULATIVE) | Ṣid-ʾadun, 'Ṣid is lord' (personal name) |
 
 ## Apparatus
 

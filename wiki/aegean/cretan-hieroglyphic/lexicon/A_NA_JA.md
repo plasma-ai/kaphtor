@@ -12,7 +12,7 @@ reading: "ʿAnāya / ʾAnāya"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-07T03:43:13Z
-updated: 2026-12-07T03:43:13Z
+updated: 2026-12-09T20:12:21Z
 ---
 
 # A-NA*-JA (042-070-038)
@@ -33,9 +33,10 @@ updated: 2026-12-07T03:43:13Z
 | Proposed reading | ʿAnāya / ʾAnāya |
 | Meaning | personal name (a Knossos seal owner stamping crescent CHIC_022 twice) |
 | Root | ʿ-n-y / ʾ-n-y |
+| Proto-Semitic | \*ʕVnVy- (ID 606) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
 | Semantic field | personal_name |
-| Language layer / family | Semitic / Anatolian rival / Semitic / Anatolian rival |
+| Language layer / family | Semitic / Semitic |
 
 ## Cognates & primary sources
 
@@ -43,19 +44,13 @@ updated: 2026-12-07T03:43:13Z
 |---|---|
 | Ugaritic | /ʕ-n-y/ 'to answer; to sing' (DULAT 169–170); PN ảnnyn (DULAT 79) |
 | Hebrew | PN ʿAnāyāh 'Yahweh has hearkened' (HALOT 857) |
-| Linear A | initial A-NA- prefix/stem in 22 Linear A words; I-NA-JA-PA-QA |
 
 ## Symmetric multi-family rivals
 
 | Family | Assessment |
 |---|---|
-| Luwian | \*anni(ya)- 'maternal' (#95), PN \*Nay(a)- (#1143) |
-| Hurrian | No lexical root match; compare Hurrian personal-name stem Ani-/Anni- (Gelb, Purves & MacRae 1943, OIP 57, 200–201) |
-| Egyptian | nj 'belonging to' (#204), nꜣy (#372); reverse ja-na\*-a hits PS \*yyn 'wine', \*ʿyn 'eye', Egy. jꜥn |
-
-## Linear A parallels
-
-I-NA-JA-PA-QA.
+| Luwian | anni(ya)- 'maternal', Cuneiform Luwian; the name Nai, Hieroglyphic Luwian (ACLT s.v.) |
+| Hurrian | the name element an(n)- (Gelb, Purves and MacRae 1943, 200–201) |
 
 ## Attestations
 
@@ -65,6 +60,6 @@ I-NA-JA-PA-QA.
 
 ## Notes
 
-Sole legend on Knossos clay sealing CHIC_163 (CMS II, 8, 68, CHIC 1996, 206–207), stamped twice on crescent CHIC_022. Two of three signs are PROBABLE, but Luwian \*anni(ya)- and PN \*Nay(a)- compete directly. One attestation.
+Seal legend stamped twice on the Knossos crescent CHIC_022 (CHIC_163; CMS II, 8, 68; CHIC 1996, 207).
 
 <!-- END kaphtor:record -->

@@ -5,7 +5,7 @@ desc: The full references for the works the Linear A data, the Semitic roots and
 tags: [docs, linear-a, semitic-roots, pre-greek]
 authors: "di Mino"
 created: 2026-11-02T15:00:00Z
-updated: 2026-12-07T22:30:00Z
+updated: 2026-12-11T18:00:00Z
 ---
 
 # Bibliography
@@ -290,7 +290,16 @@ Facchetti, Giulio M. 2003. "On Some Recent Attempts to Identify Linear A Minoan 
 **Faris 1952**
 Ibn al-Kalbi, Hisham, and Nabih Amin Faris, tr. 1952. *The Book of Idols: Being a Translation from the Arabic of the Kitāb al-Aṣnām*. Princeton: Princeton University Press.
 
-**Ferrara, Montecchi, and Valério 2022** (also Ferrara, Montecchi and Valério 2022; Ferrara, Montecchi & Valério 2022; Ferrara 2022)
+**Ferrara, Montecchi, and Valério 2021** (also Ferrara, Montecchi and Valério 2021; Ferrara, Montecchi & Valério 2021; FMV 2021)
+Ferrara, Silvia, Barbara Montecchi, and Miguel Valério. 2021. "Rationalizing the Cretan Hieroglyphic Signlist." *Kadmos* 60/1–2: 5–32. https://doi.org/10.1515/kadmos-2021-0003.
+
+**Ferrara, Montecchi, and Valério 2021b** (also Ferrara, Montecchi and Valério 2021b; Ferrara, Montecchi & Valério 2021b; FMV 2021b)
+Ferrara, Silvia, Barbara Montecchi, and Miguel Valério. 2021. "What Is the ‘Archanes Formula’? Deconstructing and Reconstructing the Earliest Attestation of Writing in the Aegean." *Annual of the British School at Athens* 116: 43–62. https://doi.org/10.1017/S0068245420000155.
+
+**Ferrara, Montecchi, and Valério 2021c** (also Ferrara, Montecchi and Valério 2021c; Ferrara, Montecchi & Valério 2021c; FMV 2021c)
+Ferrara, Silvia, Barbara Montecchi, and Miguel Valério. 2021. "The Making of a Script: Cretan Hieroglyphic and the Quest for its Origins." *Bulletin of the American Schools of Oriental Research* 386: 1–22. https://doi.org/10.1086/716098.
+
+**Ferrara, Montecchi, and Valério 2022** (also Ferrara, Montecchi and Valério 2022; Ferrara, Montecchi & Valério 2022; FMV 2022; Ferrara 2022)
 Ferrara, Silvia, Barbara Montecchi, and Miguel Valério. 2022. "The Relationship between Cretan Hieroglyphic and Linear A: A Palaeographic and Structural Approach." *Pasiphae* 16: 81–109. https://doi.org/10.19272/202233301006.
 
 **Ferrara, Weingarten and Cadogan 2016**
@@ -334,6 +343,9 @@ Furnée, Edzard J. 1972. *Die wichtigsten konsonantischen Erscheinungen des Vorg
 
 **Gardiner 1935**
 Gardiner, Alan H., ed. 1935. *Hieratic Papyri in the British Museum, Third Series: Chester Beatty Gift, Vol. I: Text*. British Museum, London.
+
+**Gardiner 1957**
+Gardiner, Alan H. 1957. *Egyptian Grammar: Being an Introduction to the Study of Hieroglyphs*. 3rd ed., revised. Griffith Institute, Ashmolean Museum, Oxford.
 
 **Gauthier 1907**
 Gauthier, Henri. 1907. *Le livre des rois d'Égypte*, t. I: *Des origines à la fin de la XIIe dynastie*. MIFAO 17. Le Caire: IFAO.
@@ -439,6 +451,9 @@ Hallager, Erik, and Maria Andreadaki-Vlazaki. 2017. "The Greek-Swedish-Danish Ex
 
 **Hallager et al. 2014**
 Hallager, Erik, Yannis Tzedakis, and Maria Andreadaki-Vlazaki. 2014. "The Greek-Swedish-Danish excavations at Kastelli, Khania 2010: a preliminary report." *Proceedings of the Danish Institute at Athens* 7: 209–220.
+
+**Hallager, Papadopoulou and Tzachili 2011**
+Hallager, Erik, Eleni Papadopoulou, and Iris Tzachili. 2011. "VRY S (4/4) 01 – The First Hieroglyphic Inscription from Western Crete." *Kadmos* 50.1 (2011, issued 2012): 63–74. https://doi.org/10.1515/kadmos.2011.004.
 
 **Harding 1971**
 Harding, G. Lankester. 1971. *An Index and Concordance of Pre-Islamic Arabian Names and Inscriptions*. Near and Middle East Series 8. University of Toronto Press.
@@ -719,6 +734,9 @@ Montecchi, Barbara. 2011. "Planning a Feast in Neopalatial Crete: A Look at the 
 **Montecchi 2024**
 Montecchi, Barbara. 2024. "Design and Origins of Linear A Picture-Based Signs." In S. Ferrara, B. Montecchi & M. Valério (eds.), Writing from Invention to Decipherment, Oxford University Press, pp. 171–188.
 
+**Montecchi, Streccioni, and Ferrara 2024** (also Montecchi, Streccioni and Ferrara 2024; Montecchi, Streccioni & Ferrara 2024; Montecchi et al. 2024)
+Montecchi, Barbara, Maria Streccioni, and Silvia Ferrara. 2024. "A Linear A Offspring or a Multi-source Creation? Some Remarks on the Origin of the Phaistos Disk and the Arkalochori Axe." *Pasiphae* 18: 271–281. Fabrizio Serra. https://doi.org/10.19272/202433301018.
+
 **Monti 2017**
 Monti, Luciano Esteban. 2017. *A Systematic Approach to the Hurrian Pantheon: The Onomastic Evidence*. PhD dissertation, Università degli Studi di Udine (XXVIII cycle).
 
@@ -967,6 +985,9 @@ Salonen, Armas. 1973. *Vögel und Vogelfang im alten Mesopotamien*. Annales Acad
 
 **Sanmartín 2026**
 Sanmartín, Joaquín. 2026. "New contributions to the Old Syrian vernacular: Additions and corrections to GlOS 1 and 2. Scholium: naming the left-hand columns." *Aula Orientalis* 44/1: 135–166.
+
+**Santamaria 2023**
+Santamaria, Andrea. 2023. *From Images to Signs: Cretan Hieroglyphic and Linear A in Context*. PhD dissertation, Alma Mater Studiorum Università di Bologna. https://doi.org/10.48676/unibo/amsdottorato/11010.
 
 **Sasson 1974**
 Sasson, Jack M. 1974. "Hurrians and Hurrian Names in the Mari Texts." *Ugarit-Forschungen* 6: 353ff.

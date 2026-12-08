@@ -12,7 +12,7 @@ confidence_score: 0.2
 reading: "ʾAren"
 attestations: ["KNZf13"]
 created: 2026-11-08T17:22:59Z
-updated: 2026-11-08T17:22:59Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # A-RE-NE
@@ -81,7 +81,7 @@ di Mino; HALOT; DULAT; Dimopoulou and Olivier 2022; CAD A/2; KAI; Krahmalkov; Ol
 
 ### Note
 
-KN Zf 13, signs 1–3 of the gold ring's spiral, before SI-DI-\*301 Ṣidna: 'Aren of Sidon'. ʾAren 'ibex': Ugaritic ảrn, a man's name (KTU 4.832:3; DULAT 100), Hebrew ʾĂrān, an Edomite (Gen 36:28; HALOT 89). A man's name stands before his city in lists from Ugarit, \]PN URU ṣi-d\[u-na-iu\] (PRU 6 81:4; DULAT 769). Rival: ʾarān 'chest, ark'. See the lexicon entry.
+KN Zf 13, signs 1–3 of the gold ring's spiral, before SI-DI-\*301 Ṣidna: 'Aren of Sidon'. ʾAren 'ibex': Ugaritic ảrn, a man's name (KTU 4.832:3; DULAT 100), Hebrew ʾĂrān, an Edomite (Gen 36:28; HALOT 89). A man's name stands before his city in lists from Ugarit, \]PN URU ṣi-d\[u-na-iu\] (PRU 6 81:4; DULAT 769). Rival: ʾarān 'chest, ark'.
 
 ### Co-occurring lexicon words
 

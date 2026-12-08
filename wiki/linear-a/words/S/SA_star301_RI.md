@@ -12,7 +12,7 @@ confidence_score: 0.25
 reading: "šannāri"
 attestations: ["ZA11b"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # SA-*301-RI
@@ -96,7 +96,7 @@ di Mino; Kinlaw 1967; Watson 1990; GlOS 2; CAD; Gelb 1980; Jastrow; Payne Smith 
 
 ### Note
 
-ZA 11b. See the lexicon entry. One witness.
+ZA 11b. One witness.
 
 ### Co-occurring lexicon words
 

@@ -8,7 +8,7 @@ form: "QE-SU-PU"
 reading: "qaššāpu"
 attestations: ["HT87"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # QE-SU-PU
@@ -40,7 +40,7 @@ HT 87, a register of cult personnel: an occupational title in the name slot with
 
 ## As a name
 
-HT 87, a register of cult personnel, in the name slot with 1: Akkadian kaššāpu/qaššāpu 'sorcerer', Hebrew məkaššēp (Deut 18:10). See the lexicon entry.
+HT 87, a register of cult personnel, in the name slot with 1: Akkadian kaššāpu/qaššāpu 'sorcerer', Hebrew məkaššēp (Deut 18:10).
 
 ## Cognates
 

@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "complete"
 words: ["*516", "A-PA-RA-NE", "NI", "OLE+U", "QA-*118-RA-RE"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-11T18:10:16Z
 ---
 
 # HT96b
@@ -61,7 +61,7 @@ Unicode (Linear A block):
 
 **CANDIDATE**, complete.
 
-> ʿAbrān · qaṭara(?) · \*516: grain 40¾; U-oil 4; figs 2 1/10.
+> ʿAbrān · the incense offering · account: grain 40¾; U-oil 4; figs 2 1/10.
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
@@ -74,7 +74,7 @@ Unicode (Linear A block):
 
 ### Notes
 
-Heading A-PA-RA-NE · QA-\*118-RA-RE · \*516 over grain 40¾, U-oil 4 and figs 2 K (K = 1/10). A-PA-RA-NE also heads HT96a, where A-\*123-TE stands in the slot of QA-\*118-RA-RE. QA-\*118-RA-RE = qaṭara (√q-ṭ-r 'to burn incense'), contingent on \*118 = ṭa; the commodities include no aromatic. .4–6 are blank over an erasure, with an erased group and traces on .5 (GORILA I 157).
+Heading A-PA-RA-NE · QA-\*118-RA-RE · \*516 over grain 40¾, U-oil 4 and figs 2 K (K = 1/10). A-PA-RA-NE also heads HT96a, where A-\*123-TE stands in the slot of QA-\*118-RA-RE. QA-\*118-RA-RE is qaṭar- 'incense', √q-ṭ-r, with \*118 for ṭa. The commodities are grain, oil and figs, the matter of an offering burned, as the cereal offering of fine flour and oil goes up in smoke with its frankincense (Lev 2:1–2). .4–6 are blank over an erasure, with an erased group and traces on .5 (GORILA I 157).
 
 ### Source
 

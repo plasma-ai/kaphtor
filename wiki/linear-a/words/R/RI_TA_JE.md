@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "Lītāy"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # RI-TA-JE
@@ -81,7 +81,7 @@ di Mino; CAD L; GlOS 2; Gelb 1980
 
 ### Note
 
-KH 6 .4 RI-TA-JE CYP+D\[, a cyperus recipient (GORILA III 27). Lītāy, Akkadian lītu 'might' in personal names (CAD L 223), √l-ʾ-y 'be powerful' (GlOS 2, 6), with the hypocoristic -āy of \*306-TA-JE. Rival: Amorite Rašiyya (Gelb 1980, no. 5264). See the lexicon entry.
+KH 6 .4 RI-TA-JE CYP+D\[, a cyperus recipient (GORILA III 27). Lītāy, Akkadian lītu 'might' in personal names (CAD L 223), √l-ʾ-y 'be powerful' (GlOS 2, 6), with the hypocoristic -āy of \*306-TA-JE. Rival: Amorite Rašiyya (Gelb 1980, no. 5264).
 
 ### Co-occurring lexicon words
 

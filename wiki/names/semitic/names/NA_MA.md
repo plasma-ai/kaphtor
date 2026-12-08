@@ -8,7 +8,7 @@ form: "NA-MA"
 reading: "Naʿma"
 attestations: ["HTZd155"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # NA-MA
@@ -40,7 +40,7 @@ HT Zd 155 A-JU · NA-MA-MA-TI-TI-A319 (GORILA IV 130–131): NA-MA stands before
 
 ## As a name
 
-HT Zd 155 A-JU · NA-MA-MA-TI-TI-A319, before MA-TI-TI-A319 in WI-JA-SU's slot on HT Zd 157 (GORILA IV 131). Ebla PN na-ma (ARET 15 25 r. ii 12), cf. na-ma-da-mu naʿma-Damu (Pagan 1998, row 3812); Hebrew Naʿămāh (Gen 4:22). See the lexicon entry.
+HT Zd 155 A-JU · NA-MA-MA-TI-TI-A319, before MA-TI-TI-A319 in WI-JA-SU's slot on HT Zd 157 (GORILA IV 131). Ebla PN na-ma (ARET 15 25 r. ii 12), cf. na-ma-da-mu naʿma-Damu (Pagan 1998, row 3812); Hebrew Naʿămāh (Gen 4:22).
 
 ## Cognates
 

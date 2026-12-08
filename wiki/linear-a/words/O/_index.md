@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/O
 desc: "Words whose first sign begins with O."
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-08T13:51:10Z
 ---
 
 # wiki/linear-a/words/O
@@ -59,7 +59,7 @@ updated: 2026-12-08T00:04:16Z
 
 [[wiki/linear-a/words/O/O_SU_QA_RE|O_SU_QA_RE]]: ʾō Sōkar: O Sokar (Egyptian Skr 𓊃𓎡𓂋𓅆). Lexicon, CANDIDATE (tier 2).
 
-[[wiki/linear-a/words/O/O_TA_NI_ZA_SE|O_TA_NI_ZA_SE]]: Unread (role only): gentilic; 1 occurrence(s).
+[[wiki/linear-a/words/O/O_TA_NI_ZA_SE|O_TA_NI_ZA_SE]]: Utanizza-se: for the (men) of Itanos (gentilic with the terminative -SE). Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/O/O_TE_JA|O_TE_JA]]: Ḫuteya: personal name, Hurrian Ḫutiya. Lexicon, SPECULATIVE (tier 1).
 

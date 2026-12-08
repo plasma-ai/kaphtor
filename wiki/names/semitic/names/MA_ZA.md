@@ -8,7 +8,7 @@ form: "MA-ZA"
 reading: "mazza"
 attestations: ["ZA10b"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # MA-ZA
@@ -40,7 +40,7 @@ ZA 10b .2–3 MA-ZA 5, after U-\*49 6 and before MA-KI-DE-TE 5 (GORILA III 171),
 
 ## As a name
 
-ZA 10b .2–3 MA-ZA 5 (GORILA III 171). Alalakh issues wages to the ma-zi (CAD M/1 327). See the lexicon entry.
+ZA 10b .2–3 MA-ZA 5 (GORILA III 171). Alalakh issues wages to the ma-zi (CAD M/1 327).
 
 ## Cognates
 

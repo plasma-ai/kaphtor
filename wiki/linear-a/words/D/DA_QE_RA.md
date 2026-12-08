@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "ḏā-Qīra"
 attestations: ["HT120", "HT57a", "HT6a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # DA-QE-RA
@@ -86,6 +86,6 @@ di Mino; Uchitel 2003; Uchitel 2016a; HALOT; Fischer 2002; Huehnergard 2012; Gel
 
 ### Note
 
-KA-PA and DA-QE-RA head the two sections of HT 6a; DA-QE-RA heads HT 120, grain to DA-ME, KI-RE-TA-NA and PA-I-TO, and HT 57a. ḏā 'the one of' + Qīr, a town name, Moabite qr 'city', Hebrew Qîr Môʾāb (HALOT 1099–1100). Rival: diqāru 'bowl' (CAD D 157). See the lexicon entry.
+KA-PA and DA-QE-RA head the two sections of HT 6a; DA-QE-RA heads HT 120, grain to DA-ME, KI-RE-TA-NA and PA-I-TO, and HT 57a. ḏā 'the one of' + Qīr, a town name, Moabite qr 'city', Hebrew Qîr Môʾāb (HALOT 1099–1100). Rival: diqāru 'bowl' (CAD D 157).
 
 <!-- END kaphtor:record -->

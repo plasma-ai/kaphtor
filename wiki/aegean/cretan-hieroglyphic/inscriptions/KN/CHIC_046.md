@@ -56,14 +56,14 @@ updated: 2026-12-07T22:45:49Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | 049-019-023 &gt;&lt; \| \*166 100 |
 | Words | TA\*-SA-RI\*, \*166 100 |
-| Gloss | Cypress(-oil / -resin)?: 100 pedestaled chalices (\*166) |
-| Notes | Single-commodity Knossos medallion pairing a 3-syllable heading with 100 vessels (\*166). Kept Tier 1 SPECULATIVE. |
+| Gloss | a: cypress (ta\*-sa-ri\*, tišar-) ‖ b: \*166 100 |
+| Notes | Knossos medallion (HM 1272; CHIC 1996, 97): ta\*-sa-ri\* on a, with 019 in italics, and \*166 100 on b. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/TA_SA_RI\|TA\*-SA-RI\*]] | `049-019-023` | Tier 1 (SPECULATIVE) | cypress (resin or oil), heading 100 units of chalice \*166 |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/TA_SA_RI\|TA\*-SA-RI\*]] | `049-019-023` | Tier 1 (SPECULATIVE) | cypress |
 
 ## Source
 

@@ -10,7 +10,7 @@ sign_number: "AB79"
 status: "proposed"
 value: "ṯu"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T16:03:58Z
 ---
 
 # ZU
@@ -81,6 +81,7 @@ Evidence: ṯ 15/21, n and m 16/21; A-ZU-RA yields a root under every rival. ṯ
 | [[wiki/linear-a/words/Q/QE_SI_ZU_E\|QE-SI-ZU-E]] | qīši ṯuʿē | SPECULATIVE |
 | [[wiki/linear-a/words/R/RU_ZU_NA\|RU-ZU-NA]] | rāzin(a) | SPECULATIVE |
 | [[wiki/linear-a/words/Z/ZU\|ZU]] | ṯūm | CANDIDATE |
+| [[wiki/linear-a/words/Z/ZU_star22F_DI\|ZU-\*22F-DI]] | Zubayd | SPECULATIVE |
 | [[wiki/linear-a/words/Z/ZU_star301\|ZU-\*301]] | ṯannān | SPECULATIVE |
 | [[wiki/linear-a/words/Z/ZU_DI\|ZU-DI]] | ṯudī | PROBABLE |
 | [[wiki/linear-a/words/Z/ZU_DI_RA\|ZU-DI-RA]] | ṯudira | CANDIDATE |

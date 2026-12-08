@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.25
 reading: "Ḫuteya"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # O-TE-JA
@@ -78,6 +78,6 @@ di Mino; Talon 1997; Kryszat 2008; Kinlaw 1967
 
 ### Note
 
-PK 1 .5 O-TE-JA 1, alone between rulings, TE and JA dotted (GORILA I 281). Ḫuteya, the Hurrian name Ḫutiya (Talon 1997, 128; Kryszat 2008, 176), at Ugarit Ḫutiyana (Kinlaw 1967, 60). See the lexicon entry.
+PK 1 .5 O-TE-JA 1, alone between rulings, TE and JA dotted (GORILA I 281). Ḫuteya, the Hurrian name Ḫutiya (Talon 1997, 128; Kryszat 2008, 176), at Ugarit Ḫutiyana (Kinlaw 1967, 60).
 
 <!-- END kaphtor:record -->

@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "Yaduwi"
 attestations: ["MA1a"]
 created: 2026-11-21T04:44:22Z
-updated: 2026-11-21T04:44:22Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # I-DU-WI
@@ -84,7 +84,7 @@ di Mino; DULAT; Kinlaw 1967; Watson 1996
 
 ### Note
 
-MA 1a I-DU-WI · \*47 · QE-DE-MI-NU, 'Yaduwi, he of Qēdmīnu' (GORILA I 268–269). Ugarit writes the name ia-du-PI and ydy (DULAT 945; Kinlaw 1967, 128; Watson 1996, 99). Rival: yidu 'strength' with WI an ending. One witness. See the lexicon entry.
+MA 1a I-DU-WI · \*47 · QE-DE-MI-NU, 'Yaduwi, he of Qēdmīnu' (GORILA I 268–269). Ugarit writes the name ia-du-PI and ydy (DULAT 945; Kinlaw 1967, 128; Watson 1996, 99). Rival: yidu 'strength' with WI an ending. One witness.
 
 ### Co-occurring lexicon words
 

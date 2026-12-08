@@ -8,7 +8,7 @@ form: "PA-SE"
 reading: "Pašše"
 attestations: ["HT18", "HT27b"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # PA-SE
@@ -38,7 +38,7 @@ HT 18 .1 PA-SE GRA+QE 20, OLE+KI 2, \*304 3, a section before SA-RA₂ GRA 10, N
 
 ## As a name
 
-Heads HT 18 before SA-RA₂ and the second section of HT 27b, never with its own quantity. Hurrian pašš 'send', pa-aš-še, Mari 6:20 (NPN 243); Nuzi Paššija, Pašši-tilla (NPN 112). The bare name of PA-SE-JA Paššiya. See the lexicon entry.
+Heads HT 18 before SA-RA₂ and the second section of HT 27b, never with its own quantity. Hurrian pašš 'send', pa-aš-še, Mari 6:20 (NPN 243); Nuzi Paššija, Pašši-tilla (NPN 112). The bare name of PA-SE-JA Paššiya.
 
 ## Cognates
 

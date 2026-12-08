@@ -1,13 +1,15 @@
 ---
 name: models/language-id-kernel/reference
 title: "Reference Documentation: Twelve-Test Probabilistic Language Identification of Linear A"
-desc: "Mathematical specification, calibration gates, signed A–D Linear A baseline, extended E–J ledgers, stress-test ablations, and methodological limits (see tests/k-fractions.md and l-homomorph.md for Tests K & L)."
+desc: "Mathematical specification, calibration gates, signed A–D Linear A baseline, extended E–J ledgers, stress-test ablations, and methodological limits (see kernels/k-fractions.md and kernels/l-homomorph.md for Tests K & L)."
 tags: [linear-a, reference, statistics, preregistration]
 created: 2026-11-22T00:00:00Z
-updated: 2026-12-01T18:15:00Z
+updated: 2026-12-08T17:36:00Z
 ---
 
 # Reference Documentation: Twelve-Test Probabilistic Language Identification of Linear A
+
+[[models/language-id-kernel/_index|..]]
 
 ## 1. Design Principles & Anti-Circularity Guarantees
 
@@ -89,7 +91,7 @@ Run record: `runs/kaphtor-kernel-linear-a-20261122T222434Z.json` (505 distinct u
 | **G. Formula Variant Coherence** (`dialect_g.py`) | 10,000 random 4-rule bundles | 5 variant pairs (`PK Za 11` vs. common; `[U-NA-RU-KA-NA-SI]` restoration) | **No rival scored** *(4-rule bundle)* | `5 / 5` hits | **`+50.05`** | **`0.00010`** |
 | **H. Roster Onomastics** (`onomastics_h.py`) | Size-equalized (`1,314`/arm standalone; `1,200` pre-standalone Amorite) | 57 roster slots (`WORD 1`) | **Mycenaean LB words** *(general tablet words)* | Levant Semitic #2 (`6.14` vs. Kassite `6.93`, Hurr `7.19`, Anat `7.43`) | `+1.56` (Levant Sem.) | `0.0649` |
 
-*Notes on E–H:* Test F's Semitic commodity synsets were compiled from *Ya Diktu* App. C.5 alongside standard rival qualifiers (so an independent blind-builder synset audit remains the gold standard). Test G tests 4-rule compression on `PK Za 11` without scoring any rival language and does not establish a two-region dialect split. Test H compares 57 syntactic `WORD 1` slots against general Linear B, Hurrian, and Hittite tablet words alongside Levantine Semitic and Kassite personal-name rosters.
+*Notes on E–H:* Test F's Semitic commodity synsets were compiled from *Ya Diktu* App. C.5 alongside standard rival qualifiers (now audited under a partition-normalized, equal-capacity 5-language steelman across `n = 10 → 36` ligatures in [kernel-f-sensitivity-expansion.md](kernel-f-sensitivity-expansion.md), keeping Test F strictly auxiliary). Test G tests 4-rule compression on `PK Za 11` without scoring any rival language and does not establish a two-region dialect split. Test H compares 57 syntactic `WORD 1` slots against general Linear B, Hurrian, and Hittite tablet words alongside Levantine Semitic and Kassite personal-name rosters.
 
 ### 4.4 Tests I–J (`2026-11-23`, Bound Morphology & Zero-Curation Dictionary Audit)
 

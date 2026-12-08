@@ -12,7 +12,7 @@ confidence_score: 0.55
 reading: "yā Šumāt"
 attestations: ["SYZa2"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # JA-SU-MA-TU
@@ -71,7 +71,7 @@ di Mino; Birot, TEM III, p. 29, apud Huffmon 1965, p. 252; Gelb 1980; Facchetti 
 
 ### Note
 
-SY Za 2 JA-SU-MA-TU-OLIV 1, after A-TA-I-\*301-WA-JA. See the lexicon entry. One witness.
+SY Za 2 JA-SU-MA-TU-OLIV 1, after A-TA-I-\*301-WA-JA. One witness.
 
 ### Co-occurring lexicon words
 

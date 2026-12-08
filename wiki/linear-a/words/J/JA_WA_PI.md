@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "Yawpiʿ"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # JA-WA-PI
@@ -81,6 +81,6 @@ di Mino; Huffmon 1965; Gelb 1980; Kinlaw 1967
 
 ### Note
 
-First word on the PE Zb 7 vessel, closed by a divider before a broken word JA\[ (RILA-S1 p. 112). No quantity follows. Amorite \*wpʿ 'be brilliant' (Huffmon, APNM 212), MU-WPIʿ-I (Gelb 1980, no. 4729); Hebrew PN Yāpîaʿ (Josh 10:3). See the lexicon entry.
+First word on the PE Zb 7 vessel, closed by a divider before a broken word JA\[ (RILA-S1 p. 112). No quantity follows. Amorite \*wpʿ 'be brilliant' (Huffmon, APNM 212), MU-WPIʿ-I (Gelb 1980, no. 4729); Hebrew PN Yāpîaʿ (Josh 10:3).
 
 <!-- END kaphtor:record -->

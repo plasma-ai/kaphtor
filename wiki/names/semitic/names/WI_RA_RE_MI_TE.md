@@ -8,7 +8,7 @@ form: "WI-RA-RE-MI-TE"
 reading: "Wild-rēmti"
 attestations: ["ZA9"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # WI-RA-RE-MI-TE
@@ -40,7 +40,7 @@ ZA 9 .6 WI-RA-RE-MI-TE \*21F 1, the last entry, a recipient of one ewe after \[�
 
 ## As a name
 
-ZA 9 .6 WI-RA-RE-MI-TE \*21F 1, a recipient of one ewe (GORILA III 167). Wild-rēmti: wild 'young one', Akkadian wildu, wilid bītim (CAD I/J 71), Arabic wild (Lane 2966), + rēmti 'wild cow', Akkadian rīmtu, fRīmtum (CAD R 358–359). See the lexicon entry.
+ZA 9 .6 WI-RA-RE-MI-TE \*21F 1, a recipient of one ewe (GORILA III 167). Wild-rēmti: wild 'young one', Akkadian wildu, wilid bītim (CAD I/J 71), Arabic wild (Lane 2966), + rēmti 'wild cow', Akkadian rīmtu, fRīmtum (CAD R 358–359).
 
 ## Cognates
 

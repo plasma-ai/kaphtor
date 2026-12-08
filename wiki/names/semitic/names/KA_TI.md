@@ -8,7 +8,7 @@ form: "KA-TI"
 reading: "Qāti"
 attestations: ["HT63"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # KA-TI
@@ -40,7 +40,7 @@ HT 63 .1 KA-TI 1, both signs whole and undotted, under the personnel logogram \*
 
 ## As a name
 
-HT 63, under the personnel logogram \*305: the name Qāti 'Hand', as Ebla ga-ti (Pagan 1998, row 1975). Rivals: Gattī 'the Gittite' (DULAT 307; 2 Sam 6:10), Qəhātî 'Kohathite' (Num 3:27), Kittî 'Kittian'. See the lexicon entry.
+HT 63, under the personnel logogram \*305: the name Qāti 'Hand', as Ebla ga-ti (Pagan 1998, row 1975). Rivals: Gattī 'the Gittite' (DULAT 307; 2 Sam 6:10), Qəhātî 'Kohathite' (Num 3:27), Kittî 'Kittian'.
 
 ## Cognates
 

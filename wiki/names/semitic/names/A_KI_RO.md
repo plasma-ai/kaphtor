@@ -8,7 +8,7 @@ form: "A-KI-RO"
 reading: "ʾAkiru"
 attestations: ["ARKH4b"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # A-KI-RO
@@ -40,7 +40,7 @@ ARKH 4b .4 A-KI-RO 3, after the numeral \]9 that closes the entry of .3–4 and 
 
 ## As a name
 
-ARKH 4b .4 A-KI-RO 3, in a list of whole-number entries (GORILA III 14–15). The Amorite name A-KI-RU-UM (Gelb 1980, nos. 338–340). See the lexicon entry.
+ARKH 4b .4 A-KI-RO 3, in a list of whole-number entries (GORILA III 14–15). The Amorite name A-KI-RU-UM (Gelb 1980, nos. 338–340).
 
 ## Cognates
 

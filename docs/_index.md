@@ -4,7 +4,7 @@ title: Docs
 desc: The repository's rules and methods, and the guides to its corpora.
 tags: [docs]
 created: 2026-10-22T18:14:10Z
-updated: 2026-12-07T23:52:26Z
+updated: 2026-12-10T22:11:12Z
 ---
 
 # Docs
@@ -21,9 +21,9 @@ updated: 2026-12-07T23:52:26Z
 
 [[docs/corpus-census|corpus-census]]: How many Linear A documents GORILA and RILA-S1 publish, which of them corpus.json holds and under which keys, and why the corpus holds more.
 
-[[docs/cretan-hieroglyphic-guide|cretan-hieroglyphic-guide]]: How the Cretan Hieroglyphic reference layer (129 signs, 397 inscriptions, 50 sign values / 36 active, 106-entry lexicon, 74 tiered translations) is structured, which data files to study and update, and the anti-circularity, hub-control, Ventris C-grid, and tiering rules enforced by kaphtor gate.
+[[docs/cretan-hieroglyphic-guide|cretan-hieroglyphic-guide]]: How the Cretan Hieroglyphic reference layer (129 signs, 397 inscriptions, 45 sign values, 165-entry lexicon, 93 tiered translations) is structured, which data files to study and update, and the anti-circularity, hub-control, Ventris C-grid, and tiering rules enforced by kaphtor gate.
 
-[[docs/cretan-hieroglyphic-statistics|cretan-hieroglyphic-statistics]]: Quantitative evidence ledger for Cretan Hieroglyphic (397 records (331 CHIC + 64 post-CHIC + 2 reference), 36 active sign values / 83.1% Linear A token coverage, 106 lexicon entries, 74 translations): phonotactic holdouts, Minoan 3-vowel triangle & imāla placebo controls, 7-family morphology benchmarks, pan-Cretan replication, seal combinatorial grammar, FMV graphic-replacement proofs, logo-syllabic dual-use & binary fraction laws, and hard empirical negative controls.
+[[docs/cretan-hieroglyphic-statistics|cretan-hieroglyphic-statistics]]: Quantitative evidence ledger for Cretan Hieroglyphic (397 records (331 CHIC + 64 post-CHIC + 2 reference), 45 sign values (the coverage map gives 91.4% of Linear A tokens), 165 lexicon entries, 93 translations): phonotactic holdouts, Minoan 3-vowel triangle & imāla placebo controls, 7-family morphology benchmarks, pan-Cretan replication, seal combinatorial grammar, FMV graphic-replacement proofs, logo-syllabic dual-use & binary fraction laws, and hard empirical negative controls.
 
 [[docs/human-review/_index|human-review/]]: The kinds of artifact that serve a person making the final call on a Linear A reading, what question each settles, and the two review pages with their templates, worked examples and screenshots.
 
@@ -32,6 +32,8 @@ updated: 2026-12-07T23:52:26Z
 [[docs/lexicon-plugin|lexicon-plugin]]: The plugin that connects Claude and ChatGPT to the Linear A Lexicon's public MCP server, the repository it lives in, how to install it, what it sends, and how it differs from the kaphtor plugin.
 
 [[docs/linear-a-unread|linear-a-unread]]: Forensic breakdown of the remaining intact Linear A corpus (113 canonical kaphtor / 112 skill syllabic types, 131 signs and ligatures, 114 untranslated intact-bearing records, and 951 non-intact/single-sign records), high-leverage sign and seal-network bottlenecks, seven empirically calibrated falsification gates, and a three-scenario coverage ceiling model.
+
+[[docs/linear-b-onomasticon|linear-b-onomasticon]]: How the firewalled Linear B onomasticon control layer is compiled: its five authorities, prosopographical strata, schema, scholarly baselines, Firth regional diagnostic, firewall rules, and what ships and what is withheld.
 
 [[docs/pre-greek-lexicon|pre-greek-lexicon]]: How the Pre-Greek lexicon is compiled: its sources, the folding of headwords, the identity rule, each work's verdict codes, and what ships and what is withheld.
 

@@ -9,7 +9,7 @@ datasets: ["onomasticon"]
 reading: "ʾadunim / ʾadunīm"
 attestations: ["HT6b", "HT85b"]
 created: 2026-11-04T01:52:28Z
-updated: 2026-11-04T01:52:28Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # WA-DU-NI-MI
@@ -53,7 +53,7 @@ updated: 2026-11-04T01:52:28Z
 
 ### Note
 
-HT 6b, HT 85b, written with WA- 'and'. See the lexicon entry DU-NI-MI.
+HT 6b, HT 85b, written with WA- 'and'.
 
 ### Co-occurring lexicon words
 

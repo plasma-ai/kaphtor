@@ -4,7 +4,7 @@ title: "Replication & Objectivity Guide (Tests A–L)"
 desc: "Master scoreboard, objectivity audit, shipped reference inputs, and fresh-clone reproduction instructions for all twelve probabilistic language-identification tests."
 tags: [linear-a, probabilistic-model, replication, preregistration]
 created: 2026-11-23T00:00:00Z
-updated: 2026-11-25T15:47:00Z
+updated: 2026-12-08T17:38:21Z
 ---
 
 # Replication & Objectivity Guide (Tests A–L)
@@ -33,7 +33,7 @@ This guide documents how to replicate every test in `models/language-id-kernel/`
 | **C. Liturgical Cohesion** | `liturgy_c.py` | **YES** | 104 Protocol D v3 controls (Heb +2.15, FAB 0/10) | Size-locked `K=300` + consonant swaps | `IO Za 2`: Heb #1 (`Z = +3.04`, `p = 0.02697`); 33-vessel family (`n=41`): Heb #1 (`p = 0.231`) | Strong on `IO Za 2`, weaker diluted across all 41 formula words |
 | **D. Pre-Linguistic Anchors** | `anchors_d.py` | **YES** | **PASS** (Linear B → Greek `Z = +7.97, p = 0.00010`; Semitic `p = 0.111`) | 10,000 consonant-grid swaps + 11-way ablations | **Semitic wins** (`ΔLL = +13.58`, **~794,000:1 BF**, `Z = +7.37`, `p = 0.00010`; `NO_LOANS_5` ~1,860:1; `ARITH_2` `p = 0.00640`) | Curated equal-size synsets (audited blind by Test J) |
 | **E. Verbal Edge-Frames** | `verbs_e.py` | **YES** | 5/5 (100%) dev calibration | Consonant-grid swaps | Semitic verbs #1 (`M = +1.056`, `Z = +0.85`, `p = 0.208`) | Positive direction, underpowered at `n = 46` votive words |
-| **F. Ligature Acrophony** | `acrophony_f.py` | **YES** | **PASS** (Linear B → Greek `Z = +4.31, p = 0.00070`; Semitic `p = 0.362`) | 10,000 consonant-grid swaps | **Semitic wins** (`ΔLL = +28.17`, `Z = +5.53`, `p = 0.00010`) | Curated single-syllable qualifier synsets; auxiliary channel |
+| **F. Ligature Acrophony** | `acrophony_f.py` | **YES** | **PASS** (Linear B → Greek `Z = +4.31, p = 0.00070`; Semitic `p = 0.362`) | 10,000 consonant-grid swaps | **Semitic wins** (`ΔLL = +28.17`, `Z = +5.53`, `p = 0.00010`) | Curated single-syllable qualifier synsets; auxiliary channel (see exploratory [Tests F′ & F″](kernel-f-sensitivity-expansion.md)) |
 | **G. Formula Variants** | `dialect_g.py` | **YES** | 10,000 random 4-rule bundles | Random 4-rule phonological bundles *(no rival language)* | **5/5 pairs (`PK Za 11` vs. common)** match 4-rule bundle (`p = 0.00010`) | Small sample (`n = 5`); `[U-NA-RU-KA-NA-SI]` restoration; not a regional split |
 | **H. Roster Onomastics** | `onomastics_h.py` | **YES** | Size-equalized (`1,314`/arm) | Consonant-grid swaps | Mycenaean LB tablet words #1 (`5.88`), **ORACC Levant Semitic names #2** (`6.14`, `Z = +1.56, p = 0.065`, ahead of Kassite `6.93`, Hurr `7.19`, Anat `7.43`) | LB/Hurrian/Hittite pools are general tablet words; cultural milieu |
 | **I. Bound Affix Morphology** | `morphology_i.py` | **YES** | **PASS** (7/7 dev `p = 0.00050`; Linear B → Greek `M = +472.95, p_M = 0.02679`, Semitic `p_M = 0.875`) | 5,000 **discriminative margin** consonant-grid swaps + 5-seed × (`omission`, `plene`) sweep | **Semitic wins** (standalone ANE Semitic: **`M = +40.03, Z_M = +2.63, p_M = 0.00360, p_cv = 0.00040`**; full 7-member Semitic 5/5 seeds `mean p_M = 0.0385`) | Uses inflected Diodorus Greek; `plene` mode weakens `p_M` (consistent with Linear A's coda-omission orthography) |
@@ -48,7 +48,7 @@ This guide documents how to replicate every test in `models/language-id-kernel/`
 All twelve tests run directly from the shipped, open-licensed inputs in `data/` with zero external folders:
 
 ```bash
-# 1. Full kernel unit test suite (36) + shipped-input count guards (8) = 44 total
+# 1. Full kernel unit test suite (44) + shipped-input count guards (8) = 52 total
 PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=models/language-id-kernel uv run --no-sync python -m pytest -q models/language-id-kernel/tests/ tests/test_kernel_shipped_inputs.py
 
 # 2. Unified Kernels A + B + C + D (manifest, calibration gate, signed Linear A run)
@@ -68,6 +68,11 @@ uv run --no-sync python models/language-id-kernel/morphology_i.py --mode omissio
 uv run --no-sync python models/language-id-kernel/auto_anchors_j.py --cap 40 --n-perm 10000 --seed 20261125
 uv run --no-sync python models/language-id-kernel/fractions_k.py --n-perm 5000
 uv run --no-sync python models/language-id-kernel/homomorph_l.py --stage all --n-perm 1000 --trials 300
+
+# 5. Exploratory post-registration sensitivity runners (read-only over frozen baselines)
+uv run --no-sync python models/language-id-kernel/sensitivity_d_prime.py --check models/language-id-kernel/runs/kernel-d-sensitivity-2026-11-27.json
+uv run --no-sync python models/language-id-kernel/sensitivity_f_prime.py --check models/language-id-kernel/runs/kernel-f-sensitivity-2026-12-08.json
+uv run --no-sync python models/language-id-kernel/sensitivity_luwian_steelman.py --check models/language-id-kernel/runs/luwian-steelman-sensitivity-2026-11-30.json
 ```
 
 ### Shipped Inputs & Optional Override Environment Variables
@@ -88,5 +93,5 @@ uv run --no-sync python models/language-id-kernel/homomorph_l.py --stage all --n
 | `KAPHTOR_CONTACT_DIR` | `data/contact` *(open Semitic lexica)* | `auto_anchors_j.py` | Akkadian and Hebrew open lexica (override to add private Ugaritic/Anatolian/Hurrian/Egyptian JSONLs) |
 | `KAPHTOR_ORACC_LEVANT_NAMES` | `data/share-alike/oracc-levant/name_occurrences.jsonl` *(CC BY-SA 3.0)* | `onomastics_h.py` | LBA Levant personal/royal names (Ugarit, Amarna, Alalakh) |
 | `KAPHTOR_KASSITE_NAMES` | `data/ane/kassite-concordances/entries.jsonl` *(Public Domain)* | `onomastics_h.py` | Kassite-period personal names (Clay/Hinke/Radau/King) |
-| `KAPHTOR_ANE_DIR` | *(optional — unset by default)* | `lid.py`, `liturgy_c.py` | Optional non-shipped extras (TraCES Geʿez CC BY-NC-ND, Quran, Ephrem Syriac, Urartian) |
-| `KAPHTOR_AMORITE_ONOMASTICON` | *(optional — unset by default)* | `onomastics_h.py` | Optional Gelb/Huffmon Amorite personal-name list |
+| `KAPHTOR_ANE_DIR` | *(optional—unset by default)* | `lid.py`, `liturgy_c.py` | Optional non-shipped extras (TraCES Geʿez CC BY-NC-ND, Quran, Ephrem Syriac, Urartian) |
+| `KAPHTOR_AMORITE_ONOMASTICON` | *(optional—unset by default)* | `onomastics_h.py` | Optional Gelb/Huffmon Amorite personal-name list |

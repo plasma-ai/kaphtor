@@ -12,7 +12,7 @@ confidence_score: 0.45
 reading: "qaššāpu"
 attestations: ["HT87"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # QE-SU-PU
@@ -83,7 +83,7 @@ di Mino
 
 ### Note
 
-HT 87, a register of cult personnel, in the name slot with 1: Akkadian kaššāpu/qaššāpu 'sorcerer', Hebrew məkaššēp (Deut 18:10). See the lexicon entry.
+HT 87, a register of cult personnel, in the name slot with 1: Akkadian kaššāpu/qaššāpu 'sorcerer', Hebrew məkaššēp (Deut 18:10).
 
 ### Co-occurring lexicon words
 
