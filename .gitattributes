@@ -10,6 +10,8 @@ data/linear-a/sigla_db.json filter=lfs diff=lfs merge=lfs -text
 data/pre-greek/pregreek_lexicon.json filter=lfs diff=lfs merge=lfs -text
 data/semitic-roots/semitic_roots.json filter=lfs diff=lfs merge=lfs -text
 data/share-alike/egyptian/egyptian_documents.index.json filter=lfs diff=lfs merge=lfs -text
+data/share-alike/linear-b/linear_b_onomasticon.json filter=lfs diff=lfs merge=lfs -text
+data/share-alike/linear-b/linear_b_onomasticon_overrides.json filter=lfs diff=lfs merge=lfs -text
 
 # Fonts and NumPy arrays are binary.
 *.npy binary

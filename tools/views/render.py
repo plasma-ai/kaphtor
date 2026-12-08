@@ -34,8 +34,8 @@ STATUS_TEXT = {
 # timestamps belong to `wiki update`, which derives `name` from the path and keeps an authored `sources` list.
 OWNED_KEYS = frozenset({
     "title", "desc", "tags", "kind", "form", "datasets", "tier", "confidence", "confidence_score", "reading",
-    "attestations", "id", "site", "support", "period", "translation", "words", "sign_kind", "sign", "sign_number",
-    "status", "value",
+    "attestations", "id", "site", "sites", "support", "period", "translation", "words", "sign_kind", "sign",
+    "sign_number", "status", "value", "language_affiliation", "confidence_tier", "greek_certainty", "substantive",
 })
 
 

@@ -9,7 +9,7 @@ site: "Crete (provenance uncertain)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-12T16:14:37Z
 ---
 
 # CHIC_182—Round stamp seal #182
@@ -48,11 +48,21 @@ updated: 2026-12-07T22:45:49Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar), [[wiki/aegean/cretan-hieroglyphic/signs/CH_025|CH_025]] (single upright leafy branch / stalk), [[wiki/aegean/cretan-hieroglyphic/signs/CH_029|CH_029]] (branching fern / palm frond), [[wiki/aegean/cretan-hieroglyphic/signs/CH_011|CH_011]] (frontal horned head).
 
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | alpha: 056-025-029-011 0 |
+| Words | SI\*-DU-A₂\*-TE\* |
+| Gloss | Si-Ḏuḥat, 'Son of Thoth' (si\*-du-a₂\*-te\*, PN) |
+| Notes | Round metal seal, Ø 1.25 cm, from an old collection (CMS X, 53; CHIC 1996, 216–217). The legend is read from the bull's head 011, as the round signet CHIC_185 is read for Ṣid-ʾadun, and is the owner's name: SI writes sꜣ 'son', and DU, A₂ and TE the ḏ, ḥ and t of Ḏḥwtj. |
+
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/DU_025_TE_I\|DU-&#91;025&#93;-TE\*-I\*]] | `056-025-029-011` | Tier 0 (UNASSIGNED) | Unassigned metallic round signet legend (CHIC_182); circular reading order indeterminate |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/SI_DU_A_TE\|SI\*-DU-A₂\*-TE\*]] | `011-056-025-029` | Tier 1 (SPECULATIVE) | Son of Thoth (personal name) |
 
 ## Source
 

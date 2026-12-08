@@ -8,7 +8,7 @@ form: "MA-TI-ZA-I-TE"
 reading: "Matiʿ-zayti"
 attestations: ["PK1"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # MA-TI-ZA-I-TE
@@ -36,11 +36,11 @@ updated: 2026-11-11T23:39:03Z
 
 ## Note
 
-PK 1 .7 MA-TI-ZA-I-TE 1, whole and undotted, in a roster of names each counted 1, in the closing MA- group with MA-TE-TI and MA-KA-I-TA (GORILA I 281). MA-TI matiʿ 'protector', the ʿ unwritten, spelt MA-TI- as in the Amorite names Matiʿ-ʾIl, Matiʿ-ʾAhli and Matiʿ-Tiwrum (Gelb 1980, nos. 4568, 4570, 4573); ZA-I-TE zayt 'olive tree', I the glide y, the noun that writes the OLIV logogram. Matiʿ with a noun, as Matiʿ-ʾAhli. Rival: Hurrian mat- (NPN 233–234: Matip-tešup, Mat-teja), which leaves ZA-I unread. Ugaritic tmtʕ stands under \|m-t-ʕ\| 'to take away; to help, rescue', with mātiʕ 'helper, saviour' in ma-ti-DINGIR (GlOS 2, 58). Weak point: no Matiʿ-zayt name is attested. One attestation. Cf. MA-KA-I-TA.
+PK 1 .7 MA-TI-ZA-I-TE 1, whole and undotted, in a roster of names each counted 1, in the closing MA- group with MA-TE-TI and MA-KA-I-TA (GORILA I 281). MA-TI matiʿ 'protector', the ʿ unwritten, spelt MA-TI- as in the Amorite names Matiʿ-ʾIl, Matiʿ-ʾAhli and Matiʿ-Tiwrum (Gelb 1980, nos. 4568, 4570, 4573); ZA-I-TE zayt 'olive tree', I the glide y, the noun written by the OLIV logogram. Matiʿ with a noun, as Matiʿ-ʾAhli. Rival: Hurrian mat- (NPN 233–234: Matip-tešup, Mat-teja), under which ZA-I remains unread. Ugaritic tmtʕ stands under \|m-t-ʕ\| 'to take away; to help, rescue', with mātiʕ 'helper, saviour' in ma-ti-DINGIR (GlOS 2, 58). Weak point: no Matiʿ-zayt name is attested. One attestation. Cf. MA-KA-I-TA.
 
 ## As a name
 
-PK 1 .7 MA-TI-ZA-I-TE 1, in a roster of names entered singly (GORILA I 281). Matiʿ-zayti, Amorite MTʿ 'to protect' (Gelb 1980, 25), spelt MA-TI- as Matiʿ-ʾIl (no. 4568), + zayt 'olive tree' (HALOT 268), as in Hebrew Zêtān (HALOT 269). Rival: Hurrian mat-. See the lexicon entry.
+PK 1 .7 MA-TI-ZA-I-TE 1, in a roster of names entered singly (GORILA I 281). Matiʿ-zayti, Amorite MTʿ 'to protect' (Gelb 1980, 25), spelt MA-TI- as Matiʿ-ʾIl (no. 4568), + zayt 'olive tree' (HALOT 268), as in Hebrew Zêtān (HALOT 269). Rival: Hurrian mat-.
 
 ## Cognates
 
@@ -67,6 +67,6 @@ Read words on the same documents.
 | Word | Reading | Meaning |
 |---|---|---|
 | [[wiki/names/semitic/names/MA_KA_I_TA\|MA-KA-I-TA]] | Makīt | personal name (f.), the feminine of Makī (MA-KA-I-SE) |
-| [[wiki/names/semitic/names/A_DU_ZA\|A-DU-ZA]] | ʾAddu-ʿazz | ʾAddu-ʿazz (personal name), 'Addu is strong' |
+| [[wiki/names/semitic/names/A_DU_ZA\|A-DU-ZA]] | Ḥaduṯ | personal name, 'New Moon'; a spelling of U-DE-ZA Ḥudeṯ |
 
 <!-- END kaphtor:record -->

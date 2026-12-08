@@ -12,7 +12,7 @@ confidence_score: 0.25
 reading: "Kakku"
 attestations: ["HT62+73"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # KA-KU
@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-HT 62 .2 (GORILA I 117): \]\[·\]-NA GRA 15¼ KA-KU 7\[, a recipient after a grain entry; the 7 is Pugliese Carratelli's reading, four strokes now. Matches Amorite KAKK-U, ka-ak-ku (Gelb 1980, no. 3913), with the geminate unwritten. The same element stands first in KA-KU-NE-TE (ZA 10b). Rival: kakkum 'weapon' as a commodity, which the recipient slot does not favour. One attestation.
+HT 62 .2 (GORILA I 117): \]\[·\]-NA GRA 15¼ KA-KU 7\[, a recipient after a grain entry; the 7 is Pugliese Carratelli's reading, four strokes now. Matches Amorite KAKK-U, ka-ak-ku (Gelb 1980, no. 3913), with the geminate unwritten. The same element stands first in KA-KU-NE-TE (ZA 10b). Rival: kakkum 'weapon' as a commodity, which does not fit the recipient slot. One attestation.
 
 ### Cognates
 

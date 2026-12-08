@@ -52,14 +52,14 @@ updated: 2026-12-07T22:45:49Z
 | Tier | Tier 2 (CANDIDATE) |
 | Focus sequence | a: X 056-031 \| b: 30\[ |
 | Words | DU-RE, 30\[ |
-| Gloss | du-re 30\[ ('association, chapter, circle' or 'fortress/wall', cf. Ug. dr / Ebla du-lum / Akk. dūru) |
-| Notes | Out-of-sample 100%-14-sign core Petras clay accounting medallion with high-confidence dual-channel transcription. |
+| Gloss | circle, association (du-re, dūr) 30\[ |
+| Notes | Petras medallion (Tsipopoulou and Hallager 2010, 74–75); the numeral of face b is broken after 30. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/DU_RE\|DU-RE]] | `056-031` | Tier 2 (CANDIDATE) | circle, guild, or walled precinct |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/DU_RE\|DU-RE]] | `056-031` | Tier 2 (CANDIDATE) | circle, association |
 
 ## Source
 

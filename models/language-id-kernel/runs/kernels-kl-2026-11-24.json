@@ -12,19 +12,19 @@
         "bennett_legacy_gt1_witnesses": [
           {
             "tablet": "HT27a",
-            "glyphs": "\ud801\udf55\ud801\udf41",
+            "glyphs": "𐝕𐝁",
             "value": "13/12"
           }
         ],
         "repeated_unit_eq1_witnesses": [
           {
             "tablet": "PH22a",
-            "glyphs": "\ud801\udf46\ud801\udf46",
+            "glyphs": "𐝆𐝆",
             "value": "1"
           },
           {
             "tablet": "PH9b",
-            "glyphs": "\ud801\udf46\ud801\udf46",
+            "glyphs": "𐝆𐝆",
             "value": "1"
           }
         ]
@@ -252,7 +252,7 @@
           ],
           "corazza_2021": null,
           "tablet_constraint": "Early Neopalatial MM IIIB 4-sided bar vessel-capacity ligature (GORILA V, 50-51; possibly CH 304); 0 intact sum equations.",
-          "recommended_action": "Cross-check against Cretan Hieroglyphic klasmatograms (Ferrara, Montecchi & Val\u00e9rio 2021/2022)."
+          "recommended_action": "Cross-check against Cretan Hieroglyphic klasmatograms (Ferrara, Montecchi & Valério 2021/2022)."
         },
         {
           "tablet": "KN 49 / PH 7b / KH 96 / PH 10 / PH 12a / ZA 11a",
@@ -275,12 +275,12 @@
       "seed": 20261124,
       "synset_counts_accounting": {
         "TOTAL": {
-          "semitic": 19,
+          "semitic": 21,
           "greek": 1047,
           "sumerian": 9
         },
         "DEFICIT": {
-          "semitic": 12,
+          "semitic": 27,
           "greek": 366,
           "sumerian": 1
         }
@@ -292,11 +292,11 @@
         "delta_ll": 0.2801,
         "languages": {
           "semitic": {
-            "ll": -10.2333,
-            "null_mean": -10.3061,
-            "null_sd": 0.5366,
-            "z_perm": 0.136,
-            "p_perm": 0.40132,
+            "ll": -9.8731,
+            "null_mean": -9.9225,
+            "null_sd": 0.5066,
+            "z_perm": 0.097,
+            "p_perm": 0.42811,
             "n_concept_perms": 2,
             "concept_null_mean": null,
             "concept_null_sd": null,
@@ -333,14 +333,14 @@
         "n_anchors": 2,
         "winner": "semitic",
         "runner_up": "greek",
-        "delta_ll": 1.1897,
+        "delta_ll": 1.2145,
         "languages": {
           "semitic": {
-            "ll": -6.8066,
-            "null_mean": -9.7121,
-            "null_sd": 0.9217,
-            "z_perm": 3.152,
-            "p_perm": 0.0148,
+            "ll": -6.7818,
+            "null_mean": -9.8632,
+            "null_sd": 0.8968,
+            "z_perm": 3.436,
+            "p_perm": 0.0072,
             "n_concept_perms": 2,
             "concept_null_mean": null,
             "concept_null_sd": null,
@@ -377,14 +377,14 @@
         "n_anchors": 3,
         "winner": "semitic",
         "runner_up": "greek",
-        "delta_ll": 0.5506,
+        "delta_ll": 0.6908,
         "languages": {
           "semitic": {
-            "ll": -11.2392,
-            "null_mean": -14.4454,
-            "null_sd": 1.1209,
-            "z_perm": 2.86,
-            "p_perm": 0.0128,
+            "ll": -11.099,
+            "null_mean": -14.591,
+            "null_sd": 1.0831,
+            "z_perm": 3.224,
+            "p_perm": 0.005,
             "n_concept_perms": 3,
             "concept_null_mean": null,
             "concept_null_sd": null,
@@ -634,7 +634,7 @@
       "aegean_cypriot_core_11": {
         "allowed_signs": 11,
         "n_words": 30,
-        "note": "Ultra-conservative 11-sign Aegean-Cypriot core census (Steele & Mei\u00dfner 2017); evaluated if n_types >= 20."
+        "note": "Ultra-conservative 11-sign Aegean-Cypriot core census (Steele & Meißner 2017); evaluated if n_types >= 20."
       }
     },
     "l2_l1so_anchors": {
@@ -899,7 +899,7 @@
         "source": "logged_prior_run",
         "status": "NULL_PREREGISTERED",
         "observed": "3/20 frozen Semitic object names match consonant series (p ~ 0.31)",
-        "alignment": "Consistent with Val\u00e9rio & Ferrara (2020, WSR 11) and Ottaviano et al. (2026, Curr. Anthr. 67.4) against naive phonocentrism."
+        "alignment": "Consistent with Valério & Ferrara (2020, WSR 11) and Ottaviano et al. (2026, Curr. Anthr. 67.4) against naive phonocentrism."
       },
       "single_sign_open_dict_ligature_saturation": {
         "source": "computed_live",

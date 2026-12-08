@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "4691"
 created: 2026-11-10T03:44:59Z
-updated: 2026-11-10T03:44:59Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *ṭbl: 'to dip, immerse'
@@ -37,6 +37,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-HALOT 368 also names Samaritan.
+HALOT 368 also lists Samaritan.
 
 <!-- END kaphtor:record -->

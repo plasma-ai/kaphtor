@@ -8,7 +8,7 @@ id: "CYPR Mvas 003"
 site_code: "CYPR"
 type_code: "Mvas"
 created: 2026-11-18T19:49:10Z
-updated: 2026-11-18T19:49:10Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # CYPR Mvas 003
@@ -46,7 +46,7 @@ di Mino's reading, CANDIDATE, incomplete; 2 words.
 |  | 498 | 027-069-009-088-023 | si-ja-li-jo-ti | si-ja-li-jo-ti |  | CANDIDATE |  | Five-sign -o-ti form si-ja-li-jo-ti with -i-jo- palatal glide sequence. |
 |  | 498 | 015-017 | ko-no | ko-no |  | CANDIDATE |  | Bare stem ko-no (015 = ko, 017 = no), taking -ti on ENKO Mins 001 (ko-no-ti) and -to on ENKO Abou 027 (ko-no-to). |
 
-Complete two-word bronze vessel inscription pairing an -o-ti form (si-ja-li-jo-ti) with bare stem ko-no (counterpart to ENKO Mins 001 ko-no-ti and ENKO Abou 027 ko-no-to).
+Complete two-word bronze vessel inscription with an -o-ti form (si-ja-li-jo-ti) beside bare stem ko-no (counterpart to ENKO Mins 001 ko-no-ti and ENKO Abou 027 ko-no-to).
 
 ## Metadata
 

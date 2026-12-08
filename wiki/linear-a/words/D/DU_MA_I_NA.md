@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "ḏū-maʿīna"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # DU-MA-I-NA
@@ -81,7 +81,7 @@ di Mino; HALOT
 
 ### Note
 
-HT 123+124b .5 DU-MA-I-NA ⅜, I underdotted (GORILA I 213). ḏū-maʿīna: DU ḏū 'he of', as DU-ZU-WA, + maʿīn 'spring', Hebrew maʿyān, Syriac meʿīnā (HALOT 612); ḏāti … maʿīn (Q 23:50). Rival: a product, '(the drink) of the spring'. See the lexicon entry.
+HT 123+124b .5 DU-MA-I-NA ⅜, I underdotted (GORILA I 213). ḏū-maʿīna: DU ḏū 'he of', as DU-ZU-WA, + maʿīn 'spring', Hebrew maʿyān, Syriac meʿīnā (HALOT 612); ḏāti … maʿīn (Q 23:50). Rival: a product, '(the drink) of the spring'.
 
 ### Co-occurring lexicon words
 

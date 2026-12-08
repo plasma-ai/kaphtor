@@ -1,0 +1,56 @@
+---
+name: wiki/linear-b-names/unanalyzed/names/d/da_ro
+title: "da-ro"
+desc: "Linear B personal name at Knossos, Thebes (Hedged Greek: Δάρων). Unanalyzed."
+tags: ["linear-b-names", "unanalyzed", "personal-name"]
+kind: "lb_name"
+form: "da-ro"
+language_affiliation: "unknown"
+confidence_tier: "UNANALYZED"
+greek_certainty: "hedged"
+substantive: false
+sites: ["KN", "TH"]
+created: 2026-12-13T14:02:17Z
+updated: 2026-12-13T14:34:21Z
+---
+
+# da-ro
+
+[[wiki/linear-b-names/unanalyzed/names/d/_index|..]]
+
+***
+
+<!-- BEGIN kaphtor:record -->
+
+Personal name (Hedged Greek: Δάρων).
+
+| Field | Value |
+|---|---|
+| Kind | [[wiki/linear-b-names/guide/kinds/people\|Personal name]] |
+| Gender | Unspecified |
+| Language layer | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] |
+| Standing | Unanalyzed |
+| Greek certainty | Hedged Greek |
+| Greek candidates | Δάρων |
+| Consonantal skeleton | `d-r` |
+
+## Attestations (DAMOS)
+
+| Field | Value |
+|---|---|
+| Occurrences | 3 (3 DAMOS/PTT3 verified) |
+| Sites | Knossos (2), Thebes (1) |
+| Tablet series | As(1), Av, Dk |
+| Administrative domains | livestock, personnel |
+| Scribal hands | H103, H117, H304 |
+| Tablets | KN As(1) 602+650+1639+$fr..4, KN $Dk 727.2, TH Av(-) 101.2 |
+
+The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
+
+## Authorities
+
+| Work | Citation |
+|---|---|
+| linearb.xyz | listed |
+
+<!-- END kaphtor:record -->

@@ -21,7 +21,7 @@ updated: 2026-12-08T01:17:50Z
 
 [[models/_index|models/]]: Replicable computational and probabilistic models for Linear A language identification, Cretan Hieroglyphic evaluation, and Cypro-Minoan statistical analysis.
 
-[[wiki/_index|wiki/]]: The record, generated from the data: Linear A, the Semitic roots, the Pre-Greek lexicon, the Aegean scripts, and comparative Anatolian hieroglyphs and monuments.
+[[wiki/_index|wiki/]]: The record, generated from the data: Linear A, Linear A and Linear B names, the Semitic roots, the Pre-Greek lexicon, the Aegean scripts, and comparative Anatolian hieroglyphs and monuments.
 
 ***
 

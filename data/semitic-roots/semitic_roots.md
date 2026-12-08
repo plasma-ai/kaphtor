@@ -5,7 +5,7 @@ desc: Proto-Semitic roots with their reflexes across the Semitic languages, each
 tags: [data, semitic-roots]
 license: CC BY 4.0
 created: 2026-10-22T18:14:10Z
-updated: 2026-11-16T18:42:45Z
+updated: 2026-12-15T20:18:00Z
 ---
 
 `semitic_roots.json` holds `schema_version` (2), `description` and `roots`: 5,189 records with 26,459 reflexes.
@@ -81,3 +81,12 @@ Semitic, Northwest Semitic, Arabic, Epigraphic South Arabian, and Ethiopic with 
 `author_glosses.json` holds the author's gloss of each of the 349 roots the Linear A lexicon cites: `glosses`, keyed
 by `id`, each with `gloss` (the root's senses in di Mino's words, beside the record's `meaning`) and `sources` (the
 dictionaries the senses are read from, by siglum and page, as the reflexes cite them).
+
+## Notation and parsing notes
+
+`semitic_roots.json` preserves comparative Semitic (SED / Militarev–Kogan) notation verbatim in `ps` and `reflexes[].text`. External scripts parsing the JSON directly should account for four conventions (implemented in `tools/core/semitic_notation.py` and `tools/core/root_index.py`):
+
+- **Uvular / emphatic `ḳ` (`U+1E33`):** 453 of 610 Proto-Semitic `*q` roots (74.3%) use `ḳ` (`*ḳull-`, `*ḳaʾid-`, `*ḏiḳan-`, `*ḳVrb-`), while 157 use `q`. Map `ḳ` to `q` / Linear B `Q`-series, **not** `K`.
+- **Underspecified vowel `V`:** `V` marks an unreconstructed vowel slot (`*dVd-`, `*bVlVl-`, `*ṭVpVp-`). Stripping `V` to an empty string before orthographic geminate checks turns 64 `CᵢVCᵢ` sequences (61 newly geminated) into contiguous double consonants (`dd`, `ll`, `pp`); treat `V` as a vowel placeholder, not an empty string.
+- **Multi-variant `ps` strings:** 492 of 5,189 entries (9.5%) list variant reconstructions separated by `~`, `/`, `,`, `;`, or `<` (e.g., `*yamīn- ~ *yamān-`, `*pas-/*pis-`, `*sVrw(-ay)- ~ (?) *sVran-`). Split on variant delimiters rather than concatenating variants into a single skeleton.
+- **Citation prose in `reflexes[].text`:** `reflexes[].text` stores cited forms alongside bibliographic sigla and occasional editorial notes (`Cf.`, `pl.`, `(= ...)`); do not extract raw tokens without stripping parenthetical citations and editorial labels.

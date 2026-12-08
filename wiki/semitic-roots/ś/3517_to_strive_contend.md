@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "3517"
 created: 2026-10-25T06:28:07Z
-updated: 2026-10-25T06:28:07Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *ŝry: 'to strive, contend'
@@ -43,6 +43,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-HALOT 1354 compares Tigrinya sĕrray 'to intrigue' with a query. Arabic sārā 'he vied with him' (Lane 1353) has s, which does not answer \*ŝ.
+HALOT 1354 compares Tigrinya sĕrray 'to intrigue' with a query. Arabic sārā 'he vied with him' (Lane 1353) has s, which does not correspond to \*ŝ.
 
 <!-- END kaphtor:record -->

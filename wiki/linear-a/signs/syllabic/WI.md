@@ -10,7 +10,7 @@ sign_number: "AB40"
 status: "conventional"
 value: "wi"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-08T15:45:56Z
 ---
 
 # WI
@@ -52,9 +52,11 @@ updated: 2026-12-08T00:04:16Z
 | [[wiki/linear-a/words/V/VINb_plus_WI\|VINb+WI]] | wīn | SPECULATIVE |
 | [[wiki/linear-a/words/W/WI_DI_NA\|WI-DI-NA]] | Widdinā | SPECULATIVE |
 | [[wiki/linear-a/words/W/WI_NA_DU\|WI-NA-DU]] | Winadu | SPECULATIVE |
+| [[wiki/linear-a/words/W/WI_PI_JA_broken_end\|WI-PI-&#91;JA&#93;]] | wipiya | SPECULATIVE |
 | [[wiki/linear-a/words/W/WI_RA_RE_MI_TE\|WI-RA-RE-MI-TE]] | Wild-rēmti | SPECULATIVE |
 | [[wiki/linear-a/words/W/WI_SA\|WI-SA]] | Wisa | SPECULATIVE |
 | [[wiki/linear-a/words/W/WI_SA_SA_NE\|WI-SA-SA-NE]] | Wiššān | SPECULATIVE |
 | [[wiki/linear-a/words/W/WI_TE_JA_MU\|WI-TE-JA-MU]] | Widd-tiyāmu | SPECULATIVE |
+| [[wiki/linear-a/words/W/WI_TE_RO\|WI-TE-RO]] | Witru | SPECULATIVE |
 
 <!-- END kaphtor:record -->

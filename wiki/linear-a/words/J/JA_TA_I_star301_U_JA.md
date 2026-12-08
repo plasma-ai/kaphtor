@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-a/words/J/JA_TA_I_star301_U_JA
 title: "JA-TA-I-*301-U-JA"
-desc: "yatainawuya: he makes himself a dwelling (3ms tG-stem middle-reflexive denominative of √NWY). Lexicon, CANDIDATE (tier 2)."
+desc: "yatainawaya: he makes himself a dwelling (3ms tG-stem middle-reflexive denominative of √NWY). Lexicon, CANDIDATE (tier 2)."
 tags: ["linear-a", "word", "tier-2", "hapax", "libation_formula", "ritual", "verb"]
 kind: "word"
 form: "JA-TA-I-*301-U-JA"
@@ -9,10 +9,10 @@ datasets: ["lexicon"]
 tier: 2
 confidence: "CANDIDATE"
 confidence_score: 0.5
-reading: "yatainawuya"
+reading: "yatainawaya"
 attestations: ["APZa1"]
 created: 2026-11-09T22:54:29Z
-updated: 2026-11-09T22:54:29Z
+updated: 2026-12-11T18:10:16Z
 ---
 
 # JA-TA-I-*301-U-JA
@@ -31,7 +31,7 @@ updated: 2026-11-09T22:54:29Z
 
 | Field | Value |
 |---|---|
-| Reading | yatainawuya |
+| Reading | yatainawaya |
 | Meaning | he makes himself a dwelling (3ms tG-stem middle-reflexive denominative of √NWY) |
 | Root | n-w-y |
 | Proto-Semitic | \*nwy (#3654) |
@@ -67,6 +67,6 @@ di Mino
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/AP/APZa/APZa1\|APZa1]] | yatainawuya | he makes himself a dwelling | CANDIDATE |
+| [[wiki/linear-a/inscriptions/AP/APZa/APZa1\|APZa1]] | yatainawaya | he makes himself a dwelling | CANDIDATE |
 
 <!-- END kaphtor:record -->

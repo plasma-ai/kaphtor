@@ -10,7 +10,7 @@ sign_number: "AB31"
 status: "conventional"
 value: "sa"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # SA
@@ -37,7 +37,7 @@ updated: 2026-12-08T00:04:16Z
 
 | Value | Confidence | Evidence |
 |---|---|---|
-| /sha/ | 0.50 | SA-SA digraph = single /sh/ in JA-SA-SA-RA-ME (Gordon); The Kom el-Hetan list of Amenhotep III writes the Cretan names with Egyptian š, ʾa-m-ni-š Amnisos, bei-š-ta-ya Phaistos, ku-nu-š Knossos, and s only in Mycenaean Thebes (Davis 2026b, 80–81, 152) |
+| /sha/ | 0.50 | SA-SA digraph = single /sh/ in JA-SA-SA-RA-ME (Gordon); The Kom el-Hetan list of Amenhotep III has Egyptian š in the Cretan names, ʾa-m-ni-š Amnisos, bei-š-ta-ya Phaistos, ku-nu-š Knossos, and s only in Mycenaean Thebes (Davis 2026b, 80–81, 152) |
 | /za/ | 0.20 | S-class neutralization |
 
 ### Forms cited for the value

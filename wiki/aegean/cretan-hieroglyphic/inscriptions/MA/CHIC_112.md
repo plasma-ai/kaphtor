@@ -9,7 +9,7 @@ site: "Malia (Palace)"
 period: "MM III"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-10T22:11:12Z
 ---
 
 # CHIC_112—Four-sided bar #112
@@ -56,16 +56,20 @@ updated: 2026-12-07T22:45:49Z
 | Field | Value |
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
-| Focus sequence | a: \]•-042-049-016-016-077 \| b: \]077-042-049-016-016-056-077 |
-| Words | A-TA\*-KI-KI-RU, RU-A-TA\*-KI-KI-DU-RU, TI\*-NA\*-RA-\[063\]-JA, A-\[063\]-\[060\] |
-| Gloss | Malia Palace twin bar (paired with CHIC_113 across 4 shared clauses); embeds ki-ki-ru ('talent \[weight\]', DULAT 430–431 kkr) inside a-ta\*-ki-ki\[-du\]-ru |
-| Notes | Primary plate #112 confirms graphic distinctness of CH_049 (faces a–b), CH_050 (face c), and CH_060 (face d, sharp hook unlike CH_046). Museum inventory HM 1391 (CHIC 1996, 162). |
+| Focus sequence | a: \]•-042-049-016-016-077 \| 057-070-061-005-019 \| b: \]077-042-049-016-016-056-077 \| c: \]002-061 \| \*170 10 050-070-013-063-038 \| d: \]042-063-060 \| 008-070-060 \| 036-031 |
+| Words | A-TA\*-KI-KI-RU, DA\*-NA\*-TA₂\*, Ṯ-SA, RU-A-TA\*-KI-KI-DU-RU, \]PU\*-TA₂\*, TI\*-NA\*-RA-KO\*-JA, A-KO\*-\[060\], I\*-NA\*-\[060\], \[036\]-RE |
+| Gloss | \]•-a-ta\*-ki-ki-ru, with ki-ki-ru 'talent' (kikkāru) · Dānat (da\*-na\*-ta₂\*), a half-shekel (zu-sa, zūz) ‖ \]ru-a-ta\*-ki-ki-du-ru ‖ \[ka\]-pu\*-ta₂\* 'bowls' (kappāt) · \*170 10 · ti\*-na\*-ra-ko\*-ja ‖ \]a-ko\*-\[060\] · i\*-na\*-\[060\] · \[036\]-re |
+| Notes | Malia Palace bar (HM 1391; CHIC 1996, 162–163); CHIC reads the second 016 of face a over an erased 056. Face a closes, after a divider, with 057-070-061-005-019, the name Dānat and zūz 'half-shekel', 005 in its second value z; the face has no numeral, and the talent and the half are written as words. Face c opens \]pu\*-ta₂\*, restored \[ka\]-pu\*-ta₂\* from face a of CHIC_113, before \*170 10; CHIC prints 002, \*170 and 013 of face c in italics. The Malia bar CHIC_113 also has 042-049-016-016\[. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/KI_KI_RU\|KI-KI-RU]] | `016-016-077` | Tier 1 (SPECULATIVE) | talent (weight unit) or loaf, embedded in a longer Malia sequence |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_NA_TA\|DA\*-NA\*-TA₂\*]] | `057-070-061` | Tier 1 (SPECULATIVE) | Dānat, 'She who judges' (personal name) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/KI_KI_RU\|KI-KI-RU]] | `016-016-077` | Tier 1 (SPECULATIVE) | talent (weight), round loaf |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/KA_PU_TA\|KA-PU\*-TA₂\*]] | `047-002-061` | Tier 1 (SPECULATIVE) | bowls, pans |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/TI_NA_RA_KO_JA\|TI\*-NA\*-RA-KO\*-JA]] | `050-070-013-063-038` | Tier 0 (UNASSIGNED) | unassigned entry after \*170 10 on the Malia Palace bar CHIC_112 |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/SA\|Ṯ-SA]] | `005-019` | Tier 1 (SPECULATIVE) | half, half-shekel (weight) |
 
 ## Apparatus
 

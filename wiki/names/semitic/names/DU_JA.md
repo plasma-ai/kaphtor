@@ -8,7 +8,7 @@ form: "DU-JA"
 reading: "Ḏū-Ya"
 attestations: ["HT7a"]
 created: 2026-11-12T19:49:27Z
-updated: 2026-11-12T19:49:27Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # DU-JA
@@ -39,9 +39,9 @@ HT 7a lists men under QE-TI 'list of': I-RU-JA 3, DU-JA 4, TA-NA-TI 1, DA-RE 1 a
 
 Ḏū-Ya is 'He of Ya', ḏū 'he of' before the divine name. DU writes ḏū in DU-ZU-WA 'He of the Lord' and DU-NE-MI 'He of Grace', and JA is the Yāh of JA-\*21F (HT 28b) and of PI-TA-JA Bittaya 'daughter of Ya' (HT 6a).
 
-West Semitic names set ḏū before other gods, cuneiform zu writing ḏū: zu-ᵈiš-ḫa-ra, Ḏū-ʾIšḫara, at Tuttul (Buck 2018, 352), and ᵐzu-aš-tar-ti, Zu-Aštarti, on a tablet from Ugarit (RSO 7, 35; ORACC P347873). Ugarit also has the short name Zuya, ᵐzu-ú-ia₈ (RS 15.126:4; Kinlaw 1967, 137), which DULAT sets beside alphabetic ṣwy, its etymology uncertain (DULAT 782).
+In West Semitic names ḏū stands before other gods, with cuneiform zu writing ḏū: zu-ᵈiš-ḫa-ra, Ḏū-ʾIšḫara, at Tuttul (Buck 2018, 352), and ᵐzu-aš-tar-ti, Zu-Aštarti, on a tablet from Ugarit (RSO 7, 35; ORACC P347873). Ugarit also has the short name Zuya, ᵐzu-ú-ia₈ (RS 15.126:4; Kinlaw 1967, 137), which DULAT sets beside alphabetic ṣwy, its etymology uncertain (DULAT 782).
 
-Rival: Tuya, the Nuzi name Tu-ú-ia (NPN 156), borne at Amarna too, ¹tu-u-ia (EA 162:69; Hess 1993, 159), with DU for tu against the T-series. Weak point: JA can be the hypocoristic ending, which leaves Ḏūya 'He of (a god)'. One witness. See JA-HA and PI-TA-JA.
+Rival: Tuya, the Nuzi name Tu-ú-ia (NPN 156), borne at Amarna too, ¹tu-u-ia (EA 162:69; Hess 1993, 159), with DU for tu against the T-series. Weak point: JA can be the hypocoristic ending, yielding Ḏūya 'He of (a god)'. One witness. See JA-HA and PI-TA-JA.
 
 ## As a name
 

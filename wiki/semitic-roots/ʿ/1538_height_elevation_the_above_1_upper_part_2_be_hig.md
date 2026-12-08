@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "1538"
 created: 2026-10-22T17:38:31Z
-updated: 2026-10-22T17:38:31Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *ʕall- ~ *ʕVlʕVl- ~ *laʕl-: 'height, elevation, the above' 1, 'upper part' 2, 'be high, elevated' 3, 'raise, elevate' 4
@@ -52,6 +52,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-Proto-MSA \*lV- 'against, on' answers \*ʕalay (Kogan 2015, 562 apud SEDonline 1462).
+Proto-MSA \*lV- 'against, on' corresponds to \*ʕalay (Kogan 2015, 562 apud SEDonline 1462).
 
 <!-- END kaphtor:record -->

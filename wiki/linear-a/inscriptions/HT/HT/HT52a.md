@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "complete"
 words: ["SA-MA", "TE"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # HT52a
@@ -70,7 +70,7 @@ Unicode (Linear A block):
 
 ### Notes
 
-Upper portion of a tablet by HT Scribe 23 from the Villa Magazine (LM IB); the lower lines are lost. The intact heading SA-MA · TE names aromatic plants/herbs under a contribution transaction, followed by 4. On line 2, DI-KA-KI stands before the break with KI dotted (GORILA I 101 notes DI-KA-TỤ\[ as less probable); it occupies a personal-name slot as a sole attestation and remains unread.
+Upper portion of a tablet by HT Scribe 23 from the Villa Magazine (LM IB); the lower lines are lost. The intact heading SA-MA · TE denotes aromatic plants/herbs under a contribution transaction, followed by 4. On line 2, DI-KA-KI stands before the break with KI dotted (GORILA I 101 notes DI-KA-TỤ\[ as less probable); it occupies a personal-name slot as a sole attestation and remains unread.
 
 ### Source
 

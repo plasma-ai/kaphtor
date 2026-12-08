@@ -647,7 +647,7 @@
       "ta-ra-wo",
       "a-so-na"
      ],
-     "note": "Amathus EC 3 (ICS 194) writes ta-ra-wo (L5) in the same inscription as a-so-na (L2–L3, not adjacent); ICS 193 L4 writes ta-ra-wi (Steele 2013, 132, 136). A third dotted form ta-ṛạ-p̣ị in ICS 195 L5 is epigraphically contested (read ta-?-p̣ị-?-i-na in Steele 2013, 107, 123).",
+     "note": "Amathus EC 3 (ICS 194) has ta-ra-wo (L5) in the same inscription as a-so-na (L2–L3, not adjacent); ICS 193 L4 has ta-ra-wi (Steele 2013, 132, 136). A third dotted form ta-ṛạ-p̣ị in ICS 195 L5 is epigraphically contested (read ta-?-p̣ị-?-i-na in Steele 2013, 107, 123).",
      "source": "IG XV 1 / ICS 193–195"
     }
    ],
@@ -1326,7 +1326,7 @@
    },
    "counter_evidence": [
     {
-     "note": "Janko (2020, 59) acknowledges that the supposed numerals in entries 2–13 do not sum to entry 1's '•' (10), and 7.2 writes '& |' (word-divider before numeral), which violates Linear A/B and Classical CS usage."
+     "note": "Janko (2020, 59) acknowledges that the supposed numerals in entries 2–13 do not sum to entry 1's '•' (10), and 7.2 has '& |' (word-divider before numeral), which violates Linear A/B and Classical CS usage."
     },
     {
      "note": "Blind §7 holdout falsifies the clay-ball commodity-abbreviation sub-prediction: across 11 intact asymmetric held-out clay balls, all 11 isolated single signs are distinct and only 1/11 (9.1%) matches the 4-sign cylinder set {019,006,082,110} (vs 11.4% CM 1 baseline, p_binom=0.736)."
@@ -1383,7 +1383,7 @@
     "075=ra",
     "099=ni"
    ],
-   "statement": "Janko (2020) reinterprets the vertical bar '|' on ENKO Arou 001 as numeral '1' (with 24.4 '|||' = '3' and 1.6 '•' = '10') and the spirale '&' as the word-divider, turning the cylinder into 13–15 accounting entries opening with -o-ti contributor names, using single-sign commodity/unit abbreviations (u, pa, sa, ku) flanking numerals like the Classical Idalion bronze tablet, and closing with recurring commodity/quantity words ta-la-ka (4x) and sa-ra-ni (3x).",
+   "statement": "Janko (2020) reinterprets the vertical bar '|' on ENKO Arou 001 as numeral '1' (with 24.4 '|||' = '3' and 1.6 '•' = '10') and the spirale '&' as the word-divider, turning the cylinder into 13–15 accounting entries opening with -o-ti contributor names, with single-sign commodity/unit abbreviations (u, pa, sa, ku) flanking numerals as on the Classical Idalion bronze tablet, and closing with recurring commodity/quantity words ta-la-ka (4x) and sa-ra-ni (3x).",
    "status": "open",
    "structural_evidence": [
     {
@@ -1433,7 +1433,7 @@
    "corpus_test": {
     "contradicts": 1,
     "holdout_s7_checked": true,
-    "method": "structural count over Ferrara and Valério 2017 clay-ball catalogue; blind §7 holdout (20 intact clay balls, 12 asymmetric): <=2-element cap 20/20 (100%, 0 exceptions), 2-element share 14/20 (70% vs train 61.8%, p=0.594), multi|single ordering 11/12 (91.7%, p_binom=0.00317) with 1 spherical order exception; Track 6 CM-H (7-way size-equalized N=90 onomastics + acrophony): clean polarity reversal vs CM 3 RASH Atab 004 (ANE beats Cypriot/Mycenaean Greek 6.229–6.239 by +0.97 bits/sign, p_M=0.044, vs CM 1 clay-ball SEQ_1 [40 tokens / 36 types] amathus_ec #1 at 5.622, +0.66 bits/sign ahead of Levant Semitic, p_M=0.353 ns; SEQ_2 N=5 underpowered); 19 isolated clay-ball tokens (14 distinct signs) reject a word-final suffix origin (dLL init-fin=+4.696, p_vs_fin=0.0002; p_vs_all=0.237 ns; 4/5 SEQ_2 initial overlap p=0.088) -> stays PROBABLE",
+    "method": "structural count over Ferrara and Valério 2017 clay-ball catalogue; blind §7 holdout (20 intact clay balls, 12 asymmetric): <=2-element cap 20/20 (100%, 0 exceptions), 2-element share 14/20 (70% vs train 61.8%, p=0.594), multi|single ordering 11/12 (91.7%, p_binom=0.00317) with 1 spherical order exception; Track 6 CM-H (7-way size-equalized N=90 onomastics + acrophony): clean polarity reversal vs CM 3 RASH Atab 004 (ANE beats Cypriot/Mycenaean Greek 6.229–6.239 by +0.97 bits/sign, p_M=0.044, vs CM 1 clay-ball SEQ_1 [40 tokens / 36 types] amathus_ec #1 at 5.622, +0.66 bits/sign ahead of Levant Semitic, p_M=0.353 ns; SEQ_2 N=5 underpowered); the distribution of 19 isolated clay-ball tokens (14 distinct signs) rules out a word-final suffix origin (dLL init-fin=+4.696, p_vs_fin=0.0002; p_vs_all=0.237 ns; 4/5 SEQ_2 initial overlap p=0.088) -> stays PROBABLE",
     "supports_stems": 15,
     "supports_tokens": 51
    },
@@ -2001,7 +2001,7 @@
     "046=su",
     "047=su"
    ],
-   "statement": "Like Classical Cypriot Syllabic, Cypro-Minoan collapses voiced, voiceless, and aspirated stops into single p-, t-, k- series (e.g., RASH Atab 004 uses 051=pi for both /p/ and /b/, 025=ka for /k, g, q, ḫ/, 004=ta for /t, d/). Furthermore, Davis (2026b, 121–123) argues that CM's adoption of LA da as ta and LA du as su (dropping LA su) implies CM's underlying language lacked Minoan's dental fricative /θ/.",
+   "statement": "Like Classical Cypriot Syllabic, Cypro-Minoan collapses voiced, voiceless, and aspirated stops into single p-, t-, k- series (e.g., on RASH Atab 004, 051=pi writes both /p/ and /b/, 025=ka writes /k, g, q, ḫ/, and 004=ta writes /t, d/). Furthermore, Davis (2026b, 121–123) argues that CM's adoption of LA da as ta and LA du as su (dropping LA su) implies CM's underlying language lacked Minoan's dental fricative /θ/.",
    "status": "attested",
    "structural_evidence": [
     {
@@ -2162,7 +2162,7 @@
    "corpus_test": {
     "contradicts": 0,
     "holdout_s7_checked": true,
-    "method": "cross-subcorpus suffix permutation + Davis 2026b Ch. 10–11 benchmark; blind §7 holdout (N=32 fully-ruled CM 1 types): word-final suffix cosine vs IG XV 1 Amathus Eteocypriot replicated on HoChyMin corpus (cos=0.5544, p_vcv=0.0291, p_unr=0.0408) but weakened to non-significance on Valério emended (cos=0.4928, p_vcv=0.0774, p_unr=0.0707); Track 6 CM-I1/CM-I2 (B=2,000, unbiased mean_200-log size-matching, calibrated on 194 IG XV 1 Cypriot Syllabic Greek types as greek p=0.0040 plene / 0.0370 omission in CM-I2 rejecting EC p=0.9255, and 2,545 DAMOS Linear B types as greek p=0.0415 plene / 0.0115 omission in CM-I1): in CM-I1 without EC, 0 of 7 rival families pass cypriot_plene (hurrian p=0.1859, semitic p=0.3278); in 8-way size-matched CM-I2, Amathus EC beats all 7 vocalized ancient families on CM 1+2 across all 4 mode x tier arms (cypriot_plene Valério M=+101.97 p=0.0085, Davis +105.79 p=0.0070, undotted p=0.0365/0.0215; omission Valério +78.55 p=0.0035, Davis +80.76 p=0.0035, undotted p=0.0155/0.0125), hurrian collapses (-101.97, p=0.9920), in cypriot_plene both CM 1 alone (+79.79, p=0.0260) and CM 2 alone (+19.81, p=0.0605) rank Amathus EC #1 (omission CM 2 near-ties hurrian, +0.79, EC p=0.0370), HoChyMin unsplit collapses (p=0.0845/0.1159), and CM 3 Ugarit rejects EC (p=0.7116/0.5617) -> stays PROBABLE pending §7 emended holdout & unvocalized Egyptian boundary",
+    "method": "cross-subcorpus suffix permutation + Davis 2026b Ch. 10–11 benchmark; blind §7 holdout (N=32 fully-ruled CM 1 types): word-final suffix cosine vs IG XV 1 Amathus Eteocypriot replicated on HoChyMin corpus (cos=0.5544, p_vcv=0.0291, p_unr=0.0408) but weakened to non-significance on Valério emended (cos=0.4928, p_vcv=0.0774, p_unr=0.0707); Track 6 CM-I1/CM-I2 (B=2,000, unbiased mean_200-log size-matching, calibrated on 194 IG XV 1 Cypriot Syllabic Greek types as greek p=0.0040 plene / 0.0370 omission in CM-I2, with EC null at p=0.9255, and 2,545 DAMOS Linear B types as greek p=0.0415 plene / 0.0115 omission in CM-I1): in CM-I1 without EC, 0 of 7 rival families pass cypriot_plene (hurrian p=0.1859, semitic p=0.3278); in 8-way size-matched CM-I2, Amathus EC beats all 7 vocalized ancient families on CM 1+2 across all 4 mode x tier arms (cypriot_plene Valério M=+101.97 p=0.0085, Davis +105.79 p=0.0070, undotted p=0.0365/0.0215; omission Valério +78.55 p=0.0035, Davis +80.76 p=0.0035, undotted p=0.0155/0.0125), hurrian collapses (-101.97, p=0.9920), in cypriot_plene Amathus EC ranks #1 on both CM 1 alone (+79.79, p=0.0260) and CM 2 alone (+19.81, p=0.0605), while in omission CM 2 near-ties hurrian (+0.79, EC p=0.0370), HoChyMin unsplit collapses (p=0.0845/0.1159), and on CM 3 Ugarit EC is null (p=0.7116/0.5617) -> stays PROBABLE pending §7 emended holdout & unvocalized Egyptian boundary",
     "supports_stems": 25,
     "supports_tokens": 120
    },
@@ -2234,7 +2234,7 @@
     "029=wo₂",
     "035=we₂"
    ],
-   "statement": "Convergent statistical and morphological evidence links Cyprus Cypro-Minoan (CM 1 & CM 2) to 1st-millennium Amathus Eteocypriot while separating CM from both Linear A and Greek: (1) Davis (2026b) 10-sign syllabotactic test gives EC↔CM z=+2.59σ (p=0.0097–0.0098, Hyp. 50), LA↔CM null (p=0.28–0.38, Hyp. 49), and CM1↔CM2 z=+2.62σ (p=0.0084, Hyp. 44); (2) our 10,000-shuffle IG XV 1 suffix permutation test finds bimodal alignment—CM 1 matches the -o-ti pole (cos=0.616, p=0.0139) and CM 2 matches the -na/-no/-ni/-ra pole (cos=0.583, p=0.0135), while CM 3 is null (p=0.1950); (3) 4,411-word non-onomastic lexicon tests reject Ugaritic (p=1.000), Hurrian (p=0.710), Anatolian (p=0.085–0.100), and CM 2 Greek (p=0.405). Per Egetmeyer (2017) & Janko (2020, 57 n. 58), Golgoi non-Greek syllabic texts ('Golgian') must be kept separate from Amathus Eteocypriot.",
+   "statement": "Convergent statistical and morphological evidence links Cyprus Cypro-Minoan (CM 1 & CM 2) to 1st-millennium Amathus Eteocypriot while separating CM from both Linear A and Greek: (1) Davis (2026b) 10-sign syllabotactic test gives EC↔CM z=+2.59σ (p=0.0097–0.0098, Hyp. 50), LA↔CM null (p=0.28–0.38, Hyp. 49), and CM1↔CM2 z=+2.62σ (p=0.0084, Hyp. 44); (2) our 10,000-shuffle IG XV 1 suffix permutation test shows bimodal alignment—CM 1 matches the -o-ti pole (cos=0.616, p=0.0139) and CM 2 matches the -na/-no/-ni/-ra pole (cos=0.583, p=0.0135), while CM 3 is null (p=0.1950); (3) 4,411-word non-onomastic lexicon tests rule out Ugaritic (p=1.000), Hurrian (p=0.710), Anatolian (p=0.085–0.100), and CM 2 Greek (p=0.405). Per Egetmeyer (2017) & Janko (2020, 57 n. 58), Golgoi non-Greek syllabic texts ('Golgian') must be kept separate from Amathus Eteocypriot.",
    "status": "attested",
    "structural_evidence": [
     {

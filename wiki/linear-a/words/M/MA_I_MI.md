@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "mayimi"
 attestations: ["HT89"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # MA-I-MI
@@ -76,6 +76,6 @@ di Mino; DULAT; Uchitel 2006; Finkelberg 1990/91; Kloekhorst 2008; Melchert 1993
 
 ### Note
 
-HT 89 MA-I-MI 24, third of five classes under A-SA-RA₂ · \*307, KU-RO 87: mayimi 'water' (DULAT 529), the sanctuary's water-drawers, as the Gibeonites drew water for the altar (Josh 9:27). Rival: Anatolian 'grown-ups' (Uchitel 2006, 75). See the lexicon entry. One witness.
+HT 89 MA-I-MI 24, third of five classes under A-SA-RA₂ · \*307, KU-RO 87: mayimi 'water' (DULAT 529), the sanctuary's water-drawers, as the Gibeonites drew water for the altar (Josh 9:27). Rival: Anatolian 'grown-ups' (Uchitel 2006, 75). One witness.
 
 <!-- END kaphtor:record -->

@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/DA_RI
 title: "DA*-RI* (057-023)"
-desc: "Cretan Hieroglyphic word DA*-RI* [057-023], Tier 1 SPECULATIVE: administrative entry or guild title."
+desc: "Cretan Hieroglyphic word DA*-RI* [057-023], Tier 1 SPECULATIVE: seed, seed-grain."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
 form: "DA*-RI*"
 tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.3
-reading: "dāri / *d-r"
+reading: "dirʿ"
 attestations: 2
 status: "SPECULATIVE"
 created: 2026-12-03T00:51:40Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-10T16:50:26Z
 ---
 
 # DA*-RI* (057-023)
@@ -30,30 +30,27 @@ updated: 2026-12-07T03:27:58Z
 | Headword | DA\*-RI\* |
 | CH sequence | `057-023` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_057\|CH_057]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_023\|CH_023]]) |
 | Sign-value basis | 057=da SPECULATIVE; 023=ri SPECULATIVE |
-| Proposed reading | dāri / \*d-r |
-| Meaning | administrative entry or guild title |
-| Root | d-w-r / t-r |
+| Proposed reading | dirʿ |
+| Meaning | seed, seed-grain |
+| Root | ḏ-r-ʿ |
+| Proto-Semitic | \*ʒVry/ʾ/ʕ- ~ \*ǯVry/ʾ/ʕ (ID 1815) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
-| Semantic field | administrative |
-| Language layer / family | Semitic / Aegean / Unassigned |
+| Semantic field | commodity |
+| Language layer / family | Semitic / Semitic |
 
 ## Cognates & primary sources
 
 | Language | Citation |
 |---|---|
-| Ugaritic | dr 'circle, association, guild' (DULAT 277) or tr |
+| Ugaritic | d/ḏrʕ 'seed, seed-grain, sowing' (DULAT 278) |
+| Hebrew | zeraʿ 'seed' (HALOT 282) |
 
 ## Symmetric multi-family rivals
 
 | Family | Assessment |
 |---|---|
-| Luwian | Compare \*adari- (#11) |
-| Egyptian | dr (#100) |
-| Hurrian | No exact matches |
-
-## Linear A parallels
-
-DA-RI-DA (HT10a/HT122a stem).
+| Luwian | adari- 'to feed' (ACLT s.v.) |
+| Egyptian | dr 'to drive away, repel' (Wb 5, 473.1–474.12) |
 
 ## Attestations
 
@@ -64,6 +61,6 @@ DA-RI-DA (HT10a/HT122a stem).
 
 ## Notes
 
-Knossos clay bar CHIC_049, face beta (counted 20 beside 044-049 300), and seal CHIC_243, face gamma (057-023 &gt;&lt;); extended as 057-023-051 (120) on Knossos medallion CHIC_039, face b (compare Linear A DA-RI-DA). Compare Ugaritic dr 'circle, association, guild' (DULAT 277). Two attestations.
+Counted 20 on face b of the Knossos bar CHIC_049, over an erasure (CHIC 1996, 101), where face c books su-du 'field' 6400 and sa-mi\*-ta₂\* 1300\[; on face γ of the seal CHIC_243 (CHIC 1996, 247). The medallion CHIC_039 has da\*-ri\*-\[051\] 120 (CHIC 1996, 93). Rival: dr 'circle; association' (DULAT 277).
 
 <!-- END kaphtor:record -->

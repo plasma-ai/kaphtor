@@ -12,7 +12,7 @@ confidence: "CANDIDATE"
 confidence_score: 0.45
 reading: "terûmā"
 created: 2026-11-12T00:26:03Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # VIN+TE
@@ -47,7 +47,7 @@ TE is terûmā 'contribution' (see TE), here set inside VIN: wine paid in as a c
 
 Pierini classes A 588 as a ligature whose TE is an endogram, 'a syllabic sign written inside the logogram to specify a particular kind of object' (2022, 42), and compares the ligature on the Tel Haror sherd, which she also takes for wine (46–47).
 
-Rivals: TE as the first sign of tîrôš 'must, new wine' (HALOT 1727–1728), Ugaritic trṯ 'new wine' (DULAT 867), naming a kind of wine; and TELA+TE, the ligature that writes the Linear B cloth te-pa, which Karnava and Nikolakopoulou set aside for the three bold outer strokes of the frame alone (2005, 220 n. 28).
+Rivals: TE as the first sign of tîrôš 'must, new wine' (HALOT 1727–1728), Ugaritic trṯ 'new wine' (DULAT 867), denoting a kind of wine; and TELA+TE, the ligature that writes the Linear B cloth te-pa, which Karnava and Nikolakopoulou set aside for the three bold outer strokes of the frame alone (2005, 220 n. 28).
 
 Weak point: the Akrotiri numeral is faint and was added after the signs (Karnava and Nikolakopoulou 2005, 221), and the Knossos pithos carries no number.
 

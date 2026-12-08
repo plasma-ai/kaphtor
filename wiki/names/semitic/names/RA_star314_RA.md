@@ -8,7 +8,7 @@ form: "RA-*314-RA"
 reading: "Raḥal"
 attestations: ["HTWc3006"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # RA-*314-RA
@@ -36,11 +36,11 @@ updated: 2026-11-11T23:39:03Z
 
 ## Note
 
-HT Wc 3006, a roundel: WA-O-MI / RA-\*314-RA, no logogram. Raḥal 'Ewe', a personal name on the base \*raḥl-, closest to Akk. laḫru 'ewe', the same base with r and l transposed (CAD L 42); Ugarit bears it as a name in that form, lḥr, syllabic laḫr (DULAT 493; GlOS 2, 161). Heb. rāḥēl 'ewe' and the name Rachel (HALOT 1216; Gen 29:6), Deir ʿAlla rḥl 'ewe' (DNWSI 1068), Arb. riḫl (Lane 1059). \*314 writes the ḥ with its echo vowel, RA the final l as in KU-RO kull. One attestation. See \*314-TA-MA.
+HT Wc 3006, a roundel: WA-O-MI / RA-\*314-RA, no logogram. Raḥal 'Ewe', a personal name on the base \*raḥl-, closest to Akk. laḫru 'ewe', the same base with r and l transposed (CAD L 42); at Ugarit it appears as a name in that form, lḥr, syllabic laḫr (DULAT 493; GlOS 2, 161). Heb. rāḥēl 'ewe' and the name Rachel (HALOT 1216; Gen 29:6), Deir ʿAlla rḥl 'ewe' (DNWSI 1068), Arb. riḫl (Lane 1059). \*314 writes the ḥ with its echo vowel, RA the final l as in KU-RO kull. One attestation. See \*314-TA-MA.
 
 ## As a name
 
-Raḥal 'Ewe', closest to Akkadian laḫru, borne as a name at Ugarit (lḥr); Hebrew rāḥēl and the name Rachel. On a roundel without a logogram. See the lexicon entry.
+Raḥal 'Ewe', closest to Akkadian laḫru, borne as a name at Ugarit (lḥr); Hebrew rāḥēl and the name Rachel. On a roundel without a logogram.
 
 ## Cognates
 

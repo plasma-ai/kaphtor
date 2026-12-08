@@ -8,7 +8,7 @@ form: "A-DI-KI-TE-TE"
 reading: "ʾa-Diqqitet"
 attestations: ["PKZa11"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # A-DI-KI-TE-TE
@@ -36,7 +36,7 @@ updated: 2026-11-11T23:39:03Z
 
 ## Note
 
-PK Za 11, A-DI-KI-TE-TE-\[DU-PU₂\]-RE: the Palaikastro form of JA-DI-KI-TU (Diktu, Dikte), whose cognates it shares. A- is the vocative yā, its y weakened as in A-SA-SA-RA-ME and -WA-E for -WA-JA on the same stone; PK Za 8 and 15 write JA-DI-KI-TE-TE. TE-TE is the feminine nisbe, read -et as written, ʾa-Diqqitet, yā Diqqitet with the yod weakened, 'O Diktaean': JA-DI-KI-TU ~ JA-DI-KI-TE-TE as \*312-TA ~ \*312-TE-TE (Davis 2026, 46), the base T kept as in SU-KI-RI-TE-I-JA beside SU-KI-RI-TA; Heb. ʾašdôdît, yĕhûdît (Neh 13:24); LB di-ka-ta-jo Diktaios (KN Fp 1) and di-ka-ta-de 'to Dikta' (KN Fp 7.2, Fh 5467.a). Davis cuts Valério's 'Diktaian' as /Dikta=ite/ or /Dikta=it/, a suffix that must begin with i, and finds /=it/ again in tu-ri-si-ti 'Tylissian', A-TU-RI-SI-TI without A- (2026b, 201–3).
+PK Za 11, A-DI-KI-TE-TE-\[DU-PU₂\]-RE: the Palaikastro form of JA-DI-KI-TU (Diktu, Dikte), whose cognates it shares. A- is the vocative yā, its y weakened as in A-SA-SA-RA-ME and -WA-E for -WA-JA on the same stone; PK Za 8 and 15 have JA-DI-KI-TE-TE. TE-TE is the feminine nisbe, read -et as written, ʾa-Diqqitet, yā Diqqitet with the yod weakened, 'O Diktaean': JA-DI-KI-TU ~ JA-DI-KI-TE-TE as \*312-TA ~ \*312-TE-TE (Davis 2026, 46), the base T kept as in SU-KI-RI-TE-I-JA beside SU-KI-RI-TA; Heb. ʾašdôdît, yĕhûdît (Neh 13:24); LB di-ka-ta-jo Diktaios (KN Fp 1) and di-ka-ta-de 'to Dikta' (KN Fp 7.2, Fh 5467.a). Davis cuts Valério's 'Diktaian' as /Dikta=ite/ or /Dikta=it/, a suffix that must begin with i, and finds /=it/ again in tu-ri-si-ti 'Tylissian', A-TU-RI-SI-TI without A- (2026b, 201–3).
 
 Every TE-TE form is one sign group with dubur (PK Za 8, PK Za 11, PK Za 15), yā Diqqitet dubur 'O Diktaean of the sanctuary'. PK Za 12 a: A-DI-KI-TẸ-\[TE\], TE damaged, no divider, the surface after it lost (GORILA IV 36–38).
 
@@ -44,7 +44,7 @@ The word stands only at Palaikastro, in classical times the chief seat of Zeus D
 
 ## As a name
 
-PK Za 11 A-DI-KI-TE-TE-\[··\]-RE, one group across sides a and b, restored -\[DU-PU₂\]-RE from PK Za 15 JA-DI-KI-TE-TE-DU-PU₂-RE and PK Za 8 JA-DI-KI-TE-TE-\*307-PU₂-RE (GORILA IV 34). The Palaikastro form of JA-DI-KI-TU. See the lexicon entry. One witness.
+PK Za 11 A-DI-KI-TE-TE-\[··\]-RE, one group across sides a and b, restored -\[DU-PU₂\]-RE from PK Za 15 JA-DI-KI-TE-TE-DU-PU₂-RE and PK Za 8 JA-DI-KI-TE-TE-\*307-PU₂-RE (GORILA IV 34). The Palaikastro form of JA-DI-KI-TU. One witness.
 
 ## Cognates
 

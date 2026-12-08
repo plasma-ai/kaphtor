@@ -10,7 +10,7 @@ sign_number: "AB04"
 status: "conventional"
 value: "te"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-08T15:45:56Z
 ---
 
 # TE
@@ -111,5 +111,6 @@ updated: 2026-12-08T00:04:16Z
 | [[wiki/linear-a/words/V/VIN_plus_TE\|VIN+TE]] | terûmā | CANDIDATE |
 | [[wiki/linear-a/words/W/WI_RA_RE_MI_TE\|WI-RA-RE-MI-TE]] | Wild-rēmti | SPECULATIVE |
 | [[wiki/linear-a/words/W/WI_TE_JA_MU\|WI-TE-JA-MU]] | Widd-tiyāmu | SPECULATIVE |
+| [[wiki/linear-a/words/W/WI_TE_RO\|WI-TE-RO]] | Witru | SPECULATIVE |
 
 <!-- END kaphtor:record -->

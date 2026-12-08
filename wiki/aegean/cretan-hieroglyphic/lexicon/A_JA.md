@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/A_JA
 title: "A-JA (042-038)"
-desc: "Cretan Hieroglyphic word A-JA [042-038], Tier 2 CANDIDATE: ritual invocation or divine epithet (peak-sanctuary and seal formula)."
+desc: "Cretan Hieroglyphic word A-JA [042-038], Tier 2 CANDIDATE: 'the Living One', title of the Goddess."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "candidate"]
 kind: "cretan_hieroglyphic_word"
 form: "A-JA"
 tier: 2
 confidence: "CANDIDATE"
 confidence_score: 0.5
-reading: "ʾayya / *a-ja"
+reading: "ḥayyā"
 attestations: 5
 status: "CANDIDATE"
 created: 2026-12-03T00:51:40Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-09T20:12:21Z
 ---
 
 # A-JA (042-038)
@@ -30,29 +30,25 @@ updated: 2026-12-07T03:27:58Z
 | Headword | A-JA |
 | CH sequence | `042-038` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_042\|CH_042]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_038\|CH_038]]) |
 | Sign-value basis | 042=a PROBABLE; 038=ja PROBABLE |
-| Proposed reading | ʾayya / \*a-ja |
-| Meaning | ritual invocation or divine epithet (peak-sanctuary and seal formula) |
-| Root | ʾ-y / h-y |
+| Proposed reading | ḥayyā |
+| Meaning | 'the Living One', title of the Goddess |
+| Root | ḥ-y-y |
+| Proto-Semitic | \*ḥayy- (ID 2760) |
 | Tier / Confidence | Tier 2 (CANDIDATE, score 0.5) |
 | Semantic field | ritual |
-| Language layer / family | Minoan / Semitic / Semitic / Aegean ritual |
+| Language layer / family | Semitic / Semitic |
 
 ## Cognates & primary sources
 
 | Language | Citation |
 |---|---|
-| Linear A | A-JA on Kato Syme peak-sanctuary libation table SY Za 2 and Petras PE Zc 4 |
-
-## Symmetric multi-family rivals
-
-| Family | Assessment |
-|---|---|
-| Luwian | No exact 2-syllable ritual parallel |
-| Hurrian/Egyptian | No exact matches |
+| Hebrew | ḥay 'alive' (HALOT 308) |
+| Ugaritic | ḥy (I) 'alive' (DULAT 376) |
+| Amorite | Ḥajja, a divine name (Gelb 1980, 19) |
 
 ## Linear A parallels
 
-[[wiki/linear-a/inscriptions/SY/SYZa/SYZa2|SYZa2]], [[wiki/linear-a/inscriptions/PE/PEZc/PEZc4|PEZc4]].
+[[wiki/linear-a/words/A/A_JA|A-JA]] 'the Living One' ([[wiki/linear-a/inscriptions/SY/SYZa/SYZa2|SY Za 2]], [[wiki/linear-a/inscriptions/PE/PEZc/PEZc4|PE Zc 4]]).
 
 ## Attestations
 
@@ -66,6 +62,6 @@ updated: 2026-12-07T03:27:58Z
 
 ## Notes
 
-Five seals across Crete, including the jasper prism from the Mt. Vrysinas peak sanctuary (face d, paired with 044-049), placing CH a-ja in the same peak-sanctuary register as Linear A A-JA (SY Za 2, PE Zc 4).
+Four seals and a sealing: the Malia pastille CHIC_154, prisms CHIC_224 (broken before 042), CHIC_276 (Pinakiano) and CHIC_310 (Sitia), and the jasper prism VRY S (4/4) 01 from the Mt. Vrysinas peak sanctuary, face d (Davis 2026, 345 n. 828). In Linear A the word closes the libation formula at Syme (SY Za 2).
 
 <!-- END kaphtor:record -->

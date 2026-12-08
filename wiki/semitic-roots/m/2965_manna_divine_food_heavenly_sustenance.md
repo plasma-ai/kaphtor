@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "2965"
 created: 2026-10-22T17:38:31Z
-updated: 2026-10-22T17:38:31Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *mann-: 'manna; divine food, heavenly sustenance'
@@ -38,6 +38,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-Exod 16:15 gives a folk-etymology, mān hûʔ 'what is it?', from the interrogative mān (HALOT 596, II מן, which lists Akkadian mannu 'who? what?'); the Akkadian is that interrogative, not a cognate of the substance. Arabic mann names the tamarisk exudation (Tamarix mannifera), a natural substance of Sinai.
+Exod 16:15 gives a folk-etymology, mān hûʔ 'what is it?', from the interrogative mān (HALOT 596, II מן, which lists Akkadian mannu 'who? what?'); the Akkadian is that interrogative, not a cognate of the substance. Arabic mann denotes the tamarisk exudation (Tamarix mannifera), a natural substance of Sinai.
 
 <!-- END kaphtor:record -->

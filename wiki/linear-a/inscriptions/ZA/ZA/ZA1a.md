@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "complete"
 words: ["*516", "NI"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # ZA1a
@@ -69,7 +69,7 @@ Unicode (Linear A block):
 
 ### Notes
 
-Heavily damaged tablet from Hogarth's House A at Zakros (GORILA I 332–333): KỊ-RẸ-ZẠ, NỊ, and ZẠ are all dotted in GORILA. KI-RE-ZA is a sole attestation and remains unread; Davis (2026b, 158–159) cautiously compares KI-RE-TA₂ (HT 85b, HT 129, likewise followed by NI) while noting the severe surface wear. Standalone ZẠ 5 is also unread (Zakros writes standard OLIV on ZA 6a, ZA 11a, and ZA 18a), with vacant lines below before the break.
+Heavily damaged tablet from Hogarth's House A at Zakros (GORILA I 332–333): KỊ-RẸ-ZẠ, NỊ, and ZẠ are all dotted in GORILA. KI-RE-ZA is a sole attestation and remains unread; Davis (2026b, 158–159) cautiously compares KI-RE-TA₂ (HT 85b, HT 129, likewise followed by NI) while noting the severe surface wear. Standalone ZẠ 5 is also unread (ZA 6a, ZA 11a, and ZA 18a have standard OLIV), with vacant lines below before the break.
 
 ### Source
 

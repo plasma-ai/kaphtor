@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "Šakūtu"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # SE-KU-TU
@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-HT 115a .3 SE-KU-TU ½, between NA-\*21F-NE-MI-NA 1 and PA-RA-NE 1, a recipient (GORILA I 188–189). šakūt-u, a qatūl adjective of √š-k-t 'be quiet, rest' (semitic_roots 3250), on primary values: Hebrew hasket 'be quiet' (Deut 27:9; HALOT 756), Akkadian sakātu 'be silent' (CAD S 74). Rival: Zakūtu 'pure, innocent', the Ebla name za-ku-tu (Pagan 1998, row 5026) and the Neo-Assyrian queen Zakūtu, which needs SE for ḏ where the lexicon writes z with the Z signs. One witness.
+HT 115a .3 SE-KU-TU ½, between NA-\*21F-NE-MI-NA 1 and PA-RA-NE 1, a recipient (GORILA I 188–189). šakūt-u, a qatūl adjective of √š-k-t 'be quiet, rest' (semitic_roots 3250), on primary values: Hebrew hasket 'be quiet' (Deut 27:9; HALOT 756), Akkadian sakātu 'be silent' (CAD S 74). Rival: Zakūtu 'pure, innocent', the Ebla name za-ku-tu (Pagan 1998, row 5026) and the Neo-Assyrian queen Zakūtu, which needs SE for ḏ where z is written with the Z signs. One witness.
 
 ### Cognates
 

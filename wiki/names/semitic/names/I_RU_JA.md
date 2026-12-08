@@ -8,7 +8,7 @@ form: "I-RU-JA"
 reading: "ʾIlūya"
 attestations: ["HT7a"]
 created: 2026-11-12T22:33:33Z
-updated: 2026-11-12T22:33:33Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # I-RU-JA
@@ -36,7 +36,7 @@ updated: 2026-11-12T22:33:33Z
 
 ## Note
 
-HT 7a .2 I-RU-JA 3, all three signs whole and undotted, the first entry under .1 QE-TI · VIR+\[?\], before DU-JA 4 (GORILA I 15). ʾIlūya, 'My god', with RU writing lu: Mari has i-lu-ia, ʾilūya 'My gods', for a man of Qaṭna (ARM 18 61) and a Sutean (ARM 22 167; Buck 2018, 338), and Ugarit the name ily, syllabic i-lu-ya (RS 11.856:6), beside DINGIR-ya and i-li-ya (DULAT 66; Kinlaw 1967, 64). Both give I-RU-JA sign for sign, and the tablet's other entries are Semitic. Hebrew builds Elijah on the same word, אֵלִיָּה ʾĒliyyāh, אֵלִיָּהוּ ʾĒliyyāhû 'my God is Yah' (HALOT 55), ʾēlî 'my God' (Ps 22:2) with the divine name added; in ʾIlūya the -ya is the suffix 'my'.
+HT 7a .2 I-RU-JA 3, all three signs whole and undotted, the first entry under .1 QE-TI · VIR+\[?\], before DU-JA 4 (GORILA I 15). ʾIlūya, 'My god', with RU writing lu: Mari has i-lu-ia, ʾilūya 'My gods', for a man of Qaṭna (ARM 18 61) and a Sutean (ARM 22 167; Buck 2018, 338), and Ugarit the name ily, syllabic i-lu-ya (RS 11.856:6), beside DINGIR-ya and i-li-ya (DULAT 66; Kinlaw 1967, 64). Both match I-RU-JA sign for sign, and the tablet's other entries are Semitic. Hebrew Elijah is built on the same word, אֵלִיָּה ʾĒliyyāh, אֵלִיָּהוּ ʾĒliyyāhû 'my God is Yah' (HALOT 55), ʾēlî 'my God' (Ps 22:2) with the divine name added; in ʾIlūya the -ya is the suffix 'my'.
 
 Rival: Nuzi Iruja, I-ru-ia, var. E-ru-ú-ia, I-ru-ú-ia, the 'Hypocoristic for Irup-tešup' (Gelb, Purves, and MacRae 1943, s.v. IRUJA, IRUP-TEŠUP; 220), with RU for ru. One attestation.
 

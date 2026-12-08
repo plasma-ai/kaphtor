@@ -8,7 +8,7 @@ form: "QA-MI-*47-NA-RA"
 reading: "Qāmī-šū-nāra"
 attestations: ["KNZf31"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # QA-MI-*47-NA-RA
@@ -36,7 +36,7 @@ updated: 2026-11-11T23:39:03Z
 
 ## Note
 
-KN Zf 31, a silver pin, first line, between DA-DU-MI-NE and A-WA-PI; whole and undotted (GORILA IV 155). QA-MI qāmī 'who stands', the opener of Qawmī-ʾIl. \*47 = so writes šū, as in \*47-NU-RA-JA Šū-nūraya (HT 115a); so for šū is a vowel mismatch only. NA-RA nār 'fire' against NU-RA nūr 'light' on HT 115a, the Arabic pair. Standing, fire and shining forth are the theophany's: yāqûm ʾĕlōhîm 'God arises' (Ps 68:2); ʾĕlōhîm hôpîaʿ … ʾēš lə-pānāyw tōʾkēl 'God shone forth … fire devours before him' (Ps 50:2–3), and A-WA-PI 'he shone forth' follows. The same pin writes SU in TE-SU-DE-SE-KE-I. Rival: \*47 = mo, manāra 'lampstand' (Ug. mnrt, DULAT 558). One attestation. See \*47-KU-NA.
+KN Zf 31, a silver pin, first line, between DA-DU-MI-NE and A-WA-PI; whole and undotted (GORILA IV 155). QA-MI qāmī 'who stands', the opener of Qawmī-ʾIl. \*47 = so writes šū, as in \*47-NU-RA-JA Šū-nūraya (HT 115a); so for šū is a vowel mismatch only. NA-RA nār 'fire' against NU-RA nūr 'light' on HT 115a, the Arabic pair. Standing, fire and shining forth are the theophany's: yāqûm ʾĕlōhîm 'God arises' (Ps 68:2); ʾĕlōhîm hôpîaʿ … ʾēš lə-pānāyw tōʾkēl 'God shone forth … fire devours before him' (Ps 50:2–3), and A-WA-PI 'he shone forth' follows. The same pin has SU in TE-SU-DE-SE-KE-I. Rival: \*47 = mo, manāra 'lampstand' (Ug. mnrt, DULAT 558). One attestation. See \*47-KU-NA.
 
 ## As a name
 

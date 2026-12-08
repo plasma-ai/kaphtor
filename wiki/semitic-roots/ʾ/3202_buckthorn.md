@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "3202"
 created: 2026-10-24T15:25:56Z
-updated: 2026-10-24T15:25:56Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *ʾaṭad-: 'buckthorn'
@@ -39,6 +39,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-PS \*ʾaṭad- 'buckthorn' (Kogan 2011, 202). Akk. eddetu, eddedu 'boxthorn' (CAD E 23; ed(d)edu, eṭettu HALOT 37): CAD finds no writing with ṭ and calls the relation to Heb. ʾāṭād uncertain.
+PS \*ʾaṭad- 'buckthorn' (Kogan 2011, 202). Akk. eddetu, eddedu 'boxthorn' (CAD E 23; ed(d)edu, eṭettu HALOT 37): the CAD editors find no writing with ṭ and call the relation to Heb. ʾāṭād uncertain.
 
 <!-- END kaphtor:record -->

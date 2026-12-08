@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "3480"
 created: 2026-10-25T06:28:07Z
-updated: 2026-10-25T06:28:07Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *ṣwn: 'to protect, preserve'
@@ -38,6 +38,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-HALOT 1039 calls Hebrew \*צנן a western variant of ṣwn.
+HALOT 1039 takes Hebrew \*צנן as a western variant of ṣwn.
 
 <!-- END kaphtor:record -->

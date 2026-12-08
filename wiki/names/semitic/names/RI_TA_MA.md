@@ -1,14 +1,14 @@
 ---
 name: wiki/names/semitic/names/RI_TA_MA
 title: "RI-TA-MA"
-desc: "Ritmā: personal name, 'broom (bush)'. Semitic, SPECULATIVE."
+desc: "Ritma: personal name, 'broom (bush)'. Semitic, SPECULATIVE."
 tags: ["names", "personal-name", "semitic"]
 kind: "name"
 form: "RI-TA-MA"
-reading: "Ritmā"
+reading: "Ritma"
 attestations: ["HT115a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-13T18:49:28Z
 ---
 
 # RI-TA-MA
@@ -19,12 +19,12 @@ updated: 2026-11-11T23:39:03Z
 
 <!-- BEGIN kaphtor:record -->
 
-**Ritmā** · personal name, 'broom (bush)'
+**Ritma** · personal name, 'broom (bush)'
 
 | Field | Value |
 |---|---|
 | Kind | [[wiki/names/guide/kinds/people\|Personal name]] |
-| Reading | Ritmā |
+| Reading | Ritma |
 | Meaning | personal name, 'broom (bush)' |
 | Language layer | [[wiki/names/semitic/_index\|Semitic]] |
 | Root | [[wiki/names/semitic/roots/r-t-m\|r-t-m]] |
@@ -32,15 +32,15 @@ updated: 2026-11-11T23:39:03Z
 | Reading's standing | SPECULATIVE |
 | Standing as a personal name | SPECULATIVE |
 | Standing of the layer | SPECULATIVE (lexicon_reading) |
-| Source | di Mino; Harding 1971 |
+| Source | di Mino; Harding 1971; Hasselbach 2014 |
 
 ## Note
 
-HT 115a .1–2 RỊ-TẠ-MẠ, all three signs underdotted in both copies, then NU-WI 2; the copie tabulaire joins RỊ-TẠ-MẠ-NU-WI, GORILA's note on .2 allows the divider (GORILA I 189). A person, as TI-NU-JA · NU-WI on HT 115b. rit-mā, TA's vowel echoing MA: Ritmâ, where Israel encamped (Num 33:18), beside NU-WI 'steppe-dweller'. Rival: Arabian rtm rathîm 'broken-nosed' (Harding 1971, 270), which needs TA for ṯ. One witness.
+HT 115a .1–2 RỊ-TẠ-MẠ, all three signs underdotted in both copies, then NU-WI 2; the copie tabulaire prints RỊ-TẠ-MẠ-NU-WI together, and GORILA's note on .2 allows the divider (GORILA I 189). A person, as TI-NU-JA · NU-WI on HT 115b. rit-ma, TA's vowel echoing MA: unmarked collective \*ratam- 'broom' (Ar. ratam, Heb. rōtem; Hasselbach 2014, 332–336) with accusative/pausal -a (compare Heb. Ritmâ, Num 33:18), beside NU-WI 'steppe-dweller'. Rival: Arabian rtm rathîm 'broken-nosed' (Harding 1971, 270), which needs TA for ṯ. One witness.
 
 ## As a name
 
-HT 115a .1–2 RỊ-TẠ-MẠ · NU-WI 2, all three signs underdotted (GORILA I 189). Ritmā, √r-t-m 'broom': Hebrew Ritmâ, a wilderness encampment (Num 33:18); Arabian PN rtm (Harding 1971, 269). See the lexicon entry.
+HT 115a .1–2 RỊ-TẠ-MẠ · NU-WI 2, all three signs underdotted (GORILA I 189). Ritma, √r-t-m 'broom': Hebrew Ritmâ, a wilderness encampment (Num 33:18); Arabian PN rtm (Harding 1971, 269).
 
 ## Cognates
 

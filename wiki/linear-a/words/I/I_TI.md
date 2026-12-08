@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "ʾitti"
 attestations: ["HT25b", "IOZa12"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # I-TI
@@ -41,7 +41,7 @@ updated: 2026-12-07T02:51:06Z
 
 ### Note
 
-HT 25b WI-TE-RO 𐄁 I-TI VIR 28 / VIR 24 / KU-RO 52: I-TI stands before the first of two personnel entries, 28 and 24 making the 52, as Akkadian itti 'with', written i-ti in Old Babylonian, and Neo-Babylonian ittī 'in addition' (CAD I/J 302–303). IO Za 12 \]𐄁 \]𐄁 JA-SA-SA-RA-ME 𐄁 I-TI\[, set off from the formula word by a divider and broken after: bare ʾitt- 'with', its complement lost, or ʾittī 'with me' (Heb. ʾittī), a predication of the ʿimmānû-ʾēl type. PS \*ʾin-t- 'with, at, via', the extended form of \*ʾin (Huehnergard 2019, §3.6): \*ʾinti &gt; ʾitti, the assimilated n and the geminate unwritten, the glottal onset on the bare vowel sign. Ugaritic prefers ʿm 'with'; ʾitt- stands with Akkadian and Canaanite, a Proto-Semitic retention. Rival on HT 25b: a personal name, in the name–VIR–number layout of the rosters.
+HT 25b WI-TE-RO 𐄁 I-TI VIR 28 / VIR 24 / KU-RO 52: I-TI stands before the first of two personnel entries, 28 and 24 making the 52, as Akkadian itti 'with', written i-ti in Old Babylonian, and Neo-Babylonian ittī 'in addition' (CAD I/J 302–303). IO Za 12 \]𐄁 \]𐄁 JA-SA-SA-RA-ME 𐄁 I-TI\[, set off from the formula word by a divider and broken after: bare ʾitt- 'with', its complement lost, or ʾittī 'with me' (Heb. ʾittī), a predication of the ʿimmānû-ʾēl type. PS \*ʾin-t- 'with, at, via', the extended form of \*ʾin (Huehnergard 2019, §3.6): \*ʾinti &gt; ʾitti, the assimilated n and the geminate unwritten, the glottal onset on the bare vowel sign. In Ugaritic, ʿm is the usual word for 'with'; ʾitt- stands with Akkadian and Canaanite, a Proto-Semitic retention. Rival on HT 25b: a personal name, in the name–VIR–number layout of the rosters.
 
 ### Cognates
 

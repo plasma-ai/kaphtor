@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "ʾUšu"
 attestations: ["HT117a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # U-SU
@@ -81,7 +81,7 @@ di Mino
 
 ### Note
 
-The Amarna toponym usu (EA 121) can name a roster person by origin: HT117b labels personnel by gentilic (DI-KI-SE 'the Diktaian'), and U-DI-MI (ʾUdmī, man of Udum) sits on the same face. A worker from Ušu.
+The Amarna toponym usu (EA 121) can designate a roster person by origin: on HT117b, personnel are listed by gentilic (DI-KI-SE 'the Diktaian'), and U-DI-MI (ʾUdmī, man of Udum) sits on the same face. A worker from Ušu.
 
 ### Co-occurring lexicon words
 

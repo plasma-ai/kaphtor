@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # CHIC_032—Medallion #032
@@ -55,20 +55,20 @@ updated: 2026-12-07T22:45:49Z
 |---|---|
 | Tier | Tier 2 (CANDIDATE) |
 | Focus sequence | 056-047-031 |
-| Words | DU-KA-RE, TI\*-KI, DA\*-KA-T\* |
-| Gloss | male animal (du-ka-re) · ti-ki ‖ ewe (da-ka-t, daqqat; cf. Ug. dqt 'sacrificial ewe', DULAT 276) |
+| Words | DU-KA-RE, TI\*-KI, DA\*-KA-TA₂\* |
+| Gloss | male animal (du-ka-re) · ti-ki ‖ ewe (da-ka-ta₂, daqqat; cf. Ug. dqt 'sacrificial ewe', DULAT 276) |
 | Notes | Knossos clay medallion: face a X 056-047-031 X 050-016 \|\| face b X 057-047-061, the central zone of b erased (CHIC p. 87). |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_KA_T\|DA\*-KA-T\*]] | `057-047-061` | Tier 1 (SPECULATIVE) | ewe, female head of small livestock |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_KA_TA\|DA\*-KA-TA₂\*]] | `057-047-061` | Tier 1 (SPECULATIVE) | ewe, female head of small livestock |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/DU_KA_RE\|DU-KA-RE]] | `056-047-031` | Tier 2 (CANDIDATE) | male (animal or person) |
 
 ## Significance
 
-Three to five sequences. Uses initial-x stiktogram to differentiate 'words' in presence of logograms and arithmograms.
+Three to five sequences. The scribe uses the initial-x stiktogram to differentiate 'words' in the presence of logograms and arithmograms.
 
 ## Apparatus
 

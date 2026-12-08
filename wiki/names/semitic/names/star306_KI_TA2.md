@@ -8,7 +8,7 @@ form: "*306-KI-TA₂"
 reading: "ʿAkkīta"
 attestations: ["HT122b"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # *306-KI-TA₂
@@ -39,7 +39,7 @@ HT 122b .2 \*306-KI-TA₂ 7, all three signs whole, the first entry under JE-DI 
 
 ## As a name
 
-HT 122b .2 \*306-KI-TA₂ 7, at the head of the line, the left edge whole beside \*306, the first entry under JE-DI 'the Idaean' (GORILA I 208–209). ʿAkkīta, the feminine gentilic of Akko: Ugaritic ʿky, town and personal name (DULAT 150–151); Phoenician-Punic ʿKY 'Akkoite', 'gentilic as a name' (Benz 1972, 378). See the lexicon entry.
+HT 122b .2 \*306-KI-TA₂ 7, at the head of the line, the left edge whole beside \*306, the first entry under JE-DI 'the Idaean' (GORILA I 208–209). ʿAkkīta, the feminine gentilic of Akko: Ugaritic ʿky, town and personal name (DULAT 150–151); Phoenician-Punic ʿKY 'Akkoite', 'gentilic as a name' (Benz 1972, 378).
 
 ## Cognates
 

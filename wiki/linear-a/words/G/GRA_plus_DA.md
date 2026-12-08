@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "damʿu"
 created: 2026-11-12T00:26:03Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # GRA+DA
@@ -43,7 +43,7 @@ updated: 2026-12-08T00:04:16Z
 
 On HT 133 one entry stands under a heading, A-DU · TE GRA+DA on .1 and 55 on .2 (GORILA I 229). DA is fused into the grain sign as one sign, A 573.
 
-DA abbreviates DA-ME damʿu, the sanctuary's share, which stands under the same heading elsewhere: A-DU · DA-ME GRA+B 20 on HT 86a, and DA-ME 10 under A-DU on HT 95b; on HT 120 DA-ME draws GRA+K+L2 74. GRA+DA is grain paid as that share, after TE terûmā 'contribution'. Hebrew demaʿ is 'juice (from your cellar)', owed beside melēʾâ in Exod 22:28, and in Mishnaic Hebrew the word also names the tərûmāh, the priest's share of the fruit (HALOT 227).
+DA abbreviates DA-ME damʿu, the sanctuary's share, which stands under the same heading elsewhere: A-DU · DA-ME GRA+B 20 on HT 86a, and DA-ME 10 under A-DU on HT 95b; on HT 120 DA-ME draws GRA+K+L2 74. GRA+DA is grain paid as that share, after TE terûmā 'contribution'. Hebrew demaʿ is 'juice (from your cellar)', owed beside melēʾâ in Exod 22:28, and in Mishnaic Hebrew the word also denotes the tərûmāh, the priest's share of the fruit (HALOT 227).
 
 Salgarella lists A 573 among the fused ligatures of GRA, a hapax on HT 133.1; in every composite GRA stands first and larger (2020, 117).
 

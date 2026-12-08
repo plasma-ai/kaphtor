@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "ha-ritūqa"
 attestations: ["HT23a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *21F-RI-TU-QA
@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-HT 23a, K-fraction entry between E 17 and sesame in an aromatics ledger; RI dotted (GORILA I 41). RI-TU-QA from √r-t-q 'to tie, bind': Ug. rtq (DULAT 737); Heb. ruttəqû (Nah 3:10), rətuqôt (Isa 40:19); Ar. ratq (Q 21:30). \*21F the article ha-, as Punic writes the article h- or ʾ- (Krahmalkov 2000, 154). Weak point: the only article written \*21F; no bare RI-TU-QA. One attestation.
+HT 23a, K-fraction entry between E 17 and sesame in an aromatics ledger; RI dotted (GORILA I 41). RI-TU-QA from √r-t-q 'to tie, bind': Ug. rtq (DULAT 737); Heb. ruttəqû (Nah 3:10), rətuqôt (Isa 40:19); Ar. ratq (Q 21:30). \*21F the article ha-, as Punic scribes write it h- or ʾ- (Krahmalkov 2000, 154). Weak point: the only article written \*21F; no bare RI-TU-QA. One attestation.
 
 ### Cognates
 

@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "4703"
 created: 2026-11-10T04:32:36Z
-updated: 2026-11-10T04:32:36Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *pwq ~ *pqq: 'to shake, stagger'
@@ -36,6 +36,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-HALOT 919 asks whether Ugaritic pqq in w riš pqq 'and the head shook, wobbled' belongs here.
+In HALOT 919, the editors ask whether Ugaritic pqq in w riš pqq 'and the head shook, wobbled' belongs here.
 
 <!-- END kaphtor:record -->

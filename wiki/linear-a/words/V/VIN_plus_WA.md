@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.35
 reading: "wayn"
 created: 2026-11-12T00:26:03Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # VIN+WA
@@ -47,9 +47,9 @@ WA writes the w- of wayn 'wine'. The root is w-initial: Geʿez wayn and Sabaic w
 
 Salgarella (2020, 60, 119) notes that the attached form (A 592) and the free one (A 591) occur on the very same tablet. Later she takes WA as 'the phonetic complement required to read the composite sign as wine', after Neumann's comparison of the Semitic and Hittite words for wine (1977, 126, apud Salgarella), and sets it against RA on VIN, which she reads as a qualifier (2022, "Reading between the lines").
 
-Rival: WA as a qualifier naming a kind of wine, as RA does on VIN+RA; Salgarella allows that a small sign could serve as either complement or qualifier 'on a contextual basis' (2022, same section).
+Rival: WA as a qualifier denoting a kind of wine, as RA does on VIN+RA; Salgarella allows that a small sign could serve as either complement or qualifier 'on a contextual basis' (2022, same section).
 
-Weak point: both tokens stand on one tablet, and no text spells the word out.
+Weak point: both tokens stand on one tablet, and the word is nowhere spelled out.
 
 Two tokens on one tablet.
 

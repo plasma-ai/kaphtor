@@ -10,7 +10,7 @@ sign_number: "AB02"
 status: "conventional"
 value: "ro"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-08T15:45:56Z
 ---
 
 # RO
@@ -72,5 +72,6 @@ updated: 2026-12-08T00:04:16Z
 | [[wiki/linear-a/words/T/TE_plus_RO\|TE+RO]] | terûmā rōš | SPECULATIVE |
 | [[wiki/linear-a/words/T/TO_MA_RO\|TO-MA-RO]] | Tōmar | CANDIDATE |
 | [[wiki/linear-a/words/U/U_TA_RO\|U-TA-RO]] | watru | CANDIDATE |
+| [[wiki/linear-a/words/W/WI_TE_RO\|WI-TE-RO]] | Witru | SPECULATIVE |
 
 <!-- END kaphtor:record -->

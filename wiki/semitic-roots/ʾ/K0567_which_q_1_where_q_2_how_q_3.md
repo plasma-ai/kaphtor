@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "K0567"
 created: 2026-11-03T22:03:20Z
-updated: 2026-11-03T22:03:20Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *ʾayy-: 'which?' 1, 'where?' 2, 'how?' 3
@@ -53,6 +53,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-Cf. 3713 \*ʾn 'where?': HALOT 69 asks whether Hebrew ʾān comes from II ʾayin (BL 631e), which HALOT 42 derives from \*ʾay with Arabic ʾaina.
+Cf. 3713 \*ʾn 'where?': in HALOT 69, the editors ask whether Hebrew ʾān comes from II ʾayin (BL 631e), which HALOT 42 derives from \*ʾay with Arabic ʾaina.
 
 <!-- END kaphtor:record -->

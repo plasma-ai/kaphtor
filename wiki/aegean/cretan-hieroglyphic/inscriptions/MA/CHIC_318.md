@@ -46,7 +46,7 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_051|CH_051]] (upright dagger / spearhead with tang and pommel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (paired lobes on a stem).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_051|CH_051]] (upright dagger / spearhead with tang and pommel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (lyre?).
 
 ## Apparatus
 

@@ -8,7 +8,7 @@ form: "PA-RO-SU-TI"
 reading: "Parʿōš-ti"
 attestations: ["HT104"]
 created: 2026-11-21T15:34:41Z
-updated: 2026-11-21T15:34:41Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # PA-RO-SU-TI
@@ -38,7 +38,7 @@ updated: 2026-11-21T15:34:41Z
 
 HT 104 .3–4 PA-RO-SU-TI 29, the third share under TA-PA · TE+RO, after DA-KU-SE-NE-TI 45½ and I-DU-TI 20½; KU-RO 95 is their sum. The corrected reading: GORILA prints PA-DA-SU-TI, all four signs dotted, the first two at the end of .3 and SU-TI at the head of .4, and does not exclude PA-RO (I 171); Schoep reads PA-RO-SU-TI (2002, 47), and the corpus record follows.
 
-The word is PA-RO-SU, Parʿōš, the name that heads HT 20, and TI. SU is the š of the name, as at Taanach Pu-ra-gu-uš. TI stands after each of the three partners, and each base stands without it elsewhere: DA-KU-SE-NE twice on HT 103, PA-RO-SU on HT 20, i-du as a name at Ebla. The editors' note: TI on .1–2, .2–3 and .3–4 'pourrait être idéogramme' (GORILA I 171). As a sign apart it is the good the partners put in, counted by the half: the lexicon's TI 'figs'. Weak point: Haghia Triada writes figs with NI.
+The word is PA-RO-SU, Parʿōš, the name that heads HT 20, and TI. SU is the š of the name, as at Taanach Pu-ra-gu-uš. TI stands after each of the three partners, and each base stands without it elsewhere: DA-KU-SE-NE twice on HT 103, PA-RO-SU on HT 20, i-du as a name at Ebla. The editors' note: TI on .1–2, .2–3 and .3–4 'pourrait être idéogramme' (GORILA I 171). As a sign apart it is the good the partners put in, counted by the half: the lexicon's TI 'figs'. Weak point: Haghia Triada scribes write figs with NI.
 
 Rival: Gordon's feminine ending -TI, beside a masculine pa-da-su on HT 20 (1966, §§135, 153), whose corrected reading is PA-RO-SU. See PA-RO-SU, DA-KU-SE-NE-TI, I-DU-TI, TA-PA and TI.
 

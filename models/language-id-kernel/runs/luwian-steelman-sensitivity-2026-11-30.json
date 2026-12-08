@@ -107,27 +107,27 @@
     "shipped_synset_counts": {
       "TOTAL": {
         "greek": 1047,
-        "semitic": 19,
+        "semitic": 21,
         "sumerian": 9
       },
       "DEFICIT": {
         "greek": 366,
-        "semitic": 12,
+        "semitic": 27,
         "sumerian": 1
       },
       "BOWL": {
         "greek": 193,
-        "semitic": 19,
+        "semitic": 30,
         "sumerian": 12
       },
       "JAR": {
         "greek": 248,
-        "semitic": 25,
+        "semitic": 35,
         "sumerian": 33
       },
       "WHEAT": {
         "greek": 601,
-        "semitic": 33,
+        "semitic": 46,
         "sumerian": 13
       },
       "TRIPOD": {
@@ -137,22 +137,22 @@
       },
       "SWORD": {
         "greek": 80,
-        "semitic": 6,
+        "semitic": 7,
         "sumerian": 4
       },
       "WOOL": {
         "greek": 350,
-        "semitic": 46,
+        "semitic": 62,
         "sumerian": 40
       },
       "OIL": {
         "greek": 393,
-        "semitic": 16,
+        "semitic": 26,
         "sumerian": 9
       },
       "WINE": {
         "greek": 1776,
-        "semitic": 3,
+        "semitic": 17,
         "sumerian": 2
       }
     },
@@ -163,16 +163,16 @@
         "delta_ll": 3.6827,
         "languages": {
           "semitic": {
-            "ll": -41.7029,
-            "null_mean": -43.5989,
-            "null_sd": 1.4377,
-            "z_perm": 1.319,
-            "p_perm": 0.09745,
+            "ll": -41.8046,
+            "null_mean": -42.91,
+            "null_sd": 1.3183,
+            "z_perm": 0.838,
+            "p_perm": 0.2024,
             "n_concept_perms": 10000,
-            "concept_null_mean": -42.2826,
-            "concept_null_sd": 1.1149,
-            "z_concept": 0.52,
-            "p_concept": 0.28797
+            "concept_null_mean": -42.0623,
+            "concept_null_sd": 1.0716,
+            "z_concept": 0.24,
+            "p_concept": 0.38246
           },
           "greek": {
             "ll": -34.1821,
@@ -215,19 +215,19 @@
       "LA_ANCHORS_8": {
         "winner": "semitic",
         "runner_up": "sumerian",
-        "delta_ll": 4.054,
+        "delta_ll": 4.1325,
         "languages": {
           "semitic": {
-            "ll": -29.1866,
-            "null_mean": -36.8778,
-            "null_sd": 2.0246,
-            "z_perm": 3.799,
+            "ll": -29.1081,
+            "null_mean": -37.1212,
+            "null_sd": 2.0046,
+            "z_perm": 3.997,
             "p_perm": 0.0005,
             "n_concept_perms": 5040,
-            "concept_null_mean": -30.9851,
-            "concept_null_sd": 0.934,
-            "z_concept": 1.926,
-            "p_concept": 0.0252
+            "concept_null_mean": -30.8478,
+            "concept_null_sd": 0.8384,
+            "z_concept": 2.075,
+            "p_concept": 0.01409
           },
           "greek": {
             "ll": -33.2868,
@@ -270,19 +270,19 @@
       "LA_DEDUP_9": {
         "winner": "semitic",
         "runner_up": "greek",
-        "delta_ll": 3.8626,
+        "delta_ll": 3.5836,
         "languages": {
           "semitic": {
-            "ll": -33.8825,
-            "null_mean": -41.6105,
-            "null_sd": 1.9515,
-            "z_perm": 3.96,
+            "ll": -34.1615,
+            "null_mean": -41.818,
+            "null_sd": 1.9063,
+            "z_perm": 4.016,
             "p_perm": 0.0005,
             "n_concept_perms": 10000,
-            "concept_null_mean": -35.9879,
-            "concept_null_sd": 0.8656,
-            "z_concept": 2.432,
-            "p_concept": 0.0032
+            "concept_null_mean": -35.8511,
+            "concept_null_sd": 0.8036,
+            "z_concept": 2.103,
+            "p_concept": 0.0122
           },
           "greek": {
             "ll": -37.7451,

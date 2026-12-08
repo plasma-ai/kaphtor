@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "ṭābu"
 attestations: ["HT30", "HT35", "KH19", "KH39", "KH55", "KH61", "KH85"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # OLE+TA
@@ -41,7 +41,7 @@ updated: 2026-12-07T02:51:06Z
 
 ### Note
 
-OLE with the complement TA, on HT 30 and HT 35 at Haghia Triada and on KH 19, 39, 55, 61 and 85 at Khania, in small fractions (⅕, ⅓, ½, 𐝓), a premium grade issued in measured amounts. ṭābu 'good': Akk. ṭābu, Heb. ṭōb, Ug. ṭb, TA writing ṭa as its first syllable. Ugarit issues šmn ṭb 'good oil' (KTU 4.14, 4.91, 4.158), and Ebla writes Ì.DU₁₀ = sa-ma-nu-um da-bù samnum ṭābu 'good oil', D for ṭ (GlOS 2, 311). See DA-I-PI-TA.
+OLE with the complement TA, on HT 30 and HT 35 at Haghia Triada and on KH 19, 39, 55, 61 and 85 at Khania, in small fractions (⅕, ⅓, ½, 𐝓), a premium grade issued in measured amounts. ṭābu 'good': Akk. ṭābu, Heb. ṭōb, Ug. ṭb, TA writing ṭa as its first syllable. Ugaritic tablets record šmn ṭb 'good oil' (KTU 4.14, 4.91, 4.158), and the Ebla texts have Ì.DU₁₀ = sa-ma-nu-um da-bù samnum ṭābu 'good oil', D for ṭ (GlOS 2, 311). See DA-I-PI-TA.
 
 ### Cognates
 

@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "Lītāy"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # RI-TA-JE
@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-KH 6 .4 \]CYP+\[ \] J · RI-TA-JE CYP+D\[, intact and undotted, a recipient in a list of CYP+D J allotments (GORILA III 26–27). RI li, the ʾ of liʾt- unwritten, TA t; JE the hypocoristic -āy, as in \*306-TA-JE ʿaṭāye and the Ugarit names la-i-ia-ya (GlOS 2, 6). lītu 'might' names the god's victory in ᵈŠamaš-lītum and ᵈŠulgi-līti (CAD L 223). Rival: Amorite Rašiyya, RA-ŠI-A (Gelb 1980, no. 5264), √r-ṯ-y 'acquire' with TA for ṯ, against the vowels of RI-TA. RI the i of Amorite liʔy 'power', li-i-um, li-i-ᵈda-gan (GlOS 2, 6), beside the verbal laʾijum (Gelb 1980, 23). One attestation.
+KH 6 .4 \]CYP+\[ \] J · RI-TA-JE CYP+D\[, intact and undotted, a recipient in a list of CYP+D J allotments (GORILA III 26–27). RI li, the ʾ of liʾt- unwritten, TA t; JE the hypocoristic -āy, as in \*306-TA-JE ʿaṭāye and the Ugarit names la-i-ia-ya (GlOS 2, 6). lītu 'might' denotes the god's victory in ᵈŠamaš-lītum and ᵈŠulgi-līti (CAD L 223). Rival: Amorite Rašiyya, RA-ŠI-A (Gelb 1980, no. 5264), √r-ṯ-y 'acquire' with TA for ṯ, against the vowels of RI-TA. RI the i of Amorite liʔy 'power', li-i-um, li-i-ᵈda-gan (GlOS 2, 6), beside the verbal laʾijum (Gelb 1980, 23). One attestation.
 
 ### Cognates
 
@@ -81,7 +81,7 @@ di Mino; CAD L; GlOS 2; Gelb 1980
 
 ### Note
 
-KH 6 .4 RI-TA-JE CYP+D\[, a cyperus recipient (GORILA III 27). Lītāy, Akkadian lītu 'might' in personal names (CAD L 223), √l-ʾ-y 'be powerful' (GlOS 2, 6), with the hypocoristic -āy of \*306-TA-JE. Rival: Amorite Rašiyya (Gelb 1980, no. 5264). See the lexicon entry.
+KH 6 .4 RI-TA-JE CYP+D\[, a cyperus recipient (GORILA III 27). Lītāy, Akkadian lītu 'might' in personal names (CAD L 223), √l-ʾ-y 'be powerful' (GlOS 2, 6), with the hypocoristic -āy of \*306-TA-JE. Rival: Amorite Rašiyya (Gelb 1980, no. 5264).
 
 ### Co-occurring lexicon words
 

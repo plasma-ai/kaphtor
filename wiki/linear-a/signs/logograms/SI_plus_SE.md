@@ -1,16 +1,16 @@
 ---
 name: wiki/linear-a/signs/logograms/SI_plus_SE
 title: "SI+SE"
-desc: "Linear A logogram SI+SE, speculative: ṣiṣe, the salt-works, an establishment drawing grain, oil and figs; rival Šipšu, the Sun-deity."
+desc: "Linear A logogram SI+SE, speculative: ṣiṣe, the salt-works, an establishment allotted grain, oil and figs; rival Šipšu, the Sun-deity."
 tags: ["linear-a", "sign", "logograms", "speculative"]
 kind: "sign"
 sign_kind: "logograms"
 sign: "SI+SE"
 sign_number: "SI+SE"
 status: "speculative"
-value: "ṣiṣe, the salt-works, an establishment drawing grain, oil and figs; rival Šipšu, the Sun-deity"
+value: "ṣiṣe, the salt-works, an establishment allotted grain, oil and figs; rival Šipšu, the Sun-deity"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # SI+SE
@@ -27,7 +27,7 @@ updated: 2026-10-24T16:17:50Z
 
 | Field | Value |
 |---|---|
-| Gloss | ṣiṣe, the salt-works, an establishment drawing grain, oil and figs; rival Šipšu, the Sun-deity |
+| Gloss | ṣiṣe, the salt-works, an establishment allotted grain, oil and figs; rival Šipšu, the Sun-deity |
 | Commodity | salt-works (ṣṣ) |
 | Semitic term | Ugaritic ṣṣ 'salt-works' (DULAT 781); WSem. ṣēṣūma 'salt marsh' at Ras Shamra, ṣi-e-ṣi-ma (CAD Ṣ 150) |
 | Root | ṣ-ṣ |

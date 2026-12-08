@@ -11,7 +11,7 @@ period: ""
 translation: "complete"
 words: ["DA-MA-TE"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # KYZa2
@@ -59,7 +59,7 @@ Unicode (Linear A block):
 
 ### Notes
 
-A steatite ladle from the Minoan peak sanctuary of Kythera (Sakellarakis and Olivier 1994, 343–349): a high place, where a votive is expected to name the Tower.
+A steatite ladle from the Minoan peak sanctuary of Kythera (Sakellarakis and Olivier 1994, 343–349): a high place, where a votive is expected to bear the name of the Tower.
 
 ### Source
 

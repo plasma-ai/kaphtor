@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "4171"
 created: 2026-11-04T02:29:02Z
-updated: 2026-11-04T02:29:02Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *hmy: 'to make a noise, roar, be tumultuous' 1, 'noise, tumult; multitude' 2
@@ -39,6 +39,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-Arabic and Tigre reduplicate the base: hamhama.
+In Arabic and Tigre the base is reduplicated: hamhama.
 
 <!-- END kaphtor:record -->

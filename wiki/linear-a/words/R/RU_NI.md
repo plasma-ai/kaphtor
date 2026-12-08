@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.25
 reading: "Runni"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # RU-NI
@@ -81,6 +81,6 @@ di Mino; DULAT; HALOT
 
 ### Note
 
-HT 25a .2 RU-NI 1, heading the line (GORILA I 45). Runni 'jubilation', √r-n-n: Ugaritic rny PN (DULAT 731), Hebrew Rinnāh (1 Chr 4:20; HALOT 1247). Rival: 'the crier', Dīnāyu's trade. See the lexicon entry.
+HT 25a .2 RU-NI 1, heading the line (GORILA I 45). Runni 'jubilation', √r-n-n: Ugaritic rny PN (DULAT 731), Hebrew Rinnāh (1 Chr 4:20; HALOT 1247). Rival: 'the crier', Dīnāyu's trade.
 
 <!-- END kaphtor:record -->

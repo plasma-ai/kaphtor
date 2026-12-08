@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "3643"
 created: 2026-10-26T15:47:57Z
-updated: 2026-10-26T15:47:57Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *kḥš: 'to grow lean, become thin'
@@ -37,6 +37,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-LGz. 280 joins Geez kʷəḥsa with Hebrew kāḥaš and Aramaic kəḥaš, after Praetorius; HALOT 469 prints the Ethiopic with ?. HALOT 469 sets kḥš 'to deny, deceive' under the same heading and asks whether the two senses are separate roots.
+Leslau (LGz. 280) joins Geez kʷəḥsa with Hebrew kāḥaš and Aramaic kəḥaš, after Praetorius; HALOT 469 prints the Ethiopic with ?. In HALOT 469, the editors set kḥš 'to deny, deceive' under the same heading and ask whether the two senses are separate roots.
 
 <!-- END kaphtor:record -->

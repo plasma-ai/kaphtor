@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-a/words/S/SI_plus_SE
 title: "SI+SE"
-desc: "ṣiṣe: the salt-works (Ug. ṣṣ, WSem. ṣēṣūma 'salt marsh'), an establishment drawing grain, oil and figs. Lexicon, SPECULATIVE (tier 1)."
+desc: "ṣiṣe: the salt-works (Ug. ṣṣ, WSem. ṣēṣūma 'salt marsh'), an establishment allotted grain, oil and figs. Lexicon, SPECULATIVE (tier 1)."
 tags: ["linear-a", "word", "tier-1", "administrative", "ligature"]
 kind: "word"
 form: "SI+SE"
@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "ṣiṣe"
 attestations: ["HT116a", "HT42+59", "HT99b"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # SI+SE
@@ -32,7 +32,7 @@ updated: 2026-12-08T00:04:16Z
 | Field | Value |
 |---|---|
 | Reading | ṣiṣe |
-| Meaning | the salt-works (Ug. ṣṣ, WSem. ṣēṣūma 'salt marsh'), an establishment drawing grain, oil and figs |
+| Meaning | the salt-works (Ug. ṣṣ, WSem. ṣēṣūma 'salt marsh'), an establishment allotted grain, oil and figs |
 | Root | ṣ-ṣ |
 | Proto-Semitic | \*ṣVṣ- (#3987) |
 | Language layer | Semitic |
@@ -41,7 +41,7 @@ updated: 2026-12-08T00:04:16Z
 
 ### Note
 
-HT 116a: SI+SE GRA 16, OLE+KI 1, OLE+MI 6, OLIV 3, a recipient among KU-PA-JA, PU-RA₂, PI-\*34-TE, SI-KI-NE and QA-NU-MA. HT 42+59: \]-TA · SI+SE · TE · OLE+KI 8, OLE+U 7, beside SA-RO. HT 99b: SI+SE FIC 6, AB30 read as the fig logogram (SigLA). Read in sign order, ṣi-ṣe: Ug. ṣṣ 'salt-works', listed by owner (KTU 4.340; DULAT 781), the WSem. ṣēṣūma 'salt marsh' of Ras Shamra, spelled ṣi-e-ṣi-ma (CAD Ṣ 150). SI writes ṣ as in SI-DA-TE ṣēdat. The salt-works draws rations beside QA-NU-MA qanūma 'reeds'. Rivals: Šipšu, the Sun-deity, Ebla sí-piš (Lipiński 1997, 113, 118; #1407), with the coda p unwritten; a syllabic še, as in SI+SE-RA+KA (HT Wa 1021). Three attestations.
+HT 116a: SI+SE GRA 16, OLE+KI 1, OLE+MI 6, OLIV 3, a recipient among KU-PA-JA, PU-RA₂, PI-\*34-TE, SI-KI-NE and QA-NU-MA. HT 42+59: \]-TA · SI+SE · TE · OLE+KI 8, OLE+U 7, beside SA-RO. HT 99b: SI+SE FIC 6, AB30 read as the fig logogram (SigLA). Read in sign order, ṣi-ṣe: Ug. ṣṣ 'salt-works', listed by owner (KTU 4.340; DULAT 781), the WSem. ṣēṣūma 'salt marsh' of Ras Shamra, spelled ṣi-e-ṣi-ma (CAD Ṣ 150). SI writes ṣ as in SI-DA-TE ṣēdat. Rations are allotted to the salt-works beside QA-NU-MA qanūma 'reeds'. Rivals: Šipšu, the Sun-deity, Ebla sí-piš (Lipiński 1997, 113, 118; #1407), with the coda p unwritten; a syllabic še, as in SI+SE-RA+KA (HT Wa 1021). Three attestations.
 
 ### Cognates
 

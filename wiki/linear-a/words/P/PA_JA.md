@@ -12,7 +12,7 @@ confidence_score: 0.25
 reading: "Pay"
 attestations: ["HT41a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # PA-JA
@@ -73,7 +73,7 @@ Ilin-Tomich 2025 (PNM v6), s.v. pꜣjj; di Mino
 
 ### Note
 
-Egyptian Pꜣjj, the first element of PA-JA-RE, a common name under Thutmose III and Amenhotep II (PNM v6). Rival: a Semitic hypocoristic. See the lexicon entry.
+Egyptian Pꜣjj, the first element of PA-JA-RE, a common name under Thutmose III and Amenhotep II (PNM v6). Rival: a Semitic hypocoristic.
 
 ### Co-occurring lexicon words
 

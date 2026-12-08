@@ -10,7 +10,7 @@ sign_number: "AB07"
 status: "conventional"
 value: "di"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-02T11:48:21Z
+updated: 2026-12-08T16:03:58Z
 ---
 
 # DI
@@ -91,6 +91,7 @@ updated: 2026-12-02T11:48:21Z
 | [[wiki/linear-a/words/U/U_DI_RI_KI\|U-DI-RI-KI]] | u-dirik | CANDIDATE |
 | [[wiki/linear-a/words/W/WA_DI_NI\|WA-DI-NI]] | Waḏnī | SPECULATIVE |
 | [[wiki/linear-a/words/W/WI_DI_NA\|WI-DI-NA]] | Widdinā | SPECULATIVE |
+| [[wiki/linear-a/words/Z/ZU_star22F_DI\|ZU-\*22F-DI]] | Zubayd | SPECULATIVE |
 | [[wiki/linear-a/words/Z/ZU_DI\|ZU-DI]] | ṯudī | PROBABLE |
 | [[wiki/linear-a/words/Z/ZU_DI_RA\|ZU-DI-RA]] | ṯudira | CANDIDATE |
 

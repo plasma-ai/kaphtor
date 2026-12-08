@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "Pašše"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # PA-SE
@@ -79,7 +79,7 @@ di Mino; Gelb, Purves, and MacRae 1943
 
 ### Note
 
-Heads HT 18 before SA-RA₂ and the second section of HT 27b, never with its own quantity. Hurrian pašš 'send', pa-aš-še, Mari 6:20 (NPN 243); Nuzi Paššija, Pašši-tilla (NPN 112). The bare name of PA-SE-JA Paššiya. See the lexicon entry.
+Heads HT 18 before SA-RA₂ and the second section of HT 27b, never with its own quantity. Hurrian pašš 'send', pa-aš-še, Mari 6:20 (NPN 243); Nuzi Paššija, Pašši-tilla (NPN 112). The bare name of PA-SE-JA Paššiya.
 
 ### Co-occurring lexicon words
 

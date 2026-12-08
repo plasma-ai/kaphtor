@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "complete"
 words: ["SA-RA₂"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # HT97b
@@ -61,7 +61,7 @@ Unicode (Linear A block):
 
 ### Notes
 
-One-word docket or recipient label. Its isolation suits a name, title, or institution better than an unattested accounting gloss 'surplus.' The SA-RA/SA-RU title family favors 'queen/princess' or 'royal establishment,' but RA₂ and the missing final /t/ keep the reading provisional.
+One-word docket or recipient label. Its isolation suits a name, title, or institution better than an unattested accounting gloss 'surplus.' The SA-RA/SA-RU title family supports 'queen/princess' or 'royal establishment,' but RA₂ and the missing final /t/ keep the reading provisional.
 
 ### Source
 

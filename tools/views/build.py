@@ -37,7 +37,7 @@ if __package__ in (None, ""):
     __package__ = "tools.views"
 
 from ..paths import BACKUPS, NotInCheckout
-from . import aegean, anatolian, indexes, markdown, model, names, pregreek, render, roots, summaries
+from . import aegean, anatolian, indexes, linear_b_names, markdown, model, names, pregreek, render, roots, summaries
 
 INDEX = "_index.md"
 SHOWN = 10
@@ -87,20 +87,22 @@ def plan(data: Path, out: Path) -> dict:
     pages = render.collect([*render.pages(loaded).items(), *aegean.pages(data).items(),
                             *anatolian.pages(ane_data).items(),
                             *names.pages(loaded).items(),
+                            *linear_b_names.pages(data).items(),
                             *roots.pages(roots_data, pregreek.by_root(pregreek_data)).items(),
                             *pregreek.pages(pregreek_data, roots_data).items()])
     fresh = {file_for(out, path): text for path, text in sorted(pages.items())}
     result = {"fresh": fresh, "missing": [], "stale": [], "current": [], "orphaned": [], "unmarked": [],
               "outside": [], "texts": {}, "indexes": {}, "summaries": {}, "assets": {}}
-    # a file a section ships beside its pages (the names section's map), rewritten whole when it differs
-    for path, text in names.assets(loaded).items():
+    # files sections ship beside their pages (maps), rewritten whole when they differ
+    for path, text in {**names.assets(loaded), **linear_b_names.assets(data)}.items():
         target = out / path.removeprefix("wiki/")
         if not target.resolve().is_relative_to(out.resolve()):
             raise ValueError(f"asset path {path!r} leaves the wiki folder")
         if not target.exists() or target.read_text(encoding="utf-8") != text:
             result["assets"][target] = text
     for folder, desc in {**indexes.descs(loaded), **roots.descs(roots_data), **pregreek.descs(pregreek_data),
-                         **names.descs(loaded), **aegean.descs(data), **anatolian.descs(ane_data)}.items():
+                         **names.descs(loaded), **linear_b_names.descs(data), **aegean.descs(data),
+                         **anatolian.descs(ane_data)}.items():
         target = file_for(out, folder + "/" + INDEX.removesuffix(".md"))
         if not target.exists():
             result["indexes"][target] = markdown.frontmatter({"desc": desc}) + "\n"
@@ -111,7 +113,7 @@ def plan(data: Path, out: Path) -> dict:
             result["indexes"][target] = markdown.set_frontmatter(existing, {"desc": desc})
     # the names folders carry a title, which an index would otherwise take from its path; the descs above cover the
     # same folders, so an index not yet on disk is already among the pending ones
-    for folder, title in names.titles(loaded).items():
+    for folder, title in {**names.titles(loaded), **linear_b_names.titles(data)}.items():
         target = file_for(out, folder + "/" + INDEX.removesuffix(".md"))
         base = result["indexes"].get(target) or (target.read_text(encoding="utf-8") if target.exists() else None)
         if base is None or markdown.parse_frontmatter(base).get("title") == title:
@@ -121,7 +123,8 @@ def plan(data: Path, out: Path) -> dict:
         result["indexes"][target] = markdown.set_frontmatter(base, {"title": title})
     # each section's summary, its numbers from the data, in the block under its index's `***`; an index not yet made
     # starts as the rule and the summary, and `wiki update` writes its rows above them
-    for folder, body in {**summaries.bodies(loaded, roots_data), **names.summaries(loaded)}.items():
+    for folder, body in {**summaries.bodies(loaded, roots_data), **names.summaries(loaded),
+                         **linear_b_names.summaries(data)}.items():
         target = file_for(out, folder + "/" + INDEX.removesuffix(".md"))
         base = result["indexes"].get(target) or (target.read_text(encoding="utf-8") if target.exists() else None)
         text = markdown.set_summary(base or markdown.frontmatter({"desc": indexes.PLACEHOLDER}) + "\n", body)

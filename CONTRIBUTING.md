@@ -4,8 +4,8 @@ Readings, rival analyses, falsifications, sources, corrections and tools are wel
 
 ## Issues
 
-Report a misread sign or a failed reading as an issue. The templates cover a reading, a falsification, a rival
-hypothesis and a rights concern.
+Report a misread sign or a failed reading as an issue. The templates cover a reading, a falsification, a statistical
+audit, a rival hypothesis and a rights concern.
 
 ## Pull requests
 

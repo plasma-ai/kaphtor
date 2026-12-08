@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "2966"
 created: 2026-10-22T17:38:31Z
-updated: 2026-10-22T17:38:31Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *manāt-: 'fate, destiny; the goddess Manāt (pre-Islamic deity of fate)'
@@ -38,6 +38,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-Feminine of \*maniy- (see 643). HALOT 602 s.v. מְנִי lists Arabic Manāt and Nabataean mn(w)tw with Hebrew Mǝnî; HALOT 603 s.v. מְנָת also lists Aramaic mintā and Akkadian manātu. Isa 65:11 pairs Meni with Gad in a fate-dyad.
+Feminine of \*maniy- (see 643). HALOT 602 s.v. מְנִי lists Arabic Manāt and Nabataean mn(w)tw with Hebrew Mǝnî; HALOT 603 s.v. מְנָת also lists Aramaic mintā and Akkadian manātu. In Isa 65:11, Meni appears beside Gad in a fate-dyad.
 
 <!-- END kaphtor:record -->

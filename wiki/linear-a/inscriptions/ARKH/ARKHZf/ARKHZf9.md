@@ -11,7 +11,7 @@ period: "LMI"
 translation: "complete"
 words: ["JA-KI-SI-KI-NU", "MI-DA-RU-RA"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # ARKHZf9
@@ -64,7 +64,7 @@ A silver hairpin from the pillar room of Tholos B at Arkhanes, a burial complex 
 
 RILA reads word 2 MI-DA-RU-RA. Its editors' drawing of 2018 shows a forked third sign and two short strokes for the fourth (Kadmos 57, 22, reproduced in Santamaria 2023, 282). The previous reading, MI-DA-MA-RA₂, stands in Younger (2023).
 
-The sentence is a verb with its object suffix and a second accusative: yaksīkin midrara 'May he cover you with dust!'. Hebrew builds the same clause with the same root, וַאֲכַסֵּךְ מֶשִׁי 'I covered you with silk' (Ezek 16:10), and HALOT lists the construction with two accusatives (488). Dust is a covering this verb takes: וְכִסָּהוּ בֶּעָפָר 'he shall cover it with dust' (Lev 17:13), לְכַסּוֹת עָלָיו עָפָר 'to cover it with dust' (Ezek 24:7), יְכַסֵּךְ אֲבָקָם 'their dust shall cover you' (Ezek 26:10, to Tyre, a feminine 'you'). The suffix -kin addresses women in the plural, and the object is a woman's pin.
+The sentence is a verb with its object suffix and a second accusative: yaksīkin midrara 'May he cover you with dust!'. Hebrew has the same clause with the same root, וַאֲכַסֵּךְ מֶשִׁי 'I covered you with silk' (Ezek 16:10), and HALOT lists the construction with two accusatives (488). Dust is a covering this verb takes: וְכִסָּהוּ בֶּעָפָר 'he shall cover it with dust' (Lev 17:13), לְכַסּוֹת עָלָיו עָפָר 'to cover it with dust' (Ezek 24:7), יְכַסֵּךְ אֲבָקָם 'their dust shall cover you' (Ezek 26:10, to Tyre, a feminine 'you'). The suffix -kin refers to women in the plural, and the object is a woman's pin.
 
 The pin lay in a tomb, and covering with dust is the language of burial and mourning: יַחַד עַל־עָפָר יִשְׁכָּבוּ וְרִמָּה תְּכַסֶּה עֲלֵיהֶם 'together they lie in the dust, and the worm covers them' (Job 21:26). At Ugarit the mourner covers himself, lpš yks mỉzrtm 'for clothing he covered himself with a ritual tunic' (KTU 1.5 VI 16; DULAT 461), and the king of Nineveh does the same in ashes, וַיְכַס שַׂק וַיֵּשֶׁב עַל־הָאֵפֶר (Jonah 3:6). After Thera erupted, the Minoans brought its pumice into their rites. It has been found beside horns of consecration at Palaikastro, with a sacrifice in a well at Zakros, and set out in cups at Petras (Driessen and Macdonald 1997, 97).
 

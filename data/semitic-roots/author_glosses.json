@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "description": "The author's gloss of each Semitic root a Linear A Lexicon entry cites: the root's sense in di Mino's own words, read from its reflexes and the dictionaries cited. Keyed by semitic_roots id.",
+ "description": "The author's gloss of each Semitic root referenced in a Linear A Lexicon entry: the root's sense in di Mino's own words, read from its reflexes and the dictionaries cited. Keyed by semitic_roots id.",
  "author": "di Mino",
  "glosses": {
   "S1": {

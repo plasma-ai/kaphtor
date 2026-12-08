@@ -1,0 +1,66 @@
+---
+name: wiki/aegean/cretan-hieroglyphic/lexicon/KA_SE
+title: "KA-SE* (047-053)"
+desc: "Cretan Hieroglyphic word KA-SE* [047-053], Tier 1 SPECULATIVE: cup, goblet."
+tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
+kind: "cretan_hieroglyphic_word"
+form: "KA-SE*"
+tier: 1
+confidence: "SPECULATIVE"
+confidence_score: 0.3
+reading: "kās"
+attestations: 1
+status: "SPECULATIVE"
+created: 2026-12-16T17:26:10Z
+updated: 2026-12-16T17:26:10Z
+---
+
+# KA-SE* (047-053)
+
+[[wiki/aegean/cretan-hieroglyphic/lexicon/_index|..]]
+
+***
+
+<!-- BEGIN kaphtor:record -->
+
+## Entry
+
+| Field | Value |
+|---|---|
+| Headword | KA-SE\* |
+| CH sequence | `047-053` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_047\|CH_047]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_053\|CH_053]]) |
+| Sign-value basis | 047=ka CANDIDATE; 053=se SPECULATIVE |
+| Proposed reading | kās |
+| Meaning | cup, goblet |
+| Root | k-ʾ-s |
+| Proto-Semitic | \*kaʾs- (ID 297) |
+| Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
+| Semantic field | vessel |
+| Language layer / family | Semitic / Semitic |
+
+## Cognates & primary sources
+
+| Language | Citation |
+|---|---|
+| Ugaritic | ks (I) 'cup, goblet' (DULAT 454–455) |
+| Akkadian | kāsu 'goblet, cup; cup as a capacity measure' (CAD K 253) |
+
+## Symmetric multi-family rivals
+
+| Family | Assessment |
+|---|---|
+| Hittite | kazzi, a container (Watson, cited in DULAT 454–455) |
+| Hurrian | /kazi=/, KBo 32 14 I 56, from Akkadian kāsu (cited in DULAT 454–455) |
+| Egyptian | ku=ṯi₂ 'cup, goblet' (Watson, cited in DULAT 454–455) |
+
+## Attestations
+
+| Inscription | Site | Object | Material | Face | Sequence |
+|---|---|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_065\|CHIC_065]] | Knossos |  |  | a | `X 072-049-071-050-005-063 1 X 047-053 1` |
+
+## Notes
+
+Face a of the Knossos bar CHIC_065, X ka-se\* 1, after X pa\*-ta\*-\[071\]-ti\*-ṯ-ko\* 1; its second sign, 053, is drawn as a spouted jug. Faces b–d list logograms with whole numbers and fractions (HM 1294+1300; CHIC 1996, 119). Rival: kṯ (I) 'flask, bottle, jar; a measure and a container' (DULAT 466).
+
+<!-- END kaphtor:record -->

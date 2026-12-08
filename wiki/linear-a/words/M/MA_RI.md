@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "Mari"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # MA-RI
@@ -39,7 +39,7 @@ updated: 2026-12-07T02:51:06Z
 
 ### Note
 
-HT 128a .4 MA-RI, both signs whole, after GRA+KU 4 at the end of the face; face b opens with GRA+KU 6 and no word before it, MA-RI's entry carried over (GORILA I 221). A barley list by recipient. Rival: Mari on the Euphrates, whose eighteenth-century archive records Caphtorian weapons, textiles and shoes (Cline 2014, 19); Ugarit still names ʿṯtrt Mrh, ʿAṯtart of Mari (KTU 1.100:78; RGTC 12/2, 186), and writes the land ma-ri (RSO 7, 47:4). One attestation.
+HT 128a .4 MA-RI, both signs whole, after GRA+KU 4 at the end of the face; face b opens with GRA+KU 6 and no word before it, MA-RI's entry carried over (GORILA I 221). A barley list by recipient. Rival: Mari on the Euphrates, whose eighteenth-century archive records Caphtorian weapons, textiles and shoes (Cline 2014, 19); at Ugarit, KTU 1.100:78 still has ʿṯtrt Mrh, ʿAṯtart of Mari (RGTC 12/2, 186), and RSO 7, 47:4 has the land ma-ri. One attestation.
 
 ### Cognates
 
@@ -78,6 +78,6 @@ di Mino; DMic I; Cline 2014; RGTC 12/2
 
 ### Note
 
-HT 128a .4, a recipient in a barley list, its GRA+KU 6 carried to face b (GORILA I 221). Linear B ma-ri, a place at Knossos, KN Dl 947.B, 948.B (DMic I 425). Rival: Mari on the Euphrates (Cline 2014, 19). See the lexicon entry.
+HT 128a .4, a recipient in a barley list, its GRA+KU 6 carried to face b (GORILA I 221). Linear B ma-ri, a place at Knossos, KN Dl 947.B, 948.B (DMic I 425). Rival: Mari on the Euphrates (Cline 2014, 19).
 
 <!-- END kaphtor:record -->

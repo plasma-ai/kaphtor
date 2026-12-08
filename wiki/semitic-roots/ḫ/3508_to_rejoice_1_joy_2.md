@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "3508"
 created: 2026-10-25T06:28:07Z
-updated: 2026-10-25T06:28:07Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *ḫdw: 'to rejoice' 1, 'joy' 2
@@ -41,6 +41,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-Hbr., Arm. and Syr. ḥ continue \*ḫ. HALOT 291 queries Hbr. ḥdh as an Aramaic loan; HALOT 292 calls Hbr. ḥedwâ 'joy' one. HALOT 291 also prints Arb. ḥadā 'to drive (camels) with song', whose ḥ does not answer \*ḫ.
+Hbr., Arm. and Syr. ḥ continue \*ḫ. HALOT 291 queries Hbr. ḥdh as an Aramaic loan; HALOT 292 takes Hbr. ḥedwâ 'joy' as one. HALOT 291 also prints Arb. ḥadā 'to drive (camels) with song', whose ḥ does not correspond to \*ḫ.
 
 <!-- END kaphtor:record -->

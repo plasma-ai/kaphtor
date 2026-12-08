@@ -8,7 +8,7 @@
   },
   "stats": {
     "corpus_words": 719,
-    "read": 559,
+    "read": 566,
     "excluded_tokens": {
       "single-sign": 1368,
       "damaged": 1158,
@@ -16,16 +16,16 @@
       "logogram": 340,
       "ligature/logogram": 428
     },
-    "unread_listed": 358,
+    "unread_listed": 350,
     "by_status": {
-      "unread": 147,
-      "role_only": 193,
-      "edge_overlap": 18
+      "unread": 146,
+      "role_only": 187,
+      "edge_overlap": 17
     },
-    "hapax": 348,
+    "hapax": 340,
     "repeated": 10,
     "cross_site": 4,
-    "surface_damaged": 274
+    "surface_damaged": 273
   },
   "excluded": {
     "NU-MA-RE": "corpus splits *28B-NU-MA-RE (ZA4a, ZA5b, ZA15a); the word is lexicon JI-NU-MA-RE",
@@ -170,7 +170,7 @@
         "Khania"
       ],
       "cross_site": false,
-      "note": "KH 5 .3 WI-NA-DU · *301̣-NA ·, *301 dotted on the copie normalisée, the apparatus finding L48b a less satisfactory reading of the sign (GORILA III 25). Younger marks *301 doubtful and sets *301-NA in the logogram column (Younger, Linear A Texts), which would also fit a logogram with phonetic complement -NA. Sole attestation. Not readable."
+      "note": "KH 5 .3 WI-NA-DU · *301̣-NA ·, *301 dotted on the copie normalisée, the editors in the apparatus finding L48b a less satisfactory reading of the sign (GORILA III 25). Younger marks *301 doubtful and sets *301-NA in the logogram column (Younger, Linear A Texts), which would also fit a logogram with phonetic complement -NA. Sole attestation. Not readable."
     },
     {
       "word": "*301-SI",
@@ -368,7 +368,7 @@
         "Phaistos"
       ],
       "cross_site": false,
-      "note": "PH 9a, a pierced MM II tablet from Vano 25: *317, its axis drawn on into a dotted QE, then *353 and, set apart at the right, a fraction (GORILA I 298); the other face carries a vessel logogram and numerals. HT 89 writes *317 and QE as one ligature, JU+*317+QE 22, and ARKH 3a has *317 alone with numerals twice: a logogram with its QE rider. *353 occurs only here. Not a word."
+      "note": "PH 9a, a pierced MM II tablet from Vano 25: *317, its axis drawn on into a dotted QE, then *353 and, set apart at the right, a fraction (GORILA I 298); the other face carries a vessel logogram and numerals. On HT 89, *317 and QE form one ligature, JU+*317+QE 22, and ARKH 3a has *317 alone with numerals twice: a logogram with its QE rider. *353 occurs only here. Not a word."
     },
     {
       "word": "*320-NA",
@@ -747,7 +747,7 @@
           "end"
         ]
       },
-      "note": "KH4 .1 A-DU-RE[, signs undotted, broken after RE; .2 *306 4, CYP and a fraction (GORILA III 25). The same *306 4 and CYP entry follows A-DU-[·]-ZA on KH 11 .3, where the apparatus finds A-DU-RE-ZA possible (GORILA III 39). Not readable."
+      "note": "KH4 .1 A-DU-RE[, signs undotted, broken after RE; .2 *306 4, CYP and a fraction (GORILA III 25). The same *306 4 and CYP entry follows A-DU-[·]-ZA on KH 11 .3, where the editors note in the apparatus that A-DU-RE-ZA is possible (GORILA III 39). Not readable."
     },
     {
       "word": "A-DU-[?]-ZA",
@@ -766,7 +766,7 @@
           "interior"
         ]
       },
-      "note": "KH 11 .1 A-DU-[·]-ZA, CYP and a fraction, the third sign lost; the apparatus finds A-DU-RE-ZA possible (GORILA III 39). It heads issues of cyperus, SU, wine and *306; .3 *306 4 and CYP follow A-DU-RE[ on KH 4 .2 as well (GORILA III 25). On HT 88 .1, A-DU VIR+KA 20 is followed by RE-ZA 6, RE over an erasure (GORILA I 139). Davis writes A-DU-RE-ZA with GORILA's dotted RE and pairs it with DU-RE-ZA-SE as evidence for affixes (2026, 46); Hogan's Table 4.3 makes the list a transfer to A-DU (2026, 81). The facsimile shows one upright in the gap, its top lost in the damage, and no divider. Not readable."
+      "note": "KH 11 .1 A-DU-[·]-ZA, CYP and a fraction, the third sign lost; the editors note A-DU-RE-ZA as possible in the apparatus (GORILA III 39). It stands at the head of issues of cyperus, SU, wine and *306; .3 *306 4 and CYP follow A-DU-RE[ on KH 4 .2 as well (GORILA III 25). On HT 88 .1, A-DU VIR+KA 20 is followed by RE-ZA 6, RE over an erasure (GORILA I 139). Davis writes A-DU-RE-ZA with GORILA's dotted RE and pairs it with DU-RE-ZA-SE as evidence for affixes (2026, 46); in Table 4.3, Hogan treats the list as a transfer to A-DU (2026, 81). The facsimile shows one upright in the gap, its top lost in the damage, and no divider. Not readable."
     },
     {
       "word": "A-DU[",
@@ -1065,22 +1065,6 @@
         ]
       },
       "note": "GORILA I 314–15 reads PH 28a .1 A-PA₃-[: A and PA₃ are dotted, and the photograph and drawing show part of a third sign on the broken right edge. The drawing shows the left edge unbroken, with bare clay before A, while GORILA's normalized text prints ]A-PA₃-[. Semitic ʾab 'father' fits the two signs only as a stem. Not readable."
-    },
-    {
-      "word": "A-PU₂-NA-DU",
-      "signs": 4,
-      "status": "role_only",
-      "role": "personal_name",
-      "translation_label": "recipient heading (personal name)",
-      "frequency": 1,
-      "attestations": [
-        "HT14"
-      ],
-      "sites": [
-        "Haghia Triada"
-      ],
-      "cross_site": false,
-      "note": "HT 14 .3 A-PỤ₂-NA-DU GRA 47, PU₂ dotted in the copie normalisée, at the head of the second set of entries (GRA, OLE+MI, OLE+DI, *304, OLIV) (GORILA I 29). The copie tabulaire prints PU₂ without the dot. Sole attestation. Not readable."
     },
     {
       "word": "A-RA-KO-KU-QA-WA-SA-TO-MA-RO-AU-TA-DE-PO-NI-ZA",
@@ -1798,7 +1782,7 @@
           "start"
         ]
       },
-      "note": "KH20 .4 ]DỤ-RE-ZA · CYP+E ½ NI ¼, broken before DU, DU dotted (GORILA III 53). The apparatus finds ]SẸ-RE-ZA not entirely impossible. Khania also has A-DU-RE[ (KH 4) and A-DU-[·]-ZA (KH 11), both heading cyperus entries; Zakros has DU-RE-ZA-SE (ZA 10a, 10b, 20). Not readable."
+      "note": "KH20 .4 ]DỤ-RE-ZA · CYP+E ½ NI ¼, broken before DU, DU dotted (GORILA III 53). In the apparatus, the editors consider ]SẸ-RE-ZA not entirely impossible. Khania tablets also have A-DU-RE[ (KH 4) and A-DU-[·]-ZA (KH 11), both heading cyperus entries; at Zakros, DU-RE-ZA-SE occurs on ZA 10a, 10b and 20. Not readable."
     },
     {
       "word": "DU-RI",
@@ -2139,7 +2123,7 @@
           "end"
         ]
       },
-      "note": "HT49b .2 Ị-KỊ[ ]TẠ, I and KI dotted, broken after KI, TA beyond the lacuna, on a face GORILA calls entirely palimpsest (GORILA I 95). Sole attestation. Not readable."
+      "note": "HT49b .2 Ị-KỊ[ ]TẠ, I and KI dotted, broken after KI, TA beyond the lacuna, on a face the editors describe as entirely palimpsest (GORILA I 95). Sole attestation. Not readable."
     },
     {
       "word": "I-KI-RU-QE",
@@ -2748,7 +2732,7 @@
           "end"
         ]
       },
-      "note": "HT27a .4 KI-DA-[, after QE 21, the word running into a break after DA. GORILA's note prefers KI-DA-TẸ[ to KI-DA-RỌ[ (GORILA I 49). KI-DA is the start of a longer word. Not readable."
+      "note": "HT27a .4 KI-DA-[, after QE 21, the word running into a break after DA. In their note, the editors prefer KI-DA-TẸ[ to KI-DA-RỌ[ (GORILA I 49). KI-DA is the start of a longer word. Not readable."
     },
     {
       "word": "KI-DA-RO[",
@@ -3195,21 +3179,6 @@
       "note": "PK 1 .8 MẠ-TẸ-TI 1, MA and TE dotted on both copies, the editors not excluding MA-DA-TI (GORILA I 281). Younger marks the same two as doubtful and gives MA-DA-TI as the alternative (Younger, Linear A Texts). Sole attestation. Not readable."
     },
     {
-      "word": "MI-DA-RA",
-      "signs": 3,
-      "status": "role_only",
-      "role": "personal or place name",
-      "frequency": 1,
-      "attestations": [
-        "PKZb25"
-      ],
-      "sites": [
-        "Palaikastro"
-      ],
-      "cross_site": false,
-      "note": "PK Zb 25 MI-DA-RA, the only word on a coarse red handle, probably of an amphora (l. 8.5 cm), a chance find of 2000 at the gate to the Roussolakkos excavations: the first Linear A inscription on a vessel handle. MI and DA are clear; the third sign is tentatively RA, lacking its lower bar and curved right side. The editors leave open whether it names a person or a place (Schoep and Driessen 2003, 77–80). Sole attestation. Not readable."
-    },
-    {
       "word": "MI-KA-[",
       "signs": 2,
       "status": "role_only",
@@ -3530,22 +3499,6 @@
         ]
       },
       "note": "ZA 27 .2 Ọ-MI[, after ]DI-KI 2, O dotted and written over an erasure, KU not excluded for it, broken after MI (GORILA III 205). Sole attestation. Not readable."
-    },
-    {
-      "word": "O-TA-NI-ZA-SE",
-      "signs": 5,
-      "status": "role_only",
-      "role": "gentilic",
-      "translation_label": "gentilic (opaque)",
-      "frequency": 1,
-      "attestations": [
-        "ZA5a"
-      ],
-      "sites": [
-        "Zakros"
-      ],
-      "cross_site": false,
-      "note": "ZA 5a .2–3 O-TA-NI-ZA-SẸ 6, SE dotted on both copies, after KI-NI-MA 7 (GORILA III 153). Younger marks SE as doubtful (Younger, Linear A Texts). Sole attestation. Not readable."
     },
     {
       "word": "O-TI-[?]",
@@ -4076,25 +4029,6 @@
       "note": "HT 3 2 QE-RA₂-JA[, damaged after JA (photograph and facsimile); or QE-RI-JA (Younger). PS *qarya- 'city' was the proposed reading. Not readable."
     },
     {
-      "word": "QE-TI-RA-DU",
-      "signs": 4,
-      "status": "edge_overlap",
-      "role": "personal_name",
-      "edge_overlap": {
-        "lexicon_word": "QE-TI",
-        "tier": "SPECULATIVE"
-      },
-      "frequency": 1,
-      "attestations": [
-        "HT58"
-      ],
-      "sites": [
-        "Haghia Triada"
-      ],
-      "cross_site": false,
-      "note": "HT58 .1 QẸ-TI-RA-DU · VIR+[?][, QE underdotted in both copies, and GORILA's note allows KẠ-TI-RA-DU (GORILA I 113). Heading of the tablet. Not readable."
-    },
-    {
       "word": "RA-KI-TA-NA-SI",
       "signs": 5,
       "status": "edge_overlap",
@@ -4337,21 +4271,6 @@
       "note": "MA 2b .1 ]-RE-TI 4, broken before RE, the word running into the break (GORILA I 271). MI Zb 3, a jug handle, is a doubtful inscription for Younger (Linear A Texts, other texts) and RILA-S1 (D 9), and Donnelly reads its signs as the Cypro-Minoan sequence CM 023-082 (Donnelly 2026, 71–72). Not readable."
     },
     {
-      "word": "RI-*305",
-      "signs": 2,
-      "status": "role_only",
-      "role": "personal_name",
-      "frequency": 1,
-      "attestations": [
-        "HT146"
-      ],
-      "sites": [
-        "Haghia Triada"
-      ],
-      "cross_site": false,
-      "note": "HT146 .3 RI-*305 30, whole and undotted (GORILA I 241). Second entry of a list of 30s: ]QẸ[ ]30, RI-*305 30, MA 30, RI-KA-TA 30. *305 holds only a CANDIDATE syllabic value (da). With da, RI-DA; cf. RI-DA-U (LACH Za 1). No reading."
-    },
-    {
       "word": "RO-NI",
       "signs": 2,
       "status": "unread",
@@ -4466,7 +4385,7 @@
           "start"
         ]
       },
-      "note": "HT 11b .1 RU-RA₂ after ]DE-NU, heading the KA list; GORILA reads RU (confirmed by the upright shaft on the facsimile) and calls SA-RA₂ practically impossible (I 23), against Younger (Linear A Texts) and Uchitel (2016b, 16). HT 11a .1 opens with A-RU-RA, but the same scribe writes RA there against RA₂ here, arguing against simple aphesis. No reading."
+      "note": "HT 11b .1 RU-RA₂ after ]DE-NU, heading the KA list; the GORILA editors read RU (confirmed by the upright shaft on the facsimile) and call SA-RA₂ practically impossible (I 23), against Younger (Linear A Texts) and Uchitel (2016b, 16). HT 11a .1 opens with A-RU-RA, but the same scribe writes RA there against RA₂ here, which counts against simple aphesis. No reading."
     },
     {
       "word": "SA-*323-MI",
@@ -5438,7 +5357,7 @@
         "Khania"
       ],
       "cross_site": false,
-      "note": "KH Wc 2100 (GORILA III), a roundel whole on every side: three signs in a row with no numeral, the person sign with an element the transcription does not name, *352 and JA. *352 has no value. No reading."
+      "note": "KH Wc 2100 (GORILA III), a roundel whole on every side: three signs in a row with no numeral, the person sign with an element left unnamed in the transcription, *352 and JA. *352 has no value. No reading."
     },
     {
       "word": "WA-JA-PI",
@@ -5490,21 +5409,6 @@
       ],
       "cross_site": false,
       "note": "PI dotted, surface worn (GORILA IV 94). Not readable."
-    },
-    {
-      "word": "WA-TU-MA-RE",
-      "signs": 4,
-      "status": "role_only",
-      "role": "personal_name",
-      "frequency": 1,
-      "attestations": [
-        "HT128a"
-      ],
-      "sites": [
-        "Haghia Triada"
-      ],
-      "cross_site": false,
-      "note": "HT128a .2 WA-TU-MẠ-RE GRA+KU 12, MA underdotted in both copies (GORILA I 221). Not readable."
     },
     {
       "word": "WI-DU",
@@ -5565,40 +5469,6 @@
       ],
       "cross_site": false,
       "note": "HT Zd 157 WI-JA-SU-MA-TI-TI (GORILA IV 135). The cut WI-JA-SU + MA-TI-TI rests on HT Zd 155 NA-MA-MA-TI-TI-A319, the same run before A 319. No divider is drawn before MA, but the stucco is worn there (GORILA IV 135). The fraction list is on HT Zd 156, a separate fragment. GORILA's two transcriptions print every sign undotted. WI-JA-SU, in NA-MA's slot on HT Zd 155, is tracked in onomasticon.json and is the only part without a reading. No reading."
-    },
-    {
-      "word": "WI-PI-[?]",
-      "signs": 3,
-      "status": "unread",
-      "frequency": 1,
-      "attestations": [
-        "KNZc7"
-      ],
-      "sites": [
-        "Knossos"
-      ],
-      "cross_site": false,
-      "surface_damage": {
-        "KNZc7": [
-          "end"
-        ]
-      },
-      "note": "GORILA IV 125 reads KN Zc 7 .2 WI-PI-[·], one sign after PI, with no divider after it. Its first stroke survives, full height with a short tick at the head, and the surface beyond the abrasion is blank; WI and PI stand at about twice the height of the other signs, across both lines (GORILA IV 124). Restored WI-PI-[JA], wipiya(t) 'Radiant One', in the translation of KN Zc 7. Not readable."
-    },
-    {
-      "word": "WI-TE-RO",
-      "signs": 3,
-      "status": "role_only",
-      "role": "personal_name",
-      "frequency": 1,
-      "attestations": [
-        "HT25b"
-      ],
-      "sites": [
-        "Haghia Triada"
-      ],
-      "cross_site": false,
-      "note": "HT25b .2–3 WỊ-TE-RO · I-TỊ VIR+[?] 28, the logogram underdotted, WI underdotted in both copies (GORILA I 45). Not readable."
     },
     {
       "word": "ZA-*321",

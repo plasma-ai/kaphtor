@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "3602"
 created: 2026-10-26T14:26:59Z
-updated: 2026-10-26T14:26:59Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *šḫṭ: 'to be angry; anger'
@@ -36,6 +36,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-Akkadian š answers Arabic s. Not 1392 \*šVḥaṭ- 'slaughter'.
+Akkadian š corresponds to Arabic s. Not 1392 \*šVḥaṭ- 'slaughter'.
 
 <!-- END kaphtor:record -->

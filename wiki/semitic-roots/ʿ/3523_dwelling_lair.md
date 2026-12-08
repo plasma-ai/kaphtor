@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "3523"
 created: 2026-10-25T06:28:07Z
-updated: 2026-10-25T06:28:07Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *ʕwn: 'dwelling, lair'
@@ -37,6 +37,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-HALOT 610 compares Arabic ġyn, maġnan; Sab. ʿ answers \*ʿ, not \*ġ. Biella 359 sets Sab. mʿnhw 'dwelling' under ʿWN II (?) with Arabic maʿān and Hebrew māʿôn. Kogan 2025, 5 n. 14 doubts HALOT 610's division of māʕōn I 'help, assistance' and māʕōn II 'dwelling' and sets māʕōn 'refuge; habitation' (BDB 732) under \*ʕwn 'help' (3442).
+HALOT 610 compares Arabic ġyn, maġnan; Sab. ʿ corresponds to \*ʿ, not \*ġ. Biella 359 sets Sab. mʿnhw 'dwelling' under ʿWN II (?) with Arabic maʿān and Hebrew māʿôn. Kogan 2025, 5 n. 14 doubts HALOT 610's division of māʕōn I 'help, assistance' and māʕōn II 'dwelling' and sets māʕōn 'refuge; habitation' (BDB 732) under \*ʕwn 'help' (3442).
 
 <!-- END kaphtor:record -->

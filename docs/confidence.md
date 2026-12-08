@@ -5,7 +5,7 @@ desc: The confidence tiers, the tests a reading passes to rise a tier, and what 
 tags: [docs, linear-a]
 authors: "di Mino"
 created: 2026-10-22T18:14:10Z
-updated: 2026-11-30T14:36:44Z
+updated: 2026-12-15T20:18:00Z
 ---
 
 # Confidence
@@ -41,7 +41,10 @@ Four tests decide a reading's tier. They are judgments recorded on the reading's
    spelling as a section heading, the ligature in the list).
 4. **Structural fit:** the value fits the CV grid and the Proto-Semitic consonant inventory.
 
-Tests 1 and 4 assume a Semitic language: they rank readings within that hypothesis and do not test it. The tests of
+Tests 1 and 4 assume a Semitic language: they rank readings within that hypothesis and do not test it. Unanchored
+form-only matching—both bulk consonant-skeleton lookup (`shoresh-preregistration.md`, §0) and whole-corpus CV
+word-shape models (Tests A & B in `models/language-id-kernel/README.md`)—saturates or collapses to vowel-core
+macro-typology and cannot test genetic affiliation. The tests of
 the hypothesis itself are `shoresh-preregistration.md` (Amendments A1–A23, plus code addenda A24–A25 in
 `tools/core/shoresh_cv.py` and `tools/core/shoresh_kernel_bridge.py`) and the deterministic, zero-LLM
 twelve-test probabilistic suite (Tests A–L) in `models/language-id-kernel/` (`preregistration-draft.md`,

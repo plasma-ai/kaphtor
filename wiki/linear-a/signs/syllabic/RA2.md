@@ -10,7 +10,7 @@ sign_number: "AB76"
 status: "conventional"
 value: "la"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # RA2
@@ -37,7 +37,7 @@ updated: 2026-10-24T16:17:50Z
 
 - PU-RA₂ compared with Bōlu/Baʿal by Gordon (candidate lexical identification)
 - Linear B inherits AB76 as ra₂, /rya, lya/ &gt; /rra, lla/, alternating with plain ra; the /la/ of Heubeck and Leukart is at least equally /lla/ (Judson 2020, 72, 74, 75 n. 278)
-- SA-RA₂ (20 HT tablets) writes šarra 'queen' with RA₂ for the geminate; SA-RA (SAMWa1) leaves it unwritten
+- In SA-RA₂ (20 HT tablets), RA₂ writes the geminate of šarra 'queen'; in SA-RA (SAMWa1), it is unwritten
 - PU-RA₂ (HT 28b, 116a) ~ PU-RA (KN 54): RA₂ alternates with RA, as Linear B ra₂ with ra
 
 ### Note

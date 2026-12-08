@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "3624"
 created: 2026-10-26T14:26:59Z
-updated: 2026-10-26T14:26:59Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *ʕṯ̣m: 'to be powerful, great; to be numerous'
@@ -41,6 +41,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-Arabic ẓ answers Hebrew and Phoenician ṣ (\*ṯ̣). HALOT 868 refers the verb to ʿeṣem 'bone', and Lane 2086, after El-Isbahānī, takes ʿaẓuma first as 'great in his bone' (1868 \*ʕaṯ̣m-(at-) 'bone'). Krahmalkov 385 compares Phoenician ʿṣmt with Hebrew ʿăṣūmâ. Phoenician ʿṣmt (KAI 14:19) is one token: a noun 'great deeds' to Krahmalkov 385 and HALOT 867 ('powerful actions'), an adj. f. 'mighty' to Tomback 255.
+Arabic ẓ corresponds to Hebrew and Phoenician ṣ (\*ṯ̣). HALOT 868 refers the verb to ʿeṣem 'bone', and Lane 2086, after El-Isbahānī, takes ʿaẓuma first as 'great in his bone' (1868 \*ʕaṯ̣m-(at-) 'bone'). Krahmalkov 385 compares Phoenician ʿṣmt with Hebrew ʿăṣūmâ. Phoenician ʿṣmt (KAI 14:19) is one token: a noun 'great deeds' to Krahmalkov 385 and HALOT 867 ('powerful actions'), an adj. f. 'mighty' to Tomback 255.
 
 <!-- END kaphtor:record -->

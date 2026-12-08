@@ -120,7 +120,7 @@ EXP24_SPECULATIVE_ADDITIONS: dict[str, str] = {
     "023": "ri",
     "034": "su",
     "050": "ti",
-    "053": "si",
+    "053": "se",
     "029": "te",
 }
 
@@ -204,7 +204,9 @@ def parse_ch_words(seq_str: str) -> list[tuple[str, ...]]:
     words: list[tuple[str, ...]] = []
     for ch in re.split(r"[|/,;·\n]+", seq_str):
         for part in ch.split():
-            if "[" in part or "]" in part or "?" in part:
+            # A break, a doubt, a lost sign (•) or a sign outside the CH numbering (*566) ends the reading:
+            # no word is joined across it.
+            if any(mark in part for mark in ("[", "]", "?", "•", "*")):
                 continue
             toks = [t for t in part.split("-") if re.fullmatch(r"\d{3}", t)]
             syls = [t for t in toks if 1 <= int(t) <= 96]

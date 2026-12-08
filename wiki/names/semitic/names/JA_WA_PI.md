@@ -8,7 +8,7 @@ form: "JA-WA-PI"
 reading: "Yawpiʿ"
 attestations: ["PEZb7"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # JA-WA-PI
@@ -36,11 +36,11 @@ updated: 2026-11-11T23:39:03Z
 
 ## Note
 
-PE Zb 7, a pithos: JA-WA-PI beside a handle, the first word, closed by a divider before JA\[ (RILA-S1 112). The causative prefix form yawpiʿ of w-p-ʿ, ʿ unwritten, the w kept after the prefix as in Amorite muwpiʿi and Hebrew hôpîaʿ. Weak point: RILA-S1 reads the third sign PI, Younger VIR (Younger, Linear A Texts), and the photographs do not decide it. One witness.
+PE Zb 7, a pithos: JA-WA-PI beside a handle, the first word, closed by a divider before JA\[ (RILA-S1 112). The causative prefix form yawpiʿ of w-p-ʿ, ʿ unwritten, the w kept after the prefix as in Amorite muwpiʿi and Hebrew hôpîaʿ. Weak point: RILA-S1 reads the third sign PI, Younger VIR (Younger, Linear A Texts), and the photographs do not show which it is. One witness.
 
 ## As a name
 
-First word on the PE Zb 7 vessel, closed by a divider before a broken word JA\[ (RILA-S1 p. 112). No quantity follows. Amorite \*wpʿ 'be brilliant' (Huffmon, APNM 212), MU-WPIʿ-I (Gelb 1980, no. 4729); Hebrew PN Yāpîaʿ (Josh 10:3). See the lexicon entry.
+First word on the PE Zb 7 vessel, closed by a divider before a broken word JA\[ (RILA-S1 p. 112). No quantity follows. Amorite \*wpʿ 'be brilliant' (Huffmon, APNM 212), MU-WPIʿ-I (Gelb 1980, no. 4729); Hebrew PN Yāpîaʿ (Josh 10:3).
 
 ## Cognates
 

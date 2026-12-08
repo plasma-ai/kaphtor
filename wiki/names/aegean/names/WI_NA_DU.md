@@ -8,7 +8,7 @@ form: "WI-NA-DU"
 reading: "Winadu"
 attestations: ["KH5"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # WI-NA-DU
@@ -38,7 +38,7 @@ KH 5 .3 WI-NA-DU · \*301̣-NA ·, the head of the second section, over KU-PA-ZU
 
 ## As a name
 
-Linear B wi-na-to, a place, KN As 604.2–3: \*Ϝίνατος, Ἴνατος on the south coast (DMic II 432). Language unknown. See the lexicon entry.
+Linear B wi-na-to, a place, KN As 604.2–3: \*Ϝίνατος, Ἴνατος on the south coast (DMic II 432). Language unknown.
 
 ## Cognates
 

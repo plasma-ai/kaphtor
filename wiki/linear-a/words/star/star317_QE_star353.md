@@ -8,7 +8,7 @@ form: "*317-QE-*353"
 datasets: ["unread_words"]
 attestations: ["PH9a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *317-QE-*353
@@ -31,6 +31,6 @@ updated: 2026-10-24T16:17:50Z
 
 Status **unread** (nothing known).
 
-PH 9a, a pierced MM II tablet from Vano 25: \*317, its axis drawn on into a dotted QE, then \*353 and, set apart at the right, a fraction (GORILA I 298); the other face carries a vessel logogram and numerals. HT 89 writes \*317 and QE as one ligature, JU+\*317+QE 22, and ARKH 3a has \*317 alone with numerals twice: a logogram with its QE rider. \*353 occurs only here. Not a word.
+PH 9a, a pierced MM II tablet from Vano 25: \*317, its axis drawn on into a dotted QE, then \*353 and, set apart at the right, a fraction (GORILA I 298); the other face carries a vessel logogram and numerals. On HT 89, \*317 and QE form one ligature, JU+\*317+QE 22, and ARKH 3a has \*317 alone with numerals twice: a logogram with its QE rider. \*353 occurs only here. Not a word.
 
 <!-- END kaphtor:record -->

@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "ʿAtīqa"
 attestations: ["ZAWc2"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # A-TI-KA
@@ -81,6 +81,6 @@ di Mino; DULAT; Harding 1971; DMic I 119; CMS II,7; Anastasiadou 2026, 37–39, 
 
 ### Note
 
-First word on the roundel, before A-DU-KO 2, the numeral read by Perna and Anastasiadou over GORILA's erased MI (Anastasiadou 2026, 37–39). Ugaritic ʿtq "durable" (DULAT 189); Linear B a-ti-ka, a man at Knossos (DMic I 119). See the lexicon entry.
+First word on the roundel, before A-DU-KO 2, the numeral read by Perna and Anastasiadou over GORILA's erased MI (Anastasiadou 2026, 37–39). Ugaritic ʿtq "durable" (DULAT 189); Linear B a-ti-ka, a man at Knossos (DMic I 119).
 
 <!-- END kaphtor:record -->

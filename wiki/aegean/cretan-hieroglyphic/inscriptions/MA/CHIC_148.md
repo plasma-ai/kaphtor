@@ -9,7 +9,7 @@ site: "Malia (Quartier Mu)"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-12T16:14:37Z
 ---
 
 # CHIC_148—Boulettes #148
@@ -49,11 +49,21 @@ updated: 2026-12-07T22:45:49Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_011|CH_011]] (frontal horned head), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_016|CH_016]] (long-horned goat / agrimi head in profile).
 
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | a: 011-038-016 &gt;&lt; |
+| Words | KI-JA-SI\* |
+| Gloss | Qiyaš (ki-ja-si\*, PN) |
+| Notes | Two clay boulettes from Malia Quartier Mu, each stamped with one face of a three-sided seal (HM 1054, 1055; CHIC 1996, 199). The group is read from 016 against CHIC's print, as ke\*-ta₂\*-na\* is; KI writes the q of q-y-š. |
+
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/I_JA_KI\|I\*-JA-KI]] | `011-038-016` | Tier 0 (UNASSIGNED) | Unassigned single-stop boulette legend (Malia Quartier Mu, CHIC_148) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/KI_JA_SI\|KI-JA-SI\*]] | `016-038-011` | Tier 1 (SPECULATIVE) | Qiyaš, 'gift' (personal name) |
 
 ## Source
 

@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "3656"
 created: 2026-10-26T15:47:57Z
-updated: 2026-10-26T15:47:57Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *nɣm: 'to speak softly, sing' 1, 'singing, melody' 2
@@ -38,6 +38,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-Arabic ġ answers Hebrew and Syriac ʿ (\*ɣ). HALOT 705 files the Hebrew under II \*nʿm 'speak softly, sing', apart from I nʿm 'be pleasant' (2611).
+Arabic ġ corresponds to Hebrew and Syriac ʿ (\*ɣ). HALOT 705 files the Hebrew under II \*nʿm 'speak softly, sing', apart from I nʿm 'be pleasant' (2611).
 
 <!-- END kaphtor:record -->

@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "šēš"
 created: 2026-11-17T22:47:56Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # TELA+SE
@@ -42,9 +42,9 @@ updated: 2026-12-08T00:04:16Z
 
 THE 8 comes from room Δ18 of Complex Delta at Akrotiri, in an LM IA context: \]10\[ survives on .1, and on .2 \]TELA+SE \]200\[, broken on both sides (Younger 2023, his tablet 6).
 
-In A 534 SE stands inside the cloth sign AB 54; Nosch and Weilhartner print it dotted, AB 54+0̣9̣, 'tela+ṢẸ if the Linear B phonetic values are used' (2026, 126). A sign set inside the cloth names its kind: Linear B tela+TE stands for te-pa and tela+PU for pu-ka-ta-ri-ja (Nosch and Weilhartner 2026, 127). SE is the onset of šēš 'linen', the cloth Joseph is dressed in (Gn 41:42), an Egyptian loan in Hebrew (HALOT 1663–1664).
+In A 534 SE stands inside the cloth sign AB 54; Nosch and Weilhartner print it dotted, AB 54+0̣9̣, 'tela+ṢẸ if the Linear B phonetic values are used' (2026, 126). A sign set inside the cloth denotes its kind: Linear B tela+TE stands for te-pa and tela+PU for pu-ka-ta-ri-ja (Nosch and Weilhartner 2026, 127). SE is the onset of šēš 'linen', the cloth Joseph is dressed in (Gn 41:42), an Egyptian loan in Hebrew (HALOT 1663–1664).
 
-The cloth sign stands at Haghia Triada and Akrotiri, and AB 54+81 on HT 38.3 answers Linear B tela+KU (Nosch and Weilhartner 2026, 126).
+The cloth sign stands at Haghia Triada and Akrotiri, and AB 54+81 on HT 38.3 corresponds to Linear B tela+KU (Nosch and Weilhartner 2026, 126).
 
 Rival: SE as the first syllable of the cloth \*168+SE of the Knossos tablets, 'probably a textile', which Nosch and Weilhartner link to AB 54+0̣9̣; of a Linear B tela+SE there is 'no evidence' (2026, 126, 130).
 

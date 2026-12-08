@@ -9,7 +9,7 @@ site: "Malia (Palace)"
 period: "MM III"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-10T22:11:12Z
 ---
 
 # CHIC_113—Four-sided bar #113
@@ -57,7 +57,8 @@ updated: 2026-12-07T22:45:49Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/KI_KI_RU\|KI-KI-RU]] | `016-016-077` | Tier 1 (SPECULATIVE) | talent (weight unit) or loaf, embedded in a longer Malia sequence |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/KI_KI_RU\|KI-KI-RU]] | `016-016-077` | Tier 1 (SPECULATIVE) | talent (weight), round loaf |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/KA_PU_TA\|KA-PU\*-TA₂\*]] | `047-002-061` | Tier 1 (SPECULATIVE) | bowls, pans |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/U_TI\|U\*-TI\*]] | `012-050` | Tier 1 (SPECULATIVE) | span, half cubit |
 
 ## Apparatus

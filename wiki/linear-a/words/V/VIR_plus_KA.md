@@ -12,7 +12,7 @@ confidence_score: 0.35
 reading: "VIR+KA"
 attestations: ["HT28a", "HT88", "HT97a", "HT100", "KHWc2029", "KHWc2030", "KHWc2031", "KHWc2032", "KHWc2106", "KNZb56"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # VIR+KA
@@ -41,7 +41,7 @@ updated: 2026-12-08T00:04:16Z
 
 ### Note
 
-HT 97a VIR+KA 82, HT 100 VIR+KA 58, HT 88 A-DU VIR+KA 20, HT 28a VIR+KA as recipient of VIN 6 (GORILA I 53), and VIR+KA alone on five Khania roundels, KH Wc 2029–2032 and 2106. On KN Zb 56, a clay vessel, VIR+KA follows RO in the lineara.xyz transcription (Hogan 2019). VIR marks personnel, and KA is a written complement: a personnel class. KA writes the initial of Akk. kāribu 'one who prays', designating a priest (CAD K 216): the kāribū. Rival: Akk. kallû 'official, messenger' (CAD K 83). Weak point: no witness spells the word out, KA is also the initial of the rival kallû, and KN Zb 56 is known only from that transcription. Ten attestations.
+HT 97a VIR+KA 82, HT 100 VIR+KA 58, HT 88 A-DU VIR+KA 20, HT 28a VIR+KA as recipient of VIN 6 (GORILA I 53), and VIR+KA alone on five Khania roundels, KH Wc 2029–2032 and 2106. On KN Zb 56, a clay vessel, VIR+KA follows RO in the lineara.xyz transcription (Hogan 2019). VIR marks personnel, and KA is a written complement: a personnel class. KA writes the initial of Akk. kāribu 'one who prays', designating a priest (CAD K 216): the kāribū. Rival: Akk. kallû 'official, messenger' (CAD K 83). Weak point: the word is never spelled out, KA is also the initial of the rival kallû, and KN Zb 56 is known only from that transcription. Ten attestations.
 
 ### Cognates
 

@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "complete"
 words: ["*312-TE-TE", "*406VAS+KE", "MI-KI-SE-NA", "TA-TI", "U-NU-*21F"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # HT26a
@@ -75,7 +75,7 @@ Unicode (Linear A block):
 
 ### Notes
 
-A textile account under a vessel heading: \*312-TE-TE names it and MI-KI-SE-NA 'coverings' is counted in it (GORILA I 47). The line below U-NU-\*21F is lost. HT 26b opens with the same vessel sign.
+A textile account under a vessel heading: \*312-TE-TE denotes it and MI-KI-SE-NA 'coverings' is counted in it (GORILA I 47). The line below U-NU-\*21F is lost. HT 26b opens with the same vessel sign.
 
 ### Source
 

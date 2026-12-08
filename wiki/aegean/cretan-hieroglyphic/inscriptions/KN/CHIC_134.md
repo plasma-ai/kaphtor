@@ -55,14 +55,14 @@ updated: 2026-12-07T22:45:49Z
 | Tier | Tier 2 (CANDIDATE) |
 | Focus sequence | 042-019 |
 | Words | A-SA |
-| Gloss | a-sa (abbreviated opening of Archanes formula a-sa-sa-ra-ne; also on Samothrace roundels CHIC_135–137 & Linear A SAM Wa 1) |
-| Notes | Representative entry for the 14× attested 042-019 (a-sa) seal/nodule/roundel group. |
+| Gloss | a-sa (the first half of Yasharan, written alone) |
+| Notes | CHIC (1996, 191): "Sans doute partie de 042-019/019-095-052 vel sim." Linear A has A-SA alone on SAM Wa 1. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_SA\|A-SA]] | `042-019` | Tier 2 (CANDIDATE) | opening segment of the Archanes formula, or short seal stem |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_SA\|A-SA]] | `042-019` | Tier 2 (CANDIDATE) | the first half of Yasharan (a-sa \| sa-ra-ne), also written alone |
 
 ## Apparatus
 

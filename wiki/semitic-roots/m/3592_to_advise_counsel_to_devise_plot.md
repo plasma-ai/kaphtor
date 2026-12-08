@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "3592"
 created: 2026-10-26T14:26:59Z
-updated: 2026-10-26T14:26:59Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *mkr: 'to advise, counsel; to devise, plot'
@@ -43,6 +43,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-LGz. 340 doubts a link with Hebrew, Aramaic and Syriac mkr 'to sell' (S22); HALOT 581 takes Arabic makara 'to betray' as a denominative of that root. Akkadian makru is a synonym-list word (CAD M/1 138). HALOT 582 records Dahood's rival reading of Gn 49:5 mǝkērōtēhem as 'knives'.
+Leslau (LGz. 340) doubts a link with Hebrew, Aramaic and Syriac mkr 'to sell' (S22); HALOT 581 takes Arabic makara 'to betray' as a denominative of that root. Akkadian makru is a synonym-list word (CAD M/1 138). HALOT 582 records Dahood's rival reading of Gn 49:5 mǝkērōtēhem as 'knives'.
 
 <!-- END kaphtor:record -->

@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "Kattike"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # QA-TI-KI
@@ -39,7 +39,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-KH 7a .4 QA-TI-KI VIR+\*313b 4, CYP+D ⅓, the entry under I-JA-PA-ME · TA-TA · (GORILA III 29). kat(t)- + the formative -ki (NPN 224), on kad- 'to say' (Richter 2012, 195). Nuzi writes the base with QA (Qa-ti-ri), as QA-TI-DA-TE Kati-tati. Rival: katki 'utterance' (Richter 2012, 196), a noun that cannot draw men. One witness.
+KH 7a .4 QA-TI-KI VIR+\*313b 4, CYP+D ⅓, the entry under I-JA-PA-ME · TA-TA · (GORILA III 29). kat(t)- + the formative -ki (NPN 224), on kad- 'to say' (Richter 2012, 195). At Nuzi the base is written with QA (Qa-ti-ri), as in QA-TI-DA-TE Kati-tati. Rival: katki 'utterance' (Richter 2012, 196), a noun that cannot draw men. One witness.
 
 ### Cognates
 

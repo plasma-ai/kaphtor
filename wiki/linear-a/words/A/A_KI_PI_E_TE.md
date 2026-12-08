@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "Akipe-te"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # A-KI-PI-E-TE
@@ -39,7 +39,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-KH 10 .3–4 A-KI-PI \| E-TE GRA 90, run over the line end and printed as one word in GORILA's normalized line, after I-PA-SA-JA Ipšaja · QA-\*118 (GORILA III 36–37). a-ki-pe-te: the Hurrian stem akip- 'brought' of Akip-tešup (Laroche GLH 36), A-KI-PI-E sign for sign as Nuzi Akipei, A-ki-be-e-i (NPN 14), + -te for -teja (NPN 264), as Nuzi \[A-ki\]p-te-ia (NPN 198). Ugarit shortens the same way, Uri-Te for Uri-Teššub (Malbran-Labat and Roche 2007, 64 f., in Burlingame 2020, 204 n. 31). A recipient of grain beside the Hurrian Ipšaja. One witness.
+KH 10 .3–4 A-KI-PI \| E-TE GRA 90, run over the line end and printed as one word in GORILA's normalized line, after I-PA-SA-JA Ipšaja · QA-\*118 (GORILA III 36–37). a-ki-pe-te: the Hurrian stem akip- 'brought' of Akip-tešup (Laroche GLH 36), A-KI-PI-E sign for sign as Nuzi Akipei, A-ki-be-e-i (NPN 14), + -te for -teja (NPN 264), as Nuzi \[A-ki\]p-te-ia (NPN 198). At Ugarit the same shortening occurs, Uri-Te for Uri-Teššub (Malbran-Labat and Roche 2007, 64 f., in Burlingame 2020, 204 n. 31). A recipient of grain beside the Hurrian Ipšaja. One witness.
 
 ### Cognates
 

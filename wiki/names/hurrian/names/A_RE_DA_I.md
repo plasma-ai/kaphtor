@@ -8,7 +8,7 @@ form: "A-RE-DA-I"
 reading: "Ar-tae"
 attestations: ["HT29"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # A-RE-DA-I
@@ -34,11 +34,11 @@ updated: 2026-11-11T23:39:03Z
 
 ## Note
 
-HT 29 .5 A-RE-DA-I 2, whole and undotted, RE written over an erased sign, the whole tablet over an erasure (GORILA I 55). An entry of two units after \[?\]-KI-TA 2 and before KA-DU-MA-NE 1, on a tablet with PA-JA-RE. Nuzi writes the name A-ar-da-e beside A-ar-ta-e (Gelb, Purves, and MacRae 1943, 33): RE writes ar- with a dead vowel, DA the -da- of that spelling. Linear B a-ra-da-jo, a man at Knossos (KN As 1516.3; DMic I), which Davis pairs with it, flagging the shifting vowel before d (2026b, 118 and n. 448). Rival: DA-I dayu as a second element, with A-RE unexplained.
+HT 29 .5 A-RE-DA-I 2, whole and undotted, RE written over an erased sign, the whole tablet over an erasure (GORILA I 55). An entry of two units after \[?\]-KI-TA 2 and before KA-DU-MA-NE 1, on a tablet with PA-JA-RE. The Nuzi texts have the name A-ar-da-e beside A-ar-ta-e (Gelb, Purves, and MacRae 1943, 33): RE writes ar- with a dead vowel, DA the -da- of that spelling. Linear B a-ra-da-jo, a man at Knossos (KN As 1516.3; DMic I), which Davis pairs with it, flagging the shifting vowel before d (2026b, 118 and n. 448). Rival: DA-I dayu as a second element, with A-RE unexplained.
 
 ## As a name
 
-HT 29 .5 A-RE-DA-I 2 (GORILA I 55). Nuzi A-ar-da-e beside A-ar-ta-e (Gelb, Purves, and MacRae 1943, 33). See the lexicon entry.
+HT 29 .5 A-RE-DA-I 2 (GORILA I 55). Nuzi A-ar-da-e beside A-ar-ta-e (Gelb, Purves, and MacRae 1943, 33).
 
 ## Cognates
 

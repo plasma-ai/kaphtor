@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "qarēt-"
 attestations: ["HT132"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # QA-RE-TO
@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-HT 132: QA-RE-TO · \*21F 27, ewes, between A-SE · A319 5 and PA₃ · \*305 1. qarēt- 'banquet', √q-r-y 'invite', Akk. qarētu beside qerītu (CAD Q 240): 27 ewes for the feast, as Akkadian counts sheep of the banquet, immeri qerēti (Hh. XIII 115). QA-RE writes qarē-; the final -TO is unexplained. Rival: qart 'town', Ug. qrt /qarītu/ (Huehnergard 2012, 44), polyglot qa-ri-t\[u₄\] (GlOS 1, 354), Phoenician qrt as in Melqart, and the Ugaritic town qrt, \*Qarātu (DULAT 703; Astour 1995, 68), a place sending or receiving the ewes; RE is then a vowel the word lacks. One attestation.
+HT 132: QA-RE-TO · \*21F 27, ewes, between A-SE · A319 5 and PA₃ · \*305 1. qarēt- 'banquet', √q-r-y 'invite', Akk. qarētu beside qerītu (CAD Q 240): 27 ewes for the feast, as Akkadian attests sheep of the banquet, immeri qerēti (Hh. XIII 115). QA-RE writes qarē-; the final -TO is unexplained. Rival: qart 'town', Ug. qrt /qarītu/ (Huehnergard 2012, 44), polyglot qa-ri-t\[u₄\] (GlOS 1, 354), Phoenician qrt as in Melqart, and the Ugaritic town qrt, \*Qarātu (DULAT 703; Astour 1995, 68), a place as the source or destination of the ewes; RE is then a vowel the word lacks. One attestation.
 
 ### Cognates
 

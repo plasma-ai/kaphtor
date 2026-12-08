@@ -12,7 +12,7 @@ confidence_score: 0.55
 reading: "ʾatanāya"
 attestations: ["THEZb6"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # A-TA-NA-JE
@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-THE Zb 6, a clay vessel from Thera, its one word: A-TA-NA ʾAtanat 'She-who-gives', the etymon of Athena (see A-TA-NA-TE), + -ya 'my', the 1cs suffix of PU₂-RE-JA burē(t)yā 'my Creatress'. The stem stands at two sites: A-TA-NA-TE (ZA 10a; ZA 9 A-TA-NA-\[TE\], GORILA III 166–167) and A-TA-NA-JE (Thera). At Knossos Athena heads KN V 52.1 among the gods, a-ta-na-po-ti-ni-ja beside Enyalios, Paiawon and Poseidon. At Ugarit the god is the one who gives, Milki-Yatanu 'Milku has given' (mlkytn, son of a priest of Baal; Kinlaw 1967, 81), and the verb stands alone as a name, Yatanu (ytn); Alalakh has nādin 'giver' as a name. √y-t-n is the Ugaritic and Phoenician form. One attestation.
+THE Zb 6, a clay vessel from Thera, its one word: A-TA-NA ʾAtanat 'She-who-gives', the etymon of Athena (see A-TA-NA-TE), + -ya 'my', the 1cs suffix of PU₂-RE-JA burē(t)yā 'my Creatress'. The stem stands at two sites: A-TA-NA-TE (ZA 10a; ZA 9 A-TA-NA-\[TE\], GORILA III 166–167) and A-TA-NA-JE (Thera). Because Semitic bound forms keep -t- before possessive suffixes (Streck 2000, §3.71, 304–306), -JE attaches to the lexicalized -t-less theonymic base ʾAtanā (as Linear B a-ta-na-po-ti-ni-ja) or marks the feminine/hypocoristic \*-ay suffix (Tropper 2000, §52.43, 283). At Knossos Athena heads KN V 52.1 among the gods, a-ta-na-po-ti-ni-ja beside Enyalios, Paiawon and Poseidon. At Ugarit the god is the one who gives, Milki-Yatanu 'Milku has given' (mlkytn, son of a priest of Baal; Kinlaw 1967, 81), and the verb stands alone as a name, Yatanu (ytn); Alalakh has nādin 'giver' as a name. √y-t-n is the Ugaritic and Phoenician form. One attestation.
 
 ### Cognates
 
@@ -54,7 +54,7 @@ THE Zb 6, a clay vessel from Thera, its one word: A-TA-NA ʾAtanat 'She-who-give
 
 ### Source
 
-di Mino; DMic I; Kinlaw 1967; GlOS 2
+di Mino; DMic I; Kinlaw 1967; GlOS 2; Streck 2000; Tropper 2000
 
 ## Attestations
 

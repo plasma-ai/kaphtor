@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "complete"
 words: ["DI", "TI-DU"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # HTZb162
@@ -62,7 +62,7 @@ Unicode (Linear A block):
 
 Context: HT Zb series—vessel labels. A clay vessel from Casa VAP (La Rosa and Pugliese Carratelli 1987).
 
-The edition reads the numeral 3, and the drawing has three unit strokes, two beside DI and one lower down. The label names what the jar held.
+The edition reads the numeral 3, and the drawing has three unit strokes, two beside DI and one lower down. The label records what the jar held.
 
 ### Source
 

@@ -4,7 +4,7 @@ title: "Test K: Corazza–Ferrara Fractions & Blind Accounting Discovery"
 desc: "Applies Corazza, Ferrara, Montecchi, Tamburini & Valério (2021) A700 fraction values to raw Unicode glyphs to emit a 3D/RTI conflict ledger, blindly discover KU-RO at rank #1, and score only the accounting triad under Linear B Greek calibration."
 tags: [linear-a, kernel-k, metrology, fractions, corazza-2021]
 created: 2026-11-24T00:00:00Z
-updated: 2026-11-24T00:00:00Z
+updated: 2026-12-12T03:36:00Z
 ---
 
 # Test K: Corazza–Ferrara Fractions & Blind Accounting Discovery
@@ -18,7 +18,8 @@ updated: 2026-11-24T00:00:00Z
 - **Script:** `models/language-id-kernel/fractions_k.py`
 - **Unit Test:** `models/language-id-kernel/tests/test_fractions_k.py`
 - **Run Ledger:** `runs/kernels-kl-2026-11-24.json` (`kernel_k`)
-- **Primary Reference:** Corazza, M., S. Ferrara, B. Montecchi, F. Tamburini, & M. Valério (2021), "The mathematical values of fraction signs in the Linear A script: A computational, statistical and typological approach", *Journal of Archaeological Science* 125: 105214 (`10.1016/j.jas.2020.105214`).
+- **Primary Reference:** Corazza, M., S. Ferrara, B. Montecchi, F. Tamburini, & M. Valério (2021), "The mathematical values of fraction signs in the Linear A script: A computational, statistical and typological approach", *Journal of Archaeological Science* 125: 105214 (`10.1016/j.jas.2020.105214`); full constraint-programming specification (`3,794,740` valid assignments ranked by four objective metrics) in Corazza (2024, Ch. 5).
+- **Comparative Epigraphic & 3D Autopsy Context:** Negri (2023, pp. 209–220) documents the unresolved `HT 9a` vs. `PE 1` `J`/`E` fraction tension, the `MA Wc <5>b CER1'E' 4` ration-unit bridge toward Linear B concrete metrograms, and CH↔LA boundary texts (`#068`, `#122`); Ravanelli, Lastilla & Ferrara (2022), Ravanelli et al. (2025), and Jasink, Faralli & Kruklidis (2017) define the focus-stacked macro-photogrammetry, Radiance Scaling, and INSCRIBE/MUSINT II 3D workflows directly applicable to the 5-item epigraphic conflict ledger below.
 - **Channel Classification:** **Independent accounting-only channel** bridging language-free Aegean metrology to [[models/language-id-kernel/kernels/j-auto-anchors|Test J]]'s zero-curation open dictionaries.
 - **Commands:**
   ```bash
@@ -64,24 +65,24 @@ Test K separates language-free epigraphic arithmetic from probabilistic language
 | --- | ---: | ---: | ---: | --- |
 | **Greek (LSJ)** | **`-7.801`** | **`+2.48`** | **`0.01440`** | **PASS (#1, `ΔLL = +0.280`)** |
 | Sumerian (ePSD2) | `-8.081` | `+1.23` | `0.10778` | Rejected |
-| Semitic (Akk+Heb) | `-10.233` | `+0.14` | `0.40132` | Rejected |
+| Semitic (Akk+Heb) | `-9.873` | `+0.10` | `0.42811` | Rejected |
 
 ### Linear A Deduplicated Accounting Pair (`KU-RO`, `KI-RO`—matching Linear B's 2-word pair)
 
 | Language | `LL` | `Z_perm` | `p_perm` | Outcome |
 | --- | ---: | ---: | ---: | --- |
-| **Semitic (Akk+Heb)** | **`-6.807`** | **`+3.15`** | **`0.01480`** | **PASS (#1, `ΔLL = +1.190` vs Greek, `+1.892` vs Sumerian)** |
+| **Semitic (Akk+Heb)** | **`-6.782`** | **`+3.44`** | **`0.00720`** | **PASS (#1, `ΔLL = +1.214` vs Greek, `+1.916` vs Sumerian)** |
 | Greek (LSJ) | `-7.996` | `+1.75` | `0.05439` | Rejected |
-| Sumerian (ePSD2) | `-8.698` | `+2.29` | `0.03079` | #3 (`ΔLL = -1.892`) |
+| Sumerian (ePSD2) | `-8.698` | `+2.29` | `0.03079` | #3 (`ΔLL = -1.916`) |
 
 ### Linear A Full Accounting Triad (`KU-RO`, `PO-TO-KU-RO`, `KI-RO`)
 
 | Language | `LL` | `Z_perm` | `p_perm` | Outcome |
 | --- | ---: | ---: | ---: | --- |
-| **Semitic (Akk+Heb)** | **`-11.239`** | **`+2.86`** | **`0.01280`** | **#1 (`ΔLL = +0.551` vs Greek, `+1.603` vs Sumerian)** |
+| **Semitic (Akk+Heb)** | **`-11.099`** | **`+3.22`** | **`0.00500`** | **#1 (`ΔLL = +0.691` vs Greek, `+1.743` vs Sumerian)** |
 | Greek (LSJ) | `-11.790` | `+2.80` | `0.00840` | #2 *(shared `K–R` double-counted via `PO-TO-KU-RO`)* |
 | Sumerian (ePSD2) | `-12.842` | `+2.75` | `0.01660` | #3 *(shared `K–R` double-counted via `PO-TO-KU-RO`)* |
 
 ## 6. What It Proves & Honest Limits
 
-Even when every cult inscription, vessel name, grain word, and commodity ligature is stripped from the test—retaining only accounting words whose mathematical role follows directly from Corazza et al.'s language-independent fraction equations—Linear B calibrates cleanly as **Greek** (`p = 0.01440`, Semitic rejected at `p = 0.40132`) while Linear A's deduplicated accounting pair (`KU-RO`, `KI-RO`, removing the double-counting of `KU-RO` inside `PO-TO-KU-RO`) ranks **Semitic #1** at **`Z = +3.15, p = 0.01480, ΔLL = +1.190`** (~3.29:1 BF) and **rejects LSJ Greek (`p = 0.05439`)**. Including `PO-TO-KU-RO` keeps Semitic #1 (`LL = -11.239, Z = +2.86, p = 0.01280, ΔLL = +0.551`) while inflating Greek (`p = 0.00840`) and Sumerian (`p = 0.01660`) through repeated `K–R`. Because Stage K2 tests only 2–3 accounting words (2 concepts), it serves as a targeted metrology-to-accounting bridge alongside [[models/language-id-kernel/kernels/d-anchors|Test D]], [[models/language-id-kernel/kernels/i-morphology|Test I]], and [[models/language-id-kernel/kernels/j-auto-anchors|Test J]].
+Even when every cult inscription, vessel name, grain word, and commodity ligature is stripped from the test—retaining only accounting words whose mathematical role follows directly from Corazza et al.'s language-independent fraction equations—Linear B calibrates cleanly as **Greek** (`p = 0.01440`, Semitic rejected at `p = 0.42811`) while Linear A's deduplicated accounting pair (`KU-RO`, `KI-RO`, removing the double-counting of `KU-RO` inside `PO-TO-KU-RO`) ranks **Semitic #1** at **`Z = +3.44, p = 0.00720, ΔLL = +1.214`** (~3.37:1 BF) and **rejects LSJ Greek (`p = 0.05439`)**. Including `PO-TO-KU-RO` keeps Semitic #1 (`LL = -11.099, Z = +3.22, p = 0.00500, ΔLL = +0.691`) while inflating Greek (`p = 0.00840`) and Sumerian (`p = 0.01660`) through repeated `K–R`. Because Stage K2 tests only 2–3 accounting words (2 concepts), it serves as a targeted metrology-to-accounting bridge alongside [[models/language-id-kernel/kernels/d-anchors|Test D]], [[models/language-id-kernel/kernels/i-morphology|Test I]], and [[models/language-id-kernel/kernels/j-auto-anchors|Test J]].

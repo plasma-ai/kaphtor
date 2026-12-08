@@ -6,7 +6,7 @@ tags: ["names", "root", "semitic"]
 kind: "name_root"
 id: "semitic:Kuṯinu"
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-11T18:10:16Z
 ---
 
 # Kuṯinu
@@ -26,6 +26,6 @@ updated: 2026-11-11T23:39:03Z
 
 | Name | Reading | Meaning | Documents |
 |---|---|---|---|
-| [[wiki/names/semitic/names/KU_ZU_NI\|KU-ZU-NI]] | Kuṯinu | personal name, as Ugaritic Kušinu (kṯn) | 2 |
+| [[wiki/names/semitic/names/KU_ZU_NI\|KU-ZU-NI]] | Kuṯinu | personal name, as Ugaritic kṯn | 2 |
 
 <!-- END kaphtor:record -->

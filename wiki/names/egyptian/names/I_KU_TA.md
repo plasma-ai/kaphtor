@@ -8,7 +8,7 @@ form: "I-KU-TA"
 reading: "Ḥikuptaḥ"
 attestations: ["HT35"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # I-KU-TA
@@ -38,7 +38,7 @@ HT 35 .1 I-KU-TA at the end of the line after TI-TI-KU · \*326 ·, its entry CY
 
 ## As a name
 
-HT 35 .1 I-KU-TA CYP 1 (GORILA I 67). ḥi-ku(p)-ta(ḥ), with the coda p and final ḥ unwritten; the Byblos letter EA 139:8 also writes hi-ku-ta-ah (Belmonte, RGTC 12/2, 105). Ugaritic Ḥkpt, the seat of Kothar, Egyptian ḥwt-kꜣ-ptḥ (DULAT 353); Linear B i-ku-to (MY Oi 705.1). One witness. Rival: 'the Memphite'.
+HT 35 .1 I-KU-TA CYP 1 (GORILA I 67). ḥi-ku(p)-ta(ḥ), with the coda p and final ḥ unwritten; the Byblos letter EA 139:8 also has hi-ku-ta-ah (Belmonte, RGTC 12/2, 105). Ugaritic Ḥkpt, the seat of Kothar, Egyptian ḥwt-kꜣ-ptḥ (DULAT 353); Linear B i-ku-to (MY Oi 705.1). One witness. Rival: 'the Memphite'.
 
 ## Cognates
 

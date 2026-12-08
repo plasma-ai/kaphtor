@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "3532"
 created: 2026-10-25T06:28:07Z
-updated: 2026-10-25T06:28:07Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *wšṭ: 'middle, midst'
@@ -42,6 +42,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-Arb. s and Sab. s1 answer \*š.
+Arb. s and Sab. s1 correspond to \*š.
 
 <!-- END kaphtor:record -->

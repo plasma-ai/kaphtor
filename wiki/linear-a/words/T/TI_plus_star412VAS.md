@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "tiʾin"
 created: 2026-11-12T00:26:03Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # TI+*412VAS
@@ -43,7 +43,7 @@ updated: 2026-12-08T00:04:16Z
 
 On MA 10b .2 TI+\*412VAS 2 follows \*404+A 2, and the line breaks after it (GORILA V 52–53). In GORILA V 314 the group is '37' 412VAS, A 524: a small TI at the lower left of a one-handled ewer.
 
-TI is the sign of tiʾin 'figs' (see TI), Akkadian tittu, written GIŠ.PÈŠ (CAD T 435), and names what the ewer holds, as HONEY joined to AMPHORA on KN Gg 706 is one of the Linear B "ideograms indicating material or contents" added "in a manner equivalent to adjuncts or monograms" (Ventris and Chadwick 1956, 53). Among the Linear B vessels, \*205VAS, a-te-we, is "a straight-sided ewer or 'cream-jug'" (327), and Schoep (2002, 127) counts A 412VAS, the ewer, among the vase logograms she matches with excavated shapes.
+TI is the sign of tiʾin 'figs' (see TI), Akkadian tittu, written GIŠ.PÈŠ (CAD T 435), and denotes what the ewer holds, as HONEY joined to AMPHORA on KN Gg 706 is one of the Linear B "ideograms indicating material or contents" added "in a manner equivalent to adjuncts or monograms" (Ventris and Chadwick 1956, 53). Among the Linear B vessels, \*205VAS, a-te-we, is "a straight-sided ewer or 'cream-jug'" (327), and Schoep (2002, 127) counts A 412VAS, the ewer, among the vase logograms she matches with excavated shapes.
 
 Salgarella (2020, 65, 111) classes A 524 as an analytic juxtaposition of signs of different size and finds in TI's two composites "no pattern detectable". She takes it as a configuration "because on this tablet all the other vessel signs contain an extra sign inside the body", and allows that TI stands outside "because the vessel shape did not allow for it to be incorporated into the body" (65 n. 52).
 

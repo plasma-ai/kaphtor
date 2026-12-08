@@ -11,7 +11,7 @@ period: "MMIIIA"
 translation: "incomplete"
 words: ["A-DI", "DA-KI-TI", "NI-JA-NU", "PA-KU", "QI-TI-RI"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # KNZc6
@@ -68,7 +68,7 @@ Unicode (Linear A block):
 
 ### Notes
 
-Ink-written clay cup (HM 2630), pair of KN Zc 7, from an upper MM III floor above the Basement of the Monolithic Pillars, Knossos, the crypt of a sanctuary (Evans, PoM I 587–588, 613–616). Three circular registers read as a spiral from the bottom. Register .1 QI-TI-RI heads the text, register .2 names the goddess it is brought to (A-DI DA-KI-TI, 'unto Daqqitu'; rival 'until fine', Hebrew qəṭōret … daqqâ, Lev 16:12) and the flask (PA-KU), as the paired cup KN Zc 7 names its bowl, its dove and Athirat. NI-JA-NU, between dividers, is niyāḥ-nu 'our soothing (offering)'. Register .3, one group with a sign lost, is unread. Word division follows Evans (PoM I 615 n. 1), who reports dividing marks before A, DA and NI; GORILA IV 121 prints only the last. Younger reads A-DI-DA-KI-TI-PA-KU as a muddled A-DI-KI-TE. Marinatos set the two cups beside the inverted bowls of Nippur, inked with Aramaic incantations against evil spirits (Marinatos 1951, 41); Franceschetti adds the spiral script those bowls share and the Keftiu spells of the London Medical Papyrus (Franceschetti 1990, 40–41).
+Ink-written clay cup (HM 2630), pair of KN Zc 7, from an upper MM III floor above the Basement of the Monolithic Pillars, Knossos, the crypt of a sanctuary (Evans, PoM I 587–588, 613–616). Three circular registers read as a spiral from the bottom. Register .1 QI-TI-RI heads the text, register .2 has the goddess it is brought to (A-DI DA-KI-TI, 'unto Daqqitu'; rival 'until fine', Hebrew qəṭōret … daqqâ, Lev 16:12) and the flask (PA-KU), as the paired cup KN Zc 7 lists its bowl, its dove and Athirat. NI-JA-NU, between dividers, is niyāḥ-nu 'our soothing (offering)'. Register .3, one group with a sign lost, is unread. Word division follows Evans (PoM I 615 n. 1), who reports dividing marks before A, DA and NI; GORILA IV 121 prints only the last. Younger reads A-DI-DA-KI-TI-PA-KU as a muddled A-DI-KI-TE. Marinatos set the two cups beside the inverted bowls of Nippur, inked with Aramaic incantations against evil spirits (Marinatos 1951, 41); Franceschetti adds the spiral script those bowls share and the Keftiu spells of the London Medical Papyrus (Franceschetti 1990, 40–41).
 
 ### Source
 
@@ -87,6 +87,6 @@ Ink-written clay cup (HM 2630), pair of KN Zc 7, from an upper MM III floor abov
 
 ## Corpus note
 
-Ink-written inscription inside a tall clay cup (HM 2630), pair of KN Zc 7, in three circular registers read as a spiral from the bottom. Word division: \*34-TI-RI is its own register (GORILA IV 121), and Evans (PoM I 615 n. 1) reports dividing marks before signs 4, 6 and 11 (A, DA, NI); GORILA prints only the last. GORILA IV 121: line 2 · NI-JA-NU ·, NI dotted in the running transcription only; line 3 JU-KU-NA-PA-KU-NU-U-\[·\]-I-ZU, U dotted and one sign lost (SigLA and Younger agree). Petrakis and Salgarella (2026, 28) date the pair of cups MM IIIA.
+Ink-written inscription inside a tall clay cup (HM 2630), pair of KN Zc 7, in three circular registers read as a spiral from the bottom. Word division: \*34-TI-RI is its own register (GORILA IV 121), and Evans (PoM I 615 n. 1) reports dividing marks before signs 4, 6 and 11 (A, DA, NI); GORILA prints only the last. GORILA IV 121: line 2 · NI-JA-NU ·, NI dotted in the running transcription only; line 3 JU-KU-NA-PA-KU-NU-U-\[·\]-I-ZU, U dotted and one sign lost (so also SigLA and Younger). Petrakis and Salgarella (2026, 28) date the pair of cups MM IIIA.
 
 <!-- END kaphtor:record -->

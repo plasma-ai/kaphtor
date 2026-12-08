@@ -8,7 +8,7 @@ form: "RU-JA"
 reading: "Ruya"
 attestations: ["KNWc26"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # RU-JA
@@ -40,7 +40,7 @@ KN Wc 26, a roundel: RU-JA on face a and NI-PI nīb 'fruit' on face b, one disc 
 
 ## As a name
 
-KN Wc 26, a roundel, RU-JA on face a and NI-PI nīb 'fruit' on face b (GORILA II 85): Ruya, the Ugaritic PN rwy (DULAT 738), the name that opens RU-JA-TA-DI Ruya-dādī. See the lexicon entry RU-JA-TA-DI.
+KN Wc 26, a roundel, RU-JA on face a and NI-PI nīb 'fruit' on face b (GORILA II 85): Ruya, the Ugaritic PN rwy (DULAT 738), the name that opens RU-JA-TA-DI Ruya-dādī.
 
 ## Cognates
 

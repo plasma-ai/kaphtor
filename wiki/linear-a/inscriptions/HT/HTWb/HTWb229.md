@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "complete"
 words: ["*188", "CYP"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # HTWb229
@@ -60,7 +60,7 @@ Unicode (Linear A block):
 
 ### Notes
 
-LM IB clay sealing from Haghia Triada (Halbherr) pairing the terebinth-product ideogram \*188 (buṭnu) with the cyperus ligature CYP+D. Both aromatic/botanical commodities recur together across the Haghia Triada and Khania sealing archives; the rival identification of CYP as barley remains open.
+LM IB clay sealing from Haghia Triada (Halbherr) bearing the terebinth-product ideogram \*188 (buṭnu) beside the cyperus ligature CYP+D. Both aromatic/botanical commodities recur together across the Haghia Triada and Khania sealing archives; the rival identification of CYP as barley remains open.
 
 ### Source
 

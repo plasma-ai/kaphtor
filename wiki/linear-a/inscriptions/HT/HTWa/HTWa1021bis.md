@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "complete"
 words: ["*304", "*304+PA", "CYP"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # HTWa1021bis
@@ -61,7 +61,7 @@ Unicode (Linear A block):
 
 ### Notes
 
-LM IB hanging nodule from Portico 11 and Room 13 pairing the fat-register ligature \*304+PA (A 629) with the cyperus ligature CYP+D and the numeral 3. The same pair CYP+D and \*304+PA appears on face b of Haghia Triada roundel HTWc3017; cf. companion nodule HTWa1021 (\*188-DU ¾, levy).
+LM IB hanging nodule from Portico 11 and Room 13 bearing the fat-register ligature \*304+PA (A 629) beside the cyperus ligature CYP+D and the numeral 3. The same pair CYP+D and \*304+PA appears on face b of Haghia Triada roundel HTWc3017; cf. companion nodule HTWa1021 (\*188-DU ¾, levy).
 
 ### Source
 

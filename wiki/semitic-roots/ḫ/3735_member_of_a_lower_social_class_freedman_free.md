@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "3735"
 created: 2026-10-28T02:25:00Z
-updated: 2026-10-28T02:25:00Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *ḫpṯ: 'member of a lower social class; freedman, free'
@@ -40,6 +40,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-DULAT 396 sets Akkadian ḫupšu, Emar ḫuptu 'free men, countrymen', Hebrew ḥopšî 'set free' and Phoenician ḥpš 'freedman' (DNWSI 397 apud DULAT 396) beside the Ugaritic. CAD Ḫ 241 gives the word from OA and OB on, with the Hurrian plural ḫupšena at Alalakh. HALOT 341 calls the Akkadian 'a person halfway between a serf and a freeman, often soldiers', and HALOT 342 sets Hebrew bêt haḥopšît (2K 15:5) beside Ugaritic bt ḫpṯt. Not K0742 \*ḥVr- 'free'.
+DULAT 396 sets Akkadian ḫupšu, Emar ḫuptu 'free men, countrymen', Hebrew ḥopšî 'set free' and Phoenician ḥpš 'freedman' (DNWSI 397 apud DULAT 396) beside the Ugaritic. CAD Ḫ 241 gives the word from OA and OB on, with the Hurrian plural ḫupšena at Alalakh. HALOT 341 gives the Akkadian as 'a person halfway between a serf and a freeman, often soldiers', and HALOT 342 sets Hebrew bêt haḥopšît (2K 15:5) beside Ugaritic bt ḫpṯt. Not K0742 \*ḥVr- 'free'.
 
 <!-- END kaphtor:record -->

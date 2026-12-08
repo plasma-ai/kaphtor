@@ -15,7 +15,7 @@
         "p",
         "b"
       ],
-      "note": "Labial voicing neutralized. PA can represent /pa/ or /ba/. Egyptian writes the p of Phaistos, PA-I-TO, with b, Greek with φ (Davis 2026b, 105–6, Table 3.8)."
+      "note": "Labial voicing neutralized. PA can represent /pa/ or /ba/. In Egyptian the p of Phaistos, PA-I-TO, is written with b, in Greek with φ (Davis 2026b, 105–6, Table 3.8)."
     },
     "T": {
       "phonemes": [
@@ -44,7 +44,7 @@
   "linear_b_notes": {
     "authority": "Ventris 1952 grid, confirmed by Linear B decipherment",
     "ab_to_b_rule": "Standard syllabic signs share AB numbers: AB XX in Linear A = B XX in Linear B, with the same phonetic value or one close to it. Salgarella (2020, 32–34, after Steele and Meissner 2017) gives the grounds, to be used 'with due caution': Linear B's derivation from Linear A in 'a closely controlled context of script adaptation', sign sequences the two share, Linear A logograms kept and read by acrophony, and signs stable across the scripts of Crete and Cyprus, eleven of them alike in shape and value in Linear B and the Cypriot Syllabary: a, i, da (Cypriot ta), na, pa, po, ro (Cypriot lo), sa, se, ti, to. Homomorphy, she writes, 'is likely to imply homophony, at least in some instances and with an approximation' (2020, 32).",
-    "novel_signs": "Signs with linear_b: null are Linear A innovations with no Linear B counterpart—they fill phonemic gaps needed by the substrate language(s)"
+    "novel_signs": "Signs with linear_b: null are Linear A innovations with no Linear B counterpart—they fill phonemic gaps for the substrate language(s)"
   },
   "resolution_summary": {
     "_note": "The resolved sign count. phonemic, logograms and fractions list resolved values only: support independent of a Semitic match (a Linear B value, balancing arithmetic, or a spelling variant of the same word). proposed lists the other values of CANDIDATE or above, with their evidence where it is given; the tier is in the sign's own record. Speculative values sit in their records only.",
@@ -75,11 +75,11 @@
         },
         {
           "entry": "*21F=HA",
-          "evidence": "As a class (h ḥ ḫ), 7/11 word types, and no rival class above 8/11, so root shape does not decide. In context H gives *21F-*118 ḥiṭṭa 'wheat' (KH 88, ZA 5a), *21F-TU-NE hatune 'son-in-law' (HT 7b, HT 87, HT 117b) and TU-*21F-RI-NA ṭuhārīna. HT Scribe 11 writes *21F-TU-NE (HT 7b, a roster of men) and QE-TU-NE (HT 12, among goods), keeping *21F apart from Q."
+          "evidence": "As a class (h ḥ ḫ), 7/11 word types, and no rival class above 8/11, so root shape is not decisive. In context H gives *21F-*118 ḥiṭṭa 'wheat' (KH 88, ZA 5a), *21F-TU-NE hatune 'son-in-law' (HT 7b, HT 87, HT 117b) and TU-*21F-RI-NA ṭuhārīna. HT Scribe 11 writes *21F-TU-NE (HT 7b, a roster of men) and QE-TU-NE (HT 12, among goods), keeping *21F apart from Q."
         },
         {
           "entry": "*314=ḤA",
-          "evidence": "ḤA reads all four words: *314-TA-MA ḥatam 'seal' (PH Wc 38), KA-*314-SI kaḥsi 'chair' (PH Wc 37; Egyptian group writing ka-ḥ-si), RA-*314-RA Raḥal 'Ewe' (HT Wc 3006) and DU-*314-RE ḏū har 'the One of the mountain' (KO Za 1). The rival, bu as a variant of PU₂ (DU-*314-RE in the slot of DU-PU₂-RE), leaves RA-*314-RA without a reading; *314 is three wavy strokes on KO Za 1 and at Phaistos, PU₂ three crossed prongs; the two signs share no document"
+          "evidence": "ḤA yields readings for all four words: *314-TA-MA ḥatam 'seal' (PH Wc 38), KA-*314-SI kaḥsi 'chair' (PH Wc 37; Egyptian group writing ka-ḥ-si), RA-*314-RA Raḥal 'Ewe' (HT Wc 3006) and DU-*314-RE ḏū har 'the One of the mountain' (KO Za 1). Under the rival, bu as a variant of PU₂ (DU-*314-RE in the slot of DU-PU₂-RE), RA-*314-RA has no reading; *314 is three wavy strokes on KO Za 1 and at Phaistos, PU₂ three crossed prongs; the two signs share no document"
         },
         {
           "entry": "*118=ṬA",
@@ -157,7 +157,7 @@
         },
         {
           "entry": "*406VAS=KĀS",
-          "evidence": "the rider KE needs an unattested *kēs; the attested forms are kâsu, ks, kōs"
+          "evidence": "this reading of the rider KE requires an unattested *kēs; the attested forms are kâsu, ks, kōs"
         },
         {
           "entry": "*401=RUQQÛ",
@@ -438,7 +438,7 @@
           "confidence": 0.4,
           "evidence": [
             "P-class neutralization",
-            "The Kom el-Hetan list writes the first consonant of Phaistos, Linear A PA-I-TO, with Egyptian b, bei-š-ta-ya (Davis 2026b, 80, 105, Table 3.8)"
+            "In the Kom el-Hetan list, the first consonant of Phaistos, Linear A PA-I-TO, is written with Egyptian b, bei-š-ta-ya (Davis 2026b, 80, 105, Table 3.8)"
           ]
         }
       ],
@@ -1230,7 +1230,7 @@
           "confidence": 0.5,
           "evidence": [
             "SA-SA digraph = single /sh/ in JA-SA-SA-RA-ME (Gordon)",
-            "The Kom el-Hetan list of Amenhotep III writes the Cretan names with Egyptian š, ʾa-m-ni-š Amnisos, bei-š-ta-ya Phaistos, ku-nu-š Knossos, and s only in Mycenaean Thebes (Davis 2026b, 80–81, 152)"
+            "The Kom el-Hetan list of Amenhotep III has Egyptian š in the Cretan names, ʾa-m-ni-š Amnisos, bei-š-ta-ya Phaistos, ku-nu-š Knossos, and s only in Mycenaean Thebes (Davis 2026b, 80–81, 152)"
           ]
         },
         {
@@ -2251,7 +2251,7 @@
       "confirmed_by": [
         "PU-RA₂ compared with Bōlu/Baʿal by Gordon (candidate lexical identification)",
         "Linear B inherits AB76 as ra₂, /rya, lya/ > /rra, lla/, alternating with plain ra; the /la/ of Heubeck and Leukart is at least equally /lla/ (Judson 2020, 72, 74, 75 n. 278)",
-        "SA-RA₂ (20 HT tablets) writes šarra 'queen' with RA₂ for the geminate; SA-RA (SAMWa1) leaves it unwritten",
+        "In SA-RA₂ (20 HT tablets), RA₂ writes the geminate of šarra 'queen'; in SA-RA (SAMWa1), it is unwritten",
         "PU-RA₂ (HT 28b, 116a) ~ PU-RA (KN 54): RA₂ alternates with RA, as Linear B ra₂ with ra"
       ],
       "note": "A marked liquid: /la/ and the geminates /lla/, /rra/, which RA also writes, unmarked. Rival: a palatalized liquid /lʲ, rʲ/, very tentatively, Linear B ra₂ a borrowed redundancy beside ri-ja (Davis 2026b, 153, 157, Hypothesis 18).",
@@ -2329,7 +2329,7 @@
         "*312-TE-TE = bittīt 'of the cloth lengths' (HT26a), over MI-KI-SE-NA 'coverings'",
         "PI-SA beside *312 on HT123+124b: the sign is no variant of PI"
       ],
-      "note": "CANDIDATE (0.40). BI, the voiced partner of PI as PA₃ is of PA. The sign alone and inside the cloth sign is bitt, the cut length of cloth, written by its first sign; a length takes the 1¾ of HT 123+124b. In words it reads *312-TA and *312-TA₂ as bīta 'the house', an institution drawing grain, and *312-TE-TE as bittīt 'of the cloth lengths'; On HT 49a, in a list of names, the lone sign is bitt 'the daughter'; Ugaritic writes house, daughter and cloth length alike as bt. Weak point: the value rests on these readings alone, with no support from another script; the lexicon writes bīt with PI in PI-TA-KA-SE, and *333 is also proposed as BI.\n\nRival: ZO. The cloth ligature compares with Linear B TELA+ZO, the sign is closest to Linear B zo, and at Khania it stands where ZO does, as one unit in a list with cyperus at ¼ (KH 8, KH 57). On THE Zg 5, ZO 9 is taken for an abbreviated textile name (Michailidou 1992–1993; Boulotis 1998; Burke 2010, 49, apud Nosch and Weilhartner 2026, 131). GORILA keeps A 312 apart from AB 20, and the drawings differ: KH 57's ZO has two open arms meeting at an apex and no foot, *312 a closed head and a footed stem; Melena takes KH 57's sign for a form of A 304. AB 20 stands twice in the corpus (KH 57, THE Zg 5), *312 nine times at four sites. ]MU-*312[ (HT 78) is broken.",
+      "note": "CANDIDATE (0.40). BI, the voiced partner of PI as PA₃ is of PA. The sign alone and inside the cloth sign is bitt, the cut length of cloth, written by its first sign; a length takes the 1¾ of HT 123+124b. With BI, *312-TA and *312-TA₂ yield bīta 'the house', an institution allotted grain, and *312-TE-TE yields bittīt 'of the cloth lengths'; on HT 49a, in a list of names, the lone sign is bitt 'the daughter'; in Ugaritic, house, daughter and cloth length are all written bt. Weak point: the value rests on these readings alone, with no support from another script; in the lexicon, bīt is written with PI in PI-TA-KA-SE, and *333 is also proposed as BI.\n\nRival: ZO. The cloth ligature compares with Linear B TELA+ZO, the sign is closest to Linear B zo, and at Khania it stands where ZO does, as one unit in a list with cyperus at ¼ (KH 8, KH 57). On THE Zg 5, ZO 9 is taken for an abbreviated textile name (Michailidou 1992–1993; Boulotis 1998; Burke 2010, 49, apud Nosch and Weilhartner 2026, 131). In GORILA, A 312 is kept apart from AB 20, and the drawings differ: KH 57's ZO has two open arms meeting at an apex and no foot, *312 a closed head and a footed stem; Melena takes KH 57's sign for a form of A 304. AB 20 stands twice in the corpus (KH 57, THE Zg 5), *312 nine times at four sites. ]MU-*312[ (HT 78) is broken.",
       "linear_b": null,
       "sign_number": "A312"
     },
@@ -2346,7 +2346,7 @@
           "vowel": "a",
           "confidence": 0.5,
           "evidence": [
-            "The sign does not tell ḥ from ḫ or h: Raḥal answers Akkadian laḫru, DU-*314-RE writes har; ARKH3b […]-PI-*314(?) is broken at its start and does not independently attest Luwian piḫa-"
+            "The sign writes ḥ, ḫ and h alike: Raḥal corresponds to Akkadian laḫru, and DU-*314-RE writes har; ARKH3b […]-PI-*314(?) is broken at its start and does not independently attest Luwian piḫa-"
           ]
         },
         {
@@ -2354,7 +2354,7 @@
           "vowel": "u",
           "confidence": 0.3,
           "evidence": [
-            "Rival: a variant of PU₂ (BU), DU-*314-RE (KOZa1) = DU-PU₂-RE dubur 'sanctuary' (PKZa15, HTZb160); it leaves RA-*314-RA unread, and the sign's shape is not PU₂'s",
+            "Rival: a variant of PU₂ (BU), DU-*314-RE (KOZa1) = DU-PU₂-RE dubur 'sanctuary' (PKZa15, HTZb160); under it RA-*314-RA remains unread, and the sign's shape is not PU₂'s",
             "Facchetti (1999, 132), Owens (1999), Valério, Davis (2013, 44 n. 46), Thomas (2020, 8); Younger transcribes *314 as PU₃; Soldani 2013 (46 n. 3): A314 'sostituisce forse A29' in du-bu-re"
           ]
         }
@@ -2366,7 +2366,7 @@
         "KA-*314-SI = kaḥsi 'chair, throne' on roundel PHWc37 (Ug. kḥṯ; Egyptian group writing ka-ḥ-si)",
         "RA-*314-RA = Raḥal 'Ewe', a personal name (HTWc3006)"
       ],
-      "note": "The guttural fricative with a: ḥ in ḥatam, kaḥsi and Raḥal, h in har; like *21F it does not tell h, ḥ and ḫ apart. Three wavy strokes on KO Za 1 and at Phaistos. ARKH3b […]-PI-*314(?) is broken before PI and PI overlies an erasure, so it supplies no support for Luwian piḫa-. Davis's inventory leaves room for such a sign: beyond its eighteen consonants, at least some untransliterated syllabograms 'probably represent one or more additional Minoan fricatives, most likely /x/ and/or /h/' (2026b, 170, Hypothesis 21). || Rival value bu, a PU₂ variant (Facchetti 1999, 132; Davis 2013, 44 n. 46; Davis 2026b, 213 n. 712; Younger PU₃): DU-*314-RE takes the slot of DU-PU₂-RE. Against it: RA-*314-RA has no reading under bu, PU₂ is three crossed prongs, and the two signs share no document.",
+      "note": "The guttural fricative with a: ḥ in ḥatam, kaḥsi and Raḥal, h in har; like *21F it writes h, ḥ and ḫ alike. Three wavy strokes on KO Za 1 and at Phaistos. ARKH3b […]-PI-*314(?) is broken before PI and PI overlies an erasure, so it supplies no support for Luwian piḫa-. Davis's inventory has room for such a sign: beyond its eighteen consonants, at least some untransliterated syllabograms 'probably represent one or more additional Minoan fricatives, most likely /x/ and/or /h/' (2026b, 170, Hypothesis 21). || Rival value bu, a PU₂ variant (Facchetti 1999, 132; Davis 2013, 44 n. 46; Davis 2026b, 213 n. 712; Younger PU₃): DU-*314-RE takes the slot of DU-PU₂-RE. Against it: RA-*314-RA has no reading under bu, PU₂ is three crossed prongs, and the two signs share no document.",
       "linear_b": null,
       "sign_number": "A314"
     },
@@ -2480,7 +2480,7 @@
         "SU-JU-TA = šalāṭa \"to rule\" (√š-l-ṭ)—unique to /l/",
         "Co-occurrence proof: JU ≠ RA (JU-RA in same word, HT80); JU ≠ RU (PI-RU-E-JU, PH2)"
       ],
-      "note": "Second /l/-sign alongside RA₂ (AB76). Possibly vowel-distinguished: RA₂ = /la/, JU = /lu/. Both fill the L/R distinction gap needed by Semitic substrate. || Position rule: (a) standalone JU + numeral/fraction in a list (ARKH4a, HT68, HT97a, HT108, ZA11a) = commodity ABBREVIATION, gloss 'flour (commodity)' CANDIDATE—a GORILA positional gloss, not acrophonic (no Semitic flour word is /l/-initial); Schoep counts AB 65 FAR among the Linear A logograms with a possible Linear B homomorph (Schoep 2002, 131–35, apud Salgarella 2020, 220 n. 119); mark '[commodity?]' where ambiguous. (b) standalone JU without quantity, separator-delimited votive context (KNZb4 'JU 𐄁 JA-SI 𐄁 SI') = syllabic /lu/—dedicatory preposition l(u) 'to/for' or asseverative lū, CANDIDATE. (c) word-internal JU = /lu/ or /yu/ (below). *ḳamḥ- 'flour' for KE-JU-MI stays rejected (unaccounted l). || JU writes a palatal liquid, /ʎu/ ~ /lʸu/: lu in Semitic roots (DA-JU-TE, SU-JU-TA), yu where the word needs the glide (KNZc6 JU-KU-NA yukūna, √k-w-n, DULAT 442; the endings -iyyu, -y, KU-RE-JU beside KU-RE; A-RA-JU ʾArāyu = ᵘʳᵘA-ra-yu, RGTC 12/2, 30). It is the u-member of RA₂'s series: Linear B *76 ra₂ = /rya, lya/ and ro₂ = /ryo, lyo/, 'liquid yodized resonants', *76 'already attested in Linear A' (Melena 2014, 63); Linear A had 'a series of post-palatalized and post-labialized consonants' (Palaima 2020, 8). Linear B took JU over as *65, which writes both ju and zu (Melena 2014, 16), and renders Linear A JU words with a glide: ku-ma-ju > ka-ma-jo, qa-ti-ju > qa-ti-ja (Davis 2026b, 104, 162–163).",
+      "note": "Second /l/-sign alongside RA₂ (AB76). Possibly vowel-distinguished: RA₂ = /la/, JU = /lu/. Both fill the L/R distinction gap for a Semitic substrate. || Position rule: (a) standalone JU + numeral/fraction in a list (ARKH4a, HT68, HT97a, HT108, ZA11a) = commodity ABBREVIATION, gloss 'flour (commodity)' CANDIDATE—a GORILA positional gloss, not acrophonic (no Semitic flour word is /l/-initial); Schoep counts AB 65 FAR among the Linear A logograms with a possible Linear B homomorph (Schoep 2002, 131–35, apud Salgarella 2020, 220 n. 119); mark '[commodity?]' where ambiguous. (b) standalone JU without quantity, separator-delimited votive context (KNZb4 'JU 𐄁 JA-SI 𐄁 SI') = syllabic /lu/—dedicatory preposition l(u) 'to/for' or asseverative lū, CANDIDATE. (c) word-internal JU = /lu/ or /yu/ (below). *ḳamḥ- 'flour' for KE-JU-MI stays rejected (unaccounted l). || JU writes a palatal liquid, /ʎu/ ~ /lʸu/: lu in Semitic roots (DA-JU-TE, SU-JU-TA), yu where the word has the glide (KNZc6 JU-KU-NA yukūna, √k-w-n, DULAT 442; the endings -iyyu, -y, KU-RE-JU beside KU-RE; A-RA-JU ʾArāyu = ᵘʳᵘA-ra-yu, RGTC 12/2, 30). It is the u-member of RA₂'s series: Linear B *76 ra₂ = /rya, lya/ and ro₂ = /ryo, lyo/, 'liquid yodized resonants', *76 'already attested in Linear A' (Melena 2014, 63); Linear A had 'a series of post-palatalized and post-labialized consonants' (Palaima 2020, 8). Mycenaean scribes took JU over as *65, which writes both ju and zu (Melena 2014, 16), and wrote Linear A JU words with a glide: ku-ma-ju > ka-ma-jo, qa-ti-ju > qa-ti-ja (Davis 2026b, 104, 162–163).",
       "linear_b": {
         "sign_number": "B 65",
         "value": "ju",
@@ -2596,7 +2596,6 @@
         "A-PA₃ = ʾab √ʾ-b 'father' (PH28a)",
         "A-PA₃-DI = ʿabadī √ʿ-b-d 'my servant' (PKZb?)",
         "PA₃-NI-NA = banīna √b-n-y 'our builder' (HT6b, HT93a)",
-        "KU-PA₃-PA₃ = Kubaba, Anatolian Mother Goddess (HT88)",
         "Linear B *56-ra-ku-ja 'blue-green' (KN Ld 587), beside pa-ra-ku-ja (KN Ld 575), spells with *56, the Linear A PA₃, the b of a Semitic loan, Heb. bāreqet, Akk. barraqtu < barāqu (Docs², 340; Melena 1987, 226, apud Davis 2026b, 126 n. 467)"
       ],
       "replaces": "Gordon 1966 treated PA₃ as PA allograph (Gupanu reading). PA₃=/ba/ fills a structural gap and produces 4+ independent Semitic roots.",
@@ -2733,7 +2732,7 @@
       "reading": "ṮU",
       "ipa": "θu",
       "confidence": 0.74,
-      "notes": "PROBABLE. /ṯu/ (voiceless interdental + /u/). The evidence is cross-script: (1) A-ZU-RA = ʾAṯirat on KNZc7 incantation bowl—primary anchor; (2) Linear B *79 is zu (Davis 2026b, 174 n. 641), with only 3–4 attestations—extreme rarity predicted if value is interdental; (3) Voiceless *ṯ merges with z in no Semitic language (> š, s, ś, t; Kogan 2011, 85–103); z for ṯ is sporadic (Ugar. zd 'breast', KTU 1.23:24, DULAT 983), while *ḏ > z is regular; (4) Complementary distribution confirmed: ZA-SI-ZU (ARKH4b) places ZA and ZU in same word; (5) MA-ZU = maṯu 'child/male' (PS #1702) on HT102—supportive match; (6) Cross-script parallel: Linear B ma-*79 (PY En 74+, PY Eo 276) = same sign sequence, same commodity (grain), same qty (3) as Linear A MA-ZU (HT102). The Pylos ma-*79 is a woman, te-o-jo do-e-ra 'servant of the god', and her name is 'Lady': Ugaritic mṯt 'damsel, young lady' (DULAT 598), the title of royal wives in epic, mṯt ḥry, wife of Kirta (KTU 1.14 III 39), and mṯt dnty, wife of Danʾil (KTU 1.17 V 16); (7) Linear B a-*79 (KN Ap 618+, MY Oe 123) may = PS *ʾanṯ-/ʾaṯt- 'female/woman'—women's personnel + wool contexts. Contexts scored blind run 3:1:17 TH/ZU/neutral; complementary distribution holds on 18 of 32 tablets; onomastic parallels run 4:3 TH/ZU. KU-ZU-NI = Ugaritic PN Kuṯinu/Kṯn (DULAT p.467; syllabic vocalization ku-ši-nu, PRU 3 195, UVST 231). ZU-DI-RA = /ṯudira/ (Ugaritic ṯdr 'waitress/girl', Hurro-Hittite loan from šiduri; contact layer). Phonetic range note: ZU covers [θ ~ s̪] zone (native NWS /ṯ/ and borrowed Hurrian /š/ both render as ṯ in Ugaritic orthography), not a point value. || ZU writes the interdental range, ṯ, ḏ and ṯ̣, before every vowel, as Old Babylonian PI writes wa, we, wi and wu (Huehnergard 2011, 69), and as the u-member of the Z-row zu as well, as SA writes s and š. ṯ reads A-ZU-RA, MA-ZU, ZU-DI-RA, ZU-RI-NI-MA, DU-ZU-WA, KU-ZU-NI and ZU-JU-PU₂; z reads RU-ZU-NA rāzin 'dignitary' (Heb. rōzēn, HALOT 1210; Ar. razuna, Lane 1079, PS *z); ZU-DU and ZU-DI read 'breast' under both (ṯd, zd: DULAT 886, 983). Linear B *79 stands in the z-row. Rival: wo₂ /wjo/?, Melena's value for Linear B *79 (Melena 1978, apud Salgarella 2023, 414, Table 20.3); Salgarella names /zu/ as one of the values 'not implausible' to look for among the undeciphered signs (2023, 413). Against: in the corpus substitution test ṯ reads 15 of 21 ZU words, n and m 16 of 21, and A-ZU-RA yields a root under every rival.",
+      "notes": "PROBABLE. /ṯu/ (voiceless interdental + /u/). The evidence is cross-script: (1) A-ZU-RA = ʾAṯirat on KNZc7 incantation bowl—primary anchor; (2) Linear B *79 is zu (Davis 2026b, 174 n. 641), with only 3–4 attestations—extreme rarity predicted if value is interdental; (3) Voiceless *ṯ merges with z in no Semitic language (> š, s, ś, t; Kogan 2011, 85–103); z for ṯ is sporadic (Ugar. zd 'breast', KTU 1.23:24, DULAT 983), while *ḏ > z is regular; (4) Complementary distribution confirmed: ZA-SI-ZU (ARKH4b) places ZA and ZU in same word; (5) MA-ZU = maṯu 'child/male' (PS #1702) on HT102—supportive match; (6) Cross-script parallel: Linear B ma-*79 (PY En 74+, PY Eo 276) = same sign sequence, same commodity (grain), same qty (3) as Linear A MA-ZU (HT102). The Pylos ma-*79 is a woman, te-o-jo do-e-ra 'servant of the god', and her name is 'Lady': Ugaritic mṯt 'damsel, young lady' (DULAT 598), the title of royal wives in epic, mṯt ḥry, wife of Kirta (KTU 1.14 III 39), and mṯt dnty, wife of Danʾil (KTU 1.17 V 16); (7) Linear B a-*79 (KN Ap 618+, MY Oe 123) may = PS *ʾanṯ-/ʾaṯt- 'female/woman'—women's personnel + wool contexts. Contexts scored blind run 3:1:17 TH/ZU/neutral; complementary distribution holds on 18 of 32 tablets; onomastic parallels run 4:3 TH/ZU. KU-ZU-NI = Ugaritic PN Kuṯinu, kṯn (DULAT 467; syllabic ku-ši-nu, PRU 3 195 (RS 15.09) B I 7; ki-ši-na, Huehnergard UVST 231 nn. 91 f.). ZU-DI-RA = /ṯudira/ (Ugaritic ṯdr 'waitress/girl', Hurro-Hittite loan from šiduri; contact layer). Phonetic range note: ZU covers [θ ~ s̪] zone (native NWS /ṯ/ and borrowed Hurrian /š/ both render as ṯ in Ugaritic orthography), not a point value. || ZU writes the interdental range, ṯ, ḏ and ṯ̣, before every vowel, as Old Babylonian PI writes wa, we, wi and wu (Huehnergard 2011, 69), and as the u-member of the Z-row zu as well, as SA writes s and š. ṯ reads A-ZU-RA, MA-ZU, ZU-DI-RA, ZU-RI-NI-MA, DU-ZU-WA, KU-ZU-NI and ZU-JU-PU₂; z reads RU-ZU-NA rāzin 'dignitary' (Heb. rōzēn, HALOT 1210; Ar. razuna, Lane 1079, PS *z); ZU-DU and ZU-DI read 'breast' under both (ṯd, zd: DULAT 886, 983). Linear B *79 stands in the z-row. Rival: wo₂ /wjo/?, Melena's value for Linear B *79 (Melena 1978, apud Salgarella 2023, 414, Table 20.3); Salgarella names /zu/ as one of the values 'not implausible' to look for among the undeciphered signs (2023, 413). Against: in the corpus substitution test ṯ reads 15 of 21 ZU words, n and m 16 of 21, and A-ZU-RA yields a root under every rival.",
       "alternate_value": {
         "reading": "ZU",
         "ipa": "zu",
@@ -2808,9 +2807,9 @@
       "ipa": "ʔaw",
       "confidence": 0.75,
       "sign_type": "diphthong",
-      "notes": "Diphthong sign /aw/, not a standard CV syllabogram, from the Linear B grid correspondence (B85 au). Dual function: syllabic /aw/ in AU-RE-TE = ʾawrēt 'luminous one' (√ʾ-w-r, KH6) and SE-WA-AU-DE (ZAZg35), and AU after the divider that follows A-TA-I-*301-WA-JA on IOZa3; the pig logogram SUS at HT38 and HT118, and with SI set above it on PH(?)31a.3 and b.4. AU-TA in KO(?)Zf2 is excluded as confirmation because that inscription has no word dividers. The /aw/ diphthong is productive in archaic NWS (*ʾawr 'light', *ʾawt 'sign', *ṯawr 'bull') and monophthongizes to /ō/ in later Canaanite. Cross-syllabary parallel: Linear B a₃ (B 43) = /ai/, a dedicated diphthong sign for word-initial /ai/ (Judson 2020, 47; Palaima 2020, 5 n. 8)—the daughter script retains a non-CV sign where Greek requires one, just as Linear A has AU=/aw/ where NWS requires one. Skeleton-search convention for AU-bearing words: run the tool default (AU → w) and check two variants—(b) ʾ-transparent (AU → ʾw, initial ʾ dropping word-initially), (c) monophthong (AU → vowel only, no consonant contribution); report which variant any claimed match rests on.",
+      "notes": "Diphthong sign /aw/, not a standard CV syllabogram, from the Linear B grid correspondence (B85 au). Dual function: syllabic /aw/ in AU-RE-TE = ʾawrēt 'luminous one' (√ʾ-w-r, KH6) and SE-WA-AU-DE (ZAZg35), and AU after the divider that follows A-TA-I-*301-WA-JA on IOZa3; the pig logogram SUS at HT38 and HT118, and with SI set above it on PH(?)31a.3 and b.4. AU-TA in KO(?)Zf2 is excluded as confirmation because that inscription has no word dividers. The /aw/ diphthong is productive in archaic NWS (*ʾawr 'light', *ʾawt 'sign', *ṯawr 'bull') and monophthongizes to /ō/ in later Canaanite. Cross-syllabary parallel: Linear B a₃ (B 43) = /ai/, a dedicated diphthong sign for word-initial /ai/ (Judson 2020, 47; Palaima 2020, 5 n. 8)—the daughter script retains a non-CV sign where Greek has a productive diphthong, just as Linear A has AU=/aw/ where NWS does. Skeleton-search convention for AU-bearing words: run the tool default (AU → w) and check two variants—(b) ʾ-transparent (AU → ʾw, initial ʾ dropping word-initially), (c) monophthong (AU → vowel only, no consonant contribution); report which variant any claimed match rests on.",
       "confirmed_by": [
-        "AU-RE-TE = ʾawrēt 'luminous' (√ʾ-w-r 'to shine') on KH6, the only syllabic AU on the administrative documents, the use Linear B keeps, while Haghia Triada writes AB 85 only as the logogram SUS (Salgarella 2020, 156, 164)",
+        "AU-RE-TE = ʾawrēt 'luminous' (√ʾ-w-r 'to shine') on KH6, the only syllabic AU on the administrative documents, the use Linear B preserves, while at Haghia Triada AB 85 appears only as the logogram SUS (Salgarella 2020, 156, 164)",
         "KO(?)Zf2 contains AU within an undivided sequence; AU-TA is not admitted as an independent confirming witness"
       ],
       "sign_number": "AB85",
@@ -2939,7 +2938,7 @@
       "confirmed_by": [
         "*47-KU-NA (ZA15a, heading of a wine issue) = sōkuna 'prefect, steward': Canaanite su₂-ki-na, glossed in EA 362 (ORACC aemw/amarna P270873); Phoenician Sakun, Σαγχουνιάθων, Bodsychun (Krahmalkov 2000, 343, 99); Ug. śkn 'prefect, governor; administrator' (DULAT 746); sākinu (CAD S 76); Heb. sōkēn (HALOT 755)"
       ],
-      "note": "SPECULATIVE. Ten tokens; two stand alone on MA 1 (a, b) without a numeral. *47-KU-NA, heading the ZA 15a wine issue, is sōkuna 'prefect, steward': the ā of sākinu on its way to ō, a vowel between the two, as the Canaanite gloss su₂-ki-na (EA 362), and the -kun of Phoenician Sakun (Krahmalkov 2000, 343). Linear A writes no other so; *324 claims it only at SPECULATIVE 0.30. *47-NU-RA-JA (HT 115a) is a person, Šū-nūraya 'He is light': so writes šū, as Ebla su-nu-ri₂ šū-nūrī (Pagan 1998, row 4282), with a vowel mismatch only. mo, from the AB15 gap, reads *47-KU-NA as mōgun- 'regalement'; do reads it as Dagan. so also reads PA₃-SI-*47 (MIL Zb 1) ba-si-so, basīsa 'meal worked with oil' (Lane 201). Linear B keeps *47 apart from *15 mo. Linear B *47, at Knossos only, has Melena's speculative i₂ (Melena, in preparation, apud Salgarella 2023, 413–14). HT 127a *304+PA-DA-*47-KU is unsegmented. Co-occurrence with MA, MI, ME and MU excludes those four values only.",
+      "note": "SPECULATIVE. Ten tokens; two stand alone on MA 1 (a, b) without a numeral. *47-KU-NA, heading the ZA 15a wine issue, is sōkuna 'prefect, steward': the ā of sākinu on its way to ō, a vowel between the two, as the Canaanite gloss su₂-ki-na (EA 362), and the -kun of Phoenician Sakun (Krahmalkov 2000, 343). Linear A has no other so sign; *324 is proposed as so only at SPECULATIVE 0.30. *47-NU-RA-JA (HT 115a) is a person, Šū-nūraya 'He is light': so writes šū, as Ebla su-nu-ri₂ šū-nūrī (Pagan 1998, row 4282), with a vowel mismatch only. Under mo, from the AB15 gap, *47-KU-NA yields mōgun- 'regalement'; under do, Dagan. With so, PA₃-SI-*47 (MIL Zb 1) gives ba-si-so, basīsa 'meal worked with oil' (Lane 201). In Linear B, *47 is distinct from *15 mo. Linear B *47, at Knossos only, has Melena's speculative i₂ (Melena, in preparation, apud Salgarella 2023, 413–14). HT 127a *304+PA-DA-*47-KU is unsegmented. Co-occurrence with MA, MI, ME and MU excludes those four values only.",
       "linear_b": {
         "sign_number": "B 47",
         "value": null,
@@ -2988,7 +2987,7 @@
           "confidence": 0.2,
           "evidence": [
             "A second aleph sign on the Ugaritic three-aleph model, with U also writing /w/: *28B-TI = Ugaritic ud 'payment' (DULAT 16)",
-            "Against: *28B-NU-MA-RE unread; ZA6b writes the initial /ʾu/ of ʾukulti with I"
+            "Against: *28B-NU-MA-RE unread; ZA6b has I for the initial /ʾu/ of ʾukulti"
           ]
         },
         {
@@ -2998,7 +2997,7 @@
           "evidence": [
             "Soldani 2013 (125, 162) reads A28b as aj, the value of Linear B *43 (a₃), a non-CV sign absent from Cypro-Minoan",
             "ē < *ay, as Ugaritic {ỉ} writes /ʾê/ (Huehnergard 2012 §II.F, 21): (y)ēnu 'wine' (Amarna ye-nu)",
-            "Against: overlaps E, which ZA4a also uses"
+            "Against: overlaps E, which also appears on ZA4a"
           ]
         },
         {
@@ -3325,6 +3324,38 @@
       "note": "CANDIDATE (0.50). The Phaistos MM II form of TI (AB37), as *364 is the Zakros form of *324. Salgarella classes A 320 a syllabogram and lists it only at Phaistos (2020, 324). Read as TI, PH Wc 40 gives TI-TI-MA, PH 16a ]TI-NA[, and PH Wc 37 a TI after KA-*314-SI. Against: GORILA and Salgarella keep A 320 apart from TI, and no A 320 word recurs spelled with TI. Transliterated *320, GORILA's sign.",
       "linear_b": null,
       "sign_number": "A320"
+    },
+    "*22F": {
+      "ab_number": "AB22",
+      "primary": {
+        "consonant": "b",
+        "vowel": "i",
+        "confidence": 0.25
+      },
+      "alternates": [],
+      "neutralization_class": null,
+      "confirmed_by": [
+        "ZU-*22F-DI (HT 101) = Zubayd 'Little gift', √z-b-d: Sabaic zbyd (Harding 1971, 295), Hatran zbydw (Marcato 2018, 58)"
+      ],
+      "note": "Speculative. The Linear B value of *22, pi₂?? (Melena 2014, 71), which Davis calls 'still only provisionally accepted' (2026b, 124 n. 460); his Linear A grid gives AB 22 pi₂, unconfirmed (2026b, 18, Table 1.3). In Linear A only AB 22f is also a syllable (Salgarella 2020, 214), in one word, ZU-*22F-DI; the other fifteen tokens of *22, five of them *22F, are logograms. *312 and *333 are also proposed as BI.",
+      "linear_b": {
+        "sign_number": "B 22",
+        "value": null,
+        "note": "pi₂?? for Melena (2014, 71); Unicode gives no value",
+        "unicode": "U+10052",
+        "unicode_glyph": "𐁒",
+        "unicode_name": "LINEAR B SYMBOL B022",
+        "unicode_block": "Linear B Syllabary",
+        "unicode_status": "STANDARD_UNICODE",
+        "unicode_source_refs": [
+          {
+            "source_family": "Unicode",
+            "source": "Unicode names list / Python unicodedata",
+            "locator": "Linear B Syllabary U+10000..U+1007F; Linear B Ideograms U+10080..U+100FF; Aegean Numbers U+10100..U+1013F"
+          }
+        ]
+      },
+      "sign_number": "*22F"
     }
   },
   "logograms": {
@@ -3354,6 +3385,13 @@
           "gloss": "kid (young goat, either sex)",
           "reflexes": "Hebrew gᵉdī, Arabic jady, Akkadian gadû",
           "acrophonic": "ga (would duplicate KA under K-class neutralization)"
+        },
+        {
+          "term": "*bVb(b)-",
+          "root": "√b-b",
+          "gloss": "a wild hoofed animal (SED II No. 54); the lexicon's reading, bibbu",
+          "reflexes": "Akkadian bibbu (fem.) 'wild sheep', UDU.IDIM (CAD B 217–19), Tigre buba 'koodoo'; Chadic Angas bwop 'he-goat'",
+          "acrophonic": "bi, the syllabic value in ZU-*22F-DI (signs *22F)"
         }
       ],
       "note_male_terms": "*tayš- (he-goat), *ʿat(t)ūd- (he-goat) excluded—inapplicable to female-marked logogram. No d-q root for goat exists in any Semitic branch (Starling DB, Tsammalex confirmed).",
@@ -3369,7 +3407,8 @@
         "gap_filled": "Would fill /zu/ gap created by ZU (AB79) revaluation to /ṯu/.",
         "test_case": "ZU-*22F-DI on HT101 (commodity allocation, Haghia Triada). If *22F=/zu/ and ZU=/du/ (T-class neutralization): du-zu-dī. Inconclusive—could be PN, toponym, or opaque.",
         "rival": "pi₂, the value Davis's Linear A grid gives AB 22, unconfirmed there (2026b, 18, Table 1.3); he calls Melena's identification of Linear B *22 \"still only provisionally accepted\" (124 n. 460). Melena writes it pi₂?? (2014, 71), in a \"voiced\" labial series with pa₂ and pu₂, the signs *56 and *29; Salgarella's table gives pi₂ /ᵐbi, pʰi/? (Melena 1987, apud Salgarella 2023, 414, Table 20.3) and shades *22 as a sign with \"the same shape (but not phonetic value)\" in Linear A.",
-        "supersedes": "Acrophonic /ʿe/ (from *ʿēz) and /ʿa/ (from *ʿanz-)—weaker because they duplicate *306=/ʿa/ territory; the proposed TAMIR comparison is supporting analogy, not independent proof."
+        "supersedes": "Acrophonic /ʿe/ (from *ʿēz) and /ʿa/ (from *ʿanz-)—weaker because they duplicate *306=/ʿa/ territory; the proposed TAMIR comparison is supporting analogy, not independent proof.",
+        "superseded_by": "bi, Melena's Linear B pi₂?? (signs *22F)"
       },
       "sites": [
         "Haghia Triada",
@@ -3379,7 +3418,7 @@
       ],
       "sign_number": "*22F",
       "syllabogram_candidate": false,
-      "syllabogram_exclusion_note": "AB22 (CAP) was listed among 6 'unresolved standard syllabograms' but in Linear A writes the goat logogram. 14× standalone *22F, 5× standalone CAP, 3× standalone *22M, with only 1 embedded occurrence (ZU-*22F-DI on HT101; its rebus value under rebus_hypothesis). Linear B writes *22 both as the goat logogram and as a syllabogram not yet deciphered, attested at Knossos (da-*22-to, KN Dk 920.b; da-*22-ti-ja, KN V 756.B), at Thebes and on vases exported from Crete; in Linear A only the gendered variant AB 22f is also used as a syllable (Salgarella 2020, 37, Table 4; 213–14, 223; 2023, 414, Table 20.3). Formally excluded from unresolved syllabogram count."
+      "syllabogram_exclusion_note": "AB22 (CAP) was listed among 6 'unresolved standard syllabograms' but in Linear A writes the goat logogram. 14× standalone *22F, 5× standalone CAP, 3× standalone *22M, with only 1 embedded occurrence (ZU-*22F-DI on HT101; its syllabic value bi under signs *22F). Linear B writes *22 both as the goat logogram and as a syllabogram not yet deciphered, attested at Knossos (da-*22-to, KN Dk 920.b; da-*22-ti-ja, KN V 756.B), at Thebes and on vases exported from Crete; in Linear A only the gendered variant AB 22f is also used as a syllable (Salgarella 2020, 37, Table 4; 213–14, 223; 2023, 414, Table 20.3). Formally excluded from unresolved syllabogram count."
     },
     "*21F": {
       "commodity": "OVISf",
@@ -3522,7 +3561,7 @@
       "confidence": 0.55,
       "tier": 2,
       "status": "SUSPENDED",
-      "note": "Commodity ideogram in oil register between OLE and OLIV. The +PA form is A 629 in SigLA, a sign Schoep separates from A 304 (Schoep 2002, 123). || SUSPENDED: the HT82 three-way conflict (transliteratedWords says *304+[ ], the tablet's own glyph is A628 not A653, SigLA reads the position as A653=*401+*304 ligature — a different sign) shows the PIDRU reading rested on the siglum, not the glyph. *304 is read by glyph. The commodity/gloss/root/semitic_term below are the retired PIDRU hypothesis, kept for reference; not an active reading until a facsimile check of the A653/A628 mismatch.",
+      "note": "Commodity ideogram in oil register between OLE and OLIV. The +PA form is A 629 in SigLA, a sign Schoep separates from A 304 (Schoep 2002, 123). || SUSPENDED: the HT82 three-way conflict (the corpus transliteration has *304+[ ], the tablet's own glyph is A628, not A653, SigLA reads the position as A653=*401+*304 ligature — a different sign) shows the PIDRU reading rested on the siglum, not the glyph. *304 is read by glyph. The commodity/gloss/root/semitic_term below are the retired PIDRU hypothesis, kept for reference; not an active reading until a facsimile check of the A653/A628 mismatch.",
       "sign_number": "*304"
     },
     "*49": {
@@ -3748,12 +3787,12 @@
       "confidence": 0.25,
       "tier": 1,
       "status": "SPECULATIVE",
-      "note": "Commodity ideogram *316 (4 att., KH91, PH1a twice, PH8b). The nodules KHWa1001/1002, once read *316+KI, write A-KI-DA-RO (GORILA III 104), and their large sign has the frame of *317. On KH91, positioned between VIN (wine) and NI (figs) in a rations list alongside GRA and *401+RU/RO—food commodity context. On PH1a, allocated to named individuals with CYP. Akkadian kiššanu, a leguminous plant (CAD K 456); no Hebrew or Ugaritic reflexes confirmed.",
+      "note": "Commodity ideogram *316 (4 att., KH91, PH1a twice, PH8b). The nodules KHWa1001/1002, once read *316+KI, have A-KI-DA-RO (GORILA III 104), and their large sign has the frame of *317. On KH91, positioned between VIN (wine) and NI (figs) in a rations list alongside GRA and *401+RU/RO—food commodity context. On PH1a, allocated to named individuals with CYP. Akkadian kiššanu, a leguminous plant (CAD K 456); no Hebrew or Ugaritic reflexes confirmed.",
       "sign_number": "*316"
     },
     "SI+SE": {
       "commodity": "salt-works (ṣṣ)",
-      "gloss": "ṣiṣe, the salt-works, an establishment drawing grain, oil and figs; rival Šipšu, the Sun-deity",
+      "gloss": "ṣiṣe, the salt-works, an establishment allotted grain, oil and figs; rival Šipšu, the Sun-deity",
       "root": "ṣ-ṣ",
       "semitic_term": "Ugaritic ṣṣ 'salt-works' (DULAT 781); WSem. ṣēṣūma 'salt marsh' at Ras Shamra, ṣi-e-ṣi-ma (CAD Ṣ 150)",
       "standalone_count": 3,

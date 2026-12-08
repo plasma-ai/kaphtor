@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "(logogram)"
 created: 2026-11-12T00:26:03Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # CAPm+KU
@@ -39,13 +39,13 @@ updated: 2026-12-08T00:04:16Z
 
 ### Note
 
-PH 31a enters CAPm+KU 1 twice: on .2 it follows \]RU, and on .4 KU-RO, with rams 5 and ewes 3\[ next (GORILA I 319; Schoep 2002, 123). On face b GORILA's note reads .4 as perhaps opening with the same sign and 1, a token Schoep stars (2002, 121, 123).
+PH 31a records CAPm+KU 1 twice: on .2 it follows \]RU, and on .4 KU-RO, with rams 5 and ewes 3\[ next (GORILA I 319; Schoep 2002, 123). On face b GORILA's note reads .4 as perhaps opening with the same sign and 1, a token Schoep stars (2002, 121, 123).
 
-A 513 is an analytic juxtaposition with KU second (Salgarella 2020, 87–88). KU joins the he-goat and the ox (A 521 on HT 34.6), SI the sheep and the pig, and Schoep takes each rider as 'a characteristic both species have in common' (2002, 120–121). The he-goat stands beside GRA on HT 115a as well, GRA+CAPm.
+A 513 is an analytic juxtaposition with KU second (Salgarella 2020, 87–88). KU accompanies the he-goat and the ox (A 521 on HT 34.6), SI the sheep and the pig, and Schoep takes each rider as 'a characteristic both species have in common' (2002, 120–121). The he-goat stands beside GRA on HT 115a as well, GRA+CAPm.
 
 Rival: an age class, as Killen reads ne and pa beside the Linear B livestock signs (Schoep 2002, 120 n. 105).
 
-Weak point: no text spells out what KU marks, and the tablet's findspot is uncertain (Schoep 2002, 120 n. 108).
+Weak point: what KU marks is nowhere spelled out, and the tablet's findspot is uncertain (Schoep 2002, 120 n. 108).
 
 Two entries, on PH 31a.
 

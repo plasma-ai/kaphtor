@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "Yaduwi"
 attestations: ["MA1a"]
 created: 2026-11-21T04:44:22Z
-updated: 2026-11-21T04:44:22Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # I-DU-WI
@@ -41,9 +41,9 @@ updated: 2026-11-21T04:44:22Z
 
 ### Note
 
-MA 1a, a three-sided bar, whole: X, the mark that opens the face, then I-DU-WI · \*47 · QE-DE-MI-NU · (GORILA I 268–269). Yaduwi, he of Qēdmīnu: a man named by the one he belongs to, as Akk. PN šu PN₂ (CAD Š/3 152); face b sets A-MA 'people' in the same place.
+MA 1a, a three-sided bar, whole: X, the mark that opens the face, then I-DU-WI · \*47 · QE-DE-MI-NU · (GORILA I 268–269). Yaduwi, he of Qēdmīnu: a man named by the one he belongs to, as Akk. PN šu PN₂ (CAD Š/3 152); face b has A-MA 'people' in the same place.
 
-Ugarit writes the name ia-du-PI in cuneiform (Syria 15, 1934, 137:6) and ydy in the alphabet (DULAT 945). The sign PI is wa, wi and ya alike: Kinlaw reads ya-du-wa (1967, 128), Watson ia-du-ia (1996, 99), and I-DU-WI spells it with wi. I writes ya, as in I-DU-TI and I-DU-NE-SI.
+At Ugarit the name is written ia-du-PI in cuneiform (Syria 15, 1934, 137:6) and ydy in the alphabet (DULAT 945). The sign PI is wa, wi and ya alike: Kinlaw reads ya-du-wa (1967, 128), Watson ia-du-ia (1996, 99), and I-DU-WI has wi. I writes ya, as in I-DU-TI and I-DU-NE-SI.
 
 Rival: yidu 'strength', the Eblaite name element of I-DU-TI and I-DU-NE-SI, with WI an ending. Weak point: one witness, and the name's etymology is uncertain. See \*47, QE-DE-MI-NU, I-DU-TI and I-DU-NE-SI.
 
@@ -84,7 +84,7 @@ di Mino; DULAT; Kinlaw 1967; Watson 1996
 
 ### Note
 
-MA 1a I-DU-WI · \*47 · QE-DE-MI-NU, 'Yaduwi, he of Qēdmīnu' (GORILA I 268–269). Ugarit writes the name ia-du-PI and ydy (DULAT 945; Kinlaw 1967, 128; Watson 1996, 99). Rival: yidu 'strength' with WI an ending. One witness. See the lexicon entry.
+MA 1a I-DU-WI · \*47 · QE-DE-MI-NU, 'Yaduwi, he of Qēdmīnu' (GORILA I 268–269). At Ugarit the name is written ia-du-PI and ydy (DULAT 945; Kinlaw 1967, 128; Watson 1996, 99). Rival: yidu 'strength' with WI an ending. One witness.
 
 ### Co-occurring lexicon words
 

@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "3030"
 created: 2026-10-22T17:38:31Z
-updated: 2026-10-22T17:38:31Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *śVḳVr-: 'look at (askance)' 1, 'paint red' 2
@@ -37,6 +37,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-HALOT 1350 prefers sense 1 on the versions, and for sense 2 compares Arb. šaqira, šaqura 'be blond, have a fair complexion'. Not 1213 \*šVḳVr- 'pierce'.
+In HALOT 1350, the editors prefer sense 1 on the versions, and for sense 2 compare Arb. šaqira, šaqura 'be blond, have a fair complexion'. Not 1213 \*šVḳVr- 'pierce'.
 
 <!-- END kaphtor:record -->

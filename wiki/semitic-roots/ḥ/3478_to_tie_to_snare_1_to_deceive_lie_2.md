@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "3478"
 created: 2026-11-03T03:29:48Z
-updated: 2026-11-03T03:29:48Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *ḥbl: 'to tie; to snare' 1, 'to deceive, lie' 2
@@ -40,6 +40,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-Verb of 403 \*ḥabl- 'rope'; CAD E 8 refers ebēlu to eblu 'rope'. HALOT 285 compares Akkadian ḫabālu 'to bind, harness, catch in snares', which 403 notes as a Mari West Semitic loan; HSED 1315 builds Semitic \*ḫVbul- on it. Biella 163 compares Tigrinya ḥabälä 'lie'.
+Verb of 403 \*ḥabl- 'rope'; CAD E 8 refers ebēlu to eblu 'rope'. HALOT 285 compares Akkadian ḫabālu 'to bind, harness, catch in snares', noted under 403 as a Mari West Semitic loan; Orel and Stolbova (HSED 1315) base Semitic \*ḫVbul- on it. Biella 163 compares Tigrinya ḥabälä 'lie'.
 
 <!-- END kaphtor:record -->

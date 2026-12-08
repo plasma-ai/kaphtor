@@ -9,7 +9,7 @@ site: "Zominthos"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-15T20:22:23Z
 ---
 
 # ZO_Hi_001—ZO Hi 01 (?)
@@ -37,7 +37,7 @@ updated: 2026-12-07T22:45:49Z
 
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
-| recto | `217-218` |  | signs |  |
+| recto |  |  | signs |  |
 
 ## Source
 

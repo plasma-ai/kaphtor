@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "3720"
 created: 2026-10-28T02:25:00Z
-updated: 2026-10-28T02:25:00Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *gīl-: 'generation, age-group; people'
@@ -36,6 +36,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-HALOT 190 sets the Hebrew with Middle Hebrew and Samaritan gîl, Arabic jīl 'generation' and Sabaic gyl, gwlm 'altogether', files it under gyl, and asks whether it is an Aramaic loan (Wagner 53). Jastrow 238 takes gîl 'circle of coevals' as biblical Hebrew, from gîl 'to form a circle'. Cf. 40 \*dawr- 'clan, generation'.
+In HALOT 190, the editors set the Hebrew with Middle Hebrew and Samaritan gîl, Arabic jīl 'generation' and Sabaic gyl, gwlm 'altogether', file it under gyl, and ask whether it is an Aramaic loan (Wagner 53). Jastrow 238 takes gîl 'circle of coevals' as biblical Hebrew, from gîl 'to form a circle'. Cf. 40 \*dawr- 'clan, generation'.
 
 <!-- END kaphtor:record -->

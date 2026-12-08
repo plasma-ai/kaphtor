@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "Daqqiti"
 attestations: ["KNZc6"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # DA-KI-TI
@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-KN Zc 6, an inked cup from the sanctuary deposit above the Basement of the Monolithic Pillars: register .2, after QI-TI-RI 'my incense' and A-DI 'unto', written as one unit with PA-KU 'flask' (DA-KI-TI-PA-KU, closed by a divider before NI-JA-NU; GORILA IV 121). Daqqiti, the genitive of Daqqitu, every vowel written: the goddess who receives a ewe after Pidray at Ugarit (KTU 1.39:15–16; Pardee 2000, 976) and stands in the Hittite offering lists as ᵈda-ki-tu₄, A-NA ᵈda-ki-tu₄ 'to Dakitu' (KBo 14.142+ I 25); Pardee takes the name as Semitic (Pardee 2000, 79). Astour vocalises the Ugaritic name daqqatu or diqqatu, 'as its Arabic and Akkadian cognates' (Astour 1966, 283–84): DA-KI-TI writes the first, JA-DI-KI-TU the second. The paired cup KN Zc 7 names its vessel, its offering and A-ZU-RA Athirat; this cup names its offering, the goddess and its flask.
+KN Zc 6, an inked cup from the sanctuary deposit above the Basement of the Monolithic Pillars: register .2, after QI-TI-RI 'my incense' and A-DI 'unto', written as one unit with PA-KU 'flask' (DA-KI-TI-PA-KU, closed by a divider before NI-JA-NU; GORILA IV 121). Daqqiti, the genitive of Daqqitu, every vowel written: the goddess who receives a ewe after Pidray at Ugarit (KTU 1.39:15–16; Pardee 2000, 976) and stands in the Hittite offering lists as ᵈda-ki-tu₄, A-NA ᵈda-ki-tu₄ 'to Dakitu' (KBo 14.142+ I 25); Pardee takes the name as Semitic (Pardee 2000, 79). Astour vocalises the Ugaritic name daqqatu or diqqatu, 'as its Arabic and Akkadian cognates' (Astour 1966, 283–84): DA-KI-TI writes the first, JA-DI-KI-TU the second. On the paired cup KN Zc 7 the scribe names the vessel, the offering and A-ZU-RA Athirat; on this cup, the offering, the goddess and the flask.
 
 DA- beside the DI- of JA-DI-KI-TU is the dialect alternation of TA-NA-TI beside TI-NI-TA. Younger reads A-DI-DA-KI-TI-PA-KU as a muddled A-DI-KI-TE (Younger, Linear A Texts, Other Texts: Knossos). Cf. SKO Zc 2 \]DE-KI-TI\[ (Skoteino cave, a painted vessel), broken on both sides. Rival: daqqati 'fine (powder)', incense ground fine, Hebrew qəṭōret … daqqâ (Lev 16:12), which needs KI for qa and a feminine beside the masculine QI-TI-RI. One attestation. See JA-DI-KI-TU; cf. TI-NI-TA and TA-NA-TI.
 

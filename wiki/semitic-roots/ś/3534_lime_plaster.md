@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "3534"
 created: 2026-10-25T06:28:07Z
-updated: 2026-10-25T06:28:07Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *ŝyd: 'lime, plaster'
@@ -39,6 +39,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-Denominative verb: Hbr. śyd 'to whitewash' (HALOT 1319), Arb. šāda 'he plastered it' (Lane 1629), Syr. sayyed (HALOT 1319). Hbr. ś, Arb. š and Aram. s answer \*ŝ. Cf. SA025 \*gyr 'plaster; lime-plaster'.
+Denominative verb: Hbr. śyd 'to whitewash' (HALOT 1319), Arb. šāda 'he plastered it' (Lane 1629), Syr. sayyed (HALOT 1319). Hbr. ś, Arb. š and Aram. s correspond to \*ŝ. Cf. SA025 \*gyr 'plaster; lime-plaster'.
 
 <!-- END kaphtor:record -->

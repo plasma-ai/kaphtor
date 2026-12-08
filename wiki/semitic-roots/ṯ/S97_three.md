@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "S97"
 created: 2026-10-22T17:38:31Z
-updated: 2026-10-22T17:38:31Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *ṯalāṯ-: 'three'
@@ -59,6 +59,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-OLA80 §35.7-8: Lipiński reconstructs an initial lateral, \*ślṯ, on South Semitic Geʿez śalās and Sab. s²- (cf. Libyco-Berber kraḍ/šarḍ); NWS, Arabic and Akkadian point to \*ṯalāṯ-.
+OLA80 §35.7-8: Lipiński reconstructs an initial lateral, \*ślṯ, on South Semitic Geʿez śalās and Sab. s²- (cf. Libyco-Berber kraḍ/šarḍ); the NWS, Arabic and Akkadian forms point to \*ṯalāṯ-.
 
 <!-- END kaphtor:record -->

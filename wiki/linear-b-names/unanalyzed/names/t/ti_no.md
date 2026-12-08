@@ -1,0 +1,62 @@
+---
+name: wiki/linear-b-names/unanalyzed/names/t/ti_no
+title: "ti-no"
+desc: "Linear B female personal name at Knossos, Pylos (Hedged Greek: θινός, θίς). Unanalyzed."
+tags: ["linear-b-names", "unanalyzed", "personal-name", "place-name"]
+kind: "lb_name"
+form: "ti-no"
+language_affiliation: "unknown"
+confidence_tier: "UNANALYZED"
+greek_certainty: "hedged"
+substantive: false
+sites: ["KN", "PY"]
+created: 2026-12-13T14:02:17Z
+updated: 2026-12-13T14:34:21Z
+---
+
+# ti-no
+
+[[wiki/linear-b-names/unanalyzed/names/t/_index|..]]
+
+***
+
+<!-- BEGIN kaphtor:record -->
+
+Female personal name (Hedged Greek: θινός, θίς) · `𐀴𐀜`.
+
+| Field | Value |
+|---|---|
+| Kind | [[wiki/linear-b-names/guide/kinds/people\|Personal name]], [[wiki/linear-b-names/guide/kinds/places\|Place name]] |
+| Gender | Female |
+| Linear B script | `𐀴𐀜` |
+| Language layer | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] |
+| Standing | Unanalyzed |
+| Greek certainty | Hedged Greek |
+| Greek candidates | θινός, θίς |
+| Consonantal skeleton | `t-n` |
+| Strata | [[wiki/linear-b-names/guide/strata/kn_ap\|Knossos Ap textile women]], [[wiki/linear-b-names/guide/strata/py_an\|Pylos An personnel]] |
+
+## Attestations (DAMOS)
+
+| Field | Value |
+|---|---|
+| Occurrences | 2 (2 DAMOS/PTT3 verified) |
+| Sites | Knossos (1), Pylos (1) |
+| Tablet series | An, Ap(1) |
+| Administrative domains | personnel |
+| Scribal hands | H103, H11 |
+| Tablets | KN Ap(1) 5748+5901+5923+8558+$frr..2, PY An 18.9 |
+
+The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
+
+## Authorities
+
+| Work | Citation |
+|---|---|
+| DMic I–II | s.v. ti-no; Vol. II, p. 349 |
+| DMic Supl. 2020 | s.v. ti-no; p. 360; modification |
+| Killen 2024 | Glossary, p. 1039 |
+| Ventris & Chadwick 1956 | p. 409, Appendix I |
+| linearb.xyz | Chadwick & Ventris 1973 |
+
+<!-- END kaphtor:record -->

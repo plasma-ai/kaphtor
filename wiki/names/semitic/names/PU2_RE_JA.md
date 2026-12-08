@@ -8,7 +8,7 @@ form: "PU₂-RE-JA"
 reading: "burē(t)yā"
 attestations: ["ZAZb34"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # PU₂-RE-JA
@@ -32,11 +32,11 @@ updated: 2026-11-11T23:39:03Z
 | Reading's standing | SPECULATIVE |
 | Standing as a divine name | SPECULATIVE |
 | Standing of the layer | SPECULATIVE (lexicon_reading) |
-| Source | di Mino; HALOT; Astour 1966 |
+| Source | di Mino; HALOT; Astour 1966; Streck 2000; Tropper 2000 |
 
 ## Note
 
-ZA Zb 34, a Zakros clay vessel: \]PU₂-RE-JẠ · KỌ-MỤ · RỤ-DI\[ (GORILA IV 115); PU₂ is damaged at the fracture, the word whole. burē(t)yā 'my Creatress', addressed by the feminine imperative RU-DI: Heb. bārāʾ 'to create' (Gen 1:1), Arb. baraʾa 'to create (God)' (HALOT 153); PU₂ writes bu, as in DU-PU₂-RE dubur, the final ʾ unwritten, and -JA is the 1cs suffix -yā 'my'. The feminine -t is unwritten before -yā, as in A-TA-NA-JE 'my ʾAtanat' beside A-TA-NA-TE; it is omissible in West Semitic names of the second millennium (Astour 1966, 315). PK Za 16 \]TO-SA · PỤ₂-RE-JẠ \]vest.\[ (GORILA IV 42) is a second witness, the word whole, traces following after a damaged stretch. Rivals: PU₂-RE + -JA; √p-r-y 'fruit', \*puriyya. See A-PA-RA-NE.
+ZA Zb 34, a Zakros clay vessel: \]PU₂-RE-JẠ · KỌ-MỤ · RỤ-DI\[ (GORILA IV 115); PU₂ is damaged at the fracture, the word whole. burē(t)yā 'my Creatress', addressed with the feminine imperative RU-DI: Heb. bārāʾ 'to create' (Gen 1:1), Arb. baraʾa 'to create (God)' (HALOT 153); PU₂ writes bu, as in DU-PU₂-RE dubur, the final ʾ unwritten, and -JA is the 1cs suffix -yā 'my'. Because Semitic bound forms keep -t- before possessive suffixes (Streck 2000, §3.71, 304–306), -JA reflects either -yā attached to an already lexicalized -t-less epithet (as A-TA-NA-JE beside Linear B a-ta-na-) or the -t-less feminine/hypocoristic \*-ay suffix of Ugaritic rḥmy and Pidray (Tropper 2000, §52.43, 283; Astour 1966, 315). PK Za 16 \]TO-SA · PỤ₂-RE-JẠ \]vest.\[ (GORILA IV 42) is a second witness, the word whole, traces following after a damaged stretch. Rivals: PU₂-RE + -JA; √p-r-y 'fruit', \*puriyya. See A-PA-RA-NE.
 
 ## Cognates
 

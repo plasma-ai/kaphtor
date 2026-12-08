@@ -4,7 +4,7 @@ title: "Linear A Corpus Profile: Word Frequencies, Sign & Vowel Distributions, &
 desc: "Programmatically verified descriptive statistics of data/linear-a/corpus.json (1,719 inscriptions; 1,029 undamaged multi-sign syllabic tokens across 715 types; 81.8% hapax rate; top 15 overall, top 10 administrative, and top 10 votive words; 81.0% /a, i, u/ vowel core; support and commodity-logogram counts)."
 tags: [linear-a, corpus-statistics, word-frequency, phonology, vowel-distribution, reference]
 created: 2026-12-02T20:49:00Z
-updated: 2026-12-03T12:28:49Z
+updated: 2026-12-15T20:18:00Z
 ---
 
 # Linear A Corpus Profile: Word Frequencies, Sign & Vowel Distributions, & Support Breakdown
@@ -112,6 +112,22 @@ This reference sheet records verified descriptive statistics computed directly f
 | **`/u/`** | 339 | **16.1%** | Drives macro-typological preference in Tests A & B (`Z_perm < 0`) |
 | **`/e/`** | 290 | **13.8%** | Secondary mid vowel |
 | **`/o/`** | 110 | **5.2%** | Strongly depressed vs. Greek/Linear B (`/o/`-heavy) |
+
+### Surface Adjacent-Identical Onset Rate vs. Root OCP (`c_render.py` Benchmark)
+
+Comparing attested Linear A surface words directly against abstract Proto-Semitic citation roots (`data/semitic-roots/semitic_roots.json`, which reflect Greenberg's Obligatory Contour Principle on `C₁–C₂` and show `8.7%` adjacent-identical radicals across unique clean triliteral skeletons [`244 / 2,816`] and `10.0%` across unique clean `>=2`-radical skeletons [`336 / 3,358`] via `tools/core/root_index.ps_radical_keys`, mostly `C₂=C₃` geminates) creates a false mismatch: attested ancient Semitic **surface** corpora contain personal names, reduplicated stems, geminated/derived forms, and affixed words that do not obey root-level OCP. Of the `505` strict-Linear-B types in §1, `471` have `>=2` consonant onsets, collapsing to `331` distinct 12-class consonant skeletons and `280` distinct 9-class skeletons. Rendering every shipped corpus through the same forward CV renderer (`render/c_render.py`, `>=2` consonant onsets, strict agreed Linear B classes) places Linear A within the attested Semitic surface range under strict 12-class values:
+
+| Corpus (Strict Linear B CV-Rendered) | CV Types (`>=2` Onsets) | 12-Class Skeleton Adj-Dup (`D≠T, Q≠K, Z≠S`) | 9-Class Skeleton Adj-Dup (`D=T, Q=K, Z=S`) |
+|---|---:|---:|---:|
+| **Linear A (`data/linear-a/corpus.json`)** | 471 | **16.6%** (`55 / 331`) | **24.3%** (`68 / 280`) |
+| **Hebrew (`oshb_words.jsonl`, `omission` / `plene`)** | 25,379 / 33,107 | **16.9% / 17.4%** | **20.5% / 20.6%** |
+| **Akkadian (`oracc_akkadian.jsonl`, `omission` / `plene`)** | 7,157 / 8,345 | **18.1% / 19.6%** | **20.4% / 22.0%** |
+| **Ugaritic (`eupt_tokens.jsonl`, `omission` / `plene`)** | 489 / 510 | **11.6% / 11.5%** | **13.7% / 13.5%** |
+| **Linear B (`linear_b_tokens.jsonl`, Mycenaean Greek)** | 2,535 | **12.4%** (`168 / 1,356`) | **15.9%** (`178 / 1,123`) |
+| **Luwian (`tlhdig_docs.jsonl`, `omission` / `plene`)** | 464 / 519 | **16.1% / 20.6%** | **16.8% / 23.1%** |
+| **Hurrian (`tlhdig_docs.jsonl`, `omission` / `plene`)** | 4,324 / 4,934 | **21.5% / 21.2%** | **22.3% / 21.7%** |
+
+*(All percentage columns report rates over deduplicated unique consonant skeletons for each corpus; `tlhdig_docs.jsonl` is language-filtered from `data/share-alike/anatolian/tlhdig_docs.jsonl`.)* Under strict 12-class Linear B values, Linear A (`16.6%` of unique skeletons; `13.4%` across all `471` CV types) sits within `0.3` percentage points of Biblical Hebrew (`16.9%` omission) and below Akkadian (`18.1%–19.6%`). Under the coarser 9-class voicing collapse (`D=T, Q=K, Z=S`), Linear A reaches `24.3%` of unique skeletons (`68 / 280`; `19.1%` across all `471` CV types), slightly above Akkadian `plene` (`22.0%`) and Hurrian (`22.3%`) as small-corpus voicing mergers collapse distinct skeletons. Any form-level test whose null rejects Linear A on adjacent-identical onsets must first be validated against attested Semitic surface corpora rather than abstract root dictionaries.
 
 ---
 

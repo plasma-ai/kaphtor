@@ -11,7 +11,7 @@ period: "MMIIIB"
 translation: "complete"
 words: ["A-TU-RI-SI-TI"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # KNZb5
@@ -60,7 +60,7 @@ Unicode (Linear A block):
 
 ### Notes
 
-Whole-text CANDIDATE. A provenance label naming the jar's origin, as SU-KI-RI-TE-I-JA on HT Zb 158b.
+Whole-text CANDIDATE. A provenance label marking the jar's origin, as SU-KI-RI-TE-I-JA on HT Zb 158b.
 
 ### Source
 

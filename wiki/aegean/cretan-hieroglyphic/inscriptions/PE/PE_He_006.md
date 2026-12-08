@@ -9,7 +9,7 @@ site: "Petras"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-12T16:14:37Z
 ---
 
 # PE_He_006—PE He 006
@@ -49,7 +49,7 @@ updated: 2026-12-07T22:45:49Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_RI_TA\|A-RI\*-TA\*]] | `042-023-049` | Tier 1 (SPECULATIVE) | inflected stem partnering a-ri\*-i\* (Petras medallion PE_He_006) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_RI_TA\|A-RI\*-TA\*]] | `042-023-049` | Tier 1 (SPECULATIVE) | shield |
 
 ## Source
 

@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "3713"
 created: 2026-10-28T02:25:00Z
-updated: 2026-10-28T02:25:00Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *ʾn: 'where?, whither?; whence?'
@@ -38,6 +38,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-HALOT 69 sets Hebrew ʾān with Arabic ʾannā 'where from? where to?', Sefire and Egyptian Aramaic ʾn, Jewish Aramaic hn, ʾn and perhaps Ugaritic an, and asks whether ʾān comes from II ʾayin 'whence?' (BL 631e), which HALOT 42 derives from \*ʾay with Arabic ʾaina. Lane 119 gives ʾannā as syn. min ʾayna. Cf. K0567 \*ʾayy- 'which?; where?'.
+In HALOT 69, the editors set Hebrew ʾān with Arabic ʾannā 'where from? where to?', Sefire and Egyptian Aramaic ʾn, Jewish Aramaic hn, ʾn and perhaps Ugaritic an, and ask whether ʾān comes from II ʾayin 'whence?' (BL 631e), which HALOT 42 derives from \*ʾay with Arabic ʾaina. Lane 119 gives ʾannā as syn. min ʾayna. Cf. K0567 \*ʾayy- 'which?; where?'.
 
 <!-- END kaphtor:record -->

@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "3002"
 created: 2026-10-22T17:38:31Z
-updated: 2026-10-22T17:38:31Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *ʾabīr-: 'strong, mighty'
@@ -37,6 +37,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-HALOT 6 compares Akk. ab/pru 'strong' and takes ʾābîr as artificially differentiated from ʾabbîr. Cf. 1847 \*ʾabbīr- 'stallion; bull', where SED finds no trace of 'strength'. Root \*ʔbr 'to be strong', with Akk. abāru 'strength': 3151 (SEDonline 773).
+HALOT 6 compares Akk. ab/pru 'strong' and takes ʾābîr as artificially differentiated from ʾabbîr. Cf. 1847 \*ʾabbīr- 'stallion; bull', where Militarev and Kogan (SED) find no trace of 'strength'. Root \*ʔbr 'to be strong', with Akk. abāru 'strength': 3151 (SEDonline 773).
 
 <!-- END kaphtor:record -->

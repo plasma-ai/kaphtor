@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "3711"
 created: 2026-10-28T02:25:00Z
-updated: 2026-10-28T02:25:00Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *rgʕ: 'to congeal, harden; to come to rest, be quiet'
@@ -37,6 +37,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-LGz. 464 sets Hebrew rāgaʿ 'form a crust, come to rest' beside the Geez and notes the sense 'be calm, quiet' in both; it keeps Hebrew rgʿ 'stir (the sea)' (Jb 26:12, Is 51:15) apart, with Nöldeke and Buhl, and calls Barth's comparison with Arabic rajaʿa 'return' unlikely. HALOT 1188 compares Geez ragʿa 'coagulated, frozen', takes one Hebrew root, and cites Delekat's oldest meaning 'to contract, get lumpy'. Not 153 \*ʕalaḳ- 'coagulated blood' or 3136 \*šqṭ 'to be at rest'.
+Leslau (LGz. 464) sets Hebrew rāgaʿ 'form a crust, come to rest' beside the Geez and notes the sense 'be calm, quiet' in both; he keeps Hebrew rgʿ 'stir (the sea)' (Jb 26:12, Is 51:15) apart, with Nöldeke and Buhl, and calls Barth's comparison with Arabic rajaʿa 'return' unlikely. HALOT 1188 compares Geez ragʿa 'coagulated, frozen', takes one Hebrew root, and cites Delekat's oldest meaning 'to contract, get lumpy'. Not 153 \*ʕalaḳ- 'coagulated blood' or 3136 \*šqṭ 'to be at rest'.
 
 <!-- END kaphtor:record -->

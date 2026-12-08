@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "8"
 created: 2026-10-22T17:38:31Z
-updated: 2026-10-22T17:38:31Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *baʕl-: 'husband, master, owner'
@@ -62,6 +62,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-Amorite ba'l reconstructed from Ha-ab-du-ʔHa-na-at /ʿAbdu-ʿAnat/ pattern; Ugaritic alphabetic confirms pharyngeal/velar fricatives fully distinct in Amorite (Lipiński OLA80 §19.7). Akk bēlī from \*ba'lī 'my lord' — ē from a + weak consonant (§21.10).
+Amorite ba'l reconstructed from Ha-ab-du-ʔHa-na-at /ʿAbdu-ʿAnat/ pattern; Ugaritic alphabetic evidence shows pharyngeal/velar fricatives fully distinct in Amorite (Lipiński OLA80 §19.7). Akk bēlī from \*ba'lī 'my lord'—ē from a + weak consonant (§21.10).
 
 <!-- END kaphtor:record -->

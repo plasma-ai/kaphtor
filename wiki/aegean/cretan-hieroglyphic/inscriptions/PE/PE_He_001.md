@@ -9,7 +9,7 @@ site: "Petras"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-16T17:26:12Z
 ---
 
 # PE_He_001—PE He 001
@@ -38,9 +38,7 @@ updated: 2026-12-07T22:45:49Z
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
 | a | `042-033-011` |  | signs |  |
-| b | `040-703` |  | signs |  |
-| a-b | `042-033-011-040-703` |  | signs |  |
-| a-b | `042-033-011-\*566-703` |  | signs |  |
+| b | `040` |  | signs |  |
 
 ## Signs attested
 

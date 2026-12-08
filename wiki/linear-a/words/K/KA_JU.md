@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "kallû"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # KA-JU
@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-HT 88 .4 KA-JU 1, both signs whole and undotted, the second of six one-unit entries after KI-RO, between KU-PA₃-PA₃ 1 and KU-PA₃-NU 1 (GORILA I 139). JU at its primary value lu: ka-lu, the geminate unwritten. A title in a roster of one-unit entries, as Ugarit issues decanted wine to the courier, yn ḥsp l ql (KTU 4.213:27; DULAT 689). Rivals: Ugaritic ql 'swift (courier)', with KA for q; kalû 'lamentation priest' (CAD K 91).
+HT 88 .4 KA-JU 1, both signs whole and undotted, the second of six one-unit entries after KI-RO, between KU-PA₃-PA₃ 1 and KU-PA₃-NU 1 (GORILA I 139). JU at its primary value lu: ka-lu, the geminate unwritten. A title in a roster of one-unit entries, as at Ugarit decanted wine is issued to the courier, yn ḥsp l ql (KTU 4.213:27; DULAT 689). Rivals: Ugaritic ql 'swift (courier)', with KA for q; kalû 'lamentation priest' (CAD K 91).
 
 ### Cognates
 
@@ -80,7 +80,7 @@ di Mino; CAD K; DULAT
 
 ### Note
 
-HT 88 .4 KA-JU 1, in the one-unit roster after KI-RO (GORILA I 139). Ugarit issues wine to the courier, yn ḥsp l ql (KTU 4.213:27). See the lexicon entry.
+HT 88 .4 KA-JU 1, in the one-unit roster after KI-RO (GORILA I 139). At Ugarit, KTU 4.213:27 records wine issued to the courier, yn ḥsp l ql.
 
 ### Co-occurring lexicon words
 

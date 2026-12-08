@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "3332"
 created: 2026-10-25T05:11:48Z
-updated: 2026-10-25T05:11:48Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *yṯʿ: 'to help, save'
@@ -41,6 +41,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-Huffmon APNM 215 sets the root as \*yṯʿ. HALOT 448 compares Arabic and OSArb. wsʿ (3584 \*wšʕ 'to be ample'), whose s does not answer to \*ṯ.
+Huffmon APNM 215 sets the root as \*yṯʿ. HALOT 448 compares Arabic and OSArb. wsʿ (3584 \*wšʕ 'to be ample'), whose s does not correspond to \*ṯ.
 
 <!-- END kaphtor:record -->

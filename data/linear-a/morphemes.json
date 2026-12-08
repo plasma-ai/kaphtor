@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "description": "Prefixes, suffixes, case vowels and particles for Linear A morphological analysis. ventris_propagate.py tries each prefix and suffix by its `form` when it strips a word.",
+  "description": "Minimal prefix/suffix stripping table for ventris_propagate.py (6 prefixes, 9 suffixes—7 stripped—plus 3 case vowels and 4 particles). Not an exhaustive Semitic affix inventory; for lexicon-free cross-family morphological analysis see models/language-id-kernel/morphology_i.py.",
   "prefixes": [
     {
       "form": "JA-",
@@ -95,12 +95,12 @@
       "function": "HT104-final element: possible suffix or repeated classifier; exact function unresolved",
       "confidence": "CANDIDATE",
       "evidence": [
-        "DA-KU-SE-NE on HT103 beside DA-KU-SE-NE-TI on HT104 favors suffixation",
+        "DA-KU-SE-NE on HT103 beside DA-KU-SE-NE-TI on HT104 supports suffixation",
         "DA-KU-SE-NE-TI, I-DU-TI, and PA-RO-SU-TI share the same pre-quantity position on HT104",
         "GORILA I 171 allows final TI to be an ideogram or classifier"
       ],
       "strips_to": false,
-      "note": "The base/extended DA-KU-SE-NE pair supports added morphology, but HT104 alone does not determine gender or case. It is not stripped: HT104 does not yet separate a suffix from a classifier. Davis (2026b, 201, 204, Hypothesis 23) counts final -ti among the signs likely to mark a Minoan suffix, 'tentatively identified' as one on contextual grounds and superfrequent in the longest words, and reads tu-ri-si-ti as 'Tylis(s)ian', with a suffix that 'must begin with [i]' (2026b, 203). The nisbe -īt is read in A-TU-RI-SI-TI ha-Turisīt 'the Tylissian (f.)', KO-SA-I-TI Kōšayīt and KA-NA-NI-TI kanaʿanītī."
+      "note": "The base/extended DA-KU-SE-NE pair supports added morphology, but HT104 alone does not determine gender or case. It is not stripped: HT104 does not yet separate a suffix from a classifier. Davis (2026b, 201, 204, Hypothesis 23) counts final -ti among the signs likely to mark a Minoan suffix, 'tentatively identified' as one on contextual grounds and superfrequent in the longest words, and reads tu-ri-si-ti as 'Tylis(s)ian', with a suffix that 'must begin with [i]' (2026b, 203). The nisbe -īt is read in A-TU-RI-SI-TI ha-Turisīt 'the Tylissian (f.)', KO-SA-I-TI Kōšayīt and KA-NA-NI-TI kanaʿanīt."
     },
     {
       "form": "-TU",
@@ -144,7 +144,7 @@
         "KA-DU-MA-NE = Qadmān"
       ],
       "strips_to": true,
-      "note": "Phonotactic control (Schirru 2027): favors back/low {a,o,u} penultimate vowels (10/14 = 71.4%) in contrast to -NA (10/29 = 34.5%, exact Fisher p = 0.04834)."
+      "note": "Phonotactic control (Schirru 2027): occurs mainly with back/low {a,o,u} penultimate vowels (10/14 = 71.4%) in contrast to -NA (10/29 = 34.5%, exact Fisher p = 0.04834)."
     },
     {
       "form": "-RE",

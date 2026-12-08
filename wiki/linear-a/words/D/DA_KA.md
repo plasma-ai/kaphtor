@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-a/words/D/DA_KA
 title: "DA-KA"
-desc: "dāgā: fish (collective, as a foodstuff). Lexicon, CANDIDATE (tier 2)."
+desc: "dāga: fish (collective, as a foodstuff). Lexicon, CANDIDATE (tier 2)."
 tags: ["linear-a", "word", "tier-2", "commodity", "foodstuff", "noun"]
 kind: "word"
 form: "DA-KA"
@@ -9,10 +9,10 @@ datasets: ["lexicon"]
 tier: 2
 confidence: "CANDIDATE"
 confidence_score: 0.5
-reading: "dāgā"
+reading: "dāga"
 attestations: ["HTWa1001", "HTWa1002", "HTWa1003", "HTWa1004", "HTWa1005"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T18:49:28Z
 ---
 
 # DA-KA
@@ -31,7 +31,7 @@ updated: 2026-10-24T16:17:50Z
 
 | Field | Value |
 |---|---|
-| Reading | dāgā |
+| Reading | dāga |
 | Meaning | fish (collective, as a foodstuff) |
 | Root | d-g |
 | Proto-Semitic | \*dāg- (#2464) |
@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-The sole word on five Haghia Triada nodules (HT Wa 1001–1005), a commodity label. dāgā 'fish', the feminine collective of dāg, used of fish as food: ʾet-haddāgā ʾăšer-nōʾkal 'the fish we ate' (Num 11:5; HALOT 213). KA writes ga, the velar series not marking voice. Ug. dg 'fish', šbšlt dg 'fish stews' (KTU 1.106:22; DULAT 264–265).
+Sole word on five Haghia Triada nodules, HT Wa 1001–1005, a commodity label. dāga 'fish', unmarked collective \*dāg- with citation accusative -a (Hoch 1994, 452–454; Hasselbach 2014, 332–336), matching Ugaritic dg 'fish' as food in ʕṣr šmm w dg b ym (KTU 1.23:63) and šbšlt dg 'fish stews' (KTU 1.106:22; DULAT 264–265); compare Hebrew collective dāgā (Num 11:5; HALOT 213). KA writes ga, the velar series not marking voice.
 
 ### Cognates
 
@@ -53,7 +53,7 @@ The sole word on five Haghia Triada nodules (HT Wa 1001–1005), a commodity lab
 
 ### Source
 
-di Mino
+di Mino; DULAT; HALOT; Hasselbach 2014; Hoch 1994
 
 ## Attestations
 
@@ -69,10 +69,10 @@ di Mino
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HTWa/HTWa1001\|HTWa1001]] | dāgā | fish (collective, as a foodstuff) | CANDIDATE |
-| [[wiki/linear-a/inscriptions/HT/HTWa/HTWa1002\|HTWa1002]] | dāgā | fish (collective, as a foodstuff) | CANDIDATE |
-| [[wiki/linear-a/inscriptions/HT/HTWa/HTWa1003\|HTWa1003]] | dāgā | fish (collective, as a foodstuff) | CANDIDATE |
-| [[wiki/linear-a/inscriptions/HT/HTWa/HTWa1004\|HTWa1004]] | dāgā | fish (collective, as a foodstuff) | CANDIDATE |
-| [[wiki/linear-a/inscriptions/HT/HTWa/HTWa1005\|HTWa1005]] | dāgā | fish (collective, as a foodstuff) | CANDIDATE |
+| [[wiki/linear-a/inscriptions/HT/HTWa/HTWa1001\|HTWa1001]] | dāga | fish (collective, as a foodstuff) | CANDIDATE |
+| [[wiki/linear-a/inscriptions/HT/HTWa/HTWa1002\|HTWa1002]] | dāga | fish (collective, as a foodstuff) | CANDIDATE |
+| [[wiki/linear-a/inscriptions/HT/HTWa/HTWa1003\|HTWa1003]] | dāga | fish (collective, as a foodstuff) | CANDIDATE |
+| [[wiki/linear-a/inscriptions/HT/HTWa/HTWa1004\|HTWa1004]] | dāga | fish (collective, as a foodstuff) | CANDIDATE |
+| [[wiki/linear-a/inscriptions/HT/HTWa/HTWa1005\|HTWa1005]] | dāga | fish (collective, as a foodstuff) | CANDIDATE |
 
 <!-- END kaphtor:record -->

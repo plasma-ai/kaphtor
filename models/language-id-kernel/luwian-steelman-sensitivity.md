@@ -4,7 +4,7 @@ title: "Luwian Steelman Sensitivity Study (Tests H, J, E, C)"
 desc: "Exploratory post-registration sensitivity study fortifying the Luwian and Anatolian rival arms across Tests H, J, E, and C using strictly shipped open-licensed corpora (BONUS_SCRIBA seals, Cammarosano HDN, TLHdig 0.4 lemmas, Sturtevant 1936, IE-CoR, and Molina–Uvarova) without altering any frozen baseline."
 tags: [linear-a, luwian, anatolian, sensitivity-analysis, language-identification, preregistration]
 created: 2026-11-30T19:35:00Z
-updated: 2026-11-30T19:35:00Z
+updated: 2026-12-13T05:48:54Z
 ---
 
 # Luwian Steelman Sensitivity Study (Tests H, J, E, C)
@@ -52,11 +52,11 @@ Because `auto_anchors_j.py`'s `CONCEPT_PATTERNS` already include German gloss re
 
 | Battery | Winner (`ΔLL`) | Semitic (`LL`, `p_perm`, `p_concept`) | Greek (`LL`, `p_perm`, `p_concept`) | Sumerian (`LL`, `p_perm`, `p_concept`) | **Open Anatolian** (`LL`, `p_perm`, `p_concept`) |
 |---|---|---|---|---|---|
-| **Linear B Calibration (`LB_ANCHORS_EXT9`)** | **Greek** (`+3.68`) | `-41.70` (`0.097`, `0.288`) | **`-34.18` (`0.0005`, `0.0001`)** | `-40.36` (`0.139`, `0.110`) | **`-37.86` (`0.0005`, `0.0431`)** *(IE cousin runner-up!)* |
-| **Linear A (`LA_ANCHORS_8`)** | **Semitic** (`+4.05`) | **`-29.19` (`0.0005`, `0.0252`)** | `-33.29` (`0.011`, `0.588`) | `-33.24` (`0.0035`, `0.637`) | `-35.69` (`0.128`, `0.760`) |
-| **Linear A Strict-LB (`LA_DEDUP_9`)** | **Semitic** (`+3.86`) | **`-33.88` (`0.0005`, `0.0032`)** | `-37.75` (`0.011`, `0.629`) | `-38.72` (`0.007`, `0.653`) | `-39.91` (`0.073`, `0.690`) |
+| **Linear B Calibration (`LB_ANCHORS_EXT9`)** | **Greek** (`+3.68`) | `-41.80` (`0.202`, `0.382`) | **`-34.18` (`0.0005`, `0.0001`)** | `-40.36` (`0.139`, `0.110`) | **`-37.86` (`0.0005`, `0.0431`)** *(IE cousin runner-up!)* |
+| **Linear A (`LA_ANCHORS_8`)** | **Semitic** (`+4.13`) | **`-29.11` (`0.0005`, `0.0141`)** | `-33.29` (`0.011`, `0.588`) | `-33.24` (`0.0035`, `0.637`) | `-35.69` (`0.128`, `0.760`) |
+| **Linear A Strict-LB (`LA_DEDUP_9`)** | **Semitic** (`+3.58`) | **`-34.16` (`0.0005`, `0.0122`)** | `-37.75` (`0.011`, `0.629`) | `-38.72` (`0.007`, `0.653`) | `-39.91` (`0.073`, `0.690`) |
 
-**Key diagnostic finding:** On Mycenaean Linear B (`LB_ANCHORS_EXT9`), the open Anatolian dictionary has sufficient Indo-European lexical power to register **Greek's Indo-European cousin relationship** as #2 (`p_perm = 0.0005`, `p_concept = 0.0431`) while rejecting Semitic (`p_concept = 0.288`). On Linear A, the exact same open Anatolian dictionary collapses completely to null (`p_concept = 0.690–0.760`), while **Semitic remains the sole dual-null pass**.
+**Key diagnostic finding:** On Mycenaean Linear B (`LB_ANCHORS_EXT9`), the open Anatolian dictionary has sufficient Indo-European lexical power to register **Greek's Indo-European cousin relationship** as #2 (`p_perm = 0.0005`, `p_concept = 0.0431`) while rejecting Semitic (`p_concept = 0.382`). On Linear A, the exact same open Anatolian dictionary collapses completely to null (`p_concept = 0.690–0.760`), while **Semitic remains the sole dual-null pass**.
 
 ### 2.3 Test E—Verbal Edge Frames (`n = 46` Linear A votive `≥4`-sign words, `B = 1,000` perms)
 

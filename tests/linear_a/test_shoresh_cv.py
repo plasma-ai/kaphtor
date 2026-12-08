@@ -74,3 +74,12 @@ def test_shoresh_cv_isolated_stdlib_import():
         text=True,
     )
     assert proc.returncode == 0, proc.stderr
+
+
+def test_cons_to_series_handles_sed_notation():
+    # SED / Militarev-Kogan notation in data/semitic-roots/semitic_roots.json
+    assert scv._CONS_TO_SERIES["ḳ"] == "Q"
+    assert scv._CONS_TO_SERIES["ŝ"] == "S"
+    assert scv._CONS_TO_SERIES["ɣ"] == "K"
+    assert scv._CONS_TO_SERIES["ʔ"] == ""
+    assert scv._CONS_TO_SERIES["ʕ"] == ""

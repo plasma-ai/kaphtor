@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "4410"
 created: 2026-11-04T21:34:25Z
-updated: 2026-11-04T21:34:25Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *šdm: 'terrace' 1, 'field, territory' 2
@@ -36,6 +36,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-HALOT 1422 derives the noun from a root šdm of lost meaning, not from šd + mt 'field of death'; DULAT 799 calls the šd + mt etymology uncertain.
+HALOT 1422 derives the noun from a root šdm of lost meaning, not from šd + mt 'field of death'; del Olmo Lete and Sanmartín (DULAT 799) call the šd + mt etymology uncertain.
 
 <!-- END kaphtor:record -->

@@ -58,14 +58,14 @@ updated: 2026-12-07T22:45:49Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | gamma: 040-070-038 |
 | Words | MI\*-NA\*-JA |
-| Gloss | mi\*-na\*-ja ('counted portion / share' \*m-n-y, or personal name Mny; 040- prefix partner of a-na\*-ja) |
-| Notes | Malia Palace clay nodule completing the three-way prefix commutation on 070-038 (na\*-ja / a-na\*-ja / mi\*-na\*-ja). |
+| Gloss | share, portion (mi\*-na\*-ja, manāy-) |
+| Notes | Malia Palace nodule (HM 1402). CHIC marks no direction on γ, so the group reads left to right. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/MI_NA_JA\|MI\*-NA\*-JA]] | `040-070-038` | Tier 1 (SPECULATIVE) | counted portion, share, or personal name Mny (Malia Palace nodule CHIC_097; 040- prefix partner of a-na\*-ja) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/MI_NA_JA\|MI\*-NA\*-JA]] | `040-070-038` | Tier 1 (SPECULATIVE) | share, portion |
 
 ## Apparatus
 

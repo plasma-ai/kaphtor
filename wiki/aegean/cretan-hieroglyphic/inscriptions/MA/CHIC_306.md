@@ -9,7 +9,7 @@ site: "Malia"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-11T18:48:41Z
 ---
 
 # CHIC_306—Four-sided prism #306
@@ -49,7 +49,7 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_052|CH_052]] (stemmed cup), [[wiki/aegean/cretan-hieroglyphic/signs/CH_050|CH_050]] (upright arrow / spear), [[wiki/aegean/cretan-hieroglyphic/signs/CH_054|CH_054]] (frontal feline / cat mask), [[wiki/aegean/cretan-hieroglyphic/signs/CH_036|CH_036]] (gate / portal / arch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_076|CH_076]] (arched dome outline), [[wiki/aegean/cretan-hieroglyphic/signs/CH_039|CH_039]] (tall vertical cross-hatched lattice / stacked-X panel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar), [[wiki/aegean/cretan-hieroglyphic/signs/CH_014|CH_014]] (bucranium / frontal horned bull head), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_018|CH_018]] (animal head in profile with pointed ear (feline/canid)).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_052|CH_052]] (stemmed cup), [[wiki/aegean/cretan-hieroglyphic/signs/CH_050|CH_050]] (upright arrow / spear), [[wiki/aegean/cretan-hieroglyphic/signs/CH_054|CH_054]] (two-handled jug), [[wiki/aegean/cretan-hieroglyphic/signs/CH_036|CH_036]] (gate / portal / arch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_076|CH_076]] (arched dome outline), [[wiki/aegean/cretan-hieroglyphic/signs/CH_039|CH_039]] (tall vertical cross-hatched lattice / stacked-X panel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar), [[wiki/aegean/cretan-hieroglyphic/signs/CH_014|CH_014]] (bucranium / frontal horned bull head), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_018|CH_018]] (canid or feline head with protruding tongue).
 
 ## Tiered reading / translation
 
@@ -58,14 +58,14 @@ updated: 2026-12-07T22:45:49Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: 052-050-054 &gt;&lt; (top-down: 054-050-052) \| gamma: 039-056-014 &gt;&lt; |
 | Words | MA-TI\*-NE, \[036\]-JA-\[076\], DI-DU-\[014\], DA\*-\[018\]-TI\* |
-| Gloss | gift / Mattān (ma-ti\*-ne, NWS mtn read top-to-bottom on alpha; forward ne-ti\*-ma) \| \[036\]-ja-\[076̣\] \| di-du-\[014̣\] (CHIC apparatus: or -013 ra?) \| da\*-\[018\]-ti\* |
-| Notes | Rare solid-gold Malia four-sided prism: reading undotted face alpha top-to-bottom gives ma-ti\*-ne ('gift' / Mattān), while CHIC's apparatus (1996, 285) offers 013 (ra) as an alternative for face gamma's dotted 014. |
+| Gloss | Mattān, a personal name, 'gift' (ma-ti\*-ne) \| \[036\]-ja-\[076̣\] \| di-du-\[014̣\] (CHIC apparatus: or -013 ra?) \| da\*-\[018\]-ti\* |
+| Notes | Four-sided prism of solid gold from Malia. Face α read from top to bottom gives ma-ti\*-ne; for the dotted 014 of γ the apparatus (CHIC 1996, 285) offers 013. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/MA_TI_NE\|MA-TI\*-NE]] | `054-050-052` | Tier 1 (SPECULATIVE) | gift, offering, or personal name Mattān (Malia gold prism CHIC_306 alpha, read top-to-bottom) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/MA_TI_NE\|MA-TI\*-NE]] | `054-050-052` | Tier 1 (SPECULATIVE) | Mattān, a personal name, 'gift' |
 
 ## External viewers and seal records
 

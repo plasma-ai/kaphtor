@@ -8,7 +8,7 @@ form: "A-TI-RU"
 reading: "ʿAttiru"
 attestations: ["ZA4a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # A-TI-RU
@@ -36,7 +36,7 @@ updated: 2026-11-11T23:39:03Z
 
 ## Note
 
-ZA 4a, a Zakros tablet: a roster slot of 4 units, directly before the personal name JA-PA. ʿAṯtar with ṯt assimilated to tt, as in Amorite \[A\]t-ta-ri-ša-du-u\[q\] (Huffmon 1965, 173: "perhaps an assimilated form representing \*Attar"); the geminate is unwritten and ʿayin rides the plain vowel sign. Canaanite merged ṯ with š only after the Bronze Age. The i has precedent in the family's Akk. Ištar (CAD I/J 271; semitic_roots 2770), where Ebla keeps aš-dar, or marks the nisbe ʿAttirī, which the roster slot favors. Linear B a-ti-ro, a man at Knossos (KN Dc 1272.B; DMic I, as Dv 1272), which Davis pairs with it (2026b, 104). Rival: ʿatīru 'entreated' (√ʿ-t-r; Gen 25:21 wayyēʿāter; HALOT 905), which fits a-ti-ru as written.
+ZA 4a, a Zakros tablet: a roster slot of 4 units, directly before the personal name JA-PA. ʿAṯtar with ṯt assimilated to tt, as in Amorite \[A\]t-ta-ri-ša-du-u\[q\] (Huffmon 1965, 173: "perhaps an assimilated form representing \*Attar"); the geminate is unwritten and the plain vowel sign writes ʿa. In Canaanite, ṯ merged with š only after the Bronze Age. The i has precedent in the family's Akk. Ištar (CAD I/J 271; semitic_roots 2770), where Eblaite preserves aš-dar, or marks the nisbe ʿAttirī, which the roster slot supports. Linear B a-ti-ro, a man at Knossos (KN Dc 1272.B; DMic I, as Dv 1272), which Davis pairs with it (2026b, 104). Rival: ʿatīru 'entreated' (√ʿ-t-r; Gen 25:21 wayyēʿāter; HALOT 905), which fits a-ti-ru as written.
 
 ## As a name
 

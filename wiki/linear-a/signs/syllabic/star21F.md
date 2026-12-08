@@ -10,7 +10,7 @@ sign_number: "A21F"
 status: "proposed"
 value: "ha"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *21F
@@ -23,7 +23,7 @@ updated: 2026-12-08T00:04:16Z
 
 **Status: proposed.** A proposed value.
 
-Evidence: As a class (h ḥ ḫ), 7/11 word types, and no rival class above 8/11, so root shape does not decide. In context H gives \*21F-\*118 ḥiṭṭa 'wheat' (KH 88, ZA 5a), \*21F-TU-NE hatune 'son-in-law' (HT 7b, HT 87, HT 117b) and TU-\*21F-RI-NA ṭuhārīna. HT Scribe 11 writes \*21F-TU-NE (HT 7b, a roster of men) and QE-TU-NE (HT 12, among goods), keeping \*21F apart from Q.
+Evidence: As a class (h ḥ ḫ), 7/11 word types, and no rival class above 8/11, so root shape is not decisive. In context H gives \*21F-\*118 ḥiṭṭa 'wheat' (KH 88, ZA 5a), \*21F-TU-NE hatune 'son-in-law' (HT 7b, HT 87, HT 117b) and TU-\*21F-RI-NA ṭuhārīna. HT Scribe 11 writes \*21F-TU-NE (HT 7b, a roster of men) and QE-TU-NE (HT 12, among goods), keeping \*21F apart from Q.
 
 ## Phonetic value
 

@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "3648"
 created: 2026-10-26T15:47:57Z
-updated: 2026-10-26T15:47:57Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *ḫrṭ: 'bag, purse'
@@ -36,6 +36,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-Hebrew ḥ answers Arabic ḫ. HALOT 352 sets ḥārîṭ under II ḥrṭ, with Ugaritic ḫrṭ 'to pluck' and Arabic ḫaraṭa 'to bark, strip' (2868 \*ḫVrVṭ- 'pluck'); HALOT 353 prints the Arabic as ḥarīṭat 'sack'. Geez karasit (T), Tigrinya and Amharic kärāṭit, Harari xarīṭa are loans from Arabic (LGz. 294). Not 3607 \*ṣrr 'bag, purse'.
+Hebrew ḥ corresponds to Arabic ḫ. HALOT 352 sets ḥārîṭ under II ḥrṭ, with Ugaritic ḫrṭ 'to pluck' and Arabic ḫaraṭa 'to bark, strip' (2868 \*ḫVrVṭ- 'pluck'); HALOT 353 prints the Arabic as ḥarīṭat 'sack'. Geez karasit (T), Tigrinya and Amharic kärāṭit, Harari xarīṭa are loans from Arabic (LGz. 294). Not 3607 \*ṣrr 'bag, purse'.
 
 <!-- END kaphtor:record -->

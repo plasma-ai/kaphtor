@@ -11,7 +11,7 @@ period: "MM III–LM I"
 translation: "complete"
 words: ["JA-SA-SA-RA-ME", "TA-NA-I-*301-U-TI-NU"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-02T14:55:25Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # PSZa2
@@ -65,11 +65,11 @@ Unicode (Linear A block):
 
 ### Notes
 
-The Dictaean table carries the sentence that IO Za 6 writes on Iouktas, in the same three groups: TA-NA-I-\*301-U-TI-NU · I-NA-TA-I-ZU-DI-SI-KA · JA-SA-SA-RA-ME, 'May you answer us, my Anat, Breast of Libation, in righteousness.' Here the middle group is broken at its start and ends -JA-(TI/E), where IO Za 6 has the goddess's name and title. Karetsou, Godart and Olivier take PS Za 2.2 for a variant of the libation tables' secondary formula, with IO Za 6 its finest example, and line 1 for a hasty inscription from another engraver's tool (1985, 118, 134, 137).
+The Dictaean table carries the sentence on IO Za 6 from Iouktas, in the same three groups: TA-NA-I-\*301-U-TI-NU · I-NA-TA-I-ZU-DI-SI-KA · JA-SA-SA-RA-ME, 'May you answer us, my Anat, Breast of Libation, in righteousness.' Here the middle group is broken at its start and ends -JA-(TI/E), where IO Za 6 has the goddess's name and title. Karetsou, Godart and Olivier take PS Za 2.2 for a variant of the libation tables' secondary formula, with IO Za 6 its finest example, and line 1 for a hasty inscription from another engraver's tool (1985, 118, 134, 137).
 
-With \*301 = NA, TA-NA-I-\*301-(TI/E) is the N-stem of √ʿ-n-y 'answer', the bare form of IO Za 6's verb, without the indicative -u, the 2fs clitic -tī and the object -n(u) 'us'. Read with E, it is tanʿanē, 'may she answer' or 'may you answer': final -e comes from the III-y stem, and TA- leaves the person open. As a 3fs it is the verb Ugarit sets on Anat, the verb of her name: w tʿn btlt ʿnt 'and the Virgin Anat answered' (KTU 1.6 IV 21; DULAT 169). Hebrew has the wish in the jussive, yaʿankā YHWH bəyôm ṣārāh 'may YHWH answer you in the day of distress' (Ps 20:2). The Hebrew N-stem imperfect ends as the E form does, yēʿāneh, and in it a god lets himself be moved to answer: ʾănî YHWH naʿăneh-lô bî 'I, YHWH, will let myself be moved to answer him' (Ezek 14:7; HALOT 852). Hebrew has the plea in one word, ʿănēnî 'answer me' (Ps 86:1). Read with TI, as in GORILA, the verb is tanaʿʿīnā-tī 'may you (f.) answer', the 2fs marked by its clitic.
+With \*301 = NA, TA-NA-I-\*301-(TI/E) is the N-stem of √ʿ-n-y 'answer', the bare form of IO Za 6's verb, without the indicative -u, the 2fs clitic -tī and the object -n(u) 'us'. Read with E, it is tanʿanē, 'may she answer' or 'may you answer': final -e comes from the III-y stem, and with TA- the person remains open. As a 3fs it is the verb used of Anat at Ugarit, the verb of her name: w tʿn btlt ʿnt 'and the Virgin Anat answered' (KTU 1.6 IV 21; DULAT 169). Hebrew has the wish in the jussive, yaʿankā YHWH bəyôm ṣārāh 'may YHWH answer you in the day of distress' (Ps 20:2). The Hebrew N-stem imperfect ends as the E form does, yēʿāneh, and in it a god lets himself be moved to answer: ʾănî YHWH naʿăneh-lô bî 'I, YHWH, will let myself be moved to answer him' (Ezek 14:7; HALOT 852). Hebrew has the plea in one word, ʿănēnî 'answer me' (Ps 86:1). Read with TI, as in GORILA, the verb is tanaʿʿīnā-tī 'may you (f.) answer', the 2fs marked by its clitic.
 
-JA-SA-SA-RA-ME, yaššaram 'in righteousness', closes the sentence, as at Iouktas, Troullos and Palaikastro. The Psalter prays with both words: beʾĕmunātəkā ʿănēnî bəṣidqātekā 'in your faithfulness answer me, in your righteousness' (Ps 143:1), and bəṣedeq taʿănēnû 'in righteousness you answer us' (Ps 65:6).
+JA-SA-SA-RA-ME, yaššaram 'in righteousness', closes the sentence, as at Iouktas, Troullos and Palaikastro. The psalmist prays with both words: beʾĕmunātəkā ʿănēnî bəṣidqātekā 'in your faithfulness answer me, in your righteousness' (Ps 143:1), and bəṣedeq taʿănēnû 'in righteousness you answer us' (Ps 65:6).
 
 The middle group's \]JA-TI stands beside JA-TI-\*321\[ of IO Za 7, which follows the formula's first word there, and JA-TI-TU-KU, twice on LA Zb 1 (Karetsou, Godart and Olivier 1985, 140).
 

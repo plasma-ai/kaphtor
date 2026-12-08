@@ -12,7 +12,7 @@ confidence_score: 0.65
 reading: "ʾAtanat"
 attestations: ["ZA10a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # A-TA-NA-TE
@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-ZA 10a: A-TA-NA-TE 1, fourth in a list headed by TA-NA-TE 2. ʾAtanat 'She-who-gives' (di Mino, Ya Diktu 20): feminine \*yātanat of √y-t-n 'to give' with y &gt; ʾ, final E a dead vowel after t; Phoenician keeps the y- in BʿLYTN Baʿal-yatōn 'Baʿal has given'. Greek takes the weakened form: Mycenaean a-ta-na-po-ti-ni-ja (KN V 52), Doric Ἀθάνα, Ionic Ἀθήνη, the name of 'a common Greek goddess dating from Minoan times' and 'pre-Greek' like her (Beekes 2010, 29). Diodorus reports the myths the Cretans tell: Zeus begot Athena in Crete, and men credit her with 'the gift to mankind of the domestication and cultivation of the olive-tree' (5.72.3, 5.73.7, 5.77.3). At Athens she planted the olive and won the land by it (Apollodorus, Library 3.14.1; Herodotus 8.55). The A-/∅ alternation with TA-NA-TE on ZA 10a recurs in A-PA-RA-NE/PA-RA-NE, A-MI-TA/MI-TA and A-DU/DU. Rivals: a form of TA-NA-TE Tanāt (√t-n-n, Tinnit), which heads the ZA 10a list; Hurrian Atana (Monti 2017, 451). See A-TA-NA-JE.
+ZA 10a: A-TA-NA-TE 1, fourth in a list headed by TA-NA-TE 2. ʾAtanat 'She-who-gives' (di Mino, Ya Diktu 20): feminine \*yātanat of √y-t-n 'to give' with y &gt; ʾ, final E a dead vowel after t; Phoenician preserves the y- in BʿLYTN Baʿal-yatōn 'Baʿal has given'. Greek attests the weakened form: Mycenaean a-ta-na-po-ti-ni-ja (KN V 52), Doric Ἀθάνα, Ionic Ἀθήνη, the name of 'a common Greek goddess dating from Minoan times' and 'pre-Greek' like her (Beekes 2010, 29). Diodorus reports the myths the Cretans tell: Zeus begot Athena in Crete, and men credit her with 'the gift to mankind of the domestication and cultivation of the olive-tree' (5.72.3, 5.73.7, 5.77.3). At Athens she planted the olive and won the land by it (Apollodorus, Library 3.14.1; Herodotus 8.55). The A-/∅ alternation with TA-NA-TE on ZA 10a recurs in A-PA-RA-NE/PA-RA-NE, A-MI-TA/MI-TA and A-DU/DU. Rivals: a form of TA-NA-TE Tanāt (√t-n-n, Tinnit), which heads the ZA 10a list; Hurrian Atana (Monti 2017, 451). See A-TA-NA-JE.
 
 ### Cognates
 

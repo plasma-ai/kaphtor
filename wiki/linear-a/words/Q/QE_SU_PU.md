@@ -12,7 +12,7 @@ confidence_score: 0.45
 reading: "qaššāpu"
 attestations: ["HT87"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # QE-SU-PU
@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-HT 87, a register of cult personnel: an occupational title in the name slot with an allocation of 1, among Hurrian names (PI-TA-KE-SI, DI-KI-SE) and NWS ones (JA-RE-MI). √k-š-p / √q-š-p 'practise sorcery': Akk. kaššāpu/qaššāpu 'sorcerer', a qattāl agent noun; Heb. məkaššēp (Deut 18:10), fem. məkaššēpāh (Exod 22:17). Š is written S and the geminate šš single. QE writes q, its primary value, which sets the word apart from √k-s-p 'silver' (kaspu), spelled with KA. Exod 7:11 names the məkaššəpîm beside the ḥăkāmîm and ḥarṭummîm, palace specialists of the kind HT 87 lists. One attestation.
+HT 87, a register of cult personnel: an occupational title in the name slot with an allocation of 1, among Hurrian names (PI-TA-KE-SI, DI-KI-SE) and NWS ones (JA-RE-MI). √k-š-p / √q-š-p 'practise sorcery': Akk. kaššāpu/qaššāpu 'sorcerer', a qattāl agent noun; Heb. məkaššēp (Deut 18:10), fem. məkaššēpāh (Exod 22:17). Š is written S and the geminate šš single. QE writes q, its primary value, which sets the word apart from √k-s-p 'silver' (kaspu), spelled with KA. Exod 7:11 has the məkaššəpîm beside the ḥăkāmîm and ḥarṭummîm, palace specialists of the kind HT 87 lists. One attestation.
 
 ### Cognates
 
@@ -83,7 +83,7 @@ di Mino
 
 ### Note
 
-HT 87, a register of cult personnel, in the name slot with 1: Akkadian kaššāpu/qaššāpu 'sorcerer', Hebrew məkaššēp (Deut 18:10). See the lexicon entry.
+HT 87, a register of cult personnel, in the name slot with 1: Akkadian kaššāpu/qaššāpu 'sorcerer', Hebrew məkaššēp (Deut 18:10).
 
 ### Co-occurring lexicon words
 

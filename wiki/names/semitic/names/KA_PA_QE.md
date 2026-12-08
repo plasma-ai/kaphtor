@@ -8,7 +8,7 @@ form: "KA-PA-QE"
 reading: "kapar qē(pu)"
 attestations: ["HT6a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # KA-PA-QE
@@ -40,7 +40,7 @@ HT 6a .4–5 KA-PA-QE 5¾, KA ending .4 and PA-QE heading .5, all three signs wh
 
 ## As a name
 
-HT 6a .4–5 KA-PA-QE 5¾, whole (GORILA I 13), the last fig entry under KA-PA. KA-PA 'village' with QE for QE-PU qēpu 'commissioner' (CAD Q 264). See the lexicon entry. Rival: 'the village: measures (qê)'.
+HT 6a .4–5 KA-PA-QE 5¾, whole (GORILA I 13), the last fig entry under KA-PA. KA-PA 'village' with QE for QE-PU qēpu 'commissioner' (CAD Q 264). Rival: 'the village: measures (qê)'.
 
 ## Cognates
 

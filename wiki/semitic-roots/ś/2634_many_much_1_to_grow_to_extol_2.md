@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "2634"
 created: 2026-11-03T12:43:04Z
-updated: 2026-11-03T12:43:04Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *ŝaggīʾ-: 'many, much' 1, 'to grow; to extol' 2
@@ -41,6 +41,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-HALOT 1305 sets the verb śgʾ (by-forms śgh, śgg) and the adjective śaggīʾ in one root, with Phoenician carrying both.
+HALOT 1305 sets the verb śgʾ (by-forms śgh, śgg) and the adjective śaggīʾ in one root, with Phoenician attesting both.
 
 <!-- END kaphtor:record -->

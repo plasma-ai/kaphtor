@@ -8,7 +8,7 @@ form: "U-SU"
 reading: "ʾUšu"
 attestations: ["HT117a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # U-SU
@@ -39,7 +39,7 @@ HT 117a: a counted roster item, quantity 1 within KU-RO 10. Amarna Ušu (EA 148,
 
 ## As a name
 
-The Amarna toponym usu (EA 121) can name a roster person by origin: HT117b labels personnel by gentilic (DI-KI-SE 'the Diktaian'), and U-DI-MI (ʾUdmī, man of Udum) sits on the same face. A worker from Ušu.
+The Amarna toponym usu (EA 121) can designate a roster person by origin: on HT117b, personnel are listed by gentilic (DI-KI-SE 'the Diktaian'), and U-DI-MI (ʾUdmī, man of Udum) sits on the same face. A worker from Ušu.
 
 ## Cognates
 

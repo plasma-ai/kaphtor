@@ -8,7 +8,7 @@ id: "MARO Avas 001"
 site_code: "MARO"
 type_code: "Avas"
 created: 2026-11-18T19:49:10Z
-updated: 2026-11-18T19:49:10Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # MARO Avas 001
@@ -46,7 +46,7 @@ di Mino's reading, CANDIDATE, incomplete; 2 words.
 |  | 492 | 038-046-023 | e-su-ti | e-su-ti |  | CANDIDATE, emended text |  | Reads e-su-ti (-u-ti / -o-ti class ending). |
 |  | 492 | 044-027-097-023 | se-si-ro-ti | se-si-ro-ti |  | CANDIDATE, emended text |  | Valério emends corpus 068 to 097 = ro, giving -ro-ti form se-si-ro-ti (corpus: se-si-nu₂-ti). |
 
-Complete two-word Maroni vessel inscription pairing two -ti forms: e-su-ti \| se-si-ro-ti (Valério 2016, Table 5.20).
+Complete two-word Maroni vessel inscription consisting of two -ti forms: e-su-ti \| se-si-ro-ti (Valério 2016, Table 5.20).
 
 ## Metadata
 

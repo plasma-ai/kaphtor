@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "1730"
 created: 2026-10-22T17:38:31Z
-updated: 2026-10-22T17:38:31Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *pVl-: 'break, crush'
@@ -39,6 +39,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-Arabic falla l-ǧayša 'he defeated the army' is a use of falla 'he broke' (Lane 2433); Sab tflw 'flee in disorder' answers Arabic infalla 'was routed' (SD 44).
+Arabic falla l-ǧayša 'he defeated the army' is a use of falla 'he broke' (Lane 2433); Sab tflw 'flee in disorder' corresponds to Arabic infalla 'was routed' (SD 44).
 
 <!-- END kaphtor:record -->

@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "incomplete"
 words: ["*306-TU", "*324-DI-RA", "DI-NA-U", "KA-*305", "KU-RO", "PA-DE", "QE-PU", "TA-I"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # HT9b
@@ -92,7 +92,7 @@ Unicode (Linear A block):
 
 ### Notes
 
-Verso of HT9a: the same roster with smaller amounts, under a ruled heading. The second entry is A-SI; Younger allows A-RU, the HT9a name, which the image does not favour. KA-\*305 ka-ḏā 'likewise' heads the repeated roster. Arithmetic exact: 3+3+8+2+2+2+4 = 24.
+Verso of HT9a: the same roster with smaller amounts, under a ruled heading. The second entry is A-SI; Younger allows A-RU, the HT9a name, which the image does not support. KA-\*305 ka-ḏā 'likewise' heads the repeated roster. Arithmetic exact: 3+3+8+2+2+2+4 = 24.
 
 ### Source
 

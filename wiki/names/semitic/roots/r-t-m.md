@@ -6,7 +6,7 @@ tags: ["names", "root", "semitic"]
 kind: "name_root"
 id: "semitic:r-t-m"
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-13T18:49:28Z
 ---
 
 # r-t-m
@@ -27,6 +27,6 @@ updated: 2026-11-11T23:39:03Z
 
 | Name | Reading | Meaning | Documents |
 |---|---|---|---|
-| [[wiki/names/semitic/names/RI_TA_MA\|RI-TA-MA]] | Ritmā | personal name, 'broom (bush)' | 1 |
+| [[wiki/names/semitic/names/RI_TA_MA\|RI-TA-MA]] | Ritma | personal name, 'broom (bush)' | 1 |
 
 <!-- END kaphtor:record -->

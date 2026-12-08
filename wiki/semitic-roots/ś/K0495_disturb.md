@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "K0495"
 created: 2026-10-22T17:38:31Z
-updated: 2026-10-22T17:38:31Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *śVwVś-: 'disturb'
@@ -35,6 +35,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-Syr. šwš D 'to disturb' (CAL s.v. šwš) has š, which does not answer \*ś (Arb. š).
+Syr. šwš D 'to disturb' (CAL s.v. šwš) has š, which does not correspond to \*ś (Arb. š).
 
 <!-- END kaphtor:record -->

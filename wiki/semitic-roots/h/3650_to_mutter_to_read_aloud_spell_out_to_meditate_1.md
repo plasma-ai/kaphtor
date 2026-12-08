@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "3650"
 created: 2026-11-04T02:29:02Z
-updated: 2026-11-04T02:29:02Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *hgy: 'to mutter; to read aloud, spell out; to meditate' 1, 'count, enumeration' 2
@@ -40,6 +40,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-HALOT 237 sets Arabic hajāʷ 'to mutter a recitation, to spell out' beside Hebrew hgh; Syriac hegyā 'a syllable' (Payne Smith 99) and Mandaic hugyana 'letter' (HALOT 238) answer Arabic ḥurūf al-hijāʾ 'letters of the alphabet' (BK 2 1396). Arabic hajā 'to satirize' (Lane 3042; BK 2 1396) is another sense.
+HALOT 237 sets Arabic hajāʷ 'to mutter a recitation, to spell out' beside Hebrew hgh; Syriac hegyā 'a syllable' (Payne Smith 99) and Mandaic hugyana 'letter' (HALOT 238) correspond to Arabic ḥurūf al-hijāʾ 'letters of the alphabet' (BK 2 1396). Arabic hajā 'to satirize' (Lane 3042; BK 2 1396) is another sense.
 
 <!-- END kaphtor:record -->

@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "complete"
 words: ["*301", "*305-RU", "DA-RE", "DA-RI-DA", "KU-NI-SU", "ME-ZA", "SA-MA", "U-*325-ZA"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # HT10a
@@ -87,7 +87,7 @@ Unicode (Linear A block):
 
 ### Notes
 
-KU-NI-SU · 'emmer' heads the list and names its commodity, as no logogram does; the entries total 58.
+KU-NI-SU · 'emmer' heads the list and designates its commodity, as no logogram does; the entries total 58.
 
 ### Source
 

@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "mattitt(u)"
 attestations: ["HTZd155", "HTZd157+156"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # MA-TI-TI
@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-HT Zd 155 and HT Zd 157, each time right before A319 with no divider before MA; the cut rests on the ending the two graffiti share (Duhoux 1978, §29 A6). Heb. mattat 'gift' &lt; \*mattant, Ph. mtt (HALOT 656). MA-TI-TI writes the i-grade \*mattint- &gt; mattitt-, the final TI a dead vowel. WI-JA-SU on HT Zd 157 and NA-MA Naʿma on HT Zd 155 name the recipient. The rival √š-m-ṭ 'release' parse needs TI-TI to write a geminate. See NA-TU-\*301-NE.
+HT Zd 155 and HT Zd 157, each time right before A319 with no divider before MA; the cut rests on the ending the two graffiti share (Duhoux 1978, §29 A6). Heb. mattat 'gift' &lt; \*mattant, Ph. mtt (HALOT 656). MA-TI-TI writes the i-grade \*mattint- &gt; mattitt-, the final TI a dead vowel. WI-JA-SU on HT Zd 157 and NA-MA Naʿma on HT Zd 155 designate the recipient. The rival √š-m-ṭ 'release' parse needs TI-TI to write a geminate. See NA-TU-\*301-NE.
 
 ### Cognates
 

@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "4701"
 created: 2026-11-10T04:32:36Z
-updated: 2026-11-10T04:32:36Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *ndd: 'impurity, filth'
@@ -36,6 +36,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-HALOT 672 asks whether Arabic naḏa 'to urinate' belongs here. Homonym of 2584 \*ndd 'burn; take unawares'.
+In HALOT 672, the editors ask whether Arabic naḏa 'to urinate' belongs here. Homonym of 2584 \*ndd 'burn; take unawares'.
 
 <!-- END kaphtor:record -->

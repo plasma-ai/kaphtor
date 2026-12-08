@@ -8,7 +8,7 @@ form: "NU-RO"
 reading: "nūr-"
 attestations: ["KAMZb1", "INZb1"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # NU-RO
@@ -36,11 +36,11 @@ updated: 2026-11-11T23:39:03Z
 
 ## Note
 
-IN Zb 1 and KAM Zb 1, the sole word on two clay vessels, from Kamilari and an unknown site, with no sentence context. nūr- 'light, fire', √n-w-r: Ug. nwr /nāra/, /yanūr-/ 'to be bright, shine' (Huehnergard 2012, 50), BH nēr 'lamp'. On a votive vessel nūru 'Light' addresses a god, as in the epithets of Shamash. Rival: a name on nūr, as Mari nu-ur-me-er, Emar nu-ri-ᵈda-gan, Ugarit nu-ri-ia-nu (GlOS 2, 114). Two attestations. See \*301-U-RA.
+IN Zb 1 and KAM Zb 1, the sole word on two clay vessels, from Kamilari and an unknown site, with no sentence context. nūr- 'light, fire', √n-w-r: Ug. nwr /nāra/, /yanūr-/ 'to be bright, shine' (Huehnergard 2012, 50), BH nēr 'lamp'. On a votive vessel the worshipper addresses a god as nūru 'Light', as in the epithets of Shamash. Rival: a name on nūr, as Mari nu-ur-me-er, Emar nu-ri-ᵈda-gan, Ugarit nu-ri-ia-nu (GlOS 2, 114). Two attestations. See \*301-U-RA.
 
 ## As a name
 
-IN Zb 1 and KAM Zb 1, the sole word on two clay vessels: nūr- 'Light', √n-w-r, addressing a god, as in the epithets of Shamash; Ugaritic nr 'light' (DULAT 633), Akkadian nūru. Rival: a name on nūr, as Mari nu-ur-me-er (GlOS 2, 114). See the lexicon entry.
+IN Zb 1 and KAM Zb 1, the sole word on two clay vessels: nūr- 'Light', √n-w-r, used to address a god, as in the epithets of Shamash; Ugaritic nr 'light' (DULAT 633), Akkadian nūru. Rival: a name on nūr, as Mari nu-ur-me-er (GlOS 2, 114).
 
 ## Cognates
 

@@ -8,7 +8,7 @@ form: "DI-JA-I"
 reading: "Diʾyay"
 attestations: ["HT29"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # DI-JA-I
@@ -40,7 +40,7 @@ HT 29 .3 DI-JA-I 2, all three signs whole, in a list of names counted in ones an
 
 ## As a name
 
-HT 29 .3 DI-JA-I 2, at the head of the line, on a tablet written over an erasure (GORILA I 55). Diʾyay 'Kite': Ugaritic dỉy, a raptor (DULAT 257), Hebrew dāʾâ and dayyâ (HALOT 207, 220), the Safaitic names dʾy and dʾyt (Harding 1971, 233; Dirbas 2017, 260). See the lexicon entry.
+HT 29 .3 DI-JA-I 2, at the head of the line, on a tablet written over an erasure (GORILA I 55). Diʾyay 'Kite': Ugaritic dỉy, a raptor (DULAT 257), Hebrew dāʾâ and dayyâ (HALOT 207, 220), the Safaitic names dʾy and dʾyt (Harding 1971, 233; Dirbas 2017, 260).
 
 ## Cognates
 

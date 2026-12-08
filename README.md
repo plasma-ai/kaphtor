@@ -7,11 +7,11 @@
 <!-- BEGIN kaphtor:badges -->
   <a href="wiki/linear-a/inscriptions/_index.md"><img alt="corpus: 1,719 records" src="assets/badges/corpus.svg"></a>
   <a href="wiki/linear-a/inscriptions/_index.md"><img alt="translations: 591" src="assets/badges/translations.svg"></a>
-  <a href="wiki/linear-a/words/_index.md"><img alt="lexicon: 791 entries" src="assets/badges/lexicon.svg"></a>
+  <a href="wiki/linear-a/words/_index.md"><img alt="lexicon: 800 entries" src="assets/badges/lexicon.svg"></a>
   <a href="wiki/linear-a/words/_index.md"><img alt="names: 396" src="assets/badges/names.svg"></a>
   <a href="wiki/semitic-roots/_index.md"><img alt="Semitic roots: 5,189" src="assets/badges/semitic-roots.svg"></a>
   <a href="wiki/linear-a/signs/_index.md"><img alt="sign values: 42" src="assets/badges/sign-values.svg"></a>
-  <a href="wiki/aegean/cretan-hieroglyphic/lexicon_index.md"><img alt="CH lexicon: 106 entries" src="assets/badges/ch-lexicon.svg"></a>
+  <a href="wiki/aegean/cretan-hieroglyphic/lexicon_index.md"><img alt="CH lexicon: 165 entries" src="assets/badges/ch-lexicon.svg"></a>
   <br>
   <a href="https://github.com/plasma-ai/kaphtor/actions/workflows/gate.yml"><img alt="gate" src="https://github.com/plasma-ai/kaphtor/actions/workflows/gate.yml/badge.svg"></a>
   <a href="LICENSE"><img alt="code: Apache-2.0" src="assets/badges/code.svg"></a>
@@ -44,6 +44,15 @@ The case for the readings is set out in [Opening Linear A](https://plasma.ai/res
 [10.5281/zenodo.24841119](https://doi.org/10.5281/zenodo.24841119); all versions
 [10.5281/zenodo.21903481](https://doi.org/10.5281/zenodo.21903481)), the grammar of the peak
 sanctuary libation formula.
+
+**Statistical verification:** The shipped twelve-test probabilistic suite
+([models/language-id-kernel/README.md](models/language-id-kernel/README.md)) and five-command adversarial workbench
+([ferrara-vetting-guide.md](models/language-id-kernel/ferrara-vetting-guide.md)) evaluate Linear A under strict agreed
+Linear B sign values alone, calibrated on Mycenaean Linear B → Greek. Unanchored form-only matching—both bulk
+consonant-skeleton lookup ([docs/shoresh-preregistration.md](docs/shoresh-preregistration.md) §0) and whole-corpus CV
+word-shape models (Tests A & B)—is already logged as null; language identification rests on meaning-locked
+pre-linguistic anchors (Tests D, J, K) and lexicon-free bound-affix morphology (Test I), stress-tested under
+backward-projection corruption and independent SigLA segmentation (Test L).
 
 > I opened this record so that anyone can test the decipherment, inscription by inscription and root by root. Every
 > reading stands beside its evidence, its tier and its rivals.
@@ -101,10 +110,10 @@ licence. [Repository guidance](docs/_index.md) covers how to read, contribute to
 Beside Linear A, kaphtor maintains a structured **Cretan Hieroglyphic** reference layer
 ([browse wiki](wiki/aegean/cretan-hieroglyphic/_index.md), [data](data/linear-a/cretan-hieroglyphic/_index.md)):
 129 signs with CHIC p. 17 labels and PUA codepoints, 397 inscriptions (331 CHIC + 64 post-CHIC finds, Archanes formula,
-and Arkalochori axe), a [106-entry tiered lexicon](wiki/aegean/cretan-hieroglyphic/lexicon_index.md) (1 `PROBABLE`, 6
-`CANDIDATE`, 77 `SPECULATIVE`, 22 `UNASSIGNED` controls), and [74 tiered readings](wiki/aegean/cretan-hieroglyphic/translations.md).
+and Arkalochori axe), a [165-entry tiered lexicon](wiki/aegean/cretan-hieroglyphic/lexicon_index.md) (1 `PROBABLE`, 6
+`CANDIDATE`, 113 `SPECULATIVE`, 45 `UNASSIGNED` controls), and [93 tiered readings](wiki/aegean/cretan-hieroglyphic/translations.md).
 An isolated, zero-LLM evaluation suite ([`models/cretan-hieroglyphic-kernel/`](models/cretan-hieroglyphic-kernel/README.md))
-benchmarks Cretan Hieroglyphic on the 7-family bound-affix ruler with `n = 289` power ceilings, anchor corruption curves,
+benchmarks Cretan Hieroglyphic on the 7-family bound-affix ruler with `n = 279` power ceilings, anchor corruption curves,
 and a `CHIC → Post-CHIC` holdout while keeping `merge_into_linear_a: false` and `promotion_allowed: false`.
 
 ## Run your first query
@@ -212,9 +221,9 @@ $linear-a-decipherment Read IO Za 2 and list the rival readings of each word.
 <details>
 <summary>Set up the environment, run the gate, and find your way around the repository.</summary>
 
-The tooling requires [uv](https://docs.astral.sh/uv/) and Python 3.11 or later. All PDFs, every `.jsonl` data file
-and the JSON data files over 1 MB are stored with Git LFS (the rules are in `.gitattributes`): in a clone made
-before Git LFS was installed, run `git lfs install`, then `git lfs pull`.
+The tooling requires [uv](https://docs.astral.sh/uv/) and Python 3.11 or later; the CI gate runs uv 0.13.15. All
+PDFs, every `.jsonl` data file and the JSON data files over 1 MB are stored with Git LFS (the rules are in
+`.gitattributes`): in a clone made before Git LFS was installed, run `git lfs install`, then `git lfs pull`.
 
 From the repository root, set up the environment and the pre-commit hooks, then run the repository gate:
 
@@ -243,7 +252,7 @@ pre-linguistic channels: standalone arithmetic/vessel/grain anchors at a **~794,
 `Z_perm = +7.37`, `p = 0.00010`, 0/10,000 consonant-grid permutations—holding across all eight leave-one-out
 ablations, after dropping the three trade-loan suspects at `~1,860 : 1`, and on pure arithmetic `KU-RO`/`KI-RO` alone
 at `p = 0.00640`), blind accounting-only discovery from Corazza–Ferrara (2021) fractions (`KU-RO` #1 with `9` exact
-sums; accounting triad ranks Semitic #1 at `Z = +2.86, p = 0.01280`, modest `ΔLL = +0.551` on 3 shared `K–R` words),
+sums; accounting triad ranks Semitic #1 at `Z = +3.22, p = 0.00500`, modest `ΔLL = +0.691` on 3 shared `K–R` words),
 backward-projection stress-testing (`8/8` Test D and `7/7` Test J leave-one-series-out drops pass `p_perm <= 0.05`;
 `99.67%` Semitic rank-1 win rate at 20% random consonant-series corruption on Test D),
 commodity ligature acrophony (`Z_perm = +5.53`, `p = 0.00010`), Palaikastro dialectal sound-law coherence (`5/5` minimal
@@ -287,22 +296,22 @@ The repository ships two complementary, zero-LLM, deterministic frameworks:
   - **J (Zero-Curation Dictionary Audit):** replaces hand-curated anchor synsets with automated regex extraction over
     shipped open dictionaries (Akkadian/Hebrew, LSJ Greek, and CC0 ePSD2 Sumerian as a non-Semitic Bronze Age isolate
     control) under 10,000 consonant-grid swaps and concept-label shuffling; calibrates Linear B as Greek (`n = 6`:
-    `0.00010 / 0.01389`; `EXT9`: `481:1`, `0.00010 / 0.00020`; Semitic rejected `0.115 / 0.293`) and identifies Linear A
-    as Semitic across signed `FULL_8` (`ΔLL = +4.05`, `p_perm = 0.00010`, `p_concept = 0.02520` standalone; `0.00893` on
-    the pre-Sumerian 5-language panel), deduplicated `LA_DEDUP_7` (`76.9:1`, `p_concept = 0.01111`), purest strict-LB
-    `LA_DEDUP_9` including blind untranslated `DA-RO-PA` (`HT 38 *403-VS`: `47.6:1`, `p_perm = 0.00010`,
-    `p_concept = 0.00390`; Greek `0.626`, Sumerian `0.663`), and sensitivity tiers folding `AB 56 / PA₃ → PA`
-    (`LA_DEDUP_12`: `66.7:1`, `p_perm = 0.00010`, `p_concept = 0.00180`; `LA_DEDUP_14` adding `PA-RA` header & `MA+RU`
-    monogram: `101.8:1`, `p_perm = 0.00020`, `p_concept = 0.00920`, with `K`-free `LA_DROPK_5` passing `p_perm = 0.01640`,
-    `p_concept = 0.217`).
+    `0.00010 / 0.01389`; `EXT9`: `481:1`, `0.00010 / 0.00020`; Semitic rejected `0.222 / 0.392`) and identifies Linear A
+    as Semitic across signed `FULL_8` (`ΔLL = +4.13`, `p_perm = 0.00020`, `p_concept = 0.01409` standalone; `0.00893` on
+    the pre-Sumerian 5-language panel), deduplicated `LA_DEDUP_7` (`74.1:1`, `p_concept = 0.00556`), purest strict-LB
+    `LA_DEDUP_9` including blind untranslated `DA-RO-PA` (`HT 38 *403-VS`: `36.0:1`, `p_perm = 0.00030`,
+    `p_concept = 0.01310`; Greek `0.626`, Sumerian `0.663`), and sensitivity tiers folding `AB 56 / PA₃ → PA`
+    (`LA_DEDUP_12`: `46.8:1`, `p_perm = 0.00030`, `p_concept = 0.00690`; `LA_DEDUP_14` adding `PA-RA` header & `MA+RU`
+    monogram: `52.9:1`, `p_perm = 0.00030`, `p_concept = 0.11569`, with `K`-free `LA_DROPK_5` passing `p_perm = 0.04200`,
+    `p_concept = 0.900`).
   - **K (Corazza–Ferrara Fractions & Blind Accounting):** applies Corazza et al. (2021, *JAS* 125: 105214) `A700`
     fraction values to raw Aegean Unicode numerals (`data/linear-a/corpus.json`): verifies `0` strict `> 1`
     compound-fraction violations across `55` compound fractions (resolving `HT 27a` `JE+B = 19/20`, vs Bennett legacy
     `13/12 > 1`), emits a 5-item language-free 3D/RTI epigraphic conflict ledger (including `HT 123+124a` `*308`-column
     `H = A + 1/4`), blindly discovers `KU-RO` at rank #1 (`9` exact integer sums vs `<= 1` for any other token), and
     scores *only* accounting words against open dictionaries (Linear B `TO-SO`/`O-PE-RO` → Greek `Z = +2.48, p = 0.01440`;
-    Linear A deduplicated `KU-RO`/`KI-RO` → Semitic #1 `Z = +3.15, p = 0.01480, ΔLL = +1.190`, rejecting LSJ Greek at
-    `p = 0.05439`; full triad `KU-RO`/`PO-TO-KU-RO`/`KI-RO` → Semitic #1 `Z = +2.86, p = 0.01280, ΔLL = +0.551`).
+    Linear A deduplicated `KU-RO`/`KI-RO` → Semitic #1 `Z = +3.44, p = 0.00720, ΔLL = +1.214`, rejecting LSJ Greek at
+    `p = 0.05439`; full triad `KU-RO`/`PO-TO-KU-RO`/`KI-RO` → Semitic #1 `Z = +3.22, p = 0.00500, ΔLL = +0.691`).
   - **L (Backward-Projection Stress-Testing & Negative Controls):** operationalizes Steele & Meißner (2017) and
     Salgarella (2020) alongside Valério & Ferrara (2020) and Ferrara, Montecchi & Valério (2022) on CH↔LA continuity:
     on Salgarella & Castellan's independent SigLA word segmentation (`sigla_db.json`, `686` words / `495` types),
@@ -365,9 +374,11 @@ python3 models/language-id-kernel/kaphtor_kernel.py calibrate --n-perm 10000
     headwords and glosses, Perseus Diodorus Books 1–5, EUPT Ugaritic and LiLa LatInfLexi Latin
     (CC BY-SA 4.0 / CC BY 4.0 / CC0 1.0); ORACC Ugarit, Amarna and Idrimi editions (CC BY-SA 3.0); OSHB Hebrew and TLHdig 0.3
     Anatolian/Hurrian/Hattic (CC BY 4.0); ORACC Akkadian/Sumerian and ePSD2 Sumerian lexicon (CC0 1.0); and
-    Pylos/Knossos Linear B tokens (CC BY-NC-SA 4.0, non-commercial)
+    Pylos/Knossos Linear B tokens plus the firewalled Linear B onomasticon control layer (3,537 entries, 625 curated
+    overrides, 1,897 source-level comparisons; CC BY-NC-SA 4.0 DAMOS telemetry / CC BY 4.0 schema and overrides,
+    non-commercial)
 - `docs/`: the repository's rules and methods, and the corpus guides, starting with [docs/anatomy.md](docs/anatomy.md)
-- `models/`: replicable probabilistic and statistical models, starting with [models/language-id-test/_index.md](models/language-id-kernel/_index.md) and [models/cypro-minoan-test/_index.md](models/cypro-minoan-kernel/_index.md)
+- `models/`: replicable probabilistic and statistical models, starting with [models/language-id-kernel/_index.md](models/language-id-kernel/_index.md), [models/cypro-minoan-kernel/_index.md](models/cypro-minoan-kernel/_index.md), and [models/cretan-hieroglyphic-kernel/_index.md](models/cretan-hieroglyphic-kernel/_index.md)
 - `assets/`: Noto Sans fonts for the Aegean scripts (OFL 1.1) and the README banner
 - `tools/`: the Python package (`import tools`) behind the `kaphtor` command, described in
   [tools/README.md](tools/README.md)

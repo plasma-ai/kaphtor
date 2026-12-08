@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "complete"
 words: ["A-DU", "DA-ME", "DI-DE-RU", "KU-NI-SU", "MI-NU-TE", "QE-RA₂-U", "SA-RU"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # HT95b
@@ -82,7 +82,7 @@ Unicode (Linear A block):
 
 Context: Ration ledger headed A-DU adû 'work assignment, ration'—same six category words as recto (HT95a) with adjusted quantities, all standardized to 10 units except possible lost entry at break
 
-Verso of HT95a. Same six allocation categories as recto but with different quantities—recto has SA-RU 20 and QE-RA₂-U 7; verso standardizes all to 10. The recto header DA-DU-MA-TA · GRA names the institution and commodity (grain); the verso header A-DU adû names the rations account (CAD A/1 135; Draffkorn 1959, 152–54). Together the two sides set one list under two headings, a district (recto) and the rations (verso). The fragment markers between SA-RU and DA-ME indicate at least one lost entry. All six categories match exactly between recto and verso—the same allocation vocabulary in a different fiscal context.
+Verso of HT95a. Same six allocation categories as recto but with different quantities—recto has SA-RU 20 and QE-RA₂-U 7; on the verso all are standardized to 10. The recto header DA-DU-MA-TA · GRA gives the institution and commodity (grain); the verso header A-DU adû designates the rations account (CAD A/1 135; Draffkorn 1959, 152–54). On the two sides, one list stands under two headings, a district (recto) and the rations (verso). The fragment markers between SA-RU and DA-ME indicate at least one lost entry. All six categories match exactly between recto and verso—the same allocation vocabulary in a different fiscal context.
 
 ### Source
 
@@ -100,6 +100,6 @@ Verso of HT95a. Same six allocation categories as recto but with different quant
 
 ## Corpus note
 
-GORILA I 155: .2 \[·\] DA-ME 10, a lone sign GORILA calls hard to read (GRA, another sign or KA), not a divider.
+GORILA I 155: .2 \[·\] DA-ME 10, a lone sign the editors call hard to read (GRA, another sign or KA), not a divider.
 
 <!-- END kaphtor:record -->

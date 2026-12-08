@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "2469"
 created: 2026-10-22T17:38:31Z
-updated: 2026-10-22T17:38:31Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *ḳVṭm-: 'ashes'
@@ -40,6 +40,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-Kogan 2025, 4 takes Akk. diḳmu, diḳmennu as metathetic to Jewish Babylonian Aramaic ḳiṭmā (DJBA 1011), Syriac ḳeṭmā, Mandaic giṭma, and adds Arabic al-qatām- = al-ġubār- 'dust' (TA 33 225, with \*ṭ &gt; t by dissimilation); the Akkadian d- for the t- expected by Geers' Law is unexplained.
+Kogan 2025, 4 takes Akk. diḳmu, diḳmennu as metathetic to Jewish Babylonian Aramaic ḳiṭmā (DJBA 1011), Syriac ḳeṭmā, Mandaic giṭma, and adds Arabic al-qatām- = al-ġubār- 'dust' (TA 33 225, with \*ṭ &gt; t by dissimilation); the Akkadian d- for the t- expected under Geers' Law is unexplained.
 
 <!-- END kaphtor:record -->

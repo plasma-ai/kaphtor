@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "2606"
 created: 2026-10-22T17:38:31Z
-updated: 2026-10-22T17:38:31Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *prŝ: 'to spread out; curtain, divider'
@@ -46,6 +46,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-Left out, their s not answering \*ŝ: Arabic farasa 'to spread' (BK 2, 538); Ugaritic \*/p-r-s/, attested only in derived nouns (DULAT 671).
+Left out, their s not corresponding to \*ŝ: Arabic farasa 'to spread' (BK 2, 538); Ugaritic \*/p-r-s/, attested only in derived nouns (DULAT 671).
 
 <!-- END kaphtor:record -->

@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "kikkᵊrē"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # QE-KU-RE
@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-HT 20 .2–.3 QE-KU-RE · DI ½, whole and undotted, the second entry under PA-RO-SU in a list where every entry takes a fraction (GORILA I 37). kik-kᵊrē, a construct before the commodity sign DI, as Hebrew kikkᵊrê kesep 'talents of silver' (2 Kgs 5:5). QE at its k value; Ugarit writes the word with ka₄, the QA sign (DULAT 430–31). The Hittite texts have kak(k)ari- for the round loaf and the metal disk, 'probably transmitted via Hurrian from Akk. kakkar(t)u' (Puhvel, HED 4, 16). Rival: the name Qaqqaru, spelled QA-QA-RU elsewhere at Haghia Triada. One witness. See QA-KU-RE, KI-KI-RA-JA and KE-KI-RU.
+HT 20 .2–.3 QE-KU-RE · DI ½, whole and undotted, the second entry under PA-RO-SU in a list where every entry takes a fraction (GORILA I 37). kik-kᵊrē, a construct before the commodity sign DI, as Hebrew kikkᵊrê kesep 'talents of silver' (2 Kgs 5:5). QE at its k value; at Ugarit the word is written with ka₄, the QA sign (DULAT 430–31). The Hittite texts have kak(k)ari- for the round loaf and the metal disk, 'probably transmitted via Hurrian from Akk. kakkar(t)u' (Puhvel, HED 4, 16). Rival: the name Qaqqaru, spelled QA-QA-RU elsewhere at Haghia Triada. One witness. See QA-KU-RE, KI-KI-RA-JA and KE-KI-RU.
 
 ### Cognates
 

@@ -12,7 +12,7 @@ confidence_score: 0.55
 reading: "ḥayyā"
 attestations: ["PEZc4", "SYZa2"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # A-JA
@@ -49,7 +49,7 @@ PE Zc 4 A-JA ≈ JA-SI, inked, and SY Za 2, the last group of the formula, after
 |---|---|
 | Hebrew | חַי ḥay "alive", חַיִּים ḥayyīm "life" |
 | Ugaritic | ḥyw "to live" |
-| Mari | West Semitic ḥaya "lives" is written both ha-ia- and a-ia-; Late Old Babylonian Alalakh likewise alternates ha-ia- and a-ia- in the same name (Weeden 2009, 96–100) |
+| Mari | West Semitic ḥaya "lives" is written both ha-ia- and a-ia-; Late Old Babylonian scribes at Alalakh likewise alternate ha-ia- and a-ia- in the same name (Weeden 2009, 96–100) |
 | Akkadian | The Mesopotamian god Haya is written dḫa-ià; Aya is an independently attested goddess |
 
 ### Source

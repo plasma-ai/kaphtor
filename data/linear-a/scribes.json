@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "description": "One entry per scribe label of corpus.json's `scribe` field and of `scribe_also`, which names a second scribe on the same record. A scribe's records are the corpus records that carry the label in either field; none are listed here. Hand-edited.",
+  "description": "One entry per scribe label of corpus.json's `scribe` field and of `scribe_also`, which gives a second scribe on the same record. A scribe's records are the corpus records that carry the label in either field; none are listed here. Hand-edited.",
   "compiled_by": "di Mino",
   "scribes": {
     "AR Scribe 1": {

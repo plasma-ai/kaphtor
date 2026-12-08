@@ -10,7 +10,7 @@ sign_number: "AB54"
 status: "conventional"
 value: "wa"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T14:05:08Z
 ---
 
 # WA
@@ -58,5 +58,6 @@ updated: 2026-12-07T02:51:06Z
 | [[wiki/linear-a/words/W/WA\|WA]] | (logogram) | CANDIDATE |
 | [[wiki/linear-a/words/W/WA_star362\|WA-\*362]] | waynu | SPECULATIVE |
 | [[wiki/linear-a/words/W/WA_DI_NI\|WA-DI-NI]] | Waḏnī | SPECULATIVE |
+| [[wiki/linear-a/words/W/WA_TU_MA_RE\|WA-TU-MA-RE]] | wa-Tumar | SPECULATIVE |
 
 <!-- END kaphtor:record -->

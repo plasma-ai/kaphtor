@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "4318"
 created: 2026-11-04T02:29:02Z
-updated: 2026-11-04T02:29:02Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *šalṭ-: 'quiver, bow-case'
@@ -38,6 +38,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-AHw 1151 (apud HALOT 1522) takes Akk. šalṭu as an Aramaic loan; HALOT calls the loan uncertain.
+AHw 1151 (apud HALOT 1522) takes Akk. šalṭu as an Aramaic loan; the HALOT editors call the loan uncertain.
 
 <!-- END kaphtor:record -->

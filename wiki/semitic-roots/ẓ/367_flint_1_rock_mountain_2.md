@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "367"
 created: 2026-10-24T15:25:56Z
-updated: 2026-10-24T15:25:56Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *ṯ̣u/ir-: 'flint' 1, 'rock, mountain' 2
@@ -48,6 +48,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-PCS \*ṯ̣ūr- 'mountain' (Ug. ɣr, Hbr. ṣūr, Syr. ṭūrā, Sab. ṯ̣wr) is derived from \*ṯ̣Vrr- 'flint' (Kogan 2011, 190). Ugaritic writes the toponym ṣr 'Tyre' with ṣ, as Hebrew and Phoenician do (DULAT 779); the common noun is ɣr.
+PCS \*ṯ̣ūr- 'mountain' (Ug. ɣr, Hbr. ṣūr, Syr. ṭūrā, Sab. ṯ̣wr) is derived from \*ṯ̣Vrr- 'flint' (Kogan 2011, 190). In Ugaritic the toponym ṣr 'Tyre' is written with ṣ, as in Hebrew and Phoenician (DULAT 779); the common noun is ɣr.
 
 <!-- END kaphtor:record -->

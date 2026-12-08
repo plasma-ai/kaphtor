@@ -1846,8 +1846,9 @@ def query(args: argparse.Namespace) -> None:
                 filters.append(condition)
                 basis, order = f", {basis}", "match_basis, "
             where = " AND ".join(filters) if filters else "TRUE"
-            run(con, f"""SELECT reference, substr(surface, 1, 160) AS text,
-                                  substr(consonantal, 1, 160) AS consonantal,
+            # The whole verse: points and accents are code points of their own, so a fixed-length
+            # cut ends a pointed verse words before its consonantal text.
+            run(con, f"""SELECT reference, surface AS text, consonantal,
                                   token_count, source_url{basis}
                            FROM hebrew_verses WHERE {where}
                            ORDER BY {order}book_order, reference LIMIT {args.limit}""", args.json)

@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "Wild-rēmti"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # WI-RA-RE-MI-TE
@@ -81,6 +81,6 @@ di Mino; Lane; Lisān al-ʿArab; CAD I/J; CAD R; DULAT
 
 ### Note
 
-ZA 9 .6 WI-RA-RE-MI-TE \*21F 1, a recipient of one ewe (GORILA III 167). Wild-rēmti: wild 'young one', Akkadian wildu, wilid bītim (CAD I/J 71), Arabic wild (Lane 2966), + rēmti 'wild cow', Akkadian rīmtu, fRīmtum (CAD R 358–359). See the lexicon entry.
+ZA 9 .6 WI-RA-RE-MI-TE \*21F 1, a recipient of one ewe (GORILA III 167). Wild-rēmti: wild 'young one', Akkadian wildu, wilid bītim (CAD I/J 71), Arabic wild (Lane 2966), + rēmti 'wild cow', Akkadian rīmtu, fRīmtum (CAD R 358–359).
 
 <!-- END kaphtor:record -->

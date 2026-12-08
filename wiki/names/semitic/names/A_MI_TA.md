@@ -8,7 +8,7 @@ form: "A-MI-TA"
 reading: "ʾamita"
 attestations: ["ZA10b"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # A-MI-TA
@@ -36,7 +36,7 @@ updated: 2026-11-11T23:39:03Z
 
 ## Note
 
-ZA 10b: A-MI-TA 3 in a quantified list of names. Ug. àmt /ʾamatu/ 'woman slave, handmaid' (Huehnergard 2012, 41), as in amt aṯrt 'handmaid of Asherah' (Gordon 1966b, 91); Akk. amtu, Heb. ʾāmāh. Mari names the same formation: ʾAmat-ʿAštar-an and ʾAmat-Labwa, 'handmaid of Ashtart' and 'of the Lioness' (Gelb 1980, nos. 782–783).
+ZA 10b: A-MI-TA 3 in a quantified list of names. Ug. àmt /ʾamatu/ 'woman slave, handmaid' (Huehnergard 2012, 41), as in amt aṯrt 'handmaid of Asherah' (Gordon 1966b, 91); Akk. amtu, Heb. ʾāmāh. The Mari texts have names of the same formation: ʾAmat-ʿAštar-an and ʾAmat-Labwa, 'handmaid of Ashtart' and 'of the Lioness' (Gelb 1980, nos. 782–783).
 
 ## Cognates
 

@@ -1,7 +1,9 @@
 """The Shoresh modules load and run from this repository alone: each is imported in an isolated interpreter (-I -S:
 no environment, no site-packages) with only the repository on its path, and no module is loaded from outside it or
-the standard library. The semantic
-gate's frozen tagger is checked against the hash A18 froze. No data is read; nothing writes.
+the standard library. The standard library is the interpreter's own path before the repository is added, which under
+-I -S holds nothing else; the repository's .venv is not the repository; paths are compared resolved, since uv may
+reach its Python through a linked folder. The semantic gate's frozen tagger is checked against the hash A18 froze.
+No data is read; nothing writes.
 """
 import hashlib
 import json
@@ -17,13 +19,17 @@ sys.path.insert(0, str(ROOT))
 from tools.core import semantic_gate
 
 PROBE = """
-import json, sys, sysconfig
+import json, os, sys
+stdlib = tuple(os.path.realpath(p) + os.sep for p in sys.path if p)
+repo = os.path.realpath({root!r}) + os.sep
 sys.path.insert(0, {root!r})
 import tools.core.{module} as m
 {calls}
-stdlib = sysconfig.get_paths()["stdlib"]
+def inside(f):
+    f = os.path.realpath(f)
+    return f.startswith(stdlib) or (f.startswith(repo) and not f.startswith(repo + ".venv" + os.sep))
 outside = sorted(f for f in (getattr(mod, "__file__", None) for mod in list(sys.modules.values()))
-                 if f and not f.startswith({root!r}) and not f.startswith(stdlib))
+                 if f and not inside(f))
 print(json.dumps({{"result": result, "outside": outside}}))
 """
 

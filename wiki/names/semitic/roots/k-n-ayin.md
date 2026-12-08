@@ -27,6 +27,6 @@ updated: 2026-11-11T23:39:03Z
 
 | Name | Reading | Meaning | Documents |
 |---|---|---|---|
-| [[wiki/names/semitic/names/KA_NA_NI_TI\|KA-NA-NI-TI]] | kanaʿanītī | the Canaanite (ethnonymic designation) | 1 |
+| [[wiki/names/semitic/names/KA_NA_NI_TI\|KA-NA-NI-TI]] | kanaʿanīt | the Canaanite (f.) | 1 |
 
 <!-- END kaphtor:record -->

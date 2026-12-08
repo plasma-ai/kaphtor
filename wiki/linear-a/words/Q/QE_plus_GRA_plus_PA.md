@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.35
 reading: "qemāḥu parīsu"
 created: 2026-11-12T00:26:03Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # QE+GRA+PA
@@ -47,7 +47,7 @@ GRA+PA is the parīsu, half a gur, and QE abbreviates qemāḥu 'flour', as in G
 
 Salgarella lists the group as A 555, 'QE' with 'GRA+PA', a hapax (2020, 135).
 
-Rival: QE names a kind of grain, as the Linear B adjuncts "probably all stand for the initial syllables of Greek adjectives or nouns, intended to differentiate the meaning of the ideograms" (Ventris and Chadwick 1956, 53).
+Rival: QE denotes a kind of grain, as the Linear B adjuncts "probably all stand for the initial syllables of Greek adjectives or nouns, intended to differentiate the meaning of the ideograms" (Ventris and Chadwick 1956, 53).
 
 Weak point: QE as qemāḥu rests on GRA+QE at Haghia Triada, and at Zakros QE stands on GRA+PA on this tablet alone.
 

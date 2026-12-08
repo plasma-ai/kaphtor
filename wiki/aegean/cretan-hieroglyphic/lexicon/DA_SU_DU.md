@@ -12,7 +12,7 @@ reading: "dašudu / *da-su-du"
 attestations: 10
 status: "SPECULATIVE"
 created: 2026-12-03T00:51:40Z
-updated: 2026-12-07T17:00:05Z
+updated: 2026-12-12T16:14:37Z
 ---
 
 # DA*-SU-DU (057-034-056)
@@ -32,6 +32,8 @@ updated: 2026-12-07T17:00:05Z
 | Sign-value basis | 057=da SPECULATIVE; 034=su CANDIDATE; 056=du CANDIDATE |
 | Proposed reading | dašudu / \*da-su-du |
 | Meaning | seal formula (prefixal da- extension of su-du) |
+| Root | ŝ-d-y |
+| Proto-Semitic | \*ŝady- (ID 1804) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
 | Semantic field | formula |
 | Language layer / family | Minoan / Semitic / Unassigned |
@@ -40,13 +42,7 @@ updated: 2026-12-07T17:00:05Z
 
 | Language | Citation |
 |---|---|
-| Ugaritic | Compare tšt 'wish, proposal (?)' (DULAT 869), or da- prefixed form of su-du (šd 'field, estate', DULAT 795–798) |
-
-## Symmetric multi-family rivals
-
-| Family | Assessment |
-|---|---|
-| Luwian/Hurrian/Egyptian | No exact matches |
+| Ugaritic | šd (I) 'open field' (DULAT 795–797), as su-du |
 
 ## Attestations
 
@@ -65,6 +61,6 @@ updated: 2026-12-07T17:00:05Z
 
 ## Notes
 
-Nine seals across Crete, evenly distributed between hard stone and soft steatite, mutually exclusive with the hard-stone formula 036-092-031. Prefixes da- to su-du (counted 6,400 on Knossos bar CHIC_049).
+Seal formula on nine seals (steatite, jasper and carnelian: Mochlos, Palaikastro, Malia, Sitia, Petras and unknown sites), stamped three times on the Malia sealing CHIC_173. It shares a seal with \[044\]-ta\* four times and with ja-ro\*-re twice, PE S (3/4) 01 adding \[036\]-ru\*-re. Without da\*, su-du 'field' is counted 6,400 on the Knossos bar CHIC_049.
 
 <!-- END kaphtor:record -->

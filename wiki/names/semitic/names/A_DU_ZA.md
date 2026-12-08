@@ -1,14 +1,14 @@
 ---
 name: wiki/names/semitic/names/A_DU_ZA
 title: "A-DU-ZA"
-desc: "ʾAddu-ʿazz: ʾAddu-ʿazz (personal name), 'Addu is strong'. Semitic, SPECULATIVE."
+desc: "Ḥaduṯ: personal name, 'New Moon'; a spelling of U-DE-ZA Ḥudeṯ. Semitic, SPECULATIVE."
 tags: ["names", "personal-name", "semitic"]
 kind: "name"
 form: "A-DU-ZA"
-reading: "ʾAddu-ʿazz"
+reading: "Ḥaduṯ"
 attestations: ["PK1"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-13T05:48:48Z
 ---
 
 # A-DU-ZA
@@ -19,37 +19,35 @@ updated: 2026-11-11T23:39:03Z
 
 <!-- BEGIN kaphtor:record -->
 
-**ʾAddu-ʿazz** · ʾAddu-ʿazz (personal name), 'Addu is strong'
+**Ḥaduṯ** · personal name, 'New Moon'; a spelling of U-DE-ZA Ḥudeṯ
 
 | Field | Value |
 |---|---|
 | Kind | [[wiki/names/guide/kinds/people\|Personal name]] |
-| Reading | ʾAddu-ʿazz |
-| Meaning | ʾAddu-ʿazz (personal name), 'Addu is strong' |
+| Reading | Ḥaduṯ |
+| Meaning | personal name, 'New Moon'; a spelling of U-DE-ZA Ḥudeṯ |
 | Language layer | [[wiki/names/semitic/_index\|Semitic]] |
-| Root | [[wiki/names/semitic/roots/ayin-z-z\|ʕ-z-z]] |
-| Proto-Semitic | \*ʕazVz- (#2769) |
+| Root | [[wiki/names/semitic/roots/hh-d-th\|ḥ-d-ṯ]] |
+| Proto-Semitic | \*ḥad(i)ṯ- (#2518) |
 | Reading's standing | SPECULATIVE |
 | Standing as a personal name | SPECULATIVE |
 | Standing of the layer | SPECULATIVE (lexicon_reading) |
-| Source | di Mino; DULAT; Benz 1972; Krahmalkov 2000 |
+| Source | di Mino; DULAT; GlOS 1; HALOT |
 
 ## Note
 
-PK 1 .2 A-DU-ZA 1, the first name below the ruling, after KA-QA 2 and before TA₂-TA-RE 1, in a list of names at 1 each (GORILA I 281). Addu + ʿazz 'strong', the god first as in A-DU-NI-TA-NA and A-DU-KU-MI-NA. ZA writes (ʿa)zz. Ugaritic sets the god before ʿz: mt ʿz 'Mot was strong' (KTU 1.6 VI 17; DULAT 194); cf. Heb. ʾElʿûzay (1 Chr 12:6), Akk. Enlil-ezzu. Phoenician ʿŠTRTʿZ 'ʿAštart is (my) Strength' sets ʿz after the god, beside ʿZBʿL (Benz 1972, 175, 222; Krahmalkov 2000, 392). Rival: hadas 'myrtle' (K0080), which needs ZA for s. One witness.
+PK 1 .2 A-DU-ZA 1, the first name below the ruling, after KA-QA 2 and before TA₂-TA-RE 1, in a list of names at 1 each (GORILA I 281). The name U-DE-ZA Ḥudeṯ 'New Moon' (HT 122), spelled with A for ḥa, as in A-JA ḥayyā, DU for du, and ZA for the final ṯ, its vowel empty. The vowels of the name vary in Semitic too: ḥudṯ, ḥudaṯ, ḥuduṯ (GlOS 1, 232), Ugarit ḫu-da-ši (DULAT 351). On the Petras bar PE Hh 016 the scribe writes the same word in Cretan Hieroglyphic, a₂-du-ṯ, read ḥaduṯ 'new', with its final ṯ in 005, the ancestor of AB 79. Rival: hadas 'myrtle' (K0080), a woman's name as Hebrew Hădassāh (Est 2:7; HALOT 239). One witness.
 
 ## As a name
 
-ʾAddu-ʿazz 'Addu is strong': Addu + ʿazz (semitic_roots 2769), the god first as in A-DU-NI-TA-NA; Ugaritic mt ʕz 'Mot was strong' (DULAT 194). Rival: hadas 'myrtle'.
+Ḥaduṯ 'New Moon', the name U-DE-ZA Ḥudeṯ (HT 122) spelled with A and DU; Ugarit ḥdṯ, syll. ḫu-da-ši (DULAT 351). Rival: hadas 'myrtle', as the name Hădassāh (Est 2:7).
 
 ## Cognates
 
 | Language | Comparison |
 |---|---|
-| Ugaritic | ʕz 'strong'; mt ʕz bʕl ʕz, 1.6 VI 17 (DULAT 193–194) |
-| Hebrew | ʾElʿûzay, 1 Chr 12:6 |
-| Akkadian | Enlil-ezzu, {d}en-lil₂-ez-zu (ORACC) |
-| Amorite | ʿAzz-ʿammi, ʿAzzu (Gelb 1980, 568) |
+| Ugaritic | ḥdṯ (III) PN, syll. ḫu-da-ši, ḫu-dá-ši (DULAT 351) |
+| Amorite | ḫu-du-šu-um, ḫu-du-ši-im, names at Mari, under ḥudṯ, ḥudaṯ, ḥuduṯ 'new moon' (GlOS 1, 232) |
 
 ## Attestations
 

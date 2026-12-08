@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/SA_SU
 title: "SA-SU (019-034)"
-desc: "Cretan Hieroglyphic word SA-SU [019-034], Tier 1 SPECULATIVE: horse, fine linen/alabaster, or moth/stone (enumerated 1 on Malia Palace clay blade CHIC_109; short sibilant stem saturated acr…."
+desc: "Cretan Hieroglyphic word SA-SU [019-034], Tier 1 SPECULATIVE: horse."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
 form: "SA-SU"
 tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.25
-reading: "sāsu / šēš / sīsû"
+reading: "sūsu"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-07T17:00:05Z
-updated: 2026-12-07T17:00:05Z
+updated: 2026-12-09T20:12:21Z
 ---
 
 # SA-SU (019-034)
@@ -30,38 +30,30 @@ updated: 2026-12-07T17:00:05Z
 | Headword | SA-SU |
 | CH sequence | `019-034` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_019\|CH_019]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_034\|CH_034]]) |
 | Sign-value basis | 019=sa PROBABLE; 034=su CANDIDATE |
-| Proposed reading | sāsu / šēš / sīsû |
-| Meaning | horse, fine linen/alabaster, or moth/stone (enumerated 1 on Malia Palace clay blade CHIC_109; short sibilant stem saturated across families) |
-| Root | s-s / š-š |
+| Proposed reading | sūsu |
+| Meaning | horse |
+| Root | s-w-s |
+| Proto-Semitic | \*sVwsVw- {} \*cVwcVw- (ID 2286) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.25) |
-| Semantic field | commodity |
-| Language layer / family | Minoan / Semitic / Semitic / multi-family rival |
+| Semantic field | livestock |
+| Language layer / family | Semitic / Semitic |
 
 ## Cognates & primary sources
 
 | Language | Citation |
 |---|---|
-| Ugaritic | s/śs/św 'horse' (DULAT 760–761); šš, ss (PNs, DULAT 760, 834) |
-| Akkadian | sīsû 'horse' (CAD S 328); sāsu 'moth; a stone' (CAD S 196) |
-| Hebrew | šēš 'alabaster, marble; fine linen; six' (HALOT 1663); sās 'clothes moth' (HALOT 761) |
-| Linear A | GO Wc 1a A-SA-SỤ-MA-I-SẸ (SU and SE dotted; GORILA II 2, unread) |
-
-## Symmetric multi-family rivals
-
-| Family | Assessment |
-|---|---|
-| Luwian | Heavily saturated s-s stems (\*assazza- 'proclaim', \*sazza-) |
-| Hurrian | Saturated s-s stems |
-| Egyptian | šs 'linen, cord, alabaster', zš 'nest', zšꜣ 'prayer' |
+| Ugaritic | s/śs/św 'horse' (DULAT 760–761) |
+| Akkadian | sīsû 'horse' (CAD S 328), EA sūsu (DULAT 760) |
+| Hebrew | סוּס sûs 'horse' (HALOT 746) |
 
 ## Attestations
 
 | Inscription | Site | Object | Material | Face | Sequence |
 |---|---|---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_109\|CHIC_109]] | Malia (Palace) |  |  | a | `019-034 1 003-•\[` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_109\|CHIC_109]] | Malia (Palace) |  |  | a | `019-034 \| 003-•\[` |
 
 ## Notes
 
-Malia Palace two-sided clay blade CHIC_109, face a (HM 1385, CHIC 1996, 159), where the vertical stroke following 019-034 is the numeral 1. Fully readable on core signs, but held at tier 1 because a two-syllable s-s stem is heavily saturated across Semitic, Anatolian, Hurrian, and Egyptian. One attestation.
+Face a of the two-sided clay blade CHIC_109 from the Malia Palace, 019-034 \| 003-•\[, a stroke between sa-su and the broken 003-•\[ (HM 1385; CHIC 1996, 159). Face b has 036-092\[ with traces of 30\[ ? in the break. Rival: sāsu 'moth; a stone' (CAD S 196), Hebrew sās 'clothes moth' (HALOT 761); šēš 'linen' (HALOT 1663–1664).
 
 <!-- END kaphtor:record -->

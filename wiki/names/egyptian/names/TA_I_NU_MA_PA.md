@@ -8,7 +8,7 @@ form: "TA-I-NU-MA-PA"
 reading: "Tainumapa"
 attestations: ["ZA8"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # TA-I-NU-MA-PA
@@ -38,7 +38,7 @@ ZA 8 .3–4 TA-I-NU-MA-PA ∠, intact, after A-RI-NI-TA 'She-of-the-Lion' (GORIL
 
 ## As a name
 
-ZA 8 .3–4 TA-I-NU-MA-PA, after A-RI-NI-TA (GORILA III 165). The Egyptian woman's name tꜣ-n.t-mn-nfr 'she of Memphis' (Ranke I, 360.14). See the lexicon entry.
+ZA 8 .3–4 TA-I-NU-MA-PA, after A-RI-NI-TA (GORILA III 165). The Egyptian woman's name tꜣ-n.t-mn-nfr 'she of Memphis' (Ranke I, 360.14).
 
 ## Cognates
 

@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "S70"
 created: 2026-10-26T14:26:59Z
-updated: 2026-10-26T14:26:59Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *ḥīn-: 'time'
@@ -37,6 +37,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-Lipiński (OLA80 §58.9) identifies Akkadian īnu(m) with Arabic ḥīn 'time'; Akkadian loses \*ḥ.
+Lipiński (OLA80 §58.9) identifies Akkadian īnu(m) with Arabic ḥīn 'time'; in Akkadian, \*ḥ is lost.
 
 <!-- END kaphtor:record -->

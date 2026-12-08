@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-10T16:50:26Z
 ---
 
 # CHIC_040—Medallion #040
@@ -56,17 +56,18 @@ updated: 2026-12-07T22:45:49Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | a: X 019-070-061 X 072-039 |
-| Words | SA-NA\*-T\*, PA\*-DI, \[044\]-TA\* 2, \*28b-RE 4 |
-| Gloss | year / yearlings (sa-na\*-t\*, šanat) · Padī (pa\*-di, a personal name): 'year of Padī', or yearlings under their holder's name ‖ portion/share (\[044\]-ta\*) 2 · \*28b-re 4 |
-| Notes | One of the five feminine -t (CH 061) readings anchoring CH 061; face a stands where a date/year-name or livestock age-class heading belongs. Primary plate verified (CHIC 1996, 93): face a and b1 (2) are undotted; only numeral 4̣ on b2 is dotted. |
+| Words | SA-NA\*-TA₂\*, PA\*-DI, \[044\]-TA\* 2, \*28b-RE 4 |
+| Gloss | year / yearlings (sa-na\*-ta₂\*, šanat) · Padī (pa\*-di): 'year of Padī', or yearlings under their holder's name ‖ \[044\]-ta\* 2 · \*28b-re 4 |
+| Notes | Knossos medallion (HM 1274; CHIC 1996, 93). Face a heads the counted entries of face b, as a year-name or an age class of livestock would; CHIC dots only the numeral 4 on b2. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/28B_RE\|\*28B-RE]] | `068-031` | Tier 0 (UNASSIGNED) | unassigned Knossos medallion entry (counted 4) |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/PA_DI\|PA\*-DI]] | `072-039` | Tier 1 (SPECULATIVE) | Padī (personal name), after sa-na\*-\[061\] in the heading of the Knossos medallion CHIC_040 |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/SA_NA_T\|SA-NA\*-T\*]] | `019-070-061` | Tier 1 (SPECULATIVE) | year (heading of Knossos medallion CHIC_040, above two counted entries) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/SA_NA_TA\|SA-NA\*-TA₂\*]] | `019-070-061` | Tier 1 (SPECULATIVE) | year |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | unassigned group of the seals and the Knossos accounts; on the bar CHIC_056 it stands beside each amount at about a tenth of it |
 
 ## Apparatus
 

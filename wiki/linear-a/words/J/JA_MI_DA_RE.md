@@ -12,7 +12,7 @@ confidence_score: 0.25
 reading: "Yamidare"
 attestations: ["HT122a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # JA-MI-DA-RE
@@ -78,7 +78,7 @@ Gordon 1966a, 31 (§127); DMic I; Davis 2026b
 
 ### Note
 
-Gordon's Egyptian Ỉmy-d(t)-Rꜥ 'He-who-is-from-the-hand-of-Re' (Gordon 1966a, 31, §127). Rival: a Minoan name. One witness. See the lexicon entry.
+Gordon's Egyptian Ỉmy-d(t)-Rꜥ 'He-who-is-from-the-hand-of-Re' (Gordon 1966a, 31, §127). Rival: a Minoan name. One witness.
 
 ### Co-occurring lexicon words
 

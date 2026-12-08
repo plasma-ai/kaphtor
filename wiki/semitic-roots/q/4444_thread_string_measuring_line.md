@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "4444"
 created: 2026-11-04T23:13:09Z
-updated: 2026-11-04T23:13:09Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *ḳaw-: 'thread, string, measuring-line'
@@ -37,6 +37,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-HALOT 1081 calls the Hebrew probably a primary noun. It derives Akk. qû 'hemp, flax, thread' from Sumerian gu, and Mandaic qaua 'fabric' from Sumerian and Akkadian.
+HALOT 1081 takes the Hebrew as a probable primary noun. It derives Akk. qû 'hemp, flax, thread' from Sumerian gu, and Mandaic qaua 'fabric' from Sumerian and Akkadian.
 
 <!-- END kaphtor:record -->

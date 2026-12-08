@@ -42,7 +42,7 @@ updated: 2026-12-07T22:45:49Z
 
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
-| alpha | `vacat` | unmarked | vacat |  |
+| alpha | `0 sigillum` | unmarked | vacat |  |
 | beta | `vacat` | unmarked | vacat |  |
 | gamma | `X 013-056-068` | unmarked | signs |  |
 | delta | `\]050-016 &gt;?` | uncertain | signs |  |
@@ -50,6 +50,12 @@ updated: 2026-12-07T22:45:49Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_013|CH_013]] (bull/calf head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar), [[wiki/aegean/cretan-hieroglyphic/signs/CH_068|CH_068]] (feathered double-stem / parallel fronded vertical), [[wiki/aegean/cretan-hieroglyphic/signs/CH_050|CH_050]] (upright arrow / spear), [[wiki/aegean/cretan-hieroglyphic/signs/CH_016|CH_016]] (long-horned goat / agrimi head in profile).
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/RA_DU_28B\|RA-DU-\*28B]] | `013-056-068` | Tier 0 (UNASSIGNED) | unassigned group on face γ of the Knossos nodule CHIC_002 |
 
 ## Apparatus
 

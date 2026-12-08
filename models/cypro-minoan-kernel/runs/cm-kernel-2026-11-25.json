@@ -9,13 +9,13 @@
     "inputs": {
       "cm_catalogue": {
         "path": "data/ane/cypro-minoan/catalogue.json",
-        "sha256": "e1ee1d4ffdd2603bb87de7b3fe4a4613ce8c511ea900ea4b73395dbdfcb5cb9d",
-        "bytes": 989616
+        "sha256": "788454f26ebf471684f54fce24b221bcb860c872b19563c545beaa8564489f57",
+        "bytes": 989619
       },
       "cm_translations": {
         "path": "data/ane/cypro-minoan/translations.json",
-        "sha256": "328ff984f81a47d5b7af1d9517b2e989b50ce21d03ef61ee10253e99ee40ad3a",
-        "bytes": 347168
+        "sha256": "c2ba6932ee1ca80a9533af40179c7d033534e64e5ce83e646712270ab2797b30",
+        "bytes": 347263
       },
       "cm_lexicon": {
         "path": "data/ane/cypro-minoan/lexicon.json",
@@ -29,8 +29,8 @@
       },
       "cm_grammar": {
         "path": "data/ane/cypro-minoan/grammar_hypotheses.json",
-        "sha256": "ac4a9d2f0497a30857f122e4cdddb6d5cd6e5d5cf856407ce71bdc6a7f0bb9f7",
-        "bytes": 89260
+        "sha256": "580ea3453dcee37284a8e831625f0ba712d9441a1c57d69cf132f47a9f9c1062",
+        "bytes": 89308
       },
       "cm_grid": {
         "path": "data/ane/cypro-minoan/grid.json",

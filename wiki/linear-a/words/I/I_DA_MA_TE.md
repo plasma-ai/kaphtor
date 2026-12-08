@@ -12,7 +12,7 @@ confidence_score: 0.6
 reading: "ʾidmat"
 attestations: ["ARZf1", "ARZf2"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T14:22:30Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # I-DA-MA-TE
@@ -41,11 +41,11 @@ updated: 2026-12-07T14:22:30Z
 
 ### Note
 
-AR Zf 1 and AR Zf 2 write this four-sign word alone on a gold and a silver miniature double axe from the sacred cave of Arkhalokhori in central Crete, south of Knossos (Marinatos 1951; GORILA IV 142–145). A roof collapse in MM III–LM IA sealed a metalwork hoard inside the cave: bronze swords, scores of votive bronze double axes—among them the cast axe HM X2416 with fifteen relief signs—and the precious-metal miniatures. The gold axe AR Zf 1 (Boston, MFA 58.1009, taken from the cave and on the Paris market by 1957) is intact; the silver axe AR Zf 2 (Heraklion, HM 626; Younger 2023) breaks off after TE, and Pugliese Carratelli allows I or NO for the opening sign (1957, 163 n. 2, 171 n. 3).
+This four-sign word stands alone on AR Zf 1 and AR Zf 2, a gold and a silver miniature double axe from the sacred cave of Arkhalokhori in central Crete, south of Knossos (Marinatos 1951; GORILA IV 142–145). A roof collapse in MM III–LM IA sealed a metalwork hoard inside the cave: bronze swords, scores of votive bronze double axes—among them the cast axe HM X2416 with fifteen relief signs—and the precious-metal miniatures. The gold axe AR Zf 1 (Boston, MFA 58.1009, taken from the cave and on the Paris market by 1957) is intact; the silver axe AR Zf 2 (Heraklion, HM 626; Younger 2023) breaks off after TE, and Pugliese Carratelli allows I or NO for the opening sign (1957, 163 n. 2, 171 n. 3).
 
 ʾidmat ‘the Tower’ prefixes a prothetic I- (ʾi-) to the unprefixed base DA-MA-TE on KY Za 2. Prothetic vowels occur regularly before dentals and sibilants across Northwest and Early Semitic: Eblaite ʔidmaʕt ‘tear’ (written ì-ti-ma-a-tum, GlOS 1, 147, showing the same ʾi-d-m- onset beside dmʕt), Ugaritic ủdmʿt ‘tears’ and itml /(ʾ)itmāl-/ ‘yesterday’ (KTU 1.119:19; Tropper 2000, §§33.211.1–2, 33.423), Eblaite iš-ba-um ‘finger’ (Lipiński 1997, §27.17), and Hebrew ʾezrōaʿ beside zərōaʿ ‘arm’ (HALOT 28).
 
-Rival: a compound of I-DA (Mount Ida; see I-DA) and MA-TE (‘Mother of Ida’), against which KY Za 2 isolates DA-MA-TE as a self-standing votive word without I- (Sakellarakis and Olivier 1994, 349). Single-word dedications with no sentence around them. Two attestations, both Arkhalokhori. See DA-MA-TE.
+Rival: a compound of I-DA (Mount Ida; see I-DA) and MA-TE (‘Mother of Ida’), against which DA-MA-TE stands alone on KY Za 2 as an independent votive word without I- (Sakellarakis and Olivier 1994, 349). Single-word dedications with no sentence around them. Two attestations, both Arkhalokhori. See DA-MA-TE.
 
 ### Cognates
 

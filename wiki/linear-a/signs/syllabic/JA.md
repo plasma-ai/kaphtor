@@ -10,7 +10,7 @@ sign_number: "AB57"
 status: "conventional"
 value: "ya"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-03T19:34:22Z
+updated: 2026-12-11T18:10:16Z
 ---
 
 # JA
@@ -94,7 +94,7 @@ updated: 2026-12-03T19:34:22Z
 | [[wiki/linear-a/words/J/JA_SI\|JA-SI]] | yašīʿ | CANDIDATE |
 | [[wiki/linear-a/words/J/JA_SI_E\|JA-SI-E]] | yašīʿ-ē | CANDIDATE |
 | [[wiki/linear-a/words/J/JA_SU_MA_TU\|JA-SU-MA-TU]] | yā Šumāt | CANDIDATE |
-| [[wiki/linear-a/words/J/JA_TA_I_star301_U_JA\|JA-TA-I-\*301-U-JA]] | yatainawuya | CANDIDATE |
+| [[wiki/linear-a/words/J/JA_TA_I_star301_U_JA\|JA-TA-I-\*301-U-JA]] | yatainawaya | CANDIDATE |
 | [[wiki/linear-a/words/J/JA_TI_star321_broken_end\|JA-TI-\*321&#91;]] | yā Tiṯub\[a\] | SPECULATIVE |
 | [[wiki/linear-a/words/J/JA_WA_PI\|JA-WA-PI]] | Yawpiʿ | SPECULATIVE |
 | [[wiki/linear-a/words/J/JA_WI\|JA-WI]] | Yawī | CANDIDATE |
@@ -125,6 +125,7 @@ updated: 2026-12-03T19:34:22Z
 | [[wiki/linear-a/words/S/SU_KI_RI_TE_I_JA\|SU-KI-RI-TE-I-JA]] | Sukritēya | SPECULATIVE |
 | [[wiki/linear-a/words/T/TE_JA_RE\|TE-JA-RE]] | Teyar | CANDIDATE |
 | [[wiki/linear-a/words/T/TI_NU_JA\|TI-NU-JA]] | Ṯinuya | SPECULATIVE |
+| [[wiki/linear-a/words/W/WI_PI_JA_broken_end\|WI-PI-&#91;JA&#93;]] | wipiya | SPECULATIVE |
 | [[wiki/linear-a/words/W/WI_TE_JA_MU\|WI-TE-JA-MU]] | Widd-tiyāmu | SPECULATIVE |
 
 <!-- END kaphtor:record -->

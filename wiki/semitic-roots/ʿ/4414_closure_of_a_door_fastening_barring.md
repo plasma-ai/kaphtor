@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "4414"
 created: 2026-11-04T21:34:25Z
-updated: 2026-11-04T21:34:25Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *ʕnk: 'closure (of a door), fastening, barring'
@@ -36,6 +36,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-HALOT 1769 reports both Arabic words for Taanach, after Gesenius and Boehmer, and calls them equally questionable.
+In HALOT 1769, the editors report both Arabic words for Taanach, after Gesenius and Boehmer, and call them equally questionable.
 
 <!-- END kaphtor:record -->

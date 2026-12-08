@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.35
 reading: "(logogram)"
 created: 2026-11-20T22:04:27Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *412+F
@@ -47,7 +47,7 @@ Salgarella (2020, 90) finds fractions inside vessel signs only at Malia: in A 65
 
 Rival: F measures the contents, the reading Schoep (2002, 127) finds MA 10 "could suggest".
 
-Weak point: as with \*412+E, whole-number counts leave the unit of the fraction unknown.
+Weak point: as with \*412+E, the unit of the fraction remains unknown because the counts are whole numbers.
 
 One bar.
 

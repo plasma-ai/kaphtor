@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "3698"
 created: 2026-10-27T22:12:55Z
-updated: 2026-10-27T22:12:55Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *ṣlw: 'to incline, turn aside; to incline the ear, listen'
@@ -38,6 +38,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-LGz. 556 sets Aramaic-Syriac ṣəlā (ṣlw) 'incline' and Mandaic ṣla beside the Geez and calls doubtful the connection with ṣly 'pray' that Dillmann 1261 and Fronzaroli 1966 suggest; Syriac Pa. ṣallī 'to pray' (Payne Smith 478). Not 3493 \*ṣlw 'to roast' (Geez ṣalawa II, LGz. 556).
+Leslau (LGz. 556) sets Aramaic-Syriac ṣəlā (ṣlw) 'incline' and Mandaic ṣla beside the Geez and calls doubtful the connection with ṣly 'pray' that Dillmann 1261 and Fronzaroli 1966 suggest; Syriac Pa. ṣallī 'to pray' (Payne Smith 478). Not 3493 \*ṣlw 'to roast' (Geez ṣalawa II, LGz. 556).
 
 <!-- END kaphtor:record -->

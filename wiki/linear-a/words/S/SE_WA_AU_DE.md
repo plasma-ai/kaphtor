@@ -12,7 +12,7 @@ confidence_score: 0.2
 reading: "šiwwâ hawd-"
 attestations: ["ZAZg35"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # SE-WA-AU-DE
@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-ZA Zg 35, a bone or ivory rod found outside the south front of the workshop quarter of the Zakros palace, in a fill with nothing later than LM IA, its use unknown (Kopaka 1989, 7–9): \]A-MI-JA-RU · SE-WA-AU-DE. Two words, verb and object: SE-WA šiwwâ 'set, placed' (Heb. šwh II Piel, HALOT 1438) and AU-DE hawd- 'splendour', h unwritten (Heb. hôd, beside tipʾeret, HALOT 241), 'ʿAmmī-yarūm set the ornament'. Hebrew joins the two: hôd wəhādār təšawweh ʿālāyw 'splendour and majesty you set upon him' (Ps 21:6), and in šiwwîtî ʿēzer ʿal gibbôr the object is emended to nēzer 'diadem' (Ps 89:20; HALOT 1438). Kopaka sets -AU-DE beside Linear B au-de-pi and au-de-we-sa, a term of the furniture tablets at Pylos (PY Ta), said of ivory-inlaid tables and stools and once of a brazier, its meaning unknown and without a Greek etymology (Kopaka 1989, 12–13): ta-ra-nu a-ja-me-no e-re-pa-te-jo au-de-pi 'a footstool inlaid with ivory au-de-pi' (PY Ta 707, 721; DMic I, 143; Killen 2024, 785). Lejeune found that no later Greek word fits its shape, as Killen reports, and the word takes the Greek ending -pi: the Minoan word carried into Linear B, there a motif listed beside helmets and spirals (PY Ta 642, 721). Weak points: AU for /haw/ has no second witness: the value rests on AU-TA-DE (KO(?) Zf 2) beside A-TA-DE (CR Zf 1), where AU answers A, and Kopaka grades AU very probable, DE only possible (pp. 11–12); -DE is not the accusative -a. One attestation. See A-MI-JA-RU.
+ZA Zg 35, a bone or ivory rod found outside the south front of the workshop quarter of the Zakros palace, in a fill with nothing later than LM IA, its use unknown (Kopaka 1989, 7–9): \]A-MI-JA-RU · SE-WA-AU-DE. Two words, verb and object: SE-WA šiwwâ 'set, placed' (Heb. šwh II Piel, HALOT 1438) and AU-DE hawd- 'splendour', h unwritten (Heb. hôd, beside tipʾeret, HALOT 241), 'ʿAmmī-yarūm set the ornament'. In Hebrew the two appear together: hôd wəhādār təšawweh ʿālāyw 'splendour and majesty you set upon him' (Ps 21:6), and in šiwwîtî ʿēzer ʿal gibbôr the object is emended to nēzer 'diadem' (Ps 89:20; HALOT 1438). Kopaka sets -AU-DE beside Linear B au-de-pi and au-de-we-sa, a term of the furniture tablets at Pylos (PY Ta), said of ivory-inlaid tables and stools and once of a brazier, its meaning unknown and without a Greek etymology (Kopaka 1989, 12–13): ta-ra-nu a-ja-me-no e-re-pa-te-jo au-de-pi 'a footstool inlaid with ivory au-de-pi' (PY Ta 707, 721; DMic I, 143; Killen 2024, 785). Lejeune found that no later Greek word fits its shape, as Killen reports, and the word takes the Greek ending -pi: the Minoan word carried into Linear B, there a motif listed beside helmets and spirals (PY Ta 642, 721). Weak points: AU for /haw/ has no second witness: the value rests on AU-TA-DE (KO(?) Zf 2) beside A-TA-DE (CR Zf 1), where AU corresponds to A, and Kopaka grades AU very probable, DE only possible (pp. 11–12); -DE is not the accusative -a. One attestation. See A-MI-JA-RU.
 
 ### Cognates
 

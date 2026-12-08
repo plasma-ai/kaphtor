@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "3584"
 created: 2026-10-26T14:26:59Z
-updated: 2026-10-26T14:26:59Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *wšʕ: 'to be ample; to supply amply, give generously'
@@ -36,6 +36,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-Sabaic writes the verb with s1 (SD 162; Biella 133) and with s3 (SD 163; Biella 151); SD 163 refers WS3ʿ to WS1ʿ. HALOT 448 compares Hebrew yšʿ 'to help, save' (3332 \*yṯʿ) with Arabic wsʿ 'to be wide, roomy' and OSArb. wsʿ 'to take full care of'.
+In Sabaic the verb is written with s1 (SD 162; Biella 133) and with s3 (SD 163; Biella 151); SD 163 refers WS3ʿ to WS1ʿ. HALOT 448 compares Hebrew yšʿ 'to help, save' (3332 \*yṯʿ) with Arabic wsʿ 'to be wide, roomy' and OSArb. wsʿ 'to take full care of'.
 
 <!-- END kaphtor:record -->

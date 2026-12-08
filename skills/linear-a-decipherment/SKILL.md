@@ -28,6 +28,7 @@ clone made with Git LFS installed.
 | A Cretan Hieroglyphic sign or CHIC inscription | `wiki/aegean/cretan-hieroglyphic/` | `data/linear-a/cretan-hieroglyphic/` |
 | A Phaistos Disc sign or group | `wiki/aegean/phaistos_disc/` | `data/linear-a/phaistos_disc.json`, `phaistos_disc_sign_map.json` |
 | An Anatolian (Luwian) Hieroglyph or Hittite/Luwian monument | `wiki/anatolian/` | `data/ane/anatolian-hieroglyphs/`, `data/ane/hittite-monuments/` |
+| A Linear B proper name, Knossos vs. Pylos baseline, or Firth regional diagnostic | `docs/linear-b-onomasticon.md` | `data/share-alike/linear-b/` (`linear_b_onomasticon.json`, `linear_b_tokens.jsonl`) |
 
 Each dataset has a datasheet in its folder with its schema, licence and counts: most as `<name>.md`, the
 rival-language roots in `rival-roots.md`, the sign maps in `sign-maps.md`, the Eteocretan files in `eteocretan.md`,

@@ -3,7 +3,7 @@ name: wiki/linear-a/signs/logograms
 title: Logograms
 desc: Each logogram with its gloss or commodity, its Semitic term where one is proposed, and the words written with it.
 created: 2026-10-22T18:14:10Z
-updated: 2026-11-18T23:14:42Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # Logograms
@@ -32,7 +32,7 @@ updated: 2026-11-18T23:14:42Z
 
 [[wiki/linear-a/signs/logograms/QE|QE]]: Linear A logogram QE, proposed: measure unit (qê, Akkadian genitive of qû ≈ 1.2 liters).
 
-[[wiki/linear-a/signs/logograms/SI_plus_SE|SI_plus_SE]]: Linear A logogram SI+SE, speculative: ṣiṣe, the salt-works, an establishment drawing grain, oil and figs; rival Šipšu, the Sun-deity.
+[[wiki/linear-a/signs/logograms/SI_plus_SE|SI_plus_SE]]: Linear A logogram SI+SE, speculative: ṣiṣe, the salt-works, an establishment allotted grain, oil and figs; rival Šipšu, the Sun-deity.
 
 [[wiki/linear-a/signs/logograms/TI|TI]]: Linear A logogram TI, proposed: figs (abbreviation of tiʔin).
 

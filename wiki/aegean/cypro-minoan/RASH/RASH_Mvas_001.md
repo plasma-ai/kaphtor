@@ -8,7 +8,7 @@ id: "RASH Mvas 001"
 site_code: "RASH"
 type_code: "Mvas"
 created: 2026-11-18T19:49:10Z
-updated: 2026-11-18T19:49:10Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # RASH Mvas 001
@@ -55,7 +55,7 @@ CM 3 Ugarit silver bowl inscription a-ne \| mi.
 | Statement | Source | Note |
 |---|---|---|
 | RS 389 \[figure credit\] | Valério 2016, 552; É. Masson 1974, 19; É. Masson 1974, 20, fig. 5 |  |
-| RS 3.389 \[citation\] | Bordreuil and Pardee 1989, 405; É. Masson 1974, 59 | The concordance names no object; É. Masson cites the same pages of Ugaritica III for the bowl. |
+| RS 3.389 \[citation\] | Bordreuil and Pardee 1989, 405; É. Masson 1974, 59 | The concordance lists no object; É. Masson cites the same pages of Ugaritica III for the bowl. |
 | RS 3.289 \[citation\] | Steele (ed.) 2013 (Ferrara), 58 |  |
 
 ### Museum number

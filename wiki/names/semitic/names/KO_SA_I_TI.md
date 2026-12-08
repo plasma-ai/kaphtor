@@ -8,7 +8,7 @@ form: "KO-SA-I-TI"
 reading: "Kōšayīt"
 attestations: ["HT117a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # KO-SA-I-TI
@@ -39,7 +39,7 @@ HT 117a .7–8 KO-SA-I-TI 1, complete, I dotted, the second of five under SA-TA 
 
 ## As a name
 
-HT 117a, the second of five counted 1 each under SA-TA, between KU-KU-DA-RA and DA-MI-NU: the feminine nisbe of Kōš 'Kush' (Coptic ⲉϭⲱϣ; Amarna ka-ši-yi, EA 287:33), an origin label as U-SU and U-DI-MI. Rival: kusītu 'robe'. See the lexicon entry. One witness.
+HT 117a, the second of five counted 1 each under SA-TA, between KU-KU-DA-RA and DA-MI-NU: the feminine nisbe of Kōš 'Kush' (Coptic ⲉϭⲱϣ; Amarna ka-ši-yi, EA 287:33), an origin label as U-SU and U-DI-MI. Rival: kusītu 'robe'. One witness.
 
 ## Cognates
 

@@ -72,5 +72,6 @@ updated: 2026-12-02T11:48:21Z
 | [[wiki/linear-a/words/Q/QE_PI_TA\|QE-PI-TA]] | qepīta | SPECULATIVE |
 | [[wiki/linear-a/words/S/SI_PI_KI\|SI-PI-KI]] | šipkī | CANDIDATE |
 | [[wiki/linear-a/words/T/TU_PI_TA\|TU-PI-TA]] | ṯūpiṭa | CANDIDATE |
+| [[wiki/linear-a/words/W/WI_PI_JA_broken_end\|WI-PI-&#91;JA&#93;]] | wipiya | SPECULATIVE |
 
 <!-- END kaphtor:record -->

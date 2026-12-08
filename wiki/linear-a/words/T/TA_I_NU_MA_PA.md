@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.2
 reading: "Tainumapa"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # TA-I-NU-MA-PA
@@ -79,6 +79,6 @@ di Mino; Ilin-Tomich 2025 (PNM v6); Prosopographia Memphitica; Allen 2014; Peust
 
 ### Note
 
-ZA 8 .3–4 TA-I-NU-MA-PA, after A-RI-NI-TA (GORILA III 165). The Egyptian woman's name tꜣ-n.t-mn-nfr 'she of Memphis' (Ranke I, 360.14). See the lexicon entry.
+ZA 8 .3–4 TA-I-NU-MA-PA, after A-RI-NI-TA (GORILA III 165). The Egyptian woman's name tꜣ-n.t-mn-nfr 'she of Memphis' (Ranke I, 360.14).
 
 <!-- END kaphtor:record -->

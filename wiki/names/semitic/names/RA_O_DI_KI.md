@@ -8,7 +8,7 @@ form: "RA-O-DI-KI"
 reading: "rāʿû diqqi"
 attestations: ["PH2"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # RA-O-DI-KI
@@ -36,11 +36,11 @@ updated: 2026-11-11T23:39:03Z
 
 ## Note
 
-PH 2 .1–2 RA-O-DI-KI 60, RA at the end of .1, under A-SE-TU-\*21F (the female small-cattle sign) and beside PI-RU-E-JU 60 and SE-SA-PA₃ 60 (GORILA I 288–289). rāʿû diqqi: the contracted nominative rāʿû &lt; \*rāʿiyu 'herdsman', O writing ʿu, and the genitive diqqi of \*diqq- 'small (cattle)', as in KA-NI-JA-MI qāniy-yammi. The same root as RO-E rōʿē (PH 24). Ugarit builds the title the same way, rʕy and the animal: rʕy ủzm 'gooseherds', rʕy ḥmrm 'muleteer' (DULAT 716). Akkadian has the masculine noun diqqu 'small one' (CAD D 159), Ugaritic the masculine dq 'tiny, fine' (DULAT 275) and dqt 'sacrificial ewe', offered to trṯ (KTU 1.39:16; Pardee 2000, 992). Weak points: the spelling differs from RO-E; the Ugaritic livestock noun is the feminine dqt. Rivals: a personal name; Hurrian -tiki (Papan-tiki, Monti 2017, 411), which leaves RA-O unread. One witness.
+PH 2 .1–2 RA-O-DI-KI 60, RA at the end of .1, under A-SE-TU-\*21F (the female small-cattle sign) and beside PI-RU-E-JU 60 and SE-SA-PA₃ 60 (GORILA I 288–289). rāʿû diqqi: the contracted nominative rāʿû &lt; \*rāʿiyu 'herdsman', O writing ʿu, and the genitive diqqi of \*diqq- 'small (cattle)', as in KA-NI-JA-MI qāniy-yammi. The same root as RO-E rōʿē (PH 24). At Ugarit the title is formed the same way, rʕy and the animal: rʕy ủzm 'gooseherds', rʕy ḥmrm 'muleteer' (DULAT 716). Akkadian has the masculine noun diqqu 'small one' (CAD D 159), Ugaritic the masculine dq 'tiny, fine' (DULAT 275) and dqt 'sacrificial ewe', offered to trṯ (KTU 1.39:16; Pardee 2000, 992). Weak points: the spelling differs from RO-E; the Ugaritic livestock noun is the feminine dqt. Rivals: a personal name; Hurrian -tiki (Papan-tiki, Monti 2017, 411), under which RA-O remains unread. One witness.
 
 ## As a name
 
-PH 2 .1–2 RA-O-DI-KI 60, after the heading A-SE-TU-\*21F (GORILA I 288–289). rāʿû 'herdsman' + diqqi 'of the small cattle': Arabic huwa rāʿī ad-daqāʾiq 'he is the pastor of sheep, or goats' (Lane 896), Ugaritic dqt 'sacrificial ewe, sheep' (DULAT 276), Akkadian rēʾû, rāʾû 'herdsman' (CAD R 303). Rival: a personal name. See the lexicon entry.
+PH 2 .1–2 RA-O-DI-KI 60, after the heading A-SE-TU-\*21F (GORILA I 288–289). rāʿû 'herdsman' + diqqi 'of the small cattle': Arabic huwa rāʿī ad-daqāʾiq 'he is the pastor of sheep, or goats' (Lane 896), Ugaritic dqt 'sacrificial ewe, sheep' (DULAT 276), Akkadian rēʾû, rāʾû 'herdsman' (CAD R 303). Rival: a personal name.
 
 ## Cognates
 

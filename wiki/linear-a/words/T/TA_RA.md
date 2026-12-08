@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "ṯa(ġ)ra"
 attestations: ["HT89"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # TA-RA
@@ -77,6 +77,6 @@ di Mino; DULAT; Uchitel 2006; SED II; CAD T; Killen 2024
 
 ### Note
 
-HT 89 TA-RA 5, last of five classes under A-SA-RA₂ · \*307, KU-RO 87: ṯa(ġ)ra 'gatekeepers', Ugaritic ṯġr, a personnel class with grain rations (DULAT 888). Rival: Akkadian tārû 'male nursemaid' (CAD T 250). See the lexicon entry. One witness.
+HT 89 TA-RA 5, last of five classes under A-SA-RA₂ · \*307, KU-RO 87: ṯa(ġ)ra 'gatekeepers', Ugaritic ṯġr, a personnel class with grain rations (DULAT 888). Rival: Akkadian tārû 'male nursemaid' (CAD T 250). One witness.
 
 <!-- END kaphtor:record -->

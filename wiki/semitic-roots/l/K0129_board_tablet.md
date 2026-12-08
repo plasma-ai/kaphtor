@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "K0129"
 created: 2026-10-22T17:38:31Z
-updated: 2026-10-22T17:38:31Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *luwaḥ-: 'board, tablet'
@@ -45,6 +45,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-Ugaritic lḥt 'tablet' names the demand written on it (KTU 1.2 I 26; Tugendhaft 2018, 90).
+Ugaritic lḥt 'tablet' denotes the demand written on it (KTU 1.2 I 26; Tugendhaft 2018, 90).
 
 <!-- END kaphtor:record -->

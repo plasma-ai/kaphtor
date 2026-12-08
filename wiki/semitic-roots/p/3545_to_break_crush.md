@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "3545"
 created: 2026-10-25T06:28:07Z
-updated: 2026-10-25T06:28:07Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *pVdaġ-: 'to break, crush'
@@ -36,6 +36,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-HSED 2005 prints Semitic \*pVdaġ- with Arabic fdġ. Syriac ʿ answers Arabic ġ. Arabic fadʿ 'a breaking, crushing' (Lane 2352) has ʿ. Cf. 560 \*pVtVḳ- 'break'.
+HSED 2005 prints Semitic \*pVdaġ- with Arabic fdġ. Syriac ʿ corresponds to Arabic ġ. Arabic fadʿ 'a breaking, crushing' (Lane 2352) has ʿ. Cf. 560 \*pVtVḳ- 'break'.
 
 <!-- END kaphtor:record -->

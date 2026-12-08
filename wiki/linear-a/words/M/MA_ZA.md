@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "mazza"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # MA-ZA
@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-ZA 10b .2–3 MA-ZA 5, after U-\*49 6 and before MA-KI-DE-TE 5 (GORILA III 171), in a list that counts A-MI-TA ʾamita 'handmaid' 3. MA-ZA writes ma-za on primary values: Alalakh's z spelling, the geminate unwritten. A labour gang issued in a list, as Alalakh issues wages to the ma-zi (CAD M/1 327). Rendsburg and Hoffmeier (2022, 40–41) show that massu 'corvée labor' is pure second-millennium West Semitic—absent from core Akkadian and Mankowski 2000, attested only in peripheral Alalakh (LÚ.MEŠ ma-si) and Amarna Megiddo (EA 365 LÚ.MEŠ ma-as-sà.MEŠ), matching Biblical Hebrew mas. Rivals: the Eblaite name ma-za (Pagan 1998); the Hurrian name mzy, ma-zi-i (DULAT 600). See ME-ZA and MI-ZA-SE.
+ZA 10b .2–3 MA-ZA 5, after U-\*49 6 and before MA-KI-DE-TE 5 (GORILA III 171), in a list that records A-MI-TA ʾamita 'handmaid' 3. MA-ZA writes ma-za on primary values: Alalakh's z spelling, the geminate unwritten. A labour gang entered in a list, as at Alalakh wages are issued to the ma-zi (CAD M/1 327). Rendsburg and Hoffmeier (2022, 40–41) show that massu 'corvée labor' is pure second-millennium West Semitic—absent from core Akkadian and Mankowski 2000, attested only in peripheral Alalakh (LÚ.MEŠ ma-si) and Amarna Megiddo (EA 365 LÚ.MEŠ ma-as-sà.MEŠ), matching Biblical Hebrew mas. Rivals: the Eblaite name ma-za (Pagan 1998); the Hurrian name mzy, ma-zi-i (DULAT 600). See ME-ZA and MI-ZA-SE.
 
 ### Cognates
 
@@ -74,7 +74,7 @@ di Mino; CAD M/1; Rendsburg and Hoffmeier 2022
 
 ### Note
 
-ZA 10b .2–3 MA-ZA 5 (GORILA III 171). Alalakh issues wages to the ma-zi (CAD M/1 327). See the lexicon entry.
+ZA 10b .2–3 MA-ZA 5 (GORILA III 171). Alalakh texts record wages issued to the ma-zi (CAD M/1 327).
 
 ### Co-occurring lexicon words
 

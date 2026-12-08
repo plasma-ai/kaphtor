@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "3981"
 created: 2026-11-03T03:29:48Z
-updated: 2026-11-03T03:29:48Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *ṯrm: 'to break, cut' 1, 'to eat, feast' 2
@@ -37,6 +37,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-DULAT 917 sets 'to eat' on 'to break' (cf. Eng. 'to break bread'). It also compares Akkadian šarāmu and Syriac šrm 'to break', whose š answers \*ŝ.
+DULAT 917 sets 'to eat' on 'to break' (cf. Eng. 'to break bread'). It also compares Akkadian šarāmu and Syriac šrm 'to break', whose š corresponds to \*ŝ.
 
 <!-- END kaphtor:record -->

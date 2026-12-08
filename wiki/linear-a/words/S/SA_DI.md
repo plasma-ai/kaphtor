@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "šadī"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # SA-DI
@@ -80,6 +80,6 @@ di Mino; DULAT; Watson 2018b; Watson 1995; Gelb 1980
 
 ### Note
 
-HT 111b .1 SA-DI 4\[, the numeral broken after (GORILA I 181). Ugaritic šdy 'land labourer' (KTU 4.868:4; DULAT 799). See the lexicon entry. Rival: the personal name Šadī 'Country man'.
+HT 111b .1 SA-DI 4\[, the numeral broken after (GORILA I 181). Ugaritic šdy 'land labourer' (KTU 4.868:4; DULAT 799). Rival: the personal name Šadī 'Country man'.
 
 <!-- END kaphtor:record -->

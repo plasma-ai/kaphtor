@@ -12,7 +12,7 @@ confidence_score: 0.45
 reading: "(logogram)"
 attestations: ["HT86a", "HT86b", "HT120"]
 created: 2026-12-08T00:04:16Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # GRA+K+L2
@@ -45,7 +45,7 @@ A fraction ligatured to a commodity sign probably denotes a fraction of its impl
 
 Corazza et al. count GRA+K+L2 three times and take its use for grain as some support for the shapes of K and the L series becoming dry capacity measures: K has the shape of Linear B \*112/T, a tenth of the largest dry measure, and the L series resembles \*111/V, a sixtieth (2021, 2, 10).
 
-Rival: a kind of grain named by the adjunct, as QE names flour in GRA+QE.
+Rival: a kind of grain denoted by the adjunct, as QE designates flour in GRA+QE.
 
 Weak point: K and L2 take their values from constraint programming and typology, since no Linear A total of numeral phrases reads without problems (Corazza et al. 2021, 2, 8).
 

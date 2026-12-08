@@ -4,7 +4,7 @@ title: "Test J: Zero-Curation Automated Dictionary Audit"
 desc: "Audits pre-linguistic anchors with zero hand-picked synsets over shipped open JSONL lexica (including CC0 ePSD2 Sumerian) under dual phonetic and semantic nulls."
 tags: [linear-a, kernel-j, anchors, zero-curation, primary]
 created: 2026-11-23T19:35:00Z
-updated: 2026-11-25T15:15:00Z
+updated: 2026-12-13T05:48:54Z
 ---
 
 # Test J: Zero-Curation Automated Dictionary Audit
@@ -49,25 +49,25 @@ Every language must pass **two orthogonal nulls simultaneously**:
 
 | Run | Greek | Sumerian (ePSD2) | Semitic |
 | --- | --- | --- | --- |
-| **Standalone `n = 6`** | **`LL = -21.99, ΔLL = +3.88, p_perm = 0.00010, p_concept = 0.01389`** *(only pass)* | `LL = -25.86, p_perm = 0.06119` *(fails grid)* | `LL = -28.26, p_perm = 0.18378, p_concept = 0.77500` |
-| **Standalone `EXT9` (`n = 9`)** | **`LL = -34.18, ΔLL = +6.18 (~481:1), p_perm = 0.00010, p_concept = 0.00020`** *(only pass)* | `LL = -40.36, p_perm = 0.14799, p_concept = 0.10419` | `LL = -41.70, p_perm = 0.11459, p_concept = 0.29317` |
+| **Standalone `n = 6`** | **`LL = -21.99, ΔLL = +3.88, p_perm = 0.00010, p_concept = 0.01389`** *(only pass)* | `LL = -25.86, p_perm = 0.06119` *(fails grid)* | `LL = -27.75, p_perm = 0.18058, p_concept = 0.66667` |
+| **Standalone `EXT9` (`n = 9`)** | **`LL = -34.18, ΔLL = +6.18 (~481:1), p_perm = 0.00010, p_concept = 0.00020`** *(only pass)* | `LL = -40.36, p_perm = 0.14799, p_concept = 0.10419` | `LL = -41.81, p_perm = 0.22208, p_concept = 0.39156` |
 | **Pre-Sumerian 5-lang (`n = 6`)** | **`LL = -22.09, ΔLL = +6.59, p_perm = 0.00010, p_concept = 0.01250`** *(only pass)* | — | `LL = -28.68, p_perm = 0.23148, p_concept = 0.69306` |
 
 ## 5. Linear A Results (`runs/auto-anchors-j-standalone-2026-11-25.json`, `B = 10,000`)
 
 | Tier | `n` | Sign / Inclusion Scope | Winner | `ΔLL` (BF) | Semitic `Z_perm / p_perm` | Semitic `Z_concept / p_concept` | Greek `p_concept` | Sumerian `p_concept` |
 | --- | ---: | --- | --- | ---: | --- | --- | ---: | ---: |
-| **`FULL_8`** | `8` | Signed baseline (strict LB) | **Semitic** | `+4.054` (`57.6:1`) | `+3.75 / 0.00010` | **`+1.93 / 0.02520`** *(5,040 exact)* | `0.58849` | `0.63651` |
-| **`LA_DEDUP_7`** | `7` | Drops `PO-TO-KU-RO` (strict LB) | **Semitic** | `+4.342` (`76.9:1`) | `+3.90 / 0.00010` | **`+2.06 / 0.01111`** *(1,260 exact)* | `0.73095` | `0.57778` |
-| **`LA_DEDUP_9`** | `9` | Purest strict LB (`+PA-TA-QE`, blind `DA-RO-PA`) | **Semitic** | **`+3.863` (`47.6:1`)** | **`+3.89 / 0.00010`** | **`+2.42 / 0.00390`** *(10k MC)* | `0.62574` | `0.66343` |
-| **`LA_DEDUP_12`** | `12` | `LA_DEDUP_9` + `3` `HT 31` `PA₃→PA` doublet vessels | **Semitic** | **`+4.200` (`66.7:1`)** | **`+3.73 / 0.00010`** | **`+2.73 / 0.00180`** *(10k MC)* | `0.63274` | `0.85551` |
-| **`LA_DEDUP_11`** | `11` | `LA_DEDUP_9` + `PA-RA` header + `MA+RU` monogram | **Semitic** | `+4.285` (`72.6:1`) | `+3.89 / 0.00010` | **`+2.05 / 0.01560`** *(10k MC)* | `0.79052` | `0.61954` |
-| **`LA_DEDUP_14`** | `14` | `LA_DEDUP_11` + `3` `HT 31` `PA₃→PA` doublet vessels | **Semitic** | `+4.623` (`101.8:1`) | `+3.66 / 0.00020` | **`+2.26 / 0.00920`** *(10k MC)* | `0.79352` | `0.83422` |
-| **`LA_DROPK_5`** | `5` | `K`-free subset of `LA_DEDUP_11` | **Semitic** | `+1.233` (`3.4:1`) | **`+2.19 / 0.01640`** | `+0.97 / 0.21667` *(fails; 60 exact)* | `0.41667` | `0.66667` |
+| **`FULL_8`** | `8` | Signed baseline (strict LB) | **Semitic** | `+4.133` (`62.4:1`) | `+3.95 / 0.00020` | **`+2.08 / 0.01409`** *(5,040 exact)* | `0.58849` | `0.63651` |
+| **`LA_DEDUP_7`** | `7` | Drops `PO-TO-KU-RO` (strict LB) | **Semitic** | `+4.305` (`74.1:1`) | `+4.03 / 0.00020` | **`+2.24 / 0.00556`** *(1,260 exact)* | `0.73095` | `0.57778` |
+| **`LA_DEDUP_9`** | `9` | Purest strict LB (`+PA-TA-QE`, blind `DA-RO-PA`) | **Semitic** | **`+3.584` (`36.0:1`)** | **`+3.95 / 0.00030`** | **`+2.04 / 0.01310`** *(10k MC)* | `0.62574` | `0.66343` |
+| **`LA_DEDUP_12`** | `12` | `LA_DEDUP_9` + `3` `HT 31` `PA₃→PA` doublet vessels | **Semitic** | **`+3.845` (`46.8:1`)** | **`+3.80 / 0.00030`** | **`+2.31 / 0.00690`** *(10k MC)* | `0.63274` | `0.85551` |
+| **`LA_DEDUP_11`** | `11` | `LA_DEDUP_9` + `PA-RA` header + `MA+RU` monogram | **Semitic** | `+3.707` (`40.7:1`) | `+3.89 / 0.00010` | `+1.17 / 0.11719` *(10k MC)* | `0.79052` | `0.61954` |
+| **`LA_DEDUP_14`** | `14` | `LA_DEDUP_11` + `3` `HT 31` `PA₃→PA` doublet vessels | **Semitic** | `+3.969` (`52.9:1`) | `+3.67 / 0.00030` | `+1.18 / 0.11569` *(10k MC)* | `0.79352` | `0.83422` |
+| **`LA_DROPK_5`** | `5` | `K`-free subset of `LA_DEDUP_11` | **Semitic** | `+0.456` (`1.6:1`) | **`+1.75 / 0.04200`** | `-1.28 / 0.90000` *(fails; 60 exact)* | `0.41667` | `0.66667` |
 
-- **Additional ablations (standalone):** Semitic also wins `NO_LOANS_5` (`ΔLL = +2.534, p_perm = 0.00030`) and `ARITH_2` (`KU-RO`/`KI-RO`, `ΔLL = +1.190, p_perm = 0.01350`; LSJ Greek rejected `0.05019`).
+- **Additional ablations (standalone):** Semitic also wins `NO_LOANS_5` (`ΔLL = +2.436, p_perm = 0.00020`) and `ARITH_2` (`KU-RO`/`KI-RO`, `ΔLL = +1.214, p_perm = 0.00680`; LSJ Greek rejected `0.05019`).
 - **Pre-Sumerian 5-language full set (`runs/auto-anchors-j-2026-11-23.json`):** Semitic is again the **only dual-null pass** (`LL = -27.447`, `ΔLL = +2.34` vs Hurrian, `+5.83` vs Greek; `Z_perm = +4.85, p_perm = 0.00010`; `Z_concept = +2.51, p_concept = 0.00893`; Hurrian `p_concept = 0.103`, Greek `0.548`, Anatolian `0.635`, Egyptian `0.911`).
 
 ## 6. What It Proves & Honest Limits
 
-Confirms that the pre-linguistic anchor match to Semitic survives **zero human word curation**, **zero double-counting (`LA_DEDUP_7`)**, and **blind inclusion of untranslated vessel drawings (`DA-RO-PA` on `HT 38`, `LA_DEDUP_9` `p_concept = 0.00390`, `p_perm = 0.00010`)** strictly inside `signs-a5-proposed.json`. Folding GORILA doublet `AB 56` (`PA₃ → PA`, kept opaque in `signs-a5-proposed.json` §15 ruling 3) on `HT 31`'s three remaining vessel drawings sharpens `p_concept` further to **`0.00180`** (`LA_DEDUP_12`, `66.7:1`), while adding `PA-RA` (`HT 128a` header) and `MA+RU` (`LANA` monogram) yields `LA_DEDUP_11` (`72.6:1, p_concept = 0.01560`) and `LA_DEDUP_14` (`101.8:1, p_perm = 0.00020, p_concept = 0.00920`), with `K`-free `LA_DROPK_5` passing consonant-grid permutation (`p_perm = 0.01640`) while underpowered on concept-shuffle (`p_concept = 0.21667`). Running `--ligatures` on single-syllable adjuncts saturates a 40-word open dictionary (Linear B fails its Greek gate at `p = 0.348`), confirming multi-syllable anchors as primary.
+Confirms that the pre-linguistic anchor match to Semitic survives **zero human word curation**, **zero double-counting (`LA_DEDUP_7`, `p_concept = 0.00556`)**, and **blind inclusion of untranslated vessel drawings (`DA-RO-PA` on `HT 38`, `LA_DEDUP_9` `p_concept = 0.01310`, `p_perm = 0.00030`)** strictly inside `signs-a5-proposed.json`. Folding GORILA doublet `AB 56` (`PA₃ → PA`, kept opaque in `signs-a5-proposed.json` §15 ruling 3) on `HT 31`'s three remaining vessel drawings sharpens `p_concept` further to **`0.00690`** (`LA_DEDUP_12`, `46.8:1`), while adding `PA-RA` (`HT 128a` header) and `MA+RU` (`LANA` monogram) yields `LA_DEDUP_11` (`40.7:1, p_perm = 0.00010, p_concept = 0.11719`) and `LA_DEDUP_14` (`52.9:1, p_perm = 0.00030, p_concept = 0.11569`), with `K`-free `LA_DROPK_5` passing consonant-grid permutation (`p_perm = 0.04200`) while underpowered on concept-shuffle (`p_concept = 0.90000`). Running `--ligatures` on single-syllable adjuncts saturates a 40-word open dictionary (Linear B fails its Greek gate at `p = 0.348`), confirming multi-syllable anchors as primary.

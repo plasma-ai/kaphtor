@@ -51,7 +51,7 @@
    "value": "po"
   },
   "013": {
-   "evidence": "to/Do with Faucounau, Nahm, Duhoux, Olivier, Facchetti et al., Steele, and Valério 2016 (10 of 11 proposals on file; 431, 652; grapheme 13/78, complementary CM 1 allograph of already-ruled CM 2 078 = to). Cleanly separated from CM 2 HoChyMin 013 (which Valério emends to 008 = na) because all CM 2 tablets use Valério's emended text. On CM 1 texts it completes the ko-no / ko-no-ti / ko-no-to paradigm (ENKO Abou 027), ENKO Abou 022 si-sa-to, ENKO Abou 065 to-ja-ta, KALA Arou 005 to-ja, and ENKO Arou 001 ta-li-jo-to-te-ko (.13) and ja-ta-la-ka-mu-ko-to (.17).",
+   "evidence": "to/Do with Faucounau, Nahm, Duhoux, Olivier, Facchetti et al., Steele, and Valério 2016 (10 of 11 proposals on file; 431, 652; grapheme 13/78, complementary CM 1 allograph of already-ruled CM 2 078 = to). Cleanly separated from CM 2 HoChyMin 013 (which Valério emends to 008 = na) because all CM 2 tablets are read in Valério's emended text. On CM 1 texts it completes the ko-no / ko-no-ti / ko-no-to paradigm (ENKO Abou 027), ENKO Abou 022 si-sa-to, ENKO Abou 065 to-ja-ta, KALA Arou 005 to-ja, and ENKO Arou 001 ta-li-jo-to-te-ko (.13) and ja-ta-la-ka-mu-ko-to (.17).",
    "tier": "CANDIDATE",
    "value": "to"
   },
@@ -116,7 +116,7 @@
    "value": "ne"
   },
   "035": {
-   "evidence": "we, the value Valério prefers to wi₂ for the Hurrian Ewen(n)i, as a strictly experimental one (2016, 385–386), and the cell of Table 5.27 that sets 35 under we beside wi₂ (442). Faucounau read wi and Valério's grids give wi₂ (Valério 2016, 653, 390); Nahm read me, É. Masson la. On RASH Atab 004 it gives e-we₂-ni, the name whose ewen- the Akkadian texts of Ugarit spell e-we-en- (Kinlaw 1967, 51). The subscript keeps it apart from 001.",
+   "evidence": "we, the value Valério prefers to wi₂ for the Hurrian Ewen(n)i, as a strictly experimental one (2016, 385–386), and the cell of Table 5.27 where 35 stands under we beside wi₂ (442). Faucounau read wi and Valério's grids give wi₂ (Valério 2016, 653, 390); Nahm read me, É. Masson la. On RASH Atab 004 it gives e-we₂-ni, the name whose ewen- is spelled e-we-en- in the Akkadian texts of Ugarit (Kinlaw 1967, 51). The subscript keeps it apart from 001.",
    "tier": "SPECULATIVE",
    "value": "we₂"
   },
@@ -206,7 +206,7 @@
    "value": "pu"
   },
   "064": {
-   "evidence": "o unanimously across all 5 proposals on file (Nahm, Duhoux, and Valério 2016, 435, 654). Cleanly separated from CM 2 HoChyMin 064 (which Valério §2.3.13 splits into 065 = ni) because all CM 2 tablets use text: emended. On Valério's CM 1 text, 064 is 63.6% word-initial (Rank #6 of all 98 corpus signs, immediately behind ruled vowels u, e, a, i) and its top 5 distributional cosine neighbors are all 5 ruled vowel signs (019 u, 104 i, 038 e, 079 u, 102 a). Opens ENKO Abou 067 o-lo-le (recurring on ENKO Abou 072 and HALA Abou 002) and closes KALA Arou 005.03 [...]-re-o.",
+   "evidence": "o unanimously across all 5 proposals on file (Nahm, Duhoux, and Valério 2016, 435, 654). Cleanly separated from CM 2 HoChyMin 064 (which Valério §2.3.13 splits into 065 = ni) because all CM 2 tablets are read in Valério's emended text. On Valério's CM 1 text, 064 is 63.6% word-initial (Rank #6 of all 98 corpus signs, immediately behind ruled vowels u, e, a, i) and its top 5 distributional cosine neighbors are all 5 ruled vowel signs (019 u, 104 i, 038 e, 079 u, 102 a). Opens ENKO Abou 067 o-lo-le (recurring on ENKO Abou 072 and HALA Abou 002) and closes KALA Arou 005.03 [...]-re-o.",
    "tier": "CANDIDATE",
    "value": "o"
   },
@@ -271,7 +271,7 @@
    "value": "u"
   },
   "082": {
-   "evidence": "sa with Saporetti, Faucounau, Nahm, Olivier and Valério and the homomorph with Linear A *31 sa (Valério 2016, 655; Davis 2026b, 398); É. Masson read ḫe/ḫi. On RASH Atab 004 it writes the ṯ of Kôṯar in ko-sa-ra-pi, as the Akkadian texts of Ugarit write it with š, ku-šar-a-bi (Kinlaw 1967, 75).",
+   "evidence": "sa with Saporetti, Faucounau, Nahm, Olivier and Valério and the homomorph with Linear A *31 sa (Valério 2016, 655; Davis 2026b, 398); É. Masson read ḫe/ḫi. On RASH Atab 004 it writes the ṯ of Kôṯar in ko-sa-ra-pi, as the Akkadian texts of Ugarit have it with š, ku-šar-a-bi (Kinlaw 1967, 75).",
    "tier": "PROBABLE",
    "value": "sa"
   },
@@ -316,7 +316,7 @@
    "value": "wa"
   },
   "096": {
-   "evidence": "ri with Nahm and Valério (Valério 2016, 656); É. Masson, Saporetti and Faucounau read ru. On RASH Atab 004 it closes ʾIlī-ṯtamri, i-li-ta-ma-ri (DULAT 65: ỉlṯtmr), as the Akkadian texts of Ugarit spell the second element in a-mis-tam-ri (Kinlaw 1967, 21).",
+   "evidence": "ri with Nahm and Valério (Valério 2016, 656); É. Masson, Saporetti and Faucounau read ru. On RASH Atab 004 it closes ʾIlī-ṯtamri, i-li-ta-ma-ri (DULAT 65: ỉlṯtmr), as the second element is spelled in the Akkadian texts of Ugarit, a-mis-tam-ri (Kinlaw 1967, 21).",
    "tier": "CANDIDATE",
    "value": "ri"
   },
@@ -422,7 +422,7 @@
   },
   "CYPR Mvas 003": {
    "confidence": "CANDIDATE",
-   "notes": "Complete two-word bronze vessel inscription pairing an -o-ti form (si-ja-li-jo-ti) with bare stem ko-no (counterpart to ENKO Mins 001 ko-no-ti and ENKO Abou 027 ko-no-to).",
+   "notes": "Complete two-word bronze vessel inscription with an -o-ti form (si-ja-li-jo-ti) beside bare stem ko-no (counterpart to ENKO Mins 001 ko-no-ti and ENKO Abou 027 ko-no-to).",
    "record_id": "cm:##180",
    "source": "di Mino",
    "status": "incomplete",
@@ -2133,7 +2133,7 @@
   },
   "ENKO Arou 001": {
    "confidence": "SPECULATIVE",
-   "notes": "Enkomi baked clay cylinder (##097, CM 1, 27 lines, 182 tokens, 47 legible groups including single-sign entries; excavated 1967, Schaeffer et al. 1968, 266–269; Valério 2016, 404–407, 420–424). Tripartite structure: Part I heading (.01), Part II entry-marked list (.02–.13) repeatedly using an X | Y-o-ti formula, and Part III continuous script (.13–.27) organized around recurring thematic stems (ta-la-ka, sa-ra-ni, sa-ri-jo-ti) with productive 069- (ja-) prefixing (.17, .27).\n\nThirty-six of 47 legible groups (31 of 42 multi-sign groups) read on the ruled grid. Twelve distinct multi-sign groups end in -023 (-ti), splitting into -po-ti (×3), -ro-ti (×3) and -jo-ti (×3), matching 1st-millennium Eteocypriot genitive/possessive -o-ti (Valério 2016, 398–400, 421–424). Shares exact parallels with CM 3 RASH Atab 001 (019-023 u-ti) and IDAL Avas 001 / TIRY Abou 001 (041-041-097 zi-zi-ro).",
+   "notes": "Enkomi baked clay cylinder (##097, CM 1, 27 lines, 182 tokens, 47 legible groups including single-sign entries; excavated 1967, Schaeffer et al. 1968, 266–269; Valério 2016, 404–407, 420–424). Tripartite structure: Part I heading (.01), Part II entry-marked list (.02–.13) built on a repeated X | Y-o-ti formula, and Part III continuous script (.13–.27) organized around recurring thematic stems (ta-la-ka, sa-ra-ni, sa-ri-jo-ti) with productive 069- (ja-) prefixing (.17, .27).\n\nThirty-six of 47 legible groups (31 of 42 multi-sign groups) read on the ruled grid. Twelve distinct multi-sign groups end in -023 (-ti), splitting into -po-ti (×3), -ro-ti (×3) and -jo-ti (×3), matching 1st-millennium Eteocypriot genitive/possessive -o-ti (Valério 2016, 398–400, 421–424). Shares exact parallels with CM 3 RASH Atab 001 (019-023 u-ti) and IDAL Avas 001 / TIRY Abou 001 (041-041-097 zi-zi-ro).",
    "record_id": "cm:##097",
    "source": "di Mino",
    "status": "incomplete",
@@ -8927,7 +8927,7 @@
   },
   "ENKO Mins 001": {
    "confidence": "CANDIDATE",
-   "notes": "Complete two-word inscription pairing two -ti forms: ko-no-ti (inflected counterpart of CYPR Mvas 003 ko-no) and i-ja-ti.",
+   "notes": "Complete two-word inscription consisting of two -ti forms: ko-no-ti (inflected counterpart of CYPR Mvas 003 ko-no) and i-ja-ti.",
    "record_id": "cm:##168",
    "source": "di Mino",
    "status": "incomplete",
@@ -10223,7 +10223,7 @@
   },
   "MARO Avas 001": {
    "confidence": "CANDIDATE",
-   "notes": "Complete two-word Maroni vessel inscription pairing two -ti forms: e-su-ti | se-si-ro-ti (Valério 2016, Table 5.20).",
+   "notes": "Complete two-word Maroni vessel inscription consisting of two -ti forms: e-su-ti | se-si-ro-ti (Valério 2016, Table 5.20).",
    "record_id": "cm:##157",
    "source": "di Mino",
    "status": "incomplete",
@@ -10935,7 +10935,7 @@
   },
   "RASH Atab 004": {
    "confidence": "CANDIDATE",
-   "notes": "A list of men, each named alone, with his father ('PN son of PN') or with his town ('PN, of GN'), as É. Masson read it (1974, 38) after Schaeffer's suggestion of a list of names (O. Masson 1969, 392 n. 22), closing with lines that name a minister and a scribe (B.17–19; É. Masson 1974, 34–35; Valério 2016, 356). Its names are those of Ugarit, Semitic with a Hurrian share, and its bn 'son' and its names in the genitive, ʾIlyāni of Siyannu among them, point to a Semitic language, as Valério concludes (2016, 395). Most identifications are those of Saporetti, Nahm, Faucounau and Valério, credited word by word, read here on one value for each sign.\n\nOf 300 random groups of the same length drawn from the tablet's own signs and set against the syllabic names of the Akkadian texts of Ugarit (Kinlaw 1967), none fits as closely as Kôṯar-ʾabī or ʿAmmurapi, two as closely as ʾIlī-malik and six as ʾIlyānu; the value of 074 was chosen on ʿAmmurapi. Two Enkomi tablets, ENKO Atab 003 and 004, read on the same values, fit the same names in 10% and 3% of their legible groups of three signs or more, against 26% here. One legible group, in A.06, stays unread.\n\nThe tablet tells nothing of the languages Cypro-Minoan wrote on Cyprus (É. Masson 1974, 47).",
+   "notes": "A list of men, each named alone, with his father ('PN son of PN') or with his town ('PN, of GN'), as É. Masson read it (1974, 38) after Schaeffer's suggestion of a list of names (O. Masson 1969, 392 n. 22), closing with lines recording a minister and a scribe (B.17–19; É. Masson 1974, 34–35; Valério 2016, 356). Its names are those of Ugarit, Semitic with a Hurrian share, and its bn 'son' and its names in the genitive, ʾIlyāni of Siyannu among them, point to a Semitic language, as Valério concludes (2016, 395). Most identifications are those of Saporetti, Nahm, Faucounau and Valério, credited word by word, read here on one value for each sign.\n\nOf 300 random groups of the same length drawn from the tablet's own signs and set against the syllabic names of the Akkadian texts of Ugarit (Kinlaw 1967), none fits as closely as Kôṯar-ʾabī or ʿAmmurapi, two as closely as ʾIlī-malik and six as ʾIlyānu; the value of 074 was chosen on ʿAmmurapi. Two Enkomi tablets, ENKO Atab 003 and 004, read on the same values, fit the same names in 10% and 3% of their legible groups of three signs or more, against 26% here. One legible group, in A.06, stays unread.\n\nThe tablet yields no evidence for the languages written in Cypro-Minoan on Cyprus (É. Masson 1974, 47).",
    "record_id": "cm:##215",
    "source": "di Mino",
    "status": "incomplete",
@@ -11041,7 +11041,7 @@
      "cypro_minoan": "102-023",
      "gloss": "personal name",
      "line": "A.02",
-     "note": "The line writes no divider before bi-nu; read, as É. Masson and Valério read it, a-ti, son of … (É. Masson 1974, 43; Valério 2016, 367). ʾAdī is ảdy, spelled a-du-ú, a-da-a-a and ad-di-ya at Ugarit (DULAT 23).",
+     "note": "The line has no divider before bi-nu; read, as É. Masson and Valério read it, a-ti, son of … (É. Masson 1974, 43; Valério 2016, 367). ʾAdī is ảdy, spelled a-du-ú, a-da-a-a and ad-di-ya at Ugarit (DULAT 23).",
      "page": 547,
      "reading": "ʾAdī",
      "reading_type": null,
@@ -11384,7 +11384,7 @@
      "cypro_minoan": "038-035-100",
      "gloss": "personal name, Hurrian",
      "line": "A.07",
-     "note": "Valério's e?-wi2??-ni?, Hurrian Even(n)i, Ewen(n)i at Mari (2016, 385–386); the Akkadian texts of Ugarit spell ewen- e-we-en- (Kinlaw 1967, 51). Valério leaves the group unidentified (2016, 386).",
+     "note": "Valério's e?-wi2??-ni?, Hurrian Even(n)i, Ewen(n)i at Mari (2016, 385–386); ewen- is spelled e-we-en- in the Akkadian texts of Ugarit (Kinlaw 1967, 51). Valério leaves the group unidentified (2016, 386).",
      "page": 547,
      "reading": "ʾEwenni",
      "reading_type": null,
@@ -11615,7 +11615,7 @@
      "cypro_minoan": "104-009-004-055-096",
      "gloss": "personal name 'ʾIlu has protected'",
      "line": "A.10",
-     "note": "Nahm's i-li-ta-ma-ri, bn ilṯtmr (Valério 2016, 368), and Valério's /ʾIlīθtamar/ 'ʾIlu has protected' (2016, 369): ỉlṯtmr, set as 'bn PN' in the lists of Ugarit (DULAT 65), with the ṯ of the cluster unwritten. The Akkadian texts of Ugarit spell the same element in a-mis-tam-ri (Kinlaw 1967, 21).",
+     "note": "Nahm's i-li-ta-ma-ri, bn ilṯtmr (Valério 2016, 368), and Valério's /ʾIlīθtamar/ 'ʾIlu has protected' (2016, 369): ỉlṯtmr, set as 'bn PN' in the lists of Ugarit (DULAT 65), with the ṯ of the cluster unwritten. The Akkadian texts of Ugarit have the same element in a-mis-tam-ri (Kinlaw 1967, 21).",
      "page": 547,
      "reading": "ʾIlī-ṯtamri",
      "reading_type": null,
@@ -11823,7 +11823,7 @@
      "cypro_minoan": "104-009-055-009-070",
      "gloss": "personal name 'My god is king'",
      "line": "B.14",
-     "note": "Saporetti's i-li-mi-li-ki, ilmlk 'My god is king', Nahm's i-li-ma-li-ki and Valério's /ʾIlīmalik/ (2016, 370–371): ỉlmlk (DULAT 55–56), written ili-milku and ilim-mu-lik in the Akkadian texts of Ugarit (Kinlaw 1967, 62, 63). Its ma-li-ki is /malik/, the form of the divine name in ᵈma-lik beside /milku/, where the noun 'king' was /malku/ (McAffee 2019, 238 n. 217), whose genitive the tablet spells ma-ki with the l unwritten (B.15). Valério translates the name 'My god is king' and allows 'My god is Malik' (2016, 371 and n. 948).",
+     "note": "Saporetti's i-li-mi-li-ki, ilmlk 'My god is king', Nahm's i-li-ma-li-ki and Valério's /ʾIlīmalik/ (2016, 370–371): ỉlmlk (DULAT 55–56), written ili-milku and ilim-mu-lik in the Akkadian texts of Ugarit (Kinlaw 1967, 62, 63). Its ma-li-ki is /malik/, the form of the divine name in ᵈma-lik beside /milku/, where the noun 'king' was /malku/ (McAffee 2019, 238 n. 217), whose genitive is spelled ma-ki on the tablet with the l unwritten (B.15). Valério translates the name 'My god is king' and allows 'My god is Malik' (2016, 371 and n. 948).",
      "page": 547,
      "reading": "ʾIlī-maliki",
      "reading_type": null,
@@ -11866,7 +11866,7 @@
      "cypro_minoan": "019-091-073-023",
      "gloss": "personal name 'My mother is Môtu'",
      "line": "B.14",
-     "note": "Nahm's ummt and Valério's /ʾUmmīmōtu/, 'My mother is Mōtu' (2016, 371): ủmmt, set as 'bn ủmmt' in the lists of Ugarit (DULAT 68). The mo of 073 writes the ō of Ugaritic /mōtu/ < *mawtu, as Valério argues (2016, 371), McAffee's /môtu/ < /*mawtu/ 'death' (2019, 13), which the alphabet's mt leaves open to confusion with /mutu/ 'man' (McAffee 2019, 14).",
+     "note": "Nahm's ummt and Valério's /ʾUmmīmōtu/, 'My mother is Mōtu' (2016, 371): ủmmt, set as 'bn ủmmt' in the lists of Ugarit (DULAT 68). The mo of 073 writes the ō of Ugaritic /mōtu/ < *mawtu, as Valério argues (2016, 371), McAffee's /môtu/ < /*mawtu/ 'death' (2019, 13), which in the alphabetic spelling mt remains open to confusion with /mutu/ 'man' (McAffee 2019, 14).",
      "page": 547,
      "reading": "ʾUmmī-môti",
      "reading_type": null,
@@ -12042,7 +12042,7 @@
      "cypro_minoan": "102-074-075-051",
      "gloss": "personal name ʿAmmurapi, the Divine Ancestor as healer",
      "line": "B.17",
-     "note": "Faucounau's a-mu-ra-bi (1980, 382): ʿmrpỉ, spelled a-mu-ra-pí and am-mu-ra-pí at Ugarit (DULAT 162), whose one bearer in Kinlaw's index of the Akkadian texts is the king of Ugarit (Kinlaw 1967, 22); Valério reads ʿmrpi as naming the Divine Ancestor the bearer's healer (2016, 384). The value mu was chosen on this name.",
+     "note": "Faucounau's a-mu-ra-bi (1980, 382): ʿmrpỉ, spelled a-mu-ra-pí and am-mu-ra-pí at Ugarit (DULAT 162), whose one bearer in Kinlaw's index of the Akkadian texts is the king of Ugarit (Kinlaw 1967, 22); Valério reads ʿmrpi to mean that the Divine Ancestor is the bearer's healer (2016, 384). The value mu was chosen on this name.",
      "page": 547,
      "reading": "ʿAmmurapiʾ",
      "reading_type": null,
@@ -12075,7 +12075,7 @@
      "cypro_minoan": "027-069",
      "gloss": "minister",
      "line": "B.17",
-     "note": "ṯʿy, 'civil servant, minister', the sense under which DULAT files the title of the colophon ṯʿy nqmd mlk ủgrt, set before the name of Niqmaddu, king of Ugarit (881). The group leaves the ʿ unwritten; the same consonants make the name ṯʿy, ša-i-ya at Ugarit (DULAT 881).",
+     "note": "ṯʿy, 'civil servant, minister', the sense under which DULAT lists the title of the colophon ṯʿy nqmd mlk ủgrt, set before the name of Niqmaddu, king of Ugarit (881). In this group, the ʿ is unwritten; the same consonants make the name ṯʿy, ša-i-ya at Ugarit (DULAT 881).",
      "page": 547,
      "reading": "ṯāʿiya",
      "reading_type": null,

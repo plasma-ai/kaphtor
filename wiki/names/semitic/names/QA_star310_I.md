@@ -8,7 +8,7 @@ form: "QA-*310-I"
 reading: "qaynī"
 attestations: ["HT122a", "HT85b", "HT8a", "HT8b"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # QA-*310-I
@@ -36,7 +36,7 @@ updated: 2026-11-11T23:39:03Z
 
 ## Note
 
-Four Haghia Triada lists: HT 8a, HT 8b, HT 85b, the last of its roster of single units, and HT 122a, QA-\*310-I 3 after TE-KI 2. QA-IN-I qaynī, with \*310 in its proposed value in. Aramaic names the trade with this nisbe: Palmyrene qynyʾ 'smiths', workers of gold and silver (CIS ii 3945), and Hatran qyny (DNWSI 1009), Jewish Aramaic qênāʾâ 'metal-worker, smith' and Syriac qaynāyā 'smith, goldsmith', beside Arabic qayn 'smith' (HALOT 1097). Hebrew has the word in the names Qayin and Tubal-Qayin and in qênî 'Kenite' (HALOT 1097). HT 122a counts three of them, and HT 85b one among single men. Rival: Sabaic qyn 'administrator, governor', of a god or a king as well (Biella 1982, 454), the 'title of an administrative official, factor' (Beeston 1982, 112). Four attestations.
+Four Haghia Triada lists: HT 8a, HT 8b, HT 85b, the last of its roster of single units, and HT 122a, QA-\*310-I 3 after TE-KI 2. QA-IN-I qaynī, with \*310 in its proposed value in. Aramaic has this nisbe for the trade: Palmyrene qynyʾ 'smiths', workers of gold and silver (CIS ii 3945), and Hatran qyny (DNWSI 1009), Jewish Aramaic qênāʾâ 'metal-worker, smith' and Syriac qaynāyā 'smith, goldsmith', beside Arabic qayn 'smith' (HALOT 1097). Hebrew has the word in the names Qayin and Tubal-Qayin and in qênî 'Kenite' (HALOT 1097). HT 122a lists three of them, and HT 85b one among single men. Rival: Sabaic qyn 'administrator, governor', of a god or a king as well (Biella 1982, 454), the 'title of an administrative official, factor' (Beeston 1982, 112). Four attestations.
 
 ## As a name
 

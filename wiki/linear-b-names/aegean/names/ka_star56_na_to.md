@@ -1,0 +1,73 @@
+---
+name: wiki/linear-b-names/aegean/names/ka_star56_na_to
+title: "ka-*56-na-to"
+desc: "Linear B male personal name at Knossos: Minoan -to derivative of ka-*56-no. Aegean, Probable."
+tags: ["linear-b-names", "aegean", "personal-name"]
+kind: "lb_name"
+form: "ka-*56-na-to"
+language_affiliation: "pre_greek_minoan"
+confidence_tier: "PROBABLE"
+greek_certainty: "none"
+substantive: true
+sites: ["KN"]
+created: 2026-12-13T14:02:17Z
+updated: 2026-12-13T14:34:21Z
+---
+
+# ka-*56-na-to
+
+[[wiki/linear-b-names/aegean/names/_index|..]]
+
+***
+
+<!-- BEGIN kaphtor:record -->
+
+**Minoan -to derivative of ka-\*56-no (KN Df 1219), containing undeciphered \*56** · Knossos personal name (KN As(2) 1516.16)
+
+| Field | Value |
+|---|---|
+| Kind | [[wiki/linear-b-names/guide/kinds/people\|Personal name]] |
+| Gender | Male |
+| Language layer | [[wiki/linear-b-names/aegean/_index\|Aegean]] |
+| Standing | Probable |
+| Greek certainty | No Greek etymology |
+| Consonantal skeleton | `k-\*56-n-t` |
+| Root or stratum | Pre-Greek / Minoan ka-\*56-n- + -to |
+| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_to_anthroponym\|Pre-Greek -to anthroponyms]] |
+| Undeciphered signs | \*56 ([[wiki/linear-b-names/guide/undeciphered_signs\|all undeciphered-sign names]]) |
+
+## Note
+
+Demonstrates derivational -to on a Knossos \*56 base (Jiménez Delgado 2024:439-440).
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Linear A | KU-PA₃-NA-TU | candidate | HT 47a.1–2 and HT 119.3, GORILA I 91 and 203. KN As(2) 1516.16, DAMOS 1352 | Davis and Valério 2020 p. 25, Davis 2026 table 3.59, project collation | The sequence retains AB56 and NA in the same positions. HT 47a has 20\[ and HT 119 has 7. At Knossos a single man is counted. The correspondence cannot establish a feminine group at Haghia Triada. The GORILA witnesses are HT 47a and 119. |
+| Linear A | \]-KU-PA₃-NA-TU-NA-TE-\[ | control | AP Za 2.1, GORILA IV 4–5. Davis 2026 p. 77 nn. 289–290. di Mino, data/linear-a/corpus.json APZa2 | Project comparison following Davis on the Apodoulou vessel | The four signs of KU-PA₃-NA-TU occur within a longer damaged sequence on a stone vessel. No divider separates TU from NA-TE. Count the two standalone forms on HT 47a and HT 119 separately. The vessel does not establish a third standalone title or the proposed feminine analysis. |
+| Mycenaean Greek context | ka-\*56-no | candidate | KN Df 1219.B, DAMOS 1125. DMic I 334 | Project comparison following Jiménez Delgado 2024 p. 439 | The shorter name occurs before the divider in a flock account. Linear A already has a short and a long form. A formation with -to created only in Greek is therefore unnecessary if both comparisons hold. |
+| Mycenaean Greek context | a-\*56-no | control | KN As(3) 1520 \[+\] 1526.13, DAMOS 1356. Compare KN C(2) 911.12, DAMOS 842 | Project local control | Another name ends in \*56-no. Compare a-\*56-da-ṛọ with a damaged final sign. The sign recurs in other formations. Its presence alone has little diagnostic value for a particular foreign name. |
+
+## Attestations (DAMOS)
+
+| Field | Value |
+|---|---|
+| Occurrences | 1 (1 DAMOS/PTT3 verified) |
+| Sites | Knossos (1) |
+| Tablet series | As(2) |
+| Administrative domains | personnel |
+| Scribal hands | H101 |
+| Tablets | KN As(2) 1516.16 |
+
+The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
+
+## Authorities
+
+| Work | Citation |
+|---|---|
+| DMic I–II | s.v. ka-\*56-na-to; Vol. I, p. 334 |
+| Killen 2024 | Glossary, p. 971 |
+| Literature | Jiménez Delgado 2024:439-440; Judson 2020 |
+
+<!-- END kaphtor:record -->

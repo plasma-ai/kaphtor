@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.25
 reading: "Lirumā"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # RI-RU-MA
@@ -81,7 +81,7 @@ di Mino; DULAT; CAD L; HALOT; Watson 2006
 
 ### Note
 
-Ugaritic lrmn 'pomegranate' (DULAT 499); Middle Assyrian lurimā'u, lu-ri-ma-e (CAD L 255 f.). A man's name: Hebrew Rimmon (2 Sam 4:2), Akkadian Lu-ri-in-di-ya (HALOT 1242). See the lexicon entry.
+Ugaritic lrmn 'pomegranate' (DULAT 499); Middle Assyrian lurimā'u, lu-ri-ma-e (CAD L 255 f.). A man's name: Hebrew Rimmon (2 Sam 4:2), Akkadian Lu-ri-in-di-ya (HALOT 1242).
 
 ### Co-occurring lexicon words
 

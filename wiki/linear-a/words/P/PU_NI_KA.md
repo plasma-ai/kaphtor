@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "punniga"
 attestations: ["ZA14"]
 created: 2026-11-08T14:07:12Z
-updated: 2026-11-08T14:07:12Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # PU-NI-KA
@@ -40,7 +40,7 @@ updated: 2026-11-08T14:07:12Z
 
 ### Note
 
-ZA 14 .2 PU-NI-KA-\*363 3, after \*21F-\*118 1 ḥiṭṭa 'wheat' (GORILA III 181): wheat, then pannag, as in Ezek 27:17. KA writes ga: punniga, the u-form punnigu (CAD P 83). The scribe wrote PU-NI-\*363 and added KA small (GORILA III 181). \*363 occurs nowhere else and closes the entry before the numeral: the loaf, as Akkadian counts this bread by NINDA. The Hittite texts have the same bread, ᴺᴵᴺᴰᴬpunniki-, with u and the determinative NINDA; Puhvel compares Akkadian pannigu, punnigu and Hebrew pannag (HED 9, 119). The wheat, measured, takes no such sign. Rival: a personal name. One attestation.
+ZA 14 .2 PU-NI-KA-\*363 3, after \*21F-\*118 1 ḥiṭṭa 'wheat' (GORILA III 181): wheat, then pannag, as in Ezek 27:17. KA writes ga: punniga, the u-form punnigu (CAD P 83). The scribe wrote PU-NI-\*363 and added KA small (GORILA III 181). \*363 occurs nowhere else and closes the entry before the numeral: the loaf, as Akkadian scribes count this bread by NINDA. The Hittite texts have the same bread, ᴺᴵᴺᴰᴬpunniki-, with u and the determinative NINDA; Puhvel compares Akkadian pannigu, punnigu and Hebrew pannag (HED 9, 119). The wheat, measured, takes no such sign. Rival: a personal name. One attestation.
 
 ### Cognates
 

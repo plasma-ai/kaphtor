@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "ḫamr"
 created: 2026-11-12T00:26:03Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # E+KA
@@ -49,7 +49,7 @@ Salgarella lists A 526, E+KA, at HT 33.3 and HT 34.7 (2020, 68, 92); her later c
 
 Rival: KA as kapp 'bowl', the measure (see KA), so cream by the bowl, the rival VIN+KA also carries.
 
-Weak point: no tablet spells the word, and ḫamr is attested of wine and of leaven, not of milk.
+Weak point: the word is nowhere spelled out, and ḫamr is attested of wine and of leaven, not of milk.
 
 Two tablets.
 

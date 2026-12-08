@@ -8,11 +8,11 @@ form: "A-DU-RE"
 tier: 2
 confidence: "CANDIDATE"
 confidence_score: 0.5
-reading: "ʾaddūru / *ʾadūru"
+reading: "ʾaddūr / *ʾadūr"
 attestations: 1
 status: "CANDIDATE"
 created: 2026-12-03T00:51:40Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-12T16:14:37Z
 ---
 
 # A-DU-RE (042-056-031)
@@ -30,7 +30,7 @@ updated: 2026-12-07T03:27:58Z
 | Headword | A-DU-RE |
 | CH sequence | `042-056-031` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_042\|CH_042]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_056\|CH_056]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_031\|CH_031]]) |
 | Sign-value basis | 042=a PROBABLE; 056=du CANDIDATE; 031=re PROBABLE |
-| Proposed reading | ʾaddūru / \*ʾadūru |
+| Proposed reading | ʾaddūr / \*ʾadūr |
 | Meaning | noble, great (an official title or estate) |
 | Root | ʾ-d-r |
 | Proto-Semitic | \*ʾaddīr- (ID 1340) |
@@ -43,15 +43,14 @@ updated: 2026-12-07T03:27:58Z
 | Language | Citation |
 |---|---|
 | Ugaritic | ảdr (I) 'noble, magnificent, grand, notable' and ảdr (II) 'granary, threshing-floor' (DULAT 21); syllabic Ugaritic a-du-rù (RS 20.123+ II:34) |
-| Hebrew | ʾaddîr 'majestic, noble, grandee' (HALOT 14) |
-| Phoenician | ʾdr 'mighty, noble, chief' (DNWSI 17–19) |
+| Hebrew | ʾaddîr 'majestic, noble, grandee' (HALOT 13–14) |
+| Phoenician | ʾdr 'to be mighty, powerful' (DNWSI 17) |
 
 ## Symmetric multi-family rivals
 
 | Family | Assessment |
 |---|---|
-| Luwian | Compare \*adari- (#11, consonantal match only) |
-| Hurrian/Egyptian | No exact matches |
+| Luwian | adari- 'to feed' (ACLT s.v.) |
 
 ## Attestations
 
@@ -61,6 +60,6 @@ updated: 2026-12-07T03:27:58Z
 
 ## Notes
 
-Knossos clay bar CHIC_061, face a, counted 1. Matches syllabic Ugaritic a-du-rù (RS 20.123+ II:34) and alphabetic ảdr 'noble, mighty' (DULAT 21). With 056-031 du-re on the Petras medallion PE_He_007, it shows the prefixal a- of the script.
+Knossos clay bar CHIC_061, face a, counted 1 (CHIC 1996, 115); face e reads du-na\*-na\* 12. Syllabic Ugaritic a-du-rù 'of high rank' (RS 20.123+ II 34′) matches alphabetic ảdr (I) 'noble' (DULAT 21). The Petras medallion PE He 007 has du-re alone.
 
 <!-- END kaphtor:record -->

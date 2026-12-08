@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "ḥilb"
 created: 2026-11-12T00:26:03Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # OLE+QIf
@@ -45,7 +45,7 @@ A 611 twice on TY 3a: .2 OLE+QIf 3 J in the first register, after a damaged OLE+
 
 The rider is AB 21f (Schoep 2002, 117, 121), the sign that before a numeral is the ewe (see \*21F) and inside words is the one H-sign, its vowel set by the word, ḥi as in \*21F-\*118 ḥiṭṭa 'wheat'. Here it writes ḥilb 'fat', the word for the best of a crop: ḥēleb yiṣhār is the best of the oil (Num 18:12), ḥēleb in its sense 'the best, choice part' (HALOT 315). In both registers the choicest oil follows OLE+KI kīnu, the standard grade.
 
-Salgarella (2020, 146) finds the two parts hard to make out, but the many A 302 ligatures of the tablet favour A 302 on the left: 'If so, the second sign may actually be QI.'
+Salgarella (2020, 146) finds the two parts hard to make out, but the many A 302 ligatures of the tablet support A 302 on the left: 'If so, the second sign may actually be QI.'
 
 Rival: A 611 a single sign, which Salgarella asks whether to take 'simply … as a sign in its own right' (2020, 146).
 
