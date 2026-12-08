@@ -49,7 +49,7 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_011|CH_011]] (frontal horned head), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (paired lobes on a stem), [[wiki/aegean/cretan-hieroglyphic/signs/CH_153|CH_\*153]] (grain / wheat logogram (GRA, CHIC \*153)).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_011|CH_011]] (frontal horned head), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (lyre?), [[wiki/aegean/cretan-hieroglyphic/signs/CH_153|CH_\*153]] (grain / wheat logogram (GRA, CHIC \*153)).
 
 ## Apparatus
 

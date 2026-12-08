@@ -30,7 +30,7 @@ def test_cretan_hieroglyphic_pages_counts_and_crosslinks() -> None:
     lex_pages = [p for p in pages if p.startswith("wiki/aegean/cretan-hieroglyphic/lexicon/")]
     assert len(sign_pages) == 129
     assert len(inscr_pages) == 397
-    assert len(lex_pages) == 106
+    assert len(lex_pages) == 162
     assert {
         "wiki/aegean/cretan-hieroglyphic/sign_index",
         "wiki/aegean/cretan-hieroglyphic/by_site",
@@ -52,8 +52,31 @@ def test_cretan_hieroglyphic_pages_counts_and_crosslinks() -> None:
     sarute = pages["wiki/aegean/cretan-hieroglyphic/lexicon/SA_RU_TE"]
     assert "[[wiki/aegean/cretan-hieroglyphic/signs/CH_029\\|CH_029]]" in sarute
     assert "[[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_038\\|CHIC_038]]" in sarute
-    assert "[[wiki/linear-a/inscriptions/IO/IOZa/IOZa14|IOZa14]]" in sarute
-    assert "[[wiki/linear-a/words/S/SI_RU_TE|SI-RU-TE]]" in sarute
+
+    aja = pages["wiki/aegean/cretan-hieroglyphic/lexicon/A_JA"]
+    assert "[[wiki/linear-a/words/A/A_JA|A-JA]]" in aja
+    assert "[[wiki/linear-a/inscriptions/SY/SYZa/SYZa2|SY Za 2]]" in aja
+    assert "[[wiki/linear-a/inscriptions/PE/PEZc/PEZc4|PE Zc 4]]" in aja
+
+
+def test_ch_la_parallel_link_reads_both_parallel_formats() -> None:
+    keys = {"SYZa2", "PEZc4", "IOZa14", "HT62+73"}
+    words = {"A-JA", "SI-RU-TE"}
+    assert aegean._ch_la_parallel_link("A-JA 'the Living One' (SY Za 2, PE Zc 4)", keys, words) == (
+        "[[wiki/linear-a/words/A/A_JA|A-JA]] 'the Living One' "
+        "([[wiki/linear-a/inscriptions/SY/SYZa/SYZa2|SY Za 2]], [[wiki/linear-a/inscriptions/PE/PEZc/PEZc4|PE Zc 4]])"
+    )
+    assert aegean._ch_la_parallel_link("IOZa14 (SI-RU-TE minimal pair)", keys, words) == (
+        "[[wiki/linear-a/inscriptions/IO/IOZa/IOZa14|IOZa14]] ([[wiki/linear-a/words/S/SI_RU_TE|SI-RU-TE]] minimal pair)"
+    )
+    # A line number falls away for the key and stays in the label; unknown words and references stay text.
+    assert aegean._ch_la_parallel_link("*28B-TI-[ ] (HT 62+73.3; GORILA I, 117), broken", keys, words) == (
+        "\\*28B-TI-\\[ \\] ([[wiki/linear-a/inscriptions/HT/HT/HT62_plus_73|HT 62+73.3]]; GORILA I, 117), broken"
+    )
+    assert aegean._ch_la_parallel_link("DA-KI-TI, JA-DI-KI-TU (Diqqitu; the same root)", keys, words) == (
+        "DA-KI-TI, JA-DI-KI-TU (Diqqitu; the same root)"
+    )
+    assert aegean._ch_la_parallel_link("", keys, words) == ""
 
 
 @pytest.mark.data

@@ -8,7 +8,7 @@ form: "A-RE-DA-I"
 reading: "Ar-tae"
 attestations: ["HT29"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # A-RE-DA-I
@@ -38,7 +38,7 @@ HT 29 .5 A-RE-DA-I 2, whole and undotted, RE written over an erased sign, the wh
 
 ## As a name
 
-HT 29 .5 A-RE-DA-I 2 (GORILA I 55). Nuzi A-ar-da-e beside A-ar-ta-e (Gelb, Purves, and MacRae 1943, 33). See the lexicon entry.
+HT 29 .5 A-RE-DA-I 2 (GORILA I 55). Nuzi A-ar-da-e beside A-ar-ta-e (Gelb, Purves, and MacRae 1943, 33).
 
 ## Cognates
 

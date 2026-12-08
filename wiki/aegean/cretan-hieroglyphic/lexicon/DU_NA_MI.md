@@ -12,7 +12,7 @@ reading: "ḏū-naʿmi"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-04T02:02:51Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-10T16:50:26Z
 ---
 
 # DU-NA*-MI* (056-070-040)
@@ -42,7 +42,6 @@ updated: 2026-12-07T02:51:06Z
 
 | Language | Citation |
 |---|---|
-| Linear A | DU-NE-MI ḏū-naʿmi, one man on HT 127a |
 | Ugaritic | nʿm (II) 'grace, elegance, comeliness; delight' (DULAT 605–606) |
 | Amorite | NA-MI-ᵈDA-GAN, NA-AḪ-MI (Gelb 1980, nos. 4999, 4893) |
 
@@ -50,13 +49,11 @@ updated: 2026-12-07T02:51:06Z
 
 | Family | Assessment |
 |---|---|
-| Luwian | 0 headword matches |
-| Hurrian | 0 headword matches |
-| Egyptian | ṯnm 'a kind of drink' (#671), tnm 'to go astray' (#673) |
+| Egyptian | ṯnm 'a kind of beer' (Wb 5, 381.7) |
 
 ## Linear A parallels
 
-HT 127a DU-NE-MI.
+[[wiki/linear-a/words/D/DU_NE_MI|DU-NE-MI]] 'He of Grace' ([[wiki/linear-a/inscriptions/HT/HT/HT127a|HT 127a]]).
 
 ## Attestations
 
@@ -66,6 +63,6 @@ HT 127a DU-NE-MI.
 
 ## Notes
 
-Face alpha of four-sided carnelian prism CHIC_298, after X; the remaining faces carry 038-010-031 ja-ri\*-re, 044-005 \| 044-049, and one unread group. Occupies the personal-name face alongside the prism's status formulas.
+Face α of the carnelian prism CHIC_298, after X (CHIC 1996, 279); the other faces read X na\*-ta₂\*-sa-\[045\]-na\*, X ja-ro\*-re, and \[044\]-ṯ \| \[044\]-ta\*. Linear A DU-NE-MI (HT 127a) is the same name.
 
 <!-- END kaphtor:record -->

@@ -12,7 +12,7 @@ reading: "dunnān- / *du-na-na"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-05T20:16:48Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-09T20:12:21Z
 ---
 
 # DU-NA*-NA* (056-070-070)
@@ -44,17 +44,6 @@ updated: 2026-12-07T02:51:06Z
 |---|---|
 | Ugaritic | dn (II) 'vessel, vat', plural with suffix dnhm (DULAT 273; KTU 2.38:18) |
 | Akkadian | dannu 'vat' (CAD D 98) |
-| Linear A | SA-RA-RA 'bundle' (HT 30), a root with the same second and third consonant, the sign written twice |
-
-## Symmetric multi-family rivals
-
-| Family | Assessment |
-|---|---|
-| Luwian/Hurrian/Egyptian | No exact matches |
-
-## Linear A parallels
-
-[[wiki/linear-a/inscriptions/HT/HT/HT30|HT30]] ([[wiki/linear-a/words/S/SA_RA_RA|SA-RA-RA]]).
 
 ## Attestations
 
@@ -64,6 +53,6 @@ updated: 2026-12-07T02:51:06Z
 
 ## Notes
 
-Stands alone on face e of Knossos bar CHIC_061 with 12, summing the twelve single-unit entries on faces a–d. Beside du-na\* on Malia Palace bar CHIC_118, it pairs singular and -ān- plural of the same noun.
+Alone on face e of the Knossos bar CHIC_061 with 12 (CHIC 1996, 115); faces a–d, broken at the left, keep eight entries of 1, a-du-re 'noble' among them. du-na\* on the Malia bar CHIC_118 is the singular.
 
 <!-- END kaphtor:record -->

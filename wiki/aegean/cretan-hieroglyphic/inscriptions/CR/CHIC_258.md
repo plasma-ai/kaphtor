@@ -48,13 +48,14 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (leg (curved stroke in Douros)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_036|CH_036]] (gate / portal / arch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (paired lobes on a stem), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (leg (curved stroke in Douros)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_036|CH_036]] (gate / portal / arch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (lyre?), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms).
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_RO\|JA-RO\*]] | `038-010` | Tier 0 (UNASSIGNED) | unassigned legend of fourteen seals |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | unassigned group of the seals and the Knossos accounts; on the bar CHIC_056 it stands beside each amount at about a tenth of it |
 
 ## Apparatus
 

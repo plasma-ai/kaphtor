@@ -45,6 +45,12 @@ updated: 2026-12-07T22:45:49Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (leg (curved stroke in Douros)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms).
 
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/RO_TA\|RO\*-TA\*]] | `010-049` | Tier 0 (UNASSIGNED) | unassigned group on a Chamaizi vase from Katalimata |
+
 ## Source
 
 Nowicki 2001, 35-36 Fig. 6 Pl. 2a; Nowicki 2008, 29, 48, 111, 122 Fig. 81 Pl. 33A; Del Freo 2017, 6

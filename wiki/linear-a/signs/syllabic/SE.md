@@ -10,7 +10,7 @@ sign_number: "AB09"
 status: "conventional"
 value: "se"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-08T05:01:03Z
 ---
 
 # SE
@@ -59,6 +59,7 @@ updated: 2026-12-08T00:04:16Z
 | [[wiki/linear-a/words/M/MA_KA_I_SE\|MA-KA-I-SE]] | Makī-se | SPECULATIVE |
 | [[wiki/linear-a/words/M/MI_KI_SE_NA\|MI-KI-SE-NA]] | miksēna | SPECULATIVE |
 | [[wiki/linear-a/words/M/MI_ZA_SE\|MI-ZA-SE]] | mizza-se | SPECULATIVE |
+| [[wiki/linear-a/words/O/O_TA_NI_ZA_SE\|O-TA-NI-ZA-SE]] | Utanizza-se | SPECULATIVE |
 | [[wiki/linear-a/words/P/PA_SE\|PA-SE]] | Pašše | SPECULATIVE |
 | [[wiki/linear-a/words/P/PA_SE_JA\|PA-SE-JA]] | Paššiya | SPECULATIVE |
 | [[wiki/linear-a/words/P/PI_TA_KA_SE\|PI-TA-KA-SE]] | Bīt-kissē | SPECULATIVE |
@@ -79,7 +80,7 @@ updated: 2026-12-08T00:04:16Z
 | [[wiki/linear-a/words/T/TE_SU_DE_SE_KE_I\|TE-SU-DE-SE-KE-I]] | tesʾad šeqī | SPECULATIVE |
 | [[wiki/linear-a/words/T/TELA_plus_SE\|TELA+SE]] | šēš | SPECULATIVE |
 | [[wiki/linear-a/words/T/TU_MI_TI_ZA_SE\|TU-MI-TI-ZA-SE]] | tumtiṣa-se | SPECULATIVE |
-| [[wiki/linear-a/words/T/TU_RU_NU_SE_ME\|TU-RU-NU-SE-ME]] | Ṯ̣ūr-nušme | SPECULATIVE |
+| [[wiki/linear-a/words/T/TU_RU_PA3_SE_ME\|TU-RU-PA₃-SE-ME]] | turbaṣim | SPECULATIVE |
 | [[wiki/linear-a/words/U/U_TA_I_SE\|U-TA-I-SE]] | ʿUtay-se | SPECULATIVE |
 
 <!-- END kaphtor:record -->

@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.2
 reading: "Kakka"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # KA-QA
@@ -78,6 +78,6 @@ di Mino; Monti 2017
 
 ### Note
 
-PK 1 .1 KA-QA 2, after SI-\[·\]-NE-TI 1 (GORILA I 281). Kakka, the Hurrian woman's name ka-ak-ka at Mari and Alalaḫ VII (Monti 2017, 252, 475), the base of KA-KI Kakki. Younger marks QA as doubtful. See the lexicon entry.
+PK 1 .1 KA-QA 2, after SI-\[·\]-NE-TI 1 (GORILA I 281). Kakka, the Hurrian woman's name ka-ak-ka at Mari and Alalaḫ VII (Monti 2017, 252, 475), the base of KA-KI Kakki. Younger marks QA as doubtful.
 
 <!-- END kaphtor:record -->

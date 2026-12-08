@@ -12,7 +12,7 @@ reading: "tappāʾu"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-07T20:44:31Z
-updated: 2026-12-07T20:44:31Z
+updated: 2026-12-10T16:50:26Z
 ---
 
 # TA*-PA* (049-072)
@@ -42,22 +42,19 @@ updated: 2026-12-07T20:44:31Z
 
 | Language | Citation |
 |---|---|
-| Akkadian | tappû (OA/OB tappāu) 'partner, colleague, associate'; Alalakh and Boghazköy tappûtu (CAD T 184–186) |
-| Eblaite | da-ba-u₃ tappāʾu 'comrade', personal name (Pagan 1998, row 1378) |
-| Linear A | TA-PA tappāʾu 'partners', heading three ration shares on HT 104.1 (GORILA I 170–171) |
+| Akkadian | tappû A (tappāu) 'partner, colleague, friend, companion', OA pl. tappāū (CAD T 184–190) |
+| Eblaite | da-ba-u₃, tappaʾu 'comrade', a personal name (Pagan 1998) |
 
 ## Symmetric multi-family rivals
 
 | Family | Assessment |
 |---|---|
-| Luwian | \*tappa- 'to spit' (#1586), \*tupai- 'to beat' (#1745); Cuneiform Luwian tāpa(n)- (Melchert 1993, 206) |
-| Hurrian | tupp- 'to strike, hit' (#919) |
-| Egyptian | tp 'head' (#90), tp ꜥ 'forebear, ancestor' (#111) |
-| Hattic | tep (#259), tup (#283) |
+| Luwian | tappa- 'spit (on)' (?) (Melchert 1993, 206) |
+| Hurrian | tupp- 'to strike, to hit, to beat' (Laroche GLH 275) |
 
 ## Linear A parallels
 
-TA-PA (HT 104.1).
+[[wiki/linear-a/words/T/TA_PA|TA-PA]] 'partners' ([[wiki/linear-a/inscriptions/HT/HT/HT104|HT 104]]).
 
 ## Attestations
 
@@ -67,6 +64,6 @@ TA-PA (HT 104.1).
 
 ## Notes
 
-Face c of the four-sided dark brown-red jasper prism from the Mt. Vrysinas peak sanctuary (Hallager, Papadopoulou and Tzachili 2011, 63–74), paired with palatial emblems 044-005 and 044-049 and peak-sanctuary epithet 042-038 a-ja. Reproduces Hagia Triada Linear A TA-PA on HT 104.1 sign for sign, matching Old Assyrian and Old Babylonian tappāu / tappû 'partner, associate' (CAD T 184–186), and reverses Knossos clay-bar 072-049 on CHIC_059 and CHIC_065. Rival: Northwest Semitic \*ṭap- 'children, dependents' or \*tupp- 'hand-drum' (Ugaritic tp I, DULAT 861; Hebrew tōp, HALOT 1771). Both CH signs are speculative, and biconsonantal t-p saturates across five families. One attestation.
+Face c of the four-sided dark brown-red jasper prism VRY S (4/4) 01 from a mixed MM and LM deposit at the Mt. Vrysinas peak sanctuary, after the edition of Hallager, Papadopoulou and Tzachili (2011, 63–74) as Younger's list of sealstones gives it. Faces a and b carry \[044\]-ṯ and \[044\]-ta\*, face d a-ja 'the Living One'. In Linear A, TA-PA 'partners' heads a shares account on HT 104. Rival: Hebrew ṭap 'small children' (HALOT 378); Ugaritic tp (I) 'drum' (DULAT 861), Hebrew tōp 'hand-drum, tambourine' (HALOT 1771–1772).
 
 <!-- END kaphtor:record -->

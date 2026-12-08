@@ -61,7 +61,7 @@
       "glyph": "󲃣",
       "clay_pua_codepoint": null,
       "clay_glyph": null,
-      "glyph_label": "seated/squatting human figure",
+      "glyph_label": "profile human head (VIR = *151)",
       "variants": [
         {
           "glyph_name": "G003",
@@ -110,7 +110,7 @@
       "glyph": "󲃦",
       "clay_pua_codepoint": "U+F20E7",
       "clay_glyph": "󲃧",
-      "glyph_label": "spined oval with side strokes (leaf or eye)",
+      "glyph_label": "lashed almond eye with concentric iris & pupil (simplified spined oval on clay)",
       "variants": [
         {
           "glyph_name": "G005",
@@ -250,7 +250,7 @@
       "glyph": "󲃰",
       "clay_pua_codepoint": "U+F20F1",
       "clay_glyph": "󲃱",
-      "glyph_label": "curved stroke",
+      "glyph_label": "leg (curved stroke in Douros)",
       "variants": [
         {
           "glyph_name": "G010",
@@ -306,7 +306,7 @@
       "glyph": "󲃴",
       "clay_pua_codepoint": "U+F20F5",
       "clay_glyph": "󲃵",
-      "glyph_label": "animal head in profile",
+      "glyph_label": "horned bull/ox head in profile",
       "variants": [
         {
           "glyph_name": "G012",
@@ -383,7 +383,7 @@
       "glyph": "󲃹",
       "clay_pua_codepoint": null,
       "clay_glyph": null,
-      "glyph_label": "long-horned goat/agrimi head",
+      "glyph_label": "calf / horned animal head in frontal-profile view",
       "variants": [
         {
           "glyph_name": "G015",
@@ -404,7 +404,7 @@
       "glyph": "󲃺",
       "clay_pua_codepoint": "U+F20FB",
       "clay_glyph": "󲃻",
-      "glyph_label": "bird in profile",
+      "glyph_label": "long-horned goat / agrimi head in profile",
       "variants": [
         {
           "glyph_name": "G016",
@@ -460,7 +460,7 @@
       "glyph": "󲃾",
       "clay_pua_codepoint": "U+F20FF",
       "clay_glyph": "󲃿",
-      "glyph_label": "animal head in profile with pointed ear (feline/canid)",
+      "glyph_label": "canid or feline head with protruding tongue",
       "variants": [
         {
           "glyph_name": "G018",
@@ -544,7 +544,7 @@
       "glyph": "󲄄",
       "clay_pua_codepoint": "U+F2105",
       "clay_glyph": "󲄅",
-      "glyph_label": "spread-winged creature / triangular pictogram",
+      "glyph_label": "winged insect / moth with triangular wings",
       "variants": [
         {
           "glyph_name": "G021",
@@ -593,7 +593,7 @@
       "glyph": "󲄇",
       "clay_pua_codepoint": "U+F2108",
       "clay_glyph": "󲄈",
-      "glyph_label": "crab/insect-like pictogram",
+      "glyph_label": "3-leaved flowering sprig on a sinuous stem",
       "variants": [
         {
           "glyph_name": "G023",
@@ -642,7 +642,7 @@
       "glyph": "󲄊",
       "clay_pua_codepoint": "U+F210B",
       "clay_glyph": "󲄋",
-      "glyph_label": "leafy branch",
+      "glyph_label": "single upright leafy branch / stalk",
       "variants": [
         {
           "glyph_name": "G025",
@@ -691,7 +691,7 @@
       "glyph": "󲄍",
       "clay_pua_codepoint": null,
       "clay_glyph": null,
-      "glyph_label": "bent leafy spray / branch",
+      "glyph_label": "angled leafy spray / plant branch",
       "variants": [
         {
           "glyph_name": "G027",
@@ -894,7 +894,7 @@
       "glyph": "󲄚",
       "clay_pua_codepoint": null,
       "clay_glyph": null,
-      "glyph_label": "open rectilinear spiral / meander",
+      "glyph_label": "open rectilinear spiral / square meander",
       "variants": [
         {
           "glyph_name": "G035",
@@ -943,7 +943,7 @@
       "glyph": "󲄝",
       "clay_pua_codepoint": null,
       "clay_glyph": null,
-      "glyph_label": "domed shrine / hut",
+      "glyph_label": "peaked / gabled hut or shrine",
       "variants": [
         {
           "glyph_name": "G037",
@@ -992,7 +992,7 @@
       "glyph": "󲄠",
       "clay_pua_codepoint": "U+F2121",
       "clay_glyph": "󲄡",
-      "glyph_label": "cross-hatched vertical strip / ladder",
+      "glyph_label": "tall vertical cross-hatched lattice / stacked-X panel",
       "variants": [
         {
           "glyph_name": "G039",
@@ -1048,7 +1048,7 @@
       "glyph": "󲄤",
       "clay_pua_codepoint": "U+F2125",
       "clay_glyph": "󲄥",
-      "glyph_label": "frame with diagonal",
+      "glyph_label": "fringed rectangular frame with diagonal (textile/banner)",
       "variants": [
         {
           "glyph_name": "G041",
@@ -1321,7 +1321,7 @@
       "glyph": "󲄷",
       "clay_pua_codepoint": "U+F2138",
       "clay_glyph": "󲄸",
-      "glyph_label": "spindle / pointed plumb-bob",
+      "glyph_label": "upright dagger / spearhead with tang and pommel",
       "variants": [
         {
           "glyph_name": "G051",
@@ -1377,7 +1377,7 @@
       "glyph": "󲄻",
       "clay_pua_codepoint": "U+F213C",
       "clay_glyph": "󲄼",
-      "glyph_label": "two-handled jug / amphora",
+      "glyph_label": "one-handled spouted jug",
       "variants": [
         {
           "glyph_name": "G053",
@@ -1405,7 +1405,7 @@
       "glyph": "󲄽",
       "clay_pua_codepoint": "U+F213E",
       "clay_glyph": "󲄾",
-      "glyph_label": "ewer / spouted pitcher with handle",
+      "glyph_label": "two-handled jug",
       "variants": [
         {
           "glyph_name": "G054",
@@ -1454,7 +1454,7 @@
       "glyph": "󲅀",
       "clay_pua_codepoint": "U+F2141",
       "clay_glyph": "󲅁",
-      "glyph_label": "handled vessel / pot",
+      "glyph_label": "flared-neck flask / cylindrical jar",
       "variants": [
         {
           "glyph_name": "G056",
@@ -1622,7 +1622,7 @@
       "glyph": "󲅌",
       "clay_pua_codepoint": "U+F214D",
       "clay_glyph": "󲅍",
-      "glyph_label": "vertical shaft with dot",
+      "glyph_label": "headed pin / vertical stylus",
       "variants": [
         {
           "glyph_name": "G062",
@@ -1776,7 +1776,7 @@
       "glyph": "󲅖",
       "clay_pua_codepoint": "U+F2157",
       "clay_glyph": "󲅗",
-      "glyph_label": "herringbone / feathered vertical",
+      "glyph_label": "feathered double-stem / parallel fronded vertical",
       "variants": [
         {
           "glyph_name": "G068",
@@ -1881,7 +1881,7 @@
       "glyph": "󲅝",
       "clay_pua_codepoint": null,
       "clay_glyph": null,
-      "glyph_label": "triangle",
+      "glyph_label": "open triangle / wedge (△/▽)",
       "variants": [
         {
           "glyph_name": "G072",
@@ -1993,7 +1993,7 @@
       "glyph": "󲅣",
       "clay_pua_codepoint": "U+F2164",
       "clay_glyph": "󲅤",
-      "glyph_label": "trefoil / cluster of three circles",
+      "glyph_label": "pomegranate (paired dotted/seeded lobes / twin hanging fruits)",
       "variants": [
         {
           "glyph_name": "G077",
@@ -2315,7 +2315,7 @@
       "glyph": "󲅳",
       "clay_pua_codepoint": "U+F2174",
       "clay_glyph": "󲅴",
-      "glyph_label": "paired lobes on a stem",
+      "glyph_label": "lyre?",
       "variants": [
         {
           "glyph_name": "G092",
@@ -2434,7 +2434,7 @@
       "glyph": "󲅺",
       "clay_pua_codepoint": null,
       "clay_glyph": null,
-      "glyph_label": "horned quadruped head logogram (CHIC *151)",
+      "glyph_label": "profile human head logogram (VIR / man, CHIC *151 = CH 003)",
       "variants": [
         {
           "glyph_name": "G151",
@@ -2455,7 +2455,7 @@
       "glyph": "󲅻",
       "clay_pua_codepoint": null,
       "clay_glyph": null,
-      "glyph_label": "ovoid / animal head logogram (CHIC *152)",
+      "glyph_label": "profile calf / bovine head logogram (CHIC *152 = CH 013)",
       "variants": [
         {
           "glyph_name": "G152",
@@ -2525,7 +2525,7 @@
       "glyph": "󲅿",
       "clay_pua_codepoint": "U+F2180",
       "clay_glyph": "󲆀",
-      "glyph_label": "fig branch logogram (FIC, CHIC *155)",
+      "glyph_label": "fig branch logogram (FIC, CHIC *155 = CH 024 ni)",
       "variants": [
         {
           "glyph_name": "G155",
@@ -2651,7 +2651,7 @@
       "glyph": "󲆇",
       "clay_pua_codepoint": null,
       "clay_glyph": null,
-      "glyph_label": "two-handled spotted amphora / vessel logogram (CHIC *160)",
+      "glyph_label": "two-handled spotted amphora logogram (CHIC *160 = CH 054 ma)",
       "variants": [
         {
           "glyph_name": "G160",
@@ -2714,7 +2714,7 @@
       "glyph": "󲆊",
       "clay_pua_codepoint": null,
       "clay_glyph": null,
-      "glyph_label": "fringed rectangular textile / cloth logogram (TELA, CHIC *163)",
+      "glyph_label": "fringed rectangular textile logogram (TELA, CHIC *163)",
       "variants": [
         {
           "glyph_name": "G163",
@@ -2735,7 +2735,7 @@
       "glyph": "󲆋",
       "clay_pua_codepoint": null,
       "clay_glyph": null,
-      "glyph_label": "vertical notched profile with cross logogram (CHIC *164)",
+      "glyph_label": "early Linear A AB 180 (HIDE) + fraction x ligature (CHIC *164)",
       "variants": [
         {
           "glyph_name": "G164",
@@ -2756,7 +2756,7 @@
       "glyph": "󲆌",
       "clay_pua_codepoint": null,
       "clay_glyph": null,
-      "glyph_label": "vertical notched profile with chevron logogram (CHIC *165)",
+      "glyph_label": "early Linear A AB 180 (HIDE) + fraction L ligature (CHIC *165)",
       "variants": [
         {
           "glyph_name": "G165",
@@ -2798,7 +2798,7 @@
       "glyph": "󲆎",
       "clay_pua_codepoint": null,
       "clay_glyph": null,
-      "glyph_label": "triangular loom-weight with S-loop logogram (CHIC *167)",
+      "glyph_label": "fractionable agricultural ligature 061+072? (CHIC *167)",
       "variants": [
         {
           "glyph_name": "G167",
@@ -2861,7 +2861,7 @@
       "glyph": "󲆑",
       "clay_pua_codepoint": null,
       "clay_glyph": null,
-      "glyph_label": "circle enclosing chevron logogram (CHIC *170)",
+      "glyph_label": "circle enclosing three-branched sprig (073+028) logogram (CHIC *170)",
       "variants": [
         {
           "glyph_name": "G170",
@@ -2882,7 +2882,7 @@
       "glyph": "󲆒",
       "clay_pua_codepoint": null,
       "clay_glyph": null,
-      "glyph_label": "curved three-lobed pod / wavy band logogram (CHIC *171)",
+      "glyph_label": "curved three-lobed botanical spray logogram (CHIC *171)",
       "variants": [
         {
           "glyph_name": "G171",
@@ -2924,7 +2924,7 @@
       "glyph": "󲆔",
       "clay_pua_codepoint": null,
       "clay_glyph": null,
-      "glyph_label": "pointed chevron / hooked triangle logogram (CHIC *173)",
+      "glyph_label": "pointed chevron with hooked right base (CHIC *173)",
       "variants": [
         {
           "glyph_name": "G173",
@@ -2945,7 +2945,7 @@
       "glyph": "󲆕",
       "clay_pua_codepoint": null,
       "clay_glyph": null,
-      "glyph_label": "three-pronged bulbous plant fork logogram (CHIC *174)",
+      "glyph_label": "three-pronged knobbed plant fork logogram (CHIC *174 = CH 031 re)",
       "variants": [
         {
           "glyph_name": "G174",
@@ -2966,7 +2966,7 @@
       "glyph": "󲆖",
       "clay_pua_codepoint": null,
       "clay_glyph": null,
-      "glyph_label": "double-axe logogram (CHIC *175)",
+      "glyph_label": "double-axe logogram (LABRYS, CHIC *175 = CH 042 a)",
       "variants": [
         {
           "glyph_name": "G175",
@@ -2987,7 +2987,7 @@
       "glyph": "󲆗",
       "clay_pua_codepoint": null,
       "clay_glyph": null,
-      "glyph_label": "upright arrow / spear logogram (CHIC *176)",
+      "glyph_label": "upright arrow / spear logogram (CHIC *176 = CH 050 ti)",
       "variants": [
         {
           "glyph_name": "G176",
@@ -3008,7 +3008,7 @@
       "glyph": "󲆘",
       "clay_pua_codepoint": null,
       "clay_glyph": null,
-      "glyph_label": "upright knobbed pin / staff logogram (CHIC *177)",
+      "glyph_label": "upright knobbed pin logogram (CHIC *177 = CH 062)",
       "variants": [
         {
           "glyph_name": "G177",
@@ -3029,7 +3029,7 @@
       "glyph": "󲆙",
       "clay_pua_codepoint": null,
       "clay_glyph": null,
-      "glyph_label": "paired spotted ovoid sacks / vessels on loop logogram (CHIC *178)",
+      "glyph_label": "pomegranate logogram (CHIC *178 = CH 077 ru)",
       "variants": [
         {
           "glyph_name": "G178",
@@ -3099,7 +3099,7 @@
       "glyph": "󲆝",
       "clay_pua_codepoint": "U+F219D",
       "clay_glyph": "󲆝",
-      "glyph_label": "U-shaped double-barred vessel/motif logogram (CHIC *181)",
+      "glyph_label": "twin-armed 3+3-bar crook emblem (CHIC *181 = 2 × *180)",
       "variants": [
         {
           "glyph_name": "G181.1",

@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/Q
 desc: "Words whose first sign begins with Q, and words that open with an illegible sign."
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-08T15:45:55Z
 ---
 
 # wiki/linear-a/words/Q
@@ -81,7 +81,7 @@ updated: 2026-12-08T00:04:16Z
 
 [[wiki/linear-a/words/Q/QE_TI|QE_TI]]: qāti: list of (heading of a list of men); Akk. qātu 'list'. Lexicon, SPECULATIVE (tier 1).
 
-[[wiki/linear-a/words/Q/QE_TI_RA_DU|QE_TI_RA_DU]]: Unread (edge overlap): personal name; 1 occurrence(s).
+[[wiki/linear-a/words/Q/QE_TI_RA_DU|QE_TI_RA_DU]]: Katir-Addu: personal name (katir- 'guardian' and Addu). Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/Q/QE_TU|QE_TU]]: qaṭun: small (portions). Lexicon, SPECULATIVE (tier 1).
 

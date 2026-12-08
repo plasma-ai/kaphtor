@@ -12,7 +12,7 @@ confidence_score: 0.6
 reading: "ʾi-nawā"
 attestations: ["PH6"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-11T18:10:16Z
 ---
 
 # I-NA-WA
@@ -41,20 +41,29 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-PH 6 (MM IIB), the heading, set off by the divider: I-NA-WA · A-RI / I-ZU-RI-NI-TA / A-RI / I-DA-PA₃-I-SA-RI. ʾi-nawā 'the dwelling', the nominal core of the libation formula, spelled with plain NA: A-TA-I-\*301-WA-JA ʾata-i-nawa-ya 'I make myself a dwelling', eleven times at five peak sanctuaries, conjugates this noun, and \*301-WA nawā (IO Za 4) writes it with \*301 = na, the sign whose value derives from this root; PH 6 predates that convention. √n-w-y: Heb. nāweh 'grazing place; settlement' (HALOT 678–679), Amorite nawûm 'steppe; encampment' (Huffmon 1965, 237). ʾi- is the prosthetic vowel, as in I-ZU-RI-NI-TA and I-DA-MA-TE against DA-MA-TE. One attestation.
+On PH 6, a tablet of MM IIB from Phaistos (Salgarella 2020, 48), the word stands first, followed by a divider: .1 I-NA-WA · A-RI, .2 I-ZU-RI-NI-TA, .3 A-RI, .4 I-DA-PA₃-I-SA-RI (GORILA I 292–293). After the dwelling comes harrī 'mountain of' twice, before She-of-the-Bull and before Ida, and the last line ends bi-ʾišarī 'in righteousness'.
+
+I-NA-WA stands alone, spelled with NA, the other sign for /na/. \*301, standing alone, is the logogram of this noun and takes its syllabic value na from it. PH 6 is older than every vessel that writes \*301-WA, which date from MM III to LM I. The verb that opens the libation formula on eleven vessels at five peak sanctuaries, A-TA-I-\*301-WA-JA ʾatainawaya 'I make myself a dwelling', is denominative from this noun, and IO Za 4 \]\*301-WẠ\[ is a fragment of it. ʾi- is the prosthetic vowel, as in I-ZU-RI-NI-TA on the same tablet and in I-DA-MA-TE beside DA-MA-TE.
+
+√n-w-y: Hebrew nāweh runs from 'grazing place' to 'stopping place, settlement' and to the sanctuary, nəwēh qodšekā 'the abode of your holiness' (Exod 15:13; HALOT 678). Jeremiah sets the abode beside righteousness, ṣedeq, and the holy mountain, as PH 6 sets it beside the mountain and ʾišar: yəbārekkā YHWH nəwēh-ṣedeq har haqqōdeš 'may YHWH bless you, abode of righteousness, mountain of holiness' (Jer 31:23). Amorite nawûm is 'steppe; encampment (man and beast)' (Huffmon 1965, 237), and Akkadian namû A (nawû) 'pasture land on the fringes of cultivated areas as habitat of nomads' (CAD N/1, 249).
+
+Beekes marks Greek ναός 'temple, house of a god, sanctuary', Laconian ναϝός, 'GR? \*nas-wo-, PG?', and cites Furnée's variants ναιός and νειός, 'variants which would point to substrate origin' (2010, 995–996). For Bernal, ναίω and ναός 'would seem to come from the Semitic root √nwh' (1987, 60), and Rendsburg sees no difficulty in it on the etymological level (1989, 77–78).
+
+One attestation with NA.
 
 ### Cognates
 
 | Language | Comparison |
 |---|---|
-| Amorite | nawûm 'steppe; encampment (man and beast)' (Huffmon, APNM 237) |
-| Hebrew | nāweh (נָוֶה) 'habitation, pasture-land; temple, shrine' (Exod 15:13 אֶל־נְוֵה קׇדְשֶׁךָ) |
-| Akkadian | nawûm 'pasture, steppe' |
-| Greek | ναός (naos) 'temple, inner sanctum' &lt; \*nawos (Bernal 1987, endorsed Rendsburg 1989) |
+| Hebrew | nāweh (נָוֶה) 'pasture, dwelling place' (HALOT 678); nəwēh qodšekā (נְוֵה קׇדְשֶׁךָ) 'the abode of your holiness' (Exod 15:13); nəwēh-ṣedeq (נְוֵה־צֶדֶק) 'abode of righteousness' (Jer 31:23) |
+| Amorite | nawûm 'steppe; encampment (man and beast)' (Huffmon 1965, 237) |
+| Akkadian | namû A (nawû) 'pasture land on the fringes of cultivated areas as habitat of nomads' (CAD N/1, 249) |
+| Arabic | nawan 'destination' (HALOT 678) |
+| Greek | ναός 'temple, house of a god, sanctuary', Laconian ναϝός (Beekes 2010, 995–996); from √nwh (Bernal 1987, 60; Rendsburg 1989, 77–78) |
 
 ### Source
 
-di Mino
+di Mino; Salgarella 2020; HALOT; Huffmon 1965; CAD N/1; Beekes 2010; Bernal 1987; Rendsburg 1989
 
 ## Attestations
 

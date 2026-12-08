@@ -9,7 +9,7 @@ site: "Crete (provenance uncertain)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-11T18:10:16Z
 ---
 
 # CHIC_303—Four-sided prism #303
@@ -49,7 +49,7 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_062|CH_062]] (headed pin / vertical stylus), [[wiki/aegean/cretan-hieroglyphic/signs/CH_020|CH_020]] (bee), [[wiki/aegean/cretan-hieroglyphic/signs/CH_028|CH_028]] (three-pronged plant / branch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_054|CH_054]] (frontal feline / cat mask), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt), [[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_039|CH_039]] (tall vertical cross-hatched lattice / stacked-X panel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_062|CH_062]] (headed pin / vertical stylus), [[wiki/aegean/cretan-hieroglyphic/signs/CH_020|CH_020]] (bee), [[wiki/aegean/cretan-hieroglyphic/signs/CH_028|CH_028]] (three-pronged plant / branch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_054|CH_054]] (two-handled jug), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt), [[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_039|CH_039]] (tall vertical cross-hatched lattice / stacked-X panel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms).
 
 ## Tiered reading / translation
 
@@ -57,17 +57,17 @@ updated: 2026-12-07T22:45:49Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | beta: 042-054-061 \| gamma: 019-039-038-031 &gt;&lt; \| delta: 044-049 |
-| Words | \[062\]-PI\*-\[028\], A-MA-T\*, SA-DI-JA-RE, \[044\]-TA\* |
-| Gloss | \[062\]-pi\*-\[028\] \| maidservant (a-ma-t\*, ʾamat) \| sạ-di-jạ-re (100% 15-sign core theophoric name/title: Ug. šdy / sʿd + -re; cf. LA SA-DI) \| \[044\]-ta\* |
-| Notes | Notable hard-stone prism combining a 100% 15-sign core four-syllable legend (sạ-di-jạ-re) with a-ma-t\* and official formula 044-049. |
+| Words | \[062\]-PI\*-\[028\], A-MA-TA₂\*, SA-DI-JA-RE, \[044\]-TA\* |
+| Gloss | \[062\]-pi\*-\[028\] \| maidservant (a-ma-ta₂\*, ʾamat) \| sạ-di-jạ-re \| \[044\]-ta\* |
+| Notes | Hard-stone prism with the four-sign legend (sạ-di-jạ-re) on γ, written &gt;&lt;, beside a-ma-ta₂\* and 044-049. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_MA_T\|A-MA-T\*]] | `042-054-061` | Tier 1 (SPECULATIVE) | maidservant, handmaid (plural where counted in bulk) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/SA_DI_JA_RE\|SA-DI-JA-RE]] | `019-039-038-031` | Tier 1 (SPECULATIVE) | theophoric personal name or title (chalcedony prism CHIC_303 gamma) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_MA_TA\|A-MA-TA₂\*]] | `042-054-061` | Tier 1 (SPECULATIVE) | maidservant, handmaid (plural where counted in bulk) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/SA_DI_JA_RE\|SA-DI-JA-RE]] | `019-039-038-031` | Tier 0 (UNASSIGNED) | unassigned group on face γ of the four-sided prism CHIC_303 |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | unassigned group of the seals and the Knossos accounts; on the bar CHIC_056 it stands beside each amount at about a tenth of it |
 
 ## Apparatus
 

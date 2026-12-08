@@ -9,7 +9,7 @@ site: "Kythera"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-11T18:10:16Z
 ---
 
 # CHIC_267—Three-sided prism #267
@@ -48,7 +48,7 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_054|CH_054]] (frontal feline / cat mask), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (leg (curved stroke in Douros)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_036|CH_036]] (gate / portal / arch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (paired lobes on a stem), [[wiki/aegean/cretan-hieroglyphic/signs/CH_050|CH_050]] (upright arrow / spear), [[wiki/aegean/cretan-hieroglyphic/signs/CH_011|CH_011]] (frontal horned head).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_054|CH_054]] (two-handled jug), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (leg (curved stroke in Douros)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_036|CH_036]] (gate / portal / arch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (lyre?), [[wiki/aegean/cretan-hieroglyphic/signs/CH_050|CH_050]] (upright arrow / spear), [[wiki/aegean/cretan-hieroglyphic/signs/CH_011|CH_011]] (frontal horned head).
 
 ## Tiered reading / translation
 
@@ -56,15 +56,15 @@ updated: 2026-12-07T22:45:49Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: 054-010-054 \| beta: X 036-092 \| gamma: X 050-011 |
-| Words | MA-\[010\]-MA, \[036\]-RU\*, TI\*-I\* |
-| Gloss | ma-\[010\]-ma (free-face onomastic stem) \| \[036\]-ru\* (short Slot-3 formula) \| ti\*-i\* (face gamma) |
-| Notes | Verified on primary plate CHIC p. 261 (BM GR/R 1900.6-13.2): pairs PROBABLE 054 = ma on alpha (054-010-054, extending Hagia Triada sealing #155 054-010; exploratory PN Marima under prior FMV 2022 010 = ri) with unvalued 036 on beta (X 036-092) and active X 050-011 (ti\*-i\*) on gamma. |
+| Words | MA-RO\*-MA, \[036\]-RU\*, TI\*-I\* |
+| Gloss | height, summit (ma-ro\*-ma, marōma) \| X \[036\]-ru\* \| X ti\*-i\* |
+| Notes | Three-sided prism of yellow agate from Kythera (BM GR/R 1900.6-13.2; CMS VII, 36; CHIC 1996, 261). |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/MA_010_MA\|MA-&#91;010&#93;-MA]] | `054-010-054` | Tier 0 (UNASSIGNED) | unassigned Kythera agate prism free-face legend |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/MA_RO_MA\|MA-RO\*-MA]] | `054-010-054` | Tier 1 (SPECULATIVE) | height, summit |
 
 ## Source
 

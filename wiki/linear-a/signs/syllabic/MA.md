@@ -10,7 +10,7 @@ sign_number: "AB80"
 status: "conventional"
 value: "ma"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-08T14:05:08Z
 ---
 
 # MA
@@ -103,6 +103,7 @@ updated: 2026-12-08T00:04:16Z
 | [[wiki/linear-a/words/T/TO_MA_RO\|TO-MA-RO]] | Tōmar | CANDIDATE |
 | [[wiki/linear-a/words/T/TU_JU_MA\|TU-JU-MA]] | Tuʿluma | SPECULATIVE |
 | [[wiki/linear-a/words/T/TU_MA\|TU-MA]] | tūma | CANDIDATE |
+| [[wiki/linear-a/words/W/WA_TU_MA_RE\|WA-TU-MA-RE]] | wa-Tumar | SPECULATIVE |
 | [[wiki/linear-a/words/Z/ZU_RI_NI_MA\|ZU-RI-NI-MA]] | Ṯūrinima | SPECULATIVE |
 
 <!-- END kaphtor:record -->

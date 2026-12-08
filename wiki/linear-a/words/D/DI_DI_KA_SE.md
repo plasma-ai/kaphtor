@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "Djed-ka(.s)"
 attestations: ["ZAZb3"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # DI-DI-KA-SE
@@ -78,7 +78,7 @@ di Mino; Ranke; Ilin-Tomich 2025
 
 ### Note
 
-Egyptian ḏd-kꜣ⸗s 'her ka endures', the type of ꜥꜣ-kꜣ⸗s (Ranke I, 58.14). Rival: DI-DI + KA-SE kissē 'throne' (cf. PI-TA-KA-SE). See the lexicon entry.
+Egyptian ḏd-kꜣ⸗s 'her ka endures', the type of ꜥꜣ-kꜣ⸗s (Ranke I, 58.14). Rival: DI-DI + KA-SE kissē 'throne' (cf. PI-TA-KA-SE).
 
 ### Co-occurring lexicon words
 

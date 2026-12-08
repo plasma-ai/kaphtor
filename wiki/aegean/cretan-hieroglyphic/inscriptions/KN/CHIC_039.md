@@ -53,7 +53,7 @@ updated: 2026-12-07T22:45:49Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/043_NA\|&#91;043&#93;-NA\*]] | `043-070` | Tier 0 (UNASSIGNED) | unassigned Knossos archival entry (counted 100 on medallion CHIC_042) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/043_NA\|&#91;043&#93;-NA\*]] | `043-070` | Tier 0 (UNASSIGNED) | unassigned entry on the Knossos medallions CHIC_042, counted 100, and CHIC_039 |
 
 ## Apparatus
 

@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-10T22:11:12Z
 ---
 
 # CHIC_123—Nodule #123
@@ -47,7 +47,23 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (paired lobes on a stem), [[wiki/aegean/cretan-hieroglyphic/signs/CH_058|CH_058]] (hatched oval / shield or loom-weight).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (lyre?), [[wiki/aegean/cretan-hieroglyphic/signs/CH_058|CH_058]] (hatched oval / shield or loom-weight).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | a: 092-058 &gt;&lt; |
+| Words | RU\*-TU\* |
+| Gloss | Rūt (ru\*-tu\*, PN) |
+| Notes | Seal impression stamped twice on the Knossos nodule CHIC_027 (HM 172; CHIC 1996, 187); CHIC marks the direction &gt;&lt;. |
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/RU_TU\|RU\*-TU\*]] | `092-058` | Tier 1 (SPECULATIVE) | Rūt (personal name) |
 
 ## Apparatus
 

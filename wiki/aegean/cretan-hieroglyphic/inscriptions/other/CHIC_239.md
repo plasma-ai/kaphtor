@@ -52,7 +52,7 @@ updated: 2026-12-07T22:45:49Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_010_SU\|JA-&#91;010&#93;-SU]] | `038-010-034` | Tier 0 (UNASSIGNED) | unassigned Praisos three-sided prism legend (-034 variant of seal stem 038-010-) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_RO_SU\|JA-RO\*-SU]] | `038-010-034` | Tier 0 (UNASSIGNED) | unassigned legend of the Praisos prism CHIC_239 |
 
 ## Apparatus
 

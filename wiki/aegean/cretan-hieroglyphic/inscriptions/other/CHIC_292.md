@@ -55,8 +55,9 @@ updated: 2026-12-07T22:45:49Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_SA\|A-SA]] | `042-019` | Tier 2 (CANDIDATE) | opening segment of the Archanes formula, or short seal stem |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/SA_RA_NE\|SA-RA-NE]] | `019-095-052` | Tier 2 (CANDIDATE) | second segment of the Archanes formula |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_SA\|A-SA]] | `042-019` | Tier 2 (CANDIDATE) | the first half of Yasharan (a-sa \| sa-ra-ne), also written alone |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_SA_SA_RA_NE\|A-SA-SA-RA-NE]] | `042-019-019-095-052` | Tier 3 (PROBABLE) | Yasharan, 'the upright one' |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/SA_RA_NE\|SA-RA-NE]] | `019-095-052` | Tier 2 (CANDIDATE) | the second half of Yasharan (a-sa \| sa-ra-ne) |
 
 ## Apparatus
 

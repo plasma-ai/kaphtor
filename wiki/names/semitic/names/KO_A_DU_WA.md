@@ -8,7 +8,7 @@ form: "KO-A-DU-WA"
 reading: "Qō-Addua"
 attestations: ["TY3a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # KO-A-DU-WA
@@ -40,7 +40,7 @@ TY 3a .6 KO-A-DU-WA \[OLE\] 7⅕, the four signs whole at the head of the line, 
 
 ## As a name
 
-TY 3a .6 KO-A-DU-WA \[OLE\] 7⅕, under Ạ-DA OLE+U 21 (GORILA I 327). Qō-Addu 'Hope in Addu', as Amorite Quwi-Haddu (Gelb AS 21, no. 4146, Mari) and Quwum-Haddu (no. 4162, Ugarit); Ugaritic qwy 'Awaited' (Watson 2012, 336). The final -a: Hadda, the god's other name, or a feminine -a(t). See the lexicon entry. Rival: an Anatolian name in Kuwa-.
+TY 3a .6 KO-A-DU-WA \[OLE\] 7⅕, under Ạ-DA OLE+U 21 (GORILA I 327). Qō-Addu 'Hope in Addu', as Amorite Quwi-Haddu (Gelb AS 21, no. 4146, Mari) and Quwum-Haddu (no. 4162, Ugarit); Ugaritic qwy 'Awaited' (Watson 2012, 336). The final -a: Hadda, the god's other name, or a feminine -a(t). Rival: an Anatolian name in Kuwa-.
 
 ## Cognates
 

@@ -8,7 +8,7 @@ form: "O-SU-QA-RE"
 reading: "ʾō Sōkar"
 attestations: ["TLZa1"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # O-SU-QA-RE
@@ -39,7 +39,7 @@ TL Za 1 A-TA-I-\*301-WA-JA · O-SU-QA-RE ·, the deity slot of the libation form
 
 ## As a name
 
-ʾō Sōkar, 'O Sokar', in the deity slot of the Troullos formula (di Mino, Ya Diktu). See the lexicon entry.
+ʾō Sōkar, 'O Sokar', in the deity slot of the Troullos formula (di Mino, Ya Diktu).
 
 ## Cognates
 

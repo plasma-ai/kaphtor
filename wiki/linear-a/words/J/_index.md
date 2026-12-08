@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/J
 desc: "Words whose first sign begins with J."
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-03T19:34:22Z
+updated: 2026-12-11T18:10:16Z
 ---
 
 # wiki/linear-a/words/J
@@ -24,6 +24,8 @@ updated: 2026-12-03T19:34:22Z
 [[wiki/linear-a/words/J/JA_HA|JA_HA]]: Yāh(a): Yāh, divine name; deity receiving offerings alongside Baʿal on HT28b. Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/J/JA_I_NWA_RO|JA_I_NWA_RO]]: yā ʾanwaru: O Radiant One (vocative + elative of √n-w-r 'light'), divine epithet. Lexicon, SPECULATIVE (tier 1).
+
+[[wiki/linear-a/words/J/JA_JA|JA_JA]]: ḥayyā: 'the Living One', title of the Goddess. Onomasticon theonym; lexicon entry JA-JA-[…].
 
 [[wiki/linear-a/words/J/JA_JA_etc_broken_end|JA_JA_etc_broken_end]]: ḥayyā: 'the Living One', title of the Goddess. Lexicon, CANDIDATE (tier 2).
 
@@ -89,9 +91,11 @@ updated: 2026-12-03T19:34:22Z
 
 [[wiki/linear-a/words/J/JA_SU_MA_TU|JA_SU_MA_TU]]: yā Šumāt: O Šumāt! (vocative yā + divine name, plural of *šum- 'name'). Lexicon, CANDIDATE (tier 2).
 
-[[wiki/linear-a/words/J/JA_TA_I_star301_U_JA|JA_TA_I_star301_U_JA]]: yatainawuya: he makes himself a dwelling (3ms tG-stem middle-reflexive denominative of √NWY). Lexicon, CANDIDATE (tier 2).
+[[wiki/linear-a/words/J/JA_TA_I_star301_U_JA|JA_TA_I_star301_U_JA]]: yatainawaya: he makes himself a dwelling (3ms tG-stem middle-reflexive denominative of √NWY). Lexicon, CANDIDATE (tier 2).
 
 [[wiki/linear-a/words/J/JA_TI_TU_KU|JA_TI_TU_KU]]: Unread (role only): personal name; 1 occurrence(s).
+
+[[wiki/linear-a/words/J/JA_TI_star321|JA_TI_star321]]: yā Tiṯub[a]: O Teššub! (vocative yā + the Hurrian storm god), restored JA-TI-ZU-[PA]. Onomasticon theonym; lexicon entry JA-TI-*321[.
 
 [[wiki/linear-a/words/J/JA_TI_star321_broken_end|JA_TI_star321_broken_end]]: yā Tiṯub[a]: O Teššub! (vocative yā + the Hurrian storm god), restored JA-TI-ZU-[PA]. Lexicon, SPECULATIVE (tier 1).
 

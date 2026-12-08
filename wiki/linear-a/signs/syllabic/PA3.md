@@ -10,7 +10,7 @@ sign_number: "AB56"
 status: "proposed"
 value: null
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T05:01:03Z
 ---
 
 # PA₃
@@ -47,7 +47,6 @@ Evidence: b 17/19, p 13/19, m and n 16/19, counting the forms in each root's lan
 - A-PA₃ = ʾab √ʾ-b 'father' (PH28a)
 - A-PA₃-DI = ʿabadī √ʿ-b-d 'my servant' (PKZb?)
 - PA₃-NI-NA = banīna √b-n-y 'our builder' (HT6b, HT93a)
-- KU-PA₃-PA₃ = Kubaba, Anatolian Mother Goddess (HT88)
 - Linear B \*56-ra-ku-ja 'blue-green' (KN Ld 587), beside pa-ra-ku-ja (KN Ld 575), spells with \*56, the Linear A PA₃, the b of a Semitic loan, Heb. bāreqet, Akk. barraqtu &lt; barāqu (Docs², 340; Melena 1987, 226, apud Davis 2026b, 126 n. 467)
 
 ## Lexicon words written with this sign
@@ -73,5 +72,6 @@ Evidence: b 17/19, p 13/19, m and n 16/19, counting the forms in each root's lan
 | [[wiki/linear-a/words/Q/QA_PA3\|QA-PA₃]] | qab | PROBABLE |
 | [[wiki/linear-a/words/S/SE_SA_PA3\|SE-SA-PA₃]] | Zizapa | SPECULATIVE |
 | [[wiki/linear-a/words/S/SU_PA3_RA\|SU-PA₃-RA]] | zubāra | PROBABLE |
+| [[wiki/linear-a/words/T/TU_RU_PA3_SE_ME\|TU-RU-PA₃-SE-ME]] | turbaṣim | SPECULATIVE |
 
 <!-- END kaphtor:record -->

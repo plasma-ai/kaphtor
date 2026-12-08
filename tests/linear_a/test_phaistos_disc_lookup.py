@@ -39,7 +39,7 @@ def test_missing_dataset_reports_exit_2(tmp_path: Path) -> None:
 
 @pytest.mark.data
 def test_shipped_files_sanitized_and_complete() -> None:
-    for fname in ("phaistos_disc.json", "phaistos_disc_lexicon.json", "phaistos_disc_sign_map.json"):
+    for fname in ("phaistos_disc.json", "phaistos_disc_sign_map.json"):
         text = (LINEAR_A / fname).read_text(encoding="utf-8")
         m = FORBIDDEN_RE.search(text)
         assert m is None, f"Forbidden token {m.group(0)!r} found in {fname}"

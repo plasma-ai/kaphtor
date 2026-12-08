@@ -3,7 +3,7 @@ name: wiki/names/unread
 title: "Unread"
 desc: "Names the tablets mark as names, with no reading yet."
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T13:51:11Z
 ---
 
 # Unread
@@ -19,8 +19,8 @@ updated: 2026-12-07T02:51:06Z
 <!-- BEGIN kaphtor:summary -->
 | Field | Value |
 |---|---|
-| Names | 19 |
-| Kinds | personal names 18, gentilic 1 |
-| Sites | Haghia Triada 13, Palaikastro 2, Larani 1, Zakros 1, Troy 1, Phaistos 1 |
-| Standing | no reading 19 |
+| Names | 11 |
+| Kinds | personal names 11 |
+| Sites | Haghia Triada 7, Larani 1, Palaikastro 1, Troy 1, Phaistos 1 |
+| Standing | no reading 11 |
 <!-- END kaphtor:summary -->

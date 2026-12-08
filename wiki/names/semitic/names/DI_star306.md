@@ -8,7 +8,7 @@ form: "DI-*306"
 reading: "Diʿa"
 attestations: ["HTWc3017"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # DI-*306
@@ -40,7 +40,7 @@ HT Wc 3017, a roundel, face a QA-KU-RE · DI-\*306 ·, face b CYP+D · \*304+PA,
 
 ## As a name
 
-HT Wc 3017 face a QA-KU-RE · DI-\*306 ·, face b CYP+D · \*304+PA (GORILA II 77). Amorite daʿum, diʿ(atān)um 'knowledge' (Gelb 1980, 17); DAʿ-UM (no. 1491), DIʿ-ATAN-UM (no. 1507). Rival: the commodity that DI abbreviates after QE-KU-RE on HT 20. See the lexicon entry.
+HT Wc 3017 face a QA-KU-RE · DI-\*306 ·, face b CYP+D · \*304+PA (GORILA II 77). Amorite daʿum, diʿ(atān)um 'knowledge' (Gelb 1980, 17); DAʿ-UM (no. 1491), DIʿ-ATAN-UM (no. 1507). Rival: the commodity that DI abbreviates after QE-KU-RE on HT 20.
 
 ## Cognates
 

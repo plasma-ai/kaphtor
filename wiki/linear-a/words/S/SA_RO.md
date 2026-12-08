@@ -12,7 +12,7 @@ confidence_score: 0.55
 reading: "šarr"
 attestations: ["HT9a", "HT17", "HT19", "HT42+59"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # SA-RO
@@ -87,7 +87,7 @@ di Mino; GORILA V; Schrijver 2014; Montecchi 2010; Judson 2020; Rendsburg 2026
 
 ### Note
 
-HT 9a, HT 17, HT 19, HT 42+59. See the lexicon entry.
+HT 9a, HT 17, HT 19, HT 42+59.
 
 ### Co-occurring lexicon words
 

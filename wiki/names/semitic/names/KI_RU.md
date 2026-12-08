@@ -8,7 +8,7 @@ form: "KI-RU"
 reading: "Kirru"
 attestations: ["MIZb1"]
 created: 2026-11-17T19:56:25Z
-updated: 2026-11-17T19:56:25Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # KI-RU
@@ -39,7 +39,7 @@ MI Zb 1, incised on the base of a clay vase (Copenhagen NM 6960): KI-RU, two sig
 
 ## As a name
 
-MI Zb 1, the one word incised on the base of a clay vase from Melos (GORILA IV 91). Kirru: Ugaritic krr, a man's name, ki-ri-ri (DULAT 452). Weak point: three syllables there against two here. Rivals: Akkadian kirru 'large vessel', Hebrew kiyyôr 'basin'. See the lexicon entry.
+MI Zb 1, the one word incised on the base of a clay vase from Melos (GORILA IV 91). Kirru: Ugaritic krr, a man's name, ki-ri-ri (DULAT 452). Weak point: three syllables there against two here. Rivals: Akkadian kirru 'large vessel', Hebrew kiyyôr 'basin'.
 
 ## Cognates
 

@@ -8,7 +8,7 @@ form: "TE-TU"
 reading: "Tetu"
 attestations: ["HT7a", "HT13", "HT85b"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # TE-TU
@@ -39,7 +39,7 @@ HT 13 .3 TE-TU 56, whole and undotted, the largest share of the KA-U-DE-TA VIN �
 
 ## As a name
 
-A man counted one on the rosters HT 7a and HT 85b, and the largest share (56) of the HT 13 wine list. Ugarit has the personal name tt, syllabic te-et-te, tu-tu (DULAT 869); a pet-name type, also Egyptian tt.w and Hurrian–Hittite Tuttu. See the lexicon entry.
+A man counted one on the rosters HT 7a and HT 85b, and the largest share (56) of the HT 13 wine list. Ugarit has the personal name tt, syllabic te-et-te, tu-tu (DULAT 869); a pet-name type, also Egyptian tt.w and Hurrian–Hittite Tuttu.
 
 ## Cognates
 

@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "Winadu"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # WI-NA-DU
@@ -77,7 +77,7 @@ di Mino; DMic II
 
 ### Note
 
-Linear B wi-na-to, a place, KN As 604.2–3: \*Ϝίνατος, Ἴνατος on the south coast (DMic II 432). Language unknown. See the lexicon entry.
+Linear B wi-na-to, a place, KN As 604.2–3: \*Ϝίνατος, Ἴνατος on the south coast (DMic II 432). Language unknown.
 
 ### Co-occurring lexicon words
 

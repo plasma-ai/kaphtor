@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "kallû"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # KA-JU
@@ -80,7 +80,7 @@ di Mino; CAD K; DULAT
 
 ### Note
 
-HT 88 .4 KA-JU 1, in the one-unit roster after KI-RO (GORILA I 139). Ugarit issues wine to the courier, yn ḥsp l ql (KTU 4.213:27). See the lexicon entry.
+HT 88 .4 KA-JU 1, in the one-unit roster after KI-RO (GORILA I 139). Ugarit issues wine to the courier, yn ḥsp l ql (KTU 4.213:27).
 
 ### Co-occurring lexicon words
 

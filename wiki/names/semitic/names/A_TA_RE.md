@@ -8,7 +8,7 @@ form: "A-TA-RE"
 reading: "ʿAṯtar"
 attestations: ["ZA8"]
 created: 2026-11-16T19:24:13Z
-updated: 2026-11-16T19:24:13Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # A-TA-RE
@@ -40,7 +40,7 @@ ZA 8 .1 KI-RA · A-TA-RE · NI ½, intact, heading the fig list (GORILA III 165)
 
 ## As a name
 
-ZA 8, the first entry under KI-RA, with figs: ʿAṯtar, Ugaritic ʿṯtr (Pardee 2000, 1093). Rivals: Hathor, Lady of the Sycomore; a man's name, Linear B a-ta-ro at Pylos (PY An 35.5). See the lexicon entry.
+ZA 8, the first entry under KI-RA, with figs: ʿAṯtar, Ugaritic ʿṯtr (Pardee 2000, 1093). Rivals: Hathor, Lady of the Sycomore; a man's name, Linear B a-ta-ro at Pylos (PY An 35.5).
 
 ## Cognates
 

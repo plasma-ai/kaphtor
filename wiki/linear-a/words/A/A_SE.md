@@ -12,7 +12,7 @@ confidence_score: 0.35
 reading: "ʾāsē"
 attestations: ["HT81", "HT93a", "HT132", "ZAZb3"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # A-SE
@@ -87,7 +87,7 @@ di Mino; GlOS 1; DNWSI; HALOT
 
 ### Note
 
-HT 81, HT 93a, HT 132, ZA Zb 3. See the lexicon entry.
+HT 81, HT 93a, HT 132, ZA Zb 3.
 
 ### Co-occurring lexicon words
 

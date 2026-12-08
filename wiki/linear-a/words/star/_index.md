@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/star
 desc: "Words that open with a sign known by its number, such as *306."
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-08T16:15:53Z
 ---
 
 # wiki/linear-a/words/star
@@ -53,7 +53,7 @@ updated: 2026-12-08T00:04:16Z
 
 [[wiki/linear-a/words/star/star21M|star21M]]: (logogram): ram (livestock logogram). Lexicon, PROBABLE (tier 3).
 
-[[wiki/linear-a/words/star/star22F|star22F]]: (logogram): she-goat (livestock logogram). Lexicon, PROBABLE (tier 3).
+[[wiki/linear-a/words/star/star22F|star22F]]: bibbu: she-goat (livestock logogram). Lexicon, PROBABLE (tier 3).
 
 [[wiki/linear-a/words/star/star22M|star22M]]: (logogram): he-goat (livestock logogram). Lexicon, CANDIDATE (tier 2).
 

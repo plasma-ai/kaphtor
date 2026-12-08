@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-10T16:50:26Z
 ---
 
 # CHIC_049—Four-sided bar #049
@@ -56,19 +56,19 @@ updated: 2026-12-07T22:45:49Z
 | Field | Value |
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
-| Focus sequence | beta: X 057-023 20 \| gamma: X 034-056 6400 \| X 019-040-061 1300\[ |
-| Words | \[044\]-TA\* 40, DA\*-RI\* 20, \[044\]-TA\* 300, SU-DU 6400, SA-MI\*-T\* 1300\[ |
-| Gloss | Knossos bulk land/estate bar: … da\*-ri\* 20 \| share (\[044\]-ta\*) 300 \| … ‖ open field / measured plot (su-du, ŝadū) 6,400 \| fine flour / groats (sa-mi\*-t\*, samīd-) 1,300\[ |
-| Notes | Key bulk clay bar uniting unprefixed su-du (6,400) against the 9× seal formula da\*-su-du (057-034-056), bulk -061 word sa-mi\*-t\* (1,300\[), and two 044-049 entries (40 and 300). |
+| Focus sequence | alpha: X 046-063\[ \| beta: X 057-023 20 \| gamma: X 034-056 6400 \| X 019-040-061 1300\[ |
+| Words | \[046\]-KO\*\[, \[044\]-TA\* 40, DA\*-RI\* 20, \[044\]-TA\* 300, SU-DU 6400, SA-MI\*-TA₂\* 1300\[ |
+| Gloss | Knossos bulk land/estate bar: \[046\]-ko\* \[ \] \| … 200\[ \] \| \[044\]-ta\* 40 ‖ seed-grain (da\*-ri\*, dirʿ) 20 \| \[044\]-ta\* 300 \| … 550 ‖ open field, cultivated land (su-du, ŝadū) 6,400 \| fine flour / groats (sa-mi\*-ta₂\*, samīd-) 1,300\[ ‖ … 550\[ \] \| … \[ \]160 |
+| Notes | Knossos four-sided bar (CHIC 1996, 101); 046 and 028 on face a and 023 on face b are cut over erasures. Without da\*, su-du 6,400 recurs in the seal formula da\*-su-du. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_RI\|DA\*-RI\*]] | `057-023` | Tier 1 (SPECULATIVE) | administrative entry or guild title |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/SA_MI_T\|SA-MI\*-T\*]] | `019-040-061` | Tier 1 (SPECULATIVE) | fine flour, groats, or bulk counted commodity |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/SU_DU\|SU-DU]] | `034-056` | Tier 1 (SPECULATIVE) | open field, measured plot of cultivated land |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_RI\|DA\*-RI\*]] | `057-023` | Tier 1 (SPECULATIVE) | seed, seed-grain |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/SA_MI_TA\|SA-MI\*-TA₂\*]] | `019-040-061` | Tier 1 (SPECULATIVE) | groats, fine flour |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/SU_DU\|SU-DU]] | `034-056` | Tier 1 (SPECULATIVE) | open field, cultivated land |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | unassigned group of the seals and the Knossos accounts; on the bar CHIC_056 it stands beside each amount at about a tenth of it |
 
 ## Apparatus
 

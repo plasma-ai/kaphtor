@@ -5,14 +5,14 @@ desc: "marʾitā: the Lady (divine title). Lexicon, SPECULATIVE (tier 1)."
 tags: ["linear-a", "word", "tier-1", "epithet", "hapax"]
 kind: "word"
 form: "MA-RI-TA₂"
-datasets: ["lexicon"]
+datasets: ["lexicon", "onomasticon"]
 tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "marʾitā"
 attestations: ["HT90"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-08T16:53:29Z
 ---
 
 # MA-RI-TA₂
@@ -62,5 +62,21 @@ di Mino; GORILA I; Biella 1982; CAD M/1; Gelb 1980
 | Document | Site | Support | Translation |
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/HT/HT/HT90\|HT90]] | Haghia Triada | Tablet | complete; form not in transliteration |
+
+## Onomasticon
+
+| Field | Value |
+|---|---|
+| Type | theonym (SPECULATIVE) |
+| Affiliation | semitic (SPECULATIVE) |
+| Evidence | lexicon_reading |
+| Entry | manual |
+| Occurrences | 1 in 1 documents |
+| Sites | Haghia Triada |
+| Supports | Tablet 1 |
+
+### Note
+
+HT 90, the second word of SI-RU-MA-RI-TA₂ šīru marʾitā 'singer of the Lady' (GORILA I 143). marʾitā 'the Lady', feminine of marʾ- 'lord' as in MA-RE, with the i of Amorite MA-RI-TUM beside MA-RA-TUM (Gelb 1980, nos. 4541, 4536); Sabaic mrʾt 'lady, divine or human' (Biella 1982, 283). One witness.
 
 <!-- END kaphtor:record -->

@@ -52,7 +52,7 @@ updated: 2026-12-07T22:45:49Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_043_TA\|JA-&#91;043&#93;-TA\*]] | `038-043-049` | Tier 0 (UNASSIGNED) | Unassigned three-sided carnelian prism legend; cyclic face order indeterminate |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_043_TA\|JA-&#91;043&#93;-TA\*]] | `038-043-049` | Tier 0 (UNASSIGNED) | unassigned legend of the prism CHIC_256, one sign to a face |
 
 ## Source
 

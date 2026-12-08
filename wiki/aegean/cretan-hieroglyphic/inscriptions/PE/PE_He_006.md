@@ -49,7 +49,7 @@ updated: 2026-12-07T22:45:49Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_RI_TA\|A-RI\*-TA\*]] | `042-023-049` | Tier 1 (SPECULATIVE) | inflected stem partnering a-ri\*-i\* (Petras medallion PE_He_006) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_RI_TA\|A-RI\*-TA\*]] | `042-023-049` | Tier 1 (SPECULATIVE) | kinswoman, companion |
 
 ## Source
 

@@ -9,7 +9,7 @@ site: "Hagia Triada"
 period: "[MM III]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-11T18:10:16Z
 ---
 
 # CHIC_155—Pendules #155
@@ -47,13 +47,23 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_054|CH_054]] (frontal feline / cat mask), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (leg (curved stroke in Douros)).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_054|CH_054]] (two-handled jug), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (leg (curved stroke in Douros)).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | alpha: 054-010 &gt;&lt; |
+| Words | MA-RO\* |
+| Gloss | Maruʾ (ma-ro\*, a personal name, 'Fattened') |
+| Notes | Impressions of a four-sided seal on clay hanging nodules from Hagia Triada (HM 556, 599, 600; CMS II, 6, •; CHIC 1996, 203). Linear A MA-RU is a man's name on HT 117a. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/MA_010\|MA-&#91;010&#93;]] | `054-010` | Tier 0 (UNASSIGNED) | unassigned Hagia Triada clay sealing legend (bare stem of CHIC_267 054-010-054) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/MA_RO\|MA-RO\*]] | `054-010` | Tier 1 (SPECULATIVE) | Maruʾ, 'Fattened' (personal name) |
 
 ## Source
 

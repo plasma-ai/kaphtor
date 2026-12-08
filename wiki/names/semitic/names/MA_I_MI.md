@@ -8,7 +8,7 @@ form: "MA-I-MI"
 reading: "mayimi"
 attestations: ["HT89"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # MA-I-MI
@@ -40,7 +40,7 @@ HT 89 MA-I-MI 24, third of five classes under A-SA-RA₂ · \*307 (dubur 'sanctu
 
 ## As a name
 
-HT 89 MA-I-MI 24, third of five classes under A-SA-RA₂ · \*307, KU-RO 87: mayimi 'water' (DULAT 529), the sanctuary's water-drawers, as the Gibeonites drew water for the altar (Josh 9:27). Rival: Anatolian 'grown-ups' (Uchitel 2006, 75). See the lexicon entry. One witness.
+HT 89 MA-I-MI 24, third of five classes under A-SA-RA₂ · \*307, KU-RO 87: mayimi 'water' (DULAT 529), the sanctuary's water-drawers, as the Gibeonites drew water for the altar (Josh 9:27). Rival: Anatolian 'grown-ups' (Uchitel 2006, 75). One witness.
 
 ## Cognates
 

@@ -58,6 +58,29 @@ Run from the repository root.
   wiki (`tools/views/markdown.py` `paragraphs`) and linear-a.ai render each paragraph as its own. A long entry
   runs the tablet, the reading, then the scholarship.
 
+## Sign values and lexicon entries
+
+For the Phaistos Disc (`phaistos_disc.json`, `phaistos_disc_sign_map.json`) and Cretan Hieroglyphic
+(`cretan_hieroglyphic_sign_values.json`, `cretan_hieroglyphic_lexicon.json`):
+
+- A sign opens with its value (`la_value`, `la_phonetic_value`, `value`), or `unassigned` when none is supported, and
+  its `alternates` and `rejected` values follow. A rejected value leaves the count.
+- Evidence (`evidence`, `bridge_basis`, `alternates`, `rejected`, `note`) says in words what supports or sinks a value:
+  no p-values, ranks out of N, signed scores, L1 or PMI, and no test, gate or model names. Keep the citations (Davis
+  2026, Table 9.2, trio 17), the attested words with their counts (ku-re 6x) and plain counts of a script's own signs
+  (19 of 19 group-initial).
+- The project's own tests are cited as `di Mino (corpus evaluation)` and called "the corpus test" in prose.
+- No audit fields (`*_audit_*`), extraction provenance, goal blocks or generation stamps, and no file names or tool
+  flags in prose: write "not readable" or "not a word", never `unread_words.json` or `role_only`.
+- In the CH lexicon `language_family` names one family (`Semitic`, `Pre-Greek`, `Aegean (Cycladic)`, `Unassigned`).
+  Rivals go in `symmetric_rivals`, one key per language, or on the note's `Rival:` line, never in `language_family`
+  or a catch-all key such as `Other`.
+- CH inscription sequences keep CHIC's sign numbers and its sub-faces as separate faces (`eta1`, `eta2`). A
+  non-script motif stands in the sequence as `{!}`, where CHIC's drawing or a later reading places it (`XX 044-{!}-005`
+  after Ferrara, Weingarten and Cadogan 2016); `epigraphic_note` says what the motif is, cited to the page.
+- `models/cretan-hieroglyphic-kernel/runs/ch-kernel-ledger.json` pins the CH inscriptions and sign values: after
+  editing either, rerun the kernel and show its results unchanged before re-pinning.
+
 ## Method: compound names
 
 To find names in `data/linear-a/onomasticon.json` that split like DA-MI-NU (ḏā "he of" + MI-NU):

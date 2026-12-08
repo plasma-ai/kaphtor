@@ -1,7 +1,7 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/DI_RA
 title: "DI-RA (039-013)"
-desc: "Cretan Hieroglyphic word DI-RA [039-013], Tier 1 SPECULATIVE: circle, assembly, household, or short seal title."
+desc: "Cretan Hieroglyphic word DI-RA [039-013], Tier 1 SPECULATIVE: circle, association."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
 form: "DI-RA"
@@ -12,7 +12,7 @@ reading: "dīr- / dār-"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-07T03:27:58Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-09T20:12:21Z
 ---
 
 # DI-RA (039-013)
@@ -31,39 +31,34 @@ updated: 2026-12-07T03:27:58Z
 | CH sequence | `039-013` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_039\|CH_039]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_013\|CH_013]]) |
 | Sign-value basis | 039=di CANDIDATE; 013=ra CANDIDATE |
 | Proposed reading | dīr- / dār- |
-| Meaning | circle, assembly, household, or short seal title |
+| Meaning | circle, association |
 | Root | d-r |
+| Proto-Semitic | \*dawr- (ID 40) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
 | Semantic field | administrative |
-| Language layer / family | Minoan / Semitic / Semitic / multi-family rival |
+| Language layer / family | Semitic / Semitic |
 
 ## Cognates & primary sources
 
 | Language | Citation |
 |---|---|
-| Ugaritic | dr 'assembly, circle, family, generation' (DULAT 277) |
-| Linear A | ZU-DI-RA; PH 1a.1 \]DI-RA-DI-NA (broken at left; GORILA I 286–287, unread) |
+| Ugaritic | dr 'circle; association, chapter' (DULAT 277) |
 
 ## Symmetric multi-family rivals
 
 | Family | Assessment |
 |---|---|
-| Luwian | \*dar (superpositional particle, #301), \*adari- 'to feed' (#11) |
-| Hurrian | udur 'body, person, self' (#944) |
-| Egyptian | dr 'to drive away, repel' (#100), ḏr 'limit, end' (#581) |
-
-## Linear A parallels
-
-ZU-DI-RA, PH 1a.1 \]DI-RA-DI-NA (left-broken, unread).
+| Luwian | adari- 'to feed' (ACLT s.v.) |
+| Egyptian | ḏr 'end, limit, boundary' (Wb 5, 585–589.5) |
 
 ## Attestations
 
 | Inscription | Site | Object | Material | Face | Sequence |
 |---|---|---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_304\|CHIC_304]] | Crete (provenance uncertain) |  |  | alpha | `039-013 &gt;&lt;` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_304\|CHIC_304]] | Crete (provenance uncertain) |  |  | alpha | `039-013 {!} &gt;&lt;` |
 
 ## Notes
 
-Green jasper prism CHIC_304, face alpha, in-line with the frontal cat mask SM 74 (CHIC 1996, 282–283). Two consonants (d-r) cannot fix the word on a single seal.
+Face α of the green jasper prism CHIC_304, read leftward, with a non-script motif after it (CHIC 1996, 283); the other faces read \[036\]-ra, i\*-ro\* and \[076\]-ra-re.
 
 <!-- END kaphtor:record -->

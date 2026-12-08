@@ -55,7 +55,7 @@ updated: 2026-12-07T22:45:49Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/I_DU\|I\*-DU]] | `011-056` | Tier 1 (SPECULATIVE) | grain-administration term (Knossos \*153 crescents and seal) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/I_DU\|I\*-DU]] | `011-056` | Tier 1 (SPECULATIVE) | share, portion |
 
 ## Apparatus
 

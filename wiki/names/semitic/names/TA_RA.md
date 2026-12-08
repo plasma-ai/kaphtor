@@ -8,7 +8,7 @@ form: "TA-RA"
 reading: "ṯa(ġ)ra"
 attestations: ["HT89"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # TA-RA
@@ -40,7 +40,7 @@ HT 89 TA-RA 5, last of five classes under A-SA-RA₂ · \*307 (dubur 'sanctuary'
 
 ## As a name
 
-HT 89 TA-RA 5, last of five classes under A-SA-RA₂ · \*307, KU-RO 87: ṯa(ġ)ra 'gatekeepers', Ugaritic ṯġr, a personnel class with grain rations (DULAT 888). Rival: Akkadian tārû 'male nursemaid' (CAD T 250). See the lexicon entry. One witness.
+HT 89 TA-RA 5, last of five classes under A-SA-RA₂ · \*307, KU-RO 87: ṯa(ġ)ra 'gatekeepers', Ugaritic ṯġr, a personnel class with grain rations (DULAT 888). Rival: Akkadian tārû 'male nursemaid' (CAD T 250). One witness.
 
 ## Cognates
 

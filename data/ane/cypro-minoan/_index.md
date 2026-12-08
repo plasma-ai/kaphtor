@@ -5,7 +5,7 @@ desc: The 263 Cypro-Minoan texts (Valério's Appendix A and 9 outside it), keyed
 tags: [data, cypriot, aegean, cypro-minoan, epigraphy]
 license: CC BY 4.0
 created: 2026-11-18T19:45:50Z
-updated: 2026-11-25T13:35:00Z
+updated: 2026-12-11T18:10:16Z
 ---
 
 # Cypro-Minoan catalogue
@@ -70,6 +70,9 @@ Pleiades and Trismegistos ids identify a site and never attest a word.
 uv run --no-sync python tools/linear_a/cypro_minoan_lookup.py --doc "ENKO Atab 004"
 uv run --no-sync python tools/linear_a/cypro_minoan_lookup.py --doc "RS 20.25"    # RASH Atab 004, with its reading
 uv run --no-sync python tools/linear_a/cypro_minoan_lookup.py --site KITI --type Avas
+uv run --no-sync python tools/linear_a/cm_query.py status
+uv run --no-sync python tools/linear_a/cm_query.py lexicon --eteocypriot
+uv run --no-sync python tools/linear_a/cm_query.py grid --allographs
 ```
 
 The selection, decoding, notes and citations are di Mino's, CC BY 4.0. The facts come from the works the MANIFEST

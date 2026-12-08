@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "ʾIda=mi"
 attestations: ["SYZa1"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # I-DA-MI
@@ -77,6 +77,6 @@ di Mino; Huehnergard 2012; Dahood
 
 ### Note
 
-SY Za 1, after A-TA-I-\*301-WA-JA, the slot of JA-DI-KI-TU. ʾIda with the emphatic enclitic -mi, as I-PI-NA-MI-NA. See the lexicon entry.
+SY Za 1, after A-TA-I-\*301-WA-JA, the slot of JA-DI-KI-TU. ʾIda with the emphatic enclitic -mi, as I-PI-NA-MI-NA.
 
 <!-- END kaphtor:record -->

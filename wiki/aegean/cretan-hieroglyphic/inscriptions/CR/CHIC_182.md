@@ -52,7 +52,7 @@ updated: 2026-12-07T22:45:49Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/DU_025_TE_I\|DU-&#91;025&#93;-TE\*-I\*]] | `056-025-029-011` | Tier 0 (UNASSIGNED) | Unassigned metallic round signet legend (CHIC_182); circular reading order indeterminate |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/DU_A_TE_I\|DU-A₂\*-TE\*-I\*]] | `056-025-029-011` | Tier 0 (UNASSIGNED) | unassigned legend of the round metal seal CHIC_182 |
 
 ## Source
 

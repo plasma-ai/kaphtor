@@ -12,7 +12,7 @@ confidence_score: 0.4
 reading: "tēri"
 attestations: ["ARKH6", "HT91", "PH(?)31b"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # TE-RI
@@ -83,7 +83,7 @@ di Mino; CAD T
 
 ### Note
 
-ARKH 6, HT 91, PH(?) 31b. See the lexicon entry.
+ARKH 6, HT 91, PH(?) 31b.
 
 ### Co-occurring lexicon words
 

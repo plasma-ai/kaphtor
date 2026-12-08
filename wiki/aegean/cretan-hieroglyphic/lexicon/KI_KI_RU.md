@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/KI_KI_RU
 title: "KI-KI-RU (016-016-077)"
-desc: "Cretan Hieroglyphic word KI-KI-RU [016-016-077], Tier 1 SPECULATIVE: talent (weight unit) or loaf, embedded in a longer Malia sequence."
+desc: "Cretan Hieroglyphic word KI-KI-RU [016-016-077], Tier 1 SPECULATIVE: talent (weight), round loaf."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
 form: "KI-KI-RU"
 tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.25
-reading: "kikkāru / kakkaru (embedded in a-ta*-ki-ki[-du]-ru)"
+reading: "kikkāru"
 attestations: 2
 status: "SPECULATIVE"
 created: 2026-12-04T02:02:51Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-09T20:12:21Z
 ---
 
 # KI-KI-RU (016-016-077)
@@ -30,9 +30,10 @@ updated: 2026-12-07T03:27:58Z
 | Headword | KI-KI-RU |
 | CH sequence | `016-016-077` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_016\|CH_016]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_016\|CH_016]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_077\|CH_077]]) |
 | Sign-value basis | 016=ki CANDIDATE; 077=ru PROBABLE |
-| Proposed reading | kikkāru / kakkaru (embedded in a-ta\*-ki-ki\[-du\]-ru) |
-| Meaning | talent (weight unit) or loaf, embedded in a longer Malia sequence |
+| Proposed reading | kikkāru |
+| Meaning | talent (weight), round loaf |
 | Root | k-k-r |
+| Proto-Semitic | \*kakkar-/\*kikkar- (ID 1097) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.25) |
 | Semantic field | metrology |
 | Language layer / family | Semitic / Semitic |
@@ -42,16 +43,8 @@ updated: 2026-12-07T03:27:58Z
 | Language | Citation |
 |---|---|
 | Ugaritic | kkr 'talent' (DULAT 430–431) |
-| Akkadian | kakkaru 'talent (weight), round loaf, metal disc' (CAD K 49) |
-| Hebrew | kikkār 'talent, round loaf' (HALOT 473) |
-
-## Symmetric multi-family rivals
-
-| Family | Assessment |
-|---|---|
-| Luwian | 0 Proto-Luwian k-k-r root hits (n=1,677) |
-| Hurrian | 0 Hurrian k-k-r root hits (n=129) |
-| Egyptian | 0 Middle Egyptian k-k-r root hits (n=3,053) |
+| Akkadian | kakkaru 'metal disk (weighing one talent); round loaf of bread' (CAD K 49) |
+| Hebrew | kikkār 'round loaf, disk, talent' (HALOT 473) |
 
 ## Attestations
 
@@ -62,6 +55,6 @@ updated: 2026-12-07T03:27:58Z
 
 ## Notes
 
-Embedded on twin Malia Palace bars CHIC_112, face a (\]•-042-049-016-016-077, with erased 056 under the second 016) and face b (\]077-042-049-016-016-056-077), and CHIC_113, face cA (042-049-016-016\[). The opening a-ta\*- and face-b infix -du- remain unexplained.
+Ends the group \]•-042-049-016-016-077, \]•-a-ta\*-ki-ki-ru, on face a of the Malia Palace bar CHIC_112, with the second 016 written over an erased 056; face b has \]077-042-049-016-016-056-077, with du before the last ru (HM 1391; CHIC 1996, 162–163). The Malia bar CHIC_113 breaks after 042-049-016-016\[ on face cA (HM 1390; CHIC 1996, 165).
 
 <!-- END kaphtor:record -->

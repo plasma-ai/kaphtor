@@ -9,7 +9,7 @@ site: "Phaistos"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-11T18:21:04Z
 ---
 
 # CHIC_151—Sealing #151
@@ -47,7 +47,7 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_053|CH_053]] (two-handled jug / amphora).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_053|CH_053]] (one-handled spouted jug).
 
 ## Tiered reading / translation
 
@@ -56,14 +56,14 @@ updated: 2026-12-07T22:45:49Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: 042-053 &gt;&lt; |
 | Words | A-SI\* |
-| Gloss | physician (a-si\*, ʾāsiy; title, or personal name Asi) |
-| Notes | Belongs with the two-sign seal legends opening in 042 (a-sa, a-ja); 053=si serves both a-si\* and Knossos amphora ka-si\*. Primary-plate caveat (CHIC 1996, 200–201, 409, HM 733): three identical impressions ('seule inscription du Deposito delle cretule'); CHIC p. 409 marks ¿#151? as an uncertain reading of 053 (single-handled jug visible vs. two-handled amphora elsewhere). |
+| Gloss | physician (a-si\*, ʾāsiy) |
+| Notes | Three identical impressions (CHIC 1996, 201), "serait la seule inscription du « Deposito delle cretule »". The sign list marks this 053 uncertain (CHIC 1996, 409), and CHIC leaves the direction open (&gt;&lt;), so si-a is possible. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_SI\|A-SI\*]] | `042-053` | Tier 1 (SPECULATIVE) | physician, a title (seal impression on the Phaistos clay sealing CHIC_151, stamped three times) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_SI\|A-SI\*]] | `042-053` | Tier 1 (SPECULATIVE) | physician |
 
 ## Apparatus
 

@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-10T16:50:26Z
 ---
 
 # CHIC_018—Crescent-shaped nodule #018
@@ -57,16 +57,16 @@ updated: 2026-12-07T22:45:49Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: sigillum_H (#158 X 044-005 & #140 044-005) \| beta: X 009-056-061 \| gamma: X 020-047 X 044-005 |
-| Words | I\*-DU-T\*, PI\*-KA, \[044\]-ZA |
-| Gloss | Knossos bureaucratic self-echo crescent: stamped on alpha by two 044-005 seals (#158, #140), with 044-005 incised again on gamma beside pi\*-ka (020-047) and i\*-du-t\* (009-056-061) on beta (= Knossos sealing #156) |
-| Notes | Keystone proof that elite hard-stone seal formula 044-005 (2.4x enriched on clay sealings, p=0.0267) functioned simultaneously as stamped office credential and incised administrative category. |
+| Words | I\*-DU-TA₂\*, PI\*-KA, \[044\]-Ṯ |
+| Gloss | α: two seals of \[044\]-ṯ \| β: Yidu-t (i\*-du-ta₂\*) \| γ: pi\*-ka · \[044\]-ṯ |
+| Notes | Knossos crescent (CHIC 1996, 77), sealed by CHIC_158 and CHIC_140: "le groupe 044-005 se trouve sur les deux empreintes et en γ". |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/I_DU_T\|I\*-DU-T\*]] | `009-056-061` | Tier 1 (SPECULATIVE) | Yidu-t (personal name, matching Linear A HT 104 I-DU-TI) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_ZA\|&#91;044&#93;-ZA]] | `044-005` | Tier 0 (UNASSIGNED) | palatial hard-stone seal and clay-sealing formula |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/I_DU_TA\|I\*-DU-TA₂\*]] | `009-056-061` | Tier 1 (SPECULATIVE) | Yidu 'strength' with ta₂ (personal name) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044\|&#91;044&#93;-Ṯ]] | `044-005` | Tier 0 (UNASSIGNED) | unassigned group of the seals and sealings, counted 40\[ on the Knossos bar CHIC_059 |
 
 ## Apparatus
 

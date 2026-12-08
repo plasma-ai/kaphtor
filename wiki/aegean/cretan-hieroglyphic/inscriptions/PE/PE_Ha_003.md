@@ -53,15 +53,16 @@ updated: 2026-12-07T22:45:49Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | c: 042-023-011 |
-| Words | DI-NA\*-\*28b, A-RI\*-I\*, \[•\]-RE-DI?-\[•\] |
-| Gloss | a-ri\*-i\* (out-of-sample Petras archive 3-way inflectional paradigm: PE_Ha_003 c a-ri\*-i\* &lt;-&gt; PE_He_006 a a-ri\*-ta\* &lt;-&gt; PE_Hh_016 a …-a-ri\*-\[041\]; cf. DULAT 108 ảry 'fellow, kin' & LA PH 6 A-RI) |
-| Notes | Independently replicates the CHIC clay a-…-i &lt;-&gt; a-…-ta alternation and matches PE_Hh_016 b1 X 039-070-086 50 via beta 039-070-068 (FMV 068=086). MoDIA 9 (p. 84) notes face delta \[.\]–031–039–\[.\] has 039 uncertain on a worn area. |
+| Words | DI-NA\*-\*28B, A-RI\*-I\*, \[•\]-RE-DI?-\[•\] |
+| Gloss | Dīnay (beta: di-na\*-\*28b, matching PE_Hh_016 b1 X 039-070-086 50 and Linear A DI-NA-U) ‖ a-ri\*-i\* ('kinsman', ảry, DULAT 108) |
+| Notes | Face β matches PE Hh 016 b1 X 039-070-086 50. On face δ 039 is uncertain on a worn area (Tsipopoulou and Hallager 2010, 84). |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_RI_I\|A-RI\*-I\*]] | `042-023-011` | Tier 1 (SPECULATIVE) | clay-archive entry in the a-…-i frame (Petras nodule PE_Ha_003) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_RI_I\|A-RI\*-I\*]] | `042-023-011` | Tier 1 (SPECULATIVE) | kinsman, companion |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/DI_NA_28B\|DI-NA\*-\*28B]] | `039-070-068` | Tier 1 (SPECULATIVE) | Dīnay (personal name, an account holder) |
 
 ## Apparatus
 

@@ -12,7 +12,7 @@ confidence_score: 0.45
 reading: "Tati"
 attestations: ["HT26a", "HT97a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # TA-TI
@@ -81,7 +81,7 @@ di Mino; ORACC aemw/ugarit; Melchert 1993
 
 ### Note
 
-HT 26a and HT 97a, in lists of quantities: the name Tati, as at Ugarit, {m}ta\]-ti with the first sign restored (RS 15.0109 + RS 16.0296 o 24). Rival: CL Luwian tati- 'father' (Melchert 1993, 209). See the lexicon entry.
+HT 26a and HT 97a, in lists of quantities: the name Tati, as at Ugarit, {m}ta\]-ti with the first sign restored (RS 15.0109 + RS 16.0296 o 24). Rival: CL Luwian tati- 'father' (Melchert 1993, 209).
 
 ### Co-occurring lexicon words
 

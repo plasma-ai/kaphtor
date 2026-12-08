@@ -8,7 +8,7 @@ form: "JA-*345"
 datasets: ["onomasticon", "unread_words"]
 attestations: ["HT119"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T05:01:03Z
 ---
 
 # JA-*345
@@ -47,7 +47,7 @@ updated: 2026-12-07T02:51:06Z
 
 ### Note
 
-HT 87 .2 JA-\*345 1 (GORILA I 137), an undotted entry in a personnel roster of ones alongside MA-KA-RI-TE and PI-TA-KA-SE. \*345 is an unresolved corpus hapax. No reading.
+HT 119 .4 JA-\*345 10 (GORILA I 203), undotted, one of the counted groups of a personnel list: KU-PA₃-NA-TU 7 and TI 7 come before it, \*306-TU 2 after, and the tablet closes KU-RO 160. \*345 is an unresolved corpus hapax. No reading.
 
 ### Co-occurring lexicon words
 
