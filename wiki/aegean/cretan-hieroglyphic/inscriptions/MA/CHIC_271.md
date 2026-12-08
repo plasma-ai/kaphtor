@@ -1,7 +1,7 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_271
-title: "CHIC_271 — Seal #271"
-desc: "Cretan Hieroglyphic inscription CHIC_271 ((S)), Malia, MM II."
+title: "CHIC_271—Seal #271"
+desc: "Cretan Hieroglyphic inscription CHIC_271 (Prisme à 3 faces (S)), Malia, MM II."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "ma"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_271"
@@ -9,10 +9,10 @@ site: "Malia"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-05T20:16:48Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_271 — Seal #271
+# CHIC_271—Seal #271
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/_index|..]]
 
@@ -27,14 +27,15 @@ updated: 2026-12-05T20:16:48Z
 | ID | CHIC_271 |
 | CHIC number(s) | #271 |
 | Common name | Seal #271 |
-| Object type | (S) |
+| Object type | Prisme à 3 faces (S) |
 | Category / layer | sceaux |
+| Material | Stéatite vert olive |
 | Site | Malia |
 | Site code | MA |
 | Date | MM II |
 | Museum | HM 97 |
 | CMS reference | CMS II, 2, 244 |
-| Edition / page ref | 269 |
+| Edition / page ref | CMS II, 2, 244. |
 | Transcription confidence | HIGH |
 | Review status | SOURCE_BACKED |
 

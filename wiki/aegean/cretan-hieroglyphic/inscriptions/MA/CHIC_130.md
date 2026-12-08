@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_130
-title: "CHIC_130 — Clay pellet #130"
-desc: "Cretan Hieroglyphic inscription CHIC_130 (Boulette (I)), Malia, Quartier Mu, MM II."
+title: "CHIC_130—Clay pellet #130"
+desc: "Cretan Hieroglyphic inscription CHIC_130 (Boulette (I)), Malia (Quartier Mu), MM II."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "ma"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_130"
-site: "Malia, Quartier Mu"
+site: "Malia (Quartier Mu)"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_130 — Clay pellet #130
+# CHIC_130—Clay pellet #130
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/_index|..]]
 
@@ -30,12 +30,12 @@ updated: 2026-12-07T02:51:06Z
 | Object type | Boulette (I) |
 | Category / layer | empreintes |
 | Material | clay |
-| Site | Malia, Quartier Mu |
+| Site | Malia (Quartier Mu) |
 | Site code | MA/M |
 | Date | MM II |
 | Museum | HM 1087 |
 | CMS reference | CMS II, 6, • |
-| Edition / page ref | CMS II, 6, •. |
+| Edition / page ref | Mu II, 273 \[R 5\]. |
 | Transcription confidence | MEDIUM |
 | Review status | SOURCE_BACKED |
 
@@ -56,7 +56,8 @@ updated: 2026-12-07T02:51:06Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | a: 052-054-038 |
 | Words | NE-MA-JA |
-| Notes | Following CH 054=ma's promotion to PROBABLE, two of its three signs are PROBABLE and all three are 14-sign core; kept at tier 1 pending resolution of the Luwian \*nimiyann(a/i)- rival and ne-/na- vocalism. Primary-plate caveat (CHIC pp. |
+| Gloss | Niʿmaya (ne-ma-ja, personal name, hypocoristic of √n-ʿ-m 'grace') |
+| Notes | All three signs belong to the PROBABLE core (052=ne, 054=ma, 038=ja); kept at tier 1 due to the Luwian \*nimiyann(a/i)- rival, ne-/na- vocalism, and primary-plate caveat (CHIC 1996, 188–189, HM 1087: 052-054-038̣ 0 dots 038 and marks circular reading order open). |
 
 ## Lexicon entries attested
 

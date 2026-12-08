@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "incomplete"
 words: ["*304", "*304+PA", "CYP", "CYP+K", "PA-NA-TU", "SI", "U-TA-I-SE"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # KH7b
@@ -64,7 +64,7 @@ Unicode (Linear A block):
 
 **SPECULATIVE**, incomplete (status: incomplete).
 
-> ʿUtay: cyperus ½\[…\]; \[…\] the daughters: cyperus ½; \*304+PA 1; SI 14; cyperus+K 2.
+> ʿUtay: cyperus ½\[…\]; \[…\] the daughters: cyperus ½; \*304+PA 1; SI 14; a tenth of the cyperus measure (CYP+K) 2.
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
@@ -74,15 +74,16 @@ Unicode (Linear A block):
 | CYP+D |  | cyperus, with the fraction sign D, ½ | PROBABLE |  |
 | [[wiki/linear-a/words/star/star304_plus_PA\|\*304+PA]] |  | logogram, 1 |  | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/S/SI\|SI]] |  | logogram SI, 14 |  | PROBABLE (lexicon) |
-| [[wiki/linear-a/words/C/CYP_plus_K\|CYP+K]] |  | cyperus with K, 2 |  | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/C/CYP_plus_K\|CYP+K]] |  | a tenth of the cyperus measure (CYP with K), 2 | SPECULATIVE | SPECULATIVE (lexicon) |
 
 ### Notes
 
-Face b of KH 7 (Scribe 2), cyperus issues to two recipients, then \*304+PA, SI and CYP+K; face a lists \*313b-men with cyperus under E-NA-SI, I-JA-PA-ME · TA-TA and SE-\*305 (GORILA III 29–31).
+Face b of KH 7 (Scribe 2), cyperus issues to two recipients, then \*304+PA, SI and CYP+K; face a lists \*313b-men with cyperus under E-NA-SI, I-JA-PA-ME · TA-TA and SE-\*305 (GORILA III 29–31). CYP+K ends .3 (III 31).
 
 ### Source
 
-- di Mino: U-TA-I-SE
+- di Mino: U-TA-I-SE, CYP+K
+- Corazza et al. 2021: CYP+K
 
 ## Lexicon words citing this document
 

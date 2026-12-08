@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_313
-title: "CHIC_313 — Cube #313"
+title: "CHIC_313—Cube #313"
 desc: "Cretan Hieroglyphic inscription CHIC_313 (Cube (S)), Moni Odigitria, date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "other"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Moni Odigitria"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_313 — Cube #313
+# CHIC_313—Cube #313
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/_index|..]]
 
@@ -32,8 +32,8 @@ updated: 2026-12-07T03:27:58Z
 | Material | Ivoire |
 | Site | Moni Odigitria |
 | Site code | MONI OD. |
-| Museum | HM 1938.791 |
-| CMS reference | CMS VI, • (CS 173) |
+| Museum | HM 2850 |
+| CMS reference | CMS II, Suppl. 1, • |
 | Edition / page ref | CMS II, Suppl. 1, •. |
 | Transcription confidence | MEDIUM |
 | Review status | SOURCE_BACKED |

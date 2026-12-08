@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "complete"
 words: ["*304", "*312", "CYP", "NI", "QA2+[?]+PU", "RE", "VIR+[?]"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # KH8
@@ -74,7 +74,7 @@ Unicode (Linear A block):
 
 **CANDIDATE**, complete.
 
-> \[…\] for (le-); wardens (TA) 2; cyperus (CYP+D) ½; \[…\] grain ½; fat (\*304) ¼; cyperus ¼; men (VIR+\[?\]); figs ¼; cloth length (\*312) 1; qab-measure of PU (QA2+\[?\]+PU) 1.
+> \[…\] for (le-); wardens (TA) 2; cyperus (CYP+D) ½; \[…\] grain ½; fat (\*304) ¼; cyperus ¼; men (VIR+\[?\]); figs ¼; cloth length (\*312) 1; a qab of madder (QA2+\[?\]+PU) 1.
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
@@ -87,7 +87,7 @@ Unicode (Linear A block):
 | [[wiki/linear-a/words/V/VIR_plus_q_broken_end\|VIR+&#91;?&#93;]] |  | men, a counted personnel class | PROBABLE | PROBABLE (lexicon) |
 | [[wiki/linear-a/words/N/NI\|NI]] |  | figs (commodity ideogram) | CONFIRMED | CONFIRMED (lexicon) |
 | [[wiki/linear-a/words/star/star312\|\*312]] | bitt(u) | a length of cloth | CANDIDATE | CANDIDATE (lexicon) |
-| [[wiki/linear-a/words/Q/QA2_plus_q_plus_PU\|QA2+&#91;?&#93;+PU]] |  | qab-measure of PU (measuring cup QA-PA₃ with PU adjunct) | CANDIDATE | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/Q/QA2_plus_q_plus_PU\|QA2+&#91;?&#93;+PU]] |  | a qab of madder (QA2 in the cup, with PU) | CANDIDATE | CANDIDATE (lexicon) |
 
 ### Notes
 

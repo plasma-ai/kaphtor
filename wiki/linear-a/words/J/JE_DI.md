@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "yedī"
 attestations: ["HT8a", "HT36", "HT122b", "HT140"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # JE-DI
@@ -69,7 +69,7 @@ di Mino; Gelb 1980; HALOT
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/HT/HT/HT8a\|HT8a]] | yedī | the Idaean (gentilic, transaction header); rival yēdīʿ 'He knows' (personal name) | CANDIDATE |
-| [[wiki/linear-a/inscriptions/HT/HT/HT36\|HT36]] | yedī | the Idaean (gentilic, heading); rival yēdīʿ 'He knows' (personal name) | CANDIDATE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT36\|HT36]] | yedī | the Idaean (gentilic, heading) | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT122b\|HT122b]] | yedī | the Idaean (gentilic of Mount Ida; heading) | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT140\|HT140]] | yedī | the Idaean (gentilic, transaction header); rival yēdīʿ 'He knows' (personal name) | CANDIDATE |
 

@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_291
-title: "CHIC_291 — Four-sided prism #291"
-desc: "Cretan Hieroglyphic inscription CHIC_291 (Prisme à 4 faces (S)), Crete (provenance unknown), date unspecified."
+title: "CHIC_291—Four-sided prism #291"
+desc: "Cretan Hieroglyphic inscription CHIC_291 (Prisme à 4 faces (S)), Crete (exact provenance unrecorded), date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "cr"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_291"
-site: "Crete (provenance unknown)"
+site: "Crete (exact provenance unrecorded)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_291 — Four-sided prism #291
+# CHIC_291—Four-sided prism #291
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/_index|..]]
 
@@ -30,7 +30,7 @@ updated: 2026-12-07T02:51:06Z
 | Object type | Prisme à 4 faces (S) |
 | Category / layer | sceaux |
 | Material | Stéatite noire |
-| Site | Crete (provenance unknown) |
+| Site | Crete (exact provenance unrecorded) |
 | Site code | CR |
 | Museum | HM 1269 |
 | CMS reference | CMS II, 2, 315 |
@@ -45,6 +45,10 @@ updated: 2026-12-07T02:51:06Z
 | beta | `\*157 \| Ϙ` | unmarked | signs |  |
 | gamma | `\*155 \| Σ` | unmarked | signs |  |
 | delta | `Δ \| ⋋` | unmarked | signs |  |
+
+## Signs attested
+
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_157|CH_\*157]] (vessel / jar with neck logogram (CHIC \*157)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_155|CH_\*155]] (fig branch logogram (FIC, CHIC \*155 = CH 024 ni)).
 
 ## External viewers and seal records
 

@@ -7,7 +7,7 @@ The test suite: unit, data and maintainer tiers.
   analyses (49 files, 1,377 tests, 652 of them on the shipped data)
 - [pre_greek/](pre_greek/README.md): tests of the Pre-Greek lexicon in `data/pre-greek/` (1 file, 33 tests, 10 of them
   on the shipped data)
-- [views/](views/README.md): tests for the record wiki's builder in `tools/views/` (7 files, 206 tests, 9 of them on
+- [views/](views/README.md): tests for the record wiki's builder in `tools/views/` (9 files, 241 tests, 9 of them on
   the live Linear A data, 1 on the shipped Pre-Greek lexicon and 1 that runs plasma-wiki's `wiki`)
 - [fixtures/](fixtures/README.md): the Shoresh gold set and its baseline, byte for byte as deposited
 
@@ -20,8 +20,9 @@ The test suite: unit, data and maintainer tiers.
   each whitespace defect and rewrite no file (18 tests)
 - `test_markers.py`: every test carries exactly one marker, and none that skips without data is a unit test (2 tests)
 - `test_metadata.py`: `codemeta.json` names the package and version `pyproject.toml` gives (1 test)
-- `test_readme_counts.py`: the README's count badges match the counts computed from the data, and a label's escaped
-  hyphen (`Pre--Greek`) reads as one (2 tests)
+- `test_readme_counts.py`: the README's count badges match the counts computed from the data, read from each badge's
+  alt text; the README shows the manifest's badges in order with the gate badge before the eighth, each alt text is
+  its SVG's `<title>` and `aria-label`, and no shields.io badge remains (6 tests)
 
 All of them run with `uv sync --all-groups`, then `PYTHONDONTWRITEBYTECODE=1 uv run --no-sync python -m pytest`; the 8
 live tests run on the shipped Linear A files (the 6 view tests read all eight `model.load` reads), and the `wiki` test

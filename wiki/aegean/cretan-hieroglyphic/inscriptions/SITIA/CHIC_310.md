@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/SITIA/CHIC_310
-title: "CHIC_310 — Four-sided prism #310"
-desc: "Cretan Hieroglyphic inscription CHIC_310 (Prisme à 4 faces (S)), Siteia, date unspecified."
+title: "CHIC_310—Four-sided prism #310"
+desc: "Cretan Hieroglyphic inscription CHIC_310 (Prisme à 4 faces (S)), Sitia, date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "sitia"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_310"
-site: "Siteia"
+site: "Sitia"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T17:00:05Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_310 — Four-sided prism #310
+# CHIC_310—Four-sided prism #310
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/SITIA/_index|..]]
 
@@ -30,7 +30,7 @@ updated: 2026-12-07T17:00:05Z
 | Object type | Prisme à 4 faces (S) |
 | Category / layer | sceaux |
 | Material | Cornaline |
-| Site | Siteia |
+| Site | Sitia |
 | Site code | SITIA |
 | Museum | NMA 4579 |
 | CMS reference | CMS I, 425 |
@@ -58,6 +58,7 @@ updated: 2026-12-07T17:00:05Z
 | Tier | Tier 2 (CANDIDATE) |
 | Focus sequence | 042-038 &gt;&lt; |
 | Words | A-JA |
+| Gloss | 'the Living One' (Goddess epithet / divine title, cf. Linear A SY Za 2 & PE Zc 4 A-JA) |
 | Notes | Siteia 4-sided prism: delta 042-038 &gt;&lt; paired with alpha 057-034-056 and gamma 046-044. |
 
 ## Lexicon entries attested

@@ -26,7 +26,7 @@
     },
     {
       "path": "[local reference]",
-      "relative_path": "primary edition",
+      "relative_path": "Ferrara-Montecchi-Valerio-CH-LA-2022.pdf",
       "exists": true,
       "size_bytes": 1796224,
       "sha256": "1d709434e82b82761dc85cdd70f519315ea15e69813b2cec7e43edd8f34ae9e8",
@@ -106,7 +106,7 @@
       "local_or_remote_locator": "[local reference]",
       "top_urls": [
         "https://editions.efa.gr/?id=216&r=publication",
-        "https://www.torrossa.com/it/reprimary edition",
+        "https://www.torrossa.com/it/resources/an/4797550",
         "http://ancientworldonline.blogspot.com/2011/12/cretan-hieroglyphic-texts-online.html",
         "https://www.academia.edu/95757396/Work_s_Corpus_hieroglyphicarum_inscriptionum_Cretae_by_J_P_Olivier_and_L_Godart_Review_by",
         "https://mnamon.sns.it/index.php?id=35&lang=en&page=Scrittura"
@@ -128,7 +128,7 @@
     },
     {
       "source_id": "exa_ferrara_montecchi_valerio_2022_relationship_cretan_hieroglyphic_linear_a",
-      "label": "Ferrara Montecchi Valerio 2022 relationship Cretan Hieroglyphic Linear A",
+      "label": "Ferrara, Montecchi & Valério 2022 relationship Cretan Hieroglyphic Linear A",
       "use": "corpus validation live Exa source discovery",
       "access_status": "search_metadata",
       "local_or_remote_locator": "[local reference]",
@@ -270,7 +270,7 @@
     },
     {
       "source_id": "firecrawl_uchicago_making_script",
-      "label": "Ferrara-Montecchi-Valerio cross-comparison methodology",
+      "label": "Ferrara, Montecchi & Valério cross-comparison methodology",
       "use": "corpus validation Firecrawl extraction",
       "access_status": "open_access",
       "local_or_remote_locator": "[local reference]",
@@ -317,7 +317,7 @@
     {
       "source_id": "del_freo_rapport_2016_2021",
       "label": "Del Freo, rapport on Aegean inscriptions 2016-2021 (Ariadne, DOI 10.26248/ariadne.vi.1843)",
-      "use": "post-CHIC find census: 14 CH finds extracted (staged-finds/del_freo_finds.json)",
+      "use": "post-CHIC find census: 14 CH finds extracted",
       "access_status": "open_access_acquired_and_ocr",
       "local_or_remote_locator": "[local reference]"
     },
@@ -338,65 +338,20 @@
     {
       "source_id": "dbas_chs_florence",
       "label": "DBAS-CHS Cretan Hieroglyphic Seals database (U. Florence / aegean-museum.it)",
-      "use": "193 seal records fully scraped (dbas_chs_records.json, 1.7 MB): CHIC+CMS cross-refs, 466 faces, 72-element iconography-to-CHIC concordance, MinoSignsWeb fonts; sign_group_raw awaits font ASCII-to-CHIC decode",
+      "use": "193 seal records fully scraped: CHIC+CMS cross-refs, 466 faces, 72-element iconography-to-CHIC concordance, MinoSignsWeb fonts; sign_group_raw awaits font ASCII-to-CHIC decode",
       "access_status": "fully_scraped",
       "local_or_remote_locator": "[local reference]"
     },
     {
       "source_id": "civitillo_2021_polygraphia",
-      "label": "Civitillo 2021 (Polygraphia 4) — corpus census",
+      "label": "Civitillo 2021 (Polygraphia 4)—corpus census",
       "use": "the ~366-document census source (verbatim confirmed in OCR)",
       "access_status": "open_access_acquired_and_ocr",
       "local_or_remote_locator": "[local reference]"
     }
   ],
-  "exa_raw_files": [
-    "[local reference]",
-    "[local reference]",
-    "[local reference]",
-    "[local reference]",
-    "[local reference]",
-    "[local reference]",
-    "[local reference]",
-    "[local reference]",
-    "[local reference]",
-    "[local reference]",
-    "[local reference]",
-    "source_raw/exa_anastasiadou_seals.json",
-    "source_raw/exa_ch_la_2022.json",
-    "source_raw/exa_chic_corpus.json",
-    "source_raw/exa_chic_inscriptions_dataset.json",
-    "source_raw/exa_decorte_inscriptions.json",
-    "source_raw/exa_douros_font.json",
-    "source_raw/exa_ferrara_2024.json",
-    "source_raw/exa_jasink_database.json",
-    "source_raw/exa_mnamon_ch.json"
-  ],
-  "firecrawl_raw_files": [
-    "[local reference]",
-    "[local reference]",
-    "[local reference]",
-    "[local reference]",
-    "[local reference]",
-    "[local reference]",
-    "source_raw/firecrawl_anastasiadou_pdf.json",
-    "source_raw/firecrawl_cris_ferrara_2024.json",
-    "source_raw/firecrawl_ferrara_montecchi_valerio_2022_pdf.json",
-    "source_raw/firecrawl_ferrara_montecchi_valerio_2022_pdf_retry.json",
-    "source_raw/firecrawl_mnamon_examples.json",
-    "source_raw/firecrawl_mnamon_symbols.json",
-    "source_raw/firecrawl_opensuse_font.json"
-  ],
   "license_notes": [
     "Use local PDFs as scholarly references; avoid copying paywalled/copyrighted corpus tables into public artifacts.",
     "Douros Cretan Hieroglyphs uses PUA and is not standard Unicode for CH."
-  ],
-  "goal54_completion": {
-    "artifact_root": "[local reference]",
-    "source_registry": "[local reference]",
-    "exa_live_results": "[local reference]",
-    "firecrawl_log": "[local reference]",
-    "notes": "corpus validation completed field-level CH cross-script metadata and source-blocked unavailable CHIC row/object data."
-  },
-  "post_chic_staging_note_2026_07_03": "Post-CHIC documents and rival data are STAGED under [working archive] (census:) — never merged into corpus files without a gated expansion run."
+  ]
 }

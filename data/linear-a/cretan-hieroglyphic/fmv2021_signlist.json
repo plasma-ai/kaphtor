@@ -1,23 +1,22 @@
 {
   "title": "FMV 2021 rationalized Cretan Hieroglyphic sign-list",
   "source": "Ferrara, S., Montecchi, B. & Valério, M. 2021. 'Rationalising the sign-list of Cretan Hieroglyphic', Kadmos 60(1/2): 5–32. DOI 10.1515/kadmos-2021-0003. Open access: https://d-nb.info/1263043224/34",
-  "local_copy": "[working archive] (PDF + Mistral OCR markdown)",
   "generated_at": "2026-07-03T17:43:47+00:00",
-  "generated_by": "Tom di Mino — build_fmv2021_signlist.py",
+  "generated_by": "di Mino",
   "summary": {
     "chic_syllabograms_logograms": 144,
     "fmv_rationalized_minimum": 98,
     "table1_retained_entries": 98,
     "hapax_reduction": "33 -> as few as 18",
     "key_methodological_note": "FMV abandon CHIC's syllabogram/logogram split: sign function should be investigated, not assumed by class (Kadmos 60: 9-10).",
-    "cat_mask_note": "The 'cat mask' (Evans SM 74) is NOT in Table 1 but flagged as a probable script sign awaiting formal addition (Kadmos 60: 29-30) — bears on the CH 054 feline-form question."
+    "cat_mask_note": "The 'cat mask' (Evans SM 74) is NOT in Table 1 but flagged as a probable script sign awaiting formal addition (Kadmos 60: 29-30)—bears on the CH 054 feline-form question."
   },
   "signs": {
     "001": {
       "status": "RETAINED",
       "merged_from": [],
       "tentative_note": null,
-      "seal_only": true
+      "seal_only": false
     },
     "002": {
       "status": "RETAINED",
@@ -308,7 +307,7 @@
     "048": {
       "status": "RETAINED",
       "merged_from": [],
-      "tentative_note": "possible allograph of 089 — considered (Jasink 2009) but NOT merged for lack of bridging variants",
+      "tentative_note": "possible allograph of 089—considered by Jasink (2009) but NOT merged for lack of bridging variants",
       "seal_only": true
     },
     "049": {
@@ -510,7 +509,7 @@
     "089": {
       "status": "RETAINED",
       "merged_from": [],
-      "tentative_note": "possible allograph of 048 — considered but NOT merged",
+      "tentative_note": "possible allograph of 048—considered but NOT merged",
       "seal_only": false
     },
     "090": {
@@ -651,19 +650,19 @@
     },
     "091": {
       "verdict": "SUPPRESSED_GHOST_SIGN",
-      "note": "Only attested on missing Chamaizi pot #331, known solely from Evans 1909 drawing; may be two or three signs (e.g. 034-049 or 072-049-049) (§3.12)."
+      "note": "Attested only on the missing Chamaizi pot #331 (known solely from Evans's 1909 drawing); FMV 2021 §3.12 interpret it as two or three signs, such as 034-049 or 072-049-049."
     },
     "154": {
       "verdict": "REMOVED_AS_LA",
-      "note": "Effectively a hapax on #006.γ once dubitanda excluded; comparable to stemless AB 122 (OLIVES); CH 023/159bis may be the true CH counterpart of AB 122 (§3.14)."
+      "note": "Effectively a hapax on #006.γ once dubitanda are excluded; comparable to stemless AB 122 (OLIV), while FMV 2021 §3.14 propose CH 023/*159bis as the counterpart of AB 122."
     },
     "164": {
       "verdict": "REMOVED_AS_LA",
-      "note": "Only on #048 (doubtful CH/LA); ligature of commodity logogram + fraction, matching LA 180 ligatures on MA 4/6 — early LA, not CH (§3.17)."
+      "note": "Only on #048 (doubtful CH/LA); ligature of commodity logogram + fraction, matching LA 180 ligatures on MA 4/6—early LA, not CH (§3.17)."
     },
     "165": {
       "verdict": "REMOVED_AS_LA",
-      "note": "Only on #048; ligature matching LA 180 + LA 709/L-like fraction — early LA (§3.17)."
+      "note": "Only on #048; ligature matching LA 180 + LA 709/L-like fraction—early LA (§3.17)."
     },
     "151": {
       "verdict": "MERGED",

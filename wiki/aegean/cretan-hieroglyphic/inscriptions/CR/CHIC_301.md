@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_301
-title: "CHIC_301 — Four-sided prism #301"
+title: "CHIC_301—Four-sided prism #301"
 desc: "Cretan Hieroglyphic inscription CHIC_301 (Prisme à 4 faces (S)), Crete (provenance uncertain), date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "cr"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Crete (provenance uncertain)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:43:13Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_301 — Four-sided prism #301
+# CHIC_301—Four-sided prism #301
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/_index|..]]
 
@@ -33,7 +33,7 @@ updated: 2026-12-07T03:43:13Z
 | Site | Crete (provenance uncertain) |
 | Site code | CR (?) |
 | Museum | Met. Mus. 26.31.155 |
-| CMS reference | CMS XI, • |
+| CMS reference | CMS XII, 106 |
 | Edition / page ref | CMS XII, 106. |
 | Transcription confidence | HIGH |
 | Review status | SOURCE_BACKED |
@@ -58,6 +58,7 @@ updated: 2026-12-07T03:43:13Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: X 044-049 \| beta: X 044-005 \| delta: X 042-019-031 |
 | Words | \[044\]-TA\*, \[044\]-ZA, \[018\]-\[046\], A-SA-RE |
+| Gloss | \[044\]-ta\* \| \[044\]-za \| \[018\]-\[046\] \| a-sa-re (100% PROBABLE-8: -re suffixed partner of a-sa; Akk. ašru 'place, sanctuary' / Ug. ảsr) |
 | Notes | Directly pairs both official formulas (X 044-049 and X 044-005) with the 100% PROBABLE-8 suffixed form X 042-019-031 (a-sa-re), obeying the -re back/low-vowel law. |
 
 ## Lexicon entries attested
@@ -65,7 +66,7 @@ updated: 2026-12-07T03:43:13Z
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/A_SA_RE\|A-SA-RE]] | `042-019-031` | Tier 1 (SPECULATIVE) | suffixed form of a-sa (shrine, place, or blessed one) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA_TI\|&#91;044&#93;-TA\*/TI\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/044_ZA\|&#91;044&#93;-ZA]] | `044-005` | Tier 0 (UNASSIGNED) | palatial hard-stone seal and clay-sealing formula |
 
 ## Source

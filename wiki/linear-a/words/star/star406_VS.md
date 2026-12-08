@@ -1,18 +1,18 @@
 ---
 name: wiki/linear-a/words/star/star406_VS
 title: "*406-VS"
-desc: "kās (logogram): cup, drinking vessel (uncomplemented vessel ideogram, sister of *406VAS+KE). Lexicon, CANDIDATE (tier 2)."
-tags: ["linear-a", "word", "tier-2", "commodity", "logogram", "vessel", "hapax"]
+desc: "kās: cup, drinking vessel (*406VAS without KE). Lexicon, SPECULATIVE (tier 1)."
+tags: ["linear-a", "word", "tier-1", "commodity", "logogram", "vessel", "hapax"]
 kind: "word"
 form: "*406-VS"
 datasets: ["lexicon"]
 attestations: ["HT93a"]
-tier: 2
-confidence: "CANDIDATE"
-confidence_score: 0.45
-reading: "kās (logogram)"
+tier: 1
+confidence: "SPECULATIVE"
+confidence_score: 0.35
+reading: "kās"
 created: 2026-11-12T00:26:03Z
-updated: 2026-12-05T23:03:04Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # *406-VS
@@ -27,12 +27,12 @@ updated: 2026-12-05T23:03:04Z
 
 ## Lexicon
 
-**CANDIDATE**, tier 2 of 4, score 0.45
+**SPECULATIVE**, tier 1 of 4, score 0.35
 
 | Field | Value |
 |---|---|
-| Reading | kās (logogram) |
-| Meaning | cup, drinking vessel (uncomplemented vessel ideogram, sister of \*406VAS+KE) |
+| Reading | kās |
+| Meaning | cup, drinking vessel (\*406VAS without KE) |
 | Root | k-ʾ-s |
 | Proto-Semitic | \*kaʾs- (#297) |
 | Language layer | Semitic |
@@ -41,20 +41,27 @@ updated: 2026-12-05T23:03:04Z
 
 ### Note
 
-Standalone uncomplemented form of \*406VAS+KE (HT 26a, 26b, T2 CANDIDATE, where KE is the phonetic complement of Semitic \*kaʾs-, #297). On HT 93a (DA-RI-DA \*406-VS 2 \*343 2), crop HT 93a_39 shows a branched/stemmed vessel outline with curled ends; Salgarella (2020, 90) registers 406VAS both ligatured (\*656) and bare. Primary ANE comparanda span the entire Bronze Age Levantine/Aegean arc: Akk. kāsu "goblet, cup; cup as capacity measure" (CAD K 253–254: OA TCL 20 106:7, OB/Mari ARM 9 20:11 bronze kāsātum, EA 13/25, Ugarit RS 17.382+:44, 46, Boğazköy KBo 1 3:33 & KUB 12 12 vi 43 DUG GA-A-ZI GEŠTIN, Nuzi HSS 14 608:7), Ug. ks (DULAT 454–455), and Ebla ga-sa-a-tum. Weak point: bare HT 93a vessel profile is branched/curled and inherits its phonetic reading from \*406VAS+KE.
+On HT 93a the bare vessel sign stands after DA-RI-DA with the number 2, and \*343 2 follows (GORILA I 147). SigLA's tracing draws an open, V-shaped vessel with curled strokes at the rim.
+
+It is \*406VAS without the KE ligatured to it on HT 26a and 26b, and it takes that form's reading, kās 'cup' (see \*406VAS+KE).
+
+Salgarella (2020, 90) lists 406VAS only as the first sign of ligature 656, the \*406VAS+KE of HT 26a; SigLA reads the bare sign on HT 93a as A 406.
+
+Weak point: with no complement of its own, the bare sign rests its reading on \*406VAS+KE.
+
+One tablet.
 
 ### Cognates
 
 | Language | Comparison |
 |---|---|
-| Akkadian | kāsu "goblet, cup; cup as capacity measure" (CAD K 253–254: OA, OB/Mari, Amarna, RS 17.382+, Bogh., Nuzi) |
-| Ugaritic | ks (I) "cup, goblet" (DULAT 454–455) |
-| Hebrew | kôs "cup, goblet" (HALOT 466) |
-| Eblaite | ga-sa-a-tum kāsāt "cups" (GlOS 1, 322) |
+| Akkadian | kāsu 'goblet, cup; cup as capacity measure' (CAD K 253–254) |
+| Ugaritic | ks (I) 'cup, goblet' (DULAT 454–455) |
+| Hebrew | kôs 'cup, goblet' (HALOT 466) |
 
 ### Source
 
-di Mino; CAD; DULAT; HALOT; Salgarella 2020; Puhvel 1997
+di Mino; GORILA I; CAD; DULAT; HALOT; Salgarella 2020; SigLA
 
 ## Attestations
 
@@ -66,6 +73,6 @@ di Mino; CAD; DULAT; HALOT; Salgarella 2020; Puhvel 1997
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT93a\|HT93a]] | kās (logogram) | cup, drinking vessel (kāsu, √k-ʾ-s): 2 | CANDIDATE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT93a\|HT93a]] | kās | cup, drinking vessel (\*406VAS without KE) | SPECULATIVE |
 
 <!-- END kaphtor:record -->

@@ -11,7 +11,7 @@ period: "MMIIIB. GORILA I 291: .1 ]*556̣ 1̣ · TẠ[, .2 ]*557 1 · *563 𐝓,
 translation: "incomplete"
 words: ["MA+MA", "PA-RA"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # PH3a
@@ -66,10 +66,11 @@ Unicode (Linear A block):
 
 **SPECULATIVE**, incomplete (status: incomplete).
 
-> \]MA+\[…\] 1; TA\[…\] \]MA+A 1; MA+MA, a fraction; \]wool (MA+RU), a fraction; lye (PA-RA), a fraction; \]PA\[…\] \]1.
+> \]MA+\[…\] 1; TA\[…\] \]MA+A 1; a kind of wool (MA+MA), a fraction; \]wool (MA+RU), a fraction; lye (PA-RA), a fraction; \]PA\[…\] \]1.
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
+| [[wiki/linear-a/words/M/MA_plus_MA\|MA+MA]] |  | a kind of wool (MA doubled), with the fraction DD | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/P/PA_RA\|PA-RA]] | bōr | lye, the alkali that scours wool | SPECULATIVE | CANDIDATE (lexicon) |
 
 ### Notes
@@ -78,7 +79,7 @@ The left side and the bottom are broken. GORILA dots the first and the last unit
 
 ### Source
 
-- di Mino: PA-RA
+- di Mino: MA+MA, PA-RA
 - GORILA: PH3a
 
 ## Lexicon words citing this document

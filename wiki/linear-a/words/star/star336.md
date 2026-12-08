@@ -1,18 +1,18 @@
 ---
 name: wiki/linear-a/words/star/star336
 title: "*336"
-desc: "(logogram): quadruped / equid or canine livestock (livestock logogram; species open). Lexicon, CANDIDATE (tier 2)."
-tags: ["linear-a", "word", "tier-2", "commodity", "livestock", "logogram", "hapax"]
+desc: "(logogram): quadruped (logogram). Lexicon, SPECULATIVE (tier 1)."
+tags: ["linear-a", "word", "tier-1", "commodity", "livestock", "logogram", "hapax"]
 kind: "word"
 form: "*336"
 datasets: ["lexicon"]
 attestations: ["KH14"]
-tier: 2
-confidence: "CANDIDATE"
-confidence_score: 0.45
+tier: 1
+confidence: "SPECULATIVE"
+confidence_score: 0.35
 reading: "(logogram)"
 created: 2026-11-12T00:26:03Z
-updated: 2026-12-05T23:03:04Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # *336
@@ -27,23 +27,31 @@ updated: 2026-12-05T23:03:04Z
 
 ## Lexicon
 
-**CANDIDATE**, tier 2 of 4, score 0.45
+**SPECULATIVE**, tier 1 of 4, score 0.35
 
 | Field | Value |
 |---|---|
 | Reading | (logogram) |
-| Meaning | quadruped / equid or canine livestock (livestock logogram; species open) |
+| Meaning | quadruped (logogram) |
 | Language layer | logogram |
 | Tags | commodity, livestock, logogram, hapax |
 | Semantic field | commodity |
 
 ### Note
 
-Drawn as a quadruped head in profile facing right with two pointed ears, eye, and muzzle/mane (Godart & Tzedakis CANIS?; Schoep 2002, 126–127 horse/donkey/dog). On KH 14 .2 (KH Scribe 1; GORILA III 45), \*336 2 stands whole between cyperus and fig rations (CYP 6, CYP 1/4, \*336 2, CYP 1/16, NI 1/4, VIR+\*307 2). A second possible witness on KH 82 .4 (\]\*336\[, dotted and broken at both sides; GORILA III 97) is excluded from clean counts. For Bronze Age Semitic equid and canine vocabulary, cf. PS \*ḥimār- (Akk. imēru "donkey", CAD I/J 110; Ug. ḥmr "donkey", DULAT 358), Ug. ssw "horse" (Huehnergard 2012), and PS \*kalb- (Ug. klb "dog", DULAT 433). Weak point: exact species and Minoan word remain open.
+On KH 14 .2, in the hand of KH Scribe 1, \*336 2 stands whole between entries of CYP with fractions, and NI and VIR+\*307 2 follow (GORILA III 45). The head faces right, with two ovals above it and an eye within.
+
+Schoep (2002, 126–127) reports the tentative identification as the dog, which Godart and Tzedakis base on the sign's look (1992, 172, apud Schoep). She finds neither its company of commodities and people on KH 14 nor the A 302 ligature beside it on KH 82 "particularly favourable" to a dog, and notes that "the sign may equally resemble a horse or donkey".
+
+GORILA III 97 prints \]\*336\[ on KH 82 .4, dotted, and SigLA reads that sign as A 335.
+
+Weak point: the species is unknown, and so is the Minoan word.
+
+One tablet.
 
 ### Source
 
-di Mino; GORILA III; Schoep 2002; DULAT; CAD
+di Mino; GORILA III; Schoep 2002; SigLA
 
 ## Attestations
 
@@ -55,6 +63,6 @@ di Mino; GORILA III; Schoep 2002; DULAT; CAD
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/KH/KH/KH14\|KH14]] | (logogram) | quadruped / equid or canine livestock (logogram): 2 | CANDIDATE |
+| [[wiki/linear-a/inscriptions/KH/KH/KH14\|KH14]] | (logogram) | quadruped (logogram) | SPECULATIVE |
 
 <!-- END kaphtor:record -->

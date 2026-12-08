@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.35
 reading: "qemāḥu parīsu"
 created: 2026-11-12T00:26:03Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # QE+GRA+PA
@@ -41,24 +41,40 @@ updated: 2026-12-07T02:51:06Z
 
 ### Note
 
-ZA 11a .4 QE+GRA+PA 4 (A 555), beside plain GRA+PA on .1 and .5 (GORILA III 178–179; Salgarella 2020, 135). Combines GRA+PA (parīsu, half-gur dry measure, CAD P 186; Eblaite ba-rí-zu) with QE (qemāḥu 'flour', compare GRA+QE), matching Ugaritic prs qmḥ 'a parīsu of flour' (KTU 1.41:23, 1.87:25, 4.795:2; DULAT 671–672) and Old Babylonian Alalakh pa ZÌ.DA ŠE (CAD P 186). One tablet.
+ZA 11a .4 has QE+GRA+PA 4, QE written at the lower left of GRA+PA, with plain GRA+PA ending .1 and in KU-PA · GRA+PA 1 on .5 (GORILA III 173).
+
+GRA+PA is the parīsu, half a gur, and QE abbreviates qemāḥu 'flour', as in GRA+QE: a parīsu of flour, the measure and commodity of Ugaritic prs qmḥ. On the tablet grain goes out by the parīsu on .1 and .5, and flour by the same measure on .4.
+
+Salgarella lists the group as A 555, 'QE' with 'GRA+PA', a hapax (2020, 135).
+
+Rival: QE names a kind of grain, as the Linear B adjuncts "probably all stand for the initial syllables of Greek adjectives or nouns, intended to differentiate the meaning of the ideograms" (Ventris and Chadwick 1956, 53).
+
+Weak point: QE as qemāḥu rests on GRA+QE at Haghia Triada, and at Zakros QE stands on GRA+PA on this tablet alone.
+
+One tablet.
 
 ### Cognates
 
 | Language | Comparison |
 |---|---|
-| Ugaritic | prs qmḥ 'a parīsu of flour' (KTU 1.41:23; 1.87:25; 4.795:2; DULAT 671–672; RS Akk. abbr. PA); qmḥ 'flour' (DULAT 701) |
-| Akkadian | parīsu B (abbr. pa) 'a measure of capacity, one-half of a gur' (OB, Mari, Alalakh pa ZÌ.DA ŠE 'parīsu of barley flour', Emar; CAD P 186); cf. qû B 'capacity measure' (CAD Q 288–290) |
-| Hebrew | qemaḥ 'flour' (HALOT 1106); cf. qab 'dry measure' (HALOT 1060) |
+| Ugaritic | prs qmḥ 'a parīsu of flour' (KTU 1.41:23; 1.87:25; 4.795:2; DULAT 692–693), prś/s a dry measure (DULAT 671–672) |
+| Akkadian | parīsu B 'a measure of capacity, one half of a gur', abbreviated pa in GIŠ pa ZID.DA ŠE, of barley flour at Alalakh (JCS 8 23 No. 279:6; CAD P 186) |
+| Hebrew | qemaḥ 'flour' (HALOT 1107–1108) |
 
 ### Source
 
-di Mino; GORILA III; Salgarella 2020; DULAT; CAD P; CAD Q; HALOT
+di Mino; GORILA III; Salgarella 2020; Ventris and Chadwick 1956; DULAT; CAD P; HALOT
 
 ## Attestations
 
 | Document | Site | Support | Translation |
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/ZA/ZA/ZA11a\|ZA11a]] | Zakros | Tablet | incomplete |
+
+## In translations
+
+| Document | Reading there | Gloss there | Confidence |
+|---|---|---|---|
+| [[wiki/linear-a/inscriptions/ZA/ZA/ZA11a\|ZA11a]] | qemāḥu parīsu | parīsu-measure of flour (QE with GRA+PA), 4 | SPECULATIVE |
 
 <!-- END kaphtor:record -->

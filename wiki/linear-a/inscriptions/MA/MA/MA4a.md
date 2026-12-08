@@ -9,9 +9,9 @@ site: "Malia"
 support: "Tablet"
 period: "MMIIIB"
 translation: "complete"
-words: ["HIDE", "HIDE+L", "HIDE+SA+B", "HIDE+SA+L", "TA-HIDE+B"]
+words: ["HIDE", "HIDE+B", "HIDE+L", "HIDE+SA+B", "HIDE+SA+L", "TA"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # MA4a
@@ -40,7 +40,7 @@ updated: 2026-12-07T02:51:06Z
 
 Transliteration, line by line:
 
-1. TA-HIDE+B 15
+1. TA HIDE+B 15
 2. HIDE+L 120
 3. HIDE+SA+L 53
 4. HIDE+SA+B 30
@@ -58,26 +58,29 @@ Unicode (Linear A block):
 
 **SPECULATIVE**, complete.
 
-> TA-prefixed hide (+B): 15; hide (+L): 120; SA-graded hide (+L): 53; SA-graded hide (+B): 30.
+> The wardens: hides of the B size (HIDE+B) 15; hides of the L size (HIDE+L) 120; untreated hides of the L size (HIDE+SA+L) 53; untreated hides of the B size (HIDE+SA+B) 30.
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
-| [[wiki/linear-a/words/T/TA_HIDE_plus_B\|TA-HIDE+B]] | (logogram) | TA-prefixed hide (AB 180) with B (⅕, A 702) sub-unit weight/size or grade rider (A 602) | SPECULATIVE | SPECULATIVE (lexicon) |
-| [[wiki/linear-a/words/H/HIDE_plus_L\|HIDE+L]] | (logogram) | hide (AB 180) with L (A 709) sub-unit weight/size or grade rider (A 603) | SPECULATIVE | SPECULATIVE (lexicon) |
-| [[wiki/linear-a/words/H/HIDE_plus_SA_plus_L\|HIDE+SA+L]] | (logogram) | SA-graded hide (AB 180 + infixed SA) with L (A 709) rider (A 601) | SPECULATIVE | SPECULATIVE (lexicon) |
-| [[wiki/linear-a/words/H/HIDE_plus_SA_plus_B\|HIDE+SA+B]] | (logogram) | SA-graded hide (AB 180 + infixed SA) with B (⅕, A 702) rider (A 600) | SPECULATIVE | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/T/TA\|TA]] | ṯa(ġ)ra | wardens, heading the hide line | CANDIDATE | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/H/HIDE_plus_B\|HIDE+B]] |  | hide of the B size (HIDE with B): 15 | SPECULATIVE | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/H/HIDE_plus_L\|HIDE+L]] |  | hide of the L size (HIDE with L): 120 | SPECULATIVE | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/H/HIDE_plus_SA_plus_L\|HIDE+SA+L]] | šalḫ | untreated hide of the L size (HIDE with SA and L): 53 | SPECULATIVE | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/H/HIDE_plus_SA_plus_B\|HIDE+SA+B]] | šalḫ | untreated hide of the B size (HIDE with SA and B): 30 | SPECULATIVE | SPECULATIVE (lexicon) |
 
 ### Notes
 
-Intact MM IIIB Malia hide ledger totaling 218 hides across four lines (no KU-RO total line), exhibiting Malia's complete 2×2 hide-grading matrix (±SA × {B, L}, GORILA A 600–603; Salgarella 2020, 121): TA-HIDE+B 15, HIDE+L 120, HIDE+SA+L 53, HIDE+SA+B 30. Plain HIDE+B (without TA) appears on companion tablets MA6a (35) and MA6c (4). Because all four categories are counted in whole integers, the fraction riders B (A 702, ⅕) and L (A 709, value open) likely mark standardized cut, weight, or quality grades rather than partial skins; the initial TA on line 1 may denote a wardens'/supervisors' (ṯa(ġ)ra) allocation or a finishing grade.
+MA 4a .1 is one line of hide entries with no total: TA standing apart, then HIDE+B 15, HIDE+L 120, HIDE+SA+L 53 and HIDE+SA+B 30 (GORILA I 273); SigLA reads TA and A602 as two logograms. SA, set inside the hide sign (A 600–601; Salgarella 2020, 121), writes šalḫ, the untreated skin; B and L at the lower right are two sizes of hide. HIDE+B recurs on MA 6a (35) and MA 6c (4\[). Corazza et al. class MA 4 among doubtful Linear A inscriptions (2021, 2, Table 1).
 
 ### Source
 
-- di Mino: TA-HIDE+B, HIDE+L, HIDE+SA+L, HIDE+SA+B
+- di Mino: TA, HIDE+B, HIDE+L, HIDE+SA+L, HIDE+SA+B
 - GORILA: MA4a
+- Salgarella 2020: HIDE+SA+L, HIDE+SA+B
+- Corazza et al. 2021: MA4a
 
 ## Lexicon words citing this document
 
-[[wiki/linear-a/words/H/HIDE|HIDE]], [[wiki/linear-a/words/H/HIDE_plus_L|HIDE+L]], [[wiki/linear-a/words/H/HIDE_plus_SA_plus_B|HIDE+SA+B]], [[wiki/linear-a/words/H/HIDE_plus_SA_plus_L|HIDE+SA+L]], [[wiki/linear-a/words/T/TA_HIDE_plus_B|TA-HIDE+B]].
+[[wiki/linear-a/words/H/HIDE|HIDE]], [[wiki/linear-a/words/H/HIDE_plus_B|HIDE+B]], [[wiki/linear-a/words/H/HIDE_plus_L|HIDE+L]], [[wiki/linear-a/words/H/HIDE_plus_SA_plus_B|HIDE+SA+B]], [[wiki/linear-a/words/H/HIDE_plus_SA_plus_L|HIDE+SA+L]], [[wiki/linear-a/words/T/TA|TA]].
 
 <!-- END kaphtor:record -->

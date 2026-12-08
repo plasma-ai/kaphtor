@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_287
-title: "CHIC_287 — Four-sided prism #287"
+title: "CHIC_287—Four-sided prism #287"
 desc: "Cretan Hieroglyphic inscription CHIC_287 (Prisme à 4 faces (S)), Crete (provenance uncertain), date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "cr"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Crete (provenance uncertain)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_287 — Four-sided prism #287
+# CHIC_287—Four-sided prism #287
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/_index|..]]
 
@@ -32,8 +32,8 @@ updated: 2026-12-07T03:27:58Z
 | Material | Cornaline brun sombre |
 | Site | Crete (provenance uncertain) |
 | Site code | CR (?) |
-| Museum | AM 26.31.161 |
-| CMS reference | CMS III, • |
+| Museum | Met. Mus. 26.31.161 |
+| CMS reference | CMS XII, 112 |
 | Edition / page ref | CMS XII, 112. |
 | Transcription confidence | HIGH |
 | Review status | SOURCE_BACKED |
@@ -54,14 +54,8 @@ updated: 2026-12-07T03:27:58Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA_TI\|&#91;044&#93;-TA\*/TI\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/044_ZA\|&#91;044&#93;-ZA]] | `044-005` | Tier 0 (UNASSIGNED) | palatial hard-stone seal and clay-sealing formula |
-
-## External viewers and seal records
-
-| Resource | Label | URL |
-|---|---|---|
-| ERC INSCRIBE 3D viewer | S (3/4) 01 | https://www.inscribercproject.com/Seal_CR_S_%283_4%29_01_%28CMS_II%2C2_315%29.php |
 
 ## Source
 

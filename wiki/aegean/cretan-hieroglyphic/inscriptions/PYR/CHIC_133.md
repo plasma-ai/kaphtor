@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/PYR/CHIC_133
-title: "CHIC_133 — Vase handle #133"
-desc: "Cretan Hieroglyphic inscription CHIC_133 (Anse de vase (I)), Pyrgos, MM II."
+title: "CHIC_133—Vase handle #133"
+desc: "Cretan Hieroglyphic inscription CHIC_133 (Anse de vase (I)), Myrtos-Pyrgos, MM II."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "pyr"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_133"
-site: "Pyrgos"
+site: "Myrtos-Pyrgos"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-05T20:16:48Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_133 — Vase handle #133
+# CHIC_133—Vase handle #133
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/PYR/_index|..]]
 
@@ -30,12 +30,12 @@ updated: 2026-12-05T20:16:48Z
 | Object type | Anse de vase (I) |
 | Category / layer | empreintes |
 | Material | clay |
-| Site | Pyrgos |
+| Site | Myrtos-Pyrgos |
 | Site code | PYR |
 | Date | MM II |
 | Museum | HM 1096 |
 | CMS reference | CMS II, 6, • |
-| Edition / page ref | CMS II, 6, •. |
+| Edition / page ref | 197 |
 | Transcription confidence | MEDIUM |
 | Review status | SOURCE_BACKED |
 

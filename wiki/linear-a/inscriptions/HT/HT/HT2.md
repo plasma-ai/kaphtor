@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "complete"
 words: ["A-KA-RU", "KI-RE-TA-NA", "OLE+E", "OLE+U"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # HT2
@@ -62,23 +62,24 @@ Unicode (Linear A block):
 
 **PROBABLE**, complete.
 
-> Agaru, field or estate account: U-oil 20\[…\], A-oil 17, E-oil 3\[…\]. \[…\] Kretan, the Cretan: U-oil 54\[…\]. \[…\] A-oil 47. Isolated tally: 1.
+> Agaru, field or estate account: pressed oil (OLE+U) 20\[…\], A-oil 17, ghee (OLE+E) 3\[…\]. \[…\] Kretan, the Cretan: pressed oil (OLE+U) 54\[…\]. \[…\] A-oil 47. Isolated tally: 1.
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
-| [[wiki/linear-a/words/A/A_KA_RU\|A-KA-RU]] | Agaru | field or estate heading; possibly the deified Ugaritic 'Field' | PROBABLE | PROBABLE (lexicon) |
-| [[wiki/linear-a/words/O/OLE_plus_U\|OLE+U]] | \[ideogram\] | olive oil subtype U |  | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/A/A_KA_RU\|A-KA-RU]] | Agaru | field, estate (heading) | PROBABLE | PROBABLE (lexicon) |
+| [[wiki/linear-a/words/O/OLE_plus_U\|OLE+U]] | ʿuṣār | pressed oil (ʿuṣār) | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/O/OLE_plus_A\|OLE+A]] | \[ideogram\] | olive oil subtype A |  |  |
-| [[wiki/linear-a/words/O/OLE_plus_E\|OLE+E]] | \[ideogram\] | olive oil subtype E |  | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/O/OLE_plus_E\|OLE+E]] | ḥemʾat | ghee (OLE with E) | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/K/KI_RE_TA_NA\|KI-RE-TA-NA]] | Kretan | Cretan (gentilic: 'of Crete') | CONFIRMED | CONFIRMED (lexicon) |
 
 ### Notes
 
-GORILA I, p. 5 shows right-edge losses after 20, 3, and 54, and left-edge damage before KI-RE-TA-NA and OLE+A 47. The preserved oil numerals total at least 141. The isolated 1 follows a blank line and lacks a commodity sign; it is not an oil fraction or secure section subtotal. A-KA-RU probably denotes a farm or estate account: Ugaritic ugr and Akkadian ugāru support 'field,' while Akkadian ikkaru 'farmer; farm bailiff,' Hebrew ʾikkār, and Aramaic ʾakkārā supply an administrative rival. KI-RE-TA-NA remains plausibly 'Kretan/Cretan,' but its precise function and any export interpretation are unproved.
+GORILA I, p. 5 shows right-edge losses after 20, 3, and 54, and left-edge damage before KI-RE-TA-NA and OLE+A 47. The preserved oil numerals total at least 141. The isolated 1 follows a blank line with no commodity sign. A-KA-RU heads a farm or estate account: Ugaritic ugr and Akkadian ugāru give 'field'. Rival: an administrative title, Akkadian ikkaru 'farmer; farm bailiff', Hebrew ʾikkār, Aramaic ʾakkārā. KI-RE-TA-NA is the gentilic 'Cretan'.
 
 ### Source
 
 - Gordon 1966: A-KA-RU, KI-RE-TA-NA
+- di Mino: OLE+U, OLE+E
 
 ## Lexicon words citing this document
 

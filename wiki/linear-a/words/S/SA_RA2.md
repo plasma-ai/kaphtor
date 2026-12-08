@@ -12,7 +12,7 @@ confidence_score: 0.55
 reading: "šarra"
 attestations: ["HT18", "HT28a", "HT28b", "HT30", "HT32", "HT34", "HT33", "HT90", "HT93a", "HT94a", "HT97b", "HT99a", "HT100", "HT101", "HT102", "HT105", "HT114a", "HT121", "HT125a", "HT130"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # SA-RA₂
@@ -90,7 +90,7 @@ di Mino; Montecchi 2008; Schoep 2002; CAD Š/2; HALOT; Gelb 1980; Ziegler 1999; 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/HT/HT/HT18\|HT18]] | šarra | queen/princess or royal establishment | CANDIDATE |
-| [[wiki/linear-a/inscriptions/HT/HT/HT28a\|HT28a]] | šarra | the queen or royal establishment; OLE+DI 1, figs 2, wine 3, VIR+KA-VIN 6 | CANDIDATE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT28a\|HT28a]] | šarra | the queen or royal establishment; OLE+DI 1, figs 2, wine 3 | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT28b\|HT28b]] | šarra | queen/princess or royal establishment |  |
 | [[wiki/linear-a/inscriptions/HT/HT/HT30\|HT30]] | šarra | queen/princess | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT32\|HT32]] | šarra | queen/princess | CANDIDATE |

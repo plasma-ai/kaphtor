@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_119
-title: "CHIC_119 — Tablet #119"
-desc: "Cretan Hieroglyphic inscription CHIC_119 (Tablette (Hi)), Malia, Palais, MM III."
+title: "CHIC_119—Tablet #119"
+desc: "Cretan Hieroglyphic inscription CHIC_119 (Tablette (Hi)), Malia (Palace), MM III."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "ma"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_119"
-site: "Malia, Palais"
+site: "Malia (Palace)"
 period: "MM III"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_119 — Tablet #119
+# CHIC_119—Tablet #119
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/_index|..]]
 
@@ -30,7 +30,7 @@ updated: 2026-12-07T03:27:58Z
 | Object type | Tablette (Hi) |
 | Category / layer | archives |
 | Material | clay |
-| Site | Malia, Palais |
+| Site | Malia (Palace) |
 | Site code | MA/P |
 | Date | MM III |
 | Museum | HM 1378 |
@@ -56,14 +56,16 @@ updated: 2026-12-07T03:27:58Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | r.: 050-057-056 073-049-013 49 \| l.i.: 042-056-035 |
-| Words | TI\*-DA\*-DU, KU-TA\*-RA\* 49, A-DU-SU\*, \*28b-I\*-DU-TI\*-NA\* |
-| Notes | Twin rectangular tablet of CHIC_120 (reversing ku-ta\*-ra\* and ti\*-da\*-du). CH_009=i (SPECULATIVE) resolves verso 068-009-056-050-070 as \*28b-i\*-du-ti\*-na\*, bringing Malia Palace tablet #119 to 14/14 = 100% readability (alongside twin #120 13/13 = 100%). |
+| Words | TI\*-DA\*-DU, KU-TA\*-RA 49, A-DU-\[035\], \*28b-I\*-DU-TI\*-NA\* |
+| Gloss | ti\*-da\*-du ku-ta\*-ra 49 ('49 craftsmen / Kothar-guild personnel'; twin rectangular tablet of CHIC_120) \| lower edge: a-du-\[035\] \| verso: \*28b-i\*-du-ti\*-na\* |
+| Notes | Twin rectangular tablet of CHIC_120 (reversing ku-ta\*-ra and ti\*-da\*-du). CH 009 = i (SPECULATIVE) reads verso 068-009-056-050-070 as \*28b-i\*-du-ti\*-na\*; lower-edge docket 042-056-035 is bracketed as a-du-\[035\] after retiring low-count Malia CH 035 (exploratory Semitic \*ḥadaṯu 'new / new-moon issue' or \*ʿadašu 'lentil' under prior FMV 2022 035 = su). |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/KU_TA_RA\|KU-TA\*-RA\*]] | `073-049-013` | Tier 1 (SPECULATIVE) | craftsman title or Kothar variant |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_DU_035\|A-DU-&#91;035&#93;]] | `042-056-035` | Tier 0 (UNASSIGNED) | unassigned lower-edge docket on Malia Palace tablet CHIC_119 |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/KU_TA_RA\|KU-TA\*-RA]] | `073-049-013` | Tier 1 (SPECULATIVE) | craftsman title or Kothar variant |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/TI_DA_DU\|TI\*-DA\*-DU]] | `050-057-056` | Tier 1 (SPECULATIVE) | administrative entry paired with ku-ta\*-ra\* on Malia tablets |
 
 ## Source

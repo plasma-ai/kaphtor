@@ -1,14 +1,14 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/I_RU_SU
 title: "I*-RU-SU (011-077-034)"
-desc: "Cretan Hieroglyphic word I*-RU-SU [011-077-034], Tier 1 SPECULATIVE: cultivated crop, tenant-farmer allotment, or iris/lily plant (paired on verso with botanical logogram *174 1)."
+desc: "Cretan Hieroglyphic word I*-RU-SU [011-077-034], Tier 1 SPECULATIVE: cultivated plot or tenant-farmer allotment (paired on verso with botanical logogram *174 1)."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
 form: "I*-RU-SU"
 tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.3
-reading: "erēšu / irrīšu (or Pre-Greek ἶρις 'iris, sword-lily')"
+reading: "erēšu / irrīšu"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-07T17:00:05Z
@@ -30,8 +30,8 @@ updated: 2026-12-07T17:00:05Z
 | Headword | I\*-RU-SU |
 | CH sequence | `011-077-034` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_011\|CH_011]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_077\|CH_077]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_034\|CH_034]]) |
 | Sign-value basis | 011=i SPECULATIVE; 077=ru PROBABLE; 034=su CANDIDATE |
-| Proposed reading | erēšu / irrīšu (or Pre-Greek ἶρις 'iris, sword-lily') |
-| Meaning | cultivated crop, tenant-farmer allotment, or iris/lily plant (paired on verso with botanical logogram \*174 1) |
+| Proposed reading | erēšu / irrīšu |
+| Meaning | cultivated plot or tenant-farmer allotment (paired on verso with botanical logogram \*174 1) |
 | Root | ḥ-r-ṯ / ʾ-r-š |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
 | Semantic field | botanical / agricultural |
@@ -62,6 +62,6 @@ updated: 2026-12-07T17:00:05Z
 
 ## Notes
 
-Knossos clay medallion CHIC_045, face a (X 011-077-034, CHIC 1996, 97), paired on face b with \*174 1—the sole attestation of this three-pronged lily/saffron logogram (merged with CH 031 in FMV 2021). The short r-s skeleton admits both Semitic agricultural terms (Akk. erēšu/errēšu, Ug. ḥrṯ) and Pre-Greek ἶρις 'iris', alongside Anatolian, Hurrian, and Egyptian rivals. One attestation.
+Knossos clay medallion CHIC_045, face a (X 011-077-034, HM 1280, CHIC 1996, 97), paired on face b with the sole attestation of botanical logogram \*174 (counted 1). Matches Akkadian erēšu B 'to seed, cultivate' and errēšu (irrīšu) 'tenant farmer' (CAD E 285, 304–305; compare Ugaritic ḥrṯ, DULAT 367). Rival: Pre-Greek ἶρις 'purple iris, sword-lily' (Beekes 2014, 48; EDG 598). One attestation.
 
 <!-- END kaphtor:record -->

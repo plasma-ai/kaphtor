@@ -15,22 +15,22 @@
     "compound": "a logogram or sign joined to others by a hyphen"
   },
   "stats": {
-    "listed": 90,
+    "listed": 89,
     "by_status": {
-      "component_read": 32,
+      "component_read": 31,
       "unread": 55,
       "value_on_file": 3
     },
     "by_kind": {
       "compound": 19,
-      "ligature": 20,
+      "ligature": 19,
       "logogram": 1,
       "sign": 30,
       "syllabogram": 19,
       "vessel": 1
     },
-    "occurrences": 132,
-    "hapax": 63,
+    "occurrences": 131,
+    "hapax": 62,
     "cross_site": 9
   },
   "excluded": {
@@ -38,7 +38,6 @@
     "double mina": "a metrological notation, spelled out in the corpus",
     "|||||||||||||": "tally strokes",
     "𐁁": "a Linear B glyph in the corpus record",
-    "SI+SE-NI": "listed in unread_words.json (HT 99b)",
     "*811": "double-bracketed dry-clay graffito on PH 28b .3 (GORILA I 315), omitted by Younger as non-script"
   },
   "entries": [
@@ -181,32 +180,6 @@
       ],
       "cross_site": false,
       "note": "Alone on the nodule KN Wa 51. The tablets hold no whole token: KH 9 .2 MI[ is broken after MI (GORILA III 35), ZA 20 .2 ]MI[ has traces of three signs after it (GORILA III 193), and HT 113ter sets MI over 4 on a fragment whose surface is lost beside the sign. Unresolvable bare at n = 1 across three solved Linear A ligatures (OLE+MI anointing oil, MI+*301 minā ration, MI+JA+RU purple dye), plus Ug. mr (I) \"myrrh\" (DULAT 561) and Linear B mi \"mint\". No reading."
-    },
-    {
-      "sign": "*401+RA",
-      "kind": "ligature",
-      "status": "component_read",
-      "components": [
-        "*401",
-        "RA"
-      ],
-      "read_components": [
-        "*401",
-        "RA"
-      ],
-      "frequency": 1,
-      "attestations": [
-        "KH31"
-      ],
-      "sites": [
-        "Khania"
-      ],
-      "cross_site": false,
-      "at_break": [
-        "KH91",
-        "MI2"
-      ],
-      "note": "GORILA A 652, 401VAS+60 (GORILA V 311): whole on KH 31 .2; on KH 91 .4 and MI 2 .3 the reading is dotted and the token stands at a break."
     },
     {
       "sign": "L",
@@ -390,7 +363,7 @@
         "Khania"
       ],
       "cross_site": false,
-      "note": "Khania produce/agricultural bureau commodity on KH Wa 1003 and KH Wa 1004, where seal CMS V Supp. 1A no. 153 ('bull') stamps only *82 (2×) and *316+KI DA+RO (legume, 2×). Direct comparison of the photographs shows that ticked AB 82 on ZA 4a (E-*82 50) diverges sharply from the unbranched, double-lined sinuous forms on KH Wa 1003–1004, breaking the cross-site bridge. Phonetic value remains unresolved (SI₂ vs. Linear B swa). No reading."
+      "note": "Khania produce/agricultural bureau commodity on KH Wa 1003 and KH Wa 1004, where seal CMS V Supp. 1A no. 153 ('bull') stamps only *82 (2×), and on KH Wa 1002 A-KI-DA-RO. Direct comparison of the photographs shows that ticked AB 82 on ZA 4a (E-*82 50) diverges sharply from the unbranched, double-lined sinuous forms on KH Wa 1003–1004, breaking the cross-site bridge. Phonetic value remains unresolved (SI₂ vs. Linear B swa). No reading."
     },
     {
       "sign": "JE",
@@ -1218,7 +1191,7 @@
         "Haghia Triada"
       ],
       "cross_site": false,
-      "note": "HT 15 .1 DU-*123-A 684 (undotted; SigLA HT 15_5-7 classes all three signs as Syllabogram). Bulk grain-scale quantity 684 beside GRA/GRA+L4+L4 argues against a compositional 'aromatics' compound; hold for cross-word *123 syllabic-value audit alongside TA-I-*123 and A-ME-*123."
+      "note": "HT 15 .1 DU-*123-A 684 (undotted; SigLA HT 15_5-7 classes all three signs as Syllabogram). Bulk grain-scale quantity 684 beside GRA/GRA+L3+L3 argues against a compositional 'aromatics' compound; hold for cross-word *123 syllabic-value audit alongside TA-I-*123 and A-ME-*123."
     },
     {
       "sign": "GRA+QIf",

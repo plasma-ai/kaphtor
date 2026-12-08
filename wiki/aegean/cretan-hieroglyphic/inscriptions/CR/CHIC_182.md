@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_182
-title: "CHIC_182 — Round stamp seal #182"
+title: "CHIC_182—Round stamp seal #182"
 desc: "Cretan Hieroglyphic inscription CHIC_182 (Cachet rond (S)), Crete (provenance uncertain), date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "cr"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Crete (provenance uncertain)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T17:00:05Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_182 — Round stamp seal #182
+# CHIC_182—Round stamp seal #182
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/_index|..]]
 
@@ -52,7 +52,7 @@ updated: 2026-12-07T17:00:05Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/DU_TE_TE_I\|DU-TE\*-TE\*-I\*]] | `056-025-029-011` | Tier 0 (UNASSIGNED) | Unassigned metallic round signet legend (CHIC_182); circular reading order indeterminate |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/DU_025_TE_I\|DU-&#91;025&#93;-TE\*-I\*]] | `056-025-029-011` | Tier 0 (UNASSIGNED) | Unassigned metallic round signet legend (CHIC_182); circular reading order indeterminate |
 
 ## Source
 

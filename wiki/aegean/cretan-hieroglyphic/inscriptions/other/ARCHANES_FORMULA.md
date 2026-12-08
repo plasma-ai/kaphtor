@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/other/ARCHANES_FORMULA
-title: "ARCHANES_FORMULA — Archanes Formula Seals"
-desc: "Cretan Hieroglyphic inscription ARCHANES_FORMULA (seals (6)), Archanes/Phourni (4), Knossos (1), Moni Odigitria (1), EM III – MM IA (c. 2100–1900 BCE)."
+title: "ARCHANES_FORMULA—Archanes Formula Seals"
+desc: "Cretan Hieroglyphic inscription ARCHANES_FORMULA (8 Prepalatial/Protopalatial seals + 1 Knossos clay sealing (9 CHIC carriers; + post-CHIC KN S (4/4) 01, CMS II,1 392)), Archanes/Phourni (4 CHIC + CMS II,1 392), Crete provenance unrecorded (3), Knossos (1 sealing + Bougada Metochi seal), Moni Odigitria (1), EM III–MM IIA (c. 2100–1800 BCE)."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "other"]
 kind: "cretan_hieroglyphic_inscription"
 id: "ARCHANES_FORMULA"
-site: "Archanes/Phourni (4), Knossos (1), Moni Odigitria (1)"
-period: "EM III – MM IA (c. 2100–1900 BCE)"
+site: "Archanes/Phourni (4 CHIC + CMS II,1 392), Crete provenance unrecorded (3), Knossos (1 sealing + Bougada Metochi seal), Moni Odigitria (1)"
+period: "EM III–MM IIA (c. 2100–1800 BCE)"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# ARCHANES_FORMULA — Archanes Formula Seals
+# ARCHANES_FORMULA—Archanes Formula Seals
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/_index|..]]
 
@@ -27,11 +27,11 @@ updated: 2026-12-07T03:27:58Z
 | ID | ARCHANES_FORMULA |
 | CHIC number(s) | #179; #202; #203; #205; #251; #252; #292; #313; #315 |
 | Common name | Archanes Formula Seals |
-| Object type | seals (6) |
+| Object type | 8 Prepalatial/Protopalatial seals + 1 Knossos clay sealing (9 CHIC carriers; + post-CHIC KN S (4/4) 01, CMS II,1 392) |
 | Category / layer | other |
-| Material | bone, soft stone |
-| Site | Archanes/Phourni (4), Knossos (1), Moni Odigitria (1) |
-| Date | EM III – MM IA (c. 2100–1900 BCE) |
+| Material | bone, ivory, soft stone, glass paste/steatite, clay sealing |
+| Site | Archanes/Phourni (4 CHIC + CMS II,1 392), Crete provenance unrecorded (3), Knossos (1 sealing + Bougada Metochi seal), Moni Odigitria (1) |
+| Date | EM III–MM IIA (c. 2100–1800 BCE) |
 | Transcription confidence | HIGH |
 | Review status | SOURCE_BACKED |
 
@@ -52,6 +52,7 @@ updated: 2026-12-07T03:27:58Z
 |---|---|
 | Tier | Tier 3 (PROBABLE) |
 | Words | A-SA-SA-RA-NE |
+| Gloss | In righteousness / Asherah-formula (cultic-seal dedication) |
 | Notes | Foundational Cretan Hieroglyphic -&gt; Linear A bilingual anchor spanning EM III/MM IA Archanes bone seals to LM IB Linear A libation tables. |
 
 ## Lexicon entries attested
@@ -64,11 +65,11 @@ updated: 2026-12-07T03:27:58Z
 
 ## Significance
 
-Earliest known attestation of writing on Crete. Five signs (CH 019, 042, 052, 095 + motifs) appear on 6 MM I seals from three sites. Whether this represents Cretan Hieroglyphic itself or an earlier independent script is debated.
+Earliest recurring formulaic inscription on Crete, pairing 042-019 (a-sa) and 019-095-052 (sa-ra-ne) across nine CHIC carriers (#179, #202, #203, #205, #251, #252, #292, #313, #315) plus post-CHIC Bougada Metochi KN S (4/4) 01 and Phourni bone cylinder CMS II,1 392.
 
 ## Scholarly debate
 
-CHIC treats as earliest CH; others argue separate 'Archanes script' ancestral to both CH and LA. Four of five signs (019, 042, 052) occur in later CH inscriptions; only 095 is restricted to the formula.
+CHIC classifies the formula as early Cretan Hieroglyphic, whereas Olivier, Decorte, and Ferrara also discuss a transitional 'Archanes script' stage. All four constituent signs (019, 042, 052, 095) recur outside the two-word formula, though 095 is concentrated in Prepalatial/early Protopalatial seal legends.
 
 ## Source
 

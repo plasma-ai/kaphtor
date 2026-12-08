@@ -24,12 +24,12 @@
     "auto"
   ],
   "stats": {
-    "total": 395,
+    "total": 396,
     "by_type": {
       "gentilic": 12,
-      "personal_name": 267,
+      "personal_name": 266,
       "theonym": 32,
-      "title": 51,
+      "title": 53,
       "toponym": 29,
       "toponym_gentilic": 4
     },
@@ -39,7 +39,7 @@
       "egyptian": 11,
       "hurrian": 37,
       "indo_european": 1,
-      "semitic": 316,
+      "semitic": 317,
       "sumerian": 1,
       "unknown": {
         "total": 19,
@@ -54,16 +54,16 @@
       "Egyptian": 11,
       "Hurro-Urartian": 37,
       "Indo-European": 2,
-      "Semitic": 317,
+      "Semitic": 318,
       "Sumerian": 1,
       "unassigned": 27
     },
     "by_provenance": {
-      "manual": 395
+      "manual": 396
     },
-    "manual_count": 395,
+    "manual_count": 396,
     "auto_count": 0,
-    "total_entries": 395
+    "total_entries": 396
   },
   "entries": [
     {
@@ -2969,6 +2969,41 @@
       "bucket": "onomastic",
       "weak_cognates": [],
       "note": "KH 20 .1 A-SI-KI-RA · CYP+E ⅓, parallel to ]DU-RE-ZA (GORILA III 51). ha-Śikira 'the Hired': the article ha- + SI-KI-RA (HT 8a), √ś-k-r 'to hire'. Rival: haśkira 'he rewarded', and the Amorite DN ʾAškur (Gelb nos. 947, 950). One witness."
+    },
+    {
+      "token": "A-KI-DA-RO",
+      "normalized": "akidaro",
+      "type": "personal_name",
+      "type_confidence": "SPECULATIVE",
+      "affiliation": "semitic",
+      "language_family": "Semitic",
+      "affiliation_confidence": "SPECULATIVE",
+      "affiliation_evidence": "lexicon_reading",
+      "contact_ref": null,
+      "lexicon_ref": "A-KI-DA-RO",
+      "reading": "ha-Qidaru",
+      "meaning": "personal name, 'the Dark' (article ha- with KI-DA-RO)",
+      "frequency": 2,
+      "attestations": [
+        "KHWa1001",
+        "KHWa1002"
+      ],
+      "sites": [
+        "Khania"
+      ],
+      "cross_site": false,
+      "genre_supports": {
+        "Nodule": 2
+      },
+      "position_summary": {
+        "follows": {},
+        "heads_document": 2
+      },
+      "co_occurring_known": [],
+      "provenance": "manual",
+      "bucket": "onomastic",
+      "weak_cognates": [],
+      "note": "KH Wa 1001 and 1002, two Khania nodules with the same text: A-KI on face α and DA-RO on face γ, one word as GORILA prints it (III 104). ha-Qidaru 'the Dark': the article ha- + KI-DA-RO Qidaru (HT 117a), √ḳ-d-r 'be dark'. Rival: ʾa-qidrū 'the earthenware'. Two nodules, one text."
     },
     {
       "token": "A-SU-JA",
@@ -15697,7 +15732,7 @@
     {
       "token": "SI-RU",
       "normalized": "siru",
-      "type": "personal_name",
+      "type": "title",
       "type_confidence": "CANDIDATE",
       "affiliation": "semitic",
       "language_family": "Semitic",
@@ -15705,8 +15740,8 @@
       "affiliation_evidence": "lexicon_reading",
       "contact_ref": null,
       "lexicon_ref": "SI-RU",
-      "reading": "ṣillu",
-      "meaning": "shade, protection (personal-name element)",
+      "reading": "šīru",
+      "meaning": "singer (title, an entry in a KI-RO roster)",
       "frequency": 1,
       "attestations": [
         "HT55a"
@@ -15728,21 +15763,21 @@
       "provenance": "manual",
       "bucket": "onomastic",
       "weak_cognates": [],
-      "note": "Name on the HT 55a list after ]KỊ-RỌ ·, each entry with 1 (GORILA I 107). Cf. Amorite ṣill- 'shade, protection' (Huffmon, APNM 257): Ṣillī-Baʿli (APNM 58), Ṣill-Haddu, Ṣillān (Gelb, AS 21); Hebrew ṣēl 'shade' and the name Ṣillāh (Gen 4:19); Ugaritic ẓl /ẓillu/ 'shade' (Huehnergard 2012). HT 90 SI-RU-MA-RI-TA₂, one word, fits the same 'Shade of DN' type."
+      "note": "Šīru 'singer', an entry in the KI-RO roster of HT 55a beside MA-RE 1 'lord', each with 1 (GORILA I 107), and the first word of HT 90 SI-RU-MA-RI-TA₂ 'singer of the Lady'. Rival: the name element ṣillu 'shade, protection', as in Amorite Ṣillī-Baʿli (Huffmon 1965, 58) and Ṣill-Haddu (Gelb 1980, no. 6482)."
     },
     {
       "token": "SI-RU-MA-RI-TA₂",
       "normalized": "sirumarita2",
-      "type": "personal_name",
-      "type_confidence": "CANDIDATE",
+      "type": "title",
+      "type_confidence": "SPECULATIVE",
       "affiliation": "semitic",
       "language_family": "Semitic",
       "affiliation_confidence": "SPECULATIVE",
       "affiliation_evidence": "lexicon_reading",
       "contact_ref": null,
       "lexicon_ref": "SI-RU-MA-RI-TA₂",
-      "reading": "Ṣill-marʾita",
-      "meaning": "Shade of the Lady",
+      "reading": "šīru marʾitā",
+      "meaning": "singer of the Lady (title, a ration recipient)",
       "frequency": 1,
       "attestations": [
         "HT90"
@@ -15795,7 +15830,7 @@
       "provenance": "manual",
       "bucket": "onomastic",
       "weak_cognates": [],
-      "note": "Second recipient on HT 90 (GORILA I 143, no word dividers on the tablet). Primary lexicon reading is the two-word cultic construct šīru marʾ(i)tā 'song of the Lady' (SPECULATIVE, √š-y-r + √m-r-ʾ). Retained here for the onomastic rival Ṣill-marʾita 'Shade of the Lady' (SI-RU ṣillu + MA-RI-TA₂ marʾ(i)tā), which lacks an attested Bronze Age compound parallel."
+      "note": "Second recipient on HT 90, with one unit each of GRA, NI, OLE+MI and *304 (GORILA I 143). Šīru marʾitā 'singer of the Lady' joins the SI-RU of HT 55a to MA-RI-TA₂ 'the Lady'; KTU 4.168:3–4 has wool issued l šr ʿṯtrt 'to the singer of ʿAṯtart'. Rival: the name Ṣill-marʾitā 'Shade of the Lady'."
     },
     {
       "token": "SI-TE",

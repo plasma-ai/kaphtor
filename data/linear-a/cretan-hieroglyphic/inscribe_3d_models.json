@@ -2,7 +2,7 @@
   "title": "ERC INSCRIBE Cretan Hieroglyphic 3D model manifest",
   "source": "https://www.inscribercproject.com/Cretan_Hieroglyphic.php",
   "generated_at": "2026-07-03T17:51:59+00:00",
-  "generated_by": "Tom di Mino — build_inscribe_3d_manifest.py",
+  "generated_by": "di Mino",
   "license": "Scientific, non-profit use only; all rights reserved; reproduction/publication/commercial use prohibited without written permission; acknowledge the ERC INSCRIBE Project (U. Bologna); contact Prof Silvia Ferrara (s.ferrara@unibo.it).",
   "viewer_note": "Models render via the Nexus/3DHOP web viewer on each inscribe_page; the .nxz URL is the raw mesh stream consumed by that viewer.",
   "model_count": 29,
@@ -114,10 +114,7 @@
       "cms_ref": null,
       "nexus_model": "https://www.inscribercproject.com/models/P_18382.nxz",
       "chic_record_matches": [
-        "CHIC_316",
-        "CHIC_323",
-        "CHIC_325",
-        "CHIC_329"
+        "CHIC_316"
       ]
     },
     {
@@ -128,10 +125,7 @@
       "cms_ref": null,
       "nexus_model": "https://www.inscribercproject.com/models/P_11149.nxz",
       "chic_record_matches": [
-        "CHIC_317",
-        "CHIC_324",
-        "CHIC_326",
-        "CHIC_330"
+        "CHIC_324"
       ]
     },
     {
@@ -149,10 +143,12 @@
       "inscribe_page": "https://www.inscribercproject.com/Seal_ARKH_S_%282_14%29_01_%28CMS_II%2C1_391%29.php",
       "object_type": "seal",
       "site_code": "ARKH",
-      "identification": "S (2 14) 01",
+      "identification": "S (2/14) 01",
       "cms_ref": "CMS II,1 391",
       "nexus_model": "https://www.inscribercproject.com/models/S-K_2260.nxz",
-      "chic_record_matches": []
+      "chic_record_matches": [
+        "CHIC_315"
+      ]
     },
     {
       "inscribe_page": "https://www.inscribercproject.com/Seal_ARKH_S_%282_2%29_01_%28CMS_II%2C1_394%29.php",
@@ -172,7 +168,9 @@
       "identification": "S (3/3) 02",
       "cms_ref": "CMS II,1 393",
       "nexus_model": "https://www.inscribercproject.com/models/S-K_2266.nxz",
-      "chic_record_matches": []
+      "chic_record_matches": [
+        "CHIC_252"
+      ]
     },
     {
       "inscribe_page": "https://www.inscribercproject.com/Seal_CMS_II%2C1_064.php",
@@ -200,10 +198,7 @@
       "cms_ref": "CMS III 103",
       "nexus_model": "https://www.inscribercproject.com/models/S-G_3454.nxz",
       "chic_record_matches": [
-        "CHIC_180",
-        "CHIC_194",
-        "CHIC_201",
-        "CHIC_279"
+        "CHIC_180"
       ]
     },
     {
@@ -214,8 +209,6 @@
       "cms_ref": "CMS II,2 315",
       "nexus_model": "https://www.inscribercproject.com/models/S-K_1269.nxz",
       "chic_record_matches": [
-        "CHIC_260",
-        "CHIC_287",
         "CHIC_291"
       ]
     },
@@ -238,10 +231,7 @@
       "cms_ref": null,
       "nexus_model": "https://www.inscribercproject.com/models/S-K_2390.nxz",
       "chic_record_matches": [
-        "CHIC_187",
-        "CHIC_188",
-        "CHIC_197",
-        "CHIC_199"
+        "CHIC_197"
       ]
     },
     {
@@ -274,8 +264,6 @@
       "cms_ref": "CMS II,2 078",
       "nexus_model": "https://www.inscribercproject.com/models/S-K_1304.nxz",
       "chic_record_matches": [
-        "CHIC_228",
-        "CHIC_231",
         "CHIC_236"
       ]
     },
@@ -287,14 +275,13 @@
       "cms_ref": null,
       "nexus_model": "https://www.inscribercproject.com/models/S-K_2184.nxz",
       "chic_record_matches": [
-        "CHIC_286",
         "CHIC_288"
       ]
     },
     {
       "inscribe_page": "https://www.inscribercproject.com/Seal_MONI_OD._S_%282_6%29_01.php",
       "object_type": "seal",
-      "site_code": "MONI/OD.",
+      "site_code": "MONI OD.",
       "identification": "S (2/6) 01",
       "cms_ref": null,
       "nexus_model": "https://www.inscribercproject.com/models/S-K_2850.nxz",
@@ -320,7 +307,9 @@
       "identification": "S (4/4) 01",
       "cms_ref": null,
       "nexus_model": "https://www.inscribercproject.com/models/VRY_S_4-4_01.nxz",
-      "chic_record_matches": []
+      "chic_record_matches": [
+        "Vrysinas_prism"
+      ]
     },
     {
       "inscribe_page": "https://www.inscribercproject.com/Stone_receptacle_MA_V_Ya_01.php",

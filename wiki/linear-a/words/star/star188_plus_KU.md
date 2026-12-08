@@ -1,8 +1,8 @@
 ---
 name: wiki/linear-a/words/star/star188_plus_KU
 title: "*188+KU"
-desc: "buṭnu + KU: KU-qualified terebinth or pistachio product (*188 with KU). Lexicon, SPECULATIVE (tier 1)."
-tags: ["linear-a", "word", "tier-1", "commodity", "ligature", "logogram"]
+desc: "quṭāru: terebinth incense (*188 with KU). Lexicon, SPECULATIVE (tier 1)."
+tags: ["linear-a", "word", "tier-1", "aromatic", "commodity", "ligature", "logogram"]
 kind: "word"
 form: "*188+KU"
 datasets: ["lexicon"]
@@ -10,9 +10,9 @@ attestations: ["HT16", "HT20"]
 tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.35
-reading: "buṭnu + KU"
+reading: "quṭāru"
 created: 2026-11-12T00:26:03Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # *188+KU
@@ -31,27 +31,39 @@ updated: 2026-12-07T02:51:06Z
 
 | Field | Value |
 |---|---|
-| Reading | buṭnu + KU |
-| Meaning | KU-qualified terebinth or pistachio product (\*188 with KU) |
-| Root | b-ṭ-n |
-| Proto-Semitic | \*buṭm(-at)- (#3201) |
+| Reading | quṭāru |
+| Meaning | terebinth incense (\*188 with KU) |
+| Root | q-ṭ-r |
+| Proto-Semitic | \*ḳuṭr- (#2544) |
 | Language layer | Semitic |
-| Tags | commodity, ligature, logogram |
+| Tags | aromatic, commodity, ligature, logogram |
 | Semantic field | commodity |
 
 ### Note
 
-\*188 ligatured with AB 81 (KU) on HT 16 .2 (⅜, A 604) and HT 20 .4 (½, A 684), both written by Haghia Triada Scribe 10 in the Villa Magazine and forming a single ligature. Pairs \*188 (buṭnu 'terebinth, pistachio') with the cross-commodity qualifier KU (compare GRA+KU, TELA+KU, CAPm+KU, and Linear B CYP+KU / TELA+KU). Two tablets.
+On HT 16 .3 and HT 20 .5, KU stands at the upper right of \*188, counted ⅜ and ½ (GORILA I 33, 37) and each time directly after the cloth sign WA. Both tablets belong to scribe 10 HT (GORILA V 84).
+
+\*188 is buṭnu 'terebinth' (see \*188), and KU writes qu, as in KU-PA quppa, here the onset of quṭāru 'incense'. On the Knossos Ga tablets the terebinth, ki-ta-no, stands under AROM, the aromatics sign (KN Ga 1530, Ga 1532; DMic I, s.v. ki-ta-no). Of the goods in Late Bronze Age Canaanite jars, "terebinth resin was probably the most common, presumably to be burned as incense in rituals" (Gilboa, Waiman-Barak and Jones 2015, 95).
+
+Salgarella lists 188 'KU', A 604, among the composite signs of \*188, at HT 16.3 and HT 20.5 (2020, 303); SigLA labels the second A 684.
+
+Rival: for Uchitel the cloth sign is a loom, and its "combination … with the sign for load (\*188+KU)" attests "the shipment of textiles" (2016b, 9, 11). Second rival: KU for kumina 'cumin', as KU abbreviates kuminon on MY Ge 603 (Steele 2024, 45; see KU-MI-NA).
+
+Weak point: the reading rests on a single onset sign, written by one hand on two tablets in Uchitel's loom group, and ki-ta-no at Knossos carries no KU.
+
+Two tablets.
 
 ### Cognates
 
 | Language | Comparison |
 |---|---|
-| Akkadian | buṭnu 'terebinth, pistachio' (CAD B 358) |
+| Akkadian | qutāru 'fumigant' (CAD Q 321) |
+| Egyptian | ḳuṭōrt, kuṭārōt 'incense', a Semitic loan in group writing, qu₄-da-ru₂-ta (GlOS 1, 359) |
+| Hebrew | qəṭōret 'incense, smoke of sacrifice' (HALOT 1095–1096) |
 
 ### Source
 
-di Mino; GORILA I; SigLA; CAD B
+di Mino; GORILA I; GORILA V; Salgarella 2020; Uchitel 2016b; Steele 2024; SigLA; DMic I; Gilboa, Waiman-Barak and Jones 2015; CAD Q; GlOS 1; HALOT
 
 ## Attestations
 
@@ -64,7 +76,7 @@ di Mino; GORILA I; SigLA; CAD B
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT16\|HT16]] | buṭnu + KU | KU-qualified terebinth/pistachio product | SPECULATIVE |
-| [[wiki/linear-a/inscriptions/HT/HT/HT20\|HT20]] |  | terebinth product (\*188) with KU, ½ | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT16\|HT16]] | quṭāru | terebinth incense | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT20\|HT20]] | quṭāru | terebinth incense, ½ | SPECULATIVE |
 
 <!-- END kaphtor:record -->

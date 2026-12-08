@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/MIRABELO/CHIC_198
-title: "CHIC_198 — Elliptical stamp seal #198"
-desc: "Cretan Hieroglyphic inscription CHIC_198 (Cachet elliptique (S)), Mirabello (region), date unspecified."
+title: "CHIC_198—Elliptical stamp seal #198"
+desc: "Cretan Hieroglyphic inscription CHIC_198 (Cachet elliptique (S)), Mirabello, date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "mirabelo"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_198"
-site: "Mirabello (region)"
+site: "Mirabello"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-05T20:16:48Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_198 — Elliptical stamp seal #198
+# CHIC_198—Elliptical stamp seal #198
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MIRABELO/_index|..]]
 
@@ -30,10 +30,10 @@ updated: 2026-12-05T20:16:48Z
 | Object type | Cachet elliptique (S) |
 | Category / layer | sceaux |
 | Material | Calcédoine |
-| Site | Mirabello (region) |
+| Site | Mirabello |
 | Site code | MIRABELO |
-| Museum | HM 1938.940 |
-| CMS reference | CMS VI, • (CS 132) |
+| Museum | AM 1938.920 |
+| CMS reference | CMS VI, • |
 | Edition / page ref | CMS VI, •. |
 | Transcription confidence | MEDIUM |
 | Review status | SOURCE_BACKED |

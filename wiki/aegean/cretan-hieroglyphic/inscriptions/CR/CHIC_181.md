@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_181
-title: "CHIC_181 — Round stamp seal #181"
+title: "CHIC_181—Round stamp seal #181"
 desc: "Cretan Hieroglyphic inscription CHIC_181 (Cachet rond (S)), Crete (provenance uncertain), date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "cr"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Crete (provenance uncertain)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T17:00:05Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_181 — Round stamp seal #181
+# CHIC_181—Round stamp seal #181
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/_index|..]]
 

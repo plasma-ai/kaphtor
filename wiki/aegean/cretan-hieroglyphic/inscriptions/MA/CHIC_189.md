@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_189
-title: "CHIC_189 — Round stamp seal #189"
-desc: "Cretan Hieroglyphic inscription CHIC_189 (Cachet rond (S)), Malia, Quartier Mu, MM II."
+title: "CHIC_189—Round stamp seal #189"
+desc: "Cretan Hieroglyphic inscription CHIC_189 (Cachet rond (S)), Malia (Quartier Mu), MM II."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "ma"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_189"
-site: "Malia, Quartier Mu"
+site: "Malia (Quartier Mu)"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T17:00:05Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_189 — Round stamp seal #189
+# CHIC_189—Round stamp seal #189
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/_index|..]]
 
@@ -30,7 +30,7 @@ updated: 2026-12-07T17:00:05Z
 | Object type | Cachet rond (S) |
 | Category / layer | sceaux |
 | Material | Stéatite noire |
-| Site | Malia, Quartier Mu |
+| Site | Malia (Quartier Mu) |
 | Site code | MA/M |
 | Date | MM II |
 | Museum | HM 2526 |

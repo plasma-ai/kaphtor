@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/CMS/CMS_III_236
-title: "CMS_III_236 — CMS III 236"
-desc: "Cretan Hieroglyphic inscription CMS_III_236 (4RPr of cornelian, said to be from Malia), CMS seals, date unspecified."
+title: "CMS_III_236—CMS III 236"
+desc: "Cretan Hieroglyphic inscription CMS_III_236 (4RPr of cornelian, said to be from Malia), Malia (reported), date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "cms"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CMS_III_236"
-site: "CMS seals"
+site: "Malia (reported)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-05T20:16:48Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CMS_III_236 — CMS III 236
+# CMS_III_236—CMS III 236
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/CMS/_index|..]]
 
@@ -28,6 +28,7 @@ updated: 2026-12-05T20:16:48Z
 | Common name | CMS III 236 |
 | Object type | 4RPr of cornelian, said to be from Malia |
 | Category / layer | post_chic |
+| Site | Malia (reported) |
 | Site code | CMS |
 | Transcription confidence | medium |
 | Review status | SOURCE_BACKED |

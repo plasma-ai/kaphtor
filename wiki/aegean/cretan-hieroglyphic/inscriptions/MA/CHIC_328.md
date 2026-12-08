@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_328
-title: "CHIC_328 — Table a offrandes #328"
-desc: "Cretan Hieroglyphic inscription CHIC_328 (Table a offrandes (Ya)), Malia V., date unspecified."
+title: "CHIC_328—Table a offrandes #328"
+desc: "Cretan Hieroglyphic inscription CHIC_328 (« Table à offrandes » (Ya)), Malia (Town), date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "ma"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_328"
-site: "Malia V."
+site: "Malia (Town)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T17:00:05Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_328 — Table a offrandes #328
+# CHIC_328—Table a offrandes #328
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/_index|..]]
 
@@ -27,10 +27,10 @@ updated: 2026-12-07T17:00:05Z
 | ID | CHIC_328 |
 | CHIC number(s) | #328 |
 | Common name | Table a offrandes #328 |
-| Object type | Table a offrandes (Ya) |
+| Object type | « Table à offrandes » (Ya) |
 | Category / layer | autres |
 | Material | Calcaire bleu |
-| Site | Malia V. |
+| Site | Malia (Town) |
 | Site code | MA/V |
 | Museum | HM E 415 |
 | Edition / page ref | 321 |
@@ -53,14 +53,15 @@ updated: 2026-12-07T17:00:05Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | closing clause: 034-056-077-049 \| 038-029 |
-| Words | \[062\]-SU-\[002\]-DU-NA\*-TE\*-SA-\[051\]-NA\*-E\*, SU-DU-RU-TA\*, JA-TE\* |
-| Notes | Longest single continuous Cretan Hieroglyphic monumental inscription; honest ceiling demonstration separating the plausible closing ritual clause from the 4 unvalued signs blocking the opening 10 signs. |
+| Words | \[062\]-SU-\[002\]-DU-NA\*-\[025\]-SA-\[051\]-NA\*-E\*, SU-DU-RU-TA\*, JA-TE\* |
+| Gloss | Monumental Malia blue-limestone offering table (16 continuous signs; opening/middle blocked by unvalued 062, 002, 051, 094) closing with exploratory votive stela/cippus (su-du-ru-ta\*, Ug. ztr &lt; Hitt. šittar(i-)/s/zuttaru) \| ja-te\* (cf. Linear A PH Zb 4 I-JA-TE) |
+| Notes | Longest single continuous Cretan Hieroglyphic monumental inscription, separating the readable closing ritual clause from the four unvalued signs blocking the opening ten signs. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/SU_DU_RU_TA_TI\|SU-DU-RU-TA\*/TI\*]] | `034-056-077-049` | Tier 1 (SPECULATIVE) | votive stela, cippus, or stone altar (Malia Stone Altar CHIC_328) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/SU_DU_RU_TA\|SU-DU-RU-TA\*]] | `034-056-077-049` | Tier 1 (SPECULATIVE) | votive stela, cippus, or stone altar (Malia Stone Altar CHIC_328) |
 
 ## External viewers and seal records
 

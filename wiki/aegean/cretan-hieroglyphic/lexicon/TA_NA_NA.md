@@ -33,7 +33,7 @@ updated: 2026-12-07T02:51:06Z
 | Proposed reading | tannan- |
 | Meaning | Tannan, 'Dragon' (personal name, a seal owner) |
 | Root | t-n-n |
-| Proto-Semitic | \*tVnnVn- '(mythical) snake, dragon' |
+| Proto-Semitic | \*tVnnVn- (ID 238) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
 | Semantic field | personal_name |
 | Language layer / family | Semitic / Semitic |
@@ -54,6 +54,10 @@ updated: 2026-12-07T02:51:06Z
 | Hurrian | 0 headword matches |
 | Egyptian | 0 headword matches |
 
+## Linear A parallels
+
+[[wiki/linear-a/inscriptions/HT/HT/HT7a|HT7a]] ([[wiki/linear-a/words/T/TA_NA_TI|TA-NA-TI]]), [[wiki/linear-a/inscriptions/HT/HT/HT10b|HT10b]] ([[wiki/linear-a/words/T/TA_NA_TI|TA-NA-TI]]), [[wiki/linear-a/inscriptions/HT/HT/HT49a|HT49a]] ([[wiki/linear-a/words/T/TA_NA_TI|TA-NA-TI]]), [[wiki/linear-a/inscriptions/HT/HT/HT98a|HT98a]] ([[wiki/linear-a/words/T/TA_NA_TI|TA-NA-TI]]).
+
 ## Attestations
 
 | Inscription | Site | Object | Material | Face | Sequence |
@@ -62,6 +66,6 @@ updated: 2026-12-07T02:51:06Z
 
 ## Notes
 
-The whole legend of a seal impressed on the Knossos nodule CHIC_167; the same seal stamps the crescents CHIC_013 and CHIC_015, which carry 011-056 i\*-du. The vowels follow Linear A TA-NA-TI, against tu-un-na-nu at Ugarit.
+Sole legend of a seal impressed on Knossos nodule CHIC_167 (HM 206, 1611), whose die also stamps crescents CHIC_013 and CHIC_015 (incised 011-056 i\*-du). Its a-vocalism matches Linear A TA-NA-TI against syllabic Ugaritic tu-un-na-nu.
 
 <!-- END kaphtor:record -->

@@ -41,9 +41,9 @@ updated: 2026-12-07T03:43:13Z
 
 | Language | Citation |
 |---|---|
-| Ugaritic | mtn (II) 'gift' (DULAT p. 592); PN mtnn (DULAT pp. 592–593) |
-| Hebrew | mattān 'gift, giving' & PN Mattān (HALOT pp. 654–655) |
-| Punic / Aramaic | mtn 'gift' (KAI 277:5 'as a gift in the temple', DNWSI p. 709) |
+| Ugaritic | mtn (II) 'gift' (DULAT 592); PN mtnn (DULAT 592–593) |
+| Hebrew | mattān 'gift, giving' & PN Mattān (HALOT 654–655) |
+| Punic / Aramaic | mtn 'gift' (KAI 277:5 'as a gift in the temple', DNWSI 709) |
 | Linear A | MA-TI-ZA-I-TE, SA-MA-TI |
 
 ## Symmetric multi-family rivals

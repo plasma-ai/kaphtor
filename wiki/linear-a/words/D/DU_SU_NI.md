@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "Dišon"
 attestations: ["HT108"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # DU-SU-NI
@@ -65,7 +65,7 @@ di Mino
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT108\|HT108]] | Dišon | personal name, 'antelope'; rival a Hurrian name in -nni | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT108\|HT108]] | Dišon | personal name, 'antelope' | SPECULATIVE |
 
 ## Onomasticon
 

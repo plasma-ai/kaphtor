@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_018
-title: "CHIC_018 — Crescent-shaped nodule #018"
+title: "CHIC_018—Crescent-shaped nodule #018"
 desc: "Cretan Hieroglyphic inscription CHIC_018 (Nodule (Ha)), Knossos, [MM II]."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "kn"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T17:00:05Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_018 — Crescent-shaped nodule #018
+# CHIC_018—Crescent-shaped nodule #018
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/_index|..]]
 
@@ -58,13 +58,14 @@ updated: 2026-12-07T17:00:05Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: sigillum_H (#158 X 044-005 & #140 044-005) \| beta: X 009-056-061 \| gamma: X 020-047 X 044-005 |
 | Words | I\*-DU-T\*, PI\*-KA, \[044\]-ZA |
+| Gloss | Knossos bureaucratic self-echo crescent: stamped on alpha by two 044-005 seals (#158, #140), with 044-005 incised again on gamma beside pi\*-ka (020-047) and i\*-du-t\* (009-056-061) on beta (= Knossos sealing #156) |
 | Notes | Keystone proof that elite hard-stone seal formula 044-005 (2.4x enriched on clay sealings, p=0.0267) functioned simultaneously as stamped office credential and incised administrative category. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/I_DU_T\|I\*-DU-T\*]] | `009-056-061` | Tier 1 (SPECULATIVE) | personal name Yidu with -t suffix (matching Linear A HT 104 I-DU-TI), or 'wages, hire, share' (Akk. idū/idātu) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/I_DU_T\|I\*-DU-T\*]] | `009-056-061` | Tier 1 (SPECULATIVE) | Yidu-t (personal name, matching Linear A HT 104 I-DU-TI) |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/044_ZA\|&#91;044&#93;-ZA]] | `044-005` | Tier 0 (UNASSIGNED) | palatial hard-stone seal and clay-sealing formula |
 
 ## Apparatus

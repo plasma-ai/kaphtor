@@ -59,7 +59,7 @@ A-KA-NU-ZA-TI.
 
 | Inscription | Site | Object | Material | Face | Sequence |
 |---|---|---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MIRABELO/CHIC_273\|CHIC_273]] | Mirabello (region) |  |  | gamma | `X 070-005-050 &gt;&lt;` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MIRABELO/CHIC_273\|CHIC_273]] | Mirabello |  |  | gamma | `X 070-005-050 &gt;&lt;` |
 
 ## Notes
 

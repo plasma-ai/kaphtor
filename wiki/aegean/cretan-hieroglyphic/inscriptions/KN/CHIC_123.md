@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_123
-title: "CHIC_123 — Nodule #123"
+title: "CHIC_123—Nodule #123"
 desc: "Cretan Hieroglyphic inscription CHIC_123 (Nodule (I)), Knossos, [MM II]."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "kn"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-05T20:16:48Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_123 — Nodule #123
+# CHIC_123—Nodule #123
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/_index|..]]
 
@@ -34,8 +34,8 @@ updated: 2026-12-05T20:16:48Z
 | Site code | KN |
 | Date | \[MM II\] |
 | Museum | HM 172 |
-| CMS reference | CMS II, 8, 89 |
-| Edition / page ref | CMS II, 8, 90. |
+| CMS reference | CMS II, 8, 90 |
+| Edition / page ref | SM I, P. 64 a.1-2. |
 | Transcription confidence | MEDIUM |
 | Review status | SOURCE_BACKED |
 

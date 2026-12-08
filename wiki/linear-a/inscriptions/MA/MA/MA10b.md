@@ -11,7 +11,7 @@ period: "MMIIIB"
 translation: "complete"
 words: ["*404+A", "*405+Ω", "*412", "*412+E", "TI+*412VAS"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # MA10b
@@ -60,19 +60,19 @@ Unicode (Linear A block):
 
 **SPECULATIVE**, complete.
 
-> DU-PI-TE-WA: Ω-hydria (\*405+Ω) 1; ¼-capacity ewers (\*412+E) 3\[…\]; \[…\]4; A-cups (\*404+A) 2; TI-ewers (TI+\*412VAS) 2.
+> DU-PI-TE-WA: bucket with Ω (\*405+Ω) 1; quarter-size ewers (\*412+E) 3; ewer (412VAS) \[…\]; \[…\]4; cups with A (\*404+A) 2; ewers of figs (TI+\*412VAS) 2 \[…\].
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
 | [[wiki/linear-a/words/D/DU_PI_TE_WA\|DU-PI-TE-WA]] |  | personal name (unread) |  | unread |
-| [[wiki/linear-a/words/star/star405_plus\|\*405+Ω]] |  | two-handled tapering bucket/hydria (\*405VAS, LB \*212VAS u-do-ro profile) with inscribed Ω (A 655, vessel logogram) | SPECULATIVE | SPECULATIVE (lexicon) |
-| [[wiki/linear-a/words/star/star412_plus_E\|\*412+E]] |  | one-handled ewer (\*412VAS, LB \*205VAS a-te-we profile) of E (¼, A 704) capacity size (A 658) | CANDIDATE | CANDIDATE (lexicon) |
-| [[wiki/linear-a/words/star/star404_plus_A\|\*404+A]] |  | one-handled tapering cup/beaker (\*404VAS) with inscribed A (A 654, vessel logogram) | SPECULATIVE | SPECULATIVE (lexicon) |
-| [[wiki/linear-a/words/T/TI_plus_star412VAS\|TI+\*412VAS]] |  | TI-qualified one-handled ewer (AB 37 TI juxtaposed with \*412VAS, A 524) | SPECULATIVE | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/star/star405_plus\|\*405+Ω]] |  | two-handled tapering bucket (\*405VAS with Ω) | SPECULATIVE | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/star/star412_plus_E\|\*412+E]] |  | one-handled ewer of quarter size (\*412VAS with E) | SPECULATIVE | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/star/star404_plus_A\|\*404+A]] |  | one-handled straight-sided cup (\*404VAS with A) | SPECULATIVE | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/T/TI_plus_star412VAS\|TI+\*412VAS]] | tiʾin | one-handled ewer of figs (TI with \*412VAS) | SPECULATIVE | SPECULATIVE (lexicon) |
 
 ### Notes
 
-Face b of the MM IIIB four-sided clay bar MA 10 from Malia (paired with MA 10a and MA 10c; GORILA V 52–53). The opening personal name DU-PI-TE-WA—broken at the left edge with DU and PI dotted—is a sole attestation and remains unread. Damage interrupts the middle register between the incomplete numeral 3\[ after \*412+E and \]4 on the following line, leaving it uncertain whether \]4 continues that count or belongs to a lost vessel entry.
+Face b of the MM IIIB four-sided clay bar MA 10 from Malia (paired with MA 10a and MA 10c; GORILA V 52–53). The opening personal name DU-PI-TE-WA—broken at the left edge with DU and PI dotted—is a sole attestation and remains unread. After \*412+E 3 on line .1 GORILA reads a dotted 412VAS, broken, with a vessel handle at the right (GORILA V 52, 314); line .2 opens with \]4, its entry lost.
 
 ### Source
 

@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_319
-title: "CHIC_319 — Pithos lid #319"
-desc: "Cretan Hieroglyphic inscription CHIC_319 (Couvercle de pithos (Yb)), Malia, Quartier Mu, MM II ?."
+title: "CHIC_319—Pithos lid #319"
+desc: "Cretan Hieroglyphic inscription CHIC_319 (Couvercle de pithos (Yb)), Malia (Quartier Mu), MM II ?."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "ma"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_319"
-site: "Malia, Quartier Mu"
+site: "Malia (Quartier Mu)"
 period: "MM II ?"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-05T20:16:48Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_319 — Pithos lid #319
+# CHIC_319—Pithos lid #319
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/_index|..]]
 
@@ -29,7 +29,8 @@ updated: 2026-12-05T20:16:48Z
 | Common name | Pithos lid #319 |
 | Object type | Couvercle de pithos (Yb) |
 | Category / layer | autres |
-| Site | Malia, Quartier Mu |
+| Material | Argile |
+| Site | Malia (Quartier Mu) |
 | Site code | MA/M |
 | Date | MM II ? |
 | Museum | MASM 65 M/H 200 |

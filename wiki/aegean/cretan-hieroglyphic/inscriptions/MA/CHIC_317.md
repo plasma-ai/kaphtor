@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_317
-title: "CHIC_317 — Pithos #317"
-desc: "Cretan Hieroglyphic inscription CHIC_317 (Pithos (Yb)), Malia, Quartier Mu, MM II."
+title: "CHIC_317—Pithos #317"
+desc: "Cretan Hieroglyphic inscription CHIC_317 (Pithos (Yb)), Malia (Quartier Mu), MM II."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "ma"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_317"
-site: "Malia, Quartier Mu"
+site: "Malia (Quartier Mu)"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-05T20:16:48Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_317 — Pithos #317
+# CHIC_317—Pithos #317
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/_index|..]]
 
@@ -29,7 +29,8 @@ updated: 2026-12-05T20:16:48Z
 | Common name | Pithos #317 |
 | Object type | Pithos (Yb) |
 | Category / layer | autres |
-| Site | Malia, Quartier Mu |
+| Material | Argile |
+| Site | Malia (Quartier Mu) |
 | Site code | MA/M |
 | Date | MM II |
 | Museum | MASM M 67/260 |
@@ -46,12 +47,6 @@ updated: 2026-12-05T20:16:48Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (leg (curved stroke in Douros)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]] (twin peaks / mountain), [[wiki/aegean/cretan-hieroglyphic/signs/CH_028|CH_028]] (three-pronged plant / branch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_093|CH_093]] (tall narrow arch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_065|CH_065]] (vertical rod with top and bottom dots).
-
-## External viewers and seal records
-
-| Resource | Label | URL |
-|---|---|---|
-| ERC INSCRIBE 3D viewer | Yb 02 | https://www.inscribercproject.com/Clay_vessel_MA_N_Yb_02.php |
 
 ## Apparatus
 

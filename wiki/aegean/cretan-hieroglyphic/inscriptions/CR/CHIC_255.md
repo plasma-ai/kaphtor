@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_255
-title: "CHIC_255 — Three-sided prism #255"
-desc: "Cretan Hieroglyphic inscription CHIC_255 (Prisme à 3 faces (S)), Crete (provenance unknown), MM II."
+title: "CHIC_255—Three-sided prism #255"
+desc: "Cretan Hieroglyphic inscription CHIC_255 (Prisme à 3 faces (S)), Crete (exact provenance unrecorded), MM II."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "cr"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_255"
-site: "Crete (provenance unknown)"
+site: "Crete (exact provenance unrecorded)"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-05T20:16:48Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_255 — Three-sided prism #255
+# CHIC_255—Three-sided prism #255
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/_index|..]]
 
@@ -30,11 +30,11 @@ updated: 2026-12-05T20:16:48Z
 | Object type | Prisme à 3 faces (S) |
 | Category / layer | sceaux |
 | Material | Cornaline blanche |
-| Site | Crete (provenance unknown) |
+| Site | Crete (exact provenance unrecorded) |
 | Site code | CR |
 | Date | MM II |
 | Museum | AM AE.1777 |
-| CMS reference | CMS VI, • (CS 166) |
+| CMS reference | CMS VI, • |
 | Edition / page ref | CMS VI, •. |
 | Transcription confidence | HIGH |
 | Review status | SOURCE_BACKED |

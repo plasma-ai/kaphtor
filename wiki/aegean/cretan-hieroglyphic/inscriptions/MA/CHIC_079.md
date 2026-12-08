@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_079
-title: "CHIC_079 — Medallion #079"
-desc: "Cretan Hieroglyphic inscription CHIC_079 (Medaillon (He)), Malia, MM II."
+title: "CHIC_079—Medallion #079"
+desc: "Cretan Hieroglyphic inscription CHIC_079 (Médaillon (He)), Malia (Quartier Mu), MM II."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "ma"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_079"
-site: "Malia"
+site: "Malia (Quartier Mu)"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_079 — Medallion #079
+# CHIC_079—Medallion #079
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/_index|..]]
 
@@ -27,11 +27,11 @@ updated: 2026-12-07T02:51:06Z
 | ID | CHIC_079 |
 | CHIC number(s) | #079 |
 | Common name | Medallion #079 |
-| Object type | Medaillon (He) |
+| Object type | Médaillon (He) |
 | Category / layer | archives |
 | Material | clay |
-| Site | Malia |
-| Site code | MA |
+| Site | Malia (Quartier Mu) |
+| Site code | MA/M |
 | Date | MM II |
 | Museum | HM 1661 |
 | Edition / page ref | Mu I, 15. |

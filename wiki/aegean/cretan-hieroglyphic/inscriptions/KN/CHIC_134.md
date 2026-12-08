@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_134
-title: "CHIC_134 — Pendant #134"
+title: "CHIC_134—Pendant #134"
 desc: "Cretan Hieroglyphic inscription CHIC_134 (Pendule (I)), Knossos, date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "kn"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Knossos"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_134 — Pendant #134
+# CHIC_134—Pendant #134
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/_index|..]]
 
@@ -34,7 +34,7 @@ updated: 2026-12-07T03:27:58Z
 | Site code | KN |
 | Museum | HM 159 |
 | CMS reference | CMS II, 8, 56 |
-| Edition / page ref | CMS II, 8, 56. |
+| Edition / page ref | SM I, P. 16. |
 | Transcription confidence | MEDIUM |
 | Review status | SOURCE_BACKED |
 
@@ -55,6 +55,7 @@ updated: 2026-12-07T03:27:58Z
 | Tier | Tier 2 (CANDIDATE) |
 | Focus sequence | 042-019 |
 | Words | A-SA |
+| Gloss | a-sa (abbreviated opening of Archanes formula a-sa-sa-ra-ne; also on Samothrace roundels CHIC_135–137 & Linear A SAM Wa 1) |
 | Notes | Representative entry for the 14× attested 042-019 (a-sa) seal/nodule/roundel group. |
 
 ## Lexicon entries attested

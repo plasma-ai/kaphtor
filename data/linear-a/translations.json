@@ -523,7 +523,7 @@
           "reading": "Šū-nūraya",
           "gloss": "personal name, 'He is light'; rival mənōrāya 'lampstand (man)'",
           "confidence": "SPECULATIVE",
-          "note": "First entry: *47-NU-RA-JA · I · GRA+BOSm. Ebla su-nu-ri₂ šū-nūrī 'He is my light' (Pagan 1998, row 4282); Ugaritic nu-ri-ia (DULAT 634)."
+          "note": "First entry: *47-NU-RA-JA · I · GRA+CAPm. Ebla su-nu-ri₂ šū-nūrī 'He is my light' (Pagan 1998, row 4282); Ugaritic nu-ri-ia (DULAT 634)."
         },
         {
           "linear_a": "I",
@@ -533,10 +533,11 @@
           "note": "Between the recipient and the commodity, as on HT 93a and HT 43."
         },
         {
-          "linear_a": "GRA+BOSm",
-          "reading": "grain and cattle",
-          "gloss": "grain + ox (logogram ligature), the heading commodity",
-          "confidence": "PROBABLE"
+          "linear_a": "GRA+CAPm",
+          "reading": null,
+          "gloss": "grain and he-goat (GRA with CAPm), the heading commodity",
+          "confidence": "SPECULATIVE",
+          "note": "Salgarella reads the animal as AB 22m, CAPm, A 576 (2020, 114, 118); the group is transcribed GRA+BOSm, the ox."
         },
         {
           "linear_a": "RI-TA-MA",
@@ -606,10 +607,10 @@
           "note": "Broken after the fraction."
         }
       ],
-      "translation": "Šū-nūraya · ration · grain and cattle: Ritmā the steppe-dweller 2; ⟦Naura⟧; nẖnm-oil 1; Šakūtu ½; Barān 1; Asīya ⅔; the bowl 1; first quality: pigs 2 ⅙[…]",
+      "translation": "Šū-nūraya · ration · grain and he-goat: Ritmā the steppe-dweller 2; ⟦Naura⟧; nẖnm-oil 1; Šakūtu ½; Barān 1; Asīya ⅔; the bowl 1; first quality: pigs 2 ⅙[…]",
       "confidence": "SPECULATIVE",
       "status": "incomplete",
-      "notes": "A list of persons with grain and cattle under *47-NU-RA-JA Šū-nūraya, on a palimpsest; HT 115b repeats the frame with TI-NU-JA · NU-WI. *301-U-RA is erased on .2; the copie tabulaire joins RỊ-TẠ-MẠ-NU-WI, and GORILA's note on .2 allows the divider; the tablet breaks after SU 2 ⅙ (GORILA I, 188–91).",
+      "notes": "A list of persons with grain and he-goat under *47-NU-RA-JA Šū-nūraya, on a palimpsest; HT 115b repeats the frame with TI-NU-JA · NU-WI. *301-U-RA is erased on .2; the copie tabulaire joins RỊ-TẠ-MẠ-NU-WI, and GORILA's note on .2 allows the divider; the tablet breaks after SU 2 ⅙ (GORILA I, 188–91).",
       "source": {
         "di Mino": [
           "*47-NU-RA-JA",
@@ -622,7 +623,11 @@
           "A-SE-JA",
           "KA-PO-RU",
           "RI-SU-MA",
-          "SU"
+          "SU",
+          "GRA+CAPm"
+        ],
+        "Salgarella 2020": [
+          "GRA+CAPm"
         ]
       }
     },
@@ -1601,7 +1606,7 @@
           "reading": "damʿu",
           "gloss": "the sanctuary's share of the produce",
           "confidence": "SPECULATIVE",
-          "note": "Hebrew demaʿ, a due on produce beside melēʾâ (Exod 22:28), in Mishnaic Hebrew the priest's share, a name of the terûmâ; HT 133 writes TE GRA+DA. Rival: damu 'blood', a ritual category."
+          "note": "Hebrew demaʿ stands beside melēʾâ as a due on produce (Exod 22:28), where HALOT 227 gives 'juice'; in Mishnaic Hebrew it is the priest's share, a name of the terûmâ (Jastrow 314). On HT 133 TE GRA+DA follows A-DU. Rival: damu 'blood', a ritual category."
         },
         {
           "linear_a": "MI-NU-TE",
@@ -1635,7 +1640,7 @@
           "confidence": "CANDIDATE"
         }
       ],
-      "translation": "Settlement(s): grain. Blood (ritual category) 10, count/reckoning 10, barley 20, emmer 10, nobles/council 10, parched grain 7.",
+      "translation": "Settlement(s): grain. The sanctuary's share 10, count/reckoning 10, barley 20, emmer 10, nobles/council 10, parched grain 7.",
       "confidence": "CANDIDATE",
       "notes": "Context: Grain allocation—administrative tablet with GRA ideogram and commodity distributions. DA-ME is read damʿu, the sanctuary's share of the produce (Hebrew demaʿ, Exod 22:28), a recurring quantified due; rivals damu 'blood', dimtu 'district', Aramaic dmy 'value'. KU-NI-SU is kunīšu 'emmer', an Akkadian loan (Nuzi ku-ni-šu, CAD K 537). With QE-RA₂-U /qelwu/ 'parched grain' it is one of two grain products in the set.",
       "source": {
@@ -1955,7 +1960,7 @@
           "reading": "damʿu",
           "gloss": "the sanctuary's share of the produce",
           "confidence": "SPECULATIVE",
-          "note": "Hebrew demaʿ, a due on produce beside melēʾâ (Exod 22:28), in Mishnaic Hebrew the priest's share, a name of the terûmâ; HT 133 writes TE GRA+DA. Rival: damu 'blood', a ritual category."
+          "note": "Hebrew demaʿ stands beside melēʾâ as a due on produce (Exod 22:28), where HALOT 227 gives 'juice'; in Mishnaic Hebrew it is the priest's share, a name of the terûmâ (Jastrow 314). On HT 133 TE GRA+DA follows A-DU. Rival: damu 'blood', a ritual category."
         },
         {
           "linear_a": "MI-NU-TE",
@@ -1971,9 +1976,9 @@
           "note": "√q-l-w with RA₂=/la/: stands in the slot of QE-RA₂-U qelwu 'parched grain' in the HT95a/b set. Rival: Ugaritic qrwn 'offering' (DULAT 703; disputed as a PN)."
         }
       ],
-      "translation": "Section 1—Agaru: emmer, GRA+K+L: 20; barley: 20; nobles/council: 20; parched grain: 10. Section 2—Rations: blood (ritual category), GRA+B: 20; count/reckoning: 20.",
+      "translation": "Section 1—Agaru: emmer, three-twentieths of the grain measure (GRA+K+L2): 20; barley: 20; nobles/council: 20; parched grain: 10. Section 2—Rations: the sanctuary's share, a fifth of the grain measure (GRA+B): 20; count/reckoning: 20.",
       "confidence": "CANDIDATE",
-      "notes": "Context: Two-section Haghia Triada allocation ledger, Casa Room 7. The preserved integer entries sum to 110; the GRA+K+L and GRA+B ligatures carry metrological riders and are not securely distinct grain species. DA-ME is read damʿu, the sanctuary's share of the produce (Hebrew demaʿ, Exod 22:28), a recurring quantified due; rivals damu 'blood', dimtu 'district' and Imperial Aramaic dmy nksyʾ 'the value of the property' (TAD B2.6 R.14), a later comparison. QA-RA₂-WA is read qalwa 'parched grain' (√q-l-w): it closes the HT95a/b set where QE-RA₂-U qelwu stands; rivals Ugaritic qrwn 'offering' and Linear B qa-ra₂-wo, a personal name. KU-NI-SU is kunīšu 'emmer', an Akkadian loan (Nuzi ku-ni-šu, CAD K 537), with the grain sign on its line. HT86b is an erased draft of the opening lines, not an independent witness.",
+      "notes": "Context: Two-section Haghia Triada allocation ledger, Casa Room 7. The preserved integer entries sum to 110; GRA+K+L2 and GRA+B carry fractions of the grain measure, three-twentieths and a fifth (Corazza et al. 2021, 8–9), not grain species. DA-ME is read damʿu, the sanctuary's share of the produce (Hebrew demaʿ, Exod 22:28), a recurring quantified due; rivals damu 'blood', dimtu 'district' and Imperial Aramaic dmy nksyʾ 'the value of the property' (TAD B2.6 R.14), a later comparison. QA-RA₂-WA is read qalwa 'parched grain' (√q-l-w): it closes the HT95a/b set where QE-RA₂-U qelwu stands; rivals Ugaritic qrwn 'offering' and Linear B qa-ra₂-wo, a personal name. KU-NI-SU is kunīšu 'emmer', an Akkadian loan (Nuzi ku-ni-šu, CAD K 537), with the grain sign on its line. HT86b is an erased draft of the opening lines, not an independent witness.",
       "source": {
         "Gordon 1966": [
           "A-KA-RU"
@@ -1985,7 +1990,13 @@
           "DI-DE-RU",
           "DA-ME",
           "MI-NU-TE",
-          "QA-RA₂-WA"
+          "QA-RA₂-WA",
+          "GRA+K+L2",
+          "GRA+B"
+        ],
+        "Corazza et al. 2021": [
+          "GRA+K+L2",
+          "GRA+B"
         ]
       }
     },
@@ -2013,9 +2024,9 @@
           "note": "Rival: šarru 'king'."
         }
       ],
-      "translation": "[Erased draft of HT86a lines 1–3:] Agaru: emmer, GRA+K+L: 20; barley: 20; DI-DE[…].",
+      "translation": "[Erased draft of HT86a lines 1–3:] Agaru: emmer, three-twentieths of the grain measure (GRA+K+L2): 20; barley: 20; DI-DE[…].",
       "confidence": "CANDIDATE",
-      "notes": "Side b is an erased first text: GORILA I 135 sets every line in erasure brackets, 'texte actuel sur premier palimpseste'. It repeats HT86a lines 1–3 (A-KA-RU · KU-NI-SU GRA+K+L 20, SA-RU 20, DI-DE-RU 20) and is not an independent witness. DI-DE is the start of side a's DI-DE-RU; the erased text ends there.",
+      "notes": "Side b is an erased first text: GORILA I 135 sets every line in erasure brackets, 'texte actuel sur premier palimpseste'. It repeats HT86a lines 1–3 (A-KA-RU · KU-NI-SU GRA+K+L2 20, SA-RU 20, DI-DE-RU 20) and is not an independent witness. DI-DE is the start of side a's DI-DE-RU; the erased text ends there.",
       "source": {
         "Gordon 1966": [
           "A-KA-RU"
@@ -2222,11 +2233,11 @@
         },
         {
           "linear_a": "TE+RO",
-          "reading": "[logogram]",
-          "reading_type": "IDEOGRAM",
-          "gloss": "contribution of capital: TE 'contribution' and RO 'principal' written as one sign",
+          "reading": "terûmā rōš",
+          "gloss": "principal contribution (TE with RO)",
           "confidence": "SPECULATIVE",
-          "note": "GORILA A 505, 04+02: 'TE and RO with the two horizontal strokes running together' (GORILA I 171, note to .1; V 145, 151). Akk. kasap tappūti is 'partnership capital' (CAD T 192), and qaqqadu 'head' the 'original amount, principal' (CAD Q 109), as RO is rōš 'head'. One witness."
+          "note": "GORILA A 505, 04+02: 'TE and RO with the two horizontal strokes running together' (GORILA I 171, note to .1); a synthetic juxtaposition, TE first (Salgarella 2020, 87–88). Akk. kasap tappūti is 'partnership capital' (CAD T 192), and qaqqadu 'head' the 'original amount, principal' (CAD Q 109), as RO is rōš 'head'. One witness.",
+          "reading_type": "LOGOGRAM"
         },
         {
           "linear_a": "DA-KU-SE-NE-TI",
@@ -2256,7 +2267,7 @@
           "confidence": "CONFIRMED"
         }
       ],
-      "translation": "Partners, contribution of capital: Takušenni-ti 45½; Yidu-ti 20½; Parʿōš-ti 29. Total: 95.",
+      "translation": "Partners, principal contribution: Takušenni-ti 45½; Yidu-ti 20½; Parʿōš-ti 29. Total: 95.",
       "confidence": "CANDIDATE",
       "status": "complete",
       "notes": "A partnership account: three partners' shares and their total. The arithmetic is exact: 45½ + 20½ + 29 = 95. TI follows each name, and each name stands without it elsewhere (DA-KU-SE-NE on HT 103, PA-RO-SU on HT 20, i-du at Ebla); GORILA I 171 allows TI to be an ideogram, and what it counts is not named.",
@@ -2597,7 +2608,7 @@
           "reading": "damʿu",
           "gloss": "the sanctuary's share of the produce",
           "confidence": "SPECULATIVE",
-          "note": "Hebrew demaʿ, a due on produce beside melēʾâ (Exod 22:28), in Mishnaic Hebrew the priest's share, a name of the terûmâ; HT 133 writes TE GRA+DA. Rival: damu 'blood', a ritual category."
+          "note": "Hebrew demaʿ stands beside melēʾâ as a due on produce (Exod 22:28), where HALOT 227 gives 'juice'; in Mishnaic Hebrew it is the priest's share, a name of the terûmâ (Jastrow 314). On HT 133 TE GRA+DA follows A-DU. Rival: damu 'blood', a ritual category."
         },
         {
           "linear_a": "MI-NU-TE",
@@ -2624,7 +2635,7 @@
           "confidence": "CANDIDATE"
         }
       ],
-      "translation": "Rations: barley 10, [break], blood (ritual category) 10, count/reckoning 10, emmer 10, nobles/council 10, parched grain 10.",
+      "translation": "Rations: barley 10, [break], the sanctuary's share 10, count/reckoning 10, emmer 10, nobles/council 10, parched grain 10.",
       "notes": "Context: Ration ledger headed A-DU adû 'work assignment, ration'—same six category words as recto (HT95a) with adjusted quantities, all standardized to 10 units except possible lost entry at break\n\nVerso of HT95a. Same six allocation categories as recto but with different quantities—recto has SA-RU 20 and QE-RA₂-U 7; verso standardizes all to 10. The recto header DA-DU-MA-TA · GRA names the institution and commodity (grain); the verso header A-DU adû names the rations account (CAD A/1 135; Draffkorn 1959, 152–54). Together the two sides set one list under two headings, a district (recto) and the rations (verso). The fragment markers between SA-RU and DA-ME indicate at least one lost entry. All six categories match exactly between recto and verso—the same allocation vocabulary in a different fiscal context.",
       "source": {
         "di Mino": [
@@ -3031,19 +3042,19 @@
           "reading": "damʿu",
           "gloss": "the sanctuary's share of the produce",
           "confidence": "SPECULATIVE",
-          "note": "Hebrew demaʿ, a due on produce beside melēʾâ (Exod 22:28), in Mishnaic Hebrew the priest's share, a name of the terûmâ; HT 133 writes TE GRA+DA. Rival: damu 'blood', a ritual category."
+          "note": "Hebrew demaʿ stands beside melēʾâ as a due on produce (Exod 22:28), where HALOT 227 gives 'juice'; in Mishnaic Hebrew it is the priest's share, a name of the terûmâ (Jastrow 314). On HT 133 TE GRA+DA follows A-DU. Rival: damu 'blood', a ritual category."
         },
         {
-          "linear_a": "GRA+K+L",
-          "reading": "[ideogram]",
-          "gloss": "grain subtype K+L",
-          "reading_type": "IDEOGRAM"
+          "linear_a": "GRA+K+L2",
+          "reading": null,
+          "gloss": "three-twentieths of the grain measure (GRA with K and L2), 74",
+          "confidence": "CANDIDATE"
         },
         {
           "linear_a": "GRA+PA",
-          "reading": "[ideogram]",
+          "reading": "parīsu",
           "gloss": "parīsu, the half-gur grain measure",
-          "reading_type": "IDEOGRAM"
+          "confidence": "CANDIDATE"
         },
         {
           "linear_a": "DA-U-*49",
@@ -3054,9 +3065,8 @@
         },
         {
           "linear_a": "I GRA+PA",
-          "reading": "[ideogram]",
+          "reading": "ḥipru parīsu",
           "gloss": "ration: parīsu, the half-gur grain measure",
-          "reading_type": "IDEOGRAM",
           "note": "GORILA's complex sign A 517, '28' '120+03': I and GRA+PA written together, as on HT 43 .2 and HT 93a .3–4, 5 (GORILA V xxiv, 148). I is the lexicon's I 'ration'."
         },
         {
@@ -3068,9 +3078,9 @@
         },
         {
           "linear_a": "GRA+B",
-          "reading": "[ideogram]",
-          "gloss": "grain subtype B",
-          "reading_type": "IDEOGRAM"
+          "reading": null,
+          "gloss": "a fifth of the grain measure (GRA with B), 60",
+          "confidence": "CANDIDATE"
         },
         {
           "linear_a": "PA-I-TO",
@@ -3079,18 +3089,24 @@
           "confidence": "CONFIRMED"
         }
       ],
-      "translation": "The town. Blood (ritual category): grain category K+L 74 and grain category PA 62½. Dawmi: ration, grain category PA 20. Kretan—the Cretan or Crete: grain category B 60 and grain category PA 48. Phaistos: 3⅕.",
+      "translation": "The town. The sanctuary's share: three-twentieths of the grain measure (GRA+K+L2) 74 and grain by the parīsu (GRA+PA) 62½. Dawmi: ration, grain by the parīsu 20. Kretan—the Cretan or Crete: a fifth of the grain measure (GRA+B) 60 and grain by the parīsu 48. Phaistos: 3⅕.",
       "confidence": "CANDIDATE",
       "notes": "Administrative grain account arranged under parallel entity or category headings. DA-ME is read damʿu, the sanctuary's share of the produce (Hebrew demaʿ, Exod 22:28), a due heading grain allocations; rivals damu 'blood', dimtu 'district' and the later Aramaic dəmē 'value of', which its quantified use on HT95a/b and HT120 weighs against. DA-QE-RA has Akkadian and Ugaritic /dikāru/ 'bowl' as a Bronze Age comparison, although the written vowels differ. DA-U-*49 is read Dawmi, with *49=/mi/ here; possible logographic use of *49 elsewhere does not exclude that syllabic value. GORILA groups cross-line KI-RE-TA-NA, independently confirmed by three complete attestations. PA-I-TO securely names Phaistos. The tablet does not itself express direction, shipment or taxation.",
       "source": {
         "di Mino": [
           "DA-QE-RA",
           "DA-ME",
-          "GRA+PA"
+          "GRA+PA",
+          "GRA+K+L2",
+          "GRA+B"
         ],
         "Gordon 1966": [
           "KI-RE-TA-NA",
           "PA-I-TO"
+        ],
+        "Corazza et al. 2021": [
+          "GRA+K+L2",
+          "GRA+B"
         ]
       }
     },
@@ -3103,60 +3119,62 @@
           "reading": "iqṭaʿ",
           "gloss": "divide! (section heading)",
           "confidence": "SPECULATIVE",
-          "note": "Heads a mixed commodity section here and on HT 131a. iqṭaʿ 'divide!', the imperative of √q-ṭ-ʿ 'cut, divide' (Q 7:160), with *118 = ṭa; *118 = ṭa is speculative. Rivals: ʾiqṭaʿ 'I divide'; a personal or institutional name."
+          "note": "Heads a mixed commodity section here and on HT 131a. iqṭaʿ 'divide!', the imperative of √q-ṭ-ʿ 'cut, divide' (Q 7:160), with *118 = ṭa, a proposed value. Rival: ʾiqṭaʿ 'I divide'. Second rival: a personal or institutional name."
         },
         {
           "linear_a": "GRA",
           "reading": "[ideogram]",
-          "reading_type": "IDEOGRAM",
           "gloss": "grain",
-          "note": "quantity lost at the tablet’s right edge"
+          "note": "quantity lost at the tablet’s right edge",
+          "reading_type": "IDEOGRAM"
         },
         {
           "linear_a": "OLE+KI",
-          "reading": "[ideogram]",
-          "reading_type": "IDEOGRAM",
-          "gloss": "olive oil subtype KI"
+          "reading": "kīnu",
+          "gloss": "genuine, standard-grade oil (kīnu)",
+          "confidence": "CANDIDATE"
         },
         {
           "linear_a": "OLE+U",
-          "reading": "[ideogram]",
-          "reading_type": "IDEOGRAM",
-          "gloss": "olive oil subtype U"
+          "reading": "ʿuṣār",
+          "gloss": "pressed oil (ʿuṣār)",
+          "confidence": "CANDIDATE"
         },
         {
           "linear_a": "OLE+RA",
-          "reading": "[ideogram]",
-          "reading_type": "IDEOGRAM",
-          "gloss": "olive oil subtype RA"
+          "reading": "raqḥ",
+          "gloss": "perfumed olive oil (OLE with RA)",
+          "confidence": "SPECULATIVE"
         },
         {
           "linear_a": "OLIV",
           "reading": "[ideogram]",
-          "reading_type": "IDEOGRAM",
-          "gloss": "olives"
+          "gloss": "olives",
+          "reading_type": "IDEOGRAM"
         },
         {
           "linear_a": "NI",
           "reading": "[ideogram]",
-          "reading_type": "IDEOGRAM",
-          "gloss": "figs"
+          "gloss": "figs",
+          "reading_type": "IDEOGRAM"
         },
         {
           "linear_a": "VIN",
           "reading": "[ideogram]",
-          "reading_type": "IDEOGRAM",
           "gloss": "wine",
-          "note": "quantity lost (break)"
+          "note": "quantity lost (break)",
+          "reading_type": "IDEOGRAM"
         }
       ],
-      "translation": "I-QA-*118 (heading): grain [quantity lost]; KI oil 3; U oil 5; RA oil 5; olives 1; figs 1; wine [quantity lost].",
+      "translation": "I-QA-*118 (heading): grain [quantity lost]; standard-grade oil (OLE+KI) 3; pressed oil (OLE+U) 5; perfumed olive oil (OLE+RA) 5; olives 1; figs 1; wine [quantity lost].",
       "confidence": "CANDIDATE",
-      "notes": "Context: mixed commodity inventory under a repeated administrative heading. I-QA-*118 also heads a commodity section on HT131a. If *118 = ṬA, Arabic iqṭaʿ ‘cut, divide’ provides a formal and semantically relevant comparison, but no direct Bronze Age administrative use of the form is established; a personal or institutional name remains possible. OLE+KI and OLE+U have candidate interpretations elsewhere in the lexicon, whereas OLE+RA is unique and remains unidentified. The photograph confirms right-edge damage after GRA and VIN.",
+      "notes": "A mixed commodity inventory under a heading, I-QA-*118, that also opens a commodity section on HT 131a. Three oils follow one another, OLE+KI kīnu, OLE+U ʿuṣār and OLE+RA raqḥ, the perfumed oil, which stands only on this tablet (GORILA I 85). The right edge is broken after GRA and VIN, and both quantities are lost.",
       "source": {
         "di Mino": [
           "I-QA-*118",
           "OLE+KI",
+          "OLE+U",
+          "OLE+RA",
           "NI"
         ]
       }
@@ -3168,26 +3186,26 @@
         {
           "linear_a": "A-KA-RU",
           "reading": "Agaru",
-          "gloss": "field or estate heading; possibly the deified Ugaritic 'Field'",
+          "gloss": "field, estate (heading)",
           "confidence": "PROBABLE"
         },
         {
           "linear_a": "OLE+U",
-          "reading": "[ideogram]",
-          "reading_type": "IDEOGRAM",
-          "gloss": "olive oil subtype U"
+          "reading": "ʿuṣār",
+          "gloss": "pressed oil (ʿuṣār)",
+          "confidence": "CANDIDATE"
         },
         {
           "linear_a": "OLE+A",
           "reading": "[ideogram]",
-          "reading_type": "IDEOGRAM",
-          "gloss": "olive oil subtype A"
+          "gloss": "olive oil subtype A",
+          "reading_type": "IDEOGRAM"
         },
         {
           "linear_a": "OLE+E",
-          "reading": "[ideogram]",
-          "reading_type": "IDEOGRAM",
-          "gloss": "olive oil subtype E"
+          "reading": "ḥemʾat",
+          "gloss": "ghee (OLE with E)",
+          "confidence": "SPECULATIVE"
         },
         {
           "linear_a": "KI-RE-TA-NA",
@@ -3196,13 +3214,17 @@
           "confidence": "CONFIRMED"
         }
       ],
-      "translation": "Agaru, field or estate account: U-oil 20[…], A-oil 17, E-oil 3[…]. […] Kretan, the Cretan: U-oil 54[…]. […] A-oil 47. Isolated tally: 1.",
+      "translation": "Agaru, field or estate account: pressed oil (OLE+U) 20[…], A-oil 17, ghee (OLE+E) 3[…]. […] Kretan, the Cretan: pressed oil (OLE+U) 54[…]. […] A-oil 47. Isolated tally: 1.",
       "confidence": "PROBABLE",
-      "notes": "GORILA I, p. 5 shows right-edge losses after 20, 3, and 54, and left-edge damage before KI-RE-TA-NA and OLE+A 47. The preserved oil numerals total at least 141. The isolated 1 follows a blank line and lacks a commodity sign; it is not an oil fraction or secure section subtotal. A-KA-RU probably denotes a farm or estate account: Ugaritic ugr and Akkadian ugāru support 'field,' while Akkadian ikkaru 'farmer; farm bailiff,' Hebrew ʾikkār, and Aramaic ʾakkārā supply an administrative rival. KI-RE-TA-NA remains plausibly 'Kretan/Cretan,' but its precise function and any export interpretation are unproved.",
+      "notes": "GORILA I, p. 5 shows right-edge losses after 20, 3, and 54, and left-edge damage before KI-RE-TA-NA and OLE+A 47. The preserved oil numerals total at least 141. The isolated 1 follows a blank line with no commodity sign. A-KA-RU heads a farm or estate account: Ugaritic ugr and Akkadian ugāru give 'field'. Rival: an administrative title, Akkadian ikkaru 'farmer; farm bailiff', Hebrew ʾikkār, Aramaic ʾakkārā. KI-RE-TA-NA is the gentilic 'Cretan'.",
       "source": {
         "Gordon 1966": [
           "A-KA-RU",
           "KI-RE-TA-NA"
+        ],
+        "di Mino": [
+          "OLE+U",
+          "OLE+E"
         ]
       }
     },
@@ -3326,9 +3348,10 @@
         },
         {
           "linear_a": "TI+A",
-          "reading": "[unknown]",
-          "reading_type": "OPAQUE",
-          "gloss": "unknown compound sign"
+          "reading": null,
+          "reading_type": "LOGOGRAM",
+          "gloss": "a counted class of people (TI with A): 12",
+          "confidence": "SPECULATIVE"
         },
         {
           "linear_a": "KI",
@@ -3381,9 +3404,9 @@
         },
         {
           "linear_a": "OLE+U",
-          "reading": "[ideogram]",
-          "reading_type": "IDEOGRAM",
-          "gloss": "olive oil subtype U"
+          "reading": "ʿuṣār",
+          "gloss": "pressed oil (ʿuṣār)",
+          "confidence": "CANDIDATE"
         },
         {
           "linear_a": "OLE+MI",
@@ -3394,14 +3417,14 @@
         },
         {
           "linear_a": "OLE+NE",
-          "reading": "[ideogram]",
-          "reading_type": "IDEOGRAM",
-          "gloss": "olive oil subtype NE"
+          "reading": "neseku",
+          "gloss": "oil designated for ritual libation",
+          "confidence": "CANDIDATE"
         }
       ],
-      "translation": "Personnel or accounting categories: VIR+KA 58, *304+PA [4 inferred], TI+A 12, KI 2, *305 5, VIR+*313a 16. Total: 97. For the queen/royal establishment: cyperus 5¼, figs 2⅓, wine 2½, oil (U) 2 + A706, anointing oil(?) 3, oil (NE) ¾.",
+      "translation": "Personnel or accounting categories: VIR+KA 58, *304+PA [4 inferred], a class of people (TI+A) 12, KI 2, *305 5, VIR+*313a 16. Total: 97. For the queen/royal establishment: cyperus 5¼, figs 2⅓, wine 2½, pressed oil (OLE+U) 2 + A706, anointing oil (OLE+MI) 3, libation oil (OLE+NE) ¾.",
       "confidence": "CANDIDATE",
-      "notes": "Context: personnel register followed by a separate commodity allocation. The quantity after *304+PA is lost; including every preserved category requires 4, since 58+4+12+2+5+16=97. Montecchi's alternative restores 6 and excludes KI 2 by expanding KI to KI-RO, but RO is not written. *305 is securely a personnel category, but its exact class is unknown. SA-RA₂ is a recipient or institutional heading; 'queen/princess' or 'royal establishment' remains CANDIDATE. OLE+MI is tentatively 'anointing oil': Hebrew šemen ham-mišḥā supplies the exact commodity expression, and Ugaritic mšḥ supports the root. CYP denotes cyperus. *304 is not read syllabically.",
+      "notes": "A personnel register followed by a separate commodity allocation. The quantity after *304+PA is lost; with every preserved category counted it is 4, since 58+4+12+2+5+16=97. Montecchi's alternative restores 6 and leaves KI 2 out by expanding KI to KI-RO, but RO is not written. *305 counts persons of a class not yet identified. SA-RA₂ heads the allocation as its recipient. OLE+MI is the anointing oil, Hebrew šemen ham-mišḥā, with Ugaritic mšḥ for the root. *304 is not read syllabically.",
       "source": {
         "di Mino": [
           "VIR+KA",
@@ -3705,10 +3728,10 @@
           "confidence": null
         },
         {
-          "linear_a": "GRA+L4+L4",
-          "reading": "grain",
-          "gloss": "grain with a doubled sign: 570",
-          "confidence": "PROBABLE"
+          "linear_a": "GRA+L3+L3",
+          "reading": null,
+          "gloss": "two thirtieths of the grain measure (GRA with L3 twice), 570",
+          "confidence": "SPECULATIVE"
         },
         {
           "linear_a": "*188",
@@ -3723,15 +3746,19 @@
           "confidence": "CONFIRMED"
         }
       ],
-      "translation": "And the gift (U-*34-SI), grain: GRA+DU-AROM-A 684; GRA+L4+L4 570. Terebinth (*188): owed (KI-RO) 400.",
+      "translation": "And the gift (U-*34-SI), grain: GRA+DU-AROM-A 684; two thirtieths of the grain measure (GRA+L3+L3) 570. Terebinth (*188): owed (KI-RO) 400.",
       "notes": "A grain account in two entries, 684 and 570, closed by *188 · KI-RO 400. U-*34-SI heads it as it heads both halves of HT 140 (Uchitel 2016b, 12–13).\n\nThe last line is read as terebinth owed, the sign counted as on HT 103 and owed as at Knossos. Rival: the 400 is grain owed, *188 standing as a sub-heading before the KI-RO (Uchitel 2016b, 12–13); Gaya Nuño reckons it as 684 less half of 570, which is 399, and takes the doubled sign of the second entry for halves (1951, 94–95).",
       "source": {
         "di Mino": [
           "U-*34-SI",
-          "*188"
+          "*188",
+          "GRA+L3+L3"
         ],
         "GORILA I": [
           "HT15"
+        ],
+        "Corazza et al. 2021": [
+          "GRA+L3+L3"
         ]
       },
       "confidence": "SPECULATIVE"
@@ -3969,10 +3996,10 @@
         },
         {
           "linear_a": "*188-DU",
-          "reading": "[commodity subtype]",
-          "gloss": "DU-qualified *188 product",
+          "reading": "budumtu",
+          "gloss": "pistachio nuts",
           "confidence": "CANDIDATE",
-          "note": "The subtype recurs on HTWa1021 and HTWc3020, but the function of DU is unresolved."
+          "note": "DU spells the dental of budumtu; *188-DU recurs on HT Wa 1021 and HT Wc 3020."
         },
         {
           "linear_a": "TU-PA-DI-DA",
@@ -4016,7 +4043,7 @@
           "note": "The function is confirmed corpus-internally; the proposed √k-l-ʾ etymology remains secondary. The amount is broken after 5."
         }
       ],
-      "translation": "Pistacia/terebinth oil or processed product(?): 11; lengths of cloth (*312): 1¾. Sixth(?) [section]. Pīsa(?): 4. Pistacia/terebinth product(?): 1. DU-qualified *188 product: 10. The best of beer: J+L2. Sweet cane(?): [quantity lost]. ]SI-DU: A701. He of the Spring: ⅜. Total: 20. Owed: 5[…].",
+      "translation": "Pistacia/terebinth oil or processed product(?): 11; lengths of cloth (*312): 1¾. Sixth(?) [section]. Pīsa(?): 4. Pistacia/terebinth product(?): 1. Pistachio nuts (*188-DU): 10. The best of beer: J+L2. Sweet cane(?): [quantity lost]. ]SI-DU: A701. He of the Spring: ⅜. Total: 20. Owed: 5[…].",
       "confidence": "CANDIDATE",
       "status": "incomplete",
       "notes": "GORILA I, 212–213. The tablet is broken through line 4 after KA-NA, and the missing area probably contained a numerical entry. The divider after TI-DA-TA is not the numeral 1. Under Corazza et al. 2021, J+L2 equals 11/20 and A701 is tentatively 1/24; those authors excluded HT123b itself from their sample because its readings and arithmetic are doubtful. Cash and Cash 2012 explore a three-group account with deductions but require disputed readings and restorations, so their arithmetic model is not adopted here. The closing KU-RO and KI-RO establish a total and an outstanding amount, but the damaged intermediate entries do not permit a complete reconstruction.",
@@ -4137,17 +4164,17 @@
         },
         {
           "linear_a": "GRA+PA 20",
-          "reading": "[compound logogram]",
+          "reading": "parīsu",
           "gloss": "grain, 20 parīsu (half-gur measures)",
           "confidence": "CANDIDATE",
           "note": "CAD P 186 parīsu B 'one-half of a gur'; Ugaritic prś (DULAT 671–672)."
         },
         {
           "linear_a": "GRA+F 7½",
-          "reading": "[compound logogram]",
-          "gloss": "F-type grain: 7½",
+          "reading": null,
+          "gloss": "an eighth of the grain measure (GRA with F): 7½",
           "confidence": "CANDIDATE",
-          "note": "The compound grain sign is secure. Its exact product is unknown; 'flour' is possible but unproved."
+          "note": "On .4 under GRA+PA 20 (GORILA I 215); F is ⅛ (Corazza et al. 2021, 3)."
         },
         {
           "linear_a": "*304 10",
@@ -4163,7 +4190,7 @@
           "confidence": "CONFIRMED"
         }
       ],
-      "translation": "[…] 20. ]RE-TA₂—PA-type grain 20; F-type grain 7½; *304 commodity 10; figs 23.",
+      "translation": "[…] 20. ]RE-TA₂—grain by the parīsu 20; an eighth of the grain measure (GRA+F) 7½; *304 commodity 10; figs 23.",
       "confidence": "CANDIDATE",
       "status": "fragmentary",
       "notes": "GORILA I, 214–215 describes the upper part as damaged. The restoration [KI-]RE-TA₂ is strongly supported by HT 129, whose complete KI-RE-TA₂ heading precedes GRA 33⅔, *304 10, and NI 22, but it is not preserved on HT 125b itself. The surviving quantities total 80½; no KU-RO total survives. Younger tentatively interprets side a as disbursements and side b as contributions. Hogan classifies HT 125b among transfer lists (Hogan 2026, 80–81), but this does not determine the direction of transfer or the lexical value of its heading.",
@@ -4179,6 +4206,9 @@
         ],
         "Hogan 2026": [
           "transfer-list classification, pp. 80–81"
+        ],
+        "Corazza et al. 2021": [
+          "GRA+F"
         ]
       }
     },
@@ -4868,8 +4898,8 @@
         {
           "linear_a": "*171",
           "reading": "(logogram)",
-          "gloss": "agricultural commodity / fodder bundle (logogram, LB *171), 19",
-          "confidence": "CANDIDATE"
+          "gloss": "agricultural commodity (logogram), 19",
+          "confidence": "SPECULATIVE"
         },
         {
           "linear_a": "*34-JU-TE-MI[",
@@ -5265,29 +5295,30 @@
         },
         {
           "linear_a": "GRA+DA",
-          "reading": "GRA+DA",
-          "reading_type": "LOGOGRAM",
-          "gloss": "grain of the DA-ME share",
-          "note": "The grain sign carrying DA, the first sign of DA-ME, which follows the heading A-DU on HT 86a and HT 95b. One occurrence."
+          "reading": "damʿu",
+          "gloss": "grain of the sanctuary's share (GRA with DA)",
+          "confidence": "SPECULATIVE",
+          "note": "DA fused into the grain sign, A 573, abbreviates DA-ME, which follows the heading A-DU on HT 86a and HT 95b (GORILA I 229; Salgarella 2020, 117)."
         },
         {
           "linear_a": "55",
           "reading": "55",
-          "reading_type": "NUMERAL",
           "gloss": "quantity: 55 units",
-          "note": "Quantity of grain allocated."
+          "note": "Quantity of grain allocated.",
+          "reading_type": "NUMERAL"
         }
       ],
-      "translation": "Storm God (Addu): sacred contribution — grain of the DA-ME share 55",
+      "translation": "Storm God (Addu): sacred contribution—grain of the sanctuary's share 55",
       "confidence": "PROBABLE",
       "coverage": "100% (2/2 meaningful words known + logogram + numeral)",
-      "notes": "Context: Storm god grain allocation — LM IB\n\nShort allocation tablet dedicating 55 units of grain as a sacred contribution (terûmā) under the Storm God heading. Compare HT92 (A-DU + GRA 680) for a parallel Addu grain allocation at much larger scale.",
+      "notes": "Context: Storm god grain allocation—LM IB\n\nShort allocation tablet dedicating 55 units of grain as a sacred contribution (terûmā) under the Storm God heading. Compare HT92 (A-DU + GRA 680) for a parallel Addu grain allocation at much larger scale.",
       "source": {
         "Gordon 1966": [
           "A-DU"
         ],
         "di Mino": [
-          "TE"
+          "TE",
+          "GRA+DA"
         ]
       }
     },
@@ -5776,9 +5807,10 @@
         },
         {
           "linear_a": "SI-RU",
-          "reading": "Ṣillu",
-          "gloss": "PN Ṣillu, 'shade, protection'",
-          "confidence": "CANDIDATE"
+          "reading": "šīru",
+          "gloss": "singer",
+          "confidence": "CANDIDATE",
+          "note": "The first word of SI-RU-MA-RI-TA₂ 'singer of the Lady' on HT 90. Rival: the name Ṣillu 'shade, protection'."
         },
         {
           "linear_a": "NE-[",
@@ -5795,10 +5827,10 @@
           "note": "GORILA I 107 prints ]TU 1[, broken before, with a trace after it, perhaps PỊ[. Not readable."
         }
       ],
-      "translation": "[…]KI-RO: lord 1[…], […]*301 1, Ṣillu 1, NE-KU[…], […]TU 1[…], PI[…]. [damaged]",
+      "translation": "[…]KI-RO: lord 1[…], […]*301 1, singer 1, NE-KU[…], […]TU 1[…], PI[…]. [damaged]",
       "confidence": "CANDIDATE",
       "status": "incomplete",
-      "notes": "Recto of HT55a/b. GORILA I 107: .1 ]KỊ-RỌ · MA-RE 1̣[, .2 ]*301 1 · SI-RU 1 · NE-[, .3 ]TU 1[, .4 vestiges. Every line is broken at the left. The layout is that of the KI-RO lists of persons, each with 1 (HT 88, HT 94b, HT 117a), so SI-RU and the broken words are names; MA-RE is the title mārē 'lord'.",
+      "notes": "Recto of HT55a/b. GORILA I 107: .1 ]KỊ-RỌ · MA-RE 1̣[, .2 ]*301 1 · SI-RU 1 · NE-[, .3 ]TU 1[, .4 vestiges. Every line is broken at the left. The layout is that of the KI-RO lists of persons, each with 1 (HT 88, HT 94b, HT 117a): MA-RE is the title mārē 'lord', SI-RU šīru the singer, as in SI-RU-MA-RI-TA₂ 'singer of the Lady' on HT 90, and the broken words are names.\n\nRival: SI-RU as the name Ṣillu 'shade, protection'.",
       "source": "GORILA"
     },
     "HT79+83": {
@@ -6171,9 +6203,9 @@
         },
         {
           "linear_a": "GRA+H",
-          "reading": "GRA+H",
-          "gloss": "grain, 1/16-unit measure (H fraction rider)",
-          "confidence": "CONFIRMED"
+          "reading": null,
+          "gloss": "the H fraction of the grain measure (GRA with H), 70",
+          "confidence": "SPECULATIVE"
         },
         {
           "linear_a": "DI-NA-RO",
@@ -6184,7 +6216,7 @@
         {
           "linear_a": "DU-SU-NI",
           "reading": "Dišon",
-          "gloss": "personal name, 'antelope'; rival a Hurrian name in -nni",
+          "gloss": "personal name, 'antelope'",
           "confidence": "SPECULATIVE"
         },
         {
@@ -6202,10 +6234,10 @@
           "note": "GORILA I 175 .3 JU-[: the start of a word broken at the edge. Not readable."
         }
       ],
-      "translation": "Cretan (gentilic): 1 man. Grain 70. — Dīnalu: 2. Dišon: 4[…]. […]-RA₂-TI: 10. JU-[…",
+      "translation": "Cretan (gentilic): 1 man. The H fraction of the grain measure (GRA+H) 70. Dīnalu: 2. Dišon: 4[…]. […]-RA₂-TI: 10. JU-[…",
       "confidence": "CANDIDATE",
       "status": "incomplete",
-      "notes": "Grain allocation roster. Header KI-RE-TA-NA (Cretan gentilic) + VIR 1, then GRA+H 70 (GRA+H = fraction rider, grain in 1/16 measure), divider, three recipients: DI-NA-RO (2), DU-SU-NI (4[, a trace after the numeral), [?]-RA₂-TI (10). JU-[ on .3 opens a word broken at the edge (GORILA I 175). DU-SU-NI: Dišon, as Hebrew Dîšôn 'antelope'; rival a Hurrian name in -nni. Remains incomplete: VIR+[?] damaged, [?]-RA₂-TI and JU-[ broken.",
+      "notes": "Grain allocation roster. Header KI-RE-TA-NA (Cretan gentilic) + VIR 1, then GRA+H 70 on .1 (the fraction H, whose value Corazza et al. leave open, calling 1/16 tentative, 2021, 8), divider, three recipients: DI-NA-RO (2), DU-SU-NI (4[, a trace after the numeral), [?]-RA₂-TI (10). JU-[ on .3 opens a word broken at the edge (GORILA I 175). DU-SU-NI: Dišon, as Hebrew Dîšôn 'antelope'; rival a Hurrian name in -nni. Remains incomplete: VIR+[?] damaged, [?]-RA₂-TI and JU-[ broken.",
       "source": "di Mino"
     },
     "HT109": {
@@ -10735,10 +10767,10 @@
         },
         {
           "linear_a": "SI-RU-MA-RI-TA₂",
-          "reading": "šīru marʾ(i)tā",
-          "gloss": "song of the Lady (cultic allocation; rival: PN Ṣill-marʾita 'Shade of the Lady')",
+          "reading": "šīru marʾitā",
+          "meaning": "singer of the Lady",
           "confidence": "SPECULATIVE",
-          "note": "GORILA I 143 prints SI-RU-MA-RI-TA₂ with no divider (zero dividers on HT 90). Two-word construct šīru marʾ(i)tā 'song of the Lady' (SI-RU šīru, DULAT 828 ši-i-ru, cf. SI-RU-TE & KTU 4.168:4 + MA-RI-TA₂ marʾ(i)tā 'the Lady', Biella 1982, 283); rival: PN Ṣill-marʾita 'Shade of the Lady'."
+          "note": "GORILA I 143 prints the group across lines .2–.3 with no divider, RU-MA over an erasure; SI-RU standing alone on HT 55a gives the division. KTU 4.168:3–4 has wool issued l šr ʿṯtrt 'to the singer of ʿAṯtart'. Rival: the name Ṣill-marʾitā 'Shade of the Lady'."
         },
         {
           "linear_a": "OLE+MI",
@@ -10748,13 +10780,13 @@
         {
           "linear_a": "*304",
           "reading": "pidru",
-          "meaning": "oil/fat-register commodity; perhaps fat or tallow",
+          "meaning": "fat, tallow",
           "confidence": "CANDIDATE"
         }
       ],
-      "translation": "At the horn: for the queen/royal establishment—grain 20, figs 10, honey-oil 3; for the song of the Lady (rival: PN Ṣill-marʾita)—grain 1, figs 1, anointing oil 1, unidentified commodity 1",
+      "translation": "At the horn: for the queen/royal establishment—grain 20, figs 10, honey-oil 3; for the singer of the Lady—grain 1, figs 1, anointing oil 1, fat 1",
       "confidence": "CANDIDATE",
-      "notes": "Two-recipient commodity allocation under a toponym heading. SA-RA₂ receives the bulk allocation (royal recipient or establishment). SI-RU-MA-RI-TA₂ (GORILA I 143, zero word dividers on HT 90) receives token cultic quantities (including anointing oil OLE+MI and *304, contrasting with OLE+DI in the main line): read succinctly as šīru marʾ(i)tā 'song of the Lady' (cultic hymn/festival allocation; rival: PN Ṣill-marʾita 'Shade of the Lady'). *304 is an oil/fat-register ideogram (pidru? 'fat, tallow').",
+      "notes": "Two recipients under a toponym heading. SA-RA₂, the royal recipient or establishment, takes the bulk: GRA 20, NI 10, OLE+DI 3. SI-RU-MA-RI-TA₂ šīru marʾitā, the singer of the Lady, takes one unit each of GRA, NI, OLE+MI and *304, anointing oil where SA-RA₂ has honeyed oil; KTU 4.168:3–4 likewise has wool issued to 'the singer of ʿAṯtart'. *304 is pidru 'fat, tallow'.\n\nRival: the name Ṣill-marʾitā 'Shade of the Lady'.",
       "source": "GORILA"
     },
     "HT91": {
@@ -10850,8 +10882,21 @@
         {
           "linear_a": "SA-RA₂",
           "reading": "šarra",
-          "gloss": "the queen or royal establishment; OLE+DI 1, figs 2, wine 3, VIR+KA-VIN 6",
+          "gloss": "the queen or royal establishment; OLE+DI 1, figs 2, wine 3",
           "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "VIR+KA",
+          "reading": "kāribū",
+          "gloss": "intercessory priests (VIR with KA), recipients of wine 6",
+          "confidence": "CANDIDATE",
+          "note": "Set apart from VIN 6 as A-RU-DA-RA is from GRA 5 on the next line (GORILA I 53); SigLA reads two logograms, A568 and AB131."
+        },
+        {
+          "linear_a": "VIN",
+          "reading": null,
+          "gloss": "wine",
+          "confidence": "PROBABLE"
         },
         {
           "linear_a": "A-RU-DA-RA",
@@ -10866,12 +10911,13 @@
           "confidence": "SPECULATIVE"
         }
       ],
-      "translation": "Fine-flour (account): Yāh—grain+QE 5, U-oil 2, KI-oil ½, anointing oil 1, TU-oil ¹⁄₂₀. The queen/royal establishment—honey-oil 1, figs 2, wine 3, VIR+KA-VIN 6. Arum-adal—grain 5, *304 2, honey-oil 3. ʾIttaya—honey-oil 10.",
+      "translation": "Fine-flour (account): Yāh—grain+QE 5, U-oil 2, KI-oil ½, anointing oil 1, TU-oil ¹⁄₂₀. The queen/royal establishment—honey-oil 1, figs 2, wine 3. The kāribū (VIR+KA)—wine 6. Arum-adal—grain 5, *304 2, honey-oil 3. ʾIttaya—honey-oil 10.",
       "confidence": "CANDIDATE",
-      "notes": "Recto of HT28a/b; A-SI-JA-KA heads both faces, and JA-*21F and SA-RA₂ recur on 28b (GORILA I 53). The fraction after OLE+TU is L2, ¹⁄₂₀.",
+      "notes": "Recto of HT28a/b; A-SI-JA-KA heads both faces, and JA-*21F and SA-RA₂ recur on 28b (GORILA I 53). The fraction after OLE+TU is L2, ¹⁄₂₀. VIR+KA stands apart from VIN 6 on .4, a recipient like A-RU-DA-RA and I-TA-JA, as JA-*21F VIN 6 stands on 28b.",
       "source": {
         "di Mino": [
-          "A-RU-DA-RA"
+          "A-RU-DA-RA",
+          "VIR+KA"
         ]
       }
     },
@@ -10882,28 +10928,38 @@
         {
           "linear_a": "JE-DI",
           "reading": "yedī",
-          "gloss": "the Idaean (gentilic, heading); rival yēdīʿ 'He knows' (personal name)",
+          "gloss": "the Idaean (gentilic, heading)",
           "confidence": "CANDIDATE"
         },
         {
-          "linear_a": "*307+*307-GRA+QE",
+          "linear_a": "*307+*307",
           "reading": null,
-          "gloss": "the sanctuaries (*307 doubled) with grain+QE, 44 ½ over an erased 20",
-          "confidence": null
+          "gloss": "the sanctuaries (*307 written twice), recipients of flour 44 ½",
+          "confidence": "CANDIDATE",
+          "note": "Set apart from GRA+QE with no number of its own (GORILA I 69); SigLA reads two logograms, A638 and A578."
+        },
+        {
+          "linear_a": "GRA+QE",
+          "reading": "qemāḥu",
+          "gloss": "flour (GRA with QE), 44 ½ over an erased 20",
+          "confidence": "CANDIDATE",
+          "note": "GORILA notes GRA written over an erased GRA (I 69)."
         },
         {
           "linear_a": "DU-ZU-WA",
           "reading": "ḏū-ṯuwāʕ",
-          "gloss": "He of the Lord (personal name), 7 ½; rival 'the noble one'",
+          "gloss": "He of the Lord (personal name), 7 ½",
           "confidence": "SPECULATIVE"
         }
       ],
-      "translation": "The Idaean: the sanctuaries, grain+QE 44½. He of the Lord 7½.",
+      "translation": "The Idaean: the sanctuaries, flour (GRA+QE) 44½. He of the Lord 7½.",
       "confidence": "SPECULATIVE",
-      "notes": "JE-DI heads the account; DU-ZU-WA's 7 ½ stands on .3 over an erasure, one unit dotted, and a 6 is erased below (GORILA I 69).",
+      "notes": "JE-DI heads the account; the sanctuaries, *307+*307, stand before GRA+QE with no number of their own, the second half of .1 over an erasure; DU-ZU-WA's 7 ½ stands on .3 over an erasure, one unit dotted, and a 6 is erased below (GORILA I 69).",
       "source": {
         "di Mino": [
-          "DU-ZU-WA"
+          "DU-ZU-WA",
+          "*307+*307",
+          "GRA+QE"
         ]
       }
     },
@@ -11417,11 +11473,11 @@
           "note": "Broken before (Younger). Heads the first section. Not readable."
         },
         {
-          "linear_a": "*592",
-          "reading": null,
-          "gloss": "wine composite",
-          "confidence": "PROBABLE",
-          "note": "VIN with an added element (VIN+WA); *591 on .5 is a visibly different variant."
+          "linear_a": "VIN+WA",
+          "reading": "wayn",
+          "gloss": "wine (VIN with WA)",
+          "confidence": "SPECULATIVE",
+          "note": "WA at the top right of VIN, attached on .1 (A 592) and free on .5 (A 591); both forms on this one tablet (Salgarella 2020, 60)."
         },
         {
           "linear_a": "SA",
@@ -11457,13 +11513,6 @@
           "note": "After VIN between dividers at the end of .2. No reading."
         },
         {
-          "linear_a": "*591",
-          "reading": null,
-          "gloss": "wine composite",
-          "confidence": "PROBABLE",
-          "note": "Variant of *592 (Younger)."
-        },
-        {
           "linear_a": "PA-SE",
           "reading": "Pašše",
           "gloss": "Pašše (personal name; Hurrian pašš- 'send'), section holder",
@@ -11471,7 +11520,7 @@
           "note": "Heads the second section, as it heads HT18."
         }
       ],
-      "translation": "[…]MI-DA · wine (*592) · SA 7. […]Wine · grain · SA 1, RE 14. Wine · SI · […]. […] Pašše · wine (*591) · SA 4, RE 70[…]. […]Wine, grain · SA 4, RE […]40.",
+      "translation": "[…]MI-DA · wine (VIN+WA) · SA 7. […]Wine · grain · SA 1, RE 14. Wine · SI · […]. […] Pašše · wine (VIN+WA) · SA 4, RE 70[…]. […]Wine, grain · SA 4, RE […]40.",
       "confidence": "SPECULATIVE",
       "status": "incomplete",
       "notes": "Two sections, headed by MI-DA and PA-SE. Each line names a commodity and then SA n RE m, the RE figure always the larger. SigLA classes SA and RE as transaction signs and reads VIN · GRA as one composite (A597), VIN · SI as A590. RE 70 rests on six clear tens and a seventh at the broken edge.",
@@ -11481,14 +11530,19 @@
           "damage"
         ],
         "Younger, Linear A Texts": [
-          "MI-DA",
-          "*591"
+          "MI-DA"
         ],
         "SigLA": [
           "A597",
           "A590",
           "SA",
           "RE"
+        ],
+        "Salgarella 2020": [
+          "VIN+WA"
+        ],
+        "di Mino": [
+          "VIN+WA"
         ]
       }
     },
@@ -12641,8 +12695,8 @@
         {
           "linear_a": "*316",
           "reading": "kiššanu",
-          "gloss": "beans, legumes",
-          "confidence": "CANDIDATE"
+          "gloss": "a leguminous plant",
+          "confidence": "SPECULATIVE"
         },
         {
           "linear_a": "ZU",
@@ -12670,17 +12724,18 @@
         },
         {
           "linear_a": "*401+RA",
-          "reading": "—",
-          "gloss": "aromatic preparation (variant ligature)",
+          "reading": "raqḥ",
+          "gloss": "spiced ointment (*401 with RA)",
           "confidence": "SPECULATIVE"
         }
       ],
-      "translation": "[...] grain, 1; wine; beans, 1 13/20; garlic, ≈1/6; cattle, 1/16; figs; aromatic preparation, 1/16; aromatic [...] ",
+      "translation": "[...] grain, 1; wine; a leguminous plant (*316), 1 13/20; garlic, ≈1/6; cattle, 1/16; figs; aromatic preparation, 1/16; spiced ointment [...] ",
       "confidence": "CANDIDATE",
-      "notes": "Context: Fragmentary mixed ration list (breaks at head and foot).\n\nFragmentary. ZU = garlic sits between legumes and cattle exactly where a Bronze Age ration list puts it.",
+      "notes": "Context: Fragmentary mixed ration list (breaks at head and foot).\n\nFragmentary. ZU = garlic sits between legumes and cattle exactly where a Bronze Age ration list puts it. On .4 *401+RU and *401+RA stand side by side, the second broken after the sign (GORILA V 45).",
       "source": {
         "di Mino": [
-          "ZU"
+          "ZU",
+          "*401+RA"
         ]
       }
     },
@@ -13582,9 +13637,9 @@
         {
           "linear_a": "QA2+[?]+PU",
           "reading": null,
-          "gloss": "qab of PU (QA in the *402 cup, A 510)",
+          "gloss": "a qab of madder (QA in the *402 cup, A 510)",
           "confidence": "CANDIDATE",
-          "note": "The measuring cup QA-PA₃ qab, named by its first sign; PU, the measured commodity, is unread. See QA2+[?]+PU."
+          "note": "The measuring cup QA-PA₃ qab, named by its first sign; PU, madder, is the measured commodity. See QA2+[?]+PU."
         },
         {
           "linear_a": "QA2+[?]+RE",
@@ -13628,7 +13683,7 @@
           "note": "Last entry of side a, quantity 1. Akk. kurru A 'a measure of capacity' (CAD K 564), Heb. kōr (HALOT 496). Rival: Heb. kar 'ram' (HALOT 496)."
         }
       ],
-      "translation": "Sweet cane (KA-NA): cyperus B, *308 H, oil+NE H, oil+TU H, oil+RI H, purple dye H, wine 10, qab of PU 10, qab of RE 10, E 17, the tied packet K, sesame K, SI+ME 10, kor 1.",
+      "translation": "Sweet cane (KA-NA): cyperus B, *308 H, oil+NE H, oil+TU H, oil+RI H, purple dye H, wine 10, a qab of madder 10, qab of RE 10, E 17, the tied packet K, sesame K, SI+ME 10, kor 1.",
       "confidence": "CANDIDATE",
       "notes": "LM IB aromatics-and-foodstuffs ledger headed by KA-NA with a divider. Face b repeats the opening with NI-RA in KA-NA's slot. The value of fraction H is not settled. RI of *21F-RI-TU-QA and the second SA of SA-SA-ME are dotted, and GORILA records SA [units] ME as a less satisfactory reading of .4–5. In E 17 the ten is written after the units (GORILA I 41).",
       "source": {
@@ -13683,7 +13738,7 @@
         {
           "linear_a": "QA2+[?]+PU",
           "reading": null,
-          "gloss": "qab of PU (A 510?)",
+          "gloss": "a qab of madder (A 510?)",
           "confidence": null,
           "note": "Broken on both sides; the shape is GORILA's, little survives on the photograph."
         },
@@ -13700,7 +13755,7 @@
           "confidence": null
         }
       ],
-      "translation": "NI-RA ·: cyperus B, oil[…] B, purple dye[…], […]MU?[…], qab of PU (?)[…], qab of RE 1, […], E 7[…].",
+      "translation": "NI-RA ·: cyperus B, oil[…] B, purple dye[…], […]MU?[…], a qab of madder (?)[…], qab of RE 1, […], E 7[…].",
       "confidence": "SPECULATIVE",
       "status": "incomplete",
       "notes": "Repeats the opening of HT23a under a different heading word. Broken from .1 onward; .4–5 lost.",
@@ -14146,7 +14201,7 @@
           "reading": "?ʿasī(s)",
           "gloss": "unread commodity lot, 50 units (tentative ʿasī(s) 'must' frozen pending *82 palaeographic split)",
           "confidence": null,
-          "note": "Frozen: a tentative gloss ʿasī(s) 'must, new wine' (Joel 1:5; Amos 9:13) relied on *82 = SI₂, but direct comparison of the photographs separates ticked AB 82 on ZA 4a from the unbranched double-lined glyphs on KH Wa 1003–1004 (stamped by CMS V Supp. 1A no. 153 alongside legume *316+KI), and two-consonant readings cannot be isolated above chance. Tracked in unread_words.json."
+          "note": "Frozen: a tentative gloss ʿasī(s) 'must, new wine' (Joel 1:5; Amos 9:13) relied on *82 = SI₂, but direct comparison of the photographs separates ticked AB 82 on ZA 4a from the unbranched double-lined glyphs on KH Wa 1003–1004 (stamped by CMS V Supp. 1A no. 153, the seal also on KH Wa 1002, A-KI-DA-RO), and two-consonant readings cannot be isolated above chance. Tracked in unread_words.json."
         },
         {
           "linear_a": "KA-DI",
@@ -14653,15 +14708,15 @@
       "support": "Ivory object (2025 scepter ring)",
       "words": [
         {
-          "linear_a": "*401+RO",
-          "reading": "*401+RO",
-          "meaning": "vessel-ligature (unvalued complement RO)",
-          "confidence": "CANDIDATE"
+          "linear_a": "*401+RA",
+          "reading": "raqḥ",
+          "meaning": "spiced ointment (*401 with RA)",
+          "confidence": "SPECULATIVE"
         },
         {
           "linear_a": "*401+*304",
-          "reading": "*401+*304",
-          "meaning": "vessel-ligature (*304 complement)",
+          "reading": "ruqqû pidri",
+          "meaning": "aromatic ointment compounded with fat (*401 with *304)",
           "confidence": "CANDIDATE"
         },
         {
@@ -14689,10 +14744,10 @@
           "confidence": "CANDIDATE"
         }
       ],
-      "translation": "[Vessel list:] *401+RO (2), *401+*304, perfumed-oil vessel (*401+RU), vessel-*418 1/20 […] figs […] tripod cauldron (*410-VS) […]",
+      "translation": "[Vessel list:] spiced ointment (*401+RA) twice, aromatic ointment compounded with fat (*401+*304), perfumed-oil vessel (*401+RU), vessel-*418 1/20 […] figs […] tripod cauldron (*410-VS) […]",
       "confidence": "CANDIDATE",
       "status": "incomplete",
-      "notes": "2025 Knossos ivory scepter ring; heavy lacunae (𐝫 runs)—list order per surviving signs. Extends *401+RU beyond Khania onto a ritual object. The corpus glyph stream shows A652/A653 where the transliteration reads *401+RU."
+      "notes": "2025 Knossos ivory scepter ring; heavy lacunae (𐝫 runs)—list order per surviving signs. Extends *401+RU beyond Khania onto a ritual object. Hogan's glyph stream for face A reads A652 twice, A653, A651 and A664 (Hogan 2019): *401+RA twice, *401+*304 and *401+RU by GORILA's list of the *401 ligatures (V 311), then the rhyton. The editors name vas+PA and vas+RU among the vase ligatures (Kanta et al. 2024, 38)."
     },
     "CRZg4": {
       "site": "Crete",
@@ -15394,7 +15449,7 @@
         {
           "linear_a": "DI-RI-NA",
           "reading": "dīr-īna",
-          "meaning": "households/granaries (SPECULATIVE); rivals the Amorite place name Dīr, a personal name"
+          "meaning": "households, granaries (grain recipient)"
         },
         {
           "linear_a": "DA+RE+SE",
@@ -15423,8 +15478,9 @@
         },
         {
           "linear_a": "GRA+PA",
-          "reading": null,
-          "meaning": "grain composite (unread)"
+          "reading": "parīsu",
+          "meaning": "parīsu, the half-gur grain measure",
+          "confidence": "CANDIDATE"
         },
         {
           "linear_a": "SA-RA₂",
@@ -15458,9 +15514,9 @@
         },
         {
           "linear_a": "*406-VS",
-          "reading": "kās (logogram)",
-          "meaning": "cup, drinking vessel (kāsu, √k-ʾ-s): 2",
-          "confidence": "CANDIDATE"
+          "reading": "kās",
+          "meaning": "cup, drinking vessel (*406VAS without KE)",
+          "confidence": "SPECULATIVE"
         },
         {
           "linear_a": "PA₃-NI-NA",
@@ -15482,10 +15538,10 @@
           "note": "Broken before. Not readable."
         }
       ],
-      "translation": "Our builder (PA₃-NI-NA) · grain PA₃ · RE+SE 12. Households (DI-RI-NA) · DA+RE+SE 43½. Kidinni 5 J H. Physician (A-SE) · ration: GRA+PA 26¾. The queen's establishment 20. Qaqqaru · ration: GRA+PA 5. Men-I 6. Dalqu 1½. O-TI-[…] 3. Dardaʿ cup (*406-VS) 2, *343 2. Our builder (PA₃-NI-NA) · […]PA-SE-JA 20. Men 10 F[…] […]KA 4.",
+      "translation": "Our builder (PA₃-NI-NA) · grain PA₃ · RE+SE 12. Households (DI-RI-NA) · DA+RE+SE 43½. Kidinni 5 J H. Physician (A-SE) · ration: parīsu (GRA+PA) 26¾. The queen's establishment 20. Qaqqaru · ration: parīsu (GRA+PA) 5. Men-I 6. Dalqu 1½. O-TI-[…] 3. Dardaʿ cup (*406-VS) 2, *343 2. Our builder (PA₃-NI-NA) · […]PA-SE-JA 20. Men 10 F[…] […]KA 4.",
       "confidence": "SPECULATIVE",
       "status": "incomplete",
-      "notes": "Mixed grain, vessel and personnel ledger in two sections, the first opened by PA₃-NI-NA and the second by PA₃-NI-NA again. No KU-RO on this face. Face b ]165 H is the apparent total: the preserved entries reach 161⅜ + H, and breaks on .6–.9 hold the rest. Ligatures RE+SE, DA+RE+SE, GRA+PA unread; GRA PA₃ and I GRA+PA are pairs of separate signs.",
+      "notes": "Mixed grain, vessel and personnel ledger in two sections, the first opened by PA₃-NI-NA and the second by PA₃-NI-NA again. No KU-RO on this face. Face b ]165 H is the apparent total: the preserved entries reach 161⅜ + H, and breaks on .6–.9 hold the rest. The ligatures RE+SE and DA+RE+SE are unread; GRA+PA is parīsu, the half-gur measure. GRA PA₃ and I GRA+PA are pairs of separate signs.",
       "source": "GORILA"
     },
     "HT93b": {
@@ -16028,12 +16084,12 @@
         },
         {
           "linear_a": "*188+KU",
-          "reading": null,
-          "gloss": "terebinth product (*188) with KU, ½",
+          "reading": "quṭāru",
+          "gloss": "terebinth incense, ½",
           "confidence": "SPECULATIVE"
         }
       ],
-      "translation": "Parʿōš: Qumalu ¼; rounds of honey (QE-KU-RE · DI) ½; he-goat ⅛; Šarr-ēlu ⅛; cloth ¼; *188+KU ½.",
+      "translation": "Parʿōš: Qumalu ¼; rounds of honey (QE-KU-RE · DI) ½; he-goat ⅛; Šarr-ēlu ⅛; cloth ¼; terebinth incense (*188+KU) ½.",
       "confidence": "SPECULATIVE",
       "notes": "PA-RO-SU · heads six entries, all fractions (GORILA I 37). *22M is the he-goat sign (GORILA V 178); a fraction of an animal is unusual.",
       "source": {
@@ -16573,8 +16629,8 @@
         },
         {
           "linear_a": "TE-AROM",
-          "reading": null,
-          "gloss": "TE (terûmā, contribution) with the aromatics logogram, 12",
+          "reading": "terûmā",
+          "gloss": "contribution of aromatics, 12",
           "confidence": "SPECULATIVE"
         },
         {
@@ -16591,7 +16647,7 @@
           "note": "The last line, .5 vacant; 130 against 26 surviving below the break (Younger, Linear A Texts: a totaling word)."
         }
       ],
-      "translation": "[…] DU-RE-ZA-SE […] MI[…] 4; woven cloth 1; garments 6; TE + aromatics 12; (men) of the Height 3; in all 130 […]",
+      "translation": "[…] DU-RE-ZA-SE […] MI[…] 4; woven cloth 1; garments 6; contribution of aromatics (TE AROM) 12; (men) of the Height 3; in all 130 […]",
       "confidence": "SPECULATIVE",
       "status": "incomplete",
       "notes": "Broken above and below; KU-RA 130, the total, closes the text, and .5 is vacant (GORILA III 193).",
@@ -16932,17 +16988,21 @@
         {
           "linear_a": "CYP+K",
           "reading": null,
-          "gloss": "cyperus with K, 2",
-          "confidence": null
+          "gloss": "a tenth of the cyperus measure (CYP with K), 2",
+          "confidence": "SPECULATIVE"
         }
       ],
-      "translation": "ʿUtay: cyperus ½[…]; […] the daughters: cyperus ½; *304+PA 1; SI 14; cyperus+K 2.",
+      "translation": "ʿUtay: cyperus ½[…]; […] the daughters: cyperus ½; *304+PA 1; SI 14; a tenth of the cyperus measure (CYP+K) 2.",
       "confidence": "SPECULATIVE",
       "status": "incomplete",
-      "notes": "Face b of KH 7 (Scribe 2), cyperus issues to two recipients, then *304+PA, SI and CYP+K; face a lists *313b-men with cyperus under E-NA-SI, I-JA-PA-ME · TA-TA and SE-*305 (GORILA III 29–31).",
+      "notes": "Face b of KH 7 (Scribe 2), cyperus issues to two recipients, then *304+PA, SI and CYP+K; face a lists *313b-men with cyperus under E-NA-SI, I-JA-PA-ME · TA-TA and SE-*305 (GORILA III 29–31). CYP+K ends .3 (III 31).",
       "source": {
         "di Mino": [
-          "U-TA-I-SE"
+          "U-TA-I-SE",
+          "CYP+K"
+        ],
+        "Corazza et al. 2021": [
+          "CYP+K"
         ]
       }
     },
@@ -16976,9 +17036,9 @@
         },
         {
           "linear_a": "VINb+WI",
-          "reading": null,
-          "gloss": "wine with WI, 2",
-          "confidence": null
+          "reading": "wīn",
+          "gloss": "wine (VINb with WI), 2",
+          "confidence": "SPECULATIVE"
         },
         {
           "linear_a": "WI-NA-DU",
@@ -17007,14 +17067,15 @@
           "confidence": "PROBABLE"
         }
       ],
-      "translation": "Ḫadki-šiqā · of Arwad ·: Wiššān, cyperus+E 2; wine+WI 2. Inatos · *301-NA ·: Kapizzi, cyperus 3[ and a fraction; figs 2 and fractions.",
+      "translation": "Ḫadki-šiqā · of Arwad ·: Wiššān, cyperus+E 2; wine (VINb+WI) 2. Inatos · *301-NA ·: Kapizzi, cyperus 3[ and a fraction; figs 2 and fractions.",
       "confidence": "SPECULATIVE",
       "status": "incomplete",
       "notes": "KH Scribe 2, two sections each opened by a pair of words between dividers; cyperus, wine and figs to the entities named (GORILA III 25). A-RA-U-DA is written over an erasure (Younger, Linear A Texts).",
       "source": {
         "di Mino": [
           "WI-NA-DU",
-          "A-DA-KI-SI-KA"
+          "A-DA-KI-SI-KA",
+          "VINb+WI"
         ]
       }
     },
@@ -17317,7 +17378,7 @@
         {
           "linear_a": "RA",
           "reading": null,
-          "gloss": "broken word, ]-RA; QI+SI 5",
+          "gloss": "broken word, ]-RA; QI+SI 5[",
           "confidence": null,
           "note": "Not readable."
         },
@@ -17336,6 +17397,12 @@
           "note": "Not readable."
         },
         {
+          "linear_a": "QI+SI",
+          "reading": "šiʾr",
+          "gloss": "sheep for meat (QI with SI): 5[ on .2, 4 on .4, 2 on .5",
+          "confidence": "SPECULATIVE"
+        },
+        {
           "linear_a": "MA-JU",
           "reading": null,
           "gloss": "broken word, [·]-MA-JU; ewes 2",
@@ -17350,13 +17417,17 @@
           "note": "Construct, wild 'young one' + rēmti 'wild cow', as Akkadian wilid bītim (CAD I/J 71) and fRīmtum (CAD R 359)."
         }
       ],
-      "translation": "[…]-NU-TI · — ZA-[…] — […]-RA: QI+SI 5 — […] — […]RỌ-SI-RA: QI+SI 4̣ — A-TA-NA-[…]: QI+SI 2̣ — […]-MA-JU: ewes 2 — Calf of the Wild Cow: ewe 1.",
+      "translation": "[…]-NU-TI · ZA-[…]; […]-RA: sheep for meat (QI+SI) 5[…]; […]; […]RỌ-SI-RA: sheep for meat 4̣; A-TA-NA-[…]: sheep for meat 2̣; […]-MA-JU: ewes 2; Calf of the Wild Cow: ewe 1.",
       "confidence": "SPECULATIVE",
       "status": "incomplete",
-      "notes": "GORILA III 166–167: allocations under the ]-NU-TI heading, the ligature QI+SI (SigLA A512) to three entries, ewes (*21F, Younger's OVISf) to the last two. Broken at the top and left, with an entry lost in the break before ]RỌ-SI-RA. ZA-[, ]-RA, ]RỌ-SI-RA, A-TA-NA-[·] and [·]-MA-JU are broken.",
+      "notes": "GORILA III 166–167: allocations under the ]-NU-TI heading, the ligature QI+SI (SigLA A512) to three entries, on .2, .4 and .5 (Schoep 2002, 123), ewes (*21F, Younger's OVISf) to the last two. Broken at the top and left, with an entry lost in the break before ]RỌ-SI-RA. ZA-[, ]-RA, ]RỌ-SI-RA, A-TA-NA-[·] and [·]-MA-JU are broken. SI in the sheep sign writes šiʾr 'flesh, meat', spelled SI-RE on the pig of PH 31a.",
       "source": {
         "di Mino": [
-          "WI-RA-RE-MI-TE"
+          "WI-RA-RE-MI-TE",
+          "QI+SI"
+        ],
+        "Schoep 2002": [
+          "QI+SI"
         ]
       }
     },
@@ -17836,8 +17907,8 @@
       "words": [
         {
           "linear_a": "*188-DU",
-          "reading": null,
-          "gloss": "*188, the terebinth product, qualified by DU",
+          "reading": "budumtu",
+          "gloss": "pistachio nuts",
           "confidence": "CANDIDATE"
         },
         {
@@ -17847,7 +17918,7 @@
           "confidence": "SPECULATIVE"
         }
       ],
-      "translation": "Terebinth (*188-DU): ¾. Levy.",
+      "translation": "Pistachio nuts (*188-DU): ¾. Levy.",
       "notes": "Three faces: *188-DU with a dot after it, the fraction, and the ligatured word. Photograph and drawing checked.",
       "source": {
         "di Mino": [
@@ -18042,8 +18113,8 @@
       "words": [
         {
           "linear_a": "*188-DU",
-          "reading": null,
-          "gloss": "*188, the terebinth product, qualified by DU",
+          "reading": "budumtu",
+          "gloss": "pistachio nuts",
           "confidence": "CANDIDATE"
         },
         {
@@ -18059,7 +18130,7 @@
           "confidence": "PROBABLE"
         }
       ],
-      "translation": "Terebinth (*188-DU), fat (*304+PA), cyperus (CYP+D).",
+      "translation": "Pistachio nuts (*188-DU), fat (*304+PA), cyperus (CYP+D).",
       "notes": "No photograph or drawing on file; after the corpus reading.",
       "source": {
         "di Mino": [
@@ -19137,10 +19208,10 @@
           "confidence": "CANDIDATE"
         },
         {
-          "linear_a": "OLE",
-          "reading": null,
-          "gloss": "šamnu 'oil, olive oil'",
-          "confidence": "PROBABLE"
+          "linear_a": "OLE+E",
+          "reading": "ḥemʾat",
+          "gloss": "ghee (OLE with E)",
+          "confidence": "SPECULATIVE"
         },
         {
           "linear_a": "*304",
@@ -19155,7 +19226,7 @@
           "confidence": "PROBABLE"
         }
       ],
-      "translation": "The House of the Throne, contribution: grain 161; pressed oil (OLE+U) 11; E-oil 3¾; fat (*304) 7¾; olives 1¼.",
+      "translation": "The House of the Throne, contribution: grain 161; pressed oil (OLE+U) 11; ghee (OLE+E) 3¾; fat (*304) 7¾; olives 1¼.",
       "notes": "The text is whole from its first group to the blank surface after the last quantity. The 11 runs over two rows.",
       "source": {
         "di Mino": [
@@ -19163,7 +19234,7 @@
           "TE",
           "GRA",
           "OLE+U",
-          "OLE",
+          "OLE+E",
           "*304",
           "OLIV"
         ],
@@ -19318,18 +19389,21 @@
           "confidence": "CANDIDATE"
         },
         {
-          "linear_a": "GRA",
+          "linear_a": "GRA+E",
           "reading": null,
-          "gloss": "dagān 'grain, cereal'",
-          "confidence": "PROBABLE"
+          "gloss": "a quarter of the grain measure (GRA with E), 4",
+          "confidence": "CANDIDATE"
         }
       ],
-      "translation": "ʾAṣdaqa: grain (GRA+E) 4.",
-      "notes": "Face b: four unit strokes, whole. Face a: GORILA draws a dotted unit stroke after KA (II 88).",
+      "translation": "ʾAṣdaqa: a quarter of the grain measure (GRA+E) 4.",
+      "notes": "Face b: GRA with the hook-shaped fraction E and four unit strokes, whole. Face a: GORILA draws a dotted unit stroke after KA (II 88). E is ¼ (Corazza et al. 2021, 3).",
       "source": {
         "di Mino": [
           "A-SA-DA-KA",
-          "GRA"
+          "GRA+E"
+        ],
+        "Corazza et al. 2021": [
+          "GRA+E"
         ],
         "GORILA": [
           "MAWc<5>"
@@ -19427,16 +19501,10 @@
           "confidence": "SPECULATIVE"
         },
         {
-          "linear_a": "SA",
-          "reading": "śakaru",
-          "gloss": "beer, strong drink—logographic abbreviation of *śakaru/*šikaru",
-          "confidence": "CANDIDATE"
-        },
-        {
-          "linear_a": "VIN",
-          "reading": null,
-          "gloss": "wayn 'wine'",
-          "confidence": "PROBABLE"
+          "linear_a": "SA-VIN",
+          "reading": "šakār",
+          "gloss": "intoxicating wine (SA with VIN)",
+          "confidence": "SPECULATIVE"
         },
         {
           "linear_a": "QE-SI-ZU-E",
@@ -19493,13 +19561,12 @@
           "confidence": "SPECULATIVE"
         }
       ],
-      "translation": "The prefect: wine-beer (SA-VIN). Gift for the Heroes 57; ʾItniša 10. Mixed wine: for the corvée gang 3; wine-stewards 6; libation portions 2½; Yaśmaʿu 5; groats 4; the one of Shechem 5.",
-      "notes": "The first and last groups stand at preserved margins. A cavity damages PI and KI of SI-PI-KI and the SA of SA-MI-DA-E.",
+      "translation": "The prefect: intoxicating wine (SA-VIN). Gift for the Heroes 57; ʾItniša 10. Mixed wine: for the corvée gang 3; wine-stewards 6; libation portions 2½; Yaśmaʿu 5; groats 4; the one of Shechem 5.",
+      "notes": "The first and last groups stand at preserved margins. A cavity damages PI and KI of SI-PI-KI and the SA of SA-MI-DA-E. GORILA III 183 notes a possible small divider before VIN on .1, which would part SA from VIN; Salgarella 2020, 120 counts SA-VIN here as one sign, A 522.",
       "source": {
         "di Mino": [
           "*47-KU-NA",
-          "SA",
-          "VIN",
+          "SA-VIN",
           "QE-SI-ZU-E",
           "I-TI-NI-SA",
           "ME-VIN",
@@ -19607,6 +19674,12 @@
           "confidence": "CONFIRMED"
         },
         {
+          "linear_a": "SI-CYP",
+          "reading": "šay",
+          "gloss": "tribute cyperus",
+          "confidence": "SPECULATIVE"
+        },
+        {
           "linear_a": "NI",
           "reading": null,
           "gloss": "figs—commodity ideogram (FIC)",
@@ -19619,7 +19692,7 @@
           "confidence": "PROBABLE"
         }
       ],
-      "translation": "[…] Tribute 3. The queen/royal establishment: cyperus […] RA₂. Total: SI-CYP 8; figs 6; wine 3.",
+      "translation": "[…] Tribute 3. The queen/royal establishment: cyperus […] RA₂. Total: tribute cyperus (SI CYP) 8; figs 6; wine 3.",
       "notes": "The top is lost, and the surface is abraded at SA, at RA₂ and across KU-RO. The last numeral stands above the lower edge.",
       "source": {
         "di Mino": [
@@ -19627,6 +19700,7 @@
           "SA-RA₂",
           "CYP",
           "KU-RO",
+          "SI-CYP",
           "NI",
           "VIN"
         ],
@@ -19876,17 +19950,31 @@
           "confidence": "CANDIDATE"
         },
         {
+          "linear_a": "*401+*304",
+          "reading": "ruqqû pidri",
+          "gloss": "aromatic ointment compounded with fat (*401 with *304)",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "E+KA",
+          "reading": "ḫamr",
+          "gloss": "fermented cream (E with KA)",
+          "confidence": "SPECULATIVE"
+        },
+        {
           "linear_a": "*305",
           "reading": null,
           "gloss": "personnel-category logogram, a counted class of persons",
           "confidence": "PROBABLE"
         }
       ],
-      "translation": "The queen/royal establishment: *401+*304; qab of RE and PU 1¼; qab of RE, a fraction […] 3; E+KA, a fraction; fermenting dye (MI+JA+KA) ⅕; personnel (*305) 90; *341+PI 100; PA₃+QE 100.",
-      "notes": "The upper left is broken. The 3 stands at a break; 90 and the two hundreds are whole.",
+      "translation": "The queen/royal establishment: aromatic ointment compounded with fat (*401+*304) […]; qab of RE and PU 1¼; qab of RE, a fraction […] 3; fermented cream (E+KA), a fraction; fermenting dye (MI+JA+KA) ⅕; personnel (*305) 90; *341+PI 100; PA₃+QE 100.",
+      "notes": "The upper left is broken, and line .1 breaks off after *401+*304, its quantity lost (GORILA I 63). The 3 stands at a break; 90 and the two hundreds are whole.",
       "source": {
         "di Mino": [
           "SA-RA₂",
+          "*401+*304",
+          "E+KA",
           "*305"
         ],
         "GORILA": [
@@ -19947,9 +20035,9 @@
         {
           "linear_a": "QA2+[?]+PU",
           "reading": null,
-          "gloss": "a qab of PU (the measuring cup with its commodity)",
+          "gloss": "a qab of madder (QA2 in the cup, with PU)",
           "confidence": "CANDIDATE",
-          "note": "A 510, QA written inside the cup that HT 31 labels QA-PA₃ qab, Hebrew qab, with PU for the commodity measured. PU has no reading and stands alone on line 7."
+          "note": "A 510, QA written inside the cup labelled QA-PA₃ qab on HT 31, Hebrew qab, with PU for the commodity measured. PU, madder, stands alone on line 7."
         },
         {
           "linear_a": "QA2+[?]+RE",
@@ -19987,13 +20075,19 @@
           "note": "kilʾu 'what is held back', √k-l-ʾ. The 30 is the balance of 100 less 70."
         },
         {
+          "linear_a": "E+KA",
+          "reading": "ḫamr",
+          "gloss": "fermented cream (E with KA)",
+          "confidence": "SPECULATIVE"
+        },
+        {
           "linear_a": "PU",
-          "reading": "puwat (abbr.)",
-          "gloss": "madder (Rubia tinctorum, red dye; abbreviation), 1/8",
+          "reading": "puwat",
+          "gloss": "madder, a red dye (abbreviation), ⅛",
           "confidence": "CANDIDATE"
         }
       ],
-      "translation": "Tablet of the account. The queen/royal establishment: fermenting purple […]; […] ⅓. Ghee; grain 200[…]; E+[…] 2 and a fraction; a qab of PU ≈⅙; a qab of RE ¼; violet purple 245; raisins 100, delivered 70, owed 30; E+KA ¹⁄₁₆; PU ⅛.",
+      "translation": "Tablet of the account. The queen/royal establishment: fermenting purple […]; […] ⅓. Ghee; grain 200[…]; E+[…] 2 and a fraction; a qab of madder ≈⅙; a qab of RE ¼; violet purple 245; raisins 100, delivered 70, owed 30; fermented cream (E+KA), a fraction (K); PU ⅛.",
       "notes": "Page tablet HM 22, 5.0 × 7.6 × 0.9 cm, from magazine 59 of the Villa, LM IB (GORILA I, 64–65). Seven lines on one face. Montecchi groups it with HT 12, 23, 28, 30, 32, 33, 35, 38 and 60, Villa tablets of mixed goods in small quantities (2010, 18, 34). A large flake is lost from the upper middle, taking the end of the second line. Of the 200 one hundred-circle is whole and the other stands at the edge of the lost surface. On line 6 the 70 is written over an erasure, and seven unit strokes under the 30 are erased.\n\nDA-JU-TE · SI-*516 · stand on line 1 with no numeral, and SA-RA₂ opens the first section after them. In these two words the tablet names itself: dalt- 'tablet' before SIPRU 'account, register', as lists at Ugarit open with spr 'list, inventory' (DULAT 756). √d-l-t is the door leaf and, of written matter, the tablet. Phoenician has hdlt hnḥšt … ktbt 'this bronze tablet I inscribed' (KAI 43:12–13), and Punic enters a man bdlt 'in the tablet' of a household (CIS i 5522) and knows a spr hdlht 'scribe of the tablets' (CIS i 3104; Krahmalkov 2000, 149), dlt and spr together as here. A Lachish letter reports ktbty ʿl hdlt 'I have written on the dlt' (4:3; AHI 1.004), and the dĕlātôt of Jeremiah's scroll are its columns (Jer 36:23; HALOT 223–24). Ugarit has a school tablet labelled dlt on its reverse, and Greek took the word as δέλτος 'writing tablet', Cypriot δάλτος (Masson 1967, 61–65).\n\nUnder SA-RA₂ 'the queen' come the two purples, ghee, grain and two measured goods. MI+JA+KA has lost its quantity with the flake; MI+JA+I is booked whole at 245, as Ugarit counts its violet purple by the hundred, and the qab entries take fractions of the cup. E on line 3 is followed by a divider and no numeral, before a list of logograms that includes E again (Schoep 2002, 133). Line 6 balances: raisins 100, PA₃ 70, KI-RO 30. Peruzzi read PA₃ from this line as the delivery, Linear B a-pu-do-si, 70 handed over and 30 remaining (apud Schrijver 2014, 7); Killen doubted the 30, since the strokes under it may not be erased (Montecchi 2008, 317). SA-RA₂ and KI-RO hold parallel positions on HT 30 and HT 34 (Schoep 2002, 164): what is due to the queen, and the part of it withheld. A hundred of raisins is the gift Abigail brings David (1 Sam 25:18).\n\nRivals: 'door', a place of issue, and 'gate'. The dual of dlt is a town's gates (Deut 3:5; HALOT 223) and a Neo-Babylonian prebend is counted by the 'door' (CAD D 56), but the gate itself is another word, Ugaritic ṯġr (DULAT 888), and a Phoenician builder sets hšʿr z whdlht 'this gate and its doors' apart (KAI 18:3). Younger takes DA-JU-TE as 'from DA-JU', a place he compares with Linear B da-wo in the Mesara, and the tablet as assessments sent to SA-RA₂ (2023).",
       "source": {
         "di Mino": [
@@ -20003,7 +20097,8 @@
           "E",
           "GRA",
           "SA+MU+KU",
-          "KI-RO"
+          "KI-RO",
+          "E+KA"
         ],
         "GORILA I, 64–65": [
           "DA-JU-TE"
@@ -20530,11 +20625,11 @@
         {
           "linear_a": "*336",
           "reading": "(logogram)",
-          "gloss": "quadruped / equid or canine livestock (logogram): 2",
-          "confidence": "CANDIDATE"
+          "gloss": "quadruped (logogram)",
+          "confidence": "SPECULATIVE"
         }
       ],
-      "translation": "[…]RA · ʿAmmaya: cyperus 6; cyperus ¼; quadruped livestock (*336) 2; cyperus ¹⁄₁₆; figs ¼; sanctuary personnel 2; cyperus […]",
+      "translation": "[…]RA · ʿAmmaya: cyperus 6; cyperus ¼; quadruped (*336) 2; cyperus ¹⁄₁₆; figs ¼; sanctuary personnel 2; cyperus […]",
       "notes": "The left edge and the bottom are broken; the 6 meets the upper break and the last CYP is cut.",
       "source": {
         "di Mino": [
@@ -20799,10 +20894,10 @@
       "support": "Tablet",
       "words": [
         {
-          "linear_a": "CAP",
+          "linear_a": "CAPm+KU",
           "reading": null,
-          "gloss": "goat (livestock logogram)",
-          "confidence": "CANDIDATE"
+          "gloss": "he-goat of the KU kind (CAPm with KU): 1 on .2, 1 on .4",
+          "confidence": "SPECULATIVE"
         },
         {
           "linear_a": "MA-DI",
@@ -20829,10 +20924,10 @@
           "confidence": "PROBABLE"
         },
         {
-          "linear_a": "SUS",
-          "reading": null,
-          "gloss": "pig (livestock logogram)",
-          "confidence": "PROBABLE"
+          "linear_a": "SUS+SI+RE",
+          "reading": "šiʾr",
+          "gloss": "pig for meat (SUS with SI and RE): 1",
+          "confidence": "SPECULATIVE"
         },
         {
           "linear_a": "PA-TA-DA",
@@ -20847,21 +20942,24 @@
           "confidence": "CONFIRMED"
         }
       ],
-      "translation": "[…] ]A[…] ]RU: goat (CAPm+KU) 1; Maʾdi: ram 1; ewe[…] ]-NE 1; Kubānu: pig (SUS+SI+RE) 1; Patada[…] ]1. Total: goat (CAPm+KU) 1; rams 5; ewes 3.",
-      "notes": "The top and the left side are broken. GORILA prints PA-TA-DA[ (I 319); the edge beside DA looks original on the photograph and drawing. The final 3 stands at a chipped corner.",
+      "translation": "[…] ]A[…] ]RU: he-goat of the KU kind (CAPm+KU) 1; Maʾdi: ram 1; ewe[…] ]-NE 1; Kubānu: pig for meat (SUS+SI+RE) 1; Patada[…] ]1. Total: he-goat of the KU kind (CAPm+KU) 1; rams 5; ewes 3.",
+      "notes": "The top and the left side are broken. GORILA prints PA-TA-DA[ (I 319); the edge beside DA looks original on the photograph and drawing. The final 3 stands at a chipped corner. CAPm+KU stands on .2 and .4, SUS+SI+RE on .3 (GORILA I 319; Schoep 2002, 123).",
       "source": {
         "di Mino": [
-          "CAP",
+          "CAPm+KU",
           "MA-DI",
           "*21M",
           "*21F",
           "KU-PA₃-NU",
-          "SUS",
+          "SUS+SI+RE",
           "PA-TA-DA",
           "KU-RO"
         ],
         "GORILA": [
           "PH(?)31a"
+        ],
+        "Schoep 2002": [
+          "CAPm+KU"
         ]
       },
       "confidence": "SPECULATIVE",
@@ -20902,14 +21000,15 @@
           "confidence": "PROBABLE"
         },
         {
-          "linear_a": "SUS",
-          "reading": null,
-          "gloss": "pig (livestock logogram)",
-          "confidence": "PROBABLE"
+          "linear_a": "SUS+SI",
+          "reading": "šiʾr",
+          "gloss": "pig for meat (SUS+SI), broken after SI",
+          "confidence": "SPECULATIVE",
+          "note": "No lexicon entry of its own: SI set in the pig sign reads šiʾr 'flesh, meat' as in QI+SI (ZA 9), and on PH 31a the word stands spelled out in SUS+SI+RE. GORILA I 319 prints no RE here."
         }
       ],
-      "translation": "[…] ]she-goats 2; ewe 1; ]-DU-RI: he-goat 1; TU-[…] ]NE: he-goat 1; she-goats 5; the attendant: ram[…] 1; [?]-RU-MA-TI: ram; pig (SUS+SI)[…] ]-A-MI-DA-O: ram 1.",
-      "notes": "The top and both sides are broken. Strokes of an unidentified sign stand before RU-MA-TI and after TU.",
+      "translation": "[…] ]she-goats 2; ewe 1; ]-DU-RI: he-goat 1; TU-[…] ]NE: he-goat 1; she-goats 5; the attendant: ram[…] 1; [?]-RU-MA-TI: ram; pig for meat (SUS+SI)[…] ]-A-MI-DA-O: ram 1.",
+      "notes": "The top and both sides are broken. Strokes of an unidentified sign stand before RU-MA-TI and after TU. GORILA's note reads .4 as perhaps opening with CAPm+KU 1 before [•]-RU-MA-TI (I 319).",
       "source": {
         "di Mino": [
           "*22F",
@@ -20917,7 +21016,7 @@
           "*22M",
           "TE-RI",
           "*21M",
-          "SUS"
+          "SUS+SI"
         ],
         "GORILA": [
           "PH(?)31b"
@@ -20931,16 +21030,23 @@
       "support": "Tablet",
       "words": [
         {
+          "linear_a": "MA+MA",
+          "reading": null,
+          "gloss": "a kind of wool (MA doubled), with the fraction DD",
+          "confidence": "SPECULATIVE"
+        },
+        {
           "linear_a": "PA-RA",
           "reading": "bōr",
           "gloss": "lye, the alkali that scours wool",
           "confidence": "SPECULATIVE"
         }
       ],
-      "translation": "]MA+[…] 1; TA[…] ]MA+A 1; MA+MA, a fraction; ]wool (MA+RU), a fraction; lye (PA-RA), a fraction; ]PA[…] ]1.",
+      "translation": "]MA+[…] 1; TA[…] ]MA+A 1; a kind of wool (MA+MA), a fraction; ]wool (MA+RU), a fraction; lye (PA-RA), a fraction; ]PA[…] ]1.",
       "notes": "The left side and the bottom are broken. GORILA dots the first and the last unit (I 291); the three fractions are whole.",
       "source": {
         "di Mino": [
+          "MA+MA",
           "PA-RA"
         ],
         "GORILA": [
@@ -20979,6 +21085,13 @@
           "confidence": "PROBABLE"
         },
         {
+          "linear_a": "QE+GRA+PA",
+          "reading": "qemāḥu parīsu",
+          "gloss": "parīsu-measure of flour (QE with GRA+PA), 4",
+          "confidence": "SPECULATIVE",
+          "note": "QE at the lower left of GRA+PA on .4 (GORILA III 173); A 555, a hapax (Salgarella 2020, 135)."
+        },
+        {
           "linear_a": "KU-PA",
           "reading": "quppa",
           "gloss": "box, basket (standardized container for measured commodity allocations)",
@@ -20997,7 +21110,7 @@
           "confidence": "PROBABLE"
         }
       ],
-      "translation": "Djed-ka-Re the reliable, account: parīsu-measure; ]-RA-MA-SI: wine ½[…] ]E-KU-RU 2¼; JU, a fraction; wine ½; QE+GRA+PA 4; box: parīsu-measure 1; in front: olives 2 […]",
+      "translation": "Djed-ka-Re the reliable, account: parīsu-measure; ]-RA-MA-SI: wine ½[…] ]E-KU-RU 2¼; JU, a fraction; wine ½; parīsu-measure of flour (QE+GRA+PA) 4; box: parīsu-measure 1; in front: olives 2 […]",
       "notes": "The left margin is original at the first line. The middle lines are broken at the left, with traces before RA-MA-SI, and the first ½ is itself cut. The bottom is lost.",
       "source": {
         "di Mino": [
@@ -21007,10 +21120,14 @@
           "VIN",
           "KU-PA",
           "PI-*310-A",
-          "OLIV"
+          "OLIV",
+          "QE+GRA+PA"
         ],
         "GORILA": [
           "ZA11a"
+        ],
+        "Salgarella 2020": [
+          "QE+GRA+PA"
         ]
       },
       "confidence": "SPECULATIVE",
@@ -21302,7 +21419,7 @@
         },
         {
           "linear_a": "*86",
-          "reading": "[logogram]",
+          "reading": "(logogram)",
           "reading_type": "LOGOGRAM",
           "gloss": "ship: its crew, counted after the men",
           "quantity": 20,
@@ -21311,11 +21428,11 @@
         {
           "linear_a": "TI+A",
           "reading": null,
-          "reading_type": "UNKNOWN",
-          "gloss": "unidentified (unread)",
+          "reading_type": "LOGOGRAM",
+          "gloss": "a counted class of people (TI with A): 7",
           "quantity": 7,
-          "confidence": null,
-          "note": "Unread ligature of TI and A in personnel count. No reading."
+          "confidence": "SPECULATIVE",
+          "note": "A 523, TI with A, counted among the classes of men inside KU-RO 110 (GORILA I 151; Salgarella 2020, 80)."
         },
         {
           "linear_a": "VIR+*313b",
@@ -21387,8 +21504,8 @@
           "confidence": "CONFIRMED"
         }
       ],
-      "translation": "Village (KA-PA): men 62; the ship's crew (*86) 20; TI+A 7; men of the class VIR+*313b 18; wardens 4. Total: 110. Royal establishment (SA-RA₂): cyperus 5, figs 3⅙, 2; servants of the table (*318-*306) 11: cyperus (double mina), figs (double mina) 14½, figs ⅕.",
-      "notes": "Recto of HT 94b. The five personnel lines sum to 111 against the inscribed KU-RO 110 (Schoep 2002, 160 n. 242). A numeral 2 follows the fig entry on its own line. TI+A is unread.",
+      "translation": "Village (KA-PA): men 62; the ship's crew (*86) 20; a class of people (TI+A) 7; men of the class VIR+*313b 18; wardens 4. Total: 110. Royal establishment (SA-RA₂): cyperus 5, figs 3⅙, 2; servants of the table (*318-*306) 11: cyperus (double mina), figs (double mina) 14½, figs ⅕.",
+      "notes": "Recto of HT 94b. The five personnel lines sum to 111 against the inscribed KU-RO 110 (Schoep 2002, 160 n. 242). A numeral 2 follows the fig entry on its own line. TI+A is a class of people counted with the men; neither of its signs is read in the group.",
       "source": "GORILA"
     },
     "HT99b": {
@@ -21400,11 +21517,17 @@
       "confidence": "CANDIDATE",
       "words": [
         {
-          "linear_a": "SI+SE-NI",
+          "linear_a": "SI+SE",
           "reading": "ṣiṣe",
-          "gloss": "the salt-works, with the fig sign NI: figs",
-          "quantity": 6,
+          "gloss": "the salt-works",
           "confidence": "SPECULATIVE"
+        },
+        {
+          "linear_a": "NI",
+          "reading": null,
+          "gloss": "figs: 6",
+          "quantity": 6,
+          "confidence": "CONFIRMED"
         },
         {
           "linear_a": "DA-SI-*118",
@@ -21830,25 +21953,18 @@
       "support": "Nodule",
       "words": [
         {
-          "linear_a": "*316+KI",
-          "reading": "kiššanu",
-          "gloss": "bean/legume (*316 kiššanu with phonetic complement KI confirming /ki-/ onset; A 640)",
-          "confidence": "SPECULATIVE"
-        },
-        {
-          "linear_a": "DA+RO",
-          "reading": "damʿu rōʾš",
-          "gloss": "first-grade/principal share (A 501, nodule countermark paired with *316+KI legume)",
+          "linear_a": "A-KI-DA-RO",
+          "reading": "ha-Qidaru",
+          "gloss": "personal name, 'the Dark'",
           "confidence": "SPECULATIVE"
         }
       ],
-      "translation": "Legume (*316+KI) // principal share (DA+RO).",
+      "translation": "ha-Qidaru (A-KI-DA-RO).",
       "confidence": "SPECULATIVE",
-      "notes": "LM IB hanging nodule from Khania stamped by seal CMS V Supp. 1A no. 153 ('bull'), pairing *316+KI (A 640, kiššanu 'legume' with phonetic complement KI confirming the /ki-/ onset) on face α with DA+RO (A 501, damʿu rōʾš 'first-grade/principal share') on face γ. Together with its identical twin KHWa1002, it defines Khania's legume-bureau nodule pairing. GORILA (III 104) prints the two faces as one group A-KI-DA-RO, while Salgarella (2020, 63 n. 50, 93, 131) notes the two-sign classification A 640 + A 501; rivals treat KI as a grade adjunct (kīnu 'standard-grade') or DA+RO as an unidentified official or toponym monogram.",
+      "notes": "LM IB hanging nodule from Khania with one word across two faces, A-KI (A 640) on face α and DA-RO (A 501) on face γ, as GORILA prints it, A-KI-DA-RO (III 104; Salgarella 2020, 63 n. 50, 131). The article ha- with KI-DA-RO Qidaru 'Dark', a name in the lists of people HT 47a and HT 117a. KHWa1002 carries the same text.",
       "source": {
         "di Mino": [
-          "*316+KI",
-          "DA+RO"
+          "A-KI-DA-RO"
         ],
         "GORILA": [
           "KHWa1001"
@@ -21860,25 +21976,18 @@
       "support": "Nodule",
       "words": [
         {
-          "linear_a": "*316+KI",
-          "reading": "kiššanu",
-          "gloss": "bean/legume (*316 kiššanu with phonetic complement KI confirming /ki-/ onset; A 640)",
-          "confidence": "SPECULATIVE"
-        },
-        {
-          "linear_a": "DA+RO",
-          "reading": "damʿu rōʾš",
-          "gloss": "first-grade/principal share (A 501, nodule countermark paired with *316+KI legume)",
+          "linear_a": "A-KI-DA-RO",
+          "reading": "ha-Qidaru",
+          "gloss": "personal name, 'the Dark'",
           "confidence": "SPECULATIVE"
         }
       ],
-      "translation": "Legume (*316+KI) // principal share (DA+RO).",
+      "translation": "ha-Qidaru (A-KI-DA-RO).",
       "confidence": "SPECULATIVE",
-      "notes": "Hanging nodule from Khania stamped by seal CMS V Supp. 1A no. 153 ('bull'), identical twin to KHWa1001 in Khania's legume-bureau pairing: *316+KI (A 640, kiššanu 'legume') on face α and DA+RO (A 501, damʿu rōʾš 'first-grade/principal share') on face γ (GORILA III 104; Salgarella 2020, 93, 131). See KHWa1001.",
+      "notes": "LM IB hanging nodule from Khania stamped by the seal CMS V Supp. 1A no. 153, a bull (SigLA), with the text of KHWa1001: A-KI (A 640) on face α and DA-RO (A 501) on face γ, one word, A-KI-DA-RO (GORILA III 104; Salgarella 2020, 63 n. 50, 131). See KHWa1001.",
       "source": {
         "di Mino": [
-          "*316+KI",
-          "DA+RO"
+          "A-KI-DA-RO"
         ],
         "GORILA": [
           "KHWa1002"
@@ -21891,14 +22000,14 @@
       "words": [
         {
           "linear_a": "SA-VIN",
-          "reading": "śakaru-wayn",
-          "gloss": "strong drink and wine, or SA-qualified wine (SA juxtaposed with VIN)",
+          "reading": "šakār",
+          "gloss": "intoxicating wine (SA with VIN)",
           "confidence": "SPECULATIVE"
         }
       ],
-      "translation": "Strong drink and wine / SA-qualified wine: 9.",
+      "translation": "Intoxicating wine (SA-VIN) 9.",
       "confidence": "SPECULATIVE",
-      "notes": "Verso of HT114a (HT Scribe 4, Casa Room 9, LM IB), recording a single entry SA-VIN 9 (A 522) opposite the recto's five-commodity disbursement for Kret(a) and the queen / royal establishment (grain 10, oil 7, figs 1, wine 1, young bull 3). SA-VIN recurs intact at Zakros (ZA15a .1, contrasting with ME-VIN .3); whether SA here reads śakaru 'strong drink/beer' or marks a cross-commodity administrative grade (as in HIDE+SA on MA4a) remains open.",
+      "notes": "Verso of HT114a (HT Scribe 4, Casa Room 9, LM IB), recording a single entry SA-VIN 9 (A 522) opposite the recto's five-commodity disbursement for Kret(a) and the queen / royal establishment (grain 10, oil 7, figs 1, wine 1, young bull 3). A 522 recurs at Zakros, ZA 15a .1, where ME-VIN heads the second section on .3 (Salgarella 2020, 120).",
       "source": {
         "di Mino": [
           "SA-VIN"
@@ -21913,41 +22022,55 @@
       "support": "Tablet",
       "words": [
         {
-          "linear_a": "TA-HIDE+B",
-          "reading": "(logogram)",
-          "gloss": "TA-prefixed hide (AB 180) with B (⅕, A 702) sub-unit weight/size or grade rider (A 602)",
+          "linear_a": "TA",
+          "reading": "ṯa(ġ)ra",
+          "gloss": "wardens, heading the hide line",
+          "confidence": "CANDIDATE"
+        },
+        {
+          "linear_a": "HIDE+B",
+          "reading": null,
+          "gloss": "hide of the B size (HIDE with B): 15",
           "confidence": "SPECULATIVE"
         },
         {
           "linear_a": "HIDE+L",
-          "reading": "(logogram)",
-          "gloss": "hide (AB 180) with L (A 709) sub-unit weight/size or grade rider (A 603)",
+          "reading": null,
+          "gloss": "hide of the L size (HIDE with L): 120",
           "confidence": "SPECULATIVE"
         },
         {
           "linear_a": "HIDE+SA+L",
-          "reading": "(logogram)",
-          "gloss": "SA-graded hide (AB 180 + infixed SA) with L (A 709) rider (A 601)",
+          "reading": "šalḫ",
+          "gloss": "untreated hide of the L size (HIDE with SA and L): 53",
           "confidence": "SPECULATIVE"
         },
         {
           "linear_a": "HIDE+SA+B",
-          "reading": "(logogram)",
-          "gloss": "SA-graded hide (AB 180 + infixed SA) with B (⅕, A 702) rider (A 600)",
+          "reading": "šalḫ",
+          "gloss": "untreated hide of the B size (HIDE with SA and B): 30",
           "confidence": "SPECULATIVE"
         }
       ],
-      "translation": "TA-prefixed hide (+B): 15; hide (+L): 120; SA-graded hide (+L): 53; SA-graded hide (+B): 30.",
+      "translation": "The wardens: hides of the B size (HIDE+B) 15; hides of the L size (HIDE+L) 120; untreated hides of the L size (HIDE+SA+L) 53; untreated hides of the B size (HIDE+SA+B) 30.",
       "confidence": "SPECULATIVE",
-      "notes": "Intact MM IIIB Malia hide ledger totaling 218 hides across four lines (no KU-RO total line), exhibiting Malia's complete 2×2 hide-grading matrix (±SA × {B, L}, GORILA A 600–603; Salgarella 2020, 121): TA-HIDE+B 15, HIDE+L 120, HIDE+SA+L 53, HIDE+SA+B 30. Plain HIDE+B (without TA) appears on companion tablets MA6a (35) and MA6c (4). Because all four categories are counted in whole integers, the fraction riders B (A 702, ⅕) and L (A 709, value open) likely mark standardized cut, weight, or quality grades rather than partial skins; the initial TA on line 1 may denote a wardens'/supervisors' (ṯa(ġ)ra) allocation or a finishing grade.",
+      "notes": "MA 4a .1 is one line of hide entries with no total: TA standing apart, then HIDE+B 15, HIDE+L 120, HIDE+SA+L 53 and HIDE+SA+B 30 (GORILA I 273); SigLA reads TA and A602 as two logograms. SA, set inside the hide sign (A 600–601; Salgarella 2020, 121), writes šalḫ, the untreated skin; B and L at the lower right are two sizes of hide. HIDE+B recurs on MA 6a (35) and MA 6c (4[). Corazza et al. class MA 4 among doubtful Linear A inscriptions (2021, 2, Table 1).",
       "source": {
         "di Mino": [
-          "TA-HIDE+B",
+          "TA",
+          "HIDE+B",
           "HIDE+L",
           "HIDE+SA+L",
           "HIDE+SA+B"
         ],
         "GORILA": [
+          "MA4a"
+        ],
+        "Salgarella 2020": [
+          "HIDE+SA+L",
+          "HIDE+SA+B"
+        ],
+        "Corazza et al. 2021": [
           "MA4a"
         ]
       }
@@ -22008,25 +22131,25 @@
         {
           "linear_a": "*413+SU",
           "reading": null,
-          "gloss": "one-handled spouted/beaked pouring jug (*413VAS) with inscribed SU (A 660, vessel logogram)",
+          "gloss": "one-handled jug (*413VAS with SU)",
           "confidence": "SPECULATIVE"
         },
         {
           "linear_a": "*412+E",
           "reading": null,
-          "gloss": "one-handled ewer (*412VAS, LB *205VAS a-te-we profile) of E (¼, A 704) capacity size (A 658)",
-          "confidence": "CANDIDATE"
+          "gloss": "one-handled ewer of quarter size (*412VAS with E)",
+          "confidence": "SPECULATIVE"
         },
         {
           "linear_a": "*412+F",
           "reading": null,
-          "gloss": "one-handled ewer (*412VAS, LB *205VAS a-te-we profile) of F (⅛, A 705) capacity size (A 659)",
-          "confidence": "CANDIDATE"
+          "gloss": "one-handled ewer of eighth size (*412VAS with F)",
+          "confidence": "SPECULATIVE"
         }
       ],
-      "translation": "Pomegranates (RU): SU-jugs (*413+SU) 2; ¼-capacity ewers (*412+E) 4; ⅛-capacity ewers (*412+F) 4.",
+      "translation": "Pomegranates (RU): jugs with SU (*413+SU) 2; quarter-size ewers (*412+E) 4; eighth-size ewers (*412+F) 4[…].",
       "confidence": "SPECULATIVE",
-      "notes": "Face a of the MM IIIB four-sided clay bar MA 10 from Malia (paired with MA 10b and MA 10c; GORILA V 52–53). RU stands before a word divider at the head of the face—paralleling the unread personal name DU-PI-TE-WA on face b—followed by three intact vessel counts (2 + 4 + 4 = 10 vessels). The paired ewers *412+E (A 658) and *412+F (A 659) inscribe the capacity fractions E (¼, A 704) and F (⅛, A 705) in descending order.",
+      "notes": "Face a of the MM IIIB four-sided clay bar MA 10 from Malia (paired with MA 10b and MA 10c; GORILA V 52–53). RU stands before a word divider at the head of the face—paralleling the unread personal name DU-PI-TE-WA on face b—followed by three vessel counts, 2, 4 and 4[, the last broken at the right (GORILA V 53). The ewers *412+E (A 658) and *412+F (A 659) hold the fractions E (¼, A 704) and F (⅛, A 705), the larger first.",
       "source": {
         "di Mino": [
           "RU",
@@ -22053,31 +22176,31 @@
         {
           "linear_a": "*405+Ω",
           "reading": null,
-          "gloss": "two-handled tapering bucket/hydria (*405VAS, LB *212VAS u-do-ro profile) with inscribed Ω (A 655, vessel logogram)",
+          "gloss": "two-handled tapering bucket (*405VAS with Ω)",
           "confidence": "SPECULATIVE"
         },
         {
           "linear_a": "*412+E",
           "reading": null,
-          "gloss": "one-handled ewer (*412VAS, LB *205VAS a-te-we profile) of E (¼, A 704) capacity size (A 658)",
-          "confidence": "CANDIDATE"
+          "gloss": "one-handled ewer of quarter size (*412VAS with E)",
+          "confidence": "SPECULATIVE"
         },
         {
           "linear_a": "*404+A",
           "reading": null,
-          "gloss": "one-handled tapering cup/beaker (*404VAS) with inscribed A (A 654, vessel logogram)",
+          "gloss": "one-handled straight-sided cup (*404VAS with A)",
           "confidence": "SPECULATIVE"
         },
         {
           "linear_a": "TI+*412VAS",
-          "reading": null,
-          "gloss": "TI-qualified one-handled ewer (AB 37 TI juxtaposed with *412VAS, A 524)",
+          "reading": "tiʾin",
+          "gloss": "one-handled ewer of figs (TI with *412VAS)",
           "confidence": "SPECULATIVE"
         }
       ],
-      "translation": "DU-PI-TE-WA: Ω-hydria (*405+Ω) 1; ¼-capacity ewers (*412+E) 3[…]; […]4; A-cups (*404+A) 2; TI-ewers (TI+*412VAS) 2.",
+      "translation": "DU-PI-TE-WA: bucket with Ω (*405+Ω) 1; quarter-size ewers (*412+E) 3; ewer (412VAS) […]; […]4; cups with A (*404+A) 2; ewers of figs (TI+*412VAS) 2 […].",
       "confidence": "SPECULATIVE",
-      "notes": "Face b of the MM IIIB four-sided clay bar MA 10 from Malia (paired with MA 10a and MA 10c; GORILA V 52–53). The opening personal name DU-PI-TE-WA—broken at the left edge with DU and PI dotted—is a sole attestation and remains unread. Damage interrupts the middle register between the incomplete numeral 3[ after *412+E and ]4 on the following line, leaving it uncertain whether ]4 continues that count or belongs to a lost vessel entry.",
+      "notes": "Face b of the MM IIIB four-sided clay bar MA 10 from Malia (paired with MA 10a and MA 10c; GORILA V 52–53). The opening personal name DU-PI-TE-WA—broken at the left edge with DU and PI dotted—is a sole attestation and remains unread. After *412+E 3 on line .1 GORILA reads a dotted 412VAS, broken, with a vessel handle at the right (GORILA V 52, 314); line .2 opens with ]4, its entry lost.",
       "source": {
         "di Mino": [
           "*405+Ω",
@@ -22114,8 +22237,8 @@
         },
         {
           "linear_a": "OLE+E",
-          "reading": "šamnu + E",
-          "gloss": "E-qualified olive oil (OLE ligatured with syllabogram AB 38 E, not fraction A 704)",
+          "reading": "ḥemʾat",
+          "gloss": "ghee (OLE with E)",
           "confidence": "SPECULATIVE"
         },
         {
@@ -22137,9 +22260,9 @@
           "confidence": "CANDIDATE"
         }
       ],
-      "translation": "[…] Grain ¼; standard-grade oil (OLE+KI) ¼; anointing oil (OLE+MI) ½; E-qualified oil (OLE+E) ½; fat/tallow (*304) 1½; olives 3; TU-qualified olives (*OLIV+TU) ⅜.",
+      "translation": "[…] Grain ¼; standard-grade oil (OLE+KI) ¼; anointing oil (OLE+MI) ½; ghee (OLE+E) ½; fat/tallow (*304) 1½; olives 3; TU-qualified olives (*OLIV+TU) ⅜.",
       "confidence": "SPECULATIVE",
-      "notes": "Commodity ledger from the Villa Magazine (LM IB), broken at the top above a horizontal ruling line where the heading is lost. Seven agricultural and oil-register entries survive with complete fractional and integer quantities: grain ¼, three qualified olive oils (OLE+KI ¼, OLE+MI ½, OLE+E ½), fat/tallow (*304, pidru) 1½, olives 3, and TU-qualified olives (*OLIV+TU) ⅜. In OLE+E (A 613), OLE fuses with syllabogram AB 38 E rather than the capacity fraction A 704.",
+      "notes": "Commodity ledger from the Villa Magazine (LM IB), broken at the top above a horizontal ruling line where the heading is lost. Seven agricultural and oil-register entries survive with complete fractional and integer quantities: grain ¼, two qualified olive oils (OLE+KI ¼, OLE+MI ½), ghee (OLE+E ½), fat/tallow (*304, pidru) 1½, olives 3, and TU-qualified olives (*OLIV+TU) ⅜. In OLE+E (A 613), OLE fuses with syllabogram AB 38 E rather than the capacity fraction A 704.",
       "source": {
         "di Mino": [
           "GRA",
@@ -22295,7 +22418,7 @@
         {
           "linear_a": "GRA+L2",
           "reading": null,
-          "gloss": "grain (GRA) measured/graded in the L2 (¹⁄₂₀, A 709-2) sub-unit ration scale (A 585)",
+          "gloss": "a twentieth of the grain measure (GRA with L2), 230",
           "confidence": "SPECULATIVE"
         },
         {
@@ -22306,15 +22429,18 @@
           "note": "Unread ligature combining unresolved sign *330 with DA."
         }
       ],
-      "translation": "[…] Grain (GRA+L2) 230. *330+DA (unread) 113.",
+      "translation": "[…] A twentieth of the grain measure (GRA+L2) 230. *330+DA (unread) 113.",
       "confidence": "SPECULATIVE",
-      "notes": "Two-register commodity ledger from the Villa Magazine (LM IB), broken at the top above GRA+L2 230 and divided by a horizontal ruling line before *330+DA 113. GRA+L2 (A 585) pairs grain with the L2 (¹⁄₂₀, A 709-2) sub-unit ration scale. The second entry, *330+DA, combines unresolved sign *330 with DA and remains unread.",
+      "notes": "Two-register commodity ledger from the Villa Magazine (LM IB), broken at the top above GRA+L2 230 and divided by a horizontal ruling line before *330+DA 113 (GORILA I 39). GRA+L2 (A 585) carries the fraction L2, 1/20 (Corazza et al. 2021, 8). The second entry, *330+DA, combines unresolved sign *330 with DA and remains unread.",
       "source": {
         "di Mino": [
           "GRA+L2"
         ],
         "GORILA": [
           "HT22"
+        ],
+        "Corazza et al. 2021": [
+          "GRA+L2"
         ]
       }
     },
@@ -22460,7 +22586,7 @@
         {
           "linear_a": "*401+*304",
           "reading": "ruqqû pidri",
-          "gloss": "aromatic preparation (*401) compounded with fat/tallow (*304), or a *401 vessel carrying *304",
+          "gloss": "aromatic ointment compounded with fat (*401 with *304)",
           "confidence": "CANDIDATE"
         },
         {
@@ -22470,9 +22596,9 @@
           "confidence": "CANDIDATE"
         }
       ],
-      "translation": "Cyperus 2; pressed oil (*308) ½; purple dye (MI+JA+RU) ½; ⅓; *335[…] ⅓; account (*516) ¹⁄₁₆; aromatic fat/tallow preparation (*401+*304) ⅕; aromatic preparation (*401+RU) W […]; aromatic preparation (*401+RU) W […].",
+      "translation": "Cyperus 2; pressed oil (*308) ½; purple dye (MI+JA+RU) ½; ⅓; *335[…] ⅓; account (*516) ¹⁄₁₆; aromatic ointment compounded with fat (*401+*304) ⅕; aromatic preparation (*401+RU) W […]; aromatic preparation (*401+RU) W […].",
       "confidence": "CANDIDATE",
-      "notes": "Aromatic and dye-commodity ledger by KH Scribe 1 from Khania (LM IB), damaged along the right edge and broken at the bottom. Records cyperus 2, pressed oil (*308) ½, murex purple dye (MI+JA+RU) ½, an orphaned fraction ⅓, damaged *335[ with ⅓, the transaction logogram *516 (šipru 'account') before ¹⁄₁₆, the compound aromatic fat/tallow preparation *401+*304 (ruqqû pidri) ⅕, and two entries of *401+RU (aromatic preparation with phonetic complement RU), each followed by fraction sign W (A 710) at a surface break.",
+      "notes": "Aromatic and dye-commodity ledger by KH Scribe 1 from Khania (LM IB), every line broken at the left, lines .2–.4 at the right too, and the bottom lost (GORILA III 41). Records cyperus 2, pressed oil (*308) ½, murex purple dye (MI+JA+RU) ½, an orphaned fraction ⅓, damaged *335[ with ⅓, the transaction logogram *516 (šipru 'account') before ¹⁄₁₆, the aromatic ointment compounded with fat, *401+*304 (ruqqû pidri), ⅕, and two entries of *401+RU, on .3 and .4 (aromatic preparation with phonetic complement RU), each followed by fraction sign W (A 710) at a surface break.",
       "source": {
         "di Mino": [
           "CYP",
@@ -22576,8 +22702,8 @@
         {
           "linear_a": "*316",
           "reading": "kiššanu",
-          "gloss": "bean or legume; food commodity in ration allocations",
-          "confidence": "CANDIDATE"
+          "gloss": "a leguminous plant",
+          "confidence": "SPECULATIVE"
         },
         {
           "linear_a": "JA",
@@ -22841,8 +22967,8 @@
         },
         {
           "linear_a": "*188+KU",
-          "reading": "buṭnu + KU",
-          "gloss": "KU-qualified terebinth/pistachio product",
+          "reading": "quṭāru",
+          "gloss": "terebinth incense",
           "confidence": "SPECULATIVE"
         },
         {
@@ -22859,7 +22985,7 @@
           "confidence": "CANDIDATE"
         }
       ],
-      "translation": "Flask (kakkub) · Dīnāyu ⅛; · cloth (WA) ⅓; KU-qualified terebinth product (*188+KU) ⅜; SA-PO: seed-grain (ZE) ¹⁄₁₆.",
+      "translation": "Flask (kakkub) · Dīnāyu ⅛; · cloth (WA) ⅓; terebinth incense (*188+KU) ⅜; SA-PO: seed-grain (ZE) ¹⁄₁₆.",
       "confidence": "SPECULATIVE",
       "notes": "Intact fractional ledger by HT Scribe 10 from the Villa Magazine (GORILA I 33), headed by KA-KU-PA (kakkub 'flask'). SA-PO (PO dotted over an erasure) stands in the final entry slot before ZE ¹⁄₁₆ and remains unread; GORILA records SA · E as a weaker reading.",
       "source": {
@@ -23129,8 +23255,8 @@
         },
         {
           "linear_a": "OLE+QIf",
-          "reading": null,
-          "gloss": "olive oil subtype (A 611, OLE ligatured with QIf)",
+          "reading": "ḥilb",
+          "gloss": "choicest olive oil (OLE with *21F)",
           "confidence": "SPECULATIVE"
         },
         {
@@ -23147,14 +23273,14 @@
         },
         {
           "linear_a": "OLE+KI+U",
-          "reading": "šamnu kīnu ʿuṣār",
-          "gloss": "standard-grade pressed olive oil (compound of OLE+KI and OLE+U)",
+          "reading": "kīnu ʿuṣār",
+          "gloss": "standard-grade pressed olive oil (OLE+KI with U)",
           "confidence": "SPECULATIVE"
         },
         {
           "linear_a": "OLE+KI+ME",
-          "reading": "šamnu kīnu + ME",
-          "gloss": "standard-grade olive oil (OLE+KI) qualified by ME",
+          "reading": "kīnu mesek",
+          "gloss": "blended standard-grade olive oil (OLE+KI with ME)",
           "confidence": "SPECULATIVE"
         },
         {
@@ -23201,9 +23327,9 @@
           "confidence": "SPECULATIVE"
         }
       ],
-      "translation": "[…]ZA-*321: standard oil (OLE+KI) 15¼; pressed oil (OLE+U) 22; NE-KI 5; oil (OLE+QIf) 3½; anointing oil (OLE+MI); pressed oil (OLE+U) 7½. A-DU-[…]: standard oil (OLE+KI) 51; standard pressed oil (OLE+KI+U) 2⅕; standard oil (OLE+KI+ME) 1; oil (OLE+QIf) 4½; olives 4. A-DA: pressed oil (OLE+U) 21; anointing oil (OLE+MI) 2; Qō-Addua: oil 7⅕. A-KU-TU-*361[…]: owed (KI) 5; purified oil (OLE+TU) 1.",
+      "translation": "[…]ZA-*321: standard oil (OLE+KI) 15¼; pressed oil (OLE+U) 22; NE; standard oil (OLE+K[I]) 5; choicest oil (OLE+QIf) 3½; anointing oil (OLE+MI); pressed oil (OLE+U) 7½. A-DU-[…]: standard oil (OLE+KI) 51; standard pressed oil (OLE+KI+U) 2⅕; blended standard oil (OLE+KI+ME) 1; choicest oil (OLE+QIf) 4½; olives 4[…]. A-DA: pressed oil (OLE+U) 21; anointing oil (OLE+MI) 2[…]; Qō-Addua: oil 7⅕. A-KU-TU-*361[…]: owed (KI) 5; purified oil (OLE+TU) 1.",
       "confidence": "SPECULATIVE",
-      "notes": "Recto of TY3b, an oil ledger divided into four ruled registers (GORILA I 327). Alongside the oil grades on TY3b (OLE+KI, OLE+MI, OLE+NE), face a records OLE+U, OLE+QIf, OLE+KI+U, OLE+KI+ME, OLE+TU, and OLIV. NE-KI reflects a line-break join: GORILA prints NE at the end of line 1 and a damaged OLE+KI with dotted 5 at the start of line 2. A-DA (A dotted in both copies) is a sole attestation and remains unread; the headings ]ZA-*321, A-DU-[?]-[?], and A-KU-TU-*361[ are broken, and OLE+MI in the first section lacks a preserved numeral.",
+      "notes": "Face a of TY 3, an oil ledger in four ruled registers (GORILA I 327); face b is TY3b. Beside the oil grades of face b (OLE+KI, OLE+MI, OLE+NE), face a records OLE+U, OLE+QIf, OLE+KI+U, OLE+KI+ME, OLE+TU, and OLIV. GORILA prints NE at the end of line 1 and a damaged OLE+K[I] with a dotted 5 at the start of line 2, so the corpus's NE-KI joins two lines and is no word. A-DA (A dotted in both copies) is a sole attestation and remains unread; the headings ]ZA-*321, A-DU-[?]-[?], and A-KU-TU-*361[ are broken, and OLE+MI in the first section lacks a preserved numeral. OLIV (.4) and OLE+MI (.5) break after their numerals, 4[ and 2[ (GORILA I 327).",
       "source": {
         "di Mino": [
           "OLE+KI",
@@ -23284,11 +23410,11 @@
         {
           "linear_a": "QA2+[?]+PU",
           "reading": null,
-          "gloss": "qab-measure of PU (measuring cup QA-PA₃ with PU adjunct)",
+          "gloss": "a qab of madder (QA2 in the cup, with PU)",
           "confidence": "CANDIDATE"
         }
       ],
-      "translation": "[…] for (le-); wardens (TA) 2; cyperus (CYP+D) ½; […] grain ½; fat (*304) ¼; cyperus ¼; men (VIR+[?]); figs ¼; cloth length (*312) 1; qab-measure of PU (QA2+[?]+PU) 1.",
+      "translation": "[…] for (le-); wardens (TA) 2; cyperus (CYP+D) ½; […] grain ½; fat (*304) ¼; cyperus ¼; men (VIR+[?]); figs ¼; cloth length (*312) 1; a qab of madder (QA2+[?]+PU) 1.",
       "confidence": "CANDIDATE",
       "notes": "Fragmentary mixed-commodity and personnel ledger by KH Scribe 1, broken at the top above RE. Between CYP+D ½ and GRA ½, the scribe erased [[NI]] [[½]] (figs ½). VIR+[?] stands without a numeral before NI ¼. QA2+[?]+PU writes QA inside the *402 measuring cup (qab) with an unread PU commodity adjunct.",
       "source": {
@@ -23584,8 +23710,8 @@
         },
         {
           "linear_a": "PU",
-          "reading": "puwat (abbr.)",
-          "gloss": "madder (Rubia tinctorum, red dye)",
+          "reading": "puwat",
+          "gloss": "madder, a red dye (abbreviation)",
           "confidence": "CANDIDATE"
         },
         {
@@ -23636,8 +23762,8 @@
         },
         {
           "linear_a": "VIN+TE",
-          "reading": "wayn terûmā",
-          "gloss": "contribution/offering wine (VIN ligatured with TE)",
+          "reading": "terûmā",
+          "gloss": "contribution wine (VIN with TE)",
           "confidence": "CANDIDATE"
         },
         {
@@ -23655,7 +23781,7 @@
         "di Mino": [
           "VIN+TE"
         ],
-        "Karnava & Nikolakopoulou 2005": [
+        "Karnava and Nikolakopoulou 2005": [
           "THEZb13"
         ]
       }
@@ -23755,8 +23881,8 @@
         },
         {
           "linear_a": "OLE+E",
-          "reading": "šamnu + E",
-          "gloss": "E-qualified olive oil (OLE ligatured with AB 38 E)",
+          "reading": "ḥemʾat",
+          "gloss": "ghee (OLE with E)",
           "confidence": "SPECULATIVE"
         },
         {
@@ -23773,7 +23899,7 @@
           "note": "Line .4 U-KỊ[ breaks after the dotted second sign with traces of two or three signs to the right; GORILA I 113 notes U-SỤ[ as less likely. Sole attestation. No reading."
         }
       ],
-      "translation": "QE-TI-RA-DU · men (VIR+[?]) […]: pressed oil (OLE+U) 19; anointing oil (OLE+MI) […]; E-qualified oil (OLE+E) 3; olives 41; U-KI[…] […].",
+      "translation": "QE-TI-RA-DU · men (VIR+[?]) […]: pressed oil (OLE+U) 19; anointing oil (OLE+MI) […]; ghee (OLE+E) 3; olives 41; U-KI[…] […].",
       "confidence": "SPECULATIVE",
       "notes": "Villa Magazine oil and olive tablet by HT Scribe 8 (GORILA I 112–113). The heading personal name QẸ-TI-RA-DU has its initial sign dotted on both copies, with KẠ-TI-RA-DU permitted as an alternative (GORILA I 113); it lacks secure onomastic parallels and remains unread. VIR+[?] and OLE+MI have no preserved numerals. On line .4, U-KỊ[ (less likely U-SỤ[) breaks after the second sign with traces of two or three further signs before the lower break.",
       "source": {
@@ -23860,7 +23986,7 @@
           "reading": null,
           "gloss": "personal name (unread)",
           "confidence": null,
-          "note": "Line .3 KU-RẸ[ breaks after a dotted RE with no numeral preserved (GORILA I 75); may be the start of a longer name such as KU-RE-JU on line .2. No reading."
+          "note": "Line .3 KU-RẸ[ breaks after a dotted RE with no numeral preserved (GORILA I 75); KU-RE-JU on line .2 opens with the same two signs. No reading."
         },
         {
           "linear_a": "KU-RO",
@@ -23871,9 +23997,9 @@
         {
           "linear_a": "*407+A",
           "reading": null,
-          "gloss": "broad shallow two-handled boiling-pan/basin (*407VAS) with A above rim",
+          "gloss": "two-handled boiling-pan (*407VAS with A)",
           "confidence": "SPECULATIVE",
-          "note": "Predecessor of Linear B *200VAS (pi-je-ra₃) with AB 08 A above the rim."
+          "note": "The small A stands above the vessel; compare Linear B *200VAS, pi-je-ra₃ 'boiling-pan'."
         },
         {
           "linear_a": "KU+[ ]",
@@ -23890,9 +24016,9 @@
           "note": "Damaged ligature at the lower break."
         }
       ],
-      "translation": "Taḫe, aromatics (AROM) 10; Kull-ēlu 8; miscellaneous (KU) […]; Ṣamidi 10; KU-RE[…] […]. Total: boiling-pan/basin (*407+A) 100; KU+[…] 2; DU+[…] […].",
+      "translation": "Taḫe, aromatics (AROM) 10; Kull-ēlu 8; miscellaneous (KU) […]; Ṣamidi 10; KU-RE[…] […]. Total: boiling-pan (*407+A) 100[…]; KU+[…] 2; DU+[…] […].",
       "confidence": "SPECULATIVE",
-      "notes": "Villa Magazine tablet by HT Scribe 12 (GORILA I 74–75). The preserved entries before KU-RO sum to 28 (10 + 8 + 10) against the 100 recorded after KU-RO *407+A, leaving 72 unaccounted for across the missing numerals after KU and broken KU-RẸ[ (or indicating a lost numeral after KU-RO before a separate vessel entry). KU-RẸ[ breaks after a dotted RE and may belong to a longer name such as KU-RE-JU on line .2. *407+A depicts the broad shallow two-handled boiling-pan or basin (*407VAS, predecessor of Linear B *200VAS pi-je-ra₃) with A above the rim. The final two ligatures (KU+[ ], DU+[ ]) are damaged before the lower break.",
+      "notes": "Villa Magazine tablet by HT Scribe 12 (GORILA I 74–75). The preserved entries before KU-RO sum to 28 (10 + 8 + 10) against the 100 recorded after KU-RO *407+A, dotted and broken at the right (GORILA I 75), leaving 72 for the lost numerals after KU and after the broken KU-RẸ[. *407+A is a two-handled pan with a small A above it, comparable to Linear B *200VAS pi-je-ra₃ 'boiling-pan'. The final two ligatures (KU+[ ], DU+[ ]) are damaged before the lower break.",
       "source": {
         "di Mino": [
           "TA-I",

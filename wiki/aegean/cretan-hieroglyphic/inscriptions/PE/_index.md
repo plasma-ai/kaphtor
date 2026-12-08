@@ -2,7 +2,7 @@
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/PE
 desc: "Cretan Hieroglyphic inscriptions from Petras."
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T17:00:05Z
+updated: 2026-12-07T22:45:49Z
 ---
 
 # wiki/aegean/cretan-hieroglyphic/inscriptions/PE
@@ -11,47 +11,47 @@ updated: 2026-12-07T17:00:05Z
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_Ha_003|PE_Ha_003]]: Cretan Hieroglyphic inscription PE_Ha_003 (Croissant (Ha)), Petras, MM IIB.
 
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_Ha_004|PE_Ha_004]]: Cretan Hieroglyphic inscription PE_Ha_004 (inscription), Petras, date unspecified.
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_Ha_004|PE_Ha_004]]: Cretan Hieroglyphic inscription PE_Ha_004 (Nodule (Ha)), Petras, date unspecified.
 
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_Ha_005|PE_Ha_005]]: Cretan Hieroglyphic inscription PE_Ha_005 (inscription), Petras, date unspecified.
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_Ha_005|PE_Ha_005]]: Cretan Hieroglyphic inscription PE_Ha_005 (Nodule (Ha)), Petras, date unspecified.
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_Hc_002|PE_Hc_002]]: Cretan Hieroglyphic inscription PE_Hc_002 (roundel (Tsipopoulou & Hallager 2010, 80 & 157). This (and possibly ME 96/0444A), Petras, date unspecified.
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_He_001|PE_He_001]]: Cretan Hieroglyphic inscription PE_He_001 (-- Medallion from E-W corridor of the N. magazines [LM IB destruction context?]), Petras, date unspecified.
 
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_He_006|PE_He_006]]: Cretan Hieroglyphic inscription PE_He_006 (inscription), Petras, date unspecified.
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_He_006|PE_He_006]]: Cretan Hieroglyphic inscription PE_He_006 (Medallion (He)), Petras, date unspecified.
 
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_He_007|PE_He_007]]: Cretan Hieroglyphic inscription PE_He_007 (inscription), Petras, date unspecified.
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_He_007|PE_He_007]]: Cretan Hieroglyphic inscription PE_He_007 (Medallion (He)), Petras, date unspecified.
 
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_He_008|PE_He_008]]: Cretan Hieroglyphic inscription PE_He_008 (inscription), Petras, date unspecified.
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_He_008|PE_He_008]]: Cretan Hieroglyphic inscription PE_He_008 (Medallion (He)), Petras, date unspecified.
 
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_He_009|PE_He_009]]: Cretan Hieroglyphic inscription PE_He_009 (inscription), Petras, date unspecified.
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_He_009|PE_He_009]]: Cretan Hieroglyphic inscription PE_He_009 (Medallion (He)), Petras, date unspecified.
 
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_He_010|PE_He_010]]: Cretan Hieroglyphic inscription PE_He_010 (inscription), Petras, date unspecified.
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_He_010|PE_He_010]]: Cretan Hieroglyphic inscription PE_He_010 (Medallion (He)), Petras, date unspecified.
 
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_He_011|PE_He_011]]: Cretan Hieroglyphic inscription PE_He_011 (inscription), Petras, date unspecified.
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_He_011|PE_He_011]]: Cretan Hieroglyphic inscription PE_He_011 (Medallion (He)), Petras, date unspecified.
 
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_He_012|PE_He_012]]: Cretan Hieroglyphic inscription PE_He_012 (inscription), Petras, date unspecified.
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_He_012|PE_He_012]]: Cretan Hieroglyphic inscription PE_He_012 (Medallion (He)), Petras, date unspecified.
 
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_He_013|PE_He_013]]: Cretan Hieroglyphic inscription PE_He_013 (inscription), Petras, date unspecified.
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_He_013|PE_He_013]]: Cretan Hieroglyphic inscription PE_He_013 (Medallion (He)), Petras, date unspecified.
 
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_He_014|PE_He_014]]: Cretan Hieroglyphic inscription PE_He_014 (inscription), Petras, date unspecified.
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_He_014|PE_He_014]]: Cretan Hieroglyphic inscription PE_He_014 (Medallion (He)), Petras, date unspecified.
 
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_He_015|PE_He_015]]: Cretan Hieroglyphic inscription PE_He_015 (inscription), Petras, date unspecified.
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_He_015|PE_He_015]]: Cretan Hieroglyphic inscription PE_He_015 (Medallion (He)), Petras, date unspecified.
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_Hh_016|PE_Hh_016]]: Cretan Hieroglyphic inscription PE_Hh_016 (Barre à 4 faces (Hh)), Petras, MM IIB.
 
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_Hh_017|PE_Hh_017]]: Cretan Hieroglyphic inscription PE_Hh_017 (inscription), Petras, date unspecified.
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_Hh_017|PE_Hh_017]]: Cretan Hieroglyphic inscription PE_Hh_017 (Four-sided bar (Hh)), Petras, date unspecified.
 
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_Hx_018|PE_Hx_018]]: Cretan Hieroglyphic inscription PE_Hx_018 (inscription), Petras, date unspecified.
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_Hx_018|PE_Hx_018]]: Cretan Hieroglyphic inscription PE_Hx_018 (Archival document fragment (Hx)), Petras, date unspecified.
 
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_Hx_019|PE_Hx_019]]: Cretan Hieroglyphic inscription PE_Hx_019 (inscription), Petras, date unspecified.
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_Hx_019|PE_Hx_019]]: Cretan Hieroglyphic inscription PE_Hx_019 (Archival document fragment (Hx)), Petras, date unspecified.
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_Hx_020|PE_Hx_020]]: Cretan Hieroglyphic inscription PE_Hx_020 ((ME 96/0433C), fragment (Tsipopoulou & Hallager 2010, 73, 118 & 165-66).), Petras, date unspecified.
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_Hx_021|PE_Hx_021]]: Cretan Hieroglyphic inscription PE_Hx_021 ((ME 96/0430D), fragment (Tsipopoulou & Hallager 2010, 73, 118 & 165-66).), Petras, date unspecified.
 
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_Hx_022|PE_Hx_022]]: Cretan Hieroglyphic inscription PE_Hx_022 (inscription), Petras, date unspecified.
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_Hx_022|PE_Hx_022]]: Cretan Hieroglyphic inscription PE_Hx_022 (Archival document fragment (Hx)), Petras, date unspecified.
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_Hx_023|PE_Hx_023]]: Cretan Hieroglyphic inscription PE_Hx_023 ((ME 96/0665F), fragment (Tsipopoulou & Hallager 2010, 73, 118 & 165-66).), Petras, date unspecified.
 

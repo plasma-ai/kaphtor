@@ -12,7 +12,7 @@ confidence_score: 0.4
 reading: "neseku"
 attestations: ["HT23a", "HT32", "HT100", "TY3b"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # OLE+NE
@@ -70,6 +70,6 @@ di Mino
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/HT/HT/HT23a\|HT23a]] | neseku | libation oil | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT32\|HT32]] | neseku | libation oil | CANDIDATE |
-| [[wiki/linear-a/inscriptions/HT/HT/HT100\|HT100]] | \[ideogram\] | olive oil subtype NE |  |
+| [[wiki/linear-a/inscriptions/HT/HT/HT100\|HT100]] | neseku | oil designated for ritual libation | CANDIDATE |
 
 <!-- END kaphtor:record -->

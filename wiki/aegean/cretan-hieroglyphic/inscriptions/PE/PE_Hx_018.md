@@ -1,7 +1,7 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_Hx_018
-title: "PE_Hx_018 — PE Hx 018"
-desc: "Cretan Hieroglyphic inscription PE_Hx_018 (inscription), Petras, date unspecified."
+title: "PE_Hx_018—PE Hx 018"
+desc: "Cretan Hieroglyphic inscription PE_Hx_018 (Archival document fragment (Hx)), Petras, date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "pe"]
 kind: "cretan_hieroglyphic_inscription"
 id: "PE_Hx_018"
@@ -9,10 +9,10 @@ site: "Petras"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-05T20:16:48Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# PE_Hx_018 — PE Hx 018
+# PE_Hx_018—PE Hx 018
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/_index|..]]
 
@@ -26,7 +26,9 @@ updated: 2026-12-05T20:16:48Z
 |---|---|
 | ID | PE_Hx_018 |
 | Common name | PE Hx 018 |
+| Object type | Archival document fragment (Hx) |
 | Category / layer | post_chic |
+| Site | Petras |
 | Site code | PE |
 | Transcription confidence | high |
 | Review status | SOURCE_BACKED |

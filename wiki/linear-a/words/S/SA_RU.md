@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "śaʿru"
 attestations: ["HT86a", "HT86b", "HT95a", "HT95b", "HT94b", "HT123+124a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-01T22:12:38Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # SA-RU
@@ -41,7 +41,7 @@ updated: 2026-12-01T22:12:38Z
 
 ### Note
 
-HT 86a (A-KA-RU · KU-NI-SU GRA+K+L 20, SA-RU 20, DI-DE-RU 20, QA-RA₂-WA 10), HT 95a (DA-DU-MA-TA · GRA, SA-RU 20 among DA-ME, MI-NU-TE, KU-NI-SU, DI-DE-RU and QE-RA₂-U) and HT 95b (A-DU · SA-RU 10, the same list, every entry 10): a grain kind beside KU-NI-SU 'emmer' and QE-RA₂-U 'parched grain'. HT 86b is the erased draft of HT 86a. śaʿru 'barley' (Woudhuizen 2016, 226), ʿ unwritten: Heb. śəʿōrâ (HALOT 1345), Ug. šʿrm (DULAT 787); the word is lacking in Akkadian. An Elephantine loan contract lists barley beside kntn 'emmer', Cowley's 'barley, spelt' (Cowley 1923, no. 10:10). Rival: šarru 'king', beside DI-DE-RU 'nobles' in the same lists. See SA-RU (HT94b, HT123+124a).
+HT 86a (A-KA-RU · KU-NI-SU GRA+K+L2 20, SA-RU 20, DI-DE-RU 20, QA-RA₂-WA 10), HT 95a (DA-DU-MA-TA · GRA, SA-RU 20 among DA-ME, MI-NU-TE, KU-NI-SU, DI-DE-RU and QE-RA₂-U) and HT 95b (A-DU · SA-RU 10, the same list, every entry 10): a grain kind beside KU-NI-SU 'emmer' and QE-RA₂-U 'parched grain'. HT 86b is the erased draft of HT 86a. śaʿru 'barley' (Woudhuizen 2016, 226), ʿ unwritten: Heb. śəʿōrâ (HALOT 1345), Ug. šʿrm (DULAT 787); the word is lacking in Akkadian. An Elephantine loan contract lists barley beside kntn 'emmer', Cowley's 'barley, spelt' (Cowley 1923, no. 10:10). Rival: šarru 'king', beside DI-DE-RU 'nobles' in the same lists. See SA-RU (HT94b, HT123+124a).
 
 ### Cognates
 

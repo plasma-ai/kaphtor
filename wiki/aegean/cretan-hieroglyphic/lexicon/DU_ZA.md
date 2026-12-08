@@ -1,7 +1,7 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/DU_ZA
 title: "DU-ZA (056-005)"
-desc: "Cretan Hieroglyphic word DU-ZA [056-005], Tier 1 SPECULATIVE: enumerated bare stem (10) on Petras bar PE_Hh_016, prefixed as te*-du-za (20) on face d; compares East Cretan Linear A A-DU-ZA…."
+desc: "Cretan Hieroglyphic word DU-ZA [056-005], Tier 1 SPECULATIVE: enumerated bare stem (10) on Petras bar PE_Hh_016, prefixed as [025]-du-za (20) on face d; compares East Cretan Linear A A-DU-Z…."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
 form: "DU-ZA"
@@ -31,7 +31,7 @@ updated: 2026-12-07T17:00:05Z
 | CH sequence | `056-005` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_056\|CH_056]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_005\|CH_005]]) |
 | Sign-value basis | 056=du CANDIDATE; 005=za CANDIDATE |
 | Proposed reading | du-za |
-| Meaning | enumerated bare stem (10) on Petras bar PE_Hh_016, prefixed as te\*-du-za (20) on face d; compares East Cretan Linear A A-DU-ZA and Semitic d-š 'to thresh' |
+| Meaning | enumerated bare stem (10) on Petras bar PE_Hh_016, prefixed as \[025\]-du-za (20) on face d; compares East Cretan Linear A A-DU-ZA and Semitic d-š 'to thresh' |
 | Root | d-w-š / uncertain |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
 | Semantic field | administrative |

@@ -2,7 +2,7 @@
 name: wiki/semitic-roots/r
 desc: "Semitic roots whose first radical is r."
 created: 2026-10-22T17:38:31Z
-updated: 2026-11-16T17:25:52Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # wiki/semitic-roots/r
@@ -13,7 +13,7 @@ updated: 2026-11-16T17:25:52Z
 
 [[wiki/semitic-roots/r/1046_throw_shoot|1046_throw_shoot]]: Proto-Semitic *rVmVy-, 'throw, shoot': reflexes in 10 language(s).
 
-[[wiki/semitic-roots/r/1135_be_high_long|1135_be_high_long]]: Proto-Semitic *rVyVm-, 'be high, long': reflexes in 19 language(s).
+[[wiki/semitic-roots/r/1135_be_high_long_1_contribution_offering_2|1135_be_high_long_1_contribution_offering_2]]: Proto-Semitic *rVyVm-, 'be high, long' 1, 'contribution, offering' 2: reflexes in 19 language(s).
 
 [[wiki/semitic-roots/r/1147_crane_or_red_kite|1147_crane_or_red_kite]]: Proto-Semitic *raʾ/w/hy-, 'crane' or 'red kite': reflexes in 5 language(s).
 

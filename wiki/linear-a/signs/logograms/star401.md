@@ -10,7 +10,7 @@ sign_number: "*401"
 status: "proposed"
 value: "aromatic preparation, perfumed oil"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # *401
@@ -44,7 +44,7 @@ Never standalone—always appears with phonetic complement (+RU, +RO) or compoun
 |---|---|---|
 | [[wiki/linear-a/words/star/star401\|\*401]] | ruqqû | PROBABLE |
 | [[wiki/linear-a/words/star/star401_plus_star304\|\*401+\*304]] | ruqqû pidri | CANDIDATE |
-| [[wiki/linear-a/words/star/star401_plus_RO\|\*401+RO]] | ruqqû rōš | SPECULATIVE |
+| [[wiki/linear-a/words/star/star401_plus_RA\|\*401+RA]] | raqḥ | SPECULATIVE |
 | [[wiki/linear-a/words/star/star401_plus_RU\|\*401+RU]] |  | CANDIDATE |
 
 <!-- END kaphtor:record -->

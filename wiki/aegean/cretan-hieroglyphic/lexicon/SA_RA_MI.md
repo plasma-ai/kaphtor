@@ -1,10 +1,10 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/SA_RA_MI
-title: "SA-RA*-MI* (019-013-040)"
-desc: "Cretan Hieroglyphic word SA-RA*-MI* [019-013-040], Tier 1 SPECULATIVE: peace, well-being, intact, or divine name Shalim."
+title: "SA-RA-MI* (019-013-040)"
+desc: "Cretan Hieroglyphic word SA-RA-MI* [019-013-040], Tier 1 SPECULATIVE: peace, well-being, intact, or divine name Shalim."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
-form: "SA-RA*-MI*"
+form: "SA-RA-MI*"
 tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.3
@@ -12,10 +12,10 @@ reading: "šalāmi / *š-l-m"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-05T20:16:48Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# SA-RA*-MI* (019-013-040)
+# SA-RA-MI* (019-013-040)
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/_index|..]]
 
@@ -27,13 +27,13 @@ updated: 2026-12-07T03:27:58Z
 
 | Field | Value |
 |---|---|
-| Headword | SA-RA\*-MI\* |
+| Headword | SA-RA-MI\* |
 | CH sequence | `019-013-040` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_019\|CH_019]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_013\|CH_013]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_040\|CH_040]]) |
 | Sign-value basis | 019=sa PROBABLE; 013=ra CANDIDATE; 040=mi SPECULATIVE |
 | Proposed reading | šalāmi / \*š-l-m |
 | Meaning | peace, well-being, intact, or divine name Shalim |
 | Root | š-l-m |
-| Proto-Semitic | \*šalām- / \*šalīm- (ID 2385) |
+| Proto-Semitic | \*šVlVm- (ID 2708) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
 | Semantic field | ritual |
 | Language layer / family | Semitic / Semitic |
@@ -42,7 +42,7 @@ updated: 2026-12-07T03:27:58Z
 
 | Language | Citation |
 |---|---|
-| Ugaritic | /š-l-m/ & šlm (I–IV) 'peace, well-being, offering, DN Shalim' (DULAT pp. 806–809); syllabic Ug. dša10?(SA)-li-mu (RS 20.24:33), ša-li-ma (RS 20.12:1) |
+| Ugaritic | /š-l-m/ & šlm (I–IV) 'peace, well-being, offering, DN Shalim' (DULAT 806–809); syllabic Ug. dša10?(SA)-li-mu (RS 20.24:33), ša-li-ma (RS 20.12:1) |
 | Eblaite | sá-li-mu (ARET 8 532 XIV 11) |
 
 ## Symmetric multi-family rivals

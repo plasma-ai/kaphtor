@@ -33,7 +33,7 @@ updated: 2026-12-07T02:51:06Z
 | Proposed reading | dunn- / \*du-na |
 | Meaning | vat, storage vessel (heading a list of commodities) |
 | Root | d-n-n |
-| Proto-Semitic | \*dann- 'barrel' |
+| Proto-Semitic | \*dann- (ID 292) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
 | Semantic field | administrative |
 | Language layer / family | Semitic / Semitic |
@@ -43,8 +43,8 @@ updated: 2026-12-07T02:51:06Z
 | Language | Citation |
 |---|---|
 | Ugaritic | dn (II) 'vessel, vat', holding seed-grain: kl ḏrʕ b dnhm (DULAT 273; KTU 2.38:18) |
-| Akkadian | dannu 'vat' (CAD D 98, as DULAT 273 cites it) |
-| Arabic | dann 'wine-jar' (as DULAT 273 cites it) |
+| Akkadian | dannu 'vat' (CAD D 98) |
+| Arabic | dann 'wine-jar' (Lane 918) |
 
 ## Symmetric multi-family rivals
 
@@ -56,7 +56,7 @@ updated: 2026-12-07T02:51:06Z
 
 | Inscription | Site | Object | Material | Face | Sequence |
 |---|---|---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_118\|CHIC_118]] | Malia, Palais |  |  | a | `056-070 \*159 10∧ \*171 1Γ \*172 1\[ \]\*153 1Γ` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_118\|CHIC_118]] | Malia (Palace) |  |  | a | `056-070 \*159 10∧ \*171 1Γ \*172 1\[ \]\*153 1Γ` |
 
 ## Notes
 

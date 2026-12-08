@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_221
-title: "CHIC_221 — Three-sided prism #221"
-desc: "Cretan Hieroglyphic inscription CHIC_221 (Prisme a 3 faces (S)), Crete (provenance unknown), date unspecified."
+title: "CHIC_221—Three-sided prism #221"
+desc: "Cretan Hieroglyphic inscription CHIC_221 (Prisme à 3 faces (S)), Crete (provenance uncertain), date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "cr"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_221"
-site: "Crete (provenance unknown)"
+site: "Crete (provenance uncertain)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_221 — Three-sided prism #221
+# CHIC_221—Three-sided prism #221
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/_index|..]]
 
@@ -27,12 +27,13 @@ updated: 2026-12-07T03:27:58Z
 | ID | CHIC_221 |
 | CHIC number(s) | #221 |
 | Common name | Three-sided prism #221 |
-| Object type | Prisme a 3 faces (S) |
+| Object type | Prisme à 3 faces (S) |
 | Category / layer | sceaux |
-| Material | Steatite vert olive clair |
-| Site | Crete (provenance unknown) |
-| Site code | CR |
-| Museum | AM 1934.11-20.1 |
+| Material | Stéatite vert olive clair |
+| Site | Crete (provenance uncertain) |
+| Site code | CR (?) |
+| Museum | Bonn AKM B 153 |
+| CMS reference | CMS XI, 81 |
 | Edition / page ref | CMS XI, 81. |
 | Transcription confidence | HIGH |
 | Review status | SOURCE_BACKED |
@@ -51,11 +52,11 @@ updated: 2026-12-07T03:27:58Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA_TI\|&#91;044&#93;-TA\*/TI\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
 
 ## Apparatus
 
-Site: CR (?) — uncertain Cretan provenance.
+Site: CR (?)—uncertain Cretan provenance.
 
 ## Source
 

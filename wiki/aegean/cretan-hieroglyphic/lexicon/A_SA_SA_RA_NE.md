@@ -42,7 +42,7 @@ updated: 2026-12-07T03:27:58Z
 | Language | Citation |
 |---|---|
 | Linear A | (J)A-SA-SA-RA-ME (standard Neopalatial libation-table formula across IO, PK, SY, TL, PS) |
-| Ugaritic | ảṯrt (II) 'Asherah / Lady' (DULAT p. 125) or \*ʾašar- 'holy place' (debated) |
+| Ugaritic | ảṯrt (II) 'Asherah / Lady' (DULAT 125) or \*ʾašar- 'holy place' (debated) |
 
 ## Symmetric multi-family rivals
 
@@ -59,7 +59,8 @@ updated: 2026-12-07T03:27:58Z
 
 | Inscription | Site | Object | Material | Face | Sequence |
 |---|---|---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/KN_S_4_4_001\|KN_S_4_4_001]] | KN |  |  | alpha | `042-019-019-095-052` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/ARCHANES_FORMULA\|ARCHANES_FORMULA]] | Archanes (Phourni) / Knossos / Moni Odigitria |  |  | two-face formula | `042-019 \| 019-095-052` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/KN_S_4_4_001\|KN_S_4_4_001]] | Knossos |  |  | alpha | `042-019-019-095-052` |
 
 ## Notes
 

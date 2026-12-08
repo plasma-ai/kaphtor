@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_132
-title: "CHIC_132 — Trefoil-mouthed jug handle #132"
-desc: "Cretan Hieroglyphic inscription CHIC_132 (Anse de cruche à embouchure trilobée (I)), Malia, Quartier Mu, MM II."
+title: "CHIC_132—Trefoil-mouthed jug handle #132"
+desc: "Cretan Hieroglyphic inscription CHIC_132 (Anse de cruche à embouchure trilobée (I)), Malia (Quartier Mu), MM II."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "ma"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_132"
-site: "Malia, Quartier Mu"
+site: "Malia (Quartier Mu)"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T17:00:05Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_132 — Trefoil-mouthed jug handle #132
+# CHIC_132—Trefoil-mouthed jug handle #132
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/_index|..]]
 
@@ -30,12 +30,12 @@ updated: 2026-12-07T17:00:05Z
 | Object type | Anse de cruche à embouchure trilobée (I) |
 | Category / layer | empreintes |
 | Material | clay |
-| Site | Malia, Quartier Mu |
+| Site | Malia (Quartier Mu) |
 | Site code | MA/M |
 | Date | MM II |
 | Museum | HM — |
 | CMS reference | CMS •, • |
-| Edition / page ref | CMS •, •. |
+| Edition / page ref | Mu III, 329. |
 | Transcription confidence | MEDIUM |
 | Review status | SOURCE_BACKED |
 
@@ -56,13 +56,14 @@ updated: 2026-12-07T17:00:05Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | a: X 008-056-070 0 |
 | Words | I\*-DU-NA\* |
-| Notes | Stamped Quartier Mu vessel handle reinforcing CHIC_076 (i\*-du-ra) in favoring 008=i over rival 008=wa on Malia clay documents. |
+| Gloss | i\*-du-na\* (personal name Yidūna 'our strength', Eblaite i-du-na) |
+| Notes | Stamped Quartier Mu vessel handle reinforcing CHIC_076 (i\*-du-ra) in favoring 008=i over rival 008=wa on Malia clay documents. Rival: Ugaritic ảdn 'lord, master' (DULAT 19–20) or ỉdn 'authorisation' (DULAT 20). |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/I_DU_NA\|I\*-DU-NA\*]] | `008-056-070` | Tier 1 (SPECULATIVE) | personal name Yidūna ('our strength', Eblaite i-du-na), 'lord, master' (Ug. ảdn), or 'authorisation' (Ug. ỉdn) on Malia Quartier Mu jug handle CHIC_132 |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/I_DU_NA\|I\*-DU-NA\*]] | `008-056-070` | Tier 1 (SPECULATIVE) | Yidūna, 'our strength' (personal name) |
 
 ## Source
 

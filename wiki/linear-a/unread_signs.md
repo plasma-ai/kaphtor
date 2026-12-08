@@ -5,7 +5,7 @@ desc: "The single and combined signs with no lexicon entry, by the untranslated 
 tags: ["linear-a", "ledger"]
 kind: "ledger"
 created: 2026-11-12T00:26:03Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # Unread signs
@@ -18,13 +18,13 @@ updated: 2026-12-07T02:51:06Z
 
 Every number on this page is computed from the data files.
 
-90 single and combined signs stand as entries in the corpus without a lexicon entry. 62 records with no translation wait on one of them alone: every other token there is a numeral, a lexicon entry or a name with a reading.
+89 single and combined signs stand as entries in the corpus without a lexicon entry. 62 records with no translation wait on one of them alone: every other token there is a numeral, a lexicon entry or a name with a reading.
 
 ## By status
 
 | Status | Signs | Meaning |
 |---|---|---|
-| component read | 32 | a combined sign with a component the lexicon reads |
+| component read | 31 | a combined sign with a component the lexicon reads |
 | unread | 55 | nothing on file |
 | value on file | 3 | sign_values.json or a translation gives it a value; it has no lexicon entry |
 
@@ -87,7 +87,6 @@ Ordered by the records each one alone leaves unread, then by occurrences.
 | [[wiki/linear-a/words/star/star346\|\*346]] | sign | unread | 1 | 0 |  |  |
 | [[wiki/linear-a/words/star/star348\|\*348]] | sign | unread | 1 | 0 |  |  |
 | [[wiki/linear-a/words/star/star352\|\*352]] | sign | unread | 1 | 0 |  |  |
-| [[wiki/linear-a/words/star/star401_plus_RA\|\*401+RA]] | ligature | component read | 1 | 0 |  | reads \*401, RA |
 | [[wiki/linear-a/words/star/star414_plus_F\|\*414+F]] | ligature | unread | 1 | 0 |  |  |
 | [[wiki/linear-a/words/star/star417_plus_L2\|\*417+L2]] | ligature | component read | 1 | 0 |  | reads \*417 |
 | [[wiki/linear-a/words/star/star648\|\*648]] | ligature | unread | 1 | 0 |  |  |

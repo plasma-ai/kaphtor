@@ -1,10 +1,10 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/DA_RA_TA
-title: "DA*-RA*-TA* (057-013-049)"
-desc: "Cretan Hieroglyphic word DA*-RA*-TA* [057-013-049], Tier 1 SPECULATIVE: bran, chaff (a counted commodity on Knossos accounts)."
+title: "DA*-RA-TA* (057-013-049)"
+desc: "Cretan Hieroglyphic word DA*-RA-TA* [057-013-049], Tier 1 SPECULATIVE: bran, chaff (a counted commodity on Knossos accounts)."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
-form: "DA*-RA*-TA*"
+form: "DA*-RA-TA*"
 tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.3
@@ -12,10 +12,10 @@ reading: "dart- / *da-ra-ta"
 attestations: 2
 status: "SPECULATIVE"
 created: 2026-12-05T20:16:48Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# DA*-RA*-TA* (057-013-049)
+# DA*-RA-TA* (057-013-049)
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/_index|..]]
 
@@ -27,7 +27,7 @@ updated: 2026-12-07T02:51:06Z
 
 | Field | Value |
 |---|---|
-| Headword | DA\*-RA\*-TA\* |
+| Headword | DA\*-RA-TA\* |
 | CH sequence | `057-013-049` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_057\|CH_057]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_013\|CH_013]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_049\|CH_049]]) |
 | Sign-value basis | 057=da SPECULATIVE; 013=ra CANDIDATE; 049=ta SPECULATIVE |
 | Proposed reading | dart- / \*da-ra-ta |
@@ -42,7 +42,7 @@ updated: 2026-12-07T02:51:06Z
 | Language | Citation |
 |---|---|
 | Ugaritic | drt (I) 'bran, chaff', counted in measures beside seed (DULAT 280; KTU 4.243:12, 4.636:8) |
-| Arabic | ḏurāwa 'what the wind blows off' (as DULAT 280 cites it) |
+| Arabic | ḏurāwa 'winnowings, chaff' (cf. DULAT 280) |
 
 ## Symmetric multi-family rivals
 

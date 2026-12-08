@@ -41,7 +41,7 @@ updated: 2026-12-07T03:27:58Z
 
 | Language | Citation |
 |---|---|
-| Ugaritic | ảry 'kin, fellow' or hr 'mountain' + -ī nisba/genitive |
+| Ugaritic | ảry (I) 'fellow, friend, kin' (DULAT 108) or hr (I) 'mountain' (DULAT 341) + -ī nisba/genitive |
 | Linear A | Compare PH 6 A-RI refrain |
 
 ## Symmetric multi-family rivals
@@ -59,7 +59,7 @@ updated: 2026-12-07T03:27:58Z
 
 | Inscription | Site | Object | Material | Face | Sequence |
 |---|---|---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_Ha_003\|PE_Ha_003]] | PE |  |  | c | `042-023-011` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_Ha_003\|PE_Ha_003]] | Petras |  |  | c | `042-023-011` |
 
 ## Notes
 

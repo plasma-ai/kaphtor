@@ -1,14 +1,14 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/SI_SU_RE_NA
 title: "SI*-SU-RE-NA* (053-034-031-070)"
-desc: "Cretan Hieroglyphic word SI*-SU-RE-NA* [053-034-031-070], Tier 1 SPECULATIVE: thick goat-fur or fleece cloak (Greek Pre-Greek σίσυρνα), or red pigment / paste (sole legend on Knossos clay nodule CHIC_001)."
+desc: "Cretan Hieroglyphic word SI*-SU-RE-NA* [053-034-031-070], Tier 1 SPECULATIVE: thick goat-fur or fleece cloak (Pre-Greek σίσυρνα)."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
 form: "SI*-SU-RE-NA*"
 tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.3
-reading: "sisurna (or Semitic ššr-ēna / srn)"
+reading: "sisurna"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-07T17:00:05Z
@@ -30,8 +30,8 @@ updated: 2026-12-07T17:00:05Z
 | Headword | SI\*-SU-RE-NA\* |
 | CH sequence | `053-034-031-070` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_053\|CH_053]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_034\|CH_034]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_031\|CH_031]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_070\|CH_070]]) |
 | Sign-value basis | 053=si SPECULATIVE; 034=su CANDIDATE; 031=re PROBABLE; 070=na SPECULATIVE |
-| Proposed reading | sisurna (or Semitic ššr-ēna / srn) |
-| Meaning | thick goat-fur or fleece cloak (Greek Pre-Greek σίσυρνα), or red pigment / paste (sole legend on Knossos clay nodule CHIC_001) |
+| Proposed reading | sisurna |
+| Meaning | thick goat-fur or fleece cloak (Pre-Greek σίσυρνα) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
 | Semantic field | textile / garment |
 | Language layer / family | Pre-Greek / Semitic (debated) / Pre-Greek substrate (rival: Semitic) |
@@ -59,6 +59,6 @@ updated: 2026-12-07T17:00:05Z
 
 ## Notes
 
-Opening document of CHIC (Knossos clay nodule HM 183, CHIC 1996, 67): crisp, undotted X 053-034-031-070 with a fingernail impression on face delta. Matches Pre-Greek σίσυρνα 'thick goat-fur cloak' across all four syllables (empty vowel in -re- for coda -r-), well suited to a palace textile nodule; Ugaritic ššr 'minium' and srn 'prince' remain secondary Semitic comparisons. One attestation.
+First catalogued CHIC inscription: unsealed Knossos clay nodule CHIC_001, face gamma (X 053-034-031-070, HM 183, CHIC 1996, 67). Matches Pre-Greek σίσυρνα / σισύρα 'thick goat-fur cloak' (Beekes 2014, 39, 107; EDG 1336; Rosół 2013, 206). Rival: Ugaritic ššr 'reddish colouring agent, minium' (DULAT 834–835; Akk. šaršerru, CAD Š/2 124) or srn 'prince' (DULAT 759; HALOT 770). One attestation.
 
 <!-- END kaphtor:record -->

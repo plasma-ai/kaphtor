@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/other/ARKALOCHORI_AXE
-title: "ARKALOCHORI_AXE — Arkalochori Axe (AA)"
+title: "ARKALOCHORI_AXE—Arkalochori Axe (AA)"
 desc: "Cretan Hieroglyphic inscription ARKALOCHORI_AXE (bronze double axe), Arkalochori cave, central Crete, MM III–LM IA (c. 1700–1500 BCE; cave votive hoard, unstratified)."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "other"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Arkalochori cave, central Crete"
 period: "MM III–LM IA (c. 1700–1500 BCE; cave votive hoard, unstratified)"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-05T20:16:48Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# ARKALOCHORI_AXE — Arkalochori Axe (AA)
+# ARKALOCHORI_AXE—Arkalochori Axe (AA)
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/_index|..]]
 

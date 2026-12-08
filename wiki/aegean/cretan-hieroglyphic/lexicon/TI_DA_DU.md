@@ -41,7 +41,7 @@ updated: 2026-12-07T03:27:58Z
 
 | Language | Citation |
 |---|---|
-| Ugaritic | tdt 'sixth' (DULAT) |
+| Ugaritic | ṯdṯ 'sixth' (DULAT 887) |
 
 ## Symmetric multi-family rivals
 
@@ -55,8 +55,8 @@ updated: 2026-12-07T03:27:58Z
 
 | Inscription | Site | Object | Material | Face | Sequence |
 |---|---|---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_119\|CHIC_119]] | Malia, Palais |  |  | r. | `050-057-056\[ \]073-049-013 49` |
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_120\|CHIC_120]] | Malia, Palais |  |  | v.B | `050-057-056 \|` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_119\|CHIC_119]] | Malia (Palace) |  |  | r. | `050-057-056\[ \]073-049-013 49` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_120\|CHIC_120]] | Malia (Palace) |  |  | v.B | `050-057-056 \|` |
 
 ## Notes
 

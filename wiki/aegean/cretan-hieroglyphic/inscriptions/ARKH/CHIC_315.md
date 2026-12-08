@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/ARKH/CHIC_315
-title: "CHIC_315 — Four-sided bar #315"
-desc: "Cretan Hieroglyphic inscription CHIC_315 (Barre à 4 faces (S)), Archanes, MM I A."
+title: "CHIC_315—Four-sided bar #315"
+desc: "Cretan Hieroglyphic inscription CHIC_315 (Barre à 4 faces (S)), Archanes (Phourni), MM I A."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "arkh"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_315"
-site: "Archanes"
+site: "Archanes (Phourni)"
 period: "MM I A"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_315 — Four-sided bar #315
+# CHIC_315—Four-sided bar #315
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/ARKH/_index|..]]
 
@@ -30,11 +30,11 @@ updated: 2026-12-07T03:27:58Z
 | Object type | Barre à 4 faces (S) |
 | Category / layer | sceaux |
 | Material | Ivoire |
-| Site | Archanes |
+| Site | Archanes (Phourni) |
 | Site code | ARKH |
 | Date | MM I A |
-| Museum | HM 2850 |
-| CMS reference | CMS VI, • |
+| Museum | HM 2260 |
+| CMS reference | CMS II, 1, 391 |
 | Edition / page ref | CMS II, 1, 391. |
 | Transcription confidence | MEDIUM |
 | Review status | SOURCE_BACKED |
@@ -56,6 +56,12 @@ updated: 2026-12-07T03:27:58Z
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/A_SA\|A-SA]] | `042-019` | Tier 2 (CANDIDATE) | opening segment of the Archanes formula, or short seal stem |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/SA_RA_NE\|SA-RA-NE]] | `019-095-052` | Tier 2 (CANDIDATE) | second segment of the Archanes formula |
+
+## External viewers and seal records
+
+| Resource | Label | URL |
+|---|---|---|
+| ERC INSCRIBE 3D viewer | S (2/14) 01 | https://www.inscribercproject.com/Seal_ARKH_S_%282_14%29_01_%28CMS_II%2C1_391%29.php |
 
 ## Apparatus
 

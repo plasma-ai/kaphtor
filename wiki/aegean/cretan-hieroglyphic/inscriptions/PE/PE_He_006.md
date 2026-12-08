@@ -1,7 +1,7 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_He_006
-title: "PE_He_006 — PE He 006"
-desc: "Cretan Hieroglyphic inscription PE_He_006 (inscription), Petras, date unspecified."
+title: "PE_He_006—PE He 006"
+desc: "Cretan Hieroglyphic inscription PE_He_006 (Medallion (He)), Petras, date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "pe"]
 kind: "cretan_hieroglyphic_inscription"
 id: "PE_He_006"
@@ -9,10 +9,10 @@ site: "Petras"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# PE_He_006 — PE He 006
+# PE_He_006—PE He 006
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/_index|..]]
 
@@ -26,7 +26,10 @@ updated: 2026-12-07T03:27:58Z
 |---|---|
 | ID | PE_He_006 |
 | Common name | PE He 006 |
+| Object type | Medallion (He) |
 | Category / layer | post_chic |
+| Material | clay |
+| Site | Petras |
 | Site code | PE |
 | Transcription confidence | high |
 | Review status | SOURCE_BACKED |
@@ -46,7 +49,7 @@ updated: 2026-12-07T03:27:58Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_RI_TA_TI\|A-RI\*-TA\*/TI\*]] | `042-023-049` | Tier 1 (SPECULATIVE) | inflected stem partnering a-ri\*-i\* (Petras medallion PE_He_006) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_RI_TA\|A-RI\*-TA\*]] | `042-023-049` | Tier 1 (SPECULATIVE) | inflected stem partnering a-ri\*-i\* (Petras medallion PE_He_006) |
 
 ## Source
 

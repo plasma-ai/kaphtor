@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_062
-title: "CHIC_062 — Four-sided bar #062"
+title: "CHIC_062—Four-sided bar #062"
 desc: "Cretan Hieroglyphic inscription CHIC_062 (Barre à 4 faces (Hh)), Knossos, [MA II]."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "kn"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Knossos"
 period: "[MA II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T17:00:05Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_062 — Four-sided bar #062
+# CHIC_062—Four-sided bar #062
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/_index|..]]
 
@@ -29,7 +29,7 @@ updated: 2026-12-07T17:00:05Z
 | Common name | Four-sided bar #062 |
 | Object type | Barre à 4 faces (Hh) |
 | Category / layer | archives |
-| Material | ▲ |
+| Material | clay |
 | Site | Knossos |
 | Site code | KN |
 | Date | \[MA II\] |
@@ -61,13 +61,14 @@ updated: 2026-12-07T17:00:05Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | a: \]054-061 X 042-034-049 \| b–d: \]042-054-061 (140, 30, 540) |
 | Words | \]MA-T\*, A-SU-TA\*, A-MA-T\* 140, A-MA-T\* 30, A-MA-T\* 540 |
-| Notes | CH 054=ma is now PROBABLE. Face a directly contrasts 061=-t (in \]054-061) with 049=ta\* (in 042-034-049) on the same surface. |
+| Gloss | \]maidservants (\]ma-t\*) · a-su-ta\* ('woman, wife'—three-family saturated) ‖ maidservants (a-ma-t\*, ʾamat): 140 ‖ 30 ‖ 540 |
+| Notes | Face a contrasts 061=-t (in \]054-061) with 049=ta\* (in 042-034-049) on the same surface. Rival: a-su-ta\* matches Semitic ảṯt (DULAT 126–127), Hurrian ašte, and Egyptian st 'woman, wife'; a-ma-t\* rivals include ʾammat 'cubit' and Luwian \*amatt(a)- (#68). |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_MA_061\|A-MA-&#91;061&#93;]] | `042-054-061` | Tier 1 (SPECULATIVE) | maidservant, handmaid (plural where counted in bulk) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_MA_T\|A-MA-T\*]] | `042-054-061` | Tier 1 (SPECULATIVE) | maidservant, handmaid (plural where counted in bulk) |
 
 ## Apparatus
 

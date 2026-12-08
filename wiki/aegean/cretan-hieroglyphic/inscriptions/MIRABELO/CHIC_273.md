@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/MIRABELO/CHIC_273
-title: "CHIC_273 — Seal #273"
-desc: "Cretan Hieroglyphic inscription CHIC_273 ((S)), Mirabello (region), date unspecified."
+title: "CHIC_273—Seal #273"
+desc: "Cretan Hieroglyphic inscription CHIC_273 (Prisme à 3 faces (S)), Mirabello, date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "mirabelo"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_273"
-site: "Mirabello (region)"
+site: "Mirabello"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_273 — Seal #273
+# CHIC_273—Seal #273
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MIRABELO/_index|..]]
 
@@ -27,13 +27,14 @@ updated: 2026-12-07T03:27:58Z
 | ID | CHIC_273 |
 | CHIC number(s) | #273 |
 | Common name | Seal #273 |
-| Object type | (S) |
+| Object type | Prisme à 3 faces (S) |
 | Category / layer | sceaux |
-| Site | Mirabello (region) |
+| Material | Jaspe vert sombre |
+| Site | Mirabello |
 | Site code | MIRABELO |
-| Museum | HM — |
+| Museum | Coll. P.-S. — |
 | CMS reference | CMS X, 312 |
-| Edition / page ref | 269 |
+| Edition / page ref | CMS X, 312. |
 | Transcription confidence | HIGH |
 | Review status | SOURCE_BACKED |
 
@@ -56,7 +57,8 @@ updated: 2026-12-07T03:27:58Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: X 054-005-050 &gt;&lt; \| beta: 019-031-061 &gt;&lt; \| gamma: X 070-005-050 &gt;&lt; |
 | Words | MA-ZA-TI\*, SA-RE-T\*, NA\*-ZA-TI\* |
-| Notes | Cleanest intra-seal morphological commutation pair in the CH corpus (alpha X 054-005-050 vs. gamma X 070-005-050), entered at tier 1 for both its graphic twin structure and competitive Semitic vs. Luwian parallels. |
+| Gloss | ma-za-ti\* (personal name / nominal form) \| sa-re-t\* ('queen, lady', šarratu) \| na\*-za-ti\* (intra-prism m-/n- prefix commutation on -za-ti\*) |
+| Notes | Intra-seal morphological commutation pair (alpha X 054-005-050 vs. gamma X 070-005-050) flanking beta sa-re-t\*. Rival: Luwian \*sarlatt(a)- 'offering' (#1423) for sa-re-t\* and \*masatt(i)- (#1014) for ma-za-ti\*. |
 
 ## Lexicon entries attested
 
@@ -64,7 +66,7 @@ updated: 2026-12-07T03:27:58Z
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/MA_ZA_TI\|MA-ZA-TI\*]] | `054-005-050` | Tier 1 (SPECULATIVE) | personal name (seal owner on Mirabello prism CHIC_273) |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/NA_ZA_TI\|NA\*-ZA-TI\*]] | `070-005-050` | Tier 1 (SPECULATIVE) | prefix-commuted counterpart of ma-za-ti\* (CHIC_273 gamma) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/SA_RE_061\|SA-RE-&#91;061&#93;]] | `019-031-061` | Tier 1 (SPECULATIVE) | queen, lady (šarratu), or offering (Luwian \*sarlatt(a)-) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/SA_RE_T\|SA-RE-T\*]] | `019-031-061` | Tier 1 (SPECULATIVE) | queen, lady |
 
 ## Apparatus
 

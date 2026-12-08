@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_089
-title: "CHIC_089 — Two-faced lame #089"
-desc: "Cretan Hieroglyphic inscription CHIC_089 (Lame à 2 faces (Hf)), Malia, Quartier Mu, MM II."
+title: "CHIC_089—Two-faced lame #089"
+desc: "Cretan Hieroglyphic inscription CHIC_089 (Lame à 2 faces (Hf)), Malia (Quartier Mu), MM II."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "ma"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_089"
-site: "Malia, Quartier Mu"
+site: "Malia (Quartier Mu)"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_089 — Two-faced lame #089
+# CHIC_089—Two-faced lame #089
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/_index|..]]
 
@@ -30,7 +30,7 @@ updated: 2026-12-07T03:27:58Z
 | Object type | Lame à 2 faces (Hf) |
 | Category / layer | archives |
 | Material | clay |
-| Site | Malia, Quartier Mu |
+| Site | Malia (Quartier Mu) |
 | Site code | MA/M |
 | Date | MM II |
 | Museum | HM 1676 |
@@ -53,7 +53,7 @@ updated: 2026-12-07T03:27:58Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA_TI\|&#91;044&#93;-TA\*/TI\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
 
 ## External viewers and seal records
 

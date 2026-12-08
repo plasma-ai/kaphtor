@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "complete"
 words: ["I-QA-*118", "NI", "OLE+KI", "OLE+RA", "OLE+U", "OLIV"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # HT44a
@@ -66,26 +66,26 @@ Unicode (Linear A block):
 
 **CANDIDATE**, complete.
 
-> I-QA-\*118 (heading): grain \[quantity lost\]; KI oil 3; U oil 5; RA oil 5; olives 1; figs 1; wine \[quantity lost\].
+> I-QA-\*118 (heading): grain \[quantity lost\]; standard-grade oil (OLE+KI) 3; pressed oil (OLE+U) 5; perfumed olive oil (OLE+RA) 5; olives 1; figs 1; wine \[quantity lost\].
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
 | [[wiki/linear-a/words/I/I_QA_star118\|I-QA-\*118]] | iqṭaʿ | divide! (section heading) | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/G/GRA\|GRA]] | \[ideogram\] | grain |  | PROBABLE (lexicon) |
-| [[wiki/linear-a/words/O/OLE_plus_KI\|OLE+KI]] | \[ideogram\] | olive oil subtype KI |  | CANDIDATE (lexicon) |
-| [[wiki/linear-a/words/O/OLE_plus_U\|OLE+U]] | \[ideogram\] | olive oil subtype U |  | CANDIDATE (lexicon) |
-| [[wiki/linear-a/words/O/OLE_plus_RA\|OLE+RA]] | \[ideogram\] | olive oil subtype RA |  | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/O/OLE_plus_KI\|OLE+KI]] | kīnu | genuine, standard-grade oil (kīnu) | CANDIDATE | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/O/OLE_plus_U\|OLE+U]] | ʿuṣār | pressed oil (ʿuṣār) | CANDIDATE | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/O/OLE_plus_RA\|OLE+RA]] | raqḥ | perfumed olive oil (OLE with RA) | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/O/OLIV\|OLIV]] | \[ideogram\] | olives |  | PROBABLE (lexicon) |
 | [[wiki/linear-a/words/N/NI\|NI]] | \[ideogram\] | figs |  | CONFIRMED (lexicon) |
 | [[wiki/linear-a/words/V/VIN\|VIN]] | \[ideogram\] | wine |  | PROBABLE (lexicon) |
 
 ### Notes
 
-Context: mixed commodity inventory under a repeated administrative heading. I-QA-\*118 also heads a commodity section on HT131a. If \*118 = ṬA, Arabic iqṭaʿ ‘cut, divide’ provides a formal and semantically relevant comparison, but no direct Bronze Age administrative use of the form is established; a personal or institutional name remains possible. OLE+KI and OLE+U have candidate interpretations elsewhere in the lexicon, whereas OLE+RA is unique and remains unidentified. The photograph confirms right-edge damage after GRA and VIN.
+A mixed commodity inventory under a heading, I-QA-\*118, that also opens a commodity section on HT 131a. Three oils follow one another, OLE+KI kīnu, OLE+U ʿuṣār and OLE+RA raqḥ, the perfumed oil, which stands only on this tablet (GORILA I 85). The right edge is broken after GRA and VIN, and both quantities are lost.
 
 ### Source
 
-- di Mino: I-QA-\*118, OLE+KI, NI
+- di Mino: I-QA-\*118, OLE+KI, OLE+U, OLE+RA, NI
 
 ## Lexicon words citing this document
 

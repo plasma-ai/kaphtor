@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-a/words/T/TE_plus_RO
 title: "TE+RO"
-desc: "terûmā rōš: principal contribution (TE ligatured with RO under TA-PA 'partners'). Lexicon, SPECULATIVE (tier 1)."
+desc: "terûmā rōš: principal contribution (TE with RO). Lexicon, SPECULATIVE (tier 1)."
 tags: ["linear-a", "word", "tier-1", "accounting", "administrative", "compound", "hapax", "ligature"]
 kind: "word"
 form: "TE+RO"
@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.35
 reading: "terûmā rōš"
 created: 2026-11-21T04:16:10Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # TE+RO
@@ -32,7 +32,7 @@ updated: 2026-12-07T02:51:06Z
 | Field | Value |
 |---|---|
 | Reading | terûmā rōš |
-| Meaning | principal contribution (TE ligatured with RO under TA-PA 'partners') |
+| Meaning | principal contribution (TE with RO) |
 | Root | r-w-m + r-ʔ-š |
 | Proto-Semitic | \*rVyVm- (#1135) + \*raʾ(i)š- (#2000) |
 | Language layer | Semitic |
@@ -41,18 +41,26 @@ updated: 2026-12-07T02:51:06Z
 
 ### Note
 
-TE ligatured with RO (A 505), heading HT 104 .1: TA-PA · TE+RO · before three -TI recipients summing to KU-RO 95 (GORILA I 171; V 145, 151). Read from its two abbreviations—TE for terûmā 'contribution' (DULAT 866; HALOT 1788–1790) and RO for rōš 'principal, capital'—under TA-PA 'partners' (compare Akk. kasap tappūti 'partnership capital', CAD T 190–192; qaqqadu 'principal', CAD Q 100, 109). One tablet.
+HT 104 opens TA-PA · TE+RO ·, then three names in -TI with their shares, DA-KU-SE-NE-TI 45½, I-DU-TI 20½ and PA-RO-SU-TI 29, and KU-RO 95, which the three make (GORILA I 171).
+
+GORILA's note gives A 505 as TE and RO 'avec les deux traits horizontaux qui se confondent' (I 171), and Salgarella classes it as a synthetic juxtaposition, TE first and RO second (2020, 87–88). TE alone writes terûmā 'contribution', Ugaritic trmt, an offering of a garment and a tunic (KTU 1.43:3; DULAT 866), and RO alone rōš 'head, first' (HALOT 1164–1167). Under TA-PA 'partners' the pair names the principal they put in: Old Babylonian loans record kasap tappûti 'partnership capital' (TCL 10 75:2; CAD T 192), and qaqqadu, 'head', is the principal of a loan (CAD Q 109).
+
+Rival: rōš as the first grade it marks on sealed goods, the heading then 'first-grade contribution'.
+
+Weak point: the shares carry halves but name no commodity, and the reading joins two abbreviations that no text writes out.
+
+One tablet.
 
 ### Cognates
 
 | Language | Comparison |
 |---|---|
 | Ugaritic | trmt 'offering' (DULAT 866) |
-| Hebrew | tərûmāh 'contribution' (HALOT 1788–1790); rōʾš 'head, principal' |
+| Hebrew | tərûmāh 'contribution' (HALOT 1788–1790); rōʾš 'head', of top quality in bəśāmîm rōʾš Ex 30:23 (HALOT 1164–1167) |
 
 ### Source
 
-di Mino; GORILA I; GORILA V; DULAT; HALOT; CAD T; CAD Q
+di Mino; GORILA I; Salgarella 2020; DULAT; HALOT; CAD T; CAD Q
 
 ## Attestations
 
@@ -64,6 +72,6 @@ di Mino; GORILA I; GORILA V; DULAT; HALOT; CAD T; CAD Q
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT104\|HT104]] | \[logogram\] | contribution of capital: TE 'contribution' and RO 'principal' written as one sign | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT104\|HT104]] | terûmā rōš | principal contribution (TE with RO) | SPECULATIVE |
 
 <!-- END kaphtor:record -->

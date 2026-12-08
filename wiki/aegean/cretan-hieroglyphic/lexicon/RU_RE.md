@@ -33,7 +33,7 @@ updated: 2026-12-07T02:51:06Z
 | Proposed reading | Ruʿ-ʾil |
 | Meaning | Reuel, 'friend of El' (personal name) |
 | Root | r-ʿ-y + ʾil |
-| Proto-Semitic | \*rīʕ- 'friend', 'associate with' (ID 61) |
+| Proto-Semitic | \*rīʕ- (ID 61) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.25) |
 | Semantic field | personal_name |
 | Language layer / family | Semitic / Semitic |
@@ -42,17 +42,17 @@ updated: 2026-12-07T02:51:06Z
 
 | Language | Citation |
 |---|---|
-| Hebrew | רְעוּאֵל Reuel, 'a friend is God' or 'friend, confidant of God' (HALOT 1264–1265; Gen 36:4, Exod 2:18, Num 10:29) |
-| Edomite | rʿʾl, on an ostracon (Weippert, Edom 249, as HALOT cites it) |
-| Thamudic | rʿʾl (Ryckmans, Noms propres 1:249a, as HALOT cites it) |
-| Safaitic | rʿyʾl (Ryckmans, Noms propres 1:249a, as HALOT cites it) |
-| Punic | rʿmlk (Benz, Names 179, 409, as HALOT cites it) |
-| Aramaic (Elephantine) | rʿwyh, rʿybl (Kornfeld, Onomastica 71, as HALOT cites it) |
-| West Semitic in cuneiform | Raʾū (Tallqvist, Personal Names 186, as HALOT cites it) |
+| Hebrew | רְעוּאֵל Reuel, 'friend of God' (HALOT 1264–1265; Gen 36:4, Exod 2:18, Num 10:29) |
+| Edomite | rʿʾl, on an ostracon (Weippert 1971, 249) |
+| Thamudic | rʿʾl (Ryckmans 1934, 1:249a) |
+| Safaitic | rʿyʾl (Ryckmans 1934, 1:249a) |
+| Punic | rʿmlk (Benz 1972, 179, 409) |
+| Aramaic (Elephantine) | rʿwyh, rʿybl (Kornfeld 1978, 71) |
+| West Semitic in cuneiform | Raʾū (Tallqvist 1914, 186) |
 | Ugaritic | rʿ 'companion, friend' (DULAT 715) |
-| Amorite | /riʿum/ 'friend' (Gelb CAAA 30, as DULAT cites it); RIʿAJ-HU in LU₂-RI-ḪU (Gelb 1980) |
-| Akkadian | rūʾu 'friend, companion' (CAD R 439, as DULAT cites it) |
-| Eblaite | la-ù-um /raʿum/ (VE 1061, as DULAT cites it) |
+| Amorite | /riʿum/ 'friend'; RIʿAJ-HU in LU₂-RI-ḪU (Gelb 1980, 30) |
+| Akkadian | rūʾu 'friend, companion' (CAD R 439) |
+| Eblaite | la-ù-um /raʿum/ (VE 1061; Krebernik 1983, 38) |
 
 ## Symmetric multi-family rivals
 

@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_277
-title: "CHIC_277 — Three-sided prism #277"
+title: "CHIC_277—Three-sided prism #277"
 desc: "Cretan Hieroglyphic inscription CHIC_277 (Prisme à 3 faces (S)), Ziros, date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "other"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Ziros"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_277 — Three-sided prism #277
+# CHIC_277—Three-sided prism #277
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/_index|..]]
 
@@ -32,7 +32,7 @@ updated: 2026-12-07T03:27:58Z
 | Material | Jaspe vert |
 | Site | Ziros |
 | Site code | ZIROS |
-| Museum | Met. Mus. 1066 |
+| Museum | Coll. Met. 1066 |
 | CMS reference | CMS IV, 29 D |
 | Edition / page ref | CMS IV, 29 D. |
 | Transcription confidence | HIGH |
@@ -57,14 +57,15 @@ updated: 2026-12-07T03:27:58Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: 044-005 \| beta: 092-019-013 &gt;&lt; \| gamma: 044-049 |
 | Words | \[044\]-ZA, RU\*-SA-RA, \[044\]-TA\* |
-| Notes | Flanked on alpha and gamma by both canonical Protopalatial formulas (044-005 and 044-049), directly testing the open 092=ru vs. ko fork beside Malia tablet CHIC_120 ku-ta\*-ra. |
+| Gloss | \[044\]-za (official formula) \| ru\*-sa-ra \| \[044\]-ta\* (paired official formula) |
+| Notes | Flanked on alpha and gamma by both canonical Protopalatial formulas (044-005 and 044-049), directly testing the open 092=ru vs. ko fork beside Malia tablet CHIC_120 ku-ta\*-ra. Rival: under distributional rival 092=ko, face beta reads ko?-sa-ra, matching Ugaritic kṯr / syllabic ku-šar-ru 'Kothar, skilled craftsman' (DULAT 467–468). |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/RU_SA_RA\|RU\*-SA-RA]] | `092-019-013` | Tier 1 (SPECULATIVE) | Kothar, skilled craftsman (under rival 092 = ko) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA_TI\|&#91;044&#93;-TA\*/TI\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/RU_SA_RA\|RU\*-SA-RA]] | `092-019-013` | Tier 0 (UNASSIGNED) | unassigned three-sided prism legend (Ziros CHIC_277 beta) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/044_ZA\|&#91;044&#93;-ZA]] | `044-005` | Tier 0 (UNASSIGNED) | palatial hard-stone seal and clay-sealing formula |
 
 ## Apparatus

@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "pidru"
 attestations: ["HT12", "HT14", "HT50a", "HT90", "HT91", "HT92", "HT100", "HT101", "HT116a", "HT116b", "HT125b", "HT127a", "HT129", "HT131a", "HT18", "HT21", "HT28a", "HT33", "HT41a", "HTWa1020", "HTWa1021bis", "HTWc3016", "HTWc3017", "HTWc3020", "KH7b", "KH8", "KH9", "KH12", "KH13", "KH37", "KH73", "KH85", "KNZg57a", "PH8a", "PH14a", "PH28b", "PYR2", "ZA6a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # *304
@@ -106,7 +106,7 @@ di Mino; HALOT; Schoep 2002
 | [[wiki/linear-a/inscriptions/HT/HT/HT18\|HT18]] | pidru | oil/fat-register commodity; perhaps fat or tallow | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT21\|HT21]] | pidru | fat, tallow (an oil/fat-register commodity) | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT50a\|HT50a]] | pidru | fat, tallow (oil/fat-register commodity) | CANDIDATE |
-| [[wiki/linear-a/inscriptions/HT/HT/HT90\|HT90]] | pidru | oil/fat-register commodity; perhaps fat or tallow | CANDIDATE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT90\|HT90]] | pidru | fat, tallow | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT91\|HT91]] | pidru | oil/fat-register commodity; perhaps fat or tallow | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT101\|HT101]] | pidru | oil/fat-register commodity: 3 | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT116b\|HT116b]] | pidru | oil/fat-register commodity; perhaps fat or suet | CANDIDATE |

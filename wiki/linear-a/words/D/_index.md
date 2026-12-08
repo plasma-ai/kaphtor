@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/D
 desc: "Words whose first sign begins with D."
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T03:43:13Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # wiki/linear-a/words/D
@@ -86,8 +86,6 @@ updated: 2026-12-07T03:43:13Z
 [[wiki/linear-a/words/D/DA_WA_q_DU_WA_TO|DA_WA_q_DU_WA_TO]]: Unread (unread): no role; 1 occurrence(s).
 
 [[wiki/linear-a/words/D/DA_plus_RE_plus_SE|DA_plus_RE_plus_SE]]: Unread sign (ligature, component read); 1 occurrence(s).
-
-[[wiki/linear-a/words/D/DA_plus_RO|DA_plus_RO]]: damʿu rōʾš: first-grade or principal share (nodule countermark). Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/D/DA_plus_star301|DA_plus_star301]]: damʿ nawā: the abode's due. Lexicon, SPECULATIVE (tier 1).
 

@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_261
-title: "CHIC_261 — Three-sided prism #261"
-desc: "Cretan Hieroglyphic inscription CHIC_261 (Prisme à 3 faces (S)), Crete (provenance unknown), date unspecified."
+title: "CHIC_261—Three-sided prism #261"
+desc: "Cretan Hieroglyphic inscription CHIC_261 (Prisme à 3 faces (S)), Crete (provenance uncertain), date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "cr"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_261"
-site: "Crete (provenance unknown)"
+site: "Crete (provenance uncertain)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_261 — Three-sided prism #261
+# CHIC_261—Three-sided prism #261
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/_index|..]]
 
@@ -30,10 +30,10 @@ updated: 2026-12-07T03:27:58Z
 | Object type | Prisme à 3 faces (S) |
 | Category / layer | sceaux |
 | Material | Agate blanche ou calcédoine |
-| Site | Crete (provenance unknown) |
-| Site code | CR |
-| Museum | Met. Mus. 26.31.161 |
-| CMS reference | CMS III, • |
+| Site | Crete (provenance uncertain) |
+| Site code | CR (?) |
+| Museum | Met. Mus. 26.31.122 |
+| CMS reference | CMS XII, 110 |
 | Edition / page ref | CMS XII, 110. |
 | Transcription confidence | HIGH |
 | Review status | SOURCE_BACKED |
@@ -54,8 +54,8 @@ updated: 2026-12-07T03:27:58Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_RI_RE\|JA-RI\*-RE]] | `038-010-031` | Tier 1 (SPECULATIVE) | one who reveres the god (a status term on seals) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA_TI\|&#91;044&#93;-TA\*/TI\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_010_RE\|JA-&#91;010&#93;-RE]] | `038-010-031` | Tier 0 (UNASSIGNED) | pan-Cretan stone-prism institutional office formula (Slot 2, coupled with 036-092-031) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/044_ZA\|&#91;044&#93;-ZA]] | `044-005` | Tier 0 (UNASSIGNED) | palatial hard-stone seal and clay-sealing formula |
 
 ## Source

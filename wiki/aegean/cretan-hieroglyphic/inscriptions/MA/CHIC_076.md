@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_076
-title: "CHIC_076 — Medallion #076"
-desc: "Cretan Hieroglyphic inscription CHIC_076 (Medaillon (He)), Malia, MM II."
+title: "CHIC_076—Medallion #076"
+desc: "Cretan Hieroglyphic inscription CHIC_076 (Médaillon (He)), Malia (Quartier Mu), MM II."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "ma"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_076"
-site: "Malia"
+site: "Malia (Quartier Mu)"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_076 — Medallion #076
+# CHIC_076—Medallion #076
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/_index|..]]
 
@@ -27,11 +27,11 @@ updated: 2026-12-07T03:27:58Z
 | ID | CHIC_076 |
 | CHIC number(s) | #076 |
 | Common name | Medallion #076 |
-| Object type | Medaillon (He) |
+| Object type | Médaillon (He) |
 | Category / layer | archives |
 | Material | clay |
-| Site | Malia |
-| Site code | MA |
+| Site | Malia (Quartier Mu) |
+| Site code | MA/M |
 | Date | MM II |
 | Museum | HM 1658 |
 | Edition / page ref | Mu I, 12. |
@@ -56,7 +56,8 @@ updated: 2026-12-07T03:27:58Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | a: 008-056-013 &gt;&lt; |
 | Words | I\*-DU-RA |
-| Notes | Malia Quartier Mu clay medallion forming an administrative minimal pair with Knossos clay bar CHIC_061 a-du-re and disfavoring rival 008=wa on clay. |
+| Gloss | granary / threshing-floor (i\*-du-ra, minimal pair with Knossos bar CHIC_061 a-du-re; Ug. ảdr, syll. a-du-rù) |
+| Notes | Malia Quartier Mu clay medallion forming an administrative minimal pair with Knossos clay bar CHIC_061 a-du-re. Rival: Semitic \*ʿdr 'flock', Egyptian jdr 'herd, flock' (#227), Hurrian udur (#944), or Luwian \*adari- (#11); rival 008=wa (wa?-du-ra) yields zero Semitic, Egyptian, Hurrian, or Hattic matches. |
 
 ## Lexicon entries attested
 

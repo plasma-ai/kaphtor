@@ -41,16 +41,16 @@ updated: 2026-12-07T03:43:13Z
 
 | Language | Citation |
 |---|---|
-| Ugaritic | /ʕ-n-y/ 'to answer; to sing' (DULAT pp. 169–170); PN ảnnyn (DULAT p. 79) |
-| Hebrew | PN ʿAnāyāh 'Yahweh has hearkened' (HALOT p. 857) |
-| Linear A | A-NA-\* stem (22x); I-NA-JA-PA-QA |
+| Ugaritic | /ʕ-n-y/ 'to answer; to sing' (DULAT 169–170); PN ảnnyn (DULAT 79) |
+| Hebrew | PN ʿAnāyāh 'Yahweh has hearkened' (HALOT 857) |
+| Linear A | initial A-NA- prefix/stem in 22 Linear A words; I-NA-JA-PA-QA |
 
 ## Symmetric multi-family rivals
 
 | Family | Assessment |
 |---|---|
 | Luwian | \*anni(ya)- 'maternal' (#95), PN \*Nay(a)- (#1143) |
-| Hurrian | OCR Nuzi PN A-a-\[nji-ii (#218) |
+| Hurrian | No lexical root match; compare Hurrian personal-name stem Ani-/Anni- (Gelb, Purves & MacRae 1943, OIP 57, 200–201) |
 | Egyptian | nj 'belonging to' (#204), nꜣy (#372); reverse ja-na\*-a hits PS \*yyn 'wine', \*ʿyn 'eye', Egy. jꜥn |
 
 ## Linear A parallels

@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_122
-title: "CHIC_122 — Tablet #122"
+title: "CHIC_122—Tablet #122"
 desc: "Cretan Hieroglyphic inscription CHIC_122 (Tablette (Hi)), Phaistos, [MM II]."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "other"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Phaistos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-05T20:16:48Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_122 — Tablet #122
+# CHIC_122—Tablet #122
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/_index|..]]
 
@@ -34,7 +34,6 @@ updated: 2026-12-05T20:16:48Z
 | Site code | PH |
 | Date | \[MM II\] |
 | Museum | HM 1 |
-| CMS reference | CMS II, 8, 90 |
 | Edition / page ref | SM I, P. 121. |
 | Transcription confidence | MEDIUM |
 | Review status | SOURCE_BACKED |
@@ -49,7 +48,7 @@ updated: 2026-12-05T20:16:48Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_047|CH_047]] (ring / circular loop with handle).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_047|CH_047]] (ring / circular loop with handle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_153|CH_\*153]] (grain / wheat logogram (GRA, CHIC \*153)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_158|CH_\*158]] (saffron / crocus spray logogram (CHIC \*158)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_154|CH_\*154]] (olive / fruit cluster logogram (CHIC \*154)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_155|CH_\*155]] (fig branch logogram (FIC, CHIC \*155 = CH 024 ni)).
 
 ## Tiered reading / translation
 
@@ -58,6 +57,7 @@ updated: 2026-12-05T20:16:48Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | r.1: 038-047-047 |
 | Words | JA-KA-KA, \*153 20∆, \*158 20∆, \*154 20∆, \*155 20∆ |
+| Gloss | ja-ka-ka ('he allots', ḥ-q-q, Hebrew ḥōq 'portion'): four commodities at 20∆ each; a second row of the same four at 25 each |
 | Notes | Structurally bridges MM II Phaistos CH tablets to MM IIB Phaistos Linear A tablets. |
 
 ## Lexicon entries attested

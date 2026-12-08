@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "complete"
 words: ["*47-KU-NA", "*364-KE-MA-SE", "I-TI-NI-SA", "JA-SA-MU", "JI-NU-MA-RE", "ME-VIN", "MI-ZA-SE", "QE-SI-ZU-E", "SA", "SA-MI-DA-E", "SA-VIN", "SI-PI-KI"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # ZA15a
@@ -70,13 +70,12 @@ Unicode (Linear A block):
 
 **SPECULATIVE**, complete.
 
-> The prefect: wine-beer (SA-VIN). Gift for the Heroes 57; ʾItniša 10. Mixed wine: for the corvée gang 3; wine-stewards 6; libation portions 2½; Yaśmaʿu 5; groats 4; the one of Shechem 5.
+> The prefect: intoxicating wine (SA-VIN). Gift for the Heroes 57; ʾItniša 10. Mixed wine: for the corvée gang 3; wine-stewards 6; libation portions 2½; Yaśmaʿu 5; groats 4; the one of Shechem 5.
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
 | [[wiki/linear-a/words/star/star47_KU_NA\|\*47-KU-NA]] | sōkuna | prefect, steward (heading of a wine issue) | SPECULATIVE | SPECULATIVE (lexicon) |
-| [[wiki/linear-a/words/S/SA\|SA]] | śakaru | beer, strong drink—logographic abbreviation of \*śakaru/\*šikaru | CANDIDATE | CANDIDATE (lexicon) |
-| [[wiki/linear-a/words/V/VIN\|VIN]] |  | wayn 'wine' | PROBABLE | PROBABLE (lexicon) |
+| [[wiki/linear-a/words/S/SA_VIN\|SA-VIN]] | šakār | intoxicating wine (SA with VIN) | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/Q/QE_SI_ZU_E\|QE-SI-ZU-E]] | qīši ṯuʿē | gift for the Heroes (construct: Amorite qīšum 'gift' + ṯuʿ 'Hero, Noble'), a recipient of wine | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/I/I_TI_NI_SA\|I-TI-NI-SA]] | ʾItniša | ʾItniša (personal name), the Mari name IT-NU-ŠA | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/M/ME_VIN\|ME-VIN]] | mesek | mixed wine (wine-section heading) | SPECULATIVE | SPECULATIVE (lexicon) |
@@ -89,11 +88,11 @@ Unicode (Linear A block):
 
 ### Notes
 
-The first and last groups stand at preserved margins. A cavity damages PI and KI of SI-PI-KI and the SA of SA-MI-DA-E.
+The first and last groups stand at preserved margins. A cavity damages PI and KI of SI-PI-KI and the SA of SA-MI-DA-E. GORILA III 183 notes a possible small divider before VIN on .1, which would part SA from VIN; Salgarella 2020, 120 counts SA-VIN here as one sign, A 522.
 
 ### Source
 
-- di Mino: \*47-KU-NA, SA, VIN, QE-SI-ZU-E, I-TI-NI-SA, ME-VIN, MI-ZA-SE, \*28B-NU-MA-RE, SI-PI-KI, JA-SA-MU, SA-MI-DA-E, \*364-KE-MA-SE
+- di Mino: \*47-KU-NA, SA-VIN, QE-SI-ZU-E, I-TI-NI-SA, ME-VIN, MI-ZA-SE, \*28B-NU-MA-RE, SI-PI-KI, JA-SA-MU, SA-MI-DA-E, \*364-KE-MA-SE
 - GORILA: ZA15a
 
 ## Lexicon words citing this document

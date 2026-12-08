@@ -42,16 +42,16 @@ updated: 2026-12-07T03:27:58Z
 
 | Language | Citation |
 |---|---|
-| Ugaritic | ks (I) 'cup, goblet' (DULAT pp. 454–455); kṯ (I) 'flask, bottle, jar; a measure and a container' (DULAT p. 466, SED 3866) |
+| Ugaritic | ks (I) 'cup, goblet' (DULAT 454–455); kṯ (I) 'flask, bottle, jar; a measure and a container' (DULAT 466, SED 3866) |
 | Akkadian | kāsu 'cup, goblet' (CAD K 253) |
 
 ## Symmetric multi-family rivals
 
 | Family | Assessment |
 |---|---|
-| Luwian | Hittite kazzi (container, cited in DULAT p. 454); compare Luw. \*kasi- |
-| Hurrian | Hurrian /kazi=/ (KBo 32 14 I 56, &lt; Akk. kāsu, cited in DULAT p. 454) |
-| Egyptian | Egyptian ku=ṯi₂ 'cup, goblet' (cited in DULAT p. 454) |
+| Luwian | Hittite kazzi (container, cited in DULAT 454); compare Luw. \*kasi- |
+| Hurrian | Hurrian /kazi=/ (KBo 32 14 I 56, &lt; Akk. kāsu, cited in DULAT 454) |
+| Egyptian | Egyptian ku=ṯi₂ 'cup, goblet' (cited in DULAT 454) |
 
 ## Attestations
 

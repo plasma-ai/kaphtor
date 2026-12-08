@@ -4,12 +4,12 @@ title: kaphtor
 desc: Tools and data for Linear A research and comparative Semitics.
 tags: [root]
 created: 2026-10-22T18:14:10Z
-updated: 2026-12-03T19:34:22Z
+updated: 2026-12-08T01:17:50Z
 ---
 
 # kaphtor
 
-[[assets/_index|assets/]]: Noto Sans fonts for the Aegean scripts and Anatolian Hieroglyphs, and the README banners.
+[[assets/_index|assets/]]: Noto Sans fonts for the Aegean scripts and Anatolian Hieroglyphs, the README banners, and the README badges with their font.
 
 [[codemeta.json|codemeta.json]]: The software's CodeMeta record, for research-software indexes.
 

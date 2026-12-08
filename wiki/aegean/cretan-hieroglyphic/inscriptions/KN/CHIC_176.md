@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_176
-title: "CHIC_176 — Nodule #176"
+title: "CHIC_176—Nodule #176"
 desc: "Cretan Hieroglyphic inscription CHIC_176 (Nodule (I)), Knossos, MM II."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "kn"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Knossos"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-05T20:16:48Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_176 — Nodule #176
+# CHIC_176—Nodule #176
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/_index|..]]
 
@@ -35,7 +35,7 @@ updated: 2026-12-05T20:16:48Z
 | Date | MM II |
 | Museum | HM 185 |
 | CMS reference | CMS II, 8, 66 |
-| Edition / page ref | CMS II, 8, 66. |
+| Edition / page ref | SM I, P. 67 b. |
 | Transcription confidence | MEDIUM |
 | Review status | SOURCE_BACKED |
 

@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/O
 desc: "Words whose first sign begins with O."
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # wiki/linear-a/words/O
@@ -17,13 +17,13 @@ updated: 2026-12-07T02:51:06Z
 
 [[wiki/linear-a/words/O/OLE_plus_DI|OLE_plus_DI]]: dišpu: honeyed oil (DI for dišpu 'honey'). Lexicon, CANDIDATE (tier 2).
 
-[[wiki/linear-a/words/O/OLE_plus_E|OLE_plus_E]]: šamnu + E: E-qualified olive oil (OLE ligatured with AB 38 E). Lexicon, SPECULATIVE (tier 1).
+[[wiki/linear-a/words/O/OLE_plus_E|OLE_plus_E]]: ḥemʾat: ghee (OLE with E). Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/O/OLE_plus_KI|OLE_plus_KI]]: kīnu: genuine, standard-grade oil (kīnu). Lexicon, CANDIDATE (tier 2).
 
-[[wiki/linear-a/words/O/OLE_plus_KI_plus_ME|OLE_plus_KI_plus_ME]]: šamnu kīnu + ME: ME-qualified standard-grade olive oil (OLE+KI with ME). Lexicon, SPECULATIVE (tier 1).
+[[wiki/linear-a/words/O/OLE_plus_KI_plus_ME|OLE_plus_KI_plus_ME]]: kīnu mesek: blended standard-grade olive oil (OLE+KI with ME). Lexicon, SPECULATIVE (tier 1).
 
-[[wiki/linear-a/words/O/OLE_plus_KI_plus_U|OLE_plus_KI_plus_U]]: šamnu kīnu ʿuṣār: standard-grade pressed olive oil (OLE+KI with U). Lexicon, SPECULATIVE (tier 1).
+[[wiki/linear-a/words/O/OLE_plus_KI_plus_U|OLE_plus_KI_plus_U]]: kīnu ʿuṣār: standard-grade pressed olive oil (OLE+KI with U). Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/O/OLE_plus_MI|OLE_plus_MI]]: mišḥā: anointing oil (mišḥā). Lexicon, CANDIDATE (tier 2).
 
@@ -31,9 +31,9 @@ updated: 2026-12-07T02:51:06Z
 
 [[wiki/linear-a/words/O/OLE_plus_QE_plus_DI|OLE_plus_QE_plus_DI]]: oil with flour and honey, a compound (A623). Lexicon, SPECULATIVE (tier 1).
 
-[[wiki/linear-a/words/O/OLE_plus_QIf|OLE_plus_QIf]]: (logogram): olive oil subtype (A 611 in the TY 3 oil series). Lexicon, SPECULATIVE (tier 1).
+[[wiki/linear-a/words/O/OLE_plus_QIf|OLE_plus_QIf]]: ḥilb: choicest olive oil (OLE with *21F). Lexicon, SPECULATIVE (tier 1).
 
-[[wiki/linear-a/words/O/OLE_plus_RA|OLE_plus_RA]]: šamnu raqḥ: spiced or perfumed olive oil (OLE ligatured with RA). Lexicon, SPECULATIVE (tier 1).
+[[wiki/linear-a/words/O/OLE_plus_RA|OLE_plus_RA]]: raqḥ: perfumed olive oil (OLE with RA). Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/O/OLE_plus_RI|OLE_plus_RI]]: riqqu: aromatic/fragrant olive oil preparation. Lexicon, CANDIDATE (tier 2).
 

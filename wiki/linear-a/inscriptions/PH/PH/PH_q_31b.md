@@ -11,7 +11,7 @@ period: ""
 translation: "incomplete"
 words: ["*21F", "*21M", "*22F", "*22M", "TE-RI"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # PH(?)31b
@@ -73,7 +73,7 @@ Unicode (Linear A block):
 
 **CANDIDATE**, incomplete (status: incomplete).
 
-> \[…\] \]she-goats 2; ewe 1; \]-DU-RI: he-goat 1; TU-\[…\] \]NE: he-goat 1; she-goats 5; the attendant: ram\[…\] 1; \[?\]-RU-MA-TI: ram; pig (SUS+SI)\[…\] \]-A-MI-DA-O: ram 1.
+> \[…\] \]she-goats 2; ewe 1; \]-DU-RI: he-goat 1; TU-\[…\] \]NE: he-goat 1; she-goats 5; the attendant: ram\[…\] 1; \[?\]-RU-MA-TI: ram; pig for meat (SUS+SI)\[…\] \]-A-MI-DA-O: ram 1.
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
@@ -82,15 +82,15 @@ Unicode (Linear A block):
 | [[wiki/linear-a/words/star/star22M\|\*22M]] |  | he-goat (livestock logogram) | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/T/TE_RI\|TE-RI]] | tēri | attendant, courtier (recipient) | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/star/star21M\|\*21M]] |  | ram (livestock logogram) | PROBABLE | PROBABLE (lexicon) |
-| [[wiki/linear-a/words/S/SUS\|SUS]] |  | pig (livestock logogram) | PROBABLE | PROBABLE (lexicon) |
+| SUS+SI | šiʾr | pig for meat (SUS+SI), broken after SI | SPECULATIVE |  |
 
 ### Notes
 
-The top and both sides are broken. Strokes of an unidentified sign stand before RU-MA-TI and after TU.
+The top and both sides are broken. Strokes of an unidentified sign stand before RU-MA-TI and after TU. GORILA's note reads .4 as perhaps opening with CAPm+KU 1 before \[•\]-RU-MA-TI (I 319).
 
 ### Source
 
-- di Mino: \*22F, \*21F, \*22M, TE-RI, \*21M, SUS
+- di Mino: \*22F, \*21F, \*22M, TE-RI, \*21M, SUS+SI
 - GORILA: PH(?)31b
 
 ## Lexicon words citing this document

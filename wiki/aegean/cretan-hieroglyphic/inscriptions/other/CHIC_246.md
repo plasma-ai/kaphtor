@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_246
-title: "CHIC_246 — Three-sided prism #246"
+title: "CHIC_246—Three-sided prism #246"
 desc: "Cretan Hieroglyphic inscription CHIC_246 (Prisme à 3 faces (S)), Kritsa, date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "other"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Kritsa"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_246 — Three-sided prism #246
+# CHIC_246—Three-sided prism #246
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/_index|..]]
 
@@ -29,11 +29,11 @@ updated: 2026-12-07T03:27:58Z
 | Common name | Three-sided prism #246 |
 | Object type | Prisme à 3 faces (S) |
 | Category / layer | sceaux |
-| Material | Stéatite brun noirâtre. ▲ |
+| Material | Stéatite brun noirâtre |
 | Site | Kritsa |
 | Site code | KRITSA |
-| Museum | Coll. Met. 190 |
-| CMS reference | CMS XI, 12 |
+| Museum | AM AE.1771 |
+| CMS reference | CMS VI, • |
 | Edition / page ref | CMS VI, •. |
 | Transcription confidence | HIGH |
 | Review status | SOURCE_BACKED |

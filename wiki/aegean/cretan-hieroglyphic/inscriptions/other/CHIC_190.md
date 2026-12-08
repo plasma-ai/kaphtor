@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_190
-title: "CHIC_190 — Round stamp seal #190"
-desc: "Cretan Hieroglyphic inscription CHIC_190 (Cachet rond (S)), Mesara (region), date unspecified."
+title: "CHIC_190—Round stamp seal #190"
+desc: "Cretan Hieroglyphic inscription CHIC_190 (Cachet rond (S)), Mesara, date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "other"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_190"
-site: "Mesara (region)"
+site: "Mesara"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T17:00:05Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_190 — Round stamp seal #190
+# CHIC_190—Round stamp seal #190
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/_index|..]]
 
@@ -30,7 +30,7 @@ updated: 2026-12-07T17:00:05Z
 | Object type | Cachet rond (S) |
 | Category / layer | sceaux |
 | Material | Pierre brune tachetée |
-| Site | Mesara (region) |
+| Site | Mesara |
 | Site code | MESARA |
 | Museum | Coll. Met. 1126 |
 | CMS reference | CMS IV, 131 |

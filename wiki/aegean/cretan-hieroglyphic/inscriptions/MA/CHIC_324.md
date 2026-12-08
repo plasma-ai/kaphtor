@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_324
-title: "CHIC_324 — Chamaizi vase #324"
-desc: "Cretan Hieroglyphic inscription CHIC_324 (« Vase de Chamaizi » (Yb)), Malia N., [MM II]."
+title: "CHIC_324—Chamaizi vase #324"
+desc: "Cretan Hieroglyphic inscription CHIC_324 (« Vase de Chamaizi » (Yb)), Malia (Necropolis), [MM II]."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "ma"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_324"
-site: "Malia N."
+site: "Malia (Necropolis)"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-05T20:16:48Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_324 — Chamaizi vase #324
+# CHIC_324—Chamaizi vase #324
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/_index|..]]
 
@@ -29,7 +29,8 @@ updated: 2026-12-05T20:16:48Z
 | Common name | Chamaizi vase #324 |
 | Object type | « Vase de Chamaizi » (Yb) |
 | Category / layer | autres |
-| Site | Malia N. |
+| Material | Argile |
+| Site | Malia (Necropolis) |
 | Site code | MA/N |
 | Date | \[MM II\] |
 | Museum | HM 11149 |

@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_095
-title: "CHIC_095 — Four-sided bar #095"
-desc: "Cretan Hieroglyphic inscription CHIC_095 (Barre à 4 faces (Hh)), Malia, Quartier Mu, MM II."
+title: "CHIC_095—Four-sided bar #095"
+desc: "Cretan Hieroglyphic inscription CHIC_095 (Barre à 4 faces (Hh)), Malia (Quartier Mu), MM II."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "ma"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_095"
-site: "Malia, Quartier Mu"
+site: "Malia (Quartier Mu)"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:43:13Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_095 — Four-sided bar #095
+# CHIC_095—Four-sided bar #095
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/_index|..]]
 
@@ -30,7 +30,7 @@ updated: 2026-12-07T03:43:13Z
 | Object type | Barre à 4 faces (Hh) |
 | Category / layer | archives |
 | Material | clay |
-| Site | Malia, Quartier Mu |
+| Site | Malia (Quartier Mu) |
 | Site code | MA/M |
 | Date | MM II |
 | Museum | HM 1667 |
@@ -58,6 +58,7 @@ updated: 2026-12-07T03:43:13Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | a: 042-066-077-042 270\[ \| b: 061-062-042 890\[ |
 | Words | A, RU-A 270\[, -T\*-\[062\]-A 890\[ |
+| Gloss | a \|\| ru-a 270\[ (100% PROBABLE-8 structural parse: double-axe 042 isolated by FMV 066 divider before ru-a) ‖ -t\*-\[062\]-a 890\[ |
 | Notes | Demonstrates how reclassifying CH 066 as a divider resolves face a cleanly into 100% PROBABLE-8 signs (a \|\| ru-a 270\[). |
 
 ## Apparatus

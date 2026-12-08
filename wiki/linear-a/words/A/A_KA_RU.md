@@ -12,7 +12,7 @@ confidence_score: 0.7
 reading: "Agaru"
 attestations: ["HT2", "HT86a", "HT86b"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # A-KA-RU
@@ -66,7 +66,7 @@ Gordon 1966; Rendsburg 2026; Watson 2001
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT2\|HT2]] | Agaru | field or estate heading; possibly the deified Ugaritic 'Field' | PROBABLE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT2\|HT2]] | Agaru | field, estate (heading) | PROBABLE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT86a\|HT86a]] | Agaru | field or estate heading (section 1); possibly the deified Ugaritic 'Field' | PROBABLE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT86b\|HT86b]] | Agaru | field or estate heading; possibly the deified Ugaritic 'Field' | PROBABLE |
 

@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "incomplete"
 words: ["*516", "DI-DI-KO-RA-ME-TA₂", "GRA+PA", "KU-PA", "OLIV", "PI-*310-A", "QE+GRA+PA"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # ZA11a
@@ -72,7 +72,7 @@ Unicode (Linear A block):
 
 **SPECULATIVE**, incomplete (status: incomplete).
 
-> Djed-ka-Re the reliable, account: parīsu-measure; \]-RA-MA-SI: wine ½\[…\] \]E-KU-RU 2¼; JU, a fraction; wine ½; QE+GRA+PA 4; box: parīsu-measure 1; in front: olives 2 \[…\]
+> Djed-ka-Re the reliable, account: parīsu-measure; \]-RA-MA-SI: wine ½\[…\] \]E-KU-RU 2¼; JU, a fraction; wine ½; parīsu-measure of flour (QE+GRA+PA) 4; box: parīsu-measure 1; in front: olives 2 \[…\]
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
@@ -80,6 +80,7 @@ Unicode (Linear A block):
 | [[wiki/linear-a/words/star/star516\|\*516]] | šipru | account, register (šipru), a transaction logogram | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/G/GRA_plus_PA\|GRA+PA]] | parīsu | parīsu, the half-gur grain measure (CAD P 186; DULAT 671–672 prś) | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/V/VIN\|VIN]] |  | wayn 'wine' | PROBABLE | PROBABLE (lexicon) |
+| [[wiki/linear-a/words/Q/QE_plus_GRA_plus_PA\|QE+GRA+PA]] | qemāḥu parīsu | parīsu-measure of flour (QE with GRA+PA), 4 | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/K/KU_PA\|KU-PA]] | quppa | box, basket (standardized container for measured commodity allocations) | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/P/PI_star310_A\|PI-\*310-A]] | pīnā | face, front | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/O/OLIV\|OLIV]] |  | zayt 'olive (fruit)' | PROBABLE | PROBABLE (lexicon) |
@@ -90,8 +91,9 @@ The left margin is original at the first line. The middle lines are broken at th
 
 ### Source
 
-- di Mino: DI-DI-KO-RA-ME-TA₂, \*516, GRA+PA, VIN, KU-PA, PI-\*310-A, OLIV
+- di Mino: DI-DI-KO-RA-ME-TA₂, \*516, GRA+PA, VIN, KU-PA, PI-\*310-A, OLIV, QE+GRA+PA
 - GORILA: ZA11a
+- Salgarella 2020: QE+GRA+PA
 
 ## Lexicon words citing this document
 

@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/SAM/CHIC_135
-title: "CHIC_135 — Roundel #135"
+title: "CHIC_135—Roundel #135"
 desc: "Cretan Hieroglyphic inscription CHIC_135 (Rondelle (I)), Samothrace, MM II ?-[III]."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "sam"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Samothrace"
 period: "MM II ?-[III]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_135 — Roundel #135
+# CHIC_135—Roundel #135
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/SAM/_index|..]]
 
@@ -35,7 +35,7 @@ updated: 2026-12-07T03:27:58Z
 | Date | MM II ?-\[III\] |
 | Museum | Sam. M MB/EE 7 |
 | CMS reference | CMS V, Suppl. 1B, 326 |
-| Edition / page ref | CMS V, Suppl. 1B, 326. |
+| Edition / page ref | Mat. 91, SA Wc 1. |
 | Transcription confidence | MEDIUM |
 | Review status | SOURCE_BACKED |
 

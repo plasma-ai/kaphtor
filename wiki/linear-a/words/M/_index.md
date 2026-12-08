@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/M
 desc: "Words whose first sign begins with M."
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # wiki/linear-a/words/M
@@ -35,7 +35,7 @@ updated: 2026-12-07T02:51:06Z
 
 [[wiki/linear-a/words/M/MA_RI_RE_I|MA_RI_RE_I]]: marīrēy: myrrh (the bitter resin). Lexicon, CANDIDATE (tier 2).
 
-[[wiki/linear-a/words/M/MA_RI_TA2|MA_RI_TA2]]: marʾ(i)tā: the Lady (divine title; personal-name element). Lexicon, SPECULATIVE (tier 1).
+[[wiki/linear-a/words/M/MA_RI_TA2|MA_RI_TA2]]: marʾitā: the Lady (divine title). Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/M/MA_RU|MA_RU]]: Maruʾ: Fattened (personal name), the bare stem of the Amorite MARUʾ- names. Lexicon, SPECULATIVE (tier 1).
 
@@ -63,7 +63,7 @@ updated: 2026-12-07T02:51:06Z
 
 [[wiki/linear-a/words/M/MA_ZU|MA_ZU]]: maṯu: infants or young dependents (personnel category). Lexicon, SPECULATIVE (tier 1).
 
-[[wiki/linear-a/words/M/MA_plus_MA|MA_plus_MA]]: (logogram): wool grade or subtype (doubled MA beside MA+RU 'wool'). Lexicon, SPECULATIVE (tier 1).
+[[wiki/linear-a/words/M/MA_plus_MA|MA_plus_MA]]: (logogram): a kind of wool (MA doubled). Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/M/MA_plus_RU|MA_plus_RU]]: maru: wool (commodity logogram, the ligature of MA and RU). Lexicon, PROBABLE (tier 3).
 

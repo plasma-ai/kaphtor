@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_203
-title: "CHIC_203 — Discoid seal #203"
+title: "CHIC_203—Discoid seal #203"
 desc: "Cretan Hieroglyphic inscription CHIC_203 (Discoïde (S)), Knossos, MM I A."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "kn"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Knossos"
 period: "MM I A"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_203 — Discoid seal #203
+# CHIC_203—Discoid seal #203
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/_index|..]]
 
@@ -33,8 +33,8 @@ updated: 2026-12-07T03:27:58Z
 | Site | Knossos |
 | Site code | KN |
 | Date | MM I A |
-| Museum | AM 2245 |
-| CMS reference | CMS II, 2, 112 |
+| Museum | AM 1938.929 |
+| CMS reference | CMS VI, • |
 | Edition / page ref | CMS VI, •. |
 | Transcription confidence | HIGH |
 | Review status | SOURCE_BACKED |

@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/ZA/CHIC_152
-title: "CHIC_152 — Sealing #152"
+title: "CHIC_152—Sealing #152"
 desc: "Cretan Hieroglyphic inscription CHIC_152 (Scellé (I)), Zakros, MR I B."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "za"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Zakros"
 period: "MR I B"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-05T20:16:48Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_152 — Sealing #152
+# CHIC_152—Sealing #152
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/ZA/_index|..]]
 
@@ -33,9 +33,9 @@ updated: 2026-12-05T20:16:48Z
 | Site | Zakros |
 | Site code | ZA |
 | Date | MR I B |
-| Museum | HM 354 |
+| Museum | HM 33 |
 | CMS reference | CMS II, 7, 213 |
-| Edition / page ref | CMS II, 7, 213. |
+| Edition / page ref | SM I, P. 10. |
 | Transcription confidence | MEDIUM |
 | Review status | SOURCE_BACKED |
 

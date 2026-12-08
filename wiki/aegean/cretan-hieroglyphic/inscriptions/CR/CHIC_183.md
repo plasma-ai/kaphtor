@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_183
-title: "CHIC_183 — Round stamp seal #183"
+title: "CHIC_183—Round stamp seal #183"
 desc: "Cretan Hieroglyphic inscription CHIC_183 (Cachet rond (S)), Crete (provenance uncertain), date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "cr"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Crete (provenance uncertain)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T17:00:05Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_183 — Round stamp seal #183
+# CHIC_183—Round stamp seal #183
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/_index|..]]
 
@@ -55,13 +55,14 @@ updated: 2026-12-07T17:00:05Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: X 038-070-011 &gt;&lt; |
 | Words | JA-NA\*-I\* |
-| Notes | Single-face green jasper round signet; museum and CMS attribution corrected to Met. Mus. 26.31.169 / CMS XII, 101 from CHIC p. 216. |
+| Gloss | ja-na\*-i\* ('wine', Ugaritic yn) |
+| Notes | Single-face green jasper round signet; museum and CMS attribution verified as Met. Mus. 26.31.169 / CMS XII, 101 (CHIC 1996, 216). Rival: Ugaritic ʕn 'eye, spring' (DULAT 165–166), or reversed i\*-na\*-ja (/ʕ-n-y/ 'to answer; praise', DULAT 169–170; compare Linear A I-NA-JA-PA-QA). |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_NA_I\|JA-NA\*-I\*]] | `038-070-011` | Tier 1 (SPECULATIVE) | 'wine' (Ug. yn), 'eye / spring' (Ug. ʕn), or reversed i\*-na\*-ja matching Linear A I-NA-JA-PA-QA opening and Ug. /ʕ-n-y/ 'to answer; praise' |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_NA_I\|JA-NA\*-I\*]] | `038-070-011` | Tier 1 (SPECULATIVE) | wine (Ugaritic yn) |
 
 ## Source
 

@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-a/words/G/GRA_plus_E
 title: "GRA+E"
-desc: "(logogram): grain measured on the E (¼) ration scale. Lexicon, CANDIDATE (tier 2)."
+desc: "(logogram): a quarter of the grain measure (GRA with E). Lexicon, CANDIDATE (tier 2)."
 tags: ["linear-a", "word", "tier-2", "commodity", "foodstuff", "grain", "ligature", "logogram", "metrology"]
 kind: "word"
 form: "GRA+E"
@@ -12,7 +12,7 @@ confidence: "CANDIDATE"
 confidence_score: 0.45
 reading: "(logogram)"
 created: 2026-11-12T00:26:03Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # GRA+E
@@ -32,18 +32,26 @@ updated: 2026-12-07T02:51:06Z
 | Field | Value |
 |---|---|
 | Reading | (logogram) |
-| Meaning | grain measured on the E (¼) ration scale |
+| Meaning | a quarter of the grain measure (GRA with E) |
 | Language layer | logogram |
 | Tags | commodity, foodstuff, grain, ligature, logogram, metrology |
 | Semantic field | commodity |
 
 ### Note
 
-GRA with the hook-shaped fraction E (A 704, ¼; A 581), at Kythera (KY Zg 1, stone or clay weight, Salgarella 2020, 45) and Malia (MA Wc &lt;5&gt; A-SA-DA-KA / GRA+E 4). The attached sign is the fraction A 704 (Corazza et al. 2021)—identical to CYP+E and \*412+E, and distinct from syllabogram AB 38 (E) in OLE+E—placing GRA+E in the grain fraction-scale series alongside GRA+B, GRA+F, GRA+H, GRA+K+L, GRA+L2, and GRA+L4+L4 (compare CAD S 422–423). Two sites.
+Two objects carry GRA+E, A 581, the hook-shaped fraction attached to the grain sign: alone on KY Zg 1, a clay weight from Kythera (GORILA IV 166; Salgarella 2020, 45), and GRA+E 4 on face b of the Malia roundel MA Wc &lt;5&gt;, with A-SA-DA-KA on face a (GORILA II 88).
+
+E is ¼, one of the three values Corazza et al. take as given (2021, 3), and the same fraction goes with CYP and the ewer \*412VAS (2). OLE+E writes the syllabogram E, a different sign.
+
+Rival: E = ½ with J = ¼, the values of Was and Facchetti (Corazza et al. 2021, 3).
+
+Weak point: the Kythera weight carries no number, and the attestation table of Corazza et al. has GRA+E only once (2021, 2).
+
+Two objects, at Kythera and Malia.
 
 ### Source
 
-di Mino; GORILA II; GORILA IV; SigLA; Corazza et al. 2021; Salgarella 2020; CAD S
+di Mino; GORILA II; GORILA IV; Corazza et al. 2021; Salgarella 2020
 
 ## Attestations
 
@@ -51,5 +59,11 @@ di Mino; GORILA II; GORILA IV; SigLA; Corazza et al. 2021; Salgarella 2020; CAD 
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/KY/KYZg/KYZg1\|KYZg1]] | Kythera | Stone object | none |
 | [[wiki/linear-a/inscriptions/MA/MAWc/MAWc_5\|MAWc&lt;5&gt;]] | Malia | Roundel | complete |
+
+## In translations
+
+| Document | Reading there | Gloss there | Confidence |
+|---|---|---|---|
+| [[wiki/linear-a/inscriptions/MA/MAWc/MAWc_5\|MAWc&lt;5&gt;]] |  | a quarter of the grain measure (GRA with E), 4 | CANDIDATE |
 
 <!-- END kaphtor:record -->

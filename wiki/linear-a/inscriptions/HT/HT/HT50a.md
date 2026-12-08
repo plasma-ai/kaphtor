@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "complete"
 words: ["*304", "*OLIV+TU", "OLE", "OLE+E", "OLE+KI", "OLE+MI", "OLIV"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # HT50a
@@ -72,21 +72,21 @@ Unicode (Linear A block):
 
 **SPECULATIVE**, complete.
 
-> \[…\] Grain ¼; standard-grade oil (OLE+KI) ¼; anointing oil (OLE+MI) ½; E-qualified oil (OLE+E) ½; fat/tallow (\*304) 1½; olives 3; TU-qualified olives (\*OLIV+TU) ⅜.
+> \[…\] Grain ¼; standard-grade oil (OLE+KI) ¼; anointing oil (OLE+MI) ½; ghee (OLE+E) ½; fat/tallow (\*304) 1½; olives 3; TU-qualified olives (\*OLIV+TU) ⅜.
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
 | [[wiki/linear-a/words/G/GRA\|GRA]] |  | dagān 'grain, cereal' | PROBABLE | PROBABLE (lexicon) |
 | [[wiki/linear-a/words/O/OLE_plus_KI\|OLE+KI]] | kīnu | genuine, standard-grade oil (kīnu) | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/O/OLE_plus_MI\|OLE+MI]] | mišḥā | anointing oil (mišḥā) | CANDIDATE | CANDIDATE (lexicon) |
-| [[wiki/linear-a/words/O/OLE_plus_E\|OLE+E]] | šamnu + E | E-qualified olive oil (OLE ligatured with syllabogram AB 38 E, not fraction A 704) | SPECULATIVE | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/O/OLE_plus_E\|OLE+E]] | ḥemʾat | ghee (OLE with E) | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/star/star304\|\*304]] | pidru | fat, tallow (oil/fat-register commodity) | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/O/OLIV\|OLIV]] |  | zayt 'olive (fruit)' | PROBABLE | PROBABLE (lexicon) |
 | [[wiki/linear-a/words/star/starOLIV_plus_TU\|\*OLIV+TU]] |  | olive product qualified by TU (cf. OLE+TU ṭuhūru 'purified') | CANDIDATE | CANDIDATE (lexicon) |
 
 ### Notes
 
-Commodity ledger from the Villa Magazine (LM IB), broken at the top above a horizontal ruling line where the heading is lost. Seven agricultural and oil-register entries survive with complete fractional and integer quantities: grain ¼, three qualified olive oils (OLE+KI ¼, OLE+MI ½, OLE+E ½), fat/tallow (\*304, pidru) 1½, olives 3, and TU-qualified olives (\*OLIV+TU) ⅜. In OLE+E (A 613), OLE fuses with syllabogram AB 38 E rather than the capacity fraction A 704.
+Commodity ledger from the Villa Magazine (LM IB), broken at the top above a horizontal ruling line where the heading is lost. Seven agricultural and oil-register entries survive with complete fractional and integer quantities: grain ¼, two qualified olive oils (OLE+KI ¼, OLE+MI ½), ghee (OLE+E ½), fat/tallow (\*304, pidru) 1½, olives 3, and TU-qualified olives (\*OLIV+TU) ⅜. In OLE+E (A 613), OLE fuses with syllabogram AB 38 E rather than the capacity fraction A 704.
 
 ### Source
 

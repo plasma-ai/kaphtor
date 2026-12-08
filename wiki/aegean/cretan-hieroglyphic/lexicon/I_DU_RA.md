@@ -41,9 +41,9 @@ updated: 2026-12-07T03:27:58Z
 
 | Language | Citation |
 |---|---|
-| Ugaritic | ảdr (I–II) 'threshing-floor, granary; mighty, noble', syll. a-du-rù (DULAT p. 21) |
+| Ugaritic | ảdr (I–II) 'threshing-floor, granary; mighty, noble', syll. a-du-rù (DULAT 21) |
 | Proto-Semitic | \*ʾdr 'great', \*ʿdr 'flock' |
-| Linear A | DU-RA, DU-RA-RE, JA-DU-RA-TI |
+| Linear A | DU-RA-RE, JA-DU-RA-TI (note MA 2a.1 \]DU-RA is broken at left; GORILA I 271, unread) |
 
 ## Symmetric multi-family rivals
 
@@ -55,13 +55,13 @@ updated: 2026-12-07T03:27:58Z
 
 ## Linear A parallels
 
-DU-RA, DU-RA-RE.
+DU-RA-RE, JA-DU-RA-TI.
 
 ## Attestations
 
 | Inscription | Site | Object | Material | Face | Sequence |
 |---|---|---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_076\|CHIC_076]] | Malia |  |  | alpha | `008-056-013 &gt;&lt;` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_076\|CHIC_076]] | Malia (Quartier Mu) |  |  | alpha | `008-056-013 &gt;&lt;` |
 
 ## Notes
 

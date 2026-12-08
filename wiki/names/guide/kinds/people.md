@@ -5,7 +5,7 @@ desc: "The personal names, across every layer."
 tags: ["names", "kind"]
 kind: "ledger"
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # People
@@ -29,6 +29,7 @@ updated: 2026-12-07T02:51:06Z
 | [[wiki/names/semitic/names/A_JA_KU\|A-JA-KU]] | ʾAyaku | personal name ('Where are you?') | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/A_JU\|A-JU]] | Ḥayyu | Ḥayyu 'Living' (personal name) | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/A_KA_TA\|A-KA-TA]] | ʾAkkata | personal name; compare Amorite ʾAkkatum | [[wiki/names/semitic/_index\|Semitic]] | 1 |
+| [[wiki/names/semitic/names/A_KI_DA_RO\|A-KI-DA-RO]] | ha-Qidaru | personal name, 'the Dark' (article ha- with KI-DA-RO) | [[wiki/names/semitic/_index\|Semitic]] | 2 |
 | [[wiki/names/hurrian/names/A_KI_PI_E_TE\|A-KI-PI-E-TE]] | Akipe-te | Akipe-te, '(Teššup) brought' (Hurrian personal name, hypocoristic) | [[wiki/names/hurrian/_index\|Hurrian]] | 1 |
 | [[wiki/names/semitic/names/A_KI_RO\|A-KI-RO]] | ʾAkiru | ʾAkiru (personal name; Amorite ʾAkir-, cf. ʾikkār 'plowman') | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/anatolian/names/A_KU_JU_PA_star118\|A-KU-JU-PA-\*118]] | ʾakulpa | axe(s) | [[wiki/names/anatolian/_index\|Anatolian]] | 1 |
@@ -228,8 +229,6 @@ updated: 2026-12-07T02:51:06Z
 | [[wiki/names/semitic/names/SI_KI_RA\|SI-KI-RA]] | Śikira | personal name, 'Hired' (√ś-k-r 'to hire') | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/SI_MA\|SI-MA]] | Šima | šima 'name of' (common noun in construct); also the personal name Šima, Shem, 'Name, Renown' | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/SI_MI_TA\|SI-MI-TA]] | Śīmat | personal name (f.), on √ś-y-m 'to place, fix' | [[wiki/names/semitic/_index\|Semitic]] | 1 |
-| [[wiki/names/semitic/names/SI_RU\|SI-RU]] | ṣillu | shade, protection (personal-name element) | [[wiki/names/semitic/_index\|Semitic]] | 1 |
-| [[wiki/names/semitic/names/SI_RU_MA_RI_TA2\|SI-RU-MA-RI-TA₂]] | Ṣill-marʾita | Shade of the Lady | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/SU_PU2\|SU-PU₂]] | Ṣubʾu | Ṣubʾu (personal name) | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/hurrian/names/TA2_TA_RE\|TA₂-TA-RE]] | Tatare | personal name (Hurrian); cf. Linear B ta-ta-ro, Mari ᶠTatara | [[wiki/names/hurrian/_index\|Hurrian]] | 1 |
 | [[wiki/names/hurrian/names/TA2_TI_TE\|TA₂-TI-TE]] | Tati-te | Tati-te, '(Teššup) loved' (Hurrian personal name, hypocoristic) | [[wiki/names/hurrian/_index\|Hurrian]] | 1 |

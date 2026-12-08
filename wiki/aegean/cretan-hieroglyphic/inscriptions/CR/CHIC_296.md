@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_296
-title: "CHIC_296 — Four-sided prism #296"
-desc: "Cretan Hieroglyphic inscription CHIC_296 (Prisme à 4 faces (S)), Crete (provenance unknown), date unspecified."
+title: "CHIC_296—Four-sided prism #296"
+desc: "Cretan Hieroglyphic inscription CHIC_296 (Prisme à 4 faces (S)), Crete (exact provenance unrecorded), date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "cr"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_296"
-site: "Crete (provenance unknown)"
+site: "Crete (exact provenance unrecorded)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T17:00:05Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_296 — Four-sided prism #296
+# CHIC_296—Four-sided prism #296
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/_index|..]]
 
@@ -30,9 +30,9 @@ updated: 2026-12-07T17:00:05Z
 | Object type | Prisme à 4 faces (S) |
 | Category / layer | sceaux |
 | Material | Cornaline rouge |
-| Site | Crete (provenance unknown) |
+| Site | Crete (exact provenance unrecorded) |
 | Site code | CR |
-| Museum | HM 1889.998 |
+| Museum | AM 1889.998 |
 | CMS reference | CMS VI, • |
 | Edition / page ref | CMS VI, •. |
 | Transcription confidence | HIGH |
@@ -58,6 +58,7 @@ updated: 2026-12-07T17:00:05Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | beta: 053-038-039 &gt;&lt; \| gamma: 044-049 \| delta: 057-034-056 |
 | Words | \[028\]-\[007\]-\[018\], SI\*-JA-DI, \[044\]-TA\*, DA\*-SU-DU |
+| Gloss | \[028\]-\[007\]-\[018\] \| hunter / provisions (si\*-ja-di, ṣayyād/ṣayid; reverse di-ja-si\*) \| \[044\]-ta\* (official formula) \| da\*-su-du (canonical 3-sign formula) |
 | Notes | Pairs an individual title or name face (si\*-ja-di) with canonical seal formulas 044-049 and 057-034-056 (da\*-su-du); face alpha remains unread. |
 
 ## Lexicon entries attested
@@ -66,7 +67,7 @@ updated: 2026-12-07T17:00:05Z
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_SU_DU\|DA\*-SU-DU]] | `057-034-056` | Tier 1 (SPECULATIVE) | seal formula (prefixal da- extension of su-du) |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/SI_JA_DI\|SI\*-JA-DI]] | `053-038-039` | Tier 1 (SPECULATIVE) | hunter, game, or provisions (carnelian prism CHIC_296 beta) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA_TI\|&#91;044&#93;-TA\*/TI\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
 
 ## Source
 

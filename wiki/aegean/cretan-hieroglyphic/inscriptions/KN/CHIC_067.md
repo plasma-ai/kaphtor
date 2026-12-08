@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_067
-title: "CHIC_067 — Four-sided bar #067"
+title: "CHIC_067—Four-sided bar #067"
 desc: "Cretan Hieroglyphic inscription CHIC_067 (Barre à 4 faces (Hh)), Knossos, [MM II]."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "kn"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-05T20:16:48Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_067 — Four-sided bar #067
+# CHIC_067—Four-sided bar #067
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/_index|..]]
 
@@ -49,7 +49,7 @@ updated: 2026-12-05T20:16:48Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (paired lobes on a stem), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_171|CH_\*171]] (curved three-lobed botanical spray logogram (CHIC \*171)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_155|CH_\*155]] (fig branch logogram (FIC, CHIC \*155 = CH 024 ni)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_156|CH_\*156]] (wine logogram (VIN, CHIC \*156)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_180|CH_\*180]] (hooked staff with three crossbars logogram (CHIC \*180)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_152|CH_\*152]] (profile calf / bovine head logogram (CHIC \*152 = CH 013)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (paired lobes on a stem), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)).
 
 ## Lexicon entries attested
 

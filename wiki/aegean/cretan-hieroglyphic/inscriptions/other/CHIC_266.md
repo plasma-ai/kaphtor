@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_266
-title: "CHIC_266 — Three-sided prism #266"
+title: "CHIC_266—Three-sided prism #266"
 desc: "Cretan Hieroglyphic inscription CHIC_266 (Prisme à 3 faces (S)), Kordakia, date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "other"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Kordakia"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_266 — Three-sided prism #266
+# CHIC_266—Three-sided prism #266
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/_index|..]]
 
@@ -32,7 +32,7 @@ updated: 2026-12-07T03:27:58Z
 | Material | Jaspe vert |
 | Site | Kordakia |
 | Site code | KORDAKIA |
-| Museum | HM Dessin |
+| Museum | —. (Dessins Evans) |
 | CMS reference | CMS •, • |
 | Edition / page ref | CMS •, •. |
 | Transcription confidence | HIGH |
@@ -54,7 +54,7 @@ updated: 2026-12-07T03:27:58Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA_TI\|&#91;044&#93;-TA\*/TI\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/044_ZA\|&#91;044&#93;-ZA]] | `044-005` | Tier 0 (UNASSIGNED) | palatial hard-stone seal and clay-sealing formula |
 
 ## Source

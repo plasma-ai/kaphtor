@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/other/GO_Yb_001
-title: "GO_Yb_001 — GO Yb 01"
+title: "GO_Yb_001—GO Yb 01"
 desc: "Cretan Hieroglyphic inscription GO_Yb_001 (Potter's wheel/batt fragment (Yb / Yg)), Gournia (Area 106NE, TR 99/3), MM II-III."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "other"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Gournia (Area 106NE, TR 99/3)"
 period: "MM II-III"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T17:00:05Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# GO_Yb_001 — GO Yb 01
+# GO_Yb_001—GO Yb 01
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/_index|..]]
 

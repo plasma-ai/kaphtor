@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/ZA/CHIC_138
-title: "CHIC_138 — Sealing #138½"
+title: "CHIC_138—Sealing #138½"
 desc: "Cretan Hieroglyphic inscription CHIC_138 (Scellés (I)), Zakros, MR I B."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "za"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Zakros"
 period: "MR I B"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_138 — Sealing #138½
+# CHIC_138—Sealing #138½
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/ZA/_index|..]]
 
@@ -35,7 +35,7 @@ updated: 2026-12-07T03:27:58Z
 | Date | MR I B |
 | Museum | HM 35 |
 | CMS reference | CMS II, 7, 215 |
-| Edition / page ref | CMS II, 7, 215. |
+| Edition / page ref | SM I, P. 45. |
 | Transcription confidence | MEDIUM |
 | Review status | SOURCE_BACKED |
 

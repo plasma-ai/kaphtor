@@ -43,7 +43,7 @@ updated: 2026-12-07T03:27:58Z
 | Language | Citation |
 |---|---|
 | Linear A | I-JA-TE on Phaistos clay vessel PH Zb 4 (SI-MA · I-JA-TE, 'island' genitive with -i written by E-series sign) |
-| Ugaritic | ḥyt 'life' / hyt (3-cons match) |
+| Ugaritic | ḥyt 'life' (DULAT 377) / hyt (3-cons match) |
 
 ## Symmetric multi-family rivals
 
@@ -59,7 +59,7 @@ updated: 2026-12-07T03:27:58Z
 
 | Inscription | Site | Object | Material | Face | Sequence |
 |---|---|---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_072\|CHIC_072]] | Malia |  |  | alpha | `011-038-029 &gt;&lt;` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_072\|CHIC_072]] | Malia (Quartier Mu) |  |  | alpha | `011-038-029 &gt;&lt;` |
 
 ## Notes
 

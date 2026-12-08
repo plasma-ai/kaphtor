@@ -11,7 +11,7 @@ period: ""
 translation: "complete"
 words: ["A-SA-DA-KA", "GRA+E"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # MAWc<5>
@@ -53,20 +53,21 @@ Unicode (Linear A block):
 
 **CANDIDATE**, complete.
 
-> ʾAṣdaqa: grain (GRA+E) 4.
+> ʾAṣdaqa: a quarter of the grain measure (GRA+E) 4.
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
 | [[wiki/linear-a/words/A/A_SA_DA_KA\|A-SA-DA-KA]] | ʾaṣdaqa | Most Righteous (PN) | CANDIDATE | CANDIDATE (lexicon) |
-| [[wiki/linear-a/words/G/GRA\|GRA]] |  | dagān 'grain, cereal' | PROBABLE | PROBABLE (lexicon) |
+| [[wiki/linear-a/words/G/GRA_plus_E\|GRA+E]] |  | a quarter of the grain measure (GRA with E), 4 | CANDIDATE | CANDIDATE (lexicon) |
 
 ### Notes
 
-Face b: four unit strokes, whole. Face a: GORILA draws a dotted unit stroke after KA (II 88).
+Face b: GRA with the hook-shaped fraction E and four unit strokes, whole. Face a: GORILA draws a dotted unit stroke after KA (II 88). E is ¼ (Corazza et al. 2021, 3).
 
 ### Source
 
-- di Mino: A-SA-DA-KA, GRA
+- di Mino: A-SA-DA-KA, GRA+E
+- Corazza et al. 2021: GRA+E
 - GORILA: MAWc&lt;5&gt;
 
 ## Lexicon words citing this document

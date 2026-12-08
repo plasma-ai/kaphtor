@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_147
-title: "CHIC_147 — Nodule #147"
+title: "CHIC_147—Nodule #147"
 desc: "Cretan Hieroglyphic inscription CHIC_147 (Nodule (I)), Knossos, [MM II]."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "kn"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_147 — Nodule #147
+# CHIC_147—Nodule #147
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/_index|..]]
 
@@ -33,9 +33,9 @@ updated: 2026-12-07T03:27:58Z
 | Site | Knossos |
 | Site code | KN |
 | Date | \[MM II\] |
-| Museum | HM 1083-1085, 1088 |
+| Museum | AM 1938.940 |
 | CMS reference | CMS II, 8, 88 |
-| Edition / page ref | CMS II, 8, 88. |
+| Edition / page ref | 205 |
 | Transcription confidence | MEDIUM |
 | Review status | SOURCE_BACKED |
 

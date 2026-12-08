@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-a/words/G/GRA_plus_H
 title: "GRA+H"
-desc: "(logogram): grain measured on the H (¹⁄₁₆?) ration scale. Lexicon, SPECULATIVE (tier 1)."
+desc: "(logogram): the H fraction of the grain measure (GRA with H). Lexicon, SPECULATIVE (tier 1)."
 tags: ["linear-a", "word", "tier-1", "commodity", "foodstuff", "grain", "hapax", "ligature", "logogram", "metrology"]
 kind: "word"
 form: "GRA+H"
@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "(logogram)"
 created: 2026-11-12T00:26:03Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # GRA+H
@@ -32,18 +32,26 @@ updated: 2026-12-07T02:51:06Z
 | Field | Value |
 |---|---|
 | Reading | (logogram) |
-| Meaning | grain measured on the H (¹⁄₁₆?) ration scale |
+| Meaning | the H fraction of the grain measure (GRA with H) |
 | Language layer | logogram |
 | Tags | commodity, foodstuff, grain, hapax, ligature, logogram, metrology |
 | Semantic field | commodity |
 
 ### Note
 
-GRA with the fraction sign H (A 706, tentatively ¹⁄₁₆, Corazza et al. 2021; A 583) on HT 108 .2 (KI-RE-TA-NA VIR+\[?\] 1 / GRA+H 70, Haghia Triada Scribe 2), belonging to the grain fraction-scale series (compare CAD S 422–423; CAD I/J 166). One tablet.
+On HT 108 .1, after KI-RE-TA-NA VIR+\[?\] 1, comes GRA with the fraction H attached, A 583, and 70, above a ruled line (GORILA I 175). The tablet is by HT Scribe 2.
+
+Corazza et al. list a single attestation of GRA+H (2021, 2) and fix no value for H. Their computation leaves it open, and they call H = 1/16 tentative: the next step of a binary series after J = ½, E = ¼ and F = ⅛, since the sign "seems modelled or modified from the same crooked shape" (8).
+
+Rival: H = 1/36 or 1/32, the assignments with the best value of optimality (Corazza et al. 2021, 8).
+
+Weak point: H has no fixed value.
+
+One tablet.
 
 ### Source
 
-di Mino; GORILA I; Corazza et al. 2021; CAD S; CAD I/J
+di Mino; GORILA I; Corazza et al. 2021
 
 ## Attestations
 
@@ -55,6 +63,6 @@ di Mino; GORILA I; Corazza et al. 2021; CAD S; CAD I/J
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT108\|HT108]] | GRA+H | grain, 1/16-unit measure (H fraction rider) | CONFIRMED |
+| [[wiki/linear-a/inscriptions/HT/HT/HT108\|HT108]] |  | the H fraction of the grain measure (GRA with H), 70 | SPECULATIVE |
 
 <!-- END kaphtor:record -->

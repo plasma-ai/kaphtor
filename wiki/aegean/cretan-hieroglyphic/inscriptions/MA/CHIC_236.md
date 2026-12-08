@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_236
-title: "CHIC_236 — Three-sided prism #236"
-desc: "Cretan Hieroglyphic inscription CHIC_236 (Prisme a 3 faces (S)), Malia, date unspecified."
+title: "CHIC_236—Three-sided prism #236"
+desc: "Cretan Hieroglyphic inscription CHIC_236 (Prisme à 3 faces (S)), Malia (Town), date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "ma"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_236"
-site: "Malia"
+site: "Malia (Town)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-05T20:16:48Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_236 — Three-sided prism #236
+# CHIC_236—Three-sided prism #236
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/_index|..]]
 
@@ -27,11 +27,11 @@ updated: 2026-12-05T20:16:48Z
 | ID | CHIC_236 |
 | CHIC number(s) | #236 |
 | Common name | Three-sided prism #236 |
-| Object type | Prisme a 3 faces (S) |
+| Object type | Prisme à 3 faces (S) |
 | Category / layer | sceaux |
-| Material | Steatite noiratre |
-| Site | Malia |
-| Site code | MA |
+| Material | Stéatite noirâtre |
+| Site | Malia (Town) |
+| Site code | MA/V |
 | Museum | HM 1304 |
 | CMS reference | CMS II, 2, 78 |
 | Edition / page ref | CMS II, 2, 78. |

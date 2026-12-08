@@ -41,7 +41,7 @@ updated: 2026-12-07T03:27:58Z
 
 | Language | Citation |
 |---|---|
-| Ugaritic | ksd (I) 'a guild/profession (fuller/miller?)' and ksd (II) PN (DULAT pp. 456–457) |
+| Ugaritic | ksd (I) 'a guild/profession (fuller/miller?)' and ksd (II) PN (DULAT 456–457) |
 
 ## Symmetric multi-family rivals
 

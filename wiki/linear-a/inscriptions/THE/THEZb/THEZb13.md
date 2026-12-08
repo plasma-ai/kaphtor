@@ -11,7 +11,7 @@ period: "LCI"
 translation: "complete"
 words: ["VIN+TE"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # THEZb13
@@ -56,7 +56,7 @@ Unicode (Linear A block):
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
 | [[wiki/linear-a/words/Q/QI\|QI]] |  | unidentified |  |  |
-| [[wiki/linear-a/words/V/VIN_plus_TE\|VIN+TE]] | wayn terûmā | contribution/offering wine (VIN ligatured with TE) | CANDIDATE | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/V/VIN_plus_TE\|VIN+TE]] | terûmā | contribution wine (VIN with TE) | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/K/KA_A_SI_q_q_TE\|KA-A-SI-&#91;?&#93;-&#91;?&#93;-TE]] |  | broken word |  | unread |
 
 ### Notes
@@ -66,7 +66,7 @@ Pithos from Akrotiri (trench 64A, south of Xeste 2; LC I). A doubtful AB 21 (QI)
 ### Source
 
 - di Mino: VIN+TE
-- Karnava & Nikolakopoulou 2005: THEZb13
+- Karnava and Nikolakopoulou 2005: THEZb13
 
 ## Lexicon words citing this document
 

@@ -32,7 +32,8 @@ data/ane/evidence-bank/
 notes/mavridaki-2025-comparison.md
 
 # Melitz (the Minoan word expected for a meaning) with its rule table, morphology sidecar, tests and usage note:
-# in development, kept local for now.
+# in development, kept local for now. .wiki/settings.json excludes the same data and docs paths, so a wiki update
+# run outside git indexes none of them; remove both when Melitz ships.
 data/linear-a/lexicon_morph.*
 data/linear-a/melitz_sample.json
 data/linear-a/minoan_rules.*

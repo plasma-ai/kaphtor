@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_005
-title: "CHIC_005 — Nodule #005"
+title: "CHIC_005—Nodule #005"
 desc: "Cretan Hieroglyphic inscription CHIC_005 (Nodule (Ha)), Knossos, [MM II]."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "kn"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-05T20:16:48Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_005 — Nodule #005
+# CHIC_005—Nodule #005
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/_index|..]]
 
@@ -33,7 +33,7 @@ updated: 2026-12-05T20:16:48Z
 | Site | Knossos |
 | Site code | KN |
 | Date | \[MM II\] |
-| Museum | AM 171 |
+| Museum | AM 1910.207 |
 | Edition / page ref | SM I, P. 75. |
 | Transcription confidence | HIGH |
 | Review status | SOURCE_BACKED |

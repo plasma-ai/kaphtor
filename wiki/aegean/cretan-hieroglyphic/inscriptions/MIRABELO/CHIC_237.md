@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/MIRABELO/CHIC_237
-title: "CHIC_237 — Three-sided prism #237"
-desc: "Cretan Hieroglyphic inscription CHIC_237 (Prisme a 3 faces (S)), Mirabello (region), date unspecified."
+title: "CHIC_237—Three-sided prism #237"
+desc: "Cretan Hieroglyphic inscription CHIC_237 (Prisme à 3 faces (S)), Mirabello, date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "mirabelo"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_237"
-site: "Mirabello (region)"
+site: "Mirabello"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_237 — Three-sided prism #237
+# CHIC_237—Three-sided prism #237
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MIRABELO/_index|..]]
 
@@ -27,13 +27,13 @@ updated: 2026-12-07T03:27:58Z
 | ID | CHIC_237 |
 | CHIC number(s) | #237 |
 | Common name | Three-sided prism #237 |
-| Object type | Prisme a 3 faces (S) |
+| Object type | Prisme à 3 faces (S) |
 | Category / layer | sceaux |
-| Material | Steatite vert olive |
-| Site | Mirabello (region) |
+| Material | Stéatite vert olive |
+| Site | Mirabello |
 | Site code | MIRABELO |
-| Museum | A. Nik. M. 955 |
-| CMS reference | CMS II, 2, 78 |
+| Museum | HM 955 |
+| CMS reference | CMS II, 2, 269 |
 | Edition / page ref | CMS II, 2, 269. |
 | Transcription confidence | HIGH |
 | Review status | SOURCE_BACKED |
@@ -52,7 +52,7 @@ updated: 2026-12-07T03:27:58Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA_TI\|&#91;044&#93;-TA\*/TI\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
 
 ## Source
 

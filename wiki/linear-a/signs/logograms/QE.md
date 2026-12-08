@@ -10,7 +10,7 @@ sign_number: "AB78"
 status: "proposed"
 value: "measure unit (qê, Akkadian genitive of qû ≈ 1.2 liters)"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # QE
@@ -46,7 +46,6 @@ Dual-function sign: syllabogram /qe/ (AB78) + metrological logogram QÊ when sta
 
 | Word | Reading | Confidence |
 |---|---|---|
-| [[wiki/linear-a/words/star/star307_plus_star307_GRA_plus_QE\|\*307+\*307-GRA+QE]] | dubur-dubur qemāḥu | SPECULATIVE |
 | [[wiki/linear-a/words/D/DA_QE_RA\|DA-QE-RA]] | ḏā-Qīra | CANDIDATE |
 | [[wiki/linear-a/words/G/GRA_plus_QE\|GRA+QE]] | qemāḥu | CANDIDATE |
 | [[wiki/linear-a/words/J/JU_plus_star317_plus_QE\|JU+\*317+QE]] |  | CONFIRMED |

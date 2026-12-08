@@ -1,7 +1,7 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_331
-title: "CHIC_331 — Chamaizi vase #331"
-desc: "Cretan Hieroglyphic inscription CHIC_331 (Vase de Chamaizi (Yb)), Prodromos Botsanou, date unspecified."
+title: "CHIC_331—Chamaizi vase #331"
+desc: "Cretan Hieroglyphic inscription CHIC_331 (« Vase de Chamaizi » (Yb)), Prodromos Botsanou, date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "other"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_331"
@@ -9,10 +9,10 @@ site: "Prodromos Botsanou"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-05T20:16:48Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_331 — Chamaizi vase #331
+# CHIC_331—Chamaizi vase #331
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/_index|..]]
 
@@ -27,11 +27,12 @@ updated: 2026-12-05T20:16:48Z
 | ID | CHIC_331 |
 | CHIC number(s) | #331 |
 | Common name | Chamaizi vase #331 |
-| Object type | Vase de Chamaizi (Yb) |
+| Object type | « Vase de Chamaizi » (Yb) |
 | Category / layer | autres |
+| Material | Argile |
 | Site | Prodromos Botsanou |
 | Site code | PRODR. |
-| Museum | • Dessin |
+| Museum | — |
 | Edition / page ref | 324 |
 | Transcription confidence | MEDIUM |
 | Review status | SOURCE_BACKED |

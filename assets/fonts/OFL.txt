@@ -2,6 +2,7 @@ Copyright 2022 The Noto Project Authors (https://github.com/notofonts/linear-a)
 Copyright 2022 The Noto Project Authors (https://github.com/notofonts/linear-b)
 Copyright 2022 The Noto Project Authors (https://github.com/notofonts/cypro-minoan)
 Copyright 2022 The Noto Project Authors (https://github.com/notofonts/anatolian-hieroglyphs)
+Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:

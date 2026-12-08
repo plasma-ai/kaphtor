@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_061
-title: "CHIC_061 — Four-sided bar #061"
+title: "CHIC_061—Four-sided bar #061"
 desc: "Cretan Hieroglyphic inscription CHIC_061 (Barre à 4 faces (Hh)), Knossos, [MM II]."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "kn"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T17:00:05Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_061 — Four-sided bar #061
+# CHIC_061—Four-sided bar #061
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/_index|..]]
 
@@ -58,8 +58,9 @@ updated: 2026-12-07T17:00:05Z
 |---|---|
 | Tier | Tier 2 (CANDIDATE) |
 | Focus sequence | a: 042-056-031 1 |
-| Words | A-DU-RE 1, SU-DU 1, WA\*-I\*-TE\* 1, NA\*-SA-I\* 1, RU\*-TA\* 1, SU-DU-SA-TA\* 1, DU-NA\*-NA\* 12 |
-| Notes | Only face a's 042-056-031 1 is 100% 14-sign core. Every entry on faces a to d counts 1; each face keeps two entries and is broken at the left. |
+| Words | A-DU-RE 1, \]•-SU-DU 1, WA\*-I\*-TE\* 1, NA\*-SA-I\* 1, RU\*-TA\* 1, SU-DU-SA-TA\* 1, DU-NA\*-NA\* 12 |
+| Gloss | a-du-re 1 ('1 granary / threshing-floor', syllabic Ug. a-du-rù) \| \]•-su-du 1 \| su-du-sa-ta\* 1 ('the sixth', feminine ordinal, OB ši-du-uš-tum) \| \[other 1-unit entries\] ‖ du-na\*-na\* 12 ('12 vats') |
+| Notes | Only face a's 042-056-031 1 is 100% 14-sign core. Every entry on faces a to d counts 1 (face b \]•-034-056 1 is broken at left), totaled as 12 vats (du-na\*-na\*) on face e. Rival: Ugaritic ảdr (II) 'noble, notable' (DULAT 21) or Luwian \*atr(i)- (#226) for a-du-re. |
 
 ## Lexicon entries attested
 
@@ -69,6 +70,7 @@ updated: 2026-12-07T17:00:05Z
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/DU_NA_NA\|DU-NA\*-NA\*]] | `056-070-070` | Tier 1 (SPECULATIVE) | vats (plural of du-na\*, with the bar's count of 12) |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/NA_SA_I\|NA\*-SA-I\*]] | `070-019-009` | Tier 1 (SPECULATIVE) | suffixed form of na\*-sa ('offering, tribute; palace retainers', counted 1 on Knossos bar CHIC_061) |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/SU_DU_SA_TA\|SU-DU-SA-TA\*]] | `034-056-019-049` | Tier 1 (SPECULATIVE) | sixth (feminine ordinal), an entry counted 1 on the Knossos bar CHIC_061 |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/WA_I_TE\|WA\*-I\*-TE\*]] | `037-011-029` | Tier 1 (SPECULATIVE) | single unit, individual item, or standalone batch |
 
 ## Apparatus
 

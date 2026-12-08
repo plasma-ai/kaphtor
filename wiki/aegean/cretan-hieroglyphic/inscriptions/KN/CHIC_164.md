@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_164
-title: "CHIC_164 — Nodule & pastille #164"
+title: "CHIC_164—Nodule & pastille #164"
 desc: "Cretan Hieroglyphic inscription CHIC_164 (Nodule & Pastille (I)), Knossos, [MM II] + [MM III]."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "kn"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Knossos"
 period: "[MM II] + [MM III]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_164 — Nodule & pastille #164
+# CHIC_164—Nodule & pastille #164
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/_index|..]]
 
@@ -33,9 +33,9 @@ updated: 2026-12-07T03:27:58Z
 | Site | Knossos |
 | Site code | KN |
 | Date | \[MM II\] + \[MM III\] |
-| Museum | HM 198 |
+| Museum | HM 185, 195 |
 | CMS reference | CMS II, 8, 79 |
-| Edition / page ref | CMS II, 8, 79. |
+| Edition / page ref | SM I, P. 66 a & 67 a. |
 | Transcription confidence | MEDIUM |
 | Review status | SOURCE_BACKED |
 

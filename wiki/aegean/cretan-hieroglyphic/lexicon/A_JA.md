@@ -58,11 +58,11 @@ updated: 2026-12-07T03:27:58Z
 
 | Inscription | Site | Object | Material | Face | Sequence |
 |---|---|---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_154\|CHIC_154]] | Malia |  |  | alpha | `042-038 &gt;&lt;` |
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_224\|CHIC_224]] | Crete (provenance unknown) |  |  | alpha | `\]042-038 &gt;&lt;` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_154\|CHIC_154]] | Malia (Palace) |  |  | alpha | `042-038 &gt;&lt;` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_224\|CHIC_224]] | Crete (provenance uncertain) |  |  | alpha | `\]042-038 &gt;&lt;` |
 | [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_276\|CHIC_276]] | Pinakiano |  |  | alpha | `042-038 &gt;&lt;` |
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/SITIA/CHIC_310\|CHIC_310]] | Siteia |  |  | delta | `042-038 &gt;&lt;` |
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/Vrysinas_prism\|Vrysinas_prism]] | Vrysinas |  |  | d | `042-038` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/SITIA/CHIC_310\|CHIC_310]] | Sitia |  |  | delta | `042-038 &gt;&lt;` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/Vrysinas_prism\|Vrysinas_prism]] | Mt. Vrysinas |  |  | d | `042-038` |
 
 ## Notes
 

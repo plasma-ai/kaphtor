@@ -33,7 +33,7 @@ updated: 2026-12-07T02:51:06Z
 | Proposed reading | naḥaqq- / \*na-ka-ka |
 | Meaning | it was allotted, we allot (heading a count of grain) |
 | Root | ḥ-q-q |
-| Proto-Semitic | \*ḥaqaq- 'engrave', 'correct' |
+| Proto-Semitic | \*ḥaqaq- (ID K0739) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.2) |
 | Semantic field | administrative |
 | Language layer / family | Semitic / Semitic |
@@ -51,6 +51,10 @@ updated: 2026-12-07T02:51:06Z
 | Family | Assessment |
 |---|---|
 | Luwian/Hurrian/Egyptian | No exact matches |
+
+## Linear A parallels
+
+A-SA-DA-KA.
 
 ## Attestations
 

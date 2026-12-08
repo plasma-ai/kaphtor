@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_015
-title: "CHIC_015 — Nodule #015"
+title: "CHIC_015—Nodule #015"
 desc: "Cretan Hieroglyphic inscription CHIC_015 (Nodule (Ha)), Knossos, [MM II]."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "kn"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_015 — Nodule #015
+# CHIC_015—Nodule #015
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/_index|..]]
 

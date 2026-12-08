@@ -1,7 +1,7 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_042
-title: "CHIC_042 — Archive document #042"
-desc: "Cretan Hieroglyphic inscription CHIC_042 ((He)), Knossos, [MM II]."
+title: "CHIC_042—Archive document #042"
+desc: "Cretan Hieroglyphic inscription CHIC_042 (Médaillon (He)), Knossos, [MM II]."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "kn"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_042"
@@ -9,10 +9,10 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_042 — Archive document #042
+# CHIC_042—Archive document #042
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/_index|..]]
 
@@ -27,14 +27,14 @@ updated: 2026-12-07T03:27:58Z
 | ID | CHIC_042 |
 | CHIC number(s) | #042 |
 | Common name | Archive document #042 |
-| Object type | (He) |
+| Object type | Médaillon (He) |
 | Category / layer | archives |
 | Material | clay |
 | Site | Knossos |
 | Site code | KN |
 | Date | \[MM II\] |
 | Museum | AM 1910.208 |
-| Edition / page ref | 101 |
+| Edition / page ref | SM I, P. 83. |
 | Transcription confidence | MEDIUM |
 | Review status | SOURCE_BACKED |
 
@@ -54,16 +54,18 @@ updated: 2026-12-07T03:27:58Z
 | Field | Value |
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
-| Focus sequence | alpha: X 043-070 100 \| beta: X 044-049 634 \| 243 |
-| Words | WA\*-I\*-TE\*, DA\*-NA\* 100, \[044\]-TA\* 634, 243 |
-| Notes | Also demonstrates via beta (044-049 634 \| 243) that 044-049 is not a fixed-10% fraction sign across all Knossos documents, confirming a general portion/allotment category. Primary plate verified (CHIC p. |
+| Focus sequence | alpha: X 037-011-029 X 043-070 100 \| beta: X 044-049 634 \| 243 |
+| Words | WA\*-I\*-TE\*, \[043\]-NA\* 100, \[044\]-TA\* 634, 243 |
+| Gloss | single batch (wa\*-i\*-te\*, waḥīdu) · \[043\]-na\* 100 ‖ portion/share (\[044\]-ta\*) 634 \| 243 |
+| Notes | Pairs intact Knossos header wa\*-i\*-te\* (also counted 1 on CHIC_061 b) with \[043\]-na\* 100 (where CH 043 is retired as an indeterminate duplicate of CH 057 = da) and beta 044-049 634 \| 243, confirming 044-049 is a general portion/allotment category rather than a fixed-10% fraction sign. Primary plate verified (CHIC 1996, 95): all syllabograms undotted; numeral 100 lightly incised. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_NA\|DA\*-NA\*]] | `043-070` | Tier 1 (SPECULATIVE) | vat, storage jar |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA_TI\|&#91;044&#93;-TA\*/TI\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/WA_I_TE\|WA\*-I\*-TE\*]] | `037-011-029` | Tier 1 (SPECULATIVE) | single unit, individual item, or standalone batch |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/043_NA\|&#91;043&#93;-NA\*]] | `043-070` | Tier 0 (UNASSIGNED) | unassigned Knossos archival entry (counted 100 on medallion CHIC_042) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
 
 ## Apparatus
 

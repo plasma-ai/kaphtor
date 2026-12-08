@@ -104,7 +104,7 @@ def _run() -> None:
             return
         status_map = {
             "missing": {"MISSING_NO_ACTIVE_CH_SIGN"},
-            "unverified": {"UNVERIFIED_HYPOTHESIS_ONLY", "COARSE_MERGED_WITH_DU"},
+            "unverified": {"UNVERIFIED_HYPOTHESIS_ONLY", "COARSE_MERGED_WITH_DU", "COARSE_ONLY_TU_DU"},
             "covered": {"COVERED_EXPANDED14"},
         }
         if q in status_map:

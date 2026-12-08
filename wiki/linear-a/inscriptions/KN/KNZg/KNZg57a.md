@@ -9,9 +9,9 @@ site: "Knossos"
 support: "ivory object"
 period: ""
 translation: "incomplete"
-words: ["*304", "*401", "*401+*304", "*401+RO", "*401+RU", "*410-VS", "*418+L2", "NI"]
+words: ["*304", "*401", "*401+*304", "*401+RA", "*401+RU", "*410-VS", "*418+L2", "NI"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # KNZg57a
@@ -39,7 +39,7 @@ updated: 2026-12-07T02:51:06Z
 
 Transliteration, line by line:
 
-1. \*401+RO \*401+RO \*401+\*304 \*401+RU \*418+L2 𐝫 𐝫 𐝫 𐝫 NI 𐝫 𐝫 𐝫 𐝫 \*410-VS 𐝫 𐝫
+1. \*401+RA \*401+RA \*401+\*304 \*401+RU \*418+L2 𐝫 𐝫 𐝫 𐝫 NI 𐝫 𐝫 𐝫 𐝫 \*410-VS 𐝫 𐝫
 
 Unicode (Linear A block):
 
@@ -51,12 +51,12 @@ Unicode (Linear A block):
 
 **CANDIDATE**, incomplete (status: incomplete).
 
-> \[Vessel list:\] \*401+RO (2), \*401+\*304, perfumed-oil vessel (\*401+RU), vessel-\*418 1/20 \[…\] figs \[…\] tripod cauldron (\*410-VS) \[…\]
+> \[Vessel list:\] spiced ointment (\*401+RA) twice, aromatic ointment compounded with fat (\*401+\*304), perfumed-oil vessel (\*401+RU), vessel-\*418 1/20 \[…\] figs \[…\] tripod cauldron (\*410-VS) \[…\]
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
-| [[wiki/linear-a/words/star/star401_plus_RO\|\*401+RO]] | \*401+RO | vessel-ligature (unvalued complement RO) | CANDIDATE | SPECULATIVE (lexicon) |
-| [[wiki/linear-a/words/star/star401_plus_star304\|\*401+\*304]] | \*401+\*304 | vessel-ligature (\*304 complement) | CANDIDATE | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/star/star401_plus_RA\|\*401+RA]] | raqḥ | spiced ointment (\*401 with RA) | SPECULATIVE | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/star/star401_plus_star304\|\*401+\*304]] | ruqqû pidri | aromatic ointment compounded with fat (\*401 with \*304) | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/star/star401_plus_RU\|\*401+RU]] | ruqqû | perfumed-oil vessel (lexicon \*401+RU; first Knossos attestation—all six prior at Khania) | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/star/star418_plus_L2\|\*418+L2]] | \*418+L2 | vessel ideogram + 1/20 fraction | CANDIDATE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/N/NI\|NI]] | NI | figs (CONFIRMED ideogram) | CONFIRMED | CONFIRMED (lexicon) |
@@ -64,11 +64,11 @@ Unicode (Linear A block):
 
 ### Notes
 
-2025 Knossos ivory scepter ring; heavy lacunae (𐝫 runs)—list order per surviving signs. Extends \*401+RU beyond Khania onto a ritual object. The corpus glyph stream shows A652/A653 where the transliteration reads \*401+RU.
+2025 Knossos ivory scepter ring; heavy lacunae (𐝫 runs)—list order per surviving signs. Extends \*401+RU beyond Khania onto a ritual object. Hogan's glyph stream for face A reads A652 twice, A653, A651 and A664 (Hogan 2019): \*401+RA twice, \*401+\*304 and \*401+RU by GORILA's list of the \*401 ligatures (V 311), then the rhyton. The editors name vas+PA and vas+RU among the vase ligatures (Kanta et al. 2024, 38).
 
 ## Lexicon words citing this document
 
-[[wiki/linear-a/words/star/star304|\*304]], [[wiki/linear-a/words/star/star401|\*401]], [[wiki/linear-a/words/star/star401_plus_star304|\*401+\*304]], [[wiki/linear-a/words/star/star401_plus_RO|\*401+RO]], [[wiki/linear-a/words/star/star401_plus_RU|\*401+RU]], [[wiki/linear-a/words/star/star410_VS|\*410-VS]], [[wiki/linear-a/words/star/star418_plus_L2|\*418+L2]], [[wiki/linear-a/words/N/NI|NI]].
+[[wiki/linear-a/words/star/star304|\*304]], [[wiki/linear-a/words/star/star401|\*401]], [[wiki/linear-a/words/star/star401_plus_star304|\*401+\*304]], [[wiki/linear-a/words/star/star401_plus_RA|\*401+RA]], [[wiki/linear-a/words/star/star401_plus_RU|\*401+RU]], [[wiki/linear-a/words/star/star410_VS|\*410-VS]], [[wiki/linear-a/words/star/star418_plus_L2|\*418+L2]], [[wiki/linear-a/words/N/NI|NI]].
 
 ## Corpus note
 

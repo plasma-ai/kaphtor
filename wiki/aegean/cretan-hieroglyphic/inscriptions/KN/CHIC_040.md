@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_040
-title: "CHIC_040 — Medallion #040"
+title: "CHIC_040—Medallion #040"
 desc: "Cretan Hieroglyphic inscription CHIC_040 (Médaillon (He)), Knossos, [MM II]."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "kn"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_040 — Medallion #040
+# CHIC_040—Medallion #040
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/_index|..]]
 
@@ -57,15 +57,16 @@ updated: 2026-12-07T03:27:58Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | a: X 019-070-061 X 072-039 |
 | Words | SA-NA\*-T\*, PA\*-DI, \[044\]-TA\* 2, \*28b-RE 4 |
-| Notes | One of the five feminine -t (CH 061) readings anchoring CH 061; face a stands cleanly where a date/year-name or livestock age-class heading belongs. Primary plate verified (CHIC p. |
+| Gloss | year / yearlings (sa-na\*-t\*, šanat) · Padī (pa\*-di, a personal name): 'year of Padī', or yearlings under their holder's name ‖ portion/share (\[044\]-ta\*) 2 · \*28b-re 4 |
+| Notes | One of the five feminine -t (CH 061) readings anchoring CH 061; face a stands where a date/year-name or livestock age-class heading belongs. Primary plate verified (CHIC 1996, 93): face a and b1 (2) are undotted; only numeral 4̣ on b2 is dotted. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/PA_DI\|PA\*-DI\*]] | `072-039` | Tier 1 (SPECULATIVE) | Padī (personal name), after sa-na\*-\[061\] in the heading of the Knossos medallion CHIC_040 |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/SA_NA_061\|SA-NA\*-&#91;061&#93;]] | `019-070-061` | Tier 1 (SPECULATIVE) | year (heading of Knossos medallion CHIC_040, above two counted entries) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA_TI\|&#91;044&#93;-TA\*/TI\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/PA_DI\|PA\*-DI]] | `072-039` | Tier 1 (SPECULATIVE) | Padī (personal name), after sa-na\*-\[061\] in the heading of the Knossos medallion CHIC_040 |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/SA_NA_T\|SA-NA\*-T\*]] | `019-070-061` | Tier 1 (SPECULATIVE) | year (heading of Knossos medallion CHIC_040, above two counted entries) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
 
 ## Apparatus
 

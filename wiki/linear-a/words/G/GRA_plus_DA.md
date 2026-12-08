@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-a/words/G/GRA_plus_DA
 title: "GRA+DA"
-desc: "dagān damʿi: grain of the DA-ME share (GRA ligatured with DA). Lexicon, SPECULATIVE (tier 1)."
+desc: "damʿu: grain of the sanctuary's share (GRA with DA). Lexicon, SPECULATIVE (tier 1)."
 tags: ["linear-a", "word", "tier-1", "commodity", "foodstuff", "grain", "hapax", "ligature", "logogram"]
 kind: "word"
 form: "GRA+DA"
@@ -10,9 +10,9 @@ attestations: ["HT133"]
 tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.3
-reading: "dagān damʿi"
+reading: "damʿu"
 created: 2026-11-12T00:26:03Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # GRA+DA
@@ -31,28 +31,38 @@ updated: 2026-12-07T02:51:06Z
 
 | Field | Value |
 |---|---|
-| Reading | dagān damʿi |
-| Meaning | grain of the DA-ME share (GRA ligatured with DA) |
-| Root | d-g-n + d-m-ʿ |
-| Proto-Semitic | \*dVng(ʷ)- ~ \*dagan- (#2315) + \*dimʕ-at-/\*damʕ- (#1882) |
+| Reading | damʿu |
+| Meaning | grain of the sanctuary's share (GRA with DA) |
+| Root | d-m-ʿ |
+| Proto-Semitic | \*dimʕ-at-/\*damʕ- (#1882) |
 | Language layer | Semitic |
 | Tags | commodity, foodstuff, grain, hapax, ligature, logogram |
 | Semantic field | commodity |
 
 ### Note
 
-GRA with the adjunct DA (A 573) on HT 133: A-DU · TE GRA+DA 55 (Salgarella 2020, 117). Under the same heading A-DU, HT 86a and HT 95b write DA-ME before grain (DA-ME GRA+B 20), and HT 120 has DA-ME GRA+K+L 74, pointing to DA as an abbreviation of DA-ME (damʿu 'share', HALOT 227; compare Linear B TELA+PA/TE, Melena 2014, 143). Rival: a phonetic complement for dagān 'grain', or a grain subtype DA. One tablet.
+On HT 133 one entry stands under a heading, A-DU · TE GRA+DA on .1 and 55 on .2 (GORILA I 229). DA is fused into the grain sign as one sign, A 573.
+
+DA abbreviates DA-ME damʿu, the sanctuary's share, which stands under the same heading elsewhere: A-DU · DA-ME GRA+B 20 on HT 86a, and DA-ME 10 under A-DU on HT 95b; on HT 120 DA-ME draws GRA+K+L2 74. GRA+DA is grain paid as that share, after TE terûmā 'contribution'. Hebrew demaʿ is 'juice (from your cellar)', owed beside melēʾâ in Exod 22:28, and in Mishnaic Hebrew the word also names the tərûmāh, the priest's share of the fruit (HALOT 227).
+
+Salgarella lists A 573 among the fused ligatures of GRA, a hapax on HT 133.1; in every composite GRA stands first and larger (2020, 117).
+
+Rival: DA as a phonetic complement for dāgān 'grain', the grain sign's own word (Hebrew dāgān, HALOT 214; Ugaritic dgn, DULAT 265).
+
+Weak point: the share sense of demaʿ is attested from the Mishnah on, and the reading rests on DA-ME's.
+
+One tablet.
 
 ### Cognates
 
 | Language | Comparison |
 |---|---|
-| Hebrew | dāgān 'grain'; demaʿ 'choice produce, priestly share/tərûmāh' (HALOT 227) |
-| Ugaritic | dgn 'grain'; /d-m-ʕ/ (DULAT 270–271) |
+| Hebrew | demaʿ 'juice (from your cellar)', Exod 22:28, along with melēʾâ; in Mishnaic Hebrew also the tᵉrûmâ, the priest's share of the fruit (HALOT 227) |
+| Arabic | damʿ 'tears, juice' (HALOT 227) |
 
 ### Source
 
-di Mino; GORILA I; Salgarella 2020; Melena 2014; HALOT; DULAT
+di Mino; GORILA I; Salgarella 2020; HALOT; DULAT
 
 ## Attestations
 
@@ -64,6 +74,6 @@ di Mino; GORILA I; Salgarella 2020; Melena 2014; HALOT; DULAT
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT133\|HT133]] | GRA+DA | grain of the DA-ME share |  |
+| [[wiki/linear-a/inscriptions/HT/HT/HT133\|HT133]] | damʿu | grain of the sanctuary's share (GRA with DA) | SPECULATIVE |
 
 <!-- END kaphtor:record -->

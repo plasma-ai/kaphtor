@@ -41,7 +41,7 @@ updated: 2026-12-07T03:27:58Z
 
 | Language | Citation |
 |---|---|
-| Ugaritic | dr 'circle, association, guild' (DULAT p. 277) or tr |
+| Ugaritic | dr 'circle, association, guild' (DULAT 277) or tr |
 
 ## Symmetric multi-family rivals
 
@@ -60,7 +60,7 @@ DA-RI-DA (HT10a/HT122a stem).
 | Inscription | Site | Object | Material | Face | Sequence |
 |---|---|---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_049\|CHIC_049]] | Knossos |  |  | beta | `X 057-023 20 \| X 044-049 300 \| X 027-• 550` |
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_243\|CHIC_243]] | Crete (provenance unknown) |  |  | gamma | `057-023 &gt;&lt;` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_243\|CHIC_243]] | Crete (exact provenance unrecorded) |  |  | gamma | `057-023 &gt;&lt;` |
 
 ## Notes
 

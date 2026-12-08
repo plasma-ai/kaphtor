@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_245
-title: "CHIC_245 — Three-sided prism #245"
-desc: "Cretan Hieroglyphic inscription CHIC_245 (Prisme à 3 faces (S)), Crete (provenance unknown), date unspecified."
+title: "CHIC_245—Three-sided prism #245"
+desc: "Cretan Hieroglyphic inscription CHIC_245 (Prisme à 3 faces (S)), Crete (provenance uncertain), date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "cr"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_245"
-site: "Crete (provenance unknown)"
+site: "Crete (provenance uncertain)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-05T20:16:48Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_245 — Three-sided prism #245
+# CHIC_245—Three-sided prism #245
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/_index|..]]
 
@@ -29,11 +29,11 @@ updated: 2026-12-05T20:16:48Z
 | Common name | Three-sided prism #245 |
 | Object type | Prisme à 3 faces (S) |
 | Category / layer | sceaux |
-| Material | Cristal de roche. ▲ |
-| Site | Crete (provenance unknown) |
-| Site code | CR |
-| Museum | AM AE.1771 |
-| CMS reference | CMS XI, 12 |
+| Material | Cristal de roche |
+| Site | Crete (provenance uncertain) |
+| Site code | CR (?) |
+| Museum | Met. Mus. 26.31.173 |
+| CMS reference | CMS XII, 115 |
 | Edition / page ref | CMS XII, 115. |
 | Transcription confidence | HIGH |
 | Review status | SOURCE_BACKED |

@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_001
-title: "CHIC_001 — Crescent-shaped nodule #001"
+title: "CHIC_001—Crescent-shaped nodule #001"
 desc: "Cretan Hieroglyphic inscription CHIC_001 (Nodule (Ha)), Knossos, [MM II]."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "kn"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T17:00:05Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_001 — Crescent-shaped nodule #001
+# CHIC_001—Crescent-shaped nodule #001
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/_index|..]]
 
@@ -58,13 +58,14 @@ updated: 2026-12-07T17:00:05Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | gamma: X 053-034-031-070 |
 | Words | SI\*-SU-RE-NA\* |
-| Notes | First catalogued inscription in CHIC: an unsealed Knossos clay nodule whose four-syllable legend directly tests the Pre-Greek substrate textile lexicon against Semitic commodity and title terms. |
+| Gloss | si\*-su-re-na\* ('thick goat-fur or fleece cloak', Pre-Greek σίσυρνα) |
+| Notes | First catalogued inscription in CHIC: an unsealed Knossos clay nodule whose four-syllable legend aligns with Pre-Greek σίσυρνα / σισύρα (Beekes 2014, 39, 107; EDG 1336). Rival: Semitic ššr 'reddish colouring agent, minium' (DULAT 834–835; Akk. šaršerru, CAD Š/2 124) or srn 'prince' (DULAT 759). |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/SI_SU_RE_NA\|SI\*-SU-RE-NA\*]] | `053-034-031-070` | Tier 1 (SPECULATIVE) | thick goat-fur or fleece cloak (Greek Pre-Greek σίσυρνα), or red pigment / paste (sole legend on Knossos clay nodule CHIC_001) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/SI_SU_RE_NA\|SI\*-SU-RE-NA\*]] | `053-034-031-070` | Tier 1 (SPECULATIVE) | thick goat-fur or fleece cloak (Pre-Greek σίσυρνα) |
 
 ## Significance
 

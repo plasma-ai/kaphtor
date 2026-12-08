@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_201
-title: "CHIC_201 — Sceau-cylindre #201"
+title: "CHIC_201—Sceau-cylindre #201"
 desc: "Cretan Hieroglyphic inscription CHIC_201 (Sceau-cylindre (S)), Crete (provenance uncertain), date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "cr"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Crete (provenance uncertain)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_201 — Sceau-cylindre #201
+# CHIC_201—Sceau-cylindre #201
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/_index|..]]
 
@@ -29,10 +29,11 @@ updated: 2026-12-07T03:27:58Z
 | Common name | Sceau-cylindre #201 |
 | Object type | Sceau-cylindre (S) |
 | Category / layer | sceaux |
-| Material | Stéatite noire. ▲ |
+| Material | Stéatite noire |
 | Site | Crete (provenance uncertain) |
 | Site code | CR (?) |
-| Museum | Coll. Grum. 1883 |
+| Museum | Coll. Grum. — |
+| CMS reference | CMS XI, 73 |
 | Edition / page ref | CMS XI, 73. |
 | Transcription confidence | MEDIUM |
 | Review status | SOURCE_BACKED |
@@ -52,12 +53,6 @@ updated: 2026-12-07T03:27:58Z
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/A_SA\|A-SA]] | `042-019` | Tier 2 (CANDIDATE) | opening segment of the Archanes formula, or short seal stem |
-
-## External viewers and seal records
-
-| Resource | Label | URL |
-|---|---|---|
-| ERC INSCRIBE 3D viewer | S (1/1) 01 | https://www.inscribercproject.com/Seal_CR_S_%281_1%29_01_%28CMS_III_103%29.php |
 
 ## Apparatus
 

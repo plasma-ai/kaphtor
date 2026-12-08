@@ -5,7 +5,7 @@ desc: The full references for the works the Linear A data, the Semitic roots and
 tags: [docs, linear-a, semitic-roots, pre-greek]
 authors: "di Mino"
 created: 2026-11-02T15:00:00Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:30:00Z
 ---
 
 # Bibliography
@@ -94,7 +94,7 @@ Beekes, Robert S. P. 2010. *Etymological Dictionary of Greek*. Brill.
 **Beekes 2014**
 Beekes, Robert S. P. 2014. *Pre-Greek: Phonology, Morphology, Lexicon*. Brill Introductions to Indo-European Languages 2. Leiden; Boston: Brill.
 
-**Beeston 1982** (cited as SD)
+**Beeston 1982** (cited as SD; also Beeston et al. 1982)
 Beeston, A.F.L., M.A. Ghul, W.W. Müller & J. Ryckmans. 1982. *Sabaic Dictionary (English-French-Arabic)*. Peeters / Librairie du Liban.
 
 **Belot 1929**
@@ -362,6 +362,9 @@ George, Andrew R., and Manfred Krebernik. 2022. "Two Remarkable Vocabularies: Am
 **Gesenius 1910** (cited as GKC)
 Gesenius, Wilhelm, E. Kautzsch, and A. E. Cowley. 1910. *Gesenius' Hebrew Grammar, 2nd English ed.* Clarendon Press, Oxford.
 
+**Gilboa, Waiman-Barak and Jones 2015**
+Gilboa, Ayelet, Paula Waiman-Barak, and Richard Jones. 2015. "On the Origin of Iron Age Phoenician Ceramics at Kommos, Crete: Regional and Diachronic Perspectives across the Bronze Age to Iron Age Transition." *Bulletin of the American Schools of Oriental Research* 374: 75–102.
+
 **Giorgieri 2000**
 Giorgieri, Mauro. 2000. "Schizzo grammaticale della lingua hurrica." *La Parola del Passato* 55, fasc. I–VI (La civiltà dei Hurriti): 171–277.
 
@@ -470,6 +473,9 @@ Hoch, James E. 1994. *Semitic Words in Egyptian Texts of the New Kingdom and Thi
 **Hoekstra 1989**
 Hoekstra, Arie. 1989. "Books XIII–XVI." In Alfred Heubeck and Arie Hoekstra, *A Commentary on Homer's Odyssey*, vol. II: *Books IX–XVI*. Oxford: Clarendon Press.
 
+**Hogan 2019**
+Hogan, Rob. 2019. *Linear A | lineara.xyz*. https://lineara.xyz.
+
 **Hogan 2026**
 Hogan, Robert. 2026. "Creating a network graph from the Linear A tablets." In E. Salgarella & V. Petrakis (eds.), The Wor(l)ds of Linear A, AURA Supplement 15; ASASA(RAME) 1, Department of History and Archaeology, NKUA, Athens, pp. 77–94.
 
@@ -550,6 +556,9 @@ Karetsou, Alexandra, Louis Godart, and Jean-Pierre Olivier. 1985. "Inscriptions 
 
 **Karetsou, Godart, and Olivier 2002**
 Karetsou, Alexandra, Louis Godart, and Jean-Pierre Olivier. 2002. "Une nouvelle inscription en linéaire A du sanctuaire de sommet du mont Iouktas (IO Za 16)." *Minos* 37–38 (2002–2003): 437–447.
+
+**Karnava and Nikolakopoulou 2005**
+Karnava, Artemis, and Irene Nikolakopoulou. 2005. "A pithos fragment with a Linear A inscription from Akrotiri, Thera." *Studi Micenei ed Egeo-Anatolici* 47: 213–225.
 
 **Kaufman 1974**
 Kaufman, Stephen A. 1974. *The Akkadian Influences on Aramaic*. Assyriological Studies 19. Chicago and London: The Oriental Institute of the University of Chicago; University of Chicago Press.
@@ -655,6 +664,9 @@ Marcato, Enrico. 2018. *Personal Names in the Aramaic Inscriptions of Hatra*. An
 
 **Marinatos 1951**
 Marinatos, Spyridon. 1951. "Some General Notes on the Minoan Written Documents." *Minos* 1: 39–42. https://revistas.usal.es/dos/index.php/0544-3733/article/view/2139.
+
+**Masson 1967**
+Masson, Emilia. 1967. *Recherches sur les plus anciens emprunts sémitiques en grec*. Études et commentaires 67. Librairie C. Klincksieck, Paris.
 
 **McAffee 2019**
 McAffee, Matthew. 2019. *Life and Mortality in Ugaritic: A Lexical and Literary Study*. Explorations in Ancient Near Eastern Civilizations 7. University Park, Pennsylvania: Eisenbrauns.
@@ -1199,7 +1211,7 @@ Yakubovich, Ilya. 2015. *The Luwian Language*. Manuscript.
 **Yon 2012**
 Yon, Jean-Baptiste. 2012. *Inscriptions grecques et latines de la Syrie. Tome XVII, fascicule 1: Palmyre*. Bibliothèque archéologique et historique 195. Beyrouth: Presses de l'Ifpo.
 
-**Younger 2023**
+**Younger 2023** (also Younger, Linear A Texts)
 Younger, John G. 2023. *Linear A Texts and Inscriptions in Phonetic Transcription and Commentary*. University of Kansas (people.ku.edu/~jyounger/LinearA/, offline since early 2024; the files are at kansas.academia.edu/JYounger: E. Salgarella & V. Petrakis (eds.), The Wor(l)ds of Linear A, AURA Supplement 15, p. 17).
 
 **Ziegler 1999** (cited as FM IV)
@@ -1245,6 +1257,7 @@ These works are not held. The data cites each through another work, named after 
 - **Fronzaroli 1984**: Fronzaroli 1984 – P. Fronzaroli. Materiali per il lessico eblaita. 1. StEb. 7:145‒190. Cited through SEDonline.
 - **Gasparini - Morris 2025**: Gasparini, Fabio - Miranda Morris. A descriptive grammar of Bəṭaḥrēt (Baṭḥari), Harrassowitz: Wiesbaden, 2025. Cited through SEDonline.
 - **Godart 1999**: L. GODART, L’écriture d’Archanès: hiéroglyphique ou linéaire A?, in Ph. P. Betancourt, V. Karageorghis, R. Laffineur, W. D. Niemeier (eds), *Meletemata. Studies in Aegean Archaeology Presented to Malcolm H. Wiener*, Liège, 1999, vol. 1, p. 300. Cited through Ferrara, Montecchi and Valério 2022.
+- **Godart and Tzedakis 1992**: GODART, L. & I. TZEDAKIS, *Témoignages archéologiques et épigraphiques en Crète occidentale du Néolithique au Minoen Récent IIIB*, (Incunabula Graeca 93), Rome 1992. Cited through Schoep 2002.
 - **Gordon 1957**: GORDON, C. H. 1957 «Notes on Minoan Linear A», Antiquity 31, pp. 124-130. Cited through Duhoux 2002.
 - **Gordon 1969**: GORDON, C. H. 1969 «Ki-de-ma-wi-na (HT 31:4)», Kadmos 8, pp. 131-133. Cited through Duhoux 2002.
 - **Gordon 1976**: GORDON, C. H. 1976 «Further Notes on the Hagia Triada Tablet n° 31», Kadmos 15, pp. 28-30. Cited through Duhoux 2002.
@@ -1663,6 +1676,7 @@ Roots cells counts the roots’ cite cells (`reflexes[].cite`, `sed`) that carry
 | Kane 1990 | author–year key Kane 1990 | 6 |  |
 | Kane T | Kane, *Tigrinya-English Dictionary* (2000) | 1 |  |
 | KAV | Schroeder, *Keilschrifttexte aus Assur verschiedenen Inhalts* (1920) |  | 2 |
+| Kazimirski 1 | A. de Biberstein Kazimirski, *Dictionnaire arabe-français, tome premier (ا–ص)* (1860) |  | 4 |
 | KBg | L. Koehler, W. Baumgartner. Hebräisches und Aramäisches Lexikon zum Alten Testament (neu bearbeitet von W. Baumgartner). Leiden, 1974—1990. | 1 |  |
 | KBo | Keilschrifttexte aus Boghazköi (CAD U/W p. xvii; EDA I p. 548) |  | 14 |
 | Klein | Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language for Readers of English* (1987) | 49 | 1 |

@@ -12,7 +12,7 @@ confidence_score: 0.55
 reading: "śakaru"
 attestations: ["HT56a", "HT114b", "HT131b", "ZA15a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # SA
@@ -71,6 +71,5 @@ di Mino; CAD Š/2; HALOT
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/HT/HT/HT27b\|HT27b]] |  | transaction sign, paired with RE |  |
-| [[wiki/linear-a/inscriptions/ZA/ZA/ZA15a\|ZA15a]] | śakaru | beer, strong drink—logographic abbreviation of \*śakaru/\*šikaru | CANDIDATE |
 
 <!-- END kaphtor:record -->

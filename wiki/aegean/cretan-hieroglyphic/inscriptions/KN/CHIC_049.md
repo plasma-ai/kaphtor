@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_049
-title: "CHIC_049 — Four-sided bar #049"
+title: "CHIC_049—Four-sided bar #049"
 desc: "Cretan Hieroglyphic inscription CHIC_049 (Barre à 4 faces (Hh)), Knossos, [MM II]."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "kn"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T17:00:05Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_049 — Four-sided bar #049
+# CHIC_049—Four-sided bar #049
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/_index|..]]
 
@@ -58,6 +58,7 @@ updated: 2026-12-07T17:00:05Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | beta: X 057-023 20 \| gamma: X 034-056 6400 \| X 019-040-061 1300\[ |
 | Words | \[044\]-TA\* 40, DA\*-RI\* 20, \[044\]-TA\* 300, SU-DU 6400, SA-MI\*-T\* 1300\[ |
+| Gloss | Knossos bulk land/estate bar: … da\*-ri\* 20 \| share (\[044\]-ta\*) 300 \| … ‖ open field / measured plot (su-du, ŝadū) 6,400 \| fine flour / groats (sa-mi\*-t\*, samīd-) 1,300\[ |
 | Notes | Key bulk clay bar uniting unprefixed su-du (6,400) against the 9× seal formula da\*-su-du (057-034-056), bulk -061 word sa-mi\*-t\* (1,300\[), and two 044-049 entries (40 and 300). |
 
 ## Lexicon entries attested
@@ -65,9 +66,9 @@ updated: 2026-12-07T17:00:05Z
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_RI\|DA\*-RI\*]] | `057-023` | Tier 1 (SPECULATIVE) | administrative entry or guild title |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/SA_MI_061\|SA-MI\*-&#91;061&#93;]] | `019-040-061` | Tier 1 (SPECULATIVE) | fine flour, groats, or bulk counted commodity |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/SA_MI_T\|SA-MI\*-T\*]] | `019-040-061` | Tier 1 (SPECULATIVE) | fine flour, groats, or bulk counted commodity |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/SU_DU\|SU-DU]] | `034-056` | Tier 1 (SPECULATIVE) | open field, measured plot of cultivated land |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA_TI\|&#91;044&#93;-TA\*/TI\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
 
 ## Apparatus
 

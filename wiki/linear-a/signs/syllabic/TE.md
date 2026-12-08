@@ -10,7 +10,7 @@ sign_number: "AB04"
 status: "conventional"
 value: "te"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # TE
@@ -97,7 +97,7 @@ updated: 2026-12-07T02:51:06Z
 | [[wiki/linear-a/words/T/TE_THEZg5\|TE (THEZg5)]] | tepa | SPECULATIVE |
 | [[wiki/linear-a/words/T/TE_plus_RO\|TE+RO]] | terûmā rōš | SPECULATIVE |
 | [[wiki/linear-a/words/T/TE_star301\|TE-\*301]] | Tēnā | CANDIDATE |
-| [[wiki/linear-a/words/T/TE_AROM\|TE-AROM]] | terûmā + AROM | SPECULATIVE |
+| [[wiki/linear-a/words/T/TE_AROM\|TE-AROM]] | terûmā | SPECULATIVE |
 | [[wiki/linear-a/words/T/TE_JA_RE\|TE-JA-RE]] | Teyar | CANDIDATE |
 | [[wiki/linear-a/words/T/TE_KE\|TE-KE]] | Tegi | SPECULATIVE |
 | [[wiki/linear-a/words/T/TE_KI\|TE-KI]] | Tegi | SPECULATIVE |
@@ -108,7 +108,7 @@ updated: 2026-12-07T02:51:06Z
 | [[wiki/linear-a/words/T/TELA_plus_TE\|TELA+TE]] | (logogram) | SPECULATIVE |
 | [[wiki/linear-a/words/T/TI_DI_TE_QA_TI\|TI-DI-TE-QA-TI]] | tidī teqaʿti | SPECULATIVE |
 | [[wiki/linear-a/words/T/TI_MA_RU_WI_TE\|TI-MA-RU-WI-TE]] | Tīmar-luwwīt | SPECULATIVE |
-| [[wiki/linear-a/words/V/VIN_plus_TE\|VIN+TE]] | wayn terûmā | CANDIDATE |
+| [[wiki/linear-a/words/V/VIN_plus_TE\|VIN+TE]] | terûmā | CANDIDATE |
 | [[wiki/linear-a/words/W/WI_RA_RE_MI_TE\|WI-RA-RE-MI-TE]] | Wild-rēmti | SPECULATIVE |
 | [[wiki/linear-a/words/W/WI_TE_JA_MU\|WI-TE-JA-MU]] | Widd-tiyāmu | SPECULATIVE |
 

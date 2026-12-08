@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_323
-title: "CHIC_323 — Pithos lid #323"
-desc: "Cretan Hieroglyphic inscription CHIC_323 (Couvercle de pithos (Yb)), Malia N., [MM II]."
+title: "CHIC_323—Pithos lid #323"
+desc: "Cretan Hieroglyphic inscription CHIC_323 (Couvercle de pithos (Yb)), Malia (Necropolis), [MM II]."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "ma"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_323"
-site: "Malia N."
+site: "Malia (Necropolis)"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-05T20:16:48Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_323 — Pithos lid #323
+# CHIC_323—Pithos lid #323
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/_index|..]]
 
@@ -29,7 +29,8 @@ updated: 2026-12-05T20:16:48Z
 | Common name | Pithos lid #323 |
 | Object type | Couvercle de pithos (Yb) |
 | Category / layer | autres |
-| Site | Malia N. |
+| Material | Argile |
+| Site | Malia (Necropolis) |
 | Site code | MA/N |
 | Date | \[MM II\] |
 | Museum | MASM N 2260 |
@@ -46,12 +47,6 @@ updated: 2026-12-05T20:16:48Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_006|CH_006]] (toothed bar over forked legs).
-
-## External viewers and seal records
-
-| Resource | Label | URL |
-|---|---|---|
-| ERC INSCRIBE 3D viewer | Yb 01 | https://www.inscribercproject.com/Clay_vessel_MA_M_Yb_01.php |
 
 ## Source
 

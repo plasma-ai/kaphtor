@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/SAM/CHIC_136
-title: "CHIC_136 — Roundel #136"
+title: "CHIC_136—Roundel #136"
 desc: "Cretan Hieroglyphic inscription CHIC_136 (Rondelle (I)), Samothrace, MM II ?-[III]."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "sam"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Samothrace"
 period: "MM II ?-[III]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_136 — Roundel #136
+# CHIC_136—Roundel #136
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/SAM/_index|..]]
 
@@ -33,9 +33,9 @@ updated: 2026-12-07T03:27:58Z
 | Site | Samothrace |
 | Site code | SAM |
 | Date | MM II ?-\[III\] |
-| Museum | Sam. M MB/EE 775c |
+| Museum | Sam. M MB/EE 775κ |
 | CMS reference | CMS V, Suppl. 1B, 325 |
-| Edition / page ref | CMS V, Suppl. 1B, 325. |
+| Edition / page ref | 199 |
 | Transcription confidence | MEDIUM |
 | Review status | SOURCE_BACKED |
 

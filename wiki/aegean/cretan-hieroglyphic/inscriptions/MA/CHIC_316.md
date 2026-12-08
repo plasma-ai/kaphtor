@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_316
-title: "CHIC_316 — Chamaizi vase #316"
-desc: "Cretan Hieroglyphic inscription CHIC_316 (« Vase de Chamaizi » (Yb)), Malia, Quartier Mu, MM II."
+title: "CHIC_316—Chamaizi vase #316"
+desc: "Cretan Hieroglyphic inscription CHIC_316 (« Vase de Chamaizi » (Yb)), Malia (Quartier Mu), MM II."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "ma"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_316"
-site: "Malia, Quartier Mu"
+site: "Malia (Quartier Mu)"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T17:00:05Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_316 — Chamaizi vase #316
+# CHIC_316—Chamaizi vase #316
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/_index|..]]
 
@@ -29,7 +29,8 @@ updated: 2026-12-07T17:00:05Z
 | Common name | Chamaizi vase #316 |
 | Object type | « Vase de Chamaizi » (Yb) |
 | Category / layer | autres |
-| Site | Malia, Quartier Mu |
+| Material | Argile |
+| Site | Malia (Quartier Mu) |
 | Site code | MA/M |
 | Date | MM II |
 | Museum | HM 18382 |
@@ -51,7 +52,7 @@ updated: 2026-12-07T17:00:05Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/TA_041_006_TE_DA\|TA\*-&#91;041&#93;-&#91;006&#93;-TE\*/DA\*]] | `049-041-006-025` | Tier 0 (UNASSIGNED) | Protopalatial ceramic-vessel formula (Malia) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/TA_041_006_025\|TA\*-&#91;041&#93;-&#91;006&#93;-&#91;025&#93;]] | `049-041-006-025` | Tier 0 (UNASSIGNED) | Protopalatial ceramic-vessel formula (Malia) |
 
 ## External viewers and seal records
 

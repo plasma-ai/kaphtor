@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/PYR/CHIC_282
-title: "CHIC_282 — Seal #282"
-desc: "Cretan Hieroglyphic inscription CHIC_282 ((S)), Pyrgos, MM II."
+title: "CHIC_282—Seal #282"
+desc: "Cretan Hieroglyphic inscription CHIC_282 (Prisme à 4 faces (S)), Myrtos-Pyrgos, MM II."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "pyr"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_282"
-site: "Pyrgos"
+site: "Myrtos-Pyrgos"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-05T20:16:48Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_282 — Seal #282
+# CHIC_282—Seal #282
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/PYR/_index|..]]
 
@@ -27,13 +27,13 @@ updated: 2026-12-05T20:16:48Z
 | ID | CHIC_282 |
 | CHIC number(s) | #282 |
 | Common name | Seal #282 |
-| Object type | (S) |
+| Object type | Prisme à 4 faces (S) |
 | Category / layer | sceaux |
-| Site | Pyrgos |
+| Site | Myrtos-Pyrgos |
 | Site code | PYR |
 | Date | MM II |
-| Museum | AM 2536 |
-| CMS reference | CMS III, • |
+| Museum | HM 2536 |
+| CMS reference | CMS II, Suppl. 1, • |
 | Edition / page ref | CMS II, Suppl. 1, •. |
 | Transcription confidence | HIGH |
 | Review status | SOURCE_BACKED |

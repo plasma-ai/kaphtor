@@ -1,18 +1,18 @@
 ---
 name: wiki/linear-a/words/star/star412_plus_F
 title: "*412+F"
-desc: "(logogram): one-handled ewer (*412VAS) of F (⅛) capacity. Lexicon, CANDIDATE (tier 2)."
-tags: ["linear-a", "word", "tier-2", "ligature", "logogram", "metrology", "vessel"]
+desc: "(logogram): one-handled ewer of eighth size (*412VAS with F). Lexicon, SPECULATIVE (tier 1)."
+tags: ["linear-a", "word", "tier-1", "ligature", "logogram", "metrology", "vessel"]
 kind: "word"
 form: "*412+F"
 datasets: ["lexicon"]
 attestations: ["MA10a", "MA10c"]
-tier: 2
-confidence: "CANDIDATE"
-confidence_score: 0.45
+tier: 1
+confidence: "SPECULATIVE"
+confidence_score: 0.35
 reading: "(logogram)"
 created: 2026-11-20T22:04:27Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # *412+F
@@ -27,29 +27,39 @@ updated: 2026-12-07T02:51:06Z
 
 ## Lexicon
 
-**CANDIDATE**, tier 2 of 4, score 0.45
+**SPECULATIVE**, tier 1 of 4, score 0.35
 
 | Field | Value |
 |---|---|
 | Reading | (logogram) |
-| Meaning | one-handled ewer (\*412VAS) of F (⅛) capacity |
+| Meaning | one-handled ewer of eighth size (\*412VAS with F) |
 | Language layer | logogram |
 | Tags | ligature, logogram, metrology, vessel |
 | Semantic field | vessel |
 
 ### Note
 
-One-handled ewer (\*412VAS, Linear B \*205VAS shape) with the crossed-hook fraction A 705 (F, ⅛; A 659) inscribed inside its body on MA 10a (4) and MA 10c (3), always immediately after \*412+E (¼) in descending capacity order (compare \*414+F on MA 10d; Corazza et al. 2021; Schoep 2002, 127). Two attestations on MA 10.
+On face a of MA 10, \*412+F 4\[ follows \*412+E 4, the number broken at the right; on face c, \*412+F 3 follows \]\*412+E 2, and a broken 414VAS comes after it (GORILA V 52–53, 314). GORILA V 314 gives it as 412VAS+F, A 659: the ewer of \*412+E with the fraction F inside the body.
+
+F is ⅛ (Corazza et al. 2021, §2.1) and gives the ewer's size, half that of the ewer with E, which comes before it on both faces. Schoep (2002, 128) offers size as "an alternative interpretation" of the fractions on MA 10. On face d F stands inside another vessel, a dotted 414VAS (GORILA V 53, 314). In shape the ewer matches Linear B \*205VAS, a-te-we on PY Tn 996.3 (Ventris and Chadwick 1956, 327; DMic I 117).
+
+Salgarella (2020, 90) finds fractions inside vessel signs only at Malia: in A 655, A 658, A 659 and A 662, the vessels with Ω, E and F.
+
+Rival: F measures the contents, the reading Schoep (2002, 127) finds MA 10 "could suggest".
+
+Weak point: as with \*412+E, whole-number counts leave the unit of the fraction unknown.
+
+One bar.
 
 ### Cognates
 
 | Language | Comparison |
 |---|---|
-| Linear B | \*205VAS a-te-we (one-handled ewer, PY Tn 996.3; Ventris and Chadwick 1956, 324, 327; DMic I) |
+| Linear B | \*205VAS, a-te-we, straight-sided ewers (PY Tn 996.3; Ventris and Chadwick 1956, 327; DMic I 117) |
 
 ### Source
 
-di Mino; GORILA I; SigLA; Corazza et al. 2021; Salgarella 2020; Schoep 2002; Ventris and Chadwick 1956; DMic I
+di Mino; GORILA V; Corazza et al. 2021; Salgarella 2020; Schoep 2002; Ventris and Chadwick 1956; DMic I
 
 ## Attestations
 
@@ -62,6 +72,6 @@ di Mino; GORILA I; SigLA; Corazza et al. 2021; Salgarella 2020; Schoep 2002; Ven
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/MA/MA/MA10a\|MA10a]] |  | one-handled ewer (\*412VAS, LB \*205VAS a-te-we profile) of F (⅛, A 705) capacity size (A 659) | CANDIDATE |
+| [[wiki/linear-a/inscriptions/MA/MA/MA10a\|MA10a]] |  | one-handled ewer of eighth size (\*412VAS with F) | SPECULATIVE |
 
 <!-- END kaphtor:record -->

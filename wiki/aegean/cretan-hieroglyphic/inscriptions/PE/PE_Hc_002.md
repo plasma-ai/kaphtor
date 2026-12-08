@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_Hc_002
-title: "PE_Hc_002 — PE Hc 002"
+title: "PE_Hc_002—PE Hc 002"
 desc: "Cretan Hieroglyphic inscription PE_Hc_002 (roundel (Tsipopoulou & Hallager 2010, 80 & 157). This (and possibly ME 96/0444A), Petras, date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "pe"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Petras"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# PE_Hc_002 — PE Hc 002
+# PE_Hc_002—PE Hc 002
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/_index|..]]
 
@@ -28,6 +28,7 @@ updated: 2026-12-07T02:51:06Z
 | Common name | PE Hc 002 |
 | Object type | roundel (Tsipopoulou & Hallager 2010, 80 & 157).  This (and possibly ME 96/0444A |
 | Category / layer | post_chic |
+| Site | Petras |
 | Site code | PE |
 | Transcription confidence | medium |
 | Review status | SOURCE_BACKED |

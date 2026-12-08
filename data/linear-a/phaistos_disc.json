@@ -4,7 +4,7 @@
     "authors": "Tom di Mino",
     "version": "1.4",
     "created": "2026-06-25",
-    "updated": "2026-12-06",
+    "updated": "2026-12-07",
     "discovery": {
       "date": "1908-07-03",
       "excavator": "Luigi Pernier"
@@ -140,6 +140,30 @@
         "Mesopotamian ORACC SAA 03 14 (P223388, Love Lyrics of Nabû & Tašmetu) & SAA 20": "Anaphoric 'Ditto' verses alternating with [Refrain.] across 10 consecutive lines (r 5–14), alongside SAA 20 temple-scribe/priest antiphonal recitation rubrics."
       },
       "non_semitic_genre_control": "Hattic–Hittite bilingual temple rituals (TLHdig KUB 28.107+ CTH 743: alternating Hittite rubric 'a-pé-e-ma-aš-ši GAM-an ar-ku-wa-an-zi' [and they chant/respond antiphonally to him] <-> Hattic choral refrain; KUB 28.10 CTH 740: 6x verbatim 'i-da-a te-eš-wa-wa-aḫ') deploy the exact same antiphonal refrain architecture. Antiphonal liturgy is therefore a pan-Eastern-Mediterranean Bronze Age genre lock, NOT by itself proof of Semitic language identity; language discrimination rests strictly on morphosyntactic and cross-tablet locks."
+    },
+    "syllabary_chao1_control": {
+      "updated": "2026-12-07",
+      "intact_sign_occurrences": 241,
+      "damaged_positions_excluded": 1,
+      "distinct_signs_observed": 45,
+      "single_sign_groups": 0,
+      "total_groups": 61,
+      "singletons_f1": 9,
+      "doubletons_f2": 8,
+      "good_turing_sample_coverage": 0.9627,
+      "chao1_asymptotic_richness": 50.06,
+      "chao1_bias_corrected": 49.0,
+      "bijective_working_grid_summary": {
+        "active_syllabograms": 28,
+        "unique_syllable_values": 28,
+        "duplicate_collisions": 0,
+        "prefix_determinative_signs": 1,
+        "unfrozen_low_frequency_signs": 16,
+        "vocalized_plus_prefix_token_coverage": "214/241 (88.8%)",
+        "syllabogram_only_token_coverage": "195/222 (87.8%)",
+        "unfrozen_token_share": "27/241 (11.2%)"
+      },
+      "structural_verdict": "Zero single-sign groups (0/61) and asymptotic richness Chao1 = 50.06 (bias-corrected 49.0; S_obs = 45, f1 = 9, f2 = 8, Good-Turing coverage = 96.27%) place the Disc squarely inside the Aegean core CV syllabary band (~50–60 signs), refuting open logo-syllabic inventories and standalone whole-word logograms while bounding non-syllabic markers to group-initial PD 02 (19/19 initial)."
     }
   },
   "signs": {
@@ -162,8 +186,8 @@
           },
           {
             "source": "di Mino (2026)",
-            "value": "unresolved (syllabogram vs. logogram AB 100 VIR)",
-            "basis": "Zero fixed-anchor neighbors (64% word-final); affixation on [13]-[01] favors either logogram VIR in an inflecting title (cf. B15 MA-di?-[01] / LA MA-DI) or an inflected final syllable."
+            "value": "de? (#1/812 Pure LA pair with PD 13 = pa?; standalone VIR logogram refuted)",
+            "basis": "Joint scoring across all 812 collision-free CV pairs on Pure Blind Linear A bigrams ranks (PD 13 = pa?, PD 01 = de?) #1 (+1.77: ka-pa 7x, pa-de 3x [HT 9a, 9b, 122a], i-pa 1x, di-de 4x [HT 86a/b, 95a/b]), matching PD 01's 63.6% word-final profile (7/11 final, 1/11 initial on A11) and independently yielding B15 MA-DI-DE = Akkadian LÚ mādidu 'temple grain-measuring official' (CAD M/1 16–17, √m-d-d; cf. LA MA-DI and CH MI*-TE*-TE* / MI*-DA*). Zero single-sign groups (0/61) and Chao1 = 50.1 (bias-corrected 49.0) refute standalone logographic VIR readings. Rival: post-determinative classifier [VIR] (fails A11 initial position and leaves B19 MA-I-[13] without classifier)."
           }
         ]
       }
@@ -246,8 +270,8 @@
         "alternative_readings": [
           {
             "source": "di Mino (2026)",
-            "value": "unresolved CV syllabogram (nu? / ru? / ri?; classifier refuted)",
-            "basis": "0/4 word-final (2 initial, 2 medial before -[18] and -TE), refuting a post-determinative role; Dual-Gate leads nu/ru/ri (splits across Side A vs. B)."
+            "value": "nu? (bijection lead, 3/3 Pure LA bigrams; rival ru?)",
+            "basis": "Occurs 0/4 times word-final (2 initial, 2 medial before -NI and -TE), refuting a post-determinative classifier. Under 1-to-1 bijection with PD 37 = ri? and PD 27 = si?, nu? hits 3/3 Pure Linear A bigrams (ka-nu 1x [HT 97a], nu-ni 2x [Platanos PL Zf 1], nu-te 4x), reading B28 [02]-NU-TE-NA-TI on Semitic √n-t-n / √n-d-n (CAD N/1 41 nadānu, pl. nadānātu; CAD N/2 310 nudunnû) alongside A8 [02]-KA-NU-NI-[?] and A24 NU-NI-[17]-DA/. Rival: ru? (3/3 LA bigrams; *ladan- resin, CAD L 36, DULAT 502, Beekes 2010, 855) and wi? (Egyptian wdn 'offer libation', Hattic witanu; misses ka-wi 0x)."
           }
         ]
       }
@@ -353,7 +377,14 @@
         "la_value": "zu?",
         "ch_intermediary": null,
         "bridge_confidence": "EXPLORATORY-OPEN",
-        "bridge_basis": "PD 10 to AB 79, single source (Montecchi et al. 2024, 280). Anatolian *285 IACULUM, a javelin, reads zu?/zuwa."
+        "bridge_basis": "PD 10 to AB 79, single source (Montecchi et al. 2024, 280). Anatolian *285 IACULUM, a javelin, reads zu?/zuwa.",
+        "alternative_readings": [
+          {
+            "source": "di Mino (2026)",
+            "value": "ta? (CH 049 Cretan-synced; working grid keeps held-source AB 79 zu? to preserve B14 PD 14 = ta?)",
+            "basis": "Exposes the Disc's sharpest two-sign bijection fork with PD 14 (AB 59 ta?). In the zero-override working grid (Fork Alpha), PD 10 retains Montecchi et al.'s held-source OPEN equation AB 79 zu? (2024, 280; #4/45 before PD 23 = na, zu-na +2.42 x2, L1 = 0.44), keeping PD 14 = AB 59 ta? on B14 KI-TA-NI (*kitn- 'linen', PK Zb 21 KI-TA-NI-TE) and reading A14/A20 [02]-SI-MI-ZU-NA-NI on √w-z-n (*mīzān- 'weighed portion, scales', DULAT 599–600 mzn; cf. HT 140 MI-SI-NI) or √z-w-n (*māzôn 'temple provisions', BDB 265, CAD Z 43 zanānu B). Rival (Cretan-synced Fork Beta): reading PD 10 as CH 049 arrow ta? (4/4 LA bigrams on A14/A20 [02]-SI-MI-TA-NA-NI, cf. HT 96a SI-MI-TA) requires moving PD 14 to ru? (B14 KI-RU-NI, CAD K 411 kirû 'orchard'); CH 005 = za is a lashed eye (CHIC 387) and fails za-na (0/2)."
+          }
+        ]
       }
     },
     "11": {
@@ -427,8 +458,8 @@
         "alternative_readings": [
           {
             "source": "di Mino (2026)",
-            "value": "unresolved (pa? / se? / nu?)",
-            "basis": "Splits across Side A (pa) and Side B (se); Knossos Linear B pa-de is a viable parallel only as an inflecting epithet, not a bare divine name."
+            "value": "pa? (#1/812 Pure LA pair with PD 01 = de?; inflecting √p-d-y stem)",
+            "basis": "Across all 812 collision-free CV pairs scored strictly on Pure Blind Linear A bigrams (zero CH-42 input), (PD 13 = pa?, PD 01 = de?) ranks #1 (+1.77: A1/A26 ka-pa 7x, A1/A26/A30/B7/B8 pa-de 3x [HT 9a, 9b, 122a], B19 i-pa 1x), aligning the 6-group Side A/B paradigm (A30 PA-DE, A26 [02]-KA-PA-DE, A1 [02]-KA-PA-DE-NI/, B8 [15]-TI-PA-DE-NI, B7 PA-DE-RE-DI, B19 MA-I-PA) with Semitic √p-d-y 'redeem, ransom' (DULAT 653–654 /p-d-y/; cf. LA HT 9a/b, 122a PA-DE and Knossos LB KN Fp(1) 1.4, 48.2 pa-de, Ga(4) 953.2 pa-de-i). Because B19 MA-I-PA drops PD 01, the stem behaves as an inflecting verbal or participial epithet rather than an invariable proper divine name. Rival: se? (Side B ti-se lead; misses out-of-paradigm B15 MA-DI-DE)."
           }
         ]
       }
@@ -443,7 +474,14 @@
         "la_value": "ta?",
         "ch_intermediary": "CH_034",
         "bridge_confidence": "EXPLORATORY-OPEN",
-        "bridge_basis": "PD 14 / CH 034 / AB59 ta, Younger only; Meissner & Salgarella doubt it (2024, Table 7.1, 145)."
+        "bridge_basis": "PD 14 / CH 034 / AB59 ta, Younger only; Meissner & Salgarella doubt it (2024, Table 7.1, 145).",
+        "alternative_readings": [
+          {
+            "source": "di Mino (2026)",
+            "value": "ta? (AB 59 held-source OPEN, 3/3 Pure LA bigrams; Fork Beta rival ru?)",
+            "basis": "Younger's AB 59 ta? equation (Meissner & Salgarella 2024, Table 7.1, 145) hits 3/3 Pure Linear A bigrams across B14 and A23 (ki-ta 3x, si-ta 3x, ta-ni 4x) with zero collision when PD 10 keeps held-source AB 79 zu?, reading B14 KI-TA-NI (*kitn- 'linen tunic', DULAT 464 ktn; CAD K 465–473 kitinnû/kitītu/kitû) directly beside PK Zb 21 KI-TA-NI-TE and B6 KI-NA-NI-TA₂/. Rival: under Cretan-synced Fork Beta (PD 10 = CH 049 ta?), collision-free ru? hits 3/3 bigrams (B14 KI-RU-NI, CAD K 411 kirû 'temple orchard'), while non-bijective nu? reads KI-NU-NI (CAD K 393 kinūnu 'brazier')."
+          }
+        ]
       }
     },
     "15": {
@@ -469,7 +507,14 @@
         "la_value": "ki?",
         "ch_intermediary": null,
         "bridge_confidence": "EXPLORATORY-OPEN",
-        "bridge_basis": "Horn rhyton = AB67 ki (Davis 2026, Table 8.2 trio 10, 318 n. 802) against saw = AB74 ze (Timm 2004 via Montecchi et al. 2024, 275)."
+        "bridge_basis": "Horn rhyton = AB67 ki (Davis 2026, Table 8.2 trio 10, 318 n. 802) against saw = AB74 ze (Timm 2004 via Montecchi et al. 2024, 275).",
+        "alternative_readings": [
+          {
+            "source": "di Mino (2026)",
+            "value": "ki? (AB 67 confirmed over AB 74 ze)",
+            "basis": "Occurs 2/2 times group-initial (B6, B14), matching Linear A KI (39/81 = 48.1% initial) and hitting both ki-na (B6) and ki-ta (B14) under Davis's Table 8.2 trio 10 (2026, 318 n. 802). Rival: Timm's AB 74 ze (Montecchi et al. 2024, 275) fails across 871 intact Linear A words (0 intact ZE tokens; ze-na 0, ze-ta 0)."
+          }
+        ]
       }
     },
     "17": {
@@ -482,7 +527,14 @@
         "la_value": null,
         "ch_intermediary": null,
         "bridge_confidence": "UNRESOLVABLE",
-        "bridge_basis": "PD 'lid' semantically related to vessels but no direct CH/LA pictographic match."
+        "bridge_basis": "PD 'lid' semantically related to vessels but no direct CH/LA pictographic match.",
+        "alternative_readings": [
+          {
+            "source": "di Mino (2026)",
+            "value": "unresolved hapax (2/2 bigrams only on taken values)",
+            "basis": "Appears once, inside A24 nu?/ru?-NI-[17]-DA/. Full 2/2 Linear A bigram hits (ni-X, X-da) occur only on already-assigned values (mi, ki [matching Platanos PL Zf 1 NU-NI-KI + HT 27a KI-DA], ta, ti, na, ja, sa), while collision-free su? hits 1/2 (ni-su 5x, su-da 0)."
+          }
+        ]
       }
     },
     "18": {
@@ -499,8 +551,8 @@
         "alternative_readings": [
           {
             "source": "di Mino (2026)",
-            "value": "u? (partial CV lead; rival nu?/ni?)",
-            "basis": "High-frequency bound enclitic (0% initial); leads overall A<->B but drops to #7/37 on strictly disjoint Side B environments behind nu and ni."
+            "value": "ni? (7/7 Pure LA bigrams, L1 = 0.204; bijection fork za? if PD 26 = ni?)",
+            "basis": "Strictly non-initial bound enclitic (0 initial, 7 medial, 5 final). Across 869 intact Linear A words, ni? is the sole value hitting 7/7 anchored bigrams (na-ni, ti-ni, ni-te, ni-ti) with the closest positional match (L1 = 0.204): reads B23 TI-NI-TE beside Hagia Triada HT 27a.1 TI-NI-TA 'Tinnit' and Zakros ZA 10a.1 TA-NA-TE (or Ugaritic ytnt 'gift-offering', DULAT 977; √ṯ-n-y 'chant', DULAT 910–911), preserves B14 KI-TA-NI and B6 KI-NA-NI-TA₂/, and aligns the five word-final -NI tokens as 1cs -nī with the -TI-I/ (-tī) refrain. Rival: assigning ni? to PD 26 instead shifts PD 18 to za? (6/7 LA bigrams, L1 = 0.14; reviving A8 [02]-KA-NU-ZA-[TI?] beside KN Zc 7 A-KA-NU-ZẠ-TỊ at the cost of B23 TI-NI-TE, B14 KI-TA-NI, and B6 KI-NA-NI-TA₂/), nu? (0/4 na-nu), or Cuneiform Luwian dānit-/ᶠdāniti- (Melchert 1993, 205)."
           }
         ]
       }
@@ -528,7 +580,14 @@
         "la_value": null,
         "ch_intermediary": null,
         "bridge_confidence": "UNRESOLVABLE",
-        "bridge_basis": "No LA homomorph in held sources. Withdrawn: o via CH 009, which Younger pairs with PD 08 (Meissner & Salgarella 2024, Table 7.1, 145)."
+        "bridge_basis": "No LA homomorph in held sources. Withdrawn: o via CH 009, which Younger pairs with PD 08 (Meissner & Salgarella 2024, Table 7.1, 145).",
+        "alternative_readings": [
+          {
+            "source": "di Mino (2026)",
+            "value": "unresolved (2-token ceiling; e? / ke? / se? split)",
+            "basis": "Appears twice, always in stem -[24]-[20]-KA/-TE (B5, B13). Fourteen syllables hit 2/2 on X-ka and X-te (collision-free e, u, a, ja, supporting *manśaʾt- > maśśāʾat- 'offering tribute', KAI 69 mšʾt), whereas joint scoring with PD 24 = za? favors se (za-se 6x) or ke (za-ke 1x; *mansakt- > massēkat- 'libation', BDB 651). Kept unfrozen at n = 2."
+          }
+        ]
       }
     },
     "21": {
@@ -605,8 +664,8 @@
         "alternative_readings": [
           {
             "source": "di Mino (2026)",
-            "value": "unresolved coronal C1 (za? / di? / ta?)",
-            "basis": "A2/B10 and B5/B13 prove PD 24 is root-initial C1 undergoing prefix-triggered MA-C1C1 assimilation (cf. Linear A TI-TI-KU √n-t-k); exact phonetic value unresolvable."
+            "value": "za? (coronal/sibilant C1 lead; wa and di? eliminated)",
+            "basis": "Root-initial C1 undergoing MA-C1C1 assimilation in B13 (cf. Linear A TI-TI-KU). Across 871 intact Linear A words, za? is the sole syllable scoring positive on Strict Gate 1 (+0.47: ti-za 2x, ma-za 1x, ni-za 2x, plus di-za 1x), unlocking A2 ZA-NE-KA <-> B10 TI-ZA-NE-TE (CAD Z 43 zanānu B; DULAT 256 znt) and B25 TI-NA-NI-ZA (cf. ZA 5a O-TA-NI-ZA-SE). Schwartz's AB 54 wa fails (#25, 1/7), and di? fails B25 ni-di (0x). Rival: ta₂?/ta? (6/7 working bigrams)."
           }
         ]
       }
@@ -630,8 +689,8 @@
           },
           {
             "source": "di Mino (2026)",
-            "value": "unresolved (mi? / ne?)",
-            "basis": "Follows PI-NA in B22 and B29 (compare Palaikastro I-PI-NA-MI-NA); only anchored on Side B, so cannot undergo A<->B cross-validation."
+            "value": "mi? (tri-script SHIP lead)",
+            "basis": "Across all 48 frequent Linear A syllables, mi is the sole value scoring positive on every Cretan SHIP homomorph independently: PD 25 (3/3: B4 sa-mi, B22/B29 na-mi), CH 040 (3/4 against Firm-16 neighbors), and Linear A AB *86 (2/2: HT 140 *86-SỊ-NI -> MI-SI-NI 'scales', DULAT 599–600 mznm, right above *118 TALENTUM + KA 'pan', cf. KTU 1.24:34–37 kp mznm; MIL Zb 4). Egyptian mnš 'Mediterranean cargo ship' (Faulkner CDME 110; Jones 1988 no. 65) supplies a direct acrophonic source beside CAT = ma. Caveat: HT 140 signs are dotted, and GORILA I 237 allows logographic *86 SHIP."
           }
         ]
       }
@@ -655,8 +714,8 @@
           },
           {
             "source": "di Mino (2026)",
-            "value": "ro? or ni?",
-            "basis": "Binary split in Side A refrain [02]-KA-KU-[26]/ (LA KU-RO 'total' vs. ku-ni-te); no fixed anchors on Side B."
+            "value": "ro? (co-lead pa₃?; positional rival re?; ni? claimed by PD 18)",
+            "basis": "Evicted from ni? by 1-to-1 bijection once PD 18 claims ni?. On Side A [02]-KA-KU-[26]/ and KU-[26]-TE/-KA plus Side B B11 [02]-[26]-SU-NE, ro? achieves the broadest Pure Linear A bridge (ku-ro 38x, ro-te 1x, and B11 ro-su 2x [HT 104 PA-RO-SU-TI]), matching Semitic √k-l-l 'whole, complete offering' / Minoan ku-ro. Co-lead: pa₃? (ku-pa₃ 12x, pa₃-ka 1x; √k-p-r 'atonement' or √g-b-r, misses B11 pa₃-su 0x). Rival: re? (best positional fit L1 = 0.09, ku-re 6x, re-te 1x, re-su 1x; collides with held-source OPEN PD 39 = AB 27 re?)."
           }
         ]
       }
@@ -675,8 +734,8 @@
         "alternative_readings": [
           {
             "source": "di Mino (2026)",
-            "value": "unresolved (fails A<->B CV; AB 180 HIDE gives 0 phonetics)",
-            "basis": "GORILA I plates of MM IIB Phaistos PH 10/13a/15b confirm AB 180 HIDE is a standalone commodity logogram with zero phonetic complements; Disc A prefers ru while B prefers qe (fails disjoint CV)."
+            "value": "si? (15 tokens across 12 groups, 6/6 core stem/refrain LA bigrams; co-lead rival ru?)",
+            "basis": "MM IIB Phaistos tablets PH 10, 13a, and 15b (GORILA I 335–341) confirm AB 180 HIDE is a standalone commodity logogram yielding zero Linear A phonetics. Across PD 27's 15 occurrences (12 groups on both sides), assigning si? to high-frequency PD 27 rather than 2-token PD 41 hits 6/6 core stem and refrain Pure Linear A bigrams (ka-si 1x, si-mi 2x, si-pi 3x, si-ra₂ 1x, si-ta 3x, si-te 2x), reading B22 SI-PI-NA-MI as relative ša pāni 'before, in the presence of' (CAD P 85; commuting with B29 MA-PI-NA-MI *mippənê), B4 SA-MI-SI on Semitic √š-m-š 'minister to deities in cult' (DNWSI 1168; control: Egyptian šms), and A6/B2 SI-RA₂-TI-KA/-TE, while freeing ru? as an open rival on PD 06/14/41. Rival: co-lead ru? (misses ru-pi 0x on B22; reads lū-/l- prefix on B22 RU-PI-NA-MI and A6/B2 RU-RA₂-TI-KA/-TE, plus B4 SA-MI-RU √z-m-r, DULAT 284, CAD Z 36)."
           }
         ]
       }
@@ -695,8 +754,8 @@
         "alternative_readings": [
           {
             "source": "di Mino (2026)",
-            "value": "unresolved (strongest 2-sign compound candidate: [LEG]-[VIR]/)",
-            "basis": "2/2 initial and 100% paired exclusively with PD 01 (PEDESTRIAN) in clause-final refrain A15/A21 [28]-[01]/ (0 fixed anchors)."
+            "value": "unresolved (2-token ceiling in A15/A21 [28]-DE?/)",
+            "basis": "Occurs twice, always group-initial before PD 01 (de?) in the stroked cadence A15/A21 [28]-DE?/ immediately following the A14/A20 refrain; kept unfrozen at n = 2. Rival: two-sign logographic compound [LEG]-[VIR]/ (contra-indicated by Chao1 = 50.1 and 0/61 single-sign groups)."
           }
         ]
       }
@@ -812,7 +871,14 @@
         "la_value": null,
         "ch_intermediary": null,
         "bridge_confidence": "UNRESOLVABLE",
-        "bridge_basis": "No CH/LA 'dove' sign. Dove is distinct from eagle in PD inventory."
+        "bridge_basis": "No CH/LA 'dove' sign. Dove is distinct from eagle in PD inventory.",
+        "alternative_readings": [
+          {
+            "source": "di Mino (2026)",
+            "value": "unresolved (5-neighbor ceiling; ri held by PD 37)",
+            "basis": "Surrounded by five anchored neighbors across A12, A23, and B16 (ka-X, X-na, ta-X, X-ni, te-X). Only ri scores positive (5/5, +1.62), colliding with PD 37 = ri?; collision-free zu? hits 3/5 (-1.58). Kept unfrozen."
+          }
+        ]
       }
     },
     "33": {
@@ -926,8 +992,8 @@
         "alternative_readings": [
           {
             "source": "di Mino (2026)",
-            "value": "ne? or ta? (Gate 2 rival za?; ni? falsified)",
-            "basis": "Side-B-only in (SA-)MA-[36]-TI-I/ (plene -tī); ne? fits CAD manû/šumnû & DNWSI mnt₂ 'spell', ta? fits *mattatī 'my gift'; Davis open ni? has 0x ma-ni and clashes with PD 26 in B11."
+            "value": "su? (collision-free lead, *maśʾatī 'my heave-offering'; co-lead ja?; ni? falsified)",
+            "basis": "Side-B-only medial sign in Chorus Refrain A (B18 MA-[36]-TI-I/, B21/B26 SA-MA-[36]-TI-I/, plene 1cs -tī) and B11 [02]-RO-[36]-NE. Once PD 14 holds ta? and PD 40 holds ne?, su? is the #1 collision-free survivor on Pure Linear A unique-bigram PMI (+0.277; su-ti 1x and ro-su 2x in HT 104 PA-RO-SU-TI), reading B18 MA-SU-TI-I/ as Northwest Semitic *maśʾatī 'my sacred heave-offering / assessed tribute' (< √n-ś-ʾ, Hebrew maśʾēt / maśʾôt, HALOT 640; Phoenician/Punic mšʾt in Marseille Sacrificial Tariff KAI 69, DNWSI 697; 0 Hurrian/Egyptian/Hattic hits, 1 Luwian *masatt(i)-) and B21/B26 SA-MA-SU-TI-I/ as *ša-maśʾatī 'that of my heave-offering'. Rival: collision-free co-lead ja? (ma-ja 2x, ja-ti 3x; *mayyātī 'my waters/libation', DULAT 529 mh/y, competing with 3 Egyptian mjt/mjtt lemmas) and non-bijective ne? (*manētī, CAD M/2 86, DNWSI 662) or ta? (*mattattī, DNWSI 710); Davis's open AB 30 ni? fails ma-ni (0x)."
           }
         ]
       }
@@ -966,8 +1032,8 @@
         "alternative_readings": [
           {
             "source": "di Mino (2026)",
-            "value": "unresolved (post-determinative/emblem candidate vs. CV tu?)",
-            "basis": "3/4 word-final (A12/, A28/A31) with sole medial token directly before PD 01 VIR (B12 [38]-[01]), matching stacked classifier syntax; CV rival tu? remains open."
+            "value": "unresolved (4-token ceiling; 3/4 word-final, medial before PD 01 = de? on B12)",
+            "basis": "Occurs four times: word-final on A12/, A28, and A31, and medial before PD 01 = de? on B12 SI-MI-[38]-DE?. Kept unfrozen pending multi-context anchoring (CV candidate tu? or post-determinative emblem rival)."
           }
         ]
       }
@@ -999,8 +1065,8 @@
         "alternative_readings": [
           {
             "source": "di Mino (2026)",
-            "value": "unresolved (fails A<->B CV)",
-            "basis": "Side A prefers qe while Side B prefers ne; fails disjoint cross-validation and remains unfrozen."
+            "value": "ne? (sole ne? holder across A2, B10, B11, B1, A11; pa, pu, wa falsified)",
+            "basis": "Across five anchored neighbors (B1, A2/B10, B11, A11), pa, pu, and wa score 0/5, ruling out k-s-p and k-s-w on B1, while ro scores 2/5. With PD 25 = mi? and PD 36 moved to collision-free su?, PD 40 is the sole holder of ne? in the 28-syllabogram bijective grid, unlocking A2 ZA-NE-KA <-> B10 TI-ZA-NE-TE (CAD Z 43 zanānu B; DULAT 256 znt) and closing B11 [02]-RO-SU-NE. Rival: qe? (misses B10 qe-te, collides with Davis's PD 12 = qe) and lexical rival ru? (HT 10b KA-SA-RU; fails ru-ti 0/2)."
           }
         ]
       }
@@ -1015,7 +1081,14 @@
         "la_value": null,
         "ch_intermediary": null,
         "bridge_confidence": "UNRESOLVABLE",
-        "bridge_basis": "No CH/LA 'flute' sign in evolution map."
+        "bridge_basis": "No CH/LA 'flute' sign in evolution map.",
+        "alternative_readings": [
+          {
+            "source": "di Mino (2026)",
+            "value": "unresolved (2-token ceiling; collision-free 2/2 LA leads u? / qa? / ru? / du?; si? claimed by PD 27)",
+            "basis": "Appears only twice on the Disc (A10 [02]-KA-[41]-DA-TE and A11 DE-[41]-NE-TI). Assigning si? to 15-token PD 27 rather than 2-token PD 41 leaves PD 41 unfrozen at the same 2-token ceiling as PD 20 (DOLIUM): four collision-free syllables hit 2/2 Pure Linear A bigrams on A10 (u? +1.49, qa? +1.15, ru? +0.84, du? +0.14). Rival: non-bijective si? reproduces intact Arkhanes Linear A ARKH 2 .1 SI-DA-TE 'provisions' (BDB 845 ṣêdāh; DULAT 578 mṣd/ṣd) and Akkadian kašādu, while mi? (*ḥemdat, DULAT 357) is held by PD 25."
+          }
+        ]
       }
     },
     "42": {
@@ -1041,7 +1114,14 @@
         "la_value": "ta₂?",
         "ch_intermediary": null,
         "bridge_confidence": "EXPLORATORY-OPEN",
-        "bridge_basis": "Duhoux's match as restated by Davis, LA *66 (Davis 2026, 318 n. 802; Duhoux 1983, 34 n. 2). 1 token (B6)."
+        "bridge_basis": "Duhoux's match as restated by Davis, LA *66 (Davis 2026, 318 n. 802; Duhoux 1983, 34 n. 2). 1 token (B6).",
+        "alternative_readings": [
+          {
+            "source": "di Mino (2026)",
+            "value": "ta₂? (AB 66 word-final gentilic/title lock; rival su?)",
+            "basis": "Duhoux's AB 66 ta₂? trio (1983, 34 n. 2; excluded by Davis 2026, 318 n. 802 solely because PD 18 was unanchored) matches Linear A TA₂'s 7/8 (87.5%) word-final profile in HT/ZA and its feminine gentilic/title function (HT 122b *306-KI-TA₂ 'Akkoite woman', HT 90 SI-RU-MA-RI-TA₂), reading B6 KI-NA-NI-TA₂/ beside KH Wc 2005 KA-NA-NI-TI. Rival: su? (#1 bigram after NI, ni-su 5x; cf. LA KU-NI-SU)."
+          }
+        ]
       }
     },
     "44": {
@@ -1116,8 +1196,8 @@
           "paradigm": "PD 13-[01] Side A Inclusio & B19 MA-I-[13] (A1, A26, A30, B7, B8, B19)",
           "tier": "EXPLORATORY",
           "anchor_class": "E2_STRIKE2_STRUCTURAL_MORPHOLOGY",
-          "working_reading": "[02]-ka?-[13]-[01]-[18]/",
-          "root": "p-d-y (only if H1 PA-DE; open)",
+          "working_reading": "[02]-ka?-pa?-de?-ni?/",
+          "root": "p-d-y ('redeem, ransom'; inflecting verbal/participial stem)",
           "linear_a_parallels": [
             "Linear B Knossos pa-de (5 tablets: KN Fp(1) 1+31 .4 pa-de OLE S 1 between di-ka-ta-jo di-we and pa-si-te-o-i; KN Fp(1) 48 .2 pa-de , S 1 qe-ra-si-ja S 1 pa-si-te-o-i S 1̣; KN Fs 8; KN C 394; KN Ga(3) 456) + explicit dative pa-de-i (KN Ga(4) 953[+]955 .2) — major non-Greek Knossian deity",
             "Linear A HT 9a/b, 122a PA-DE (SPECULATIVE, Padī √p-d-y 'redeemer', wine recipient) — viable only as an inflecting relational epithet, not a bare DN",
@@ -1125,12 +1205,13 @@
           ],
           "ch_lexicon_crossrefs": [],
           "ane_comparanda": {
-            "Ugaritic / Aegean (H1 syllabogram vs. H2 VIR classifier)": "Opens Side A (inclusio frame with A30); takes [02]-KA- and -[18]/. Under H1, cf. DULAT 653–654 /p-d-y/ 'to redeem' (GN/PN pdy) if PA-DE; under H2, PD 01 functions as AB 100 VIR post-determinative/logogram (ref. Egyptian/Anatolian classifiers)."
+            "Northwest Semitic / Aegean (PD 13 = pa?, PD 01 = de?, #1/812 Pure LA pair)": "Opens Side A (inclusio frame with A30 PA-DE), taking [02]-KA- and 1cs/enclitic -NI/. Across all 812 collision-free CV pairs on Pure Blind Linear A bigrams, (PD 13 = pa?, PD 01 = de?) ranks #1 (+1.77: ka-pa 7x, pa-de 3x [HT 9a/b, 122a], i-pa 1x, di-de 4x) and is independently confirmed out-of-paradigm on B15 MA-DI-DE (Akkadian mādidu, CAD M/1 16–17). Matches Semitic √p-d-y 'redeem, ransom' (Ugaritic /p-d-y/, DULAT 653–654; Hebrew pādāh, HALOT 914; Akkadian padû, CAD P 10) as an inflecting verbal or participial title rather than an uninflected proper name.",
+            "Rival classifier hypothesis": "Rival: reading PD 01 as post-determinative logogram AB 100 VIR is contra-indicated by zero single-sign groups (0/61), Chao1 = 50.1, word-initial PD 01 on A11, and classifier omission on B19 MA-I-PA."
           },
           "symmetric_rivals": {
             "Luwian / Hurrian / Egyptian": "Luwian *pad(a/i)- 'foot' (#1190/1196); Hurrian šid- 'curse' (#828); Egyptian sd 'clothed' (#101)"
           },
-          "caveats": "Dual-Gate audit (Pure LA-All + CH-14 Firm, 0 SPECULATIVE CH-42): PD 13 hits 4/4 fixed left anchors (#1 se +4.70/+4.33, #2 nu +4.41/+4.04, #3 pa +3.93/+3.56 [ka-pa 7x], #4 ru +2.23/+1.86, #6 ta +2.06/+1.70 [L1=0.25]); PD 01 touches 0/11 fixed anchors (63.6% final: se 0.11, ju/me 0.16, re/ne 0.21, de 0.44); PD 18 (12 tokens, 0% initial) scores #1 u (+11.36/+10.81, 6/7) as a high-frequency bound enclitic. Affixal falsifier on a bare proper name: [13]-[01] alternates between [02]-KA-...-[18] (A1) and [15]-TI-...-[18] (B8), takes compound suffix -[39]-[33] (B7, shared with B16), and drops [01] in B19 MA-I-[13]—ruling out an uninflecting DN and leaving two co-leads: (i) logogram PD 01 = AB 100 VIR in an inflecting agentive title (explaining B15 MA-di?-[01] <-> LA MA-DI and 0/11 fixed anchors, with A11 logogram-initial) vs. (ii) a fully inflected verbal/nominal stem (or relational epithet PA-DE 'redeemer/lord'). Strictly EXPLORATORY."
+          "caveats": "Pure Blind Linear A pair solver ranks (13 = pa?, 01 = de?) #1/812 (+1.77), though de-ni is 0x in the 869-word intact Linear A corpus. Because B19 MA-I-PA separates PD 13 from PD 01 and the stem alternates across [02]-KA-...-NI/ (A1), [02]-KA-... (A26), bare PA-DE (A30), PA-DE-RE-DI (B7), and [15]-TI-PA-DE-NI (B8), Knossos Linear B pa-de / pa-de-i and Hagia Triada PA-DE compare only as cognate relational epithets on √p-d-y, never as an invariable proper divine name. Strictly EXPLORATORY."
         }
       },
       {
@@ -1160,21 +1241,20 @@
           "paradigm": "PD 24 (BEEHIVE) Interlocking Prefix/Suffix & C1C1 Assimilation Pairs (A2<->B10, B5<->B13)",
           "tier": "EXPLORATORY",
           "anchor_class": "E2_STRIKE2_STRUCTURAL_MORPHOLOGY",
-          "working_reading": "[24]-[40]-ka?",
-          "root": null,
+          "working_reading": "za?-ne?-ka? (rival: ta₂?-ne?-ka?)",
+          "root": "z-w-n / z-n-n ('provision a temple')",
           "linear_a_parallels": [
             "HT / PK TI-TI-KU (2x CANDIDATE, tittuk(u)/tittōk < *ti-n-tuk, √n-t-k 'outpouring, libation') & I-TI-TI-KU-NI (1x SPECULATIVE, √n-t-k) — direct Linear A orthographic precedent writing I-n assimilation as consecutive identical CV signs X-X (among 24 intact X-X words in Pure LA-All, alongside CONFIRMED JA-SA-SA-RA-ME yaššaram)"
           ],
           "ch_lexicon_crossrefs": [],
           "ane_comparanda": {
-            "Semitic Morphophonology": "Unprefixed C1-initial base with -KA suffix (sister pair to B10). Matches NWS tD/tG regressive t-assimilation (*mu-t-C1 > mu-C1C1 before coronals t/d/ṭ/z/s/ṣ) or I-n/N-stem assimilation (*ma-n-C1 > ma-C1C1, e.g. √n-d-r, √n-s-k, √n-ṣ-r, √n-t-n, √n-t-k); compare Linear A I-PI-NA-MA (< *ʾin-pina).",
-            "Ugaritic I-n Parallel (DULAT 523/613)": "Ugaritic mḏr (< *ma-n-ḏar, √n-ḏ-r 'vow', DULAT 523, 613; RS 24.266:30' mdr bʿl nmlu) attests the exact ma- + assimilated I-n stem pattern inside an A–B–A–B liturgical vow chorus; cited as morphological typology, not a phonetic lock on (PD 24, PD 20)."
+            "Akkadian / Ugaritic (PD 24 = za?, PD 40 = ne?)": "Unprefixed C1-initial base paired with B10 TI-ZA-NE-TE in the 4/4 -KA <-> -TE suffix alternation. Under collision-free #1 PD 24 = za? (+0.47 Strict Gate 1) and PD 40 = ne?, ZA-NE-KA (*zānin-ka / *zān-ka) matches OB+ Akkadian zanānu B 'provide food, endow a temple with means of support' (CAD Z 43; zinnātu 'temple provisioning') and Ugaritic znt 'food provisions' (KTU 2.89:21, 29 d znt ảdty 'my lady's food provisions', DULAT 256, 977; Hebrew māzôn, BDB 265).",
+            "Morphophonological lock": "Sister pair A2 ZA-NE-KA <-> B10 TI-ZA-NE-TE proves PD 24 is root-initial C1, confirming B13 MA-ZA-ZA-[20]-TE as prefix-triggered C1C1 assimilation (*ma-n-C1 > ma-C1C1; cf. Linear A TI-TI-KU < *tintuk-)."
           },
           "symmetric_rivals": {
-            "Hurrian": "Excluded as matrix grammar by commuting prefixes Ø / TI- / [33]- / MA-",
-            "Hattic": "Schrijver 2018 (AoF 45) attests verbal prefixes (wa=, eš=, ka=, ta=, ma=) but 0 cases of prefix-triggered C1-C1 stem gemination"
+            "Luwian / Egyptian / Hurrian / Hattic": "Rival: on S-N, Luwian *EZEN-(i)- 'festival' and *isnu(wa)-, Egyptian wsn 'make a food offering', Hurrian šena, and Hattic šin compete lexically, though none account for Ø- <-> ti- prefixation plus MA-C1C1 assimilation."
           },
-          "caveats": "Morphological-typology lock only—exact phonetic pair (PD 24, PD 20) remains UNRESOLVABLE (2 fixed neighbors each). Sister pair A2 [24]-[40]-KA <-> B10 TI-[24]-[40]-TE proves PD 24 = root-initial C1, locking B13 MA-[24]-[24]-[20]-TE as prefix-triggered C1-C1 assimilation (*ma-n-C2 I-n or *mu-t-C1 tD/tG). Linear A's own 24-word X-X concordance proves I-n assimilation IS written as consecutive identical CV signs: TI-TI-KU (2x CANDIDATE tittuk < *ti-n-tuk, √n-t-k 'outpouring/libation') and I-TI-TI-KU-NI (√n-t-k). Under Gate 2 (LA-All + CH-14 Firm), PD 24 = za strengthens to #1 (+4.42 LA+CH, +3.61 LA) alongside #3 di (+1.94/+1.75) and #4 ta (+1.48/+1.30) (3/4 assimilable coronals). Systematic semitic_roots.json screening highlights compact I-n cultic stems—notably (di, ri) #2709 *nVḏr- (DULAT 523 mḏr 'vow', p. 613 */n-ḏ-r/, attested in Ugaritic RS 24.266:30' < *ma-n-ḏar)—while tD saturates (29–216 roots/pair), prohibiting single-root promotion. Non-Semitic controls: Hurrian is strictly suffixing; Hattic (Schrijver 2018, AoF 45) records 0 prefix-triggered C1-C1 geminates."
+          "caveats": "Schwartz's PD 24 = AB 54 wa fails (#25, 1/7) and di? fails B25 ni-di (0x); za-ne is 0x in the 871-word Linear A corpus. Strictly EXPLORATORY."
         }
       },
       {
@@ -1326,8 +1406,8 @@
           "paradigm": "RA2-TI (B30, A3/B20, B24, A6, B2)",
           "tier": "EXPLORATORY",
           "anchor_class": "E1_HELD_SOURCE_ADOPTED_WITH_27",
-          "working_reading": "[27]-ra2-ti-qe / [27]-ra2-ti-ka?",
-          "root": "r-ṣ-y (if R-class) or y-l-d (if /la/)",
+          "working_reading": "si?-ra₂-ti-ka? (co-lead rival: ru?-ra₂-ti-ka?; Davis open: [27]-ra₂-ti-qe)",
+          "root": "r-ṣ-y (with š-/ša- prefix if si?, or lū-/l- prefix if ru?)",
           "linear_a_parallels": [
             "IO Za 2 TA-NA-RA-TE-U-TI-NU (PROBABLE)"
           ],
@@ -1335,12 +1415,13 @@
             "CHIC_264 RA*-TI* (013-050, UNASSIGNED)"
           ],
           "ane_comparanda": {
-            "Semitic": "Paired with B2 [27]-ra2-ti-te in the 4/4 -12 <-> -35 suffix alternation (cf. Ugaritic enclitic -k <-> -t Tropper UG §§89.4–5 pp. 835–836 or 2ms /-ka/ §41.221.3–4 if PD 12 = ka)."
+            "Semitic (PD 27 = si? bijection lead)": "Paired with B2 SI-RA₂-TI-TE in the 4/4 -KA <-> -TE suffix alternation (Ugaritic enclitic -k <-> -t, Tropper 2012, §§89.4–5, 835–836, or 2ms -ka §41.221.3–4). With PD 27 = si? (si-ra₂ 1x in Pure LA, commuting with MA- on A3/B20 MA-RA₂-TI/ and TI- on B24 TI-RA₂-TI/ just as B22 SI-PI-NA-MI commutes with B29 MA-PI-NA-MI), A6 SI-RA₂-TI-KA reads relative/determinative ša- + *raṣât-ka ('that which pleases you / your accepted offering', √r-ṣ-y, HALOT 1280–1281; DULAT 737) or Š-causative *šarṣât-ka.",
+            "Semitic co-lead rival (PD 27 = ru?)": "Rival: under co-lead PD 27 = ru? (R-class l-/lū-), RU-RA₂-TI-KA reads precative lū- + √r-ṣ-y (cf. PK Za 11 U-NA-RU-KA-NA-TI) or prepositional lərāṣôn 'for acceptance' (Lev 1:3–4)."
           },
           "symmetric_rivals": {
             "Hattic / Luwian / Hurrian": "Prefix [27]- + suffix -12/-35 rules out strictly suffixing Hurrian; Hattic remains the prefixing control."
           },
-          "caveats": "PD 27 unread (ki?/si?); PD 12 consensus AB 78 qe vs. CH 047 ka?; PD 45 /la/ vs. /ra/ fork applies.",
+          "caveats": "Locking PD 27 = si? resolves the PD 27 / PD 06 / PD 41 collision cleanly across all 15 tokens of PD 27 (co-lead ru? retained as secondary rival); PD 12 consensus AB 78 qe vs. CH 047 ka? and PD 45 /r ~ l/ bivalence apply. Strictly EXPLORATORY.",
           "fork_a_ab76_audit": "Fork A resolved from Linear A internal evidence: full AB 76 (RA2) concordance (20 words, 51 tokens) already splits 21 /r(r)/ tokens (SA-RA2 20x CANDIDATE šarra √š-r-r; A-SA-RA2 1x CANDIDATE ʾasāra √ʾ-s-r) vs. 16 /l(l)/ tokens (QE-RA2-U 3x, QA-RA2-WA 1x, PU-RA2 2x CANDIDATE; I-RA2 8x, O-RA2-DI-NE 1x, RA2-RO-RE 1x SPECULATIVE), paralleling Eblaite Vocabolario di Ebla cross-MS liquid overlap (Kogan & Krebernik 2021: 713–717; Peust 2014: 135–145) and authorizing R-class /r/ (√r-ṣ-y, HALOT 1280–1281, DULAT 737 /r-š-y/) alongside strict /l/ (DULAT 948–949 /y-l-d/; note DULAT m-l-t = 0 hits, l-t = '?' p. 501). Primary GORILA I pp. 174–175 audit of HT 108 .3 falsifies MA/TI-RA2-TI (apparatus: 'peut-être ZU-RA2-TI [ou ZA-RA2-TI, moins vraisemblablement]', with numeral 10 before JU-[)."
         }
       },
@@ -1398,26 +1479,27 @@
           "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
         },
         "exploratory_comparanda": {
-          "paradigm": "A8 <-> KN Zc 7 (targeted, NOT blind)",
+          "paradigm": "PD 06 + PD 18 = NI Sequence: [02]-KA-[06]-NI-[?] (A8; cf. A24, B28)",
           "tier": "EXPLORATORY",
           "anchor_class": "E2_TARGETED_CLAY_COMPATIBLE_HYPOTHESIS",
-          "working_reading": "a?-ka?-nu?-za?-[ti?]",
-          "root": "ʾ-g-n + z-t",
+          "working_reading": "[02]-ka?-nu?-ni?-[?] (or [02]-ka?-ru?-ni?-[?])",
+          "root": "k-w-n (kunnû/kanûtu) or k-n-n (kinūnu/kanūnu) or ḥ-n-n",
           "linear_a_parallels": [
-            "KN Zc 7 .1 A-KA-NU-ZẠ-TỊ (GORILA IV pp. 124–125 explicitly normalizes sign 4 as dotted AB 17 ZA [♀], CONFIRMED /ʾagānu zāt/ 'this bowl'; SigLA A-KA-NU-ZE-TI is a secondary transcription divergence, and GORILA IV p. 125 also preserves a .2 word divider before WI-PI-[·])"
+            "PL Zf 1 TA-NU-NI-KI-NA · NI-NU-NI (attests nu-ni 2x in the Mesara plain)",
+            "HT 97a KA-NU-TI & HT 25a RU-NI (attest ka-nu and ru-ni in Hagia Triada)",
+            "Rival (retired pre-NI targeted hypothesis): KN Zc 7 .1 A-KA-NU-ZẠ-TỊ (/ʾagānu zāt/ 'this bowl', GORILA IV 124–125; requires PD 18 = za?, which fails blind LA bigrams)"
           ],
           "ch_lexicon_crossrefs": [],
           "ane_comparanda": {
-            "Ugaritic": "ảgn 'cauldron, earthenware bowl' (DULAT 26—explicitly liturgical in KTU 1.23:15, 31, 36 'seven times over the cauldron / two consecrated women at the head of the cauldron', and KTU 6.70:1 ʾgn z pʿl PN with demonstrative z right after ảgn; DULAT cites Minoan a-ka-nu, Stieglitz Kadmos 10/2 1971 111)",
-            "Akkadian": "agannu 'large bowl/basin' (Qatna, EA 14 iii 65, Nuzi, MA+; ritual and perfume-steeping basin in RAcc. 6 iv 32, BBR 61:13, KAR 140; CAD A/1 142–143)",
-            "Hebrew / Phoenician / Aramaic": "Heb. ʾaggān 'large bowl' (HALOT 11, *ʾigān-; Exod 24:6 cultic blood-basins); DNWSI 9–10 ʾgn 'crater, open bowl'"
+            "Akkadian / Northwest Semitic (PD 18 = ni?)": "With PD 18 promoted to ni? and PD 06 = nu?, [02]-KA-NU-NI-[?] aligns with OA/OB kunnû 'to honor a deity' and feminine divine epithet kanûtu 'worshiped, beloved' (CAD K 540, 171; Ugaritic knyt, DULAT 446), OA/OB kinūnu/kanūnu 'brazier, hearth ritual' (CAD K 393), or √ḥ-n-n 'be gracious' + 1cs -nī before damaged A8[5].",
+            "Rival pre-NI vessel comparison (KN Zc 7)": "Rival: reading A8 with KN Zc 7 A-KA-NU-ZẠ-TỊ (Ugaritic ảgn 'cauldron/bowl', DULAT 26; Akkadian agannu, CAD A/1 142) would require PD 18 = za?, losing B23 TI-NI-TE, B14 KI-TA-NI, and B6 KI-NA-NI-TA₂/."
           },
           "symmetric_rivals": {
             "Egyptian": "ʾkuna / ʾknu (Hoch SWET 42–43 no. 36; Semitic loanword in Egyptian)",
             "Hittite / Hurrian": "Hitt. DUG aganniš (KUB 31 71 iv 29; Laroche RA 47 40); Hurr. aganni (KUB 27 13 i 21)—true Bronze Age Mediterranean Wanderwort"
           },
           "physical_clay_audit": "Direct inspection of Evans 1909 Pl. XII and Godart 1994 photo/facsimile confirms the spalled footprint of A8[5/5] does not falsify PD 07 HELMET (ti) (cf. Woudhuizen 2016 §I), though all interior clay detail is lost (Godart 1995 equally compares PD 03, 20, 08, 44).",
-          "caveats": "NOT blindly recovered: removing KN Zc 7/6 and SPECULATIVE CH-42 collapses PD 18 = za? out of the top 4 (Pure LA-Blind prefers u?), PD initial [02]-[12] is 21.3% vs. Linear A A-KA- 0.59%, and GORILA IV p. 125 underdots both ZẠ and TỊ on KN Zc 7 (while confirming AB 17 ZA against SigLA ZE). Kept strictly as a falsifiable targeted hypothesis."
+          "caveats": "Final sign A8[5] is spalled off in clay (Evans 1909 Pl. XII; Godart 1995 compares PD 07, 03, 20, 08, 44), preventing a closed word ending. Strictly EXPLORATORY."
         }
       },
       {
@@ -1447,22 +1529,23 @@
           "paradigm": "KU-[26] (A9, A25, A16/A19/A22)",
           "tier": "EXPLORATORY",
           "anchor_class": "E2_TARGETED_ZERO_CIRCULARITY",
-          "working_reading": "ku-ni?-te (or ku-ro?-te)",
-          "root": "k-h-n-t (under ni?) vs. k-l-l (under ro?)",
+          "working_reading": "ku-ro?-te (co-lead: ku-pa₃?-te; positional rival: ku-re?-te)",
+          "root": "k-l-l (if ro?) or k-p-r / g-b-r (if pa₃?) or k-r-t (if re?)",
           "linear_a_parallels": [
-            "KH 92 KU-NI-TE (SPECULATIVE 0.3, right edge flagged [0, 1] in SigLA)",
-            "HT/KH/ZA KU-RO (CONFIRMED 'total', 37x)"
+            "HT / KH / ZA KU-RO (CONFIRMED 'total, whole', 38x; ro-te 1x in Pure LA)",
+            "HT / PH KU-PA₃-NU & KU-PA₃-NA-TU (ku-pa₃ 12x in Pure LA, co-lead parallel)",
+            "KH 92 KU-NI-TE (SPECULATIVE 0.3, right edge flagged [0, 1] in SigLA; non-bijective if PD 18 = ni?)"
           ],
           "ch_lexicon_crossrefs": [],
           "ane_comparanda": {
-            "Ugaritic": "khn (I) 'priest' (masculine only at Ugarit: sg. khn, pl. khnm, rb khnm 'high priest', RS Akk. LÚ.SANGA; DULAT 428–429)",
-            "Phoenician / Punic / Hebrew": "DNWSI 490 khn1 m. 'priest', f. 'priestess' (Punic khnt Krahmalkov 2000: 224, supplying both f. -t and ū vocalization kūhen); Heb. kōhēn (HALOT 461)"
+            "Semitic (PD 26 = ro? primary / pa₃? co-lead)": "Paired with A25 KU-RO-KA in the 4/4 -TE <-> -KA suffix alternation and Side A's threefold stroked refrain A16/A19/A22 [02]-KA-KU-RO/. Under primary PD 26 = ro? (ku-ro 38x, B11 ro-su 2x), aligns with Semitic √k-l-l (*kullat- 'totality, whole offering', HALOT 479, CAD K 504 kullatu; Minoan KU-RO). Co-lead PD 26 = pa₃? (ku-pa₃ 12x) compares √k-p-r 'atonement, cultic purification' (HALOT 493–495; CAD K 178 kapāru) or √g-b-r.",
+            "Non-bijective priestess rival (PD 26 = ni?)": "Rival: assigning ni? to PD 26 (shifting PD 18 to za?) reads KU-NI-TE beside Punic khnt 'priestess' (DNWSI 490; Krahmalkov 2000, 224; Ugaritic masc. khn, DULAT 428–429), forfeiting B23 TI-NI-TE, B14 KI-TA-NI, and B6 KI-NA-NI-TA₂/."
           },
           "symmetric_rivals": {
             "Hittite": "KUB 29.50 i-ku-ni-it / pa-an-ku-ni-it (-it instrumental)",
             "Luwian / Egyptian / Hattic": "Luwian kn (#770, d*=0.2, p=0.453); Egyptian kn (#2913, p=0.547); Hattic kmt (#100, p=0.226)"
           },
-          "caveats": "PD 26 is strictly binary between ro? and ni? in M5; KH 92 KU-NI-TE is itself SPECULATIVE (0.3) with uncertain right boundary (sigla_word_flag [0, 1]); Bronze Age Ugaritic attests only masculine khn; Shoresh knt UNINFORMATIVE (p = 0.614)."
+          "caveats": "With ni? claimed by PD 18, PD 26 splits between ro? (ku-ro 38x, B11 ro-su 2x) and co-lead pa₃? (ku-pa₃ 12x), with re? (L1 = 0.09, ku-re 6x) held by OPEN PD 39. Strictly EXPLORATORY."
         }
       },
       {
@@ -1491,6 +1574,27 @@
           "confidence": "EXPLORATORY",
           "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
           "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
+        },
+        "exploratory_comparanda": {
+          "paradigm": "PD 41 (FLUTE) -DA-TE Frame: [02]-KA-[41]-DA-TE (A10; cf. A11, A27 NA-DA-TE/)",
+          "tier": "EXPLORATORY",
+          "anchor_class": "E2_STRUCTURAL_CEILING_CONTROL",
+          "working_reading": "[02]-ka?-[41]-da-te (unfrozen 2-token ceiling; non-bijective parallel: ...-si?-da-te)",
+          "root": "open (PD 41 FLUTE unfrozen at n = 2; rival ṣ-y-d / k-š-d if non-bijective si?)",
+          "linear_a_parallels": [
+            "ARKH 2 .1 SI-DA-TE (intact tablet heading over must list; exact -SI-DA-TE match)",
+            "HT 12 QA-TI-DA-TE (sole other Linear A word ending in -DA-TE)",
+            "HT 86 / 95 / 106 MI-NU-TE (parallel for A11 [01]-mi?-ne?-ti if PD 41 = mi?)"
+          ],
+          "ch_lexicon_crossrefs": [],
+          "ane_comparanda": {
+            "Bijection ceiling control (PD 41 unfrozen at n = 2)": "Giving si? to 15-token PD 27 (HIDE) leaves 2-token PD 41 (A10 [02]-KA-[41]-DA-TE, A11 DE-[41]-NE-TI) unfrozen at the same 2-token ceiling as PD 20 (DOLIUM). Four collision-free CV values hit 2/2 Pure Linear A bigrams on A10 (u? +1.49, qa? +1.15, ru? +0.84, du? +0.14), none yet cross-locked on A11 DE-[41]-NE-TI.",
+            "Non-bijective Arkhanes parallel (PD 41 = si? / mi?)": "Rival: if si? were shared or PD 27 took ru?, KA-SI-DA-TE would reproduce intact Arkhanes Linear A ARKH 2 .1 SI-DA-TE 'provisions' (BDB 845 ṣêdāh; DULAT 578 mṣd/ṣd) and Akkadian kašādu (CAD K 271), while mi? (*ḥemdat, DULAT 357) is claimed by PD 25."
+          },
+          "symmetric_rivals": {
+            "Luwian / Hattic / Egyptian": "Rival: on s-d-t, Luwian *sitta- and four Egyptian stt roots provide controls; under mi?, Luwian *humid(a/i)-, Hattic kimut, and Egyptian ḥmt compete. Statistical #1 ri? is saturated across all five families and taken by PD 37."
+          },
+          "caveats": "PD 41 appears only twice (A10, A11) and is held unfrozen so a 2-token sign never displaces 15-token PD 27 = si?. Strictly EXPLORATORY."
         }
       },
       {
@@ -1599,26 +1703,26 @@
           "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
         },
         "exploratory_comparanda": {
-          "paradigm": "[27]-MI-TA-NA-[18] (A14, A20)",
+          "paradigm": "[27]-MI-[10]-NA-NI (A14, A20)",
           "tier": "EXPLORATORY",
           "anchor_class": "E2_TARGETED_ZERO_CIRCULARITY",
-          "working_reading": "[HEAD]-si?-mi?-ta?-na-[18]",
-          "root": "ś-y-m / š-m-t",
+          "working_reading": "[02]-si?-mi?-zu?-na-ni? (Cretan-synced Fork Beta rival: [02]-si?-mi?-ta?-na-ni?)",
+          "root": "w-z-n (*mīzān-) or z-w-n (*māzôn, Fork Alpha PD 10 = zu?); rival ś-y-m / š-m-t (Fork Beta PD 10 = ta?)",
           "linear_a_parallels": [
-            "HT 96a SI-MI-TA (SPECULATIVE, Amorite f. PN Śīmat on √ś-y-m, standing on the same tablet as I-TI-TI-KU-NI)"
+            "HT 140 *86-SỊ-NI -> MI-SI-NI ('scales, weighed allocation', DULAT 599–600 mznm; supports √w-z-n under PD 10 = AB 79 zu?)",
+            "HT 96a.2 SI-MI-TA (SPECULATIVE, Amorite f. PN Śīmat on √ś-y-m; supports Cretan-synced Fork Beta PD 10 = CH 049 ta?)"
           ],
           "ch_lexicon_crossrefs": [
             "CHIC_129 A-MI*-TA*/TI* (042-040-049, SPECULATIVE in cretan_hieroglyphic_lexicon.json)"
           ],
           "ane_comparanda": {
-            "Akkadian": "šimtu (Mari/MA simtu) 'mark, divine ownership mark, paint/glue' (OAkk./OB+, CAD Š/3 9–11; ARM 24 260:43 šimtam ša DN; RAcc. 14 ii 29 ritual kettledrum)",
-            "Amorite": "Śīmat (Gelb no. 5893, √ś-y-m 'place, fix', cited in LA HT 96a SI-MI-TA)",
-            "Ugaritic": "šmt (I) 'fat, grease', šmt (II) 'reddish shade' (DULAT 818–819); cf. /ṣ-m-t/ 'destroy' (DULAT 775–776)"
+            "Fork Alpha—Held-Source OPEN PD 10 = AB 79 zu? (zero ta? collision with B14 PD 14 = AB 59 ta?)": "Preserves both published OPEN equations (PD 10 = AB 79 zu?, Montecchi et al. 2024, 280; PD 14 = AB 59 ta?, Younger in Meissner & Salgarella 2024, Table 7.1, 145) with zero overrides, hitting si-mi (2x), zu-na (1x), and na-ni (1x) in Pure Linear A and closing with 1cs -NA-NI (-anni/-nā-nī). With PD 27 = si? (ša-/š-), MI-ZU-NA- aligns with Semitic √w-z-n (*mīzān- 'scales, weighed temple allocation', Ugaritic mzn/mznm, DULAT 599–600; 1 Semitic root vs. 0 Luwian, Hurrian, Egyptian, or Hattic hits; cf. HT 140 MI-SI-NI) or √z-w-n (*māzôn 'temple food provisions', BDB 265; Akkadian zanānu B, CAD Z 43—the exact provisioning root of A2 ZA-NE-KA and B10 TI-ZA-NE-TE).",
+            "Fork Beta—Cretan-Synced Rival PD 10 = CH 049 ta? (with PD 14 moved to ru?)": "Rival: reading PD 10 as Cretan Hieroglyphic 049 arrow ta? hits 4/4 Pure Linear A bigrams (si-mi, mi-ta, ta-na, na-ni; 76.1% / +0.387 global unique-bigram PMI vs. 74.6% / +0.277), extending HT 96a.2 SI-MI-TA (√ś-y-m 'place, decree'; Akkadian šimtu, CAD Š/3 9–11) + 1cs -anni, at the cost of displacing B14 KI-TA-NI (*kitn- 'linen') to KI-RU-NI (CAD K 411 kirû 'orchard')."
           },
           "symmetric_rivals": {
-            "Luwian / Hurrian / Egyptian / Hattic": "0 exact 3-syllable matches for si-mi-ta"
+            "Luwian / Hurrian / Egyptian / Hattic": "Zero non-Semitic 5-family matches on either m-z-n (*mīzān-, 1 Semitic / 0 non-Semitic) or 3-syllable si-mi-ta."
           },
-          "caveats": "Repeated verbatim at A20; contingent on three exploratory/speculative values (27=si?, 25=mi?, 10=ta?); PD 18 = za? collapses without CH-42 (Pure LA-Blind prefers u?); strictly EXPLORATORY."
+          "caveats": "Repeated verbatim at A20; documents the clean Fork Alpha (10 = zu?, 14 = ta?, zero held-source overrides, mi-zu 0x in LA) vs. Fork Beta (10 = CH 049 ta?, 14 = ru?, 4/4 LA bigrams) trade-off. Strictly EXPLORATORY."
         }
       },
       {
@@ -1672,19 +1776,20 @@
           "paradigm": "KU-[26] (A9, A25, A16/A19/A22)",
           "tier": "EXPLORATORY",
           "anchor_class": "E2_TARGETED_ZERO_CIRCULARITY",
-          "working_reading": "[HEAD]-ka?-ku-ni?/ (refrain 1/3)",
-          "root": "k-h-n (under ni?) vs. k-l-l (under ro?)",
+          "working_reading": "[02]-ka?-ku-ro?/ (co-lead: [02]-ka?-ku-pa₃?/; positional rival: [02]-ka?-ku-re?/)",
+          "root": "k-l-l (if ro?) or k-p-r / g-b-r (if pa₃?)",
           "linear_a_parallels": [
-            "KH 92 KU-NI-TE (SPECULATIVE 0.3)"
+            "HT / KH / ZA KU-RO (CONFIRMED 'total, whole', 38x)",
+            "HT / PH KU-PA₃-NU (ku-pa₃ 12x, co-lead parallel)"
           ],
           "ch_lexicon_crossrefs": [],
           "ane_comparanda": {
-            "Semitic": "Period-3 Side A liturgical refrain (repeated verbatim at A19, A22); genre favors a [HEAD]-marked human/sacral title (cf. DULAT 428–429, DNWSI 490) over accounting total ku-ro."
+            "Semitic": "Period-3 Side A liturgical refrain (repeated verbatim at A19 and A22), pairing [02]-KA- with the KU-RO / KU-PA₃ stem of A9 (-TE) and A25 (-KA); compares *kull- 'whole/complete offering' (HALOT 479; CAD K 504) or √k-p-r 'purification/atonement' (HALOT 493–495)."
           },
           "symmetric_rivals": {
             "Hattic / Hittite": "If PD 02 = a rather than [HEAD], stacked a-ka- prefix aligns typologically with Hattic rather than NWS; see A9."
           },
-          "caveats": "Same PD 26 ro?/ni? binary, PD 02 [HEAD]/a- fork, and KH 92 caveats as A9."
+          "caveats": "Same PD 26 ro? / pa₃? split and PD 02 [02] prefix frame as A9. Strictly EXPLORATORY."
         }
       },
       {
@@ -1722,7 +1827,7 @@
           "paradigm": "PD 37 = ri? (B3, A17/A29)",
           "tier": "EXPLORATORY",
           "anchor_class": "E2_TARGETED_ZERO_CIRCULARITY",
-          "working_reading": "[HEAD]-ka?-[27]-[27]-te-ri?-[21]",
+          "working_reading": "[02]-ka?-si?-si?-te-ri?-[21] (co-lead rival: [02]-ka?-ru?-ru?-te-ri?-[21])",
           "root": null,
           "linear_a_parallels": [
             "PK Za 11 PI-TE-RI (CANDIDATE, dedicant PN Piṭrī)",
@@ -1738,7 +1843,7 @@
           "symmetric_rivals": {
             "Aegean / Hurrian / Luwian": "Long 7-sign compound with C1-C1 gemination ([27]-[27]) and unread final PD 21 (n=2); non-Semitic substrate remains open"
           },
-          "caveats": "Repeated verbatim at A29; PD 27 (ki?/si?) and PD 21 remain unread; strictly EXPLORATORY.",
+          "caveats": "Repeated verbatim at A29; locking PD 27 = si? and PD 37 = ri? vocalizes 5 of 6 non-prefix signs ([02]-KA-SI-SI-TE-RI-[21], consecutive geminate SI-SI before -TE-RI-), while final 2-token PD 21 (COMB) remains unfrozen. Strictly EXPLORATORY.",
           "dual_gate_gemination_audit": "Third Disc consecutive-sign geminate stem alongside B13 MA-[24]-[24]-[20]-TE and A4 MA-MA-PI (cf. 24 intact X-X words in Pure LA-All). Dual-Gate (Pure LA-All + LA-All+CH-14 Firm, 0 SPECULATIVE CH-42): PD 37 PAPYRUS locks onto #1 ri (+7.36 LA / +6.99 LA+CH, 4/4, +4.96 PMI margin over #2 zu +2.40/+2.13). PD 27 HIDE (8 fixed anchors across 12 groups: ka-[27] 3x, [27]-te 2x, [27]-ra2 2x, [27]-pi 1x) yields #1 ru (+7.81/+7.17, 7/8), #2 ju (+7.17/+6.52, 7/8), #3 ki (+4.52/+3.78, 8/8, L1=0.43), #4 si (+4.42/+3.68, 8/8, L1=0.51), #6 ta (+2.76/+2.02, 8/8, L1=0.32). Under 8/8-hit PD 27 = si? + PD 37 = ri?, A17/A29 reads [02]-KA-si?-si?-TE-ri?-[21] (with A6/B2 si?-RA2-TI-KA/-TE, B22 si?-PI-NA-[25]), while ki (8/8) and ru (7/8) remain open rivals and PD 21 has 0 fixed anchors."
         }
       },
@@ -1818,10 +1923,10 @@
           "paradigm": "KU-[26] (A9, A25, A16/A19/A22)",
           "tier": "EXPLORATORY",
           "anchor_class": "E2_TARGETED_ZERO_CIRCULARITY",
-          "working_reading": "[HEAD]-ka?-ku-ni?/ (refrain 2/3)",
-          "root": "k-h-n (under ni?) vs. k-l-l (under ro?)",
+          "working_reading": "[02]-ka?-ku-ro?/ (co-lead: [02]-ka?-ku-pa₃?/; positional rival: [02]-ka?-ku-re?/)",
+          "root": "k-l-l (if ro?) or k-p-r / g-b-r (if pa₃?)",
           "linear_a_parallels": [
-            "KH 92 KU-NI-TE (SPECULATIVE 0.3)"
+            "HT / KH / ZA KU-RO (CONFIRMED 'total, whole', 38x)"
           ],
           "ch_lexicon_crossrefs": [],
           "ane_comparanda": {
@@ -1863,24 +1968,24 @@
           "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
         },
         "exploratory_comparanda": {
-          "paradigm": "[27]-MI-TA-NA-[18] (A14, A20)",
+          "paradigm": "[27]-MI-[10]-NA-NI (A14, A20)",
           "tier": "EXPLORATORY",
           "anchor_class": "E2_TARGETED_ZERO_CIRCULARITY",
-          "working_reading": "[HEAD]-si?-mi?-ta?-na-[18]",
-          "root": "ś-y-m / š-m-t",
+          "working_reading": "[02]-si?-mi?-zu?-na-ni? (Cretan-synced Fork Beta rival: [02]-si?-mi?-ta?-na-ni?)",
+          "root": "w-z-n (*mīzān-) or z-w-n (*māzôn, Fork Alpha PD 10 = zu?); rival ś-y-m / š-m-t (Fork Beta PD 10 = ta?)",
           "linear_a_parallels": [
-            "HT 96a SI-MI-TA (SPECULATIVE)"
+            "HT 140 MI-SI-NI & HT 96a SI-MI-TA (see A14)"
           ],
           "ch_lexicon_crossrefs": [
             "CHIC_129 A-MI*-TA*/TI* (042-040-049, SPECULATIVE)"
           ],
           "ane_comparanda": {
-            "Akkadian / Amorite / Ugaritic": "Verbatim repeat of A14 (see A14)."
+            "Fork Alpha & Fork Beta": "Verbatim repeat of A14 with final 1cs -NA-NI (see A14)."
           },
           "symmetric_rivals": {
             "Luwian / Hurrian / Egyptian / Hattic": "Same as A14."
           },
-          "caveats": "Same caveats as A14."
+          "caveats": "Same Fork Alpha (10 = zu?, 14 = ta?) vs. Fork Beta (10 = ta?, 14 = ru?) trade-off as A14. Strictly EXPLORATORY."
         }
       },
       {
@@ -1934,10 +2039,10 @@
           "paradigm": "KU-[26] (A9, A25, A16/A19/A22)",
           "tier": "EXPLORATORY",
           "anchor_class": "E2_TARGETED_ZERO_CIRCULARITY",
-          "working_reading": "[HEAD]-ka?-ku-ni?/ (refrain 3/3)",
-          "root": "k-h-n (under ni?) vs. k-l-l (under ro?)",
+          "working_reading": "[02]-ka?-ku-ro?/ (co-lead: [02]-ka?-ku-pa₃?/; positional rival: [02]-ka?-ku-re?/)",
+          "root": "k-l-l (if ro?) or k-p-r / g-b-r (if pa₃?)",
           "linear_a_parallels": [
-            "KH 92 KU-NI-TE (SPECULATIVE 0.3)"
+            "HT / KH / ZA KU-RO (CONFIRMED 'total, whole', 38x)"
           ],
           "ch_lexicon_crossrefs": [],
           "ane_comparanda": {
@@ -1979,6 +2084,24 @@
           "confidence": "EXPLORATORY",
           "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
           "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
+        },
+        "exploratory_comparanda": {
+          "paradigm": "Circumfixed 7-Sign Bridge: [02]-KA-[27]-[14]-[32]-NI-[27] (A23)",
+          "tier": "EXPLORATORY",
+          "anchor_class": "E2_STRUCTURAL_CEILING_CONTROL",
+          "working_reading": "[02]-ka?-si?-ta?-[32]-ni?-si? (co-lead rival: [02]-ka?-ru?-ta?-[32]-ni?-ru?)",
+          "root": "open (PD 32 DOVE unfrozen at 5-neighbor ceiling)",
+          "linear_a_parallels": [
+            "Anchors PD 27 = si? (ka-si 1x, si-ta 3x) and PD 14 = ta? around unfrozen ceiling sign PD 32 (DOVE)"
+          ],
+          "ch_lexicon_crossrefs": [],
+          "ane_comparanda": {
+            "Structural frame": "Seven-sign group framed by repeating PD 27 ([02]-KA-[27]-...-[27]) around PD 14 = ta? (or nu?), PD 32 (DOVE), and PD 18 = ni?. Across PD 32's five anchored neighbors (ka-X, X-na, ta-X, X-ni, te-X on A12, A23, B16), only ri scores positive (5/5, +1.62), colliding with PD 37 = ri?, while collision-free zu? hits 3/5 (-1.58)."
+          },
+          "symmetric_rivals": {
+            "All families": "Unresolved medial PD 32 leaves A23 lexically open across Semitic, Anatolian, Hurrian, Hattic, and Egyptian."
+          },
+          "caveats": "Recorded as a structural and syllabotactic control bridging PD 27, PD 14, PD 32, and PD 18 without forcing a lexical gloss. Strictly EXPLORATORY."
         }
       },
       {
@@ -2005,6 +2128,25 @@
           "confidence": "EXPLORATORY",
           "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
           "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
+        },
+        "exploratory_comparanda": {
+          "paradigm": "Mesara NU-NI- Frame & Hapax PD 17 (LID): [06]-NI-[17]-DA/ (A24; cf. A8)",
+          "tier": "EXPLORATORY",
+          "anchor_class": "E2_STRUCTURAL_CEILING_CONTROL",
+          "working_reading": "nu?-ni?-[17]-da/ (rival: ru?-ni?-[17]-da/)",
+          "root": "open (PD 17 LID hapax unfrozen)",
+          "linear_a_parallels": [
+            "PL Zf 1 TA-NU-NI-KI-NA · NI-NU-NI (Platanos silver pin, 10 km from Phaistos, attesting nu-ni and nu-ni-ki)",
+            "HT 27a.7 KI-DA & HT 25a RU-NI (local Mesara parallels for ki-da and ru-ni)"
+          ],
+          "ch_lexicon_crossrefs": [],
+          "ane_comparanda": {
+            "Structural and regional frame": "Pairs initial PD 06 (nu?/ru?) + PD 18 (ni?) with final stroked PD 19 (DA), sandwiching hapax PD 17 (LID) in NI-[17]-DA. Every 2/2 Linear A bigram bridge (mi, ki, ta, ti, na, ja, sa) belongs to an already-assigned value—ki would reproduce Platanos NU-NI-KI + HT 27a KI-DA yet collides with PD 16 = ki?, while collision-free su? hits 1/2 (ni-su 5x, su-da 0)."
+          },
+          "symmetric_rivals": {
+            "All families": "Hapax PD 17 prevents root assignment across Semitic, Luwian, Hurrian, Hattic, and Egyptian."
+          },
+          "caveats": "PD 17 (n = 1) stays unresolvable; A24 is documented for its nu?-ni?- opening shared with A8 and Platanos PL Zf 1. Strictly EXPLORATORY."
         }
       },
       {
@@ -2034,19 +2176,20 @@
           "paradigm": "KU-[26] (A9, A25, A16/A19/A22)",
           "tier": "EXPLORATORY",
           "anchor_class": "E2_TARGETED_ZERO_CIRCULARITY",
-          "working_reading": "ku-ni?-ka? (or ku-ro?-qe)",
-          "root": "k-h-n (under ni?) vs. k-l-l (under ro?)",
+          "working_reading": "ku-ro?-ka? (co-lead: ku-pa₃?-ka?; positional rival: ku-re?-ka?)",
+          "root": "k-l-l (if ro?) or k-p-r / g-b-r (if pa₃?)",
           "linear_a_parallels": [
-            "KH 92 KU-NI-TE (SPECULATIVE 0.3)"
+            "HT / KH / ZA KU-RO (CONFIRMED 'total, whole', 38x)",
+            "HT / PH KU-PA₃-NU (ku-pa₃ 12x, co-lead parallel)"
           ],
           "ch_lexicon_crossrefs": [],
           "ane_comparanda": {
-            "Semitic": "-12 counterpart to A9 ku-[26]-te in the 4/4 -12 <-> -35 suffix alternation (see A9; DULAT 428–429, DNWSI 490)."
+            "Semitic": "-KA counterpart to A9 KU-RO-TE / KU-PA₃-TE in the 4/4 -KA <-> -TE suffix alternation (see A9)."
           },
           "symmetric_rivals": {
             "Hittite / Luwian / Egyptian / Hattic": "Same symmetric rivals and caveats as A9."
           },
-          "caveats": "Same PD 26 ro?/ni? binary and KH 92 caveats as A9."
+          "caveats": "Same PD 26 ro? / pa₃? split as A9. Strictly EXPLORATORY."
         }
       },
       {
@@ -2078,8 +2221,8 @@
           "paradigm": "PD 13-[01] Side A Inclusio & B19 MA-I-[13] (A1, A26, A30, B7, B8, B19)",
           "tier": "EXPLORATORY",
           "anchor_class": "E2_STRIKE2_STRUCTURAL_MORPHOLOGY",
-          "working_reading": "[02]-ka?-[13]-[01]",
-          "root": "p-d-y (only if H1 PA-DE; open)",
+          "working_reading": "[02]-ka?-pa?-de?",
+          "root": "p-d-y ('redeem, ransom'; inflecting verbal/participial stem)",
           "linear_a_parallels": [
             "Linear B Knossos pa-de (5 tablets: KN Fp(1) 1+31 .4 pa-de OLE S 1 between di-ka-ta-jo di-we and pa-si-te-o-i; KN Fp(1) 48 .2 pa-de , S 1 qe-ra-si-ja S 1 pa-si-te-o-i S 1̣; KN Fs 8; KN C 394; KN Ga(3) 456) + explicit dative pa-de-i (KN Ga(4) 953[+]955 .2) — major non-Greek Knossian deity",
             "Linear A HT 9a/b, 122a PA-DE (SPECULATIVE, Padī √p-d-y 'redeemer', wine recipient) — viable only as an inflecting relational epithet, not a bare DN",
@@ -2087,12 +2230,12 @@
           ],
           "ch_lexicon_crossrefs": [],
           "ane_comparanda": {
-            "Ugaritic / Aegean (H1 syllabogram vs. H2 VIR classifier)": "Takes [02]-KA- without -[18]. Under H1, cf. DULAT 653–654 /p-d-y/ 'to redeem' (GN/PN pdy) if PA-DE; under H2, PD 01 functions as AB 100 VIR post-determinative/logogram (ref. Egyptian/Anatolian classifiers)."
+            "Northwest Semitic / Aegean (PD 13 = pa?, PD 01 = de?)": "Un-suffixed [02]-KA-prefixed stem of the A1/A30 Side A inclusio paradigm (ka-pa 7x, pa-de 3x in Pure Linear A; #1/812 CV pair). Aligns with Semitic √p-d-y 'redeem, ransom' (DULAT 653–654; HALOT 914; CAD P 10); see A1 and B15."
           },
           "symmetric_rivals": {
             "Luwian / Hurrian / Egyptian": "Luwian *pad(a/i)- 'foot' (#1190/1196); Hurrian šid- 'curse' (#828); Egyptian sd 'clothed' (#101)"
           },
-          "caveats": "Dual-Gate audit (Pure LA-All + CH-14 Firm, 0 SPECULATIVE CH-42): PD 13 hits 4/4 fixed left anchors (#1 se +4.70/+4.33, #2 nu +4.41/+4.04, #3 pa +3.93/+3.56 [ka-pa 7x], #4 ru +2.23/+1.86, #6 ta +2.06/+1.70 [L1=0.25]); PD 01 touches 0/11 fixed anchors (63.6% final: se 0.11, ju/me 0.16, re/ne 0.21, de 0.44); PD 18 (12 tokens, 0% initial) scores #1 u (+11.36/+10.81, 6/7) as a high-frequency bound enclitic. Affixal falsifier on a bare proper name: [13]-[01] alternates between [02]-KA-...-[18] (A1) and [15]-TI-...-[18] (B8), takes compound suffix -[39]-[33] (B7, shared with B16), and drops [01] in B19 MA-I-[13]—ruling out an uninflecting DN and leaving two co-leads: (i) logogram PD 01 = AB 100 VIR in an inflecting agentive title (explaining B15 MA-di?-[01] <-> LA MA-DI and 0/11 fixed anchors, with A11 logogram-initial) vs. (ii) a fully inflected verbal/nominal stem (or relational epithet PA-DE 'redeemer/lord'). Strictly EXPLORATORY."
+          "caveats": "Same inflecting-stem morphology and B19 MA-I-PA split caveat as A1. Strictly EXPLORATORY."
         }
       },
       {
@@ -2199,7 +2342,7 @@
           "paradigm": "PD 37 = ri? (B3, A17/A29)",
           "tier": "EXPLORATORY",
           "anchor_class": "E2_TARGETED_ZERO_CIRCULARITY",
-          "working_reading": "[HEAD]-ka?-[27]-[27]-te-ri?-[21]",
+          "working_reading": "[02]-ka?-si?-si?-te-ri?-[21] (co-lead rival: [02]-ka?-ru?-ru?-te-ri?-[21])",
           "root": null,
           "linear_a_parallels": [
             "PK Za 11 PI-TE-RI (CANDIDATE)",
@@ -2243,8 +2386,8 @@
           "paradigm": "PD 13-[01] Side A Inclusio & B19 MA-I-[13] (A1, A26, A30, B7, B8, B19)",
           "tier": "EXPLORATORY",
           "anchor_class": "E2_STRIKE2_STRUCTURAL_MORPHOLOGY",
-          "working_reading": "[13]-[01]",
-          "root": "p-d-y (only if H1 PA-DE; open)",
+          "working_reading": "pa?-de?",
+          "root": "p-d-y ('redeem, ransom'; inflecting verbal/participial stem)",
           "linear_a_parallels": [
             "Linear B Knossos pa-de (5 tablets: KN Fp(1) 1+31 .4 pa-de OLE S 1 between di-ka-ta-jo di-we and pa-si-te-o-i; KN Fp(1) 48 .2 pa-de , S 1 qe-ra-si-ja S 1 pa-si-te-o-i S 1̣; KN Fs 8; KN C 394; KN Ga(3) 456) + explicit dative pa-de-i (KN Ga(4) 953[+]955 .2) — major non-Greek Knossian deity",
             "Linear A HT 9a/b, 122a PA-DE (SPECULATIVE, Padī √p-d-y 'redeemer', wine recipient) — viable only as an inflecting relational epithet, not a bare DN",
@@ -2252,12 +2395,12 @@
           ],
           "ch_lexicon_crossrefs": [],
           "ane_comparanda": {
-            "Ugaritic / Aegean (H1 syllabogram vs. H2 VIR classifier)": "Closes Side A as bare stem (inclusio with A1). Under H1, cf. DULAT 653–654 /p-d-y/ 'to redeem' (GN/PN pdy) if PA-DE; under H2, PD 01 functions as AB 100 VIR post-determinative/logogram (ref. Egyptian/Anatolian classifiers)."
+            "Northwest Semitic / Aegean (PD 13 = pa?, PD 01 = de?)": "Closes Side A's penultimate slot as the bare two-sign stem PA-DE (inclusio with A1 [02]-KA-PA-DE-NI/), matching intact Hagia Triada Linear A HT 9a, 9b, and 122a PA-DE (3x) and Semitic √p-d-y 'redeem, ransom' (DULAT 653–654); Knossos Linear B pa-de / pa-de-i (KN Fp 1.4, 48.2; Ga 953.2) compares as a cognate Cretan cultic epithet, while B19 MA-I-PA rules out an uninflected frozen proper divine name."
           },
           "symmetric_rivals": {
             "Luwian / Hurrian / Egyptian": "Luwian *pad(a/i)- 'foot' (#1190/1196); Hurrian šid- 'curse' (#828); Egyptian sd 'clothed' (#101)"
           },
-          "caveats": "Dual-Gate audit (Pure LA-All + CH-14 Firm, 0 SPECULATIVE CH-42): PD 13 hits 4/4 fixed left anchors (#1 se +4.70/+4.33, #2 nu +4.41/+4.04, #3 pa +3.93/+3.56 [ka-pa 7x], #4 ru +2.23/+1.86, #6 ta +2.06/+1.70 [L1=0.25]); PD 01 touches 0/11 fixed anchors (63.6% final: se 0.11, ju/me 0.16, re/ne 0.21, de 0.44); PD 18 (12 tokens, 0% initial) scores #1 u (+11.36/+10.81, 6/7) as a high-frequency bound enclitic. Affixal falsifier on a bare proper name: [13]-[01] alternates between [02]-KA-...-[18] (A1) and [15]-TI-...-[18] (B8), takes compound suffix -[39]-[33] (B7, shared with B16), and drops [01] in B19 MA-I-[13]—ruling out an uninflecting DN and leaving two co-leads: (i) logogram PD 01 = AB 100 VIR in an inflecting agentive title (explaining B15 MA-di?-[01] <-> LA MA-DI and 0/11 fixed anchors, with A11 logogram-initial) vs. (ii) a fully inflected verbal/nominal stem (or relational epithet PA-DE 'redeemer/lord'). Strictly EXPLORATORY."
+          "caveats": "Same #1/812 Pure Linear A pair lock and B19 MA-I-PA morphological split caveat as A1. Strictly EXPLORATORY."
         }
       },
       {
@@ -2312,6 +2455,25 @@
           "confidence": "EXPLORATORY",
           "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
           "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
+        },
+        "exploratory_comparanda": {
+          "paradigm": "PD 40 (OX BACK) Side B Opener: [02]-KA-SA-[40]-TI (B1; cf. A2/B10, B11, A11)",
+          "tier": "EXPLORATORY",
+          "anchor_class": "E1_HELD_SOURCE_1SLOT_CROSSWORD",
+          "working_reading": "[02]-ka?-sa?-ne?-ti (falsifies pa, pu, wa)",
+          "root": "open (k-s-n / s-n-t balanced across families; k-s-p and k-s-w falsified)",
+          "linear_a_parallels": [
+            "HT 10b KA-SA-RU (lexical rival only; PD 40 = ru fails ru-ti 0/2 on B1 and A11)"
+          ],
+          "ch_lexicon_crossrefs": [],
+          "ane_comparanda": {
+            "Cross-word constraint (PD 40 = ne?)": "Sole [02]-KA- opener on Side B. Across all five anchored neighbors of PD 40, pa, pu, and wa score 0/5, falsifying k-s-p 'silver' (DULAT 460) and kašāpu (CAD K 284) as well as k-s-w 'garment'. After PD 25 claims mi?, ne? is the strongest cross-word survivor (4/5), locking #1 on B11 [02]-NI-TA-NE and hitting A2/B10 TA-NE/DI-NE, though KA-SA-NE-TI stays lexically open.",
+            "Semitic rivals (PD 40 = u? / ru?)": "Rival: u? (4/5, misses B1 sa-u) compares Akkadian kusītu 'elaborate garment' (CAD K 585) and *qaṣīʿat- 'cassia', competing with PD 18; lexical rival ru? echoes HT 10b KA-SA-RU and Ugaritic kṯrt 'Kōṯarāti' (DULAT 467) yet fails ru-ti twice."
+          },
+          "symmetric_rivals": {
+            "Luwian / Hurrian / Hattic / Egyptian": "Under ne?, k-s-n and s-n-t split evenly across families: Luwian *husan- and *zanta, Hurrian šindi, Hattic kuzan, and Egyptian qsn/snt. No single language family wins B1 lexically."
+          },
+          "caveats": "PD 40 splits across Side A (qe) and Side B (ne); qe? misses B10 qe-te and collides with Davis's open PD 12 = qe. Retaining B1 as lexically open records the clean falsification of pa, pu, and wa without forcing a gloss. Strictly EXPLORATORY."
         }
       },
       {
@@ -2343,8 +2505,8 @@
           "paradigm": "RA2-TI (B30, A3/B20, B24, A6, B2)",
           "tier": "EXPLORATORY",
           "anchor_class": "E1_HELD_SOURCE_ADOPTED_WITH_27",
-          "working_reading": "[27]-ra2-ti-te",
-          "root": "r-ṣ-y (if R-class) or y-l-d (if /la/)",
+          "working_reading": "si?-ra₂-ti-te (co-lead rival: ru?-ra₂-ti-te)",
+          "root": "r-ṣ-y (with š-/ša- prefix if si?, or lū-/l- prefix if ru?)",
           "linear_a_parallels": [
             "IO Za 2 TA-NA-RA-TE-U-TI-NU (PROBABLE)"
           ],
@@ -2352,12 +2514,12 @@
             "CHIC_264 RA*-TI* (013-050, UNASSIGNED)"
           ],
           "ane_comparanda": {
-            "Semitic": "-TE counterpart to A6 [27]-ra2-ti-qe/ka? (see A6, B30)."
+            "Semitic": "-TE counterpart to A6 SI-RA₂-TI-KA (see A6, B30): reads relative/determinative ša- + *raṣât-te (or Š-causative) under primary PD 27 = si?. Rival: lū-raṣât-te / lərāṣôn under co-lead PD 27 = ru?."
           },
           "symmetric_rivals": {
             "Hattic / Hurrian": "Same typological controls as A6."
           },
-          "caveats": "PD 27 unread; PD 45 /la/ vs. /ra/ fork applies.",
+          "caveats": "Same PD 27 = si? bijection lock (rival ru?) and PD 45 /r ~ l/ bivalence as A6. Strictly EXPLORATORY.",
           "fork_a_ab76_audit": "Fork A resolved from Linear A internal evidence: full AB 76 (RA2) concordance (20 words, 51 tokens) already splits 21 /r(r)/ tokens (SA-RA2 20x CANDIDATE šarra √š-r-r; A-SA-RA2 1x CANDIDATE ʾasāra √ʾ-s-r) vs. 16 /l(l)/ tokens (QE-RA2-U 3x, QA-RA2-WA 1x, PU-RA2 2x CANDIDATE; I-RA2 8x, O-RA2-DI-NE 1x, RA2-RO-RE 1x SPECULATIVE), paralleling Eblaite Vocabolario di Ebla cross-MS liquid overlap (Kogan & Krebernik 2021: 713–717; Peust 2014: 135–145) and authorizing R-class /r/ (√r-ṣ-y, HALOT 1280–1281, DULAT 737 /r-š-y/) alongside strict /l/ (DULAT 948–949 /y-l-d/; note DULAT m-l-t = 0 hits, l-t = '?' p. 501). Primary GORILA I pp. 174–175 audit of HT 108 .3 falsifies MA/TI-RA2-TI (apparatus: 'peut-être ZU-RA2-TI [ou ZA-RA2-TI, moins vraisemblablement]', with numeral 10 before JU-[)."
         }
       },
@@ -2430,6 +2592,28 @@
           "confidence": "EXPLORATORY",
           "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
           "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
+        },
+        "exploratory_comparanda": {
+          "paradigm": "Tri-Script SHIP (PD 25 = mi?) + PD 27 (HIDE) Hub: SA-MI-[27] (B4)",
+          "tier": "EXPLORATORY",
+          "anchor_class": "E2_TRISCRIPT_SHIP_PLUS_PD27",
+          "working_reading": "sa?-mi?-si? (co-lead rival: sa?-mi?-ru?)",
+          "root": "š-m-š ('minister, serve deities in cult', or solar Šamaš/Šapšu; rival z-m-r / š-m-r if ru?)",
+          "linear_a_parallels": [
+            "Linear A bigram sa-mi (2x) + mi-si (2x, incl. HT 140 MI-SI-NI)",
+            "HT 88 SA-MA-RO (√š-m-r parallel under co-lead rival PD 27 = ru?)"
+          ],
+          "ch_lexicon_crossrefs": [
+            "CHIC_049 SA-MI*-[061] (CH 019 sa + CH 040 SHIP mi*, exact initial pair)"
+          ],
+          "ane_comparanda": {
+            "Semitic (Primary Bijection Lock: PD 27 = si?)": "With PD 27 = si? (resolving the 15-token PD 27 vs. 2-token PD 41 weighting mismatch), B4 reads SA-MI-SI, matching Semitic √š-m-š 'serve, minister to deities in temple cult' (*šāmišu 'temple minister, cultic officiant'; Punic/Palmyrene/Hatran Paʿel ʾlnm šmš 'served the gods', DNWSI 1168; Biblical Aramaic šammeš, Dan 7:10, HALOT 1979) or solar Šamaš (CAD Š/1 335 šamšu; Ugaritic dŠapšu, DULAT 826), scoring two Proto-Semitic roots against zero Luwian, Hurrian, or Hattic hits.",
+            "Semitic co-lead rival (PD 27 = ru?)": "Rival: under co-lead PD 27 = ru?, B4 SA-MI-RU aligns with √z-m-r 'sing, praise with cultic music' (Ugaritic /d-m-r/ II, DULAT 284; Akkadian zamāru, CAD Z 36; Hebrew zāmar, HALOT 274) or √š-m-r 'guard' (cf. HT 88 SA-MA-RO)."
+          },
+          "symmetric_rivals": {
+            "Egyptian / Anatolian / Hurrian / Hattic": "Zero Luwian, Hurrian, or Hattic matches on š-m-š; Middle Egyptian šms 'follow, attend a deity in procession' (Faulkner 1962, 267) provides the sole non-Semitic control (parallel to Egyptian smr 'courtier' under rival ru?)."
+          },
+          "caveats": "Rests on held-source OPEN PD 22 = sa? (CH 019), tri-script SHIP PD 25 = mi? (CH 040), and primary bijection lock PD 27 = si?. Strictly EXPLORATORY."
         }
       },
       {
@@ -2461,21 +2645,20 @@
           "paradigm": "PD 24 (BEEHIVE) Interlocking Prefix/Suffix & C1C1 Assimilation Pairs (A2<->B10, B5<->B13)",
           "tier": "EXPLORATORY",
           "anchor_class": "E2_STRIKE2_STRUCTURAL_MORPHOLOGY",
-          "working_reading": "di?-[24]-[20]-ka?",
-          "root": null,
+          "working_reading": "di?-za?-[20]-ka?",
+          "root": "n-ś-ʾ (*maśśāʾat-) or n-s-k (*massēkat-) or n-ṣ-r (*maṣṣartu)",
           "linear_a_parallels": [
             "HT / PK TI-TI-KU (2x CANDIDATE, tittuk(u)/tittōk < *ti-n-tuk, √n-t-k 'outpouring, libation') & I-TI-TI-KU-NI (1x SPECULATIVE, √n-t-k) — direct Linear A orthographic precedent writing I-n assimilation as consecutive identical CV signs X-X (among 24 intact X-X words in Pure LA-All, alongside CONFIRMED JA-SA-SA-RA-ME yaššaram)"
           ],
           "ch_lexicon_crossrefs": [],
           "ane_comparanda": {
-            "Semitic Morphophonology": "Prefixed ([33=di?]-), un-geminated C1 with -KA suffix (paired with B13). Matches NWS tD/tG regressive t-assimilation (*mu-t-C1 > mu-C1C1 before coronals t/d/ṭ/z/s/ṣ) or I-n/N-stem assimilation (*ma-n-C1 > ma-C1C1, e.g. √n-d-r, √n-s-k, √n-ṣ-r, √n-t-n, √n-t-k); compare Linear A I-PI-NA-MA (< *ʾin-pina).",
-            "Ugaritic I-n Parallel (DULAT 523/613)": "Ugaritic mḏr (< *ma-n-ḏar, √n-ḏ-r 'vow', DULAT 523, 613; RS 24.266:30' mdr bʿl nmlu) attests the exact ma- + assimilated I-n stem pattern inside an A–B–A–B liturgical vow chorus; cited as morphological typology, not a phonetic lock on (PD 24, PD 20)."
+            "Northwest Semitic / Akkadian (PD 33 = di?, PD 24 = za?)": "Ungeminated relative/prefixal di?- counterpart to B13 MA-ZA-ZA-[20]-TE (di-za 1x in Linear A). Brackets stem -[24]-[20]- between *manśaʾt- > maśśāʾat- 'sacred tribute, offering portion' (√n-ś-ʾ, Ugaritic mšảt, Phoenician mšʾt sacrificial tariff KAI 69, if PD 20 = e?/a?) and *mansakt- > massēkat- 'libation' (√n-s-k, BDB 651, if PD 20 = ke?)."
           },
           "symmetric_rivals": {
             "Hurrian": "Excluded as matrix grammar by commuting prefixes Ø / TI- / [33]- / MA-",
             "Hattic": "Schrijver 2018 (AoF 45) attests verbal prefixes (wa=, eš=, ka=, ta=, ma=) but 0 cases of prefix-triggered C1-C1 stem gemination"
           },
-          "caveats": "Morphological-typology lock only—exact phonetic pair (PD 24, PD 20) remains UNRESOLVABLE (2 fixed neighbors each). Sister pair A2 [24]-[40]-KA <-> B10 TI-[24]-[40]-TE proves PD 24 = root-initial C1, locking B13 MA-[24]-[24]-[20]-TE as prefix-triggered C1-C1 assimilation (*ma-n-C2 I-n or *mu-t-C1 tD/tG). Linear A's own 24-word X-X concordance proves I-n assimilation IS written as consecutive identical CV signs: TI-TI-KU (2x CANDIDATE tittuk < *ti-n-tuk, √n-t-k 'outpouring/libation') and I-TI-TI-KU-NI (√n-t-k). Under Gate 2 (LA-All + CH-14 Firm), PD 24 = za strengthens to #1 (+4.42 LA+CH, +3.61 LA) alongside #3 di (+1.94/+1.75) and #4 ta (+1.48/+1.30) (3/4 assimilable coronals). Systematic semitic_roots.json screening highlights compact I-n cultic stems—notably (di, ri) #2709 *nVḏr- (DULAT 523 mḏr 'vow', p. 613 */n-ḏ-r/, attested in Ugaritic RS 24.266:30' < *ma-n-ḏar)—while tD saturates (29–216 roots/pair), prohibiting single-root promotion. Non-Semitic controls: Hurrian is strictly suffixing; Hattic (Schrijver 2018, AoF 45) records 0 prefix-triggered C1-C1 geminates."
+          "caveats": "PD 24 narrows to collision-free za?, while PD 20 (n = 2, only in B5 and B13) stays unfrozen at the 2-token ceiling. Strictly EXPLORATORY."
         }
       },
       {
@@ -2502,6 +2685,26 @@
           "confidence": "EXPLORATORY",
           "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
           "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
+        },
+        "exploratory_comparanda": {
+          "paradigm": "Held-Source OPEN + NI Triad: [16]-NA-NI-[43]/ (B6; cf. B14)",
+          "tier": "EXPLORATORY",
+          "anchor_class": "E1_HELD_SOURCE_OPEN_PLUS_NI",
+          "working_reading": "ki?-na-ni?-ta₂?/ (free-slot rival: ki?-na-ni?-su?/)",
+          "root": "k-n-ʿ (*kinaʿn- / kinaḫḫu) or k-w-n (knyt / kanûtu / knt)",
+          "linear_a_parallels": [
+            "KH Wc 2005 KA-NA-NI-TI (CANDIDATE, kanaʿanītī 'the Canaanite'—sole Linear A word containing NA-NI)",
+            "HT 122b.2 *306-KI-TA₂ ('Akkoite woman') & HT 90 SI-RU-MA-RI-TA₂ ('singer of the Lady'; word-final -TA₂ feminine gentilic/title suffix, 7/8 word-final in HT/ZA)"
+          ],
+          "ch_lexicon_crossrefs": [],
+          "ane_comparanda": {
+            "Bronze Age Levant / Nuzi / Khania (KI-NA-NI-TA₂/)": "Pairs PD 16 = ki?, adopted PD 23 = na, PD 18 = ni?, and Duhoux's PD 43 = AB 66 ta₂? (1983, 34 n. 2; omitted from Davis 2026 Table 8.2 solely because PD 18 was unanchored). Three Semitic readings converge: (1) feminine gentilic *Kinaʿnīta beside KH Wc 2005 KA-NA-NI-TI, with the Bronze Age Ki-na- vocalism of Amarna Kinaḫḫi (EA 8:15, 9:19), Alalakh LÚ URU Ki-in-a-nim (AT 48:5), Mari LÚ Kinnaḫnim (DULAT 444), and Nuzi kinaḫḫu 'purple-dyed wool trim on a kusītu garment' (CAD K 379 JEN 314:5, pairing purple wool on B6 with linen on B14); (2) divine epithet knyt 'glorious, honored' (DULAT 446) / Akkadian kanûtu 'worshiped, beloved [goddess]' (CAD K 171; < kunnû OA/OB+, CAD K 540); or (3) continuous oblation knt (KTU 1.65:17, DULAT 446; cf. CAD K 379 kīnajātu offerings ina pan DN).",
+            "Semitic rival (PD 43 = su? -> KI-NA-NI-SU/)": "Rival: if PD 43 is unanchored, #1 bigram after NI is su? (ni-su 5x), comparing Akkadian kunāšu/kunīšu 'emmer' (CAD K 536; Linear A KU-NI-SU)."
+          },
+          "symmetric_rivals": {
+            "Luwian / Hattic / Egyptian": "Egyptian attests knꜥnw ('Canaanite') and ḫntj; broad k-n(-n) roots appear in Luwian (*kinu(wa)-, 10) and Hattic (ḫan/kun, 7), zero in Hurrian."
+          },
+          "caveats": "PD 43 is a Disc hapax; its AB 66 ta₂? value rests on Duhoux's graphic match reinforced by Linear A TA₂'s 87.5% word-final positional profile. Strictly EXPLORATORY."
         }
       },
       {
@@ -2533,8 +2736,8 @@
           "paradigm": "PD 13-[01] Side A Inclusio & B19 MA-I-[13] (A1, A26, A30, B7, B8, B19)",
           "tier": "EXPLORATORY",
           "anchor_class": "E2_STRIKE2_STRUCTURAL_MORPHOLOGY",
-          "working_reading": "[13]-[01]-[39]-[33]",
-          "root": "p-d-y (only if H1 PA-DE; open)",
+          "working_reading": "pa?-de?-re?-di?",
+          "root": "p-d-y ('redeem, ransom'; suffixed in -re?-di?)",
           "linear_a_parallels": [
             "Linear B Knossos pa-de (5 tablets: KN Fp(1) 1+31 .4 pa-de OLE S 1 between di-ka-ta-jo di-we and pa-si-te-o-i; KN Fp(1) 48 .2 pa-de , S 1 qe-ra-si-ja S 1 pa-si-te-o-i S 1̣; KN Fs 8; KN C 394; KN Ga(3) 456) + explicit dative pa-de-i (KN Ga(4) 953[+]955 .2) — major non-Greek Knossian deity",
             "Linear A HT 9a/b, 122a PA-DE (SPECULATIVE, Padī √p-d-y 'redeemer', wine recipient) — viable only as an inflecting relational epithet, not a bare DN",
@@ -2542,12 +2745,12 @@
           ],
           "ch_lexicon_crossrefs": [],
           "ane_comparanda": {
-            "Ugaritic / Aegean (H1 syllabogram vs. H2 VIR classifier)": "Bare left edge with right suffix chain -[39]-[33]. Under H1, cf. DULAT 653–654 /p-d-y/ 'to redeem' (GN/PN pdy) if PA-DE; under H2, PD 01 functions as AB 100 VIR post-determinative/logogram (ref. Egyptian/Anatolian classifiers)."
+            "Northwest Semitic / Aegean (PD 13 = pa?, PD 01 = de?, PD 39 = re?, PD 33 = di?)": "Fully vocalized four-sign member of the PA-DE paradigm directly preceding B8 [15]-TI-PA-DE-NI, carrying the two-sign suffix chain -RE-DI shared with B16 NU-TE-[32]-RE-DI (re-di 2x in Pure Linear A); see A1 and A30."
           },
           "symmetric_rivals": {
             "Luwian / Hurrian / Egyptian": "Luwian *pad(a/i)- 'foot' (#1190/1196); Hurrian šid- 'curse' (#828); Egyptian sd 'clothed' (#101)"
           },
-          "caveats": "Dual-Gate audit (Pure LA-All + CH-14 Firm, 0 SPECULATIVE CH-42): PD 13 hits 4/4 fixed left anchors (#1 se +4.70/+4.33, #2 nu +4.41/+4.04, #3 pa +3.93/+3.56 [ka-pa 7x], #4 ru +2.23/+1.86, #6 ta +2.06/+1.70 [L1=0.25]); PD 01 touches 0/11 fixed anchors (63.6% final: se 0.11, ju/me 0.16, re/ne 0.21, de 0.44); PD 18 (12 tokens, 0% initial) scores #1 u (+11.36/+10.81, 6/7) as a high-frequency bound enclitic. Affixal falsifier on a bare proper name: [13]-[01] alternates between [02]-KA-...-[18] (A1) and [15]-TI-...-[18] (B8), takes compound suffix -[39]-[33] (B7, shared with B16), and drops [01] in B19 MA-I-[13]—ruling out an uninflecting DN and leaving two co-leads: (i) logogram PD 01 = AB 100 VIR in an inflecting agentive title (explaining B15 MA-di?-[01] <-> LA MA-DI and 0/11 fixed anchors, with A11 logogram-initial) vs. (ii) a fully inflected verbal/nominal stem (or relational epithet PA-DE 'redeemer/lord'). Strictly EXPLORATORY."
+          "caveats": "Same #1/812 Pure Linear A pair lock and B19 MA-I-PA morphological split caveat as A1. Strictly EXPLORATORY."
         }
       },
       {
@@ -2581,8 +2784,8 @@
           "paradigm": "PD 13-[01] Side A Inclusio & B19 MA-I-[13] (A1, A26, A30, B7, B8, B19)",
           "tier": "EXPLORATORY",
           "anchor_class": "E2_STRIKE2_STRUCTURAL_MORPHOLOGY",
-          "working_reading": "[15]-ti-[13]-[01]-[18]",
-          "root": "p-d-y (only if H1 PA-DE; open)",
+          "working_reading": "[15]-ti-pa?-de?-ni?",
+          "root": "p-d-y ('redeem, ransom'; ti-prefixed, -ni-suffixed stem)",
           "linear_a_parallels": [
             "Linear B Knossos pa-de (5 tablets: KN Fp(1) 1+31 .4 pa-de OLE S 1 between di-ka-ta-jo di-we and pa-si-te-o-i; KN Fp(1) 48 .2 pa-de , S 1 qe-ra-si-ja S 1 pa-si-te-o-i S 1̣; KN Fs 8; KN C 394; KN Ga(3) 456) + explicit dative pa-de-i (KN Ga(4) 953[+]955 .2) — major non-Greek Knossian deity",
             "Linear A HT 9a/b, 122a PA-DE (SPECULATIVE, Padī √p-d-y 'redeemer', wine recipient) — viable only as an inflecting relational epithet, not a bare DN",
@@ -2590,12 +2793,12 @@
           ],
           "ch_lexicon_crossrefs": [],
           "ane_comparanda": {
-            "Ugaritic / Aegean (H1 syllabogram vs. H2 VIR classifier)": "Takes [15]-TI- prefix and -[18] suffix directly after B7. Under H1, cf. DULAT 653–654 /p-d-y/ 'to redeem' (GN/PN pdy) if PA-DE; under H2, PD 01 functions as AB 100 VIR post-determinative/logogram (ref. Egyptian/Anatolian classifiers)."
+            "Northwest Semitic / Aegean (PD 13 = pa?, PD 01 = de?, PD 18 = ni?)": "Directly follows B7 PA-DE-RE-DI, substituting [15]-TI- for Side A's [02]-KA- before -PA-DE-NI (ti-pa 3x, pa-de 3x in Pure Linear A); confirms productive prefix-and-suffix inflection on the PA-DE stem (see A1, A30)."
           },
           "symmetric_rivals": {
             "Luwian / Hurrian / Egyptian": "Luwian *pad(a/i)- 'foot' (#1190/1196); Hurrian šid- 'curse' (#828); Egyptian sd 'clothed' (#101)"
           },
-          "caveats": "Dual-Gate audit (Pure LA-All + CH-14 Firm, 0 SPECULATIVE CH-42): PD 13 hits 4/4 fixed left anchors (#1 se +4.70/+4.33, #2 nu +4.41/+4.04, #3 pa +3.93/+3.56 [ka-pa 7x], #4 ru +2.23/+1.86, #6 ta +2.06/+1.70 [L1=0.25]); PD 01 touches 0/11 fixed anchors (63.6% final: se 0.11, ju/me 0.16, re/ne 0.21, de 0.44); PD 18 (12 tokens, 0% initial) scores #1 u (+11.36/+10.81, 6/7) as a high-frequency bound enclitic. Affixal falsifier on a bare proper name: [13]-[01] alternates between [02]-KA-...-[18] (A1) and [15]-TI-...-[18] (B8), takes compound suffix -[39]-[33] (B7, shared with B16), and drops [01] in B19 MA-I-[13]—ruling out an uninflecting DN and leaving two co-leads: (i) logogram PD 01 = AB 100 VIR in an inflecting agentive title (explaining B15 MA-di?-[01] <-> LA MA-DI and 0/11 fixed anchors, with A11 logogram-initial) vs. (ii) a fully inflected verbal/nominal stem (or relational epithet PA-DE 'redeemer/lord'). Strictly EXPLORATORY."
+          "caveats": "Initial hapax/rare PD 15 (MATTOCK, n = 1) stays unfrozen; de-ni is 0x in Pure LA. Strictly EXPLORATORY."
         }
       },
       {
@@ -2622,6 +2825,26 @@
           "confidence": "EXPLORATORY",
           "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
           "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
+        },
+        "exploratory_comparanda": {
+          "paradigm": "Tri-Script SHIP (PD 25 = mi?) Group: SA-ri?-[42]-MI (B9)",
+          "tier": "EXPLORATORY",
+          "anchor_class": "E2_TRISCRIPT_SHIP_GROUP",
+          "working_reading": "sa?-ri?-[42]-mi?",
+          "root": "open (compare š-l-m only if PD 42 is vowel-initial or weak medial)",
+          "linear_a_parallels": [
+            "Linear A bigram sa-ri (supports PD 37 = ri? after PD 22 = sa?)"
+          ],
+          "ch_lexicon_crossrefs": [
+            "CHIC_192 SA-RA*-MI* (CH 019 sa + CH 060 ra + CH 040 SHIP mi*)"
+          ],
+          "ane_comparanda": {
+            "Structural comparison": "Combines PD 22 = sa?, disjoint-validated PD 37 = ri?, hapax/rare PD 42 (SAW), and tri-script PD 25 = mi?. Echoes Cretan Hieroglyphic CHIC_192 SA-RA*-MI* structurally, though medial PD 42 prevents a secure root assignment."
+          },
+          "symmetric_rivals": {
+            "All families": "Medial PD 42 (SAW) has no held-source homomorph or anchored Disc neighbors, leaving B9 unassignable across Semitic, Anatolian, Hurrian, Hattic, and Egyptian lexica."
+          },
+          "caveats": "Recorded solely to track the PD 25 = mi? and PD 37 = ri? convergence alongside CHIC_192; medial PD 42 remains unread. Strictly EXPLORATORY."
         }
       },
       {
@@ -2653,21 +2876,19 @@
           "paradigm": "PD 24 (BEEHIVE) Interlocking Prefix/Suffix & C1C1 Assimilation Pairs (A2<->B10, B5<->B13)",
           "tier": "EXPLORATORY",
           "anchor_class": "E2_STRIKE2_STRUCTURAL_MORPHOLOGY",
-          "working_reading": "ti-[24]-[40]-te",
-          "root": null,
+          "working_reading": "ti-za?-ne?-te (rival: ti-ta₂?-ne?-te)",
+          "root": "z-w-n / z-n-n ('provision a temple')",
           "linear_a_parallels": [
             "HT / PK TI-TI-KU (2x CANDIDATE, tittuk(u)/tittōk < *ti-n-tuk, √n-t-k 'outpouring, libation') & I-TI-TI-KU-NI (1x SPECULATIVE, √n-t-k) — direct Linear A orthographic precedent writing I-n assimilation as consecutive identical CV signs X-X (among 24 intact X-X words in Pure LA-All, alongside CONFIRMED JA-SA-SA-RA-ME yaššaram)"
           ],
           "ch_lexicon_crossrefs": [],
           "ane_comparanda": {
-            "Semitic Morphophonology": "TI-prefixed, un-geminated C1 with -TE suffix (proves PD 24 = C1). Matches NWS tD/tG regressive t-assimilation (*mu-t-C1 > mu-C1C1 before coronals t/d/ṭ/z/s/ṣ) or I-n/N-stem assimilation (*ma-n-C1 > ma-C1C1, e.g. √n-d-r, √n-s-k, √n-ṣ-r, √n-t-n, √n-t-k); compare Linear A I-PI-NA-MA (< *ʾin-pina).",
-            "Ugaritic I-n Parallel (DULAT 523/613)": "Ugaritic mḏr (< *ma-n-ḏar, √n-ḏ-r 'vow', DULAT 523, 613; RS 24.266:30' mdr bʿl nmlu) attests the exact ma- + assimilated I-n stem pattern inside an A–B–A–B liturgical vow chorus; cited as morphological typology, not a phonetic lock on (PD 24, PD 20)."
+            "Akkadian / Ugaritic (PD 24 = za?, PD 40 = ne?)": "TI-prefixed, ungeminated -TE counterpart to A2 ZA-NE-KA (*tizannit / *tazin-t-, CAD Z 43 zanānu B; KTU 2.89:21, 29 znt, DULAT 256, 977; see A2)."
           },
           "symmetric_rivals": {
-            "Hurrian": "Excluded as matrix grammar by commuting prefixes Ø / TI- / [33]- / MA-",
-            "Hattic": "Schrijver 2018 (AoF 45) attests verbal prefixes (wa=, eš=, ka=, ta=, ma=) but 0 cases of prefix-triggered C1-C1 stem gemination"
+            "Luwian / Egyptian / Hurrian / Hattic": "Same S-N lexical controls as A2."
           },
-          "caveats": "Morphological-typology lock only—exact phonetic pair (PD 24, PD 20) remains UNRESOLVABLE (2 fixed neighbors each). Sister pair A2 [24]-[40]-KA <-> B10 TI-[24]-[40]-TE proves PD 24 = root-initial C1, locking B13 MA-[24]-[24]-[20]-TE as prefix-triggered C1-C1 assimilation (*ma-n-C2 I-n or *mu-t-C1 tD/tG). Linear A's own 24-word X-X concordance proves I-n assimilation IS written as consecutive identical CV signs: TI-TI-KU (2x CANDIDATE tittuk < *ti-n-tuk, √n-t-k 'outpouring/libation') and I-TI-TI-KU-NI (√n-t-k). Under Gate 2 (LA-All + CH-14 Firm), PD 24 = za strengthens to #1 (+4.42 LA+CH, +3.61 LA) alongside #3 di (+1.94/+1.75) and #4 ta (+1.48/+1.30) (3/4 assimilable coronals). Systematic semitic_roots.json screening highlights compact I-n cultic stems—notably (di, ri) #2709 *nVḏr- (DULAT 523 mḏr 'vow', p. 613 */n-ḏ-r/, attested in Ugaritic RS 24.266:30' < *ma-n-ḏar)—while tD saturates (29–216 roots/pair), prohibiting single-root promotion. Non-Semitic controls: Hurrian is strictly suffixing; Hattic (Schrijver 2018, AoF 45) records 0 prefix-triggered C1-C1 geminates."
+          "caveats": "ti-za hits 2x and ne-te hits 2x in Linear A, while za-ne is 0x. Strictly EXPLORATORY."
         }
       },
       {
@@ -2694,6 +2915,27 @@
           "confidence": "NO-COVERAGE",
           "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
           "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
+        },
+        "exploratory_comparanda": {
+          "paradigm": "Triple Unanchored Intersection: [02]-[26]-[36]-[40] (B11)",
+          "tier": "EXPLORATORY",
+          "anchor_class": "E2_STRIKE2_TRIPLE_INTERSECTION",
+          "working_reading": "[02]-ro?-su?-ne? (co-lead: [02]-ro?-ja?-ne?; non-bijective rival: [02]-ni?-ta?-ne?)",
+          "root": "r-ṣ-n / l-š-n (structural bridge linking PD 26 = ro?, PD 36 = su?, PD 40 = ne?)",
+          "linear_a_parallels": [
+            "HT 104 PA-RO-SU-TI (attests both ro-su [2x in Pure LA] and su-ti together on one Hagia Triada tablet!)"
+          ],
+          "ch_lexicon_crossrefs": [
+            "CHIC_201 NE-DU-TA*-SU (compared with Akkadian nidittu under √n-t-n)"
+          ],
+          "ane_comparanda": {
+            "Zero-collision triple intersection (PD 26 = ro?, PD 36 = su?, PD 40 = ne?)": "B11 is the sole group on the Disc linking PD 26, PD 36, and PD 40 in sequence. Moving PD 36 off colliding ta?/ne? onto su? eliminates both the PD 14 = ta? and PD 40 = ne? collisions while hitting Pure Linear A ro-su (2x, incl. HT 104 PA-RO-SU-TI, which simultaneously attests B18's su-ti!). Lexically kept open as a structural cross-word constraint (compare Semitic √r-ṣ-n / √l-š-n only with caution, as su-ne is 0x in Pure LA).",
+            "Non-bijective √n-t-n rival": "Rival: reading B11 as [02]-NI-TA-NE (√n-t-n 'give, offer', CAD N/1 41 nadānu; ni-ta 5x, ta-ne 3x) would require either duplicate ni/ta values or forfeiting both PD 18 = ni? and B14 PD 14 = ta?."
+          },
+          "symmetric_rivals": {
+            "All families": "Zero held-source fixed anchors stand inside B11; retained as an open cross-word bijection bridge across Semitic, Anatolian, Hurrian, Egyptian, and Hattic."
+          },
+          "caveats": "Zero fixed anchors inside B11 itself; its diagnostic function is proving PD 26 = ro?, PD 36 = su?, and PD 40 = ne? coexist with zero internal bijection collisions. Strictly EXPLORATORY."
         }
       },
       {
@@ -2720,6 +2962,24 @@
           "confidence": "EXPLORATORY",
           "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
           "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
+        },
+        "exploratory_comparanda": {
+          "paradigm": "Tri-Script SHIP (PD 25 = mi?) + PD 27 (HIDE) & Stacked Classifier: [27]-MI-[38]-[01] (B12)",
+          "tier": "EXPLORATORY",
+          "anchor_class": "E2_TRISCRIPT_SHIP_PLUS_PD27",
+          "working_reading": "si?-mi?-[38]-de? (co-lead rival: ru?-mi?-[38]-de?)",
+          "root": "open (SI-MI- stem + unfrozen PD 38 ROSETTE + final PD 01 = de?)",
+          "linear_a_parallels": [
+            "A14 / A20 [02]-SI-MI-ZU-NA-NI (shares exact SI-MI- opening; si-mi 2x in Pure LA)"
+          ],
+          "ch_lexicon_crossrefs": [],
+          "ane_comparanda": {
+            "Structural and syllabic frame": "Places PD 27 = si? directly before PD 25 = mi?, matching A14/A20 [02]-SI-MI-... and eliminating ki? (0x ki-mi) and ju? (0x ju-mi) on PD 27, while closing in PD 38 (ROSETTE, unfrozen at n = 4) plus word-final PD 01 = de?."
+          },
+          "symmetric_rivals": {
+            "CV reading of PD 38": "Rival: if PD 38 is a CV syllabogram (e.g., tu?) rather than a classifier, B12 represents a four-syllable stem whose final two signs lack fixed anchors."
+          },
+          "caveats": "Medial PD 38 remains unfrozen at n = 4, leaving B12 lexically open. Strictly EXPLORATORY."
         }
       },
       {
@@ -2753,21 +3013,20 @@
           "paradigm": "PD 24 (BEEHIVE) Interlocking Prefix/Suffix & C1C1 Assimilation Pairs (A2<->B10, B5<->B13)",
           "tier": "EXPLORATORY",
           "anchor_class": "E2_STRIKE2_STRUCTURAL_MORPHOLOGY",
-          "working_reading": "ma-[24]-[24]-[20]-te",
-          "root": null,
+          "working_reading": "ma-za?-za?-[20]-te",
+          "root": "n-ś-ʾ (*maśśāʾat-) or n-s-k (*massēkat-) or n-ṣ-r (*maṣṣartu)",
           "linear_a_parallels": [
             "HT / PK TI-TI-KU (2x CANDIDATE, tittuk(u)/tittōk < *ti-n-tuk, √n-t-k 'outpouring, libation') & I-TI-TI-KU-NI (1x SPECULATIVE, √n-t-k) — direct Linear A orthographic precedent writing I-n assimilation as consecutive identical CV signs X-X (among 24 intact X-X words in Pure LA-All, alongside CONFIRMED JA-SA-SA-RA-ME yaššaram)"
           ],
           "ch_lexicon_crossrefs": [],
           "ane_comparanda": {
-            "Semitic Morphophonology": "MA-prefixed with geminated C1C1 ([24]-[24]) and -TE suffix as [33=di?] drops (tD/tG or I-n assimilation signature). Matches NWS tD/tG regressive t-assimilation (*mu-t-C1 > mu-C1C1 before coronals t/d/ṭ/z/s/ṣ) or I-n/N-stem assimilation (*ma-n-C1 > ma-C1C1, e.g. √n-d-r, √n-s-k, √n-ṣ-r, √n-t-n, √n-t-k); compare Linear A I-PI-NA-MA (< *ʾin-pina).",
-            "Ugaritic I-n Parallel (DULAT 523/613)": "Ugaritic mḏr (< *ma-n-ḏar, √n-ḏ-r 'vow', DULAT 523, 613; RS 24.266:30' mdr bʿl nmlu) attests the exact ma- + assimilated I-n stem pattern inside an A–B–A–B liturgical vow chorus; cited as morphological typology, not a phonetic lock on (PD 24, PD 20)."
+            "Northwest Semitic / Akkadian (PD 24 = za?)": "MA-prefixed C1C1-geminated counterpart to B5 DI-ZA-[20]-KA (ma-za 1x in Linear A; expected random za-za count in 1,654 bigrams is 0.32, carrying no penalty against *ma-n-z/ṣ/ś- > ma-zz/ṣṣ/śś-). Compares *maśśāʾat- 'offering tribute' (KAI 69 mšʾt; Ezek 20:40 maśʾat) if PD 20 = e?/a?, or *massēkat- 'libation' (BDB 651) if PD 20 = ke? (cf. HT 1 DI-DI-ZA-KE)."
           },
           "symmetric_rivals": {
             "Hurrian": "Excluded as matrix grammar by commuting prefixes Ø / TI- / [33]- / MA-",
             "Hattic": "Schrijver 2018 (AoF 45) attests verbal prefixes (wa=, eš=, ka=, ta=, ma=) but 0 cases of prefix-triggered C1-C1 stem gemination"
           },
-          "caveats": "Morphological-typology lock only—exact phonetic pair (PD 24, PD 20) remains UNRESOLVABLE (2 fixed neighbors each). Sister pair A2 [24]-[40]-KA <-> B10 TI-[24]-[40]-TE proves PD 24 = root-initial C1, locking B13 MA-[24]-[24]-[20]-TE as prefix-triggered C1-C1 assimilation (*ma-n-C2 I-n or *mu-t-C1 tD/tG). Linear A's own 24-word X-X concordance proves I-n assimilation IS written as consecutive identical CV signs: TI-TI-KU (2x CANDIDATE tittuk < *ti-n-tuk, √n-t-k 'outpouring/libation') and I-TI-TI-KU-NI (√n-t-k). Under Gate 2 (LA-All + CH-14 Firm), PD 24 = za strengthens to #1 (+4.42 LA+CH, +3.61 LA) alongside #3 di (+1.94/+1.75) and #4 ta (+1.48/+1.30) (3/4 assimilable coronals). Systematic semitic_roots.json screening highlights compact I-n cultic stems—notably (di, ri) #2709 *nVḏr- (DULAT 523 mḏr 'vow', p. 613 */n-ḏ-r/, attested in Ugaritic RS 24.266:30' < *ma-n-ḏar)—while tD saturates (29–216 roots/pair), prohibiting single-root promotion. Non-Semitic controls: Hurrian is strictly suffixing; Hattic (Schrijver 2018, AoF 45) records 0 prefix-triggered C1-C1 geminates."
+          "caveats": "PD 20 remains unfrozen at the 2-token ceiling (split between X-ka/X-te vocalic e/u/a/ja and za-X sibilant/velar se/ke). Strictly EXPLORATORY."
         }
       },
       {
@@ -2792,6 +3051,26 @@
           "confidence": "NO-COVERAGE",
           "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
           "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
+        },
+        "exploratory_comparanda": {
+          "paradigm": "Held-Source OPEN + NI Triad: [16]-[14]-NI (B14; cf. B6, A23)",
+          "tier": "EXPLORATORY",
+          "anchor_class": "E1_HELD_SOURCE_OPEN_PLUS_NI",
+          "working_reading": "ki?-ta?-ni? (Fork Beta rival: ki?-ru?-ni?; non-bijective rival: ki?-nu?-ni?)",
+          "root": "k-t-n (*kitn- 'linen, cultic tunic')",
+          "linear_a_parallels": [
+            "PK Zb 21 KI-TA-NI-TE (CANDIDATE, kitānit 'linen robe, linen cloth'; attests both ki-ta and ta-ni together)",
+            "PE Zb 3 KI-TA-NA-SI-JA-SE & KH 60 ]RA-KI-TA-NA-SI[ (attest the KI-TA-N- textile stem across Crete)"
+          ],
+          "ch_lexicon_crossrefs": [],
+          "ane_comparanda": {
+            "Northwest Semitic / Akkadian / Aegean (Fork Alpha: KI-TA-NI)": "Combines Davis's Table 8.2 trio 10 (PD 16 = AB 67 ki?; Timm's AB 74 ze scores 0/871 in Linear A), Younger's Table 7.1 equation (PD 14 = AB 59 ta?, 3/3 Pure LA bigrams ki-ta, si-ta, ta-ni), and PD 18 = ni? with zero overrides and zero collisions once PD 10 retains held-source AB 79 zu?. Matches *kitn- 'linen, divine cultic tunic': Ugaritic ktn (DULAT 464), Old Assyrian kutānum, OB/Mari kitû and kitītu (CAD K 466, 473; NB kitinnû 'linen for a goddess's lubuštu clothing ritual', CAD K 465), Hebrew kuttōnet, and Mycenaean ki-to / ki-to-na / ki-to-ne—pairing directly with B6 KI-NA-NI-TA₂/ (purple wool / Canaanite vestment).",
+            "Cretan-synced Fork Beta rival (PD 14 = ru? -> KI-RU-NI)": "Rival: if PD 10 takes CH 049 ta? on A14/A20, collision-free PD 14 = ru? (3/3 LA bigrams) reads KI-RU-NI, comparing Akkadian kirû 'garden, temple orchard' (CAD K 411; 2 Semitic roots vs. 3 Egyptian qrr/kꜣr controls), while non-bijective nu? reads KI-NU-NI (CAD K 393 kinūnu 'brazier')."
+          },
+          "symmetric_rivals": {
+            "Luwian / Hurrian / Hattic / Egyptian": "Across 10,185 roots, k-t-n hits eight Semitic roots against one Luwian (*kwadi(n)), zero Hurrian, zero Hattic, and zero non-PN Egyptian items."
+          },
+          "caveats": "Anchor witness favoring Fork Alpha (PD 10 = zu?, PD 14 = ta?), which preserves both held-source OPEN equations and the B6/B14 ritual-textile pair. Strictly EXPLORATORY."
         }
       },
       {
@@ -2818,23 +3097,27 @@
           "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
         },
         "exploratory_comparanda": {
-          "paradigm": "PD 33 = di? (A18, B15)",
+          "paradigm": "Out-of-Paradigm Cross-Check on PD 33 = di? & PD 01 = de?: MA-DI-DE (B15; cf. A18, A1/A30)",
           "tier": "EXPLORATORY",
-          "anchor_class": "E2_TARGETED_ZERO_CIRCULARITY",
-          "working_reading": "ma-di?-[01]",
-          "root": null,
+          "anchor_class": "E1_OUT_OF_PARADIGM_CROSSWORD_LOCK",
+          "working_reading": "ma-di?-de?",
+          "root": "m-d-d (mādidu 'temple grain-measuring official')",
           "linear_a_parallels": [
-            "HT 3, 69, 85b, 97a, 118, PH(?) 31a MA-DI (SPECULATIVE, 6x, administrative unit of men/livestock; GORILA I pp. 6–7, 318–319 confirm intact undotted MA-DI + KU-PA3-NU linking PH(?) 31a and HT 3)"
+            "HT 3, 69, 85b, 97a, 118, PH(?) 31a MA-DI (SPECULATIVE, 6x, intact undotted MA-DI + KU-PA₃-NU on GORILA I 6–7, 318–319)",
+            "HT 86a, 86b, 95a, 95b DI-DE (4x in Pure Linear A, confirming the exact di-de closing bigram!)"
           ],
-          "ch_lexicon_crossrefs": [],
+          "ch_lexicon_crossrefs": [
+            "CHIC_124 MI*-TE*-TE* (040-025-025, SPECULATIVE 'dry/liquid measure' < Akkadian middatu, √m-d-d)",
+            "CHIC_118 MI*-DA* (040-070, SPECULATIVE on √m-d-d)"
+          ],
           "ane_comparanda": {
-            "Linear A / Semitic": "Matches attested Linear A MA-DI under Pure LA-Blind #1 PD 33 = di? (see A18); compare PS *m-d-d 'measure' / Akk. mādu 'numerous' only as structural comparanda."
+            "Akkadian / Northwest Semitic (MA-DI-DE = mādidu)": "Out-of-paradigm confirmation of Action 3: locking (PD 13 = pa?, PD 01 = de?) from the 6-group PA-DE paradigm (#1/812 on Pure Blind Linear A) and PD 33 = di? from A18 DI-NA independently spells B15 as MA-DI-DE (ma-di 6x + di-de 4x in Pure LA), reproducing the exact G active participle LÚ mādidu (pl. mādidū / mandidū, CAD M/1 16–17, s.v. mādidu: 'temple official supervising the measurement, delivery, and distribution of barley and dates to Esagila, Ekur, and Eanna', OB/MB/NB < √m-d-d 'to measure', CAD M/1 5–15 madādu A; Ugaritic /m-d-d/, DULAT 525; Hebrew mādad, HALOT 547).",
+            "Rival classifier parse": "Rival: treating PD 01 as logogram AB 100 VIR after two-syllable Linear A MA-DI is refuted by zero single-sign groups (0/61), Chao1 = 50.1, and word-initial PD 01 on A11."
           },
           "symmetric_rivals": {
-            "Aegean / Hurrian / Luwian": "HT MA-DI functions as a local Cretan place/personnel unit in rosters (SPECULATIVE); non-Semitic Aegean toponym remains open"
+            "Luwian / Hurrian / Egyptian / Hattic": "Across the 5-family root database, m-d-d matches Proto-Semitic *mdd 'measure' (plus two secondary Semitic roots) against zero Hurrian, zero Hattic, one semantically unrelated Luwian verb (*māt- 'endure'), and Middle Egyptian mdd 'press, adhere to'."
           },
-          "caveats": "PD 01 remains on a flat plateau; MA-DI in Linear A is SPECULATIVE; strictly EXPLORATORY.",
-          "fork_b_pd01_note": "B15 MA-di?-[01] appends PD 01 PEDESTRIAN (0/11 fixed-anchor neighbors, 64% word-final) onto 2-syllable Linear A MA-DI—key witness separating H1 syllabogram (se/me/re/ne/de) from H2 AB 100 VIR post-determinative/logogram."
+          "caveats": "Independent three-way convergence between Pure Linear A bigrams (ma-di 6x, di-de 4x), Hagia Triada administrative MA-DI, Cretan Hieroglyphic MI*-TE*-TE* / MI*-DA*, and Akkadian temple title mādidu. Strictly EXPLORATORY."
         }
       },
       {
@@ -2920,23 +3203,21 @@
           "paradigm": "PD 36 (VINE) Chorus Refrain A: (SA-)MA-[36]-TI-I/ (B18, B21, B26)",
           "tier": "EXPLORATORY",
           "anchor_class": "E2_STRIKE2_ZERO_CIRCULARITY_PARADIGM",
-          "working_reading": "ma-ne?-ti-i/ or ma-ta?-ti-i/ (Gate 2 rival: ma-za?-ti-i/)",
-          "root": "m-n-y / š-m-n (if PD 36 = ne?) or n-t-n (if PD 36 = ta?)",
+          "working_reading": "ma-su?-ti-i/ (collision-free co-lead: ma-ja?-ti-i/; non-bijective rivals: ma-ne?-ti-i/ or ma-ta?-ti-i/)",
+          "root": "n-ś-ʾ (*maśʾatī 'my heave-offering / tribute'; co-lead m-y *mayyātī; non-bijective m-n-y / n-t-n)",
           "linear_a_parallels": [
-            "KN Za 10 JA-SA-SA-RA-MA-NA (GORILA IV pp. 8–9 prints side a ]TA-NU-MU-TI · JA-SA-SA-RA-MA and side b NA · DA-WA-[·]-ḌU-WA-ṬO · I-JA[; current lexicon.json parses CANDIDATE yaššaram=na with emphatic -na, so KN Za 10 is conditional on a √m-n-y parse rather than an uncontested anchor)",
-            "Pure LA-All intact Ø <-> SA- doublets = 0 (SA- prefixation in B21/B26 remains unattested as a productive LA doublet pair); compare HT 39 SA-MA-TI (SPECULATIVE) / MA 2c JA-MA-U-TI (SPECULATIVE, if PD 36 = u?)"
+            "HT 104 PA-RO-SU-TI (attests su-ti 1x and B11's ro-su 2x on a single Hagia Triada tablet!)",
+            "HT 39 SA-MA-TI (SPECULATIVE; structural SA-MA-...-TI parallel to B21/B26)"
           ],
           "ch_lexicon_crossrefs": [],
           "ane_comparanda": {
-            "Akkadian / Phoenician / Ugaritic / Hebrew (PD 36 = ne?, Gate 1 LA-All +6.05 / Gate 2 LA+CH-14 Firm +5.50, 6/6)": "Strongest liturgical and morphological lock (zero B11 collision with PD 26 = ni?): MA-NE-TI-I *manētī / minītī / mānātī 'my recitation / incantation / allotted portion' (DULAT 558 mnt (I) 'portion'; HALOT 603 *mənāt; Phoenician DNWSI 662 mnt₂ 'spell, incantation'; CAD M/2 86 minītu). SA-MA-NE-TI-I directly parallels Akkadian Š-causative šumnû (CAD M/1 227 §10b: šipta 7-šú tu-šam-na-[šu] 'you make him recite the incantation seven times', Craig ABRT 2 10 r. 18; ištu minūtu annītu tuš-tam-nu-šu 'after you have had him recite this incantation', BAM 339:32, 43) OR relative ša- + manētī OR lexical √š-m-n *šamnētī 'my oil-offering' (DULAT 815–817 šmn (I)/(III)).",
-            "West Semitic (PD 36 = ta?, Gate 1 +4.44 / Gate 2 +3.89, 6/6, ma-ta 4x, B11 ni-ta 5x, med 41.3%)": "MA-TA-TI-I *mattatī 'my gift' (< *mantant-, √n-t-n, PS #2608; DNWSI 710 mtt -> mtnh/ntn; West Semitic formation absent from CAD, which uses nidintu; lacks an attested š-m-t-t causative doublet).",
-            "Gate 2 Statistical Leader (PD 36 = za?, Gate 1 +7.83 / Gate 2 +10.27 #1 via CH 005=za, 6/6, med 50.0%)": "Rises to #1 on LA-All + CH-14 Firm (ni-za 2x on B11), but MA-ZA-TI-I / SA-MA-ZA-TI-I has weak Semitic liturgical fit (√m-ṣ-ʾ 'reach/find', DULAT 592; no attested š-m-ṣ-t ritual doublet)."
+            "Northwest Semitic Sacrificial Tariff Lock (PD 36 = su? -> MA-SU-TI-I/ = *maśʾatī)": "Moving PD 36 off colliding ne?/ta? to #1 collision-free Pure-LA PMI survivor su? (+0.277; su-ti 1x, B11 ro-su 2x in HT 104 PA-RO-SU-TI) reads B18 MA-SU-TI-I/ (with plene 1cs -tī) as Northwest Semitic *maśʾatī 'my sacred heave-offering / assessed temple tribute' (< *manśaʾt-, √n-ś-ʾ 'lift up, present an offering': Biblical Hebrew maśʾēt / pl. maśʾôt 'sacred contribution, temple gift, portion', Ezek 20:40 maśʾôtêkem 'your sacred offerings', 2 Chr 24:6, 9 maśʾat Mōšeh sanctuary levy, HALOT 640; Phoenician/Punic mšʾt 'sacrificial tariff payment / temple offering due' in the Marseille Tariff KAI 69:1, 3, 5, 7, 12, 14 and KAI 74, DNWSI 697 mšʾt₁; Ugaritic /n-š-ʾ/, DULAT 648). Connects B18/B21/B26 directly to the assimilated plural/intensive *maśśāʾat- candidate on B13 MA-ZA-ZA-[20]-TE.",
+            "Collision-free co-lead (PD 36 = ja?) & non-bijective rivals (ne? / ta?)": "Rival: collision-free co-lead PD 36 = ja? (ma-ja 2x, ja-ti 3x in Pure LA, +0.225 global PMI) reads MA-JA-TI-I/ *mayyātī 'my waters / liquid libation' (Ugaritic mh/my, DULAT 529; Akkadian mû, CAD M/2 149, competing with three Egyptian mjt/mjtt lemmas); non-bijective ne? (*manētī 'my recitation/portion', CAD M/2 86, DNWSI 662) collides with PD 40 = ne?, and ta? (*mattattī 'my gift', DNWSI 710) collides with B14 PD 14 = ta?."
           },
           "symmetric_rivals": {
-            "Luwian": "#659 *imani-(ti) 'to topple', #1837 *usmant(i)- 'prosperity (?)', #1028 *mattu- 'wine' (none explain Ø <-> SA- prefix commutation + -tī)",
-            "Hurrian / Hattic / Egyptian": "Hurrian only OCR Nuzi PN A-ma-an-te; Hattic 0 hits; Egyptian mnt 'so-and-so', mtt 'rectitude'"
+            "Luwian / Hurrian / Egyptian / Hattic": "On m-s-t (*maśʾat-), Semitic faces zero Hurrian, zero Egyptian, and zero Hattic matches, against a single Cuneiform Luwian stem (*masatt(i)-, #1014), which lacks both Ø- <-> SA- prefix commutation and plene 1cs -tī."
           },
-          "caveats": "Unprefixed base (Ø-) of Refrain A in closing chorus B.C03. Zero-circularity Dual-Gate check (Pure LA-All 869w/1,654bg + LA-All+CH-14 Firm +13 signs/+109bg, 0 SPECULATIVE CH-42): Davis open PD 36 = ni? fails both gates (-6.75 / -7.02, 0x ma-ni) and collides with PD 26 = ni? inside B11; u? (+7.85 / +7.30) fails positional profile (15.8% med vs. 100% med on Disc). PD 36 remains a 3-way open candidate (ne? liturgical lock / ta? B11 bigram lead / za? Gate 2 #1); strictly EXPLORATORY.",
+          "caveats": "Unprefixed base (Ø-) of Chorus Refrain A in B.C03; ma-su is 0x in Pure LA (attested 1x in CH; su-ti 1x and B11 ro-su 2x in Pure LA), while Davis's open AB 30 ni? fails ma-ni (0x). Strictly EXPLORATORY.",
           "plene_tii_audit": "Across all 869 intact Linear A syllabic words, 0 words end in -CI-I (all 16 -I finals follow -A/-E/-O diphthongs or *310, e.g., PK Za 8/14 TU-ME-I), while Linear A attests only 3 same-vowel plene finals, all -CA-A (KO Za 1 I-DA-A, KN Zb 40 U-NA-A, TY Zb 4 A-*301-KI-TA-A). The triple Disc refrain ending -TI-I/ deliberately encodes long -tī (feminine + 1cs possessive -t-ī 'my ...' or 2fs enclitic -tī, cf. IO Za 2 TA-NA-RA-TE-U-TI-NU, PS Za 2 TA-NA-I-*301-TI)."
         }
       },
@@ -2967,8 +3248,8 @@
           "paradigm": "PD 13-[01] Side A Inclusio & B19 MA-I-[13] (A1, A26, A30, B7, B8, B19)",
           "tier": "EXPLORATORY",
           "anchor_class": "E2_STRIKE2_STRUCTURAL_MORPHOLOGY",
-          "working_reading": "ma-i-[13]",
-          "root": "p-d-y (only if H1 PA-DE; open)",
+          "working_reading": "ma-i-pa?",
+          "root": "p-d-y (apocopated/split stem) or m-y + i-pa? (verbal/interrogative liturgical clause)",
           "linear_a_parallels": [
             "Linear B Knossos pa-de (5 tablets: KN Fp(1) 1+31 .4 pa-de OLE S 1 between di-ka-ta-jo di-we and pa-si-te-o-i; KN Fp(1) 48 .2 pa-de , S 1 qe-ra-si-ja S 1 pa-si-te-o-i S 1̣; KN Fs 8; KN C 394; KN Ga(3) 456) + explicit dative pa-de-i (KN Ga(4) 953[+]955 .2) — major non-Greek Knossian deity",
             "Linear A HT 9a/b, 122a PA-DE (SPECULATIVE, Padī √p-d-y 'redeemer', wine recipient) — viable only as an inflecting relational epithet, not a bare DN",
@@ -2976,12 +3257,12 @@
           ],
           "ch_lexicon_crossrefs": [],
           "ane_comparanda": {
-            "Ugaritic / Aegean (H1 syllabogram vs. H2 VIR classifier)": "Sole occurrence of PD 13 WITHOUT PD 01, inside Side B closing chorus B.C04 between B18 and B20; compare Linear A HT 89 MA-I-MI ('water-drawers of the sanctuary', SPECULATIVE). Under H1, cf. DULAT 653–654 /p-d-y/ 'to redeem' (GN/PN pdy) if PA-DE; under H2, PD 01 functions as AB 100 VIR post-determinative/logogram (ref. Egyptian/Anatolian classifiers)."
+            "Morphological boundary test (MA-I-PA)": "Sole occurrence of PD 13 = pa? WITHOUT PD 01 = de?, standing inside Side B closing chorus B.C04 between B18 MA-SU-TI-I/ and B20 MA-RA₂-TI/ (ma-i 6x, i-pa 1x in Pure Linear A; cf. HT 89 MA-I-MI). Proves PD 13 and PD 01 are separable syllabograms rather than an indivisible logogram or frozen divine name: either MA-I-PA writes a distinct MA-I- word (cf. Semitic *may- 'water' or proclitic mā + *yipʿal) or -DE on A1/A26/A30/B7/B8 contains a separable stem-final dental."
           },
           "symmetric_rivals": {
             "Luwian / Hurrian / Egyptian": "Luwian *pad(a/i)- 'foot' (#1190/1196); Hurrian šid- 'curse' (#828); Egyptian sd 'clothed' (#101)"
           },
-          "caveats": "Dual-Gate audit (Pure LA-All + CH-14 Firm, 0 SPECULATIVE CH-42): PD 13 hits 4/4 fixed left anchors (#1 se +4.70/+4.33, #2 nu +4.41/+4.04, #3 pa +3.93/+3.56 [ka-pa 7x], #4 ru +2.23/+1.86, #6 ta +2.06/+1.70 [L1=0.25]); PD 01 touches 0/11 fixed anchors (63.6% final: se 0.11, ju/me 0.16, re/ne 0.21, de 0.44); PD 18 (12 tokens, 0% initial) scores #1 u (+11.36/+10.81, 6/7) as a high-frequency bound enclitic. Affixal falsifier on a bare proper name: [13]-[01] alternates between [02]-KA-...-[18] (A1) and [15]-TI-...-[18] (B8), takes compound suffix -[39]-[33] (B7, shared with B16), and drops [01] in B19 MA-I-[13]—ruling out an uninflecting DN and leaving two co-leads: (i) logogram PD 01 = AB 100 VIR in an inflecting agentive title (explaining B15 MA-di?-[01] <-> LA MA-DI and 0/11 fixed anchors, with A11 logogram-initial) vs. (ii) a fully inflected verbal/nominal stem (or relational epithet PA-DE 'redeemer/lord'). Strictly EXPLORATORY."
+          "caveats": "Crucial internal morphological control preventing over-identification of PA-DE with an invariable proper theonym. Strictly EXPLORATORY."
         }
       },
       {
@@ -3060,23 +3341,20 @@
           "paradigm": "PD 36 (VINE) Chorus Refrain A: (SA-)MA-[36]-TI-I/ (B18, B21, B26)",
           "tier": "EXPLORATORY",
           "anchor_class": "E2_STRIKE2_ZERO_CIRCULARITY_PARADIGM",
-          "working_reading": "sa-ma-ne?-ti-i/ or sa-ma-ta?-ti-i/ (Gate 2 rival: sa-ma-za?-ti-i/)",
-          "root": "m-n-y / š-m-n (if PD 36 = ne?) or n-t-n (if PD 36 = ta?)",
+          "working_reading": "sa?-ma-su?-ti-i/ (co-lead: sa?-ma-ja?-ti-i/; non-bijective rival: sa?-ma-ne?-ti-i/)",
+          "root": "n-ś-ʾ (*ša-maśʾatī 'that of my heave-offering / tribute'; co-lead m-y; non-bijective m-n-y)",
           "linear_a_parallels": [
-            "KN Za 10 JA-SA-SA-RA-MA-NA (GORILA IV pp. 8–9 prints side a ]TA-NU-MU-TI · JA-SA-SA-RA-MA and side b NA · DA-WA-[·]-ḌU-WA-ṬO · I-JA[; current lexicon.json parses CANDIDATE yaššaram=na with emphatic -na, so KN Za 10 is conditional on a √m-n-y parse rather than an uncontested anchor)",
-            "Pure LA-All intact Ø <-> SA- doublets = 0 (SA- prefixation in B21/B26 remains unattested as a productive LA doublet pair); compare HT 39 SA-MA-TI (SPECULATIVE) / MA 2c JA-MA-U-TI (SPECULATIVE, if PD 36 = u?)"
+            "HT 104 PA-RO-SU-TI (su-ti 1x, ro-su 2x) & HT 39 SA-MA-TI (SPECULATIVE)"
           ],
           "ch_lexicon_crossrefs": [],
           "ane_comparanda": {
-            "Akkadian / Phoenician / Ugaritic / Hebrew (PD 36 = ne?, Gate 1 LA-All +6.05 / Gate 2 LA+CH-14 Firm +5.50, 6/6)": "Strongest liturgical and morphological lock (zero B11 collision with PD 26 = ni?): MA-NE-TI-I *manētī / minītī / mānātī 'my recitation / incantation / allotted portion' (DULAT 558 mnt (I) 'portion'; HALOT 603 *mənāt; Phoenician DNWSI 662 mnt₂ 'spell, incantation'; CAD M/2 86 minītu). SA-MA-NE-TI-I directly parallels Akkadian Š-causative šumnû (CAD M/1 227 §10b: šipta 7-šú tu-šam-na-[šu] 'you make him recite the incantation seven times', Craig ABRT 2 10 r. 18; ištu minūtu annītu tuš-tam-nu-šu 'after you have had him recite this incantation', BAM 339:32, 43) OR relative ša- + manētī OR lexical √š-m-n *šamnētī 'my oil-offering' (DULAT 815–817 šmn (I)/(III)).",
-            "West Semitic (PD 36 = ta?, Gate 1 +4.44 / Gate 2 +3.89, 6/6, ma-ta 4x, B11 ni-ta 5x, med 41.3%)": "MA-TA-TI-I *mattatī 'my gift' (< *mantant-, √n-t-n, PS #2608; DNWSI 710 mtt -> mtnh/ntn; West Semitic formation absent from CAD, which uses nidintu; lacks an attested š-m-t-t causative doublet).",
-            "Gate 2 Statistical Leader (PD 36 = za?, Gate 1 +7.83 / Gate 2 +10.27 #1 via CH 005=za, 6/6, med 50.0%)": "Rises to #1 on LA-All + CH-14 Firm (ni-za 2x on B11), but MA-ZA-TI-I / SA-MA-ZA-TI-I has weak Semitic liturgical fit (√m-ṣ-ʾ 'reach/find', DULAT 592; no attested š-m-ṣ-t ritual doublet)."
+            "Northwest Semitic / Akkadian (SA-MA-SU-TI-I/ = *ša-maśʾatī)": "SA-prefixed counterpart to B18 MA-SU-TI-I/ in closing chorus B.C05 (repeated verbatim at B26 in B.C07): proclitic relative/determinative ša- (Akkadian ša, CAD Š/1 1; Phoenician/Hebrew ša-/še-, matching B22 SI-PI-NA-MI ša pāni and A6/B2 SI-RA₂-TI-KA/-TE) + *maśʾatī 'that which pertains to my sacred heave-offering / assessed tribute' (HALOT 640 maśʾēt; KAI 69 mšʾt, DNWSI 697; see B18).",
+            "Rivals (PD 36 = ja? / ne? / ta?)": "Rival: collision-free co-lead ja? reads *ša-mayyātī ('that of my libation waters', DULAT 529); non-bijective ne? reads *ša-manētī or Š-causative šumnû (CAD M/1 227, colliding with PD 40 = ne?)."
           },
           "symmetric_rivals": {
-            "Luwian": "#659 *imani-(ti) 'to topple', #1837 *usmant(i)- 'prosperity (?)', #1028 *mattu- 'wine' (none explain Ø <-> SA- prefix commutation + -tī)",
-            "Hurrian / Hattic / Egyptian": "Hurrian only OCR Nuzi PN A-ma-an-te; Hattic 0 hits; Egyptian mnt 'so-and-so', mtt 'rectitude'"
+            "Luwian / Hurrian / Egyptian / Hattic": "Same 5-family asymmetry as B18 (0 Hurrian/Egyptian/Hattic, 1 Luwian *masatt(i)- lacking Ø- <-> SA- commutation)."
           },
-          "caveats": "SA-prefixed Refrain A in closing chorus B.C05 (commutes with Ø- in B18). Zero-circularity Dual-Gate check (Pure LA-All 869w/1,654bg + LA-All+CH-14 Firm +13 signs/+109bg, 0 SPECULATIVE CH-42): Davis open PD 36 = ni? fails both gates (-6.75 / -7.02, 0x ma-ni) and collides with PD 26 = ni? inside B11; u? (+7.85 / +7.30) fails positional profile (15.8% med vs. 100% med on Disc). PD 36 remains a 3-way open candidate (ne? liturgical lock / ta? B11 bigram lead / za? Gate 2 #1); strictly EXPLORATORY.",
+          "caveats": "SA-prefixed Refrain A in closing chorus B.C05 (commutes with Ø- in B18); see B18. Strictly EXPLORATORY.",
           "plene_tii_audit": "Across all 869 intact Linear A syllabic words, 0 words end in -CI-I (all 16 -I finals follow -A/-E/-O diphthongs or *310, e.g., PK Za 8/14 TU-ME-I), while Linear A attests only 3 same-vowel plene finals, all -CA-A (KO Za 1 I-DA-A, KN Zb 40 U-NA-A, TY Zb 4 A-*301-KI-TA-A). The triple Disc refrain ending -TI-I/ deliberately encodes long -tī (feminine + 1cs possessive -t-ī 'my ...' or 2fs enclitic -tī, cf. IO Za 2 TA-NA-RA-TE-U-TI-NU, PS Za 2 TA-NA-I-*301-TI)."
         }
       },
@@ -3109,21 +3387,22 @@
           "paradigm": "PI-NA-*86 (B29, B22)",
           "tier": "EXPLORATORY",
           "anchor_class": "E1_HELD_SOURCE_ADOPTED_PLUS_CH040",
-          "working_reading": "[27]-pi-na-mi? (si?-pi-na-mi? / ki?-pi-na-mi?)",
-          "root": "p-n-m",
+          "working_reading": "si?-pi-na-mi? (co-lead rival: ru?-pi-na-mi?)",
+          "root": "p-n-m (ša pāni 'before, in the presence of')",
           "linear_a_parallels": [
             "PK Za 10–11 I-PI-NA-MI-NA (CANDIDATE)",
             "IO Za 2, 15 I-PI-NA-MA (PROBABLE)"
           ],
           "ch_lexicon_crossrefs": [],
           "ane_comparanda": {
-            "NWS / Akkadian": "Same √p-n-m stem as B29 (DULAT 664–665; HALOT 938; CAD P 84 ff.); mirrors B29 in B.C06 ([27]-PI-NA-mi? | TI-[18]-TE | TI-RA2-TI/), proving PD 27 commutes with MA- in the identical prefix slot before PI-NA-*86 and RA2-TI."
+            "Akkadian / Northwest Semitic (Primary Bijection Lock: PD 27 = si?)": "Same √p-n-m stem as B29 MA-PI-NA-MI (DULAT 664–665; HALOT 938; CAD P 84–95), standing before B23 TI-NI-TE and B24 TI-RA₂-TI/ in B.C06 just as B29 stands before B30 RA₂-TI/ in B.C08. With PD 27 = si? (hitting si-pi 3x in Pure Linear A, whereas ru-pi is 0x), B22 SI-PI-NA-MI matches compound prepositional/relative ša pāni 'before, in front of, belonging to the presence of' (CAD P 85, s.v. pānu §1f ša pāni; NWS proclitic š(a)- + pānîm), commuting directly with ablative mippənê ('from before') on B29 and Linear A I-PI-NA-MA / I-PI-NA-MI-NA.",
+            "Northwest Semitic co-lead rival (PD 27 = ru?)": "Rival: under co-lead PD 27 = ru? (R-class /l ~ r/, 0x ru-pi in Pure LA), RU-PI-NA-MI matches Northwest Semitic l-pn- 'before, in the presence of' (DULAT 664–665; Lev 1:3 lipnê)."
           },
           "symmetric_rivals": {
             "Hurrian": "Hurrian/Hittite -pi-na-a-ma (KBo 23.33+), contra-indicated by commuting prefix [27]- / MA-",
             "Luwian / Egyptian / Hattic": "0 exact matches"
           },
-          "caveats": "PD 27 bifurcates between ki? (25 free) and si? (25=mi, CH-14 Firm); PD 25 = mi? rests on CH 040 (SPECULATIVE) + PK Za 10–11; strictly EXPLORATORY."
+          "caveats": "Locking PD 27 = si? gives B22 an attested 3x Pure Linear A initial bigram (si-pi) while resolving both PD 06 = nu? and the PD 27 / PD 41 collision. Strictly EXPLORATORY."
         }
       },
       {
@@ -3148,6 +3427,28 @@
           "confidence": "EXPLORATORY",
           "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
           "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
+        },
+        "exploratory_comparanda": {
+          "paradigm": "PD 18 (BOOMERANG) Closing-Clause Pair: TI-[18]-TE (B23) & TI-NA-[18]-[24] (B25)",
+          "tier": "EXPLORATORY",
+          "anchor_class": "E1_HELD_SOURCE_1SLOT_CROSSWORD",
+          "working_reading": "ti-ni?-te (rivals: ti-nu?-te / ti-u?-te)",
+          "root": "t-n-n (*tinnīt-) or y-t-n (ytnt 'gift-offering') or ṯ-n-y ('chant')",
+          "linear_a_parallels": [
+            "HT 27a.1 TI-NI-TA · *307 (CONFIRMED Mesara heading, 4 km from Phaistos; matches ti-ni- + oblique/genitive -te after B22 RU-PI-NA-MI)",
+            "ZA 10a.1 TA-NA-TE & HT 7a / 10b / 49a / 98a TA-NA-TI (exact -TE/-TI variants; cf. Linear B KN Uf(1) 311.2 ta-na-ti, KN De 1618.B ta-na-to)",
+            "KH 92 KU-NI-TE & PK Zb 21 KI-TA-NI-TE (attest -NI-TE feminine endings in Linear A)",
+            "IO Za 2 TA-NA-RA-TE-U-TI-NU (1cp -nu rival parallel if PD 18 = nu?)"
+          ],
+          "ch_lexicon_crossrefs": [],
+          "ane_comparanda": {
+            "Mesara / Northwest Semitic (PD 18 = ni?, 7/7 LA bigrams, L1 = 0.204)": "Stands directly between B22 SI-PI-NA-MI (ša pāni 'before, in the presence of'; rival l-pina=mi) and B24 TI-RA₂-TI/ ('may she/it be accepted!', √r-ṣ-y) inside closing stanza B.C06. Three Northwest Semitic readings fit TI-NI-TE: (1) oblique/vocative Tinnīte beside HT 27a.1 TI-NI-TA (Greek-lettered Punic Θινιθ/Θεννειθ, El-Hofra EH 1; Krahmalkov 2000, 126, 495); (2) Bronze Age sacrificial noun *tinīt- beside Ugaritic ytnt 'gift, offering' (KTU 1.127:5 dt nảt w ytnt, DULAT 977; cf. ZA 15a I-TI-NI-SA), needing no Iron Age bridge; or (3) *ṯinīt- from √ṯ-n-y 'repeat, chant' (KTU 1.2 IV 8 ṯnt, DULAT 910–911; Hebrew tānāh II, Judg 5:11, 11:40, BDB 1072; Mari Akkadian tēnītu 'relief troops', CAD T 344, is excluded). Assigning ni? to PD 18 also aligns all five word-final -NI tokens as 1cs -nī with the -TI-I/ (-tī) refrain.",
+            "Bijection fork & Semitic rival (PD 18 = za? / nu?)": "Rival: assigning ni? to PD 26 shifts PD 18 to za? (B23 TI-ZA-TE, forfeiting HT 27a TI-NI-TA, B14 KI-TA-NI, and B6 KI-NA-NI-TA₂/ to revive A8 KN Zc 7 A-KA-NU-ZẠ-TỊ), while nu? leads unsmoothed disjoint Side B bigrams (3/3) yet scores 0/4 on na-nu across A14, A20, B6, and B25."
+          },
+          "symmetric_rivals": {
+            "Cuneiform Luwian / Hurrian / Hattic / Egyptian": "Rival: Cuneiform Luwian attests cultic dānit- '(cult object)' (N-APl da-a-ni-(i)-ta / ta-a-ni-ta) and priestess title ᶠdāniti(ya)- (Melchert 1993, 205), while Hurrian uses final -ni productively and Hattic/Egyptian attest dundu and tnt/ḏnd; none of these explain the surrounding l-pn-m <-> m-pn-m and Ø- <-> SA- prefix commutations."
+          },
+          "caveats": "Under strict 1-to-1 bijection, assigning ni? to PD 18 moves PD 26 (HORN) to ro? (KU-RO 38x, B11 [02]-RO-SU-NE) or co-lead pa₃? (KU-PA₃ 12x). Outside HT 27a.1 TI-NI-TA, explicit Levantine tnt theonymy is Iron Age, keeping Ugaritic ytnt and √ṯ-n-y active as Bronze Age controls. Strictly EXPLORATORY."
         }
       },
       {
@@ -3219,6 +3520,25 @@
           "confidence": "EXPLORATORY",
           "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
           "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
+        },
+        "exploratory_comparanda": {
+          "paradigm": "PD 18 (BOOMERANG) Closing-Clause Pair: TI-NA-[18]-[24] (B25; cf. B23)",
+          "tier": "EXPLORATORY",
+          "anchor_class": "E1_HELD_SOURCE_1SLOT_CROSSWORD",
+          "working_reading": "ti-na-ni?-za? (rivals: ti-na-ni?-ta₂? / ti-na-nu?-za?)",
+          "root": "polymorphemic TI-NA-NI- + demonstrative -ZA (z / zāt)",
+          "linear_a_parallels": [
+            "ZA 5a.3 O-TA-NI-ZA-SE 6 (exact -TA-NI-ZA- sequence on a Zakros wine tablet; ni-za 2x in Linear A)",
+            "PL Zf 1 TA-NU-NI-KI-NA (Mesara prefix verb tanūḥūn) & PH Zb 5 WA-PỊ-TI-NA-RA₂"
+          ],
+          "ch_lexicon_crossrefs": [],
+          "ane_comparanda": {
+            "Morphological parse (PD 18 = ni?, PD 24 = za?)": "Follows B23 TI-NI-TE · B24 TI-RA₂-TI/ and precedes B26 SA-MA-[36]-TI-I/. Zero 4-radical T-N-N-S roots exist in Semitic, confirming prefixal TI-NA-NI- plus enclitic demonstrative -ZA (z / zāt 'this', matching KN Zc 7 A-KA-NU-ZẠ-TỊ and KTU 6.70:1 ảgn z). Eliminates PD 24 = di? (ni-di 0x)."
+          },
+          "symmetric_rivals": {
+            "Luwian / Egyptian": "Four-consonant T-N-N-S matches one Luwian stem (*tannas(a)-) and one Egyptian personal name (ꜥnḫ-n⸗s), zero Hurrian or Hattic."
+          },
+          "caveats": "Links closing stanza B.C06 directly to the A2/B10/B5/B13 PD 24 = za? paradigm. Strictly EXPLORATORY."
         }
       },
       {
@@ -3252,23 +3572,19 @@
           "paradigm": "PD 36 (VINE) Chorus Refrain A: (SA-)MA-[36]-TI-I/ (B18, B21, B26)",
           "tier": "EXPLORATORY",
           "anchor_class": "E2_STRIKE2_ZERO_CIRCULARITY_PARADIGM",
-          "working_reading": "sa-ma-ne?-ti-i/ or sa-ma-ta?-ti-i/ (Gate 2 rival: sa-ma-za?-ti-i/)",
-          "root": "m-n-y / š-m-n (if PD 36 = ne?) or n-t-n (if PD 36 = ta?)",
+          "working_reading": "sa?-ma-su?-ti-i/ (co-lead: sa?-ma-ja?-ti-i/; non-bijective rival: sa?-ma-ne?-ti-i/)",
+          "root": "n-ś-ʾ (*ša-maśʾatī 'that of my heave-offering / tribute'; co-lead m-y; non-bijective m-n-y)",
           "linear_a_parallels": [
-            "KN Za 10 JA-SA-SA-RA-MA-NA (GORILA IV pp. 8–9 prints side a ]TA-NU-MU-TI · JA-SA-SA-RA-MA and side b NA · DA-WA-[·]-ḌU-WA-ṬO · I-JA[; current lexicon.json parses CANDIDATE yaššaram=na with emphatic -na, so KN Za 10 is conditional on a √m-n-y parse rather than an uncontested anchor)",
-            "Pure LA-All intact Ø <-> SA- doublets = 0 (SA- prefixation in B21/B26 remains unattested as a productive LA doublet pair); compare HT 39 SA-MA-TI (SPECULATIVE) / MA 2c JA-MA-U-TI (SPECULATIVE, if PD 36 = u?)"
+            "HT 104 PA-RO-SU-TI (su-ti 1x, ro-su 2x) & HT 39 SA-MA-TI (SPECULATIVE)"
           ],
           "ch_lexicon_crossrefs": [],
           "ane_comparanda": {
-            "Akkadian / Phoenician / Ugaritic / Hebrew (PD 36 = ne?, Gate 1 LA-All +6.05 / Gate 2 LA+CH-14 Firm +5.50, 6/6)": "Strongest liturgical and morphological lock (zero B11 collision with PD 26 = ni?): MA-NE-TI-I *manētī / minītī / mānātī 'my recitation / incantation / allotted portion' (DULAT 558 mnt (I) 'portion'; HALOT 603 *mənāt; Phoenician DNWSI 662 mnt₂ 'spell, incantation'; CAD M/2 86 minītu). SA-MA-NE-TI-I directly parallels Akkadian Š-causative šumnû (CAD M/1 227 §10b: šipta 7-šú tu-šam-na-[šu] 'you make him recite the incantation seven times', Craig ABRT 2 10 r. 18; ištu minūtu annītu tuš-tam-nu-šu 'after you have had him recite this incantation', BAM 339:32, 43) OR relative ša- + manētī OR lexical √š-m-n *šamnētī 'my oil-offering' (DULAT 815–817 šmn (I)/(III)).",
-            "West Semitic (PD 36 = ta?, Gate 1 +4.44 / Gate 2 +3.89, 6/6, ma-ta 4x, B11 ni-ta 5x, med 41.3%)": "MA-TA-TI-I *mattatī 'my gift' (< *mantant-, √n-t-n, PS #2608; DNWSI 710 mtt -> mtnh/ntn; West Semitic formation absent from CAD, which uses nidintu; lacks an attested š-m-t-t causative doublet).",
-            "Gate 2 Statistical Leader (PD 36 = za?, Gate 1 +7.83 / Gate 2 +10.27 #1 via CH 005=za, 6/6, med 50.0%)": "Rises to #1 on LA-All + CH-14 Firm (ni-za 2x on B11), but MA-ZA-TI-I / SA-MA-ZA-TI-I has weak Semitic liturgical fit (√m-ṣ-ʾ 'reach/find', DULAT 592; no attested š-m-ṣ-t ritual doublet)."
+            "Northwest Semitic / Akkadian (SA-MA-SU-TI-I/ = *ša-maśʾatī)": "Second verbatim occurrence of SA-prefixed Refrain A in closing chorus B.C07 (*ša-maśʾatī 'that of my sacred heave-offering / tribute', HALOT 640, KAI 69 mšʾt, DNWSI 697; see B18 and B21)."
           },
           "symmetric_rivals": {
-            "Luwian": "#659 *imani-(ti) 'to topple', #1837 *usmant(i)- 'prosperity (?)', #1028 *mattu- 'wine' (none explain Ø <-> SA- prefix commutation + -tī)",
-            "Hurrian / Hattic / Egyptian": "Hurrian only OCR Nuzi PN A-ma-an-te; Hattic 0 hits; Egyptian mnt 'so-and-so', mtt 'rectitude'"
+            "Luwian / Hurrian / Egyptian / Hattic": "Same 5-family asymmetry as B18 and B21."
           },
-          "caveats": "SA-prefixed Refrain A in closing chorus B.C07 (identical to B21). Zero-circularity Dual-Gate check (Pure LA-All 869w/1,654bg + LA-All+CH-14 Firm +13 signs/+109bg, 0 SPECULATIVE CH-42): Davis open PD 36 = ni? fails both gates (-6.75 / -7.02, 0x ma-ni) and collides with PD 26 = ni? inside B11; u? (+7.85 / +7.30) fails positional profile (15.8% med vs. 100% med on Disc). PD 36 remains a 3-way open candidate (ne? liturgical lock / ta? B11 bigram lead / za? Gate 2 #1); strictly EXPLORATORY.",
+          "caveats": "SA-prefixed Refrain A in closing chorus B.C07 (identical to B21); see B18. Strictly EXPLORATORY.",
           "plene_tii_audit": "Across all 869 intact Linear A syllabic words, 0 words end in -CI-I (all 16 -I finals follow -A/-E/-O diphthongs or *310, e.g., PK Za 8/14 TU-ME-I), while Linear A attests only 3 same-vowel plene finals, all -CA-A (KO Za 1 I-DA-A, KN Zb 40 U-NA-A, TY Zb 4 A-*301-KI-TA-A). The triple Disc refrain ending -TI-I/ deliberately encodes long -tī (feminine + 1cs possessive -t-ī 'my ...' or 2fs enclitic -tī, cf. IO Za 2 TA-NA-RA-TE-U-TI-NU, PS Za 2 TA-NA-I-*301-TI)."
         }
       },
@@ -3326,6 +3642,28 @@
           "confidence": "EXPLORATORY",
           "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
           "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
+        },
+        "exploratory_comparanda": {
+          "paradigm": "PD 06 (WOMAN) Closing-Clause Opener: [02]-[06]-TE-NA-TI (B28; cf. B16, A24, A8)",
+          "tier": "EXPLORATORY",
+          "anchor_class": "E1_HELD_SOURCE_1SLOT_CROSSWORD",
+          "working_reading": "[02]-nu?-te-na-ti (rival: [02]-ru?-te-na-ti)",
+          "root": "n-t-n / n-d-n (nudunnû / nadānātu 'votive gift, tribute'; rival *ladan- if ru?)",
+          "linear_a_parallels": [
+            "PK Za 11 U-NA-RU-KA-NA-TI · I-PI-NA-MI-NA (same -NA-TI ending immediately before PI-NA- in the libation formula)",
+            "HT 97a KA-NU-TI (recorded alongside PA-I-TO and MA-DI; supports ka-nu on A8)"
+          ],
+          "ch_lexicon_crossrefs": [
+            "CHIC_201 NE-DU-TA*-SU (compared with Akkadian nidittu 'gift' under √n-t-n)"
+          ],
+          "ane_comparanda": {
+            "Akkadian / Northwest Semitic (Primary Bijection Lock: PD 06 = nu?)": "Opens final clause B.C08 immediately before B29 MA-PI-NA-MI and B30 RA₂-TI/. With PD 27 = si? freeing PD 06 to take its clean 3/3 Pure Linear A bigram lead nu? (ka-nu 1x, nu-ni 2x, nu-te 4x), [02]-NU-TE-NA-TI aligns with Semitic √n-t-n / √n-d-n 'give, dedicate': Akkadian nadānu 'gift, tribute, offering delivery', pl. nadānātu (CAD N/1 41), and nudunnû 'votive gift, endowment', syllabic nu-din-nu-ú, nu-du-na-am (CAD N/2 310), while matching A8 [02]-KA-NU-NI-[?] and Mesara A24 NU-NI-[17]-DA/ (cf. Platanos PL Zf 1 NI-NU-NI).",
+            "Semitic / Aegean Resin Rival (PD 06 = ru?)": "Rival: PD 06 = ru? (3/3 LA bigrams) reads [02]-RU-TE-NA-TI, comparing *ladan- 'ladanum (Cretan Cistus aromatic resin)' (Akkadian ladinnu/ladunu, CAD L 36; Ugaritic ltn, DULAT 502; Greek λήδανον/λάδανον, Beekes 2010, 855)."
+          },
+          "symmetric_rivals": {
+            "Egyptian / Hattic": "Rival: PD 06 = wi? gives WI-TE-NA-TI, matching Egyptian wdn 'offer a libation' and Hattic witanu, weakened by 0/1 on A8 ka-wi; under nu?, Egyptian nḏnḏ provides a consonantal control."
+          },
+          "caveats": "PD 06 occurs 0/4 times word-final, refuting a post-determinative classifier; locking PD 27 = si? resolves PD 06 = nu? cleanly without bijection conflict. Strictly EXPLORATORY."
         }
       },
       {
@@ -3377,7 +3715,7 @@
             "Hattic": "0 exact matches (nearest Shoresh pnml, d*=0.5)"
           },
           "syntagmatic_control": "Paired in B.C08 directly before B30 RA2-TI/, forming the Davis-ADOPTED PI-NA ... RA-TI closing collocation (p = 0.000010 over 100,000 random 10-sign bijections; p_FWER = 0.00005 across all 15 peak-sanctuary root pairs).",
-          "caveats": "Final PD 25 = mi? rests on CH 040 (SPECULATIVE) and PK Za 10–11 (leave-PK-Za-out drops LA-All M5 lift from z=+2.23 to +1.74); Shoresh skeleton pnm alone is UNINFORMATIVE (p=0.614); strictly EXPLORATORY."
+          "caveats": "Final PD 25 = mi? is the sole frequent Linear A syllable scoring positive on PD 25 (3/3), CH 040 (3/4), and Linear A AB *86 (2/2, HT 140 *86-SỊ-NI -> MI-SI-NI 'scales', DULAT 599–600, though dotted and logographically ambiguous per GORILA I 237), with Egyptian mnš 'cargo ship' (Faulkner CDME 110) as acrophonic source. Leave-PK-Za-out still drops LA-All lift from z=+2.23 to +1.74, and skeleton pnm alone is uninformative (p=0.614). Strictly EXPLORATORY."
         }
       },
       {

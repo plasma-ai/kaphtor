@@ -1,10 +1,10 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/PA_DI
-title: "PA*-DI* (072-039)"
-desc: "Cretan Hieroglyphic word PA*-DI* [072-039], Tier 1 SPECULATIVE: Padī (personal name), after sa-na*-[061] in the heading of the Knossos medallion CHIC_040."
+title: "PA*-DI (072-039)"
+desc: "Cretan Hieroglyphic word PA*-DI [072-039], Tier 1 SPECULATIVE: Padī (personal name), after sa-na*-[061] in the heading of the Knossos medallion CHIC_040."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
-form: "PA*-DI*"
+form: "PA*-DI"
 tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.3
@@ -12,10 +12,10 @@ reading: "Padī"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-05T20:16:48Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# PA*-DI* (072-039)
+# PA*-DI (072-039)
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/_index|..]]
 
@@ -27,7 +27,7 @@ updated: 2026-12-07T03:27:58Z
 
 | Field | Value |
 |---|---|
-| Headword | PA\*-DI\* |
+| Headword | PA\*-DI |
 | CH sequence | `072-039` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_072\|CH_072]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_039\|CH_039]]) |
 | Sign-value basis | 072=pa SPECULATIVE; 039=di CANDIDATE |
 | Proposed reading | Padī |
@@ -43,7 +43,7 @@ updated: 2026-12-07T03:27:58Z
 |---|---|
 | Ugaritic | pdy (II), a personal name, etymology uncertain, syllabic pa-di/dì-ya (PRU 3 194:2; PRU 6 112:6); KTU 4.15:3, 4.46:12 (DULAT 653–654); /p-d-y/ 'to redeem, ransom', with the element /padī-/ in names (DULAT 653) |
 | Ugarit (syllabic) | Padiya (Kinlaw 1967, 91) |
-| Neo-Assyrian | Padi, a king's name in the inscriptions of Sennacherib (RINAP 3) |
+| Neo-Assyrian | Padi, a king's name in the inscriptions of Sennacherib (RINAP 3/1, Sennacherib 4:42, 22 ii 73) |
 | Linear A | PA-DE Padī, who draws wine on HT 9a and stands in the roster HT 122a |
 
 ## Symmetric multi-family rivals

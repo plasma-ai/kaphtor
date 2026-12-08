@@ -1,7 +1,7 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/I_DU_T
 title: "I*-DU-T* (009-056-061)"
-desc: "Cretan Hieroglyphic word I*-DU-T* [009-056-061], Tier 1 SPECULATIVE: personal name Yidu with -t suffix (matching Linear A HT 104 I-DU-TI), or 'wages, hire, share' (Akk. idū/idātu)."
+desc: "Cretan Hieroglyphic word I*-DU-T* [009-056-061], Tier 1 SPECULATIVE: Yidu-t (personal name, matching Linear A HT 104 I-DU-TI)."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
 form: "I*-DU-T*"
@@ -31,7 +31,7 @@ updated: 2026-12-07T17:00:05Z
 | CH sequence | `009-056-061` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_009\|CH_009]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_056\|CH_056]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_061\|CH_061]]) |
 | Sign-value basis | 009=i SPECULATIVE; 056=du CANDIDATE; 061=-t SPECULATIVE |
 | Proposed reading | yidu-t / idātu |
-| Meaning | personal name Yidu with -t suffix (matching Linear A HT 104 I-DU-TI), or 'wages, hire, share' (Akk. idū/idātu) |
+| Meaning | Yidu-t (personal name, matching Linear A HT 104 I-DU-TI) |
 | Root | y-d |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
 | Semantic field | administrative / personal_name |
@@ -67,6 +67,6 @@ HT 104 I-DU-TI.
 
 ## Notes
 
-Attested across media at Knossos: incised on clay nodule CHIC_018 (face beta, CHIC 1996, 77) and seal-stamped on clay boulette CHIC_156 alongside CHIC_139 (CHIC 1996, 203). Directly parallels Linear A HT 104 I-DU-TI; held at tier 1 because 009 and 061 remain speculative and the short d-t skeleton has Anatolian and Egyptian rivals.
+Attested across media at Knossos: incised on crescent CHIC_018 beta (009-056-061, HM 174) and stamped on clay boulette CHIC_156 (X 009-056-061, HM 107, alongside CHIC_139 i\*-ru-ra-pi\*). Matches Linear A HT 104 I-DU-TI on the Yidu- stem (DULAT 938–941 yd). Rival: Akkadian idū / idātu 'wages, hire' (CAD I/J 16). Two attestations.
 
 <!-- END kaphtor:record -->

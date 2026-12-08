@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_267
-title: "CHIC_267 — Three-sided prism #267"
+title: "CHIC_267—Three-sided prism #267"
 desc: "Cretan Hieroglyphic inscription CHIC_267 (Prisme à 3 faces (S)), Kythera, date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "other"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Kythera"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-05T20:16:48Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_267 — Three-sided prism #267
+# CHIC_267—Three-sided prism #267
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/_index|..]]
 
@@ -32,8 +32,8 @@ updated: 2026-12-05T20:16:48Z
 | Material | Agate jaune |
 | Site | Kythera |
 | Site code | KY |
-| Museum | HM 1900.6-13.2 |
-| CMS reference | CMS •, • |
+| Museum | BM (GR/R) 1900.6-13.2 |
+| CMS reference | CMS VII, 36 |
 | Edition / page ref | CMS VII, 36. |
 | Transcription confidence | HIGH |
 | Review status | SOURCE_BACKED |
@@ -55,15 +55,16 @@ updated: 2026-12-05T20:16:48Z
 | Field | Value |
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
-| Focus sequence | alpha: 054-010-054 |
-| Words | MA-RI\*-MA, \[036\]-RU\*, TI\*-I\* |
-| Notes | Cleanly verified on primary plate CHIC p. 261; note co-occurrence of PROBABLE 054=ma (alpha) with unpromoted 036 (beta), constraining 036=ma. |
+| Focus sequence | alpha: 054-010-054 \| beta: X 036-092 \| gamma: X 050-011 |
+| Words | MA-\[010\]-MA, \[036\]-RU\*, TI\*-I\* |
+| Gloss | ma-\[010\]-ma (free-face onomastic stem) \| \[036\]-ru\* (short Slot-3 formula) \| ti\*-i\* (face gamma) |
+| Notes | Verified on primary plate CHIC p. 261 (BM GR/R 1900.6-13.2): pairs PROBABLE 054 = ma on alpha (054-010-054, extending Hagia Triada sealing #155 054-010; exploratory PN Marima under prior FMV 2022 010 = ri) with unvalued 036 on beta (X 036-092) and active X 050-011 (ti\*-i\*) on gamma. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/MA_RI_MA\|MA-RI\*-MA]] | `054-010-054` | Tier 1 (SPECULATIVE) | Marima (personal name, a seal owner) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/MA_010_MA\|MA-&#91;010&#93;-MA]] | `054-010-054` | Tier 0 (UNASSIGNED) | unassigned Kythera agate prism free-face legend |
 
 ## Source
 

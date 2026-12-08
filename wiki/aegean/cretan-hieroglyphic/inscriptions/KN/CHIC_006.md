@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_006
-title: "CHIC_006 — Nodule #006"
+title: "CHIC_006—Nodule #006"
 desc: "Cretan Hieroglyphic inscription CHIC_006 (Nodule (Ha)), Knossos, [MM II]."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "kn"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-05T20:16:48Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_006 — Nodule #006
+# CHIC_006—Nodule #006
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/_index|..]]
 
@@ -46,6 +46,10 @@ updated: 2026-12-05T20:16:48Z
 | beta | `vacat` | unmarked | vacat |  |
 | gamma | `\*154` | unmarked | signs |  |
 | delta | `vacat` | unmarked | vacat |  |
+
+## Signs attested
+
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_154|CH_\*154]] (olive / fruit cluster logogram (CHIC \*154)).
 
 ## Apparatus
 

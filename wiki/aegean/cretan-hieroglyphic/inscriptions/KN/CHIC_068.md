@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_068
-title: "CHIC_068 — Tablet #068"
+title: "CHIC_068—Tablet #068"
 desc: "Cretan Hieroglyphic inscription CHIC_068 (Tablette (Hi)), Knossos, [MM II]."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "kn"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_068 — Tablet #068
+# CHIC_068—Tablet #068
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/_index|..]]
 
@@ -46,6 +46,10 @@ updated: 2026-12-07T02:51:06Z
 | r.B | `\*153 15 \*154 8 ΠΠΠ` | unmarked | signs |  |
 | v. | `vacat` | unmarked | vacat |  |
 
+## Signs attested
+
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_156|CH_\*156]] (wine logogram (VIN, CHIC \*156)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_151|CH_\*151]] (profile human head logogram (VIR / man, CHIC \*151 = CH 003)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_175|CH_\*175]] (double-axe logogram (LABRYS, CHIC \*175 = CH 042 a)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_153|CH_\*153]] (grain / wheat logogram (GRA, CHIC \*153)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_154|CH_\*154]] (olive / fruit cluster logogram (CHIC \*154)).
+
 ## Tiered reading / translation
 
 | Field | Value |
@@ -53,7 +57,8 @@ updated: 2026-12-07T02:51:06Z
 | Tier | Tier 2 (CANDIDATE) |
 | Focus sequence | \*156 10 \*151 5 \*175 1 ΠΠΠ \| \*153 15 \*154 8 ΠΠΠ |
 | Words | \*156 10, \*151 5, \*175 1 ΠΠΠ, \*153 15, \*154 8 ΠΠΠ |
-| Notes | Correcting \*151 from 'horned quadruped' to profile human head (= CH 003, VIR) turns CHIC #068 into a classic Minoan personnel-ration or banquet ledger (5 men paired with 10 wine, 15 wheat, 8 olives, and 1 double-axe)… |
+| Gloss | Wine: 10; Men: 5; Double-axe: 1 + 3/4 (or 3/8); Wheat: 15; Olives: 8 + 3/4 (or 3/8) \[5-man ration / ceremonial banquet ledger\] |
+| Notes | Correcting \*151 from 'horned quadruped' to profile human head (= CH 003, VIR) turns CHIC #068 into a Minoan personnel-ration or banquet ledger (5 men paired with 10 wine, 15 wheat, 8 olives, and 1 double-axe), bridging Cretan Hieroglyphic and Linear A accounting. |
 
 ## External viewers and seal records
 

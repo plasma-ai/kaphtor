@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_321
-title: "CHIC_321 — Tesson #321"
-desc: "Cretan Hieroglyphic inscription CHIC_321 (Tesson (Yb)), Malia, Quartier Mu, MM II ?."
+title: "CHIC_321—Tesson #321"
+desc: "Cretan Hieroglyphic inscription CHIC_321 (Tesson (Yb)), Malia (Quartier Mu), MM II ?."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "ma"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_321"
-site: "Malia, Quartier Mu"
+site: "Malia (Quartier Mu)"
 period: "MM II ?"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-05T20:16:48Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_321 — Tesson #321
+# CHIC_321—Tesson #321
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/_index|..]]
 
@@ -29,10 +29,11 @@ updated: 2026-12-05T20:16:48Z
 | Common name | Tesson #321 |
 | Object type | Tesson (Yb) |
 | Category / layer | autres |
-| Site | Malia, Quartier Mu |
+| Material | Argile |
+| Site | Malia (Quartier Mu) |
 | Site code | MA/M |
 | Date | MM II ? |
-| Museum | MASM 69 M/H 206 |
+| Museum | MASM 69 H/M 206 |
 | Edition / page ref | Mu I, 41. |
 | Transcription confidence | MEDIUM |
 | Review status | SOURCE_BACKED |

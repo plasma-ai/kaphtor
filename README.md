@@ -4,18 +4,20 @@
 </h1>
 
 <p align="center">
-  <a href="wiki/linear-a/inscriptions/_index.md"><img alt="corpus: 1,719 records" src="https://img.shields.io/badge/corpus-1,719%20records-e8d9bd?style=flat-square&labelColor=0b0a08"></a>
-  <a href="wiki/linear-a/inscriptions/_index.md"><img alt="translations: 591" src="https://img.shields.io/badge/translations-591-e8d9bd?style=flat-square&labelColor=0b0a08"></a>
-  <a href="wiki/linear-a/words/_index.md"><img alt="lexicon: 797 entries" src="https://img.shields.io/badge/lexicon-797%20entries-e8d9bd?style=flat-square&labelColor=0b0a08"></a>
-  <a href="wiki/linear-a/words/_index.md"><img alt="names: 395" src="https://img.shields.io/badge/names-395-e8d9bd?style=flat-square&labelColor=0b0a08"></a>
-  <a href="wiki/semitic-roots/_index.md"><img alt="Semitic roots: 5,189" src="https://img.shields.io/badge/Semitic%20roots-5,189-e8d9bd?style=flat-square&labelColor=0b0a08"></a>
-  <a href="wiki/linear-a/signs/_index.md"><img alt="sign values: 42" src="https://img.shields.io/badge/sign%20values-42-e8d9bd?style=flat-square&labelColor=0b0a08"></a>
-  <a href="wiki/aegean/cretan-hieroglyphic/lexicon_index.md"><img alt="CH lexicon: 98 entries" src="https://img.shields.io/badge/CH%20lexicon-98%20entries-e8d9bd?style=flat-square&labelColor=0b0a08"></a>
+<!-- BEGIN kaphtor:badges -->
+  <a href="wiki/linear-a/inscriptions/_index.md"><img alt="corpus: 1,719 records" src="assets/badges/corpus.svg"></a>
+  <a href="wiki/linear-a/inscriptions/_index.md"><img alt="translations: 591" src="assets/badges/translations.svg"></a>
+  <a href="wiki/linear-a/words/_index.md"><img alt="lexicon: 791 entries" src="assets/badges/lexicon.svg"></a>
+  <a href="wiki/linear-a/words/_index.md"><img alt="names: 396" src="assets/badges/names.svg"></a>
+  <a href="wiki/semitic-roots/_index.md"><img alt="Semitic roots: 5,189" src="assets/badges/semitic-roots.svg"></a>
+  <a href="wiki/linear-a/signs/_index.md"><img alt="sign values: 42" src="assets/badges/sign-values.svg"></a>
+  <a href="wiki/aegean/cretan-hieroglyphic/lexicon_index.md"><img alt="CH lexicon: 106 entries" src="assets/badges/ch-lexicon.svg"></a>
   <br>
   <a href="https://github.com/plasma-ai/kaphtor/actions/workflows/gate.yml"><img alt="gate" src="https://github.com/plasma-ai/kaphtor/actions/workflows/gate.yml/badge.svg"></a>
-  <a href="LICENSE"><img alt="code: Apache-2.0" src="https://img.shields.io/badge/code-Apache--2.0-3a3229?style=flat-square&labelColor=0b0a08"></a>
-  <a href="LICENSE-CC-BY-4.0"><img alt="data: CC BY 4.0" src="https://img.shields.io/badge/data-CC%20BY%204.0-3a3229?style=flat-square&labelColor=0b0a08"></a>
-  <a href="https://doi.org/10.5281/zenodo.24375016"><img alt="DOI: 10.5281/zenodo.24375016" src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24375016-3a3229?style=flat-square&labelColor=0b0a08"></a>
+  <a href="LICENSE"><img alt="code: Apache-2.0" src="assets/badges/code.svg"></a>
+  <a href="LICENSE-CC-BY-4.0"><img alt="data: CC BY 4.0" src="assets/badges/data.svg"></a>
+  <a href="https://doi.org/10.5281/zenodo.24375016"><img alt="DOI: 10.5281/zenodo.24375016" src="assets/badges/doi.svg"></a>
+<!-- END kaphtor:badges -->
 </p>
 
 **An open record of Linear A, and a toolkit for comparative Semitics.** The name is Caphtor (כַּפְתּוֹר), the Hebrew
@@ -87,7 +89,7 @@ every inscription where it recurs.
 | Names | Every name on the tablets (people, places, gods, titles, peoples), filed by the language it is read through, with the roots the names are built from and a guide across the layers | [names](wiki/names/_index.md) |
 | Semitic roots | One page per root, with its reconstruction and its reflexes across the Semitic languages, each with its sources | [roots](wiki/semitic-roots/_index.md) |
 | Pre-Greek words | One page per Greek word classed as Pre-Greek or as an early Semitic loan, with the works that treat it, its Pre-Greek features and the Semitic comparisons proposed for it | [Pre-Greek](wiki/pre-greek/_index.md) |
-| Aegean scripts | The Cretan Hieroglyphic reference layer (129 CHIC signs, 395 inscriptions, comparative sign-value proposals and picture-words), the Phaistos Disc corpus and sign map, the Eteocretan inscriptions and word analysis, and the Cypro-Minoan catalogue (one page per text with its site, object type, date, script, edition of record and sources, plus translated readings word by word, grammar hypotheses, read-word lexicon, onomasticon, and 72-sign grid) | [Aegean](wiki/aegean/_index.md) |
+| Aegean scripts | The Cretan Hieroglyphic reference layer (129 CHIC signs, 397 inscriptions, comparative sign-value proposals and picture-words), the Phaistos Disc corpus and sign map, the Eteocretan inscriptions and word analysis, and the Cypro-Minoan catalogue (one page per text with its site, object type, date, script, edition of record and sources, plus translated readings word by word, grammar hypotheses, read-word lexicon, onomasticon, and 72-sign grid) | [Aegean](wiki/aegean/_index.md) |
 | Anatolian scripts | Complete 583-sign Unicode 18.0.0 Anatolian (Luwian) Hieroglyphs signary with open Luwian/Hittite lexical and corpus annotations, plus the Hittite Monuments catalogue | [Anatolian](wiki/anatolian/_index.md) |
 | Corpus guides | What each ancient Near East corpus holds, its licence and its gaps, and how to query it | [guides](docs/corpora/_index.md) |
 
@@ -99,8 +101,8 @@ licence. [Repository guidance](docs/_index.md) covers how to read, contribute to
 Beside Linear A, kaphtor maintains a structured **Cretan Hieroglyphic** reference layer
 ([browse wiki](wiki/aegean/cretan-hieroglyphic/_index.md), [data](data/linear-a/cretan-hieroglyphic/_index.md)):
 129 signs with CHIC p. 17 labels and PUA codepoints, 397 inscriptions (331 CHIC + 64 post-CHIC finds, Archanes formula,
-and Arkalochori axe), a [98-entry tiered lexicon](wiki/aegean/cretan-hieroglyphic/lexicon_index.md) (1 `PROBABLE`, 6
-`CANDIDATE`, 83 `SPECULATIVE`, 8 `UNASSIGNED` controls), and [75 tiered readings](wiki/aegean/cretan-hieroglyphic/translations.md).
+and Arkalochori axe), a [106-entry tiered lexicon](wiki/aegean/cretan-hieroglyphic/lexicon_index.md) (1 `PROBABLE`, 6
+`CANDIDATE`, 77 `SPECULATIVE`, 22 `UNASSIGNED` controls), and [74 tiered readings](wiki/aegean/cretan-hieroglyphic/translations.md).
 An isolated, zero-LLM evaluation suite ([`models/cretan-hieroglyphic-kernel/`](models/cretan-hieroglyphic-kernel/README.md))
 benchmarks Cretan Hieroglyphic on the 7-family bound-affix ruler with `n = 289` power ceilings, anchor corruption curves,
 and a `CHIC → Post-CHIC` holdout while keeping `merge_into_linear_a: false` and `promotion_allowed: false`.

@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_224
-title: "CHIC_224 — Three-sided prism #224"
-desc: "Cretan Hieroglyphic inscription CHIC_224 (Prisme a 3 faces (S)), Crete (provenance unknown), date unspecified."
+title: "CHIC_224—Three-sided prism #224"
+desc: "Cretan Hieroglyphic inscription CHIC_224 (Prisme à 3 faces (S)), Crete (provenance uncertain), date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "cr"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_224"
-site: "Crete (provenance unknown)"
+site: "Crete (provenance uncertain)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_224 — Three-sided prism #224
+# CHIC_224—Three-sided prism #224
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/_index|..]]
 
@@ -27,13 +27,13 @@ updated: 2026-12-07T03:27:58Z
 | ID | CHIC_224 |
 | CHIC number(s) | #224 |
 | Common name | Three-sided prism #224 |
-| Object type | Prisme a 3 faces (S) |
+| Object type | Prisme à 3 faces (S) |
 | Category / layer | sceaux |
-| Material | Steatite creme et fauve |
-| Site | Crete (provenance unknown) |
-| Site code | CR |
-| Museum | Met. Mus. 26.31.156 |
-| CMS reference | CMS VI, • |
+| Material | Stéatite crème et fauve |
+| Site | Crete (provenance uncertain) |
+| Site code | CR (?) |
+| Museum | Met. Mus. 26.31.135 |
+| CMS reference | CMS XII, 84 |
 | Edition / page ref | CMS XII, 84. |
 | Transcription confidence | HIGH |
 | Review status | SOURCE_BACKED |
@@ -56,7 +56,7 @@ updated: 2026-12-07T03:27:58Z
 
 ## Apparatus
 
-Site: CR (?) — uncertain Cretan provenance.
+Site: CR (?)—uncertain Cretan provenance.
 
 ## Source
 

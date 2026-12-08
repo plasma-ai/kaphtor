@@ -10,9 +10,9 @@ tier: 2
 confidence: "CANDIDATE"
 confidence_score: 0.35
 reading: "VIR+KA"
-attestations: ["HT28a", "HT88", "HT97a", "HT100", "KHWc2029", "KHWc2030", "KHWc2031", "KHWc2032", "KHWc2106"]
+attestations: ["HT28a", "HT88", "HT97a", "HT100", "KHWc2029", "KHWc2030", "KHWc2031", "KHWc2032", "KHWc2106", "KNZb56"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # VIR+KA
@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-HT 97a VIR+KA 82, HT 100 VIR+KA 58, HT 88 A-DU VIR+KA 20, HT 28a VIR+KA-VIN 6, and VIR+KA alone on five Khania roundels, KH Wc 2029–2032 and 2106. VIR marks personnel, and KA is a written complement: a personnel class. KA writes the initial of Akk. kāribu 'one who prays', designating a priest (CAD K 216): the kāribū. Rival: Akk. kallû 'official, messenger' (CAD K 83). Weak point: no witness spells the word out, and KA is also the initial of the rival kallû. Nine attestations.
+HT 97a VIR+KA 82, HT 100 VIR+KA 58, HT 88 A-DU VIR+KA 20, HT 28a VIR+KA as recipient of VIN 6 (GORILA I 53), and VIR+KA alone on five Khania roundels, KH Wc 2029–2032 and 2106. On KN Zb 56, a clay vessel, VIR+KA follows RO in the lineara.xyz transcription (Hogan 2019). VIR marks personnel, and KA is a written complement: a personnel class. KA writes the initial of Akk. kāribu 'one who prays', designating a priest (CAD K 216): the kāribū. Rival: Akk. kallû 'official, messenger' (CAD K 83). Weak point: no witness spells the word out, KA is also the initial of the rival kallû, and KN Zb 56 is known only from that transcription. Ten attestations.
 
 ### Cognates
 
@@ -53,13 +53,13 @@ HT 97a VIR+KA 82, HT 100 VIR+KA 58, HT 88 A-DU VIR+KA 20, HT 28a VIR+KA-VIN 6, a
 
 ### Source
 
-di Mino; CAD K
+di Mino; GORILA I; CAD K; Hogan 2019
 
 ## Attestations
 
 | Document | Site | Support | Translation |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT28a\|HT28a]] | Haghia Triada | Tablet | complete; form not in transliteration |
+| [[wiki/linear-a/inscriptions/HT/HT/HT28a\|HT28a]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT88\|HT88]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT97a\|HT97a]] | Haghia Triada | Tablet | incomplete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT100\|HT100]] | Haghia Triada | Tablet | complete |
@@ -68,11 +68,13 @@ di Mino; CAD K
 | [[wiki/linear-a/inscriptions/KH/KHWc/KHWc2031\|KHWc2031]] | Khania | Roundel | complete |
 | [[wiki/linear-a/inscriptions/KH/KHWc/KHWc2032\|KHWc2032]] | Khania | Roundel | complete |
 | [[wiki/linear-a/inscriptions/KH/KHWc/KHWc2106\|KHWc2106]] | Khania | Roundel | complete |
+| [[wiki/linear-a/inscriptions/KN/KNZb/KNZb56\|KNZb56]] | Knossos | Clay vessel | none |
 
 ## In translations
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
+| [[wiki/linear-a/inscriptions/HT/HT/HT28a\|HT28a]] | kāribū | intercessory priests (VIR with KA), recipients of wine 6 | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT88\|HT88]] | VIR+KA | men (VIR+KA) | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT97a\|HT97a]] | VIR+KA | kāribū, intercessory priests, 82 | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT100\|HT100]] | \[ideogram\] | personnel category KA (male workers) |  |

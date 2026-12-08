@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/SITIA/CHIC_241
-title: "CHIC_241 — Seal #241"
-desc: "Cretan Hieroglyphic inscription CHIC_241 ((S)), Siteia, date unspecified."
+title: "CHIC_241—Seal #241"
+desc: "Cretan Hieroglyphic inscription CHIC_241 (Prisme à 3 faces (S)), Sitia, date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "sitia"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_241"
-site: "Siteia"
+site: "Sitia"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-05T20:16:48Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_241 — Seal #241
+# CHIC_241—Seal #241
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/SITIA/_index|..]]
 
@@ -27,13 +27,14 @@ updated: 2026-12-05T20:16:48Z
 | ID | CHIC_241 |
 | CHIC number(s) | #241 |
 | Common name | Seal #241 |
-| Object type | (S) |
+| Object type | Prisme à 3 faces (S) |
 | Category / layer | sceaux |
-| Site | Siteia |
+| Material | Cornaline pâle |
+| Site | Sitia |
 | Site code | SITIA |
-| Museum | HM 3427 |
-| CMS reference | CMS III, • |
-| Edition / page ref | 253 |
+| Museum | AM AE.1194 |
+| CMS reference | CMS VI, • |
+| Edition / page ref | CMS VI, •. |
 | Transcription confidence | HIGH |
 | Review status | SOURCE_BACKED |
 

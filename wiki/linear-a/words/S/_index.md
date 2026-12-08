@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/S
 desc: "Words whose first sign begins with S."
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # wiki/linear-a/words/S
@@ -59,7 +59,7 @@ updated: 2026-12-07T02:51:06Z
 
 [[wiki/linear-a/words/S/SA_TA|SA_TA]]: Šata: Šata (personal name, heading the second section). Lexicon, SPECULATIVE (tier 1).
 
-[[wiki/linear-a/words/S/SA_VIN|SA_VIN]]: śakaru-wayn: strong drink and wine, or SA-qualified wine. Lexicon, SPECULATIVE (tier 1).
+[[wiki/linear-a/words/S/SA_VIN|SA_VIN]]: šakār: intoxicating wine (SA with VIN). Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/S/SA_plus_MU_plus_KU|SA_plus_MU_plus_KU]]: ṣammūqu: raisins (a commodity ligature spelling the word). Lexicon, CANDIDATE (tier 2).
 
@@ -91,7 +91,7 @@ updated: 2026-12-07T02:51:06Z
 
 [[wiki/linear-a/words/S/SI|SI]]: šay: tribute, gift: šay written by one sign; administrative category marker for goods designated as tribute or gift offerings. Lexicon, PROBABLE (tier 3).
 
-[[wiki/linear-a/words/S/SI_CYP|SI_CYP]]: šay + CYP: tribute cyperus (SI šay + cyperus ideogram CYP). Lexicon, CANDIDATE (tier 2).
+[[wiki/linear-a/words/S/SI_CYP|SI_CYP]]: šay: tribute cyperus (SI with CYP). Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/S/SI_DA_RE|SI_DA_RE]]: Siddāri: personal name, 'Arranger'. Lexicon, SPECULATIVE (tier 1).
 
@@ -135,9 +135,9 @@ updated: 2026-12-07T02:51:06Z
 
 [[wiki/linear-a/words/S/SI_RA|SI_RA]]: Unread (role only): personal name; 1 occurrence(s).
 
-[[wiki/linear-a/words/S/SI_RU|SI_RU]]: ṣillu: shade, protection (personal-name element). Lexicon, CANDIDATE (tier 2).
+[[wiki/linear-a/words/S/SI_RU|SI_RU]]: šīru: singer. Lexicon, SPECULATIVE (tier 1).
 
-[[wiki/linear-a/words/S/SI_RU_MA_RI_TA2|SI_RU_MA_RI_TA2]]: šīru marʾ(i)tā: song of the Lady (cultic allocation). Lexicon, SPECULATIVE (tier 1).
+[[wiki/linear-a/words/S/SI_RU_MA_RI_TA2|SI_RU_MA_RI_TA2]]: šīru marʾitā: singer of the Lady. Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/S/SI_RU_TE|SI_RU_TE]]: šīrūt: sacred song, hymnody (abstract in -ūt of √š-y-r "sing"). Lexicon, PROBABLE (tier 3).
 
@@ -157,8 +157,6 @@ updated: 2026-12-07T02:51:06Z
 
 [[wiki/linear-a/words/S/SI_plus_SE|SI_plus_SE]]: ṣiṣe: the salt-works (Ug. ṣṣ, WSem. ṣēṣūma 'salt marsh'), an establishment drawing grain, oil and figs. Lexicon, SPECULATIVE (tier 1).
 
-[[wiki/linear-a/words/S/SI_plus_SE_NI|SI_plus_SE_NI]]: ṣiṣe + NI: SI+SE and figs (A 529 + NI). Lexicon, SPECULATIVE (tier 1).
-
 [[wiki/linear-a/words/S/SI_plus_SE_RA_plus_KA|SI_plus_SE_RA_plus_KA]]: šeraka: levy, gift—fiscal category on a commodity nodule. Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/S/SI_plus_TA2_star304|SI_plus_TA2_star304]]: Unread sign (compound, component read); 1 occurrence(s).
@@ -173,7 +171,7 @@ updated: 2026-12-07T02:51:06Z
 
 [[wiki/linear-a/words/S/SUS|SUS]]: (logogram): pig (livestock logogram). Lexicon, PROBABLE (tier 3).
 
-[[wiki/linear-a/words/S/SUS_plus_SI_plus_RE|SUS_plus_SI_plus_RE]]: si-au-re?: fattened pig (predecessor of Linear B SUS+SI, si-a₂-ro). Lexicon, SPECULATIVE (tier 1).
+[[wiki/linear-a/words/S/SUS_plus_SI_plus_RE|SUS_plus_SI_plus_RE]]: šiʾr: pig for meat (SUS with SI and RE). Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/S/SU_DU|SU_DU]]: Unread (unread): no role; 1 occurrence(s).
 

@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_163
-title: "CHIC_163 — Nodule #163"
+title: "CHIC_163—Nodule #163"
 desc: "Cretan Hieroglyphic inscription CHIC_163 (Nodule (I)), Knossos, [MM II]."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "kn"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:43:13Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_163 — Nodule #163
+# CHIC_163—Nodule #163
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/_index|..]]
 
@@ -33,9 +33,9 @@ updated: 2026-12-07T03:43:13Z
 | Site | Knossos |
 | Site code | KN |
 | Date | \[MM II\] |
-| Museum | HM 172 |
+| Museum | HM 181 |
 | CMS reference | CMS II, 8, 68 |
-| Edition / page ref | CMS II, 8, 68. |
+| Edition / page ref | SM I, P. 59 a.1-2. |
 | Transcription confidence | MEDIUM |
 | Review status | SOURCE_BACKED |
 
@@ -56,6 +56,7 @@ updated: 2026-12-07T03:43:13Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: 042-070-038 &gt;&lt; |
 | Words | A-NA\*-JA |
+| Gloss | ʿAnāya / ʾAnāya (a-na\*-ja, personal name of a Knossos seal owner; stamped twice on crescent CHIC_022) |
 | Notes | Two of three signs are PROBABLE, linking Knossos sealing #163 directly to clay crescent CHIC_022 (gamma X 055-070-049\[). |
 
 ## Lexicon entries attested

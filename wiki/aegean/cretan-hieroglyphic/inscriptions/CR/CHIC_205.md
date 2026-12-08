@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_205
-title: "CHIC_205 — Flattened cylinder #205"
-desc: "Cretan Hieroglyphic inscription CHIC_205 (Cylindre aplati (S)), Crete (provenance unknown), date unspecified."
+title: "CHIC_205—Flattened cylinder #205"
+desc: "Cretan Hieroglyphic inscription CHIC_205 (Cylindre aplati (S)), Crete (exact provenance unrecorded), date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "cr"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_205"
-site: "Crete (provenance unknown)"
+site: "Crete (exact provenance unrecorded)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_205 — Flattened cylinder #205
+# CHIC_205—Flattened cylinder #205
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/_index|..]]
 
@@ -30,9 +30,10 @@ updated: 2026-12-07T03:27:58Z
 | Object type | Cylindre aplati (S) |
 | Category / layer | sceaux |
 | Material | Agate grise et blanche |
-| Site | Crete (provenance unknown) |
+| Site | Crete (exact provenance unrecorded) |
 | Site code | CR |
-| Museum | HM 1796 |
+| Museum | BM (GR/R) 1921.7-11.2 |
+| CMS reference | CMS VII, 35 |
 | Edition / page ref | CMS VII, 35. |
 | Transcription confidence | HIGH |
 | Review status | SOURCE_BACKED |

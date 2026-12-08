@@ -12,7 +12,7 @@ confidence_score: 0.7
 reading: "ruqqû"
 attestations: ["KH12", "KH31", "KH63", "KH83", "KH84", "KH85", "KH91", "KH18", "KH68+71", "HT33", "MI2", "KNZg57a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # *401
@@ -41,7 +41,7 @@ updated: 2026-12-07T02:51:06Z
 
 ### Note
 
-A commodity ideogram with three riders and a compound: +RU on seven documents (KH 12 twice, KH 63, KH 83, KH 84, KH 85, KH 91, KN Zg 57a), +RO on KH 31 and KN Zg 57a (twice), +RA on KH 91 and MI 2, and +\*304 on HT 33, KH 12 and KN Zg 57a. KH 91 writes +RU beside +RA and KN Zg 57a +RU beside +RO, so they are distinct products. √r-q-ḥ 'mix aromatics, compound ointment': Akk. ruqqû 'perfumed (oil)' (CAD R 420); Heb. rōqēaḥ 'perfumer' (BDB 955), riqqūḥîm 'perfumes' (Isa 57:9); Ug. rqḥ 'perfumer' (DULAT 734). +RU names refined oil by the ru- of ruqqû, +RO compounded ointment by the rō- of rōqaḥ (HALOT 1290), and +\*304 (pidru) a fat-based aromatic. The ideogram keeps company with CYP (cyperus), OLE, \*308 (šamnu) and \*304, the aromatic and oil register, and its fractions (¹⁄₅, ¹⁄₁₆) suit a concentrate. Nine of its twelve documents are from Khania, as Mycenaean perfumery centred on Pylos (PY Un 267). +RA writes the ra- of raqḥ 'spice mixture' (Heb. reqaḥ, HALOT 1290), as on VIN+RA. Weak point: both +RA witnesses, KH 91 and MI 2, break off after the rider. See RO-QA.
+A commodity ideogram with two riders and a compound: +RU on seven documents (KH 12 twice, KH 63, KH 83, KH 84, KH 85, KH 91, KN Zg 57a), +RA on KH 31, KH 91, MI 2 and KN Zg 57a (twice), and +\*304 on HT 33, KH 12 and KN Zg 57a. On KH 91 and KN Zg 57a +RU stands beside +RA, so they are distinct products. √r-q-ḥ 'mix aromatics, compound ointment': Akk. ruqqû 'perfumed (oil)' (CAD R 420); Heb. rōqēaḥ 'perfumer' (BDB 955), riqqūḥîm 'perfumes' (Isa 57:9); Ug. rqḥ 'perfumer' (DULAT 734). +RU names refined oil by the ru- of ruqqû, and +\*304 (pidru) a fat-based aromatic. The ideogram keeps company with CYP (cyperus), OLE, \*308 (šamnu) and \*304, the aromatic and oil register, and its fractions (¹⁄₅, ¹⁄₁₆) suit a concentrate. Nine of its twelve documents are from Khania, as Mycenaean perfumery centred on Pylos (PY Un 267). +RA writes the ra- of raqḥ 'spice mixture' (Heb. reqaḥ, HALOT 1290), as on VIN+RA. Weak point: +RA breaks off after the rider on KH 91 and MI 2. See RO-QA.
 
 ### Cognates
 

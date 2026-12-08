@@ -9,9 +9,9 @@ site: "Knossos"
 support: "Clay vessel"
 period: ""
 translation: "none"
-words: ["RO-VIR+KA"]
+words: ["RO", "VIR+KA"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # KNZb56
@@ -39,7 +39,7 @@ updated: 2026-12-07T02:51:06Z
 
 Transliteration, line by line:
 
-1. RO-VIR+KA
+1. RO VIR+KA
 
 Unicode (Linear A block):
 
@@ -49,6 +49,6 @@ Unicode (Linear A block):
 
 ## Lexicon words citing this document
 
-[[wiki/linear-a/words/R/RO_VIR_plus_KA|RO-VIR+KA]].
+[[wiki/linear-a/words/R/RO|RO]], [[wiki/linear-a/words/V/VIR_plus_KA|VIR+KA]].
 
 <!-- END kaphtor:record -->

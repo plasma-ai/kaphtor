@@ -10,7 +10,7 @@ sign_number: "AB09"
 status: "conventional"
 value: "se"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # SE
@@ -74,11 +74,10 @@ updated: 2026-12-07T02:51:06Z
 | [[wiki/linear-a/words/S/SE_TO_I_JA\|SE-TO-I-JA]] | Ṣētiya | PROBABLE |
 | [[wiki/linear-a/words/S/SE_WA_AU_DE\|SE-WA-AU-DE]] | šiwwâ hawd- | SPECULATIVE |
 | [[wiki/linear-a/words/S/SI_plus_SE\|SI+SE]] | ṣiṣe | SPECULATIVE |
-| [[wiki/linear-a/words/S/SI_plus_SE_NI\|SI+SE-NI]] | ṣiṣe + NI | SPECULATIVE |
 | [[wiki/linear-a/words/S/SI_plus_SE_RA_plus_KA\|SI+SE-RA+KA]] | šeraka | SPECULATIVE |
 | [[wiki/linear-a/words/S/SI_JA_SE\|SI-JA-SE]] | šī-yāṣē | CANDIDATE |
 | [[wiki/linear-a/words/T/TE_SU_DE_SE_KE_I\|TE-SU-DE-SE-KE-I]] | tesʾad šeqī | SPECULATIVE |
-| [[wiki/linear-a/words/T/TELA_plus_SE\|TELA+SE]] | (logogram) | SPECULATIVE |
+| [[wiki/linear-a/words/T/TELA_plus_SE\|TELA+SE]] | šēš | SPECULATIVE |
 | [[wiki/linear-a/words/T/TU_MI_TI_ZA_SE\|TU-MI-TI-ZA-SE]] | tumtiṣa-se | SPECULATIVE |
 | [[wiki/linear-a/words/T/TU_RU_NU_SE_ME\|TU-RU-NU-SE-ME]] | Ṯ̣ūr-nušme | SPECULATIVE |
 | [[wiki/linear-a/words/U/U_TA_I_SE\|U-TA-I-SE]] | ʿUtay-se | SPECULATIVE |

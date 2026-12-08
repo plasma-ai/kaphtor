@@ -35,13 +35,13 @@ updated: 2026-12-07T03:27:58Z
 | Root | k-k-r |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.25) |
 | Semantic field | metrology |
-| Language layer / family | Semitic (tentative) / Semitic |
+| Language layer / family | Semitic / Semitic |
 
 ## Cognates & primary sources
 
 | Language | Citation |
 |---|---|
-| Ugaritic | kkr 'talent' (DULAT pp. 430–431) |
+| Ugaritic | kkr 'talent' (DULAT 430–431) |
 | Akkadian | kakkaru 'talent (weight), round loaf, metal disc' (CAD K 49) |
 | Hebrew | kikkār 'talent, round loaf' (HALOT 473) |
 
@@ -57,7 +57,8 @@ updated: 2026-12-07T03:27:58Z
 
 | Inscription | Site | Object | Material | Face | Sequence |
 |---|---|---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_112\|CHIC_112]] | Malia |  |  | a | `\]•-042-049-016-016-077 \| 057-070-061-005-019` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_112\|CHIC_112]] | Malia (Palace) |  |  | a | `\]•-042-049-016-016-077 \| 057-070-061-005-019` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_113\|CHIC_113]] | Malia (Palace) |  |  | cA | `042-049-016-016\[` |
 
 ## Notes
 

@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/other/SY_Hf_001
-title: "SY_Hf_001 — SY Hf 01"
-desc: "Cretan Hieroglyphic inscription SY_Hf_001 (Lame (MM IIB context; A. Lebessi, P. Muhly, J.-P. Olivier, \"An Inscription in t), other, date unspecified."
+title: "SY_Hf_001—SY Hf 01"
+desc: "Cretan Hieroglyphic inscription SY_Hf_001 (Lame (MM IIB context; A. Lebessi, P. Muhly, J.-P. Olivier, \"An Inscription in t), Kato Syme, date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "other"]
 kind: "cretan_hieroglyphic_inscription"
 id: "SY_Hf_001"
-site: "other"
+site: "Kato Syme"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-05T20:16:48Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# SY_Hf_001 — SY Hf 01
+# SY_Hf_001—SY Hf 01
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/_index|..]]
 
@@ -28,6 +28,7 @@ updated: 2026-12-05T20:16:48Z
 | Common name | SY Hf 01 |
 | Object type | Lame (MM  IIB context; A. Lebessi, P. Muhly, J.-P. Olivier, "An Inscription in t |
 | Category / layer | post_chic |
+| Site | Kato Syme |
 | Site code | SY |
 | Transcription confidence | medium |
 | Review status | SOURCE_BACKED |
@@ -37,6 +38,10 @@ updated: 2026-12-05T20:16:48Z
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
 | a-b | `\*171-\*308-\*159-\*308` |  | signs |  |
+
+## Signs attested
+
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_171|CH_\*171]] (curved three-lobed botanical spray logogram (CHIC \*171)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_159|CH_\*159]] (barley / grain stalk logogram (HORD, CHIC \*159)).
 
 ## Source
 

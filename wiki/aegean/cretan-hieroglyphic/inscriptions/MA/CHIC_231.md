@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_231
-title: "CHIC_231 — Three-sided prism #231"
-desc: "Cretan Hieroglyphic inscription CHIC_231 (Prisme a 3 faces (S)), Malia, MM II."
+title: "CHIC_231—Three-sided prism #231"
+desc: "Cretan Hieroglyphic inscription CHIC_231 (Prisme à 3 faces (S)), Malia (Quartier Mu), MM II."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "ma"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_231"
-site: "Malia"
+site: "Malia (Quartier Mu)"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_231 — Three-sided prism #231
+# CHIC_231—Three-sided prism #231
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/_index|..]]
 
@@ -27,14 +27,14 @@ updated: 2026-12-07T03:27:58Z
 | ID | CHIC_231 |
 | CHIC number(s) | #231 |
 | Common name | Three-sided prism #231 |
-| Object type | Prisme a 3 faces (S) |
+| Object type | Prisme à 3 faces (S) |
 | Category / layer | sceaux |
-| Material | Steatite jaunatre |
-| Site | Malia |
-| Site code | MA |
+| Material | Stéatite jaunâtre |
+| Site | Malia (Quartier Mu) |
+| Site code | MA/M |
 | Date | MM II |
-| Museum | HM 383 |
-| CMS reference | CMS II, 2, 230 |
+| Museum | HM 1770 |
+| CMS reference | CMS II, 2, 100 |
 | Edition / page ref | CMS II, 2, 100. |
 | Transcription confidence | HIGH |
 | Review status | SOURCE_BACKED |
@@ -53,13 +53,7 @@ updated: 2026-12-07T03:27:58Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA_TI\|&#91;044&#93;-TA\*/TI\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
-
-## External viewers and seal records
-
-| Resource | Label | URL |
-|---|---|---|
-| ERC INSCRIBE 3D viewer | S (1/3) 01 | https://www.inscribercproject.com/Seal_MA_V_S_%281_3%29_01_%28CMS_II%2C2_078%29.php |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
 
 ## Source
 

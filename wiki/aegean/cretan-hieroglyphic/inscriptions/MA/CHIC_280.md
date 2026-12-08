@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_280
-title: "CHIC_280 — Four-sided prism #280"
+title: "CHIC_280—Four-sided prism #280"
 desc: "Cretan Hieroglyphic inscription CHIC_280 (Prisme à 4 faces (S)), Malia, date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "ma"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Malia"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-05T20:16:48Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_280 — Four-sided prism #280
+# CHIC_280—Four-sided prism #280
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/_index|..]]
 
@@ -32,7 +32,7 @@ updated: 2026-12-05T20:16:48Z
 | Material | Calcédoine |
 | Site | Malia |
 | Site code | MA |
-| Museum | HM 3336 |
+| Museum | HM/Coll. G. 3336 |
 | CMS reference | CMS III, • |
 | Edition / page ref | CMS III, •. |
 | Transcription confidence | HIGH |

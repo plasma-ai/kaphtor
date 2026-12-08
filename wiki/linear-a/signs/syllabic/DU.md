@@ -10,7 +10,7 @@ sign_number: "AB51"
 status: "conventional"
 value: "du"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # DU
@@ -57,7 +57,7 @@ updated: 2026-12-07T02:51:06Z
 
 | Word | Reading | Confidence |
 |---|---|---|
-| [[wiki/linear-a/words/star/star188_DU\|\*188-DU]] | buṭdumtu | CANDIDATE |
+| [[wiki/linear-a/words/star/star188_DU\|\*188-DU]] | budumtu | CANDIDATE |
 | [[wiki/linear-a/words/A/A_DU\|A-DU]] | adû | CANDIDATE |
 | [[wiki/linear-a/words/A/A_DU_HT92_HT133\|A-DU (HT92, HT133)]] | ʾAddu | CANDIDATE |
 | [[wiki/linear-a/words/A/A_DU_star307_plus_star307\|A-DU \*307+\*307]] | adû dubur-dubur | CANDIDATE |

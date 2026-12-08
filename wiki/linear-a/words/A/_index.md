@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/A
 desc: "Words whose first sign begins with A."
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-05T23:03:04Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # wiki/linear-a/words/A
@@ -72,6 +72,8 @@ updated: 2026-12-05T23:03:04Z
 [[wiki/linear-a/words/A/A_KA_RU|A_KA_RU]]: Agaru: field, estate (heading). Lexicon, PROBABLE (tier 3).
 
 [[wiki/linear-a/words/A/A_KA_TA|A_KA_TA]]: ʾAkkata: personal name; compare Amorite ʾAkkatum. Lexicon, SPECULATIVE (tier 1).
+
+[[wiki/linear-a/words/A/A_KI_DA_RO|A_KI_DA_RO]]: ha-Qidaru: personal name, 'the Dark' (article ha- with KI-DA-RO). Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/A/A_KI_PI_E_TE|A_KI_PI_E_TE]]: Akipe-te: Akipe-te, '(Teššup) brought' (Hurrian personal name, hypocoristic). Lexicon, SPECULATIVE (tier 1).
 

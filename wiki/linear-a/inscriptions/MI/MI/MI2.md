@@ -9,9 +9,9 @@ site: "Milos"
 support: "Tablet"
 period: "LBI"
 translation: "none"
-words: ["*401", "KA"]
+words: ["*401", "*401+RA", "KA"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # MI2
@@ -62,7 +62,7 @@ Unicode (Linear A block):
 
 ## Lexicon words citing this document
 
-[[wiki/linear-a/words/star/star401|\*401]], [[wiki/linear-a/words/K/KA|KA]].
+[[wiki/linear-a/words/star/star401|\*401]], [[wiki/linear-a/words/star/star401_plus_RA|\*401+RA]], [[wiki/linear-a/words/K/KA|KA]].
 
 ## Corpus note
 

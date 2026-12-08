@@ -62,6 +62,6 @@ updated: 2026-12-07T03:27:58Z
 
 ## Notes
 
-Adromyloi four-sided prism CHIC_293, face alpha (077-038), paired with 044-049 and 038-010-031. Exact match to Linear A KN Wc 26 RU-JA. One attestation.
+Adromili four-sided prism CHIC_293, face alpha (077-038), paired with 044-049 and 038-010-031. Exact match to Linear A KN Wc 26 RU-JA. One attestation.
 
 <!-- END kaphtor:record -->

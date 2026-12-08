@@ -33,7 +33,7 @@ updated: 2026-12-07T03:27:58Z
 | Proposed reading | ʾaddūru / \*ʾadūru |
 | Meaning | noble, great (an official title or estate) |
 | Root | ʾ-d-r |
-| Proto-Semitic | \*ʾadīr- / \*ʾaddīr- (ID 0059) |
+| Proto-Semitic | \*ʾaddīr- (ID 1340) |
 | Tier / Confidence | Tier 2 (CANDIDATE, score 0.5) |
 | Semantic field | title |
 | Language layer / family | Semitic / Semitic |
@@ -42,7 +42,7 @@ updated: 2026-12-07T03:27:58Z
 
 | Language | Citation |
 |---|---|
-| Ugaritic | ảdr (I) 'noble, magnificent, grand, notable' and ảdr (II) 'granary, threshing-floor' (DULAT p. 21); syllabic Ugaritic a-du-rù (RS 20.123+ II:34) |
+| Ugaritic | ảdr (I) 'noble, magnificent, grand, notable' and ảdr (II) 'granary, threshing-floor' (DULAT 21); syllabic Ugaritic a-du-rù (RS 20.123+ II:34) |
 | Hebrew | ʾaddîr 'majestic, noble, grandee' (HALOT 14) |
 | Phoenician | ʾdr 'mighty, noble, chief' (DNWSI 17–19) |
 

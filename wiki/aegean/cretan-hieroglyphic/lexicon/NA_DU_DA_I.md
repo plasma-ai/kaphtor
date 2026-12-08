@@ -1,14 +1,14 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/NA_DU_DA_I
 title: "NA*-DU-DA*-I* (070-056-057-011)"
-desc: "Cretan Hieroglyphic word NA*-DU-DA*-I* [070-056-057-011], Tier 1 SPECULATIVE: reversed i*-da*-du-na* compares Ugaritic ddn/dtn (Amorite Ditan(um), deified dynastic ancestor) and dd 'beloved'; forward compa…."
+desc: "Cretan Hieroglyphic word NA*-DU-DA*-I* [070-056-057-011], Tier 1 SPECULATIVE: Ditanu (ancestral name, under reversed reading i*-da*-du-na*)."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
 form: "NA*-DU-DA*-I*"
 tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.25
-reading: "na-du-da-i / rev. i-da-du-na (Ditan- / ddn)"
+reading: "rev. i-da-du-na (Ditan- / ddn)"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-07T17:00:05Z
@@ -30,9 +30,9 @@ updated: 2026-12-07T17:00:05Z
 | Headword | NA\*-DU-DA\*-I\* |
 | CH sequence | `070-056-057-011` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_070\|CH_070]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_056\|CH_056]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_057\|CH_057]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_011\|CH_011]]) |
 | Sign-value basis | 070=na SPECULATIVE; 056=du CANDIDATE; 057=da SPECULATIVE; 011=i SPECULATIVE |
-| Proposed reading | na-du-da-i / rev. i-da-du-na (Ditan- / ddn) |
-| Meaning | reversed i\*-da\*-du-na\* compares Ugaritic ddn/dtn (Amorite Ditan(um), deified dynastic ancestor) and dd 'beloved'; forward compares Ug. /n-d-d/ 'to go' and Akk. nādu 'to praise' |
-| Root | d-t-n / d-d / n-d-d |
+| Proposed reading | rev. i-da-du-na (Ditan- / ddn) |
+| Meaning | Ditanu (ancestral name, under reversed reading i\*-da\*-du-na\*) |
+| Root | d-t-n |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.25) |
 | Semantic field | personal_name / ritual |
 | Language layer / family | Minoan / Semitic / Semitic / multi-family rival |
@@ -60,6 +60,6 @@ updated: 2026-12-07T17:00:05Z
 
 ## Notes
 
-Green jasper round signet known only from Chapouthier's Études Minoennes drawing with dotted initial cross (CHIC 1996, 218). Held at tier 1 because three of four signs are speculative, the seal is unverified by photograph, and n-d/d-n admits Luwian and Egyptian rivals. One attestation.
+Green jasper round signet CHIC_185 known from Chapouthier's Études Minoennes drawing with dotted initial cross (X̣ 070-056-057-011 &gt;&lt;, CHIC 1996, 218). Under reversed reading i\*-da\*-du-na\*, matches Ugaritic ddn/dtn (Amorite Ditan(um), KTU 1.161:10 qbṣ ddn; DULAT 264, 280; CAD D 135 didānu/ditānu). Rival: Ugaritic dd 'beloved' (DULAT 262), or forward na\*-du-da\*-i\* comparing Ugaritic /n-d-d/ 'to go' (DULAT 611–612) and Akkadian nādu 'to praise' (CAD N/1 101), alongside Luwian \*nad(i)- and Egyptian nḏ. One attestation.
 
 <!-- END kaphtor:record -->

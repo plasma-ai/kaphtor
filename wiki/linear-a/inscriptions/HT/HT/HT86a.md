@@ -9,9 +9,9 @@ site: "Haghia Triada"
 support: "Tablet"
 period: "LMIB"
 translation: "complete"
-words: ["A-DU", "A-KA-RU", "DA-ME", "DI-DE-RU", "GRA", "GRA+B", "GRA+K+L", "KU-NI-SU", "MI-NU-TE", "QA-RA₂-WA", "SA-RU"]
+words: ["A-DU", "A-KA-RU", "DA-ME", "DI-DE-RU", "GRA", "GRA+B", "GRA+K+L2", "KU-NI-SU", "MI-NU-TE", "QA-RA₂-WA", "SA-RU"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # HT86a
@@ -42,7 +42,7 @@ updated: 2026-12-07T02:51:06Z
 Transliteration, line by line:
 
 1. A-KA-RU 𐄁
-2. KU-NI-SU GRA+K+L 20
+2. KU-NI-SU GRA+K+L2 20
 3. SA-RU 20
 4. DI-DE-RU 20
 5. QA-RA₂-WA 10
@@ -69,7 +69,7 @@ Unicode (Linear A block):
 
 **CANDIDATE**, complete.
 
-> Section 1—Agaru: emmer, GRA+K+L: 20; barley: 20; nobles/council: 20; parched grain: 10. Section 2—Rations: blood (ritual category), GRA+B: 20; count/reckoning: 20.
+> Section 1—Agaru: emmer, three-twentieths of the grain measure (GRA+K+L2): 20; barley: 20; nobles/council: 20; parched grain: 10. Section 2—Rations: the sanctuary's share, a fifth of the grain measure (GRA+B): 20; count/reckoning: 20.
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
@@ -84,16 +84,17 @@ Unicode (Linear A block):
 
 ### Notes
 
-Context: Two-section Haghia Triada allocation ledger, Casa Room 7. The preserved integer entries sum to 110; the GRA+K+L and GRA+B ligatures carry metrological riders and are not securely distinct grain species. DA-ME is read damʿu, the sanctuary's share of the produce (Hebrew demaʿ, Exod 22:28), a recurring quantified due; rivals damu 'blood', dimtu 'district' and Imperial Aramaic dmy nksyʾ 'the value of the property' (TAD B2.6 R.14), a later comparison. QA-RA₂-WA is read qalwa 'parched grain' (√q-l-w): it closes the HT95a/b set where QE-RA₂-U qelwu stands; rivals Ugaritic qrwn 'offering' and Linear B qa-ra₂-wo, a personal name. KU-NI-SU is kunīšu 'emmer', an Akkadian loan (Nuzi ku-ni-šu, CAD K 537), with the grain sign on its line. HT86b is an erased draft of the opening lines, not an independent witness.
+Context: Two-section Haghia Triada allocation ledger, Casa Room 7. The preserved integer entries sum to 110; GRA+K+L2 and GRA+B carry fractions of the grain measure, three-twentieths and a fifth (Corazza et al. 2021, 8–9), not grain species. DA-ME is read damʿu, the sanctuary's share of the produce (Hebrew demaʿ, Exod 22:28), a recurring quantified due; rivals damu 'blood', dimtu 'district' and Imperial Aramaic dmy nksyʾ 'the value of the property' (TAD B2.6 R.14), a later comparison. QA-RA₂-WA is read qalwa 'parched grain' (√q-l-w): it closes the HT95a/b set where QE-RA₂-U qelwu stands; rivals Ugaritic qrwn 'offering' and Linear B qa-ra₂-wo, a personal name. KU-NI-SU is kunīšu 'emmer', an Akkadian loan (Nuzi ku-ni-šu, CAD K 537), with the grain sign on its line. HT86b is an erased draft of the opening lines, not an independent witness.
 
 ### Source
 
 - Gordon 1966: A-KA-RU
-- di Mino: A-DU, KU-NI-SU, SA-RU, DI-DE-RU, DA-ME, MI-NU-TE, QA-RA₂-WA
+- di Mino: A-DU, KU-NI-SU, SA-RU, DI-DE-RU, DA-ME, MI-NU-TE, QA-RA₂-WA, GRA+K+L2, GRA+B
+- Corazza et al. 2021: GRA+K+L2, GRA+B
 
 ## Lexicon words citing this document
 
-[[wiki/linear-a/words/A/A_DU|A-DU]], [[wiki/linear-a/words/A/A_KA_RU|A-KA-RU]], [[wiki/linear-a/words/D/DA_ME|DA-ME]], [[wiki/linear-a/words/D/DI_DE_RU|DI-DE-RU]], [[wiki/linear-a/words/G/GRA|GRA]], [[wiki/linear-a/words/G/GRA_plus_B|GRA+B]], [[wiki/linear-a/words/G/GRA_plus_K_plus_L|GRA+K+L]], [[wiki/linear-a/words/K/KU_NI_SU|KU-NI-SU]], [[wiki/linear-a/words/M/MI_NU_TE|MI-NU-TE]], [[wiki/linear-a/words/Q/QA_RA2_WA|QA-RA₂-WA]], [[wiki/linear-a/words/S/SA_RU|SA-RU]].
+[[wiki/linear-a/words/A/A_DU|A-DU]], [[wiki/linear-a/words/A/A_KA_RU|A-KA-RU]], [[wiki/linear-a/words/D/DA_ME|DA-ME]], [[wiki/linear-a/words/D/DI_DE_RU|DI-DE-RU]], [[wiki/linear-a/words/G/GRA|GRA]], [[wiki/linear-a/words/G/GRA_plus_B|GRA+B]], [[wiki/linear-a/words/G/GRA_plus_K_plus_L2|GRA+K+L2]], [[wiki/linear-a/words/K/KU_NI_SU|KU-NI-SU]], [[wiki/linear-a/words/M/MI_NU_TE|MI-NU-TE]], [[wiki/linear-a/words/Q/QA_RA2_WA|QA-RA₂-WA]], [[wiki/linear-a/words/S/SA_RU|SA-RU]].
 
 ## Edition differences
 

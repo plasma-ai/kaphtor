@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_258
-title: "CHIC_258 — Three-sided prism #258"
-desc: "Cretan Hieroglyphic inscription CHIC_258 (Prisme à 3 faces (S)), Crete (provenance unknown), date unspecified."
+title: "CHIC_258—Three-sided prism #258"
+desc: "Cretan Hieroglyphic inscription CHIC_258 (Prisme à 3 faces (S)), Crete (exact provenance unrecorded), date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "cr"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_258"
-site: "Crete (provenance unknown)"
+site: "Crete (exact provenance unrecorded)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_258 — Three-sided prism #258
+# CHIC_258—Three-sided prism #258
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/_index|..]]
 
@@ -30,10 +30,10 @@ updated: 2026-12-07T03:27:58Z
 | Object type | Prisme à 3 faces (S) |
 | Category / layer | sceaux |
 | Material | Cornaline jaune brun |
-| Site | Crete (provenance unknown) |
+| Site | Crete (exact provenance unrecorded) |
 | Site code | CR |
-| Museum | Met. Mus. 26.31.125 |
-| CMS reference | CMS VI, • |
+| Museum | Berlin SM FG 57 |
+| CMS reference | CMS XI, 13 |
 | Edition / page ref | CMS XI, 13. |
 | Transcription confidence | HIGH |
 | Review status | SOURCE_BACKED |
@@ -54,7 +54,7 @@ updated: 2026-12-07T03:27:58Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA_TI\|&#91;044&#93;-TA\*/TI\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
 
 ## Apparatus
 

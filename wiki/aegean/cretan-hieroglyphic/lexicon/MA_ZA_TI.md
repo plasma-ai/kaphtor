@@ -41,7 +41,7 @@ updated: 2026-12-07T03:27:58Z
 
 | Language | Citation |
 |---|---|
-| Ugaritic | mzt, a personal name (Hurrian? KTU 3.28:6; DULAT p. 600) |
+| Ugaritic | mzt, a personal name (Hurrian? KTU 3.28:6; DULAT 600) |
 | Semitic_coarse | 6 coarse \[MST\] roots (e.g. \*ma-šad- 'bast cord', \*mVsuṭ- 'squeeze') |
 
 ## Symmetric multi-family rivals
@@ -49,7 +49,7 @@ updated: 2026-12-07T03:27:58Z
 | Family | Assessment |
 |---|---|
 | Luwian | \*masatt(i)- 'divine law (?)' (#1014) |
-| Hurrian | 0 appellative headword matches (note DULAT p. 600 flags PN mzt as possibly Hurrian) |
+| Hurrian | 0 appellative headword matches (note DULAT 600 flags PN mzt as possibly Hurrian) |
 | Egyptian | 1 coarse \[MST\] root match |
 
 ## Linear A parallels
@@ -60,7 +60,7 @@ MA-ZA (1x in Linear A), A-KA-NU-ZA-TI (1x in Linear A, sharing -ZA-TI).
 
 | Inscription | Site | Object | Material | Face | Sequence |
 |---|---|---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MIRABELO/CHIC_273\|CHIC_273]] | Mirabello (region) |  |  | alpha | `X 054-005-050 &gt;&lt;` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MIRABELO/CHIC_273\|CHIC_273]] | Mirabello |  |  | alpha | `X 054-005-050 &gt;&lt;` |
 
 ## Notes
 

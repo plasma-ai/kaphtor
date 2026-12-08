@@ -57,15 +57,15 @@ updated: 2026-12-07T03:27:58Z
 | Inscription | Site | Object | Material | Face | Sequence |
 |---|---|---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/ARCHANES_FORMULA\|ARCHANES_FORMULA]] | Archanes/Phourni (4), Knossos (1), Moni Odigitria (1) |  |  |  | `019-095-052` |
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/ARKH/CHIC_202\|CHIC_202]] | Archanes |  |  | β | `019-095-052` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/ARKH/CHIC_202\|CHIC_202]] | Archanes (Phourni) |  |  | β | `019-095-052` |
 | [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_203\|CHIC_203]] | Knossos |  |  | β | `019-095-052` |
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_205\|CHIC_205]] | Crete (provenance unknown) |  |  | α2 | `019-095-052` |
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/ARKH/CHIC_251\|CHIC_251]] | Archanes |  |  | alpha | `019-095-052` |
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/ARKH/CHIC_252\|CHIC_252]] | Archanes |  |  | alpha | `019-095-052` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_205\|CHIC_205]] | Crete (exact provenance unrecorded) |  |  | α2 | `019-095-052` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/ARKH/CHIC_251\|CHIC_251]] | Archanes (Phourni) |  |  | alpha | `019-095-052` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/ARKH/CHIC_252\|CHIC_252]] | Archanes (Phourni) |  |  | alpha | `019-095-052` |
 | [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_292\|CHIC_292]] | Gouves |  |  | gamma | `019-095-052` |
 | [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_313\|CHIC_313]] | Moni Odigitria |  |  | beta | `019-095-052` |
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/ARKH/CHIC_315\|CHIC_315]] | Archanes |  |  | H | `019-095-052` |
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/KN_S_4_4_001\|KN_S_4_4_001]] | KN |  |  | alpha | `042-019-019-095-052` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/ARKH/CHIC_315\|CHIC_315]] | Archanes (Phourni) |  |  | H | `019-095-052` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/KN_S_4_4_001\|KN_S_4_4_001]] | Knossos |  |  | alpha | `042-019-019-095-052` |
 
 ## Notes
 

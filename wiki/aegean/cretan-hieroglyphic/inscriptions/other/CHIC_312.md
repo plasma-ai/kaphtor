@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_312
-title: "CHIC_312 — Four-sided prism #312"
-desc: "Cretan Hieroglyphic inscription CHIC_312 (Prisme à 4 faces (S)), Xida, date unspecified."
+title: "CHIC_312—Four-sided prism #312"
+desc: "Cretan Hieroglyphic inscription CHIC_312 (Prisme à 4 faces (S)), Xida (Lyttos), date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "other"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_312"
-site: "Xida"
+site: "Xida (Lyttos)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_312 — Four-sided prism #312
+# CHIC_312—Four-sided prism #312
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/_index|..]]
 
@@ -30,10 +30,10 @@ updated: 2026-12-07T03:27:58Z
 | Object type | Prisme à 4 faces (S) |
 | Category / layer | sceaux |
 | Material | Jaspe vert foncé |
-| Site | Xida |
+| Site | Xida (Lyttos) |
 | Site code | XIDA |
 | Museum | AM 1910.234 |
-| CMS reference | CMS VI, • (CS 150) |
+| CMS reference | CMS VI, • |
 | Edition / page ref | CMS VI, •. |
 | Transcription confidence | HIGH |
 | Review status | SOURCE_BACKED |
@@ -57,15 +57,16 @@ updated: 2026-12-07T03:27:58Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | gamma: 047-049-013 &gt;&lt; |
-| Words | JA-RI\*-RE, \[036\]-RU\*-RE, KA-TA\*-RA\*, \[076\]-RA\* |
+| Words | JA-\[010\]-RE, \[036\]-RU\*-RE, KA-TA\*-RA, \[076\]-RA |
+| Gloss | ja-\[010\]-re (Slot-2 prism formula) \| \[036\]-ru\*-re \| ka-ta\*-ra (Linear A KH 41 KA-TA-RE, Linear B ka-ta-ra; a-grade partner of CHIC_119–120 ku-ta\*-ra: craft-god Kothar kṯr / guild ktr / Cretan TN Katara) \| \[076\]-ra |
 | Notes | Forms a ka-/ku- alternating pair with Malia Palace tablet CHIC_120 (073-049-013 ku-ta\*-ra); delta X 076-013 is the unsuffixed partner of CHIC_304 delta 076-013-031. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_RI_RE\|JA-RI\*-RE]] | `038-010-031` | Tier 1 (SPECULATIVE) | one who reveres the god (a status term on seals) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/KA_TA_RA\|KA-TA\*-RA\*]] | `047-049-013` | Tier 1 (SPECULATIVE) | craftsman title, Kothar, or Cretan toponym Katara |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_010_RE\|JA-&#91;010&#93;-RE]] | `038-010-031` | Tier 0 (UNASSIGNED) | pan-Cretan stone-prism institutional office formula (Slot 2, coupled with 036-092-031) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/KA_TA_RA\|KA-TA\*-RA]] | `047-049-013` | Tier 1 (SPECULATIVE) | craftsman title, Kothar, or Cretan toponym Katara |
 
 ## Source
 

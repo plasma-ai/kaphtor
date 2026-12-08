@@ -12,7 +12,7 @@ confidence_score: 0.7
 reading: null
 attestations: ["HT133", "HT92", "HT86a", "HT99a", "HT21", "HT40", "ARKH3a", "KH104"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # GRA
@@ -110,7 +110,6 @@ di Mino
 | [[wiki/linear-a/inscriptions/KH/KH/KH104\|KH104]] | dagān | grain (logogram) | PROBABLE |
 | [[wiki/linear-a/inscriptions/KN/KNZg/KNZg57b\|KNZg57b]] |  | grain, cereal (dagān) | PROBABLE |
 | [[wiki/linear-a/inscriptions/KN/KNZg/KNZg57b\|KNZg57b]] |  | grain, cereal (dagān) | PROBABLE |
-| [[wiki/linear-a/inscriptions/MA/MAWc/MAWc_5\|MAWc&lt;5&gt;]] |  | dagān 'grain, cereal' | PROBABLE |
 | [[wiki/linear-a/inscriptions/ZA/ZA/ZA18a\|ZA18a]] |  | grain, cereal (dagān) | PROBABLE |
 | [[wiki/linear-a/inscriptions/ZA/ZA/ZA24a\|ZA24a]] |  | dagān 'grain, cereal' | PROBABLE |
 

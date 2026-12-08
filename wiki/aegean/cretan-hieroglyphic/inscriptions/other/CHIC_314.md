@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_314
-title: "CHIC_314 — Prisme à 8 faces #314"
+title: "CHIC_314—Prisme à 8 faces #314"
 desc: "Cretan Hieroglyphic inscription CHIC_314 (Prisme à 8 faces (S)), Neapolis, date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "other"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Neapolis"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T17:00:05Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_314 — Prisme à 8 faces #314
+# CHIC_314—Prisme à 8 faces #314
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/_index|..]]
 
@@ -32,8 +32,8 @@ updated: 2026-12-07T17:00:05Z
 | Material | Agate veinée |
 | Site | Neapolis |
 | Site code | NEAPOLIS |
-| Museum | AM FG 57 |
-| CMS reference | CMS XI, 13 |
+| Museum | AM 1938.1166 |
+| CMS reference | CMS VI, • |
 | Edition / page ref | CMS VI, •. |
 | Transcription confidence | HIGH |
 | Review status | SOURCE_BACKED |
@@ -59,9 +59,9 @@ updated: 2026-12-07T17:00:05Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_RI_RE\|JA-RI\*-RE]] | `038-010-031` | Tier 1 (SPECULATIVE) | one who reveres the god (a status term on seals) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_010_RE\|JA-&#91;010&#93;-RE]] | `038-010-031` | Tier 0 (UNASSIGNED) | pan-Cretan stone-prism institutional office formula (Slot 2, coupled with 036-092-031) |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/TI_RE_SU\|TI\*-RE-SU]] | `050-031-034` | Tier 1 (SPECULATIVE) | new wine, must (Neapolis prism CHIC_314) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA_TI\|&#91;044&#93;-TA\*/TI\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/044_ZA\|&#91;044&#93;-ZA]] | `044-005` | Tier 0 (UNASSIGNED) | palatial hard-stone seal and clay-sealing formula |
 
 ## Source

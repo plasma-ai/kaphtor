@@ -42,9 +42,9 @@ updated: 2026-12-07T03:27:58Z
 
 | Language | Citation |
 |---|---|
-| Ugaritic | šr (III) 'Prince, Sovereign' (DULAT p. 829, SED 3463 \*ŝarr-) |
+| Ugaritic | šr (III) 'Prince, Sovereign' (DULAT 829, SED 3463 \*ŝarr-) |
 | Akkadian | šarrūtu 'kingship, queenship, sovereignty, royal status' (CAD Š/2 105; from šarru 'king' / šarratu 'queen') |
-| Hebrew | śār 'prince, ruler', śārâ 'princess, queen' |
+| Hebrew | śār 'prince, ruler', śārâ 'princess, queen' (HALOT 1350–1354) |
 | Linear A | Minimal pair with Juktas libation formula IO Za 14/15 SI-RU-TE = šīrūt ('sacred song, hymnody', abstract in -ūt of √š-y-r 'sing') |
 
 ## Symmetric multi-family rivals

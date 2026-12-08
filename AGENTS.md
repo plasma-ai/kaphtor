@@ -20,6 +20,8 @@ Run from the repository root.
 - Check the census blocks: `uv run --no-sync python -m tools.views.census_doc --data data/linear-a`
 - Check the headline counts file: `uv run --no-sync python -m tools.views.stats --data data/linear-a` (`--write`
   rewrites `data/linear-a/stats.json` after any change to the counts)
+- Check the README badges: `uv run --no-sync python -m tools.views.badges --data data/linear-a` (`--write` redraws
+  `assets/badges/*.svg` and the README's badge block from `stats.json`; run it after `stats --write`)
 - Lint the wiki: `uv run --no-sync wiki lint`
 - Refresh an index after changing any page's `desc` or adding a file: `uv run --no-sync wiki update <folder>`, for
   the folder and each parent up to the root. Never write an `_index.md` link line by hand: the line is the child

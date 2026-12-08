@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/CMS/CMS_II_815
-title: "CMS_II_815 — CMS II 8.15"
-desc: "Cretan Hieroglyphic inscription CMS_II_815 (Conoid clay nodulus (KSM P92/SF162) impressed by flat circular stamp seal (hippopotamus ivory or bone), Knossos South…), CMS seals, date unspecified."
+title: "CMS_II_815—CMS II 8.15"
+desc: "Cretan Hieroglyphic inscription CMS_II_815 (Conoid clay nodulus (KSM P92/SF162) impressed by flat circular stamp seal (hippopotamus ivory or bone), Knossos South…), Knossos, date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "cms"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CMS_II_815"
-site: "CMS seals"
+site: "Knossos"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-05T20:24:53Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CMS_II_815 — CMS II 8.15
+# CMS_II_815—CMS II 8.15
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/CMS/_index|..]]
 
@@ -28,6 +28,7 @@ updated: 2026-12-05T20:24:53Z
 | Common name | CMS II 8.15 |
 | Object type | Conoid clay nodulus (KSM P92/SF162) impressed by flat circular stamp seal (hippopotamus ivory or bone), Knossos South-West House, MM IIA debris with Linear A tablet fragment |
 | Category / layer | post_chic |
+| Site | Knossos |
 | Site code | CMS |
 | Transcription confidence | high |
 | Review status | SOURCE_BACKED |

@@ -12,7 +12,7 @@ confidence_score: 0.45
 reading: "parīsu"
 attestations: ["HT43", "HT93a", "HT102", "HT120", "HT125b", "HT128a", "KH27", "PE1", "ZA6a", "ZA6b", "ZA11a", "ZA11b", "ZA18a", "ZA28"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # GRA+PA
@@ -41,7 +41,7 @@ updated: 2026-12-07T02:51:06Z
 
 ### Note
 
-GRA with PA, the initial of parīsu, at four sites, often over large dry measures: Akkadian parīsu B '(a measure of capacity) one-half of a gur' (CAD P 186), Ugaritic prś/prs, a dry measure of half a gur (DULAT 671–672), Elephantine kntn prs\[n\] 'emmer, \[#\] peras', a dry measure or '(commodity) allotment' (TAD D3.1, l. 3′; Moore 2022, 181–182), and Biblical Aramaic pĕrēs 'half-portion' (Dan 5:28); Ebla writes it ba-rí-zu, Mari and Alalakh VII pa-ri-si (GlOS 2, 135). The Hittite texts abbreviate the measure the same way, 2 PA. ZÌD.DA 'two PARĪSU-measures of flour' (KUB 25.27 I 14–19; CHD P 177). HT 102 has PA₃-NI GRA+PA 33 and, after a lacuna, \]VIR GRA+PA 33, broken before VIR (GORILA I 169). HT 120 keeps GRA+PA apart from GRA+K+L and GRA+B. The numbers count the plain grain unit: HT 102 adds its two GRA+PA 33 to GRA 976 in KU-RO 1060 (Kamm 1963, 143), and PE 1 gives 72 men GRA+PA 36, a half to each man, and 50 men 26½. PA marks grain issued by the parīsu, the man's ration; the same root gives prs 'portion, payment, salary' in Phoenician, Hebrew and Aramaic (DNWSI 940). Fourteen documents.
+GRA with PA, the initial of parīsu, at four sites, often over large dry measures: Akkadian parīsu B '(a measure of capacity) one-half of a gur' (CAD P 186), Ugaritic prś/prs, a dry measure of half a gur (DULAT 671–672), Elephantine kntn prs\[n\] 'emmer, \[#\] peras', a dry measure or '(commodity) allotment' (TAD D3.1, l. 3′; Moore 2022, 181–182), and Biblical Aramaic pĕrēs 'half-portion' (Dan 5:28); Ebla writes it ba-rí-zu, Mari and Alalakh VII pa-ri-si (GlOS 2, 135). The Hittite texts abbreviate the measure the same way, 2 PA. ZÌD.DA 'two PARĪSU-measures of flour' (KUB 25.27 I 14–19; CHD P 177). HT 102 has PA₃-NI GRA+PA 33 and, after a lacuna, \]VIR GRA+PA 33, broken before VIR (GORILA I 169). HT 120 keeps GRA+PA apart from GRA+K+L2 and GRA+B. The numbers count the plain grain unit: HT 102 adds its two GRA+PA 33 to GRA 976 in KU-RO 1060 (Kamm 1963, 143), and PE 1 gives 72 men GRA+PA 36, a half to each man, and 50 men 26½. PA marks grain issued by the parīsu, the man's ration; the same root gives prs 'portion, payment, salary' in Phoenician, Hebrew and Aramaic (DNWSI 940). Fourteen documents.
 
 ### Cognates
 
@@ -80,9 +80,9 @@ di Mino; GlOS 2; Kamm 1963; DNWSI; CHD P
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/HT/HT/HT43\|HT43]] | parīsu | parīsu grain measure | CANDIDATE |
-| [[wiki/linear-a/inscriptions/HT/HT/HT93a\|HT93a]] |  | grain composite (unread) |  |
+| [[wiki/linear-a/inscriptions/HT/HT/HT93a\|HT93a]] | parīsu | parīsu, the half-gur grain measure | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT102\|HT102]] | \[ideogram\] | parīsu, the half-gur grain measure |  |
-| [[wiki/linear-a/inscriptions/HT/HT/HT120\|HT120]] | \[ideogram\] | parīsu, the half-gur grain measure |  |
+| [[wiki/linear-a/inscriptions/HT/HT/HT120\|HT120]] | parīsu | parīsu, the half-gur grain measure | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT128a\|HT128a]] | parīsu | parīsu, the half-gur grain measure | CANDIDATE |
 | [[wiki/linear-a/inscriptions/PE/PE/PE1\|PE1]] | \[ideogram\] | grain, parīsu measure, 26½ |  |
 | [[wiki/linear-a/inscriptions/PE/PE/PE1\|PE1]] | \[ideogram\] | grain, parīsu measure, 36 |  |

@@ -1,7 +1,7 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_239
-title: "CHIC_239 — Three-sided prism #239"
-desc: "Cretan Hieroglyphic inscription CHIC_239 (Prisme a 3 faces (S)), Praisos, date unspecified."
+title: "CHIC_239—Three-sided prism #239"
+desc: "Cretan Hieroglyphic inscription CHIC_239 (Prisme à 3 faces (S)), Praisos, date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "other"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_239"
@@ -9,10 +9,10 @@ site: "Praisos"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T17:00:05Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_239 — Three-sided prism #239
+# CHIC_239—Three-sided prism #239
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/_index|..]]
 
@@ -27,9 +27,9 @@ updated: 2026-12-07T17:00:05Z
 | ID | CHIC_239 |
 | CHIC number(s) | #239 |
 | Common name | Three-sided prism #239 |
-| Object type | Prisme a 3 faces (S) |
+| Object type | Prisme à 3 faces (S) |
 | Category / layer | sceaux |
-| Material | Steatite blanche |
+| Material | Stéatite blanche |
 | Site | Praisos |
 | Site code | PRESOS |
 | Museum | AM AE.1191 |
@@ -48,20 +48,11 @@ updated: 2026-12-07T17:00:05Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (leg (curved stroke in Douros)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]] (twin peaks / mountain).
 
-## Tiered reading / translation
-
-| Field | Value |
-|---|---|
-| Tier | Tier 1 (SPECULATIVE) |
-| Focus sequence | alpha: 038-010-034 &gt;&lt; |
-| Words | JA-RI\*-SU |
-| Notes | Worn Praisos prism notable as the sole potential -034 (-su) suffix alternation against the high-frequency -031 (-re) seal formula 038-010-031, qualified by CHIC's underdots on both 010 and 034. |
-
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_RI_SU\|JA-RI\*-SU]] | `038-010-034` | Tier 1 (SPECULATIVE) | heir, possessor (or suffixal -su variant of the seal stem ja-ri\*-re; worn Praisos prism CHIC_239) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_010_SU\|JA-&#91;010&#93;-SU]] | `038-010-034` | Tier 0 (UNASSIGNED) | unassigned Praisos three-sided prism legend (-034 variant of seal stem 038-010-) |
 
 ## Apparatus
 

@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_288
-title: "CHIC_288 — Four-sided prism #288"
-desc: "Cretan Hieroglyphic inscription CHIC_288 (Prisme à 4 faces (S)), Malia V., date unspecified."
+title: "CHIC_288—Four-sided prism #288"
+desc: "Cretan Hieroglyphic inscription CHIC_288 (Prisme à 4 faces (S)), Malia (Town), date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "ma"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_288"
-site: "Malia V."
+site: "Malia (Town)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_288 — Four-sided prism #288
+# CHIC_288—Four-sided prism #288
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/_index|..]]
 
@@ -30,10 +30,10 @@ updated: 2026-12-07T03:27:58Z
 | Object type | Prisme à 4 faces (S) |
 | Category / layer | sceaux |
 | Material | Stéatite blanche |
-| Site | Malia V. |
+| Site | Malia (Town) |
 | Site code | MA/V |
-| Museum | Met. Mus. 2184 |
-| CMS reference | CMS III, • |
+| Museum | HM 2184 |
+| CMS reference | CMS II, Suppl. 1, • |
 | Edition / page ref | CMS II, Suppl. 1, •. |
 | Transcription confidence | HIGH |
 | Review status | SOURCE_BACKED |

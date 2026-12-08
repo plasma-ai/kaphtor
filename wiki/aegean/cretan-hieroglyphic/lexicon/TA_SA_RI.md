@@ -7,7 +7,7 @@ kind: "cretan_hieroglyphic_word"
 form: "TA*-SA-RI*"
 tier: 1
 confidence: "SPECULATIVE"
-confidence_score: 0.42
+confidence_score: 0.3
 reading: "tišar- / *ta-sa-ri"
 attestations: 1
 status: "SPECULATIVE"
@@ -33,16 +33,16 @@ updated: 2026-12-07T03:27:58Z
 | Proposed reading | tišar- / \*ta-sa-ri |
 | Meaning | cypress (resin or oil), heading 100 units of chalice \*166 |
 | Root | t-š-r / tišr |
-| Proto-Semitic | \*taʾaššūr- / Ug. tišr 'cypress' |
-| Tier / Confidence | Tier 1 (SPECULATIVE, score 0.42) |
+| Proto-Semitic | \*tiʔaššur- (ID 4712) |
+| Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
 | Semantic field | commodity / aromatic resin / vessel |
-| Language layer / family | Cretan Hieroglyphic (Knossos clay medallion) / Semitic (Northwest Semitic; exploratory) |
+| Language layer / family | Semitic / Semitic |
 
 ## Cognates & primary sources
 
 | Language | Citation |
 |---|---|
-| Ugaritic | tišr 'cypress (tree/wood/resin)' (DULAT; 0 Anatolian, 0 Hurrian consonant-skeleton hits) |
+| Ugaritic | tỉšr 'cypress (tree/wood/resin)' (DULAT 842–843; Heb. təʾaššûr, HALOT 1678) |
 | Hebrew | təʾaššûr 'cypress / box-tree' (Isa 41:19, 60:13; Ezek 27:6) |
 
 ## Symmetric multi-family rivals
@@ -62,6 +62,6 @@ updated: 2026-12-07T03:27:58Z
 
 ## Notes
 
-Knossos medallion CHIC_046, face a (049-019-023, CHIC 1996, 97), heading 100 units of the pedestaled chalice \*166. Matches Ugaritic tišr 'cypress' (DULAT 855). One attestation.
+Knossos medallion CHIC_046, face a (049-019-023, CHIC 1996, 97), heading 100 units of the pedestaled chalice \*166. Matches Ugaritic tỉšr 'cypress' (DULAT 842–843; Heb. təʾaššûr, HALOT 1678). One attestation.
 
 <!-- END kaphtor:record -->

@@ -10,9 +10,9 @@ tier: 4
 confidence: "CONFIRMED"
 confidence_score: 0.85
 reading: null
-attestations: ["HT30", "HT6a", "HT27a", "HT28a", "HT28b", "HT44a", "HT44b", "HT51a", "HT67", "HT88", "HT89", "HT90", "HT91", "HT94a", "HT96a", "HT96b", "HT99a", "HT100", "HT103", "HT110a", "HT110b", "HT111a", "HT111b", "HT114a", "HT121", "HT125b", "HT129", "HT130", "HT131a", "HT131b", "HT12", "HT18", "HT70", "HT147", "HT154e", "KH1", "KH5", "KH8", "KH9", "KH11", "KH14", "KH15", "KH17", "KH20", "KH21", "KH26", "KH27", "KH30", "KH34", "KH55", "KH58", "KH65", "KH73", "KH75", "KH88", "KH91", "KHZb98", "KNZb35", "KNZb<39>", "KNZg57a", "PH14a", "PH1b", "ZA1a", "ZA8", "CRZg3", "TELZb1"]
+attestations: ["HT30", "HT6a", "HT27a", "HT28a", "HT28b", "HT44a", "HT44b", "HT51a", "HT67", "HT88", "HT89", "HT90", "HT91", "HT94a", "HT96a", "HT96b", "HT99a", "HT99b", "HT100", "HT103", "HT110a", "HT110b", "HT111a", "HT111b", "HT114a", "HT121", "HT125b", "HT129", "HT130", "HT131a", "HT131b", "HT12", "HT18", "HT70", "HT147", "HT154e", "KH1", "KH5", "KH8", "KH9", "KH11", "KH14", "KH15", "KH17", "KH20", "KH21", "KH26", "KH27", "KH30", "KH34", "KH55", "KH58", "KH65", "KH73", "KH75", "KH88", "KH91", "KHZb98", "KNZb35", "KNZb<39>", "KNZg57a", "PH14a", "PH1b", "ZA1a", "ZA8", "CRZg3", "TELZb1"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # NI
@@ -38,7 +38,7 @@ updated: 2026-12-07T02:51:06Z
 
 ### Note
 
-Figs. Linear B writes su-za, σῦκον, beside the same ideogram on KN F 841. The Linear A commodity signs OLE, VIN, GRA, VIR and OLIV keep their sense in Linear B. NI is the onset of \*nikuleon. NI takes the small food-measure fractions ½ ⅓ ¼ ⅕ ⅙ ⅒ ¹⁄₁₆ ¹⁄₂₄ in 20 entries (HT 30 NI 7⅙; HT 94a NI 3¹⁄₁₆; KH 8 NI ½, erased), as Linear B measures figs in fractions on the Fs tablets. The sign draws a fig leaf or plant, AB 30, descended from CH 024. 66 documents carry it (HT 35, KH 22, KN 3, PH 2, ZA 2, CR 1, Tel Haror 1). It stands alone 76 times, 66% of them before a numeral, most often beside VIN (12), CYP (8) and GRA (4).
+Figs. Linear B writes su-za, σῦκον, beside the same ideogram on KN F 841. The Linear A commodity signs OLE, VIN, GRA, VIR and OLIV keep their sense in Linear B. NI is the onset of \*nikuleon. NI takes the small food-measure fractions ½ ⅓ ¼ ⅕ ⅙ ⅒ ¹⁄₁₆ ¹⁄₂₄ in 20 entries (HT 30 NI 7⅙; HT 94a NI 3¹⁄₁₆; KH 8 NI ½, erased), as Linear B measures figs in fractions on the Fs tablets. The sign draws a fig leaf or plant, AB 30, descended from CH 024. 67 documents carry it (HT 36, KH 22, KN 3, PH 2, ZA 2, CR 1, Tel Haror 1). It stands alone 76 times, 66% of them before a numeral, most often beside VIN (12), CYP (8) and GRA (4). On HT 99b NI 6 follows SI+SE, the salt-works, as a logogram of its own (GORILA I 163).
 
 ### Cognates
 
@@ -50,7 +50,7 @@ Figs. Linear B writes su-za, σῦκον, beside the same ideogram on KN F 841. 
 
 ### Source
 
-di Mino; Neumann 1957, 157–58; Montecchi 2024, 178; Salgarella et al. 2025, 38–39; V&C 1956 s.v. su-za
+di Mino; GORILA I; Neumann 1957, 157–58; Montecchi 2024, 178; Salgarella et al. 2025, 38–39; V&C 1956 s.v. su-za
 
 ### Review
 
@@ -77,6 +77,7 @@ di Mino; Neumann 1957, 157–58; Montecchi 2024, 178; Salgarella et al. 2025, 38
 | [[wiki/linear-a/inscriptions/HT/HT/HT96a\|HT96a]] | Haghia Triada | Tablet | incomplete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT96b\|HT96b]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT99a\|HT99a]] | Haghia Triada | Tablet | complete |
+| [[wiki/linear-a/inscriptions/HT/HT/HT99b\|HT99b]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT100\|HT100]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT103\|HT103]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT110a\|HT110a]] | Haghia Triada | Tablet | incomplete |
@@ -150,6 +151,7 @@ di Mino; Neumann 1957, 157–58; Montecchi 2024, 178; Salgarella et al. 2025, 38
 | [[wiki/linear-a/inscriptions/HT/HT/HT96a\|HT96a]] | NI | figs (commodity ideogram) | CONFIRMED |
 | [[wiki/linear-a/inscriptions/HT/HT/HT96b\|HT96b]] | NI | figs (commodity ideogram) | CONFIRMED |
 | [[wiki/linear-a/inscriptions/HT/HT/HT99a\|HT99a]] | \[ideogram\] | figs |  |
+| [[wiki/linear-a/inscriptions/HT/HT/HT99b\|HT99b]] |  | figs: 6 | CONFIRMED |
 | [[wiki/linear-a/inscriptions/HT/HT/HT100\|HT100]] | \[ideogram\] | figs |  |
 | [[wiki/linear-a/inscriptions/HT/HT/HT103\|HT103]] |  | figs (AB 30, FIC) | CONFIRMED |
 | [[wiki/linear-a/inscriptions/HT/HT/HT110a\|HT110a]] |  | figs—commodity ideogram (FIC) | CONFIRMED |

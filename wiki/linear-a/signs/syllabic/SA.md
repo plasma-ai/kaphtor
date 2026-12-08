@@ -10,7 +10,7 @@ sign_number: "AB31"
 status: "conventional"
 value: "sa"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # SA
@@ -60,8 +60,8 @@ Davis takes the s-series for Minoan /s/ or /ʃ/, pronounced \[ʃ\] (2026b, 153, 
 | [[wiki/linear-a/words/A/A_SA_MU_NE\|A-SA-MU-NE]] | ʾAšmūn | PROBABLE |
 | [[wiki/linear-a/words/A/A_SA_RA2\|A-SA-RA₂]] | ʾasāra | CANDIDATE |
 | [[wiki/linear-a/words/A/A_SA_SA_RA_ME\|A-SA-SA-RA-ME]] | ʾaššaram | CONFIRMED |
-| [[wiki/linear-a/words/H/HIDE_plus_SA_plus_B\|HIDE+SA+B]] | (logogram) | SPECULATIVE |
-| [[wiki/linear-a/words/H/HIDE_plus_SA_plus_L\|HIDE+SA+L]] | (logogram) | SPECULATIVE |
+| [[wiki/linear-a/words/H/HIDE_plus_SA_plus_B\|HIDE+SA+B]] | šalḫ | SPECULATIVE |
+| [[wiki/linear-a/words/H/HIDE_plus_SA_plus_L\|HIDE+SA+L]] | šalḫ | SPECULATIVE |
 | [[wiki/linear-a/words/I/I_DA_PA3_I_SA_RI\|I-DA-PA₃-I-SA-RI]] | ʾIdā bi-ʾišarī | CANDIDATE |
 | [[wiki/linear-a/words/I/I_MI_SA_RA\|I-MI-SA-RA]] | Il-Mīšar | PROBABLE |
 | [[wiki/linear-a/words/I/I_PA_SA_JA\|I-PA-SA-JA]] | Ipšaja | SPECULATIVE |
@@ -99,7 +99,7 @@ Davis takes the s-series for Minoan /s/ or /ʃ/, pronounced \[ʃ\] (2026b, 153, 
 | [[wiki/linear-a/words/S/SA_RU_HT94b_HT123_plus_124a\|SA-RU (HT94b, HT123+124a)]] | šarru | CANDIDATE |
 | [[wiki/linear-a/words/S/SA_SA_ME\|SA-SA-ME]] | šašamā | PROBABLE |
 | [[wiki/linear-a/words/S/SA_TA\|SA-TA]] | Šata | SPECULATIVE |
-| [[wiki/linear-a/words/S/SA_VIN\|SA-VIN]] | śakaru-wayn | SPECULATIVE |
+| [[wiki/linear-a/words/S/SA_VIN\|SA-VIN]] | šakār | SPECULATIVE |
 | [[wiki/linear-a/words/S/SE_SA_PA3\|SE-SA-PA₃]] | Zizapa | SPECULATIVE |
 | [[wiki/linear-a/words/T/TA_SA_ZA\|TA-SA-ZA]] | taḫsaz | SPECULATIVE |
 | [[wiki/linear-a/words/T/TU_RU_SA\|TU-RU-SA]] | Tursa | SPECULATIVE |

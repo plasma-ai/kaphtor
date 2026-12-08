@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_191
-title: "CHIC_191 — Round stamp seal #191"
+title: "CHIC_191—Round stamp seal #191"
 desc: "Cretan Hieroglyphic inscription CHIC_191 (Cachet rond (S)), Mochlos, date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "other"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Mochlos"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T17:00:05Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_191 — Round stamp seal #191
+# CHIC_191—Round stamp seal #191
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/_index|..]]
 

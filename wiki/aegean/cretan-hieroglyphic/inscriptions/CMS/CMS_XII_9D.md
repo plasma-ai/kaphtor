@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/CMS/CMS_XII_9D
-title: "CMS_XII_9D — CMS XII 9D"
-desc: "Cretan Hieroglyphic inscription CMS_XII_9D (3-sided prism of black steatite), CMS seals, date unspecified."
+title: "CMS_XII_9D—CMS XII 9D"
+desc: "Cretan Hieroglyphic inscription CMS_XII_9D (3-sided prism of black steatite), Crete (provenance unknown), date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "cms"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CMS_XII_9D"
-site: "CMS seals"
+site: "Crete (provenance unknown)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CMS_XII_9D — CMS XII 9D
+# CMS_XII_9D—CMS XII 9D
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/CMS/_index|..]]
 
@@ -28,6 +28,7 @@ updated: 2026-12-07T03:27:58Z
 | Common name | CMS XII 9D |
 | Object type | 3-sided prism of black steatite |
 | Category / layer | post_chic |
+| Site | Crete (provenance unknown) |
 | Site code | CMS |
 | Transcription confidence | medium |
 | Review status | SOURCE_BACKED |
@@ -47,7 +48,7 @@ updated: 2026-12-07T03:27:58Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA_TI\|&#91;044&#93;-TA\*/TI\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/044_ZA\|&#91;044&#93;-ZA]] | `044-005` | Tier 0 (UNASSIGNED) | palatial hard-stone seal and clay-sealing formula |
 
 ## Source

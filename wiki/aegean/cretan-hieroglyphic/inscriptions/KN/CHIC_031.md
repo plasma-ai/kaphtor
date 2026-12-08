@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_031
-title: "CHIC_031 — Medallion #031"
+title: "CHIC_031—Medallion #031"
 desc: "Cretan Hieroglyphic inscription CHIC_031 (Médaillon (He)), Knossos, [MM II]."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "kn"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T17:00:05Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_031 — Medallion #031
+# CHIC_031—Medallion #031
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/_index|..]]
 
@@ -56,7 +56,8 @@ updated: 2026-12-07T17:00:05Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | a: 052-056-049-034 |
 | Words | NE-DU-TA\*-SU |
-| Notes | Knossos clay medallion bearing a single four-syllable administrative term with three core signs (052=ne, 056=du, 034=su) and speculative 049=ta. |
+| Gloss | ne-du-ta\*-su ('his gift / crown delivery', Akk. nidittu + -šu) |
+| Notes | Knossos clay medallion bearing a single four-syllable administrative term with three core signs (052=ne, 056=du, 034=su) and speculative 049=ta. Rival: Akkadian nidūtu + -šu 'his uncultivated plot' (CAD N/2 212), Luwian \*nadatta, or Egyptian nḏt 'subject, servant'. |
 
 ## Lexicon entries attested
 

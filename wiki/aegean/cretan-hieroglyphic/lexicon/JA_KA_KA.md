@@ -33,7 +33,7 @@ updated: 2026-12-07T02:51:06Z
 | Proposed reading | yaḥaqq- / \*ja-ka-ka |
 | Meaning | he allots, it is allotted (heading a row of four commodities at 20 each) |
 | Root | ḥ-q-q |
-| Proto-Semitic | \*ḥaqaq- 'engrave', 'correct' |
+| Proto-Semitic | \*ḥaqaq- (ID K0739) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.2) |
 | Semantic field | administrative |
 | Language layer / family | Semitic / Semitic |
@@ -51,6 +51,10 @@ updated: 2026-12-07T02:51:06Z
 | Family | Assessment |
 |---|---|
 | Luwian/Hurrian/Egyptian | No exact matches |
+
+## Linear A parallels
+
+A-SA-DA-KA, [[wiki/linear-a/inscriptions/HT/HT/HT30|HT30]] ([[wiki/linear-a/words/S/SA_RA_RA|SA-RA-RA]]).
 
 ## Attestations
 
