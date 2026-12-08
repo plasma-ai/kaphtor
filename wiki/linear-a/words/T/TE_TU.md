@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "Tetu"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # TE-TU
@@ -84,7 +84,7 @@ di Mino; DULAT; Burlingame 2020
 
 ### Note
 
-A man counted one on the rosters HT 7a and HT 85b, and the largest share (56) of the HT 13 wine list. Ugarit has the personal name tt, syllabic te-et-te, tu-tu (DULAT 869); a pet-name type, also Egyptian tt.w and Hurrian–Hittite Tuttu. See the lexicon entry.
+A man counted one on the rosters HT 7a and HT 85b, and the largest share (56) of the HT 13 wine list. Ugarit has the personal name tt, syllabic te-et-te, tu-tu (DULAT 869); a pet-name type, also Egyptian tt.w and Hurrian–Hittite Tuttu.
 
 ### Co-occurring lexicon words
 

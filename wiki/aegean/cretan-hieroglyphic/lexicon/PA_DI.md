@@ -12,7 +12,7 @@ reading: "Padī"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-05T20:16:48Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-10T16:50:26Z
 ---
 
 # PA*-DI (072-039)
@@ -33,6 +33,7 @@ updated: 2026-12-07T22:45:49Z
 | Proposed reading | Padī |
 | Meaning | Padī (personal name), after sa-na\*-\[061\] in the heading of the Knossos medallion CHIC_040 |
 | Root | p-d-y |
+| Proto-Semitic | \*pVdVy- (ID K0246) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
 | Semantic field | personal_name |
 | Language layer / family | Semitic / Semitic |
@@ -41,22 +42,20 @@ updated: 2026-12-07T22:45:49Z
 
 | Language | Citation |
 |---|---|
-| Ugaritic | pdy (II), a personal name, etymology uncertain, syllabic pa-di/dì-ya (PRU 3 194:2; PRU 6 112:6); KTU 4.15:3, 4.46:12 (DULAT 653–654); /p-d-y/ 'to redeem, ransom', with the element /padī-/ in names (DULAT 653) |
-| Ugarit (syllabic) | Padiya (Kinlaw 1967, 91) |
-| Neo-Assyrian | Padi, a king's name in the inscriptions of Sennacherib (RINAP 3/1, Sennacherib 4:42, 22 ii 73) |
-| Linear A | PA-DE Padī, who draws wine on HT 9a and stands in the roster HT 122a |
+| Ugaritic | pdy (II), a personal name, etymology uncertain, syllabic pa-di/dì-ya (PRU 3 194:2; PRU 6 112:6); KTU 4.15:3, 4.46:12 (DULAT 653–654); Padiya (Kinlaw 1967, 91); /p-d-y/ 'to redeem, ransom', with the element /padī-/ in names (DULAT 653) |
+| Hebrew | Pədāyāh, a man's name, short for Pədāyāhû, with the seal forms pdh and pdy (2 Kgs 23:36; HALOT 913) |
+| Akkadian | Padi, a king's name in the Neo-Assyrian inscriptions of Sennacherib (RINAP 3/1, Sennacherib 4:42, 22 ii 73) |
 
 ## Symmetric multi-family rivals
 
 | Family | Assessment |
 |---|---|
-| Luwian | \*pad(i)- 'foot' (#1196), \*pati- 'a foot' (#1272) |
-| Hurrian | 0 headword matches |
-| Egyptian | pt 'sky' (#95), pḏ 'to stretch out' (#2029) |
+| Luwian | pāta- 'foot', Cuneiform Luwian (Melchert 1993, 173) |
+| Egyptian | p.t 'heaven(s)' (Wb 1, 490.10–492.1); pḏ 'to stretch out, spread out' (Wb 1, 567.8–568.13) |
 
 ## Linear A parallels
 
-PA-DE (HT 9a, HT 122a).
+[[wiki/linear-a/words/P/PA_DE|PA-DE]] 'Padī' ([[wiki/linear-a/inscriptions/HT/HT/HT9a|HT 9a]], [[wiki/linear-a/inscriptions/HT/HT/HT9b|HT 9b]], [[wiki/linear-a/inscriptions/HT/HT/HT122a|HT 122a]]).
 
 ## Attestations
 
@@ -66,6 +65,6 @@ PA-DE (HT 9a, HT 122a).
 
 ## Notes
 
-CHIC_040 a reads X sa-na\*-\[061\] X pa\*-di\* with no numeral, over two counted entries on face b: 'year of Padī', or a yearling class with the name of its holder.
+Face a of the Knossos clay medallion CHIC_040, X sa-na\*-\[061\] X pa\*-di, without a numeral (HM 1274; CHIC 1996, 93). Face b counts X \[044\]-ta\* 2 and X \*28b-re 4, with 4 in italics, and CHIC files the medallion among those with two inscribed faces, two numerals and no logogram. After sa-na\*-ta₂\* 'year' the heading reads 'year of Padī', or a class of yearlings under its holder's name.
 
 <!-- END kaphtor:record -->

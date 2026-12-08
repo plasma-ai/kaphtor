@@ -12,7 +12,7 @@ confidence: "CANDIDATE"
 confidence_score: 0.4
 reading: "ʾAšdōdī"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # A-SI-DA-TO-I
@@ -40,7 +40,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-ARKH 2 .2–3 A-SI-DA-TO-I 12, intact, the largest share in the must list headed SI-DA-TE (GORILA III 7). ʾa-š(i)-da-dō-ī: SI-DA as syllabic Aš₂-da-di, TO the ō of Hebrew ʾAšdôd with T for d as in TA-DI dādī, -I the gentilic -ī as in KA-NA-NI-TI kanaʿanītī. Ugarit lists men by their town as PN aḏddy (KTU 4.635). The town is Tel Ashdod (RGTC 12/2, 3); Naʾaman 1997 places Ugaritic aḏdd at Enkomi on Cyprus (apud RGTC 12/2, 3).
+ARKH 2 .2–3 A-SI-DA-TO-I 12, intact, the largest share in the must list headed SI-DA-TE (GORILA III 7). ʾa-š(i)-da-dō-ī: SI-DA as syllabic Aš₂-da-di, TO the ō of Hebrew ʾAšdôd with T for d as in TA-DI dādī, -I the gentilic -ī as in KA-NA-NI-TI kanaʿanīt. Ugarit tablets list men by their town as PN aḏddy (KTU 4.635). The town is Tel Ashdod (RGTC 12/2, 3); Naʾaman 1997 places Ugaritic aḏdd at Enkomi on Cyprus (apud RGTC 12/2, 3).
 
 ### Cognates
 

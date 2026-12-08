@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/A_RI_TA
 title: "A-RI*-TA* (042-023-049)"
-desc: "Cretan Hieroglyphic word A-RI*-TA* [042-023-049], Tier 1 SPECULATIVE: inflected stem partnering a-ri*-i* (Petras medallion PE_He_006)."
+desc: "Cretan Hieroglyphic word A-RI*-TA* [042-023-049], Tier 1 SPECULATIVE: shield."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
 form: "A-RI*-TA*"
 tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.25
-reading: "ʾary-at / ʾarīti (Petras out-of-sample inflected stem)"
+reading: "ʾarīt"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-07T22:45:49Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-12T16:14:37Z
 ---
 
 # A-RI*-TA* (042-023-049)
@@ -30,30 +30,27 @@ updated: 2026-12-07T22:45:49Z
 | Headword | A-RI\*-TA\* |
 | CH sequence | `042-023-049` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_042\|CH_042]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_023\|CH_023]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_049\|CH_049]]) |
 | Sign-value basis | 042=a PROBABLE; 023=ri SPECULATIVE; 049=ta SPECULATIVE |
-| Proposed reading | ʾary-at / ʾarīti (Petras out-of-sample inflected stem) |
-| Meaning | inflected stem partnering a-ri\*-i\* (Petras medallion PE_He_006) |
-| Root | ʾ-r-y |
+| Proposed reading | ʾarīt |
+| Meaning | shield |
+| Root | ʾ-r-t |
+| Proto-Semitic | \*ʾarīt- (ID 4025) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.25) |
-| Semantic field | administrative |
+| Semantic field | commodity |
 | Language layer / family | Semitic / Semitic |
 
 ## Cognates & primary sources
 
 | Language | Citation |
 |---|---|
-| Ugaritic | ảry (I) 'fellow, friend, kin' (DULAT 108) |
+| Ugaritic | ảrt (I) 'shield, buckler' (DULAT 106) |
+| Akkadian | arītu A 'shield; shield-bearer', KUŠ a-ri-tum 'leather shield', EA 22 iii 42 (CAD A/2 269–270) |
 
 ## Symmetric multi-family rivals
 
 | Family | Assessment |
 |---|---|
-| Luwian | No exact three-syllable match; short V-r-t stems occur |
-| Hurrian | ar- 'to give' + suffix |
-| Egyptian | jrt 'eye / deed' |
-
-## Linear A parallels
-
-PH 6 A-RI (2x), HT 25a / ZA 8 A-RI-NI-TA, HT 118 A-RI-SU, PE 2 A-RI-PA.
+| Luwian | hartu- 'clan' (ACLT s.v.) |
+| Hurrian | ardi 'city, town' (Laroche GLH 53) |
 
 ## Attestations
 
@@ -63,6 +60,6 @@ PH 6 A-RI (2x), HT 25a / ZA 8 A-RI-NI-TA, HT 118 A-RI-SU, PE 2 A-RI-PA.
 
 ## Notes
 
-Petras clay medallion PE_He_006, face a (042-023-049), pairing with Petras nodule PE_Ha_003 (042-023-011 a-ri\*-i\*) and bar PE_Hh_016 (…-042-023-041) in a three-way inflectional set on clay.
+Petras medallion PE He 006, face a; face b is blank (Tsipopoulou and Hallager 2010, 74, who mark 023 uncertain). Tušratta's gifts to Egypt count "one leather shield, its urukmannu overlaid with silver" and nine more, KUŠ a-ri-tum (EA 22 iii 42ff.; CAD A/2 269), and at Ugarit LÚ a-rit is the shield-bearer (RS 16.269:6; CAD A/2 270). The Petras bar PE Hh 016 books a-ri\*-\[041\] 60 on face a. Rival: ʾaryat 'kinswoman', of Ugaritic ảry (I) 'fellow, friend, kin' (DULAT 108).
 
 <!-- END kaphtor:record -->

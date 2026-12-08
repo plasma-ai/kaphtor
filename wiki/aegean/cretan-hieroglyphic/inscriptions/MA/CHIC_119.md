@@ -57,16 +57,17 @@ updated: 2026-12-07T22:45:49Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | r.: 050-057-056 073-049-013 49 \| l.i.: 042-056-035 |
 | Words | TI\*-DA\*-DU, KU-TA\*-RA 49, A-DU-\[035\], \*28b-I\*-DU-TI\*-NA\* |
-| Gloss | ti\*-da\*-du ku-ta\*-ra 49 ('49 craftsmen / Kothar-guild personnel'; twin rectangular tablet of CHIC_120) \| lower edge: a-du-\[035\] \| verso: \*28b-i\*-du-ti\*-na\* |
-| Notes | Twin rectangular tablet of CHIC_120 (reversing ku-ta\*-ra and ti\*-da\*-du). CH 009 = i (SPECULATIVE) reads verso 068-009-056-050-070 as \*28b-i\*-du-ti\*-na\*; lower-edge docket 042-056-035 is bracketed as a-du-\[035\] after retiring low-count Malia CH 035 (exploratory Semitic \*ḥadaṯu 'new / new-moon issue' or \*ʿadašu 'lentil' under prior FMV 2022 035 = su). |
+| Gloss | sixth (ti\*-da\*-du, ṯidṯu)\[ \] · members of the kutturu (ku-ta\*-ra, kuttur-) 49 ‖ a-du-\[035\] ‖ \*28b-i\*-du-ti\*-na\* |
+| Notes | Malia Palace tablet (HM 1378; CHIC 1996, 172–173). The tablet CHIC_120 also has ku-ta\*-ra and ti\*-da\*-du. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/28B_I_DU_TI_NA\|\*28B-I\*-DU-TI\*-NA\*]] | `068-009-056-050-070` | Tier 0 (UNASSIGNED) | unassigned entry, the whole verso of the Malia Palace tablet |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/A_DU_035\|A-DU-&#91;035&#93;]] | `042-056-035` | Tier 0 (UNASSIGNED) | unassigned lower-edge docket on Malia Palace tablet CHIC_119 |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/KU_TA_RA\|KU-TA\*-RA]] | `073-049-013` | Tier 1 (SPECULATIVE) | craftsman title or Kothar variant |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/TI_DA_DU\|TI\*-DA\*-DU]] | `050-057-056` | Tier 1 (SPECULATIVE) | administrative entry paired with ku-ta\*-ra\* on Malia tablets |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/KU_TA_RA\|KU-TA\*-RA]] | `073-049-013` | Tier 1 (SPECULATIVE) | kutturu, members of a profession |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/TI_DA_DU\|TI\*-DA\*-DU]] | `050-057-056` | Tier 1 (SPECULATIVE) | sixth |
 
 ## Source
 

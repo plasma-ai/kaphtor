@@ -8,7 +8,7 @@ form: "NU-WI"
 reading: "nōwē"
 attestations: ["HT115a", "HT115b"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # NU-WI
@@ -36,7 +36,7 @@ updated: 2026-11-11T23:39:03Z
 
 ## Note
 
-HT 115b TI-NU-JA · NU-WI · GRA ½; HT 115a RI-TA-MA / NU-WI 2, under a GRA+BOSm heading, one scribe (Scribe 8). Two men carry it, so it names a class, as LÚ na-mu-ú 'steppe-dweller' at Ugarit (GlOS 2, 116). On HT 115a the copie tabulaire joins RỊ-TẠ-MẠ-NU-WI, and GORILA's note on .2 allows the divider (GORILA I 189). NU-WI writes the G participle nōwē 'migrant', Safaitic nwy 'migrating' (KRS 1949; Al-Jallad 2026, 107), with the ō of the Canaanite shift, as su₂-ki-na sōkinu 'prefect' (EA 362). Weak point: only Safaitic attests the participle. Rivals: a patronymic '(son of) Nuwī', Arabian PN nwy (Harding 1971, 604), which needs the two men to be brothers; Egyptian nw 'hunter; scout' (Wb 2, 218.19–21), as nw n tꜣ ḫꜣs.t 'hunter of the desert' (pKoller, pAnastasi; ORAEC 313, 360). See \*301 and I-NA-WA.
+HT 115b TI-NU-JA · NU-WI · GRA ½; HT 115a RI-TA-MA / NU-WI 2, under a GRA+BOSm heading, one scribe (Scribe 8). Two men carry it, so it designates a class, as LÚ na-mu-ú 'steppe-dweller' at Ugarit (GlOS 2, 116). On HT 115a the copie tabulaire prints RỊ-TẠ-MẠ-NU-WI together, and GORILA's note on .2 allows the divider (GORILA I 189). NU-WI writes the G participle nōwē 'migrant', Safaitic nwy 'migrating' (KRS 1949; Al-Jallad 2026, 107), with the ō of the Canaanite shift, as su₂-ki-na sōkinu 'prefect' (EA 362). Weak point: only Safaitic attests the participle. Rivals: a patronymic '(son of) Nuwī', Arabian PN nwy (Harding 1971, 604), which needs the two men to be brothers; Egyptian nw 'hunter; scout' (Wb 2, 218.19–21), as nw n tꜣ ḫꜣs.t 'hunter of the desert' (pKoller, pAnastasi; ORAEC 313, 360). See \*301 and I-NA-WA.
 
 ## As a name
 
@@ -68,7 +68,7 @@ Read words on the same documents.
 
 | Word | Reading | Meaning |
 |---|---|---|
-| [[wiki/names/semitic/names/RI_TA_MA\|RI-TA-MA]] | Ritmā | personal name, 'broom (bush)' |
+| [[wiki/names/semitic/names/RI_TA_MA\|RI-TA-MA]] | Ritma | personal name, 'broom (bush)' |
 | [[wiki/names/semitic/names/TI_NU_JA\|TI-NU-JA]] | Ṯinuya | personal name, 'Second(-born)' |
 | GRA+BOSm |  |  |
 | GRA |  | dagān 'grain, cereal' |

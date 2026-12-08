@@ -3,7 +3,7 @@ name: wiki/names/hurrian
 title: "Hurrian"
 desc: "Names read through a Hurrian name or name element."
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-03T19:34:22Z
+updated: 2026-12-08T14:23:58Z
 ---
 
 # Hurrian
@@ -19,9 +19,9 @@ updated: 2026-12-03T19:34:22Z
 <!-- BEGIN kaphtor:summary -->
 | Field | Value |
 |---|---|
-| Names | 37 |
-| Kinds | personal names 36, title 1 |
+| Names | 38 |
+| Kinds | personal names 36, divine name 1, title 1 |
 | Roots | 1 |
-| Sites | Haghia Triada 22, Khania 5, Palaikastro 4, Crete 2, Phaistos 2, Zakros 1, Kardamoutsa 1 |
-| Standing | SPECULATIVE 30, CANDIDATE 5, PROBABLE 2 |
+| Sites | Haghia Triada 22, Khania 5, Palaikastro 4, Crete 2, Phaistos 2, Iouktas 1, Zakros 1, Kardamoutsa 1 |
+| Standing | SPECULATIVE 31, CANDIDATE 5, PROBABLE 2 |
 <!-- END kaphtor:summary -->

@@ -10,7 +10,7 @@ sign_number: "AB28b"
 status: "proposed"
 value: "yi"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *28B
@@ -40,8 +40,8 @@ Evidence: one word, \*28B-NU-MA-RE, on three Zakros lists
 | Value | Confidence | Evidence |
 |---|---|---|
 | /we/ | 0.30 | \*28B-NU-MA-RE (ZA4a, ZA5b, ZA15a) = wēnu-mārē "wine stewards", wēnu &lt; \*wayn with ay &gt; ē: as good a fit as yīnu-mārē, and the w- onset agrees with VIN+WA on HT27b (the house reading of wine as \*wayn); AB75 WE is not a Linear A sign, so the value /we/ is unclaimed; Against: \*28B-TI (HT62+73) gives no Semitic form as WE-TI, and the sign is a graphic variant of I (AB28) |
-| /ʾu/ | 0.20 | A second aleph sign on the Ugaritic three-aleph model, with U also writing /w/: \*28B-TI = Ugaritic ud 'payment' (DULAT 16); Against: \*28B-NU-MA-RE unread; ZA6b writes the initial /ʾu/ of ʾukulti with I |
-| /ē/ | 0.20 | Soldani 2013 (125, 162) reads A28b as aj, the value of Linear B \*43 (a₃), a non-CV sign absent from Cypro-Minoan; ē &lt; \*ay, as Ugaritic {ỉ} writes /ʾê/ (Huehnergard 2012 §II.F, 21): (y)ēnu 'wine' (Amarna ye-nu); Against: overlaps E, which ZA4a also uses |
+| /ʾu/ | 0.20 | A second aleph sign on the Ugaritic three-aleph model, with U also writing /w/: \*28B-TI = Ugaritic ud 'payment' (DULAT 16); Against: \*28B-NU-MA-RE unread; ZA6b has I for the initial /ʾu/ of ʾukulti |
+| /ē/ | 0.20 | Soldani 2013 (125, 162) reads A28b as aj, the value of Linear B \*43 (a₃), a non-CV sign absent from Cypro-Minoan; ē &lt; \*ay, as Ugaritic {ỉ} writes /ʾê/ (Huehnergard 2012 §II.F, 21): (y)ēnu 'wine' (Amarna ye-nu); Against: overlaps E, which also appears on ZA4a |
 | /no/ | 0.20 | A 28b, 'drawn with a marked thumb placed on the right-hand side', as the graphic source of Linear B \*52 no (Salgarella 2020, 294–295 fig. 36, 337), followed by Montecchi 2024 (173, fig. 9.1) and Coleman & Owens 2017; Against: no \*28B word reads with /no/, Salgarella notes the change of vocalic series, and Soldani 2013 (162) rejects the link because Cypro-Minoan CM017 no is an innovation |
 
 ### Forms cited for the value

@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "3499"
 created: 2026-10-25T06:28:07Z
-updated: 2026-10-25T06:28:07Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *šwḳ: 'to long for, desire'
@@ -37,6 +37,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-HALOT 1448 posits II \*šwq, a by-form of II šqq, for tǝšūqā. Arb. šāqa 'to fill with longing' (HALOT 1448; LGz. 510; Lane 1620) has š, which answers \*ŝ, against Heb., Aram. š and Geʿez s. HALOT 1647 sets Geʿez tasaqʷaqʷa beside Heb. II šqq 'pulsate, desire'. LGz. 551 calls the link of Geʿez ṣəḥqa 'desire eagerly' with šwq unlikely. Not 449 \*šVwVḳ- 'run over'.
+HALOT 1448 posits II \*šwq, a by-form of II šqq, for tǝšūqā. Arb. šāqa 'to fill with longing' (HALOT 1448; LGz. 510; Lane 1620) has š, which corresponds to \*ŝ, against Heb., Aram. š and Geʿez s. HALOT 1647 sets Geʿez tasaqʷaqʷa beside Heb. II šqq 'pulsate, desire'. Leslau (LGz. 551) calls the link of Geʿez ṣəḥqa 'desire eagerly' with šwq unlikely. Not 449 \*šVwVḳ- 'run over'.
 
 <!-- END kaphtor:record -->

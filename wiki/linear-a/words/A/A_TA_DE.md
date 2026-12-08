@@ -12,7 +12,7 @@ confidence_score: 0.25
 reading: "ʾaʿattid"
 attestations: ["CRZf1"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-02T13:37:57Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # A-TA-DE
@@ -41,7 +41,7 @@ updated: 2026-12-02T13:37:57Z
 
 ### Note
 
-CR Zf 1, the gold pin, divider-bounded, the last group after QA-KI-SE-NU-TI. ʾaʿattid 'I make ready', 1cs D-stem prefix form of √ʿ-t-d 'make ready' (HALOT 901), the ʿ dropped and the doubled t unwritten. Rival: the G stem ʾaʿtid(u), spelled the same. A suffix-form 1cs needs -t- (Heb. ʿātadtî). Aramaic sets the verb on statues a man prepared (DNWSI 897). GORILA V's AB45 variant table gives the final DE. Cf. AU-TA-DE (KO(?) Zf 2), inside an undivided sequence. Rival: \*watid- 'peg, pin' (Heb. yātēd, the loom's pin, Judg 16:14; Ar. watid), which needs the initial w written A, where A-MA-WA-SI writes WA. One attestation.
+CR Zf 1, the gold pin, divider-bounded, the last group after QA-KI-SE-NU-TI. ʾaʿattid 'I make ready', 1cs D-stem prefix form of √ʿ-t-d 'make ready' (HALOT 901), the ʿ dropped and the doubled t unwritten. Rival: the G stem ʾaʿtid(u), spelled the same. A suffix-form 1cs needs -t- (Heb. ʿātadtî). In Aramaic the verb is used of statues a man prepared (DNWSI 897). GORILA V's AB45 variant table gives the final DE. Cf. AU-TA-DE (KO(?) Zf 2), inside an undivided sequence. Rival: \*watid- 'peg, pin' (Heb. yātēd, the loom's pin, Judg 16:14; Ar. watid), which needs the initial w written A, where A-MA-WA-SI has WA. One attestation.
 
 ### Cognates
 

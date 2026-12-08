@@ -8,7 +8,7 @@ form: "KA-QA"
 reading: "Kakka"
 attestations: ["PK1"]
 created: 2026-11-16T19:24:13Z
-updated: 2026-11-16T19:24:13Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # KA-QA
@@ -38,7 +38,7 @@ PK 1 .1 KA-QA 2, after SI-\[·\]-NE-TI 1, the only entry with 2 in a roster of n
 
 ## As a name
 
-PK 1 .1 KA-QA 2, after SI-\[·\]-NE-TI 1 (GORILA I 281). Kakka, the Hurrian woman's name ka-ak-ka at Mari and Alalaḫ VII (Monti 2017, 252, 475), the base of KA-KI Kakki. Younger marks QA as doubtful. See the lexicon entry.
+PK 1 .1 KA-QA 2, after SI-\[·\]-NE-TI 1 (GORILA I 281). Kakka, the Hurrian woman's name ka-ak-ka at Mari and Alalaḫ VII (Monti 2017, 252, 475), the base of KA-KI Kakki. Younger marks QA as doubtful.
 
 ## Cognates
 

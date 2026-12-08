@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "3881"
 created: 2026-11-02T13:43:34Z
-updated: 2026-11-02T13:43:34Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *ḳ(ʷ)Vyṣ-, *ḳ(ʷ)Vṣṣ- {} *ḳ(ʷ)Vyc̣-, *ḳ(ʷ)Vc̣c̣-: 'joint, point of connection between bones'
@@ -37,6 +37,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-Attested in South Semitic only; the meanings in Arabic, Geez and Soqotri diverge (SED I 156). Soqotri míḳṣeh is a derived pattern, from ḳṣy 'to cut' according to Leslau (SED I 155). Akkadian kiṣṣu 'knee, shin' answers Geez ḳʷəyṣ, ḳʷəṣ but stays with kimṣu, kinṣu (SED I 156). Arabic ḳays- 'penis' and Tigrinya ḳʷəč̣ bälä 'to sit down, settle comfortably' are compared (SED I 155, 156). Leslau derives Amharic ḳəṭay and Gyeto ḳəṭəyä 'joint of foot' from ḳäṭälä 'to attach' (SED I 155).
+Attested in South Semitic only; the meanings in Arabic, Geez and Soqotri diverge (SED I 156). Soqotri míḳṣeh is a derived pattern, from ḳṣy 'to cut' according to Leslau (SED I 155). Akkadian kiṣṣu 'knee, shin' corresponds to Geez ḳʷəyṣ, ḳʷəṣ but stays with kimṣu, kinṣu (SED I 156). Arabic ḳays- 'penis' and Tigrinya ḳʷəč̣ bälä 'to sit down, settle comfortably' are compared (SED I 155, 156). Leslau derives Amharic ḳəṭay and Gyeto ḳəṭəyä 'joint of foot' from ḳäṭälä 'to attach' (SED I 155).
 
 <!-- END kaphtor:record -->

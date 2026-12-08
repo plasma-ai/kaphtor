@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "3543"
 created: 2026-10-25T06:28:07Z
-updated: 2026-10-25T06:28:07Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *šḳm: 'to be ill'
@@ -37,6 +37,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-Syriac š answers Arabic and Safaitic s as the regular reflex of \*š.
+Syriac š corresponds to Arabic and Safaitic s as the regular reflex of \*š.
 
 <!-- END kaphtor:record -->

@@ -9,7 +9,7 @@ site: "Malia (Palace)"
 period: "MM III"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-11T18:21:04Z
 ---
 
 # CHIC_115—Four-sided bar #115
@@ -49,7 +49,7 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_035|CH_035]] (open rectilinear spiral / square meander), [[wiki/aegean/cretan-hieroglyphic/signs/CH_053|CH_053]] (two-handled jug / amphora), [[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]] (twin peaks / mountain), [[wiki/aegean/cretan-hieroglyphic/signs/CH_013|CH_013]] (bull/calf head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_060|CH_060]] (right-angle crook / carpenter's square).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_035|CH_035]] (open rectilinear spiral / square meander), [[wiki/aegean/cretan-hieroglyphic/signs/CH_053|CH_053]] (one-handled spouted jug), [[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]] (twin peaks / mountain), [[wiki/aegean/cretan-hieroglyphic/signs/CH_013|CH_013]] (bull/calf head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_060|CH_060]] (right-angle crook / carpenter's square).
 
 ## Apparatus
 

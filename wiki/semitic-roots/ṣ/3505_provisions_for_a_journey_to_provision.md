@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "3505"
 created: 2026-11-03T12:43:04Z
-updated: 2026-11-03T12:43:04Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *ṣyd ~ *zwd: 'provisions for a journey; to provision'
@@ -39,6 +39,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-HALOT 1020–1021 sets Aram., Mnd. and Arb. zwd, zād beside Hbr. ṣyd (hitp.) and ṣêdâ, Akk. ṣuddû and ṣidītu, Ug. mṣd 'food', with z for ṣ: Hebrew, Akkadian and Ugaritic keep ṣ, Aramaic and Arabic write z. Cf. 847 \*ṣVwad- 'hunt'. Arabic mizwad 'a bag … for travelling-provisions' (Lane 1268) and Syriac mzīdā 'traveller's provision-bag' (Payne Smith 262) are two formations; Geez mazwad 'bag' is from the Arabic (LGz. 379).
+HALOT 1020–1021 sets Aram., Mnd. and Arb. zwd, zād beside Hbr. ṣyd (hitp.) and ṣêdâ, Akk. ṣuddû and ṣidītu, Ug. mṣd 'food', with z for ṣ: Hebrew, Akkadian and Ugaritic preserve ṣ, while Aramaic and Arabic have z. Cf. 847 \*ṣVwad- 'hunt'. Arabic mizwad 'a bag … for travelling-provisions' (Lane 1268) and Syriac mzīdā 'traveller's provision-bag' (Payne Smith 262) are two formations; Geez mazwad 'bag' is from the Arabic (LGz. 379).
 
 <!-- END kaphtor:record -->

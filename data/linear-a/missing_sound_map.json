@@ -275,7 +275,7 @@
         "ḤU"
       ],
       "additional_evidence": {
-        "logogram_317": "*317 = LIQḤU 'receipt(s), offering(s)' (√l-q-ḥ). The phonetic complements JU+*317+QE spell lu-…-qe and leave /ḥ/ unwritten."
+        "logogram_317": "*317 = LIQḤU 'receipt(s), offering(s)' (√l-q-ḥ). The phonetic complements JU+*317+QE write lu-…-qe, with /ḥ/ unwritten."
       },
       "lipinski_guttural_system": {
         "source": "OLA80 §§19.2, 19.5-6, 19.9, 19.12, 19.22",
@@ -627,7 +627,7 @@
           "positional_behavior": "3 initial, 1 medial, 10 final, 3 standalone",
           "assigned_value": "/ta/, resolved (Linear B *66)",
           "confidence": 0.65,
-          "rationale": "PK1 writes TA and TA₂ both. KI-RE-TA₂ = krt 'Kret' (distance 0.000).",
+          "rationale": "PK1 has TA and TA₂ both. KI-RE-TA₂ = krt 'Kret' (distance 0.000).",
           "alternate_value": "/ṯa/ (voiceless interdental)",
           "alternate_confidence": 0.32,
           "alternate_rationale": "Would complete ZU=/ṯu/ pair and explain PK1 contrast, but √k-r-ṯ is not a real PS root—no anchor word."
@@ -754,7 +754,7 @@
         "iš"
       ],
       "ipa": "various",
-      "description": "With AU = /aw/ (resolved) and *310 = /in/ (proposed) as VC signs, the script may contain additional VC signs for other common syllable-closing patterns. Semitic morphology requires coda consonants in most words. Some unknown signs with medial distribution may be VC rather than CV.",
+      "description": "With AU = /aw/ (resolved) and *310 = /in/ (proposed) as VC signs, the script may contain additional VC signs for other common syllable-closing patterns. In Semitic morphology, most words contain coda consonants. Some unknown signs with medial distribution may be VC rather than CV.",
       "priority": "LOW",
       "status": "SPECULATIVE",
       "languages_requiring": {

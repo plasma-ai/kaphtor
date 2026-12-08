@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "2877"
 created: 2026-11-04T14:00:32Z
-updated: 2026-11-04T14:00:32Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *gVbay-: 'collect' 1, 'recruit' 2
@@ -40,6 +40,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-Sabaic writes the root with ʾ, as Aramaic gbʾ. SA021 is the homonym GBʾ I 'return; submit' (SD 48).
+In Sabaic the root is written with ʾ, as in Aramaic gbʾ. SA021 is the homonym GBʾ I 'return; submit' (SD 48).
 
 <!-- END kaphtor:record -->

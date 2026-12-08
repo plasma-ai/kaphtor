@@ -9,7 +9,7 @@ site: "Crete (provenance uncertain)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-12T16:14:37Z
 ---
 
 # CHIC_304—Four-sided prism #304
@@ -42,7 +42,7 @@ updated: 2026-12-07T22:45:49Z
 
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
-| alpha | `039-013 &gt;&lt;` | boustrophedon_or_rtl | signs |  |
+| alpha | `039-013 {!} &gt;&lt;` | boustrophedon_or_rtl | signs |  |
 | beta | `036-013 &gt;&lt;` | boustrophedon_or_rtl | signs |  |
 | gamma | `011-010 &gt;&lt;` | boustrophedon_or_rtl | signs |  |
 | delta | `076-013-031 &gt;&lt;` | boustrophedon_or_rtl | signs |  |
@@ -56,16 +56,17 @@ updated: 2026-12-07T22:45:49Z
 | Field | Value |
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
-| Focus sequence | alpha: 039-013 &gt;&lt; \| beta: 036-013 &gt;&lt; \| gamma: 011-010 &gt;&lt; \| delta: 076-013-031 &gt;&lt; |
-| Words | DI-RA, \[036\]-RA, I\*-\[010\], \[076\]-RA-RE |
-| Gloss | di-ra + frontal cat mask SM 74 ('circle, assembly' dr, cf. Linear A PH 1a \]DI-RA-DI-NA, left-broken/unread) \| \[036\]-ra \| i\*-\[010\] \| \[076\]-ra-re (suffixed counterpart of CHIC_312 delta X 076-013) |
-| Notes | Keystone green jasper prism uniting newly promoted 039=di and 013=ra on face alpha (with SM 74) and demonstrating the -031 (-re) back/low-vowel suffixing law on face delta (\[076\]-ra-re vs. Xida prism #312 \[076\]-ra). |
+| Focus sequence | alpha: 039-013 {!} &gt;&lt; \| beta: 036-013 &gt;&lt; \| gamma: 011-010 &gt;&lt; \| delta: 076-013-031 &gt;&lt; |
+| Words | DI-RA, \[036\]-RA, SI\*-RO\*, \[076\]-RA-RE |
+| Gloss | di-ra ('circle, association', dr) \| \[036\]-ra \| singer (si\*-ro\*, šīr) \| \[076\]-ra-re |
+| Notes | Green jasper prism (CHIC 1996, 283), every face read leftward; a non-script motif follows di-ra. The prism CHIC_312 δ has X \[076\]-ra without -re. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/DI_RA\|DI-RA]] | `039-013` | Tier 1 (SPECULATIVE) | circle, assembly, household, or short seal title |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/DI_RA\|DI-RA]] | `039-013` | Tier 1 (SPECULATIVE) | circle, association |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/SI_RO\|SI\*-RO\*]] | `011-010` | Tier 1 (SPECULATIVE) | singer |
 
 ## Source
 

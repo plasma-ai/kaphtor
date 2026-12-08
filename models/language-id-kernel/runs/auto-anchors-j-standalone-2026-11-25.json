@@ -5,27 +5,27 @@
   "seed": 20261125,
   "synset_raw_counts": {
     "TOTAL": {
-      "semitic": 19,
+      "semitic": 21,
       "greek": 1047,
       "sumerian": 9
     },
     "DEFICIT": {
-      "semitic": 12,
+      "semitic": 27,
       "greek": 366,
       "sumerian": 1
     },
     "BOWL": {
-      "semitic": 19,
+      "semitic": 30,
       "greek": 193,
       "sumerian": 12
     },
     "JAR": {
-      "semitic": 25,
+      "semitic": 35,
       "greek": 248,
       "sumerian": 33
     },
     "WHEAT": {
-      "semitic": 33,
+      "semitic": 46,
       "greek": 601,
       "sumerian": 13
     },
@@ -35,22 +35,22 @@
       "sumerian": 1
     },
     "SWORD": {
-      "semitic": 6,
+      "semitic": 7,
       "greek": 80,
       "sumerian": 4
     },
     "WOOL": {
-      "semitic": 46,
+      "semitic": 62,
       "greek": 350,
       "sumerian": 40
     },
     "OIL": {
-      "semitic": 16,
+      "semitic": 26,
       "greek": 393,
       "sumerian": 9
     },
     "WINE": {
-      "semitic": 3,
+      "semitic": 17,
       "greek": 1776,
       "sumerian": 2
     }
@@ -62,16 +62,16 @@
     "delta_ll": 3.876,
     "languages": {
       "semitic": {
-        "ll": -28.2597,
-        "null_mean": -29.2753,
-        "null_sd": 1.1007,
-        "z_perm": 0.923,
-        "p_perm": 0.18378,
+        "ll": -27.7476,
+        "null_mean": -28.785,
+        "null_sd": 1.1219,
+        "z_perm": 0.925,
+        "p_perm": 0.18058,
         "n_concept_perms": 720,
-        "concept_null_mean": -27.7184,
-        "concept_null_sd": 0.7091,
-        "z_concept": -0.763,
-        "p_concept": 0.775
+        "concept_null_mean": -27.4252,
+        "concept_null_sd": 0.7131,
+        "z_concept": -0.452,
+        "p_concept": 0.66667
       },
       "greek": {
         "ll": -21.9881,
@@ -106,16 +106,16 @@
     "delta_ll": 6.1768,
     "languages": {
       "semitic": {
-        "ll": -41.7029,
-        "null_mean": -43.4774,
-        "null_sd": 1.4304,
-        "z_perm": 1.241,
-        "p_perm": 0.11459,
+        "ll": -41.8046,
+        "null_mean": -42.8071,
+        "null_sd": 1.3232,
+        "z_perm": 0.758,
+        "p_perm": 0.22208,
         "n_concept_perms": 10000,
-        "concept_null_mean": -42.2831,
-        "concept_null_sd": 1.1226,
-        "z_concept": 0.517,
-        "p_concept": 0.29317
+        "concept_null_mean": -42.0403,
+        "concept_null_sd": 1.0718,
+        "z_concept": 0.22,
+        "p_concept": 0.39156
       },
       "greek": {
         "ll": -34.1821,
@@ -147,19 +147,19 @@
     "n_anchors": 8,
     "winner": "semitic",
     "runner_up": "sumerian",
-    "delta_ll": 4.054,
+    "delta_ll": 4.1325,
     "languages": {
       "semitic": {
-        "ll": -29.1866,
-        "null_mean": -36.8623,
-        "null_sd": 2.0451,
-        "z_perm": 3.753,
-        "p_perm": 0.0001,
+        "ll": -29.1081,
+        "null_mean": -37.1015,
+        "null_sd": 2.0229,
+        "z_perm": 3.951,
+        "p_perm": 0.0002,
         "n_concept_perms": 5040,
-        "concept_null_mean": -30.9851,
-        "concept_null_sd": 0.934,
-        "z_concept": 1.926,
-        "p_concept": 0.0252
+        "concept_null_mean": -30.8478,
+        "concept_null_sd": 0.8384,
+        "z_concept": 2.075,
+        "p_concept": 0.01409
       },
       "greek": {
         "ll": -33.2868,
@@ -191,19 +191,19 @@
     "n_anchors": 7,
     "winner": "semitic",
     "runner_up": "sumerian",
-    "delta_ll": 4.3424,
+    "delta_ll": 4.3054,
     "languages": {
       "semitic": {
-        "ll": -24.754,
-        "null_mean": -32.1258,
-        "null_sd": 1.8915,
-        "z_perm": 3.897,
-        "p_perm": 0.0001,
+        "ll": -24.791,
+        "null_mean": -32.3708,
+        "null_sd": 1.882,
+        "z_perm": 4.028,
+        "p_perm": 0.0002,
         "n_concept_perms": 1260,
-        "concept_null_mean": -26.6325,
-        "concept_null_sd": 0.9123,
-        "z_concept": 2.059,
-        "p_concept": 0.01111
+        "concept_null_mean": -26.6041,
+        "concept_null_sd": 0.8082,
+        "z_concept": 2.243,
+        "p_concept": 0.00556
       },
       "greek": {
         "ll": -29.4932,
@@ -235,19 +235,19 @@
     "n_anchors": 9,
     "winner": "semitic",
     "runner_up": "greek",
-    "delta_ll": 3.8626,
+    "delta_ll": 3.5836,
     "languages": {
       "semitic": {
-        "ll": -33.8825,
-        "null_mean": -41.5624,
-        "null_sd": 1.9723,
-        "z_perm": 3.894,
-        "p_perm": 0.0001,
+        "ll": -34.1615,
+        "null_mean": -41.7707,
+        "null_sd": 1.9258,
+        "z_perm": 3.951,
+        "p_perm": 0.0003,
         "n_concept_perms": 10000,
-        "concept_null_mean": -35.9821,
-        "concept_null_sd": 0.8684,
-        "z_concept": 2.418,
-        "p_concept": 0.0039
+        "concept_null_mean": -35.84,
+        "concept_null_sd": 0.8209,
+        "z_concept": 2.045,
+        "p_concept": 0.0131
       },
       "greek": {
         "ll": -37.7451,
@@ -279,19 +279,19 @@
     "n_anchors": 12,
     "winner": "semitic",
     "runner_up": "greek",
-    "delta_ll": 4.2003,
+    "delta_ll": 3.845,
     "languages": {
       "semitic": {
-        "ll": -46.1054,
-        "null_mean": -55.4712,
-        "null_sd": 2.5108,
-        "z_perm": 3.73,
-        "p_perm": 0.0001,
+        "ll": -46.4607,
+        "null_mean": -55.6162,
+        "null_sd": 2.4076,
+        "z_perm": 3.803,
+        "p_perm": 0.0003,
         "n_concept_perms": 10000,
-        "concept_null_mean": -48.3957,
-        "concept_null_sd": 0.8403,
-        "z_concept": 2.725,
-        "p_concept": 0.0018
+        "concept_null_mean": -48.2095,
+        "concept_null_sd": 0.7578,
+        "z_concept": 2.308,
+        "p_concept": 0.0069
       },
       "greek": {
         "ll": -50.3057,
@@ -323,19 +323,19 @@
     "n_anchors": 11,
     "winner": "semitic",
     "runner_up": "greek",
-    "delta_ll": 4.2854,
+    "delta_ll": 3.7072,
     "languages": {
       "semitic": {
-        "ll": -41.9206,
-        "null_mean": -50.4261,
-        "null_sd": 2.1841,
-        "z_perm": 3.894,
+        "ll": -42.4988,
+        "null_mean": -50.7873,
+        "null_sd": 2.1319,
+        "z_perm": 3.888,
         "p_perm": 0.0001,
         "n_concept_perms": 10000,
-        "concept_null_mean": -43.7793,
-        "concept_null_sd": 0.9079,
-        "z_concept": 2.047,
-        "p_concept": 0.0156
+        "concept_null_mean": -43.5665,
+        "concept_null_sd": 0.9114,
+        "z_concept": 1.172,
+        "p_concept": 0.11719
       },
       "greek": {
         "ll": -46.206,
@@ -367,19 +367,19 @@
     "n_anchors": 14,
     "winner": "semitic",
     "runner_up": "greek",
-    "delta_ll": 4.623,
+    "delta_ll": 3.9686,
     "languages": {
       "semitic": {
-        "ll": -54.1436,
-        "null_mean": -64.3349,
-        "null_sd": 2.7875,
-        "z_perm": 3.656,
-        "p_perm": 0.0002,
+        "ll": -54.798,
+        "null_mean": -64.6328,
+        "null_sd": 2.6804,
+        "z_perm": 3.669,
+        "p_perm": 0.0003,
         "n_concept_perms": 10000,
-        "concept_null_mean": -56.1339,
-        "concept_null_sd": 0.8813,
-        "z_concept": 2.258,
-        "p_concept": 0.0092
+        "concept_null_mean": -55.8292,
+        "concept_null_sd": 0.8714,
+        "z_concept": 1.183,
+        "p_concept": 0.11569
       },
       "greek": {
         "ll": -58.7666,
@@ -411,19 +411,19 @@
     "n_anchors": 5,
     "winner": "semitic",
     "runner_up": "greek",
-    "delta_ll": 1.2326,
+    "delta_ll": 0.4561,
     "languages": {
       "semitic": {
-        "ll": -20.1034,
-        "null_mean": -22.6894,
-        "null_sd": 1.1809,
-        "z_perm": 2.19,
-        "p_perm": 0.0164,
+        "ll": -20.8799,
+        "null_mean": -22.8912,
+        "null_sd": 1.1478,
+        "z_perm": 1.752,
+        "p_perm": 0.042,
         "n_concept_perms": 60,
-        "concept_null_mean": -20.4603,
-        "concept_null_sd": 0.3679,
-        "z_concept": 0.97,
-        "p_concept": 0.21667
+        "concept_null_mean": -20.21,
+        "concept_null_sd": 0.5243,
+        "z_concept": -1.278,
+        "p_concept": 0.9
       },
       "greek": {
         "ll": -21.336,
@@ -455,19 +455,19 @@
     "n_anchors": 5,
     "winner": "semitic",
     "runner_up": "greek",
-    "delta_ll": 2.5341,
+    "delta_ll": 2.4361,
     "languages": {
       "semitic": {
-        "ll": -17.4877,
-        "null_mean": -23.2902,
-        "null_sd": 1.4878,
-        "z_perm": 3.9,
-        "p_perm": 0.0003,
+        "ll": -17.5857,
+        "null_mean": -23.5383,
+        "null_sd": 1.4384,
+        "z_perm": 4.138,
+        "p_perm": 0.0002,
         "n_concept_perms": 60,
-        "concept_null_mean": -18.6302,
-        "concept_null_sd": 0.7992,
-        "z_concept": 1.43,
-        "p_concept": 0.1
+        "concept_null_mean": -18.5906,
+        "concept_null_sd": 0.7273,
+        "z_concept": 1.382,
+        "p_concept": 0.13333
       },
       "greek": {
         "ll": -20.0218,
@@ -499,14 +499,14 @@
     "n_anchors": 2,
     "winner": "semitic",
     "runner_up": "greek",
-    "delta_ll": 1.1897,
+    "delta_ll": 1.2145,
     "languages": {
       "semitic": {
-        "ll": -6.8066,
-        "null_mean": -9.726,
-        "null_sd": 0.9242,
-        "z_perm": 3.159,
-        "p_perm": 0.0135,
+        "ll": -6.7818,
+        "null_mean": -9.8775,
+        "null_sd": 0.8958,
+        "z_perm": 3.456,
+        "p_perm": 0.0068,
         "n_concept_perms": 2,
         "concept_null_mean": null,
         "concept_null_sd": null,

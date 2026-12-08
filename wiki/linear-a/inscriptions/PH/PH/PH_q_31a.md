@@ -11,7 +11,7 @@ period: ""
 translation: "incomplete"
 words: ["*21F", "*21M", "CAPm+KU", "KU-PA₃-NU", "KU-RO", "MA-DI", "PA-TA-DA", "SUS+SI+RE"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # PH(?)31a
@@ -102,6 +102,6 @@ The top and the left side are broken. GORILA prints PA-TA-DA\[ (I 319); the edge
 
 ## Corpus note
 
-GORILA I 319: .2 ends OVISf\[, dotted, the form of OVISf on .4 (SigLA AB21/OVISf); .3 \]NẸ 1, broken before and dotted, no divider; .3 ends PA-TA-DA\[ and .4 opens \]1. PH 31 may be a Haghia Triada tablet (Schoep 2002, 121 n. 114, apud Salgarella 2020, 165). GORILA I 319: .3 writes SUS+SI+RE 1 in the logogram column (SigLA A1000): the pig head with SI set above it and RE free to its right.
+GORILA I 319: .2 ends OVISf\[, dotted, the form of OVISf on .4 (SigLA AB21/OVISf); .3 \]NẸ 1, broken before and dotted, no divider; .3 ends PA-TA-DA\[ and .4 opens \]1. PH 31 may be a Haghia Triada tablet (Schoep 2002, 121 n. 114, apud Salgarella 2020, 165). GORILA I 319: .3 has SUS+SI+RE 1 in the logogram column (SigLA A1000): the pig head with SI set above it and RE free to its right.
 
 <!-- END kaphtor:record -->

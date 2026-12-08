@@ -11,7 +11,7 @@ period: "MMIIIB"
 translation: "complete"
 words: ["A-TA-I-*301-WA-JA", "I-DA-MI"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # SYZa1
@@ -63,7 +63,7 @@ Unicode (Linear A block):
 
 Context: Peak sanctuary libation formula—Syme variant
 
-MMIIIB date makes this among the earliest formula attestations. I-DA-MI in position 2 names Mount Ida, with the emphatic enclitic -mi, as JA-DI-KI-TU names Dikte at Iouktas and I-DA-A Ida at Kophinas. The trailing JA- at the break hints at a continuation into the standard formula sequence.
+MMIIIB date makes this among the earliest formula attestations. I-DA-MI in position 2 denotes Mount Ida, with the emphatic enclitic -mi, as JA-DI-KI-TU stands for Dikte at Iouktas and I-DA-A for Ida at Kophinas. The trailing JA- at the break hints at a continuation into the standard formula sequence.
 
 ### Source
 

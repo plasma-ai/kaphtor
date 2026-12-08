@@ -53,6 +53,7 @@ updated: 2026-12-07T22:45:49Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_RO\|JA-RO\*]] | `038-010` | Tier 0 (UNASSIGNED) | unassigned legend of fourteen seals |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/KA_NA\|KA-NA\*]] | `047-070` | Tier 1 (SPECULATIVE) | Qanay (personal name, the short form of Qanāʾil) |
 
 ## Apparatus

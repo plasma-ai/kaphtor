@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "2928"
 created: 2026-10-22T17:38:31Z
-updated: 2026-10-22T17:38:31Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *sVʕVp-: 'branch; lop off'
@@ -37,6 +37,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-Hbr. sarʿappâ 'branch' (Ezk 31:5) is an Aramaic loan from this root (HALOT 770). HALOT 770 also cites Mehri śarġaif, Jibbali ṣeġlif 'flowering shoot of the palm', whose ġ does not answer Ar. ʕ.
+Hbr. sarʿappâ 'branch' (Ezk 31:5) is an Aramaic loan from this root (HALOT 770). HALOT 770 also cites Mehri śarġaif, Jibbali ṣeġlif 'flowering shoot of the palm', whose ġ does not correspond to Ar. ʕ.
 
 <!-- END kaphtor:record -->

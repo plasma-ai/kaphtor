@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "rāšōt"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T05:48:37Z
 ---
 
 # RA-*164-TI
@@ -41,9 +41,9 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-Heads both wine tablets of HT Scribe 18, whole on each: HT 17 RA-\*164-TI · TE · VIN 38, then SA-RO 10 and SI-DA-RE 5 (GORILA I 35); HT 19 RA-\*164-TI · TE · VIN 30, then SA-RO 5½ and DU-ME-DI 43½ (GORILA I 37). With \*164 = SO, rāšōt, the plural of \*raʾš- 'head' with ā &gt; ō: 'the choicest, first-fruits', as Ug. rảšt and Akk. rēšātu, and the heading reads 'the choicest · contribution · wine'. SO is the one syllable of the S-series with no sign, and the scribe writes SA in SA-RO and SI in SI-DA-RE beside it. The root is spelled with the S-series elsewhere: RI-SU-MA rīšum, RI-SE rēšī. Weak point: one heading by one scribe carries the value, and the sign is like no Linear B syllable. The Wor(l)ds of Linear A sets out HT 19 as a transfer of wine between the administrative centre and three named entities, RA-\*164-TI, SA-RO and DU-ME-DI (2026, 82, Table 4.5).
+Heads two wine tablets, whole on each, which Militello gives to HT Scribe 18 and Montecchi to two hands (2010, 19 n. 26): HT 17 RA-\*164-TI · TE · VIN 38, then SA-RO 10 and SI-DA-RE 5 (GORILA I 35); HT 19 RA-\*164-TI · TE · VIN 30, then SA-RO 5½ and DU-ME-DI 43½ (GORILA I 37). With \*164 = SO, rāšōt, the plural of \*raʾš- 'head' with ā &gt; ō: 'the choicest, first-fruits', as Akk. rēšātu, used of wine and once as a heading (CAD R 273); Ugarit has the singular in yrḫ rỉš yn 'month of the first-fruits of the wine' (DULAT 714). The heading reads 'the choicest · contribution · wine'. SO is the one syllable of the S-series with no sign, and the scribe writes SA in SA-RO and SI in SI-DA-RE beside it. The root is spelled with the S-series elsewhere: RI-SU-MA rīšum, RI-SE rēšī. Weak point: one heading carries the value, the sign is like no Linear B syllable, and ā &gt; ō stands against the unshifted ā of Ya Diktu (p. 27). The number after VIN is the heading's own share: 38 against 10 and 5 below it, 30 against 5½ and 43½. Words in this place before TE are parties (SA-RO on HT 9a, PI-TA-KA-SE on HT 21) and accounts alike (A-DU on HT 133, U-TA-RO on HT 116a). Hogan sets out HT 19 as a transfer of wine between the administrative centre and three named entities, RA-\*164-TI, SA-RO and DU-ME-DI (2026, 82, Table 4.5).
 
-Rival: Rāmōt 'the Heights', a place (Heb. Rāʾmôt, HALOT 1164), with \*164 as mo. See TE, SA-RO.
+Rival: Rāmōt 'the Heights', a place (Heb. Rāʾmôt, HALOT 1164), with \*164 as mo. See \*164, TE, SA-RO.
 
 ### Cognates
 

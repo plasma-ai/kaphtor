@@ -8,7 +8,7 @@ form: "RU-RA₂"
 datasets: ["unread_words"]
 attestations: ["HT11b"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # RU-RA₂
@@ -37,6 +37,6 @@ updated: 2026-12-07T02:51:06Z
 
 Status **unread** (nothing known).
 
-HT 11b .1 RU-RA₂ after \]DE-NU, heading the KA list; GORILA reads RU (confirmed by the upright shaft on the facsimile) and calls SA-RA₂ practically impossible (I 23), against Younger (Linear A Texts) and Uchitel (2016b, 16). HT 11a .1 opens with A-RU-RA, but the same scribe writes RA there against RA₂ here, arguing against simple aphesis. No reading.
+HT 11b .1 RU-RA₂ after \]DE-NU, heading the KA list; the GORILA editors read RU (confirmed by the upright shaft on the facsimile) and call SA-RA₂ practically impossible (I 23), against Younger (Linear A Texts) and Uchitel (2016b, 16). HT 11a .1 opens with A-RU-RA, but the same scribe writes RA there against RA₂ here, which counts against simple aphesis. No reading.
 
 <!-- END kaphtor:record -->

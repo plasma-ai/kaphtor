@@ -8,7 +8,7 @@ form: "ZU-DI-RA"
 reading: "ṯudira"
 attestations: ["HTWc3011", "HTWc3012"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # ZU-DI-RA
@@ -40,7 +40,7 @@ HT Wc 3011 ZU-DI-RA and HT Wc 3012 ZU-DI-RA RE-RO, two roundels of the Haghia Tr
 
 ## As a name
 
-Roundels HTWc 3011 and 3012; a third reading \*79-DI-RA is HTWc 3012 again. ṯudira 'waitress, girl': Ugaritic ṯdr (DULAT 886), a Hurro-Hittite loan from šiduri 'young woman' (Laroche 1980, 229; CAD Š/2 408). Rival: the Hurrian woman's name Šituri 'Girl', ši-du-ri at Mari and ši-tu-ri at Ašnakkum (Monti 2017, 296, 373). See the lexicon entry.
+Roundels HTWc 3011 and 3012; a third reading \*79-DI-RA is HTWc 3012 again. ṯudira 'waitress, girl': Ugaritic ṯdr (DULAT 886), a Hurro-Hittite loan from šiduri 'young woman' (Laroche 1980, 229; CAD Š/2 408). Rival: the Hurrian woman's name Šituri 'Girl', ši-du-ri at Mari and ši-tu-ri at Ašnakkum (Monti 2017, 296, 373).
 
 ## Cognates
 

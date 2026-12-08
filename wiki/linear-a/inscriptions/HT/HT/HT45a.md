@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "complete"
 words: ["*86", "*305", "*318"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # HT45a
@@ -71,7 +71,7 @@ Unicode (Linear A block):
 
 ### Notes
 
-Recto of HT 45b (HT Scribe 14, Villa Magazine, LM IB). Broken at the top, where fraction sign L2 (¹⁄₂₀, A 709-2) survives at the fracture before PA (wheat, with no numeral preserved). The lower lines pair two institutional logograms—\*86 (ship) and \*318 (table, household board)—with the personnel logogram \*305, 2 each; the same \*318 · \*305 pairing recurs on the verso (HT 45b) with count 7.
+Recto of HT 45b (HT Scribe 14, Villa Magazine, LM IB). Broken at the top, where fraction sign L2 (¹⁄₂₀, A 709-2) survives at the fracture before PA (wheat, with no numeral preserved). The lower lines record two institutional logograms—\*86 (ship) and \*318 (table, household board)—beside the personnel logogram \*305, 2 each; the same \*318 · \*305 pairing recurs on the verso (HT 45b) with count 7.
 
 ### Source
 

@@ -12,7 +12,7 @@ confidence_score: 0.35
 reading: "(logogram)"
 attestations: ["HT115a"]
 created: 2026-12-06T22:48:34Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # GRA+CAPm
@@ -47,7 +47,7 @@ Salgarella identifies the animal as AB 22m, CAPm, the he-goat, and classes A 576
 
 Rival: BOSm, the ox, as in the transcription GRA+BOSm of HT 115a in the corpus.
 
-Weak point: GORILA's copy draws the animal as a small hooked stroke at the right of GRA, which does not decide goat against ox.
+Weak point: GORILA's copy shows the animal as a small hooked stroke at the right of GRA, so goat cannot be distinguished from ox.
 
 One tablet.
 

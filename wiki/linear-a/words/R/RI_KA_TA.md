@@ -12,7 +12,7 @@ confidence_score: 0.35
 reading: "Likata"
 attestations: ["HT146"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # RI-KA-TA
@@ -39,7 +39,7 @@ updated: 2026-12-07T02:51:06Z
 
 ### Note
 
-HT 146 .4 RI-KA-TA 30, the last of four entries of 30 (\]QE\[ 30, RI-\*305 30, MA 30); RI word-initial, TA dotted (GORILA I 241). The Kom el-Hetan list of Amenhotep III (statue base C, no. 9, as Astour numbers it; Base EN, no. 12, in Davis 2026b, 81) writes Ri-ka-ta beside the names read as Amnisos and Knossos; Astour takes it as 'most probably identical with the Cretan Lyktos' and explains Likata as a status absolutus beside LB ru-ki-to (Astour 1966, AJA 70, 317). r/l merger; the three vowels match the Egyptian form, not LB ru-ki-to. Lyktos lies far from Haghia Triada. Rests on the dotted TA. One attestation.
+HT 146 .4 RI-KA-TA 30, the last of four entries of 30 (\]QE\[ 30, RI-\*305 30, MA 30); RI word-initial, TA dotted (GORILA I 241). The Kom el-Hetan list of Amenhotep III (statue base C, no. 9, as Astour numbers it; Base EN, no. 12, in Davis 2026b, 81) has Ri-ka-ta beside the names read as Amnisos and Knossos; Astour takes it as 'most probably identical with the Cretan Lyktos' and explains Likata as a status absolutus beside LB ru-ki-to (Astour 1966, AJA 70, 317). r/l merger; the three vowels match the Egyptian form, not LB ru-ki-to. Lyktos lies far from Haghia Triada. Rests on the dotted TA. One attestation.
 
 ### Cognates
 
@@ -78,6 +78,6 @@ di Mino
 
 ### Note
 
-Egyptian Ri-ka-ta, Kom el-Hetan list of Amenhotep III, beside the names read as Amnisos and Knossos; Lyktos (Astour 1966, 317). The -ata ending matches the Egyptian form, a Semitic feminine in status absolutus, which Astour puts down to transmission through the Syrian coast; language unknown. See the lexicon entry.
+Egyptian Ri-ka-ta, Kom el-Hetan list of Amenhotep III, beside the names read as Amnisos and Knossos; Lyktos (Astour 1966, 317). The -ata ending matches the Egyptian form, a Semitic feminine in status absolutus, which Astour puts down to transmission through the Syrian coast; language unknown.
 
 <!-- END kaphtor:record -->

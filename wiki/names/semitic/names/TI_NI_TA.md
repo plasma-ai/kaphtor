@@ -8,7 +8,7 @@ form: "TI-NI-TA"
 reading: "Tinit"
 attestations: ["HT27a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # TI-NI-TA
@@ -38,7 +38,7 @@ updated: 2026-11-11T23:39:03Z
 
 HT 27a opens TI-NI-TA · \*307, the goddess with her sanctuary, over a roster of 335 men, Il-Mīšar heading 43 or more. The variant TA-NA-TI is commoner (HT 7a, 10b, 49a, 98a).
 
-Punic in Greek letters writes Θινιθ on El-Hofra EH 1 (Krahmalkov 2000, 126), beside Θεννειθ (ibid., 495), and Neo-Punic adds a vowel letter, so Tinnit, the vowels of TI-NI-TA (Hvidberg-Hansen 1979, I 47). Her home is the east. Megiddo yields her sign in the 11th century BCE, the earliest known (Arie 2017, 61–62), two of Tyre's funerary stelae carry names with tnt (ibid., 65), Carthage dedicates to 'Tinnit in Lebanon' (KAI 81.1), and ʿbdtnt 'servant of Tinnit' is a Phoenician name (Benz 1972, 164).
+Punic in Greek letters has Θινιθ on El-Hofra EH 1 (Krahmalkov 2000, 126), beside Θεννειθ (ibid., 495), and in Neo-Punic a vowel letter is written, so Tinnit, the vowels of TI-NI-TA (Hvidberg-Hansen 1979, I 47). Her home is the east. At Megiddo her sign appears in the 11th century BCE, the earliest known (Arie 2017, 61–62), two of Tyre's funerary stelae carry names with tnt (ibid., 65), a Carthaginian dedication is addressed to 'Tinnit in Lebanon' (KAI 81.1), and ʿbdtnt 'servant of Tinnit' is a Phoenician name (Benz 1972, 164).
 
 At Kommos, Phoenicians built a three-pillar shrine over the Minoan buildings (Shaw 1989, 180–181), and Shaw counts Tanit among the deities its pillars may stand for (Muñoz Sogas 2022, 26). One attestation. See TI-NI-TA \*307 and TA-NA-TI.
 

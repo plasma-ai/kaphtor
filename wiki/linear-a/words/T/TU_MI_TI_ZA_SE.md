@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "tumtiṣa-se"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # TU-MI-TI-ZA-SE
@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-ZA 14 .3–4 TU-MI-TI-ZA-SE 45\[ \], the largest share on a list of names, wheat and bread, a space lost after the numeral (GORILA III 181). Intact. tumtiṣ-, the t-noun of the Gt of m-ḫ-ṣ with ḫ unwritten and ZA for ṣ, as Ugaritic tmtḫṣ 'fight' (KTU 1.3 II 19; DULAT 859) and Akkadian mitḫuṣu 'fight, combat', in the prose of the Akkadian treaties of Ḫattuša (KBo 1 1:41, KBo 1 2:10) and the Assyrian annals (CAD M/2 138); TU's u is the tu- of the war noun tuqumtu 'battle, war, fight' (CAD T 481); -SE the Zakros terminative, as MI-ZA-SE: 'for the fighting (men)', a troop of 45 drawing provisions, as the chariot soldiers draw wheat on ARKH 2 and a -ZA-SE group takes wheat and wine on ZA 5a. ZA belongs to the stem in MI-ZA-SE and DU-RE-ZA-SE, so the -ZA-SE words take -SE alone. Rival: Ugaritic tmtt 'group of men, team, crew' (ảlpm tmtt 'bullocks (and) personnel', KTU 4.231:9; DULAT 859), which leaves ZA unread. One witness.
+ZA 14 .3–4 TU-MI-TI-ZA-SE 45\[ \], the largest share on a list of names, wheat and bread, a space lost after the numeral (GORILA III 181). Intact. tumtiṣ-, the t-noun of the Gt of m-ḫ-ṣ with ḫ unwritten and ZA for ṣ, as Ugaritic tmtḫṣ 'fight' (KTU 1.3 II 19; DULAT 859) and Akkadian mitḫuṣu 'fight, combat', in the prose of the Akkadian treaties of Ḫattuša (KBo 1 1:41, KBo 1 2:10) and the Assyrian annals (CAD M/2 138); TU's u is the tu- of the war noun tuqumtu 'battle, war, fight' (CAD T 481); -SE the Zakros terminative, as MI-ZA-SE: 'for the fighting (men)', a troop of 45 drawing provisions, as the chariot soldiers draw wheat on ARKH 2 and a -ZA-SE group takes wheat and wine on ZA 5a. ZA belongs to the stem in MI-ZA-SE and DU-RE-ZA-SE, so the -ZA-SE words take -SE alone. Rival: Ugaritic tmtt 'group of men, team, crew' (ảlpm tmtt 'bullocks (and) personnel', KTU 4.231:9; DULAT 859), under which ZA remains unread. One witness.
 
 ### Cognates
 

@@ -8,7 +8,7 @@ form: "KI-DA"
 datasets: ["unread_words"]
 attestations: ["HT27a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # KI-DA
@@ -37,6 +37,6 @@ updated: 2026-10-24T16:17:50Z
 
 Status **role only** (classed by role only (onomasticon type or translation label), no reading); role personal name.
 
-HT27a .4 KI-DA-\[, after QE 21, the word running into a break after DA. GORILA's note prefers KI-DA-TẸ\[ to KI-DA-RỌ\[ (GORILA I 49). KI-DA is the start of a longer word. Not readable.
+HT27a .4 KI-DA-\[, after QE 21, the word running into a break after DA. In their note, the editors prefer KI-DA-TẸ\[ to KI-DA-RỌ\[ (GORILA I 49). KI-DA is the start of a longer word. Not readable.
 
 <!-- END kaphtor:record -->

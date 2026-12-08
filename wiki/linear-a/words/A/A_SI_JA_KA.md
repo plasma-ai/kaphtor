@@ -12,7 +12,7 @@ confidence_score: 0.45
 reading: "šawīqu"
 attestations: ["HT28a", "HT28b"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # A-SI-JA-KA
@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-HT 28a: A-SI-JA-KA heads a list of grain and oil, GRA+QE 5, OLE+U 2, OLE+KI ½, OLE+MI 1, OLE+TU, VIN 3, where a flour category fits a commodity allocation; HT 28b writes it again. Skeleton syk against šwq: š is written s and ḳ is written k. Arabic sawīq 'parched barley meal' keeps the trade commodity.
+HT 28a: A-SI-JA-KA heads a list of grain and oil, GRA+QE 5, OLE+U 2, OLE+KI ½, OLE+MI 1, OLE+TU, VIN 3, where a flour category fits a commodity allocation; HT 28b has it again. Skeleton syk against šwq: š is written s and ḳ is written k. Arabic sawīq 'parched barley meal' keeps the trade commodity.
 
 ### Cognates
 

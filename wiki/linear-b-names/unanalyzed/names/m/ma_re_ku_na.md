@@ -1,0 +1,77 @@
+---
+name: wiki/linear-b-names/unanalyzed/names/m/ma_re_ku_na
+title: "ma-re-ku-na"
+desc: "Linear B personal name at Pylos. Unanalyzed; No Greek etymology."
+tags: ["linear-b-names", "unanalyzed", "personal-name"]
+kind: "lb_name"
+form: "ma-re-ku-na"
+language_affiliation: "unknown"
+confidence_tier: "UNANALYZED"
+greek_certainty: "none"
+substantive: true
+sites: ["PY"]
+created: 2026-12-13T14:02:17Z
+updated: 2026-12-13T14:34:21Z
+---
+
+# ma-re-ku-na
+
+[[wiki/linear-b-names/unanalyzed/names/m/_index|..]]
+
+***
+
+<!-- BEGIN kaphtor:record -->
+
+Personal name (No Greek etymology) · `𐀔𐀩𐀓𐀙`.
+
+| Field | Value |
+|---|---|
+| Kind | [[wiki/linear-b-names/guide/kinds/people\|Personal name]] |
+| Gender | Unspecified |
+| Linear B script | `𐀔𐀩𐀓𐀙` |
+| Language layer | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] |
+| Standing | Unanalyzed |
+| Greek certainty | No Greek etymology |
+| Consonantal skeleton | `m-r-k-n` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Middle Assyrian context | mil-ka-ni | weak | TR 3014 o 7, Qaṭṭara, ORACC P282846. PY En 74.6 and Eo 276.5, Nakassis 2013 no. 471 | Project comparison | ORACC Milkanu shares m-l-k-n if r writes l. The syllabic sequence fails to explain ma-re-ku-. The Pylos records concern one plot and disagree between do-e-ro and do-e-ra, so gender cannot secure the comparison. |
+| Hurrian or Amorite? | mu-lu-ga-an | control | Monti 2017 p. 270, Mari register, Mulukkan, VHN 198. Gelb AS 21 §6 no. 4743, MULUK-AN | Project comparison | The same spelling appears in rival name inventories. Its vowels differ from the Pylos form. Neither the consonant pattern nor overlapping catalogue labels establish descent. |
+
+## Pylos prosopography (Nakassis 2013)
+
+| Field | Value |
+|---|---|
+| Entry | #471 (p. 307) |
+| Greek rendering | Uncertain |
+| Certainty grade | certain |
+| Distinct individuals | min: 1, max: 1, probable: 1 |
+| Roles | landholder, priest religious |
+| Places | pa-ki-ja-ne (HP) |
+| Provinces | HP |
+
+## Attestations (DAMOS)
+
+| Field | Value |
+|---|---|
+| Occurrences | 2 (2 DAMOS/PTT3 verified) |
+| Sites | Pylos (2) |
+| Tablet series | En, Eo |
+| Administrative domains | landholding |
+| Scribal hands | H1, H41 |
+| Tablets | PY En 74+$frr..6, PY Eo 276.5 |
+
+The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
+
+## Authorities
+
+| Work | Citation |
+|---|---|
+| DMic I–II | s.v. ma-re-ku-na; Vol. I, p. 425 |
+| Killen 2024 | Glossary, p. 986 |
+| Nakassis 2013 | #471, p. 307, certain |
+
+<!-- END kaphtor:record -->

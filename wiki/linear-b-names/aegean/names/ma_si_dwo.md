@@ -1,0 +1,73 @@
+---
+name: wiki/linear-b-names/aegean/names/ma_si_dwo
+title: "ma-si-dwo"
+desc: "Linear B male personal name at Knossos: Thematized Minoan MN corresponding to Linear A MA-SI-DU. Aegean, Probable."
+tags: ["linear-b-names", "aegean", "personal-name"]
+kind: "lb_name"
+form: "ma-si-dwo"
+language_affiliation: "pre_greek_minoan"
+confidence_tier: "PROBABLE"
+greek_certainty: "footnote_only"
+substantive: true
+sites: ["KN"]
+created: 2026-12-13T14:02:17Z
+updated: 2026-12-13T14:34:21Z
+---
+
+# ma-si-dwo
+
+[[wiki/linear-b-names/aegean/names/_index|..]]
+
+***
+
+<!-- BEGIN kaphtor:record -->
+
+**Thematized Minoan MN corresponding to Linear A MA-SI-DU (HT 43.1-2)** · Knossos personal name (KN Fh 360.b) · `𐀔𐀯𐁄`
+
+| Field | Value |
+|---|---|
+| Kind | [[wiki/linear-b-names/guide/kinds/people\|Personal name]] |
+| Gender | Male |
+| Linear B script | `𐀔𐀯𐁄` |
+| Language layer | [[wiki/linear-b-names/aegean/_index\|Aegean]] |
+| Standing | Probable |
+| Greek certainty | Footnote only |
+| Greek candidates | Γορ, Μασι, χελιδόν |
+| Consonantal skeleton | `m-s-dw` |
+| Root or stratum | Minoan -u stem adapted to Mycenaean -wo |
+| Morphology | [[wiki/linear-b-names/guide/morphology/la_u_to_lb_o_thematization\|Linear A -u to Linear B -o thematization]] |
+
+## Note
+
+LA -U -&gt; LB -wo thematization pair (Jiménez Delgado 2024:443-444).
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Linear A | MA-SI-DU | candidate | HT 43.1, GORILA I 83. KN Fh 360.b, DAMOS 341. Davis 2026b p. 118 table 3.22 no. 3 and n. 449 | Davis; Woudhuizen | Heading on HT 43 before PA-\*342-I · I · GRA+PA 5, with all three signs intact. Final -DU to Linear B -dwo parallels Linear A -u to Linear B -o thematization, preserving the u-glide before thematic -o; Davis (2026b, 118) lists the pair as a potential male-name match. |
+| Mycenaean Greek | \]-si-du-wo | held | KN Np(2) 1000+5004, DAMOS 916, hand 134. DMic I 428 n. 1, citing Risch, Minos 5 (1957) p. 32 n. 4. Killen 2024 p. 986 | Risch via DMic; Killen | Formerly numbered KN X 1000 before the join with 5004, the saffron tablet preserves \]-si-du-wo CROC N\[. Killen (2024, 986) takes \[ma-\]si-du-wo, if rightly restored, as perhaps a variant spelling of ma-si-dwo; left-edge loss keeps the equation held. |
+| Ugaritic | mṣd | weak | Ugaritic mṣd (I) ‘(feast of) game’ (DULAT 578) and toponym mṣd ‘Fortress’ (Watson 2001 p. 118). Linear A lexicon s.v. MA-SI-DU | Project test of the Linear A lexicon’s √ṣ-w-d proposal | Rival: Semitic \*maṣīdu ‘provisions’ or toponym ‘Fortress’ proposed for Linear A MA-SI-DU. On KN Fh 360.b ma-si-dwo stands in a dative recipient slot on an oil tablet, and neither Ugaritic word is attested as a personal name. |
+
+## Attestations (DAMOS)
+
+| Field | Value |
+|---|---|
+| Occurrences | 1 (1 DAMOS/PTT3 verified) |
+| Sites | Knossos (1) |
+| Tablet series | Fh |
+| Administrative domains | oil food ritual |
+| Scribal hands | H141 |
+| Tablets | KN Fh 360.2 |
+
+The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
+
+## Authorities
+
+| Work | Citation |
+|---|---|
+| DMic I–II | s.v. ma-si-dwo; Vol. I, p. 428; apparatus: pre_greek_minoan |
+| Killen 2024 | Glossary, p. 986 |
+| Literature | Jiménez Delgado 2024:443-444 |
+
+<!-- END kaphtor:record -->

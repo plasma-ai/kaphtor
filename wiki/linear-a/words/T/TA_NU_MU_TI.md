@@ -12,7 +12,7 @@ confidence_score: 0.45
 reading: "ta-nʿum-u-tī"
 attestations: ["KNZa10"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # TA-NU-MU-TI
@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-KN Za 10: \]TA-NU-MU-TI · before JA-SA-SA-RA-MA-NA (GORILA IV 8–9). ta-nʿum-u-tī 'may you (f.) be gracious', a G u-class prefix form of √n-ʿ-m: Arabic naʿuma/yanʿumu has the u-vowel, Sabaic n²m 'be favourable, prosper' the closest sense (Beeston et al. 1982, 90), and Hebrew nāʿamt (Song 7:7) the 2fs in the same sense. The ʿ is unwritten. Byblos marks person twice in the same way, ta-šap-pár-ta (EA 102:10), and PS Za 2 writes TA-NA-I-\*301-TI (di Mino, Ya Diktu 14). Weak point: the break before TA is of indeterminate extent. Rival: Thomas's plural-agreement reading, with -ti a third-person plural subject marker (Thomas 2020, 12–14). One attestation. See TA-NA-MA-JE.
+KN Za 10: \]TA-NU-MU-TI · before JA-SA-SA-RA-MA-NA (GORILA IV 8–9). ta-nʿum-u-tī 'may you (f.) be gracious', a G u-class prefix form of √n-ʿ-m: Arabic naʿuma/yanʿumu has the u-vowel, Sabaic n²m 'be favourable, prosper' the closest sense (Beeston et al. 1982, 90), and Hebrew nāʿamt (Song 7:7) the 2fs in the same sense. The ʿ is unwritten. In the Byblos letters, person is marked twice in the same way, ta-šap-pár-ta (EA 102:10), and PS Za 2 has TA-NA-I-\*301-TI (di Mino, Ya Diktu 14). Weak point: the break before TA is of indeterminate extent. Rival: Thomas's plural-agreement reading, with -ti a third-person plural subject marker (Thomas 2020, 12–14). One attestation. See TA-NA-MA-JE.
 
 ### Cognates
 

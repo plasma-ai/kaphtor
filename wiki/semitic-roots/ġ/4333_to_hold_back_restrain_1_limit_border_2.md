@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "4333"
 created: 2026-11-04T02:29:02Z
-updated: 2026-11-04T02:29:02Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *ɣṣ̂r: 'to hold back, restrain' 1, 'limit, border' 2
@@ -38,6 +38,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-Ug. ġ, Arab. ġ and Heb. ʿ answer \*ɣ; Ug. ṣ and Arab. ḍ answer \*ṣ̂.
+Ug. ġ, Arab. ġ and Heb. ʿ correspond to \*ɣ; Ug. ṣ and Arab. ḍ correspond to \*ṣ̂.
 
 <!-- END kaphtor:record -->

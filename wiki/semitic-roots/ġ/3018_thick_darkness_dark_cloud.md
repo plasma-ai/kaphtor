@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "3018"
 created: 2026-10-22T17:38:31Z
-updated: 2026-10-22T17:38:31Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *ɣVrVpVl-: 'thick darkness, dark cloud'
@@ -38,6 +38,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-HALOT 888 calls the etymology uncertain: I ʿrp + -l, or a base \*ġrpl beside Arb. ġrf 'cover'. Ug. ġrpl favours the second against 2485 \*ʕVrp- 'cloud' (Ug. ʿrpt). HALOT 888 also lists Arb. ʿarfal &gt; ʿaffal, with ʿ against Ug. ġ.
+In HALOT 888, the editors call the etymology uncertain: I ʿrp + -l, or a base \*ġrpl beside Arb. ġrf 'cover'. Ug. ġrpl supports the second against 2485 \*ʕVrp- 'cloud' (Ug. ʿrpt). HALOT 888 also lists Arb. ʿarfal &gt; ʿaffal, with ʿ against Ug. ġ.
 
 <!-- END kaphtor:record -->

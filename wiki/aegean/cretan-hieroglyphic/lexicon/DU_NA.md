@@ -12,7 +12,7 @@ reading: "dunn- / *du-na"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-05T20:16:48Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-09T20:12:21Z
 ---
 
 # DU-NA* (056-070)
@@ -42,15 +42,9 @@ updated: 2026-12-07T02:51:06Z
 
 | Language | Citation |
 |---|---|
-| Ugaritic | dn (II) 'vessel, vat', holding seed-grain: kl ḏrʕ b dnhm (DULAT 273; KTU 2.38:18) |
+| Ugaritic | dn (II) 'vessel, vat': kl ḏrʕ b dnhm 'all the seed-grain from their containers (?)' (KTU 2.38:18; DULAT 273) |
 | Akkadian | dannu 'vat' (CAD D 98) |
-| Arabic | dann 'wine-jar' (Lane 918) |
-
-## Symmetric multi-family rivals
-
-| Family | Assessment |
-|---|---|
-| Luwian/Hurrian/Egyptian | No exact matches |
+| Arabic | dann 'wine-jar' (AEL 918, cited in DULAT 273) |
 
 ## Attestations
 
@@ -60,6 +54,6 @@ updated: 2026-12-07T02:51:06Z
 
 ## Notes
 
-First on face a of the Malia Palace bar CHIC_118, before \*159 10 and three more commodities with fractions; the Ugaritic word names the containers of seed-grain. 056-070-070 du-na\*-na\*, with 12 on the Knossos bar CHIC_061, is its plural.
+First on face a of the Malia Palace bar CHIC_118 (CHIC 1996, 170), before \*159 10∧ and three more commodities with fractions; du-na\*-na\* 12 on the Knossos bar CHIC_061 is its plural.
 
 <!-- END kaphtor:record -->

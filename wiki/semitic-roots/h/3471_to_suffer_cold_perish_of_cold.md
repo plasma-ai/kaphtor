@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "3471"
 created: 2026-10-25T06:28:07Z
-updated: 2026-10-25T06:28:07Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *hrʾ: 'to suffer cold, perish of cold'
@@ -36,6 +36,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-Sabaic writes y for the Arabic hamza.
+Sabaic has y for the Arabic hamza.
 
 <!-- END kaphtor:record -->

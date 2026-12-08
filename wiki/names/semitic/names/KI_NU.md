@@ -8,7 +8,7 @@ form: "KI-NU"
 reading: "Kīnu"
 attestations: ["ARKH3a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # KI-NU
@@ -36,7 +36,7 @@ updated: 2026-11-11T23:39:03Z
 
 ## Note
 
-ARKH 3a: KI-NU heads a commodity allocation section. Kīnu 'the True One', kīn- in Eblaite, Amorite and Akkadian alike, both a name element and the quality adjective 'true, standard', as in Akkadian šarrum kīnum 'a legitimate king', whose kingship is 'solid or fixed in place' (Tugendhaft 2018, 70): the heading admits 'Kīnu: grain 13' and 'standard grade: grain 13', as KA-NE qanē on the same tablet has two senses. A second attestation, with a quantity in a list or heading an OLE section, would decide between them. Standalone KI is an administrative sign of open value. One attestation. See OLE+KI.
+ARKH 3a: KI-NU heads a commodity allocation section. Kīnu 'the True One', kīn- in Eblaite, Amorite and Akkadian alike, both a name element and the quality adjective 'true, standard', as in Akkadian šarrum kīnum 'a legitimate king', whose kingship is 'solid or fixed in place' (Tugendhaft 2018, 70): the heading can be read either 'Kīnu: grain 13' or 'standard grade: grain 13', as KA-NE qanē on the same tablet has two senses. A second attestation, with a quantity in a list or heading an OLE section, would show which sense applies. Standalone KI is an administrative sign of open value. One attestation. See OLE+KI.
 
 ## Cognates
 

@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "4138"
 created: 2026-11-04T02:29:02Z
-updated: 2026-11-04T02:29:02Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *ʾṯṯ: 'to grow profusely; lush vegetation' 1, 'raisin cake' 2
@@ -36,6 +36,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-JArm. אשׁישׁותא (HALOT 95) writes š where Aramaic gives t for \*ṯ.
+JArm. אשׁישׁותא (HALOT 95) is written with š where Aramaic has t for \*ṯ.
 
 <!-- END kaphtor:record -->

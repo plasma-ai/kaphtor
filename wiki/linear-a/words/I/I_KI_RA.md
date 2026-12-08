@@ -12,7 +12,7 @@ confidence_score: 0.25
 reading: "ikkara"
 attestations: ["HT25a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # I-KI-RA
@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-HT 25a .5, a personnel list: I-KI-RA 1, whole as written; the lower-left margin before it is lost (GORILA I 44–45). ikkara 'farmer': Akkadian ikkaru 'plowman, farmer' (CAD I/J 49), Hebrew ʾikkār (Isa 61:5; Jer 14:4; HALOT 47). I-KA ʾikkār (HT 91, HT 102) leaves the final r unwritten; here r is written with a following vowel. Rival: a personal name. One attestation. See A-KI-RO.
+HT 25a .5, a personnel list: I-KI-RA 1, whole as written; the lower-left margin before it is lost (GORILA I 44–45). ikkara 'farmer': Akkadian ikkaru 'plowman, farmer' (CAD I/J 49), Hebrew ʾikkār (Isa 61:5; Jer 14:4; HALOT 47). In I-KA ʾikkār (HT 91, HT 102) the final r is unwritten; here r is written with a following vowel. Rival: a personal name. One attestation. See A-KI-RO.
 
 ### Cognates
 
@@ -81,6 +81,6 @@ di Mino; CAD I/J; HALOT
 
 ### Note
 
-HT 25a, a personnel list: Akkadian ikkaru 'plowman, farmer' (CAD I/J 49), Hebrew ʾikkār. The same word as I-KA. See the lexicon entry.
+HT 25a, a personnel list: Akkadian ikkaru 'plowman, farmer' (CAD I/J 49), Hebrew ʾikkār. The same word as I-KA.
 
 <!-- END kaphtor:record -->

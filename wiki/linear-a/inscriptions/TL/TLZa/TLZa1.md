@@ -11,7 +11,7 @@ period: ""
 translation: "complete"
 words: ["A-TA-I-*301-WA-JA", "I-PI-NA-MA", "JA-SA-SA-RA-ME", "O-SU-QA-RE", "SI-RU-TE", "U-NA", "U-NA-KA-NA-SI"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # TLZa1
@@ -68,7 +68,7 @@ Unicode (Linear A block):
 
 ### Notes
 
-Context: Troullos peak-sanctuary libation formula on stone ladle HM 1545. The first four groups through U-NA-KA-NA-SI are preserved. Only NA-MA and SI-RU survive after the damaged interval; I-PI and final TE are formulaic restorations. O-SU-QA-RE is provisionally parsed as vocative ʾō + Sōkar, with final E as the dead spelling vowel after /r/. Geʿez ʾo- supplies a later structural parallel for the vocative (Leslau 1987, 1), not proof of the Bronze Age form; the Egyptian Sokar identification remains CANDIDATE.
+Context: Troullos peak-sanctuary libation formula on stone ladle HM 1545. The first four groups through U-NA-KA-NA-SI are preserved. Only NA-MA and SI-RU survive after the damaged interval; I-PI and final TE are formulaic restorations. O-SU-QA-RE is provisionally parsed as vocative ʾō + Sōkar, with final E as the dead spelling vowel after /r/. Geʿez ʾo- is a later structural parallel for the vocative (Leslau 1987, 1), not proof of the Bronze Age form; the Egyptian Sokar identification remains CANDIDATE.
 
 ### Source
 

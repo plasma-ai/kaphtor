@@ -12,7 +12,7 @@ confidence_score: 0.35
 reading: "ʿInatī ṯudī-šiqā"
 attestations: ["IOZa6"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-02T12:57:43Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # I-NA-TA-I-ZU-DI-SI-KA
@@ -41,7 +41,7 @@ updated: 2026-12-02T12:57:43Z
 
 ### Note
 
-IO Za 6, a small alabaster cup (Karetsou, Godart and Olivier 1985), whose narrow field accounts for eight signs run together: the group is complete and undivided, between TA-NA-I-\*301-U-TI-NU and JA-SA-SA-RA-ME: I-NA-TA-I + ZU-DI + SI-KA. Ugaritic btlt ʿnt 'the young woman Anat' (KTU 1.3 III 11; Huehnergard 2012, 86) and Middle Babylonian Ištar-ṣēri give deity-plus-epithet controls. ZU-DI is ṯudī 'breast', Ug. ṯd 'breast, bosom' (DULAT 886); SI-KA is šiqā 'drink, libation' (genitive construct ṯudī-šiqā 'Breast of Libation', cf. Ebla saqat, Akk. šīqu). Ugaritic gives Anat the title ṯd lʾimm 'the breast of the people' (KTU 1.13:19), and pairs mṣṣ ṯd btlt 'he sucks the breasts of the Virgin' with ḥlb aṯrt (KTU 1.15 II 27; DULAT 886): the same divine nursing context. The epithet suits the vessel, a cup for drink. One attestation. See ZU-DI.
+IO Za 6, a small alabaster cup (Karetsou, Godart and Olivier 1985), whose narrow field accounts for eight signs run together: the group is complete and undivided, between TA-NA-I-\*301-U-TI-NU and JA-SA-SA-RA-ME: I-NA-TA-I + ZU-DI + SI-KA. Ugaritic btlt ʿnt 'the young woman Anat' (KTU 1.3 III 11; Huehnergard 2012, 86) and Middle Babylonian Ištar-ṣēri give deity-plus-epithet controls. ZU-DI is ṯudī 'breast', Ug. ṯd 'breast, bosom' (DULAT 886); SI-KA is šiqā 'drink, libation' (genitive construct ṯudī-šiqā 'Breast of Libation', cf. Ebla saqat, Akk. šīqu). In KTU 1.13:19, Anat bears the title ṯd lʾimm 'the breast of the people', and in KTU 1.15 II 27, the Ugaritic poet pairs mṣṣ ṯd btlt 'he sucks the breasts of the Virgin' with ḥlb aṯrt (DULAT 886): the same divine nursing context. The epithet suits the vessel, a cup for drink. One attestation. See ZU-DI.
 
 ### Cognates
 
@@ -76,6 +76,6 @@ di Mino; Karetsou, Godart and Olivier 1985; HALOT; DULAT; CAD Š/2; Huehnergard 
 
 ### Note
 
-IO Za 6, position 2 of the libation formula, complete and undivided: I-NA-TA-I ʿInatī 'my Anat' + ZU-DI ṯudī 'breast' + SI-KA šiqā 'she who gives drink'. Initial I carries ʿ, as syllabic Ugaritic writes ᵈa-na-tu₄ for /ʿanatu/ and ša-i for /šāʿi/ (Huehnergard 2008, 18 n. 78, 208, 249). Ugaritic gives Anat the title ṯd lʾimm 'the breast of the people' (KTU 1.13:19). See the lexicon entry.
+IO Za 6, position 2 of the libation formula, complete and undivided: I-NA-TA-I ʿInatī 'my Anat' + ZU-DI ṯudī 'breast' + SI-KA šiqā 'drink, libation'. Initial I writes ʿ, as syllabic Ugaritic texts have ᵈa-na-tu₄ for /ʿanatu/ and ša-i for /šāʿi/ (Huehnergard 2008, 18 n. 78, 208, 249). In KTU 1.13:19, Anat bears the title ṯd lʾimm 'the breast of the people'.
 
 <!-- END kaphtor:record -->

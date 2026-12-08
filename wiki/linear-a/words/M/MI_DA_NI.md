@@ -12,7 +12,7 @@ confidence_score: 0.2
 reading: "mitāni"
 attestations: ["HT41a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # MI-DA-NI
@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-HT 41a: MI-DA-NI · PA-JA 2⅓, under QE-TU 10, \*305 · \*304 10 and RE · \*304 10. mitāni 'loins': Ug. mtnt, a loin offered with oil, honey and a dove (KTU 1.41:21), mtntm w kbd 'two loins and a liver' (KTU 1.39:2) (DULAT 593); Heb. māṯnayim 'loins'. Ebla writes matn 'tendon' SA.ŠU = ma-da-nu, with DA for t (GlOS 2, 59). MI writes the i of the plural, as in Arabic mitān (Lane 3017). Weak point: MI-DA-NI stands before the divider, where \*305 and RE stand in the line above, the place of a recipient. Rival: a recipient's name, with PA-JA the entry counted. One attestation.
+HT 41a: MI-DA-NI · PA-JA 2⅓, under QE-TU 10, \*305 · \*304 10 and RE · \*304 10. mitāni 'loins': Ug. mtnt, a loin offered with oil, honey and a dove (KTU 1.41:21), mtntm w kbd 'two loins and a liver' (KTU 1.39:2) (DULAT 593); Heb. māṯnayim 'loins'. At Ebla, matn 'tendon' is written SA.ŠU = ma-da-nu, with DA for t (GlOS 2, 59). MI writes the i of the plural, as in Arabic mitān (Lane 3017). Weak point: MI-DA-NI stands before the divider, where \*305 and RE stand in the line above, the place of a recipient. Rival: a recipient's name, with PA-JA the entry counted. One attestation.
 
 ### Cognates
 

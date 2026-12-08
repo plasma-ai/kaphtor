@@ -8,7 +8,7 @@ form: "DI-DI-KA-SE"
 reading: "Djed-ka(.s)"
 attestations: ["ZAZb3"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # DI-DI-KA-SE
@@ -39,7 +39,7 @@ ZA Zb 3 VIN 32 / DI-DI-KA-SE A-SA-MU-NE A-SE, the dedicator of wine to Eshmun. E
 
 ## As a name
 
-Egyptian ḏd-kꜣ⸗s 'her ka endures', the type of ꜥꜣ-kꜣ⸗s (Ranke I, 58.14). Rival: DI-DI + KA-SE kissē 'throne' (cf. PI-TA-KA-SE). See the lexicon entry.
+Egyptian ḏd-kꜣ⸗s 'her ka endures', the type of ꜥꜣ-kꜣ⸗s (Ranke I, 58.14). Rival: DI-DI + KA-SE kissē 'throne' (cf. PI-TA-KA-SE).
 
 ## Cognates
 

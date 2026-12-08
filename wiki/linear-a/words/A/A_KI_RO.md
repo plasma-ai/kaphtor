@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "ʾAkiru"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # A-KI-RO
@@ -82,7 +82,7 @@ di Mino; Gelb 1980
 
 ### Note
 
-ARKH 4b .4 A-KI-RO 3, in a list of whole-number entries (GORILA III 14–15). The Amorite name A-KI-RU-UM (Gelb 1980, nos. 338–340). See the lexicon entry.
+ARKH 4b .4 A-KI-RO 3, in a list of whole-number entries (GORILA III 14–15). The Amorite name A-KI-RU-UM (Gelb 1980, nos. 338–340).
 
 ### Co-occurring lexicon words
 

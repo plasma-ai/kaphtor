@@ -12,7 +12,7 @@ confidence_score: 0.35
 reading: "dišpu"
 attestations: ["HT12", "HT14", "HT28a", "HT28b", "HT50b", "HT90", "HT116a", "HT129"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # OLE+DI
@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-OLE with the adjunct DI: 12 tokens on 8 Haghia Triada tablets, beside OLE+MI on HT 14, HT 28a, HT 90 and HT 116a, a distinct oil class. DI writes the di- of dišpu 'honey' (CAD D 161), Heb. dəbaš 'honey' (HALOT 213): honeyed oil. Ugaritic uses nbt for honey (DULAT 610). Weak point: one adjunct sign stands for the whole word. See OLE+MI.
+OLE with the adjunct DI: 12 tokens on 8 Haghia Triada tablets, beside OLE+MI on HT 14, HT 28a, HT 90 and HT 116a, a distinct oil class. DI writes the di- of dišpu 'honey' (CAD D 161), Heb. dəbaš 'honey' (HALOT 213): honeyed oil. Ugaritic has nbt for honey (DULAT 610). Weak point: one adjunct sign stands for the whole word. See OLE+MI.
 
 ### Cognates
 

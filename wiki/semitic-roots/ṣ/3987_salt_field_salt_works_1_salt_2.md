@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "3987"
 created: 2026-11-03T12:43:04Z
-updated: 2026-11-03T12:43:04Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *ṣVṣ-: 'salt-field, salt-works' 1, 'salt' 2
@@ -40,6 +40,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-A reduplication of \*ṣV- (Watson 2020, 18), with Ug. /ṣēṣu/ or /ṣīṣu/ (Huehnergard 1987, 170, apud Watson 2020, 18 n. 17). Leslau derives the Ethiopic words from Cushitic (Bil. šəwa, Kham. čəwā, Qua. ṣ̌ewā) and finds Dillmann's link with Ar. ṣawā 'dry up' unconvincing (LGz. 565); Watson 2020, 17–18 takes them for inherited Semitic. HALOT 1023 keeps Ug. ṣṣ apart from mlḥ(t) and prefers the conjecture ṣiyyûn at Jer 48:9.
+A reduplication of \*ṣV- (Watson 2020, 18), with Ug. /ṣēṣu/ or /ṣīṣu/ (Huehnergard 1987, 170, apud Watson 2020, 18 n. 17). Leslau derives the Ethiopic words from Cushitic (Bil. šəwa, Kham. čəwā, Qua. ṣ̌ewā) and finds Dillmann's link with Ar. ṣawā 'dry up' unconvincing (LGz. 565); Watson 2020, 17–18 takes them for inherited Semitic. In HALOT 1023, the editors keep Ug. ṣṣ apart from mlḥ(t) and prefer the conjecture ṣiyyûn at Jer 48:9.
 
 <!-- END kaphtor:record -->

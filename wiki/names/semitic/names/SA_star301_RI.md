@@ -8,7 +8,7 @@ form: "SA-*301-RI"
 reading: "šannāri"
 attestations: ["ZA11b"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # SA-*301-RI
@@ -42,7 +42,7 @@ ZA 11b .1–.2 E-TO-RI-\[?\] \*516 / SA-\*301-RI · GRA+PA 1 / I OLIV 1. The wor
 
 Sanmartín reads it 'cat' and sets it under one etymon with the Euphrates name Surān (GlOS 2, 201), so both orders of the consonants are Bronze Age: s-n-r at Ugarit, s-r-n to the east, as Akk. šurānu with the personal name Šu-ra-nu (CAD Š/3, 339) and Amorite Šurānatum (Gelb 1980, no. 5952).
 
-The Talmud still knows the two as words of different places: one dreams of a cat 'in a place where they call it shunnara' or 'where it is called shurana' (b. Ber. 56b; Jastrow 1537).
+The Talmud still has the two as words of different places: one dreams of a cat 'in a place where they call it shunnara' or 'where it is called shurana' (b. Ber. 56b; Jastrow 1537).
 
 The s-n-r order continues in Judaic Aramaic šunnārā, Syriac ܣܢܘܪܐ sannūrā 'a cat, a wild cat', whose first vowel is the a that SA writes, beside ܫܘܢܪܐ šūnārā 'a cat' (Payne Smith 1903, 382, 566), Arabic sinnawr and sunnār (Lane 1445), and Mehri sənnáwrət.
 
@@ -52,7 +52,7 @@ Weak point: DULAT marks the Ugaritic name 'etym. unc.' (753). Rival: a name from
 
 ## As a name
 
-ZA 11b. See the lexicon entry. One witness.
+ZA 11b. One witness.
 
 ## Cognates
 

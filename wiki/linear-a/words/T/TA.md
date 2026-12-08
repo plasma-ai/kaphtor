@@ -12,7 +12,7 @@ confidence: "CANDIDATE"
 confidence_score: 0.4
 reading: "ṯa(ġ)ra"
 created: 2026-11-12T00:26:03Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # TA
@@ -41,9 +41,9 @@ updated: 2026-12-08T00:04:16Z
 
 ### Note
 
-HT 94a counts four groups, KA-PA VIR+\[?\] 62, \*86 20, TI+A 7 and VIR+\*313b 18, then TA 4, one to a group, before KU-RO 110, where the entries give 111. HT 109 has RE 4, TA 4, KU-RO 129, broken on the left. TA-RA 5 holds the same place on HT 89, after four groups and inside the total of 87: TA is its first sign. ZA 10b closes a list of rations to named persons with TA 2 and DU 1. The Linear B personnel tablets end alike: DA 1 TA 1 closes the Pylos Aa records and DA TA the Ab ration records, the Knossos Ak tablets carry both, and Killen takes the two signs as 'probably denoting workgroup supervisors' (2024, 428, 437, 440). On MA 4a .1 TA stands apart at the head of the hide line, before HIDE+B 15, with no number of its own (GORILA I 273): the hides issued to the wardens. Ug. ṯġr 'gatekeeper' and 'guardian', a class to which labourers are assigned, ṯlṯ b ṯġrm (KTU 4.141 III 2; DULAT 888–89).
+HT 94a counts four groups, KA-PA VIR+\[?\] 62, \*86 20, TI+A 7 and VIR+\*313b 18, then TA 4, one to a group, before KU-RO 110, where the entries give 111. HT 109 has RE 4, TA 4, KU-RO 129, broken on the left. TA-RA 5 holds the same place on HT 89, after four groups and inside the total of 87: TA is its first sign. On ZA 10b a list of rations to named persons ends with TA 2 and DU 1. The Linear B personnel tablets end alike: DA 1 TA 1 ends the Pylos Aa records and DA TA the Ab ration records, the Knossos Ak tablets carry both, and Killen takes the two signs as 'probably denoting workgroup supervisors' (2024, 428, 437, 440). On MA 4a .1 TA stands apart at the head of the hide line, before HIDE+B 15, with no number of its own (GORILA I 273): the hides issued to the wardens. Ug. ṯġr 'gatekeeper' and 'guardian', a class to which labourers are assigned, ṯlṯ b ṯġrm (KTU 4.141 III 2; DULAT 888–89).
 
-Weak points: HT 89 counts five for four groups, and one tablet alone spells the word; on MA 4a TA stands in a commodity line, on a tablet Corazza et al. class among 'doubtful Linear A inscriptions' (2021, 2). Rival: Akkadian tārû 'male nursemaid' (CAD T 250), which predicts TA-RU. Elsewhere among commodities TA has no reading: TA 6 after KU 6 on HT 154a, TA 2 on KH 8, TA 4 on the stone THE Zg 5, and TA alone on 12 Haghia Triada nodules (HT Wa 1267–1278), KH 16, KH 64 and ZA 24b. See TA-RA.
+Weak points: HT 89 counts five for four groups, and the word is spelled out on one tablet alone; on MA 4a TA stands in a commodity line, on a tablet Corazza et al. class among 'doubtful Linear A inscriptions' (2021, 2). Rival: Akkadian tārû 'male nursemaid' (CAD T 250), which predicts TA-RU. Elsewhere among commodities TA has no reading: TA 6 after KU 6 on HT 154a, TA 2 on KH 8, TA 4 on the stone THE Zg 5, and TA alone on 12 Haghia Triada nodules (HT Wa 1267–1278), KH 16, KH 64 and ZA 24b. See TA-RA.
 
 ### Cognates
 

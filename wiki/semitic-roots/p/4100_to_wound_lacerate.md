@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "4100"
 created: 2026-11-04T02:29:02Z
-updated: 2026-11-04T02:29:02Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *pṯ̣ġ: 'to wound, lacerate'
@@ -36,6 +36,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-HALOT 954 also gives JArm. pṣʕ 'to destroy, split' and Arabic faṣaʕa 'to squeeze out'; the Arabic ṣ and ʕ answer \*ṣ and \*ʕ, the Aramaic ṣ answers \*ṣ.
+HALOT 954 also gives JArm. pṣʕ 'to destroy, split' and Arabic faṣaʕa 'to squeeze out'; the Arabic ṣ and ʕ correspond to \*ṣ and \*ʕ, the Aramaic ṣ to \*ṣ.
 
 <!-- END kaphtor:record -->

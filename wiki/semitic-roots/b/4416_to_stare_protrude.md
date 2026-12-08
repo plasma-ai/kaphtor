@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "4416"
 created: 2026-11-04T21:46:00Z
-updated: 2026-11-04T21:46:00Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *blṯ̣: 'to stare, protrude'
@@ -37,6 +37,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-Akkadian ṣ beside Aramaic and Syriac ṭ answers PS \*ṯ̣.
+Akkadian ṣ beside Aramaic and Syriac ṭ corresponds to PS \*ṯ̣.
 
 <!-- END kaphtor:record -->

@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "šalḫ"
 created: 2026-11-12T00:26:03Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # HIDE+SA+L
@@ -47,7 +47,7 @@ In A 601 SA stands inside the hide sign (Salgarella 2020, 121), with L beside it
 
 Rival: SA and L both fractions of one skin, as Salgarella reads SA in this sign (2020, 108 n. 64).
 
-Weak point: SA gives a single sign of šalḫ, and no text spells the word out.
+Weak point: SA gives a single sign of šalḫ, and the word is nowhere spelled out.
 
 One tablet.
 

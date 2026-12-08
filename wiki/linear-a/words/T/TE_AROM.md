@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.35
 reading: "terûmā"
 created: 2026-11-12T00:26:03Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # TE-AROM
@@ -41,15 +41,15 @@ updated: 2026-12-08T00:04:16Z
 
 ### Note
 
-On ZA 20 .3, TE-\*123 12 follows the cloth entries SI-TE-TU 1 and SI-TU 6 and precedes RU-MA-TA-SE 3, before KU-RA 130 on line .4 (GORILA III 193). SigLA writes TE-AB123 as one sign-group.
+On ZA 20 .3, TE-\*123 12 follows the cloth entries SI-TE-TU 1 and SI-TU 6 and precedes RU-MA-TA-SE 3, before KU-RA 130 on line .4 (GORILA III 193). SigLA prints TE-AB123 as one sign-group.
 
 TE is terûmā 'contribution' (see TE), set before the aromatics sign. On MY Ge 603 AROM is "used as a generic sign for condiments and spices" (Steele 2024, 44).
 
 Steele counts AB 123 before numerals in four of its seven attestations, ZA 20 among them, and allows a logographic reading there, the te before it being "maybe a transaction sign or an abbreviation?" (2024, 64, 66). Meissner and Salgarella set CH 157 beside AB 123/AROM: "Spice jar? For 'spices'" (2024, 153).
 
-Rival: \*123 as a syllabogram and TE-\*123 a word of two signs, since the sign "occurs in Linear A only as a syllabogram" (Schoep 2002, 91). Second rival: TE as an abbreviation naming the aromatic, as ko before AROM names coriander on MY Ge 603 (Steele 2024, 44–45).
+Rival: \*123 as a syllabogram and TE-\*123 a word of two signs, since the sign "occurs in Linear A only as a syllabogram" (Schoep 2002, 91). Second rival: TE as an abbreviation denoting the aromatic, as ko before AROM stands for coriander on MY Ge 603 (Steele 2024, 44–45).
 
-Weak point: one tablet, where GORILA and SigLA write TE and \*123 as a single sign-group.
+Weak point: one tablet, where GORILA and SigLA print TE and \*123 as a single sign-group.
 
 One attestation.
 

@@ -8,7 +8,7 @@ form: "HIDE+[?]"
 datasets: ["unread_signs"]
 attestations: ["MA4b", "MA6a", "MA6b", "MA6c", "MA6d", "MAWc7", "PH10", "PH15b"]
 created: 2026-11-12T00:26:03Z
-updated: 2026-11-12T00:26:03Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # HIDE+[?]
@@ -40,6 +40,6 @@ A ligature. Status **component read** (a combined sign with a component the lexi
 
 The lexicon reads [[wiki/linear-a/words/H/HIDE|HIDE]].
 
-The \[?\] is an element joined to the hide sign that the transcription does not name; no sign is lost. At Malia the drawings show a cross inside the sign on MA 6a and an angle beside it on MA 6c. At Phaistos the sign of PH 10 has the hide's outline and that of PH 15b is nearer an animal's head.
+The \[?\] is an element joined to the hide sign that is left unnamed in the transcription; no sign is lost. At Malia the drawings show a cross inside the sign on MA 6a and an angle beside it on MA 6c. At Phaistos the sign of PH 10 has the hide's outline and that of PH 15b is nearer an animal's head.
 
 <!-- END kaphtor:record -->

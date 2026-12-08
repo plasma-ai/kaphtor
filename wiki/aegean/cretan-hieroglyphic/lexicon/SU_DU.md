@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/SU_DU
 title: "SU-DU (034-056)"
-desc: "Cretan Hieroglyphic word SU-DU [034-056], Tier 1 SPECULATIVE: open field, measured plot of cultivated land."
+desc: "Cretan Hieroglyphic word SU-DU [034-056], Tier 1 SPECULATIVE: open field, cultivated land."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
 form: "SU-DU"
 tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.3
-reading: "ŝadū / *ŝady-"
+reading: "ŝadū"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-03T00:51:40Z
-updated: 2026-12-07T17:00:05Z
+updated: 2026-12-10T16:50:26Z
 ---
 
 # SU-DU (034-056)
@@ -30,8 +30,8 @@ updated: 2026-12-07T17:00:05Z
 | Headword | SU-DU |
 | CH sequence | `034-056` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_034\|CH_034]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_056\|CH_056]]) |
 | Sign-value basis | 034=su CANDIDATE; 056=du CANDIDATE |
-| Proposed reading | ŝadū / \*ŝady- |
-| Meaning | open field, measured plot of cultivated land |
+| Proposed reading | ŝadū |
+| Meaning | open field, cultivated land |
 | Root | ŝ-d-y |
 | Proto-Semitic | \*ŝady- (ID 1804) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
@@ -42,15 +42,8 @@ updated: 2026-12-07T17:00:05Z
 
 | Language | Citation |
 |---|---|
-| Ugaritic | šd (I–II) 'open field, stretch of cultivated land, measured plot' (DULAT 795–798, SED 1804) |
-| Hebrew | śādeh 'field, land' (HALOT 1307) |
-
-## Symmetric multi-family rivals
-
-| Family | Assessment |
-|---|---|
-| Luwian | Only non-matching compounds |
-| Hurrian/Egyptian | No exact matches |
+| Ugaritic | šd (I) 'open field; stretch of cultivated land, field, plot, estate, farm' (DULAT 795–797) |
+| Hebrew | שָׂדֶה śādeh 'field, open country, territory' (HALOT 1307–1309) |
 
 ## Attestations
 
@@ -60,6 +53,6 @@ updated: 2026-12-07T17:00:05Z
 
 ## Notes
 
-Knossos four-sided bar CHIC_049, face gamma (X 034-056 6,400, HM 1286—the largest word-labeled count in the corpus), unprefixed counterpart to the ten-seal formula 057-034-056 (da\*-su-du); first-syllable u contrasts with syllabic Ugaritic ša-du-ú. One attestation.
+Face c of the Knossos four-sided clay bar CHIC_049, X su-du 6,400 before X sa-mi\*-ta₂\* 'groats' 1,300\[ (HM 1286; CHIC 1996, 101). The bar carries no logogram; face b counts da\*-ri\* 'seed-grain' 20 and \[044\]-ta\* 300. With da\* before it the word forms the seal formula da\*-su-du, and \]•-su-du 1 on face b of the Knossos bar CHIC_061 ends in the same two signs. Rival: sd 'council (?)' (DULAT 742).
 
 <!-- END kaphtor:record -->

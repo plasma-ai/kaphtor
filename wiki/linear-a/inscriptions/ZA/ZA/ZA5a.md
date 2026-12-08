@@ -9,9 +9,9 @@ site: "Zakros"
 support: "Tablet"
 period: "LMIB"
 translation: "complete"
-words: ["*21F-*118", "KI-NI-MA", "SA-MI-DA-E"]
+words: ["*21F-*118", "KI-NI-MA", "O-TA-NI-ZA-SE", "SA-MI-DA-E"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:05:08Z
 ---
 
 # ZA5a
@@ -66,21 +66,21 @@ Unicode (Linear A block):
 
 **CANDIDATE**, complete.
 
-> Wheat; wine: priests 7; Otanizase 6. Semolina.
+> Wheat; wine: priests 7; for the men of Itanos 6. Semolina.
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
 | [[wiki/linear-a/words/star/star21F_star118\|\*21F-\*118]] | ḥiṭṭa | wheat; rivals ḫaṭṭu 'sceptre', ḥaṯ 'unleavened bread' | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/V/VIN_SU\|VIN-SU]] |  | wine (logogram) + SU |  |  |
 | [[wiki/linear-a/words/K/KI_NI_MA\|KI-NI-MA]] | kihinīma | priests (plural + mimation) | CANDIDATE | CANDIDATE (lexicon) |
-| [[wiki/linear-a/words/O/O_TA_NI_ZA_SE\|O-TA-NI-ZA-SE]] |  | recipient or toponym (opaque) |  | unread |
+| [[wiki/linear-a/words/O/O_TA_NI_ZA_SE\|O-TA-NI-ZA-SE]] | Utanizza-se | for the (men) of Itanos | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/S/SA_MI_DA_E\|SA-MI-DA-E]] | samidē | semolina / groats | CANDIDATE | CANDIDATE (lexicon) |
 
 ### Notes
 
-Context: Ration list: wheat and wine distributed to priests and a named recipient
+Context: Ration list: wheat and wine distributed to priests and the men of Itanos
 
-Ration tablet from Zakros. Wheat (ḥiṭṭa) and wine head the tablet, then priests (7 units) and an opaque recipient (6 units), followed by semolina. Commodity pattern (wine + grain + priestly recipients) parallels HT89, HT95a/b.
+Ration tablet from Zakros. Wheat (ḥiṭṭa) and wine head the tablet, then priests (7 units) and the men of Itanos (6 units), followed by semolina. Commodity pattern (wine + grain + priestly recipients) parallels HT89, HT95a/b.
 
 ### Source
 
@@ -88,6 +88,6 @@ Ration tablet from Zakros. Wheat (ḥiṭṭa) and wine head the tablet, then pr
 
 ## Lexicon words citing this document
 
-[[wiki/linear-a/words/star/star21F_star118|\*21F-\*118]], [[wiki/linear-a/words/K/KI_NI_MA|KI-NI-MA]], [[wiki/linear-a/words/S/SA_MI_DA_E|SA-MI-DA-E]].
+[[wiki/linear-a/words/star/star21F_star118|\*21F-\*118]], [[wiki/linear-a/words/K/KI_NI_MA|KI-NI-MA]], [[wiki/linear-a/words/O/O_TA_NI_ZA_SE|O-TA-NI-ZA-SE]], [[wiki/linear-a/words/S/SA_MI_DA_E|SA-MI-DA-E]].
 
 <!-- END kaphtor:record -->

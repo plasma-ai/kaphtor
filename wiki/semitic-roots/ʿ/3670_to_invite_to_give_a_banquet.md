@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "3670"
 created: 2026-10-26T15:47:57Z
-updated: 2026-10-26T15:47:57Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *ʕŝr: 'to invite; to give a banquet'
@@ -36,6 +36,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-Verb beside 43 \*ʕaŝVr- 'clan, friend, family', whose Notes take it from \*ʕaŝVr- 'group, society, common meal'. DULAT 185 calls the etymology uncertain and compares Geez ʿaśśara and Arabic ʿāšara 'he mixed with him, consorted with him, held social or familiar intercourse' (Lane 2051).
+Verb beside 43 \*ʕaŝVr- 'clan, friend, family', there taken from \*ʕaŝVr- 'group, society, common meal'. Del Olmo Lete and Sanmartín (DULAT 185) call the etymology uncertain and compare Geez ʿaśśara and Arabic ʿāšara 'he mixed with him, consorted with him, held social or familiar intercourse' (Lane 2051).
 
 <!-- END kaphtor:record -->

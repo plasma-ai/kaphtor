@@ -8,7 +8,7 @@ form: "DA-QE-RA"
 reading: "ḏā-Qīra"
 attestations: ["HT6a", "HT57a", "HT120"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # DA-QE-RA
@@ -40,7 +40,7 @@ KA-PA and DA-QE-RA head the two sections of HT 6a; DA-QE-RA heads HT 120, grain 
 
 ## As a name
 
-KA-PA and DA-QE-RA head the two sections of HT 6a; DA-QE-RA heads HT 120, grain to DA-ME, KI-RE-TA-NA and PA-I-TO, and HT 57a. ḏā 'the one of' + Qīr, a town name, Moabite qr 'city', Hebrew Qîr Môʾāb (HALOT 1099–1100). Rival: diqāru 'bowl' (CAD D 157). See the lexicon entry.
+KA-PA and DA-QE-RA head the two sections of HT 6a; DA-QE-RA heads HT 120, grain to DA-ME, KI-RE-TA-NA and PA-I-TO, and HT 57a. ḏā 'the one of' + Qīr, a town name, Moabite qr 'city', Hebrew Qîr Môʾāb (HALOT 1099–1100). Rival: diqāru 'bowl' (CAD D 157).
 
 ## Cognates
 

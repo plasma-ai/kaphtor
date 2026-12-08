@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.25
 reading: "taḫsaz"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # TA-SA-ZA
@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-KN Zf 31, a silver pin from a Mavro Spelio tomb, second line, between TI-DI-TE-QA-TI 'fix it, you have fastened it' and TA-TE-I-KE-ZA-RE 'with which one curls (the hair)', intact and undotted (GORILA IV 155). ta-, 3fs prefix, of √ḫ-s-s 'to remember', the Ugaritic prefix form tḫss (DULAT 405). ḫ closes the first syllable and is unwritten, as the ʿ of teqaʿti. ZA writes the root's second s as z, as Ebla writes ḫasīsu ḫa-zi-zu-um (VE 389). No final -ī, so 3fs, or 2ms 'you remember'. The root gives Ḫasis, the second name of Kothar. Rival: tašʿazz 'you make (it) firm', Š of √ʿ-z-z (DULAT 194), which needs SA as ša and a Š stem Ugaritic does not attest. One attestation. See TI-DI-TE-QA-TI and TA-TE-I-KE-ZA-RE.
+KN Zf 31, a silver pin from a Mavro Spelio tomb, second line, between TI-DI-TE-QA-TI 'fix it, you have fastened it' and TA-TE-I-KE-ZA-RE 'with which one curls (the hair)', intact and undotted (GORILA IV 155). ta-, 3fs prefix, of √ḫ-s-s 'to remember', the Ugaritic prefix form tḫss (DULAT 405). ḫ closes the first syllable and is unwritten, as the ʿ of teqaʿti. ZA writes the root's second s as z, as the Ebla texts have ḫa-zi-zu-um for ḫasīsu (VE 389). No final -ī, so 3fs, or 2ms 'you remember'. The root gives Ḫasis, the second name of Kothar. Rival: tašʿazz 'you make (it) firm', Š of √ʿ-z-z (DULAT 194), which needs SA as ša and a Š stem Ugaritic does not attest. One attestation. See TI-DI-TE-QA-TI and TA-TE-I-KE-ZA-RE.
 
 ### Cognates
 

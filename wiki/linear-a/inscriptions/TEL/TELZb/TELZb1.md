@@ -11,7 +11,7 @@ period: ""
 translation: "complete"
 words: ["MU", "NI", "TELA+TE"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # TELZb1
@@ -73,6 +73,6 @@ Olivier 1999 via RILA-S1 D 13; Younger
 
 ## Corpus note
 
-Three logograms: animal head (BOS), cloth (TELA+TE), figs (FIC), as Olivier reads them in the editio princeps (RILA-S1 D 13; Younger). In the facsimile the TE hatching is drawn inside the cloth sign, a ligature, not WA followed by TE. Whether the script is Cretan Hieroglyphic or Linear A, RILA-S1 leaves open. Its date is uncertain; a possible Middle Bronze Age date, IIC or III, has been suggested (Karnava 2005, 838, apud Nosch and Weilhartner 2026, 122). Pierini has it a sherd of 'a handmade pithos', already broken in antiquity, from the cult building of area K with its offering altar, incense burners and figurines, one that 'can be dated to the late 17th or early 16th century BCE and interpreted as an ex-voto', its clay from the south coast of Crete (2022, 44). Rival: VIN+TE, wine, by its likeness to A 588 on the pithos KN Zb 34 (Pierini 2022, 46–47); Pierini has the ligature 'directly comparable to Linear B tela+te' (44), and Ugarit offers cloth, trmt lbš w ktn (KTU 1.43:3; DULAT 866).
+Three logograms: animal head (BOS), cloth (TELA+TE), figs (FIC), as Olivier reads them in the editio princeps (RILA-S1 D 13; Younger). In the facsimile the TE hatching is drawn inside the cloth sign, a ligature, not WA followed by TE. Whether the script is Cretan Hieroglyphic or Linear A, the editors of RILA-S1 leave open. Its date is uncertain; a possible Middle Bronze Age date, IIC or III, has been suggested (Karnava 2005, 838, apud Nosch and Weilhartner 2026, 122). Pierini has it a sherd of 'a handmade pithos', already broken in antiquity, from the cult building of area K with its offering altar, incense burners and figurines, one that 'can be dated to the late 17th or early 16th century BCE and interpreted as an ex-voto', its clay from the south coast of Crete (2022, 44). Rival: VIN+TE, wine, by its likeness to A 588 on the pithos KN Zb 34 (Pierini 2022, 46–47); Pierini has the ligature 'directly comparable to Linear B tela+te' (44), and at Ugarit, KTU 1.43:3 records cloth as an offering, trmt lbš w ktn (DULAT 866).
 
 <!-- END kaphtor:record -->

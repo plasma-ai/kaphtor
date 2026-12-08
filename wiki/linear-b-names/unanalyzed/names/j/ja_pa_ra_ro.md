@@ -1,0 +1,67 @@
+---
+name: wiki/linear-b-names/unanalyzed/names/j/ja_pa_ra_ro
+title: "ja-pa-ra-ro"
+desc: "Linear B male personal name at Knossos. Unanalyzed; No Greek etymology."
+tags: ["linear-b-names", "unanalyzed", "personal-name"]
+kind: "lb_name"
+form: "ja-pa-ra-ro"
+language_affiliation: "unknown"
+confidence_tier: "UNANALYZED"
+greek_certainty: "none"
+substantive: true
+sites: ["KN"]
+created: 2026-12-13T14:02:17Z
+updated: 2026-12-13T14:34:21Z
+---
+
+# ja-pa-ra-ro
+
+[[wiki/linear-b-names/unanalyzed/names/j/_index|..]]
+
+***
+
+<!-- BEGIN kaphtor:record -->
+
+Male personal name (No Greek etymology) · `𐀊𐀞𐀨𐀫`.
+
+| Field | Value |
+|---|---|
+| Kind | [[wiki/linear-b-names/guide/kinds/people\|Personal name]] |
+| Gender | Male |
+| Linear B script | `𐀊𐀞𐀨𐀫` |
+| Language layer | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] |
+| Standing | Unanalyzed |
+| Greek certainty | No Greek etymology |
+| Consonantal skeleton | `y-p-r-r` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Northwest Semitic | ya-a-pa-ʾu | weak | RS 19.042:9, ORACC P503767 o 9. DULAT 958 ypʕ (I) | Project comparison | Yapaʿu offers an initial resemblance but no second element corresponding to -ra-ro. The cuneiform and alphabetic representations of the guttural differ. |
+| Northwest Semitic | ia-pa-LUGAL | weak | RS 16.246:7, ORACC P503445 o 7. DULAT 959 ypʕmlk. Kinlaw 1967 p. 130 | Project comparison | Kinlaw’s Yapa-Šarru and ORACC Yapaʿ-malku expand the same logogram differently. Neither expansion gives -ra-ro. The repetitions are from one tablet. |
+| Aegean | mi-ja-ra-ro | control | KN As(2) 1516.5, DAMOS 1352. KN Vs(1) 652.3 and V(3) 429.3, DAMOS 593 and 397 | Project comparison | The final pair recurs locally. The complete witness on Vs 652 supports the partially uncertain \]ja-pa-ra-ṛọ\[ on V 429. Neither supplies a gloss. |
+| Aegean | a-da-ra-ro | control | KN Da 5223+7184+7898+8269.B, DAMOS 1712 | Project comparison | Another local -ra-ro sequence. Its occurrence after a different opening does not by itself establish a productive suffix. |
+
+## Attestations (DAMOS)
+
+| Field | Value |
+|---|---|
+| Occurrences | 2 (2 DAMOS/PTT3 verified) |
+| Sites | Knossos (2) |
+| Tablet series | V(3), Vs(1) |
+| Administrative domains | vessels |
+| Scribal hands | H103, H115 |
+| Tablets | KN Vs(1) 652+5915.3, KN V(3) 429.3 |
+
+The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
+
+## Authorities
+
+| Work | Citation |
+|---|---|
+| DMic I–II | s.v. ja-pa-ra-ro; Vol. I, p. 296 |
+| DMic Supl. 2020 | s.v. ja-pa-ra-ro; p. 136; modification |
+| linearb.xyz | Chadwick & Ventris 1973 |
+
+<!-- END kaphtor:record -->

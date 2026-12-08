@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "792"
 created: 2026-11-04T02:29:02Z
-updated: 2026-11-04T02:29:02Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *ṣhl: 'to shine, gleam'
@@ -36,6 +36,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-SEDonline (semet 798) reconstructs \*ṯ̣VhVl- 'shine'. Ug. ṣhl and JArm., Mnd. ṣhl (HALOT 1007) write \*ṣ; Ug. writes \*ṯ̣ as ẓ or ġ.
+SEDonline (semet 798) reconstructs \*ṯ̣VhVl- 'shine'. Ug. ṣhl and JArm., Mnd. ṣhl (HALOT 1007) reflect \*ṣ; in Ug., \*ṯ̣ is written ẓ or ġ.
 
 <!-- END kaphtor:record -->

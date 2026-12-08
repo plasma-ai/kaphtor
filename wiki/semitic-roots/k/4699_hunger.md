@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "4699"
 created: 2026-11-10T04:32:36Z
-updated: 2026-11-10T04:32:36Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *kpn: 'hunger'
@@ -39,6 +39,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-HALOT 493 asks whether the Hebrew, twice in Job, is an Aramaic loan (Wagner 133). Homonym of 4589 \*kpn 'to cover, veil; to shroud'.
+In HALOT 493, the editors ask whether the Hebrew, twice in Job, is an Aramaic loan (Wagner 133). Homonym of 4589 \*kpn 'to cover, veil; to shroud'.
 
 <!-- END kaphtor:record -->

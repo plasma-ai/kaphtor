@@ -30,7 +30,7 @@
         ],
         "markers": {
           "article": "JA- absent on formula-initial A-DI-KI-TE (vocative/preformative alternation, not definite article; PK Za 11 retains A-KO-A-NE /ha-kōhan/)",
-          "sibilant": "-TI (morphosyntactic 2fs SC -tī on KA-NA-TI rather than Phoenician *ṯ > t: both Hebrew and Phoenician merge *ṯ > š, whereas *ṯ > t and 2fs -tī are northern Israelian Hebrew / Aramaic isoglosses unattested in Phoenician-Punic; Rendsburg 1988, 76 n. 10; 2003, 10–12; 2007, 94; 2021, 11–13)",
+          "sibilant": "-TI (morphosyntactic 2fs SC -tī on KA-NA-TI rather than Phoenician *ṯ > t: both Hebrew and Phoenician have the merger *ṯ > š, whereas *ṯ > t and 2fs -tī are northern Israelian Hebrew / Aramaic isoglosses unattested in Phoenician-Punic; Rendsburg 1988, 76 n. 10; 2003, 10–12; 2007, 94; 2021, 11–13)",
           "mimation": "-MI-NA (enclitic expansion; parallels cultic repetition-with-variation, Rendsburg 2015, 435–463)",
           "diphthong": "-WA-E (*-aya > -ē contracted—the cleanest genuinely Phoenician / northern Canaanite phonological isogloss: Tel Aphek ye-nu, Samaria yn, Gezer qṣ; Rendsburg 2003, 11; 2013, EHLL 1:338–340; Amadasi Guzzo and Rendsburg 2013, 73–74; Rendsburg 2021, 7–10)"
         }
@@ -135,7 +135,7 @@
           "reading": "ʾō Sōkar",
           "gloss": "O Sokar!",
           "confidence": "CANDIDATE",
-          "note": "Hapax in the deity-address slot. O may be the vocative /ʾō/ rather than a prosthetic vowel; Geʿez ʾo- 'O …!' supplies a later structural parallel (Leslau 1987, 1), not proof of the Bronze Age form. SU-QA-RE supplies /sōkar/, SU writing sō, with final E as the dead spelling vowel after /r/. The comparison with Egyptian Skr/Zkr 'Sokar' remains CANDIDATE."
+          "note": "Hapax in the deity-address slot. O may be the vocative /ʾō/ rather than a prosthetic vowel; Geʿez ʾo- 'O …!' is a later structural parallel (Leslau 1987, 1), not proof of the Bronze Age form. SU-QA-RE is read /sōkar/, SU writing sō, with final E as the dead spelling vowel after /r/. The comparison with Egyptian Skr/Zkr 'Sokar' remains CANDIDATE."
         },
         {
           "linear_a": "JA-SA-SA-RA-ME",
@@ -168,7 +168,7 @@
       ],
       "translation": "I make myself a dwelling, O Sokar, in righteousness. So behold my gathering, [in the presence of sacred song].",
       "confidence": "PROBABLE",
-      "notes": "Context: Troullos peak-sanctuary libation formula on stone ladle HM 1545. The first four groups through U-NA-KA-NA-SI are preserved. Only NA-MA and SI-RU survive after the damaged interval; I-PI and final TE are formulaic restorations. O-SU-QA-RE is provisionally parsed as vocative ʾō + Sōkar, with final E as the dead spelling vowel after /r/. Geʿez ʾo- supplies a later structural parallel for the vocative (Leslau 1987, 1), not proof of the Bronze Age form; the Egyptian Sokar identification remains CANDIDATE.",
+      "notes": "Context: Troullos peak-sanctuary libation formula on stone ladle HM 1545. The first four groups through U-NA-KA-NA-SI are preserved. Only NA-MA and SI-RU survive after the damaged interval; I-PI and final TE are formulaic restorations. O-SU-QA-RE is provisionally parsed as vocative ʾō + Sōkar, with final E as the dead spelling vowel after /r/. Geʿez ʾo- is a later structural parallel for the vocative (Leslau 1987, 1), not proof of the Bronze Age form; the Egyptian Sokar identification remains CANDIDATE.",
       "source": {
         "di Mino": [
           "A-TA-I-*301-WA-JA",
@@ -212,7 +212,7 @@
           "reading": "ʾIda",
           "gloss": "of Ida; alternatively, toward Ida",
           "confidence": "PROBABLE",
-          "note": "Preferred as the diptotic genitive in ḏū har ʾIda, 'the One of Mount Ida': compare Ugaritic /ḥāmiyātu ʾugarita/, 'the walls of Ugarit' (Huehnergard 2012, §IV.B.3, p. 40). The older directive analysis 'toward Ida' remains possible, but Ugaritic writes that suffix with consonantal -h /-ah(a)/, so final A alone does not prove it."
+          "note": "Preferred as the diptotic genitive in ḏū har ʾIda, 'the One of Mount Ida': compare Ugaritic /ḥāmiyātu ʾugarita/, 'the walls of Ugarit' (Huehnergard 2012, §IV.B.3, p. 40). The older directive analysis 'toward Ida' remains possible, but in Ugaritic that suffix is written with consonantal -h /-ah(a)/, so final A alone does not prove it."
         },
         {
           "linear_a": "U-NA-KA-NA-SI",
@@ -541,7 +541,7 @@
         },
         {
           "linear_a": "RI-TA-MA",
-          "reading": "Ritmā",
+          "reading": "Ritma",
           "gloss": "personal name, 'broom (bush)'",
           "confidence": "SPECULATIVE",
           "note": "All three signs underdotted (GORILA I 189)."
@@ -551,14 +551,14 @@
           "reading": "nōwē",
           "gloss": "steppe-dweller, (man) of the encampment (qualifier after a personal name), 2",
           "confidence": "SPECULATIVE",
-          "note": "The copie tabulaire joins RỊ-TẠ-MẠ-NU-WI; GORILA's note on .2 allows the divider (GORILA I 189)."
+          "note": "In the copie tabulaire RỊ-TẠ-MẠ-NU-WI stands undivided; GORILA's note on .2 allows the divider (GORILA I 189)."
         },
         {
           "linear_a": "*301-U-RA",
           "reading": "naura",
           "gloss": "Bright (personal name), erased",
           "confidence": "CANDIDATE",
-          "note": "Erased on .2, with no number after it (GORILA I 189). The adjective of √n-w-r: Akkadian nawru 'bright', the Old Babylonian personal name Na-aw-ru-um (CAD N/1, 239, 243). The heading name spells the noun nūr 'light' NU-RA. Rival: naʿar 'servant, retainer' (Heb. נַעַר), which leaves the U unexplained."
+          "note": "Erased on .2, with no number after it (GORILA I 189). The adjective of √n-w-r: Akkadian nawru 'bright', the Old Babylonian personal name Na-aw-ru-um (CAD N/1, 239, 243). In the heading name, the noun nūr 'light' is spelled NU-RA. Rival: naʿar 'servant, retainer' (Heb. נַעַר), under which the U remains unexplained."
         },
         {
           "linear_a": "NA-*21F-NE-MI-NA",
@@ -607,10 +607,10 @@
           "note": "Broken after the fraction."
         }
       ],
-      "translation": "Šū-nūraya · ration · grain and he-goat: Ritmā the steppe-dweller 2; ⟦Naura⟧; nẖnm-oil 1; Šakūtu ½; Barān 1; Asīya ⅔; the bowl 1; first quality: pigs 2 ⅙[…]",
+      "translation": "Šū-nūraya · ration · grain and he-goat: Ritma the steppe-dweller 2; ⟦Naura⟧; nẖnm-oil 1; Šakūtu ½; Barān 1; Asīya ⅔; the bowl 1; first quality: pigs 2 ⅙[…]",
       "confidence": "SPECULATIVE",
       "status": "incomplete",
-      "notes": "A list of persons with grain and he-goat under *47-NU-RA-JA Šū-nūraya, on a palimpsest; HT 115b repeats the frame with TI-NU-JA · NU-WI. *301-U-RA is erased on .2; the copie tabulaire joins RỊ-TẠ-MẠ-NU-WI, and GORILA's note on .2 allows the divider; the tablet breaks after SU 2 ⅙ (GORILA I, 188–91).",
+      "notes": "A list of persons with grain and he-goat under *47-NU-RA-JA Šū-nūraya, on a palimpsest; HT 115b repeats the frame with TI-NU-JA · NU-WI. *301-U-RA is erased on .2; in the copie tabulaire RỊ-TẠ-MẠ-NU-WI stands undivided, and GORILA's note on .2 allows the divider; the tablet breaks after SU 2 ⅙ (GORILA I, 188–91).",
       "source": {
         "di Mino": [
           "*47-NU-RA-JA",
@@ -639,7 +639,7 @@
       "words": [
         {
           "linear_a": "JA-TA-I-*301-U-JA",
-          "reading": "yatainawuya",
+          "reading": "yatainawaya",
           "gloss": "he makes himself a dwelling",
           "confidence": "CANDIDATE",
           "note": "A-TA-I-*301-WA-JA, the formula verb, in the third person: JA- the 3ms prefix ya- for the 1cs ʾa-, -U-JA for -WA-JA, U for WA as in QE-RA₂-U (HT 1, HT 95) beside QA-RA₂-WA (HT 86a). tG of √n-w-y, *301 read na. Rival: a spelling of the first-person form (Karetsou, Godart and Olivier 1985, 128)."
@@ -647,7 +647,7 @@
       ],
       "translation": "He makes himself a dwelling.",
       "confidence": "CANDIDATE",
-      "notes": "AP Za 1 (HM 2478) is a square libation table of serpentine with a round basin and a small hollow at each corner, from the Villa at Apodoulou, MM III–LM I (GORILA IV, 2–3; Younger 2023). Its six signs run along one side below the rim, over an incised line that the tables KN Za 18, PS Za 2 and VRY Za 1 also carry (Karetsou, Godart and Olivier 1985, 98 n. 26). This one word is whole. A divider follows it, and the stone breaks off after the divider. Before JA the surface is worn, so the stone does not show whether the text began there, and it is chipped below I. Most inscribed libation vessels come from sanctuaries, and this one from a house, as at Knossos and Prasa (Steele 2024, 104).\n\nJA-TA-I-*301-U-JA is the opening verb of the libation formula, A-TA-I-*301-WA-JA, with its first and fifth signs changed (Thomas 2020, 3). /yatainawuya/ 'he makes himself a dwelling' takes JA- as the 3ms prefix ya-, where eleven vessels at five sanctuaries have the 1cs ʾa-: the tG of √n-w-y, denominative from nāweh 'abode', with *301 read na (di Mino, Ya Diktu). -U-JA spells the formula's -WA-JA, as QE-RA₂-U (HT 1, HT 95) stands beside QA-RA₂-WA (HT 86a; Karetsou, Godart and Olivier 1985, 128; Thomas 2020, 3–4 n. 5). 1 Samuel has such a verb in two persons: wə-hitnabbîtā 'you will make yourself a prophet' (1 Sam 10:6) and, four verses on, wayyitnabbēʾ bətôkām 'and he made himself a prophet among them' (1 Sam 10:10). In its simple stem the root has the 3ms yinweh (Hab 2:5; HALOT 678, the sense in doubt). In Linear A, JA- opens the third-person verbs JA-PA-QA yapqaḥ 'he opens' (PK Za 11, PK Za 12) and JA-KI-SI-KI-NU yaksīkin 'may he cover you' (ARKH Zf 9).\n\nOfferer or god, the subject is lost with the rest of the text. Elsewhere the formula speaks as the worshipper, and PK Za 11 passes from the first person to the third within one prayer, from A-TA-I-*301-WA-E 'I make myself a dwelling' to I-NA-JA-PA-QA 'behold, he opens'. As a prefix form it can also be a wish, 'may he make himself a dwelling'. Nāweh is the abode of a household as well as of a god: û-nəwēh ṣaddîqîm yəbārēk 'and the abode of the righteous he blesses' (Prov 3:33; HALOT 678) beside nəwēh qodšekā 'your holy abode' (Exod 15:13).\n\nRivals: the editors and Duhoux take the form for a spelling of the first-person verb, JA- for A- as JA-SA-SA-RA-ME stands beside A-SA-SA-RA-ME (Karetsou, Godart and Olivier 1985, 128; Duhoux 1992, 67). Thomas takes JA- and A-, -U- and -WA- for the same affixes and notes that the break hides whatever conditioned the change (2020, 3). Duhoux's sense for the verb is 'gift, give', which Davis reports (2026, 77). One attestation.",
+      "notes": "AP Za 1 (HM 2478) is a square libation table of serpentine with a round basin and a small hollow at each corner, from the Villa at Apodoulou, MM III–LM I (GORILA IV, 2–3; Younger 2023). Its six signs run along one side below the rim, over an incised line that the tables KN Za 18, PS Za 2 and VRY Za 1 also carry (Karetsou, Godart and Olivier 1985, 98 n. 26). This one word is whole. A divider follows it, and the stone breaks off after the divider. Before JA the surface is worn, so the stone does not show whether the text began there, and it is chipped below I. Most inscribed libation vessels come from sanctuaries, and this one from a house, as at Knossos and Prasa (Steele 2024, 104).\n\nJA-TA-I-*301-U-JA is the opening verb of the libation formula, A-TA-I-*301-WA-JA, with its first and fifth signs changed (Thomas 2020, 3). /yatainawaya/ 'he makes himself a dwelling' takes JA- as the 3ms prefix ya-, where eleven vessels at five sanctuaries have the 1cs ʾa-: the tG of √n-w-y, denominative from nāweh 'abode', with *301 read na (di Mino, Ya Diktu). -U-JA spells the formula's -WA-JA, as QE-RA₂-U (HT 1, HT 95) stands beside QA-RA₂-WA (HT 86a; Karetsou, Godart and Olivier 1985, 128; Thomas 2020, 3–4 n. 5). 1 Samuel has such a verb in two persons: wə-hitnabbîtā 'you will make yourself a prophet' (1 Sam 10:6) and, four verses on, wayyitnabbēʾ bətôkām 'and he made himself a prophet among them' (1 Sam 10:10). In its simple stem the root has the 3ms yinweh (Hab 2:5; HALOT 678, the sense in doubt). In Linear A, JA- opens the third-person verbs JA-PA-QA yapqaḥ 'he opens' (PK Za 11, PK Za 12) and JA-KI-SI-KI-NU yaksīkin 'may he cover you' (ARKH Zf 9).\n\nOfferer or god, the subject is lost with the rest of the text. Elsewhere the formula speaks as the worshipper, and PK Za 11 passes from the first person to the third within one prayer, from A-TA-I-*301-WA-E 'I make myself a dwelling' to I-NA-JA-PA-QA 'behold, he opens'. As a prefix form it can also be a wish, 'may he make himself a dwelling'. Nāweh is the abode of a household as well as of a god: û-nəwēh ṣaddîqîm yəbārēk 'and the abode of the righteous he blesses' (Prov 3:33; HALOT 678) beside nəwēh qodšekā 'your holy abode' (Exod 15:13).\n\nRivals: the editors and Duhoux take the form for a spelling of the first-person verb, JA- for A- as JA-SA-SA-RA-ME stands beside A-SA-SA-RA-ME (Karetsou, Godart and Olivier 1985, 128; Duhoux 1992, 67). Thomas takes JA- and A-, -U- and -WA- for the same affixes and notes that the break hides whatever conditioned the change (2020, 3). Duhoux's sense for the verb is 'gift, give', which Davis reports (2026, 77). One attestation.",
       "source": {
         "di Mino": [
           "JA-TA-I-*301-U-JA"
@@ -717,7 +717,7 @@
       ],
       "translation": "E:‘[…]—May she/you answer—[…]—in righteousness.’ TI: ‘[…]—May you (f.) answer—[…]—in righteousness.’",
       "confidence": "CANDIDATE",
-      "notes": "The Dictaean table carries the sentence that IO Za 6 writes on Iouktas, in the same three groups: TA-NA-I-*301-U-TI-NU · I-NA-TA-I-ZU-DI-SI-KA · JA-SA-SA-RA-ME, 'May you answer us, my Anat, Breast of Libation, in righteousness.' Here the middle group is broken at its start and ends -JA-(TI/E), where IO Za 6 has the goddess's name and title. Karetsou, Godart and Olivier take PS Za 2.2 for a variant of the libation tables' secondary formula, with IO Za 6 its finest example, and line 1 for a hasty inscription from another engraver's tool (1985, 118, 134, 137).\n\nWith *301 = NA, TA-NA-I-*301-(TI/E) is the N-stem of √ʿ-n-y 'answer', the bare form of IO Za 6's verb, without the indicative -u, the 2fs clitic -tī and the object -n(u) 'us'. Read with E, it is tanʿanē, 'may she answer' or 'may you answer': final -e comes from the III-y stem, and TA- leaves the person open. As a 3fs it is the verb Ugarit sets on Anat, the verb of her name: w tʿn btlt ʿnt 'and the Virgin Anat answered' (KTU 1.6 IV 21; DULAT 169). Hebrew has the wish in the jussive, yaʿankā YHWH bəyôm ṣārāh 'may YHWH answer you in the day of distress' (Ps 20:2). The Hebrew N-stem imperfect ends as the E form does, yēʿāneh, and in it a god lets himself be moved to answer: ʾănî YHWH naʿăneh-lô bî 'I, YHWH, will let myself be moved to answer him' (Ezek 14:7; HALOT 852). Hebrew has the plea in one word, ʿănēnî 'answer me' (Ps 86:1). Read with TI, as in GORILA, the verb is tanaʿʿīnā-tī 'may you (f.) answer', the 2fs marked by its clitic.\n\nJA-SA-SA-RA-ME, yaššaram 'in righteousness', closes the sentence, as at Iouktas, Troullos and Palaikastro. The Psalter prays with both words: beʾĕmunātəkā ʿănēnî bəṣidqātekā 'in your faithfulness answer me, in your righteousness' (Ps 143:1), and bəṣedeq taʿănēnû 'in righteousness you answer us' (Ps 65:6).\n\nThe middle group's ]JA-TI stands beside JA-TI-*321[ of IO Za 7, which follows the formula's first word there, and JA-TI-TU-KU, twice on LA Zb 1 (Karetsou, Godart and Olivier 1985, 140).",
+      "notes": "The Dictaean table carries the sentence on IO Za 6 from Iouktas, in the same three groups: TA-NA-I-*301-U-TI-NU · I-NA-TA-I-ZU-DI-SI-KA · JA-SA-SA-RA-ME, 'May you answer us, my Anat, Breast of Libation, in righteousness.' Here the middle group is broken at its start and ends -JA-(TI/E), where IO Za 6 has the goddess's name and title. Karetsou, Godart and Olivier take PS Za 2.2 for a variant of the libation tables' secondary formula, with IO Za 6 its finest example, and line 1 for a hasty inscription from another engraver's tool (1985, 118, 134, 137).\n\nWith *301 = NA, TA-NA-I-*301-(TI/E) is the N-stem of √ʿ-n-y 'answer', the bare form of IO Za 6's verb, without the indicative -u, the 2fs clitic -tī and the object -n(u) 'us'. Read with E, it is tanʿanē, 'may she answer' or 'may you answer': final -e comes from the III-y stem, and with TA- the person remains open. As a 3fs it is the verb used of Anat at Ugarit, the verb of her name: w tʿn btlt ʿnt 'and the Virgin Anat answered' (KTU 1.6 IV 21; DULAT 169). Hebrew has the wish in the jussive, yaʿankā YHWH bəyôm ṣārāh 'may YHWH answer you in the day of distress' (Ps 20:2). The Hebrew N-stem imperfect ends as the E form does, yēʿāneh, and in it a god lets himself be moved to answer: ʾănî YHWH naʿăneh-lô bî 'I, YHWH, will let myself be moved to answer him' (Ezek 14:7; HALOT 852). Hebrew has the plea in one word, ʿănēnî 'answer me' (Ps 86:1). Read with TI, as in GORILA, the verb is tanaʿʿīnā-tī 'may you (f.) answer', the 2fs marked by its clitic.\n\nJA-SA-SA-RA-ME, yaššaram 'in righteousness', closes the sentence, as at Iouktas, Troullos and Palaikastro. The psalmist prays with both words: beʾĕmunātəkā ʿănēnî bəṣidqātekā 'in your faithfulness answer me, in your righteousness' (Ps 143:1), and bəṣedeq taʿănēnû 'in righteousness you answer us' (Ps 65:6).\n\nThe middle group's ]JA-TI stands beside JA-TI-*321[ of IO Za 7, which follows the formula's first word there, and JA-TI-TU-KU, twice on LA Zb 1 (Karetsou, Godart and Olivier 1985, 140).",
       "source": {
         "di Mino": [
           "TA-NA-I-*301-(TI/E)",
@@ -941,8 +941,8 @@
           "confidence": "CONFIRMED"
         }
       ],
-      "translation": "ʿAbrān · qaṭara(?) · *516: grain 40¾; U-oil 4; figs 2 1/10.",
-      "notes": "Heading A-PA-RA-NE · QA-*118-RA-RE · *516 over grain 40¾, U-oil 4 and figs 2 K (K = 1/10). A-PA-RA-NE also heads HT96a, where A-*123-TE stands in the slot of QA-*118-RA-RE. QA-*118-RA-RE = qaṭara (√q-ṭ-r 'to burn incense'), contingent on *118 = ṭa; the commodities include no aromatic. .4–6 are blank over an erasure, with an erased group and traces on .5 (GORILA I 157).",
+      "translation": "ʿAbrān · the incense offering · account: grain 40¾; U-oil 4; figs 2 1/10.",
+      "notes": "Heading A-PA-RA-NE · QA-*118-RA-RE · *516 over grain 40¾, U-oil 4 and figs 2 K (K = 1/10). A-PA-RA-NE also heads HT96a, where A-*123-TE stands in the slot of QA-*118-RA-RE. QA-*118-RA-RE is qaṭar- 'incense', √q-ṭ-r, with *118 for ṭa. The commodities are grain, oil and figs, the matter of an offering burned, as the cereal offering of fine flour and oil goes up in smoke with its frankincense (Lev 2:1–2). .4–6 are blank over an erasure, with an erased group and traces on .5 (GORILA I 157).",
       "source": {
         "di Mino": [
           "A-PA-RA-NE",
@@ -1306,7 +1306,7 @@
           "reading": "tummī",
           "gloss": "my wholeness (noun *tumm- + 1cs -ī)",
           "confidence": "CANDIDATE",
-          "note": "Normalized TU-ME-I follows GORILA/Valério; Younger regards only TU as secure and questions whether the remaining traces form this group. ME is partial and I survives as three prong tops at the broken corner (GORILA IV 25). PK Za 14 ]-TU-ME-I · JA-SA-SA-[ secures the end of the group. If correct, Hebrew תֻּמִּי tummī 'my wholeness/integrity' (Ps 7:9; 26:1) supplies the exact nominal shape. 'Wholeness' preserves √t-m-m 'complete, without defect' while distinguishing it from the following √y-š-r 'uprightness/righteousness.' The imperative alternative 'be made whole!' is secondary."
+          "note": "Normalized TU-ME-I follows GORILA/Valério; Younger regards only TU as secure and questions whether the remaining traces form this group. ME is partial and I survives as three prong tops at the broken corner (GORILA IV 25). PK Za 14 ]-TU-ME-I · JA-SA-SA-[ secures the end of the group. If correct, Hebrew תֻּמִּי tummī 'my wholeness/integrity' (Ps 7:9; 26:1) has the exact nominal shape. 'Wholeness' preserves √t-m-m 'complete, without defect' while distinguishing it from the following √y-š-r 'uprightness/righteousness.' The imperative alternative 'be made whole!' is secondary."
         },
         {
           "linear_a": "JA-SA[…]",
@@ -1428,12 +1428,12 @@
           "reading": "ḥayyā",
           "gloss": "Living One",
           "confidence": "CANDIDATE",
-          "note": "A-JA is complete in GORILA V, 64–65. Mari writes West Semitic ḥaya \"lives\" as both ha-ia- and a-ia-, and Alalakh VII alternates a-ia-/ha-ia- in the same name; Weeden (2009, 96–100) suggests that a-ia- may reproduce an unrepresented /ḥ/. The Mesopotamian god Haya is independently written dḫa-ià and invoked in the Old Babylonian Hymn to Haia for Rim-Sin (ETCSL 2.6.9.2; line 59 links him with the petition \"Give me life!\"). /ḥayyā/ 'the Living One' closes the prayer as the one addressed. Rival: Davis's 'much', of the oil (2026, 210)."
+          "note": "A-JA is complete in GORILA V, 64–65. At Mari, West Semitic ḥaya \"lives\" is written as both ha-ia- and a-ia-, and in Alalakh VII texts a-ia- and ha-ia- alternate within the same name; Weeden (2009, 96–100) suggests that a-ia- may reproduce an unrepresented /ḥ/. The Mesopotamian god Haya is independently written dḫa-ià and invoked in the Old Babylonian Hymn to Haia for Rim-Sin (ETCSL 2.6.9.2; in line 59 he is linked with the petition \"Give me life!\"). /ḥayyā/ 'the Living One' closes the prayer as the one addressed. Rival: Davis's 'much', of the oil (2026, 210)."
         }
       ],
       "translation": "I make myself a dwelling, O Šumāt, with olives. So, behold my gathering of oil, Living One!",
       "confidence": "CANDIDATE",
-      "notes": "SY Za 2 (HM 3429) is a square libation table of serpentine from Building U, room 8, of the sanctuary at Kato Syme, MM IIIB–LM I (GORILA V, 64–65; Muhly and Olivier 2008, 203–5; Younger 2023). Line a runs across the top: the verb, a divider, JA-SU-MA-TU, the olive sign and a second divider. Down the right side, line b has U-NA-KA-NA-SI and the oil sign, its last two signs touching (GORILA V, 65). A-JA stands alone at the left corner, and the fourth side is blank. Each logogram follows its word with no divider and no numeral.\n\nOLIV stands where the formula has JA-SA-SA-RA-ME, and OLE where it has I-PI-NA-MA SI-RU-TE (Davis 2026, 207–8). JA-SA-SA-RA-ME is yaššaram 'in righteousness', an adverbial accusative, and the olives take its place and its case: 'I make myself a dwelling, O Šumāt, with olives'. KA-NA-SI kanāsī 'my gathering' is a verbal noun, and the oil is its object, as in ʿēt kənôs ʾăbānîm 'a time of gathering stones' (Eccl 3:5) and ʾispû yayin wəqayiṣ wəšemen 'gather wine and summer fruit and oil' (Jer 40:10). Fruit comes first and its oil second, the order of ʾattâ tidrōk-zayit wəlōʾ-tāsûk šemen 'you will tread the olive and not anoint yourself with oil' (Mic 6:15).\n\nKTU 1.119 presents oil in a prayer with the same particle, hn šmn šlm bʿl 'behold the pure oil of Baal', and a libation follows, mtk mlkm rỉšyt (1.119:24–25; DULAT 592, 816). Jacob pours both on a stone: wayyassēk ʿālêhā nesek wayyiṣōq ʿālêhā šāmen 'he poured a libation on it and poured oil on it' (Gen 35:14). In Nehemiah the storerooms for first fruits and tithes are there liknôs 'to gather' (12:44), and Judah brings them the tithe of oil (13:12).\n\nKato Syme cannot be reached in winter, so Davis takes the olives for early green ones, a first-fruits offering brought in autumn before the pressing (2026, 208–9). Ugaritic sets dm zt ḫrpnt 'juice of autumnal olive' (KTU 1.114:31) against zt mm 'winter olive' (KTU 2.89:19; DULAT 984). A-JA ḥayyā 'the Living One' closes the prayer as the one addressed.\n\nRivals: Duhoux reads the olive sign as RE and the second word as a dedicant's name, JA-SU-MA-TU-RE (1992, 78), and Finkelberg reads jasumature, 'a proper name?' (1990, 64). Olivier grants that a logogram is strange on a libation table and that the sign could be an elaborate RE, as on KO Za 1; the oil sign at the end of line b decided GORILA's editors (Muhly and Olivier 2008, 205). Davis takes JA-SU-MA-TU for the dedicant, the olives for the gift and the second clause for a request of 'much oil', A-JA 'much' (2026, 208–10). For Younger the text blends administrative information with the formula (2023).\n\nOn first fruits Harrison quotes Aristotle: 'the most ancient sacrifices and meetings seem to be as it were offerings of first-fruits after the gathering in of the various harvests' (Prolegomena, 82).",
+      "notes": "SY Za 2 (HM 3429) is a square libation table of serpentine from Building U, room 8, of the sanctuary at Kato Syme, MM IIIB–LM I (GORILA V, 64–65; Muhly and Olivier 2008, 203–5; Younger 2023). Line a runs across the top: the verb, a divider, JA-SU-MA-TU, the olive sign and a second divider. Down the right side, line b has U-NA-KA-NA-SI and the oil sign, its last two signs touching (GORILA V, 65). A-JA stands alone at the left corner, and the fourth side is blank. Each logogram follows its word with no divider and no numeral.\n\nOLIV stands where the formula has JA-SA-SA-RA-ME, and OLE where it has I-PI-NA-MA SI-RU-TE (Davis 2026, 207–8). JA-SA-SA-RA-ME is yaššaram 'in righteousness', an adverbial accusative, and the olives take its place and its case: 'I make myself a dwelling, O Šumāt, with olives'. KA-NA-SI kanāsī 'my gathering' is a verbal noun, and the oil is its object, as in ʿēt kənôs ʾăbānîm 'a time of gathering stones' (Eccl 3:5) and ʾispû yayin wəqayiṣ wəšemen 'gather wine and summer fruit and oil' (Jer 40:10). Fruit comes first and its oil second, the order of ʾattâ tidrōk-zayit wəlōʾ-tāsûk šemen 'you will tread the olive and not anoint yourself with oil' (Mic 6:15).\n\nKTU 1.119 has oil in a prayer with the same particle, hn šmn šlm bʿl 'behold the pure oil of Baal', and a libation follows, mtk mlkm rỉšyt (1.119:24–25; DULAT 592, 816). Jacob pours both on a stone: wayyassēk ʿālêhā nesek wayyiṣōq ʿālêhā šāmen 'he poured a libation on it and poured oil on it' (Gen 35:14). In Nehemiah the storerooms for first fruits and tithes are there liknôs 'to gather' (12:44), and Judah brings them the tithe of oil (13:12).\n\nKato Syme cannot be reached in winter, so Davis takes the olives for early green ones, a first-fruits offering brought in autumn before the pressing (2026, 208–9). In Ugaritic, dm zt ḫrpnt 'juice of autumnal olive' (KTU 1.114:31) contrasts with zt mm 'winter olive' (KTU 2.89:19; DULAT 984). A-JA ḥayyā 'the Living One' closes the prayer as the one addressed.\n\nRivals: Duhoux reads the olive sign as RE and the second word as a dedicant's name, JA-SU-MA-TU-RE (1992, 78), and Finkelberg reads jasumature, 'a proper name?' (1990, 64). Olivier grants that a logogram is strange on a libation table and that the sign could be an elaborate RE, as on KO Za 1; the oil sign at the end of line b decided GORILA's editors (Muhly and Olivier 2008, 205). Davis takes JA-SU-MA-TU for the dedicant, the olives for the gift and the second clause for a request of 'much oil', A-JA 'much' (2026, 208–10). For Younger the text blends administrative information with the formula (2023).\n\nOn first fruits Harrison quotes Aristotle: 'the most ancient sacrifices and meetings seem to be as it were offerings of first-fruits after the gathering in of the various harvests' (Prolegomena, 82).",
       "source": {
         "di Mino": [
           "A-TA-I-*301-WA-JA",
@@ -1546,7 +1546,7 @@
       ],
       "translation": "This bowl, a dove—O Athirat, righteous is (thy) grace, [Radiant One].",
       "confidence": "CANDIDATE",
-      "notes": "Context: ritual text painted inside a mended short conical cup; no numerals.\n\nGORILA IV, 125 begins directly with complete A-KA-NU-ZA-TI and marks no opening lacuna, so there is no positive evidence for a lost word before A-KA-NU. Gordon segments that continuous group as A-KA-NU | ZA-TI. ZA-TI may be /zāt/ 'this' (historically perhaps /zāʾt/), with TI spelling final /t/ and a nonphonemic support vowel. Hebrew zō(ʾ)t supplies the lexical parallel. Phoenician ʾGN is feminine, and FK D 35 hʾgn hz 'this bowl' supplies the closest structural parallel (Krahmalkov 2000, 31). Its postposed Semitic order is rendered naturally in English as 'this bowl.' The rival /ḏāti/ 'of' fits less well: its final /i/ is a live genitive ending, and the agreement frame it needs is absent. The segmentation remains CANDIDATE: ZA-TI is a hapax, SigLA reads ZE rather than ZA, and final TI = /t/ is not independently established. DU-RA-RE is durār 'dove', Hebrew dərôr, a bird (HALOT, 230), the offering a votary holds out beside the Knossian Dove Goddess (Evans, PoM II 337, 339); the cups lay above the crypt of the dove vase (PoM I 587). The dove is the Goddess's bird: on the Knossian shrine columns doves are \"the outward and visible sign of the divine presence\" (Evans, PoM I 222); in Syria the dove is her symbol and her messenger, and the dove goddess appears in Crete, Cyprus and Mycenae from the mid-second millennium (Winter in Keel 1977, 52, 74, 76); doves attend Tanit (Dever 2005, 232). The dərôr is also a bird of purification: the leper is cleansed with two clean birds, one slaughtered into an earthenware vessel over living water (Lev 14:4–7), which the Mishnah names ṣippŏrîm dərôr (m. Negaʿim 14:1); doves are the purification offering after childbirth (Lev 12:6–8), as Ugaritic ynt and tr are offered (Milgrom 1991, 758). A Nabataean inscription from Petra begins [d]nh ʾgnʾ dy qrb, 'This is the basin which ... offered,' and proceeds to the deity and bšlm šlm, 'in peace, peace' (CIS II 423b; Milik 1972, 109; Alpass 2013, 102 no. 16); it supports the vessel–deity–blessing frame but contains an explicit dedication verb. JA-SA-RA | A-NA-NE puts the predicate first, as kî-yāšār dəbar-YHWH 'for righteous is the word of YHWH' (Ps 33:4) and kî-yāšār YHWH (Ps 92:16). The final group is WI-PI-[·] (GORILA IV, 125), one sign after PI, written with WI and PI at about twice the height of the other signs, across both lines; its first stroke survives and the surface beyond is blank (GORILA IV, 124). It is restored WI-PI-[JA], wipiya(t) 'Radiant One', √w-p-y, the feminine -t unwritten as in A-ZU-RA (Astour 1966, 314–315). For the incantation-bowl parallel (Marinatos 1951, 41; Franceschetti 1990, 40–41), see KN Zc 6.",
+      "notes": "Context: ritual text painted inside a mended short conical cup; no numerals.\n\nGORILA IV, 125 begins directly with complete A-KA-NU-ZA-TI and marks no opening lacuna, so there is no positive evidence for a lost word before A-KA-NU. Gordon segments that continuous group as A-KA-NU | ZA-TI. ZA-TI may be /zāt/ 'this' (historically perhaps /zāʾt/), with TI spelling final /t/ and a nonphonemic support vowel. Hebrew zō(ʾ)t is the lexical parallel. Phoenician ʾGN is feminine, and FK D 35 hʾgn hz 'this bowl' is the closest structural parallel (Krahmalkov 2000, 31). Its postposed Semitic order is rendered naturally in English as 'this bowl.' The rival /ḏāti/ 'of' fits less well: its final /i/ is a live genitive ending, and the agreement frame it needs is absent. The segmentation remains CANDIDATE: ZA-TI is a hapax, SigLA reads ZE rather than ZA, and final TI = /t/ is not independently established. DU-RA-RE is durār 'dove', Hebrew dərôr, a bird (HALOT, 230), the offering a votary holds out beside the Knossian Dove Goddess (Evans, PoM II 337, 339); the cups lay above the crypt of the dove vase (PoM I 587). The dove is the Goddess's bird: on the Knossian shrine columns doves are \"the outward and visible sign of the divine presence\" (Evans, PoM I 222); in Syria the dove is her symbol and her messenger, and the dove goddess appears in Crete, Cyprus and Mycenae from the mid-second millennium (Winter in Keel 1977, 52, 74, 76); doves attend Tanit (Dever 2005, 232). The dərôr is also a bird of purification: the leper is cleansed with two clean birds, one slaughtered into an earthenware vessel over living water (Lev 14:4–7), which in the Mishnah are called ṣippŏrîm dərôr (m. Negaʿim 14:1); doves are the purification offering after childbirth (Lev 12:6–8), as Ugaritic ynt and tr are offered (Milgrom 1991, 758). A Nabataean inscription from Petra begins [d]nh ʾgnʾ dy qrb, 'This is the basin which ... offered,' and proceeds to the deity and bšlm šlm, 'in peace, peace' (CIS II 423b; Milik 1972, 109; Alpass 2013, 102 no. 16); it supports the vessel–deity–blessing frame but contains an explicit dedication verb. In JA-SA-RA | A-NA-NE the predicate comes first, as in kî-yāšār dəbar-YHWH 'for righteous is the word of YHWH' (Ps 33:4) and kî-yāšār YHWH (Ps 92:16). The final group is WI-PI-[·] (GORILA IV, 125), one sign after PI, written with WI and PI at about twice the height of the other signs, across both lines; its first stroke survives and the surface beyond is blank (GORILA IV, 124). It is restored WI-PI-[JA], wipiya(t) 'Radiant One', √w-p-y, the feminine -t unwritten as in A-ZU-RA (Astour 1966, 314–315). For the incantation-bowl parallel (Marinatos 1951, 41; Franceschetti 1990, 40–41), see KN Zc 6.",
       "source": {
         "Gordon 1966": [
           "A-KA-NU"
@@ -1803,7 +1803,7 @@
       ],
       "translation": "Merchants owed, of Ummī-naśiʾ: the man of Ušu 1, Mītu 1, Kurmu 1, Maruʾ 1, Kubānu 1, Tuʿluma 1, the Udumite 1, Mīru-darār 1, Teyar 1, Nadr 1. Total: 10. Šata: Kukkadal 1, the Kushite woman 1, Ḏā-Mīnu 1, Ḏā-naquddi 1, Qidaru 1.",
       "confidence": "CANDIDATE",
-      "notes": "Page tablet HM 1364, 6.7 × 10.9 × 0.8 cm and pierced at the lower edge, from room 9 of the Casa del Lebete, LM IB (GORILA I, 196–97). HT Scribe 9 wrote it, and wrote HT 87 from room 7, which shares MA-KA-RI-TE, *21F-TU-NE and DI-KI-SE with it (Montecchi 2010, 23). Six lines hold the first list, a ruling closes it, and three lines hold the second; line 2 is written over an erasure. No logogram stands on the tablet: each entry is a word and the numeral 1.\n\nThree words without a numeral form the heading, MA-KA-RI-TE · KI-RO · U-MI-NA-SI, and the ten entries of 1 from U-SU to NA-DA-RE make KU-RO 10. KI-RO 'owed' heads a list of people here as on HT 88 and HT 94b. Schoep compares Linear B o-pe-ro, which books missing men, as in a-ke-re-wa VIR 10 o-pe-ro VIR 6 on PY Ac 1277 (2002, 151 n. 216, 164). U-MI-NA-SI stands outside the count and heads HT 28b as well, so it is a different kind of word from the names listed below it (Schoep 2002, 169). Ummī-naśiʾ is the debtor: she owes ten merchants, and each is entered by name.\n\nUgarit counts its merchants the same way. Guild lists enter mkrm beside khnm 'priests' and qdšm (KTU 4.36:4; 4.38:3), and DULAT cites ʿšr mkrm 'ten merchants' (KTU 4.137:5; 4.173:3; 4.174:4), ṯlṯ ʿšr mkrm 'thirteen merchants' (KTU 4.163:7) and spr mkrm 'list of traders' (KTU 4.263:1), the group of ten and the roster of this tablet (DULAT 537; Tropper 2000, 397). Merchants there carry their town, mkr of a place (KTU 4.369:2), and KTU 4.27 counts men town by town, bir 5, uškn 4, ar 18, under a line that writes ġr mrkm: DULAT emends it to 'total of merchants' (321, 537), and Tropper, who holds the emendation not compelling, still takes mkrm for the word counted (2000, 59, 399). So U-SU 'the man of Ušu', mainland Tyre, and U-DI-MI 'the Udumite' do here. Egyptian borrowed the word as mkr.j 'merchant' (Hoch no. 223). TE writes the -t of a class noun, as the Akkadian collective tamkārūtu 'merchants' (CAD T 141).\n\nSix of the fifteen names recur as men's names in Linear B at Knossos: U-SU u-su (KN V 7512), TE-JA-RE te-ja-ro (KN V 479), NA-DA-RE no-da-ro (KN As 609), KU-KU-DA-RA ku-ka-da-ro (KN Uf 836), DA-MI-NU da-mi-ni-jo (KN Da 1116 and the D series), KI-DA-RO ki-da-ro (KN E 842); MA-RU compares with ma-ro, a herdsman at Pylos (PY Cn 328), ]ma-ro at Knossos (KN Dc 1148; V 7513) and ma-ro-ne (KN Fh 347; DMic I 426–27). KN V 479 is a roster of the same kind, men's names each followed by 1, te-ja-ro among them (DMic II, s.v.). Schoep tabulates four of the pairs (2002, 155), and Davis draws on TE-JA-RE, NA-DA-RE and KI-DA-RO for the sounds of Linear A t and d (2026, 104, 118–19). Semitic names stand beside origin labels and one Hurrian name, Kukkadal.\n\nBelow the ruling SA-TA heads five names at 1 each with no total, and side b opens a third list of two names under *21F-TU-NE ḫatun. Packard took SA-TA and *21F-TU-NE for sub-headings with two words of the main heading understood in each, and set them in the word class of KI-RO or U-MI-NA-SI, since *21F-TU-NE stands beside MA-KA-RI-TE in the heading of HT 87 (1974, 39, 46–47); Schoep sees no reason to subordinate them, since a word without a numeral is a heading by a formal criterion (2002, 71 n. 22). SA-TA is Šata, a second party in the place Ummī-naśiʾ holds above, and KI-DA-RO, the personal name Qidaru, is the last of his list.\n\nRivals: Gordon indexed ma-ka-we-te and mi-na-ne as personal names and read na-da-re and pa-ya-re in line 5 as Egyptian names in Re (1966, 38–39), with mi-ru-su-ra-re for MI-RU-TA-RA-RE (1975, 157 n. 29). For Younger SA-TA, *21F-TU-NE and MA-KA-RI-TE 'may be regions or people supplying personnel' (2023), and Hogan holds that HT 87 and HT 117a 'may list people by name and not reflect any \"transaction\" function' (2026, 88). makritu 'red', of wool, suits a commodity and no roster of men (CAD M/1 138).",
+      "notes": "Page tablet HM 1364, 6.7 × 10.9 × 0.8 cm and pierced at the lower edge, from room 9 of the Casa del Lebete, LM IB (GORILA I, 196–97). HT Scribe 9 wrote it, and wrote HT 87 from room 7, which shares MA-KA-RI-TE, *21F-TU-NE and DI-KI-SE with it (Montecchi 2010, 23). Six lines hold the first list, a ruling closes it, and three lines hold the second; line 2 is written over an erasure. No logogram stands on the tablet: each entry is a word and the numeral 1.\n\nThree words without a numeral form the heading, MA-KA-RI-TE · KI-RO · U-MI-NA-SI, and the ten entries of 1 from U-SU to NA-DA-RE make KU-RO 10. KI-RO 'owed' heads a list of people here as on HT 88 and HT 94b. Schoep compares Linear B o-pe-ro, which is used for missing men, as in a-ke-re-wa VIR 10 o-pe-ro VIR 6 on PY Ac 1277 (2002, 151 n. 216, 164). U-MI-NA-SI stands outside the count and heads HT 28b as well, so it is a different kind of word from the names listed below it (Schoep 2002, 169). Ummī-naśiʾ is the debtor: she owes ten merchants, and each is entered by name.\n\nAt Ugarit, merchants are counted the same way. Guild lists record mkrm beside khnm 'priests' and qdšm (KTU 4.36:4; 4.38:3), and DULAT cites ʿšr mkrm 'ten merchants' (KTU 4.137:5; 4.173:3; 4.174:4), ṯlṯ ʿšr mkrm 'thirteen merchants' (KTU 4.163:7) and spr mkrm 'list of traders' (KTU 4.263:1), the group of ten and the roster of this tablet (DULAT 537; Tropper 2000, 397). Merchants there carry their town, mkr of a place (KTU 4.369:2), and KTU 4.27 lists men town by town, bir 5, uškn 4, ar 18, under a line that reads ġr mrkm: DULAT emends it to 'total of merchants' (321, 537), and Tropper, who holds the emendation not compelling, still takes mkrm for the word counted (2000, 59, 399). So U-SU 'the man of Ušu', mainland Tyre, and U-DI-MI 'the Udumite' do here. The word entered Egyptian as mkr.j 'merchant' (Hoch no. 223). TE writes the -t of a class noun, as the Akkadian collective tamkārūtu 'merchants' (CAD T 141).\n\nSix of the fifteen names recur as men's names in Linear B at Knossos: U-SU u-su (KN V 7512), TE-JA-RE te-ja-ro (KN V 479), NA-DA-RE no-da-ro (KN As 609), KU-KU-DA-RA ku-ka-da-ro (KN Uf 836), DA-MI-NU da-mi-ni-jo (KN Da 1116 and the D series), KI-DA-RO ki-da-ro (KN E 842); MA-RU compares with ma-ro, a herdsman at Pylos (PY Cn 328), ]ma-ro at Knossos (KN Dc 1148; V 7513) and ma-ro-ne (KN Fh 347; DMic I 426–27). KN V 479 is a roster of the same kind, men's names each followed by 1, te-ja-ro among them (DMic II, s.v.). Schoep tabulates four of the pairs (2002, 155), and Davis draws on TE-JA-RE, NA-DA-RE and KI-DA-RO for the sounds of Linear A t and d (2026, 104, 118–19). Semitic names stand beside origin labels and one Hurrian name, Kukkadal.\n\nBelow the ruling SA-TA heads five names at 1 each with no total, and side b opens a third list of two names under *21F-TU-NE ḫatun. Packard took SA-TA and *21F-TU-NE for sub-headings with two words of the main heading understood in each, and set them in the word class of KI-RO or U-MI-NA-SI, since *21F-TU-NE stands beside MA-KA-RI-TE in the heading of HT 87 (1974, 39, 46–47); Schoep sees no reason to subordinate them, since a word without a numeral is a heading by a formal criterion (2002, 71 n. 22). SA-TA is Šata, a second party in the place Ummī-naśiʾ holds above, and KI-DA-RO, the personal name Qidaru, is the last of his list.\n\nRivals: Gordon indexed ma-ka-we-te and mi-na-ne as personal names and read na-da-re and pa-ya-re in line 5 as Egyptian names in Re (1966, 38–39), with mi-ru-su-ra-re for MI-RU-TA-RA-RE (1975, 157 n. 29). For Younger SA-TA, *21F-TU-NE and MA-KA-RI-TE 'may be regions or people supplying personnel' (2023), and Hogan holds that HT 87 and HT 117a 'may list people by name and not reflect any \"transaction\" function' (2026, 88). makritu 'red', of wool, suits a commodity and no roster of men (CAD M/1 138).",
       "source": {
         "di Mino": [
           "MA-KA-RI-TE",
@@ -2187,7 +2187,7 @@
       ],
       "translation": "ʿŪta: figs 40; by Takušenni ]6½; buṭnu (*188), a Pistacia product, 13; Daguna 1; Takušenni 1; garden 5½.",
       "confidence": "CANDIDATE",
-      "notes": "Administrative list under U-TA₂ · NI 40, HT Scribe 3. GORILA reads .2–3 PA₃-DA-KU-SE-NE[ ]6½, broken after NE, and allows a divider after PA₃ (GORILA I 171), as Ugaritic often sets one after a one-syllable proclitic, b. bnk (CAT 1.6:I:46; Tropper 2000, §21.412a): bi= 'by, with', the proclitic of PH 6 I-DA-PA₃-I-SA-RI. Rival: bād(i) 'in the charge of', as Kition no. 84 bd with a personal name and a count of workmen (Krahmalkov 2000, 97) and CAT 4.145:9–10 bd rb ḥršm (Huehnergard 2012, 76, 94); Linear B pa-ro with a personal name is the Aegean parallel (Killen 2024, 103). Weak point: HT 103 wants bd 'in the charge of', and no Semitic text shortens bd to b. NI is the fig: AB 30 draws a fig branch (Montecchi 2024, 178, following Neumann 1957, 157–58); NI 40 is no total, and no KU-RO follows. DA-KU-SE-NE recurs with 1, and on HT 104 as DA-KU-SE-NE-TI; the first writing is damaged in two sign positions in SigLA. DA-KU-NA is Daguna, a name on Dagan (HALOT 213). *188 is buṭnu, the Pistacia product (HALOT 121; CAD B 358). KI-RA kirû 'garden, orchard' (CAD K 411) also heads the fig entry on ZA 8; rival qīru 'hot bitumen' (CAD Q 270).",
+      "notes": "Administrative list under U-TA₂ · NI 40, HT Scribe 3. GORILA reads .2–3 PA₃-DA-KU-SE-NE[ ]6½, broken after NE, and allows a divider after PA₃ (GORILA I 171), as Ugaritic scribes often set one after a one-syllable proclitic, b. bnk (CAT 1.6:I:46; Tropper 2000, §21.412a): bi= 'by, with', the proclitic of PH 6 I-DA-PA₃-I-SA-RI. Rival: bād(i) 'in the charge of', as Kition no. 84 bd with a personal name and a count of workmen (Krahmalkov 2000, 97) and CAT 4.145:9–10 bd rb ḥršm (Huehnergard 2012, 76, 94); Linear B pa-ro with a personal name is the Aegean parallel (Killen 2024, 103). Weak point: a name with a count, as on HT 103, fits bd 'in the charge of', and no Semitic scribe shortens bd to b. NI is the fig: AB 30 shows a fig branch (Montecchi 2024, 178, following Neumann 1957, 157–58); NI 40 is no total, and no KU-RO follows. DA-KU-SE-NE recurs with 1, and on HT 104 as DA-KU-SE-NE-TI; the first writing is damaged in two sign positions in SigLA. DA-KU-NA is Daguna, a name on Dagan (HALOT 213). *188 is buṭnu, the Pistacia product (HALOT 121; CAD B 358). KI-RA kirû 'garden, orchard' (CAD K 411) also heads the fig entry on ZA 8; rival qīru 'hot bitumen' (CAD Q 270).",
       "source": {
         "Gordon 1966": [
           "DA-KU-SE-NE",
@@ -2321,7 +2321,7 @@
           "reading": "tanūḥūn qīna",
           "gloss": "they wail a dirge",
           "confidence": "CANDIDATE",
-          "note": "Segmented TA-NU-NI / KI-NA: the prefix form of √n-w-ḥ 'to moan, lament' with the -n ending, Ugaritic tnḥn (KTU 1.15 I 7; DULAT 618), the ḥ unwritten, and qīna 'funeral song, dirge' (Heb. qînâ, HALOT 1097) as its object. The funerary context suits the phrase, but the inscription writes no divider between the two words. Rival: tannî qînâ 'recount a dirge!' (Judg 11:40; HALOT 1759)."
+          "note": "Segmented TA-NU-NI / KI-NA: the prefix form of √n-w-ḥ 'to moan, lament' with the -n ending, Ugaritic tnḥn (KTU 1.15 I 7; DULAT 618), the ḥ unwritten, and qīna 'funeral song, dirge' (Heb. qînâ, HALOT 1097) as its object. The funerary context suits the phrase, but the inscription has no divider between the two words. Rival: tannî qînâ 'recount a dirge!' (Judg 11:40; HALOT 1759)."
         },
         {
           "linear_a": "NI-NU-NI",
@@ -2636,7 +2636,7 @@
         }
       ],
       "translation": "Rations: barley 10, [break], the sanctuary's share 10, count/reckoning 10, emmer 10, nobles/council 10, parched grain 10.",
-      "notes": "Context: Ration ledger headed A-DU adû 'work assignment, ration'—same six category words as recto (HT95a) with adjusted quantities, all standardized to 10 units except possible lost entry at break\n\nVerso of HT95a. Same six allocation categories as recto but with different quantities—recto has SA-RU 20 and QE-RA₂-U 7; verso standardizes all to 10. The recto header DA-DU-MA-TA · GRA names the institution and commodity (grain); the verso header A-DU adû names the rations account (CAD A/1 135; Draffkorn 1959, 152–54). Together the two sides set one list under two headings, a district (recto) and the rations (verso). The fragment markers between SA-RU and DA-ME indicate at least one lost entry. All six categories match exactly between recto and verso—the same allocation vocabulary in a different fiscal context.",
+      "notes": "Context: Ration ledger headed A-DU adû 'work assignment, ration'—same six category words as recto (HT95a) with adjusted quantities, all standardized to 10 units except possible lost entry at break\n\nVerso of HT95a. Same six allocation categories as recto but with different quantities—recto has SA-RU 20 and QE-RA₂-U 7; on the verso all are standardized to 10. The recto header DA-DU-MA-TA · GRA gives the institution and commodity (grain); the verso header A-DU adû designates the rations account (CAD A/1 135; Draffkorn 1959, 152–54). On the two sides, one list stands under two headings, a district (recto) and the rations (verso). The fragment markers between SA-RU and DA-ME indicate at least one lost entry. All six categories match exactly between recto and verso—the same allocation vocabulary in a different fiscal context.",
       "source": {
         "di Mino": [
           "A-DU",
@@ -2783,7 +2783,7 @@
           "reading": "ʾIda=mi",
           "gloss": "Ida herself (emphatic enclitic -mi)",
           "confidence": "CANDIDATE",
-          "note": "I-DA = Mount Ida (I-DA-A, KO Za 1; I-DA-[, IO Za 2) with the emphatic enclitic -mi, as I-PI-NA-MI-NA /ʾippina=mi=na/. Position 2 names the sanctuary's mountain, as JA-DI-KI-TU at Iouktas."
+          "note": "I-DA = Mount Ida (I-DA-A, KO Za 1; I-DA-[, IO Za 2) with the emphatic enclitic -mi, as I-PI-NA-MI-NA /ʾippina=mi=na/. Position 2 holds the name of the sanctuary's mountain, as with JA-DI-KI-TU at Iouktas."
         },
         {
           "linear_a": "JA[",
@@ -2795,7 +2795,7 @@
       ],
       "translation": "I make myself a dwelling—Ida herself! … [broken]",
       "confidence": "CANDIDATE",
-      "notes": "Context: Peak sanctuary libation formula—Syme variant\n\nMMIIIB date makes this among the earliest formula attestations. I-DA-MI in position 2 names Mount Ida, with the emphatic enclitic -mi, as JA-DI-KI-TU names Dikte at Iouktas and I-DA-A Ida at Kophinas. The trailing JA- at the break hints at a continuation into the standard formula sequence.",
+      "notes": "Context: Peak sanctuary libation formula—Syme variant\n\nMMIIIB date makes this among the earliest formula attestations. I-DA-MI in position 2 denotes Mount Ida, with the emphatic enclitic -mi, as JA-DI-KI-TU stands for Dikte at Iouktas and I-DA-A for Ida at Kophinas. The trailing JA- at the break hints at a continuation into the standard formula sequence.",
       "source": {
         "di Mino": [
           "A-TA-I-*301-WA-JA",
@@ -2850,7 +2850,7 @@
           "reading": "ta-nʿum-u-tī",
           "gloss": "may you (f.) be gracious (if TA begins the word)",
           "confidence": "CANDIDATE",
-          "note": "Conditional G u-class analysis of √n-ʿ-m. Arabic naʿuma/yanʿumu supports the u-vocalism, and Sabaic n²m ‘be favourable, prosper’ supplies the closest semantics (Beeston et al. 1982, 90). TA is the Semitic t-prefix; TI is di Mino's proposed analogical 2fs subject clitic. The initial break, unwritten ʿ, and unattested prefix verb + -tī combination keep the reading tentative; Thomas's TI-as-plural analysis remains a rival."
+          "note": "Conditional G u-class analysis of √n-ʿ-m. Arabic naʿuma/yanʿumu supports the u-vocalism, and Sabaic n²m ‘be favourable, prosper’ has the closest semantics (Beeston et al. 1982, 90). TA is the Semitic t-prefix; TI is di Mino's proposed analogical 2fs subject clitic. The initial break, unwritten ʿ, and unattested prefix verb + -tī combination keep the reading tentative; Thomas's TI-as-plural analysis remains a rival."
         },
         {
           "linear_a": "JA-SA-SA-RA-MA-NA",
@@ -2899,7 +2899,7 @@
           "root": "√ʿ-n-y (proposed N-stem prefix form, 2fs subject + 1cp object)",
           "position": 1,
           "confidence": "PROBABLE",
-          "note": "N-stem √ʿ-n-y in the TA-NA-[X]-U-TI-NU frame of IO Za 2 word 7: 2fs prefix + indicative -u + subject clitic -tī + 1cp object -n. Ugaritic tʿnyn /taʿniyūna/ (KTU 1.23:12). The verb addresses and puns on the theonym that follows, I-NA-TA-I ʿInatī \"my Anat\"."
+          "note": "N-stem √ʿ-n-y in the TA-NA-[X]-U-TI-NU frame of IO Za 2 word 7: 2fs prefix + indicative -u + subject clitic -tī + 1cp object -n. Ugaritic tʿnyn /taʿniyūna/ (KTU 1.23:12). With this verb the worshipper addresses and puns on the theonym that follows, I-NA-TA-I ʿInatī \"my Anat\"."
         },
         {
           "linear_a": "I-NA-TA-I",
@@ -2908,7 +2908,7 @@
           "root": "√ʿ-n-y",
           "position": 2,
           "confidence": "CANDIDATE",
-          "note": "Theonym plus 1cs -ī. I writes the ʿ, as syllabic Ugaritic writes ᵈa-na-tu₄ for /ʿanatu/ and ša-i for /šāʿi/ (Huehnergard 2008, 18 n. 78, 208, 249). ʿAnat is 'she who answers', √ʿ-n-y (di Mino, Ya Diktu)."
+          "note": "Theonym plus 1cs -ī. I writes the ʿ, as syllabic Ugaritic has ᵈa-na-tu₄ for /ʿanatu/ and ša-i for /šāʿi/ (Huehnergard 2008, 18 n. 78, 208, 249). ʿAnat is 'she who answers', √ʿ-n-y (di Mino, Ya Diktu)."
         },
         {
           "linear_a": "ZU-DI",
@@ -2940,7 +2940,7 @@
       ],
       "translation": "May you answer us, my Anat, Breast of Libation, in righteousness.",
       "confidence": "CANDIDATE",
-      "notes": "A small alabaster cup from the peak sanctuary of Mt. Iouktas, written whole in three groups, each closed by a divider. Karetsou, Godart and Olivier take it for the finest example of the libation tables' secondary formula, with PS Za 2.2 a variant. Its middle group runs eight signs without a divider; its fifth sign, a dotted AB 79 (ZU, ṯu) ringed by fifteen curved strokes, is 'non pleinement assurée', and the editors reject their first reading of it as an embellished divider (1985, 123, 137 and n. 69).\n\nTA-NA-I-*301-U-TI-NU is tan-ʿinā-u-tī-n(u) 'may you (f.) answer us', the frame of IO Za 2's TA-NA-RA-TE-U-TI-NU with √ʿ-n-y in the root slot: Ugaritic tʿnyn /taʿniyūna/ (KTU 1.23:12; Tropper 2000, 661), Hebrew N-stem naʿănêtî lô 'I will make answer to him' (Ezek 14:4, 7). I-NA-TA-I-ZU-DI-SI-KA is one compound, ʿInatī ṯudī-šiqā 'my Anat, Breast of Libation', the goddess and her epithet written as one word: I writes the ʿ, as syllabic Ugaritic writes ᵈa-na-tu₄ for /ʿanatu/ (Huehnergard 2008, 18 n. 78); ZU-DI is ṯudī, Ugaritic ṯd 'breast' (DULAT 886), also written zd and ḏd (KTU 1.23:24, 59); SI-KA is šiqā 'libation', the noun of √š-q-y 'give drink', in the genitive after ṯudī, as KA-NA-SI kanāsī 'my gathering' is of √k-n-s (U-NA-KA-NA-SI); so too the name RA-NA-TU-SU rannatušu 'his shout of joy', from rannat- of √r-n-n with -šu. Cf. the compounds KA-NI-JA-MI qāniy-yammi 'Creator of the Sea', El's epithet on CR Zf 1, and DA-DU-MI-NE dādu-Mīnō 'Beloved of Minos' (KN Zf 31). 'May you answer' puns on ʿAnat, 'she who answers' (di Mino, Ya Diktu).\n\nPs 65:6 has the whole line, bəṣedeq taʿănēnû ʾĕlōhê yišʿēnû 'in righteousness you answer us, Elohim of our salvation', the verb before the vocative as in Ps 17:6, and the same pair recurs in ʿănēnî ʾĕlōhê ṣidqî 'answer me, Elohim of my righteousness' (Ps 4:2; cf. Ps 143:1). In the Baal cycle the verb is Anat's own, w tʿn btlt ʿnt 'and the Virgin Anat answered' (KTU 1.6 IV 21; DULAT 169). The same verb is used of giving drink: when the poor seek water and find none, ʾănî YHWH ʾeʿĕnēm 'I, YHWH, will answer them' (Isa 41:17), and rivers and springs follow in the next verse. In Hosea the Earth answers its produce: wəhāʾāreṣ taʿăneh ʾet-haddāgān wəʾet-hattîrôš wəʾet-hayyiṣhār 'the Earth will answer the grain, the new wine and the oil' (Hos 2:24).\n\nThe goddess's breast feeds kings and gods: Kirta's heir is mṣṣ ṯd btlt [ʿnt] 'one who drains the breast of the Virgin [Anat]' (KTU 1.15 II 27), the gracious gods are ynqm b ap zd aṯrt 'those who suck the nipple of Athirat's breast' (KTU 1.23:24), and Anat's title is ṯd lỉmm 'the breast of the people' (KTU 1.13:19; DULAT 886). So too wəšōd məlākîm tînāqî 'you shall suck the breast of kings' (Isa 60:16) and, in Mullissu-kabtat's oracle to Assurbanipal, ina birit tulêya ašakkanka 'I set you between my breasts' (SAA 9 7 r. 6–9). √š-q-y is the verb of the cup, qḥn w tšqyn yn 'take it, and give me wine to drink' (KTU 1.19 IV 53–56), and ša-qí- an element of syllabic names at Ugarit (DULAT 827).\n\nAnat is mother in the Semitic names Ummī-Hanat at Mari (ARM 23, 159:5) and Anati-Umme at Ugarit (Kinlaw 1967, 24); the Mari god list has ᵈḪa-na-at (Huffmon 1965, 200–201), and ḫa-na-tum is Ishtar in the Amorite-Akkadian bilingual (George and Krebernik 2022, 115, 119).",
+      "notes": "A small alabaster cup from the peak sanctuary of Mt. Iouktas, written whole in three groups, each closed by a divider. Karetsou, Godart and Olivier take it for the finest example of the libation tables' secondary formula, with PS Za 2.2 a variant. Its middle group runs eight signs without a divider; its fifth sign, a dotted AB 79 (ZU, ṯu) ringed by fifteen curved strokes, is 'non pleinement assurée', and the editors reject their first reading of it as an embellished divider (1985, 123, 137 and n. 69).\n\nTA-NA-I-*301-U-TI-NU is tan-ʿinā-u-tī-n(u) 'may you (f.) answer us', the frame of IO Za 2's TA-NA-RA-TE-U-TI-NU with √ʿ-n-y in the root slot: Ugaritic tʿnyn /taʿniyūna/ (KTU 1.23:12; Tropper 2000, 661), Hebrew N-stem naʿănêtî lô 'I will make answer to him' (Ezek 14:4, 7). I-NA-TA-I-ZU-DI-SI-KA is one compound, ʿInatī ṯudī-šiqā 'my Anat, Breast of Libation', the goddess and her epithet written as one word: I writes the ʿ, as syllabic Ugaritic has ᵈa-na-tu₄ for /ʿanatu/ (Huehnergard 2008, 18 n. 78); ZU-DI is ṯudī, Ugaritic ṯd 'breast' (DULAT 886), also written zd and ḏd (KTU 1.23:24, 59); SI-KA is šiqā 'libation', the noun of √š-q-y 'give drink', in the genitive after ṯudī, as KA-NA-SI kanāsī 'my gathering' is of √k-n-s (U-NA-KA-NA-SI); so too the name RA-NA-TU-SU rannatušu 'his shout of joy', from rannat- of √r-n-n with -šu. Cf. the compounds KA-NI-JA-MI qāniy-yammi 'Creator of the Sea', El's epithet on CR Zf 1, and DA-DU-MI-NE dādu-Mīnō 'Beloved of Minos' (KN Zf 31). 'May you answer' is a pun on ʿAnat, 'she who answers' (di Mino, Ya Diktu).\n\nPs 65:6 has the whole line, bəṣedeq taʿănēnû ʾĕlōhê yišʿēnû 'in righteousness you answer us, Elohim of our salvation', the verb before the vocative as in Ps 17:6, and the same pair recurs in ʿănēnî ʾĕlōhê ṣidqî 'answer me, Elohim of my righteousness' (Ps 4:2; cf. Ps 143:1). In the Baal cycle the verb is Anat's own, w tʿn btlt ʿnt 'and the Virgin Anat answered' (KTU 1.6 IV 21; DULAT 169). The same verb is used of giving drink: when the poor seek water and find none, ʾănî YHWH ʾeʿĕnēm 'I, YHWH, will answer them' (Isa 41:17), and rivers and springs follow in the next verse. In Hosea the Earth answers its produce: wəhāʾāreṣ taʿăneh ʾet-haddāgān wəʾet-hattîrôš wəʾet-hayyiṣhār 'the Earth will answer the grain, the new wine and the oil' (Hos 2:24).\n\nThe goddess's breast feeds kings and gods: Kirta's heir is mṣṣ ṯd btlt [ʿnt] 'one who drains the breast of the Virgin [Anat]' (KTU 1.15 II 27), the gracious gods are ynqm b ap zd aṯrt 'those who suck the nipple of Athirat's breast' (KTU 1.23:24), and Anat's title is ṯd lỉmm 'the breast of the people' (KTU 1.13:19; DULAT 886). So too wəšōd məlākîm tînāqî 'you shall suck the breast of kings' (Isa 60:16) and, in Mullissu-kabtat's oracle to Assurbanipal, ina birit tulêya ašakkanka 'I set you between my breasts' (SAA 9 7 r. 6–9). √š-q-y is the verb of the cup, qḥn w tšqyn yn 'take it, and give me wine to drink' (KTU 1.19 IV 53–56), and ša-qí- an element of syllabic names at Ugarit (DULAT 827).\n\nAnat is mother in the Semitic names Ummī-Hanat at Mari (ARM 23, 159:5) and Anati-Umme at Ugarit (Kinlaw 1967, 24); the Mari god list has ᵈḪa-na-at (Huffmon 1965, 200–201), and ḫa-na-tum is Ishtar in the Amorite-Akkadian bilingual (George and Krebernik 2022, 115, 119).",
       "source": {
         "scholarly_sources": {
           "di Mino": [
@@ -3091,7 +3091,7 @@
       ],
       "translation": "The town. The sanctuary's share: three-twentieths of the grain measure (GRA+K+L2) 74 and grain by the parīsu (GRA+PA) 62½. Dawmi: ration, grain by the parīsu 20. Kretan—the Cretan or Crete: a fifth of the grain measure (GRA+B) 60 and grain by the parīsu 48. Phaistos: 3⅕.",
       "confidence": "CANDIDATE",
-      "notes": "Administrative grain account arranged under parallel entity or category headings. DA-ME is read damʿu, the sanctuary's share of the produce (Hebrew demaʿ, Exod 22:28), a due heading grain allocations; rivals damu 'blood', dimtu 'district' and the later Aramaic dəmē 'value of', which its quantified use on HT95a/b and HT120 weighs against. DA-QE-RA has Akkadian and Ugaritic /dikāru/ 'bowl' as a Bronze Age comparison, although the written vowels differ. DA-U-*49 is read Dawmi, with *49=/mi/ here; possible logographic use of *49 elsewhere does not exclude that syllabic value. GORILA groups cross-line KI-RE-TA-NA, independently confirmed by three complete attestations. PA-I-TO securely names Phaistos. The tablet does not itself express direction, shipment or taxation.",
+      "notes": "Administrative grain account arranged under parallel entity or category headings. DA-ME is read damʿu, the sanctuary's share of the produce (Hebrew demaʿ, Exod 22:28), a due heading grain allocations; rivals damu 'blood', dimtu 'district' and the later Aramaic dəmē 'value of', which its quantified use on HT95a/b and HT120 weighs against. DA-QE-RA has Akkadian and Ugaritic /dikāru/ 'bowl' as a Bronze Age comparison, although the written vowels differ. DA-U-*49 is read Dawmi, with *49=/mi/ here; possible logographic use of *49 elsewhere does not exclude that syllabic value. GORILA groups cross-line KI-RE-TA-NA, independently confirmed by three complete attestations. PA-I-TO securely designates Phaistos. The tablet does not itself indicate direction, shipment or taxation.",
       "source": {
         "di Mino": [
           "DA-QE-RA",
@@ -3413,7 +3413,7 @@
           "reading": "mišḥā",
           "gloss": "anointing oil",
           "confidence": "CANDIDATE",
-          "note": "Hebrew cult inventories repeatedly use šemen ham-mišḥā 'the anointing oil' (Exod 25:6; 29:7; 31:11), and Ugaritic attests mšḥ 'anoint' (DULAT 582). Akkadian pašāšum with šamnum is a semantic parallel only (Huehnergard 1997, §5.5)."
+          "note": "Hebrew cult inventories repeatedly have šemen ham-mišḥā 'the anointing oil' (Exod 25:6; 29:7; 31:11), and Ugaritic attests mšḥ 'anoint' (DULAT 582). Akkadian pašāšum with šamnum is a semantic parallel only (Huehnergard 1997, §5.5)."
         },
         {
           "linear_a": "OLE+NE",
@@ -3450,10 +3450,10 @@
       "words": [
         {
           "linear_a": "ZU-*22F-DI",
-          "reading": null,
-          "reading_type": "OPAQUE",
-          "gloss": "opaque entity heading",
-          "note": "Heads the first mixed-commodity allocation. Judson (2017, 88 nn. 237–239) regards *22F here as a probable but uncertain syllabographic use. The unresolved medial sign prevents a responsible lexical reading."
+          "reading": "Zubayd",
+          "gloss": "personal name 'Little gift' (√z-b-d 'bestow')",
+          "confidence": "SPECULATIVE",
+          "note": "Heads the first mixed-commodity allocation. Judson (2017, 88 nn. 237–239) regards *22F here as a probable but uncertain syllabographic use; at bi, the Linear B value pi₂, the word is the diminutive of √z-b-d, Sabaic zbyd and Hatran zbydw."
         },
         {
           "linear_a": "GRA+QE",
@@ -3525,11 +3525,14 @@
           "note": "*OLIV+TU is a distinct and uncommon olive subtype. Its precise sense, including the proposed comparison with wild olives, is unproved."
         }
       ],
-      "translation": "ZU-*22F-DI: grain-QE 40; oil-U 8, oil-MI 8, oil-KI 2. The queen/royal establishment(?): grain 41, oil 10, DI+QE 3. KU-PA₃-[…]: oil-U 2. — [Damaged commodity] 20; *304 3; oil-KI 2[; ]3 [commodity lost]; olives 1¼; olives-TU 1.",
+      "translation": "Zubayd: grain-QE 40; oil-U 8, oil-MI 8, oil-KI 2. The queen/royal establishment(?): grain 41, oil 10, DI+QE 3. KU-PA₃-[…]: oil-U 2. — [Damaged commodity] 20; *304 3; oil-KI 2[; ]3 [commodity lost]; olives 1¼; olives-TU 1.",
       "confidence": "CANDIDATE",
       "status": "incomplete",
-      "notes": "Context: mixed-commodity administrative account, Haghia Triada Casa Room 7, LM IB, HT Scribe 2. GORILA I 166–167 and Younger preserve six lines. A horizontal rule after line 4 separates the lower account. The tablet is substantially abraded and fractured; the lacunae after KU-PA₃-, before 20, and across OLE+KI 2[ / ]3 are grammatically and administratively significant. Younger treats the three upper headings as parallel entities or toponyms; Hogan (2026, 80–81) classifies HT101 among mixed-commodity transfer lists. No KU-RO total is written.",
+      "notes": "Context: mixed-commodity administrative account, Haghia Triada Casa Room 7, LM IB, HT Scribe 2. GORILA I 166–167 and Younger preserve six lines. A horizontal rule after line 4 separates the lower account. The tablet is substantially abraded and fractured; the lacunae after KU-PA₃-, before 20, and across OLE+KI 2[ / ]3 are grammatically and administratively significant. Younger treats the three upper headings as parallel entities or toponyms; Hogan (2026, 80–81) classifies HT101 among mixed-commodity transfer lists. ZU-*22F-DI is Zubayd 'Little gift', with *22F at bi, the Linear B pi₂?? of Melena (2014, 71). No KU-RO total is written.",
       "source": {
+        "di Mino": [
+          "ZU-*22F-DI"
+        ],
         "GORILA I": [
           "HT 101, pp. 166–167"
         ],
@@ -3684,22 +3687,23 @@
         },
         {
           "linear_a": "A-PU₂-NA-DU",
-          "reading": "[unknown]",
-          "reading_type": "OPAQUE",
-          "gloss": "recipient heading (personal name)",
-          "note": "Hapax on this tablet; unmatched in lexicon/onomasticon"
+          "reading": "ha-Bunadu",
+          "gloss": "personal name, Bunadu with the article",
+          "confidence": "SPECULATIVE",
+          "note": "PU₂ underdotted in the copie normalisée (GORILA I 29). Bu-na-a-du, a fisherman at Alalakh VII (AT 381:3; Wiseman 1953, 103), an Amorite name of buna- 'son' and Addu, with the article as in A-SI-KI-RA ha-Śikira."
         }
       ],
-      "translation": "The vat—contribution: grain 30, anointing oil 3, oil (DI) 3, fat(?) 9, olives 13. A-PU₂-NA-DU—grain 47, anointing oil 5, oil (DI) 4, fat(?) 6, olives 14.",
+      "translation": "The vat—contribution: grain 30, anointing oil 3, oil (DI) 3, fat(?) 9, olives 13. Ha-Bunadu—grain 47, anointing oil 5, oil (DI) 4, fat(?) 6, olives 14.",
       "confidence": "CANDIDATE",
-      "notes": "Context: Two-section commodity allocation—identical commodity sets distributed to two recipients in varying quantities.\n\nFormulaic parallel structure—same five commodities (grain, anointing oil, oil DI, *304, olives) allocated to two different recipients. A-PU₂-NA-DU receives 47 grain against 30, with comparable oil and olive amounts (GORILA I 29). TE between heading and commodities marks the entry as a contribution.",
+      "notes": "Context: Two-section commodity allocation—identical commodity sets distributed to two recipients in varying quantities.\n\nFormulaic parallel structure—same five commodities (grain, anointing oil, oil DI, *304, olives) allocated to two different recipients. A-PU₂-NA-DU ha-Bunadu, a man's name with the article, receives 47 grain against 30, with comparable oil and olive amounts (GORILA I 29). TE between heading and commodities marks the entry as a contribution.",
       "source": {
         "di Mino": [
           "TE",
           "OLE+MI",
           "OLE+DI",
           "*304",
-          "PU-VIN"
+          "PU-VIN",
+          "A-PU₂-NA-DU"
         ]
       }
     },
@@ -3924,7 +3928,7 @@
           "reading": "ḏātu",
           "gloss": "She of (…), a woman named by her house (personal name); rival daṯʾu 'spring pasture'",
           "confidence": "SPECULATIVE",
-          "note": "GORILA I 211 .6 draws DA (AB01) and TU (AB69): the second sign has TU's crossbars and base, unlike the KI of KI-RO on .2, .5 and .7. The corpus Unicode line agrees (AB01 AB69). The feminine of ḏū, as DU-MA-I-NA ḏū-maʿīna on side b."
+          "note": "The drawing in GORILA I 211 .6 shows DA (AB01) and TU (AB69): the second sign has TU's crossbars and base, unlike the KI of KI-RO on .2, .5 and .7. The corpus Unicode transcription likewise has AB01 AB69. The feminine of ḏū, as DU-MA-I-NA ḏū-maʿīna on side b."
         },
         {
           "linear_a": "KU-RO",
@@ -4089,7 +4093,7 @@
           "reading": "kīnu",
           "gloss": "KI-type oil; perhaps standard or genuine-grade oil(?)",
           "confidence": "CANDIDATE",
-          "note": "The oil subtype is secure. Akkadian kīnu 'true, genuine' supplies a tentative comparison, but no exact ancient oil collocation is known."
+          "note": "The oil subtype is secure. Akkadian kīnu 'true, genuine' is a tentative comparison, but no exact ancient oil collocation is known."
         },
         {
           "linear_a": "OLE+U[",
@@ -4425,7 +4429,7 @@
           "reading": "kumru",
           "gloss": "priests(?), 15; erased entry 14",
           "confidence": "CANDIDATE",
-          "note": "*545 'may designate a group of people' (Younger 2023, citing Schoep 2002, 136–7). Younger's HT 127 transcription reads KI+ME; the images do not decide the second element."
+          "note": "*545 'may designate a group of people' (Younger 2023, citing Schoep 2002, 136–7). Younger's HT 127 transcription reads KI+ME; the second element cannot be decided from the images."
         },
         {
           "linear_a": "*301",
@@ -4781,7 +4785,7 @@
           "root": "√s-p-p",
           "layer": 2,
           "confidence": "CONFIRMED",
-          "note": "Gordon's reading (EML §115), listed by HALOT 762, DULAT 753 and GlOS 2, 203. Ugarit counts its bowls by the piece too: arbʿ spm 'four bowls' (KTU 2.87:6)."
+          "note": "Gordon's reading (EML §115), listed by HALOT 762, DULAT 753 and GlOS 2, 203. At Ugarit, bowls are counted by the piece too: arbʿ spm 'four bowls' (KTU 2.87:6)."
         },
         {
           "linear_a": "KA-RO-PA₃",
@@ -4861,10 +4865,10 @@
         },
         {
           "linear_a": "O-TA-NI-ZA-SE",
-          "reading": null,
-          "gloss": "recipient or toponym (opaque)",
-          "confidence": null,
-          "note": "5-sign word, no Semitic root match. Possibly a toponym or institutional name. Receives 6 units."
+          "reading": "Utanizza-se",
+          "gloss": "for the (men) of Itanos",
+          "confidence": "SPECULATIVE",
+          "note": "SE dotted (GORILA III 152–153). Itanos, Linear B u-ta-no, with the Luwian possessive suffix -izza- (Yakubovich 2015, 13) and the terminative -SE. Receives 6 units."
         },
         {
           "linear_a": "SA-MI-DA-E",
@@ -4874,9 +4878,9 @@
           "note": "√s-m-d. Akk. samīdu 'groats, coarse meal' (temple ration lists). Also ZA15a. -E suffix may be Minoan grammatical ending."
         }
       ],
-      "translation": "Wheat; wine: priests 7; Otanizase 6. Semolina.",
+      "translation": "Wheat; wine: priests 7; for the men of Itanos 6. Semolina.",
       "confidence": "CANDIDATE",
-      "notes": "Context: Ration list: wheat and wine distributed to priests and a named recipient\n\nRation tablet from Zakros. Wheat (ḥiṭṭa) and wine head the tablet, then priests (7 units) and an opaque recipient (6 units), followed by semolina. Commodity pattern (wine + grain + priestly recipients) parallels HT89, HT95a/b.",
+      "notes": "Context: Ration list: wheat and wine distributed to priests and the men of Itanos\n\nRation tablet from Zakros. Wheat (ḥiṭṭa) and wine head the tablet, then priests (7 units) and the men of Itanos (6 units), followed by semolina. Commodity pattern (wine + grain + priestly recipients) parallels HT89, HT95a/b.",
       "source": {
         "di Mino": [
           "*21F-*118",
@@ -5020,7 +5024,7 @@
           "reading": "pidru",
           "gloss": "oil/fat-register commodity; perhaps fat or tallow: 12",
           "confidence": "CANDIDATE",
-          "note": "A non-phonetic commodity ideogram occurring 42 times on 38 tablets, commonly beside GRA, OLE, OLIV, and related commodities. Its distribution permits an oil/fat product; Hebrew peder 'suet' supplies a semantic comparison, not a demonstrated spoken value. It is distinct from OLE and must not be translated 'olive oil.'"
+          "note": "A non-phonetic commodity ideogram occurring 42 times on 38 tablets, commonly beside GRA, OLE, OLIV, and related commodities. Its distribution permits an oil/fat product; Hebrew peder 'suet' is a semantic comparison, not a demonstrated spoken value. It is distinct from OLE and must not be translated 'olive oil.'"
         }
       ],
       "translation": "Contribution—Addu: grain 680; fat 12.",
@@ -5114,7 +5118,7 @@
           "reading": "ʾa-repiʾ-rennā",
           "gloss": "Healer of Jubilation (Eshmun epithet)",
           "confidence": "SPECULATIVE",
-          "note": "Vocative ʾa- + rāpiʾ 'healer' (√r-p-ʾ) + rinnā 'joyful cry' (√r-n-n), naming the god -DE-KA addresses, as rōpʾekā 'your healer' (Exod 15:26); the healer's title fits A-SA-MU-NE Eshmun, the healing god, on the same inscription. RE-PI is written over an erased PI (GORILA IV 113). Rival: Gordon's re-ma-re-na, mārēnā 'our lord', with MA for PI."
+          "note": "Vocative ʾa- + rāpiʾ 'healer' (√r-p-ʾ) + rinnā 'joyful cry' (√r-n-n), designating the god addressed with -DE-KA, as rōpʾekā 'your healer' (Exod 15:26); the healer's title fits A-SA-MU-NE Eshmun, the healing god, on the same inscription. RE-PI is written over an erased PI (GORILA IV 113). Rival: Gordon's re-ma-re-na, mārēnā 'our lord', with MA for PI."
         },
         {
           "linear_a": "TI-TI-KU",
@@ -5438,7 +5442,7 @@
           "reading": "minūt",
           "gloss": "amount, number; counting or reckoning",
           "confidence": "PROBABLE",
-          "note": "Four Haghia Triada attestations. Akkadian minūtu 'amount, number' (CAD M/2 98) supplies the closest administrative parallel; exact syllabic spellings mi-nu-te are attested in Akkadian."
+          "note": "Four Haghia Triada attestations. Akkadian minūtu 'amount, number' (CAD M/2 98) is the closest administrative parallel; exact syllabic spellings mi-nu-te are attested in Akkadian."
         },
         {
           "linear_a": "CYP",
@@ -5690,7 +5694,7 @@
       "translation": "Aren of Sidon. There is weeping in the house. You lift up my head, O ʾAyaku.",
       "confidence": "SPECULATIVE",
       "status": "complete",
-      "notes": "Gold ring HM 530, from compartment E of Chamber Tomb IX at Mavro Spilio, the compartment of a larnax; the silver pin KN Zf 31 comes from the same tomb (Olivier 1982). The ring was worn, its inner diameter 1.30 cm, and its signs are cut to be read on it; neither it nor the pin lay in place (Olivier 1982, 15, 18–19).\n\n19 signs in a spiral from the outer band inward, no dividers; RI (12, 15), MU (16) and KU (19) dotted (GORILA IV 152–153). The editors read sign 16 first as ME (Olivier 1982, 22), then as 23, MU (GORILA V 179), which Younger and SigLA follow; a short stroke crosses its stem, as in ME.\n\nThe corpus divides it: SI-DI opens SI-DI-JA (HT 126a), -DI-NA ends four words, PA-JA opens PA-JA-RE, TE-RI stands alone, A-JA-KU closes. That is Olivier's division by sign frequency, one of two he offers as examples (1982, 24), in the corpus's values A-RE-NE SI-DI-*301-PI-KE PA-JA-TA-RI-SE TE-RI-MU A-JA-KU, with two groups split. Olivier notes slightly wider gaps between some signs, and signs straightened to stand upright on the spiral (1982, 24); the bezel is convex and one centimetre across, and read as breaks the gaps leave A-RE alone and join MU to A-JA-KU.\n\nThe owner and his city open the ring: A-RE-NE SI-DI-*301 ʾAren Ṣidna 'Aren of Sidon'. Aren is a man's name at Ugarit, ảrn (KTU 4.832:3; DULAT 100), and in Edom, ʾĂrān (Gen 36:28; HALOT 89). Ṣidna ends as the city's name does in Zimredda's letters from Sidon, ᵘʳᵘṢi₂-du-na (EA 144:5, 11; RGTC 12/2, 248), and lists from Ugarit set a man's name before his city, ]PN URU ṣi-d[u-na-iu] (PRU 6 81:4), ]PN ṣd[ (KTU 4.262:2; DULAT 769). The gold ring PO Zf 2, from a tomb at Poros, also bears a name on its bezel (Dimopoulou and Olivier 2022).\n\nA lament follows. PI-KE PA-JA-TA bikē bayta 'weeping in the house': A-PA-KI ʾabkī 'I weep', on a jar from Knossos (KN Zb 40), has the same root, and at Ugarit the women mourners come into the dead man's palace, ʿrb bkyt bhklh (KTU 1.19 IV 9–10; DULAT 217f.). Akkadian omens join the two words for a death in the household: ⟨ina⟩ bīti šuāti bikītu ibašši 'there will be mourning in that house' (RA 13 30:8), bikītu ana bīt amēli irrub (CT 31 31:30f.), under bikītu 'wailing, mourning (over the dead)' (CAD B 224). PA-JA-TA keeps the diphthong, as Egyptian scribes write the Canaanite word ba₂-ya-ta in Beth-Dagon and Beth-Shean (Hoch 1994, no. 113). RI-SE TE-RI-MU rēšī tarīmu 'you lift up my head' is the idiom of Ps 3:4, ûmērîm rōʾšî (HALOT 1202–1204), and that verb and noun, suffix included, stand in yārûm rōʾšî 'my head is lifted up' (Ps 27:6); the Akkadian idiom is rēša našû 'to honor, to exalt' (CAD N/2 108), and Zimredda of Sidon writes it to the king, yi-ša-qi₂ SAG-ia 'my head was raised' (EA 144:16). The t- prefix of TE-RI-MU is that of TE-SU-DE tesʾad on the silver pin from the same tomb (KN Zf 31), and JA-RE-MI yarīm has the stem with y-. The ring closes on A-JA-KU ʾAyaku in the vocative, the Amorite name ʾAjak-u, written A-JA-KU (Gelb 1980, no. 320).\n\nKirta's death-lament gathers the same words: bt 'house', bky 'weep', rỉš 'head' and ỉk 'how?' (KTU 1.16 I 2–28).\n\nWeak points: E for the ā of ʾAren; every cuneiform spelling of Sidon sets u or a between d and n, and SI-DI-*301 offers only DI's i; with ME for sign 16 the verb is lost; A-RE stands alone on a vessel from Thera (THE Zb 4), as Olivier's gaps divide the ring's opening, and TE-RI is a word of its own on three tablets.\n\nRival reading: 'Ark of Sidon. There is weeping in the tomb. You lift up my head, O ʾAyaku.' ʾarān is Hebrew ʾărôn, Joseph's coffin and the Ark (HALOT 85); Ahiram's inscription opens with the word, ʾrn z pʿl [ʾ]tbʿl (KAI 1:1), and Tabnit of Sidon pairs ʾrn and ṣdnm on his coffin (KAI 13); bayta 'house' is the tomb, as bêt ʿôlām 'eternal house', the grave (Eccl 12:5; Ps 49:12), also Punic and Palmyrene (HALOT 124f.). Both coffin inscriptions have 'this coffin', z or zn, and the ring has no demonstrative. Rival: SI-DI-*301 Ṣīd-nā 'our Ṣid', the god of Sidon with -nā.",
+      "notes": "Gold ring HM 530, from compartment E of Chamber Tomb IX at Mavro Spilio, the compartment of a larnax; the silver pin KN Zf 31 comes from the same tomb (Olivier 1982). The ring was worn, its inner diameter 1.30 cm, and its signs are cut to be read on it; neither it nor the pin lay in place (Olivier 1982, 15, 18–19).\n\n19 signs in a spiral from the outer band inward, no dividers; RI (12, 15), MU (16) and KU (19) dotted (GORILA IV 152–153). The editors read sign 16 first as ME (Olivier 1982, 22), then as 23, MU (GORILA V 179), which Younger and SigLA follow; a short stroke crosses its stem, as in ME.\n\nCorpus attestations support this division: SI-DI opens SI-DI-JA (HT 126a), -DI-NA ends four words, PA-JA opens PA-JA-RE, TE-RI stands alone, A-JA-KU closes. That is Olivier's division by sign frequency, one of two he offers as examples (1982, 24), in the corpus's values A-RE-NE SI-DI-*301-PI-KE PA-JA-TA-RI-SE TE-RI-MU A-JA-KU, with two groups split. Olivier notes slightly wider gaps between some signs, and signs straightened to stand upright on the spiral (1982, 24); the bezel is convex and one centimetre across, and if the gaps are read as breaks, A-RE stands alone and MU is joined to A-JA-KU.\n\nThe owner and his city open the ring: A-RE-NE SI-DI-*301 ʾAren Ṣidna 'Aren of Sidon'. Aren is a man's name at Ugarit, ảrn (KTU 4.832:3; DULAT 100), and in Edom, ʾĂrān (Gen 36:28; HALOT 89). Ṣidna ends as the city's name does in Zimredda's letters from Sidon, ᵘʳᵘṢi₂-du-na (EA 144:5, 11; RGTC 12/2, 248), and lists from Ugarit have a man's name before his city, ]PN URU ṣi-d[u-na-iu] (PRU 6 81:4), ]PN ṣd[ (KTU 4.262:2; DULAT 769). The gold ring PO Zf 2, from a tomb at Poros, also bears a name on its bezel (Dimopoulou and Olivier 2022).\n\nA lament follows. PI-KE PA-JA-TA bikē bayta 'weeping in the house': A-PA-KI ʾabkī 'I weep', on a jar from Knossos (KN Zb 40), has the same root, and at Ugarit the women mourners come into the dead man's palace, ʿrb bkyt bhklh (KTU 1.19 IV 9–10; DULAT 217f.). Akkadian omens have the two words together for a death in the household: ⟨ina⟩ bīti šuāti bikītu ibašši 'there will be mourning in that house' (RA 13 30:8), bikītu ana bīt amēli irrub (CT 31 31:30f.), under bikītu 'wailing, mourning (over the dead)' (CAD B 224). PA-JA-TA keeps the diphthong, as Egyptian scribes write the Canaanite word ba₂-ya-ta in Beth-Dagon and Beth-Shean (Hoch 1994, no. 113). RI-SE TE-RI-MU rēšī tarīmu 'you lift up my head' is the idiom of Ps 3:4, ûmērîm rōʾšî (HALOT 1202–1204), and that verb and noun, suffix included, stand in yārûm rōʾšî 'my head is lifted up' (Ps 27:6); the Akkadian idiom is rēša našû 'to honor, to exalt' (CAD N/2 108), and Zimredda of Sidon writes it to the king, yi-ša-qi₂ SAG-ia 'my head was raised' (EA 144:16). The t- prefix of TE-RI-MU is that of TE-SU-DE tesʾad on the silver pin from the same tomb (KN Zf 31), and JA-RE-MI yarīm has the stem with y-. The ring closes on A-JA-KU ʾAyaku in the vocative, the Amorite name ʾAjak-u, written A-JA-KU (Gelb 1980, no. 320).\n\nKirta's death-lament has the same words: bt 'house', bky 'weep', rỉš 'head' and ỉk 'how?' (KTU 1.16 I 2–28).\n\nWeak points: E for the ā of ʾAren; in every cuneiform spelling of Sidon, u or a stands between d and n, whereas SI-DI-*301 has only DI's i; with ME for sign 16 the verb is lost; A-RE stands alone on a vessel from Thera (THE Zb 4), as Olivier's gaps divide the ring's opening, and TE-RI is a word of its own on three tablets.\n\nRival reading: 'Ark of Sidon. There is weeping in the tomb. You lift up my head, O ʾAyaku.' ʾarān is Hebrew ʾărôn, Joseph's coffin and the Ark (HALOT 85); Ahiram's inscription opens with the word, ʾrn z pʿl [ʾ]tbʿl (KAI 1:1), and Tabnit of Sidon pairs ʾrn and ṣdnm on his coffin (KAI 13); bayta 'house' is the tomb, as bêt ʿôlām 'eternal house', the grave (Eccl 12:5; Ps 49:12), also Punic and Palmyrene (HALOT 124f.). Both coffin inscriptions have 'this coffin', z or zn, and the ring has no demonstrative. Rival: SI-DI-*301 Ṣīd-nā 'our Ṣid', the god of Sidon with -nā.",
       "source": "di Mino; GORILA IV; GORILA V; Olivier 1982; Dimopoulou and Olivier 2022; DULAT; HALOT; RGTC 12/2; Hoch 1994; CAD B; CAD N/2; Gelb 1980; KAI"
     },
     "KNZf31": {
@@ -5767,7 +5771,7 @@
       "translation": "]SI[ Provider, Dādu-Mīnō, 'Beloved of Minos', who stands, he is fire, ʾAwpiʿ, 'he shone forth': she serves; give him drink! The pin: fix it, you have fastened it. She will remember, by that with which one curls the hair.",
       "status": "incomplete",
       "coverage": "89% (8 of 9 words, all SPECULATIVE)",
-      "notes": "Longest multi-word metal inscription in the Linear A corpus. 8 of 9 words are hapax legomena. Eight words are read, all SPECULATIVE; ]SI-ZA-NE-*310 is broken and unread. GORILA IV 155 prints two lines; ]SI[ stands apart before the first. The first line names the man, DA-DU-MI-NE, QA-MI-*47-NA-RA and A-WA-PI being name shapes at Ebla, Mari and Ugarit; 'who stands: He is fire' and 'he shone forth' are the theophany's words (Ps 68:2; 50:2–3). It closes with the woman's charge to serve him. The second line opens with A-DA-RA, the pin naming itself, and speaks to its wearer: she fastens it, and remembers him by it when she curls her hair. A man's gift of a silver hair pin to a woman, a row of crocus blossoms on the reverse. Two of its verbs, √s-ʔ-d and √š-q-y, meet in one Ugaritic scene, whose guest is Kothar-wa-Ḫasis, named from √ḫ-s-s: he brings the bow, and Danatiya gives him drink and serves him, tsảd tkbd hmt beside tššqy (KTU 1.17 V 19–31). The opening is corroded, about three sign-spaces lost between ]SI[ and ]SI-ZA-NE-*310 (GORILA IV 154). The tail ZA-NE-*310 is zānin 'provider', Akkadian zāninu, the king who feeds a temple (CAD Z 45–46; √z-w-n, Heb. māzôn), *310 writing -in as in KI-*310-RE kinnāre. Akkadian names carry it: Ilī-zānini 'My god is my provider', Enlil-zāninšu, Aḫu-zāninni (CAD Z 46), and Sîn-zānin at Mari (FM VI, 465). Restore [SA-MA]-SI-ZA-NE-*310, Samsī-zānin 'My Sun is provider': a divider and two signs fill the gap. Samsī 'my Sun', written SA-AM-SI, opens Amorite names such as Samsī-rāpiʾ and Samsī-yaypuʿat (Gelb 1980, nos. 5769, 6275), the second on √y-p-ʿ, the root of A-WA-PI.",
+      "notes": "Longest multi-word metal inscription in the Linear A corpus. 8 of 9 words are hapax legomena. Eight words are read, all SPECULATIVE; ]SI-ZA-NE-*310 is broken and unread. GORILA IV 155 prints two lines; ]SI[ stands apart before the first. The first line has the man's name, with DA-DU-MI-NE, QA-MI-*47-NA-RA and A-WA-PI matching name shapes at Ebla, Mari and Ugarit; 'who stands: He is fire' and 'he shone forth' are the theophany's words (Ps 68:2; 50:2–3). It closes with the woman's charge to serve him. The second line opens with A-DA-RA, the pin's own name, and is addressed to its wearer: she fastens it, and remembers him by it when she curls her hair. A man's gift of a silver hair pin to a woman, a row of crocus blossoms on the reverse. Two of its verbs, √s-ʔ-d and √š-q-y, meet in one Ugaritic scene, whose guest is Kothar-wa-Ḫasis, named from √ḫ-s-s: he brings the bow, and Danatiya gives him drink and serves him, tsảd tkbd hmt beside tššqy (KTU 1.17 V 19–31). The opening is corroded, about three sign-spaces lost between ]SI[ and ]SI-ZA-NE-*310 (GORILA IV 154). The tail ZA-NE-*310 is zānin 'provider', Akkadian zāninu, the king who feeds a temple (CAD Z 45–46; √z-w-n, Heb. māzôn), *310 writing -in as in KI-*310-RE kinnāre. Akkadian names carry it: Ilī-zānini 'My god is my provider', Enlil-zāninšu, Aḫu-zāninni (CAD Z 46), and Sîn-zānin at Mari (FM VI, 465). Restore [SA-MA]-SI-ZA-NE-*310, Samsī-zānin 'My Sun is provider': a divider and two signs fill the gap. Samsī 'my Sun', written SA-AM-SI, opens Amorite names such as Samsī-rāpiʾ and Samsī-yaypuʿat (Gelb 1980, nos. 5769, 6275), the second on √y-p-ʿ, the root of A-WA-PI.",
       "source": {
         "di Mino": [
           "DA-DU-MI-NE",
@@ -6428,7 +6432,7 @@
       "translation": "My incense, unto Daqqitu: a flask. Our soothing offering. JU-KU-NA-PA-KU-NU-U-[?]-I-ZU.",
       "confidence": "SPECULATIVE",
       "status": "incomplete",
-      "notes": "Ink-written clay cup (HM 2630), pair of KN Zc 7, from an upper MM III floor above the Basement of the Monolithic Pillars, Knossos, the crypt of a sanctuary (Evans, PoM I 587–588, 613–616). Three circular registers read as a spiral from the bottom. Register .1 QI-TI-RI heads the text, register .2 names the goddess it is brought to (A-DI DA-KI-TI, 'unto Daqqitu'; rival 'until fine', Hebrew qəṭōret … daqqâ, Lev 16:12) and the flask (PA-KU), as the paired cup KN Zc 7 names its bowl, its dove and Athirat. NI-JA-NU, between dividers, is niyāḥ-nu 'our soothing (offering)'. Register .3, one group with a sign lost, is unread. Word division follows Evans (PoM I 615 n. 1), who reports dividing marks before A, DA and NI; GORILA IV 121 prints only the last. Younger reads A-DI-DA-KI-TI-PA-KU as a muddled A-DI-KI-TE. Marinatos set the two cups beside the inverted bowls of Nippur, inked with Aramaic incantations against evil spirits (Marinatos 1951, 41); Franceschetti adds the spiral script those bowls share and the Keftiu spells of the London Medical Papyrus (Franceschetti 1990, 40–41).",
+      "notes": "Ink-written clay cup (HM 2630), pair of KN Zc 7, from an upper MM III floor above the Basement of the Monolithic Pillars, Knossos, the crypt of a sanctuary (Evans, PoM I 587–588, 613–616). Three circular registers read as a spiral from the bottom. Register .1 QI-TI-RI heads the text, register .2 has the goddess it is brought to (A-DI DA-KI-TI, 'unto Daqqitu'; rival 'until fine', Hebrew qəṭōret … daqqâ, Lev 16:12) and the flask (PA-KU), as the paired cup KN Zc 7 lists its bowl, its dove and Athirat. NI-JA-NU, between dividers, is niyāḥ-nu 'our soothing (offering)'. Register .3, one group with a sign lost, is unread. Word division follows Evans (PoM I 615 n. 1), who reports dividing marks before A, DA and NI; GORILA IV 121 prints only the last. Younger reads A-DI-DA-KI-TI-PA-KU as a muddled A-DI-KI-TE. Marinatos set the two cups beside the inverted bowls of Nippur, inked with Aramaic incantations against evil spirits (Marinatos 1951, 41); Franceschetti adds the spiral script those bowls share and the Keftiu spells of the London Medical Papyrus (Franceschetti 1990, 40–41).",
       "source": {
         "scholarly_sources": {
           "di Mino": [
@@ -9981,7 +9985,7 @@
       ],
       "translation": "queen/princess or royal establishment (recipient label)",
       "confidence": "CANDIDATE",
-      "notes": "One-word docket or recipient label. Its isolation suits a name, title, or institution better than an unattested accounting gloss 'surplus.' The SA-RA/SA-RU title family favors 'queen/princess' or 'royal establishment,' but RA₂ and the missing final /t/ keep the reading provisional.",
+      "notes": "One-word docket or recipient label. Its isolation suits a name, title, or institution better than an unattested accounting gloss 'surplus.' The SA-RA/SA-RU title family supports 'queen/princess' or 'royal establishment,' but RA₂ and the missing final /t/ keep the reading provisional.",
       "source": "GORILA"
     },
     "HTW231a": {
@@ -10635,11 +10639,11 @@
       "words": [
         {
           "linear_a": "KA-NA-NI-TI",
-          "reading": "kanaʿanītī",
-          "meaning": "the Canaanite (gentilicium, √k-n-ʿ + nisbe -ītī)"
+          "reading": "kanaʿanīt",
+          "meaning": "the Canaanite (f.; gentilicium, √k-n-ʿ + feminine -īt)"
         }
       ],
-      "translation": "the Canaanite",
+      "translation": "the Canaanite woman",
       "confidence": "CANDIDATE",
       "notes": "One-word roundel; ethnic/origin label in administrative archive",
       "source": "GORILA"
@@ -11523,7 +11527,7 @@
       "translation": "[…]MI-DA · wine (VIN+WA) · SA 7. […]Wine · grain · SA 1, RE 14. Wine · SI · […]. […] Pašše · wine (VIN+WA) · SA 4, RE 70[…]. […]Wine, grain · SA 4, RE […]40.",
       "confidence": "SPECULATIVE",
       "status": "incomplete",
-      "notes": "Two sections, headed by MI-DA and PA-SE. Each line names a commodity and then SA n RE m, the RE figure always the larger. SigLA classes SA and RE as transaction signs and reads VIN · GRA as one composite (A597), VIN · SI as A590. RE 70 rests on six clear tens and a seventh at the broken edge.",
+      "notes": "Two sections, headed by MI-DA and PA-SE. Each line lists a commodity and then SA n RE m, the RE figure always the larger. SigLA classes SA and RE as transaction signs and reads VIN · GRA as one composite (A597), VIN · SI as A590. RE 70 rests on six clear tens and a seventh at the broken edge.",
       "source": {
         "GORILA I 50–51": [
           "transcription",
@@ -11814,9 +11818,9 @@
         {
           "linear_a": "KU-ZU-NI",
           "reading": "Kuṯinu",
-          "gloss": "personal name, 18; Ugaritic Kušinu (kṯn)",
+          "gloss": "personal name, 18; Ugaritic kṯn",
           "confidence": "CANDIDATE",
-          "note": "GORILA doubts the fourth unit of the upper row."
+          "note": "GORILA's editors doubt the fourth unit of the upper row."
         },
         {
           "linear_a": "DA-SI-*118",
@@ -11839,7 +11843,7 @@
       ],
       "translation": "Kaw-tatta: wine, contribution (TE): cedar 5½; Tetu 56; Tegi 27½; Kuṯinu 18; those of Acacia 19; Yidu-naḥši 5. Total 130½.",
       "confidence": "SPECULATIVE",
-      "notes": "GORILA I 27: .4–7 over an erasure. The entries sum to 131 against KU-RO 130½; GORILA prints RE-ZA's numeral 5[ ]J with a lacuna and doubts a unit of KU-ZU-NI's 18.",
+      "notes": "GORILA I 27: .4–7 over an erasure. The entries sum to 131 against KU-RO 130½; GORILA prints RE-ZA's numeral 5[ ]J with a lacuna, and its editors doubt a unit of KU-ZU-NI's 18.",
       "source": "di Mino"
     },
     "LMP-Spell33": {
@@ -11865,7 +11869,7 @@
           "reading": "ṯūb-",
           "gloss": "turn back!",
           "confidence": "CANDIDATE",
-          "note": "s-bu-ʾa. Egyptian s writes Semitic ṯ (Hoch 1994, 410 n. 44): √ṯ-w-b, Ug. /ṯ-b/ 'to return, turn round, go back' (DULAT 882–83). Rival: √s-b-b 'turn', whose samekh Egyptian writes with ṯ (Hoch 1994, 408). Weak point: the final ʾa."
+          "note": "s-bu-ʾa. Egyptian s writes Semitic ṯ (Hoch 1994, 410 n. 44): √ṯ-w-b, Ug. /ṯ-b/ 'to return, turn round, go back' (DULAT 882–83). Rival: √s-b-b 'turn', whose samekh Egyptian scribes write with ṯ (Hoch 1994, 408). Weak point: the final ʾa."
         },
         {
           "linear_a": "Y3-Y-D33",
@@ -11900,12 +11904,12 @@
           "reading": "ʾimmā",
           "gloss": "Mother! (divine title)",
           "confidence": "SPECULATIVE",
-          "note": "ʾ-m-ʾa with the god classifier. ʾimmā 'Mother', Ug. um (DULAT 67–68), with the Aramaic emphatic -ā; Spell 27 names 'our Lord' and then Ištar-ummī 'my mother Ištar' (Steiner 1992, 193 and n. 20). Rivals: Haider's Ameja (Haider 2001, 480); Mayyā 'Water', which drops the first group."
+          "note": "ʾ-m-ʾa with the god classifier. ʾimmā 'Mother', Ug. um (DULAT 67–68), with the Aramaic emphatic -ā; Spell 27 has 'our Lord' and then Ištar-ummī 'my mother Ištar' (Steiner 1992, 193 and n. 20). Rivals: Haider's Ameja (Haider 2001, 480); Mayyā 'Water', which omits the first group."
         }
       ],
       "translation": "Rot! Turn aside! Turn back! Go out, strangling-demon! My Healer, the Great One! Mother!",
       "confidence": "CANDIDATE",
-      "notes": "Context: Keftiu medical incantation against samānu disease (mycetoma/ergotism). London Medical Papyrus lines ~11,8–12. Recorded in Egyptian group-writing (syllabic orthography), not Linear A script. Seven foreign words with Egyptian determinatives, and the Egyptian epithet pꜣ wr 'the Great One' between the two divine names. Copied late 18th Dynasty, 14th century BCE (Steiner 1992, n. 5). The heading is Egyptian, 'Incantation of the samānu-disease', and the spell is followed by the instruction 'this spell to be said 4 times.' Cf. Steiner 1992 (JNES 51) who reads spells #27–31 and #33 as NWS but skips #32 as 'non-Semitic.' Davis 2026b (83–84 n. 327) agrees: Steiner's NWS interpretation is 'convincing', and the first theonym reads ra-[pa/pi]-ja, rpʾī, with Albright, against Haider's ra-za-ja. He denies #33 to the Keftiu, since its title does not name them. Akulov 2023 provides the most detailed modern transliteration; Akulov reads through Hattic, we read through NWS.\n\nEXTERNAL SOURCE: Not Linear A script. Keftiu language recorded in Egyptian group-writing (syllabic orthography) in the London Medical Papyrus (BM 10059), 14th century BCE. STRUCTURE: Disease addressed + two imperatives (turn aside, turn back) + 'go out' + demon name + deity invocation + Egyptian epithet 'the Great One' + deity invocation. Classic ANE incantation formula: (1) command disease to depart, (2) name the demon (= power over it), (3) invoke protective deities. STEINER 1992 CONTEXT: Steiner (JNES 51) reads all surrounding spells (#27–31, #33) as NWS (Phoenician-Aramaic mix) but explicitly skips #32 as 'non-Semitic.' DEITY PAIRING: rpʾī (Healer), the Great One, + ʾimmā (Mother), as Spell 27 pairs 'our Lord' with Ištar-ummī 'my mother Ištar' (Steiner 1992, 193). Sources: Akulov 2017/2023 (transliteration, Hattic reading), Steiner 1992 (NWS partial reading), Kyriakidis 2002 (phonological analysis), Wreszinski 1912 (editio princeps), Haider 2001 (initial identification of Keftiu deities).",
+      "notes": "Context: Keftiu medical incantation against samānu disease (mycetoma/ergotism). London Medical Papyrus lines ~11,8–12. Recorded in Egyptian group-writing (syllabic orthography), not Linear A script. Seven foreign words with Egyptian determinatives, and the Egyptian epithet pꜣ wr 'the Great One' between the two divine names. Copied late 18th Dynasty, 14th century BCE (Steiner 1992, n. 5). The heading is Egyptian, 'Incantation of the samānu-disease', and the spell is followed by the instruction 'this spell to be said 4 times.' Cf. Steiner 1992 (JNES 51) who reads spells #27–31 and #33 as NWS but skips #32 as 'non-Semitic.' Davis 2026b (83–84 n. 327) agrees: Steiner's NWS interpretation is 'convincing', and the first theonym reads ra-[pa/pi]-ja, rpʾī, with Albright, against Haider's ra-za-ja. He denies #33 to the Keftiu, since its title has no mention of them. Akulov 2023 provides the most detailed modern transliteration; Akulov reads through Hattic, we read through NWS.\n\nEXTERNAL SOURCE: Not Linear A script. Keftiu language recorded in Egyptian group-writing (syllabic orthography) in the London Medical Papyrus (BM 10059), 14th century BCE. STRUCTURE: Disease addressed + two imperatives (turn aside, turn back) + 'go out' + demon name + deity invocation + Egyptian epithet 'the Great One' + deity invocation. Classic ANE incantation formula: (1) command disease to depart, (2) name the demon (= power over it), (3) invoke protective deities. STEINER 1992 CONTEXT: Steiner (JNES 51) reads all surrounding spells (#27–31, #33) as NWS (Phoenician-Aramaic mix) but explicitly skips #32 as 'non-Semitic.' DEITY PAIRING: rpʾī (Healer), the Great One, + ʾimmā (Mother), as in Spell 27 'our Lord' appears beside Ištar-ummī 'my mother Ištar' (Steiner 1992, 193). Sources: Akulov 2017/2023 (transliteration, Hattic reading), Steiner 1992 (NWS partial reading), Kyriakidis 2002 (phonological analysis), Wreszinski 1912 (editio princeps), Haider 2001 (initial identification of Keftiu deities).",
       "source": {
         "di Mino": [
           "WBQY",
@@ -12301,14 +12305,14 @@
           "reading": null,
           "gloss": "heading (unread)",
           "confidence": null,
-          "note": "Broken before; the second sign is ladder-like, favouring ]DE-PA₃ (Younger). Not readable."
+          "note": "Broken before; the second sign is ladder-like, supporting ]DE-PA₃ (Younger). Not readable."
         },
         {
           "linear_a": "RU-RA₂",
           "reading": null,
           "gloss": "sub-heading (unread)",
           "confidence": null,
-          "note": "GORILA reads RU-RA₂ and calls SA-RA₂ practically impossible (I 23); Younger (Linear A Texts) and Uchitel (2016b, 16) read SA-RA₂, which would suit the slot, a heading inside a tablet over whole numbers. No reading."
+          "note": "GORILA reads RU-RA₂, and its editors call SA-RA₂ practically impossible (I 23); Younger (Linear A Texts) and Uchitel (2016b, 16) read SA-RA₂, which would suit the slot, a heading inside a tablet over whole numbers. No reading."
         },
         {
           "linear_a": "*86",
@@ -12470,7 +12474,7 @@
           "root": "k-s-y",
           "morphology": "3ms G-impf ya- + √k-s-y + 2fp obj -kin",
           "confidence": "CANDIDATE",
-          "note": "ya-, the 3ms prefix, on the G imperfect *yaksī of √k-s-y 'to cover' and the 2fp object suffix -kin, with NU writing the final nasal. Amorite has the prefix form in the name Yaksiy-ʾIl (Gelb 1980, nos. 22, 2918). Ugaritic has yks 'he covered himself' and, with an object suffix, w tksynn 'and she covered him' (KTU 1.5 VI 16; 1.10 III 24; DULAT 461–62). -kin is the Proto-Semitic 2fp suffix, genitive and accusative alike (Huehnergard 2019, 54); Ugaritic writes it -kn (Tropper 2000, 225). Rival: a name ending in KI-NU Kīnu, as on ARKH 3a."
+          "note": "ya-, the 3ms prefix, on the G imperfect *yaksī of √k-s-y 'to cover' and the 2fp object suffix -kin, with NU writing the final nasal. Amorite has the prefix form in the name Yaksiy-ʾIl (Gelb 1980, nos. 22, 2918). Ugaritic has yks 'he covered himself' and, with an object suffix, w tksynn 'and she covered him' (KTU 1.5 VI 16; 1.10 III 24; DULAT 461–62). -kin is the Proto-Semitic 2fp suffix, genitive and accusative alike (Huehnergard 2019, 54); in Ugaritic it is written -kn (Tropper 2000, 225). Rival: a name ending in KI-NU Kīnu, as on ARKH 3a."
         },
         {
           "linear_a": "MI-DA-RU-RA",
@@ -12484,7 +12488,7 @@
       ],
       "translation": "May he cover you (women) with dust!",
       "confidence": "CANDIDATE",
-      "notes": "A silver hairpin from the pillar room of Tholos B at Arkhanes, a burial complex in use from MM IA to LM IIIA (Santamaria 2023, 282). One line runs along the shaft: two words, each closed by a dot, JA-KI-SI-KI-NU · MI-DA-RU-RA ·. The pin was first published in Sakellarakis and Sapouna-Sakellaraki's Archanes (1997, vol. I, 332–33, fig. 296; Del Freo and Zurbach 2011, 86), and its context is mixed, MM I to LM I (Younger 2023). Verduci and Davis date it to LM I by comparison with the silver pin KN Zf 31; Sakellaraki, Del Freo, Olivier and Zurbach set it with a Protopalatial assemblage, beside ARKH Zc 8, KN 49 and PH 6–7 (Santamaria 2023, 282).\n\nRILA reads word 2 MI-DA-RU-RA. Its editors' drawing of 2018 shows a forked third sign and two short strokes for the fourth (Kadmos 57, 22, reproduced in Santamaria 2023, 282). The previous reading, MI-DA-MA-RA₂, stands in Younger (2023).\n\nThe sentence is a verb with its object suffix and a second accusative: yaksīkin midrara 'May he cover you with dust!'. Hebrew builds the same clause with the same root, וַאֲכַסֵּךְ מֶשִׁי 'I covered you with silk' (Ezek 16:10), and HALOT lists the construction with two accusatives (488). Dust is a covering this verb takes: וְכִסָּהוּ בֶּעָפָר 'he shall cover it with dust' (Lev 17:13), לְכַסּוֹת עָלָיו עָפָר 'to cover it with dust' (Ezek 24:7), יְכַסֵּךְ אֲבָקָם 'their dust shall cover you' (Ezek 26:10, to Tyre, a feminine 'you'). The suffix -kin addresses women in the plural, and the object is a woman's pin.\n\nThe pin lay in a tomb, and covering with dust is the language of burial and mourning: יַחַד עַל־עָפָר יִשְׁכָּבוּ וְרִמָּה תְּכַסֶּה עֲלֵיהֶם 'together they lie in the dust, and the worm covers them' (Job 21:26). At Ugarit the mourner covers himself, lpš yks mỉzrtm 'for clothing he covered himself with a ritual tunic' (KTU 1.5 VI 16; DULAT 461), and the king of Nineveh does the same in ashes, וַיְכַס שַׂק וַיֵּשֶׁב עַל־הָאֵפֶר (Jonah 3:6). After Thera erupted, the Minoans brought its pumice into their rites. It has been found beside horns of consecration at Palaikastro, with a sacrifice in a well at Zakros, and set out in cups at Petras (Driessen and Macdonald 1997, 97).\n\nYounger counts the pin among the few prose statements of the corpus, with the hairpins CR(?) Zf 1, KN Zf 31 and PL Zf 1 (2023).\n\nRival: a personal name in word 1, ending in KI-NU Kīnu, as on ARKH 3a.",
+      "notes": "A silver hairpin from the pillar room of Tholos B at Arkhanes, a burial complex in use from MM IA to LM IIIA (Santamaria 2023, 282). One line runs along the shaft: two words, each closed by a dot, JA-KI-SI-KI-NU · MI-DA-RU-RA ·. The pin was first published in Sakellarakis and Sapouna-Sakellaraki's Archanes (1997, vol. I, 332–33, fig. 296; Del Freo and Zurbach 2011, 86), and its context is mixed, MM I to LM I (Younger 2023). Verduci and Davis date it to LM I by comparison with the silver pin KN Zf 31; Sakellaraki, Del Freo, Olivier and Zurbach set it with a Protopalatial assemblage, beside ARKH Zc 8, KN 49 and PH 6–7 (Santamaria 2023, 282).\n\nRILA reads word 2 MI-DA-RU-RA. Its editors' drawing of 2018 shows a forked third sign and two short strokes for the fourth (Kadmos 57, 22, reproduced in Santamaria 2023, 282). The previous reading, MI-DA-MA-RA₂, stands in Younger (2023).\n\nThe sentence is a verb with its object suffix and a second accusative: yaksīkin midrara 'May he cover you with dust!'. Hebrew has the same clause with the same root, וַאֲכַסֵּךְ מֶשִׁי 'I covered you with silk' (Ezek 16:10), and HALOT lists the construction with two accusatives (488). Dust is a covering this verb takes: וְכִסָּהוּ בֶּעָפָר 'he shall cover it with dust' (Lev 17:13), לְכַסּוֹת עָלָיו עָפָר 'to cover it with dust' (Ezek 24:7), יְכַסֵּךְ אֲבָקָם 'their dust shall cover you' (Ezek 26:10, to Tyre, a feminine 'you'). The suffix -kin refers to women in the plural, and the object is a woman's pin.\n\nThe pin lay in a tomb, and covering with dust is the language of burial and mourning: יַחַד עַל־עָפָר יִשְׁכָּבוּ וְרִמָּה תְּכַסֶּה עֲלֵיהֶם 'together they lie in the dust, and the worm covers them' (Job 21:26). At Ugarit the mourner covers himself, lpš yks mỉzrtm 'for clothing he covered himself with a ritual tunic' (KTU 1.5 VI 16; DULAT 461), and the king of Nineveh does the same in ashes, וַיְכַס שַׂק וַיֵּשֶׁב עַל־הָאֵפֶר (Jonah 3:6). After Thera erupted, the Minoans brought its pumice into their rites. It has been found beside horns of consecration at Palaikastro, with a sacrifice in a well at Zakros, and set out in cups at Petras (Driessen and Macdonald 1997, 97).\n\nYounger counts the pin among the few prose statements of the corpus, with the hairpins CR(?) Zf 1, KN Zf 31 and PL Zf 1 (2023).\n\nRival: a personal name in word 1, ending in KI-NU Kīnu, as on ARKH 3a.",
       "source": {
         "di Mino": [
           "JA-KI-SI-KI-NU",
@@ -12548,7 +12552,7 @@
       ],
       "translation": "The dance of the Upright One […].",
       "confidence": "CANDIDATE",
-      "notes": "Context: Harbor town of Knossos. Single inked sequence, terminal word-divider. RILA-S1 leaves the last sign unread.\n\nA votive naming the dance of the goddess — epigraphic counterpart to Minoan ecstatic-dance iconography. RILA-S1 reads the sequence leftward.",
+      "notes": "Context: Harbor town of Knossos. Single inked sequence, terminal word-divider. RILA-S1 leaves the last sign unread.\n\nA votive recording the dance of the goddess—epigraphic counterpart to Minoan ecstatic-dance iconography. RILA-S1 reads the sequence leftward.",
       "source": {
         "di Mino": [
           "RI-QE-TI",
@@ -12576,7 +12580,7 @@
       ],
       "translation": "Honey 3; malt.",
       "confidence": "SPECULATIVE",
-      "notes": "Context: HT Zb series—vessel labels. A clay vessel from Casa VAP (La Rosa and Pugliese Carratelli 1987).\n\nThe edition reads the numeral 3, and the drawing has three unit strokes, two beside DI and one lower down. The label names what the jar held.",
+      "notes": "Context: HT Zb series—vessel labels. A clay vessel from Casa VAP (La Rosa and Pugliese Carratelli 1987).\n\nThe edition reads the numeral 3, and the drawing has three unit strokes, two beside DI and one lower down. The label records what the jar held.",
       "source": {
         "di Mino": [
           "DI",
@@ -13639,7 +13643,7 @@
           "reading": null,
           "gloss": "a qab of madder (QA in the *402 cup, A 510)",
           "confidence": "CANDIDATE",
-          "note": "The measuring cup QA-PA₃ qab, named by its first sign; PU, madder, is the measured commodity. See QA2+[?]+PU."
+          "note": "The measuring cup QA-PA₃ qab, denoted by its first sign; PU, madder, is the measured commodity. See QA2+[?]+PU."
         },
         {
           "linear_a": "QA2+[?]+RE",
@@ -13776,7 +13780,7 @@
           "reading": "ʿAnatī nawaya",
           "gloss": "my Anat, my abode",
           "confidence": "CANDIDATE",
-          "note": "Six signs survive between broken edges, with no divider within (GORILA V 31); sign-groups likely stood to either side. Read as two words, A-NA-TI + NA-WA-JA (*301 = NA), as IO Za 6 runs I-NA-TA-I-ZU-DI-SI-KA undivided. A-NA-TI ʿAnatī 'my Anat': Ugaritic ʿnt, Baʿal's sister (DULAT 167–168; semitic_roots 2771), the initial ʿ unwritten and TI writing t with the 1cs -ī; IO Za 6, from the same sanctuary, spells her I-NA-TA-I ʿInatī. NA-WA-JA nawaya 'my abode': nāweh 'pasture, dwelling place' (HALOT 678; semitic_roots 3654) with the 1cs -ya, spelled with the -*301-WA-JA of the formula verb A-TA-I-*301-WA-JA 'I make myself a dwelling' on IO Za 2, 3 and 7 (di Mino, Ya Diktu). Hebrew names the deity so: YHWH nəwēh-ṣedeq 'YHWH, abode of righteousness' (Jer 50:7), and nəwēh qodšekā 'your holy abode' (Exod 15:13). A is dotted at the break, so A-NA-TI may close a longer word."
+          "note": "Six signs survive between broken edges, with no divider within (GORILA V 31); sign-groups likely stood to either side. Read as two words, A-NA-TI + NA-WA-JA (*301 = NA), as I-NA-TA-I-ZU-DI-SI-KA runs undivided on IO Za 6. A-NA-TI ʿAnatī 'my Anat': Ugaritic ʿnt, Baʿal's sister (DULAT 167–168; semitic_roots 2771), the initial ʿ unwritten and TI writing t with the 1cs -ī; on IO Za 6, from the same sanctuary, her name is spelled I-NA-TA-I ʿInatī. NA-WA-JA nawaya 'my abode': nāweh 'pasture, dwelling place' (HALOT 678; semitic_roots 3654) with the 1cs -ya, spelled with the -*301-WA-JA of the formula verb A-TA-I-*301-WA-JA 'I make myself a dwelling' on IO Za 2, 3 and 7 (di Mino, Ya Diktu). In Hebrew the deity is called so: YHWH nəwēh-ṣedeq 'YHWH, abode of righteousness' (Jer 50:7), and nəwēh qodšekā 'your holy abode' (Exod 15:13). A is dotted at the break, so A-NA-TI may close a longer word."
         }
       ],
       "translation": "[…] my Anat, my abode […]",
@@ -13921,7 +13925,7 @@
       ],
       "translation": "The dwelling of the Mount of She-of-the-Bull—of Mount Ida—in righteousness.",
       "confidence": "CANDIDATE",
-      "notes": "Context: MM IIB clay tablet (3 × 5.4 cm) from the Phaistos palace—among the oldest Linear A tablets, and the only numeral-free multi-word syllabic text in the untranslated residue. A proto-libation-formula dedication: both thematic roots of the LM I peak-sanctuary formula (√n-w-y 'dwelling', √y-š-r 'righteousness') appear here roughly three centuries before the stone vessels. The heading spells nawā phonetically with plain NA, predating the *301 rebus convention (*301 = /na/ derives from this root). Kamares cave sanctuary, on Ida's south face overlooking Phaistos, peaks in use MM IB–IIB—the tablet's own generation.\n\nA-RI is read harrī 'mountain of', over ʿalē 'upon, for' (the house dative is la-, and the A-RA/A-RI/A-RU case triple argues nominal inflection) and ʾarī 'lion' (circular with the A-RI-NI-TA derivation). Alternate rendering under ʿalē: 'A dwelling—for She-of-the-Bull, for Ida—in righteousness.' Open caveat: ṯawrīnīt-a keeps -TA where the construct chain expects genitive -TI; the gentilic family shows both surface forms (-TA HT25a/ZA8, -TI KHWc2005 kanaʿanītī), so divine names may stand diptotic/frozen. No word parses as a verb: the text is a nominal dedication throughout.",
+      "notes": "Context: MM IIB clay tablet (3 × 5.4 cm) from the Phaistos palace—among the oldest Linear A tablets, and the only numeral-free multi-word syllabic text in the untranslated residue. A proto-libation-formula dedication: both thematic roots of the peak-sanctuary formula (√n-w-y 'dwelling', √y-š-r 'righteousness') appear here, in MM IIB, before the stone vessels of MM IIIB–LM IB. Jeremiah joins the same three, the abode, righteousness and the mountain: nəwēh-ṣedeq har haqqōdeš 'abode of righteousness, mountain of holiness' (Jer 31:23; HALOT 678). In the heading, nawā is spelled with NA, the other sign for /na/ beside *301, the logogram that takes its value from this noun.\n\nA-RI is read harrī 'mountain of', over ʿalē 'upon, for' (the house dative is la-, and the A-RA/A-RI/A-RU case triple supports nominal inflection) and ʾarī 'lion' (circular with the A-RI-NI-TA derivation). Alternate rendering under ʿalē: 'A dwelling—for She-of-the-Bull, for Ida—in righteousness.' Open caveat: ṯawrīnīt-a keeps -TA where genitive -TI is expected in a construct chain; the gentilic family shows both surface forms (-TA HT25a/ZA8, -TI KHWc2005 kanaʿanīt), so divine names may stand diptotic/frozen. No word parses as a verb: the text is a nominal dedication throughout.",
       "source": {
         "di Mino": [
           "I-NA-WA",
@@ -13940,7 +13944,7 @@
           "reading": "Kubariya",
           "gloss": "section heading—(wool) of Kubariya, a town of Ugarit; rival Gubliya 'the Byblian'",
           "confidence": "SPECULATIVE",
-          "note": "The Ugaritic town kbry (KTU 4.800 II 18), syllabic URU ku-ba-ri-ia-a in the town list RS 25.455A+ I 4, as van Soldt reads it (DULAT 424; RGTC 12/2, 165), sign for sign KU-PA₃-RI-JA. The same list names Baṣīru at I 10 (RGTC 12/2, 53). Rival: Gubliya, Gubla with the gentilic -iya, as Amorite GUBL-AJ-I (Gelb 1980, nos. 1793–1794) and Hebrew gibli, with RI for l."
+          "note": "The Ugaritic town kbry (KTU 4.800 II 18), syllabic URU ku-ba-ri-ia-a in the town list RS 25.455A+ I 4, as van Soldt reads it (DULAT 424; RGTC 12/2, 165), sign for sign KU-PA₃-RI-JA. The same list has Baṣīru at I 10 (RGTC 12/2, 53). Rival: Gubliya, Gubla with the gentilic -iya, as Amorite GUBL-AJ-I (Gelb 1980, nos. 1793–1794) and Hebrew gibli, with RI for l."
         },
         {
           "linear_a": "KI-MA+RU-[",
@@ -13981,7 +13985,7 @@
       "translation": "Of-Kubariya: KI-MA+RU-[…] 6. The wool: 10[…]. […] 9½. The wool: 6. The Baṣirean: the wool […]. RU-I-KO: MA+RU-[…].",
       "confidence": "SPECULATIVE",
       "status": "incomplete",
-      "notes": "Context: LM IB two-section wool ledger. Wool allocations under the headings KU-PA₃-RI-JA and PA-SA-RI-JA.\n\nGORILA I 42–43: .1 KU-PA₃-RI-JA · KỊ-MA+RU[ .2 6 MA+RU-ME 10[ .3 9 ½ MA+RU-MẸ 6 .4 PA-SA-RI-JA · MA+RU-MẸ[ .5 RỤ-Ị-KO · MA+RU[. The wool ligature MA+RU (A559) opens the group on every line, and marūm 'the wool' carries the quantities. The recto preserves 31½ wool units; restored to 45, ten times the verso's 4½ talents, it answers 45 uninscribed noduli found nearby, all stamped by one signet ring, presumably gold, with a boat (CMS II,6 no. 20) (Hallager 2002, after Palaima 1994, apud Del Freo 2020, 56–57; Nosch and Weilhartner 2026, 131). Complete when RU-I-KO is resolved.",
+      "notes": "Context: LM IB two-section wool ledger. Wool allocations under the headings KU-PA₃-RI-JA and PA-SA-RI-JA.\n\nGORILA I 42–43: .1 KU-PA₃-RI-JA · KỊ-MA+RU[ .2 6 MA+RU-ME 10[ .3 9 ½ MA+RU-MẸ 6 .4 PA-SA-RI-JA · MA+RU-MẸ[ .5 RỤ-Ị-KO · MA+RU[. The wool ligature MA+RU (A559) opens the group on every line, and marūm 'the wool' carries the quantities. The recto preserves 31½ wool units; restored to 45, ten times the verso's 4½ talents, it matches 45 uninscribed noduli found nearby, all stamped by one signet ring, presumably gold, with a boat (CMS II,6 no. 20) (Hallager 2002, after Palaima 1994, apud Del Freo 2020, 56–57; Nosch and Weilhartner 2026, 131). Complete when RU-I-KO is resolved.",
       "source": {
         "di Mino": [
           "MA-RU-ME",
@@ -14118,7 +14122,7 @@
         }
       ],
       "translation": "The choicest (RA-*164-TI): contribution—wine 30. The royal account: 5½. Dūmatī: 43½.",
-      "notes": "True minimal pair with HT17 (same scribe, heading, and second line)—the variable third slot holds Siddāri there and Dūmatī here, name for name. DU-ME-DI is read as a PN: the DE-ME-TE = Dimtu control fails (HT 94b reads RA-[?]-DE-ME-TE, one word with a sign lost after RA), and the √dwm name family—AmoriteDūmat-An (cuneiform-explicit DU-MA-TA-AN), Hebrew Dūmāh (Gen 25:14), Harding's dmt/dwmt/dymt cluster—gives the PN an etymological first vowel where a Dimtu/Tower-estate oblique needs an unexplained u-grade. Dūmatī's 43½ is large but precedented for single recipients on wine tablets (TE-TU 56 on HT13, I-MI-SA-RA 43 on HT27a). The Tower-estate oblique remains the rival.",
+      "notes": "True minimal pair with HT17 (same scribe, heading, and second line)—the variable third slot holds Siddāri there and Dūmatī here, name for name. DU-ME-DI is read as a PN: the DE-ME-TE = Dimtu control fails (HT 94b reads RA-[?]-DE-ME-TE, one word with a sign lost after RA), and the √dwm name family—Amorite Dūmat-An (cuneiform-explicit DU-MA-TA-AN), Hebrew Dūmāh (Gen 25:14), Harding's dmt/dwmt/dymt cluster—gives the PN an etymological first vowel where a Dimtu/Tower-estate oblique needs an unexplained u-grade. Dūmatī's 43½ is large but precedented for single recipients on wine tablets (TE-TU 56 on HT13, I-MI-SA-RA 43 on HT27a). The Tower-estate oblique remains the rival.",
       "source": {
         "di Mino": [
           "RA-*164-TI",
@@ -14208,7 +14212,7 @@
           "reading": "kaddū",
           "gloss": "jars, 3 units—closes the list",
           "confidence": "PROBABLE",
-          "note": "Ug. kd /kaddu/ 'pitcher, jar', the standard wine-jar unit (kd yn); ZA15b pairs KA-DI directly with VIN 3. Kvashilava 2014b independently identifies KA-DI on ZA 4/ZA 15 as a vessel name from a rival (Kartvelian) framework—identification-level convergence."
+          "note": "Ug. kd /kaddu/ 'pitcher, jar', the standard wine-jar unit (kd yn); on ZA15b KA-DI stands directly beside VIN 3. Kvashilava 2014b independently identifies KA-DI on ZA 4/ZA 15 as a vessel name from a rival (Kartvelian) framework—identification-level convergence."
         }
       ],
       "translation": "[…] 5; JA-TO-JA[…] 3; ʿAttiru 4; Yapaʿu 1[; [?]-TU-ME-SE 18; gift for the Heroes 4; wine-stewards 13; pourings 5; [unread: E-*82] 50; jars 3. (Verso ZA4b: WINE 104.)",
@@ -14231,7 +14235,7 @@
       "translation": "May what comes forth bear fruit.",
       "confidence": "CANDIDATE",
       "coverage": "1/1 words (100%)",
-      "notes": "Context: Peak sanctuary; sole word inscription (LM IA)\n\nThe sole word of the Syme inscription (first edition, transcription only: Muhly & Olivier 2008, 212–13, HM 5585, found 1987). A prayer for the yield: Hebrew sets the two verbs in one verse, וְיָצָא חֹטֶר … יִפְרֶה (Isa 11:1), and calls the crop what comes forth from the field (Deut 14:22). On the rival reading the libation is the grammatical subject, what goes out of the vessel glorifying the goddess—cf. Isa 60:13 לְפָאֵר מְקוֹם מִקְדָּשִׁי \"to beautify the place of my sanctuary\" and Ben Sira 50:20.",
+      "notes": "Context: Peak sanctuary; sole word inscription (LM IA)\n\nThe sole word of the Syme inscription (first edition, transcription only: Muhly & Olivier 2008, 212–13, HM 5585, found 1987). A prayer for the yield: Isa 11:1 has the two verbs in one verse, וְיָצָא חֹטֶר … יִפְרֶה, and in Hebrew the crop is called what comes forth from the field (Deut 14:22). On the rival reading the libation is the grammatical subject, what goes out of the vessel glorifying the goddess—cf. Isa 60:13 לְפָאֵר מְקוֹם מִקְדָּשִׁי \"to beautify the place of my sanctuary\" and Ben Sira 50:20.",
       "source": {
         "di Mino": [
           "JA-PA-RA-JA-SE"
@@ -14300,7 +14304,7 @@
       ],
       "translation": "The Tylissian (jar).",
       "status": "complete",
-      "notes": "Whole-text CANDIDATE. A provenance label naming the jar's origin, as SU-KI-RI-TE-I-JA on HT Zb 158b.",
+      "notes": "Whole-text CANDIDATE. A provenance label marking the jar's origin, as SU-KI-RI-TE-I-JA on HT Zb 158b.",
       "source": "di Mino"
     },
     "PKZa28": {
@@ -14638,7 +14642,7 @@
           "reading": "ʿAmma-wāṣiʾ",
           "gloss": "the Kinsman who comes forth (divine epithet)",
           "confidence": "CANDIDATE",
-          "note": "ʿamma 'kinsman' (A-MA) with wāṣi(ʾ), masculine active participle of √w-ṣ-ʾ 'go out, appear', final ʾ unwritten; Amorite Yawṣiʾ-ʾIl 'El has come forth' (Gelb AS 21, no. 3574), Old Babylonian wāṣiu 'going out' (CAD A/2 383). Rivals: ʾammāṣ 'Strong One' (Hebrew ʾammîṣ), which leaves -WA- unread; the dedicant's name; a Luwian name in -wašu (Tarḫuwašu, Ariwašu). Paired with KA-NI-JA-MI as second El-epithet."
+          "note": "ʿamma 'kinsman' (A-MA) with wāṣi(ʾ), masculine active participle of √w-ṣ-ʾ 'go out, appear', final ʾ unwritten; Amorite Yawṣiʾ-ʾIl 'El has come forth' (Gelb AS 21, no. 3574), Old Babylonian wāṣiu 'going out' (CAD A/2 383). Rivals: ʾammāṣ 'Strong One' (Hebrew ʾammîṣ), under which -WA- remains unread; the dedicant's name; a Luwian name in -wašu (Tarḫuwašu, Ariwašu). Paired with KA-NI-JA-MI as second El-epithet."
         },
         {
           "linear_a": "KA-NI-JA-MI",
@@ -14671,7 +14675,7 @@
       ],
       "translation": "The Kinsman who comes forth, Creator of the Sea of the Isle: I, Kakki-šenuti, make (this) ready.",
       "period": "LM IA",
-      "notes": "Gold pin, Hagios Nikolaos Museum 9675, of unknown findspot; GORILA sets it under Crete with a query (GORILA IV 146–147). Its style dates it to LM IA, and the reverse carries a long, wavy tendril with opposed clusters of trefoil flowers or leaves (Younger, Linear A Texts, other texts); Salgarella's table of documents by period has it under LM IA too (2020, 44). The silver pin KN Zf 31, from Mavro Spilio, has the same stylistic date and a row of crocus blossoms on its reverse (Younger).\n\nOne line of 18 signs, shallowly incised, with four dividers: A-MA-WA-SI · KA-NI-JA-MI · I-JA · QA-KI-SE-NU-TI · A-TA-DE. Word 4's second sign is KI, as in the photograph. KN Za 10b breaks after I-JA[ (GORILA IV, 9); this pin carries the only whole I-JA.\n\nThe first two words name a god by two masculine participles. A-MA-WA-SI ʿAmma-wāṣiʾ 'the Kinsman who comes forth' is built as the royal name ʿAmmu-rāpiʾ, kinsman and participle of a root ending in ʾ, which Ugarit writes ʿmrpỉ and am-mu-ra-pí (DULAT 162–163). Amorite sets the verb on El, Yawṣiʾ-ʾIl 'El has come forth' (Gelb 1980, no. 3574), and Hebrew has its participle of YHWH: kî hinnēh YHWH yōṣēʾ mimməqômô 'for behold, YHWH comes forth from his place' (Mic 1:3). KA-NI-JA-MI qāniy-yammi 'Creator of the Sea' has the sea where ʾl qn ʾrṣ has the earth (KAI 26 A III 18; Gen 14:19), and Ps 95:5 says it of YHWH: ʾăšer-lô hayyām wəhûʾ ʿāśāhû 'the sea is his, and he made it'. Both masculine forms point to El, while Athirat's title is the feminine qnyt ʾilm (KTU 1.4 III 26).\n\nI-JA ʾiya 'of the isle' depends on the sea, 'the Sea of the Isle'; the isle may be Crete itself, ʾî Kaptôr 'the island of Caphtor' (Jer 47:4). Hebrew has the pair as ʾiyyê hayyām 'the islands of the sea' (Isa 11:11).\n\nQA-KI-SE-NU-TI names the dedicant, Kakki-šenuti: the Hurrian name Kakki-šenni with the Semitic nominative -u, as Mari writes Atal-šenni a-dal-še-nu (Monti 2017, 230), and the name suffix -ti, as JA-KU-TI Yaqūti beside JA-KU. KN Wb 33 may carry the name (QA-KI[, NU-SE-[; GORILA II 82). A-TA-DE closes the text, ʾaʿattid 'I make (this) ready', the 1cs D stem of √ʿ-t-d with its doubled t unwritten. Hebrew has the root with an object in the Piel, ʿattədāh 'make it ready' (Prov 24:27; HALOT 901), and Aramaic in the Pael, of statues a man prepared (DNWSI 897). The bronze bowl KO (?) Zf 2 has AU-TA-DE, this group with AU for A (Karetsou, Godart and Olivier 1985, 135).\n\nWeak points: KA writes the q of KA-NI-JA-MI on a pin that has QA in QA-KI-SE-NU-TI; the order 'sea of the isle' has no parallel; A-MA-WA-SI, KA-NI-JA-MI and A-TA-DE stand here only.\n\nRival: Thomas takes A-MA-WA-SI, the first word, for a verb (2020, 16). Rival: Soldani sets KA-NI-JA-MI beside U-NA-RU-KA-[ ]-JA-SI of PK Za 12, as the libation formula's verb without its prefix u-na- (2012, 222–223). Rival: A-TA-DE as the G stem ʾaʿtid(u), spelled the same. Rival: A-TA-DE as *watid- 'peg, pin', the pin naming itself.",
+      "notes": "Gold pin, Hagios Nikolaos Museum 9675, of unknown findspot; GORILA lists it under Crete with a query (GORILA IV 146–147). Its style dates it to LM IA, and the reverse carries a long, wavy tendril with opposed clusters of trefoil flowers or leaves (Younger, Linear A Texts, other texts); Salgarella's table of documents by period has it under LM IA too (2020, 44). The silver pin KN Zf 31, from Mavro Spilio, has the same stylistic date and a row of crocus blossoms on its reverse (Younger).\n\nOne line of 18 signs, shallowly incised, with four dividers: A-MA-WA-SI · KA-NI-JA-MI · I-JA · QA-KI-SE-NU-TI · A-TA-DE. Word 4's second sign is KI, as in the photograph. KN Za 10b breaks after I-JA[ (GORILA IV, 9); this pin carries the only whole I-JA.\n\nThe first two words designate a god by two masculine participles. A-MA-WA-SI ʿAmma-wāṣiʾ 'the Kinsman who comes forth' is built as the royal name ʿAmmu-rāpiʾ, kinsman and participle of a root ending in ʾ, written at Ugarit as ʿmrpỉ and am-mu-ra-pí (DULAT 162–163). Amorite attests the verb with El, Yawṣiʾ-ʾIl 'El has come forth' (Gelb 1980, no. 3574), and Hebrew has its participle of YHWH: kî hinnēh YHWH yōṣēʾ mimməqômô 'for behold, YHWH comes forth from his place' (Mic 1:3). KA-NI-JA-MI qāniy-yammi 'Creator of the Sea' has the sea where ʾl qn ʾrṣ has the earth (KAI 26 A III 18; Gen 14:19), and the psalmist says it of YHWH: ʾăšer-lô hayyām wəhûʾ ʿāśāhû 'the sea is his, and he made it' (Ps 95:5). Both masculine forms point to El, while Athirat's title is the feminine qnyt ʾilm (KTU 1.4 III 26).\n\nI-JA ʾiya 'of the isle' depends on the sea, 'the Sea of the Isle'; the isle may be Crete itself, ʾî Kaptôr 'the island of Caphtor' (Jer 47:4). Hebrew has the pair as ʾiyyê hayyām 'the islands of the sea' (Isa 11:11).\n\nQA-KI-SE-NU-TI is the dedicant's name, Kakki-šenuti: the Hurrian name Kakki-šenni with the Semitic nominative -u, as Mari scribes write Atal-šenni a-dal-še-nu (Monti 2017, 230), and the name suffix -ti, as JA-KU-TI Yaqūti beside JA-KU. KN Wb 33 may carry the name (QA-KI[, NU-SE-[; GORILA II 82). A-TA-DE closes the text, ʾaʿattid 'I make (this) ready', the 1cs D stem of √ʿ-t-d with its doubled t unwritten. Hebrew has the root with an object in the Piel, ʿattədāh 'make it ready' (Prov 24:27; HALOT 901), and Aramaic in the Pael, of statues a man prepared (DNWSI 897). The bronze bowl KO (?) Zf 2 has AU-TA-DE, this group with AU for A (Karetsou, Godart and Olivier 1985, 135).\n\nWeak points: KA writes the q of KA-NI-JA-MI on a pin that has QA in QA-KI-SE-NU-TI; the order 'sea of the isle' has no parallel; A-MA-WA-SI, KA-NI-JA-MI and A-TA-DE stand here only.\n\nRival: Thomas takes A-MA-WA-SI, the first word, for a verb (2020, 16). Rival: Soldani sets KA-NI-JA-MI beside U-NA-RU-KA-[ ]-JA-SI of PK Za 12, as the libation formula's verb without its prefix u-na- (2012, 222–223). Rival: A-TA-DE as the G stem ʾaʿtid(u), spelled the same. Rival: A-TA-DE as *watid- 'peg, pin', the pin bearing its own name.",
       "source": {
         "di Mino": [
           "A-MA-WA-SI",
@@ -14820,7 +14824,7 @@
       "translation": "HT Zd 157: WI-JA-SU [recipient's name] · MA-TI-TI 'gift' · silver. HT Zd 156: silver 1 · silver 1½ · silver 2¼ · silver 3⅜ · TA-JA ¹⁄₁₆: a reckoning of interest, each sum the last and half of it again.",
       "confidence": "CANDIDATE",
       "status": "incomplete",
-      "notes": "GORILA IV 132–135 presents HT Zd 156 (HM 53) and HT Zd 157 (HM 54) as separate stucco fragments from the same wall; their continuation is not physically demonstrated.\n\nThe sign before each count: GORILA reads sign 24, NE, before the first two, each dotted, and 319 before the next two (IV 133). Schrijver prints ]*319 1 *319 1J *319 2E *319 3EF ta-ja K [ and leaves open whether *319 is a variant of *24 NE (2014, 14); Corazza et al. print *319 four times (2021, 3). The record follows the two. Stieglitz, from Brice's edition, reads 'at least six entries, all of which are preceded by the Minoan sign I (L14)', the fifth and sixth where the record has TA-JA and K (1978, 127, 129).\n\nThe series 1, 1½, 2¼, 3⅜ is a sum of 1 growing by half each term with the interest joined to the capital, and Olivier's TA-JA ¹⁄₁₆ as 5¹⁄₁₆ is its fifth term (apud Schoep 2002, 32). The Old Babylonian laws provide for a creditor who 'has added the interest to the capital', and a school problem asks in how many years a gur lent at interest and its interest 'become equal' (CAD Ṣ 159–160, s.v. ṣibtu A). Pope calls it 'a ready reckoner of some kind' and derives from it the multiples of 19 in the accounts (1960, 204). Rival: a separator between the terms, 'p.-ê. signe de ponctuation' in GORILA's corrigenda (V 80) and 'a possible separator' for Corazza et al.; on HT 132 the sign follows a divider and takes 5, and the edition's index files it there as a logogram (V 297)."
+      "notes": "GORILA IV 132–135 presents HT Zd 156 (HM 53) and HT Zd 157 (HM 54) as separate stucco fragments from the same wall; their continuation is not physically demonstrated.\n\nThe sign before each count: GORILA reads sign 24, NE, before the first two, each dotted, and 319 before the next two (IV 133). Schrijver prints ]*319 1 *319 1J *319 2E *319 3EF ta-ja K [ and leaves open whether *319 is a variant of *24 NE (2014, 14); Corazza et al. print *319 four times (2021, 3). The record follows the two. Stieglitz, from Brice's edition, reads 'at least six entries, all of which are preceded by the Minoan sign I (L14)', the fifth and sixth where the record has TA-JA and K (1978, 127, 129).\n\nThe series 1, 1½, 2¼, 3⅜ is a sum of 1 growing by half each term with the interest joined to the capital, and Olivier's TA-JA ¹⁄₁₆ as 5¹⁄₁₆ is its fifth term (apud Schoep 2002, 32). The Old Babylonian laws provide for a creditor who 'has added the interest to the capital', and in a school problem the question is in how many years a gur lent at interest and its interest 'become equal' (CAD Ṣ 159–160, s.v. ṣibtu A). Pope calls it 'a ready reckoner of some kind' and derives from it the multiples of 19 in the accounts (1960, 204). Rival: a separator between the terms, 'p.-ê. signe de ponctuation' in GORILA's corrigenda (V 80) and 'a possible separator' for Corazza et al.; on HT 132 the sign follows a divider and takes 5, and the edition's index lists it there as a logogram (V 297)."
     },
     "HT9b": {
       "site": "Haghia Triada",
@@ -14899,7 +14903,7 @@
       "translation": "PA₃ · WA-JA-PI[…]. Likewise: Padī 3, A-SI 3, ʿAttu 8, the waitress 2, the official 2, Taḫe 2, Dīnāyu 4. Total 24.",
       "confidence": "SPECULATIVE",
       "status": "incomplete",
-      "notes": "Verso of HT9a: the same roster with smaller amounts, under a ruled heading. The second entry is A-SI; Younger allows A-RU, the HT9a name, which the image does not favour. KA-*305 ka-ḏā 'likewise' heads the repeated roster. Arithmetic exact: 3+3+8+2+2+2+4 = 24.",
+      "notes": "Verso of HT9a: the same roster with smaller amounts, under a ruled heading. The second entry is A-SI; Younger allows A-RU, the HT9a name, which the image does not support. KA-*305 ka-ḏā 'likewise' heads the repeated roster. Arithmetic exact: 3+3+8+2+2+2+4 = 24.",
       "source": "GORILA"
     },
     "HT9a": {
@@ -15034,7 +15038,7 @@
         {
           "linear_a": "KU-ZU-NI",
           "reading": "Kuṯinu",
-          "meaning": "personal name, 5 personnel; Ugaritic Kušinu (kṯn)",
+          "meaning": "personal name, 5 personnel; Ugaritic kṯn",
           "confidence": "CANDIDATE",
           "note": "Ugaritic kṯn, syllabic ku-ši-nu (Kinlaw 1967, 76); the same man receives 18 on HT 13, where DA-SI-*118 and TE-KI also recur."
         },
@@ -15060,7 +15064,7 @@
       "translation": "Work assignment · the sanctuaries · men: Dardaʿ 12; builders 12; the storehouse 6; those of Acacia 24; Kuṯinu 5; Tegi 3; the estate 4. Total 66.",
       "confidence": "CANDIDATE",
       "status": "complete",
-      "notes": "A roster of 66 men under A-DU · the doubled *307 · VIR, the heading of HT 97a (KA-RU · *307+*307 · VIR+KA 82); A-DU heads men again on HT 88 (VIR+KA 20). The seven entries sum exactly: 12+12+6+24+5+3+4 = 66. Hand 9 wrote this tablet and HT 122, found with it in room 7 of the Casa del Lebete; the two share DA-RI-DA, DA-SI-*118, DA-RE and TE-KE/TE-KI, and HT 122's KU-DA 1 with KU-RO 65 makes the same 66 (Montecchi 2010, 22). KU-ZU-NI, TE-KI and DA-SI-*118 stand together on HT 13, and DA-RE, U-*325-ZA and DA-RI-DA on HT 10a: standing units, drawn on for men, wine and emmer. Ugarit closes its rosters the same way: tgmr bnš mlk 'sum total of the men of the king' (KTU 4.141 II 25; DULAT 848–849). On .5 the DA of DA-RE is dotted; KU-RO[ is broken after RO, and a seventh stroke on .6 is a nail mark (GORILA I 130–31). Rival for A-DU: a place or person that sends and receives men and grain (Montecchi 2008, 319).",
+      "notes": "A roster of 66 men under A-DU · the doubled *307 · VIR, the heading of HT 97a (KA-RU · *307+*307 · VIR+KA 82); A-DU heads men again on HT 88 (VIR+KA 20). The seven entries sum exactly: 12+12+6+24+5+3+4 = 66. Hand 9 wrote this tablet and HT 122, found with it in room 7 of the Casa del Lebete; the two share DA-RI-DA, DA-SI-*118, DA-RE and TE-KE/TE-KI, and HT 122's KU-DA 1 with KU-RO 65 makes the same 66 (Montecchi 2010, 22). KU-ZU-NI, TE-KI and DA-SI-*118 stand together on HT 13, and DA-RE, U-*325-ZA and DA-RI-DA on HT 10a: standing units, drawn on for men, wine and emmer. At Ugarit, rosters close the same way: tgmr bnš mlk 'sum total of the men of the king' (KTU 4.141 II 25; DULAT 848–849). On .5 the DA of DA-RE is dotted; KU-RO[ is broken after RO, and a seventh stroke on .6 is a nail mark (GORILA I 130–31). Rival for A-DU: a place of dispatch or receipt, or a person who sends and receives men and grain (Montecchi 2008, 319).",
       "source": "GORILA"
     },
     "HT85b": {
@@ -15275,7 +15279,7 @@
           "reading": "kull",
           "gloss": "total",
           "confidence": "CONFIRMED",
-          "note": "kull 'all, the whole' (√k-l-l). Hebrew closes its lists with the word: kol-məlākîm šəlōšîm wəʾeḥād 'all the kings, thirty-one' (Josh 12:24), the count of this face. Entries of 22 survive of the 31."
+          "note": "kull 'all, the whole' (√k-l-l). Hebrew lists close with the word: kol-məlākîm šəlōšîm wəʾeḥād 'all the kings, thirty-one' (Josh 12:24), the count of this face. Entries of 22 survive of the 31."
         },
         {
           "linear_a": "KU-DA",
@@ -15288,7 +15292,7 @@
       "translation": "[…]RA-RI: Ḥudeṯ 2[…]; […] 2; those of Acacia 2; PA[…] […]; […]DI 1; Tegi 2; smiths 3; Yamidare 1; Siddāri 1; the waitress 1; Padī 1; Kubānu 1; Patne 1; ʿAttu 1[…]; […]DU 1; Kubānu 1; Dardaʿ 1. Total 31. Gūda 1.",
       "confidence": "CANDIDATE",
       "status": "complete",
-      "notes": "Page tablet HM 1366, 5.8 × 8.7 × 0.8 cm, from the Casa del Lebete, LM IB, mended from fragments with its upper left corner lost (GORILA I, 206–9). HT Scribe 9 wrote both faces, and wrote HT 85 from room 7 of the Casa del Lebete, which shares DA-RI-DA, DA-SI-*118, DA-RE, DI and QA-*310-I with it (Montecchi 2010, 22). Face a holds eight lines and no logogram: after the heading ]RA-RI each entry is a word and a numeral. The break took the opening of lines 1 to 3, and line 7 begins in damage. PA ends line 2, and at the head of line 3 GORILA marks traces before ]-DI 1 (I 207); Younger sees the remains of two signs there with room for a numeral, and restores PA-[I-TO 1], Phaistos (2023).\n\nSixteen entries survive, at 2, 2, 2, 1, 2 and 3 and then ten at 1: 22 against KU-RO 31, so 9 stood in the breaks, after U-DE-ZA 2[, before ]2, at the head of line 3 and after *306-TU 1[. KU-DA 1 follows the total and stands outside it. Face b counts men under JE-DI · *346 · VIR to KU-RO 65, and PO-TO-KU-RO 97 closes the tablet: 31 + 1 + 65 (Schrijver 2014, 4; Schoep 2002, 116, 163). Montecchi notes that KU-DA 1 with KU-RO 65 equals the KU-RO 66 of HT 85a, and leaves open whether by chance (2010, 22). Gordon read the grand total as 96 (1966, §118).\n\nPackard called the tablet enigmatic among his lists of names: the numbers above 1 all stand early, and the last ten words take 1 apiece (1974, 45). The early entries are groups. DA-SI-*118 counts 24 men on HT 85a and 19 of wine on HT 13, TE-KI has 27½ of wine on HT 13 and, as TE-KE, 3 men on HT 85a, and QA-*310-I is a trade, the smiths. People entered by name or title make up the singles, and they recur one at a time elsewhere: PA-DE, *306-TU and *324-DI-RA draw wine on HT 9a and HT 9b, PA-TA-NE is owed on HT 94b, and KU-PA₃-NU stands among the merchants of HT 117a. Schoep sets HT 122a with the tablets that mix entries of 1 with 2 and 3, and holds that its totals need not join words of one class, since the object may be the general total of people (2002, 151).\n\nUgarit totals its men the same way. tgmr 'total' closes tgmr bnš mlk 'sum total of the men of the king' (KTU 4.141 II 25) and tgmr ḫrd 'total of the troops' (KTU 4.179:15), and KTU 4.69 writes it eight times down its six columns (DULAT 848–49); men are counted by place as well, so many bnšm in a town (KTU 4.355:2; DULAT 227). Hebrew closes the four camp totals of Numbers with kol-pəqûdê hammaḥănōt 'all the counted of the camps' (Num 2:32), as PO-TO-KU-RO closes the two faces here.\n\nSemitic names stand beside one Egyptian and one Hurrian. Amorite gives Kubb-ān-um and Guʾuda (Gelb 1980, nos. 4148, 1791) and Mari ḫu-du-šu-um (GlOS 1, 232); Hebrew has Dardaʿ, ʿAttay and Ḥōdeš, and Padi is the king of Ekron. Gordon read JA-MI-DA-RE as Egyptian (1966, §127), and TE-KI is Hurrian Tegi. Three recur as men's names in Linear B at Knossos, SI-DA-RE si-ta-ro (KN De 1138), JA-MI-DA-RE ja-ma-ta-ro[ (KN V 655) and KU-PA₃-NU ka-*56-no (KN Df 1219), and DA-RI-DA may stand in ra-ri-di-jo (KN C 911), pairs Davis lists (2026, 112, 118–19, 161–63).\n\nRivals: for Younger 'the document probably lists places by name and their contributions of groups of personnel' (2023). Packard clustered HT 7, 10, 13, 85a and 122a by their shared words and held geographical expressions the most obvious reading of them, since the same words stand under men on one tablet and under wine on another (1974, 63; Schoep 2002, 150). Montecchi takes U-DE-ZA for the U-*325-ZA of HT 85a (2010, 22).",
+      "notes": "Page tablet HM 1366, 5.8 × 8.7 × 0.8 cm, from the Casa del Lebete, LM IB, mended from fragments with its upper left corner lost (GORILA I, 206–9). HT Scribe 9 wrote both faces, and wrote HT 85 from room 7 of the Casa del Lebete, which shares DA-RI-DA, DA-SI-*118, DA-RE, DI and QA-*310-I with it (Montecchi 2010, 22). Face a holds eight lines and no logogram: after the heading ]RA-RI each entry is a word and a numeral. The break took the opening of lines 1 to 3, and line 7 begins in damage. PA ends line 2, and at the head of line 3 GORILA marks traces before ]-DI 1 (I 207); Younger sees the remains of two signs there with room for a numeral, and restores PA-[I-TO 1], Phaistos (2023).\n\nSixteen entries survive, at 2, 2, 2, 1, 2 and 3 and then ten at 1: 22 against KU-RO 31, so 9 stood in the breaks, after U-DE-ZA 2[, before ]2, at the head of line 3 and after *306-TU 1[. KU-DA 1 follows the total and stands outside it. Face b lists men under JE-DI · *346 · VIR to KU-RO 65, and PO-TO-KU-RO 97 closes the tablet: 31 + 1 + 65 (Schrijver 2014, 4; Schoep 2002, 116, 163). Montecchi notes that KU-DA 1 with KU-RO 65 equals the KU-RO 66 of HT 85a, and leaves open whether by chance (2010, 22). Gordon read the grand total as 96 (1966, §118).\n\nPackard called the tablet enigmatic among his lists of names: the numbers above 1 all stand early, and the last ten words take 1 apiece (1974, 45). The early entries are groups. DA-SI-*118 has 24 men on HT 85a and 19 of wine on HT 13, TE-KI has 27½ of wine on HT 13 and, as TE-KE, 3 men on HT 85a, and QA-*310-I is a trade, the smiths. People entered by name or title make up the singles, and they recur one at a time elsewhere: PA-DE, *306-TU and *324-DI-RA draw wine on HT 9a and HT 9b, PA-TA-NE is owed on HT 94b, and KU-PA₃-NU stands among the merchants of HT 117a. Schoep sets HT 122a with the tablets that mix entries of 1 with 2 and 3, and holds that its totals need not join words of one class, since the object may be the general total of people (2002, 151).\n\nAt Ugarit, men are totaled the same way. tgmr 'total' closes tgmr bnš mlk 'sum total of the men of the king' (KTU 4.141 II 25) and tgmr ḫrd 'total of the troops' (KTU 4.179:15), and KTU 4.69 has it eight times down its six columns (DULAT 848–49); men are counted by place as well, so many bnšm in a town (KTU 4.355:2; DULAT 227). The four camp totals of Numbers close with kol-pəqûdê hammaḥănōt 'all the counted of the camps' (Num 2:32), as PO-TO-KU-RO closes the two faces here.\n\nSemitic names stand beside one Egyptian and one Hurrian. Amorite attests Kubb-ān-um and Guʾuda (Gelb 1980, nos. 4148, 1791), and ḫu-du-šu-um occurs at Mari (GlOS 1, 232); Hebrew has Dardaʿ, ʿAttay and Ḥōdeš, and Padi is the king of Ekron. Gordon read JA-MI-DA-RE as Egyptian (1966, §127), and TE-KI is Hurrian Tegi. Three recur as men's names in Linear B at Knossos, SI-DA-RE si-ta-ro (KN De 1138), JA-MI-DA-RE ja-ma-ta-ro[ (KN V 655) and KU-PA₃-NU ka-*56-no (KN Df 1219), and DA-RI-DA may stand in ra-ri-di-jo (KN C 911), pairs Davis lists (2026, 112, 118–19, 161–63).\n\nRivals: for Younger 'the document probably lists places by name and their contributions of groups of personnel' (2023). Packard clustered HT 7, 10, 13, 85a and 122a by their shared words and held geographical expressions the most obvious reading of them, since the same words stand under men on one tablet and under wine on another (1974, 63; Schoep 2002, 150). Montecchi takes U-DE-ZA for the U-*325-ZA of HT 85a (2010, 22).",
       "source": {
         "di Mino": [
           "U-DE-ZA",
@@ -15365,7 +15369,7 @@
           "reading": "yedī",
           "meaning": "the Idaean (gentilic of Mount Ida; heading)",
           "confidence": "CANDIDATE",
-          "note": "Gentilic of Ida (di Mino, Ya Diktu). Rivals: yēdīʿ 'He knows', a personal name of √y-d-ʿ with ʿ unwritten; yehūdī 'Judean', which leaves the ū unwritten."
+          "note": "Gentilic of Ida (di Mino, Ya Diktu). Rivals: yēdīʿ 'He knows', a personal name of √y-d-ʿ with ʿ unwritten; yehūdī 'Judean', under which the ū is unwritten."
         },
         {
           "linear_a": "*346",
@@ -16167,7 +16171,7 @@
       ],
       "translation": "Emmer: herbs 4 · ground (flour) · the estate 16½; the storehouse 4; pasture product 6; the storehouse 14; seed-grain 2½; Dardaʿ 8; corvée gang 3.",
       "confidence": "CANDIDATE",
-      "notes": "KU-NI-SU · 'emmer' heads the list and names its commodity, as no logogram does; the entries total 58.",
+      "notes": "KU-NI-SU · 'emmer' heads the list and designates its commodity, as no logogram does; the entries total 58.",
       "source": {
         "di Mino": [
           "KU-NI-SU",
@@ -16212,7 +16216,7 @@
       ],
       "translation": "Vessels (*406VAS+KE) · of the cloth lengths: Tati 21; coverings 15; Unuḫu 5 […]",
       "confidence": "SPECULATIVE",
-      "notes": "A textile account under a vessel heading: *312-TE-TE names it and MI-KI-SE-NA 'coverings' is counted in it (GORILA I 47). The line below U-NU-*21F is lost. HT 26b opens with the same vessel sign.",
+      "notes": "A textile account under a vessel heading: *312-TE-TE denotes it and MI-KI-SE-NA 'coverings' is counted in it (GORILA I 47). The line below U-NU-*21F is lost. HT 26b opens with the same vessel sign.",
       "source": {
         "di Mino": [
           "*312-TE-TE",
@@ -17170,10 +17174,10 @@
         },
         {
           "linear_a": "A-DU-ZA",
-          "reading": "ʾAddu-ʿazz",
-          "gloss": "personal name 'Addu is strong', 1; rival hadas 'myrtle'",
+          "reading": "Ḥaduṯ",
+          "gloss": "personal name 'New Moon', 1",
           "confidence": "SPECULATIVE",
-          "note": "Addu + ʿazz 'strong', the god first as in A-DU-NI-TA-NA."
+          "note": "The name U-DE-ZA Ḥudeṯ (HT 122), spelled with A and DU. Rival: hadas 'myrtle'."
         },
         {
           "linear_a": "TA₂-TA-RE",
@@ -17242,7 +17246,7 @@
           "note": "Stands in a name slot, closing the list. Rival: Egyptian mkj·t."
         }
       ],
-      "translation": "SI-[·]-NE-TI 1; Kakka 2 — ʾAddu-ʿazz 1; Tatare 1 — Tati-te 1; Ukammis-Sîn 1 — Ḫuteya 1 — Rannatušu 1; NI-MI 1 — TU-SU 1; Matiʿ-zayti 1 — MA-TE-TI 1; Makīt 1.",
+      "translation": "SI-[·]-NE-TI 1; Kakka 2 — Ḥaduṯ 1; Tatare 1 — Tati-te 1; Ukammis-Sîn 1 — Ḫuteya 1 — Rannatušu 1; NI-MI 1 — TU-SU 1; Matiʿ-zayti 1 — MA-TE-TI 1; Makīt 1.",
       "confidence": "SPECULATIVE",
       "status": "incomplete",
       "notes": "A list of names between rulings, each with 1, KA-QA with 2 (GORILA I 281).",
@@ -18156,12 +18160,12 @@
         },
         {
           "linear_a": "*22F",
-          "reading": "(logogram)",
+          "reading": "bibbu",
           "gloss": "she-goat (livestock logogram)",
-          "confidence": "PROBABLE"
+          "confidence": "SPECULATIVE"
         }
       ],
-      "translation": "The earth: she-goat 6.",
+      "translation": "The earth: she-goat (bibbu) 6.",
       "notes": "Six unit strokes stand beside the she-goat sign, in two rows of three (photograph and drawing).",
       "source": {
         "di Mino": [
@@ -18215,7 +18219,7 @@
           "reading": "ʿAmmī-yarūm",
           "gloss": "personal name, 'My kinsman is exalted'",
           "confidence": "SPECULATIVE",
-          "note": "ʿammī 'my kinsman' and yarūm, the prefix form of √r-w-m, the final m unwritten. The kinsman stands before a prefix verb in ʿAmmī-yištamar (Gelb 1980, nos. 742, 1895), the royal name ʿmṯtmr at Ugarit, once spelled ʿmyḏtmr with the y of the verb written (KTU 6.23:2; DULAT 164); Hebrew joins the two elements in ʿAmrām (Exod 6:18; HALOT 850). JA-RU recurs in JA-RU-MA-NE on PH 7a (Kopaka 1989, 11). Rival: ]A the end of a lost word, and MI-JA-RU miyāru 'purple dye'."
+          "note": "ʿammī 'my kinsman' and yarūm, the prefix form of √r-w-m, the final m unwritten. The kinsman stands before a prefix verb in ʿAmmī-yištamar (Gelb 1980, nos. 742, 1895), the royal name ʿmṯtmr at Ugarit, once spelled ʿmyḏtmr with the y of the verb written (KTU 6.23:2; DULAT 164); the two elements appear together in Hebrew ʿAmrām (Exod 6:18; HALOT 850). JA-RU recurs in JA-RU-MA-NE on PH 7a (Kopaka 1989, 11). Rival: ]A the end of a lost word, and MI-JA-RU miyāru 'purple dye'."
         },
         {
           "linear_a": "SE-WA-AU-DE",
@@ -18226,7 +18230,7 @@
         }
       ],
       "translation": "ʿAmmī-yarūm set the ornament.",
-      "notes": "A rod of bone or ivory, 3.52 cm long and flat on its inscribed face, found in August 1984 outside the south front of the workshop quarter of the Zakros palace (Siteia Museum 4632). It lay in the top of a fill of sherds, stone-vessel fragments and burnt bones of sheep and goat, with no pottery later than LM IA. One end was broken off in antiquity and the other has no hole, so its use is unknown; the quarter worked ivory, faience and rock crystal, and this is its only inscribed piece (Kopaka 1989, 7–9).\n\nEight signs and a divider, seven of the signs whole and the first cut by the break. The first edition prints it ]ME, doubtful, in a group of at least four signs, and Younger keeps ]ME, set a little apart from MI-JA-RU in the photograph (2023); the drawing has the stem, crossbar and hanging strokes of A. The signs are cut in the manner of the stone offering tables of Iouktas and Palaikastro, and DE, a round body on three feet, has a local form (Kopaka 1989, 9–10). Photograph and drawing checked.\n\nA name and a maker's line. ʿAmmī-yarūm 'My kinsman is exalted' is built as ʿAmmī-yištamar, Amorite and the royal name ʿmṯtmr at Ugarit (Gelb 1980, nos. 742, 1895; DULAT 164). Hebrew joins the verb and the noun of the second word, hôd wəhādār təšawweh ʿālāyw 'splendour and majesty you set upon him' (Ps 21:6), and in šiwwîtî ʿēzer ʿal gibbôr the object is emended to nēzer 'diadem' (Ps 89:20; HALOT 1438).\n\nKopaka sets -AU-DE beside Linear B au-de-pi and au-de-we-sa and takes the inscription to name the object it is written on (1989, 12–13). At Pylos the word is an ornament of ivory inlay, ta-ra-nu a-ja-me-no e-re-pa-te-jo au-de-pi 'a footstool inlaid with ivory au-de-pi' (PY Ta 707, 721), and no Greek word explains it (DMic I, 143; Killen 2024, 785). AU is a syllabogram here for the third time, after IO Za 3 and KO Zf 2 (Kopaka 1989, 10).\n\nRival: ]A the end of a lost word and MI-JA-RU miyāru 'purple dye', the ligature MI+JA+RU of the Hagia Triada and Khania tablets written out, which Younger sets beside this word (2023). Homer has a woman stain ivory with crimson, ἐλέφαντα φοίνικι μιήνῃ (Il. 4.141), the verb of Linear B mi-ja-ro; the rod is yellowish (Kopaka 1989, 7).",
+      "notes": "A rod of bone or ivory, 3.52 cm long and flat on its inscribed face, found in August 1984 outside the south front of the workshop quarter of the Zakros palace (Siteia Museum 4632). It lay in the top of a fill of sherds, stone-vessel fragments and burnt bones of sheep and goat, with no pottery later than LM IA. One end was broken off in antiquity and the other has no hole, so its use is unknown; ivory, faience and rock crystal were worked in the quarter, and this is its only inscribed piece (Kopaka 1989, 7–9).\n\nEight signs and a divider, seven of the signs whole and the first cut by the break. The first edition prints it ]ME, doubtful, in a group of at least four signs, and Younger keeps ]ME, set a little apart from MI-JA-RU in the photograph (2023); the drawing has the stem, crossbar and hanging strokes of A. The signs are cut in the manner of the stone offering tables of Iouktas and Palaikastro, and DE, a round body on three feet, has a local form (Kopaka 1989, 9–10). Photograph and drawing checked.\n\nA name and a maker's line. ʿAmmī-yarūm 'My kinsman is exalted' is built as ʿAmmī-yištamar, Amorite and the royal name ʿmṯtmr at Ugarit (Gelb 1980, nos. 742, 1895; DULAT 164). Ps 21:6 has the verb and the noun of the second word together, hôd wəhādār təšawweh ʿālāyw 'splendour and majesty you set upon him', and in šiwwîtî ʿēzer ʿal gibbôr the object is emended to nēzer 'diadem' (Ps 89:20; HALOT 1438).\n\nKopaka sets -AU-DE beside Linear B au-de-pi and au-de-we-sa and takes the inscription to designate the object it is written on (1989, 12–13). At Pylos the word is an ornament of ivory inlay, ta-ra-nu a-ja-me-no e-re-pa-te-jo au-de-pi 'a footstool inlaid with ivory au-de-pi' (PY Ta 707, 721), and no Greek word explains it (DMic I, 143; Killen 2024, 785). AU is a syllabogram here for the third time, after IO Za 3 and KO Zf 2 (Kopaka 1989, 10).\n\nRival: ]A the end of a lost word and MI-JA-RU miyāru 'purple dye', the ligature MI+JA+RU of the Hagia Triada and Khania tablets written out, which Younger sets beside this word (2023). Homer has a woman stain ivory with crimson, ἐλέφαντα φοίνικι μιήνῃ (Il. 4.141), the verb of Linear B mi-ja-ro; the rod is yellowish (Kopaka 1989, 7).",
       "source": {
         "di Mino": [
           "A-MI-JA-RU",
@@ -18369,7 +18373,7 @@
       "words": [
         {
           "linear_a": "DA-KA",
-          "reading": "dāgā",
+          "reading": "dāga",
           "gloss": "fish (collective, as a foodstuff)",
           "confidence": "CANDIDATE"
         }
@@ -18391,7 +18395,7 @@
       "words": [
         {
           "linear_a": "DA-KA",
-          "reading": "dāgā",
+          "reading": "dāga",
           "gloss": "fish (collective, as a foodstuff)",
           "confidence": "CANDIDATE"
         }
@@ -18413,7 +18417,7 @@
       "words": [
         {
           "linear_a": "DA-KA",
-          "reading": "dāgā",
+          "reading": "dāga",
           "gloss": "fish (collective, as a foodstuff)",
           "confidence": "CANDIDATE"
         }
@@ -18435,7 +18439,7 @@
       "words": [
         {
           "linear_a": "DA-KA",
-          "reading": "dāgā",
+          "reading": "dāga",
           "gloss": "fish (collective, as a foodstuff)",
           "confidence": "CANDIDATE"
         }
@@ -18457,7 +18461,7 @@
       "words": [
         {
           "linear_a": "DA-KA",
-          "reading": "dāgā",
+          "reading": "dāga",
           "gloss": "fish (collective, as a foodstuff)",
           "confidence": "CANDIDATE"
         }
@@ -18859,7 +18863,7 @@
         }
       ],
       "translation": "The Tower.",
-      "notes": "A steatite ladle from the Minoan peak sanctuary of Kythera (Sakellarakis and Olivier 1994, 343–349): a high place, where a votive is expected to name the Tower.",
+      "notes": "A steatite ladle from the Minoan peak sanctuary of Kythera (Sakellarakis and Olivier 1994, 343–349): a high place, where a votive is expected to bear the name of the Tower.",
       "source": {
         "di Mino": [
           "DA-MA-TE"
@@ -20051,7 +20055,7 @@
           "reading": null,
           "gloss": "purple dye of the I kind, ʾiqnaʾu 'violet purple'",
           "confidence": "SPECULATIVE",
-          "note": "A 551, whole numbers only: 245 here, 1000[ on KH 81 (Schoep 2002, 130), as Ugarit counts ỉqnủ by the hundred. Younger reads A 550, MI+JA+RU (2023)."
+          "note": "A 551, whole numbers only: 245 here, 1000[ on KH 81 (Schoep 2002, 130), as ỉqnủ is counted by the hundred at Ugarit. Younger reads A 550, MI+JA+RU (2023)."
         },
         {
           "linear_a": "SA+MU+KU",
@@ -20088,7 +20092,7 @@
         }
       ],
       "translation": "Tablet of the account. The queen/royal establishment: fermenting purple […]; […] ⅓. Ghee; grain 200[…]; E+[…] 2 and a fraction; a qab of madder ≈⅙; a qab of RE ¼; violet purple 245; raisins 100, delivered 70, owed 30; fermented cream (E+KA), a fraction (K); PU ⅛.",
-      "notes": "Page tablet HM 22, 5.0 × 7.6 × 0.9 cm, from magazine 59 of the Villa, LM IB (GORILA I, 64–65). Seven lines on one face. Montecchi groups it with HT 12, 23, 28, 30, 32, 33, 35, 38 and 60, Villa tablets of mixed goods in small quantities (2010, 18, 34). A large flake is lost from the upper middle, taking the end of the second line. Of the 200 one hundred-circle is whole and the other stands at the edge of the lost surface. On line 6 the 70 is written over an erasure, and seven unit strokes under the 30 are erased.\n\nDA-JU-TE · SI-*516 · stand on line 1 with no numeral, and SA-RA₂ opens the first section after them. In these two words the tablet names itself: dalt- 'tablet' before SIPRU 'account, register', as lists at Ugarit open with spr 'list, inventory' (DULAT 756). √d-l-t is the door leaf and, of written matter, the tablet. Phoenician has hdlt hnḥšt … ktbt 'this bronze tablet I inscribed' (KAI 43:12–13), and Punic enters a man bdlt 'in the tablet' of a household (CIS i 5522) and knows a spr hdlht 'scribe of the tablets' (CIS i 3104; Krahmalkov 2000, 149), dlt and spr together as here. A Lachish letter reports ktbty ʿl hdlt 'I have written on the dlt' (4:3; AHI 1.004), and the dĕlātôt of Jeremiah's scroll are its columns (Jer 36:23; HALOT 223–24). Ugarit has a school tablet labelled dlt on its reverse, and Greek took the word as δέλτος 'writing tablet', Cypriot δάλτος (Masson 1967, 61–65).\n\nUnder SA-RA₂ 'the queen' come the two purples, ghee, grain and two measured goods. MI+JA+KA has lost its quantity with the flake; MI+JA+I is booked whole at 245, as Ugarit counts its violet purple by the hundred, and the qab entries take fractions of the cup. E on line 3 is followed by a divider and no numeral, before a list of logograms that includes E again (Schoep 2002, 133). Line 6 balances: raisins 100, PA₃ 70, KI-RO 30. Peruzzi read PA₃ from this line as the delivery, Linear B a-pu-do-si, 70 handed over and 30 remaining (apud Schrijver 2014, 7); Killen doubted the 30, since the strokes under it may not be erased (Montecchi 2008, 317). SA-RA₂ and KI-RO hold parallel positions on HT 30 and HT 34 (Schoep 2002, 164): what is due to the queen, and the part of it withheld. A hundred of raisins is the gift Abigail brings David (1 Sam 25:18).\n\nRivals: 'door', a place of issue, and 'gate'. The dual of dlt is a town's gates (Deut 3:5; HALOT 223) and a Neo-Babylonian prebend is counted by the 'door' (CAD D 56), but the gate itself is another word, Ugaritic ṯġr (DULAT 888), and a Phoenician builder sets hšʿr z whdlht 'this gate and its doors' apart (KAI 18:3). Younger takes DA-JU-TE as 'from DA-JU', a place he compares with Linear B da-wo in the Mesara, and the tablet as assessments sent to SA-RA₂ (2023).",
+      "notes": "Page tablet HM 22, 5.0 × 7.6 × 0.9 cm, from magazine 59 of the Villa, LM IB (GORILA I, 64–65). Seven lines on one face. Montecchi groups it with HT 12, 23, 28, 30, 32, 33, 35, 38 and 60, Villa tablets of mixed goods in small quantities (2010, 18, 34). A large flake is lost from the upper middle, taking the end of the second line. Of the 200 one hundred-circle is whole and the other stands at the edge of the lost surface. On line 6 the 70 is written over an erasure, and seven unit strokes under the 30 are erased.\n\nDA-JU-TE · SI-*516 · stand on line 1 with no numeral, and SA-RA₂ opens the first section after them. In these two words the scribe names the tablet: dalt- 'tablet' before SIPRU 'account, register', as lists at Ugarit open with spr 'list, inventory' (DULAT 756). √d-l-t is the door leaf and, of written matter, the tablet. Phoenician has hdlt hnḥšt … ktbt 'this bronze tablet I inscribed' (KAI 43:12–13), and CIS i 5522 has a man entered bdlt 'in the tablet' of a household, and CIS i 3104 has a spr hdlht 'scribe of the tablets' (Krahmalkov 2000, 149), dlt and spr together as here. A Lachish letter reads ktbty ʿl hdlt 'I have written on the dlt' (4:3; AHI 1.004), and the dĕlātôt of Jeremiah's scroll are its columns (Jer 36:23; HALOT 223–24). Ugarit has a school tablet labelled dlt on its reverse, and the word entered Greek as δέλτος 'writing tablet', Cypriot δάλτος (Masson 1967, 61–65).\n\nUnder SA-RA₂ 'the queen' come the two purples, ghee, grain and two measured goods. MI+JA+KA has lost its quantity with the flake; MI+JA+I is booked whole at 245, as violet purple is counted by the hundred at Ugarit, and the qab entries take fractions of the cup. E on line 3 is followed by a divider and no numeral, before a list of logograms that includes E again (Schoep 2002, 133). Line 6 balances: raisins 100, PA₃ 70, KI-RO 30. Peruzzi read PA₃ from this line as the delivery, Linear B a-pu-do-si, 70 handed over and 30 remaining (apud Schrijver 2014, 7); Killen doubted the 30, since the strokes under it may not be erased (Montecchi 2008, 317). SA-RA₂ and KI-RO hold parallel positions on HT 30 and HT 34 (Schoep 2002, 164): what is due to the queen, and the part of it withheld. A hundred of raisins is the gift Abigail brings David (1 Sam 25:18).\n\nRivals: 'door', a place of issue, and 'gate'. The dual of dlt is a town's gates (Deut 3:5; HALOT 223) and a Neo-Babylonian prebend is counted by the 'door' (CAD D 56), but the gate itself is another word, Ugaritic ṯġr (DULAT 888), and a Phoenician builder sets hšʿr z whdlht 'this gate and its doors' apart (KAI 18:3). Younger takes DA-JU-TE as 'from DA-JU', a place he compares with Linear B da-wo in the Mesara, and the tablet as assessments sent to SA-RA₂ (2023).",
       "source": {
         "di Mino": [
           "DA-JU-TE",
@@ -20971,9 +20975,9 @@
       "words": [
         {
           "linear_a": "*22F",
-          "reading": null,
+          "reading": "bibbu",
           "gloss": "she-goat (livestock logogram)",
-          "confidence": "PROBABLE"
+          "confidence": "SPECULATIVE"
         },
         {
           "linear_a": "*21F",
@@ -21007,7 +21011,7 @@
           "note": "No lexicon entry of its own: SI set in the pig sign reads šiʾr 'flesh, meat' as in QI+SI (ZA 9), and on PH 31a the word stands spelled out in SUS+SI+RE. GORILA I 319 prints no RE here."
         }
       ],
-      "translation": "[…] ]she-goats 2; ewe 1; ]-DU-RI: he-goat 1; TU-[…] ]NE: he-goat 1; she-goats 5; the attendant: ram[…] 1; [?]-RU-MA-TI: ram; pig for meat (SUS+SI)[…] ]-A-MI-DA-O: ram 1.",
+      "translation": "[…] ]she-goats (bibbu) 2; ewe 1; ]-DU-RI: he-goat 1; TU-[…] ]NE: he-goat 1; she-goats 5; the attendant: ram[…] 1; [?]-RU-MA-TI: ram; pig for meat (SUS+SI)[…] ]-A-MI-DA-O: ram 1.",
       "notes": "The top and both sides are broken. Strokes of an unidentified sign stand before RU-MA-TI and after TU. GORILA's note reads .4 as perhaps opening with CAPm+KU 1 before [•]-RU-MA-TI (I 319).",
       "source": {
         "di Mino": [
@@ -21818,7 +21822,7 @@
       ],
       "translation": "Qualified fat (*304+PA); cyperus (CYP+D): 3.",
       "confidence": "CANDIDATE",
-      "notes": "LM IB hanging nodule from Portico 11 and Room 13 pairing the fat-register ligature *304+PA (A 629) with the cyperus ligature CYP+D and the numeral 3. The same pair CYP+D and *304+PA appears on face b of Haghia Triada roundel HTWc3017; cf. companion nodule HTWa1021 (*188-DU ¾, levy).",
+      "notes": "LM IB hanging nodule from Portico 11 and Room 13 bearing the fat-register ligature *304+PA (A 629) beside the cyperus ligature CYP+D and the numeral 3. The same pair CYP+D and *304+PA appears on face b of Haghia Triada roundel HTWc3017; cf. companion nodule HTWa1021 (*188-DU ¾, levy).",
       "source": {
         "di Mino": [
           "*304+PA",
@@ -21906,7 +21910,7 @@
       ],
       "translation": "Terebinth product (*188); cyperus (CYP+D).",
       "confidence": "CANDIDATE",
-      "notes": "LM IB clay sealing from Haghia Triada (Halbherr) pairing the terebinth-product ideogram *188 (buṭnu) with the cyperus ligature CYP+D. Both aromatic/botanical commodities recur together across the Haghia Triada and Khania sealing archives; the rival identification of CYP as barley remains open.",
+      "notes": "LM IB clay sealing from Haghia Triada (Halbherr) bearing the terebinth-product ideogram *188 (buṭnu) beside the cyperus ligature CYP+D. Both aromatic/botanical commodities recur together across the Haghia Triada and Khania sealing archives; the rival identification of CYP as barley remains open.",
       "source": {
         "di Mino": [
           "*188",
@@ -21937,7 +21941,7 @@
       ],
       "translation": "Bowl-measure (KA); cyperus (CYP+D) [roundel receipt].",
       "confidence": "CANDIDATE",
-      "notes": "LM IB roundel from Haghia Triada pairing KA (kapp 'bowl, palm-measure', a counted dry/liquid measure or commodity category) with the cyperus ligature CYP+D. As a sealed roundel receipt, unit count follows rim seal-impressions (Hallager's convention); the angle-bracketed inventory number marks a piece recorded in archival documentation.",
+      "notes": "LM IB roundel from Haghia Triada bearing KA (kapp 'bowl, palm-measure', a counted dry/liquid measure or commodity category) beside the cyperus ligature CYP+D. As a sealed roundel receipt, unit count follows rim seal-impressions (Hallager's convention); the angle-bracketed inventory number marks a piece recorded in archival documentation.",
       "source": {
         "di Mino": [
           "KA",
@@ -22087,15 +22091,16 @@
         },
         {
           "linear_a": "RI-*305",
-          "reading": null,
-          "gloss": "personal name (unread)",
-          "confidence": null
+          "reading": "Ridā",
+          "gloss": "personal name 'Helper' (√r-d-ʾ)",
+          "confidence": "SPECULATIVE",
+          "note": "*305 at its syllabic value da; the short form of RI-DA-U Ridāyu (LACH Za 1)."
         },
         {
           "linear_a": "MA",
-          "reading": "maru",
-          "gloss": "wool: MA-RU written by its first sign",
-          "confidence": "SPECULATIVE"
+          "reading": null,
+          "gloss": "MA, no reading here",
+          "confidence": null
         },
         {
           "linear_a": "RI-KA-TA",
@@ -22104,12 +22109,12 @@
           "confidence": "SPECULATIVE"
         }
       ],
-      "translation": "[…]; […]-QE-[…]: 30; RI-*305 (personal name, unread): 30; wool (MA): 30; Lyktos (RI-KA-TA): 30.",
+      "translation": "[…]; […]-QE-[…]: 30; Ridā: 30; MA: 30; Lyktos (RI-KA-TA): 30.",
       "confidence": "SPECULATIVE",
-      "notes": "Fragmentary LM IB tablet from the Casa del Lebete (GORILA I 241), broken at the top and on both sides of line 2 (]-QE-[ 30), preserving four equal entries of 30 units (120 surviving; no KU-RO total line). RI-*305 is held unread as a personal name; even with *305 provisionally read as da, the two-sign sequence lacks an independent lexical anchor. MA matches the wool abbreviation maru (MA-RU), though its parallel slot beside a personal name and a toponym leaves an abbreviated recipient open. RI-KA-TA (with dotted TA) compares with Egyptian Ri-ka-ta in Amenhotep III's Kom el-Hetan list, widely identified with Lyktos (Astour 1966, 317).",
+      "notes": "Fragmentary LM IB tablet from the Casa del Lebete (GORILA I 241), broken at the top and on both sides of line 2 (]-QE-[ 30), preserving four equal entries of 30 units (120 surviving; no KU-RO total line). RI-*305 is Ridā, with *305 at its syllabic value da, the short form of RI-DA-U Ridāyu. MA has no reading here: it stands in the slot of a name or place, counted 30 like its neighbours. RI-KA-TA (with dotted TA) compares with Egyptian Ri-ka-ta in Amenhotep III's Kom el-Hetan list, widely identified with Lyktos (Astour 1966, 317).",
       "source": {
         "di Mino": [
-          "MA",
+          "RI-*305",
           "RI-KA-TA"
         ],
         "GORILA": [
@@ -22309,7 +22314,7 @@
       ],
       "translation": "[…] L2 (¹⁄₂₀); wheat (PA); ship (*86): personnel (*305) 2; table (*318): personnel (*305) 2.",
       "confidence": "CANDIDATE",
-      "notes": "Recto of HT 45b (HT Scribe 14, Villa Magazine, LM IB). Broken at the top, where fraction sign L2 (¹⁄₂₀, A 709-2) survives at the fracture before PA (wheat, with no numeral preserved). The lower lines pair two institutional logograms—*86 (ship) and *318 (table, household board)—with the personnel logogram *305, 2 each; the same *318 · *305 pairing recurs on the verso (HT 45b) with count 7.",
+      "notes": "Recto of HT 45b (HT Scribe 14, Villa Magazine, LM IB). Broken at the top, where fraction sign L2 (¹⁄₂₀, A 709-2) survives at the fracture before PA (wheat, with no numeral preserved). The lower lines record two institutional logograms—*86 (ship) and *318 (table, household board)—beside the personnel logogram *305, 2 each; the same *318 · *305 pairing recurs on the verso (HT 45b) with count 7.",
       "source": {
         "di Mino": [
           "PA",
@@ -22400,7 +22405,7 @@
       ],
       "translation": "Aromatics (SA-MA), contribution (TE): 4; DI-KA-KI […].",
       "confidence": "SPECULATIVE",
-      "notes": "Upper portion of a tablet by HT Scribe 23 from the Villa Magazine (LM IB); the lower lines are lost. The intact heading SA-MA · TE names aromatic plants/herbs under a contribution transaction, followed by 4. On line 2, DI-KA-KI stands before the break with KI dotted (GORILA I 101 notes DI-KA-TỤ[ as less probable); it occupies a personal-name slot as a sole attestation and remains unread.",
+      "notes": "Upper portion of a tablet by HT Scribe 23 from the Villa Magazine (LM IB); the lower lines are lost. The intact heading SA-MA · TE denotes aromatic plants/herbs under a contribution transaction, followed by 4. On line 2, DI-KA-KI stands before the break with KI dotted (GORILA I 101 notes DI-KA-TỤ[ as less probable); it occupies a personal-name slot as a sole attestation and remains unread.",
       "source": {
         "di Mino": [
           "SA-MA",
@@ -22793,11 +22798,11 @@
           "confidence": "CANDIDATE"
         },
         {
-          "linear_a": "TU-RU-NU-SE-ME",
-          "reading": "Ṯ̣ūr-nušme",
-          "gloss": "personal name, 'Rock of the people'",
+          "linear_a": "TU-RU-PA₃-SE-ME",
+          "reading": "turbaṣim",
+          "gloss": "the (cattle) pen, fold",
           "confidence": "SPECULATIVE",
-          "note": "TU dotted (GORILA I 221)."
+          "note": "TU dotted; the third sign is AB56, drawn with three bars in the copy (GORILA I 221), as SigLA reads it."
         },
         {
           "linear_a": "GRA",
@@ -22807,10 +22812,10 @@
         },
         {
           "linear_a": "WA-TU-MA-RE",
-          "reading": null,
-          "gloss": "personal name (unread)",
-          "confidence": null,
-          "note": "MA underdotted in both copies (GORILA I 221). Recipient slot; no reading."
+          "reading": "wa-Tumar",
+          "gloss": "and Tumar (personal name)",
+          "confidence": "SPECULATIVE",
+          "note": "MA underdotted in both copies (GORILA I 221). wa- 'and', as on WA-DU-NI-MI in the same hand; Ugaritic tmr, a man's name (DULAT 859). Rival: WA-TU + MA-RE mārē 'lord'."
         },
         {
           "linear_a": "GRA+KU",
@@ -22844,14 +22849,14 @@
           "note": "Its allocation (GRA+KU 6) carries over to the head of HT128b (GORILA I 221)."
         }
       ],
-      "translation": "*326 · Threshed grain (barr): Ṯ̣ūr-nušme: grain 10; WA-TU-MA-RE: emmer wheat (GRA+KU) 12; Mitta: parīsu-measure ½, emmer wheat (GRA+KU) 6; DI-[…]: emmer wheat (GRA+KU) 4; Mari […].",
+      "translation": "*326 · Threshed grain (barr): the cattle pen (turbaṣim): grain 10; and Tumar: emmer wheat (GRA+KU) 12[…]; Mitta: parīsu-measure ½, emmer wheat (GRA+KU) 6; DI-[…]: emmer wheat (GRA+KU) 4; Mari […].",
       "confidence": "SPECULATIVE",
-      "notes": "Grain ledger from the Casa del Lebete by HT Scribe 9 (GORILA I 221), headed by *326 · PA-RA. TU in TU-RU-NU-SE-ME and MA in WA-TU-MA-RE are dotted; WA-TU-MA-RE occupies a recipient slot and remains unread. DI-[ is broken before GRA+KU 4, and MA-RI stands at the broken lower edge with its GRA+KU 6 opening face b (HT128b). Preserved quantities on face a: GRA 10, GRA+PA ½, and GRA+KU 22 (12 + 6 + 4).",
+      "notes": "Grain ledger from the Casa del Lebete by HT Scribe 9 (GORILA I 221), headed by *326 · PA-RA. TU in TU-RU-PA₃-SE-ME and MA in WA-TU-MA-RE are dotted; WA-TU-MA-RE, wa-Tumar 'and Tumar', takes the conjunction as WA-DU-NI-MI does in the same hand, and its figure is broken after 12. DI-[ is broken before GRA+KU 4, and MA-RI stands at the broken lower edge with its GRA+KU 6 opening face b (HT128b). Preserved quantities on face a: GRA 10, GRA+PA ½, and GRA+KU 22 or more (12[ + 6 + 4).",
       "source": {
         "di Mino": [
           "*326",
           "PA-RA",
-          "TU-RU-NU-SE-ME",
+          "TU-RU-PA₃-SE-ME",
           "GRA",
           "GRA+KU",
           "MI-TA",
@@ -22911,10 +22916,10 @@
         },
         {
           "linear_a": "WI-TE-RO",
-          "reading": null,
-          "gloss": "personal name (unread)",
-          "confidence": null,
-          "note": "WI underdotted in both copies (GORILA I 45). Personnel supervisor heading; no reading."
+          "reading": "Witru",
+          "gloss": "personal name (√w-t-r 'exceed, remain over')",
+          "confidence": "SPECULATIVE",
+          "note": "WI underdotted (GORILA I 45). Hebrew Yeter and Yitrô, Old South Arabian Wtr (HALOT 452)."
         },
         {
           "linear_a": "I-TI",
@@ -22929,12 +22934,13 @@
           "confidence": "PROBABLE"
         }
       ],
-      "translation": "[…] Total: 16. WI-TE-RO · with men (VIR+[?]) 28; men (VIR+[?]) 24. Total: 52.",
+      "translation": "[…] Total: 16. Witru · with men (VIR+[?]) 28; men (VIR+[?]) 24. Total: 52.",
       "confidence": "SPECULATIVE",
-      "notes": "Verso of HT25a from the Villa Magazine (GORILA I 45). Broken at the top above KU-RO 16, which sums the lost upper entries (and possibly the unit-by-unit roster begun on HT25a). In the lower register, WI-TE-RO (WI underdotted in both copies) occupies the personnel-supervisor slot and remains unread; the two counted classes sum exactly to the recorded total (28 + 24 = 52).",
+      "notes": "Verso of HT25a from the Villa Magazine (GORILA I 45). Broken at the top above KU-RO 16, which sums the lost upper entries (and possibly the unit-by-unit roster begun on HT25a). In the lower register, WI-TE-RO Witru, WI underdotted, heads two counted classes that sum exactly to the recorded total (28 + 24 = 52).",
       "source": {
         "di Mino": [
           "KU-RO",
+          "WI-TE-RO",
           "I-TI",
           "VIR+[?]"
         ],
@@ -23075,7 +23081,7 @@
           "reading": null,
           "gloss": "broken word",
           "confidence": null,
-          "note": "Third sign lost in damage (GORILA III 39 finds A-DU-RE-ZA possible; cf. KH4 .2 A-DU-RE[). No reading."
+          "note": "Third sign lost in damage (in GORILA III 39, the editors find A-DU-RE-ZA possible; cf. KH4 .2 A-DU-RE[). No reading."
         },
         {
           "linear_a": "CYP",
@@ -23856,10 +23862,10 @@
       "words": [
         {
           "linear_a": "QE-TI-RA-DU",
-          "reading": null,
-          "gloss": "personal name (unread)",
-          "confidence": null,
-          "note": "Heading personal name; QE is dotted on both GORILA copies, and GORILA I 113 allows KẠ-TI-RA-DU as an alternative. No reading."
+          "reading": "Katir-Addu",
+          "gloss": "personal name, katir- 'guardian' and Addu",
+          "confidence": "SPECULATIVE",
+          "note": "QE underdotted in both copies, KA 'pas impossible' (GORILA I 113); ka-ti-ri is a name at Alalakh VII (AT 37:12), where -Haddu after r is spelled -ra-du (Gelb 1980, no. 721)."
         },
         {
           "linear_a": "VIR+[?]",
@@ -23899,11 +23905,12 @@
           "note": "Line .4 U-KỊ[ breaks after the dotted second sign with traces of two or three signs to the right; GORILA I 113 notes U-SỤ[ as less likely. Sole attestation. No reading."
         }
       ],
-      "translation": "QE-TI-RA-DU · men (VIR+[?]) […]: pressed oil (OLE+U) 19; anointing oil (OLE+MI) […]; ghee (OLE+E) 3; olives 41; U-KI[…] […].",
+      "translation": "Katir-Addu · men (VIR+[?]) […]: pressed oil (OLE+U) 19; anointing oil (OLE+MI) […]; ghee (OLE+E) 3; olives 41; U-KI[…] […].",
       "confidence": "SPECULATIVE",
-      "notes": "Villa Magazine oil and olive tablet by HT Scribe 8 (GORILA I 112–113). The heading personal name QẸ-TI-RA-DU has its initial sign dotted on both copies, with KẠ-TI-RA-DU permitted as an alternative (GORILA I 113); it lacks secure onomastic parallels and remains unread. VIR+[?] and OLE+MI have no preserved numerals. On line .4, U-KỊ[ (less likely U-SỤ[) breaks after the second sign with traces of two or three further signs before the lower break.",
+      "notes": "Villa Magazine oil and olive tablet by HT Scribe 8 (GORILA I 112–113). The heading QẸ-TI-RA-DU, its first sign dotted on both copies with KA 'pas impossible' (GORILA I 113), is Katir-Addu, an Addu name spelled as at Alalakh VII, like A-PU₂-NA-DU on HT 14. VIR+[?] and OLE+MI have no preserved numerals. On line .4, U-KỊ[ (less likely U-SỤ[) breaks after the second sign with traces of two or three further signs before the lower break.",
       "source": {
         "di Mino": [
+          "QE-TI-RA-DU",
           "VIR+[?]",
           "OLE+U",
           "OLE+MI",
@@ -24181,12 +24188,12 @@
           "reading": null,
           "gloss": "unidentified",
           "confidence": null,
-          "note": "Dotted (ZẠ) before numeral 5, with vacant lines below (GORILA I 333); Zakros uses standard OLIV for olives elsewhere (ZA 6a, ZA 11a, ZA 18a). No reading."
+          "note": "Dotted (ZẠ) before numeral 5, with vacant lines below (GORILA I 333); Zakros scribes use standard OLIV for olives elsewhere (ZA 6a, ZA 11a, ZA 18a). No reading."
         }
       ],
       "translation": "Register (*516) · KI-RE-ZA · figs 42½; ZA 5 […].",
       "confidence": "SPECULATIVE",
-      "notes": "Heavily damaged tablet from Hogarth's House A at Zakros (GORILA I 332–333): KỊ-RẸ-ZẠ, NỊ, and ZẠ are all dotted in GORILA. KI-RE-ZA is a sole attestation and remains unread; Davis (2026b, 158–159) cautiously compares KI-RE-TA₂ (HT 85b, HT 129, likewise followed by NI) while noting the severe surface wear. Standalone ZẠ 5 is also unread (Zakros writes standard OLIV on ZA 6a, ZA 11a, and ZA 18a), with vacant lines below before the break.",
+      "notes": "Heavily damaged tablet from Hogarth's House A at Zakros (GORILA I 332–333): KỊ-RẸ-ZẠ, NỊ, and ZẠ are all dotted in GORILA. KI-RE-ZA is a sole attestation and remains unread; Davis (2026b, 158–159) cautiously compares KI-RE-TA₂ (HT 85b, HT 129, likewise followed by NI) while noting the severe surface wear. Standalone ZẠ 5 is also unread (ZA 6a, ZA 11a, and ZA 18a have standard OLIV), with vacant lines below before the break.",
       "source": {
         "di Mino": [
           "*516",

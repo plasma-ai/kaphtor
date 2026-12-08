@@ -8,7 +8,7 @@ form: "A-RI-SU"
 reading: "ḥārišu"
 attestations: ["HT118"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # A-RI-SU
@@ -40,7 +40,7 @@ HT 118 A-RI-SU 4, with KI 1 owed, in a pig account among MA-DI, QA-QA-RU (Qaqqar
 
 ## As a name
 
-HT 118. See the lexicon entry. One witness.
+HT 118. One witness.
 
 ## Cognates
 

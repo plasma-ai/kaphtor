@@ -14,6 +14,7 @@ REPO = Path(__file__).resolve().parents[1]
 DATA = Path(os.environ.get("KAPHTOR_DATA") or REPO / "data")
 ANE_DATA = DATA / "ane"
 SHARE_ALIKE = DATA / "share-alike"
+LINEAR_B_DATA = SHARE_ALIKE / "linear-b"
 LINEAR_A_DATA = DATA / "linear-a"
 CONTACT_DATA = DATA / "contact"
 SEMITIC_ROOTS_DATA = DATA / "semitic-roots"

@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "3716"
 created: 2026-10-28T02:25:00Z
-updated: 2026-10-28T02:25:00Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *sʕṭ: 'sweet odour; scented oil; to perfume, season with spices'
@@ -36,6 +36,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-LGz. 544 derives Geez ṣ from s by assimilation to the glottalized ṭ and finds the same in Arabic ṣaʿaṭa: Lane 1690 gives ṣaʿaṭa as a dialectal variant of saʿaṭa 'pour medicine into the nose', Lane 1364 ṣaʿūṭ beside saʿūṭ 'errhine', which ISd takes as assimilation (as ṣirāṭ for sirāṭ), and BK 1 1339 refers ṣʿṭ to sʿṭ.
+Leslau (LGz. 544) derives Geez ṣ from s by assimilation to the glottalized ṭ and finds the same in Arabic ṣaʿaṭa: Lane 1690 gives ṣaʿaṭa as a dialectal variant of saʿaṭa 'pour medicine into the nose', Lane 1364 ṣaʿūṭ beside saʿūṭ 'errhine', which ISd takes as assimilation (as ṣirāṭ for sirāṭ), and BK 1 1339 refers ṣʿṭ to sʿṭ.
 
 <!-- END kaphtor:record -->

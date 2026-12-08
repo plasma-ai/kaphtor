@@ -11,7 +11,7 @@ period: "LMIIIA1–2"
 translation: "complete"
 words: ["RI-QE-TI"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # POZc1
@@ -62,7 +62,7 @@ Unicode (Linear A block):
 
 Context: Harbor town of Knossos. Single inked sequence, terminal word-divider. RILA-S1 leaves the last sign unread.
 
-A votive naming the dance of the goddess — epigraphic counterpart to Minoan ecstatic-dance iconography. RILA-S1 reads the sequence leftward.
+A votive recording the dance of the goddess—epigraphic counterpart to Minoan ecstatic-dance iconography. RILA-S1 reads the sequence leftward.
 
 ### Source
 

@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "ʾāpi"
 attestations: ["KNZe16"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # A-PI
@@ -40,7 +40,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-KN Ze 16, the only word, incised at eye level on the last block of the dromos of the Kephala tholos, before the burial chamber (GORILA IV 138; Owens 1998–99, 148–149). A and PI clear; nothing before A or after PI, and the divider Owens reports after PI is not drawn. Akkadian apu B 'hole, opening in the ground', the NA ritual pit where food for the spirits of the dead is laid and honey, oil, beer and wine poured (CAD A/2 201); at Emar an offering is made before the abū (Milgrom 2000, 1768); Hebrew II ʾôb 'spirit of the dead' (HALOT s.v.; baʿălat ʾôb, 1 Sam 28:7), which Rabin takes from Hurrian or the language before it: Hittite āpi- 'sacrificial pit' is declined with Hurrian endings, and ʾôb's o for a marks an early loan (Rabin 1963, 115–116). The word travels (Hurrian abi, Laroche 1980, 34; Hittite a-a-pi; Luwian āpit-), so it names the pit, not the writer's language; final I matches abi and needs the genitive -i in Akkadian. Rival: a personal name. One attestation.
+KN Ze 16, the only word, incised at eye level on the last block of the dromos of the Kephala tholos, before the burial chamber (GORILA IV 138; Owens 1998–99, 148–149). A and PI clear; nothing before A or after PI, and the divider Owens reports after PI is not drawn. Akkadian apu B 'hole, opening in the ground', the NA ritual pit where food for the spirits of the dead is laid and honey, oil, beer and wine poured (CAD A/2 201); at Emar an offering is made before the abū (Milgrom 2000, 1768); Hebrew II ʾôb 'spirit of the dead' (HALOT s.v.; baʿălat ʾôb, 1 Sam 28:7), which Rabin takes from Hurrian or the language before it: Hittite āpi- 'sacrificial pit' is declined with Hurrian endings, and ʾôb's o for a marks an early loan (Rabin 1963, 115–116). The word is widespread (Hurrian abi, Laroche 1980, 34; Hittite a-a-pi; Luwian āpit-), so it designates the pit without fixing the writer's language; final I matches abi and needs the genitive -i in Akkadian. Rival: a personal name. One attestation.
 
 ### Cognates
 

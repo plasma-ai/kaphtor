@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "ʾenāš"
 attestations: ["KH7a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # E-NA-SI
@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-KH 7a (Khania, LM IB): the heading over VIR+\*313b 10, men of the \*313b class, who draw ½ unit of CYP+D; each of the tablet's three sections draws CYP+D. ʾenāš 'men, people' (semitic_roots 4), E- the root's own initial, as JArm. ʔēnāš and Ug. ỉnš 'people' (DULAT 81), ʾInāšu in Pardee's vocalisation (Pardee 2000, 969), SI writing the final š. Rival: naḥāši 'of copper' (semitic_roots 2745), the interior ḥ unwritten, as no \*314 sign occurs on any KH tablet: Emar naḫšu 'bronze(-vessel)', Amarna nuḫuštu (GlOS 2, 87); it leaves E- unexplained, since nəḥōšet and its cognates begin with n-. Weak point: the heading names the men VIR already counts. One witness.
+KH 7a (Khania, LM IB): the heading over VIR+\*313b 10, men of the \*313b class, who draw ½ unit of CYP+D; each of the tablet's three sections records CYP+D. ʾenāš 'men, people' (semitic_roots 4), E- the root's own initial, as JArm. ʔēnāš and Ug. ỉnš 'people' (DULAT 81), ʾInāšu in Pardee's vocalisation (Pardee 2000, 969), SI writing the final š. Rival: naḥāši 'of copper' (semitic_roots 2745), the interior ḥ unwritten, as no \*314 sign occurs on any KH tablet: Emar naḫšu 'bronze(-vessel)', Amarna nuḫuštu (GlOS 2, 87); it does not account for E-, since nəḥōšet and its cognates begin with n-. Weak point: the heading denotes the men already counted by VIR. One witness.
 
 ### Cognates
 

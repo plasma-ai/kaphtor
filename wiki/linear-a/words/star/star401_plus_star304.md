@@ -12,7 +12,7 @@ confidence: "CANDIDATE"
 confidence_score: 0.5
 reading: "ruqqû pidri"
 created: 2026-11-12T00:26:03Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *401+*304
@@ -41,7 +41,7 @@ updated: 2026-12-08T00:04:16Z
 
 ### Note
 
-A 653 is the vessel \*401 with \*304, the arrow, rising from its mouth. HT 33 .1 reads \]vest. · SA-RA₂ · \*401+\*304\[, broken after the sign (GORILA I 63). On KH 12 .3 it carries the fraction D beside \*401+RU, which recurs on .4, under CYP, \*308 and \*335 (GORILA III 41). In the lineara.xyz transcription of face A of the Knossos ivory ring KN Zg 57a (Hogan 2019), A 653 stands among the vases with A 652 twice, which Salgarella lists as 401VAS+RA (2020, 105), A 651 and the rhyton A 664, and the edition describes 'a syllabic sign, placed above in ligature, emerging upward from the mouths of the vases' (Kanta et al. 2024, 38). SigLA also reads A 653 on HT 82 .2, where GORILA I 129 prints only the arrow, in half brackets, before E\[.
+A 653 is the vessel \*401 with \*304, the arrow, rising from its mouth. HT 33 .1 reads \]vest. · SA-RA₂ · \*401+\*304\[, broken after the sign (GORILA I 63). On KH 12 .3 it carries the fraction D beside \*401+RU, which recurs on .4, under CYP, \*308 and \*335 (GORILA III 41). In the lineara.xyz transcription of face A of the Knossos ivory ring KN Zg 57a (Hogan 2019), A 653 stands among the vases with A 652 twice, which Salgarella lists as 401VAS+RA (2020, 105), A 651 and the rhyton A 664, and Kanta et al. (2024, 38) describe 'a syllabic sign, placed above in ligature, emerging upward from the mouths of the vases'. SigLA also reads A 653 on HT 82 .2, where GORILA I 129 prints only the arrow, in half brackets, before E\[.
 
 \*401 reads ruqqû 'perfumed (oil)', the adjective of the Ras Shamra Silbenvokabular A, RS 29.103 iv 13ff., beside the verb ruqqû 'to prepare perfume' (CAD R 420). \*304 reads pidru, Hebrew peder 'suet from the kidney' (Lev 1:8, 12; HALOT 914), and in Akkadian medical recipes drugs are mixed with tallow, lipû, which is specified as fat from the kidney, Ì.UDU kalīti (CAD L 202–204). Linear B unguent is a-re-pa ἄλειφαρ, with the monogram \*133 AREPA, and PY Un 267.3 has aromatics given to an a-re-pa-zo-o 'unguent-boiler', a-re-pa-te ze-so-me-no 'for unguent to be boiled' (DMic I 100).
 
@@ -49,7 +49,7 @@ Schoep (2002, 123, 127) takes A 653 as A 304 ligatured to A 401VAS, one of the f
 
 Rival: \*304 a spice, cyperus or coriander, booked on the Linear B tablets 'as aromatics for the perfuming of oil' (Schoep 2002, 124), the vessel then holding the aromatic and no fat.
 
-Weak point: pidru for \*304 stands on the sign's company among foodstuffs, and Schoep leaves it between Palmer's pulses and a spice. HT 33 breaks off after A 653, and the ring's A 653 comes from a transcription of the photographs, while the edition's text names only vas+PA and vas+RU.
+Weak point: pidru for \*304 stands on the sign's company among foodstuffs, and Schoep leaves it between Palmer's pulses and a spice. HT 33 breaks off after A 653, and the ring's A 653 comes from a transcription of the photographs, while the edition gives only vas+PA and vas+RU.
 
 Three documents, at Haghia Triada, Khania and Knossos.
 

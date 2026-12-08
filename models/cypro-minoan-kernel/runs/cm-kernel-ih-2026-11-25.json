@@ -11,8 +11,8 @@
     "inputs": {
       "cm_catalogue": {
         "path": "data/ane/cypro-minoan/catalogue.json",
-        "sha256": "e1ee1d4ffdd2603bb87de7b3fe4a4613ce8c511ea900ea4b73395dbdfcb5cb9d",
-        "bytes": 989616
+        "sha256": "788454f26ebf471684f54fce24b221bcb860c872b19563c545beaa8564489f57",
+        "bytes": 989619
       },
       "cm_lexicon": {
         "path": "data/ane/cypro-minoan/lexicon.json",
@@ -21,8 +21,8 @@
       },
       "cm_translations": {
         "path": "data/ane/cypro-minoan/translations.json",
-        "sha256": "328ff984f81a47d5b7af1d9517b2e989b50ce21d03ef61ee10253e99ee40ad3a",
-        "bytes": 347168
+        "sha256": "c2ba6932ee1ca80a9533af40179c7d033534e64e5ce83e646712270ab2797b30",
+        "bytes": 347263
       },
       "diodorus_greek": {
         "path": "data/share-alike/greek/diodorus_1_5.jsonl",

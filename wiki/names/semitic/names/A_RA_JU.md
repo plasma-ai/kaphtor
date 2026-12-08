@@ -8,7 +8,7 @@ form: "A-RA-JU"
 reading: "ʾArāyu"
 attestations: ["HT109"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # A-RA-JU
@@ -35,7 +35,7 @@ updated: 2026-11-11T23:39:03Z
 
 ## Note
 
-HT 109 .4 A-RA-JU 123, after KU-RO 129, and HT 122b .3 A-RA-JU-U-DE-ZA 2, each at the broken left edge; GORILA brackets HT 109's KU-RO line alike, and both lines begin with A (GORILA I 176–177, 208–209). With JU's second value yu, the yod (Melena 2014, 16), A-RA-JU spells ᵘʳᵘA-ra-yu sign for sign: ʾArāyu, a town of the kingdom of Ugarit on the border between Ugarit and Alalaḫ (van Soldt 1994, apud RGTC 12/2, 30). Astour finds Araya under the same name at Ebla, Alalaḫ and Ugarit and sets it in the Transoronte, east of Maʿarrat en-Nuʿmān, against van Soldt's border position (Astour 1995, 62, 68; RGTC 12/2, 30); Watson compares Phoen. ary 'to amass' (Watson 2001, 111). Rivals: Aralu under the primary value lu, nearest place Alalaḫ, ᵘʳᵘA-la-la-aḫ, one vowel off with the final ḫ unwritten (RGTC 12/2, 8); the gentilic ảry 'man of Ar' or the name ảry(n), a-ri-ya (DULAT 108), each with i where RA writes a. HT 122b, under JE-DI · \*346 · VIR, writes it with U-DE-ZA, listed alone on HT 122a.
+HT 109 .4 A-RA-JU 123, after KU-RO 129, and HT 122b .3 A-RA-JU-U-DE-ZA 2, each at the broken left edge; GORILA brackets HT 109's KU-RO line alike, and both lines begin with A (GORILA I 176–177, 208–209). With JU's second value yu, the yod (Melena 2014, 16), A-RA-JU spells ᵘʳᵘA-ra-yu sign for sign: ʾArāyu, a town of the kingdom of Ugarit on the border between Ugarit and Alalaḫ (van Soldt 1994, apud RGTC 12/2, 30). Astour finds Araya under the same name at Ebla, Alalaḫ and Ugarit and sets it in the Transoronte, east of Maʿarrat en-Nuʿmān, against van Soldt's border position (Astour 1995, 62, 68; RGTC 12/2, 30); Watson compares Phoen. ary 'to amass' (Watson 2001, 111). Rivals: Aralu under the primary value lu, nearest place Alalaḫ, ᵘʳᵘA-la-la-aḫ, one vowel off with the final ḫ unwritten (RGTC 12/2, 8); the gentilic ảry 'man of Ar' or the name ảry(n), a-ri-ya (DULAT 108), each with i where RA writes a. HT 122b, under JE-DI · \*346 · VIR, has it with U-DE-ZA, listed alone on HT 122a.
 
 ## As a name
 

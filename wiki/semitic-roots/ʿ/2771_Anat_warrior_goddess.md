@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "2771"
 created: 2026-10-22T17:38:31Z
-updated: 2026-10-22T17:38:31Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *ʕanat-: 'Anat (warrior goddess)'
@@ -38,6 +38,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-Akkadian Antu (Anu's consort) is a different name: RS 20.24:20 writes ʿAnat a-na-tum (Nougayrol, Ugaritica V, 55, via Hvidberg-Hansen, II, 144 n. 351).
+Akkadian Antu (Anu's consort) is a different name: RS 20.24:20 has a-na-tum for ʿAnat (Nougayrol, Ugaritica V, 55, via Hvidberg-Hansen, II, 144 n. 351).
 
 <!-- END kaphtor:record -->

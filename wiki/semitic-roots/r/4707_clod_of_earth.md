@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "4707"
 created: 2026-11-10T04:32:36Z
-updated: 2026-11-10T04:32:36Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *rigb-: 'clod of earth'
@@ -37,6 +37,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-HALOT 1182 asks whether Ugaritic rgbt in rgbt zbl belongs here. Homonym of 3830 \*rgb 'to fear, revere'.
+In HALOT 1182, the editors ask whether Ugaritic rgbt in rgbt zbl belongs here. Homonym of 3830 \*rgb 'to fear, revere'.
 
 <!-- END kaphtor:record -->

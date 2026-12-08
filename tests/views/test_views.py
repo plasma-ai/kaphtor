@@ -1026,10 +1026,13 @@ AEGEAN = {
                      "updated": "2026-10-19", "site": "Phaistos palace, room 8", "material": "fired clay, stamped"},
         "signs": {"01": {"number": 1, "unicode": "U+101D0", "name": "PEDESTRIAN", "description": "Walking figure"},
                   "12": {"number": 12, "unicode": "U+101DB", "name": "SHIELD", "description": "Round shield",
-                         "la_correspondence": {"la_sign": "AB78", "la_value": "qe",
-                                               "bridge_confidence": "EXPLORATORY-ADOPTED",
+                         "la_correspondence": {"la_value": "qe", "bridge_confidence": "EXPLORATORY-ADOPTED",
                                                "bridge_basis": "PD 12 / AB78 qe (Duhoux 1983, 34 n. 2)",
-                                               "alternative_readings": []}},
+                                               "evidence": ["Fixture evidence for qe."], "la_sign": "AB78",
+                                               "alternates": [{"value": "ka?", "source": "di Mino (2026)",
+                                                               "evidence": ["CH 047"]}],
+                                               "rejected": [{"value": "se", "via": "CH_007 read as a branch",
+                                                             "evidence": ["CH 007 = se is rejected."]}]}},
                   "combining_oblique_stroke": {"unicode": "U+101FD", "name": "COMBINING OBLIQUE STROKE",
                                                "description": "Diacritical slash mark"}},
         "transcription": {
@@ -1343,6 +1346,41 @@ def test_phaistos_pages_merge_the_bridge_and_leave_the_file_metadata_out(data):
     assert "CH\\_047" in shield or "CH_047" in shield
     assert "A1" in shield  # the groups it occurs in
     assert not any("Fixture Author" in text or "2026-10-19" in text for text in pages.values())
+
+
+def test_a_phaistos_sign_opens_with_its_value_and_lists_evidence_alternate_and_rejected_values(data):
+    shield = views("aegean").pages(aegean_data(data))["wiki/aegean/phaistos_disc/signs/PD12"]
+    bridge = shield[shield.index("## Bridge to Linear A"):]
+    assert bridge.index("| Linear A value | qe |") < bridge.index("| Linear A sign | AB78 |")
+    assert "### Evidence" in shield and "- Fixture evidence for qe." in shield
+    assert "### Alternate values" in shield and "| ka? | di Mino (2026) | CH 047 |" in shield
+    assert "### Rejected values" in shield and "| se | via CH_007 read as a branch | CH 007 = se is rejected. |" in shield
+    assert shield.index("### Evidence") < shield.index("### Alternate values") < shield.index("### Rejected values")
+
+
+def test_a_ch_sign_opens_with_its_value_and_lists_alternate_and_rejected_values_below(tmp_path):
+    ch = tmp_path / "cretan-hieroglyphic"
+    ch.mkdir()
+    (ch / "cretan_hieroglyphic_signs.json").write_text(json.dumps({"records": [
+        {"id": "CH_025", "ch_number": "025", "label": "branch"},
+        {"id": "CH_002", "ch_number": "002", "label": "jar"}]}), encoding="utf-8")
+    (ch / "cretan_hieroglyphic_sign_values.json").write_text(json.dumps({"signs": {
+        "025": {"value": "a₂ (ḥa)", "tier": "SPECULATIVE", "evidence": "A laryngeal with a.",
+                "alternates": [{"value": "da₂", "evidence": ["CHIC_316 beside CHIC_327"]}],
+                "rejected": [{"value": "te", "evidence": ["025 beside CH 029 = te*"]}]},
+        "002": {"value": "unassigned", "tier": "UNASSIGNED",
+                "rejected": [{"value": "ko", "evidence": ["The corpus test speaks against the value."]}]}}},
+        ensure_ascii=False), encoding="utf-8")
+    pages = views("aegean").cretan_hieroglyphic(tmp_path)
+    branch = pages["wiki/aegean/cretan-hieroglyphic/signs/CH_025"]
+    assert "/a₂ (ḥa)/ (SPECULATIVE)" in branch
+    assert "### Alternate values" in branch and "| da₂ | CHIC_316 beside CHIC_327 |" in branch
+    assert "### Rejected values" in branch and "| te |" in branch
+    assert branch.index("### Alternate values") < branch.index("### Rejected values")
+    jar = pages["wiki/aegean/cretan-hieroglyphic/signs/CH_002"]
+    assert "/unassigned/" not in jar and "| ko |" in jar and "### Alternate values" not in jar
+    index = pages["wiki/aegean/cretan-hieroglyphic/sign_index"]
+    assert "| unassigned |" in index and "/unassigned/" not in index
 
 
 def test_aegean_page_paths_are_ascii_identifiers(data):

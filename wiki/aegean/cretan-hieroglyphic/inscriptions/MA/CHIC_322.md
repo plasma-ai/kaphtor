@@ -48,6 +48,12 @@ updated: 2026-12-07T22:45:49Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_008|CH_008]] (hand), [[wiki/aegean/cretan-hieroglyphic/signs/CH_068|CH_068]] (feathered double-stem / parallel fronded vertical).
 
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/I_28B\|I\*-\*28B]] | `008-068` | Tier 0 (UNASSIGNED) | unassigned painted legend of the Malia clay vase CHIC_322 |
+
 ## Apparatus
 
 Ou 096- ?; Peinture noire (appliquée avant cuisson ?).

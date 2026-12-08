@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "3682"
 created: 2026-10-26T17:41:55Z
-updated: 2026-10-26T17:41:55Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *ŝbh: 'to be like, resemble'
@@ -36,6 +36,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-Brockelmann sets Syriac subhā beside Arabic šibh (Brock. 454). Arabic š answers Syriac s (\*ŝ). 2351 \*dmy 'to resemble, be like' is another root.
+Brockelmann sets Syriac subhā beside Arabic šibh (Brock. 454). Arabic š corresponds to Syriac s (\*ŝ). 2351 \*dmy 'to resemble, be like' is another root.
 
 <!-- END kaphtor:record -->

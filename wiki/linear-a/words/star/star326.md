@@ -12,7 +12,7 @@ confidence_score: 0.45
 reading: null
 attestations: ["HT35", "HT91", "HT128a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T05:01:03Z
 ---
 
 # *326
@@ -38,7 +38,7 @@ updated: 2026-12-07T02:51:06Z
 
 ### Note
 
-Three Haghia Triada tablets, each time set off by dividers at the head of a list: HT 35 TI-TI-KU · \*326 ·, before I-KU-TA CYP 1 and the oils; HT 91 I-KA · \*326 · GRA .3, before \*304, the oils, OLIV, NI and VIN at ≈⅙ each; HT 128a opens \*326 ·, before PA-RA and the grain entries of TU-RU-NU-SE-ME, WA-TU-MA-RE and MI-TA. After a heading word or opening the tablet, \*326 marks the transaction the list records.
+Three Haghia Triada tablets, each time set off by dividers at the head of a list: HT 35 TI-TI-KU · \*326 ·, before I-KU-TA CYP 1 and the oils; HT 91 I-KA · \*326 · GRA .3, before \*304, the oils, OLIV, NI and VIN at ≈⅙ each; HT 128a opens \*326 ·, before PA-RA and the grain entries of TU-RU-PA₃-SE-ME, WA-TU-MA-RE and MI-TA. After a heading word or opening the tablet, \*326 marks the transaction the list records.
 
 ### Source
 

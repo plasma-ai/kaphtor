@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "4415"
 created: 2026-11-04T21:46:00Z
-updated: 2026-11-04T21:46:00Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *rdd: 'to pursue, drive back, subdue'
@@ -38,6 +38,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-HALOT 1189 calls רדד a western variant of רדה.
+HALOT 1189 takes רדד as a western variant of רדה.
 
 <!-- END kaphtor:record -->

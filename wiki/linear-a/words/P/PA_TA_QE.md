@@ -12,7 +12,7 @@ confidence_score: 0.45
 reading: "pitqē"
 attestations: ["HT31"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # PA-TA-QE
@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-HT 31 .6, a vessel inventory: PA-TA-QE written over the \*402-VS cup logogram, 3000, the largest allocation on the tablet; the fifth pot name on HT 31, which Gordon does not count among its four Semitic ones (Gordon 1966 §115) and later sets beside Akkadian pataqu (1975, 154). The sign is the smallest on the tablet, a handleless, nearly conical cup; excavated cups of the kind average 8 cm (Duhoux 2002, 40). pitqē: Stieglitz compares Aramaic pitqā 'winecup' (Lewy, Chaldäisches Wörterbuch, s.v.) and Akkadian naptaqu 'smelting-jar' (AHw, s.v.), both apud Stieglitz 1971, 111; Jastrow 1173 gives pitqā 'tablet, ballot, decree', and Targ. II Esth. 1:8 names a large goblet Pithka, 'Decree'. Stieglitz sets the ending -e beside the archaic Hebrew plural -ê and the Ugaritic dual construct (Stieglitz 1971, 110). Rival: Akkadian patāqu 'to cast metal', 'metal vessel' (Astour, JAOS 87, 1967, 292 n. 13, apud Stieglitz 1971, 111).
+HT 31 .6, a vessel inventory: PA-TA-QE written over the \*402-VS cup logogram, 3000, the largest allocation on the tablet; the fifth pot name on HT 31, which Gordon does not count among its four Semitic ones (Gordon 1966 §115) and later sets beside Akkadian pataqu (1975, 154). The sign is the smallest on the tablet, a handleless, nearly conical cup; excavated cups of the kind average 8 cm (Duhoux 2002, 40). pitqē: Stieglitz compares Aramaic pitqā 'winecup' (Lewy, Chaldäisches Wörterbuch, s.v.) and Akkadian naptaqu 'smelting-jar' (AHw, s.v.), both apud Stieglitz 1971, 111; Jastrow 1173 gives pitqā 'tablet, ballot, decree', and in Targ. II Esth. 1:8 a large goblet is called Pithka, 'Decree'. Stieglitz sets the ending -e beside the archaic Hebrew plural -ê and the Ugaritic dual construct (Stieglitz 1971, 110). Rival: Akkadian patāqu 'to cast metal', 'metal vessel' (Astour, JAOS 87, 1967, 292 n. 13, apud Stieglitz 1971, 111).
 
 ### Cognates
 

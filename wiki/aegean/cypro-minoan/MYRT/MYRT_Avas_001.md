@@ -8,7 +8,7 @@ id: "MYRT Avas 001"
 site_code: "MYRT"
 type_code: "Avas"
 created: 2026-11-18T19:49:10Z
-updated: 2026-11-18T19:49:10Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # MYRT Avas 001
@@ -25,7 +25,7 @@ updated: 2026-11-18T19:49:10Z
 |---|---|
 | ## number | ##158 |
 | Site | Myrtou-Pigadhes (Kyrenia) (MYRT); Valério 2016, 36 |
-| Identity controls | Pleiades 707584, Trismegistos 60863 (match: village); the records name Myrtou (BAtlas 72 C2; TM Cyprus), not Pigadhes |
+| Identity controls | Pleiades 707584, Trismegistos 60863 (match: village); the records have Myrtou (BAtlas 72 C2; TM Cyprus), not Pigadhes |
 | Object type | Avas, Pottery (complete or fragmentary); Valério 2016, 37 |
 | Date | LC IIC–IIIA (Late Cypriot IIC–IIIA), 1320–1100 BCE (Valério 2016, 39); OVERLAP, certainty MEDIUM; lead statement: CMI II (Ferrara), "LC IIC-IIIA" (Valério 2016, 647) |
 | Script | Cypro-Minoan; Valério 2016, 493 |

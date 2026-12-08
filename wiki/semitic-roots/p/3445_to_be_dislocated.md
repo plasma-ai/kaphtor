@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "3445"
 created: 2026-10-25T05:11:48Z
-updated: 2026-10-25T05:11:48Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *prk: 'to be dislocated'
@@ -37,6 +37,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-PS \*prk 'to be dislocated' (SEDonline 1744). SEDonline 1744 also sets here Akk. parāku 'to lie across' (CAD P 153, AHw 828) and Ebl. ba-la-gú-um /paRākum/ 'to be hostile' (VE 851, Kogan–Krebernik 2021b: 695); EDA I 260–261 (◊P0446) finds Arb. frk (VII) and Jib. fɔ́trək 'to be dislocated' semantically more appealing for parāku than Arm. prk and Arb. frk 'to break, to rub', and glosses the Eblaite verb 'to lie across'. Cf. 1035 \*pVruk- 'grind, spread'.
+PS \*prk 'to be dislocated' (SEDonline 1744). SEDonline 1744 also sets here Akk. parāku 'to lie across' (CAD P 153, AHw 828) and Ebl. ba-la-gú-um /paRākum/ 'to be hostile' (VE 851, Kogan–Krebernik 2021b: 695); in EDA I 260–261 (◊P0446), the editors find Arb. frk (VII) and Jib. fɔ́trək 'to be dislocated' semantically more appealing for parāku than Arm. prk and Arb. frk 'to break, to rub', and gloss the Eblaite verb 'to lie across'. Cf. 1035 \*pVruk- 'grind, spread'.
 
 <!-- END kaphtor:record -->

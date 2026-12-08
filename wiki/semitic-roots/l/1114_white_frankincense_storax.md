@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "1114"
 created: 2026-10-25T06:28:07Z
-updated: 2026-10-25T06:28:07Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *lVban-: 'white; frankincense; storax'
@@ -52,6 +52,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-Not 3239 \*la/ibin(-t)- 'brick'; II lbn 'to make bricks' is denominative from it (HALOT 517). HALOT 518 names the storax-tree libneh for its white racemes and takes Ethiopic leben from it; SEDonline 1796 \*lVbn- 'incense tree' covers storax and frankincense.
+Not 3239 \*la/ibin(-t)- 'brick'; II lbn 'to make bricks' is denominative from it (HALOT 517). HALOT 518 gives the storax-tree libneh as named for its white racemes and takes Ethiopic leben from it; SEDonline 1796 \*lVbn- 'incense tree' covers storax and frankincense.
 
 <!-- END kaphtor:record -->

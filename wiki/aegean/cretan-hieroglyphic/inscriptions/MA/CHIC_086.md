@@ -49,6 +49,12 @@ updated: 2026-12-07T22:45:49Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_068|CH_068]] (feathered double-stem / parallel fronded vertical), [[wiki/aegean/cretan-hieroglyphic/signs/CH_016|CH_016]] (long-horned goat / agrimi head in profile).
 
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/28B_KI\|\*28B-KI&#91;]] | `068-016` | Tier 0 (UNASSIGNED) | unassigned entry on a Malia Quartier Mu lame, broken after the second sign |
+
 ## Source
 
 CHIC (Olivier & Godart 1996)

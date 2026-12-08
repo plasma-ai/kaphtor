@@ -10,7 +10,7 @@ sign_number: "AB27"
 status: "conventional"
 value: "re"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-08T14:05:08Z
 ---
 
 # RE
@@ -101,6 +101,7 @@ updated: 2026-12-08T00:04:16Z
 | [[wiki/linear-a/words/T/TO_MI_RE\|TO-MI-RE]] | tōmir | CANDIDATE |
 | [[wiki/linear-a/words/U/U_KA_RE\|U-KA-RE]] | ʾugār | SPECULATIVE |
 | [[wiki/linear-a/words/U/U_RE_WI\|U-RE-WI]] | ʾūr-lēwī | CANDIDATE |
+| [[wiki/linear-a/words/W/WA_TU_MA_RE\|WA-TU-MA-RE]] | wa-Tumar | SPECULATIVE |
 | [[wiki/linear-a/words/W/WI_RA_RE_MI_TE\|WI-RA-RE-MI-TE]] | Wild-rēmti | SPECULATIVE |
 
 <!-- END kaphtor:record -->

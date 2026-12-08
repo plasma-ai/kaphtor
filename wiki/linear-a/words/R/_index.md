@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/R
 desc: "Words whose first sign begins with R."
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # wiki/linear-a/words/R
@@ -83,9 +83,9 @@ updated: 2026-12-08T00:04:16Z
 
 [[wiki/linear-a/words/R/RI_TA_JE|RI_TA_JE]]: Lītāy: (My) Might (personal name; lītu 'might, victory' + hypocoristic -āy). Lexicon, SPECULATIVE (tier 1).
 
-[[wiki/linear-a/words/R/RI_TA_MA|RI_TA_MA]]: Ritmā: personal name, 'broom (bush)'. Lexicon, SPECULATIVE (tier 1).
+[[wiki/linear-a/words/R/RI_TA_MA|RI_TA_MA]]: Ritma: personal name, 'broom (bush)'. Lexicon, SPECULATIVE (tier 1).
 
-[[wiki/linear-a/words/R/RI_star305|RI_star305]]: Unread (role only): personal name; 1 occurrence(s).
+[[wiki/linear-a/words/R/RI_star305|RI_star305]]: Ridā: personal name 'Helper' (√r-d-ʾ). Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/R/RO|RO]]: rōš: principal, primary, capital (quality/grade marker on sealed goods and commodity allocations). Lexicon, PROBABLE (tier 3).
 

@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/A
 desc: "Words whose first sign begins with A."
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-13T05:48:37Z
 ---
 
 # wiki/linear-a/words/A
@@ -45,7 +45,7 @@ updated: 2026-12-08T00:04:16Z
 
 [[wiki/linear-a/words/A/A_DU_RE|A_DU_RE]]: Unread (edge overlap): personal name; 1 occurrence(s).
 
-[[wiki/linear-a/words/A/A_DU_ZA|A_DU_ZA]]: ʾAddu-ʿazz: ʾAddu-ʿazz (personal name), 'Addu is strong'. Lexicon, SPECULATIVE (tier 1).
+[[wiki/linear-a/words/A/A_DU_ZA|A_DU_ZA]]: Ḥaduṯ: personal name, 'New Moon'; a spelling of U-DE-ZA Ḥudeṯ. Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/A/A_DU_broken_end|A_DU_broken_end]]: Unread (unread): no role; 1 occurrence(s).
 
@@ -82,8 +82,6 @@ updated: 2026-12-08T00:04:16Z
 [[wiki/linear-a/words/A/A_KO_A_NE|A_KO_A_NE]]: ha-kōhan: the priest (proposed title after PI-TE-RI). Lexicon, CANDIDATE (tier 2).
 
 [[wiki/linear-a/words/A/A_KU_JU_PA|A_KU_JU_PA]]: ʾakulpa: axe(s), weighed in *118 units; Wanderwort, Hittite kullupi. Lexicon, SPECULATIVE (tier 1).
-
-[[wiki/linear-a/words/A/A_KU_JU_PA_star118|A_KU_JU_PA_star118]]: ʾakulpa: axe(s). Onomasticon personal name; lexicon entry A-KU-JU-PA.
 
 [[wiki/linear-a/words/A/A_KU_MI_NA|A_KU_MI_NA]]: ha-kummina: the one of the cella (cult title as a roster name). Lexicon, SPECULATIVE (tier 1).
 
@@ -137,7 +135,7 @@ updated: 2026-12-08T00:04:16Z
 
 [[wiki/linear-a/words/A/A_PI|A_PI]]: ʾāpi: offering pit (for the dead). Lexicon, SPECULATIVE (tier 1).
 
-[[wiki/linear-a/words/A/A_PU2_NA_DU|A_PU2_NA_DU]]: Unread (role only): personal name; 1 occurrence(s).
+[[wiki/linear-a/words/A/A_PU2_NA_DU|A_PU2_NA_DU]]: ha-Bunadu: personal name (article ha- + Bunadu, of buna- 'son' and Addu). Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/A/A_RA_JU|A_RA_JU]]: ʾArāyu: a town of the kingdom of Ugarit, on the Ugarit–Alalakh border (toponym). Lexicon, SPECULATIVE (tier 1).
 

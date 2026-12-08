@@ -26,6 +26,8 @@ PD_FIELD = "phaistos_disc_correspondences"
 AH_OVERLAP_FIELD = "anatolian_hieroglyphic_overlaps"
 PROJECT_BRIDGE_SOURCE = "di Mino sign bridge"   # the source the CH data gives the project's own sign bridge
 TABLE_7_1_SOURCE = "Meissner & Salgarella 2024 Table 7.1"
+DAVIS_2026_SOURCE = "Davis 2026 Table 8.2 & Table 9.2"
+SCHOLARLY_PD_SOURCES = (TABLE_7_1_SOURCE, DAVIS_2026_SOURCE)
 
 
 def normalize_ch_sign(value: str) -> str:
@@ -232,13 +234,14 @@ def _run() -> None:
             if target == AH_TARGET and not args.scholarly_only and not args.llm_opinion_only:
                 for rec in field_rows(sign, AH_OVERLAP_FIELD):
                     matches.append({**rec, "field": AH_OVERLAP_FIELD})
-            # Disc correspondence rows carry no target_system: Table 7.1 rows are scholarly, the project's own
-            # bridge rows show only without a filter, and none are LLM opinion.
+            # Disc correspondence rows carry no target_system: scholarly rows (Table 7.1 and Davis 2026)
+            # count as scholarly, the project's own bridge rows show only without a filter, and none are LLM opinion.
             if target == PD_TARGET and not args.llm_opinion_only:
+                allowed_pd_sources = (*SCHOLARLY_PD_SOURCES, PROJECT_BRIDGE_SOURCE)
                 for rec in field_rows(sign, PD_FIELD):
-                    if rec.get("source") not in (TABLE_7_1_SOURCE, PROJECT_BRIDGE_SOURCE):
+                    if rec.get("source") not in allowed_pd_sources:
                         print(f"{sign['id']}: unclassified {PD_FIELD} source {rec.get('source')!r}; "
-                              f"expected {TABLE_7_1_SOURCE!r} or {PROJECT_BRIDGE_SOURCE!r}", file=sys.stderr)
+                              f"expected one of {allowed_pd_sources!r}", file=sys.stderr)
                         sys.exit(2)
                     if args.scholarly_only and rec.get("source") == PROJECT_BRIDGE_SOURCE:
                         continue

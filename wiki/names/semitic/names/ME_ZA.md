@@ -8,7 +8,7 @@ form: "ME-ZA"
 reading: "massu"
 attestations: ["HT10a", "HT85b"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # ME-ZA
@@ -36,11 +36,11 @@ updated: 2026-11-11T23:39:03Z
 
 ## Note
 
-HT 10a .8 ME-ZA 3, the last issue under KU-NI-SU 'emmer', after DA-RE 16½, U-\*325-ZA and DA-RI-DA 8 (GORILA I 20–21); HT 85b ME-ZA 1, among single entries under KI-KI-RA-JA beside QA-\*310-I qaynī 'smith' (GORILA I 130–131). Alalakh writes the gang ma-zi and issues it grain (CAD M/1 327), as HT 10a issues ME-ZA 3. The word of MA-ZA mazza (ZA 10b); ME for ma is a vowel mismatch only. Rival: the Hurrian name mzy, ma-zi-i (DULAT 600).
+HT 10a .8 ME-ZA 3, the last issue under KU-NI-SU 'emmer', after DA-RE 16½, U-\*325-ZA and DA-RI-DA 8 (GORILA I 20–21); HT 85b ME-ZA 1, among single entries under KI-KI-RA-JA beside QA-\*310-I qaynī 'smith' (GORILA I 130–131). At Alalakh the gang is written ma-zi and receives grain (CAD M/1 327), as HT 10a records ME-ZA 3. The word of MA-ZA mazza (ZA 10b); ME for ma is a vowel mismatch only. Rival: the Hurrian name mzy, ma-zi-i (DULAT 600).
 
 ## As a name
 
-Massu 'corvée gang', the word of MA-ZA: ME-ZA 3 closes the emmer issues of HT 10a, as Alalakh issues grain to the ma-zi (CAD M/1 327).
+Massu 'corvée gang', the word of MA-ZA: ME-ZA 3 stands last among the emmer issues of HT 10a, as Alalakh texts record grain issued to the ma-zi (CAD M/1 327).
 
 ## Cognates
 

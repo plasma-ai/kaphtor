@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "558"
 created: 2026-10-22T17:38:31Z
-updated: 2026-10-22T17:38:31Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *rVʕ-: 'break'
@@ -42,6 +42,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-HALOT 1270 takes Hebrew rʿʿ as the Aramaic form answering Hebrew rṣṣ, and HALOT 1285 sets Arabic raḍḍa beside rṣṣ: Hebrew ṣ, Aramaic ʿ and Arabic ḍ point to \*ṣ̂.
+HALOT 1270 takes Hebrew rʿʿ as the Aramaic form corresponding to Hebrew rṣṣ, and HALOT 1285 sets Arabic raḍḍa beside rṣṣ: Hebrew ṣ, Aramaic ʿ and Arabic ḍ point to \*ṣ̂.
 
 <!-- END kaphtor:record -->

@@ -1,9 +1,9 @@
 ---
 name: wiki
 title: Wiki
-desc: "The record, generated from the data: Linear A, the Semitic roots, the Pre-Greek lexicon, the Aegean scripts, and comparative Anatolian hieroglyphs and monuments."
+desc: "The record, generated from the data: Linear A, Linear A and Linear B names, the Semitic roots, the Pre-Greek lexicon, the Aegean scripts, and comparative Anatolian hieroglyphs and monuments."
 created: 2026-10-22T18:14:10Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-13T14:02:20Z
 ---
 
 # Wiki
@@ -15,6 +15,8 @@ updated: 2026-11-30T18:47:11Z
 [[wiki/anatolian/_index|anatolian/]]: Comparative Anatolian script and epigraphic records: Unicode 18.0.0 Anatolian (Luwian) Hieroglyphic signs and HMSI Hittite/Luwian monuments.
 
 [[wiki/linear-a/_index|linear-a/]]: Inscriptions, words and signs, with the generated ledgers.
+
+[[wiki/linear-b-names/_index|linear-b-names/]]: Firewalled control layer of Mycenaean Linear B proper names (people, places, peoples, gods, patronymics, ox names, and uncertain names), filed by language layer with prosopographical strata and comparative guides.
 
 [[wiki/names/_index|names/]]: The names of the Linear A tablets (people, places, gods, titles, peoples), filed by language layer, with the roots beneath them.
 

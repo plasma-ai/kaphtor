@@ -33907,7 +33907,7 @@
      "work": "Donnelly 2024"
     }
    ],
-   "reason": "No siglum: a find published after Appendix A, named by its wreck."
+   "reason": "No siglum: a find published after Appendix A, named after its wreck."
   },
   "siglum_note": null,
   "site": null,
@@ -47594,7 +47594,7 @@
   "site": "Myrtou-Pigadhes (Kyrenia)",
   "site_authorities": {
    "match": "village",
-   "note": "the records name Myrtou (BAtlas 72 C2; TM Cyprus), not Pigadhes",
+   "note": "the records have Myrtou (BAtlas 72 C2; TM Cyprus), not Pigadhes",
    "pleiades": "707584",
    "tm": "60863"
   },
@@ -53364,7 +53364,7 @@
       "work": "É. Masson 1974"
      }
     ],
-    "note": "The concordance names no object; É. Masson cites the same pages of Ugaritica III for the bowl.",
+    "note": "The concordance lists no object; É. Masson cites the same pages of Ugaritica III for the bowl.",
     "text": "RS 3.389"
    },
    {
@@ -55421,7 +55421,7 @@
   "inclusion_status": null,
   "museum_no": [],
   "null_reasons": {
-   "date_certainty": "no held statement names a period",
+   "date_certainty": "no held statement gives a period",
    "date_midpoint_bce": "no held statement names a period",
    "date_range_bce": "no held statement names a period",
    "dating_basis": "no held statement names a period",

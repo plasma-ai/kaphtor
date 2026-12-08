@@ -5,7 +5,7 @@ desc: "Headline counts of the Linear A record, computed from the data files."
 tags: ["linear-a", "ledger"]
 kind: "ledger"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-08T05:01:03Z
 ---
 
 # Counts
@@ -27,11 +27,11 @@ Every number on this page is computed from the data files.
 | Translations incomplete | 125 |
 | Corpus records | 1,719 |
 | Documents | 1,603 |
-| Lexicon entries | 791 |
+| Lexicon entries | 799 |
 | Resolved signs (syllabic + logogram) | 5 (2 + 3) |
 | Fraction values resolved | 3 |
 | Onomasticon entries | 396 |
-| Unread words listed | 358 |
+| Unread words listed | 351 |
 
 ## Intact corpus coverage
 
@@ -39,11 +39,11 @@ Share of intact, unbracketed non-numeral tokens in `corpus.json` covered by `lex
 
 | Unit | Lexicon only | Combined (lexicon + onomasticon + translations) |
 |---|---|---|
-| Intact syllabic word types (len >= 2) | 540 / 627 (86.1%) | 541 / 627 (86.3%) |
-| Intact syllabic word tokens (len >= 2) | 825 / 914 (90.3%) | 826 / 914 (90.4%) |
-| All intact non-numeral types | 696 / 834 (83.5%) | 701 / 834 (84.1%) |
-| All intact non-numeral tokens | 2,452 / 2,618 (93.7%) | 2,458 / 2,618 (93.9%) |
-| Records with >= 1 intact syllabic word (lexicon hit) | 325 / 373 (87.1%) | — |
+| Intact syllabic word types (len >= 2) | 548 / 627 (87.4%) | 548 / 627 (87.4%) |
+| Intact syllabic word tokens (len >= 2) | 833 / 914 (91.1%) | 833 / 914 (91.1%) |
+| All intact non-numeral types | 704 / 834 (84.4%) | 708 / 834 (84.9%) |
+| All intact non-numeral tokens | 2,460 / 2,618 (94.0%) | 2,465 / 2,618 (94.2%) |
+| Records with >= 1 intact syllabic word (lexicon hit) | 327 / 373 (87.7%) | — |
 | Translated corpus records (all / intact-bearing pool) | 715 / 1,719 (41.6%) | 715 / 762 (93.8%) |
 
 ## Documents against the published census
@@ -69,13 +69,13 @@ GORILA 1,427 and RILA-S1 107 documents are published to the end of 2023 (1,534 i
 | CONFIRMED | 4 | 19 |
 | PROBABLE | 3 | 79 |
 | CANDIDATE | 2 | 285 |
-| SPECULATIVE | 1 | 408 |
+| SPECULATIVE | 1 | 416 |
 
 ## Signs by status
 
 | Kind | Resolved | Proposed | Speculative | Conventional |
 |---|---|---|---|---|
-| syllabic | 2 | 16 | 10 | 58 |
+| syllabic | 2 | 16 | 11 | 58 |
 | logograms | 3 | 21 | 15 | 0 |
 | fractions | 3 | 11 | 3 | 0 |
 
@@ -83,9 +83,9 @@ GORILA 1,427 and RILA-S1 107 documents are published to the end of 2023 (1,534 i
 
 | Type | Entries |
 |---|---|
-| personal name | 266 |
-| title | 53 |
-| theonym | 32 |
+| personal name | 263 |
+| title | 52 |
+| theonym | 36 |
 | toponym | 29 |
 | gentilic | 12 |
 | toponym gentilic | 4 |
@@ -94,21 +94,21 @@ GORILA 1,427 and RILA-S1 107 documents are published to the end of 2023 (1,534 i
 
 | Layer | Entries | Share |
 |---|---|---|
-| Semitic | 317 | 80.1% |
-| Hurrian | 37 | 9.3% |
-| Unread | 19 | 4.8% |
+| Semitic | 323 | 81.6% |
+| Hurrian | 38 | 9.6% |
 | Egyptian | 11 | 2.8% |
-| Aegean | 8 | 2.0% |
-| Anatolian | 2 | 0.5% |
-| Indo-European | 1 | 0.3% |
+| Unread | 11 | 2.8% |
+| Aegean | 9 | 2.3% |
+| Indo-European | 2 | 0.5% |
+| Anatolian | 1 | 0.3% |
 | Sumerian | 1 | 0.3% |
 
 ## Unread words by status
 
 | Status | Words | Meaning |
 |---|---|---|
-| edge overlap | 18 | a lexicon word sits at one edge; often a chance 2-sign overlap |
-| role only | 193 | classed by role only (onomasticon type or translation label), no reading |
+| edge overlap | 17 | a lexicon word sits at one edge; often a chance 2-sign overlap |
+| role only | 187 | classed by role only (onomasticon type or translation label), no reading |
 | unread | 147 | nothing known |
 
 ## By site
@@ -117,12 +117,12 @@ Sites with ten or more records; every site is in [[wiki/linear-a/by_site|by site
 
 | Site | Records | Documents | Translated (complete) | Lexicon words attested |
 |---|---|---|---|---|
-| Haghia Triada | 1,111 | 1,053 | 390 | 438 |
+| Haghia Triada | 1,111 | 1,053 | 390 | 444 |
 | Khania | 226 | 223 | 60 | 101 |
 | Phaistos | 66 | 48 | 16 | 51 |
 | Knossos | 57 | 51 | 21 | 65 |
-| Zakros | 53 | 40 | 12 | 107 |
-| Palaikastro | 25 | 25 | 11 | 40 |
+| Zakros | 53 | 40 | 12 | 108 |
+| Palaikastro | 25 | 25 | 11 | 41 |
 | Malia | 22 | 11 | 9 | 24 |
 | Thera | 19 | 18 | 5 | 10 |
 | Iouktas | 16 | 16 | 11 | 18 |

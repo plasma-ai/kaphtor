@@ -8,7 +8,7 @@ id: "Hishuley Carmel copper tool"
 site_code: null
 type_code: null
 created: 2026-11-18T19:49:10Z
-updated: 2026-11-18T19:49:10Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # Hishuley Carmel copper tool
@@ -29,7 +29,7 @@ updated: 2026-11-18T19:49:10Z
 | Subcorpus | none: no held source assigns it |
 | Status | outside Appendix A |
 
-No siglum: a find published after Appendix A, named by its wreck. (Donnelly 2024, 47)
+No siglum: a find published after Appendix A, named after its wreck. (Donnelly 2024, 47)
 
 Outside Appendix A: An inscribed copper tool from the Hishuley Carmel wreck, published after Appendix A; in Sign2Vec. (Donnelly 2024, 47, table 3)
 

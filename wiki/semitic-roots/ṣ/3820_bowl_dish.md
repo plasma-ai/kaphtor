@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "3820"
 created: 2026-10-31T13:28:57Z
-updated: 2026-10-31T13:28:57Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *ṣaḥn- {} *ṣaḥl-: 'bowl, dish'
@@ -40,6 +40,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-Hebrew and Canaanite set the l before the ḥ. LGz. 552 cites Arabic ṣaḥn after Barth.
+Hebrew and Canaanite have the l before the ḥ. LGz. 552 cites Arabic ṣaḥn after Barth.
 
 <!-- END kaphtor:record -->

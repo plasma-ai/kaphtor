@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-a/words/R/RI_TA_MA
 title: "RI-TA-MA"
-desc: "Ritmā: personal name, 'broom (bush)'. Lexicon, SPECULATIVE (tier 1)."
+desc: "Ritma: personal name, 'broom (bush)'. Lexicon, SPECULATIVE (tier 1)."
 tags: ["linear-a", "word", "tier-1", "hapax", "personal_name"]
 kind: "word"
 form: "RI-TA-MA"
@@ -10,9 +10,9 @@ attestations: ["HT115a"]
 tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.3
-reading: "Ritmā"
+reading: "Ritma"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T18:49:28Z
 ---
 
 # RI-TA-MA
@@ -31,7 +31,7 @@ updated: 2026-10-24T16:17:50Z
 
 | Field | Value |
 |---|---|
-| Reading | Ritmā |
+| Reading | Ritma |
 | Meaning | personal name, 'broom (bush)' |
 | Root | r-t-m |
 | Proto-Semitic | \*rtm (#3626) |
@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-HT 115a .1–2 RỊ-TẠ-MẠ, all three signs underdotted in both copies, then NU-WI 2; the copie tabulaire joins RỊ-TẠ-MẠ-NU-WI, GORILA's note on .2 allows the divider (GORILA I 189). A person, as TI-NU-JA · NU-WI on HT 115b. rit-mā, TA's vowel echoing MA: Ritmâ, where Israel encamped (Num 33:18), beside NU-WI 'steppe-dweller'. Rival: Arabian rtm rathîm 'broken-nosed' (Harding 1971, 270), which needs TA for ṯ. One witness.
+HT 115a .1–2 RỊ-TẠ-MẠ, all three signs underdotted in both copies, then NU-WI 2; the copie tabulaire prints RỊ-TẠ-MẠ-NU-WI together, and GORILA's note on .2 allows the divider (GORILA I 189). A person, as TI-NU-JA · NU-WI on HT 115b. rit-ma, TA's vowel echoing MA: unmarked collective \*ratam- 'broom' (Ar. ratam, Heb. rōtem; Hasselbach 2014, 332–336) with accusative/pausal -a (compare Heb. Ritmâ, Num 33:18), beside NU-WI 'steppe-dweller'. Rival: Arabian rtm rathîm 'broken-nosed' (Harding 1971, 270), which needs TA for ṯ. One witness.
 
 ### Cognates
 
@@ -53,7 +53,7 @@ HT 115a .1–2 RỊ-TẠ-MẠ, all three signs underdotted in both copies, then 
 
 ### Source
 
-di Mino; Harding 1971
+di Mino; Harding 1971; Hasselbach 2014
 
 ## Attestations
 
@@ -65,7 +65,7 @@ di Mino; Harding 1971
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT115a\|HT115a]] | Ritmā | personal name, 'broom (bush)' | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT115a\|HT115a]] | Ritma | personal name, 'broom (bush)' | SPECULATIVE |
 
 ## Onomasticon
 
@@ -81,7 +81,7 @@ di Mino; Harding 1971
 
 ### Note
 
-HT 115a .1–2 RỊ-TẠ-MẠ · NU-WI 2, all three signs underdotted (GORILA I 189). Ritmā, √r-t-m 'broom': Hebrew Ritmâ, a wilderness encampment (Num 33:18); Arabian PN rtm (Harding 1971, 269). See the lexicon entry.
+HT 115a .1–2 RỊ-TẠ-MẠ · NU-WI 2, all three signs underdotted (GORILA I 189). Ritma, √r-t-m 'broom': Hebrew Ritmâ, a wilderness encampment (Num 33:18); Arabian PN rtm (Harding 1971, 269).
 
 ### Co-occurring lexicon words
 

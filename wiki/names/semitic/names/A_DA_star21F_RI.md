@@ -8,7 +8,7 @@ form: "A-DA-*21F-RI"
 reading: "ha-dāhari"
 attestations: ["KH92"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # A-DA-*21F-RI
@@ -36,7 +36,7 @@ updated: 2026-11-11T23:39:03Z
 
 ## Note
 
-KH 92 .1 A-DA-\*21F-RI · KU-NI-TE 10\[, a personal name at the head of an allocation list. ha-dāhari 'the Charioteer': Hebrew dāhar 'to dash, gallop' of a horse (Nah 3:2), dahărâ 'galloping' (Judg 5:22; HALOT 214). Egypt borrowed the word for the chariot warrior, twhr (AED lemma 173060). Albright's Canaanite source of Eg. tuhira 'charioteer' is \*dōhar &lt; \*dāhar (HALOT 214), the a that \*21F writes. Rival: Arabic dahr 'time, fate, epoch', which has no cognate of that sense in Hebrew, Ugaritic or Akkadian. A- is the article on the title, as in Heb. Hallôḥēš (Neh 3:12) and Hassōperet (Ezra 2:55). Weak point: no Semitic name from the root is attested. One attestation.
+KH 92 .1 A-DA-\*21F-RI · KU-NI-TE 10\[, a personal name at the head of an allocation list. ha-dāhari 'the Charioteer': Hebrew dāhar 'to dash, gallop' of a horse (Nah 3:2), dahărâ 'galloping' (Judg 5:22; HALOT 214). Egyptian speakers borrowed the word for the chariot warrior, twhr (AED lemma 173060). Albright's Canaanite source of Eg. tuhira 'charioteer' is \*dōhar &lt; \*dāhar (HALOT 214), the a that \*21F writes. Rival: Arabic dahr 'time, fate, epoch', which has no cognate of that sense in Hebrew, Ugaritic or Akkadian. A- is the article on the title, as in Heb. Hallôḥēš (Neh 3:12) and Hassōperet (Ezra 2:55). Weak point: no Semitic name from the root is attested. One attestation.
 
 ## Cognates
 

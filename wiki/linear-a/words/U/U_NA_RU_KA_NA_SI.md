@@ -12,7 +12,7 @@ confidence_score: 0.55
 reading: "wannā lū kanāsī"
 attestations: ["PKZa12"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # U-NA-RU-KA-NA-SI
@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-PK Za 12 writes U-NA-RU-KA-\[?\]-JA-SI, JA legible (GORILA IV 38). The lost sign is restored as NA from the formula, and NI fits the trace equally (Soldani 2012, 221–222 n. 129). NA-JA recurs in I-NA-JA-PA-QA on PK Za 11, a Palaikastro spelling, and PK Za 11 preserves U-NA-RU-KA-NA-TI whole. U-NA wannā 'and behold', RU lū 'may', KA-NA-SI kanāsī 'my gathering'. Akkadian lū introduces a positive injunction in a verbless clause (Huehnergard 1997, §22.2). Duhoux and Thomas take -RU- for a morphological variant within the group, Thomas an infix (Duhoux 1992, 69–70; Thomas 2020, 12–13). Cf. IO Za 16, which ends U-NA-RU-KA\[. Rival: Soldani's KA-NI-JA- beside KA-NI-JA-MI (CR Zf 1), with SI an ending. Hebrew has the same sequence, hēn lū yəhî 'behold, may it be' (Gen 30:34). Weak point: the sign after KA is restored. One attestation. See U-NA-KA-NA-SI for the rival √k-n-š.
+PK Za 12 has U-NA-RU-KA-\[?\]-JA-SI, JA legible (GORILA IV 38). The lost sign is restored as NA from the formula, and NI fits the trace equally (Soldani 2012, 221–222 n. 129). NA-JA recurs in I-NA-JA-PA-QA on PK Za 11, a Palaikastro spelling, and PK Za 11 preserves U-NA-RU-KA-NA-TI whole. U-NA wannā 'and behold', RU lū 'may', KA-NA-SI kanāsī 'my gathering'. Akkadian lū introduces a positive injunction in a verbless clause (Huehnergard 1997, §22.2). Duhoux and Thomas take -RU- for a morphological variant within the group, Thomas an infix (Duhoux 1992, 69–70; Thomas 2020, 12–13). Cf. IO Za 16, which ends U-NA-RU-KA\[. Rival: Soldani's KA-NI-JA- beside KA-NI-JA-MI (CR Zf 1), with SI an ending. Hebrew has the same sequence, hēn lū yəhî 'behold, may it be' (Gen 30:34). Weak point: the sign after KA is restored. One attestation. See U-NA-KA-NA-SI for the rival √k-n-š.
 
 ### Cognates
 

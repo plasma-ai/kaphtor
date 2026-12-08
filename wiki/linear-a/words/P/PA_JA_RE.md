@@ -12,7 +12,7 @@ confidence_score: 0.7
 reading: "Payare"
 attestations: ["HT8b", "HT29", "HT88", "ZA10b"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # PA-JA-RE
@@ -39,7 +39,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-HT 8b, HT 29, HT 88 and ZA 10b: a personal name in all four. Linear B pa-ja-ro is a masculine personal name in the Knossian roster KN As(2) 1519.6, and DMic compares it with Linear A PA-JA-RE. Gordon reads Egyptian Pꜣy-Rꜥ 'He-of-Re' (Gordon 1966a, 31, §127). PNM has the man's name pꜣ-rꜥ 'he (of) Ra' (Ranke I, 114.11, as PNM cites it), used from Thutmose III to Amenhotep III and spelled pꜣjj-rꜥ under Hatshepsut, the date of the LM IB tablets (Ilin-Tomich 2025); JA writes the jj. Amarna writes the same Re as -ri- in na-ap-ḫur-ri-ia, Nfr-ḫprw-rꜥ 'beautiful of form is Rē' (Hess 1993, 116). Rival: a Minoan name, as Davis treats the pair (2026, 44). Four attestations.
+HT 8b, HT 29, HT 88 and ZA 10b: a personal name in all four. Linear B pa-ja-ro is a masculine personal name in the Knossian roster KN As(2) 1519.6, and DMic compares it with Linear A PA-JA-RE. Gordon reads Egyptian Pꜣy-Rꜥ 'He-of-Re' (Gordon 1966a, 31, §127). PNM has the man's name pꜣ-rꜥ 'he (of) Ra' (Ranke I, 114.11, as PNM cites it), used from Thutmose III to Amenhotep III and spelled pꜣjj-rꜥ under Hatshepsut, the date of the LM IB tablets (Ilin-Tomich 2025); JA writes the jj. Amarna scribes write the same Re as -ri- in na-ap-ḫur-ri-ia, Nfr-ḫprw-rꜥ 'beautiful of form is Rē' (Hess 1993, 116). Rival: a Minoan name, as Davis treats the pair (2026, 44). Four attestations.
 
 ### Cognates
 
@@ -85,7 +85,7 @@ di Mino; Gordon 1966a; Ilin-Tomich 2025; DMic II; Davis 2026; Hess 1993
 
 ### Note
 
-Four Linear A attestations behave as a personal name. Linear B pa-ja-ro is a masculine personal name in KN As(2) 1519.6 and is compared with PA-JA-RE by DMic and Davis 2026. Gordon's Egyptian Pꜣy-Rꜥ 'He-of-Re' (Gordon 1966a, 31) is the man's name pꜣ-rꜥ in PNM v6, used from Thutmose III to Amenhotep III and spelled pꜣjj-rꜥ under Hatshepsut (Ilin-Tomich 2025). See the lexicon entry.
+Four Linear A attestations behave as a personal name. Linear B pa-ja-ro is a masculine personal name in KN As(2) 1519.6 and is compared with PA-JA-RE by DMic and Davis 2026. Gordon's Egyptian Pꜣy-Rꜥ 'He-of-Re' (Gordon 1966a, 31) is the man's name pꜣ-rꜥ in PNM v6, used from Thutmose III to Amenhotep III and spelled pꜣjj-rꜥ under Hatshepsut (Ilin-Tomich 2025).
 
 ### Co-occurring lexicon words
 

@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "zāt"
 attestations: ["KNZc7"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # ZA-TI
@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-Fills the gap Gordon (1966 §156) marked between A-KA-NU and DU-RA-RE. ZA-TI writes zāt (older \*zāʾt), TI giving final t with a support vowel; Hebrew zō(ʾ)t, from West Semitic \*ðv̄- (Huehnergard 2023, 46), is the closest parallel. Phoenician ʾGN is feminine, and FK D 35 hʾgn hz 'this bowl' sets the demonstrative after its noun (Krahmalkov 2000, 31): A-KA-NU ZA-TI 'this bowl'. The Mesha inscription has the feminine form after its noun, hbmt zʾt 'this high place' (Mesha 3). Rivals: ḏāti 'of', whose Ugaritic dāti and Arabic ḏāti keep a genitive i and need an agreement frame absent here; a name, 'bowl of Zati': Ebla za-ti (Pagan 1998, row 5052; ARET 15 30). Weak points: a hapax; GORILA reads ZA where SigLA reads ZE; A-ZU-RA on the same cup leaves its final t unwritten. See TA-TE-I-KE-ZA-RE.
+Fills the gap Gordon (1966 §156) marked between A-KA-NU and DU-RA-RE. ZA-TI writes zāt (older \*zāʾt), TI giving final t with a support vowel; Hebrew zō(ʾ)t, from West Semitic \*ðv̄- (Huehnergard 2023, 46), is the closest parallel. Phoenician ʾGN is feminine, and in FK D 35 hʾgn hz 'this bowl' the demonstrative follows its noun (Krahmalkov 2000, 31): A-KA-NU ZA-TI 'this bowl'. The Mesha inscription has the feminine form after its noun, hbmt zʾt 'this high place' (Mesha 3). Rivals: ḏāti 'of', whose Ugaritic dāti and Arabic ḏāti keep a genitive i and require an agreement frame absent here; a name, 'bowl of Zati': Ebla za-ti (Pagan 1998, row 5052; ARET 15 30). Weak points: a hapax; GORILA reads ZA where SigLA reads ZE; in A-ZU-RA on the same cup, the final t is unwritten. See TA-TE-I-KE-ZA-RE.
 
 ### Cognates
 

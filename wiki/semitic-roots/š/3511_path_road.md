@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "3511"
 created: 2026-10-25T06:28:07Z
-updated: 2026-10-25T06:28:07Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *šbl: 'path, road'
@@ -41,6 +41,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-HALOT 1392 calls its derivation from \*šbl 'to hang down loose' (HALOT 1393) completely uncertain. Cf. 353 \*šabal- 'fascicle of spears' and 3195 \*šu(n)bul-at- 'ear of corn'.
+In HALOT 1392, the editors call its derivation from \*šbl 'to hang down loose' (HALOT 1393) completely uncertain. Cf. 353 \*šabal- 'fascicle of spears' and 3195 \*šu(n)bul-at- 'ear of corn'.
 
 <!-- END kaphtor:record -->

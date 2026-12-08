@@ -10,7 +10,7 @@ sign_number: "AB53"
 status: "conventional"
 value: "ri"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # RI
@@ -69,6 +69,7 @@ updated: 2026-12-08T00:04:16Z
 | [[wiki/linear-a/words/P/PA_SA_RI_JA\|PA-SA-RI-JA]] | Baṣriya | SPECULATIVE |
 | [[wiki/linear-a/words/P/PI_TE_RI\|PI-TE-RI]] | piṭrī | CANDIDATE |
 | [[wiki/linear-a/words/Q/QI_TI_RI\|QI-TI-RI]] | qiṭrī | PROBABLE |
+| [[wiki/linear-a/words/R/RI_star305\|RI-\*305]] | Ridā | SPECULATIVE |
 | [[wiki/linear-a/words/R/RI_DA_U\|RI-DA-U]] | Ridāyu | SPECULATIVE |
 | [[wiki/linear-a/words/R/RI_KA_TA\|RI-KA-TA]] | Likata | SPECULATIVE |
 | [[wiki/linear-a/words/R/RI_MI_SI\|RI-MI-SI]] | Rimši | CANDIDATE |
@@ -77,7 +78,7 @@ updated: 2026-12-08T00:04:16Z
 | [[wiki/linear-a/words/R/RI_SE\|RI-SE]] | rēšī | SPECULATIVE |
 | [[wiki/linear-a/words/R/RI_SU_MA\|RI-SU-MA]] | rīšum(a) | CANDIDATE |
 | [[wiki/linear-a/words/R/RI_TA_JE\|RI-TA-JE]] | Lītāy | SPECULATIVE |
-| [[wiki/linear-a/words/R/RI_TA_MA\|RI-TA-MA]] | Ritmā | SPECULATIVE |
+| [[wiki/linear-a/words/R/RI_TA_MA\|RI-TA-MA]] | Ritma | SPECULATIVE |
 | [[wiki/linear-a/words/S/SA_star301_RI\|SA-\*301-RI]] | šannāri | SPECULATIVE |
 | [[wiki/linear-a/words/S/SA_QE_RI\|SA-QE-RI]] | Šaqeli | CANDIDATE |
 | [[wiki/linear-a/words/S/SI_RU_MA_RI_TA2\|SI-RU-MA-RI-TA₂]] | šīru marʾitā | SPECULATIVE |

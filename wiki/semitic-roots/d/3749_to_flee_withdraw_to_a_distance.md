@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "3749"
 created: 2026-10-28T03:22:23Z
-updated: 2026-10-28T03:22:23Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *dḥl: 'to flee, withdraw to a distance'
@@ -37,6 +37,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-LGz. 127 calls the connection with Ugaritic dḥl and Syriac dəḥel 'fear' unlikely. Not 2936 \*ḏVḥVl- 'fear'.
+Leslau (LGz. 127) calls the connection with Ugaritic dḥl and Syriac dəḥel 'fear' unlikely. Not 2936 \*ḏVḥVl- 'fear'.
 
 <!-- END kaphtor:record -->

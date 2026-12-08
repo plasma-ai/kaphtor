@@ -8,7 +8,7 @@ form: "KI-RI-TA₂"
 reading: "Kirīta"
 attestations: ["HT114a", "HT121"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # KI-RI-TA₂
@@ -36,7 +36,7 @@ updated: 2026-11-11T23:39:03Z
 
 ## Note
 
-A spelling of KI-RE-TA₂ with RI for RE; the corpus form has TA₂. HT 114a and HT 121 both pair it with SA-RA₂ in one administrative template, SA-RA₂ read as a recipient or institution, the queen or the royal establishment. Huehnergard gives Ugaritic krt /kirta/ 'Kirta' and lkrt /li-kirta/ 'belonging to the story of Kirta', and rejects 'keret' as a Ugaritic vocalization (Huehnergard 2012, 60, 68). Biblical Hebrew kərētī 'Kerethite' differs in vocalism. For Bronze Age Ki-ir-ta, see KI-RE-TA₂. See KI-RE-TA-NA.
+A spelling of KI-RE-TA₂ with RI for RE; the corpus form has TA₂. On both HT 114a and HT 121 it appears beside SA-RA₂ in one administrative template, SA-RA₂ read as a recipient or institution, the queen or the royal establishment. Huehnergard gives Ugaritic krt /kirta/ 'Kirta' and lkrt /li-kirta/ 'belonging to the story of Kirta', and rejects 'keret' as a Ugaritic vocalization (Huehnergard 2012, 60, 68). Biblical Hebrew kərētī 'Kerethite' differs in vocalism. For Bronze Age Ki-ir-ta, see KI-RE-TA₂. See KI-RE-TA-NA.
 
 ## As a name
 

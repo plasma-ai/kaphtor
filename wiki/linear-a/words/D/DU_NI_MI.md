@@ -12,7 +12,7 @@ confidence_score: 0.4
 reading: "ʾadunim / ʾadunīm"
 attestations: ["HT6b", "HT85b"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # DU-NI-MI
@@ -41,13 +41,13 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-HT 6b WA-DU-NI-MI 3 + fractions, first line of the verso; HT 85b WA-DU-NI-MI 1, ninth of eleven entries of one unit each, the others names or places (Scribe 9). WA- is wa- 'and', allomorph of U; list entries otherwise carry no conjunction. The initial ʾa- is absorbed after the particle, as in Amorite LA-DU-NIM la-ʾadun-im (Gelb 1980, no. 4246). -NI-MI is the genitive singular -im or the plural -īm, which the script does not distinguish. With no DO sign, ʾadun- and ʾadōn- both write DU. HT 127a DU-NE-MI, whole at the head of its line, is a separate name, ḏū-naʿmi. Two attestations. Cf. A-DU-NI-TA-NA (ARKH 5), ʾadun-nittan 'the lord gave'. See DU-NE-MI.
+HT 6b WA-DU-NI-MI 3 + fractions, first line of the verso; HT 85b WA-DU-NI-MI 1, ninth of eleven entries of one unit each, the others names or places (Scribe 9). WA- is wa- 'and', allomorph of U; the only other list entry with the conjunction is WA-TU-MA-RE (HT 128a). The initial ʾa- is absorbed after the particle, as in Amorite LA-DU-NIM la-ʾadun-im (Gelb 1980, no. 4246). -NI-MI is the genitive singular -im or the plural -īm, which the script does not distinguish. With no DO sign, ʾadun- and ʾadōn- both write DU. HT 127a DU-NE-MI, whole at the head of its line, is a separate name, ḏū-naʿmi. Two attestations. Cf. A-DU-NI-TA-NA (ARKH 5), ʾadun-nittan 'the lord gave'. See DU-NE-MI.
 
 ### Cognates
 
 | Language | Comparison |
 |---|---|
-| Amorite | ʾadun- in PNs: ʾADUN-UM A-DU-NU-UM (Gelb AS 21 no. 199); LA+ʾADON-IM LA-DU-NIM, genitive (no. 4246, Mari); A-du-na-dIM (Huffmon APNM p. 20). Huffmon p. 159: the names favour Albright's \*ʾadun- 'lord' over Gelb's \*ʾadān- |
+| Amorite | ʾadun- in PNs: ʾADUN-UM A-DU-NU-UM (Gelb AS 21 no. 199); LA+ʾADON-IM LA-DU-NIM, genitive (no. 4246, Mari); A-du-na-dIM (Huffmon APNM p. 20). Huffmon p. 159: the names support Albright's \*ʾadun- 'lord' over Gelb's \*ʾadān- |
 | Amarna | Aduna, ruler of Irqata (EA 75:25; EA 140:10); Moran 1992: 380 'WS hypo. "father" or "lord"' |
 | Ugaritic | ʾadn /ʔadānu/ 'father, lord'; PN A-du-ni-dU (PRU III 15.42 ii 20′, via Huffmon p. 159) |
 | Hebrew | אָדוֹן ʾādôn, pl. אֲדֹנִים ʾădōnîm (&lt; \*ʾadān- by the Canaanite shift) |

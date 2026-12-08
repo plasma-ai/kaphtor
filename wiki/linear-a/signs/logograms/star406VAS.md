@@ -10,7 +10,7 @@ sign_number: "*406VAS"
 status: "proposed"
 value: "cup, drinking vessel (specific vessel type)"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *406VAS
@@ -23,7 +23,7 @@ updated: 2026-10-24T16:17:50Z
 
 **Status: proposed.** A proposed value.
 
-Evidence: the rider KE needs an unattested \*kēs; the attested forms are kâsu, ks, kōs
+Evidence: this reading of the rider KE requires an unattested \*kēs; the attested forms are kâsu, ks, kōs
 
 ## Logogram
 

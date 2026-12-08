@@ -8,7 +8,7 @@ form: "I-DA-A"
 reading: "ʾIda"
 attestations: ["KOZa1"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # I-DA-A
@@ -36,7 +36,7 @@ updated: 2026-11-11T23:39:03Z
 
 ## Note
 
-The diptotic genitive in ḏū har ʾIda, 'the One of Mount Ida', as Ugaritic /ḥāmiyātu ʾugarita/ 'the walls of Ugarit', where a diptotic place name has genitive -a (Huehnergard 2012, 40, §IV.B.3). Davis too offers a genitive, 'of Ida', after Duhoux's 'la divinité de l'Ida' (Duhoux 1992, 80), but objects that the mountain's name was Ϝίδα, Βίδα, and gives 'this thing' as the alternative (Davis 2026b, 213–14 and n. 717). Rival: 'toward Ida', with the directive of Ugaritic -h /-ah(a)/ and Hebrew -āh, which final A alone does not show. Bare I-DA is attested. Ida 'the Hand' (see I-DA): Ebla spells 'hand(s)' i-da-a, sign for sign (A.ŠU.LUḪ = ma-wu i-da-a 'water of the hands', GlOS 2, 27, 371); Cretan Greek writes the name Βίδα.
+The diptotic genitive in ḏū har ʾIda, 'the One of Mount Ida', as Ugaritic /ḥāmiyātu ʾugarita/ 'the walls of Ugarit', where a diptotic place name has genitive -a (Huehnergard 2012, 40, §IV.B.3). Davis too offers a genitive, 'of Ida', after Duhoux's 'la divinité de l'Ida' (Duhoux 1992, 80), but objects that the mountain's name was Ϝίδα, Βίδα, and gives 'this thing' as the alternative (Davis 2026b, 213–14 and n. 717). Rival: 'toward Ida', with the directive of Ugaritic -h /-ah(a)/ and Hebrew -āh, which final A alone does not show. Bare I-DA is attested. Ida 'the Hand' (see I-DA): at Ebla 'hand(s)' is spelled i-da-a, sign for sign (A.ŠU.LUḪ = ma-wu i-da-a 'water of the hands', GlOS 2, 27, 371); in Cretan Greek the name is written Βίδα.
 
 ## As a name
 

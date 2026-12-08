@@ -10,7 +10,7 @@ sign_number: "AB03"
 status: "conventional"
 value: "pa"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # PA
@@ -37,7 +37,7 @@ updated: 2026-12-07T02:51:06Z
 
 | Value | Confidence | Evidence |
 |---|---|---|
-| /ba/ | 0.40 | P-class neutralization; The Kom el-Hetan list writes the first consonant of Phaistos, Linear A PA-I-TO, with Egyptian b, bei-š-ta-ya (Davis 2026b, 80, 105, Table 3.8) |
+| /ba/ | 0.40 | P-class neutralization; In the Kom el-Hetan list, the first consonant of Phaistos, Linear A PA-I-TO, is written with Egyptian b, bei-š-ta-ya (Davis 2026b, 80, 105, Table 3.8) |
 
 ### Forms cited for the value
 

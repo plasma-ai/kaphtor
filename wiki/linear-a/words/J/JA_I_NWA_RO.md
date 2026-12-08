@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "yā ʾanwaru"
 attestations: ["SYZa4"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # JA-I-NWA-RO
@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-SY Za 4, word 2, after the formula verb A-TA-I-\*301-WA-JA, in the deity or recipient slot. RILA-S1 (84) reads JA-I-NWA-RO with RO underdotted and rates Muhly and Olivier's JA-I-NWA-ZA (2008, 208) 'moins probable' (cf. SY Za 11; for ZA cf. KN Zf 31). Sign 3 is NWA (AB48) in both RILA-S1 lines, its only occurrence in the corpus, the Linear A counterpart of Linear B nwa, long thought absent from the script (Muhly and Olivier 2008, 207–8, 216; Davis 2026b, 95 n. 383), with the value of Linear B B48 (pe-ru-si-nwa ~ pe-ru-si-nu-wa). JA is vocative ya, as in JA-DI-KI-TU; I writes the aleph, here ʾa (cf. I- for ʾu in I-KU-JU-TI); NWA writes /nw/; -RO writes final /-ru/. ʾanwaru is the ʾaqtal elative of √n-w-r 'light': Arb. 'hāḏā ʾanwaru min ḏāka' (al-Zamakhsharī, Asās al-Balāgha, s.v. nwr). The epithet stands before PA₃-NI-WI 'the Builder', as Ugaritic pairs El's titles ṯr il dpid // bny bnwt 'Builder of Built (Ones)' (KTU 1.4 III 30–32; Smith & Pitard 2009, 39, 447). Same root as NU-RO nūr; Akkadian nawir 'is bright' names a god in OB personal names, Sîn-nawir 'The Moon Is Shining' (CAD N/1 212). Rival: ʾaṣwaru 'Fashioner' (√ṣ-w-r; Q 59:24 al-muṣawwir beside al-bāriʾ), which needs AB48 to be a sibilant + w sign. One attestation. See \*301-U-RA.
+SY Za 4, word 2, after the formula verb A-TA-I-\*301-WA-JA, in the deity or recipient slot. RILA-S1 (84) reads JA-I-NWA-RO with RO underdotted, and its editors rate Muhly and Olivier's JA-I-NWA-ZA (2008, 208) 'moins probable' (cf. SY Za 11; for ZA cf. KN Zf 31). Sign 3 is NWA (AB48) in both RILA-S1 lines, its only occurrence in the corpus, the Linear A counterpart of Linear B nwa, long thought absent from the script (Muhly and Olivier 2008, 207–8, 216; Davis 2026b, 95 n. 383), with the value of Linear B B48 (pe-ru-si-nwa ~ pe-ru-si-nu-wa). JA is vocative ya, as in JA-DI-KI-TU; I writes the aleph, here ʾa (cf. I- for ʾu in I-KU-JU-TI); NWA writes /nw/; -RO writes final /-ru/. ʾanwaru is the ʾaqtal elative of √n-w-r 'light': Arb. 'hāḏā ʾanwaru min ḏāka' (al-Zamakhsharī, Asās al-Balāgha, s.v. nwr). The epithet stands before PA₃-NI-WI 'the Builder', as the Ugaritic poet pairs El's titles ṯr il dpid // bny bnwt 'Builder of Built (Ones)' (KTU 1.4 III 30–32; Smith & Pitard 2009, 39, 447). Same root as NU-RO nūr; Akkadian nawir 'is bright' is predicated of a god in OB personal names, Sîn-nawir 'The Moon Is Shining' (CAD N/1 212). Rival: ʾaṣwaru 'Fashioner' (√ṣ-w-r; Q 59:24 al-muṣawwir beside al-bāriʾ), which needs AB48 to be a sibilant + w sign. One attestation. See \*301-U-RA.
 
 ### Cognates
 
@@ -82,7 +82,7 @@ di Mino; Muhly and Olivier 2008; Davis 2026b
 
 ### Note
 
-SY Za 4. See the lexicon entry. One witness.
+SY Za 4. One witness.
 
 ### Co-occurring lexicon words
 

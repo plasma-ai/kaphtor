@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "3500"
 created: 2026-10-25T06:28:07Z
-updated: 2026-10-25T06:28:07Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *ṣdd: 'to turn aside, turn away'
@@ -37,6 +37,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-HALOT 1000 calls the verb denominative from ṣad 'side', and also finds likely Gesenius-Buhl's view that the verb is the root of the noun. Verb of the same root as 3501 \*ṣdd 'side'. Not 611 \*ṣad- 'shout'.
+In HALOT 1000, the editors take the verb as denominative from ṣad 'side', and also find likely Gesenius-Buhl's view that the verb is the root of the noun. Verb of the same root as 3501 \*ṣdd 'side'. Not 611 \*ṣad- 'shout'.
 
 <!-- END kaphtor:record -->

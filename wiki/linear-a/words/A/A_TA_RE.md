@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.2
 reading: "ʿAṯtar"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # A-TA-RE
@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-ZA 8 .1 KI-RA · A-TA-RE · NI ½, intact, heading the fig list (GORILA III 165). ʿAṯtar: A writes ʿa, TA the ṯt, as A-TI-RU ʿAttiru does, RE the final r with a dead vowel. Ugarit's pantheon lists name ʿṯtr (KTU 1.118:17; Pardee 2000, 1093), the Mesha inscription has the form without -t in the compound ʿštr kmš 'ʿAštar-Kemosh', to whom Nebo is devoted (Mesha 17), and Arabic ties the name to crops 'watered by rain', ʿaṯariyy (Lane 1952, apud Al-Jallad 2026, 19), fitting the god of an orchard's fig issue. Rivals: Egyptian Ḥw.t-Ḥr.w Hathor, Lady of the Sycomore (AED lemma 450446; Wb 2, 282.14), with A for a dropped ḥ and TA-RE for t-ḥr; a personal name, Linear B a-ta-ro at Pylos (PY An 35.5), probably a man's (DMic I), the final -e written -o (Salgarella 2020, 186 n. 38, after Steele and Meissner 2017, 105–6). One witness.
+ZA 8 .1 KI-RA · A-TA-RE · NI ½, intact, heading the fig list (GORILA III 165). ʿAṯtar: A writes ʿa, TA the ṯt, as A-TI-RU ʿAttiru does, RE the final r with a dead vowel. Ugarit's pantheon lists include ʿṯtr (KTU 1.118:17; Pardee 2000, 1093), the Mesha inscription has the form without -t in the compound ʿštr kmš 'ʿAštar-Kemosh', to whom Nebo is devoted (Mesha 17), and Arabic preserves ʿaṯariyy for crops 'watered by rain' (Lane 1952, apud Al-Jallad 2026, 19), fitting the god of an orchard's fig issue. Rivals: Egyptian Ḥw.t-Ḥr.w Hathor, Lady of the Sycomore (AED lemma 450446; Wb 2, 282.14), with A for a dropped ḥ and TA-RE for t-ḥr; a personal name, Linear B a-ta-ro at Pylos (PY An 35.5), probably a man's (DMic I), the final -e written -o (Salgarella 2020, 186 n. 38, after Steele and Meissner 2017, 105–6). One witness.
 
 ### Cognates
 
@@ -82,7 +82,7 @@ di Mino; Pardee 2000; Al-Jallad 2026; AED; Compston 1919
 
 ### Note
 
-ZA 8, the first entry under KI-RA, with figs: ʿAṯtar, Ugaritic ʿṯtr (Pardee 2000, 1093). Rivals: Hathor, Lady of the Sycomore; a man's name, Linear B a-ta-ro at Pylos (PY An 35.5). See the lexicon entry.
+ZA 8, the first entry under KI-RA, with figs: ʿAṯtar, Ugaritic ʿṯtr (Pardee 2000, 1093). Rivals: Hathor, Lady of the Sycomore; a man's name, Linear B a-ta-ro at Pylos (PY An 35.5).
 
 ### Co-occurring lexicon words
 

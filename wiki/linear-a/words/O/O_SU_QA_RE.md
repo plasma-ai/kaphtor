@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "ʾō Sōkar"
 attestations: ["TLZa1"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # O-SU-QA-RE
@@ -40,7 +40,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-TL Za 1 A-TA-I-\*301-WA-JA · O-SU-QA-RE ·, the deity slot of the libation formula. ʾō Sōkar: vocative ʾō (Geʿez ʾo-, Leslau 1987, 1) + Egyptian Zkr, later Skr (di Mino, Ya Diktu): s from the Middle Kingdom (Peust 1999, 126), the stressed vowel ā until about 1200 BCE (Kilani 2019, 11), so Sākar in the ladle's time; Manetho's Σεσωχρις keeps the later ō and the r (Gauthier 1907, 27). SU writes sō, the ā &gt; ō of the borrowing language, no SO being attested in Linear A; final E dead after r. Weak points: Egypt still said ā, and QA stands where Egyptian k calls for KA (Hoch 1994, 428). Rival: ʾAšqur, an Amorite DN in names at Mari and Alalakh (aš-kur-ᵈIM), with O for ʾa; Sanmartín derives it from \|S-ḳ-r\| 'the very high one' (GlOS 2, 195; cf. Akk. zaqāru), Gelb from ŚKR 'to remember' (AS 21, nos. 949–950). One witness.
+TL Za 1 A-TA-I-\*301-WA-JA · O-SU-QA-RE ·, the deity slot of the libation formula. ʾō Sōkar: vocative ʾō (Geʿez ʾo-, Leslau 1987, 1) + Egyptian Zkr, later Skr (di Mino, Ya Diktu): s from the Middle Kingdom (Peust 1999, 126), the stressed vowel ā until about 1200 BCE (Kilani 2019, 11), so Sākar in the ladle's time; Manetho's Σεσωχρις keeps the later ō and the r (Gauthier 1907, 27). SU writes sō, the ā &gt; ō of the borrowing language, no SO being attested in Linear A; final E dead after r. Weak points: Egyptian speakers still pronounced ā, and QA stands where Egyptian k would be written KA (Hoch 1994, 428). Rival: ʾAšqur, an Amorite DN in names at Mari and Alalakh (aš-kur-ᵈIM), with O for ʾa; Sanmartín derives it from \|S-ḳ-r\| 'the very high one' (GlOS 2, 195; cf. Akk. zaqāru), Gelb from ŚKR 'to remember' (AS 21, nos. 949–950). One witness.
 
 ### Cognates
 
@@ -79,7 +79,7 @@ di Mino, Ya Diktu; Peust 1999; Kilani 2019; Gauthier 1907; Hoch 1994; GlOS 2, 19
 
 ### Note
 
-ʾō Sōkar, 'O Sokar', in the deity slot of the Troullos formula (di Mino, Ya Diktu). See the lexicon entry.
+ʾō Sōkar, 'O Sokar', in the deity slot of the Troullos formula (di Mino, Ya Diktu).
 
 ### Co-occurring lexicon words
 

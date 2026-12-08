@@ -8,7 +8,7 @@ form: "PA-TA-DA"
 reading: "Patada"
 attestations: ["PH(?)31a", "HTZb160"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # PA-TA-DA
@@ -34,11 +34,11 @@ updated: 2026-11-11T23:39:03Z
 
 ## Note
 
-PH(?) 31a .3 PA-TA-DA\[, after KU-PA₃-NU SUS+SI+RE 1, broken after DA at the line end; HT Zb 160 PA-TA-DA DU-PU₂-RE\[, a vessel label 'Patada: to the sanctuary'. Egyptian ptḥ-dj⸗f, a man's name under Thutmose IV–Amenhotep III (PNM v6, Louvre C 277), the ḥ and the ⸗f unwritten; Amarna writes Ptah -ptaḫ in Ḫi-ku-up-ta-aḫ (EA 84:37; RGTC 12/2, 105). Rival: Hurrian pṭḏ, a man at Ugarit (KTU 4.357:23; DULAT 676).
+PH(?) 31a .3 PA-TA-DA\[, after KU-PA₃-NU SUS+SI+RE 1, broken after DA at the line end; HT Zb 160 PA-TA-DA DU-PU₂-RE\[, a vessel label 'Patada: to the sanctuary'. Egyptian ptḥ-dj⸗f, a man's name under Thutmose IV–Amenhotep III (PNM v6, Louvre C 277), the ḥ and the ⸗f unwritten; an Amarna letter has Ptah as -ptaḫ in Ḫi-ku-up-ta-aḫ (EA 84:37; RGTC 12/2, 105). Rival: Hurrian pṭḏ, a man at Ugarit (KTU 4.357:23; DULAT 676).
 
 ## As a name
 
-Egyptian ptḥ-dj⸗f 'Ptah gives', a man's name under Thutmose IV–Amenhotep III (PNM v6). Rival: Hurrian pṭḏ, a man at Ugarit (DULAT 676). See the lexicon entry.
+Egyptian ptḥ-dj⸗f 'Ptah gives', a man's name under Thutmose IV–Amenhotep III (PNM v6). Rival: Hurrian pṭḏ, a man at Ugarit (DULAT 676).
 
 ## Cognates
 

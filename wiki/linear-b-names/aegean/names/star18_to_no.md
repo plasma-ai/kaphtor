@@ -1,0 +1,79 @@
+---
+name: wiki/linear-b-names/aegean/names/star18_to_no
+title: "*18-to-no"
+desc: "Linear B female personal name at Knossos: Knossos-only woman's personal name containing…. Aegean, Candidate."
+tags: ["linear-b-names", "aegean", "personal-name"]
+kind: "lb_name"
+form: "*18-to-no"
+language_affiliation: "pre_greek_minoan"
+confidence_tier: "CANDIDATE"
+greek_certainty: "none"
+substantive: true
+sites: ["KN"]
+created: 2026-12-13T14:02:17Z
+updated: 2026-12-13T14:34:21Z
+---
+
+# *18-to-no
+
+[[wiki/linear-b-names/aegean/names/_index|..]]
+
+***
+
+<!-- BEGIN kaphtor:record -->
+
+**Knossos-only woman's personal name containing Knossos-exclusive undeciphered sign \*18 (KN Ap(1) 639B.4, DAMOS 582)** · Knossos woman's personal name (KN Ap(1) 639B.4, Hand 103)
+
+| Field | Value |
+|---|---|
+| Kind | [[wiki/linear-b-names/guide/kinds/people\|Personal name]] |
+| Gender | Female |
+| Language layer | [[wiki/linear-b-names/aegean/_index\|Aegean]] |
+| Standing | Candidate |
+| Greek certainty | No Greek etymology |
+| Consonantal skeleton | `\*18-t-n` |
+| Root or stratum | Pre-Greek / Minoan stem \*18-to-no |
+| Strata | [[wiki/linear-b-names/guide/strata/kn_ap\|Knossos Ap textile women]] |
+| Undeciphered signs | \*18 ([[wiki/linear-b-names/guide/undeciphered_signs\|all undeciphered-sign names]]) |
+
+## Note
+
+Contains Knossos-exclusive \*18 (probable Linear A A333/A347 antecedent per Judson 2020:153) on Hand 103's non-Greek-heavy women's roster Ap(1) 639B.4 (DMic II:461; DMic Supl. 2020).
+
+## Rival readings
+
+- Rival: Greek \*Strotonos / /Stortonos/ (speculative); \*Ζαθοινώ (rejected; DMic II:461)
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Mycenaean Greek context | tu (\*18-to-no , / ṭụ , MUL 2) | control | KN Ap(1) 639 B.4, DAMOS 582. Killen 1966, 210–212; DMic II 461; DMic Supl. 2020, 411; Judson 2020, 154 n. 617; Killen 2024, 1054 | Killen; Olivier; Judson 2020 | Hand 103 enters \*18-to-no , / ṭụ , MUL 2 on KN Ap(1) 639 B.4—updated from Ap 639.4 in DMic Supl. 2020, 411—within a list of women's names. Killen (1966, 210–212; 2024, 1054) and Judson (2020, 154 n. 617) parse \*18-to-no as a woman's nominative plus her daughter (tu-ka-te), whereas Olivier (AC 33, 1964, 5–9) and Melena (2000, 3–4) interpret it as a masculine genitive. |
+| Greek | \*Strotonos / /Stortonos/ (\*18 = to₂) | speculative | KN Ap(1) 639 B.4, DAMOS 582. DMic II 461 n. 2 citing Melena (Serta Gratulatoria J. Régulo 483 n. 21); Melena 2000, 3–4; Judson 2020, 154 n. 615 | Melena apud DMic II; assessed by Judson | Rival: Melena assigns \*18 the value to₂—garbled as to₃ in DMic II OCR—for a substandard /sto/ notation, reading \*18-to-no as masculine genitive /Stortonos/ or \*Strotonos from /Strtōn/. Accepting Killen's feminine nominative reading eliminates the genitive morphology, and Judson (2020, 154–155) leaves \*18 undeciphered. |
+| Greek | \*Ζαθοινώ (\*18 = za) | rejected | KN Ap(1) 639 B.4, DAMOS 582. DMic II 461 n. 1 citing Georgiev (Ét. Myc. 80). Judson 2020, 151 n. 599 | Georgiev apud DMic II; refuted by Judson | Rival: Georgiev treats \*18 and \*19 as graphic variants of \*17 = za to read feminine \*Ζαθοινώ. Knossian Hands 103, 117, and 118 consistently separate \*18 from za by the horned projections atop the head (Judson 2020, 151 n. 599). |
+| Linear A / Linear B | A333 / A347 and ki-\*18-i-so | control | HT Wc 3009.a, 3010, MO Zf 1, KH 6.3, GORILA. KN Da 1363, Da 1098 lat. inf., Dl(1a) 950.B, DAMOS 1250, 1005, 878. Olivier 1989a, 143–144; Faure 1979, 131 n. 1; Killen, Nestor 1-V-1975, 979; Judson 2020, 153–155 | Olivier, Faure, Killen, and Judson | Seven certain examples of \*18 occur exclusively at Knossos—all in proper names—with Judson (2020, 153–155) judging Linear A A333 and A347 a probable antecedent. Plene -i- in ki-\*18-i-so on KN Da 1363 and Da 1098 favors a vowel in -a, -e, or -o after Killen refuted Melena's earlier ki-re-i-so reading, leaving \*18-to-no without a Greek etymology. |
+
+## Attestations (DAMOS)
+
+| Field | Value |
+|---|---|
+| Occurrences | 1 (1 DAMOS/PTT3 verified) |
+| Sites | Knossos (1) |
+| Tablet series | Ap(1) |
+| Administrative domains | personnel |
+| Scribal hands | H103 |
+| Tablets | KN Ap(1) 639\[+\]5864.14 |
+
+The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
+
+## Authorities
+
+| Work | Citation |
+|---|---|
+| DMic I–II | s.v. \*18-to-no; Vol. II, p. 460 |
+| DMic Supl. 2020 | s.v. \*18-to-no; p. 411; modification |
+| Ventris & Chadwick 1956 | p. 101, IV.2 Women's names |
+| linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | DMic II:461; Judson 2020:153; Killen 2024 |
+
+<!-- END kaphtor:record -->

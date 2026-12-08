@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "(logogram)"
 created: 2026-11-12T00:26:03Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *418+L2
@@ -39,7 +39,7 @@ updated: 2026-12-07T02:51:06Z
 
 ### Note
 
-An animal's head in profile, two projections above and a muzzle, with L2 beneath: counted 1 on PH 8a, set after \]-PU₂-RE-\[ on the stone vessel PK Za 28, and listed after four aromatic oils on KN Zg 57a. Salgarella asks 'CH 012 = A 418VAS = LB 227VAS?', the Linear B sign being 'the 'bull rhyton vessel', although the similarity is not entirely straightforward or unproblematic' (2020, 334–35). Knossos counts bull's head rhytons on K 872 (Ventris and Chadwick 1956, 330). With a fraction beneath, a vase sign stands for 'a commodity contained or measured in it' (Schoep 2002, 127): a rhyton's measure. Cf. Akk. qarnu 'horn as container, rhyton' (CAD Q 134). Weak point: the species is not fixed, and the sign of PK Za 28 is not securely that of PH 8a.
+An animal's head in profile, two projections above and a muzzle, with L2 beneath: counted 1 on PH 8a, set after \]-PU₂-RE-\[ on the stone vessel PK Za 28, and listed after four aromatic oils on KN Zg 57a. Salgarella asks 'CH 012 = A 418VAS = LB 227VAS?', the Linear B sign being 'the 'bull rhyton vessel', although the similarity is not entirely straightforward or unproblematic' (2020, 334–35). At Knossos, K 872 lists bull's head rhytons (Ventris and Chadwick 1956, 330). With a fraction beneath, a vase sign stands for 'a commodity contained or measured in it' (Schoep 2002, 127): a rhyton's measure. Cf. Akk. qarnu 'horn as container, rhyton' (CAD Q 134). Weak point: the species is not fixed, and the sign of PK Za 28 is not securely that of PH 8a.
 
 ### Source
 

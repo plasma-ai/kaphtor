@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "2475"
 created: 2026-11-03T03:29:48Z
-updated: 2026-11-03T03:29:48Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *lḥṣ ~ *ḥlṣ: 'to peel, take off' 1, 'to deliver, be delivered' 2
@@ -50,6 +50,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-Al-Jallad (2026, 66) compares Arabic ḫalaṣa 'to become safe, free from difficulty or destruction' and Hebrew ḥlṣ nif. 'to be delivered', pi. 'to tear out, to rescue'; Arabic and Safaitic write ḫ against Geʿez ḥ in laḥaṣa.
+Al-Jallad (2026, 66) compares Arabic ḫalaṣa 'to become safe, free from difficulty or destruction' and Hebrew ḥlṣ nif. 'to be delivered', pi. 'to tear out, to rescue'; Arabic and Safaitic have ḫ against Geʿez ḥ in laḥaṣa.
 
 <!-- END kaphtor:record -->

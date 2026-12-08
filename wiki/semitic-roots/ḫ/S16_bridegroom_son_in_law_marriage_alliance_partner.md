@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "S16"
 created: 2026-10-22T17:38:31Z
-updated: 2026-10-22T17:38:31Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *ḫatān-: 'bridegroom, son-in-law; marriage alliance partner'
@@ -44,6 +44,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-Hebrew and Aramaic ḥ answers \*ḫ, which Akkadian, Ugaritic, Taanach ḫa-at-nu-tam, Arabic and ESA keep. In the Amarna letters one king calls another aḫija ḫa-ta-ni-ia 'my brother, my son-in-law' (EA 21:3; CAD Ḫ, 148). Hebrew ḥatan dāmīm 'bridegroom of blood' (Exod 4:24–26).
+Hebrew and Aramaic ḥ corresponds to \*ḫ, which Akkadian, Ugaritic, Taanach ḫa-at-nu-tam, Arabic and ESA preserve. In the Amarna letters one king calls another aḫija ḫa-ta-ni-ia 'my brother, my son-in-law' (EA 21:3; CAD Ḫ, 148). Hebrew ḥatan dāmīm 'bridegroom of blood' (Exod 4:24–26).
 
 <!-- END kaphtor:record -->

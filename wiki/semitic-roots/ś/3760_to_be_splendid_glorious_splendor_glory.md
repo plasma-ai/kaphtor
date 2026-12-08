@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "3760"
 created: 2026-10-28T06:21:26Z
-updated: 2026-10-28T06:21:26Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *ŝrḫ: 'to be splendid, glorious; splendor, glory'
@@ -36,6 +36,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-LGz. 533 compares Arabic šarḫ 'prime of youth' and Akkadian šarāḫu, and rejects the view that the Geez is a loanword. Not 877 \*ŝVrVḫ- 'grow up; root'.
+Leslau (LGz. 533) compares Arabic šarḫ 'prime of youth' and Akkadian šarāḫu, and rejects the view that the Geez is a loanword. Not 877 \*ŝVrVḫ- 'grow up; root'.
 
 <!-- END kaphtor:record -->

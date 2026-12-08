@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "Makīt"
 attestations: ["PK1", "ZA5b"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # MA-KA-I-TA
@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-PK 1 MA-KA-I-TA 1 closes a roster of names entered singly (A-DU-ZA, TA₂-TA-RE, O-KA-MI-ZA-SI-I-NA); ZA 5b MA-KA-I-TA 3 follows SI-PI-KI 1½ in the wine register, a recipient. The feminine of Makī (MA-KA-I-SE, ZA 8), TA the feminine t. Egyptian writes the name mkj·t, borne by women and men in the Middle Kingdom (Ranke I, 166.17), I for j sign for sign. Rival: the Egyptian name mkj·t as a loan.
+PK 1 MA-KA-I-TA 1 closes a roster of names entered singly (A-DU-ZA, TA₂-TA-RE, O-KA-MI-ZA-SI-I-NA); ZA 5b MA-KA-I-TA 3 follows SI-PI-KI 1½ in the wine register, a recipient. The feminine of Makī (MA-KA-I-SE, ZA 8), TA the feminine t. In Egyptian the name is written mkj·t, borne by women and men in the Middle Kingdom (Ranke I, 166.17), I for j sign for sign. Rival: the Egyptian name mkj·t as a loan.
 
 ### Cognates
 

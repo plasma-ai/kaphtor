@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.35
 reading: "terûmā rōš"
 created: 2026-11-21T04:16:10Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # TE+RO
@@ -43,11 +43,11 @@ updated: 2026-12-08T00:04:16Z
 
 HT 104 opens TA-PA · TE+RO ·, then three names in -TI with their shares, DA-KU-SE-NE-TI 45½, I-DU-TI 20½ and PA-RO-SU-TI 29, and KU-RO 95, which the three make (GORILA I 171).
 
-GORILA's note gives A 505 as TE and RO 'avec les deux traits horizontaux qui se confondent' (I 171), and Salgarella classes it as a synthetic juxtaposition, TE first and RO second (2020, 87–88). TE alone writes terûmā 'contribution', Ugaritic trmt, an offering of a garment and a tunic (KTU 1.43:3; DULAT 866), and RO alone rōš 'head, first' (HALOT 1164–1167). Under TA-PA 'partners' the pair names the principal they put in: Old Babylonian loans record kasap tappûti 'partnership capital' (TCL 10 75:2; CAD T 192), and qaqqadu, 'head', is the principal of a loan (CAD Q 109).
+GORILA's note gives A 505 as TE and RO 'avec les deux traits horizontaux qui se confondent' (I 171), and Salgarella classes it as a synthetic juxtaposition, TE first and RO second (2020, 87–88). TE alone writes terûmā 'contribution', Ugaritic trmt, an offering of a garment and a tunic (KTU 1.43:3; DULAT 866), and RO alone rōš 'head, first' (HALOT 1164–1167). Under TA-PA 'partners' the pair denotes the principal they put in: Old Babylonian loans record kasap tappûti 'partnership capital' (TCL 10 75:2; CAD T 192), and qaqqadu, 'head', is the principal of a loan (CAD Q 109).
 
 Rival: rōš as the first grade it marks on sealed goods, the heading then 'first-grade contribution'.
 
-Weak point: the shares carry halves but name no commodity, and the reading joins two abbreviations that no text writes out.
+Weak point: the shares carry halves with no commodity recorded, and the reading rests on two abbreviations nowhere written out.
 
 One tablet.
 

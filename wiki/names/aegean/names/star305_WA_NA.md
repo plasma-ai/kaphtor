@@ -8,7 +8,7 @@ form: "*305-WA-NA"
 reading: "Dawana"
 attestations: ["ZA6a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *305-WA-NA
@@ -34,11 +34,11 @@ updated: 2026-11-11T23:39:03Z
 
 ## Note
 
-ZA 6a .1 \*305-WA-NA \*171 19, the first entry of face a, intact and undotted (GORILA III 157). KN Mc 4454.A writes the name the same way, da-wa-no \*150 29: name, logogram, number (DMic I 159). Ugarit has the name dwn, meaning unknown; of its two syllabic spellings Watson prefers de₄-wa-an-na to tu-a-nu (KTU 4.309:5; 4.354:7; RS 17.319:17; Watson 2016, 340). \*305 writes da, as Linear B d; the -o is the Greek nominative. \*171 has no reading. One attestation.
+ZA 6a .1 \*305-WA-NA \*171 19, the first entry of face a, intact and undotted (GORILA III 157). KN Mc 4454.A records the name the same way, da-wa-no \*150 29: name, logogram, number (DMic I 159). Ugarit has the name dwn, meaning unknown; of its two syllabic spellings Watson prefers de₄-wa-an-na to tu-a-nu (KTU 4.309:5; 4.354:7; RS 17.319:17; Watson 2016, 340). \*305 writes da, as Linear B d; the -o is the Greek nominative. \*171 has no reading. One attestation.
 
 ## As a name
 
-ZA 6a .1 \*305-WA-NA \*171 19, the first entry (GORILA III 157). Linear B da-wa-no, a man's name at Knossos, written da-wa-no \*150 29 on KN Mc 4454.A (DMic I 159); language unknown. See the lexicon entry.
+ZA 6a .1 \*305-WA-NA \*171 19, the first entry (GORILA III 157). Linear B da-wa-no, a man's name at Knossos, written da-wa-no \*150 29 on KN Mc 4454.A (DMic I 159); language unknown.
 
 ## Cognates
 

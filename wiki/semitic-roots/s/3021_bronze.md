@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "3021"
 created: 2026-10-22T17:38:31Z
-updated: 2026-10-22T17:38:31Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *sVpVr-: 'bronze'
@@ -35,6 +35,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-CAD S 296: Sum.(?) lw. HALOT 767 calls the derivation of Heb. II sēper 'bronze' from siparru outmoded.
+CAD S 296: Sum.(?) lw. In HALOT 767, the editors call the derivation of Heb. II sēper 'bronze' from siparru outmoded.
 
 <!-- END kaphtor:record -->

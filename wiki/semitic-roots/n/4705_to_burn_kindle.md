@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "4705"
 created: 2026-11-10T04:32:36Z
-updated: 2026-11-10T04:32:36Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *nŝq: 'to burn, kindle'
@@ -36,6 +36,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-HALOT 728 names Jewish Aramaic too, without a form. BDB and Bauer–Leander take the Hebrew forms from שׂלק instead (HALOT 728).
+HALOT 728 lists Jewish Aramaic too, without a form. BDB and Bauer–Leander take the Hebrew forms from שׂלק instead (HALOT 728).
 
 <!-- END kaphtor:record -->

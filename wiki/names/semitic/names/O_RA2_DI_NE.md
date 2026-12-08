@@ -8,7 +8,7 @@ form: "O-RA₂-DI-NE"
 reading: "ʾŌl-dīn"
 attestations: ["HT6a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # O-RA₂-DI-NE
@@ -36,7 +36,7 @@ updated: 2026-11-11T23:39:03Z
 
 ## Note
 
-HT 6a .4 O-RA₂-DI-NE 2, all four signs whole and undotted, in a list of NI after MA-\*321 10 and before KA-PA-QE 5¾ (GORILA I 13). Two elements: O-RA₂ ʾŌl 'the Foremost' &lt; \*ʾawl 'priority, supremacy', O writing ʾō &lt; \*ʾaw as in O-SU-QA-RE ʾō Sōkar and RA₂ its primary value la; DI-NE dīn 'judgment' (semitic_roots S36). DULAT sets ảwl beside the name ('Cf. ảwldn', DULAT 128), and bʿldn shares its last element (DULAT 207): ʾŌl stands where ʾIl and Baʿl stand in ỉldn and bʿldn. Ebla glosses GABA.GÁL with a-wa-lum, ʔawal 'priority, supremacy', and Arabic has ʔawwal 'first' (GlOS 1, 53). Rivals: ỉldn ʾIl-dīn 'El is judge' (DULAT 52), O for ʾi; ảrdn, syll. a-ra-ad-ni (DULAT 96), RA₂ for ra. One witness.
+HT 6a .4 O-RA₂-DI-NE 2, all four signs whole and undotted, in a list of NI after MA-\*321 10 and before KA-PA-QE 5¾ (GORILA I 13). Two elements: O-RA₂ ʾŌl 'the Foremost' &lt; \*ʾawl 'priority, supremacy', O writing ʾō &lt; \*ʾaw as in O-SU-QA-RE ʾō Sōkar and RA₂ its primary value la; DI-NE dīn 'judgment' (semitic_roots S36). DULAT sets ảwl beside the name ('Cf. ảwldn', DULAT 128), and bʿldn shares its last element (DULAT 207): ʾŌl stands where ʾIl and Baʿl stand in ỉldn and bʿldn. At Ebla, GABA.GÁL is glossed a-wa-lum, ʔawal 'priority, supremacy', and Arabic has ʔawwal 'first' (GlOS 1, 53). Rivals: ỉldn ʾIl-dīn 'El is judge' (DULAT 52), O for ʾi; ảrdn, syll. a-ra-ad-ni (DULAT 96), RA₂ for ra. One witness.
 
 ## As a name
 

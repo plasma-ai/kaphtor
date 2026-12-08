@@ -1,0 +1,81 @@
+---
+name: wiki/linear-b-names/unanalyzed/names/k/ki_da_ro
+title: "ki-da-ro"
+desc: "Linear B male personal name at Knossos. Unanalyzed; Footnote only."
+tags: ["linear-b-names", "unanalyzed", "personal-name"]
+kind: "lb_name"
+form: "ki-da-ro"
+language_affiliation: "unknown"
+confidence_tier: "UNANALYZED"
+greek_certainty: "footnote_only"
+substantive: true
+sites: ["KN"]
+created: 2026-12-13T14:02:17Z
+updated: 2026-12-13T14:34:21Z
+---
+
+# ki-da-ro
+
+[[wiki/linear-b-names/unanalyzed/names/k/_index|..]]
+
+***
+
+<!-- BEGIN kaphtor:record -->
+
+Male personal name (Footnote only) · `𐀑𐀅𐀫`.
+
+| Field | Value |
+|---|---|
+| Kind | [[wiki/linear-b-names/guide/kinds/people\|Personal name]] |
+| Gender | Male |
+| Linear B script | `𐀑𐀅𐀫` |
+| Language layer | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] |
+| Standing | Unanalyzed |
+| Greek certainty | Footnote only |
+| Greek candidates | Κιδαρία, Σκίδαρος, Σχίδαρος, κιδαλόν, κιδαρία, κρῶμων, σκιδαρόν, ἀραιόν |
+| Consonantal skeleton | `k-d-r` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Linear A | KI-DA-RO | candidate | HT 117a.9, GORILA I 197. KN E 842.3, DAMOS 775. DMic I 358 | Davis and Valério 2020 p. 24 table 2 no. 5a | The three signs agree. The SA-TA list records 1 against the name. At Knossos GRA follows the word and the amount is damaged. A personal name is plausible, though the context also permits other readings. |
+| Linear A | KI-DA-RO\[ | held | HT 47a.4, GORILA I 91. Davis and Valério 2020 p. 25 | Project collation of the second Haghia Triada witness | Damage follows RO. The 5 on the next line is separated by a break. Neither the word boundary nor allocation of 5 to this entry is secure. |
+| Linear A | A-KI-DA-RO | control | KH Wa 1001 and 1002, GORILA III 104 | Project comparison with the Khania nodules | The full sequence follows initial A on both nodules. A common base is possible. Segmenting A as a Semitic article would require additional evidence. |
+| Ugaritic | qdr | weak | KTU 1.163:10, DULAT 685. Compare Hebrew Qēdār, Gen 25:13 | Project test of the Linear A lexicon’s Qidaru proposal | The lunar passage has restored \[q\]dr ‘darkening’. It supplies neither a personal name nor the vowels of Qidaru. The later Hebrew name cannot establish a Bronze Age bearer or the proposed meaning ‘Dark’ at Knossos. |
+| Ugaritic | gdl | control | KTU 4.788:3, 4.815:1 and 4.240:2, DULAT 291 gdl (III) | Project consonant comparison | A real personal name also fits the signs if k writes g and r writes l. Neither this spelling nor qdr selects the Knossian vowels. The consonant match is ambiguous. |
+| Greek | \*Σκίδαρος | control | DMic I 358 n. 1, Palmer BICS 2 (1955) p. 40 | Palmer’s proposed reading via DMic | Initial s before a stop and final s could go unwritten. The Greek analysis is formally possible, but the grain entry gives no indication of the proposed sense. |
+
+## Linear A counterpart
+
+Read-only cross-link ([[wiki/linear-b-names/guide/linear_a_overlaps|all Linear A overlaps]]). Linear A readings never auto-assign Linear B language affiliation.
+
+| Field | Value |
+|---|---|
+| Linear A token | KI-DA-RO |
+| Match type | exact |
+| Linear A type | personal name |
+| Linear A affiliation | semitic |
+| Linear A sites | Haghia Triada |
+
+## Attestations (DAMOS)
+
+| Field | Value |
+|---|---|
+| Occurrences | 1 (1 DAMOS/PTT3 verified) |
+| Sites | Knossos (1) |
+| Tablet series | E |
+| Administrative domains | landholding |
+| Tablets | KN E 842.4 |
+
+The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
+
+## Authorities
+
+| Work | Citation |
+|---|---|
+| DMic I–II | s.v. ki-da-ro; Vol. I, p. 358; apparatus: pre_greek_minoan |
+| DMic Supl. 2020 | s.v. ki-da-ro; p. 173; modification |
+| Killen 2024 | Glossary, p. 974 |
+
+<!-- END kaphtor:record -->

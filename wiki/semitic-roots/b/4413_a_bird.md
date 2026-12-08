@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "4413"
 created: 2026-11-04T21:34:25Z
-updated: 2026-11-04T21:34:25Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *bVṣ-: '(a bird)'
@@ -35,6 +35,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-CAD B 349 holds the bird apart from būṣu B 'hyena' and calls its late equation with iṣṣūr ḫurri 'partridge(?)' (CAD I/J 207) insufficient to identify it.
+In CAD B 349, the editors hold the bird apart from būṣu B 'hyena' and call its late equation with iṣṣūr ḫurri 'partridge(?)' (CAD I/J 207) insufficient to identify it.
 
 <!-- END kaphtor:record -->

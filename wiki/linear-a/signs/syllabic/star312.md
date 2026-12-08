@@ -10,7 +10,7 @@ sign_number: "A312"
 status: "proposed"
 value: "bi"
 created: 2026-11-18T01:30:46Z
-updated: 2026-11-18T01:30:46Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *312
@@ -51,9 +51,9 @@ Evidence: its own readings, with no support from another script. Alone and insid
 
 ### Note
 
-CANDIDATE (0.40). BI, the voiced partner of PI as PA₃ is of PA. The sign alone and inside the cloth sign is bitt, the cut length of cloth, written by its first sign; a length takes the 1¾ of HT 123+124b. In words it reads \*312-TA and \*312-TA₂ as bīta 'the house', an institution drawing grain, and \*312-TE-TE as bittīt 'of the cloth lengths'; On HT 49a, in a list of names, the lone sign is bitt 'the daughter'; Ugaritic writes house, daughter and cloth length alike as bt. Weak point: the value rests on these readings alone, with no support from another script; the lexicon writes bīt with PI in PI-TA-KA-SE, and \*333 is also proposed as BI.
+CANDIDATE (0.40). BI, the voiced partner of PI as PA₃ is of PA. The sign alone and inside the cloth sign is bitt, the cut length of cloth, written by its first sign; a length takes the 1¾ of HT 123+124b. With BI, \*312-TA and \*312-TA₂ yield bīta 'the house', an institution allotted grain, and \*312-TE-TE yields bittīt 'of the cloth lengths'; on HT 49a, in a list of names, the lone sign is bitt 'the daughter'; in Ugaritic, house, daughter and cloth length are all written bt. Weak point: the value rests on these readings alone, with no support from another script; in the lexicon, bīt is written with PI in PI-TA-KA-SE, and \*333 is also proposed as BI.
 
-Rival: ZO. The cloth ligature compares with Linear B TELA+ZO, the sign is closest to Linear B zo, and at Khania it stands where ZO does, as one unit in a list with cyperus at ¼ (KH 8, KH 57). On THE Zg 5, ZO 9 is taken for an abbreviated textile name (Michailidou 1992–1993; Boulotis 1998; Burke 2010, 49, apud Nosch and Weilhartner 2026, 131). GORILA keeps A 312 apart from AB 20, and the drawings differ: KH 57's ZO has two open arms meeting at an apex and no foot, \*312 a closed head and a footed stem; Melena takes KH 57's sign for a form of A 304. AB 20 stands twice in the corpus (KH 57, THE Zg 5), \*312 nine times at four sites. \]MU-\*312\[ (HT 78) is broken.
+Rival: ZO. The cloth ligature compares with Linear B TELA+ZO, the sign is closest to Linear B zo, and at Khania it stands where ZO does, as one unit in a list with cyperus at ¼ (KH 8, KH 57). On THE Zg 5, ZO 9 is taken for an abbreviated textile name (Michailidou 1992–1993; Boulotis 1998; Burke 2010, 49, apud Nosch and Weilhartner 2026, 131). In GORILA, A 312 is kept apart from AB 20, and the drawings differ: KH 57's ZO has two open arms meeting at an apex and no foot, \*312 a closed head and a footed stem; Melena takes KH 57's sign for a form of A 304. AB 20 stands twice in the corpus (KH 57, THE Zg 5), \*312 nine times at four sites. \]MU-\*312\[ (HT 78) is broken.
 
 ## Also in logograms
 

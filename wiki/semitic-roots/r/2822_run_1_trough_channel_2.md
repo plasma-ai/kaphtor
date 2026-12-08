@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "2822"
 created: 2026-11-10T05:25:35Z
-updated: 2026-11-10T05:25:35Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *rVhVṭ-: 'run' 1, 'trough, channel' 2
@@ -40,6 +40,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-HALOT 1193 derives the noun from this root and calls Hebrew rahaṭ an Aramaic loanword.
+HALOT 1193 derives the noun from this root and takes Hebrew rahaṭ as an Aramaic loanword.
 
 <!-- END kaphtor:record -->

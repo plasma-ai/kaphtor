@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.2
 reading: "Diʾyay"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # DI-JA-I
@@ -82,7 +82,7 @@ di Mino; DULAT; GlOS 1; HALOT; Harding 1971; Dirbas 2017
 
 ### Note
 
-HT 29 .3 DI-JA-I 2, at the head of the line, on a tablet written over an erasure (GORILA I 55). Diʾyay 'Kite': Ugaritic dỉy, a raptor (DULAT 257), Hebrew dāʾâ and dayyâ (HALOT 207, 220), the Safaitic names dʾy and dʾyt (Harding 1971, 233; Dirbas 2017, 260). See the lexicon entry.
+HT 29 .3 DI-JA-I 2, at the head of the line, on a tablet written over an erasure (GORILA I 55). Diʾyay 'Kite': Ugaritic dỉy, a raptor (DULAT 257), Hebrew dāʾâ and dayyâ (HALOT 207, 220), the Safaitic names dʾy and dʾyt (Harding 1971, 233; Dirbas 2017, 260).
 
 ### Co-occurring lexicon words
 

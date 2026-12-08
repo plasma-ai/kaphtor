@@ -41,7 +41,7 @@
     "Harsusi": "Mehri",
     "Soqotri": "Mehri"
   },
-  "proxy_note": "Approximation: the language is checked against the named column. Known divergences are not modelled (e.g. Phoenician/Punic merge ś with š; Aramaic dialects after Syriac; Ethiopian and Modern South Arabian languages beyond Gəʿəz and Mehri).",
+  "proxy_note": "Approximation: the language is checked against the named column. Known divergences are not modelled (e.g. the merger of ś with š in Phoenician/Punic; Aramaic dialects after Syriac; Ethiopian and Modern South Arabian languages beyond Gəʿəz and Mehri).",
   "forward": {
     "*ʾ": {
       "Akkadian": {

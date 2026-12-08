@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "damʿu"
 attestations: ["HT86a", "HT95a", "HT95b", "HT120"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # DA-ME
@@ -43,7 +43,7 @@ updated: 2026-12-08T00:04:16Z
 
 HT 95a/b and HT 86a: DA-ME with MI-NU-TE, always together, in the set SA-RU, KU-NI-SU, DI-DE-RU, QE-RA₂-U (QA-RA₂-WA on HT 86a). HT 120: DA-ME GRA+K+L2 74, GRA+PA 62 J A, beside DA-U-\*49, KI-RE-TA-NA and PA-I-TO. It draws the same grain amounts as KU-NI-SU 'emmer' and QE-RA₂-U 'parched grain'. HT 133 has A-DU · TE GRA+DA 55: after TE terûmā the grain sign carries DA, under the heading that DA-ME follows on HT 86a and HT 95b.
 
-Heb. demaʿ stands with melēʾâ as a due on produce, 'your melēʾâ and your demaʿ you shall not delay' (Exod 22:28; HALOT 227), and Mishnaic Hebrew uses it for the priest's share: 'T'rumah has three names, Reshith, T'rumah and Dema' (Mekhilta, in Jastrow 314). DA-ME writes \*damʿ- with ʿ unwritten. Weak point: the 'share' sense is attested from the Mishnah on, HALOT gives 'juice' for Exod 22:28, and Ugaritic dmʿ is only 'to weep' (DULAT 270–271).
+Heb. demaʿ stands with melēʾâ as a due on produce, 'your melēʾâ and your demaʿ you shall not delay' (Exod 22:28; HALOT 227), and in Mishnaic Hebrew it denotes the priest's share: 'T'rumah has three names, Reshith, T'rumah and Dema' (Mekhilta, in Jastrow 314). DA-ME writes \*damʿ- with ʿ unwritten. Weak point: the 'share' sense is attested from the Mishnah on, HALOT gives 'juice' for Exod 22:28, and Ugaritic dmʿ is only 'to weep' (DULAT 270–271).
 
 Rival: damu 'blood' (Ug. dm, DULAT 270; Heb. dām, HALOT 224; Akk. damu, CAD D 75), a ritual category drawing grain. Second rival: Old Syrian dam 'kinfolk' (GlOS 1, 147), a kin group drawing grain. Four attestations, all Haghia Triada. See MI-NU-TE and TE.
 

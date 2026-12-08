@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # CHIC_045—Medallion #045
@@ -55,15 +55,15 @@ updated: 2026-12-07T22:45:49Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | a: X 011-077-034 \| b: \*174 1 |
-| Words | I\*-RU-SU, \*174 1 |
-| Gloss | i\*-ru-su ('cultivated plot / tenant-farmer allotment', Akk. erēšu/irrīšu, Ug. ḥrṯ) \| \*174 (three-pronged botanical stem) 1 |
-| Notes | Unique Knossos word-and-logogram medallion pairing X 011-077-034 with the sole occurrence of botanical logogram \*174 (counted 1). Rival: Pre-Greek ἶρις 'purple iris, sword-lily' (Beekes 2014, 48; EDG 598). |
+| Words | SI\*-RU-SU, \*174 1 |
+| Gloss | root, shoot (si\*-ru-su, širšu) \| \*174 1 |
+| Notes | Knossos medallion (HM 1280; CHIC 1996, 97), the only document with \*174; the editors find 031 a less likely reading of b, which does not continue a. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/I_RU_SU\|I\*-RU-SU]] | `011-077-034` | Tier 1 (SPECULATIVE) | cultivated plot or tenant-farmer allotment (paired on verso with botanical logogram \*174 1) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/SI_RU_SU\|SI\*-RU-SU]] | `011-077-034` | Tier 1 (SPECULATIVE) | root, shoot |
 
 ## Apparatus
 

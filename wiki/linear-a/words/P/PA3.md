@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "bi="
 attestations: ["PH6", "HT103"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # PA₃
@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-PH 6 I-DA-PA₃-I-SA-RI ʾIdā bi-ʾišarī: PA₃, a proposed ba, writes the proclitic b- 'in, with, by', PS and Ugaritic bi=. The preposition has a in the Megiddo gloss ba-di-ú 'in his hand' (EA 245) and in Geʿez ba, and Ugarit's polyglot writes it bi-i beside le-e for l- (Tropper 2000, §§33.275, 82.11); Eteocretan writes the preposition b- 'in' as B (Gordon 1966, §107). On HT 9b PA₃ stands between dividers before WA-JA-PI, a transaction sign like TE in the HT 9a heading. Rival on HT 103, PA₃-DA-KU-SE-NE\[ \]6½ with a possible divider after PA₃ (GORILA I 171), and Ugaritic often sets a divider after a one-syllable proclitic, b. bnk (CAT 1.6:I:46; Tropper 2000, §21.412a): bād(i) 'in the charge of' (&lt; \*bi-yadi), as Kition no. 84 bd with a personal name and counted workmen (Krahmalkov 2000, 97) and CAT 4.145:9–10 bd rb ḥršm 'in the custody of the chief of the craftsmen' (Huehnergard 2012, 76, 94). Cf. Linear B pa-ro with a personal name, 'in the charge of' (Killen 2024, 103). Weak point: HT 103 wants bd 'in the charge of', and no Semitic text shortens bd to b. Two attestations. See PA₃-E.
+PH 6 I-DA-PA₃-I-SA-RI ʾIdā bi-ʾišarī: PA₃, a proposed ba, writes the proclitic b- 'in, with, by', PS and Ugaritic bi=. The preposition has a in the Megiddo gloss ba-di-ú 'in his hand' (EA 245) and in Geʿez ba, and Ugarit's polyglot has bi-i beside le-e for l- (Tropper 2000, §§33.275, 82.11); in Eteocretan the preposition b- 'in' is written B (Gordon 1966, §107). On HT 9b PA₃ stands between dividers before WA-JA-PI, a transaction sign like TE in the HT 9a heading. Rival on HT 103, PA₃-DA-KU-SE-NE\[ \]6½ with a possible divider after PA₃ (GORILA I 171), and Ugaritic scribes often set a divider after a one-syllable proclitic, b. bnk (CAT 1.6:I:46; Tropper 2000, §21.412a): bād(i) 'in the charge of' (&lt; \*bi-yadi), as Kition no. 84 bd with a personal name and counted workmen (Krahmalkov 2000, 97) and CAT 4.145:9–10 bd rb ḥršm 'in the custody of the chief of the craftsmen' (Huehnergard 2012, 76, 94). Cf. Linear B pa-ro with a personal name, 'in the charge of' (Killen 2024, 103). Weak point: a name with a count, as on HT 103, fits bd 'in the charge of', and no Semitic scribe shortens bd to b. Two attestations. See PA₃-E.
 
 ### Cognates
 

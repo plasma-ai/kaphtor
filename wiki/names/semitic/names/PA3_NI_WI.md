@@ -8,7 +8,7 @@ form: "PA₃-NI-WI"
 reading: "bānīy"
 attestations: ["SYZa4"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # PA₃-NI-WI
@@ -36,11 +36,11 @@ updated: 2026-11-11T23:39:03Z
 
 ## Note
 
-SY Za 4, the Syme libation formula, beside A-TA-I-\*301-WA-JA and JA-I-NWA-RO. √b-n-y 'build' with the NWS gentilic \*-iy, written -WI: bānīy 'the builder'. The same nisba closes DU-RU-WI (\*ḏu-luwwī 'the Levite', 'the attached one') and U-RE-WI (\*ʾūr-lēwī), occupational adjectives from the gentilic \*-iyy-; Linear A writes the glide of /iy/ as WI, where Hebrew contracts it to -î. The Merarite Levite Bānî (בָּנִי, 1 Chr 6:31) bears the name. RILA-S1 underdots WI and rates PA₃-NI-PI less plausible (RILA-S1 84). One attestation. See PA₃-NI.
+SY Za 4, the Syme libation formula, beside A-TA-I-\*301-WA-JA and JA-I-NWA-RO. √b-n-y 'build' with the NWS gentilic \*-iy, written -WI: bānīy 'the builder'. The same nisba closes DU-RU-WI (\*ḏu-luwwī 'the Levite', 'the attached one') and U-RE-WI (\*ʾūr-lēwī), occupational adjectives from the gentilic \*-iyy-; in Linear A the glide of /iy/ is written WI, whereas in Hebrew it contracts to -î. The Merarite Levite Bānî (בָּנִי, 1 Chr 6:31) bears the name. The editors of RILA-S1 underdot WI and rate PA₃-NI-PI less plausible (RILA-S1 84). One attestation. See PA₃-NI.
 
 ## As a name
 
-SY Za 4. See the lexicon entry. One witness.
+SY Za 4. One witness.
 
 ## Cognates
 

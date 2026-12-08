@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "S26"
 created: 2026-10-22T17:38:31Z
-updated: 2026-10-22T17:38:31Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *tīrāṯ-: 'new wine, must, grape juice'
@@ -38,6 +38,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-Distinct from \*yayn- 'wine'. The tīrōš/dāgān/yiṣhār triad is the standard OT agricultural-produce formula. Karatepe pairs Phoenician trš with šbʿ 'abundant food': wkn hqrt z bʿlt šbʿ wtrš 'and may this city be(come) the possessor of abundant food and wine', KAI 26 A III 7/9 (Krahmalkov 499).
+Distinct from \*yayn- 'wine'. The tīrōš/dāgān/yiṣhār triad is the standard OT agricultural-produce formula. In the Karatepe inscription, Phoenician trš appears beside šbʿ 'abundant food': wkn hqrt z bʿlt šbʿ wtrš 'and may this city be(come) the possessor of abundant food and wine', KAI 26 A III 7/9 (Krahmalkov 499).
 
 <!-- END kaphtor:record -->

@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "incomplete"
 words: ["*319", "MA-TI-TI"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # HTZd157+156
@@ -75,7 +75,7 @@ GORILA IV 132–135 presents HT Zd 156 (HM 53) and HT Zd 157 (HM 54) as separate
 
 The sign before each count: GORILA reads sign 24, NE, before the first two, each dotted, and 319 before the next two (IV 133). Schrijver prints \]\*319 1 \*319 1J \*319 2E \*319 3EF ta-ja K \[ and leaves open whether \*319 is a variant of \*24 NE (2014, 14); Corazza et al. print \*319 four times (2021, 3). The record follows the two. Stieglitz, from Brice's edition, reads 'at least six entries, all of which are preceded by the Minoan sign I (L14)', the fifth and sixth where the record has TA-JA and K (1978, 127, 129).
 
-The series 1, 1½, 2¼, 3⅜ is a sum of 1 growing by half each term with the interest joined to the capital, and Olivier's TA-JA ¹⁄₁₆ as 5¹⁄₁₆ is its fifth term (apud Schoep 2002, 32). The Old Babylonian laws provide for a creditor who 'has added the interest to the capital', and a school problem asks in how many years a gur lent at interest and its interest 'become equal' (CAD Ṣ 159–160, s.v. ṣibtu A). Pope calls it 'a ready reckoner of some kind' and derives from it the multiples of 19 in the accounts (1960, 204). Rival: a separator between the terms, 'p.-ê. signe de ponctuation' in GORILA's corrigenda (V 80) and 'a possible separator' for Corazza et al.; on HT 132 the sign follows a divider and takes 5, and the edition's index files it there as a logogram (V 297).
+The series 1, 1½, 2¼, 3⅜ is a sum of 1 growing by half each term with the interest joined to the capital, and Olivier's TA-JA ¹⁄₁₆ as 5¹⁄₁₆ is its fifth term (apud Schoep 2002, 32). The Old Babylonian laws provide for a creditor who 'has added the interest to the capital', and in a school problem the question is in how many years a gur lent at interest and its interest 'become equal' (CAD Ṣ 159–160, s.v. ṣibtu A). Pope calls it 'a ready reckoner of some kind' and derives from it the multiples of 19 in the accounts (1960, 204). Rival: a separator between the terms, 'p.-ê. signe de ponctuation' in GORILA's corrigenda (V 80) and 'a possible separator' for Corazza et al.; on HT 132 the sign follows a divider and takes 5, and the edition's index lists it there as a logogram (V 297).
 
 ## Lexicon words citing this document
 

@@ -1,0 +1,77 @@
+---
+name: wiki/linear-b-names/unanalyzed/names/m/ma_ra3_wa
+title: "ma-ra3-wa"
+desc: "Linear B personal name at Pylos. Unanalyzed; No Greek etymology."
+tags: ["linear-b-names", "unanalyzed", "personal-name"]
+kind: "lb_name"
+form: "ma-ra3-wa"
+language_affiliation: "unknown"
+confidence_tier: "UNANALYZED"
+greek_certainty: "none"
+substantive: true
+sites: ["PY"]
+created: 2026-12-13T14:02:17Z
+updated: 2026-12-13T14:34:21Z
+---
+
+# ma-ra3-wa
+
+[[wiki/linear-b-names/unanalyzed/names/m/_index|..]]
+
+***
+
+<!-- BEGIN kaphtor:record -->
+
+Personal name (No Greek etymology) · `𐀔𐁉𐀷`.
+
+| Field | Value |
+|---|---|
+| Kind | [[wiki/linear-b-names/guide/kinds/people\|Personal name]] |
+| Gender | Unspecified |
+| Linear B script | `𐀔𐁉𐀷` |
+| Language layer | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] |
+| Standing | Unanalyzed |
+| Greek certainty | No Greek etymology |
+| Consonantal skeleton | `m-r-w` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Greek reconstruction | \*Μαρραιϝᾱ | candidate | PY Eb 866.B, Ep 705.1, DAMOS 4514, 4580. Nakassis 2013, 306 no. 470. DMic I 425 s.v. ma-ra₃-wa n. 3, PDF 212. PTT³ Eb 866 apparatus. Meissner 2024, 115–116 | Aura Jorro, citing Docs² 559 and Perpillou 1977, 240 | Compare Μαρραῖος. On Eb 866 ra₃ over erased ra, on Ep 705 ra₃ again. One te-o-jo do-e-ra with land from the dāmos. |
+| Anatolian onomastic context | Maruwa | weak | PY Eb 866.B, Ep 705.1, DAMOS 4514, 4580. Nakassis 2013, 306 no. 470. HKM 111 rev. 25, Hittite Personal Names 0.1 no. 1475. Meissner 2024, 115–116 | di Mino | The Pylian scribe corrected the middle sign to ra₃, /rai/ or /lai/. Maruwa has ru. |
+| Hurrian | mu-úr-ru-we | control | PY Eb 866.B, Ep 705.1, DAMOS 4514, 4580. Nakassis 2013, 306 no. 470. Alalaḫ VII. Draffkorn 1959, 43 apud Monti 2017, 478 s.v. Murruwe | di Mino | Monti analyzes mo/urr=o-ve. Neither the diphthong nor final wa has a counterpart. |
+
+## Pylos prosopography (Nakassis 2013)
+
+| Field | Value |
+|---|---|
+| Entry | #470 (p. 306) |
+| Greek rendering | Uncertain |
+| Certainty grade | certain |
+| Distinct individuals | min: 1, max: 1, probable: 1 |
+| Roles | landholder, priest religious |
+| Places | pa-ki-ja-ne (HP) |
+| Provinces | HP |
+
+## Attestations (DAMOS)
+
+| Field | Value |
+|---|---|
+| Occurrences | 2 (2 DAMOS/PTT3 verified) |
+| Sites | Pylos (2) |
+| Tablet series | Eb, Ep |
+| Administrative domains | landholding |
+| Scribal hands | H1, H41 |
+| Tablets | PY Eb 866.2, PY Ep 705.1 |
+
+The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
+
+## Authorities
+
+| Work | Citation |
+|---|---|
+| Nakassis 2013 | #470, p. 306, certain |
+| linearb.xyz | Chadwick & Ventris 1973 |
+
+<!-- END kaphtor:record -->

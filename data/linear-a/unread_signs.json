@@ -11,26 +11,26 @@
     "sign": "a starred sign standing alone",
     "ligature": "signs joined by +",
     "vessel": "a vessel sign (-VS)",
-    "logogram": "a logogram named by its Latin code",
+    "logogram": "a logogram designated by its Latin code",
     "compound": "a logogram or sign joined to others by a hyphen"
   },
   "stats": {
-    "listed": 89,
+    "listed": 88,
     "by_status": {
-      "component_read": 31,
+      "component_read": 30,
       "unread": 55,
       "value_on_file": 3
     },
     "by_kind": {
-      "compound": 19,
+      "compound": 18,
       "ligature": 19,
       "logogram": 1,
       "sign": 30,
       "syllabogram": 19,
       "vessel": 1
     },
-    "occurrences": 131,
-    "hapax": 62,
+    "occurrences": 130,
+    "hapax": 61,
     "cross_site": 9
   },
   "excluded": {
@@ -97,7 +97,7 @@
         "Knossos"
       ],
       "cross_site": true,
-      "note": "Alone on 11 Khania roundels (78 seal impressions), 3 Haghia Triada nodules (HT Wa 1279–1281), and KN Wc 42 (beside ]-NA); with a quantity on HT 113 (O 2½) and HT 144. Ten of the 11 Khania O roundels (KH Wc 2001, 2002, 2034, 2035, 2101, 2104, 2105, 2110, 2115, 2118; 70 impressions, 2–10 per receipt) were stamped by a single seal-holder (CMS V 236 / V Suppl. 1A 144, 163, 'two lions couchants') whose 7 non-O Khania roundels are 5 of 7 tripod-vessel logograms (*411-VS 15, *409-VS 12+6, *408-VS 3+5 = 41 impressions, plus *86+*188 and *21). The eleventh Khania O roundel (KH Wc 2033, 8 impressions) is stamped by CMS V Suppl. 1A 182, who co-stamps KH Wc 2021 (*409-VS) with seal 163. This falsifies Linear B o-pe-ro ('deficit', filled in Linear A by KI-RO) as the function of standalone Linear A O: on Khania receipts and HT 113 (O 2½), O denotes a delivered or measured commodity or container managed by the Khania tripod-vessel bureau. At Haghia Triada (HT Wa 1279–1281), seal CMS II,6 no. 87 ('lion') pairs O (3×) with TA (1×). Possible Semitic container or measure abbreviations (Akk. upnu 'handful, capacity measure', CAD U/W 181–182; imēru, CAD I/J 110; Ug. ʾgn, DULAT 26) cannot be separated on a bare vowel. No reading."
+      "note": "Alone on 11 Khania roundels (78 seal impressions), 3 Haghia Triada nodules (HT Wa 1279–1281), and KN Wc 42 (beside ]-NA); with a quantity on HT 113 (O 2½) and HT 144. Ten of the 11 Khania O roundels (KH Wc 2001, 2002, 2034, 2035, 2101, 2104, 2105, 2110, 2115, 2118; 70 impressions, 2–10 per receipt) were stamped by a single seal-holder (CMS V 236 / V Suppl. 1A 144, 163, 'two lions couchants') whose 7 non-O Khania roundels are 5 of 7 tripod-vessel logograms (*411-VS 15, *409-VS 12+6, *408-VS 3+5 = 41 impressions, plus *86+*188 and *21). The eleventh Khania O roundel (KH Wc 2033, 8 impressions) bears CMS V Suppl. 1A 182, whose owner co-stamps KH Wc 2021 (*409-VS) with the holder of seal 163. This falsifies Linear B o-pe-ro ('deficit', filled in Linear A by KI-RO) as the function of standalone Linear A O: on Khania receipts and HT 113 (O 2½), O denotes a delivered or measured commodity or container managed by the Khania tripod-vessel administrators. At Haghia Triada (HT Wa 1279–1281), seal CMS II,6 no. 87 ('lion') appears on nodules with O (3×) and TA (1×). Possible Semitic container or measure abbreviations (Akk. upnu 'handful, capacity measure', CAD U/W 181–182; imēru, CAD I/J 110; Ug. ʾgn, DULAT 26) cannot be separated on a bare vowel. No reading."
     },
     {
       "sign": "HIDE+[?]",
@@ -126,7 +126,7 @@
         "Phaistos"
       ],
       "cross_site": true,
-      "note": "The [?] is an element joined to the hide sign that the transcription does not name; no sign is lost. At Malia the drawings show a cross inside the sign on MA 6a and an angle beside it on MA 6c. At Phaistos the sign of PH 10 has the hide's outline and that of PH 15b is nearer an animal's head."
+      "note": "The [?] is an element joined to the hide sign that is left unnamed in the transcription; no sign is lost. At Malia the drawings show a cross inside the sign on MA 6a and an angle beside it on MA 6c. At Phaistos the sign of PH 10 has the hide's outline and that of PH 15b is nearer an animal's head."
     },
     {
       "sign": "JA",
@@ -254,7 +254,7 @@
         "Knossos"
       ],
       "cross_site": false,
-      "note": "Alone on the roundel KN Wc 23. HT 125a .1 and HT 130 .3 have ]RA₂[, the sign dotted and broken on both sides (GORILA I 215, 225), on tablets that also spell SA-RA₂. At RA₂ = /la/, unresolvable bare at n = 1 across DULAT lbš \"garment\", lbn \"incense\", lḥm \"bread/grain\", or clipped SA-RA₂. No reading."
+      "note": "Alone on the roundel KN Wc 23. HT 125a .1 and HT 130 .3 have ]RA₂[, the sign dotted and broken on both sides (GORILA I 215, 225), on tablets that also contain SA-RA₂. At RA₂ = /la/, unresolvable bare at n = 1 across DULAT lbš \"garment\", lbn \"incense\", lḥm \"bread/grain\", or clipped SA-RA₂. No reading."
     },
     {
       "sign": "TA₂",
@@ -304,7 +304,7 @@
         "Phaistos"
       ],
       "cross_site": false,
-      "note": "Archaic MM II Phaistos sign shaped as a three-pronged branch with dots at all three tips (PH Wc 46, PH Wc <47> / PH Zb <47>; and on PH 13a in sinistroverse ledger layout ] A 328 ← AB 180 HIDE ← 𐝃𐝃 [, GORILA I 338–339, correcting SigLA's syllabic join)—graphically identical to Cretan Hieroglyphic CH 031 (re), confirming Ferrara, Montecchi and Valério (2022, App. 2, 104: CH 031 → AB 27 = A 328). Unlike CH 031, which is purely syllabic in CHIC, MM II Phaistos uses *328 logographically with ¼ on PH Wc 46 and beside HIDE on PH 13a; the commodity remains open. No reading."
+      "note": "Archaic MM II Phaistos sign shaped as a three-pronged branch with dots at all three tips (PH Wc 46, PH Wc <47> / PH Zb <47>; and on PH 13a in sinistroverse ledger layout ] A 328 ← AB 180 HIDE ← 𐝃𐝃 [, GORILA I 338–339, correcting SigLA's syllabic join)—graphically identical to Cretan Hieroglyphic CH 031 (re), confirming Ferrara, Montecchi and Valério (2022, App. 2, 104: CH 031 → AB 27 = A 328). Unlike CH 031, which is purely syllabic in CHIC, *328 at MM II Phaistos is used logographically with ¼ on PH Wc 46 and beside HIDE on PH 13a; the commodity remains open. No reading."
     },
     {
       "sign": "*334",
@@ -449,7 +449,7 @@
         "Zakros"
       ],
       "cross_site": false,
-      "note": "ZA 1a .2 ZA 5, after NI 42½: whole, the sign dotted, the lines below vacant (GORILA I 333). On KH 22 .1 ]-ZA ends a lost word, with ]SI-ZA possible (GORILA III 55). Although Ugaritic zt / *zayt- 'olive' (DULAT 984–985) is a natural abbreviation to weigh, Zakros writes standard OLIV elsewhere (ZA 6a, 11a, 18a) and ZA is dotted on ZA 1a. No reading."
+      "note": "ZA 1a .2 ZA 5, after NI 42½: whole, the sign dotted, the lines below vacant (GORILA I 333). On KH 22 .1 ]-ZA ends a lost word, with ]SI-ZA possible (GORILA III 55). Although Ugaritic zt / *zayt- 'olive' (DULAT 984–985) is a natural abbreviation to weigh, Zakros tablets have standard OLIV elsewhere (ZA 6a, 11a, 18a) and ZA is dotted on ZA 1a. No reading."
     },
     {
       "sign": "ZO",
@@ -1191,7 +1191,7 @@
         "Haghia Triada"
       ],
       "cross_site": false,
-      "note": "HT 15 .1 DU-*123-A 684 (undotted; SigLA HT 15_5-7 classes all three signs as Syllabogram). Bulk grain-scale quantity 684 beside GRA/GRA+L3+L3 argues against a compositional 'aromatics' compound; hold for cross-word *123 syllabic-value audit alongside TA-I-*123 and A-ME-*123."
+      "note": "HT 15 .1 DU-*123-A 684 (undotted; SigLA HT 15_5-7 gives all three signs as Syllabogram). The bulk grain-scale quantity 684 beside GRA/GRA+L3+L3 is evidence against a compositional 'aromatics' compound; hold for cross-word *123 syllabic-value audit alongside TA-I-*123 and A-ME-*123."
     },
     {
       "sign": "GRA+QIf",
@@ -1575,30 +1575,6 @@
       ],
       "cross_site": false,
       "note": "ZA 5a .1: GORILA wine ligature A 593 (VIN+SU; SigLA ZA 5a_3 Logogram), parallel to SA-VIN (A 522) and ME-VIN (A 507) on ZA 15a. SU here is an opaque wine-subtype qualifier (NOT livestock 'pig'); hold without lexical gloss for SU."
-    },
-    {
-      "sign": "ZU-*22F-DI",
-      "kind": "compound",
-      "status": "component_read",
-      "components": [
-        "ZU",
-        "*22F",
-        "DI"
-      ],
-      "read_components": [
-        "ZU",
-        "*22F",
-        "DI"
-      ],
-      "frequency": 1,
-      "attestations": [
-        "HT101"
-      ],
-      "sites": [
-        "Haghia Triada"
-      ],
-      "cross_site": false,
-      "note": "Heads HT 101, before GRA+QE 40 and three oil entries; SA-RA₂ heads the next section. The goat sign *22F stands between ZU and DI, so no run of two syllabic signs is left. Salgarella notes that in Linear A only the gendered variant AB 22f is also used as a syllabogram (2020, 214), and Del Freo's phonographic signary lists AB 22f (Petrakis and Salgarella 2026, 31, Fig. 0.1, after Del Freo 2023, 81); Davis's Linear A grid sets AB 22 at pi₂, unconfirmed (2026b, 18, Table 1.3). Read as a syllabogram, AB 22f makes ZU-*22F-DI a word of three syllabic signs. It stands among the names as a personal name of unknown affiliation, and HT 101 is translated with it as an opaque heading. No reading."
     },
     {
       "sign": "VIR+[?]-*329",

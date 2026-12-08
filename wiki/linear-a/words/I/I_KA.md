@@ -12,7 +12,7 @@ confidence_score: 0.25
 reading: "ʾikkār"
 attestations: ["HT91", "HT102"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # I-KA
@@ -83,7 +83,7 @@ di Mino; CAD I/J; HALOT; Uchitel 2016b
 
 ### Note
 
-HT 91, heading grain and small rations of oil, olives, figs and wine, and HT 102 I-KA 5 in a grain ledger: ʾikkār 'farmer', Akkadian ikkaru 'plowman, farmer' (CAD I/J 49), Hebrew ʾikkār. Rival: the personal name Ikkaru (ORACC QPN). See the lexicon entry.
+HT 91, heading grain and small rations of oil, olives, figs and wine, and HT 102 I-KA 5 in a grain ledger: ʾikkār 'farmer', Akkadian ikkaru 'plowman, farmer' (CAD I/J 49), Hebrew ʾikkār. Rival: the personal name Ikkaru (ORACC QPN).
 
 ### Co-occurring lexicon words
 

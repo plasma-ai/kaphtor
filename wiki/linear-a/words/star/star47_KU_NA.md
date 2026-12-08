@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "sōkuna"
 attestations: ["ZA15a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *47-KU-NA
@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-ZA 15a .1 \*47-KU-NA SA-VIN, all four signs whole and undotted (GORILA III 183), heading a wine issue with libation portions (SI-PI-KI) and groats. With \*47 = so: sōkuna 'prefect, steward', its first vowel between ā and ō, the ā of sākinu on its way to ō. It is the name of the Phoenician god Sakun, which Sanchuniathon bears, 'Sakun grants'. Philo's Sanchuniathon names Dagon, Adodos, Asklepios, Ousoos and Sidon (Eusebius, Praep. evang. 1.10), each a name read in Linear A. One witness. See SI-KI-NE, DA-KU-NA, A-DU, A-SA-MU-NE, U-SU and SI-DI-\*301.
+ZA 15a .1 \*47-KU-NA SA-VIN, all four signs whole and undotted (GORILA III 183), heading a wine issue with libation portions (SI-PI-KI) and groats. With \*47 = so: sōkuna 'prefect, steward', its first vowel between ā and ō, the ā of sākinu on its way to ō. It is the name of the Phoenician god Sakun, which Sanchuniathon bears, 'Sakun grants'. Philo, citing Sanchuniathon, names Dagon, Adodos, Asklepios, Ousoos and Sidon (Eusebius, Praep. evang. 1.10), each a name read in Linear A. One witness. See SI-KI-NE, DA-KU-NA, A-DU, A-SA-MU-NE, U-SU and SI-DI-\*301.
 
 ### Cognates
 

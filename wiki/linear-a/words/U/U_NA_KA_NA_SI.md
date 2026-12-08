@@ -12,7 +12,7 @@ confidence_score: 0.92
 reading: "wannā kanāsī / winnā kanāsī"
 attestations: ["IOZa2", "IOZa9", "KOZa1", "PKZa8", "PKZa27", "SYZa2", "TLZa1"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # U-NA-KA-NA-SI
@@ -41,13 +41,13 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-Fourth in the libation formula, between JA-SA-SA-RA-ME and I-PI-NA-MA, where the prayer turns from the dedicant to the gathered community. Written in full on KO Za 1 and SY Za 2. TL Za 1 and PK Za 8 keep all five signs and break after SI. Restored or partial on IO Za 2, IO Za 9 and PK Za 27; IO Za 2 keeps only SI, the five restored signs filling its five missing flutes (GORILA V 18–19; Karetsou, Godart and Olivier 1985, 127). SY Za 3 keeps \]-KA-NA-\[ in the slot.
+Fourth in the libation formula, between JA-SA-SA-RA-ME and I-PI-NA-MA, where the prayer turns from the dedicant to the gathered community. KO Za 1 and SY Za 2 have it whole, and TL Za 1 and PK Za 8 keep all five signs and break after SI. IO Za 9 and PK Za 27 keep U-NA-KA-\[. IO Za 2 keeps only SI, and GORILA V has U-NA-KA-NA restored from the formula (18–19). With the ME of JA-SA-SA-RA-ME these four signs fill exactly the five missing flutes (Karetsou, Godart and Olivier 1985, 127). SY Za 3 keeps \]-KA-NA-\[ in the slot (Thomas 2020, 20).
 
-U-NA is wannā 'and behold', Ugaritic wn from \*wa-hanna/u, the Hebrew wə-hinnē (Lipiński 1997, §27.25); the alphabetic spelling leaves the vowels open, and winnā is the rival. Ugaritic also writes w hn 'and behold' (KTU 1.14 III 14), and Amarna sets the presentative before a 1cs noun, annû arnuya 'behold my crime' (EA 253:18; Rainey 1996, 1:175). Ugaritic w- runs on without a divider 413 times in 435 (Crellin 2022, 163), as U-NA does here. KA-NA-SI is kanāsī, the G verbal noun of √k-n-s 'gather' with the 1cs suffix -ī, 'my gathering', agreeing with the 1cs A- of formula position one. SI writes s and the hushed š alike, so KA-NA-SI also reads kanāšī, with the š of Aramaic knaš 'gather' and knāš 'gathering'.
+U-NA is wannā 'and behold', Ugaritic wn from \*wa-hanna/u, the Hebrew wə-hinnē (Lipiński 1997, §27.25). The Ugaritic scribes wrote wn without vowels, so winnā, from Watson's \*wa-hinnV (Tropper 2000, §33.142.23), is the rival vocalization. Beside wn stands w hn 'and behold' (KTU 1.14 III 14), and an Amarna letter has the presentative before a 1cs noun, annû arnuya 'behold my crime' (EA 253:18; Rainey 1996, 1:175). In Crellin's count, Ugaritic scribes set no divider after w- 413 times in 435 (2022, 163), and none follows U-NA on any vessel. KA-NA-SI is kanāsī, the G verbal noun of √k-n-s 'gather' with the 1cs suffix -ī, 'my gathering', agreeing with the 1cs A- of formula position one. Since both sibilants are spelled with the S-series, the word could be vocalized kanāsī or kanāšī.
 
-Rendsburg reads Ugaritic wn as w- 'and' with suffixed -n, 'and indeed' (Ugaritic Dictionary, forthcoming), the enclitic -n that Tropper relates to the energic of the verb (Tropper 2000, §§33.142.23, 89.1); DULAT files wn under the emphatic w (DULAT 929). So read, U-NA-KA-NA-SI is wanna kanāsī 'And indeed, \[this is\] my gathering!', like Yariḫ's wn ʿn ʿmn nkl ḫtny 'and indeed, see, with Nikkal is my marriage' (KTU 1.24:31). wn appears only in the literary texts, as elevated language (Rendsburg), and the formula is liturgy.
+Rendsburg reads Ugaritic wn as w- 'and' with suffixed -n, 'and indeed'. Since wn appears only in the literary texts, he takes it for a feature of elevated language (Ugaritic Dictionary, forthcoming), and the formula is liturgy. Tropper relates that enclitic -n to the energic morphemes of the verb (2000, §§33.142.23, 89.1), and DULAT has wn under w, the 'declarative and emphatic functor', from w + (h)n (929). So read, U-NA-KA-NA-SI is wanna kanāsī 'And indeed, \[this is\] my gathering!', like Yariḫ's wn ʿn ʿmn nkl ḫtny 'and indeed, see, with Nikkal is my marriage' (KTU 1.24:31–32).
 
-Rivals: Syriac knšy 'gather!' (Peshitta Jer 10:17); kanāšī 'my submission' (√k-n-š, Akk. kanāšu 'bow down'; Amorite ka-na-šum, ka-ni-šum, Ebla gi-ne-su-um, GlOS 1, 313), the sense of Arabic ʾislām 'submission' (Q 3:19). Cf. Ku-nu-sha, Knossos in Amenhotep III's list of Aegean names (Astour 1966, 313, 315), a K-N-S/Š skeleton (di Mino, Ya Diktu). See U-NA, U-NA-RU-KA-NA-SI, U-NA-RU-KA-NA-TI.
+Cf. Ku-nu-sha, Knossos in Amenhotep III's list of Aegean names, whose last consonant Astour sets beside Semitic "true" shin (1966, 313, 315), a K-N-S/Š skeleton (di Mino, Ya Diktu). See U-NA, U-NA-RU-KA-NA-SI, U-NA-RU-KA-NA-TI.
 
 ### Cognates
 
@@ -61,7 +61,7 @@ Rivals: Syriac knšy 'gather!' (Peshitta Jer 10:17); kanāšī 'my submission' (
 
 ### Source
 
-di Mino; Lipiński 1997; GlOS 1; Rendsburg, Ugaritic Dictionary; Tropper 2000; DULAT; Crellin 2022; Rainey 1996; Karetsou, Godart and Olivier 1985; GORILA V; Astour 1966
+di Mino; Lipiński 1997; Rendsburg, Ugaritic Dictionary; Tropper 2000; DULAT; Crellin 2022; Rainey 1996; Karetsou, Godart and Olivier 1985; GORILA V; Thomas 2020; Astour 1966
 
 ### Review
 

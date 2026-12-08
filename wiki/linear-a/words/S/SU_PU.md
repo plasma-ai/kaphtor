@@ -12,7 +12,7 @@ confidence_score: 0.85
 reading: "suppu"
 attestations: ["HT31"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T05:48:37Z
 ---
 
 # SU-PU
@@ -41,11 +41,11 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-HT 31, the vessel tablet, writes the word into a vessel sign: \*415-VS-SU-PU 10, beside \*416-VS-KA-RO-PA₃ 10 (the jar, Akkadian karpu) and \*402-VS-QA-PA₃ 10. \*415 draws a deep, round-bodied vessel on a short stem and foot: the bowl, beside the jar and the goblet.
+On HT 31, the vessel tablet, the scribe wrote SU-PU into a vessel sign: \*415-VS-SU-PU 10, beside \*416-VS-KA-RO-PA₃ 10 (the jar, Akkadian karpu) and \*402-VS-QA-PA₃ 10. Sign \*415 is a deep, round-bodied vessel on a short stem and foot—the bowl, beside the jar and the goblet.
 
-suppu 'bowl, basin', a culture word from Ebla to Hatti. Ebla zu-bù /supp/ (GlOS 2, 203) and Hittite zuppa- 'a silver vessel' (DULAT 753) keep the u that SU-PU writes, while Hebrew sap (HALOT 762), Ugaritic sp (DULAT 753), Mari sà-ap-pu (GlOS 2, 203) and Akkadian šappu (CAD Š/1 479) have a. Ugarit counts its bowls by the piece, as HT 31 does: arbʿ spm 'four bowls' (KTU 2.87:6). Akkadian šappu is set on a stand and used for libations (CAD Š/1 479), as \*415 stands on its foot.
+suppu 'bowl, basin' is a culture word from Ebla to Hatti. Its u vowel matches Ebla zu-bù /supp/ (GlOS 2, 203) and Hittite zuppa- 'a silver vessel' (DULAT 753), whereas Hebrew sap (HALOT 762), Ugaritic sp (DULAT 753), Mari sà-ap-pu (GlOS 2, 203), and Akkadian šappu (CAD Š/1 479) have a. As on HT 31, Ugaritic scribes counted these bowls by the piece: arbʿ spm 'four bowls' (KTU 2.87:6). An Akkadian šappu was set on a stand for libations (CAD Š/1 479), just as \*415 stands on its foot.
 
-Gordon read su-pu with Hebrew sap, Ugaritic sp and Akkadian šappu (EML §115). Ventris and Chadwick 1956, 323 found in HT 31's vessel names that "the difference of language is obvious"; Stieglitz 1971, 110 and Woudhuizen 2016, 223 keep the Semitic vessel name, and HALOT 762, DULAT 753 and GlOS 2, 203 enter Minoan su-pu in the set. Duhoux finds it plausible that su-pu and Greek σιπύη 'bin' are both of Semitic origin, and credits the comparison to Gordon 1957, 125 (Duhoux 2002, 56–57). One attestation. See SU-PU₂-\*188.
+Gordon connected su-pu with Hebrew sap, Ugaritic sp, and Akkadian šappu (EML §115). Ventris and Chadwick (1956, 323) remarked of HT 31's vessel names that "the difference of language is obvious"; Stieglitz (1971, 110) and Woudhuizen (2016, 223) keep the Semitic vessel name, and the editors of HALOT 762, DULAT 753, and GlOS 2, 203 all list Minoan su-pu in the set. Duhoux considers it plausible that su-pu and Greek σιπύη 'bin' are both of Semitic origin, crediting the comparison to Gordon 1957, 125 (Duhoux 2002, 56–57). One attestation. See SU-PU₂-\*188.
 
 ### Cognates
 

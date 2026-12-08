@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/A_SA
 title: "A-SA (042-019)"
-desc: "Cretan Hieroglyphic word A-SA [042-019], Tier 2 CANDIDATE: opening segment of the Archanes formula, or short seal stem."
+desc: "Cretan Hieroglyphic word A-SA [042-019], Tier 2 CANDIDATE: the first half of Yasharan (a-sa | sa-ra-ne), also written alone."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "candidate"]
 kind: "cretan_hieroglyphic_word"
 form: "A-SA"
 tier: 2
 confidence: "CANDIDATE"
 confidence_score: 0.5
-reading: "ʾaša / *a-sa"
+reading: "ʾašša-"
 attestations: 16
 status: "CANDIDATE"
 created: 2026-12-03T00:51:40Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-09T20:12:21Z
 ---
 
 # A-SA (042-019)
@@ -30,35 +30,29 @@ updated: 2026-12-07T03:27:58Z
 | Headword | A-SA |
 | CH sequence | `042-019` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_042\|CH_042]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_019\|CH_019]]) |
 | Sign-value basis | 042=a PROBABLE; 019=sa PROBABLE |
-| Proposed reading | ʾaša / \*a-sa |
-| Meaning | opening segment of the Archanes formula, or short seal stem |
+| Proposed reading | ʾašša- |
+| Meaning | the first half of Yasharan (a-sa \| sa-ra-ne), also written alone |
+| Root | y-š-r |
+| Proto-Semitic | \*yašar- (ID 1446) |
 | Tier / Confidence | Tier 2 (CANDIDATE, score 0.5) |
 | Semantic field | ritual |
-| Language layer / family | Minoan / Semitic / Semitic / Aegean ritual |
+| Language layer / family | Semitic / Semitic |
 
 ## Cognates & primary sources
 
 | Language | Citation |
 |---|---|
-| Linear A | Opening stem of A-SA-SA-RA-ME; cf. A-SA-RA₂ |
-
-## Symmetric multi-family rivals
-
-| Family | Assessment |
-|---|---|
-| Luwian | Short 2-syllable stem (non-diagnostic) |
-| Hurrian | Short 2-syllable stem |
-| Egyptian | Short 2-syllable stem |
+| Hebrew | Yəšurûn 'Jeshurun' (HALOT 450) |
+| Ugaritic | yšr (I) 'uprightness, lawfulness' (DULAT 973) |
 
 ## Linear A parallels
 
-[[wiki/linear-a/inscriptions/IO/IOZa/IOZa2|IOZa2]], [[wiki/linear-a/inscriptions/PK/PKZa/PKZa11|PKZa11]].
+[[wiki/linear-a/words/A/A_SA|A-SA]], the opening of ʾaššaram ([[wiki/linear-a/inscriptions/SAM/SAMWa/SAMWa1|SAM Wa 1]]), [[wiki/linear-a/words/A/A_SA_SA_RA_ME|A-SA-SA-RA-ME]] 'in righteousness' ([[wiki/linear-a/inscriptions/IO/IOZa/IOZa2|IO Za 2]], [[wiki/linear-a/inscriptions/PK/PKZa/PKZa11|PK Za 11]]).
 
 ## Attestations
 
 | Inscription | Site | Object | Material | Face | Sequence |
 |---|---|---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/ARCHANES_FORMULA\|ARCHANES_FORMULA]] | Archanes/Phourni (4), Knossos (1), Moni Odigitria (1) |  |  |  | `042-019` |
 | [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_134\|CHIC_134]] | Knossos |  |  | a | `042-019` |
 | [[wiki/aegean/cretan-hieroglyphic/inscriptions/SAM/CHIC_135\|CHIC_135]] | Samothrace |  |  | a | `042-019` |
 | [[wiki/aegean/cretan-hieroglyphic/inscriptions/SAM/CHIC_136\|CHIC_136]] | Samothrace |  |  | a | `042-019` |
@@ -74,9 +68,10 @@ updated: 2026-12-07T03:27:58Z
 | [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_313\|CHIC_313]] | Moni Odigitria |  |  | alpha | `042-019` |
 | [[wiki/aegean/cretan-hieroglyphic/inscriptions/ARKH/CHIC_315\|CHIC_315]] | Archanes (Phourni) |  |  | I | `042-019` |
 | [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CR_S_1_1_007\|CR_S_1_1_007]] | Crete (provenance unknown) |  |  | base | `042-019` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/KN_S_4_4_001\|KN_S_4_4_001]] | Knossos |  |  | alpha1 | `042-019` |
 
 ## Notes
 
-Sixteen attestations on seals, roundels and nodules from Archanes, Knossos, Gouves, Moni Odigitria and Samothrace (CHIC_134–137, matching Linear A SAM Wa 1). On Archanes ivory bar seal CHIC_315 it stands alone on face I opposite sa-ra-ne on face H; on prism CHIC_301 it takes -re (042-019-031 a-sa-re).
+Facing sa-ra-ne on another face or register on nine CHIC seals and KN S (4/4) 01, as on the Archanes ivory bar CHIC_315 (I, H). Alone on the Knossos pendant CHIC_134, the Samothrace impressions CHIC_135–137, which CHIC (1996, 193) takes as "sans doute partie de 042-019/019-095-052", the cylinder CHIC_201 and the Petschaft CR S (1/1) 07.
 
 <!-- END kaphtor:record -->

@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "Tati-te"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # TA₂-TI-TE
@@ -39,7 +39,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-PK 1 .3 TA₂-TI-TE 1, whole and undotted, before O-KA-MI-ZA-SI-I-NA, in a roster of names each counted 1 (GORILA I 281). ta-ti-te: Nuzi Ta-ti beside Tatip-tešup (NPN 150), with -te for -tešup (NPN 264), 'Teššup loved'. Ugarit shortens the same way, Uri-Te for Uri-Teššub (Malbran-Labat and Roche 2007, 64 f., in Burlingame 2020, 204 n. 31). TA₂ writes a t-, its vowel open. One witness.
+PK 1 .3 TA₂-TI-TE 1, whole and undotted, before O-KA-MI-ZA-SI-I-NA, in a roster of names each counted 1 (GORILA I 281). ta-ti-te: Nuzi Ta-ti beside Tatip-tešup (NPN 150), with -te for -tešup (NPN 264), 'Teššup loved'. At Ugarit the same shortening occurs, Uri-Te for Uri-Teššub (Malbran-Labat and Roche 2007, 64 f., in Burlingame 2020, 204 n. 31). TA₂ writes a t-, its vowel open. One witness.
 
 ### Cognates
 

@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "ʾasāra"
 attestations: ["HT89"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # A-SA-RA₂
@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-HT89 A-SA-RA₂ · \*307 (dubur 'sanctuary') heads five personnel classes, KU-RO 87, then rations of cyperus, figs and wine. Written as one group, with no divider or space between A and SA (GORILA I 141). A-SA-RA₂ writes ʾasāra with the vowels of Ebla ʔa₅-za-ru₁₂ ʔas(ā)r 'locked house' (GlOS 1, 46): the sanctuary's work-house, named over the classes it holds, as VIR+\*307 names sanctuary personnel. Its staff are of the kind of the asirū of Alalakh VII, bonded household staff in grain-delivery lists (Niedorf 2008, 80 n. 305), and DULAT reads a goddess of captives in Ugarit's cult, ỉlt ảsrm, who receives a ram (KTU 1.39:11; DULAT 111); Pardee leaves asrm unexplained (2000, 66, 967); in the Mesha inscription the cutting for Qarḥoh is cut bʾsr\[y\] yšrʾl 'by means of the prisoners of Israel' (Mesha 25–26); cf. the Gibeonites made hewers of wood and drawers of water for the house of God (Josh 9:23, 27) and the captives given to the Levites (Num 31:47); compare MA-I-MI, TA-RA. Rivals: ʾasīr- 'captives' (Ug. åsr, said of Baal as Yamm's 'prisoner', KTU 1.2 I 37, Tugendhaft 2018, 97 n. 26; Akk. asīru), which wants SI for /sī/; the name Ug. ảsr(n), Linear B a-sa-ro (DULAT 111); A + SA-RA₂ 'concerning the queen', A as abbreviated Akkadian aššum (EA 287:34; Huehnergard 2008: 285, 399), a cut the tablet does not mark. One witness.
+HT89 A-SA-RA₂ · \*307 (dubur 'sanctuary') heads five personnel classes, KU-RO 87, then rations of cyperus, figs and wine. Written as one group, with no divider or space between A and SA (GORILA I 141). A-SA-RA₂ writes ʾasāra with the vowels of Ebla ʔa₅-za-ru₁₂ ʔas(ā)r 'locked house' (GlOS 1, 46): the sanctuary's work-house, named over the classes it holds, as VIR+\*307 denotes sanctuary personnel. Its staff are of the kind of the asirū of Alalakh VII, bonded household staff in grain-delivery lists (Niedorf 2008, 80 n. 305), and DULAT reads a goddess of captives in Ugarit's cult, ỉlt ảsrm, who receives a ram (KTU 1.39:11; DULAT 111); Pardee leaves asrm unexplained (2000, 66, 967); in the Mesha inscription the cutting for Qarḥoh is cut bʾsr\[y\] yšrʾl 'by means of the prisoners of Israel' (Mesha 25–26); cf. the Gibeonites made hewers of wood and drawers of water for the house of God (Josh 9:23, 27) and the captives given to the Levites (Num 31:47); compare MA-I-MI, TA-RA. Rivals: ʾasīr- 'captives' (Ug. åsr, said of Baal as Yamm's 'prisoner', KTU 1.2 I 37, Tugendhaft 2018, 97 n. 26; Akk. asīru), which requires SI for /sī/; the name Ug. ảsr(n), Linear B a-sa-ro (DULAT 111); A + SA-RA₂ 'concerning the queen', A as abbreviated Akkadian aššum (EA 287:34; Huehnergard 2008: 285, 399), a cut the tablet does not mark. One witness.
 
 ### Cognates
 

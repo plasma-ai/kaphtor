@@ -4,7 +4,7 @@ title: "Hypothetical Test D′: Post-Registration Sensitivity Study (n = 8 → 1
 desc: "Exploratory post-registration sensitivity study quantifying how Test D's pairwise Bayes factors scale from 8 to 9–13 pre-linguistic anchors (zero KA-PA inflation) under anchors_d.py's 100% frozen synsets, without altering signed Test D."
 tags: [linear-a, kernel-d, anchors, sensitivity, exploratory]
 created: 2026-11-27T10:46:00Z
-updated: 2026-11-27T11:08:00Z
+updated: 2026-12-13T05:48:54Z
 ---
 
 # Hypothetical Test D′: Post-Registration Sensitivity Study (n = 8 → 13 Anchors)
@@ -82,4 +82,4 @@ Key mechanisms confirmed by per-anchor decomposition:
 - **Within the tested closed model space** (`semitic`, `greek`, `anatolian`, `hurrian`, conditioned on Linear B sign values), `D_BASE_8` (`~794k : 1`) already exceeds `99.987%` pairwise (`> 99.99%` under uniform 4-way rival priors) from a `1%` prior, and `D_STRICT_9` (`~1.58M : 1`) through `D_EXT_13_POTO` (`~7.97M : 1`) exceed `99.99%` even under worst-case pairwise priors.
 - **Why signed Test D stays frozen at `n = 8`:**
   1. **Pre-registration integrity:** Altering the signed primary anchor list post hoc invites moving-the-goalposts criticism. Publishing `sensitivity_d_prime.py` as a separate exploratory sensitivity reference leaves `anchors_d.py` and `SIGNATURE.txt` untouched.
-  2. **Model-assumption ceiling, not sample-size ceiling:** Above `~1,000 : 1`, further multiplication of a curated pairwise likelihood ratio does not answer the remaining non-random critiques—curated-synset bias, loanword borrowing, sign-value error, or an unattested extinct isolate. Those critiques are instead answered directly by **zero-curation [[models/language-id-kernel/kernels/j-auto-anchors|Test J]]** (`LA_DEDUP_9` `p_concept = 0.00390`; `LA_DEDUP_12` `p_concept = 0.00180`), **lexicon-free [[models/language-id-kernel/kernels/i-morphology|Test I]]** (`p_M = 0.00360` GORILA / `0.00200` SigLA; orthogonal Fisher with `LA_DEDUP_9` = **`1 in 5,850`**), and **[[models/language-id-kernel/kernels/l-homomorph|Test L]]** corruption stress-tests.
+  2. **Model-assumption ceiling, not sample-size ceiling:** Above `~1,000 : 1`, further multiplication of a curated pairwise likelihood ratio does not answer the remaining non-random critiques—curated-synset bias, loanword borrowing, sign-value error, or an unattested extinct isolate. Those critiques are instead answered directly by **zero-curation [[models/language-id-kernel/kernels/j-auto-anchors|Test J]]** (`LA_DEDUP_9` `p_concept = 0.01310`; `LA_DEDUP_12` `p_concept = 0.00690`), **lexicon-free [[models/language-id-kernel/kernels/i-morphology|Test I]]** (`p_M = 0.00360` GORILA / `0.00200` SigLA; orthogonal Fisher with `LA_DEDUP_9` = **`1 in 1,930`**), and **[[models/language-id-kernel/kernels/l-homomorph|Test L]]** corruption stress-tests.

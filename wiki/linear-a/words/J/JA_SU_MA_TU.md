@@ -12,7 +12,7 @@ confidence_score: 0.55
 reading: "yā Šumāt"
 attestations: ["SYZa2"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # JA-SU-MA-TU
@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-JA SU-MA-TU: JA is the vocative yā, as JA-DI-KI-TU /yā Diqqitu/ in the same formula position. Huffmon lists Amorite sumat- as an unexplained name element and reports Birot's proposal that it is a plural of sum- ‘name (&gt; posterity)’: \*šum- with \*-āt gives Šumāt. SU-MA-TU writes /šu-mā-t/, TU carrying a dead vowel after final /t/ and the long vowel unmarked. Amorite has the element in Šumat-Yaraḥ, Šumat-ʾIlī, Šumatān and Šumatānum (Gelb 1980, nos. 5581–5582, 5588–5589; Huffmon 1965, 57, 247–249, 252). GORILA V 64–65 and Davis (2026b, 207–8) read the next sign as OLIV, giving yā Šumāt \| OLIV 1; Duhoux (1992, 78) and Finkelberg (1990, 64) read syllabic RE, which would lengthen the name; Facchetti keeps the logogram, the oil sign standing on the next line (2003, 92). The slot names the deity addressed, and Phoenician makes 'Name' divine in Astarte-Šembaal, Ug. ʿṯtrt šm bʿl (Krahmalkov 2000, 392), and Šem-ʾIl 'Il is the Name' (468). Weak point: no held form names a deity Šumāt; the element stands only in Amorite personal names. See SI-MA.
+JA SU-MA-TU: JA is the vocative yā, as JA-DI-KI-TU /yā Diqqitu/ in the same formula position. Huffmon lists Amorite sumat- as an unexplained name element and reports Birot's proposal that it is a plural of sum- ‘name (&gt; posterity)’: \*šum- with \*-āt gives Šumāt. SU-MA-TU writes /šu-mā-t/, TU carrying a dead vowel after final /t/ and the long vowel unmarked. Amorite has the element in Šumat-Yaraḥ, Šumat-ʾIlī, Šumatān and Šumatānum (Gelb 1980, nos. 5581–5582, 5588–5589; Huffmon 1965, 57, 247–249, 252). GORILA V 64–65 and Davis (2026b, 207–8) read the next sign as OLIV, giving yā Šumāt \| OLIV 1; Duhoux (1992, 78) and Finkelberg (1990, 64) read syllabic RE, which would lengthen the name; Facchetti keeps the logogram, the oil sign standing on the next line (2003, 92). The slot holds the name of the deity addressed, and in Phoenician 'Name' is deified in Astarte-Šembaal, Ug. ʿṯtrt šm bʿl (Krahmalkov 2000, 392), and Šem-ʾIl 'Il is the Name' (468). Weak point: no held form attests a deity Šumāt; the element stands only in Amorite personal names. See SI-MA.
 
 ### Cognates
 
@@ -71,7 +71,7 @@ di Mino; Birot, TEM III, p. 29, apud Huffmon 1965, p. 252; Gelb 1980; Facchetti 
 
 ### Note
 
-SY Za 2 JA-SU-MA-TU-OLIV 1, after A-TA-I-\*301-WA-JA. See the lexicon entry. One witness.
+SY Za 2 JA-SU-MA-TU-OLIV 1, after A-TA-I-\*301-WA-JA. One witness.
 
 ### Co-occurring lexicon words
 

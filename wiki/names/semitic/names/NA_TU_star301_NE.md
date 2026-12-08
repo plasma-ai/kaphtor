@@ -8,7 +8,7 @@ form: "NA-TU-*301-NE"
 reading: "natūnān"
 attestations: ["SKOZc1"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # NA-TU-*301-NE
@@ -36,9 +36,9 @@ updated: 2026-11-11T23:39:03Z
 
 ## Note
 
-SKO Zc 1, painted under the rim of a chalice from the Skoteino cave, where the cult 'involved drinking as many chalices, cups and conical cups suggest' (Perna, Kanta and Tyree 2005, 321). The edition prints \]vest. , AB 06-AB 69-A 301-AB 24\[ with TU and \*301 dotted, a trace and a probable divider before NA and a break after NE, and calls the direction of reading arbitrary (325 and n. 6).
+SKO Zc 1, painted under the rim of a chalice from the Skoteino cave, where the cult 'involved drinking as many chalices, cups and conical cups suggest' (Perna, Kanta and Tyree 2005, 321). The edition prints \]vest. , AB 06-AB 69-A 301-AB 24\[ with TU and \*301 dotted, a trace and a probable divider before NA and a break after NE; the editors call the direction of reading arbitrary (325 and n. 6).
 
-natūnān 'the dedicated one': na-tū-nā-n(e), \*301 writing na and the final E dead; the qatūl passive participle of √n-t-n 'to give' with -ān, TU for the ū. Hebrew calls the Levites nətunîm, 'given to YHWH, to do the service of the tent' (Num 3:9; 18:6), and nātîn is 'given as a gift', one bound to the temple (Ezra 2:43; 8:20; 1 Chr 9:2; HALOT 732), an institution traced to the Gibeonites (Josh 9:27); Hatra has ntynʾ as a king's epithet (DNWSI 766). Ugarit has the class, spr ytnm 'register of the ytnm' (KTU 4.93:1), and ytnt 'gift, offering' (KTU 1.14 III 31; DULAT 977); Amorite names keep natūn 'given' (Gelb 1980, nos. 5014, 2756). Ug. ntn, ttn /tatinū/ 'to give', BH nātan (Huehnergard 2012, 52; App. C, 6–7).
+natūnān 'the dedicated one': na-tū-nā-n(e), \*301 writing na and the final E dead; the qatūl passive participle of √n-t-n 'to give' with -ān, TU for the ū. In Hebrew the Levites are called nətunîm, 'given to YHWH, to do the service of the tent' (Num 3:9; 18:6), and nātîn is 'given as a gift', one bound to the temple (Ezra 2:43; 8:20; 1 Chr 9:2; HALOT 732), an institution traced to the Gibeonites (Josh 9:27); Hatra has ntynʾ as a king's epithet (DNWSI 766). Ugarit has the class, spr ytnm 'register of the ytnm' (KTU 4.93:1), and ytnt 'gift, offering' (KTU 1.14 III 31; DULAT 977); Amorite names keep natūn 'given' (Gelb 1980, nos. 5014, 2756). Ug. ntn, ttn /tatinū/ 'to give', BH nātan (Huehnergard 2012, 52; App. C, 6–7).
 
 Weak point: one witness, with two dotted signs and a break after NE. Rival: nātānān 'the giver', the qātāl active participle with -ān, a title of the Goddess at a cave sanctuary, beside A-TA-NA-TE ʾAtanat 'She-who-gives' (√y-t-n). One attestation. See MA-TI-TI.
 

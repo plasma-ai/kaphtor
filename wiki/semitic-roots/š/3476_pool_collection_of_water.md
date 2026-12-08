@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "3476"
 created: 2026-10-25T06:28:07Z
-updated: 2026-10-25T06:28:07Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *šwṭ: 'pool, collection of water'
@@ -37,6 +37,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-Geez soṭa 'to pour, spill, empty' (LGz. 521) is the verb; LGz. 521 also compares Hebrew šōṭ, which HALOT 1441 calls a questionable lexeme. Not K0540 \*šVwVṭ- 'whip'.
+Geez soṭa 'to pour, spill, empty' (LGz. 521) is the verb; LGz. 521 also compares Hebrew šōṭ, which the HALOT editors call a questionable lexeme (HALOT 1441). Not K0540 \*šVwVṭ- 'whip'.
 
 <!-- END kaphtor:record -->

@@ -12,7 +12,7 @@ confidence_score: 0.65
 reading: "(logogram)"
 attestations: ["PH(?)31a", "PH(?)31b"]
 created: 2026-11-12T00:26:03Z
-updated: 2026-11-12T00:26:03Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *21M
@@ -39,7 +39,7 @@ updated: 2026-11-12T00:26:03Z
 
 ### Note
 
-The ram, on the Phaistos pair alone among whole tokens: PH(?) 31a counts it after a name (MA-DI \*21M 1) and again after KU-RO (\*21M 5, then \*21F 3), ram and ewe as a pair, and PH(?) 31b counts it beside the goats. GORILA lists sign 21m on PH(?) 31a.2.4, b.3.4.5 and ZA 22.2, where it is broken (V 177). The sign of HT 20, HT 64, KH 6 and KN Wc 29 is 22m, the he-goat (V 178). Linear B keeps the pair as OVISᵐ and OVISᶠ. Cf. Heb. ʾayil 'ram' (HALOT 40). Weak point: no witness spells the word.
+The ram, on the Phaistos pair alone among whole tokens: PH(?) 31a counts it after a name (MA-DI \*21M 1) and again after KU-RO (\*21M 5, then \*21F 3), ram and ewe as a pair, and PH(?) 31b counts it beside the goats. GORILA lists sign 21m on PH(?) 31a.2.4, b.3.4.5 and ZA 22.2, where it is broken (V 177). The sign of HT 20, HT 64, KH 6 and KN Wc 29 is 22m, the he-goat (V 178). Linear B keeps the pair as OVISᵐ and OVISᶠ. Cf. Heb. ʾayil 'ram' (HALOT 40). Weak point: the word is nowhere spelled out.
 
 ### Cognates
 

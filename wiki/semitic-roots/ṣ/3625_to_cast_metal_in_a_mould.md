@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "3625"
 created: 2026-10-26T14:26:59Z
-updated: 2026-10-26T14:26:59Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *ṣwɣ: 'to cast (metal) in a mould'
@@ -36,6 +36,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-Hebrew ʿ answers Arabic ġ (\*ɣ); HALOT 1042 sets the noun, a hapax (2 Chr 3:10), under \*ṣwʿ. Arabic ṣāʾiġ is the goldsmith (Lane 1747).
+Hebrew ʿ corresponds to Arabic ġ (\*ɣ); HALOT 1042 sets the noun, a hapax (2 Chr 3:10), under \*ṣwʿ. Arabic ṣāʾiġ is the goldsmith (Lane 1747).
 
 <!-- END kaphtor:record -->

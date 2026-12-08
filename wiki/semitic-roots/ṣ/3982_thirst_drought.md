@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "3982"
 created: 2026-11-03T03:29:48Z
-updated: 2026-11-03T03:29:48Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *ṣhy: 'thirst; drought'
@@ -35,6 +35,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-Al-Jallad (2026, 147) compares Syriac ṣhy, ṣhyʾ (ṣhē, ṣahyā) 'thirst' (CAL, s.v. ṣhy n.) and Aramaic ṣhy 'to be thirsty' (CAL, s.v. ṣhy v.). HALOT 1018 sets Syriac ṣhā 'to be thirsty' beside Jewish Aramaic ṣḥy 'to be thirsty', ṣḥyʾ 'drought' and Hebrew ṣiḥeh 'parched', which have ḥ; Safaitic keeps h and ḥ apart and writes h.
+Al-Jallad (2026, 147) compares Syriac ṣhy, ṣhyʾ (ṣhē, ṣahyā) 'thirst' (CAL, s.v. ṣhy n.) and Aramaic ṣhy 'to be thirsty' (CAL, s.v. ṣhy v.). HALOT 1018 sets Syriac ṣhā 'to be thirsty' beside Jewish Aramaic ṣḥy 'to be thirsty', ṣḥyʾ 'drought' and Hebrew ṣiḥeh 'parched', which have ḥ; in Safaitic, h and ḥ remain distinct, and the root is written with h.
 
 <!-- END kaphtor:record -->

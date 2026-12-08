@@ -8,7 +8,7 @@ form: "I-KA"
 reading: "ʾikkār"
 attestations: ["HT91", "HT102"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # I-KA
@@ -40,7 +40,7 @@ HT 91 opens with I-KA over grain and small rations of oil, olives, figs and wine
 
 ## As a name
 
-HT 91, heading grain and small rations of oil, olives, figs and wine, and HT 102 I-KA 5 in a grain ledger: ʾikkār 'farmer', Akkadian ikkaru 'plowman, farmer' (CAD I/J 49), Hebrew ʾikkār. Rival: the personal name Ikkaru (ORACC QPN). See the lexicon entry.
+HT 91, heading grain and small rations of oil, olives, figs and wine, and HT 102 I-KA 5 in a grain ledger: ʾikkār 'farmer', Akkadian ikkaru 'plowman, farmer' (CAD I/J 49), Hebrew ʾikkār. Rival: the personal name Ikkaru (ORACC QPN).
 
 ## Cognates
 

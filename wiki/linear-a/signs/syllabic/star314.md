@@ -10,7 +10,7 @@ sign_number: "A314"
 status: "proposed"
 value: "ḥa"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *314
@@ -23,7 +23,7 @@ updated: 2026-10-24T16:17:50Z
 
 **Status: proposed.** A proposed value.
 
-Evidence: ḤA reads all four words: \*314-TA-MA ḥatam 'seal' (PH Wc 38), KA-\*314-SI kaḥsi 'chair' (PH Wc 37; Egyptian group writing ka-ḥ-si), RA-\*314-RA Raḥal 'Ewe' (HT Wc 3006) and DU-\*314-RE ḏū har 'the One of the mountain' (KO Za 1). The rival, bu as a variant of PU₂ (DU-\*314-RE in the slot of DU-PU₂-RE), leaves RA-\*314-RA without a reading; \*314 is three wavy strokes on KO Za 1 and at Phaistos, PU₂ three crossed prongs; the two signs share no document
+Evidence: ḤA yields readings for all four words: \*314-TA-MA ḥatam 'seal' (PH Wc 38), KA-\*314-SI kaḥsi 'chair' (PH Wc 37; Egyptian group writing ka-ḥ-si), RA-\*314-RA Raḥal 'Ewe' (HT Wc 3006) and DU-\*314-RE ḏū har 'the One of the mountain' (KO Za 1). Under the rival, bu as a variant of PU₂ (DU-\*314-RE in the slot of DU-PU₂-RE), RA-\*314-RA has no reading; \*314 is three wavy strokes on KO Za 1 and at Phaistos, PU₂ three crossed prongs; the two signs share no document
 
 ## Phonetic value
 
@@ -38,8 +38,8 @@ Evidence: ḤA reads all four words: \*314-TA-MA ḥatam 'seal' (PH Wc 38), KA-\
 
 | Value | Confidence | Evidence |
 |---|---|---|
-| /ḫa/ | 0.50 | The sign does not tell ḥ from ḫ or h: Raḥal answers Akkadian laḫru, DU-\*314-RE writes har; ARKH3b \[…\]-PI-\*314(?) is broken at its start and does not independently attest Luwian piḫa- |
-| /pu/ | 0.30 | Rival: a variant of PU₂ (BU), DU-\*314-RE (KOZa1) = DU-PU₂-RE dubur 'sanctuary' (PKZa15, HTZb160); it leaves RA-\*314-RA unread, and the sign's shape is not PU₂'s; Facchetti (1999, 132), Owens (1999), Valério, Davis (2013, 44 n. 46), Thomas (2020, 8); Younger transcribes \*314 as PU₃; Soldani 2013 (46 n. 3): A314 'sostituisce forse A29' in du-bu-re |
+| /ḫa/ | 0.50 | The sign writes ḥ, ḫ and h alike: Raḥal corresponds to Akkadian laḫru, and DU-\*314-RE writes har; ARKH3b \[…\]-PI-\*314(?) is broken at its start and does not independently attest Luwian piḫa- |
+| /pu/ | 0.30 | Rival: a variant of PU₂ (BU), DU-\*314-RE (KOZa1) = DU-PU₂-RE dubur 'sanctuary' (PKZa15, HTZb160); under it RA-\*314-RA remains unread, and the sign's shape is not PU₂'s; Facchetti (1999, 132), Owens (1999), Valério, Davis (2013, 44 n. 46), Thomas (2020, 8); Younger transcribes \*314 as PU₃; Soldani 2013 (46 n. 3): A314 'sostituisce forse A29' in du-bu-re |
 
 ### Forms cited for the value
 
@@ -50,7 +50,7 @@ Evidence: ḤA reads all four words: \*314-TA-MA ḥatam 'seal' (PH Wc 38), KA-\
 
 ### Note
 
-The guttural fricative with a: ḥ in ḥatam, kaḥsi and Raḥal, h in har; like \*21F it does not tell h, ḥ and ḫ apart. Three wavy strokes on KO Za 1 and at Phaistos. ARKH3b \[…\]-PI-\*314(?) is broken before PI and PI overlies an erasure, so it supplies no support for Luwian piḫa-. Davis's inventory leaves room for such a sign: beyond its eighteen consonants, at least some untransliterated syllabograms 'probably represent one or more additional Minoan fricatives, most likely /x/ and/or /h/' (2026b, 170, Hypothesis 21). \|\| Rival value bu, a PU₂ variant (Facchetti 1999, 132; Davis 2013, 44 n. 46; Davis 2026b, 213 n. 712; Younger PU₃): DU-\*314-RE takes the slot of DU-PU₂-RE. Against it: RA-\*314-RA has no reading under bu, PU₂ is three crossed prongs, and the two signs share no document.
+The guttural fricative with a: ḥ in ḥatam, kaḥsi and Raḥal, h in har; like \*21F it writes h, ḥ and ḫ alike. Three wavy strokes on KO Za 1 and at Phaistos. ARKH3b \[…\]-PI-\*314(?) is broken before PI and PI overlies an erasure, so it supplies no support for Luwian piḫa-. Davis's inventory has room for such a sign: beyond its eighteen consonants, at least some untransliterated syllabograms 'probably represent one or more additional Minoan fricatives, most likely /x/ and/or /h/' (2026b, 170, Hypothesis 21). \|\| Rival value bu, a PU₂ variant (Facchetti 1999, 132; Davis 2013, 44 n. 46; Davis 2026b, 213 n. 712; Younger PU₃): DU-\*314-RE takes the slot of DU-PU₂-RE. Against it: RA-\*314-RA has no reading under bu, PU₂ is three crossed prongs, and the two signs share no document.
 
 ## Lexicon words written with this sign
 

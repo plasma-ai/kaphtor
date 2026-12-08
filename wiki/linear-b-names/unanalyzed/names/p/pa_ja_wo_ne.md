@@ -1,0 +1,56 @@
+---
+name: wiki/linear-b-names/unanalyzed/names/p/pa_ja_wo_ne
+title: "pa-ja-wo-ne"
+desc: "Linear B divine name at Knossos. Unanalyzed; Footnote only."
+tags: ["linear-b-names", "unanalyzed", "theonym"]
+kind: "lb_name"
+form: "pa-ja-wo-ne"
+language_affiliation: "unknown"
+confidence_tier: "UNANALYZED"
+greek_certainty: "footnote_only"
+substantive: false
+sites: ["KN"]
+created: 2026-12-13T14:02:17Z
+updated: 2026-12-13T14:34:21Z
+---
+
+# pa-ja-wo-ne
+
+[[wiki/linear-b-names/unanalyzed/names/p/_index|..]]
+
+***
+
+<!-- BEGIN kaphtor:record -->
+
+Divine name (Footnote only) · `𐀞𐀊𐀺𐀚`.
+
+| Field | Value |
+|---|---|
+| Kind | [[wiki/linear-b-names/guide/kinds/gods\|Divine name]] |
+| Linear B script | `𐀞𐀊𐀺𐀚` |
+| Language layer | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] |
+| Standing | Unanalyzed |
+| Greek certainty | Footnote only |
+| Greek candidates | Παιῆων, Παιάν, Παιάρων, Παιήων, παιάν, παιήων, σαίω |
+| Consonantal skeleton | `p-y-w-n` |
+
+## Attestations (DAMOS)
+
+| Field | Value |
+|---|---|
+| Occurrences | 1 (1 DAMOS/PTT3 verified) |
+| Sites | Knossos (1) |
+| Tablet series | V |
+| Administrative domains | vessels |
+| Tablets | KN V 52+52 bis+8285.2 |
+
+The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
+
+## Authorities
+
+| Work | Citation |
+|---|---|
+| DMic I–II | s.v. pa-ja-wo-ne; Vol. II |
+| Killen 2024 | Glossary, p. 1002 |
+
+<!-- END kaphtor:record -->

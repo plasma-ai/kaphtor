@@ -11,7 +11,7 @@ period: "LMIA"
 translation: "complete"
 words: ["JA-PA-RA", "JA-PA-RA-JA-SE", "JA-SE"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # SYZa9
@@ -61,7 +61,7 @@ Unicode (Linear A block):
 
 Context: Peak sanctuary; sole word inscription (LM IA)
 
-The sole word of the Syme inscription (first edition, transcription only: Muhly & Olivier 2008, 212–13, HM 5585, found 1987). A prayer for the yield: Hebrew sets the two verbs in one verse, וְיָצָא חֹטֶר … יִפְרֶה (Isa 11:1), and calls the crop what comes forth from the field (Deut 14:22). On the rival reading the libation is the grammatical subject, what goes out of the vessel glorifying the goddess—cf. Isa 60:13 לְפָאֵר מְקוֹם מִקְדָּשִׁי "to beautify the place of my sanctuary" and Ben Sira 50:20.
+The sole word of the Syme inscription (first edition, transcription only: Muhly & Olivier 2008, 212–13, HM 5585, found 1987). A prayer for the yield: Isa 11:1 has the two verbs in one verse, וְיָצָא חֹטֶר … יִפְרֶה, and in Hebrew the crop is called what comes forth from the field (Deut 14:22). On the rival reading the libation is the grammatical subject, what goes out of the vessel glorifying the goddess—cf. Isa 60:13 לְפָאֵר מְקוֹם מִקְדָּשִׁי "to beautify the place of my sanctuary" and Ben Sira 50:20.
 
 ### Source
 

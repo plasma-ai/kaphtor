@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "3700"
 created: 2026-10-27T22:12:55Z
-updated: 2026-10-27T22:12:55Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *lhm: 'ox, bull'
@@ -42,6 +42,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-Hommel 1879, 103 n. 2 (apud LGz. 309) compares the Geez with Arabic lihm 'aged ox', lahima 'swallow greedily' and Hebrew lhm in mitlahămīm 'who are swallowed greedily'; Al-Jallad–Jaworska 92 set Geez lāhm and Arabic lihmun beside the Safaitic. LGz. 309 calls doubtful the identification with Hebrew leḥem 'bread' and notes a possible connection with Cushitic (Bilin ləwi 'cow', Kham. ləwa, with m &gt; w). Not 1690 \*lVhVm- 'thousand; great number' or 3424 \*lhm/lḥm 'to touch'.
+Hommel 1879, 103 n. 2 (apud LGz. 309) compares the Geez with Arabic lihm 'aged ox', lahima 'swallow greedily' and Hebrew lhm in mitlahămīm 'who are swallowed greedily'; Al-Jallad–Jaworska 92 set Geez lāhm and Arabic lihmun beside the Safaitic. Leslau (LGz. 309) calls doubtful the identification with Hebrew leḥem 'bread' and notes a possible connection with Cushitic (Bilin ləwi 'cow', Kham. ləwa, with m &gt; w). Not 1690 \*lVhVm- 'thousand; great number' or 3424 \*lhm/lḥm 'to touch'.
 
 <!-- END kaphtor:record -->

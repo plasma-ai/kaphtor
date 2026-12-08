@@ -8,7 +8,7 @@ form: "A-JA"
 reading: "ḥayyā"
 attestations: ["PEZc4", "SYZa2"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # A-JA
@@ -48,7 +48,7 @@ Complete at PE Zc 4 and SY Za 2; MA 4b reads A-\[?\]-\[?\]-\[?\]-JA and is no wi
 |---|---|
 | Hebrew | חַי ḥay "alive", חַיִּים ḥayyīm "life" |
 | Ugaritic | ḥyw "to live" |
-| Mari | West Semitic ḥaya "lives" is written both ha-ia- and a-ia-; Late Old Babylonian Alalakh likewise alternates ha-ia- and a-ia- in the same name (Weeden 2009, 96–100) |
+| Mari | West Semitic ḥaya "lives" is written both ha-ia- and a-ia-; Late Old Babylonian scribes at Alalakh likewise alternate ha-ia- and a-ia- in the same name (Weeden 2009, 96–100) |
 | Akkadian | The Mesopotamian god Haya is written dḫa-ià; Aya is an independently attested goddess |
 
 ## Attestations

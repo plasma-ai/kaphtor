@@ -12,7 +12,7 @@ confidence_score: 0.7
 reading: "kinnār"
 attestations: ["HT37"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # KI-*310-RE
@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-HT 37, an inventory tablet: KI-\*310-RE with quantity 1. With \*310 = in the word reads ki-in-re, kinnār 'lyre', the anchor for that value. Heb. kinnōr (כִּנּוֹר), the lyre David played before Saul (1 Sam 16:23). Emar writes the lyre ki-in-na-ru, in closing the first syllable as \*310 does (Pentiuc 2001, 98). The Hittite texts have the player's title, ᴸᵁkinirtalla- 'singer, musician', from 'a culture-word \*kinir- related to Akk. kinnāru 'lyre', Hebr. kinnōr' (Puhvel, HED 4, 182). Weak point: \*310 = in is a proposed value; /ni/ gives the same k-n-r. One attestation.
+HT 37, an inventory tablet: KI-\*310-RE with quantity 1. With \*310 = in the word reads ki-in-re, kinnār 'lyre', the anchor for that value. Heb. kinnōr (כִּנּוֹר), the lyre David played before Saul (1 Sam 16:23). At Emar the lyre is written ki-in-na-ru, with in closing the first syllable as \*310 does (Pentiuc 2001, 98). The Hittite texts have the player's title, ᴸᵁkinirtalla- 'singer, musician', from 'a culture-word \*kinir- related to Akk. kinnāru 'lyre', Hebr. kinnōr' (Puhvel, HED 4, 182). Weak point: \*310 = in is a proposed value; /ni/ gives the same k-n-r. One attestation.
 
 ### Cognates
 

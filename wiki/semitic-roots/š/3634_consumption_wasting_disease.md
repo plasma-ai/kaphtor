@@ -6,7 +6,7 @@ tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "3634"
 created: 2026-10-26T15:47:57Z
-updated: 2026-10-26T15:47:57Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # *šḥp: 'consumption, wasting disease'
@@ -37,6 +37,6 @@ A form keeps its source's gloss only when the source is public domain or openly 
 
 ## Notes
 
-HALOT 1463 sets šaḥepet beside Arabic suḥāf. Hebrew š answers Arabic s (\*š). Lane 1318 files suḥāf under sḥf 'to pare off; to shave' (1391 \*šVḥap- 'shave (head)'). Not 2833 \*sVḥVp- 'drag'.
+HALOT 1463 sets šaḥepet beside Arabic suḥāf. Hebrew š corresponds to Arabic s (\*š). Lane 1318 files suḥāf under sḥf 'to pare off; to shave' (1391 \*šVḥap- 'shave (head)'). Not 2833 \*sVḥVp- 'drag'.
 
 <!-- END kaphtor:record -->

@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "incomplete"
 words: ["*86", "KA", "KU-RO", "RU-ZU-NA", "SA-QE-RI"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T14:34:21Z
 ---
 
 # HT11b
@@ -98,6 +98,6 @@ Five entries of KA, the first under \*86 and two with no name, summing exactly t
 
 ## Corpus note
 
-Top-left corner broken before DE. The second sign of .1 is ladder-like, favouring \]DE-PA₃ (Younger) over \]DE-NU; the top of the first sign of RU-RA₂ is damaged (RU, or SA per Younger). A divider follows each word of .1, both dotted (GORILA I 23). \*86 and the logogram KA are separate signs; KA 40, 30, 50, 30, 30 = KU-RO 180 (photograph and facsimile).
+Top-left corner broken before DE. The second sign of .1 is ladder-like, supporting \]DE-PA₃ (Younger) over \]DE-NU; the top of the first sign of RU-RA₂ is damaged (RU, or SA per Younger). A divider follows each word of .1, both dotted (GORILA I 23). \*86 and the logogram KA are separate signs; KA 40, 30, 50, 30, 30 = KU-RO 180 (photograph and facsimile).
 
 <!-- END kaphtor:record -->
