@@ -10,7 +10,7 @@ sign_number: "AB37"
 status: "proposed"
 value: "figs (abbreviation of tiʔin)"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-08T15:45:56Z
 ---
 
 # TI
@@ -77,6 +77,7 @@ Dual-function sign: syllabogram /ti/ (AB37) + logogram TIʔIN when standalone wi
 | [[wiki/linear-a/words/Q/QA_TI_JU\|QA-TI-JU]] | Qātilu | SPECULATIVE |
 | [[wiki/linear-a/words/Q/QA_TI_KI\|QA-TI-KI]] | Kattike | SPECULATIVE |
 | [[wiki/linear-a/words/Q/QE_TI\|QE-TI]] | qāti | SPECULATIVE |
+| [[wiki/linear-a/words/Q/QE_TI_RA_DU\|QE-TI-RA-DU]] | Katir-Addu | SPECULATIVE |
 | [[wiki/linear-a/words/Q/QI_TI_RI\|QI-TI-RI]] | qiṭrī | PROBABLE |
 | [[wiki/linear-a/words/R/RA_star164_TI\|RA-\*164-TI]] | rāšōt | SPECULATIVE |
 | [[wiki/linear-a/words/R/RA_TI_SE\|RA-TI-SE]] | Ratis | SPECULATIVE |

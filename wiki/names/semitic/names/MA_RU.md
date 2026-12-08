@@ -8,7 +8,7 @@ form: "MA-RU"
 reading: "Maruʾ"
 attestations: ["HT117a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # MA-RU
@@ -40,7 +40,7 @@ HT 117a, the fourth of ten men at 1 each under MA-KA-RI-TE · KI-RO · U-MI-NA-S
 
 ## As a name
 
-HT 117a, one of ten men counted 1 each under MA-KA-RI-TE (KU-RO 10), between KU-RA-MU and KU-PA₃-NU. Amorite names open with MA-RU on MRʾ (Gelb 1980, nos. 4542, 4543, 4545); \*mrʾ 'fat cattle', Ugaritic mrủ 'fatling' (DULAT 563). Rival: Maru 'Wool', the wool word of logogram MA+RU. See the lexicon entry.
+HT 117a, one of ten men counted 1 each under MA-KA-RI-TE (KU-RO 10), between KU-RA-MU and KU-PA₃-NU. Amorite names open with MA-RU on MRʾ (Gelb 1980, nos. 4542, 4543, 4545); \*mrʾ 'fat cattle', Ugaritic mrủ 'fatling' (DULAT 563). Rival: Maru 'Wool', the wool word of logogram MA+RU.
 
 ## Cognates
 

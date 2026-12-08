@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "tappāʾu"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # TA-PA
@@ -80,7 +80,7 @@ di Mino; CAD T
 
 ### Note
 
-HT 104. See the lexicon entry. One witness.
+HT 104. One witness.
 
 ### Co-occurring lexicon words
 

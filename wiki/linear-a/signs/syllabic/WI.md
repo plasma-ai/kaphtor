@@ -10,7 +10,7 @@ sign_number: "AB40"
 status: "conventional"
 value: "wi"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-08T15:45:56Z
 ---
 
 # WI
@@ -56,5 +56,6 @@ updated: 2026-12-08T00:04:16Z
 | [[wiki/linear-a/words/W/WI_SA\|WI-SA]] | Wisa | SPECULATIVE |
 | [[wiki/linear-a/words/W/WI_SA_SA_NE\|WI-SA-SA-NE]] | Wiššān | SPECULATIVE |
 | [[wiki/linear-a/words/W/WI_TE_JA_MU\|WI-TE-JA-MU]] | Widd-tiyāmu | SPECULATIVE |
+| [[wiki/linear-a/words/W/WI_TE_RO\|WI-TE-RO]] | Witru | SPECULATIVE |
 
 <!-- END kaphtor:record -->

@@ -9,7 +9,7 @@ site: "Crete (provenance uncertain)"
 period: "MM III"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-10T16:50:26Z
 ---
 
 # CHIC_262—Three-sided prism #262
@@ -55,8 +55,8 @@ updated: 2026-12-07T22:45:49Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_010_RE\|JA-&#91;010&#93;-RE]] | `038-010-031` | Tier 0 (UNASSIGNED) | pan-Cretan stone-prism institutional office formula (Slot 2, coupled with 036-092-031) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_ZA\|&#91;044&#93;-ZA]] | `044-005` | Tier 0 (UNASSIGNED) | palatial hard-stone seal and clay-sealing formula |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_RO_RE\|JA-RO\*-RE]] | `038-010-031` | Tier 0 (UNASSIGNED) | unassigned legend of twenty-five seals and sealings |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044\|&#91;044&#93;-Ṯ]] | `044-005` | Tier 0 (UNASSIGNED) | unassigned group of the seals and sealings, counted 40\[ on the Knossos bar CHIC_059 |
 
 ## Source
 

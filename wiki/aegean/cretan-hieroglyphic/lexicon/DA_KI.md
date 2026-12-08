@@ -12,7 +12,7 @@ reading: "daqq- / *da-ki"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-03T00:51:40Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-09T20:12:21Z
 ---
 
 # DA*-KI (057-016)
@@ -50,7 +50,7 @@ updated: 2026-12-07T03:27:58Z
 
 | Family | Assessment |
 |---|---|
-| Luwian/Hurrian/Egyptian | No exact matches |
+| Egyptian | dqw 'flour, bread flour' (Watson 2008, cited in DULAT 276) |
 
 ## Attestations
 
@@ -60,6 +60,6 @@ updated: 2026-12-07T03:27:58Z
 
 ## Notes
 
-Knossos crescent CHIC_003, face delta1, beside KI-MA 'flour' on face beta and A-KI-TI\* on delta2: fine flour for the festival. Linear A DA-KI (HT 6b .5, both signs dotted over an erasure, GORILA I 13) gives no independent support. See KI-MA.
+Face δ1 of the Knossos crescent CHIC_003 (CHIC 1996, 67), read leftward, beside KI-MA 'flour' (β) and A-KI-TI\* 'the akītu' (δ2): fine flour for the festival. Linear A DA-KI (HT 6b.5) has both signs dotted over an erasure (GORILA I, 13).
 
 <!-- END kaphtor:record -->

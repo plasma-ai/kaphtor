@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "records": [
     {
       "id": "CH_001",
@@ -153,15 +153,6 @@
           "notes": "Use as later Aegean control, not as independent CH phonetic proof."
         }
       ],
-      "phaistos_disc_correspondences": [
-        {
-          "pd_sign": "PD 25",
-          "pd_name": "SHIP",
-          "basis": "pictographic: both depict ship/vessel",
-          "confidence": "STRONG",
-          "source": "di Mino sign bridge"
-        }
-      ],
       "sources": [
         {
           "label": "Ferrara, Montecchi & Valério 2022",
@@ -176,7 +167,7 @@
           "target_sign": "AB70",
           "target_label": "AB70",
           "relationship_type": "direct_source_claim",
-          "source_label": "Ferrara, Montecchi & Valério 2022 via corpus validation",
+          "source_label": "Ferrara, Montecchi & Valério 2022",
           "source_locator": "Ferrara, Montecchi & Valério 2022 Appendix 1",
           "confidence": "HIGH",
           "notes": "Published CH→Linear A palaeographic correspondence (FMV 2022 Appendix 1)."
@@ -200,7 +191,7 @@
           "target_sign": "none_found_after_survey",
           "target_label": "none found after source survey",
           "relationship_type": "rejected_parallel",
-          "source_label": "corpus validation source survey",
+          "source_label": "di Mino (source survey)",
           "source_locator": "CHIC (1996); FMV 2021, 2022; Gardiner (1957)",
           "confidence": "REJECTED",
           "notes": "No sign-specific published Egyptian hieroglyphic derivation is established in the primary literature surveyed."
@@ -212,7 +203,7 @@
           "target_sign": "none_found_after_survey",
           "target_label": "none found after source survey",
           "relationship_type": "rejected_parallel",
-          "source_label": "corpus validation source survey",
+          "source_label": "di Mino (source survey)",
           "source_locator": "CHIC (1996); FMV 2021, 2022; Gardiner (1957)",
           "confidence": "REJECTED",
           "notes": "No source-backed sign-specific Phaistos Disc relationship was found; Phaistos remains a visual control system only."
@@ -450,7 +441,7 @@
       "linear_a_correspondences": [
         {
           "linear_a_sign": "AB79",
-          "basis": "Davis 2024 syllabotactic homomorph analysis (Table 8.2, trio #17)",
+          "basis": "Davis 2026 syllabotactic homomorph analysis (Table 9.2, trio 17, p. 343)",
           "confidence": "HIGH",
           "notes": "Not in Ferrara 2022 Appendix 1. Statistically validated."
         }
@@ -561,7 +552,7 @@
       "linear_a_correspondences": [
         {
           "linear_a_sign": "AB48",
-          "basis": "Davis 2024 syllabotactic homomorph analysis (Table 8.2, trio #19)",
+          "basis": "Davis 2026 syllabotactic homomorph analysis (Table 9.2, trio 19, p. 343)",
           "confidence": "HIGH",
           "notes": "Not in Ferrara 2022 Appendix 1. Statistically validated. nwa is a rare CV value."
         }
@@ -677,7 +668,7 @@
         },
         {
           "linear_a_sign": "AB73",
-          "basis": "Davis 2024 syllabotactic homomorph analysis (Table 8.2, trio #5)",
+          "basis": "Davis 2026 syllabotactic homomorph analysis (Table 9.2, trio 5, p. 343)",
           "confidence": "MEDIUM",
           "notes": "ALTERNATIVE to Ferrara 2022 CH 007→AB09 (se). Davis identifies CH 007 as homomorph of AB73/mi. Discrepancy between Ferrara palaeographic and Davis syllabotactic methods."
         }
@@ -688,15 +679,6 @@
           "value": "se",
           "basis": "Linear A to Linear B control (Ventris & Chadwick 1973)",
           "notes": "Use as later Aegean control, not as independent CH phonetic proof."
-        }
-      ],
-      "phaistos_disc_correspondences": [
-        {
-          "pd_sign": "PD 35",
-          "pd_name": "PLANE TREE",
-          "basis": "pictographic: tree/branch forms",
-          "confidence": "MODERATE",
-          "source": "di Mino sign bridge"
         }
       ],
       "sources": [
@@ -713,7 +695,7 @@
           "target_sign": "AB09",
           "target_label": "AB09",
           "relationship_type": "direct_source_claim",
-          "source_label": "Ferrara, Montecchi & Valério 2022 via corpus validation",
+          "source_label": "Ferrara, Montecchi & Valério 2022",
           "source_locator": "Ferrara, Montecchi & Valério 2022 Appendix 1",
           "confidence": "HIGH",
           "notes": "Published CH→Linear A palaeographic correspondence (FMV 2022 Appendix 1)."
@@ -737,7 +719,7 @@
           "target_sign": "none_found_after_survey",
           "target_label": "none found after source survey",
           "relationship_type": "rejected_parallel",
-          "source_label": "corpus validation source survey",
+          "source_label": "di Mino (source survey)",
           "source_locator": "CHIC (1996); FMV 2021, 2022; Gardiner (1957)",
           "confidence": "REJECTED",
           "notes": "No sign-specific published Egyptian hieroglyphic derivation is established in the primary literature surveyed."
@@ -749,7 +731,7 @@
           "target_sign": "none_found_after_survey",
           "target_label": "none found after source survey",
           "relationship_type": "rejected_parallel",
-          "source_label": "corpus validation source survey",
+          "source_label": "di Mino (source survey)",
           "source_locator": "CHIC (1996); FMV 2021, 2022; Gardiner (1957)",
           "confidence": "REJECTED",
           "notes": "No source-backed sign-specific Phaistos Disc relationship was found; Phaistos remains a visual control system only."
@@ -868,7 +850,7 @@
           "target_sign": "AB28",
           "target_label": "AB28",
           "relationship_type": "direct_source_claim",
-          "source_label": "Ferrara, Montecchi & Valério 2022 via corpus validation",
+          "source_label": "Ferrara, Montecchi & Valério 2022",
           "source_locator": "Ferrara, Montecchi & Valério 2022 Appendix 1",
           "confidence": "HIGH",
           "notes": "Published CH→Linear A palaeographic correspondence (FMV 2022 Appendix 1)."
@@ -892,7 +874,7 @@
           "target_sign": "none_found_after_survey",
           "target_label": "none found after source survey",
           "relationship_type": "rejected_parallel",
-          "source_label": "corpus validation source survey",
+          "source_label": "di Mino (source survey)",
           "source_locator": "CHIC (1996); FMV 2021, 2022; Gardiner (1957)",
           "confidence": "REJECTED",
           "notes": "No sign-specific published Egyptian hieroglyphic derivation is established in the primary literature surveyed."
@@ -904,7 +886,7 @@
           "target_sign": "none_found_after_survey",
           "target_label": "none found after source survey",
           "relationship_type": "rejected_parallel",
-          "source_label": "corpus validation source survey",
+          "source_label": "di Mino (source survey)",
           "source_locator": "CHIC (1996); FMV 2021, 2022; Gardiner (1957)",
           "confidence": "REJECTED",
           "notes": "No source-backed sign-specific Phaistos Disc relationship was found; Phaistos remains a visual control system only."
@@ -1017,20 +999,13 @@
       ],
       "phaistos_disc_correspondences": [
         {
-          "pd_sign": "PD 20",
-          "pd_name": "DOLIUM",
-          "basis": "semantic: both vessels/containers",
-          "confidence": "MODERATE",
-          "source": "di Mino sign bridge"
-        },
-        {
           "pd_sign": "PD 08",
           "pd_name": "GAUNTLET (Table 7.1)",
           "la_sign": "AB28/i",
-          "basis": "Table 7.1 equation",
-          "confidence": "LOW-MEDIUM",
+          "basis": "Table 7.1 equation; CH 009 = i (SPECULATIVE) and PD 08 = i (EXPLORATORY-ADOPTED) agree",
+          "confidence": "MEDIUM",
           "source": "Meissner & Salgarella 2024 Table 7.1",
-          "note": "Authors express some skepticism"
+          "note": "Younger in Meissner & Salgarella 2024, Table 7.1, 145 (authors register skepticism); the corpus test supports i for both signs"
         }
       ],
       "sources": [
@@ -1047,7 +1022,7 @@
           "target_sign": "AB61",
           "target_label": "AB61",
           "relationship_type": "direct_source_claim",
-          "source_label": "Ferrara, Montecchi & Valério 2022 via corpus validation",
+          "source_label": "Ferrara, Montecchi & Valério 2022",
           "source_locator": "Ferrara, Montecchi & Valério 2022 Appendix 1",
           "confidence": "HIGH",
           "notes": "Published CH→Linear A palaeographic correspondence (FMV 2022 Appendix 1)."
@@ -1071,7 +1046,7 @@
           "target_sign": "none_found_after_survey",
           "target_label": "none found after source survey",
           "relationship_type": "rejected_parallel",
-          "source_label": "corpus validation source survey",
+          "source_label": "di Mino (source survey)",
           "source_locator": "CHIC (1996); FMV 2021, 2022; Gardiner (1957)",
           "confidence": "REJECTED",
           "notes": "No sign-specific published Egyptian hieroglyphic derivation is established in the primary literature surveyed."
@@ -1080,13 +1055,13 @@
       "scholarly_phaistos_disc_comparanda": [
         {
           "target_system": "Phaistos Disc",
-          "target_sign": "none_found_after_survey",
-          "target_label": "none found after source survey",
-          "relationship_type": "rejected_parallel",
-          "source_label": "corpus validation source survey",
-          "source_locator": "CHIC (1996); FMV 2021, 2022; Gardiner (1957)",
-          "confidence": "REJECTED",
-          "notes": "No source-backed sign-specific Phaistos Disc relationship was found; Phaistos remains a visual control system only."
+          "target_sign": "PD 08",
+          "target_label": "GAUNTLET",
+          "relationship_type": "direct_source_claim",
+          "source_label": "Younger in Meissner & Salgarella 2024, Table 7.1",
+          "source_locator": "Meissner & Salgarella 2024, ch. 7 Table 7.1, p. 145 (in Civitillo, Ferrara & Meissner eds., CUP)",
+          "confidence": "LOW_MEDIUM",
+          "notes": "Paired via AB28 i. CH 009 = i (SPECULATIVE) and PD 08 = i (EXPLORATORY-ADOPTED) agree"
         }
       ],
       "llm_visual_comparanda_opinion": [],
@@ -1212,7 +1187,7 @@
           "target_sign": "AB53",
           "target_label": "AB53",
           "relationship_type": "direct_source_claim",
-          "source_label": "Ferrara, Montecchi & Valério 2022 via corpus validation",
+          "source_label": "Ferrara, Montecchi & Valério 2022",
           "source_locator": "Ferrara, Montecchi & Valério 2022 Appendix 1",
           "confidence": "HIGH",
           "notes": "Published CH→Linear A palaeographic correspondence (FMV 2022 Appendix 1)."
@@ -1236,7 +1211,7 @@
           "target_sign": "none_found_after_survey",
           "target_label": "none found after source survey",
           "relationship_type": "rejected_parallel",
-          "source_label": "corpus validation source survey",
+          "source_label": "di Mino (source survey)",
           "source_locator": "CHIC (1996); FMV 2021, 2022; Gardiner (1957)",
           "confidence": "REJECTED",
           "notes": "No sign-specific published Egyptian hieroglyphic derivation is established in the primary literature surveyed."
@@ -1248,7 +1223,7 @@
           "target_sign": "none_found_after_survey",
           "target_label": "none found after source survey",
           "relationship_type": "rejected_parallel",
-          "source_label": "corpus validation source survey",
+          "source_label": "di Mino (source survey)",
           "source_locator": "CHIC (1996); FMV 2021, 2022; Gardiner (1957)",
           "confidence": "REJECTED",
           "notes": "No source-backed sign-specific Phaistos Disc relationship was found; Phaistos remains a visual control system only."
@@ -1256,7 +1231,8 @@
       ],
       "llm_visual_comparanda_opinion": [],
       "llm_phaistos_disc_visual_opinion": [],
-      "source_blocked_fields": []
+      "source_blocked_fields": [],
+      "notes": "Entered at SPECULATIVE ro (AB 02): ro fits the sign best in the corpus test (di Mino, corpus evaluation), both among the Linear A values no CH sign yet carries and among all values, and it gives the syllable before final 031 (-re) a back or low vowel in all 10 valued word types (43 tokens). Same-word co-occurrence with 023 = ri on Knossos medallion CHIC_043 alpha1 (007-010-006-023, CHIC 1996, 94–95) rules out 010 = ri."
     },
     {
       "id": "CH_011",
@@ -1377,7 +1353,7 @@
           "target_sign": "AB41",
           "target_label": "AB41",
           "relationship_type": "direct_source_claim",
-          "source_label": "Ferrara, Montecchi & Valério 2022 via corpus validation",
+          "source_label": "Ferrara, Montecchi & Valério 2022",
           "source_locator": "Ferrara, Montecchi & Valério 2022 Appendix 1",
           "confidence": "MEDIUM",
           "notes": "Published CH→Linear A palaeographic correspondence (FMV 2022 Appendix 1)."
@@ -1401,7 +1377,7 @@
           "target_sign": "none_found_after_survey",
           "target_label": "none found after source survey",
           "relationship_type": "rejected_parallel",
-          "source_label": "corpus validation source survey",
+          "source_label": "di Mino (source survey)",
           "source_locator": "CHIC (1996); FMV 2021, 2022; Gardiner (1957)",
           "confidence": "REJECTED",
           "notes": "No sign-specific published Egyptian hieroglyphic derivation is established in the primary literature surveyed."
@@ -1413,7 +1389,7 @@
           "target_sign": "none_found_after_survey",
           "target_label": "none found after source survey",
           "relationship_type": "rejected_parallel",
-          "source_label": "corpus validation source survey",
+          "source_label": "di Mino (source survey)",
           "source_locator": "CHIC (1996); FMV 2021, 2022; Gardiner (1957)",
           "confidence": "REJECTED",
           "notes": "No source-backed sign-specific Phaistos Disc relationship was found; Phaistos remains a visual control system only."
@@ -1510,15 +1486,6 @@
           "notes": "Use as later Aegean control, not as independent CH phonetic proof."
         }
       ],
-      "phaistos_disc_correspondences": [
-        {
-          "pd_sign": "PD 28",
-          "pd_name": "BULLS LEG",
-          "basis": "semantic: bovine body parts (head vs leg)",
-          "confidence": "WEAK",
-          "source": "di Mino sign bridge"
-        }
-      ],
       "sources": [
         {
           "label": "Ferrara, Montecchi & Valério 2022",
@@ -1533,7 +1500,7 @@
           "target_sign": "AB23",
           "target_label": "AB23",
           "relationship_type": "direct_source_claim",
-          "source_label": "Ferrara, Montecchi & Valério 2022 via corpus validation",
+          "source_label": "Ferrara, Montecchi & Valério 2022",
           "source_locator": "Ferrara, Montecchi & Valério 2022 Appendix 1",
           "confidence": "HIGH",
           "notes": "Published CH→Linear A palaeographic correspondence (FMV 2022 Appendix 1)."
@@ -1557,7 +1524,7 @@
           "target_sign": "none_found_after_survey",
           "target_label": "none found after source survey",
           "relationship_type": "rejected_parallel",
-          "source_label": "corpus validation source survey",
+          "source_label": "di Mino (source survey)",
           "source_locator": "CHIC (1996); FMV 2021, 2022; Gardiner (1957)",
           "confidence": "REJECTED",
           "notes": "No sign-specific published Egyptian hieroglyphic derivation is established in the primary literature surveyed."
@@ -1569,7 +1536,7 @@
           "target_sign": "none_found_after_survey",
           "target_label": "none found after source survey",
           "relationship_type": "rejected_parallel",
-          "source_label": "corpus validation source survey",
+          "source_label": "di Mino (source survey)",
           "source_locator": "CHIC (1996); FMV 2021, 2022; Gardiner (1957)",
           "confidence": "REJECTED",
           "notes": "No source-backed sign-specific Phaistos Disc relationship was found; Phaistos remains a visual control system only."
@@ -2001,7 +1968,7 @@
       "linear_a_correspondences": [
         {
           "linear_a_sign": "AB85",
-          "basis": "Davis 2024 syllabotactic homomorph analysis (Table 8.2, trio #18)",
+          "basis": "Davis 2026 syllabotactic homomorph analysis (Table 9.2, trio 18, p. 343)",
           "confidence": "HIGH",
           "notes": "Not in Ferrara 2022 Appendix 1. Statistically validated."
         }
@@ -2022,8 +1989,8 @@
     {
       "id": "CH_018",
       "ch_number": "018",
-      "label": "animal head in profile with pointed ear (feline/canid)",
-      "pictographic_description": "animal head in profile with pointed ear (feline/canid)",
+      "label": "dog's head with protruding tongue",
+      "pictographic_description": "dog's head (Meissner & Salgarella 2024, Table 7.2); wolf's head with protruding tongue (Evans 1909, 209, No. 73)",
       "douros_pua": "U+F20FE",
       "douros_glyph": "󲃾",
       "douros_g_series_variants": [
@@ -2227,15 +2194,6 @@
           "notes": "Use as later Aegean control, not as independent CH phonetic proof."
         }
       ],
-      "phaistos_disc_correspondences": [
-        {
-          "pd_sign": "PD 37",
-          "pd_name": "PAPYRUS",
-          "basis": "pictographic: both depict plant/papyrus",
-          "confidence": "STRONG",
-          "source": "di Mino sign bridge"
-        }
-      ],
       "sources": [
         {
           "label": "Ferrara, Montecchi & Valério 2022",
@@ -2250,7 +2208,7 @@
           "target_sign": "AB31",
           "target_label": "AB31",
           "relationship_type": "direct_source_claim",
-          "source_label": "Ferrara, Montecchi & Valério 2022 via corpus validation",
+          "source_label": "Ferrara, Montecchi & Valério 2022",
           "source_locator": "Ferrara, Montecchi & Valério 2022 Appendix 1",
           "confidence": "HIGH",
           "notes": "Published CH→Linear A palaeographic correspondence (FMV 2022 Appendix 1)."
@@ -2274,7 +2232,7 @@
           "target_sign": "none_found_after_survey",
           "target_label": "none found after source survey",
           "relationship_type": "rejected_parallel",
-          "source_label": "corpus validation source survey",
+          "source_label": "di Mino (source survey)",
           "source_locator": "CHIC (1996); FMV 2021, 2022; Gardiner (1957)",
           "confidence": "REJECTED",
           "notes": "No sign-specific published Egyptian hieroglyphic derivation is established in the primary literature surveyed."
@@ -2286,7 +2244,7 @@
           "target_sign": "none_found_after_survey",
           "target_label": "none found after source survey",
           "relationship_type": "rejected_parallel",
-          "source_label": "corpus validation source survey",
+          "source_label": "di Mino (source survey)",
           "source_locator": "CHIC (1996); FMV 2021, 2022; Gardiner (1957)",
           "confidence": "REJECTED",
           "notes": "No source-backed sign-specific Phaistos Disc relationship was found; Phaistos remains a visual control system only."
@@ -2403,17 +2361,11 @@
       ],
       "phaistos_disc_correspondences": [
         {
-          "pd_sign": "PD 24",
-          "pd_name": "BEEHIVE",
-          "basis": "semantic: beehive ↔ bee",
-          "confidence": "MODERATE",
-          "source": "di Mino sign bridge"
-        },
-        {
           "pd_sign": "PD 34",
           "pd_name": "BEE",
-          "basis": "pictographic: both depict bee/insect",
-          "confidence": "MODERATE",
+          "la_sign": "AB39/pi",
+          "basis": "Active CH 020 = pi (SPECULATIVE) converges with PD 34 BEE = pi (Duhoux 1983, 34 n. 2; Davis 2026, Table 8.2 trio 3), superseding rejected CH 021 moth in Table 7.1",
+          "confidence": "MEDIUM",
           "source": "di Mino sign bridge"
         }
       ],
@@ -2431,7 +2383,7 @@
           "target_sign": "AB13",
           "target_label": "AB13",
           "relationship_type": "direct_source_claim",
-          "source_label": "Ferrara, Montecchi & Valério 2022 via corpus validation",
+          "source_label": "Ferrara, Montecchi & Valério 2022",
           "source_locator": "Ferrara, Montecchi & Valério 2022 Appendix 1",
           "confidence": "HIGH",
           "notes": "Published CH→Linear A palaeographic correspondence (FMV 2022 Appendix 1)."
@@ -2464,13 +2416,13 @@
       "scholarly_phaistos_disc_comparanda": [
         {
           "target_system": "Phaistos Disc",
-          "target_sign": "none_found_after_survey",
-          "target_label": "none found after source survey",
-          "relationship_type": "rejected_parallel",
-          "source_label": "corpus validation source survey",
-          "source_locator": "CHIC (1996); FMV 2021, 2022; Gardiner (1957)",
-          "confidence": "REJECTED",
-          "notes": "No source-backed sign-specific Phaistos Disc relationship was found; Phaistos remains a visual control system only."
+          "target_sign": "PD 34 (indirect via Table 7.1 CH 021)",
+          "target_label": "BEE (Table 7.1 paired PD 34 with CH 021 moth; project bridge pairs PD 34 with CH 020 bee)",
+          "relationship_type": "indirect_scholarly_control",
+          "source_label": "Meissner & Salgarella 2024, Table 7.1; di Mino sign bridge",
+          "source_locator": "Meissner & Salgarella 2024, ch. 7 Table 7.1, p. 145 (assigning PD 34 BEE to CH 021); Duhoux 1983, 34 n. 2; Davis 2026, Table 8.2 trio 3, p. 318",
+          "confidence": "MEDIUM",
+          "notes": "Published Table 7.1 paired PD 34 BEE with CH 021 (moth, rejected in CH); active CH 020 (bee) = pi (SPECULATIVE) converges with PD 34 BEE = pi as a project sign-bridge entry rather than a direct Table 7.1 claim."
         }
       ],
       "llm_visual_comparanda_opinion": [],
@@ -2542,7 +2494,7 @@
       "linear_a_correspondences": [
         {
           "linear_a_sign": "AB39",
-          "basis": "Table 7.1 PD/CH/LA comparison (Civitillo, Ferrara & Meissner 2024)",
+          "basis": "Table 7.1 PD/CH/LA comparison (Meissner & Salgarella 2024, p. 145)",
           "confidence": "LOW",
           "notes": "PD 34 ↔ CH 021 ↔ AB39 (pi). Authors explicitly skeptical."
         }
@@ -2552,10 +2504,10 @@
           "pd_sign": "PD 34",
           "pd_name": "BEE (Table 7.1)",
           "la_sign": "AB39/pi",
-          "basis": "Table 7.1 equation",
+          "basis": "Table 7.1 equation; CH 021 = pi is REJECTED in CH (superseded by active CH 020 bee = pi)",
           "confidence": "LOW",
           "source": "Meissner & Salgarella 2024 Table 7.1",
-          "note": "Authors express skepticism about CH 021 ↔ AB39/pi"
+          "note": "Younger in Meissner & Salgarella 2024, Table 7.1, 145; authors doubt CH 021 <-> AB39/pi"
         }
       ],
       "sources": [
@@ -2812,7 +2764,7 @@
           "target_sign": "AB30",
           "target_label": "AB30",
           "relationship_type": "direct_source_claim",
-          "source_label": "Ferrara, Montecchi & Valério 2022 via corpus validation",
+          "source_label": "Ferrara, Montecchi & Valério 2022",
           "source_locator": "Ferrara, Montecchi & Valério 2022 Appendix 1",
           "confidence": "HIGH",
           "notes": "Published CH→Linear A palaeographic correspondence (FMV 2022 Appendix 1)."
@@ -2836,7 +2788,7 @@
           "target_sign": "none_found_after_survey",
           "target_label": "none found after source survey",
           "relationship_type": "rejected_parallel",
-          "source_label": "corpus validation source survey",
+          "source_label": "di Mino (source survey)",
           "source_locator": "CHIC (1996); FMV 2021, 2022; Gardiner (1957)",
           "confidence": "REJECTED",
           "notes": "No sign-specific published Egyptian hieroglyphic derivation is established in the primary literature surveyed."
@@ -2848,7 +2800,7 @@
           "target_sign": "none_found_after_survey",
           "target_label": "none found after source survey",
           "relationship_type": "rejected_parallel",
-          "source_label": "corpus validation source survey",
+          "source_label": "di Mino (source survey)",
           "source_locator": "CHIC (1996); FMV 2021, 2022; Gardiner (1957)",
           "confidence": "REJECTED",
           "notes": "No source-backed sign-specific Phaistos Disc relationship was found; Phaistos remains a visual control system only."
@@ -2965,19 +2917,13 @@
       ],
       "phaistos_disc_correspondences": [
         {
-          "pd_sign": "PD 08",
-          "pd_name": "GAUNTLET",
-          "basis": "hand/palm ancestor → hand protector",
-          "confidence": "WEAK",
-          "source": "di Mino sign bridge"
-        },
-        {
           "pd_sign": "PD 35",
           "pd_name": "PLANE TREE (Table 7.1)",
           "la_sign": "AB04/te",
-          "basis": "Table 7.1 equation",
+          "basis": "Table 7.1 equation; PD 35 = te holds on the Disc, while CH 025 = te is REJECTED in CH (active CH te is CH 029)",
           "confidence": "LOW-MEDIUM",
-          "source": "Meissner & Salgarella 2024 Table 7.1"
+          "source": "Meissner & Salgarella 2024 Table 7.1",
+          "note": "Younger in Meissner & Salgarella 2024, Table 7.1, 145"
         }
       ],
       "sources": [
@@ -2994,7 +2940,7 @@
           "target_sign": "AB04",
           "target_label": "AB04",
           "relationship_type": "direct_source_claim",
-          "source_label": "Ferrara, Montecchi & Valério 2022 via corpus validation",
+          "source_label": "Ferrara, Montecchi & Valério 2022",
           "source_locator": "Ferrara, Montecchi & Valério 2022 Appendix 1",
           "confidence": "HIGH",
           "notes": "Published CH→Linear A palaeographic correspondence (FMV 2022 Appendix 1)."
@@ -3018,7 +2964,7 @@
           "target_sign": "none_found_after_survey",
           "target_label": "none found after source survey",
           "relationship_type": "rejected_parallel",
-          "source_label": "corpus validation source survey",
+          "source_label": "di Mino (source survey)",
           "source_locator": "CHIC (1996); FMV 2021, 2022; Gardiner (1957)",
           "confidence": "REJECTED",
           "notes": "No sign-specific published Egyptian hieroglyphic derivation is established in the primary literature surveyed."
@@ -3027,13 +2973,13 @@
       "scholarly_phaistos_disc_comparanda": [
         {
           "target_system": "Phaistos Disc",
-          "target_sign": "none_found_after_survey",
-          "target_label": "none found after source survey",
-          "relationship_type": "rejected_parallel",
-          "source_label": "corpus validation source survey",
-          "source_locator": "CHIC (1996); FMV 2021, 2022; Gardiner (1957)",
-          "confidence": "REJECTED",
-          "notes": "No source-backed sign-specific Phaistos Disc relationship was found; Phaistos remains a visual control system only."
+          "target_sign": "PD 35",
+          "target_label": "PLANE TREE",
+          "relationship_type": "direct_source_claim",
+          "source_label": "Younger in Meissner & Salgarella 2024, Table 7.1",
+          "source_locator": "Meissner & Salgarella 2024, ch. 7 Table 7.1, p. 145 (in Civitillo, Ferrara & Meissner eds., CUP)",
+          "confidence": "LOW_MEDIUM",
+          "notes": "Paired via AB04 te. PD 35 = te holds on the Disc, while CH 025 = te is REJECTED in CH (active CH te is CH 029)"
         }
       ],
       "llm_visual_comparanda_opinion": [],
@@ -3153,7 +3099,7 @@
       "linear_a_correspondences": [
         {
           "linear_a_sign": "AB01",
-          "basis": "Table 7.1 PD/CH/LA comparison (Civitillo, Ferrara & Meissner 2024)",
+          "basis": "Table 7.1 PD/CH/LA comparison (Meissner & Salgarella 2024, p. 145)",
           "confidence": "MEDIUM",
           "notes": "PD 19 ↔ CH 027 ↔ AB01 (da). Alternative CH sign for AB01; our Ferrara 2022 data has CH 043→AB01."
         }
@@ -3161,11 +3107,12 @@
       "phaistos_disc_correspondences": [
         {
           "pd_sign": "PD 19",
-          "pd_name": "PLANE (Table 7.1)",
+          "pd_name": "CARPENTRY PLANE (Table 7.1)",
           "la_sign": "AB01/da",
-          "basis": "Table 7.1 equation",
+          "basis": "Table 7.1 equation; PD 19 = da holds on the Disc, while CH 027 = da is REJECTED in CH (active CH da is CH 057)",
           "confidence": "MEDIUM",
-          "source": "Meissner & Salgarella 2024 Table 7.1"
+          "source": "Meissner & Salgarella 2024 Table 7.1",
+          "note": "Younger in Meissner & Salgarella 2024, Table 7.1, 145"
         }
       ],
       "sources": [
@@ -3300,7 +3247,7 @@
           "target_sign": "AB38",
           "target_label": "AB38",
           "relationship_type": "direct_source_claim",
-          "source_label": "Ferrara, Montecchi & Valério 2022 via corpus validation",
+          "source_label": "Ferrara, Montecchi & Valério 2022",
           "source_locator": "Ferrara, Montecchi & Valério 2022 Appendix 1",
           "confidence": "HIGH",
           "notes": "Published CH→Linear A palaeographic correspondence (FMV 2022 Appendix 1)."
@@ -3324,7 +3271,7 @@
           "target_sign": "none_found_after_survey",
           "target_label": "none found after source survey",
           "relationship_type": "rejected_parallel",
-          "source_label": "corpus validation source survey",
+          "source_label": "di Mino (source survey)",
           "source_locator": "CHIC (1996); FMV 2021, 2022; Gardiner (1957)",
           "confidence": "REJECTED",
           "notes": "No sign-specific published Egyptian hieroglyphic derivation is established in the primary literature surveyed."
@@ -3336,7 +3283,7 @@
           "target_sign": "none_found_after_survey",
           "target_label": "none found after source survey",
           "relationship_type": "rejected_parallel",
-          "source_label": "corpus validation source survey",
+          "source_label": "di Mino (source survey)",
           "source_locator": "CHIC (1996); FMV 2021, 2022; Gardiner (1957)",
           "confidence": "REJECTED",
           "notes": "No source-backed sign-specific Phaistos Disc relationship was found; Phaistos remains a visual control system only."
@@ -3618,15 +3565,6 @@
           "notes": "Use as later Aegean control, not as independent CH phonetic proof."
         }
       ],
-      "phaistos_disc_correspondences": [
-        {
-          "pd_sign": "PD 45",
-          "pd_name": "WAVY BAND",
-          "basis": "pictographic: both depict water/waves",
-          "confidence": "STRONG",
-          "source": "di Mino sign bridge"
-        }
-      ],
       "sources": [
         {
           "label": "Ferrara, Montecchi & Valério 2022",
@@ -3641,7 +3579,7 @@
           "target_sign": "AB27",
           "target_label": "AB27",
           "relationship_type": "direct_source_claim",
-          "source_label": "Ferrara, Montecchi & Valério 2022 via corpus validation",
+          "source_label": "Ferrara, Montecchi & Valério 2022",
           "source_locator": "Ferrara, Montecchi & Valério 2022 Appendix 1",
           "confidence": "HIGH",
           "notes": "Published CH→Linear A palaeographic correspondence (FMV 2022 Appendix 1)."
@@ -3665,7 +3603,7 @@
           "target_sign": "none_found_after_survey",
           "target_label": "none found after source survey",
           "relationship_type": "rejected_parallel",
-          "source_label": "corpus validation source survey",
+          "source_label": "di Mino (source survey)",
           "source_locator": "CHIC (1996); FMV 2021, 2022; Gardiner (1957)",
           "confidence": "REJECTED",
           "notes": "No sign-specific published Egyptian hieroglyphic derivation is established in the primary literature surveyed."
@@ -3677,7 +3615,7 @@
           "target_sign": "none_found_after_survey",
           "target_label": "none found after source survey",
           "relationship_type": "rejected_parallel",
-          "source_label": "corpus validation source survey",
+          "source_label": "di Mino (source survey)",
           "source_locator": "CHIC (1996); FMV 2021, 2022; Gardiner (1957)",
           "confidence": "REJECTED",
           "notes": "No source-backed sign-specific Phaistos Disc relationship was found; Phaistos remains a visual control system only."
@@ -3781,7 +3719,8 @@
       "scholarly_phaistos_disc_comparanda": [],
       "llm_visual_comparanda_opinion": [],
       "llm_phaistos_disc_visual_opinion": [],
-      "source_blocked_fields": []
+      "source_blocked_fields": [],
+      "notes": "Entered at SPECULATIVE zu (AB 79 ṯu/zu): found only on clay (6 of 6 occurrences), it fits zu best in the corpus test (di Mino, corpus evaluation) without clashing with any other CH value, giving CHIC_057 a-te*-zu*-i* and CHIC_104 zu*-i*-du. Held at SPECULATIVE until it is attested after CHIC, and because it lacks graphic continuity with AB 79."
     },
     {
       "id": "CH_033",
@@ -3982,12 +3921,12 @@
       "phaistos_disc_correspondences": [
         {
           "pd_sign": "PD 14",
-          "pd_name": "CATTAIL (Table 7.1)",
+          "pd_name": "MANACLES (Table 7.1)",
           "la_sign": "AB59/ta",
-          "basis": "Table 7.1 equation",
+          "basis": "Table 7.1 equation; CH 034 = su (CANDIDATE) holds in CH, while PD 14 fits no value on the Disc (UNRESOLVABLE)",
           "confidence": "LOW",
           "source": "Meissner & Salgarella 2024 Table 7.1",
-          "note": "Authors express skepticism"
+          "note": "Younger in Meissner & Salgarella 2024, Table 7.1, 145 (authors register skepticism)"
         }
       ],
       "sources": [
@@ -4004,7 +3943,7 @@
           "target_sign": "AB59",
           "target_label": "AB59",
           "relationship_type": "direct_source_claim",
-          "source_label": "Ferrara, Montecchi & Valério 2022 via corpus validation",
+          "source_label": "Ferrara, Montecchi & Valério 2022",
           "source_locator": "Ferrara, Montecchi & Valério 2022 Appendix 1",
           "confidence": "HIGH",
           "notes": "Published CH→Linear A palaeographic correspondence (FMV 2022 Appendix 1)."
@@ -4028,7 +3967,7 @@
           "target_sign": "none_found_after_survey",
           "target_label": "none found after source survey",
           "relationship_type": "rejected_parallel",
-          "source_label": "corpus validation source survey",
+          "source_label": "di Mino (source survey)",
           "source_locator": "CHIC (1996); FMV 2021, 2022; Gardiner (1957)",
           "confidence": "REJECTED",
           "notes": "No sign-specific published Egyptian hieroglyphic derivation is established in the primary literature surveyed."
@@ -4037,13 +3976,13 @@
       "scholarly_phaistos_disc_comparanda": [
         {
           "target_system": "Phaistos Disc",
-          "target_sign": "none_found_after_survey",
-          "target_label": "none found after source survey",
-          "relationship_type": "rejected_parallel",
-          "source_label": "corpus validation source survey",
-          "source_locator": "CHIC (1996); FMV 2021, 2022; Gardiner (1957)",
-          "confidence": "REJECTED",
-          "notes": "No source-backed sign-specific Phaistos Disc relationship was found; Phaistos remains a visual control system only."
+          "target_sign": "PD 14",
+          "target_label": "MANACLES",
+          "relationship_type": "direct_source_claim",
+          "source_label": "Younger in Meissner & Salgarella 2024, Table 7.1",
+          "source_locator": "Meissner & Salgarella 2024, ch. 7 Table 7.1, p. 145 (in Civitillo, Ferrara & Meissner eds., CUP)",
+          "confidence": "LOW_MEDIUM",
+          "notes": "Paired via AB59 ta. CH 034 = su (CANDIDATE) holds in CH, while PD 14 fits no value on the Disc (UNRESOLVABLE)"
         }
       ],
       "llm_visual_comparanda_opinion": [],
@@ -4134,7 +4073,7 @@
           "target_sign": "AB58",
           "target_label": "AB58",
           "relationship_type": "direct_source_claim",
-          "source_label": "Ferrara, Montecchi & Valério 2022 via corpus validation",
+          "source_label": "Ferrara, Montecchi & Valério 2022",
           "source_locator": "Ferrara, Montecchi & Valério 2022 Appendix 1",
           "confidence": "HIGH",
           "notes": "Published CH→Linear A palaeographic correspondence (FMV 2022 Appendix 1)."
@@ -4158,7 +4097,7 @@
           "target_sign": "none_found_after_survey",
           "target_label": "none found after source survey",
           "relationship_type": "rejected_parallel",
-          "source_label": "corpus validation source survey",
+          "source_label": "di Mino (source survey)",
           "source_locator": "CHIC (1996); FMV 2021, 2022; Gardiner (1957)",
           "confidence": "REJECTED",
           "notes": "No sign-specific published Egyptian hieroglyphic derivation is established in the primary literature surveyed."
@@ -4170,7 +4109,7 @@
           "target_sign": "none_found_after_survey",
           "target_label": "none found after source survey",
           "relationship_type": "rejected_parallel",
-          "source_label": "corpus validation source survey",
+          "source_label": "di Mino (source survey)",
           "source_locator": "CHIC (1996); FMV 2021, 2022; Gardiner (1957)",
           "confidence": "REJECTED",
           "notes": "No source-backed sign-specific Phaistos Disc relationship was found; Phaistos remains a visual control system only."
@@ -4367,7 +4306,7 @@
           "target_sign": "AB54",
           "target_label": "AB54",
           "relationship_type": "direct_source_claim",
-          "source_label": "Ferrara, Montecchi & Valério 2022 via corpus validation",
+          "source_label": "Ferrara, Montecchi & Valério 2022",
           "source_locator": "Ferrara, Montecchi & Valério 2022 Appendix 1",
           "confidence": "HIGH",
           "notes": "Published CH→Linear A palaeographic correspondence (FMV 2022 Appendix 1)."
@@ -4391,7 +4330,7 @@
           "target_sign": "none_found_after_survey",
           "target_label": "none found after source survey",
           "relationship_type": "rejected_parallel",
-          "source_label": "corpus validation source survey",
+          "source_label": "di Mino (source survey)",
           "source_locator": "CHIC (1996); FMV 2021, 2022; Gardiner (1957)",
           "confidence": "REJECTED",
           "notes": "No sign-specific published Egyptian hieroglyphic derivation is established in the primary literature surveyed."
@@ -4403,7 +4342,7 @@
           "target_sign": "none_found_after_survey",
           "target_label": "none found after source survey",
           "relationship_type": "rejected_parallel",
-          "source_label": "corpus validation source survey",
+          "source_label": "di Mino (source survey)",
           "source_locator": "CHIC (1996); FMV 2021, 2022; Gardiner (1957)",
           "confidence": "REJECTED",
           "notes": "No source-backed sign-specific Phaistos Disc relationship was found; Phaistos remains a visual control system only."
@@ -4532,7 +4471,7 @@
           "target_sign": "AB57",
           "target_label": "AB57",
           "relationship_type": "direct_source_claim",
-          "source_label": "Ferrara, Montecchi & Valério 2022 via corpus validation",
+          "source_label": "Ferrara, Montecchi & Valério 2022",
           "source_locator": "Ferrara, Montecchi & Valério 2022 Appendix 1",
           "confidence": "HIGH",
           "notes": "Published CH→Linear A palaeographic correspondence (FMV 2022 Appendix 1)."
@@ -4556,7 +4495,7 @@
           "target_sign": "none_found_after_survey",
           "target_label": "none found after source survey",
           "relationship_type": "rejected_parallel",
-          "source_label": "corpus validation source survey",
+          "source_label": "di Mino (source survey)",
           "source_locator": "CHIC (1996); FMV 2021, 2022; Gardiner (1957)",
           "confidence": "REJECTED",
           "notes": "No sign-specific published Egyptian hieroglyphic derivation is established in the primary literature surveyed."
@@ -4568,7 +4507,7 @@
           "target_sign": "none_found_after_survey",
           "target_label": "none found after source survey",
           "relationship_type": "rejected_parallel",
-          "source_label": "corpus validation source survey",
+          "source_label": "di Mino (source survey)",
           "source_locator": "CHIC (1996); FMV 2021, 2022; Gardiner (1957)",
           "confidence": "REJECTED",
           "notes": "No source-backed sign-specific Phaistos Disc relationship was found; Phaistos remains a visual control system only."
@@ -4774,9 +4713,9 @@
       "linear_a_correspondences": [
         {
           "linear_a_sign": "AB86",
-          "basis": "Davis 2024 syllabotactic homomorph analysis (Table 8.2, trio #21)",
+          "basis": "Davis 2026 syllabotactic homomorph analysis (Table 9.2, trio 21, p. 343)",
           "confidence": "MEDIUM",
-          "notes": "Phonetic value unresolved in both LA and LB. Graphic correspondence validated by Davis syllabotactic method."
+          "notes": "Phonetic value unresolved: LA *86 has no syllabic value (no clean syllabic Linear A word), and Linear B already writes na with B 06 and mi with B 73. CH 040 keeps mi (SPECULATIVE); PD 25 keeps mi? as an alternate."
         }
       ],
       "sources": [
@@ -4790,7 +4729,18 @@
       "scholarly_phaistos_disc_comparanda": [],
       "llm_visual_comparanda_opinion": [],
       "llm_phaistos_disc_visual_opinion": [],
-      "source_blocked_fields": []
+      "source_blocked_fields": [],
+      "phaistos_disc_correspondences": [
+        {
+          "pd_sign": "PD 25",
+          "pd_name": "SHIP",
+          "la_sign": "AB86",
+          "basis": "Davis 2026 pairs both PD 25 (Table 8.2 trio 8, 318) and CH 040 (Table 9.2 trio 21, 343) with LA AB86",
+          "confidence": "MEDIUM",
+          "source": "Davis 2026 Table 8.2 & Table 9.2",
+          "note": "Shared LA *86 homomorph across CH and Phaistos Disc"
+        }
+      ]
     },
     {
       "id": "CH_041",
@@ -4885,9 +4835,9 @@
       "linear_a_correspondences": [
         {
           "linear_a_sign": "AB54",
-          "basis": "Davis 2024 syllabotactic homomorph analysis (Table 8.2, trio #16)",
+          "basis": "Davis 2026 syllabotactic homomorph analysis (Table 9.2, trio 16, p. 343)",
           "confidence": "HIGH",
-          "notes": "Alternative to Ferrara 2022 CH 037→AB54. Davis identifies CH 041 as the homomorph. FMV 2022 and Davis 2024 derive AB 54 from distinct CH sign variants (037 vs. 041)."
+          "notes": "Alternative to Ferrara 2022 CH 037→AB54. Davis identifies CH 041 as the homomorph. FMV 2022 and Davis 2026 derive AB 54 from distinct CH sign variants (037 vs. 041)."
         }
       ],
       "sources": [
@@ -5010,15 +4960,6 @@
           "notes": "Use as later Aegean control, not as independent CH phonetic proof."
         }
       ],
-      "phaistos_disc_correspondences": [
-        {
-          "pd_sign": "PD 44",
-          "pd_name": "SMALL AXE",
-          "basis": "pictographic: both depict double axe (labrys)",
-          "confidence": "STRONG",
-          "source": "di Mino sign bridge"
-        }
-      ],
       "sources": [
         {
           "label": "Ferrara, Montecchi & Valério 2022",
@@ -5033,7 +4974,7 @@
           "target_sign": "AB08",
           "target_label": "AB08",
           "relationship_type": "direct_source_claim",
-          "source_label": "Ferrara, Montecchi & Valério 2022 via corpus validation",
+          "source_label": "Ferrara, Montecchi & Valério 2022",
           "source_locator": "Ferrara, Montecchi & Valério 2022 Appendix 1",
           "confidence": "HIGH",
           "notes": "Published CH→Linear A palaeographic correspondence (FMV 2022 Appendix 1)."
@@ -5057,7 +4998,7 @@
           "target_sign": "none_found_after_survey",
           "target_label": "none found after source survey",
           "relationship_type": "rejected_parallel",
-          "source_label": "corpus validation source survey",
+          "source_label": "di Mino (source survey)",
           "source_locator": "CHIC (1996); FMV 2021, 2022; Gardiner (1957)",
           "confidence": "REJECTED",
           "notes": "No sign-specific published Egyptian hieroglyphic derivation is established in the primary literature surveyed."
@@ -5069,7 +5010,7 @@
           "target_sign": "none_found_after_survey",
           "target_label": "none found after source survey",
           "relationship_type": "rejected_parallel",
-          "source_label": "corpus validation source survey",
+          "source_label": "di Mino (source survey)",
           "source_locator": "CHIC (1996); FMV 2021, 2022; Gardiner (1957)",
           "confidence": "REJECTED",
           "notes": "No source-backed sign-specific Phaistos Disc relationship was found; Phaistos remains a visual control system only."
@@ -5167,11 +5108,12 @@
       "phaistos_disc_correspondences": [
         {
           "pd_sign": "PD 15",
-          "pd_name": "BOOMERANG (Table 7.1)",
+          "pd_name": "MATTOCK (Table 7.1)",
           "la_sign": "LB12/so",
-          "basis": "Table 7.1 equation",
+          "basis": "Table 7.1 equation pairing CH 043 and PD 15 with LB *12 so (no Linear A homomorph)",
           "confidence": "LOW-MEDIUM",
-          "source": "Meissner & Salgarella 2024 Table 7.1"
+          "source": "Meissner & Salgarella 2024 Table 7.1",
+          "note": "Younger in Meissner & Salgarella 2024, Table 7.1, 145"
         }
       ],
       "sources": [
@@ -5188,7 +5130,7 @@
           "target_sign": "AB01",
           "target_label": "AB01",
           "relationship_type": "direct_source_claim",
-          "source_label": "Ferrara, Montecchi & Valério 2022 via corpus validation",
+          "source_label": "Ferrara, Montecchi & Valério 2022",
           "source_locator": "Ferrara, Montecchi & Valério 2022 Appendix 1",
           "confidence": "HIGH",
           "notes": "Published CH→Linear A palaeographic correspondence (FMV 2022 Appendix 1)."
@@ -5212,7 +5154,7 @@
           "target_sign": "none_found_after_survey",
           "target_label": "none found after source survey",
           "relationship_type": "rejected_parallel",
-          "source_label": "corpus validation source survey",
+          "source_label": "di Mino (source survey)",
           "source_locator": "CHIC (1996); FMV 2021, 2022; Gardiner (1957)",
           "confidence": "REJECTED",
           "notes": "No sign-specific published Egyptian hieroglyphic derivation is established in the primary literature surveyed."
@@ -5221,13 +5163,13 @@
       "scholarly_phaistos_disc_comparanda": [
         {
           "target_system": "Phaistos Disc",
-          "target_sign": "none_found_after_survey",
-          "target_label": "none found after source survey",
-          "relationship_type": "rejected_parallel",
-          "source_label": "corpus validation source survey",
-          "source_locator": "CHIC (1996); FMV 2021, 2022; Gardiner (1957)",
-          "confidence": "REJECTED",
-          "notes": "No source-backed sign-specific Phaistos Disc relationship was found; Phaistos remains a visual control system only."
+          "target_sign": "PD 15",
+          "target_label": "MATTOCK",
+          "relationship_type": "direct_source_claim",
+          "source_label": "Younger in Meissner & Salgarella 2024, Table 7.1",
+          "source_locator": "Meissner & Salgarella 2024, ch. 7 Table 7.1, p. 145 (in Civitillo, Ferrara & Meissner eds., CUP)",
+          "confidence": "LOW_MEDIUM",
+          "notes": "Paired via LB *12 so; Younger's Table 7.1 equation has no Linear A homomorph"
         }
       ],
       "llm_visual_comparanda_opinion": [],
@@ -5448,7 +5390,7 @@
           "target_sign": "AB74",
           "target_label": "AB74",
           "relationship_type": "direct_source_claim",
-          "source_label": "Ferrara, Montecchi & Valério 2022 via corpus validation",
+          "source_label": "Ferrara, Montecchi & Valério 2022",
           "source_locator": "Ferrara, Montecchi & Valério 2022 Appendix 1",
           "confidence": "MEDIUM",
           "notes": "Published CH→Linear A palaeographic correspondence (FMV 2022 Appendix 1)."
@@ -5472,7 +5414,7 @@
           "target_sign": "none_found_after_survey",
           "target_label": "none found after source survey",
           "relationship_type": "rejected_parallel",
-          "source_label": "corpus validation source survey",
+          "source_label": "di Mino (source survey)",
           "source_locator": "CHIC (1996); FMV 2021, 2022; Gardiner (1957)",
           "confidence": "REJECTED",
           "notes": "No sign-specific published Egyptian hieroglyphic derivation is established in the primary literature surveyed."
@@ -5484,7 +5426,7 @@
           "target_sign": "none_found_after_survey",
           "target_label": "none found after source survey",
           "relationship_type": "rejected_parallel",
-          "source_label": "corpus validation source survey",
+          "source_label": "di Mino (source survey)",
           "source_locator": "CHIC (1996); FMV 2021, 2022; Gardiner (1957)",
           "confidence": "REJECTED",
           "notes": "No source-backed sign-specific Phaistos Disc relationship was found; Phaistos remains a visual control system only."
@@ -5498,7 +5440,7 @@
       "id": "CH_046",
       "ch_number": "046",
       "label": "limb-like outline",
-      "pictographic_description": "bent limb-like outline",
+      "pictographic_description": "bent organic limb profile, often pierced by a vertical or horizontal shaft on hard-stone seals (CHIC 1996 p. 405; distinct from 060)",
       "douros_pua": "U+F212E",
       "douros_glyph": "󲄮",
       "douros_g_series_variants": [
@@ -5677,7 +5619,7 @@
       "linear_a_correspondences": [
         {
           "linear_a_sign": "AB77",
-          "basis": "Table 7.1 PD/CH/LA comparison (Civitillo, Ferrara & Meissner 2024)",
+          "basis": "Table 7.1 PD/CH/LA comparison (Meissner & Salgarella 2024, p. 145)",
           "confidence": "LOW",
           "notes": "PD 12 ↔ CH 047 ↔ AB77 (ka). Authors explicitly skeptical: 'implausible in our view'. Alternative: AB78 (qe)."
         }
@@ -5686,11 +5628,11 @@
         {
           "pd_sign": "PD 12",
           "pd_name": "SHIELD (Table 7.1)",
-          "la_sign": "AB77/ka or AB78/qe",
-          "basis": "Table 7.1 equation",
-          "confidence": "LOW",
+          "la_sign": "AB77/ka or AB78/qe (Table 7.1); CH 047 = ka (CANDIDATE)",
+          "basis": "Table 7.1 lists AB77/ka or AB78/qe (Owens: AB78/qe); CH 047 reads ka (CANDIDATE) in CH, while PD 12 reads qe on the Disc, with ka? as an alternate that would let PD 13 read pa?",
+          "confidence": "LOW-MEDIUM",
           "source": "Meissner & Salgarella 2024 Table 7.1",
-          "note": "Authors consider this 'implausible'"
+          "note": "Younger in Meissner & Salgarella 2024, Table 7.1, 145 (authors consider AB77/ka implausible)"
         }
       ],
       "sources": [
@@ -5861,7 +5803,7 @@
       "linear_a_correspondences": [
         {
           "linear_a_sign": "AB37",
-          "basis": "Davis 2024 syllabotactic homomorph analysis (Table 8.2, trio #15)",
+          "basis": "Davis 2026 syllabotactic homomorph analysis (Table 9.2, trio 15, p. 343)",
           "confidence": "HIGH",
           "notes": "Not in Ferrara 2022 Appendix 1. Statistically validated."
         }
@@ -5877,7 +5819,17 @@
       "scholarly_phaistos_disc_comparanda": [],
       "llm_visual_comparanda_opinion": [],
       "llm_phaistos_disc_visual_opinion": [],
-      "source_blocked_fields": []
+      "source_blocked_fields": [],
+      "phaistos_disc_correspondences": [
+        {
+          "pd_sign": "PD 10",
+          "pd_name": "ARROW",
+          "la_sign": "AB59/ta",
+          "basis": "Arrow pictograph convergence: CH 049 = ta (SPECULATIVE) matches PD 10 ARROW = ta? (EXPLORATORY-OPEN)",
+          "confidence": "MEDIUM",
+          "source": "di Mino sign bridge"
+        }
+      ]
     },
     {
       "id": "CH_050",
@@ -5988,7 +5940,7 @@
       "id": "CH_051",
       "ch_number": "051",
       "label": "upright dagger / spearhead with tang and pommel",
-      "pictographic_description": "spindle / pointed plumb-bob",
+      "pictographic_description": "upright short bronze dagger / spearhead with triangular blade, short tang, and round dot or ring pommel (CHIC 1996 p. 409, Class XI 'Armes', SM 15/17)",
       "douros_pua": "U+F2137",
       "douros_glyph": "󲄷",
       "douros_g_series_variants": [
@@ -6079,7 +6031,28 @@
         "CHIC 1996 (Olivier & Godart)"
       ],
       "metadata_completion_status": "STUB",
-      "scholarly_linear_a_comparanda": [],
+      "scholarly_linear_a_comparanda": [
+        {
+          "target_system": "Linear A",
+          "target_sign": "A312",
+          "target_label": "A312 (*312)",
+          "relationship_type": "direct_source_claim",
+          "source_label": "Ferrara, Montecchi & Valério 2022; Meissner & Salgarella 2024",
+          "source_locator": "FMV 2022 Appendix 2; Meissner & Salgarella 2024 Table 7.2, p. 152",
+          "confidence": "MEDIUM",
+          "notes": "Direct graphic counterpart (pointed triangular blade over horizontal base, short tang, pommel bar; verified on HT 26a and HT 38 TELA+*312 vs CHIC #089.b 051-051-051-041)."
+        },
+        {
+          "target_system": "Linear A",
+          "target_sign": "AB03",
+          "target_label": "AB03 (pa)",
+          "relationship_type": "direct_source_claim",
+          "source_label": "Meissner & Salgarella 2024",
+          "source_locator": "Meissner & Salgarella 2024 (in Civitillo, Ferrara & Meissner 2024), pp. 152, 156–158",
+          "confidence": "SPECULATIVE",
+          "notes": "Case-study proposal deriving AB 03 pa from CH 051 (dagger; archaic round pommel dot on PH 7a and Knossos ivory sceptre ring; Pre-Greek phasganon / Myc. pa-ka-na)."
+        }
+      ],
       "scholarly_linear_b_comparanda": [],
       "scholarly_egyptian_comparanda": [],
       "scholarly_phaistos_disc_comparanda": [],
@@ -6172,7 +6145,7 @@
       "linear_a_correspondences": [
         {
           "linear_a_sign": "AB24",
-          "basis": "Davis 2024 syllabotactic homomorph analysis (Table 8.2, trio #7)",
+          "basis": "Davis 2026 syllabotactic homomorph analysis (Table 9.2, trio 7, p. 343)",
           "confidence": "HIGH",
           "notes": "Not in Ferrara 2022 Appendix 1. Davis includes in 21-trio syllabotactic analysis; statistically validated."
         }
@@ -6193,8 +6166,8 @@
     {
       "id": "CH_053",
       "ch_number": "053",
-      "label": "two-handled jug / amphora",
-      "pictographic_description": "two-handled jug / amphora",
+      "label": "one-handled spouted jug",
+      "pictographic_description": "one-handled spouted jug (CHIC p. 17; Ferrara, Montecchi & Valério 2021, Fig. 10)",
       "douros_pua": "U+F213B",
       "douros_glyph": "󲄻",
       "douros_g_series_variants": [
@@ -6296,8 +6269,8 @@
     {
       "id": "CH_054",
       "ch_number": "054",
-      "label": "frontal feline / cat mask",
-      "pictographic_description": "ewer / spouted pitcher with handle",
+      "label": "two-handled jug",
+      "pictographic_description": "two-handled jug (Meissner & Salgarella 2024, Table 7.2)",
       "douros_pua": "U+F213D",
       "douros_glyph": "󲄽",
       "douros_g_series_variants": [
@@ -6866,7 +6839,7 @@
       "id": "CH_060",
       "ch_number": "060",
       "label": "right-angle crook / carpenter's square",
-      "pictographic_description": "right-angle crook / carpenter's square",
+      "pictographic_description": "slender vertical stem with a single acute downward top hook/barb (2 strokes, CHIC 1996 p. 412; distinct from 046)",
       "douros_pua": "U+F2148",
       "douros_glyph": "󲅈",
       "douros_g_series_variants": [
@@ -7151,7 +7124,7 @@
       "linear_a_correspondences": [
         {
           "linear_a_sign": "AB06",
-          "basis": "Table 7.1 PD/CH/LA comparison (Civitillo, Ferrara & Meissner 2024)",
+          "basis": "Table 7.1 PD/CH/LA comparison (Meissner & Salgarella 2024, p. 145)",
           "confidence": "LOW",
           "notes": "PD 23 ↔ CH 062 ↔ AB06 (na). Authors explicitly skeptical."
         }
@@ -7161,10 +7134,10 @@
           "pd_sign": "PD 23",
           "pd_name": "COLUMN (Table 7.1)",
           "la_sign": "AB06/na",
-          "basis": "Table 7.1 equation",
+          "basis": "Table 7.1 equation; PD 23 = na holds on the Disc, while CH 062 = na is REJECTED in CH (active CH na is CH 070)",
           "confidence": "LOW",
           "source": "Meissner & Salgarella 2024 Table 7.1",
-          "note": "Authors express skepticism"
+          "note": "Younger in Meissner & Salgarella 2024, Table 7.1, 145 (authors register skepticism)"
         }
       ],
       "sources": [
@@ -7277,7 +7250,8 @@
       "scholarly_phaistos_disc_comparanda": [],
       "llm_visual_comparanda_opinion": [],
       "llm_phaistos_disc_visual_opinion": [],
-      "source_blocked_fields": []
+      "source_blocked_fields": [],
+      "notes": "Entered at SPECULATIVE ko (AB 70): it fits ko best in the corpus test (di Mino, corpus evaluation) without clashing with any other CH value, giving CHIC_141 ko*-re (Linear A KU-RE), CHIC_112 ti*-na*-ra-ko*-ja and CHIC_052 ko*-ka-t*-re. Held at SPECULATIVE until it is attested after CHIC, and because the test does not support ko when o and u are merged."
     },
     {
       "id": "CH_064",
@@ -7522,7 +7496,8 @@
       "scholarly_phaistos_disc_comparanda": [],
       "llm_visual_comparanda_opinion": [],
       "llm_phaistos_disc_visual_opinion": [],
-      "source_blocked_fields": []
+      "source_blocked_fields": [],
+      "notes": "Full-height double-bar stiktogram word divider (||; FMV 2021, 17–18, Fig. 14), attested between sign groups on CHIC_059 aB (X 038-071 || 070 X 400[), CHIC_095 a, and CHIC_305 alpha (042 || 016-062 ><); not a phonetic syllabogram."
     },
     {
       "id": "CH_067",
@@ -7760,7 +7735,7 @@
       "linear_a_correspondences": [
         {
           "linear_a_sign": "AB76",
-          "basis": "Davis 2024 syllabotactic homomorph analysis (Table 8.2, trio #20)",
+          "basis": "Davis 2026 syllabotactic homomorph analysis (Table 9.2, trio 20, p. 343)",
           "confidence": "MEDIUM",
           "notes": "Phonetic value unresolved in both LA and LB. Graphic correspondence validated by Davis syllabotactic method."
         }
@@ -7872,7 +7847,7 @@
       "linear_a_correspondences": [
         {
           "linear_a_sign": "AB02",
-          "basis": "Davis 2024 syllabotactic homomorph analysis (Table 8.2, trio #11)",
+          "basis": "Davis 2026 syllabotactic homomorph analysis (Table 9.2, trio 11, p. 343)",
           "confidence": "HIGH",
           "notes": "Not in Ferrara 2022 Appendix 1. Statistically validated by Davis syllabotactic method."
         }
@@ -8312,7 +8287,8 @@
       "scholarly_phaistos_disc_comparanda": [],
       "llm_visual_comparanda_opinion": [],
       "llm_phaistos_disc_visual_opinion": [],
-      "source_blocked_fields": []
+      "source_blocked_fields": [],
+      "notes": "Primary plates (CHIC 1996, 417; #304 delta, #306 beta, #312 delta; FMV 2023, 117–118) depict a rectangular chest or block with an angled top projection rather than an arched dome. Three seal attestations are too few to test; wi fits all three and is the value to watch."
     },
     {
       "id": "CH_077",
@@ -8971,7 +8947,7 @@
       "llm_visual_comparanda_opinion": [],
       "llm_phaistos_disc_visual_opinion": [],
       "source_blocked_fields": [],
-      "notes": "Alternates directly with CH 068 (*28b) in the intact Petras archival pair PE_Hh_016 b (X 039-070-086 50) <-> PE_Ha_003 b (039-070-068), matching Del Freo's 086/068 alternation note on Iouktas seal IO_S_2_2_001."
+      "notes": "Alternates directly with CH 068 (*28b) in the intact Petras archival pair PE_Hh_016 b (X 039-070-086 50) <-> PE_Ha_003 b (039-070-068), matching Del Freo's 086/068 alternation note on Iouktas seal IO_S_2_2_001. Merged as the closed-frame archival allograph of CH 068 (*28b; FMV 2021, 19–20, Table 1): on Petras compilation bar PE_Hh_016 b (X 039-070-086 50; Tsipopoulou & Hallager 2010, 70–71, 241), the scribe copied the exact sign group of incoming crescent PE_Ha_003 beta (039-070-068 = di-na*-*28b)."
     },
     {
       "id": "CH_087",
@@ -9372,7 +9348,7 @@
       "linear_a_correspondences": [
         {
           "linear_a_sign": "AB26",
-          "basis": "Davis 2024 syllabotactic homomorph analysis (Table 8.2, trio #12)",
+          "basis": "Davis 2026 syllabotactic homomorph analysis (Table 9.2, trio 12, p. 343)",
           "confidence": "HIGH",
           "notes": "Not in Ferrara 2022 Appendix 1. Statistically validated."
         }
@@ -9525,9 +9501,9 @@
       "linear_a_correspondences": [
         {
           "linear_a_sign": "AB38",
-          "basis": "Davis 2024 syllabotactic homomorph analysis (Table 8.2, trio #2)",
+          "basis": "Davis 2026 syllabotactic homomorph analysis (Table 9.2, trio 2, p. 343)",
           "confidence": "HIGH",
-          "notes": "Alternative to Ferrara 2022 CH 028→AB38; Davis identifies CH 094 as the homomorph of AB38/e. FMV 2022 and Davis 2024 link AB 38 to distinct CH signs (028 vs. 094)."
+          "notes": "Alternative to Ferrara 2022 CH 028→AB38; Davis identifies CH 094 as the homomorph of AB38/e. FMV 2022 and Davis 2026 link AB 38 to distinct CH signs (028 vs. 094)."
         }
       ],
       "sources": [
@@ -9597,7 +9573,7 @@
       "linear_a_correspondences": [
         {
           "linear_a_sign": "AB60",
-          "basis": "Davis 2024 syllabotactic homomorph analysis (Table 8.2, trio #8)",
+          "basis": "Davis 2026 syllabotactic homomorph analysis (Table 9.2, trio 8, p. 343)",
           "confidence": "HIGH",
           "notes": "Not in Ferrara 2022 Appendix 1. Davis includes in 21-trio syllabotactic analysis; statistically validated."
         }

@@ -9,7 +9,7 @@ site: "Malia (Town)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-10T22:11:12Z
 ---
 
 # CHIC_328—Table a offrandes #328
@@ -53,15 +53,17 @@ updated: 2026-12-07T22:45:49Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | closing clause: 034-056-077-049 \| 038-029 |
-| Words | \[062\]-SU-\[002\]-DU-NA\*-\[025\]-SA-\[051\]-NA\*-E\*, SU-DU-RU-TA\*, JA-TE\* |
-| Gloss | Monumental Malia blue-limestone offering table (16 continuous signs; opening/middle blocked by unvalued 062, 002, 051, 094) closing with exploratory votive stela/cippus (su-du-ru-ta\*, Ug. ztr &lt; Hitt. šittar(i-)/s/zuttaru) \| ja-te\* (cf. Linear A PH Zb 4 I-JA-TE) |
-| Notes | Longest single continuous Cretan Hieroglyphic monumental inscription, separating the readable closing ritual clause from the four unvalued signs blocking the opening ten signs. |
+| Words | \[062\]-SU-PU\*-DU-NA\*-A₂\*-SA-\[051\]-NA\*-E\*, SU-DU-RU-TA\*, JA-TE\* |
+| Gloss | \[062\]-su-pu\*-du-na\*-a₂\*-sa-\[051\]-na\*-e\*, within it su-pu\* 'basin' (suppu) and na\*-a₂\*-sa 'serpent' (naḥaš) \| inscription (su-du-ru-ta\*, šiṭirt-) \| ja-te\* (cf. Linear A PH Zb 4 I-JA-TE) |
+| Notes | Blue limestone offering table from Malia (HM E 415), the longest continuous Cretan Hieroglyphic inscription, sixteen signs; 062 and 051 have no value. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/SU_DU_RU_TA\|SU-DU-RU-TA\*]] | `034-056-077-049` | Tier 1 (SPECULATIVE) | votive stela, cippus, or stone altar (Malia Stone Altar CHIC_328) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/NA_A_SA\|NA\*-A₂\*-SA]] | `070-025-019` | Tier 1 (SPECULATIVE) | serpent |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/SU_PU\|SU-PU\*]] | `034-002` | Tier 1 (SPECULATIVE) | bowl, basin |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/SU_DU_RU_TA\|SU-DU-RU-TA\*]] | `034-056-077-049` | Tier 1 (SPECULATIVE) | inscription, text |
 
 ## External viewers and seal records
 

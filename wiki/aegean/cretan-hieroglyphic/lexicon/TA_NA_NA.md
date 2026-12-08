@@ -1,7 +1,7 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/TA_NA_NA
 title: "TA*-NA*-NA* (049-070-070)"
-desc: "Cretan Hieroglyphic word TA*-NA*-NA* [049-070-070], Tier 1 SPECULATIVE: Tannan, 'Dragon' (personal name, a seal owner)."
+desc: "Cretan Hieroglyphic word TA*-NA*-NA* [049-070-070], Tier 1 SPECULATIVE: Tannan, 'Dragon', a man's name."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
 form: "TA*-NA*-NA*"
@@ -12,7 +12,7 @@ reading: "tannan-"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-04T02:02:51Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-09T20:12:21Z
 ---
 
 # TA*-NA*-NA* (049-070-070)
@@ -31,7 +31,7 @@ updated: 2026-12-07T02:51:06Z
 | CH sequence | `049-070-070` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_049\|CH_049]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_070\|CH_070]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_070\|CH_070]]) |
 | Sign-value basis | 049=ta SPECULATIVE; 070=na SPECULATIVE |
 | Proposed reading | tannan- |
-| Meaning | Tannan, 'Dragon' (personal name, a seal owner) |
+| Meaning | Tannan, 'Dragon', a man's name |
 | Root | t-n-n |
 | Proto-Semitic | \*tVnnVn- (ID 238) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
@@ -42,21 +42,8 @@ updated: 2026-12-07T02:51:06Z
 
 | Language | Citation |
 |---|---|
-| Ugaritic | tnn (I) 'dragon', syllabic tu-un-na-nu; tnn (II), a man's name (DULAT 860) |
-| Hebrew | tannîn 'sea-monster, sea-dragon, serpent' (HALOT 1764–1765) |
-| Linear A | TA-NA-TI Tanāti, on the same root (HT 7a, HT 10b, HT 49a, HT 98a) |
-
-## Symmetric multi-family rivals
-
-| Family | Assessment |
-|---|---|
-| Luwian | 0 headword matches |
-| Hurrian | 0 headword matches |
-| Egyptian | 0 headword matches |
-
-## Linear A parallels
-
-[[wiki/linear-a/inscriptions/HT/HT/HT7a|HT7a]] ([[wiki/linear-a/words/T/TA_NA_TI|TA-NA-TI]]), [[wiki/linear-a/inscriptions/HT/HT/HT10b|HT10b]] ([[wiki/linear-a/words/T/TA_NA_TI|TA-NA-TI]]), [[wiki/linear-a/inscriptions/HT/HT/HT49a|HT49a]] ([[wiki/linear-a/words/T/TA_NA_TI|TA-NA-TI]]), [[wiki/linear-a/inscriptions/HT/HT/HT98a|HT98a]] ([[wiki/linear-a/words/T/TA_NA_TI|TA-NA-TI]]).
+| Ugaritic | tnn (I), a divine name, 'dragon', syllabic tu-un-na-nu (Ug 5 137 I 8); tnn (II), a man's name, syllabic tu-ni-in-na (DULAT 860) |
+| Hebrew | תַּנִּין tannîn 'sea-monster, dragon, serpent' (HALOT 1764–1765) |
 
 ## Attestations
 
@@ -66,6 +53,6 @@ updated: 2026-12-07T02:51:06Z
 
 ## Notes
 
-Sole legend of a seal impressed on Knossos nodule CHIC_167 (HM 206, 1611), whose die also stamps crescents CHIC_013 and CHIC_015 (incised 011-056 i\*-du). Its a-vocalism matches Linear A TA-NA-TI against syllabic Ugaritic tu-un-na-nu.
+Seal impression CHIC_167 from Knossos, KN I (1/4) 12, 049-070-070 &gt;&lt; from one face of a four-sided seal (HM 206, 1611; CMS II, 8, 71; CHIC 1996, 209). It is stamped on the crescent nodules CHIC_013 and CHIC_015, both with i\*-du 'share' on γ, and on CHIC_013 beside the seal CHIC_124, X mi\*-te\*-te\*.
 
 <!-- END kaphtor:record -->

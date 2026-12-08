@@ -42,7 +42,7 @@ updated: 2026-12-07T22:45:49Z
 
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
-| a | `019-034 1 003-•\[` | unmarked | signs |  |
+| a | `019-034 \| 003-•\[` | unmarked | signs |  |
 | b | `036-092\[` | unmarked | signs |  |
 
 ## Signs attested
@@ -54,20 +54,20 @@ updated: 2026-12-07T22:45:49Z
 | Field | Value |
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
-| Focus sequence | a: 019-034 1 003-•\[ \| b: 036-092\[ |
-| Words | SA-SU 1, \[036\]-RU\*\[ |
-| Gloss | sa-su 1 (enumerated two-syllable entry on clay blade) · \[003\]-•\[ \| \[036\]-ru\*\[ (broken) |
-| Notes | Fragmentary Malia Palace two-sided clay blade documenting an intact core-readable entry sa-su counted 1 beside broken 036-092\[. Rival: short s-s stem admits Ugaritic s/śs/św 'horse', Hebrew šēš / Egyptian šs 'linen, alabaster', Akkadian sāsu, and Luwian/Hurrian s-s stems. |
+| Focus sequence | a: 019-034 \| 003-•\[ \| b: 036-092\[ |
+| Words | SA-SU, \[036\]-RU\*\[ |
+| Gloss | a: horse (sa-su, sūsu) \| \[003\]-•\[ ‖ b: \[036\]-ru\*\[ (broken) |
+| Notes | Broken two-sided blade from the Malia Palace (HM 1385): sa-su, whole, then a stroke and the broken 003-•\[; face b has 036-092\[. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/SA_SU\|SA-SU]] | `019-034` | Tier 1 (SPECULATIVE) | horse, fine linen/alabaster, or moth/stone (enumerated 1 on Malia Palace clay blade CHIC_109; short sibilant stem saturated across families) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/SA_SU\|SA-SU]] | `019-034` | Tier 1 (SPECULATIVE) | horse |
 
 ## Apparatus
 
-b Traces dans la cassure: 30\[ ?; CHIC p. 159 (#109 MA/P Hf (06) 01): face a reads 019-034 1 003-•\[ (the vertical stroke after 019-034 is the numeral 1, not a word divider); face b reads 036-092\[ with traces of 30\[? in the break.
+b Traces dans la cassure: 30\[ ?
 
 ## Source
 

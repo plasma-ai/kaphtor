@@ -50,14 +50,14 @@ updated: 2026-12-07T22:45:49Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | a: 070-019 |
 | Words | NA\*-SA |
-| Gloss | na\*-sa ('offering, tribute; chief', NWS nšʾ; bare stem of Knossos na\*-sa-i\*) |
-| Notes | Post-CHIC Myrtos-Pyrgos vessel-handle impression anchoring the bare stem of Knossos clay bar entry CHIC_061 c (na\*-sa-i\* 1). Rival: Akkadian nišū 'palace retainers' (CAD N/2 283), alongside Luwian \*Annass(i)-, Egyptian ns/nš, and Hurrian šena (reversed). |
+| Gloss | chief, prince (na\*-sa, naśīʾ-) |
+| Notes | Seal impression on a vessel handle from Myrtos–Pyrgos. The Knossos bar CHIC_061 has the same stem with 009, na\*-sa-i\* 1 (070-019-009), on face c. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/NA_SA\|NA\*-SA]] | `070-019` | Tier 1 (SPECULATIVE) | offering, tribute, chief, or household retainers (Myrtos–Pyrgos seal impression CMS_II_6230; bare stem of Knossos na\*-sa-i\*) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/NA_SA\|NA\*-SA]] | `070-019` | Tier 1 (SPECULATIVE) | chief, prince |
 
 ## Source
 

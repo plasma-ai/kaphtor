@@ -12,7 +12,7 @@ confidence_score: 0.55
 reading: "šima"
 attestations: ["PHZb4"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # SI-MA
@@ -84,7 +84,7 @@ di Mino; Gelb 1980; Pagan 1998
 
 ### Note
 
-PH Zb 4 SI-MA 𐄁 I-JA-TE, on a clay vessel: šima ʾiyyate 'name of the island', the common noun in construct. Or the name Šima, Shem, a person named on a commodity vessel as DI-NA-U on KN Zb 27; Amorite ŠU-MU-UM Šumum (Gelb 1980, no. 5941). See the lexicon entry.
+PH Zb 4 SI-MA 𐄁 I-JA-TE, on a clay vessel: šima ʾiyyate 'name of the island', the common noun in construct. Or the name Šima, Shem, a person named on a commodity vessel as DI-NA-U on KN Zb 27; Amorite ŠU-MU-UM Šumum (Gelb 1980, no. 5941).
 
 ### Co-occurring lexicon words
 

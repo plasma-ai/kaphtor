@@ -8,7 +8,7 @@ form: "SA-DI"
 reading: "šadī"
 attestations: ["HT111b"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # SA-DI
@@ -40,7 +40,7 @@ HT 111b .1 SA-DI 4\[, whole and undotted, the numeral broken after (GORILA I 181
 
 ## As a name
 
-HT 111b .1 SA-DI 4\[, the numeral broken after (GORILA I 181). Ugaritic šdy 'land labourer' (KTU 4.868:4; DULAT 799). See the lexicon entry. Rival: the personal name Šadī 'Country man'.
+HT 111b .1 SA-DI 4\[, the numeral broken after (GORILA I 181). Ugaritic šdy 'land labourer' (KTU 4.868:4; DULAT 799). Rival: the personal name Šadī 'Country man'.
 
 ## Cognates
 

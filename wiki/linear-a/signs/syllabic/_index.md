@@ -3,7 +3,7 @@ name: wiki/linear-a/signs/syllabic
 title: Syllabic signs
 desc: Each syllabic sign with its value, its Linear B counterpart, the forms cited for it and the words written with it.
 created: 2026-10-22T18:14:10Z
-updated: 2026-11-18T23:22:55Z
+updated: 2026-12-08T16:03:58Z
 ---
 
 # Syllabic signs
@@ -139,6 +139,8 @@ updated: 2026-11-18T23:22:55Z
 [[wiki/linear-a/signs/syllabic/star164|star164]]: Linear A syllabic *164, speculative: so.
 
 [[wiki/linear-a/signs/syllabic/star21F|star21F]]: Linear A syllabic *21F, proposed: ha.
+
+[[wiki/linear-a/signs/syllabic/star22F|star22F]]: Linear A syllabic *22F, speculative: bi.
 
 [[wiki/linear-a/signs/syllabic/star28B|star28B]]: Linear A syllabic *28B, proposed: yi.
 

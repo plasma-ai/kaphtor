@@ -8,7 +8,7 @@ form: "RA-O-DI-KI"
 reading: "rāʿû diqqi"
 attestations: ["PH2"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # RA-O-DI-KI
@@ -40,7 +40,7 @@ PH 2 .1–2 RA-O-DI-KI 60, RA at the end of .1, under A-SE-TU-\*21F (the female 
 
 ## As a name
 
-PH 2 .1–2 RA-O-DI-KI 60, after the heading A-SE-TU-\*21F (GORILA I 288–289). rāʿû 'herdsman' + diqqi 'of the small cattle': Arabic huwa rāʿī ad-daqāʾiq 'he is the pastor of sheep, or goats' (Lane 896), Ugaritic dqt 'sacrificial ewe, sheep' (DULAT 276), Akkadian rēʾû, rāʾû 'herdsman' (CAD R 303). Rival: a personal name. See the lexicon entry.
+PH 2 .1–2 RA-O-DI-KI 60, after the heading A-SE-TU-\*21F (GORILA I 288–289). rāʿû 'herdsman' + diqqi 'of the small cattle': Arabic huwa rāʿī ad-daqāʾiq 'he is the pastor of sheep, or goats' (Lane 896), Ugaritic dqt 'sacrificial ewe, sheep' (DULAT 276), Akkadian rēʾû, rāʾû 'herdsman' (CAD R 303). Rival: a personal name.
 
 ## Cognates
 

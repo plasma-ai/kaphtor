@@ -10,18 +10,18 @@
     "inputs": {
       "ch_inscriptions": {
         "path": "data/linear-a/cretan-hieroglyphic/cretan_hieroglyphic_inscriptions.json",
-        "bytes": 568193,
-        "sha256": "b556ea00acdc9bc0b2e7d614bcf459ce39142ecf7c64aad1f0618db35bf507bf"
+        "bytes": 568387,
+        "sha256": "fb38ffb615701c00994c0f1998e0ea601859ba84ef254219382ddfef3fb94208"
       },
       "ch_sign_values": {
         "path": "data/linear-a/cretan-hieroglyphic/cretan_hieroglyphic_sign_values.json",
-        "bytes": 37503,
-        "sha256": "0f3906dbd86a5cabb36e0f5c45351adfbc2eb00f1864d9685e5020e9f75522dd"
+        "bytes": 62819,
+        "sha256": "fa5903f976e2843eb59a9236bb6c4fba5553e991e1f866852c9c995f02d80298"
       },
       "linear_a_corpus": {
         "path": "data/linear-a/corpus.json",
-        "bytes": 2320356,
-        "sha256": "22058fa8f46999c67543cc285b794ea3489e1c11d2dcf41b0f0f48dc426aa11c"
+        "bytes": 2320307,
+        "sha256": "ed0c5ad5d952ec4157006442a2eaaef6324dc845da3e13fa83617f53cd22f0ec"
       },
       "linear_b_tokens": {
         "path": "data/share-alike/linear-b/linear_b_tokens.jsonl",
@@ -66,7 +66,7 @@
     },
     "optional_ane_inputs": {}
   },
-  "generated_at_utc": "2026-12-07T23:53:55Z",
+  "generated_at_utc": "2026-12-11T18:20:49Z",
   "seed": 20261203,
   "parameters": {
     "perms": 5000,
@@ -77,7 +77,7 @@
     "holdout_perms": 1000
   },
   "corpora_counts": {
-    "exp14_core_signs": 16,
+    "exp14_core_signs": 15,
     "exp24_exploratory_signs": 24,
     "ch_all_non_emblem_types": 289,
     "ch_clay_types": 171,
@@ -137,35 +137,35 @@
     "downsampled_la_n281_power_curve": [
       {
         "anchor_level": "TOP_12",
-        "mean_transitions": 49.5,
-        "target_win_rate": 0.75,
-        "target_sig_p05_rate": 0.3,
-        "median_margin_M": 3.42,
-        "median_p_M": 0.0932
+        "mean_transitions": 48.1,
+        "target_win_rate": 0.55,
+        "target_sig_p05_rate": 0.1,
+        "median_margin_M": 1.19,
+        "median_p_M": 0.1714
       },
       {
         "anchor_level": "TOP_20",
-        "mean_transitions": 48.1,
-        "target_win_rate": 0.75,
-        "target_sig_p05_rate": 0.25,
-        "median_margin_M": 3.65,
-        "median_p_M": 0.1065
+        "mean_transitions": 48.8,
+        "target_win_rate": 0.8,
+        "target_sig_p05_rate": 0.4,
+        "median_margin_M": 4.65,
+        "median_p_M": 0.0973
       },
       {
         "anchor_level": "TOP_24",
-        "mean_transitions": 49.1,
-        "target_win_rate": 0.95,
-        "target_sig_p05_rate": 0.6,
-        "median_margin_M": 6.74,
-        "median_p_M": 0.0275
+        "mean_transitions": 49.9,
+        "target_win_rate": 0.85,
+        "target_sig_p05_rate": 0.55,
+        "median_margin_M": 5.57,
+        "median_p_M": 0.0474
       },
       {
         "anchor_level": "ALL_100%",
-        "mean_transitions": 49.2,
-        "target_win_rate": 0.95,
-        "target_sig_p05_rate": 0.7,
-        "median_margin_M": 9.96,
-        "median_p_M": 0.03
+        "mean_transitions": 48.7,
+        "target_win_rate": 1.0,
+        "target_sig_p05_rate": 0.65,
+        "median_margin_M": 9.57,
+        "median_p_M": 0.0341
       }
     ]
   },
@@ -313,7 +313,7 @@
       ]
     },
     "view_b_exp14_strict_words": {
-      "n_types": 19,
+      "n_types": 18,
       "n_pre": 1,
       "n_suf": 1,
       "observed_pre_rate": 0.5,
@@ -804,7 +804,7 @@
       {
         "corruption_rate": "0%",
         "n_signs_corrupted": 0,
-        "mean_la_bigram_z": 3.69,
+        "mean_la_bigram_z": 2.72,
         "mean_exact_la_word_hits": 4,
         "test_i_semitic_win_rate": 1.0,
         "test_i_mean_semitic_margin": 3.64
@@ -812,33 +812,33 @@
       {
         "corruption_rate": "10%",
         "n_signs_corrupted": 2,
-        "mean_la_bigram_z": 2.23,
-        "mean_exact_la_word_hits": 3.55,
-        "test_i_semitic_win_rate": 0.85,
-        "test_i_mean_semitic_margin": 2.46
+        "mean_la_bigram_z": 1.17,
+        "mean_exact_la_word_hits": 3.08,
+        "test_i_semitic_win_rate": 0.833,
+        "test_i_mean_semitic_margin": 2.47
       },
       {
         "corruption_rate": "20%",
         "n_signs_corrupted": 3,
-        "mean_la_bigram_z": 1.65,
-        "mean_exact_la_word_hits": 3.03,
-        "test_i_semitic_win_rate": 0.833,
-        "test_i_mean_semitic_margin": 2.46
+        "mean_la_bigram_z": 0.85,
+        "mean_exact_la_word_hits": 2.87,
+        "test_i_semitic_win_rate": 0.85,
+        "test_i_mean_semitic_margin": 2.0
       },
       {
         "corruption_rate": "30%",
-        "n_signs_corrupted": 5,
-        "mean_la_bigram_z": 0.61,
-        "mean_exact_la_word_hits": 2.6,
-        "test_i_semitic_win_rate": 0.7,
-        "test_i_mean_semitic_margin": 0.9
+        "n_signs_corrupted": 4,
+        "mean_la_bigram_z": 0.29,
+        "mean_exact_la_word_hits": 2.53,
+        "test_i_semitic_win_rate": 0.783,
+        "test_i_mean_semitic_margin": 2.08
       }
     ],
     "exp24_corruption_curve": [
       {
         "corruption_rate": "0%",
         "n_signs_corrupted": 0,
-        "mean_la_bigram_z": 5.61,
+        "mean_la_bigram_z": 5.6,
         "mean_exact_la_word_hits": 8,
         "test_i_semitic_win_rate": 1.0,
         "test_i_mean_semitic_margin": 9.64
@@ -846,7 +846,7 @@
       {
         "corruption_rate": "10%",
         "n_signs_corrupted": 2,
-        "mean_la_bigram_z": 4.18,
+        "mean_la_bigram_z": 4.17,
         "mean_exact_la_word_hits": 7.22,
         "test_i_semitic_win_rate": 0.983,
         "test_i_mean_semitic_margin": 7.87
@@ -854,7 +854,7 @@
       {
         "corruption_rate": "20%",
         "n_signs_corrupted": 5,
-        "mean_la_bigram_z": 2.14,
+        "mean_la_bigram_z": 2.13,
         "mean_exact_la_word_hits": 5.38,
         "test_i_semitic_win_rate": 0.817,
         "test_i_mean_semitic_margin": 4.7
@@ -862,7 +862,7 @@
       {
         "corruption_rate": "30%",
         "n_signs_corrupted": 7,
-        "mean_la_bigram_z": 1.55,
+        "mean_la_bigram_z": 1.54,
         "mean_exact_la_word_hits": 5.28,
         "test_i_semitic_win_rate": 0.783,
         "test_i_mean_semitic_margin": 3.75
@@ -876,17 +876,17 @@
     "post_chic_unseen_types": 23,
     "chic_pre_rate": 0.3462,
     "post_chic_pre_rate": 0.5,
-    "chic_exp24_bigram_pmi": -1.1348,
+    "chic_exp24_bigram_pmi": -1.1341,
     "chic_exp24_exact_la_hits": "8/46",
-    "post_chic_exp24_bigram_pmi": -0.5204,
-    "post_chic_bigram_null_mean": -3.4951,
+    "post_chic_exp24_bigram_pmi": -0.5221,
+    "post_chic_bigram_null_mean": -3.4926,
     "post_chic_bigram_z": 2.12,
     "post_chic_bigram_p": 0.015,
     "post_chic_exp24_exact_la_hits": "1/6",
-    "post_chic_unseen_exp24_bigram_pmi": -0.9178,
-    "post_chic_unseen_bigram_null_mean": -3.5237,
+    "post_chic_unseen_exp24_bigram_pmi": -0.9189,
+    "post_chic_unseen_bigram_null_mean": -3.5212,
     "post_chic_unseen_bigram_z": 1.55,
-    "post_chic_unseen_bigram_p": 0.0629,
+    "post_chic_unseen_bigram_p": 0.0639,
     "post_chic_unseen_exp24_exact_la_hits": "0/3",
     "chic_top5_prefixes_seen_initial_in_post": "4/32 (12.5%)",
     "chic_top5_suffixes_seen_final_in_post": "8/32 (25.0%)"
@@ -923,5 +923,5 @@
       "status": "UNDERPOWERED_NULL"
     }
   ],
-  "elapsed_seconds": 23.73
+  "elapsed_seconds": 23.17
 }

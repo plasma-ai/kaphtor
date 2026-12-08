@@ -56,14 +56,14 @@ updated: 2026-12-07T22:45:49Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | a: X 011-077-034 \| b: \*174 1 |
 | Words | I\*-RU-SU, \*174 1 |
-| Gloss | i\*-ru-su ('cultivated plot / tenant-farmer allotment', Akk. erēšu/irrīšu, Ug. ḥrṯ) \| \*174 (three-pronged botanical stem) 1 |
-| Notes | Unique Knossos word-and-logogram medallion pairing X 011-077-034 with the sole occurrence of botanical logogram \*174 (counted 1). Rival: Pre-Greek ἶρις 'purple iris, sword-lily' (Beekes 2014, 48; EDG 598). |
+| Gloss | tenant farmer (i\*-ru-su, irrīšu) \| \*174 1 |
+| Notes | Knossos medallion (HM 1280; CHIC 1996, 97), the only document with \*174; CHIC finds 031 a less likely reading of b, which does not continue a. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/I_RU_SU\|I\*-RU-SU]] | `011-077-034` | Tier 1 (SPECULATIVE) | cultivated plot or tenant-farmer allotment (paired on verso with botanical logogram \*174 1) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/I_RU_SU\|I\*-RU-SU]] | `011-077-034` | Tier 1 (SPECULATIVE) | tenant farmer, cultivator |
 
 ## Apparatus
 

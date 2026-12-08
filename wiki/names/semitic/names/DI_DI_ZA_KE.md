@@ -8,7 +8,7 @@ form: "DI-DI-ZA-KE"
 reading: "Dīdī-zakī"
 attestations: ["HT1"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # DI-DI-ZA-KE
@@ -40,7 +40,7 @@ HT 1 .2–3 DI-DI-ZA-KE 52, the first DI dotted, between ZU-SU 70 and KU-PA₃-N
 
 ## As a name
 
-HT 1 .2–3 DI-DI-ZA-KE 52, the first DI dotted, between ZU-SU 70 and KU-PA₃-NU 109 (GORILA I 3). Dīdī-zakī 'My beloved is pure': zak- 'pure' (Huffmon 1965, 186), as Amorite ʿAmmī-zakkum (Gelb 1980, no. 755). See the lexicon entry.
+HT 1 .2–3 DI-DI-ZA-KE 52, the first DI dotted, between ZU-SU 70 and KU-PA₃-NU 109 (GORILA I 3). Dīdī-zakī 'My beloved is pure': zak- 'pure' (Huffmon 1965, 186), as Amorite ʿAmmī-zakkum (Gelb 1980, no. 755).
 
 ## Cognates
 

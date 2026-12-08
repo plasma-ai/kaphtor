@@ -12,7 +12,7 @@ reading: "dart- / *da-ra-ta"
 attestations: 2
 status: "SPECULATIVE"
 created: 2026-12-05T20:16:48Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-09T20:12:21Z
 ---
 
 # DA*-RA-TA* (057-013-049)
@@ -33,8 +33,9 @@ updated: 2026-12-07T22:45:49Z
 | Proposed reading | dart- / \*da-ra-ta |
 | Meaning | bran, chaff (a counted commodity on Knossos accounts) |
 | Root | d-r-y |
+| Proto-Semitic | \*ǯrr/w/y/ʾ (ID 1816) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
-| Semantic field | administrative |
+| Semantic field | commodity |
 | Language layer / family | Semitic / Semitic |
 
 ## Cognates & primary sources
@@ -43,14 +44,6 @@ updated: 2026-12-07T22:45:49Z
 |---|---|
 | Ugaritic | drt (I) 'bran, chaff', counted in measures beside seed (DULAT 280; KTU 4.243:12, 4.636:8) |
 | Arabic | ḏurāwa 'winnowings, chaff' (cf. DULAT 280) |
-
-## Symmetric multi-family rivals
-
-| Family | Assessment |
-|---|---|
-| Luwian | 0 headword matches |
-| Hurrian | 0 headword matches |
-| Egyptian | ḏrt 'hand' (#222), ṯrt 'willow' (#1480) |
 
 ## Attestations
 
@@ -61,6 +54,6 @@ updated: 2026-12-07T22:45:49Z
 
 ## Notes
 
-Counted 170 on the Knossos bar CHIC_054, and first of two entries before 110 on the medallion CHIC_038.
+Counted 170 on the Knossos bar CHIC_054 (CHIC 1996, 107), and first of two entries before 110 on the medallion CHIC_038 (CHIC 1996, 91), whose face a reads sa-ru-te\*.
 
 <!-- END kaphtor:record -->

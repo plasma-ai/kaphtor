@@ -29,71 +29,71 @@
     "Hallager, Papadopoulou & Tzachili (2011), The Cretan Hieroglyphic inscription from Vrysinas (Kadmos 50, 63–74)"
   ],
   "summary": {
-    "ch_la_correspondences": 40,
+    "ch_la_correspondences": 57,
     "font_map_entries": 148,
     "inscriptions": 397,
     "objects": 0,
-    "sign_values": 50,
+    "sign_values": 57,
     "signs": 129,
     "signs_with_gseries_pua": 129,
     "signs_with_corpus_stats": 129,
     "fmv2021_signs": 98,
     "inscribe_3d_model_links": 29,
     "linear_a_sound_values_tracked": 52,
-    "sign_values_active": 36,
+    "sign_values_active": 46,
     "egyptian_picture_bridges": 56,
     "syllabogram_comparative_words": 96,
     "syllabogram_words_pictured": 86,
     "syllabogram_words_abstract": 10,
-    "translations": 74,
-    "lexicon_entries": 106,
+    "translations": 88,
+    "lexicon_entries": 162,
     "regional_sign_matrix_rows": 105,
     "regional_sign_matrix_corpora": 10
   },
   "files": {
     "cretan_hieroglyphic_ch_la_correspondences.json": {
-      "bytes": 39613,
-      "sha256": "4d2d44d7280544f17c167ac9995eebe8d5c1f45cf2fb7049a126bd50270f55d2"
+      "bytes": 50600,
+      "sha256": "6b32d7c5fa7ec691a1bd81d664953452eaa99277189a068fc0769abe42eb4eef"
     },
     "cretan_hieroglyphic_font_map.json": {
-      "bytes": 108503,
-      "sha256": "5a4ead5ce7eeb992cc247b9791413797e1adaa637b70327d92773586d70da345"
+      "bytes": 108461,
+      "sha256": "c4fc767ffa936abe3ea6c0ccb31890ba11d3c116012abb2860b564e07c29bc3d"
     },
     "cretan_hieroglyphic_inscriptions.json": {
-      "bytes": 568193,
-      "sha256": "b556ea00acdc9bc0b2e7d614bcf459ce39142ecf7c64aad1f0618db35bf507bf"
+      "bytes": 568387,
+      "sha256": "fb38ffb615701c00994c0f1998e0ea601859ba84ef254219382ddfef3fb94208"
     },
     "cretan_hieroglyphic_lexicon.json": {
-      "bytes": 227306,
-      "sha256": "f83a28509abdf971d16d60d6c5eb79c9d978c8e840bd3e6521c34fc6bc0e164a"
+      "bytes": 301869,
+      "sha256": "10b6048030e83441a4fe4c9ff524a1ce8979315472cc5a593e9f83c7b79af057"
     },
     "cretan_hieroglyphic_missing_sound_values.json": {
-      "bytes": 29352,
-      "sha256": "07dab2e080d4e18f2795f2f903a20c33910a420c00c8bb77c8ce809b88d87911"
+      "bytes": 30683,
+      "sha256": "25858dec4faf20f296339d3ad09468de2244f08f0fb6c22d5934dce4a4788eee"
     },
     "cretan_hieroglyphic_sign_values.json": {
-      "bytes": 37503,
-      "sha256": "0f3906dbd86a5cabb36e0f5c45351adfbc2eb00f1864d9685e5020e9f75522dd"
+      "bytes": 62819,
+      "sha256": "fa5903f976e2843eb59a9236bb6c4fba5553e991e1f866852c9c995f02d80298"
     },
     "cretan_hieroglyphic_signs.json": {
-      "bytes": 349305,
-      "sha256": "f29f6fd20eafd8602f8d1c24ef1e91a7456a18a0cb38896f517265d7e1131910"
+      "bytes": 352762,
+      "sha256": "cd3b24de866c0c2e3e7346b3298d24dc7e552b1226321bc3ea933af6d1a30b32"
     },
     "cretan_hieroglyphic_source_manifest.json": {
       "bytes": 18232,
       "sha256": "dfe4cd5fa6330a0a342167d213343e476551720aa62b0bf1fdce4713ad5b06f4"
     },
     "cretan_hieroglyphic_translations.json": {
-      "bytes": 107340,
-      "sha256": "9c054e5d110d5c562e223b0b3c506b40063f3cf79447cb05cc2c2ab7346be928"
+      "bytes": 111324,
+      "sha256": "ff6e9c1ce91e580b2a0779be025a970c7ab755a6a15b810614e728c8bdedaaba"
     },
     "cretan_regional_sign_matrix.json": {
       "bytes": 167315,
       "sha256": "173a9c7edf27139b51e79efbe4f9ad66c2a8fe3d0bdf44400e071681361a3ef7"
     },
     "cretan_syllabogram_semitic_egyptian_words.json": {
-      "bytes": 99268,
-      "sha256": "a4146697235f71c23c6946b23c282403f3043fd3cd64e1df6b4b6cec52f1a0c5"
+      "bytes": 99226,
+      "sha256": "c710f00afc3a20b5d08c87e461a3da14530f0b824efd83a36d165fe8d11a4dd1"
     },
     "fmv2021_signlist.json": {
       "bytes": 19548,
@@ -108,5 +108,5 @@
       "sha256": "b47706961d7c2540ce02cb9f3549df74965ef2a75ad919b4f32dad1c789a7056"
     }
   },
-  "updated_at": "2026-12-07T23:50:00Z"
+  "updated_at": "2026-12-11T18:00:00Z"
 }

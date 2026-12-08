@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "ḏū-naʿmi"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # DU-NE-MI
@@ -75,6 +75,6 @@ di Mino; Gelb 1980
 
 ### Note
 
-HT 127a .2 DU-NE-MI 1, one man (GORILA I 219). ḏū-naʿmi: DU ḏū 'he of', as DU-ZU-WA, + naʿmi 'grace', Amorite NA-AḪ-MI, NA-MI-ᵈDA-GAN (Gelb nos. 4893, 4999). See the lexicon entry.
+HT 127a .2 DU-NE-MI 1, one man (GORILA I 219). ḏū-naʿmi: DU ḏū 'he of', as DU-ZU-WA, + naʿmi 'grace', Amorite NA-AḪ-MI, NA-MI-ᵈDA-GAN (Gelb nos. 4893, 4999).
 
 <!-- END kaphtor:record -->

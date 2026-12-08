@@ -12,7 +12,7 @@ reading: "ʾAdaya"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-04T02:02:51Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-09T20:12:21Z
 ---
 
 # A-DA*-JA (042-057-038)
@@ -33,6 +33,7 @@ updated: 2026-12-07T02:51:06Z
 | Proposed reading | ʾAdaya |
 | Meaning | Adaya (personal name, the holder of an account) |
 | Root | ʾ-d |
+| Proto-Semitic | \*ʾad- (ID 2567) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
 | Semantic field | personal_name |
 | Language layer / family | Semitic / Semitic |
@@ -41,20 +42,22 @@ updated: 2026-12-07T02:51:06Z
 
 | Language | Citation |
 |---|---|
-| Amarna Canaanite | ¹a-da-ya (EA 287:49); ad-da-ia (EA 254:37) |
+| Amarna Canaanite | ¹a-da-ya (EA 287:49); ¹ad-⸢da-ia⸣ (EA 254:37) |
 | Ugaritic | Bin-Addaya (Kinlaw 1967, 35); ảd 'father' (DULAT 16) |
-| Akkadian (Old Babylonian) | Adāya, Addaya, personal names |
-| Amorite | /ʔad/ 'lord, father' (Huffmon 1965, 159; cf. DULAT 16) |
+| Akkadian | Adaya (de Boer 2014, 339); Adāya (Devecchi 2020, 349) |
+| Amorite | ʾad- 'father' (Huffmon 1965, 156) |
 
 ## Symmetric multi-family rivals
 
 | Family | Assessment |
 |---|---|
-| Luwian/Hurrian/Egyptian | No exact matches |
+| Hurrian | Attaya, personal name at Mari (Monti 2017, 231), on attai 'father' (Laroche 1980, 62) |
+| Hittite | atta- 'father' (Kloekhorst 2008, 225) |
+| Egyptian | Jdj, personal name (TLA) |
 
 ## Linear A parallels
 
-A-DE 'Father', the hypocoristic ʾAdday (ZA 10b).
+[[wiki/linear-a/words/A/A_DE|A-DE]] 'Father', the hypocoristic ʾAdday ([[wiki/linear-a/inscriptions/ZA/ZA/ZA10b|ZA 10b]]).
 
 ## Attestations
 
@@ -64,6 +67,6 @@ A-DE 'Father', the hypocoristic ʾAdday (ZA 10b).
 
 ## Notes
 
-Knossos bar CHIC_056, face d: X a-da-ja 483, then 044-049 46, the share of about a tenth that each account on the bar pays (CHIC 1996, 108–109). The bar has three accounts: a-da-ja, na-re-sa (800 and 540) and a-da-na (800).
+Knossos bar CHIC_056, face d: X a-da-ja 483, then 044-049 46, the share of about a tenth that each account on the bar pays (CHIC 1996, 108–109). The bar has three accounts: a-da-ja, na-re-sa (800 and 540, as CHIC's apparatus reads face a) and a-da-na (800).
 
 <!-- END kaphtor:record -->

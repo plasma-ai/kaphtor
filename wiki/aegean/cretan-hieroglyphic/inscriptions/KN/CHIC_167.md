@@ -56,14 +56,14 @@ updated: 2026-12-07T22:45:49Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: 049-070-070 &gt;&lt; |
 | Words | TA\*-NA\*-NA\* |
-| Gloss | Tannan ('Dragon', ta\*-na\*-na\*, personal name of a Knossos seal owner) |
-| Notes | Prosopographically links Knossos sealing #167 to \*153 wheat crescents #013 and #015 and shares geminate -070-070 with Knossos bar #061 e (du-na\*-na\* 12). |
+| Gloss | Tannan ('Dragon', ta\*-na\*-na\*, a man's name) |
+| Notes | Impression of a four-sided seal from Knossos (HM 206, 1611; CHIC 1996, 209). The same seal stamps the \*153 crescents CHIC_013 and CHIC_015; the doubled -070-070 recurs in du-na\*-na\* 12 on e of the bar CHIC_061. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/TA_NA_NA\|TA\*-NA\*-NA\*]] | `049-070-070` | Tier 1 (SPECULATIVE) | Tannan, 'Dragon' (personal name, a seal owner) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/TA_NA_NA\|TA\*-NA\*-NA\*]] | `049-070-070` | Tier 1 (SPECULATIVE) | Tannan, 'Dragon', a man's name |
 
 ## Apparatus
 

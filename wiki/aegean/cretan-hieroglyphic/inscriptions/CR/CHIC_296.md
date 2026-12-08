@@ -9,7 +9,7 @@ site: "Crete (exact provenance unrecorded)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-11T18:21:04Z
 ---
 
 # CHIC_296—Four-sided prism #296
@@ -49,7 +49,7 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_028|CH_028]] (three-pronged plant / branch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_007|CH_007]] (bent arm), [[wiki/aegean/cretan-hieroglyphic/signs/CH_018|CH_018]] (animal head in profile with pointed ear (feline/canid)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_053|CH_053]] (two-handled jug / amphora), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_039|CH_039]] (tall vertical cross-hatched lattice / stacked-X panel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]] (twin peaks / mountain), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_028|CH_028]] (three-pronged plant / branch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_007|CH_007]] (bent arm), [[wiki/aegean/cretan-hieroglyphic/signs/CH_018|CH_018]] (dog's head with protruding tongue), [[wiki/aegean/cretan-hieroglyphic/signs/CH_053|CH_053]] (one-handled spouted jug), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_039|CH_039]] (tall vertical cross-hatched lattice / stacked-X panel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]] (twin peaks / mountain), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar).
 
 ## Tiered reading / translation
 
@@ -58,16 +58,16 @@ updated: 2026-12-07T22:45:49Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | beta: 053-038-039 &gt;&lt; \| gamma: 044-049 \| delta: 057-034-056 |
 | Words | \[028\]-\[007\]-\[018\], SI\*-JA-DI, \[044\]-TA\*, DA\*-SU-DU |
-| Gloss | \[028\]-\[007\]-\[018\] \| hunter / provisions (si\*-ja-di, ṣayyād/ṣayid; reverse di-ja-si\*) \| \[044\]-ta\* (official formula) \| da\*-su-du (canonical 3-sign formula) |
-| Notes | Pairs an individual title or name face (si\*-ja-di) with canonical seal formulas 044-049 and 057-034-056 (da\*-su-du); face alpha remains unread. |
+| Gloss | \[028\]-\[007\]-\[018\] \| hunter (si\*-ja-di, ṣayyād) \| \[044\]-ta\* \| da\*-su-du (seal formula) |
+| Notes | Face β is written &gt;&lt;, so di-ja-si\* is also possible. The prism has 044-049 and da\*-su-du (057-034-056) on two faces; α \[028\]-\[007\]-\[018\] has no values. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_SU_DU\|DA\*-SU-DU]] | `057-034-056` | Tier 1 (SPECULATIVE) | seal formula (prefixal da- extension of su-du) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/SI_JA_DI\|SI\*-JA-DI]] | `053-038-039` | Tier 1 (SPECULATIVE) | hunter, game, or provisions (carnelian prism CHIC_296 beta) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/SI_JA_DI\|SI\*-JA-DI]] | `053-038-039` | Tier 1 (SPECULATIVE) | hunter |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | unassigned group of the seals and the Knossos accounts; on the bar CHIC_056 it stands beside each amount at about a tenth of it |
 
 ## Source
 

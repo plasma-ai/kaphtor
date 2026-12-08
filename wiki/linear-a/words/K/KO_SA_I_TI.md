@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "Kōšayīt"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # KO-SA-I-TI
@@ -81,6 +81,6 @@ di Mino; Kilani 2020; GlOS 1; AED; Watson 2018b; Vycichl 1983
 
 ### Note
 
-HT 117a, the second of five counted 1 each under SA-TA, between KU-KU-DA-RA and DA-MI-NU: the feminine nisbe of Kōš 'Kush' (Coptic ⲉϭⲱϣ; Amarna ka-ši-yi, EA 287:33), an origin label as U-SU and U-DI-MI. Rival: kusītu 'robe'. See the lexicon entry. One witness.
+HT 117a, the second of five counted 1 each under SA-TA, between KU-KU-DA-RA and DA-MI-NU: the feminine nisbe of Kōš 'Kush' (Coptic ⲉϭⲱϣ; Amarna ka-ši-yi, EA 287:33), an origin label as U-SU and U-DI-MI. Rival: kusītu 'robe'. One witness.
 
 <!-- END kaphtor:record -->

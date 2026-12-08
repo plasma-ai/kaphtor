@@ -8,7 +8,7 @@ form: "SA-*301-RI"
 reading: "šannāri"
 attestations: ["ZA11b"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # SA-*301-RI
@@ -52,7 +52,7 @@ Weak point: DULAT marks the Ugaritic name 'etym. unc.' (753). Rival: a name from
 
 ## As a name
 
-ZA 11b. See the lexicon entry. One witness.
+ZA 11b. One witness.
 
 ## Cognates
 

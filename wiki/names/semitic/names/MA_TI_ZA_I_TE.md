@@ -8,7 +8,7 @@ form: "MA-TI-ZA-I-TE"
 reading: "Matiʿ-zayti"
 attestations: ["PK1"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # MA-TI-ZA-I-TE
@@ -40,7 +40,7 @@ PK 1 .7 MA-TI-ZA-I-TE 1, whole and undotted, in a roster of names each counted 1
 
 ## As a name
 
-PK 1 .7 MA-TI-ZA-I-TE 1, in a roster of names entered singly (GORILA I 281). Matiʿ-zayti, Amorite MTʿ 'to protect' (Gelb 1980, 25), spelt MA-TI- as Matiʿ-ʾIl (no. 4568), + zayt 'olive tree' (HALOT 268), as in Hebrew Zêtān (HALOT 269). Rival: Hurrian mat-. See the lexicon entry.
+PK 1 .7 MA-TI-ZA-I-TE 1, in a roster of names entered singly (GORILA I 281). Matiʿ-zayti, Amorite MTʿ 'to protect' (Gelb 1980, 25), spelt MA-TI- as Matiʿ-ʾIl (no. 4568), + zayt 'olive tree' (HALOT 268), as in Hebrew Zêtān (HALOT 269). Rival: Hurrian mat-.
 
 ## Cognates
 

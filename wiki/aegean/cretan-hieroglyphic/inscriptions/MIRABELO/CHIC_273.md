@@ -9,7 +9,7 @@ site: "Mirabello"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-11T18:10:16Z
 ---
 
 # CHIC_273—Seal #273
@@ -48,7 +48,7 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_054|CH_054]] (frontal feline / cat mask), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_050|CH_050]] (upright arrow / spear), [[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_054|CH_054]] (two-handled jug), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_050|CH_050]] (upright arrow / spear), [[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross).
 
 ## Tiered reading / translation
 
@@ -56,17 +56,17 @@ updated: 2026-12-07T22:45:49Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: X 054-005-050 &gt;&lt; \| beta: 019-031-061 &gt;&lt; \| gamma: X 070-005-050 &gt;&lt; |
-| Words | MA-ZA-TI\*, SA-RE-T\*, NA\*-ZA-TI\* |
-| Gloss | ma-za-ti\* (personal name / nominal form) \| sa-re-t\* ('queen, lady', šarratu) \| na\*-za-ti\* (intra-prism m-/n- prefix commutation on -za-ti\*) |
-| Notes | Intra-seal morphological commutation pair (alpha X 054-005-050 vs. gamma X 070-005-050) flanking beta sa-re-t\*. Rival: Luwian \*sarlatt(a)- 'offering' (#1423) for sa-re-t\* and \*masatt(i)- (#1014) for ma-za-ti\*. |
+| Words | MA-Ṯ-TI\*, SA-RE-TA₂\*, NA\*-Ṯ-TI\* |
+| Gloss | damsel, young lady (ma-ṯ-ti\*, mṯt) \| sa-re-ta₂\* ('queen, lady', šarratu) \| na\*-ṯ-ti\* |
+| Notes | Faces α X 054-005-050 and γ X 070-005-050 differ only in their first sign; β between them has sa-re-ta₂\*. On α the apparatus places the cross between 054 and 005 (cf. γ), and α is read from 054 by analogy with γ. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/MA_ZA_TI\|MA-ZA-TI\*]] | `054-005-050` | Tier 1 (SPECULATIVE) | personal name (seal owner on Mirabello prism CHIC_273) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/NA_ZA_TI\|NA\*-ZA-TI\*]] | `070-005-050` | Tier 1 (SPECULATIVE) | prefix-commuted counterpart of ma-za-ti\* (CHIC_273 gamma) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/SA_RE_T\|SA-RE-T\*]] | `019-031-061` | Tier 1 (SPECULATIVE) | queen, lady |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/MA_TI\|MA-Ṯ-TI\*]] | `054-005-050` | Tier 1 (SPECULATIVE) | damsel, young lady (royal title) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/NA_TI\|NA\*-Ṯ-TI\*]] | `070-005-050` | Tier 0 (UNASSIGNED) | unassigned group on face γ of the Mirabello prism CHIC_273 |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/SA_RE_TA\|SA-RE-TA₂\*]] | `019-031-061` | Tier 1 (SPECULATIVE) | queen, princess |
 
 ## Apparatus
 

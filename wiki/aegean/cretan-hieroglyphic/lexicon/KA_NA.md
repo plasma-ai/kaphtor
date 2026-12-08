@@ -12,7 +12,7 @@ reading: "Qanay"
 attestations: 2
 status: "SPECULATIVE"
 created: 2026-12-04T02:02:51Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-09T20:12:21Z
 ---
 
 # KA-NA* (047-070)
@@ -42,20 +42,8 @@ updated: 2026-12-07T02:51:06Z
 
 | Language | Citation |
 |---|---|
-| Phoenician | QNY II 'Qanay, short form of qnʾl' (Krahmalkov 2000, 429) |
-| Ugaritic | qny 'to acquire; to create; to procreate' (DULAT 696) |
-
-## Symmetric multi-family rivals
-
-| Family | Assessment |
-|---|---|
-| Luwian | no headword |
-| Hurrian | no headword |
-| Egyptian | no headword |
-
-## Linear A parallels
-
-KA-NA (HT 23a, HT 123+124b), 'aromatic reed'.
+| Phoenician | QNY II 'Qanay, short form of qnʾl' (Krahmalkov 2000, 429; Benz 1972, 178) |
+| Ugaritic | /q-n-y/ 'to acquire; to create, forge; to procreate' (DULAT 696) |
 
 ## Attestations
 
@@ -66,6 +54,6 @@ KA-NA (HT 23a, HT 123+124b), 'aromatic reed'.
 
 ## Notes
 
-CHIC_286 beta, a green jasper prism with ja-ri\* on face alpha; PE_S_1_1_002, a carnelian foliate-back seal from the Petras Protopalatial cemetery. Unabbreviated KA-NA\*-RE is counted 80 on Knossos bar CHIC_058; 070 = na rests on contextual frames rather than positional LLO.
+Face β of the green jasper four-sided prism CHIC_286 from Malia, 047-070, its direction open, with ja-ro\* on α; CHIC takes the zigzag between the two signs for filling, not 061 (HM/Coll. G. 3581; CMS III, •; CHIC 1996, 271). The same pair fills the upper half of the carnelian seal PE S (1/1) 02 from the Protopalatial cemetery at Petras. KA-NA\*-RE, Qanāʾil, is counted 80 on the Knossos bar CHIC_058.
 
 <!-- END kaphtor:record -->

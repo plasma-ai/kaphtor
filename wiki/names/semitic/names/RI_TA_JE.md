@@ -8,7 +8,7 @@ form: "RI-TA-JE"
 reading: "Lītāy"
 attestations: ["KH6"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # RI-TA-JE
@@ -40,7 +40,7 @@ KH 6 .4 \]CYP+\[ \] J · RI-TA-JE CYP+D\[, intact and undotted, a recipient in a
 
 ## As a name
 
-KH 6 .4 RI-TA-JE CYP+D\[, a cyperus recipient (GORILA III 27). Lītāy, Akkadian lītu 'might' in personal names (CAD L 223), √l-ʾ-y 'be powerful' (GlOS 2, 6), with the hypocoristic -āy of \*306-TA-JE. Rival: Amorite Rašiyya (Gelb 1980, no. 5264). See the lexicon entry.
+KH 6 .4 RI-TA-JE CYP+D\[, a cyperus recipient (GORILA III 27). Lītāy, Akkadian lītu 'might' in personal names (CAD L 223), √l-ʾ-y 'be powerful' (GlOS 2, 6), with the hypocoristic -āy of \*306-TA-JE. Rival: Amorite Rašiyya (Gelb 1980, no. 5264).
 
 ## Cognates
 

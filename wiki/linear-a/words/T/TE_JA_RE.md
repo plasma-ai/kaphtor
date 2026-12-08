@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "Teyar"
 attestations: ["HT117a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # TE-JA-RE
@@ -83,6 +83,6 @@ di Mino; AHw 1304; CAD T 59–60; ORACC aemw/ugarit; HALOT 1708; DULAT 862
 
 ### Note
 
-HT 117a, one of ten entries counted 1 each under MA-KA-RI-TE (KU-RO 10), before NA-DA-RE: Ugarit has the man's name Tiyaru, ti-ya-ru₃ (RS 14.0016 r 3); Akkadian tajjāru 'merciful (god)' in Sîn-tayyār, Tayyār-ilu (AHw 1304). Rival: tayyār 'trader' (√t-w-r). See the lexicon entry. One witness.
+HT 117a, one of ten entries counted 1 each under MA-KA-RI-TE (KU-RO 10), before NA-DA-RE: Ugarit has the man's name Tiyaru, ti-ya-ru₃ (RS 14.0016 r 3); Akkadian tajjāru 'merciful (god)' in Sîn-tayyār, Tayyār-ilu (AHw 1304). Rival: tayyār 'trader' (√t-w-r). One witness.
 
 <!-- END kaphtor:record -->

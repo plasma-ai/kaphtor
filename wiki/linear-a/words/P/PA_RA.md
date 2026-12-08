@@ -12,7 +12,7 @@ confidence_score: 0.35
 reading: "barr"
 attestations: ["HT128a", "PH3a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T05:01:03Z
 ---
 
 # PA-RA
@@ -41,7 +41,7 @@ updated: 2026-12-07T02:51:06Z
 
 ### Note
 
-HT 128a .1 \*326 · PA-RA TU-RU-NU-SE-ME GRA 10, then WA-TU-MA-RE GRA+KU 12, MI-TA GRA+PA ½ and two more grain entries (GORILA I 221). \*326 opens a list, and the word after it heads the entries: on HT 35 I-KU-TA takes the first commodity, here PA-RA takes no number and every entry under it is grain. barr 'threshed grain', the word the single sign PA abbreviates, spelled out: Heb. bār 'clean, threshed grain' (Gen 41:35–49; HALOT 153), Arb. burr, Sabaic br 'wheat'. PA writes b as in PA-RA-NE Barān and A-PA-RA-NE ʿAbrān.
+HT 128a .1 \*326 · PA-RA TU-RU-PA₃-SE-ME GRA 10, then WA-TU-MA-RE GRA+KU 12, MI-TA GRA+PA ½ and two more grain entries (GORILA I 221). \*326 opens a list, and the word after it heads the entries: on HT 35 I-KU-TA takes the first commodity, here PA-RA takes no number and every entry under it is grain. barr 'threshed grain', the word the single sign PA abbreviates, spelled out: Heb. bār 'clean, threshed grain' (Gen 41:35–49; HALOT 153), Arb. burr, Sabaic br 'wheat'. PA writes b as in PA-RA-NE Barān and A-PA-RA-NE ʿAbrān.
 
 PH 3a .3 \]MA+RU ⅓ · PẠ-RẠ ⅓, both signs dotted, after the wool ligature and at its measure, with \]MI+JA ¾, the core of the dye, on the back (GORILA I 291): bōr 'lye, potash', the alkali that cleans wool, of the same root √b-r-r 'to clean, purify' (Ug. brr 'pure', DULAT s.v.): Heb. bōr (Isa 1:25; Job 9:30; HALOT 153) and bōrît, the fullers' alkali (Mal 3:2; Jer 2:22; HALOT 159). Weak point: the lye sense is Hebrew and Jewish Aramaic alone, on a dotted two-sign word.
 

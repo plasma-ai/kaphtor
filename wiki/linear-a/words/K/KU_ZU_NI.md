@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-a/words/K/KU_ZU_NI
 title: "KU-ZU-NI"
-desc: "Kuṯinu: personal name, as Ugaritic Kušinu (kṯn). Lexicon, CANDIDATE (tier 2)."
+desc: "Kuṯinu: personal name, as Ugaritic kṯn. Lexicon, CANDIDATE (tier 2)."
 tags: ["linear-a", "word", "tier-2", "loanword", "personal_name"]
 kind: "word"
 form: "KU-ZU-NI"
@@ -12,7 +12,7 @@ confidence_score: 0.4
 reading: "Kuṯinu"
 attestations: ["HT13", "HT85a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-11T18:10:16Z
 ---
 
 # KU-ZU-NI
@@ -32,7 +32,7 @@ updated: 2026-10-24T16:17:50Z
 | Field | Value |
 |---|---|
 | Reading | Kuṯinu |
-| Meaning | personal name, as Ugaritic Kušinu (kṯn) |
+| Meaning | personal name, as Ugaritic kṯn |
 | Root | Kuṯinu |
 | Language layer | Semitic |
 | Tags | loanword, personal_name |
@@ -40,7 +40,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-HT 13 KU-ZU-NI 18, in the KA-U-DE-TA wine list beside TE-TU (Ugaritic tt); HT 85a KU-ZU-NI 5, in a roster counted in men; both tablets also list DA-SI-\*118 and TE-KE/TE-KI. ZU writes ṯ as in ZU-DI ṯudī and A-ZU-RA ʾAṯirat: KU-ZU-NI spells Ugaritic kṯn, syllabic ku-ši-nu (RS 15.09 B I 7; Kinlaw 1967, 76), ki-še-na, ki-ši-na, etym. unc. (DULAT s.v. kṯn (I)). Cf. kṯn (II), compared with Hebrew Kûšān (Hab 3:7; Judg 3:8; Dijkstra, apud DULAT s.v. kṯn (II)). Rivals: Ug. ktn 'tunic' (DULAT 464), which has t, not ṯ; KU-DO-NI, Kydonia; \*79 is clear on HT 85a.4 and DO is otherwise unattested in Linear A (Montecchi 2008, 320).
+HT 13 KU-ZU-NI 18, in the KA-U-DE-TA wine list beside TE-TU (Ugaritic tt); HT 85a KU-ZU-NI 5, in a roster counted in men; both tablets also list DA-SI-\*118 and TE-KE/TE-KI. ZU writes ṯ as in ZU-DI ṯudī and A-ZU-RA ʾAṯirat: KU-ZU-NI spells Ugaritic kṯn, syllabic ku-ši-nu (RS 15.09 B I 7; Kinlaw 1967, 76), ki-še-na, ki-ši-na, etym. unc. (DULAT s.v. kṯn (I)). On RS 15.09 ku-ši-nu is one of the copper-casters listed under na-sí-ku URUDU (B 1; DULAT s.v. nsk 'caster, forger of metals'). Cf. kṯn (II), compared with Hebrew Kûšān (Hab 3:7; Judg 3:8; Dijkstra, apud DULAT s.v. kṯn (II)). Rivals: Ug. ktn 'tunic' (DULAT 464), which has t, not ṯ; KU-DO-NI, Kydonia; \*79 is clear on HT 85a.4 and DO is otherwise unattested in Linear A (Montecchi 2008, 320).
 
 ### Cognates
 
@@ -64,8 +64,8 @@ DULAT s.v. kṯn (I); di Mino; Montecchi 2008; Kinlaw 1967
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT13\|HT13]] | Kuṯinu | personal name, 18; Ugaritic Kušinu (kṯn) | CANDIDATE |
-| [[wiki/linear-a/inscriptions/HT/HT/HT85a\|HT85a]] | Kuṯinu | personal name, 5 personnel; Ugaritic Kušinu (kṯn) | CANDIDATE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT13\|HT13]] | Kuṯinu | personal name, 18; Ugaritic kṯn | CANDIDATE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT85a\|HT85a]] | Kuṯinu | personal name, 5 personnel; Ugaritic kṯn | CANDIDATE |
 
 ## Onomasticon
 

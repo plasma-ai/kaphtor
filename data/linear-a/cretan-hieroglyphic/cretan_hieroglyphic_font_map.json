@@ -460,7 +460,7 @@
       "glyph": "󲃾",
       "clay_pua_codepoint": "U+F20FF",
       "clay_glyph": "󲃿",
-      "glyph_label": "animal head in profile with pointed ear (feline/canid)",
+      "glyph_label": "dog's head with protruding tongue",
       "variants": [
         {
           "glyph_name": "G018",
@@ -1377,7 +1377,7 @@
       "glyph": "󲄻",
       "clay_pua_codepoint": "U+F213C",
       "clay_glyph": "󲄼",
-      "glyph_label": "two-handled jug / amphora",
+      "glyph_label": "one-handled spouted jug",
       "variants": [
         {
           "glyph_name": "G053",
@@ -1405,7 +1405,7 @@
       "glyph": "󲄽",
       "clay_pua_codepoint": "U+F213E",
       "clay_glyph": "󲄾",
-      "glyph_label": "ewer / spouted pitcher with handle",
+      "glyph_label": "two-handled jug",
       "variants": [
         {
           "glyph_name": "G054",

@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-11T18:21:04Z
 ---
 
 # CHIC_001—Crescent-shaped nodule #001
@@ -42,14 +42,14 @@ updated: 2026-12-07T22:45:49Z
 
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
-| alpha | `vacat` | unmarked | vacat |  |
+| alpha | `0 sigillum` | unmarked | vacat |  |
 | beta | `vacat` | unmarked | vacat |  |
 | gamma | `X 053-034-031-070` | unmarked | signs |  |
 | delta | `vacat` | unmarked | vacat |  |
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_053|CH_053]] (two-handled jug / amphora), [[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]] (twin peaks / mountain), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_053|CH_053]] (one-handled spouted jug), [[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]] (twin peaks / mountain), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross).
 
 ## Tiered reading / translation
 
@@ -59,13 +59,13 @@ updated: 2026-12-07T22:45:49Z
 | Focus sequence | gamma: X 053-034-031-070 |
 | Words | SI\*-SU-RE-NA\* |
 | Gloss | si\*-su-re-na\* ('thick goat-fur or fleece cloak', Pre-Greek σίσυρνα) |
-| Notes | First catalogued inscription in CHIC: an unsealed Knossos clay nodule whose four-syllable legend aligns with Pre-Greek σίσυρνα / σισύρα (Beekes 2014, 39, 107; EDG 1336). Rival: Semitic ššr 'reddish colouring agent, minium' (DULAT 834–835; Akk. šaršerru, CAD Š/2 124) or srn 'prince' (DULAT 759). |
+| Notes | First catalogued inscription in CHIC: an unsealed Knossos clay nodule whose four-syllable legend aligns with Pre-Greek σίσυρνα / σισύρα (Beekes 2014, 39, 107; EDG 1336). |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/SI_SU_RE_NA\|SI\*-SU-RE-NA\*]] | `053-034-031-070` | Tier 1 (SPECULATIVE) | thick goat-fur or fleece cloak (Pre-Greek σίσυρνα) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/SI_SU_RE_NA\|SI\*-SU-RE-NA\*]] | `053-034-031-070` | Tier 1 (SPECULATIVE) | thick goat-fur or fleece cloak |
 
 ## Significance
 

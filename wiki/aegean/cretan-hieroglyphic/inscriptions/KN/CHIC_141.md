@@ -49,6 +49,12 @@ updated: 2026-12-07T22:45:49Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_063|CH_063]] (vertical shaft with central bulge), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)).
 
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/KO_RE\|KO\*-RE]] | `063-031` | Tier 0 (UNASSIGNED) | unassigned legend of a three-sided seal, impressed on the Knossos nodule CHIC_023 |
+
 ## Apparatus
 
 2 impressions identiques sur l'objet. Avec #023.

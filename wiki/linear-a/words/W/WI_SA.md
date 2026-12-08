@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "Wisa"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # WI-SA
@@ -77,6 +77,6 @@ di Mino; DMic II; Harding 1971
 
 ### Note
 
-HT 113 .2 WI-SA ·, a recipient entry (GORILA I 184–185). Linear B wi-so, a woman's name at Knossos, KN Ap 639.4, and wi-sa\[, PY Cn 328.12 (DMic II 436); language unknown. Cf. Safaitic WS (Harding 1971, 641). See the lexicon entry.
+HT 113 .2 WI-SA ·, a recipient entry (GORILA I 184–185). Linear B wi-so, a woman's name at Knossos, KN Ap 639.4, and wi-sa\[, PY Cn 328.12 (DMic II 436); language unknown. Cf. Safaitic WS (Harding 1971, 641).
 
 <!-- END kaphtor:record -->

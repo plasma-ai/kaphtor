@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/KA_TA_RA
 title: "KA-TA*-RA (047-049-013)"
-desc: "Cretan Hieroglyphic word KA-TA*-RA [047-049-013], Tier 1 SPECULATIVE: craftsman title, Kothar, or Cretan toponym Katara."
+desc: "Cretan Hieroglyphic word KA-TA*-RA [047-049-013], Tier 1 SPECULATIVE: Kothar (divine name)."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
 form: "KA-TA*-RA"
 tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.3
-reading: "katar- / *kōṯar-"
+reading: "Kaṯar-"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-05T20:16:48Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-09T20:12:21Z
 ---
 
 # KA-TA*-RA (047-049-013)
@@ -30,33 +30,20 @@ updated: 2026-12-07T22:45:49Z
 | Headword | KA-TA\*-RA |
 | CH sequence | `047-049-013` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_047\|CH_047]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_049\|CH_049]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_013\|CH_013]]) |
 | Sign-value basis | 047=ka CANDIDATE; 049=ta SPECULATIVE; 013=ra CANDIDATE |
-| Proposed reading | katar- / \*kōṯar- |
-| Meaning | craftsman title, Kothar, or Cretan toponym Katara |
-| Root | k-ṯ-r / k-t-r |
+| Proposed reading | Kaṯar- |
+| Meaning | Kothar (divine name) |
+| Root | k-ṯ-r |
+| Proto-Semitic | \*kuṯar- (ID 2773) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
-| Semantic field | title |
-| Language layer / family | Semitic / Aegean / Semitic / Aegean |
+| Semantic field | ritual |
+| Language layer / family | Semitic / Semitic |
 
 ## Cognates & primary sources
 
 | Language | Citation |
 |---|---|
-| Ugaritic | kṯr (I/III) craft-god Kothar of Kaphtor (KTU 1.100:46; DULAT 467–468); ktr 'guild/profession' (KTU 4.126:29; DULAT 465) |
-| Eblaite | dkà-ša-lu |
-| Hittite | SAL katra- (cult functionary) |
-| Linear A | KA-TA-RE on Khania tablet KH 41 (TN Katara, Linear B ka-ta-ra) |
-
-## Symmetric multi-family rivals
-
-| Family | Assessment |
-|---|---|
-| Luwian | 0 root hits |
-| Hurrian | 0 root hits |
-| Egyptian | 0 root hits |
-
-## Linear A parallels
-
-[[wiki/linear-a/inscriptions/KH/KH/KH41|KH41]].
+| Ugaritic | kṯr (III), first element of kṯr w ḫss; kptrh (KTU 1.100:46); syllabic ku-šar-ru (Ug 5 137) (DULAT 467–468) |
+| Eblaite | dkà-ša-lu (Lambert 1988, cited in DULAT 467–468) |
 
 ## Attestations
 
@@ -66,6 +53,6 @@ updated: 2026-12-07T22:45:49Z
 
 ## Notes
 
-Xida four-sided prism CHIC_312 (047-049-013): matches Linear A KA-TA-RE (KH 41) and forms a ka-/ku- pair with Malia Palace tablets CHIC_119–120 (073-049-013 ku-ta\*-ra\*). One attestation.
+Face γ of the dark green jasper four-sided prism CHIC_312 from Xida (Lyttos), 047-049-013, its direction open; the other faces have ja-ro\*-re, \[036\]-ru\*-re and X \[076\]-ra (AM 1910.234; CMS VI, •; CHIC 1996, 289). The Malia tablets CHIC_119 and CHIC_120 have ku-ta\*-ra (073-049-013). Rival: Katara, a town of western Crete, written KA-TA-RE on the Khania tablet KH 41 and ka-ta-ra in Linear B; or ktr, the name of a group or profession, "etym. unc.", listed between potters and cymbalists in KTU 4.126:29 (DULAT 465).
 
 <!-- END kaphtor:record -->

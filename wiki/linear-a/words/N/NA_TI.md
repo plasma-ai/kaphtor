@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.25
 reading: "naṭʿ"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # NA-TI
@@ -82,7 +82,7 @@ di Mino; HALOT; DULAT; Krahmalkov 2000; Gelb 1980
 
 ### Note
 
-HT 97a .4 NA-TI 4, whole, between DI 4 and MA-DI 5 (GORILA I 159), among men counted by place. naṭʿ 'plantation': Hebrew neṭaʿ, and the town Nəṭāʿîm (1 Chr 4:23; HALOT 694). See the lexicon entry.
+HT 97a .4 NA-TI 4, whole, between DI 4 and MA-DI 5 (GORILA I 159), among men counted by place. naṭʿ 'plantation': Hebrew neṭaʿ, and the town Nəṭāʿîm (1 Chr 4:23; HALOT 694).
 
 ### Co-occurring lexicon words
 

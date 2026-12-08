@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/MI_DA
 title: "MI*-DA* (040-057)"
-desc: "Cretan Hieroglyphic word MI*-DA* [040-057], Tier 1 SPECULATIVE: measure, measured quota or ration."
+desc: "Cretan Hieroglyphic word MI*-DA* [040-057], Tier 1 SPECULATIVE: measure."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
 form: "MI*-DA*"
 tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.3
-reading: "middat- / *m-d-d"
+reading: "middat-"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-03T00:51:40Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-09T20:12:21Z
 ---
 
 # MI*-DA* (040-057)
@@ -30,9 +30,10 @@ updated: 2026-12-07T03:27:58Z
 | Headword | MI\*-DA\* |
 | CH sequence | `040-057` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_040\|CH_040]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_057\|CH_057]]) |
 | Sign-value basis | 040=mi SPECULATIVE; 057=da SPECULATIVE |
-| Proposed reading | middat- / \*m-d-d |
-| Meaning | measure, measured quota or ration |
+| Proposed reading | middat- |
+| Meaning | measure |
 | Root | m-d-d |
+| Proto-Semitic | \*mdd (ID 860) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
 | Semantic field | measure |
 | Language layer / family | Semitic / Semitic |
@@ -41,16 +42,9 @@ updated: 2026-12-07T03:27:58Z
 
 | Language | Citation |
 |---|---|
-| Hebrew | middâ 'measure, quota, tribute' (HALOT 547) |
-| Akkadian | middatu / mindatu 'measure, measuring vessel' (CAD M/2 46–50) |
-
-## Symmetric multi-family rivals
-
-| Family | Assessment |
-|---|---|
-| Luwian | Short 2-syllable form |
-| Hurrian | Short 2-syllable form |
-| Egyptian | Short 2-syllable form |
+| Hebrew | middāh 'measure' (HALOT 547–548) |
+| Akkadian | middatu (mindatu) 'measure of capacity' (CAD M/2 46–48) |
+| Phoenician | mdh 'measure' (DNWSI 595) |
 
 ## Attestations
 
@@ -60,6 +54,6 @@ updated: 2026-12-07T03:27:58Z
 
 ## Notes
 
-Malia Palace bar CHIC_118, face b (040-057), directly before fractional commodity entries (\*177 1Γ \*173 2Δ) and paired with grain logograms (\*159, \*153) on face a. Matches Hebrew middâ 'measure, quota' (HALOT 547) and Akkadian middatu / mindatu (CAD M/2 46–50). One attestation.
+Face b of the four-sided clay bar CHIC_118 from the Malia Palace (HM 1388; CHIC 1996, 170–171): mi\*-da\* heads \*177 1Γ and \*173 2Δ. Face a opens with du-na\* and lists \*159 HORD and \*153 GRA; c has \*155 FIC and \*156 VIN, d \*161 and \*162. Compare mi\*-te\*-te\* on the Knossos nodule CHIC_124.
 
 <!-- END kaphtor:record -->

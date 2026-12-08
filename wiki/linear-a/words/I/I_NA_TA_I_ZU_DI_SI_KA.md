@@ -12,7 +12,7 @@ confidence_score: 0.35
 reading: "ʿInatī ṯudī-šiqā"
 attestations: ["IOZa6"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-02T12:57:43Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # I-NA-TA-I-ZU-DI-SI-KA
@@ -76,6 +76,6 @@ di Mino; Karetsou, Godart and Olivier 1985; HALOT; DULAT; CAD Š/2; Huehnergard 
 
 ### Note
 
-IO Za 6, position 2 of the libation formula, complete and undivided: I-NA-TA-I ʿInatī 'my Anat' + ZU-DI ṯudī 'breast' + SI-KA šiqā 'she who gives drink'. Initial I carries ʿ, as syllabic Ugaritic writes ᵈa-na-tu₄ for /ʿanatu/ and ša-i for /šāʿi/ (Huehnergard 2008, 18 n. 78, 208, 249). Ugaritic gives Anat the title ṯd lʾimm 'the breast of the people' (KTU 1.13:19). See the lexicon entry.
+IO Za 6, position 2 of the libation formula, complete and undivided: I-NA-TA-I ʿInatī 'my Anat' + ZU-DI ṯudī 'breast' + SI-KA šiqā 'she who gives drink'. Initial I carries ʿ, as syllabic Ugaritic writes ᵈa-na-tu₄ for /ʿanatu/ and ša-i for /šāʿi/ (Huehnergard 2008, 18 n. 78, 208, 249). Ugaritic gives Anat the title ṯd lʾimm 'the breast of the people' (KTU 1.13:19).
 
 <!-- END kaphtor:record -->

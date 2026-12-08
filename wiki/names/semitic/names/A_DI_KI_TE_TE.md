@@ -8,7 +8,7 @@ form: "A-DI-KI-TE-TE"
 reading: "ʾa-Diqqitet"
 attestations: ["PKZa11"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # A-DI-KI-TE-TE
@@ -44,7 +44,7 @@ The word stands only at Palaikastro, in classical times the chief seat of Zeus D
 
 ## As a name
 
-PK Za 11 A-DI-KI-TE-TE-\[··\]-RE, one group across sides a and b, restored -\[DU-PU₂\]-RE from PK Za 15 JA-DI-KI-TE-TE-DU-PU₂-RE and PK Za 8 JA-DI-KI-TE-TE-\*307-PU₂-RE (GORILA IV 34). The Palaikastro form of JA-DI-KI-TU. See the lexicon entry. One witness.
+PK Za 11 A-DI-KI-TE-TE-\[··\]-RE, one group across sides a and b, restored -\[DU-PU₂\]-RE from PK Za 15 JA-DI-KI-TE-TE-DU-PU₂-RE and PK Za 8 JA-DI-KI-TE-TE-\*307-PU₂-RE (GORILA IV 34). The Palaikastro form of JA-DI-KI-TU. One witness.
 
 ## Cognates
 

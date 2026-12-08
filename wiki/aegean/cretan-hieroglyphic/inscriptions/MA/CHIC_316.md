@@ -9,7 +9,7 @@ site: "Malia (Quartier Mu)"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-10T22:11:12Z
 ---
 
 # CHIC_316—Chamaizi vase #316
@@ -52,7 +52,7 @@ updated: 2026-12-07T22:45:49Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/TA_041_006_025\|TA\*-&#91;041&#93;-&#91;006&#93;-&#91;025&#93;]] | `049-041-006-025` | Tier 0 (UNASSIGNED) | Protopalatial ceramic-vessel formula (Malia) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/TA_NU_QA_A\|TA\*-NU\*-QA\*-A₂\*]] | `049-041-006-025` | Tier 0 (UNASSIGNED) | unassigned group on two incised clay vases from Malia |
 
 ## External viewers and seal records
 

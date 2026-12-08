@@ -759,7 +759,7 @@
       "note": "As 012."
     },
     "018": {
-      "label": "animal head in profile with pointed ear (feline/canid)",
+      "label": "dog's head with protruding tongue",
       "value": null,
       "tier": null,
       "kind": "unsure",
@@ -2305,7 +2305,7 @@
       "note": "The cup words begin with k. Hebrew nēbel shares n and its vowel, but it is a storage jar or skin, not a stemmed cup. The Egyptian cup word is ꜥj."
     },
     "053": {
-      "label": "two-handled jug / amphora",
+      "label": "one-handled spouted jug",
       "value": null,
       "tier": null,
       "kind": "picture",
@@ -2351,7 +2351,7 @@
       "note": ""
     },
     "054": {
-      "label": "ewer / spouted pitcher with handle",
+      "label": "two-handled jug",
       "value": "ma",
       "tier": "CANDIDATE",
       "kind": "picture",

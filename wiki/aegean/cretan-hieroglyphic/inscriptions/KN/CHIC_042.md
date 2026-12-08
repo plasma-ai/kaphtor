@@ -56,16 +56,16 @@ updated: 2026-12-07T22:45:49Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: X 037-011-029 X 043-070 100 \| beta: X 044-049 634 \| 243 |
 | Words | WA\*-I\*-TE\*, \[043\]-NA\* 100, \[044\]-TA\* 634, 243 |
-| Gloss | single batch (wa\*-i\*-te\*, waḥīdu) · \[043\]-na\* 100 ‖ portion/share (\[044\]-ta\*) 634 \| 243 |
-| Notes | Pairs intact Knossos header wa\*-i\*-te\* (also counted 1 on CHIC_061 b) with \[043\]-na\* 100 (where CH 043 is retired as an indeterminate duplicate of CH 057 = da) and beta 044-049 634 \| 243, confirming 044-049 is a general portion/allotment category rather than a fixed-10% fraction sign. Primary plate verified (CHIC 1996, 95): all syllabograms undotted; numeral 100 lightly incised. |
+| Gloss | single unit (wa\*-i\*-te\*, waḥīdu) · \[043\]-na\* 100 ‖ \[044\]-ta\* 634 \| 243 |
+| Notes | Knossos medallion (AM 1910.208; CHIC 1996, 95): a X wa\*-i\*-te\* X \[043\]-na\* 100, the 100 lightly incised; b1 X 044-049 634, b2 243. The group wa\*-i\*-te\* is counted 1 on b of CHIC_061; sign 043 has no value. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/WA_I_TE\|WA\*-I\*-TE\*]] | `037-011-029` | Tier 1 (SPECULATIVE) | single unit, individual item, or standalone batch |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/043_NA\|&#91;043&#93;-NA\*]] | `043-070` | Tier 0 (UNASSIGNED) | unassigned Knossos archival entry (counted 100 on medallion CHIC_042) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/WA_I_TE\|WA\*-I\*-TE\*]] | `037-011-029` | Tier 1 (SPECULATIVE) | single unit |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/043_NA\|&#91;043&#93;-NA\*]] | `043-070` | Tier 0 (UNASSIGNED) | unassigned entry on the Knossos medallions CHIC_042, counted 100, and CHIC_039 |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | unassigned group of the seals and the Knossos accounts; on the bar CHIC_056 it stands beside each amount at about a tenth of it |
 
 ## Apparatus
 

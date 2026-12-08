@@ -8,7 +8,7 @@ form: "RA₂-RO-RE"
 reading: "Lallor"
 attestations: ["ZA10b"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # RA₂-RO-RE
@@ -40,7 +40,7 @@ ZA 10b .5 RA₂-RO-RE 2, after A-MI-TA 3 and before PA-JA-RE 1 (GORILA III 171),
 
 ## As a name
 
-Akkadian lallaru 'mourner, wailer', a name at OB Nippur, ᵐLa-al-la-r\[u\] (CAD L 48). Rival: Amorite Li-la-ru, Li-lu-ri (Gelb 1980, nos. 4365, 4367). See the lexicon entry.
+Akkadian lallaru 'mourner, wailer', a name at OB Nippur, ᵐLa-al-la-r\[u\] (CAD L 48). Rival: Amorite Li-la-ru, Li-lu-ri (Gelb 1980, nos. 4365, 4367).
 
 ## Cognates
 

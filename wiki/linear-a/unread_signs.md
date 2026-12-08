@@ -5,7 +5,7 @@ desc: "The single and combined signs with no lexicon entry, by the untranslated 
 tags: ["linear-a", "ledger"]
 kind: "ledger"
 created: 2026-11-12T00:26:03Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-08T16:03:58Z
 ---
 
 # Unread signs
@@ -18,13 +18,13 @@ updated: 2026-12-08T00:04:16Z
 
 Every number on this page is computed from the data files.
 
-89 single and combined signs stand as entries in the corpus without a lexicon entry. 62 records with no translation wait on one of them alone: every other token there is a numeral, a lexicon entry or a name with a reading.
+88 single and combined signs stand as entries in the corpus without a lexicon entry. 62 records with no translation wait on one of them alone: every other token there is a numeral, a lexicon entry or a name with a reading.
 
 ## By status
 
 | Status | Signs | Meaning |
 |---|---|---|
-| component read | 31 | a combined sign with a component the lexicon reads |
+| component read | 30 | a combined sign with a component the lexicon reads |
 | unread | 55 | nothing on file |
 | value on file | 3 | sign_values.json or a translation gives it a value; it has no lexicon entry |
 
@@ -112,7 +112,6 @@ Ordered by the records each one alone leaves unread, then by occurrences.
 | [[wiki/linear-a/words/V/VIN_SU\|VIN-SU]] | compound | component read | 1 | 0 |  | reads VIN, SU |
 | [[wiki/linear-a/words/V/VIR_plus_q_star329\|VIR+&#91;?&#93;-\*329]] | compound | unread | 1 | 0 |  |  |
 | [[wiki/linear-a/words/Z/ZA\|ZA]] | syllabogram | unread | 1 | 0 |  |  |
-| [[wiki/linear-a/words/Z/ZU_star22F_DI\|ZU-\*22F-DI]] | compound | component read | 1 | 0 |  | reads ZU, \*22F, DI |
 | [[wiki/linear-a/words/star/star314\|\*314]] | sign | unread | 0 | 0 |  |  |
 | [[wiki/linear-a/words/star/star315\|\*315]] | sign | unread | 0 | 0 |  |  |
 | [[wiki/linear-a/words/star/star335\|\*335]] | sign | unread | 0 | 0 |  |  |

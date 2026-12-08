@@ -12,7 +12,7 @@ tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.2
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # RU-JA
@@ -81,6 +81,6 @@ di Mino; DULAT; GlOS 2
 
 ### Note
 
-KN Wc 26, a roundel, RU-JA on face a and NI-PI nīb 'fruit' on face b (GORILA II 85): Ruya, the Ugaritic PN rwy (DULAT 738), the name that opens RU-JA-TA-DI Ruya-dādī. See the lexicon entry RU-JA-TA-DI.
+KN Wc 26, a roundel, RU-JA on face a and NI-PI nīb 'fruit' on face b (GORILA II 85): Ruya, the Ugaritic PN rwy (DULAT 738), the name that opens RU-JA-TA-DI Ruya-dādī.
 
 <!-- END kaphtor:record -->

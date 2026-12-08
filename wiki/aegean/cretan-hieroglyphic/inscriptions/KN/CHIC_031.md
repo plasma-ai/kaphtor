@@ -56,14 +56,14 @@ updated: 2026-12-07T22:45:49Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | a: 052-056-049-034 |
 | Words | NE-DU-TA\*-SU |
-| Gloss | ne-du-ta\*-su ('his gift / crown delivery', Akk. nidittu + -šu) |
-| Notes | Knossos clay medallion bearing a single four-syllable administrative term with three core signs (052=ne, 056=du, 034=su) and speculative 049=ta. Rival: Akkadian nidūtu + -šu 'his uncultivated plot' (CAD N/2 212), Luwian \*nadatta, or Egyptian nḏt 'subject, servant'. |
+| Gloss | his gift (ne-du-ta\*-su, niditta-šu) |
+| Notes | Knossos medallion with one four-sign word on face a and nothing on face b; CHIC marks no direction. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/NE_DU_TA_SU\|NE-DU-TA\*-SU]] | `052-056-049-034` | Tier 1 (SPECULATIVE) | his gift, royal contribution, or crown delivery (sole legend on Knossos medallion CHIC_031) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/NE_DU_TA_SU\|NE-DU-TA\*-SU]] | `052-056-049-034` | Tier 1 (SPECULATIVE) | his gift |
 
 ## Source
 

@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-11T18:10:16Z
 ---
 
 # CHIC_050—Four-sided bar #050
@@ -49,25 +49,26 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_054|CH_054]] (frontal feline / cat mask), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_069|CH_069]] (doubled zigzag band), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (paired lobes on a stem), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_021|CH_021]] (winged insect / moth with triangular wings).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_054|CH_054]] (two-handled jug), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_069|CH_069]] (doubled zigzag band), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (paired lobes on a stem), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_021|CH_021]] (winged insect / moth with triangular wings).
 
 ## Tiered reading / translation
 
 | Field | Value |
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
-| Focus sequence | a: X 042-054-061 250\[ \| c: 044-049 420\[ \| d: 049-021-061 1240\[ |
-| Words | A-MA-T\* 250\[, DA\*-\[069\] 407, \[044\]-TA\* 420\[, TA\*-\[021\]-T\* 1240\[ |
-| Gloss | maidservants (a-ma-t\*, ʾamat) 250\[ ‖ da\*-\[069\] 407 \| ru\*\[ ‖ share/portion (\[044\]-ta\*) 420\[ ‖ ta\*-\[021\]-t\* (unassigned bulk-commodity control) 1,240\[ |
-| Notes | Knossos bulk bar pairing maidservants (250\[) with bare bulk stem 057-069 (407, suffixed as X 057-069-070 110 on CHIC_038 b), allotment category 044-049 (420\[), and unassigned bulk -061 heading ta\*-\[021\]-t\* (1,240\[). |
+| Focus sequence | a: X 042-054-061 250\[ \| b: 057-069 407 \| c: 044-049 420\[ \| d: 049-021-061 1240\[ |
+| Words | A-MA-TA₂\* 250\[, DA\*-KE\* 407, \[044\]-TA\* 420\[, TA\*-PU₂\*-TA₂\* 1240\[ |
+| Gloss | maidservants (a-ma-ta₂\*, ʾamat) 250\[ ‖ fish (da\*-ke\*, dāg) 407 \| ru\*\[ ‖ \[044\]-ta\* 420\[ ‖ salt (ta\*-pu₂\*-ta₂\*, ṭābt) 1,240\[ |
+| Notes | Knossos four-sided bar: a-ma-ta₂\* 250\[, da\*-ke\* 407, 044-049 420\[ and ta\*-pu₂\*-ta₂\* 1,240\[. Da\*-ke\*-na\* 'grain' is counted 110 on face b of CHIC_038. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_MA_T\|A-MA-T\*]] | `042-054-061` | Tier 1 (SPECULATIVE) | maidservant, handmaid (plural where counted in bulk) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/TA_021_T\|TA\*-&#91;021&#93;-T\*]] | `049-021-061` | Tier 0 (UNASSIGNED) | unassigned bulk-counted entry (Knossos bar CHIC_050, counted 1,240\[) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_MA_TA\|A-MA-TA₂\*]] | `042-054-061` | Tier 1 (SPECULATIVE) | maidservant, handmaid (plural where counted in bulk) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_KE\|DA\*-KE\*]] | `057-069` | Tier 1 (SPECULATIVE) | fish |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/TA_PU_TA\|TA\*-PU₂\*-TA₂\*]] | `049-021-061` | Tier 1 (SPECULATIVE) | salt |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | unassigned group of the seals and the Knossos accounts; on the bar CHIC_056 it stands beside each amount at about a tenth of it |
 
 ## Apparatus
 

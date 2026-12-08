@@ -8,7 +8,7 @@ form: "KI+MU"
 reading: "kumru"
 attestations: ["HT127b", "HT26b"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # KI+MU
@@ -40,7 +40,7 @@ HT 127b KI+MU 15, after VIR+\*313c 24 and before \*301 11, with an erased KI+MU 
 
 ## As a name
 
-HT 127b, HT 26b. See the lexicon entry.
+HT 127b, HT 26b.
 
 ## Cognates
 

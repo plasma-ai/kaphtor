@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "Baṣriya"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # PA-SA-RI-JA
@@ -81,7 +81,7 @@ di Mino; DULAT; RGTC 12/2; Astour 1995; Watson 2001; HALOT
 
 ### Note
 
-Heading of the second HT 24a wool section, as KU-PA₃-RI-JA Kubariya heads the first. Baṣīru, a town of Ugarit: alphabetic bṣr, gentilic bṣry, syllabic URU ba-ṣi-ri (DULAT 240; RGTC 12/2, 53), listed with Kubariya. See the lexicon entry.
+Heading of the second HT 24a wool section, as KU-PA₃-RI-JA Kubariya heads the first. Baṣīru, a town of Ugarit: alphabetic bṣr, gentilic bṣry, syllabic URU ba-ṣi-ri (DULAT 240; RGTC 12/2, 53), listed with Kubariya.
 
 ### Co-occurring lexicon words
 

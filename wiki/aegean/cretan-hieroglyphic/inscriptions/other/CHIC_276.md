@@ -9,7 +9,7 @@ site: "Pinakiano"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-10T22:11:12Z
 ---
 
 # CHIC_276—Three-sided prism #276
@@ -55,17 +55,19 @@ updated: 2026-12-07T22:45:49Z
 | Field | Value |
 |---|---|
 | Tier | Tier 2 (CANDIDATE) |
-| Focus sequence | 042-038 &gt;&lt; |
-| Words | A-JA |
-| Gloss | 'the Living One' (Goddess epithet / divine title, cf. Linear A SY Za 2 & PE Zc 4 A-JA) |
-| Notes | Pinakiano 3-sided prism, face alpha: 042-038 &gt;&lt;. |
+| Focus sequence | alpha: 042-038 &gt;&lt; \| beta: 031-006-034 &gt;&lt; \| gamma: 005-044-049 &gt;&lt; |
+| Words | A-JA, SU-QA\*-RE, \[044\]-Ṯ, \[044\]-TA\* |
+| Gloss | 'the Living One' (Goddess epithet / divine title, cf. Linear A SY Za 2 & PE Zc 4 A-JA) \| Sokar (su-qa\*-re, Sōkar) \| \[044\]-ṯ \| \[044\]-ta\* |
+| Notes | Pinakiano three-sided prism (CHIC 1996, 265). Face β, 031-006-034 with the direction open, is read from the right as su-qa\*-re, the three signs Linear A writes in the deity slot of the libation formula; read the other way it gives re-qa\*-su. On γ one 044 stands between 005 and 049, and CHIC asks whether to read it as 044-005 and 044-049, "À lire γ1 044-005 et γ2 044-049 ? (cf. #259, #283, #297 et surtout #298)", the pair that CHIC_277 writes on two faces. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_JA\|A-JA]] | `042-038` | Tier 2 (CANDIDATE) | ritual invocation or divine epithet (peak-sanctuary and seal formula) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_JA\|A-JA]] | `042-038` | Tier 2 (CANDIDATE) | 'the Living One', title of the Goddess |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/SU_QA_RE\|SU-QA\*-RE]] | `034-006-031` | Tier 1 (SPECULATIVE) | Sokar (divine name) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | unassigned group of the seals and the Knossos accounts; on the bar CHIC_056 it stands beside each amount at about a tenth of it |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044\|&#91;044&#93;-Ṯ]] | `044-005` | Tier 0 (UNASSIGNED) | unassigned group of the seals and sealings, counted 40\[ on the Knossos bar CHIC_059 |
 
 ## Apparatus
 

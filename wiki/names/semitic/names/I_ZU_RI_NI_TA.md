@@ -8,7 +8,7 @@ form: "I-ZU-RI-NI-TA"
 reading: "ʾi-ṯawrīnīta"
 attestations: ["PH6"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # I-ZU-RI-NI-TA
@@ -40,7 +40,7 @@ PH 6: I-NA-WA · A-RI / I-ZU-RI-NI-TA / A-RI / I-DA-PA₃-I-SA-RI, the name gove
 
 ## As a name
 
-PH 6. See the lexicon entry. One witness.
+PH 6. One witness.
 
 ## Cognates
 
