@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/CMS/CMS_VI_Add_002
-title: "CMS_VI_Add_002 — CMS VI Add. 2"
-desc: "Cretan Hieroglyphic inscription CMS_VI_Add_002 (3EPr of steatite), CMS seals, date unspecified."
+title: "CMS_VI_Add_002—CMS VI Add. 2"
+desc: "Cretan Hieroglyphic inscription CMS_VI_Add_002 (3EPr of steatite), Crete (provenance unknown), date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "cms"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CMS_VI_Add_002"
-site: "CMS seals"
+site: "Crete (provenance unknown)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-05T20:16:48Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CMS_VI_Add_002 — CMS VI Add. 2
+# CMS_VI_Add_002—CMS VI Add. 2
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/CMS/_index|..]]
 
@@ -28,6 +28,7 @@ updated: 2026-12-05T20:16:48Z
 | Common name | CMS VI Add. 2 |
 | Object type | 3EPr of steatite |
 | Category / layer | post_chic |
+| Site | Crete (provenance unknown) |
 | Site code | CMS |
 | Transcription confidence | medium |
 | Review status | SOURCE_BACKED |

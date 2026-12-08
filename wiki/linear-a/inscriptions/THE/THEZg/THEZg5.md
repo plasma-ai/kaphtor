@@ -11,7 +11,7 @@ period: ""
 translation: "complete"
 words: ["MA", "PU", "TE (THEZg5)"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # THEZg5
@@ -58,7 +58,7 @@ Unicode (Linear A block):
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
 | [[wiki/linear-a/words/M/MA\|MA]] | maru | wool (abbreviation of MA-RU) | SPECULATIVE | SPECULATIVE (lexicon) |
-| [[wiki/linear-a/words/P/PU\|PU]] | puwat (abbr.) | madder (Rubia tinctorum, red dye) | CANDIDATE | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/P/PU\|PU]] | puwat | madder, a red dye (abbreviation) | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/T/TE\|TE]] | terûmā | contribution, offering (transaction marker) | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/Z/ZO\|ZO]] |  | unidentified |  |  |
 | [[wiki/linear-a/words/T/TA\|TA]] | ṯa(ġ)ra | wardens, work-group supervisors (abbreviation of TA-RA) | CANDIDATE | CANDIDATE (lexicon) |

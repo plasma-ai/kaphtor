@@ -3,7 +3,7 @@ name: wiki/names/semitic/roots
 title: "Semitic roots"
 desc: "The roots under the Semitic names, each with the names it carries."
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-07T02:29:41Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # Semitic roots
@@ -284,7 +284,7 @@ updated: 2026-12-07T02:29:41Z
 
 [[wiki/names/semitic/roots/q-d-m|q-d-m]]: 2 names: KA-DU-MA-NE, QE-DE-MI-NU.
 
-[[wiki/names/semitic/roots/q-d-r|q-d-r]]: 1 name: KI-DA-RO.
+[[wiki/names/semitic/roots/q-d-r|q-d-r]]: 2 names: A-KI-DA-RO, KI-DA-RO.
 
 [[wiki/names/semitic/roots/q-l-l|q-l-l]]: 1 name: KA-JU.
 
@@ -364,7 +364,7 @@ updated: 2026-12-07T02:29:41Z
 
 [[wiki/names/semitic/roots/sh-r-r|sh-r-r]]: 3 names: SA-RA₂, SA-RO, SA-RU.
 
-[[wiki/names/semitic/roots/sh-y-r|sh-y-r]]: 1 name: SI-RU-MA-RI-TA₂.
+[[wiki/names/semitic/roots/sh-y-r|sh-y-r]]: 2 names: SI-RU, SI-RU-MA-RI-TA₂.
 
 [[wiki/names/semitic/roots/sl-d-w|sl-d-w]]: 1 name: SA-DI.
 
@@ -381,8 +381,6 @@ updated: 2026-12-07T02:29:41Z
 [[wiki/names/semitic/roots/ss-d-n|ss-d-n]]: 1 name: SI-DI-*301.
 
 [[wiki/names/semitic/roots/ss-d-q|ss-d-q]]: 2 names: A-SA-DA-KA, SI-DU-*34-KU-MI.
-
-[[wiki/names/semitic/roots/ss-l-l|ss-l-l]]: 1 name: SI-RU.
 
 [[wiki/names/semitic/roots/ss-m-d|ss-m-d]]: 1 name: SA-MA-TI.
 

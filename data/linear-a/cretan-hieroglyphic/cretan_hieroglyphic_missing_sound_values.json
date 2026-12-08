@@ -75,7 +75,7 @@
       "ch_rejected_historical": [],
       "k1_sem_egy_unvalued_ch_candidates": [],
       "k1_k5_leads_and_notes": [
-        "Active hypothesis: CH_053 (SPECULATIVE) (detailed solver logs archived locally)."
+        "Active hypothesis: CH_053 (SPECULATIVE)."
       ],
       "ch_expanded14_historical": "CH_011"
     },
@@ -110,7 +110,7 @@
         "CH_046 (bent leg/limb)"
       ],
       "k1_k5_leads_and_notes": [
-        "3-vowel /o/-row gap: 0/5 /o/-values active in CH (likely folded into u-series)."
+        "3-vowel /o/-row gap: 0/5 /o/-values active in CH (folded into u-series under 3-vowel orthography; Davis's 070=ro rejected on corpus, 070 active as SPECULATIVE na)."
       ]
     },
     {
@@ -135,7 +135,7 @@
         "CH_008 (hand)"
       ],
       "k1_k5_leads_and_notes": [
-        "Active hypothesis: CH_008 (SPECULATIVE), CH_009 (SPECULATIVE), CH_011 (SPECULATIVE) (detailed solver logs archived locally)."
+        "Active hypotheses: CH_011 (SPECULATIVE, primary pan-Cretan lock p = 0.008), compatible Knossos-heavy CH_009 (SPECULATIVE, p = 0.001; zero reliable same-word collisions with 011 once italicized '« Quasi hieroglyphs » CMS' prism CHIC_225 is excluded), and Malia-concentrated initial hand-doublet CH_008 (SPECULATIVE, 8/10 Malia vs. Knossos 009, Fisher p = 0.018)."
       ]
     },
     {
@@ -175,7 +175,7 @@
         "CH_068 (feather)"
       ],
       "k1_k5_leads_and_notes": [
-        "Active hypothesis: CH_070 (SPECULATIVE) (detailed solver logs archived locally)."
+        "Active hypothesis: CH_070 (SPECULATIVE)."
       ]
     },
     {
@@ -192,7 +192,7 @@
       "ch_rejected_historical": [],
       "k1_sem_egy_unvalued_ch_candidates": [],
       "k1_k5_leads_and_notes": [
-        "Active hypothesis: CH_049 (SPECULATIVE) (detailed solver logs archived locally)."
+        "Active hypothesis: CH_049 (SPECULATIVE)."
       ],
       "ch_expanded14_historical": "CH_034"
     },
@@ -205,13 +205,14 @@
       "ch_coverage_status": "UNVERIFIED_HYPOTHESIS_ONLY",
       "ch_expanded14": null,
       "ch_active_sign_values_json": [
-        "CH_025 (SPECULATIVE)",
         "CH_029 (SPECULATIVE)"
       ],
-      "ch_rejected_historical": [],
+      "ch_rejected_historical": [
+        "CH_025 (REJECTED)"
+      ],
       "k1_sem_egy_unvalued_ch_candidates": [],
       "k1_k5_leads_and_notes": [
-        "Active hypothesis: CH_025 (SPECULATIVE), CH_029 (SPECULATIVE) (detailed solver logs archived locally)."
+        "Active hypothesis: CH_029 (SPECULATIVE, blind C-grid p = 0.0475, AB 04). CH_025 rejected for te by same-face/same-bar co-occurrence with CH_029 on CHIC_182 (pp. 216–217) and Petras PE_Hh_016 (42% initial vs. 53% final, L1 = 0.57)."
       ]
     },
     {
@@ -238,14 +239,15 @@
       "ch_coverage_status": "UNVERIFIED_HYPOTHESIS_ONLY",
       "ch_expanded14": null,
       "ch_active_sign_values_json": [
-        "CH_027 (SPECULATIVE)",
-        "CH_043 (SPECULATIVE)",
         "CH_057 (SPECULATIVE)"
       ],
-      "ch_rejected_historical": [],
+      "ch_rejected_historical": [
+        "CH_027 (REJECTED)",
+        "CH_043 (REJECTED)"
+      ],
       "k1_sem_egy_unvalued_ch_candidates": [],
       "k1_k5_leads_and_notes": [
-        "Active hypothesis: CH_027 (SPECULATIVE), CH_043 (SPECULATIVE), CH_057 (SPECULATIVE) (detailed solver logs archived locally)."
+        "Active hypothesis: CH_057 (SPECULATIVE, clay LLO lock p = 0.014). Low-count graphic duplicates CH_027 (n = 3) and CH_043 (n = 6, L1 = 0.46) rejected; primary plates (#306, #112, PE_S_3_4_001) prove unvalued CH_036 and CH_057 were cut as distinct glyphs by the same hand."
       ]
     },
     {
@@ -277,7 +279,7 @@
       "ch_rejected_historical": [],
       "k1_sem_egy_unvalued_ch_candidates": [],
       "k1_k5_leads_and_notes": [
-        "Active hypothesis: CH_016 (CANDIDATE) (detailed solver logs archived locally)."
+        "Active hypothesis: CH_016 (CANDIDATE)."
       ]
     },
     {
@@ -294,7 +296,7 @@
       "ch_rejected_historical": [],
       "k1_sem_egy_unvalued_ch_candidates": [],
       "k1_k5_leads_and_notes": [
-        "Active hypothesis: CH_031 (PROBABLE) (detailed solver logs archived locally)."
+        "Active hypothesis: CH_031 (PROBABLE)."
       ]
     },
     {
@@ -312,7 +314,7 @@
       "ch_rejected_historical": [],
       "k1_sem_egy_unvalued_ch_candidates": [],
       "k1_k5_leads_and_notes": [
-        "Active hypothesis: CH_095 (PROBABLE), CH_013 (CANDIDATE) (detailed solver logs archived locally)."
+        "Active hypothesis: CH_095 (PROBABLE), CH_013 (CANDIDATE)."
       ]
     },
     {
@@ -329,7 +331,7 @@
       "ch_rejected_historical": [],
       "k1_sem_egy_unvalued_ch_candidates": [],
       "k1_k5_leads_and_notes": [
-        "Active hypothesis: CH_054 (PROBABLE) (detailed solver logs archived locally)."
+        "Active hypothesis: CH_054 (PROBABLE)."
       ]
     },
     {
@@ -349,7 +351,7 @@
         "CH_007 (bent arm)"
       ],
       "k1_k5_leads_and_notes": [
-        "Active hypothesis: CH_039 (CANDIDATE) (detailed solver logs archived locally)."
+        "Active hypothesis: CH_039 (CANDIDATE)."
       ]
     },
     {
@@ -361,13 +363,12 @@
       "ch_coverage_status": "UNVERIFIED_HYPOTHESIS_ONLY",
       "ch_expanded14": null,
       "ch_active_sign_values_json": [
-        "CH_049 (SPECULATIVE)",
         "CH_050 (SPECULATIVE)"
       ],
       "ch_rejected_historical": [],
       "k1_sem_egy_unvalued_ch_candidates": [],
       "k1_k5_leads_and_notes": [
-        "Active hypothesis: CH_049 (SPECULATIVE), CH_050 (SPECULATIVE) (detailed solver logs archived locally)."
+        "Active hypothesis: CH_050 (SPECULATIVE); CH_049 reassigned to SPECULATIVE ta (Davis 2024 rival ti)."
       ],
       "ch_expanded14_historical": "CH_049"
     },
@@ -390,7 +391,7 @@
         "CH_046 (limb-like outline)"
       ],
       "k1_k5_leads_and_notes": [
-        "Active hypothesis: CH_072 (SPECULATIVE) (detailed solver logs archived locally)."
+        "Active hypothesis: CH_072 (SPECULATIVE)."
       ]
     },
     {
@@ -411,7 +412,7 @@
         "CH_059 (crooked staff)"
       ],
       "k1_k5_leads_and_notes": [
-        "Active hypothesis: CH_040 (SPECULATIVE) (detailed solver logs archived locally)."
+        "Active hypothesis: CH_040 (SPECULATIVE)."
       ]
     },
     {
@@ -428,7 +429,9 @@
       ],
       "ch_rejected_historical": [],
       "k1_sem_egy_unvalued_ch_candidates": [],
-      "k1_k5_leads_and_notes": []
+      "k1_k5_leads_and_notes": [
+        "Covered in Expanded-14 by PROBABLE CH_077 (pomegranate = *178). Secondary SPECULATIVE CH_092 (flared triple-horn chalice) shares zero graphic descent with 077 on CHIC pp. 276–277 (#293–295; sole shared document #294 gamma1 is italicized) and carries open distributional rival ko."
+      ]
     },
     {
       "sound_value": "du",
@@ -469,15 +472,16 @@
       "ch_coverage_status": "UNVERIFIED_HYPOTHESIS_ONLY",
       "ch_expanded14": null,
       "ch_active_sign_values_json": [
-        "CH_010 (SPECULATIVE)",
         "CH_023 (SPECULATIVE)"
       ],
-      "ch_rejected_historical": [],
+      "ch_rejected_historical": [
+        "CH_010 (REJECTED)"
+      ],
       "k1_sem_egy_unvalued_ch_candidates": [
         "CH_046 (limb-like outline)"
       ],
       "k1_k5_leads_and_notes": [
-        "Active hypothesis: CH_010 (SPECULATIVE), CH_023 (SPECULATIVE) (detailed solver logs archived locally)."
+        "Active hypothesis: CH_023 (SPECULATIVE, clay LLO lock p = 0.010). CH_010 rejected as a media allograph by same-word clay co-occurrence on CHIC_043 a1 (007-010-006-023, CHIC pp. 94–95) and LLO null performance (p = 0.35–0.57)."
       ]
     },
     {
@@ -494,7 +498,7 @@
       ],
       "k1_sem_egy_unvalued_ch_candidates": [],
       "k1_k5_leads_and_notes": [
-        "3-vowel /e/-row gap: likely underspecified or merged with i-series (cf. Eblaite/OA Ci=/Ci,Ce/)."
+        "3-vowel /e/-row gap: underspecified or merged with i-series under 3-vowel orthography (cf. Eblaite/Old Assyrian Ci=/Ci,Ce/)."
       ]
     },
     {
@@ -511,7 +515,7 @@
       "ch_rejected_historical": [],
       "k1_sem_egy_unvalued_ch_candidates": [],
       "k1_k5_leads_and_notes": [
-        "Active hypothesis: CH_012 (SPECULATIVE) (detailed solver logs archived locally)."
+        "Active hypothesis: CH_012 (SPECULATIVE)."
       ]
     },
     {
@@ -539,11 +543,9 @@
       "ch_expanded14": null,
       "ch_active_sign_values_json": [],
       "ch_rejected_historical": [],
-      "k1_sem_egy_unvalued_ch_candidates": [
-        "CH_020 (bee)"
-      ],
+      "k1_sem_egy_unvalued_ch_candidates": [],
       "k1_k5_leads_and_notes": [
-        "Core 3-vowel open target; unvalued candidates: CH_020 (bee)."
+        "Core 3-vowel open target; prior pictorial candidate CH_020 (bee) is assigned to SPECULATIVE pi."
       ]
     },
     {
@@ -555,17 +557,18 @@
       "ch_coverage_status": "UNVERIFIED_HYPOTHESIS_ONLY",
       "ch_expanded14": null,
       "ch_active_sign_values_json": [
-        "CH_021 (SPECULATIVE)",
         "CH_020 (SPECULATIVE)"
       ],
-      "ch_rejected_historical": [],
+      "ch_rejected_historical": [
+        "CH_021 (REJECTED)"
+      ],
       "k1_sem_egy_unvalued_ch_candidates": [
         "CH_020 (bee)",
         "CH_032 (trefoil / floral bud on stem)",
         "CH_051/062/063/064 (drop-spindle series)"
       ],
       "k1_k5_leads_and_notes": [
-        "Active hypothesis: CH_021 (SPECULATIVE), CH_020 (SPECULATIVE) (detailed solver logs archived locally)."
+        "Active hypothesis: CH_020 (SPECULATIVE, #1/48 clay & combined LLO). Synchronic Knossos/Malia medial duplicate CH_021 (n = 5 tokens / 2 word types, L1 = 1.71) rejected."
       ]
     },
     {
@@ -577,16 +580,17 @@
       "ch_coverage_status": "COVERED_EXPANDED14",
       "ch_expanded14": "CH_034",
       "ch_active_sign_values_json": [
-        "CH_034 (CANDIDATE)",
-        "CH_035 (SPECULATIVE)"
+        "CH_034 (CANDIDATE)"
       ],
-      "ch_rejected_historical": [],
+      "ch_rejected_historical": [
+        "CH_035 (REJECTED)"
+      ],
       "k1_sem_egy_unvalued_ch_candidates": [
         "CH_050 (upright arrow / spear)",
         "CH_018 (feline/canid head with pointed ear)"
       ],
       "k1_k5_leads_and_notes": [
-        "Active hypothesis: CH_034 (CANDIDATE), CH_035 (SPECULATIVE) (detailed solver logs archived locally)."
+        "Active hypothesis: CH_034 (CANDIDATE, cross-media Clay p = 0.0414, Seal p = 0.0468). Low-count Malia clay duplicate CH_035 (n = 3, L1 = 1.46) rejected."
       ]
     },
     {
@@ -625,7 +629,7 @@
         "CH_032 (trefoil / floral bud on stem)"
       ],
       "k1_k5_leads_and_notes": [
-        "Active hypothesis: CH_037 (SPECULATIVE) (detailed solver logs archived locally)."
+        "Active hypothesis: CH_037 (SPECULATIVE)."
       ]
     },
     {
@@ -642,7 +646,7 @@
       ],
       "k1_sem_egy_unvalued_ch_candidates": [],
       "k1_k5_leads_and_notes": [
-        "3-vowel /e/-row gap: likely underspecified or merged with i-series (cf. Eblaite/OA Ci=/Ci,Ce/)."
+        "3-vowel /e/-row gap: underspecified or merged with i-series under 3-vowel orthography (cf. Eblaite/Old Assyrian Ci=/Ci,Ce/)."
       ]
     },
     {
@@ -657,7 +661,7 @@
       "ch_rejected_historical": [],
       "k1_sem_egy_unvalued_ch_candidates": [],
       "k1_k5_leads_and_notes": [
-        "3-vowel /e/-row gap: likely underspecified or merged with i-series (cf. Eblaite/OA Ci=/Ci,Ce/)."
+        "3-vowel /e/-row gap: underspecified or merged with i-series under 3-vowel orthography (cf. Eblaite/Old Assyrian Ci=/Ci,Ce/)."
       ]
     },
     {
@@ -692,7 +696,7 @@
         "CH_059 (crooked staff)"
       ],
       "k1_k5_leads_and_notes": [
-        "3-vowel /e/-row gap: likely underspecified or merged with i-series (cf. Eblaite/OA Ci=/Ci,Ce/)."
+        "3-vowel /e/-row gap: underspecified or merged with i-series under 3-vowel orthography (cf. Eblaite/Old Assyrian Ci=/Ci,Ce/)."
       ]
     },
     {
@@ -709,7 +713,7 @@
       "ch_rejected_historical": [],
       "k1_sem_egy_unvalued_ch_candidates": [],
       "k1_k5_leads_and_notes": [
-        "Active hypothesis: CH_005 (CANDIDATE) (detailed solver logs archived locally)."
+        "Active hypothesis: CH_005 (CANDIDATE)."
       ]
     },
     {
@@ -727,7 +731,7 @@
         "CH_007 (bent arm)"
       ],
       "k1_k5_leads_and_notes": [
-        "3-vowel /e/-row gap: likely underspecified or merged with i-series (cf. Eblaite/OA Ci=/Ci,Ce/)."
+        "3-vowel /e/-row gap: underspecified or merged with i-series under 3-vowel orthography (cf. Eblaite/Old Assyrian Ci=/Ci,Ce/)."
       ]
     },
     {
@@ -761,7 +765,7 @@
       ],
       "k1_sem_egy_unvalued_ch_candidates": [],
       "k1_k5_leads_and_notes": [
-        "Active hypothesis: CH_094 (SPECULATIVE) (detailed solver logs archived locally)."
+        "Active hypothesis: CH_094 (SPECULATIVE)."
       ]
     },
     {
@@ -778,7 +782,7 @@
       ],
       "k1_sem_egy_unvalued_ch_candidates": [],
       "k1_k5_leads_and_notes": [
-        "3-vowel /o/-row gap: 0/5 /o/-values active in CH (likely folded into u-series)."
+        "3-vowel /o/-row gap: 0/5 /o/-values active in CH (folded into u-series under 3-vowel orthography)."
       ]
     },
     {
@@ -791,11 +795,9 @@
       "ch_expanded14": null,
       "ch_active_sign_values_json": [],
       "ch_rejected_historical": [],
-      "k1_sem_egy_unvalued_ch_candidates": [
-        "CH_029* (branching fern / palm frond)"
-      ],
+      "k1_sem_egy_unvalued_ch_candidates": [],
       "k1_k5_leads_and_notes": [
-        "Core 3-vowel open target; unvalued candidates: CH_029* (branching fern / palm frond)."
+        "Core 3-vowel open target; prior pictorial candidate CH_029 (frond) is assigned to SPECULATIVE te."
       ]
     },
     {
@@ -808,11 +810,9 @@
       "ch_expanded14": null,
       "ch_active_sign_values_json": [],
       "ch_rejected_historical": [],
-      "k1_sem_egy_unvalued_ch_candidates": [
-        "CH_040 (ship)"
-      ],
+      "k1_sem_egy_unvalued_ch_candidates": [],
       "k1_k5_leads_and_notes": [
-        "Core 3-vowel open target; unvalued candidates: CH_040 (ship)."
+        "Core 3-vowel open target; prior pictorial candidate CH_040 (ship) is assigned to SPECULATIVE mi."
       ]
     },
     {
@@ -827,7 +827,7 @@
       "ch_rejected_historical": [],
       "k1_sem_egy_unvalued_ch_candidates": [],
       "k1_k5_leads_and_notes": [
-        "3-vowel /e/-row gap: likely underspecified or merged with i-series (cf. Eblaite/OA Ci=/Ci,Ce/)."
+        "3-vowel /e/-row gap: underspecified or merged with i-series under 3-vowel orthography (cf. Eblaite/Old Assyrian Ci=/Ci,Ce/)."
       ]
     },
     {
@@ -864,7 +864,7 @@
         "CH_013* (bull/calf head in profile)"
       ],
       "k1_k5_leads_and_notes": [
-        "3-vowel /o/-row gap: 0/5 /o/-values active in CH (likely folded into u-series)."
+        "3-vowel /o/-row gap: 0/5 /o/-values active in CH (folded into u-series under 3-vowel orthography)."
       ]
     },
     {
@@ -879,7 +879,7 @@
       "ch_rejected_historical": [],
       "k1_sem_egy_unvalued_ch_candidates": [],
       "k1_k5_leads_and_notes": [
-        "3-vowel /e/-row gap: likely underspecified or merged with i-series (cf. Eblaite/OA Ci=/Ci,Ce/)."
+        "3-vowel /e/-row gap: underspecified or merged with i-series under 3-vowel orthography (cf. Eblaite/Old Assyrian Ci=/Ci,Ce/)."
       ]
     },
     {
@@ -896,7 +896,7 @@
       ],
       "k1_sem_egy_unvalued_ch_candidates": [],
       "k1_k5_leads_and_notes": [
-        "3-vowel /o/-row gap: 0/5 /o/-values active in CH (likely folded into u-series)."
+        "3-vowel /o/-row gap: 0/5 /o/-values active in CH (folded into u-series under 3-vowel orthography)."
       ]
     },
     {
@@ -911,7 +911,7 @@
       "ch_rejected_historical": [],
       "k1_sem_egy_unvalued_ch_candidates": [],
       "k1_k5_leads_and_notes": [
-        "3-vowel /o/-row gap: 0/5 /o/-values active in CH (likely folded into u-series)."
+        "3-vowel /o/-row gap: 0/5 /o/-values active in CH (folded into u-series under 3-vowel orthography)."
       ]
     },
     {

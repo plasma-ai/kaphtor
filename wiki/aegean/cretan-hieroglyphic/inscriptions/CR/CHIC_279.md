@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_279
-title: "CHIC_279 — Four-sided prism #279"
+title: "CHIC_279—Four-sided prism #279"
 desc: "Cretan Hieroglyphic inscription CHIC_279 (Prisme à 4 faces (S)), Crete (provenance uncertain), date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "cr"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Crete (provenance uncertain)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-05T20:16:48Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_279 — Four-sided prism #279
+# CHIC_279—Four-sided prism #279
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/_index|..]]
 
@@ -32,8 +32,8 @@ updated: 2026-12-05T20:16:48Z
 | Material | Stéatite vert clair |
 | Site | Crete (provenance uncertain) |
 | Site code | CR (?) |
-| Museum | HM/Coll. G. X 565 |
-| CMS reference | CMS III, • |
+| Museum | NMA X 565 |
+| CMS reference | CMS •, Suppl. •, • |
 | Edition / page ref | CMS •, Suppl. •, •. |
 | Transcription confidence | HIGH |
 | Review status | SOURCE_BACKED |
@@ -52,13 +52,7 @@ updated: 2026-12-05T20:16:48Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_RI_RE\|JA-RI\*-RE]] | `038-010-031` | Tier 1 (SPECULATIVE) | one who reveres the god (a status term on seals) |
-
-## External viewers and seal records
-
-| Resource | Label | URL |
-|---|---|---|
-| ERC INSCRIBE 3D viewer | S (1/1) 01 | https://www.inscribercproject.com/Seal_CR_S_%281_1%29_01_%28CMS_III_103%29.php |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_010_RE\|JA-&#91;010&#93;-RE]] | `038-010-031` | Tier 0 (UNASSIGNED) | pan-Cretan stone-prism institutional office formula (Slot 2, coupled with 036-092-031) |
 
 ## Source
 

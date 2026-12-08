@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_054
-title: "CHIC_054 — Four-sided bar #054"
+title: "CHIC_054—Four-sided bar #054"
 desc: "Cretan Hieroglyphic inscription CHIC_054 (Barre à 4 faces (Hh)), Knossos, [MM II]."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "kn"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:43:13Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_054 — Four-sided bar #054
+# CHIC_054—Four-sided bar #054
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/_index|..]]
 
@@ -59,13 +59,15 @@ updated: 2026-12-07T03:43:13Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | a: X 057-013-049 170 \| e: X 070-031-019 60 |
 | Words | \]A-T\*\[ \]110, DA\*-RA-TA\* 170, \]TE\*-TA\* 450, NA\*-RE-SA 60 |
+| Gloss | \]a-t\*\[ \]110 · bran / chaff (da\*-ra-ta\*, drt) 170 ‖ \]160 150 50 ‖ \]tẹ\*-ta\* 450 ‖ na\*-re-sa (account name recurring on Knossos bar CHIC_056 with 800) 60 |
 | Notes | Links Knossos bulk bars CHIC_054 and CHIC_056 through the shared account heading X 070-031-019 (na\*-re-sa), while replicating da\*-ra-ta\* (CHIC_038 b) with bulk count 170. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_RA_TA\|DA\*-RA\*-TA\*]] | `057-013-049` | Tier 1 (SPECULATIVE) | bran, chaff (a counted commodity on Knossos accounts) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_RA_TA\|DA\*-RA-TA\*]] | `057-013-049` | Tier 1 (SPECULATIVE) | bran, chaff (a counted commodity on Knossos accounts) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/NA_RE_SA\|NA\*-RE-SA]] | `070-031-019` | Tier 0 (UNASSIGNED) | Unassigned Knossos account or personal name (counted 60, 800, and 540) |
 
 ## Apparatus
 

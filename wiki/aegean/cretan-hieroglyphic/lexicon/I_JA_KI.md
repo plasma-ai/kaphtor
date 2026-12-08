@@ -40,8 +40,8 @@ updated: 2026-12-07T17:00:05Z
 
 | Language | Citation |
 |---|---|
-| Ugaritic | ky(y) (PN); particles ỉk, ky |
-| Hebrew | yāqeh (PN) |
+| Ugaritic | ky(y), personal name (DULAT 469); particles ỉk, ky (DULAT 41, 469) |
+| Hebrew | yāqeh, personal name (HALOT 430) |
 
 ## Symmetric multi-family rivals
 
@@ -55,7 +55,7 @@ updated: 2026-12-07T17:00:05Z
 
 | Inscription | Site | Object | Material | Face | Sequence |
 |---|---|---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_148\|CHIC_148]] | Malia, Quartier Mu |  |  | a | `011-038-016 &gt;&lt;` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_148\|CHIC_148]] | Malia (Quartier Mu) |  |  | a | `011-038-016 &gt;&lt;` |
 
 ## Notes
 

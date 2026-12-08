@@ -1,10 +1,10 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/KU_TA_RA
-title: "KU-TA*-RA* (073-049-013)"
-desc: "Cretan Hieroglyphic word KU-TA*-RA* [073-049-013], Tier 1 SPECULATIVE: craftsman title or Kothar variant."
+title: "KU-TA*-RA (073-049-013)"
+desc: "Cretan Hieroglyphic word KU-TA*-RA [073-049-013], Tier 1 SPECULATIVE: craftsman title or Kothar variant."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
-form: "KU-TA*-RA*"
+form: "KU-TA*-RA"
 tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.3
@@ -12,10 +12,10 @@ reading: "kutaru / *ku-šar-ru"
 attestations: 2
 status: "SPECULATIVE"
 created: 2026-12-05T20:16:48Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# KU-TA*-RA* (073-049-013)
+# KU-TA*-RA (073-049-013)
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/_index|..]]
 
@@ -27,7 +27,7 @@ updated: 2026-12-07T03:27:58Z
 
 | Field | Value |
 |---|---|
-| Headword | KU-TA\*-RA\* |
+| Headword | KU-TA\*-RA |
 | CH sequence | `073-049-013` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_073\|CH_073]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_049\|CH_049]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_013\|CH_013]]) |
 | Sign-value basis | 073=ku CANDIDATE; 049=ta SPECULATIVE; 013=ra CANDIDATE |
 | Proposed reading | kutaru / \*ku-šar-ru |
@@ -41,9 +41,9 @@ updated: 2026-12-07T03:27:58Z
 
 | Language | Citation |
 |---|---|
-| Ugaritic | syllabic Ug. ku-šar-ru (RS 20.123+ IV a 19), kṯr (DULAT pp. 467–468) |
-| Alalakh | kutturu |
-| Akkadian | kitru |
+| Ugaritic | syllabic Ug. ku-šar-ru (RS 20.123+ IV a 19), kṯr (DULAT 467–468) |
+| Alalakh | kutturu (Alalakh personal name / occupational form; compare Ugaritic kṯr, DULAT 467–468) |
+| Akkadian | kitru A 'aid, auxiliaries' (CAD K 467–468; SB/NA/NB, semantically distant) |
 
 ## Symmetric multi-family rivals
 
@@ -57,8 +57,8 @@ updated: 2026-12-07T03:27:58Z
 
 | Inscription | Site | Object | Material | Face | Sequence |
 |---|---|---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_119\|CHIC_119]] | Malia, Palais |  |  | r. | `050-057-056\[ \]073-049-013 49` |
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_120\|CHIC_120]] | Malia, Palais |  |  | r.A | `073-049-013 \| 050\[` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_119\|CHIC_119]] | Malia (Palace) |  |  | r. | `050-057-056\[ \]073-049-013 49` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_120\|CHIC_120]] | Malia (Palace) |  |  | r.A | `073-049-013 \| 050\[` |
 
 ## Notes
 

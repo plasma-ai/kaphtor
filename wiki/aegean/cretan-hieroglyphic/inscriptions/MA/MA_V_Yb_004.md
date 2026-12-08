@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/MA/MA_V_Yb_004
-title: "MA_V_Yb_004 — MA/V Yb 04"
+title: "MA_V_Yb_004—MA/V Yb 04"
 desc: "Cretan Hieroglyphic inscription MA_V_Yb_004 (Ceramic vessel fragment (inv. 5076.12, Building Π Court 25)), Malia, Town (Building Π, Court 25), Protopalatial."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "ma"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Malia, Town (Building Π, Court 25)"
 period: "Protopalatial"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T17:00:05Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# MA_V_Yb_004 — MA/V Yb 04
+# MA_V_Yb_004—MA/V Yb 04
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/_index|..]]
 

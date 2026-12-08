@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "incomplete"
 words: ["*171", "*304", "*305-WA-NA", "GRA+PA", "OLIV"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-05T23:03:04Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # ZA6a
@@ -81,7 +81,7 @@ Unicode (Linear A block):
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
 | [[wiki/linear-a/words/star/star305_WA_NA\|\*305-WA-NA]] | Dawana | personal name, 19 of \*171; Linear B da-wa-no | SPECULATIVE | SPECULATIVE (lexicon) |
-| [[wiki/linear-a/words/star/star171\|\*171]] | (logogram) | agricultural commodity / fodder bundle (logogram, LB \*171), 19 | CANDIDATE | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/star/star171\|\*171]] | (logogram) | agricultural commodity (logogram), 19 | SPECULATIVE | SPECULATIVE (lexicon) |
 | \*34-JU-TE-MI\[ |  | unread |  |  |
 | [[wiki/linear-a/words/I/I_SE\|I-SE]] |  | unread |  | unread |
 | [[wiki/linear-a/words/O/OLIV\|OLIV]] | zayt | olives | PROBABLE | PROBABLE (lexicon) |

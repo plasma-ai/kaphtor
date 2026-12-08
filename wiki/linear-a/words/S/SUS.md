@@ -12,7 +12,7 @@ confidence_score: 0.65
 reading: "(logogram)"
 attestations: ["HT118", "HT38"]
 created: 2026-11-12T00:26:03Z
-updated: 2026-12-05T23:03:04Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # SUS
@@ -65,7 +65,5 @@ di Mino; HALOT; Peruzzi 1958; Benz 1972
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/HT/HT/HT38\|HT38]] | pig | pig (logogram): 1 | PROBABLE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT118\|HT118]] | logogram | swine, pigs | PROBABLE |
-| [[wiki/linear-a/inscriptions/PH/PH/PH_q_31a\|PH(?)31a]] |  | pig (livestock logogram) | PROBABLE |
-| [[wiki/linear-a/inscriptions/PH/PH/PH_q_31b\|PH(?)31b]] |  | pig (livestock logogram) | PROBABLE |
 
 <!-- END kaphtor:record -->

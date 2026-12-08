@@ -33,7 +33,7 @@ updated: 2026-12-07T02:51:06Z
 | Proposed reading | Qanay |
 | Meaning | Qanay (personal name, the short form of Qanāʾil) |
 | Root | q-n-y |
-| Proto-Semitic | \*qVnVy- 'acquire, create' |
+| Proto-Semitic | \*qVnVy- (ID K0304) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.25) |
 | Semantic field | personal_name |
 | Language layer / family | Semitic / Semitic |
@@ -62,10 +62,10 @@ KA-NA (HT 23a, HT 123+124b), 'aromatic reed'.
 | Inscription | Site | Object | Material | Face | Sequence |
 |---|---|---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_286\|CHIC_286]] | Malia |  |  | beta | `047-070 &gt;&lt;` |
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_S_1_1_002\|PE_S_1_1_002]] | PE |  |  | a | `047-070` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_S_1_1_002\|PE_S_1_1_002]] | Petras |  |  | a | `047-070` |
 
 ## Notes
 
-CHIC_286 beta, a green jasper prism with ja-ri\* on face alpha; PE_S_1_1_002, a carnelian seal from the Petras cemetery. The full name KA-NA\*-RE is an entry of 80 on the Knossos bar CHIC_058. Weak point: 070 = na fails the distributional tests.
+CHIC_286 beta, a green jasper prism with ja-ri\* on face alpha; PE_S_1_1_002, a carnelian foliate-back seal from the Petras Protopalatial cemetery. Unabbreviated KA-NA\*-RE is counted 80 on Knossos bar CHIC_058; 070 = na rests on contextual frames rather than positional LLO.
 
 <!-- END kaphtor:record -->

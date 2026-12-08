@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/PK/CHIC_248
-title: "CHIC_248 — Three-sided prism #248"
+title: "CHIC_248—Three-sided prism #248"
 desc: "Cretan Hieroglyphic inscription CHIC_248 (Prisme à 3 faces (S)), Palaikastro, date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "pk"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Palaikastro"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T17:00:05Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_248 — Three-sided prism #248
+# CHIC_248—Three-sided prism #248
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/PK/_index|..]]
 
@@ -32,8 +32,8 @@ updated: 2026-12-07T17:00:05Z
 | Material | Stéatite blanche |
 | Site | Palaikastro |
 | Site code | PK |
-| Museum | HM Photo, dessin |
-| CMS reference | CMS VI, • (CS 98) |
+| Museum | HM 571 |
+| CMS reference | CMS II, 2, 259 |
 | Edition / page ref | CMS II, 2, 259. |
 | Transcription confidence | HIGH |
 | Review status | SOURCE_BACKED |
@@ -54,7 +54,7 @@ updated: 2026-12-07T17:00:05Z
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_SU_DU\|DA\*-SU-DU]] | `057-034-056` | Tier 1 (SPECULATIVE) | seal formula (prefixal da- extension of su-du) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_RI_RE\|JA-RI\*-RE]] | `038-010-031` | Tier 1 (SPECULATIVE) | one who reveres the god (a status term on seals) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_010_RE\|JA-&#91;010&#93;-RE]] | `038-010-031` | Tier 0 (UNASSIGNED) | pan-Cretan stone-prism institutional office formula (Slot 2, coupled with 036-092-031) |
 
 ## Source
 

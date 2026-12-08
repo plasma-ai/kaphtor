@@ -33,7 +33,7 @@ updated: 2026-12-07T02:51:06Z
 | Proposed reading | dunnān- / \*du-na-na |
 | Meaning | vats (plural of du-na\*, with the bar's count of 12) |
 | Root | d-n-n |
-| Proto-Semitic | \*dann- 'barrel' |
+| Proto-Semitic | \*dann- (ID 292) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
 | Semantic field | administrative |
 | Language layer / family | Semitic / Semitic |
@@ -43,7 +43,7 @@ updated: 2026-12-07T02:51:06Z
 | Language | Citation |
 |---|---|
 | Ugaritic | dn (II) 'vessel, vat', plural with suffix dnhm (DULAT 273; KTU 2.38:18) |
-| Akkadian | dannu 'vat' (CAD D 98, as DULAT 273 cites it) |
+| Akkadian | dannu 'vat' (CAD D 98) |
 | Linear A | SA-RA-RA 'bundle' (HT 30), a root with the same second and third consonant, the sign written twice |
 
 ## Symmetric multi-family rivals
@@ -51,6 +51,10 @@ updated: 2026-12-07T02:51:06Z
 | Family | Assessment |
 |---|---|
 | Luwian/Hurrian/Egyptian | No exact matches |
+
+## Linear A parallels
+
+[[wiki/linear-a/inscriptions/HT/HT/HT30|HT30]] ([[wiki/linear-a/words/S/SA_RA_RA|SA-RA-RA]]).
 
 ## Attestations
 
@@ -60,6 +64,6 @@ updated: 2026-12-07T02:51:06Z
 
 ## Notes
 
-Alone on face e of the Knossos bar CHIC_061 with 12, where faces a to d list words with 1 each; the 12 is the bar's total. With du-na\* on the Malia bar CHIC_118 it gives singular and plural of one word, the plural in -ān-.
+Stands alone on face e of Knossos bar CHIC_061 with 12, summing the twelve single-unit entries on faces a–d. Beside du-na\* on Malia Palace bar CHIC_118, it pairs singular and -ān- plural of the same noun.
 
 <!-- END kaphtor:record -->

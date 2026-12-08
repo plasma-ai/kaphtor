@@ -41,10 +41,10 @@ updated: 2026-12-07T02:51:06Z
 
 | Language | Citation |
 |---|---|
-| Ugaritic | qmḥ 'flour' (DULAT pp. 692–693) |
-| Eblaite | ga-ma-um, VE 169 (cited DULAT p. 692) |
+| Ugaritic | qmḥ 'flour' (DULAT 692–693) |
+| Eblaite | ga-ma-um, VE 169 (cited DULAT 692) |
 | Akkadian | qēmu 'flour' (CAD Q 204) |
-| Hebrew | qemaḥ 'flour' (Gen 18:6) |
+| Hebrew | qemaḥ 'flour', Gen 18:6 (HALOT 1106–1107) |
 | Linear A | GRA+QE qemāḥu; q written with KI in DI-KI-TU |
 
 ## Symmetric multi-family rivals
@@ -55,6 +55,10 @@ updated: 2026-12-07T02:51:06Z
 | Hurrian | 0 headword matches |
 | Egyptian | km 'to complete' (#82), gm 'black ibis' (#138), qmꜣ 'to throw' (#1141) |
 
+## Linear A parallels
+
+[[wiki/linear-a/words/G/GRA_plus_QE|GRA+QE]], DI-KI-TU.
+
 ## Attestations
 
 | Inscription | Site | Object | Material | Face | Sequence |
@@ -63,6 +67,6 @@ updated: 2026-12-07T02:51:06Z
 
 ## Notes
 
-Face delta1 of the same crescent has DA\*-KI 'fine (meal)'. Weak point: Linear A writes flour GRA+QE. Rival: kīma 'like, as' (Ug. km, DULAT pp. 438–440). One attestation.
+Face delta1 of the same crescent carries DA\*-KI 'fine (meal)'. In Linear A tablets, flour is written logographically as GRA+QE. Rival: kīma 'like, as' (Ug. km, DULAT 438–440). One attestation.
 
 <!-- END kaphtor:record -->

@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "incomplete"
 words: ["A-DA-KI-SI-KA", "A-RA-U-DA", "CYP", "KU-PA-ZU", "NI", "VINb+WI", "WI-NA-DU", "WI-SA-SA-NE"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # KH5
@@ -62,7 +62,7 @@ Unicode (Linear A block):
 
 **SPECULATIVE**, incomplete (status: incomplete).
 
-> Ḫadki-šiqā · of Arwad ·: Wiššān, cyperus+E 2; wine+WI 2. Inatos · \*301-NA ·: Kapizzi, cyperus 3\[ and a fraction; figs 2 and fractions.
+> Ḫadki-šiqā · of Arwad ·: Wiššān, cyperus+E 2; wine (VINb+WI) 2. Inatos · \*301-NA ·: Kapizzi, cyperus 3\[ and a fraction; figs 2 and fractions.
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
@@ -70,7 +70,7 @@ Unicode (Linear A block):
 | [[wiki/linear-a/words/A/A_RA_U_DA\|A-RA-U-DA]] | ʾArwada | of Arwad, the home of the man named before it; second word of the heading | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/W/WI_SA_SA_NE\|WI-SA-SA-NE]] | Wiššān | Wiššān, 'Sleepy' (personal name), recipient of cyperus | SPECULATIVE | SPECULATIVE (lexicon) |
 | CYP+E |  | cyperus, with the fraction sign E, 2 | PROBABLE |  |
-| [[wiki/linear-a/words/V/VINb_plus_WI\|VINb+WI]] |  | wine with WI, 2 |  | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/V/VINb_plus_WI\|VINb+WI]] | wīn | wine (VINb with WI), 2 | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/W/WI_NA_DU\|WI-NA-DU]] | Winadu | Inatos, first word of the second heading | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/star/star301_NA\|\*301-NA]] |  | second heading, second word (unread) |  | unread |
 | [[wiki/linear-a/words/K/KU_PA_ZU\|KU-PA-ZU]] | Kapizzi | Kapizzi (personal name); cyperus 3\[ with a fraction | SPECULATIVE | SPECULATIVE (lexicon) |
@@ -82,7 +82,7 @@ KH Scribe 2, two sections each opened by a pair of words between dividers; cyper
 
 ### Source
 
-- di Mino: WI-NA-DU, A-DA-KI-SI-KA
+- di Mino: WI-NA-DU, A-DA-KI-SI-KA, VINb+WI
 
 ## Lexicon words citing this document
 

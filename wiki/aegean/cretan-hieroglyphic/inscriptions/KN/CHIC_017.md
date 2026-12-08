@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_017
-title: "CHIC_017 — Nodule #017"
+title: "CHIC_017—Nodule #017"
 desc: "Cretan Hieroglyphic inscription CHIC_017 (Nodule (Ha)), Knossos, [MM II]."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "kn"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-05T20:16:48Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_017 — Nodule #017
+# CHIC_017—Nodule #017
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/_index|..]]
 
@@ -49,7 +49,7 @@ updated: 2026-12-05T20:16:48Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_059|CH_059]] (crooked staff / hook), [[wiki/aegean/cretan-hieroglyphic/signs/CH_054|CH_054]] (frontal feline / cat mask), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_153|CH_\*153]] (grain / wheat logogram (GRA, CHIC \*153)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_059|CH_059]] (crooked staff / hook), [[wiki/aegean/cretan-hieroglyphic/signs/CH_054|CH_054]] (frontal feline / cat mask), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)).
 
 ## Apparatus
 

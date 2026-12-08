@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_083
-title: "CHIC_083 — Medallion #083"
-desc: "Cretan Hieroglyphic inscription CHIC_083 (Medaillon (He)), Malia, MM II."
+title: "CHIC_083—Medallion #083"
+desc: "Cretan Hieroglyphic inscription CHIC_083 (Médaillon (He)), Malia (Quartier Mu), MM II."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "ma"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_083"
-site: "Malia"
+site: "Malia (Quartier Mu)"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-05T20:16:48Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_083 — Medallion #083
+# CHIC_083—Medallion #083
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/_index|..]]
 
@@ -27,11 +27,11 @@ updated: 2026-12-05T20:16:48Z
 | ID | CHIC_083 |
 | CHIC number(s) | #083 |
 | Common name | Medallion #083 |
-| Object type | Medaillon (He) |
+| Object type | Médaillon (He) |
 | Category / layer | archives |
 | Material | clay |
-| Site | Malia |
-| Site code | MA |
+| Site | Malia (Quartier Mu) |
+| Site code | MA/M |
 | Date | MM II |
 | Museum | HM 1665 |
 | Edition / page ref | Mu I, 19. |

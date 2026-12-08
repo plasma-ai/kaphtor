@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_304
-title: "CHIC_304 — Four-sided prism #304"
+title: "CHIC_304—Four-sided prism #304"
 desc: "Cretan Hieroglyphic inscription CHIC_304 (Prisme à 4 faces (S)), Crete (provenance uncertain), date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "cr"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Crete (provenance uncertain)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_304 — Four-sided prism #304
+# CHIC_304—Four-sided prism #304
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/_index|..]]
 
@@ -33,7 +33,7 @@ updated: 2026-12-07T03:27:58Z
 | Site | Crete (provenance uncertain) |
 | Site code | CR (?) |
 | Museum | Met. Mus. 26.31.152 |
-| CMS reference | CMS XI, • |
+| CMS reference | CMS XII, 113 |
 | Edition / page ref | CMS XII, 113. |
 | Transcription confidence | HIGH |
 | Review status | SOURCE_BACKED |
@@ -57,7 +57,8 @@ updated: 2026-12-07T03:27:58Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: 039-013 &gt;&lt; \| beta: 036-013 &gt;&lt; \| gamma: 011-010 &gt;&lt; \| delta: 076-013-031 &gt;&lt; |
-| Words | DI-RA, \[036\]-RA, I\*-RI\*, \[076\]-RA-RE |
+| Words | DI-RA, \[036\]-RA, I\*-\[010\], \[076\]-RA-RE |
+| Gloss | di-ra + frontal cat mask SM 74 ('circle, assembly' dr, cf. Linear A PH 1a \]DI-RA-DI-NA, left-broken/unread) \| \[036\]-ra \| i\*-\[010\] \| \[076\]-ra-re (suffixed counterpart of CHIC_312 delta X 076-013) |
 | Notes | Keystone green jasper prism uniting newly promoted 039=di and 013=ra on face alpha (with SM 74) and demonstrating the -031 (-re) back/low-vowel suffixing law on face delta (\[076\]-ra-re vs. Xida prism #312 \[076\]-ra). |
 
 ## Lexicon entries attested

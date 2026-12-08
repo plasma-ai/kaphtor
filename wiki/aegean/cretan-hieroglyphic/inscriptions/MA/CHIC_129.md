@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_129
-title: "CHIC_129 — Clay pellet #129"
-desc: "Cretan Hieroglyphic inscription CHIC_129 (Boulette (I)), Malia, Quartier Mu, MM II."
+title: "CHIC_129—Clay pellet #129"
+desc: "Cretan Hieroglyphic inscription CHIC_129 (Boulette (I)), Malia (Quartier Mu), MM II."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "ma"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_129"
-site: "Malia, Quartier Mu"
+site: "Malia (Quartier Mu)"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_129 — Clay pellet #129
+# CHIC_129—Clay pellet #129
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/_index|..]]
 
@@ -30,12 +30,12 @@ updated: 2026-12-07T03:27:58Z
 | Object type | Boulette (I) |
 | Category / layer | empreintes |
 | Material | clay |
-| Site | Malia, Quartier Mu |
+| Site | Malia (Quartier Mu) |
 | Site code | MA/M |
 | Date | MM II |
 | Museum | HM 1079 |
 | CMS reference | CMS II, 6, • |
-| Edition / page ref | CMS II, 6, •. |
+| Edition / page ref | Mu II, 266 \[R 4\]. |
 | Transcription confidence | MEDIUM |
 | Review status | SOURCE_BACKED |
 
@@ -53,7 +53,7 @@ updated: 2026-12-07T03:27:58Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_MI_TA_TI\|A-MI\*-TA\*/TI\*]] | `042-040-049` | Tier 1 (SPECULATIVE) | handmaid, or cubit-measure (Malia Quartier Mu CHIC_129) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_MI_TA\|A-MI\*-TA\*]] | `042-040-049` | Tier 1 (SPECULATIVE) | handmaid |
 
 ## Source
 

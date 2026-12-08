@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/ARKH/CHIC_252
-title: "CHIC_252 — Gable seal #252"
-desc: "Cretan Hieroglyphic inscription CHIC_252 (Gable (S)), Archanes, MM I A."
+title: "CHIC_252—Gable seal #252"
+desc: "Cretan Hieroglyphic inscription CHIC_252 (« Gable » (S)), Archanes (Phourni), MM I A."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "arkh"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_252"
-site: "Archanes"
+site: "Archanes (Phourni)"
 period: "MM I A"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_252 — Gable seal #252
+# CHIC_252—Gable seal #252
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/ARKH/_index|..]]
 
@@ -27,14 +27,14 @@ updated: 2026-12-07T03:27:58Z
 | ID | CHIC_252 |
 | CHIC number(s) | #252 |
 | Common name | Gable seal #252 |
-| Object type | Gable (S) |
+| Object type | « Gable » (S) |
 | Category / layer | sceaux |
-| Material | Ivoire. ▲ |
-| Site | Archanes |
+| Material | Ivoire |
+| Site | Archanes (Phourni) |
 | Site code | ARKH |
 | Date | MM I A |
-| Museum | HM/Coll. G. 2266 |
-| CMS reference | CMS II, 2, 296 |
+| Museum | HM 2266 |
+| CMS reference | CMS II, 1, 393 |
 | Edition / page ref | CMS II, 1, 393. |
 | Transcription confidence | HIGH |
 | Review status | SOURCE_BACKED |
@@ -57,6 +57,12 @@ updated: 2026-12-07T03:27:58Z
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/A_SA\|A-SA]] | `042-019` | Tier 2 (CANDIDATE) | opening segment of the Archanes formula, or short seal stem |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/SA_RA_NE\|SA-RA-NE]] | `019-095-052` | Tier 2 (CANDIDATE) | second segment of the Archanes formula |
+
+## External viewers and seal records
+
+| Resource | Label | URL |
+|---|---|---|
+| ERC INSCRIBE 3D viewer | S (3/3) 02 | https://www.inscribercproject.com/Seal_ARKH_S_%283_3%29_02_%28CMS_II%2C1_393%29.php |
 
 ## Apparatus
 

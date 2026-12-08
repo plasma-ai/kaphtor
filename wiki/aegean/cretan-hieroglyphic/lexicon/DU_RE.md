@@ -33,7 +33,7 @@ updated: 2026-12-07T03:27:58Z
 | Proposed reading | dūru / \*dūr- |
 | Meaning | circle, guild, or walled precinct |
 | Root | d-w-r |
-| Proto-Semitic | \*dawr- / \*dūr- (ID 1671) |
+| Proto-Semitic | \*dawr- (ID 40) |
 | Tier / Confidence | Tier 2 (CANDIDATE, score 0.5) |
 | Semantic field | place_or_institution |
 | Language layer / family | Semitic / Semitic |
@@ -42,7 +42,7 @@ updated: 2026-12-07T03:27:58Z
 
 | Language | Citation |
 |---|---|
-| Ugaritic | dr 'circle; association, chapter; assembly' (dr khnm KTU 4.357:24, dr ỉl 1.15 III:19; DULAT p. 277) |
+| Ugaritic | dr 'circle; association, chapter; assembly' (dr khnm KTU 4.357:24, dr ỉl 1.15 III:19; DULAT 277) |
 | Eblaite | du-lum (VE 629) |
 | Amorite | /dūrum/ |
 | Akkadian | dūru 'city wall, fortress, permanent status' (CAD D 197) |
@@ -63,7 +63,7 @@ DU-RE-ZA-SE (ZA10b stem).
 
 | Inscription | Site | Object | Material | Face | Sequence |
 |---|---|---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_He_007\|PE_He_007]] | PE |  |  | a | `056-031` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_He_007\|PE_He_007]] | Petras |  |  | a | `056-031` |
 
 ## Notes
 

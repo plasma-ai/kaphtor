@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_243
-title: "CHIC_243 — Seal #243"
-desc: "Cretan Hieroglyphic inscription CHIC_243 ((S)), Crete (provenance unknown), MM II."
+title: "CHIC_243—Seal #243"
+desc: "Cretan Hieroglyphic inscription CHIC_243 (Prisme à 3 faces (S)), Crete (exact provenance unrecorded), MM II."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "cr"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_243"
-site: "Crete (provenance unknown)"
+site: "Crete (exact provenance unrecorded)"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_243 — Seal #243
+# CHIC_243—Seal #243
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/_index|..]]
 
@@ -27,14 +27,15 @@ updated: 2026-12-07T03:27:58Z
 | ID | CHIC_243 |
 | CHIC number(s) | #243 |
 | Common name | Seal #243 |
-| Object type | (S) |
+| Object type | Prisme à 3 faces (S) |
 | Category / layer | sceaux |
-| Site | Crete (provenance unknown) |
+| Material | Jaspe vert sombre |
+| Site | Crete (exact provenance unrecorded) |
 | Site code | CR |
 | Date | MM II |
-| Museum | Met. Mus. 26.31.118 |
+| Museum | Berlin SM FG 58 |
 | CMS reference | CMS XI, 12 |
-| Edition / page ref | 253 |
+| Edition / page ref | CMS XI, 12. |
 | Transcription confidence | HIGH |
 | Review status | SOURCE_BACKED |
 

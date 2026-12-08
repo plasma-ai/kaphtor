@@ -1,18 +1,18 @@
 ---
 name: wiki/linear-a/words/star/star402_VS
 title: "*402-VS"
-desc: "(logogram): conical cup / plain footed vessel (vessel logogram). Lexicon, CANDIDATE (tier 2)."
-tags: ["linear-a", "word", "tier-2", "logogram", "vessel", "hapax"]
+desc: "(logogram): handleless conical cup (vessel logogram). Lexicon, SPECULATIVE (tier 1)."
+tags: ["linear-a", "word", "tier-1", "logogram", "vessel", "hapax"]
 kind: "word"
 form: "*402-VS"
 datasets: ["lexicon"]
 attestations: ["HT31"]
-tier: 2
-confidence: "CANDIDATE"
-confidence_score: 0.5
+tier: 1
+confidence: "SPECULATIVE"
+confidence_score: 0.35
 reading: "(logogram)"
 created: 2026-11-12T00:26:03Z
-updated: 2026-12-05T23:03:04Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # *402-VS
@@ -27,23 +27,27 @@ updated: 2026-12-05T23:03:04Z
 
 ## Lexicon
 
-**CANDIDATE**, tier 2 of 4, score 0.50
+**SPECULATIVE**, tier 1 of 4, score 0.35
 
 | Field | Value |
 |---|---|
 | Reading | (logogram) |
-| Meaning | conical cup / plain footed vessel (vessel logogram) |
+| Meaning | handleless conical cup (vessel logogram) |
 | Language layer | logogram |
 | Tags | logogram, vessel, hapax |
 | Semantic field | vessel |
 
 ### Note
 
-A plain handleless tapering vessel on a short foot on HT 31: counted bare in the hundreds (\*402-VS 400, three hundred-circles preserved) and serving as the generic vessel classifier beneath three named subtypes on the same tablet (\*402-VS-QA-PA₃ 10, qab measuring cup; \*402-VS-SU-PA₃-RA 300, small bowl/cup, cf. Ug. spl, DULAT 754; and \*402-VS-PA-TA-QE 3000). Because the sign classifies three differently named cups and bowls on HT 31, bare \*402-VS carries no single phonetic root on file.
+On HT 31 the bare sign is counted 400, the fourth hundred-circle lost in the break, and three entries have a vessel name written into it: \*402-VS-QA-PA₃ 10, \*402-VS-SU-PA₃-RA 300 and \*402-VS-PA-TA-QE 3000 (GORILA I 59). In SigLA's tracing the cup has no handle, its walls flaring from a flat base.
+
+With qab, zubāra and pitqē all written on it, the sign marks the class of cup and spells no one word.
+
+One tablet.
 
 ### Source
 
-di Mino; GORILA V; DULAT
+di Mino; GORILA I; SigLA
 
 ## Attestations
 

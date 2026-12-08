@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_169
-title: "CHIC_169 — Sealing #169"
+title: "CHIC_169—Sealing #169"
 desc: "Cretan Hieroglyphic inscription CHIC_169 (Scellé (I)), Knossos, [MR]."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "kn"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Knossos"
 period: "[MR]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-05T20:16:48Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_169 — Sealing #169
+# CHIC_169—Sealing #169
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/_index|..]]
 
@@ -34,8 +34,8 @@ updated: 2026-12-05T20:16:48Z
 | Site code | KN |
 | Date | \[MR\] |
 | Museum | AM 1938.1153 b |
-| CMS reference | CMS II, 8, 70 |
-| Edition / page ref | CMS II, 8, 69. |
+| CMS reference | CMS II, 8, 69 |
+| Edition / page ref | Pini 1982, B. |
 | Transcription confidence | MEDIUM |
 | Review status | SOURCE_BACKED |
 
@@ -53,7 +53,7 @@ updated: 2026-12-05T20:16:48Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_RI_RE\|JA-RI\*-RE]] | `038-010-031` | Tier 1 (SPECULATIVE) | one who reveres the god (a status term on seals) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_010_RE\|JA-&#91;010&#93;-RE]] | `038-010-031` | Tier 0 (UNASSIGNED) | pan-Cretan stone-prism institutional office formula (Slot 2, coupled with 036-092-031) |
 
 ## Apparatus
 

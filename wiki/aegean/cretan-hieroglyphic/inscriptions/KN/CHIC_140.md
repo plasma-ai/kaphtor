@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_140
-title: "CHIC_140 — Nodule #140"
+title: "CHIC_140—Nodule #140"
 desc: "Cretan Hieroglyphic inscription CHIC_140 (Nodule (I)), Knossos, [MM II]."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "kn"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_140 — Nodule #140
+# CHIC_140—Nodule #140
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/_index|..]]
 
@@ -35,7 +35,7 @@ updated: 2026-12-07T03:27:58Z
 | Date | \[MM II\] |
 | Museum | HM 174 |
 | CMS reference | CMS II, 8, 64 |
-| Edition / page ref | CMS II, 8, 64. |
+| Edition / page ref | SM I, P. 54 a.2. |
 | Transcription confidence | MEDIUM |
 | Review status | SOURCE_BACKED |
 

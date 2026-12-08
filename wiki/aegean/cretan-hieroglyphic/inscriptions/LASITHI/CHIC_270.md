@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/LASITHI/CHIC_270
-title: "CHIC_270 — Three-sided prism #270"
-desc: "Cretan Hieroglyphic inscription CHIC_270 (Prisme à 3 faces (S)), Lasithi (region), date unspecified."
+title: "CHIC_270—Three-sided prism #270"
+desc: "Cretan Hieroglyphic inscription CHIC_270 (Prisme à 3 faces (S)), Lasithi, date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "lasithi"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_270"
-site: "Lasithi (region)"
+site: "Lasithi"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_270 — Three-sided prism #270
+# CHIC_270—Three-sided prism #270
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/LASITHI/_index|..]]
 
@@ -30,10 +30,10 @@ updated: 2026-12-07T03:27:58Z
 | Object type | Prisme à 3 faces (S) |
 | Category / layer | sceaux |
 | Material | Cristal de roche |
-| Site | Lasithi (region) |
+| Site | Lasithi |
 | Site code | LASITHI |
-| Museum | HM 178 |
-| CMS reference | CMS III, • |
+| Museum | Coll. Met. 178 |
+| CMS reference | CMS IV, 27 D |
 | Edition / page ref | CMS IV, 27 D. |
 | Transcription confidence | HIGH |
 | Review status | SOURCE_BACKED |
@@ -54,7 +54,7 @@ updated: 2026-12-07T03:27:58Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA_TI\|&#91;044&#93;-TA\*/TI\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
 
 ## Apparatus
 

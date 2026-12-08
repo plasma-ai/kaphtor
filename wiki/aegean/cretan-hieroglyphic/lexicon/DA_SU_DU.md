@@ -9,7 +9,7 @@ tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "dašudu / *da-su-du"
-attestations: 9
+attestations: 10
 status: "SPECULATIVE"
 created: 2026-12-03T00:51:40Z
 updated: 2026-12-07T17:00:05Z
@@ -40,7 +40,7 @@ updated: 2026-12-07T17:00:05Z
 
 | Language | Citation |
 |---|---|
-| Ugaritic | Compare tšt 'wish / proposal (?)' (uncertain) or da- prefixed form of su-du (šd 'field/estate') |
+| Ugaritic | Compare tšt 'wish, proposal (?)' (DULAT 869), or da- prefixed form of su-du (šd 'field, estate', DULAT 795–798) |
 
 ## Symmetric multi-family rivals
 
@@ -52,15 +52,16 @@ updated: 2026-12-07T17:00:05Z
 
 | Inscription | Site | Object | Material | Face | Sequence |
 |---|---|---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_173\|CHIC_173]] | Malia |  |  | alpha | `057-034-056` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_173\|CHIC_173]] | Malia (Quartier Mu) |  |  | alpha | `057-034-056` |
 | [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_238\|CHIC_238]] | Mochlos |  |  | alpha | `057-034-056` |
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_244\|CHIC_244]] | Crete (provenance unknown) |  |  | beta | `057-034-056` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_244\|CHIC_244]] | Crete (provenance uncertain) |  |  | beta | `057-034-056` |
 | [[wiki/aegean/cretan-hieroglyphic/inscriptions/PK/CHIC_248\|CHIC_248]] | Palaikastro |  |  | beta | `057-034-056` |
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_260\|CHIC_260]] | Crete (provenance unknown) |  |  | gamma | `057-034-056` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_260\|CHIC_260]] | Crete (provenance uncertain) |  |  | gamma | `057-034-056` |
 | [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_281\|CHIC_281]] | Malia |  |  | beta | `057-034-056` |
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_295\|CHIC_295]] | Crete (provenance unknown) |  |  | gamma | `X 057-034-056` |
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_296\|CHIC_296]] | Crete (provenance unknown) |  |  | delta | `057-034-056` |
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/SITIA/CHIC_310\|CHIC_310]] | Siteia |  |  | alpha | `057-034-056` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_295\|CHIC_295]] | Crete (exact provenance unrecorded) |  |  | gamma | `X 057-034-056` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_296\|CHIC_296]] | Crete (exact provenance unrecorded) |  |  | delta | `057-034-056` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/SITIA/CHIC_310\|CHIC_310]] | Sitia |  |  | alpha | `057-034-056` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_S_3_4_001\|PE_S_3_4_001]] | Petras (House Tomb 2, Room 3) |  |  | d | `057-034-056` |
 
 ## Notes
 

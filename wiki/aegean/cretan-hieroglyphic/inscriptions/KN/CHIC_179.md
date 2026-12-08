@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_179
-title: "CHIC_179 — Sealing #179"
+title: "CHIC_179—Sealing #179"
 desc: "Cretan Hieroglyphic inscription CHIC_179 (Scellé (I)), Knossos, MM II."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "kn"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Knossos"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T17:00:05Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_179 — Sealing #179
+# CHIC_179—Sealing #179
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/_index|..]]
 
@@ -35,7 +35,7 @@ updated: 2026-12-07T17:00:05Z
 | Date | MM II |
 | Museum | HM 372 |
 | CMS reference | CMS II, 8, 29 |
-| Edition / page ref | CMS II, 8, 29. |
+| Edition / page ref | 219 |
 | Transcription confidence | MEDIUM |
 | Review status | SOURCE_BACKED |
 

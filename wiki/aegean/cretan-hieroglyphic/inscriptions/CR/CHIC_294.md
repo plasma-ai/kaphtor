@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_294
-title: "CHIC_294 — Four-sided prism #294"
-desc: "Cretan Hieroglyphic inscription CHIC_294 (Prisme à 4 faces (S)), Crete (provenance unknown), date unspecified."
+title: "CHIC_294—Four-sided prism #294"
+desc: "Cretan Hieroglyphic inscription CHIC_294 (Prisme à 4 faces (S)), Crete (exact provenance unrecorded), date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "cr"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_294"
-site: "Crete (provenance unknown)"
+site: "Crete (exact provenance unrecorded)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_294 — Four-sided prism #294
+# CHIC_294—Four-sided prism #294
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/_index|..]]
 
@@ -30,10 +30,10 @@ updated: 2026-12-07T03:27:58Z
 | Object type | Prisme à 4 faces (S) |
 | Category / layer | sceaux |
 | Material | Stéatite blanche |
-| Site | Crete (provenance unknown) |
+| Site | Crete (exact provenance unrecorded) |
 | Site code | CR |
 | Museum | NMA 8915 |
-| CMS reference | CMS V, Suppl. 1B, 337 |
+| CMS reference | CMS •, Suppl. •, • |
 | Edition / page ref | CMS •, Suppl. •, •. |
 | Transcription confidence | MEDIUM |
 | Review status | SOURCE_BACKED |
@@ -59,7 +59,8 @@ updated: 2026-12-07T03:27:58Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | delta: 016-056 &gt;&lt; |
 | Words | KI-DU |
-| Notes | Isolated 100%-14-sign core bigram 016-056 &gt;&lt; on face delta of a 4-sided prism. |
+| Gloss | ki-du ('jar / ~22 L liquid measure', Ug. kd, syll. ka-du-ma); face delta excerpt only |
+| Notes | Isolated 100%-14-sign core bigram 016-056 &gt;&lt; on face delta of a four-sided prism. Rival: personal name kd (III), DULAT 426 (comparing Hurrian/Anatolian kid-/kat- elements). |
 
 ## Lexicon entries attested
 

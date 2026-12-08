@@ -33,7 +33,7 @@ updated: 2026-12-07T03:27:58Z
 | Proposed reading | dakaru / \*ḏakar- |
 | Meaning | male (animal or person) |
 | Root | ḏ-k-r |
-| Proto-Semitic | \*ḏakar- (ID 1736) |
+| Proto-Semitic | \*ḏikar- (ID 2509) |
 | Tier / Confidence | Tier 2 (CANDIDATE, score 0.5) |
 | Semantic field | animal |
 | Language layer / family | Semitic / Semitic |
@@ -42,7 +42,7 @@ updated: 2026-12-07T03:27:58Z
 
 | Language | Citation |
 |---|---|
-| Ugaritic | dkr (I) 'male, male animal' (DULAT p. 267); syllabic Ugaritic da-ka-rù (RS 20.123+ III:5) |
+| Ugaritic | dkr 'male, male animal' (DULAT 267); syllabic Ugaritic da-ka-rù (RS 20.123+ III:5) |
 | Akkadian | zikaru 'male' (CAD Z 110) |
 | Hebrew | zākār 'male' (HALOT 270) |
 

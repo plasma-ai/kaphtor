@@ -10,9 +10,9 @@ tier: 3
 confidence: "PROBABLE"
 confidence_score: 0.7
 reading: "rōš"
-attestations: ["HT110b", "KH100", "PHWc39", "ZA1b", "HTWa1032", "HTWa1033", "HTWa1034", "HTWa1035", "HTWa1036", "HTWa1037", "HTWa1038", "HTWa1039", "HTWa1040", "HTWa1041", "HTWa1042", "HTWa1043", "HTWa1044", "HTWa1045", "HTWa1046", "HTWa1047", "HTWa1048", "HTWa1049", "HTWa1050", "HTWa1051", "HTWa1052", "HTWa1053", "HTWa1054", "HTWa1055", "HTWa1056", "HTWa1057", "HTWa1058", "HTWa1059", "HTWa1060", "HTWa1061", "HTWa1062", "HTWa1063", "HTWa1064", "HTWa1065", "HTWa1066", "HTWa1067", "HTWa1068", "HTWa1069", "HTWa1070", "HTWa1071", "HTWa1072", "HTWa1073", "HTWa1074", "HTWa1075", "HTWa1076", "HTWa1077", "HTWa1078", "HTWa1079", "HTWa1080", "HTWa1081", "HTWa1082", "HTWa1083", "HTWa1084", "HTWa1085", "HTWa1086", "HTWa1087", "HTWa1088", "HTWa1089", "HTWa1090", "HTWa1091", "HTWa1092", "HTWa1093", "HTWa1094", "HTWa1095", "HTWa1096", "HTWa1097", "HTWa1098", "HTWa1099", "HTWa1100", "HTWa1101", "HTWa1102", "HTWa1103", "HTWa1104", "HTWa1105", "HTWa1106", "HTWa1107", "HTWa1108", "HTWa1109", "HTWa1110", "HTWa1111", "HTWa1112", "HTWa1113", "HTWa1114", "HTWa1115", "HTWa1116", "HTWa1117", "HTWa1118", "HTWa1119", "HTWa1120", "HTWa1121", "HTWb2001", "HTWb2002", "ZAWa36"]
+attestations: ["HT110b", "KH100", "PHWc39", "ZA1b", "HTWa1032", "HTWa1033", "HTWa1034", "HTWa1035", "HTWa1036", "HTWa1037", "HTWa1038", "HTWa1039", "HTWa1040", "HTWa1041", "HTWa1042", "HTWa1043", "HTWa1044", "HTWa1045", "HTWa1046", "HTWa1047", "HTWa1048", "HTWa1049", "HTWa1050", "HTWa1051", "HTWa1052", "HTWa1053", "HTWa1054", "HTWa1055", "HTWa1056", "HTWa1057", "HTWa1058", "HTWa1059", "HTWa1060", "HTWa1061", "HTWa1062", "HTWa1063", "HTWa1064", "HTWa1065", "HTWa1066", "HTWa1067", "HTWa1068", "HTWa1069", "HTWa1070", "HTWa1071", "HTWa1072", "HTWa1073", "HTWa1074", "HTWa1075", "HTWa1076", "HTWa1077", "HTWa1078", "HTWa1079", "HTWa1080", "HTWa1081", "HTWa1082", "HTWa1083", "HTWa1084", "HTWa1085", "HTWa1086", "HTWa1087", "HTWa1088", "HTWa1089", "HTWa1090", "HTWa1091", "HTWa1092", "HTWa1093", "HTWa1094", "HTWa1095", "HTWa1096", "HTWa1097", "HTWa1098", "HTWa1099", "HTWa1100", "HTWa1101", "HTWa1102", "HTWa1103", "HTWa1104", "HTWa1105", "HTWa1106", "HTWa1107", "HTWa1108", "HTWa1109", "HTWa1110", "HTWa1111", "HTWa1112", "HTWa1113", "HTWa1114", "HTWa1115", "HTWa1116", "HTWa1117", "HTWa1118", "HTWa1119", "HTWa1120", "HTWa1121", "HTWb2001", "HTWb2002", "ZAWa36", "KNZb56"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # RO
@@ -41,7 +41,7 @@ updated: 2026-12-07T02:51:06Z
 
 ### Note
 
-ZA 1b \]RO GRA 47 and KH 100 RO VIN\[, before the commodity: 'principal grain', 'principal wine'; HT 110b RO 20 under GRA; PH Wc 39 JA-DI RO, on a roundel. RO stands alone on 90 HT Wa nodules, HT Wb 2001 and 2002, and ZA Wa 36, marking the sealed goods as of the first grade. rōʾš 'head; first, best': Heb. rōʾš, bəśāmîm rōʾš 'balsam of top quality' (Exod 30:23; HALOT 1166), Ug. riš 'head; top; first-fruits' (DULAT 713), Akk. rēšu 'head; top; beginning' (CAD R 277), Arb. raʾs, Aram. rēš. See RI-SU-MA.
+ZA 1b \]RO GRA 47 and KH 100 RO VIN\[, before the commodity: 'principal grain', 'principal wine'; HT 110b RO 20 under GRA; PH Wc 39 JA-DI RO, on a roundel; on the clay vessel KN Zb 56, KN Zb &lt;53&gt; in RILA-S1, RO stands before VIR+KA in the lineara.xyz transcription (Hogan 2019). RO stands alone on 90 HT Wa nodules, HT Wb 2001 and 2002, and ZA Wa 36, marking the sealed goods as of the first grade. rōʾš 'head; first, best': Heb. rōʾš, bəśāmîm rōʾš 'balsam of top quality' (Exod 30:23; HALOT 1166), Ug. riš 'head; top; first-fruits' (DULAT 713), Akk. rēšu 'head; top; beginning' (CAD R 277), Arb. raʾs, Aram. rēš. See RI-SU-MA.
 
 ### Cognates
 
@@ -56,7 +56,7 @@ ZA 1b \]RO GRA 47 and KH 100 RO VIN\[, before the commodity: 'principal grain', 
 
 ### Source
 
-di Mino; Davies 1991
+di Mino; Davies 1991; Hogan 2019
 
 ## Attestations
 
@@ -159,6 +159,7 @@ di Mino; Davies 1991
 | [[wiki/linear-a/inscriptions/HT/HTWb/HTWb2001\|HTWb2001]] | Haghia Triada | Sealing | none |
 | [[wiki/linear-a/inscriptions/HT/HTWb/HTWb2002\|HTWb2002]] | Haghia Triada | Sealing | none |
 | [[wiki/linear-a/inscriptions/ZA/ZAWa/ZAWa36\|ZAWa36]] | Zakros | Nodule | none |
+| [[wiki/linear-a/inscriptions/KN/KNZb/KNZb56\|KNZb56]] | Knossos | Clay vessel | none |
 
 ## In translations
 

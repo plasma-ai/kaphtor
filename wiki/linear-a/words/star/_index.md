@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/star
 desc: "Words that open with a sign known by its number, such as *306."
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # wiki/linear-a/words/star
@@ -23,15 +23,15 @@ updated: 2026-12-07T02:51:06Z
 
 [[wiki/linear-a/words/star/star164_RI_DA|star164_RI_DA]]: Unread (unread): no role; 1 occurrence(s).
 
-[[wiki/linear-a/words/star/star171|star171]]: (logogram): agricultural commodity / fodder bundle (logogram, Linear B *171). Lexicon, CANDIDATE (tier 2).
+[[wiki/linear-a/words/star/star171|star171]]: (logogram): agricultural commodity (logogram). Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/star/star188|star188]]: buṭnu: commodity ideogram, a Pistacia/terebinth product (resin, mastic or nuts). Lexicon, PROBABLE (tier 3).
 
-[[wiki/linear-a/words/star/star188_DU|star188_DU]]: buṭdumtu: pistachio or terebinth product (*188 qualified by -DU). Lexicon, CANDIDATE (tier 2).
+[[wiki/linear-a/words/star/star188_DU|star188_DU]]: budumtu: pistachio nuts (*188 with DU). Lexicon, CANDIDATE (tier 2).
 
 [[wiki/linear-a/words/star/star188_DU_SE|star188_DU_SE]]: Unread (unread): no role; 1 occurrence(s).
 
-[[wiki/linear-a/words/star/star188_plus_KU|star188_plus_KU]]: buṭnu + KU: KU-qualified terebinth or pistachio product (*188 with KU). Lexicon, SPECULATIVE (tier 1).
+[[wiki/linear-a/words/star/star188_plus_KU|star188_plus_KU]]: quṭāru: terebinth incense (*188 with KU). Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/star/star188_star308|star188_star308]]: buṭnu šamni: terebinth oil, the Pistacia product *188 with *308 'pressed oil'. Lexicon, CANDIDATE (tier 2).
 
@@ -73,7 +73,7 @@ updated: 2026-12-07T02:51:06Z
 
 [[wiki/linear-a/words/star/star301_WA_broken_both|star301_WA_broken_both]]: Unread (unread): no role; 1 occurrence(s).
 
-[[wiki/linear-a/words/star/star301_plus_star311|star301_plus_star311]]: (logogram): camp or abode bureau (*301 nawā) unit qualified by *311. Lexicon, SPECULATIVE (tier 1).
+[[wiki/linear-a/words/star/star301_plus_star311|star301_plus_star311]]: (logogram): encampment unit (*301 with *311). Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/star/star301_star301|star301_star301]]: Unread (role only): personal name; 2 occurrence(s).
 
@@ -117,8 +117,6 @@ updated: 2026-12-07T02:51:06Z
 
 [[wiki/linear-a/words/star/star307_plus_star307|star307_plus_star307]]: the sanctuaries, the temple establishment as a whole: *307 dubur 'sanctuary' written twice as a plural. Lexicon, CANDIDATE (tier 2).
 
-[[wiki/linear-a/words/star/star307_plus_star307_GRA_plus_QE|star307_plus_star307_GRA_plus_QE]]: dubur-dubur qemāḥu: the sanctuaries (*307+*307) and flour (GRA+QE). Lexicon, SPECULATIVE (tier 1).
-
 [[wiki/linear-a/words/star/star308|star308]]: šamnu: pressed oil, oil derivative—commodity modifier indicating oil extraction from base commodity. Lexicon, PROBABLE (tier 3).
 
 [[wiki/linear-a/words/star/star309B|star309B]]: Unread sign (sign, unread); 1 occurrence(s).
@@ -155,9 +153,7 @@ updated: 2026-12-07T02:51:06Z
 
 [[wiki/linear-a/words/star/star315|star315]]: Unread sign (sign, unread); 0 occurrence(s), whole beside a break on 1 document(s).
 
-[[wiki/linear-a/words/star/star316|star316]]: kiššanu: bean or legume; food commodity in ration allocations. Lexicon, CANDIDATE (tier 2).
-
-[[wiki/linear-a/words/star/star316_plus_KI|star316_plus_KI]]: kiššanu: bean or legume (*316 kiššanu with phonetic complement KI). Lexicon, SPECULATIVE (tier 1).
+[[wiki/linear-a/words/star/star316|star316]]: kiššanu: a leguminous plant. Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/star/star317|star317]]: commodity logogram counted in whole units; in A542 (HT 89) a personnel-class composite. Lexicon, CANDIDATE (tier 2).
 
@@ -207,7 +203,7 @@ updated: 2026-12-07T02:51:06Z
 
 [[wiki/linear-a/words/star/star335|star335]]: Unread sign (sign, unread); 0 occurrence(s), whole beside a break on 2 document(s).
 
-[[wiki/linear-a/words/star/star336|star336]]: (logogram): quadruped / equid or canine livestock (livestock logogram; species open). Lexicon, CANDIDATE (tier 2).
+[[wiki/linear-a/words/star/star336|star336]]: (logogram): quadruped (logogram). Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/star/star337_plus_star188|star337_plus_star188]]: buṭnu: terebinth carried by ship, the ship drawn with an upright and a spar (a variant of *86+*188). Lexicon, SPECULATIVE (tier 1).
 
@@ -259,27 +255,25 @@ updated: 2026-12-07T02:51:06Z
 
 [[wiki/linear-a/words/star/star401|star401]]: ruqqû: aromatic preparation, compounded ointment—commodity ideogram for perfumed/refined oil products. Lexicon, PROBABLE (tier 3).
 
-[[wiki/linear-a/words/star/star401_plus_RA|star401_plus_RA]]: Unread sign (ligature, component read); 1 occurrence(s).
-
-[[wiki/linear-a/words/star/star401_plus_RO|star401_plus_RO]]: ruqqû rōš: first-grade aromatic ointment (*401 ligatured with RO). Lexicon, SPECULATIVE (tier 1).
+[[wiki/linear-a/words/star/star401_plus_RA|star401_plus_RA]]: raqḥ: spiced ointment (*401 with RA). Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/star/star401_plus_RU|star401_plus_RU]]: ruqqû-ru 'aromatic preparation (with phonetic complement RU confirming /ru-/ onset)'. Lexicon, CANDIDATE (tier 2).
 
-[[wiki/linear-a/words/star/star401_plus_star304|star401_plus_star304]]: ruqqû pidri: aromatic ointment (*401) compounded with fat or tallow (*304). Lexicon, CANDIDATE (tier 2).
+[[wiki/linear-a/words/star/star401_plus_star304|star401_plus_star304]]: ruqqû pidri: aromatic ointment compounded with fat (*401 with *304). Lexicon, CANDIDATE (tier 2).
 
-[[wiki/linear-a/words/star/star402_VS|star402_VS]]: (logogram): conical cup / plain footed vessel (vessel logogram). Lexicon, CANDIDATE (tier 2).
+[[wiki/linear-a/words/star/star402_VS|star402_VS]]: (logogram): handleless conical cup (vessel logogram). Lexicon, SPECULATIVE (tier 1).
 
-[[wiki/linear-a/words/star/star404_plus_A|star404_plus_A]]: (logogram): one-handled tapering cup (*404VAS with inscribed A). Lexicon, SPECULATIVE (tier 1).
+[[wiki/linear-a/words/star/star404_plus_A|star404_plus_A]]: (logogram): one-handled straight-sided cup (*404VAS with A). Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/star/star405_VS_star906|star405_VS_star906]]: Unread sign (compound, unread); 1 occurrence(s).
 
-[[wiki/linear-a/words/star/star405_plus|star405_plus]]: (logogram): two-handled tapering bucket or hydria (*405VAS with Ω). Lexicon, SPECULATIVE (tier 1).
+[[wiki/linear-a/words/star/star405_plus|star405_plus]]: (logogram): two-handled tapering bucket (*405VAS with Ω). Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/star/star406VAS_plus_KE|star406VAS_plus_KE]]: kās: cup, drinking vessel—commodity ideogram for a specific vessel type, with KE phonetic complement indicating initial syllable of Semitic *kaʾs-. Lexicon, CANDIDATE (tier 2).
 
-[[wiki/linear-a/words/star/star406_VS|star406_VS]]: kās (logogram): cup, drinking vessel (uncomplemented vessel ideogram, sister of *406VAS+KE). Lexicon, CANDIDATE (tier 2).
+[[wiki/linear-a/words/star/star406_VS|star406_VS]]: kās: cup, drinking vessel (*406VAS without KE). Lexicon, SPECULATIVE (tier 1).
 
-[[wiki/linear-a/words/star/star407_plus_A|star407_plus_A]]: (logogram): two-handled boiling-pan or basin (*407VAS with AB 08 A). Lexicon, SPECULATIVE (tier 1).
+[[wiki/linear-a/words/star/star407_plus_A|star407_plus_A]]: (logogram): two-handled boiling-pan (*407VAS with A). Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/star/star408_VS|star408_VS]]: (logogram): handled vessel on three legs with a tapering body (vessel logogram). Lexicon, CANDIDATE (tier 2).
 
@@ -293,11 +287,11 @@ updated: 2026-12-07T02:51:06Z
 
 [[wiki/linear-a/words/star/star412_VS_VIN|star412_VS_VIN]]: Unread sign (compound, component read); 1 occurrence(s).
 
-[[wiki/linear-a/words/star/star412_plus_E|star412_plus_E]]: (logogram): one-handled ewer (*412VAS) of E (¼) capacity. Lexicon, CANDIDATE (tier 2).
+[[wiki/linear-a/words/star/star412_plus_E|star412_plus_E]]: (logogram): one-handled ewer of quarter size (*412VAS with E). Lexicon, SPECULATIVE (tier 1).
 
-[[wiki/linear-a/words/star/star412_plus_F|star412_plus_F]]: (logogram): one-handled ewer (*412VAS) of F (⅛) capacity. Lexicon, CANDIDATE (tier 2).
+[[wiki/linear-a/words/star/star412_plus_F|star412_plus_F]]: (logogram): one-handled ewer of eighth size (*412VAS with F). Lexicon, SPECULATIVE (tier 1).
 
-[[wiki/linear-a/words/star/star413_plus_SU|star413_plus_SU]]: (logogram): one-handled spouted pouring jug (*413VAS with inscribed SU). Lexicon, SPECULATIVE (tier 1).
+[[wiki/linear-a/words/star/star413_plus_SU|star413_plus_SU]]: (logogram): one-handled jug (*413VAS with SU). Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/star/star414_VS|star414_VS]]: Unread sign (vessel, unread); 0 occurrence(s), whole beside a break on 1 document(s).
 

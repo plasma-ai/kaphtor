@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_306
-title: "CHIC_306 — Four-sided prism #306"
+title: "CHIC_306—Four-sided prism #306"
 desc: "Cretan Hieroglyphic inscription CHIC_306 (Prisme à 4 faces (S)), Malia, date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "ma"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Malia"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:43:13Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_306 — Four-sided prism #306
+# CHIC_306—Four-sided prism #306
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/_index|..]]
 
@@ -32,8 +32,8 @@ updated: 2026-12-07T03:43:13Z
 | Material | Or |
 | Site | Malia |
 | Site code | MA |
-| Museum | HM 3325 |
-| CMS reference | CMS XI, • |
+| Museum | HM/Coll. G. 3325 |
+| CMS reference | CMS III, • |
 | Edition / page ref | CMS III, •. |
 | Transcription confidence | HIGH |
 | Review status | SOURCE_BACKED |
@@ -58,7 +58,8 @@ updated: 2026-12-07T03:43:13Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: 052-050-054 &gt;&lt; (top-down: 054-050-052) \| gamma: 039-056-014 &gt;&lt; |
 | Words | MA-TI\*-NE, \[036\]-JA-\[076\], DI-DU-\[014\], DA\*-\[018\]-TI\* |
-| Notes | Rare solid-gold Malia four-sided prism: reading undotted face alpha top-to-bottom gives ma-ti\*-ne ('gift' / Mattān), while face gamma's dotted 014 may alternatively be 013 (ra) per CHIC p. 285. |
+| Gloss | gift / Mattān (ma-ti\*-ne, NWS mtn read top-to-bottom on alpha; forward ne-ti\*-ma) \| \[036\]-ja-\[076̣\] \| di-du-\[014̣\] (CHIC apparatus: or -013 ra?) \| da\*-\[018\]-ti\* |
+| Notes | Rare solid-gold Malia four-sided prism: reading undotted face alpha top-to-bottom gives ma-ti\*-ne ('gift' / Mattān), while CHIC's apparatus (1996, 285) offers 013 (ra) as an alternative for face gamma's dotted 014. |
 
 ## Lexicon entries attested
 

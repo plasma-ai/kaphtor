@@ -1,18 +1,18 @@
 ---
 name: wiki/linear-a/words/star/star316
 title: "*316"
-desc: "kiššanu: bean or legume; food commodity in ration allocations. Lexicon, CANDIDATE (tier 2)."
-tags: ["linear-a", "word", "tier-2", "commodity", "foodstuff", "logogram"]
+desc: "kiššanu: a leguminous plant. Lexicon, SPECULATIVE (tier 1)."
+tags: ["linear-a", "word", "tier-1", "commodity", "foodstuff", "logogram"]
 kind: "word"
 form: "*316"
 datasets: ["lexicon"]
-tier: 2
-confidence: "CANDIDATE"
-confidence_score: 0.4
+tier: 1
+confidence: "SPECULATIVE"
+confidence_score: 0.25
 reading: "kiššanu"
-attestations: ["KH91", "KHWa1001", "KHWa1002", "PH1a", "PH8b"]
+attestations: ["KH91", "PH1a", "PH8b"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # *316
@@ -27,12 +27,12 @@ updated: 2026-12-07T02:51:06Z
 
 ## Lexicon
 
-**CANDIDATE**, tier 2 of 4, score 0.40
+**SPECULATIVE**, tier 1 of 4, score 0.25
 
 | Field | Value |
 |---|---|
 | Reading | kiššanu |
-| Meaning | bean or legume; food commodity in ration allocations |
+| Meaning | a leguminous plant |
 | Root | k-š-n |
 | Proto-Semitic | \*kišan- (#1606) |
 | Language layer | Semitic |
@@ -41,7 +41,7 @@ updated: 2026-12-07T02:51:06Z
 
 ### Note
 
-Commodity ideogram \*316, six occurrences on five documents at Khania and Phaistos. On the nodules KH Wa 1001 and KH Wa 1002 the KI complement (\*316+KI) gives the initial syllable /ki/. Akk. kiššanu, a leguminous plant, issued in the Alalakh ration lists (CAD K 456). On KH 91 \*316 1 13/20 follows VIN (wine) in a rations list with GRA, NI (figs), \*401+RU and \*401+RA; on PH 1a it is allocated to named individuals (DI-RA-DI-NA, JA) with CYP. Weak points: GORILA reads the nodules as one word, A-KI-DA-RO (III 104), and Salgarella takes their A 640 for its opening a-ki- (2020, 131), so the KI may belong to the word; the comparison is Akkadian alone.
+Commodity ideogram \*316, four occurrences on three documents: KH 91 at Khania, PH 1a twice and PH 8b at Phaistos. Akk. kiššanu, a leguminous plant, issued in the Alalakh ration lists (CAD K 456). On KH 91 \*316 1 13/20 follows VIN (wine) in a rations list with GRA, NI (figs), \*401+RU and \*401+RA; on PH 1a it is allocated to named individuals (DI-RA-DI-NA, JA) with CYP. On the nodules KH Wa 1001–1002, once read \*316+KI, the text is A-KI-DA-RO, and their large sign has the frame of \*317 (see A-KI-DA-RO). Weak point: no spelling gives the value, and the comparison is Akkadian alone.
 
 ### Cognates
 
@@ -51,15 +51,13 @@ Commodity ideogram \*316, six occurrences on five documents at Khania and Phaist
 
 ### Source
 
-di Mino
+di Mino; CAD K
 
 ## Attestations
 
 | Document | Site | Support | Translation |
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/KH/KH/KH91\|KH91]] | Khania | Tablet | complete; form not in transliteration |
-| [[wiki/linear-a/inscriptions/KH/KHWa/KHWa1001\|KHWa1001]] | Khania | Nodule | complete; form not in transliteration |
-| [[wiki/linear-a/inscriptions/KH/KHWa/KHWa1002\|KHWa1002]] | Khania | Nodule | complete; form not in transliteration |
 | [[wiki/linear-a/inscriptions/PH/PH/PH1a\|PH1a]] | Phaistos | Tablet | complete |
 | [[wiki/linear-a/inscriptions/PH/PH/PH8b\|PH8b]] | Phaistos | Tablet | none |
 
@@ -67,7 +65,7 @@ di Mino
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/KH/KH/KH91\|KH91]] | kiššanu | beans, legumes | CANDIDATE |
-| [[wiki/linear-a/inscriptions/PH/PH/PH1a\|PH1a]] | kiššanu | bean or legume; food commodity in ration allocations | CANDIDATE |
+| [[wiki/linear-a/inscriptions/KH/KH/KH91\|KH91]] | kiššanu | a leguminous plant | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/PH/PH/PH1a\|PH1a]] | kiššanu | a leguminous plant | SPECULATIVE |
 
 <!-- END kaphtor:record -->

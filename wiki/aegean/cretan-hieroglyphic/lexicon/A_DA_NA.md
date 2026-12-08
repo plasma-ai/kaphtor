@@ -33,7 +33,7 @@ updated: 2026-12-07T02:51:06Z
 | Proposed reading | ʾadān- |
 | Meaning | lord, master (the heading of an account) |
 | Root | ʾ-d-n |
-| Proto-Semitic | \*ʾadōn- 'lord, master (divine and secular)' |
+| Proto-Semitic | \*ʾadōn- (ID 2744) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
 | Semantic field | title |
 | Language layer / family | Semitic / Semitic |
@@ -43,7 +43,7 @@ updated: 2026-12-07T02:51:06Z
 | Language | Citation |
 |---|---|
 | Ugaritic | ảdn (I) 'lord, master; noble father' (DULAT 19–20) |
-| Amorite | /ʔadanum/ 'lord, master' (Gelb, as DULAT 19 cites it) |
+| Amorite | /ʔadanum/ 'lord, master' (Gelb 1980, 13; cf. DULAT 19) |
 | Hebrew | ʾādôn 'lord, master' (HALOT 12–13) |
 | Linear A | WA-DU-NI-MI 'and (to) the lord(s)' (HT 6b, HT 85b), the same noun in the genitive |
 
@@ -54,6 +54,10 @@ updated: 2026-12-07T02:51:06Z
 | Luwian | \*Attanawan(ni)- 'of Adana' (#231) |
 | Hurrian | Nuzi names A-ta-na, At-ta-nu (#434, #436) |
 | Egyptian | dn 'to sever, cut off' (#405) |
+
+## Linear A parallels
+
+[[wiki/linear-a/inscriptions/HT/HT/HT6b|HT6b]] (WA-DU-NI-MI), [[wiki/linear-a/inscriptions/HT/HT/HT85b|HT85b]] (WA-DU-NI-MI).
 
 ## Attestations
 

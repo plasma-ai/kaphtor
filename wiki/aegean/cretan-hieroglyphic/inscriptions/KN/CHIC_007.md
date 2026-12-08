@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_007
-title: "CHIC_007 — Nodule #007"
+title: "CHIC_007—Nodule #007"
 desc: "Cretan Hieroglyphic inscription CHIC_007 (Nodule (Ha)), Knossos, [MM II]."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "kn"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-05T20:16:48Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_007 — Nodule #007
+# CHIC_007—Nodule #007
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/_index|..]]
 
@@ -46,6 +46,10 @@ updated: 2026-12-05T20:16:48Z
 | beta | `\] vacat` | unmarked | vacat |  |
 | gamma | `mixed` | unmarked | mixed |  |
 | delta | `\]\*156` | unmarked | signs |  |
+
+## Signs attested
+
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_156|CH_\*156]] (wine logogram (VIN, CHIC \*156)).
 
 ## Apparatus
 

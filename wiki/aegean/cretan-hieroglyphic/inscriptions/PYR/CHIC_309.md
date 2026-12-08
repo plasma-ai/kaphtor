@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/PYR/CHIC_309
-title: "CHIC_309 — Four-sided prism #309"
-desc: "Cretan Hieroglyphic inscription CHIC_309 (Prisme à 4 faces (S)), Pyrgos, date unspecified."
+title: "CHIC_309—Four-sided prism #309"
+desc: "Cretan Hieroglyphic inscription CHIC_309 (Prisme à 4 faces (S)), Myrtos-Pyrgos, date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "pyr"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_309"
-site: "Pyrgos"
+site: "Myrtos-Pyrgos"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_309 — Four-sided prism #309
+# CHIC_309—Four-sided prism #309
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/PYR/_index|..]]
 
@@ -30,7 +30,7 @@ updated: 2026-12-07T03:27:58Z
 | Object type | Prisme à 4 faces (S) |
 | Category / layer | sceaux |
 | Material | Jaspe vert |
-| Site | Pyrgos |
+| Site | Myrtos-Pyrgos |
 | Site code | PYR |
 | Museum | HM 2595 |
 | CMS reference | CMS II, Suppl. 1, • |
@@ -55,7 +55,7 @@ updated: 2026-12-07T03:27:58Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_RI_RE\|JA-RI\*-RE]] | `038-010-031` | Tier 1 (SPECULATIVE) | one who reveres the god (a status term on seals) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_010_RE\|JA-&#91;010&#93;-RE]] | `038-010-031` | Tier 0 (UNASSIGNED) | pan-Cretan stone-prism institutional office formula (Slot 2, coupled with 036-092-031) |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/044_ZA\|&#91;044&#93;-ZA]] | `044-005` | Tier 0 (UNASSIGNED) | palatial hard-stone seal and clay-sealing formula |
 
 ## External viewers and seal records

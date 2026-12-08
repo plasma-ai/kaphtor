@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_276
-title: "CHIC_276 — Three-sided prism #276"
+title: "CHIC_276—Three-sided prism #276"
 desc: "Cretan Hieroglyphic inscription CHIC_276 (Prisme à 3 faces (S)), Pinakiano, date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "other"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Pinakiano"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_276 — Three-sided prism #276
+# CHIC_276—Three-sided prism #276
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/_index|..]]
 
@@ -33,7 +33,7 @@ updated: 2026-12-07T03:27:58Z
 | Site | Pinakiano |
 | Site code | PINAKIANO |
 | Museum | Coll. Met. 1173 |
-| CMS reference | CMS •, • |
+| CMS reference | CMS IV, 135 |
 | Edition / page ref | CMS IV, 135. |
 | Transcription confidence | HIGH |
 | Review status | SOURCE_BACKED |
@@ -57,6 +57,7 @@ updated: 2026-12-07T03:27:58Z
 | Tier | Tier 2 (CANDIDATE) |
 | Focus sequence | 042-038 &gt;&lt; |
 | Words | A-JA |
+| Gloss | 'the Living One' (Goddess epithet / divine title, cf. Linear A SY Za 2 & PE Zc 4 A-JA) |
 | Notes | Pinakiano 3-sided prism, face alpha: 042-038 &gt;&lt;. |
 
 ## Lexicon entries attested
@@ -64,7 +65,7 @@ updated: 2026-12-07T03:27:58Z
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/A_JA\|A-JA]] | `042-038` | Tier 2 (CANDIDATE) | ritual invocation or divine epithet (peak-sanctuary and seal formula) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA_TI\|&#91;044&#93;-TA\*/TI\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
 
 ## Apparatus
 

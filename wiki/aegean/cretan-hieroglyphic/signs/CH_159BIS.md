@@ -43,6 +43,10 @@ updated: 2026-12-07T02:29:41Z
 | Initial / medial / final / sole | 0 / 0 / 0 / 1 |
 | Positional rates (init / med / fin / sole) | 0.00 / 0.00 / 0.00 / 1.00 |
 
+## Inscriptions attesting this sign
+
+Attested in 1 inscription(s): [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_023|CHIC_023]].
+
 ## Notes
 
 Unquantified hapax on Knossos crescent #023 δ. Merged into syllabogram CH 023 (ri, SPECULATIVE) in FMV 2021 (rather than \*154 OLIV); no r-initial barley term exists across the five comparative families.

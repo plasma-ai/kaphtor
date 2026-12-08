@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_281
-title: "CHIC_281 — Four-sided prism #281"
+title: "CHIC_281—Four-sided prism #281"
 desc: "Cretan Hieroglyphic inscription CHIC_281 (Prisme à 4 faces (S)), Malia, date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "ma"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Malia"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T17:00:05Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_281 — Four-sided prism #281
+# CHIC_281—Four-sided prism #281
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/_index|..]]
 
@@ -33,7 +33,7 @@ updated: 2026-12-07T17:00:05Z
 | Site | Malia |
 | Site code | MA |
 | Museum | Coll. Met. 175 |
-| CMS reference | CMS III, • |
+| CMS reference | CMS IV, 128 |
 | Edition / page ref | CMS IV, 128. |
 | Transcription confidence | HIGH |
 | Review status | SOURCE_BACKED |

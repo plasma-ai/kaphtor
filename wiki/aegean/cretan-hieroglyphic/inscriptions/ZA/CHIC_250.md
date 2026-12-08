@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/ZA/CHIC_250
-title: "CHIC_250 — Three-sided prism #250"
+title: "CHIC_250—Three-sided prism #250"
 desc: "Cretan Hieroglyphic inscription CHIC_250 (Prisme à 3 faces (S)), Zakros, date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "za"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Zakros"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_250 — Three-sided prism #250
+# CHIC_250—Three-sided prism #250
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/ZA/_index|..]]
 
@@ -32,7 +32,7 @@ updated: 2026-12-07T03:27:58Z
 | Material | Stéatite brunâtre |
 | Site | Zakros |
 | Site code | ZA |
-| Museum | AM 1938.928 |
+| Museum | Camb. FM GR 71.1901 |
 | CMS reference | CMS •, Suppl. •, • |
 | Edition / page ref | CMS •, Suppl. •, •. |
 | Transcription confidence | HIGH |
@@ -53,7 +53,7 @@ updated: 2026-12-07T03:27:58Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_RI_RE\|JA-RI\*-RE]] | `038-010-031` | Tier 1 (SPECULATIVE) | one who reveres the god (a status term on seals) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_010_RE\|JA-&#91;010&#93;-RE]] | `038-010-031` | Tier 0 (UNASSIGNED) | pan-Cretan stone-prism institutional office formula (Slot 2, coupled with 036-092-031) |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/044_ZA\|&#91;044&#93;-ZA]] | `044-005` | Tier 0 (UNASSIGNED) | palatial hard-stone seal and clay-sealing formula |
 
 ## Source

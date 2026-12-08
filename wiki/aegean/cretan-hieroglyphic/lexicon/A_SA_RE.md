@@ -33,7 +33,6 @@ updated: 2026-12-07T03:27:58Z
 | Proposed reading | ʾašaru / \*ʾa-sa-re |
 | Meaning | suffixed form of a-sa (shrine, place, or blessed one) |
 | Root | ʾ-ṯ-r / ʾ-š-r |
-| Proto-Semitic | \*ʾaṯar- (ID 0146) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
 | Semantic field | ritual |
 | Language layer / family | Semitic / Semitic |
@@ -42,7 +41,7 @@ updated: 2026-12-07T03:27:58Z
 
 | Language | Citation |
 |---|---|
-| Ugaritic | ảṯr (I) adv./prep. 'then, afterwards; behind, immediately after' (DULAT p. 124; 'place' is only a dissenting apparatus gloss) |
+| Ugaritic | ảṯr (I) adv./prep. 'then, afterwards; behind, immediately after' (DULAT 124; 'place' is only a dissenting apparatus gloss) |
 | Akkadian | ašru 'place, sanctuary' (CAD A/2 456) |
 
 ## Symmetric multi-family rivals

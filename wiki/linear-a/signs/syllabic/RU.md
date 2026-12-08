@@ -10,7 +10,7 @@ sign_number: "AB26"
 status: "conventional"
 value: "ru"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # RU
@@ -85,8 +85,8 @@ updated: 2026-12-07T02:51:06Z
 | [[wiki/linear-a/words/R/RU_ZU_NA\|RU-ZU-NA]] | rāzin(a) | SPECULATIVE |
 | [[wiki/linear-a/words/S/SA_RU\|SA-RU]] | śaʿru | CANDIDATE |
 | [[wiki/linear-a/words/S/SA_RU_HT94b_HT123_plus_124a\|SA-RU (HT94b, HT123+124a)]] | šarru | CANDIDATE |
-| [[wiki/linear-a/words/S/SI_RU\|SI-RU]] | ṣillu | CANDIDATE |
-| [[wiki/linear-a/words/S/SI_RU_MA_RI_TA2\|SI-RU-MA-RI-TA₂]] | šīru marʾ(i)tā | SPECULATIVE |
+| [[wiki/linear-a/words/S/SI_RU\|SI-RU]] | šīru | SPECULATIVE |
+| [[wiki/linear-a/words/S/SI_RU_MA_RI_TA2\|SI-RU-MA-RI-TA₂]] | šīru marʾitā | SPECULATIVE |
 | [[wiki/linear-a/words/S/SI_RU_TE\|SI-RU-TE]] | šīrūt | PROBABLE |
 | [[wiki/linear-a/words/T/TI_MA_RU_WI_TE\|TI-MA-RU-WI-TE]] | Tīmar-luwwīt | SPECULATIVE |
 | [[wiki/linear-a/words/T/TU_RU_NU_SE_ME\|TU-RU-NU-SE-ME]] | Ṯ̣ūr-nušme | SPECULATIVE |

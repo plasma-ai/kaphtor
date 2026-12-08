@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "incomplete"
 words: ["*188", "*188-*308", "*188-DU", "*308", "*312", "DU-MA-I-NA", "KA-NA", "KI-RO", "KU-RO", "PI-SA", "TI-DA-TA", "TU-PA-DI-DA"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # HT123+124b
@@ -74,7 +74,7 @@ Unicode (Linear A block):
 
 **CANDIDATE**, incomplete (status: incomplete).
 
-> Pistacia/terebinth oil or processed product(?): 11; lengths of cloth (\*312): 1¾. Sixth(?) \[section\]. Pīsa(?): 4. Pistacia/terebinth product(?): 1. DU-qualified \*188 product: 10. The best of beer: J+L2. Sweet cane(?): \[quantity lost\]. \]SI-DU: A701. He of the Spring: ⅜. Total: 20. Owed: 5\[…\].
+> Pistacia/terebinth oil or processed product(?): 11; lengths of cloth (\*312): 1¾. Sixth(?) \[section\]. Pīsa(?): 4. Pistacia/terebinth product(?): 1. Pistachio nuts (\*188-DU): 10. The best of beer: J+L2. Sweet cane(?): \[quantity lost\]. \]SI-DU: A701. He of the Spring: ⅜. Total: 20. Owed: 5\[…\].
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
@@ -83,7 +83,7 @@ Unicode (Linear A block):
 | [[wiki/linear-a/words/T/TI_DA_TA\|TI-DA-TA]] | ṯidṯīta | sixth, the sixth section | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/P/PI_SA\|PI-SA]] | Pīsa | recipient name | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/star/star188\|\*188]] | buṭnu | Pistacia/terebinth product(?) | PROBABLE | PROBABLE (lexicon) |
-| [[wiki/linear-a/words/star/star188_DU\|\*188-DU]] | \[commodity subtype\] | DU-qualified \*188 product | CANDIDATE | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/star/star188_DU\|\*188-DU]] | budumtu | pistachio nuts | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/T/TU_PA_DI_DA\|TU-PA-DI-DA]] | ṭūb-dida | the best of beer (beer extract), J+L2 | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/K/KA_NA\|KA-NA]] | qānā / qanû | sweet cane or reed(?) | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/S/SI_DU\|SI-DU]] |  | broken word, \]SI-DU, A701. Not readable. |  | unread |

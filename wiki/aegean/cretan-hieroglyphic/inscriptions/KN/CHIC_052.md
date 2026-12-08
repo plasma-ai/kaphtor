@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_052
-title: "CHIC_052 — Four-sided bar #052"
+title: "CHIC_052—Four-sided bar #052"
 desc: "Cretan Hieroglyphic inscription CHIC_052 (Barre à 4 faces (Hh)), Knossos, [MM II]."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "kn"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_052 — Four-sided bar #052
+# CHIC_052—Four-sided bar #052
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/_index|..]]
 
@@ -58,13 +58,14 @@ updated: 2026-12-07T02:51:06Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | beta: \]X 057-092-061 290 |
 | Words | \[063\]-KA-T\*-RE 40, DA\*-RU\*-T\* 290, TE\*-NA\* 710 |
-| Notes | One of the five feminine -t (CH 061) readings; bulk count 290 fits a fodder commodity. Stem 057-092 occurs bare after 006 on CHIC_063 and CHIC_243. Primary plate verified (CHIC p. |
+| Gloss | … \[063\]-ka-t\*-re 40 ‖ bran / chaff (da\*-ru\*-t\*, dart) 290 ‖ \]50 50 70 ‖ \]te\*-na\* 710 |
+| Notes | One of the five feminine -t (CH 061) readings; bulk count 290 fits a fodder commodity. Stem 057-092 occurs bare after 006 on CHIC_063 and CHIC_243. Primary plate verified (CHIC 1996, 105): beta \]X 057-092-061 290 and alpha X 063-047-061-031 40 are undotted. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_RU_061\|DA\*-RU\*-&#91;061&#93;]] | `057-092-061` | Tier 1 (SPECULATIVE) | bran, chaff (counted 290 on Knossos bar CHIC_052 b) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_RU_T\|DA\*-RU\*-T\*]] | `057-092-061` | Tier 1 (SPECULATIVE) | bran, chaff (counted 290 on Knossos bar CHIC_052 b) |
 
 ## Source
 

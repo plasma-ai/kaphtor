@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_242
-title: "CHIC_242 — Seal #242"
-desc: "Cretan Hieroglyphic inscription CHIC_242 ((S)), Crete (provenance unknown), date unspecified."
+title: "CHIC_242—Seal #242"
+desc: "Cretan Hieroglyphic inscription CHIC_242 (Prisme à 3 faces (S)), Crete (exact provenance unrecorded), date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "cr"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_242"
-site: "Crete (provenance unknown)"
+site: "Crete (exact provenance unrecorded)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-05T20:16:48Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_242 — Seal #242
+# CHIC_242—Seal #242
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/_index|..]]
 
@@ -27,13 +27,14 @@ updated: 2026-12-05T20:16:48Z
 | ID | CHIC_242 |
 | CHIC number(s) | #242 |
 | Common name | Seal #242 |
-| Object type | (S) |
+| Object type | Prisme à 3 faces (S) |
 | Category / layer | sceaux |
-| Site | Crete (provenance unknown) |
+| Material | Cristal de roche |
+| Site | Crete (exact provenance unrecorded) |
 | Site code | CR |
-| Museum | Berlin SM FG 58 |
-| CMS reference | CMS XI, 12 |
-| Edition / page ref | 253 |
+| Museum | HM/Coll. G. 3427 |
+| CMS reference | CMS III, • |
+| Edition / page ref | CMS III, •. |
 | Transcription confidence | HIGH |
 | Review status | SOURCE_BACKED |
 
@@ -52,7 +53,7 @@ updated: 2026-12-05T20:16:48Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_RI_RE\|JA-RI\*-RE]] | `038-010-031` | Tier 1 (SPECULATIVE) | one who reveres the god (a status term on seals) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_010_RE\|JA-&#91;010&#93;-RE]] | `038-010-031` | Tier 0 (UNASSIGNED) | pan-Cretan stone-prism institutional office formula (Slot 2, coupled with 036-092-031) |
 
 ## Source
 

@@ -12,7 +12,7 @@ confidence_score: 0.7
 reading: null
 attestations: ["HT12", "HT14", "HT28a", "HT50a", "HT100", "ZA18a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # OLE
@@ -71,7 +71,6 @@ di Mino
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/ARKH/ARKH/ARKH3b\|ARKH3b]] | \[ideogram\] | olive oil |  |
-| [[wiki/linear-a/inscriptions/HT/HT/HT21\|HT21]] |  | šamnu 'oil, olive oil' | PROBABLE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT23b\|HT23b]] |  | oil | PROBABLE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT114a\|HT114a]] | šamnu | oil | PROBABLE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT116b\|HT116b]] | šamnu | oil, olive oil |  |

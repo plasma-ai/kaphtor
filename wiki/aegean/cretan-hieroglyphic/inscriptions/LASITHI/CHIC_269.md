@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/LASITHI/CHIC_269
-title: "CHIC_269 — Three-sided prism #269"
-desc: "Cretan Hieroglyphic inscription CHIC_269 (Prisme à 3 faces (S)), Lasithi (region), date unspecified."
+title: "CHIC_269—Three-sided prism #269"
+desc: "Cretan Hieroglyphic inscription CHIC_269 (Prisme à 3 faces (S)), Lasithi, date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "lasithi"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_269"
-site: "Lasithi (region)"
+site: "Lasithi"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-05T20:16:48Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_269 — Three-sided prism #269
+# CHIC_269—Three-sided prism #269
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/LASITHI/_index|..]]
 
@@ -30,7 +30,7 @@ updated: 2026-12-05T20:16:48Z
 | Object type | Prisme à 3 faces (S) |
 | Category / layer | sceaux |
 | Material | Calcédoine |
-| Site | Lasithi (region) |
+| Site | Lasithi |
 | Site code | LASITHI |
 | Museum | HM/Coll. G. 3373 |
 | CMS reference | CMS III, • |

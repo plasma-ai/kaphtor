@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_259
-title: "CHIC_259 — Three-sided prism #259"
-desc: "Cretan Hieroglyphic inscription CHIC_259 (Prisme à 3 faces (S)), Crete (provenance unknown), date unspecified."
+title: "CHIC_259—Three-sided prism #259"
+desc: "Cretan Hieroglyphic inscription CHIC_259 (Prisme à 3 faces (S)), Crete (provenance uncertain), date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "cr"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_259"
-site: "Crete (provenance unknown)"
+site: "Crete (provenance uncertain)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_259 — Three-sided prism #259
+# CHIC_259—Three-sided prism #259
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/_index|..]]
 
@@ -30,10 +30,10 @@ updated: 2026-12-07T03:27:58Z
 | Object type | Prisme à 3 faces (S) |
 | Category / layer | sceaux |
 | Material | Stéatite blanche |
-| Site | Crete (provenance unknown) |
-| Site code | CR |
-| Museum | HM/Coll. G. 26.31.98 |
-| CMS reference | CMS III, • |
+| Site | Crete (provenance uncertain) |
+| Site code | CR (?) |
+| Museum | AM 1938.797 |
+| CMS reference | CMS VI, • |
 | Edition / page ref | CMS VI, •. |
 | Transcription confidence | HIGH |
 | Review status | SOURCE_BACKED |
@@ -53,7 +53,7 @@ updated: 2026-12-07T03:27:58Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA_TI\|&#91;044&#93;-TA\*/TI\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/044_ZA\|&#91;044&#93;-ZA]] | `044-005` | Tier 0 (UNASSIGNED) | palatial hard-stone seal and clay-sealing formula |
 
 ## Apparatus

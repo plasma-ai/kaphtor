@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/SITIA/CHIC_240
-title: "CHIC_240 — Seal #240"
-desc: "Cretan Hieroglyphic inscription CHIC_240 ((S)), Siteia, date unspecified."
+title: "CHIC_240—Seal #240"
+desc: "Cretan Hieroglyphic inscription CHIC_240 (Prisme à 3 faces (S)), Sitia, date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "sitia"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_240"
-site: "Siteia"
+site: "Sitia"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_240 — Seal #240
+# CHIC_240—Seal #240
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/SITIA/_index|..]]
 
@@ -27,13 +27,14 @@ updated: 2026-12-07T03:27:58Z
 | ID | CHIC_240 |
 | CHIC number(s) | #240 |
 | Common name | Seal #240 |
-| Object type | (S) |
+| Object type | Prisme à 3 faces (S) |
 | Category / layer | sceaux |
-| Site | Siteia |
+| Material | Calcédoine |
+| Site | Sitia |
 | Site code | SITIA |
-| Museum | AM AE.1194 |
+| Museum | HM/Coll. G. 3111 |
 | CMS reference | CMS III, • |
-| Edition / page ref | 253 |
+| Edition / page ref | CMS III, •. |
 | Transcription confidence | HIGH |
 | Review status | SOURCE_BACKED |
 
@@ -51,7 +52,7 @@ updated: 2026-12-07T03:27:58Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA_TI\|&#91;044&#93;-TA\*/TI\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
 
 ## Source
 

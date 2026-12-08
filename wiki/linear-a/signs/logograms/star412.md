@@ -10,7 +10,7 @@ sign_number: "*412"
 status: "proposed"
 value: "bowl, basin (large open vessel for liquids)"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # *412
@@ -43,7 +43,7 @@ Vessel ideogram on MA10 4-sided bar (MA10a/b/c) matching Linear B \*205VAS (a-te
 | Word | Reading | Confidence |
 |---|---|---|
 | [[wiki/linear-a/words/star/star412\|\*412]] | ʾigān | CANDIDATE |
-| [[wiki/linear-a/words/star/star412_plus_E\|\*412+E]] | (logogram) | CANDIDATE |
-| [[wiki/linear-a/words/star/star412_plus_F\|\*412+F]] | (logogram) | CANDIDATE |
+| [[wiki/linear-a/words/star/star412_plus_E\|\*412+E]] | (logogram) | SPECULATIVE |
+| [[wiki/linear-a/words/star/star412_plus_F\|\*412+F]] | (logogram) | SPECULATIVE |
 
 <!-- END kaphtor:record -->

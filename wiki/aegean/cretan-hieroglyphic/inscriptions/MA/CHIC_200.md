@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_200
-title: "CHIC_200 — Half-cylinder #200"
+title: "CHIC_200—Half-cylinder #200"
 desc: "Cretan Hieroglyphic inscription CHIC_200 (Demi-cylindre (S)), Malia, date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "ma"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Malia"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_200 — Half-cylinder #200
+# CHIC_200—Half-cylinder #200
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/_index|..]]
 
@@ -32,8 +32,8 @@ updated: 2026-12-07T02:51:06Z
 | Material | Sardoine |
 | Site | Malia |
 | Site code | MA |
-| Museum | HM 1782 |
-| CMS reference | CMS II, 2, 112 |
+| Museum | HM 1883 |
+| CMS reference | CMS II, 2, 227 |
 | Edition / page ref | CMS II, 2, 227. |
 | Transcription confidence | MEDIUM |
 | Review status | SOURCE_BACKED |

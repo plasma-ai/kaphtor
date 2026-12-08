@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "ḏū-ṯuwāʕ"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # DU-ZU-WA
@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-HT 36 .2 DU-ZU-WA at the end of the line after the 44 ½ of the .1 heading JE-DI \*307+\*307-GRA+QE, its 7 ½ on .3 over an erasure (GORILA I 69). All three signs whole and undotted. DU ḏū 'he of', as in DU-RU-WI and the Amorite names Zu-ḫa-di-im, Zu-ḫa-at-nim (Huffmon 1965, 186); ZU-WA ṯuwā(ʕ) 'lord', the w written and the final ʕ unwritten, as Akkadian šuwāʾu 'master, lord' and the Old Akkadian appellative su-wa-um, borne by a recipient of land (BIN 8 203:9; CAD Š/3 417). A recipient of grain in the Idaean's account: the lord's man. Rival: ḏū 'possessor of', 'the noble one', as Arabic ḏū. One attestation. Cf. QE-SI-ZU-E.
+HT 36 .2 DU-ZU-WA at the end of the line after the 44 ½ of the .1 heading JE-DI \*307+\*307 GRA+QE, its 7 ½ on .3 over an erasure (GORILA I 69). All three signs whole and undotted. DU ḏū 'he of', as in DU-RU-WI and the Amorite names Zu-ḫa-di-im, Zu-ḫa-at-nim (Huffmon 1965, 186); ZU-WA ṯuwā(ʕ) 'lord', the w written and the final ʕ unwritten, as Akkadian šuwāʾu 'master, lord' and the Old Akkadian appellative su-wa-um, borne by a recipient of land (BIN 8 203:9; CAD Š/3 417). A recipient of grain in the Idaean's account: the lord's man. Rival: ḏū 'possessor of', 'the noble one', as Arabic ḏū. One attestation. Cf. QE-SI-ZU-E.
 
 ### Cognates
 
@@ -66,7 +66,7 @@ di Mino; Huffmon 1965; CAD Š/3; DULAT; Gordon 1966
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT36\|HT36]] | ḏū-ṯuwāʕ | He of the Lord (personal name), 7 ½; rival 'the noble one' | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT36\|HT36]] | ḏū-ṯuwāʕ | He of the Lord (personal name), 7 ½ | SPECULATIVE |
 
 ## Onomasticon
 

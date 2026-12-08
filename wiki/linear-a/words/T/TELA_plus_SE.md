@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-a/words/T/TELA_plus_SE
 title: "TELA+SE"
-desc: "(logogram): cloth or textile of the SE kind (TELA with inscribed SE). Lexicon, SPECULATIVE (tier 1)."
+desc: "šēš: linen cloth (TELA with SE). Lexicon, SPECULATIVE (tier 1)."
 tags: ["linear-a", "word", "tier-1", "commodity", "hapax", "ligature", "logogram", "textile"]
 kind: "word"
 form: "TELA+SE"
@@ -10,9 +10,9 @@ attestations: ["THE8"]
 tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.3
-reading: "(logogram)"
+reading: "šēš"
 created: 2026-11-17T22:47:56Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # TELA+SE
@@ -31,26 +31,38 @@ updated: 2026-12-07T02:51:06Z
 
 | Field | Value |
 |---|---|
-| Reading | (logogram) |
-| Meaning | cloth or textile of the SE kind (TELA with inscribed SE) |
-| Language layer | logogram |
+| Reading | šēš |
+| Meaning | linen cloth (TELA with SE) |
+| Root | š-š |
+| Language layer | Semitic |
 | Tags | commodity, hapax, ligature, logogram, textile |
 | Semantic field | commodity |
 
 ### Note
 
-AB 54 (TELA) with inscribed AB 09 (SE; A 534) on Akrotiri tablet THE 8 (Complex Delta, room Δ18, LM IA; Boulotis 2008, 77, 80), counting 200 pieces of cloth. Distinct from Knossos Linear B \*168+SE (KN Pp 493–498), which uses sign \*168 rather than TELA (Nosch and Weilhartner 2026, 126, 131, who dot SE for border abrasion). Parallels graded palace cloth tallies in Old Assyrian and Ugaritic archives (CAD Ṣ 221–224 ṣubātu; DULAT 788–789) and Linear A TELA+KU / TELA+TE. One tablet.
+THE 8 comes from room Δ18 of Complex Delta at Akrotiri, in an LM IA context: \]10\[ survives on .1, and on .2 \]TELA+SE \]200\[, broken on both sides (Younger 2023, his tablet 6).
+
+In A 534 SE stands inside the cloth sign AB 54; Nosch and Weilhartner print it dotted, AB 54+0̣9̣, 'tela+ṢẸ if the Linear B phonetic values are used' (2026, 126). A sign set inside the cloth names its kind: Linear B tela+TE stands for te-pa and tela+PU for pu-ka-ta-ri-ja (Nosch and Weilhartner 2026, 127). SE is the onset of šēš 'linen', the cloth Joseph is dressed in (Gn 41:42), an Egyptian loan in Hebrew (HALOT 1663–1664).
+
+The cloth sign stands at Haghia Triada and Akrotiri, and AB 54+81 on HT 38.3 answers Linear B tela+KU (Nosch and Weilhartner 2026, 126).
+
+Rival: SE as the first syllable of the cloth \*168+SE of the Knossos tablets, 'probably a textile', which Nosch and Weilhartner link to AB 54+0̣9̣; of a Linear B tela+SE there is 'no evidence' (2026, 126, 130).
+
+Weak point: the SE is uncertain on the tablet, and the word is an Egyptian loan, attested in Hebrew and in the Aramaic papyri.
+
+One tablet.
 
 ### Cognates
 
 | Language | Comparison |
 |---|---|
-| Cretan Hieroglyphic | CH \*163 (fringed cloth logogram, CHIC #103; Nosch and Weilhartner 2026, 126) |
-| Linear B | \*159 TELA (with endograms +TE, +PU, +PA, +KU, +ZO; distinct from \*168+SE on KN Pp 493–498) |
+| Hebrew | šēš 'linen (Egyptian)', bigdê-šēš Gn 41:42 (HALOT 1663–1664) |
+| Egyptian | šś 'linen', with the clothing determinative (Wb. 4, 539, apud HALOT 1663) |
+| Egyptian Aramaic | šš 'linen' (HALOT 1663) |
 
 ### Source
 
-di Mino; SigLA; Boulotis 2008; Nosch and Weilhartner 2026; CAD Ṣ; DULAT
+di Mino; Younger 2023; Nosch and Weilhartner 2026; HALOT
 
 ## Attestations
 

@@ -1,7 +1,7 @@
 ---
 name: docs/cretan-hieroglyphic-statistics
 title: "Cretan Hieroglyphic Statistical Evidence & Control Reference"
-desc: "Quantitative evidence ledger for Cretan Hieroglyphic (395 inscriptions, 42 active sign values / 83.1% Linear A token coverage, 75 lexicon entries, 52 translations): phonotactic holdouts, Minoan 3-vowel triangle & imāla placebo controls, 7-family morphology benchmarks, pan-Cretan replication, seal combinatorial grammar, FMV graphic-replacement proofs, logo-syllabic dual-use & binary fraction laws, and hard empirical negative controls."
+desc: "Quantitative evidence ledger for Cretan Hieroglyphic (397 records (331 CHIC + 64 post-CHIC + 2 reference), 36 active sign values / 83.1% Linear A token coverage, 106 lexicon entries, 74 translations): phonotactic holdouts, Minoan 3-vowel triangle & imāla placebo controls, 7-family morphology benchmarks, pan-Cretan replication, seal combinatorial grammar, FMV graphic-replacement proofs, logo-syllabic dual-use & binary fraction laws, and hard empirical negative controls."
 tags: [docs, cretan-hieroglyphic, statistics, phonology, morphology, aegean]
 authors: "di Mino"
 created: 2026-12-05T22:12:00Z
@@ -10,7 +10,7 @@ updated: 2026-12-07T03:27:58Z
 
 # Cretan Hieroglyphic Statistical Evidence & Control Reference
 
-> **Scope:** Living quantitative reference for Cretan Hieroglyphic (`CHIC` + post-CHIC, `395` records; `129` signs, `42` active phonetic hypotheses covering `83.1%` of Linear A token mass; `69` lexicon entries; `48` tiered translations). Pairs directly with [[docs/cretan-hieroglyphic-guide|Cretan Hieroglyphic Guide]], [[data/linear-a/cretan-hieroglyphic/_index|data/linear-a/cretan-hieroglyphic/]], and [[models/cretan-hieroglyphic-kernel/README|models/cretan-hieroglyphic-kernel/]]. All `CH → Linear A` analyses enforce `merge_into_linear_a: false` and `promotion_allowed: false`.
+> **Scope:** Living quantitative reference for Cretan Hieroglyphic (`CHIC` + post-CHIC, `397` records; `129` signs, `36` active phonetic hypotheses covering `83.1%` of Linear A token mass; `106` lexicon entries; `74` tiered translations). Pairs directly with [[docs/cretan-hieroglyphic-guide|Cretan Hieroglyphic Guide]], [[data/linear-a/cretan-hieroglyphic/_index|data/linear-a/cretan-hieroglyphic/]], and [[models/cretan-hieroglyphic-kernel/README|models/cretan-hieroglyphic-kernel/]]. All `CH → Linear A` analyses enforce `merge_into_linear_a: false` and `promotion_allowed: false`.
 
 ---
 
@@ -36,7 +36,7 @@ All bigram-PMI scores use authenticity-filtered CH (`CHIC_270` and `CHIC_307` do
 **Core Phonological Finding:**
 
 - Minoan phonology across `CH → Linear A` matches a **3-vowel Semitic substrate (`a, i, u` rigidly distinct, `o` vestigial at `3.1%`)** written in a 5-vowel Aegean syllabary where `e`-signs split between **lowered `/i/` (`e~i`, `p = 0.0339`)** and ***imāla*-fronted `/a/` (`a~e`, especially `ra~re` / `na~ne` across `CH ↔ LA`, `z_tot = +4.60`)**.
-- That single split explains why `CH 013 = ra ↔ LA re` (`RA*-TI*/RE-TI`, `KA-TA*-RA*/KA-TA-RE`) and `CH 056-070-040 = DU-NA*-MI* ↔ LA DU-NE-MI ↔ DU-NI-MI` form one continuous phonological chain without forcing ad hoc sign swaps.
+- That single split explains why `CH 013 = ra ↔ LA re` (`RA-TI*/RE-TI`, `KA-TA*-RA/KA-TA-RE`) and `CH 056-070-040 = DU-NA*-MI* ↔ LA DU-NE-MI ↔ DU-NI-MI` form one continuous phonological chain without forcing ad hoc sign swaps.
 
 ### 2.1 Linear A Empirical Vowel Frequencies (`396` Intact `len ≥ 3` Word Types)
 - **`a = 42.0%`**, **`i = 24.7%`**, **`u = 16.4%`** (cardinal `{a, i, u}` = **`83.1%`**), **`e = 13.8%`**, **`o = 3.1%`** (vestigial, matching `0/5` `o`-row signs in CH).
@@ -54,7 +54,7 @@ All bigram-PMI scores use authenticity-filtered CH (`CHIC_270` and `CHIC_307` do
 
 ### 2.3 Exhaustive `15`-Scheme `5 → 3` `CH ↔ Linear A` Cross-Script Convergence (`300`-Run CH-Shuffle Null)
 - Strict `M5` baseline on `115` intact `40`-CV CH words: **`16/115`** exact LA hits (`2` `len ≥ 3`).
-- **`a~e, i~o` (`#1 / 15`):** `+9` new hits vs. `5.76` null (`z_new = +1.36`, **`z_tot = +4.60, p_tot = 0.0033`**), tripling `len ≥ 3` matches **`2 → 6`** (`RA*-TI* ↔ RE-TI`, `KA-TA*-RA* ↔ KA-TA-RE`, `A-SA-RE ↔ A-SA-RA₂`, `DU-RE ↔ DU-RA`, `RU*-RE ↔ RU-RA₂`, `DU-NA*-MI* ↔ DU-NE-MI`, `E*-JA ↔ A-JA/A-JE`).
+- **`a~e, i~o` (`#1 / 15`):** `+9` new hits vs. `5.76` null (`z_new = +1.36`, **`z_tot = +4.60, p_tot = 0.0033`**), tripling `len ≥ 3` matches **`2 → 6`** (`RA-TI* ↔ RE-TI`, `KA-TA*-RA ↔ KA-TA-RE`, `A-SA-RE ↔ A-SA-RA₂`, `DU-RE ↔ DU-RA`, `RU*-RE ↔ RU-RA₂`, `DU-NA*-MI* ↔ DU-NE-MI`, `E*-JA ↔ A-JA/A-JE`).
 - **`e~i, o~u` (`M3`):** `+4` `len = 2` hits (`TI-KI/TE-KE`, `DA-RI/DA-RE`, `PA-DI/PA-DE`, `E-JA/I-JA`) vs. `4.55` null (`z_new = -0.27`, `z_tot = +3.61, p_tot = 0.0033`, `0` new `len ≥ 3` hits).
 
 ### 2.4 Regional Linear A Vowel Stratigraphy
@@ -125,7 +125,7 @@ Independently clears `p < 0.05` across **four geographically distant Linear A ar
 | **`044-005` Hard-Stone Elite Enrichment** | `57` Hard vs. `46` Soft seals | `35.1%` vs. `8.7%` (`4.0×`; also `036-092-031 p = 0.0108`, `046-044 p = 0.0319`) | **`0.00199`** |
 | **`044-005` Palace Stamping Enrichment** | `17` stamped clay sealings vs. `157` seal faces | `47.1%` (`8/17`) vs. `19.7%` (`31/157`) (`2.4×`) | **`0.02668`** |
 | **Soft-Stone Prepalatial `095 = ra` Horizon** | `57` Hard vs. `46` Soft seals | `13.0%` (`6/46`) Soft vs. `1.8%` (`1/57`) Hard (`013` vs `095` `p = 0.0014`) | **`0.04299`** |
-| **`94.0%` Free-Face Hapax Law** | `50` non-formula companion face types | `47/50` strict hapaxes (`a-ja 3×`, `a-ma-[061] 2×`, `044-036-018 2×`) | — |
+| **`94.0%` Free-Face Hapax Law** | `50` non-formula companion face types | `47/50` strict hapaxes (`a-ja 3×`, `a-ma-t* 2×`, `044-036-018 2×`) | — |
 | **`CHIC #056` `~10%` `044-049` Portion Ledger** | `4/4` bulk rows (`258/2,623 = 9.84%`) | `10,000`-trial MC (`p_mean = 0.00030`, `p_max = 0.00040`, `p_CV = 0.00090`) | **`0.00030`** |
 | **Malia Palace `CH 049 → CH 050` Arrow Flip** | `KN 25:4` vs. `MA/P 2:4` | Exact two-sided Fisher (`KN` vs all Malia `p = 0.03010`) | **`0.01609`** |
 | **Clay-Only `042-…-011` Circumfix Law** | `4/4` clay vs. `0/6` seals | Replicated out-of-sample on `PE_Ha_003` (`a-ri*-i*`) | **`0.00476`** |
@@ -162,7 +162,7 @@ Primary-plate audit of `9` `CHIC` plates (`p. 17` sign table + `#043`, `#045–#
   - `#118 c`: `*155 4 3/4`, `*156 20 1/2`;
   - `#122 r.1` (Phaistos): `4 × 20 1/4 = 81` exact (`r.2` `25ΔΣ` locks `307 Σ < 1/4`).
 - **Pre-Logogram Phonetic Adjuncts (`CHIC #065 b`, p. 119):** `042 *161 Θ` (`a` + oil/unguent vessel directly above bare `*161 300`) = exact CH precursor of Linear A `OLE+A` (`HT 2`); `CH 089` occurs `2/2` (`100%`) strictly before Knossos commodity logograms (`#065 b 089 *152 1`, `#047 b 089-044 *156 441`).
-- **Decoded Commodity-Header Locks & Symmetric Controls:** `TE*-RI*` (`#043 a2`, `*153` GRA `32`) matches LA `HT 91 TE-RI` (`GRA/OLE+MI/NI/OLIV/VIN`); `TA*-SA-RI*` (`#046 a`, `*166` chalice `100`) yields `0` Luwian / `0` Hittite / `0` Hurrian vs. `DULAT` `tišr` (*"cypress"*); `MI*-DA*` (`#118 b`) retains Luwian `*maddu-` (*"honey"*) beside PS `*mdd` / Ug. `míd`; `JA-KA-KA` (`#122`) stays `T0` unassigned (`0` PS/Luw/Hit/Hurr).
+- **Decoded Commodity-Header Locks & Symmetric Controls:** `025-010` (`#043 a2`, `*153` GRA `32`, retired to `[025]-[010]` after `#043 a1` disproved `010/023` media-allography) carries exploratory LA `HT 91 TE-RI` under prior FMV `025=te, 010=ri`; `TA*-SA-RI*` (`#046 a`, `*166` chalice `100`) yields `0` Luwian / `0` Hittite / `0` Hurrian vs. `DULAT` `tỉšr` (*"cypress"*); `MI*-DA*` (`#118 b`) retains Luwian `*maddu-` (*"honey"*) beside PS `*mdd` / Ug. `md (III)`; `JA-KA-KA` (`#122`) stays `T0` unassigned (`0` PS/Luw/Hit/Hurr).
 
 ---
 
@@ -186,7 +186,7 @@ Primary-plate audit of `9` `CHIC` plates (`p. 17` sign table + `#043`, `#045–#
 | **Blind 5-Family Acrophony Control (`25` Tier-A / `22` deduped icons, `10,000` shuffles)** | All 5 null (`Sem 3/22 C`, `Luw 2/10 C`, `Hur 1/6 C`, `Eg 2/22 C`, `Gk 1/22 C`) | Random assignment | `0.465–0.945` |
 | **Systemic Egyptian Loan-Acrophony Control (`10,000` shuffles)** | `4/23` onset (`2/17` sure) | `2.77` null | `0.2925` |
 | **Exhaustive `1`-Unknown `≥4`-Sign Frontier (`17 × 50 = 850` trials)** | **`0 / 850` LA**; `0/5` repeated signs agree | Bonferroni `0.0010` | — |
-| **Exhaustive `100%`-Valued `≥4`-Sign Frontier (`13` words, Shoresh + 7 BA PN corpora)** | **`2 / 13` signal** (`I*-RU-RA*-PI*` & `SU*-DU-SA-TA*` `p_C = 0.020`) | `0/23` held-sign swaps hit | — |
+| **Exhaustive `100%`-Valued `≥4`-Sign Frontier (`13` words, Shoresh + 7 BA PN corpora)** | **`2 / 13` signal** (`I*-RU-RA-PI*` & `SU-DU-SA-TA*` `p_C = 0.020`) | `0/23` held-sign swaps hit | — |
 | **Readable-Only `1`-Unknown Linear A Crossword (`len ≥ 3`)** | **`0` multi-hit signs** across `M5`, `M3`, `a~e`, and `3-vowel+imāla` (`67` intact words) | Agreement `≥ 2` words | — |
 | **Knossos Linear B Cretan Toponyms (`32` toponyms vs. CH)** | **`0 / 32` exact** (`2/32` C-skel `p = 0.63`) | `2,000` shuffles | `1.0000` |
 | **Beekes (2014) Pre-Greek Saturation (`1,106` entries vs. `22` `≥3`-C CH words)** | **`8 / 22` (`36.4%`)** | `9.30 / 22` (`42.3%`) | `0.7316` |
@@ -249,13 +249,13 @@ Stratifying the active Linear A (`745` entries) and Cretan Hieroglyphic (`69` en
 
 | Lexicon & Ablation Stratum | Active `n` | Semitic Share | Non-Semitic / Contested Distribution |
 | --- | ---: | ---: | --- |
-| **LA — Stratum A: Core Grammar & Admin** *(non-onomastic, non-commodity)* | `81` (`47` T2+) | **`96.3%`** (`78/81`; **`95.7%`** T2+) | `2` Hurro-Urartian (`SA-RA-DI`, `ZU-DI-RA`), `1` Unassigned (`KI-DA-TA`, tagged `loanword`/`hapax`) |
-| **LA — Stratum B: Technical Commodity / Trade Loans** *(Persig 1 & 6)* | `161` | `73.9%` (`119/161`) | `42` Unassigned/Null (logograms/commodities) |
-| **LA — Stratum C: Ritual / Libation / Court Register** *(Persig 2 & 3)* | `105` | `99.0%` (`104/105`) | `1` Hurro-Urartian |
-| **LA — Stratum D: Onomastic Firewall** *(Kerr p. 159 / Maras p. 203)* | `341` (`45.8%`) | `82.7%` (`282/341`) | **`37/40` (`92.5%`) Hurro-Urartian**, **`12/13` (`92.3%`) Egyptian**, **`2/2` (`100%`) Anatolian/IE** concentrate inside the onomastic firewall |
-| **LA — Stratum E: Hapax / False-Friend Risk** *(Persig 4 & 5)* | `57` | `94.7%` (`54/57`) | `1` Egyptian, `2` Unassigned |
-| **CH — Stratum A: Core Grammar & Admin** | `7` (`1` T2+) | `71.4%` (`5/7`) | `2` Unresolved/Multi-Rival (`A-RI*-I*`, `TI*-DA*-DU`) |
-| **CH — Stratum C / D / E** | `15` / `12` / `32` (`46.4%` E) | `66.7%` / `83.3%` / `65.6%` | Nearly half (`46.4%`) of CH entries sit in Stratum E (hapax/multi-rival risk), reinforcing reliance on regional sign-matrix and bound-morphology controls |
+| **LA—Stratum A: Core Grammar & Admin** *(non-onomastic, non-commodity)* | `81` (`47` T2+) | **`96.3%`** (`78/81`; **`95.7%`** T2+) | `2` Hurro-Urartian (`SA-RA-DI`, `ZU-DI-RA`), `1` Unassigned (`KI-DA-TA`, tagged `loanword`/`hapax`) |
+| **LA—Stratum B: Technical Commodity / Trade Loans** *(Persig 1 & 6)* | `161` | `73.9%` (`119/161`) | `42` Unassigned/Null (logograms/commodities) |
+| **LA—Stratum C: Ritual / Libation / Court Register** *(Persig 2 & 3)* | `105` | `99.0%` (`104/105`) | `1` Hurro-Urartian |
+| **LA—Stratum D: Onomastic Firewall** *(Kerr p. 159 / Maras p. 203)* | `341` (`45.8%`) | `82.7%` (`282/341`) | **`37/40` (`92.5%`) Hurro-Urartian**, **`12/13` (`92.3%`) Egyptian**, **`2/2` (`100%`) Anatolian/IE** concentrate inside the onomastic firewall |
+| **LA—Stratum E: Hapax / False-Friend Risk** *(Persig 4 & 5)* | `57` | `94.7%` (`54/57`) | `1` Egyptian, `2` Unassigned |
+| **CH—Stratum A: Core Grammar & Admin** | `7` (`1` T2+) | `71.4%` (`5/7`) | `2` Unresolved/Multi-Rival (`A-RI*-I*`, `TI*-DA*-DU`) |
+| **CH—Stratum C / D / E** | `15` / `12` / `32` (`46.4%` E) | `66.7%` / `83.3%` / `65.6%` | Nearly half (`46.4%`) of CH entries sit in Stratum E (hapax/multi-rival risk), reinforcing reliance on regional sign-matrix and bound-morphology controls |
 
 ---
 
@@ -279,14 +279,14 @@ Auditing all `655` Linear A and `48` Cretan Hieroglyphic translations against Ma
 - **Intact-Only Collapse of Standalone `001–096` Signs (`78.6%` Edge Fragments):** Auditing `sequence`, `raw_transcription`, and `face` removes **`33/42` (`78.6%`)** unhyphenated `001–096` tokens as broken or erased edge fragments (including four broken Petras tokens: `PE_He_012 a [•]-025-[•]`, `PE_He_014 a ] 041`, `PE_Ha_004 c 034-[.]`, and `PE_Hx_026 ] [` `039`). Only **`1`** intact pre-numeral single `001–096` entry survives in the corpus (`CHIC_056 α 044 44`, an intra-line shorthand for `044-049`), showing that bare pre-numeral single-sign abbreviations (`TE`, `SA`, `SI`, `DI`, etc.) are a **Linear A administrative innovation**, whereas CH pairs dedicated pictorial logograms with pre-logogram adjuncts—most notably the **unbroken three-script chain `CHIC_065 b 042 *161 Θ` → Linear A `OLE+A` → Linear B `OLE+A` (`12×`)**.
 - **`10,000`-Shuffle Dual-Use Acrophony Control:** On the `n = 8` iconic valued dual-use pairs (`013, 023, 024, 031, 042, 050, 053, 077`), **strict blind primary basic vocabulary is null across all five families** (`Semitic 1/8 C p = 0.6890`, `Greek 2/8 p = 0.2464`, `Luwian 1/6 p = 0.4340`, `Egyptian 0/8 p = 1.0`, `Hurrian 0/3 p = 1.0`), whereas **post-hoc synonym expansion inflates both Semitic (`6/8 C p = 0.0002`, `3/8 CV p = 0.0047`) and Greek/Pre-Greek (`5/8 C p = 0.0017`, `3/8 CV p = 0.0003`) simultaneously**—demonstrating that bare acrophony cannot independently promote sign values or establish language affiliation.
 - **Stratified Eastern Mediterranean Signary & Sole New Tier 1 Candidate:**
-  - **Confirmed Pomegranate Acrophony (`PROBABLE`):** **`*178 = CH 077` (`ru`, `PROBABLE`)** — paired dotted/seeded ovoid pomegranate fruits measured in fraction `Δ = ¼` (`#065 c`) → Proto-Semitic `#2699 *rummān-` (*"pomegranate"*, `DULAT p. 499 lrmn`, `HALOT p. 1241`, `CAD N/2 p. 345 nurmû`, Egyptian loan `jnrmn` `Hoch no. 12`; Proto-Anatolian bans initial `r-`; Pre-Greek `ῥόα` rival), retiring `"paired sacks"`.
+  - **Confirmed Pomegranate Acrophony (`PROBABLE`):** **`*178 = CH 077` (`ru`, `PROBABLE`)**—paired dotted/seeded ovoid pomegranate fruits measured in fraction `Δ = ¼` (`#065 c`) → Proto-Semitic `#2699 *rummān-` (*"pomegranate"*, `DULAT p. 499 lrmn`, `HALOT p. 1241`, `CAD N/2 p. 345 nurmû`, Egyptian loan `jnrmn` `Hoch no. 12`; Proto-Anatolian bans initial `r-`; Pre-Greek `ῥόα` rival), retiring `"paired sacks"`.
   - **Retained Dual-Use & Rebus Locks:** `056 [du]` (`*dūd-` / Ug. `dd II` oil cruet Kulturwort), `*152 = 013 [ra/re]` (`*riʾm-` sole `r-` bovine across five families, vowel favors rival `re`), `*156` (`VIN`, downstream Linear A `VIN+WA` `*wayn-` continuant), `053 [si]` (`#065 a ka-si* 1` rebus), `*175 = 042 [a]` (three-family tie: Semitic `*ḫaṣṣinnu → ἀξίνη`, Hittite `ateš-`, Egyptian `jqḥw`; false-friend `*ʔagān-` basin retired).
   - **Non-Semitic Controls:** Pre-Greek botanical substrate `024/*155 [ni]` = `νικύλεον` (`FIC → LA/LB NI`, falsifying `*tiʾin-`) and `031/*174 [re]` = `λείριον`; episodic Egyptian loan-acrophony `SM 74 [ma]` = `mjw/mꜣj` (distinct from `CH 054 = SM 50` amphora, merged with `*160` in `FMV 2021`) and `020/021 [pi]` = `bỉ.t`.
 - **Plate & Corpus Reconciliations:** Corrected `003`/`*151` (`profile human head VIR`), `*152` (`calf/bovine head`), `*164`/`*165` (`early Linear A AB 180 HIDE + fraction`, `CHIC` pp. 18–19, `FMV 2021 §3.17`), `*167` (`061+072?` fractionable agricultural ligature, retiring `"loom-weight"`), `*170` (`073` circle + `028` sprig, retiring `074`; `#112 kkr` watchlist), `*171` (`3` sites incl. `SY_Hf_001`, `FMV 2021 → *158`, `≠ AB 171`), `*173` (decoupled from `093`), `*177` (fractionable `062`, retiring `"pin/staff"`), unified `*179/*180/*182 + *181` (`2/3/4`-bar whole-integer series + twin-crook `CHIC` p. 19 `↔ AB 38 / LB *134/*190`, retiring `"W11 jar-stand"`), fixed `CMS_II_1392` (`"*181-*134"` → `"*181"`), `CHIC_112` (`HM 1389` → `HM 1391`), and `#067 a` (`1̣0̣0̣` underdotted apparatus note).
 
 ### Zero-Circularity Sign-Tier Calibration (`N = 5,000` Permutations)
 
-All 42 active sign-value proposals (`8 PROBABLE`, `7 CANDIDATE`, `27 SPECULATIVE`) are calibrated under strictly non-speculative anchor gates: all five frozen seal and ritual formulas are stripped, `#270` and `#307` are excluded, and leave-one-out permutation tests (`N = 5,000`) compare `275` formula-stripped Cretan Hieroglyphic types against `536` intact Linear A types. Lexicon readings anchored on `PROBABLE` signs (`A-JA`, `A-SA`, `RU-JA`) remain capped by Linear A's own confidence tiers.
+All 42 active sign-value proposals (`8 PROBABLE`, `9 CANDIDATE`, `25 SPECULATIVE`; table below records the pre-promotion 7-CANDIDATE / 27-SPECULATIVE calibration snapshot before `034=su` and `039=di` cleared cross-media CANDIDATE gates) are calibrated under strictly non-speculative anchor gates: all five frozen seal and ritual formulas are stripped, `#270` and `#307` are excluded, and leave-one-out permutation tests (`N = 5,000`) compare `275` formula-stripped Cretan Hieroglyphic types against `536` intact Linear A types. Lexicon readings anchored on `PROBABLE` signs (`A-JA`, `A-SA`, `RU-JA`) remain capped by Linear A's own confidence tiers.
 
 - **`PROBABLE` (`8` signs; `031 = re` and `038 = ja` alongside the six core anchors):**
   - **`CH 031 = re`:** Supported by four independent streams—unanimous graphic pedigree (`CHIC` p. 19; `FMV 2022` high; `Davis 2024`; Younger), formula-stripped leave-one-out `#1/49` (`p = 0.0024`, `11/12` hits; `p = 0.0178` without `005`/`056`, independently significant on clay `p = 0.038` and seals `p = 0.0138`, `#1/49` on unseen post-CHIC `p = 0.0514`), the leading detachable suffix (`p = 0.0003`) replicating Linear A's `-RE` back/low-vowel restriction (`6/6` on firm penults, `9/10` overall), and dual-use `*174` (`λείριον`).
@@ -295,3 +295,16 @@ All 42 active sign-value proposals (`8 PROBABLE`, `7 CANDIDATE`, `27 SPECULATIVE
   - **`CH 013 = ra`:** The only tested sign outside the core set to survive Benjamini–Hochberg FDR across the `m = 25` testable secondary proposals (`Firm-13` `#1/49`, `p = 0.0018`, `q_BH = 0.045`; `Firm-10` clean `#1/49`, `p = 0.0022`; `PROBABLE-8` alone `#3/49`, `p = 0.0090`). Independently significant on clay (`p = 0.0108`) and seals (`p = 0.0022`), ranked `#2/49` in positional `L1` (`0.115`), clearly separated from rival `re` (`#25/49`), and chronologically distinct from Prepalatial `095 = ra` (`p = 0.0014`).
   - **Remaining six `CANDIDATE` signs:** `005 = za` (`#1/49`, `p = 0.0042`; `p = 0.0162` on `PROBABLE-7`; `#1/49`, `p = 0.0186` on deduplicated post-CHIC, held at `CANDIDATE` by the `AB 79 za/zu` vowel discrepancy and lack of an exact Linear A whole-word match), `056 = du` (clay `p = 0.0324` and post-CHIC `p = 0.0294`, `0/2` on seals, no published graphic chain), `068 = *28b` (clean zero-medial bimodal match, unvalued in Linear A), `047 = ka` (`#28/49`, `p = 0.3689`; graphic chain doubted), `073 = ku` (`0` firm edges across `n = 3` intact words), and `016 = ki` (`#41/49`, `p = 0.7331`).
 - **`SPECULATIVE` (`27` signs; `m = 25` testable under Benjamini–Hochberg FDR):** None of the remaining testable signs survives FDR correction. Uncorrected `p < 0.05` scores without FDR clearance are `034 = su` (clay and seal support, positional `#2`, `q_BH = 0.134`), `039 = di` (`PROBABLE-8` `p = 0.0212`, no value collisions, `q_BH = 0.106`), `011 = i` (positional `#40`, three-way `i` collision), `050 = ti` (does not clear `PROBABLE-8` or seals), `053 = si` (`n = 4` edges), `023 = ri` (`#2` behind `ra`), and `057 = da` (`Firm-10` clean `p = 0.0902`); the other `20` signs return `p > 0.05`.
+
+## 17. Active CV Collision Adjudication & Whole-Tablet Discourse Controls (2026-12-07)
+
+- **Primary-Plate Collision Adjudication (`Active-42 → Active-36`, `83.1%` Linear A Coverage Preserved):** Direct `CHIC (1996)` plate inspection (`#043` pp. 94–95, `#182` pp. 216–217, `#225` pp. 238–239, `#293–295` pp. 276–277, `#306` pp. 284–285) and Petras `PE_Hh_016` retire six duplicate `SPECULATIVE` collision values to `REJECTED` without reducing `31/52` (`83.1%`) Linear A sound-value coverage:
+  - **`te` (`029` retained; `025` `REJECTED`):** Unforked stalk `025` and Y-forked frond `029` co-occur on signet `CHIC_182` (`056-025-029-011 0`) and Petras bar `PE_Hh_016` (`L1 = 0.57`: `025` `42%` initial vs. `029` `53%` final).
+  - **`ri` (`023` retained; `010` `REJECTED`):** On Knossos medallion `CHIC_043` (`HM 1269`), the same scribe incised bent leg `010` twice (`a1, a2`) and three-leaved sprig `023` inside `a1 007-010-006-023`, refuting clay/seal allography while `010` fails `ri` LLO (`p = 0.35–0.57` vs. `023` `p = 0.010`).
+  - **`da` (`057` retained; `027, 043` `REJECTED`; `036` `UNVALUED`):** The same hand cut arch/gate `036` and barred plow `057` on Malia gold prism `#306`, Malia bar `#112`, and Petras prism `PE_S_3_4_001` (refuting `036 ↔ 057` media-allography); low-count `027` (`n = 3`) and divergent `043` (`n = 6`, `L1 = 0.46`) retired.
+  - **`pi` (`020` retained; `021` `REJECTED`) & `su` (`034` retained; `035` `REJECTED`):** `021` (`n = 5` tokens / `2` types, `100%` medial, `L1 = 1.71`) coexists synchronically with `020 = pi` in Knossos and Malia Mu archives; `035` (`n = 3` Malia clay tokens) is superseded by cross-media `CANDIDATE` `034 = su` (`45` tokens).
+  - **Three Zero-Adjacency Multi-Sign Groups (`0` same-word collisions):** `CHIC_225` (`068-009-011`) is italicized `« Quasi hieroglyphs » CMS`, overturning the apparent `009/011` adjacency (`L1 = 0.27`, clay `p = 0.46`; `008` retained as Malia regional initial hand-doublet vs. Knossos `009`, `p = 0.018`); Prepalatial `095 = ra` (`PROBABLE`) vs. Protopalatial `013 = ra` (`CANDIDATE`, `p = 0.017`); `077 = ru` (`PROBABLE` pomegranate) vs. non-allographic `092 = ru` (`SPECULATIVE` triple-horn chalice, `#294.γ1` italicized, open `ko` rival).
+- **Held-Out `Active-36` Lexical-Saturation & Whole-Tablet Coherence Nulls:**
+  - Five-family Shoresh decoy testing (`n = 500` decoys) across all remaining unaudited intact `len ≥ 3` `Active-36` words (`n = 8` outside the `106`-entry lexicon; `n = 44` pre-cleaning) returns **`0/8` (`0/44`) at `p_max ≤ 0.05`** (median `p_max = 0.8580` / `0.8473`, `0` Semitic-specific, `0` exact Linear A hits).
+  - **Within-Tablet Semantic-Field Coherence (`19` multi-word clay bars, `52` intact word pairs, `1,000` shuffles):** Exact `semantic_field` clustering is `19.2%` vs. `17.5%` null (`z = +0.52, p = 0.2757`) and coarse domain clustering is `51.9%` vs. `43.5%` null (`z = +1.37, p = 0.1019`)—an honest null reflecting mixed-slot accounting bars.
+  - **Intact Accounting & Stem-Detachment Pairs:** Enters intact Knossos heading **`PA*-TA*` (`072-049`)** at `tier 0 UNASSIGNED` (`#059.dA` `11`; `#065.d` `1` heading `*158 1/4 + *167 1/8 = *155 3/8`) and isolates two intact one-blocker morphological pairs: Knossos bulk stem **`057-069` (`#050.β 407`) ↔ `X 057-069-070` (`#038.b 110`)** and Petras **`X 039-070-086` (`PE_Hh_016.b 50`) ↔ `039-070-068` (`PE_Ha_003.b`)**.

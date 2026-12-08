@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_166
-title: "CHIC_166 — Nodule #166"
+title: "CHIC_166—Nodule #166"
 desc: "Cretan Hieroglyphic inscription CHIC_166 (Nodule (I)), Knossos, [MM II]."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "kn"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_166 — Nodule #166
+# CHIC_166—Nodule #166
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/_index|..]]
 
@@ -35,7 +35,7 @@ updated: 2026-12-07T03:27:58Z
 | Date | \[MM II\] |
 | Museum | HM 192 |
 | CMS reference | CMS II, 8, 73 |
-| Edition / page ref | CMS II, 8, 73. |
+| Edition / page ref | SM I, P. 69 a.1. |
 | Transcription confidence | MEDIUM |
 | Review status | SOURCE_BACKED |
 
@@ -56,6 +56,7 @@ updated: 2026-12-07T03:27:58Z
 | Tier | Tier 2 (CANDIDATE) |
 | Focus sequence | 056-047-031 |
 | Words | DU-KA-RE |
+| Gloss | du-ka-re ('male \[animal / person\]' or memorial/record, cf. syllabic Ug. da-ka-rù / Akk. zikaru) |
 | Notes | Knossos clay nodule: standalone 056-047-031. |
 
 ## Lexicon entries attested

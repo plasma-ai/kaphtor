@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_084
-title: "CHIC_084 — Medallion #084"
-desc: "Cretan Hieroglyphic inscription CHIC_084 (Medaillon (He)), Malia, MM II."
+title: "CHIC_084—Medallion #084"
+desc: "Cretan Hieroglyphic inscription CHIC_084 (Médaillon (He)), Malia (Quartier Mu), MM II."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "ma"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_084"
-site: "Malia"
+site: "Malia (Quartier Mu)"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-05T20:16:48Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_084 — Medallion #084
+# CHIC_084—Medallion #084
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/_index|..]]
 
@@ -27,11 +27,11 @@ updated: 2026-12-05T20:16:48Z
 | ID | CHIC_084 |
 | CHIC number(s) | #084 |
 | Common name | Medallion #084 |
-| Object type | Medaillon (He) |
+| Object type | Médaillon (He) |
 | Category / layer | archives |
 | Material | clay |
-| Site | Malia |
-| Site code | MA |
+| Site | Malia (Quartier Mu) |
+| Site code | MA/M |
 | Date | MM II |
 | Museum | HM 1682 |
 | Edition / page ref | Mu III, 321. |

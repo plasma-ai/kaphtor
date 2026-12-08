@@ -2,14 +2,14 @@
 name: wiki/linear-a/words/Q
 desc: "Words whose first sign begins with Q, and words that open with an illegible sign."
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # wiki/linear-a/words/Q
 
 [[wiki/linear-a/words/_index|..]]
 
-[[wiki/linear-a/words/Q/QA2_plus_q_plus_PU|QA2_plus_q_plus_PU]]: qab of PU: QA written inside the *402 cup, the measuring cup QA-PA₃ qab, with PU attached for the measured commodity, unread. Lexicon, CANDIDATE (tier 2).
+[[wiki/linear-a/words/Q/QA2_plus_q_plus_PU|QA2_plus_q_plus_PU]]: a qab of madder (QA2 in the cup, with PU). Lexicon, CANDIDATE (tier 2).
 
 [[wiki/linear-a/words/Q/QA2_plus_q_plus_RE|QA2_plus_q_plus_RE]]: qab of RE: QA written inside the *402 cup, the measuring cup QA-PA₃ qab, with RE attached for the measured commodity, unread. Lexicon, CANDIDATE (tier 2).
 
@@ -93,7 +93,7 @@ updated: 2026-12-07T02:51:06Z
 
 [[wiki/linear-a/words/Q/QI_TI_RI|QI_TI_RI]]: qiṭrī: my incense (ritual term). Lexicon, PROBABLE (tier 3).
 
-[[wiki/linear-a/words/Q/QI_plus_SI|QI_plus_SI]]: (logogram): fattened sheep (OVIS/AB 21 ligatured with SI). Lexicon, SPECULATIVE (tier 1).
+[[wiki/linear-a/words/Q/QI_plus_SI|QI_plus_SI]]: šiʾr: sheep for meat (QI with SI). Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/Q/q_KI_TA_broken_start|q_KI_TA_broken_start]]: Unread (role only): personal name; 1 occurrence(s).
 

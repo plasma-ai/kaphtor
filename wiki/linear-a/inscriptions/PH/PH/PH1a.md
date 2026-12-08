@@ -11,7 +11,7 @@ period: "MMIIIB"
 translation: "complete"
 words: ["*316", "CYP"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # PH1a
@@ -63,7 +63,7 @@ Unicode (Linear A block):
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
 | [[wiki/linear-a/words/D/DI_RA_DI_NA\|DI-RA-DI-NA]] |  | personal name (unread) |  | unread |
-| [[wiki/linear-a/words/star/star316\|\*316]] | kiššanu | bean or legume; food commodity in ration allocations | CANDIDATE | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/star/star316\|\*316]] | kiššanu | a leguminous plant | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/J/JA\|JA]] |  | unread |  |  |
 | [[wiki/linear-a/words/C/CYP\|CYP]] |  | cyperus, aromatic sedge (commodity logogram) | PROBABLE | PROBABLE (lexicon) |
 

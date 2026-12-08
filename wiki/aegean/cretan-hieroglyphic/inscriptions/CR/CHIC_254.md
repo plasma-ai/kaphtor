@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_254
-title: "CHIC_254 — Three-sided prism #254"
-desc: "Cretan Hieroglyphic inscription CHIC_254 (Prisme à 3 faces (S)), Crete (provenance unknown), date unspecified."
+title: "CHIC_254—Three-sided prism #254"
+desc: "Cretan Hieroglyphic inscription CHIC_254 (Prisme à 3 faces (S)), Crete (exact provenance unrecorded), date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "cr"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_254"
-site: "Crete (provenance unknown)"
+site: "Crete (exact provenance unrecorded)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_254 — Three-sided prism #254
+# CHIC_254—Three-sided prism #254
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/_index|..]]
 
@@ -30,10 +30,10 @@ updated: 2026-12-07T03:27:58Z
 | Object type | Prisme à 3 faces (S) |
 | Category / layer | sceaux |
 | Material | Jaspe gris et brun |
-| Site | Crete (provenance unknown) |
+| Site | Crete (exact provenance unrecorded) |
 | Site code | CR |
 | Museum | Coll. Met. 181 |
-| CMS reference | CMS II, 2, 296 |
+| CMS reference | CMS IV, 137 |
 | Edition / page ref | CMS IV, 137. |
 | Transcription confidence | HIGH |
 | Review status | SOURCE_BACKED |

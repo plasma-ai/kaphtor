@@ -12,7 +12,7 @@ confidence_score: 0.7
 reading: "buṭnu"
 attestations: ["HT8b", "HT15", "HT16", "HT20", "HT26b", "HT56a", "HT98b", "HT103", "HT123+124b", "HTW231b", "HTWa1021", "HTWb229", "HTWc3009", "HTWc3013", "HTWc3020", "PSIZa1", "KHWc2056", "KHWc2057", "KHWc2058", "KHWc2059", "KHWc2060", "KHWc2061", "KHWc2062", "KHWc2091", "KHWc2092", "KHWc2097", "KHWc2109", "KHWc2117"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # *188
@@ -43,7 +43,7 @@ updated: 2026-12-07T02:51:06Z
 
 HT 123+124b, damaged, has three forms: \*188-\*308 11, \*188 1 and \*188-DU 10, quantities with no recoverable relation. \*308, pressed oil, also follows OLIV on HT 123+124a. \*188 stands with VIN on HT 98b, on the Khania roundels, and on damaged pithos fragment PSI Za 1 (= PSE Zb 1, \*188-DU-SE\[ with DU and SE doubtful; excluded as a -DU anchor). It is counted alone, 13 on HT 103, and owed, KI-RO 400 on HT 15, as Knossos books its terebinth, ki-ta-no, by a-pu-do-si 'delivery' and o-pe-ro 'deficit' (KN Ga 1530, Ga 1532; DMic I, s.v. ki-ta-no).
 
-buṭnu, a Pistacia product: Heb. boṭnîm 'pistachio nuts' (Gen 43:11; HALOT 121), Akk. buṭnu 'terebinth' (CAD B 358), Arb. buṭm 'terebinth, its fruit' (Lane 219). Ebla writes the word bù-da-ma-tim and GIŠ.EŠ₁₁ = buₓ-du-du 'pistachio' (GlOS 1, 131), and has bu₃-du-du as a name (Pagan 1998, row 1278). The pistachio is Akk. buṭumtu, buṭdumtu, Mari bu-du-um-ti (CAD B 359): \*188-DU writes the dental as a phonetic complement. Mari sends the nuts as a gift, 'pears and pistachio nuts of GN' (ARM 4 42:18; CAD B 359), as Jacob sends boṭnîm to Egypt.
+buṭnu, a Pistacia product: Heb. boṭnîm 'pistachio nuts' (Gen 43:11; HALOT 121), Akk. buṭnu 'terebinth' (CAD B 358), Arb. buṭm 'terebinth, its fruit' (Lane 219). Ebla writes the word bù-da-ma-tim and GIŠ.EŠ₁₁ = buₓ-du-du 'pistachio' (GlOS 1, 131), and has bu₃-du-du as a name (Pagan 1998, row 1278). The pistachio is Akk. buṭumtu, budumtu, Mari bu-du-um-ti (CAD B 359): \*188-DU writes the dental as a phonetic complement. Mari sends the nuts as a gift, 'pears and pistachio nuts of GN' (ARM 4 42:18; CAD B 359), as Jacob sends boṭnîm to Egypt.
 
 \*86, a ship in Uchitel's reading of the sign (2016b, 9), is joined to \*188 on ten Khania roundels, HT 8b and HT 26b: a consignment of it by sea. Rival: Uchitel takes the sign itself for a ship's load, heading the shipment list on the reverse of HT 123 (Uchitel 2016b, 9, 14); a load would not be counted without the ship, owed, or joined to \*308.
 

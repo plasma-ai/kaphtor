@@ -42,7 +42,7 @@ updated: 2026-12-07T17:00:05Z
 
 | Language | Citation |
 |---|---|
-| Ugaritic | šd (I–II) 'open field, stretch of cultivated land, measured plot' (DULAT pp. 795–798, SED 1804) |
+| Ugaritic | šd (I–II) 'open field, stretch of cultivated land, measured plot' (DULAT 795–798, SED 1804) |
 | Hebrew | śādeh 'field, land' (HALOT 1307) |
 
 ## Symmetric multi-family rivals
@@ -60,6 +60,6 @@ updated: 2026-12-07T17:00:05Z
 
 ## Notes
 
-Knossos four-sided bar CHIC_049, face gamma (X 034-056 6,400, the largest word-labeled count in the corpus), unprefixed counterpart to the nine-seal formula 057-034-056 (da\*-su-du). Weak point: u in the first syllable against syllabic Ugaritic ša-du-ú. One attestation.
+Knossos four-sided bar CHIC_049, face gamma (X 034-056 6,400, HM 1286—the largest word-labeled count in the corpus), unprefixed counterpart to the ten-seal formula 057-034-056 (da\*-su-du); first-syllable u contrasts with syllabic Ugaritic ša-du-ú. One attestation.
 
 <!-- END kaphtor:record -->

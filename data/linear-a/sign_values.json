@@ -2531,14 +2531,21 @@
           "consonant": "ḥ",
           "vowel": "i",
           "evidence": [
-            "Second value of the same sign, not a rival: *21F-*118 ḥiṭṭa 'wheat' (KH 88, ZA 5a)"
+            "The one H-sign, its vowel set by the word: *21F-*118 ḥiṭṭa 'wheat' (KH 88, ZA 5a); inside the oil ligature OLE+*21F, A 611, twice on TY 3a after OLE+KI kīnu, ḥilb 'fat', the best of the oil (Num 18:12; HALOT 315; see OLE+QIf)"
           ]
         },
         {
           "consonant": "ḫ",
           "vowel": "a",
           "evidence": [
-            "Second value of the same sign, not a rival: A-SE-TU-*21F Aštuḫḫa (PH 2), U-NU-*21F Unuḫu (HT 26a)"
+            "The one H-sign, its vowel set by the word: A-SE-TU-*21F Aštuḫḫa (PH 2)"
+          ]
+        },
+        {
+          "consonant": "ḫ",
+          "vowel": "u",
+          "evidence": [
+            "The one H-sign, its vowel set by the word: U-NU-*21F Unuḫu (HT 26a)"
           ]
         }
       ],
@@ -2550,7 +2557,7 @@
         "*21F-*118 = ḥiṭṭa \"wheat\" (KH 88 before figs; ZA 5a with wine), if *118 = ṭa",
         "A-SE-TU-*21F = Aštuḫḫa \"Female\" (PH 2), Hurrian ḫ: Nuzi ᶠAš-du-uḫ-ḫa-a-a (NPN 37)"
       ],
-      "note": "An optional H-sign covering h, ḥ and ḫ, as cuneiform's Ḫ-series writes West Semitic ḥ and ḫ alike. Its vowel follows the word: ḥi in *21F-*118 ḥiṭṭa, as Egyptian group writing spells that word with an a-sign (Hoch 1994, 85, no. 104), and none in NA-*21F-NE-MI-NA naḫnemina. H is ordinarily unwritten, as in Linear B, where a₂ (ha) is optional: pa-we-a 33 times, pa-we-a₂ 5. Linear B keeps *21 as the syllable qi and as the sheep ideograms. Salgarella suggests that the qi of Minoan-looking men's names, drawn with three strokes in a-qi-ru (KN Ce 50.1a) and qi-ta-ro (KN Dk(1) 936), and with two in a-qi-ro (KN Da 1123), the same name adapted to Greek, may be a remnant of the female sign's syllabic use in Linear A (Salgarella 2020, 214, 244, 265–66, 279). Standing alone with a numeral, *21F is the logogram OVISf (ewe): HT 132, ZA 9, ZA 26a. No word is yet attested both with and without *21F. Scribes appear to have begun writing it inside words in Late Minoan I. Every dated document that does so belongs to that period, at Haghia Triada, Khania, Zakros and Arkhanes. PH 2, from Phaistos, is of unknown context and carries no date. Rival: qi, the Linear B value, as Davis transcribes the sign inside words: qi-*118 (KH 88, ZA 5, ZA 14), here *21F-*118, and qi-ja-du[ (HT 84), which he sets beside the Linear B man's name qi-ja-to (KN Db 1140.B) and Βίαθθος, a man at Polyrrhenia, an example he calls rather weak (Davis 2026b, 77 n. 282, 117 and n. 445, 155, the Greek after Hitchman 2006, 83).",
+      "note": "An optional H-sign covering h, ḥ and ḫ, as cuneiform's Ḫ-series writes West Semitic ḥ and ḫ alike. Its vowel follows the word: a in ṭuhārīna, ḫatun and Yāh; i in *21F-*118 ḥiṭṭa, which Egyptian group writing spells with an a-sign (Hoch 1994, 85, no. 104), and in ḥilb, written inside the oil ligature OLE+*21F on TY 3a; u in Unuḫu; none in NA-*21F-NE-MI-NA naḫnemina. No word yet gives e. H is ordinarily unwritten, as in Linear B, where a₂ (ha) is optional: pa-we-a 33 times, pa-we-a₂ 5. Linear B keeps *21 as the syllable qi and as the sheep ideograms. Salgarella suggests that the qi of Minoan-looking men's names, drawn with three strokes in a-qi-ru (KN Ce 50.1a) and qi-ta-ro (KN Dk(1) 936), and with two in a-qi-ro (KN Da 1123), the same name adapted to Greek, may be a remnant of the female sign's syllabic use in Linear A (Salgarella 2020, 214, 244, 265–66, 279). Standing alone with a numeral, *21F is the logogram OVISf (ewe): HT 132, ZA 9, ZA 26a. No word is yet attested both with and without *21F. Scribes appear to have begun writing it inside words in Late Minoan I. Every dated document that does so belongs to that period, at Haghia Triada, Khania, Zakros and Arkhanes. PH 2, from Phaistos, is of unknown context and carries no date. Rival: qi, the Linear B value, as Davis transcribes the sign inside words: qi-*118 (KH 88, ZA 5, ZA 14), here *21F-*118, and qi-ja-du[ (HT 84), which he sets beside the Linear B man's name qi-ja-to (KN Db 1140.B) and Βίαθθος, a man at Polyrrhenia, an example he calls rather weak (Davis 2026b, 77 n. 282, 117 and n. 445, 155, the Greek after Hitchman 2006, 83).",
       "linear_b": {
         "sign_number": "B 21",
         "value": "qi",
@@ -3456,7 +3463,7 @@
       "embedded_count": 0,
       "compound_forms": [
         "*401+RU (×7, Khania)",
-        "*401+RO (×3, KH31/KH91/MI2)",
+        "*401+RA (×5, KH31/KH91/MI2, KNZg57a twice)",
         "*401+*304 (×2, HT33/KH12)",
         "*401+[ ] (×3, broken complement)"
       ],
@@ -3730,12 +3737,10 @@
       "commodity": "KIŠŠANU",
       "gloss": "bean, legume (food commodity in ration allocations)",
       "root": "k-š-n",
-      "semitic_term": "*kiššanu (Akkadian, CAD K 454)",
+      "semitic_term": "*kiššanu (Akkadian, CAD K 456)",
       "standalone_count": 4,
       "embedded_count": 0,
-      "compound_forms": [
-        "*316+KI (×2, KHWa1001/1002 Khania nodules)"
-      ],
+      "compound_forms": [],
       "sites": [
         "Khania",
         "Phaistos"
@@ -3743,7 +3748,7 @@
       "confidence": 0.25,
       "tier": 1,
       "status": "SPECULATIVE",
-      "note": "Commodity ideogram *316 (6 att., Khania + Phaistos). KI complement on nodules KHWa1001/1002 gives initial syllable /ki/. On KH91, positioned between VIN (wine) and NI (figs) in a rations list alongside GRA and *401+RU/RO—food commodity context. On PH1a, allocated to named individuals with CYP. Akkadian kiššanu 'bean' (CAD K 454); no Hebrew or Ugaritic reflexes confirmed.",
+      "note": "Commodity ideogram *316 (4 att., KH91, PH1a twice, PH8b). The nodules KHWa1001/1002, once read *316+KI, write A-KI-DA-RO (GORILA III 104), and their large sign has the frame of *317. On KH91, positioned between VIN (wine) and NI (figs) in a rations list alongside GRA and *401+RU/RO—food commodity context. On PH1a, allocated to named individuals with CYP. Akkadian kiššanu, a leguminous plant (CAD K 456); no Hebrew or Ugaritic reflexes confirmed.",
       "sign_number": "*316"
     },
     "SI+SE": {

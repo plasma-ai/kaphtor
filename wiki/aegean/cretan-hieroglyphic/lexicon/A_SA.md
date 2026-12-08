@@ -65,15 +65,15 @@ updated: 2026-12-07T03:27:58Z
 | [[wiki/aegean/cretan-hieroglyphic/inscriptions/SAM/CHIC_137\|CHIC_137]] | Samothrace |  |  | a | `042-019` |
 | [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_179\|CHIC_179]] | Knossos |  |  | alpha | `042-019 \|` |
 | [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_201\|CHIC_201]] | Crete (provenance uncertain) |  |  | α | `X 042-019-•-•` |
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/ARKH/CHIC_202\|CHIC_202]] | Archanes |  |  | α | `042-019` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/ARKH/CHIC_202\|CHIC_202]] | Archanes (Phourni) |  |  | α | `042-019` |
 | [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_203\|CHIC_203]] | Knossos |  |  | α | `042-019` |
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_205\|CHIC_205]] | Crete (provenance unknown) |  |  | α1 | `X 042-019` |
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/ARKH/CHIC_251\|CHIC_251]] | Archanes |  |  | beta | `042-019` |
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/ARKH/CHIC_252\|CHIC_252]] | Archanes |  |  | beta | `042-019` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_205\|CHIC_205]] | Crete (exact provenance unrecorded) |  |  | α1 | `X 042-019` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/ARKH/CHIC_251\|CHIC_251]] | Archanes (Phourni) |  |  | beta | `042-019` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/ARKH/CHIC_252\|CHIC_252]] | Archanes (Phourni) |  |  | beta | `042-019` |
 | [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_292\|CHIC_292]] | Gouves |  |  | alpha | `042-019` |
 | [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_313\|CHIC_313]] | Moni Odigitria |  |  | alpha | `042-019` |
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/ARKH/CHIC_315\|CHIC_315]] | Archanes |  |  | I | `042-019` |
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CR_S_1_1_007\|CR_S_1_1_007]] | CR |  |  | base | `042-019` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/ARKH/CHIC_315\|CHIC_315]] | Archanes (Phourni) |  |  | I | `042-019` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CR_S_1_1_007\|CR_S_1_1_007]] | Crete (provenance unknown) |  |  | base | `042-019` |
 
 ## Notes
 

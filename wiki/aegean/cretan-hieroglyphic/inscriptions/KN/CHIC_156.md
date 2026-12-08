@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_156
-title: "CHIC_156 — Clay pellet #156"
+title: "CHIC_156—Clay pellet #156"
 desc: "Cretan Hieroglyphic inscription CHIC_156 (Boulette (I)), Knossos, [MM II]."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "kn"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T17:00:05Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_156 — Clay pellet #156
+# CHIC_156—Clay pellet #156
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/_index|..]]
 
@@ -35,7 +35,7 @@ updated: 2026-12-07T17:00:05Z
 | Date | \[MM II\] |
 | Museum | HM 107 |
 | CMS reference | CMS II, 8, 74 |
-| Edition / page ref | CMS II, 8, 74. |
+| Edition / page ref | SM I, P. 51 b. |
 | Transcription confidence | MEDIUM |
 | Review status | SOURCE_BACKED |
 
@@ -56,13 +56,14 @@ updated: 2026-12-07T17:00:05Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: X 009-056-061 |
 | Words | I\*-DU-T\* |
-| Notes | Establishes a cross-media incised-to-stamped identity with Knossos nodule CHIC_018 and links the same clay boulette to prosopographical partner CHIC_139 (i\*-ru-ra-pi\*). |
+| Gloss | i\*-du-t\* (personal name Yidu-t, matching Linear A HT 104 I-DU-TI) |
+| Notes | Establishes a cross-media incised-to-stamped identity with Knossos nodule CHIC_018 and links the same clay boulette to prosopographical partner CHIC_139 (i\*-ru-ra-pi\*). Rival: Akkadian idū / idātu 'wages, hire' (CAD I/J 16). |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/I_DU_T\|I\*-DU-T\*]] | `009-056-061` | Tier 1 (SPECULATIVE) | personal name Yidu with -t suffix (matching Linear A HT 104 I-DU-TI), or 'wages, hire, share' (Akk. idū/idātu) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/I_DU_T\|I\*-DU-T\*]] | `009-056-061` | Tier 1 (SPECULATIVE) | Yidu-t (personal name, matching Linear A HT 104 I-DU-TI) |
 
 ## Apparatus
 

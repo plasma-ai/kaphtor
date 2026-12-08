@@ -1,8 +1,8 @@
 ---
 name: wiki/linear-a/words/C/CAPm_plus_KU
 title: "CAPm+KU"
-desc: "(logogram): KU-qualified he-goat (AB 22m with KU). Lexicon, SPECULATIVE (tier 1)."
-tags: ["linear-a", "word", "tier-1", "commodity", "ligature", "livestock", "logogram"]
+desc: "(logogram): he-goat of the KU kind (CAPm with KU). Lexicon, SPECULATIVE (tier 1)."
+tags: ["linear-a", "word", "tier-1", "commodity", "hapax", "ligature", "livestock", "logogram"]
 kind: "word"
 form: "CAPm+KU"
 datasets: ["lexicon"]
@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "(logogram)"
 created: 2026-11-12T00:26:03Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # CAPm+KU
@@ -32,29 +32,37 @@ updated: 2026-12-07T02:51:06Z
 | Field | Value |
 |---|---|
 | Reading | (logogram) |
-| Meaning | KU-qualified he-goat (AB 22m with KU) |
+| Meaning | he-goat of the KU kind (CAPm with KU) |
 | Language layer | logogram |
-| Tags | commodity, ligature, livestock, logogram |
+| Tags | commodity, hapax, ligature, livestock, logogram |
 | Semantic field | commodity |
 
 ### Note
 
-AB 22m (he-goat) with AB 81 (KU; A 513), twice on Phaistos livestock tablet PH(?) 31a (.1 \]RU CAPm+KU 1; .5 KU-RO CAPm+KU 1, beside \*21M 5 rams and \*21F 3\[ ewes; Salgarella 2020, 118). Matches the he-goat element of GRA+CAPm (HT 115a) qualified by KU, whose specific livestock sense remains open. Two tokens on one tablet.
+PH 31a enters CAPm+KU 1 twice: on .2 it follows \]RU, and on .4 KU-RO, with rams 5 and ewes 3\[ next (GORILA I 319; Schoep 2002, 123). On face b GORILA's note reads .4 as perhaps opening with the same sign and 1, a token Schoep stars (2002, 121, 123).
 
-### Cognates
+A 513 is an analytic juxtaposition with KU second (Salgarella 2020, 87–88). KU joins the he-goat and the ox (A 521 on HT 34.6), SI the sheep and the pig, and Schoep takes each rider as 'a characteristic both species have in common' (2002, 120–121). The he-goat stands beside GRA on HT 115a as well, GRA+CAPm.
 
-| Language | Comparison |
-|---|---|
-| Linear B | CAPm (he-goat; cf. CAP+E on PY Cn 418) |
+Rival: an age class, as Killen reads ne and pa beside the Linear B livestock signs (Schoep 2002, 120 n. 105).
+
+Weak point: no text spells out what KU marks, and the tablet's findspot is uncertain (Schoep 2002, 120 n. 108).
+
+Two entries, on PH 31a.
 
 ### Source
 
-di Mino; GORILA I; SigLA; Salgarella 2020
+di Mino; GORILA I; Salgarella 2020; Schoep 2002
 
 ## Attestations
 
 | Document | Site | Support | Translation |
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/PH/PH/PH_q_31a\|PH(?)31a]] | Phaistos | Tablet | incomplete |
+
+## In translations
+
+| Document | Reading there | Gloss there | Confidence |
+|---|---|---|---|
+| [[wiki/linear-a/inscriptions/PH/PH/PH_q_31a\|PH(?)31a]] |  | he-goat of the KU kind (CAPm with KU): 1 on .2, 1 on .4 | SPECULATIVE |
 
 <!-- END kaphtor:record -->

@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_307
-title: "CHIC_307 — Four-sided prism #307"
+title: "CHIC_307—Four-sided prism #307"
 desc: "Cretan Hieroglyphic inscription CHIC_307 (Prisme à 4 faces (S)), Malia, date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "ma"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Malia"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-05T20:16:48Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_307 — Four-sided prism #307
+# CHIC_307—Four-sided prism #307
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/_index|..]]
 
@@ -31,8 +31,9 @@ updated: 2026-12-05T20:16:48Z
 | Category / layer | sceaux |
 | Material | Stéatite noire tachée de vert |
 | Site | Malia |
-| Site code | &lt;MA&gt; |
-| Museum | HM/Coll. G. — |
+| Site code | MA |
+| Museum | Coll. part. ? (Photos et dessins Chapouthier) |
+| CMS reference | CMS •, • |
 | Edition / page ref | CMS •, •. |
 | Transcription confidence | MEDIUM |
 | Review status | SOURCE_BACKED |

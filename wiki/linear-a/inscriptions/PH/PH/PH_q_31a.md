@@ -11,7 +11,7 @@ period: ""
 translation: "incomplete"
 words: ["*21F", "*21M", "CAPm+KU", "KU-PA₃-NU", "KU-RO", "MA-DI", "PA-TA-DA", "SUS+SI+RE"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # PH(?)31a
@@ -73,27 +73,28 @@ Unicode (Linear A block):
 
 **SPECULATIVE**, incomplete (status: incomplete).
 
-> \[…\] \]A\[…\] \]RU: goat (CAPm+KU) 1; Maʾdi: ram 1; ewe\[…\] \]-NE 1; Kubānu: pig (SUS+SI+RE) 1; Patada\[…\] \]1. Total: goat (CAPm+KU) 1; rams 5; ewes 3.
+> \[…\] \]A\[…\] \]RU: he-goat of the KU kind (CAPm+KU) 1; Maʾdi: ram 1; ewe\[…\] \]-NE 1; Kubānu: pig for meat (SUS+SI+RE) 1; Patada\[…\] \]1. Total: he-goat of the KU kind (CAPm+KU) 1; rams 5; ewes 3.
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
-| [[wiki/linear-a/words/C/CAP\|CAP]] |  | goat (livestock logogram) | CANDIDATE | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/C/CAPm_plus_KU\|CAPm+KU]] |  | he-goat of the KU kind (CAPm with KU): 1 on .2, 1 on .4 | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/M/MA_DI\|MA-DI]] | Maʾdi | place name: a unit of men and livestock in the HT rosters | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/star/star21M\|\*21M]] |  | ram (livestock logogram) | PROBABLE | PROBABLE (lexicon) |
 | [[wiki/linear-a/words/star/star21F\|\*21F]] |  | ewe (livestock logogram, standing alone before a numeral) | PROBABLE | PROBABLE (lexicon) |
 | [[wiki/linear-a/words/K/KU_PA3_NU\|KU-PA₃-NU]] | Kubānu | devotee of Kubaba (Kubaba + -ān-), personal name or title | PROBABLE | PROBABLE (lexicon) |
-| [[wiki/linear-a/words/S/SUS\|SUS]] |  | pig (livestock logogram) | PROBABLE | PROBABLE (lexicon) |
+| [[wiki/linear-a/words/S/SUS_plus_SI_plus_RE\|SUS+SI+RE]] | šiʾr | pig for meat (SUS with SI and RE): 1 | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/P/PA_TA_DA\|PA-TA-DA]] | Patada | personal name | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/K/KU_RO\|KU-RO]] | kull | total, sum (accounting term) | CONFIRMED | CONFIRMED (lexicon) |
 
 ### Notes
 
-The top and the left side are broken. GORILA prints PA-TA-DA\[ (I 319); the edge beside DA looks original on the photograph and drawing. The final 3 stands at a chipped corner.
+The top and the left side are broken. GORILA prints PA-TA-DA\[ (I 319); the edge beside DA looks original on the photograph and drawing. The final 3 stands at a chipped corner. CAPm+KU stands on .2 and .4, SUS+SI+RE on .3 (GORILA I 319; Schoep 2002, 123).
 
 ### Source
 
-- di Mino: CAP, MA-DI, \*21M, \*21F, KU-PA₃-NU, SUS, PA-TA-DA, KU-RO
+- di Mino: CAPm+KU, MA-DI, \*21M, \*21F, KU-PA₃-NU, SUS+SI+RE, PA-TA-DA, KU-RO
 - GORILA: PH(?)31a
+- Schoep 2002: CAPm+KU
 
 ## Lexicon words citing this document
 

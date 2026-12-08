@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_113
-title: "CHIC_113 — Four-sided bar #113"
-desc: "Cretan Hieroglyphic inscription CHIC_113 (Barre à 4 faces (Hh)), Malia, MM III."
+title: "CHIC_113—Four-sided bar #113"
+desc: "Cretan Hieroglyphic inscription CHIC_113 (Barre à 4 faces (Hh)), Malia (Palace), MM III."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "ma"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_113"
-site: "Malia"
+site: "Malia (Palace)"
 period: "MM III"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_113 — Four-sided bar #113
+# CHIC_113—Four-sided bar #113
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/_index|..]]
 
@@ -30,10 +30,10 @@ updated: 2026-12-07T03:27:58Z
 | Object type | Barre à 4 faces (Hh) |
 | Category / layer | archives |
 | Material | clay |
-| Site | Malia |
-| Site code | MA |
+| Site | Malia (Palace) |
+| Site code | MA/P |
 | Date | MM III |
-| Museum | HM 1391 |
+| Museum | HM 1390 |
 | Edition / page ref | ÉM, H. 22. |
 | Transcription confidence | HIGH |
 | Review status | SOURCE_BACKED |
@@ -58,7 +58,7 @@ updated: 2026-12-07T03:27:58Z
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/KI_KI_RU\|KI-KI-RU]] | `016-016-077` | Tier 1 (SPECULATIVE) | talent (weight unit) or loaf, embedded in a longer Malia sequence |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/U_TI\|U\*-TI\*]] | `012-050` | Tier 1 (SPECULATIVE) | span, half cubit (or personal name Utti) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/U_TI\|U\*-TI\*]] | `012-050` | Tier 1 (SPECULATIVE) | span, half cubit |
 
 ## Apparatus
 

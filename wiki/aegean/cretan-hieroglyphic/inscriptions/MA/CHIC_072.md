@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_072
-title: "CHIC_072 — Medallion #072"
-desc: "Cretan Hieroglyphic inscription CHIC_072 (Medaillon (He)), Malia, MM II."
+title: "CHIC_072—Medallion #072"
+desc: "Cretan Hieroglyphic inscription CHIC_072 (Médaillon (He)), Malia (Quartier Mu), MM II."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "ma"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_072"
-site: "Malia"
+site: "Malia (Quartier Mu)"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_072 — Medallion #072
+# CHIC_072—Medallion #072
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/_index|..]]
 
@@ -27,11 +27,11 @@ updated: 2026-12-07T03:27:58Z
 | ID | CHIC_072 |
 | CHIC number(s) | #072 |
 | Common name | Medallion #072 |
-| Object type | Medaillon (He) |
+| Object type | Médaillon (He) |
 | Category / layer | archives |
 | Material | clay |
-| Site | Malia |
-| Site code | MA |
+| Site | Malia (Quartier Mu) |
+| Site code | MA/M |
 | Date | MM II |
 | Museum | HM 1654 |
 | Edition / page ref | Mu I, 8. |
@@ -56,6 +56,7 @@ updated: 2026-12-07T03:27:58Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: 011-038-029 |
 | Words | I\*-JA-TE\* |
+| Gloss | i\*-ja-te\* (exact 3-syllable match to Linear A Phaistos vessel PH Zb 4 I-JA-TE; 'of the island' or Ug. ḥyt 'life', DULAT 377) |
 | Notes | Direct Malia Quartier Mu &lt;-&gt; Phaistos Linear A exact 3-syllable word bridge. Primary-plate caveat (CHIC p. 129): 011-038-029̣ &gt;&lt; has 029 dotted ('-030 moins vraisemblable') and open direction. |
 
 ## Lexicon entries attested

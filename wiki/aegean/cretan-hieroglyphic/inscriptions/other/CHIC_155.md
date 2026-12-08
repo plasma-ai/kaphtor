@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_155
-title: "CHIC_155 — Pendules #155"
-desc: "Cretan Hieroglyphic inscription CHIC_155 (Pendules (I)), Agia Triada, [MM III]."
+title: "CHIC_155—Pendules #155"
+desc: "Cretan Hieroglyphic inscription CHIC_155 (Pendules (I)), Hagia Triada, [MM III]."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "other"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_155"
-site: "Agia Triada"
+site: "Hagia Triada"
 period: "[MM III]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-05T20:16:48Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_155 — Pendules #155
+# CHIC_155—Pendules #155
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/_index|..]]
 
@@ -30,12 +30,12 @@ updated: 2026-12-05T20:16:48Z
 | Object type | Pendules (I) |
 | Category / layer | empreintes |
 | Material | clay |
-| Site | Agia Triada |
+| Site | Hagia Triada |
 | Site code | HT |
 | Date | \[MM III\] |
 | Museum | HM 556 (1-4), 599, 600 |
 | CMS reference | CMS II, 6, • |
-| Edition / page ref | CMS II, 6, •. |
+| Edition / page ref | Levi 25-26, 2. |
 | Transcription confidence | MEDIUM |
 | Review status | SOURCE_BACKED |
 
@@ -53,7 +53,7 @@ updated: 2026-12-05T20:16:48Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/MA_RI\|MA-RI\*]] | `054-010` | Tier 1 (SPECULATIVE) | Mari (place name) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/MA_010\|MA-&#91;010&#93;]] | `054-010` | Tier 0 (UNASSIGNED) | unassigned Hagia Triada clay sealing legend (bare stem of CHIC_267 054-010-054) |
 
 ## Source
 

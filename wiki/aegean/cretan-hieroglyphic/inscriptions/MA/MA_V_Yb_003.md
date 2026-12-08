@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/MA/MA_V_Yb_003
-title: "MA_V_Yb_003 — MA/V Yb 03"
+title: "MA_V_Yb_003—MA/V Yb 03"
 desc: "Cretan Hieroglyphic inscription MA_V_Yb_003 (Amphora handle (MASM 93.0540.28)), Malia, Town, date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "ma"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Malia, Town"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T17:00:05Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# MA_V_Yb_003 — MA/V Yb 03
+# MA_V_Yb_003—MA/V Yb 03
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/_index|..]]
 

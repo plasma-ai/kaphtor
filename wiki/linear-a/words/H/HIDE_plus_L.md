@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-a/words/H/HIDE_plus_L
 title: "HIDE+L"
-desc: "(logogram): hide (AB 180) with L (A 709) size or grade sign. Lexicon, SPECULATIVE (tier 1)."
+desc: "(logogram): hide of the L size (HIDE with L). Lexicon, SPECULATIVE (tier 1)."
 tags: ["linear-a", "word", "tier-1", "commodity", "hapax", "hide", "ligature", "logogram", "metrology"]
 kind: "word"
 form: "HIDE+L"
@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "(logogram)"
 created: 2026-11-12T00:26:03Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # HIDE+L
@@ -32,18 +32,26 @@ updated: 2026-12-07T02:51:06Z
 | Field | Value |
 |---|---|
 | Reading | (logogram) |
-| Meaning | hide (AB 180) with L (A 709) size or grade sign |
+| Meaning | hide of the L size (HIDE with L) |
 | Language layer | logogram |
 | Tags | commodity, hapax, hide, ligature, logogram, metrology |
 | Semantic field | commodity |
 
 ### Note
 
-AB 180 (HIDE) with bottom-right A 709 (L; A 603) on MA 4a .2 (HIDE+L 120), paired against HIDE+B and HIDE+SA+L in Malia's four-way hide grid (±SA × {B, L}; Salgarella 2020, 121; compare binary hide grading in CAD M/1 376–378). One tablet.
+HIDE+L 120 is the second of four hide entries on MA 4a .1, after TA and HIDE+B 15 and before HIDE+SA+L 53 and HIDE+SA+B 30 (GORILA I 273).
+
+In A 603 the fraction L, A 709, stands where B stands in A 602 (Salgarella 2020, 121). The plain hide comes in B and L, and the hides with SA repeat the pair; the 120 is the largest count on face a.
+
+Rival: L as a part of a single hide, the 120 then a tally of parts.
+
+Weak point: the L rests on GORILA's copy; Corazza et al. list the B hides of MA 4 but no hide with L, and no L standing alone (2021, 2, Table 1).
+
+One tablet.
 
 ### Source
 
-di Mino; GORILA I; SigLA; Salgarella 2020; Corazza et al. 2021; CAD M/1
+di Mino; GORILA I; Salgarella 2020; Corazza et al. 2021
 
 ## Attestations
 
@@ -55,6 +63,6 @@ di Mino; GORILA I; SigLA; Salgarella 2020; Corazza et al. 2021; CAD M/1
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/MA/MA/MA4a\|MA4a]] | (logogram) | hide (AB 180) with L (A 709) sub-unit weight/size or grade rider (A 603) | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/MA/MA/MA4a\|MA4a]] |  | hide of the L size (HIDE with L): 120 | SPECULATIVE |
 
 <!-- END kaphtor:record -->

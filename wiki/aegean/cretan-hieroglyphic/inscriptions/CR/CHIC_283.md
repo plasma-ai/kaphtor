@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_283
-title: "CHIC_283 — Four-sided prism #283"
-desc: "Cretan Hieroglyphic inscription CHIC_283 (Prisme à 4 faces (S)), Crete (provenance unknown), date unspecified."
+title: "CHIC_283—Four-sided prism #283"
+desc: "Cretan Hieroglyphic inscription CHIC_283 (Prisme à 4 faces (S)), Crete (exact provenance unrecorded), date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "cr"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_283"
-site: "Crete (provenance unknown)"
+site: "Crete (exact provenance unrecorded)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_283 — Four-sided prism #283
+# CHIC_283—Four-sided prism #283
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/_index|..]]
 
@@ -30,10 +30,10 @@ updated: 2026-12-07T03:27:58Z
 | Object type | Prisme à 4 faces (S) |
 | Category / layer | sceaux |
 | Material | Jaspe vert |
-| Site | Crete (provenance unknown) |
+| Site | Crete (exact provenance unrecorded) |
 | Site code | CR |
-| Museum | HM 1938.793 |
-| CMS reference | CMS II, Suppl. 1, • |
+| Museum | AM 1938.793 |
+| CMS reference | CMS VI, • |
 | Edition / page ref | CMS VI, •. |
 | Transcription confidence | HIGH |
 | Review status | SOURCE_BACKED |
@@ -54,7 +54,7 @@ updated: 2026-12-07T03:27:58Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA_TI\|&#91;044&#93;-TA\*/TI\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/044_ZA\|&#91;044&#93;-ZA]] | `044-005` | Tier 0 (UNASSIGNED) | palatial hard-stone seal and clay-sealing formula |
 
 ## Source

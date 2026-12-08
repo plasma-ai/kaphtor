@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_265
-title: "CHIC_265 — Three-sided prism #265"
-desc: "Cretan Hieroglyphic inscription CHIC_265 (Prisme à 3 faces (S)), Kasteli, date unspecified."
+title: "CHIC_265—Three-sided prism #265"
+desc: "Cretan Hieroglyphic inscription CHIC_265 (Prisme à 3 faces (S)), Kastelli, date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "other"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_265"
-site: "Kasteli"
+site: "Kastelli"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-05T20:16:48Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_265 — Three-sided prism #265
+# CHIC_265—Three-sided prism #265
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/_index|..]]
 
@@ -30,10 +30,10 @@ updated: 2026-12-05T20:16:48Z
 | Object type | Prisme à 3 faces (S) |
 | Category / layer | sceaux |
 | Material | Cornaline blanche |
-| Site | Kasteli |
+| Site | Kastelli |
 | Site code | KASTELI |
 | Museum | AM 1938.796 |
-| CMS reference | CMS •, • |
+| CMS reference | CMS VI, • |
 | Edition / page ref | CMS VI, •. |
 | Transcription confidence | HIGH |
 | Review status | SOURCE_BACKED |

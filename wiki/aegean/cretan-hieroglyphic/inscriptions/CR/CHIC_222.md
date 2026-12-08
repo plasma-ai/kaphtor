@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_222
-title: "CHIC_222 — Three-sided prism #222"
-desc: "Cretan Hieroglyphic inscription CHIC_222 (Prisme a 3 faces (S)), Crete (provenance unknown), date unspecified."
+title: "CHIC_222—Three-sided prism #222"
+desc: "Cretan Hieroglyphic inscription CHIC_222 (Prisme à 3 faces (S)), Crete (provenance uncertain), date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "cr"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_222"
-site: "Crete (provenance unknown)"
+site: "Crete (provenance uncertain)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-05T20:16:48Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_222 — Three-sided prism #222
+# CHIC_222—Three-sided prism #222
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/_index|..]]
 
@@ -27,12 +27,13 @@ updated: 2026-12-05T20:16:48Z
 | ID | CHIC_222 |
 | CHIC number(s) | #222 |
 | Common name | Three-sided prism #222 |
-| Object type | Prisme a 3 faces (S) |
+| Object type | Prisme à 3 faces (S) |
 | Category / layer | sceaux |
 | Material | Pierre dure ? |
-| Site | Crete (provenance unknown) |
-| Site code | CR |
-| Museum | Coll. Met. — |
+| Site | Crete (provenance uncertain) |
+| Site code | CR (?) |
+| Museum | Moulage |
+| CMS reference | CMS XI, 331 |
 | Edition / page ref | CMS XI, 331. |
 | Transcription confidence | MEDIUM |
 | Review status | SOURCE_BACKED |
@@ -49,7 +50,7 @@ updated: 2026-12-05T20:16:48Z
 
 ## Apparatus
 
-Site: CR (?) — uncertain Cretan provenance. Angle brackets in CHIC identifier: known from moulage.; Ou \[alternative sign order in drawings\] &gt;&lt;.; N.B.: Face c manque.
+Site: CR (?)—uncertain Cretan provenance. Angle brackets in CHIC identifier: known from moulage.; Ou \[alternative sign order in drawings\] &gt;&lt;.; N.B.: Face c manque.
 
 ## Source
 

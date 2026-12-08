@@ -1,7 +1,7 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/JA_NA_I
 title: "JA-NA*-I* (038-070-011)"
-desc: "Cretan Hieroglyphic word JA-NA*-I* [038-070-011], Tier 1 SPECULATIVE: 'wine' (Ug. yn), 'eye / spring' (Ug. ʕn), or reversed i*-na*-ja matching Linear A I-NA-JA-PA-QA opening and Ug. /ʕ-n-y/ 'to ans…."
+desc: "Cretan Hieroglyphic word JA-NA*-I* [038-070-011], Tier 1 SPECULATIVE: wine (Ugaritic yn)."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
 form: "JA-NA*-I*"
@@ -31,7 +31,7 @@ updated: 2026-12-07T17:00:05Z
 | CH sequence | `038-070-011` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_038\|CH_038]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_070\|CH_070]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_011\|CH_011]]) |
 | Sign-value basis | 038=ja PROBABLE; 070=na SPECULATIVE; 011=i SPECULATIVE |
 | Proposed reading | yayn / ʕayn (rev. i\*-na\*-ja) |
-| Meaning | 'wine' (Ug. yn), 'eye / spring' (Ug. ʕn), or reversed i\*-na\*-ja matching Linear A I-NA-JA-PA-QA opening and Ug. /ʕ-n-y/ 'to answer; praise' |
+| Meaning | wine (Ugaritic yn) |
 | Root | w-y-n / ʕ-y-n / ʕ-n-y |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.25) |
 | Semantic field | commodity / ritual |
@@ -65,6 +65,6 @@ I-NA-JA-PA-QA (reversed opening).
 
 ## Notes
 
-Crisp green jasper round signet (Met. Mus. 26.31.169, CMS XII, 101, CHIC 1996, 216). Both bidirectional readings yield Semitic candidates (forward yn 'wine' / ʕn 'spring'; reversed I\*-NA\*-JA echoing Linear A I-NA-JA-PA-QA), but short y-n/n-y is heavily saturated in Luwian and Egyptian. One attestation.
+Green jasper round signet CHIC_183 (X 038-070-011 &gt;&lt;, Met. Mus. 26.31.169, CMS XII, 101; CHIC 1996, 216). Matches Ugaritic yn 'wine' (DULAT 954–956; Heb. yayin, HALOT 409–410). Rival: Ugaritic ʕn 'eye, spring' (DULAT 165–166), or reversed i\*-na\*-ja (/ʕ-n-y/ 'to answer; praise', DULAT 169–170; compare Linear A I-NA-JA-PA-QA). One attestation.
 
 <!-- END kaphtor:record -->

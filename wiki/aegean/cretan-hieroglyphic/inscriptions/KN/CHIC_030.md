@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_030
-title: "CHIC_030 — Medallion #030"
+title: "CHIC_030—Medallion #030"
 desc: "Cretan Hieroglyphic inscription CHIC_030 (Médaillon (He)), Knossos, [MM II]."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "kn"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-05T20:16:48Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_030 — Medallion #030
+# CHIC_030—Medallion #030
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/_index|..]]
 

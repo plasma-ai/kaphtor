@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_038
-title: "CHIC_038 — Medallion #038"
+title: "CHIC_038—Medallion #038"
 desc: "Cretan Hieroglyphic inscription CHIC_038 (Médaillon (He)), Knossos, [MM II]."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "kn"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_038 — Medallion #038
+# CHIC_038—Medallion #038
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/_index|..]]
 
@@ -55,14 +55,15 @@ updated: 2026-12-07T03:27:58Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | a: 019-077-029 \| b: 057-013-049 |
-| Words | SA-RU-TE\*, DA\*-RA\*-TA\* |
+| Words | SA-RU-TE\*, DA\*-RA-TA\* |
+| Gloss | a: sa-ru-te\* ('kingship, queenship, sovereignty, royal estate', Semitic -ūt abstract \*ŝarrūt- / Akk. šarrūtu, forming a/i minimal pair with LA Juktas IO Za 14/15 SI-RU-TE šīrūt 'hymnody') \| b: da\*-ra-ta\* ('bran, chaff', Ug. drt, DULAT 280) |
 | Notes | Cleanest blind Ventris crossword semantic payoff in extended speculative set. Primary-plate verification (CHIC p. 91): 100% clean, zero dotted signs on both faces (a: X 019-077-029; b: X 057-013-049 X 057-069-070 110). |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_RA_TA\|DA\*-RA\*-TA\*]] | `057-013-049` | Tier 1 (SPECULATIVE) | bran, chaff (a counted commodity on Knossos accounts) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_RA_TA\|DA\*-RA-TA\*]] | `057-013-049` | Tier 1 (SPECULATIVE) | bran, chaff (a counted commodity on Knossos accounts) |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/SA_RU_TE\|SA-RU-TE\*]] | `019-077-029` | Tier 1 (SPECULATIVE) | kingship, queenship, or royal estate (Semitic -ūt abstract) |
 
 ## Apparatus

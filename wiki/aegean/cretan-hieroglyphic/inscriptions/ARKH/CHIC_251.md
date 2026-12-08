@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/ARKH/CHIC_251
-title: "CHIC_251 — Gable seal #251"
-desc: "Cretan Hieroglyphic inscription CHIC_251 (Gable (S)), Archanes, date unspecified."
+title: "CHIC_251—Gable seal #251"
+desc: "Cretan Hieroglyphic inscription CHIC_251 (« Gable » (S)), Archanes (Phourni), date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "arkh"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_251"
-site: "Archanes"
+site: "Archanes (Phourni)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_251 — Gable seal #251
+# CHIC_251—Gable seal #251
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/ARKH/_index|..]]
 
@@ -27,12 +27,12 @@ updated: 2026-12-07T03:27:58Z
 | ID | CHIC_251 |
 | CHIC number(s) | #251 |
 | Common name | Gable seal #251 |
-| Object type | Gable (S) |
+| Object type | « Gable » (S) |
 | Category / layer | sceaux |
-| Material | Stéatite verte. ▲ |
-| Site | Archanes |
+| Material | Stéatite verte |
+| Site | Archanes (Phourni) |
 | Site code | ARKH |
-| Museum | HM 1938.928 |
+| Museum | AM 1938.928 |
 | CMS reference | CMS VI, • |
 | Edition / page ref | CMS VI, •. |
 | Transcription confidence | HIGH |

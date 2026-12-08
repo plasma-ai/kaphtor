@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_013
-title: "CHIC_013 — Nodule #013"
+title: "CHIC_013—Nodule #013"
 desc: "Cretan Hieroglyphic inscription CHIC_013 (Nodule (Ha)), Knossos, [MM II]."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "kn"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_013 — Nodule #013
+# CHIC_013—Nodule #013
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/_index|..]]
 

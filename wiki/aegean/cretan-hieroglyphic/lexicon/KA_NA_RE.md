@@ -33,7 +33,7 @@ updated: 2026-12-07T02:51:06Z
 | Proposed reading | Qanāʾil |
 | Meaning | Qanāʾil, 'El has created' (personal name) |
 | Root | q-n-y + ʾil |
-| Proto-Semitic | \*qVnVy- 'acquire, create' |
+| Proto-Semitic | \*qVnVy- (ID K0304) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.25) |
 | Semantic field | personal_name |
 | Language layer / family | Semitic / Semitic |
@@ -43,7 +43,7 @@ updated: 2026-12-07T02:51:06Z
 | Language | Citation |
 |---|---|
 | Phoenician | QNʾL 'Qano-ʾIl, God created' (Krahmalkov 2000, 428; Benz 1972, 266) |
-| Akkadian | Qanā-ilu, Ilu-qanā (Tallqvist, Names 99, 183, as HALOT 60 cites them) |
+| Akkadian | Qanā-ilu, Ilu-qanā (Tallqvist 1914, 99, 183) |
 | Hebrew | אֶלְקָנָה 'God created' (HALOT 60); קנואל (KAI 215) |
 | Ugaritic | qny 'to acquire; to create; to procreate' (DULAT 696); qnmlk, PN (KTU 4.63 I 21; DULAT 695) |
 

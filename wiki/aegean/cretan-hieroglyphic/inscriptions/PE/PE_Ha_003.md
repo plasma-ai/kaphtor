@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_Ha_003
-title: "PE_Ha_003 — PE Ha 003"
+title: "PE_Ha_003—PE Ha 003"
 desc: "Cretan Hieroglyphic inscription PE_Ha_003 (Croissant (Ha)), Petras, MM IIB."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "pe"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Petras"
 period: "MM IIB"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T17:00:05Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# PE_Ha_003 — PE Ha 003
+# PE_Ha_003—PE Ha 003
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/_index|..]]
 
@@ -54,6 +54,7 @@ updated: 2026-12-07T17:00:05Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | c: 042-023-011 |
 | Words | DI-NA\*-\*28b, A-RI\*-I\*, \[•\]-RE-DI?-\[•\] |
+| Gloss | a-ri\*-i\* (out-of-sample Petras archive 3-way inflectional paradigm: PE_Ha_003 c a-ri\*-i\* &lt;-&gt; PE_He_006 a a-ri\*-ta\* &lt;-&gt; PE_Hh_016 a …-a-ri\*-\[041\]; cf. DULAT 108 ảry 'fellow, kin' & LA PH 6 A-RI) |
 | Notes | Independently replicates the CHIC clay a-…-i &lt;-&gt; a-…-ta alternation and matches PE_Hh_016 b1 X 039-070-086 50 via beta 039-070-068 (FMV 068=086). MoDIA 9 (p. 84) notes face delta \[.\]–031–039–\[.\] has 039 uncertain on a worn area. |
 
 ## Lexicon entries attested

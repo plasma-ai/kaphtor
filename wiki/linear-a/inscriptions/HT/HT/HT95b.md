@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "complete"
 words: ["A-DU", "DA-ME", "DI-DE-RU", "KU-NI-SU", "MI-NU-TE", "QE-RA₂-U", "SA-RU"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # HT95b
@@ -66,7 +66,7 @@ Unicode (Linear A block):
 
 **SPECULATIVE**, complete.
 
-> Rations: barley 10, \[break\], blood (ritual category) 10, count/reckoning 10, emmer 10, nobles/council 10, parched grain 10.
+> Rations: barley 10, \[break\], the sanctuary's share 10, count/reckoning 10, emmer 10, nobles/council 10, parched grain 10.
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|

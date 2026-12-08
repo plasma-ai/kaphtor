@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/MIRABELO/CHIC_275
-title: "CHIC_275 — Three-sided prism #275"
-desc: "Cretan Hieroglyphic inscription CHIC_275 (Prisme à 3 faces (S)), Mirabello (region), date unspecified."
+title: "CHIC_275—Three-sided prism #275"
+desc: "Cretan Hieroglyphic inscription CHIC_275 (Prisme à 3 faces (S)), Mirabello, date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "mirabelo"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_275"
-site: "Mirabello (region)"
+site: "Mirabello"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-05T20:16:48Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_275 — Three-sided prism #275
+# CHIC_275—Three-sided prism #275
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MIRABELO/_index|..]]
 
@@ -30,9 +30,9 @@ updated: 2026-12-05T20:16:48Z
 | Object type | Prisme à 3 faces (S) |
 | Category / layer | sceaux |
 | Material | Jaspe vert |
-| Site | Mirabello (region) |
-| Site code | &lt;MIRABELO&gt; |
-| Museum | Met. Mus. 26.31.150 |
+| Site | Mirabello |
+| Site code | MIRABELO |
+| Museum | Moulage |
 | CMS reference | CMS •, • |
 | Edition / page ref | CMS •, •. |
 | Transcription confidence | MEDIUM |

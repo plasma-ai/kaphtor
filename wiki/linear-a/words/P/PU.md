@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-a/words/P/PU
 title: "PU"
-desc: "puwat (abbr.): madder (Rubia tinctorum, red dye; abbreviation). Lexicon, CANDIDATE (tier 2)."
+desc: "puwat: madder, a red dye (abbreviation). Lexicon, CANDIDATE (tier 2)."
 tags: ["linear-a", "word", "tier-2", "commodity", "textile", "abbreviation"]
 kind: "word"
 form: "PU"
@@ -10,9 +10,9 @@ attestations: ["HT34", "THEZg5", "KNZd46"]
 tier: 2
 confidence: "CANDIDATE"
 confidence_score: 0.45
-reading: "puwat (abbr.)"
+reading: "puwat"
 created: 2026-11-12T00:26:03Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # PU
@@ -31,8 +31,8 @@ updated: 2026-12-07T02:51:06Z
 
 | Field | Value |
 |---|---|
-| Reading | puwat (abbr.) |
-| Meaning | madder (Rubia tinctorum, red dye; abbreviation) |
+| Reading | puwat |
+| Meaning | madder, a red dye (abbreviation) |
 | Root | p-w-t |
 | Proto-Semitic | \*puw-at- (#3294) |
 | Language layer | Semitic |
@@ -41,21 +41,27 @@ updated: 2026-12-07T02:51:06Z
 
 ### Note
 
-Four-site convergence across dye-commodity tablets, cloth records, and a textile ostracon (16 unbroken occurrences: 13x QA2+\[?\]+PU\* ligatures across HT 12 \[2x\], 23a, 23b, 30, 32, 33, 34, 35, 45b \[2x\], 60 and KH 8, plus 3x standalone PU on HT 34, THE Zg 5, and KN Zd 46; broken PU\[ on MI 2). Across HT 12–60 and KH 8, PU is measured in tiny fractional qab-cups (1/16, 1/8, 1/6, 1/5, 1) on four separate HT purple-dye tablets (HT 23b, 32, 33, 34 alongside MI+JA+RU/KA/I) and directly beside \*312 cloth (KH 8), with standalone E+KA 1/16 · PU 1/8 on HT 34 and MA 40 · PU 5 beside wool and textile adjuncts TE, ZO on THE Zg 5 (Michailidou 1992–1993; Boulotis 1998; Burke 2010, 49, apud Nosch & Weilhartner 2026, 131). Matches PS \*puw-at- (#3294, SEDonline 1763), Ug. pwt (syll. Ú: pu-wa-ti) / RS Akk. pu-wa-tu₄ glossing ḫūratu "madder (Rubia tinctorum)" (DULAT 678, also comparing Hitt. puwatti- "colour / owner's mark"); CAD H 247–248 confirms ḫūratu is a crushed plant-root dye (GIŠ.LAGAB tazâk "you crush ḫ.", išid GIŠ.LAGAB "root of ḫ.", paired with alum gabû), explaining tiny fractional qab-cup powder measures. Rivals falsified on primary CAD/Linear B texts: Linear B TELA+PU (pu-ka-ta-ri-ja &lt; Gk. πτυκτός, Killen 2024, 724, 729) and Eg. pꜣq.t "fine linen" fail 1/16–1/5 qab-cup capacity measures; CAD P 541–542 pušikku "combed wool" is exclusively weighed in MA.NA/GÍN/GUN; CAD P 505 pūlu (Vicia faba) is a Neo-Babylonian Aramaic loanword only and misses the dye/wool nexus. Weak point: abbreviated to one sign (PU), awaiting a full spelling PU-WA-TU.
+PU stands alone with a fraction or a number on three documents. On HT 34 .7 PU F (⅛) closes the tablet after E+KA K (GORILA I 65); on THE Zg 5, an ostracon from Akrotiri, PU 5 follows MA 40, with TE 7, ZO 9 and TA 4 on the line below (Nosch and Weilhartner 2026, 131); a Knossos graffito, KN Zd 46, holds PU alone. Inside the qab cup the sign recurs as QA2+\[?\]+PU on nine tablets of Haghia Triada and on KH 8, measured from ¹⁄₁₆ to 10 (see QA2+\[?\]+PU).
+
+PU writes the first sign of puwat 'madder'. Ugaritic pwt, "a herb used in dyeing", is issued beside alum on KTU 4.182:10 (DULAT 678), and in an Akkadian list from Ugarit pu-wa-tum glosses 1 GUN ḫu-re-tum (RS 23.368:14), the "dyer's madder, red dye" of CAD (P 555). CAD (Ḫ 247–248) takes ḫūratu for a dye from a plant whose shoots and roots are named and which is crushed, "Possibly Rhus coriaria". A crushed dye suits a measure in fractions of the qab, which a cloth does not.
+
+Rival: a cloth, for on THE Zg 5 PU, TE, ZO and TA "may stand for Minoan textile names", a proposal Nosch and Weilhartner (2026, 131) call "uncertain yet plausible", and on the Linear B TELA+PU, "PU is quite likely the abbreviation of pu-ka-ta-ri-ja, puktaliā 'cloth of double thickness'" (Killen 2024, 724, 729). Second rival: a spice, since Schoep (2002, 93) names A 508–511, the qab of PU among them, as "possible candidates" for cyperus or coriander.
+
+Weak point: PU is one sign with no full spelling, and madder is weighed in talents and shekels at Ugarit (KTU 4.626:6), while PU is measured by the qab.
+
+Three standalone attestations; the sign recurs in QA2+\[?\]+PU ligatures on ten tablets.
 
 ### Cognates
 
 | Language | Comparison |
 |---|---|
-| Ugaritic | pwt (syll. Ú: pu-wa-ti) "madder, Rubia tinctorum" (DULAT 678; SEDonline 1763) |
-| Akkadian | RS Akk. pu-wa-tu₄ (glossing ḫurētu "madder"; DULAT 678) |
-| Hebrew | MHb. pūʾāh "madder" (DULAT 678) |
-| Aramaic | JPA pwʾh, JBA pūtā, Syr. putā "madder" (SEDonline 1763) |
-| Arabic | fuwwat- "madder" (Lane 2454) |
+| Ugaritic | pwt 'madder', "a herb used in dyeing" (DULAT 678) |
+| Akkadian | puwatu 'dyer's madder, red dye', a foreign word at Ugarit, glossing ḫu-re-tum (RS 23.368:14; CAD P 555) |
+| Hebrew | Mishnaic pūʾāh (פּוּאָה) 'Rubia Tinctorum, dyer's madder' (Jastrow 1138) |
 
 ### Source
 
-di Mino; DULAT; SEDonline; CAD; Killen 2024; Nosch & Weilhartner 2026
+di Mino; GORILA I; DULAT; CAD; Jastrow; Killen 2024; Nosch and Weilhartner 2026; Schoep 2002
 
 ## Attestations
 
@@ -69,7 +75,7 @@ di Mino; DULAT; SEDonline; CAD; Killen 2024; Nosch & Weilhartner 2026
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT34\|HT34]] | puwat (abbr.) | madder (Rubia tinctorum, red dye; abbreviation), 1/8 | CANDIDATE |
-| [[wiki/linear-a/inscriptions/THE/THEZg/THEZg5\|THEZg5]] | puwat (abbr.) | madder (Rubia tinctorum, red dye) | CANDIDATE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT34\|HT34]] | puwat | madder, a red dye (abbreviation), ⅛ | CANDIDATE |
+| [[wiki/linear-a/inscriptions/THE/THEZg/THEZg5\|THEZg5]] | puwat | madder, a red dye (abbreviation) | CANDIDATE |
 
 <!-- END kaphtor:record -->

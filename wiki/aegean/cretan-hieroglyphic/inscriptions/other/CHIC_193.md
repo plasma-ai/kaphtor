@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_193
-title: "CHIC_193 — Round stamp seal #193"
+title: "CHIC_193—Round stamp seal #193"
 desc: "Cretan Hieroglyphic inscription CHIC_193 (Cachet rond (S)), Ziros, date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "other"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Ziros"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_193 — Round stamp seal #193
+# CHIC_193—Round stamp seal #193
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/_index|..]]
 
@@ -29,11 +29,11 @@ updated: 2026-12-07T03:27:58Z
 | Common name | Round stamp seal #193 |
 | Object type | Cachet rond (S) |
 | Category / layer | sceaux |
-| Material | Jaspe vert. ▲ |
+| Material | Jaspe vert |
 | Site | Ziros |
 | Site code | ZIROS |
 | Museum | AM 1938.936 |
-| CMS reference | CMS VI, • (CS 139) |
+| CMS reference | CMS VI, • |
 | Edition / page ref | CMS VI, •. |
 | Transcription confidence | MEDIUM |
 | Review status | SOURCE_BACKED |
@@ -55,7 +55,8 @@ updated: 2026-12-07T03:27:58Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | α: 016-019-056 |
 | Words | KI-SA-DU |
-| Notes | 100%-14-sign core three-syllable green jasper round stamp seal from Ziros matching a well-attested Bronze Age Ugaritic guild title / PN. Primary-plate & 6-way cyclic audit (CHIC pp. |
+| Gloss | ki-sa-du (occupational guild title or personal name, Ug. ksd / PN bn ksd) |
+| Notes | 100%-14-sign core three-syllable green jasper round stamp seal from Ziros matching an attested Bronze Age Ugaritic guild title or personal name. Primary-plate and six-way cyclic audit (CHIC 1996, 222–223, AM 1938.936): all three signs are undotted. Rival: Akkadian kišādu 'collar, necklace' (CAD K 446–450), or cyclic circular readings sa-du-ki (DULAT 768 ṣdq) and ki-du-sa (DULAT 685–686 qdš). |
 
 ## Lexicon entries attested
 

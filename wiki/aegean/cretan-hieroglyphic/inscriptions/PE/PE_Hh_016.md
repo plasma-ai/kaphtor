@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_Hh_016
-title: "PE_Hh_016 — PE Hh 016"
+title: "PE_Hh_016—PE Hh 016"
 desc: "Cretan Hieroglyphic inscription PE_Hh_016 (Barre à 4 faces (Hh)), Petras, MM IIB."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "pe"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Petras"
 period: "MM IIB"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T17:00:05Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# PE_Hh_016 — PE Hh 016
+# PE_Hh_016—PE Hh 016
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/_index|..]]
 
@@ -54,15 +54,16 @@ updated: 2026-12-07T17:00:05Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | a: X 056-005 10 \| 062-013-057-041 20 \| 042-023-041 60 \| b: X 039-070-086 50 \| d: 025-056-005 20 |
-| Words | DU-ZA 10, \[062\]-RA-DA\*-\[041\] 20, A-RI\*-\[041\] 60, DI-NA\*-\*28b 50, \[•\]-TE\*-TA\* 40, I\*-\[006\]-RU\*-\[033\] 64, MI\*-TE\*-\[078\]-\[•\], TE\*-DU-ZA 20 |
-| Notes | Longest Petras clay bar: anchors three internal Petras archival links—intra-bar 025- prefixation (a1 du-za 10 &lt;-&gt; d te\*-du-za 20), cross-document 068/086 identity (b1 di-na\*-\*28b 50 &lt;-&gt; PE_Ha_003 beta), and the 3-way Petras a-ri\*- paradigm (with PE_Ha_003 and PE_He_006). |
+| Words | DU-ZA 10, \[062\]-RA-DA\*-\[041\] 20, A-RI\*-\[041\] 60, DI-NA\*-\[086\] 50, \[•\]-TE\*-TA\* 40, I\*-\[006\]-RU\*-\[033\] 64, MI\*-TE\*-\[078\]-\[•\], \[025\]-DU-ZA 20 |
+| Gloss | du-za 10 · \[062\]-ra-da\*-\[041\] 20 · a-ri\*-\[041\] 60 (3rd member of the Petras a-ri\*- paradigm) ‖ di-na\*-\[086\] 50 (alternating with Petras crescent PE_Ha_003 beta 039-070-068 di-na\*-\*28b) · \[•\]-te\*-ta\* 40 ‖ i\*-\[006\]-ru\*-\[033\] 64 · mi\*-te\*-\[078\]-\[•\] ‖ \[025\]-du-za 20 (intra-bar 025-prefixed counterpart of a1 du-za 10) |
+| Notes | Longest Petras clay bar: anchors three internal Petras archival links—intra-bar 025- prefixation (a1 du-za 10 &lt;-&gt; d \[025\]-du-za 20, while CH 029 = te occurs separately on faces b and c), cross-document 068/086 alternation (b1 039-070-086 50 &lt;-&gt; PE_Ha_003 beta 039-070-068), and the 3-way Petras a-ri\*- paradigm (with PE_Ha_003 and PE_He_006). |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/DU_ZA\|DU-ZA]] | `056-005` | Tier 1 (SPECULATIVE) | enumerated bare stem (10) on Petras bar PE_Hh_016, prefixed as te\*-du-za (20) on face d; compares East Cretan Linear A A-DU-ZA and Semitic d-š 'to thresh' |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/TE_DU_ZA\|TE\*-DU-ZA]] | `025-056-005` | Tier 1 (SPECULATIVE) | 025- prefixed counterpart (counted 20) of bare stem du-za (counted 10) on Petras bar PE_Hh_016 |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/DU_ZA\|DU-ZA]] | `056-005` | Tier 1 (SPECULATIVE) | enumerated bare stem (10) on Petras bar PE_Hh_016, prefixed as \[025\]-du-za (20) on face d; compares East Cretan Linear A A-DU-ZA and Semitic d-š 'to thresh' |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/025_DU_ZA\|&#91;025&#93;-DU-ZA]] | `025-056-005` | Tier 0 (UNASSIGNED) | 025-prefixed counterpart (counted 20) of bare stem du-za (counted 10) on Petras bar PE_Hh_016 |
 
 ## Source
 

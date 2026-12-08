@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_050
-title: "CHIC_050 — Four-sided bar #050"
+title: "CHIC_050—Four-sided bar #050"
 desc: "Cretan Hieroglyphic inscription CHIC_050 (Barre à 4 faces (Hh)), Knossos, [MM II]."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "kn"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:43:13Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_050 — Four-sided bar #050
+# CHIC_050—Four-sided bar #050
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/_index|..]]
 
@@ -57,16 +57,17 @@ updated: 2026-12-07T03:43:13Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | a: X 042-054-061 250\[ \| c: 044-049 420\[ \| d: 049-021-061 1240\[ |
-| Words | A-MA-T\* 250\[, DA\*-\[069\] 407, \[044\]-TA\* 420\[, TA\*-PI\*-T\* 1240\[ |
-| Notes | Knossos bulk bar pairing maidservants (250\[) with the allotment category 044-049 (420\[) and bulk -061 heading ta\*-pi\*-t\* (1,240\[). |
+| Words | A-MA-T\* 250\[, DA\*-\[069\] 407, \[044\]-TA\* 420\[, TA\*-\[021\]-T\* 1240\[ |
+| Gloss | maidservants (a-ma-t\*, ʾamat) 250\[ ‖ da\*-\[069\] 407 \| ru\*\[ ‖ share/portion (\[044\]-ta\*) 420\[ ‖ ta\*-\[021\]-t\* (unassigned bulk-commodity control) 1,240\[ |
+| Notes | Knossos bulk bar pairing maidservants (250\[) with bare bulk stem 057-069 (407, suffixed as X 057-069-070 110 on CHIC_038 b), allotment category 044-049 (420\[), and unassigned bulk -061 heading ta\*-\[021\]-t\* (1,240\[). |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_MA_061\|A-MA-&#91;061&#93;]] | `042-054-061` | Tier 1 (SPECULATIVE) | maidservant, handmaid (plural where counted in bulk) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/TA_PI_061\|TA\*-PI\*-&#91;061&#93;]] | `049-021-061` | Tier 0 (UNASSIGNED) | unassigned bulk-counted entry (Knossos bar CHIC_050) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA_TI\|&#91;044&#93;-TA\*/TI\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_MA_T\|A-MA-T\*]] | `042-054-061` | Tier 1 (SPECULATIVE) | maidservant, handmaid (plural where counted in bulk) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/TA_021_T\|TA\*-&#91;021&#93;-T\*]] | `049-021-061` | Tier 0 (UNASSIGNED) | unassigned bulk-counted entry (Knossos bar CHIC_050, counted 1,240\[) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
 
 ## Apparatus
 

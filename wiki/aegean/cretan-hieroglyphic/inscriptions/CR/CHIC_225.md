@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_225
-title: "CHIC_225 — Three-sided prism #225"
-desc: "Cretan Hieroglyphic inscription CHIC_225 (Prisme a 3 faces (S)), Crete (provenance unknown), date unspecified."
+title: "CHIC_225—Three-sided prism #225"
+desc: "Cretan Hieroglyphic inscription CHIC_225 (Prisme à 3 faces (S)), Crete (provenance uncertain), date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "cr"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_225"
-site: "Crete (provenance unknown)"
+site: "Crete (provenance uncertain)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-05T20:16:48Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_225 — Three-sided prism #225
+# CHIC_225—Three-sided prism #225
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/_index|..]]
 
@@ -27,13 +27,13 @@ updated: 2026-12-05T20:16:48Z
 | ID | CHIC_225 |
 | CHIC number(s) | #225 |
 | Common name | Three-sided prism #225 |
-| Object type | Prisme a 3 faces (S) |
+| Object type | Prisme à 3 faces (S) |
 | Category / layer | sceaux |
 | Material | Agate rouge et blanche |
-| Site | Crete (provenance unknown) |
-| Site code | CR |
-| Museum | Met. Mus. 26.31.157 |
-| CMS reference | CMS VI, • |
+| Site | Crete (provenance uncertain) |
+| Site code | CR (?) |
+| Museum | Met. Mus. 26.31.149 |
+| CMS reference | CMS XII, 93 |
 | Edition / page ref | CMS XII, 93. |
 | Transcription confidence | HIGH |
 | Review status | SOURCE_BACKED |
@@ -50,7 +50,7 @@ updated: 2026-12-05T20:16:48Z
 
 ## Apparatus
 
-Site: CR (?) — uncertain Cretan provenance.; "Quasi hieroglyphs" CMS.
+Site: CR (?)—uncertain Cretan provenance.; "Quasi hieroglyphs" CMS.
 
 ## Source
 

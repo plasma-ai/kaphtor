@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_199
-title: "CHIC_199 — Half-cylinder #199"
-desc: "Cretan Hieroglyphic inscription CHIC_199 (Demi-cylindre (S)), Malia, Quartier Mu, MM II."
+title: "CHIC_199—Half-cylinder #199"
+desc: "Cretan Hieroglyphic inscription CHIC_199 (Demi-cylindre (S)), Malia (Quartier Mu), MM II."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "ma"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_199"
-site: "Malia, Quartier Mu"
+site: "Malia (Quartier Mu)"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-05T20:16:48Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_199 — Half-cylinder #199
+# CHIC_199—Half-cylinder #199
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/_index|..]]
 
@@ -30,10 +30,11 @@ updated: 2026-12-05T20:16:48Z
 | Object type | Demi-cylindre (S) |
 | Category / layer | sceaux |
 | Material | Ivoire |
-| Site | Malia, Quartier Mu |
+| Site | Malia (Quartier Mu) |
 | Site code | MA/M |
 | Date | MM II |
-| Museum | AM 1938.920 |
+| Museum | HM 1782 |
+| CMS reference | CMS II, 2, 112 |
 | Edition / page ref | CMS II, 2, 112. |
 | Transcription confidence | MEDIUM |
 | Review status | SOURCE_BACKED |
@@ -47,12 +48,6 @@ updated: 2026-12-05T20:16:48Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross).
-
-## External viewers and seal records
-
-| Resource | Label | URL |
-|---|---|---|
-| ERC INSCRIBE 3D viewer | S (1/1) 01 | https://www.inscribercproject.com/Seal_MA_M_S_%281_1%29_01.php |
 
 ## Apparatus
 

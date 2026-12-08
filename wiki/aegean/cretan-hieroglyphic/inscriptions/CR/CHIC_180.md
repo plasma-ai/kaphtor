@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_180
-title: "CHIC_180 — Round stamp seal #180"
-desc: "Cretan Hieroglyphic inscription CHIC_180 (Cachet rond (S)), Crete (provenance unknown), date unspecified."
+title: "CHIC_180—Round stamp seal #180"
+desc: "Cretan Hieroglyphic inscription CHIC_180 (Cachet rond (S)), Crete (exact provenance unrecorded), date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "cr"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_180"
-site: "Crete (provenance unknown)"
+site: "Crete (exact provenance unrecorded)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T17:00:05Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_180 — Round stamp seal #180
+# CHIC_180—Round stamp seal #180
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/_index|..]]
 
@@ -30,7 +30,7 @@ updated: 2026-12-07T17:00:05Z
 | Object type | Cachet rond (S) |
 | Category / layer | sceaux |
 | Material | Stéatite |
-| Site | Crete (provenance unknown) |
+| Site | Crete (exact provenance unrecorded) |
 | Site code | CR |
 | Museum | HM/Coll. G. 3454 |
 | CMS reference | CMS III, • |
@@ -52,7 +52,7 @@ updated: 2026-12-07T17:00:05Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA_TI\|&#91;044&#93;-TA\*/TI\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
 
 ## External viewers and seal records
 

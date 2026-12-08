@@ -1,7 +1,7 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_Hh_017
-title: "PE_Hh_017 — PE Hh 017"
-desc: "Cretan Hieroglyphic inscription PE_Hh_017 (inscription), Petras, date unspecified."
+title: "PE_Hh_017—PE Hh 017"
+desc: "Cretan Hieroglyphic inscription PE_Hh_017 (Four-sided bar (Hh)), Petras, date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "pe"]
 kind: "cretan_hieroglyphic_inscription"
 id: "PE_Hh_017"
@@ -9,10 +9,10 @@ site: "Petras"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# PE_Hh_017 — PE Hh 017
+# PE_Hh_017—PE Hh 017
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/_index|..]]
 
@@ -26,7 +26,10 @@ updated: 2026-12-07T02:51:06Z
 |---|---|
 | ID | PE_Hh_017 |
 | Common name | PE Hh 017 |
+| Object type | Four-sided bar (Hh) |
 | Category / layer | post_chic |
+| Material | clay |
+| Site | Petras |
 | Site code | PE |
 | Transcription confidence | high |
 | Review status | SOURCE_BACKED |

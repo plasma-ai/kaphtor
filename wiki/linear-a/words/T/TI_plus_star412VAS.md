@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-a/words/T/TI_plus_star412VAS
 title: "TI+*412VAS"
-desc: "(logogram): TI-qualified one-handled ewer (*412VAS). Lexicon, SPECULATIVE (tier 1)."
+desc: "tiʾin: one-handled ewer of figs (TI with *412VAS). Lexicon, SPECULATIVE (tier 1)."
 tags: ["linear-a", "word", "tier-1", "hapax", "ligature", "logogram", "vessel"]
 kind: "word"
 form: "TI+*412VAS"
@@ -10,9 +10,9 @@ attestations: ["MA10b"]
 tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.3
-reading: "(logogram)"
+reading: "tiʾin"
 created: 2026-11-12T00:26:03Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # TI+*412VAS
@@ -31,25 +31,39 @@ updated: 2026-12-07T02:51:06Z
 
 | Field | Value |
 |---|---|
-| Reading | (logogram) |
-| Meaning | TI-qualified one-handled ewer (\*412VAS) |
-| Language layer | logogram |
+| Reading | tiʾin |
+| Meaning | one-handled ewer of figs (TI with \*412VAS) |
+| Root | t-ʔ-n |
+| Proto-Semitic | \*tiʾin- (#2324) |
+| Language layer | Semitic |
 | Tags | hapax, ligature, logogram, vessel |
 | Semantic field | vessel |
 
 ### Note
 
-MA 10b .2 TI+\*412VAS 2 (A 524), directly after \*404+A 2 (Salgarella 2020, 65, 323), setting syllabogram AB 37 (TI) beside the \*412 one-handled ewer. Either a contents qualifier (compare TI = tiʾin 'figs' for fig syrup or wine) or a vessel-type adjunct (compare Linear B OLIV+TI). One attestation.
+On MA 10b .2 TI+\*412VAS 2 follows \*404+A 2, and the line breaks after it (GORILA V 52–53). In GORILA V 314 the group is '37' 412VAS, A 524: a small TI at the lower left of a one-handled ewer.
+
+TI is the sign of tiʾin 'figs' (see TI), Akkadian tittu, written GIŠ.PÈŠ (CAD T 435), and names what the ewer holds, as HONEY joined to AMPHORA on KN Gg 706 is one of the Linear B "ideograms indicating material or contents" added "in a manner equivalent to adjuncts or monograms" (Ventris and Chadwick 1956, 53). Among the Linear B vessels, \*205VAS, a-te-we, is "a straight-sided ewer or 'cream-jug'" (327), and Schoep (2002, 127) counts A 412VAS, the ewer, among the vase logograms she matches with excavated shapes.
+
+Salgarella (2020, 65, 111) classes A 524 as an analytic juxtaposition of signs of different size and finds in TI's two composites "no pattern detectable". She takes it as a configuration "because on this tablet all the other vessel signs contain an extra sign inside the body", and allows that TI stands outside "because the vessel shape did not allow for it to be incorporated into the body" (65 n. 52).
+
+Rival: TI marks a kind of ewer, as the Linear B adjuncts written before ideograms "probably all stand for the initial syllables of Greek adjectives or nouns, intended to differentiate the meaning of the ideograms" (Ventris and Chadwick 1956, 53).
+
+Weak point: a ewer pours a liquid, and the reading needs a liquid made from figs.
+
+One bar.
 
 ### Cognates
 
 | Language | Comparison |
 |---|---|
-| Linear B | \*205VAS a-te-we (PY Tn 996.3); OLIV+TI (KN E 669, TI as commodity/variety adjunct) |
+| Akkadian | tittu 'fig', wr. GIŠ.PÈŠ (CAD T 435) |
+| Eblaite | GIŠ.PÈŠ = ti-ì-tum (GlOS 2, 290) |
+| Ammonite | tʾn 'figs', a collective (DNWSI 1201) |
 
 ### Source
 
-di Mino; GORILA I; SigLA; Salgarella 2020; Ventris and Chadwick 1956
+di Mino; GORILA V; Salgarella 2020; Schoep 2002; Ventris and Chadwick 1956; CAD T; GlOS 2; DNWSI
 
 ## Attestations
 
@@ -61,6 +75,6 @@ di Mino; GORILA I; SigLA; Salgarella 2020; Ventris and Chadwick 1956
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/MA/MA/MA10b\|MA10b]] |  | TI-qualified one-handled ewer (AB 37 TI juxtaposed with \*412VAS, A 524) | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/MA/MA/MA10b\|MA10b]] | tiʾin | one-handled ewer of figs (TI with \*412VAS) | SPECULATIVE |
 
 <!-- END kaphtor:record -->

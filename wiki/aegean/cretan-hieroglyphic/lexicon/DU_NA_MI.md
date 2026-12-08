@@ -33,7 +33,7 @@ updated: 2026-12-07T02:51:06Z
 | Proposed reading | ḏū-naʿmi |
 | Meaning | He of Grace (personal name) |
 | Root | n-ʿ-m |
-| Proto-Semitic | \*nʕm 'to be good' |
+| Proto-Semitic | \*nʕm (ID 2611) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
 | Semantic field | personal_name |
 | Language layer / family | Semitic / Semitic |
@@ -62,10 +62,10 @@ HT 127a DU-NE-MI.
 
 | Inscription | Site | Object | Material | Face | Sequence |
 |---|---|---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_298\|CHIC_298]] | Crete (provenance unknown) |  |  | alpha | `X 056-070-040` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_298\|CHIC_298]] | Crete (exact provenance unrecorded) |  |  | alpha | `X 056-070-040` |
 
 ## Notes
 
-Face alpha of the four-sided carnelian prism CHIC_298, after X; the other faces have 038-010-031 ja-ri\*-re, 044-005 and 044-049, and one unread group. A name stands where a name can stand, beside the status formulas.
+Face alpha of four-sided carnelian prism CHIC_298, after X; the remaining faces carry 038-010-031 ja-ri\*-re, 044-005 \| 044-049, and one unread group. Occupies the personal-name face alongside the prism's status formulas.
 
 <!-- END kaphtor:record -->

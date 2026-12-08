@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_148
-title: "CHIC_148 — Boulettes #148"
-desc: "Cretan Hieroglyphic inscription CHIC_148 (Boulettes (I)), Malia, Quartier Mu, MM II."
+title: "CHIC_148—Boulettes #148"
+desc: "Cretan Hieroglyphic inscription CHIC_148 (Boulettes (I)), Malia (Quartier Mu), MM II."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "ma"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_148"
-site: "Malia, Quartier Mu"
+site: "Malia (Quartier Mu)"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T17:00:05Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_148 — Boulettes #148
+# CHIC_148—Boulettes #148
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/_index|..]]
 
@@ -30,12 +30,12 @@ updated: 2026-12-07T17:00:05Z
 | Object type | Boulettes (I) |
 | Category / layer | empreintes |
 | Material | clay |
-| Site | Malia, Quartier Mu |
+| Site | Malia (Quartier Mu) |
 | Site code | MA/M |
 | Date | MM II |
 | Museum | HM 1054 & 1055 |
 | CMS reference | CMS II, 6, • |
-| Edition / page ref | CMS II, 6, •. |
+| Edition / page ref | Mu II, 268 & 267 \[R 7\]. |
 | Transcription confidence | MEDIUM |
 | Review status | SOURCE_BACKED |
 

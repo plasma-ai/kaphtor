@@ -5,7 +5,7 @@ desc: "Records, documents, translations and lexicon words for every site."
 tags: ["linear-a", "ledger"]
 kind: "ledger"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # By site
@@ -20,10 +20,10 @@ Every number on this page is computed from the data files.
 
 | Site | Records | Documents | Translated (complete) | Lexicon words attested |
 |---|---|---|---|---|
-| Haghia Triada | 1,111 | 1,053 | 390 | 441 |
+| Haghia Triada | 1,111 | 1,053 | 390 | 438 |
 | Khania | 226 | 223 | 60 | 101 |
 | Phaistos | 66 | 48 | 16 | 51 |
-| Knossos | 57 | 51 | 21 | 64 |
+| Knossos | 57 | 51 | 21 | 65 |
 | Zakros | 53 | 40 | 12 | 107 |
 | Palaikastro | 25 | 25 | 11 | 40 |
 | Malia | 22 | 11 | 9 | 24 |
@@ -39,7 +39,7 @@ Every number on this page is computed from the data files.
 | Pyrgos | 4 | 4 | 2 | 4 |
 | Apodoulou | 3 | 3 | 1 | 6 |
 | Crete | 3 | 3 | 2 | 7 |
-| Milos | 3 | 3 | 1 | 3 |
+| Milos | 3 | 3 | 1 | 4 |
 | Mokhlos | 3 | 3 | 1 | 1 |
 | Vrysinas | 3 | 3 | 1 | 2 |
 | Arkhalkhori | 2 | 2 | 2 | 1 |
@@ -53,7 +53,7 @@ Every number on this page is computed from the data files.
 | Zominthos | 2 | 2 | 1 | 1 |
 | Anemospilia | 1 | 1 | 1 | 1 |
 | Argos | 1 | 1 | 0 | 0 |
-| Armenoi | 1 | 1 | 0 | 1 |
+| Armenoi | 1 | 1 | 0 | 0 |
 | Crete (?) | 1 | 1 | 1 | 2 |
 | Drama-Kajrjaka, Bulgaria | 1 | 1 | 1 | 1 |
 | Haghios Stephanos | 1 | 1 | 1 | 1 |

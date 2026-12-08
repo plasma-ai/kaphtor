@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "incomplete"
 words: ["PA-SE", "SI", "VIN", "VIN+WA"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # HT27b
@@ -68,18 +68,17 @@ Unicode (Linear A block):
 
 **SPECULATIVE**, incomplete (status: incomplete).
 
-> \[…\]MI-DA · wine (\*592) · SA 7. \[…\]Wine · grain · SA 1, RE 14. Wine · SI · \[…\]. \[…\] Pašše · wine (\*591) · SA 4, RE 70\[…\]. \[…\]Wine, grain · SA 4, RE \[…\]40.
+> \[…\]MI-DA · wine (VIN+WA) · SA 7. \[…\]Wine · grain · SA 1, RE 14. Wine · SI · \[…\]. \[…\] Pašše · wine (VIN+WA) · SA 4, RE 70\[…\]. \[…\]Wine, grain · SA 4, RE \[…\]40.
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
 | MI-DA |  | unread heading |  |  |
-| \*592 |  | wine composite | PROBABLE |  |
+| [[wiki/linear-a/words/V/VIN_plus_WA\|VIN+WA]] | wayn | wine (VIN with WA) | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/S/SA\|SA]] |  | transaction sign, paired with RE |  | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/V/VIN\|VIN]] |  | wine | PROBABLE | PROBABLE (lexicon) |
 | [[wiki/linear-a/words/G/GRA\|GRA]] |  | grain | PROBABLE | PROBABLE (lexicon) |
 | [[wiki/linear-a/words/R/RE\|RE]] |  | transaction sign, paired with SA |  | CONFIRMED (lexicon) |
 | [[wiki/linear-a/words/S/SI\|SI]] |  | unresolved |  | PROBABLE (lexicon) |
-| \*591 |  | wine composite | PROBABLE |  |
 | [[wiki/linear-a/words/P/PA_SE\|PA-SE]] | Pašše | Pašše (personal name; Hurrian pašš- 'send'), section holder | SPECULATIVE | SPECULATIVE (lexicon) |
 
 ### Notes
@@ -89,8 +88,10 @@ Two sections, headed by MI-DA and PA-SE. Each line names a commodity and then SA
 ### Source
 
 - GORILA I 50–51: transcription, damage
-- Younger, Linear A Texts: MI-DA, \*591
+- Younger, Linear A Texts: MI-DA
 - SigLA: A597, A590, SA, RE
+- Salgarella 2020: VIN+WA
+- di Mino: VIN+WA
 
 ## Lexicon words citing this document
 

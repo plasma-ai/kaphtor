@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "complete"
 words: ["KO-A-DU-WA", "OLE+KI", "OLE+KI+ME", "OLE+KI+U", "OLE+MI", "OLE+QIf", "OLE+TU", "OLE+U", "OLIV"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # TY3a
@@ -92,7 +92,7 @@ Unicode (Linear A block):
 
 **SPECULATIVE**, complete.
 
-> \[…\]ZA-\*321: standard oil (OLE+KI) 15¼; pressed oil (OLE+U) 22; NE-KI 5; oil (OLE+QIf) 3½; anointing oil (OLE+MI); pressed oil (OLE+U) 7½. A-DU-\[…\]: standard oil (OLE+KI) 51; standard pressed oil (OLE+KI+U) 2⅕; standard oil (OLE+KI+ME) 1; oil (OLE+QIf) 4½; olives 4. A-DA: pressed oil (OLE+U) 21; anointing oil (OLE+MI) 2; Qō-Addua: oil 7⅕. A-KU-TU-\*361\[…\]: owed (KI) 5; purified oil (OLE+TU) 1.
+> \[…\]ZA-\*321: standard oil (OLE+KI) 15¼; pressed oil (OLE+U) 22; NE; standard oil (OLE+K\[I\]) 5; choicest oil (OLE+QIf) 3½; anointing oil (OLE+MI); pressed oil (OLE+U) 7½. A-DU-\[…\]: standard oil (OLE+KI) 51; standard pressed oil (OLE+KI+U) 2⅕; blended standard oil (OLE+KI+ME) 1; choicest oil (OLE+QIf) 4½; olives 4\[…\]. A-DA: pressed oil (OLE+U) 21; anointing oil (OLE+MI) 2\[…\]; Qō-Addua: oil 7⅕. A-KU-TU-\*361\[…\]: owed (KI) 5; purified oil (OLE+TU) 1.
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
@@ -100,11 +100,11 @@ Unicode (Linear A block):
 | [[wiki/linear-a/words/O/OLE_plus_KI\|OLE+KI]] | kīnu | genuine, standard-grade oil (kīnu) | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/O/OLE_plus_U\|OLE+U]] | ʿuṣār | pressed oil (ʿuṣār) | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/N/NE_KI\|NE-KI]] |  | unread |  | unread |
-| [[wiki/linear-a/words/O/OLE_plus_QIf\|OLE+QIf]] |  | olive oil subtype (A 611, OLE ligatured with QIf) | SPECULATIVE | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/O/OLE_plus_QIf\|OLE+QIf]] | ḥilb | choicest olive oil (OLE with \*21F) | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/O/OLE_plus_MI\|OLE+MI]] | mišḥā | anointing oil (mišḥā) | CANDIDATE | CANDIDATE (lexicon) |
 | A-DU-\[?\]-\[?\] |  | broken word |  |  |
-| [[wiki/linear-a/words/O/OLE_plus_KI_plus_U\|OLE+KI+U]] | šamnu kīnu ʿuṣār | standard-grade pressed olive oil (compound of OLE+KI and OLE+U) | SPECULATIVE | SPECULATIVE (lexicon) |
-| [[wiki/linear-a/words/O/OLE_plus_KI_plus_ME\|OLE+KI+ME]] | šamnu kīnu + ME | standard-grade olive oil (OLE+KI) qualified by ME | SPECULATIVE | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/O/OLE_plus_KI_plus_U\|OLE+KI+U]] | kīnu ʿuṣār | standard-grade pressed olive oil (OLE+KI with U) | SPECULATIVE | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/O/OLE_plus_KI_plus_ME\|OLE+KI+ME]] | kīnu mesek | blended standard-grade olive oil (OLE+KI with ME) | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/O/OLIV\|OLIV]] |  | olive fruit (zayt) | PROBABLE | PROBABLE (lexicon) |
 | [[wiki/linear-a/words/A/A_DA\|A-DA]] |  | unread |  | unread |
 | [[wiki/linear-a/words/K/KO_A_DU_WA\|KO-A-DU-WA]] | Qō-Addua | personal name, 'Hope in Addu' (Amorite Quwi-Haddu) | SPECULATIVE | SPECULATIVE (lexicon) |
@@ -115,7 +115,7 @@ Unicode (Linear A block):
 
 ### Notes
 
-Recto of TY3b, an oil ledger divided into four ruled registers (GORILA I 327). Alongside the oil grades on TY3b (OLE+KI, OLE+MI, OLE+NE), face a records OLE+U, OLE+QIf, OLE+KI+U, OLE+KI+ME, OLE+TU, and OLIV. NE-KI reflects a line-break join: GORILA prints NE at the end of line 1 and a damaged OLE+KI with dotted 5 at the start of line 2. A-DA (A dotted in both copies) is a sole attestation and remains unread; the headings \]ZA-\*321, A-DU-\[?\]-\[?\], and A-KU-TU-\*361\[ are broken, and OLE+MI in the first section lacks a preserved numeral.
+Face a of TY 3, an oil ledger in four ruled registers (GORILA I 327); face b is TY3b. Beside the oil grades of face b (OLE+KI, OLE+MI, OLE+NE), face a records OLE+U, OLE+QIf, OLE+KI+U, OLE+KI+ME, OLE+TU, and OLIV. GORILA prints NE at the end of line 1 and a damaged OLE+K\[I\] with a dotted 5 at the start of line 2, so the corpus's NE-KI joins two lines and is no word. A-DA (A dotted in both copies) is a sole attestation and remains unread; the headings \]ZA-\*321, A-DU-\[?\]-\[?\], and A-KU-TU-\*361\[ are broken, and OLE+MI in the first section lacks a preserved numeral. OLIV (.4) and OLE+MI (.5) break after their numerals, 4\[ and 2\[ (GORILA I 327).
 
 ### Source
 

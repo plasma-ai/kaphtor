@@ -1,18 +1,18 @@
 ---
 name: wiki/linear-a/words/M/MA_RI_TA2
 title: "MA-RI-TA₂"
-desc: "marʾ(i)tā: the Lady (divine title; personal-name element). Lexicon, SPECULATIVE (tier 1)."
-tags: ["linear-a", "word", "tier-1", "epithet", "hapax", "personal_name"]
+desc: "marʾitā: the Lady (divine title). Lexicon, SPECULATIVE (tier 1)."
+tags: ["linear-a", "word", "tier-1", "epithet", "hapax"]
 kind: "word"
 form: "MA-RI-TA₂"
 datasets: ["lexicon"]
 tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.3
-reading: "marʾ(i)tā"
+reading: "marʾitā"
 attestations: ["HT90"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # MA-RI-TA₂
@@ -31,17 +31,19 @@ updated: 2026-12-07T02:51:06Z
 
 | Field | Value |
 |---|---|
-| Reading | marʾ(i)tā |
-| Meaning | the Lady (divine title; personal-name element) |
+| Reading | marʾitā |
+| Meaning | the Lady (divine title) |
 | Root | m-r-ʾ |
 | Proto-Semitic | \*marʾ-at- (#55) |
 | Language layer | Semitic |
-| Tags | epithet, hapax, personal_name |
-| Semantic field | personal_name |
+| Tags | epithet, hapax |
+| Semantic field | divine |
 
 ### Note
 
-Second element of HT 90 SI-RU-MA-RI-TA₂ (GORILA I 143): primary reading šīru marʾ(i)tā 'song of the Lady' (cultic hymn/festival allocation, see SI-RU-MA-RI-TA₂); rival PN Ṣill-marʾita 'Shade of the Lady' (Amorite pattern Ṣill-Haddu, Gelb 1980, no. 6482; Ṣill-ʿAnat, no. 4716). Feminine of marʾ- 'lord': Sabaic mrʾt 'woman, girl; lady, divine or human' (Biella 1982, 283), Akkadian mārtu (marʾatu, merʾatu) (CAD M/1 300), Aramaic mārtā 'lady', Arabic marʾat-. The glottal stop is unwritten, and TA₂ gives final -ta as in KI-RE-TA₂. See MA-RE and SI-RU-MA-RI-TA₂.
+Second word of HT 90 SI-RU-MA-RI-TA₂ šīru marʾitā 'singer of the Lady' (GORILA I 143). Feminine of marʾ- 'lord' (see MA-RE), with the i of Amorite MA-RI-TUM maʾritum. The glottal stop is unwritten, and TA₂ gives final -ta as in KI-RE-TA₂.
+
+One attestation.
 
 ### Cognates
 
@@ -49,13 +51,11 @@ Second element of HT 90 SI-RU-MA-RI-TA₂ (GORILA I 143): primary reading šīru
 |---|---|
 | Sabaic | mrʾt 'woman, girl; lady, divine or human' (Biella 1982, 283) |
 | Akkadian | mārtu (marʾatu, merʾatu) 'daughter, girl, woman' (CAD M/1 300) |
-| Aramaic | mārtā 'lady' (Martha) |
-| Arabic | marʾat-, imraʾat- 'woman' |
 | Amorite | MA-RA-TUM maʾratum, MA-RI-TUM maʾritum, names (Gelb 1980, nos. 4536, 4541) |
 
 ### Source
 
-di Mino; Gelb 1980
+di Mino; GORILA I; Biella 1982; CAD M/1; Gelb 1980
 
 ## Attestations
 

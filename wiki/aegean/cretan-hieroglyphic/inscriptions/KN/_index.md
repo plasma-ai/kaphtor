@@ -2,7 +2,7 @@
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/KN
 desc: "Cretan Hieroglyphic inscriptions from Knossos."
 created: 2026-11-30T18:47:11Z
-updated: 2026-11-30T18:47:11Z
+updated: 2026-12-07T22:45:49Z
 ---
 
 # wiki/aegean/cretan-hieroglyphic/inscriptions/KN
@@ -91,11 +91,11 @@ updated: 2026-11-30T18:47:11Z
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_041|CHIC_041]]: Cretan Hieroglyphic inscription CHIC_041 (Médaillon (He)), Knossos, [MM II].
 
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_042|CHIC_042]]: Cretan Hieroglyphic inscription CHIC_042 ((He)), Knossos, [MM II].
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_042|CHIC_042]]: Cretan Hieroglyphic inscription CHIC_042 (Médaillon (He)), Knossos, [MM II].
 
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_043|CHIC_043]]: Cretan Hieroglyphic inscription CHIC_043 ((He)), Knossos, [MM II].
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_043|CHIC_043]]: Cretan Hieroglyphic inscription CHIC_043 (Médaillon (He)), Knossos, [MM II].
 
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_044|CHIC_044]]: Cretan Hieroglyphic inscription CHIC_044 ((He)), Knossos, [MM II].
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_044|CHIC_044]]: Cretan Hieroglyphic inscription CHIC_044 (Médaillon (He)), Knossos, [MM II].
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_045|CHIC_045]]: Cretan Hieroglyphic inscription CHIC_045 (Médaillon (He)), Knossos, [MM II].
 

@@ -59,7 +59,7 @@ updated: 2026-12-07T17:00:05Z
 
 | Inscription | Site | Object | Material | Face | Sequence |
 |---|---|---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_097\|CHIC_097]] | Malia, Palais |  |  | gamma | `040-070-038` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_097\|CHIC_097]] | Malia (Palace) |  |  | gamma | `040-070-038` |
 
 ## Notes
 

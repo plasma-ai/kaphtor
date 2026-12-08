@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_056
-title: "CHIC_056 — Four-sided bar #056"
+title: "CHIC_056—Four-sided bar #056"
 desc: "Cretan Hieroglyphic inscription CHIC_056 (Barre à 4 faces (Hh)), Knossos, [MM II]."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "kn"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_056 — Four-sided bar #056
+# CHIC_056—Four-sided bar #056
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/_index|..]]
 
@@ -58,7 +58,8 @@ updated: 2026-12-07T03:27:58Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | 2-column ledger: 483-&gt;46, 800-&gt;85, 540-&gt;44, 800-&gt;83 (sum 258/2,623 = 9.84%) |
 | Words | \[026\]-\[061\], A-DA\*-JA 483, \[044\]-TA\* 46, NA\*-RE-SA 800, \[044\]-TA\* 85, 540 \[044\] 44, A-DA\*-NA\* 800, \[044\]-TA\* 83 |
-| Notes | Header face c X 026-061 maps 026 to AB09 se in FMV 2022 p. 104; with 061 = final -t (SPECULATIVE) the heading is a feminine noun. The layout follows CHIC's own table (p. |
+| Gloss | \[026\]-t (heading) ‖ Adaya (a-da-ja) 483, share 46 ‖ na-re-sa 800, share 85; ⟨the same⟩ 540, share 44 ‖ the lord (a-da-na; or Adānu) 800, share 83. Knossos ledger of three accounts, each paying about a tenth as 044-049 (p=0.00030; general portion/ration/allotment category, exploratory DULAT 558 mnt / pp. 590–591 mt if 044=ma/mi) |
+| Notes | Header face c X 026-061 maps 026 to AB 09 se in FMV 2022, 104; with 061 = final -t (SPECULATIVE) the heading forms a feminine noun. The layout follows CHIC's synoptic two-column table (CHIC 1996, 108–109). |
 
 ## Lexicon entries attested
 
@@ -66,7 +67,8 @@ updated: 2026-12-07T03:27:58Z
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/A_DA_JA\|A-DA\*-JA]] | `042-057-038` | Tier 1 (SPECULATIVE) | Adaya (personal name, the holder of an account) |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/A_DA_NA\|A-DA\*-NA\*]] | `042-057-070` | Tier 1 (SPECULATIVE) | lord, master (the heading of an account) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA_TI\|&#91;044&#93;-TA\*/TI\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/NA_RE_SA\|NA\*-RE-SA]] | `070-031-019` | Tier 0 (UNASSIGNED) | Unassigned Knossos account or personal name (counted 60, 800, and 540) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
 
 ## Apparatus
 

@@ -1,21 +1,21 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/RA_TI
-title: "RA*-TI* (013-050)"
-desc: "Cretan Hieroglyphic word RA*-TI* [013-050], Tier 0 UNASSIGNED: a term of the Aegean (Cycladic) layer, meaning unknown; the word of Linear A RE-TI, with a in the first syllable (on the three-…."
+title: "RA-TI* (013-050)"
+desc: "Cretan Hieroglyphic word RA-TI* [013-050], Tier 0 UNASSIGNED: a term of the Aegean (Cycladic) layer, meaning unknown; the word of Linear A RE-TI, with a in the first syllable (on the three-…."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "unassigned"]
 kind: "cretan_hieroglyphic_word"
-form: "RA*-TI*"
+form: "RA-TI*"
 tier: 0
 confidence: "UNASSIGNED"
 confidence_score: 0.0
-reading: null
+reading: ""
 attestations: 1
 status: "UNASSIGNED"
 created: 2026-12-05T20:16:48Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# RA*-TI* (013-050)
+# RA-TI* (013-050)
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/_index|..]]
 
@@ -27,7 +27,7 @@ updated: 2026-12-07T02:51:06Z
 
 | Field | Value |
 |---|---|
-| Headword | RA\*-TI\* |
+| Headword | RA-TI\* |
 | CH sequence | `013-050` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_013\|CH_013]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_050\|CH_050]]) |
 | Sign-value basis | 013=ra CANDIDATE; 050=ti SPECULATIVE |
 | Meaning | a term of the Aegean (Cycladic) layer, meaning unknown; the word of Linear A RE-TI, with a in the first syllable (on the three-sided prism CHIC_264, beside 044-049 and 044-005) |
@@ -51,10 +51,10 @@ updated: 2026-12-07T02:51:06Z
 
 | Inscription | Site | Object | Material | Face | Sequence |
 |---|---|---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_264\|CHIC_264]] | Iraklio (Herakleion) |  |  | alpha | `X 013-050` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_264\|CHIC_264]] | Heraklion |  |  | alpha | `X 013-050` |
 
 ## Notes
 
-Linear A has the word as RE-TI, some centuries later, with e where the older script writes a; the two scripts write one word, and no Semitic reading is on record: marked as likely a term of the Aegean layer, called Cycladic.
+Malia Quartier Mu clay medallion CHIC_073, face a (X 013-050, HM 1655; CHIC 1996, 128–129), matching Pre-Greek toponymic/ethnic stem Λατ- (Lato, Cretan Λατώ), assigned to the Aegean (Cycladic) layer. Neopalatial Linear A attests RE-TI (MA 2b.1, broken at left; MI Zb 3, doubtful), with e- corresponding to Protopalatial a-. One attestation.
 
 <!-- END kaphtor:record -->

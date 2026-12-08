@@ -1,7 +1,7 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_He_009
-title: "PE_He_009 — PE He 009"
-desc: "Cretan Hieroglyphic inscription PE_He_009 (inscription), Petras, date unspecified."
+title: "PE_He_009—PE He 009"
+desc: "Cretan Hieroglyphic inscription PE_He_009 (Medallion (He)), Petras, date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "pe"]
 kind: "cretan_hieroglyphic_inscription"
 id: "PE_He_009"
@@ -9,10 +9,10 @@ site: "Petras"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-05T20:16:48Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# PE_He_009 — PE He 009
+# PE_He_009—PE He 009
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/_index|..]]
 
@@ -26,7 +26,10 @@ updated: 2026-12-05T20:16:48Z
 |---|---|
 | ID | PE_He_009 |
 | Common name | PE He 009 |
+| Object type | Medallion (He) |
 | Category / layer | post_chic |
+| Material | clay |
+| Site | Petras |
 | Site code | PE |
 | Transcription confidence | high |
 | Review status | SOURCE_BACKED |

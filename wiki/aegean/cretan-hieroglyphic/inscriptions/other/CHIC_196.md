@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_196
-title: "CHIC_196 — Elliptical stamp seal #196"
-desc: "Cretan Hieroglyphic inscription CHIC_196 (Cachet elliptique (S)), Gortys, date unspecified."
+title: "CHIC_196—Elliptical stamp seal #196"
+desc: "Cretan Hieroglyphic inscription CHIC_196 (Cachet elliptique (S)), Gortyn, date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "other"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_196"
-site: "Gortys"
+site: "Gortyn"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T17:00:05Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_196 — Elliptical stamp seal #196
+# CHIC_196—Elliptical stamp seal #196
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/_index|..]]
 
@@ -29,12 +29,12 @@ updated: 2026-12-07T17:00:05Z
 | Common name | Elliptical stamp seal #196 |
 | Object type | Cachet elliptique (S) |
 | Category / layer | sceaux |
-| Material | Calcédoine. ▲ |
-| Site | Gortys |
+| Material | Calcédoine |
+| Site | Gortyn |
 | Site code | GORTIS |
 | Museum | AM 1938.924 |
-| CMS reference | CMS VI, • (CS 141) |
-| Edition / page ref | SM I, P. 34; CMS VI, • (CS 141) |
+| CMS reference | CMS VI, • |
+| Edition / page ref | CMS VI, •. |
 | Transcription confidence | MEDIUM |
 | Review status | SOURCE_BACKED |
 

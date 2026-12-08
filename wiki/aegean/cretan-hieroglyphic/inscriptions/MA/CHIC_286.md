@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_286
-title: "CHIC_286 — Four-sided prism #286"
+title: "CHIC_286—Four-sided prism #286"
 desc: "Cretan Hieroglyphic inscription CHIC_286 (Prisme à 4 faces (S)), Malia, date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "ma"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Malia"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-05T20:16:48Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_286 — Four-sided prism #286
+# CHIC_286—Four-sided prism #286
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/_index|..]]
 
@@ -54,12 +54,6 @@ updated: 2026-12-05T20:16:48Z
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/KA_NA\|KA-NA\*]] | `047-070` | Tier 1 (SPECULATIVE) | Qanay (personal name, the short form of Qanāʾil) |
-
-## External viewers and seal records
-
-| Resource | Label | URL |
-|---|---|---|
-| ERC INSCRIBE 3D viewer | S (3/4) 01 | https://www.inscribercproject.com/Seal_MA_V_S_%283_4%29_01.php |
 
 ## Apparatus
 

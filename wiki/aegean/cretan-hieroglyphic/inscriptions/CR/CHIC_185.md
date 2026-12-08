@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_185
-title: "CHIC_185 — Round stamp seal #185"
+title: "CHIC_185—Round stamp seal #185"
 desc: "Cretan Hieroglyphic inscription CHIC_185 (Cachet rond (S)), Crete (provenance uncertain), date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "cr"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Crete (provenance uncertain)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T17:00:05Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_185 — Round stamp seal #185
+# CHIC_185—Round stamp seal #185
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/_index|..]]
 
@@ -31,8 +31,8 @@ updated: 2026-12-07T17:00:05Z
 | Category / layer | sceaux |
 | Material | Jaspe vert |
 | Site | Crete (provenance uncertain) |
-| Site code | &lt;CR (?)&gt; |
-| Museum | Coll. part.? (Dessin ÉM) |
+| Site code | CR (?) |
+| Museum | Coll. part. ? (Dessin ÉM) |
 | CMS reference | CMS •, • |
 | Edition / page ref | CMS •, •. |
 | Transcription confidence | MEDIUM |
@@ -55,13 +55,14 @@ updated: 2026-12-07T17:00:05Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: X 070-056-057-011 &gt;&lt; |
 | Words | NA\*-DU-DA\*-I\* |
-| Notes | Known only from Chapouthier's drawing; museum attribution corrected from the shifted AM 1938.932 entry to Coll. part.? (Dessin ÉM) per CHIC p. 218. |
+| Gloss | na\*-du-da\*-i\* (reversed i\*-da\*-du-na\*: ancestral name Ditanu, Ugaritic ddn/dtn) |
+| Notes | Known only from Chapouthier's drawing; museum attribution verified as Coll. part. ? (Dessin ÉM) on CHIC p. 218. Rival: Ugaritic dd 'beloved' (DULAT 262), or forward na\*-du-da\*-i\* comparing Ugaritic /n-d-d/ 'to go' (DULAT 611–612) and Akkadian nādu 'to praise' (CAD N/1 101). |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/NA_DU_DA_I\|NA\*-DU-DA\*-I\*]] | `070-056-057-011` | Tier 1 (SPECULATIVE) | reversed i\*-da\*-du-na\* compares Ugaritic ddn/dtn (Amorite Ditan(um), deified dynastic ancestor) and dd 'beloved'; forward compares Ug. /n-d-d/ 'to go' and Akk. nādu 'to praise' |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/NA_DU_DA_I\|NA\*-DU-DA\*-I\*]] | `070-056-057-011` | Tier 1 (SPECULATIVE) | Ditanu (ancestral name, under reversed reading i\*-da\*-du-na\*) |
 
 ## Apparatus
 

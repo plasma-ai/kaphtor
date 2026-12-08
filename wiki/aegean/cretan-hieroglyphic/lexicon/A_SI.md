@@ -42,7 +42,7 @@ updated: 2026-12-07T02:51:06Z
 
 | Language | Citation |
 |---|---|
-| Akkadian | asû 'physician', from Old Akkadian on (CAD A/2, s.v. asû A) |
+| Akkadian | asû A 'physician' (CAD A/2 344–347) |
 | Amorite | ʔāsiy 'physician' |
 | Aramaic | ʾsy 'physician' (DNWSI 88) |
 

@@ -4,7 +4,7 @@
     "authors": "Tom di Mino",
     "version": "2.0",
     "created": "2026-06-25",
-    "updated": "2026-12-06",
+    "updated": "2026-12-07",
     "methodology": "PD signs take a Linear A value only where held scholarship proposes a PD/LA homomorph: Duhoux 1983, 34 n. 2; Younger's eight equations in Meissner & Salgarella 2024, Table 7.1, 145; Montecchi, Streccioni & Ferrara 2024, 275, 280; Davis 2026, Table 8.2, 318. Each sign's `scholarly_homomorphs` lists them. The earlier semantic chains through CH pictograph labels (sign-evolution-map.json) are withdrawn where held sources contradict them; Gordon's acrophonic values stay as rival input.",
     "sources": {
       "Davis 2026": "Davis, Brent. The Undeciphered Aegean Scripts: Linguistic Investigations into the Languages They Encode. Cambridge University Press, 2026. Used here: Table 8.2 (fourteen PD/LB/LA trios) and n. 802, p. 318; the syllabotactic test of ch. 8, pp. 318–336; Table 9.2 (twenty-one CH/LB/LA trios), p. 343.",
@@ -49,8 +49,8 @@
         },
         {
           "source": "di Mino (2026)",
-          "value": "unresolved (syllabogram vs. logogram AB 100 VIR)",
-          "basis": "Zero fixed-anchor neighbors (64% word-final); affixation on [13]-[01] favors either logogram VIR in an inflecting title (cf. B15 MA-di?-[01] / LA MA-DI) or an inflected final syllable."
+          "value": "de? (#1/812 Pure LA pair with PD 13 = pa?; standalone VIR logogram refuted)",
+          "basis": "Joint scoring across all 812 collision-free CV pairs on Pure Blind Linear A bigrams ranks (PD 13 = pa?, PD 01 = de?) #1 (+1.77: ka-pa 7x, pa-de 3x [HT 9a, 9b, 122a], i-pa 1x, di-de 4x [HT 86a/b, 95a/b]), matching PD 01's 63.6% word-final profile (7/11 final, 1/11 initial on A11) and independently yielding B15 MA-DI-DE = Akkadian LÚ mādidu 'temple grain-measuring official' (CAD M/1 16–17, √m-d-d; cf. LA MA-DI and CH MI*-TE*-TE* / MI*-DA*). Zero single-sign groups (0/61) and Chao1 = 50.1 (bias-corrected 49.0) refute standalone logographic VIR readings. Rival: post-determinative classifier [VIR] (fails A11 initial position and leaves B19 MA-I-[13] without classifier)."
         }
       ]
     },
@@ -128,8 +128,8 @@
       "alternative_readings": [
         {
           "source": "di Mino (2026)",
-          "value": "unresolved CV syllabogram (nu? / ru? / ri?; classifier refuted)",
-          "basis": "0/4 word-final (2 initial, 2 medial before -[18] and -TE), refuting a post-determinative role; Dual-Gate leads nu/ru/ri (splits across Side A vs. B)."
+          "value": "nu? (bijection lead, 3/3 Pure LA bigrams; rival ru?)",
+          "basis": "Occurs 0/4 times word-final (2 initial, 2 medial before -NI and -TE), refuting a post-determinative classifier. Under 1-to-1 bijection with PD 37 = ri? and PD 27 = si?, nu? hits 3/3 Pure Linear A bigrams (ka-nu 1x [HT 97a], nu-ni 2x [Platanos PL Zf 1], nu-te 4x), reading B28 [02]-NU-TE-NA-TI on Semitic √n-t-n / √n-d-n (CAD N/1 41 nadānu, pl. nadānātu; CAD N/2 310 nudunnû) alongside A8 [02]-KA-NU-NI-[?] and A24 NU-NI-[17]-DA/. Rival: ru? (3/3 LA bigrams; *ladan- resin, CAD L 36, DULAT 502, Beekes 2010, 855) and wi? (Egyptian wdn 'offer libation', Hattic witanu; misses ka-wi 0x)."
         }
       ]
     },
@@ -230,6 +230,13 @@
           "ab": "AB79",
           "value": "zu"
         }
+      ],
+      "alternative_readings": [
+        {
+          "source": "di Mino (2026)",
+          "value": "ta? (CH 049 Cretan-synced; working grid keeps held-source AB 79 zu? to preserve B14 PD 14 = ta?)",
+          "basis": "Exposes the Disc's sharpest two-sign bijection fork with PD 14 (AB 59 ta?). In the zero-override working grid (Fork Alpha), PD 10 retains Montecchi et al.'s held-source OPEN equation AB 79 zu? (2024, 280; #4/45 before PD 23 = na, zu-na +2.42 x2, L1 = 0.44), keeping PD 14 = AB 59 ta? on B14 KI-TA-NI (*kitn- 'linen', PK Zb 21 KI-TA-NI-TE) and reading A14/A20 [02]-SI-MI-ZU-NA-NI on √w-z-n (*mīzān- 'weighed portion, scales', DULAT 599–600 mzn; cf. HT 140 MI-SI-NI) or √z-w-n (*māzôn 'temple provisions', BDB 265, CAD Z 43 zanānu B). Rival (Cretan-synced Fork Beta): reading PD 10 as CH 049 arrow ta? (4/4 LA bigrams on A14/A20 [02]-SI-MI-TA-NA-NI, cf. HT 96a SI-MI-TA) requires moving PD 14 to ru? (B14 KI-RU-NI, CAD K 411 kirû 'orchard'); CH 005 = za is a lashed eye (CHIC 387) and fails za-na (0/2)."
+        }
       ]
     },
     {
@@ -301,8 +308,8 @@
       "alternative_readings": [
         {
           "source": "di Mino (2026)",
-          "value": "unresolved (pa? / se? / nu?)",
-          "basis": "Splits across Side A (pa) and Side B (se); Knossos Linear B pa-de is a viable parallel only as an inflecting epithet, not a bare divine name."
+          "value": "pa? (#1/812 Pure LA pair with PD 01 = de?; inflecting √p-d-y stem)",
+          "basis": "Across all 812 collision-free CV pairs scored strictly on Pure Blind Linear A bigrams (zero CH-42 input), (PD 13 = pa?, PD 01 = de?) ranks #1 (+1.77: A1/A26 ka-pa 7x, A1/A26/A30/B7/B8 pa-de 3x [HT 9a, 9b, 122a], B19 i-pa 1x), aligning the 6-group Side A/B paradigm (A30 PA-DE, A26 [02]-KA-PA-DE, A1 [02]-KA-PA-DE-NI/, B8 [15]-TI-PA-DE-NI, B7 PA-DE-RE-DI, B19 MA-I-PA) with Semitic √p-d-y 'redeem, ransom' (DULAT 653–654 /p-d-y/; cf. LA HT 9a/b, 122a PA-DE and Knossos LB KN Fp(1) 1.4, 48.2 pa-de, Ga(4) 953.2 pa-de-i). Because B19 MA-I-PA drops PD 01, the stem behaves as an inflecting verbal or participial epithet rather than an invariable proper divine name. Rival: se? (Side B ti-se lead; misses out-of-paradigm B15 MA-DI-DE)."
         }
       ]
     },
@@ -323,6 +330,13 @@
           "ch": "CH_034",
           "ab": "AB59",
           "value": "ta"
+        }
+      ],
+      "alternative_readings": [
+        {
+          "source": "di Mino (2026)",
+          "value": "ta? (AB 59 held-source OPEN, 3/3 Pure LA bigrams; Fork Beta rival ru?)",
+          "basis": "Younger's AB 59 ta? equation (Meissner & Salgarella 2024, Table 7.1, 145) hits 3/3 Pure Linear A bigrams across B14 and A23 (ki-ta 3x, si-ta 3x, ta-ni 4x) with zero collision when PD 10 keeps held-source AB 79 zu?, reading B14 KI-TA-NI (*kitn- 'linen tunic', DULAT 464 ktn; CAD K 465–473 kitinnû/kitītu/kitû) directly beside PK Zb 21 KI-TA-NI-TE and B6 KI-NA-NI-TA₂/. Rival: under Cretan-synced Fork Beta (PD 10 = CH 049 ta?), collision-free ru? hits 3/3 bigrams (B14 KI-RU-NI, CAD K 411 kirû 'temple orchard'), while non-bijective nu? reads KI-NU-NI (CAD K 393 kinūnu 'brazier')."
         }
       ]
     },
@@ -368,6 +382,13 @@
           "ab": "AB74",
           "value": "ze"
         }
+      ],
+      "alternative_readings": [
+        {
+          "source": "di Mino (2026)",
+          "value": "ki? (AB 67 confirmed over AB 74 ze)",
+          "basis": "Occurs 2/2 times group-initial (B6, B14), matching Linear A KI (39/81 = 48.1% initial) and hitting both ki-na (B6) and ki-ta (B14) under Davis's Table 8.2 trio 10 (2026, 318 n. 802). Rival: Timm's AB 74 ze (Montecchi et al. 2024, 275) fails across 871 intact Linear A words (0 intact ZE tokens; ze-na 0, ze-ta 0)."
+        }
       ]
     },
     {
@@ -380,7 +401,14 @@
       "la_phonetic_value": null,
       "la_confidence": null,
       "bridge_confidence": "UNRESOLVABLE",
-      "bridge_basis": "PD 'lid' semantically related to vessels but no direct CH/LA pictographic match."
+      "bridge_basis": "PD 'lid' semantically related to vessels but no direct CH/LA pictographic match.",
+      "alternative_readings": [
+        {
+          "source": "di Mino (2026)",
+          "value": "unresolved hapax (2/2 bigrams only on taken values)",
+          "basis": "Appears once, inside A24 nu?/ru?-NI-[17]-DA/. Full 2/2 Linear A bigram hits (ni-X, X-da) occur only on already-assigned values (mi, ki [matching Platanos PL Zf 1 NU-NI-KI + HT 27a KI-DA], ta, ti, na, ja, sa), while collision-free su? hits 1/2 (ni-su 5x, su-da 0)."
+        }
+      ]
     },
     {
       "pd_sign": 18,
@@ -396,8 +424,8 @@
       "alternative_readings": [
         {
           "source": "di Mino (2026)",
-          "value": "u? (partial CV lead; rival nu?/ni?)",
-          "basis": "High-frequency bound enclitic (0% initial); leads overall A<->B but drops to #7/37 on strictly disjoint Side B environments behind nu and ni."
+          "value": "ni? (7/7 Pure LA bigrams, L1 = 0.204; bijection fork za? if PD 26 = ni?)",
+          "basis": "Strictly non-initial bound enclitic (0 initial, 7 medial, 5 final). Across 869 intact Linear A words, ni? is the sole value hitting 7/7 anchored bigrams (na-ni, ti-ni, ni-te, ni-ti) with the closest positional match (L1 = 0.204): reads B23 TI-NI-TE beside Hagia Triada HT 27a.1 TI-NI-TA 'Tinnit' and Zakros ZA 10a.1 TA-NA-TE (or Ugaritic ytnt 'gift-offering', DULAT 977; √ṯ-n-y 'chant', DULAT 910–911), preserves B14 KI-TA-NI and B6 KI-NA-NI-TA₂/, and aligns the five word-final -NI tokens as 1cs -nī with the -TI-I/ (-tī) refrain. Rival: assigning ni? to PD 26 instead shifts PD 18 to za? (6/7 LA bigrams, L1 = 0.14; reviving A8 [02]-KA-NU-ZA-[TI?] beside KN Zc 7 A-KA-NU-ZẠ-TỊ at the cost of B23 TI-NI-TE, B14 KI-TA-NI, and B6 KI-NA-NI-TA₂/), nu? (0/4 na-nu), or Cuneiform Luwian dānit-/ᶠdāniti- (Melchert 1993, 205)."
         }
       ]
     },
@@ -451,7 +479,14 @@
         "value": "o",
         "via": "CH_009 read as a vessel",
         "reason": "CH 009 = o is REJECTED in the CH sign values, and Younger pairs CH 009 with PD 08 and AB28 (Meissner & Salgarella 2024, 145)."
-      }
+      },
+      "alternative_readings": [
+        {
+          "source": "di Mino (2026)",
+          "value": "unresolved (2-token ceiling; e? / ke? / se? split)",
+          "basis": "Appears twice, always in stem -[24]-[20]-KA/-TE (B5, B13). Fourteen syllables hit 2/2 on X-ka and X-te (collision-free e, u, a, ja, supporting *manśaʾt- > maśśāʾat- 'offering tribute', KAI 69 mšʾt), whereas joint scoring with PD 24 = za? favors se (za-se 6x) or ke (za-ke 1x; *mansakt- > massēkat- 'libation', BDB 651). Kept unfrozen at n = 2."
+        }
+      ]
     },
     {
       "pd_sign": 21,
@@ -557,8 +592,8 @@
       "alternative_readings": [
         {
           "source": "di Mino (2026)",
-          "value": "unresolved coronal C1 (za? / di? / ta?)",
-          "basis": "A2/B10 and B5/B13 prove PD 24 is root-initial C1 undergoing prefix-triggered MA-C1C1 assimilation (cf. Linear A TI-TI-KU √n-t-k); exact phonetic value unresolvable."
+          "value": "za? (coronal/sibilant C1 lead; wa and di? eliminated)",
+          "basis": "Root-initial C1 undergoing MA-C1C1 assimilation in B13 (cf. Linear A TI-TI-KU). Across 871 intact Linear A words, za? is the sole syllable scoring positive on Strict Gate 1 (+0.47: ti-za 2x, ma-za 1x, ni-za 2x, plus di-za 1x), unlocking A2 ZA-NE-KA <-> B10 TI-ZA-NE-TE (CAD Z 43 zanānu B; DULAT 256 znt) and B25 TI-NA-NI-ZA (cf. ZA 5a O-TA-NI-ZA-SE). Schwartz's AB 54 wa fails (#25, 1/7), and di? fails B25 ni-di (0x). Rival: ta₂?/ta? (6/7 working bigrams)."
         }
       ]
     },
@@ -598,8 +633,8 @@
         },
         {
           "source": "di Mino (2026)",
-          "value": "unresolved (mi? / ne?)",
-          "basis": "Follows PI-NA in B22 and B29 (compare Palaikastro I-PI-NA-MI-NA); only anchored on Side B, so cannot undergo A<->B cross-validation."
+          "value": "mi? (tri-script SHIP lead)",
+          "basis": "Across all 48 frequent Linear A syllables, mi is the sole value scoring positive on every Cretan SHIP homomorph independently: PD 25 (3/3: B4 sa-mi, B22/B29 na-mi), CH 040 (3/4 against Firm-16 neighbors), and Linear A AB *86 (2/2: HT 140 *86-SỊ-NI -> MI-SI-NI 'scales', DULAT 599–600 mznm, right above *118 TALENTUM + KA 'pan', cf. KTU 1.24:34–37 kp mznm; MIL Zb 4). Egyptian mnš 'Mediterranean cargo ship' (Faulkner CDME 110; Jones 1988 no. 65) supplies a direct acrophonic source beside CAT = ma. Caveat: HT 140 signs are dotted, and GORILA I 237 allows logographic *86 SHIP."
         }
       ]
     },
@@ -622,8 +657,8 @@
         },
         {
           "source": "di Mino (2026)",
-          "value": "ro? or ni?",
-          "basis": "Binary split in Side A refrain [02]-KA-KU-[26]/ (LA KU-RO 'total' vs. ku-ni-te); no fixed anchors on Side B."
+          "value": "ro? (co-lead pa₃?; positional rival re?; ni? claimed by PD 18)",
+          "basis": "Evicted from ni? by 1-to-1 bijection once PD 18 claims ni?. On Side A [02]-KA-KU-[26]/ and KU-[26]-TE/-KA plus Side B B11 [02]-[26]-SU-NE, ro? achieves the broadest Pure Linear A bridge (ku-ro 38x, ro-te 1x, and B11 ro-su 2x [HT 104 PA-RO-SU-TI]), matching Semitic √k-l-l 'whole, complete offering' / Minoan ku-ro. Co-lead: pa₃? (ku-pa₃ 12x, pa₃-ka 1x; √k-p-r 'atonement' or √g-b-r, misses B11 pa₃-su 0x). Rival: re? (best positional fit L1 = 0.09, ku-re 6x, re-te 1x, re-su 1x; collides with held-source OPEN PD 39 = AB 27 re?)."
         }
       ]
     },
@@ -641,8 +676,8 @@
       "alternative_readings": [
         {
           "source": "di Mino (2026)",
-          "value": "unresolved (fails A<->B CV; AB 180 HIDE gives 0 phonetics)",
-          "basis": "GORILA I plates of MM IIB Phaistos PH 10/13a/15b confirm AB 180 HIDE is a standalone commodity logogram with zero phonetic complements; Disc A prefers ru while B prefers qe (fails disjoint CV)."
+          "value": "si? (15 tokens across 12 groups, 6/6 core stem/refrain LA bigrams; co-lead rival ru?)",
+          "basis": "MM IIB Phaistos tablets PH 10, 13a, and 15b (GORILA I 335–341) confirm AB 180 HIDE is a standalone commodity logogram yielding zero Linear A phonetics. Across PD 27's 15 occurrences (12 groups on both sides), assigning si? to high-frequency PD 27 rather than 2-token PD 41 hits 6/6 core stem and refrain Pure Linear A bigrams (ka-si 1x, si-mi 2x, si-pi 3x, si-ra₂ 1x, si-ta 3x, si-te 2x), reading B22 SI-PI-NA-MI as relative ša pāni 'before, in the presence of' (CAD P 85; commuting with B29 MA-PI-NA-MI *mippənê), B4 SA-MI-SI on Semitic √š-m-š 'minister to deities in cult' (DNWSI 1168; control: Egyptian šms), and A6/B2 SI-RA₂-TI-KA/-TE, while freeing ru? as an open rival on PD 06/14/41. Rival: co-lead ru? (misses ru-pi 0x on B22; reads lū-/l- prefix on B22 RU-PI-NA-MI and A6/B2 RU-RA₂-TI-KA/-TE, plus B4 SA-MI-RU √z-m-r, DULAT 284, CAD Z 36)."
         }
       ]
     },
@@ -665,8 +700,8 @@
       "alternative_readings": [
         {
           "source": "di Mino (2026)",
-          "value": "unresolved (strongest 2-sign compound candidate: [LEG]-[VIR]/)",
-          "basis": "2/2 initial and 100% paired exclusively with PD 01 (PEDESTRIAN) in clause-final refrain A15/A21 [28]-[01]/ (0 fixed anchors)."
+          "value": "unresolved (2-token ceiling in A15/A21 [28]-DE?/)",
+          "basis": "Occurs twice, always group-initial before PD 01 (de?) in the stroked cadence A15/A21 [28]-DE?/ immediately following the A14/A20 refrain; kept unfrozen at n = 2. Rival: two-sign logographic compound [LEG]-[VIR]/ (contra-indicated by Chao1 = 50.1 and 0/61 single-sign groups)."
         }
       ]
     },
@@ -754,7 +789,14 @@
       "la_phonetic_value": null,
       "la_confidence": null,
       "bridge_confidence": "UNRESOLVABLE",
-      "bridge_basis": "No CH/LA 'dove' sign. Dove is distinct from eagle in PD inventory."
+      "bridge_basis": "No CH/LA 'dove' sign. Dove is distinct from eagle in PD inventory.",
+      "alternative_readings": [
+        {
+          "source": "di Mino (2026)",
+          "value": "unresolved (5-neighbor ceiling; ri held by PD 37)",
+          "basis": "Surrounded by five anchored neighbors across A12, A23, and B16 (ka-X, X-na, ta-X, X-ni, te-X). Only ri scores positive (5/5, +1.62), colliding with PD 37 = ri?; collision-free zu? hits 3/5 (-1.58). Kept unfrozen."
+        }
+      ]
     },
     {
       "pd_sign": 33,
@@ -883,8 +925,8 @@
       "alternative_readings": [
         {
           "source": "di Mino (2026)",
-          "value": "ne? or ta? (Gate 2 rival za?; ni? falsified)",
-          "basis": "Side-B-only in (SA-)MA-[36]-TI-I/ (plene -tī); ne? fits CAD manû/šumnû & DNWSI mnt₂ 'spell', ta? fits *mattatī 'my gift'; Davis open ni? has 0x ma-ni and clashes with PD 26 in B11."
+          "value": "su? (collision-free lead, *maśʾatī 'my heave-offering'; co-lead ja?; ni? falsified)",
+          "basis": "Side-B-only medial sign in Chorus Refrain A (B18 MA-[36]-TI-I/, B21/B26 SA-MA-[36]-TI-I/, plene 1cs -tī) and B11 [02]-RO-[36]-NE. Once PD 14 holds ta? and PD 40 holds ne?, su? is the #1 collision-free survivor on Pure Linear A unique-bigram PMI (+0.277; su-ti 1x and ro-su 2x in HT 104 PA-RO-SU-TI), reading B18 MA-SU-TI-I/ as Northwest Semitic *maśʾatī 'my sacred heave-offering / assessed tribute' (< √n-ś-ʾ, Hebrew maśʾēt / maśʾôt, HALOT 640; Phoenician/Punic mšʾt in Marseille Sacrificial Tariff KAI 69, DNWSI 697; 0 Hurrian/Egyptian/Hattic hits, 1 Luwian *masatt(i)-) and B21/B26 SA-MA-SU-TI-I/ as *ša-maśʾatī 'that of my heave-offering'. Rival: collision-free co-lead ja? (ma-ja 2x, ja-ti 3x; *mayyātī 'my waters/libation', DULAT 529 mh/y, competing with 3 Egyptian mjt/mjtt lemmas) and non-bijective ne? (*manētī, CAD M/2 86, DNWSI 662) or ta? (*mattattī, DNWSI 710); Davis's open AB 30 ni? fails ma-ni (0x)."
         }
       ]
     },
@@ -926,8 +968,8 @@
       "alternative_readings": [
         {
           "source": "di Mino (2026)",
-          "value": "unresolved (post-determinative/emblem candidate vs. CV tu?)",
-          "basis": "3/4 word-final (A12/, A28/A31) with sole medial token directly before PD 01 VIR (B12 [38]-[01]), matching stacked classifier syntax; CV rival tu? remains open."
+          "value": "unresolved (4-token ceiling; 3/4 word-final, medial before PD 01 = de? on B12)",
+          "basis": "Occurs four times: word-final on A12/, A28, and A31, and medial before PD 01 = de? on B12 SI-MI-[38]-DE?. Kept unfrozen pending multi-context anchoring (CV candidate tu? or post-determinative emblem rival)."
         }
       ]
     },
@@ -964,8 +1006,8 @@
       "alternative_readings": [
         {
           "source": "di Mino (2026)",
-          "value": "unresolved (fails A<->B CV)",
-          "basis": "Side A prefers qe while Side B prefers ne; fails disjoint cross-validation and remains unfrozen."
+          "value": "ne? (sole ne? holder across A2, B10, B11, B1, A11; pa, pu, wa falsified)",
+          "basis": "Across five anchored neighbors (B1, A2/B10, B11, A11), pa, pu, and wa score 0/5, ruling out k-s-p and k-s-w on B1, while ro scores 2/5. With PD 25 = mi? and PD 36 moved to collision-free su?, PD 40 is the sole holder of ne? in the 28-syllabogram bijective grid, unlocking A2 ZA-NE-KA <-> B10 TI-ZA-NE-TE (CAD Z 43 zanānu B; DULAT 256 znt) and closing B11 [02]-RO-SU-NE. Rival: qe? (misses B10 qe-te, collides with Davis's PD 12 = qe) and lexical rival ru? (HT 10b KA-SA-RU; fails ru-ti 0/2)."
         }
       ]
     },
@@ -979,7 +1021,14 @@
       "la_phonetic_value": null,
       "la_confidence": null,
       "bridge_confidence": "UNRESOLVABLE",
-      "bridge_basis": "No CH/LA 'flute' sign in evolution map."
+      "bridge_basis": "No CH/LA 'flute' sign in evolution map.",
+      "alternative_readings": [
+        {
+          "source": "di Mino (2026)",
+          "value": "unresolved (2-token ceiling; collision-free 2/2 LA leads u? / qa? / ru? / du?; si? claimed by PD 27)",
+          "basis": "Appears only twice on the Disc (A10 [02]-KA-[41]-DA-TE and A11 DE-[41]-NE-TI). Assigning si? to 15-token PD 27 rather than 2-token PD 41 leaves PD 41 unfrozen at the same 2-token ceiling as PD 20 (DOLIUM): four collision-free syllables hit 2/2 Pure Linear A bigrams on A10 (u? +1.49, qa? +1.15, ru? +0.84, du? +0.14). Rival: non-bijective si? reproduces intact Arkhanes Linear A ARKH 2 .1 SI-DA-TE 'provisions' (BDB 845 ṣêdāh; DULAT 578 mṣd/ṣd) and Akkadian kašādu, while mi? (*ḥemdat, DULAT 357) is held by PD 25."
+        }
+      ]
     },
     {
       "pd_sign": 42,
@@ -1009,6 +1058,13 @@
           "source": "Duhoux 1983, 34 n. 2 (as restated by Davis 2026, 318 n. 802)",
           "ab": "AB66",
           "value": "ta₂"
+        }
+      ],
+      "alternative_readings": [
+        {
+          "source": "di Mino (2026)",
+          "value": "ta₂? (AB 66 word-final gentilic/title lock; rival su?)",
+          "basis": "Duhoux's AB 66 ta₂? trio (1983, 34 n. 2; excluded by Davis 2026, 318 n. 802 solely because PD 18 was unanchored) matches Linear A TA₂'s 7/8 (87.5%) word-final profile in HT/ZA and its feminine gentilic/title function (HT 122b *306-KI-TA₂ 'Akkoite woman', HT 90 SI-RU-MA-RI-TA₂), reading B6 KI-NA-NI-TA₂/ beside KH Wc 2005 KA-NA-NI-TI. Rival: su? (#1 bigram after NI, ni-su 5x; cf. LA KU-NI-SU)."
         }
       ]
     },

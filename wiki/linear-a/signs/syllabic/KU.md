@@ -10,7 +10,7 @@ sign_number: "AB81"
 status: "conventional"
 value: "ku"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # KU
@@ -63,7 +63,7 @@ No CH ancestor—Linear A innovation, possibly from MM flying bird motif (Ferrar
 | Word | Reading | Confidence |
 |---|---|---|
 | [[wiki/linear-a/words/star/star47_KU_NA\|\*47-KU-NA]] | sōkuna | SPECULATIVE |
-| [[wiki/linear-a/words/star/star188_plus_KU\|\*188+KU]] | buṭnu + KU | SPECULATIVE |
+| [[wiki/linear-a/words/star/star188_plus_KU\|\*188+KU]] | quṭāru | SPECULATIVE |
 | [[wiki/linear-a/words/A/A_DU_KU_MI_NA\|A-DU-KU-MI-NA]] | ʾAddu-kummina | SPECULATIVE |
 | [[wiki/linear-a/words/A/A_JA_KU\|A-JA-KU]] | ʾAyaku | SPECULATIVE |
 | [[wiki/linear-a/words/A/A_KU_JU_PA\|A-KU-JU-PA]] | ʾakulpa | SPECULATIVE |

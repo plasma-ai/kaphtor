@@ -44,7 +44,7 @@ updated: 2026-12-07T17:00:05Z
 | Ugaritic | s/śs/św 'horse' (DULAT 760–761); šš, ss (PNs, DULAT 760, 834) |
 | Akkadian | sīsû 'horse' (CAD S 328); sāsu 'moth; a stone' (CAD S 196) |
 | Hebrew | šēš 'alabaster, marble; fine linen; six' (HALOT 1663); sās 'clothes moth' (HALOT 761) |
-| Linear A | A-SA-SU-MA-I-SE (contains -SA-SU-) |
+| Linear A | GO Wc 1a A-SA-SỤ-MA-I-SẸ (SU and SE dotted; GORILA II 2, unread) |
 
 ## Symmetric multi-family rivals
 
@@ -54,18 +54,14 @@ updated: 2026-12-07T17:00:05Z
 | Hurrian | Saturated s-s stems |
 | Egyptian | šs 'linen, cord, alabaster', zš 'nest', zšꜣ 'prayer' |
 
-## Linear A parallels
-
-A-SA-SU-MA-I-SE.
-
 ## Attestations
 
 | Inscription | Site | Object | Material | Face | Sequence |
 |---|---|---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_109\|CHIC_109]] | Malia |  |  | a | `019-034 1 003-•\[` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_109\|CHIC_109]] | Malia (Palace) |  |  | a | `019-034 1 003-•\[` |
 
 ## Notes
 
-Malia Palace two-sided clay blade CHIC_109, face a (HM 1386, CHIC 1996, 159), where the vertical stroke following 019-034 is the numeral 1. Fully readable on core signs, but held at tier 1 because a two-syllable s-s stem is heavily saturated across Semitic, Anatolian, Hurrian, and Egyptian. One attestation.
+Malia Palace two-sided clay blade CHIC_109, face a (HM 1385, CHIC 1996, 159), where the vertical stroke following 019-034 is the numeral 1. Fully readable on core signs, but held at tier 1 because a two-syllable s-s stem is heavily saturated across Semitic, Anatolian, Hurrian, and Egyptian. One attestation.
 
 <!-- END kaphtor:record -->

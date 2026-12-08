@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_325
-title: "CHIC_325 — Chamaizi vase #325"
-desc: "Cretan Hieroglyphic inscription CHIC_325 (Vase de Chamaizi (Yb)), Malia, Palais, MM II."
+title: "CHIC_325—Chamaizi vase #325"
+desc: "Cretan Hieroglyphic inscription CHIC_325 (« Vase de Chamaizi » (Yb)), Malia (Palace), MM II."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "ma"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_325"
-site: "Malia, Palais"
+site: "Malia (Palace)"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-05T20:16:48Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_325 — Chamaizi vase #325
+# CHIC_325—Chamaizi vase #325
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/_index|..]]
 
@@ -27,13 +27,14 @@ updated: 2026-12-05T20:16:48Z
 | ID | CHIC_325 |
 | CHIC number(s) | #325 |
 | Common name | Chamaizi vase #325 |
-| Object type | Vase de Chamaizi (Yb) |
+| Object type | « Vase de Chamaizi » (Yb) |
 | Category / layer | autres |
-| Site | Malia, Palais |
+| Material | Argile |
+| Site | Malia (Palace) |
 | Site code | MA/P |
 | Date | MM II |
 | Museum | HM — |
-| Edition / page ref | EM, H. 32. |
+| Edition / page ref | ÉM, H. 32. |
 | Transcription confidence | MEDIUM |
 | Review status | SOURCE_BACKED |
 
@@ -46,12 +47,6 @@ updated: 2026-12-05T20:16:48Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_028|CH_028]] (three-pronged plant / branch).
-
-## External viewers and seal records
-
-| Resource | Label | URL |
-|---|---|---|
-| ERC INSCRIBE 3D viewer | Yb 01 | https://www.inscribercproject.com/Clay_vessel_MA_M_Yb_01.php |
 
 ## Source
 

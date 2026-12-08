@@ -1,14 +1,14 @@
 ---
 name: wiki/names/semitic/names/SI_RU
 title: "SI-RU"
-desc: "ṣillu: shade, protection (personal-name element). Semitic, CANDIDATE."
-tags: ["names", "personal-name", "semitic"]
+desc: "šīru: singer (title, an entry in a KI-RO roster). Semitic, SPECULATIVE."
+tags: ["names", "title", "semitic"]
 kind: "name"
 form: "SI-RU"
-reading: "ṣillu"
+reading: "šīru"
 attestations: ["HT55a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # SI-RU
@@ -19,36 +19,43 @@ updated: 2026-11-11T23:39:03Z
 
 <!-- BEGIN kaphtor:record -->
 
-**ṣillu** · shade, protection (personal-name element)
+**šīru** · singer (title, an entry in a KI-RO roster)
 
 | Field | Value |
 |---|---|
-| Kind | [[wiki/names/guide/kinds/people\|Personal name]] |
-| Reading | ṣillu |
-| Meaning | shade, protection (personal-name element) |
+| Kind | [[wiki/names/guide/kinds/titles\|Title]] |
+| Reading | šīru |
+| Meaning | singer (title, an entry in a KI-RO roster) |
 | Language layer | [[wiki/names/semitic/_index\|Semitic]] |
-| Root | [[wiki/names/semitic/roots/ss-l-l\|ṣ-l-l]] |
-| Proto-Semitic | \*ṯ̣il(l)- (#959) |
-| Reading's standing | CANDIDATE |
-| Standing as a personal name | CANDIDATE |
+| Root | [[wiki/names/semitic/roots/sh-y-r\|š-y-r]] |
+| Proto-Semitic | \*šVyVr- (#618) |
+| Reading's standing | SPECULATIVE |
+| Standing as a title | CANDIDATE |
 | Standing of the layer | CANDIDATE (lexicon_reading) |
-| Source | di Mino |
+| Source | di Mino; GORILA I; DULAT; HALOT; Huffmon 1965; Gelb 1980 |
 
 ## Note
 
-Name on the HT 55a KI-RO list (SI-RU 1) and first element of HT 90 SI-RU-MA-RI-TA₂ (GORILA I 107, 143). Amorite ṣill- 'shade, protection' (Huffmon 1965, 257): Ṣillī-Baʿli (Huffmon 1965, 58), Ṣill-Haddu, Ṣillān (Gelb 1980, nos. 6482–6483); Heb. ṣēl 'shade' (HALOT 1024), the name Ṣillāh (Gen 4:19; HALOT 1025); Ug. ẓl /ẓillu/ 'shade, shadow' (Huehnergard 2012, 161). ẓill-, written with SI and one RU for the geminate. Two attestations.
+On HT 55a .2 SI-RU 1 stands in a list of single entries under \]KI-RO with MA-RE 1 'lord', and on HT 90 it opens SI-RU-MA-RI-TA₂ 'singer of the Lady' (GORILA I 107, 143).
+
+KTU 4.168:4 has šʿrt l šr DN 'wool for the singer of DN', Ugaritic šr II (DULAT 828–829); SI for the ā of the participle šāru is the i ~ a dialect alternation of TI-NI-TA beside TA-NA-TI. SI-RU-TE šīrūt on the libation tables shares the root.
+
+Rival: ṣillu 'shade, protection', a name element, as in Amorite Ṣillī-Baʿli (Huffmon 1965, 58) and Ṣill-Haddu (Gelb 1980, no. 6482).
+
+Weak point: the division of HT 90 rests on this word, so the compound adds no support of its own.
+
+Two attestations.
 
 ## As a name
 
-Name on the HT 55a list after \]KỊ-RỌ ·, each entry with 1 (GORILA I 107). Cf. Amorite ṣill- 'shade, protection' (Huffmon, APNM 257): Ṣillī-Baʿli (APNM 58), Ṣill-Haddu, Ṣillān (Gelb, AS 21); Hebrew ṣēl 'shade' and the name Ṣillāh (Gen 4:19); Ugaritic ẓl /ẓillu/ 'shade' (Huehnergard 2012). HT 90 SI-RU-MA-RI-TA₂, one word, fits the same 'Shade of DN' type.
+Šīru 'singer', an entry in the KI-RO roster of HT 55a beside MA-RE 1 'lord', each with 1 (GORILA I 107), and the first word of HT 90 SI-RU-MA-RI-TA₂ 'singer of the Lady'. Rival: the name element ṣillu 'shade, protection', as in Amorite Ṣillī-Baʿli (Huffmon 1965, 58) and Ṣill-Haddu (Gelb 1980, no. 6482).
 
 ## Cognates
 
 | Language | Comparison |
 |---|---|
-| Amorite | ṣill- 'shade, protection' (Huffmon, APNM 257); Ṣillī-Baʿli, Ṣill-Haddu |
-| Hebrew | ṣēl (צֵל) 'shade' (HALOT 1024); Ṣillāh (HALOT 1025) |
-| Ugaritic | ẓl /ẓillu/ 'shade' (Huehnergard 2012) |
+| Ugaritic | šr (II) 'singer', pl. šrm (DULAT 828–829) |
+| Hebrew | šār 'singer', the G participle of šîr (HALOT 1480) |
 
 ## Attestations
 

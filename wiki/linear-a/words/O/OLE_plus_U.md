@@ -12,7 +12,7 @@ confidence_score: 0.35
 reading: "ʿuṣār"
 attestations: ["HT2", "HT21", "HT28a", "HT42+59", "HT44a", "HT58", "HT91", "HT96b", "HT100", "HT101", "HT125a", "HT140", "TY3a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # OLE+U
@@ -77,14 +77,14 @@ di Mino; Lane; Payne Smith
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT2\|HT2]] | \[ideogram\] | olive oil subtype U |  |
+| [[wiki/linear-a/inscriptions/HT/HT/HT2\|HT2]] | ʿuṣār | pressed oil (ʿuṣār) | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT21\|HT21]] | ʿuṣār | pressed oil (ʿuṣār) | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT42_plus_59\|HT42+59]] | šamnu U | U-grade oil (highest-frequency OLE compound, 22 att.; specific grade TBD). 7 + 2 + \[qty lost\] units | CANDIDATE |
-| [[wiki/linear-a/inscriptions/HT/HT/HT44a\|HT44a]] | \[ideogram\] | olive oil subtype U |  |
+| [[wiki/linear-a/inscriptions/HT/HT/HT44a\|HT44a]] | ʿuṣār | pressed oil (ʿuṣār) | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT58\|HT58]] | ʿuṣār | pressed oil | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT91\|HT91]] | ʿuṣār | pressed oil (ʿuṣār) |  |
 | [[wiki/linear-a/inscriptions/HT/HT/HT96b\|HT96b]] | olive oil (U-type) | olive oil variant | CANDIDATE |
-| [[wiki/linear-a/inscriptions/HT/HT/HT100\|HT100]] | \[ideogram\] | olive oil subtype U |  |
+| [[wiki/linear-a/inscriptions/HT/HT/HT100\|HT100]] | ʿuṣār | pressed oil (ʿuṣār) | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT140\|HT140]] | ʿuṣār | pressed oil: 3, 1, 2, 6½ | CANDIDATE |
 | [[wiki/linear-a/inscriptions/TY/TY/TY3a\|TY3a]] | ʿuṣār | pressed oil (ʿuṣār) | CANDIDATE |
 

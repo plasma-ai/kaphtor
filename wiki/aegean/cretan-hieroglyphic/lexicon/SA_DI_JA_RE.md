@@ -41,7 +41,7 @@ updated: 2026-12-07T03:43:13Z
 
 | Language | Citation |
 |---|---|
-| Ugaritic | šdy (I) 'land labourer' & šdy (II) PN (DULAT p. 799); /s-ʔ-d/ 'to support' (DULAT p. 740) |
+| Ugaritic | šdy (I) 'land labourer' & šdy (II) PN (DULAT 799); /s-ʔ-d/ 'to support' (DULAT 740) |
 | Proto-Semitic | \*śdy 'field', \*sʿd 'support' |
 | Linear A | SA-DI 'field worker' (tier 1) |
 

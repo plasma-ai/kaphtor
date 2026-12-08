@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_053
-title: "CHIC_053 — Four-sided bar #053"
+title: "CHIC_053—Four-sided bar #053"
 desc: "Cretan Hieroglyphic inscription CHIC_053 (Barre à 4 faces (Hh)), Knossos, [MA II]."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "kn"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Knossos"
 period: "[MA II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_053 — Four-sided bar #053
+# CHIC_053—Four-sided bar #053
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/_index|..]]
 
@@ -50,7 +50,7 @@ updated: 2026-12-07T02:51:06Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_028|CH_028]] (three-pronged plant / branch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_041|CH_041]] (fringed rectangular frame with diagonal (textile/banner)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_003|CH_003]] (profile human head (VIR = \*151)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_058|CH_058]] (hatched oval / shield or loom-weight), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar), [[wiki/aegean/cretan-hieroglyphic/signs/CH_016|CH_016]] (long-horned goat / agrimi head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_013|CH_013]] (bull/calf head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_074|CH_074]] (dotted circle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_075|CH_075]] (dotted circle / face-like disc), [[wiki/aegean/cretan-hieroglyphic/signs/CH_002|CH_002]] (waisted two-lobed outline (bust or jar)).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_028|CH_028]] (three-pronged plant / branch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_041|CH_041]] (fringed rectangular frame with diagonal (textile/banner)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_003|CH_003]] (profile human head (VIR = \*151)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_058|CH_058]] (hatched oval / shield or loom-weight), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar), [[wiki/aegean/cretan-hieroglyphic/signs/CH_160|CH_\*160]] (two-handled spotted amphora logogram (CHIC \*160 = CH 054 ma)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_176|CH_\*176]] (upright arrow / spear logogram (CHIC \*176 = CH 050 ti)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_016|CH_016]] (long-horned goat / agrimi head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_013|CH_013]] (bull/calf head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_074|CH_074]] (dotted circle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_075|CH_075]] (dotted circle / face-like disc), [[wiki/aegean/cretan-hieroglyphic/signs/CH_002|CH_002]] (waisted two-lobed outline (bust or jar)).
 
 ## Apparatus
 

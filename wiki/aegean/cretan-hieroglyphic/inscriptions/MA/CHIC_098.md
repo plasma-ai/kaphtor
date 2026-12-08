@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_098
-title: "CHIC_098 — Medallion #098"
-desc: "Cretan Hieroglyphic inscription CHIC_098 (Médaillon (He)), Malia, Palais, MM III."
+title: "CHIC_098—Medallion #098"
+desc: "Cretan Hieroglyphic inscription CHIC_098 (Médaillon (He)), Malia (Palace), MM III."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "ma"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_098"
-site: "Malia, Palais"
+site: "Malia (Palace)"
 period: "MM III"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-05T20:16:48Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_098 — Medallion #098
+# CHIC_098—Medallion #098
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/_index|..]]
 
@@ -30,10 +30,10 @@ updated: 2026-12-05T20:16:48Z
 | Object type | Médaillon (He) |
 | Category / layer | archives |
 | Material | clay |
-| Site | Malia, Palais |
+| Site | Malia (Palace) |
 | Site code | MA/P |
 | Date | MM III |
-| Museum | HM 1402 |
+| Museum | HM 1397 |
 | Edition / page ref | ÉM, H. 9. |
 | Transcription confidence | HIGH |
 | Review status | SOURCE_BACKED |

@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/LASITHI/CHIC_226
-title: "CHIC_226 — Three-sided prism #226"
-desc: "Cretan Hieroglyphic inscription CHIC_226 (Prisme a 3 faces (S)), Lasithi (region), date unspecified."
+title: "CHIC_226—Three-sided prism #226"
+desc: "Cretan Hieroglyphic inscription CHIC_226 (Prisme à 3 faces (S)), Lasithi, date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "lasithi"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_226"
-site: "Lasithi (region)"
+site: "Lasithi"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_226 — Three-sided prism #226
+# CHIC_226—Three-sided prism #226
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/LASITHI/_index|..]]
 
@@ -27,14 +27,14 @@ updated: 2026-12-07T03:27:58Z
 | ID | CHIC_226 |
 | CHIC number(s) | #226 |
 | Common name | Three-sided prism #226 |
-| Object type | Prisme a 3 faces (S) |
+| Object type | Prisme à 3 faces (S) |
 | Category / layer | sceaux |
-| Material | Steatite blanche |
-| Site | Lasithi (region) |
+| Material | Stéatite blanche |
+| Site | Lasithi |
 | Site code | LASITHI |
-| Museum | Met. Mus. 26.31.152 |
+| Museum | AM 1910.233 |
 | CMS reference | CMS VI, • |
-| Edition / page ref | CMS VI, \*. |
+| Edition / page ref | CMS VI, •. |
 | Transcription confidence | HIGH |
 | Review status | SOURCE_BACKED |
 
@@ -52,7 +52,7 @@ updated: 2026-12-07T03:27:58Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA_TI\|&#91;044&#93;-TA\*/TI\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
 
 ## Source
 

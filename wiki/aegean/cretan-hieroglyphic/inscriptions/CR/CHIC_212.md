@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_212
-title: "CHIC_212 — Three-sided prism #212"
-desc: "Cretan Hieroglyphic inscription CHIC_212 (Prisme a 3 faces (S)), Crete (provenance unknown), date unspecified."
+title: "CHIC_212—Three-sided prism #212"
+desc: "Cretan Hieroglyphic inscription CHIC_212 (Prisme à 3 faces (S)), Crete (exact provenance unrecorded), date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "cr"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_212"
-site: "Crete (provenance unknown)"
+site: "Crete (exact provenance unrecorded)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-05T20:16:48Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_212 — Three-sided prism #212
+# CHIC_212—Three-sided prism #212
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/_index|..]]
 
@@ -27,14 +27,14 @@ updated: 2026-12-05T20:16:48Z
 | ID | CHIC_212 |
 | CHIC number(s) | #212 |
 | Common name | Three-sided prism #212 |
-| Object type | Prisme a 3 faces (S) |
+| Object type | Prisme à 3 faces (S) |
 | Category / layer | sceaux |
-| Material | Steatite jaune |
-| Site | Crete (provenance unknown) |
+| Material | Stéatite jaune |
+| Site | Crete (exact provenance unrecorded) |
 | Site code | CR |
 | Museum | AM 1910.232 |
-| CMS reference | CMS VI, • (CS 72) |
-| Edition / page ref | CMS VI, \*. |
+| CMS reference | CMS VI, • |
+| Edition / page ref | CMS VI, •. |
 | Transcription confidence | HIGH |
 | Review status | SOURCE_BACKED |
 

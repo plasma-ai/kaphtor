@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_210
-title: "CHIC_210 — Seal #210"
-desc: "Cretan Hieroglyphic inscription CHIC_210 ((S)), Crete (provenance unknown), date unspecified."
+title: "CHIC_210—Seal #210"
+desc: "Cretan Hieroglyphic inscription CHIC_210 (Prisme à 3 faces (S)), Crete (exact provenance unrecorded), date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "cr"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_210"
-site: "Crete (provenance unknown)"
+site: "Crete (exact provenance unrecorded)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_210 — Seal #210
+# CHIC_210—Seal #210
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/_index|..]]
 
@@ -27,13 +27,14 @@ updated: 2026-12-07T03:27:58Z
 | ID | CHIC_210 |
 | CHIC number(s) | #210 |
 | Common name | Seal #210 |
-| Object type | (S) |
+| Object type | Prisme à 3 faces (S) |
 | Category / layer | sceaux |
-| Site | Crete (provenance unknown) |
+| Material | Stéatite olivâtre |
+| Site | Crete (exact provenance unrecorded) |
 | Site code | CR |
-| Museum | HM/Coll. G. 3232 |
+| Museum | HM/Coll. G. 3289 |
 | CMS reference | CMS III, • |
-| Edition / page ref | 237 |
+| Edition / page ref | CMS III, •. |
 | Transcription confidence | HIGH |
 | Review status | SOURCE_BACKED |
 
@@ -51,7 +52,7 @@ updated: 2026-12-07T03:27:58Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA_TI\|&#91;044&#93;-TA\*/TI\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
 
 ## Source
 

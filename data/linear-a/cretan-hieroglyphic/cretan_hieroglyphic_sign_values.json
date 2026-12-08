@@ -1,16 +1,16 @@
 {
-  "title": "Cretan Hieroglyphic sign values — tiered synthesis",
-  "authors": "Tom di Mino",
+  "title": "Cretan Hieroglyphic sign values—tiered synthesis",
+  "authors": "di Mino",
   "updated_at": "2026-12-07",
-  "tier_rule": "PROBABLE = >=2 independent evidence streams (published palaeographic/syllabotactic pedigree; corpus battery at p<0.05; formula alignment) — CONFIRMED is unreachable for CH by design (no bilingual, no mathematical check yet). CANDIDATE = single stream at p<0.05. SPECULATIVE = published chain with corpus-INDETERMINATE support, or near-miss. REJECTED = corpus CONTRA_INDICATED or discriminating-context rejection (kills value-inheritance at tested strength, NOT graphic descent). UNRESOLVED = data-blocked (<5 occurrences) or no value hypothesis.",
+  "tier_rule": "PROBABLE = >=2 independent evidence streams (published palaeographic/syllabotactic pedigree; corpus battery at p<0.05; formula alignment)—CONFIRMED is unreachable for CH by design (no bilingual, no mathematical check yet). CANDIDATE = single stream at p<0.05. SPECULATIVE = published chain with corpus-INDETERMINATE support, or near-miss. REJECTED = corpus CONTRA_INDICATED or discriminating-context rejection (kills value-inheritance at tested strength, NOT graphic descent). UNRESOLVED = data-blocked (<5 occurrences) or no value hypothesis.",
   "evidence_sources": "CHIC (Olivier & Godart 1996); Ferrara, Montecchi & Valério 2021, 2022; Davis 2024; Civitillo, Ferrara & Meissner 2024; di Mino",
   "caveats": "Anti-circularity policy applies (merge_into_linear_a: false; promotion_allowed: false). Signs absent here have no value hypothesis (~54 of 96 syllabograms).",
   "resolution_summary": {
     "total_with_hypotheses": 50,
     "PROBABLE": 8,
     "CANDIDATE": 9,
-    "SPECULATIVE": 25,
-    "REJECTED": 8,
+    "SPECULATIVE": 19,
+    "REJECTED": 14,
     "readable_core": [
       "042=a",
       "019=sa",
@@ -36,7 +36,27 @@
       "038=ja",
       "047=ka",
       "073=ku"
-    ]
+    ],
+    "active_core_17": [
+      "005=za",
+      "013=ra",
+      "016=ki",
+      "019=sa",
+      "031=re",
+      "034=su",
+      "038=ja",
+      "039=di",
+      "042=a",
+      "047=ka",
+      "052=ne",
+      "054=ma",
+      "056=du",
+      "068=*28b",
+      "073=ku",
+      "077=ru",
+      "095=ra"
+    ],
+    "expanded_14_bridge_note": "Historical 14-sign distributional bridge snapshot (retained for kernel compatibility); active_core_17 lists all 17 current PROBABLE (8) + CANDIDATE (9) values."
   },
   "sign_classes": {
     "note": "LB-calibrated distributional triage. Non-syllabic classes explain chain-resistance as category error, not missing data.",
@@ -68,7 +88,7 @@
       "pictograph": "waisted two-lobed outline (bust or jar)",
       "evidence": "Published correspondence of the sign's form with Linear A. The corpus test speaks against the value.",
       "sources": [
-        "Ferrara-Montecchi-Valerio 2022 Appendix 1"
+        "Ferrara, Montecchi & Valério 2022 Appendix 1"
       ]
     },
     "005": {
@@ -97,7 +117,7 @@
       "pictograph": "bent arm",
       "evidence": "Published correspondence of the sign's form with Linear A. The corpus test was indeterminate; a second test rejected the value.",
       "sources": [
-        "Ferrara-Montecchi-Valerio 2022 Appendix 1"
+        "Ferrara, Montecchi & Valério 2022 Appendix 1"
       ]
     },
     "008": {
@@ -106,34 +126,35 @@
       "pictograph": "hand",
       "evidence": "Published correspondence with Linear A AB 28 (i, hand) supported by a 77.8% word-initial vowel profile (positional #10/49 vs. wa #22/49) and clay lexemes CHIC_076 i*-du-ra (minimal pair with CHIC_061 a-du-re) and CHIC_132 i*-du-na*, where rival wa yields zero Semitic, Luwian, Hurrian, or Hattic matches. Open distributional fork: rival wa ranks #1/49 (p = 0.0052, 5/5 hits, zero core collisions) vs. i #5/49 (p = 0.0714) on Firm-15 bigrams.",
       "sources": [
-        "Ferrara-Montecchi-Valerio 2022 Appendix 1"
+        "Ferrara, Montecchi & Valério 2022 Appendix 1"
       ]
     },
     "009": {
       "value": "i",
       "tier": "SPECULATIVE",
       "pictograph": "mitten / hand",
-      "evidence": "Unanimous #1/50 on the firm core in both 5-vowel and 3-vowel models (p = 0.001, post-CHIC holdout p = 0.003); regional doublet complementary with CH 008 (Knossos vs. Malia, Fisher p = 0.018), unlocking CHIC #003 and #119.",
+      "evidence": "Unanimous #1/50 on the firm core in both 5-vowel and 3-vowel models (p = 0.001, post-CHIC holdout p = 0.003); regional Knossos-heavy hand-doublet complementary with Malia-concentrated CH 008 (Fisher p = 0.018, 0 shared documents), unlocking CHIC #003 and #119. Primary-plate check of CHIC_225 (CHIC 1996, 238–239, italicized '« Quasi hieroglyphs » CMS') overturns the apparent 068-009-011 adjacency, leaving 009 and 011 with zero reliable same-word collisions (clay ratio 11:3 vs. 21:11, Fisher p = 0.50; positional L1 = 0.27).",
       "sources": [
         "CHIC 1996 pp. 66, 172, 203, 258, 388 (prior FMV 2022 AB 61=o rejected by corpus test)",
-        "Younger SignNotes (AB 28 i); Semitic *ʾid- 'hand'; Phaistos 08 = i",
+        "Younger (Linear A Texts & SignNotes, 2000–2023: AB 28 i); Semitic *ʾid- 'hand'; Phaistos 08 = i",
         "1-unknown crossword, hand-merger & live 41-sign n_perm=2,000 deep drill"
       ]
     },
     "010": {
       "value": "ri",
-      "tier": "SPECULATIVE",
+      "tier": "REJECTED",
       "pictograph": "leg (curved stroke in Douros)",
-      "evidence": "Published correspondence of the sign's form with Linear A. The corpus test is indeterminate.",
+      "evidence": "Published graphic comparison with Linear A AB 53 (ri; FMV 2022 Appendix 1). Rejected as a seal/clay allograph of clay-locked CH 023 = ri (p = 0.010): on Knossos clay medallion CHIC_043 (HM 1269, CHIC 1996, 94–95), the same scribe incised bent leg 010 twice (a1, a2) and three-leaved plant 023 inside the same four-sign word (a1: 007-010-006-023), and both co-occur on clay bar CHIC_058, while 010 fails ri leave-one-out testing (p = 0.35–0.57; 44 of 56 tokens sit inside seal formula 038-010[-031]).",
       "sources": [
-        "Ferrara-Montecchi-Valerio 2022 Appendix 1"
+        "Ferrara, Montecchi & Valério 2022 Appendix 1",
+        "CHIC 1996 pp. 94–95 (#043), 111 (#058) primary-plate distinctness & corpus LLO rejection"
       ]
     },
     "011": {
       "value": "i",
       "tier": "SPECULATIVE",
       "pictograph": "frontal horned head",
-      "evidence": "Cross-media leave-one-out lock (#1/48 overall, p = 0.008; clay #1/48), resolving collision with CH 044 and reading clay-only circumfix 042-..-011 as a-..-i (PE Ha 003).",
+      "evidence": "Primary pan-Cretan cross-media leave-one-out lock (#1/48 overall, p = 0.008; clay #1/48), resolving collision with CH 044 and reading clay-only circumfix 042-..-011 as a-..-i (PE_Ha_003). Zero reliable same-word collisions with compatible CH 009 once italicized quasi-hieroglyph seal CHIC_225 (CHIC 1996, 238–239) is excluded.",
       "sources": [
         "CHIC 1996 (frontal horned head); prior FMV 2022 si superseded by amphora CH_053=si",
         "extended speculative set Domino & Cross-Media Dossier"
@@ -165,7 +186,7 @@
       "pictograph": "long-horned goat / agrimi head in profile",
       "evidence": "Younger's proposal; word-match test sits at the threshold (p = 0.04995, NWS 0.917 vs. 0.806 controls), with no Luwian, Egyptian, or Hurrian rival hits.",
       "sources": [
-        "Younger SignNotes (Wayback recovery); corpus lexical battery"
+        "Younger (Linear A Texts & SignNotes, 2000–2023); corpus lexical battery"
       ]
     },
     "017": {
@@ -193,15 +214,15 @@
       "pictograph": "bee",
       "evidence": "Full-syllabary leave-one-out lock (#1/48 on both clay and combined corpus) with clean positional alignment to Linear A PI.",
       "sources": [
-        "Ferrara-Montecchi-Valerio 2022 Appendix 1 (prior me rejected)",
+        "Ferrara, Montecchi & Valério 2022 Appendix 1 (prior me rejected)",
         "full-syllabary LLO hub stress-test & cross-script dossier"
       ]
     },
     "021": {
       "value": "pi",
-      "tier": "SPECULATIVE",
+      "tier": "REJECTED",
       "pictograph": "winged insect / moth with triangular wings",
-      "evidence": "Meissner and Salgarella's comparison of Phaistos Disc, Cretan Hieroglyphic and Linear A signs (2024, Table 7.1). The corpus test is indeterminate.",
+      "evidence": "Meissner and Salgarella's graphic comparison with Phaistos Disc and Linear A AB 39 (pi; 2024, Table 7.1). Rejected as an active duplicate of LLO-locked CH 020 = pi (bee, #1/48 on clay and combined corpus): 021 (symmetric triangular-winged moth) coexists synchronically with 020 in both the Knossos clay-bar archive (#050, #059 vs. #039, #052, #063) and Malia Quartier Mu (#149, #197 vs. #090, #107), appears solely in medial position across two word types (031-021-061 4×, 049-021-061 1×; token positional L1 = 1.71 vs. 020), and is indeterminate on corpus bigrams.",
       "sources": [
         "Meissner & Salgarella 2024, ch. 7 Table 7.1 (p. 145), in Civitillo, Ferrara & Meissner (eds.)"
       ]
@@ -221,23 +242,24 @@
       "pictograph": "fig leaf / plant",
       "evidence": "Published correspondence of the sign's form with Linear A. The corpus test is indeterminate. Dual-use counterpart of fig logogram *155 (FIC → Linear A AB 30 ni → Linear B NI 68×), matching Cretan Pre-Greek νικύλεον 'fig' (Beekes 2014, p. 56 #92) and falsifying Semitic *tiʾin- as the acrophonic source.",
       "sources": [
-        "Ferrara-Montecchi-Valerio 2022 Appendix 1"
+        "Ferrara, Montecchi & Valério 2022 Appendix 1"
       ]
     },
     "025": {
       "value": "te",
-      "tier": "SPECULATIVE",
+      "tier": "REJECTED",
       "pictograph": "single upright leafy branch / stalk",
-      "evidence": "Published correspondence of the sign's form with Linear A. The corpus test is indeterminate.",
+      "evidence": "Published graphic comparison with Linear A AB 04 (te; FMV 2022 Appendix 1). Discriminating-context rejection for te against blind C-grid winner CH 029 = te (p = 0.0475, 53% word-final): on metallic round signet CHIC_182 (CMS X, 53, CHIC 1996, 216–217), the engraver cut unforked single stalk 025 and Y-forked branching frond 029 flanking bull's head 011 in the same group (056-025-029-011 0), and on Petras clay bar PE_Hh_016 the same scribe wrote initial 025- (d: 025-056-005 20) against 029 (b: [•]-029-049 40; c: 040-029-078-[•]), with divergent word-initial preference (42% initial, L1 = 0.57; open prefix watchlist without reassigning to wa, avoiding collision with 037 = wa).",
       "sources": [
-        "Ferrara-Montecchi-Valerio 2022 Appendix 1"
+        "Ferrara, Montecchi & Valério 2022 Appendix 1",
+        "CHIC 1996 pp. 216–217 (#182) & Tsipopoulou & Hallager 2010 (PE_Hh_016) discriminating-context split vs. 029=te"
       ]
     },
     "027": {
       "value": "da",
-      "tier": "SPECULATIVE",
+      "tier": "REJECTED",
       "pictograph": "angled leafy spray / plant branch",
-      "evidence": "Meissner and Salgarella's comparison of Phaistos Disc, Cretan Hieroglyphic and Linear A signs (2024, Table 7.1). The corpus test is indeterminate.",
+      "evidence": "Meissner and Salgarella's graphic comparison with Phaistos Disc and Linear A AB 01 (da; 2024, Table 7.1). Rejected as a low-count duplicate (3 tokens, 1 intact multi-sign word; L1 = 0.68) with indeterminate corpus support, superseded by clay-locked CH 057 = da (47 tokens, p = 0.014) and co-occurring with 057 on Knossos bar CHIC_049 beta.",
       "sources": [
         "Meissner & Salgarella 2024, ch. 7 Table 7.1 (p. 145), in Civitillo, Ferrara & Meissner (eds.)"
       ]
@@ -245,10 +267,10 @@
     "028": {
       "value": "e",
       "tier": "REJECTED",
-      "pictograph": "fence/barrier",
+      "pictograph": "three-pronged plant / branch",
       "evidence": "Published correspondence of the sign's form with Linear A. The corpus test speaks against the value.",
       "sources": [
-        "Ferrara-Montecchi-Valerio 2022 Appendix 1"
+        "Ferrara, Montecchi & Valério 2022 Appendix 1"
       ]
     },
     "029": {
@@ -265,10 +287,10 @@
       "value": "re",
       "tier": "PROBABLE",
       "pictograph": "knobbed three-pronged stem (Ψ)",
-      "evidence": "Four independent streams: (1) graphic and syllabotactic pedigree CH 031 -> AB 27 re (CHIC 1996 p. 19; FMV 2022 Appendix 1; Davis 2024 Table 8.2; Younger); (2) zero-circularity formula-stripped LLO #1/49 (p = 0.0024, 11/12 hits; p = 0.0178 without 005/056), independently significant on clay (p = 0.038) and seals (p = 0.0138) and #1/49 on unseen post-CHIC; (3) #1 detachable word-final suffix (50/67 final, Fisher p = 3.1e-10; 5 bare-stem pairs p = 0.0003) replicating Linear A's -RE back/low-vowel law 6/6 on firm penults (9/10 all valued); (4) dual-use counterpart of *174 (#045 b *174 1; merged in FMV 2021), matching Pre-Greek λείριον (< *leili-).",
+      "evidence": "Four independent streams: (1) graphic and syllabotactic pedigree CH 031 -> AB 27 re (CHIC 1996 p. 19; FMV 2022 Appendix 1; Davis 2024 Table 8.2; Younger 2000–2023); (2) zero-circularity formula-stripped LLO #1/49 (p = 0.0024, 11/12 hits; p = 0.0178 without 005/056), independently significant on clay (p = 0.038) and seals (p = 0.0138) and #1/49 on unseen post-CHIC; (3) #1 detachable word-final suffix (50/67 final, Fisher p = 3.1e-10; 5 bare-stem pairs p = 0.0003) replicating Linear A's -RE back/low-vowel law 6/6 on firm penults (9/10 all valued); (4) dual-use counterpart of *174 (#045 b *174 1; merged in FMV 2021), matching Pre-Greek λείριον (< *leili-).",
       "sources": [
-        "CHIC 1996 p. 19; Ferrara-Montecchi-Valerio 2021, 2022 Appendix 1",
-        "Davis 2024 Table 8.2; Younger SignNotes",
+        "CHIC 1996 p. 19; Ferrara, Montecchi & Valério 2021, 2022 Appendix 1",
+        "Davis 2024 Table 8.2; Younger (Linear A Texts & SignNotes, 2000–2023)",
         "zero-circularity formula-stripped corpus LLO & -RE back/low-vowel law"
       ]
     },
@@ -276,7 +298,7 @@
       "value": "su",
       "tier": "CANDIDATE",
       "pictograph": "twin peaks / mountain",
-      "evidence": "Sole remaining cross-media distributional sign passing p < 0.05 independently on both Clay (p = 0.0414, n = 10) and Seals (p = 0.0468, n = 3) alongside positive unseen post-CHIC replication (+1.66, n = 2: su-du) and positional L1 rank #2/49 (36 tokens / 27 types; Firm-15 formula-stripped #3/49 p = 0.0390, 10/14 hits; Firm-12 Clean p = 0.0470). Reads Knossos clay bar CHIC_049 034-056 6,400 as su-du (Ug. šd 'field/plot'), 9x prism formula 057-034-056 as da*-su-du, and CHIC_061 d 034-056-019-049 as su-du-sa-ta*. Caveats: 26-test BH-FDR q = 0.148, PROBABLE-8 alone p = 0.1346 (5/9 hits), and rival wa/zu score slightly higher PMI on 9/14 hits; hapax CH 035 = su remains SPECULATIVE as an unrefuted FMV 2022 AB 58 graphic match.",
+      "evidence": "Sole remaining cross-media distributional sign passing p < 0.05 independently on both Clay (p = 0.0414, n = 10) and Seals (p = 0.0468, n = 3) alongside positive unseen post-CHIC replication (+1.66, n = 2: su-du) and positional L1 rank #2/49 (36 tokens / 27 types; Firm-15 formula-stripped #3/49 p = 0.0390, 10/14 hits; Firm-12 Clean p = 0.0470). Reads Knossos clay bar CHIC_049 034-056 6,400 as su-du (Ug. šd 'field/plot'), 9x prism formula 057-034-056 as da*-su-du, and CHIC_061 d 034-056-019-049 as su-du-sa-ta*. Caveats: 26-test BH-FDR q = 0.148, PROBABLE-8 alone p = 0.1346 (5/9 hits), and rival wa/zu score slightly higher PMI on 9/14 hits; low-count Malia CH 035 = su (n = 3) is rejected as an indeterminate duplicate.",
       "sources": [
         "CHIC 1996 (twin peaks / mountain; prior FMV 2022 ta falsified by MC-LLO, p = 0.43–0.56)",
         "Cross-media Firm-15 formula-stripped LLO (Clay p = 0.0414, Seal p = 0.0468, Post-CHIC +1.66, Pos #2/49)"
@@ -284,11 +306,11 @@
     },
     "035": {
       "value": "su",
-      "tier": "SPECULATIVE",
+      "tier": "REJECTED",
       "pictograph": "open rectilinear spiral / square meander",
-      "evidence": "Published correspondence of the sign's form with Linear A. The corpus test is indeterminate.",
+      "evidence": "Published graphic comparison with Linear A AB 58 (su; FMV 2022 Appendix 1). Rejected as a low-count Malia-only duplicate (3 clay tokens, 1 intact multi-sign word on CHIC_119 l.i.; L1 = 1.46) with indeterminate corpus support, superseded by cross-media CANDIDATE CH 034 = su (45 tokens, Clay p = 0.0414, Seal p = 0.0468; co-occurring on Malia bar CHIC_115).",
       "sources": [
-        "Ferrara-Montecchi-Valerio 2022 Appendix 1"
+        "Ferrara, Montecchi & Valério 2022 Appendix 1"
       ]
     },
     "037": {
@@ -297,17 +319,17 @@
       "pictograph": "peaked / gabled hut or shrine",
       "evidence": "Published correspondence of the sign's form with Linear A. The corpus test is indeterminate.",
       "sources": [
-        "Ferrara-Montecchi-Valerio 2022 Appendix 1"
+        "Ferrara, Montecchi & Valério 2022 Appendix 1"
       ]
     },
     "038": {
       "value": "ja",
       "tier": "PROBABLE",
       "pictograph": "barred rectangle",
-      "evidence": "Three independent streams: (1) unanimous published pedigree CH 038 -> AB 57 ja (CHIC 1996 p. 19; FMV 2022 Appendix 1; Davis 2024 Table 8.2; Younger); (2) zero-circularity formula-stripped LLO (038-010[-031] removed) p = 0.0368 (10/11 firm hits; 6/6 on PROBABLE-6 alone; clay LocPMI weaker than seals); (3) two intact PROBABLE-anchored Linear A whole-word matches: 042-038 A-JA (3x incl. post-CHIC Mt. Vrysinas prism = LA PE Zc 4, SY Za 2) and 077-038 RU-JA (CHIC #293 = LA KN Wc 26).",
+      "evidence": "Three independent streams: (1) unanimous published pedigree CH 038 -> AB 57 ja (CHIC 1996 p. 19; FMV 2022 Appendix 1; Davis 2024 Table 8.2; Younger 2000–2023); (2) zero-circularity formula-stripped LLO (038-010[-031] removed) p = 0.0368 (10/11 firm hits; 6/6 on PROBABLE-6 alone; clay LocPMI weaker than seals); (3) two intact PROBABLE-anchored Linear A whole-word matches: 042-038 A-JA (3x incl. post-CHIC Mt. Vrysinas prism = LA PE Zc 4, SY Za 2) and 077-038 RU-JA (CHIC #293 = LA KN Wc 26).",
       "sources": [
-        "CHIC 1996 p. 19; Ferrara-Montecchi-Valerio 2022 Appendix 1",
-        "Davis 2024 Table 8.2; Younger SignNotes",
+        "CHIC 1996 p. 19; Ferrara, Montecchi & Valério 2022 Appendix 1",
+        "Davis 2024 Table 8.2; Younger (Linear A Texts & SignNotes, 2000–2023)",
         "zero-circularity formula-stripped corpus LLO & intact LA whole-word bridges (A-JA, RU-JA)"
       ]
     },
@@ -352,11 +374,11 @@
     },
     "043": {
       "value": "da",
-      "tier": "SPECULATIVE",
+      "tier": "REJECTED",
       "pictograph": "axe-like head on a shaft",
-      "evidence": "Published correspondence of the sign's form with Linear A. The corpus test is indeterminate.",
+      "evidence": "Published graphic comparison with Linear A AB 01 (da; FMV 2022 Appendix 1). Rejected as a positionally divergent duplicate (6 tokens, 33% word-final vs. 11% on CH 057, L1 = 0.46; co-occurring on CHIC_256/Knossos archive) with indeterminate corpus support, superseded by clay-locked CH 057 = da.",
       "sources": [
-        "Ferrara-Montecchi-Valerio 2022 Appendix 1"
+        "Ferrara, Montecchi & Valério 2022 Appendix 1"
       ]
     },
     "045": {
@@ -365,7 +387,7 @@
       "pictograph": "serrated toothed blade / saw",
       "evidence": "Published correspondence of the sign's form with Linear A. The corpus test was indeterminate at first; on the larger corpus, with 5 occurrences, it speaks against the value (p = 1.0).",
       "sources": [
-        "Ferrara-Montecchi-Valerio 2022 Appendix 1"
+        "Ferrara, Montecchi & Valério 2022 Appendix 1"
       ]
     },
     "047": {
@@ -384,7 +406,7 @@
       "evidence": "Near-miss on corpus distribution (no published chain to AB 59), yielding 3 intact Linear A word matches (A-MI-TA, KA-TA-RE, TA-TA; p = 0.0425 full, p = 0.11 firm). Published rival: ti (AB 37, CHIC 1996; Davis 2024).",
       "sources": [
         "di Mino (corpus evaluation)",
-        "Davis 2024 in Civitillo, Ferrara & Meissner (eds.) (rival ti)"
+        "Davis 2024 in Civitillo, Ferrara & Meissner (eds.), rival value ti"
       ]
     },
     "050": {
@@ -439,7 +461,7 @@
       "value": "da",
       "tier": "SPECULATIVE",
       "pictograph": "plow / crooked implement",
-      "evidence": "Strongest clay full-syllabary leave-one-out lock (#1/48 clay and combined, p = 0.014; 12/13 hits) plus Petras out-of-sample replication PE Hh 016 (re-da).",
+      "evidence": "Strongest clay full-syllabary leave-one-out lock (#1/48 clay and combined, p = 0.014; 12/13 hits) plus Petras out-of-sample replication PE_Hh_016 (ra-da*), and sole active da sign after retiring low-count duplicates 027 and 043. Primary-plate autopsy of Malia gold prism CHIC_306 (CHIC 1996, 284–285), Malia bar CHIC_112, and Petras prism PE_S_3_4_001 proves arch/gate 036 and barred plow 057 were cut as distinct glyphs by the same hand, ruling out 036 <-> 057 media-allography.",
       "sources": [
         "FMV 2021 (RETAINED)",
         "full-syllabary LLO hub stress-test & cross-media dossier"
@@ -451,7 +473,7 @@
       "pictograph": "zigzag",
       "evidence": "Word-final in 33/44 tokens; entered as consonant -t (vowel unfixed) from five feminine/plural readings (a-ma-t, da-ka-t, sa-na-t, da-ru-t, re-pi-t; clay-bar counts all >=250, p = 0.0008). Distributional tests alone are not significant.",
       "sources": [
-        "di Mino 2026"
+        "di Mino (corpus evaluation)"
       ]
     },
     "062": {
@@ -467,7 +489,7 @@
       "value": "*28b",
       "tier": "CANDIDATE",
       "pictograph": "feathered double-stem / parallel fronded vertical",
-      "evidence": "Structural test over the 387-record corpus: p = 0.022.",
+      "evidence": "Structural test over the 397-record corpus: p = 0.022.",
       "sources": [
         "corpus lexical battery second-generation sweep"
       ]
@@ -497,7 +519,7 @@
       "pictograph": "circle / ring",
       "evidence": "In the fourteen-sign test ku holds with each sign left out in turn (Z = +2.72), and Younger proposes ku independently. Semitic *kakkar- 'disk, circle' opens with k.",
       "sources": [
-        "Younger (KU4)",
+        "Younger (Linear A Texts & SignNotes, 2000–2023: KU4)",
         "14-sign core CH bridge"
       ]
     },
@@ -507,14 +529,14 @@
       "pictograph": "pomegranate (paired dotted/seeded lobes / twin hanging fruits)",
       "evidence": "Younger's ru; word-match test p = 0.013 (NWS 0.812 vs. 0.781 controls). Confirmed pomegranate acrophony: Proto-Semitic *rummān- 'pomegranate' (PS #2699; Ug. lrmn DULAT 499; Akk. nurmû CAD N/2 345; Egyptian loan jnrmn Hoch 12; Pre-Greek ῥόα rival), dual-use counterpart of seeded-fruit logogram *178 (#065 c Δ = ¼; merged in FMV 2021), retiring 'paired sacks'.",
       "sources": [
-        "Younger SignNotes (Wayback recovery); corpus lexical battery; FMV 2021 (*178 merger)"
+        "Younger (Linear A Texts & SignNotes, 2000–2023); corpus lexical battery; FMV 2021 (*178 merger)"
       ]
     },
     "092": {
       "value": "ru",
       "tier": "SPECULATIVE",
-      "pictograph": "paired lobes on a stem",
-      "evidence": "Davis's syllabotactic analysis (2024, Table 8.2, trio #12: AB 26 ru), supported by positional profile (#6/49 with formulas), unseen post-CHIC PK_S_484 du-ru (allographic with Malia Altar #328 034-056-077-049), and Knossos bar #052 da*-ru*-t* (Ug. drt). Open distributional fork: rival ko (unfilled in core, zero collisions vs. PROBABLE 077=ru) beats ru on PROBABLE-8 (#1/49 p = 0.0106), formula-kept Firm-15 (#1/49 p = 0.0214), clay 092-031 (ko-re vs. 0x LA ru-re), and CHIC_277 beta ko?-sa-ra (Ug. kṯr).",
+      "pictograph": "flared triple-horn / three-branched chalice on stem",
+      "evidence": "Davis's syllabotactic analysis (2024, Table 8.2, trio #12: AB 26 ru), supported by positional profile (#6/49 with formulas), unseen post-CHIC PK_S_484 su-du-ru* (beside Malia Altar #328 034-056-077-049), and Knossos bar #052 da*-ru*-t* (Ug. drt). Non-allographic caveat: primary plates CHIC pp. 276–277 (#293–295) confirm zero graphic descent between PROBABLE pomegranate 077 and flared triple-horn chalice 092 (their sole shared document, #294 gamma1, is italicized). Open distributional fork: rival ko (unfilled in core, zero collisions vs. PROBABLE 077=ru) beats ru on PROBABLE-8 (#1/49 p = 0.0106), formula-kept Firm-15 (#1/49 p = 0.0214), clay 092-031 (ko-re vs. 0× LA ru-re), and CHIC_277 beta ko?-sa-ra (Ug. kṯr).",
       "sources": [
         "Davis 2024 in Civitillo, Ferrara & Meissner (eds.)"
       ]
@@ -540,7 +562,7 @@
     }
   },
   "dual_use_logograms": {
-    "policy_note": "Comparative logogram and dual-use reference across the 33 CHIC logograms (*151–*182) and 395 cleaned inscriptions. Blind primary-vocabulary acrophony is null across all five comparative families on the 8 iconic valued dual-use pairs (10,000 shuffles: Semitic 1/8 p = 0.6890, Greek 2/8 p = 0.2464), while post-hoc synonym expansion inflates both Semitic (p = 0.0047) and Greek/Pre-Greek (p = 0.0003) simultaneously; acrophonic matches are therefore capped at tier 1 (SPECULATIVE).",
+    "policy_note": "Comparative logogram and dual-use reference across the 33 CHIC logograms (*151–*182) and 397 corpus records. Blind primary-vocabulary acrophony is null across all five comparative families on the 8 iconic valued dual-use pairs (10,000 shuffles: Semitic 1/8 p = 0.6890, Greek 2/8 p = 0.2464), while post-hoc synonym expansion inflates both Semitic (p = 0.0047) and Greek/Pre-Greek (p = 0.0003) simultaneously; acrophonic matches are therefore capped at tier 1 (SPECULATIVE).",
     "bridge_source": "Olivier & Godart 1996 (CHIC pp. 17–19, 424–429); Ferrara, Montecchi & Valério 2021 (FMV 2021)",
     "verified_dual_use_pairs": [
       {
@@ -649,7 +671,7 @@
       {
         "sequence": "089 *152 1 / 089-044 *156 441",
         "inscription": "CHIC_065 b / CHIC_047 β",
-        "note": "Unvalued Knossos pre-logogram adjunct (2/2 pre-logogram)."
+        "note": "Unvalued Knossos pre-logogram adjunct (2/2 occurrences pre-logogram)."
       }
     ],
     "structural_reconciliations": {

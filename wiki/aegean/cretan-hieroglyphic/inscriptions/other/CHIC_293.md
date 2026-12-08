@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_293
-title: "CHIC_293 — Four-sided prism #293"
+title: "CHIC_293—Four-sided prism #293"
 desc: "Cretan Hieroglyphic inscription CHIC_293 (Prisme à 4 faces (S)), Adromili, Géom.."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "other"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Adromili"
 period: "Géom."
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_293 — Four-sided prism #293
+# CHIC_293—Four-sided prism #293
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/_index|..]]
 
@@ -33,8 +33,8 @@ updated: 2026-12-07T03:27:58Z
 | Site | Adromili |
 | Site code | ADROMILI |
 | Date | Géom. |
-| Museum | AM 1694 |
-| CMS reference | CMS V, Suppl. 1B, 337 |
+| Museum | HM 1694 |
+| CMS reference | CMS II, 2, 256 |
 | Edition / page ref | CMS II, 2, 256. |
 | Transcription confidence | HIGH |
 | Review status | SOURCE_BACKED |
@@ -58,17 +58,18 @@ updated: 2026-12-07T03:27:58Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: 077-038 &gt;&lt; |
-| Words | RU-JA, JA-RI\*-RE, A-MA-T\*, \[044\]-TA\* |
+| Words | RU-JA, JA-\[010\]-RE, A-MA-T\*, \[044\]-TA\* |
+| Gloss | Ru-ja (personal name, exact Linear A KN Wc 26 RU-JA, tier 1 SPECULATIVE) \| ja-\[010\]-re (Slot-2 prism formula) \| a-ma-t\* 'maidservant' (ʾamat; Linear A A-MI-TA) \| \[emblem 044-049\] |
 | Notes | 4-sided Adromili prism uniting a Knossos-attested Minoan personal name (RU-JA) with the palatial emblem (044-049), formula 038-010-031, and bulk bar term 042-054-061. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_MA_061\|A-MA-&#91;061&#93;]] | `042-054-061` | Tier 1 (SPECULATIVE) | maidservant, handmaid (plural where counted in bulk) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_RI_RE\|JA-RI\*-RE]] | `038-010-031` | Tier 1 (SPECULATIVE) | one who reveres the god (a status term on seals) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_MA_T\|A-MA-T\*]] | `042-054-061` | Tier 1 (SPECULATIVE) | maidservant, handmaid (plural where counted in bulk) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_010_RE\|JA-&#91;010&#93;-RE]] | `038-010-031` | Tier 0 (UNASSIGNED) | pan-Cretan stone-prism institutional office formula (Slot 2, coupled with 036-092-031) |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/RU_JA\|RU-JA]] | `077-038` | Tier 1 (SPECULATIVE) | matches Linear A RU-JA (KN Wc 26) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA_TI\|&#91;044&#93;-TA\*/TI\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
 
 ## External viewers and seal records
 

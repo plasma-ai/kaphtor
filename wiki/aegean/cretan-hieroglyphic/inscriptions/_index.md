@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions
-desc: "All 387 Cretan Hieroglyphic inscriptions (CHIC and post-CHIC finds), filed by site code with sign sequences linked back to every sign page."
+desc: "All 397 Cretan Hieroglyphic inscriptions (CHIC and post-CHIC finds), filed by site code with sign sequences linked back to every sign page."
 created: 2026-11-30T18:47:11Z
 updated: 2026-11-30T18:47:11Z
 ---

@@ -9,9 +9,9 @@ site: "Haghia Triada"
 support: "Tablet"
 period: "LMIB"
 translation: "complete"
-words: ["A-KA-RU", "GRA+K+L", "KU-NI-SU", "SA-RU"]
+words: ["A-KA-RU", "GRA+K+L2", "KU-NI-SU", "SA-RU"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # HT86b
@@ -42,7 +42,7 @@ updated: 2026-12-07T02:51:06Z
 Transliteration, line by line:
 
 1. A-KA-RU 𐄁
-2. KU-NI-SU GRA+K+L 20
+2. KU-NI-SU GRA+K+L2 20
 3. SA-RU 20
 4. DI-DE
 
@@ -59,7 +59,7 @@ Unicode (Linear A block):
 
 **CANDIDATE**, complete.
 
-> \[Erased draft of HT86a lines 1–3:\] Agaru: emmer, GRA+K+L: 20; barley: 20; DI-DE\[…\].
+> \[Erased draft of HT86a lines 1–3:\] Agaru: emmer, three-twentieths of the grain measure (GRA+K+L2): 20; barley: 20; DI-DE\[…\].
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
@@ -69,7 +69,7 @@ Unicode (Linear A block):
 
 ### Notes
 
-Side b is an erased first text: GORILA I 135 sets every line in erasure brackets, 'texte actuel sur premier palimpseste'. It repeats HT86a lines 1–3 (A-KA-RU · KU-NI-SU GRA+K+L 20, SA-RU 20, DI-DE-RU 20) and is not an independent witness. DI-DE is the start of side a's DI-DE-RU; the erased text ends there.
+Side b is an erased first text: GORILA I 135 sets every line in erasure brackets, 'texte actuel sur premier palimpseste'. It repeats HT86a lines 1–3 (A-KA-RU · KU-NI-SU GRA+K+L2 20, SA-RU 20, DI-DE-RU 20) and is not an independent witness. DI-DE is the start of side a's DI-DE-RU; the erased text ends there.
 
 ### Source
 
@@ -78,10 +78,10 @@ Side b is an erased first text: GORILA I 135 sets every line in erasure brackets
 
 ## Lexicon words citing this document
 
-[[wiki/linear-a/words/A/A_KA_RU|A-KA-RU]], [[wiki/linear-a/words/G/GRA_plus_K_plus_L|GRA+K+L]], [[wiki/linear-a/words/K/KU_NI_SU|KU-NI-SU]], [[wiki/linear-a/words/S/SA_RU|SA-RU]].
+[[wiki/linear-a/words/A/A_KA_RU|A-KA-RU]], [[wiki/linear-a/words/G/GRA_plus_K_plus_L2|GRA+K+L2]], [[wiki/linear-a/words/K/KU_NI_SU|KU-NI-SU]], [[wiki/linear-a/words/S/SA_RU|SA-RU]].
 
 ## Corpus note
 
-GORILA I 135: the whole face is erased (&#91;&#91; &#93;&#93;, 'texte actuel sur premier palimpseste'), a first draft of HT86a lines 1–3 and not an independent lexical witness. A-KA-RU is safest as a field or estate heading; comparison with Ugaritic Ugaru, the deified Field, remains possible. GRA+K+L has unresolved metrological riders. DI-DE is legible but incomplete because the erased draft stops there; it begins side a's DI-DE-RU and is recorded as DI-DE\[…\], not translated as a complete word.
+GORILA I 135: the whole face is erased (&#91;&#91; &#93;&#93;, 'texte actuel sur premier palimpseste'), a first draft of HT86a lines 1–3 and not an independent lexical witness. A-KA-RU is safest as a field or estate heading; comparison with Ugaritic Ugaru, the deified Field, remains possible. GRA+K+L2 carries the fractions K and L2 (GORILA I 135). DI-DE is legible but incomplete because the erased draft stops there; it begins side a's DI-DE-RU and is recorded as DI-DE\[…\], not translated as a complete word.
 
 <!-- END kaphtor:record -->

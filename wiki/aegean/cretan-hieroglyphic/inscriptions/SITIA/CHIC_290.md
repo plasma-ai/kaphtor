@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/SITIA/CHIC_290
-title: "CHIC_290 — Four-sided prism #290"
-desc: "Cretan Hieroglyphic inscription CHIC_290 (Prisme à 4 faces (S)), Siteia, MR I."
+title: "CHIC_290—Four-sided prism #290"
+desc: "Cretan Hieroglyphic inscription CHIC_290 (Prisme à 4 faces (S)), Sitia (provenance uncertain), MR I."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "sitia"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_290"
-site: "Siteia"
+site: "Sitia (provenance uncertain)"
 period: "MR I"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_290 — Four-sided prism #290
+# CHIC_290—Four-sided prism #290
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/SITIA/_index|..]]
 
@@ -30,11 +30,11 @@ updated: 2026-12-07T03:27:58Z
 | Object type | Prisme à 4 faces (S) |
 | Category / layer | sceaux |
 | Material | Jaspe vert |
-| Site | Siteia |
+| Site | Sitia (provenance uncertain) |
 | Site code | SITIA (?) |
 | Date | MR I |
 | Museum | NMA 9975 |
-| CMS reference | CMS V, Suppl. 1B, 337 |
+| CMS reference | CMS I, Suppl., 73 |
 | Edition / page ref | CMS I, Suppl., 73. |
 | Transcription confidence | HIGH |
 | Review status | SOURCE_BACKED |
@@ -55,7 +55,7 @@ updated: 2026-12-07T03:27:58Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA_TI\|&#91;044&#93;-TA\*/TI\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
 
 ## Source
 

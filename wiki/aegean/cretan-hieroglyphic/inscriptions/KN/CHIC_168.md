@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_168
-title: "CHIC_168 — Nodule #168"
+title: "CHIC_168—Nodule #168"
 desc: "Cretan Hieroglyphic inscription CHIC_168 (Nodule (I)), Knossos, [MM II]."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "kn"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-05T20:16:48Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_168 — Nodule #168
+# CHIC_168—Nodule #168
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/_index|..]]
 
@@ -33,9 +33,9 @@ updated: 2026-12-05T20:16:48Z
 | Site | Knossos |
 | Site code | KN |
 | Date | \[MM II\] |
-| Museum | HM 206, 1611 |
+| Museum | HM 207 |
 | CMS reference | CMS II, 8, 72 |
-| Edition / page ref | CMS II, 8, 72. |
+| Edition / page ref | SM I, P. 65 a.2. |
 | Transcription confidence | MEDIUM |
 | Review status | SOURCE_BACKED |
 

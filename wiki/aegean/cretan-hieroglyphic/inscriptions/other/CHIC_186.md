@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_186
-title: "CHIC_186 — Round stamp seal #186"
+title: "CHIC_186—Round stamp seal #186"
 desc: "Cretan Hieroglyphic inscription CHIC_186 (Cachet rond (S)), Kalo Chorio, date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "other"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Kalo Chorio"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T17:00:05Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_186 — Round stamp seal #186
+# CHIC_186—Round stamp seal #186
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/_index|..]]
 
@@ -33,7 +33,7 @@ updated: 2026-12-07T17:00:05Z
 | Site | Kalo Chorio |
 | Site code | KALO HORIO |
 | Museum | AM 1938.932 |
-| CMS reference | CMS VI, • (CS 138) |
+| CMS reference | CMS VI, • |
 | Edition / page ref | CMS VI, •. |
 | Transcription confidence | MEDIUM |
 | Review status | SOURCE_BACKED |

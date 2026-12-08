@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "complete"
 words: ["DA-DU-MA-TA", "DA-ME", "DI-DE-RU", "KU-NI-SU", "MI-NU-TE", "QE-RA₂-U", "SA-RU"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # HT95a
@@ -64,7 +64,7 @@ Unicode (Linear A block):
 
 **CANDIDATE**, complete.
 
-> Settlement(s): grain. Blood (ritual category) 10, count/reckoning 10, barley 20, emmer 10, nobles/council 10, parched grain 7.
+> Settlement(s): grain. The sanctuary's share 10, count/reckoning 10, barley 20, emmer 10, nobles/council 10, parched grain 7.
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|

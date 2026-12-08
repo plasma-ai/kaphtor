@@ -10,7 +10,7 @@ sign_number: "AB41"
 status: "conventional"
 value: "si"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # SI
@@ -81,14 +81,13 @@ No CH ancestor—Linear A innovation, possibly from MM scorpion motif (Ferrara e
 | [[wiki/linear-a/words/P/PI_TA_KE_SI\|PI-TA-KE-SI]] | Bīt-kissi | SPECULATIVE |
 | [[wiki/linear-a/words/Q/QE_SI_TE\|QE-SI-TE]] | qešet | SPECULATIVE |
 | [[wiki/linear-a/words/Q/QE_SI_ZU_E\|QE-SI-ZU-E]] | qīši ṯuʿē | SPECULATIVE |
-| [[wiki/linear-a/words/Q/QI_plus_SI\|QI+SI]] | (logogram) | SPECULATIVE |
+| [[wiki/linear-a/words/Q/QI_plus_SI\|QI+SI]] | šiʾr | SPECULATIVE |
 | [[wiki/linear-a/words/R/RI_MI_SI\|RI-MI-SI]] | Rimši | CANDIDATE |
 | [[wiki/linear-a/words/S/SI\|SI]] | šay | PROBABLE |
 | [[wiki/linear-a/words/S/SI_plus_SE\|SI+SE]] | ṣiṣe | SPECULATIVE |
-| [[wiki/linear-a/words/S/SI_plus_SE_NI\|SI+SE-NI]] | ṣiṣe + NI | SPECULATIVE |
 | [[wiki/linear-a/words/S/SI_plus_SE_RA_plus_KA\|SI+SE-RA+KA]] | šeraka | SPECULATIVE |
 | [[wiki/linear-a/words/S/SI_star516\|SI-\*516]] | si-SIPRU | CANDIDATE |
-| [[wiki/linear-a/words/S/SI_CYP\|SI-CYP]] | šay + CYP | CANDIDATE |
+| [[wiki/linear-a/words/S/SI_CYP\|SI-CYP]] | šay | SPECULATIVE |
 | [[wiki/linear-a/words/S/SI_DA_RE\|SI-DA-RE]] | Siddāri | SPECULATIVE |
 | [[wiki/linear-a/words/S/SI_DA_RO\|SI-DA-RO]] | siddāru | SPECULATIVE |
 | [[wiki/linear-a/words/S/SI_DA_TE\|SI-DA-TE]] | ṣēdat | SPECULATIVE |
@@ -103,14 +102,14 @@ No CH ancestor—Linear A innovation, possibly from MM scorpion motif (Ferrara e
 | [[wiki/linear-a/words/S/SI_MA\|SI-MA]] | šima | CANDIDATE |
 | [[wiki/linear-a/words/S/SI_MI_TA\|SI-MI-TA]] | Śīmat | SPECULATIVE |
 | [[wiki/linear-a/words/S/SI_PI_KI\|SI-PI-KI]] | šipkī | CANDIDATE |
-| [[wiki/linear-a/words/S/SI_RU\|SI-RU]] | ṣillu | CANDIDATE |
-| [[wiki/linear-a/words/S/SI_RU_MA_RI_TA2\|SI-RU-MA-RI-TA₂]] | šīru marʾ(i)tā | SPECULATIVE |
+| [[wiki/linear-a/words/S/SI_RU\|SI-RU]] | šīru | SPECULATIVE |
+| [[wiki/linear-a/words/S/SI_RU_MA_RI_TA2\|SI-RU-MA-RI-TA₂]] | šīru marʾitā | SPECULATIVE |
 | [[wiki/linear-a/words/S/SI_RU_TE\|SI-RU-TE]] | šīrūt | PROBABLE |
 | [[wiki/linear-a/words/S/SI_TE\|SI-TE]] | Ṣīt | CANDIDATE |
 | [[wiki/linear-a/words/S/SI_TE_TU\|SI-TE-TU]] | šetātu | SPECULATIVE |
 | [[wiki/linear-a/words/S/SI_TU\|SI-TU]] | šītu | CANDIDATE |
 | [[wiki/linear-a/words/S/SI_TU_RA2\|SI-TU-RA₂]] | šitla | SPECULATIVE |
-| [[wiki/linear-a/words/S/SUS_plus_SI_plus_RE\|SUS+SI+RE]] | si-au-re? | SPECULATIVE |
+| [[wiki/linear-a/words/S/SUS_plus_SI_plus_RE\|SUS+SI+RE]] | šiʾr | SPECULATIVE |
 | [[wiki/linear-a/words/U/U_star34_SI\|U-\*34-SI]] | u-qīš | SPECULATIVE |
 | [[wiki/linear-a/words/U/U_MI_NA_SI\|U-MI-NA-SI]] | Ummī-naśiʾ | CANDIDATE |
 | [[wiki/linear-a/words/U/U_NA_KA_NA_SI\|U-NA-KA-NA-SI]] | wannā kanāsī / winnā kanāsī | CONFIRMED |

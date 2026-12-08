@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-a/words/H/HIDE_plus_SA_plus_L
 title: "HIDE+SA+L"
-desc: "(logogram): SA-graded hide (AB 180) with L (A 709) sign. Lexicon, SPECULATIVE (tier 1)."
+desc: "šalḫ: untreated hide of the L size (HIDE with SA and L). Lexicon, SPECULATIVE (tier 1)."
 tags: ["linear-a", "word", "tier-1", "commodity", "hapax", "hide", "ligature", "logogram", "metrology"]
 kind: "word"
 form: "HIDE+SA+L"
@@ -10,9 +10,9 @@ attestations: ["MA4a"]
 tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.3
-reading: "(logogram)"
+reading: "šalḫ"
 created: 2026-11-12T00:26:03Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # HIDE+SA+L
@@ -31,19 +31,36 @@ updated: 2026-12-07T02:51:06Z
 
 | Field | Value |
 |---|---|
-| Reading | (logogram) |
-| Meaning | SA-graded hide (AB 180) with L (A 709) sign |
-| Language layer | logogram |
+| Reading | šalḫ |
+| Meaning | untreated hide of the L size (HIDE with SA and L) |
+| Root | š-l-ḫ |
+| Proto-Semitic | \*ša/ilḫ- (#1780) |
+| Language layer | Semitic |
 | Tags | commodity, hapax, hide, ligature, logogram, metrology |
 | Semantic field | commodity |
 
 ### Note
 
-AB 180 (HIDE) with infixed AB 31 (SA) and bottom-right A 709 (L; A 601) on MA 4a .3 (HIDE+SA+L 53; Salgarella 2020, 121), opposite HIDE+SA+B and HIDE+L in Malia's four-way hide grid (±SA × {B, L}; compare CAD M/1 376–378). One tablet.
+On MA 4a .1 HIDE+SA+L 53 stands third, between HIDE+L 120 and HIDE+SA+B 30 (GORILA I 273).
+
+In A 601 SA stands inside the hide sign (Salgarella 2020, 121), with L beside it. SA writes šalḫ, Jastrow's 'hide, fresh skin' (1580), as in HIDE+SA+B, and L is the size paired with B: the untreated hides follow the plain ones in the same pair.
+
+Rival: SA and L both fractions of one skin, as Salgarella reads SA in this sign (2020, 108 n. 64).
+
+Weak point: SA gives a single sign of šalḫ, and no text spells the word out.
+
+One tablet.
+
+### Cognates
+
+| Language | Comparison |
+|---|---|
+| Arabic | salḫ 'skin taken off a flayed animal', misl(ā)ḫ 'unprepared skin' (Kazimirski 1, 1121) |
+| Mishnaic Hebrew | šelaḥ 'hide, fresh skin' (Jastrow 1580) |
 
 ### Source
 
-di Mino; GORILA I; SigLA; Salgarella 2020; Corazza et al. 2021; CAD M/1
+di Mino; GORILA I; Salgarella 2020; Kazimirski 1; Jastrow 1903; Corazza et al. 2021
 
 ## Attestations
 
@@ -55,6 +72,6 @@ di Mino; GORILA I; SigLA; Salgarella 2020; Corazza et al. 2021; CAD M/1
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/MA/MA/MA4a\|MA4a]] | (logogram) | SA-graded hide (AB 180 + infixed SA) with L (A 709) rider (A 601) | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/MA/MA/MA4a\|MA4a]] | šalḫ | untreated hide of the L size (HIDE with SA and L): 53 | SPECULATIVE |
 
 <!-- END kaphtor:record -->

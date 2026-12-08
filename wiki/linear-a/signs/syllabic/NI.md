@@ -10,7 +10,7 @@ sign_number: "AB30"
 status: "conventional"
 value: "ni"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # NI
@@ -83,7 +83,6 @@ Commodity identity CONFIRMED on four lines—LB ideogram continuity (su-za = σ�
 | [[wiki/linear-a/words/P/PA3_NI_WI\|PA₃-NI-WI]] | bānīy | CANDIDATE |
 | [[wiki/linear-a/words/P/PU_NI_KA\|PU-NI-KA]] | punniga | SPECULATIVE |
 | [[wiki/linear-a/words/R/RU_NI\|RU-NI]] | Runni | SPECULATIVE |
-| [[wiki/linear-a/words/S/SI_plus_SE_NI\|SI+SE-NI]] | ṣiṣe + NI | SPECULATIVE |
 | [[wiki/linear-a/words/T/TA_NI_KA\|TA-NI-KA]] | Taʿnaku | SPECULATIVE |
 | [[wiki/linear-a/words/T/TA_NU_NI_KI_NA\|TA-NU-NI-KI-NA]] | tanūḥūn qīna | CANDIDATE |
 | [[wiki/linear-a/words/T/TI_NI_TA\|TI-NI-TA]] | Tinit | CONFIRMED |

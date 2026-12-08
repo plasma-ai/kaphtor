@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_057
-title: "CHIC_057 — Four-sided bar #057"
+title: "CHIC_057—Four-sided bar #057"
 desc: "Cretan Hieroglyphic inscription CHIC_057 (Barre à 4 faces (Hh)), Knossos, [MM II]."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "kn"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T17:00:05Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_057 — Four-sided bar #057
+# CHIC_057—Four-sided bar #057
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/_index|..]]
 
@@ -58,6 +58,7 @@ updated: 2026-12-07T17:00:05Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | a: 042-029-032-011 10 \| b: X 079-032-013 20 \| c: X 038-054-034 20 \| d: X 011-029-037 50 |
 | Words | A-TE\*-\[032\]-I\* 10, \[079\]-\[032\]-RA 20, JA-MA-SU 20, I\*-TE\*-WA\* 50 |
+| Gloss | a-te\*-\[032\]-i\* 10 \| \[079\]-\[032\]-ra 20 \| ja-ma-su (unassigned account/entry) 20 \| i\*-te\*-wa\* ('stock on hand / existing total', Eblaite /ʔiṯāwu/, Ug. ỉṯ, Heb. yēš) 50 |
 | Notes | Companion clay bar to CHIC_058 and the sole intact arithmetic summation document in Cretan Hieroglyphic (10 + 20 + 20 = 50); face d's i\*-te\*-wa\* 50 directly reorders the signs of Knossos wa\*-i\*-te\* (037-011-029 on CHIC_042 and CHIC_061). |
 
 ## Lexicon entries attested

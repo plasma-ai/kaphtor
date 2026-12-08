@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_214
-title: "CHIC_214 — Three-sided prism #214"
-desc: "Cretan Hieroglyphic inscription CHIC_214 (Prisme a 3 faces (S)), Crete (provenance unknown), date unspecified."
+title: "CHIC_214—Three-sided prism #214"
+desc: "Cretan Hieroglyphic inscription CHIC_214 (Prisme à 3 faces (S)), Crete (exact provenance unrecorded), date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "cr"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_214"
-site: "Crete (provenance unknown)"
+site: "Crete (exact provenance unrecorded)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-05T20:16:48Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_214 — Three-sided prism #214
+# CHIC_214—Three-sided prism #214
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/_index|..]]
 
@@ -27,12 +27,12 @@ updated: 2026-12-05T20:16:48Z
 | ID | CHIC_214 |
 | CHIC number(s) | #214 |
 | Common name | Three-sided prism #214 |
-| Object type | Prisme a 3 faces (S) |
+| Object type | Prisme à 3 faces (S) |
 | Category / layer | sceaux |
-| Material | Steatite brune |
-| Site | Crete (provenance unknown) |
+| Material | Stéatite brune |
+| Site | Crete (exact provenance unrecorded) |
 | Site code | CR |
-| Museum | HM 1304 |
+| Museum | Wien KM IX 1980 |
 | CMS reference | CMS XI, 299 |
 | Edition / page ref | CMS XI, 299. |
 | Transcription confidence | HIGH |

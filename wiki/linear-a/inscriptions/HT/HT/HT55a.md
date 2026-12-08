@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "incomplete"
 words: ["*301", "MA-RE", "SI-RU"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # HT55a
@@ -66,20 +66,22 @@ Unicode (Linear A block):
 
 **CANDIDATE**, incomplete (status: incomplete).
 
-> \[…\]KI-RO: lord 1\[…\], \[…\]\*301 1, Ṣillu 1, NE-KU\[…\], \[…\]TU 1\[…\], PI\[…\]. \[damaged\]
+> \[…\]KI-RO: lord 1\[…\], \[…\]\*301 1, singer 1, NE-KU\[…\], \[…\]TU 1\[…\], PI\[…\]. \[damaged\]
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
 | \]KI-RO |  | unread |  |  |
 | [[wiki/linear-a/words/M/MA_RE\|MA-RE]] | mārē | lord, master (title, the -MA-RE of JI-NU-MA-RE 'wine-lords'); rival a personal name | SPECULATIVE | SPECULATIVE (lexicon) |
 | \]\*301 |  | unread |  |  |
-| [[wiki/linear-a/words/S/SI_RU\|SI-RU]] | Ṣillu | PN Ṣillu, 'shade, protection' | CANDIDATE | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/S/SI_RU\|SI-RU]] | šīru | singer | CANDIDATE | SPECULATIVE (lexicon) |
 | NE-\[ |  | unread |  |  |
 | \]TU |  | unread |  |  |
 
 ### Notes
 
-Recto of HT55a/b. GORILA I 107: .1 \]KỊ-RỌ · MA-RE 1̣\[, .2 \]\*301 1 · SI-RU 1 · NE-\[, .3 \]TU 1\[, .4 vestiges. Every line is broken at the left. The layout is that of the KI-RO lists of persons, each with 1 (HT 88, HT 94b, HT 117a), so SI-RU and the broken words are names; MA-RE is the title mārē 'lord'.
+Recto of HT55a/b. GORILA I 107: .1 \]KỊ-RỌ · MA-RE 1̣\[, .2 \]\*301 1 · SI-RU 1 · NE-\[, .3 \]TU 1\[, .4 vestiges. Every line is broken at the left. The layout is that of the KI-RO lists of persons, each with 1 (HT 88, HT 94b, HT 117a): MA-RE is the title mārē 'lord', SI-RU šīru the singer, as in SI-RU-MA-RI-TA₂ 'singer of the Lady' on HT 90, and the broken words are names.
+
+Rival: SI-RU as the name Ṣillu 'shade, protection'.
 
 ### Source
 

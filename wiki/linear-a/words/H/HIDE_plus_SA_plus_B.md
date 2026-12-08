@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-a/words/H/HIDE_plus_SA_plus_B
 title: "HIDE+SA+B"
-desc: "(logogram): SA-graded hide (AB 180) with B (⅕) sign. Lexicon, SPECULATIVE (tier 1)."
+desc: "šalḫ: untreated hide of the B size (HIDE with SA and B). Lexicon, SPECULATIVE (tier 1)."
 tags: ["linear-a", "word", "tier-1", "commodity", "hapax", "hide", "ligature", "logogram", "metrology"]
 kind: "word"
 form: "HIDE+SA+B"
@@ -10,9 +10,9 @@ attestations: ["MA4a"]
 tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.3
-reading: "(logogram)"
+reading: "šalḫ"
 created: 2026-11-12T00:26:03Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # HIDE+SA+B
@@ -31,19 +31,36 @@ updated: 2026-12-07T02:51:06Z
 
 | Field | Value |
 |---|---|
-| Reading | (logogram) |
-| Meaning | SA-graded hide (AB 180) with B (⅕) sign |
-| Language layer | logogram |
+| Reading | šalḫ |
+| Meaning | untreated hide of the B size (HIDE with SA and B) |
+| Root | š-l-ḫ |
+| Proto-Semitic | \*ša/ilḫ- (#1780) |
+| Language layer | Semitic |
 | Tags | commodity, hapax, hide, ligature, logogram, metrology |
 | Semantic field | commodity |
 
 ### Note
 
-AB 180 (HIDE) with infixed AB 31 (SA) and bottom-right A 702 (B, ⅕; A 600) on MA 4a .4 (HIDE+SA+B 30; Salgarella 2020, 78, 121), completing Malia's four-way hide grid (±SA × {B, L}). Parallels binary hide grading in Nuzi and Old Assyrian records (mašku šalimu 'intact hide', AASOR 16 8:24; maškī šapiūtim 'thick hides', BIN 4 162:30; CAD M/1 377), where infixed SA acts as a leather processing or quality grade. One tablet.
+HIDE+SA+B 30 closes the hide line of MA 4a .1 (GORILA I 273).
+
+SA is set inside the hide sign, A 600 (Salgarella 2020, 78, 121), with the fraction B beside it. Taken as the hide's own word, on the model of KO for kowos 'sheepskin' inside the Linear B hide sign (Ventris and Chadwick 1956, 49), SA gives šalḫ, the skin fresh from the carcass, before any preparation. The line then counts plain and untreated hides, each in B and L, much as a Nuzi text lists two oxhides 'which have not been softened' beside a softened one (HSS 15 167:23–24; CAD M/1 377).
+
+Rival: SA a fraction, the way it 'is taken' in A 600–601 (Salgarella 2020, 108 n. 64).
+
+Weak point: the sense of a fresh skin is attested only in Mishnaic Hebrew and Arabic.
+
+One tablet.
+
+### Cognates
+
+| Language | Comparison |
+|---|---|
+| Arabic | salḫ 'skin taken off a flayed animal', misl(ā)ḫ 'unprepared skin' (Kazimirski 1, 1121) |
+| Mishnaic Hebrew | šelaḥ 'hide, fresh skin' (Jastrow 1580) |
 
 ### Source
 
-di Mino; GORILA I; SigLA; Salgarella 2020; CAD M/1
+di Mino; GORILA I; Salgarella 2020; Ventris and Chadwick 1956; Kazimirski 1; Jastrow 1903; CAD M/1; Corazza et al. 2021
 
 ## Attestations
 
@@ -55,6 +72,6 @@ di Mino; GORILA I; SigLA; Salgarella 2020; CAD M/1
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/MA/MA/MA4a\|MA4a]] | (logogram) | SA-graded hide (AB 180 + infixed SA) with B (⅕, A 702) rider (A 600) | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/MA/MA/MA4a\|MA4a]] | šalḫ | untreated hide of the B size (HIDE with SA and B): 30 | SPECULATIVE |
 
 <!-- END kaphtor:record -->

@@ -5,7 +5,7 @@ desc: "The titles, across every layer."
 tags: ["names", "kind"]
 kind: "ledger"
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # Titles
@@ -58,6 +58,8 @@ updated: 2026-11-11T23:39:03Z
 | [[wiki/names/semitic/names/SA_RO\|SA-RO]] | šarr | king; the king's account (heading and recipient) | [[wiki/names/semitic/_index\|Semitic]] | 4 |
 | [[wiki/names/semitic/names/SA_RU\|SA-RU]] | šarru | king, official (title of an account-holder) | [[wiki/names/semitic/_index\|Semitic]] | 2 |
 | [[wiki/names/semitic/names/SI_KI_NE\|SI-KI-NE]] | Sikinet | stewardess, female administrator | [[wiki/names/semitic/_index\|Semitic]] | 1 |
+| [[wiki/names/semitic/names/SI_RU\|SI-RU]] | šīru | singer (title, an entry in a KI-RO roster) | [[wiki/names/semitic/_index\|Semitic]] | 1 |
+| [[wiki/names/semitic/names/SI_RU_MA_RI_TA2\|SI-RU-MA-RI-TA₂]] | šīru marʾitā | singer of the Lady (title, a ration recipient) | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/TA_PA\|TA-PA]] | tappāʾu | partners, the heading of a shares account | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/TA_RA\|TA-RA]] | ṯa(ġ)ra | gatekeepers (of the sanctuary) | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/TE_RI\|TE-RI]] | tēri | attendant, courtier (recipient) | [[wiki/names/semitic/_index\|Semitic]] | 3 |

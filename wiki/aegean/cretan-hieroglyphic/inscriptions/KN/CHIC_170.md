@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_170
-title: "CHIC_170 — Sealing #170"
+title: "CHIC_170—Sealing #170"
 desc: "Cretan Hieroglyphic inscription CHIC_170 (Scellé (I)), Knossos, [MR]."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "kn"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Knossos"
 period: "[MR]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_170 — Sealing #170
+# CHIC_170—Sealing #170
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/_index|..]]
 
@@ -34,8 +34,8 @@ updated: 2026-12-07T03:27:58Z
 | Site code | KN |
 | Date | \[MR\] |
 | Museum | AM 1938.1153 b |
-| CMS reference | CMS II, 6, • |
-| Edition / page ref | CMS II, 8, 70. |
+| CMS reference | CMS II, 8, 70 |
+| Edition / page ref | Pini 1982, C. |
 | Transcription confidence | MEDIUM |
 | Review status | SOURCE_BACKED |
 
@@ -53,7 +53,7 @@ updated: 2026-12-07T03:27:58Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA_TI\|&#91;044&#93;-TA\*/TI\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
 
 ## Apparatus
 

@@ -33,7 +33,7 @@ updated: 2026-12-07T03:27:58Z
 | Proposed reading | yišāru |
 | Meaning | upright, straight, or personal name Yišāru |
 | Root | y-š-r |
-| Proto-Semitic | \*wšr 'straight' |
+| Proto-Semitic | \*yašar- (ID 1446) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
 | Semantic field | administrative |
 | Language layer / family | Semitic / Semitic |
@@ -42,8 +42,8 @@ updated: 2026-12-07T03:27:58Z
 
 | Language | Citation |
 |---|---|
-| Eblaite | SI.SÁ = i-sa-lum /yišārum/ (VE 1119; DULAT p. 973) |
-| Ugaritic | yšr 'right, straight, upright' (DULAT p. 973) |
+| Eblaite | SI.SÁ = i-sa-lum /yišārum/ (VE 1119; DULAT 973) |
+| Ugaritic | yšr 'right, straight, upright' (DULAT 973) |
 | Linear A | I-MI-SA-RA, PH 6 I-DA-PA3-I-SA-RI |
 | Linear B | ya-sa-ro |
 
@@ -63,7 +63,7 @@ I-MI-SA-RA, PH 6 I-DA-PA3-I-SA-RI.
 
 | Inscription | Site | Object | Material | Face | Sequence |
 |---|---|---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_120\|CHIC_120]] | Malia, Palais |  |  | v.A | `X 008-019-013 \|` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_120\|CHIC_120]] | Malia (Palace) |  |  | v.A | `X 008-019-013 \|` |
 
 ## Notes
 

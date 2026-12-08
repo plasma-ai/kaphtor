@@ -3,7 +3,7 @@ name: wiki/names/semitic/names
 title: "Semitic names"
 desc: "The Semitic names, one page each."
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-07T02:29:41Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # Semitic names
@@ -37,6 +37,8 @@ updated: 2026-12-07T02:29:41Z
 [[wiki/names/semitic/names/A_JU|A_JU]]: Ḥayyu: Ḥayyu 'Living' (personal name). Semitic, SPECULATIVE.
 
 [[wiki/names/semitic/names/A_KA_TA|A_KA_TA]]: ʾAkkata: personal name; compare Amorite ʾAkkatum. Semitic, SPECULATIVE.
+
+[[wiki/names/semitic/names/A_KI_DA_RO|A_KI_DA_RO]]: ha-Qidaru: personal name, 'the Dark' (article ha- with KI-DA-RO). Semitic, SPECULATIVE.
 
 [[wiki/names/semitic/names/A_KI_RO|A_KI_RO]]: ʾAkiru: ʾAkiru (personal name; Amorite ʾAkir-, cf. ʾikkār 'plowman'). Semitic, SPECULATIVE.
 
@@ -524,9 +526,9 @@ updated: 2026-12-07T02:29:41Z
 
 [[wiki/names/semitic/names/SI_MI_TA|SI_MI_TA]]: Śīmat: personal name (f.), on √ś-y-m 'to place, fix'. Semitic, SPECULATIVE.
 
-[[wiki/names/semitic/names/SI_RU|SI_RU]]: ṣillu: shade, protection (personal-name element). Semitic, CANDIDATE.
+[[wiki/names/semitic/names/SI_RU|SI_RU]]: šīru: singer (title, an entry in a KI-RO roster). Semitic, SPECULATIVE.
 
-[[wiki/names/semitic/names/SI_RU_MA_RI_TA2|SI_RU_MA_RI_TA2]]: Ṣill-marʾita: Shade of the Lady. Semitic, SPECULATIVE.
+[[wiki/names/semitic/names/SI_RU_MA_RI_TA2|SI_RU_MA_RI_TA2]]: šīru marʾitā: singer of the Lady (title, a ration recipient). Semitic, SPECULATIVE.
 
 [[wiki/names/semitic/names/SI_TE|SI_TE]]: Ṣīt: the East, lit. 'the going-out (of the sun)', a name for eastern Crete. Semitic, CANDIDATE.
 

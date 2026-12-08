@@ -42,8 +42,8 @@ updated: 2026-12-07T17:00:05Z
 
 | Language | Citation |
 |---|---|
-| Ugaritic | trṯ 'new wine, must' (DULAT p. 867, SED S26 \*tīrāṯ-) |
-| Eblaite | ti-ri-su (cited in DULAT p. 867) |
+| Ugaritic | trṯ 'new wine, must' (DULAT 867, SED S26 \*tīrāṯ-) |
+| Eblaite | ti-ri-su (cited in DULAT 867) |
 | Hebrew | tîrôš 'new wine, must' (HALOT 1728) |
 | Phoenician | trš 'new wine' (DNWSI 1234) |
 
@@ -51,7 +51,7 @@ updated: 2026-12-07T17:00:05Z
 
 | Family | Assessment |
 |---|---|
-| Luwian | Hieroglyphic Luwian tuwarsa 'vine' (Rabin; also Greek thyrsus — Mediterranean Wanderwort cited in DULAT p. 867) |
+| Luwian | Hieroglyphic Luwian tuwarsa 'vine' (Rabin; also Greek thyrsus—Mediterranean Wanderwort cited in DULAT 867) |
 | Hurrian/Egyptian | No exact matches |
 
 ## Attestations

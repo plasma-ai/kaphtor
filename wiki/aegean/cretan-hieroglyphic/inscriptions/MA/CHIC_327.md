@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_327
-title: "CHIC_327 — Chamaizi vase #327"
-desc: "Cretan Hieroglyphic inscription CHIC_327 (Vase de Chamaizi (Yb)), Malia, Palais, MM II."
+title: "CHIC_327—Chamaizi vase #327"
+desc: "Cretan Hieroglyphic inscription CHIC_327 (« Vase de Chamaizi » (Yb)), Malia (Palace), MM II."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "ma"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_327"
-site: "Malia, Palais"
+site: "Malia (Palace)"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T17:00:05Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_327 — Chamaizi vase #327
+# CHIC_327—Chamaizi vase #327
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/_index|..]]
 
@@ -27,13 +27,14 @@ updated: 2026-12-07T17:00:05Z
 | ID | CHIC_327 |
 | CHIC number(s) | #327 |
 | Common name | Chamaizi vase #327 |
-| Object type | Vase de Chamaizi (Yb) |
+| Object type | « Vase de Chamaizi » (Yb) |
 | Category / layer | autres |
-| Site | Malia, Palais |
+| Material | Argile |
+| Site | Malia (Palace) |
 | Site code | MA/P |
 | Date | MM II |
 | Museum | HM — |
-| Edition / page ref | 317 |
+| Edition / page ref | 311 |
 | Transcription confidence | MEDIUM |
 | Review status | SOURCE_BACKED |
 
@@ -51,7 +52,7 @@ updated: 2026-12-07T17:00:05Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/TA_041_006_TE_DA\|TA\*-&#91;041&#93;-&#91;006&#93;-TE\*/DA\*]] | `049-041-006-025` | Tier 0 (UNASSIGNED) | Protopalatial ceramic-vessel formula (Malia) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/TA_041_006_025\|TA\*-&#91;041&#93;-&#91;006&#93;-&#91;025&#93;]] | `049-041-006-025` | Tier 0 (UNASSIGNED) | Protopalatial ceramic-vessel formula (Malia) |
 
 ## Significance
 

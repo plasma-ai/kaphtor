@@ -531,7 +531,7 @@ def cypro_minoan(folder: Path) -> dict[str, str]:
 # ---------------------------------------------------------------- Cretan Hieroglyphic
 
 CH = "wiki/aegean/cretan-hieroglyphic"
-CH_SIGN_RE = re.compile(r"(?<![A-Za-z0-9])(\d{3})(?![A-Za-z0-9])")
+CH_SIGN_RE = re.compile(r"(?<![A-Za-z0-9])(\*\d{3}(?:bis)?|\d{3})(?![A-Za-z0-9])")
 CH_BUCKETS = {
     "KN": ("Knossos", "Knossos"),
     "MA": ("Malia", "Malia (Palace, Quartier Mu, and environs)"),
@@ -550,7 +550,7 @@ CH_BUCKETS = {
 
 
 def _ch_sign_key(sign_id: str) -> str:
-    s = str(sign_id).strip().replace(" ", "_").upper()
+    s = str(sign_id).strip().replace("*", "").replace(" ", "_").upper()
     if s.startswith("CH_"):
         num, _, rest = s[3:].partition("_")
         digits = len(num) - len(num.lstrip("0123456789"))
@@ -669,6 +669,12 @@ def cretan_hieroglyphic(folder: Path) -> dict[str, str]:
         for cid in mod.get("chic_record_matches") or []:
             models_by_chic.setdefault(cid, []).append(mod)
     cms_by_ref = _ch_cms_lookup(folder)
+    ah_signary = _read(Path(folder).parent / "ane" / "anatolian-hieroglyphs", "signary.json") or {}
+    ah_path_by_id = {
+        s["id"]: f"wiki/anatolian/hieroglyphs/{slug(s.get('category_code') or 'other').upper()}/{slug(s['id'])}"
+        for s in (ah_signary.get("signs") or [])
+        if isinstance(s, dict) and s.get("id")
+    }
 
     disc = _read(folder, "phaistos_disc.json")
     pd_sign_names: dict[int, str] = {}
@@ -876,7 +882,7 @@ def cretan_hieroglyphic(folder: Path) -> dict[str, str]:
             ah_rows = []
             for ov in ah_overlaps:
                 tid = str(ov.get("target_sign") or "")
-                ah_link = link(f"wiki/anatolian/signs/{tid}", esc(tid)) if tid else ""
+                ah_link = (link(ah_path_by_id[tid], esc(tid)) if tid in ah_path_by_id else esc(tid)) if tid else ""
                 vals = ", ".join((ov.get("target_logograms") or []) + (ov.get("target_syllabic_values") or []))
                 vm = ov.get("visual_metrics") or {}
                 sa = ov.get("structural_audit") or {}
@@ -904,7 +910,7 @@ def cretan_hieroglyphic(folder: Path) -> dict[str, str]:
             sch_rows = []
             for sc_row in ah_sch:
                 tid = str(sc_row.get("target_sign") or "")
-                ah_link = link(f"wiki/anatolian/signs/{tid}", esc(tid)) if tid else ""
+                ah_link = (link(ah_path_by_id[tid], esc(tid)) if tid in ah_path_by_id else esc(tid)) if tid else ""
                 sch_rows.append([
                     ah_link,
                     esc(sc_row.get("relationship_type") or ""),
@@ -957,7 +963,7 @@ def cretan_hieroglyphic(folder: Path) -> dict[str, str]:
             obj_str = obj_str[:117].rstrip() + "…"
         date_str = re.sub(r"\s+", " ", str(rec.get("date") or "date unspecified")).strip()
         fields = {
-            "title": f"{rec['id']} — {title}" if title != rec["id"] else rec["id"],
+            "title": f"{rec['id']}—{title}" if title != rec["id"] else rec["id"],
             "desc": f"Cretan Hieroglyphic inscription {rec['id']} ({obj_str}), {site_str}, {date_str}.",
             "tags": ["aegean", "cretan-hieroglyphic", "inscription", bucket.lower()],
             "kind": "cretan_hieroglyphic_inscription",
@@ -1022,7 +1028,7 @@ def cretan_hieroglyphic(folder: Path) -> dict[str, str]:
                     ("Tier", f"Tier {tr_rec.get('tier')} ({tr_rec.get('confidence') or ''})"),
                     ("Focus sequence", tr_rec.get("focus_sequence")),
                     ("Words", ", ".join(tr_rec.get("words") or [])),
-                    ("Gloss", tr_rec.get("translation_gloss") or tr_rec.get("gloss")),
+                    ("Gloss", tr_rec.get("translation") or tr_rec.get("translation_gloss") or tr_rec.get("gloss")),
                     ("Notes", tr_rec.get("notes")),
                 )
                 if val
@@ -1283,7 +1289,7 @@ def cretan_hieroglyphic(folder: Path) -> dict[str, str]:
                 f"T{rec.get('tier', 0)} {esc(rec.get('confidence') or '')}",
                 f"`{esc(rec.get('focus_sequence') or '')}`" if rec.get("focus_sequence") else "",
                 esc(", ".join(rec.get("words") or [])),
-                esc(rec.get("translation_gloss") or rec.get("gloss") or ""),
+                esc(rec.get("translation") or rec.get("translation_gloss") or rec.get("gloss") or ""),
             ]
             for rid, rec in tr_sorted
         ]

@@ -5,7 +5,7 @@ desc: "Every name in one table: reading, layer, kind, root, standing and documen
 tags: ["names", "ledger"]
 kind: "ledger"
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # Ledger
@@ -32,6 +32,7 @@ updated: 2026-12-07T02:51:06Z
 | [[wiki/names/semitic/names/A_JA_KU\|A-JA-KU]] | ʾAyaku: personal name ('Where are you?') | Semitic personal name | [[wiki/names/semitic/roots/alef-y\|ʾ-y]] | SPECULATIVE | 1 |
 | [[wiki/names/semitic/names/A_JU\|A-JU]] | Ḥayyu: Ḥayyu 'Living' (personal name) | Semitic personal name | [[wiki/names/semitic/roots/hh-y-y\|ḥ-y-y]] | SPECULATIVE | 1 |
 | [[wiki/names/semitic/names/A_KA_TA\|A-KA-TA]] | ʾAkkata: personal name; compare Amorite ʾAkkatum | Semitic personal name | [[wiki/names/semitic/roots/alefakkata\|ʾAkkata]] | SPECULATIVE | 1 |
+| [[wiki/names/semitic/names/A_KI_DA_RO\|A-KI-DA-RO]] | ha-Qidaru: personal name, 'the Dark' (article ha- with KI-DA-RO) | Semitic personal name | [[wiki/names/semitic/roots/q-d-r\|ḳ-d-r]] | SPECULATIVE | 2 |
 | [[wiki/names/hurrian/names/A_KI_PI_E_TE\|A-KI-PI-E-TE]] | Akipe-te: Akipe-te, '(Teššup) brought' (Hurrian personal name, hypocoristic) | Hurrian personal name |  | SPECULATIVE | 1 |
 | [[wiki/names/semitic/names/A_KI_RO\|A-KI-RO]] | ʾAkiru: ʾAkiru (personal name; Amorite ʾAkir-, cf. ʾikkār 'plowman') | Semitic personal name | [[wiki/names/semitic/roots/alef-k-r\|ʾ-k-r]] | SPECULATIVE | 1 |
 | [[wiki/names/semitic/names/A_KO_A_NE\|A-KO-A-NE]] | ha-kōhan: the priest (proposed title after PI-TE-RI) | Semitic title | [[wiki/names/semitic/roots/k-h-n\|k-h-n]] | CANDIDATE | 1 |
@@ -332,8 +333,8 @@ updated: 2026-12-07T02:51:06Z
 | [[wiki/names/semitic/names/SI_KI_RA\|SI-KI-RA]] | Śikira: personal name, 'Hired' (√ś-k-r 'to hire') | Semitic personal name | [[wiki/names/semitic/roots/sl-k-r\|ś-k-r]] | SPECULATIVE | 1 |
 | [[wiki/names/semitic/names/SI_MA\|SI-MA]] | Šima: šima 'name of' (common noun in construct); also the personal name Šima, Shem, 'Name, Renown' | Semitic personal name | [[wiki/names/semitic/roots/sh-m\|š-m]] | CANDIDATE | 1 |
 | [[wiki/names/semitic/names/SI_MI_TA\|SI-MI-TA]] | Śīmat: personal name (f.), on √ś-y-m 'to place, fix' | Semitic personal name | [[wiki/names/semitic/roots/sl-y-m\|ś-y-m]] | SPECULATIVE | 1 |
-| [[wiki/names/semitic/names/SI_RU\|SI-RU]] | ṣillu: shade, protection (personal-name element) | Semitic personal name | [[wiki/names/semitic/roots/ss-l-l\|ṣ-l-l]] | CANDIDATE | 1 |
-| [[wiki/names/semitic/names/SI_RU_MA_RI_TA2\|SI-RU-MA-RI-TA₂]] | Ṣill-marʾita: Shade of the Lady | Semitic personal name | [[wiki/names/semitic/roots/sh-y-r\|š-y-r]] | SPECULATIVE | 1 |
+| [[wiki/names/semitic/names/SI_RU\|SI-RU]] | šīru: singer (title, an entry in a KI-RO roster) | Semitic title | [[wiki/names/semitic/roots/sh-y-r\|š-y-r]] | SPECULATIVE | 1 |
+| [[wiki/names/semitic/names/SI_RU_MA_RI_TA2\|SI-RU-MA-RI-TA₂]] | šīru marʾitā: singer of the Lady (title, a ration recipient) | Semitic title | [[wiki/names/semitic/roots/sh-y-r\|š-y-r]] | SPECULATIVE | 1 |
 | [[wiki/names/semitic/names/SI_TE\|SI-TE]] | Ṣīt: the East, lit. 'the going-out (of the sun)', a name for eastern Crete | Semitic place name | [[wiki/names/semitic/roots/y-ss-alef\|y-ṣ-ʾ]] | CANDIDATE | 2 |
 | [[wiki/names/semitic/names/SU_KI_RI_TA\|SU-KI-RI-TA]] | Sukrita: Sukrita (place name; Linear B su-ki-ri-ta) | Semitic place name | [[wiki/names/semitic/roots/s-g-r\|s-g-r]] | CANDIDATE | 1 |
 | [[wiki/names/semitic/names/SU_KI_RI_TE_I_JA\|SU-KI-RI-TE-I-JA]] | Sukritēya: of Sukrita (Sybrita): origin label on a jar | Semitic place name or gentilic | [[wiki/names/semitic/roots/s-g-r\|s-g-r]] | SPECULATIVE | 1 |

@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_292
-title: "CHIC_292 — Four-sided prism #292"
+title: "CHIC_292—Four-sided prism #292"
 desc: "Cretan Hieroglyphic inscription CHIC_292 (Prisme à 4 faces (S)), Gouves, date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "other"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Gouves"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_292 — Four-sided prism #292
+# CHIC_292—Four-sided prism #292
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/_index|..]]
 

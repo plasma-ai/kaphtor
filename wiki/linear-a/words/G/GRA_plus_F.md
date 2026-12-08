@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-a/words/G/GRA_plus_F
 title: "GRA+F"
-desc: "(logogram): grain measured on the F (⅛) ration scale. Lexicon, CANDIDATE (tier 2)."
+desc: "(logogram): an eighth of the grain measure (GRA with F). Lexicon, CANDIDATE (tier 2)."
 tags: ["linear-a", "word", "tier-2", "commodity", "foodstuff", "grain", "ligature", "logogram", "metrology"]
 kind: "word"
 form: "GRA+F"
@@ -12,7 +12,7 @@ confidence: "CANDIDATE"
 confidence_score: 0.45
 reading: "(logogram)"
 created: 2026-11-12T00:26:03Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # GRA+F
@@ -32,18 +32,28 @@ updated: 2026-12-07T02:51:06Z
 | Field | Value |
 |---|---|
 | Reading | (logogram) |
-| Meaning | grain measured on the F (⅛) ration scale |
+| Meaning | an eighth of the grain measure (GRA with F) |
 | Language layer | logogram |
 | Tags | commodity, foodstuff, grain, ligature, logogram, metrology |
 | Semantic field | commodity |
 
 ### Note
 
-GRA with the fraction sign F (A 705, ⅛; A 582) on four documents at Haghia Triada and Khania: HT 125b (GRA+F 7½ directly after RE-TA₂ GRA+PA 20), KH 1 (\]JE · GRA+F 70), KH 28 (SE · GRA+F, paralleling KH 104 SE · GRA ½), and HT 44b (JA · TE-GRA+F / 5; Corazza et al. 2021; Salgarella 2020, 218). The fractional count 7½ on HT 125b shows that GRA+F works as a named sub-unit measure (compare CAD S 422–423 sūtu measures) rather than an uncounted fraction. Four tablets.
+GRA+F, A 582, the grain sign with F attached, stands on four tablets: \]JA · TE GRA+F\[ on HT 44b .1, broken after the sign (GORILA I 85); GRA+F 7½ on HT 125b .4, under RE-TA₂ GRA+PA 20 (I 215); \]JE · GRA+F 70\[ on KH 1 .1 (GORILA III 23); and SE · GRA+F\[ on KH 28 .2 (III 59).
+
+For Corazza et al. F is ⅛ (2021, 3), and GRA+F most probably meant roughly 'one-eighth of the grain measure' (10); they record four attestations (2). On HT 125b the group takes a count of 7½ like any measure.
+
+Salgarella (2020, 218) allows that the Linear B weight symbol Q 'may represent an elaboration of A 705', the F sign.
+
+Rival: F = ⅜, as Was and Facchetti have it, with E at ½ (Corazza et al. 2021, 3).
+
+Weak point: three of the four counts are broken, and HT 125b alone keeps one whole.
+
+Four tablets, at Haghia Triada and Khania.
 
 ### Source
 
-di Mino; GORILA I; GORILA III; Corazza et al. 2021; Salgarella 2020; CAD S
+di Mino; GORILA I; GORILA III; Corazza et al. 2021; Salgarella 2020
 
 ## Attestations
 

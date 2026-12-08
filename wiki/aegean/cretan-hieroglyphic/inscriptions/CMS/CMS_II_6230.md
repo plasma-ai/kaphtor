@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/CMS/CMS_II_6230
-title: "CMS_II_6230 — CMS II 6.230"
-desc: "Cretan Hieroglyphic inscription CMS_II_6230 (Impression of half-oval flat hard-stone theriomorphic seal face on round handle (MP/94/2; SMK; PYR I (1/1) 02 = #133b…), CMS seals, date unspecified."
+title: "CMS_II_6230—CMS II 6.230"
+desc: "Cretan Hieroglyphic inscription CMS_II_6230 (Impression of half-oval flat hard-stone theriomorphic seal face on round handle (MP/94/2; SMK; PYR I (1/1) 02 = #133b…), Myrtos-Pyrgos, date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "cms"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CMS_II_6230"
-site: "CMS seals"
+site: "Myrtos-Pyrgos"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T17:00:05Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CMS_II_6230 — CMS II 6.230
+# CMS_II_6230—CMS II 6.230
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/CMS/_index|..]]
 
@@ -28,6 +28,7 @@ updated: 2026-12-07T17:00:05Z
 | Common name | CMS II 6.230 |
 | Object type | Impression of half-oval flat hard-stone theriomorphic seal face on round handle (MP/94/2; SMK; PYR I (1/1) 02 = #133bis), Myrtos-Pyrgos lower West Slope |
 | Category / layer | post_chic |
+| Site | Myrtos-Pyrgos |
 | Site code | CMS |
 | Transcription confidence | high |
 | Review status | SOURCE_BACKED |
@@ -49,7 +50,8 @@ updated: 2026-12-07T17:00:05Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | a: 070-019 |
 | Words | NA\*-SA |
-| Notes | Post-CHIC Myrtos–Pyrgos vessel-handle impression anchoring the bare stem of Knossos clay bar entry CHIC_061 c (na\*-sa-i\* 1). |
+| Gloss | na\*-sa ('offering, tribute; chief', NWS nšʾ; bare stem of Knossos na\*-sa-i\*) |
+| Notes | Post-CHIC Myrtos-Pyrgos vessel-handle impression anchoring the bare stem of Knossos clay bar entry CHIC_061 c (na\*-sa-i\* 1). Rival: Akkadian nišū 'palace retainers' (CAD N/2 283), alongside Luwian \*Annass(i)-, Egyptian ns/nš, and Hurrian šena (reversed). |
 
 ## Lexicon entries attested
 

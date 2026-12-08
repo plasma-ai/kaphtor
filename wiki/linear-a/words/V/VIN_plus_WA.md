@@ -1,8 +1,8 @@
 ---
 name: wiki/linear-a/words/V/VIN_plus_WA
 title: "VIN+WA"
-desc: "wayn: wine (VIN with phonetic complement WA for *wayn-). Lexicon, SPECULATIVE (tier 1)."
-tags: ["linear-a", "word", "tier-1", "beverage", "commodity", "foodstuff", "ligature", "logogram"]
+desc: "wayn: wine (VIN with WA). Lexicon, SPECULATIVE (tier 1)."
+tags: ["linear-a", "word", "tier-1", "beverage", "commodity", "foodstuff", "hapax", "ligature", "logogram"]
 kind: "word"
 form: "VIN+WA"
 datasets: ["lexicon"]
@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.35
 reading: "wayn"
 created: 2026-11-12T00:26:03Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # VIN+WA
@@ -32,34 +32,49 @@ updated: 2026-12-07T02:51:06Z
 | Field | Value |
 |---|---|
 | Reading | wayn |
-| Meaning | wine (VIN with phonetic complement WA for \*wayn-) |
+| Meaning | wine (VIN with WA) |
 | Root | w-y-n |
 | Proto-Semitic | \*wayn- (#K0457) |
 | Language layer | Semitic |
-| Tags | beverage, commodity, foodstuff, ligature, logogram |
+| Tags | beverage, commodity, foodstuff, hapax, ligature, logogram |
 | Semantic field | commodity |
 
 ### Note
 
-VIN with the adjunct WA, written both analytically (A 591, HT 27b .5) and as a ligature (A 592, HT 27b .1; Salgarella 2020, 119) by Haghia Triada Scribe 11: \]MI-DA · VIN+WA · SA 7 and PA-SE · VIN+WA · SA 4, alternating with plain VIN · GRA · SA. WA supplies the initial syllable of Proto-Semitic \*wayn- 'wine' before Canaanite w &gt; y. Two tokens on HT 27b.
+On HT 27b WA stands at the top right of VIN twice, attached on .1, \]MI-DA · VIN+WA · SA 7, and free on .5, PA-SE · VIN WA · SA 4, RE 70\[ (GORILA I 51). Plain VIN follows on .2 and .6, each time before GRA and SA.
+
+WA writes the w- of wayn 'wine'. The root is w-initial: Geʿez wayn and Sabaic wyn keep the w-, while Ugaritic yn and Hebrew yayin assimilate it to the y that follows (Rosół 2013, 149).
+
+Salgarella (2020, 60, 119) notes that the attached form (A 592) and the free one (A 591) occur on the very same tablet. Later she takes WA as 'the phonetic complement required to read the composite sign as wine', after Neumann's comparison of the Semitic and Hittite words for wine (1977, 126, apud Salgarella), and sets it against RA on VIN, which she reads as a qualifier (2022, "Reading between the lines").
+
+Rival: WA as a qualifier naming a kind of wine, as RA does on VIN+RA; Salgarella allows that a small sign could serve as either complement or qualifier 'on a contextual basis' (2022, same section).
+
+Weak point: both tokens stand on one tablet, and no text spells the word out.
+
+Two tokens on one tablet.
 
 ### Cognates
 
 | Language | Comparison |
 |---|---|
-| Ugaritic | yn 'wine' (DULAT 954–956) |
-| Hebrew | yayin 'wine' (HALOT 409) |
-| Amarna | ye-ni (EA 84:44; GlOS 2, 366) |
-| Linear B | wo-no (wine); VIN (AB 131) |
+| Geʿez | wayn, pl. ʾawyān, 'vine, wine, grapes' (Leslau 1987, 623) |
+| Sabaic | wyn, beside yyn, 'vineyard' (Beeston et al. 1982, 166) |
+| Eblaite | wayn 'wine' (?), from the uncertain name element wa-na (GlOS 2, 366) |
 
 ### Source
 
-di Mino; GORILA I; SigLA; Salgarella 2020; Salgarella 2022; DULAT; HALOT; GlOS 2; Rosół 2013
+di Mino; GORILA I; Salgarella 2020; Salgarella 2022; Rosół 2013; Leslau 1987; Beeston et al. 1982; GlOS 2
 
 ## Attestations
 
 | Document | Site | Support | Translation |
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/HT/HT/HT27b\|HT27b]] | Haghia Triada | Tablet | incomplete |
+
+## In translations
+
+| Document | Reading there | Gloss there | Confidence |
+|---|---|---|---|
+| [[wiki/linear-a/inscriptions/HT/HT/HT27b\|HT27b]] | wayn | wine (VIN with WA) | SPECULATIVE |
 
 <!-- END kaphtor:record -->

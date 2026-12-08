@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/SITIA/CHIC_311
-title: "CHIC_311 — Seal #311"
-desc: "Cretan Hieroglyphic inscription CHIC_311 ((S)), Siteia, date unspecified."
+title: "CHIC_311—Seal #311"
+desc: "Cretan Hieroglyphic inscription CHIC_311 (Prisme à 4 faces (S)), Sitia, date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "sitia"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_311"
-site: "Siteia"
+site: "Sitia"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_311 — Seal #311
+# CHIC_311—Seal #311
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/SITIA/_index|..]]
 
@@ -27,12 +27,13 @@ updated: 2026-12-07T03:27:58Z
 | ID | CHIC_311 |
 | CHIC number(s) | #311 |
 | Common name | Seal #311 |
-| Object type | (S) |
+| Object type | Prisme à 4 faces (S) |
 | Category / layer | sceaux |
-| Site | Siteia |
+| Material | Marbre blanc et gris |
+| Site | Sitia |
 | Site code | SITIA |
 | Museum | Coll. Met. 186 |
-| CMS reference | CMS I, 425 |
+| CMS reference | CMS IV, 138 |
 | Edition / page ref | CMS IV, 138. |
 | Transcription confidence | HIGH |
 | Review status | SOURCE_BACKED |
@@ -54,7 +55,7 @@ updated: 2026-12-07T03:27:58Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA_TI\|&#91;044&#93;-TA\*/TI\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/044_ZA\|&#91;044&#93;-ZA]] | `044-005` | Tier 0 (UNASSIGNED) | palatial hard-stone seal and clay-sealing formula |
 
 ## Apparatus

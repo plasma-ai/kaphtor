@@ -41,8 +41,8 @@ updated: 2026-12-07T03:27:58Z
 
 | Language | Citation |
 |---|---|
-| Ugaritic | dr (III) 'assembly, circle, family, generation' (DULAT p. 277) |
-| Linear A | PH 1a \]DI-RA-DI-NA, ZU-DI-RA |
+| Ugaritic | dr 'assembly, circle, family, generation' (DULAT 277) |
+| Linear A | ZU-DI-RA; PH 1a.1 \]DI-RA-DI-NA (broken at left; GORILA I 286–287, unread) |
 
 ## Symmetric multi-family rivals
 
@@ -54,7 +54,7 @@ updated: 2026-12-07T03:27:58Z
 
 ## Linear A parallels
 
-PH 1a \]DI-RA-DI-NA, ZU-DI-RA.
+ZU-DI-RA, PH 1a.1 \]DI-RA-DI-NA (left-broken, unread).
 
 ## Attestations
 

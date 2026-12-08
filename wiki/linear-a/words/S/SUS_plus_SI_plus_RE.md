@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-a/words/S/SUS_plus_SI_plus_RE
 title: "SUS+SI+RE"
-desc: "si-au-re?: fattened pig (predecessor of Linear B SUS+SI, si-a₂-ro). Lexicon, SPECULATIVE (tier 1)."
+desc: "šiʾr: pig for meat (SUS with SI and RE). Lexicon, SPECULATIVE (tier 1)."
 tags: ["linear-a", "word", "tier-1", "commodity", "hapax", "ligature", "livestock", "logogram"]
 kind: "word"
 form: "SUS+SI+RE"
@@ -10,9 +10,9 @@ attestations: ["PH(?)31a"]
 tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.35
-reading: "si-au-re?"
+reading: "šiʾr"
 created: 2026-11-12T00:26:03Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # SUS+SI+RE
@@ -31,31 +31,48 @@ updated: 2026-12-07T02:51:06Z
 
 | Field | Value |
 |---|---|
-| Reading | si-au-re? |
-| Meaning | fattened pig (predecessor of Linear B SUS+SI, si-a₂-ro) |
-| Language layer | Aegean |
+| Reading | šiʾr |
+| Meaning | pig for meat (SUS with SI and RE) |
+| Root | š-ʔ-r |
+| Proto-Semitic | \*šiʾr- {} \*siʾr- (#2010) |
+| Language layer | Semitic |
 | Tags | commodity, hapax, ligature, livestock, logogram |
 | Semantic field | commodity |
 
 ### Note
 
-SUS ligatured with SI and RE (A 1000) on Phaistos livestock tablet PH(?) 31a .3 (KU-PA₃-NU SUS+SI+RE 1), with SUS+SI\[ on the verso beside sheep and goats (Salgarella 2020, 109, 115, 147–148). The Linear A predecessor of Linear B SUS+SI (PY Cn 608 si-a₂-ro ... SUS+SI; BOS+SI on PY Cn 418), matching Greek σίαλος 'fat pig, porker' (Beekes 2010, 1326; 2014, 72 #255); Meissner weighs reading AB 85 (au) as si-au-re beside Mycenaean si-a₂-ro (apud Salgarella 2020, 148 n. 70; 2023, 396). Palatial Near Eastern ledgers keep the same class apart, as Akkadian ŠAḤ.ŠE / šaḫû marû 'fattened pig' (Nuzi HSS 13 255:25; CAD M/1 306) and Ugaritic mrủ 'fattened' (DULAT 563–564; Heb. mərîʾ, HALOT 635). One tablet.
+PH 31a .3 enters KU-PA₃-NU with SUS+SI+RE 1, among goats, rams and ewes, and face b has SUS+SI\[ on .4, broken after SI (GORILA I 319; Salgarella 2020, 115). Schoep, after Godart, places the tablet at Haghia Triada (2002, 120 n. 108).
+
+The pig sign AB 85 carries SI above it and RE free at its right. GORILA does not list the group as a sign; Salgarella reads it SUS+SI+RE, the one case of SI set above another sign (2020, 147–148). SI-RE spells šiʾr 'flesh, meat', written si-rí and si-ru₁₂-um at Ebla (GlOS 2, 231): a pig kept for meat. Schoep finds SI on sheep and pig alone (2002, 120).
+
+Rival: si-au-re, with the pig sign read as the syllable AU, for Mycenaean si-a₂-ro, σίαλος 'fattened pig' (Meissner 2019, apud Salgarella 2020, 148 n. 70). The Greek word is 'probably of Pre-Greek origin' (Beekes 2014, 72), and PY Cn 608 sets PIG+SI beside si-a₂-ro (Ventris and Chadwick 1956, 49).
+
+Weak point: SI-RE stands in full once, on a tablet whose findspot is uncertain.
+
+One tablet.
 
 ### Cognates
 
 | Language | Comparison |
 |---|---|
-| Mycenaean Greek | SUS+SI, si-a₂-ro 'fattened pig' (PY Cn 608, Un 138; DMic II) |
-| Greek | σίαλος 'fat pig, porker', Pre-Greek (Beekes 2014, 72 #255; Beekes 2010, 1326) |
+| Eblaite | si-rí, si-ru₁₂-um, Siʔr 'flesh, entrails' (GlOS 2, 230–231) |
+| Hebrew | šəʾēr 'flesh as foodstuff, meat', Ps 78:20, 27 (HALOT 1378) |
+| Ugaritic | šỉr 'flesh' (DULAT 786) |
 
 ### Source
 
-di Mino; GORILA I; Salgarella 2020; Salgarella 2023; SigLA; Beekes 2010; Beekes 2014; DMic II; CAD M/1; DULAT; HALOT
+di Mino; GORILA I; Salgarella 2020; Schoep 2002; GlOS 2; HALOT; DULAT; Beekes 2014; Ventris and Chadwick 1956
 
 ## Attestations
 
 | Document | Site | Support | Translation |
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/PH/PH/PH_q_31a\|PH(?)31a]] | Phaistos | Tablet | incomplete |
+
+## In translations
+
+| Document | Reading there | Gloss there | Confidence |
+|---|---|---|---|
+| [[wiki/linear-a/inscriptions/PH/PH/PH_q_31a\|PH(?)31a]] | šiʾr | pig for meat (SUS with SI and RE): 1 | SPECULATIVE |
 
 <!-- END kaphtor:record -->

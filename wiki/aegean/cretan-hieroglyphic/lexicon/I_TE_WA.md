@@ -55,10 +55,6 @@ updated: 2026-12-07T17:00:05Z
 | Hurrian | tive 'word, speech, thing' |
 | Egyptian | impersonal pronoun .tw; ṯꜣw 'wind, breath' |
 
-## Linear A parallels
-
-DU-PI-TE-WA.
-
 ## Attestations
 
 | Inscription | Site | Object | Material | Face | Sequence |

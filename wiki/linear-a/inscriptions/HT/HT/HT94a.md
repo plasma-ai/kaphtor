@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "incomplete"
 words: ["*86", "*306", "*318", "CYP", "KA-PA", "KU-RO", "NI", "SA-RA₂", "TA", "TI+A", "VIR+*313", "VIR+[?]"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # HT94a
@@ -79,14 +79,14 @@ Unicode (Linear A block):
 
 **CANDIDATE**, incomplete (status: incomplete).
 
-> Village (KA-PA): men 62; the ship's crew (\*86) 20; TI+A 7; men of the class VIR+\*313b 18; wardens 4. Total: 110. Royal establishment (SA-RA₂): cyperus 5, figs 3⅙, 2; servants of the table (\*318-\*306) 11: cyperus (double mina), figs (double mina) 14½, figs ⅕.
+> Village (KA-PA): men 62; the ship's crew (\*86) 20; a class of people (TI+A) 7; men of the class VIR+\*313b 18; wardens 4. Total: 110. Royal establishment (SA-RA₂): cyperus 5, figs 3⅙, 2; servants of the table (\*318-\*306) 11: cyperus (double mina), figs (double mina) 14½, figs ⅕.
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
 | [[wiki/linear-a/words/K/KA_PA\|KA-PA]] | kapa(r) | village, settlement | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/V/VIR_plus_q_broken_end\|VIR+&#91;?&#93;]] | \[ideogram\] | men (personnel class) | PROBABLE | PROBABLE (lexicon) |
-| [[wiki/linear-a/words/star/star86\|\*86]] | \[logogram\] | ship: its crew, counted after the men | CANDIDATE | CANDIDATE (lexicon) |
-| [[wiki/linear-a/words/T/TI_plus_A\|TI+A]] |  | unidentified (unread) |  | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/star/star86\|\*86]] | (logogram) | ship: its crew, counted after the men | CANDIDATE | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/T/TI_plus_A\|TI+A]] |  | a counted class of people (TI with A): 7 | SPECULATIVE | SPECULATIVE (lexicon) |
 | VIR+\*313b | \[ideogram\] | a counted class of men, VIR qualified by \*313 | CONFIRMED |  |
 | [[wiki/linear-a/words/T/TA\|TA]] | ṯa(ġ)ra | wardens, work-group supervisors | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/K/KU_RO\|KU-RO]] | kull | total | CONFIRMED | CONFIRMED (lexicon) |
@@ -99,7 +99,7 @@ Unicode (Linear A block):
 
 ### Notes
 
-Recto of HT 94b. The five personnel lines sum to 111 against the inscribed KU-RO 110 (Schoep 2002, 160 n. 242). A numeral 2 follows the fig entry on its own line. TI+A is unread.
+Recto of HT 94b. The five personnel lines sum to 111 against the inscribed KU-RO 110 (Schoep 2002, 160 n. 242). A numeral 2 follows the fig entry on its own line. TI+A is a class of people counted with the men; neither of its signs is read in the group.
 
 ### Source
 

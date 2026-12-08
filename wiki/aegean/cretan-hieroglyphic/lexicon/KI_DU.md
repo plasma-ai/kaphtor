@@ -33,7 +33,7 @@ updated: 2026-12-07T03:27:58Z
 | Proposed reading | kidu / \*kad(d)- |
 | Meaning | jar, vessel (kadd-), or personal name |
 | Root | k-d-d |
-| Proto-Semitic | \*kadd- (ID 3812) |
+| Proto-Semitic | \*kad- (ID 319) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
 | Semantic field | vessel |
 | Language layer / family | Semitic / Semitic |
@@ -42,7 +42,7 @@ updated: 2026-12-07T03:27:58Z
 
 | Language | Citation |
 |---|---|
-| Ugaritic | kd (I) 'jar, pitcher (liquid measure)' (DULAT pp. 424–425) |
+| Ugaritic | kd (I) 'jar, pitcher (liquid measure)' (DULAT 424–425) |
 | Hebrew | kad 'jar' (HALOT 460) |
 
 ## Symmetric multi-family rivals
@@ -57,7 +57,7 @@ updated: 2026-12-07T03:27:58Z
 
 | Inscription | Site | Object | Material | Face | Sequence |
 |---|---|---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_294\|CHIC_294]] | Crete (provenance unknown) |  |  | delta | `092-057 (•?) 034 (•?) 016-056 &gt;&lt;` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_294\|CHIC_294]] | Crete (exact provenance unrecorded) |  |  | delta | `092-057 (•?) 034 (•?) 016-056 &gt;&lt;` |
 
 ## Notes
 

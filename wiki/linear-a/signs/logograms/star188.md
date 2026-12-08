@@ -10,7 +10,7 @@ sign_number: "*188"
 status: "proposed"
 value: "terebinth/pistachio products (resin, mastic, nuts)"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # *188
@@ -44,9 +44,9 @@ High frequency (29×). Compound forms: SU-PU₂-\*188 (bowl of terebinth), PA₃
 |---|---|---|
 | [[wiki/linear-a/words/star/star86_plus_star188\|\*86+\*188]] | buṭnu | CANDIDATE |
 | [[wiki/linear-a/words/star/star188\|\*188]] | buṭnu | PROBABLE |
-| [[wiki/linear-a/words/star/star188_plus_KU\|\*188+KU]] | buṭnu + KU | SPECULATIVE |
+| [[wiki/linear-a/words/star/star188_plus_KU\|\*188+KU]] | quṭāru | SPECULATIVE |
 | [[wiki/linear-a/words/star/star188_star308\|\*188-\*308]] | buṭnu šamni | CANDIDATE |
-| [[wiki/linear-a/words/star/star188_DU\|\*188-DU]] | buṭdumtu | CANDIDATE |
+| [[wiki/linear-a/words/star/star188_DU\|\*188-DU]] | budumtu | CANDIDATE |
 | [[wiki/linear-a/words/star/star337_plus_star188\|\*337+\*188]] | buṭnu | SPECULATIVE |
 | [[wiki/linear-a/words/P/PA3_star188\|PA₃-\*188]] | bu-buṭnu | CANDIDATE |
 | [[wiki/linear-a/words/S/SU_PU2_star188\|SU-PU₂-\*188]] | suppu buṭni | CANDIDATE |

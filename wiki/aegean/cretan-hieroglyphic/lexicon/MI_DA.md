@@ -42,7 +42,7 @@ updated: 2026-12-07T03:27:58Z
 | Language | Citation |
 |---|---|
 | Hebrew | middâ 'measure, quota, tribute' (HALOT 547) |
-| Akkadian | mindatu / middatu 'measure, measuring vessel' (CAD M/2 84) |
+| Akkadian | middatu / mindatu 'measure, measuring vessel' (CAD M/2 46–50) |
 
 ## Symmetric multi-family rivals
 
@@ -56,10 +56,10 @@ updated: 2026-12-07T03:27:58Z
 
 | Inscription | Site | Object | Material | Face | Sequence |
 |---|---|---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_118\|CHIC_118]] | Malia, Palais |  |  | b | `040-057 \*177 1Γ \*173 2∆` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_118\|CHIC_118]] | Malia (Palace) |  |  | b | `040-057 \*177 1Γ \*173 2∆` |
 
 ## Notes
 
-Malia Palace bar CHIC_118, face b (040-057), directly before fractional commodity entries (\*177 1Γ \*173 2Δ) and paired with grain logograms (\*159, \*153) on face a. Matches Hebrew middâ 'measure, quota' (HALOT 547) and Akkadian mindatu / middatu (CAD M/2 84). One attestation.
+Malia Palace bar CHIC_118, face b (040-057), directly before fractional commodity entries (\*177 1Γ \*173 2Δ) and paired with grain logograms (\*159, \*153) on face a. Matches Hebrew middâ 'measure, quota' (HALOT 547) and Akkadian middatu / mindatu (CAD M/2 46–50). One attestation.
 
 <!-- END kaphtor:record -->

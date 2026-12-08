@@ -42,8 +42,8 @@ updated: 2026-12-07T03:27:58Z
 
 | Language | Citation |
 |---|---|
-| Ugaritic | dq (I) 'small, fine' (DULAT p. 275; feminine dqt p. 276) |
-| Eblaite | du-gu/gúm, duqqum, 'a kind of flour or powder' (Bonechi NABU 1992/13, cited DULAT p. 275) |
+| Ugaritic | dq (I) 'small, fine' (DULAT 275; feminine dqt p. 276) |
+| Eblaite | du-gu/gúm, duqqum, 'a kind of flour or powder' (Bonechi NABU 1992/13, cited DULAT 275) |
 | Akkadian | daqqu 'small, fine'; saḥlê daqqātim 'cress-seeds, finely ground' (CAD D 107, OB) |
 
 ## Symmetric multi-family rivals

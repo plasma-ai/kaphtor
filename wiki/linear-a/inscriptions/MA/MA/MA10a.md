@@ -11,7 +11,7 @@ period: "MMIIIB"
 translation: "complete"
 words: ["*412", "*412+E", "*412+F", "*413+SU"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # MA10a
@@ -56,18 +56,18 @@ Unicode (Linear A block):
 
 **SPECULATIVE**, complete.
 
-> Pomegranates (RU): SU-jugs (\*413+SU) 2; ¼-capacity ewers (\*412+E) 4; ⅛-capacity ewers (\*412+F) 4.
+> Pomegranates (RU): jugs with SU (\*413+SU) 2; quarter-size ewers (\*412+E) 4; eighth-size ewers (\*412+F) 4\[…\].
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
 | [[wiki/linear-a/words/R/RU\|RU]] | lurmû | pomegranates: the pomegranate word written by its first sign | SPECULATIVE | SPECULATIVE (lexicon) |
-| [[wiki/linear-a/words/star/star413_plus_SU\|\*413+SU]] |  | one-handled spouted/beaked pouring jug (\*413VAS) with inscribed SU (A 660, vessel logogram) | SPECULATIVE | SPECULATIVE (lexicon) |
-| [[wiki/linear-a/words/star/star412_plus_E\|\*412+E]] |  | one-handled ewer (\*412VAS, LB \*205VAS a-te-we profile) of E (¼, A 704) capacity size (A 658) | CANDIDATE | CANDIDATE (lexicon) |
-| [[wiki/linear-a/words/star/star412_plus_F\|\*412+F]] |  | one-handled ewer (\*412VAS, LB \*205VAS a-te-we profile) of F (⅛, A 705) capacity size (A 659) | CANDIDATE | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/star/star413_plus_SU\|\*413+SU]] |  | one-handled jug (\*413VAS with SU) | SPECULATIVE | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/star/star412_plus_E\|\*412+E]] |  | one-handled ewer of quarter size (\*412VAS with E) | SPECULATIVE | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/star/star412_plus_F\|\*412+F]] |  | one-handled ewer of eighth size (\*412VAS with F) | SPECULATIVE | SPECULATIVE (lexicon) |
 
 ### Notes
 
-Face a of the MM IIIB four-sided clay bar MA 10 from Malia (paired with MA 10b and MA 10c; GORILA V 52–53). RU stands before a word divider at the head of the face—paralleling the unread personal name DU-PI-TE-WA on face b—followed by three intact vessel counts (2 + 4 + 4 = 10 vessels). The paired ewers \*412+E (A 658) and \*412+F (A 659) inscribe the capacity fractions E (¼, A 704) and F (⅛, A 705) in descending order.
+Face a of the MM IIIB four-sided clay bar MA 10 from Malia (paired with MA 10b and MA 10c; GORILA V 52–53). RU stands before a word divider at the head of the face—paralleling the unread personal name DU-PI-TE-WA on face b—followed by three vessel counts, 2, 4 and 4\[, the last broken at the right (GORILA V 53). The ewers \*412+E (A 658) and \*412+F (A 659) hold the fractions E (¼, A 704) and F (⅛, A 705), the larger first.
 
 ### Source
 

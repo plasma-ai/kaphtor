@@ -1,7 +1,7 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/I_DU_NA
 title: "I*-DU-NA* (008-056-070)"
-desc: "Cretan Hieroglyphic word I*-DU-NA* [008-056-070], Tier 1 SPECULATIVE: personal name Yidūna ('our strength', Eblaite i-du-na), 'lord, master' (Ug. ảdn), or 'authorisation' (Ug. ỉdn) on Malia Quartie…."
+desc: "Cretan Hieroglyphic word I*-DU-NA* [008-056-070], Tier 1 SPECULATIVE: Yidūna, 'our strength' (personal name)."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
 form: "I*-DU-NA*"
@@ -31,7 +31,7 @@ updated: 2026-12-07T17:00:05Z
 | CH sequence | `008-056-070` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_008\|CH_008]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_056\|CH_056]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_070\|CH_070]]) |
 | Sign-value basis | 008=i SPECULATIVE; 056=du CANDIDATE; 070=na SPECULATIVE |
 | Proposed reading | yidu-na / ʾadun- / ʾiḏn |
-| Meaning | personal name Yidūna ('our strength', Eblaite i-du-na), 'lord, master' (Ug. ảdn), or 'authorisation' (Ug. ỉdn) on Malia Quartier Mu jug handle CHIC_132 |
+| Meaning | Yidūna, 'our strength' (personal name) |
 | Root | y-d / ʾ-d-n |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
 | Semantic field | administrative / personal_name |
@@ -61,10 +61,10 @@ HT 104 I-DU-TI (shares Yidu- stem).
 
 | Inscription | Site | Object | Material | Face | Sequence |
 |---|---|---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_132\|CHIC_132]] | Malia, Quartier Mu |  |  | a | `X 008-056-070 0` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_132\|CHIC_132]] | Malia (Quartier Mu) |  |  | a | `X 008-056-070 0` |
 
 ## Notes
 
-Crisp, undotted seal impression on a Malia Quartier Mu trefoil jug handle (CHIC 1996, 191), prefixing 008- onto Malia du-na\* (CHIC_118). Matches Eblaite i-du-na and Ugaritic ảdn/ỉdn, whereas rival 008=wa (wa?-du-na\*) yields no Proto-Semitic, Luwian, Hurrian, or Hattic root match. One attestation.
+Stamped on a Malia Quartier Mu trefoil jug handle CHIC_132 (X 008-056-070 0, CHIC 1996, 191), prefixing 008- onto Malia du-na\* (CHIC_118) and matching Eblaite personal name i-du-na /yidu-na/ (ARET 1 5; ARET 3 140, 892; ARET 8 523) and Ugaritic ydn (DULAT 943–944). Rival: Ugaritic ảdn 'lord, master' (DULAT 19–20) or ỉdn 'authorisation' (DULAT 20); rival 008 = wa (wa?-du-na\*) yields no Proto-Semitic, Luwian, Hurrian, or Hattic root match. One attestation.
 
 <!-- END kaphtor:record -->

@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/PK/CHIC_174
-title: "CHIC_174 — Peson discoïde à 2 trous #174"
+title: "CHIC_174—Peson discoïde à 2 trous #174"
 desc: "Cretan Hieroglyphic inscription CHIC_174 (Peson discoïde à 2 trous (I)), Palaikastro, [MM II]."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "pk"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Palaikastro"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_174 — Peson discoïde à 2 trous #174
+# CHIC_174—Peson discoïde à 2 trous #174
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/PK/_index|..]]
 
@@ -35,7 +35,7 @@ updated: 2026-12-07T03:27:58Z
 | Date | \[MM II\] |
 | Museum | HM 4815 |
 | CMS reference | CMS II, 6, • |
-| Edition / page ref | CMS II, 6, •. |
+| Edition / page ref | Eccles 39, 44. |
 | Transcription confidence | MEDIUM |
 | Review status | SOURCE_BACKED |
 

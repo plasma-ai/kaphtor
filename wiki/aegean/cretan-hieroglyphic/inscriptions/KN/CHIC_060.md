@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_060
-title: "CHIC_060 — Four-sided bar #060"
+title: "CHIC_060—Four-sided bar #060"
 desc: "Cretan Hieroglyphic inscription CHIC_060 (Barre à 4 faces (Hh)), Knossos, [MM II]."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "kn"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_060 — Four-sided bar #060
+# CHIC_060—Four-sided bar #060
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/_index|..]]
 

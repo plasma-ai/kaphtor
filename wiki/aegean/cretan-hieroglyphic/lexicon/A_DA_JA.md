@@ -42,9 +42,9 @@ updated: 2026-12-07T02:51:06Z
 | Language | Citation |
 |---|---|
 | Amarna Canaanite | ¹a-da-ya (EA 287:49); ad-da-ia (EA 254:37) |
-| Ugaritic | Bin-Addaya (Kinlaw 1967, 35); ảd 'father' (DULAT 15) |
+| Ugaritic | Bin-Addaya (Kinlaw 1967, 35); ảd 'father' (DULAT 16) |
 | Akkadian (Old Babylonian) | Adāya, Addaya, personal names |
-| Amorite | /ʔad/ 'lord, father' (Huffmon, as DULAT 15 cites it) |
+| Amorite | /ʔad/ 'lord, father' (Huffmon 1965, 159; cf. DULAT 16) |
 
 ## Symmetric multi-family rivals
 

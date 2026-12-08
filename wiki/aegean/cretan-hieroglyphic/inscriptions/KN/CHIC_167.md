@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_167
-title: "CHIC_167 — Nodule #167"
+title: "CHIC_167—Nodule #167"
 desc: "Cretan Hieroglyphic inscription CHIC_167 (Nodule (I)), Knossos, [MM II]."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "kn"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-05T20:16:48Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_167 — Nodule #167
+# CHIC_167—Nodule #167
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/_index|..]]
 
@@ -33,9 +33,9 @@ updated: 2026-12-05T20:16:48Z
 | Site | Knossos |
 | Site code | KN |
 | Date | \[MM II\] |
-| Museum | HM 206 |
+| Museum | HM 206, 1611 |
 | CMS reference | CMS II, 8, 71 |
-| Edition / page ref | CMS II, 8, 71. |
+| Edition / page ref | SM I, P. 63 a.2. |
 | Transcription confidence | MEDIUM |
 | Review status | SOURCE_BACKED |
 
@@ -56,6 +56,7 @@ updated: 2026-12-05T20:16:48Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: 049-070-070 &gt;&lt; |
 | Words | TA\*-NA\*-NA\* |
+| Gloss | Tannan ('Dragon', ta\*-na\*-na\*, personal name of a Knossos seal owner) |
 | Notes | Prosopographically links Knossos sealing #167 to \*153 wheat crescents #013 and #015 and shares geminate -070-070 with Knossos bar #061 e (du-na\*-na\* 12). |
 
 ## Lexicon entries attested

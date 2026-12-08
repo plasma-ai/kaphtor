@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/other/KATALIMATA_Yb_001
-title: "KATALIMATA_Yb_001 — KATALIMATA Yb 01"
+title: "KATALIMATA_Yb_001—KATALIMATA Yb 01"
 desc: "Cretan Hieroglyphic inscription KATALIMATA_Yb_001 (Chamaizi vase (incised horizontally on body)), Katalimata (near Monastiraki, E of Vasiliki), MM II."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "other"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Katalimata (near Monastiraki, E of Vasiliki)"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-12-07T17:00:05Z
-updated: 2026-12-07T17:00:05Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# KATALIMATA_Yb_001 — KATALIMATA Yb 01
+# KATALIMATA_Yb_001—KATALIMATA Yb 01
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/_index|..]]
 

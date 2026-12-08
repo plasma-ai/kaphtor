@@ -41,7 +41,7 @@ updated: 2026-12-07T17:00:05Z
 
 | Language | Citation |
 |---|---|
-| CHIC | 034-056-077-049 su-du-ru-ta\* (Malia Altar CHIC_328 — swapping 092=ru\* &lt;-&gt; 077=ru on the exact same 3-syllable stem!); 034-056 su-du (CHIC_049 c 6400); 034-056-019-049 su-du-sa-ta\* (CHIC_061 d) |
+| CHIC | 034-056-077-049 su-du-ru-ta\* (Malia Altar CHIC_328—swapping 092=ru\* &lt;-&gt; 077=ru on the exact same 3-syllable stem!); 034-056 su-du (CHIC_049 c 6400); 034-056-019-049 su-du-sa-ta\* (CHIC_061 d) |
 | Semitic | Coarse \[STR\] matches \*sadār- 'order, arrange' / \*śVtVr- (non-diagnostic; see rivals) |
 
 ## Symmetric multi-family rivals
@@ -49,7 +49,7 @@ updated: 2026-12-07T17:00:05Z
 | Family | Assessment |
 |---|---|
 | Luwian | 5 coarse \[STR\] roots (multi-family saturated) |
-| Hurrian | 1 root: šidari (and note SU-DU-RU-TA on #328 is beaten by Hurrian p=0.017 in corpus analysis-56) |
+| Hurrian | 1 root: šidari (Hurrian also outscores Semitic at p = 0.017 on Malia Altar CHIC_328 su-du-ru-ta\* in leave-one-out morphology testing) |
 | Egyptian | 2 coarse \[STR\] roots |
 
 ## Attestations

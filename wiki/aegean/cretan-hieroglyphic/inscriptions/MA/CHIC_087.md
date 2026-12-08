@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_087
-title: "CHIC_087 — Two-faced lame #087"
-desc: "Cretan Hieroglyphic inscription CHIC_087 (Lame a 2 faces (Hf)), Malia, MM II ?."
+title: "CHIC_087—Two-faced lame #087"
+desc: "Cretan Hieroglyphic inscription CHIC_087 (Lame à 2 faces (Hf)), Malia (Quartier Mu), MM II ?."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "ma"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_087"
-site: "Malia"
+site: "Malia (Quartier Mu)"
 period: "MM II ?"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-05T20:16:48Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_087 — Two-faced lame #087
+# CHIC_087—Two-faced lame #087
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/_index|..]]
 
@@ -27,11 +27,11 @@ updated: 2026-12-05T20:16:48Z
 | ID | CHIC_087 |
 | CHIC number(s) | #087 |
 | Common name | Two-faced lame #087 |
-| Object type | Lame a 2 faces (Hf) |
+| Object type | Lame à 2 faces (Hf) |
 | Category / layer | archives |
 | Material | clay |
-| Site | Malia |
-| Site code | MA |
+| Site | Malia (Quartier Mu) |
+| Site code | MA/M |
 | Date | MM II ? |
 | Museum | MASM 89-4103/39 |
 | Edition / page ref | Mu III, 320. |

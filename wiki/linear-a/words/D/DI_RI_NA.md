@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "dīr-īna"
 attestations: ["HT93a", "HT102"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # DI-RI-NA
@@ -65,7 +65,7 @@ di Mino
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT93a\|HT93a]] | dīr-īna | households/granaries (SPECULATIVE); rivals the Amorite place name Dīr, a personal name |  |
+| [[wiki/linear-a/inscriptions/HT/HT/HT93a\|HT93a]] | dīr-īna | households, granaries (grain recipient) |  |
 | [[wiki/linear-a/inscriptions/HT/HT/HT102\|HT102]] | dīr-īna | households/granaries: 10 | SPECULATIVE |
 
 <!-- END kaphtor:record -->

@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_070
-title: "CHIC_070 — Cone #070"
-desc: "Cretan Hieroglyphic inscription CHIC_070 (Cone (Hd)), Malia, MM II."
+title: "CHIC_070—Cone #070"
+desc: "Cretan Hieroglyphic inscription CHIC_070 (Cône (Hd)), Malia (Quartier Mu), MM II."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "ma"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_070"
-site: "Malia"
+site: "Malia (Quartier Mu)"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-05T20:16:48Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_070 — Cone #070
+# CHIC_070—Cone #070
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/_index|..]]
 
@@ -27,11 +27,11 @@ updated: 2026-12-05T20:16:48Z
 | ID | CHIC_070 |
 | CHIC number(s) | #070 |
 | Common name | Cone #070 |
-| Object type | Cone (Hd) |
+| Object type | Cône (Hd) |
 | Category / layer | archives |
 | Material | clay |
-| Site | Malia |
-| Site code | MA |
+| Site | Malia (Quartier Mu) |
+| Site code | MA/M |
 | Date | MM II |
 | Museum | HM 1091 |
 | Edition / page ref | Mu I, 20. |

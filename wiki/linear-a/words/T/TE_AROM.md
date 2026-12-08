@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-a/words/T/TE_AROM
 title: "TE-AROM"
-desc: "terûmā + AROM: contribution of aromatics (TE terûmā + aromatics ideogram *123/AROM). Lexicon, SPECULATIVE (tier 1)."
+desc: "terûmā: contribution of aromatics (TE with AROM). Lexicon, SPECULATIVE (tier 1)."
 tags: ["linear-a", "word", "tier-1", "commodity", "compound", "hapax", "logogram"]
 kind: "word"
 form: "TE-AROM"
@@ -10,9 +10,9 @@ attestations: ["ZA20"]
 tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.35
-reading: "terûmā + AROM"
+reading: "terûmā"
 created: 2026-11-12T00:26:03Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # TE-AROM
@@ -31,8 +31,8 @@ updated: 2026-12-07T02:51:06Z
 
 | Field | Value |
 |---|---|
-| Reading | terûmā + AROM |
-| Meaning | contribution of aromatics (TE terûmā + aromatics ideogram \*123/AROM) |
+| Reading | terûmā |
+| Meaning | contribution of aromatics (TE with AROM) |
 | Root | r-w-m |
 | Proto-Semitic | \*rVyVm- (#1135) |
 | Language layer | Semitic |
@@ -41,18 +41,28 @@ updated: 2026-12-07T02:51:06Z
 
 ### Note
 
-ZA 20 .5 TE-AROM 12, between SI-TU 6 and RU-MA-TA-SE 3 (GORILA III 192–193). Pairs TE (terûmā 'contribution, offering') with the Aegean aromatics sign AB 123 / AROM (Linear B AROM on KN Ga 415–422 for coriander and spices; Cretan Hieroglyphic \*157 'spice jar', Meissner and Salgarella 2024, 153). Schoep (2002, 91) takes \*123 for a syllabogram, though Steele (2024, 64) notes its pre-numeral position in four of seven attestations. One tablet.
+On ZA 20 .3, TE-\*123 12 follows the cloth entries SI-TE-TU 1 and SI-TU 6 and precedes RU-MA-TA-SE 3, before KU-RA 130 on line .4 (GORILA III 193). SigLA writes TE-AB123 as one sign-group.
+
+TE is terûmā 'contribution' (see TE), set before the aromatics sign. On MY Ge 603 AROM is "used as a generic sign for condiments and spices" (Steele 2024, 44).
+
+Steele counts AB 123 before numerals in four of its seven attestations, ZA 20 among them, and allows a logographic reading there, the te before it being "maybe a transaction sign or an abbreviation?" (2024, 64, 66). Meissner and Salgarella set CH 157 beside AB 123/AROM: "Spice jar? For 'spices'" (2024, 153).
+
+Rival: \*123 as a syllabogram and TE-\*123 a word of two signs, since the sign "occurs in Linear A only as a syllabogram" (Schoep 2002, 91). Second rival: TE as an abbreviation naming the aromatic, as ko before AROM names coriander on MY Ge 603 (Steele 2024, 44–45).
+
+Weak point: one tablet, where GORILA and SigLA write TE and \*123 as a single sign-group.
+
+One attestation.
 
 ### Cognates
 
 | Language | Comparison |
 |---|---|
-| Hebrew | tərûmā 'contribution, offering' (HALOT 1787) |
-| Ugaritic | trmt 'offering' (DULAT 877) |
+| Hebrew | tərûmā 'contribution, offering, gift' (HALOT 1788–1790) |
+| Ugaritic | trmt 'offering', of a garment and a tunic in KTU 1.43:3 (DULAT 866) |
 
 ### Source
 
-di Mino; GORILA; HALOT; DULAT; Schoep 2002; Steele 2024; Meissner and Salgarella 2024
+di Mino; GORILA III; SigLA; HALOT; DULAT; Schoep 2002; Steele 2024; Meissner and Salgarella 2024
 
 ## Attestations
 
@@ -64,6 +74,6 @@ di Mino; GORILA; HALOT; DULAT; Schoep 2002; Steele 2024; Meissner and Salgarella
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/ZA/ZA/ZA20\|ZA20]] |  | TE (terûmā, contribution) with the aromatics logogram, 12 | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/ZA/ZA/ZA20\|ZA20]] | terûmā | contribution of aromatics, 12 | SPECULATIVE |
 
 <!-- END kaphtor:record -->

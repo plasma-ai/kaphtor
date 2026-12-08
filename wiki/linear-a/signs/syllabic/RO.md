@@ -10,7 +10,7 @@ sign_number: "AB02"
 status: "conventional"
 value: "ro"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # RO
@@ -43,11 +43,10 @@ updated: 2026-12-07T02:51:06Z
 
 | Word | Reading | Confidence |
 |---|---|---|
-| [[wiki/linear-a/words/star/star401_plus_RO\|\*401+RO]] | ruqqû rōš | SPECULATIVE |
 | [[wiki/linear-a/words/A/A_DA_RO\|A-DA-RO]] | ʾAddar | SPECULATIVE |
+| [[wiki/linear-a/words/A/A_KI_DA_RO\|A-KI-DA-RO]] | ha-Qidaru | SPECULATIVE |
 | [[wiki/linear-a/words/A/A_KI_RO\|A-KI-RO]] | ʾAkiru | SPECULATIVE |
 | [[wiki/linear-a/words/A/A_RO_TE\|A-RO-TE]] | Ḫaluti | SPECULATIVE |
-| [[wiki/linear-a/words/D/DA_plus_RO\|DA+RO]] | damʿu rōʾš | SPECULATIVE |
 | [[wiki/linear-a/words/D/DI_NA_RO\|DI-NA-RO]] | Dīnalu | CANDIDATE |
 | [[wiki/linear-a/words/J/JA_I_NWA_RO\|JA-I-NWA-RO]] | yā ʾanwaru | SPECULATIVE |
 | [[wiki/linear-a/words/K/KA_I_RO\|KA-I-RO]] | kāʾil | SPECULATIVE |
@@ -67,7 +66,6 @@ updated: 2026-12-07T02:51:06Z
 | [[wiki/linear-a/words/R/RO_E\|RO-E]] | rōʿē | SPECULATIVE |
 | [[wiki/linear-a/words/R/RO_KE\|RO-KE]] | rōqēaḥ | SPECULATIVE |
 | [[wiki/linear-a/words/R/RO_QA\|RO-QA]] | rōqaḥ | SPECULATIVE |
-| [[wiki/linear-a/words/R/RO_VIR_plus_KA\|RO-VIR+KA]] | rōš kāribū | SPECULATIVE |
 | [[wiki/linear-a/words/S/SA_MA_RO\|SA-MA-RO]] | Samarō | SPECULATIVE |
 | [[wiki/linear-a/words/S/SA_RO\|SA-RO]] | šarr | CANDIDATE |
 | [[wiki/linear-a/words/S/SI_DA_RO\|SI-DA-RO]] | siddāru | SPECULATIVE |

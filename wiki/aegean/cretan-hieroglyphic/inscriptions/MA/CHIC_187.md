@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_187
-title: "CHIC_187 — Round stamp seal #187"
+title: "CHIC_187—Round stamp seal #187"
 desc: "Cretan Hieroglyphic inscription CHIC_187 (Cachet rond (S)), Malia, MM II."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "ma"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Malia"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T17:00:05Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_187 — Round stamp seal #187
+# CHIC_187—Round stamp seal #187
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/_index|..]]
 
@@ -48,12 +48,6 @@ updated: 2026-12-07T17:00:05Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_053|CH_053]] (two-handled jug / amphora), [[wiki/aegean/cretan-hieroglyphic/signs/CH_008|CH_008]] (hand).
-
-## External viewers and seal records
-
-| Resource | Label | URL |
-|---|---|---|
-| ERC INSCRIBE 3D viewer | S (1/1) 01 | https://www.inscribercproject.com/Seal_MA_M_S_%281_1%29_01.php |
 
 ## Source
 

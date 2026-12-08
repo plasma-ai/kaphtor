@@ -5,7 +5,7 @@ desc: "Forensic breakdown of the remaining intact Linear A corpus (113 canonical
 tags: [docs, linear-a, unread, statistics, methodology]
 authors: "di Mino"
 created: 2026-12-05T23:45:00Z
-updated: 2026-12-05T23:45:00Z
+updated: 2026-12-08T00:05:00Z
 ---
 
 # The Unread Linear A Corpus: Stratification, Bottlenecks, Falsification Gates & Empirical Ceiling
@@ -92,7 +92,7 @@ Direct cross-checking of the **`113`** raw-intact syllabic word types in `kaphto
   1. **`O`** (`16` tok, CS: HT/KH/KN): `10/11` Khania roundels share `CMS V 236 / V Supp. 1A 144, 163` with `5` tripod-vessel roundels (`*408/*409/*411-VS`), falsifying LB `o-pe-ro` and locking a container/measure domain (`HT113 O 2½`).
   2. **`*334`** (`2` tok, `KH6/7a`): animate ration-recipient receiving `¼–½ CYP+D` beside `*22M`/`VIR+*313b`.
   3. **`*328`** (`2` tok, MM II `PHWc46` `¹⁄₄`, `PHZb<47>`): exact visual cognate of **`CH 031 (re)`** (FMV 2022 App. 2).
-  4. **`*82`** (`2` tok, `KHWa1003–1004` + `ZA4a E-*82 50`): `CMS V Supp. 1A no. 153` stamps *exclusively* `*82` (`2×`) and legume `*316+KI DA+RO` (`2×`).
+  4. **`*82`** (`2` tok, `KHWa1003–1004` + `ZA4a E-*82 50`): `CMS V Supp. 1A no. 153` stamps *exclusively* `*82` (`2×`) and `A-KI-DA-RO` (`2×`, formerly read as the legume `*316+KI` with `DA+RO`).
   5. **`WI`** (`2` tok, CS: `HT102` `10` beside `MA-ZU` + `KNZg57b` ivory): counted recipient/personnel class on `HT102`.
   6. **`TA₂`** (`HT11a/137`, `KH29/60`): cross-site pre-commodity staple qualifier (`TA₂ GRA`, `TA₂-CYP`).
   7. **`*348`** (`KH11 .3`): exact columnar parallel to tribute `SI` before `CYP 𐝇𐝉`.

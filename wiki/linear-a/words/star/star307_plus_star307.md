@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: null
 attestations: ["HT85a", "HT97a", "HT36"]
 created: 2026-11-16T03:58:42Z
-updated: 2026-11-16T03:58:42Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # *307+*307
@@ -40,7 +40,7 @@ updated: 2026-11-16T03:58:42Z
 
 ### Note
 
-HT 85a .1 A-DU · \*307+\*307 · VIR+\[?\], over a roster of 66 men; HT 97a .1 KA-RU · \*307+\*307 · VIR+KA 82, over another; HT 36 JE-DI, then \*307+\*307 with GRA+QE 44½. The sign is \*307 written twice under one top bar (A 638; GORILA I 131), the only logogram Linear A doubles: GRA+L4+L4 (HT 15) doubles a measure mark. The single sign stands after a goddess or a named house, TI-NI-TA · \*307 (HT 27a) and A-SA-RA₂ · \*307 (HT 89), and in a total, KU-RO \*307 156 (HT 127b); the doubled sign stands after headings that name no god: A-DU adû 'work assignment', KA-RU karru 'pasture', JE-DI yedī 'the Idaean'.
+HT 85a .1 A-DU · \*307+\*307 · VIR+\[?\], over a roster of 66 men; HT 97a .1 KA-RU · \*307+\*307 · VIR+KA 82, over another; HT 36 JE-DI, then \*307+\*307 with GRA+QE 44½. The sign is \*307 written twice under one top bar (A 638; GORILA I 131), the only doubled logogram in Linear A: GRA+L3+L3 (HT 15) doubles a measure mark. The single sign stands after a goddess or a named house, TI-NI-TA · \*307 (HT 27a) and A-SA-RA₂ · \*307 (HT 89), and in a total, KU-RO \*307 156 (HT 127b); the doubled sign stands after headings that name no god: A-DU adû 'work assignment', KA-RU karru 'pasture', JE-DI yedī 'the Idaean'.
 
 The sanctuaries: one sanctuary under a god's name, the sanctuaries as a body under an assignment, a pasture or a recipient. Egyptian writing doubles a sign for the same sense: jtr.tj 'the two rows of shrines', Egypt's shrines as a whole (Wb 1, 148.1–5), is written with the house sign twice (O1-O1) on 13th-Dynasty stelae (Oxford QC 1109; Hannover 1976.80a) and in New Kingdom copies of Book of the Dead spell 18. Cuneiform doubles a logogram for its plural: KUR.KUR(.MEŠ) mātāti 'the lands' in Rib-Hadda's letter from Byblos (EA 362), in EA 1 and EA 359 and at Ugarit, after Sumerian kur-kur. A logogram does not show how its plural was spoken, so no reading is given.
 
@@ -64,12 +64,13 @@ di Mino; Montecchi 2008; Wb; EA; GlOS 1
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/HT/HT/HT85a\|HT85a]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT97a\|HT97a]] | Haghia Triada | Tablet | incomplete |
-| [[wiki/linear-a/inscriptions/HT/HT/HT36\|HT36]] | Haghia Triada | Tablet | complete; form not in transliteration |
+| [[wiki/linear-a/inscriptions/HT/HT/HT36\|HT36]] | Haghia Triada | Tablet | complete |
 
 ## In translations
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
+| [[wiki/linear-a/inscriptions/HT/HT/HT36\|HT36]] |  | the sanctuaries (\*307 written twice), recipients of flour 44 ½ | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT85a\|HT85a]] |  | the sanctuaries (\*307 doubled, A 638) | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT97a\|HT97a]] |  | the sanctuaries (\*307 doubled, A 638) | CANDIDATE |
 

@@ -2,7 +2,7 @@
 name: wiki/semitic-roots/d
 desc: "Semitic roots whose first radical is d."
 created: 2026-10-22T17:38:31Z
-updated: 2026-11-16T19:23:52Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # wiki/semitic-roots/d
@@ -101,7 +101,7 @@ updated: 2026-11-16T19:23:52Z
 
 [[wiki/semitic-roots/d/1881_mouth_jaw_beak|1881_mouth_jaw_beak]]: Proto-Semitic *dVḳm-, 'mouth; jaw; beak': reflexes in 4 language(s).
 
-[[wiki/semitic-roots/d/1882_tear_drop|1882_tear_drop]]: Proto-Semitic *dimʕ-at-/*damʕ-, 'tear(-drop)': reflexes in 15 language(s).
+[[wiki/semitic-roots/d/1882_tear_drop_1_juice_the_priest_s_share_of_the_frui|1882_tear_drop_1_juice_the_priest_s_share_of_the_frui]]: Proto-Semitic *dimʕ-at-/*damʕ-, 'tear(-drop)' 1, 'juice; the priest's share of the fruit' 2: reflexes in 15 language(s).
 
 [[wiki/semitic-roots/d/1883_top_of_the_head_brains|1883_top_of_the_head_brains]]: Proto-Semitic *dimāɣ-, '(top of the) head; brains': reflexes in 5 language(s).
 

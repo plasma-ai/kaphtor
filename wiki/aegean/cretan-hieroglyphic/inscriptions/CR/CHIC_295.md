@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_295
-title: "CHIC_295 — Four-sided prism #295"
-desc: "Cretan Hieroglyphic inscription CHIC_295 (Prisme à 4 faces (S)), Crete (provenance unknown), date unspecified."
+title: "CHIC_295—Four-sided prism #295"
+desc: "Cretan Hieroglyphic inscription CHIC_295 (Prisme à 4 faces (S)), Crete (exact provenance unrecorded), date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "cr"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_295"
-site: "Crete (provenance unknown)"
+site: "Crete (exact provenance unrecorded)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T17:00:05Z
+updated: 2026-12-07T22:45:49Z
 ---
 
-# CHIC_295 — Four-sided prism #295
+# CHIC_295—Four-sided prism #295
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/_index|..]]
 
@@ -30,9 +30,9 @@ updated: 2026-12-07T17:00:05Z
 | Object type | Prisme à 4 faces (S) |
 | Category / layer | sceaux |
 | Material | Jaspe gris sombre |
-| Site | Crete (provenance unknown) |
+| Site | Crete (exact provenance unrecorded) |
 | Site code | CR |
-| Museum | NMA 1537 |
+| Museum | HM 1537 |
 | CMS reference | CMS II, 2, 316 |
 | Edition / page ref | CMS II, 2, 316. |
 | Transcription confidence | HIGH |
@@ -58,15 +58,16 @@ updated: 2026-12-07T17:00:05Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: 044-049 \| beta: X 029-077-049 \| gamma: X 057-034-056 \| delta: X 044-005 |
 | Words | \[044\]-TA\*, TE\*-RU-TA\*, DA\*-SU-DU, \[044\]-ZA |
-| Notes | Elite four-sided hard-stone prism uniting both canonical formulas (044-049 and 044-005 with frontal cat mask SM 74), the nine-seal formula da\*-su-du, and the Semitic-skewed free face te\*-ru-ta\*. |
+| Gloss | \[044\]-ta\* \| te\*-ru-ta\* ('abundance, fertility', Ugaritic ṯrt) \| da\*-su-du (seal formula) \| \[044\]-za + frontal cat mask (SM 74) |
+| Notes | Four-sided hard-stone prism uniting both canonical formulas (044-049 and 044-005 with frontal cat mask SM 74), the seal formula da\*-su-du, and free face te\*-ru-ta\*. Rival: Ugaritic trṯ 'new wine, must' (DULAT 867; Heb. tîrôš, HALOT 1727–1728) or ṯlṯ 'three' (DULAT 894–897). |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_SU_DU\|DA\*-SU-DU]] | `057-034-056` | Tier 1 (SPECULATIVE) | seal formula (prefixal da- extension of su-du) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/TE_RU_TA\|TE\*-RU-TA\*]] | `029-077-049` | Tier 1 (SPECULATIVE) | abundance, fertility (Ug. ṯrt), or new wine, must (Ug. trṯ; four-sided jasper prism CHIC_295) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA_TI\|&#91;044&#93;-TA\*/TI\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/TE_RU_TA\|TE\*-RU-TA\*]] | `029-077-049` | Tier 1 (SPECULATIVE) | abundance, fertility |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/044_ZA\|&#91;044&#93;-ZA]] | `044-005` | Tier 0 (UNASSIGNED) | palatial hard-stone seal and clay-sealing formula |
 
 ## External viewers and seal records

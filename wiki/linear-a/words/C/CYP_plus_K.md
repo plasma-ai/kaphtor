@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-a/words/C/CYP_plus_K
 title: "CYP+K"
-desc: "(logogram): cyperus measured on the K (⅒) ration scale. Lexicon, SPECULATIVE (tier 1)."
+desc: "(logogram): a tenth of the cyperus measure (CYP with K). Lexicon, SPECULATIVE (tier 1)."
 tags: ["linear-a", "word", "tier-1", "commodity", "foodstuff", "hapax", "ligature", "logogram", "metrology"]
 kind: "word"
 form: "CYP+K"
@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "(logogram)"
 created: 2026-11-12T00:26:03Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T00:04:16Z
 ---
 
 # CYP+K
@@ -32,18 +32,26 @@ updated: 2026-12-07T02:51:06Z
 | Field | Value |
 |---|---|
 | Reading | (logogram) |
-| Meaning | cyperus measured on the K (⅒) ration scale |
+| Meaning | a tenth of the cyperus measure (CYP with K) |
 | Language layer | logogram |
 | Tags | commodity, foodstuff, hapax, ligature, logogram, metrology |
 | Semantic field | commodity |
 
 ### Note
 
-KH 7b .4 CYP+K 2 (A 627, Khania Scribe 2), following U-TA-I-SE CYP+D ½ and PA-NA-TU CYP+D ½. Combines CYP (A 303, Greek κύπειρος, Beekes 2014, 6; Rosół 2013, 186) with the fraction sign K (A 708, ⅒, Corazza et al. 2021; Linear B dry sub-measure T shape cognate), extending Khania's CYP+D (⅙) and CYP+E (¼) series. One tablet.
+KH 7b .3 ends with CYP+K 2, A 627, after \*304+PA 1 and SI 14; CYP+D ½ stands twice before them, on .2 and .2–3 (GORILA III 31). The tablet is by KH Scribe 2.
+
+K is ⅒, with the shape of Linear B \*112/T, a tenth of the largest dry measure (Corazza et al. 2021, 8, 10). Their Table 1 counts \*303+K, the CYP+K of this entry, once, beside \*303+D twenty times and \*303+E twelve (2): cyperus is measured by the sixth, the quarter and the tenth.
+
+Rival: K = 1/16, the next step of a progression read on the graffito HT Zd 156, which Corazza et al. note relies on a questionable spelling of 'five' (2021, 3).
+
+Weak point: cyperus takes K on this tablet alone.
+
+One tablet.
 
 ### Source
 
-di Mino; GORILA III; SigLA; Corazza et al. 2021; Beekes 2014; Rosół 2013
+di Mino; GORILA III; Corazza et al. 2021
 
 ## Attestations
 
@@ -55,6 +63,6 @@ di Mino; GORILA III; SigLA; Corazza et al. 2021; Beekes 2014; Rosół 2013
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/KH/KH/KH7b\|KH7b]] |  | cyperus with K, 2 |  |
+| [[wiki/linear-a/inscriptions/KH/KH/KH7b\|KH7b]] |  | a tenth of the cyperus measure (CYP with K), 2 | SPECULATIVE |
 
 <!-- END kaphtor:record -->

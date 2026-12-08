@@ -33,7 +33,7 @@ updated: 2026-12-07T03:43:13Z
 | Proposed reading | ṣayyād / ṣayid |
 | Meaning | hunter, game, or provisions (carnelian prism CHIC_296 beta) |
 | Root | ṣ-y-d |
-| Proto-Semitic | \*ṣyd 'hunt; game' |
+| Proto-Semitic | \*ṣyd ~ \*zwd (ID 3505) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
 | Semantic field | title |
 | Language layer / family | Semitic / Semitic |
@@ -42,9 +42,9 @@ updated: 2026-12-07T03:43:13Z
 
 | Language | Citation |
 |---|---|
-| Ugaritic | /ṣ-d/ 'to hunt', ṣd (I) 'hunt, game', ṣd (II) 'roamer' (DULAT p. 767) |
-| Hebrew | I ṣayid 'game, hunting' & II ṣayid 'provisions for a journey' (HALOT pp. 1020–1021) |
-| Aramaic | ṣyd 'hunt' (KAI 261:5, DNWSI p. 966) |
+| Ugaritic | /ṣ-d/ 'to hunt', ṣd (I) 'hunt, game', ṣd (II) 'roamer' (DULAT 767) |
+| Hebrew | I ṣayid 'game, hunting' & II ṣayid 'provisions for a journey' (HALOT 1020–1021) |
+| Aramaic | ṣyd 'hunt' (KAI 261:5, DNWSI 966) |
 | Linear A | JA-DI (tier 1), A-SI-JA-KA |
 
 ## Symmetric multi-family rivals
@@ -63,10 +63,10 @@ JA-DI.
 
 | Inscription | Site | Object | Material | Face | Sequence |
 |---|---|---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_296\|CHIC_296]] | Crete (provenance unknown) |  |  | beta | `053-038-039 &gt;&lt;` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_296\|CHIC_296]] | Crete (exact provenance unrecorded) |  |  | beta | `053-038-039 &gt;&lt;` |
 
 ## Notes
 
-Face beta of red carnelian four-sided prism CHIC_296 (CHIC 1996, 279), undotted beside 044-049 (gamma) and 057-034-056 da\*-su\*-du (delta). Reading direction is open (&gt;&lt;), so reverse di-ja-si\* remains a control. One attestation.
+Face beta of red carnelian four-sided prism CHIC_296 (CHIC 1996, 279), undotted beside 044-049 (gamma) and 057-034-056 da\*-su-du (delta). Reading direction is open (&gt;&lt;), so reverse di-ja-si\* remains a control. One attestation.
 
 <!-- END kaphtor:record -->
