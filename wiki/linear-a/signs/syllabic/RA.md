@@ -10,7 +10,7 @@ sign_number: "AB60"
 status: "conventional"
 value: "ra"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-08T14:05:08Z
 ---
 
 # RA
@@ -90,6 +90,7 @@ Petrakis and Salgarella (2026, 32, after Docs, 43, 67–70) ask, with 'the highe
 | [[wiki/linear-a/words/K/KU_KU_DA_RA\|KU-KU-DA-RA]] | Kukkadal | SPECULATIVE |
 | [[wiki/linear-a/words/K/KU_RA\|KU-RA]] | kulla | CANDIDATE |
 | [[wiki/linear-a/words/K/KU_RA_MU\|KU-RA-MU]] | Kurmu | CANDIDATE |
+| [[wiki/linear-a/words/M/MI_DA_RA\|MI-DA-RA]] | Mitra | SPECULATIVE |
 | [[wiki/linear-a/words/M/MI_DA_RU_RA\|MI-DA-RU-RA]] | midrara | CANDIDATE |
 | [[wiki/linear-a/words/M/MI_RU_TA_RA_RE\|MI-RU-TA-RA-RE]] | Mīru-darār | SPECULATIVE |
 | [[wiki/linear-a/words/O/OLE_plus_RA\|OLE+RA]] | raqḥ | SPECULATIVE |
@@ -99,6 +100,7 @@ Petrakis and Salgarella (2026, 32, after Docs, 43, 67–70) ask, with 'the highe
 | [[wiki/linear-a/words/P/PI_TA_RA\|PI-TA-RA]] | bitra | SPECULATIVE |
 | [[wiki/linear-a/words/Q/QA_star118_RA_RE\|QA-\*118-RA-RE]] | qaṭara(re) | PROBABLE |
 | [[wiki/linear-a/words/Q/QA_MI_star47_NA_RA\|QA-MI-\*47-NA-RA]] | qāmī šū-nāra | SPECULATIVE |
+| [[wiki/linear-a/words/Q/QE_TI_RA_DU\|QE-TI-RA-DU]] | Katir-Addu | SPECULATIVE |
 | [[wiki/linear-a/words/R/RA\|RA]] | rabbat | SPECULATIVE |
 | [[wiki/linear-a/words/R/RA_star164_TI\|RA-\*164-TI]] | rāšōt | SPECULATIVE |
 | [[wiki/linear-a/words/R/RA_star314_RA\|RA-\*314-RA]] | Raḥal | SPECULATIVE |

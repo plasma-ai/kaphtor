@@ -8,7 +8,7 @@ form: "JA-WA-PI"
 reading: "Yawpiʿ"
 attestations: ["PEZb7"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # JA-WA-PI
@@ -40,7 +40,7 @@ PE Zb 7, a pithos: JA-WA-PI beside a handle, the first word, closed by a divider
 
 ## As a name
 
-First word on the PE Zb 7 vessel, closed by a divider before a broken word JA\[ (RILA-S1 p. 112). No quantity follows. Amorite \*wpʿ 'be brilliant' (Huffmon, APNM 212), MU-WPIʿ-I (Gelb 1980, no. 4729); Hebrew PN Yāpîaʿ (Josh 10:3). See the lexicon entry.
+First word on the PE Zb 7 vessel, closed by a divider before a broken word JA\[ (RILA-S1 p. 112). No quantity follows. Amorite \*wpʿ 'be brilliant' (Huffmon, APNM 212), MU-WPIʿ-I (Gelb 1980, no. 4729); Hebrew PN Yāpîaʿ (Josh 10:3).
 
 ## Cognates
 

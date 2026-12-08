@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "Azzuya"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # A-SU-JA
@@ -78,7 +78,7 @@ di Mino; Gelb, Purves, and MacRae 1943; Monti 2017
 
 ### Note
 
-HT 11a .3–4 A-SU-JA 1, the first entry after KU-RO 10 (GORILA I 23). Spelled as Nuzi A-zu-ia. See the lexicon entry.
+HT 11a .3–4 A-SU-JA 1, the first entry after KU-RO 10 (GORILA I 23). Spelled as Nuzi A-zu-ia.
 
 ### Co-occurring lexicon words
 

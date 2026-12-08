@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.25
 reading: "Qāti"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # KA-TI
@@ -81,6 +81,6 @@ di Mino; DULAT; Pagan 1998
 
 ### Note
 
-HT 63, under the personnel logogram \*305: the name Qāti 'Hand', as Ebla ga-ti (Pagan 1998, row 1975). Rivals: Gattī 'the Gittite' (DULAT 307; 2 Sam 6:10), Qəhātî 'Kohathite' (Num 3:27), Kittî 'Kittian'. See the lexicon entry.
+HT 63, under the personnel logogram \*305: the name Qāti 'Hand', as Ebla ga-ti (Pagan 1998, row 1975). Rivals: Gattī 'the Gittite' (DULAT 307; 2 Sam 6:10), Qəhātî 'Kohathite' (Num 3:27), Kittî 'Kittian'.
 
 <!-- END kaphtor:record -->

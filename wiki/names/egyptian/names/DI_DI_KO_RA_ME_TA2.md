@@ -8,7 +8,7 @@ form: "DI-DI-KO-RA-ME-TA₂"
 reading: "Djed-ka-Re meti"
 attestations: ["ZA11a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # DI-DI-KO-RA-ME-TA₂
@@ -39,7 +39,7 @@ ZA 11a .1 DI-DI-KO-RA-ME⌊ ⌋TA₂ · \*516 ·, the holder of an account of gr
 
 ## As a name
 
-Egyptian ḏd-kꜣ-rꜥ (Ranke I, 412.17) with mtj 'the reliable one'. Rival: RA-ME-TA₂ rmṯ 'personnel'. See the lexicon entry.
+Egyptian ḏd-kꜣ-rꜥ (Ranke I, 412.17) with mtj 'the reliable one'. Rival: RA-ME-TA₂ rmṯ 'personnel'.
 
 ## Cognates
 

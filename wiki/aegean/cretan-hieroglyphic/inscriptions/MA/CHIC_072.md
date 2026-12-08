@@ -56,14 +56,14 @@ updated: 2026-12-07T22:45:49Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: 011-038-029 |
 | Words | I\*-JA-TE\* |
-| Gloss | i\*-ja-te\* (exact 3-syllable match to Linear A Phaistos vessel PH Zb 4 I-JA-TE; 'of the island' or Ug. ḥyt 'life', DULAT 377) |
-| Notes | Direct Malia Quartier Mu &lt;-&gt; Phaistos Linear A exact 3-syllable word bridge. Primary-plate caveat (CHIC p. 129): 011-038-029̣ &gt;&lt; has 029 dotted ('-030 moins vraisemblable') and open direction. |
+| Gloss | island (i\*-ja-te\*, ʾiyyate) |
+| Notes | Malia Quartier Mu medallion, face b blank; CHIC dots the last sign, "a -030 moins vraisemblable" (CHIC 1996, 129). Rival: ḥyt 'life' (DULAT 377). |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/I_JA_TE\|I\*-JA-TE\*]] | `011-038-029` | Tier 1 (SPECULATIVE) | matches Linear A I-JA-TE (PH Zb 4) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/I_JA_TE\|I\*-JA-TE\*]] | `011-038-029` | Tier 1 (SPECULATIVE) | island |
 
 ## Apparatus
 

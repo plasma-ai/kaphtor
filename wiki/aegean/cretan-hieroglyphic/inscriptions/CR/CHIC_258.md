@@ -54,7 +54,8 @@ updated: 2026-12-07T22:45:49Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_RO\|JA-RO\*]] | `038-010` | Tier 0 (UNASSIGNED) | unassigned legend of fourteen seals |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | unassigned group of the seals and the Knossos accounts; on the bar CHIC_056 it stands beside each amount at about a tenth of it |
 
 ## Apparatus
 

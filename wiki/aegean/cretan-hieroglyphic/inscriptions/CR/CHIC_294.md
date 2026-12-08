@@ -59,14 +59,15 @@ updated: 2026-12-07T22:45:49Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | delta: 016-056 &gt;&lt; |
 | Words | KI-DU |
-| Gloss | ki-du ('jar / ~22 L liquid measure', Ug. kd, syll. ka-du-ma); face delta excerpt only |
-| Notes | Isolated 100%-14-sign core bigram 016-056 &gt;&lt; on face delta of a four-sided prism. Rival: personal name kd (III), DULAT 426 (comparing Hurrian/Anatolian kid-/kat- elements). |
+| Gloss | seal, signet (a₂\*-ta\*-mi\*, ḥatami) ‖ ki-du ('jar', Ug. kd) |
+| Notes | White steatite prism (NMA 8915; CHIC 1996, 277). CHIC (1996, 15 n. 39) sets aside the engraver's repetitions of 025 and of 034-057, marked (•?). Rival (δ): the personal name kd (III) (DULAT 426). |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/KI_DU\|KI-DU]] | `016-056` | Tier 1 (SPECULATIVE) | jar, vessel (kadd-), or personal name |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_TA_MI\|A₂\*-TA\*-MI\*]] | `025-049-040` | Tier 1 (SPECULATIVE) | seal, signet |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/KI_DU\|KI-DU]] | `016-056` | Tier 1 (SPECULATIVE) | jar |
 
 ## Apparatus
 

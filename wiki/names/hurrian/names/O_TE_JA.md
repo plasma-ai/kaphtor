@@ -8,7 +8,7 @@ form: "O-TE-JA"
 reading: "Ḫuteya"
 attestations: ["PK1"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # O-TE-JA
@@ -38,7 +38,7 @@ PK 1 .5 O-TE-JA 1, alone between rulings, TE and JA dotted, in a roster of names
 
 ## As a name
 
-PK 1 .5 O-TE-JA 1, alone between rulings, TE and JA dotted (GORILA I 281). Ḫuteya, the Hurrian name Ḫutiya (Talon 1997, 128; Kryszat 2008, 176), at Ugarit Ḫutiyana (Kinlaw 1967, 60). See the lexicon entry.
+PK 1 .5 O-TE-JA 1, alone between rulings, TE and JA dotted (GORILA I 281). Ḫuteya, the Hurrian name Ḫutiya (Talon 1997, 128; Kryszat 2008, 176), at Ugarit Ḫutiyana (Kinlaw 1967, 60).
 
 ## Cognates
 

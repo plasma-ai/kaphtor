@@ -8,7 +8,7 @@ form: "JA-I-NWA-RO"
 reading: "yā ʾanwaru"
 attestations: ["SYZa4"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # JA-I-NWA-RO
@@ -40,7 +40,7 @@ SY Za 4, word 2, after the formula verb A-TA-I-\*301-WA-JA, in the deity or reci
 
 ## As a name
 
-SY Za 4. See the lexicon entry. One witness.
+SY Za 4. One witness.
 
 ## Cognates
 

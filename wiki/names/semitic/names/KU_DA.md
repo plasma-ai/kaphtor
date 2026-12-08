@@ -8,7 +8,7 @@ form: "KU-DA"
 reading: "Gūda"
 attestations: ["HT122a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # KU-DA
@@ -40,7 +40,7 @@ HT 122a, after KU-RO 31: KU-DA 1, the one man that brings the two faces to PO-TO
 
 ## As a name
 
-HT 122a: KU-DA 1 among men, the one unit that brings the two faces to PO-TO-KU-RO 97. Amorite GUʾUD-A, GU-U₂-DA, an Ur III name (Gelb 1980, no. 1791). Rivals: Kutta, Ku-ut-ta (NPN 231); qāʾid 'chief'. See the lexicon entry.
+HT 122a: KU-DA 1 among men, the one unit that brings the two faces to PO-TO-KU-RO 97. Amorite GUʾUD-A, GU-U₂-DA, an Ur III name (Gelb 1980, no. 1791). Rivals: Kutta, Ku-ut-ta (NPN 231); qāʾid 'chief'.
 
 ## Cognates
 

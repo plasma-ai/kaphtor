@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "Djed-ka-Re meti"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # DI-DI-KO-RA-ME-TA₂
@@ -78,7 +78,7 @@ di Mino; Ranke; Mourad 2014; TLA
 
 ### Note
 
-Egyptian ḏd-kꜣ-rꜥ (Ranke I, 412.17) with mtj 'the reliable one'. Rival: RA-ME-TA₂ rmṯ 'personnel'. See the lexicon entry.
+Egyptian ḏd-kꜣ-rꜥ (Ranke I, 412.17) with mtj 'the reliable one'. Rival: RA-ME-TA₂ rmṯ 'personnel'.
 
 ### Co-occurring lexicon words
 

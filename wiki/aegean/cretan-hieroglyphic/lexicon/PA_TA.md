@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/PA_TA
 title: "PA*-TA* (072-049)"
-desc: "Cretan Hieroglyphic word PA*-TA* [072-049], Tier 0 UNASSIGNED: unassigned Knossos clay-bar accounting header (counted 11 on CHIC_059 and 1 before fractional sum on CHIC_065)."
-tags: ["aegean", "cretan-hieroglyphic", "lexicon", "unassigned"]
+desc: "Cretan Hieroglyphic word PA*-TA* [072-049], Tier 1 SPECULATIVE: piece of bread."
+tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
 form: "PA*-TA*"
-tier: 0
-confidence: "UNASSIGNED"
-confidence_score: 0.0
-reading: "pa*-ta*"
+tier: 1
+confidence: "SPECULATIVE"
+confidence_score: 0.3
+reading: "patt-"
 attestations: 2
-status: "UNASSIGNED"
+status: "SPECULATIVE"
 created: 2026-12-07T23:52:22Z
-updated: 2026-12-07T23:52:22Z
+updated: 2026-12-10T16:50:26Z
 ---
 
 # PA*-TA* (072-049)
@@ -30,24 +30,27 @@ updated: 2026-12-07T23:52:22Z
 | Headword | PA\*-TA\* |
 | CH sequence | `072-049` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_072\|CH_072]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_049\|CH_049]]) |
 | Sign-value basis | 072=pa SPECULATIVE; 049=ta SPECULATIVE |
-| Proposed reading | pa\*-ta\* |
-| Meaning | unassigned Knossos clay-bar accounting header (counted 11 on CHIC_059 and 1 before fractional sum on CHIC_065) |
-| Tier / Confidence | Tier 0 (UNASSIGNED, score 0.0) |
-| Semantic field | accounting |
-| Language layer / family | Unassigned / Unassigned |
+| Proposed reading | patt- |
+| Meaning | piece of bread |
+| Root | p-t-t |
+| Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
+| Semantic field | commodity |
+| Language layer / family | Semitic / Semitic |
+
+## Cognates & primary sources
+
+| Language | Citation |
+|---|---|
+| Hebrew | pat 'scrap, piece of bread', pat leḥem (Gen 18:5; HALOT 983) |
+| Aramaic | pittā 'bread, piece of bread', Jewish Aramaic (HALOT 983) |
+| Arabic | futāt 'crumbs, scraps', fatīt 'crumbled bread' (HALOT 983) |
 
 ## Symmetric multi-family rivals
 
 | Family | Assessment |
 |---|---|
-| Semitic | Biconsonantal \[PT\] is cross-family saturated (compare Ug. pṯt 'flax, linen' DULAT 677; Akk. pātu 'border, district' CAD P 305; Heb. pat 'morsel, portion of bread' HALOT 983) |
-| Luwian | Compare \*pattar 'basket, tray' and biconsonantal p-t stems |
-| Hurrian | Compare biconsonantal p-t / f-t stems |
-| Egyptian | Compare pꜣt 'offering loaf, cake' (Wb I 495) |
-
-## Linear A parallels
-
-PA-TA-NE (HT 122a, HT 94b, HT Wa 1019, extended stem), PA-TA-DA (HT Zb 160, extended stem), KH 79+89 .2 \]PA-TA (broken at left; unread).
+| Egyptian | pꜣw.t 'bread; cake (as offering)' (Wb 1, 495.6–9) |
+| Hittite | pattar '(reed) tray, (wicker) hamper' (Puhvel 2011, 202) |
 
 ## Attestations
 
@@ -58,6 +61,6 @@ PA-TA-NE (HT 122a, HT 94b, HT Wa 1019, extended stem), PA-TA-DA (HT Zb 160, exte
 
 ## Notes
 
-Intact undotted accounting heading on two Knossos four-sided clay bars: CHIC_059 face dA (072-049 11 X 044-049 6, CHIC 1996, 112) and CHIC_065 face d (072-049 1 \*158 Δ \*167 Θ \*155 ΔΘ, p. 119, heading the exact dyadic fraction sum 1/4 + 1/8 = 3/8); also attested left-broken on Knossos bar CHIC_034 b (\]072-049 10, p. 89), as the opening stem of six-sign CHIC_065 a (X 072-049-071-050-005-063 1), and in reversed sign order on Mt. Vrysinas prism face c (049-072 ta\*-pa\*). Linear A KH 79+89 .2 \]PA-TA is left-broken and unread (GORILA V 39), while intact Linear A parallels carry suffixes (PA-TA-NE, PA-TA-DA). Entered at tier 0 because both component signs are speculative and biconsonantal \[PT\] is saturated across Semitic, Anatolian, and Egyptian commodity terms. Two intact attestations.
+Face dA of the Knossos four-sided bar CHIC_059, pa\*-ta\* 11 X \[044\]-ta\* 6 X 092-036\[, with 6 in italics (AM 1910.210; CHIC 1996, 113), and face d of the Knossos bar CHIC_065, pa\*-ta\* 1 before \*158 (saffron) ¼, \*167 ⅛ and \*155 (figs) ⅜ (HM 1294+1300; CHIC 1996, 119). Face a of CHIC_065 opens with the six-sign group pa\*-ta\*-\[071\]-ti\*-ṯ-ko\* 1, and face b of the Knossos medallion CHIC_034 has \]pa\*-ta\* 10, broken at the left (HM 1279; CHIC 1996, 89). Rival: Ugaritic pṯt (I) 'linen, linen fabric' (DULAT 677–678).
 
 <!-- END kaphtor:record -->

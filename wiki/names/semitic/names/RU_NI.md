@@ -8,7 +8,7 @@ form: "RU-NI"
 reading: "Runni"
 attestations: ["HT25a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # RU-NI
@@ -40,7 +40,7 @@ HT 25a .2 RU-NI 1, both signs whole and undotted, heading the line after .1 DI-N
 
 ## As a name
 
-HT 25a .2 RU-NI 1, heading the line (GORILA I 45). Runni 'jubilation', √r-n-n: Ugaritic rny PN (DULAT 731), Hebrew Rinnāh (1 Chr 4:20; HALOT 1247). Rival: 'the crier', Dīnāyu's trade. See the lexicon entry.
+HT 25a .2 RU-NI 1, heading the line (GORILA I 45). Runni 'jubilation', √r-n-n: Ugaritic rny PN (DULAT 731), Hebrew Rinnāh (1 Chr 4:20; HALOT 1247). Rival: 'the crier', Dīnāyu's trade.
 
 ## Cognates
 

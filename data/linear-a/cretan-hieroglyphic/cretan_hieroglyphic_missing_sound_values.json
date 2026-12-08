@@ -1,11 +1,11 @@
 {
   "schema": "cretan_hieroglyphic_missing_sound_values_v1",
   "title": "Cretan Hieroglyphic Missing Sound Values Map (vs. Complete Linear A Syllabary)",
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "policy": {
     "merge_into_linear_a": false,
     "promotion_allowed": false,
-    "notes": "Diagnostic coverage matrix comparing Linear A syllabic values against CH sign values. Of 21 missing values, 17 reflect 3-vowel/series polyvalency (5 /o/-row, 7 /e/-row, 5 homorganic slots), leaving 4 core 3-vowel open targets: nu, pu, wi, mu."
+    "notes": "Diagnostic coverage matrix comparing Linear A syllabic values against CH sign values. With CH_063 = ko and CH_032 = zu (AB 79 ṯu/zu) entered at SPECULATIVE, 34 of 52 values (88.2% of Linear A token mass) have an active CH counterpart; of the 18 remaining missing values, 14 reflect 3-vowel/series polyvalency (3 /o/-row, 7 /e/-row, 4 homorganic slots), leaving 4 core 3-vowel open targets: nu, pu, wi, mu."
   },
   "summary": {
     "total_linear_a_distinct_values": 52,
@@ -13,20 +13,20 @@
     "total_linear_a_corpus_tokens": 4612,
     "covered_expanded14_values": 15,
     "coarse_merged_tu_du": 1,
-    "unverified_hypothesis_only_values": 15,
-    "missing_completely_values": 21,
+    "unverified_hypothesis_only_values": 18,
+    "missing_completely_values": 18,
     "la_token_mass_covered_by_expanded14_strict_pct": 43.4,
     "la_token_mass_covered_by_expanded14_coarse_pct": 45.0,
-    "la_token_mass_covered_incl_unverified_pct": 83.1,
-    "la_token_mass_completely_missing_pct": 16.9,
+    "la_token_mass_covered_incl_unverified_pct": 88.2,
+    "la_token_mass_completely_missing_pct": 11.8,
     "covered_expanded14": 15,
     "coarse_only": 1,
-    "unverified_hypothesis_only": 15,
-    "missing_no_active_ch_sign": 21,
-    "covered_or_hypothesized_la_tokens": 3833,
+    "unverified_hypothesis_only": 18,
+    "missing_no_active_ch_sign": 18,
+    "covered_or_hypothesized_la_tokens": 4070,
     "total_la_tokens": 4612,
-    "covered_or_hypothesized_pct": 83.1,
-    "missing_pct": 16.9
+    "covered_or_hypothesized_pct": 88.2,
+    "missing_pct": 11.8
   },
   "values": [
     {
@@ -100,9 +100,11 @@
         "AB02"
       ],
       "linear_a_corpus_freq": 192,
-      "ch_coverage_status": "MISSING_NO_ACTIVE_CH_SIGN",
+      "ch_coverage_status": "UNVERIFIED_HYPOTHESIS_ONLY",
       "ch_expanded14": null,
-      "ch_active_sign_values_json": [],
+      "ch_active_sign_values_json": [
+        "CH_010 (SPECULATIVE)"
+      ],
       "ch_rejected_historical": [
         "CH_070 (REJECTED)"
       ],
@@ -110,7 +112,7 @@
         "CH_046 (bent leg/limb)"
       ],
       "k1_k5_leads_and_notes": [
-        "3-vowel /o/-row gap: 0/5 /o/-values active in CH (folded into u-series under 3-vowel orthography; Davis's 070=ro rejected on corpus, 070 active as SPECULATIVE na)."
+        "Active hypothesis: CH_010 (SPECULATIVE, formula-stripped M5 #1/21 missing p = 0.0020, Core-17 p = 0.0105, M3 #1/37 overall p = 0.0270; completes 10/10 word-type / 43/43 token back/low-vowel penult compliance before -031 -re; Davis's 070 = ro rejected on corpus, 070 active as SPECULATIVE na)."
       ]
     },
     {
@@ -131,7 +133,7 @@
         "CH_013* (bull/calf head in profile)",
         "CH_057* (plow / crooked implement)",
         "CH_009* (mitten / hand)",
-        "CH_018 (feline/canid head with pointed ear)",
+        "CH_018 (canid or feline head with protruding tongue)",
         "CH_008 (hand)"
       ],
       "k1_k5_leads_and_notes": [
@@ -326,12 +328,12 @@
       "ch_coverage_status": "COVERED_EXPANDED14",
       "ch_expanded14": "CH_054",
       "ch_active_sign_values_json": [
-        "CH_054 (PROBABLE)"
+        "CH_054 (CANDIDATE)"
       ],
       "ch_rejected_historical": [],
       "k1_sem_egy_unvalued_ch_candidates": [],
       "k1_k5_leads_and_notes": [
-        "Active hypothesis: CH_054 (PROBABLE)."
+        "Active hypothesis: CH_054 (CANDIDATE)."
       ]
     },
     {
@@ -387,7 +389,7 @@
       "k1_sem_egy_unvalued_ch_candidates": [
         "CH_013* (bull/calf head in profile)",
         "CH_028* (three-pronged plant / branch)",
-        "CH_053 (two-handled jug / amphora)",
+        "CH_053 (one-handled spouted jug)",
         "CH_046 (limb-like outline)"
       ],
       "k1_k5_leads_and_notes": [
@@ -407,7 +409,7 @@
       ],
       "ch_rejected_historical": [],
       "k1_sem_egy_unvalued_ch_candidates": [
-        "CH_018 (feline/canid head with pointed ear)",
+        "CH_018 (canid or feline head with protruding tongue)",
         "CH_071 (water)",
         "CH_059 (crooked staff)"
       ],
@@ -545,7 +547,8 @@
       "ch_rejected_historical": [],
       "k1_sem_egy_unvalued_ch_candidates": [],
       "k1_k5_leads_and_notes": [
-        "Core 3-vowel open target; prior pictorial candidate CH_020 (bee) is assigned to SPECULATIVE pi."
+        "Core 3-vowel open target; prior pictorial candidate CH_020 (bee) is assigned to SPECULATIVE pi.",
+        "Data-blocked Core-3-Vowel watchlist lead: after splitting double-bar stiktogram CH_066 (||) on #059 aB (FMV 2021, 17–18), water sign CH_071 (n = 2 crisp clay tokens) scores 3/3 positive edges in M5 (+1.07, #2/52, p = 0.0325) and M3 (+0.88, #2/37, p = 0.0705) with type L1 = 0.26; held UNRESOLVED at n < 5."
       ]
     },
     {
@@ -587,7 +590,7 @@
       ],
       "k1_sem_egy_unvalued_ch_candidates": [
         "CH_050 (upright arrow / spear)",
-        "CH_018 (feline/canid head with pointed ear)"
+        "CH_018 (canid or feline head with protruding tongue)"
       ],
       "k1_k5_leads_and_notes": [
         "Active hypothesis: CH_034 (CANDIDATE, cross-media Clay p = 0.0414, Seal p = 0.0468). Low-count Malia clay duplicate CH_035 (n = 3, L1 = 1.46) rejected."
@@ -740,13 +743,15 @@
         "AB79"
       ],
       "linear_a_corpus_freq": 31,
-      "ch_coverage_status": "MISSING_NO_ACTIVE_CH_SIGN",
+      "ch_coverage_status": "UNVERIFIED_HYPOTHESIS_ONLY",
       "ch_expanded14": null,
-      "ch_active_sign_values_json": [],
+      "ch_active_sign_values_json": [
+        "CH_032 (SPECULATIVE)"
+      ],
       "ch_rejected_historical": [],
       "k1_sem_egy_unvalued_ch_candidates": [],
       "k1_k5_leads_and_notes": [
-        "Homorganic/series-subsumed slot (merged under k/r/d/p/n series in CH)."
+        "Active hypothesis: CH_032 (SPECULATIVE zu, clay-exclusive 6:0, clean M3 #1/38 +0.80 p = 0.0105, Core-17 2/2 +1.52, IMFS L1 = 0.30, 0 active CH collisions; unlocks CHIC_057 a-te*-zu*-i* and CHIC_104 zu*-i*-du; no graphic link to AB 79)."
       ]
     },
     {
@@ -812,7 +817,8 @@
       "ch_rejected_historical": [],
       "k1_sem_egy_unvalued_ch_candidates": [],
       "k1_k5_leads_and_notes": [
-        "Core 3-vowel open target; prior pictorial candidate CH_040 (ship) is assigned to SPECULATIVE mi."
+        "Core 3-vowel open target; prior pictorial candidate CH_040 (ship) is assigned to SPECULATIVE mi.",
+        "Data-blocked Core-3-Vowel watchlist lead: CH_076 (rectangular chest with angled top, n = 3 seal tokens; #306 beta underdotted) scores 3/3 positive edges in M5 (+1.59, #3/52, p = 0.0235; 100% Core-17) and M3 (+1.37, #3/37, p = 0.0260) with type L1 = 0.15; held UNRESOLVED at n < 5."
       ]
     },
     {
@@ -888,15 +894,17 @@
         "AB70"
       ],
       "linear_a_corpus_freq": 14,
-      "ch_coverage_status": "MISSING_NO_ACTIVE_CH_SIGN",
+      "ch_coverage_status": "UNVERIFIED_HYPOTHESIS_ONLY",
       "ch_expanded14": null,
-      "ch_active_sign_values_json": [],
+      "ch_active_sign_values_json": [
+        "CH_063 (SPECULATIVE)"
+      ],
       "ch_rejected_historical": [
         "CH_002 (REJECTED)"
       ],
       "k1_sem_egy_unvalued_ch_candidates": [],
       "k1_k5_leads_and_notes": [
-        "3-vowel /o/-row gap: 0/5 /o/-values active in CH (folded into u-series under 3-vowel orthography)."
+        "Active hypothesis: CH_063 (SPECULATIVE, clean M5 #1/55 +0.16 p = 0.0050, Core-17 4/6, IMFS L1 = 0.09, 0 active CH collisions; unlocks CHIC_141 ko*-re ~ Linear A KU-RE; weakens under M3 ku-folding). Data-blocked CH_069 (n = 4) remains unpromoted."
       ]
     },
     {

@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/Z
 desc: "Words whose first sign begins with Z."
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-02T12:57:44Z
+updated: 2026-12-08T16:03:56Z
 ---
 
 # wiki/linear-a/words/Z
@@ -37,7 +37,7 @@ updated: 2026-12-02T12:57:44Z
 
 [[wiki/linear-a/words/Z/ZU_SU|ZU_SU]]: Ṣūṣu: personal name, 'chick'. Lexicon, SPECULATIVE (tier 1).
 
-[[wiki/linear-a/words/Z/ZU_star22F_DI|ZU_star22F_DI]]: Onomasticon personal name, no reading.
+[[wiki/linear-a/words/Z/ZU_star22F_DI|ZU_star22F_DI]]: Zubayd: personal name 'Little gift' (√z-b-d 'bestow'). Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/Z/ZU_star301|ZU_star301]]: ṯannān: chariot soldiers, archers (a troop drawing rations). Lexicon, SPECULATIVE (tier 1).
 

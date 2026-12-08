@@ -3,7 +3,7 @@ name: wiki/names/hurrian/names
 title: "Hurrian names"
 desc: "The Hurrian names, one page each."
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-03T19:34:22Z
+updated: 2026-12-08T14:23:58Z
 ---
 
 # Hurrian names
@@ -33,6 +33,8 @@ updated: 2026-12-03T19:34:22Z
 [[wiki/names/hurrian/names/DI_KI_SE|DI_KI_SE]]: Dikise: Dikise, personal name, Hurrian tagiše 'beauty'. Hurrian, CANDIDATE.
 
 [[wiki/names/hurrian/names/I_PA_SA_JA|I_PA_SA_JA]]: Ipšaja: Ipšaja (personal name; Hurrian hypocoristic). Hurrian, SPECULATIVE.
+
+[[wiki/names/hurrian/names/JA_TI_star321|JA_TI_star321]]: yā Tiṯub[a]: O Teššub! (vocative yā + the Hurrian storm god), restored JA-TI-ZU-[PA]. Hurrian, SPECULATIVE.
 
 [[wiki/names/hurrian/names/KA_KI|KA_KI]]: Kakki: Kakki (Hurrian personal name). Hurrian, SPECULATIVE.
 

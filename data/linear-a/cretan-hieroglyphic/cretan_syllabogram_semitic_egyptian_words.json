@@ -179,7 +179,7 @@
       "note": "Only if the robed figure is a woman."
     },
     "005": {
-      "label": "spined oval with side strokes (leaf or eye)",
+      "label": "lashed almond eye with concentric iris & pupil (simplified spined oval on clay)",
       "value": null,
       "tier": null,
       "kind": "unsure",
@@ -409,7 +409,7 @@
       "note": ""
     },
     "010": {
-      "label": "curved stroke; bold form kinked S",
+      "label": "leg (curved stroke in Douros; bold form kinked S)",
       "value": "ri",
       "tier": "SPECULATIVE",
       "kind": "unsure",
@@ -759,7 +759,7 @@
       "note": "As 012."
     },
     "018": {
-      "label": "animal head in profile with pointed ear (feline/canid)",
+      "label": "canid or feline head with protruding tongue",
       "value": null,
       "tier": null,
       "kind": "unsure",
@@ -1108,7 +1108,7 @@
       "note": "One impression only. Egyptian nht 'sycamore fig' shares n; the Semitic fig words begin with t and b."
     },
     "025": {
-      "label": "leafy branch",
+      "label": "single upright leafy branch / stalk",
       "value": "te",
       "tier": "SPECULATIVE",
       "kind": "picture",
@@ -1200,7 +1200,7 @@
       "note": "One impression only."
     },
     "027": {
-      "label": "bent leafy spray / branch",
+      "label": "angled leafy spray / plant branch",
       "value": "da",
       "tier": "SPECULATIVE",
       "kind": "picture",
@@ -1514,7 +1514,7 @@
       "note": "*tall- 'hill, mound' gives ta, but the ordinary words for mountain begin otherwise. Egyptian ḏw 'mountain' has a dental (Coptic toou)."
     },
     "035": {
-      "label": "open rectilinear spiral / meander",
+      "label": "open rectilinear spiral / square meander",
       "value": "su",
       "tier": "SPECULATIVE",
       "kind": "unsure",
@@ -1606,7 +1606,7 @@
       "note": "Gate/doorway (Egyptian O32 𓊀 sbꜣ alongside rwt/ꜥrrwt); K2 emblematic formula-bound sign (cf. AH A239 PORTA2)."
     },
     "037": {
-      "label": "domed shrine / hut",
+      "label": "peaked / gabled hut or shrine",
       "value": "wa",
       "tier": "SPECULATIVE",
       "kind": "picture",
@@ -1670,7 +1670,7 @@
       "note": "A barred rectangle (CFM 2024 Table 7.2 referent blank). The hand word *yad-, sought under an earlier picture, names nothing here; Evans's old 'gate/door' reading (CFM 2024 p. 78; *bāb-/*dal-t-/ꜥꜣ/sbꜣ) also gives no j-."
     },
     "039": {
-      "label": "cross-hatched vertical strip / ladder",
+      "label": "tall vertical cross-hatched lattice / stacked-X panel",
       "value": null,
       "tier": null,
       "kind": "unsure",
@@ -1753,7 +1753,7 @@
       "note": ""
     },
     "041": {
-      "label": "frame with diagonal, fringe below",
+      "label": "fringed rectangular frame with diagonal (textile/banner)",
       "value": null,
       "tier": null,
       "kind": "unsure",
@@ -2157,7 +2157,7 @@
       "note": "One impression only."
     },
     "049": {
-      "label": "upright stem with two drooping arms",
+      "label": "arrow-like stem with drooping arms",
       "value": "ti",
       "tier": "SPECULATIVE",
       "kind": "unsure",
@@ -2305,7 +2305,7 @@
       "note": "The cup words begin with k. Hebrew nēbel shares n and its vowel, but it is a storage jar or skin, not a stemmed cup. The Egyptian cup word is ꜥj."
     },
     "053": {
-      "label": "two-handled jug / amphora",
+      "label": "one-handled spouted jug",
       "value": null,
       "tier": null,
       "kind": "picture",
@@ -2351,7 +2351,7 @@
       "note": ""
     },
     "054": {
-      "label": "ewer / spouted pitcher with handle",
+      "label": "two-handled jug",
       "value": "ma",
       "tier": "CANDIDATE",
       "kind": "picture",
@@ -2407,7 +2407,7 @@
       "note": "Only if the motif is a lyre."
     },
     "056": {
-      "label": "handled vessel / pot",
+      "label": "flared-neck flask / cylindrical jar",
       "value": "du",
       "tier": "CANDIDATE",
       "kind": "picture",
@@ -2776,7 +2776,7 @@
       "note": "Merged into 068 in FMV 2021 (see 068 for feather/ear-of-grain words)."
     },
     "068": {
-      "label": "herringbone / feathered vertical",
+      "label": "feathered double-stem / parallel fronded vertical",
       "value": null,
       "tier": null,
       "kind": "unsure",
@@ -2897,7 +2897,7 @@
       "note": "The Semitic and the Egyptian word for water both begin with m. The value ma is on file for 054."
     },
     "072": {
-      "label": "triangle",
+      "label": "open triangle / wedge (△/▽)",
       "value": null,
       "tier": null,
       "kind": "abstract",
@@ -3008,7 +3008,7 @@
       "note": "Attested on 3 seals only (CFM 2024 p. 159; Table 7.2 referent blank). Note visual mismatch: the CHIC/Douros glyph is a solid rectangular block with a diagonal top-left stem (cf. Egyptian O39 𓊌 ḏb.t brick/ingot or Semitic *labint-), not an arched dome."
     },
     "077": {
-      "label": "trefoil / cluster of three circles",
+      "label": "pomegranate (paired dotted/seeded lobes / twin hanging fruits)",
       "value": "ru",
       "tier": "CANDIDATE",
       "kind": "unsure",

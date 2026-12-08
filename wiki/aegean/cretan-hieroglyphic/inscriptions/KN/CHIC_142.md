@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-11T18:48:41Z
 ---
 
 # CHIC_142—Nodule #142
@@ -47,7 +47,13 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_018|CH_018]] (animal head in profile with pointed ear (feline/canid)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_039|CH_039]] (tall vertical cross-hatched lattice / stacked-X panel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_018|CH_018]] (canid or feline head with protruding tongue), [[wiki/aegean/cretan-hieroglyphic/signs/CH_039|CH_039]] (tall vertical cross-hatched lattice / stacked-X panel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)).
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/018_DI\|&#91;018&#93;-DI-Ṯ]] | `018-039-005` | Tier 0 (UNASSIGNED) | unassigned group of a seal impressed twice on the Knossos nodule CHIC_142 |
 
 ## Apparatus
 

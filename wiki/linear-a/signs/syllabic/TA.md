@@ -10,7 +10,7 @@ sign_number: "AB59"
 status: "conventional"
 value: "ta"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-11T18:10:16Z
 ---
 
 # TA
@@ -77,7 +77,7 @@ Davis makes voicing allophonic in Minoan stops, present 'conditionally or option
 | [[wiki/linear-a/words/I/I_NA_TA_I_ZU_DI_SI_KA\|I-NA-TA-I-ZU-DI-SI-KA]] | ʿInatī ṯudī-šiqā | SPECULATIVE |
 | [[wiki/linear-a/words/I/I_TA_JA\|I-TA-JA]] | ʾIttaya | SPECULATIVE |
 | [[wiki/linear-a/words/I/I_ZU_RI_NI_TA\|I-ZU-RI-NI-TA]] | ʾi-ṯawrīnīta | CANDIDATE |
-| [[wiki/linear-a/words/J/JA_TA_I_star301_U_JA\|JA-TA-I-\*301-U-JA]] | yatainawuya | CANDIDATE |
+| [[wiki/linear-a/words/J/JA_TA_I_star301_U_JA\|JA-TA-I-\*301-U-JA]] | yatainawaya | CANDIDATE |
 | [[wiki/linear-a/words/J/JE_TA_NA\|JE-TA-NA]] | Yatana | PROBABLE |
 | [[wiki/linear-a/words/K/KA_TA_RE\|KA-TA-RE]] | Katare | SPECULATIVE |
 | [[wiki/linear-a/words/K/KA_U_DE_TA\|KA-U-DE-TA]] | Kaw-tatta | SPECULATIVE |
@@ -89,6 +89,7 @@ Davis makes voicing allophonic in Minoan stops, present 'conditionally or option
 | [[wiki/linear-a/words/M/MA_KA_I_TA\|MA-KA-I-TA]] | Makīt | SPECULATIVE |
 | [[wiki/linear-a/words/M/MI_RU_TA_RA_RE\|MI-RU-TA-RA-RE]] | Mīru-darār | SPECULATIVE |
 | [[wiki/linear-a/words/M/MI_TA\|MI-TA]] | mitta | CANDIDATE |
+| [[wiki/linear-a/words/O/O_TA_NI_ZA_SE\|O-TA-NI-ZA-SE]] | Utanizza-se | SPECULATIVE |
 | [[wiki/linear-a/words/O/OLE_plus_TA\|OLE+TA]] | ṭābu | CANDIDATE |
 | [[wiki/linear-a/words/P/PA_JA_TA\|PA-JA-TA]] | bayta | SPECULATIVE |
 | [[wiki/linear-a/words/P/PA_TA_DA\|PA-TA-DA]] | Patada | CANDIDATE |

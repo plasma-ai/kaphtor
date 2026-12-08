@@ -8,7 +8,7 @@ form: "RO-KE"
 reading: "rōqēaḥ"
 attestations: ["HT98a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # RO-KE
@@ -40,7 +40,7 @@ HT 98a .4 RO-KE ½, whole and undotted, between TE-\*301 ¾ and KA-RI-\*310-I ¼
 
 ## As a name
 
-HT 98a .4 RO-KE ½, in a list of fractional issues (GORILA I 161). Ugarit rqḥ 'perfumer' (DULAT 734). See the lexicon entry. Rival: rōkēl 'trader, merchant'.
+HT 98a .4 RO-KE ½, in a list of fractional issues (GORILA I 161). Ugarit rqḥ 'perfumer' (DULAT 734). Rival: rōkēl 'trader, merchant'.
 
 ## Cognates
 

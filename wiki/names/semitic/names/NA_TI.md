@@ -8,7 +8,7 @@ form: "NA-TI"
 reading: "naṭʿ"
 attestations: ["HT97a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # NA-TI
@@ -40,7 +40,7 @@ HT 97a .4 NA-TI 4, both signs whole and undotted, between DI 4 and MA-DI 5 (GORI
 
 ## As a name
 
-HT 97a .4 NA-TI 4, whole, between DI 4 and MA-DI 5 (GORILA I 159), among men counted by place. naṭʿ 'plantation': Hebrew neṭaʿ, and the town Nəṭāʿîm (1 Chr 4:23; HALOT 694). See the lexicon entry.
+HT 97a .4 NA-TI 4, whole, between DI 4 and MA-DI 5 (GORILA I 159), among men counted by place. naṭʿ 'plantation': Hebrew neṭaʿ, and the town Nəṭāʿîm (1 Chr 4:23; HALOT 694).
 
 ## Cognates
 

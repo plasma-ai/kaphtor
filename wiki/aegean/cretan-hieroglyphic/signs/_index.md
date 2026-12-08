@@ -2,7 +2,7 @@
 name: wiki/aegean/cretan-hieroglyphic/signs
 desc: "All 129 Cretan Hieroglyphic signs (CH_001–CH_309) with CHIC p. 17 visual labels, G-series PUA codepoints, corpus distributions, and attesting inscriptions."
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-11T18:48:41Z
 ---
 
 # wiki/aegean/cretan-hieroglyphic/signs
@@ -43,7 +43,7 @@ updated: 2026-12-07T22:45:49Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_017|CH_017]]: Cretan Hieroglyphic sign CH_017 (animal head in profile), CHIC G-series PUA U+F20FC; 6 corpus occurrences.
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_018|CH_018]]: Cretan Hieroglyphic sign CH_018 (animal head in profile with pointed ear (feline/canid)), CHIC G-series PUA U+F20FE; 14 corpus occurrences.
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_018|CH_018]]: Cretan Hieroglyphic sign CH_018 (canid or feline head with protruding tongue), CHIC G-series PUA U+F20FE; 14 corpus occurrences.
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]]: Cretan Hieroglyphic sign CH_019 (forked Y), CHIC G-series PUA U+F2100; 64 corpus occurrences.
 
@@ -113,9 +113,9 @@ updated: 2026-12-07T22:45:49Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_052|CH_052]]: Cretan Hieroglyphic sign CH_052 (stemmed cup), CHIC G-series PUA U+F2139; 13 corpus occurrences.
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_053|CH_053]]: Cretan Hieroglyphic sign CH_053 (two-handled jug / amphora), CHIC G-series PUA U+F213B; 14 corpus occurrences.
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_053|CH_053]]: Cretan Hieroglyphic sign CH_053 (one-handled spouted jug), CHIC G-series PUA U+F213B; 14 corpus occurrences.
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_054|CH_054]]: Cretan Hieroglyphic sign CH_054 (frontal feline / cat mask), CHIC G-series PUA U+F213D; 23 corpus occurrences.
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_054|CH_054]]: Cretan Hieroglyphic sign CH_054 (two-handled jug), CHIC G-series PUA U+F213D; 23 corpus occurrences.
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_055|CH_055]]: Cretan Hieroglyphic sign CH_055 (horned/winged motif or lyre), CHIC G-series PUA U+F213F; 6 corpus occurrences.
 

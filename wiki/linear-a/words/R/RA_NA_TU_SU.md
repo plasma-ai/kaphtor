@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.25
 reading: "Rannatušu"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # RA-NA-TU-SU
@@ -81,6 +81,6 @@ di Mino; Lane; BDB; DULAT; Huehnergard 2019
 
 ### Note
 
-PK 1 .6, one word, written with its 1 and the next NI over an erasure (GORILA I 281). rannat- 'ringing cry' + -šu 'his': Arabic rannah 'a cry, in joy or sorrow' (Lane 1164), Hebrew rinnāh, with suffixes rinnātî, rinnātām (BDB 943), and the name Rinnāh (1 Chr 4:20). Rival: two names, RA-NA and TU-SU (cf. TU-SU on .6–7). See the lexicon entry.
+PK 1 .6, one word, written with its 1 and the next NI over an erasure (GORILA I 281). rannat- 'ringing cry' + -šu 'his': Arabic rannah 'a cry, in joy or sorrow' (Lane 1164), Hebrew rinnāh, with suffixes rinnātî, rinnātām (BDB 943), and the name Rinnāh (1 Chr 4:20). Rival: two names, RA-NA and TU-SU (cf. TU-SU on .6–7).
 
 <!-- END kaphtor:record -->

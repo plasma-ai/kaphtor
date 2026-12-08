@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "Dawana"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # *305-WA-NA
@@ -78,6 +78,6 @@ di Mino; DMic I; Watson 2016
 
 ### Note
 
-ZA 6a .1 \*305-WA-NA \*171 19, the first entry (GORILA III 157). Linear B da-wa-no, a man's name at Knossos, written da-wa-no \*150 29 on KN Mc 4454.A (DMic I 159); language unknown. See the lexicon entry.
+ZA 6a .1 \*305-WA-NA \*171 19, the first entry (GORILA III 157). Linear B da-wa-no, a man's name at Knossos, written da-wa-no \*150 29 on KN Mc 4454.A (DMic I 159); language unknown.
 
 <!-- END kaphtor:record -->

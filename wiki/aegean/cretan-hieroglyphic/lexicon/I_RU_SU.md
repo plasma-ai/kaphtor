@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/I_RU_SU
 title: "I*-RU-SU (011-077-034)"
-desc: "Cretan Hieroglyphic word I*-RU-SU [011-077-034], Tier 1 SPECULATIVE: cultivated plot or tenant-farmer allotment (paired on verso with botanical logogram *174 1)."
+desc: "Cretan Hieroglyphic word I*-RU-SU [011-077-034], Tier 1 SPECULATIVE: tenant farmer, cultivator."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
 form: "I*-RU-SU"
 tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.3
-reading: "erēšu / irrīšu"
+reading: "irrīšu"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-07T17:00:05Z
-updated: 2026-12-07T17:00:05Z
+updated: 2026-12-09T20:12:21Z
 ---
 
 # I*-RU-SU (011-077-034)
@@ -30,29 +30,27 @@ updated: 2026-12-07T17:00:05Z
 | Headword | I\*-RU-SU |
 | CH sequence | `011-077-034` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_011\|CH_011]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_077\|CH_077]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_034\|CH_034]]) |
 | Sign-value basis | 011=i SPECULATIVE; 077=ru PROBABLE; 034=su CANDIDATE |
-| Proposed reading | erēšu / irrīšu |
-| Meaning | cultivated plot or tenant-farmer allotment (paired on verso with botanical logogram \*174 1) |
-| Root | ḥ-r-ṯ / ʾ-r-š |
+| Proposed reading | irrīšu |
+| Meaning | tenant farmer, cultivator |
+| Root | ḥ-r-ṯ |
+| Proto-Semitic | \*ḥVruṯ- (ID 1561) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
 | Semantic field | botanical / agricultural |
-| Language layer / family | Semitic / Pre-Greek (debated) / Semitic / Pre-Greek rival |
+| Language layer / family | Semitic / Semitic |
 
 ## Cognates & primary sources
 
 | Language | Citation |
 |---|---|
-| Akkadian | erēšu B 'to seed, plant, cultivate' (OAkk.–OB preterite īruš) and errēšu (irrīšu) 'tenant farmer, cultivator' (CAD E 285, 304–305) |
-| Ugaritic | ḥrṯ 'to plough, cultivate; ploughman' (DULAT 367); ỉrš 'demand, requisition' (DULAT 105); ảrz 'cedar' (DULAT 109) |
-| Pre-Greek | Greek ἶρις 'rainbow; purple iris, sword-lily' (Beekes 2014, 48; EDG 598; Furnée 1972, 356) |
+| Akkadian | erēšu B 'to seed, cultivate' (CAD E 285) and errēšu (irrīšu) 'tenant farmer, cultivator' (CAD E 304) |
+| Ugaritic | /ḥ-r-ṯ/ 'to plough, till, farm the land' (DULAT 367) |
 
 ## Symmetric multi-family rivals
 
 | Family | Assessment |
 |---|---|
-| Luwian | \*harsa- 'harsi-bread', \*harsi- 'pithos', \*alass(i/a)- |
-| Hurrian | Personal name Arrasu (Nuzi) |
-| Egyptian | rs 'to be awake', rš 'joy' |
-| Hattic | ariša (divine epithet) |
+| Luwian | harsi- 'pithos' (ACLT s.v.) |
+| Egyptian | rs 'to wake' (Wb 2, 449.8–451.12) |
 
 ## Attestations
 
@@ -62,6 +60,6 @@ updated: 2026-12-07T17:00:05Z
 
 ## Notes
 
-Knossos clay medallion CHIC_045, face a (X 011-077-034, HM 1280, CHIC 1996, 97), paired on face b with the sole attestation of botanical logogram \*174 (counted 1). Matches Akkadian erēšu B 'to seed, cultivate' and errēšu (irrīšu) 'tenant farmer' (CAD E 285, 304–305; compare Ugaritic ḥrṯ, DULAT 367). Rival: Pre-Greek ἶρις 'purple iris, sword-lily' (Beekes 2014, 48; EDG 598). One attestation.
+Face a of the Knossos medallion CHIC_045, X i\*-ru-su, with \*174 1 on face b, the sole \*174 (HM 1280; CHIC 1996, 97). CHIC finds the syllabogram 031 a less likely reading of face b, which "n'est pas la suite directe de a". Rival: ἶρις 'rainbow', also 'sword-lily' (Beekes 2014, 48; 2010, 598; Furnée 1972, 356).
 
 <!-- END kaphtor:record -->

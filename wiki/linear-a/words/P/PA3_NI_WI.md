@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "bānīy"
 attestations: ["SYZa4"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # PA₃-NI-WI
@@ -82,7 +82,7 @@ di Mino
 
 ### Note
 
-SY Za 4. See the lexicon entry. One witness.
+SY Za 4. One witness.
 
 ### Co-occurring lexicon words
 

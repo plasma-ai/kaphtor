@@ -9,7 +9,7 @@ site: "Petras"
 period: "MM IIB"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-10T22:11:12Z
 ---
 
 # PE_Hh_016—PE Hh 016
@@ -54,16 +54,18 @@ updated: 2026-12-07T22:45:49Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | a: X 056-005 10 \| 062-013-057-041 20 \| 042-023-041 60 \| b: X 039-070-086 50 \| d: 025-056-005 20 |
-| Words | DU-ZA 10, \[062\]-RA-DA\*-\[041\] 20, A-RI\*-\[041\] 60, DI-NA\*-\[086\] 50, \[•\]-TE\*-TA\* 40, I\*-\[006\]-RU\*-\[033\] 64, MI\*-TE\*-\[078\]-\[•\], \[025\]-DU-ZA 20 |
-| Gloss | du-za 10 · \[062\]-ra-da\*-\[041\] 20 · a-ri\*-\[041\] 60 (3rd member of the Petras a-ri\*- paradigm) ‖ di-na\*-\[086\] 50 (alternating with Petras crescent PE_Ha_003 beta 039-070-068 di-na\*-\*28b) · \[•\]-te\*-ta\* 40 ‖ i\*-\[006\]-ru\*-\[033\] 64 · mi\*-te\*-\[078\]-\[•\] ‖ \[025\]-du-za 20 (intra-bar 025-prefixed counterpart of a1 du-za 10) |
-| Notes | Longest Petras clay bar: anchors three internal Petras archival links—intra-bar 025- prefixation (a1 du-za 10 &lt;-&gt; d \[025\]-du-za 20, while CH 029 = te occurs separately on faces b and c), cross-document 068/086 alternation (b1 039-070-086 50 &lt;-&gt; PE_Ha_003 beta 039-070-068), and the 3-way Petras a-ri\*- paradigm (with PE_Ha_003 and PE_He_006). |
+| Words | DU-Ṯ 10, \[062\]-RA-DA\*-NU\* 20, A-RI\*-NU\* 60, DI-NA\*-\*28B 50, \[•\]-TE\*-TA\* 40, I\*-QA\*-RU\*-\[033\] 64, MI\*-TE\*-\[078\]-\[•\], A₂\*-DU-Ṯ 20 |
+| Gloss | threshed grain (du-ṯ, dūṯ) 10 · \[062\]-ra-da\*-nu\* 20 · chests (a-ri\*-nu\*, ʾarānu) 60 ‖ Dīnay (di-na\*-\*28b) 50 · \[•\]-te\*-ta\* 40 ‖ i\*-qa\*-ru\*-\[033\] 64 · mi\*-te\*-\[078\]-\[•\] ‖ new (a₂\*-du-ṯ, ḥaduṯ) 20 |
+| Notes | Petras four-sided bar (Tsipopoulou and Hallager 2010, 70–71). Face b writes with 086 the group that the crescent PE Ha 003 β writes with 068 (2010, 241). The reading of face d is "reasonable" on a worn face (2010, 71). |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/DU_ZA\|DU-ZA]] | `056-005` | Tier 1 (SPECULATIVE) | enumerated bare stem (10) on Petras bar PE_Hh_016, prefixed as \[025\]-du-za (20) on face d; compares East Cretan Linear A A-DU-ZA and Semitic d-š 'to thresh' |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/025_DU_ZA\|&#91;025&#93;-DU-ZA]] | `025-056-005` | Tier 0 (UNASSIGNED) | 025-prefixed counterpart (counted 20) of bare stem du-za (counted 10) on Petras bar PE_Hh_016 |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_RI_NU\|A-RI\*-NU\*]] | `042-023-041` | Tier 1 (SPECULATIVE) | chest |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_DU\|A₂\*-DU-Ṯ]] | `025-056-005` | Tier 1 (SPECULATIVE) | new |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/DI_NA_28B\|DI-NA\*-\*28B]] | `039-070-068` | Tier 1 (SPECULATIVE) | Dīnay (personal name, an account holder) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/DU\|DU-Ṯ]] | `056-005` | Tier 1 (SPECULATIVE) | threshing, threshed grain |
 
 ## Source
 

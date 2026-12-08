@@ -8,7 +8,7 @@ form: "RI-RU-MA"
 reading: "Lirumā"
 attestations: ["HT118"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # RI-RU-MA
@@ -40,7 +40,7 @@ HT 118 .4 RI-RU-MA 10, a recipient of pigs after MA-DI, QA-QA-RU and A-RI-SU (GO
 
 ## As a name
 
-Ugaritic lrmn 'pomegranate' (DULAT 499); Middle Assyrian lurimā'u, lu-ri-ma-e (CAD L 255 f.). A man's name: Hebrew Rimmon (2 Sam 4:2), Akkadian Lu-ri-in-di-ya (HALOT 1242). See the lexicon entry.
+Ugaritic lrmn 'pomegranate' (DULAT 499); Middle Assyrian lurimā'u, lu-ri-ma-e (CAD L 255 f.). A man's name: Hebrew Rimmon (2 Sam 4:2), Akkadian Lu-ri-in-di-ya (HALOT 1242).
 
 ## Cognates
 

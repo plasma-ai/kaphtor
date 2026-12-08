@@ -12,7 +12,7 @@ confidence_score: 0.55
 reading: "ṯudira"
 attestations: ["HTWc3011", "HTWc3012"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # ZU-DI-RA
@@ -83,6 +83,6 @@ di Mino; DULAT; Laroche 1980; CAD Š/2; Monti 2017
 
 ### Note
 
-Roundels HTWc 3011 and 3012; a third reading \*79-DI-RA is HTWc 3012 again. ṯudira 'waitress, girl': Ugaritic ṯdr (DULAT 886), a Hurro-Hittite loan from šiduri 'young woman' (Laroche 1980, 229; CAD Š/2 408). Rival: the Hurrian woman's name Šituri 'Girl', ši-du-ri at Mari and ši-tu-ri at Ašnakkum (Monti 2017, 296, 373). See the lexicon entry.
+Roundels HTWc 3011 and 3012; a third reading \*79-DI-RA is HTWc 3012 again. ṯudira 'waitress, girl': Ugaritic ṯdr (DULAT 886), a Hurro-Hittite loan from šiduri 'young woman' (Laroche 1980, 229; CAD Š/2 408). Rival: the Hurrian woman's name Šituri 'Girl', ši-du-ri at Mari and ši-tu-ri at Ašnakkum (Monti 2017, 296, 373).
 
 <!-- END kaphtor:record -->

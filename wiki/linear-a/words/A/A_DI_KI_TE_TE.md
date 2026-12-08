@@ -12,7 +12,7 @@ confidence_score: 0.65
 reading: "ʾa-Diqqitet"
 attestations: ["PKZa11", "PKZa12"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # A-DI-KI-TE-TE
@@ -79,7 +79,7 @@ di Mino; Davis 2026; Pugliese Carratelli 1957; GORILA IV; Pardee 2000; DULAT; La
 
 ### Note
 
-PK Za 11 A-DI-KI-TE-TE-\[··\]-RE, one group across sides a and b, restored -\[DU-PU₂\]-RE from PK Za 15 JA-DI-KI-TE-TE-DU-PU₂-RE and PK Za 8 JA-DI-KI-TE-TE-\*307-PU₂-RE (GORILA IV 34). The Palaikastro form of JA-DI-KI-TU. See the lexicon entry. One witness.
+PK Za 11 A-DI-KI-TE-TE-\[··\]-RE, one group across sides a and b, restored -\[DU-PU₂\]-RE from PK Za 15 JA-DI-KI-TE-TE-DU-PU₂-RE and PK Za 8 JA-DI-KI-TE-TE-\*307-PU₂-RE (GORILA IV 34). The Palaikastro form of JA-DI-KI-TU. One witness.
 
 ### Co-occurring lexicon words
 

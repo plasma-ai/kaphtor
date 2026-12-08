@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "rōqēaḥ"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # RO-KE
@@ -81,7 +81,7 @@ di Mino; DULAT; GlOS 2
 
 ### Note
 
-HT 98a .4 RO-KE ½, in a list of fractional issues (GORILA I 161). Ugarit rqḥ 'perfumer' (DULAT 734). See the lexicon entry. Rival: rōkēl 'trader, merchant'.
+HT 98a .4 RO-KE ½, in a list of fractional issues (GORILA I 161). Ugarit rqḥ 'perfumer' (DULAT 734). Rival: rōkēl 'trader, merchant'.
 
 ### Co-occurring lexicon words
 

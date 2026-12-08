@@ -8,7 +8,7 @@ form: "TE-KE"
 reading: "Tegi"
 attestations: ["HT85a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # TE-KE
@@ -38,7 +38,7 @@ HT 85a .5 TE-KE 3, whole and undotted, sixth of seven entries under A-DU · \*30
 
 ## As a name
 
-HT 85a .5 TE-KE 3, after KU-ZU-NI 5 (GORILA I 131), as TE-KI follows KU-ZU-NI on HT 13. See the lexicon entry.
+HT 85a .5 TE-KE 3, after KU-ZU-NI 5 (GORILA I 131), as TE-KI follows KU-ZU-NI on HT 13.
 
 ## Cognates
 

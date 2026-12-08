@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "qāti"
 attestations: ["HT7a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T15:45:55Z
 ---
 
 # QE-TI
@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-HT 7a: QE-TI · VIR+\[?\] heads a list of five men with numbers. Akk. qātu 'list', the word that opens Old Babylonian lists before the thing listed: qāti ERÍN.ḪUN.GÁ 'list of hired men' (PBS 13 56:1), qāti ŠE 'list of barley' (CAD Q 197); so QE-TI · VIR 'list of men'. QE writes qa as in QE-SU-PU qaššāpu. HT 85a has A-DU · \*307+\*307 · VIR+\[?\] in the same slot. Cf. QẸ-TI-RA-DU · VIR+\[?\] (HT 58), in the same slot, QE dotted. Rivals: qāti 'in the charge of' (CAD Q 183, 190), where the Akkadian idiom names the holder and none follows here; a personal name, as Ebla ga-ti qāti 'hand' (Pagan 1998, row 1975). One attestation. See KA-TI.
+HT 7a: QE-TI · VIR+\[?\] heads a list of five men with numbers. Akk. qātu 'list', the word that opens Old Babylonian lists before the thing listed: qāti ERÍN.ḪUN.GÁ 'list of hired men' (PBS 13 56:1), qāti ŠE 'list of barley' (CAD Q 197); so QE-TI · VIR 'list of men'. QE writes qa as in QE-SU-PU qaššāpu. HT 85a has A-DU · \*307+\*307 · VIR+\[?\] in the same slot. Cf. QẸ-TI-RA-DU · VIR+\[?\] (HT 58), in the same slot, QE dotted. Rivals: qāti 'in the charge of' (CAD Q 183, 190), where the Akkadian idiom names the holder and none follows here; a personal name, as Ebla ga-ti qāti 'hand' (Pagan 1998, row 1975). One attestation. See KA-TI and QE-TI-RA-DU.
 
 ### Cognates
 

@@ -3,7 +3,7 @@ name: wiki/names/aegean/names
 title: "Aegean names"
 desc: "The Aegean names, one page each."
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-24T16:36:59Z
+updated: 2026-12-08T13:51:11Z
 ---
 
 # Aegean names
@@ -13,6 +13,8 @@ updated: 2026-11-24T16:36:59Z
 [[wiki/names/aegean/names/KI_DA_TA|KI_DA_TA]]: Kidata: a party receiving grain (name or place). Aegean, SPECULATIVE.
 
 [[wiki/names/aegean/names/MA_RI|MA_RI]]: Mari: Mari (place name; Linear B ma-ri). Aegean, SPECULATIVE.
+
+[[wiki/names/aegean/names/O_TA_NI_ZA_SE|O_TA_NI_ZA_SE]]: Utanizza-se: for the (men) of Itanos (gentilic with the terminative -SE). Aegean, SPECULATIVE.
 
 [[wiki/names/aegean/names/PA_I_TO|PA_I_TO]]: Paito: Phaistos (place name). Aegean, CONFIRMED.
 

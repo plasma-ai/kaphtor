@@ -8,7 +8,7 @@ form: "A-TI-KA"
 reading: "ʿAtīqa"
 attestations: ["ZAWc2"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # A-TI-KA
@@ -40,7 +40,7 @@ ZA Wc 2, a Zakros roundel: .1 A-TI-KA-A, .2 DỤ-KO-⟦MI⟧, the signs of .1 ev
 
 ## As a name
 
-First word on the roundel, before A-DU-KO 2, the numeral read by Perna and Anastasiadou over GORILA's erased MI (Anastasiadou 2026, 37–39). Ugaritic ʿtq "durable" (DULAT 189); Linear B a-ti-ka, a man at Knossos (DMic I 119). See the lexicon entry.
+First word on the roundel, before A-DU-KO 2, the numeral read by Perna and Anastasiadou over GORILA's erased MI (Anastasiadou 2026, 37–39). Ugaritic ʿtq "durable" (DULAT 189); Linear B a-ti-ka, a man at Knossos (DMic I 119).
 
 ## Cognates
 

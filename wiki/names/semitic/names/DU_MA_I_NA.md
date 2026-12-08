@@ -8,7 +8,7 @@ form: "DU-MA-I-NA"
 reading: "ḏū-maʿīna"
 attestations: ["HT123+124b"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # DU-MA-I-NA
@@ -40,7 +40,7 @@ HT 123+124b .5 DU-MA-I-NA ⅜, after SI-DU and before KU-RO 20, on a face writte
 
 ## As a name
 
-HT 123+124b .5 DU-MA-I-NA ⅜, I underdotted (GORILA I 213). ḏū-maʿīna: DU ḏū 'he of', as DU-ZU-WA, + maʿīn 'spring', Hebrew maʿyān, Syriac meʿīnā (HALOT 612); ḏāti … maʿīn (Q 23:50). Rival: a product, '(the drink) of the spring'. See the lexicon entry.
+HT 123+124b .5 DU-MA-I-NA ⅜, I underdotted (GORILA I 213). ḏū-maʿīna: DU ḏū 'he of', as DU-ZU-WA, + maʿīn 'spring', Hebrew maʿyān, Syriac meʿīnā (HALOT 612); ḏāti … maʿīn (Q 23:50). Rival: a product, '(the drink) of the spring'.
 
 ## Cognates
 

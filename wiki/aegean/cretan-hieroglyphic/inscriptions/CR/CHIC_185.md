@@ -55,14 +55,14 @@ updated: 2026-12-07T22:45:49Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: X 070-056-057-011 &gt;&lt; |
 | Words | NA\*-DU-DA\*-I\* |
-| Gloss | na\*-du-da\*-i\* (reversed i\*-da\*-du-na\*: ancestral name Ditanu, Ugaritic ddn/dtn) |
-| Notes | Known only from Chapouthier's drawing; museum attribution verified as Coll. part. ? (Dessin ÉM) on CHIC p. 218. Rival: Ugaritic dd 'beloved' (DULAT 262), or forward na\*-du-da\*-i\* comparing Ugaritic /n-d-d/ 'to go' (DULAT 611–612) and Akkadian nādu 'to praise' (CAD N/1 101). |
+| Gloss | Didānu, the deified ancestor (i\*-da\*-du-na\*, read leftward; Ugaritic dtn, ddn) |
+| Notes | Known only from Chapouthier's drawing; CHIC lists it as Coll. part. ? (Dessin ÉM) on p. 218. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/NA_DU_DA_I\|NA\*-DU-DA\*-I\*]] | `070-056-057-011` | Tier 1 (SPECULATIVE) | Ditanu (ancestral name, under reversed reading i\*-da\*-du-na\*) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/NA_DU_DA_I\|NA\*-DU-DA\*-I\*]] | `070-056-057-011` | Tier 1 (SPECULATIVE) | Didānu, mythical ancestor of Ugarit's dynasty (personal name) |
 
 ## Apparatus
 

@@ -2,13 +2,13 @@
 name: wiki/names/semitic/names/RA
 title: "RA"
 desc: "rabbat: the Lady: rabbat written by its first sign. Semitic, SPECULATIVE."
-tags: ["names", "title", "semitic"]
+tags: ["names", "divine-name", "semitic"]
 kind: "name"
 form: "RA"
 reading: "rabbat"
 attestations: ["KH47"]
 created: 2026-11-24T04:22:03Z
-updated: 2026-11-24T04:22:03Z
+updated: 2026-12-08T13:54:10Z
 ---
 
 # RA
@@ -23,14 +23,14 @@ updated: 2026-11-24T04:22:03Z
 
 | Field | Value |
 |---|---|
-| Kind | [[wiki/names/guide/kinds/titles\|Title]] |
+| Kind | [[wiki/names/guide/kinds/gods\|Divine name]] |
 | Reading | rabbat |
 | Meaning | the Lady: rabbat written by its first sign |
 | Language layer | [[wiki/names/semitic/_index\|Semitic]] |
 | Root | [[wiki/names/semitic/roots/rabb-great\|\*rabb- 'great']] |
 | Proto-Semitic | \*rabb- (#2477) |
 | Reading's standing | SPECULATIVE |
-| Standing as a title | SPECULATIVE |
+| Standing as a divine name | SPECULATIVE |
 | Standing of the layer | SPECULATIVE (lexicon_reading) |
 | Source | di Mino; DULAT; Krahmalkov |
 

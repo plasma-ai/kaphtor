@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-10T22:11:12Z
 ---
 
 # CHIC_059—Four-sided bar #059
@@ -59,10 +59,11 @@ updated: 2026-12-07T22:45:49Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/PA_TA\|PA\*-TA\*]] | `072-049` | Tier 0 (UNASSIGNED) | unassigned Knossos clay-bar accounting header (counted 11 on CHIC_059 and 1 before fractional sum on CHIC_065) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/RE_021_T\|RE-&#91;021&#93;-T\*]] | `031-021-061` | Tier 0 (UNASSIGNED) | recurring four-document administrative and seal title across Knossos, Malia, and Petras |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_ZA\|&#91;044&#93;-ZA]] | `044-005` | Tier 0 (UNASSIGNED) | palatial hard-stone seal and clay-sealing formula |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/PA_TA\|PA\*-TA\*]] | `072-049` | Tier 1 (SPECULATIVE) | piece of bread |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/028_TE_PU\|&#91;028&#93;-TE\*-PU\*]] | `028-029-002` | Tier 0 (UNASSIGNED) | unassigned group on face bA of the Knossos bar CHIC_059 |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/RE_PU_TA\|RE-PU₂\*-TA₂\*]] | `031-021-061` | Tier 1 (SPECULATIVE) | Majesty, Ladyship (title) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | unassigned group of the seals and the Knossos accounts; on the bar CHIC_056 it stands beside each amount at about a tenth of it |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044\|&#91;044&#93;-Ṯ]] | `044-005` | Tier 0 (UNASSIGNED) | unassigned group of the seals and sealings, counted 40\[ on the Knossos bar CHIC_059 |
 
 ## Apparatus
 

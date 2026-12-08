@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "ḏātu"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # DA-TU
@@ -81,7 +81,7 @@ di Mino; DULAT; Lane; Sabaweb; CAD D
 
 ### Note
 
-HT 123+124a .6 DA-TU OLIV 15, the fourth olive-and-oil holder (GORILA I 211). ḏātu: the feminine of ḏū 'he of', Ugaritic dt (DULAT 252), Arabic ḏātu (Lane 984), Sabaic PNf ḏt + clan name (Sabaweb lemma 1281). Rival: daṯʾu 'spring pasture' (CAD D 163–164). See the lexicon entry.
+HT 123+124a .6 DA-TU OLIV 15, the fourth olive-and-oil holder (GORILA I 211). ḏātu: the feminine of ḏū 'he of', Ugaritic dt (DULAT 252), Arabic ḏātu (Lane 984), Sabaic PNf ḏt + clan name (Sabaweb lemma 1281). Rival: daṯʾu 'spring pasture' (CAD D 163–164).
 
 ### Co-occurring lexicon words
 

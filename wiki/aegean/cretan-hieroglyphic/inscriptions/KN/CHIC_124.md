@@ -56,14 +56,14 @@ updated: 2026-12-07T22:45:49Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | a: X 040-029-029 &gt;&lt; |
 | Words | MI\*-TE\*-TE\* |
-| Gloss | mi\*-te\*-te\* (middatu, 'dry-grain capacity unit or measured ration') |
-| Notes | Initial cross X stands directly beside ship sign 040 on HM 206, fixing reading direction 040-029-029 despite &gt;&lt;; CMS reference corrected from shifted CMS II, 8, 84 to CMS II, 8, 89 per CHIC p. 186. |
+| Gloss | mi\*-te\*-te\* (middatu, 'measure') |
+| Notes | CHIC leaves the direction open (&gt;&lt;); the reading starts from the cross X, beside 040. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/MI_TE_TE\|MI\*-TE\*-TE\*]] | `040-029-029` | Tier 1 (SPECULATIVE) | dry-grain capacity unit or measured ration |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/MI_TE_TE\|MI\*-TE\*-TE\*]] | `040-029-029` | Tier 1 (SPECULATIVE) | measure |
 
 ## Apparatus
 

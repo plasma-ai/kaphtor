@@ -8,7 +8,7 @@ form: "PA-JA"
 reading: "Pay"
 attestations: ["HT41a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # PA-JA
@@ -38,7 +38,7 @@ HT 41a .4 MI-DA-NI · PA-JA 2 and two fraction signs, both signs whole and undot
 
 ## As a name
 
-Egyptian Pꜣjj, the first element of PA-JA-RE, a common name under Thutmose III and Amenhotep II (PNM v6). Rival: a Semitic hypocoristic. See the lexicon entry.
+Egyptian Pꜣjj, the first element of PA-JA-RE, a common name under Thutmose III and Amenhotep II (PNM v6). Rival: a Semitic hypocoristic.
 
 ## Cognates
 

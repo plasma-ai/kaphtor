@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-11T18:21:04Z
 ---
 
 # CHIC_063—Four-sided bar #063
@@ -52,13 +52,24 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_006|CH_006]] (toothed bar over forked legs), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (paired lobes on a stem), [[wiki/aegean/cretan-hieroglyphic/signs/CH_041|CH_041]] (fringed rectangular frame with diagonal (textile/banner)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_053|CH_053]] (two-handled jug / amphora), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_006|CH_006]] (toothed bar over forked legs), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (paired lobes on a stem), [[wiki/aegean/cretan-hieroglyphic/signs/CH_041|CH_041]] (fringed rectangular frame with diagonal (textile/banner)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_053|CH_053]] (one-handled spouted jug), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | a1: \]006-057-092 \| 105\[ &gt;&lt; \| a2: \]041-006 3 \| 044-049\[ \| b1: \]057-053 20\[ \]\|\[ \]049-061 20\[ &gt;&lt; \| d2: \]053-006\[ &gt;&lt; |
+| Words | \]QA\*-DA\*-RU 105\[, \]NU\*-QA\* 3, \[044\]-TA\*\[, \]DA\*-SI\* 20\[, \]TA\*-TA₂\* 20\[, \]SI\*-QA\*\[ |
+| Gloss | \]pots (qa\*-da\*-ru, qadr-) 105\[ ‖ \]nu\*-qa\* 3 · \[044\]-ta\*\[ ‖ \]da\*-si\* 20\[ · \]ta\*-ta₂\* 20\[ ‖ \]si\*-qa\*\[ |
+| Notes | Knossos four-sided clay bar (HM 1302; CHIC 1996, 117), broken at both ends. CHIC rejects Bennett's join with CHIC_062 and notes serious doubts about the direction of a1 and b1, and a trace before \]006-057-092. The pots are counted as su-pu\* and ka-pu\*-ta₂\* are counted on the bars CHIC_058 and CHIC_112. 006 = qa is still to be tested against the groups with 062 and 033. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/QA_DA_RU\|QA\*-DA\*-RU]] | `006-057-092` | Tier 1 (SPECULATIVE) | pot, round-bottomed bowl |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | unassigned group of the seals and the Knossos accounts; on the bar CHIC_056 it stands beside each amount at about a tenth of it |
 
 ## Apparatus
 

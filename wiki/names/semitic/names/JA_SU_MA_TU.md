@@ -8,7 +8,7 @@ form: "JA-SU-MA-TU"
 reading: "yā Šumāt"
 attestations: ["SYZa2"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # JA-SU-MA-TU
@@ -40,7 +40,7 @@ JA SU-MA-TU: JA is the vocative yā, as JA-DI-KI-TU /yā Diqqitu/ in the same fo
 
 ## As a name
 
-SY Za 2 JA-SU-MA-TU-OLIV 1, after A-TA-I-\*301-WA-JA. See the lexicon entry. One witness.
+SY Za 2 JA-SU-MA-TU-OLIV 1, after A-TA-I-\*301-WA-JA. One witness.
 
 ## Cognates
 

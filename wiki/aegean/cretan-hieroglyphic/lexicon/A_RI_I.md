@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/A_RI_I
 title: "A-RI*-I* (042-023-011)"
-desc: "Cretan Hieroglyphic word A-RI*-I* [042-023-011], Tier 1 SPECULATIVE: clay-archive entry in the a-…-i frame (Petras nodule PE_Ha_003)."
+desc: "Cretan Hieroglyphic word A-RI*-I* [042-023-011], Tier 1 SPECULATIVE: kinsman, companion."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
 form: "A-RI*-I*"
 tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.3
-reading: "ʾarī / *harr-ī"
+reading: "ʾarī"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-03T00:51:40Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-09T20:12:21Z
 ---
 
 # A-RI*-I* (042-023-011)
@@ -30,30 +30,25 @@ updated: 2026-12-07T03:27:58Z
 | Headword | A-RI\*-I\* |
 | CH sequence | `042-023-011` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_042\|CH_042]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_023\|CH_023]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_011\|CH_011]]) |
 | Sign-value basis | 042=a PROBABLE; 023=ri SPECULATIVE; 011=i SPECULATIVE |
-| Proposed reading | ʾarī / \*harr-ī |
-| Meaning | clay-archive entry in the a-…-i frame (Petras nodule PE_Ha_003) |
-| Root | ʾ-r-y / h-r |
+| Proposed reading | ʾarī |
+| Meaning | kinsman, companion |
+| Root | ʾ-r-y |
+| Proto-Semitic | \*ʾary- (ID 1348) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
-| Semantic field | administrative |
-| Language layer / family | Semitic / Aegean / Unassigned |
+| Semantic field | personnel |
+| Language layer / family | Semitic / Semitic |
 
 ## Cognates & primary sources
 
 | Language | Citation |
 |---|---|
-| Ugaritic | ảry (I) 'fellow, friend, kin' (DULAT 108) or hr (I) 'mountain' (DULAT 341) + -ī nisba/genitive |
-| Linear A | Compare PH 6 A-RI refrain |
+| Ugaritic | ảry (I) 'fellow, friend, kin' (DULAT 108) |
 
 ## Symmetric multi-family rivals
 
 | Family | Assessment |
 |---|---|
-| Luwian | Compare \*ari- |
-| Hurrian/Egyptian | No exact matches |
-
-## Linear A parallels
-
-[[wiki/linear-a/inscriptions/PH/PH/PH6|PH6]] ([[wiki/linear-a/words/A/A_RI|A-RI]] stem).
+| Hurrian | ar- 'to give' (Laroche 1980, 52) |
 
 ## Attestations
 
@@ -63,6 +58,6 @@ updated: 2026-12-07T03:27:58Z
 
 ## Notes
 
-Petras clay nodule PE_Ha_003, face c (042-023-011). Stands in the clay-only 042-…-011 (a-…-i) frame and forms a minimal pair with Petras medallion PE_He_006 (042-023-049 a-ri\*-ta\*). One attestation.
+Petras crescent PE Ha 003, face γ (Tsipopoulou and Hallager 2010, 84); β reads di-na\*-\*28b (Dīnay), δ \[•\]-re-di-\[•\]. The Petras medallion PE He 006 has the feminine a-ri\*-ta\*. Rival: harrī 'mountain of', as Linear A A-RI (PH 6).
 
 <!-- END kaphtor:record -->

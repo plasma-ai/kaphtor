@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/I_JA_TE
 title: "I*-JA-TE* (011-038-029)"
-desc: "Cretan Hieroglyphic word I*-JA-TE* [011-038-029], Tier 1 SPECULATIVE: matches Linear A I-JA-TE (PH Zb 4)."
+desc: "Cretan Hieroglyphic word I*-JA-TE* [011-038-029], Tier 1 SPECULATIVE: island."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
 form: "I*-JA-TE*"
 tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.3
-reading: "ʾiyyate / *ḥyt"
+reading: "ʾiyyate"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-03T00:51:40Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-09T20:12:21Z
 ---
 
 # I*-JA-TE* (011-038-029)
@@ -30,9 +30,9 @@ updated: 2026-12-07T03:27:58Z
 | Headword | I\*-JA-TE\* |
 | CH sequence | `011-038-029` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_011\|CH_011]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_038\|CH_038]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_029\|CH_029]]) |
 | Sign-value basis | 011=i SPECULATIVE; 038=ja PROBABLE; 029=te SPECULATIVE |
-| Proposed reading | ʾiyyate / \*ḥyt |
-| Meaning | matches Linear A I-JA-TE (PH Zb 4) |
-| Root | ʾ-y / ḥ-y |
+| Proposed reading | ʾiyyate |
+| Meaning | island |
+| Root | ʾ-y |
 | Proto-Semitic | \*ʾVy- (ID K0604) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
 | Semantic field | place_or_institution |
@@ -42,18 +42,11 @@ updated: 2026-12-07T03:27:58Z
 
 | Language | Citation |
 |---|---|
-| Linear A | I-JA-TE on Phaistos clay vessel PH Zb 4 (SI-MA · I-JA-TE, 'island' genitive with -i written by E-series sign) |
-| Ugaritic | ḥyt 'life' (DULAT 377) / hyt (3-cons match) |
-
-## Symmetric multi-family rivals
-
-| Family | Assessment |
-|---|---|
-| Luwian/Hurrian/Egyptian | No exact matches |
+| Hebrew | ʾî 'coast, island' (HALOT 38) |
 
 ## Linear A parallels
 
-[[wiki/linear-a/inscriptions/PH/PHZb/PHZb4|PHZb4]].
+[[wiki/linear-a/words/I/I_JA_TE|I-JA-TE]] 'island' ([[wiki/linear-a/inscriptions/PH/PHZb/PHZb4|PH Zb 4]]).
 
 ## Attestations
 
@@ -63,6 +56,6 @@ updated: 2026-12-07T03:27:58Z
 
 ## Notes
 
-Malia document CHIC_072 (011-038-029): exact three-syllable match to Linear A PH Zb 4 I-JA-TE (read as 'island' or Semitic ḥyt 'life' in the Linear A lexicon). One attestation.
+Sole legend of the Malia Quartier Mu medallion CHIC_072, face a, with face b blank; CHIC dots the last sign and finds 030 "moins vraisemblable" (CHIC 1996, 129). Linear A I-JA-TE (PH Zb 4) is the same word. Rival: ḥyt 'life' (DULAT 377).
 
 <!-- END kaphtor:record -->

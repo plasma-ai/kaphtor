@@ -59,17 +59,18 @@ updated: 2026-12-07T22:45:49Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | r.A: 073-049-013 \| v.A: X 008-019-013 \| |
-| Words | KU-TA\*-RA, TI\*-DA\*-DU, I\*-SA-RA |
-| Gloss | ku-ta\*-ra (u-grade partner of CHIC_312 ka-ta\*-ra: syllabic Ug. ku-šar-ru / Kothar kṯr / guild ktr) \| ti\*-da\*-du \| i\*-sa-ra (Eblaite VE 1119 i-sa-lum /yišārum/, DULAT 973 yšr 'upright, proper'; LA I-MI-SA-RA) \| \]300 |
-| Notes | Malia Palace clay tablet pairing ku-ta\*-ra (u-grade partner of Xida prism CHIC_312) with crisp verso i\*-sa-ra; shares ku-ta\*-ra and ti\*-da\*-du with twin tablet CHIC_119 and uses Linear A circle-100 numerals (\]300). |
+| Words | KU-TA\*-RA, JA-RE-A₂\*, TI\*-DA\*-DU, I\*-SA-RA |
+| Gloss | members of the kutturu (ku-ta\*-ra, kuttur-) \| fine barley (ja-re-a₂\*, yaraḫ-) 100\[ \| sixth (ti\*-da\*-du, ṯidṯu) \| upright (i\*-sa-ra, yišāru) \| \]300 |
+| Notes | Malia Palace tablet (HM 1379; CHIC 1996, 174–175). The tablet CHIC_119 also has ku-ta\*-ra and ti\*-da\*-du. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/I_SA_RA\|I\*-SA-RA]] | `008-019-013` | Tier 1 (SPECULATIVE) | upright, straight, or personal name Yišāru |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/KU_TA_RA\|KU-TA\*-RA]] | `073-049-013` | Tier 1 (SPECULATIVE) | craftsman title or Kothar variant |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/TI_DA_DU\|TI\*-DA\*-DU]] | `050-057-056` | Tier 1 (SPECULATIVE) | administrative entry paired with ku-ta\*-ra\* on Malia tablets |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/I_SA_RA\|I\*-SA-RA]] | `008-019-013` | Tier 1 (SPECULATIVE) | upright, straight |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_RE_A\|JA-RE-A₂\*]] | `038-031-025` | Tier 1 (SPECULATIVE) | fine barley |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/KU_TA_RA\|KU-TA\*-RA]] | `073-049-013` | Tier 1 (SPECULATIVE) | kutturu, members of a profession |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/TI_DA_DU\|TI\*-DA\*-DU]] | `050-057-056` | Tier 1 (SPECULATIVE) | sixth |
 
 ## Significance
 

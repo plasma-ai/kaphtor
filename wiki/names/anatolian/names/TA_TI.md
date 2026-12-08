@@ -8,7 +8,7 @@ form: "TA-TI"
 reading: "Tati"
 attestations: ["HT26a", "HT97a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # TA-TI
@@ -38,7 +38,7 @@ An entry in two lists of quantities: HT 26a TA-TI 21, before MI-KI-SE-NA 15 and 
 
 ## As a name
 
-HT 26a and HT 97a, in lists of quantities: the name Tati, as at Ugarit, {m}ta\]-ti with the first sign restored (RS 15.0109 + RS 16.0296 o 24). Rival: CL Luwian tati- 'father' (Melchert 1993, 209). See the lexicon entry.
+HT 26a and HT 97a, in lists of quantities: the name Tati, as at Ugarit, {m}ta\]-ti with the first sign restored (RS 15.0109 + RS 16.0296 o 24). Rival: CL Luwian tati- 'father' (Melchert 1993, 209).
 
 ## Cognates
 

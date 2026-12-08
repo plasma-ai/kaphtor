@@ -1,7 +1,7 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/MI_TE_TE
 title: "MI*-TE*-TE* (040-029-029)"
-desc: "Cretan Hieroglyphic word MI*-TE*-TE* [040-029-029], Tier 1 SPECULATIVE: dry-grain capacity unit or measured ration."
+desc: "Cretan Hieroglyphic word MI*-TE*-TE* [040-029-029], Tier 1 SPECULATIVE: measure."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
 form: "MI*-TE*-TE*"
@@ -12,7 +12,7 @@ reading: "middatu"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-07T20:44:31Z
-updated: 2026-12-07T20:44:31Z
+updated: 2026-12-09T20:12:21Z
 ---
 
 # MI*-TE*-TE* (040-029-029)
@@ -31,7 +31,7 @@ updated: 2026-12-07T20:44:31Z
 | CH sequence | `040-029-029` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_040\|CH_040]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_029\|CH_029]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_029\|CH_029]]) |
 | Sign-value basis | 040=mi SPECULATIVE; 029=te SPECULATIVE |
 | Proposed reading | middatu |
-| Meaning | dry-grain capacity unit or measured ration |
+| Meaning | measure |
 | Root | m-d-d |
 | Proto-Semitic | \*mdd (ID 860) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
@@ -42,8 +42,8 @@ updated: 2026-12-07T20:44:31Z
 
 | Language | Citation |
 |---|---|
-| Akkadian | middatu (mindatu) 'measure, measuring vessel, dry measure of grain' (CAD M/2 46–50) |
-| Hebrew | middāh 'measure' and II \*middāh 'tribute, tax' (HALOT 547–548) |
+| Akkadian | middatu (mindatu) 'measure of capacity' (CAD M/2 46–48) |
+| Hebrew | middāh 'measure' (HALOT 547–548) |
 | Phoenician | mdh 'measure' (DNWSI 595) |
 | Ugaritic | md (III) 'duration, time measure' (DULAT 519) |
 
@@ -51,10 +51,8 @@ updated: 2026-12-07T20:44:31Z
 
 | Family | Assessment |
 |---|---|
-| Luwian | \*amatt(a)- 'estate component' (#68), \*mattu- 'wine' (#1028), \*maddu- 'honey' (#939) |
-| Hurrian | personal-name element -mitta (#9) |
-| Egyptian | mꜣꜥt 'order' (#46), mdw 'speech' (#96) |
-| Hattic | 0 headword matches |
+| Luwian | amatt(a)- '(estate component)', Hieroglyphic Luwian, and mattu- 'wine', Cuneiform and Hieroglyphic Luwian (ACLT s.v.) |
+| Egyptian | mꜣꜥ.t 'right order, truth' (Wb 2, 18–20.9); mdw 'word, speech' (Wb 2, 180.4–12) |
 
 ## Attestations
 
@@ -64,6 +62,6 @@ updated: 2026-12-07T20:44:31Z
 
 ## Notes
 
-Crisp seal impression CMS II, 8, 89 on Knossos clay crescent nodule HM 206 (CHIC 1996, 186–187), where initial cross X stands directly beside ship sign 040 and fixes the order 040-029-029. Nodule HM 206 also carries impression CHIC_167, ta\*-na\*-na\*, and incised CHIC_013, linking it to grain-logogram \*153 crescent CHIC_015. Spells the full feminine noun \*middat- beside abbreviated Malia Palace CHIC_118 mi\*-da\* (040-057), matching Akkadian middatu (CAD M/2 46–50) and Hebrew middāh (HALOT 547–548). Held at tier 1 because both sign values are speculative. One attestation.
+Impression of the seal CMS II, 8, 89 on the Knossos clay nodule HM 206 (CHIC 1996, 186–187), X 040-029-029 &gt;&lt;. CHIC leaves the direction open, and the reading starts from the cross, beside 040. The incised crescent CHIC_013 bears this seal beside that of CHIC_167, ta\*-na\*-na\*. Compare mi\*-da\* (040-057) on the Malia Palace bar CHIC_118.
 
 <!-- END kaphtor:record -->

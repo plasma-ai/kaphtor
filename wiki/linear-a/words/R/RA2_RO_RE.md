@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.25
 reading: "Lallor"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # RA₂-RO-RE
@@ -81,7 +81,7 @@ CAD L 48; Gelb 1980; Laroche GLH; di Mino
 
 ### Note
 
-Akkadian lallaru 'mourner, wailer', a name at OB Nippur, ᵐLa-al-la-r\[u\] (CAD L 48). Rival: Amorite Li-la-ru, Li-lu-ri (Gelb 1980, nos. 4365, 4367). See the lexicon entry.
+Akkadian lallaru 'mourner, wailer', a name at OB Nippur, ᵐLa-al-la-r\[u\] (CAD L 48). Rival: Amorite Li-la-ru, Li-lu-ri (Gelb 1980, nos. 4365, 4367).
 
 ### Co-occurring lexicon words
 

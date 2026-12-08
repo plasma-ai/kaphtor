@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/KA_SI
 title: "KA-SI* (047-053)"
-desc: "Cretan Hieroglyphic word KA-SI* [047-053], Tier 1 SPECULATIVE: cup, goblet, or jar-measure."
+desc: "Cretan Hieroglyphic word KA-SI* [047-053], Tier 1 SPECULATIVE: cup, goblet."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
 form: "KA-SI*"
 tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.3
-reading: "kāsu / *kVṯ-"
+reading: "kāsu"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-03T00:51:40Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-10T16:50:26Z
 ---
 
 # KA-SI* (047-053)
@@ -30,28 +30,28 @@ updated: 2026-12-07T03:27:58Z
 | Headword | KA-SI\* |
 | CH sequence | `047-053` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_047\|CH_047]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_053\|CH_053]]) |
 | Sign-value basis | 047=ka CANDIDATE; 053=si SPECULATIVE |
-| Proposed reading | kāsu / \*kVṯ- |
-| Meaning | cup, goblet, or jar-measure |
-| Root | k-s / k-ṯ |
-| Proto-Semitic | \*kVṯ- / \*kās- (ID 3866) |
+| Proposed reading | kāsu |
+| Meaning | cup, goblet |
+| Root | k-ʾ-s |
+| Proto-Semitic | \*kaʾs- (ID 297) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
 | Semantic field | vessel |
-| Language layer / family | Semitic / ANE Kulturwort / Semitic / Hurrian / Hittite |
+| Language layer / family | Semitic / Semitic |
 
 ## Cognates & primary sources
 
 | Language | Citation |
 |---|---|
-| Ugaritic | ks (I) 'cup, goblet' (DULAT 454–455); kṯ (I) 'flask, bottle, jar; a measure and a container' (DULAT 466, SED 3866) |
-| Akkadian | kāsu 'cup, goblet' (CAD K 253) |
+| Ugaritic | ks (I) 'cup, goblet' (DULAT 454–455) |
+| Akkadian | kāsu 'goblet, cup; cup as a capacity measure' (CAD K 253) |
 
 ## Symmetric multi-family rivals
 
 | Family | Assessment |
 |---|---|
-| Luwian | Hittite kazzi (container, cited in DULAT 454); compare Luw. \*kasi- |
-| Hurrian | Hurrian /kazi=/ (KBo 32 14 I 56, &lt; Akk. kāsu, cited in DULAT 454) |
-| Egyptian | Egyptian ku=ṯi₂ 'cup, goblet' (cited in DULAT 454) |
+| Hittite | kazzi, a container (Watson, cited in DULAT 454–455) |
+| Hurrian | /kazi=/, KBo 32 14 I 56, from Akkadian kāsu (cited in DULAT 454–455) |
+| Egyptian | ku=ṯi₂ 'cup, goblet' (Watson, cited in DULAT 454–455) |
 
 ## Attestations
 
@@ -61,6 +61,6 @@ updated: 2026-12-07T03:27:58Z
 
 ## Notes
 
-Knossos bar CHIC_065, face a (X 047-053 1), before a commodity list: the word for cup/jar (Akk. kāsu, Heb. kōs, Linear A \*406VAS+KE) closes with the spouted-jug sign CH 053 itself. One attestation.
+Face a of the Knossos bar CHIC_065, X ka-si\* 1, after X pa\*-ta\*-\[071\]-ti\*-ṯ-ko\* 1; its second sign, 053, is drawn as a spouted jug. Faces b–d list logograms with whole numbers and fractions (HM 1294+1300; CHIC 1996, 119). Rival: kṯ (I) 'flask, bottle, jar; a measure and a container' (DULAT 466).
 
 <!-- END kaphtor:record -->

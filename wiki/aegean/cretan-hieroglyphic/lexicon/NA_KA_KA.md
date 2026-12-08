@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/NA_KA_KA
 title: "NA*-KA-KA (070-047-047)"
-desc: "Cretan Hieroglyphic word NA*-KA-KA [070-047-047], Tier 1 SPECULATIVE: it was allotted, we allot (heading a count of grain)."
+desc: "Cretan Hieroglyphic word NA*-KA-KA [070-047-047], Tier 1 SPECULATIVE: it was allotted, we allot."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
 form: "NA*-KA-KA"
 tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.2
-reading: "naḥaqq- / *na-ka-ka"
+reading: "naḥaqq-"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-05T20:16:48Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-09T20:12:21Z
 ---
 
 # NA*-KA-KA (070-047-047)
@@ -30,8 +30,8 @@ updated: 2026-12-07T02:51:06Z
 | Headword | NA\*-KA-KA |
 | CH sequence | `070-047-047` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_070\|CH_070]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_047\|CH_047]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_047\|CH_047]]) |
 | Sign-value basis | 070=na SPECULATIVE; 047=ka CANDIDATE |
-| Proposed reading | naḥaqq- / \*na-ka-ka |
-| Meaning | it was allotted, we allot (heading a count of grain) |
+| Proposed reading | naḥaqq- |
+| Meaning | it was allotted, we allot |
 | Root | ḥ-q-q |
 | Proto-Semitic | \*ḥaqaq- (ID K0739) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.2) |
@@ -42,19 +42,8 @@ updated: 2026-12-07T02:51:06Z
 
 | Language | Citation |
 |---|---|
-| Hebrew | ḥōq 'statute, portion' (HALOT 346), a ration of food: ḥōq la-kōhănîm mēʾēt parʿōh (Gen 47:22), leḥem ḥuqqî (Prov 30:8) |
+| Hebrew | ḥōq 'statute, portion' (HALOT 346), a ration of food: ḥōq la-kōhănîm mēʾēt parʿōh (Gen 47:22), leḥem ḥuqqî (Prov 30:8), ḥōq lə-naʿărōtêhā (Prov 31:15) |
 | Ugaritic | ḥq, unexplained (DULAT 362; KTU 6.79:1) |
-| Linear A | A-SA-DA-KA ʾaṣdaqa, q written with KA |
-
-## Symmetric multi-family rivals
-
-| Family | Assessment |
-|---|---|
-| Luwian/Hurrian/Egyptian | No exact matches |
-
-## Linear A parallels
-
-A-SA-DA-KA.
 
 ## Attestations
 
@@ -64,6 +53,6 @@ A-SA-DA-KA.
 
 ## Notes
 
-Before \*153 32 on face beta of the Knossos medallion CHIC_043. With 038-047-047 ja-ka-ka, which opens the Phaistos tablet CHIC_122 before the same logogram, it gives one verb with two prefixes; -ka-ka occurs nowhere else.
+Face b of the Knossos clay medallion CHIC_043 (HM 1269; CHIC 1996, 95), na\*-ka-ka over \*153 32, with \*153 in italics; face a has \[007\]-ro\*-\[006\]-ri\* and a₂\*-ro\* \| ni\*-ti\*. Ja-ka-ka (038-047-047) heads the first row of the Phaistos tablet CHIC_122 before \*153 and three other commodities (CHIC 1996, 182). Rival: ḥ-g-g 'we keep the feast', Hebrew ḥgg 'to celebrate a feast, make pilgrimage' (HALOT 290); kakkaru 'metal disk (weighing one talent), round loaf of bread' (CAD K 49), Ugaritic kkr 'talent' (DULAT 430–431).
 
 <!-- END kaphtor:record -->

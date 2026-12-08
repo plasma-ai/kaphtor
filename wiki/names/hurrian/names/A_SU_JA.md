@@ -8,7 +8,7 @@ form: "A-SU-JA"
 reading: "Azzuya"
 attestations: ["HT11a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # A-SU-JA
@@ -38,7 +38,7 @@ HT 11a .3–4 A-SU-JA 1, A at the end of .3 and SU-JA on .4, whole and undotted,
 
 ## As a name
 
-HT 11a .3–4 A-SU-JA 1, the first entry after KU-RO 10 (GORILA I 23). Spelled as Nuzi A-zu-ia. See the lexicon entry.
+HT 11a .3–4 A-SU-JA 1, the first entry after KU-RO 10 (GORILA I 23). Spelled as Nuzi A-zu-ia.
 
 ## Cognates
 

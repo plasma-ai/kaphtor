@@ -8,7 +8,7 @@ form: "I-DU-WI"
 reading: "Yaduwi"
 attestations: ["MA1a"]
 created: 2026-11-21T15:34:41Z
-updated: 2026-11-21T15:34:41Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # I-DU-WI
@@ -44,7 +44,7 @@ Rival: yidu 'strength', the Eblaite name element of I-DU-TI and I-DU-NE-SI, with
 
 ## As a name
 
-MA 1a I-DU-WI · \*47 · QE-DE-MI-NU, 'Yaduwi, he of Qēdmīnu' (GORILA I 268–269). Ugarit writes the name ia-du-PI and ydy (DULAT 945; Kinlaw 1967, 128; Watson 1996, 99). Rival: yidu 'strength' with WI an ending. One witness. See the lexicon entry.
+MA 1a I-DU-WI · \*47 · QE-DE-MI-NU, 'Yaduwi, he of Qēdmīnu' (GORILA I 268–269). Ugarit writes the name ia-du-PI and ydy (DULAT 945; Kinlaw 1967, 128; Watson 1996, 99). Rival: yidu 'strength' with WI an ending. One witness.
 
 ## Cognates
 
