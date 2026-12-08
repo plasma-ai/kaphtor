@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-12T16:14:37Z
 ---
 
 # CHIC_015—Nodule #015
@@ -55,7 +55,7 @@ updated: 2026-12-07T22:45:49Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/I_DU\|I\*-DU]] | `011-056` | Tier 1 (SPECULATIVE) | grain-administration term (Knossos \*153 crescents and seal) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/SI_DU\|SI\*-DU]] | `011-056` | Tier 1 (SPECULATIVE) | provisions |
 
 ## Apparatus
 

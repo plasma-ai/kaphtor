@@ -1,5 +1,6 @@
 # Runs `kaphtor gate` on every push and pull request. The Git LFS objects are cached between runs, so a run fetches
-# only the objects its commit adds.
+# only the objects its commit adds. uv is pinned: a new uv release can bring a new Python build, so raise the pin in
+# its own commit.
 name: gate
 
 on:
@@ -27,5 +28,7 @@ jobs:
           restore-keys: lfs-
       - run: git lfs pull
       - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.13.15"
       - run: uv sync --all-groups --locked
       - run: uv run --no-sync kaphtor gate

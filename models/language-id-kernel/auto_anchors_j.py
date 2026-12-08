@@ -199,12 +199,17 @@ def _word_to_cv_keys(
         segs = lid.norm_segments(norm)
     elif lang == "egyptian":
         raw = rec.get("transliteration_unicode") or rec.get("normalized") or ""
-        raw = re.split(r"[,;/(\s.]+", str(raw).strip())[0]
+        parts = [p for p in re.split(r"[,;/(\s.]+", str(raw).strip()) if p]
+        raw = parts[0] if parts else ""
         segs = _vocalize_egyptian(raw)
     else:
         raw = rec.get("vocalization") or rec.get("normalized") or rec.get("form_original") or ""
+        s = str(raw).strip()
+        if s.startswith("/") and "/" in s[1:]:
+            s = s[1:].split("/", 1)[0].strip()
         # Strip parenthetical notes, keep primary single word
-        raw = re.split(r"[,;/(\s]+", str(raw).strip())[0]
+        parts = [p for p in re.split(r"[,;/(\s]+", s) if p]
+        raw = parts[0] if parts else ""
         segs = lid.norm_segments(raw)
 
     if not segs or len(segs) < 2:

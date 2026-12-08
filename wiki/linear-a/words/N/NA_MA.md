@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "Naʿma"
 attestations: ["HTZd155"]
 created: 2026-11-07T03:55:55Z
-updated: 2026-11-07T03:55:55Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # NA-MA
@@ -76,6 +76,6 @@ di Mino; DULAT; Pagan 1998; Kinlaw 1967; Gelb 1980; Burlingame 2020
 
 ### Note
 
-HT Zd 155 A-JU · NA-MA-MA-TI-TI-A319, before MA-TI-TI-A319 in WI-JA-SU's slot on HT Zd 157 (GORILA IV 131). Ebla PN na-ma (ARET 15 25 r. ii 12), cf. na-ma-da-mu naʿma-Damu (Pagan 1998, row 3812); Hebrew Naʿămāh (Gen 4:22). See the lexicon entry.
+HT Zd 155 A-JU · NA-MA-MA-TI-TI-A319, before MA-TI-TI-A319 in WI-JA-SU's slot on HT Zd 157 (GORILA IV 131). Ebla PN na-ma (ARET 15 25 r. ii 12), cf. na-ma-da-mu naʿma-Damu (Pagan 1998, row 3812); Hebrew Naʿămāh (Gen 4:22).
 
 <!-- END kaphtor:record -->

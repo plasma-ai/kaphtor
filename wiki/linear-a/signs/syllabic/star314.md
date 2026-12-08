@@ -10,7 +10,7 @@ sign_number: "A314"
 status: "proposed"
 value: "ḥa"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T05:48:37Z
 ---
 
 # *314
@@ -38,7 +38,7 @@ Evidence: ḤA reads all four words: \*314-TA-MA ḥatam 'seal' (PH Wc 38), KA-\
 
 | Value | Confidence | Evidence |
 |---|---|---|
-| /ḫa/ | 0.50 | The sign does not tell ḥ from ḫ or h: Raḥal answers Akkadian laḫru, DU-\*314-RE writes har; ARKH3b \[…\]-PI-\*314(?) is broken at its start and does not independently attest Luwian piḫa- |
+| /ḫa/ | 0.50 | The sign stands for ḥ, ḫ and h alike: Raḥal corresponds to Akkadian laḫru, and in DU-\*314-RE it stands for har; ARKH3b \[…\]-PI-\*314(?) is broken at its start and does not independently attest Luwian piḫa- |
 | /pu/ | 0.30 | Rival: a variant of PU₂ (BU), DU-\*314-RE (KOZa1) = DU-PU₂-RE dubur 'sanctuary' (PKZa15, HTZb160); it leaves RA-\*314-RA unread, and the sign's shape is not PU₂'s; Facchetti (1999, 132), Owens (1999), Valério, Davis (2013, 44 n. 46), Thomas (2020, 8); Younger transcribes \*314 as PU₃; Soldani 2013 (46 n. 3): A314 'sostituisce forse A29' in du-bu-re |
 
 ### Forms cited for the value

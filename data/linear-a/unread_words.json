@@ -8,7 +8,7 @@
   },
   "stats": {
     "corpus_words": 719,
-    "read": 559,
+    "read": 566,
     "excluded_tokens": {
       "single-sign": 1368,
       "damaged": 1158,
@@ -16,13 +16,13 @@
       "logogram": 340,
       "ligature/logogram": 428
     },
-    "unread_listed": 358,
+    "unread_listed": 351,
     "by_status": {
       "unread": 147,
-      "role_only": 193,
-      "edge_overlap": 18
+      "role_only": 187,
+      "edge_overlap": 17
     },
-    "hapax": 348,
+    "hapax": 341,
     "repeated": 10,
     "cross_site": 4,
     "surface_damaged": 274
@@ -1065,22 +1065,6 @@
         ]
       },
       "note": "GORILA I 314–15 reads PH 28a .1 A-PA₃-[: A and PA₃ are dotted, and the photograph and drawing show part of a third sign on the broken right edge. The drawing shows the left edge unbroken, with bare clay before A, while GORILA's normalized text prints ]A-PA₃-[. Semitic ʾab 'father' fits the two signs only as a stem. Not readable."
-    },
-    {
-      "word": "A-PU₂-NA-DU",
-      "signs": 4,
-      "status": "role_only",
-      "role": "personal_name",
-      "translation_label": "recipient heading (personal name)",
-      "frequency": 1,
-      "attestations": [
-        "HT14"
-      ],
-      "sites": [
-        "Haghia Triada"
-      ],
-      "cross_site": false,
-      "note": "HT 14 .3 A-PỤ₂-NA-DU GRA 47, PU₂ dotted in the copie normalisée, at the head of the second set of entries (GRA, OLE+MI, OLE+DI, *304, OLIV) (GORILA I 29). The copie tabulaire prints PU₂ without the dot. Sole attestation. Not readable."
     },
     {
       "word": "A-RA-KO-KU-QA-WA-SA-TO-MA-RO-AU-TA-DE-PO-NI-ZA",
@@ -3195,21 +3179,6 @@
       "note": "PK 1 .8 MẠ-TẸ-TI 1, MA and TE dotted on both copies, the editors not excluding MA-DA-TI (GORILA I 281). Younger marks the same two as doubtful and gives MA-DA-TI as the alternative (Younger, Linear A Texts). Sole attestation. Not readable."
     },
     {
-      "word": "MI-DA-RA",
-      "signs": 3,
-      "status": "role_only",
-      "role": "personal or place name",
-      "frequency": 1,
-      "attestations": [
-        "PKZb25"
-      ],
-      "sites": [
-        "Palaikastro"
-      ],
-      "cross_site": false,
-      "note": "PK Zb 25 MI-DA-RA, the only word on a coarse red handle, probably of an amphora (l. 8.5 cm), a chance find of 2000 at the gate to the Roussolakkos excavations: the first Linear A inscription on a vessel handle. MI and DA are clear; the third sign is tentatively RA, lacking its lower bar and curved right side. The editors leave open whether it names a person or a place (Schoep and Driessen 2003, 77–80). Sole attestation. Not readable."
-    },
-    {
       "word": "MI-KA-[",
       "signs": 2,
       "status": "role_only",
@@ -3530,22 +3499,6 @@
         ]
       },
       "note": "ZA 27 .2 Ọ-MI[, after ]DI-KI 2, O dotted and written over an erasure, KU not excluded for it, broken after MI (GORILA III 205). Sole attestation. Not readable."
-    },
-    {
-      "word": "O-TA-NI-ZA-SE",
-      "signs": 5,
-      "status": "role_only",
-      "role": "gentilic",
-      "translation_label": "gentilic (opaque)",
-      "frequency": 1,
-      "attestations": [
-        "ZA5a"
-      ],
-      "sites": [
-        "Zakros"
-      ],
-      "cross_site": false,
-      "note": "ZA 5a .2–3 O-TA-NI-ZA-SẸ 6, SE dotted on both copies, after KI-NI-MA 7 (GORILA III 153). Younger marks SE as doubtful (Younger, Linear A Texts). Sole attestation. Not readable."
     },
     {
       "word": "O-TI-[?]",
@@ -4076,25 +4029,6 @@
       "note": "HT 3 2 QE-RA₂-JA[, damaged after JA (photograph and facsimile); or QE-RI-JA (Younger). PS *qarya- 'city' was the proposed reading. Not readable."
     },
     {
-      "word": "QE-TI-RA-DU",
-      "signs": 4,
-      "status": "edge_overlap",
-      "role": "personal_name",
-      "edge_overlap": {
-        "lexicon_word": "QE-TI",
-        "tier": "SPECULATIVE"
-      },
-      "frequency": 1,
-      "attestations": [
-        "HT58"
-      ],
-      "sites": [
-        "Haghia Triada"
-      ],
-      "cross_site": false,
-      "note": "HT58 .1 QẸ-TI-RA-DU · VIR+[?][, QE underdotted in both copies, and GORILA's note allows KẠ-TI-RA-DU (GORILA I 113). Heading of the tablet. Not readable."
-    },
-    {
       "word": "RA-KI-TA-NA-SI",
       "signs": 5,
       "status": "edge_overlap",
@@ -4335,21 +4269,6 @@
         ]
       },
       "note": "MA 2b .1 ]-RE-TI 4, broken before RE, the word running into the break (GORILA I 271). MI Zb 3, a jug handle, is a doubtful inscription for Younger (Linear A Texts, other texts) and RILA-S1 (D 9), and Donnelly reads its signs as the Cypro-Minoan sequence CM 023-082 (Donnelly 2026, 71–72). Not readable."
-    },
-    {
-      "word": "RI-*305",
-      "signs": 2,
-      "status": "role_only",
-      "role": "personal_name",
-      "frequency": 1,
-      "attestations": [
-        "HT146"
-      ],
-      "sites": [
-        "Haghia Triada"
-      ],
-      "cross_site": false,
-      "note": "HT146 .3 RI-*305 30, whole and undotted (GORILA I 241). Second entry of a list of 30s: ]QẸ[ ]30, RI-*305 30, MA 30, RI-KA-TA 30. *305 holds only a CANDIDATE syllabic value (da). With da, RI-DA; cf. RI-DA-U (LACH Za 1). No reading."
     },
     {
       "word": "RO-NI",
@@ -5492,21 +5411,6 @@
       "note": "PI dotted, surface worn (GORILA IV 94). Not readable."
     },
     {
-      "word": "WA-TU-MA-RE",
-      "signs": 4,
-      "status": "role_only",
-      "role": "personal_name",
-      "frequency": 1,
-      "attestations": [
-        "HT128a"
-      ],
-      "sites": [
-        "Haghia Triada"
-      ],
-      "cross_site": false,
-      "note": "HT128a .2 WA-TU-MẠ-RE GRA+KU 12, MA underdotted in both copies (GORILA I 221). Not readable."
-    },
-    {
       "word": "WI-DU",
       "signs": 2,
       "status": "role_only",
@@ -5584,21 +5488,6 @@
         ]
       },
       "note": "GORILA IV 125 reads KN Zc 7 .2 WI-PI-[·], one sign after PI, with no divider after it. Its first stroke survives, full height with a short tick at the head, and the surface beyond the abrasion is blank; WI and PI stand at about twice the height of the other signs, across both lines (GORILA IV 124). Restored WI-PI-[JA], wipiya(t) 'Radiant One', in the translation of KN Zc 7. Not readable."
-    },
-    {
-      "word": "WI-TE-RO",
-      "signs": 3,
-      "status": "role_only",
-      "role": "personal_name",
-      "frequency": 1,
-      "attestations": [
-        "HT25b"
-      ],
-      "sites": [
-        "Haghia Triada"
-      ],
-      "cross_site": false,
-      "note": "HT25b .2–3 WỊ-TE-RO · I-TỊ VIR+[?] 28, the logogram underdotted, WI underdotted in both copies (GORILA I 45). Not readable."
     },
     {
       "word": "ZA-*321",

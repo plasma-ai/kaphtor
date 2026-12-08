@@ -1,14 +1,14 @@
 ---
 name: wiki/names/semitic/names/I_NA_TA_I_ZU_DI_SI_KA
 title: "I-NA-TA-I-ZU-DI-SI-KA"
-desc: "ʿInatī ṯudī-šiqā: my Anat, Breast-Who-Gives-Drink—theonym plus compound divine epithet. Semitic, SPECULATIVE."
+desc: "ʿInatī ṯudī-šiqā: my Anat, Breast of Libation—theonym plus genitive-construct divine epithet. Semitic, SPECULATIVE."
 tags: ["names", "divine-name", "semitic"]
 kind: "name"
 form: "I-NA-TA-I-ZU-DI-SI-KA"
 reading: "ʿInatī ṯudī-šiqā"
 attestations: ["IOZa6"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-13T05:48:48Z
 ---
 
 # I-NA-TA-I-ZU-DI-SI-KA
@@ -19,13 +19,13 @@ updated: 2026-11-11T23:39:03Z
 
 <!-- BEGIN kaphtor:record -->
 
-**ʿInatī ṯudī-šiqā** · my Anat, Breast-Who-Gives-Drink—theonym plus compound divine epithet
+**ʿInatī ṯudī-šiqā** · my Anat, Breast of Libation—theonym plus genitive-construct divine epithet
 
 | Field | Value |
 |---|---|
 | Kind | [[wiki/names/guide/kinds/gods\|Divine name]] |
 | Reading | ʿInatī ṯudī-šiqā |
-| Meaning | my Anat, Breast-Who-Gives-Drink—theonym plus compound divine epithet |
+| Meaning | my Anat, Breast of Libation—theonym plus genitive-construct divine epithet |
 | Language layer | [[wiki/names/semitic/_index\|Semitic]] |
 | Root | [[wiki/names/semitic/roots/ayin-n-t\|ʿ-n-t]] + [[wiki/names/semitic/roots/th-d-y\|ṯ-d-y]] + [[wiki/names/semitic/roots/sh-q-y\|š-q-y]] |
 | Proto-Semitic | \*ʕanat- (#2771), \*ṯa/ud- (#2036), \*šVḳ- (#1389) |
@@ -40,7 +40,7 @@ IO Za 6, a small alabaster cup (Karetsou, Godart and Olivier 1985), whose narrow
 
 ## As a name
 
-IO Za 6, position 2 of the libation formula, complete and undivided: I-NA-TA-I ʿInatī 'my Anat' + ZU-DI ṯudī 'breast' + SI-KA šiqā 'she who gives drink'. Initial I carries ʿ, as syllabic Ugaritic writes ᵈa-na-tu₄ for /ʿanatu/ and ša-i for /šāʿi/ (Huehnergard 2008, 18 n. 78, 208, 249). Ugaritic gives Anat the title ṯd lʾimm 'the breast of the people' (KTU 1.13:19). See the lexicon entry.
+IO Za 6, position 2 of the libation formula, complete and undivided: I-NA-TA-I ʿInatī 'my Anat' + ZU-DI ṯudī 'breast' + SI-KA šiqā 'drink, libation'. Initial I carries ʿ, as syllabic Ugaritic writes ᵈa-na-tu₄ for /ʿanatu/ and ša-i for /šāʿi/ (Huehnergard 2008, 18 n. 78, 208, 249). Ugaritic gives Anat the title ṯd lʾimm 'the breast of the people' (KTU 1.13:19).
 
 ## Cognates
 

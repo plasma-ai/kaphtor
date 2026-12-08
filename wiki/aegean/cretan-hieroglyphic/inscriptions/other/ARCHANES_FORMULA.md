@@ -52,16 +52,8 @@ updated: 2026-12-07T22:45:49Z
 |---|---|
 | Tier | Tier 3 (PROBABLE) |
 | Words | A-SA-SA-RA-NE |
-| Gloss | In righteousness / Asherah-formula (cultic-seal dedication) |
-| Notes | Foundational Cretan Hieroglyphic -&gt; Linear A bilingual anchor spanning EM III/MM IA Archanes bone seals to LM IB Linear A libation tables. |
-
-## Lexicon entries attested
-
-| Word | Sequence | Tier | Meaning |
-|---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_SA\|A-SA]] | `042-019` | Tier 2 (CANDIDATE) | opening segment of the Archanes formula, or short seal stem |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_SA_SA_RA_NE\|A-SA-SA-RA-NE]] | `042-019-019-095-052` | Tier 3 (PROBABLE) | Archanes ritual/libation formula (sacral title or invocation; Prepalatial ancestor of Linear A (J)A-SA-SA-RA-ME) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/SA_RA_NE\|SA-RA-NE]] | `019-095-052` | Tier 2 (CANDIDATE) | second segment of the Archanes formula |
+| Gloss | Yasharan (a-sa \| sa-ra-ne) |
+| Notes | The formula continues in Linear A as (J)A-SA-SA-RA-ME 'in righteousness' on the libation tables. |
 
 ## Significance
 

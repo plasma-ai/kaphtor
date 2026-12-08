@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "complete"
 words: ["*307+*307", "A-DU", "A-DU *307+*307", "DA-RE", "DA-RI-DA", "DA-SI-*118", "KU-RO", "KU-ZU-NI", "PA₃-NI", "TE-KE", "U-*325-ZA", "VIR+[?]"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-11T18:10:16Z
 ---
 
 # HT85a
@@ -80,7 +80,7 @@ Unicode (Linear A block):
 | [[wiki/linear-a/words/P/PA3_NI\|PA₃-NI]] | bānī | builders | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/U/U_star325_ZA\|U-\*325-ZA]] | ʾubūs | the storehouse (PS \*ʾabūs-), a standing unit like DA-RE | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/D/DA_SI_star118\|DA-SI-\*118]] | Ḏā-šiṭṭa | those of Acacia (a group of 24 men) | CANDIDATE | CANDIDATE (lexicon) |
-| [[wiki/linear-a/words/K/KU_ZU_NI\|KU-ZU-NI]] | Kuṯinu | personal name, 5 personnel; Ugaritic Kušinu (kṯn) | CANDIDATE | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/K/KU_ZU_NI\|KU-ZU-NI]] | Kuṯinu | personal name, 5 personnel; Ugaritic kṯn | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/T/TE_KE\|TE-KE]] | Tegi | personal name; Hurrian tegi 'beautiful' (spelling of TE-KI) | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/D/DA_RE\|DA-RE]] | dār | the estate, household | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/K/KU_RO\|KU-RO]] | kull | total | CONFIRMED | CONFIRMED (lexicon) |

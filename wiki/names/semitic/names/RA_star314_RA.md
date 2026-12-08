@@ -8,7 +8,7 @@ form: "RA-*314-RA"
 reading: "Raḥal"
 attestations: ["HTWc3006"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # RA-*314-RA
@@ -40,7 +40,7 @@ HT Wc 3006, a roundel: WA-O-MI / RA-\*314-RA, no logogram. Raḥal 'Ewe', a pers
 
 ## As a name
 
-Raḥal 'Ewe', closest to Akkadian laḫru, borne as a name at Ugarit (lḥr); Hebrew rāḥēl and the name Rachel. On a roundel without a logogram. See the lexicon entry.
+Raḥal 'Ewe', closest to Akkadian laḫru, borne as a name at Ugarit (lḥr); Hebrew rāḥēl and the name Rachel. On a roundel without a logogram.
 
 ## Cognates
 

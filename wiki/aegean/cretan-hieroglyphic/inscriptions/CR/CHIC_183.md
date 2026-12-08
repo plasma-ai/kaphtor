@@ -9,7 +9,7 @@ site: "Crete (provenance uncertain)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-12T16:14:37Z
 ---
 
 # CHIC_183—Round stamp seal #183
@@ -54,15 +54,15 @@ updated: 2026-12-07T22:45:49Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: X 038-070-011 &gt;&lt; |
-| Words | JA-NA\*-I\* |
-| Gloss | ja-na\*-i\* ('wine', Ugaritic yn) |
-| Notes | Single-face green jasper round signet; museum and CMS attribution verified as Met. Mus. 26.31.169 / CMS XII, 101 (CHIC 1996, 216). Rival: Ugaritic ʕn 'eye, spring' (DULAT 165–166), or reversed i\*-na\*-ja (/ʕ-n-y/ 'to answer; praise', DULAT 169–170; compare Linear A I-NA-JA-PA-QA). |
+| Words | SI\*-NA\*-JA |
+| Gloss | Sīnāya (si\*-na\*-ja) |
+| Notes | Green jasper round seal, its direction open, read here from 011 (Met. Mus. 26.31.169; CMS XII, 101; CHIC 1996, 216–217). The legend is the owner's name. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_NA_I\|JA-NA\*-I\*]] | `038-070-011` | Tier 1 (SPECULATIVE) | wine (Ugaritic yn) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/SI_NA_JA\|SI\*-NA\*-JA]] | `011-070-038` | Tier 1 (SPECULATIVE) | Sīnāya, 'he of Sîn' (personal name) |
 
 ## Source
 

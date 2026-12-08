@@ -8,7 +8,7 @@ form: "RA-NA-TU-SU"
 reading: "Rannatušu"
 attestations: ["PK1"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # RA-NA-TU-SU
@@ -40,7 +40,7 @@ PK 1 .6 RA-NA-TU-SU 1, one word, written with its 1 and the next NI over an eras
 
 ## As a name
 
-PK 1 .6, one word, written with its 1 and the next NI over an erasure (GORILA I 281). rannat- 'ringing cry' + -šu 'his': Arabic rannah 'a cry, in joy or sorrow' (Lane 1164), Hebrew rinnāh, with suffixes rinnātî, rinnātām (BDB 943), and the name Rinnāh (1 Chr 4:20). Rival: two names, RA-NA and TU-SU (cf. TU-SU on .6–7). See the lexicon entry.
+PK 1 .6, one word, written with its 1 and the next NI over an erasure (GORILA I 281). rannat- 'ringing cry' + -šu 'his': Arabic rannah 'a cry, in joy or sorrow' (Lane 1164), Hebrew rinnāh, with suffixes rinnātî, rinnātām (BDB 943), and the name Rinnāh (1 Chr 4:20). Rival: two names, RA-NA and TU-SU (cf. TU-SU on .6–7).
 
 ## Cognates
 

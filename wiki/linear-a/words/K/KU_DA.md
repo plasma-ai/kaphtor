@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "Gūda"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # KU-DA
@@ -82,7 +82,7 @@ di Mino; Gelb 1980; NPN; GlOS 1; Marcato 2018; Montecchi 2010
 
 ### Note
 
-HT 122a: KU-DA 1 among men, the one unit that brings the two faces to PO-TO-KU-RO 97. Amorite GUʾUD-A, GU-U₂-DA, an Ur III name (Gelb 1980, no. 1791). Rivals: Kutta, Ku-ut-ta (NPN 231); qāʾid 'chief'. See the lexicon entry.
+HT 122a: KU-DA 1 among men, the one unit that brings the two faces to PO-TO-KU-RO 97. Amorite GUʾUD-A, GU-U₂-DA, an Ur III name (Gelb 1980, no. 1791). Rivals: Kutta, Ku-ut-ta (NPN 231); qāʾid 'chief'.
 
 ### Co-occurring lexicon words
 

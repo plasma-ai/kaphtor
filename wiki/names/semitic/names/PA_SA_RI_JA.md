@@ -8,7 +8,7 @@ form: "PA-SA-RI-JA"
 reading: "Baṣriya"
 attestations: ["HT24a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # PA-SA-RI-JA
@@ -40,7 +40,7 @@ HT 24a .4 PA-SA-RI-JA ·, all four signs whole, heads the second wool section as
 
 ## As a name
 
-Heading of the second HT 24a wool section, as KU-PA₃-RI-JA Kubariya heads the first. Baṣīru, a town of Ugarit: alphabetic bṣr, gentilic bṣry, syllabic URU ba-ṣi-ri (DULAT 240; RGTC 12/2, 53), listed with Kubariya. See the lexicon entry.
+Heading of the second HT 24a wool section, as KU-PA₃-RI-JA Kubariya heads the first. Baṣīru, a town of Ugarit: alphabetic bṣr, gentilic bṣry, syllabic URU ba-ṣi-ri (DULAT 240; RGTC 12/2, 53), listed with Kubariya.
 
 ## Cognates
 

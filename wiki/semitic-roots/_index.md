@@ -3,7 +3,7 @@ name: wiki/semitic-roots
 title: Semitic roots
 desc: One generated page per root, filed by first radical.
 created: 2026-10-22T17:38:31Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-08T05:01:15Z
 ---
 
 # Semitic roots

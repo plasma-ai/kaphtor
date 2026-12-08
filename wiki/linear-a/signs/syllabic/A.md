@@ -10,7 +10,7 @@ sign_number: "AB08"
 status: "conventional"
 value: "a"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-13T05:48:37Z
 ---
 
 # A
@@ -59,7 +59,7 @@ updated: 2026-12-08T00:04:16Z
 | [[wiki/linear-a/words/A/A_DU_star307_plus_star307\|A-DU \*307+\*307]] | adû dubur-dubur | CANDIDATE |
 | [[wiki/linear-a/words/A/A_DU_KU_MI_NA\|A-DU-KU-MI-NA]] | ʾAddu-kummina | SPECULATIVE |
 | [[wiki/linear-a/words/A/A_DU_NI_TA_NA\|A-DU-NI-TA-NA]] | ʾAddu-nittāna | CANDIDATE |
-| [[wiki/linear-a/words/A/A_DU_ZA\|A-DU-ZA]] | ʾAddu-ʿazz | SPECULATIVE |
+| [[wiki/linear-a/words/A/A_DU_ZA\|A-DU-ZA]] | Ḥaduṯ | SPECULATIVE |
 | [[wiki/linear-a/words/A/A_JA\|A-JA]] | ḥayyā | CANDIDATE |
 | [[wiki/linear-a/words/A/A_JA_KU\|A-JA-KU]] | ʾAyaku | SPECULATIVE |
 | [[wiki/linear-a/words/A/A_JE\|A-JE]] | ʾaye | CANDIDATE |
@@ -85,6 +85,7 @@ updated: 2026-12-08T00:04:16Z
 | [[wiki/linear-a/words/A/A_PA_RA_NE\|A-PA-RA-NE]] | ʿAbrān | CANDIDATE |
 | [[wiki/linear-a/words/A/A_PA3_DI\|A-PA₃-DI]] | ʿAbdī | CANDIDATE |
 | [[wiki/linear-a/words/A/A_PI\|A-PI]] | ʾāpi | SPECULATIVE |
+| [[wiki/linear-a/words/A/A_PU2_NA_DU\|A-PU₂-NA-DU]] | ha-Bunadu | SPECULATIVE |
 | [[wiki/linear-a/words/A/A_RA_JU\|A-RA-JU]] | ʾArāyu | SPECULATIVE |
 | [[wiki/linear-a/words/A/A_RA_NA_RE\|A-RA-NA-RE]] | Aranare | CANDIDATE |
 | [[wiki/linear-a/words/A/A_RA_TU\|A-RA-TU]] | ʾarṣ̂atu | CANDIDATE |

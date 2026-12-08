@@ -12,7 +12,7 @@ confidence_score: 0.25
 reading: "ikkara"
 attestations: ["HT25a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # I-KI-RA
@@ -81,6 +81,6 @@ di Mino; CAD I/J; HALOT
 
 ### Note
 
-HT 25a, a personnel list: Akkadian ikkaru 'plowman, farmer' (CAD I/J 49), Hebrew ʾikkār. The same word as I-KA. See the lexicon entry.
+HT 25a, a personnel list: Akkadian ikkaru 'plowman, farmer' (CAD I/J 49), Hebrew ʾikkār. The same word as I-KA.
 
 <!-- END kaphtor:record -->

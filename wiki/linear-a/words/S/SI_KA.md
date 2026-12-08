@@ -12,7 +12,7 @@ confidence_score: 0.55
 reading: "šikā"
 attestations: ["HTWa1014", "HTWa1015", "HTWa1016", "HTWa1017", "HTWa1018", "HTWa1028"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-02T12:57:44Z
+updated: 2026-12-13T05:48:37Z
 ---
 
 # SI-KA
@@ -41,7 +41,7 @@ updated: 2026-12-02T12:57:44Z
 
 ### Note
 
-Six identical nodules from Portico 11/Room 13 at Haghia Triada (HT Wa 1014–1018, 1028): sealings of an institution, the office of a steward or prefect. √s-k-n (š-k-n), the title family of Ug. skn 'prefect, governor; manager, administrator' (DULAT 746), the Amarna gloss sú-ki-na (DULAT 746) and SI-KI-NE Sikinet. Rival: √s-k-k 'to cover', Heb. sukkā 'booth'. Weak point: SI-KA writes neither the n of the title nor a suffix. IO Za 6 I-NA-TA-I-ZU-DI-SI-KA ends in a homograph, šiqā 'she who gives drink' (√š-q-y).
+Six identical nodules from Portico 11/Room 13 at Haghia Triada (HT Wa 1014–1018, 1028): sealings of an institution, the office of a steward or prefect. √s-k-n (š-k-n), the title family of Ug. skn 'prefect, governor; manager, administrator' (DULAT 746), the Amarna gloss sú-ki-na (DULAT 746) and SI-KI-NE Sikinet. Rival: √s-k-k 'to cover', Heb. sukkā 'booth'. Weak point: SI-KA writes neither the n of the title nor a suffix. IO Za 6 I-NA-TA-I-ZU-DI-SI-KA ends in a homograph, šiqā 'drink, libation' (√š-q-y).
 
 ### Cognates
 

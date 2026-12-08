@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.2
 reading: "Qō-Addua"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # KO-A-DU-WA
@@ -83,6 +83,6 @@ di Mino; Gelb 1980; HALOT; DULAT; Watson 2012; CAD Q
 
 ### Note
 
-TY 3a .6 KO-A-DU-WA \[OLE\] 7⅕, under Ạ-DA OLE+U 21 (GORILA I 327). Qō-Addu 'Hope in Addu', as Amorite Quwi-Haddu (Gelb AS 21, no. 4146, Mari) and Quwum-Haddu (no. 4162, Ugarit); Ugaritic qwy 'Awaited' (Watson 2012, 336). The final -a: Hadda, the god's other name, or a feminine -a(t). See the lexicon entry. Rival: an Anatolian name in Kuwa-.
+TY 3a .6 KO-A-DU-WA \[OLE\] 7⅕, under Ạ-DA OLE+U 21 (GORILA I 327). Qō-Addu 'Hope in Addu', as Amorite Quwi-Haddu (Gelb AS 21, no. 4146, Mari) and Quwum-Haddu (no. 4162, Ugarit); Ugaritic qwy 'Awaited' (Watson 2012, 336). The final -a: Hadda, the god's other name, or a feminine -a(t). Rival: an Anatolian name in Kuwa-.
 
 <!-- END kaphtor:record -->

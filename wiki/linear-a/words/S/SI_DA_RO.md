@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "siddāru"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # SI-DA-RO
@@ -77,6 +77,6 @@ di Mino; GlOS 2
 
 ### Note
 
-GO 2 recto .3 SI-DA-RO ¼ (Younger, Linear A Texts). SI-DA-RE (HT 17, HT 122a) with final o. See the lexicon entry.
+GO 2 recto .3 SI-DA-RO ¼ (Younger, Linear A Texts). SI-DA-RE (HT 17, HT 122a) with final o.
 
 <!-- END kaphtor:record -->

@@ -4,7 +4,7 @@ title: "Test I: Unsupervised Bound-Affix Morphology"
 desc: "Strict one-sided stem-containment prefix/suffix polarity and CV-affix identity tested under a discriminative margin-permutation null."
 tags: [linear-a, kernel-i, morphology, primary]
 created: 2026-11-23T19:35:00Z
-updated: 2026-11-25T15:47:00Z
+updated: 2026-12-13T05:48:54Z
 ---
 
 # Test I: Unsupervised Bound-Affix Morphology
@@ -63,4 +63,4 @@ Greek is trained **strictly on inflected running prose** (`diodorus_1_5.jsonl`, 
 
 ## 6. What It Proves & Honest Limits
 
-Provides lexicon-free, consonant-specific **grammatical** proof that Linear A's bound prefix and suffix consonants match Ancient Near Eastern Semitic rather than Greek, Anatolian, Hurrian, Hattic, Sumerian, or Latin, while honestly recording that the margin null holds under Linear A's `omission` orthography and weakens under `plene`. Paired with non-overlapping-method [[models/language-id-kernel/kernels/j-auto-anchors|Test J]] (`LA_DEDUP_9` pure strict-LB `p_concept = 0.00390`; zero shared dictionaries, glosses, or anchor lists, though 6 of J's 9 anchor types appear in Test I's 505 strict types and 3 participate in extracted affix pairs), Fisher's combined null reaches **`p = 0.00017` (`1 in 5,850`)**, pure $\text{SBB}_{\max} = 248 : 1$ (`LA_DEDUP_12` folding `PA₃` + Test I: **`p = 0.000084`**, pure $\text{SBB}_{\max} = 467 : 1$).
+Provides lexicon-free, consonant-specific **grammatical** proof that Linear A's bound prefix and suffix consonants match Ancient Near Eastern Semitic rather than Greek, Anatolian, Hurrian, Hattic, Sumerian, or Latin, while honestly recording that the margin null holds under Linear A's `omission` orthography and weakens under `plene`. Paired with non-overlapping-method [[models/language-id-kernel/kernels/j-auto-anchors|Test J]] (`LA_DEDUP_9` pure strict-LB `p_concept = 0.01310`; zero shared dictionaries, glosses, or anchor lists, though 6 of J's 9 anchor types appear in Test I's 505 strict types and 3 participate in extracted affix pairs), Fisher's combined null reaches **`p = 0.00052` (`1 in 1,930`)**, pure $\text{SBB}_{\max} = 94 : 1$ (`LA_DEDUP_12` folding `PA₃` + Test I: **`p = 0.00029`**, pure $\text{SBB}_{\max} = 157 : 1$).

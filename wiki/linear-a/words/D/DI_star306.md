@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "Diʿa"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # DI-*306
@@ -81,6 +81,6 @@ di Mino; Gelb 1980; Pagan 1998
 
 ### Note
 
-HT Wc 3017 face a QA-KU-RE · DI-\*306 ·, face b CYP+D · \*304+PA (GORILA II 77). Amorite daʿum, diʿ(atān)um 'knowledge' (Gelb 1980, 17); DAʿ-UM (no. 1491), DIʿ-ATAN-UM (no. 1507). Rival: the commodity that DI abbreviates after QE-KU-RE on HT 20. See the lexicon entry.
+HT Wc 3017 face a QA-KU-RE · DI-\*306 ·, face b CYP+D · \*304+PA (GORILA II 77). Amorite daʿum, diʿ(atān)um 'knowledge' (Gelb 1980, 17); DAʿ-UM (no. 1491), DIʿ-ATAN-UM (no. 1507). Rival: the commodity that DI abbreviates after QE-KU-RE on HT 20.
 
 <!-- END kaphtor:record -->

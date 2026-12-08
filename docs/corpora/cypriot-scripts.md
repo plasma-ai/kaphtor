@@ -4,7 +4,7 @@ title: "Cypriot Scripts: Cypro-Minoan, the Cypriot Syllabary and Eteocypriot"
 desc: Cypro-Minoan, the Cypriot syllabary and Eteocypriot as controls for Linear A, with their editions, the signary dispute, the proposed sign values and language proposals, the Eteocypriot corpus, and what this repository ships and how to query it.
 tags: [docs, corpora, cypriot, aegean]
 created: 2026-11-18T19:59:22Z
-updated: 2026-11-25T15:00:00Z
+updated: 2026-12-11T18:10:16Z
 ---
 
 # Cypriot Scripts: Cypro-Minoan, the Cypriot Syllabary and Eteocypriot
@@ -333,13 +333,32 @@ Semitic; those readings are kept with its control record in this repository (see
   7 CANDIDATE, 1 SPECULATIVE` after blind 41-text §7 holdout evaluation; `387` lexicon entries; `95` onomasticon entries; `72` ruled /
   `28` unvalued aggregate grid; T5 compliant: unvalued-sign hypotheses, `unread_words.json`, and raw unvalued sign
   contexts remain unshipped). Rendered in the wiki at `wiki/aegean/cypro-minoan/{grammar,lexicon,onomasticon,grid}.md`.
+  Query across all shipped Cypro-Minoan layers with `tools/linear_a/cm_query.py`:
+
+  ```bash
+  uv run --no-sync python tools/linear_a/cm_query.py status
+  uv run --no-sync python tools/linear_a/cm_query.py lexicon --eteocypriot
+  uv run --no-sync python tools/linear_a/cm_query.py token pi-nu --exact --contexts
+  uv run --no-sync python tools/linear_a/cm_query.py values we2
+  uv run --no-sync python tools/linear_a/cm_query.py grid --allographs
+  ```
+
   Deterministic, zero-LLM statistical tests over the shipped layers live in `models/cypro-minoan-kernel/` (`CM-G`,
   `CM-E`, `CM-O`, `CM-B`, `CM-I`, `CM-H`). Never counted with Linear A.
 
-- **IG XV 1** (`data/ane/ig-xv-1-cypriot/`, CC BY 4.0): the Cypriot syllabic inscriptions of *Inscriptiones Graecae*
-  XV 1, Cypriot Greek and Eteocypriot, with their editions, places and dates.
-  `uv run --no-sync python -m tools.ane.aneq cypriot Amathus` matches designation, title, place and edition, and
-  `--place` restricts by find place.
+- **IG XV 1 & Eteocypriot query CLI** (`data/ane/ig-xv-1-cypriot/`, CC BY 4.0): the Cypriot syllabic inscriptions of
+  *Inscriptiones Graecae* XV 1, Cypriot Greek and Eteocypriot, with their editions, places and dates.
+  `uv run --no-sync python -m tools.ane.aneq cypriot Amathus` searches all IG XV 1 records by designation, title, place
+  and edition (`--place` restricts by find place). Query the 27 Eteocypriot parts across 26 witnesses, the three
+  digraphic bilinguals (*IG* XV 1, 1, 2, 7), suffix concordances, and Cypro-Minoan comparanda links with
+  `tools/linear_a/eteocypriot_query.py`:
+
+  ```bash
+  uv run --no-sync python tools/linear_a/eteocypriot_query.py status
+  uv run --no-sync python tools/linear_a/eteocypriot_query.py document "ICS 196"
+  uv run --no-sync python tools/linear_a/eteocypriot_query.py tokens --suffix o-ti
+  uv run --no-sync python tools/linear_a/eteocypriot_query.py cm-links a-na
+  ```
 - **The Eteocypriot control:** the Amathus bilingual stands as `ETEOCYPRIOTE_AMATHUS_CONTROL` in the Eteocretan file,
   `data/linear-a/eteocretan_inscriptions.json`, with Gordon's readings and the relation `eteocypriote_control_only`:
   `uv run --no-sync python tools/linear_a/eteocretan_lookup.py --inscription ETEOCYPRIOTE_AMATHUS_CONTROL`.

@@ -8,7 +8,7 @@ form: "DE-DI"
 reading: "Dedī"
 attestations: ["HT94b"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # DE-DI
@@ -40,7 +40,7 @@ HT 94b .2 DE-DI 1, both signs whole and undotted, in the KI-RO list of five one-
 
 ## As a name
 
-HT 94b .2 DE-DI 1, in the KI-RO list of five one-unit entries (GORILA I 153). Dedī 'my beloved', as the Ugaritic PN ddy, syll. da-de₄-ya (DULAT 264), and Bin-Dadeya at Ugarit (Kinlaw 1967, 37). Rival: the Hurrian name dḏy, syll. ti-še-ia (DULAT 264). See the lexicon entry.
+HT 94b .2 DE-DI 1, in the KI-RO list of five one-unit entries (GORILA I 153). Dedī 'my beloved', as the Ugaritic PN ddy, syll. da-de₄-ya (DULAT 264), and Bin-Dadeya at Ugarit (Kinlaw 1967, 37). Rival: the Hurrian name dḏy, syll. ti-še-ia (DULAT 264).
 
 ## Cognates
 

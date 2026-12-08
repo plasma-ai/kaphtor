@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "complete"
 words: ["DA-QE-RA", "DA-TA-RA", "DI-NE", "KA-PA", "KA-PA-QE", "MA-ZU", "NI", "O-RA₂", "O-RA₂-DI-NE", "PI-TA-JA", "QE-PI-TA", "TE"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:06:02Z
 ---
 
 # HT6a
@@ -81,7 +81,7 @@ Unicode (Linear A block):
 | [[wiki/linear-a/words/N/NI\|NI]] |  | figs, 15 | CONFIRMED | CONFIRMED (lexicon) |
 | [[wiki/linear-a/words/P/PI_TA_JA\|PI-TA-JA]] | Bittaya | personal name, 'daughter of Ya', 24 | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/J/JA_plus_RU\|JA+RU]] |  | ligature with ⅓ | SPECULATIVE |  |
-| [[wiki/linear-a/words/M/MA_star321\|MA-\*321]] | maṯu | infants or young dependents, 10 | SPECULATIVE |  |
+| MA-\*321 | maṯu | infants or young dependents, 10 | SPECULATIVE |  |
 | [[wiki/linear-a/words/O/O_RA2_DI_NE\|O-RA₂-DI-NE]] | ʾŌl-dīn | personal name, 'the Foremost is judge', 2 | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/K/KA_PA_QE\|KA-PA-QE]] | kapar qē(pu) | the village's commissioner, 5¾; rival kappar qê 'vessels by the qê-measure' | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/D/DA_QE_RA\|DA-QE-RA]] | ḏā-Qīra | the (district) of Qīr, the walled town; heading of the second section | CANDIDATE | CANDIDATE (lexicon) |

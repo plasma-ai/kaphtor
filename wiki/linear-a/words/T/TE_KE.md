@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "Tegi"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # TE-KE
@@ -78,7 +78,7 @@ di Mino; Laroche 1980; Peruzzi 1957
 
 ### Note
 
-HT 85a .5 TE-KE 3, after KU-ZU-NI 5 (GORILA I 131), as TE-KI follows KU-ZU-NI on HT 13. See the lexicon entry.
+HT 85a .5 TE-KE 3, after KU-ZU-NI 5 (GORILA I 131), as TE-KI follows KU-ZU-NI on HT 13.
 
 ### Co-occurring lexicon words
 

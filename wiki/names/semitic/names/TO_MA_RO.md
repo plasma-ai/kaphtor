@@ -8,7 +8,7 @@ form: "TO-MA-RO"
 reading: "Tōmar"
 attestations: ["KO(?)Zf2"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # TO-MA-RO
@@ -40,7 +40,7 @@ In the bronze-bowl scriptio continua A-RA-KO-KU-QA-WA-SA-TO-MA-RO-AU-TA-DE-PO-NI
 
 ## As a name
 
-KO(?) Zf 2, a bronze bowl, inside the undivided sequence A-RA-KO-KU-QA-WA-SA-TO-MA-RO-AU-TA-DE-PO-NI-ZA: a palm name, Amorite Tamar-u (Gelb 1980, no. 6027), Ugaritic tmr, Hebrew Tāmār. See the lexicon entry. One witness.
+KO(?) Zf 2, a bronze bowl, inside the undivided sequence A-RA-KO-KU-QA-WA-SA-TO-MA-RO-AU-TA-DE-PO-NI-ZA: a palm name, Amorite Tamar-u (Gelb 1980, no. 6027), Ugaritic tmr, Hebrew Tāmār. One witness.
 
 ## Cognates
 

@@ -8,7 +8,7 @@ form: "PA₃-NI-WI"
 reading: "bānīy"
 attestations: ["SYZa4"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # PA₃-NI-WI
@@ -40,7 +40,7 @@ SY Za 4, the Syme libation formula, beside A-TA-I-\*301-WA-JA and JA-I-NWA-RO. �
 
 ## As a name
 
-SY Za 4. See the lexicon entry. One witness.
+SY Za 4. One witness.
 
 ## Cognates
 

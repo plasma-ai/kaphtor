@@ -56,8 +56,8 @@ updated: 2026-12-07T22:45:49Z
 | Tier | Tier 2 (CANDIDATE) |
 | Focus sequence | 056-047-031 |
 | Words | DU-KA-RE |
-| Gloss | du-ka-re ('male \[animal / person\]' or memorial/record, cf. syllabic Ug. da-ka-rù / Akk. zikaru) |
-| Notes | Knossos clay nodule: standalone 056-047-031. |
+| Gloss | male (du-ka-re, dakar) |
+| Notes | Impression of a four-sided seal on face α of the Knossos crescent CHIC_011, beside \]044-005 (CHIC 1996, 207; CMS II, 8, 73). |
 
 ## Lexicon entries attested
 

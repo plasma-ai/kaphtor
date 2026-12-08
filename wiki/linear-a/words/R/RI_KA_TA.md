@@ -12,7 +12,7 @@ confidence_score: 0.35
 reading: "Likata"
 attestations: ["HT146"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # RI-KA-TA
@@ -78,6 +78,6 @@ di Mino
 
 ### Note
 
-Egyptian Ri-ka-ta, Kom el-Hetan list of Amenhotep III, beside the names read as Amnisos and Knossos; Lyktos (Astour 1966, 317). The -ata ending matches the Egyptian form, a Semitic feminine in status absolutus, which Astour puts down to transmission through the Syrian coast; language unknown. See the lexicon entry.
+Egyptian Ri-ka-ta, Kom el-Hetan list of Amenhotep III, beside the names read as Amnisos and Knossos; Lyktos (Astour 1966, 317). The -ata ending matches the Egyptian form, a Semitic feminine in status absolutus, which Astour puts down to transmission through the Syrian coast; language unknown.
 
 <!-- END kaphtor:record -->

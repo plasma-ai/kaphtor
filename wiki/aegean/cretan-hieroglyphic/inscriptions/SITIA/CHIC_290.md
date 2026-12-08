@@ -9,7 +9,7 @@ site: "Sitia (provenance uncertain)"
 period: "MR I"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-10T16:50:26Z
 ---
 
 # CHIC_290—Four-sided prism #290
@@ -55,7 +55,8 @@ updated: 2026-12-07T22:45:49Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | unassigned group of the seals and the Knossos accounts; on the bar CHIC_056 it stands beside each amount at about a tenth of it |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/051_RE\|&#91;051&#93;-RE-Ṯ]] | `051-031-005` | Tier 0 (UNASSIGNED) | unassigned group on face γ of the four-sided jasper prism CHIC_290 |
 
 ## Source
 

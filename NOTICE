@@ -154,12 +154,17 @@ LiLa LatInfLexi Latin forms (data/share-alike/latin/)
 EUPT Ugaritic vocalized tokens (data/share-alike/ugaritic/)
   Electronic Ugaritic Poetic Texts (EUPT), CC BY-SA 4.0. Anything derived from this file carries the same terms.
 
-Linear B tokens of Pylos and Knossos (data/share-alike/linear-b/)
+Linear B tokens of Pylos and Knossos & Linear B onomasticon (data/share-alike/linear-b/)
   DAMOS, the Database of Mycenaean at Oslo (https://damos.hf.uio.no), by Federico Aurora, University of Oslo,
-  CC BY-NC-SA 4.0. The transliterations were taken from LiBER, Linear B Electronic Resources
+  CC BY-NC-SA 4.0. The transliterations in linear_b_tokens.jsonl were taken from LiBER, Linear B Electronic Resources
   (https://liber.cnr.it), by Maurizio Del Freo and Francesco Di Filippo, CNR, which states no licence, and
-  checked tablet by tablet against DAMOS. For non-commercial use; anything derived from this file carries the
-  same terms.
+  checked tablet by tablet against DAMOS. For non-commercial use; anything derived from linear_b_tokens.jsonl, or
+  from the DAMOS figures in linear_b_onomasticon.json (site counts, tablet series, administrative domains, scribal
+  hands, attestations, source_verified_count), carries CC BY-NC-SA 4.0. The onomasticon schema, analytical tags,
+  and linear_b_onomasticon_overrides.json are di Mino, CC BY 4.0. The closed handbooks (DMic I-II, DMic Suplemento
+  2020, Killen 2024, Nakassis 2013, Ventris & Chadwick 1956) and the web site linearb.xyz, which states no licence,
+  are cited strictly by work, lemma, printed page, and structured analytical codes; no verbatim prose from them
+  ships.
 
 Noto Sans Linear A, Noto Sans Linear B, Noto Sans Cypro-Minoan and Noto Sans Anatolian Hieroglyphs (assets/fonts/)
   SIL Open Font License 1.1 (assets/fonts/OFL.txt).

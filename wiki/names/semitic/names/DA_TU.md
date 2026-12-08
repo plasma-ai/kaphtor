@@ -8,7 +8,7 @@ form: "DA-TU"
 reading: "ḏātu"
 attestations: ["HT123+124a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-30T14:49:44Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # DA-TU
@@ -40,7 +40,7 @@ HT 123+124a .6 DA-TU OLIV 15, \*308 4¼, KI-RO ¾, the fourth holder after KI-TA
 
 ## As a name
 
-HT 123+124a .6 DA-TU OLIV 15, the fourth olive-and-oil holder (GORILA I 211). ḏātu: the feminine of ḏū 'he of', Ugaritic dt (DULAT 252), Arabic ḏātu (Lane 984), Sabaic PNf ḏt + clan name (Sabaweb lemma 1281). Rival: daṯʾu 'spring pasture' (CAD D 163–164). See the lexicon entry.
+HT 123+124a .6 DA-TU OLIV 15, the fourth olive-and-oil holder (GORILA I 211). ḏātu: the feminine of ḏū 'he of', Ugaritic dt (DULAT 252), Arabic ḏātu (Lane 984), Sabaic PNf ḏt + clan name (Sabaweb lemma 1281). Rival: daṯʾu 'spring pasture' (CAD D 163–164).
 
 ## Cognates
 

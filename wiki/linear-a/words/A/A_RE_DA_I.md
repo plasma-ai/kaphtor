@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "Ar-tae"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # A-RE-DA-I
@@ -77,7 +77,7 @@ di Mino; Gelb, Purves, and MacRae 1943; DMic I; Davis 2026b
 
 ### Note
 
-HT 29 .5 A-RE-DA-I 2 (GORILA I 55). Nuzi A-ar-da-e beside A-ar-ta-e (Gelb, Purves, and MacRae 1943, 33). See the lexicon entry.
+HT 29 .5 A-RE-DA-I 2 (GORILA I 55). Nuzi A-ar-da-e beside A-ar-ta-e (Gelb, Purves, and MacRae 1943, 33).
 
 ### Co-occurring lexicon words
 

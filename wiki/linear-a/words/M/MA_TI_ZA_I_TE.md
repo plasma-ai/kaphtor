@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "Matiʿ-zayti"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T05:48:37Z
 ---
 
 # MA-TI-ZA-I-TE
@@ -81,10 +81,10 @@ di Mino; Gelb 1980; HALOT; GlOS 2
 
 ### Note
 
-PK 1 .7 MA-TI-ZA-I-TE 1, in a roster of names entered singly (GORILA I 281). Matiʿ-zayti, Amorite MTʿ 'to protect' (Gelb 1980, 25), spelt MA-TI- as Matiʿ-ʾIl (no. 4568), + zayt 'olive tree' (HALOT 268), as in Hebrew Zêtān (HALOT 269). Rival: Hurrian mat-. See the lexicon entry.
+PK 1 .7 MA-TI-ZA-I-TE 1, in a roster of names entered singly (GORILA I 281). Matiʿ-zayti, Amorite MTʿ 'to protect' (Gelb 1980, 25), spelt MA-TI- as Matiʿ-ʾIl (no. 4568), + zayt 'olive tree' (HALOT 268), as in Hebrew Zêtān (HALOT 269). Rival: Hurrian mat-.
 
 ### Co-occurring lexicon words
 
-Readings from the lexicon as it stands: [[wiki/linear-a/words/A/A_DU_ZA|A-DU-ZA]] ʾAddu-ʿazz, [[wiki/linear-a/words/M/MA_KA_I_TA|MA-KA-I-TA]] Makīt.
+Readings from the lexicon as it stands: [[wiki/linear-a/words/A/A_DU_ZA|A-DU-ZA]] Ḥaduṯ, [[wiki/linear-a/words/M/MA_KA_I_TA|MA-KA-I-TA]] Makīt.
 
 <!-- END kaphtor:record -->

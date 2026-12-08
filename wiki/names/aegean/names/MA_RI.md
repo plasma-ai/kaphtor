@@ -8,7 +8,7 @@ form: "MA-RI"
 reading: "Mari"
 attestations: ["HT128a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # MA-RI
@@ -38,7 +38,7 @@ HT 128a .4 MA-RI, both signs whole, after GRA+KU 4 at the end of the face; face 
 
 ## As a name
 
-HT 128a .4, a recipient in a barley list, its GRA+KU 6 carried to face b (GORILA I 221). Linear B ma-ri, a place at Knossos, KN Dl 947.B, 948.B (DMic I 425). Rival: Mari on the Euphrates (Cline 2014, 19). See the lexicon entry.
+HT 128a .4, a recipient in a barley list, its GRA+KU 6 carried to face b (GORILA I 221). Linear B ma-ri, a place at Knossos, KN Dl 947.B, 948.B (DMic I 425). Rival: Mari on the Euphrates (Cline 2014, 19).
 
 ## Cognates
 

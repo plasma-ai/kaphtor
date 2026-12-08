@@ -57,7 +57,7 @@ updated: 2026-12-07T22:45:49Z
 | Focus sequence | alpha: 042-070-038 &gt;&lt; |
 | Words | A-NA\*-JA |
 | Gloss | ʿAnāya / ʾAnāya (a-na\*-ja, personal name of a Knossos seal owner; stamped twice on crescent CHIC_022) |
-| Notes | Two of three signs are PROBABLE, linking Knossos sealing #163 directly to clay crescent CHIC_022 (gamma X 055-070-049\[). |
+| Notes | Knossos sealing written &gt;&lt;, so ja-na\*-a is also possible. The same seal stamps the crescent CHIC_022 twice, where γ has X 055-070-049\[. |
 
 ## Lexicon entries attested
 

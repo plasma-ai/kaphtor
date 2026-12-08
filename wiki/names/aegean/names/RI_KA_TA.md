@@ -8,7 +8,7 @@ form: "RI-KA-TA"
 reading: "Likata"
 attestations: ["HT146"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # RI-KA-TA
@@ -38,7 +38,7 @@ HT 146 .4 RI-KA-TA 30, the last of four entries of 30 (\]QE\[ 30, RI-\*305 30, M
 
 ## As a name
 
-Egyptian Ri-ka-ta, Kom el-Hetan list of Amenhotep III, beside the names read as Amnisos and Knossos; Lyktos (Astour 1966, 317). The -ata ending matches the Egyptian form, a Semitic feminine in status absolutus, which Astour puts down to transmission through the Syrian coast; language unknown. See the lexicon entry.
+Egyptian Ri-ka-ta, Kom el-Hetan list of Amenhotep III, beside the names read as Amnisos and Knossos; Lyktos (Astour 1966, 317). The -ata ending matches the Egyptian form, a Semitic feminine in status absolutus, which Astour puts down to transmission through the Syrian coast; language unknown.
 
 ## Cognates
 

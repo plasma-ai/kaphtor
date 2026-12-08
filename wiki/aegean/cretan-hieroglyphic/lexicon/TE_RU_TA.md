@@ -8,11 +8,11 @@ form: "TE*-RU-TA*"
 tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.3
-reading: "ṯarwat- / tīrāṯ-"
+reading: "ṯarwat-"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-07T17:00:05Z
-updated: 2026-12-07T17:00:05Z
+updated: 2026-12-10T16:50:26Z
 ---
 
 # TE*-RU-TA* (029-077-049)
@@ -30,29 +30,26 @@ updated: 2026-12-07T17:00:05Z
 | Headword | TE\*-RU-TA\* |
 | CH sequence | `029-077-049` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_029\|CH_029]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_077\|CH_077]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_049\|CH_049]]) |
 | Sign-value basis | 029=te SPECULATIVE; 077=ru PROBABLE; 049=ta SPECULATIVE |
-| Proposed reading | ṯarwat- / tīrāṯ- |
+| Proposed reading | ṯarwat- |
 | Meaning | abundance, fertility |
-| Root | ṯ-r-w / t-r-ṯ |
-| Proto-Semitic | \*tīrāṯ- (ID S26) |
+| Root | ṯ-r-w |
+| Proto-Semitic | \*ṯVrVw- (ID 1490) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
-| Semantic field | commodity / blessing |
+| Semantic field | ritual |
 | Language layer / family | Semitic / Semitic |
 
 ## Cognates & primary sources
 
 | Language | Citation |
 |---|---|
-| Ugaritic | ṯrt 'abundance, fertility' (DULAT 920; \*ṯVrVw-); trṯ 'new wine, must' (DULAT 867); ṯlṯ 'three' (DULAT 894–897) |
-| Hebrew | tîrôš 'must, new wine' (HALOT 1727–1728); šālōš 'three' (HALOT 1544) |
-| Phoenician | trš 'must, new wine' (DNWSI 1234) |
+| Ugaritic | ṯrt 'abundance, fertility', bt ṯrt 'the fertile daughter', KTU 1.24:5–6 (DULAT 920) |
+| Arabic | ṯarwat 'richness' (Lane 335–336, cited in DULAT 920) |
 
 ## Symmetric multi-family rivals
 
 | Family | Assessment |
 |---|---|
-| Luwian | No exact t-r-t match (voiced t-r-d hits \*tarud- 'wood, statue') |
-| Hurrian | No exact t-r-t match |
-| Egyptian | ṯrt 'willow' |
+| Egyptian | ṯr.t 'willow' (Wb 5, 385.13–386.3) |
 
 ## Attestations
 
@@ -62,6 +59,6 @@ updated: 2026-12-07T17:00:05Z
 
 ## Notes
 
-Dark grey jasper four-sided prism CHIC_295, face beta (025-077-049, HM 1537, CMS II, 2, 316; CHIC 1996, 277), flanked by 044-049, 057-034-056 (da\*-su-du), and X 044-005 + frontal cat mask SM 74. Matches Ugaritic ṯrt 'abundance, fertility' (DULAT 920). Rival: Ugaritic trṯ 'new wine, must' (DULAT 867; Heb. tîrôš, HALOT 1727–1728) or ṯlṯ 'three' (DULAT 894–897). One attestation.
+Face β of the four-sided dark grey jasper prism CHIC_295, CR S (4/4) 02, X 029-077-049, its find-place on Crete unrecorded (HM 1537; CMS II, 2, 316; CHIC 1996, 276–277). The other faces carry \[044\]-ta\*, X da\*-su-du with 056 in italics, and X \[044\]-ṯ followed by a cat's head, which CHIC marks {!} and Ferrara, Weingarten and Cadogan (2016, 89) count among the cat heads beside the trowel-eye formula. Rival: Ugaritic trṯ 'new wine' (DULAT 867), the word ti\*-re-su of the Neapolis prism CHIC_314.
 
 <!-- END kaphtor:record -->

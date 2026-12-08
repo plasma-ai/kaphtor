@@ -10,7 +10,7 @@ sign_number: "AB29"
 status: "conventional"
 value: "bu"
 created: 2026-11-17T22:47:56Z
-updated: 2026-12-03T19:34:22Z
+updated: 2026-12-08T15:17:32Z
 ---
 
 # PU₂
@@ -52,6 +52,7 @@ Linear B pu₂ writes /pʰu/ or /bu/, from \*/bʰu/ (Melena 2014, 71–72); Salg
 
 | Word | Reading | Confidence |
 |---|---|---|
+| [[wiki/linear-a/words/A/A_PU2_NA_DU\|A-PU₂-NA-DU]] | ha-Bunadu | SPECULATIVE |
 | [[wiki/linear-a/words/D/DU_PU2_RE\|DU-PU₂-RE]] | dubur | PROBABLE |
 | [[wiki/linear-a/words/P/PU2_RE_JA\|PU₂-RE-JA]] | burē(t)yā | SPECULATIVE |
 | [[wiki/linear-a/words/S/SU_PU2\|SU-PU₂]] | Ṣubʾu | SPECULATIVE |

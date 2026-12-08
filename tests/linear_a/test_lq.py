@@ -81,6 +81,17 @@ def test_word_searches_the_lexicon_and_the_onomasticon(data):
     assert [r["token"] for r in onomasticon] == ["KU-PA₃-NU"]
 
 
+def test_output_is_utf8_under_an_ascii_locale(data):
+    env = {**os.environ, "PYTHONDONTWRITEBYTECODE": "1", "KAPHTOR_DATA": str(data),
+           "LC_ALL": "C", "LANG": "C", "PYTHONUTF8": "0"}
+    env.pop("PYTHONIOENCODING", None)
+    done = subprocess.run([sys.executable, str(LQ), "--json", "word", "KU"], cwd=ROOT, env=env,
+                          capture_output=True, timeout=120)
+    assert done.returncode == 0, done.stderr.decode("utf-8", "replace")
+    _, onomasticon = json_documents(done.stdout.decode("utf-8"))
+    assert [r["token"] for r in onomasticon] == ["KU-PA₃-NU"]
+
+
 def test_raw_sql_runs_without_the_sql_command(data):
     done = run("SELECT count(*) AS n FROM lexicon WHERE confidence = 'PROBABLE'", "--json", data=data)
     assert done.returncode == 0, done.stderr

@@ -57,7 +57,7 @@ updated: 2026-12-07T22:45:49Z
 | Focus sequence | a: X 008-056-070 0 |
 | Words | I\*-DU-NA\* |
 | Gloss | i\*-du-na\* (personal name Yidūna 'our strength', Eblaite i-du-na) |
-| Notes | Stamped Quartier Mu vessel handle reinforcing CHIC_076 (i\*-du-ra) in favoring 008=i over rival 008=wa on Malia clay documents. Rival: Ugaritic ảdn 'lord, master' (DULAT 19–20) or ỉdn 'authorisation' (DULAT 20). |
+| Notes | Impression of a one-sided seal on the handle of a trefoil-mouthed jug from Malia Quartier Mu (CHIC 1996, 191). |
 
 ## Lexicon entries attested
 

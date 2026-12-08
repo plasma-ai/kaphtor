@@ -8,7 +8,7 @@ form: "DU-NE-MI"
 reading: "ḏū-naʿmi"
 attestations: ["HT127a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # DU-NE-MI
@@ -40,7 +40,7 @@ HT 127a .2 DU-NE-MI 1̣\[, all three signs whole and undotted at the head of the
 
 ## As a name
 
-HT 127a .2 DU-NE-MI 1, one man (GORILA I 219). ḏū-naʿmi: DU ḏū 'he of', as DU-ZU-WA, + naʿmi 'grace', Amorite NA-AḪ-MI, NA-MI-ᵈDA-GAN (Gelb nos. 4893, 4999). See the lexicon entry.
+HT 127a .2 DU-NE-MI 1, one man (GORILA I 219). ḏū-naʿmi: DU ḏū 'he of', as DU-ZU-WA, + naʿmi 'grace', Amorite NA-AḪ-MI, NA-MI-ᵈDA-GAN (Gelb nos. 4893, 4999).
 
 ## Cognates
 

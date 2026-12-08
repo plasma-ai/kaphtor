@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.25
 reading: "kapar qē(pu)"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # KA-PA-QE
@@ -81,7 +81,7 @@ di Mino; CAD Q; GlOS 1
 
 ### Note
 
-HT 6a .4–5 KA-PA-QE 5¾, whole (GORILA I 13), the last fig entry under KA-PA. KA-PA 'village' with QE for QE-PU qēpu 'commissioner' (CAD Q 264). See the lexicon entry. Rival: 'the village: measures (qê)'.
+HT 6a .4–5 KA-PA-QE 5¾, whole (GORILA I 13), the last fig entry under KA-PA. KA-PA 'village' with QE for QE-PU qēpu 'commissioner' (CAD Q 264). Rival: 'the village: measures (qê)'.
 
 ### Co-occurring lexicon words
 

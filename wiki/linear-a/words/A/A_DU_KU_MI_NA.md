@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "ʾAddu-kummina"
 attestations: ["ZA10a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-13T05:48:37Z
 ---
 
 # A-DU-KU-MI-NA
@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-ZA 10a: a roster entry counted 1, beside A-KU-MI-NA. A-DU Addu + KU-MI kummi 'cella', as in SI-DU-QI-KU-MI Ṣiduqi-kummi, god first + -NA, the gentilic -ān of KI-RE-TA-NA Kretan: 'the one of Addu's cella'. Akkadian sings a cella-song for Adad (CT 15 3 i 3) and once sends Ištar 'with her cella', its staff (Maqlû II 195). Weak point: kummu names personnel only there. Rivals: A-DU + √k-m-n 'Addu has sheltered' (#3237), Amorite Ka-mi-nu-um (Gelb 1980, no. 3970); A-DU + KU-MI-NA 'cumin', which is measured (MY Ge 605 ku-mi-no Z 2), where this entry is counted 1.
+ZA 10a: a roster entry counted 1, beside A-KU-MI-NA. A-DU Addu + KU-MI kummi 'cella', as in SI-DU-QI-KU-MI Ṣiduqi-kummi, god first + -NA, the gentilic -ān of KI-RE-TA-NA Kretan: 'the one of Addu's cella'. CT 15 3 i 3 has a cella-song for Adad, and Maqlû II 195 has Ištar 'with her cella', that is, with its staff. Weak point: kummu names personnel only there. Rivals: A-DU + √k-m-n 'Addu has sheltered' (#3237), Amorite Ka-mi-nu-um (Gelb 1980, no. 3970); A-DU + KU-MI-NA 'cumin', which is measured (MY Ge 605 ku-mi-no Z 2), where this entry is counted 1.
 
 ### Cognates
 

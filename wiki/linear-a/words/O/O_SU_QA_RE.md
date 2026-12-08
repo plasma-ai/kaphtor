@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "ʾō Sōkar"
 attestations: ["TLZa1"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # O-SU-QA-RE
@@ -79,7 +79,7 @@ di Mino, Ya Diktu; Peust 1999; Kilani 2019; Gauthier 1907; Hoch 1994; GlOS 2, 19
 
 ### Note
 
-ʾō Sōkar, 'O Sokar', in the deity slot of the Troullos formula (di Mino, Ya Diktu). See the lexicon entry.
+ʾō Sōkar, 'O Sokar', in the deity slot of the Troullos formula (di Mino, Ya Diktu).
 
 ### Co-occurring lexicon words
 

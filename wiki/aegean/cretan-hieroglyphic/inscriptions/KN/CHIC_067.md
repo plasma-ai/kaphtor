@@ -49,7 +49,7 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_171|CH_\*171]] (curved three-lobed botanical spray logogram (CHIC \*171)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_155|CH_\*155]] (fig branch logogram (FIC, CHIC \*155 = CH 024 ni)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_156|CH_\*156]] (wine logogram (VIN, CHIC \*156)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_180|CH_\*180]] (hooked staff with three crossbars logogram (CHIC \*180)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_152|CH_\*152]] (profile calf / bovine head logogram (CHIC \*152 = CH 013)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (paired lobes on a stem), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_171|CH_\*171]] (curved three-lobed botanical spray logogram (CHIC \*171)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_155|CH_\*155]] (fig branch logogram (FIC, CHIC \*155 = CH 024 ni)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_156|CH_\*156]] (wine logogram (VIN, CHIC \*156)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_180|CH_\*180]] (hooked staff with three crossbars logogram (CHIC \*180)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_152|CH_\*152]] (profile calf / bovine head logogram (CHIC \*152 = CH 013)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (lyre?), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)).
 
 ## Lexicon entries attested
 

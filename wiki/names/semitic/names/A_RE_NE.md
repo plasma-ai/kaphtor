@@ -8,7 +8,7 @@ form: "A-RE-NE"
 reading: "ʾAren"
 attestations: ["KNZf13"]
 created: 2026-11-17T19:56:25Z
-updated: 2026-11-17T19:56:25Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # A-RE-NE
@@ -39,7 +39,7 @@ KN Zf 13, signs 1–3, opening the spiral on the gold ring HM 530 (GORILA IV 152
 
 ## As a name
 
-KN Zf 13, signs 1–3 of the gold ring's spiral, before SI-DI-\*301 Ṣidna: 'Aren of Sidon'. ʾAren 'ibex': Ugaritic ảrn, a man's name (KTU 4.832:3; DULAT 100), Hebrew ʾĂrān, an Edomite (Gen 36:28; HALOT 89). A man's name stands before his city in lists from Ugarit, \]PN URU ṣi-d\[u-na-iu\] (PRU 6 81:4; DULAT 769). Rival: ʾarān 'chest, ark'. See the lexicon entry.
+KN Zf 13, signs 1–3 of the gold ring's spiral, before SI-DI-\*301 Ṣidna: 'Aren of Sidon'. ʾAren 'ibex': Ugaritic ảrn, a man's name (KTU 4.832:3; DULAT 100), Hebrew ʾĂrān, an Edomite (Gen 36:28; HALOT 89). A man's name stands before his city in lists from Ugarit, \]PN URU ṣi-d\[u-na-iu\] (PRU 6 81:4; DULAT 769). Rival: ʾarān 'chest, ark'.
 
 ## Cognates
 

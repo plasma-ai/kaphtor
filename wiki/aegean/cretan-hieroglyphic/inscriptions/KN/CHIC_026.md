@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-12T16:14:37Z
 ---
 
 # CHIC_026—Nodule #026
@@ -42,14 +42,30 @@ updated: 2026-12-07T22:45:49Z
 
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
-| alpha | `sigillum` | unmarked | sigillum |  |
+| alpha | `sigillum_H sigillum_non_H` | unmarked | sigillum |  |
 | beta | `vacat` | unmarked | vacat |  |
 | gamma | `X 011-092` | unmarked | signs |  |
 | delta | `\*153` | unmarked | signs |  |
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_011|CH_011]] (frontal horned head), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (paired lobes on a stem), [[wiki/aegean/cretan-hieroglyphic/signs/CH_153|CH_\*153]] (grain / wheat logogram (GRA, CHIC \*153)).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_011|CH_011]] (frontal horned head), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (lyre?), [[wiki/aegean/cretan-hieroglyphic/signs/CH_153|CH_\*153]] (grain / wheat logogram (GRA, CHIC \*153)).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | γ: X 011-092 \| δ: \*153 |
+| Words | SI\*-RU\*, \*153 |
+| Gloss | γ: singer (si\*-ru\*, šīru) \| δ: grain (\*153) |
+| Notes | Faces γ and δ are incised, face α sealed twice. The nodule records grain for a singer, as Linear A HT 90 gives GRA 1 to the singer of the Lady. |
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/SI_RU\|SI\*-RU\*]] | `011-092` | Tier 1 (SPECULATIVE) | singer |
 
 ## Apparatus
 

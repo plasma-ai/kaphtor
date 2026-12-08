@@ -8,7 +8,7 @@ form: "MA-TI-ZA-I-TE"
 reading: "Matiʿ-zayti"
 attestations: ["PK1"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-13T05:48:48Z
 ---
 
 # MA-TI-ZA-I-TE
@@ -40,7 +40,7 @@ PK 1 .7 MA-TI-ZA-I-TE 1, whole and undotted, in a roster of names each counted 1
 
 ## As a name
 
-PK 1 .7 MA-TI-ZA-I-TE 1, in a roster of names entered singly (GORILA I 281). Matiʿ-zayti, Amorite MTʿ 'to protect' (Gelb 1980, 25), spelt MA-TI- as Matiʿ-ʾIl (no. 4568), + zayt 'olive tree' (HALOT 268), as in Hebrew Zêtān (HALOT 269). Rival: Hurrian mat-. See the lexicon entry.
+PK 1 .7 MA-TI-ZA-I-TE 1, in a roster of names entered singly (GORILA I 281). Matiʿ-zayti, Amorite MTʿ 'to protect' (Gelb 1980, 25), spelt MA-TI- as Matiʿ-ʾIl (no. 4568), + zayt 'olive tree' (HALOT 268), as in Hebrew Zêtān (HALOT 269). Rival: Hurrian mat-.
 
 ## Cognates
 
@@ -67,6 +67,6 @@ Read words on the same documents.
 | Word | Reading | Meaning |
 |---|---|---|
 | [[wiki/names/semitic/names/MA_KA_I_TA\|MA-KA-I-TA]] | Makīt | personal name (f.), the feminine of Makī (MA-KA-I-SE) |
-| [[wiki/names/semitic/names/A_DU_ZA\|A-DU-ZA]] | ʾAddu-ʿazz | ʾAddu-ʿazz (personal name), 'Addu is strong' |
+| [[wiki/names/semitic/names/A_DU_ZA\|A-DU-ZA]] | Ḥaduṯ | personal name, 'New Moon'; a spelling of U-DE-ZA Ḥudeṯ |
 
 <!-- END kaphtor:record -->

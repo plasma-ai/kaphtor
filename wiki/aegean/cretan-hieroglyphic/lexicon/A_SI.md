@@ -1,7 +1,7 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/A_SI
 title: "A-SI* (042-053)"
-desc: "Cretan Hieroglyphic word A-SI* [042-053], Tier 1 SPECULATIVE: physician, a title (seal impression on the Phaistos clay sealing CHIC_151, stamped three times)."
+desc: "Cretan Hieroglyphic word A-SI* [042-053], Tier 1 SPECULATIVE: physician."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
 form: "A-SI*"
@@ -12,7 +12,7 @@ reading: "ʾāsiy / *a-si"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-03T00:51:40Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-09T20:12:21Z
 ---
 
 # A-SI* (042-053)
@@ -31,7 +31,7 @@ updated: 2026-12-07T02:51:06Z
 | CH sequence | `042-053` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_042\|CH_042]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_053\|CH_053]]) |
 | Sign-value basis | 042=a PROBABLE; 053=si SPECULATIVE |
 | Proposed reading | ʾāsiy / \*a-si |
-| Meaning | physician, a title (seal impression on the Phaistos clay sealing CHIC_151, stamped three times) |
+| Meaning | physician |
 | Root | ʾ-s-y |
 | Proto-Semitic | \*ʾsy (ID 4409) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
@@ -42,16 +42,9 @@ updated: 2026-12-07T02:51:06Z
 
 | Language | Citation |
 |---|---|
-| Akkadian | asû A 'physician' (CAD A/2 344–347) |
-| Amorite | ʔāsiy 'physician' |
+| Akkadian | asû A 'physician', a Sumerian loanword (CAD A/2, 344) |
+| Amorite | ʔašijum 'physician' (Gelb 1980, 13) |
 | Aramaic | ʾsy 'physician' (DNWSI 88) |
-
-## Symmetric multi-family rivals
-
-| Family | Assessment |
-|---|---|
-| Luwian | Compare \*asiya- (#197 'love') |
-| Hurrian/Egyptian | No exact matches |
 
 ## Attestations
 
@@ -61,6 +54,6 @@ updated: 2026-12-07T02:51:06Z
 
 ## Notes
 
-A seal carries a title or a name, and the group belongs with the two-sign seal groups that open with 042 (a-sa 16 times, a-ja 5). 053 = si serves this reading and ka-si 'cup'. CHIC marks the direction as open, so si-a is not excluded.
+Stamped three times on the Phaistos sealing CHIC_151 by a three-sided seal; CHIC (1996, 201) adds that it "serait la seule inscription du « Deposito delle cretule »". The sign list marks this 053 uncertain (CHIC 1996, 409), and the direction is open, so si-a is possible.
 
 <!-- END kaphtor:record -->

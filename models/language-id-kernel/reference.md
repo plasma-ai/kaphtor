@@ -1,13 +1,15 @@
 ---
 name: models/language-id-kernel/reference
 title: "Reference Documentation: Twelve-Test Probabilistic Language Identification of Linear A"
-desc: "Mathematical specification, calibration gates, signed A–D Linear A baseline, extended E–J ledgers, stress-test ablations, and methodological limits (see tests/k-fractions.md and l-homomorph.md for Tests K & L)."
+desc: "Mathematical specification, calibration gates, signed A–D Linear A baseline, extended E–J ledgers, stress-test ablations, and methodological limits (see kernels/k-fractions.md and kernels/l-homomorph.md for Tests K & L)."
 tags: [linear-a, reference, statistics, preregistration]
 created: 2026-11-22T00:00:00Z
-updated: 2026-12-01T18:15:00Z
+updated: 2026-12-13T05:48:54Z
 ---
 
 # Reference Documentation: Twelve-Test Probabilistic Language Identification of Linear A
+
+[[models/language-id-kernel/_index|..]]
 
 ## 1. Design Principles & Anti-Circularity Guarantees
 
@@ -89,14 +91,14 @@ Run record: `runs/kaphtor-kernel-linear-a-20261122T222434Z.json` (505 distinct u
 | **G. Formula Variant Coherence** (`dialect_g.py`) | 10,000 random 4-rule bundles | 5 variant pairs (`PK Za 11` vs. common; `[U-NA-RU-KA-NA-SI]` restoration) | **No rival scored** *(4-rule bundle)* | `5 / 5` hits | **`+50.05`** | **`0.00010`** |
 | **H. Roster Onomastics** (`onomastics_h.py`) | Size-equalized (`1,314`/arm standalone; `1,200` pre-standalone Amorite) | 57 roster slots (`WORD 1`) | **Mycenaean LB words** *(general tablet words)* | Levant Semitic #2 (`6.14` vs. Kassite `6.93`, Hurr `7.19`, Anat `7.43`) | `+1.56` (Levant Sem.) | `0.0649` |
 
-*Notes on E–H:* Test F's Semitic commodity synsets were compiled from *Ya Diktu* App. C.5 alongside standard rival qualifiers (so an independent blind-builder synset audit remains the gold standard). Test G tests 4-rule compression on `PK Za 11` without scoring any rival language and does not establish a two-region dialect split. Test H compares 57 syntactic `WORD 1` slots against general Linear B, Hurrian, and Hittite tablet words alongside Levantine Semitic and Kassite personal-name rosters.
+*Notes on E–H:* Test F's Semitic commodity synsets were compiled from *Ya Diktu* App. C.5 alongside standard rival qualifiers (now audited under a partition-normalized, equal-capacity 5-language steelman across `n = 10 → 36` ligatures in [kernel-f-sensitivity-expansion.md](kernel-f-sensitivity-expansion.md), keeping Test F strictly auxiliary). Test G tests 4-rule compression on `PK Za 11` without scoring any rival language and does not establish a two-region dialect split. Test H compares 57 syntactic `WORD 1` slots against general Linear B, Hurrian, and Hittite tablet words alongside Levantine Semitic and Kassite personal-name rosters.
 
 ### 4.4 Tests I–J (`2026-11-23`, Bound Morphology & Zero-Curation Dictionary Audit)
 
 | Test | Calibration Gate | Linear A Target | Winner | Margin / $\Delta\text{LL}$ | Null #1 | Null #2 |
 |---|---|---|---|---|---|---|
 | **I. Bound Affix Morphology** (`morphology_i.py`, `runs/morphology-i-2026-11-23.json`) | **PASS** (7/7 dev `p_cv=0.00050`; Linear B → Greek `M=+472.95, p_M=0.02679` standalone, 5/5 seeds `p_M=0.0015–0.0485` full) | 505 strict Linear A types (`p_pre=0.419` vs Semitic `0.393–0.404`) | **Semitic** *(5/5 seeds `omission`)* | **`M = +40.03`** *(standalone ANE Semitic)* / **`mean M = +32.35`** *(full 7-member)* | `Z_cv = +2.55, p_cv = 0.00040` *(standalone)* / `p_cv = 0.01920` *(full)* | Margin null: **`Z_M = +2.63, p_M = 0.00360`** *(standalone)* / **`mean p_M = 0.0385`** *(full)* |
-| **J. Zero-Curation Dict Audit** (`auto_anchors_j.py`, `runs/auto-anchors-j-standalone-2026-11-23.json` & `runs/auto-anchors-j-2026-11-23.json`) | **PASS** (Linear B → Greek `p_perm=0.00010, p_concept=0.01389` standalone vs Sumerian `p_perm=0.061` & Semitic `0.170 / 0.775`) | Linear A `FULL_8` (`cap=40`) | **Semitic** | **`ΔLL = +4.05`** *(standalone vs ePSD2 Sumerian & LSJ Greek)* / **`+2.34`** *(pre-Sumerian 5-lang)* | **`Z_perm = +3.75–+4.85, p_perm = 0.00010`** | Concept shuffle (`5,040` perms): **`p_concept = 0.02520`** *(standalone)* / **`0.00893`** *(full; Sumerian `0.637`, Greek `0.588`)* |
+| **J. Zero-Curation Dict Audit** (`auto_anchors_j.py`, `runs/auto-anchors-j-standalone-2026-11-25.json` & `runs/auto-anchors-j-2026-11-23.json`) | **PASS** (Linear B → Greek `p_perm=0.00010, p_concept=0.01389` standalone vs Sumerian `p_perm=0.061` & Semitic `0.181 / 0.667`) | Linear A `FULL_8` (`cap=40`) | **Semitic** | **`ΔLL = +4.13`** *(standalone vs ePSD2 Sumerian & LSJ Greek)* / **`+2.34`** *(pre-Sumerian 5-lang)* | **`Z_perm = +3.95–+4.85, p_perm = 0.00020`** | Concept shuffle (`5,040` perms): **`p_concept = 0.01409`** *(standalone)* / **`0.00893`** *(full; Sumerian `0.637`, Greek `0.588`)* |
 
 See [README.md](README.md) and [replication-guide.md](replication-guide.md) for the complete 12-test master scoreboard (including Tests K & L) and fresh-clone commands.
 
@@ -104,6 +106,6 @@ See [README.md](README.md) and [replication-guide.md](replication-guide.md) for 
 
 ## 5. Honest Scope & Methodological Limits
 
-1. **Consonant-specific phonetic/grammatical signal resides in Tests D, J, K, I, F, and C (`IO Za 2`)—plus regularity in G—not A and B:** While Tests A (`+0.623`) and B (`+2.288`) both rank Semitic #1 in raw bits across the 505-type corpus, their lead persists under random consonant permutation (`perm_mean = +0.643` and `+2.770`, yielding `Z_perm = -0.21` and `-1.09`). Thus A and B reflect **vowel-core and syllabic macro-typology** (`/a, i, u/` dominance), whereas **Test D (`Z = +7.37, p = 0.00010`)**, **Test J (`LA_DEDUP_9`: `p_perm = 0.00010, p_concept = 0.00390`)**, **Test K (`KU-RO/KI-RO`: `Z = +3.15, p = 0.01480`)**, **Test I (`M = +40.03, p_M = 0.00360` standalone; 5-seed full `mean p_M = 0.0385`)**, **Test F (`Z = +5.53, p = 0.00010`, auxiliary)**, and **Test C on `IO Za 2` (`Z = +3.04, p = 0.02697`)** carry consonant-specific signal that survives consonant-grid permutation.
+1. **Consonant-specific phonetic/grammatical signal resides in Tests D, J, K, I, F, and C (`IO Za 2`)—plus regularity in G—not A and B:** While Tests A (`+0.623`) and B (`+2.288`) both rank Semitic #1 in raw bits across the 505-type corpus, their lead persists under random consonant permutation (`perm_mean = +0.643` and `+2.770`, yielding `Z_perm = -0.21` and `-1.09`). Thus A and B reflect **vowel-core and syllabic macro-typology** (`/a, i, u/` dominance), whereas **Test D (`Z = +7.37, p = 0.00010`)**, **Test J (`LA_DEDUP_9`: `p_perm = 0.00030, p_concept = 0.01310`)**, **Test K (`KU-RO/KI-RO`: `Z = +3.44, p = 0.00720`)**, **Test I (`M = +40.03, p_M = 0.00360` standalone; 5-seed full `mean p_M = 0.0385`)**, **Test F (`Z = +5.53, p = 0.00010`, auxiliary)**, and **Test C on `IO Za 2` (`Z = +3.04, p = 0.02697`)** carry consonant-specific signal that survives consonant-grid permutation.
 2. **Pre-linguistic anchors (`Test D`) survive trade-loanword removal:** Dropping `A-KA-NU`, `KU-NI-SU`, and `KA-DI` still leaves a ~1,860 : 1 Bayes Factor (`Z = +6.22, p = 0.00010`), and pure arithmetic (`KU-RO`, `KI-RO`) alone yields `Z = +4.59, p = 0.00640`.
 3. **What remains untested:** An unmodeled extinct language family (outside Semitic, Greek, Anatolian, Hurrian, Hattic, and Latin) is bounded only by the consonant-grid permutation null and the Sumerian isolate control, not by a direct language model.

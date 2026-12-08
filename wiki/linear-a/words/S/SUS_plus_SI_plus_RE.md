@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.35
 reading: "šiʾr"
 created: 2026-11-12T00:26:03Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-13T05:48:37Z
 ---
 
 # SUS+SI+RE
@@ -45,7 +45,7 @@ PH 31a .3 enters KU-PA₃-NU with SUS+SI+RE 1, among goats, rams and ewes, and f
 
 The pig sign AB 85 carries SI above it and RE free at its right. GORILA does not list the group as a sign; Salgarella reads it SUS+SI+RE, the one case of SI set above another sign (2020, 147–148). SI-RE spells šiʾr 'flesh, meat', written si-rí and si-ru₁₂-um at Ebla (GlOS 2, 231): a pig kept for meat. Schoep finds SI on sheep and pig alone (2002, 120).
 
-Rival: si-au-re, with the pig sign read as the syllable AU, for Mycenaean si-a₂-ro, σίαλος 'fattened pig' (Meissner 2019, apud Salgarella 2020, 148 n. 70). The Greek word is 'probably of Pre-Greek origin' (Beekes 2014, 72), and PY Cn 608 sets PIG+SI beside si-a₂-ro (Ventris and Chadwick 1956, 49).
+Rival: si-au-re, with the pig sign read as the syllable AU, for Mycenaean si-a₂-ro, σίαλος 'fattened pig' (Meissner 2019b, apud Salgarella 2020, 148 n. 70). The Greek word is 'probably of Pre-Greek origin' (Beekes 2014, 72), and PY Cn 608 sets PIG+SI beside si-a₂-ro (Ventris and Chadwick 1956, 49).
 
 Weak point: SI-RE stands in full once, on a tablet whose findspot is uncertain.
 

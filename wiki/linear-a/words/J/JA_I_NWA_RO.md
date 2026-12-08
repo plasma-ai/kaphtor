@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "yā ʾanwaru"
 attestations: ["SYZa4"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # JA-I-NWA-RO
@@ -82,7 +82,7 @@ di Mino; Muhly and Olivier 2008; Davis 2026b
 
 ### Note
 
-SY Za 4. See the lexicon entry. One witness.
+SY Za 4. One witness.
 
 ### Co-occurring lexicon words
 

@@ -9,7 +9,7 @@ site: "Malia (Quartier Mu)"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-12T16:14:37Z
 ---
 
 # CHIC_076—Medallion #076
@@ -56,14 +56,14 @@ updated: 2026-12-07T22:45:49Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | a: 008-056-013 &gt;&lt; |
 | Words | I\*-DU-RA |
-| Gloss | granary / threshing-floor (i\*-du-ra, minimal pair with Knossos bar CHIC_061 a-du-re; Ug. ảdr, syll. a-du-rù) |
-| Notes | Malia Quartier Mu clay medallion forming an administrative minimal pair with Knossos clay bar CHIC_061 a-du-re. Rival: Semitic \*ʿdr 'flock', Egyptian jdr 'herd, flock' (#227), Hurrian udur (#944), or Luwian \*adari- (#11); rival 008=wa (wa?-du-ra) yields zero Semitic, Egyptian, Hurrian, or Hattic matches. |
+| Gloss | granary, threshing floor (i\*-du-ra, ʾidūr) |
+| Notes | Malia Quartier Mu medallion, face b blank (CHIC 1996, 131). Rival: ʿēder 'herd' (HALOT 793). |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/I_DU_RA\|I\*-DU-RA]] | `008-056-013` | Tier 1 (SPECULATIVE) | granary, threshing-floor, estate, or flock |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/I_DU_RA\|I\*-DU-RA]] | `008-056-013` | Tier 1 (SPECULATIVE) | granary, threshing floor |
 
 ## Source
 

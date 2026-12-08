@@ -57,14 +57,14 @@ updated: 2026-12-07T22:45:49Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | r.1: 038-047-047 |
 | Words | JA-KA-KA, \*153 20∆, \*158 20∆, \*154 20∆, \*155 20∆ |
-| Gloss | ja-ka-ka ('he allots', ḥ-q-q, Hebrew ḥōq 'portion'): four commodities at 20∆ each; a second row of the same four at 25 each |
-| Notes | Structurally bridges MM II Phaistos CH tablets to MM IIB Phaistos Linear A tablets. |
+| Gloss | he allots (ja-ka-ka, yaḥaqq-): four commodities at 20∆ each; a second row of the same four at 25 each |
+| Notes | Phaistos tablet, HM 1 (CHIC 1996, 182); the verso is blank. The Knossos medallion CHIC_043 has na\*-ka-ka before \*153 32. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_KA_KA\|JA-KA-KA]] | `038-047-047` | Tier 1 (SPECULATIVE) | he allots, it is allotted (heading a row of four commodities at 20 each) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_KA_KA\|JA-KA-KA]] | `038-047-047` | Tier 1 (SPECULATIVE) | he allots, it is allotted |
 
 ## External viewers and seal records
 

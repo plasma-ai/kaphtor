@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.25
 reading: "Dārum"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # DA-RU-*329
@@ -81,6 +81,6 @@ di Mino; Montecchi 2024; Gelb 1980; Pagan 1998; GlOS 1; CAD D; Harding 1971
 
 ### Note
 
-Second line of HT 7b, after \*21F-TU-NE 1, on a roster of men; \*329 read mo (Montecchi 2024, 173). Amorite dārum 'eternity, eternal' (Gelb 1980, §0.7); DA-RU- recurs in DA-RU-NE-TE (HT 98b). See the lexicon entry. Rival: Arabic Dārim.
+Second line of HT 7b, after \*21F-TU-NE 1, on a roster of men; \*329 read mo (Montecchi 2024, 173). Amorite dārum 'eternity, eternal' (Gelb 1980, §0.7); DA-RU- recurs in DA-RU-NE-TE (HT 98b). Rival: Arabic Dārim.
 
 <!-- END kaphtor:record -->

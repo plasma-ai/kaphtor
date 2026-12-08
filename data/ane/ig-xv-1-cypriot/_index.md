@@ -5,7 +5,7 @@ desc: 311 inscriptions of Inscriptiones Graecae XV 1 (Inscriptiones Cypri syllab
 tags: [data, cypriot, aegean, epigraphy]
 license: CC BY 4.0
 created: 2026-11-13T19:10:00Z
-updated: 2026-11-13T19:10:00Z
+updated: 2026-12-11T18:10:16Z
 ---
 
 # IG XV 1, Cypriot syllabic inscriptions
@@ -24,6 +24,8 @@ The source lists 410 numbers and 311 had a file when this set was read, so the s
 
 ```bash
 uv run --no-sync python -m tools.ane.aneq cypriot Amathus
+uv run --no-sync python tools/linear_a/eteocypriot_query.py status
+uv run --no-sync python tools/linear_a/eteocypriot_query.py tokens --suffix o-ti
 ```
 
 The inscriptions are a control: a syllabary of the Linear A family writing a known language (Greek) and an unread

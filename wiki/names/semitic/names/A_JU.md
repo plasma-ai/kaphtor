@@ -8,7 +8,7 @@ form: "A-JU"
 reading: "Ḥayyu"
 attestations: ["HTZd155"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # A-JU
@@ -40,7 +40,7 @@ HT Zd 155, a graffito on stucco: A-JU · NA-MA-MA-TI-TI-A319, A-JU whole and und
 
 ## As a name
 
-HT Zd 155 A-JU · NA-MA-MA-TI-TI-A319, before the divider, where HT Zd 157 has a single stroke (GORILA IV 131). Ugaritic PN ḥy (III), bn ḥy (DULAT 376); Amorite ḤAJJ-UM (Gelb 1980, no. 2044). See the lexicon entry.
+HT Zd 155 A-JU · NA-MA-MA-TI-TI-A319, before the divider, where HT Zd 157 has a single stroke (GORILA IV 131). Ugaritic PN ḥy (III), bn ḥy (DULAT 376); Amorite ḤAJJ-UM (Gelb 1980, no. 2044).
 
 ## Cognates
 

@@ -9,9 +9,9 @@ site: "Palaikastro"
 support: "Clay vessel"
 period: ""
 translation: "none"
-words: []
+words: ["MI-DA-RA"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:05:08Z
 ---
 
 # PKZb25
@@ -46,6 +46,10 @@ Unicode (Linear A block):
 ```text
 𐘻𐘀𐘴
 ```
+
+## Lexicon words citing this document
+
+[[wiki/linear-a/words/M/MI_DA_RA|MI-DA-RA]].
 
 ## Corpus note
 

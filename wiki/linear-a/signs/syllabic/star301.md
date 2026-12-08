@@ -10,7 +10,7 @@ sign_number: "A301"
 status: "proposed"
 value: "na"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-11T18:10:16Z
 ---
 
 # *301
@@ -66,7 +66,7 @@ Allograph of NA (AB06). Second sign writing /na/. 288 corpus occurrences (240 st
 | [[wiki/linear-a/words/D/DA_plus_star301\|DA+\*301]] | damʿ nawā | SPECULATIVE |
 | [[wiki/linear-a/words/D/DA_DU_star301\|DA-DU-\*301]] | dādu-nā-… | SPECULATIVE |
 | [[wiki/linear-a/words/I/I_plus_star301\|I+\*301]] | ḥipru nawā | SPECULATIVE |
-| [[wiki/linear-a/words/J/JA_TA_I_star301_U_JA\|JA-TA-I-\*301-U-JA]] | yatainawuya | CANDIDATE |
+| [[wiki/linear-a/words/J/JA_TA_I_star301_U_JA\|JA-TA-I-\*301-U-JA]] | yatainawaya | CANDIDATE |
 | [[wiki/linear-a/words/M/MI_plus_star301\|MI+\*301]] | minā | PROBABLE |
 | [[wiki/linear-a/words/N/NA_TU_star301_NE\|NA-TU-\*301-NE]] | natūnān | PROBABLE |
 | [[wiki/linear-a/words/S/SA_star301_RI\|SA-\*301-RI]] | šannāri | SPECULATIVE |

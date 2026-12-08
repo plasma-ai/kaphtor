@@ -8,7 +8,7 @@ form: "KA-NI-JA-MI"
 reading: "qāniy-yammi"
 attestations: ["CRZf1"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # KA-NI-JA-MI
@@ -40,7 +40,7 @@ CR Zf 1, a gold pin of unknown findspot: A-MA-WA-SI · KA-NI-JA-MI. qāniy-yammi
 
 ## As a name
 
-CR Zf 1. See the lexicon entry. One witness.
+CR Zf 1. One witness.
 
 ## Cognates
 

@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: null
 created: 2026-11-12T00:26:03Z
-updated: 2026-11-12T00:26:03Z
+updated: 2026-12-13T05:48:37Z
 ---
 
 # MI+JA+I
@@ -47,7 +47,7 @@ Ugarit counts it as MI+JA+I is counted, by the hundred and the thousand with no 
 
 Linear B's cloth sign \*161 keeps mi and changes its second sign, re or i on KN L 178, pu₂ or re in the later hands (Nosch 2024, 340), as the core MI+JA takes RU, I or KA; it is 'associated with many textile terms for dyes, state of preservation, or decoration' (2024, 331), and Salgarella offers A 551 as its "possible comparandum" (Nosch and Weilhartner 2026, 124). Linear B names a cloth's kind the same way, by one sign set at the logogram: mi for mi-ja-ro, pe for pe-ko-to, PU for pu-ka-ta-ri-ja (Killen 2024, s.vv. MI, PE, PU).
 
-Weak point: one sign, and no tablet spells the word. Rival: I as ḥipru 'ration', its sense alone between a recipient and a commodity, the dye as an issue. See MI+JA+RU.
+Weak point: one sign, and no tablet spells the word. Rival: I as ḥipru 'ration', its sense alone between a recipient and a commodity, the dye as an issue. See MI+JA+RU, I.
 
 ### Cognates
 

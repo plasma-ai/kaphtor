@@ -12,7 +12,7 @@ confidence_score: 0.45
 reading: "ʾi-ṯawrīnīta"
 attestations: ["PH6"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-02T12:57:43Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # I-ZU-RI-NI-TA
@@ -83,7 +83,7 @@ di Mino; Pagan 1998; GlOS 2; Huehnergard 2012; Tropper 2000; Fischer 2002
 
 ### Note
 
-PH 6. See the lexicon entry. One witness.
+PH 6. One witness.
 
 ### Co-occurring lexicon words
 

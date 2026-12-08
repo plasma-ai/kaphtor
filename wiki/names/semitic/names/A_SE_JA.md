@@ -8,7 +8,7 @@ form: "A-SE-JA"
 reading: "Āsīya"
 attestations: ["HT115a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # A-SE-JA
@@ -40,7 +40,7 @@ HT 115a .4 A-SE-JA with four fraction signs, whole and undotted, among the names
 
 ## As a name
 
-HT 115a .4 A-SE-JA with four fraction signs, between PA-RA-NE and KA-PO-RU in a list of names (GORILA I 189). Asīya 'my physician', short for ì-lí-a-si-ia 'my god is my physician' (GlOS 1, 47); a-sí-ia at Mari (Ziegler 1999, 262), Kiš and Dilbat (de Boer 2014, 398, 410). See the lexicon entry. One witness.
+HT 115a .4 A-SE-JA with four fraction signs, between PA-RA-NE and KA-PO-RU in a list of names (GORILA I 189). Asīya 'my physician', short for ì-lí-a-si-ia 'my god is my physician' (GlOS 1, 47); a-sí-ia at Mari (Ziegler 1999, 262), Kiš and Dilbat (de Boer 2014, 398, 410). One witness.
 
 ## Cognates
 

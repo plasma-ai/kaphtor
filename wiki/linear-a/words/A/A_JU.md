@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "Ḥayyu"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # A-JU
@@ -82,6 +82,6 @@ di Mino; DULAT; Gelb 1980
 
 ### Note
 
-HT Zd 155 A-JU · NA-MA-MA-TI-TI-A319, before the divider, where HT Zd 157 has a single stroke (GORILA IV 131). Ugaritic PN ḥy (III), bn ḥy (DULAT 376); Amorite ḤAJJ-UM (Gelb 1980, no. 2044). See the lexicon entry.
+HT Zd 155 A-JU · NA-MA-MA-TI-TI-A319, before the divider, where HT Zd 157 has a single stroke (GORILA IV 131). Ugaritic PN ḥy (III), bn ḥy (DULAT 376); Amorite ḤAJJ-UM (Gelb 1980, no. 2044).
 
 <!-- END kaphtor:record -->

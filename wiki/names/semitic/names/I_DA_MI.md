@@ -8,7 +8,7 @@ form: "I-DA-MI"
 reading: "ʾIda=mi"
 attestations: ["SYZa1"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # I-DA-MI
@@ -40,7 +40,7 @@ SY Za 1 A-TA-I-\*301-WA-JA · I-DA-MI · JA\[, formula position 2, where Kophina
 
 ## As a name
 
-SY Za 1, after A-TA-I-\*301-WA-JA, the slot of JA-DI-KI-TU. ʾIda with the emphatic enclitic -mi, as I-PI-NA-MI-NA. See the lexicon entry.
+SY Za 1, after A-TA-I-\*301-WA-JA, the slot of JA-DI-KI-TU. ʾIda with the emphatic enclitic -mi, as I-PI-NA-MI-NA.
 
 ## Cognates
 

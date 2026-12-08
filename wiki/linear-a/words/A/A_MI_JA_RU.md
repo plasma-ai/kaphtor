@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.25
 reading: "ʿAmmī-yarūm"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # A-MI-JA-RU
@@ -83,6 +83,6 @@ di Mino; Kopaka 1989; Gelb 1980; Kinlaw 1967; Benz 1972; DULAT; HALOT; Younger 2
 
 ### Note
 
-ZA Zg 35, a bone or ivory rod: \]A-MI-JA-RU · SE-WA-AU-DE, the first sign cut by the break, printed \]ME, doubtful, in its first edition (Kopaka 1989, 9–11) and A by the drawing. ʿAmmī-yarūm 'My kinsman is exalted', as Amorite Yarīm-ʿAmmu and ʿAmmu-rāma (Gelb 1980, nos. 3436, 2154). The kinsman stands before a prefix verb in ʿAmmī-yištamar (nos. 742, 1895), the royal name ʿmṯtmr at Ugarit, once ʿmyḏtmr with the y written (KTU 6.23:2; DULAT 164). Rival: \]A the end of a lost word and MI-JA-RU miyāru 'purple dye', the ligature MI+JA+RU written out. See the lexicon entry.
+ZA Zg 35, a bone or ivory rod: \]A-MI-JA-RU · SE-WA-AU-DE, the first sign cut by the break, printed \]ME, doubtful, in its first edition (Kopaka 1989, 9–11) and A by the drawing. ʿAmmī-yarūm 'My kinsman is exalted', as Amorite Yarīm-ʿAmmu and ʿAmmu-rāma (Gelb 1980, nos. 3436, 2154). The kinsman stands before a prefix verb in ʿAmmī-yištamar (nos. 742, 1895), the royal name ʿmṯtmr at Ugarit, once ʿmyḏtmr with the y written (KTU 6.23:2; DULAT 164). Rival: \]A the end of a lost word and MI-JA-RU miyāru 'purple dye', the ligature MI+JA+RU written out.
 
 <!-- END kaphtor:record -->

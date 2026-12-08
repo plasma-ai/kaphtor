@@ -8,7 +8,7 @@ form: "RI-TA-MA"
 reading: "Ritmā"
 attestations: ["HT115a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # RI-TA-MA
@@ -40,7 +40,7 @@ HT 115a .1–2 RỊ-TẠ-MẠ, all three signs underdotted in both copies, then 
 
 ## As a name
 
-HT 115a .1–2 RỊ-TẠ-MẠ · NU-WI 2, all three signs underdotted (GORILA I 189). Ritmā, √r-t-m 'broom': Hebrew Ritmâ, a wilderness encampment (Num 33:18); Arabian PN rtm (Harding 1971, 269). See the lexicon entry.
+HT 115a .1–2 RỊ-TẠ-MẠ · NU-WI 2, all three signs underdotted (GORILA I 189). Ritmā, √r-t-m 'broom': Hebrew Ritmâ, a wilderness encampment (Num 33:18); Arabian PN rtm (Harding 1971, 269).
 
 ## Cognates
 

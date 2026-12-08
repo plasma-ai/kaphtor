@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/W
 desc: "Words whose first sign begins with W."
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:29:41Z
+updated: 2026-12-08T15:45:55Z
 ---
 
 # wiki/linear-a/words/W
@@ -21,7 +21,7 @@ updated: 2026-12-07T02:29:41Z
 
 [[wiki/linear-a/words/W/WA_PI_TI_NA_RA2|WA_PI_TI_NA_RA2]]: Unread (role only): personal name; 1 occurrence(s).
 
-[[wiki/linear-a/words/W/WA_TU_MA_RE|WA_TU_MA_RE]]: Unread (role only): personal name; 1 occurrence(s).
+[[wiki/linear-a/words/W/WA_TU_MA_RE|WA_TU_MA_RE]]: wa-Tumar: and Tumar (personal name). Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/W/WA_star362|WA_star362]]: waynu: wine, spelled out before the must on a Zakros wine tablet. Lexicon, SPECULATIVE (tier 1).
 
@@ -51,6 +51,6 @@ updated: 2026-12-07T02:29:41Z
 
 [[wiki/linear-a/words/W/WI_TE_JA_MU|WI_TE_JA_MU]]: Widd-tiyāmu: Beloved of the Deep (title or name). Lexicon, SPECULATIVE (tier 1).
 
-[[wiki/linear-a/words/W/WI_TE_RO|WI_TE_RO]]: Unread (role only): personal name; 1 occurrence(s).
+[[wiki/linear-a/words/W/WI_TE_RO|WI_TE_RO]]: Witru: personal name (√w-t-r 'exceed, remain over'). Lexicon, SPECULATIVE (tier 1).
 
 ***
