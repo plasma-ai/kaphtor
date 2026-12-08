@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-10T22:11:12Z
 ---
 
 # CHIC_058—Four-sided bar #058
@@ -56,18 +56,22 @@ updated: 2026-12-07T22:45:49Z
 | Field | Value |
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
-| Focus sequence | a: X 042-054-061 1640 |
-| Words | A-MA-T\* 1640, KA-NA\*-RE 80, \[010\]-NA\*-ZA 60, SU-\[002\] 20 |
-| Gloss | maidservants (a-ma-t\*, ʾamat) 1,640 ‖ Qanāʾil (ka-na\*-re) 80 · \[078\]-\[032\]-su 50 ‖ \[010\]-na\*-za 60 · su-\[002\] 20 ‖ \[028\]-ja-\[002\] 90 · \[078\]-\[032\]-na\*-ri\*-\[045\] 30 |
-| Notes | Key Knossos 4-sided bulk accounting bar; face c's standalone 034-002 20 also matches Malia Altar CHIC_328 pos 2–3. The six entries of faces b–d sum to 330 against 1,640 on face a, so face a is the largest entry and no total of the others. |
+| Focus sequence | a: X 042-054-061 1640 \| b: 047-070-031 80 078-032-034 50 \| d: 028-038-002 90 078-032-070-023-045 30 |
+| Words | A-MA-TA₂\* 1640, KA-NA\*-RE 80, \[078\]-ṢU\*-SU 50, RO\*-NA\*-Ṯ 60, SU-PU\* 20, \[028\]-JA-PU\* 90, \[078\]-ṢU\*-NA\*-RI\*-\[045\] 30 |
+| Gloss | maidservants (a-ma-ta₂\*, ʾamat) 1,640 ‖ Qanāʾil (ka-na\*-re) 80 · \[078\]-ṣu\*-su 50 ‖ ro\*-na\*-ṯ 60 · bowls (su-pu\*, suppu) 20 ‖ \[028\]-ja-pu\* 90 · \[078\]-ṣu\*-na\*-ri\*-\[045\] 30 |
+| Notes | Knossos bar (HM 1287; CHIC 1996, 111). The six entries of faces b–d sum to 330 against 1,640 on face a, so face a is the largest entry and no total of the others. CHIC sets 010 and 002 of face c and 023 and 045 of face d in italics, and notes traces of an erasure low on face b. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_MA_T\|A-MA-T\*]] | `042-054-061` | Tier 1 (SPECULATIVE) | maidservant, handmaid (plural where counted in bulk) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_MA_TA\|A-MA-TA₂\*]] | `042-054-061` | Tier 1 (SPECULATIVE) | maidservant, handmaid (plural where counted in bulk) |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/KA_NA_RE\|KA-NA\*-RE]] | `047-070-031` | Tier 1 (SPECULATIVE) | Qanāʾil, 'El has created' (personal name) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/010_NA_ZA\|&#91;010&#93;-NA\*-ZA]] | `010-070-005` | Tier 0 (UNASSIGNED) | Unassigned Knossos four-sided bar entry (counted 60) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/SU_PU\|SU-PU\*]] | `034-002` | Tier 1 (SPECULATIVE) | bowl, basin |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/028_JA_PU\|&#91;028&#93;-JA-PU\*]] | `028-038-002` | Tier 0 (UNASSIGNED) | unassigned group counted 90 on face d of the Knossos bar CHIC_058 |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/RO_NA\|RO\*-NA\*-Ṯ]] | `010-070-005` | Tier 0 (UNASSIGNED) | unassigned group on face c of the Knossos four-sided bar CHIC_058 |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/078_U_NA_RI_045\|&#91;078&#93;-ṢU\*-NA\*-RI\*-&#91;045&#93;]] | `078-032-070-023-045` | Tier 0 (UNASSIGNED) | unassigned group counted 30 on face d of the Knossos bar CHIC_058 |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/078_U_SU\|&#91;078&#93;-ṢU\*-SU]] | `078-032-034` | Tier 0 (UNASSIGNED) | unassigned group counted 50 on face b of the Knossos bar CHIC_058 |
 
 ## External viewers and seal records
 
@@ -77,7 +81,7 @@ updated: 2026-12-07T22:45:49Z
 
 ## Apparatus
 
-Coupée à l'extrémité; ⊕ #057.; b Traces de ⟦ ⟧ dans le bas.; CHIC p. 111 italicizes face c 010 and 034 and face d 045 as uncertain readings.
+Coupée à l'extrémité; ⊕ #057.; b Traces de ⟦ ⟧ dans le bas.; CHIC p. 111 italicizes face c 010 and 002 and face d 023 and 045 as uncertain readings.
 
 ## Source
 

@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "ʿAkkīta"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # *306-KI-TA₂
@@ -79,7 +79,7 @@ di Mino; DULAT; Benz 1972; Segert 1995; Krahmalkov 2000
 
 ### Note
 
-HT 122b .2 \*306-KI-TA₂ 7, at the head of the line, the left edge whole beside \*306, the first entry under JE-DI 'the Idaean' (GORILA I 208–209). ʿAkkīta, the feminine gentilic of Akko: Ugaritic ʿky, town and personal name (DULAT 150–151); Phoenician-Punic ʿKY 'Akkoite', 'gentilic as a name' (Benz 1972, 378). See the lexicon entry.
+HT 122b .2 \*306-KI-TA₂ 7, at the head of the line, the left edge whole beside \*306, the first entry under JE-DI 'the Idaean' (GORILA I 208–209). ʿAkkīta, the feminine gentilic of Akko: Ugaritic ʿky, town and personal name (DULAT 150–151); Phoenician-Punic ʿKY 'Akkoite', 'gentilic as a name' (Benz 1972, 378).
 
 ### Co-occurring lexicon words
 

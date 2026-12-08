@@ -8,7 +8,7 @@ form: "JA-MI-DA-RE"
 reading: "Yamidare"
 attestations: ["HT122a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # JA-MI-DA-RE
@@ -38,7 +38,7 @@ HT 122a, intact, 1 in a list of names totalling 31. Gordon reads Egyptian Ỉmy-
 
 ## As a name
 
-Gordon's Egyptian Ỉmy-d(t)-Rꜥ 'He-who-is-from-the-hand-of-Re' (Gordon 1966a, 31, §127). Rival: a Minoan name. One witness. See the lexicon entry.
+Gordon's Egyptian Ỉmy-d(t)-Rꜥ 'He-who-is-from-the-hand-of-Re' (Gordon 1966a, 31, §127). Rival: a Minoan name. One witness.
 
 ## Cognates
 

@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/K
 desc: "Words whose first sign begins with K."
 created: 2026-10-24T16:17:50Z
-updated: 2026-11-22T02:43:24Z
+updated: 2026-12-09T20:37:35Z
 ---
 
 # wiki/linear-a/words/K
@@ -195,7 +195,7 @@ updated: 2026-11-22T02:43:24Z
 
 [[wiki/linear-a/words/K/KU_PA3_NU|KU_PA3_NU]]: Kubānu: devotee of Kubaba (Kubaba + -ān-), personal name or title. Lexicon, PROBABLE (tier 3).
 
-[[wiki/linear-a/words/K/KU_PA3_PA3|KU_PA3_PA3]]: Kubaba: Kubaba, Sumerian Kug-Baba 'Pure is Baba' (divine or personal name). Lexicon, PROBABLE (tier 3).
+[[wiki/linear-a/words/K/KU_PA3_PA3|KU_PA3_PA3]]: Kubaba: Kubaba, the goddess of Carchemish (divine or personal name). Lexicon, PROBABLE (tier 3).
 
 [[wiki/linear-a/words/K/KU_PA3_RI_JA|KU_PA3_RI_JA]]: Kubariya: Kubariya, a town of Ugarit, (wool) of Kubariya: a section heading. Lexicon, SPECULATIVE (tier 1).
 

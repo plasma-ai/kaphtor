@@ -9,7 +9,7 @@ site: "Malia"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-10T22:11:12Z
 ---
 
 # CHIC_271—Seal #271
@@ -50,6 +50,22 @@ updated: 2026-12-07T22:45:49Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_012|CH_012]] (horned bull/ox head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_016|CH_016]] (long-horned goat / agrimi head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_062|CH_062]] (headed pin / vertical stylus), [[wiki/aegean/cretan-hieroglyphic/signs/CH_018|CH_018]] (animal head in profile with pointed ear (feline/canid)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_041|CH_041]] (fringed rectangular frame with diagonal (textile/banner)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_011|CH_011]] (frontal horned head), [[wiki/aegean/cretan-hieroglyphic/signs/CH_060|CH_060]] (right-angle crook / carpenter's square), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | alpha: 012-016-062-018 &gt;&lt; \| beta: 041-031-011 &gt;&lt; \| gamma: 060-044-056 &gt;&lt; |
+| Words | \[012\]-KI-\[062\]-\[018\], NU\*-RE-I\*, \[060\]-\[044\]-DU |
+| Gloss | \[012\]-ki-\[062\]-\[018\] \| Nūrī (nu\*-re-i\*) \| \[060\]-\[044\]-du |
+| Notes | Three-sided prism of olive-green steatite from Malia (HM 97; CHIC 1996, 269); all three faces have the direction open. Nūrī, 'my light', is read as the seal owner's name. |
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/NU_RE_I\|NU\*-RE-I\*]] | `041-031-011` | Tier 1 (SPECULATIVE) | Nūrī (personal name, 'my light') |
 
 ## Source
 

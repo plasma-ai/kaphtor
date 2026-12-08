@@ -12,7 +12,7 @@ reading: "dakaru / *ḏakar-"
 attestations: 2
 status: "CANDIDATE"
 created: 2026-12-03T00:51:40Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-10T16:50:26Z
 ---
 
 # DU-KA-RE (056-047-031)
@@ -42,15 +42,9 @@ updated: 2026-12-07T03:27:58Z
 
 | Language | Citation |
 |---|---|
-| Ugaritic | dkr 'male, male animal' (DULAT 267); syllabic Ugaritic da-ka-rù (RS 20.123+ III:5) |
+| Ugaritic | dkr 'male animal' (DULAT 267); syllabic da-ka-rù (Ugaritica 5, 137, RS 20.123+ III 5) |
 | Akkadian | zikaru 'male' (CAD Z 110) |
 | Hebrew | zākār 'male' (HALOT 270) |
-
-## Symmetric multi-family rivals
-
-| Family | Assessment |
-|---|---|
-| Luwian/Hurrian/Egyptian | No exact matches |
 
 ## Attestations
 
@@ -61,6 +55,6 @@ updated: 2026-12-07T03:27:58Z
 
 ## Notes
 
-Knossos medallion CHIC_032, face a (X 056-047-031 X 050-016), opposite X da-ka-\[061\] 'ewe' on face b, and Knossos sealing CHIC_166. Matches syllabic Ugaritic da-ka-rù (RS 20.123+ III:5; DULAT 267 dkr), Akkadian zikaru (CAD Z 110) and Hebrew zākār (HALOT 270). Two attestations.
+Face a of the Knossos medallion CHIC_032, before X ti\*-ki, with X da\*-ka-ta₂\* 'ewe' on face b (CHIC 1996, 87); stamped by a four-sided seal on face α of the Knossos crescent CHIC_011, beside \]044-005 (CHIC 1996, 207).
 
 <!-- END kaphtor:record -->

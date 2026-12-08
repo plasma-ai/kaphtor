@@ -12,7 +12,7 @@ reading: "ja-ma-su"
 attestations: 1
 status: "UNASSIGNED"
 created: 2026-12-07T17:00:05Z
-updated: 2026-12-07T17:00:05Z
+updated: 2026-12-09T20:12:21Z
 ---
 
 # JA-MA-SU (038-054-034)
@@ -33,22 +33,8 @@ updated: 2026-12-07T17:00:05Z
 | Proposed reading | ja-ma-su |
 | Meaning | unassigned enumerated entry (20) on Knossos summation bar CHIC_057 |
 | Tier / Confidence | Tier 0 (UNASSIGNED, score 0.0) |
-| Semantic field | accounting |
+| Semantic field | unassigned |
 | Language layer / family | Unassigned / Unassigned |
-
-## Cognates & primary sources
-
-| Language | Citation |
-|---|---|
-| Ugaritic | No unsegmented root match; structurally analyzable as ym 'day' (DULAT 950–951) + possessive -šu ('his day's ration') |
-
-## Symmetric multi-family rivals
-
-| Family | Assessment |
-|---|---|
-| Luwian | No exact match (stem m-s: \*Masa- GN) |
-| Hurrian | No exact match (stem m-s: muša 'just, true') |
-| Egyptian | No exact match (compare reversed šmj 'to go', smj 'to report') |
 
 ## Attestations
 
@@ -58,6 +44,6 @@ updated: 2026-12-07T17:00:05Z
 
 ## Notes
 
-Face c of Knossos four-sided bar CHIC_057 (HM 1288, CHIC 1996, 110), fully readable on the core syllabary and locked left-to-right by X, contributing 20 toward the bar's sum of 50. Retained unassigned as a control because bare y-m-s yields no exact root match across Semitic, Luwian, Hurrian, Egyptian, or Hattic.
+Face c of the Knossos bar CHIC_057, X ja-ma-su 20, with 054 in italics (HM 1288; CHIC 1996, 110); face d, i\*-te\*-wa\* 'stock on hand' 50, is the sum of the three faces before it.
 
 <!-- END kaphtor:record -->

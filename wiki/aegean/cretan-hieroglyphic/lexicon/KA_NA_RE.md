@@ -12,7 +12,7 @@ reading: "Qanāʾil"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-04T02:02:51Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-10T16:50:26Z
 ---
 
 # KA-NA*-RE (047-070-031)
@@ -42,18 +42,11 @@ updated: 2026-12-07T02:51:06Z
 
 | Language | Citation |
 |---|---|
-| Phoenician | QNʾL 'Qano-ʾIl, God created' (Krahmalkov 2000, 428; Benz 1972, 266) |
-| Akkadian | Qanā-ilu, Ilu-qanā (Tallqvist 1914, 99, 183) |
-| Hebrew | אֶלְקָנָה 'God created' (HALOT 60); קנואל (KAI 215) |
-| Ugaritic | qny 'to acquire; to create; to procreate' (DULAT 696); qnmlk, PN (KTU 4.63 I 21; DULAT 695) |
-
-## Symmetric multi-family rivals
-
-| Family | Assessment |
-|---|---|
-| Luwian | no headword |
-| Hurrian | no headword |
-| Egyptian | no headword |
+| Phoenician | QNʾL, Qano-ʾIl 'Il/God created', "vocalisation uncertain" (Krahmalkov 2000, 428; Benz 1972, 178) |
+| Akkadian | Ilu-qanā and Qanā-ilu (Tallqvist, cited in HALOT 60) |
+| Hebrew | ʾelqānâ 'God created' (HALOT 60) |
+| Aramaic | qnwʾl (KAI 215, 8, cited in HALOT 60) |
+| Ugaritic | /q-n-y/ 'to acquire; to create, forge; to procreate' (DULAT 696); qnmlk, PN (KTU 4.63 I 21; DULAT 695) |
 
 ## Attestations
 
@@ -63,6 +56,6 @@ updated: 2026-12-07T02:51:06Z
 
 ## Notes
 
-CHIC_058 b: ka-na-re 80, an entry on a Knossos bar. The short form KA-NA\* stands on two seals.
+Face b of the Knossos bar CHIC_058, ka-na\*-re 80, before 078-032-034 50; face a has a-ma-ta₂\* 'maidservants' 1640, and faces c and d four more entries, of 60, 20, 90 and 30 (HM 1287; CHIC 1996, 111). CHIC notes traces of an erasure low on face b. The short form KA-NA\*, Qanay, stands on two seals.
 
 <!-- END kaphtor:record -->

@@ -1,7 +1,7 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/A_KI_TI
 title: "A-KI-TI* (042-016-050)"
-desc: "Cretan Hieroglyphic word A-KI-TI* [042-016-050], Tier 1 SPECULATIVE: the akītu, the festival of barley harvest and sowing (a Sumerian loanword by way of Akkadian)."
+desc: "Cretan Hieroglyphic word A-KI-TI* [042-016-050], Tier 1 SPECULATIVE: the akītu festival."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
 form: "A-KI-TI*"
@@ -12,7 +12,7 @@ reading: "akīti"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-04T02:02:51Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-09T20:12:21Z
 ---
 
 # A-KI-TI* (042-016-050)
@@ -31,7 +31,7 @@ updated: 2026-12-07T02:51:06Z
 | CH sequence | `042-016-050` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_042\|CH_042]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_016\|CH_016]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_050\|CH_050]]) |
 | Sign-value basis | 042=a PROBABLE; 016=ki CANDIDATE; 050=ti SPECULATIVE |
 | Proposed reading | akīti |
-| Meaning | the akītu, the festival of barley harvest and sowing (a Sumerian loanword by way of Akkadian) |
+| Meaning | the akītu festival |
 | Root | akītu (Akkadian, from Sumerian á-ki-ti) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
 | Semantic field | cult |
@@ -48,9 +48,7 @@ updated: 2026-12-07T02:51:06Z
 
 | Family | Assessment |
 |---|---|
-| Luwian | 0 headword matches |
-| Hurrian | Nuzi names A-ki-it-ti-ir-wi, A-ki-id-du-ru (#154, #155), longer than the word |
-| Egyptian | ꜥgt 'roasted grain' (#1693) |
+| Egyptian | ꜥg.t 'roasted (grain)' (Wb 1, 235.5) |
 
 ## Attestations
 
@@ -60,6 +58,6 @@ updated: 2026-12-07T02:51:06Z
 
 ## Notes
 
-Face delta2 of the Knossos crescent CHIC_003, which also has KI-MA 'flour' (beta) and DA\*-KI 'fine (meal)' (delta1): flour for the akītu.
+Face δ2 of the Knossos crescent CHIC_003 (CHIC 1996, 67), which also has KI-MA 'flour' (β) and DA\*-KI 'fine (meal)' (δ1): flour for the akītu. δ1 and δ2 sit on two slopes of one face, read in opposite directions.
 
 <!-- END kaphtor:record -->

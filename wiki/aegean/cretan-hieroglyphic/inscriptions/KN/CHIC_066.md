@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-10T16:50:26Z
 ---
 
 # CHIC_066—Four-sided bar #066
@@ -50,6 +50,12 @@ updated: 2026-12-07T22:45:49Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_167|CH_\*167]] (fractionable agricultural ligature 061+072? (CHIC \*167)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_155|CH_\*155]] (fig branch logogram (FIC, CHIC \*155 = CH 024 ni)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_029|CH_029]] (branching fern / palm frond), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_063|CH_063]] (vertical shaft with central bulge), [[wiki/aegean/cretan-hieroglyphic/signs/CH_182|CH_\*182]] (hooked staff with four crossbars logogram (CHIC \*182)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_161|CH_\*161]] (two-handled vessel with plant sprig logogram (CHIC \*161)).
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/KO\|&#93;Ṯ-KO\*]] | `005-063` | Tier 0 (UNASSIGNED) | unassigned group broken at the left, counted 1, on face c of the Knossos bar CHIC_066 |
 
 ## External viewers and seal records
 

@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MA II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-10T16:50:26Z
 ---
 
 # CHIC_062—Four-sided bar #062
@@ -60,15 +60,16 @@ updated: 2026-12-07T22:45:49Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | a: \]054-061 X 042-034-049 \| b–d: \]042-054-061 (140, 30, 540) |
-| Words | \]MA-T\*, A-SU-TA\*, A-MA-T\* 140, A-MA-T\* 30, A-MA-T\* 540 |
-| Gloss | \]maidservants (\]ma-t\*) · a-su-ta\* ('woman, wife'—three-family saturated) ‖ maidservants (a-ma-t\*, ʾamat): 140 ‖ 30 ‖ 540 |
-| Notes | Face a contrasts 061=-t (in \]054-061) with 049=ta\* (in 042-034-049) on the same surface. Rival: a-su-ta\* matches Semitic ảṯt (DULAT 126–127), Hurrian ašte, and Egyptian st 'woman, wife'; a-ma-t\* rivals include ʾammat 'cubit' and Luwian \*amatt(a)- (#68). |
+| Words | \]MA-TA₂\*, A-SU-TA\*, A-MA-TA₂\* 140, A-MA-TA₂\* 30, A-MA-TA₂\* 540 |
+| Gloss | \]maidservants (\]ma-ta₂\*) · a-su-ta\* ('woman', ʾaṯṯatu) ‖ maidservants (a-ma-ta₂\*, ʾamat): 140 ‖ 30 ‖ 540 |
+| Notes | Face a sets 061 = ta₂ (in \]054-061) against 049 = ta\* (in 042-034-049) on one surface, as Linear A keeps TA₂ apart from TA. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_MA_T\|A-MA-T\*]] | `042-054-061` | Tier 1 (SPECULATIVE) | maidservant, handmaid (plural where counted in bulk) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_MA_TA\|A-MA-TA₂\*]] | `042-054-061` | Tier 1 (SPECULATIVE) | maidservant, handmaid (plural where counted in bulk) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_SU_TA\|A-SU-TA\*]] | `042-034-049` | Tier 1 (SPECULATIVE) | woman, married woman (heading an account of female personnel) |
 
 ## Apparatus
 

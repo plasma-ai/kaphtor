@@ -9,7 +9,7 @@ site: "Malia (Palace)"
 period: "MM III"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-10T22:11:12Z
 ---
 
 # CHIC_101—Medallion #101
@@ -48,6 +48,22 @@ updated: 2026-12-07T22:45:49Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_041|CH_041]] (fringed rectangular frame with diagonal (textile/banner)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | a: 042-041-049 &gt;? \| b: 703\[ |
+| Words | A-NU\*-TA\*, 703\[ |
+| Gloss | utensils (a-nu\*-ta\*, unūtu) \| 703\[ |
+| Notes | Clay medallion from the Malia Palace (HM 1396; CHIC 1996, 159). The count on face b suits a commodity. |
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_NU_TA\|A-NU\*-TA\*]] | `042-041-049` | Tier 1 (SPECULATIVE) | utensils, vessels |
 
 ## Source
 

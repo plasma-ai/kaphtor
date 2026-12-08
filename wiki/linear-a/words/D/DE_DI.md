@@ -12,7 +12,7 @@ tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.2
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # DE-DI
@@ -82,7 +82,7 @@ di Mino; DULAT; Kinlaw 1967; Buck 2018
 
 ### Note
 
-HT 94b .2 DE-DI 1, in the KI-RO list of five one-unit entries (GORILA I 153). Dedī 'my beloved', as the Ugaritic PN ddy, syll. da-de₄-ya (DULAT 264), and Bin-Dadeya at Ugarit (Kinlaw 1967, 37). Rival: the Hurrian name dḏy, syll. ti-še-ia (DULAT 264). See the lexicon entry.
+HT 94b .2 DE-DI 1, in the KI-RO list of five one-unit entries (GORILA I 153). Dedī 'my beloved', as the Ugaritic PN ddy, syll. da-de₄-ya (DULAT 264), and Bin-Dadeya at Ugarit (Kinlaw 1967, 37). Rival: the Hurrian name dḏy, syll. ti-še-ia (DULAT 264).
 
 ### Co-occurring lexicon words
 

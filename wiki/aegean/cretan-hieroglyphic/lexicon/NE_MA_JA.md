@@ -12,7 +12,7 @@ reading: "Niʿmaya"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-04T02:02:51Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-09T20:12:21Z
 ---
 
 # NE-MA-JA (052-054-038)
@@ -33,6 +33,7 @@ updated: 2026-12-07T03:27:58Z
 | Proposed reading | Niʿmaya |
 | Meaning | Niʿmaya (personal name, hypocoristic of √n-ʿ-m 'grace') |
 | Root | n-ʿ-m |
+| Proto-Semitic | \*nʕm (ID 2611) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
 | Semantic field | personal_name |
 | Language layer / family | Semitic / Semitic |
@@ -41,21 +42,20 @@ updated: 2026-12-07T03:27:58Z
 
 | Language | Citation |
 |---|---|
-| Ugaritic | nʿmy (II), PN, KTU 4.75 V 6, syll. nu-ú-ma-ya, RS 20.07:1 (DULAT 607) |
-| Amorite | /niʿma/ 'pleasant' (Gelb CAAA 26, cited DULAT 607) |
-| Linear A | NA-MA (HT Zd 155), TA-NA-MA-JE (PE 6); the ending as in A-MA-JA (KH 14) |
+| Ugaritic | nʿmy (II), a personal name, syll. nu-ú-ma-ya (KTU 4.75 V 6; RS 20.07:1; DULAT 607) |
+| Hebrew | Naʿŏmî, a woman's name (Ruth 1:2; HALOT 706) |
+| Amorite | /niʿma/ 'pleasant' (DULAT 607, after Gelb, CAAA 26) |
 
 ## Symmetric multi-family rivals
 
 | Family | Assessment |
 |---|---|
-| Luwian | \*nimiyann(a/i)- (#1153, meaning unknown) |
-| Hurrian | 0 headword matches |
-| Egyptian | nmj 'to traverse' (#640) |
+| Luwian | nimiyann(a/i)-, meaning unknown, Cuneiform Luwian (ACLT s.v.) |
+| Egyptian | nmj 'to traverse, travel' (Wb 2, 265.5–13) |
 
 ## Linear A parallels
 
-[[wiki/linear-a/inscriptions/HT/HTZd/HTZd155|HTZd155]] ([[wiki/linear-a/words/N/NA_MA|NA-MA]]), [[wiki/linear-a/inscriptions/PE/PE/PE6|PE6]] ([[wiki/linear-a/words/T/TA_NA_MA_JE|TA-NA-MA-JE]]), [[wiki/linear-a/inscriptions/KH/KH/KH14|KH14]] ([[wiki/linear-a/words/A/A_MA_JA|A-MA-JA]]).
+[[wiki/linear-a/words/N/NA_MA|NA-MA]] 'Naʿma' ([[wiki/linear-a/inscriptions/HT/HTZd/HTZd155|HT Zd 155]]), [[wiki/linear-a/words/T/TA_NA_MA_JE|TA-NA-MA-JE]] 'Tanʿamay' ([[wiki/linear-a/inscriptions/PE/PE/PE6|PE 6]]).
 
 ## Attestations
 
@@ -65,6 +65,6 @@ updated: 2026-12-07T03:27:58Z
 
 ## Notes
 
-Malia Quartier Mu clay ball CHIC_130, carrying this word alone (052-054-038̣ 0, HM 1087; CHIC 1996, 188–189). Matches Ugaritic personal name nʿmy, syllabic nu-ú-ma-ya (KTU 4.75 V 6; RS 20.07:1; DULAT 607), and Linear A NA-MA / TA-NA-MA-JE. Initial ne- contrasts with NA- in the Linear A parallels. Rival: Luwian \*nimiyann(a/i)- (#1153). One attestation.
+Impression of a one-faced seal on a clay boulette from Malia Quartier Mu, CHIC_130 (HM 1087; CHIC 1996, 188–189): 052-054-038 0, with 038 in italics. CHIC sets the three signs in a circle and no cross marks the first, so the order is open; read from 052 they give ne-ma-ja. Linear A writes the root with a: NA-MA (HT Zd 155), TA-NA-MA-JE (PE 6).
 
 <!-- END kaphtor:record -->

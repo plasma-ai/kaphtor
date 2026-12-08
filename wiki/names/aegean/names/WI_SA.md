@@ -8,7 +8,7 @@ form: "WI-SA"
 reading: "Wisa"
 attestations: ["HT113"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # WI-SA
@@ -38,7 +38,7 @@ HT 113 .2 WI-SA ·, whole, then a gap and O 2½, a recipient entry (GORILA I 184
 
 ## As a name
 
-HT 113 .2 WI-SA ·, a recipient entry (GORILA I 184–185). Linear B wi-so, a woman's name at Knossos, KN Ap 639.4, and wi-sa\[, PY Cn 328.12 (DMic II 436); language unknown. Cf. Safaitic WS (Harding 1971, 641). See the lexicon entry.
+HT 113 .2 WI-SA ·, a recipient entry (GORILA I 184–185). Linear B wi-so, a woman's name at Knossos, KN Ap 639.4, and wi-sa\[, PY Cn 328.12 (DMic II 436); language unknown. Cf. Safaitic WS (Harding 1971, 641).
 
 ## Cognates
 

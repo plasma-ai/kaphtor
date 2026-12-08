@@ -1,16 +1,16 @@
 ---
 name: docs/cretan-hieroglyphic-statistics
 title: "Cretan Hieroglyphic Statistical Evidence & Control Reference"
-desc: "Quantitative evidence ledger for Cretan Hieroglyphic (397 records (331 CHIC + 64 post-CHIC + 2 reference), 36 active sign values / 83.1% Linear A token coverage, 106 lexicon entries, 74 translations): phonotactic holdouts, Minoan 3-vowel triangle & imāla placebo controls, 7-family morphology benchmarks, pan-Cretan replication, seal combinatorial grammar, FMV graphic-replacement proofs, logo-syllabic dual-use & binary fraction laws, and hard empirical negative controls."
+desc: "Quantitative evidence ledger for Cretan Hieroglyphic (397 records (331 CHIC + 64 post-CHIC + 2 reference), 46 sign values (the coverage map, drawn at 40, gives 88.2% of Linear A tokens), 162 lexicon entries, 88 translations): phonotactic holdouts, Minoan 3-vowel triangle & imāla placebo controls, 7-family morphology benchmarks, pan-Cretan replication, seal combinatorial grammar, FMV graphic-replacement proofs, logo-syllabic dual-use & binary fraction laws, and hard empirical negative controls."
 tags: [docs, cretan-hieroglyphic, statistics, phonology, morphology, aegean]
 authors: "di Mino"
 created: 2026-12-05T22:12:00Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-10T23:54:04Z
 ---
 
 # Cretan Hieroglyphic Statistical Evidence & Control Reference
 
-> **Scope:** Living quantitative reference for Cretan Hieroglyphic (`CHIC` + post-CHIC, `397` records; `129` signs, `36` active phonetic hypotheses covering `83.1%` of Linear A token mass; `106` lexicon entries; `74` tiered translations). Pairs directly with [[docs/cretan-hieroglyphic-guide|Cretan Hieroglyphic Guide]], [[data/linear-a/cretan-hieroglyphic/_index|data/linear-a/cretan-hieroglyphic/]], and [[models/cretan-hieroglyphic-kernel/README|models/cretan-hieroglyphic-kernel/]]. All `CH → Linear A` analyses enforce `merge_into_linear_a: false` and `promotion_allowed: false`.
+> **Scope:** Living quantitative reference for Cretan Hieroglyphic (`CHIC` + post-CHIC, `397` records; `129` signs, `46` phonetic hypotheses (the coverage map, drawn at `40`, gives `88.2%` of Linear A token mass); `162` lexicon entries; `88` tiered translations). Pairs directly with [[docs/cretan-hieroglyphic-guide|Cretan Hieroglyphic Guide]], [[data/linear-a/cretan-hieroglyphic/_index|data/linear-a/cretan-hieroglyphic/]], and [[models/cretan-hieroglyphic-kernel/README|models/cretan-hieroglyphic-kernel/]]. All `CH → Linear A` analyses enforce `merge_into_linear_a: false` and `promotion_allowed: false`.
 
 ---
 
@@ -286,7 +286,7 @@ Auditing all `655` Linear A and `48` Cretan Hieroglyphic translations against Ma
 
 ### Zero-Circularity Sign-Tier Calibration (`N = 5,000` Permutations)
 
-All 42 active sign-value proposals (`8 PROBABLE`, `9 CANDIDATE`, `25 SPECULATIVE`; table below records the pre-promotion 7-CANDIDATE / 27-SPECULATIVE calibration snapshot before `034=su` and `039=di` cleared cross-media CANDIDATE gates) are calibrated under strictly non-speculative anchor gates: all five frozen seal and ritual formulas are stripped, `#270` and `#307` are excluded, and leave-one-out permutation tests (`N = 5,000`) compare `275` formula-stripped Cretan Hieroglyphic types against `536` intact Linear A types. Lexicon readings anchored on `PROBABLE` signs (`A-JA`, `A-SA`, `RU-JA`) remain capped by Linear A's own confidence tiers.
+All 42 sign-value proposals active when the calibration was drawn (`8 PROBABLE`, `9 CANDIDATE`, `25 SPECULATIVE`; table below records the pre-promotion 7-CANDIDATE / 27-SPECULATIVE calibration snapshot before `034=su` and `039=di` cleared cross-media CANDIDATE gates) are calibrated under strictly non-speculative anchor gates: all five frozen seal and ritual formulas are stripped, `#270` and `#307` are excluded, and leave-one-out permutation tests (`N = 5,000`) compare `275` formula-stripped Cretan Hieroglyphic types against `536` intact Linear A types; `002 = pu`, `006 = qa`, `041 = nu` and `058 = tu`, entered after it, stand outside it. Lexicon readings anchored on `PROBABLE` signs (`A-JA`, `A-SA`, `RU-JA`) remain capped by Linear A's own confidence tiers.
 
 - **`PROBABLE` (`8` signs; `031 = re` and `038 = ja` alongside the six core anchors):**
   - **`CH 031 = re`:** Supported by four independent streams—unanimous graphic pedigree (`CHIC` p. 19; `FMV 2022` high; `Davis 2024`; Younger), formula-stripped leave-one-out `#1/49` (`p = 0.0024`, `11/12` hits; `p = 0.0178` without `005`/`056`, independently significant on clay `p = 0.038` and seals `p = 0.0138`, `#1/49` on unseen post-CHIC `p = 0.0514`), the leading detachable suffix (`p = 0.0003`) replicating Linear A's `-RE` back/low-vowel restriction (`6/6` on firm penults, `9/10` overall), and dual-use `*174` (`λείριον`).

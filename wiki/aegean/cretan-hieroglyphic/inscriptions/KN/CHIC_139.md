@@ -56,8 +56,8 @@ updated: 2026-12-07T22:45:49Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | a: X 009-077-013-020 |
 | Words | I\*-RU-RA-PI\* |
-| Gloss | ʾIlu-rapiʾ ('El has healed', i\*-ru-ra-pi\*, personal name of a Knossos seal owner; stamped on the same boulette as #156) |
-| Notes | Locks a three-document Knossos prosopographical triangle: boulette #139+#156 bears stamped impressions of both X 009-077-013-020 (incised on crescent CHIC_003 gamma) and 009-056-061 (incised on crescent CHIC_018 beta). |
+| Gloss | ʾIlu-rapiʾ ('El has healed', i\*-ru-ra-pi\*) |
+| Notes | Impression of a three-sided seal on the uninscribed boulette that also bears the seal CHIC_156 (CHIC 1996, 195); the name is incised on γ of the Knossos crescent CHIC_003. |
 
 ## Lexicon entries attested
 

@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/A_DA_NA
 title: "A-DA*-NA* (042-057-070)"
-desc: "Cretan Hieroglyphic word A-DA*-NA* [042-057-070], Tier 1 SPECULATIVE: lord, master (the heading of an account)."
+desc: "Cretan Hieroglyphic word A-DA*-NA* [042-057-070], Tier 1 SPECULATIVE: Adanu (personal name, the holder of an account)."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
 form: "A-DA*-NA*"
 tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.3
-reading: "ʾadān-"
+reading: "ʾAdānu"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-04T02:02:51Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-09T20:12:21Z
 ---
 
 # A-DA*-NA* (042-057-070)
@@ -30,12 +30,12 @@ updated: 2026-12-07T02:51:06Z
 | Headword | A-DA\*-NA\* |
 | CH sequence | `042-057-070` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_042\|CH_042]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_057\|CH_057]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_070\|CH_070]]) |
 | Sign-value basis | 042=a PROBABLE; 057=da SPECULATIVE; 070=na SPECULATIVE |
-| Proposed reading | ʾadān- |
-| Meaning | lord, master (the heading of an account) |
+| Proposed reading | ʾAdānu |
+| Meaning | Adanu (personal name, the holder of an account) |
 | Root | ʾ-d-n |
 | Proto-Semitic | \*ʾadōn- (ID 2744) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
-| Semantic field | title |
+| Semantic field | personal_name |
 | Language layer / family | Semitic / Semitic |
 
 ## Cognates & primary sources
@@ -43,21 +43,19 @@ updated: 2026-12-07T02:51:06Z
 | Language | Citation |
 |---|---|
 | Ugaritic | ảdn (I) 'lord, master; noble father' (DULAT 19–20) |
-| Amorite | /ʔadanum/ 'lord, master' (Gelb 1980, 13; cf. DULAT 19) |
+| Amorite | ʾadanum 'lord, master' (Gelb 1980, 13); name element aduna (Huffmon 1965, 159) |
 | Hebrew | ʾādôn 'lord, master' (HALOT 12–13) |
-| Linear A | WA-DU-NI-MI 'and (to) the lord(s)' (HT 6b, HT 85b), the same noun in the genitive |
 
 ## Symmetric multi-family rivals
 
 | Family | Assessment |
 |---|---|
-| Luwian | \*Attanawan(ni)- 'of Adana' (#231) |
-| Hurrian | Nuzi names A-ta-na, At-ta-nu (#434, #436) |
-| Egyptian | dn 'to sever, cut off' (#405) |
+| Hurrian | attani 'father' (Laroche 1980, 62), set beside Ugaritic a-da-nu in the polyglot (Ugaritica V, 233) |
+| Egyptian | jdn.w 'deputy' (Wb 1, 154.6–9; Ward, Titles, no. 573) |
 
 ## Linear A parallels
 
-[[wiki/linear-a/inscriptions/HT/HT/HT6b|HT6b]] (WA-DU-NI-MI), [[wiki/linear-a/inscriptions/HT/HT/HT85b|HT85b]] (WA-DU-NI-MI).
+WA-DU-NI-MI 'and (to) the lord(s)' ([[wiki/linear-a/inscriptions/HT/HT/HT6b|HT 6b]], [[wiki/linear-a/inscriptions/HT/HT/HT85b|HT 85b]]).
 
 ## Attestations
 
@@ -67,6 +65,6 @@ updated: 2026-12-07T02:51:06Z
 
 ## Notes
 
-Knossos bar CHIC_056, face b-e: X a-da-na 800, then X 044-049 83, the portion of about a tenth that each heading on the bar pays (CHIC 1996, 109). The heading above it, 042-057-038 a-da-ja 483, differs in the last sign alone.
+Knossos bar CHIC_056, face b-e: X a-da-na 800, then X 044-049 83, the portion of about a tenth that each account on the bar pays (CHIC 1996, 109). The account on face d, a-da-ja 483, differs in the last sign alone.
 
 <!-- END kaphtor:record -->

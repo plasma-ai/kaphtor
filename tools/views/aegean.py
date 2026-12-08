@@ -46,6 +46,25 @@ def _value(value) -> str:
     return esc(json.dumps(value, ensure_ascii=False))
 
 
+def _ch_value_label(rec: dict) -> str:
+    """A CH sign value as the sign pages and the index show it: /value/ (TIER), or "unassigned"."""
+    if not rec.get("value"):
+        return ""
+    return "unassigned" if rec.get("tier") == "UNASSIGNED" else f"/{rec['value']}/ ({rec['tier']})"
+
+
+def _ch_value_rows(entries: list | None) -> list[list[str]]:
+    """Rows of a CH sign's `alternates` or `rejected` values: [value, evidence]."""
+    return [[esc(e.get("value") or ""), _value(e.get("evidence") or "")] for e in entries or [] if isinstance(e, dict)]
+
+
+def _pd_value_rows(entries: list | None) -> list[list[str]]:
+    """Rows of a Phaistos Disc sign's `alternates` or `rejected` values: [value, source or "via ...", evidence]."""
+    return [[esc(e.get("value") or ""),
+             esc("; ".join(filter(None, (e.get("source"), e.get("via") and f"via {e['via']}")))),
+             _value(e.get("evidence") or "")] for e in entries or [] if isinstance(e, dict)]
+
+
 # ---------------------------------------------------------------- Eteocretan
 
 def eteocretan(folder: Path) -> dict[str, str]:
@@ -144,18 +163,20 @@ def phaistos(folder: Path) -> dict[str, str]:
         if glyph:
             body += ["```text", glyph, "```", ""]
         bridge_rows = [[label, esc(value)] for label, value in (
-            ("Linear A sign", corr.get("la_sign") or b.get("la_correspondent")),
             ("Linear A value", corr.get("la_value") or b.get("la_phonetic_value")),
+            ("Linear A sign", corr.get("la_sign") or b.get("la_correspondent")),
             ("Cretan Hieroglyphic", corr.get("ch_intermediary") or b.get("ch_correspondent")),
             ("Confidence", corr.get("bridge_confidence") or b.get("bridge_confidence")),
             ("Basis", corr.get("bridge_basis") or b.get("bridge_basis"))) if value]
         if bridge_rows:
             body += ["## Bridge to Linear A", ""] + table(["Field", "Value"], bridge_rows) + [""]
-        alternatives = corr.get("alternative_readings") or b.get("alternative_readings") or []
-        if alternatives:
-            body += ["### Other readings", ""] + table(["Source", "Value", "Basis"], [
-                [esc(a.get("source") or ""), esc(a.get("value") or ""), esc(a.get("basis") or "")]
-                for a in alternatives]) + [""]
+        evidence = corr.get("evidence") or b.get("evidence") or []
+        if evidence:
+            body += ["### Evidence", ""] + [f"- {esc(e)}" for e in evidence] + [""]
+        for heading, field in (("Alternate values", "alternates"), ("Rejected values", "rejected")):
+            rows = _pd_value_rows(corr.get(field) or b.get(field))
+            if rows:
+                body += [f"### {heading}", ""] + table(["Value", "Source", "Evidence"], rows) + [""]
         found = [g["group"] for g in groups if number in (g.get("signs") or [])]
         if found:
             body += ["## Groups", "", f"In {len(found)} group(s): " + ", ".join(esc(g) for g in found) + ".", ""]
@@ -586,29 +607,47 @@ def _ch_lex_path(word: str) -> str:
     return f"{CH}/lexicon/{_ch_lex_slug(word)}"
 
 
+def _la_corpus_key(siglum: str, la_corpus_keys: set[str]) -> str | None:
+    """The corpus key a Linear A siglum names, spaces dropped ('SY Za 2' -> 'SYZa2'), then a line number
+    ('HT 62+73.3' -> 'HT62+73'); None when neither is a key."""
+    key = siglum.strip().replace(" ", "")
+    if key in la_corpus_keys:
+        return key
+    key = re.sub(r"\.\d+$", "", key)
+    return key if key in la_corpus_keys else None
+
+
+def _ch_la_ref_link(token: str, la_corpus_keys: set[str], la_lex_words: set[str]) -> str:
+    """A siglum linked to its inscription page, a Linear A word to its word page, anything else as text."""
+    key = _la_corpus_key(token, la_corpus_keys)
+    if key:
+        return link(doc_path(key), esc(token))
+    return link(word_path(token), esc(token)) if token in la_lex_words else esc(token)
+
+
 def _ch_la_parallel_link(raw: str, la_corpus_keys: set[str], la_lex_words: set[str]) -> str:
-    """Link a Linear A parallel string to its verified inscription and/or word page in wiki/linear-a/."""
+    """Link a Linear A parallel to its word and inscription pages in wiki/linear-a/.
+
+    The head, a word or a corpus key, links to its page: "A-JA 'the Living One' (SY Za 2, PE Zc 4)" and
+    "IOZa14 (SI-RU-TE minimal pair)". Inside a parenthesis each siglum links to its inscription, and a piece that
+    opens with a Linear A word links that word."""
     text = raw.strip()
-    if not text:
-        return ""
-    m = re.match(r"^([A-Za-z0-9+]+)(?:\s*\((.+)\))?$", text)
-    if not m:
-        return esc(text)
-    head, paren = m.group(1), m.group(2)
-    head_link = link(doc_path(head), esc(head)) if head in la_corpus_keys else (
-        link(word_path(head), esc(head)) if head in la_lex_words else esc(head)
-    )
-    if not paren:
-        return head_link
-    # Check if the parenthetical opens with a Linear A word or corpus key (e.g. 'SI-RU-TE minimal pair')
-    parts = paren.split(" ", 1)
-    first = parts[0]
-    rest = f" {esc(parts[1])}" if len(parts) > 1 else ""
-    if first in la_lex_words:
-        return f"{head_link} ({link(word_path(first), esc(first))}{rest})"
-    if first in la_corpus_keys:
-        return f"{head_link} ({link(doc_path(first), esc(first))}{rest})"
-    return f"{head_link} ({esc(paren)})"
+    head_match = re.match(r"[^\s,;(]+", text)
+    head = head_match.group(0) if head_match else ""
+    out = [_ch_la_ref_link(head, la_corpus_keys, la_lex_words)] if head else []
+    for part in re.split(r"(\([^()]*\))", text[len(head):]):
+        if not (part.startswith("(") and part.endswith(")")):
+            out.append(esc(part))
+            continue
+        pieces = []
+        for piece in re.split(r"([,;]\s*)", part[1:-1]):
+            first, sep, rest = piece.partition(" ")
+            if _la_corpus_key(piece, la_corpus_keys) or not (first in la_lex_words or first in la_corpus_keys):
+                pieces.append(_ch_la_ref_link(piece, la_corpus_keys, la_lex_words))
+            else:
+                pieces.append(_ch_la_ref_link(first, la_corpus_keys, la_lex_words) + sep + esc(rest))
+        out.append("(" + "".join(pieces) + ")")
+    return "".join(out)
 
 
 def _ch_cms_lookup(folder: Path) -> dict[str, dict]:
@@ -726,7 +765,7 @@ def cretan_hieroglyphic(folder: Path) -> dict[str, str]:
         val_rec = values_map.get(num3) or values_map.get(num) or {}
         cs = s.get("corpus_stats") or {}
 
-        val_str = f"/{val_rec['value']}/ ({val_rec['tier']})" if val_rec.get("value") else ""
+        val_str = _ch_value_label(val_rec)
         fields = {
             "title": f"{key}: {label}" if label else key,
             "desc": (
@@ -838,6 +877,10 @@ def cretan_hieroglyphic(folder: Path) -> dict[str, str]:
                 if val
             ]
             body += ["## Proposed phonetic / logographic value", ""] + table(["Field", "Value"], val_rows) + [""]
+            for heading, field in (("Alternate values", "alternates"), ("Rejected values", "rejected")):
+                rows = _ch_value_rows(val_rec.get(field))
+                if rows:
+                    body += [f"### {heading}", ""] + table(["Value", "Evidence"], rows) + [""]
 
         la_corr = s.get("linear_a_correspondences") or []
         if la_corr:
@@ -1182,7 +1225,7 @@ def cretan_hieroglyphic(folder: Path) -> dict[str, str]:
         num = str(s.get("ch_number") or "").strip()
         num3 = num.zfill(3) if num.isdigit() else num
         val_rec = values_map.get(num3) or values_map.get(num) or {}
-        val_str = f"/{val_rec['value']}/ ({val_rec['tier']})" if val_rec.get("value") else ""
+        val_str = _ch_value_label(val_rec)
         la_str = ", ".join(c.get("linear_a_sign") or "" for c in (s.get("linear_a_correspondences") or []) if c.get("linear_a_sign"))
         sign_idx_rows.append([
             link(_ch_sign_path(key), esc(key)),

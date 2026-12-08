@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/SU_DU_RU_TA
 title: "SU-DU-RU-TA* (034-056-077-049)"
-desc: "Cretan Hieroglyphic word SU-DU-RU-TA* [034-056-077-049], Tier 1 SPECULATIVE: votive stela, cippus, or stone altar (Malia Stone Altar CHIC_328)."
+desc: "Cretan Hieroglyphic word SU-DU-RU-TA* [034-056-077-049], Tier 1 SPECULATIVE: inscription, text."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
 form: "SU-DU-RU-TA*"
 tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.3
-reading: "ztr(+t) / *su-du-ru-ta"
+reading: "šiṭirt-"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-07T22:45:49Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-09T20:12:21Z
 ---
 
 # SU-DU-RU-TA* (034-056-077-049)
@@ -30,25 +30,26 @@ updated: 2026-12-07T22:45:49Z
 | Headword | SU-DU-RU-TA\* |
 | CH sequence | `034-056-077-049` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_034\|CH_034]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_056\|CH_056]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_077\|CH_077]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_049\|CH_049]]) |
 | Sign-value basis | 034=su CANDIDATE; 056=du CANDIDATE; 077=ru PROBABLE; 049=ta SPECULATIVE |
-| Proposed reading | ztr(+t) / \*su-du-ru-ta |
-| Meaning | votive stela, cippus, or stone altar (Malia Stone Altar CHIC_328) |
-| Root | z-t-r |
+| Proposed reading | šiṭirt- |
+| Meaning | inscription, text |
+| Root | š-ṭ-r |
+| Proto-Semitic | \*šaṭār- (ID K0559) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
-| Semantic field | ritual |
-| Language layer / family | Semitic / Anatolian (debated) / Semitic / Anatolian |
+| Semantic field | administrative |
+| Language layer / family | Semitic / Semitic |
 
 ## Cognates & primary sources
 
 | Language | Citation |
 |---|---|
-| Ugaritic | ztr 'cippus, votive stela' (KTU 1.17 I 27 Aqhat; DULAT 985, noting Hittite šittar(i-) / s/zuttaru etymology and Akk. ziturru 'vessel') |
+| Akkadian | šiṭirtu 'inscription, text', OAkk. ša … ši-ti-ir-ti upassasu 'whoever … erases my inscription' (Sumer 34 125:28; CAD Š/3 144) |
+| Sabaic | s¹ṭr n. 'inscription, document' (Biella 1982, 332) |
 
 ## Symmetric multi-family rivals
 
 | Family | Assessment |
 |---|---|
-| Luwian | Hittite šittar(i-) / s/zuttaru 'sun-disk, votive emblem' (Friedrich HW 194; cited in DULAT 985 as the likely Anatolian source of Ug. ztr) |
-| Hurrian/Egyptian | No exact matches |
+| Hittite | šittar(i-) 'Sonnenscheibe, Votivscheibe' (Friedrich HW 194, apud DULAT 985) |
 
 ## Attestations
 
@@ -58,6 +59,6 @@ updated: 2026-12-07T22:45:49Z
 
 ## Notes
 
-Fourth segment of the monumental Malia Stone Altar CHIC_328 (034-056-077-049). Matches Ugaritic ztr 'cippus, votive stela' (DULAT 985, itself a loan from Hittite šittar(i-) / zuttaru 'votive emblem'; compare Akkadian ziturru). One attestation.
+Signs 11–14 of the sixteen on the blue limestone offering table CHIC_328 from Malia, …-na\*-e\* \| su-du-ru-ta\* \| ja-te\* (HM E 415; CHIC 1996, 315). The same stem stands in su-du-ru\* 'inscribed' on the worn Palaikastro prism CHIC_289 (PK_S_484). Rival: Ugaritic ztr 'cippus, votive stela', nṣb … b qdš ztr ʕmh 'who erects … in the sanctuary the votive cippus of his people' (KTU 1.17 I 27; DULAT 985), and Akkadian ziturru '(a container)' (CAD Z 149).
 
 <!-- END kaphtor:record -->

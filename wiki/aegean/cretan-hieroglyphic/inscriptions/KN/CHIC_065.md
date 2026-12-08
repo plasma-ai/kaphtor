@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-10T16:50:26Z
 ---
 
 # CHIC_065—Four-sided bar #065
@@ -56,17 +56,18 @@ updated: 2026-12-07T22:45:49Z
 | Field | Value |
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
-| Focus sequence | a: X 047-053 1 \| b: X 092-031 1 \| c–d: \*156 VIN, \*155 FIC, \*158 CROC, fractions Λ/Δ/Θ |
-| Words | KA-SI\* 1, RU\*-RE 1, \*161 300, \*156 2 Λ, PA\*-TA\* 1, \*155 ΔΘ |
-| Gloss | … cup/goblet (ka-si\*, kāsu/kṯ, spelled with spouted jug CH 053) 1 ‖ Reuel (ru\*-re, Ruʿ-ʾil PN) 1 · a-qualified oil (\*161) ⅛ + oil (\*161) 300 · calf (\*152) 1 ‖ WINE (\*156) 2½ · \*180 32 · calf (\*152) 1 · … pomegranates? (\*178, \*rummān-) ¼ ‖ pa\*-ta\* 1 · SAFFRON (\*158) ¼ · \*167 (061+072?) ⅛ · FIGS (\*155) ⅜ |
-| Notes | Keystone Knossos commodity bar anchoring both the jug-spelled vessel word ka-si\* 1 and the CH fraction hierarchy (304 Λ = ½ &gt; 302 Δ = ¼ &gt; 303 Θ = ⅛). Primary plate verified (CHIC 1996, 119): X 047-053 1 (ka-si\* 1) and X 092-031 1 (ru\*-re 1) are undotted. |
+| Focus sequence | a: X 072-049-071-050-005-063 1 X 047-053 1 \| b: X 092-031 1 \| c–d: \*156 VIN, \*155 FIC, \*158 CROC, fractions Λ/Δ/Θ |
+| Words | PA\*-TA\*-\[071\]-TI\*-Ṯ-KO\* 1, KA-SI\* 1, RU\*-RE 1, \*161 300, \*156 2 Λ, PA\*-TA\* 1, \*155 ΔΘ |
+| Gloss | pa\*-ta\*-\[071\]-ti\*-ṯ-ko\* 1 · cup, goblet (ka-si\*, kāsu) 1 ‖ Reuel (ru\*-re, Ruʿ-ʾil PN) 1 · a-qualified oil (\*161) ⅛ + oil (\*161) 300 · calf (\*152) 1 ‖ WINE (\*156) 2½ · \*180 32 · calf (\*152) 1 · … pomegranates? (\*178, \*rummān-) ¼ ‖ piece of bread (pa\*-ta\*, patt-) 1 · SAFFRON (\*158) ¼ · \*167 (061+072?) ⅛ · FIGS (\*155) ⅜ |
+| Notes | Knossos bar (HM 1294+1300; CHIC 1996, 119). The second sign of ka-si\*, 053, is drawn as a spouted jug. CHIC notes that X 092-031 1 on b is written leftward, perhaps over an erasure, and that the Δ of c is cut on face d. Its fractions are read Λ (304) ½, Δ (302) ¼ and Θ (303) ⅛. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/KA_SI\|KA-SI\*]] | `047-053` | Tier 1 (SPECULATIVE) | cup, goblet, or jar-measure |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/PA_TA\|PA\*-TA\*]] | `072-049` | Tier 0 (UNASSIGNED) | unassigned Knossos clay-bar accounting header (counted 11 on CHIC_059 and 1 before fractional sum on CHIC_065) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/KA_SI\|KA-SI\*]] | `047-053` | Tier 1 (SPECULATIVE) | cup, goblet |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/PA_TA\|PA\*-TA\*]] | `072-049` | Tier 1 (SPECULATIVE) | piece of bread |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/PA_TA_071_TI_KO\|PA\*-TA\*-&#91;071&#93;-TI\*-Ṯ-KO\*]] | `072-049-071-050-005-063` | Tier 0 (UNASSIGNED) | unassigned group counted 1 before ka-si\* 'cup' 1 on face a of the Knossos bar CHIC_065 |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/RU_RE\|RU\*-RE]] | `092-031` | Tier 1 (SPECULATIVE) | Reuel, 'friend of El' (personal name) |
 
 ## Apparatus

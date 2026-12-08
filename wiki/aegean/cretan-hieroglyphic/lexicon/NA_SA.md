@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/NA_SA
 title: "NA*-SA (070-019)"
-desc: "Cretan Hieroglyphic word NA*-SA [070-019], Tier 1 SPECULATIVE: offering, tribute, chief, or household retainers (Myrtos–Pyrgos seal impression CMS_II_6230; bare stem of Knossos na*-sa-i*)."
+desc: "Cretan Hieroglyphic word NA*-SA [070-019], Tier 1 SPECULATIVE: chief, prince."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
 form: "NA*-SA"
 tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.25
-reading: "našāʾ- / nišū"
+reading: "naśīʾ-"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-07T17:00:05Z
-updated: 2026-12-07T17:00:05Z
+updated: 2026-12-09T20:12:21Z
 ---
 
 # NA*-SA (070-019)
@@ -30,32 +30,28 @@ updated: 2026-12-07T17:00:05Z
 | Headword | NA\*-SA |
 | CH sequence | `070-019` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_070\|CH_070]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_019\|CH_019]]) |
 | Sign-value basis | 070=na SPECULATIVE; 019=sa PROBABLE |
-| Proposed reading | našāʾ- / nišū |
-| Meaning | offering, tribute, chief, or household retainers (Myrtos–Pyrgos seal impression CMS_II_6230; bare stem of Knossos na\*-sa-i\*) |
-| Root | n-ś-ʾ / ʾ-n-š |
+| Proposed reading | naśīʾ- |
+| Meaning | chief, prince |
+| Root | n-ś-ʾ |
+| Proto-Semitic | \*nśʾ- (ID S38) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.25) |
 | Semantic field | administrative |
-| Language layer / family | Minoan / Semitic / Semitic / multi-family rival |
+| Language layer / family | Semitic / Semitic |
 
 ## Cognates & primary sources
 
 | Language | Citation |
 |---|---|
-| Ugaritic | /n-š-ʔ/ 'to raise, lift, bring' (DULAT 639–640) |
-| Phoenician | nšʾ 'offering' (Punic); 'ruler, chief' (DNWSI 760–763) |
-| Akkadian | nišū 'people, workmen, retainers of a palace or estate' (CAD N/2 283; Eblaite na-se₁₁) |
+| Hebrew | nāśîʾ 'chieftain, prince' (HALOT 727–728) |
+| Phoenician | nšʾ 'ruler, chief' (KAI 60:2; DNWSI 763) |
+| Ugaritic | /n-š-ʔ/ 'to raise, lift, help up' (DULAT 639–640) |
 
 ## Symmetric multi-family rivals
 
 | Family | Assessment |
 |---|---|
-| Luwian | Personal names \*Annass(i)-, \*Nannass(i)-; \*inass(a/i)- |
-| Hurrian | Nominal plural -na/-aš; reversed sa-na\* matches šena 'brother' |
-| Egyptian | ns 'tongue', nš 'to drive forth, expel' |
-
-## Linear A parallels
-
-A-RE-SA-NA (reversed -SA-NA).
+| Luwian | Anassi and Nannassi, personal names, Hieroglyphic Luwian; inass(a/i)- 'bringing pain (?)', Cuneiform Luwian (ACLT s.v.) |
+| Egyptian | ns 'tongue' (Wb 2, 320.8–17); nš 'to drive away, expel' (Wb 2, 337.13–338.3) |
 
 ## Attestations
 
@@ -65,6 +61,6 @@ A-RE-SA-NA (reversed -SA-NA).
 
 ## Notes
 
-Hard-stone theriomorphic seal impression on a vessel handle from Myrtos–Pyrgos (CMS II, 6, 230), forming a direct -009 (-i\*) suffixation pair with Knossos bar CHIC_061 (070-019-009 1). Held at tier 1 because the two-consonant n-s skeleton is heavily saturated across all compared language families. One attestation.
+Impression of a half-oval hard-stone seal at the base of a round vessel handle from the lower West Slope at Myrtos–Pyrgos (MP/94/2; CMS II, 6, 230; formerly CHIC #133bis). Ferrara, Weingarten and Cadogan (2016, 85–86, 94) read two signs, 070-019, and find it "very likely" stamped by a theriomorphic seal like the Mirabello chalcedony CHIC_198. With 009 added the stem stands on face c of the Knossos bar CHIC_061, na\*-sa-i\* 1, beside a-du-re 'noble' 1. Rival: Punic nšʾ 'offering': nšʾ lʾlm 'offering to the gods' (Hofra 87:2; DNWSI 763); Akkadian nišū 'people … serfs, retainers' (CAD N/2 283).
 
 <!-- END kaphtor:record -->

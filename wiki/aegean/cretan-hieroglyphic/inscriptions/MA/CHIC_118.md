@@ -58,15 +58,15 @@ updated: 2026-12-07T22:45:49Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | 056-070 \*159 10Λ ... \| 040-057 \*177 1Γ \*173 2Δ \| \*155 4ΛΔ \*156 20Λ |
 | Words | DU-NA\*, \*159 10Λ, \*171 1Γ, \*153 1Γ, MI\*-DA\*, \*177 1Γ, \*173 2Δ, \*155 4ΛΔ, \*156 20Λ, \*179 240, \*161 1, \*162 1 |
-| Gloss | Vat / storage container (du-na\*, dunn-): barley 10 ½, \*171 1Γ, \*172 1\[, wheat 1Γ; measured allotment (mi\*-da\*, middat-): \*177 1Γ, \*173 2 ¼; figs 4 ¾, wine 20 ½, \*179 240; oil vessels \*161 1, \*162 1 |
-| Notes | Malia Palace's richest multi-commodity clay bar. Binary fraction hierarchy (304 Λ = ½, 302 Δ = ¼) yields quarter-unit readings (10 ½ barley, 2 ¼ \*173, 4 ¾ figs, 20 ½ wine). Rival: Luwian \*maddu- 'honey' (#939) for mi\*-da\* alongside figs (\*155) and wine (\*156). |
+| Gloss | Vat / storage container (du-na\*, dunn-): barley 10 ½, \*171 1Γ, \*172 1\[, wheat 1Γ; measure (mi\*-da\*, middat-): \*177 1Γ, \*173 2 ¼; figs 4 ¾, wine 20 ½, \*179 240; oil vessels \*161 1, \*162 1 |
+| Notes | Malia Palace bar (HM 1388) with more commodities than any other. Its fractions are read Λ (304) ½ and Δ (302) ¼, giving 10 ½ barley, 2 ¼ \*173, 4 ¾ figs and 20 ½ wine. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/DU_NA\|DU-NA\*]] | `056-070` | Tier 1 (SPECULATIVE) | vat, storage vessel (heading a list of commodities) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/MI_DA\|MI\*-DA\*]] | `040-057` | Tier 1 (SPECULATIVE) | measure, measured quota or ration |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/MI_DA\|MI\*-DA\*]] | `040-057` | Tier 1 (SPECULATIVE) | measure |
 
 ## Source
 

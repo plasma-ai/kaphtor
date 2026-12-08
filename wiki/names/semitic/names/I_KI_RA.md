@@ -8,7 +8,7 @@ form: "I-KI-RA"
 reading: "ikkara"
 attestations: ["HT25a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # I-KI-RA
@@ -40,7 +40,7 @@ HT 25a .5, a personnel list: I-KI-RA 1, whole as written; the lower-left margin 
 
 ## As a name
 
-HT 25a, a personnel list: Akkadian ikkaru 'plowman, farmer' (CAD I/J 49), Hebrew ʾikkār. The same word as I-KA. See the lexicon entry.
+HT 25a, a personnel list: Akkadian ikkaru 'plowman, farmer' (CAD I/J 49), Hebrew ʾikkār. The same word as I-KA.
 
 ## Cognates
 

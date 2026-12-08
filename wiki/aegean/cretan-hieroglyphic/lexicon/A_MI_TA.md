@@ -12,7 +12,7 @@ reading: "ʾamita / *ʾam(a)t-"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-07T22:45:49Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-09T20:12:21Z
 ---
 
 # A-MI*-TA* (042-040-049)
@@ -35,28 +35,26 @@ updated: 2026-12-07T22:45:49Z
 | Root | ʾ-m-t |
 | Proto-Semitic | \*ʾam(a)t- (ID 2783) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
-| Semantic field | title |
+| Semantic field | personnel |
 | Language layer / family | Semitic / Semitic |
 
 ## Cognates & primary sources
 
 | Language | Citation |
 |---|---|
-| Ugaritic | ảmt (I) '(female) slave, maidservant' (DULAT 71); ảmt (II) 'elbow, cubit' (DULAT 71–72) |
+| Ugaritic | ảmt (I) '(female) slave, maidservant' (DULAT 71) |
 | Akkadian | amtu 'maidservant, handmaid' (CAD A/2 80) |
-| Linear A | A-MI-TA on Zakros tablet ZA 10b ('handmaid of the goddess' in Linear A lexicon) |
 
 ## Symmetric multi-family rivals
 
 | Family | Assessment |
 |---|---|
-| Luwian | Compare \*amatt(a)- (#68) |
-| Egyptian | mt (#87) |
-| Hurrian | No exact matches |
+| Luwian | amatt(a)- '(estate component)', Hieroglyphic Luwian (ACLT s.v.) |
+| Hurrian | ammati 'grandfather, ancestor' (Laroche 1980, 47) |
 
 ## Linear A parallels
 
-[[wiki/linear-a/inscriptions/ZA/ZA/ZA10b|ZA10b]].
+[[wiki/linear-a/words/A/A_MI_TA|A-MI-TA]] 'handmaid (of the goddess)' ([[wiki/linear-a/inscriptions/ZA/ZA/ZA10b|ZA 10b]]).
 
 ## Attestations
 
@@ -66,6 +64,6 @@ updated: 2026-12-07T22:45:49Z
 
 ## Notes
 
-Malia Quartier Mu clay ball CHIC_129, face a (042-040-049 0, HM 1079, CHIC 1996, 188–189): matches Linear A A-MI-TA (ZA 10b), Ugaritic ảmt (I) 'maidservant' (DULAT 71), and Akkadian amtu 'maidservant' (CAD A/2 80). Rival: Ugaritic ảmt (II) 'elbow, cubit' (DULAT 71–72), or rival 049 = ti (a-mi\*-ti\*). One attestation.
+Seal impression on the Malia Quartier Mu clay ball CHIC_129 (HM 1079; CHIC 1996, 188–189). Linear A spells the word A-MI-TA (ZA 10b); Ugaritic has ảmt (I) 'maidservant' (DULAT 71) and Akkadian amtu (CAD A/2, 80). Rival: ảmt (II) 'elbow, cubit' (DULAT 71–72), or 049 = ti (a-mi\*-ti\*).
 
 <!-- END kaphtor:record -->

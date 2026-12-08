@@ -9,7 +9,7 @@ site: "Mt. Vrysinas"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-10T16:50:26Z
 ---
 
 # Vrysinas_prism—Vrysinas prism
@@ -52,18 +52,18 @@ updated: 2026-12-07T22:45:49Z
 |---|---|
 | Tier | Tier 2 (CANDIDATE) |
 | Focus sequence | d: 042-038 |
-| Words | A-JA, \[044\]-ZA, \[044\]-TA\*, TA\*-PA\* |
-| Gloss | 'the Living One' (Goddess epithet / divine title on a peak-sanctuary jasper prism, cf. Linear A SY Za 2 & PE Zc 4 A-JA) \| ta\*-pa\* (face c 049-072, exact Linear A TA-PA) \| \[emblems \[044\]-za, \[044\]-ta\*\] |
-| Notes | Fourth attestation of 042-038 (a-ja) in Cretan Hieroglyphic and first from a peak sanctuary. Face c 049-072 reads ta\*-pa\* (exact Linear A TA-PA; 072=pa SPECULATIVE), and emblems read \[044\]-za (005=za CANDIDATE) and \[044\]-ta\* (049=ta SPECULATIVE). |
+| Words | A-JA, \[044\]-Ṯ, \[044\]-TA\*, TA\*-PA\* |
+| Gloss | 'the Living One' (Goddess epithet / divine title on a peak-sanctuary jasper prism, cf. Linear A SY Za 2 & PE Zc 4 A-JA) \| partner (ta\*-pa\*, tappāʾu) \| \[044\]-ṯ \| \[044\]-ta\* |
+| Notes | Fifth attestation of 042-038 (a-ja) in Cretan Hieroglyphic and the first from a peak sanctuary. Face c 049-072 reads ta\*-pa\*, as Linear A TA-PA; the other two faces carry \[044\]-ṯ and \[044\]-ta\*. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_JA\|A-JA]] | `042-038` | Tier 2 (CANDIDATE) | ritual invocation or divine epithet (peak-sanctuary and seal formula) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_JA\|A-JA]] | `042-038` | Tier 2 (CANDIDATE) | 'the Living One', title of the Goddess |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/TA_PA\|TA\*-PA\*]] | `049-072` | Tier 1 (SPECULATIVE) | partner, associate, or member of a collegial body |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_ZA\|&#91;044&#93;-ZA]] | `044-005` | Tier 0 (UNASSIGNED) | palatial hard-stone seal and clay-sealing formula |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | unassigned group of the seals and the Knossos accounts; on the bar CHIC_056 it stands beside each amount at about a tenth of it |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044\|&#91;044&#93;-Ṯ]] | `044-005` | Tier 0 (UNASSIGNED) | unassigned group of the seals and sealings, counted 40\[ on the Knossos bar CHIC_059 |
 
 ## External viewers and seal records
 
@@ -73,6 +73,6 @@ updated: 2026-12-07T22:45:49Z
 
 ## Source
 
-Del Freo 2024
+Younger, Hieroglyphic Sealstones and Seal Impressions, after Hallager, Papadopoulou and Tzachili 2011, 63–74
 
 <!-- END kaphtor:record -->

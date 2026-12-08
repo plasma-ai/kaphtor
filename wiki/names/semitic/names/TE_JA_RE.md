@@ -8,7 +8,7 @@ form: "TE-JA-RE"
 reading: "Teyar"
 attestations: ["HT117a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # TE-JA-RE
@@ -40,7 +40,7 @@ HT 117a (Haghia Triada, Casa Room 9, LM IB): one of ten entries counted 1 each, 
 
 ## As a name
 
-HT 117a, one of ten entries counted 1 each under MA-KA-RI-TE (KU-RO 10), before NA-DA-RE: Ugarit has the man's name Tiyaru, ti-ya-ru₃ (RS 14.0016 r 3); Akkadian tajjāru 'merciful (god)' in Sîn-tayyār, Tayyār-ilu (AHw 1304). Rival: tayyār 'trader' (√t-w-r). See the lexicon entry. One witness.
+HT 117a, one of ten entries counted 1 each under MA-KA-RI-TE (KU-RO 10), before NA-DA-RE: Ugarit has the man's name Tiyaru, ti-ya-ru₃ (RS 14.0016 r 3); Akkadian tajjāru 'merciful (god)' in Sîn-tayyār, Tayyār-ilu (AHw 1304). Rival: tayyār 'trader' (√t-w-r). One witness.
 
 ## Cognates
 

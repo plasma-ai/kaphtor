@@ -42,7 +42,7 @@ updated: 2026-12-07T22:45:49Z
 
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
-| alpha | `vacat` | unmarked | vacat |  |
+| alpha | `0 sigillum` | unmarked | vacat |  |
 | beta | `X 016-054` | unmarked | signs |  |
 | gamma | `X 009-077-013-020` | unmarked | signs |  |
 | delta1 | `X 057-016` | unmarked | signs |  |
@@ -59,14 +59,14 @@ updated: 2026-12-07T22:45:49Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | beta: X 016-054 \| delta1: X 057-016 \| delta2: X 042-016-050 |
 | Words | KI-MA, I\*-RU-RA-PI\*, DA\*-KI, A-KI-TI\* |
-| Gloss | flour (ki-ma, qimḥ-) ‖ ʾIlu-rapiʾ (i\*-ru-ra\*-pi\*, a personal name) ‖ fine meal (da\*-ki, daqq-) · akītu-festival (a-ki-ti\*, Sum./Akk. akītu): flour & fine meal for the akītu festival |
-| Notes | Face gamma X 009-077-013-020 (i\*-ru-ra-pi\*) recurs verbatim as a seal impression on Knossos boulette CHIC_139 alongside CHIC_156 (i\*-du-t\*). Primary plate verified (CHIC 1996, 67): zero dotted signs across all four inscribed faces. |
+| Gloss | flour (ki-ma, qimḥ-) ‖ ʾIlu-rapiʾ (i\*-ru-ra-pi\*, a personal name) ‖ fine meal (da\*-ki, daqq-) · akītu-festival (a-ki-ti\*, Sum./Akk. akītu): flour & fine meal for the akītu festival |
+| Notes | Knossos crescent (AM 1910.206; CHIC 1996, 67); δ1 reads leftward and δ2 rightward, on two slopes that meet at the centre of the face. γ i\*-ru-ra-pi\* recurs as a seal impression on the boulette CHIC_139. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_KI_TI\|A-KI-TI\*]] | `042-016-050` | Tier 1 (SPECULATIVE) | the akītu, the festival of barley harvest and sowing (a Sumerian loanword by way of Akkadian) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_KI_TI\|A-KI-TI\*]] | `042-016-050` | Tier 1 (SPECULATIVE) | the akītu festival |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_KI\|DA\*-KI]] | `057-016` | Tier 1 (SPECULATIVE) | fine (meal), flour or powder |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/I_RU_RA_PI\|I\*-RU-RA-PI\*]] | `009-077-013-020` | Tier 1 (SPECULATIVE) | ʾIlu-rapiʾ 'El has healed' (personal name, a seal owner) |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/KI_MA\|KI-MA]] | `016-054` | Tier 1 (SPECULATIVE) | flour |

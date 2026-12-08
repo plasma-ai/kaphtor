@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/TA_SA_RI
 title: "TA*-SA-RI* (049-019-023)"
-desc: "Cretan Hieroglyphic word TA*-SA-RI* [049-019-023], Tier 1 SPECULATIVE: cypress (resin or oil), heading 100 units of chalice *166."
+desc: "Cretan Hieroglyphic word TA*-SA-RI* [049-019-023], Tier 1 SPECULATIVE: cypress."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
 form: "TA*-SA-RI*"
 tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.3
-reading: "tišar- / *ta-sa-ri"
+reading: "tišar-"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-05T23:03:04Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-09T20:12:21Z
 ---
 
 # TA*-SA-RI* (049-019-023)
@@ -30,29 +30,26 @@ updated: 2026-12-07T03:27:58Z
 | Headword | TA\*-SA-RI\* |
 | CH sequence | `049-019-023` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_049\|CH_049]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_019\|CH_019]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_023\|CH_023]]) |
 | Sign-value basis | 049=ta SPECULATIVE; 019=sa PROBABLE; 023=ri SPECULATIVE |
-| Proposed reading | tišar- / \*ta-sa-ri |
-| Meaning | cypress (resin or oil), heading 100 units of chalice \*166 |
-| Root | t-š-r / tišr |
+| Proposed reading | tišar- |
+| Meaning | cypress |
+| Root | t-ʾ-š-r |
 | Proto-Semitic | \*tiʔaššur- (ID 4712) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
-| Semantic field | commodity / aromatic resin / vessel |
+| Semantic field | commodity |
 | Language layer / family | Semitic / Semitic |
 
 ## Cognates & primary sources
 
 | Language | Citation |
 |---|---|
-| Ugaritic | tỉšr 'cypress (tree/wood/resin)' (DULAT 842–843; Heb. təʾaššûr, HALOT 1678) |
-| Hebrew | təʾaššûr 'cypress / box-tree' (Isa 41:19, 60:13; Ezek 27:6) |
+| Ugaritic | tỉšr 'cypress', mỉt tỉšrm 'one hundred cypresses' (KTU 4.91:7; DULAT 842–843) |
+| Hebrew | תְּאַשּׁוּר təʾaššûr 'cypress', Isa 41:19, 60:13 (HALOT 1677) |
 
 ## Symmetric multi-family rivals
 
 | Family | Assessment |
 |---|---|
-| Luwian | 0 Proto-Luwian and 0 Hittite consonant-skeleton hits for t-s-r/l in local lexicons |
-| Hurrian | 0 Hurrian consonant-skeleton hits |
-| Egyptian | 0 direct Egyptian commodity match |
-| Other | CH 019 (sa) carries a minor underdot on CHIC #046 a (p. 97); 049=ta and 023=ri are SPECULATIVE. |
+| Hittite | GIŠ.TIR / tieššar 'Wald' (Friedrich HW 223, apud DULAT 842) |
 
 ## Attestations
 
@@ -62,6 +59,6 @@ updated: 2026-12-07T03:27:58Z
 
 ## Notes
 
-Knossos medallion CHIC_046, face a (049-019-023, CHIC 1996, 97), heading 100 units of the pedestaled chalice \*166. Matches Ugaritic tỉšr 'cypress' (DULAT 842–843; Heb. təʾaššûr, HALOT 1678). One attestation.
+Face a of the Knossos medallion CHIC_046, KN He (08) 04, 049-019-023 &gt;&lt;, with 019 in italics; face b counts \*166 100 (HM 1272; CHIC 1996, 97). Ugaritic accounts count cypresses by the hundred: mỉt tỉšrm 'one hundred cypresses' (KTU 4.91:7), ảrbʕm l mỉt tỉšr 'one hundred and forty cypresses' (KTU 4.158:4; DULAT 842–843).
 
 <!-- END kaphtor:record -->

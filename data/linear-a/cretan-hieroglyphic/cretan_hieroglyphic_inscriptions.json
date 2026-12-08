@@ -98,7 +98,7 @@
         "AA46": "Frontal spiky face—compared to AB80 ma (Timm 2004; Montecchi et al. 2024, 277, 280)",
         "AA04": "Compared to PD 23 / AB06 na (Col 1 #4 and Col 2 #9; Flouda 2015, 51)",
         "AA35": "Compared to PD 35 (PLANE TREE / AB04 te)—Col 3 #14",
-        "AA36": "Compared to PD 36 (VINE / AB30 ni?—open; downgraded to #54 under PD 40=ni? in corpus evaluation) or PD 35—Col 2 #12"
+        "AA36": "Compared to PD 36 (VINE, su?) or PD 35—Col 2 #12"
       },
       "significance": "Bronze votive double axe (HM X2416) whose 15 signs are cast in relief: carved in negative into one half of a two-part stone mould after its vertical decorative grooves (Flouda 2015, 50). Excavated in the same Arkalochori cave hoard as Linear A gold/silver miniature double axes AR Zf 1 (MFA 58.1009) and AR Zf 2 (HM X-A626), both reading I-DA-MA-TE. Shares clear sign shapes with the Phaistos Disc (esp. AA01=PD02 and AA02=PD19), with 3 column-top overdots.",
       "scholarly_debate": "Whether the axe script belongs to CH, to the PD script, or to a distinct but related system. Duhoux: 'cognate to the Phaestos disc's writing but basically distinct'. Marinatos dated to Neopalatial; others contemporary with PD.",
@@ -135,7 +135,7 @@
       "museum": "HM X2416",
       "dimensions": "24.1 cm length; inscribed zone 65.83-66.55 x 22.55 mm",
       "layout": "One face above shaft-hole; 3 parallel vertical columns (6 + 6 + 3 = 15 signs), read top-to-bottom, left-to-right; 1 overdot above the top sign of each column (confirmed by 2010 HM microscopic conservation, Flouda 2015, 51).",
-      "pd_hoard_control_note": "Hoard-mates AR Zf 1-2 (I-DA-MA-TE, 4/4 cross-regional I-X <-> X directionality) support treating AA01=PD02 as prothetic i- or a [HEAD] determinative; on the Phaistos Disc this snaps consensus PD 12 = qe (#5/48 post-02 LLO L1=0.414) alongside CH 047 = ka (#7/48 L1=0.542, Adopted PMI +0.41 4/4) and cuts PD 02+08 L1 vs LA I by -52.6%. Discourse control: HM X2416 (3x AA01=PD 02 + mirrored AA02 Col 1 #2 <-> Col 3 #15 ring-frame) and MM IIB Phaistos PH 6 (TTR=0.800, 2x A-RI refrain) are the ONLY two Cretan structural twins to PD's internal anaphoric/refrain geometry (all spiral Linear A objects KN Zf 13, KN Zc 6-7 have TTR=1.000, 0 refrains). Cross-corpus LA + Semitic audit (56 QE tokens; Tropper UG §§89.4-5, pp. 835-836; §41.221.3-4, pp. 220-221): Semitic lacks a uvular /q/ affix (LA QE resolves as radical -q or accounting +QE; KN Za 17 left-broken ]-JA-QE ·; THE Zg 16 sole non-ledger residual; KTU 4.63 equates Ug. qlʿ = RS Akk. KUŠ kà-ba-bu). Testing Tropper-k (12=ka) yields Tier 1 Exploratory triple 27=qa?, 40=ni?, 18=u? (+0.706 vs N=5,000 random -5.932; ceiling unchanged, [13]-[01] flat plateau) with explicit Ugaritic falsifiers: qrsů (< Hitt. kurša- loanword, 0x CUC, KTU 4.705:4,8), tdnt=0, dnk=0, klk=0 (vs klklk KTU 2.88 I:11), tʿdt (< /w-ʿ-d/, 5/5 KTU 1.2 I royal-envoy formula), and PD 18 L1=1.091 (PD 18=je? falsified; PD 40=ni? beats open PD 36=ni? #2 vs #54)."
+      "pd_hoard_control_note": "Hoard-mates AR Zf 1-2 (I-DA-MA-TE, with the I-X ~ X alternation in all four cases across regions) support treating AA01 = PD 02 as prothetic i- or a [HEAD] determinative. Set aside PD 02 on the Phaistos Disc, and PD 12 = qe rises among the best positional fits to Linear A, with PD 12 = ka, the value of CH 047, close behind; PD 02 and PD 08 together come twice as close to Linear A I. Discourse control: HM X2416 (AA01 = PD 02 three times, and AA02 mirrored at Col 1 #2 and Col 3 #15 in a ring frame) and MM IIB Phaistos PH 6 (the A-RI refrain twice) are the only two Cretan objects that repeat and refrain as the Disc does (the spiral Linear A objects KN Zf 13 and KN Zc 6-7 repeat no word). Cross-corpus LA + Semitic audit (56 QE tokens; Tropper UG §§89.4-5, pp. 835-836; §41.221.3-4, pp. 220-221): Semitic lacks a uvular /q/ affix (LA QE resolves as radical -q or accounting +QE; KN Za 17 left-broken ]-JA-QE ·; THE Zg 16 sole non-ledger residual; KTU 4.63 equates Ug. qlʿ = RS Akk. KUŠ kà-ba-bu)."
     },
     {
       "id": "CHIC_001",
@@ -151,7 +151,7 @@
       "sign_sequences": [
         {
           "face": "alpha",
-          "sequence": "vacat",
+          "sequence": "0 sigillum",
           "direction": "unmarked",
           "state": "vacat",
           "reader_confidence": "high"
@@ -206,7 +206,7 @@
       "sign_sequences": [
         {
           "face": "alpha",
-          "sequence": "vacat",
+          "sequence": "0 sigillum",
           "direction": "unmarked",
           "state": "vacat",
           "reader_confidence": "high"
@@ -260,7 +260,7 @@
       "sign_sequences": [
         {
           "face": "alpha",
-          "sequence": "vacat",
+          "sequence": "0 sigillum",
           "direction": "unmarked",
           "state": "vacat",
           "reader_confidence": "high"
@@ -3049,7 +3049,7 @@
       "apparatus": [
         "Coupée à l'extrémité; ⊕ #057.",
         "b Traces de ⟦ ⟧ dans le bas.",
-        "CHIC p. 111 italicizes face c 010 and 034 and face d 045 as uncertain readings."
+        "CHIC p. 111 italicizes face c 010 and 002 and face d 023 and 045 as uncertain readings."
       ]
     },
     {
@@ -5278,7 +5278,7 @@
       "sign_sequences": [
         {
           "face": "a",
-          "sequence": "019-034 1 003-•[",
+          "sequence": "019-034 | 003-•[",
           "direction": "unmarked",
           "state": "signs",
           "reader_confidence": "high"
@@ -5301,10 +5301,9 @@
       "review_status": "SOURCE_BACKED",
       "material": "clay",
       "apparatus": [
-        "b Traces dans la cassure: 30[ ?",
-        "CHIC p. 159 (#109 MA/P Hf (06) 01): face a reads 019-034 1 003-•[ (the vertical stroke after 019-034 is the numeral 1, not a word divider); face b reads 036-092[ with traces of 30[? in the break."
+        "b Traces dans la cassure: 30[ ?"
       ],
-      "epigraphic_note": "CHIC p. 159 (#109 MA/P Hf (06) 01): face a reads 019-034 1 003-•[ (the vertical stroke after 019-034 is the numeral 1, not a word divider); face b reads 036-092[ with traces of 30[? in the break."
+      "epigraphic_note": "CHIC p. 159 (#109 MA/P Hf (06) 01): face a reads 019-034 | 003-•[, a stroke between the groups; face b reads 036-092[ with traces of 30[ ? in the break."
     },
     {
       "id": "CHIC_110",
@@ -10070,7 +10069,7 @@
         },
         {
           "face": "gamma",
-          "sequence": "X 044-005",
+          "sequence": "{!} X 044-005",
           "direction": "unmarked",
           "state": "signs",
           "reader_confidence": "high"
@@ -10085,7 +10084,7 @@
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Jaspe vert",
-      "sm74_cat_annotation": "CHIC pp. 248–249: face γ engraves frontal cat mask {SM 74} ({!}) directly preceding X 044-005 (green jasper prism)."
+      "epigraphic_note": "CHIC p. 249 (#247 MA S (2/3) 01): γ X 044-005, with a cat's head before the cross, which CHIC marks {!}. Ferrara, Weingarten and Cadogan (2016, 89) list γ, as CMS IV, 156b, among the seals on which cat heads accompany the trowel-eye formula."
     },
     {
       "id": "CHIC_248",
@@ -10813,7 +10812,7 @@
       "identification": "S (3/3) 01",
       "edition_ref": "CMS VI, •.",
       "museum": "AM 1938.792",
-      "cms_ref": "CMS VI, •",
+      "cms_ref": "CMS VI, 92",
       "page_ref": 265,
       "source": "CHIC (Olivier & Godart 1996)",
       "transcription_confidence": "HIGH",
@@ -11787,8 +11786,7 @@
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Cornaline brun sombre",
-      "provenance_uncertain": true,
-      "sm74_cat_annotation": "CHIC p. 272: face γ engraves a seated full-body cat {SM 74} beside δ: 044-005 and α: 044-049 (dark brown carnelian prism)."
+      "provenance_uncertain": true
     },
     {
       "id": "CHIC_288",
@@ -11974,8 +11972,7 @@
         "β Ϙ rendu comme 038 ?",
         "Cf. #206 et #292."
       ],
-      "adjudication_note": "B apparatus 'rendu comme 038 ?' parsed as face",
-      "cms_plate_note": "CHIC p. 274: CMS ref corrected from #289 copy-paste (CMS V, Suppl. 1B, 337) to CMS II, 2, 315."
+      "adjudication_note": "B apparatus 'rendu comme 038 ?' parsed as face"
     },
     {
       "id": "CHIC_292",
@@ -12029,8 +12026,7 @@
       "material": "Marbre blanc jaune",
       "apparatus": [
         "Cf. #206 et #291."
-      ],
-      "cms_plate_note": "CHIC p. 274: CMS ref corrected from #289 copy-paste (CMS V, Suppl. 1B, 337) to CMS II, 2, 217."
+      ]
     },
     {
       "id": "CHIC_293",
@@ -12147,7 +12143,7 @@
         "À propos de la « lecture » du document, voyez ci-dessus p. 15."
       ],
       "museum_superseded": "HM 8915",
-      "museum_audit_note": "Corrected from 'HM 8915' to 'NMA 8915' (National Archaeological Museum, Athens) per CHIC p. 283, CHIC_CORPUS_STAGED.json, and Civitillo, Ferrara & Meissner 2024 p. 87 ('NAM II 8915')."
+      "museum_audit_note": "Corrected from 'HM 8915' to 'NMA 8915' (National Archaeological Museum, Athens) per CHIC p. 283 and Civitillo, Ferrara & Meissner 2024 p. 87 ('NAM II 8915')."
     },
     {
       "id": "CHIC_295",
@@ -12184,7 +12180,7 @@
         },
         {
           "face": "delta",
-          "sequence": "X 044-005",
+          "sequence": "X 044-005 {!}",
           "direction": "unmarked",
           "state": "signs",
           "reader_confidence": "high"
@@ -12202,8 +12198,7 @@
       "apparatus": [
         "α Place pour X dans la lacune."
       ],
-      "cms_plate_note": "CHIC p. 276: CMS ref corrected from #289 copy-paste (CMS V, Suppl. 1B, 337) to CMS II, 2, 316.",
-      "sm74_cat_annotation": "CHIC p. 276: face δ engraves a frontal cat mask {SM 74} directly following X 044-005 (dark grey jasper prism)."
+      "epigraphic_note": "CHIC pp. 276–277 (#295 CR S (4/4) 02): γ X 057-034-056 with 056 in italics; δ X 044-005 followed by a cat's head, which CHIC marks {!}. Ferrara, Weingarten and Cadogan (2016, 89) list δ, as CMS II, 2, 316d, among the seals on which cat heads accompany the trowel-eye formula."
     },
     {
       "id": "CHIC_296",
@@ -12648,7 +12643,7 @@
       "sign_sequences": [
         {
           "face": "alpha",
-          "sequence": "039-013 ><",
+          "sequence": "039-013 {!} ><",
           "direction": "boustrophedon_or_rtl",
           "state": "signs",
           "reader_confidence": "high"
@@ -12685,7 +12680,7 @@
       "review_status": "SOURCE_BACKED",
       "material": "Jaspe vert",
       "provenance_uncertain": true,
-      "sm74_cat_annotation": "CHIC pp. 282–283: face α engraves frontal cat mask {SM 74} ({!}) in-line with 039-013 >< (green jasper prism)."
+      "epigraphic_note": "CHIC pp. 282–283 (#304 CR (?) S (4/4) 11): every face is read leftward; on α a non-script motif, {!}, follows 039-013; on γ 010 stands in italics."
     },
     {
       "id": "CHIC_305",
@@ -12917,7 +12912,7 @@
       "sign_sequences": [
         {
           "face": "alpha",
-          "sequence": "X 044-005",
+          "sequence": "XX 044-{!}-005",
           "direction": "unmarked",
           "state": "signs",
           "reader_confidence": "high"
@@ -12949,11 +12944,11 @@
       "museum": "HM 2595",
       "cms_ref": "CMS II, Suppl. 1, •",
       "page_ref": 293,
-      "source": "CHIC (Olivier & Godart 1996)",
+      "source": "CHIC (Olivier & Godart 1996); Ferrara, Weingarten & Cadogan 2016",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Jaspe vert",
-      "sm74_cat_annotation": "CHIC pp. 286–287 & Ferrara, Weingarten & Cadogan 2016/2024: face α engraves seated/profile cat {SM 74} directly between 044 and 005 (XX 044-cat-005, green jasper prism)."
+      "epigraphic_note": "CHIC p. 287 (#309 PYR S (4/4) 01) prints α X 044-005. Ferrara, Weingarten and Cadogan (2016, 88–91) read side a XX 044-cat-005: a double cross, then 044 turned 90° between two spirals, and a full-bodied cat seated between 044 and 005. Face α follows their reading, with the cat written {!}."
     },
     {
       "id": "CHIC_310",
@@ -13188,7 +13183,7 @@
         },
         {
           "face": "delta",
-          "sequence": "X 046-044",
+          "sequence": "X 046-{!}-044",
           "direction": "unmarked",
           "state": "signs",
           "reader_confidence": "high"
@@ -13208,15 +13203,29 @@
           "reader_confidence": "high"
         },
         {
-          "face": "eta",
-          "sequence": "044-049 | 018-043",
+          "face": "eta1",
+          "sequence": "044-049",
           "direction": "unmarked",
           "state": "signs",
           "reader_confidence": "high"
         },
         {
-          "face": "theta",
-          "sequence": "018-043 | 044-005",
+          "face": "eta2",
+          "sequence": "018-043",
+          "direction": "unmarked",
+          "state": "signs",
+          "reader_confidence": "high"
+        },
+        {
+          "face": "theta1",
+          "sequence": "018-043",
+          "direction": "unmarked",
+          "state": "signs",
+          "reader_confidence": "low"
+        },
+        {
+          "face": "theta2",
+          "sequence": "044-005",
           "direction": "unmarked",
           "state": "signs",
           "reader_confidence": "low"
@@ -13230,7 +13239,8 @@
       "source": "CHIC (Olivier & Godart 1996)",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
-      "material": "Agate veinée"
+      "material": "Agate veinée",
+      "epigraphic_note": "CHIC p. 291 (#314 NEAPOLIS S (8/8) 01): δ X 046-{!}-044, a non-script motif between 046 and 044; η1 044-049 and η2 018-043, with 018 in italics; θ1 018-043 and θ2 <044>-005, the 044 supplied."
     },
     {
       "id": "CHIC_315",
@@ -14095,7 +14105,7 @@
       },
       "publication": "CMS II.8.1, Nr. 15, p. 161 (KSM P92/SF162); Weingarten in Evely et al., Labyrinth: 177-178 n. 19; Macdonald 2000: 63, Fig. 15",
       "provenance_notes": [
-        "CMS II.8.1 Nr. 15 (p. 161): open human hand inside circular frame over angular loop bands ('Zu der Hand vgl. das hieroglyphische Zeichen 008, z.B. Olivier-Godart, CHIC Nr. 132, 187, 297'). Single isolated sign (default_stats_excluded: true; contributes 0 multi-sign bigrams)."
+        "CMS II.8.1 Nr. 15 (p. 161): open human hand inside circular frame over angular loop bands ('Zu der Hand vgl. das hieroglyphische Zeichen 008, z.B. Olivier-Godart, CHIC Nr. 132, 187, 297'). Single isolated sign, left out of the corpus counts."
       ],
       "site": "Knossos"
     },
@@ -18301,7 +18311,8 @@
           "raw_transcription": "042-038"
         }
       ],
-      "source": "Del Freo 2024",
+      "source": "Younger, Hieroglyphic Sealstones and Seal Impressions, after Hallager, Papadopoulou and Tzachili 2011, 63–74",
+      "identification": "VRY S (4/4) 01",
       "review_status": "SOURCE_BACKED",
       "reconciliation": {},
       "site": "Mt. Vrysinas"
@@ -19292,8 +19303,10 @@
       "publication": "Younger 2019, Appendix A: Inscriptions in Cretan Hieroglyphic on Seal 484, p. 334 (Fig. 5.13, Pl. 69)",
       "provenance_notes": [
         "All three inscribed faces have open reading direction (|>) and damaged flanking signs (* in Younger's notation).",
-        "Younger notes 011-056 on face b parallels Knossos heading #013/#015/#024, favoring retrograde reading; under our live 42-sign table, retrograde face c 034-056-092 (su*-du-ru*) hits both bigrams positively (+1.66, +0.82) vs. orthograde 092-056-034 (-7.82 miss)."
-      ]
+        "Younger notes 011-056 on face b parallels Knossos heading #013/#015/#024, favoring retrograde reading; read retrograde, face c 034-056-092 (su*-du-ru*) fits the sign pairs of the rest of the corpus, and read orthograde, 092-056-034 does not."
+      ],
+      "duplicate_of": "CHIC_289",
+      "notes": "Duplicate publication (Younger 2019, 334, as Seal 484) of worn Palaikastro four-sided prism CHIC_289 (PK S (3/4) 01, CHIC 1996, 272–273), where face delta reads ]034̣-010̣[ >< (broken on both sides and doubly underdotted)."
     },
     {
       "id": "PE_I_1_3_002",
@@ -19703,5 +19716,5 @@
     }
   ],
   "records_count": 397,
-  "updated_at": "2026-12-07"
+  "updated_at": "2026-12-09"
 }

@@ -58,14 +58,14 @@ updated: 2026-12-07T22:45:49Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: 052-050-054 &gt;&lt; (top-down: 054-050-052) \| gamma: 039-056-014 &gt;&lt; |
 | Words | MA-TI\*-NE, \[036\]-JA-\[076\], DI-DU-\[014\], DA\*-\[018\]-TI\* |
-| Gloss | gift / Mattān (ma-ti\*-ne, NWS mtn read top-to-bottom on alpha; forward ne-ti\*-ma) \| \[036\]-ja-\[076̣\] \| di-du-\[014̣\] (CHIC apparatus: or -013 ra?) \| da\*-\[018\]-ti\* |
-| Notes | Rare solid-gold Malia four-sided prism: reading undotted face alpha top-to-bottom gives ma-ti\*-ne ('gift' / Mattān), while CHIC's apparatus (1996, 285) offers 013 (ra) as an alternative for face gamma's dotted 014. |
+| Gloss | Mattān, a personal name, 'gift' (ma-ti\*-ne) \| \[036\]-ja-\[076̣\] \| di-du-\[014̣\] (CHIC apparatus: or -013 ra?) \| da\*-\[018\]-ti\* |
+| Notes | Four-sided prism of solid gold from Malia. Face α read from top to bottom gives ma-ti\*-ne; for the dotted 014 of γ the apparatus (CHIC 1996, 285) offers 013. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/MA_TI_NE\|MA-TI\*-NE]] | `054-050-052` | Tier 1 (SPECULATIVE) | gift, offering, or personal name Mattān (Malia gold prism CHIC_306 alpha, read top-to-bottom) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/MA_TI_NE\|MA-TI\*-NE]] | `054-050-052` | Tier 1 (SPECULATIVE) | Mattān, a personal name, 'gift' |
 
 ## External viewers and seal records
 

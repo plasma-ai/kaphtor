@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/NE_DU_TA_SU
 title: "NE-DU-TA*-SU (052-056-049-034)"
-desc: "Cretan Hieroglyphic word NE-DU-TA*-SU [052-056-049-034], Tier 1 SPECULATIVE: his gift, royal contribution, or crown delivery (sole legend on Knossos medallion CHIC_031)."
+desc: "Cretan Hieroglyphic word NE-DU-TA*-SU [052-056-049-034], Tier 1 SPECULATIVE: his gift."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
 form: "NE-DU-TA*-SU"
 tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.3
-reading: "niditta-šu / nidūta-šu"
+reading: "niditta-šu"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-07T17:00:05Z
-updated: 2026-12-07T17:00:05Z
+updated: 2026-12-09T20:12:21Z
 ---
 
 # NE-DU-TA*-SU (052-056-049-034)
@@ -30,9 +30,10 @@ updated: 2026-12-07T17:00:05Z
 | Headword | NE-DU-TA\*-SU |
 | CH sequence | `052-056-049-034` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_052\|CH_052]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_056\|CH_056]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_049\|CH_049]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_034\|CH_034]]) |
 | Sign-value basis | 052=ne PROBABLE; 056=du CANDIDATE; 049=ta SPECULATIVE; 034=su CANDIDATE |
-| Proposed reading | niditta-šu / nidūta-šu |
-| Meaning | his gift, royal contribution, or crown delivery (sole legend on Knossos medallion CHIC_031) |
+| Proposed reading | niditta-šu |
+| Meaning | his gift |
 | Root | n-d-n |
+| Proto-Semitic | \*ytn ~ \*ntn (ID 2608) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
 | Semantic field | administrative |
 | Language layer / family | Semitic / Semitic |
@@ -41,15 +42,15 @@ updated: 2026-12-07T17:00:05Z
 
 | Language | Citation |
 |---|---|
-| Akkadian | nidintu (nidittu) 'present, gift; nidinti šarri royal property / income due the crown' (CAD N/2 206), and nidūtu 'uncultivated land' (CAD N/2 212), with 3ms possessive suffix -šu |
+| Akkadian | nidintu (nidittu) 'present, gift' (CAD N/2 206), with the 3ms suffix -šu |
+| Hebrew | nādān 'present, prostitute's pay', a loan from Akkadian nudunnû (Ezek 16:33; HALOT 674) |
 
 ## Symmetric multi-family rivals
 
 | Family | Assessment |
 |---|---|
-| Luwian | \*nadatta 'like reed' (on stem n-d-t) |
-| Hurrian | No exact match |
-| Egyptian | nḏt 'subject, servant' (on stem n-d-t), nḏs 'small' |
+| Luwian | nadatta 'like reed', Cuneiform Luwian (ACLT s.v.) |
+| Egyptian | nḏ.t 'subject, slave' (Wb 2, 369.2–7); nḏs 'small, little, weak' (Wb 2, 384.8–385.4) |
 
 ## Attestations
 
@@ -59,6 +60,6 @@ updated: 2026-12-07T17:00:05Z
 
 ## Notes
 
-Crisp, undotted four-sign legend on Knossos clay medallion CHIC_031 (HM 1273, CHIC 1996, 87; face b vacat). Unmarked for direction; read left-to-right, segmenting final -su (-šu) isolates niditta-/nidūta- (CAD N/2 206, 212). Reversed su-ta\*-du-ne yields no exact Semitic or non-Semitic root match. One attestation.
+Sole legend of the Knossos clay medallion CHIC_031 (HM 1273; CHIC 1996, 87), on face a; face b is blank. CHIC marks no direction, so the group reads left to right, and final 034 su gives the possessive -šu. Rival: nidûtu 'uncultivated land' (CAD N/2 212), with -šu 'his uncultivated land'.
 
 <!-- END kaphtor:record -->

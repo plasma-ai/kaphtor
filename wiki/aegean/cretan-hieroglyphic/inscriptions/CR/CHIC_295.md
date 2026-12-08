@@ -9,7 +9,7 @@ site: "Crete (exact provenance unrecorded)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-10T16:50:26Z
 ---
 
 # CHIC_295—Four-sided prism #295
@@ -45,7 +45,7 @@ updated: 2026-12-07T22:45:49Z
 | alpha | `044-049` | unmarked | signs |  |
 | beta | `X 029-077-049` | unmarked | signs |  |
 | gamma | `X 057-034-056` | unmarked | signs |  |
-| delta | `X 044-005` | unmarked | signs |  |
+| delta | `X 044-005 {!}` | unmarked | signs |  |
 
 ## Signs attested
 
@@ -56,10 +56,10 @@ updated: 2026-12-07T22:45:49Z
 | Field | Value |
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
-| Focus sequence | alpha: 044-049 \| beta: X 029-077-049 \| gamma: X 057-034-056 \| delta: X 044-005 |
-| Words | \[044\]-TA\*, TE\*-RU-TA\*, DA\*-SU-DU, \[044\]-ZA |
-| Gloss | \[044\]-ta\* \| te\*-ru-ta\* ('abundance, fertility', Ugaritic ṯrt) \| da\*-su-du (seal formula) \| \[044\]-za + frontal cat mask (SM 74) |
-| Notes | Four-sided hard-stone prism uniting both canonical formulas (044-049 and 044-005 with frontal cat mask SM 74), the seal formula da\*-su-du, and free face te\*-ru-ta\*. Rival: Ugaritic trṯ 'new wine, must' (DULAT 867; Heb. tîrôš, HALOT 1727–1728) or ṯlṯ 'three' (DULAT 894–897). |
+| Focus sequence | alpha: 044-049 \| beta: X 029-077-049 \| gamma: X 057-034-056 \| delta: X 044-005 {!} |
+| Words | \[044\]-TA\*, TE\*-RU-TA\*, DA\*-SU-DU, \[044\]-Ṯ |
+| Gloss | \[044\]-ta\* \| abundance (te\*-ru-ta\*, ṯarwat-) \| da\*-su-du (seal formula) \| \[044\]-ṯ, with a cat's head |
+| Notes | Dark grey jasper prism (HM 1537; CHIC 1996, 276–277): α 044-049; β X te\*-ru-ta\*; γ X da\*-su-du, with 056 in italics; δ X 044-005 and a cat's head. |
 
 ## Lexicon entries attested
 
@@ -67,8 +67,8 @@ updated: 2026-12-07T22:45:49Z
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_SU_DU\|DA\*-SU-DU]] | `057-034-056` | Tier 1 (SPECULATIVE) | seal formula (prefixal da- extension of su-du) |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/TE_RU_TA\|TE\*-RU-TA\*]] | `029-077-049` | Tier 1 (SPECULATIVE) | abundance, fertility |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_ZA\|&#91;044&#93;-ZA]] | `044-005` | Tier 0 (UNASSIGNED) | palatial hard-stone seal and clay-sealing formula |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | unassigned group of the seals and the Knossos accounts; on the bar CHIC_056 it stands beside each amount at about a tenth of it |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044\|&#91;044&#93;-Ṯ]] | `044-005` | Tier 0 (UNASSIGNED) | unassigned group of the seals and sealings, counted 40\[ on the Knossos bar CHIC_059 |
 
 ## External viewers and seal records
 

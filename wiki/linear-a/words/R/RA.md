@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.25
 reading: "rabbat"
 created: 2026-11-12T00:26:03Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-08T13:54:11Z
 ---
 
 # RA
@@ -76,7 +76,7 @@ di Mino; DULAT; Krahmalkov
 
 | Field | Value |
 |---|---|
-| Type | title (SPECULATIVE) |
+| Type | theonym (SPECULATIVE) |
 | Affiliation | semitic (SPECULATIVE) |
 | Evidence | lexicon_reading |
 | Entry | manual |

@@ -10,7 +10,7 @@ sign_number: "AB73"
 status: "conventional"
 value: "mi"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:05:08Z
 ---
 
 # MI
@@ -68,6 +68,7 @@ updated: 2026-10-24T16:17:50Z
 | [[wiki/linear-a/words/M/MI_plus_JA_plus_KA\|MI+JA+KA]] |  | SPECULATIVE |
 | [[wiki/linear-a/words/M/MI_plus_JA_plus_RU\|MI+JA+RU]] | miyāru | CANDIDATE |
 | [[wiki/linear-a/words/M/MI_DA_NI\|MI-DA-NI]] | mitāni | SPECULATIVE |
+| [[wiki/linear-a/words/M/MI_DA_RA\|MI-DA-RA]] | Mitra | SPECULATIVE |
 | [[wiki/linear-a/words/M/MI_DA_RU_RA\|MI-DA-RU-RA]] | midrara | CANDIDATE |
 | [[wiki/linear-a/words/M/MI_JA\|MI-JA]] | mayya | CANDIDATE |
 | [[wiki/linear-a/words/M/MI_KI_SE_NA\|MI-KI-SE-NA]] | miksēna | SPECULATIVE |

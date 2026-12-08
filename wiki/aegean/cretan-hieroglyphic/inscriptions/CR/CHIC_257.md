@@ -56,15 +56,15 @@ updated: 2026-12-07T22:45:49Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: 038-010-031 \| beta: 036-092-031 \| gamma: X 046-044 |
-| Words | JA-\[010\]-RE, \[036\]-RU\*-RE, \[046\]-\[044\] |
-| Gloss | ja-\[010\]-re (Slot-2 pan-Cretan prism formula) \| \[036\]-ru\*-re (Slot-3 hard-stone office formula) \| \[emblem 046-044\] |
-| Notes | Canonical three-sided red carnelian prism (Evans SM I P. 23, AM 1938.791): face alpha centers the seated full-body cat badge (SM 75a) inside Slot 2 (038-010-031, ja-\[010\]-re), paired with Slot 3 (036-092-031, \[036\]-ru\*-re) and Slot 1 emblem 046-044. Rival: under prior FMV 2022 010 = ri, \*yariʾ ʾil 'one who reveres El' vs. Luwian \*Yariri-; under held 036 = da on beta, dāru ʾil 'circle of El' (DULAT 277). |
+| Words | JA-RO\*-RE, \[036\]-RU\*-RE, \[046\]-\[044\] |
+| Gloss | ja-ro\*-re \| \[036\]-ru\*-re \| \[046\]-\[044\] |
+| Notes | Three-sided red carnelian prism (AM 1938.791; CHIC 1996, 254–255); on face α a seated cat stands among the signs of ja-ro\*-re. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_010_RE\|JA-&#91;010&#93;-RE]] | `038-010-031` | Tier 0 (UNASSIGNED) | pan-Cretan stone-prism institutional office formula (Slot 2, coupled with 036-092-031) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_RO_RE\|JA-RO\*-RE]] | `038-010-031` | Tier 0 (UNASSIGNED) | unassigned legend of twenty-five seals and sealings |
 
 ## Apparatus
 

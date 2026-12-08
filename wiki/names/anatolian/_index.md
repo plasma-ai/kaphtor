@@ -3,7 +3,7 @@ name: wiki/names/anatolian
 title: "Anatolian"
 desc: "Names read through an Anatolian name or word."
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:49:15Z
+updated: 2026-12-08T14:06:01Z
 ---
 
 # Anatolian
@@ -19,9 +19,8 @@ updated: 2026-11-11T23:49:15Z
 <!-- BEGIN kaphtor:summary -->
 | Field | Value |
 |---|---|
-| Names | 2 |
-| Kinds | personal names 2 |
-| Roots | 1 |
-| Sites | Papourou 1, Haghia Triada 1 |
-| Standing | SPECULATIVE 1, CANDIDATE 1 |
+| Names | 1 |
+| Kinds | personal name 1 |
+| Sites | Haghia Triada 1 |
+| Standing | CANDIDATE 1 |
 <!-- END kaphtor:summary -->

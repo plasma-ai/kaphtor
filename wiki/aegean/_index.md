@@ -10,7 +10,7 @@ updated: 2026-12-07T22:45:50Z
 
 [[wiki/_index|..]]
 
-[[wiki/aegean/cretan-hieroglyphic/_index|cretan-hieroglyphic/]]: The Cretan Hieroglyphic reference layer: 129 sign pages with CHIC p. 17 labels and exact G-series PUA mappings, 397 CHIC and post-CHIC inscriptions, 106 lexicon entries, 74 tiered translations, and cross-linked indexes.
+[[wiki/aegean/cretan-hieroglyphic/_index|cretan-hieroglyphic/]]: The Cretan Hieroglyphic reference layer: 129 sign pages with CHIC p. 17 labels and exact G-series PUA mappings, 397 CHIC and post-CHIC inscriptions, 133 lexicon entries, 76 tiered translations, and cross-linked indexes.
 
 [[wiki/aegean/cypro-minoan/_index|cypro-minoan/]]: The Cypro-Minoan texts, one catalogue page per text with its site, object type, edition of record and the statements of held works with their pages, translated readings word by word, and indexes by site, object type, grammar hypotheses, lexicon, onomasticon, and 72-sign grid.
 

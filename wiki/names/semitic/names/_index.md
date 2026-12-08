@@ -3,7 +3,7 @@ name: wiki/names/semitic/names
 title: "Semitic names"
 desc: "The Semitic names, one page each."
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-08T16:03:55Z
 ---
 
 # Semitic names
@@ -61,6 +61,8 @@ updated: 2026-12-08T00:04:16Z
 [[wiki/names/semitic/names/A_PA3_DI|A_PA3_DI]]: ʿAbdī: personal name, ʿAbdī 'my servant'. Semitic, CANDIDATE.
 
 [[wiki/names/semitic/names/A_PA_RA_NE|A_PA_RA_NE]]: ʿAbrān: personal name, 'the crosser, the one from beyond' (√ʿ-b-r), Alalakh Ap-ra-an. Semitic, CANDIDATE.
+
+[[wiki/names/semitic/names/A_PU2_NA_DU|A_PU2_NA_DU]]: ha-Bunadu: personal name (article ha- + Bunadu, of buna- 'son' and Addu). Semitic, SPECULATIVE.
 
 [[wiki/names/semitic/names/A_RA_JU|A_RA_JU]]: ʾArāyu: a town of the kingdom of Ugarit, on the Ugarit–Alalakh border (toponym). Semitic, SPECULATIVE.
 
@@ -230,6 +232,8 @@ updated: 2026-12-08T00:04:16Z
 
 [[wiki/names/semitic/names/JA_I_NWA_RO|JA_I_NWA_RO]]: yā ʾanwaru: O Radiant One (vocative + elative of √n-w-r 'light'), divine epithet. Semitic, SPECULATIVE.
 
+[[wiki/names/semitic/names/JA_JA|JA_JA]]: ḥayyā: 'the Living One', title of the Goddess. Semitic, CANDIDATE.
+
 [[wiki/names/semitic/names/JA_KU|JA_KU]]: Yaqū: personal name, Amorite type (yaqtul of QWJ). Semitic, SPECULATIVE.
 
 [[wiki/names/semitic/names/JA_KU_TI|JA_KU_TI]]: Yaqūti: personal name, Amorite type: base JA-KU with -TI. Semitic, SPECULATIVE.
@@ -360,13 +364,13 @@ updated: 2026-12-08T00:04:16Z
 
 [[wiki/names/semitic/names/MA_RE|MA_RE]]: mārē: lord, master (title, an entry in a KI-RO roster). Semitic, SPECULATIVE.
 
+[[wiki/names/semitic/names/MA_RI_TA2|MA_RI_TA2]]: marʾitā: the Lady (divine title). Semitic, SPECULATIVE.
+
 [[wiki/names/semitic/names/MA_RU|MA_RU]]: Maruʾ: Fattened (personal name), the bare stem of the Amorite MARUʾ- names. Semitic, SPECULATIVE.
 
 [[wiki/names/semitic/names/MA_TI_ZA_I_TE|MA_TI_ZA_I_TE]]: Matiʿ-zayti: Protector of the olive trees (personal name; matiʿ 'protector' + zayt 'olive tree'). Semitic, SPECULATIVE.
 
 [[wiki/names/semitic/names/MA_ZA|MA_ZA]]: mazza: corvée workers, labour gang (personnel term). Semitic, SPECULATIVE.
-
-[[wiki/names/semitic/names/MA_star321|MA_star321]]: maṯu: infants or young dependents (personnel category). Semitic, SPECULATIVE.
 
 [[wiki/names/semitic/names/ME_KI_DI|ME_KI_DI]]: Majd: personal name, 'glory' (masculine). Semitic, SPECULATIVE.
 
@@ -448,6 +452,8 @@ updated: 2026-12-08T00:04:16Z
 
 [[wiki/names/semitic/names/QE_SU_PU|QE_SU_PU]]: qaššāpu: sorcerer, diviner (occupational title or PN). Semitic, CANDIDATE.
 
+[[wiki/names/semitic/names/QE_TI_RA_DU|QE_TI_RA_DU]]: Katir-Addu: personal name (katir- 'guardian' and Addu). Semitic, SPECULATIVE.
+
 [[wiki/names/semitic/names/RA|RA]]: rabbat: the Lady: rabbat written by its first sign. Semitic, SPECULATIVE.
 
 [[wiki/names/semitic/names/RA2_RO_RE|RA2_RO_RE]]: Lallor: personal name, 'Mourner' (Akk. lallaru). Semitic, SPECULATIVE.
@@ -467,6 +473,8 @@ updated: 2026-12-08T00:04:16Z
 [[wiki/names/semitic/names/RI_TA_JE|RI_TA_JE]]: Lītāy: (My) Might (personal name; lītu 'might, victory' + hypocoristic -āy). Semitic, SPECULATIVE.
 
 [[wiki/names/semitic/names/RI_TA_MA|RI_TA_MA]]: Ritmā: personal name, 'broom (bush)'. Semitic, SPECULATIVE.
+
+[[wiki/names/semitic/names/RI_star305|RI_star305]]: Ridā: personal name 'Helper' (√r-d-ʾ). Semitic, SPECULATIVE.
 
 [[wiki/names/semitic/names/RO_E|RO_E]]: rōʿē: herdsman, shepherd (title on a label). Semitic, SPECULATIVE.
 
@@ -574,8 +582,6 @@ updated: 2026-12-08T00:04:16Z
 
 [[wiki/names/semitic/names/TU_QE_NU|TU_QE_NU]]: Tuqnu: personal name: tuqnu 'good order, safety'; the flute-player of ZU-JU-PU₂. Semitic, CANDIDATE.
 
-[[wiki/names/semitic/names/TU_RU_NU_SE_ME|TU_RU_NU_SE_ME]]: Ṯ̣ūr-nušme: personal name, 'Rock of the people'. Semitic, SPECULATIVE.
-
 [[wiki/names/semitic/names/TU_RU_SA|TU_RU_SA]]: Tursa: Shield, a god invoked as 'the One of Mount Ida'; the name Tursha. Semitic, SPECULATIVE.
 
 [[wiki/names/semitic/names/TU_SU_PU2|TU_SU_PU2]]: Duššupu: Sweet (personal name). Semitic, SPECULATIVE.
@@ -602,6 +608,8 @@ updated: 2026-12-08T00:04:16Z
 
 [[wiki/names/semitic/names/WA_DU_NI_MI|WA_DU_NI_MI]]: ʾadunim / ʾadunīm: (to) the lord / lords—recipient entry; written only as WA-DU-NI-MI 'and (to) the lord(s)'. Semitic, CANDIDATE.
 
+[[wiki/names/semitic/names/WA_TU_MA_RE|WA_TU_MA_RE]]: wa-Tumar: and Tumar (personal name). Semitic, SPECULATIVE.
+
 [[wiki/names/semitic/names/WI_DI_NA|WI_DI_NA]]: Widdinā: personal name, 'our Beloved'. Semitic, SPECULATIVE.
 
 [[wiki/names/semitic/names/WI_RA_RE_MI_TE|WI_RA_RE_MI_TE]]: Wild-rēmti: Calf of the Wild Cow (personal name, compound; wild 'young one' + rēmtu 'wild cow'). Semitic, SPECULATIVE.
@@ -610,11 +618,15 @@ updated: 2026-12-08T00:04:16Z
 
 [[wiki/names/semitic/names/WI_TE_JA_MU|WI_TE_JA_MU]]: Widd-tiyāmu: Beloved of the Deep (title or name). Semitic, SPECULATIVE.
 
+[[wiki/names/semitic/names/WI_TE_RO|WI_TE_RO]]: Witru: personal name (√w-t-r 'exceed, remain over'). Semitic, SPECULATIVE.
+
 [[wiki/names/semitic/names/ZU_JU_PU2|ZU_JU_PU2]]: ṯulpu: flute; here the flute-player, the trade of TU-QE-NU Tuqnu. Semitic, CANDIDATE.
 
 [[wiki/names/semitic/names/ZU_RI_NI_MA|ZU_RI_NI_MA]]: Ṯūrinima: He-of-the-Bull (personal name). Semitic, SPECULATIVE.
 
 [[wiki/names/semitic/names/ZU_SU|ZU_SU]]: Ṣūṣu: personal name, 'chick'. Semitic, SPECULATIVE.
+
+[[wiki/names/semitic/names/ZU_star22F_DI|ZU_star22F_DI]]: Zubayd: personal name 'Little gift' (√z-b-d 'bestow'). Semitic, SPECULATIVE.
 
 [[wiki/names/semitic/names/ZU_star301_SE_DE_star21F_star118|ZU_star301_SE_DE_star21F_star118]]: ṯannān ṣēd ḥiṭṭa: the chariot soldiers: provision of wheat. Semitic, SPECULATIVE.
 

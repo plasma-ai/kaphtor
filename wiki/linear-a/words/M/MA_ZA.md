@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "mazza"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # MA-ZA
@@ -74,7 +74,7 @@ di Mino; CAD M/1; Rendsburg and Hoffmeier 2022
 
 ### Note
 
-ZA 10b .2–3 MA-ZA 5 (GORILA III 171). Alalakh issues wages to the ma-zi (CAD M/1 327). See the lexicon entry.
+ZA 10b .2–3 MA-ZA 5 (GORILA III 171). Alalakh issues wages to the ma-zi (CAD M/1 327).
 
 ### Co-occurring lexicon words
 

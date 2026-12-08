@@ -12,7 +12,7 @@ reading: "qimḥ-"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-04T02:02:51Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-09T20:12:21Z
 ---
 
 # KI-MA (016-054)
@@ -33,6 +33,7 @@ updated: 2026-12-07T02:51:06Z
 | Proposed reading | qimḥ- |
 | Meaning | flour |
 | Root | q-m-ḥ |
+| Proto-Semitic | \*ḳamḥ- (ID 1613) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
 | Semantic field | commodity |
 | Language layer / family | Semitic / Semitic |
@@ -42,22 +43,13 @@ updated: 2026-12-07T02:51:06Z
 | Language | Citation |
 |---|---|
 | Ugaritic | qmḥ 'flour' (DULAT 692–693) |
-| Eblaite | ga-ma-um, VE 169 (cited DULAT 692) |
+| Eblaite | /qamāḥum/ ga-ma-um, VE 169 (cited in DULAT 692–693) |
 | Akkadian | qēmu 'flour' (CAD Q 204) |
-| Hebrew | qemaḥ 'flour', Gen 18:6 (HALOT 1106–1107) |
-| Linear A | GRA+QE qemāḥu; q written with KI in DI-KI-TU |
-
-## Symmetric multi-family rivals
-
-| Family | Assessment |
-|---|---|
-| Luwian | 0 headword matches |
-| Hurrian | 0 headword matches |
-| Egyptian | km 'to complete' (#82), gm 'black ibis' (#138), qmꜣ 'to throw' (#1141) |
+| Hebrew | qemaḥ 'flour', Gen 18:6 (HALOT 1107–1108) |
 
 ## Linear A parallels
 
-[[wiki/linear-a/words/G/GRA_plus_QE|GRA+QE]], DI-KI-TU.
+[[wiki/linear-a/words/G/GRA_plus_QE|GRA+QE]] 'flour, meal' ([[wiki/linear-a/inscriptions/HT/HT/HT18|HT 18]], [[wiki/linear-a/inscriptions/HT/HT/HT28a|HT 28a]], [[wiki/linear-a/inscriptions/HT/HT/HT36|HT 36]], [[wiki/linear-a/inscriptions/HT/HT/HT99a|HT 99a]], [[wiki/linear-a/inscriptions/HT/HT/HT101|HT 101]]).
 
 ## Attestations
 
@@ -67,6 +59,6 @@ updated: 2026-12-07T02:51:06Z
 
 ## Notes
 
-Face delta1 of the same crescent carries DA\*-KI 'fine (meal)'. In Linear A tablets, flour is written logographically as GRA+QE. Rival: kīma 'like, as' (Ug. km, DULAT 438–440). One attestation.
+Face β of the Knossos crescent nodule CHIC_003, X ki-ma; γ has i\*-ru-ra-pi\*, δ1 da\*-ki 'fine meal', read leftward, and δ2 a-ki-ti\* 'the akītu festival' (AM 1910.206; CHIC 1996, 67). Rival: km 'like, as' (DULAT 438–440).
 
 <!-- END kaphtor:record -->

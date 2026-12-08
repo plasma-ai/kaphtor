@@ -42,7 +42,7 @@ updated: 2026-12-07T22:45:49Z
 
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
-| alpha | `vacat` | unmarked | vacat |  |
+| alpha | `0 sigillum` | unmarked | vacat |  |
 | beta | `vacat` | unmarked | vacat |  |
 | gamma | `X 053-034-031-070` | unmarked | signs |  |
 | delta | `vacat` | unmarked | vacat |  |
@@ -59,13 +59,13 @@ updated: 2026-12-07T22:45:49Z
 | Focus sequence | gamma: X 053-034-031-070 |
 | Words | SI\*-SU-RE-NA\* |
 | Gloss | si\*-su-re-na\* ('thick goat-fur or fleece cloak', Pre-Greek σίσυρνα) |
-| Notes | First catalogued inscription in CHIC: an unsealed Knossos clay nodule whose four-syllable legend aligns with Pre-Greek σίσυρνα / σισύρα (Beekes 2014, 39, 107; EDG 1336). Rival: Semitic ššr 'reddish colouring agent, minium' (DULAT 834–835; Akk. šaršerru, CAD Š/2 124) or srn 'prince' (DULAT 759). |
+| Notes | First catalogued inscription in CHIC: an unsealed Knossos clay nodule whose four-syllable legend aligns with Pre-Greek σίσυρνα / σισύρα (Beekes 2014, 39, 107; EDG 1336). |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/SI_SU_RE_NA\|SI\*-SU-RE-NA\*]] | `053-034-031-070` | Tier 1 (SPECULATIVE) | thick goat-fur or fleece cloak (Pre-Greek σίσυρνα) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/SI_SU_RE_NA\|SI\*-SU-RE-NA\*]] | `053-034-031-070` | Tier 1 (SPECULATIVE) | thick goat-fur or fleece cloak |
 
 ## Significance
 

@@ -58,16 +58,16 @@ updated: 2026-12-07T22:45:49Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | beta: 053-038-039 &gt;&lt; \| gamma: 044-049 \| delta: 057-034-056 |
 | Words | \[028\]-\[007\]-\[018\], SI\*-JA-DI, \[044\]-TA\*, DA\*-SU-DU |
-| Gloss | \[028\]-\[007\]-\[018\] \| hunter / provisions (si\*-ja-di, ṣayyād/ṣayid; reverse di-ja-si\*) \| \[044\]-ta\* (official formula) \| da\*-su-du (canonical 3-sign formula) |
-| Notes | Pairs an individual title or name face (si\*-ja-di) with canonical seal formulas 044-049 and 057-034-056 (da\*-su-du); face alpha remains unread. |
+| Gloss | \[028\]-\[007\]-\[018\] \| hunter (si\*-ja-di, ṣayyād) \| \[044\]-ta\* \| da\*-su-du (seal formula) |
+| Notes | Face β is written &gt;&lt;, so di-ja-si\* is also possible. The prism has 044-049 and da\*-su-du (057-034-056) on two faces; α \[028\]-\[007\]-\[018\] has no values. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_SU_DU\|DA\*-SU-DU]] | `057-034-056` | Tier 1 (SPECULATIVE) | seal formula (prefixal da- extension of su-du) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/SI_JA_DI\|SI\*-JA-DI]] | `053-038-039` | Tier 1 (SPECULATIVE) | hunter, game, or provisions (carnelian prism CHIC_296 beta) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | institutional allotment, portion, or share formula |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/SI_JA_DI\|SI\*-JA-DI]] | `053-038-039` | Tier 1 (SPECULATIVE) | hunter |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | unassigned group of the seals and the Knossos accounts; on the bar CHIC_056 it stands beside each amount at about a tenth of it |
 
 ## Source
 

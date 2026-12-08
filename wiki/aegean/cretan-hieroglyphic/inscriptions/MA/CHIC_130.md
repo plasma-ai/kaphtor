@@ -57,7 +57,7 @@ updated: 2026-12-07T22:45:49Z
 | Focus sequence | a: 052-054-038 |
 | Words | NE-MA-JA |
 | Gloss | Niʿmaya (ne-ma-ja, personal name, hypocoristic of √n-ʿ-m 'grace') |
-| Notes | All three signs belong to the PROBABLE core (052=ne, 054=ma, 038=ja); kept at tier 1 due to the Luwian \*nimiyann(a/i)- rival, ne-/na- vocalism, and primary-plate caveat (CHIC 1996, 188–189, HM 1087: 052-054-038̣ 0 dots 038 and marks circular reading order open). |
+| Notes | Impression of a one-faced seal on a Malia Quartier Mu boulette (HM 1087; CHIC 1996, 188–189); CHIC dots 038 and sets the three signs in a circle, no cross marking the first. Linear A writes NA-MA with a. |
 
 ## Lexicon entries attested
 

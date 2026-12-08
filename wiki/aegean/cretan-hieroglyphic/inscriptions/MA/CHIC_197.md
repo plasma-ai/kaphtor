@@ -9,7 +9,7 @@ site: "Malia (Quartier Mu)"
 period: "MM II ?"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-10T16:50:26Z
 ---
 
 # CHIC_197—Elliptical stamp seal #197
@@ -49,11 +49,21 @@ updated: 2026-12-07T22:45:49Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_021|CH_021]] (winged insect / moth with triangular wings), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt).
 
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | α: X 031-021-061 |
+| Words | RE-PU₂\*-TA₂\* |
+| Gloss | Majesty, Ladyship (re-pu₂\*-ta₂\*, rabbūt) |
+| Notes | The word is the seal's only legend. It recurs alone on the Quartier Mu sealing CHIC_149, on face cB of the Knossos bar CHIC_059, and on face d of the Petras prism PE_S_3_4_002, opposite a robed woman. |
+
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/RE_021_T\|RE-&#91;021&#93;-T\*]] | `031-021-061` | Tier 0 (UNASSIGNED) | recurring four-document administrative and seal title across Knossos, Malia, and Petras |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/RE_PU_TA\|RE-PU₂\*-TA₂\*]] | `031-021-061` | Tier 1 (SPECULATIVE) | Majesty, Ladyship (title) |
 
 ## External viewers and seal records
 

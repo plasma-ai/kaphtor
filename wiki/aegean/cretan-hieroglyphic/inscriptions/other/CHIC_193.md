@@ -55,14 +55,14 @@ updated: 2026-12-07T22:45:49Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | α: 016-019-056 |
 | Words | KI-SA-DU |
-| Gloss | ki-sa-du (occupational guild title or personal name, Ug. ksd / PN bn ksd) |
-| Notes | 100%-14-sign core three-syllable green jasper round stamp seal from Ziros matching an attested Bronze Age Ugaritic guild title or personal name. Primary-plate and six-way cyclic audit (CHIC 1996, 222–223, AM 1938.936): all three signs are undotted. Rival: Akkadian kišādu 'collar, necklace' (CAD K 446–450), or cyclic circular readings sa-du-ki (DULAT 768 ṣdq) and ki-du-sa (DULAT 685–686 qdš). |
+| Gloss | member of the ksd (ki-sa-du, kisadu) |
+| Notes | Green jasper round seal from Ziros, Ø 1.2 cm (AM 1938.936; CHIC 1996, 222–223); CHIC sets the three signs in no fixed order. DULAT 456 connects ksd (I) with the manufacture of textiles "(?)", after Van Soldt, and records Dietrich-Loretz's "Müller". |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/KI_SA_DU\|KI-SA-DU]] | `016-019-056` | Tier 1 (SPECULATIVE) | craft or miller guild member, or personal name |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/KI_SA_DU\|KI-SA-DU]] | `016-019-056` | Tier 1 (SPECULATIVE) | member of the ksd, an occupation or social group |
 
 ## Source
 

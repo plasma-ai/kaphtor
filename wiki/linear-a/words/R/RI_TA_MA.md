@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "Ritmā"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # RI-TA-MA
@@ -81,7 +81,7 @@ di Mino; Harding 1971
 
 ### Note
 
-HT 115a .1–2 RỊ-TẠ-MẠ · NU-WI 2, all three signs underdotted (GORILA I 189). Ritmā, √r-t-m 'broom': Hebrew Ritmâ, a wilderness encampment (Num 33:18); Arabian PN rtm (Harding 1971, 269). See the lexicon entry.
+HT 115a .1–2 RỊ-TẠ-MẠ · NU-WI 2, all three signs underdotted (GORILA I 189). Ritmā, √r-t-m 'broom': Hebrew Ritmâ, a wilderness encampment (Num 33:18); Arabian PN rtm (Harding 1971, 269).
 
 ### Co-occurring lexicon words
 

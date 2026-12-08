@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-10T16:50:26Z
 ---
 
 # CHIC_156—Clay pellet #156
@@ -55,15 +55,15 @@ updated: 2026-12-07T22:45:49Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: X 009-056-061 |
-| Words | I\*-DU-T\* |
-| Gloss | i\*-du-t\* (personal name Yidu-t, matching Linear A HT 104 I-DU-TI) |
-| Notes | Establishes a cross-media incised-to-stamped identity with Knossos nodule CHIC_018 and links the same clay boulette to prosopographical partner CHIC_139 (i\*-ru-ra-pi\*). Rival: Akkadian idū / idātu 'wages, hire' (CAD I/J 16). |
+| Words | I\*-DU-TA₂\* |
+| Gloss | Yidu-t (i\*-du-ta₂\*) |
+| Notes | Impression of a four-sided seal on the uninscribed boulette that also bears ʾIlu-rapiʾ's seal CHIC_139 (CHIC 1996, 203). |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/I_DU_T\|I\*-DU-T\*]] | `009-056-061` | Tier 1 (SPECULATIVE) | Yidu-t (personal name, matching Linear A HT 104 I-DU-TI) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/I_DU_TA\|I\*-DU-TA₂\*]] | `009-056-061` | Tier 1 (SPECULATIVE) | Yidu 'strength' with ta₂ (personal name) |
 
 ## Apparatus
 

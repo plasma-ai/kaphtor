@@ -8,7 +8,7 @@ form: "TA-PA"
 reading: "tappāʾu"
 attestations: ["HT104"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # TA-PA
@@ -40,7 +40,7 @@ HT 104 .1 TA-PA · TE+RO ·, heading three entries, DA-KU-SE-NE-TI 45½, I-DU-TI
 
 ## As a name
 
-HT 104. See the lexicon entry. One witness.
+HT 104. One witness.
 
 ## Cognates
 

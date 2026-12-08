@@ -1,7 +1,7 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/WA_I_TE
 title: "WA*-I*-TE* (037-011-029)"
-desc: "Cretan Hieroglyphic word WA*-I*-TE* [037-011-029], Tier 1 SPECULATIVE: single unit, individual item, or standalone batch."
+desc: "Cretan Hieroglyphic word WA*-I*-TE* [037-011-029], Tier 1 SPECULATIVE: single unit."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
 form: "WA*-I*-TE*"
@@ -12,7 +12,7 @@ reading: "waḥīdu"
 attestations: 2
 status: "SPECULATIVE"
 created: 2026-12-07T20:44:31Z
-updated: 2026-12-07T20:44:31Z
+updated: 2026-12-09T20:12:21Z
 ---
 
 # WA*-I*-TE* (037-011-029)
@@ -31,7 +31,7 @@ updated: 2026-12-07T20:44:31Z
 | CH sequence | `037-011-029` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_037\|CH_037]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_011\|CH_011]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_029\|CH_029]]) |
 | Sign-value basis | 037=wa SPECULATIVE; 011=i SPECULATIVE; 029=te SPECULATIVE |
 | Proposed reading | waḥīdu |
-| Meaning | single unit, individual item, or standalone batch |
+| Meaning | single unit |
 | Root | w-ḥ-d |
 | Proto-Semitic | \*ʾ/waḥad- (ID 2524) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.25) |
@@ -42,18 +42,16 @@ updated: 2026-12-07T20:44:31Z
 
 | Language | Citation |
 |---|---|
-| Akkadian | wēdu (ēdu, īdu) 'individual, solitary, single person or object' (CAD E 36) |
-| Ugaritic | yḥd 'solitary, alone, only one' (DULAT 946, after Northwest Semitic \*w- &gt; y-) |
-| Hebrew | yāḥîd 'only, solitary' and yaḥad 'together, community' (HALOT 405) |
+| Akkadian | ēdu (wēdu, īdu) 'individual, solitary, single (person or object)', also as a numeral: ištēn gangannu ēdu 'one single potstand' (BE 8 123:6, NB; CAD E 36–37) |
+| Ugaritic | yḥd 'solitary, alone, only one' (DULAT 946) |
+| Hebrew | יָחִיד yāḥîd 'only, lonely' (HALOT 406–407) |
+| Arabic | waḥd, waḥīd 'alone, by himself' (Lane 2927–2928, cited in DULAT 946) |
 
 ## Symmetric multi-family rivals
 
 | Family | Assessment |
 |---|---|
-| Luwian | \*watt(i)- 'mountain' (#1983); Cuneiform Luwian wida(i)- 'strike' (Melchert 1993, 271) |
-| Hurrian | 0 headword matches |
-| Egyptian | wḫd 'to suffer' (#1789), wt 'to bind up' (#488), wꜣt 'road' (#665) |
-| Hattic | wet (#321) |
+| Luwian | wida(i)- 'strike' (Melchert 1993, 271) |
 
 ## Attestations
 
@@ -64,6 +62,6 @@ updated: 2026-12-07T20:44:31Z
 
 ## Notes
 
-Attested undotted with initial cross X on two Knossos archival clay documents: medallion CHIC_042 alpha (AM 1910.208, CHIC 1996, 95), heading X da\*-na\* 100 without its own numeral, and four-sided bar CHIC_061 face b (HM 1297, CHIC 1996, 115), counted 1 in a roster of single-unit entries summed as 12 on face e. Preserves archaic initial w- in \*waḥīdu 'single item, individual batch' beside Old Assyrian and Old Babylonian wēdu (CAD E 36). Rival: proclitic wa- + existential ʾiṯ 'and on hand' (Ugaritic ỉṯ, DULAT 120–121; Old Aramaic ʾyt, DNWSI 131), reordering the three signs of Knossos summation header CHIC_057 d i\*-te\*-wa\* 50 (011-029-037). Held at tier 1 because all three signs are speculative. Two attestations.
+Face α of the Knossos clay medallion CHIC_042, KN He (06) 03, X 037-011-029 X 043-070 100, the 100 lightly incised; face β has X \[044\]-ta\* 634 \| 243 (AM 1910.208; CHIC 1996, 95). On b of the Knossos bar CHIC_061 it is counted 1, one of eight entries of 1 on faces a–d, and face e counts du-na\*-na\* 'vats' 12 (HM 1297; CHIC 1996, 115). Akkadian ēdu also serves as a numeral: ištēn gangannu ēdu 'one single potstand' (BE 8 123:6; CAD E 37). Rival: wa- 'and' with ʾiṯ 'there is' (Ugaritic ỉṯ, DULAT 120–121), the word i\*-te\*-wa\* 'stock on hand' on d of CHIC_057, its three signs in another order.
 
 <!-- END kaphtor:record -->

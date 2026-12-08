@@ -5,7 +5,7 @@ desc: "Records, documents, translations and lexicon words for every site."
 tags: ["linear-a", "ledger"]
 kind: "ledger"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-08T14:05:08Z
 ---
 
 # By site
@@ -20,12 +20,12 @@ Every number on this page is computed from the data files.
 
 | Site | Records | Documents | Translated (complete) | Lexicon words attested |
 |---|---|---|---|---|
-| Haghia Triada | 1,111 | 1,053 | 390 | 438 |
+| Haghia Triada | 1,111 | 1,053 | 390 | 444 |
 | Khania | 226 | 223 | 60 | 101 |
 | Phaistos | 66 | 48 | 16 | 51 |
 | Knossos | 57 | 51 | 21 | 65 |
-| Zakros | 53 | 40 | 12 | 107 |
-| Palaikastro | 25 | 25 | 11 | 40 |
+| Zakros | 53 | 40 | 12 | 108 |
+| Palaikastro | 25 | 25 | 11 | 41 |
 | Malia | 22 | 11 | 9 | 24 |
 | Thera | 19 | 18 | 5 | 10 |
 | Iouktas | 16 | 16 | 11 | 18 |

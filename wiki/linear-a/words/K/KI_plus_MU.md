@@ -12,7 +12,7 @@ confidence_score: 0.55
 reading: "kumru"
 attestations: ["HT127b", "HT26b"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # KI+MU
@@ -84,7 +84,7 @@ di Mino; Pentiuc 2001; GlOS 1; CAD K; HALOT
 
 ### Note
 
-HT 127b, HT 26b. See the lexicon entry.
+HT 127b, HT 26b.
 
 ### Co-occurring lexicon words
 

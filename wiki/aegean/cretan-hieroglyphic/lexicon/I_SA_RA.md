@@ -1,7 +1,7 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/I_SA_RA
 title: "I*-SA-RA (008-019-013)"
-desc: "Cretan Hieroglyphic word I*-SA-RA [008-019-013], Tier 1 SPECULATIVE: upright, straight, or personal name Yišāru."
+desc: "Cretan Hieroglyphic word I*-SA-RA [008-019-013], Tier 1 SPECULATIVE: upright, straight."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
 form: "I*-SA-RA"
@@ -12,7 +12,7 @@ reading: "yišāru"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-07T03:27:58Z
-updated: 2026-12-07T03:27:58Z
+updated: 2026-12-09T20:12:21Z
 ---
 
 # I*-SA-RA (008-019-013)
@@ -31,7 +31,7 @@ updated: 2026-12-07T03:27:58Z
 | CH sequence | `008-019-013` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_008\|CH_008]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_019\|CH_019]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_013\|CH_013]]) |
 | Sign-value basis | 008=i SPECULATIVE; 019=sa PROBABLE; 013=ra CANDIDATE |
 | Proposed reading | yišāru |
-| Meaning | upright, straight, or personal name Yišāru |
+| Meaning | upright, straight |
 | Root | y-š-r |
 | Proto-Semitic | \*yašar- (ID 1446) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
@@ -42,22 +42,20 @@ updated: 2026-12-07T03:27:58Z
 
 | Language | Citation |
 |---|---|
-| Eblaite | SI.SÁ = i-sa-lum /yišārum/ (VE 1119; DULAT 973) |
-| Ugaritic | yšr 'right, straight, upright' (DULAT 973) |
-| Linear A | I-MI-SA-RA, PH 6 I-DA-PA3-I-SA-RI |
-| Linear B | ya-sa-ro |
+| Eblaite | SI.SÁ = i-sa-lum /yišārum/ (VE 1119, cited in DULAT 973) |
+| Ugaritic | yšr 'uprightness, lawfulness' (DULAT 973) |
+| Hebrew | yāšār 'straight, upright' (HALOT 450) |
 
 ## Symmetric multi-family rivals
 
 | Family | Assessment |
 |---|---|
-| Luwian | \*is(sa)r(i)- 'hand' (#691), \*Iyasall(i)- DN (#711); under rival 008=wa: \*wassar(a)- 'favor, goodness' (#1962–1963) |
-| Hurrian | šarri 'king' (Akk. loan), Nuzi PN A-sar-ili |
-| Egyptian | jsr 'tamarisk' (#513); under rival 008=wa: wsr 'mighty, powerful' (#20) |
+| Luwian | is(sa)r(i)- 'hand' (ACLT s.v.) |
+| Egyptian | jsr 'rushes' (Wb 1, 132.20) |
 
 ## Linear A parallels
 
-I-MI-SA-RA, PH 6 I-DA-PA3-I-SA-RI.
+[[wiki/linear-a/words/I/I_MI_SA_RA|I-MI-SA-RA]] 'god of justice' ([[wiki/linear-a/inscriptions/HT/HT/HT27a|HT 27a]]), [[wiki/linear-a/words/I/I_DA_PA3_I_SA_RI|I-DA-PA₃-I-SA-RI]] 'Ida, in righteousness' ([[wiki/linear-a/inscriptions/PH/PH/PH6|PH 6]]).
 
 ## Attestations
 
@@ -67,6 +65,6 @@ I-MI-SA-RA, PH 6 I-DA-PA3-I-SA-RI.
 
 ## Notes
 
-Malia Palace tablet CHIC_120, verso A (X 008-019-013 \|, CHIC 1996, 174–175), on the reverse of ku-ta\*-ra (073-049-013). Under the rival value wa for 008, compare Proto-Semitic \*wšr 'straight', Luwian \*wassar- and Egyptian wsr. One attestation.
+Verso A of the Malia Palace tablet CHIC_120, X i\*-sa-ra, above ti\*-da\*-du; the recto has ku-ta\*-ra and 038-031-025-073\[ (HM 1379; CHIC 1996, 174–175). The Malia tablet CHIC_119 also has ku-ta\*-ra and ti\*-da\*-du.
 
 <!-- END kaphtor:record -->

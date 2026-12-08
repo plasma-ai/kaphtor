@@ -12,7 +12,7 @@ confidence_score: 0.35
 reading: "Raḥal"
 attestations: ["HTWc3006"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:15:03Z
 ---
 
 # RA-*314-RA
@@ -82,6 +82,6 @@ di Mino; HALOT; CAD L; DULAT; GlOS 2; DNWSI; Lane
 
 ### Note
 
-Raḥal 'Ewe', closest to Akkadian laḫru, borne as a name at Ugarit (lḥr); Hebrew rāḥēl and the name Rachel. On a roundel without a logogram. See the lexicon entry.
+Raḥal 'Ewe', closest to Akkadian laḫru, borne as a name at Ugarit (lḥr); Hebrew rāḥēl and the name Rachel. On a roundel without a logogram.
 
 <!-- END kaphtor:record -->

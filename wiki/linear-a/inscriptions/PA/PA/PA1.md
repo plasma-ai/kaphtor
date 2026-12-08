@@ -11,7 +11,7 @@ period: ""
 translation: "complete"
 words: ["A-KU-JU-PA"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-08T14:06:02Z
 ---
 
 # PA1
@@ -56,7 +56,7 @@ Unicode (Linear A block):
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
-| [[wiki/linear-a/words/A/A_KU_JU_PA_star118\|A-KU-JU-PA-\*118]] | ʾakulpa | axes, weighed by the talent (A-KU-JU-PA + \*118) | SPECULATIVE |  |
+| A-KU-JU-PA-\*118 | ʾakulpa | axes, weighed by the talent (A-KU-JU-PA + \*118) | SPECULATIVE |  |
 
 ### Notes
 

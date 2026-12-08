@@ -55,14 +55,14 @@ updated: 2026-12-07T22:45:49Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: X 038-070-011 &gt;&lt; |
 | Words | JA-NA\*-I\* |
-| Gloss | ja-na\*-i\* ('wine', Ugaritic yn) |
-| Notes | Single-face green jasper round signet; museum and CMS attribution verified as Met. Mus. 26.31.169 / CMS XII, 101 (CHIC 1996, 216). Rival: Ugaritic ʕn 'eye, spring' (DULAT 165–166), or reversed i\*-na\*-ja (/ʕ-n-y/ 'to answer; praise', DULAT 169–170; compare Linear A I-NA-JA-PA-QA). |
+| Gloss | wine (ja-na\*-i\*, yayn) |
+| Notes | Green jasper round seal, its direction open (Met. Mus. 26.31.169; CMS XII, 101; CHIC 1996, 216–217). |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_NA_I\|JA-NA\*-I\*]] | `038-070-011` | Tier 1 (SPECULATIVE) | wine (Ugaritic yn) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_NA_I\|JA-NA\*-I\*]] | `038-070-011` | Tier 1 (SPECULATIVE) | wine |
 
 ## Source
 

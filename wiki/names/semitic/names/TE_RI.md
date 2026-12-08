@@ -8,7 +8,7 @@ form: "TE-RI"
 reading: "tēri"
 attestations: ["ARKH6", "HT91", "PH(?)31b"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-08T14:15:02Z
 ---
 
 # TE-RI
@@ -40,7 +40,7 @@ HT 91 TE-RI · OLE+MI ≈¹⁄₆, E 3, a second allocation after I-KA's closes 
 
 ## As a name
 
-ARKH 6, HT 91, PH(?) 31b. See the lexicon entry.
+ARKH 6, HT 91, PH(?) 31b.
 
 ## Cognates
 

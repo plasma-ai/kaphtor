@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-10T22:11:12Z
 ---
 
 # CHIC_043—Archive document #043
@@ -55,16 +55,17 @@ updated: 2026-12-07T22:45:49Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: 007-010-006-023 \| 025-010 \| 024-050 &gt;? \| beta: 070-047-047 \| \*153 32 |
-| Words | \[007\]-\[010\]-\[006\]-RI\*, \[025\]-\[010\], NI\*-TI\*, NA\*-KA-KA, \*153 32 |
-| Gloss | Knossos grain-ration medallion: \[007\]-\[010\]-\[006\]-ri\* \| \[025\]-\[010\] · ni\*-ti\* ‖ was allotted / we allot (na\*-ka-ka, ḥ-q-q) \| WHEAT (\*153 GRA) 32 |
-| Notes | Establishes pan-Cretan bureaucratic unity between Knossos (beta na\*-ka-ka \*153 32) and Phaistos (tablet CHIC_122 r.1 ja-ka-ka \*153) via prefix alternation on -ka-ka before \*153 GRA. Primary plate (HM 1269, CHIC 1996, 94–95) also proves the same Knossos scribe incised bent leg 010 twice (a1, a2) and three-leaved plant 023 (ri\*) inside a1 007-010-006-023, ruling out 010/023 media-allography; exploratory reading te\*-ri\* (Linear A HT 91 TE-RI) on a2 025-010 is retired to tier 0 \[025\]-\[010\]. |
+| Words | \[007\]-RO\*-QA\*-RI\*, A₂\*-RO\*, NI\*-TI\*, NA\*-KA-KA, \*153 32 |
+| Gloss | Knossos grain-ration medallion: \[007\]-ro\*-qa\*-ri\* \| a₂\*-ro\* · ni\*-ti\* ‖ it was allotted (na\*-ka-ka, naḥaqq-) \| WHEAT (\*153 GRA) 32 |
+| Notes | Knossos medallion (HM 1269; CHIC 1996, 95): a1 \[007\]-ro\*-qa\*-ri\* &gt;?, a2 a₂\*-ro\* \| ni\*-ti\*, b na\*-ka-ka \*153 32. The Phaistos tablet CHIC_122 has ja-ka-ka \*153. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/NA_KA_KA\|NA\*-KA-KA]] | `070-047-047` | Tier 1 (SPECULATIVE) | it was allotted, we allot (heading a count of grain) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/025_010\|&#91;025&#93;-&#91;010&#93;]] | `025-010` | Tier 0 (UNASSIGNED) | unassigned Knossos grain-medallion sub-header (CHIC_043 alpha2) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_RO\|A₂\*-RO\*]] | `025-010` | Tier 0 (UNASSIGNED) | unassigned group on face a2 of the Knossos medallion CHIC_043 |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/NA_KA_KA\|NA\*-KA-KA]] | `070-047-047` | Tier 1 (SPECULATIVE) | it was allotted, we allot |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/NI_TI\|NI\*-TI\*]] | `024-050` | Tier 0 (UNASSIGNED) | unassigned group on face a2 of the Knossos medallion CHIC_043 |
 
 ## Source
 

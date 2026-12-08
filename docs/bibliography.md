@@ -5,7 +5,7 @@ desc: The full references for the works the Linear A data, the Semitic roots and
 tags: [docs, linear-a, semitic-roots, pre-greek]
 authors: "di Mino"
 created: 2026-11-02T15:00:00Z
-updated: 2026-12-07T22:30:00Z
+updated: 2026-12-09T21:00:00Z
 ---
 
 # Bibliography
@@ -439,6 +439,9 @@ Hallager, Erik, and Maria Andreadaki-Vlazaki. 2017. "The Greek-Swedish-Danish Ex
 
 **Hallager et al. 2014**
 Hallager, Erik, Yannis Tzedakis, and Maria Andreadaki-Vlazaki. 2014. "The Greek-Swedish-Danish excavations at Kastelli, Khania 2010: a preliminary report." *Proceedings of the Danish Institute at Athens* 7: 209–220.
+
+**Hallager, Papadopoulou and Tzachili 2011**
+Hallager, Erik, Eleni Papadopoulou, and Iris Tzachili. 2011. "VRY S (4/4) 01 – The First Hieroglyphic Inscription from Western Crete." *Kadmos* 50.1 (2011, issued 2012): 63–74. https://doi.org/10.1515/kadmos.2011.004.
 
 **Harding 1971**
 Harding, G. Lankester. 1971. *An Index and Concordance of Pre-Islamic Arabian Names and Inscriptions*. Near and Middle East Series 8. University of Toronto Press.

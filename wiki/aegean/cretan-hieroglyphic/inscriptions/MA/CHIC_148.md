@@ -53,7 +53,7 @@ updated: 2026-12-07T22:45:49Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/I_JA_KI\|I\*-JA-KI]] | `011-038-016` | Tier 0 (UNASSIGNED) | Unassigned single-stop boulette legend (Malia Quartier Mu, CHIC_148) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/I_JA_KI\|I\*-JA-KI]] | `011-038-016` | Tier 0 (UNASSIGNED) | unassigned legend of the seal on the Malia boulettes CHIC_148 |
 
 ## Source
 
