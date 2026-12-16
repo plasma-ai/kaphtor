@@ -115,7 +115,7 @@ def test_cli_live_queries() -> None:
 
     models = _run("--3d", "all")
     assert models.returncode == 0, models.stderr
-    assert json.loads(models.stdout)["model_count"] == 29
+    assert json.loads(models.stdout)["model_count"] == 31
 
     missing = _run("--missing-sounds", "missing")
     assert missing.returncode == 0, missing.stderr

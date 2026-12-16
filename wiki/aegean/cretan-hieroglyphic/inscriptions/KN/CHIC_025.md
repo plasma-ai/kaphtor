@@ -44,8 +44,8 @@ updated: 2026-12-07T22:45:49Z
 |---|---|---|---|---|
 | alpha | `sigillum_H` | unmarked | sigillum_H |  |
 | beta | `vacat` | unmarked | vacat |  |
-| gamma | `\]•-038-011 &gt;&lt;` | boustrophedon_or_rtl | signs |  |
-| delta | `\]038 &gt;&lt;` | boustrophedon_or_rtl | signs |  |
+| gamma | `\]•-038-011 &gt;&lt;` | either_way | signs |  |
+| delta | `\]038 &gt;&lt;` | either_way | signs |  |
 
 ## Signs attested
 

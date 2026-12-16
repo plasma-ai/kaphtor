@@ -8,8 +8,8 @@ Cretan Hieroglyphic is evaluated on the exact same ruler as Linear A and Linear 
   1. CH-Calibrate:
      - Linear B full calibration gate (verifies Greek wins Test I cleanly).
      - Downsampled Linear B & Linear A power curves matched to CH's exact corpus size
-       (`n = 281` non-emblem word types) across anchor coverage levels (`TOP_12`, `TOP_20`,
-       `TOP_24`, `ALL_100%`), establishing the exact statistical power ceiling at `n = 281`.
+       (`n = 226` non-emblem word types) across anchor coverage levels (`TOP_12`, `TOP_20`,
+       `TOP_24`, `ALL_100%`), establishing the exact statistical power ceiling at `n = 226`.
 
   2. CH-Test I (Lexicon-Free Bound-Affix Morphology & Prefix/Suffix Polarity):
      - View A (`view_a_raw_polarity_*`, zero phonetic values): extracts exact stem-containment
@@ -30,7 +30,17 @@ Cretan Hieroglyphic is evaluated on the exact same ruler as Linear A and Linear 
      - Freezes prefix/suffix polarity and `Exp24` LA bigram alignment strictly on CHIC records,
        then evaluates blindly on transcribed post-CHIC records (Petras, Vrysinas, CMS).
 
-  5. Honest Negative-Control & Ceiling Ledger:
+  5. Opt-In Sensitivity Guardrails (100% backward-compatible):
+     - `CH-RoleGate` (`--role-gate`): Poursat-8 formula strip, `#271` trial-seal exclusion,
+       support-class slices (Petschaft vs. Prism vs. Clay), and Santamaría (2025) Readability
+       4–5 vs. 1–2 slices when `cretan_hieroglyphic_objects.json` is present.
+     - `CH-SmallCorpusGuard` (`--small-corpus-guard`): Corazza (2024) Zipf-tail `n >= 5`
+       sign-frequency capped ablation + exact Hong (2013) Poisson-binomial null calibration
+       on CH <-> Linear A cross-corpus overlap.
+     - `--la-anchor-tier {all,df_t1,df_t1_t2}`: Del Freo (2023) Linear A-B bridge anchor
+       stratification sensitivity flag (default `all`).
+
+  6. Honest Negative-Control & Ceiling Ledger:
      - Surfaces every proven null or saturation ceiling alongside positive signals.
 
 Subcommands:
@@ -46,6 +56,7 @@ Attribution: di Mino
 from __future__ import annotations
 
 import argparse
+import cmath
 import hashlib
 import json
 import math
@@ -56,6 +67,7 @@ import statistics
 import sys
 import time
 from collections import Counter, defaultdict
+from itertools import pairwise
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -98,14 +110,17 @@ for _p in (str(KAPHTOR_ROOT), str(KDIR), str(KDIR / "render")):
     if _p not in sys.path:
         sys.path.insert(0, _p)
 
-import c_render as r       # noqa: E402
-import kaphtor_kernel as kk  # noqa: E402
-import lid                 # noqa: E402
-import morphology_i as mi  # noqa: E402
-import pilot               # noqa: E402
+import c_render as r
+import kaphtor_kernel as kk
+import lid
+import morphology_i as mi
+import pilot
 
 CH_INSC_PATH = CH_DATA_DIR / "cretan_hieroglyphic_inscriptions.json"
 CH_SV_PATH = CH_DATA_DIR / "cretan_hieroglyphic_sign_values.json"
+CH_ITALICS_PATH = CH_DATA_DIR / "cretan_hieroglyphic_chic_italics.json"
+CH_CORR_PATH = CH_DATA_DIR / "cretan_hieroglyphic_ch_la_correspondences.json"
+CH_OBJ_PATH = CH_DATA_DIR / "cretan_hieroglyphic_objects.json"
 LA_CORPUS_PATH = Path(
     os.environ.get("KAPHTOR_CORPUS_JSON", str(KAPHTOR_ROOT / "data/linear-a/corpus.json"))
 )
@@ -124,6 +139,76 @@ EXP24_SPECULATIVE_ADDITIONS: dict[str, str] = {
     "029": "te",
 }
 
+LA_ANCHOR_TIERS = ("all", "df_t1", "df_t1_t2")
+
+# Del Freo (2023, Incunabula Graeca 108, Fig. 6, p. 87) canonical Linear A-B homophone tiers
+DEL_FREO_T1_VALUES = frozenset({"a", "i", "da", "ja", "ki", "pi", "ri", "ro", "su", "ta", "te"})
+DEL_FREO_T2_VALUES = frozenset(
+    {
+        "e",
+        "u",
+        "ke",
+        "ma",
+        "me",
+        "mi",
+        "na",
+        "ni",
+        "pa",
+        "po",
+        "qa",
+        "qe",
+        "ra",
+        "ru",
+        "sa",
+        "se",
+        "si",
+        "ti",
+        "to",
+        "tu",
+        "wa",
+    }
+)
+
+# Full Poursat-8 seal formulas (plus reversals and canonical -031 suffixed forms)
+POURSAT_8_FORMULAS: frozenset[tuple[str, ...]] = frozenset(
+    {
+        ("044", "049"),
+        ("049", "044"),
+        ("044", "005"),
+        ("005", "044"),
+        ("038", "010"),
+        ("010", "038"),
+        ("038", "010", "031"),
+        ("031", "010", "038"),
+        ("036", "092"),
+        ("092", "036"),
+        ("036", "092", "031"),
+        ("031", "092", "036"),
+        ("057", "034", "056"),
+        ("056", "034", "057"),
+        ("046", "044"),
+        ("044", "046"),
+        ("042", "054", "061"),
+        ("061", "054", "042"),
+        ("042", "019"),
+        ("019", "042"),
+    }
+)
+
+TRIAL_SEAL_ID = "CHIC_271"
+
+CLAY_SUPPORT_CLASSES = frozenset(
+    {
+        "crescent_ha",
+        "medallion_he",
+        "blade_leaf_hf_hg",
+        "bar_hh",
+        "tablet_hi",
+        "direct_sealing_or_nodulus",
+        "archival_fragment_hx",
+    }
+)
+
 
 def sha256_file(path: Path) -> str:
     h = hashlib.sha256()
@@ -141,10 +226,11 @@ OPTIONAL_ANE_INPUTS: dict[str, str] = {
 }
 
 
-def build_manifest() -> dict:
+def build_manifest(keep_doubtful: bool = False) -> dict:
     """Deterministic SHA-256 manifest of all shipped (and optional active ANE) inputs consumed by ch_kernel.py."""
     input_paths = {
         "ch_inscriptions": CH_INSC_PATH,
+        "ch_chic_italics": CH_ITALICS_PATH,
         "ch_sign_values": CH_SV_PATH,
         "linear_a_corpus": LA_CORPUS_PATH,
         "linear_b_tokens": KAPHTOR_ROOT / "data/share-alike/linear-b/linear_b_tokens.jsonl",
@@ -191,6 +277,7 @@ def build_manifest() -> dict:
             "merge_into_linear_a": False,
             "promotion_allowed": False,
             "exp24_status": "EXPLORATORY",
+            "chic_doubtful_signs": "read_as_certain" if keep_doubtful else "end_the_reading",
         },
         "inputs": inputs,
         "optional_ane_inputs": optional_ane,
@@ -215,11 +302,65 @@ def parse_ch_words(seq_str: str) -> list[tuple[str, ...]]:
     return words
 
 
+SIGN_NUMBER = re.compile(r"\*\d{3}(?:bis)?|(?<![\d*])\d{3}(?!\d)")
+
+
+def mark_doubtful(seq_str: str, doubtful: list[str]) -> str:
+    """Mark with `?` each sign CHIC prints in italics, as doubtful (CHIC, p. 61), so that its group gives no word.
+
+    `doubtful` lists printed sign numbers as the italics layer keys them: `095`, `*153`, or `013#2` for the second
+    013 of the sequence. ValueError is raised for a sign that is not in the sequence, for a bare number that stands
+    there more than once (the layer must say which with `#n`), and for a sign marked twice, so that a layer and a
+    sequence that disagree stop the run instead of marking the wrong sign.
+    """
+    ends: list[int] = []
+    for token in doubtful:
+        sign, _, nth = token.partition("#")
+        hits = [m.end() for m in SIGN_NUMBER.finditer(seq_str) if m.group() == sign]
+        if not nth and len(hits) > 1:
+            raise ValueError(f"doubtful sign {token} stands {len(hits)} times in {seq_str!r}: give it as {sign}#n")
+        n = int(nth or 1)
+        if len(hits) < n:
+            raise ValueError(f"doubtful sign {token} is not in {seq_str!r}")
+        if hits[n - 1] in ends:
+            raise ValueError(f"doubtful sign {token} is marked twice in {seq_str!r}")
+        ends.append(hits[n - 1])
+    for end in sorted(ends, reverse=True):
+        seq_str = seq_str[:end] + "?" + seq_str[end:]
+    return seq_str
+
+
+def load_chic_italics(italics_path: Path | None = CH_ITALICS_PATH) -> dict:
+    """The signs CHIC prints in italics, by record and face, as the italics layer keys them; `None` gives none."""
+    return json.loads(italics_path.read_text(encoding="utf-8"))["records"] if italics_path else {}
+
+
+def read_face_words(rid: str, sq: dict, italics: dict) -> list[tuple[str, ...]]:
+    """The words of one face's sign sequence, its doubtful signs marked first so that their groups give none."""
+    seq = sq.get("sequence") or ""
+    doubtful = italics.get(rid, {}).get(sq.get("face"), [])
+    if doubtful:
+        seq = mark_doubtful(seq, doubtful)
+    return parse_ch_words(seq)
+
+
 def load_ch_split(
     insc_path: Path = CH_INSC_PATH,
     sv_path: Path = CH_SV_PATH,
-) -> tuple[dict[str, str], dict[str, str], list[tuple[str, ...]], list[tuple[str, ...]], list[tuple[str, ...]], list[tuple[str, ...]]]:
-    """Load Expanded-14 core, Exp24 exploratory map, and deduplicated CH corpus partitions."""
+    italics_path: Path | None = CH_ITALICS_PATH,
+) -> tuple[
+    dict[str, str],
+    dict[str, str],
+    list[tuple[str, ...]],
+    list[tuple[str, ...]],
+    list[tuple[str, ...]],
+    list[tuple[str, ...]],
+]:
+    """Load Expanded-14 core, Exp24 exploratory map, and deduplicated CH corpus partitions.
+
+    A group holding a sign CHIC prints in italics, as doubtful, gives no word; `italics_path=None` reads those signs
+    as certain. A word type stays when any one of its witnesses is read in full.
+    """
     sv = json.loads(sv_path.read_text(encoding="utf-8"))["signs"]
     exp14 = {
         k: v["value"].lower()
@@ -232,6 +373,7 @@ def load_ch_split(
     exp24 = {**exp14, **EXP24_SPECULATIVE_ADDITIONS}
 
     insc = json.loads(insc_path.read_text(encoding="utf-8"))["records"]
+    italics = load_chic_italics(italics_path)
     emblems = {("044", "049"), ("044", "005"), ("046", "044")}
 
     chic_words: list[tuple[str, ...]] = []
@@ -258,7 +400,7 @@ def load_ch_split(
         )
 
         for sq in rec.get("sign_sequences", []):
-            for wt in parse_ch_words(sq.get("sequence") or ""):
+            for wt in read_face_words(rid, sq, italics):
                 if wt in emblems:
                     continue
                 all_words.append(wt)
@@ -468,7 +610,7 @@ def ch_power_calibration(
     n_perm: int = 600,
     seed: int = SEED_DEFAULT,
 ) -> list[dict]:
-    """Downsample a known corpus (Linear B or Linear A) to CH's exact word-type count (`n = 281`)."""
+    """Downsample a known corpus (Linear B or Linear A) to CH's exact word-type count."""
     rng = random.Random(seed)
     uniq_words = sorted({w for w in corpus_words if len(w) >= 2})
     key_freq = Counter(k for w in uniq_words for k in w)
@@ -563,7 +705,7 @@ def load_la_bigram_scorer(corpus_path: Path = LA_CORPUS_PATH):
     for wt in sorted(la_words):
         for s in wt:
             uni[s] += 1
-        for a, b in zip(wt, wt[1:]):
+        for a, b in pairwise(wt):
             bi[(a, b)] += 1
     tot_u = sum(uni.values())
     tot_b = sum(bi.values())
@@ -579,7 +721,7 @@ def load_la_bigram_scorer(corpus_path: Path = LA_CORPUS_PATH):
                 n_readable += 1
                 if dec in la_words:
                     n_exact_la += 1
-            for a, b in zip(wt, wt[1:]):
+            for a, b in pairwise(wt):
                 if a in val_map and b in val_map:
                     sa, sb = val_map[a], val_map[b]
                     pa = (uni[sa] + 0.5) / (tot_u + 0.5 * V)
@@ -608,6 +750,8 @@ def run_l3_corruption_curve(
     """CH-Test L3: Corrupt 0%, 10%, 20%, 30% of CH sign assignments and measure signal decay."""
     rng = random.Random(seed)
     keys = sorted(base_map.keys())
+    if len(keys) < 2:
+        return []
     null_pmis = []
     vals_list = [base_map[k] for k in keys]
     for _ in range(500):
@@ -620,7 +764,7 @@ def run_l3_corruption_curve(
 
     curve = []
     for rate in (0.0, 0.10, 0.20, 0.30):
-        n_corrupt = int(round(len(keys) * rate))
+        n_corrupt = round(len(keys) * rate)
         draws = 1 if n_corrupt == 0 else n_draws
         zs = []
         exact_hits = []
@@ -653,6 +797,518 @@ def run_l3_corruption_curve(
     return curve
 
 
+# ---------------------------------------------------------------------------
+# Opt-In Sensitivity Guardrails: Del Freo Tiering, CH-RoleGate, CH-SmallCorpusGuard
+# ---------------------------------------------------------------------------
+
+
+def load_del_freo_tiers(corr_path: Path = CH_CORR_PATH) -> dict[tuple[str, str], str]:
+    """Load explicit (ch_number, linear_a_name) -> del_freo_2023_la_tier map when present."""
+    if not corr_path.is_file():
+        return {}
+    data = json.loads(corr_path.read_text(encoding="utf-8"))
+    by_pair: dict[tuple[str, str], str] = {}
+    for rec in data.get("records", []):
+        tier = rec.get("del_freo_2023_la_tier")
+        ch_num = str(rec.get("ch_number") or "").strip()
+        la_name = str(rec.get("linear_a_name") or "").strip().lower()
+        if ch_num and tier and la_name:
+            by_pair[(ch_num, la_name)] = str(tier)
+    return by_pair
+
+
+def classify_anchor_tier(sign_id: str, value: str, corr_tiers: dict[tuple[str, str], str]) -> str:
+    """Resolve Del Freo (2023) tier for a CH sign -> LA value bridge anchor."""
+    val_l = value.strip().lower()
+    if (sign_id, val_l) in corr_tiers:
+        return corr_tiers[(sign_id, val_l)]
+    if val_l in DEL_FREO_T1_VALUES:
+        return "DF-T1"
+    if val_l in DEL_FREO_T2_VALUES:
+        return "DF-T2"
+    return "DF-T3_OR_OTHER"
+
+
+def filter_map_by_la_anchor_tier(
+    val_map: dict[str, str],
+    tier: str,
+    corr_path: Path = CH_CORR_PATH,
+) -> tuple[dict[str, str], dict]:
+    """Stratify a CH phonetic sign map by Del Freo (2023) Linear A-B bridge tier (`all`, `df_t1`, `df_t1_t2`)."""
+    if tier not in LA_ANCHOR_TIERS:
+        raise ValueError(f"Unknown --la-anchor-tier {tier!r}; expected one of {LA_ANCHOR_TIERS}")
+    corr_tiers = load_del_freo_tiers(corr_path)
+    classified = {k: classify_anchor_tier(k, v, corr_tiers) for k, v in sorted(val_map.items())}
+    if tier == "all":
+        kept = dict(val_map)
+    elif tier == "df_t1":
+        kept = {k: v for k, v in val_map.items() if classified[k] == "DF-T1"}
+    else:
+        kept = {k: v for k, v in val_map.items() if classified[k] in ("DF-T1", "DF-T2")}
+
+    dropped = sorted(set(val_map) - set(kept))
+    audit = {
+        "la_anchor_tier": tier,
+        "correspondence_metadata_source": (
+            corr_path.name if corr_tiers else "fallback:Del_Freo_2023_Fig6_syllable_table"
+        ),
+        "input_signs": len(val_map),
+        "retained_signs": len(kept),
+        "dropped_signs": len(dropped),
+        "tier_counts": dict(sorted(Counter(classified.values()).items())),
+        "retained_assignments": sorted(f"{k}={kept[k]}" for k in kept),
+        "dropped_assignments": sorted(f"{k}={val_map[k]}" for k in dropped),
+    }
+    return kept, audit
+
+
+def _classify_support_fallback(rec: dict, obj_rec: dict | None) -> str:
+    """Deterministic support classifier honoring cretan_hieroglyphic_objects.json when present."""
+    if obj_rec and obj_rec.get("support_class"):
+        return str(obj_rec["support_class"])
+    rid = str(rec.get("id") or "")
+    ot_l = str(rec.get("object_type") or "").lower()
+    cat = str(rec.get("category") or "").lower()
+    ident = str(rec.get("identification") or "")
+    if any(tok in ot_l for tok in ("(ha)", "croissant", "crescent")) or "_ha_" in rid.lower() or ident.startswith("Ha"):
+        return "crescent_ha"
+    if any(tok in ot_l for tok in ("(he)", "médaillon", "medallion")) or "_he_" in rid.lower() or ident.startswith("He"):
+        return "medallion_he"
+    if (
+        any(tok in ot_l for tok in ("(hf)", "(hg)", "lame"))
+        or "_hf_" in rid.lower()
+        or "_hg_" in rid.lower()
+        or ident.startswith(("Hf", "Hg"))
+    ):
+        return "blade_leaf_hf_hg"
+    if "(hh)" in ot_l or "four-sided bar" in ot_l or "_hh_" in rid.lower() or ident.startswith("Hh"):
+        return "bar_hh"
+    if any(tok in ot_l for tok in ("(hi)", "tablette", "probable tablet")) or "_hi_" in rid.lower() or ident.startswith("Hi"):
+        return "tablet_hi"
+    if (
+        cat == "empreintes"
+        or any(tok in ot_l for tok in ("(i)", "(hb)", "(hc)", "(hd)", "nodule", "scellé", "roundel", "nodulus", "impression"))
+        or "_i_" in rid.lower()
+        or ident.startswith(("Hb", "Hc", "Hd", "I "))
+    ):
+        return "direct_sealing_or_nodulus"
+    if (
+        any(tok in ot_l for tok in ("prisme", "prism", "4rpr", "3epr", "barre à 4 faces (s)", "four-sided seal"))
+        or re.search(r"s[ _]\(?\d/[348]\)?", ot_l)
+        or re.search(r"_s_\d_[348]_", rid.lower())
+    ):
+        return "seal_writing_prism"
+    if (
+        any(tok in ot_l for tok in ("cachet", "petschaft", "foliate", "stamp seal"))
+        or "s (1/1)" in ot_l
+        or "s 1/1" in ot_l
+        or "_s_1_1_" in rid.lower()
+        or ident.startswith("S (1/1)")
+    ):
+        return "seal_writing_petschaft"
+    if "(hx)" in ot_l or "_hx_" in rid.lower() or "archival document fragment" in ot_l:
+        return "archival_fragment_hx"
+    if cat == "sceaux" or "(s)" in ot_l:
+        return "seal_writing_other"
+    return "other"
+
+
+def _evaluate_role_slice(
+    words: list[tuple[str, ...]],
+    exp14: dict[str, str],
+    exp24: dict[str, str],
+    syl_to_key: dict[str, tuple[str, str]],
+    models: dict[str, mi.BoundAffixModel],
+    n_perm: int,
+    seed: int,
+) -> dict:
+    """Summarize phonetics-free View A and projected View D on one CH-RoleGate slice."""
+    raw = extract_raw_ch_affix_pairs(words)
+    view_a = {k: v for k, v in raw.items() if k not in ("pre_signs_raw", "suf_signs_raw", "pair_details")}
+    if raw["n_transitions"] == 0:
+        return {
+            "n_types": raw["n_types"],
+            "view_a_raw_polarity": view_a,
+            "view_d_exp14": {"status": "UNDERPOWERED_ZERO_TRANSITIONS"},
+            "view_d_exp24_exploratory": {"status": "UNDERPOWERED_ZERO_TRANSITIONS", "policy_tag": "EXPLORATORY"},
+        }
+    vd14 = score_projected_affix_feats(raw, exp14, syl_to_key, models, n_perm=n_perm, seed=seed)
+    vd24 = score_projected_affix_feats(raw, exp24, syl_to_key, models, n_perm=n_perm, seed=seed)
+    return {
+        "n_types": raw["n_types"],
+        "view_a_raw_polarity": view_a,
+        "view_d_exp14": {
+            "winner_joint_cv": vd14["winner_joint_cv"],
+            "runner_up": vd14["runner_up"],
+            "delta_ll_joint_cv": vd14["delta_ll_joint_cv"],
+            "semitic_margin_obs": vd14["families"]["semitic"]["margin_obs"],
+            "semitic_p_margin_perm": vd14["families"]["semitic"]["p_margin_perm"],
+            "mapped_pre_affix_tokens": vd14["mapped_pre_affix_tokens"],
+            "mapped_suf_affix_tokens": vd14["mapped_suf_affix_tokens"],
+        },
+        "view_d_exp24_exploratory": {
+            "policy_tag": "EXPLORATORY",
+            "winner_joint_cv": vd24["winner_joint_cv"],
+            "runner_up": vd24["runner_up"],
+            "delta_ll_joint_cv": vd24["delta_ll_joint_cv"],
+            "semitic_margin_obs": vd24["families"]["semitic"]["margin_obs"],
+            "semitic_p_margin_perm": vd24["families"]["semitic"]["p_margin_perm"],
+            "mapped_pre_affix_tokens": vd24["mapped_pre_affix_tokens"],
+            "mapped_suf_affix_tokens": vd24["mapped_suf_affix_tokens"],
+        },
+    }
+
+
+def run_role_gate(
+    exp14: dict[str, str],
+    exp24: dict[str, str],
+    syl_to_key: dict[str, tuple[str, str]],
+    models: dict[str, mi.BoundAffixModel],
+    *,
+    insc_path: Path = CH_INSC_PATH,
+    obj_path: Path = CH_OBJ_PATH,
+    italics_path: Path | None = CH_ITALICS_PATH,
+    n_perm: int = 1000,
+    seed: int = SEED_DEFAULT,
+) -> dict:
+    """CH-RoleGate: Poursat-8 strip, #271 trial-seal exclusion, support-class & Santamaría readability slices.
+
+    Words are read as `load_ch_split` reads them: a group with a sign CHIC prints in italics gives none, unless
+    `italics_path=None`.
+    """
+    insc = json.loads(insc_path.read_text(encoding="utf-8"))["records"]
+    italics = load_chic_italics(italics_path)
+    obj_idx: dict[str, dict] = {}
+    has_readability = False
+    if obj_path.is_file():
+        obj_doc = json.loads(obj_path.read_text(encoding="utf-8"))
+        for row in obj_doc.get("records", []):
+            rid = str(row.get("id") or row.get("inscription_id") or "")
+            if rid:
+                obj_idx[rid] = row
+                if (row.get("santamaria_2025") or {}).get("readability_1_to_5") is not None:
+                    has_readability = True
+
+    emblems = {("044", "049"), ("044", "005"), ("046", "044")}
+    buckets: dict[str, set[tuple[str, ...]]] = {
+        "baseline_all": set(),
+        "poursat_8_formula_strip": set(),
+        "exclude_trial_seal_271": set(),
+        "support_petschaft": set(),
+        "support_prism": set(),
+        "support_clay": set(),
+        "santamaria_readability_4_5": set(),
+        "santamaria_readability_1_2": set(),
+    }
+
+    for rec in insc:
+        rid = str(rec.get("id") or "")
+        if rid in ("ARCHANES_FORMULA", "ARKALOCHORI_AXE") or rec.get("default_stats_excluded"):
+            continue
+        obj_rec = obj_idx.get(rid)
+        sc = _classify_support_fallback(rec, obj_rec)
+        rd = ((obj_rec or {}).get("santamaria_2025") or {}).get("readability_1_to_5")
+
+        for sq in rec.get("sign_sequences", []):
+            for wt in read_face_words(rid, sq, italics):
+                if wt in emblems:
+                    continue
+                buckets["baseline_all"].add(wt)
+                if wt not in POURSAT_8_FORMULAS:
+                    buckets["poursat_8_formula_strip"].add(wt)
+                if rid != TRIAL_SEAL_ID:
+                    buckets["exclude_trial_seal_271"].add(wt)
+                if sc == "seal_writing_petschaft":
+                    buckets["support_petschaft"].add(wt)
+                if sc == "seal_writing_prism":
+                    buckets["support_prism"].add(wt)
+                if sc in CLAY_SUPPORT_CLASSES:
+                    buckets["support_clay"].add(wt)
+                if rd in (4, 5):
+                    buckets["santamaria_readability_4_5"].add(wt)
+                if rd in (1, 2):
+                    buckets["santamaria_readability_1_2"].add(wt)
+
+    slices = {
+        name: _evaluate_role_slice(sorted(buckets[name]), exp14, exp24, syl_to_key, models, n_perm=n_perm, seed=seed)
+        for name in (
+            "baseline_all",
+            "poursat_8_formula_strip",
+            "exclude_trial_seal_271",
+            "support_petschaft",
+            "support_prism",
+            "support_clay",
+        )
+    }
+
+    if has_readability:
+        readability_slices: dict = {
+            "available": True,
+            "readability_4_5": _evaluate_role_slice(
+                sorted(buckets["santamaria_readability_4_5"]),
+                exp14,
+                exp24,
+                syl_to_key,
+                models,
+                n_perm=n_perm,
+                seed=seed,
+            ),
+            "readability_1_2": _evaluate_role_slice(
+                sorted(buckets["santamaria_readability_1_2"]),
+                exp14,
+                exp24,
+                syl_to_key,
+                models,
+                n_perm=n_perm,
+                seed=seed,
+            ),
+        }
+    else:
+        readability_slices = {
+            "available": False,
+            "reason": "cretan_hieroglyphic_objects.json absent or lacks santamaria_2025.readability_1_to_5",
+        }
+
+    return {
+        "object_metadata_source": (
+            obj_path.name if obj_idx else "fallback:cretan_hieroglyphic_inscriptions.json"
+        ),
+        "poursat_8_stripped_types": len(buckets["baseline_all"]) - len(buckets["poursat_8_formula_strip"]),
+        "trial_seal_271_unique_types": len(buckets["baseline_all"]) - len(buckets["exclude_trial_seal_271"]),
+        "slices": slices,
+        "santamaria_readability_slices": readability_slices,
+    }
+
+
+def poisson_binomial_pmf_dp(probs: list[float]) -> list[float]:
+    """Exact Poisson-binomial PMF via O(n^2) dynamic programming."""
+    n = len(probs)
+    dp = [0.0] * (n + 1)
+    dp[0] = 1.0
+    for p in probs:
+        if not (0.0 <= p <= 1.0):
+            raise ValueError(f"Probability out of [0,1]: {p}")
+        for k in range(n, 0, -1):
+            dp[k] = dp[k] * (1.0 - p) + dp[k - 1] * p
+        dp[0] *= 1.0 - p
+    return dp
+
+
+def poisson_binomial_pmf_dft(probs: list[float]) -> list[float]:
+    """Exact Poisson-binomial PMF via Hong (2013) DFT characteristic function."""
+    n = len(probs)
+    if n == 0:
+        return [1.0]
+    m = n + 1
+    omega = 2.0 * math.pi / m
+    cf = []
+    for freq_idx in range(m):
+        z = cmath.exp(1j * omega * freq_idx)
+        prod = 1.0 + 0.0j
+        for p in probs:
+            prod *= (1.0 - p) + p * z
+        cf.append(prod)
+    pmf = []
+    for k in range(m):
+        val = 0.0 + 0.0j
+        for freq_idx in range(m):
+            val += cf[freq_idx] * cmath.exp(-1j * omega * freq_idx * k)
+        pmf.append(max(0.0, val.real / m))
+    total = sum(pmf)
+    return [x / total for x in pmf] if total > 0 else pmf
+
+
+def poisson_binomial_sf(k: int, probs: list[float], method: str = "dft") -> float:
+    """Exact upper-tail P(X >= k) for X ~ PoissonBinomial(probs)."""
+    if k <= 0:
+        return 1.0
+    if k > len(probs):
+        return 0.0
+    pmf = poisson_binomial_pmf_dft(probs) if method == "dft" else poisson_binomial_pmf_dp(probs)
+    return min(1.0, max(0.0, sum(pmf[k:])))
+
+
+def _word_repetition_pattern(seq: tuple[str, ...]) -> tuple[int, ...]:
+    """Canonical repetition pattern for a sign or syllable tuple, e.g. ('sa','ra','sa') -> (0,1,0)."""
+    seen: dict[str, int] = {}
+    out: list[int] = []
+    for tok in seq:
+        if tok not in seen:
+            seen[tok] = len(seen)
+        out.append(seen[tok])
+    return tuple(out)
+
+
+def calibrate_cross_corpus_overlap_pb(
+    ch_words: list[tuple[str, ...]],
+    val_map: dict[str, str],
+    la_words: set[tuple[str, ...]],
+    la_vocab_size: int,
+) -> dict:
+    """Exact Hong (2013) Poisson-binomial null calibration on CH <-> Linear A word-level overlap.
+
+    Each fully readable CH word w_i of length L_i and repetition pattern pi(w_i) with d_i distinct
+    signs receives its exact pattern-matched null hit probability p_i = |LA_{L_i, pi}| / P(V, d_i),
+    where P(V, d_i) = V*(V-1)*...*(V-d_i+1) over the V-syllable Linear A inventory.
+    """
+    la_pat_counts: Counter = Counter((len(w), _word_repetition_pattern(w)) for w in la_words)
+
+    readable = [w for w in ch_words if all(s in val_map for s in w)]
+    probs: list[float] = []
+    matched: list[str] = []
+    for w in readable:
+        dec = tuple(val_map[s] for s in w)
+        if dec in la_words:
+            matched.append("-".join(dec))
+        pat = _word_repetition_pattern(w)
+        n_distinct = len(set(w))
+        denom = math.perm(la_vocab_size, n_distinct) if la_vocab_size >= n_distinct else max(la_vocab_size, 1) ** n_distinct
+        p_i = min(1.0, la_pat_counts[(len(w), pat)] / denom) if denom > 0 else 0.0
+        probs.append(p_i)
+
+    k_obs = len(matched)
+    if not probs:
+        return {
+            "n_readable_words": 0,
+            "n_exact_la_hits": 0,
+            "matched_words": [],
+            "expected_hits_under_pb_null": 0.0,
+            "hong_2013_dft_p_ge_k": 1.0,
+            "dp_cross_check_p_ge_k": 1.0,
+            "max_dft_dp_diff": 0.0,
+        }
+
+    pmf_dft = poisson_binomial_pmf_dft(probs)
+    pmf_dp = poisson_binomial_pmf_dp(probs)
+    max_diff = max(abs(a - b) for a, b in zip(pmf_dft, pmf_dp))
+    p_dft = min(1.0, max(0.0, sum(pmf_dft[k_obs:]))) if k_obs > 0 else 1.0
+    p_dp = min(1.0, max(0.0, sum(pmf_dp[k_obs:]))) if k_obs > 0 else 1.0
+
+    return {
+        "n_readable_words": len(readable),
+        "n_exact_la_hits": k_obs,
+        "matched_words": sorted(matched),
+        "expected_hits_under_pb_null": round(sum(probs), 4),
+        "pb_trial_probs_summary": {
+            "min": float(f"{min(probs):.6g}"),
+            "median": float(f"{statistics.median(probs):.6g}"),
+            "max": float(f"{max(probs):.6g}"),
+        },
+        "hong_2013_dft_p_ge_k": float(f"{p_dft:.6g}"),
+        "dp_cross_check_p_ge_k": float(f"{p_dp:.6g}"),
+        "max_dft_dp_diff": float(f"{max_diff:.3e}"),
+    }
+
+
+def run_small_corpus_guard(
+    ch_all: list[tuple[str, ...]],
+    ch_post: list[tuple[str, ...]],
+    raw_all: dict,
+    exp14: dict[str, str],
+    exp24: dict[str, str],
+    la_words: set[tuple[str, ...]],
+    la_vocab: list[str],
+    syl_to_key: dict[str, tuple[str, str]],
+    models: dict[str, mi.BoundAffixModel],
+    *,
+    insc_path: Path = CH_INSC_PATH,
+    italics_path: Path | None = CH_ITALICS_PATH,
+    min_sign_freq: int = 5,
+    n_perm: int = 1000,
+    seed: int = SEED_DEFAULT,
+) -> dict:
+    """CH-SmallCorpusGuard: Corazza (2024) Zipf-tail n>=5 ablation + Hong (2013) PB cross-corpus overlap null.
+
+    Sign frequencies are counted on the words `load_ch_split` reads: a group with a sign CHIC prints in italics
+    gives none, unless `italics_path=None`.
+    """
+    insc = json.loads(insc_path.read_text(encoding="utf-8"))["records"]
+    italics = load_chic_italics(italics_path)
+    emblems = {("044", "049"), ("044", "005"), ("046", "044")}
+    sign_token_freq: Counter = Counter()
+    for rec in insc:
+        rid = str(rec.get("id") or "")
+        if rid in ("ARCHANES_FORMULA", "ARKALOCHORI_AXE") or rec.get("default_stats_excluded"):
+            continue
+        for sq in rec.get("sign_sequences", []):
+            for wt in read_face_words(rid, sq, italics):
+                if wt in emblems:
+                    continue
+                for s in wt:
+                    sign_token_freq[s] += 1
+
+    retained_signs = {s for s, c in sign_token_freq.items() if c >= min_sign_freq}
+    zipf_tail_signs = sorted(s for s, c in sign_token_freq.items() if c < min_sign_freq)
+    ch_n5_words = [w for w in ch_all if all(s in retained_signs for s in w)]
+    raw_n5 = extract_raw_ch_affix_pairs(ch_n5_words)
+
+    exp14_n5 = {k: v for k, v in exp14.items() if k in retained_signs}
+    exp24_n5 = {k: v for k, v in exp24.items() if k in retained_signs}
+
+    vd14_n5 = (
+        score_projected_affix_feats(raw_n5, exp14_n5, syl_to_key, models, n_perm=n_perm, seed=seed)
+        if raw_n5["n_transitions"] > 0
+        else {"status": "UNDERPOWERED_ZERO_TRANSITIONS"}
+    )
+    vd24_n5 = (
+        score_projected_affix_feats(raw_n5, exp24_n5, syl_to_key, models, n_perm=n_perm, seed=seed)
+        if raw_n5["n_transitions"] > 0
+        else {"status": "UNDERPOWERED_ZERO_TRANSITIONS"}
+    )
+    vd14_affix_cap = (
+        score_projected_affix_feats(raw_all, exp14_n5, syl_to_key, models, n_perm=n_perm, seed=seed)
+        if raw_all["n_transitions"] > 0
+        else {"status": "UNDERPOWERED_ZERO_TRANSITIONS"}
+    )
+
+    la_vocab_size = len(la_vocab)
+    pb_exp14_all = calibrate_cross_corpus_overlap_pb(ch_all, exp14, la_words, la_vocab_size)
+    pb_exp24_all = calibrate_cross_corpus_overlap_pb(ch_all, exp24, la_words, la_vocab_size)
+    pb_exp24_post = calibrate_cross_corpus_overlap_pb(ch_post, exp24, la_words, la_vocab_size)
+
+    return {
+        "corazza_2024_zipf_tail_ablation": {
+            "min_sign_token_freq": min_sign_freq,
+            "total_distinct_signs": len(sign_token_freq),
+            "signs_retained_ge_threshold": len(retained_signs),
+            "zipf_tail_signs_dropped": len(zipf_tail_signs),
+            "word_types_baseline": len(ch_all),
+            "word_types_retained": len(ch_n5_words),
+            "word_type_retention_rate": round(len(ch_n5_words) / max(len(ch_all), 1), 4),
+            "exp14_signs_retained": len(exp14_n5),
+            "exp24_signs_retained": len(exp24_n5),
+            "view_a_raw_polarity_n5": {
+                k: v for k, v in raw_n5.items() if k not in ("pre_signs_raw", "suf_signs_raw", "pair_details")
+            },
+            "view_d_exp14_word_and_sign_capped": vd14_n5,
+            "view_d_exp24_word_and_sign_capped_exploratory": {
+                "policy_tag": "EXPLORATORY",
+                **vd24_n5,
+            },
+            "view_d_exp14_affix_only_capped": vd14_affix_cap,
+        },
+        "hong_2013_poisson_binomial_overlap_calibration": {
+            "la_vocabulary_size": la_vocab_size,
+            "la_word_types_total": len(la_words),
+            "ch_all_vs_la_exp14_strict": pb_exp14_all,
+            "ch_all_vs_la_exp24_exploratory": {"policy_tag": "EXPLORATORY", **pb_exp24_all},
+            "ch_post_chic_vs_la_exp24_exploratory": {"policy_tag": "EXPLORATORY", **pb_exp24_post},
+        },
+    }
+
+
+def _safe_eval_strict_words(
+    words: list[tuple],
+    models: dict[str, mi.BoundAffixModel],
+    n_perm: int,
+    seed: int,
+) -> dict:
+    """Wrapper around mi.evaluate_corpus that handles empty/singleton word lists gracefully."""
+    if len(words) < 2:
+        return {"status": "UNDERPOWERED_INSUFFICIENT_WORDS", "n_types": len(words)}
+    return mi.evaluate_corpus(words, models, n_perm=n_perm, seed=seed)
+
+
 def run_suite(
     *,
     seed: int = SEED_DEFAULT,
@@ -662,10 +1318,17 @@ def run_suite(
     power_perms: int = 600,
     l3_draws: int = 20,
     holdout_perms: int = 1000,
+    keep_doubtful: bool = False,
+    role_gate: bool = False,
+    small_corpus_guard: bool = False,
+    la_anchor_tier: str = "all",
 ) -> dict:
     """Execute the full deterministic Cretan Hieroglyphic evaluation suite."""
+    if la_anchor_tier not in LA_ANCHOR_TIERS:
+        raise ValueError(f"Unknown la_anchor_tier {la_anchor_tier!r}; expected one of {LA_ANCHOR_TIERS}")
+
     t0 = time.time()
-    manifest = build_manifest()
+    manifest = build_manifest(keep_doubtful)
     tables, signs = r.load_tables(), lid.sign_keys()
     alphabet = sorted(signs)
     syl_to_key = build_syl_to_key(signs)
@@ -682,8 +1345,21 @@ def run_suite(
     la_words_keys = [w for _, ws in la_docs for w in ws]
 
     cal_lb_full = mi.evaluate_corpus(lb_words, models, n_perm=lb_perms, seed=seed)
-    exp14, exp24, ch_all, ch_clay, ch_chic, ch_post = load_ch_split()
+    italics_path = None if keep_doubtful else CH_ITALICS_PATH
+    exp14_full, exp24_full, ch_all, ch_clay, ch_chic, ch_post = load_ch_split(italics_path=italics_path)
     n_ch = len(ch_all)
+
+    if la_anchor_tier == "all":
+        exp14, exp24 = exp14_full, exp24_full
+        tier_audit = None
+    else:
+        exp14, audit_14 = filter_map_by_la_anchor_tier(exp14_full, la_anchor_tier)
+        exp24, audit_24 = filter_map_by_la_anchor_tier(exp24_full, la_anchor_tier)
+        tier_audit = {
+            "la_anchor_tier": la_anchor_tier,
+            "exp14_core": audit_14,
+            "exp24_exploratory": audit_24,
+        }
 
     power_lb = ch_power_calibration(
         lb_words, "greek", models, n_ch, [12, 20, 24, 0], n_draws=power_draws, n_perm=power_perms, seed=seed
@@ -699,14 +1375,14 @@ def run_suite(
 
     ch_exp14_words = [tuple(syl_to_key[exp14[s]] for s in w) for w in ch_all if all(s in exp14 and exp14[s] in syl_to_key for s in w)]
     ch_exp24_words = [tuple(syl_to_key[exp24[s]] for s in w) for w in ch_all if all(s in exp24 and exp24[s] in syl_to_key for s in w)]
-    test_i_exp14_strict = mi.evaluate_corpus(ch_exp14_words, models, n_perm=perms, seed=seed)
-    test_i_exp24_strict = mi.evaluate_corpus(ch_exp24_words, models, n_perm=perms, seed=seed)
+    test_i_exp14_strict = _safe_eval_strict_words(ch_exp14_words, models, n_perm=perms, seed=seed)
+    test_i_exp24_strict = _safe_eval_strict_words(ch_exp24_words, models, n_perm=perms, seed=seed)
 
     test_i_proj_exp14 = score_projected_affix_feats(raw_all, exp14, syl_to_key, models, n_perm=perms, seed=seed)
     test_i_proj_exp24 = score_projected_affix_feats(raw_all, exp24, syl_to_key, models, n_perm=perms, seed=seed)
     test_i_proj_clay24 = score_projected_affix_feats(raw_clay, exp24, syl_to_key, models, n_perm=perms, seed=seed)
 
-    _, la_vocab, score_bigram_fn = load_la_bigram_scorer()
+    la_words_set, la_vocab, score_bigram_fn = load_la_bigram_scorer()
     l3_exp14 = run_l3_corruption_curve(ch_all, raw_all, exp14, la_vocab, score_bigram_fn, syl_to_key, models, n_draws=l3_draws, seed=seed)
     l3_exp24 = run_l3_corruption_curve(ch_all, raw_all, exp24, la_vocab, score_bigram_fn, syl_to_key, models, n_draws=l3_draws, seed=seed + 10)
 
@@ -774,7 +1450,7 @@ def run_suite(
         {"control": "Protopalatial LA Stratigraphy (MM II-IIIA)", "result": "n = 38 clean types; size-matched delta_strat p = 0.26 (GORILA) / p = 1.00 (SigLA)", "status": "UNDERPOWERED_NULL"},
     ]
 
-    return {
+    payload = {
         "manifest": manifest,
         "generated_at_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
         "seed": seed,
@@ -817,8 +1493,32 @@ def run_suite(
         "ch_test_l3": {"exp14_corruption_curve": l3_exp14, "exp24_corruption_curve": l3_exp24},
         "ch_holdout": holdout,
         "honest_negative_controls": negative_controls,
-        "elapsed_seconds": round(time.time() - t0, 2),
     }
+
+    if tier_audit is not None:
+        payload["la_anchor_tier_audit"] = tier_audit
+    if role_gate:
+        payload["ch_role_gate"] = run_role_gate(
+            exp14, exp24, syl_to_key, models, italics_path=italics_path, n_perm=min(perms, 1000), seed=seed
+        )
+    if small_corpus_guard:
+        payload["ch_small_corpus_guard"] = run_small_corpus_guard(
+            ch_all,
+            ch_post,
+            raw_all,
+            exp14,
+            exp24,
+            la_words_set,
+            la_vocab,
+            syl_to_key,
+            models,
+            italics_path=italics_path,
+            n_perm=min(perms, 1000),
+            seed=seed,
+        )
+
+    payload["elapsed_seconds"] = round(time.time() - t0, 2)
+    return payload
 
 
 def cmd_manifest() -> int:
@@ -887,7 +1587,28 @@ def main(argv: list[str] | None = None) -> int:
     p_run.add_argument("--power-perms", type=int, default=600)
     p_run.add_argument("--l3-draws", type=int, default=20)
     p_run.add_argument("--holdout-perms", type=int, default=1000)
+    p_run.add_argument(
+        "--role-gate",
+        action="store_true",
+        help="Include CH-RoleGate sensitivity slices (Poursat-8 strip, #271 exclusion, support & readability slices).",
+    )
+    p_run.add_argument(
+        "--small-corpus-guard",
+        action="store_true",
+        help="Include CH-SmallCorpusGuard (Corazza 2024 Zipf-tail n>=5 ablation + Hong 2013 PB overlap null).",
+    )
+    p_run.add_argument(
+        "--la-anchor-tier",
+        choices=LA_ANCHOR_TIERS,
+        default="all",
+        help="Stratify CH->LA bridge anchors by Del Freo (2023) tier: all (default), df_t1, or df_t1_t2.",
+    )
     p_run.add_argument("--out", type=Path, default=None, help="Optional JSON ledger output path.")
+    p_run.add_argument(
+        "--keep-doubtful",
+        action="store_true",
+        help="Read the signs CHIC prints in italics, as doubtful, as certain (the corpus before the italics layer).",
+    )
 
     p_chk = sub.add_parser("check", help="Verify a pinned JSON ledger against live input SHA-256 hashes.")
     p_chk.add_argument("--ledger", type=Path, required=True)
@@ -906,6 +1627,10 @@ def main(argv: list[str] | None = None) -> int:
             power_perms=args.power_perms,
             l3_draws=args.l3_draws,
             holdout_perms=args.holdout_perms,
+            keep_doubtful=args.keep_doubtful,
+            role_gate=args.role_gate,
+            small_corpus_guard=args.small_corpus_guard,
+            la_anchor_tier=args.la_anchor_tier,
         )
         if args.out:
             args.out.parent.mkdir(parents=True, exist_ok=True)

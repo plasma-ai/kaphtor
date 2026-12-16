@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-16T17:26:12Z
+updated: 2026-12-16T21:18:11Z
 ---
 
 # CHIC_059—Four-sided bar #059
@@ -60,6 +60,7 @@ updated: 2026-12-16T17:26:12Z
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/PA_TA\|PA\*-TA\*]] | `072-049` | Tier 1 (SPECULATIVE) | piece of bread |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/U_TA_TA\|U\*-TA\*-TA\*]] | `028-049-049` | Tier 1 (SPECULATIVE) | grain (wheat or barley) |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/U_TE_PU\|U\*-TE\*-PU\*]] | `028-029-002` | Tier 0 (UNASSIGNED) | unassigned group on face bA of the Knossos bar CHIC_059 |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/RE_PU_TA\|RE-PU₂\*-TA₂\*]] | `031-021-061` | Tier 1 (SPECULATIVE) | Majesty, Ladyship (title) |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | unassigned group of the seals and the Knossos accounts; on the bar CHIC_056 it stands beside each amount at about a tenth of it |

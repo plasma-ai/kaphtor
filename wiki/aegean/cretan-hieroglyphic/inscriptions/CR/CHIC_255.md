@@ -44,7 +44,7 @@ updated: 2026-12-11T18:48:41Z
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
 | alpha | `X 044-036-018` | unmarked | signs |  |
-| beta | `X 028-049-042-031-056-036 &gt;&lt;` | boustrophedon_or_rtl | signs |  |
+| beta | `X 028-049-042-031-056-036 &gt;&lt;` | either_way | signs |  |
 | gamma | `X 046-044` | unmarked | signs |  |
 
 ## Signs attested

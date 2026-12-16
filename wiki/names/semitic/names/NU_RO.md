@@ -32,11 +32,11 @@ updated: 2026-12-13T14:34:21Z
 | Reading's standing | CANDIDATE |
 | Standing as a divine name | CANDIDATE |
 | Standing of the layer | CANDIDATE (lexicon_reading) |
-| Source | di Mino; GlOS 2 |
+| Source | di Mino; GlOS 2; Perna 2011 |
 
 ## Note
 
-IN Zb 1 and KAM Zb 1, the sole word on two clay vessels, from Kamilari and an unknown site, with no sentence context. nūr- 'light, fire', √n-w-r: Ug. nwr /nāra/, /yanūr-/ 'to be bright, shine' (Huehnergard 2012, 50), BH nēr 'lamp'. On a votive vessel the worshipper addresses a god as nūru 'Light', as in the epithets of Shamash. Rival: a name on nūr, as Mari nu-ur-me-er, Emar nu-ri-ᵈda-gan, Ugarit nu-ri-ia-nu (GlOS 2, 114). Two attestations. See \*301-U-RA.
+IN Zb 1 and KAM Zb 1, the sole word on two clay vessels, with no sentence context. IN Zb 1 is incised on the base of the miniature vessel Π32764 from the cave of Eileithyia at Inatos, dated to Linear A by the vessel's shape, clay and slip (Perna 2011, 42–43); KAM Zb 1 is from Kamilari. nūr- 'light, fire', √n-w-r: Ug. nwr /nāra/, /yanūr-/ 'to be bright, shine' (Huehnergard 2012, 50), BH nēr 'lamp'. On a votive vessel the worshipper addresses a god as nūru 'Light', as in the epithets of Shamash. Rival: a name on nūr, as Mari nu-ur-me-er, Emar nu-ri-ᵈda-gan, Ugarit nu-ri-ia-nu (GlOS 2, 114). Two attestations. See \*301-U-RA.
 
 ## As a name
 

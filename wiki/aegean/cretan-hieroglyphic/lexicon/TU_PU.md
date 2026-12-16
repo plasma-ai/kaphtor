@@ -57,6 +57,6 @@ updated: 2026-12-10T22:11:12Z
 
 ## Notes
 
-Face ε of the Knossos clay bar CHIC_053, X tu\*-pu\* 22 (HM 1296; CHIC 1996, 105); faces β and δ count the amphora \*160 (170, 110) and the arrow \*176 (160, 170). The Linear B tablets of Knossos count fruit trees one by one, su-za ARB 1770 'fig trees' (KN Gv 862.1). Rival: tōp 'drum', Ugaritic tp (KTU 1.108:4; DULAT 861), Hebrew tōp (HALOT 1771–1772).
+Face ε of the Knossos clay bar CHIC_053, X tu\*-pu\* 22, with 002 in italics, as doubtful (HM 1296; CHIC 1996, 105); faces β and δ count the amphora \*160 (170, 110) and the arrow \*176 (160, 170), both in italics too. The Linear B tablets of Knossos count fruit trees one by one, su-za ARB 1770 'fig trees' (KN Gv 862.1). Rival: tōp 'drum', Ugaritic tp (KTU 1.108:4; DULAT 861), Hebrew tōp (HALOT 1771–1772).
 
 <!-- END kaphtor:record -->

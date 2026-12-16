@@ -59,7 +59,7 @@ updated: 2026-12-12T16:14:37Z
 | Focus sequence | γ: X 011-092 \| δ: \*153 |
 | Words | SI\*-RU\*, \*153 |
 | Gloss | γ: singer (si\*-ru\*, šīru) \| δ: grain (\*153) |
-| Notes | Faces γ and δ are incised, face α sealed twice. The nodule records grain for a singer, as Linear A HT 90 gives GRA 1 to the singer of the Lady. |
+| Notes | Faces γ and δ are incised, face α sealed twice; CHIC prints the \*153 of δ in italics, as doubtful. The nodule records grain for a singer, as Linear A HT 90 gives GRA 1 to the singer of the Lady. |
 
 ## Lexicon entries attested
 

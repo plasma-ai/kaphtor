@@ -43,7 +43,7 @@ updated: 2026-12-07T22:45:49Z
 
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
-| a | `042-040-049 0` | unmarked | signs |  |
+| a | `042-040-049 0` | ring | signs |  |
 
 ## Signs attested
 

@@ -43,7 +43,7 @@ updated: 2026-12-11T18:10:16Z
 
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
-| alpha | `077-038 &gt;&lt;` | boustrophedon_or_rtl | signs |  |
+| alpha | `077-038 &gt;&lt;` | either_way | signs |  |
 | beta | `038-010-031` | unmarked | signs |  |
 | gamma | `042-054-061` | unmarked | signs |  |
 | delta | `044-049` | unmarked | signs |  |
@@ -60,7 +60,7 @@ updated: 2026-12-11T18:10:16Z
 | Focus sequence | alpha: 077-038 &gt;&lt; |
 | Words | RU-JA, JA-RO\*-RE, A-MA-TA₂\*, \[044\]-TA\* |
 | Gloss | Ruya (ru-ja, PN) \| ja-ro\*-re \| a-ma-ta₂\* 'maidservant' (ʾamat; Linear A A-MI-TA) \| \[044\]-ta\* |
-| Notes | Four-sided green jasper prism from Adromili (HM 1694; CHIC 1996, 277); on γ CHIC notes that the cross after the decorative motif is not initial. |
+| Notes | Four-sided green jasper prism from Adromili (HM 1694; CHIC 1996, 277); on γ CHIC notes that the cross after the decorative motif is not initial. CHIC prints the 077 of α in italics, as doubtful; read as printed, ru-ja is the Linear A name RU-JA of the Knossos roundel KN Wc 26. |
 
 ## Lexicon entries attested
 

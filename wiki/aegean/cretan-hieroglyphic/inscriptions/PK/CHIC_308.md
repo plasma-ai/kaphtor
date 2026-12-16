@@ -44,7 +44,7 @@ updated: 2026-12-10T16:50:26Z
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
 | alpha | `036-092-031` | unmarked | signs |  |
-| beta | `034-007 &gt;&lt;` | boustrophedon_or_rtl | signs |  |
+| beta | `034-007 &gt;&lt;` | either_way | signs |  |
 | gamma | `044-049` | unmarked | signs |  |
 | delta | `044-005` | unmarked | signs |  |
 

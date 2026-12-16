@@ -60,6 +60,6 @@ updated: 2026-12-13T14:34:21Z
 
 ## Notes
 
-Face c of the Knossos four-sided clay bar CHIC_058, ro\*-na\*-ṯ 60 X su-pu\* 20, with 002 in italics for wear at the lower edge (HM 1287; CHIC 1996, 111). Signs 2–3 of the blue limestone offering table CHIC_328 from Malia, \[062\]-su-pu\*-du-…, where the pair stands undamaged (HM E 415; CHIC 1996, 315). Linear A SU-PU is the bowl of HT 31, written into the vessel sign \*415 and counted 10; the Knossos bar records 20. On the offering table the word can designate the vessel itself, as Akkadian šappu stands on its stand for libations. Rival: on CHIC_328, su-pu\*-du from √s-p-d 'lament' (Akkadian sapādu 'to mourn', CAD S 150).
+Face c of the Knossos four-sided clay bar CHIC_058, ro\*-na\*-ṯ 60 X su-pu\* 20, with 002 in italics, as doubtful, for wear at the lower edge (HM 1287; CHIC 1996, 111). Signs 2–3 of the blue limestone offering table CHIC_328 from Malia, \[062\]-su-pu\*-du-…, where the pair stands undamaged (HM E 415; CHIC 1996, 315). Linear A SU-PU is the bowl of HT 31, written into the vessel sign \*415 and counted 10; the Knossos bar records 20. On the offering table the word can designate the vessel itself, as Akkadian šappu stands on its stand for libations. Rival: on CHIC_328, su-pu\*-du from √s-p-d 'lament' (Akkadian sapādu 'to mourn', CAD S 150).
 
 <!-- END kaphtor:record -->

@@ -53,6 +53,6 @@ updated: 2026-12-09T20:12:21Z
 
 ## Notes
 
-Opens the first row of the Phaistos tablet CHIC_122, before \*153 and three more commodities at 20 each; the second row, at 25 each, has no heading (CHIC 1996, 182). The Knossos medallion CHIC_043 has na\*-ka-ka before \*153 32 (CHIC 1996, 95).
+Opens the first row of the Phaistos tablet CHIC_122, before \*153 and three more commodities at 20 each; the second row, at 25 each, has no heading (CHIC 1996, 182). CHIC prints both 047 in italics, as doubtful, and the four logograms of both rows. The Knossos medallion CHIC_043 has na\*-ka-ka before \*153 32, its 047-047 upright (CHIC 1996, 95): the doubled ka heads \*153 there as here.
 
 <!-- END kaphtor:record -->

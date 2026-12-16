@@ -50,6 +50,6 @@ updated: 2026-12-16T17:26:10Z
 
 ## Notes
 
-Face γ of the unsealed crescent-shaped Knossos clay nodule CHIC_001, X 053-034-031-070, the first entry in CHIC (HM 183; CHIC 1996, 67). Face α carries no seal impression, β is blank, and δ has a fingernail mark. Beekes (EDG 1336) calls σισύρα of "unclear etymology" and Pre-Greek after Furnée; Rosół (2013, 206) sets Lewy's Hebrew šəʿirā 'hairy' among the rejected Semitic etymologies. Rival: Ugaritic ššr 'minium' (DULAT 834–835) or srn 'prince' (DULAT 759).
+Face γ of the unsealed crescent-shaped Knossos clay nodule CHIC_001, X 053-034-031-070, the first entry in CHIC, with 053 in italics, as doubtful (HM 183; CHIC 1996, 67); read as printed, the four signs give sisurna whole, Greek σίσυρνα. Face α carries no seal impression, β is blank, and δ has a fingernail mark. Beekes (EDG 1336) calls σισύρα of "unclear etymology" and Pre-Greek after Furnée; Rosół (2013, 206) sets Lewy's Hebrew šəʿirā 'hairy' among the rejected Semitic etymologies. Rival: Ugaritic ššr 'minium' (DULAT 834–835) or srn 'prince' (DULAT 759).
 
 <!-- END kaphtor:record -->

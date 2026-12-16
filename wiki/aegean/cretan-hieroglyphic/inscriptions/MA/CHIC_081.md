@@ -9,7 +9,7 @@ site: "Malia (Quartier Mu)"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-16T21:18:11Z
 ---
 
 # CHIC_081—Medallion #081
@@ -42,12 +42,18 @@ updated: 2026-12-07T22:45:49Z
 
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
-| alpha | `028-070 &gt;&lt;` | boustrophedon_or_rtl | signs |  |
+| alpha | `028-070 &gt;&lt;` | either_way | signs |  |
 | beta | `vacat` | unmarked | vacat |  |
 
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_028|CH_028]] (three-pronged plant / branch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross).
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/U_NA\|U\*-NA\*]] | `028-070` | Tier 1 (SPECULATIVE) | and behold |
 
 ## Apparatus
 

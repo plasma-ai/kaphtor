@@ -42,7 +42,7 @@ updated: 2026-12-12T16:14:37Z
 
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
-| α | `X 038-070-011 &gt;&lt;` | boustrophedon_or_rtl | signs |  |
+| α | `X 038-070-011 &gt;&lt;` | either_way | signs |  |
 
 ## Signs attested
 

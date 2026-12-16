@@ -42,7 +42,7 @@ updated: 2026-12-12T16:14:37Z
 
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
-| alpha | `011-038-029 &gt;&lt;` | boustrophedon_or_rtl | signs |  |
+| alpha | `011-038-029 &gt;&lt;` | either_way | signs |  |
 | beta | `vacat` | unmarked | vacat |  |
 
 ## Signs attested
@@ -57,7 +57,7 @@ updated: 2026-12-12T16:14:37Z
 | Focus sequence | alpha: 011-038-029 |
 | Words | SI\*-JA-TE\* |
 | Gloss | dry land (si\*-ja-te\*, ṣiyyat) |
-| Notes | Malia Quartier Mu medallion, face b blank; CHIC dots the last sign, "a -030 moins vraisemblable" (CHIC 1996, 129). |
+| Notes | Malia Quartier Mu medallion, face b blank; CHIC prints the last sign in italics, as doubtful, "a -030 moins vraisemblable" (CHIC 1996, 129). |
 
 ## Lexicon entries attested
 

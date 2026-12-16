@@ -4,7 +4,7 @@ title: "Cypro-Minoan Deterministic Statistical Evaluation Suite (CM-G, CM-E, CM-
 desc: "Zero-LLM, T5-compliant six-test statistical suite for Cypro-Minoan running strictly on shipped kaphtor datasets with V-vs-CV and consonant-series discriminative margin permutation nulls, in-script Cypriot Greek calibration, and CM 3 / Linear B controls."
 tags: [cypro-minoan, probabilistic-model, eteocypriot, readme]
 created: 2026-11-25T13:25:00Z
-updated: 2026-11-25T20:40:25Z
+updated: 2026-12-12T03:36:00Z
 ---
 
 # Cypro-Minoan Deterministic Statistical Evaluation Suite (CM-G, CM-E, CM-O, CM-B, CM-I, CM-H)
@@ -34,7 +34,7 @@ All inputs are T5-compliant (published CC BY 4.0 readings and metadata only; zer
 3. **Unbiased size-matching, clean corpus loaders & Egyptian boundary:** `CM-I2` averages 200 size-matched (`N = 90` / `64`) draws in **log-probability space (`mean_200(log P_d)`)** rather than probability space (`log(mean(P_d))`), removing Jensen's inequality bias against single-sample Amathus EC and suppressing Monte Carlo jitter. Latin deduplicates clean alphabetic forms across all `816,985` rows of `latinf_forms.jsonl` before uniform sampling (eliminating `#DEF#` and paradigm-row multiplicity bias); Sumerian filters ORACC morphological glosses to strict lowercase phonetic normalizations with `ŋ/ĝ → n` (`467` `plene` / `319` `omission` types); Semitic balances OSHB Hebrew (handling silent sheva, medial/final matres lectionis `י`/`ו`, and geminated consonantal `וּ`) 50/50 with ORACC Akkadian. TLA/ORAEC Egyptian is unvocalized (consonantal script) and omitted from vocalized CV models to avoid synthetic vowel insertion.
 4. **Honest ceilings:**
    - Under `CM-E` strict `V`-vs-`CV` nulls, deduplicated `L >= 3` consonant-skeleton stems (`csk_stems = 2` on **`ta-ra-*`** [`ta-ra-we`, `ta-ra-wo`] and **`a-sa-*`** [`a-sa-na` ↔ Amathus `a-so-na`]) do not reach `p < 0.05` (`p_vcv = 0.1144` confirmed / `0.0920` undotted), nor does Valério confirmed `suf2` (`p_vcv = 0.0685`).
-   - Under `CM-I2`, combined `CM 1+2` passes `amathus_ec` #1 across all 4 mode × tier arms (`p = 0.0035–0.0365`) and `CM 2` alone ranks `amathus_ec` #1 in true Cypriot `cypriot_plene` (`+19.81, p = 0.0605`), while in coda-dropping `omission` `CM 2` alone is a near-tie with `hurrian` (`+0.79`, `amathus_ec p = 0.0370` vs. `hurrian p = 0.1394`).
+   - Under `CM-I2`, combined `CM 1+2` passes `amathus_ec` #1 across all 4 mode × tier arms (`p = 0.0035–0.0365`) and `CM 2` alone ranks `amathus_ec` #1 in true Cypriot `cypriot_plene` (`+19.81, p = 0.0605`), while in coda-dropping `omission` `CM 2` alone is a near-tie with `hurrian` (`+0.79`, `amathus_ec p = 0.0370` vs. `hurrian p = 0.1394`). This linguistic unity across `CM 1` and `CM 2` (against divergent `CM 3` at Ugarit, `p = 0.562–0.794`) converges independently with Corazza et al. (2022) and Corazza (2024, Ch. 7.8–7.10), whose unsupervised visual-contextual paleographic vector demonstrates that `CM 1` vs. `CM 2` graphic differences reflect a support-driven media shift (`Other → Tablet`, `69%` Top-1 / `100%` Top-5 LOO recovery, `p = 1.28 × 10⁻³⁰`) rather than separate Cypriot scripts.
    - Under `CM-H`, clay-ball `SEQ_1` (`40` tokens / `36` types) ranks `amathus_ec` #1 without reaching permutation significance (`p_M = 0.3527`), `SEQ_2` (`N = 5`) is underpowered, and isolated-sign acrophony (`19` tokens / `14` distinct signs) rejects a suffix origin (`p_vs_fin = 0.0002`) without yet beating the all-position CM 1 baseline (`p_vs_all = 0.2368`).
 
 ## Quick Reproduction (Fresh Clone, Zero External Folders)

@@ -44,6 +44,6 @@ updated: 2026-12-10T16:50:26Z
 
 ## Notes
 
-Face c of the Knossos four-sided clay bar CHIC_058, ro\*-na\*-ṯ 60 before X 034-002 20, with 010 and 002 in italics (HM 1287; CHIC 1996, 111). CHIC files the bar among those with one pinched end and a suspension hole, and none of its entries carries a logogram. On face a stand maidservants, a-ma-ta₂\* 1640; face b has ka-na\*-re 80 and 078-032-034 50, face d 028-038-002 90 and 078-032-070-023-045 30, with 023 and 045 in italics.
+Face c of the Knossos four-sided clay bar CHIC_058, ro\*-na\*-ṯ 60 before X 034-002 20, with 010 and 002 in italics, as doubtful (HM 1287; CHIC 1996, 111). CHIC files the bar among those with one pinched end and a suspension hole, and none of its entries carries a logogram. On face a stand maidservants, a-ma-ta₂\* 1640; face b has ka-na\*-re 80 and 078-032-034 50, face d 028-038-002 90 and 078-032-070-023-045 30, with 023 and 045 in italics.
 
 <!-- END kaphtor:record -->

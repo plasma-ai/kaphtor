@@ -59,7 +59,7 @@ updated: 2026-12-16T17:26:12Z
 | Focus sequence | alpha: X 046-063\[ \| beta: X 057-023 20 \| gamma: X 034-056 6400 \| X 019-040-061 1300\[ |
 | Words | \[046\]-KO\*\[, \[044\]-TA\* 40, DA\*-RI\* 20, \[044\]-TA\* 300, SU-DU 6400, SA-MI\*-TA₂\* 1300\[ |
 | Gloss | Knossos bulk land/estate bar: \[046\]-ko\* \[ \] \| u\*-•-ta\* 200\[ \] \| \[044\]-ta\* 40 ‖ seed-grain (da\*-ri\*, dirʿ) 20 \| \[044\]-ta\* 300 \| … 550 ‖ open field, cultivated land (su-du, ŝadū) 6,400 \| fine flour / groats (sa-mi\*-ta₂\*, samīd-) 1,300\[ ‖ u\*-mi\*-\[004\] 550\[ \] \| … \[ \]160 |
-| Notes | Knossos four-sided bar (CHIC 1996, 101); 046 and 028 on face a and 023 on face b are cut over erasures. Without da\*, su-du 6,400 recurs in the seal formula da\*-su-du. |
+| Notes | Knossos four-sided bar (CHIC 1996, 101); 046 and 028 on face a and 023 on face b are cut over erasures, and CHIC prints 046 and the 049 of u\*-•-ta\* in italics, as doubtful. Without da\*, su-du 6,400 recurs in the seal formula da\*-su-du. |
 
 ## Lexicon entries attested
 

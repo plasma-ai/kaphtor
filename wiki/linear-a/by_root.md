@@ -396,7 +396,7 @@ Entries grouped by a consonantal key of their `root` field. The key is lossy: it
 | ʔšddnsb | ʾAšdōd + -ī (nisbe) | [[wiki/linear-a/words/A/A_SI_DA_TO_I\|A-SI-DA-TO-I]] |
 | ʔšmn | ʾ-š-m-n | [[wiki/linear-a/words/A/A_SA_MU_NE\|A-SA-MU-NE]] |
 | ʔšš | ʾ-š-š | [[wiki/linear-a/words/I/I_SI\|I-SI]] |
-| ʔṯr | ʾ-ṯ-r | [[wiki/linear-a/words/A/A_ZU_RA\|A-ZU-RA]] |
+| ʔṯrhlyplc | ʾ-ṯ-r 'holy place' | [[wiki/linear-a/words/A/A_ZU_RA\|A-ZU-RA]] |
 | ʕbd | ʿ-b-d | [[wiki/linear-a/words/star/star306\|\*306]], [[wiki/linear-a/words/A/A_PA3_DI\|A-PA₃-DI]] |
 | ʕbr | ʿ-b-r | [[wiki/linear-a/words/A/A_PA_RA_NE\|A-PA-RA-NE]], [[wiki/linear-a/words/P/PA_RA_NE\|PA-RA-NE]] |
 | ʕd | ʿ-d | [[wiki/linear-a/words/A/A_DI\|A-DI]] |

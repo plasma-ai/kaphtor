@@ -6,6 +6,8 @@ import os
 import sys
 from pathlib import Path
 
+import pytest
+
 sys.dont_write_bytecode = True
 
 SUITE_DIR = Path(__file__).resolve().parents[1]
@@ -18,6 +20,7 @@ LEDGER_PATH = SUITE_DIR / "runs" / "ch-kernel-ledger.json"
 FULL_ANE_LEDGER_PATH = SUITE_DIR / "runs" / "ch-kernel-full-ane-ledger.json"
 
 
+@pytest.mark.unit
 def test_parse_ch_words_filters_damaged_and_logograms() -> None:
     """Undamaged >=2-sign syllabogram groups (001..096) parse cleanly; damaged/logogram groups are excluded."""
     assert ch_kernel.parse_ch_words("042-019-095 | 044-049") == [
@@ -31,6 +34,7 @@ def test_parse_ch_words_filters_damaged_and_logograms() -> None:
     ]
 
 
+@pytest.mark.unit
 def test_parse_ch_words_never_joins_across_a_lost_or_foreign_sign() -> None:
     """A lost sign (•) or a sign outside the CH numbering (*566) breaks the group: no word is read across it."""
     assert ch_kernel.parse_ch_words("X 085-011-•-001 32") == []
@@ -42,6 +46,50 @@ def test_parse_ch_words_never_joins_across_a_lost_or_foreign_sign() -> None:
     ]
 
 
+@pytest.mark.unit
+def test_signs_chic_prints_in_italics_end_the_reading() -> None:
+    """A sign CHIC prints in italics, as doubtful (CHIC, p. 61), ends the reading as `?` does: its group gives no word."""
+    assert ch_kernel.mark_doubtful("019-095-052", ["095"]) == "019-095?-052"
+    assert ch_kernel.parse_ch_words(ch_kernel.mark_doubtful("019-095-052", ["095"])) == []
+    seq = "X 060-013 X 028-029-002 X 013-•["
+    assert ch_kernel.mark_doubtful(seq, ["013#2"]) == "X 060-013 X 028-029-002 X 013?-•["
+    assert ch_kernel.parse_ch_words(ch_kernel.mark_doubtful(seq, ["013#1"])) == [("028", "029", "002")]
+    assert ch_kernel.parse_ch_words(ch_kernel.mark_doubtful(seq, [])) == [("060", "013"), ("028", "029", "002")]
+    # A logogram in italics leaves the syllabic word beside it whole.
+    assert ch_kernel.parse_ch_words(ch_kernel.mark_doubtful("038-047 *153 20", ["*153"])) == [("038", "047")]
+    # *159 and *159bis are two logograms, and a four-digit quantity is no sign.
+    assert ch_kernel.mark_doubtful("*159bis 1102 *159 3", ["*159"]) == "*159bis 1102 *159? 3"
+    assert ch_kernel.mark_doubtful("*159bis 1102 *159 3", ["*159bis"]) == "*159bis? 1102 *159 3"
+
+
+@pytest.mark.unit
+def test_mark_doubtful_refuses_a_token_it_cannot_place() -> None:
+    """A sign missing from the sequence, a repeated sign without its `#n`, or a token given twice raises ValueError."""
+    with pytest.raises(ValueError, match="not in"):
+        ch_kernel.mark_doubtful("019-095-052", ["013"])
+    with pytest.raises(ValueError, match="not in"):
+        ch_kernel.mark_doubtful("013-060-013", ["013#3"])
+    # Two 013 on the face: a bare 013 could be either, so the layer must say which.
+    with pytest.raises(ValueError, match="#n"):
+        ch_kernel.mark_doubtful("013-060-013", ["013"])
+    with pytest.raises(ValueError, match="twice"):
+        ch_kernel.mark_doubtful("019-095-052", ["095", "095"])
+    with pytest.raises(ValueError, match="twice"):
+        ch_kernel.mark_doubtful("013-060-013", ["013#1", "013#1"])
+
+
+@pytest.mark.data
+def test_load_ch_split_reads_the_chic_italics() -> None:
+    """A word whose only witness holds a doubtful sign leaves the corpus; one with a certain witness stays."""
+    _, _, ch_all, _, _, _ = ch_kernel.load_ch_split()
+    # 068-046-019 stands only on CHIC_030 a, all three signs in italics.
+    assert ("068", "046", "019") not in ch_all
+    # 019-095-052: 095 is in italics on eight CHIC faces and upright on CHIC_203 β, the one witness read in full
+    # (KN S (4/4) 001 is outside the default statistics).
+    assert ("019", "095", "052") in ch_all
+
+
+@pytest.mark.unit
 def test_extract_raw_ch_affix_pairs_containment_and_alternation() -> None:
     """Phonetics-free transition extractor detects stem containment and >=4-sign alternations deterministically."""
     synthetic = [
@@ -61,38 +109,47 @@ def test_extract_raw_ch_affix_pairs_containment_and_alternation() -> None:
     assert dict(out["top_suffix_signs"]) == {"031": 1, "049": 1, "070": 1}
 
 
+@pytest.mark.data
 def test_load_ch_split_counts_and_emblem_exclusion() -> None:
     """Shipped CH corpus splits into exact audited counts with emblems and Archanes/Arkalochori excluded."""
     exp14, exp24, ch_all, ch_clay, ch_chic, ch_post = ch_kernel.load_ch_split()
     # 15 vocalized CV values (005 = ṯ and 068 = *28b stay out). 279 types since groups with a lost sign (•)
     # are no longer read as words (-11), numerals left the sign strings of PE He 001 and PE Hh 017 (+2), and
-    # PE He 001 is no longer read across its two faces as 042-033-011-040 (-1).
+    # PE He 001 is no longer read across its two faces as 042-033-011-040 (-1); 226 since a group with a sign
+    # CHIC prints in italics, as doubtful, gives no word (-53, all CHIC).
     assert len(exp14) == 15
     assert len(exp24) == 24
     assert set(exp14).issubset(set(exp24))
-    assert len(ch_all) == 279
-    assert len(ch_clay) == 164
-    assert len(ch_chic) == 255
+    assert len(ch_all) == 226
+    assert len(ch_clay) == 134
+    assert len(ch_chic) == 202
     assert len(ch_post) == 33
+    _, _, kept_all, kept_clay, kept_chic, kept_post = ch_kernel.load_ch_split(italics_path=None)
+    assert (len(kept_all), len(kept_clay), len(kept_chic), len(kept_post)) == (279, 164, 255, 33)
     emblems = {("044", "049"), ("044", "005"), ("046", "044")}
     assert emblems.isdisjoint(set(ch_all))
 
 
+@pytest.mark.data
 def test_raw_ch_polarity_matches_audited_counts() -> None:
-    """Zero-phonetics View A yields exact 28 transitions (10 pre, 18 suf) and deterministic tie-breaking."""
+    """Zero-phonetics View A yields exact 24 transitions (10 pre, 14 suf) and deterministic tie-breaking.
+
+    Before groups with a sign CHIC prints in italics left the corpus: 28 (10 pre, 18 suf), clay 9 at 0.5556.
+    """
     _, _, ch_all, ch_clay, _, _ = ch_kernel.load_ch_split()
     raw_all = ch_kernel.extract_raw_ch_affix_pairs(ch_all)
     raw_clay = ch_kernel.extract_raw_ch_affix_pairs(ch_clay)
-    assert raw_all["n_transitions"] == 28
+    assert raw_all["n_transitions"] == 24
     assert raw_all["n_pre"] == 10
-    assert raw_all["n_suf"] == 18
-    assert raw_all["pre_rate"] == 0.3571
+    assert raw_all["n_suf"] == 14
+    assert raw_all["pre_rate"] == 0.4167
     assert raw_all["top_prefix_signs"][0] == ("042", 2)
     assert raw_all["top_suffix_signs"][0] == ("031", 5)
-    assert raw_clay["n_transitions"] == 9
-    assert raw_clay["pre_rate"] == 0.5556
+    assert raw_clay["n_transitions"] == 8
+    assert raw_clay["pre_rate"] == 0.625
 
 
+@pytest.mark.data
 def test_manifest_policy_guards_and_ledger_check() -> None:
     """Manifest enforces observational-only policy flags, corpus_profile, and SHA-256 pins."""
     prev_ane = os.environ.get("KAPHTOR_ANE_DIR")
@@ -104,7 +161,9 @@ def test_manifest_policy_guards_and_ledger_check() -> None:
         assert manifest["policy"]["merge_into_linear_a"] is False
         assert manifest["policy"]["promotion_allowed"] is False
         assert manifest["policy"]["exp24_status"] == "EXPLORATORY"
-        assert len(manifest["inputs"]) == 11
+        assert manifest["policy"]["chic_doubtful_signs"] == "end_the_reading"
+        assert ch_kernel.build_manifest(keep_doubtful=True)["policy"]["chic_doubtful_signs"] == "read_as_certain"
+        assert len(manifest["inputs"]) == 12
         assert LEDGER_PATH.is_file(), f"Missing pinned ledger: {LEDGER_PATH}"
         assert ch_kernel.main(["check", "--ledger", str(LEDGER_PATH)]) == 0
         if FULL_ANE_LEDGER_PATH.is_file():
@@ -125,6 +184,7 @@ def test_manifest_policy_guards_and_ledger_check() -> None:
         assert ch_kernel.main(["check", "--ledger", str(LEDGER_PATH)]) == 1
 
 
+@pytest.mark.data
 def test_projected_affix_scoring_is_seed_deterministic() -> None:
     """Identical seed yields byte-identical View D scores across repeated calls."""
     exp14, _, ch_all, _, _, _ = ch_kernel.load_ch_split()
@@ -144,4 +204,5 @@ def test_projected_affix_scoring_is_seed_deterministic() -> None:
     assert json.dumps(res1, sort_keys=True) == json.dumps(res2, sort_keys=True)
     assert res1["winner_joint_cv"] == "semitic"
     assert res1["mapped_pre_affix_tokens"] == "3/10"
-    assert res1["mapped_suf_affix_tokens"] == "7/19"
+    # 7/19 before groups with a sign CHIC prints in italics left the corpus.
+    assert res1["mapped_suf_affix_tokens"] == "6/14"

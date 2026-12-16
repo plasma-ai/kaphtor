@@ -43,7 +43,7 @@ updated: 2026-12-10T16:50:26Z
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
 | alpha | `044-049` | unmarked | signs |  |
-| beta | `070-061-069 &gt;&lt;` | boustrophedon_or_rtl | signs |  |
+| beta | `070-061-069 &gt;&lt;` | either_way | signs |  |
 | delta | `044-005` | unmarked | signs |  |
 
 ## Signs attested

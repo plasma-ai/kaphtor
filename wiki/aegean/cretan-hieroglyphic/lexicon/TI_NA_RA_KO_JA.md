@@ -44,6 +44,6 @@ updated: 2026-12-09T20:12:21Z
 
 ## Notes
 
-Face c of the Malia Palace four-sided clay bar CHIC_112, MA/P Hh (07) 01, \]002-061 \| \*170 10 050-070-013-063-038 (HM 1391; CHIC 1996, 163). On b1 of the twin bar CHIC_113, ti\*-na\*- opens 050-070-•-•-019 10, where CHIC suggests 023-013 for the two lost signs (HM 1390; CHIC 1996, 165).
+Face c of the Malia Palace four-sided clay bar CHIC_112, MA/P Hh (07) 01, \]002-061 \| \*170 10 050-070-013-063-038, with 002, \*170 and 013 in italics, as doubtful (HM 1391; CHIC 1996, 163). On b1 of the twin bar CHIC_113, ti\*-na\*- opens 050-070-•-•-019 10, where CHIC suggests 023-013 for the two lost signs (HM 1390; CHIC 1996, 165).
 
 <!-- END kaphtor:record -->

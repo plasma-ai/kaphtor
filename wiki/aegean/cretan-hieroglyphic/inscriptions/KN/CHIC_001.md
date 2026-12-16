@@ -59,7 +59,7 @@ updated: 2026-12-16T17:26:12Z
 | Focus sequence | gamma: X 053-034-031-070 |
 | Words | SE\*-SU-RE-NA\* |
 | Gloss | se\*-su-re-na\* ('thick goat-fur or fleece cloak', Pre-Greek σίσυρνα) |
-| Notes | First catalogued inscription in CHIC: an unsealed Knossos clay nodule whose four-syllable legend aligns with Pre-Greek σίσυρνα / σισύρα (Beekes 2014, 39, 107; EDG 1336). |
+| Notes | First catalogued inscription in CHIC: an unsealed Knossos clay nodule whose four-syllable legend aligns with Pre-Greek σίσυρνα / σισύρα (Beekes 2014, 39, 107; EDG 1336). CHIC prints 053 in italics, as doubtful; read as printed, the four signs give σίσυρνα whole. |
 
 ## Lexicon entries attested
 

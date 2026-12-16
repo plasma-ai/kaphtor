@@ -43,9 +43,9 @@ updated: 2026-12-07T22:45:49Z
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
 | alpha | `sigillum` | unmarked | sigillum |  |
-| beta | `\]042 &gt;&lt;` | boustrophedon_or_rtl | signs |  |
+| beta | `\]042 &gt;&lt;` | either_way | signs |  |
 | gamma | `X 060-070-•` | unmarked | signs |  |
-| delta | `\]019-055 &gt;&lt;` | boustrophedon_or_rtl | signs |  |
+| delta | `\]019-055 &gt;&lt;` | either_way | signs |  |
 
 ## Signs attested
 

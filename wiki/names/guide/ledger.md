@@ -76,7 +76,7 @@ updated: 2026-12-13T18:49:28Z
 | [[wiki/names/semitic/names/A_TI_RU\|A-TI-RU]] | ʿAttiru: ʿAttiru, personal name, the nisbe 'man of ʿAṯtar' | Semitic personal name | [[wiki/names/semitic/roots/ayin-th-t-r\|ʿ-ṯ-t-r]] | SPECULATIVE | 1 |
 | [[wiki/names/semitic/names/A_TU_RI_SI_TI\|A-TU-RI-SI-TI]] | ha-Turisīt: the Tylissian (f.): provenance label on a jar | Semitic gentilic | [[wiki/names/semitic/roots/ha\|ha-]] + [[wiki/names/semitic/roots/turis\|Turis-]] | CANDIDATE | 1 |
 | [[wiki/names/semitic/names/A_WA_PI\|A-WA-PI]] | ʾAwpiʿ: personal name, 'he shone forth' (causative of w-p-ʿ 'be brilliant') | Semitic personal name | [[wiki/names/semitic/roots/w-p-ayin\|w-p-ʿ]] | SPECULATIVE | 1 |
-| [[wiki/names/semitic/names/A_ZU_RA\|A-ZU-RA]] | ʾAṯirat: Athirat (divine name: the Goddess) | Semitic divine name | [[wiki/names/semitic/roots/alef-th-r\|ʾ-ṯ-r]] | CANDIDATE | 1 |
+| [[wiki/names/semitic/names/A_ZU_RA\|A-ZU-RA]] | ʾAṯirat: Athirat (divine name: the Goddess) | Semitic divine name | [[wiki/names/semitic/roots/alef-th-r-holy-place\|ʾ-ṯ-r 'holy place']] | CANDIDATE | 1 |
 | [[wiki/names/semitic/names/DA_DU_MI_NE\|DA-DU-MI-NE]] | dādu-Mīnō: Beloved of Minos (theophoric PN) | Semitic personal name | [[wiki/names/semitic/roots/d-w-d\|d-w-d]] + [[wiki/names/semitic/roots/m-n-n\|m-n-n]] | SPECULATIVE | 1 |
 | [[wiki/names/semitic/names/DA_I_PI_TA\|DA-I-PI-TA]] | Ṭayyibat: Good (f.) (personal name) | Semitic personal name | [[wiki/names/semitic/roots/tt-y-b\|ṭ-y-b]] | SPECULATIVE | 2 |
 | [[wiki/names/semitic/names/DA_KI_TI\|DA-KI-TI]] | Daqqiti: of Daqqitu, the goddess to whom the incense is offered | Semitic divine name | [[wiki/names/semitic/roots/d-q-q\|d-q-q]] | SPECULATIVE | 1 |

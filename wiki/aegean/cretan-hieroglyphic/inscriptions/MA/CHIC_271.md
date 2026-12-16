@@ -43,9 +43,9 @@ updated: 2026-12-12T16:14:37Z
 
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
-| alpha | `012-016-062-018 &gt;&lt;` | boustrophedon_or_rtl | signs |  |
-| beta | `041-031-011 &gt;&lt;` | boustrophedon_or_rtl | signs |  |
-| gamma | `060-044-056 &gt;&lt;` | boustrophedon_or_rtl | signs |  |
+| alpha | `012-016-062-018 &gt;&lt;` | either_way | signs |  |
+| beta | `041-031-011 &gt;&lt;` | either_way | signs |  |
+| gamma | `060-044-056 &gt;&lt;` | either_way | signs |  |
 
 ## Signs attested
 
@@ -59,7 +59,7 @@ updated: 2026-12-12T16:14:37Z
 | Focus sequence | alpha: 012-016-062-018 &gt;&lt; \| beta: 041-031-011 &gt;&lt; \| gamma: 060-044-056 &gt;&lt; |
 | Words | \[012\]-KI-\[062\]-\[018\], SI\*-RE-NU\*, \[060\]-\[044\]-DU |
 | Gloss | \[012\]-ki-\[062\]-\[018\] \| prince (si\*-re-nu\*, sirnu) \| \[060\]-\[044\]-du |
-| Notes | Three-sided prism of olive-green steatite from Malia (HM 97; CHIC 1996, 269); all three faces have the direction open. Face β is read from 011, si\*-re-nu\*, the owner's title. |
+| Notes | Three-sided prism of olive-green steatite from Malia (HM 97; CHIC 1996, 269); all three faces have the direction open. Face β is read from 011, si\*-re-nu\*, the owner's title. CHIC prints 062 on α and 031 on β in italics, as doubtful; read with 031, β gives s-r-n whole. |
 
 ## Lexicon entries attested
 

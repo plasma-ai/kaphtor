@@ -59,6 +59,6 @@ updated: 2026-12-11T18:10:16Z
 
 ## Notes
 
-Face a of the Knossos medallion CHIC_046, KN He (08) 04, 049-019-023 &gt;&lt;, with 019 in italics; face b counts \*166 100 (HM 1272; CHIC 1996, 97). Ugaritic accounts count cypresses by the hundred: mỉt tỉšrm 'one hundred cypresses' (KTU 4.91:7), ảrbʕm l mỉt tỉšr 'one hundred and forty cypresses' (KTU 4.158:4; DULAT 842–843).
+Face a of the Knossos medallion CHIC_046, KN He (08) 04, 049-019-023 &gt;&lt;, with 019 in italics, as doubtful; face b counts \*166 100, \*166 in italics too (HM 1272; CHIC 1996, 97). Ugaritic accounts count cypresses by the hundred: mỉt tỉšrm 'one hundred cypresses' (KTU 4.91:7), ảrbʕm l mỉt tỉšr 'one hundred and forty cypresses' (KTU 4.158:4; DULAT 842–843).
 
 <!-- END kaphtor:record -->

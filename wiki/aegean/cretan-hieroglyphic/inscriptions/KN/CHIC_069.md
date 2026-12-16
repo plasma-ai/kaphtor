@@ -42,8 +42,8 @@ updated: 2026-12-07T22:45:49Z
 
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
-| r.1 | `\]•-073-•\[ &gt;&lt;` | boustrophedon_or_rtl | signs |  |
-| r.2 | `\]073-070\[ inf. mut. &gt;&lt;` | boustrophedon_or_rtl | signs |  |
+| r.1 | `\]•-073-•\[ &gt;&lt;` | either_way | signs |  |
+| r.2 | `\]073-070\[ inf. mut. &gt;&lt;` | either_way | signs |  |
 | v. | `\]038\[ sup. mut.` | unmarked | signs |  |
 
 ## Signs attested

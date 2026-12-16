@@ -1,15 +1,15 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/MA/MA_V_Yb_004
 title: "MA_V_Yb_004—MA/V Yb 04"
-desc: "Cretan Hieroglyphic inscription MA_V_Yb_004 (Ceramic vessel fragment (inv. 5076.12, Building Π Court 25)), Malia, Town (Building Π, Court 25), Protopalatial."
+desc: "Cretan Hieroglyphic inscription MA_V_Yb_004 (Ceramic vessel fragment (inv. 5076.12, Building Π Court 25)), Malia, Town (Building Π, Court 25), Protopalatial (MM IIA–IIB, Sector Pi Espace 25)."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "ma"]
 kind: "cretan_hieroglyphic_inscription"
 id: "MA_V_Yb_004"
 site: "Malia, Town (Building Π, Court 25)"
-period: "Protopalatial"
+period: "Protopalatial (MM IIA–IIB, Sector Pi Espace 25)"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-17T16:29:53Z
 ---
 
 # MA_V_Yb_004—MA/V Yb 04
@@ -31,7 +31,7 @@ updated: 2026-12-07T22:45:49Z
 | Material | clay |
 | Site | Malia, Town (Building Π, Court 25) |
 | Site code | MA |
-| Date | Protopalatial |
+| Date | Protopalatial (MM IIA–IIB, Sector Pi Espace 25) |
 | Transcription confidence | low |
 | Review status | SOURCE_BACKED |
 
@@ -47,6 +47,6 @@ updated: 2026-12-07T22:45:49Z
 
 ## Source
 
-Pomadère 2009, 637 Fig. 4; Del Freo 2017, 6; Del Freo 2024, 90; Younger Wayback (preliminary)
+Pomadère 2009, BCH 133, p. 636 Fig. 5; Knappett, Pomadère et al. 2017, BCH 141.2, p. 487 & n. 4; Del Freo 2017, 6; Del Freo 2024, 90; Younger Wayback (preliminary)
 
 <!-- END kaphtor:record -->

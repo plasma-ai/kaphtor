@@ -55,7 +55,7 @@ updated: 2026-12-10T22:11:12Z
 | Focus sequence | closing clause: 034-056-077-049 \| 038-029 |
 | Words | \[062\]-SU-PU\*-DU-NA\*-A₂\*-SA-\[051\]-NA\*-E\*, SU-DU-RU-TA\*, JA-TE\* |
 | Gloss | \[062\]-su-pu\*-du-na\*-a₂\*-sa-\[051\]-na\*-e\*, within it su-pu\* 'basin' (suppu) and na\*-a₂\*-sa 'serpent' (naḥaš) \| inscription (su-du-ru-ta\*, šiṭirt-) \| ja-te\* (cf. Linear A PH Zb 4 I-JA-TE) |
-| Notes | Blue limestone offering table from Malia (HM E 415), the longest continuous Cretan Hieroglyphic inscription, sixteen signs; 062 and 051 have no value. |
+| Notes | Blue limestone offering table from Malia (HM E 415), the longest continuous Cretan Hieroglyphic inscription, sixteen signs; 062, which CHIC prints in italics, as doubtful, and 051 have no value. |
 
 ## Lexicon entries attested
 

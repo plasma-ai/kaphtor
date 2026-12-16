@@ -9,7 +9,7 @@ site: "Crete (provenance uncertain)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-16T21:18:11Z
 ---
 
 # CHIC_222—Three-sided prism #222
@@ -42,11 +42,17 @@ updated: 2026-12-07T22:45:49Z
 
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
-| beta | `042-019-070-009 &gt;&lt;` | boustrophedon_or_rtl | signs |  |
+| beta | `042-019-070-009 &gt;&lt;` | either_way | signs |  |
 
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross), [[wiki/aegean/cretan-hieroglyphic/signs/CH_009|CH_009]] (mitten).
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_SA_NA_I\|A-SA-NA\*-I\*]] | `042-019-070-009` | Tier 0 (UNASSIGNED) | unassigned group on face β of the prism CHIC_222 |
 
 ## Apparatus
 

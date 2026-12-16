@@ -43,7 +43,7 @@ updated: 2026-12-11T18:10:16Z
 
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
-| a | `052-054-038 0` | unmarked | signs |  |
+| a | `052-054-038 0` | ring | signs |  |
 
 ## Signs attested
 
@@ -57,7 +57,7 @@ updated: 2026-12-11T18:10:16Z
 | Focus sequence | a: 052-054-038 |
 | Words | NE-MA-JA |
 | Gloss | Niʿmaya (ne-ma-ja, personal name, hypocoristic of √n-ʿ-m 'grace') |
-| Notes | Impression of a one-faced seal on a Malia Quartier Mu boulette (HM 1087; CHIC 1996, 188–189); CHIC dots 038 and sets the three signs in a circle, no cross marking the first. Linear A writes NA-MA with a. |
+| Notes | Impression of a one-faced seal on a Malia Quartier Mu boulette (HM 1087; CHIC 1996, 188–189); CHIC prints 038 in italics, as doubtful, and sets the three signs in a circle, no cross marking the first. Linear A writes NA-MA with a. |
 
 ## Lexicon entries attested
 

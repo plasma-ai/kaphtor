@@ -42,7 +42,7 @@ updated: 2026-12-12T16:14:37Z
 
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
-| alpha | `008-056-013 &gt;&lt;` | boustrophedon_or_rtl | signs |  |
+| alpha | `008-056-013 &gt;&lt;` | either_way | signs |  |
 | beta | `vacat` | unmarked | vacat |  |
 
 ## Signs attested

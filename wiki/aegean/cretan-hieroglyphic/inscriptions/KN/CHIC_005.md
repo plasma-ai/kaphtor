@@ -44,7 +44,7 @@ updated: 2026-12-07T22:45:49Z
 |---|---|---|---|---|
 | alpha | `sigillum_H` | unmarked | sigillum_H |  |
 | beta | `vacat` | unmarked | vacat |  |
-| gamma | `\]047-092\[ &gt;&lt;` | boustrophedon_or_rtl | signs |  |
+| gamma | `\]047-092\[ &gt;&lt;` | either_way | signs |  |
 | delta | `vacat` | unmarked | vacat |  |
 
 ## Signs attested

@@ -45,6 +45,6 @@ updated: 2026-12-10T22:11:12Z
 
 ## Notes
 
-X 049-041-006-025 on the incised clay vase CHIC_316 from Malia Quartier Mu, MA/M Yb 01 (HM 18382; CHIC 1996, 295), and 049-041-006-057, with 057 in italics, on the incised clay vase CHIC_327 from the Malia Palace, MA/P Yb 03 (CHIC 1996, 311). CHIC cross-refers the two.
+X 049-041-006-025 on the incised clay vase CHIC_316 from Malia Quartier Mu, MA/M Yb 01 (HM 18382; CHIC 1996, 295), and 049-041-006-057, with 057 in italics, as doubtful, on the incised clay vase CHIC_327 from the Malia Palace, MA/P Yb 03 (CHIC 1996, 311). CHIC cross-refers the two.
 
 <!-- END kaphtor:record -->

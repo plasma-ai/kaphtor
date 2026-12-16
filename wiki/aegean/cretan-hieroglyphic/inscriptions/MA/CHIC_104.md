@@ -57,7 +57,7 @@ updated: 2026-12-10T16:50:26Z
 | Focus sequence | a: 032-009-056 \| b: \*168 100 |
 | Words | ṢU\*-I\*-DU, \*168 100 |
 | Gloss | game (ṣu\*-i\*-du, ṣaydu) \| \*168, a flying bird, 100 |
-| Notes | Malia Palace medallion (HM 1395; CHIC 1996, 155): a 032-009-056; b \*168 100, the flying bird in italics, with "Ou \*040 ??" in the apparatus. |
+| Notes | Malia Palace medallion (HM 1395; CHIC 1996, 155): a 032-009-056; b \*168 100, the flying bird in italics, as doubtful, with "Ou \*040 ??" in the apparatus. |
 
 ## Lexicon entries attested
 

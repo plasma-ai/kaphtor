@@ -42,7 +42,7 @@ updated: 2026-12-07T22:45:49Z
 
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
-| a | `\]055-020\[ \]011-040 &gt;&lt;` | boustrophedon_or_rtl | signs |  |
+| a | `\]055-020\[ \]011-040 &gt;&lt;` | either_way | signs |  |
 | b | `deest` | unmarked | deest |  |
 | c | `\] vacat \[` | unmarked | vacat |  |
 | d | `\] vacat \[` | unmarked | vacat |  |

@@ -9,7 +9,7 @@ site: "Kalo Chorio"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-16T21:18:11Z
 ---
 
 # CHIC_186—Round stamp seal #186
@@ -42,11 +42,17 @@ updated: 2026-12-07T22:45:49Z
 
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
-| α | `X 028-061-049-047 0` | unmarked | signs |  |
+| α | `X 028-061-049-047 0` | ring | signs |  |
 
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_028|CH_028]] (three-pronged plant / branch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_047|CH_047]] (ring / circular loop with handle).
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/U_TA_TA_KA\|U\*-TA₂\*-TA\*-KA]] | `028-061-049-047` | Tier 0 (UNASSIGNED) | unassigned legend of the round signet CHIC_186 from Kalo Chorio |
 
 ## Source
 

@@ -66,6 +66,6 @@ updated: 2026-12-12T16:14:37Z
 
 ## Notes
 
-Face γ of the green jasper prism CHIC_304, with 010 in italics in CHIC (1996, 283); the other faces read di-ra 'circle, association' and a non-script sign, \[036\]-ra, and \[076\]-ra-re. The title of si\*-ru\* on the Knossos nodule CHIC_026, spelled here with RO, its o dead as in Linear A sa-ro šarr 'king'. Rival: ṣīr 'messenger' (HALOT 1024, II ṣîr); śar 'prince', Ugaritic šr (III) (DULAT 829).
+Face γ of the green jasper prism CHIC_304, with 010 in italics, as doubtful, in CHIC (1996, 283); the other faces read di-ra 'circle, association' and a non-script sign, \[036\]-ra, and \[076\]-ra-re. The title of si\*-ru\* on the Knossos nodule CHIC_026, spelled here with RO, its o dead as in Linear A sa-ro šarr 'king'. Rival: ṣīr 'messenger' (HALOT 1024, II ṣîr); śar 'prince', Ugaritic šr (III) (DULAT 829).
 
 <!-- END kaphtor:record -->

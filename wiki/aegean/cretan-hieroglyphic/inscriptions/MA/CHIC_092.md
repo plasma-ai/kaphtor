@@ -42,8 +42,8 @@ updated: 2026-12-11T18:21:04Z
 
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
-| a | `\]061-080-032\[ &gt;&lt;` | boustrophedon_or_rtl | signs |  |
-| b | `\]vac. \| 053\[ &gt;&lt;` | boustrophedon_or_rtl | mixed |  |
+| a | `\]061-080-032\[ &gt;&lt;` | either_way | signs |  |
+| b | `\]vac. \| 053\[ &gt;&lt;` | either_way | mixed |  |
 
 ## Signs attested
 

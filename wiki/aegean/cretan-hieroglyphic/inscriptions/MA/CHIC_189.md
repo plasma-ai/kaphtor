@@ -43,7 +43,7 @@ updated: 2026-12-11T18:10:16Z
 
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
-| α | `\]042-054\[ &gt;&lt;` | boustrophedon_or_rtl | signs |  |
+| α | `\]042-054\[ &gt;&lt;` | either_way | signs |  |
 
 ## Signs attested
 

@@ -58,7 +58,7 @@ updated: 2026-12-10T16:50:26Z
 | Focus sequence | a: X 019-070-061 X 072-039 |
 | Words | SA-NA\*-TA₂\*, PA\*-DI, \[044\]-TA\* 2, \*28b-RE 4 |
 | Gloss | year / yearlings (sa-na\*-ta₂\*, šanat) · Padī (pa\*-di): 'year of Padī', or yearlings under their holder's name ‖ \[044\]-ta\* 2 · \*28b-re 4 |
-| Notes | Knossos medallion (HM 1274; CHIC 1996, 93). Face a heads the counted entries of face b, as a year-name or an age class of livestock would; CHIC dots only the numeral 4 on b2. |
+| Notes | Knossos medallion (HM 1274; CHIC 1996, 93). Face a heads the counted entries of face b, as a year-name or an age class of livestock would; CHIC prints only the numeral 4 on b2 in italics, as doubtful. |
 
 ## Lexicon entries attested
 

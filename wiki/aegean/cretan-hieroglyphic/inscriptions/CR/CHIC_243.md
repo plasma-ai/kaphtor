@@ -43,8 +43,8 @@ updated: 2026-12-10T22:11:12Z
 
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
-| beta | `006-057-092 0` | unmarked | signs |  |
-| gamma | `057-023 &gt;&lt;` | boustrophedon_or_rtl | signs |  |
+| beta | `006-057-092 0` | ring | signs |  |
+| gamma | `057-023 &gt;&lt;` | either_way | signs |  |
 
 ## Signs attested
 

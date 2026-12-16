@@ -70,6 +70,10 @@ For the Phaistos Disc (`phaistos_disc.json`, `phaistos_disc_sign_map.json`) and 
   2026, Table 9.2, trio 17), the attested words with their counts (ku-re 6x) and plain counts of a script's own signs
   (19 of 19 group-initial).
 - The project's own tests are cited as `di Mino (corpus evaluation)` and called "the corpus test" in prose.
+- Evidence says what the evidence is, never where in the project's work a value turned up: no audit, lead, probe,
+  sweep, battery or campaign, no phase, goal or wave number, and no dated stamp (`P3.2`, `2026-12-12`). A sign,
+  lexicon, translation or inscription record of either script that breaks this fails
+  `tests/views/test_hieroglyph_wikis.py`.
 - No audit fields (`*_audit_*`), extraction provenance, goal blocks or generation stamps, and no file names or tool
   flags in prose: write "not readable" or "not a word", never `unread_words.json` or `role_only`.
 - In the CH lexicon `language_family` names one family (`Semitic`, `Pre-Greek`, `Aegean (Cycladic)`, `Unassigned`).

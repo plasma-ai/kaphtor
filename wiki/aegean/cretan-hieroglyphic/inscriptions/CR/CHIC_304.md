@@ -42,10 +42,10 @@ updated: 2026-12-12T16:14:37Z
 
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
-| alpha | `039-013 {!} &gt;&lt;` | boustrophedon_or_rtl | signs |  |
-| beta | `036-013 &gt;&lt;` | boustrophedon_or_rtl | signs |  |
-| gamma | `011-010 &gt;&lt;` | boustrophedon_or_rtl | signs |  |
-| delta | `076-013-031 &gt;&lt;` | boustrophedon_or_rtl | signs |  |
+| alpha | `039-013 {!} &gt;&lt;` | either_way | signs |  |
+| beta | `036-013 &gt;&lt;` | either_way | signs |  |
+| gamma | `011-010 &gt;&lt;` | either_way | signs |  |
+| delta | `076-013-031 &gt;&lt;` | either_way | signs |  |
 
 ## Signs attested
 
@@ -59,7 +59,7 @@ updated: 2026-12-12T16:14:37Z
 | Focus sequence | alpha: 039-013 {!} &gt;&lt; \| beta: 036-013 &gt;&lt; \| gamma: 011-010 &gt;&lt; \| delta: 076-013-031 &gt;&lt; |
 | Words | DI-RA, \[036\]-RA, SI\*-RO\*, \[076\]-RA-RE |
 | Gloss | di-ra ('circle, association', dr) \| \[036\]-ra \| singer (si\*-ro\*, šīr) \| \[076\]-ra-re |
-| Notes | Green jasper prism (CHIC 1996, 283), every face read leftward; a non-script motif follows di-ra. The prism CHIC_312 δ has X \[076\]-ra without -re. |
+| Notes | Green jasper prism (CHIC 1996, 283), every face read leftward; a non-script motif follows di-ra. The prism CHIC_312 δ has X \[076\]-ra without -re. CHIC prints the 010 of si\*-ro\* in italics, as doubtful; si\*-ru\* names the same title on the nodule CHIC_026. |
 
 ## Lexicon entries attested
 

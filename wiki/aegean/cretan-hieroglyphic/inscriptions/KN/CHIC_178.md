@@ -43,7 +43,7 @@ updated: 2026-12-07T22:45:49Z
 
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
-| alpha | `\]042-049-050\[ 0` | unmarked | signs |  |
+| alpha | `\]042-049-050\[ 0` | ring | signs |  |
 
 ## Signs attested
 

@@ -9,7 +9,7 @@ site: "Malia"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-16T21:18:11Z
 ---
 
 # CHIC_280—Four-sided prism #280
@@ -42,11 +42,17 @@ updated: 2026-12-07T22:45:49Z
 
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
-| alpha | `042-028-005 &gt;&lt;` | boustrophedon_or_rtl | signs |  |
+| alpha | `042-028-005 &gt;&lt;` | either_way | signs |  |
 
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_028|CH_028]] (three-pronged plant / branch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)).
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_U\|A-U\*-Ṯ]] | `042-028-005` | Tier 0 (UNASSIGNED) | unassigned group on face α of the Malia prism CHIC_280 |
 
 ## Source
 

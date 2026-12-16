@@ -59,7 +59,7 @@ updated: 2026-12-12T16:14:37Z
 | Focus sequence | a: 042-029-032-011 10 \| b: X 079-032-013 20 \| c: X 038-054-034 20 \| d: X 011-029-037 50 |
 | Words | A-TE\*-ṢU\*-SI\* 10, I\*-ṢU\*-RA 20, JA-MA-SU 20, SI\*-TE\*-WA\* 50 |
 | Gloss | a-te\*-ṣu\*-si\* 10 \| ʿIṣṣūr (i\*-ṣu\*-ra) 20 \| Yaʿmasu (ja-ma-su) 20 \| the sum (si\*-te\*-wa\*, šitwā) 50 |
-| Notes | Knossos bar (HM 1288; CHIC 1996, 110); face d's 50 is the sum of faces a–c, and CHIC notes an erasure at the end of d, after the dividing bar. 079, found only on face b, is read as 008 turned over (Ferrara, Montecchi & Valério 2021, 21). |
+| Notes | Knossos bar (HM 1288; CHIC 1996, 110); face d's 50 is the sum of faces a–c, and CHIC notes an erasure at the end of d, after the dividing bar. 079, found only on face b, is read as 008 turned over (Ferrara, Montecchi & Valério 2021, 21). CHIC prints the 054 of ja-ma-su in italics, as doubtful; the name stands with its count, as ʿIṣṣūr does on b. |
 
 ## Lexicon entries attested
 

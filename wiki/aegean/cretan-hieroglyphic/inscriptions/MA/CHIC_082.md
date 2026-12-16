@@ -9,7 +9,7 @@ site: "Malia (Quartier Mu)"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-16T21:18:11Z
 ---
 
 # CHIC_082—Medallion #082
@@ -42,12 +42,18 @@ updated: 2026-12-07T22:45:49Z
 
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
-| alpha | `020-016-041 &gt;&lt;` | boustrophedon_or_rtl | signs |  |
+| alpha | `020-016-041 &gt;&lt;` | either_way | signs |  |
 | beta | `vacat` | unmarked | vacat |  |
 
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_020|CH_020]] (bee), [[wiki/aegean/cretan-hieroglyphic/signs/CH_016|CH_016]] (long-horned goat / agrimi head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_041|CH_041]] (fringed rectangular frame with diagonal (textile/banner)).
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/PI_KI_NU\|PI\*-KI-NU\*]] | `020-016-041` | Tier 0 (UNASSIGNED) | unassigned group on face α of the Malia medallion CHIC_082 |
 
 ## Source
 

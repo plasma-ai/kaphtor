@@ -62,7 +62,7 @@ updated: 2026-12-11T18:10:16Z
 | Focus sequence | a: \]054-061 X 042-034-049 \| b–d: \]042-054-061 (140, 30, 540) |
 | Words | \]MA-TA₂\*, A-SU-TA\*, A-MA-TA₂\* 140, A-MA-TA₂\* 30, A-MA-TA₂\* 540 |
 | Gloss | \]maidservants (\]ma-ta₂\*) · a-su-ta\* ('woman', ʾaṯṯatu) ‖ maidservants (a-ma-ta₂\*, ʾamat): 140 ‖ 30 ‖ 540 |
-| Notes | Face a sets 061 = ta₂ (in \]054-061) against 049 = ta\* (in 042-034-049) on one surface, as Linear A keeps TA₂ apart from TA. |
+| Notes | Face a sets 061 = ta₂ (in \]054-061) against 049 = ta\* (in 042-034-049) on one surface, as Linear A keeps TA₂ apart from TA. CHIC prints the 054 of \]054-061 on a and the 042 on dB in italics, as doubtful; a-ma-ta₂\* stands upright on cB. |
 
 ## Lexicon entries attested
 

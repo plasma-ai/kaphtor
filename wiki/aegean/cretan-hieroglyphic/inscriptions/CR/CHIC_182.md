@@ -42,7 +42,7 @@ updated: 2026-12-12T16:14:37Z
 
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
-| α | `056-025-029-011 0` | unmarked | signs |  |
+| α | `056-025-029-011 0` | ring | signs |  |
 
 ## Signs attested
 

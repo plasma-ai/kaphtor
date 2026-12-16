@@ -57,6 +57,6 @@ updated: 2026-12-10T16:50:26Z
 
 ## Notes
 
-Legend of fourteen seals, the round seal CHIC_181 and three- and four-sided prisms from Malia, Sitia, Kastelli, Lakonia, Mirabello and unrecorded find-places (CHIC 1996, 216–289). On the prisms it stands beside \[044\]-ta\* (044-049), \[044\]-ṯ (044-005) and 036-092; no seal carries both ja-ro\* and ja-ro\*-re (038-010-031).
+Legend of fourteen seals, the round seal CHIC_181 and three- and four-sided prisms from Malia, Sitia, Kastelli, Lakonia, Mirabello and unrecorded find-places (CHIC 1996, 216–289); CHIC prints both signs in italics, as doubtful, on α of CHIC_311. On the prisms it stands beside \[044\]-ta\* (044-049), \[044\]-ṯ (044-005) and 036-092; no seal carries both ja-ro\* and ja-ro\*-re (038-010-031).
 
 <!-- END kaphtor:record -->

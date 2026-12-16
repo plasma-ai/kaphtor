@@ -23,7 +23,7 @@ import ch_kernel
 
 @pytest.mark.data
 def test_cretan_hieroglyphic_kernel_ledger_matches_shipped_inputs() -> None:
-    """Pinned run ledger must match SHA-256 hashes of all 11 shipped kaphtor input files."""
+    """Pinned run ledger must match SHA-256 hashes of all 12 shipped kaphtor input files."""
     assert LEDGER_PATH.exists(), f"Missing pinned run ledger: {LEDGER_PATH}"
     assert ch_kernel.main(["check", "--ledger", str(LEDGER_PATH)]) == 0
 
@@ -36,13 +36,15 @@ def test_cretan_hieroglyphic_kernel_policy_calibration_and_counts() -> None:
     assert pol["merge_into_linear_a"] is False
     assert pol["promotion_allowed"] is False
     assert pol["exp24_status"] == "EXPLORATORY"
+    assert pol["chic_doubtful_signs"] == "end_the_reading"
 
+    # 279 / 164 / 255 before a group with a sign CHIC prints in italics, as doubtful, gave no word.
     counts = ledger["corpora_counts"]
     assert counts["exp14_core_signs"] == 15
     assert counts["exp24_exploratory_signs"] == 24
-    assert counts["ch_all_non_emblem_types"] == 279
-    assert counts["ch_clay_types"] == 164
-    assert counts["ch_chic_types"] == 255
+    assert counts["ch_all_non_emblem_types"] == 226
+    assert counts["ch_clay_types"] == 134
+    assert counts["ch_chic_types"] == 202
     assert counts["ch_post_chic_types"] == 33
 
     # Linear B calibration gate must pass cleanly
@@ -53,20 +55,20 @@ def test_cretan_hieroglyphic_kernel_policy_calibration_and_counts() -> None:
 
     # View A zero-phonetics polarity
     va = ledger["ch_test_i"]["view_a_raw_polarity_all"]
-    assert va["n_transitions"] == 28
+    assert va["n_transitions"] == 24
     assert va["n_pre"] == 10
-    assert va["n_suf"] == 18
-    assert va["pre_rate"] == 0.3571
+    assert va["n_suf"] == 14
+    assert va["pre_rate"] == 0.4167
 
     # View D projected bound-affix morphology (strict core & exploratory Exp24)
     vd14 = ledger["ch_test_i"]["view_d_raw_affix_proj_exp14"]
     vd24 = ledger["ch_test_i"]["view_d_raw_affix_proj_exp24"]
     assert vd14["winner_joint_cv"] == "semitic"
     assert vd14["mapped_pre_affix_tokens"] == "3/10"
-    assert vd14["mapped_suf_affix_tokens"] == "7/19"
+    assert vd14["mapped_suf_affix_tokens"] == "6/14"
     assert vd24["winner_joint_cv"] == "semitic"
     assert vd24["mapped_pre_affix_tokens"] == "5/10"
-    assert vd24["mapped_suf_affix_tokens"] == "9/19"
+    assert vd24["mapped_suf_affix_tokens"] == "7/14"
 
     # CH-Test L3 corruption curve: on the strict core, LA bigram z and exact LA word hits fall at every level,
     # and the uncorrupted margin exceeds every corrupted one (the margin itself levels off after 10%).
@@ -80,12 +82,18 @@ def test_cretan_hieroglyphic_kernel_policy_calibration_and_counts() -> None:
 
     # CHIC -> Post-CHIC out-of-sample holdout
     holdout = ledger["ch_holdout"]
-    assert holdout["chic_train_types"] == 255
+    assert holdout["chic_train_types"] == 202
     assert holdout["post_chic_holdout_types"] == 33
     assert holdout["post_chic_bigram_p"] <= 0.05
 
     # Honest negative controls must remain surfaced
     assert len(ledger["honest_negative_controls"]) >= 6
+
+    # The guards (--role-gate, --small-corpus-guard) read the corpus the counts above read, doubt rule included
+    assert ledger["ch_role_gate"]["slices"]["baseline_all"]["n_types"] == counts["ch_all_non_emblem_types"]
+    # (sign counts 87 / 52 when the signs CHIC prints in italics are read as certain)
+    zipf = ledger["ch_small_corpus_guard"]["corazza_2024_zipf_tail_ablation"]
+    assert (zipf["total_distinct_signs"], zipf["signs_retained_ge_threshold"]) == (82, 43)
 
 
 @pytest.mark.data

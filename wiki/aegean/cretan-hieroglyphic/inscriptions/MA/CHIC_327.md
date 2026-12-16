@@ -9,7 +9,7 @@ site: "Malia (Palace)"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-10T22:11:12Z
+updated: 2026-12-17T16:29:53Z
 ---
 
 # CHIC_327—Chamaizi vase #327
@@ -34,7 +34,7 @@ updated: 2026-12-10T22:11:12Z
 | Site code | MA/P |
 | Date | MM II |
 | Museum | HM — |
-| Edition / page ref | 311 |
+| Edition / page ref | 317 |
 | Transcription confidence | MEDIUM |
 | Review status | SOURCE_BACKED |
 

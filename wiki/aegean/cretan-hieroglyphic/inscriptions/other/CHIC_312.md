@@ -44,7 +44,7 @@ updated: 2026-12-07T22:45:49Z
 |---|---|---|---|---|
 | alpha | `038-010-031` | unmarked | signs |  |
 | beta | `036-092-031` | unmarked | signs |  |
-| gamma | `047-049-013 &gt;&lt;` | boustrophedon_or_rtl | signs |  |
+| gamma | `047-049-013 &gt;&lt;` | either_way | signs |  |
 | delta | `X 076-013` | unmarked | signs |  |
 
 ## Signs attested
@@ -59,7 +59,7 @@ updated: 2026-12-07T22:45:49Z
 | Focus sequence | gamma: 047-049-013 &gt;&lt; |
 | Words | JA-RO\*-RE, \[036\]-RU\*-RE, KA-TA\*-RA, \[076\]-RA |
 | Gloss | ja-ro\*-re \| \[036\]-ru\*-re \| Kothar (ka-ta\*-ra, Kaṯar-) \| \[076\]-ra |
-| Notes | Four-sided dark green jasper prism from Xida (Lyttos), AM 1910.234 (CHIC 1996, 289); γ has ka-ta\*-ra, Kothar. Rival: Katara, a town of western Crete, written KA-TA-RE on the Khania tablet KH 41 and ka-ta-ra in Linear B. The Malia tablets CHIC_119 and CHIC_120 have ku-ta\*-ra (073-049-013); δ X \[076\]-ra recurs with -re as \[076\]-ra-re on δ of CHIC_304. |
+| Notes | Four-sided dark green jasper prism from Xida (Lyttos), AM 1910.234 (CHIC 1996, 289); γ has ka-ta\*-ra, Kothar, with 013 in italics, as doubtful. Rival: Katara, a town of western Crete, written KA-TA-RE on the Khania tablet KH 41 and ka-ta-ra in Linear B. The Malia tablets CHIC_119 and CHIC_120 have ku-ta\*-ra (073-049-013), its -ta\*-ra upright; δ X \[076\]-ra recurs with -re as \[076\]-ra-re on δ of CHIC_304. |
 
 ## Lexicon entries attested
 

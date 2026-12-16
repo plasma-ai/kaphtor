@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-11T18:21:04Z
+updated: 2026-12-16T21:18:11Z
 ---
 
 # CHIC_047—Medallion #047
@@ -48,6 +48,12 @@ updated: 2026-12-11T18:21:04Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_053|CH_053]] (one-handled spouted jug), [[wiki/aegean/cretan-hieroglyphic/signs/CH_077|CH_077]] (pomegranate (paired dotted/seeded lobes / twin hanging fruits)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_089|CH_089]] (crossed diagonal strokes), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_156|CH_\*156]] (wine logogram (VIN, CHIC \*156)).
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/SE_SE_RU\|SE\*-SE\*-RU]] | `053-053-077` | Tier 0 (UNASSIGNED) | unassigned group on face α of the Knossos medallion CHIC_047 |
 
 ## Apparatus
 

@@ -57,6 +57,6 @@ updated: 2026-12-10T16:50:26Z
 
 ## Notes
 
-Face α of the four-sided green jasper prism CHIC_293 from Adromili, 077-038 &gt;&lt; (HM 1694; CMS II, 2, 256; CHIC 1996, 277). Face β has ja-ro\*-re, γ a-ma-ta₂\* after a decorative motif, δ 044-049. CHIC marks the direction of α &gt;&lt;, so ja-ru reads as well.
+Face α of the four-sided green jasper prism CHIC_293 from Adromili, 077-038 &gt;&lt; with 077 in italics, as doubtful (HM 1694; CMS II, 2, 256; CHIC 1996, 277). Face β has ja-ro\*-re, γ a-ma-ta₂\* after a decorative motif, δ 044-049. CHIC marks the direction of α &gt;&lt;, so ja-ru reads as well. Read as printed, the pair is the Linear A name RU-JA of the Knossos roundel KN Wc 26.
 
 <!-- END kaphtor:record -->

@@ -44,6 +44,6 @@ updated: 2026-12-10T22:11:12Z
 
 ## Notes
 
-Face β of the Knossos four-sided clay bar CHIC_055, \]na\*-tu\*\[ \]10\[, broken on both sides, with a trace above 070; CHIC marks the direction &gt;&lt;, so tu\*-na\* reads as well (HM 1301; CHIC 1996, 107).
+Face β of the Knossos four-sided clay bar CHIC_055, \]na\*-tu\*\[ \]10\[, broken on both sides, with 070 in italics, as doubtful, and a trace above it; CHIC marks the direction &gt;&lt;, so tu\*-na\* reads as well (HM 1301; CHIC 1996, 107).
 
 <!-- END kaphtor:record -->

@@ -44,7 +44,7 @@ updated: 2026-12-07T22:45:49Z
 |---|---|---|---|---|
 | a | `038-010` | unmarked | signs |  |
 | b | `046-044` | unmarked | signs |  |
-| c | `014-•\[ &gt;&lt;` | boustrophedon_or_rtl | signs |  |
+| c | `014-•\[ &gt;&lt;` | either_way | signs |  |
 
 ## Signs attested
 

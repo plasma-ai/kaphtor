@@ -42,8 +42,8 @@ updated: 2026-12-07T22:45:49Z
 
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
-| a | `\]•-042-061 &gt;&lt;` | boustrophedon_or_rtl | signs |  |
-| b | `\]086\[ \]042 40 &gt;&lt;` | boustrophedon_or_rtl | signs |  |
+| a | `\]•-042-061 &gt;&lt;` | either_way | signs |  |
+| b | `\]086\[ \]042 40 &gt;&lt;` | either_way | signs |  |
 
 ## Signs attested
 

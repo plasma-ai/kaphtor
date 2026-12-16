@@ -4,7 +4,7 @@ title: Aegean and Anatolian comparative corpora
 desc: The Hurrian, Cypro-Minoan, Cypriot, Old Assyrian and Eblaite layers indexed as controls for Linear A, with their coverage, boundaries and acquisition gaps.
 tags: [corpora, docs]
 created: 2026-10-22T18:14:10Z
-updated: 2026-11-25T13:35:00Z
+updated: 2026-12-12T03:36:00Z
 ---
 
 # Aegean and Anatolian comparative corpora
@@ -46,3 +46,10 @@ metadata, one encrypted payload, and non-indexable source structure.
 - **Comprehensive Hurrian/ChS:** no supported complete export has been verified.
   TLHdig is the current open, language-tagged interim layer.
 - **IG XV 1:** 311 of 410 records are indexed.
+
+## Comparative script-contact & negative controls
+
+- **Byblos script negative control (`Haring 2024`, pp. 181–184):** Refer to the corpus neutrally as the "Byblos script" rather than "pseudo-hieroglyphic." Comprising `14` certain artefacts (`~100+` signs) from reused or mixed contexts alongside a Phoenician palimpsest spatula and non-Egyptian vertical word dividers, it remains undeciphered and lacks a secure Middle Bronze Age chronological anchor (admitting a Late Bronze or early Iron Age date); do not cite it as a dated MBA Egyptian-derived syllabary bridge to Crete.
+- **Anatolian Hieroglyphic foreign-name & substrate controls (`Giusfredi & Pisaniello 2022`, pp. 185–210; `Giusfredi, Matessi, Merlin & Pisaniello 2025`; `Merlin & Pisaniello 2025`, pp. 246–271):** 3-vowel CV Anatolian Hieroglyphic foreign-name spellings show empirical adaptation tendencies (`/e/ → a/i`, Semitic `ʿa- → ha-`, Hurrian `/f, v/ → p`, silent preconsonantal `/n/`, zero initial voicing notation, seal-space apheresis) and separate naturalized LBA Hurrian prestige seal onomastics from synchronous demographic presence. Bronze Age Aegean–Anatolian lexical contact remained peripheral, unidirectional, and minimal (at most five uncertain Anatolian loans in Linear B; direct Semitic `ku-mi-no` and `ki-to` without Anatolian mediation).
+- **Pre-Archanes Cycladic glyptic control (`Sbonias, Tzachili & Kordatzaki 2025`):** Late EC II Cycladic 3-faced seal impression `THS.1` from Koimisis, Therasia (`18–19` abstract/iconic signs in three horizontal rows on Naxian fabric) predates Crete's EM III–MM IA Archanes Script by centuries and serves strictly as a non-genetic pre-Palatial Aegean glyptic precursor, never as a Cretan Hieroglyphic inscription.
+- **Mediterranean script-transfer firewalls (`Ferrara 2020`; `Haring 2020`; `Waal 2020`):** Co-presence of imported scripts does not prove active local multilingualism (Ugarit's 8 attested vs. 3 actively written languages), weak phonological-erosion acrophony differs from strong initial-consonant acrophony alongside mixed-mode concrete/abstract sign creation, and perishable-media survival bias forbids naive chronological *argumenta ex silentio*.

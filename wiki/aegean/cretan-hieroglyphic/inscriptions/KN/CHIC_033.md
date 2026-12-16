@@ -42,7 +42,7 @@ updated: 2026-12-07T22:45:49Z
 
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
-| a | `\]050-019-038-•\[ &gt;&lt;` | boustrophedon_or_rtl | signs |  |
+| a | `\]050-019-038-•\[ &gt;&lt;` | either_way | signs |  |
 | b | `\]042\[` | unmarked | signs |  |
 
 ## Signs attested

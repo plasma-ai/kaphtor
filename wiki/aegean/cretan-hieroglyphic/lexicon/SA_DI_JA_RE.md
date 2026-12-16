@@ -44,6 +44,6 @@ updated: 2026-12-10T16:50:26Z
 
 ## Notes
 
-Face γ of the four-sided chalcedony prism CHIC_303, of uncertain provenance, 019-039-038-031 &gt;&lt; with 019 and 038 in italics (Metropolitan Museum 26.31.157; CMS XII, 109; CHIC 1996, 282–283). Face α has X 062-020-028, β a-ma-ta₂\* 'maidservant' and δ 044-049. CHIC marks the direction &gt;&lt;, so re-ja-di-sa reads as well.
+Face γ of the four-sided chalcedony prism CHIC_303, of uncertain provenance, 019-039-038-031 &gt;&lt; with 019 and 038 in italics, as doubtful (Metropolitan Museum 26.31.157; CMS XII, 109; CHIC 1996, 282–283). Face α has X 062-020-028, β a-ma-ta₂\* 'maidservant' and δ 044-049. CHIC marks the direction &gt;&lt;, so re-ja-di-sa reads as well.
 
 <!-- END kaphtor:record -->

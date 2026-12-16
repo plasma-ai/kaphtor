@@ -55,6 +55,6 @@ updated: 2026-12-12T16:14:37Z
 
 ## Notes
 
-Face c of the Knossos bar CHIC_057, X ja-ma-su 20, with 054 in italics (HM 1288; CHIC 1996, 110); face d, si\*-te\*-wa\* 'the sum' 50, is the sum of the three faces before it. Booked like ʿIṣṣūr on face b, ja-ma-su is a man's name, the verb of a sentence name without its god, as in Yaʿmus-ʾEl at Mari. Its ʿ goes unwritten, ma carries the stem's own a and su the nominative -u, as in Linear A JA-SA-MU 'he hears'.
+Face c of the Knossos bar CHIC_057, X ja-ma-su 20, with 054 in italics, as doubtful (HM 1288; CHIC 1996, 110); face d, si\*-te\*-wa\* 'the sum' 50, is the sum of the three faces before it. Booked like ʿIṣṣūr on face b, ja-ma-su is a man's name, the verb of a sentence name without its god, as in Yaʿmus-ʾEl at Mari. Its ʿ goes unwritten, ma carries the stem's own a and su the nominative -u, as in Linear A JA-SA-MU 'he hears'.
 
 <!-- END kaphtor:record -->

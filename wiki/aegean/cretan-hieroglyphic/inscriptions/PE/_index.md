@@ -2,7 +2,7 @@
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/PE
 desc: "Cretan Hieroglyphic inscriptions from Petras."
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-17T16:29:54Z
 ---
 
 # wiki/aegean/cretan-hieroglyphic/inscriptions/PE
@@ -81,11 +81,11 @@ updated: 2026-12-07T22:45:49Z
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_I_1_x_001|PE_I_1_x_001]]: Cretan Hieroglyphic inscription PE_I_1_x_001 (Crescent? nodule (I 1/?, seal impression PE 017)), Petras (Archive, Square Ξ), MM IIB.
 
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_S_1_1_001|PE_S_1_1_001]]: Cretan Hieroglyphic inscription PE_S_1_1_001 (Petschaft stamp seal (S 1/1)), Petras (House Tomb 2), MM II.
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_S_1_1_001|PE_S_1_1_001]]: Cretan Hieroglyphic inscription PE_S_1_1_001 (Petschaft stamp seal (S 1/1)), Petras (House Tomb 4, Area 3), MM II.
 
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_S_1_1_002|PE_S_1_1_002]]: Cretan Hieroglyphic inscription PE_S_1_1_002 (Seal (PTSK15.2079) with oval base in pink-orange carnelian, 'foliate back seal' category. Found summer 2015 by Tsipop…), Petras, date unspecified.
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_S_1_1_002|PE_S_1_1_002]]: Cretan Hieroglyphic inscription PE_S_1_1_002 (Foliate-back stamp seal (S 1/1, PTSK15.2079)), Petras (Kephala hill, House Tomb 8), MM II.
 
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_S_1_3_001|PE_S_1_3_001]]: Cretan Hieroglyphic inscription PE_S_1_3_001 (Three-sided prism (S 1/3)), Petras (Kephala hill, House Tomb 10, Room 1), MM II.
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_S_1_3_001|PE_S_1_3_001]]: Cretan Hieroglyphic inscription PE_S_1_3_001 (Three-sided prism (S 1/3)), Petras (Kephala hill, House Tomb 10, Room 2), MM II.
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_S_1_3_002|PE_S_1_3_002]]: Cretan Hieroglyphic inscription PE_S_1_3_002 (Three-sided prism (S 1/3)), Petras (Kephala hill, House Tombs, Nov. 2014 flotation), MM II.
 

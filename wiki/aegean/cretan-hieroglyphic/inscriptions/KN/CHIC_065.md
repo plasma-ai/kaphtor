@@ -59,7 +59,7 @@ updated: 2026-12-16T17:26:12Z
 | Focus sequence | a: X 072-049-071-050-005-063 1 X 047-053 1 \| b: X 092-031 1 \| c–d: \*156 VIN, \*155 FIC, \*158 CROC, fractions Λ/Δ/Θ |
 | Words | PA\*-TA\*-\[071\]-TI\*-Ṯ-KO\* 1, KA-SE\* 1, RU\*-RE 1, \*161 300, \*156 2 Λ, PA\*-TA\* 1, \*155 ΔΘ |
 | Gloss | pa\*-ta\*-\[071\]-ti\*-ṯ-ko\* 1 · cup, goblet (ka-se\*, kās) 1 ‖ Reuel (ru\*-re, Ruʿ-ʾil PN) 1 · a-qualified oil (\*161) ⅛ + oil (\*161) 300 · calf (\*152) 1 ‖ WINE (\*156) 2½ · \*180 32 · calf (\*152) 1 · … pomegranates? (\*178, \*rummān-) ¼ ‖ piece of bread (pa\*-ta\*, patt-) 1 · SAFFRON (\*158) ¼ · \*167 (061+072?) ⅛ · FIGS (\*155) ⅜ |
-| Notes | Knossos bar (HM 1294+1300; CHIC 1996, 119). The second sign of ka-se\*, 053, is drawn as a spouted jug. CHIC notes that X 092-031 1 on b is written leftward, perhaps over an erasure, and that the Δ of c is cut on face d. Its fractions are read Λ (304) ½, Δ (302) ¼ and Θ (303) ⅛. |
+| Notes | Knossos bar (HM 1294+1300; CHIC 1996, 119). The second sign of ka-se\*, 053, is drawn as a spouted jug. CHIC notes that X 092-031 1 on b is written leftward, perhaps over an erasure, and that the Δ of c is cut on face d. Its fractions are read Λ (304) ½, Δ (302) ¼ and Θ (303) ⅛. CHIC prints every logogram but the two \*152 in italics, as doubtful. |
 
 ## Lexicon entries attested
 

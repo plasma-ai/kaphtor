@@ -43,7 +43,7 @@ updated: 2026-12-10T16:50:26Z
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
 | a | `044-005` | unmarked | signs |  |
-| b | `044-025-049 &gt;&lt;` | boustrophedon_or_rtl | signs |  |
+| b | `044-025-049 &gt;&lt;` | either_way | signs |  |
 | c | `044-049` | unmarked | signs |  |
 
 ## Signs attested

@@ -61,6 +61,6 @@ updated: 2026-12-13T14:34:21Z
 
 ## Notes
 
-Sole legend of the Malia Quartier Mu medallion CHIC_072, face a, with face b blank; the editors dot the last sign and find 030 "moins vraisemblable" (CHIC 1996, 129). SI writes ṣi, as in Linear A MA-SI-DU maṣīdu, and TE the feminine -t of ṣiyyâ. Rival: šīt 'remnant', Eblaite GÍN.IR = si-tum /Siyt/ (Sanmartín GlOS 2, 269), of Akkadian šêtu 'to remain, be left over' (AHw 1221).
+Sole legend of the Malia Quartier Mu medallion CHIC_072, face a, with face b blank; the editors print the last sign in italics, as doubtful, and find 030 "moins vraisemblable" (CHIC 1996, 129). SI writes ṣi, as in Linear A MA-SI-DU maṣīdu, and TE the feminine -t of ṣiyyâ. Rival: šīt 'remnant', Eblaite GÍN.IR = si-tum /Siyt/ (Sanmartín GlOS 2, 269), of Akkadian šêtu 'to remain, be left over' (AHw 1221).
 
 <!-- END kaphtor:record -->

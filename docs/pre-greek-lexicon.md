@@ -5,7 +5,7 @@ desc: "How the Pre-Greek lexicon is compiled: its sources, the folding of headwo
 tags: [docs, pre-greek, semitic-roots]
 authors: "di Mino"
 created: 2026-11-06T23:22:00Z
-updated: 2026-11-27T22:39:43Z
+updated: 2026-12-12T03:36:00Z
 ---
 
 # The Pre-Greek Lexicon
@@ -13,6 +13,8 @@ updated: 2026-11-27T22:39:43Z
 [[docs/_index|..]]
 
 `pregreek_lexicon.json` ([[data/pre-greek/pregreek_lexicon|pregreek_lexicon]]) holds one record per Greek word that a scholarly work classes as Pre-Greek, as a substrate word or as an early Semitic loan. It is compiled from the works' indexes and lexica: each work is a lane with its own verdict, joined to the others by the word's folded headword, and no field sums the lanes into one verdict. Every record carries `review_status: machine_compiled` until a person reviews it. The record wiki gives each word a page in [[wiki/pre-greek/_index|wiki/pre-greek/]], built by `tools/views/pregreek.py`.
+
+Keeping each scholarly lane separate rather than treating Beekes (2014) as a unitary non-Indo-European substrate reflects independent comparative critiques. Merlin and Pisaniello (2025, 248–271) argue that Beekes's consonant and vowel alternations behave as non-unitary loanword-adaptation variants, that his 135 suffixes lack cohesive semantics, that over 1,000 postulated substrate loans invert typical superstrate-to-substrate borrowing directionality, and that only four Beekes entries show formal Anatolian matches (`καρύκη`, `κηφήν`, `κυδώνια`, `τολύπη`), while Linear B `ku-mi-no` ("cumin") and `ki-to` ("chiton") represent direct Semitic borrowings without Anatolian mediation (p. 269 n. 54). Testing each headword symmetrically across Pre-Greek, Semitic, Anatolian, Egyptian, and internal-Greek lanes keeps those competing hypotheses separable.
 
 ## Sources
 

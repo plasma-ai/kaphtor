@@ -9,7 +9,7 @@ site: "Malia"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-11T18:21:04Z
+updated: 2026-12-16T21:18:11Z
 ---
 
 # CHIC_187—Round stamp seal #187
@@ -43,11 +43,17 @@ updated: 2026-12-11T18:21:04Z
 
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
-| α | `053-008 &gt;&lt;` | boustrophedon_or_rtl | signs |  |
+| α | `053-008 &gt;&lt;` | either_way | signs |  |
 
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_053|CH_053]] (one-handled spouted jug), [[wiki/aegean/cretan-hieroglyphic/signs/CH_008|CH_008]] (hand).
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/SE_I\|SE\*-I\*]] | `053-008` | Tier 0 (UNASSIGNED) | unassigned legend of the round signet CHIC_187 from Malia |
 
 ## Source
 

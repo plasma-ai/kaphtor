@@ -940,7 +940,7 @@
           "value": "ma"
         },
         {
-          "source": "Gordon 1966 (gordon_values_2026_07_03 below)",
+          "source": "Gordon 1966, §166, p. 40",
           "ab": "AB80",
           "value": "ma"
         }
@@ -1457,48 +1457,5 @@
         }
       ]
     }
-  ],
-  "phase6_regrade": {
-    "date": "2026-07-03",
-    "method": "Goal 26 Phase 6: CH intermediary re-graded on corpus chain verdicts",
-    "translation_attempt_ceiling": "EXPLORATORY — unchanged and not negotiable (single document, information-theoretic limit)"
-  },
-  "gordon_values_2026_07_03": {
-    "source": "Gordon, Evidence for the Minoan Language (1966) ch. XIV + Plate XII; full review with citations at [working archive]",
-    "status": "RIVAL/ALTERNATIVE INPUT — acrophonic derivations, never battery-validated; EXPLORATORY ceiling applies",
-    "proposed_mapping": [
-      {
-        "pd_sign": 29,
-        "pd_name_ours": "CAT",
-        "gordon_name": "LIONESS",
-        "value": "ma",
-        "basis": "Egyptian m'it 'lioness' acrophone; Gordon: 'The profile LIONESS head turns out to correspond to the Linear A ma-sign'",
-        "mapping_confidence": "PROPOSED — PD 29 is the only feline head in the 45-sign inventory; identification unverified against plates",
-        "note": "Method-convergent with our CH 054=ma (cat-face via Egyptian mjw) — see [working archive]"
-      }
-    ],
-    "unmapped_values": [
-      {
-        "gordon_name": "MOUTH",
-        "value": "pe",
-        "basis": "Heb. pe 'mouth'"
-      },
-      {
-        "gordon_name": "CORNER",
-        "value": "pi/bi",
-        "basis": "Heb. pinnā 'corner'"
-      },
-      {
-        "gordon_name": "BREAST",
-        "value": "ha",
-        "basis": "EML §174 grid"
-      },
-      {
-        "gordon_name": "HOUSE",
-        "value": "ba/pa",
-        "basis": "Sem. bayt 'house'; carries Gordon's pa-i-to 'Phaistos' toponym attempt"
-      }
-    ],
-    "variance_note": "BOAT/SHIP (PD 25): Gordon gives su (sefina, EML) but si (sipinatu) in Ugarit and Minoan Crete — internal variance. Duhoux and Davis pair PD 25 with LA *86 instead."
-  }
+  ]
 }

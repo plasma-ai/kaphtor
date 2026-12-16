@@ -43,7 +43,7 @@ updated: 2026-12-11T18:21:04Z
 
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
-| a | `008-053-017 0` | unmarked | signs |  |
+| a | `008-053-017 0` | ring | signs |  |
 
 ## Signs attested
 

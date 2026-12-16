@@ -42,7 +42,7 @@ updated: 2026-12-07T22:45:49Z
 
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
-| a | `051-092-092 &gt;&lt;` | boustrophedon_or_rtl | signs |  |
+| a | `051-092-092 &gt;&lt;` | either_way | signs |  |
 
 ## Signs attested
 

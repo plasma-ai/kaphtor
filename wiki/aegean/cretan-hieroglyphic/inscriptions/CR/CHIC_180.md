@@ -42,7 +42,7 @@ updated: 2026-12-07T22:45:49Z
 
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
-| α | `044-049-050-056 0` | unmarked | signs |  |
+| α | `044-049-050-056 0` | ring | signs |  |
 
 ## Signs attested
 

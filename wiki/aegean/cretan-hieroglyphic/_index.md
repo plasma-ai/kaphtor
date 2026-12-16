@@ -2,7 +2,7 @@
 name: wiki/aegean/cretan-hieroglyphic
 desc: "The Cretan Hieroglyphic reference layer: 129 sign pages with CHIC p. 17 labels and exact G-series PUA mappings, 397 CHIC and post-CHIC inscriptions, 133 lexicon entries, 76 tiered translations, and cross-linked indexes."
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-12T16:14:37Z
+updated: 2026-12-16T21:18:11Z
 ---
 
 # wiki/aegean/cretan-hieroglyphic
@@ -17,7 +17,7 @@ updated: 2026-12-12T16:14:37Z
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/_index|lexicon/]]: All 133 tiered Cretan Hieroglyphic lexicon entries (Tier 3 PROBABLE to Tier 0 UNASSIGNED controls), each cross-linked to component CH sign pages, CHIC/post-CHIC inscriptions, primary ANE sources, symmetric rivals, and verified Linear A parallels.
 
-[[wiki/aegean/cretan-hieroglyphic/lexicon_index|lexicon_index]]: All 165 tiered Cretan Hieroglyphic word-level lexicon entries (Tier 3 PROBABLE to Tier 0 UNASSIGNED controls), linked to sign, inscription, and Linear A pages.
+[[wiki/aegean/cretan-hieroglyphic/lexicon_index|lexicon_index]]: All 176 tiered Cretan Hieroglyphic word-level lexicon entries (Tier 3 PROBABLE to Tier 0 UNASSIGNED controls), linked to sign, inscription, and Linear A pages.
 
 [[wiki/aegean/cretan-hieroglyphic/sign_index|sign_index]]: All 129 Cretan Hieroglyphic signs with CHIC p. 17 labels, exact G-series PUA codepoints, corpus frequencies, and Linear A correspondences.
 

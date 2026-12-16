@@ -9,7 +9,11 @@
     "Del Freo 2024, Rapport 2016–2021 sur les textes en écriture hiéroglyphique crétoise, en linéaire A et en linéaire B",
     "Civitillo, Ferrara & Meissner (eds.) 2024, Cretan Hieroglyphic, Cambridge University Press",
     "Del Freo (2017), Rapport 2011-2015 sur les textes en écriture hiéroglyphique crétoise, en linéaire A et en linéaire B (Aegean Scripts, Incunabula Graeca 105, 3-30)",
-    "Krzyszkowska (2017), Further seals from the cemetery at Petras (MoDIA 21, 143-157)"
+    "Krzyszkowska (2017), Further seals from the cemetery at Petras (MoDIA 21, 143-157)",
+    "Knappett, Pomadère et al. 2017, Deux dépôts MM IIA du secteur Pi à Malia (BCH 141.2, 485–552, DOI 10.4000/bch.560)",
+    "Alberti, Dionisio & Jasink (eds.) 2025, Meaningful Practices (Firenze University Press, DOI 10.36253/979-12-215-0765-2)",
+    "Santamaría 2025, A Social Network Approach to Cretan Hieroglyphic Seals (Classical Continuum, DOI 10.71160/CASU3920)",
+    "16th International Colloquium on Mycenaean Studies: Book of Abstracts (Madrid, 2025)"
   ],
   "records": [
     {
@@ -44,7 +48,7 @@
       ],
       "combined_reading": "A-SA-SA-RA-NE",
       "la_parallel": "A-SA-SA-RA-ME (Linear A libation tables, LM period)",
-      "significance": "Earliest recurring formulaic inscription on Crete, pairing 042-019 (a-sa) and 019-095-052 (sa-ra-ne) across nine CHIC carriers (#179, #202, #203, #205, #251, #252, #292, #313, #315) plus post-CHIC Bougada Metochi KN S (4/4) 01 and Phourni bone cylinder CMS II,1 392.",
+      "significance": "Earliest recurring formulaic inscription on Crete, in which 042-019 (a-sa) and 019-095-052 (sa-ra-ne) appear together across nine CHIC carriers (#179, #202, #203, #205, #251, #252, #292, #313, #315) plus post-CHIC Bougada Metochi KN S (4/4) 01 and Phourni bone cylinder CMS II,1 392.",
       "scholarly_debate": "CHIC classifies the formula as early Cretan Hieroglyphic, whereas Olivier, Decorte, and Ferrara also discuss a transitional 'Archanes script' stage. All four constituent signs (019, 042, 052, 095) recur outside the two-word formula, though 095 is concentrated in Prepalatial/early Protopalatial seal legends.",
       "source": "CHIC 1996; Civitillo, Ferrara & Meissner 2024",
       "transcription_confidence": "HIGH",
@@ -135,7 +139,7 @@
       "museum": "HM X2416",
       "dimensions": "24.1 cm length; inscribed zone 65.83-66.55 x 22.55 mm",
       "layout": "One face above shaft-hole; 3 parallel vertical columns (6 + 6 + 3 = 15 signs), read top-to-bottom, left-to-right; 1 overdot above the top sign of each column (confirmed by 2010 HM microscopic conservation, Flouda 2015, 51).",
-      "pd_hoard_control_note": "Hoard-mates AR Zf 1-2 (I-DA-MA-TE, with the I-X ~ X alternation in all four cases across regions) support treating AA01 = PD 02 as prothetic i- or a [HEAD] determinative. Set aside PD 02 on the Phaistos Disc, and PD 12 = qe rises among the best positional fits to Linear A, with PD 12 = ka, the value of CH 047, close behind; PD 02 and PD 08 together come twice as close to Linear A I. Discourse control: HM X2416 (AA01 = PD 02 three times, and AA02 mirrored at Col 1 #2 and Col 3 #15 in a ring frame) and MM IIB Phaistos PH 6 (the A-RI refrain twice) are the only two Cretan objects that repeat and refrain as the Disc does (the spiral Linear A objects KN Zf 13 and KN Zc 6-7 repeat no word). Cross-corpus LA + Semitic audit (56 QE tokens; Tropper UG §§89.4-5, pp. 835-836; §41.221.3-4, pp. 220-221): Semitic lacks a uvular /q/ affix (LA QE resolves as radical -q or accounting +QE; KN Za 17 left-broken ]-JA-QE ·; THE Zg 16 sole non-ledger residual; KTU 4.63 equates Ug. qlʿ = RS Akk. KUŠ kà-ba-bu)."
+      "pd_hoard_control_note": "Hoard-mates AR Zf 1-2 (I-DA-MA-TE, with the I-X ~ X alternation in all four cases across regions) support treating AA01 = PD 02 as prothetic i- or a [HEAD] determinative. Set aside PD 02 on the Phaistos Disc, and PD 12 = qe rises among the best positional fits to Linear A, with PD 12 = ka, the value of CH 047, close behind; PD 02 and PD 08 together come twice as close to Linear A I. Discourse control: HM X2416 (AA01 = PD 02 three times, and AA02 mirrored at Col 1 #2 and Col 3 #15 in a ring frame) and MM IIB Phaistos PH 6 (the A-RI refrain twice) are the only two Cretan objects that repeat and refrain as the Disc does (the spiral Linear A objects KN Zf 13 and KN Zc 6-7 repeat no word). Weighed against Linear A and Semitic (56 QE tokens; Tropper UG §§89.4-5, pp. 835-836; §41.221.3-4, pp. 220-221): Semitic lacks a uvular /q/ affix (LA QE resolves as radical -q or accounting +QE; KN Za 17 left-broken ]-JA-QE ·; THE Zg 16 sole non-ledger residual; KTU 4.63 equates Ug. qlʿ = RS Akk. KUŠ kà-ba-bu)."
     },
     {
       "id": "CHIC_001",
@@ -392,7 +396,7 @@
         {
           "face": "gamma",
           "sequence": "]047-092[ ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         },
@@ -611,7 +615,7 @@
         {
           "face": "gamma",
           "sequence": "]065-063 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         },
@@ -882,7 +886,7 @@
         {
           "face": "gamma",
           "sequence": "]•-038[ ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         },
@@ -937,7 +941,7 @@
         {
           "face": "gamma",
           "sequence": "]011-056[ ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         },
@@ -991,7 +995,7 @@
         {
           "face": "gamma",
           "sequence": "049-056-• ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         },
@@ -1155,7 +1159,7 @@
         {
           "face": "gamma",
           "sequence": "025-046 ⟦•⟧[ ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "low"
         },
@@ -1205,7 +1209,7 @@
         {
           "face": "beta",
           "sequence": "]•-078 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         },
@@ -1219,7 +1223,7 @@
         {
           "face": "delta",
           "sequence": "]047 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -1488,14 +1492,14 @@
         {
           "face": "gamma",
           "sequence": "]•-038-011 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         },
         {
           "face": "delta",
           "sequence": "]038 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -1652,7 +1656,7 @@
         {
           "face": "gamma",
           "sequence": "]062-019-061 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         },
@@ -1700,7 +1704,7 @@
         {
           "face": "beta",
           "sequence": "]042 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "low"
         },
@@ -1714,7 +1718,7 @@
         {
           "face": "delta",
           "sequence": "]019-055 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "low"
         }
@@ -1860,7 +1864,7 @@
         {
           "face": "a",
           "sequence": "]050-019-038-•[ ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "low"
         },
@@ -1935,14 +1939,14 @@
         {
           "face": "a",
           "sequence": "]•-042-061 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         },
         {
           "face": "b",
           "sequence": "]086[ ]042 40 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -2296,7 +2300,7 @@
         {
           "face": "alpha",
           "sequence": "]038-010-068 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         },
@@ -2376,7 +2380,7 @@
         {
           "face": "alpha",
           "sequence": "049-019-023 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         },
@@ -2843,14 +2847,14 @@
         {
           "face": "alpha",
           "sequence": "]033-018-070[ ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         },
         {
           "face": "beta",
           "sequence": "]070-058[ ]10[ ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "low"
         },
@@ -3349,7 +3353,7 @@
         {
           "face": "a1",
           "sequence": "]006-057-092 | 105[ ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "low"
         },
@@ -3363,7 +3367,7 @@
         {
           "face": "b1",
           "sequence": "]057-053 20[ ]|[ ]049-061 20[ ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "low"
         },
@@ -3391,7 +3395,7 @@
         {
           "face": "d2",
           "sequence": "]053-006[ ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -3687,14 +3691,14 @@
         {
           "face": "r.1",
           "sequence": "]•-073-•[ ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         },
         {
           "face": "r.2",
           "sequence": "]073-070[ inf. mut. ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         },
@@ -3731,7 +3735,7 @@
         {
           "face": "alpha",
           "sequence": "042-034-007-040 0",
-          "direction": "unmarked",
+          "direction": "ring",
           "state": "signs",
           "reader_confidence": null
         }
@@ -3794,7 +3798,7 @@
         {
           "face": "alpha",
           "sequence": "011-038-029 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": null
         },
@@ -3835,7 +3839,7 @@
         {
           "face": "alpha",
           "sequence": "027-034-070 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": null
         },
@@ -3877,7 +3881,7 @@
         {
           "face": "alpha",
           "sequence": "042-070-060-044 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": null
         },
@@ -3914,7 +3918,7 @@
         {
           "face": "alpha",
           "sequence": "⟦•⟧ 060-009 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": null
         },
@@ -3954,7 +3958,7 @@
         {
           "face": "alpha",
           "sequence": "008-056-013 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": null
         },
@@ -3991,7 +3995,7 @@
         {
           "face": "alpha",
           "sequence": "031-055-081 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": null
         },
@@ -4031,7 +4035,7 @@
         {
           "face": "alpha",
           "sequence": "083-047-019-•[ ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": null
         },
@@ -4072,7 +4076,7 @@
         {
           "face": "alpha",
           "sequence": "068-077-015 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": null
         },
@@ -4113,7 +4117,7 @@
         {
           "face": "alpha",
           "sequence": "012-031-082 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": null
         },
@@ -4154,7 +4158,7 @@
         {
           "face": "alpha",
           "sequence": "028-070 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": null
         },
@@ -4194,7 +4198,7 @@
         {
           "face": "alpha",
           "sequence": "020-016-041 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": null
         },
@@ -4231,7 +4235,7 @@
         {
           "face": "alpha",
           "sequence": "030-034 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": null
         },
@@ -4576,14 +4580,14 @@
         {
           "face": "a",
           "sequence": "]061-080-032[ ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         },
         {
           "face": "b",
           "sequence": "]vac. | 053[ ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "mixed",
           "reader_confidence": "high"
         }
@@ -4887,7 +4891,7 @@
         {
           "face": "a",
           "sequence": "]049-060-•[ ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         },
@@ -4999,7 +5003,7 @@
         {
           "face": "a",
           "sequence": "028-041[ ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         },
@@ -5036,7 +5040,7 @@
         {
           "face": "a",
           "sequence": "]070-055-057-056[ ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         },
@@ -5554,14 +5558,14 @@
         {
           "face": "a",
           "sequence": "]•-070-007-•[ ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         },
         {
           "face": "b",
           "sequence": "]070-013-•[ ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         },
@@ -5575,7 +5579,7 @@
         {
           "face": "d",
           "sequence": "]•-•-057-023[ ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -5715,7 +5719,7 @@
         {
           "face": "a",
           "sequence": "]055-020[ ]011-040 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         },
@@ -6022,7 +6026,10 @@
       "source": "CHIC (Olivier & Godart 1996)",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
-      "material": "clay"
+      "material": "clay",
+      "provenance_notes": [
+        "Notti (Madrid 2025 abstract, pp. 90–91, pa-i-to / Rhadamanthys RTI/HDR autopsy) reopens CHIC #122 attribution between Cretan Hieroglyphic and Linear A under Consani's 'fluid boundaries' framework; Negri (2023, pp. 211–212) notes H 302 Δ ductus closer to Linear A 704 E than A 707 J (row 2 = row 1 + 5 units)."
+      ]
     },
     {
       "id": "CHIC_123",
@@ -6039,7 +6046,7 @@
         {
           "face": "a",
           "sequence": "092-058 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -6072,7 +6079,7 @@
         {
           "face": "a",
           "sequence": "X 040-029-029 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -6105,7 +6112,7 @@
         {
           "face": "a",
           "sequence": "042-052-034-045 0",
-          "direction": "unmarked",
+          "direction": "ring",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -6135,7 +6142,7 @@
         {
           "face": "a",
           "sequence": "X 036-047-009-056-062 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -6168,7 +6175,7 @@
         {
           "face": "a",
           "sequence": "062-040 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -6198,7 +6205,7 @@
         {
           "face": "a",
           "sequence": "008-053-017 0",
-          "direction": "unmarked",
+          "direction": "ring",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -6231,7 +6238,7 @@
         {
           "face": "a",
           "sequence": "042-040-049 0",
-          "direction": "unmarked",
+          "direction": "ring",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -6261,7 +6268,7 @@
         {
           "face": "a",
           "sequence": "052-054-038 0",
-          "direction": "unmarked",
+          "direction": "ring",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -6321,7 +6328,7 @@
         {
           "face": "a",
           "sequence": "X 008-056-070 0",
-          "direction": "unmarked",
+          "direction": "ring",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -6351,7 +6358,7 @@
         {
           "face": "a",
           "sequence": "070-028-041 0",
-          "direction": "unmarked",
+          "direction": "ring",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -6611,7 +6618,7 @@
         {
           "face": "a",
           "sequence": "063-031 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -6644,7 +6651,7 @@
         {
           "face": "a",
           "sequence": "018-039-005 0",
-          "direction": "unmarked",
+          "direction": "ring",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -6677,7 +6684,7 @@
         {
           "face": "a",
           "sequence": "042-• ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -6777,7 +6784,7 @@
         {
           "face": "a",
           "sequence": "011[ ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -6843,7 +6850,7 @@
         {
           "face": "a",
           "sequence": "011-038-016 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -6933,7 +6940,7 @@
         {
           "face": "alpha",
           "sequence": "042-053 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -6967,7 +6974,7 @@
         {
           "face": "alpha",
           "sequence": "054-044 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -6997,7 +7004,7 @@
         {
           "face": "alpha",
           "sequence": "054-•[ ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -7030,7 +7037,7 @@
         {
           "face": "alpha",
           "sequence": "042-038 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -7060,7 +7067,7 @@
         {
           "face": "alpha",
           "sequence": "054-010 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -7222,7 +7229,7 @@
         {
           "face": "alpha",
           "sequence": "]028-020-041 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -7322,7 +7329,7 @@
         {
           "face": "alpha",
           "sequence": "042-070-038 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -7356,7 +7363,7 @@
         {
           "face": "alpha",
           "sequence": "038-049-013-077 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -7457,7 +7464,7 @@
         {
           "face": "alpha",
           "sequence": "049-070-070 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -7490,7 +7497,7 @@
         {
           "face": "alpha",
           "sequence": "042-070[ ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -7593,7 +7600,7 @@
         {
           "face": "alpha",
           "sequence": "062-040 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -7623,7 +7630,7 @@
         {
           "face": "alpha",
           "sequence": "010-092-028 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -7723,7 +7730,7 @@
         {
           "face": "alpha",
           "sequence": "•-•-019-• ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -7819,7 +7826,7 @@
         {
           "face": "alpha",
           "sequence": "]042-049-050[ 0",
-          "direction": "unmarked",
+          "direction": "ring",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -7886,7 +7893,7 @@
         {
           "face": "α",
           "sequence": "044-049-050-056 0",
-          "direction": "unmarked",
+          "direction": "ring",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -7950,7 +7957,7 @@
         {
           "face": "α",
           "sequence": "056-025-029-011 0",
-          "direction": "unmarked",
+          "direction": "ring",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -7981,7 +7988,7 @@
         {
           "face": "α",
           "sequence": "X 038-070-011 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -8012,7 +8019,7 @@
         {
           "face": "α",
           "sequence": "X 044-013-070 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -8043,7 +8050,7 @@
         {
           "face": "α",
           "sequence": "X 070-056-057-011 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -8080,7 +8087,7 @@
         {
           "face": "α",
           "sequence": "X 028-061-049-047 0",
-          "direction": "unmarked",
+          "direction": "ring",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -8110,7 +8117,7 @@
         {
           "face": "α",
           "sequence": "053-008 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -8170,7 +8177,7 @@
         {
           "face": "α",
           "sequence": "]042-054[ ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -8200,7 +8207,7 @@
         {
           "face": "α",
           "sequence": "019-057-029 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -8260,7 +8267,7 @@
         {
           "face": "α",
           "sequence": "X 019-013-040 0",
-          "direction": "unmarked",
+          "direction": "ring",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -8290,7 +8297,7 @@
         {
           "face": "α",
           "sequence": "016-019-056 0",
-          "direction": "unmarked",
+          "direction": "ring",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -8445,7 +8452,7 @@
         {
           "face": "α",
           "sequence": "070-073 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -8475,7 +8482,7 @@
         {
           "face": "α",
           "sequence": "070[ ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -8508,7 +8515,7 @@
         {
           "face": "α",
           "sequence": "029-041-056-038-077 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -9240,7 +9247,7 @@
         {
           "face": "beta",
           "sequence": "042-019-070-009 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": null
         }
@@ -9308,7 +9315,7 @@
         {
           "face": "alpha",
           "sequence": "]042-038 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": null
         }
@@ -9341,7 +9348,7 @@
         {
           "face": "alpha",
           "sequence": "068-009-011 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": null
         }
@@ -9566,7 +9573,7 @@
         {
           "face": "alpha",
           "sequence": "]049 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": null
         }
@@ -9626,7 +9633,7 @@
         {
           "face": "alpha",
           "sequence": "017-050 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": null
         }
@@ -9779,7 +9786,7 @@
         {
           "face": "alpha",
           "sequence": "038-010-034 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": null
         }
@@ -9828,7 +9835,14 @@
       "source": "CHIC (Olivier & Godart 1996)",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
-      "material": "Calcédoine"
+      "material": "Calcédoine",
+      "scholarly_revisions": [
+        {
+          "source": "Santamaría 2025 (§96.iii); Civitillo 2023 (Cat. 3c)",
+          "flag_type": "sign_deletion_proposal",
+          "note": "Santamaría (2025, §96.iii) deletes CH 001 from the transcription of #240 (also classed as CHIC Cat. 3c iconic/emblematic sign beside formula by Civitillo 2023); CHIC sequence preserved unchanged."
+        }
+      ]
     },
     {
       "id": "CHIC_241",
@@ -9878,7 +9892,7 @@
         {
           "face": "alpha",
           "sequence": "056-059 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         },
@@ -9915,14 +9929,14 @@
         {
           "face": "beta",
           "sequence": "006-057-092 0",
-          "direction": "unmarked",
+          "direction": "ring",
           "state": "signs",
           "reader_confidence": "high"
         },
         {
           "face": "gamma",
           "sequence": "057-023 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -10033,7 +10047,7 @@
         {
           "face": "beta",
           "sequence": "006-041 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -10226,7 +10240,7 @@
         {
           "face": "gamma",
           "sequence": "094-038 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "low"
         }
@@ -10407,7 +10421,7 @@
         {
           "face": "beta",
           "sequence": "X 028-049-042-031-056-036 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         },
@@ -10448,7 +10462,7 @@
         {
           "face": "alpha-beta-gamma",
           "sequence": "038-043-049 0",
-          "direction": "unmarked",
+          "direction": "ring",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -10888,7 +10902,7 @@
         {
           "face": "b",
           "sequence": "044-025-049 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         },
@@ -10952,7 +10966,14 @@
       "source": "CHIC (Olivier & Godart 1996)",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
-      "material": "Agate jaune"
+      "material": "Agate jaune",
+      "scholarly_revisions": [
+        {
+          "source": "Santamaría 2025 (§96.ii)",
+          "flag_type": "tete_beche_non_writing_face",
+          "note": "Santamaría (2025, §96.ii) treats face alpha (#267a) as a tête-bêche motif unlikely to constitute writing, reducing inscribed sequences from 3 to 2; CHIC sequence preserved unchanged."
+        }
+      ]
     },
     {
       "id": "CHIC_268",
@@ -10983,7 +11004,7 @@
         {
           "face": "gamma",
           "sequence": "006-070 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -11044,7 +11065,14 @@
       "source": "CHIC (Olivier & Godart 1996)",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
-      "material": "Calcédoine"
+      "material": "Calcédoine",
+      "scholarly_revisions": [
+        {
+          "source": "Santamaría 2025 (§96.ii)",
+          "flag_type": "tete_beche_non_writing_face",
+          "note": "Santamaría (2025, §96.ii) treats face beta (#269b) as a tête-bêche motif unlikely to constitute writing, reducing inscribed sequences from 3 to 2; CHIC sequence preserved unchanged."
+        }
+      ]
     },
     {
       "id": "CHIC_270",
@@ -11061,7 +11089,7 @@
         {
           "face": "alpha",
           "sequence": "070-038 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         },
@@ -11075,7 +11103,7 @@
         {
           "face": "gamma",
           "sequence": "038-031-010-061 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -11109,21 +11137,21 @@
         {
           "face": "alpha",
           "sequence": "012-016-062-018 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         },
         {
           "face": "beta",
           "sequence": "041-031-011 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         },
         {
           "face": "gamma",
           "sequence": "060-044-056 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -11136,7 +11164,15 @@
       "source": "CHIC (Olivier & Godart 1996)",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
-      "material": "Stéatite vert olive"
+      "material": "Stéatite vert olive",
+      "scholarly_revisions": [
+        {
+          "source": "Santamaría 2023; 2025 (§86)",
+          "flag_type": "pseudo_writing_or_trial_piece",
+          "note": "Santamaría (2023; 2025 §86) flags #271 as probable pseudo-writing or a trial piece based on palaeographic features and SNA left-edge outlier position; CHIC sequence preserved unchanged."
+        }
+      ],
+      "authenticity_or_script_caveat": "Probable pseudo-writing or trial piece (Santamaría 2023; 2025 §86)"
     },
     {
       "id": "CHIC_272",
@@ -11167,7 +11203,7 @@
         {
           "face": "gamma",
           "sequence": "X 068-010-011-020 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -11203,21 +11239,21 @@
         {
           "face": "alpha",
           "sequence": "X 054-005-050 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         },
         {
           "face": "beta",
           "sequence": "019-031-061 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         },
         {
           "face": "gamma",
           "sequence": "X 070-005-050 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -11313,7 +11349,7 @@
         {
           "face": "c",
           "sequence": "014-•[ ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -11343,21 +11379,21 @@
         {
           "face": "alpha",
           "sequence": "042-038 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         },
         {
           "face": "beta",
           "sequence": "031-006-034 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         },
         {
           "face": "gamma",
           "sequence": "005-044-049 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -11398,7 +11434,7 @@
         {
           "face": "beta",
           "sequence": "092-019-013 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         },
@@ -11456,6 +11492,13 @@
       "provenance_uncertain": true,
       "apparatus": [
         "γ {065}: cf. #158 et #174."
+      ],
+      "scholarly_revisions": [
+        {
+          "source": "Santamaría 2025 (§96.iii); Civitillo 2023 (Cat. 3c aniconic spacer)",
+          "flag_type": "sign_deletion_proposal",
+          "note": "Santamaría (2025, §96.iii) deletes CH 065 from #278 (also CHIC apparatus γ {065} and Civitillo 2023 Cat. 3c aniconic graphic spacer); CHIC sequence preserved unchanged."
+        }
       ]
     },
     {
@@ -11504,7 +11547,7 @@
         {
           "face": "alpha",
           "sequence": "042-028-005 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -11564,7 +11607,7 @@
         {
           "face": "alpha",
           "sequence": "008-019-036 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -11687,7 +11730,7 @@
         {
           "face": "beta",
           "sequence": "]044-049[ ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -11725,7 +11768,7 @@
         {
           "face": "beta",
           "sequence": "047-070 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -11765,7 +11808,7 @@
         {
           "face": "beta",
           "sequence": "070-061-069 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         },
@@ -11847,21 +11890,21 @@
         {
           "face": "beta",
           "sequence": "]•-•-•-056-011-• ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "low"
         },
         {
           "face": "gamma",
           "sequence": "]•-092-056-034-•[ ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "low"
         },
         {
           "face": "delta",
           "sequence": "]•-062[ ]034-010[ ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "low"
         }
@@ -11909,7 +11952,7 @@
         {
           "face": "delta",
           "sequence": "077-016-033 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -12043,7 +12086,7 @@
         {
           "face": "alpha",
           "sequence": "077-038 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         },
@@ -12125,7 +12168,7 @@
         {
           "face": "delta",
           "sequence": "092-057 (•?) 034 (•?) 016-056 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -12143,7 +12186,10 @@
         "À propos de la « lecture » du document, voyez ci-dessus p. 15."
       ],
       "museum_superseded": "HM 8915",
-      "museum_audit_note": "Corrected from 'HM 8915' to 'NMA 8915' (National Archaeological Museum, Athens) per CHIC p. 283 and Civitillo, Ferrara & Meissner 2024 p. 87 ('NAM II 8915')."
+      "museum_audit_note": "Corrected from 'HM 8915' to 'NMA 8915' (National Archaeological Museum, Athens) per CHIC p. 283 and Civitillo, Ferrara & Meissner 2024 p. 87 ('NAM II 8915').",
+      "provenance_notes": [
+        "Jasink (2025, in Alberti, Dionisio & Jasink eds., pp. 109–122) interprets this 3.95 cm elongated white steatite 4-sided prism as a non-bureaucratic luxury pendant/mirabile with display inscription, and identifies CH 057 on face beta as Evans No. 27 'plough' rather than No. 28 'sistrum' (p. 119 n. 36)."
+      ]
     },
     {
       "id": "CHIC_295",
@@ -12215,14 +12261,14 @@
         {
           "face": "alpha",
           "sequence": "028-007-018 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         },
         {
           "face": "beta",
           "sequence": "053-038-039 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         },
@@ -12266,21 +12312,21 @@
         {
           "face": "alpha",
           "sequence": "050-019 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         },
         {
           "face": "beta",
           "sequence": "038-008 | 036-010 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         },
         {
           "face": "gamma",
           "sequence": "011-056 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         },
@@ -12446,7 +12492,7 @@
         {
           "face": "delta",
           "sequence": "014-050 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -12533,7 +12579,7 @@
         {
           "face": "alpha",
           "sequence": "057-034-044-049 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         },
@@ -12547,7 +12593,7 @@
         {
           "face": "gamma",
           "sequence": "006-062-012 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         },
@@ -12602,7 +12648,7 @@
         {
           "face": "gamma",
           "sequence": "019-039-038-031 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         },
@@ -12644,28 +12690,28 @@
         {
           "face": "alpha",
           "sequence": "039-013 {!} ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         },
         {
           "face": "beta",
           "sequence": "036-013 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         },
         {
           "face": "gamma",
           "sequence": "011-010 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         },
         {
           "face": "delta",
           "sequence": "076-013-031 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -12697,7 +12743,7 @@
         {
           "face": "alpha",
           "sequence": "042-066-016-062 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         },
@@ -12750,28 +12796,28 @@
         {
           "face": "alpha",
           "sequence": "052-050-054 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         },
         {
           "face": "beta",
           "sequence": "036-038-076 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         },
         {
           "face": "gamma",
           "sequence": "039-056-014 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         },
         {
           "face": "delta",
           "sequence": "057-018-050 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -12821,14 +12867,14 @@
         {
           "face": "gamma",
           "sequence": "070-031-056 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         },
         {
           "face": "delta",
           "sequence": "X 041-031-044 X ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -12869,7 +12915,7 @@
         {
           "face": "beta",
           "sequence": "034-007 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         },
@@ -12972,7 +13018,7 @@
         {
           "face": "beta",
           "sequence": "017-050 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         },
@@ -12986,7 +13032,7 @@
         {
           "face": "delta",
           "sequence": "042-038 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -13088,7 +13134,7 @@
         {
           "face": "gamma",
           "sequence": "047-049-013 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         },
@@ -13240,7 +13286,10 @@
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Agate veinée",
-      "epigraphic_note": "CHIC p. 291 (#314 NEAPOLIS S (8/8) 01): δ X 046-{!}-044, a non-script motif between 046 and 044; η1 044-049 and η2 018-043, with 018 in italics; θ1 018-043 and θ2 <044>-005, the 044 supplied."
+      "epigraphic_note": "CHIC p. 291 (#314 NEAPOLIS S (8/8) 01): δ X 046-{!}-044, a non-script motif between 046 and 044; η1 044-049 and η2 018-043, with 018 in italics; θ1 018-043 and θ2 <044>-005, the 044 supplied.",
+      "provenance_notes": [
+        "Jasink (2025, in Alberti, Dionisio & Jasink eds., pp. 109–122) interprets this 8-sided sardonyx prism (CMS VI 102, Neapolis) as a non-bureaucratic display pendant; re-integrates omitted motifs (309 spiral on beta between 044 and 049; seated bird/duck SM 80 on delta between 046 and 044; eye variant on theta) and questions CH 018 on eta (proposing 017 or 014) and CH 034 on alpha (proposing 077 or Evans No. 4)."
+      ]
     },
     {
       "id": "CHIC_315",
@@ -13331,7 +13380,7 @@
         {
           "face": "a",
           "sequence": "042-057-010-034-028-093-065 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -13366,7 +13415,7 @@
         {
           "face": "a",
           "sequence": "051-092-092 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -13400,7 +13449,7 @@
         {
           "face": "a",
           "sequence": "]088-087-070-027 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -13464,7 +13513,7 @@
         {
           "face": "a",
           "sequence": "]056-070 ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
@@ -13660,7 +13709,7 @@
       "edition_ref": null,
       "museum": "HM —",
       "cms_ref": null,
-      "page_ref": 311,
+      "page_ref": 317,
       "source": "CHIC (Olivier & Godart 1996)",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
@@ -13748,7 +13797,7 @@
         {
           "face": "a",
           "sequence": "]029-064-•[ ><",
-          "direction": "boustrophedon_or_rtl",
+          "direction": "either_way",
           "state": "signs",
           "reader_confidence": null
         }
@@ -14496,15 +14545,16 @@
           "raw_transcription": "023-025-003̣"
         }
       ],
-      "source": "Pomadère 2009, 637 Fig. 4; Del Freo 2017, 6; Del Freo 2024, 90; Younger Wayback (preliminary)",
+      "source": "Pomadère 2009, BCH 133, p. 636 Fig. 5; Knappett, Pomadère et al. 2017, BCH 141.2, p. 487 & n. 4; Del Freo 2017, 6; Del Freo 2024, 90; Younger Wayback (preliminary)",
       "review_status": "SOURCE_BACKED",
       "reconciliation": {},
       "site": "Malia, Town (Building Π, Court 25)",
       "material": "clay",
-      "date": "Protopalatial",
-      "publication": "Pomadère 2009, 637 Fig. 4 (full edition forthcoming in BCH)",
+      "date": "Protopalatial (MM IIA–IIB, Sector Pi Espace 25)",
+      "publication": "Pomadère 2009, BCH 133, p. 636 Fig. 5; Knappett et al. 2017, BCH 141.2, p. 487 n. 4 (full epigraphic edition forthcoming in BCH)",
       "provenance_notes": [
-        "Vessel fragment (inv. 5076.12) with three signs incised before firing, excavated in 2008 by M. Pomadère in Building Π, Court 25 (Quartier Delta, Protopalatial).",
+        "Vessel fragment (inv. 5076.12, US 5.076—same Protopalatial unit as Type 2a pink lime plaster 5.076.6) with three signs incised before firing, excavated in 2008 by M. Pomadère in the western part of Sector Pi, Espace 25 (open yard/court), alongside two massive secondary ceramic dumps (Dépotoirs 1–2, ~22,000 sherds) dated homogeneously to MM IIA (Knappett, Pomadère et al. 2017, BCH 141.2, p. 487 & n. 4, 524; Devolder & Caloi 2019, p. 22 n. 88).",
+        "Knappett & Pomadère (2017, p. 487) specify that TWO incised Cretan Hieroglyphic sherds ('deux tessons inscrits en hiéroglyphique') came from western Espace 25; the second sherd remains uncatalogued pending the BCH epigraphic edition.",
         "Repaired from earlier parser bug that read Younger's normalization column (TU-TE VIR3) instead of transnumeration 023-025-003 (with 003 underlined/uncertain).",
         "Excluded from default statistical counts (default_stats_excluded=true) because Del Freo (2017, 6; 2024, 90) notes the full epigraphic publication remains forthcoming in BCH."
       ]
@@ -18392,7 +18442,8 @@
       "reconciliation": {},
       "publication": "Kanta et al. 2022 (Kadmos); cf. Kanta 2019, 255 cat. no. 305",
       "provenance_notes": [
-        "Script attribution debated (CH vs Linear A). Four signs on face gamma may correspond to LA signs. Parallels: #206, #291, #292, #315. Anastasiadou 2016 and Godart 1999 argue for LA attribution of the Archanes formula."
+        "Script attribution debated (CH vs Linear A). Four signs on face gamma may correspond to LA signs. Parallels: #206, #291, #292, #315. Anastasiadou 2016 and Godart 1999 argue for LA attribution of the Archanes formula.",
+        "Civitillo (Madrid 2025 abstract, pp. 32–33) treats face gamma's 4 boxed signs as key evidence for genuine Cretan Hieroglyphic composite signs/ligatures, comparing an unpublished ivory 'scepter' with compartmentalized Linear A compounds from the same Knossos Cult Center (Anetaki plot)."
       ],
       "plate_verified_note": "Del Freo 2024 (Ariadne Suppl. 5, pp. 88–89; Kanta, Palaima & Perna 2022): face α splits into two Archanes registers (042-019 | 019-095-052); β/γ/δ hold isolated signs in ruled squares rather than hyphenated words.",
       "site": "Knossos"
@@ -18508,13 +18559,13 @@
           "raw_transcription": "β 077-051̣ ><"
         }
       ],
-      "source": "Krzyszkowska 2017, MoDIA 21, 149-151, Figs. 5-6; Del Freo 2017, 8; Del Freo 2024, 90",
+      "source": "Krzyszkowska 2017, MoDIA 21, pp. 149–151 & n. 33, Fig. 6; Tsipopoulou 2017, MoDIA 21, p. 91 n. 104; Del Freo 2017, 8; Del Freo 2024, 90",
       "review_status": "SOURCE_BACKED",
       "reconciliation": {},
-      "publication": "Krzyszkowska 2017, MoDIA 21, 149-151, Figs. 5-6 (P.TSK12/1249)",
+      "publication": "Krzyszkowska 2017, MoDIA 21, pp. 149–151 & n. 33, Fig. 6 (PTSK12.1249)",
       "provenance_notes": [
-        "Pale carnelian three-sided prism (2 inscribed faces) from Petras House Tomb 10, Room 1 (MM II).",
-        "Del Freo (2024, 90) confirms Krzyszkowska (2017, 149-151) retained verbatim the descriptions and transcriptions published in Del Freo (2017, 8). Sign 051 on face beta is italicized (uncertain) in Del Freo 2017, 8; primary plate inspection of MoDIA 21 Figs. 5-6 pending.", "Krzyszkowska (2017, 151) writes that face b 'seems to read 077-051', and gives 64 or 65 as alternative readings of the second sign (n. 33).",
+        "Pale carnelian (Mohs 7) three-sided prism (2 inscribed faces) from Petras House Tomb 10, Room 1, second bone cluster near bedrock with carinated cup, serpentine jug, and spondylus Petschaft PTSK12.602 (MM II; Tsipopoulou 2017, p. 91 n. 104). Engraved with undisguised solid and tubular rotary drills; assigned to Malia Workshop Subgroup (Anastasiadou 2025, p. 95 n. 14).",
+        "Primary MoDIA 21 text verified (pp. 149–151, Fig. 6): face alpha 044-036-018; face beta 077-051̣ ><, where Krzyszkowska (p. 151 n. 33, citing Hallager and Karnava) notes alternative readings 064 or 065 for the second sign; uninscribed face gamma depicts a pair of antithetical rams' heads resembling PTSK13.1485 face (a).",
         "Face alpha (044-036-018) anchors the unprovenanced formula on CHIC #255 alpha and #300 c to East Crete alongside PE S (1/3) 02."
       ],
       "site": "Petras (Kephala hill, House Tomb 10, Room 1)",
@@ -18576,15 +18627,15 @@
           "raw_transcription": "γ 041-025̣-065̣ ><"
         }
       ],
-      "source": "Krzyszkowska 2017, MoDIA 21, 149-151, Figs. 5-6; Del Freo 2017, 8 n. 31; Del Freo 2024, 90",
+      "source": "Krzyszkowska 2017, MoDIA 21, pp. 149–150 & n. 28, Fig. 5; Tsipopoulou 2017, MoDIA 21, p. 92 n. 113; Del Freo 2017, 8 n. 31; Del Freo 2024, 90",
       "review_status": "SOURCE_BACKED",
       "reconciliation": {},
-      "publication": "Krzyszkowska 2017, MoDIA 21, 149-151, Figs. 5-6 (P.TSK13/1485)",
+      "publication": "Krzyszkowska 2017, MoDIA 21, pp. 149–150 & n. 28, Fig. 5 (PTSK13.1485)",
       "provenance_notes": [
-        "Reddish-brown limestone ('pseudo-jasper') three-sided prism (1 inscribed face) from Petras House Tomb 10, Room 1 (MM II).",
-        "Del Freo (2017, 8 & n. 31; confirmed unchanged in Del Freo 2024, 90) italicizes both 025 and 065 as uncertain and notes alternative reading 041-025̣ >< if 065 is an expletive sign (CHIC 13-14). Primary plate inspection of MoDIA 21 Figs. 5-6 pending."
+        "Reddish-brown fine-grained limestone ('pseudo-jasper', Mohs 3–4) three-sided prism (1 inscribed face) from Petras House Tomb 10, Room 2, south end SE corner bone cluster (≥4 crania, gold ring, PTSK12.653, PTSK12.877, basin, two MM II conical cups; Tsipopoulou 2017, p. 92 n. 113; Krzyszkowska 2017, main text p. 149—note that Krzyszkowska's abstract p. 143 and Fig. 5 caption erroneously print 'Room 1').",
+        "Primary MoDIA 21 text verified (pp. 149–150, Fig. 5): hybrid manufacture—faces (a) frontal rams' heads and (b) four two-handled pots were cut with solid and tubular rotary drills, whereas face (c) hieroglyphic inscription 041-025̣-065̣ >< (065 explétif per CHIC pp. 13–14) was cut free-hand. Same workshop/hand as PTSK12.877 and Malia HM 2379 (p. 150 n. 28); Malia Workshop Subgroup (Anastasiadou 2025, p. 95 n. 14)."
       ],
-      "site": "Petras (Kephala hill, House Tomb 10, Room 1)",
+      "site": "Petras (Kephala hill, House Tomb 10, Room 2)",
       "material": "Reddish-brown limestone ('pseudo-jasper')",
       "date": "MM II"
     },
@@ -18648,16 +18699,17 @@
           "raw_transcription": "β X 044-036-018̣"
         }
       ],
-      "source": "Krzyszkowska 2017, MoDIA 21, 149-151, Figs. 5-6; Del Freo 2017, 8; Del Freo 2024, 90",
+      "source": "Krzyszkowska 2017, MoDIA 21, pp. 150–151, Fig. 5; Del Freo 2017, 8; Del Freo 2024, 90",
       "review_status": "SOURCE_BACKED",
       "reconciliation": {},
-      "publication": "Krzyszkowska 2017, MoDIA 21, 149-151, Figs. 5-6 (P.TSK14/2604)",
+      "publication": "Krzyszkowska 2017, MoDIA 21, pp. 150–151, Fig. 5 (PTSK14.2604)",
       "provenance_notes": [
-        "Reddish-brown limestone ('pseudo-jasper') three-sided prism (1 inscribed face) recovered in Nov. 2014 flotation from Petras House Tombs (MM II).",
-        "Del Freo (2017, 8; confirmed unchanged in Del Freo 2024, 90) italicizes final 018 as uncertain ('et, peut-être, aussi sur le sceau de Pétras PE S (1/3) 02'), yielding 3 certain + 1 uncertain attestations of 044-036-018 across #255 alpha, #300 c, PE S (2/3) 01 alpha, and PE S (1/3) 02 beta. Primary plate inspection of MoDIA 21 Figs. 5-6 pending."
+        "Pale buff to reddish-brown limestone ('pseudo-jasper') with creamy white vein, three-sided prism (1 inscribed face) recovered in Nov. 2014 flotation from Petras House Tombs (MM II); Malia Workshop Subgroup (Anastasiadou 2025, p. 95 n. 14).",
+        "Primary MoDIA 21 text verified (pp. 150–151, Fig. 5): face (b) X 044-036-018̣ (044 trowel, 036 throne on its side, probably 018 per Hallager; 3 certain + 1 uncertain attestations of 044-036-018 across #255 alpha, #300 c, PE S (2/3) 01 alpha, and PE S (1/3) 02 beta).",
+        "Uninscribed faces document icon-to-script fluidity (Krzyszkowska 2017, pp. 150–151): face (a) animal heads resembling CH syllabograms 011 and 016; face (c) seated males associated with CH 001 (explétif, cf. CHIC #041b, #240a, #310 beta, CMS II.8 33)."
       ],
       "site": "Petras (Kephala hill, House Tombs, Nov. 2014 flotation)",
-      "material": "Reddish-brown limestone ('pseudo-jasper')",
+      "material": "Pale buff to reddish-brown limestone ('pseudo-jasper') with creamy white vein",
       "date": "MM II"
     },
     {
@@ -18666,7 +18718,7 @@
       "post_chic_number": 49,
       "common_name": "PE S (1/1) 02",
       "label": "PE S (1/1) 02",
-      "object_type": "Seal (PTSK15.2079) with oval base in pink-orange carnelian, 'foliate back seal' category. Found summer 2015 by Tsipopoulou in the Protopalatial cemetery. Face divided by three horizontal lines; upper half inscribed with sequence 047-070, also attested on #286.beta (four-faced steatite prism, possibly from Malia, CMS III 1, no. 235).",
+      "object_type": "Foliate-back stamp seal (S 1/1, PTSK15.2079)",
       "site_code": "PE",
       "source_status": "TRANSCRIBED",
       "single_source": true,
@@ -18686,8 +18738,8 @@
         {
           "face": "a",
           "state": "signs",
-          "sequence": "047-070",
-          "raw_transcription": "047-070",
+          "sequence": "047-070 ><",
+          "raw_transcription": "047-070 ><",
           "tokens": [
             {
               "t": "sign",
@@ -18707,19 +18759,22 @@
       "sign_sequences": [
         {
           "face": "a",
-          "sequence": "047-070",
+          "sequence": "047-070 ><",
           "state": "signs",
-          "raw_transcription": "047-070"
+          "raw_transcription": "047-070 ><"
         }
       ],
-      "source": "Forthcoming edition announced by Krzyszkowska (2017, 154)",
+      "source": "Krzyszkowska 2017, MoDIA 21, p. 154 (Postscript item 3); Tsipopoulou 2017, MoDIA 21, p. 94 & n. 128; Del Freo 2024, 90",
       "review_status": "SOURCE_BACKED",
       "reconciliation": {},
-      "publication": "Forthcoming edition announced by Krzyszkowska (2017, 154)",
+      "publication": "Krzyszkowska 2017, MoDIA 21, p. 154 (Postscript); Tsipopoulou 2017, MoDIA 21, p. 94 n. 128 (full plate edition forthcoming)",
       "provenance_notes": [
-        "Unpublished at time of report. Transcription: 047-070."
+        "Vibrant orange-red carnelian foliate-back stamp seal (PTSK15.2079) excavated summer 2015 in Petras House Tomb 8 alongside rock-crystal Petschaft PTSK15.1692 and copper-alloy signet ring PTSK15.2088 (Tsipopoulou 2017, MoDIA 21, p. 94 & n. 128).",
+        "Flat oval base divided by three horizontal lines: upper register bears 047-070 >< (explicit bidirectional reading, previously attested once on CHIC #286 beta = CMS III 235a); lower register bears a radiating ornamental pattern (Krzyszkowska 2017, p. 154)."
       ],
-      "site": "Petras"
+      "site": "Petras (Kephala hill, House Tomb 8)",
+      "date": "MM II",
+      "material": "Vibrant orange-red carnelian"
     },
     {
       "id": "PE_I_1_3_001",
@@ -18869,7 +18924,7 @@
       "reconciliation": {},
       "publication": "Petrakos 2020, 56-57; Sapouna-Sakellaraki 2020, 320-323, Fig. 17, Pls. 21-22",
       "provenance_notes": [
-        "Attribution to CH or LA uncertain. Tripod sign form (without upper horizontal stroke) favors CH. Numeral system (circles for hundreds) parallels both CH (Malia Hieroglyphic Deposit) and early LA (Phaistos Vano 25, Malia, Knossos Temple Repositories). First archival inscription from Zominthos. Del Freo proposes classification ZO Hi 01."
+        "Attribution to CH or LA uncertain. Tripod sign form (without upper horizontal stroke) supports CH. Numeral system (circles for hundreds) parallels both CH (Malia Hieroglyphic Deposit) and early LA (Phaistos Vano 25, Malia, Knossos Temple Repositories). First archival inscription from Zominthos. Del Freo proposes classification ZO Hi 01."
       ],
       "site": "Zominthos"
     },
@@ -18940,7 +18995,7 @@
       "post_chic_number": 55,
       "common_name": "PE S (1/1) 01 (P.TSK06/145)",
       "label": "PE S (1/1) 01 (P.TSK06/145)",
-      "site": "Petras (House Tomb 2)",
+      "site": "Petras (House Tomb 4, Area 3)",
       "site_code": "PE",
       "object_type": "Petschaft stamp seal (S 1/1)",
       "material": "Green jasper",
@@ -18968,13 +19023,14 @@
           "raw_transcription": "X 077-016-033-049 (alt: X 016-049-077-033)"
         }
       ],
-      "source": "Krzyszkowska 2012, MoDIA 16, p. 150 n. 17 (P.TSK06/145; Del Freo designation PE S (1/1) 01)",
+      "source": "Krzyszkowska 2012, MoDIA 16, p. 150 n. 17; Krzyszkowska 2017, MoDIA 21, p. 151 n. 36; Tsipopoulou 2017, MoDIA 21, pp. 91, 94 (PTSK06.145 = Siteia Museum 13533; Del Freo PE S (1/1) 01)",
       "review_status": "SOURCE_BACKED",
-      "publication": "Krzyszkowska 2012, MoDIA 16, p. 150 n. 17 (P.TSK06/145; Del Freo designation PE S (1/1) 01)",
+      "publication": "Krzyszkowska 2012, MoDIA 16, p. 150 n. 17; Krzyszkowska 2017, MoDIA 21, p. 151 n. 36; Tsipopoulou 2017, MoDIA 21, pp. 91, 94 (PTSK06.145 = Siteia Museum 13533; Del Freo PE S (1/1) 01)",
       "provenance_notes": [
-        "Green jasper Petschaft from Petras cemetery House Tomb 2; base diam. ~1 cm with 4 crisp rotary-engraved signs.",
+        "Green jasper Petschaft (Siteia Museum 13533) from Petras cemetery House Tomb 4, Area 3 (~50 cm SE of north jamb of door to Room 1, with bone cluster and two bronze knives; Tsipopoulou 2017, MoDIA 21, pp. 91, 94; Krzyszkowska 2017, MoDIA 21, p. 151 n. 36—correcting earlier House Tomb 2 attribution). Base diam. ~1 cm with 4 crisp rotary-engraved signs; classified in Hieroglyphic Deposit Group (Anastasiadou 2025, p. 94 n. 8).",
         "Krzyszkowska 2012 p. 150 n. 17 gives two reading orders: X-016-049-077-033 or X-077-016-033-049; Karnava compares CHIC #290 (Siteia green jasper 4-sided prism, 077-016-033 ><), suggesting 077-016-033 as base word + 049 suffix."
-      ]
+      ],
+      "museum": "Siteia Museum 13533"
     },
     {
       "id": "PE_S_3_4_001",
@@ -19104,14 +19160,15 @@
           "raw_transcription": "031–021–061 ><"
         }
       ],
-      "source": "Krzyszkowska 2012, MoDIA 16, p. 152 nn. 30–31, Fig. 7 (P.TSK05/291)",
+      "source": "Krzyszkowska 2012, MoDIA 16, p. 152 nn. 30–31, Fig. 7; Krzyszkowska 2017, MoDIA 21, p. 151 n. 31, pp. 152–153 n. 47 (PTSK05.291 = Siteia Museum 13888)",
       "review_status": "SOURCE_BACKED",
-      "publication": "Krzyszkowska 2012, MoDIA 16, p. 152 nn. 30–31, Fig. 7 (P.TSK05/291)",
+      "publication": "Krzyszkowska 2012, MoDIA 16, p. 152 nn. 30–31, Fig. 7; Krzyszkowska 2017, MoDIA 21, p. 151 n. 31, pp. 152–153 n. 47 (PTSK05.291 = Siteia Museum 13888)",
       "provenance_notes": [
-        "Exquisite mottled claret-red & yellow jasper 4-sided prism (L. 1.85 cm) from Petras House Tomb 2 Room 3.",
-        "Face (a) depicts a robed female figure in a long pleated dress with tasseled waist girdle and bun/polos raising her hand toward an outsized spear (Krzyszkowska notes possible hieroglyphs 004 + 050).", "Civitillo (2023, 118–119) reads face (a) as 050-004 >< and asks whether 004 may be fully syllabic on seals, as on the bar CHIC #049 δ; Krzyszkowska (2017, 151 n. 31) classes 004 here as an explétif. Face (a) stays out of the sign sequences until one reading prevails.",
-        "Face (d) 031-021-061 >< (re-pi*-t*, 'the Lady', rbt) is the 4th attestation of CHIC #059 cB / #149 / #197, here on the same prism as the robed female figure on face (a). Face (c) 028-044-049 >< adds a hard-stone 028-initial seal token."
-      ]
+        "Mottled claret-red and yellow jasper 4-sided prism (L. 1.85 cm, Siteia Museum 13888) from Petras House Tomb 2, Room 3; same distinctive East Cretan jasper variety as Petras cushion PTSK11.38, Palaikastro CMS VII 221, Episkopi CMS II.2 75, and Getty CMS X 50 (Krzyszkowska 2017, MoDIA 21, pp. 152–153); Hieroglyphic Deposit Group (Anastasiadou 2025, p. 94 n. 8).",
+        "Face (a) depicts a robed female figure in a long pleated dress with tasseled waist girdle and bun/polos raising her hand toward an outsized spear (Krzyszkowska notes possible hieroglyphs 004 explétif + 050, comparing CMS II.8 38 and CMS VI 92a; MoDIA 21, p. 151 n. 31). Civitillo (2023, 118–119) reads face (a) as 050-004 >< and asks whether 004 may be fully syllabic on seals, as on the bar CHIC #049 δ; face (a) stays out of the sign sequences until one reading prevails.",
+        "Face (d) 031-021-061 >< (re-pu₂*-ta₂*, 'Majesty/Ladyship', rabbūt-) is the 4th attestation of CHIC #059 cB / #149 / #197, here on the same prism as the robed female figure on face (a). Face (c) 028-044-049 >< adds a hard-stone 028-initial seal token."
+      ],
+      "museum": "Siteia Museum 13888"
     },
     {
       "id": "PK_S_484",
@@ -19178,7 +19235,7 @@
       "publication": "Younger 2019, Appendix A: Inscriptions in Cretan Hieroglyphic on Seal 484, p. 334 (Fig. 5.13, Pl. 69)",
       "provenance_notes": [
         "All three inscribed faces have open reading direction (|>) and damaged flanking signs (* in Younger's notation).",
-        "Younger notes 011-056 on face b parallels Knossos heading #013/#015/#024, favoring retrograde reading; read retrograde, face c 034-056-092 (su*-du-ru*) fits the sign pairs of the rest of the corpus, and read orthograde, 092-056-034 does not."
+        "Younger notes 011-056 on face b parallels Knossos heading #013/#015/#024, supporting a retrograde reading; read retrograde, face c 034-056-092 (su*-du-ru*) fits the sign pairs of the rest of the corpus, and read orthograde, 092-056-034 does not."
       ],
       "duplicate_of": "CHIC_289",
       "notes": "Duplicate publication (Younger 2019, 334, as Seal 484) of worn Palaikastro four-sided prism CHIC_289 (PK S (3/4) 01, CHIC 1996, 272–273), where face delta reads ]034̣-010̣[ >< (broken on both sides and doubly underdotted)."
@@ -19591,5 +19648,31 @@
     }
   ],
   "records_count": 397,
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-11",
+  "source_acquisition_queue": [
+    {
+      "source": "16th International Colloquium on Mycenaean Studies Proceedings (Madrid 2025)—incl. Del Freo Rapport 2022–2025 full text",
+      "priority": "P1",
+      "content": "Full 2022–2025 CH/LA/LB find census (abstract p. 40 holds programmatic summary only), Civitillo CH compound signs, Notti Phaistos #122 RTI/HDR, Kanta & Perna Anetaki ivory fractions, Meißner & Salgarella LA syllabary",
+      "status": "MONITORING"
+    },
+    {
+      "source": "Knossos Cult Center (Anetaki plot) unpublished ivory 'scepter' & ring-handle (Kanta & Perna; Civitillo 2025)",
+      "priority": "P1",
+      "content": "Compartmentalized Linear A compound signs (15th Colloquium Proceedings) and 4-fraction decreasing sequence on ivory handle (16th Colloquium)",
+      "status": "MONITORING"
+    },
+    {
+      "source": "Malia Sector Pi second incised CH sherd (Espace 25 west, Knappett & Pomadère 2017 p. 487) + MA/V S (1/3) 02",
+      "priority": "P1",
+      "content": "BCH epigraphic edition of both Espace 25 western sherds (MA/V Yb 04 + uncatalogued 2nd sherd) and Bâtiment Pi prism",
+      "status": "MONITORING"
+    },
+    {
+      "source": "Tsipopoulou, Petras, Siteia III (House Tombs 8–10 full publication)",
+      "priority": "P2",
+      "content": "Full photographic plates for PE S (1/1) 02 (PTSK15.2079, House Tomb 8) and post-2015 Petras cemetery seals",
+      "status": "MONITORING"
+    }
+  ]
 }

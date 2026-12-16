@@ -5,7 +5,7 @@
   "generated_by": "di Mino",
   "license": "Scientific, non-profit use only; all rights reserved; reproduction/publication/commercial use prohibited without written permission; acknowledge the ERC INSCRIBE Project (U. Bologna); contact Prof Silvia Ferrara (s.ferrara@unibo.it).",
   "viewer_note": "Models render via the Nexus/3DHOP web viewer on each inscribe_page; the .nxz URL is the raw mesh stream consumed by that viewer.",
-  "model_count": 29,
+  "model_count": 31,
   "models": [
     {
       "inscribe_page": "https://www.inscribercproject.com/Clay_bar_KN_Hg_01.php",
@@ -16,7 +16,16 @@
       "nexus_model": "https://www.inscribercproject.com/models/P-N_1303.nxz",
       "chic_record_matches": [
         "CHIC_048"
-      ]
+      ],
+      "acquisition_method": "structured_light_or_close_range_photogrammetry",
+      "mesh_edge_resolution_um": null,
+      "radiance_scaling_verified": false,
+      "shaders_available": [
+        "texture",
+        "radiance_scaling"
+      ],
+      "dbas_chs_crossref": null,
+      "musint_ii_crossref": null
     },
     {
       "inscribe_page": "https://www.inscribercproject.com/Clay_bar_KN_Hh_%2804%29_03.php",
@@ -27,7 +36,16 @@
       "nexus_model": "https://www.inscribercproject.com/models/P-N_1287.nxz",
       "chic_record_matches": [
         "CHIC_058"
-      ]
+      ],
+      "acquisition_method": "structured_light_or_close_range_photogrammetry",
+      "mesh_edge_resolution_um": null,
+      "radiance_scaling_verified": false,
+      "shaders_available": [
+        "texture",
+        "radiance_scaling"
+      ],
+      "dbas_chs_crossref": null,
+      "musint_ii_crossref": null
     },
     {
       "inscribe_page": "https://www.inscribercproject.com/Clay_bar_KN_Hh_%2808%29_02.php",
@@ -38,7 +56,16 @@
       "nexus_model": "https://www.inscribercproject.com/models/P-N_1292.nxz",
       "chic_record_matches": [
         "CHIC_066"
-      ]
+      ],
+      "acquisition_method": "structured_light_or_close_range_photogrammetry",
+      "mesh_edge_resolution_um": null,
+      "radiance_scaling_verified": false,
+      "shaders_available": [
+        "texture",
+        "radiance_scaling"
+      ],
+      "dbas_chs_crossref": null,
+      "musint_ii_crossref": null
     },
     {
       "inscribe_page": "https://www.inscribercproject.com/Clay_bar_MA_M_Hf_%2801%29_01.php",
@@ -49,7 +76,16 @@
       "nexus_model": "https://www.inscribercproject.com/models/P-N_1680.nxz",
       "chic_record_matches": [
         "CHIC_085"
-      ]
+      ],
+      "acquisition_method": "structured_light_or_close_range_photogrammetry",
+      "mesh_edge_resolution_um": null,
+      "radiance_scaling_verified": false,
+      "shaders_available": [
+        "texture",
+        "radiance_scaling"
+      ],
+      "dbas_chs_crossref": null,
+      "musint_ii_crossref": null
     },
     {
       "inscribe_page": "https://www.inscribercproject.com/Clay_bar_MA_M_Hf_%2804%29_01.php",
@@ -60,7 +96,16 @@
       "nexus_model": "https://www.inscribercproject.com/models/P-N_1676.nxz",
       "chic_record_matches": [
         "CHIC_089"
-      ]
+      ],
+      "acquisition_method": "structured_light_or_close_range_photogrammetry",
+      "mesh_edge_resolution_um": null,
+      "radiance_scaling_verified": false,
+      "shaders_available": [
+        "texture",
+        "radiance_scaling"
+      ],
+      "dbas_chs_crossref": null,
+      "musint_ii_crossref": null
     },
     {
       "inscribe_page": "https://www.inscribercproject.com/Clay_nodule_KN_Ha_%2803%29_01.php",
@@ -71,7 +116,16 @@
       "nexus_model": "https://www.inscribercproject.com/models/S-T_170.nxz",
       "chic_record_matches": [
         "CHIC_016"
-      ]
+      ],
+      "acquisition_method": "structured_light_or_close_range_photogrammetry",
+      "mesh_edge_resolution_um": null,
+      "radiance_scaling_verified": false,
+      "shaders_available": [
+        "texture",
+        "radiance_scaling"
+      ],
+      "dbas_chs_crossref": null,
+      "musint_ii_crossref": "https://www.aegean-museum.it/musint2/it"
     },
     {
       "inscribe_page": "https://www.inscribercproject.com/Clay_nodule_MA_M_I_%281_1%29_02.php",
@@ -82,7 +136,20 @@
       "nexus_model": "https://www.inscribercproject.com/models/S-T_1053.nxz",
       "chic_record_matches": [
         "CHIC_127"
-      ]
+      ],
+      "acquisition_method": "structured_light_or_close_range_photogrammetry",
+      "mesh_edge_resolution_um": null,
+      "radiance_scaling_verified": false,
+      "shaders_available": [
+        "texture",
+        "radiance_scaling"
+      ],
+      "dbas_chs_crossref": {
+        "dbas_id": 92,
+        "portal": "https://dbas.sciant.unifi.it",
+        "info": "https://www.sagas.unifi.it/vp-394-dbas-chs-cretan-hieroglyphic-seals.html"
+      },
+      "musint_ii_crossref": "https://www.aegean-museum.it/musint2/it"
     },
     {
       "inscribe_page": "https://www.inscribercproject.com/Clay_tablet_KN_Hi_01.php",
@@ -93,7 +160,16 @@
       "nexus_model": "https://www.inscribercproject.com/models/P-N_1268.nxz",
       "chic_record_matches": [
         "CHIC_068"
-      ]
+      ],
+      "acquisition_method": "structured_light_or_close_range_photogrammetry",
+      "mesh_edge_resolution_um": null,
+      "radiance_scaling_verified": false,
+      "shaders_available": [
+        "texture",
+        "radiance_scaling"
+      ],
+      "dbas_chs_crossref": null,
+      "musint_ii_crossref": null
     },
     {
       "inscribe_page": "https://www.inscribercproject.com/Clay_tablet_PH_Hi_01.php",
@@ -104,7 +180,16 @@
       "nexus_model": "https://www.inscribercproject.com/models/P-N_1.nxz",
       "chic_record_matches": [
         "CHIC_122"
-      ]
+      ],
+      "acquisition_method": "structured_light_or_close_range_photogrammetry",
+      "mesh_edge_resolution_um": null,
+      "radiance_scaling_verified": false,
+      "shaders_available": [
+        "texture",
+        "radiance_scaling"
+      ],
+      "dbas_chs_crossref": null,
+      "musint_ii_crossref": null
     },
     {
       "inscribe_page": "https://www.inscribercproject.com/Clay_vessel_MA_M_Yb_01.php",
@@ -115,7 +200,16 @@
       "nexus_model": "https://www.inscribercproject.com/models/P_18382.nxz",
       "chic_record_matches": [
         "CHIC_316"
-      ]
+      ],
+      "acquisition_method": "structured_light_or_close_range_photogrammetry",
+      "mesh_edge_resolution_um": null,
+      "radiance_scaling_verified": false,
+      "shaders_available": [
+        "texture",
+        "radiance_scaling"
+      ],
+      "dbas_chs_crossref": null,
+      "musint_ii_crossref": null
     },
     {
       "inscribe_page": "https://www.inscribercproject.com/Clay_vessel_MA_N_Yb_02.php",
@@ -126,7 +220,16 @@
       "nexus_model": "https://www.inscribercproject.com/models/P_11149.nxz",
       "chic_record_matches": [
         "CHIC_324"
-      ]
+      ],
+      "acquisition_method": "structured_light_or_close_range_photogrammetry",
+      "mesh_edge_resolution_um": null,
+      "radiance_scaling_verified": false,
+      "shaders_available": [
+        "texture",
+        "radiance_scaling"
+      ],
+      "dbas_chs_crossref": null,
+      "musint_ii_crossref": null
     },
     {
       "inscribe_page": "https://www.inscribercproject.com/Seal_ADROMILI_S_%284_4%29_01_%28CMS_II%2C2_256%29.php",
@@ -137,7 +240,20 @@
       "nexus_model": "https://www.inscribercproject.com/models/S-K_1694.nxz",
       "chic_record_matches": [
         "CHIC_293"
-      ]
+      ],
+      "acquisition_method": "focus_stacked_macro_photogrammetry_or_inscribe_pipeline",
+      "mesh_edge_resolution_um": null,
+      "radiance_scaling_verified": false,
+      "shaders_available": [
+        "texture",
+        "radiance_scaling"
+      ],
+      "dbas_chs_crossref": {
+        "dbas_id": 79,
+        "portal": "https://dbas.sciant.unifi.it",
+        "info": "https://www.sagas.unifi.it/vp-394-dbas-chs-cretan-hieroglyphic-seals.html"
+      },
+      "musint_ii_crossref": "https://www.aegean-museum.it/musint2/it"
     },
     {
       "inscribe_page": "https://www.inscribercproject.com/Seal_ARKH_S_%282_14%29_01_%28CMS_II%2C1_391%29.php",
@@ -148,7 +264,20 @@
       "nexus_model": "https://www.inscribercproject.com/models/S-K_2260.nxz",
       "chic_record_matches": [
         "CHIC_315"
-      ]
+      ],
+      "acquisition_method": "focus_stacked_macro_photogrammetry_or_inscribe_pipeline",
+      "mesh_edge_resolution_um": null,
+      "radiance_scaling_verified": false,
+      "shaders_available": [
+        "texture",
+        "radiance_scaling"
+      ],
+      "dbas_chs_crossref": {
+        "dbas_id": 205,
+        "portal": "https://dbas.sciant.unifi.it",
+        "info": "https://www.sagas.unifi.it/vp-394-dbas-chs-cretan-hieroglyphic-seals.html"
+      },
+      "musint_ii_crossref": "https://www.aegean-museum.it/musint2/it"
     },
     {
       "inscribe_page": "https://www.inscribercproject.com/Seal_ARKH_S_%282_2%29_01_%28CMS_II%2C1_394%29.php",
@@ -159,7 +288,20 @@
       "nexus_model": "https://www.inscribercproject.com/models/S-K_2245.nxz",
       "chic_record_matches": [
         "CHIC_202"
-      ]
+      ],
+      "acquisition_method": "focus_stacked_macro_photogrammetry_or_inscribe_pipeline",
+      "mesh_edge_resolution_um": null,
+      "radiance_scaling_verified": false,
+      "shaders_available": [
+        "texture",
+        "radiance_scaling"
+      ],
+      "dbas_chs_crossref": {
+        "dbas_id": 18,
+        "portal": "https://dbas.sciant.unifi.it",
+        "info": "https://www.sagas.unifi.it/vp-394-dbas-chs-cretan-hieroglyphic-seals.html"
+      },
+      "musint_ii_crossref": "https://www.aegean-museum.it/musint2/it"
     },
     {
       "inscribe_page": "https://www.inscribercproject.com/Seal_ARKH_S_%283_3%29_02_%28CMS_II%2C1_393%29.php",
@@ -170,7 +312,20 @@
       "nexus_model": "https://www.inscribercproject.com/models/S-K_2266.nxz",
       "chic_record_matches": [
         "CHIC_252"
-      ]
+      ],
+      "acquisition_method": "focus_stacked_macro_photogrammetry_or_inscribe_pipeline",
+      "mesh_edge_resolution_um": null,
+      "radiance_scaling_verified": false,
+      "shaders_available": [
+        "texture",
+        "radiance_scaling"
+      ],
+      "dbas_chs_crossref": {
+        "dbas_id": 40,
+        "portal": "https://dbas.sciant.unifi.it",
+        "info": "https://www.sagas.unifi.it/vp-394-dbas-chs-cretan-hieroglyphic-seals.html"
+      },
+      "musint_ii_crossref": "https://www.aegean-museum.it/musint2/it"
     },
     {
       "inscribe_page": "https://www.inscribercproject.com/Seal_CMS_II%2C1_064.php",
@@ -179,7 +334,16 @@
       "identification": "CMS II,1 064",
       "cms_ref": null,
       "nexus_model": "https://www.inscribercproject.com/models/S-K_492.nxz",
-      "chic_record_matches": []
+      "chic_record_matches": [],
+      "acquisition_method": "focus_stacked_macro_photogrammetry_or_inscribe_pipeline",
+      "mesh_edge_resolution_um": null,
+      "radiance_scaling_verified": false,
+      "shaders_available": [
+        "texture",
+        "radiance_scaling"
+      ],
+      "dbas_chs_crossref": null,
+      "musint_ii_crossref": "https://www.aegean-museum.it/musint2/it"
     },
     {
       "inscribe_page": "https://www.inscribercproject.com/Seal_CMS_II%2C2_221.php",
@@ -188,7 +352,16 @@
       "identification": "CMS II,2 221",
       "cms_ref": null,
       "nexus_model": "https://www.inscribercproject.com/models/S-K_1558.nxz",
-      "chic_record_matches": []
+      "chic_record_matches": [],
+      "acquisition_method": "focus_stacked_macro_photogrammetry_or_inscribe_pipeline",
+      "mesh_edge_resolution_um": null,
+      "radiance_scaling_verified": false,
+      "shaders_available": [
+        "texture",
+        "radiance_scaling"
+      ],
+      "dbas_chs_crossref": null,
+      "musint_ii_crossref": "https://www.aegean-museum.it/musint2/it"
     },
     {
       "inscribe_page": "https://www.inscribercproject.com/Seal_CR_S_%281_1%29_01_%28CMS_III_103%29.php",
@@ -199,7 +372,20 @@
       "nexus_model": "https://www.inscribercproject.com/models/S-G_3454.nxz",
       "chic_record_matches": [
         "CHIC_180"
-      ]
+      ],
+      "acquisition_method": "focus_stacked_macro_photogrammetry_or_inscribe_pipeline",
+      "mesh_edge_resolution_um": null,
+      "radiance_scaling_verified": false,
+      "shaders_available": [
+        "texture",
+        "radiance_scaling"
+      ],
+      "dbas_chs_crossref": {
+        "dbas_id": 119,
+        "portal": "https://dbas.sciant.unifi.it",
+        "info": "https://www.sagas.unifi.it/vp-394-dbas-chs-cretan-hieroglyphic-seals.html"
+      },
+      "musint_ii_crossref": "https://www.aegean-museum.it/musint2/it"
     },
     {
       "inscribe_page": "https://www.inscribercproject.com/Seal_CR_S_%283_4%29_01_%28CMS_II%2C2_315%29.php",
@@ -210,7 +396,20 @@
       "nexus_model": "https://www.inscribercproject.com/models/S-K_1269.nxz",
       "chic_record_matches": [
         "CHIC_291"
-      ]
+      ],
+      "acquisition_method": "focus_stacked_macro_photogrammetry_or_inscribe_pipeline",
+      "mesh_edge_resolution_um": null,
+      "radiance_scaling_verified": false,
+      "shaders_available": [
+        "texture",
+        "radiance_scaling"
+      ],
+      "dbas_chs_crossref": {
+        "dbas_id": 77,
+        "portal": "https://dbas.sciant.unifi.it",
+        "info": "https://www.sagas.unifi.it/vp-394-dbas-chs-cretan-hieroglyphic-seals.html"
+      },
+      "musint_ii_crossref": "https://www.aegean-museum.it/musint2/it"
     },
     {
       "inscribe_page": "https://www.inscribercproject.com/Seal_CR_S_%284_4%29_02_%28CMS_II%2C2_316%29.php",
@@ -221,7 +420,20 @@
       "nexus_model": "https://www.inscribercproject.com/models/S-K_1537.nxz",
       "chic_record_matches": [
         "CHIC_295"
-      ]
+      ],
+      "acquisition_method": "focus_stacked_macro_photogrammetry_or_inscribe_pipeline",
+      "mesh_edge_resolution_um": null,
+      "radiance_scaling_verified": false,
+      "shaders_available": [
+        "texture",
+        "radiance_scaling"
+      ],
+      "dbas_chs_crossref": {
+        "dbas_id": 207,
+        "portal": "https://dbas.sciant.unifi.it",
+        "info": "https://www.sagas.unifi.it/vp-394-dbas-chs-cretan-hieroglyphic-seals.html"
+      },
+      "musint_ii_crossref": "https://www.aegean-museum.it/musint2/it"
     },
     {
       "inscribe_page": "https://www.inscribercproject.com/Seal_MA_M_S_%281_1%29_01.php",
@@ -232,7 +444,20 @@
       "nexus_model": "https://www.inscribercproject.com/models/S-K_2390.nxz",
       "chic_record_matches": [
         "CHIC_197"
-      ]
+      ],
+      "acquisition_method": "focus_stacked_macro_photogrammetry_or_inscribe_pipeline",
+      "mesh_edge_resolution_um": null,
+      "radiance_scaling_verified": false,
+      "shaders_available": [
+        "texture",
+        "radiance_scaling"
+      ],
+      "dbas_chs_crossref": {
+        "dbas_id": 131,
+        "portal": "https://dbas.sciant.unifi.it",
+        "info": "https://www.sagas.unifi.it/vp-394-dbas-chs-cretan-hieroglyphic-seals.html"
+      },
+      "musint_ii_crossref": "https://www.aegean-museum.it/musint2/it"
     },
     {
       "inscribe_page": "https://www.inscribercproject.com/Seal_MA_N_S_%282_2%29_01_%28CMS_II%2C1_420%29.php",
@@ -243,7 +468,20 @@
       "nexus_model": "https://www.inscribercproject.com/models/S-K_1442.nxz",
       "chic_record_matches": [
         "CHIC_207"
-      ]
+      ],
+      "acquisition_method": "focus_stacked_macro_photogrammetry_or_inscribe_pipeline",
+      "mesh_edge_resolution_um": null,
+      "radiance_scaling_verified": false,
+      "shaders_available": [
+        "texture",
+        "radiance_scaling"
+      ],
+      "dbas_chs_crossref": {
+        "dbas_id": 12,
+        "portal": "https://dbas.sciant.unifi.it",
+        "info": "https://www.sagas.unifi.it/vp-394-dbas-chs-cretan-hieroglyphic-seals.html"
+      },
+      "musint_ii_crossref": "https://www.aegean-museum.it/musint2/it"
     },
     {
       "inscribe_page": "https://www.inscribercproject.com/Seal_MA_S_%284_4%29_01_%28CMS_III_234%29.php",
@@ -254,7 +492,20 @@
       "nexus_model": "https://www.inscribercproject.com/models/S-K_3325.nxz",
       "chic_record_matches": [
         "CHIC_306"
-      ]
+      ],
+      "acquisition_method": "focus_stacked_macro_photogrammetry_or_inscribe_pipeline",
+      "mesh_edge_resolution_um": null,
+      "radiance_scaling_verified": false,
+      "shaders_available": [
+        "texture",
+        "radiance_scaling"
+      ],
+      "dbas_chs_crossref": {
+        "dbas_id": 189,
+        "portal": "https://dbas.sciant.unifi.it",
+        "info": "https://www.sagas.unifi.it/vp-394-dbas-chs-cretan-hieroglyphic-seals.html"
+      },
+      "musint_ii_crossref": "https://www.aegean-museum.it/musint2/it"
     },
     {
       "inscribe_page": "https://www.inscribercproject.com/Seal_MA_V_S_%281_3%29_01_%28CMS_II%2C2_078%29.php",
@@ -265,7 +516,20 @@
       "nexus_model": "https://www.inscribercproject.com/models/S-K_1304.nxz",
       "chic_record_matches": [
         "CHIC_236"
-      ]
+      ],
+      "acquisition_method": "focus_stacked_macro_photogrammetry_or_inscribe_pipeline",
+      "mesh_edge_resolution_um": null,
+      "radiance_scaling_verified": false,
+      "shaders_available": [
+        "texture",
+        "radiance_scaling"
+      ],
+      "dbas_chs_crossref": {
+        "dbas_id": 31,
+        "portal": "https://dbas.sciant.unifi.it",
+        "info": "https://www.sagas.unifi.it/vp-394-dbas-chs-cretan-hieroglyphic-seals.html"
+      },
+      "musint_ii_crossref": "https://www.aegean-museum.it/musint2/it"
     },
     {
       "inscribe_page": "https://www.inscribercproject.com/Seal_MA_V_S_%283_4%29_01.php",
@@ -276,7 +540,20 @@
       "nexus_model": "https://www.inscribercproject.com/models/S-K_2184.nxz",
       "chic_record_matches": [
         "CHIC_288"
-      ]
+      ],
+      "acquisition_method": "focus_stacked_macro_photogrammetry_or_inscribe_pipeline",
+      "mesh_edge_resolution_um": null,
+      "radiance_scaling_verified": false,
+      "shaders_available": [
+        "texture",
+        "radiance_scaling"
+      ],
+      "dbas_chs_crossref": {
+        "dbas_id": 171,
+        "portal": "https://dbas.sciant.unifi.it",
+        "info": "https://www.sagas.unifi.it/vp-394-dbas-chs-cretan-hieroglyphic-seals.html"
+      },
+      "musint_ii_crossref": "https://www.aegean-museum.it/musint2/it"
     },
     {
       "inscribe_page": "https://www.inscribercproject.com/Seal_MONI_OD._S_%282_6%29_01.php",
@@ -287,7 +564,20 @@
       "nexus_model": "https://www.inscribercproject.com/models/S-K_2850.nxz",
       "chic_record_matches": [
         "CHIC_313"
-      ]
+      ],
+      "acquisition_method": "focus_stacked_macro_photogrammetry_or_inscribe_pipeline",
+      "mesh_edge_resolution_um": null,
+      "radiance_scaling_verified": false,
+      "shaders_available": [
+        "texture",
+        "radiance_scaling"
+      ],
+      "dbas_chs_crossref": {
+        "dbas_id": 196,
+        "portal": "https://dbas.sciant.unifi.it",
+        "info": "https://www.sagas.unifi.it/vp-394-dbas-chs-cretan-hieroglyphic-seals.html"
+      },
+      "musint_ii_crossref": "https://www.aegean-museum.it/musint2/it"
     },
     {
       "inscribe_page": "https://www.inscribercproject.com/Seal_PYR_S_%284_4%29_01.php",
@@ -298,7 +588,20 @@
       "nexus_model": "https://www.inscribercproject.com/models/S-K_2595.nxz",
       "chic_record_matches": [
         "CHIC_309"
-      ]
+      ],
+      "acquisition_method": "focus_stacked_macro_photogrammetry_or_inscribe_pipeline",
+      "mesh_edge_resolution_um": null,
+      "radiance_scaling_verified": false,
+      "shaders_available": [
+        "texture",
+        "radiance_scaling"
+      ],
+      "dbas_chs_crossref": {
+        "dbas_id": 195,
+        "portal": "https://dbas.sciant.unifi.it",
+        "info": "https://www.sagas.unifi.it/vp-394-dbas-chs-cretan-hieroglyphic-seals.html"
+      },
+      "musint_ii_crossref": "https://www.aegean-museum.it/musint2/it"
     },
     {
       "inscribe_page": "https://www.inscribercproject.com/Seal_VRY_S_%284_4%29_01.php",
@@ -309,7 +612,21 @@
       "nexus_model": "https://www.inscribercproject.com/models/VRY_S_4-4_01.nxz",
       "chic_record_matches": [
         "Vrysinas_prism"
-      ]
+      ],
+      "acquisition_method": "focus_stacked_macro_photogrammetry",
+      "mesh_edge_resolution_um": 36,
+      "checkbar_rmse_mm": 0.03,
+      "face_density_per_mm2": 2109,
+      "radiance_scaling_verified": true,
+      "museum": "Archaeological Museum of Rethymno",
+      "metrology_source": "Ravanelli, Lastilla & Ferrara 2022, JCH 54, Tables 1–8 (DOI 10.1016/j.culher.2022.01.009)",
+      "shaders_available": [
+        "texture",
+        "radiance_scaling",
+        "synthetic_rti"
+      ],
+      "dbas_chs_crossref": null,
+      "musint_ii_crossref": "https://www.aegean-museum.it/musint2/it"
     },
     {
       "inscribe_page": "https://www.inscribercproject.com/Stone_receptacle_MA_V_Ya_01.php",
@@ -320,7 +637,101 @@
       "nexus_model": "https://www.inscribercproject.com/models/L-E_415.nxz",
       "chic_record_matches": [
         "CHIC_328"
-      ]
+      ],
+      "acquisition_method": "structured_light_or_close_range_photogrammetry",
+      "mesh_edge_resolution_um": null,
+      "radiance_scaling_verified": false,
+      "shaders_available": [
+        "texture",
+        "radiance_scaling"
+      ],
+      "dbas_chs_crossref": null,
+      "musint_ii_crossref": null
+    },
+    {
+      "inscribe_page": "https://www.inscribercproject.com/3d_viewer_home.php",
+      "object_type": "seal",
+      "site_code": "MOCHLOS",
+      "identification": "CMS V 025b",
+      "cms_ref": "CMS V, 25",
+      "museum": "Archaeological Museum of Agios Nikolaos (A. Nik. M 3114)",
+      "nexus_model": null,
+      "chic_record_matches": [
+        "CHIC_238"
+      ],
+      "acquisition_method": "focus_stacked_macro_photogrammetry",
+      "mesh_edge_resolution_um": 35,
+      "checkbar_rmse_mm": 0.02,
+      "face_density_per_mm2": 2166,
+      "radiance_scaling_verified": true,
+      "shaders_available": [
+        "texture",
+        "radiance_scaling",
+        "synthetic_rti"
+      ],
+      "metrology_source": "Ravanelli, Lastilla & Ferrara 2022, JCH 54, Fig. 1 & Tables 1–8 (DOI 10.1016/j.culher.2022.01.009)",
+      "paleographic_audit_note": "Benchmarked in Ravanelli et al. 2022 Fig. 1 to demonstrate subjective 2D hand-drawing divergence on CH 034 vs. CMS VI 103c; Radiance Scaling disambiguates incised strokes from surface scratches.",
+      "dbas_chs_crossref": {
+        "dbas_id": 204,
+        "portal": "https://dbas.sciant.unifi.it",
+        "info": "https://www.sagas.unifi.it/vp-394-dbas-chs-cretan-hieroglyphic-seals.html"
+      },
+      "musint_ii_crossref": "https://www.aegean-museum.it/musint2/it"
+    },
+    {
+      "inscribe_page": "https://www.inscribercproject.com/3d_viewer_home.php",
+      "object_type": "seal",
+      "site_code": null,
+      "identification": "CMS V Suppl. IB 310",
+      "cms_ref": "CMS V Suppl. IB, no. 310",
+      "museum": "Archaeological Museum of Rethymno",
+      "nexus_model": null,
+      "chic_record_matches": [],
+      "script_attribution_note": "Uncertain Aegean script attribution (Ravanelli et al. 2022 §4.1)",
+      "acquisition_method": "focus_stacked_macro_photogrammetry",
+      "mesh_edge_resolution_um": 23,
+      "checkbar_rmse_mm": 0.01,
+      "face_density_per_mm2": 5096,
+      "radiance_scaling_verified": true,
+      "shaders_available": [
+        "texture",
+        "radiance_scaling",
+        "synthetic_rti_electronic_microscope"
+      ],
+      "metrology_source": "Ravanelli, Lastilla & Ferrara 2022, JCH 54, Fig. 2 & Tables 1–8 (DOI 10.1016/j.culher.2022.01.009)",
+      "paleographic_audit_note": "Compact spherical stone seal achieving highest geometric density (5,096 faces/mm², 23 μm edge length, 0.01 mm check-bar RMSE); synthetic RTI demonstrated in Fig. 2 via MeshLab Electronic Microscope shader.",
+      "dbas_chs_crossref": null,
+      "musint_ii_crossref": "https://www.aegean-museum.it/musint2/it"
     }
-  ]
+  ],
+  "updated_at": "2026-12-11T00:00:00+00:00",
+  "metrology_standards": {
+    "sources": [
+      "Ravanelli, Lastilla & Ferrara 2022, JCH 54: 130–145 (DOI 10.1016/j.culher.2022.01.009)",
+      "Ravanelli, Corazza, Lastilla, Tamburini & Ferrara 2025, Routledge (DOI 10.4324/9781003584155-13)",
+      "Lastilla, Ravanelli & Ferrara 2019, ISPRS Archives XLII-2/W11: 699–706"
+    ],
+    "focus_stacked_macro_photogrammetry": "Optimal for small (<5 cm), shiny/reflective stone seals & fine nodules: Canon EOS 2000D + EF 100mm f/2.8L Macro @ f/5.6 ISO 100, Helicon Remote + Helicon Focus 7.0.2 Method B (EXIF preserved), X-Rite ColorChecker Nano 6000K, Agisoft Metashape Highest + Ultra-High, 2–3 non-parallel scale-bar planes with Hold-Out Validation (~20 μm check-bar RMSE; 23–36 μm mesh edge resolution).",
+    "structured_light_plus_photogrammetry": "Optimal for larger matte clay tablets/bars (5–15 cm): V-GER ScanRider 1.2 (V1: 66x50x50 mm, <=0.05 mm resolution) geometry merged with close-range DSLR radiometric texture.",
+    "derivative_paleographic_products": [
+      "Radiance Scaling & Lit-Sphere Red Clay shaders (MeshLab / CuneiformWebGLViewer / 3DHOP) separating intentional incisions from surface scratches by 3D depth",
+      "Synthetic RTI via virtual light rotation on 3D normals (preserving true 3D metric scale unlike 2.5D RTI)",
+      "Metric orthomosaics & cylindrical/conical mesh unrolling for unbiased 2D sign tracings"
+    ]
+  },
+  "companion_3d_databases": {
+    "MUSINT_II": {
+      "url": "https://www.aegean-museum.it/musint2/it",
+      "institution": "University of Florence (SAGAS)",
+      "source": "Jasink, Faralli & Kruklidis 2017, Studies in Digital Heritage 1(2): 282–297 (DOI 10.14434/sdh.v1i2.23192)",
+      "scope": "Unified MySQL/PHP relational database + Sketchfab PRO 3D models (photogrammetry for Florentine Cretan seals; laser scanning for Florence & Pigorini Rome Haghia Triada Linear A cretulae/nodules HT Wa 1014/1561/1779 = Pigorini 71950/71965/71975), linking CMS II.6 seal impressions with GORILA 2 Linear A countermarks."
+    },
+    "DBAS_CHS": {
+      "url": "https://dbas.sciant.unifi.it",
+      "info_url": "https://www.sagas.unifi.it/vp-394-dbas-chs-cretan-hieroglyphic-seals.html",
+      "institution": "University of Florence (SAGAS)",
+      "source": "Jasink, Bombardieri & Gonzato 2007; Jasink, Faralli & Kruklidis 2017",
+      "scope": "Dedicated relational database of Cretan Hieroglyphic seals (193 records indexed with CHIC+CMS cross-refs, 466 faces, 72-element iconography concordance)."
+    }
+  }
 }

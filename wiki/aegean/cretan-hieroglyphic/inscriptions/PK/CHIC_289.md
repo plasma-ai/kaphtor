@@ -43,9 +43,9 @@ updated: 2026-12-07T22:45:49Z
 
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
-| beta | `\]•-•-•-056-011-• &gt;&lt;` | boustrophedon_or_rtl | signs |  |
-| gamma | `\]•-092-056-034-•\[ &gt;&lt;` | boustrophedon_or_rtl | signs |  |
-| delta | `\]•-062\[ \]034-010\[ &gt;&lt;` | boustrophedon_or_rtl | signs |  |
+| beta | `\]•-•-•-056-011-• &gt;&lt;` | either_way | signs |  |
+| gamma | `\]•-092-056-034-•\[ &gt;&lt;` | either_way | signs |  |
+| delta | `\]•-062\[ \]034-010\[ &gt;&lt;` | either_way | signs |  |
 
 ## Signs attested
 

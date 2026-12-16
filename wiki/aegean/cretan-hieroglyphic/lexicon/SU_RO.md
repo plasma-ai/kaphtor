@@ -45,6 +45,6 @@ updated: 2026-12-09T20:12:21Z
 
 ## Notes
 
-Face δ of the worn black steatite prism CHIC_289 from Palaikastro, PK S (3/4) 01, \]•-062\[ \]034-010\[ &gt;&lt;, with 062, 034 and 010 in italics (Sit. M 8254; CMS V, Suppl. 1B, 337; CHIC 1996, 273). Younger publishes the same seal as Palaikastro Seal 484 (2019, 334), face d. The group is broken at both ends.
+Face δ of the worn black steatite prism CHIC_289 from Palaikastro, PK S (3/4) 01, \]•-062\[ \]034-010\[ &gt;&lt;, with 062, 034 and 010 in italics, as doubtful (Sit. M 8254; CMS V, Suppl. 1B, 337; CHIC 1996, 273). Younger publishes the same seal as Palaikastro Seal 484 (2019, 334), face d. The group is broken at both ends.
 
 <!-- END kaphtor:record -->

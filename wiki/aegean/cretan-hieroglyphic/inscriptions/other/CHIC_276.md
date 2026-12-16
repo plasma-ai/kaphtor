@@ -42,9 +42,9 @@ updated: 2026-12-13T14:34:21Z
 
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
-| alpha | `042-038 &gt;&lt;` | boustrophedon_or_rtl | signs |  |
-| beta | `031-006-034 &gt;&lt;` | boustrophedon_or_rtl | signs |  |
-| gamma | `005-044-049 &gt;&lt;` | boustrophedon_or_rtl | signs |  |
+| alpha | `042-038 &gt;&lt;` | either_way | signs |  |
+| beta | `031-006-034 &gt;&lt;` | either_way | signs |  |
+| gamma | `005-044-049 &gt;&lt;` | either_way | signs |  |
 
 ## Signs attested
 

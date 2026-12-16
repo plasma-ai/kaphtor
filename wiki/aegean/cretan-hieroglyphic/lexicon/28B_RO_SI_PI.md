@@ -63,6 +63,6 @@ updated: 2026-12-12T16:14:37Z
 
 ## Notes
 
-Three-sided jasper prism from Mirabello CHIC_272, face γ (CHIC 1996, 263; CMS IX 21 D). Face α carries ja-ro\*-re and β 036-092-031. CHIC's apparatus places the cross between 068 and 020, so γ reads from either end; read here in CHIC's order. \*28b writes the vowel before r-š-p that the god's name has at Ugarit in ʿAbdi-Iršappa (Kinlaw 1967, 9) and in the Hittite texts as Iršappa; RO and PI write r and p, their vowels dead. Rival: Pišray, read the other way, on p-š-r with the -ay of di-na\*-\*28b Dīnay, as the Punic name pšr, "vocalisation and meaning uncertain" (Benz 177, apud Krahmalkov 2000, 408).
+Three-sided jasper prism from Mirabello CHIC_272, face γ (CHIC 1996, 263; CMS IX 21 D). CHIC prints 068 in italics, as doubtful; ro\*-si\*-pi\* gives the god's r-š-p without it. Face α carries ja-ro\*-re and β 036-092-031. CHIC's apparatus places the cross between 068 and 020, so γ reads from either end; read here in CHIC's order. \*28b writes the vowel before r-š-p that the god's name has at Ugarit in ʿAbdi-Iršappa (Kinlaw 1967, 9) and in the Hittite texts as Iršappa; RO and PI write r and p, their vowels dead. Rival: Pišray, read the other way, on p-š-r with the -ay of di-na\*-\*28b Dīnay, as the Punic name pšr, "vocalisation and meaning uncertain" (Benz 177, apud Krahmalkov 2000, 408).
 
 <!-- END kaphtor:record -->

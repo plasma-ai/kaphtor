@@ -44,6 +44,6 @@ updated: 2026-12-09T20:12:21Z
 
 ## Notes
 
-Malia Quartier Mu lame CHIC_086, face α (CHIC 1996, 139), broken after 016; face β is blank.
+Malia Quartier Mu lame CHIC_086, face α (CHIC 1996, 139), broken after 016, which CHIC prints in italics, as doubtful; face β is blank.
 
 <!-- END kaphtor:record -->

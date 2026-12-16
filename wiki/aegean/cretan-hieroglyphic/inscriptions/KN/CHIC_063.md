@@ -42,13 +42,13 @@ updated: 2026-12-16T17:26:12Z
 
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
-| a1 | `\]006-057-092 \| 105\[ &gt;&lt;` | boustrophedon_or_rtl | signs |  |
+| a1 | `\]006-057-092 \| 105\[ &gt;&lt;` | either_way | signs |  |
 | a2 | `\]041-006 3 \| 044-049\[` | unmarked | signs |  |
-| b1 | `\]057-053 20\[ \]\|\[ \]049-061 20\[ &gt;&lt;` | boustrophedon_or_rtl | signs |  |
+| b1 | `\]057-053 20\[ \]\|\[ \]049-061 20\[ &gt;&lt;` | either_way | signs |  |
 | b2 | `deest` | unmarked | deest |  |
 | c | `deest` | unmarked | deest |  |
 | d1 | `deest` | unmarked | deest |  |
-| d2 | `\]053-006\[ &gt;&lt;` | boustrophedon_or_rtl | signs |  |
+| d2 | `\]053-006\[ &gt;&lt;` | either_way | signs |  |
 
 ## Signs attested
 
@@ -62,7 +62,7 @@ updated: 2026-12-16T17:26:12Z
 | Focus sequence | a1: \]006-057-092 \| 105\[ &gt;&lt; \| a2: \]041-006 3 \| 044-049\[ \| b1: \]057-053 20\[ \]\|\[ \]049-061 20\[ &gt;&lt; \| d2: \]053-006\[ &gt;&lt; |
 | Words | \]QA\*-DA\*-RU 105\[, \]NU\*-QA\* 3, \[044\]-TA\*\[, \]DA\*-SE\* 20\[, \]TA\*-TA₂\* 20\[, \]SE\*-QA\*\[ |
 | Gloss | \]pots (qa\*-da\*-ru, qadr-) 105\[ ‖ \]nu\*-qa\* 3 · \[044\]-ta\*\[ ‖ \]da\*-se\* 20\[ · \]ta\*-ta₂\* 20\[ ‖ \]se\*-qa\*\[ |
-| Notes | Knossos four-sided clay bar (HM 1302; CHIC 1996, 117), broken at both ends. The CHIC editors reject Bennett's join with CHIC_062 and note serious doubts about the direction of a1 and b1, and a trace before \]006-057-092. The pots are counted as su-pu\* and ka-pu\*-ta₂\* are counted on the bars CHIC_058 and CHIC_112. 006 = qa is still to be tested against the groups with 062 and 033. |
+| Notes | Knossos four-sided clay bar (HM 1302; CHIC 1996, 117), broken at both ends. The CHIC editors reject Bennett's join with CHIC_062 and note serious doubts about the direction of a1 and b1, and a trace before \]006-057-092. The pots are counted as su-pu\* and ka-pu\*-ta₂\* are counted on the bars CHIC_058 and CHIC_112. 006 = qa is still to be tested against the groups with 062 and 033. CHIC prints the 057 of \]da\*-se\* in italics, as doubtful. |
 
 ## Lexicon entries attested
 

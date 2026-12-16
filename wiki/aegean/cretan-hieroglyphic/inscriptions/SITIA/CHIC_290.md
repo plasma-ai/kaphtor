@@ -45,7 +45,7 @@ updated: 2026-12-10T16:50:26Z
 |---|---|---|---|---|
 | beta | `044-049` | unmarked | signs |  |
 | gamma | `X 051-031-005` | unmarked | signs |  |
-| delta | `077-016-033 &gt;&lt;` | boustrophedon_or_rtl | signs |  |
+| delta | `077-016-033 &gt;&lt;` | either_way | signs |  |
 
 ## Signs attested
 

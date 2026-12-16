@@ -42,7 +42,7 @@ updated: 2026-12-07T22:45:49Z
 
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
-| alpha | `049-019-023 &gt;&lt;` | boustrophedon_or_rtl | signs |  |
+| alpha | `049-019-023 &gt;&lt;` | either_way | signs |  |
 | beta | `\*166 100` | unmarked | signs |  |
 
 ## Signs attested
@@ -57,7 +57,7 @@ updated: 2026-12-07T22:45:49Z
 | Focus sequence | 049-019-023 &gt;&lt; \| \*166 100 |
 | Words | TA\*-SA-RI\*, \*166 100 |
 | Gloss | a: cypress (ta\*-sa-ri\*, tišar-) ‖ b: \*166 100 |
-| Notes | Knossos medallion (HM 1272; CHIC 1996, 97): ta\*-sa-ri\* on a, with 019 in italics, and \*166 100 on b. |
+| Notes | Knossos medallion (HM 1272; CHIC 1996, 97): ta\*-sa-ri\* on a and \*166 100 on b, with 019 and \*166 in italics, as doubtful. |
 
 ## Lexicon entries attested
 

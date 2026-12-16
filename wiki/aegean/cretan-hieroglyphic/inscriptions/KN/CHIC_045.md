@@ -57,7 +57,7 @@ updated: 2026-12-13T14:34:21Z
 | Focus sequence | a: X 011-077-034 \| b: \*174 1 |
 | Words | SI\*-RU-SU, \*174 1 |
 | Gloss | root, shoot (si\*-ru-su, širšu) \| \*174 1 |
-| Notes | Knossos medallion (HM 1280; CHIC 1996, 97), the only document with \*174; the editors find 031 a less likely reading of b, which does not continue a. |
+| Notes | Knossos medallion (HM 1280; CHIC 1996, 97), the only document with \*174; the editors find 031 a less likely reading of b, which does not continue a. CHIC prints \*174 in italics, as doubtful. |
 
 ## Lexicon entries attested
 

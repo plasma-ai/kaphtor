@@ -61,9 +61,9 @@ updated: 2026-12-16T17:26:12Z
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_041\|CH_041]] | fringed rectangular frame with diagonal (textile/banner) | U+F2124 | 28 | /nu/ (SPECULATIVE) | AB54 |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_042\|CH_042]] | double-axe / labrys | U+F2126 | 81 | /a/ (PROBABLE) | AB08 |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_043\|CH_043]] | axe-like head on a shaft | U+F2128 | 6 | unassigned | AB01 |
-| [[wiki/aegean/cretan-hieroglyphic/signs/CH_044\|CH_044]] | trowel | U+F212A | 142 |  |  |
+| [[wiki/aegean/cretan-hieroglyphic/signs/CH_044\|CH_044]] | trowel | U+F212A | 142 | unassigned |  |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_045\|CH_045]] | serrated toothed blade / saw | U+F212C | 6 | unassigned | AB74 |
-| [[wiki/aegean/cretan-hieroglyphic/signs/CH_046\|CH_046]] | limb-like outline | U+F212E | 11 |  |  |
+| [[wiki/aegean/cretan-hieroglyphic/signs/CH_046\|CH_046]] | limb-like outline | U+F212E | 11 | unassigned |  |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_047\|CH_047]] | ring / circular loop with handle | U+F2130 | 24 | /ka/ (CANDIDATE) | AB77 |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_048\|CH_048]] | cruciform / dagger-like cross | U+F2132 | 1 |  |  |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_049\|CH_049]] | arrow-like stem with drooping arms | U+F2133 | 142 | /ta/ (SPECULATIVE) | AB37 |

@@ -43,7 +43,7 @@ updated: 2026-12-07T22:45:49Z
 
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
-| alpha | `038-049-013-077 &gt;&lt;` | boustrophedon_or_rtl | signs |  |
+| alpha | `038-049-013-077 &gt;&lt;` | either_way | signs |  |
 
 ## Signs attested
 

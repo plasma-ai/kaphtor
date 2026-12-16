@@ -42,7 +42,7 @@ updated: 2026-12-10T16:50:26Z
 
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
-| α | `X 019-013-040 0` | unmarked | signs |  |
+| α | `X 019-013-040 0` | ring | signs |  |
 
 ## Signs attested
 

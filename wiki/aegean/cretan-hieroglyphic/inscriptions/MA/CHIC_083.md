@@ -42,7 +42,7 @@ updated: 2026-12-07T22:45:49Z
 
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
-| alpha | `030-034 &gt;&lt;` | boustrophedon_or_rtl | signs |  |
+| alpha | `030-034 &gt;&lt;` | either_way | signs |  |
 | beta | `vacat` | unmarked | vacat |  |
 
 ## Signs attested

@@ -42,10 +42,10 @@ updated: 2026-12-07T22:45:49Z
 
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
-| a | `\]•-070-007-•\[ &gt;&lt;` | boustrophedon_or_rtl | signs |  |
-| b | `\]070-013-•\[ &gt;&lt;` | boustrophedon_or_rtl | signs |  |
+| a | `\]•-070-007-•\[ &gt;&lt;` | either_way | signs |  |
+| b | `\]070-013-•\[ &gt;&lt;` | either_way | signs |  |
 | c | `\]•-•\[` | unmarked | signs |  |
-| d | `\]•-•-057-023\[ &gt;&lt;` | boustrophedon_or_rtl | signs |  |
+| d | `\]•-•-057-023\[ &gt;&lt;` | either_way | signs |  |
 
 ## Signs attested
 

@@ -42,8 +42,8 @@ updated: 2026-12-16T17:26:12Z
 
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
-| alpha | `028-007-018 &gt;&lt;` | boustrophedon_or_rtl | signs |  |
-| beta | `053-038-039 &gt;&lt;` | boustrophedon_or_rtl | signs |  |
+| alpha | `028-007-018 &gt;&lt;` | either_way | signs |  |
+| beta | `053-038-039 &gt;&lt;` | either_way | signs |  |
 | gamma | `044-049` | unmarked | signs |  |
 | delta | `057-034-056` | unmarked | signs |  |
 

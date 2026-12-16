@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/A
 desc: "Words whose first sign begins with A."
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T05:48:37Z
+updated: 2026-12-17T14:01:37Z
 ---
 
 # wiki/linear-a/words/A
@@ -257,7 +257,7 @@ updated: 2026-12-13T05:48:37Z
 
 [[wiki/linear-a/words/A/A_WA_PI|A_WA_PI]]: ʾawpiʿ: personal name, 'he shone forth' (causative of w-p-ʿ 'be brilliant'). Lexicon, SPECULATIVE (tier 1).
 
-[[wiki/linear-a/words/A/A_ZU_RA|A_ZU_RA]]: ʾAṯirat: Athirat (divine name: the Goddess). Lexicon, CANDIDATE (tier 2).
+[[wiki/linear-a/words/A/A_ZU_RA|A_ZU_RA]]: ʾAṯira: Athira (divine name: the Goddess). Lexicon, CANDIDATE (tier 2).
 
 [[wiki/linear-a/words/A/A_etc_NE_broken_start|A_etc_NE_broken_start]]: Unread (unread): no role; 1 occurrence(s).
 

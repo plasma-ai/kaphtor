@@ -61,6 +61,6 @@ updated: 2026-12-12T16:14:37Z
 
 ## Notes
 
-Seal formula on nine seals (steatite, jasper and carnelian: Mochlos, Palaikastro, Malia, Sitia, Petras and unknown sites), stamped three times on the Malia sealing CHIC_173. It shares a seal with \[044\]-ta\* four times and with ja-ro\*-re twice, PE S (3/4) 01 adding \[036\]-ru\*-re. Without da\*, su-du 'field' is counted 6,400 on the Knossos bar CHIC_049.
+Seal formula on nine seals (steatite, jasper and carnelian: Mochlos, Palaikastro, Malia, Sitia, Petras and unknown sites), stamped three times on the Malia sealing CHIC_173. CHIC prints 056 in italics, as doubtful, on CHIC_281 β and CHIC_295 γ, and all three signs on CHIC_244 β. It shares a seal with \[044\]-ta\* four times and with ja-ro\*-re twice, PE S (3/4) 01 adding \[036\]-ru\*-re. Without da\*, su-du 'field' is counted 6,400 on the Knossos bar CHIC_049.
 
 <!-- END kaphtor:record -->

@@ -53,11 +53,11 @@ updated: 2026-12-07T22:45:49Z
 | Tier | Tier 3 (PROBABLE) |
 | Words | A-SA-SA-RA-NE |
 | Gloss | Yasharan (a-sa \| sa-ra-ne) |
-| Notes | The formula continues in Linear A as (J)A-SA-SA-RA-ME 'in righteousness' on the libation tables. |
+| Notes | CHIC prints 095 in italics, as doubtful, on eight of the nine CHIC documents, and 052 on two; the five signs recur in the same split on all of them, whole and upright on CHIC_203. The formula continues in Linear A as (J)A-SA-SA-RA-ME 'in righteousness' on the libation tables. |
 
 ## Significance
 
-Earliest recurring formulaic inscription on Crete, pairing 042-019 (a-sa) and 019-095-052 (sa-ra-ne) across nine CHIC carriers (#179, #202, #203, #205, #251, #252, #292, #313, #315) plus post-CHIC Bougada Metochi KN S (4/4) 01 and Phourni bone cylinder CMS II,1 392.
+Earliest recurring formulaic inscription on Crete, in which 042-019 (a-sa) and 019-095-052 (sa-ra-ne) appear together across nine CHIC carriers (#179, #202, #203, #205, #251, #252, #292, #313, #315) plus post-CHIC Bougada Metochi KN S (4/4) 01 and Phourni bone cylinder CMS II,1 392.
 
 ## Scholarly debate
 

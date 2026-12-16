@@ -59,7 +59,7 @@ updated: 2026-12-10T16:50:26Z
 | Focus sequence | alpha: \]061 60 X 063-047-061-031 40 \| beta: \]X 057-092-061 290 |
 | Words | KO\*-KA-TA₂\*-RE 40, DA\*-RU\*-TA₂\* 290, TE\*-NA\* 710 |
 | Gloss | … ko\*-ka-ta₂\*-re 40 ‖ bran / chaff (da\*-ru\*-ta₂\*, dart) 290 ‖ \]50 50 70 ‖ \]te\*-na\* 710 |
-| Notes | Knossos bar (HM 1293; CHIC 1996, 105). The count of 290 for da\*-ru\*-ta₂\* 'bran, chaff' fits fodder; the stem 057-092 stands alone after 006 on CHIC_063 and CHIC_243. On α, 061 stands inside the group ko\*-ka-ta₂\*-re. |
+| Notes | Knossos bar (HM 1293; CHIC 1996, 105). The count of 290 for da\*-ru\*-ta₂\* 'bran, chaff' fits fodder; the stem 057-092 stands alone after 006 on CHIC_063 and CHIC_243. On α, 061 stands inside the group ko\*-ka-ta₂\*-re. CHIC prints the 061 of \]061 60 on α and the 029 of \]te\*-na\* on δ in italics, as doubtful. |
 
 ## Lexicon entries attested
 

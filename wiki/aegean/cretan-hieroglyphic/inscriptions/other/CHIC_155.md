@@ -43,7 +43,7 @@ updated: 2026-12-11T18:10:16Z
 
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
-| alpha | `054-010 &gt;&lt;` | boustrophedon_or_rtl | signs |  |
+| alpha | `054-010 &gt;&lt;` | either_way | signs |  |
 
 ## Signs attested
 

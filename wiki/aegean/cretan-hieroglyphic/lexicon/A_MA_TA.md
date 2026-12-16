@@ -74,6 +74,6 @@ updated: 2026-12-13T14:34:21Z
 
 ## Notes
 
-Six documents (eight tokens) across clay and stone: Knossos medallion CHIC_037, bars CHIC_050 (250\[), CHIC_058 (1,640), and CHIC_062 (three faces: 140, 30, 540), plus four-sided prisms CHIC_293 (Adromili) and CHIC_303, both with 042-054-061 beside 044-049 on face delta. Matches Ugaritic ảmt (I) (DULAT 71) and Linear A A-MI-TA. Rival: ảmt (II) 'cubit' (DULAT 71–72).
+Six documents (eight tokens) across clay and stone: Knossos medallion CHIC_037, bars CHIC_050 (250\[), CHIC_058 (1,640), and CHIC_062 (three faces: 140, 30, 540), plus four-sided prisms CHIC_293 (Adromili) and CHIC_303, both with 042-054-061 beside 044-049 on face delta. CHIC prints the 042 of dB on CHIC_062 in italics, as doubtful; on cB of the same bar the word stands upright. Matches Ugaritic ảmt (I) (DULAT 71) and Linear A A-MI-TA. Rival: ảmt (II) 'cubit' (DULAT 71–72).
 
 <!-- END kaphtor:record -->

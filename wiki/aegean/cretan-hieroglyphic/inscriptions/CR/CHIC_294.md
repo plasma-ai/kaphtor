@@ -46,7 +46,7 @@ updated: 2026-12-07T22:45:49Z
 | beta | `X 059-057-014-041-019-047-070-092-019-044-050-019-028-056` | unmarked | signs |  |
 | gamma1 | `X •-056-061-077` | unmarked | signs |  |
 | gamma2 | `X 025-025-•-•` | unmarked | signs |  |
-| delta | `092-057 (•?) 034 (•?) 016-056 &gt;&lt;` | boustrophedon_or_rtl | signs |  |
+| delta | `092-057 (•?) 034 (•?) 016-056 &gt;&lt;` | either_way | signs |  |
 
 ## Signs attested
 

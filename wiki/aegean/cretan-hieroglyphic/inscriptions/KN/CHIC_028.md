@@ -44,7 +44,7 @@ updated: 2026-12-07T22:45:49Z
 |---|---|---|---|---|
 | alpha | `sigillum_H` | unmarked | sigillum_H |  |
 | beta | `X 072-•\[` | unmarked | signs |  |
-| gamma | `\]062-019-061 &gt;&lt;` | boustrophedon_or_rtl | signs |  |
+| gamma | `\]062-019-061 &gt;&lt;` | either_way | signs |  |
 | delta | `X 041-•\[` | unmarked | signs |  |
 
 ## Signs attested

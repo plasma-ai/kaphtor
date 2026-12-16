@@ -9,7 +9,7 @@ site: "Crete (provenance uncertain)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-11T18:48:41Z
+updated: 2026-12-16T21:18:11Z
 ---
 
 # CHIC_301—Four-sided prism #301
@@ -65,7 +65,7 @@ updated: 2026-12-11T18:48:41Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_SA_RE\|A-SA-RE]] | `042-019-031` | Tier 1 (SPECULATIVE) | place, sanctuary |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_SA_RE\|A-SA-RE]] | `042-019-031` | Tier 2 (CANDIDATE) | place, sanctuary |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | unassigned group of the seals and the Knossos accounts; on the bar CHIC_056 it stands beside each amount at about a tenth of it |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/044\|&#91;044&#93;-Ṯ]] | `044-005` | Tier 0 (UNASSIGNED) | unassigned group of the seals and sealings, counted 40\[ on the Knossos bar CHIC_059 |
 

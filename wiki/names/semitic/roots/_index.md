@@ -3,7 +3,7 @@ name: wiki/names/semitic/roots
 title: "Semitic roots"
 desc: "The roots under the Semitic names, each with the names it carries."
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-13T05:48:48Z
+updated: 2026-12-17T14:01:24Z
 ---
 
 # Semitic roots
@@ -40,7 +40,7 @@ updated: 2026-12-13T05:48:48Z
 
 [[wiki/names/semitic/roots/alef-t|alef-t]]: 1 name: I-TA-JA.
 
-[[wiki/names/semitic/roots/alef-th-r|alef-th-r]]: 1 name: A-ZU-RA.
+[[wiki/names/semitic/roots/alef-th-r-holy-place|alef-th-r-holy-place]]: 1 name: A-ZU-RA.
 
 [[wiki/names/semitic/roots/alef-w-l|alef-w-l]]: 1 name: O-RA₂-DI-NE.
 

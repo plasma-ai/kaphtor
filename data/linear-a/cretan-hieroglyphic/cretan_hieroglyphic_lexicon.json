@@ -15,11 +15,11 @@
     "UNASSIGNED": "Tier 0: Structurally or economically anchored sign group retained unassigned as an explicit negative control"
   },
   "summary": {
-    "total_entries": 165,
+    "total_entries": 176,
     "tier_3_PROBABLE": 1,
-    "tier_2_CANDIDATE": 6,
-    "tier_1_SPECULATIVE": 114,
-    "tier_0_UNASSIGNED": 44
+    "tier_2_CANDIDATE": 7,
+    "tier_1_SPECULATIVE": 116,
+    "tier_0_UNASSIGNED": 52
   },
   "entries": [
     {
@@ -94,7 +94,7 @@
           "raw_sequence": "068-016["
         }
       ],
-      "note": "Malia Quartier Mu lame CHIC_086, face α (CHIC 1996, 139), broken after 016; face β is blank."
+      "note": "Malia Quartier Mu lame CHIC_086, face α (CHIC 1996, 139), broken after 016, which CHIC prints in italics, as doubtful; face β is blank."
     },
     {
       "word": "*28B-RE",
@@ -180,7 +180,7 @@
           "raw_sequence": "X 068-010-011-020 ><"
         }
       ],
-      "note": "Three-sided jasper prism from Mirabello CHIC_272, face γ (CHIC 1996, 263; CMS IX 21 D). Face α carries ja-ro*-re and β 036-092-031. CHIC's apparatus places the cross between 068 and 020, so γ reads from either end; read here in CHIC's order. *28b writes the vowel before r-š-p that the god's name has at Ugarit in ʿAbdi-Iršappa (Kinlaw 1967, 9) and in the Hittite texts as Iršappa; RO and PI write r and p, their vowels dead. Rival: Pišray, read the other way, on p-š-r with the -ay of di-na*-*28b Dīnay, as the Punic name pšr, \"vocalisation and meaning uncertain\" (Benz 177, apud Krahmalkov 2000, 408)."
+      "note": "Three-sided jasper prism from Mirabello CHIC_272, face γ (CHIC 1996, 263; CMS IX 21 D). CHIC prints 068 in italics, as doubtful; ro*-si*-pi* gives the god's r-š-p without it. Face α carries ja-ro*-re and β 036-092-031. CHIC's apparatus places the cross between 068 and 020, so γ reads from either end; read here in CHIC's order. *28b writes the vowel before r-š-p that the god's name has at Ugarit in ʿAbdi-Iršappa (Kinlaw 1967, 9) and in the Hittite texts as Iršappa; RO and PI write r and p, their vowels dead. Rival: Pišray, read the other way, on p-š-r with the -ay of di-na*-*28b Dīnay, as the Punic name pšr, \"vocalisation and meaning uncertain\" (Benz 177, apud Krahmalkov 2000, 408)."
     },
     {
       "word": "*28B-TA₂*",
@@ -612,7 +612,52 @@
           "raw_sequence": "042-054-061"
         }
       ],
-      "note": "Six documents (eight tokens) across clay and stone: Knossos medallion CHIC_037, bars CHIC_050 (250[), CHIC_058 (1,640), and CHIC_062 (three faces: 140, 30, 540), plus four-sided prisms CHIC_293 (Adromili) and CHIC_303, both with 042-054-061 beside 044-049 on face delta. Matches Ugaritic ảmt (I) (DULAT 71) and Linear A A-MI-TA. Rival: ảmt (II) 'cubit' (DULAT 71–72)."
+      "note": "Six documents (eight tokens) across clay and stone: Knossos medallion CHIC_037, bars CHIC_050 (250[), CHIC_058 (1,640), and CHIC_062 (three faces: 140, 30, 540), plus four-sided prisms CHIC_293 (Adromili) and CHIC_303, both with 042-054-061 beside 044-049 on face delta. CHIC prints the 042 of dB on CHIC_062 in italics, as doubtful; on cB of the same bar the word stands upright. Matches Ugaritic ảmt (I) (DULAT 71) and Linear A A-MI-TA. Rival: ảmt (II) 'cubit' (DULAT 71–72)."
+    },
+    {
+      "word": "A-MI*-SE*-NU*",
+      "ch_sequence": "042-040-053-041",
+      "sign_value_basis": "042=a PROBABLE; 040=mi SPECULATIVE; 053=se SPECULATIVE; 041=nu SPECULATIVE",
+      "reading": "ʿAmisānu",
+      "meaning": "ʿAmisānu (personal name)",
+      "root": "ʿ-m-s",
+      "proto_semitic": {
+        "id": "K0639",
+        "form": "*ʿVmVs-"
+      },
+      "cognates": {
+        "Amorite": "ʿAMIS-AN-U (Gelb 1980, no. 2143); Ḫa-mi-za-nu, ARM VII 219:50 (Huffmon 1965, 34)",
+        "Ugaritic": "ʕmsn 'load, cargo', KTU 4.370:2 (DULAT 163); Sivan (UF 22, 1990, 315) takes it as a name"
+      },
+      "symmetric_rivals": {
+        "Hurrian": "a name in -šenni, šen=ni 'brother' (Wilhelm, \"Hurrian,\" p. 103), as Akip-šenni and Aku-šenni at Nuzi (NPN 1943); no Ammi-šenni is on record"
+      },
+      "linear_a_parallels": [],
+      "tier": 1,
+      "confidence": "SPECULATIVE",
+      "confidence_score": 0.2,
+      "semantic_field": "personal_name",
+      "tags": [
+        "personal_name",
+        "seal",
+        "prism",
+        "hard_stone"
+      ],
+      "language_layer": "Semitic",
+      "language_family": "Semitic",
+      "attestation_count": 1,
+      "attestations": [
+        "CHIC_309"
+      ],
+      "attestation_details": [
+        {
+          "id": "CHIC_309",
+          "site": "Myrtos-Pyrgos",
+          "face": "beta",
+          "raw_sequence": "X 042-040-053-041"
+        }
+      ],
+      "note": "Face β of the four-sided green jasper prism CHIC_309 from Myrtos-Pyrgos, X a-mi*-se*-nu* (HM 2595; CHIC 1996, 287). Face α has [044]-ṯ with a seated cat between the two signs (Ferrara, Weingarten and Cadogan 2016, 88–91), γ ja-ro*-re and δ 036-092-031. A man's name on ʿ-m-s 'to carry', the root of ja-ma-su Yaʿmasu on the Knossos bar CHIC_057, with the ʿ unwritten as there."
     },
     {
       "word": "A-MI*-TA*",
@@ -1086,6 +1131,42 @@
       }
     },
     {
+      "word": "A-SA-NA*-I*",
+      "ch_sequence": "042-019-070-009",
+      "sign_value_basis": "042=a PROBABLE; 019=sa PROBABLE; 070=na SPECULATIVE; 009=i SPECULATIVE",
+      "reading": "a-sa-na*-i*",
+      "meaning": "unassigned group on face β of the prism CHIC_222",
+      "root": "",
+      "proto_semitic": null,
+      "cognates": {},
+      "symmetric_rivals": {},
+      "linear_a_parallels": [],
+      "tier": 0,
+      "confidence": "UNASSIGNED",
+      "confidence_score": 0.0,
+      "semantic_field": "unassigned",
+      "tags": [
+        "seal",
+        "prism",
+        "unassigned_control"
+      ],
+      "language_layer": "Unassigned",
+      "language_family": "Unassigned",
+      "attestation_count": 1,
+      "attestations": [
+        "CHIC_222"
+      ],
+      "attestation_details": [
+        {
+          "id": "CHIC_222",
+          "site": "Crete (provenance uncertain)",
+          "face": "beta",
+          "raw_sequence": "042-019-070-009 ><"
+        }
+      ],
+      "note": "Face β of the three-sided prism CHIC_222, of unknown provenance, hard stone (?) and known from a cast, 042-019-070-009 >< (CHIC 1996, 237)."
+    },
+    {
       "word": "A-SA-RE",
       "ch_sequence": "042-019-031",
       "sign_value_basis": "042=a PROBABLE; 019=sa PROBABLE; 031=re PROBABLE",
@@ -1098,12 +1179,16 @@
       },
       "cognates": {
         "Akkadian": "ašru A 'place, site; sacred place' (CAD A/2, 456)",
-        "Aramaic": "ʾšr 'place' (DNWSI 125)"
+        "Aramaic": "ʾšr 'place' (DNWSI 125)",
+        "Ugaritic": "ảṯr (III) 'where', from 'place in which' (DULAT 124)"
       },
-      "symmetric_rivals": {},
-      "tier": 1,
-      "confidence": "SPECULATIVE",
-      "confidence_score": 0.3,
+      "symmetric_rivals": {
+        "Egyptian": "Wsjr 'Osiris' (Wb 1, 359.5), ʾsr in Phoenician and Punic (Krahmalkov 2000, 67)",
+        "Hittite": "ašara- 'white, bright' (Puhvel, HED 1–2, 206)"
+      },
+      "tier": 2,
+      "confidence": "CANDIDATE",
+      "confidence_score": 0.5,
       "semantic_field": "ritual",
       "tags": [
         "seal",
@@ -1227,7 +1312,7 @@
           "raw_sequence": "042-019 | 019-095-052"
         }
       ],
-      "note": "Prepalatial and Protopalatial ivory, bone and stone seals bear it in two parts, a-sa | sa-ra-ne, on two faces or two registers of one (KN S (4/4) 01, α; Del Freo 2024, 88–89); the Phourni bone cylinder CMS II,1 392 has it too. On each seal the break falls between the two SA, yaš | šarān. SA-SA writes the geminate šš, as JA-SA-SA-RA-ME yaššaram does in Linear A, where a sign is doubled the same way in nouns: QA-QA-RU qaqqaru 'ground' (di Mino, Ya Diktu, 8 n. 17) and the name WI-SA-SA-NE Wiššān. A doubled middle radical forms Semitic adjectives of quality, as Hebrew ṣaddîq 'righteous', set beside yāšār in Deut 32:4, and qannāʾ 'jealous' in the divine epithet ʾēl qannāʾ (Exod 20:5); Mishnaic Hebrew has the nominal məyuššār 'made straight' (HALOT 449). Under √y-š-r, -RA-NE preserves the pre-Canaanite-shift -ān of *Yaššarān (‘Yasharan’), the form behind Biblical Hebrew yəšūrūn ‘Jeshurun’, the poetic name of Israel (Deut 32:15; 33:5, 26; Isa 44:2), whose -ān > -ōn > -ūn shift matches coastal tribal zəbūlūn in Phoenician and northern Israelian (Rendsburg 1999, 28–29).",
+      "note": "Prepalatial and Protopalatial ivory, bone and stone seals bear it in two parts, a-sa | sa-ra-ne, on two faces or two registers of one (KN S (4/4) 01, α; Del Freo 2024, 88–89); the Phourni bone cylinder CMS II,1 392 has it too. CHIC prints 095 in italics, as doubtful, on eight of the nine CHIC documents, and 052 on two; the five signs recur in the same split on all of them, whole and upright on CHIC_203. On each seal the break falls between the two SA, yaš | šarān. SA-SA writes the geminate šš, as JA-SA-SA-RA-ME yaššaram does in Linear A, where a sign is doubled the same way in nouns: QA-QA-RU qaqqaru 'ground' (di Mino, Ya Diktu, 8 n. 17) and the name WI-SA-SA-NE Wiššān. A doubled middle radical forms Semitic adjectives of quality, as Hebrew ṣaddîq 'righteous', set beside yāšār in Deut 32:4, and qannāʾ 'jealous' in the divine epithet ʾēl qannāʾ (Exod 20:5); Mishnaic Hebrew has the nominal məyuššār 'made straight' (HALOT 449). Under √y-š-r, -RA-NE preserves the pre-Canaanite-shift -ān of *Yaššarān (‘Yasharan’), the form behind Biblical Hebrew yəšūrūn ‘Jeshurun’, the poetic name of Israel (Deut 32:15; 33:5, 26; Isa 44:2), whose -ān > -ōn > -ūn shift matches coastal tribal zəbūlūn in Phoenician and northern Israelian (Rendsburg 1999, 28–29).",
       "proto_semitic": {
         "id": "1446",
         "form": "*yašar-"
@@ -1360,6 +1445,44 @@
         }
       ],
       "note": "Knossos four-sided bar CHIC_057, face a, counted 10 (HM 1288; CHIC 1996, 110), 011 perhaps over an erasure. Faces b–d book i*-ṣu*-ra 20 and ja-ma-su 20, and si*-te*-wa* 50, the sum of the three."
+    },
+    {
+      "word": "A-U*-Ṯ",
+      "ch_sequence": "042-028-005",
+      "sign_value_basis": "042=a PROBABLE; 028=u SPECULATIVE; 005=ṯ CANDIDATE (alt: z)",
+      "reading": "a-u*-ṯ",
+      "meaning": "unassigned group on face α of the Malia prism CHIC_280",
+      "root": "",
+      "proto_semitic": null,
+      "cognates": {},
+      "symmetric_rivals": {},
+      "linear_a_parallels": [],
+      "tier": 0,
+      "confidence": "UNASSIGNED",
+      "confidence_score": 0.0,
+      "semantic_field": "unassigned",
+      "tags": [
+        "seal",
+        "prism",
+        "hard_stone",
+        "malia",
+        "unassigned_control"
+      ],
+      "language_layer": "Unassigned",
+      "language_family": "Unassigned",
+      "attestation_count": 1,
+      "attestations": [
+        "CHIC_280"
+      ],
+      "attestation_details": [
+        {
+          "id": "CHIC_280",
+          "site": "Malia",
+          "face": "alpha",
+          "raw_sequence": "042-028-005 ><"
+        }
+      ],
+      "note": "Face α of the four-sided chalcedony prism CHIC_280 from Malia, 042-028-005 >< (HM/Coll. G. 3336; CHIC 1996, 267)."
     },
     {
       "word": "A₂*-DU-Ṯ",
@@ -1867,7 +1990,7 @@
           "raw_sequence": "057-034-056"
         }
       ],
-      "note": "Seal formula on nine seals (steatite, jasper and carnelian: Mochlos, Palaikastro, Malia, Sitia, Petras and unknown sites), stamped three times on the Malia sealing CHIC_173. It shares a seal with [044]-ta* four times and with ja-ro*-re twice, PE S (3/4) 01 adding [036]-ru*-re. Without da*, su-du 'field' is counted 6,400 on the Knossos bar CHIC_049.",
+      "note": "Seal formula on nine seals (steatite, jasper and carnelian: Mochlos, Palaikastro, Malia, Sitia, Petras and unknown sites), stamped three times on the Malia sealing CHIC_173. CHIC prints 056 in italics, as doubtful, on CHIC_281 β and CHIC_295 γ, and all three signs on CHIC_244 β. It shares a seal with [044]-ta* four times and with ja-ro*-re twice, PE S (3/4) 01 adding [036]-ru*-re. Without da*, su-du 'field' is counted 6,400 on the Knossos bar CHIC_049.",
       "linear_a_parallels": []
     },
     {
@@ -2459,7 +2582,7 @@
           "raw_sequence": "X 008-068"
         }
       ],
-      "note": "Painted in black on a clay vase from Malia Quartier Mu, after X (HM 18383; CHIC 1996, 301). The CHIC editors set 008 in italics, with \"Ou 096- ?\", and ask whether the paint went on before firing."
+      "note": "Painted in black on a clay vase from Malia Quartier Mu, after X (HM 18383; CHIC 1996, 301). The CHIC editors set 008 in italics, as doubtful, with \"Ou 096- ?\", and ask whether the paint went on before firing."
     },
     {
       "word": "SI*-DU",
@@ -2769,7 +2892,7 @@
           "raw_sequence": "011-038-029 ><"
         }
       ],
-      "note": "Sole legend of the Malia Quartier Mu medallion CHIC_072, face a, with face b blank; the editors dot the last sign and find 030 \"moins vraisemblable\" (CHIC 1996, 129). SI writes ṣi, as in Linear A MA-SI-DU maṣīdu, and TE the feminine -t of ṣiyyâ. Rival: šīt 'remnant', Eblaite GÍN.IR = si-tum /Siyt/ (Sanmartín GlOS 2, 269), of Akkadian šêtu 'to remain, be left over' (AHw 1221)."
+      "note": "Sole legend of the Malia Quartier Mu medallion CHIC_072, face a, with face b blank; the editors print the last sign in italics, as doubtful, and find 030 \"moins vraisemblable\" (CHIC 1996, 129). SI writes ṣi, as in Linear A MA-SI-DU maṣīdu, and TE the feminine -t of ṣiyyâ. Rival: šīt 'remnant', Eblaite GÍN.IR = si-tum /Siyt/ (Sanmartín GlOS 2, 269), of Akkadian šêtu 'to remain, be left over' (AHw 1221)."
     },
     {
       "word": "SI*-RO*",
@@ -2818,7 +2941,7 @@
           "raw_sequence": "011-010 ><"
         }
       ],
-      "note": "Face γ of the green jasper prism CHIC_304, with 010 in italics in CHIC (1996, 283); the other faces read di-ra 'circle, association' and a non-script sign, [036]-ra, and [076]-ra-re. The title of si*-ru* on the Knossos nodule CHIC_026, spelled here with RO, its o dead as in Linear A sa-ro šarr 'king'. Rival: ṣīr 'messenger' (HALOT 1024, II ṣîr); śar 'prince', Ugaritic šr (III) (DULAT 829)."
+      "note": "Face γ of the green jasper prism CHIC_304, with 010 in italics, as doubtful, in CHIC (1996, 283); the other faces read di-ra 'circle, association' and a non-script sign, [036]-ra, and [076]-ra-re. The title of si*-ru* on the Knossos nodule CHIC_026, spelled here with RO, its o dead as in Linear A sa-ro šarr 'king'. Rival: ṣīr 'messenger' (HALOT 1024, II ṣîr); śar 'prince', Ugaritic šr (III) (DULAT 829)."
     },
     {
       "word": "I*-RU-RA-PI*",
@@ -3095,7 +3218,7 @@
           "raw_sequence": "038-047-047 *153 20∆ *158 20∆ *154 20∆ *155 20∆"
         }
       ],
-      "note": "Opens the first row of the Phaistos tablet CHIC_122, before *153 and three more commodities at 20 each; the second row, at 25 each, has no heading (CHIC 1996, 182). The Knossos medallion CHIC_043 has na*-ka-ka before *153 32 (CHIC 1996, 95).",
+      "note": "Opens the first row of the Phaistos tablet CHIC_122, before *153 and three more commodities at 20 each; the second row, at 25 each, has no heading (CHIC 1996, 182). CHIC prints both 047 in italics, as doubtful, and the four logograms of both rows. The Knossos medallion CHIC_043 has na*-ka-ka before *153 32, its 047-047 upright (CHIC 1996, 95): the doubled ka heads *153 there as here.",
       "linear_a_parallels": []
     },
     {
@@ -3135,7 +3258,7 @@
           "raw_sequence": "X 038-054-034 20 | vacat"
         }
       ],
-      "note": "Face c of the Knossos bar CHIC_057, X ja-ma-su 20, with 054 in italics (HM 1288; CHIC 1996, 110); face d, si*-te*-wa* 'the sum' 50, is the sum of the three faces before it. Booked like ʿIṣṣūr on face b, ja-ma-su is a man's name, the verb of a sentence name without its god, as in Yaʿmus-ʾEl at Mari. Its ʿ goes unwritten, ma carries the stem's own a and su the nominative -u, as in Linear A JA-SA-MU 'he hears'.",
+      "note": "Face c of the Knossos bar CHIC_057, X ja-ma-su 20, with 054 in italics, as doubtful (HM 1288; CHIC 1996, 110); face d, si*-te*-wa* 'the sum' 50, is the sum of the three faces before it. Booked like ʿIṣṣūr on face b, ja-ma-su is a man's name, the verb of a sentence name without its god, as in Yaʿmus-ʾEl at Mari. Its ʿ goes unwritten, ma carries the stem's own a and su the nominative -u, as in Linear A JA-SA-MU 'he hears'.",
       "root": "ʿ-m-s",
       "proto_semitic": {
         "id": "K0639",
@@ -3357,7 +3480,7 @@
           "raw_sequence": "038-010"
         }
       ],
-      "note": "Legend of fourteen seals, the round seal CHIC_181 and three- and four-sided prisms from Malia, Sitia, Kastelli, Lakonia, Mirabello and unrecorded find-places (CHIC 1996, 216–289). On the prisms it stands beside [044]-ta* (044-049), [044]-ṯ (044-005) and 036-092; no seal carries both ja-ro* and ja-ro*-re (038-010-031)."
+      "note": "Legend of fourteen seals, the round seal CHIC_181 and three- and four-sided prisms from Malia, Sitia, Kastelli, Lakonia, Mirabello and unrecorded find-places (CHIC 1996, 216–289); CHIC prints both signs in italics, as doubtful, on α of CHIC_311. On the prisms it stands beside [044]-ta* (044-049), [044]-ṯ (044-005) and 036-092; no seal carries both ja-ro* and ja-ro*-re (038-010-031)."
     },
     {
       "word": "JA-RO*-*28B",
@@ -3634,7 +3757,7 @@
           "raw_sequence": "038-010-034 ><"
         }
       ],
-      "note": "The only inscribed face of the white steatite three-sided prism CHIC_239 from Praisos, 038-010-034, its direction open; the editors describe the face as \"assez usé\", set 010 and 034 in italics, and find 036 a less likely reading of the middle sign (AM AE.1191; CHIC 1996, 244–245).",
+      "note": "The only inscribed face of the white steatite three-sided prism CHIC_239 from Praisos, 038-010-034, its direction open; the editors describe the face as \"assez usé\", set 010 and 034 in italics, as doubtful, and find 036 a less likely reading of the middle sign (AM AE.1191; CHIC 1996, 244–245).",
       "proto_semitic": null
     },
     {
@@ -3851,7 +3974,7 @@
           "raw_sequence": "047-049-013 ><"
         }
       ],
-      "note": "Face γ of the dark green jasper four-sided prism CHIC_312 from Xida (Lyttos), 047-049-013, its direction open; the other faces have ja-ro*-re, [036]-ru*-re and X [076]-ra (AM 1910.234; CMS VI, •; CHIC 1996, 289). The Malia tablets CHIC_119 and CHIC_120 have ku-ta*-ra (073-049-013). Rival: Katara, a town of western Crete, written KA-TA-RE on the Khania tablet KH 41 and ka-ta-ra in Linear B; or ktr, the name of a group or profession, \"etym. unc.\", listed between potters and cymbalists in KTU 4.126:29 (DULAT 465).",
+      "note": "Face γ of the dark green jasper four-sided prism CHIC_312 from Xida (Lyttos), 047-049-013, its direction open; the other faces have ja-ro*-re, [036]-ru*-re and X [076]-ra (AM 1910.234; CMS VI, •; CHIC 1996, 289). CHIC prints 013 in italics, as doubtful. Read as printed, the group has the three radicals of Kothar, and its -ta*-ra ends ku-ta*-ra (073-049-013), upright, on the Malia tablets CHIC_119 and CHIC_120. Rival: Katara, a town of western Crete, written KA-TA-RE on the Khania tablet KH 41 and ka-ta-ra in Linear B; or ktr, the name of a group or profession, \"etym. unc.\", listed between potters and cymbalists in KTU 4.126:29 (DULAT 465).",
       "proto_semitic": {
         "id": "2773",
         "form": "*kuṯar-"
@@ -4593,7 +4716,7 @@
           "raw_sequence": "070-047-047 | *153 32"
         }
       ],
-      "note": "Face b of the Knossos clay medallion CHIC_043 (HM 1269; CHIC 1996, 95), na*-ka-ka over *153 32, with *153 in italics; face a has [007]-ro*-[006]-ri* and a₂*-ro* | ni*-ti*. Ja-ka-ka (038-047-047) heads the first row of the Phaistos tablet CHIC_122 before *153 and three other commodities (CHIC 1996, 182). Rival: ḥ-g-g 'we keep the feast', Hebrew ḥgg 'to celebrate a feast, make pilgrimage' (HALOT 290); kakkaru 'metal disk (weighing one talent), round loaf of bread' (CAD K 49), Ugaritic kkr 'talent' (DULAT 430–431).",
+      "note": "Face b of the Knossos clay medallion CHIC_043 (HM 1269; CHIC 1996, 95), na*-ka-ka over *153 32, with *153 in italics, as doubtful; face a has [007]-ro*-[006]-ri* and a₂*-ro* | ni*-ti*. Ja-ka-ka (038-047-047) heads the first row of the Phaistos tablet CHIC_122 before *153 and three other commodities (CHIC 1996, 182). Rival: ḥ-g-g 'we keep the feast', Hebrew ḥgg 'to celebrate a feast, make pilgrimage' (HALOT 290); kakkaru 'metal disk (weighing one talent), round loaf of bread' (CAD K 49), Ugaritic kkr 'talent' (DULAT 430–431).",
       "linear_a_parallels": []
     },
     {
@@ -4724,7 +4847,7 @@
           "raw_sequence": "]•[ 1 ]| 070-019-009 1"
         }
       ],
-      "note": "Face c of the Knossos clay bar CHIC_061, ]• [1] | na*-sa-i* 1, with 009 in italics (HM 1297; CHIC 1996, 115). Every surviving entry on faces a–d counts 1, a-du-re 'noble' among them, and face e has du-na*-na* 12 'vats'. Without 009 the stem is the Myrtos–Pyrgos seal impression na*-sa (CMS II, 6, 230). Rival: Punic nšʾ 'offering': nšʾ lʾlm 'offering to the gods' (Hofra 87:2; DNWSI 763); Akkadian nišū 'people … serfs, retainers' (CAD N/2 283).",
+      "note": "Face c of the Knossos clay bar CHIC_061, ]• [1] | na*-sa-i* 1, with 009 in italics, as doubtful (HM 1297; CHIC 1996, 115). Every surviving entry on faces a–d counts 1, a-du-re 'noble' among them, and face e has du-na*-na* 12 'vats'. Without 009 the stem is the Myrtos–Pyrgos seal impression na*-sa (CMS II, 6, 230). Rival: Punic nšʾ 'offering': nšʾ lʾlm 'offering to the gods' (Hofra 87:2; DNWSI 763); Akkadian nišū 'people … serfs, retainers' (CAD N/2 283).",
       "proto_semitic": {
         "id": "S38",
         "form": "*nśʾ-"
@@ -4768,6 +4891,42 @@
       ],
       "note": "Face γ of the three-sided dark green jasper prism CHIC_273 from Mirabello (CMS X, 312; CHIC 1996, 262–263), X 070-005-050 ><. Face α, X 054-005-050 ma-ṯ-ti*, differs only in its first sign, and β between them has sa-re-ta₂* 'queen, lady'.",
       "proto_semitic": null
+    },
+    {
+      "word": "NA*-U*-NU*",
+      "ch_sequence": "070-028-041",
+      "sign_value_basis": "070=na SPECULATIVE; 028=u SPECULATIVE; 041=nu SPECULATIVE",
+      "reading": "na*-u*-nu*",
+      "meaning": "unassigned seal legend on the vase handle CHIC_133 from Myrtos-Pyrgos",
+      "root": "",
+      "proto_semitic": null,
+      "cognates": {},
+      "symmetric_rivals": {},
+      "linear_a_parallels": [],
+      "tier": 0,
+      "confidence": "UNASSIGNED",
+      "confidence_score": 0.0,
+      "semantic_field": "unassigned",
+      "tags": [
+        "seal_impression",
+        "vase",
+        "unassigned_control"
+      ],
+      "language_layer": "Unassigned",
+      "language_family": "Unassigned",
+      "attestation_count": 1,
+      "attestations": [
+        "CHIC_133"
+      ],
+      "attestation_details": [
+        {
+          "id": "CHIC_133",
+          "site": "Myrtos-Pyrgos",
+          "face": "a",
+          "raw_sequence": "070-028-041 0"
+        }
+      ],
+      "note": "Stamped on the clay vase handle CHIC_133 from Myrtos-Pyrgos, the seal legend 070-028-041 (HM 1096; CHIC 1996, 191)."
     },
     {
       "word": "NE-DU-TA*-SU",
@@ -4852,7 +5011,7 @@
           "raw_sequence": "052-054-038 0"
         }
       ],
-      "note": "Impression of a one-faced seal on a clay boulette from Malia Quartier Mu, CHIC_130 (HM 1087; CHIC 1996, 188–189): 052-054-038 0, with 038 in italics. The CHIC editors set the three signs in a circle and no cross marks the first, so the order is open; read from 052 they give ne-ma-ja. In Linear A the root is spelled with a: NA-MA (HT Zd 155), TA-NA-MA-JE (PE 6).",
+      "note": "Impression of a one-faced seal on a clay boulette from Malia Quartier Mu, CHIC_130 (HM 1087; CHIC 1996, 188–189): 052-054-038 0, with 038 in italics, as doubtful. The CHIC editors set the three signs in a circle and no cross marks the first, so the order is open; read from 052 they give ne-ma-ja. In Linear A the root is spelled with a: NA-MA (HT Zd 155), TA-NA-MA-JE (PE 6).",
       "proto_semitic": {
         "id": "2611",
         "form": "*nʕm"
@@ -4940,7 +5099,7 @@
           "raw_sequence": "041-031-011 ><"
         }
       ],
-      "note": "Face β of the olive-green steatite three-sided prism CHIC_271 from Malia, 041-031-011 with the direction open, read here from 011 (HM 97; CHIC 1996, 269). Santamaría (2023; 2025, §86) takes the prism for probable pseudo-writing or a trial piece. The Hebrew plural sarnê shows the base *sarn-: RE writes the r of the cluster, its e dead, and NU the nominative nu, as in qa*-da*-ru qadru. Ugaritic srn may be an Anatolian loan (Garbini, cited in DULAT 759); the Hebrew Bible has the word only for the Philistine lords. Rival: the face read from 041, nu*-re-si*, on the stem of nu*-re-[044] on δ of the Malia prism CHIC_307, Nūr- 'light', Ugaritic nr 'lamp' (DULAT 633)."
+      "note": "Face β of the olive-green steatite three-sided prism CHIC_271 from Malia, 041-031-011 with the direction open, read here from 011 (HM 97; CHIC 1996, 269), with 031 in italics, as doubtful; read with it, the face gives s-r-n whole. Santamaría (2023; 2025, §86) takes the prism for probable pseudo-writing or a trial piece. The Hebrew plural sarnê shows the base *sarn-: RE writes the r of the cluster, its e dead, and NU the nominative nu, as in qa*-da*-ru qadru. Ugaritic srn may be an Anatolian loan (Garbini, cited in DULAT 759); the Hebrew Bible has the word only for the Philistine lords. Rival: the face read from 041, nu*-re-si*, on the stem of nu*-re-[044] on δ of the Malia prism CHIC_307, Nūr- 'light', Ugaritic nr 'lamp' (DULAT 633)."
     },
     {
       "word": "PA*-DI",
@@ -5079,6 +5238,42 @@
       "note": "Face a of the Knossos four-sided clay bar CHIC_065, KN Hh (08) 01, X 072-049-071-050-005-063 1 X 047-053 1 (HM 1294+1300; CHIC 1996, 119). 071, three wavy lines, has no value, and its one other group, 038-071-066-070 400 on CHIC_059, holds 066, which has none either. Face d counts pa*-ta* 1 before saffron (*158), *167 and figs (*155). The sister bar CHIC_066, KN Hh (08) 02, ends a group of 1 in the same two signs, ]005-063 1."
     },
     {
+      "word": "PI*-KI-NU*",
+      "ch_sequence": "020-016-041",
+      "sign_value_basis": "020=pi SPECULATIVE; 016=ki CANDIDATE; 041=nu SPECULATIVE",
+      "reading": "pi*-ki-nu*",
+      "meaning": "unassigned group on face α of the Malia medallion CHIC_082",
+      "root": "",
+      "proto_semitic": null,
+      "cognates": {},
+      "symmetric_rivals": {},
+      "linear_a_parallels": [],
+      "tier": 0,
+      "confidence": "UNASSIGNED",
+      "confidence_score": 0.0,
+      "semantic_field": "unassigned",
+      "tags": [
+        "medallion",
+        "malia_mu",
+        "unassigned_control"
+      ],
+      "language_layer": "Unassigned",
+      "language_family": "Unassigned",
+      "attestation_count": 1,
+      "attestations": [
+        "CHIC_082"
+      ],
+      "attestation_details": [
+        {
+          "id": "CHIC_082",
+          "site": "Malia (Quartier Mu)",
+          "face": "alpha",
+          "raw_sequence": "020-016-041 ><"
+        }
+      ],
+      "note": "Face α of the clay medallion CHIC_082 from Malia, Quartier Mu, 020-016-041 ><, with face β blank (HM 1664; CHIC 1996, 135)."
+    },
+    {
       "word": "RA-DU-*28B",
       "ch_sequence": "013-056-068",
       "sign_value_basis": "013=ra CANDIDATE; 056=du CANDIDATE; 068=*28b CANDIDATE",
@@ -5111,7 +5306,7 @@
           "raw_sequence": "X 013-056-068"
         }
       ],
-      "note": "Face γ of the Knossos nodule CHIC_002, X ra-du-*28b, with 013 in italics (HM 187; CHIC 1996, 67). The CHIC editors file it among the nodules with an inscription and no seal impression; β is blank, and δ has ]050-016 >?, a group noted in the apparatus as recurring on face a of the Knossos medallion CHIC_032."
+      "note": "Face γ of the Knossos nodule CHIC_002, X ra-du-*28b, with 013 in italics, as doubtful (HM 187; CHIC 1996, 67). The CHIC editors file it among the nodules with an inscription and no seal impression; β is blank, and δ has ]050-016 >?, a group noted in the apparatus as recurring on face a of the Knossos medallion CHIC_032."
     },
     {
       "word": "RA-TI*",
@@ -5385,7 +5580,7 @@
           "raw_sequence": "062-034-002-056-070-025-019-051-070-094-034-056-077-049-038-029"
         }
       ],
-      "note": "Face c of the Knossos four-sided clay bar CHIC_058, ro*-na*-ṯ 60 X su-pu* 20, with 002 in italics for wear at the lower edge (HM 1287; CHIC 1996, 111). Signs 2–3 of the blue limestone offering table CHIC_328 from Malia, [062]-su-pu*-du-…, where the pair stands undamaged (HM E 415; CHIC 1996, 315). Linear A SU-PU is the bowl of HT 31, written into the vessel sign *415 and counted 10; the Knossos bar records 20. On the offering table the word can designate the vessel itself, as Akkadian šappu stands on its stand for libations. Rival: on CHIC_328, su-pu*-du from √s-p-d 'lament' (Akkadian sapādu 'to mourn', CAD S 150)."
+      "note": "Face c of the Knossos four-sided clay bar CHIC_058, ro*-na*-ṯ 60 X su-pu* 20, with 002 in italics, as doubtful, for wear at the lower edge (HM 1287; CHIC 1996, 111). Signs 2–3 of the blue limestone offering table CHIC_328 from Malia, [062]-su-pu*-du-…, where the pair stands undamaged (HM E 415; CHIC 1996, 315). Linear A SU-PU is the bowl of HT 31, written into the vessel sign *415 and counted 10; the Knossos bar records 20. On the offering table the word can designate the vessel itself, as Akkadian šappu stands on its stand for libations. Rival: on CHIC_328, su-pu*-du from √s-p-d 'lament' (Akkadian sapādu 'to mourn', CAD S 150)."
     },
     {
       "word": "KA-PU*-TA₂*",
@@ -5435,7 +5630,7 @@
           "raw_sequence": "]002-061 | *170 10 050-070-013-063-038"
         }
       ],
-      "note": "Face a of the Malia Palace four-sided clay bar CHIC_113 opens X ka-pu*-ta₂* | ta*-ja[ (HM 1390; CHIC 1996, 164–165). Its twin CHIC_112 shares three of its groups, 042-049-016-016, -002-061 and 042-063-060 | 008-070, and opens face c with ]pu*-ta₂* | *170 10, restored [ka]-pu*-ta₂* (HM 1391; CHIC 1996, 162–163). The word heads an entry on both bars, and on CHIC_112 a logogram counted 10 follows it, as HT 31 has the vessel sign and its count beside SU-PU. kapp- with the plural -āt of Ugaritic kpt, ta₂ writing the -t as in a-ma-ta₂* ʾamat; PU writes u where the plural has ā. Read as kappūt-, an abstract in -ūt for the set of bowls, the word has the vowel PU writes, as re-pu₂*-ta₂* writes rabbūt; nouns in -ūt denote containers in Targumic tēbūtā 'chest, ark' for Hebrew tēbāh (Ps.-J. Gen 6:14; HALOT 1677) and Arabic tābūt (Q 20:39), but no word for a bowl in -ūt is attested. In 1 Kgs 7:50 and Jer 52:18–19 the kappôt stand beside the sippôt, the plural of the sap that su-pu* writes. Rival: kibtu 'wheat', Mari ka-ba-tum, Nuzi ki-pa-tu (CAD K 340)."
+      "note": "Face a of the Malia Palace four-sided clay bar CHIC_113 opens X ka-pu*-ta₂* | ta*-ja[, with 047 in italics, as doubtful (HM 1390; CHIC 1996, 164–165). Its twin CHIC_112 shares three of its groups, 042-049-016-016, -002-061 and 042-063-060 | 008-070, and opens face c with ]pu*-ta₂* | *170 10, its 002 in italics, restored [ka]-pu*-ta₂* (HM 1391; CHIC 1996, 162–163). The word heads an entry on both bars, and on CHIC_112 a logogram counted 10 follows it, as HT 31 has the vessel sign and its count beside SU-PU. kapp- with the plural -āt of Ugaritic kpt, ta₂ writing the -t as in a-ma-ta₂* ʾamat; PU writes u where the plural has ā. Read as kappūt-, an abstract in -ūt for the set of bowls, the word has the vowel PU writes, as re-pu₂*-ta₂* writes rabbūt; nouns in -ūt denote containers in Targumic tēbūtā 'chest, ark' for Hebrew tēbāh (Ps.-J. Gen 6:14; HALOT 1677) and Arabic tābūt (Q 20:39), but no word for a bowl in -ūt is attested. In 1 Kgs 7:50 and Jer 52:18–19 the kappôt stand beside the sippôt, the plural of the sap that su-pu* writes. Rival: kibtu 'wheat', Mari ka-ba-tum, Nuzi ki-pa-tu (CAD K 340)."
     },
     {
       "word": "TU*-PU*",
@@ -5482,7 +5677,7 @@
           "raw_sequence": "X 058-002 22"
         }
       ],
-      "note": "Face ε of the Knossos clay bar CHIC_053, X tu*-pu* 22 (HM 1296; CHIC 1996, 105); faces β and δ count the amphora *160 (170, 110) and the arrow *176 (160, 170). The Linear B tablets of Knossos count fruit trees one by one, su-za ARB 1770 'fig trees' (KN Gv 862.1). Rival: tōp 'drum', Ugaritic tp (KTU 1.108:4; DULAT 861), Hebrew tōp (HALOT 1771–1772)."
+      "note": "Face ε of the Knossos clay bar CHIC_053, X tu*-pu* 22, with 002 in italics, as doubtful (HM 1296; CHIC 1996, 105); faces β and δ count the amphora *160 (170, 110) and the arrow *176 (160, 170), both in italics too. The Linear B tablets of Knossos count fruit trees one by one, su-za ARB 1770 'fig trees' (KN Gv 862.1). Rival: tōp 'drum', Ugaritic tp (KTU 1.108:4; DULAT 861), Hebrew tōp (HALOT 1771–1772)."
     },
     {
       "word": "DU-RA-TU*",
@@ -5642,7 +5837,7 @@
           "raw_sequence": "]070-058[ ]10[ ><"
         }
       ],
-      "note": "Face β of the Knossos four-sided clay bar CHIC_055, ]na*-tu*[ ]10[, broken on both sides, with a trace above 070; CHIC marks the direction ><, so tu*-na* reads as well (HM 1301; CHIC 1996, 107)."
+      "note": "Face β of the Knossos four-sided clay bar CHIC_055, ]na*-tu*[ ]10[, broken on both sides, with 070 in italics, as doubtful, and a trace above it; CHIC marks the direction ><, so tu*-na* reads as well (HM 1301; CHIC 1996, 107)."
     },
     {
       "word": "U*-JA-PU*",
@@ -5682,6 +5877,127 @@
         }
       ],
       "note": "Face d of the Knossos four-sided clay bar CHIC_058, u*-ja-pu* 90 [078]-ṣu*-na*-ri*-[045] 30 (HM 1287; CHIC 1996, 111), a dry measure counted as the Hebrew ʾêpāh is counted. Face bA of the Knossos bar CHIC_059 has u*-te*-pu*, with the same first and last signs."
+    },
+    {
+      "word": "U*-NA*",
+      "ch_sequence": "028-070",
+      "sign_value_basis": "028=u SPECULATIVE; 070=na SPECULATIVE",
+      "reading": "wannā",
+      "meaning": "and behold",
+      "root": "w + h-n",
+      "proto_semitic": null,
+      "cognates": {},
+      "symmetric_rivals": {},
+      "linear_a_parallels": [
+        "U-NA 'and behold' (IO Za 2, IO Za 9, IO Za 16, KO Za 1, PK Za 8, PK Za 11, PK Za 12, PK Za 27, SY Za 2, TL Za 1)"
+      ],
+      "tier": 1,
+      "confidence": "SPECULATIVE",
+      "confidence_score": 0.2,
+      "semantic_field": "particle",
+      "tags": [
+        "medallion",
+        "malia_mu",
+        "shared_with_linear_a"
+      ],
+      "language_layer": "Semitic",
+      "language_family": "Semitic",
+      "attestation_count": 1,
+      "attestations": [
+        "CHIC_081"
+      ],
+      "attestation_details": [
+        {
+          "id": "CHIC_081",
+          "site": "Malia (Quartier Mu)",
+          "face": "alpha",
+          "raw_sequence": "028-070 ><"
+        }
+      ],
+      "note": "Face α of the clay medallion CHIC_081 from Malia, Quartier Mu, 028-070 ><, with face β blank (HM 1663; CHIC 1996, 135). The spelling is that of Linear A U-NA wannā 'and behold', which only the stone libation vessels have, never a clay label like this one."
+    },
+    {
+      "word": "U*-TA*-TA*",
+      "ch_sequence": "028-049-049",
+      "sign_value_basis": "028=u SPECULATIVE; 049=ta SPECULATIVE",
+      "reading": "uṭṭatu / *u-ta-ta",
+      "meaning": "grain (wheat or barley)",
+      "root": "ḥ-n-ṭ",
+      "proto_semitic": {
+        "id": "2691",
+        "form": "*ḥiṭṭ-at-"
+      },
+      "cognates": {
+        "Akkadian": "uṭṭatu (uṭṭetu, eṭṭetu) 'edible grain (wheat or barley)' (CAD U/W 349)",
+        "Ugaritic": "ḥṭt 'wheat' (DULAT 372)",
+        "Hebrew": "ḥiṭṭā 'wheat' (HALOT 307)"
+      },
+      "symmetric_rivals": {
+        "Egyptian": "jt 'barley; grain' (Wb 1, 142.10–20)"
+      },
+      "linear_a_parallels": [],
+      "tier": 1,
+      "confidence": "SPECULATIVE",
+      "confidence_score": 0.2,
+      "semantic_field": "commodity",
+      "tags": [
+        "commodity",
+        "loanword",
+        "knossos",
+        "clay_bar"
+      ],
+      "language_layer": "Akkadian loanword",
+      "language_family": "Semitic",
+      "attestation_count": 1,
+      "attestations": [
+        "CHIC_059"
+      ],
+      "attestation_details": [
+        {
+          "id": "CHIC_059",
+          "site": "Knossos",
+          "face": "aA",
+          "raw_sequence": "X 028-049-049 X 044-005 40["
+        }
+      ],
+      "note": "Face aA of the Knossos four-sided clay bar CHIC_059, X u*-ta*-ta* X [044]-ṯ 40[ (AM 1910.210; CHIC 1996, 113); face dA has pa*-ta* 'piece of bread' 11. Its u- is the Akkadian vowel, where Ugaritic ḥṭt and Hebrew ḥiṭṭā keep the ḥ, so the word came to Crete as an Akkadian loan. On face dB the same opening goes on differently, 028-049-007-042[, so only face aA shows where the word ends."
+    },
+    {
+      "word": "U*-TA₂*-TA*-KA",
+      "ch_sequence": "028-061-049-047",
+      "sign_value_basis": "028=u SPECULATIVE; 061=ta₂ SPECULATIVE; 049=ta SPECULATIVE; 047=ka CANDIDATE",
+      "reading": "u*-ta₂*-ta*-ka",
+      "meaning": "unassigned legend of the round signet CHIC_186 from Kalo Chorio",
+      "root": "",
+      "proto_semitic": null,
+      "cognates": {},
+      "symmetric_rivals": {},
+      "linear_a_parallels": [],
+      "tier": 0,
+      "confidence": "UNASSIGNED",
+      "confidence_score": 0.0,
+      "semantic_field": "unassigned",
+      "tags": [
+        "seal",
+        "round_signet",
+        "hard_stone",
+        "unassigned_control"
+      ],
+      "language_layer": "Unassigned",
+      "language_family": "Unassigned",
+      "attestation_count": 1,
+      "attestations": [
+        "CHIC_186"
+      ],
+      "attestation_details": [
+        {
+          "id": "CHIC_186",
+          "site": "Kalo Chorio",
+          "face": "α",
+          "raw_sequence": "X 028-061-049-047 0"
+        }
+      ],
+      "note": "The legend of the white carnelian round signet CHIC_186 from Kalo Chorio, X u*-ta₂*-ta*-ka (AM 1938.932; CHIC 1996, 218)."
     },
     {
       "word": "U*-TE*-PU*",
@@ -5818,7 +6134,7 @@
           "raw_sequence": "010-070-005 60 X 034-002 20"
         }
       ],
-      "note": "Face c of the Knossos four-sided clay bar CHIC_058, ro*-na*-ṯ 60 before X 034-002 20, with 010 and 002 in italics (HM 1287; CHIC 1996, 111). CHIC files the bar among those with one pinched end and a suspension hole, and none of its entries carries a logogram. On face a stand maidservants, a-ma-ta₂* 1640; face b has ka-na*-re 80 and 078-032-034 50, face d 028-038-002 90 and 078-032-070-023-045 30, with 023 and 045 in italics."
+      "note": "Face c of the Knossos four-sided clay bar CHIC_058, ro*-na*-ṯ 60 before X 034-002 20, with 010 and 002 in italics, as doubtful (HM 1287; CHIC 1996, 111). CHIC files the bar among those with one pinched end and a suspension hole, and none of its entries carries a logogram. On face a stand maidservants, a-ma-ta₂* 1640; face b has ka-na*-re 80 and 078-032-034 50, face d 028-038-002 90 and 078-032-070-023-045 30, with 023 and 045 in italics."
     },
     {
       "word": "RO*-RE",
@@ -5854,6 +6170,43 @@
         }
       ],
       "note": "Face α of the three-sided grey and brown jasper prism CHIC_254, from Crete with no recorded findspot (Metaxas Collection 181; CMS IV, 137; CHIC 1996, 253). Face β has 044-005, and γ 036-092-031 >?, which CHIC compares with β of CHIC_272. For α its apparatus reads \"Compléter <038>-010-031 (24 exemples) ??\", the group ja-ro*-re; on seven other prisms ja-ro*-re stands beside 036-092-031, as here."
+    },
+    {
+      "word": "RO*-RU*-U*",
+      "ch_sequence": "010-092-028",
+      "sign_value_basis": "010=ro SPECULATIVE; 092=ru SPECULATIVE; 028=u SPECULATIVE",
+      "reading": "ro*-ru*-u*",
+      "meaning": "unassigned seal legend on the nodules CHIC_172 from Malia, Quartier Mu",
+      "root": "",
+      "proto_semitic": null,
+      "cognates": {},
+      "symmetric_rivals": {},
+      "linear_a_parallels": [],
+      "tier": 0,
+      "confidence": "UNASSIGNED",
+      "confidence_score": 0.0,
+      "semantic_field": "unassigned",
+      "tags": [
+        "nodule",
+        "seal_impression",
+        "malia_mu",
+        "unassigned_control"
+      ],
+      "language_layer": "Unassigned",
+      "language_family": "Unassigned",
+      "attestation_count": 1,
+      "attestations": [
+        "CHIC_172"
+      ],
+      "attestation_details": [
+        {
+          "id": "CHIC_172",
+          "site": "Malia (Quartier Mu)",
+          "face": "alpha",
+          "raw_sequence": "010-092-028 ><"
+        }
+      ],
+      "note": "A seal legend, 010-092-028 ><, stamped on the clay nodules CHIC_172 from Malia, Quartier Mu (HM 1083–1085, 1088; CHIC 1996, 211)."
     },
     {
       "word": "RO*-TA*",
@@ -6058,7 +6411,7 @@
           "raw_sequence": "077-038 ><"
         }
       ],
-      "note": "Face α of the four-sided green jasper prism CHIC_293 from Adromili, 077-038 >< (HM 1694; CMS II, 2, 256; CHIC 1996, 277). Face β has ja-ro*-re, γ a-ma-ta₂* after a decorative motif, δ 044-049. CHIC marks the direction of α ><, so ja-ru reads as well.",
+      "note": "Face α of the four-sided green jasper prism CHIC_293 from Adromili, 077-038 >< with 077 in italics, as doubtful (HM 1694; CMS II, 2, 256; CHIC 1996, 277). Face β has ja-ro*-re, γ a-ma-ta₂* after a decorative motif, δ 044-049. CHIC marks the direction of α ><, so ja-ru reads as well. Read as printed, the pair is the Linear A name RU-JA of the Knossos roundel KN Wc 26.",
       "root": "r-w-y",
       "proto_semitic": {
         "id": "715",
@@ -6097,7 +6450,7 @@
           "raw_sequence": "019-039-038-031 ><"
         }
       ],
-      "note": "Face γ of the four-sided chalcedony prism CHIC_303, of uncertain provenance, 019-039-038-031 >< with 019 and 038 in italics (Metropolitan Museum 26.31.157; CMS XII, 109; CHIC 1996, 282–283). Face α has X 062-020-028, β a-ma-ta₂* 'maidservant' and δ 044-049. CHIC marks the direction ><, so re-ja-di-sa reads as well.",
+      "note": "Face γ of the four-sided chalcedony prism CHIC_303, of uncertain provenance, 019-039-038-031 >< with 019 and 038 in italics, as doubtful (Metropolitan Museum 26.31.157; CMS XII, 109; CHIC 1996, 282–283). Face α has X 062-020-028, β a-ma-ta₂* 'maidservant' and δ 044-049. CHIC marks the direction ><, so re-ja-di-sa reads as well.",
       "proto_semitic": null
     },
     {
@@ -6329,7 +6682,7 @@
           "raw_sequence": "019-095-052"
         }
       ],
-      "note": "Facing a-sa on another face or register on eight CHIC seals and KN S (4/4) 01, as on the Archanes ivory bar CHIC_315 (H, I), and on the Knossos sealing CHIC_179, where it breaks off after 095. The Phourni bone cylinder CMS II,1 392 has the pair too. It never stands without a-sa.",
+      "note": "Facing a-sa on another face or register on eight CHIC seals and KN S (4/4) 01, as on the Archanes ivory bar CHIC_315 (H, I), and on the Knossos sealing CHIC_179, where it breaks off after 095. The Phourni bone cylinder CMS II,1 392 has the pair too. It never stands without a-sa. CHIC prints 095 in italics, as doubtful, on eight of its nine CHIC faces, and 052 on two; the group stands upright on CHIC_203 β, always after a-sa, and Linear A writes the same SA-RA in (J)A-SA-SA-RA-ME.",
       "root": "y-š-r",
       "proto_semitic": {
         "id": "1446",
@@ -6466,6 +6819,44 @@
       }
     },
     {
+      "word": "SE*-I*",
+      "ch_sequence": "053-008",
+      "sign_value_basis": "053=se SPECULATIVE; 008=i SPECULATIVE",
+      "reading": "se*-i*",
+      "meaning": "unassigned legend of the round signet CHIC_187 from Malia",
+      "root": "",
+      "proto_semitic": null,
+      "cognates": {},
+      "symmetric_rivals": {},
+      "linear_a_parallels": [],
+      "tier": 0,
+      "confidence": "UNASSIGNED",
+      "confidence_score": 0.0,
+      "semantic_field": "unassigned",
+      "tags": [
+        "seal",
+        "round_signet",
+        "hard_stone",
+        "malia",
+        "unassigned_control"
+      ],
+      "language_layer": "Unassigned",
+      "language_family": "Unassigned",
+      "attestation_count": 1,
+      "attestations": [
+        "CHIC_187"
+      ],
+      "attestation_details": [
+        {
+          "id": "CHIC_187",
+          "site": "Malia",
+          "face": "α",
+          "raw_sequence": "053-008 ><"
+        }
+      ],
+      "note": "On the rock-crystal round signet CHIC_187 from Malia, 053-008 >< (HM/Coll. G. 3344; CHIC 1996, 218)."
+    },
+    {
       "word": "SE*-JA-DI",
       "ch_sequence": "053-038-039",
       "sign_value_basis": "053=se SPECULATIVE; 038=ja PROBABLE; 039=di CANDIDATE",
@@ -6560,6 +6951,43 @@
       "note": "Face γ of the Knossos clay nodule CHIC_026, X 011-092, with the grain sign *153 on face δ; face α carries two seal impressions, one hieroglyphic (#168), and face β is blank (HM 207; CHIC 1996, 83). Grain beside the title matches Linear A, where SI-RU-MA-RI-TA₂ 'singer of the Lady' receives GRA 1 on HT 90. SI gives the participle šār the i of the i ~ a alternation, as Linear A SI-RU does. Rival: šīr 'song', syllabic Ugaritic ši-i-ru (Ug 5 137 III 7; DULAT 828), Akkadian šēru B 'song' (CAD Š/2 335); or śar 'prince, official' (DULAT 829; HALOT 1350–1353)."
     },
     {
+      "word": "SE*-SE*-RU",
+      "ch_sequence": "053-053-077",
+      "sign_value_basis": "053=se SPECULATIVE; 077=ru PROBABLE",
+      "reading": "se*-se*-ru",
+      "meaning": "unassigned group on face α of the Knossos medallion CHIC_047",
+      "root": "",
+      "proto_semitic": null,
+      "cognates": {},
+      "symmetric_rivals": {},
+      "linear_a_parallels": [],
+      "tier": 0,
+      "confidence": "UNASSIGNED",
+      "confidence_score": 0.0,
+      "semantic_field": "unassigned",
+      "tags": [
+        "knossos",
+        "medallion",
+        "reduplicated",
+        "unassigned_control"
+      ],
+      "language_layer": "Unassigned",
+      "language_family": "Unassigned",
+      "attestation_count": 1,
+      "attestations": [
+        "CHIC_047"
+      ],
+      "attestation_details": [
+        {
+          "id": "CHIC_047",
+          "site": "Knossos",
+          "face": "alpha",
+          "raw_sequence": "X 053-053-077"
+        }
+      ],
+      "note": "Face α of the Knossos clay medallion CHIC_047, X se*-se*-ru (HM 1277; CHIC 1996, 97); face β has X 089-044, the logogram *156 and the number 441."
+    },
+    {
       "word": "SE*-SU-RE-NA*",
       "ch_sequence": "053-034-031-070",
       "sign_value_basis": "053=se SPECULATIVE; 034=su CANDIDATE; 031=re PROBABLE; 070=na SPECULATIVE",
@@ -6593,7 +7021,7 @@
           "raw_sequence": "X 053-034-031-070"
         }
       ],
-      "note": "Face γ of the unsealed crescent-shaped Knossos clay nodule CHIC_001, X 053-034-031-070, the first entry in CHIC (HM 183; CHIC 1996, 67). Face α carries no seal impression, β is blank, and δ has a fingernail mark. Beekes (EDG 1336) calls σισύρα of \"unclear etymology\" and Pre-Greek after Furnée; Rosół (2013, 206) sets Lewy's Hebrew šəʿirā 'hairy' among the rejected Semitic etymologies. Rival: Ugaritic ššr 'minium' (DULAT 834–835) or srn 'prince' (DULAT 759).",
+      "note": "Face γ of the unsealed crescent-shaped Knossos clay nodule CHIC_001, X 053-034-031-070, the first entry in CHIC, with 053 in italics, as doubtful (HM 183; CHIC 1996, 67); read as printed, the four signs give sisurna whole, Greek σίσυρνα. Face α carries no seal impression, β is blank, and δ has a fingernail mark. Beekes (EDG 1336) calls σισύρα of \"unclear etymology\" and Pre-Greek after Furnée; Rosół (2013, 206) sets Lewy's Hebrew šəʿirā 'hairy' among the rejected Semitic etymologies. Rival: Ugaritic ššr 'minium' (DULAT 834–835) or srn 'prince' (DULAT 759).",
       "root": "",
       "proto_semitic": null
     },
@@ -6812,7 +7240,7 @@
           "raw_sequence": "034-010"
         }
       ],
-      "note": "Face δ of the worn black steatite prism CHIC_289 from Palaikastro, PK S (3/4) 01, ]•-062[ ]034-010[ ><, with 062, 034 and 010 in italics (Sit. M 8254; CMS V, Suppl. 1B, 337; CHIC 1996, 273). Younger publishes the same seal as Palaikastro Seal 484 (2019, 334), face d. The group is broken at both ends."
+      "note": "Face δ of the worn black steatite prism CHIC_289 from Palaikastro, PK S (3/4) 01, ]•-062[ ]034-010[ ><, with 062, 034 and 010 in italics, as doubtful (Sit. M 8254; CMS V, Suppl. 1B, 337; CHIC 1996, 273). Younger publishes the same seal as Palaikastro Seal 484 (2019, 334), face d. The group is broken at both ends."
     },
     {
       "word": "TA*-NA*-NA*",
@@ -6947,7 +7375,7 @@
           "raw_sequence": "049-019-023 ><"
         }
       ],
-      "note": "Face a of the Knossos medallion CHIC_046, KN He (08) 04, 049-019-023 ><, with 019 in italics; face b counts *166 100 (HM 1272; CHIC 1996, 97). Ugaritic accounts count cypresses by the hundred: mỉt tỉšrm 'one hundred cypresses' (KTU 4.91:7), ảrbʕm l mỉt tỉšr 'one hundred and forty cypresses' (KTU 4.158:4; DULAT 842–843).",
+      "note": "Face a of the Knossos medallion CHIC_046, KN He (08) 04, 049-019-023 ><, with 019 in italics, as doubtful; face b counts *166 100, *166 in italics too (HM 1272; CHIC 1996, 97). Ugaritic accounts count cypresses by the hundred: mỉt tỉšrm 'one hundred cypresses' (KTU 4.91:7), ảrbʕm l mỉt tỉšr 'one hundred and forty cypresses' (KTU 4.158:4; DULAT 842–843).",
       "linear_a_parallels": []
     },
     {
@@ -7029,7 +7457,7 @@
           "raw_sequence": "049-041-006-057"
         }
       ],
-      "note": "X 049-041-006-025 on the incised clay vase CHIC_316 from Malia Quartier Mu, MA/M Yb 01 (HM 18382; CHIC 1996, 295), and 049-041-006-057, with 057 in italics, on the incised clay vase CHIC_327 from the Malia Palace, MA/P Yb 03 (CHIC 1996, 311). CHIC cross-refers the two.",
+      "note": "X 049-041-006-025 on the incised clay vase CHIC_316 from Malia Quartier Mu, MA/M Yb 01 (HM 18382; CHIC 1996, 295), and 049-041-006-057, with 057 in italics, as doubtful, on the incised clay vase CHIC_327 from the Malia Palace, MA/P Yb 03 (CHIC 1996, 311). CHIC cross-refers the two.",
       "root": "",
       "proto_semitic": null,
       "cognates": {},
@@ -7211,7 +7639,7 @@
           "raw_sequence": "]002-061 | *170 10 050-070-013-063-038"
         }
       ],
-      "note": "Face c of the Malia Palace four-sided clay bar CHIC_112, MA/P Hh (07) 01, ]002-061 | *170 10 050-070-013-063-038 (HM 1391; CHIC 1996, 163). On b1 of the twin bar CHIC_113, ti*-na*- opens 050-070-•-•-019 10, where CHIC suggests 023-013 for the two lost signs (HM 1390; CHIC 1996, 165)."
+      "note": "Face c of the Malia Palace four-sided clay bar CHIC_112, MA/P Hh (07) 01, ]002-061 | *170 10 050-070-013-063-038, with 002, *170 and 013 in italics, as doubtful (HM 1391; CHIC 1996, 163). On b1 of the twin bar CHIC_113, ti*-na*- opens 050-070-•-•-019 10, where CHIC suggests 023-013 for the two lost signs (HM 1390; CHIC 1996, 165)."
     },
     {
       "word": "TI*-RE-SU",
@@ -8097,7 +8525,7 @@
           "raw_sequence": "044-049"
         }
       ],
-      "note": "Group of the seals, the sealings and the Knossos accounts. On prisms it fills a face, often with [044]-ṯ on another (CHIC_264, 277, 295, 298, 301); on the Knossos medallions and bars it takes a number: 2 on CHIC_040, 634 on CHIC_042, 40 and 300 on CHIC_049, 420[ on CHIC_050, 6 on CHIC_059. On the Knossos bar CHIC_056 it stands beside each of four amounts at about a tenth of it: 46 beside 483, 85 beside 800, 44 beside 540, where CHIC prints 044 alone (\"044 pour 044-<049> ?\"), and 83 beside 800 (AM 1910.209; CHIC 1996, 108–109). CHIC reads it by division on γ of CHIC_276 (\"À lire γ1 044-005 et γ2 044-049 ?\") and on α of CHIC_302 (\"À diviser en 057-034 et 044-049 ?\"). Sign 044 has no value.",
+      "note": "Group of the seals, the sealings and the Knossos accounts. On prisms it fills a face, often with [044]-ṯ on another (CHIC_264, 277, 295, 298, 301); on the Knossos medallions and bars it takes a number: 2 on CHIC_040, 634 on CHIC_042, 40 and 300 on CHIC_049, 420[ on CHIC_050, 6 on CHIC_059. On the Knossos bar CHIC_056 it stands beside each of four amounts at about a tenth of it: 46 beside 483, 85 beside 800, 44 beside 540, where CHIC prints 044 alone (\"044 pour 044-<049> ?\"), and 83 beside 800 (AM 1910.209; CHIC 1996, 108–109). CHIC reads it by division on γ of CHIC_276 (\"À lire γ1 044-005 et γ2 044-049 ?\") and on α of CHIC_302 (\"À diviser en 057-034 et 044-049 ?\"). CHIC prints 049 in italics, as doubtful, on CHIC_188 α and CHIC_285 β, and both signs on CHIC_311 δ. Sign 044 has no value.",
       "root": "",
       "proto_semitic": null
     },
@@ -8415,7 +8843,7 @@
           "raw_sequence": "044-005"
         }
       ],
-      "note": "Group of the seals and sealings: the legend of seals, most of them prisms, often with [044]-ta* on another face, and of seal impressions from Knossos, Zakros and Palaikastro (CHIC_138, 140, 144, 145, 147, 158, 165, 174). The Knossos crescent CHIC_018 has it on both impressions of face α, from the seals of CHIC_158 and CHIC_140, and incised on γ, X 020-047 X 044-005: \"le groupe 044-005 se trouve sur les deux empreintes et en γ\" (HM 174; CHIC 1996, 76–77). On aA of the Knossos bar CHIC_059 it is counted 40[, after X 028-049-049 (AM 1910.210; CHIC 1996, 113). CHIC reads it by division on γ of CHIC_276 (\"À lire γ1 044-005 et γ2 044-049 ?\"). Sign 044 has no value.",
+      "note": "Group of the seals and sealings: the legend of seals, most of them prisms, often with [044]-ta* on another face, and of seal impressions from Knossos, Zakros and Palaikastro (CHIC_138, 140, 144, 145, 147, 158, 165, 174). The Knossos crescent CHIC_018 has it on both impressions of face α, from the seals of CHIC_158 and CHIC_140, and incised on γ, X 020-047 X 044-005: \"le groupe 044-005 se trouve sur les deux empreintes et en γ\" (HM 174; CHIC 1996, 76–77). On aA of the Knossos bar CHIC_059 it is counted 40[, after X 028-049-049 (AM 1910.210; CHIC 1996, 113). CHIC reads it by division on γ of CHIC_276 (\"À lire γ1 044-005 et γ2 044-049 ?\"). CHIC prints both signs in italics, as doubtful, on CHIC_311 γ. Sign 044 has no value.",
       "root": "",
       "proto_semitic": null
     },
@@ -8527,7 +8955,7 @@
           "raw_sequence": "028-038-002 90 078-032-070-023-045 30"
         }
       ],
-      "note": "Face d of the Knossos four-sided clay bar CHIC_058, 028-038-002 90 078-032-070-023-045 30, with 023 and 045 in italics (HM 1287; CHIC 1996, 111). Face b has 078-032-034 50, with the same first two signs. Signs 078 and 045 have no value."
+      "note": "Face d of the Knossos four-sided clay bar CHIC_058, 028-038-002 90 078-032-070-023-045 30, with 023 and 045 in italics, as doubtful (HM 1287; CHIC 1996, 111). Face b has 078-032-034 50, with the same first two signs. Signs 078 and 045 have no value."
     },
     {
       "word": "[078]-ṢU*-SU",

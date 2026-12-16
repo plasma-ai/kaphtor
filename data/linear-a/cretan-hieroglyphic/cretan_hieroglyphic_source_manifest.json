@@ -65,10 +65,12 @@
     },
     {
       "source_id": "bee_sign_egyptian_influence",
-      "label": "The Bee-Sign (Evans No. 86): An Instance of Egyptian Influence on Cretan Hieroglyphic",
-      "use": "specific source-backed Egyptian comparandum for CH bee sign class",
+      "author": "Fred C. Woudhuizen",
+      "label": "Woudhuizen, Fred C. 1997, 'The Bee-Sign (Evans No. 86): An Instance of Egyptian Influence on Cretan Hieroglyphic' (Kadmos 36.2, pp. 97–110)",
+      "use": "Egyptian bee-sign comparandum for CH Evans No. 86 (correcting earlier misattribution to Ferrara; note Woudhuizen's heterodox/speculative decipherment standing despite publication in a peer-reviewed venue)",
+      "standing_note": "Heterodox/speculative decipherment standing in a peer-reviewed journal (Kadmos 36.2, 1997); cite strictly with methodological caveat.",
       "access_status": "bibliographic_public_metadata",
-      "local_or_remote_locator": "De Gruyter/Kadmos 36.2"
+      "local_or_remote_locator": "https://doi.org/10.1515/kadm.1997.36.2.97"
     },
     {
       "source_id": "mnamon_cretan_hieroglyphic",
@@ -348,10 +350,176 @@
       "use": "the ~366-document census source (verbatim confirmed in OCR)",
       "access_status": "open_access_acquired_and_ocr",
       "local_or_remote_locator": "[local reference]"
+    },
+    {
+      "source_id": "petras_cemetery_modia21_2017",
+      "label": "Tsipopoulou (ed.) 2017, Petras, Siteia: The Pre- and Proto-palatial Cemetery in Context (MoDIA 21), incl. Krzyszkowska pp. 143–157 & Tsipopoulou pp. 57–101",
+      "use": "Primary contexts, materials, museum numbers (Siteia 13533, 13888), rotary vs. free-hand techniques, and sign apparatus for Petras cemetery CH seals (PE S (1/1) 01–02, PE S (2/3) 01, PE S (1/3) 01–02, PE S (3/4) 01–02); zero Aegean seal-to-sealing match control",
+      "access_status": "open_access",
+      "local_or_remote_locator": "Monographs of the Danish Institute at Athens 21 (2017)"
+    },
+    {
+      "source_id": "facchetti_negri_2003_creta_minoica",
+      "label": "Facchetti, Giulio M. & Negri, Mario 2003, Creta minoica: Sulle tracce delle più antiche scritture d'Europa (Firenze: Olschki)",
+      "use": "Foundational CH/Linear A/Phaistos Disc structural, typological, and script-relationship monograph",
+      "access_status": "published_monograph",
+      "local_or_remote_locator": "Firenze: Leo S. Olschki (2003)"
+    },
+    {
+      "source_id": "facchetti_2008_questione_geroglifica_cretese",
+      "label": "Facchetti, Giulio M. 2008, 'La questione della scrittura geroglifica cretese dopo la recente edizione del corpus dei testi' (Colloquium Romanum)",
+      "use": "Post-CHIC critique of CH signary structure, script boundaries, and reading methodology",
+      "access_status": "open_access",
+      "local_or_remote_locator": "Colloquium Romanum / Pasiphae I (2008), 269–280"
+    },
+    {
+      "source_id": "consani_ed_2023_civitillo_2023",
+      "label": "Consani, Carlo (ed.) 2023, Lingue e scritture nell'Egeo pregreco (Trieste: EUT)—incl. Civitillo pp. 95–139, Notti pp. 183–208, Negri pp. 209–220, Facchetti pp. 221–240",
+      "use": "Civitillo 2023 iconic vs. diagrammatic seal semiotics, 4-way CHIC Cat. 3c split, all-formula prism personalization law, sigilli per scrivere vs. per contare; Negri 2023 CH/LA fractions; Notti 2023 Akrotiri; Facchetti 2023 Egyptian syllabic orthography",
+      "access_status": "open_access",
+      "local_or_remote_locator": "Trieste: Edizioni Università di Trieste (2023)"
+    },
+    {
+      "source_id": "alberti_dionisio_jasink_2025_meaningful_practices",
+      "label": "Alberti, Dionisio & Jasink (eds.) 2025, Meaningful Practices (Firenze University Press, DOI 10.36253/979-12-215-0765-2, CC BY 4.0)—Anastasiadou, Jasink, Tsipopoulou, Finlayson, Weingarten",
+      "use": "Protopalatial 3-group seal stratigraphy (MSG/HDG/MWS), #294/#314 re-readings, Petras potmark & loom-weight NTMS negative controls, cat-mask ma / CH 046->A 301 / CH 045->AB 74->B *235 textile dossier",
+      "access_status": "open_access_cc_by_4",
+      "local_or_remote_locator": "https://doi.org/10.36253/979-12-215-0765-2"
+    },
+    {
+      "source_id": "boyes_steele_2021_nosch_ulanowska",
+      "label": "Boyes, Steele & Elvira Astoreca (eds.) 2021, The Social and Cultural Contexts of Historic Writing Practices (Oxbow/CREWS)—incl. Nosch & Ulanowska 2021",
+      "use": "Socio-cultural writing materiality, textile–script interfaces (spindle/ko, loom-weight marks), and Aegean script practices",
+      "access_status": "open_access",
+      "local_or_remote_locator": "Oxbow Books / CREWS (2021)"
+    },
+    {
+      "source_id": "ferrara_weingarten_2022_view_from_east",
+      "label": "Ferrara, Silvia & Weingarten, Judith 2022, 'Cretan Hieroglyphic Seals and Script: A View from the East' (Pasiphae 16: 111–121, DOI 10.19272/202233301007)",
+      "use": "Visual tinkering tables (044-005, 044-049 vs. linear 038-010), cross stiktogram deixis, East Crete 13/16 036-092 -> 038-010 hierarchy, 26 Hieroglyphic Petschafte & cat/ma wool department",
+      "access_status": "published_article",
+      "local_or_remote_locator": "https://doi.org/10.19272/202233301007"
+    },
+    {
+      "source_id": "waal_2023_ch_044_056",
+      "label": "Waal, Willemijn J. I. 2023, 'A Brief Note on the Cretan Hieroglyphic Signs 044 and 056' (Hieroglyphs 1)",
+      "use": "Iconographic and comparative study of CH 044 and CH 056",
+      "access_status": "open_access",
+      "local_or_remote_locator": "Hieroglyphs 1 (2023), 185–192"
+    },
+    {
+      "source_id": "santamaria_2025_sna_ch_seals",
+      "label": "Santamaría, Andrea 2025, 'A Social Network Approach to Cretan Hieroglyphic Seals' (Classical Continuum, Sept. 3, 2025, §§72–97, DOI 10.71160/CASU3920)",
+      "use": "109-prism lux-calibrated readability (1–5) & color SNA dataset, heterarchical readability law (r=0.44, p=0.00033), #267a/#269b tête-bêche & #240/#278/#271 epigraphic apparatus",
+      "access_status": "open_access",
+      "local_or_remote_locator": "https://doi.org/10.71160/CASU3920"
+    },
+    {
+      "source_id": "corazza_2024_computational_methods",
+      "label": "Corazza, Michele 2024, Computational Methods for Undeciphered Scripts (Bologna University Press) & Corazza, Tamburini, Valério & Ferrara 2022 (LT4HALA)",
+      "use": "Small-corpus overfitting guardrails (Zipf tail, LLM/transformer limits), Sign2Vec Paleographic Vector (Other->Tablet media shift), same-document co-occurrence veto, Poisson-binomial nulls, Linear A CP fractions",
+      "access_status": "open_access",
+      "local_or_remote_locator": "Bologna University Press (2024); LT4HALA (2022)"
+    },
+    {
+      "source_id": "ravanelli_2022_2025_3d_imaging_and_musint2",
+      "label": "Ravanelli, Lastilla & Ferrara 2022 (JCH 54: 130–145, DOI 10.1016/j.culher.2022.01.009); Ravanelli et al. 2025 (Routledge, DOI 10.4324/9781003584155-13); Lastilla et al. 2019 (ISPRS); Jasink, Faralli & Kruklidis 2017 (MUSINT II, SDH 1(2))",
+      "use": "3D focus-stacked macro-photogrammetry metrology (~20 μm RMSE, 23–36 μm mesh edge resolution), Radiance Scaling / synthetic RTI autopsy standards, CMS V 025b (CHIC_238) & CMS V Suppl. IB 310 models, MUSINT II & DBAS-CHS cross-links",
+      "access_status": "open_access",
+      "local_or_remote_locator": "https://doi.org/10.1016/j.culher.2022.01.009; https://doi.org/10.4324/9781003584155-13; https://doi.org/10.14434/sdh.v1i2.23192"
+    },
+    {
+      "source_id": "steele_2026_visual_cultural_fit",
+      "label": "Steele, Philippa M. 2026, 'The Visual-Cultural Fit of Writing Systems' (GLA 11)",
+      "use": "Theoretical framework on visual-cultural adaptation and material fit of Aegean writing systems",
+      "access_status": "open_access",
+      "local_or_remote_locator": "GLA 11 (2026)"
+    },
+    {
+      "source_id": "del_freo_2023_and_madrid_2025_abstracts",
+      "label": "Del Freo, Maurizio 2023 ('Linear A and Linear B Syllabograms', CNR) & 16th International Colloquium on Mycenaean Studies: Book of Abstracts (Madrid, Sept. 2025)—incl. Del Freo Rapport 2022–2025 summary, Civitillo, Kanta & Perna, Notti, Meißner & Salgarella, Godart & Sacconi, Thompson, Valério, Donnelly",
+      "use": "LA/LB syllabogram baseline and Madrid 2025 watchlist horizon (CH compound signs on KN S (4/4) 01, Phaistos #122 RTI/HDR, Anetaki ivory fractions, LA syllabary mergers, Minoan liquid allophony)",
+      "access_status": "open_access",
+      "local_or_remote_locator": "CNR-ISPC / Incunabula Graeca 108 (2023); 16th International Colloquium on Mycenaean Studies (Madrid, 2025)"
+    },
+    {
+      "source_id": "sbonias_tzachili_kordatzaki_2025_therasia_ths1",
+      "label": "Sbonias, Tzachili & Kordatzaki 2025, 'Early Bronze Age Seal Impressions from Therasia' (ABSA 120: 1–29, DOI 10.1017/S0068245425000024, CC BY 4.0)",
+      "use": "Pre-CH comparative control: late EC II Cycladic 3-faced seal impression THS.1 (18–19 signs across 3 horizontal fields) predating Archanes Script; explicitly non-genetic precursor",
+      "access_status": "open_access_cc_by_4",
+      "local_or_remote_locator": "https://doi.org/10.1017/S0068245425000024"
+    },
+    {
+      "source_id": "donnelly_2026_bmcr_cup2024_review",
+      "label": "Donnelly, Cassandra M. 2026, Review of Civitillo, Ferrara & Meissner (eds.) 2024 (BMCR 2026.01.17)",
+      "use": "Critical synthesis of CUP 2024 consensus (seals as script, strict logograms, Archanes != LA), 'Aegean' vs. 'European' framing, CH 044 Karnava 2000 precedence, CH 042 Buchholz 1967 precedence, syllabotactics/catface critique",
+      "access_status": "open_access",
+      "local_or_remote_locator": "Bryn Mawr Classical Review 2026.01.17"
+    },
+    {
+      "source_id": "malia_protopalatial_knappett_2017_devolder_2019",
+      "label": "Knappett, Pomadère et al. 2017 (BCH 141.2: 485–552, DOI 10.4000/bch.560) & Devolder & Caloi 2019 (Le Bâtiment Dessenne, ÉtCret 37, incl. Anastasiadou pp. 152–163)",
+      "use": "MM IIA Sector Pi Espace 25 stratigraphic anchor for MA/V Yb 04 (+ 2nd unpublished CH sherd) and Malia HDG-nodule-only vs. East Crete vessel-stamping functional split",
+      "access_status": "open_access",
+      "local_or_remote_locator": "https://doi.org/10.4000/bch.560"
+    },
+    {
+      "source_id": "phillips_2008_aegyptiaca_crete",
+      "label": "Phillips, Jacqueline 2008, Aegyptiaca on the Island of Crete in Their Chronological Context, Vol. 1 (Ch. 7 Scarabs & Ch. 19 Conclusions)",
+      "use": "Chronological & literacy horizon control for Egyptian–Cretan contact: zero scarabs pre-MM IA, MM IB–II dearth during CH floruit, zero inscribed Egyptian scarabs MM IB–LM IA, non-Egyptian cat-head critique",
+      "access_status": "published_monograph",
+      "local_or_remote_locator": "Vienna: Österreichische Akademie der Wissenschaften (2008)"
+    },
+    {
+      "source_id": "administrative_semiotic_controls_2026_12_11",
+      "label": "Palaima 1990 (Aegaeum 5); Relaki 2009 (Creta Antica 10/II); Schoep 2010a/b (Making Elites / JMA 23); Finlayson 2018 (12ICCS); Ferrara 2018 (Terrain 70); Ferrara, Cartolano & Ottaviano (eds.) 2024 (Talking Images, incl. Paolucci 2024)",
+      "use": "Support mobility taxonomy, house-society sealing origins, heterarchical Protopalatial political economy, and expressive-to-denotative (ratio difficilis -> ratio facilis) semiotics",
+      "access_status": "published_monographs_and_articles",
+      "local_or_remote_locator": "Routledge (2024); Terrain 70 (2018); JMA 23 (2010); Creta Antica 10/II (2009); Aegaeum 5 (1990)"
+    },
+    {
+      "source_id": "ane_egyptian_anatolian_controls_2026_12_11",
+      "label": "Boyes & Steele (eds.) 2020 (Oxbow, incl. Ferrara, Haring, Waal); Morenz 2004 (OBO 205); Goldwasser 2006 (Ä&L 16); Lincke & Kammerzell 2012 (LingAeg 9); Schneider 2022 (UEE); Haring 2024 [2023] (Byblos); Giusfredi & Pisaniello 2022 & 2025 Vol. 2 (Brill); Brice 1989 (Živa Antika Monogr. 7)",
+      "use": "Comparative ANE, Egyptian classifier/phonetization, Byblos negative control, and Anatolian Hieroglyphic foreign-name & minimalist Aegean–Anatolian contact controls",
+      "access_status": "published_monographs_and_articles",
+      "local_or_remote_locator": "Oxbow Books (2020); Brill (2022, 2025); OBO 205 (2004); LingAeg 9 (2012); Živa Antika Monogr. 7 (1989)"
+    }
+  ],
+  "watchlist_acquisition_queue": [
+    {
+      "item": "16th International Colloquium on Mycenaean Studies Proceedings (Madrid 2025)—full Del Freo Rapport 2022–2025 + Civitillo, Notti, Kanta & Perna, Meißner & Salgarella, Thompson",
+      "priority": "P1",
+      "status": "MONITORING"
+    },
+    {
+      "item": "CMS II Suppl. (forthcoming Petras cemetery & Malia post-CHIC seals)",
+      "priority": "P1",
+      "status": "MONITORING"
+    },
+    {
+      "item": "Malia Sector Pi BCH epigraphic edition (Pomadère, Karnava & Anastasiadou)—MA/V S (1/3) 02, MA/V Yb 04, and 2nd unpublished Espace 25 sherd",
+      "priority": "P1",
+      "status": "MONITORING"
+    },
+    {
+      "item": "Knossos Cult Center (Anetaki plot) ivory 'scepter' & ring-handle (15th & 16th Colloquium Proceedings)",
+      "priority": "P1",
+      "status": "MONITORING"
+    },
+    {
+      "item": "Salgarella 2021, 'Imagining Cretan Scripts' (ABSA 116: 63–94) full PDF (Cambridge Core abstract and bibliography consulted; full PDF queued)",
+      "priority": "P1",
+      "status": "QUEUED_ACQUISITION"
+    },
+    {
+      "item": "Hallager, 'The inscriptions' chapter in Tsipopoulou & Hallager 2010 (MoDIA 9) via ILL—unblocks 5 Petras archive fragments PE_Hx_023–025, 028–029",
+      "priority": "P0",
+      "status": "QUEUED_ILL"
     }
   ],
   "license_notes": [
     "Use local PDFs as scholarly references; avoid copying paywalled/copyrighted corpus tables into public artifacts.",
     "Douros Cretan Hieroglyphs uses PUA and is not standard Unicode for CH."
-  ]
+  ],
+  "updated_at": "2026-12-11"
 }

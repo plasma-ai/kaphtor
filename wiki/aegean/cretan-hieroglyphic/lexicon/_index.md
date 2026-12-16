@@ -2,7 +2,7 @@
 name: wiki/aegean/cretan-hieroglyphic/lexicon
 desc: "All 133 tiered Cretan Hieroglyphic lexicon entries (Tier 3 PROBABLE to Tier 0 UNASSIGNED controls), each cross-linked to component CH sign pages, CHIC/post-CHIC inscriptions, primary ANE sources, symmetric rivals, and verified Linear A parallels."
 created: 2026-12-03T00:51:40Z
-updated: 2026-12-16T17:26:10Z
+updated: 2026-12-16T21:18:11Z
 ---
 
 # wiki/aegean/cretan-hieroglyphic/lexicon
@@ -51,6 +51,8 @@ updated: 2026-12-16T17:26:10Z
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/A_MA_TA|A_MA_TA]]: Cretan Hieroglyphic word A-MA-TA₂* [042-054-061], Tier 1 SPECULATIVE: maidservant, handmaid (plural where counted in bulk).
 
+[[wiki/aegean/cretan-hieroglyphic/lexicon/A_MI_SE_NU|A_MI_SE_NU]]: Cretan Hieroglyphic word A-MI*-SE*-NU* [042-040-053-041], Tier 1 SPECULATIVE: ʿAmisānu (personal name).
+
 [[wiki/aegean/cretan-hieroglyphic/lexicon/A_MI_TA|A_MI_TA]]: Cretan Hieroglyphic word A-MI*-TA* [042-040-049], Tier 1 SPECULATIVE: handmaid.
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/A_NA_JA|A_NA_JA]]: Cretan Hieroglyphic word A-NA*-JA [042-070-038], Tier 1 SPECULATIVE: personal name (a Knossos seal owner stamping crescent CHIC_022 twice).
@@ -69,7 +71,9 @@ updated: 2026-12-16T17:26:10Z
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/A_SA|A_SA]]: Cretan Hieroglyphic word A-SA [042-019], Tier 2 CANDIDATE: the first half of Yasharan (a-sa | sa-ra-ne), also written alone.
 
-[[wiki/aegean/cretan-hieroglyphic/lexicon/A_SA_RE|A_SA_RE]]: Cretan Hieroglyphic word A-SA-RE [042-019-031], Tier 1 SPECULATIVE: place, sanctuary.
+[[wiki/aegean/cretan-hieroglyphic/lexicon/A_SA_NA_I|A_SA_NA_I]]: Cretan Hieroglyphic word A-SA-NA*-I* [042-019-070-009], Tier 0 UNASSIGNED: unassigned group on face β of the prism CHIC_222.
+
+[[wiki/aegean/cretan-hieroglyphic/lexicon/A_SA_RE|A_SA_RE]]: Cretan Hieroglyphic word A-SA-RE [042-019-031], Tier 2 CANDIDATE: place, sanctuary.
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/A_SA_SA_RA_NE|A_SA_SA_RA_NE]]: Cretan Hieroglyphic word A-SA-SA-RA-NE [042-019-019-095-052], Tier 3 PROBABLE: Yasharan, 'the upright one'.
 
@@ -80,6 +84,8 @@ updated: 2026-12-16T17:26:10Z
 [[wiki/aegean/cretan-hieroglyphic/lexicon/A_TA_MI|A_TA_MI]]: Cretan Hieroglyphic word A₂*-TA*-MI* [025-049-040], Tier 1 SPECULATIVE: seal, signet.
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/A_TE_U_SI|A_TE_U_SI]]: Cretan Hieroglyphic word A-TE*-ṢU*-SI* [042-029-032-011], Tier 0 UNASSIGNED: unassigned entry on the Knossos bar CHIC_057, counted 10.
+
+[[wiki/aegean/cretan-hieroglyphic/lexicon/A_U|A_U]]: Cretan Hieroglyphic word A-U*-Ṯ [042-028-005], Tier 0 UNASSIGNED: unassigned group on face α of the Malia prism CHIC_280.
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_KA_TA|DA_KA_TA]]: Cretan Hieroglyphic word DA*-KA-TA₂* [057-047-061], Tier 1 SPECULATIVE: ewe, female head of small livestock.
 
@@ -205,6 +211,8 @@ updated: 2026-12-16T17:26:10Z
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/NA_TU|NA_TU]]: Cretan Hieroglyphic word ]NA*-TU*[ [070-058], Tier 0 UNASSIGNED: unassigned group broken on both sides, on face β of the Knossos bar CHIC_055.
 
+[[wiki/aegean/cretan-hieroglyphic/lexicon/NA_U_NU|NA_U_NU]]: Cretan Hieroglyphic word NA*-U*-NU* [070-028-041], Tier 0 UNASSIGNED: unassigned seal legend on the vase handle CHIC_133 from Myrtos-Pyrgos.
+
 [[wiki/aegean/cretan-hieroglyphic/lexicon/NE_DU_TA_SU|NE_DU_TA_SU]]: Cretan Hieroglyphic word NE-DU-TA*-SU [052-056-049-034], Tier 1 SPECULATIVE: his gift.
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/NE_MA_JA|NE_MA_JA]]: Cretan Hieroglyphic word NE-MA-JA [052-054-038], Tier 1 SPECULATIVE: Niʿmaya (personal name, hypocoristic of √n-ʿ-m 'grace').
@@ -216,6 +224,8 @@ updated: 2026-12-16T17:26:10Z
 [[wiki/aegean/cretan-hieroglyphic/lexicon/PA_TA|PA_TA]]: Cretan Hieroglyphic word PA*-TA* [072-049], Tier 1 SPECULATIVE: piece of bread.
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/PA_TA_071_TI_KO|PA_TA_071_TI_KO]]: Cretan Hieroglyphic word PA*-TA*-[071]-TI*-Ṯ-KO* [072-049-071-050-005-063], Tier 0 UNASSIGNED: unassigned group counted 1 before ka-se* 'cup' 1 on face a of the Knossos bar CHIC_065.
+
+[[wiki/aegean/cretan-hieroglyphic/lexicon/PI_KI_NU|PI_KI_NU]]: Cretan Hieroglyphic word PI*-KI-NU* [020-016-041], Tier 0 UNASSIGNED: unassigned group on face α of the Malia medallion CHIC_082.
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/QA_DA_RU|QA_DA_RU]]: Cretan Hieroglyphic word QA*-DA*-RU [006-057-092], Tier 1 SPECULATIVE: pot, round-bottomed bowl.
 
@@ -234,6 +244,8 @@ updated: 2026-12-16T17:26:10Z
 [[wiki/aegean/cretan-hieroglyphic/lexicon/RO_NA|RO_NA]]: Cretan Hieroglyphic word RO*-NA*-Ṯ [010-070-005], Tier 0 UNASSIGNED: unassigned group on face c of the Knossos four-sided bar CHIC_058.
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/RO_RE|RO_RE]]: Cretan Hieroglyphic word RO*-RE [010-031], Tier 0 UNASSIGNED: unassigned group on face α of the three-sided prism CHIC_254.
+
+[[wiki/aegean/cretan-hieroglyphic/lexicon/RO_RU_U|RO_RU_U]]: Cretan Hieroglyphic word RO*-RU*-U* [010-092-028], Tier 0 UNASSIGNED: unassigned seal legend on the nodules CHIC_172 from Malia, Quartier Mu.
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/RO_TA|RO_TA]]: Cretan Hieroglyphic word RO*-TA* [010-049], Tier 0 UNASSIGNED: unassigned group on a Chamaizi vase from Katalimata.
 
@@ -265,7 +277,11 @@ updated: 2026-12-16T17:26:10Z
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/SA_SU|SA_SU]]: Cretan Hieroglyphic word SA-SU [019-034], Tier 1 SPECULATIVE: horse.
 
+[[wiki/aegean/cretan-hieroglyphic/lexicon/SE_I|SE_I]]: Cretan Hieroglyphic word SE*-I* [053-008], Tier 0 UNASSIGNED: unassigned legend of the round signet CHIC_187 from Malia.
+
 [[wiki/aegean/cretan-hieroglyphic/lexicon/SE_JA_DI|SE_JA_DI]]: Cretan Hieroglyphic word SE*-JA-DI [053-038-039], Tier 1 SPECULATIVE: hunter.
+
+[[wiki/aegean/cretan-hieroglyphic/lexicon/SE_SE_RU|SE_SE_RU]]: Cretan Hieroglyphic word SE*-SE*-RU [053-053-077], Tier 0 UNASSIGNED: unassigned group on face α of the Knossos medallion CHIC_047.
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/SE_SU_RE_NA|SE_SU_RE_NA]]: Cretan Hieroglyphic word SE*-SU-RE-NA* [053-034-031-070], Tier 1 SPECULATIVE: thick goat-fur or fleece cloak.
 
@@ -332,6 +348,12 @@ updated: 2026-12-16T17:26:10Z
 [[wiki/aegean/cretan-hieroglyphic/lexicon/U_I_DU|U_I_DU]]: Cretan Hieroglyphic word ṢU*-I*-DU [032-009-056], Tier 1 SPECULATIVE: game.
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/U_JA_PU|U_JA_PU]]: Cretan Hieroglyphic word U*-JA-PU* [028-038-002], Tier 1 SPECULATIVE: ephah, a dry measure.
+
+[[wiki/aegean/cretan-hieroglyphic/lexicon/U_NA|U_NA]]: Cretan Hieroglyphic word U*-NA* [028-070], Tier 1 SPECULATIVE: and behold.
+
+[[wiki/aegean/cretan-hieroglyphic/lexicon/U_TA_TA|U_TA_TA]]: Cretan Hieroglyphic word U*-TA*-TA* [028-049-049], Tier 1 SPECULATIVE: grain (wheat or barley).
+
+[[wiki/aegean/cretan-hieroglyphic/lexicon/U_TA_TA_KA|U_TA_TA_KA]]: Cretan Hieroglyphic word U*-TA₂*-TA*-KA [028-061-049-047], Tier 0 UNASSIGNED: unassigned legend of the round signet CHIC_186 from Kalo Chorio.
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/U_TE_PU|U_TE_PU]]: Cretan Hieroglyphic word U*-TE*-PU* [028-029-002], Tier 0 UNASSIGNED: unassigned group on face bA of the Knossos bar CHIC_059.
 

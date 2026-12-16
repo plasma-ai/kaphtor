@@ -44,6 +44,6 @@ updated: 2026-12-13T14:34:21Z
 
 ## Notes
 
-Face γ of the Knossos nodule CHIC_002, X ra-du-\*28b, with 013 in italics (HM 187; CHIC 1996, 67). The CHIC editors file it among the nodules with an inscription and no seal impression; β is blank, and δ has \]050-016 &gt;?, a group noted in the apparatus as recurring on face a of the Knossos medallion CHIC_032.
+Face γ of the Knossos nodule CHIC_002, X ra-du-\*28b, with 013 in italics, as doubtful (HM 187; CHIC 1996, 67). The CHIC editors file it among the nodules with an inscription and no seal impression; β is blank, and δ has \]050-016 &gt;?, a group noted in the apparatus as recurring on face a of the Knossos medallion CHIC_032.
 
 <!-- END kaphtor:record -->

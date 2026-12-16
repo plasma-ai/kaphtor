@@ -44,7 +44,7 @@ updated: 2026-12-07T22:45:49Z
 |---|---|---|---|---|
 | alpha | `sigillum` | unmarked | sigillum |  |
 | beta | `vacat` | unmarked | vacat |  |
-| gamma | `\]065-063 &gt;&lt;` | boustrophedon_or_rtl | signs |  |
+| gamma | `\]065-063 &gt;&lt;` | either_way | signs |  |
 | delta | `vacat` | unmarked | vacat |  |
 
 ## Signs attested

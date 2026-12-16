@@ -59,7 +59,7 @@ updated: 2026-12-10T16:50:26Z
 | Focus sequence | alpha: 044-049 \| beta: X 029-077-049 \| gamma: X 057-034-056 \| delta: X 044-005 {!} |
 | Words | \[044\]-TA\*, TE\*-RU-TA\*, DA\*-SU-DU, \[044\]-Ṯ |
 | Gloss | \[044\]-ta\* \| abundance (te\*-ru-ta\*, ṯarwat-) \| da\*-su-du (seal formula) \| \[044\]-ṯ, with a cat's head |
-| Notes | Dark grey jasper prism (HM 1537; CHIC 1996, 276–277): α 044-049; β X te\*-ru-ta\*; γ X da\*-su-du, with 056 in italics; δ X 044-005 and a cat's head. |
+| Notes | Dark grey jasper prism (HM 1537; CHIC 1996, 276–277): α 044-049; β X te\*-ru-ta\*; γ X da\*-su-du, with 056 in italics, as doubtful; δ X 044-005 and a cat's head. |
 
 ## Lexicon entries attested
 

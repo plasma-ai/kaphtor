@@ -42,8 +42,8 @@ updated: 2026-12-11T18:48:41Z
 
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
-| alpha | `\]033-018-070\[ &gt;&lt;` | boustrophedon_or_rtl | signs |  |
-| beta | `\]070-058\[ \]10\[ &gt;&lt;` | boustrophedon_or_rtl | signs |  |
+| alpha | `\]033-018-070\[ &gt;&lt;` | either_way | signs |  |
+| beta | `\]070-058\[ \]10\[ &gt;&lt;` | either_way | signs |  |
 | gamma | `deest` | unmarked | deest |  |
 | delta | `deest` | unmarked | deest |  |
 

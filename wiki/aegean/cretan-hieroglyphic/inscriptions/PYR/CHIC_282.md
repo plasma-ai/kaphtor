@@ -42,7 +42,7 @@ updated: 2026-12-07T22:45:49Z
 
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
-| alpha | `008-019-036 &gt;&lt;` | boustrophedon_or_rtl | signs |  |
+| alpha | `008-019-036 &gt;&lt;` | either_way | signs |  |
 
 ## Signs attested
 

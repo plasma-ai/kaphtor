@@ -59,7 +59,7 @@ updated: 2026-12-10T22:11:12Z
 | Focus sequence | a: \]•-042-049-016-016-077 \| 057-070-061-005-019 \| b: \]077-042-049-016-016-056-077 \| c: \]002-061 \| \*170 10 050-070-013-063-038 \| d: \]042-063-060 \| 008-070-060 \| 036-031 |
 | Words | A-TA\*-KI-KI-RU, DA\*-NA\*-TA₂\*, Ṯ-SA, RU-A-TA\*-KI-KI-DU-RU, \]PU\*-TA₂\*, TI\*-NA\*-RA-KO\*-JA, A-KO\*-\[060\], I\*-NA\*-\[060\], \[036\]-RE |
 | Gloss | \]•-a-ta\*-ki-ki-ru, with ki-ki-ru 'talent' (kikkāru) · Dānat (da\*-na\*-ta₂\*), a half-shekel (zu-sa, zūz) ‖ \]ru-a-ta\*-ki-ki-du-ru ‖ \[ka\]-pu\*-ta₂\* 'bowls' (kappāt) · \*170 10 · ti\*-na\*-ra-ko\*-ja ‖ \]a-ko\*-\[060\] · i\*-na\*-\[060\] · \[036\]-re |
-| Notes | Malia Palace bar (HM 1391; CHIC 1996, 162–163); CHIC reads the second 016 of face a over an erased 056. Face a closes, after a divider, with 057-070-061-005-019, the name Dānat and zūz 'half-shekel', 005 in its second value z; the face has no numeral, and the talent and the half are written as words. Face c opens \]pu\*-ta₂\*, restored \[ka\]-pu\*-ta₂\* from face a of CHIC_113, before \*170 10; CHIC prints 002, \*170 and 013 of face c in italics. The Malia bar CHIC_113 also has 042-049-016-016\[. |
+| Notes | Malia Palace bar (HM 1391; CHIC 1996, 162–163); CHIC reads the second 016 of face a over an erased 056. Face a closes, after a divider, with 057-070-061-005-019, the name Dānat and zūz 'half-shekel', 005 in its second value z; the face has no numeral, and the talent and the half are written as words. Face c opens \]pu\*-ta₂\*, restored \[ka\]-pu\*-ta₂\* from face a of CHIC_113, before \*170 10; CHIC prints 002, \*170 and 013 of face c in italics, as doubtful. The Malia bar CHIC_113 also has 042-049-016-016\[. |
 
 ## Lexicon entries attested
 

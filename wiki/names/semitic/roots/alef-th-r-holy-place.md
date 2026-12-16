@@ -1,15 +1,15 @@
 ---
-name: wiki/names/semitic/roots/alef-th-r
-title: "ʾ-ṯ-r"
+name: wiki/names/semitic/roots/alef-th-r-holy-place
+title: "ʾ-ṯ-r 'holy place'"
 desc: "1 name: A-ZU-RA."
 tags: ["names", "root", "semitic"]
 kind: "name_root"
-id: "semitic:ʾ-ṯ-r"
-created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+id: "semitic:ʾ-ṯ-r 'holy place'"
+created: 2026-12-17T14:01:24Z
+updated: 2026-12-17T14:01:24Z
 ---
 
-# ʾ-ṯ-r
+# ʾ-ṯ-r 'holy place'
 
 [[wiki/names/semitic/roots/_index|..]]
 

@@ -59,7 +59,7 @@ updated: 2026-12-16T17:26:12Z
 | Focus sequence | a: X 042-054-061 1640 \| b: 047-070-031 80 078-032-034 50 \| d: 028-038-002 90 078-032-070-023-045 30 |
 | Words | A-MA-TA₂\* 1640, KA-NA\*-RE 80, \[078\]-ṢU\*-SU 50, RO\*-NA\*-Ṯ 60, SU-PU\* 20, U\*-JA-PU\* 90, \[078\]-ṢU\*-NA\*-RI\*-\[045\] 30 |
 | Gloss | maidservants (a-ma-ta₂\*, ʾamat) 1,640 ‖ Qanāʾil (ka-na\*-re) 80 · \[078\]-ṣu\*-su 50 ‖ ro\*-na\*-ṯ 60 · bowls (su-pu\*, suppu) 20 ‖ ephahs (u\*-ja-pu\*, ʾuypu) 90 · \[078\]-ṣu\*-na\*-ri\*-\[045\] 30 |
-| Notes | Knossos bar (HM 1287; CHIC 1996, 111). The six entries of faces b–d sum to 330 against 1,640 on face a, so face a is the largest entry and no total of the others. CHIC sets 010 and 002 of face c and 023 and 045 of face d in italics, and notes traces of an erasure low on face b. |
+| Notes | Knossos bar (HM 1287; CHIC 1996, 111). The six entries of faces b–d sum to 330 against 1,640 on face a, so face a is the largest entry and no total of the others. CHIC sets 010 and 002 of face c and 023 and 045 of face d in italics, as doubtful, and notes traces of an erasure low on face b; su-pu\* stands upright on the offering table CHIC_328. |
 
 ## Lexicon entries attested
 

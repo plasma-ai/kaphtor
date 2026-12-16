@@ -4,7 +4,7 @@ title: Egyptian Text Corpora
 desc: Acquisition routes, file formats and gaps for all 14 open Egyptian and Coptic corpora in kaphtor (Waves 1–3), including ORAEC/TLA Earlier/Late Egyptian and Demotic, UD_Egyptian-PC, Kilani 2019 group writing, SAE Leipzig glossary, DRAT, Amarna cuneiform-vocalized Egyptian, Coptic Lexicon v1.2, Wiktionary IPA, Unikemet 18.0.0, JSesh, and HPDB hieratic.
 tags: [corpora, docs]
 created: 2026-10-22T18:14:10Z
-updated: 2026-12-01T18:00:00Z
+updated: 2026-12-12T03:36:00Z
 ---
 
 # Egyptian Text Corpora
@@ -141,3 +141,9 @@ Folding ꜣ→ʔ, ꜥ→ʕ, ꞽ→y, j→y lets Semitic roots scan Egyptian lemm
 Lichtheim, *Ancient Egyptian Literature* vols 1–3, is the standard English
 translation of many ORAEC texts, whose own translations are German. ORAEC titles
 use German name forms (Thutmose→Thutmosis, Rekhmire→Rechmire).
+
+## Comparative contact & orthography controls
+
+- **Stratigraphic Aegyptiaca ceiling (`Phillips 2008`, Vol. 1 Ch. 7 & 19):** Stratified Egyptian scarabs reach Crete only from late Dynasty XI / early MM IA with purely decorative faces, fall into a comparative dearth during MM IB–II, and include zero inscribed Egyptian scarabs on Crete during MM IB–LM IA (`p. 134`); Canaanite scarabs begin only in MM IIB, and the MM IB–II Cretan cat-head motif lacks an established Middle Kingdom Egyptian iconographic prototype (`p. 227 n. 1232, p. 244 n. 1293`).
+- **Orthography, loanword deflation & POS priors (`Schneider 2022`; `Winand 2017`):** Middle Kingdom Execration orthography uses monoconsonantals plus `w/j` *matres lectionis* with `Eg. ꜣ = Sem. /l, r/`, distinct from New Kingdom group writing (`Schneider 2022, 3–5`). Of ~350 presumed New Kingdom Semitic loans in `Hoch 1994`, Schneider reassesses only ~110 as definitely Semitic beside `≥300` likely non-Semitic loans, while `Winand 2017` (cited `Schneider 2022, 4–6`) establishes steep contact priors: `83%` nouns, `16%` verbs, `1%` function words/particles, `>40%` hapaxes, and `90%` occurring `≤8×` (with Old Nubian and Meroitic loans providing an independent pre-Coptic vocalization check alongside Amarna cuneiform).
+- **Classifier vs. phonogram function classes (`Lincke & Kammerzell 2012`, Tables 1, 3–5):** Treat Egyptian "determinatives" as token-level bound classifiers (`[+meaningful, -autonomous]`) distinct from autonomous logograms, phonograms, and phonetic interpretants, separating lexical (Level-1) from proper-name/discourse referent (Level-2) classifiers.

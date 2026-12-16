@@ -42,7 +42,7 @@ updated: 2026-12-07T22:45:49Z
 
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
-| alpha-beta-gamma | `038-043-049 0` | unmarked | signs |  |
+| alpha-beta-gamma | `038-043-049 0` | ring | signs |  |
 
 ## Signs attested
 

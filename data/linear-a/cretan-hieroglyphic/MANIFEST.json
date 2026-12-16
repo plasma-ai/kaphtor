@@ -26,19 +26,33 @@
     "Marazzi, M. (2027), 'The Anatolian Hieroglyphic … Also Extemporaneous Writing?', §2.3 & Plate 3.VIII, in Di Giovine et al. (eds.), Ancient Languages and Writing Systems in Contact (Brill ALAC 14), 103–154",
     "Krzyszkowska (2017), Further seals from the cemetery at Petras (MoDIA 21, 143–157)",
     "Del Freo (2017), Rapport 2011–2015 sur les textes en écriture hiéroglyphique crétoise, en linéaire A et en linéaire B (Aegean Scripts, Incunabula Graeca 105)",
-    "Hallager, Papadopoulou & Tzachili (2011), The Cretan Hieroglyphic inscription from Vrysinas (Kadmos 50, 63–74)"
+    "Hallager, Papadopoulou & Tzachili (2011), The Cretan Hieroglyphic inscription from Vrysinas (Kadmos 50, 63–74)",
+    "Facchetti & Negri (2003), Creta minoica: Sulle tracce delle più antiche scritture d'Europa (Firenze: Olschki)",
+    "Facchetti (2008), La questione della scrittura geroglifica cretese dopo la recente edizione del corpus dei testi (Colloquium Romanum, Pasiphae I, 269–280)",
+    "Knappett, Pomadère et al. (2017), Deux dépôts MM IIA du secteur Pi à Malia (BCH 141.2, 485–552, DOI 10.4000/bch.560)",
+    "Nosch & Ulanowska (2021), Textile motifs and Cretan Hieroglyphic seals, in Boyes, Steele & Elvira Astoreca (eds.), Oxbow/CREWS",
+    "Ferrara & Weingarten (2022), Cretan Hieroglyphic Seals and Script: A View from the East (Pasiphae 16, 111–121, DOI 10.19272/202233301007)",
+    "Ravanelli, Lastilla & Ferrara (2022), Focus-stacked macro-photogrammetry for Aegean inscribed artifacts (JCH 54, 130–145, DOI 10.1016/j.culher.2022.01.009)",
+    "Civitillo (2023), in Consani (ed.), Lingue e scritture nell'Egeo pregreco (Trieste: EUT, 95–139)",
+    "Del Freo (2023), The Linear A and Linear B Syllabograms: Formal Similarities and Possible Homophonies (Incunabula Graeca 108, 65–87)",
+    "Waal (2023), A Brief Note on the Cretan Hieroglyphic Signs 044 and 056 (Hieroglyphs 1, 185–192)",
+    "Alberti, Dionisio & Jasink (eds.) (2025), Meaningful Practices (Firenze University Press, DOI 10.36253/979-12-215-0765-2)",
+    "Ravanelli, Corazza, Lastilla, Tamburini & Ferrara (2025), 3D imaging metrology for Aegean scripts (Routledge, DOI 10.4324/9781003584155-13)",
+    "Santamaría (2025), A Social Network Approach to Cretan Hieroglyphic Seals (Classical Continuum, DOI 10.71160/CASU3920)",
+    "Sbonias, Tzachili & Kordatzaki (2025), Early Bronze Age Seal Impressions from Therasia (ABSA 120, 1–29, DOI 10.1017/S0068245425000024)"
   ],
   "summary": {
-    "ch_la_correspondences": 59,
+    "ch_la_correspondences": 66,
+    "chic_italic_signs": 219,
     "font_map_entries": 148,
     "inscriptions": 397,
-    "objects": 0,
-    "sign_values": 58,
+    "objects": 397,
+    "sign_values": 60,
     "signs": 129,
     "signs_with_gseries_pua": 129,
     "signs_with_corpus_stats": 129,
     "fmv2021_signs": 98,
-    "inscribe_3d_model_links": 29,
+    "inscribe_3d_model_links": 31,
     "linear_a_sound_values_tracked": 52,
     "sign_values_active": 47,
     "egyptian_picture_bridges": 56,
@@ -46,46 +60,54 @@
     "syllabogram_words_pictured": 86,
     "syllabogram_words_abstract": 10,
     "translations": 93,
-    "lexicon_entries": 165,
+    "lexicon_entries": 176,
     "regional_sign_matrix_rows": 105,
     "regional_sign_matrix_corpora": 10
   },
   "files": {
     "cretan_hieroglyphic_ch_la_correspondences.json": {
-      "bytes": 55514,
-      "sha256": "022e12021ed6ba32a777ea1853c9899042fb88b140bbd51c63de6cf0c2416dac"
+      "bytes": 67866,
+      "sha256": "24a8c99ca8916c170e974fec421d11633e9aea1403ec711b864b9821727ac084"
+    },
+    "cretan_hieroglyphic_chic_italics.json": {
+      "bytes": 8536,
+      "sha256": "550671a1176ea623232c6fadb0c0e4843090d32d310def2e45a01aa204717104"
     },
     "cretan_hieroglyphic_font_map.json": {
       "bytes": 108877,
       "sha256": "e670d2defa8eafced7d0d771589cdf9f9864fa433c855cd23cd4180ac0a65ef8"
     },
     "cretan_hieroglyphic_inscriptions.json": {
-      "bytes": 566140,
-      "sha256": "4f2812fd16f33543f69355edd0bec921e0759e79d3e88c577b767b6c3fafba79"
+      "bytes": 573360,
+      "sha256": "8c2a21596102b1dc3f384502cf7abfab8ab566a4b9ff926dd6681efc5012bac5"
     },
     "cretan_hieroglyphic_lexicon.json": {
-      "bytes": 316927,
-      "sha256": "55934efca3a5a7431c92cd62c23c96e9c8068c834a0cc08530a9f3254347b089"
+      "bytes": 333078,
+      "sha256": "1aa8308177a320a334c38f50757b0647fa7f6605d029fc48b770579bbf3009e0"
     },
     "cretan_hieroglyphic_missing_sound_values.json": {
       "bytes": 31880,
       "sha256": "751c575b3e18096bd34030631bf918e7a2bd3afd7203d7d7e15b4b7447fc9d1d"
     },
+    "cretan_hieroglyphic_objects.json": {
+      "bytes": 750715,
+      "sha256": "04a817426bc80bf0fb3dc4561558d872fc731fbf6226348b37617a56f9340a97"
+    },
     "cretan_hieroglyphic_sign_values.json": {
-      "bytes": 70474,
-      "sha256": "901ea3d8d5687ebb21d7137d16eacc22f3c3e0cba6ad92811f9f89dd0cbaa48a"
+      "bytes": 99420,
+      "sha256": "b7a3376f9e6c0f5b3a5063e0dd7620ef28891be6df31f347be4de6af54790d86"
     },
     "cretan_hieroglyphic_signs.json": {
       "bytes": 359915,
       "sha256": "e92bcda5a39ea438efe0030ecaedfd05b45c84f1cc2effe2e8786f247bc53b9f"
     },
     "cretan_hieroglyphic_source_manifest.json": {
-      "bytes": 18232,
-      "sha256": "dfe4cd5fa6330a0a342167d213343e476551720aa62b0bf1fdce4713ad5b06f4"
+      "bytes": 31066,
+      "sha256": "b97eaaac0b1b1f062a053fe66d5aafeb4a8a9c7bd1b38de27295997997e87cb8"
     },
     "cretan_hieroglyphic_translations.json": {
-      "bytes": 120621,
-      "sha256": "0e78d59fc69287794ec26b7da2f80e0f4bcbcc8be965399aa64ad0cf087fbf02"
+      "bytes": 122715,
+      "sha256": "0ecf2b7eb0e763959a5aed34161f571e55057fb0bcda5bbbb48392063b89e04a"
     },
     "cretan_regional_sign_matrix.json": {
       "bytes": 167315,
@@ -100,13 +122,13 @@
       "sha256": "b54330cb4993c99e320a176e447ab36da76fd101cb203ffaaf53cd9edc65cb5d"
     },
     "inscribe_3d_models.json": {
-      "bytes": 11230,
-      "sha256": "08980fc815cc95bcfe5a55d7403d1bd3ebbc325bcef8952f45c79f4c0dd101a1"
+      "bytes": 29058,
+      "sha256": "f9160f4c79d92c1d92e4df5271549e69a86a468d7a2f0ca10006d6aca28d0199"
     },
     "phaistos_cretan_egyptian_anatolian_sign_bridge.json": {
       "bytes": 62591,
       "sha256": "11a75de993377b20636b90820dce72a199160ccb1671a252da0cc8694fdc7b8c"
     }
   },
-  "updated_at": "2026-12-16T18:00:00Z"
+  "updated_at": "2026-12-17T16:17:09Z"
 }

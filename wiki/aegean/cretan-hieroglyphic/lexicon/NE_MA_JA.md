@@ -65,6 +65,6 @@ updated: 2026-12-13T14:34:21Z
 
 ## Notes
 
-Impression of a one-faced seal on a clay boulette from Malia Quartier Mu, CHIC_130 (HM 1087; CHIC 1996, 188–189): 052-054-038 0, with 038 in italics. The CHIC editors set the three signs in a circle and no cross marks the first, so the order is open; read from 052 they give ne-ma-ja. In Linear A the root is spelled with a: NA-MA (HT Zd 155), TA-NA-MA-JE (PE 6).
+Impression of a one-faced seal on a clay boulette from Malia Quartier Mu, CHIC_130 (HM 1087; CHIC 1996, 188–189): 052-054-038 0, with 038 in italics, as doubtful. The CHIC editors set the three signs in a circle and no cross marks the first, so the order is open; read from 052 they give ne-ma-ja. In Linear A the root is spelled with a: NA-MA (HT Zd 155), TA-NA-MA-JE (PE 6).
 
 <!-- END kaphtor:record -->

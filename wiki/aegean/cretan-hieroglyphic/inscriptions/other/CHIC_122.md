@@ -58,7 +58,7 @@ updated: 2026-12-07T22:45:49Z
 | Focus sequence | r.1: 038-047-047 |
 | Words | JA-KA-KA, \*153 20∆, \*158 20∆, \*154 20∆, \*155 20∆ |
 | Gloss | he allots (ja-ka-ka, yaḥaqq-): four commodities at 20∆ each; a second row of the same four at 25 each |
-| Notes | Phaistos tablet, HM 1 (CHIC 1996, 182); the verso is blank. The Knossos medallion CHIC_043 has na\*-ka-ka before \*153 32. |
+| Notes | Phaistos tablet, HM 1 (CHIC 1996, 182); the verso is blank. CHIC prints both 047 and the four logograms of both rows in italics, as doubtful. The Knossos medallion CHIC_043 has na\*-ka-ka before \*153 32, its 047-047 upright. |
 
 ## Lexicon entries attested
 

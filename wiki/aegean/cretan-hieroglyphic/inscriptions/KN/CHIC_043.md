@@ -57,7 +57,7 @@ updated: 2026-12-10T22:11:12Z
 | Focus sequence | alpha: 007-010-006-023 \| 025-010 \| 024-050 &gt;? \| beta: 070-047-047 \| \*153 32 |
 | Words | \[007\]-RO\*-QA\*-RI\*, A₂\*-RO\*, NI\*-TI\*, NA\*-KA-KA, \*153 32 |
 | Gloss | Knossos grain-ration medallion: \[007\]-ro\*-qa\*-ri\* \| a₂\*-ro\* · ni\*-ti\* ‖ it was allotted (na\*-ka-ka, naḥaqq-) \| WHEAT (\*153 GRA) 32 |
-| Notes | Knossos medallion (HM 1269; CHIC 1996, 95): a1 \[007\]-ro\*-qa\*-ri\* &gt;?, a2 a₂\*-ro\* \| ni\*-ti\*, b na\*-ka-ka \*153 32. The Phaistos tablet CHIC_122 has ja-ka-ka \*153. |
+| Notes | Knossos medallion (HM 1269; CHIC 1996, 95): a1 \[007\]-ro\*-qa\*-ri\* &gt;?, a2 a₂\*-ro\* \| ni\*-ti\*, b na\*-ka-ka \*153 32, \*153 in italics, as doubtful. The Phaistos tablet CHIC_122 has ja-ka-ka \*153. |
 
 ## Lexicon entries attested
 

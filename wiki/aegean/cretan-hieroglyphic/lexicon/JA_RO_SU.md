@@ -44,6 +44,6 @@ updated: 2026-12-13T14:34:21Z
 
 ## Notes
 
-The only inscribed face of the white steatite three-sided prism CHIC_239 from Praisos, 038-010-034, its direction open; the editors describe the face as "assez usé", set 010 and 034 in italics, and find 036 a less likely reading of the middle sign (AM AE.1191; CHIC 1996, 244–245).
+The only inscribed face of the white steatite three-sided prism CHIC_239 from Praisos, 038-010-034, its direction open; the editors describe the face as "assez usé", set 010 and 034 in italics, as doubtful, and find 036 a less likely reading of the middle sign (AM AE.1191; CHIC 1996, 244–245).
 
 <!-- END kaphtor:record -->

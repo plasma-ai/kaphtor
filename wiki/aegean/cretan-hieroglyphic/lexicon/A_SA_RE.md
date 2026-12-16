@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/A_SA_RE
 title: "A-SA-RE (042-019-031)"
-desc: "Cretan Hieroglyphic word A-SA-RE [042-019-031], Tier 1 SPECULATIVE: place, sanctuary."
-tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
+desc: "Cretan Hieroglyphic word A-SA-RE [042-019-031], Tier 2 CANDIDATE: place, sanctuary."
+tags: ["aegean", "cretan-hieroglyphic", "lexicon", "candidate"]
 kind: "cretan_hieroglyphic_word"
 form: "A-SA-RE"
-tier: 1
-confidence: "SPECULATIVE"
-confidence_score: 0.3
+tier: 2
+confidence: "CANDIDATE"
+confidence_score: 0.5
 reading: "ʾašar"
 attestations: 1
-status: "SPECULATIVE"
+status: "CANDIDATE"
 created: 2026-12-03T00:51:40Z
-updated: 2026-12-10T16:50:26Z
+updated: 2026-12-16T21:18:11Z
 ---
 
 # A-SA-RE (042-019-031)
@@ -34,7 +34,7 @@ updated: 2026-12-10T16:50:26Z
 | Meaning | place, sanctuary |
 | Root | ʾ-ṯ-r |
 | Proto-Semitic | \*ʾVṯVr- (ID K0621) |
-| Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
+| Tier / Confidence | Tier 2 (CANDIDATE, score 0.5) |
 | Semantic field | ritual |
 | Language layer / family | Semitic / Semitic |
 
@@ -44,6 +44,14 @@ updated: 2026-12-10T16:50:26Z
 |---|---|
 | Akkadian | ašru A 'place, site; sacred place' (CAD A/2, 456) |
 | Aramaic | ʾšr 'place' (DNWSI 125) |
+| Ugaritic | ảṯr (III) 'where', from 'place in which' (DULAT 124) |
+
+## Symmetric multi-family rivals
+
+| Family | Assessment |
+|---|---|
+| Egyptian | Wsjr 'Osiris' (Wb 1, 359.5), ʾsr in Phoenician and Punic (Krahmalkov 2000, 67) |
+| Hittite | ašara- 'white, bright' (Puhvel, HED 1–2, 206) |
 
 ## Attestations
 

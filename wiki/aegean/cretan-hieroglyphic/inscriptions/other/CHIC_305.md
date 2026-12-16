@@ -42,7 +42,7 @@ updated: 2026-12-10T16:50:26Z
 
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
-| alpha | `042-066-016-062 &gt;&lt;` | boustrophedon_or_rtl | signs |  |
+| alpha | `042-066-016-062 &gt;&lt;` | either_way | signs |  |
 | beta | `044-049` | unmarked | signs |  |
 | gamma | `044-005` | unmarked | signs |  |
 | delta | `X \*181 \| \*180` | unmarked | signs |  |
