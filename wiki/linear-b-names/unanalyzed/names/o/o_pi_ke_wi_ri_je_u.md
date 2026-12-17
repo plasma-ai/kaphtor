@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:47Z
 ---
 
 # o-pi-ke-wi-ri-je-u
@@ -44,7 +44,7 @@ Male personal name (Hedged Greek: Σχεῖος, κείος, νός, σκερ) �
 | Tablet series | Ta |
 | Administrative domains | vessels furniture |
 | Scribal hands | H2 |
-| Tablets | PY Ta 709+712+$FR..4 |
+| Tablets | PY Ta 709+712+$FR.4 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

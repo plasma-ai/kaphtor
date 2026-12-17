@@ -8,10 +8,10 @@ form: "e-ri-tu-pi-na"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["MY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:42Z
 ---
 
 # e-ri-tu-pi-na
@@ -33,6 +33,13 @@ Female personal name (No Greek etymology) · `𐀁𐀪𐀶𐀠𐀙`.
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `r-t-p-n` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Mycenaean Greek | /Eri-tupʰīnā/, /Eri-tūpʰīnā/ | candidate | MY V 659.4, with te-o-do-ra-'qe' 2. DMic I 248. Killen 2024, 958. García Ramón 2012, Faventia Suppl. 1, 121, nn. 61–64 | García Ramón | With Eri- and a derivative in -īnā, García Ramón considers τύφη “reed mace” and τύφος “vanity”. The spelling permits either vowel length. The sense remains speculative. |
+| Hurrian-related onomastics, Nippur | tu-pi-in | weak | MY V 659.4, with te-o-do-ra-'qe' 2. DMic I 248. Killen 2024, 958. Gelb 1959 rev. 13. Monti 2017, 189, Tupin | di Mino | An early female name. A comparison requires detaching e-ri- and supplying the final vowel. The chronological gap and the Greek analysis weigh against direct transmission. |
 
 ## Attestations (DAMOS)
 

@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ke-we-no
@@ -39,11 +39,11 @@ Male personal name (No Greek etymology) · `𐀐𐀸𐀜`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Mycenaean Greek context | ke-wo-no-jo | control | PY An 519.6, Cn 600.1 and Jn 431.23, DAMOS 4347, 4397, 4686. DMic I 356–357. Nakassis 2013 no. 392 p. 289 | di Mino, comparison separating West’s target from ke-we-no | PY An 519.6 has -wo-no-jo. For ke-we-no on Cn 600.1 after pa-ro with OVIS:m 50 and Jn 431.23 among smiths, DMic distinguishes two men, Nakassis one. |
+| Mycenaean Greek context | ke-wo-no-jo | control | PY An 519.6, Cn 600.1 and Jn 431.23, DAMOS 4347, 4397, 4686. DMic I 356–357. Nakassis 2013 no. 392 p. 289 | di Mino, comparison separating West’s target from ke-we-no | PY An 519.6 has -wo-no-jo. For ke-we-no on Cn 600.1 after pa-ro with OVIS:m 50 and Jn 431.23 among smiths, Aura Jorro (DMic) distinguishes two men, Nakassis one. |
 | Ugaritic context | kwn | weak | KTU 4.307:10, 4.692:7,12, ORACC P521015 o 10 and X900814 o 7, r 5. DULAT 469. Watson 2016, 342 | di Mino, extension of West’s comparison for ke-wo-no-jo via DULAT | Ugaritic bn kwn. Watson compares Syriac kwn ‘be able’. The two e vowels at Pylos lack support. |
 | Akkadian context at Ugarit | {m}ku-wa-nu | control | RS 21.230:43, ORACC P503943 l.e. ii 3. Compare RS 21.64 o 5′, P503936 and RS 17.77 o 3, P503545. Watson 2016, 342 | di Mino, collation of Watson’s proposed syllabic counterparts | Beside ku-wa-⸢na⸣ and ku-wa-na. In all three spellings u and a differ from e and e. |
 | Hurrian onomastic context | ku-we-en | weak | Alalaḫ VII 385:4, Draffkorn 1959, 41, Ku-ve-en. Monti 2017, 477, Kuwen | di Mino, comparison using Monti’s transcription | Medial e agrees with ke-we-no. Initial u and the ending differ. |
-| Ugaritic context | ġwn | control | KTU 4.825 I 9, ORACC P521277 o i 9, ǵwn 3. DULAT 323 | di Mino | KTU 4.825 I 9 ǵwn 3. A second match only on equating ġ with k. Vowels unknown. |
+| Ugaritic context | ġwn | control | KTU 4.825 I 9, ORACC P521277 o i 9, ǵwn 3. DULAT 323 | di Mino | KTU 4.825 I 9 ǵwn 3. A second parallel only on equating ġ with k. Vowels unknown. |
 
 ## Pylos prosopography (Nakassis 2013)
 

@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN", "PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ke-ka-to
@@ -34,15 +34,14 @@ Male personal name (Footnote only) · `𐀐𐀏𐀵`.
 | Greek certainty | Footnote only |
 | Greek candidates | Κέκαστος, Χειρίφορος, Χεριέφων, κέκασμα |
 | Consonantal skeleton | `k-k-t` |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_to_anthroponym\|Pre-Greek -to anthroponyms]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_to_anthroponym\|Aegean -to anthroponyms]] |
 
 ## Compared forms
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Greek | \*Κέκαστος | candidate | KN As(2) 1517.10, DAMOS 1353. PY Pn 30.3, DAMOS 4899. DMic I 337 n. 1 (citing Georgiev, Suppl. II s.u. ke-ka-to). Nakassis 2013 no. 366. Killen 2024 pp. 751, 971. Jiménez Delgado 2024 pp. 438, 440 | Georgiev, Suppl. II s.u. ke-ka-to; Nakassis 2013 no. 366 | Georgiev derived ke-ka-to from Greek κέκασμαι ('to excel', perfect verbal adjective \*Κέκαστος), adopted by Nakassis (2013, no. 366) for the Pylian supervisor delivering \*169 beds on Pn 30.3 and noted as a possible Indo-European analysis by Jiménez Delgado (2024, 438). Rival: Lejeune (Mém. III 205) rejected \*Κέκαστος and interpreted ke-ka- as expressive reduplication. |
-| Greek | \*Kher-kastos (cf. po-ru-ka-to) | weak | KN As(2) 1517.10, DAMOS 1353. DMic I 337 n. 1 (citing Mühlestein, St. Myc. Brno p. 114) | Mühlestein, St. Myc. Brno p. 114, via DMic I 337 n. 1 | Mühlestein proposed a compound \*Kher-kastos (comparing Χειρίσοφος, Χερσίφρων, and Mycenaean po-ru-ka-to), requiring coda r loss in ke- and unrepresented s in ka-. Neither DMic I (337) nor Killen (2024, 971) adopts this compound. |
-| Semitic | ka-ka-ta-nu-um (KAKK-ATAN-UM) | weak | Simmons 104:6, Gelb 1980 (AS 21) no. 3958. KN As(2) 1517.10, DAMOS 1353 | Project ANE onomastic control | Amorite attests Kakkatanum (KA-KA-TA-NU-UM), sharing a reduplicated velar stem before a dental (K-K-T). Divergent first-syllable vowel (a versus e), the extra -ān- suffix, and the viable Greek candidate \*Κέκαστος argue against borrowing. |
+| Greek | \*Κέκαστος | candidate | KN As(2) 1517.10, DAMOS 1353. PY Pn 30.3, DAMOS 4899. DMic I 337 n. 1 (citing Georgiev, Suppl. II s.v. ke-ka-to). Nakassis 2013 no. 366. Killen 2024 pp. 751, 971. Jiménez Delgado 2024 pp. 438, 440 | Georgiev, Suppl. II s.v. ke-ka-to; Nakassis 2013 no. 366 | Georgiev derived ke-ka-to from Greek κέκασμαι ('to excel', perfect verbal adjective \*Κέκαστος), adopted by Nakassis (2013, no. 366) for the Pylian supervisor delivering \*169 beds on Pn 30.3 and noted as a possible Indo-European analysis by Jiménez Delgado (2024, 438). Rival: Lejeune (Mém. III 205) rejected \*Κέκαστος and interpreted ke-ka- as expressive reduplication. |
+| Greek | \*Kher-kastos (cf. po-ru-ka-to) | weak | KN As(2) 1517.10, DAMOS 1353. DMic I 337 n. 1 (citing Mühlestein, St. Myc. Brno p. 114) | Mühlestein, St. Myc. Brno p. 114, via DMic I 337 n. 1 | Mühlestein proposed a compound \*Kher-kastos (comparing Χειρίσοφος, Χερσίφρων, and Mycenaean po-ru-ka-to), requiring coda r loss in ke- and unrepresented s in ka-. Neither Aura Jorro (DMic I 337) nor Killen (2024, 971) adopts this compound. |
 
 ## Pylos prosopography (Nakassis 2013)
 

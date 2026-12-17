@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:51Z
 ---
 
 # tu-ni-ja
@@ -44,7 +44,7 @@ Place name (Hedged Greek: Ἐλτυνία, Ελτυνία) · `𐀶𐀛𐀊`.
 | Tablet series | Ak(1), Ap(1), Da, Db, Dd, Df, Dg, Dl, Dq(5), Dv, Lc(1), Le, X, Xd |
 | Administrative domains | fragment unknown, livestock, personnel, textile |
 | Scribal hands | H103, H117, H230, H117 / H216 |
-| Tablets | KN Ak(1) 626\[+\]630.1, KN Ap(1) 629.1, KN Da 1253+7153+$fr..1, KN Da 1415+7074.2, KN Da 5038+5039+$fr..2, KN Db 1246.2, KN Db 1247.1, KN Db 1250+1606.2, KN Db 5041+8382+$fr..2, KN Dd 659+1252+7278+$fr..2, KN Dd 1511+7193+7198+9654+$frr..2, KN Df 5260+5348.2, KN Dg 1248.2, KN Dl 9016+9428+$frr.(4).2, KN Dq(5) 5520+8255.2, KN Dv 1249.2, KN Dv 5054+5080+7255.2, KN Dv 5667.2, KN Lc(1) 547\[+\]1580.2, KN Le 641+$frr..4 and 3 more |
+| Tablets | KN Ak(1) 626\[+\]630.1, KN Ap(1) 629.1, KN Da 1253+7153+$fr.1, KN Da 1415+7074.2, KN Da 5038+5039+$fr.2, KN Db 1246.2, KN Db 1247.1, KN Db 1250+1606.2, KN Db 5041+8382+$fr.2, KN Dd 659+1252+7278+$fr.2, KN Dd 1511+7193+7198+9654+$frr.2, KN Df 5260+5348.2, KN Dg 1248.2, KN Dl 9016+9428+$frr.(4).2, KN Dq(5) 5520+8255.2, KN Dv 1249.2, KN Dv 5054+5080+7255.2, KN Dv 5667.2, KN Lc(1) 547\[+\]1580.2, KN Le 641+$frr.4 and 3 more |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

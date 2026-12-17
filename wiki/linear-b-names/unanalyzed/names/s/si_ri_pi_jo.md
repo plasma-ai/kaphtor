@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # si-ri-pi-jo
@@ -38,9 +38,8 @@ Male personal name (No Greek etymology) · `𐀯𐀪𐀠𐀍`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Kassite | Sirpi (Si-ir-pi) | weak | Balkan 1954 p. 126 (List 4), citing Nr. 2:18, 19 and 4:Rs. 6, 10. KN Dv 5694.B, DAMOS 1950, hand 117 | Project check on Kassite horse-color term (Balkan 1954) | Under List 4, Balkan (1954, 126) enters Si-ir-pi as a Kassite horse name and coat-color designation ('auch Pferde-Farbbezeichnung, s. o. S. 26'), not a human anthroponym. Stripping the Greek suffix -jo leaves a short three-consonant stem s-r-p that collides across an unrelated semantic class and region. |
-| Akkadian / Amorite | Širibi ({m}ši-ri-bi) / SIRIB-I (SI-RI-BI) | weak | TR 2037 o 16, ORACC P282791 (Tell Rimah, Middle Assyrian); Gelb AS 21 p. 637 no. 5552, citing Syria 37 (1960) 206:28 (Ḫana) | Project test of Mesopotamian classifier hits (ORACC, Gelb) | TR 2037 records the Middle Assyrian genitive {m}ši-ri-bi (nominative Širibu), and Gelb (AS 21, 637 no. 5552) lists one Old Babylonian Ḫana spelling SI-RI-BI. Neither witness supplies a Cretan contact trail, and attaching Greek -ios to an oblique Mesopotamian stem Širib-i remains purely formal. |
-| Mycenaean Greek context | si-ri-jo | control | PY Ep 613.10, DAMOS 4578, hand 1; gen. si-ri-jo-jo on PY Eb 159.B, DAMOS 4478, hand 41. DMic II 297–298; Killen 2024 p. 1032 | Project internal control | PY Ep 613.10 and PY Eb 159.B list the personal name si-ri-jo (genitive si-ri-jo-jo), while hand 117's Knossian flock tablets at ru-ki-to and pu-so record parallel si- herders such as si-ni-to on KN Dg 1280.B (DAMOS 1179) and si-ki-to on KN Da 1339.B (DAMOS 1235). Local Cretan shepherd names ending in -i-jo require no Babylonian etymology. |
+| Kassite | Sirpi (Si-ir-pi) | weak | Balkan 1954 p. 126 (List 4), citing Nr. 2:18, 19 and 4:Rs. 6, 10. KN Dv 5694.B, DAMOS 1950, hand 117 | di Mino (corpus evaluation), on a Kassite horse-color term (Balkan 1954) | Under List 4, Balkan (1954, 126) enters Si-ir-pi as a Kassite horse name and coat-color designation ('auch Pferde-Farbbezeichnung, s. o. S. 26'), not a human anthroponym. Stripping the Greek suffix -jo leaves the short stem si-ri-pi, and its likeness to Si-ir-pi crosses an unrelated semantic class and region. |
+| Mycenaean Greek context | si-ri-jo | control | PY Ep 613.10, DAMOS 4578, hand 1; gen. si-ri-jo-jo on PY Eb 159.B, DAMOS 4478, hand 41. DMic II 297–298; Killen 2024 p. 1032 | di Mino (corpus evaluation) | PY Ep 613.10 and PY Eb 159.B list the personal name si-ri-jo (genitive si-ri-jo-jo), while hand 117's Knossian flock tablets at ru-ki-to and pu-so record parallel si- herders such as si-ni-to on KN Dg 1280.B (DAMOS 1179) and si-ki-to on KN Da 1339.B (DAMOS 1235). Local Cretan shepherd names ending in -i-jo require no Babylonian etymology. |
 
 ## Attestations (DAMOS)
 
@@ -51,7 +50,7 @@ Male personal name (No Greek etymology) · `𐀯𐀪𐀠𐀍`.
 | Tablet series | Dv |
 | Administrative domains | livestock |
 | Scribal hands | H117 |
-| Tablets | KN Dv 5694+$frr..2 |
+| Tablets | KN Dv 5694+$frr.2 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

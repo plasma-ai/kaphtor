@@ -8,10 +8,10 @@ form: "su-ta-no"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # su-ta-no
@@ -34,6 +34,13 @@ Male personal name (No Greek etymology) · `𐀱𐀲𐀜`.
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `s-t-n` |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]] |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Ugarit, syllabic personal name | uš-ta-a-nu | weak | KN Da 1321.B, ra-to. DMic II 306. Killen 2024, 1033. RS 19.121 rev. 4′ (ORACC P503814) | di Mino | The name in the flock record begins su-. Reading it as Uštanu would reverse the initial vowel and sibilant and change final u. |
+| Hurrian onomastics | uš-ta-an-ni | weak | KN Da 1321.B, ra-to. DMic II 306. Killen 2024, 1033. Mari, ARM XVI/1, 211. Alalaḫ VII, Kienast 1980, 55. Monti 2017, 314, 486 | di Mino | Uštanni presents the same initial difficulty as Uštanu and ends in -ni. The two archives have the northern name independently. |
 
 ## Attestations (DAMOS)
 

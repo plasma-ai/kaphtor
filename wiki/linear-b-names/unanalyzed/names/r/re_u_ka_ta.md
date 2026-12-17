@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["PY", "KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:49Z
 ---
 
 # re-u-ka-ta
@@ -54,7 +54,7 @@ Male personal name (Hedged Greek: Λευκασία) · `𐀩𐀄𐀏𐀲`.
 | Tablet series | Ce, Jn |
 | Administrative domains | bronze metal, livestock |
 | Scribal hands | H124-B, H2, H21 |
-| Tablets | KN Ce 61+$fr..4, PY Jn 658.6, PY Jn 725+$frr.(35).7 |
+| Tablets | KN Ce 61+$fr.4, PY Jn 658.6, PY Jn 725+$frr.(35).7 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

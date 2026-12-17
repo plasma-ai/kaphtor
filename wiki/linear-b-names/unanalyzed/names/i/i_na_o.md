@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: false
 sites: ["MY", "PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:43Z
 ---
 
 # i-na-o
@@ -54,7 +54,7 @@ Male personal name (Footnote only) · `𐀂𐀙𐀃`.
 | Tablet series | An, Ge |
 | Administrative domains | personnel, spices aromatics |
 | Scribal hands | H1, H57, H58a |
-| Tablets | MY Ge 603+$frr..5, MY Ge 605+607+$fr.\[+\]605a+$fr.\[+\]605b+$frr..11, PY An 209.5 |
+| Tablets | MY Ge 603+$frr.5, MY Ge 605+607+$fr.\[+\]605a+$fr.\[+\]605b+$frr.11, PY An 209.5 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

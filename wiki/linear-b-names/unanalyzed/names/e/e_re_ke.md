@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # e-re-ke
@@ -37,7 +37,7 @@ Male personal name (No Greek etymology).
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Hurrian onomastic context, Karana | ir-ri-gi | rejected | KN Bk 801 + 5132.2, DAMOS 734. DMic I 240 s.v. e-re-ke. Sasson 1979, 7 apud Monti 2017, 388 s.v. Irri-ki | di Mino | Each of the three written vowels differs. Knossos preserves e-re-ke\[ at a break. |
+| Hurrian onomastic context, Karana | ir-ri-gi | rejected | KN Bk 801 + 5132.2, DAMOS 734. DMic I 240 s.v. e-re-ke. Sasson 1979, 7 apud Monti 2017, 388 s.v. Irri-ki | di Mino | Each of the three written vowels differs. At Knossos, e-re-ke\[ is preserved at a break. |
 
 ## Attestations (DAMOS)
 
@@ -48,7 +48,7 @@ Male personal name (No Greek etymology).
 | Tablet series | Bk |
 | Administrative domains | livestock or mixed commodities |
 | Scribal hands | H104 |
-| Tablets | KN Bk 801+5132+5133+7593+$frr..3 |
+| Tablets | KN Bk 801+5132+5133+7593+$frr.3 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

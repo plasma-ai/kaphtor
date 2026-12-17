@@ -8,10 +8,10 @@ form: "te-qi-ri-jo-ne"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # te-qi-ri-jo-ne
@@ -33,6 +33,14 @@ Male personal name (No Greek etymology) · `𐀳𐀥𐀪𐀍𐀚`.
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `t-q-r-y-n` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Linear B, Pylos | te-qi-jo-ne | candidate | PY Fn 187.12, DAMOS 4611 (Hand 2); PY Un 219.4, DAMOS 5004; PY Vn 851.13, DAMOS 5038 (Hand 12). DMic II 334 nn. 2–3. Nakassis 2013, 383–384 no. 823. Killen 2024, 1037 | Aura Jorro via DMic; Nakassis 2013; Killen 2024 | Hand 2 enters dative te-qi-ri-jo-ne HORD V 3 among cultic recipients on PY Fn 187.12, alongside haplographic te-qi-jo-ne O 1 on Un 219.4 and restored te-\]qi-ri-jo-ne 1 X on Vn 851.13. Aura Jorro (DMic II 334), Nakassis (2013, 383–384 no. 823), and Killen (2024, 1037) identify te-qi-jo-ne as a defective spelling te-qi-⟨ri-⟩jo-ne for the same cult-linked man. |
+| Greek proposal | Θεχʷρίων / Τεμβρίων | speculative | PY Fn 187.12, DAMOS 4611. DMic II 334 n. 1 citing Heubeck, IF 69 (1964), 272 and Aus der Welt 104, 106; Ruijgh, Études 192 and n. 466; Mühlestein, MH 22 (1965), 160; Hiller & Panagl, Texte 254. Nakassis 2013, 383 no. 823. Killen 2024, 1037 | Heubeck, Ruijgh, and Mühlestein via DMic | Heubeck and Ruijgh reconstruct Teqʷhrijōn / Θεχʷρίων from \*θεχʷρός 'ash-colored' (&gt; τεφρός, PIE \*dʰegʷʰ-), while Mühlestein and Hiller–Panagl read Τεμβρίων (DMic II 334). Both analyses respect Mycenaean labiovelar qi and dative -iōnei, yet Nakassis (2013, 383) and Killen (2024, 1037) leave the name unglossed. |
+| Hittite | tekri- | weak | PY Fn 187.12, DAMOS 4611. Hittite contact lexicon s.v. tekri- ('deposition ?') | di Mino | Hittite common noun tekri- ('deposition ?') is compared with the opening te-qi-ri- of te-qi-ri-jo-ne. That comparison flattens labiovelar qi to plain velar k, drops the Greek -iōn suffix, and lacks personal-name attestation. |
 
 ## Pylos prosopography (Nakassis 2013)
 

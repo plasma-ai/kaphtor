@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:40Z
 ---
 
 # a-di-*22-sa
@@ -58,6 +58,8 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. a-di-\*22-sa; Vol. I, p. 27 |
 | Killen 2024 | Glossary, p. 923 |
+| Literature | DMic I, p. 27 (s.v. a-di-\*22-sa); Killen 2024, p. 923 (s.v. a-di-\*22-sa); Judson 2020, p. 127 (§ 3.1 \*22) |
 
 <!-- END kaphtor:record -->

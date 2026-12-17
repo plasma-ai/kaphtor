@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ku-i-so
@@ -38,7 +38,7 @@ Personal name (No Greek etymology).
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Linear B, Pylos | ku-\*63-so | held | KN Da 5214, DAMOS 1707. DMic I 399 s.v. \]ku-i-so. PY En 74.14, DAMOS 4558. Nakassis 2013, 303 no. 455. Melena 2013, Filling Gaps in the Basic Mycenaean Syllabary, 65–75 | Melena | Melena considers /Kujisos/ for the Pylian name. The herder at ri-jo-no preserves \]ku-i-so at a break. The comparison depends on \*63. |
+| Linear B, Pylos | ku-\*63-so | held | KN Da 5214, DAMOS 1707. DMic I 399 s.v. \]ku-i-so. PY En 74.14, DAMOS 4558. Nakassis 2013, 303 no. 455. Melena 2013, Filling Gaps in the Basic Mycenaean Syllabary, 65–75 | Melena | Melena considers /Kujisos/ for the Pylian name. For the herder at ri-jo-no the tablet has \]ku-i-so at a break. The comparison depends on \*63. |
 | Linear B, Knossos | qa-ra-i-so | control | KN Da 5214, DAMOS 1707. DMic I 399 s.v. \]ku-i-so. KN V 466.1, DAMOS 433. Civitillo 2025, 4 n. 13 | di Mino | Another name in -i-so. The missing left edge of Da 5214 precludes isolating ku- with confidence. |
 | Hittite | kui- | rejected | KN Da 5214, DAMOS 1707. DMic I 399 s.v. \]ku-i-so. Puhvel, HED 4 (1997), 218 | di Mino | A pronominal stem. The resemblance supplies neither a personal name nor a reason to separate -so. |
 
@@ -51,7 +51,7 @@ Personal name (No Greek etymology).
 | Tablet series | Da |
 | Administrative domains | livestock |
 | Scribal hands | H117 |
-| Tablets | KN Da 5214+5618+$frr..1 |
+| Tablets | KN Da 5214+5618+$frr.1 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 
@@ -59,6 +59,9 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. \]ku-i-so; Vol. I, p. 399 |
+| Killen 2024 | Glossary, p. 981 |
 | linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | DMic I, p. 399 (s.v. \]ku-i-so); Killen 2024, p. 981 (s.v. \]ku-i-so) |
 
 <!-- END kaphtor:record -->

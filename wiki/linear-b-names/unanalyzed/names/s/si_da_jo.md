@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:50Z
 ---
 
 # si-da-jo
@@ -58,7 +58,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. si-da-jo; Vol. II, p. 291; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. si-da-jo; Vol. II, p. 291; apparatus: aegean |
 | Ventris & Chadwick 1956 | p. 425, Appendix II: Index of Personal Names |
 | linearb.xyz | Chadwick & Ventris 1973 |
 

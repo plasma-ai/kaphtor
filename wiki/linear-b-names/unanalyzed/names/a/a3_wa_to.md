@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:40Z
 ---
 
 # a3-wa-to
@@ -51,8 +51,10 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. a3-wa-to; Vol. I, p. 141 |
 | Killen 2024 | Glossary, p. 940 |
 | Ventris & Chadwick 1956 | p. 415, Appendix II: Index of Personal Names |
 | linearb.xyz | (as a3-wa-(to)), Chadwick & Ventris 1973 |
+| Literature | DMic I, p. 141; Killen 2024, p. 940 |
 
 <!-- END kaphtor:record -->

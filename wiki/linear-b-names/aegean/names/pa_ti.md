@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Knossos: Knossian Minoan disyllabic -i per
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "pa-ti"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
 greek_certainty: "hedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # pa-ti
@@ -40,7 +40,7 @@ updated: 2026-12-13T14:34:21Z
 
 ## Note
 
-Knossian disyllabic -i class (Firth 2016: 94% non-Greek; As(2) 1516.17 beside qa-nu-wa-so and ke-re), with Greek Πάντις / Βάτις retained as rival control (DMic II:90; Killen 2024).
+Knossian disyllabic -i class (Firth 2016: 94% non-Greek; As(2) 1516.17 beside qa-nu-wa-so and ke-re), with Greek Πάντις / Βάτις as the rival (DMic II:90; Killen 2024).
 
 ## Rival readings
 

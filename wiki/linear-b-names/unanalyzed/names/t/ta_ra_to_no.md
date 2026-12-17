@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ta-ra-to-no
@@ -39,8 +39,8 @@ Male personal name (No Greek etymology) · `𐀲𐀨𐀵𐀜`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Hurrian | trtn | weak | DULAT 865 and 867, KTU 4.609:28 and RS 19.121 rev. 5′ | Project comparison | DULAT refers to trd/tn. The comparison ta-ar-DA-a-nu raises spelling issues for the liquid and dental. Greek Straton is an independent rival in DMic. |
-| Undetermined | ṯrtn | weak | DULAT 920 (II), KTU 4.825 I 16 | Project comparison | A match with a personal name cannot identify a shepherd as Šerdana. Keep the separate gentilic ṯrtn (I) distinct. |
+| Hurrian | trtn | weak | DULAT 865 and 867, KTU 4.609:28 and RS 19.121 rev. 5′ | di Mino (corpus evaluation) | DULAT refers to trd/tn. The comparison ta-ar-DA-a-nu raises spelling issues for the liquid and dental. Greek Straton is an independent rival in DMic. |
+| Undetermined | ṯrtn | weak | DULAT 920 (II), KTU 4.825 I 16 | di Mino (corpus evaluation) | A comparison with a personal name cannot identify a shepherd as Šerdana. The gentilic ṯrtn (I) is a distinct word. |
 
 ## Attestations (DAMOS)
 

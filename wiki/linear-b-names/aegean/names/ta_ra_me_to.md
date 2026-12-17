@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Knossos: Knossian Room of the Chariot Tabl
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "ta-ra-me-to"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
 greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ta-ra-me-to
@@ -35,7 +35,7 @@ updated: 2026-12-13T14:34:21Z
 | Consonantal skeleton | `t-r-m-t` |
 | Root or stratum | Pre-Greek / Minoan stem ta-ra-me-to |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_rct\|Knossos Room of the Chariot Tablets]] |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_to_anthroponym\|Pre-Greek -to anthroponyms]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_to_anthroponym\|Aegean -to anthroponyms]] |
 
 ## Note
 
@@ -51,7 +51,6 @@ Early Knossian RCT -to personal name with no established Greek etymon (DMic II:3
 |---|---|---|---|---|---|
 | Pre-Hellenic anthroponymic formation | -to | candidate | KN Ce 59.2a, DAMOS 56. DMic II 315–316. Killen 2024, 495, 1033. Jiménez Delgado 2024, Ariadne suppl. 5, 438, 441, table 2 | Jiménez Delgado | Hand 124-C enters ta-ra-me-to in the upper register of KN Ce 59.2a above ten working oxen at ku-\]ṭạ-to. Killen (2024, 495, 1033) takes the word as an apparent man's name whose tie to the oxen stays obscure, and Jiménez Delgado (2024, 438, 441) groups it among Knossian Pre-Greek -to anthroponyms. |
 | Greek / Pre-Greek substrate | θάλαμος (cf. ta-ra-ma-ta, ta-ra-mi-ka) | weak | KN Ce 59.2a, DAMOS 56. DMic II 315–316. Jiménez Delgado 2024, Ariadne suppl. 5, 438. Beekes 2014, 125 | Jiménez Delgado | Rival: Jiménez Delgado (2024, 438) floats a link to θάλαμος ‘inner room’ while noting that the noun itself lacks an Indo-European etymology (Beekes 2014, 125). Unlike Pylian ta-ra-ma-ta (Θαλαμάτᾱς) and ta-ra-mi-ka (Θαλαμίσκᾱ), ta-ra-me-to has medial -e- without any attested Greek -μετος derivative. |
-| Phoenician-Punic / Nuzi | ʾDRMT / Ta-ra-am-bi-a | weak | KN Ce 59.2a, DAMOS 56. Phoenician-Punic onomasticon s.v. ʾDRMT. JEN 438:9, NPN 148 (Ta-ra-am-bi-a) | di Mino | Four-consonant matching on T-R-M-T retrieves Punic ʾDRMT, while JEN 438:9 has a Nuzi dimtu-name Ta-ra-am-bi-a. Prothetic aleph and late date separate Punic ʾDRMT, and Nuzi Ta-ra-am-bi-a lacks a dental ending. |
 | Middle Assyrian archive, El-Qitar | tal-ma-ʾe-e | weak | KN Ce 59.2a. DMic II 315–316. Jiménez Delgado 2024, 438, 441. Snell, Abr-Nahrain 22 (1983–84), rev. 32. ORACC tcma P543068, Talmaʾe | di Mino | DUMU precedes the name. Reading ra as /la/ still leaves the vowels and final -to unexplained. The Knossian name also has a proposed link to θάλαμος. |
 | Linear A | TA-RA | control | KN Ce 59.2a. DMic II 315–316. Jiménez Delgado 2024, 438, 441. HT 89, TA-RA 5 immediately before KU-RO 87 | di Mino | The list provides the opening signs alone. It gives no evidence for assigning -me-to to a separate element. |
 

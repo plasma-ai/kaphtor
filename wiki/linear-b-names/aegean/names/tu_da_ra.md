@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Knossos: Knossian Pre-Greek -dar- personal
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "tu-da-ra"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
 greek_certainty: "hedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # tu-da-ra
@@ -35,11 +35,11 @@ updated: 2026-12-13T14:34:21Z
 | Greek candidates | Τυνδάρης, Τυνδάρεος, Τυνδάρχης |
 | Consonantal skeleton | `t-d-r` |
 | Root or stratum | Pre-Greek / Aegean -dar- suffixal series |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_daro_maro\|Pre-Greek -daro / -maro series]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_daro_maro\|Aegean -daro / -maro series]] |
 
 ## Note
 
-Belongs to the Knossian -dar- shepherd group (Civitillo 2025 n. 15; Billigmeier 1970); even the epic parallel \*Τυνδάρᾱς (Τυνδάρεως, DMic II:374) rests on a non-IE -dar- formation.
+The name belongs to the Knossian -dar- shepherd group (Civitillo 2025 n. 15; Billigmeier 1970); even the epic parallel \*Τυνδάρᾱς (Τυνδάρεως, DMic II:374) rests on a non-IE -dar- formation.
 
 ## Rival readings
 
@@ -72,7 +72,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. tu-da-ra; Vol. II, p. 374; apparatus: semitic, pre_greek_minoan |
+| DMic I–II | s.v. tu-da-ra; Vol. II, p. 374; apparatus: semitic, aegean |
 | Killen 2024 | Glossary, p. 1043 |
 | linearb.xyz | Chadwick & Ventris 1973 |
 | Literature | DMic II:374; Killen 2024:1042; Civitillo 2025:4 n. 15 |

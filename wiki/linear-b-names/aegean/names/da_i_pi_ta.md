@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Knossos: Minoan -ta personal name survivin
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "da-i-pi-ta"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "PROBABLE"
 greek_certainty: "hedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # da-i-pi-ta
@@ -35,7 +35,7 @@ updated: 2026-12-13T14:34:21Z
 | Greek candidates | δαί, ταξ |
 | Consonantal skeleton | `d-p-t` |
 | Root or stratum | Pre-Greek / Minoan -ta onomastic stratum |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_ta_anthroponym\|Pre-Greek -ta anthroponyms]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_ta_anthroponym\|Aegean -ta anthroponyms]] |
 
 ## Note
 
@@ -50,9 +50,9 @@ Exact 4-sign match between KN Bk 799+8306.1 and Linear A Zakros (ZA 8, ZA 10a); 
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Linear A | DA-I-PI-TA | candidate | ZA 8.5 and ZA 10a.4–5, GORILA III 165 and 169, ZA hands 2 and 4. KN Bk 799+8306.1, DAMOS 732. DMic I 149 | Existing project comparison, cf. Jiménez Delgado 2024 p. 444 | Four signs agree in two Zakros hands and at Knossos. ZA 8 records 2½ and ZA 10a 1. At Knossos the term precedes ke-do-si-ja in the heading above the VIR entries. On the heading alone the word may be a man, a place or a function. |
-| Amorite | DA-BA-TUM | weak | Gelb AS 21 §6 p. 574 no. 1409, U, PDF 590 | Project test of the Linear A lexicon’s ṭayyibat- ‘good’ proposal | Gelb analyzes ṬAJB-AT-UM and marks a female name. The spelling does not attest the proposed medial -i- or establish the DA and PI values required at Zakros. The proposed male interpretation at Knossos adds a gender problem. |
-| Ugaritic | ṭbt | control | KTU 1.82:34 and 2.37:6, DULAT 875. Compare ṭb, DULAT 873 | Project lexical control | The feminine noun ‘well-being’ shares a consonant sequence with the proposal. Its use in a wish for good health gives no evidence of the specific vocalization or use as a personal name. |
+| Linear A | DA-I-PI-TA | candidate | ZA 8.5 and ZA 10a.4–5, GORILA III 165 and 169, ZA hands 2 and 4. KN Bk 799+8306.1, DAMOS 732. DMic I 149 | di Mino (corpus evaluation), cf. Jiménez Delgado 2024 p. 444 | Four signs agree in two Zakros hands and at Knossos. ZA 8 records 2½ and ZA 10a 1. At Knossos the term precedes ke-do-si-ja in the heading above the VIR entries. On the heading alone the word may be a man, a place or a function. |
+| Amorite | DA-BA-TUM | weak | Gelb AS 21 §6 p. 574 no. 1409, U, PDF 590 | di Mino (corpus evaluation), on the Linear A reading ṭayyibat- ‘good’ | Gelb analyzes ṬAJB-AT-UM and marks a female name. The spelling does not attest the proposed medial -i- or establish the DA and PI values required at Zakros. The proposed male interpretation at Knossos adds a gender problem. |
+| Ugaritic | ṭbt | control | KTU 1.82:34 and 2.37:6, DULAT 875. Compare ṭb, DULAT 873 | di Mino (corpus evaluation) | The feminine noun ‘well-being’ shares a consonant sequence with the proposal. Its use in a wish for good health gives no evidence of the specific vocalization or use as a personal name. |
 
 ## Linear A counterpart
 

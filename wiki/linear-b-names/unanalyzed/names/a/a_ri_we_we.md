@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:40Z
 ---
 
 # a-ri-we-we
@@ -58,6 +58,8 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. a-ri-we-ẉẹ\[; Vol. I, p. 104 |
 | linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | DMic I, p. 104 (s.v. a-ri-we-ẉẹ\[); Killen 2024, Vol. II, Glossary, p. 934 (s.v. a-ri-we-we\[) |
 
 <!-- END kaphtor:record -->

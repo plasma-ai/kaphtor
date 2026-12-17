@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: true
 sites: ["KN", "PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ru-na
@@ -41,7 +41,7 @@ Male personal name (Hedged Greek: Λυρνετία, Λύρνας) · `𐀬𐀙`.
 |---|---|---|---|---|---|
 | Anatolian / Pre-Greek | \*Λύρνᾱς (Λύρνας / Λυρνατία) | speculative | KN As(2) 1516.10, PY Un(4) 1320.9, DAMOS 1352, 5019. DMic II 270. Killen 2024, 1028. Nakassis 2013, 370 no. 766. Landau 1958, 124, 271. Hiller, ŽAnt. 25 (1975), 404 | Georgiev 1955; Landau 1958, 124, 271; Hiller 1975, 404 via DMic II 270 | Landau (1958, 124, 271) and Hiller (1975, 404) connect nominative KN ru-na and dative PY pa-ro ru-na with Pamphylian Λύρνας / Λυρνατία as an Asia Minor ethnic used as a personal name. Unwritten coda r in Linear B permits \*Lurnās alongside \*Runās or \*Lunās. |
 | Linear B, Knossos | ru-na-so / ru-na-mo | control | KN As(2) 1516.10, DAMOS 1352. KN Dv 1439.b, 1442, Da 1098.B, 1277, DAMOS 1308, 1309, 1005, 1176. DMic II 270. Killen 2024, 1028. Civitillo 2025, 4 n. 13 | di Mino | Knossian flock records preserve ru-na-so (\*Lurnassos? cf. Λυρνησσός, Killen 2024, 1028; Civitillo 2025, 4 n. 13) and ru-na-mo, combining the same ru-na- base with Pre-Greek -so and -mo endings. Those parallels support a shared Aegean-Anatolian onomastic stem. |
-| Linear A | RU-NI | weak | KN As(2) 1516.10, PY Un(4) 1320.9, DAMOS 1352, 5019. DMic II 270 n. 1. Baumbach 1983, 8. HT 25a.2, GORILA I 46. Linear A lexicon s.v. RU-NI | Baumbach 1983, 8 via DMic II 270 | Baumbach (1983, 8) compares Linear A RU-NI on HT 25a.2. Final -i differs from -a, and two open syllables are too short to establish one name; the project's Linear A lexicon separately tests Semitic Runni (cf. Ugaritic rny, KTU 4.769:19, DULAT 731). |
+| Linear A | RU-NI | weak | KN As(2) 1516.10, PY Un(4) 1320.9, DAMOS 1352, 5019. DMic II 270 n. 1. Baumbach 1983, 8. HT 25a.2, GORILA I 46. Linear A lexicon s.v. RU-NI | Baumbach 1983, 8 via DMic II 270 | Baumbach (1983, 8) compares Linear A RU-NI on HT 25a.2. Final -i differs from -a, and two open syllables are too short to establish one name; di Mino reads RU-NI separately as Semitic Runni (cf. Ugaritic rny, KTU 4.769:19, DULAT 731). |
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -69,7 +69,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. ru-na; Vol. II, p. 270; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. ru-na; Vol. II, p. 270; apparatus: aegean |
 | Killen 2024 | Glossary, p. 1028 |
 | Nakassis 2013 | #766, p. 371, certain |
 | Ventris & Chadwick 1956 | p. 425, Appendix II: Index of Personal Names |

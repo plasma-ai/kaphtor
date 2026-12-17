@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Knossos: Knossian Pre-Greek -po-to persona
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "a-du-po-to"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
 greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # a-du-po-to
@@ -34,7 +34,7 @@ updated: 2026-12-13T14:34:21Z
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `d-p-t` |
 | Root or stratum | Pre-Greek / Minoan a-du- + -po-to (/-p(h)t(h)o-/) |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_to_anthroponym\|Pre-Greek -to anthroponyms]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_to_anthroponym\|Aegean -to anthroponyms]] |
 
 ## Note
 
@@ -46,7 +46,7 @@ Hand 111 Knossian name sharing -po-to with o-sa-po-to and zero Greek etymology (
 |---|---|---|---|---|---|
 | Mycenaean Greek context | a-du-ru-po-to | speculative | KN Dg 1107.B, DAMOS 1014. KN C(2) 911.5, DAMOS 842. KN Bk 5029.1, DAMOS 1580. DMic I 27–28 (citing Melena, Studies p. 71). Killen 2024 p. 923 | Melena, Studies p. 71, via DMic I 28 n. 1 | Melena queried whether Knossian a-du-ru-po-to (Dg 1107.B, at su-ri-mo) is a graphic variant of a-du-po-to (C(2) 911.5), and also compared broken a-du-\[ on Bk 5029.1 to both forms. Rival: Godart and Killen (2024, 923) read a-du-ru-po-to as \*Adruptos? (Greek ἄδρυπτος), which does not account for a-du-po-to without scribal omission of -ru-. |
 | Aegean | o-sa-po-to | control | KN Ap(1) 5748.3, DAMOS 1984. KN C(2) 911.5, DAMOS 842. Jiménez Delgado 2024 p. 440 | Jiménez Delgado 2024, p. 440 | Jiménez Delgado (2024, 440) pairs masculine a-du-po-to with feminine o-sa-po-to on KN Ap(1) 5748.3 as Pre-Greek Knossian names where he posits a cluster /-p(ʰ)t(ʰ)o-/ behind -po-to. Sharing only the final two signs supports morphological grouping rather than a common stem. |
-| Linear A | A-DU-NI-TA-NA | control | ARKH 5, Linear A corpus. KN C(2) 911.5, DAMOS 842. DMic I 27 | Project Linear A opening-element control | Cretan Linear A rosters include names opening with A-DU- (such as A-DU-NI-TA-NA on ARKH 5 and A-DU-KU-MI-NA on ZA 10a), read in this project as Semitic ʾAddu- compounds. On KN C(2) 911.5, a-du-po-to matches only the opening two signs, and no attested Semitic second element in p-t or b-t pairs with ʾAddu- to explain -po-to. |
+| Linear A | A-DU-NI-TA-NA | control | ARKH 5, Linear A corpus. KN C(2) 911.5, DAMOS 842. DMic I 27 | di Mino (corpus evaluation) | Cretan Linear A rosters include names opening with A-DU- (such as A-DU-NI-TA-NA on ARKH 5 and A-DU-KU-MI-NA on ZA 10a), read as Semitic ʾAddu- compounds. On KN C(2) 911.5, a-du-po-to matches only the opening two signs, and no attested Semitic second element in p-t or b-t pairs with ʾAddu- to explain -po-to. |
 
 ## Attestations (DAMOS)
 

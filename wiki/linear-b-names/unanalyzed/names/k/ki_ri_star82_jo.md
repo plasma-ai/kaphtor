@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:44Z
 ---
 
 # ki-ri-*82-jo
@@ -43,7 +43,7 @@ Male personal name (Footnote only).
 | Greek proposal | \*Κρισαῖος | speculative | PY Jn 320.4, DAMOS 4682. DMic I 364 n. 1. Killen 2024, 975. Nakassis 2013, 289 no. 402. Melena 2000, §16. Judson 2020, 143–144 | Lejeune, Ruipérez, Chadwick, Nakassis and Killen | An ethnic in -aios from Phocian Κρῖσα (\*Kriswā), read by Nakassis (2013, 289) as probably Kriswaios and queried by Killen (2024, 975). Judson (2020, 143–144) warns that \*82 = swa remains unproved, resting on pi-\*82 beside Knossian pi-sa-wa-ta alone. |
 | Linear B, Knossos and Pylos | ki-ra₂-i-jo / ki-ri-ja-i-jo | control | PY Jn 320.4, DAMOS 4682. DMic I 364 n. 1. Palmer, Interpr. 20, 428. KN Sc(3) 103, DAMOS 99; PY An(3) 519.3, DAMOS 4347. Judson 2020, 143 | Palmer via DMic | Palmer equates ki-ri-\*82-jo with these two names under \*82 = ja₂. Distributional evidence now rules out ja₂ for \*82 (Judson 2020, 143). |
 | Greek proposal | \*Κριϝαῖος | weak | PY Jn 320.4, DAMOS 4682. DMic I 364 n. 1. Doria, Acta Myc. II 49, 51. Judson 2020, 143–144 | Doria via DMic | Doria derives the smith's name from κρι(ϝ)ός 'ram' under \*82 = wa₂. Neither the consonantal value wa₂ nor the proposed stem has independent support. |
-| Linear A | KI-RI-SI | control | PY Jn 320.4, DAMOS 4682. TY 3b.5, GORILA I 326–327. Linear A Decipherment, data/onomasticon.json s.v. KI-RI-SI | di Mino | TY 3b.5 has KI-RI-SI as an oil recipient without -jo or \*82. Functional mismatch—a Cretan theonym beside a Pylian smith—leaves the resemblance incidental. |
+| Linear A | KI-RI-SI | control | PY Jn 320.4, DAMOS 4682. TY 3b.5, GORILA I 326–327. di Mino, data/linear-a/onomasticon.json s.v. KI-RI-SI | di Mino | TY 3b.5 has KI-RI-SI as an oil recipient without -jo or \*82. Functional mismatch—a Cretan theonym beside a Pylian smith—leaves the resemblance incidental. |
 
 ## Pylos prosopography (Nakassis 2013)
 

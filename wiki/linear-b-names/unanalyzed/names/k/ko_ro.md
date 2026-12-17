@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["PY", "KN", "TH"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:44Z
 ---
 
 # ko-ro
@@ -57,7 +57,7 @@ Male personal name (Hedged Greek: ῶλος, κόρος, χοῖρος, οῖρ�
 | Tablet series | Cn, De, Eq, F, Un, X |
 | Administrative domains | damos import unclassified, fragment unknown, landholding, livestock, mixed accounting |
 | Scribal hands | H1, H117, H15, H311 |
-| Tablets | KN De 1152.2, KN X 7728.2, PY Cn 131.11, PY Eq 146+$frr.(5).2, PY Un 219+$frr..6, TH Ft(-) 220.1, TH Ft(-) 234.1 |
+| Tablets | KN De 1152.2, KN X 7728.2, PY Cn 131.11, PY Eq 146+$frr.(5).2, PY Un 219+$frr.6, TH Ft(-) 220.1, TH Ft(-) 234.1 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

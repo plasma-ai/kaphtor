@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # qe-ri-ta
@@ -39,7 +39,7 @@ Female personal name (Footnote only) · `𐀤𐀪𐀲`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Kassite | Kilidar (Ki-li-dar) | weak | Balkan 1954 p. 125 (List 4), citing Nr. 2:3. PY Eb 900.A, DAMOS 4525, hand 41; PY Ep 613.17, DAMOS 4578, hand 1 | Project test of Balkan 1954 equine-name entry | Balkan (1954, 125) enters Ki-li-dar (kili + dar) in List 4 as a Kassite horse name and coat-color term ('auch eine Pferde-Farbbezeichnung, s. o. S. 28'), not an anthroponym. Alongside the semantic mismatch against a female te-o-jo do-e-ra at pa-ki-ja-ne, the first-syllable vowels disagree (i vs e), and no contact path links Kassite Babylonia to Messenia. |
+| Kassite | Kilidar (Ki-li-dar) | weak | Balkan 1954 p. 125 (List 4), citing Nr. 2:3. PY Eb 900.A, DAMOS 4525, hand 41; PY Ep 613.17, DAMOS 4578, hand 1 | di Mino (corpus evaluation), from Balkan 1954 | Balkan (1954, 125) enters Ki-li-dar (kili + dar) in List 4 as a Kassite horse name and coat-color term ('auch eine Pferde-Farbbezeichnung, s. o. S. 28'), not an anthroponym. Alongside the semantic mismatch against a female te-o-jo do-e-ra at pa-ki-ja-ne, the first-syllable vowels disagree (i vs e), and no contact path links Kassite Babylonia to Messenia. |
 | Greek | \*Kʰʷērīta (cf. θήρ / Θηρίων) | control | DMic II 198 n. 1, citing Georgiev, Suppl. II s.v. (\*Kʷhηρῖτα), and Landau, Namen 115, 231 (\*Γhηρῖ(τα)); cf. qe-ri on KN Df 1360.B, DAMOS 1247, qe-ri-jo on KN Ag 1654, DAMOS 1428, and TH Wu 58.b, DAMOS 5496; Killen 2024 p. 1020; Nakassis 2013 p. 357 no. 697 | Georgiev and Landau via DMic | Georgiev and Landau derive qe-ri-ta from the Greek labiovelar stem \*gʷʰēr- (&gt; θήρ, 'wild beast') with feminine -īta, paralleling Mycenaean qe-ri (Θῆρις), qe-ri-jo (Θηρίων, genitive qe-ri-jo-jo), and qe-ro (Θήρων). Inherited Greek labiovelar phonology explains initial qe- across Knossos, Pylos, and Thebes without external borrowing. |
 
 ## Pylos prosopography (Nakassis 2013)

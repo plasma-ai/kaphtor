@@ -27,24 +27,24 @@
     "García Ramón 2011": "García Ramón, José Luis, Mycenaean Onomastics, Poetic Phraseology and Indo-European Comparison: The Man's Name pu₂-ke-qi-ri, in Yoshida & Vine (eds.), East and West: Papers in Indo-European Studies, Bremen, 2009, 1–26 (cited as García Ramón 2011)"
   },
   "counts": {
-    "total_entries": 3537,
-    "intact_entries": 2664,
-    "active_intact_entries": 2656,
-    "fragmentary_or_editorial": 873,
+    "total_entries": 3448,
+    "intact_entries": 2567,
+    "active_intact_entries": 2559,
+    "fragmentary_or_editorial": 881,
     "suppressed_in_dmic_supl_2020": 33,
-    "curated_overrides": 625,
-    "affiliation_overrides": 241,
-    "entries_with_compared_forms": 585,
-    "total_compared_forms": 1897
+    "curated_overrides": 1108,
+    "affiliation_overrides": 369,
+    "entries_with_compared_forms": 1040,
+    "total_compared_forms": 3019
   },
   "files": {
     "linear_b_onomasticon.json": {
-      "bytes": 8492566,
-      "sha256": "1116c08c52ffd5a8cd1391f821a09b234084f2dde1c85784e2d4f54a06619a14"
+      "bytes": 9381183,
+      "sha256": "e7c6f992ee814e7cc3f4da6fad1f37badc167db79cf7141fb419cdc4b749b22d"
     },
     "linear_b_onomasticon_overrides.json": {
-      "bytes": 1344190,
-      "sha256": "2fbe931e6833040e1152b3c15c345d9192ab7365a1a9a737dcb33b917f7e5955"
+      "bytes": 2240789,
+      "sha256": "6ddf59d3cf48144c439d1517150a0a167fc7f348f5b4dc4d3e540d1f36c70c36"
     }
   }
 }

@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["KN", "TH"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:41Z
 ---
 
 # da-ro
@@ -43,7 +43,7 @@ Personal name (Hedged Greek: Δάρων).
 | Tablet series | As(1), Av, Dk |
 | Administrative domains | livestock, personnel |
 | Scribal hands | H103, H117, H304 |
-| Tablets | KN As(1) 602+650+1639+$fr..4, KN $Dk 727.2, TH Av(-) 101.2 |
+| Tablets | KN As(1) 602+650+1639+$fr.4, KN $Dk 727.2, TH Av(-) 101.2 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 
@@ -51,6 +51,9 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. da-ro; Vol. I, p. 158 |
+| DMic Supl. 2020 | s.v. da-ro; p. 74; modification |
 | linearb.xyz | listed |
+| Literature | DMic I, p. 158; DMic Supl. 2020, pp. 74–75 |
 
 <!-- END kaphtor:record -->

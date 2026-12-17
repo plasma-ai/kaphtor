@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:41Z
 ---
 
 # do-qe-ja
@@ -52,7 +52,9 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. do-qe-ja; Vol. I, p. 189 |
 | Killen 2024 | Glossary, p. 948 |
 | linearb.xyz | female slave |
+| Literature | DMic I, p. 189; Killen 2024, p. 948; Nakassis 2013, p. 7 n. 40 |
 
 <!-- END kaphtor:record -->

@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ka-ri-pi-jo
@@ -39,9 +39,9 @@ Male personal name (Footnote only) · `𐀏𐀪𐀠𐀍`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Ugaritic | klby | weak | KTU³ 4.357:17, 4.364:1, ORACC P521057 o 17, P521064 o 1; cf. Phoenician-Punic KLBY, Benz 1972 p. 331. KN X 7918+7931, DAMOS 2737 | Project test of the Ugaritic alphabetic lead | Semitic \*kalb- 'dog' places l directly before b, a closed syllable where Linear B spelling ordinarily omits coda l rather than adding an extra -ri- sign. Fragmentary KN X 7918 preserves only ka-ri-pi-jo , \[, leaving even personal-name status unconfirmed. |
-| Akkadian context at Ugarit | {m}kal₂-bu / {m}kal-bi | weak | ORACC aemw/ugarit; Kinlaw 1967; cf. Amarna {m}ka-al-bi (Tyre). KN X 7918+7931, DAMOS 2737 | Project check on the syllabic \*kalb- witness | Syllabic spellings at Ugarit and Tyre confirm the closed first syllable of \*kalb- without a medial vowel. Accounting for Knossian ka-ri-pi-jo requires inserting an unmotivated -i- before p/b and attaching Greek -jo to a broken, contextless entry. |
-| Ugaritic | krby | weak | KTU 4.848:21; syllabic DUMU ki-ri-bu-ya, RS 16.257+ A 20', Watson 2016 p. 341 | Project test of Watson's Ugaritic comparator | Syllabic ki-ri-bu-ya on RS 16.257+ A 20' gives the vocalism of alphabetic krby as i and u. Both stem vowels disagree with ka-ri-pi-jo, where the signs write a and i. |
+| Ugaritic | klby | weak | KTU³ 4.357:17, 4.364:1, ORACC P521057 o 17, P521064 o 1; cf. Phoenician-Punic KLBY, Benz 1972 p. 331. KN X 7918+7931, DAMOS 2737 | di Mino (corpus evaluation), on the Ugaritic alphabetic lead | Semitic \*kalb- 'dog' has l directly before b, a closed syllable where Linear B spelling ordinarily omits coda l rather than adding an extra -ri- sign. Fragmentary KN X 7918 preserves only ka-ri-pi-jo , \[, leaving even personal-name status unconfirmed. |
+| Akkadian context at Ugarit | {m}kal₂-bu / {m}kal-bi | weak | ORACC aemw/ugarit; Kinlaw 1967; cf. Amarna {m}ka-al-bi (Tyre). KN X 7918+7931, DAMOS 2737 | di Mino (corpus evaluation), on the syllabic \*kalb- witness | Syllabic spellings at Ugarit and Tyre confirm the closed first syllable of \*kalb- without a medial vowel. Accounting for Knossian ka-ri-pi-jo requires inserting an unmotivated -i- before p/b and attaching Greek -jo to a broken, contextless entry. |
+| Ugaritic | krby | weak | KTU 4.848:21; syllabic DUMU ki-ri-bu-ya, RS 16.257+ A 20', Watson 2016 p. 341 | di Mino (corpus evaluation), on Watson's Ugaritic comparison | Syllabic ki-ri-bu-ya on RS 16.257+ A 20' gives the vocalism of alphabetic krby as i and u. Both stem vowels disagree with ka-ri-pi-jo, where the signs write a and i. |
 | Greek | Καλλίβιος | rejected | DMic I 325 n. 1, citing Milani RIL 103 (1969) 642 | Milani via DMic | Milani (1969, 642) rules out Greek Καλλίβιος because the Mycenaean reflex of labiovelar \*gʷ in βίος stays distinct, requiring \*ka-ri-qi-jo. Killen (2024, 969) likewise leaves ka-ri-pi-jo without a Greek reading. |
 
 ## Attestations (DAMOS)

@@ -5,13 +5,13 @@ desc: "Linear B place name at Knossos: Cretan Pre-Greek -so toponym alternating 
 tags: ["linear-b-names", "aegean", "place-name"]
 kind: "lb_name"
 form: "ru-ki-so"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
 greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ru-ki-so
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-**Cretan Pre-Greek -so toponym alternating with ru-ki-to (KN Db 1297.B, DAMOS 1196, Hand 117; scribal-error rival ru-ki-&lt;to&gt; noted)** · Cretan flock district on KN Db 1297.B (OVIS:m 78 OVIS:f 22 per KT VI 70 and DMic Supl. 2020:321) · `𐀬𐀑𐀰`
+**Cretan Pre-Greek -so toponym alternating with ru-ki-to (KN Db 1297.B, DAMOS 1196, Hand 117; scribal-error rival ru-ki-⟨to⟩ noted)** · Cretan flock district on KN Db 1297.B (OVIS:m 78 OVIS:f 22 per KT VI 70 and DMic Supl. 2020:321) · `𐀬𐀑𐀰`
 
 | Field | Value |
 |---|---|
@@ -34,7 +34,7 @@ updated: 2026-12-13T14:34:21Z
 | Consonantal skeleton | `r-k-s` |
 | Root or stratum | Pre-Greek / Minoan ru-ki- + -so/-to (cf. Lyktos) |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]] |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_to_so_alternation\|Pre-Greek -to / -so alternation]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_to_so_alternation\|Aegean -to / -so alternation]] |
 
 ## Note
 
@@ -42,14 +42,14 @@ Alternates with major Cretan district ru-ki-to (Lyktos); whether a genuine -so/-
 
 ## Rival readings
 
-- Rival: paleographic perseveration ru-ki-&lt;to&gt; from preceding qa-da-so on KN Db 1297.B
+- Rival: paleographic perseveration ru-ki-⟨to⟩ from preceding qa-da-so on KN Db 1297.B
 
 ## Compared forms
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Linear B, Knossos | ru-ki-to | candidate | KN Db 1297.B, DAMOS 1196. KN Da 1288.B, Dn 5318.1, DAMOS 1187, 1763. DMic II 267–268; DMic Supl. 321 (KT VI 70). Killen 2024, 1028. Jiménez Delgado 2024, Ariadne suppl. 5, 439, 445 | KT VI and Killen on the scribal-error hypothesis; Jiménez Delgado on -to/-so | Hand 117 enters qa-da-so / ru-ki-so in the district slot of KN Db 1297.B (DMic Supl. 321 revises DMic II 267's flock totals to OVIS:m 78 OVIS:f 22 per KT VI 70). Rival: KT VI and Killen (2024, 1028) query whether ru-ki-so is a scribal error for major Cretan district ru-ki-to, whereas Jiménez Delgado (2024, 439, 445) groups ru-ki-to : ru-ki-so with Pre-Greek -to/-so alternations. |
-| Linear B, Knossos | qa-da-so | control | KN Db 1297.B, DAMOS 1196. DMic II 177. Civitillo 2025, 9–10 | di Mino | Immediately before the divider on KN Db 1297.B stands the herder's name qa-da-so. Visual and graphic perseveration of -so from qa-da-so supplies a concrete paleographic mechanism for the ru-ki-&lt;to&gt; slip hypothesis without excluding a substrate variant. |
+| Linear B, Knossos | ru-ki-to | candidate | KN Db 1297.B, DAMOS 1196. KN Da 1288.B, Dn 5318.1, DAMOS 1187, 1763. DMic II 267–268; DMic Supl. 321 (KT VI 70). Killen 2024, 1028. Jiménez Delgado 2024, Ariadne suppl. 5, 439, 445 | KT VI and Killen on the scribal-error hypothesis; Jiménez Delgado on -to/-so | Hand 117 enters qa-da-so / ru-ki-so in the district slot of KN Db 1297.B (DMic Supl. 321 revises DMic II 267's flock totals to OVIS:m 78 OVIS:f 22 per KT VI 70). Rival: Killen and Olivier (KT VI) and Killen (2024, 1028) query whether ru-ki-so is a scribal error for major Cretan district ru-ki-to, whereas Jiménez Delgado (2024, 439, 445) groups ru-ki-to : ru-ki-so with Pre-Greek -to/-so alternations. |
+| Linear B, Knossos | qa-da-so | control | KN Db 1297.B, DAMOS 1196. DMic II 177. Civitillo 2025, 9–10 | di Mino | Immediately before the divider on KN Db 1297.B stands the herder's name qa-da-so. Visual and graphic perseveration of -so from qa-da-so supplies a concrete paleographic mechanism for the ru-ki-⟨to⟩ slip hypothesis without excluding a substrate variant. |
 | Neo-Assyrian Zagros toponym | \*Luksa ({kur}lu-uk-sa-a-a) | control | KN Db 1297.B, DAMOS 1196. RIMA 3 103.1 iii 55, RGTC 7/3:0050 | di Mino | RIMA 3 103.1 iii 55 has a first-millennium Zagros polity \*Luksa among the Naʾiri lands. Geography and chronology rule out any connection to central Cretan ru-ki-so. |
 
 ## Attestations (DAMOS)

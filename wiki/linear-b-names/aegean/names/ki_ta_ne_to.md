@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Knossos: Pre-Greek -to Knossos personal na
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "ki-ta-ne-to"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
 greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ki-ta-ne-to
@@ -39,7 +39,7 @@ updated: 2026-12-13T14:34:21Z
 
 ## Note
 
-Keystone Civitillo (2025:12-13) prosopographical control linking a su-ri-mo D-series 'shepherd' to elite e-qe-ta and i-je-re-u po-me personnel on KN Am(2) 821.
+Keystone prosopographical case: Civitillo (2025:12-13) links a su-ri-mo D-series 'shepherd' to elite e-qe-ta and i-je-re-u po-me personnel on KN Am(2) 821.
 
 ## Rival readings
 
@@ -61,7 +61,7 @@ Keystone Civitillo (2025:12-13) prosopographical control linking a su-ri-mo D-se
 | Tablet series | Am(2), Da |
 | Administrative domains | livestock, personnel |
 | Scribal hands | H117 |
-| Tablets | KN Am(2) 821+$frr..1, KN Da 1108.2 |
+| Tablets | KN Am(2) 821+$frr.1, KN Da 1108.2 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

@@ -5,13 +5,13 @@ desc: "Linear B place name at Pylos: Pre-Greek -ntho- Pylian toponym. Aegean, Ca
 tags: ["linear-b-names", "aegean", "place-name"]
 kind: "lb_name"
 form: "e-ro-ma-to"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
 greek_certainty: "hedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # e-ro-ma-to
@@ -35,7 +35,7 @@ updated: 2026-12-13T14:34:21Z
 | Consonantal skeleton | `r-m-t` |
 | Root or stratum | Pre-Greek -ntho- toponymic formation |
 | Strata | [[wiki/linear-b-names/guide/strata/py_an\|Pylos An personnel]] |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_ntho_toponym\|Pre-Greek -nthos toponyms]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_ntho_toponym\|Aegean -nthos toponyms]] |
 
 ## Note
 
@@ -45,9 +45,8 @@ Fivefold toponym on PY An 172.3–7 with Pre-Greek -ntho- structure beside Ἐρ
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Mycenaean Greek context | o-ru-ma-to | held | PY An 172.3–7, DAMOS 4333; PY Cn 3.6, DAMOS 4372; cf. o-ru-ma-si-ja-jo, PY An 519.12, DAMOS 4347. DMic I 248; DMic II 50; Killen 2024, glossary s.vv. | Georgiev; Docs. 148; Doria; critiqued by Lejeune, Mém. I 246 n. 41 via DMic I 248 | PY An 172.3–7 lists five men at e-ro-ma-to in the dat.-loc., while PY Cn 3.6 records o-ru-ma-to with ethnic o-ru-ma-si-ja-jo on PY An 519.12. Georgiev, Docs. (148), and Doria link the two Pylian toponyms as doublets, whereas Lejeune (Mém. I, 246 n. 41) and Aura Jorro (DMic I, 248; II, 50) doubt both their identity and the e-ro-/o-ru- vowel alternation. |
+| Mycenaean Greek context | o-ru-ma-to | held | PY An 172.3–7, DAMOS 4333; PY Cn 3.6, DAMOS 4372; cf. o-ru-ma-si-ja-jo, PY An 519.12, DAMOS 4347. DMic I 248; DMic II 50; Killen 2024, glossary s.vv. | Georgiev; Docs. 148; Doria; critiqued by Lejeune, Mém. I 246 n. 41 via DMic I 248 | PY An 172.3–7 lists five men at e-ro-ma-to in the dat.-loc., while PY Cn 3.6 records o-ru-ma-to with ethnic o-ru-ma-si-ja-jo on PY An 519.12. Georgiev, Ventris and Chadwick (Docs. 148), and Doria link the two Pylian toponyms as doublets, whereas Lejeune (Mém. I, 246 n. 41) and Aura Jorro (DMic I, 248; II, 50) doubt both their identity and the e-ro-/o-ru- vowel alternation. |
 | Greek / Pre-Greek | Ἐρύμανθος / \*Ἐρόμανθος | speculative | PY An 172.3–7, DAMOS 4333. DMic I 248 nn. 1–2. Georgiev, Lexique s.v.; Capovilla, Praehomerica 145; Doria, Toponomastica 94 | Georgiev; Capovilla; Doria via DMic I 248 n. 1 | Omission of preconsonantal n in Linear B permits a Pre-Greek -ntho- stem in -ma-to (-manthos), prompting comparisons with Peloponnesian Ἐρύμανθος or reconstructed \*Ἐρόμανθος. Lejeune (Mém. I, 246 n. 41) rejects a direct equation with classical Ἐρύμανθος, leaving the toponym's later survival unconfirmed. |
-| Syrian toponym, Alalakh IV | \*Armatu | weak | AlT 146:12 (uru Ar-ma-at), 166:32, 174:17 (uru Ar-ma-te), 298 iii 17. RGTC 12/2 s.v. \*ARMATU | Project phonetic control | Alalakh IV texts record a Syrian settlement uru Ar-ma-at / Ar-ma-te. Loss of initial e-, absence of medial -o-, and lack of the Peloponnesian -ntho- suffix reduce this match to a bare r-m-t echo. |
 
 ## Attestations (DAMOS)
 

@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:39Z
 ---
 
 # a-te-mi-to
@@ -53,7 +53,7 @@ Killen 2024:309 notes a-te-mi-to / a-ti-mi-te e/i alternation typical of non-Gre
 | Tablet series | Es |
 | Administrative domains | landholding |
 | Scribal hands | H11 |
-| Tablets | PY Es 650+$fr..5 |
+| Tablets | PY Es 650+$fr.5 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

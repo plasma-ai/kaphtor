@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # u-pa-ra
@@ -40,10 +40,10 @@ Female personal name (Footnote only) · `𐀄𐀞𐀨`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Anatolian (Hittite divine name) | Upra | weak | HDN 0.2 att. 3578 / dn 1026 (KBo 70.109 iv 32); LAMAN 4720. KN Ap(1) 639B.12, DAMOS 582, hand 103; DMic II 387; DMic Supl. 2020 p. 373 | Project test of the Anatolian divine-name lead | KBo 70.109 iv 32 supplies a single Hittite divine attestation with no personal-name witness and no established etymology. Three-sign u-pa-ra is phonologically compatible with /upra/ via a dummy vowel, yet KN Ap(1) 639B.12 lists this bearer as a woman (MUL 1), and short CV sequences of that shape admit multiple non-Anatolian readings. |
-| Akkadian | {1}u₂-ba-ra | weak | SAA 15 181, ORACC P334155 o 8 (Nineveh, Neo-Assyrian; normalized Ubara, cf. Ubar, Ubaru) | Project check on the Nineveh ORACC match | SAA 15 181 records a Neo-Assyrian masculine personal name from Nineveh centuries after Bronze Age Knossos. Late date and masculine gender argue against linking it to a Cretan woman on KN Ap(1) 639B.12. |
-| Eblaite | hu-ba-ra | weak | Pagan 1998 Ebla PN database, source order 2328 (huba:ra) | Project test of the Eblaite comparator | Pagan indexes this third-millennium Eblaite personal name with an uncertain gloss ('the little noise(?)'). Initial h- has no reflex in u-pa-ra, and a millennium separates Ebla from Knossos. |
-| Aegean / Greek context | \*Ὕβλα | control | DMic II 387 n. 1, citing Georgiev Lexique and Ktistópoulos Europa 191 (\*Ὕβλα or \*Ὕβρα?; cf. Ὕβλος, Ὕβλων); cf. u-pa-ra-ki-ri-ja, PY An 298.1, DAMOS 4341, Killen 2024 p. 1045 | Georgiev and Ktistópoulos via DMic | Georgiev and Ktistópoulos (DMic II 387 n. 1) compare u-pa-ra with Aegean \*Ὕβλα or \*Ὕβρα—alongside Ὕβλος and Ὕβλων—while PY An 298.1 records the compound toponym u-pa-ra-ki-ri-ja (Killen 2024, 1045). These local comparanda show how Linear B signs write u-pa-ra- for Aegean and Greek sequences without invoking an Anatolian deity. |
+| Anatolian (Hittite divine name) | Upra | weak | HDN 0.2 att. 3578 / dn 1026 (KBo 70.109 iv 32); LAMAN 4720. KN Ap(1) 639B.12, DAMOS 582, hand 103; DMic II 387; DMic Supl. 2020 p. 373 | di Mino (corpus evaluation), on the Anatolian divine-name lead | KBo 70.109 iv 32 supplies a single Hittite divine attestation with no personal-name witness and no established etymology. Three-sign u-pa-ra is phonologically compatible with /upra/ via a dummy vowel, yet KN Ap(1) 639B.12 lists this bearer as a woman (MUL 1), and short CV sequences of that shape admit multiple non-Anatolian readings. |
+| Akkadian | {1}u₂-ba-ra | weak | SAA 15 181, ORACC P334155 o 8 (Nineveh, Neo-Assyrian; normalized Ubara, cf. Ubar, Ubaru) | di Mino (corpus evaluation), from ORACC | SAA 15 181 has a Neo-Assyrian masculine personal name from Nineveh centuries after Bronze Age Knossos. Late date and masculine gender argue against linking it to a Cretan woman on KN Ap(1) 639B.12. |
+| Eblaite | hu-ba-ra | weak | Pagan 1998 Ebla PN database, source order 2328 (huba:ra) | di Mino (corpus evaluation), from Pagan | Pagan indexes this third-millennium Eblaite personal name with an uncertain gloss ('the little noise(?)'). Initial h- has no reflex in u-pa-ra, and a millennium separates Ebla from Knossos. |
+| Aegean / Greek context | \*Ὕβλα | control | DMic II 387 n. 1, citing Georgiev Lexique and Ktistópoulos Europa 191 (\*Ὕβλα or \*Ὕβρα?; cf. Ὕβλος, Ὕβλων); cf. u-pa-ra-ki-ri-ja, PY An 298.1, DAMOS 4341, Killen 2024 p. 1045 | Georgiev and Ktistópoulos via DMic | Georgiev and Ktistópoulos (DMic II 387 n. 1) compare u-pa-ra with Aegean \*Ὕβλα or \*Ὕβρα—alongside Ὕβλος and Ὕβλων—while PY An 298.1 records the compound toponym u-pa-ra-ki-ri-ja (Killen 2024, 1045). These local comparanda show how Linear B signs write u-pa-ra- for Aegean and Greek sequences, with no appeal to an Anatolian deity. |
 
 ## Attestations (DAMOS)
 

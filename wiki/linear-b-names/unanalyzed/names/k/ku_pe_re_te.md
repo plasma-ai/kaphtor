@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ku-pe-re-te
@@ -38,7 +38,6 @@ Male personal name (No Greek etymology) · `𐀓𐀟𐀩𐀳`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Alalakh VII, Hurrian proposal | Ka-ba-ar-ta | weak | KN Bk 799 rev. 1. DMic I 405 and Supl. 197. AlT 382:3. Wiseman 1953, 139. Monti 2017, 475 s.v. Kaparta | di Mino | Wiseman identifies the father of Arimmu. The consonants permit comparison, but Kaparta differs in every vowel and leaves the explicit re before te unexplained. |
 | Hittite textual context | Kapurti | weak | KN Bk 799 rev. 1. DMic I 405 and Supl. 197. KBo 5.7 rev. 36. HPN 0.1 no. 1047. LAMAN 1788 | di Mino | HPN marks a woman. Bk 799 records a man. The vowel sequence and the treatment of rt remain unexplained. |
 
 ## Attestations (DAMOS)

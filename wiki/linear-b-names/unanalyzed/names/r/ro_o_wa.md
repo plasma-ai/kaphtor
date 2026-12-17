@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:49Z
 ---
 
 # ro-o-wa
@@ -44,7 +44,7 @@ Place name (Hedged Greek: ΡοόFα) · `𐀫𐀃𐀷`.
 | Tablet series | An, Mn, Nn |
 | Administrative domains | grain, mixed accounting, personnel |
 | Scribal hands | H1, H14, H1 / H10 |
-| Tablets | PY An 1+$frr..2, PY An 519+$fr..1, PY Mn 1370.3, PY Mn 1408.2, PY Nn 228.2, PY An 172.10, PY An 724+$frr.(3).1 |
+| Tablets | PY An 1+$frr.2, PY An 519+$fr.1, PY Mn 1370.3, PY Mn 1408.2, PY Nn 228.2, PY An 172.10, PY An 724+$frr.(3).1 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

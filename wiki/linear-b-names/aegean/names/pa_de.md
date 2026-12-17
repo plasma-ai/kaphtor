@@ -5,13 +5,13 @@ desc: "Linear B divine name at Knossos: Pre-Hellenic Cretan deity Pa-de. Aegean,
 tags: ["linear-b-names", "aegean", "theonym"]
 kind: "lb_name"
 form: "pa-de"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "PROBABLE"
 greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # pa-de
@@ -37,7 +37,7 @@ updated: 2026-12-13T14:34:21Z
 
 ## Note
 
-Widely attested pre-Hellenic Cretan deity at Knossos (Killen 2024:311, 1001); exact sign match to LA PA-DE (personal_name on HT 9a, 9b, 122a).
+Widely attested pre-Hellenic Cretan deity at Knossos (Killen 2024:311, 1001); exact sign match to LA PA-DE (a personal name on HT 9a, 9b, 122a).
 
 ## Rival readings
 
@@ -53,7 +53,7 @@ Widely attested pre-Hellenic Cretan deity at Knossos (Killen 2024:311, 1001); ex
 | Mycenaean Greek | pa-de-we / pa-da-je-u / pa-de-we-u | control | PY Un 219.2, Eb 159.A, Eb 839.A, Ep 613.10, .13, DAMOS 5004, 4478, 4507, 4578. DMic II 65–67. Killen 2024 p. 1001 | Palmer, Ruijgh, and Killen | Pylian dative pa-de-we receives O 1 twice on Un 219 alongside deities and officials, while pa-da-je-u alternates with pa-de-we-u as a title of two landholders. Connection between these mainland forms and Knossian pa-de remains unproved. |
 | Greek | \*Πάνδης | speculative | DMic II 66 n. 2, citing Ruijgh, Études p. 88. Killen 2024 p. 863 | Ruijgh via DMic and Killen | Rival: Greek -ēs stem Pandēs with nasal omitted before d, fitting nominative pa-de and dative pa-de-i. No classical Greek god Pandēs is attested, leaving the reading formally open but unconfirmed. |
 | Greek | \*Παιδεί | rejected | DMic II 66 n. 2, citing Luria, Minos 5 (1957) pp. 43–44 and Docs.² p. 475 | Luria apud DMic, rejected by Chadwick | Rival: ‘Divine Child’ from παῖς. Rejected because παῖς derives from \*πάϝις, whose intervocalic digamma Mycenaean preserves. |
-| Northwest Semitic | pdy / pa-di(-ya) | weak | Ugaritic pdy (II), syllabic pa-di-ya, DULAT 653; Kinlaw 1967 p. 50; Neo-Assyrian RN Padi of Ekron, RINAP 3 Sennacherib 4, ORACC. Gordon 1966 §133 | Gordon on Linear A PA-DE; project comparison | Rival: Northwest Semitic short name from √p-d-y ‘ransom, redeem’, proposed by Gordon for Linear A PA-DE. DULAT (653) prints ‘etym. unc.’ for Ugaritic pdy (II), and the Levantine attestations are human and royal names rather than a Bronze Age deity. |
+| Northwest Semitic | pdy / pa-di(-ya) | weak | Ugaritic pdy (II), syllabic pa-di-ya, DULAT 653; Kinlaw 1967 p. 50; Neo-Assyrian RN Padi of Ekron, RINAP 3 Sennacherib 4, ORACC. Gordon 1966 §133 | Gordon on Linear A PA-DE; di Mino (corpus evaluation) | Rival: Northwest Semitic short name from √p-d-y ‘ransom, redeem’, proposed by Gordon for Linear A PA-DE. DULAT (653) prints ‘etym. unc.’ for Ugaritic pdy (II), and the Levantine attestations are human and royal names rather than a Bronze Age deity. |
 
 ## Linear A counterpart
 
@@ -84,7 +84,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. pa-de; Vol. II, p. 65; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. pa-de; Vol. II, p. 65; apparatus: aegean |
 | DMic Supl. 2020 | s.v. pa-de; p. 260; modification |
 | Killen 2024 | Glossary, p. 1001 |
 | Literature | DMic II:65; Killen 2024:311, 1001 |

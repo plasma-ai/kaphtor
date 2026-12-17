@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # wi-sa-to
@@ -35,16 +35,16 @@ Male personal name (Footnote only) · `𐀹𐀭𐀵`.
 | Greek candidates | Γιο, αντος, ανθος, άντιος, άνθης, ανδρος |
 | Consonantal skeleton | `w-s-t` |
 | Strata | [[wiki/linear-b-names/guide/strata/py_cn\|Pylos Cn livestock]] |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_to_anthroponym\|Pre-Greek -to anthroponyms]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_to_anthroponym\|Aegean -to anthroponyms]] |
 
 ## Compared forms
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Linear A | WI-SA | speculative | PY Vn 130.10, Cn 328.12, DAMOS 5036, 4385. DMic II 436, Supl. 397. HT 113.2, GORILA I 184–185. Linear A lexicon and onomasticon s.v. WI-SA | di Mino | HT 113.2 has WI-SA · as a recipient entry, paired in the Linear A lexicon with the former PY Cn 328.12 reading wi-sa\[ before DMic Supl. 397 restored wi-sa-to. Linking WI-SA to wi-sa-to requires a -to suffix; PY Vn 130.10 and Cn 328.12 supply the two Pylian witnesses, not Vn 851.7, and Nakassis (2013, 408 no. 935) grades their prosopographical identification as tenuous. |
+| Linear A | WI-SA | speculative | PY Vn 130.10, Cn 328.12, DAMOS 5036, 4385. DMic II 436, Supl. 397. HT 113.2, GORILA I 184–185. Linear A lexicon and onomasticon s.v. WI-SA | di Mino | HT 113.2 has WI-SA · as a recipient entry. PY Cn 328.12 was read wi-sa\[ until DMic Supl. 397 restored wi-sa-to. Linking WI-SA to wi-sa-to requires a -to suffix; PY Vn 130.10 and Cn 328.12 supply the two Pylian witnesses, not Vn 851.7, and Nakassis (2013, 408 no. 935) grades their prosopographical identification as tenuous. |
 | Linear B, Knossos | wi-so | control | PY Vn 130.10, Cn 328.12, DAMOS 5036, 4385. KN Ap(1) 639.4, DAMOS 582. DMic II 436, Supl. 397. Killen 2024, 1051 | di Mino | KN Ap(1) 639.4 lists wi-so ṂỤḶ 1 X, a woman's name (DMic Supl. 397 prints Ap 639B.4), sharing initial wi-s- without -a-to. Gender and site separate this short Knossian spelling from the Pylian man. |
 | Greek | \*Ϝίσ-αντος / \*Ϝίσ-ανθος | weak | PY Vn 130.10, Cn 328.12, DAMOS 5036, 4385. Georgiev, Lexique s.v. apud DMic II 436 n. 1 and Supl. 397 n. 1. Compare PY Sh 740 wi-so-wo-pa-na, DAMOS 4967 | Georgiev apud DMic | Rival: Georgiev compares Greek compounds in Ἰσ- (Ἰσάντιος, Ἰσάνθης, Ἰσανδρος) via \*wisw- 'equal'. Mycenaean spelling regularly preserves -wo- in wi-so-wo-pa-na on PY Sh 740, leaving the missing w unexplained in wi-sa-to. |
-| Egyptian | Wꜣs.t / wšdtj | control | PY Vn 130.10, Cn 328.12, DAMOS 5036, 4385. TLA v18 s.v. Wꜣs.t. PNM v6 s.vv. wšdtj, wsḫt | di Mino | Consonantal matching on W-S-T yields the toponym Thebes (Wꜣs.t) and Egyptian personal names containing ḫ or d. Neither vocalism nor Pylian -to morphology aligns with those forms. |
+| Egyptian | Wꜣs.t / wšdtj | control | PY Vn 130.10, Cn 328.12, DAMOS 5036, 4385. TLA v18 s.v. Wꜣs.t. PNM v6 s.vv. wšdtj, wsḫt | di Mino | The toponym Thebes (Wꜣs.t) and Egyptian personal names containing ḫ or d share with wi-sa-to only the consonants W-S-T. Neither vocalism nor Pylian -to morphology aligns with those forms. |
 
 ## Linear A counterpart
 
@@ -79,7 +79,7 @@ Read-only cross-link ([[wiki/linear-b-names/guide/linear_a_overlaps|all Linear A
 | Tablet series | Cn, Vn |
 | Administrative domains | livestock, vessels |
 | Scribal hands | H1 |
-| Tablets | PY Vn 130.11, PY Cn 328+$fr..12 |
+| Tablets | PY Vn 130.11, PY Cn 328+$fr.12 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

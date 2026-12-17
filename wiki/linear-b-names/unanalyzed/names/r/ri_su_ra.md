@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["MY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ri-su-ra
@@ -40,8 +40,7 @@ Female personal name (Footnote only) · `𐀪𐀱𐀨`.
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Greek | Λισσύλλα / \*Λισ-ύλλᾱ | speculative | MY V 659.3, DAMOS 5622. DMic II 257 n. 1. Killen 2024, 448, 1027 | Doria 1965, 245; Neumann 1983, 332 n. 9 via DMic II 257 n. 1 | Doria (Avviamento 245) reads \*Λισ-ύλλᾱ and Neumann (Res Myc. 332 n. 9) compares Λισσύλλα, parsing -su-ra as the Greek hypocoristic suffix -υλλα. Chadwick (MT III 65) and Ilievski (Acta Myc. II 275) instead classify ri-su-ra as non-Greek, and Killen (2024, 1027) leaves this woman's name untranslated. |
-| Linear A | RI-SU-MA | control | HT 81, HT 115a, Linear A corpus. MY V 659.3, DAMOS 5622. DMic II 257 | Project comparison | Linear A tablets from Haghia Triada have RI-SU- in the grain-grading term RI-SU-MA (HT 81 and 115a) and in A-RI-SU on tablet 118, neither of which is a personal name in -ra. Overlap of two open syllables provides no anthroponymic link. |
-| Middle Assyrian | Rīš-ilī | weak | MY V 659.3, DAMOS 5622. NAOMA p. 103 (Rīš-ilī) | Project comparison | Middle Assyrian prosopography includes the masculine theophoric name Rīš-ilī (beside fragmentary \]Lēšir), matching the consonant frame r/l-s/š-l/r. Different gender, final vowel, and Akkadian compound structure weigh against connecting it to a Mycenae woman's name. |
+| Linear A | RI-SU-MA | control | HT 81, HT 115a, Linear A corpus. MY V 659.3, DAMOS 5622. DMic II 257 | di Mino (corpus evaluation) | Linear A tablets from Haghia Triada have RI-SU- in the grain-grading term RI-SU-MA (HT 81 and 115a) and in A-RI-SU on tablet 118, neither of which is a personal name in -ra. Overlap of two open syllables provides no anthroponymic link. |
 
 ## Attestations (DAMOS)
 
@@ -60,7 +59,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. ri-su-ra; Vol. II, p. 257; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. ri-su-ra; Vol. II, p. 257; apparatus: aegean |
 | Killen 2024 | Glossary, p. 1027 |
 
 <!-- END kaphtor:record -->

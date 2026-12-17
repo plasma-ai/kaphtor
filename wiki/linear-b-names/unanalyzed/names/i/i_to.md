@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:43Z
 ---
 
 # i-to
@@ -44,7 +44,7 @@ Male personal name (Hedged Greek: Ἰτων) · `𐀂𐀵`.
 | Tablet series | As(2), Gg |
 | Administrative domains | personnel, spices aromatics |
 | Scribal hands | H101 |
-| Tablets | KN As(2) 1519+$fr..9, KN Gg 701.1 |
+| Tablets | KN As(2) 1519+$fr.9, KN Gg 701.1 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

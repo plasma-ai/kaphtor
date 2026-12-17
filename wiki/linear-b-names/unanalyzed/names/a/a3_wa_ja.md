@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:40Z
 ---
 
 # a3-wa-ja
@@ -56,7 +56,7 @@ Female personal name (Hedged Greek: Αἰαίη) · `𐁁𐀷𐀊`.
 | Tablet series | En, Eo |
 | Administrative domains | landholding |
 | Scribal hands | H1, H41 |
-| Tablets | PY En 74+$frr..22, PY Eo 160.2 |
+| Tablets | PY En 74+$frr.22, PY Eo 160.2 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 
@@ -64,9 +64,11 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. a3-wa-ja; Vol. I, p. 141 |
 | Killen 2024 | Glossary, p. 940 |
 | Nakassis 2013 | #142, p. 225, certain |
 | Ventris & Chadwick 1956 | p. 415, Appendix II: Index of Personal Names |
 | linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | DMic I, p. 141; Killen 2024, p. 940; Nakassis 2013, p. 225 |
 
 <!-- END kaphtor:record -->

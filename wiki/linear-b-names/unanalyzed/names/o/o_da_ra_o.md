@@ -8,10 +8,10 @@ form: "o-da-ra-o"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # o-da-ra-o
@@ -34,6 +34,13 @@ Male personal name (No Greek etymology) · `𐀃𐀅𐀨𐀃`.
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `d-r` |
 
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Linear B, Knossos | mi-ru-ro / nu-to | control | KN Vs(1) 5913 + 5921 + 8738 + 8818 + frr., line .2, DAMOS 2061 (Hand 103). KN As(2) 1516.5 (mi-ru-ro), DAMOS 1352; KN V(3) 482.3 (nu-to), DAMOS 446. DMic I 454, 480; II 17; Supl. 2020, 244. Killen 2024, 994 | Aura Jorro; Killen 2024; collation by di Mino | Hand 103 enters o-da-ra-o 1 wa\[ directly between Knossian men's names mi-ru-ro (As(2) 1516.5) and nu-to (V(3) 482.3) on Vs(1) 5913 (reclassified from V 5913 in DMic Supl. 2020, 244). Context establishes a masculine nominative personal name, while Aura Jorro and Killen offer no Greek etymology. |
+| Linear B, Pylos and Thebes | pe-ri-ra-wo / a-ra-o / ki-ma-ra-o | control | KN Vs(1) 5913.2, DAMOS 2061. PY An 654.13 (pe-ri-ra-wo), DAMOS 4353; PY Ad 668 (ki-ma-ra-o); TH Fq 214.13, Fq 254.7 (a-ra-o). DMic I 359; II 17, 111 | di Mino | Mycenaean preserves intervocalic digamma in -ra-wo (-lāwos, as in pe-ri-ra-wo), ruling out a regular λαός compound for open -ra-o without assuming graphic omission of -w-. Elsewhere -ra-o marks feminine genitive plurals (-āōn, as in ki-ma-ra-o) or rare non-transparent stems (Theban a-ra-o), and o-da- yields no transparent Greek first member. |
+
 ## Attestations (DAMOS)
 
 | Field | Value |
@@ -43,7 +50,7 @@ Male personal name (No Greek etymology) · `𐀃𐀅𐀨𐀃`.
 | Tablet series | Vs(1) |
 | Administrative domains | vessels |
 | Scribal hands | H103 |
-| Tablets | KN Vs(1) 5913+5921+8738+8818+$frr..2 |
+| Tablets | KN Vs(1) 5913+5921+8738+8818+$frr.2 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

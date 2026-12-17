@@ -5,7 +5,7 @@ desc: "Bimorphemic Mycenaean Greek heroic and poetic compound personal names (Ga
 tags: ["linear-b-names", "morphology"]
 kind: "lb_guide"
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:02:17Z
+updated: 2026-12-17T17:41:38Z
 ---
 
 # Greek poetic compounds
@@ -43,6 +43,6 @@ Bimorphemic Mycenaean Greek heroic and poetic compound personal names (García R
 | [[wiki/linear-b-names/mycenaean-greek/names/pu2_ke_qi_ri\|pu2-ke-qi-ri]] | Pʰuge-gʷrīns ('who escaped the heavy \[spear/evil/stone\]') | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | PY | Footnote only |
 | [[wiki/linear-b-names/unanalyzed/names/q/qa_sa_ko\|qa-sa-ko]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | KN | Footnote only |
 | [[wiki/linear-b-names/mycenaean-greek/names/ta_ta_ke_u\|ta-ta-ke-u]] | σταρτος, στρατός, Σταμαγιούς | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | PY | Unhedged Greek |
-| [[wiki/linear-b-names/mycenaean-greek/names/ta_ti_qo_we_u\|ta-ti-qo-we-u]] | Στήσιππος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | PY | Unhedged Greek |
+| [[wiki/linear-b-names/unanalyzed/names/t/ta_ti_qo_we_u\|ta-ti-qo-we-u]] | Στήσιππος, Στάαππος, Στααβογεύς | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | PY | Hedged Greek |
 | [[wiki/linear-b-names/unanalyzed/names/t/to_wa_no\|to-wa-no]] | Θοράνω, θόος, θέω | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | KN | Hedged Greek |
 <!-- END kaphtor:record -->

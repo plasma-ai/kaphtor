@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["PY", "KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:44Z
 ---
 
 # ku-ri-sa-to
@@ -35,7 +35,7 @@ Male personal name (Hedged Greek: Κύριος) · `𐀓𐀪𐀭𐀵`.
 | Greek candidates | Κύριος |
 | Consonantal skeleton | `k-r-s-t` |
 | Strata | [[wiki/linear-b-names/guide/strata/py_an\|Pylos An personnel]], [[wiki/linear-b-names/guide/strata/py_cn\|Pylos Cn livestock]], [[wiki/linear-b-names/guide/strata/py_jn\|Pylos Jn bronzesmiths]] |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_to_anthroponym\|Pre-Greek -to anthroponyms]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_to_anthroponym\|Aegean -to anthroponyms]] |
 
 ## Pylos prosopography (Nakassis 2013)
 

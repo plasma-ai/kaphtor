@@ -8,10 +8,10 @@ form: "si-re-wa"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # si-re-wa
@@ -32,6 +32,14 @@ Place name (No Greek etymology) · `𐀯𐀩𐀷`.
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `s-r-w` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Greek reconstruction | \*Σιλλήϝᾱς | speculative | PY Ma 126.1b, Mn 456.4, DAMOS 4725, 4771, hand 2. Lejeune, Mém. I 66, 79; Duhoux, Minos 9, 1968, 94 apud DMic II 297 n. 1, PDF 147; Killen 2024, 1032 | Lejeune and Duhoux apud DMic | Lejeune (Mém. I 66, 79) and Duhoux (1968, 94) reconstruct genitive \*Σιλλήϝᾶς or \*Σιλλήϝᾱς on PY Ma 126.1b (DMic II 297 n. 1). No classical place name \*Sillēwa survives, and Killen (2024, 1032) prints si-re-wa without a Greek gloss. |
+| Linear B, Pylos | a-ke-re-wa / a-pi-te-wa / wo-no-qe-wa | control | PY Ma 126.1b, Mn 456.4, DAMOS 4725, 4771, hand 2. Ventris and Chadwick 1956, 149; DMic II 297, PDF 147 | Ventris and Chadwick | Ventris and Chadwick (1956, 149) group si-re-wa with Messenian -e-wa toponyms including a-ke-re-wa, a-pi-te-wa, i-te-re-wa, and wo-no-qe-wa. This recurring Pylian formation in -ēwā anchors the suffix inside Messenian toponymy while leaving the stem si-r- unexplained. |
+| Anatolian (Hittite) | Ziliwa | weak | PY Ma 126.1b, Mn 456.4, DAMOS 4725, 4771. Laroche, NH 1544; LAMAN 5196 (person) | di Mino | Laroche (NH 1544, LAMAN 5196) lists Ziliwa as a Hittite personal name whose open syllables resemble si-re-wa under z/s and l/r equivalence. Medial i beside e and the mismatch between an Anatolian personal name and a Pylian taxation district keep this comparison weak. |
 
 ## Attestations (DAMOS)
 

@@ -8,10 +8,10 @@ form: "si-pu2"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # si-pu2
@@ -33,6 +33,14 @@ Male personal name (No Greek etymology) · `𐀯𐁆`.
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `s-p` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Greek proposal | Τῖφυς / Σῖφυς / \*Σίπυς | speculative | KN As(2) 1516.4, DAMOS 1352 (Hand 101). Georgiev, Suppl. I s.v. and Ét. Myc. 75, 184; Landau, Namen 129, 236; Stella, Civiltà 121 n. 62 (rejected); all via DMic II 295 n. 1. Killen 2024, 1032 | Georgiev and Landau via DMic II 295 n. 1 | Georgiev compares Boeotian Σῖφαι and Τῖφυς, while Landau tests \*Σίπυς beside σιπύη ('meal-jar', a Pre-Greek vessel term per Beekes, EDG; Aura Jorro explicitly rejects Stella's vessel-name reading on As(2) 1516.4, DMic II p. 295). Ventris and Chadwick (1956, 425; Docs.² 582) and Killen (2024, 1032) leave si-pu₂ unglossed. |
+| Linear B, Knossos | po-to / pu-te / su-mi / si-pe-we | control | KN As(2) 1516.4, .18, DAMOS 1352 (Hand 101). KN C 902.1, DAMOS 833. DMic II 295. Firth 2016, 383–384 | di Mino | Hand 101 enters si-pu₂ VIR 1 directly between disyllabic po-to and pu-te in the ko-no-si-ja ra-wa-ke-ja roster alongside su-mi, ka-ke, and du-to. Employment of Minoan-inherited doublet pu₂ (\*29, /pʰu/ or /bu/) and two-sign structure match the predominantly non-Greek disyllabic Knossian stratum (Firth 2016, 383–384), while Knossian toponym si-pe-we (C 902.1) shares only si-p-. |
+| Linear A | SU-PU₂ | weak | KN As(2) 1516.4, DAMOS 1352. HT 63.1, GORILA I 118–119 | di Mino | Haghia Triada SU-PU₂, in a personal-name list (HT 63.1, broken at the right corner), shares with si-pu₂ the rare Minoan doublet sign PU₂ (\*29) and the consonants S-P across two syllables, yet opens with u-vocalism (SU-) against Knossian i-vocalism (si-). |
 
 ## Attestations (DAMOS)
 

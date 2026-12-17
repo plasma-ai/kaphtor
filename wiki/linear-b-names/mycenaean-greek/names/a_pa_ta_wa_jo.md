@@ -1,8 +1,8 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/a_pa_ta_wa_jo
 title: "a-pa-ta-wa-jo"
-desc: "Linear B place name at Knossos (Unhedged Greek: Ἀπταρα, Ἀπταρταίος). Mycenaean Greek."
-tags: ["linear-b-names", "mycenaean-greek", "place-name", "ethnonym"]
+desc: "Linear B ethnonym at Knossos: Greek masculine -ios ethnic of the western Cretan Pre-Greek…. Mycenaean Greek, Probable."
+tags: ["linear-b-names", "mycenaean-greek", "ethnonym"]
 kind: "lb_name"
 form: "a-pa-ta-wa-jo"
 language_affiliation: "mycenaean_greek"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # a-pa-ta-wa-jo
@@ -22,17 +22,22 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Place name (Unhedged Greek: Ἀπταρα, Ἀπταρταίος, Ἀπταρτος, Ἀπτεραίος) · `𐀀𐀞𐀲𐀷𐀍`.
+**Greek masculine -ios ethnic of the western Cretan Pre-Greek toponym a-pa-ta-wa (Ἄπταρα)** · Ethnic 'of Aptara' (KN Am(2) 826.1) · `𐀀𐀞𐀲𐀷𐀍`
 
 | Field | Value |
 |---|---|
-| Kind | [[wiki/linear-b-names/guide/kinds/places\|Place name]], [[wiki/linear-b-names/guide/kinds/peoples\|Ethnonym]] |
+| Kind | [[wiki/linear-b-names/guide/kinds/peoples\|Ethnonym]] |
 | Linear B script | `𐀀𐀞𐀲𐀷𐀍` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
 | Standing | Probable |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Ἀπταρα, Ἀπταρταίος, Ἀπταρτος, Ἀπτεραίος |
 | Consonantal skeleton | `p-t-w-y` |
+| Root or stratum | Pre-Greek toponym a-pa-ta-wa + Greek ethnic suffix -ios |
+
+## Note
+
+Greek masculine -ios ethnic of the western Cretan toponym a-pa-ta-wa (DMic I:75; Killen 2024).
 
 ## Attestations (DAMOS)
 
@@ -54,5 +59,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic Supl. 2020 | s.v. a-pa-ta-wa-jo; p. 49; modification |
 | Killen 2024 | Glossary, p. 930 |
 | Ventris & Chadwick 1956 | p. 141, V.10 |
+| Literature | DMic I:75; Killen 2024 |
 
 <!-- END kaphtor:record -->

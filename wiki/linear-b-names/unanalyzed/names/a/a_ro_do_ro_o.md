@@ -8,10 +8,10 @@ form: "a-ro-do-ro-o"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "footnote_only"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # a-ro-do-ro-o
@@ -34,6 +34,13 @@ Personal name (Footnote only) · `𐀀𐀫𐀈𐀫𐀃`.
 | Greek certainty | Footnote only |
 | Greek candidates | Αρι, βρόφ |
 | Consonantal skeleton | `r-d-r` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Greek proposal | \*Ἀρι-δρόῳ | rejected | KN Fs 4.B, DAMOS 4. DMic I 104 n. 1. Georgiev, Minoica 150. Lejeune, Mém. III 15. Gérard, Mentions 41 | Georgiev via DMic | Georgiev parsed a-ro-do-ro-o as \*Ἀρι-δρόῳ by assuming -o-o stands for -i-o through vowel assimilation or scribal error. No such compound is attested in Greek, and Lejeune (Mém. III 15) and Gérard (Mentions 41) underscore the opacity of the -o-o termination. DMic I 104 prints \*Ἀρι-δρόῳ. |
+| Linear B, Knossos | wa-ḳẹ-ta | control | KN Fs 4.B, DAMOS 4. DMic I 104. Killen 2024, 934 | di Mino (corpus evaluation) | On KN Fs 4.B (Hand 139), a word-divider separates a-ro-do-ro-o from wa-ḳẹ-ta before offerings of barley, figs, and oil. Killen (2024, 934) treats a-ro-do-ro-o strictly as an unidentified recipient or destination of offerings, leaving deity, sanctuary, and personal-name interpretations unresolved. |
 
 ## Attestations (DAMOS)
 

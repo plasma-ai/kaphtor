@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["KN", "MY", "PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:44Z
 ---
 
 # ka-ro-qo
@@ -54,7 +54,7 @@ Male personal name (Hedged Greek: Χάροπος, Χάροψ, Χάροφ, δόο
 | Tablet series | Au, Sc, Sc(6), Vn, X |
 | Administrative domains | fragment unknown, military equipment, personnel, vessels |
 | Scribal hands | H124-R, H48, H62 |
-| Tablets | KN Sc 257.1, KN Sc(6) 7634.1, KN X 1047.1, MY Au 657.5, PY Vn 865+$fr..5 |
+| Tablets | KN Sc 257.1, KN Sc(6) 7634.1, KN X 1047.1, MY Au 657.5, PY Vn 865+$fr.5 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

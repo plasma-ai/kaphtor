@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ku-ri-na-ze-ja
@@ -41,7 +41,7 @@ Personal name (Footnote only) · `𐀓𐀪𐀙𐀽𐀊`.
 |---|---|---|---|---|---|
 | Pre-Greek | \*kurinazeu / \*kurinazo | speculative | PY Fn 187.7, DAMOS 4611. DMic I 407 n. 2. Killen 2024, 877, 983 | Lejeune, Mém. II 116 and n. 105 via DMic I 407 n. 2 | Lejeune (Mém. II 116 and n. 105) parses ku-ri-na-ze-ja as a feminine derivative of \*kurinazeu from a Pre-Hellenic base \*kurinazo. Both Aura Jorro (DMic I, 407) and Killen (2024, 983) leave open whether the dative form on PY Fn 187.7 designates a woman or an office, and the first two signs are damaged (ḳụ-ṛị-na-ze-ja). |
 | Greek | \*γυριν-άγεια / \*γυρινα-ζεῖα | rejected | PY Fn 187.7, DAMOS 4611. DMic I 407 n. 2 | Mühlestein 1955, 130; Georgiev, Lexique s.v. via DMic I 407 n. 2 | Mühlestein's \*γυριν-άγεια (beside γυρῖνος 'tadpole') and Georgiev's \*γυρινα-ζεῖα (from γυρίνη and ζέω) force artificial compounds onto a cultic ration recipient. Neither accounts for -ze-ja, which is unique in the Linear B corpus. |
-| Undetermined | Kurani / krny | weak | PY Fn 187.7, DAMOS 4611. PRU 6 148 (RS 19.77):7; Kinlaw 1967 s.v. Kurani; LAMAN s.v. Kuranna (NH 640) | Project comparison | Ugarit tablets have an etymologically uncertain name Kurani / krny (beside Hittite Kuranna, NH 640), matching only the opening syllables ku-ri-na-. Nothing in Near Eastern onomastics parallels the distinctive -ze-ja termination. |
+| Undetermined | Kurani / krny | weak | PY Fn 187.7, DAMOS 4611. PRU 6 148 (RS 19.77):7; Kinlaw 1967 s.v. Kurani; LAMAN s.v. Kuranna (NH 640) | di Mino (corpus evaluation) | Ugarit tablets have an etymologically uncertain name Kurani / krny (beside Hittite Kuranna, NH 640), which agrees with ku-ri-na-ze-ja only in the opening syllables ku-ri-na- and leaves the distinctive -ze-ja termination unexplained. |
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -70,7 +70,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. ku-ri-na-ze-ja; Vol. I, p. 407; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. ku-ri-na-ze-ja; Vol. I, p. 407; apparatus: aegean |
 | Killen 2024 | Glossary, p. 983 |
 | Nakassis 2013 | #446, p. 301, possible |
 

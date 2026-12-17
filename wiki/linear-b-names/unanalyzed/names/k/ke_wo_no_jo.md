@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ke-wo-no-jo
@@ -39,7 +39,7 @@ Male personal name (No Greek etymology) · `𐀐𐀺𐀜𐀍`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Undetermined | kwn | weak | DULAT 469, KTU 4.307:10 | D. R. West 1995, p. 33, cited by DULAT | The Pylos form is a genitive. Compare the inferred stem separately from -o-jo. See Nakassis 2013, no. 394. |
+| Undetermined | kwn | weak | DULAT 469, KTU 4.307:10 | D. R. West 1995, p. 33, cited by DULAT | The Pylos form is a genitive. Only the inferred stem, without -o-jo, enters the comparison. See Nakassis 2013, no. 394. |
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -60,7 +60,7 @@ Male personal name (No Greek etymology) · `𐀐𐀺𐀜𐀍`.
 | Tablet series | An |
 | Administrative domains | personnel |
 | Scribal hands | H1 |
-| Tablets | PY An 519+$fr..6 |
+| Tablets | PY An 519+$fr.6 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

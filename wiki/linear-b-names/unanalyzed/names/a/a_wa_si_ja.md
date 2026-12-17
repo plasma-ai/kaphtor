@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # a-wa-si-ja
@@ -41,7 +41,6 @@ Place name (Footnote only) · `𐀀𐀷𐀯𐀊`.
 |---|---|---|---|---|---|
 | Mycenaean Greek context | a-wa-ta | control | PY An 340.13, DAMOS 4343. PY An 615.2–3, DAMOS 4352. DMic I 122–123, citing Ruijgh, Études p. 176. DMic Supl. 2020 p. 62 | Ruijgh via DMic | Ruijgh (Études 176) proposes reading a-wa-si-ja as \*Ἀρϝᾱσίᾱ, a toponymic derivative in -iā paired with the Pylos man's name a-wa-ta (\*Ἀρϝᾱ́τας). Killen (2024, 937) leaves the toponym uninterpreted, and the proposal rests on an unverified personal-name base. |
 | Mycenaean Greek context | a-wa-so | control | KN Db 1099.B, Db 1246.B, Mc 4460.A and C 912.7, DAMOS 1006, 1151, 1533 and 843. DMic I 123, citing Doria, Toponomastica p. 104 | Doria via DMic | Doria (Toponomastica 104) derives a-wa-si-ja as a feminine ethnic from an unattested toponym \*a-wa-so in -s(s)-. Every attested Knossos token of a-wa-so designates a man rather than a settlement, leaving an -os/-iā toponymic pair unproved. |
-| Hurrian in Akkadian context at Ugarit | {1}ar-wa-šu | weak | RS 16.03:8 and RS 16.294:3 ({1}ar-wa-aš-ši), Kinlaw 1967 p. 29 (Ugaritic arw⟦t⟧; ORACC entities 5ee503aeb9ba18bfc66c and 54e3237f34b3c4bf0f95) | Project test of automated Ugarit comparison | Kinlaw (1967, 29, 171) parses Arwaš(š)u as a Hurrian compound anthroponym built from ar- and -waššu. Preconsonantal r goes unwritten in Linear B, so the stem consonants do not clash strictly, yet matching a Pylos toponym in -iā to a male personal name at Ugarit crosses category boundaries and strips -ja without an established local base. |
 
 ## Attestations (DAMOS)
 

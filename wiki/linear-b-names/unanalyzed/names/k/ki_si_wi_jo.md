@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ki-si-wi-jo
@@ -39,7 +39,7 @@ Male personal name (No Greek etymology).
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Linear B, Pylos | ki-si-wi-ja / ki-si-wi-ja-o | candidate | KN V 60.2. DMic I 365. Killen 2024, 975–976. PY Aa 770 and Ad 675. DMic I 364–365. Lejeune, Mém. II 128 n. 163 | DMic, following Lejeune | The feminine ethnic and its genitive supply the full ki-si-wi- sequence before the damaged end of the Knossian masculine name. The underlying place remains uncertain. |
-| Linear B, Knossos | ki-si-wi-je-ja | control | KN V 60.2. DMic I 365. Killen 2024, 975–976. KN Xd 98. DMic I 364–365. Killen 2024, 976 | di Mino | The same three signs open a possible woman’s name. Xd 98 does not independently identify the ethnic. |
+| Linear B, Knossos | ki-si-wi-je-ja | control | KN V 60.2. DMic I 365. Killen 2024, 975–976. KN Xd 98. DMic I 364–365. Killen 2024, 976 | di Mino | The same three signs open a possible woman’s name. Xd 98 does not independently establish the ethnic. |
 | Anatolian onomastic context | Kišwa | weak | KN V 60.2. DMic I 365. Killen 2024, 975–976. Laroche, NH 590. LAMAN, Kišwa | di Mino | The proposal requires explaining -wi- beside -wa and identifying a place or derivative linking the two forms. The Pylian ethnic is closer. |
 
 ## Attestations (DAMOS)

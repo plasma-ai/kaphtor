@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # tu-ri-jo
@@ -40,10 +40,10 @@ Male personal name (Hedged Greek: Τύριος, Θυρίων) · `𐀶𐀪𐀍`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Northwest Semitic | ṣry | speculative | KTU 3.28:4, DULAT 781 (I). RS 19.42:6, PRU 6 no. 79 | Project comparison following Killen 2024 s.v. tu-ri-jo | The Tyrian gentilic is attested. Transmission of initial ṣ requires explanation. Greek Thuriōn remains a rival. |
+| Northwest Semitic | ṣry | speculative | KTU 3.28:4, DULAT 781 (I). RS 19.42:6, PRU 6 no. 79 | di Mino (corpus evaluation), following Killen 2024 s.v. tu-ri-jo | The Tyrian gentilic is attested. Transmission of initial ṣ requires explanation. Greek Thuriōn remains a rival. |
 | Greek | Θυρίων | control | Killen 2024, glossary s.v. tu-ri-jo. PY Jn 693.8 | Killen 2024 | An alternative Greek reading is compatible with the same spelling. |
-| Northwest Semitic | ṣu-ri-yu | speculative | RS 19.042:6, PRU 6 no. 79, ORACC P503767 o 6. Huehnergard UVST 228. Steiner 1982 pp. 66–67 | Project comparison following Killen 2024 p. 1043 on Τύριος | The Tyrian gentilic is vocalized. Later Greek Τύρος gives a precedent for ṣ represented by t, without dating that adaptation to the Bronze Age. The same form also merits comparison with su-ri-jo. |
-| Greek | Τύριος | candidate | Killen 2024 p. 1043. DMic II s.v. tu-ri-jo n. 3. KN Nc 4473, LiBER 909 and DAMOS 1544 | Killen and DMic | The ethnic fits the spelling. LiBER and DAMOS agree on the superscript name at Knossos despite a mismatch in the surrounding line. PY Jn 693.8 independently attests a smith. The rival Θυρίων remains possible. |
+| Northwest Semitic | ṣu-ri-yu | speculative | RS 19.042:6, PRU 6 no. 79, ORACC P503767 o 6. Huehnergard UVST 228. Steiner 1982 pp. 66–67 | di Mino (corpus evaluation), following Killen 2024 p. 1043 on Τύριος | The Tyrian gentilic is vocalized. Later Greek Τύρος gives a precedent for ṣ represented by t, without dating that adaptation to the Bronze Age. The same form also merits comparison with su-ri-jo. |
+| Greek | Τύριος | candidate | Killen 2024 p. 1043. DMic II s.v. tu-ri-jo n. 3. KN Nc 4473, LiBER 909 and DAMOS 1544 | Killen and DMic | The ethnic fits the spelling. LiBER and DAMOS agree on the superscript name at Knossos despite a mismatch in the surrounding line. PY Jn 693.8 independently lists a smith. The rival Θυρίων remains possible. |
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -74,9 +74,12 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. tu-ri-jo; Vol. II, p. 378 |
+| DMic Supl. 2020 | s.v. zo-wa, n. 3; p. 409; modification |
 | Killen 2024 | Glossary, p. 1043 |
 | Nakassis 2013 | #870, p. 393, certain |
 | Ventris & Chadwick 1956 | p. 98, IV.1(a) from place-names |
 | linearb.xyz | man from tyre |
+| Literature | DMic II, p. 378; DMic Supl. 2020, p. 409 (s.v. zo-wa, n. 3); Killen 2024, Vol. II, p. 1043; Nakassis 2013, p. 393 (no. 870) |
 
 <!-- END kaphtor:record -->

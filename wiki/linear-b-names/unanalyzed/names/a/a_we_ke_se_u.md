@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:40Z
 ---
 
 # a-we-ke-se-u
@@ -57,7 +57,7 @@ Male personal name (Hedged Greek: ἀξω, Αρτεξός, Αόξι, Αόξια�
 | Tablet series | Cn, Jn |
 | Administrative domains | bronze metal, livestock |
 | Scribal hands | H1, H2, H1 / H21 |
-| Tablets | PY Cn 285+$frr..5, PY Cn 285+$frr..6, PY Cn 595.3, PY Jn 605+942+$FR.+$fr..7 |
+| Tablets | PY Cn 285+$frr.5, PY Cn 285+$frr.6, PY Cn 595.3, PY Jn 605+942+$FR.+$fr.7 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

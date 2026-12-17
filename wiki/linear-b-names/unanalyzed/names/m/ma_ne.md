@@ -8,10 +8,10 @@ form: "ma-ne"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ma-ne
@@ -32,6 +32,14 @@ Place name (No Greek etymology).
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `m-n` |
 
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Linear B, Pylos | ko-sa-ma-ne | held | PY Mn(2) 1407.1, DAMOS 4777 (\]ma-ne \*146 19 \[). PY An(2) 615.16, DAMOS 4352. DMic I 421 s.v. \]ma-ne n. 2; Docs.² 559; Killen 2024, 985 | Lang via DMic I 421 s.v. \]ma-ne n. 2 | M. Lang restores ko-sa-\]ma-ne on PY Mn 1407.1 after the man's name ko-sa-ma-ne on PY An 615.16, whereas Chadwick (Docs.² 559) and Killen (2024, 985) leave ma-ne open as a complete personal name or place name. Because DAMOS 4777 has a left-edge break before ma-ne, the restoration remains unconfirmed. |
+| Linear B, Pylos | •\]-ma-ne\[ | control | PY Mn(2) 1407.1, DAMOS 4777; PY Mn(2) 1410.3, DAMOS 4780 (Hand 14). DMic I 421 s.v. \[.\]-ma-ne\[; PTT I 200; PTT3 | di Mino | Hand 14 records a second broken -ma-ne heading before \*146 on PY Mn 1410.3 (where Bennett and Olivier in PTT I 200 consider pi-ma-ne\[ and Melena and Firth in PTT3 consider da-ma-ne\[). Both Mn(2) tablets are left-broken, confirming that bare ma-ne on Mn 1407.1 cannot be treated as a secure root. |
+| Mycenaean Greek context | ma-no / ma-ni-ko | control | PY Mn(2) 1407.1, DAMOS 4777. MY V 659.2, Fo 101.2; PY Cn 1287.10. DMic I 421–422; Killen 2024, 985 | di Mino | Mycenaean personal names in ma-n- include feminine ma-no (MY V 659.2, Fo 101.2; Manō) and masculine ma-ni-ko (PY Cn 1287.10; Manikhos). Neither resolves a left-broken two-sign sequence \]ma-ne in a Pylos \*146 assessment list. |
+
 ## Attestations (DAMOS)
 
 | Field | Value |
@@ -49,7 +57,9 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. \]ma-ne; Vol. I, p. 421 |
 | Killen 2024 | Glossary, p. 985 |
 | linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | DMic I, p. 421 (s.v. \]ma-ne); Killen 2024, p. 985 (s.v. \]ma-ne) |
 
 <!-- END kaphtor:record -->

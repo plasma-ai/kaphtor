@@ -8,10 +8,10 @@ form: "da-u-ti-jo"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["TH"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # da-u-ti-jo
@@ -32,6 +32,13 @@ Male personal name (No Greek etymology).
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `d-t-y` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Linear B, Pylos and Knossos | da-u-ta-ro / da-u-da-ro | speculative | TH Fq 269.5, DAMOS 5258. PY Jn 431.18, DAMOS 4686; PY Cn 1287.5, DAMOS 4409; KN Do 9793 (ḍạ-u-ṭạ\[-ro), DAMOS 4015. DMic I 159; DMic Supl. 2020, 75 (citing TFC I 169, Duhoux, LAC 74, 2005, 17, Weilhartner 197); Nakassis 2013 no. 158, p. 229; Killen 2024, 943 | di Mino | Theban barley recipient da-ụ-ṭị-jo (TH Fq 269.5, Hand 305) shares the rare opening sequence da-u-t- with the Pylian/Knossian Pre-Greek doublet da-u-ta-ro / da-u-da-ro, combined with productive Mycenaean -i-jo (-ios) suffixation. Two underdotted medial signs (-ụ-ṭị-) and the absence of a contextual link keep the stem equation tentative. |
+| Greek control | \*Δαύτιος (cf. δαῦτα, Δαυλίς) | control | TH Fq 269.5, DAMOS 5258. DMic I 159 n. 2 (citing Landau 1958, 39 on Hesychian δαῦτα· λάχανα); DMic Supl. 2020, 75; Killen 2024, 943 | di Mino | Although -i-jo (-ios) is productive Greek onomastic and ethnic morphology, no Classical personal name \*Δαύτιος is attested, and neither Aura Jorro (DMic Supl. 2020, 75) nor Killen (2024, 943) advances a Greek etymology. |
 
 ## Attestations (DAMOS)
 

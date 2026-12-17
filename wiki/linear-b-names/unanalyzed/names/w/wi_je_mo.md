@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # wi-je-mo
@@ -33,14 +33,14 @@ Male personal name (No Greek etymology) · `𐀹𐀋𐀗`.
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `w-y-m` |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_mo_series\|Pre-Greek -mo series]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_mo_series\|Aegean -mo series]] |
 
 ## Compared forms
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Linear B, Knossos | wi-je-so | control | KN As 609.2, Dv 1266.B, DAMOS 556, 1165. DMic II 431. KN Da 1163.B, DAMOS 1069. Killen 2024, 1050 | di Mino | wi-je-so at pa-i-to and wi-je-mo at qa-ra\[. Both in the herder’s place. No case alternation between -mo and -so is known from these accounts. |
-| Amorite | A-WI-U₂-UM | control | KN As 609.2, Dv 1266.B, DAMOS 556, 1165. DMic II 431. Gordon 38 21+ apud Gelb 1980, AS 21, 561 no. 565, PDF 577 | di Mino | ʾAWIJ-UM. Matching w-j-m requires dropping ʾa- and treating the mimation of -um as part of the stem. |
+| Amorite | A-WI-U₂-UM | control | KN As 609.2, Dv 1266.B, DAMOS 556, 1165. DMic II 431. Gordon 38 21+ apud Gelb 1980, AS 21, 561 no. 565, PDF 577 | di Mino | ʾAWIJ-UM. A comparison with wi-je-mo on the consonants w-j-m requires dropping ʾa- and treating the mimation of -um as part of the stem. |
 
 ## Attestations (DAMOS)
 
@@ -51,7 +51,7 @@ Male personal name (No Greek etymology) · `𐀹𐀋𐀗`.
 | Tablet series | As(1), Dv |
 | Administrative domains | livestock, personnel |
 | Scribal hands | H103, H117 |
-| Tablets | KN As(1) 609+5866+8589+$fr..2, KN Dv 1266+$fr..2 |
+| Tablets | KN As(1) 609+5866+8589+$fr.2, KN Dv 1266+$fr.2 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

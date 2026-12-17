@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:52Z
 ---
 
 # u-ra-jo
@@ -45,7 +45,7 @@ Male personal name (Hedged Greek: Ὑλαῖος, ὕλη, Υλαῖος, Υρα
 | Tablet series | Bk, Da, Db |
 | Administrative domains | livestock, livestock or mixed commodities |
 | Scribal hands | H104, H117 |
-| Tablets | KN Bk 799+8306.2, KN Da 5357+$fr..1, KN Db 1199+8717.1, KN Db 1265+1477.2, KN Db 1329+5698+$frr..2 |
+| Tablets | KN Bk 799+8306.2, KN Da 5357+$fr.1, KN Db 1199+8717.1, KN Db 1265+1477.2, KN Db 1329+5698+$frr.2 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

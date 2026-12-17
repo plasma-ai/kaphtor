@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:39Z
 ---
 
 # pu-ro
@@ -44,7 +44,7 @@ Place name (Unhedged Greek: Πύλος, αλακότεια, φύλον, ἀμφ�
 | Tablet series | Aa, Ab, Ad, Ae, An, Cn, Tn, Un, Va |
 | Administrative domains | livestock, mixed accounting, personnel, vessels, vessels furniture |
 | Scribal hands | H1, H21, H23, H3, H4, H42, H44, H49, H1 / H21, H21 / H42 |
-| Tablets | PY Aa 61.1, PY Aa 1180.1, PY Ab 186.2, PY Ab 189.2, PY Ab 217.2, PY Ab 356\[+\]1049.2, PY Ab 372.2, PY Ab 388.2, PY Ab 417+$fr.\[+\]1050.2, PY Ab 515.2, PY Ab 553.2, PY Ab 555.2, PY Ab 558.2, PY Ab 559\[+\]1100+$fr.\[+\]1101\[+\]$fr..1, PY Ab 560.1, PY Ab 562.1, PY Ab 564\[+\]1105.1, PY Ab 573.2, PY Ab 575.1, PY Ab 578.2 and 30 more |
+| Tablets | PY Aa 61.1, PY Aa 1180.1, PY Ab 186.2, PY Ab 189.2, PY Ab 217.2, PY Ab 356\[+\]1049.2, PY Ab 372.2, PY Ab 388.2, PY Ab 417+$fr.\[+\]1050.2, PY Ab 515.2, PY Ab 553.2, PY Ab 555.2, PY Ab 558.2, PY Ab 559\[+\]1100+$fr.\[+\]1101\[+\]$fr.1, PY Ab 560.1, PY Ab 562.1, PY Ab 564\[+\]1105.1, PY Ab 573.2, PY Ab 575.1, PY Ab 578.2 and 30 more |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

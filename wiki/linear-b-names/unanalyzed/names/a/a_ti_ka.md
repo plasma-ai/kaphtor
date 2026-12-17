@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # a-ti-ka
@@ -41,7 +41,7 @@ Male personal name (Footnote only) · `𐀀𐀴𐀏`.
 |---|---|---|---|---|---|
 | Linear A | A-TI-KA | held | ZA Wc 2, GORILA II 98. Anastasiadou 2026 pp. 37–39 fig. 1.3. KN V(4) 831.4, DAMOS 764 | GORILA segmentation, reassessed by Anastasiadou | The first three signs agree but a word division before the next A is editorial. At Knossos a-ti-ka 1 follows ma-ti-ko 1. The roundel cannot independently establish the same personal name. |
 | Linear A | A-TI-KA-A-DU-KO 2 | control | ZA Wc 2, Anastasiadou 2026 pp. 37–39 fig. 1.3, discussing Hallager, Perna and Petrakis | Alternative continuous reading with final numeral | The spacing allows one longer sequence. The choice between a numeral and erased MI at the end is distinct from the question of division after KA. This is the same object. |
-| Ugaritic | ʕtq | weak | KTU 1.16 I 4, 18 and II 41. DULAT 189, cf. at-qá RS 15.114:7 | Project test of the A-TI-KA proposal | The adjective ‘durable’ is not a personal name in these passages. The syllabic comparator gives no support for medial i. The proposed loss of the initial pharyngeal adds another assumption. |
+| Ugaritic | ʕtq | weak | KTU 1.16 I 4, 18 and II 41. DULAT 189, cf. at-qá RS 15.114:7 | di Mino (corpus evaluation), on the A-TI-KA proposal | The adjective ‘durable’ is not a personal name in these passages. The syllabic comparator gives no support for medial i. The proposed loss of the initial pharyngeal adds another assumption. |
 | Greek | Ἀντίκᾱς | control | DMic I 118–119 n. 1, Chantraine, Cambridge Coll. p. 173 | Chantraine via DMic | Omission of n before t and of final s is ordinary Linear B spelling. This yields a possible Greek name without relying on the division of the Zakros roundel. |
 
 ## Linear A counterpart

@@ -8,10 +8,10 @@ form: "o-ja-de"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # o-ja-de
@@ -32,6 +32,14 @@ Place name (No Greek etymology) · `𐀃𐀊𐀆`.
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `y-d` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Linear B, Knossos | sa-na-to-de | control | KN Fs 9.B, DAMOS 9. KN Fs 2.B, DAMOS 2. DMic II 19. Killen 2024, 994. Melena, EM 42 (1974), 316. McArthur, Place-Names 65 | Melena and McArthur via DMic II 19 n. 1 | Hand 139 places sa-na-to-de on KN Fs 2.B in the same destination slot of the Knossos Fs ration-offering series as o-ja-de on KN Fs 9.B (\]ki-to , / o-ja-de , \[, beneath erased HORD on .A). Parallel allative formation in -de (Melena 1974, 316; Killen 2024, 994) fixes the morpheme boundary before -de and rules out comparisons crossing into the enclitic. |
+| Greek proposal | \*Οἶανδε | speculative | KN Fs 9.B, DAMOS 9. Georgiev, Lexique s.v. via DMic II 19 n. 1. Killen 2024, 994 | Georgiev via DMic II 19 n. 1 | Rival: Georgiev proposes \*Οἶανδε (via DMic II p. 19), an allative from οἴη 'village' or a place name Οἶα. Because Linear B spelling neutralizes multiple diphthongs and aspiration on a two-sign stem o-ja-, Killen (2024, 994) leaves the base obscure. |
+| Linear B, Pylos alternative reading | o-ja\[ | rejected | KN Fs 9.B, DAMOS 9. PY An 172.11, DAMOS 4333. PofN IV via DMic Supl. 2020, 244 | PofN IV via DMic Supl. 2020, 244 | PofN IV reads o-nu\[ on PY An 172.11 in place of the older reading o-ja\[ (DMic Supl. 2020, 244). No mainland Linear B witness corroborates the two-sign stem o-ja-. |
 
 ## Attestations (DAMOS)
 

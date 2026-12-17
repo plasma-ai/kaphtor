@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ta-za-ro
@@ -39,8 +39,8 @@ Male personal name (No Greek etymology) · `𐀲𐀼𐀫`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Hurrian | ta-za-al-la | weak | Monti 2017 p. 303, Mari register, Tazalla, VHN 299 | Project comparison | The Hurrian woman’s name taž=all=a requires a correspondence for ž, simplification of ll and a changed ending for the Knossos male name. The shared first two transliterated syllables do not establish equivalent sound values. |
-| Aegean | sa-za-ro | control | KN Bk 799+8306.1, DAMOS 732, cf. KN V(3) 503.1, DAMOS 465 | Project comparison | A second Knossian male name ends in -za-ro. The shared ending makes a unique connection to Tazalla less compelling. |
+| Hurrian | ta-za-al-la | weak | Monti 2017 p. 303, Mari register, Tazalla, VHN 299 | di Mino (corpus evaluation) | The Hurrian woman’s name taž=all=a requires a correspondence for ž, simplification of ll and a changed ending for the Knossos male name. The shared first two transliterated syllables do not establish equivalent sound values. |
+| Aegean | sa-za-ro | control | KN Bk 799+8306.1, DAMOS 732, cf. KN V(3) 503.1, DAMOS 465 | di Mino (corpus evaluation) | A second Knossian male name ends in -za-ro. The shared ending makes a unique connection to Tazalla less compelling. |
 
 ## Attestations (DAMOS)
 

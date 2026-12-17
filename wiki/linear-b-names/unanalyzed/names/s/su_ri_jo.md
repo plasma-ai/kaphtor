@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # su-ri-jo
@@ -38,14 +38,14 @@ Male personal name (No Greek etymology) · `𐀱𐀪𐀍`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Northwest Semitic | ṣu-ri-yu | speculative | RS 19.042:6, PRU 6 no. 79, ORACC P503767 o 6. Huehnergard UVST 228. KN X 5962, DAMOS 2085, LiBER 1329 | Project comparison with the Tyrian gentilic | Akbaru is labelled Tyrian. A sibilant rendering of ṣ and a Greek -ios formation could give su-ri-jo. KN X 5962 preserves \]me-tu / su-ri-jo , mo\[ and leaves the category uncertain. DULAT 779 prints ṣu-ri-ya for this same witness. |
-| Northwest Semitic | ṣu-ri-ya | held | DULAT 779 s.v. ṣr, citing RS 19.042:6 | DULAT reading compared with ORACC and Huehnergard | Alternative transcription of ṣu-ri-yu on the same tablet. Do not count twice. |
-| Ugaritic | ṣry | control | KTU 3.28:4, ORACC P520493 o 4. DULAT 781 ṣry (I) | Project comparison | The gentilic is independently attested in alphabetic writing. The consonants do not supply the Linear B vowels. |
-| Ugaritic context | ṣry | control | KTU 4.338:5, ORACC P521037 o 2. DULAT 781 ṣry (II) | Project comparison | DULAT separates a personal name of uncertain etymology from the identical spelling of the gentilic. |
-| Akkadian context at Ugarit | ⸢ṣu₂-ri-ia DUMU {d}30-LU₂⸣ | held | RS 17.358, ORACC P503646 r 2 | Project comparison | ORACC indexes Ṣuriya as a personal name. The passage is damaged and its connection to Tyre is unproved. |
-| Mycenaean Greek context | tu-ri-jo | control | PY Jn 693.8 and KN Nc 4473, DAMOS 4692 and 1544. Killen 2024 p. 1043. Steiner 1982 pp. 66–67 | Project comparison following Killen on tu-ri-jo | The t-initial name has the stronger later Greek parallel Τύριος. Separate the two Mycenaean spellings. Neither tablet records a Levantine origin for the bearers. |
-| Mycenaean Greek context | su-ri-mi-jo | control | KN E 749.4 and Ga 418, DMic II 305–306 s.vv. su-ri-mi-jo and su-ri-mo | Project comparison | The Cretan ethnic from su-ri-mo retains -mi-. Deriving su-ri-jo from the same place requires an unexplained loss. |
-| Hieroglyphic Luwian | su+ra/i-ya-sa-ha(URBS) | weak | ÇİNEKÖY §6, Melchert 2019. Woudhuizen, Dacia 53 (2009), no. 25 | Project chronological check on Woudhuizen’s proposed ‘Syrian’ | The Iron Age Luwian comparison refers to Assyria. It cannot secure this regional interpretation at Bronze Age Knossos. The Tyrian comparison is separate. |
+| Northwest Semitic | ṣu-ri-yu | speculative | RS 19.042:6, PRU 6 no. 79, ORACC P503767 o 6. Huehnergard UVST 228. KN X 5962, DAMOS 2085, LiBER 1329 | di Mino (corpus evaluation), on the Tyrian gentilic | Akbaru is labelled Tyrian. A sibilant rendering of ṣ and a Greek -ios formation could give su-ri-jo. KN X 5962 preserves \]me-tu / su-ri-jo , mo\[ and leaves the category uncertain. DULAT 779 prints ṣu-ri-ya for this same witness. |
+| Northwest Semitic | ṣu-ri-ya | held | DULAT 779 s.v. ṣr, citing RS 19.042:6 | DULAT reading compared with ORACC and Huehnergard | Alternative transcription of ṣu-ri-yu on the same tablet, not a second witness. |
+| Ugaritic | ṣry | control | KTU 3.28:4, ORACC P520493 o 4. DULAT 781 ṣry (I) | di Mino (corpus evaluation) | The gentilic is independently attested in alphabetic writing. The consonants do not supply the Linear B vowels. |
+| Ugaritic context | ṣry | control | KTU 4.338:5, ORACC P521037 o 2. DULAT 781 ṣry (II) | di Mino (corpus evaluation) | Del Olmo Lete and Sanmartín (DULAT) separate a personal name of uncertain etymology from the identical spelling of the gentilic. |
+| Akkadian context at Ugarit | ⸢ṣu₂-ri-ia DUMU {d}30-LU₂⸣ | held | RS 17.358, ORACC P503646 r 2 | di Mino (corpus evaluation) | ORACC lists Ṣuriya as a personal name. The passage is damaged and its connection to Tyre is unproved. |
+| Mycenaean Greek context | tu-ri-jo | control | PY Jn 693.8 and KN Nc 4473, DAMOS 4692 and 1544. Killen 2024 p. 1043. Steiner 1982 pp. 66–67 | di Mino (corpus evaluation), following Killen on tu-ri-jo | The t-initial name has the stronger later Greek parallel Τύριος. Mycenaean tu-ri-jo and su-ri-jo are distinct spellings. Neither tablet records a Levantine origin for the bearers. |
+| Mycenaean Greek context | su-ri-mi-jo | control | KN E 749.4 and Ga 418, DMic II 305–306 s.vv. su-ri-mi-jo and su-ri-mo | di Mino (corpus evaluation) | The Cretan ethnic from su-ri-mo retains -mi-. Deriving su-ri-jo from the same place requires an unexplained loss. |
+| Hieroglyphic Luwian | su+ra/i-ya-sa-ha(URBS) | weak | ÇİNEKÖY §6, Melchert 2019. Woudhuizen, Dacia 53 (2009), no. 25 | di Mino (corpus evaluation), on Woudhuizen’s proposed ‘Syrian’ | The Iron Age Luwian comparison refers to Assyria. It cannot secure this regional interpretation at Bronze Age Knossos. The Tyrian comparison is separate. |
 
 ## Attestations (DAMOS)
 
@@ -55,7 +55,7 @@ Male personal name (No Greek etymology) · `𐀱𐀪𐀍`.
 | Sites | Knossos (1) |
 | Tablet series | X |
 | Administrative domains | fragment unknown |
-| Tablets | KN X 5962+7777+8602+$fr..1 |
+| Tablets | KN X 5962+7777+8602+$fr.1 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

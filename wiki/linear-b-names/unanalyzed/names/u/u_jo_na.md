@@ -8,10 +8,10 @@ form: "u-jo-na"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # u-jo-na
@@ -34,6 +34,13 @@ Female personal name (No Greek etymology) · `𐀄𐀍𐀙`.
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `y-n` |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_ap\|Knossos Ap textile women]] |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Linear B, Knossos | \]u-jo | control | KN Ap(1) 639B.10, DAMOS 582; KN X 6039. DMic II 385–386; DMic Supl. 2020, 373. Killen 2024, 1045 | di Mino, via DMic | Hand 103 records u-jo-na X MUL 1 on KN Ap(1) 639B.10 (updated from 639.10 in DMic Supl. 2020, 373) between sa-\*65 and sa-mi, two lines above u-pa-ra (.12). Initial u- is rare among Mycenaean women's names, and damaged \]u-jo on KN X 6039 lacks context to confirm a shared base. |
+| Greek | ϝυώνα (Attic Ἰώνη) | rejected | KN Ap(1) 639B.10, DAMOS 582. DMic II 385–386 n. 1 (citing Georgiev, Lexique s.v. &lt;(ϝ)ἴον). Killen 2024, 1045 | Georgiev via DMic, rejected by Aura Jorro | Rival: Georgiev derived u-jo-na as ϝυώνα, Attic Ἰώνη &lt;(ϝ)ἴον (via DMic II 386). Aura Jorro explicitly rejects the proposal because Linear B spelling renders /wi-/ with wi- rather than u- and Attic Ἰώνη lacks an initial u-. |
 
 ## Attestations (DAMOS)
 

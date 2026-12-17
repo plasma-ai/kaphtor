@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:45Z
 ---
 
 # me-na
@@ -44,7 +44,7 @@ Personal name (Hedged Greek: Μήνη, μείς, Μένης, Μήνα) · `𐀕�
 | Tablet series | E, Fs, Gg(3), Sd, Uf(3) |
 | Administrative domains | landholding, military equipment, mixed accounting, oil food ritual, spices aromatics |
 | Scribal hands | H123, H128, H140 |
-| Tablets | KN E 842.3, KN $Fs 3.2, KN Gg(3) 717.1, KN Sd 4412+$frr..2, KN $Uf(3) 7486.1 |
+| Tablets | KN E 842.3, KN $Fs 3.2, KN Gg(3) 717.1, KN Sd 4412+$frr.2, KN $Uf(3) 7486.1 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

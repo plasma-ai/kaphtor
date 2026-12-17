@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: false
 sites: ["PY", "KN", "TI"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:49Z
 ---
 
 # ri-jo
@@ -44,7 +44,7 @@ Place name (Footnote only) · `𐀪𐀍`.
 | Tablet series | An, Cn, Df, E, Le, Ma, Na, Sc(4), Xd, Z |
 | Administrative domains | fragment unknown, grain, landholding, livestock, military equipment, mixed accounting, personnel, textile, vase inscription |
 | Scribal hands | H1, H103, H117, H124, H124-M, H2, H1 / H10 |
-| Tablets | KN Df 1187+7191.1, KN E 4466.3, KN Le 642+5950.3, KN Sc(4) 229.1, KN Xd 9125.1, PY An 1+$frr..3, PY An 610+1136+$frr.(17)\[+\]1151.8, PY Cn 608.11, PY Ma 193.1, PY Na 252.2, TI Z 29.1, PY Cn 570+1445+$fr..3, PY An 724+$frr.(3).14 |
+| Tablets | KN Df 1187+7191.1, KN E 4466.3, KN Le 642+5950.3, KN Sc(4) 229.1, KN Xd 9125.1, PY An 1+$frr.3, PY An 610+1136+$frr.(17)\[+\]1151.8, PY Cn 608.11, PY Ma 193.1, PY Na 252.2, TI Z 29.1, PY Cn 570+1445+$fr.3, PY An 724+$frr.(3).14 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

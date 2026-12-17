@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["PY", "KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:44Z
 ---
 
 # ka-ma
@@ -45,7 +45,7 @@ Male personal name (Hedged Greek: Κοιμάν, Κρήτες, Χάρμας, δα
 | Tablet series | An, Ap(1), Ea, Eb, Ep, F(1), L, Xe |
 | Administrative domains | fragment unknown, landholding, oil food ritual, personnel, textile |
 | Scribal hands | H1, H103, H124-D, H41, H43, H1 / H10 |
-| Tablets | KN Ap(1) 637.1, KN F(1) 5079+8259.1, KN L 520.2, KN $Xe 5546.4, PY Ea 28\[+\]$fr..1, PY Eb 159\[+\]1351.2, PY Eb 173.1, PY Eb 495+833+$FR..1, PY Ep 613+617+1117+1119+1121+1123+1134+1152+$frr.(7)\[+\]1131.1, PY Ep 613+617+1117+1119+1121+1123+1134+1152+$frr.(7)\[+\]1131.6, PY Ep 613+617+1117+1119+1121+1123+1134+1152+$frr.(7)\[+\]1131.10, PY An 724+$frr.(3).11 |
+| Tablets | KN Ap(1) 637.1, KN F(1) 5079+8259.1, KN L 520.2, KN $Xe 5546.4, PY Ea 28\[+\]$fr.1, PY Eb 159\[+\]1351.2, PY Eb 173.1, PY Eb 495+833+$FR.1, PY Ep 613+617+1117+1119+1121+1123+1134+1152+$frr.(7)\[+\]1131.1, PY Ep 613+617+1117+1119+1121+1123+1134+1152+$frr.(7)\[+\]1131.6, PY Ep 613+617+1117+1119+1121+1123+1134+1152+$frr.(7)\[+\]1131.10, PY An 724+$frr.(3).11 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

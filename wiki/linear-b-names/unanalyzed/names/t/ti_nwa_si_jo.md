@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ti-nwa-si-jo
@@ -39,7 +39,7 @@ Male personal name (No Greek etymology) · `𐀴𐁅𐀯𐀍`.
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Mycenaean Greek | ti-nwa-si-ja | candidate | PY Aa 699, Ab 190.B, Jo 438.21, Fn 324.12, Ea 810, DAMOS 4183, 4216, 4705, 4612, 4456. DMic II 350. Killen 2024 p. 1039 | DMic and Killen on the ethnic | Both feminine lists have MUL 9. On Jo the masculine adjective accompanies te-po-se-u and ko-re-te. On Fn it follows a-ta-o. The isolated Ea entry permits use as a personal name. An ethnic can account for the variation. |
-| Mycenaean Greek | ti-nwa-ti-ja-o | candidate | PY Ad 684, DAMOS 4293. DMic II 350 s.v. ti-nwa-si-jo | DMic’s genitive plural comparison | The reference to sons of women supplies a related collective with ti rather than si. Retain the distinct spelling. The reconstructed locality \*ti-nwa-to is inferred from derivatives and cannot count as an independently attested donor. |
+| Mycenaean Greek | ti-nwa-ti-ja-o | candidate | PY Ad 684, DAMOS 4293. DMic II 350 s.v. ti-nwa-si-jo | DMic’s genitive plural comparison | The reference to sons of women supplies a related collective with ti rather than si. Its spelling is distinct. The reconstructed locality \*ti-nwa-to is inferred from derivatives and cannot count as an independently attested donor. |
 
 ## Attestations (DAMOS)
 

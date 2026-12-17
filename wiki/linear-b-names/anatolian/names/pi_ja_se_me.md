@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # pi-ja-se-me
@@ -48,7 +48,7 @@ Knossos member of the pi-ja- onomastic group (DMic II:119).
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Aegean | pi-ja-si-ro | control | KN As 1516.3 and .19. Killen 2024, pp. 454, 1009 | Project comparison following Killen | The two names share pi-ja- but occur under separate headings. The second element -se-me remains unexplained. |
+| Aegean | pi-ja-si-ro | control | KN As 1516.3 and .19. Killen 2024, pp. 454, 1009 | di Mino (corpus evaluation), following Killen | The two names share pi-ja- but occur under separate headings. The second element -se-me remains unexplained. |
 | Anatolian | piya- | speculative | DMic II 119, s.v. pi-ja-se-me. Killen 2024, p. 1009 s.v. pi-ja-ma-so | Landau and Milani via DMic | A productive Anatolian name element associated with giving. This is a stem comparison only. |
 
 ## Attestations (DAMOS)

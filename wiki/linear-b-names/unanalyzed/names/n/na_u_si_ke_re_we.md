@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: []
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:46Z
 ---
 
 # na-u-si-ke-re-we
@@ -47,7 +47,10 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. na-u-si-ke-re\[; Vol. I, p. 466 |
+| Killen 2024 | Glossary, p. 992 |
 | Ventris & Chadwick 1956 | p. 421, Appendix II: Index of Personal Names |
 | linearb.xyz | listed |
+| Literature | DMic I, p. 466 (s.v. na-u-si-ke-re\[); Killen 2024 Glossary, p. 992 (s.v. na-u-si-ke-re\[-we?\]) |
 
 <!-- END kaphtor:record -->

@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:53Z
 ---
 
 # wi-ri-ne-we
@@ -38,7 +38,7 @@ Male personal name (No Greek etymology) · `𐀹𐀪𐀚𐀸`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Mycenaean Greek | wi-ri-ne-u | candidate | KN Fh 5428, 5435, DAMOS 1799, 1805. DMic II 434, Supl. 397. TH Av 100.5, DAMOS 5200. DMic Supl. s.v. wi-ri-ne-u. Killen 2024, 1051 | Aura Jorro and Killen | TH Av 100.5 \] wi-ri-ne-u VIR 1. At Knossos wi-ri-ne-we OLE 12 S 1, probably dative ‘for the tanner’. Rival: a personal name. |
+| Mycenaean Greek | wi-ri-ne-u | candidate | KN Fh 5428, 5435, DAMOS 1799, 1805. DMic II 434, Supl. 397. TH Av 100.5, DAMOS 5200. DMic Supl. s.v. wi-ri-ne-u. Killen 2024, 1051 | Aura Jorro and Killen | TH Av 100.5 \] wi-ri-ne-u VIR 1. At Knossos wi-ri-ne-we OLE 12 S 1, parsed by Aura Jorro as dative ‘for the tanner’. Rival: a personal name. |
 | Mycenaean Greek | wi-ri-no | candidate | KN Fh 5428, 5435, DAMOS 1799, 1805. DMic II 434, Supl. 397. PY Ub 1318.4–5, DAMOS 4999. DMic Supl. s.v. wi-ri-ne-u n. 1. Beekes, EDG 1287 | Aura Jorro | ‘Hide, leather’, beside di-pte-ra on Ub 1318. A Greek occupational formation in -εύς explains the oil recipient. The ultimate origin of the noun is a separate question. |
 
 ## Attestations (DAMOS)
@@ -50,7 +50,7 @@ Male personal name (No Greek etymology) · `𐀹𐀪𐀚𐀸`.
 | Tablet series | Fh |
 | Administrative domains | oil food ritual |
 | Scribal hands | H141 |
-| Tablets | KN Fh 5428+5500.1, KN Fh 5435+7987+$frr..1 |
+| Tablets | KN Fh 5428+5500.1, KN Fh 5435+7987+$frr.1 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

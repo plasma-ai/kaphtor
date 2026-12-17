@@ -8,10 +8,10 @@ form: "qa-so-pi"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["TH"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # qa-so-pi
@@ -32,6 +32,14 @@ Male personal name (No Greek etymology).
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `q-s-p` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Linear B, Thebes | e-u-te-we-jo / po-to-e / e-ri-ni-jo | control | TH Up(-) 432.1–.4, DAMOS 5479 (qa-so-pi V 1 po-to-e V 1 Z 2); Aravantinos, Ktēma 26 (2001), 92 n. 24; Aravantinos, Godart, and Sacconi, Die neuen Linear B-Texte 7; Pluta, Literacy 175; DMic Supl. 2020, 294; Killen 2024, 1019 | Aravantinos, Godart, and Sacconi; Pluta; Aura Jorro; Killen 2024 | Context on TH Up 432 places qa-so-pi in a Boeotian liquid-ration recipient slot alongside e-u-te-we-jo, po-to-e (Πτῶς), and e-ri-ni-jo. Aravantinos (2001, 92 n. 24) marks the form obscure, and no classical Greek name or toponym corresponds to it. |
+| Greek / PIE proposal | \*kʷeh₂- | speculative | TH Up(-) 432.2, DAMOS 5479; Melena, Companion 3, 41 apud DMic Supl. 2020, 294 n. 1 | Melena apud DMic Supl. 2020 | Melena tentatively connects initial labiovelar qa- to PIE \*kʷeh₂- (cf. πάομαι, πᾶμα) while noting that the second element -so-pi remains obscure. Without an identifiable second member or clear inflectional parse, the proposal stays unconfirmed. |
+| Linear A | QE-SU-PU | rejected | HT 87.3, GORILA I 136–137; Linear A Decipherment data/onomasticon.json and data/lexicon.json s.v. QE-SU-PU; TH Up(-) 432.2, DAMOS 5479 | di Mino | Rival: Haghia Triada QE-SU-PU (di Mino's qaššāpu) agrees with qa-so-pi only in the consonants k-s-p. Phonological mismatch rules this out: Linear B qa- encodes a Mycenaean labiovelar (/kʷa-/, /gʷa-/, /kʷʰa-/) rather than Semitic /q/, all three vowels diverge (a-o-i vs e-u-u), and qa-so-pi sits in a mainland Boeotian ration list. |
 
 ## Attestations (DAMOS)
 

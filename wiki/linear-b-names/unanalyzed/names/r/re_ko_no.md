@@ -8,10 +8,10 @@ form: "re-ko-no"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # re-ko-no
@@ -33,6 +33,14 @@ Male personal name (No Greek etymology) · `𐀩𐀒𐀜`.
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `r-k-n` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Linear B, Knossos | re-ko-no-jo | candidate | KN C(2) 917 + 7729 + 9748 + frr.(7) \[+\] 918.1, v.1, DAMOS 848; KN C(2) 912 + 5027.1, DAMOS 843 (Hand 111). DMic II 239. Killen 2024, 1025 | Aura Jorro, DMic II 239; Killen 2024, 1025 | Genitive singular re-ko-no-jo heads the large flock ledger KN C(2) 912 and appears erased on the verso of C(2) 917 (⟦re-ko-no-jo , po⟧), establishing a thematic -os stem, the name of one prominent Knossian livestock supervisor over thousands of animals. |
+| Linear B, Pylos | re-ḳọ-no | held | KN C(2) 917.1, DAMOS 848. PY Un 853.2, DAMOS 5013. PTT3 249. DMic II 239; DMic Supl. 2020, 310–311 (citing Bendall, Colloquium Romanum 99) | Melena and Firth, PTT3; DMic Supl. 2020, 310–311 | On PY Un 853.2 (po-se-da-o-ne⌞ ⌟re-ḳọ-no 6), the medial sign is damaged (earlier printed re-\[•\]-no), though Melena and Firth and Aura Jorro (DMic Supl. 2020, pp. 310–311) permit re-ḳọ-no as a reading. Damage to the second sign and the quantified commodity slot after Poseidon leave cross-site identification open. |
+| Greek | λέγνον | weak | KN C(2) 917.1, DAMOS 848. Pollux 7.62; Hesychius. Beekes, EDG 841. DMic II 239. Killen 2024, 1025 | di Mino | Greek λέγνον ('colored garment border', tagged 'PG?' by Beekes, EDG 841) agrees with the spelling re-ko-no but is an unattested personal-name base with no semantic fit; Aura Jorro and Killen (2024, 1025) offer no Greek interpretation. |
 
 ## Attestations (DAMOS)
 

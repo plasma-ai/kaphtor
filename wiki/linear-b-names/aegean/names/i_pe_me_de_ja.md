@@ -5,13 +5,13 @@ desc: "Linear B divine name at Pylos: Iphimedeia. Aegean, Probable."
 tags: ["linear-b-names", "aegean", "theonym"]
 kind: "lb_name"
 form: "i-pe-me-de-ja"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "PROBABLE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # i-pe-me-de-ja
@@ -69,7 +69,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. i-pe-me-de-ja; Vol. I, p. 282; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. i-pe-me-de-ja; Vol. I, p. 282; apparatus: aegean |
 | Killen 2024 | Glossary, p. 963 |
 | Ventris & Chadwick 1956 | p. 105, IV.4 Names exactly paralleled in Homer |
 | Literature | Killen 2024:311, 963; DMic I |

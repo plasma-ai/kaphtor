@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/unanalyzed/names/m/me_ta_pa_de
 title: "me-ta-pa-de"
-desc: "Linear B place name at Pylos. Unanalyzed; No Greek etymology."
+desc: "Linear B place name at Pylos (Hedged Greek: Μέταπα, Κόκκλος). Unanalyzed."
 tags: ["linear-b-names", "unanalyzed", "place-name"]
 kind: "lb_name"
 form: "me-ta-pa-de"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
-greek_certainty: "none"
+greek_certainty: "hedged"
 substantive: false
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:45Z
 ---
 
 # me-ta-pa-de
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Place name (No Greek etymology) · `𐀕𐀲𐀞𐀆`.
+Place name (Hedged Greek: Μέταπα, Κόκκλος, Μέτανα, Μετάνα) · `𐀕𐀲𐀞𐀆`.
 
 | Field | Value |
 |---|---|
@@ -30,7 +30,8 @@ Place name (No Greek etymology) · `𐀕𐀲𐀞𐀆`.
 | Linear B script | `𐀕𐀲𐀞𐀆` |
 | Language layer | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] |
 | Standing | Unanalyzed |
-| Greek certainty | No Greek etymology |
+| Greek certainty | Hedged Greek |
+| Greek candidates | Μέταπα, Κόκκλος, Μέτανα, Μετάνα, Μετακός, άγελ, άνδρ, τός |
 | Consonantal skeleton | `m-t-p-d` |
 
 ## Attestations (DAMOS)

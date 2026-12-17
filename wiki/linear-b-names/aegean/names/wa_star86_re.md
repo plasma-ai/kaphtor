@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Knossos: Knossian shepherd personal name c
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "wa-*86-re"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
 greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # wa-*86-re
@@ -48,7 +48,7 @@ Hand 117 shepherd bearing undeciphered AB86 with no established Greek etymology 
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Aegean | me-\*86-ta / u-ra-\*86 | control | KN Dc 1117.B, DAMOS 1024; cf. KN Ce 61.2, PY Na 466, Na 1039, Na 1086, Ua 1586.a, DAMOS 58, 4818, 4871, 4878, 6094. DMic II 411–412. Judson 2020, 148–150, 303. Godart & Sacconi 2024, 289–290 | Judson 2020; Godart & Sacconi 2024 | Hand 117 records wa-\*86-re at ku-ta-to under collector da-mi-ni-jo on Dc 1117.B, one of just two Knossian occurrences of \*86 beside Hand 124-B's me-\*86-ta on Ce 61.2 (plus Pylian toponym u-ra-\*86). Inherited from Linear A AB86 and Cretan Hieroglyphic 040 without any spelling alternation, \*86 keeps both its consonant and vowel unknown. |
+| Aegean | me-\*86-ta / u-ra-\*86 | control | KN Dc 1117.B, DAMOS 1024; cf. KN Ce 61.2, PY Na 466, Na 1039, Na 1086, Ua 1586.a, DAMOS 58, 4818, 4871, 4878, 6094. DMic II 411–412. Judson 2020, 148–150, 303. Godart & Sacconi 2024, 289–290 | Judson 2020; Godart & Sacconi 2024 | Hand 117 records wa-\*86-re at ku-ta-to under collector da-mi-ni-jo on Dc 1117.B, one of just two Knossian occurrences of \*86 beside Hand 124-B's me-\*86-ta on Ce 61.2 (plus Pylian toponym u-ra-\*86). Inherited from Linear A AB86 and Cretan Hieroglyphic 040 without any spelling alternation, \*86 remains unknown in both its consonant and its vowel. |
 | Greek proposal | /Wādualēs/ or /Hwāduarēs/ (wa-dwa-re) | weak | KN Dc 1117.B, DAMOS 1024. Melena, EM 51 (1983), 261 and Risch, Tractata Myc. 297 apud DMic II 411–412 n. 1. Judson 2020, 149 n. 598. Killen 2024, 1048 | Melena and Risch via DMic; critiqued by Judson 2020 | Rival: reading \*86 as dwa, Melena (1983, 261) and Risch interpreted wa-dwa-re as a Greek s-stem compound /Hwādu-arēs/ or /Wādualēs/ (comparing Knossian wa-du- names and ἡδύς 'sweet'). Judson (2020, 149 n. 598) finds comparisons with wa-du- and me-ḍu\[ inadequate to establish dwa, and Killen (2024, 1048) offers no Greek gloss. |
 
 ## Attestations (DAMOS)

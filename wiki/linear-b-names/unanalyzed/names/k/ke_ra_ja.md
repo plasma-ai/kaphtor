@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:44Z
 ---
 
 # ke-ra-ja
@@ -59,6 +59,8 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. ke-ra-ja; Vol. I, p. 344 |
 | Killen 2024 | Glossary, p. 972 |
+| Literature | DMic I, p. 344 (s.v. ke-ra-ja); Killen 2024 (Docs.³), p. 972 (s.v. ke-ra-ja) |
 
 <!-- END kaphtor:record -->

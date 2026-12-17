@@ -5,7 +5,7 @@ desc: "Personal names and toponyms on the Knossos Da–Dg flock records (Ilievsk
 tags: ["linear-b-names", "stratum"]
 kind: "lb_guide"
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:02:17Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # Knossos Da–Dg shepherds
@@ -22,14 +22,14 @@ Personal names and toponyms on the Knossos Da–Dg flock records (Ilievski 1992;
 |---|---|
 | Names | 279 |
 | Zero-Greek floor (`none`) | 92 (33.0%) |
-| Without body Greek (`none` + footnote) | 155 (55.6%) |
-| Layers | Unanalyzed 193, Aegean 53, Mycenaean Greek 27, Anatolian 4, Egyptian 1, Cypriot 1 |
+| Without body Greek (`none` + footnote) | 156 (55.9%) |
+| Layers | Unanalyzed 187, Aegean 61, Mycenaean Greek 25, Anatolian 4, Egyptian 1, Cypriot 1 |
 
 ## Names in this stratum
 
 | Name | Proposal or Greek comparison | Layer | Greek certainty | Freq |
 |---|---|---|---|---|
-| [[wiki/linear-b-names/unanalyzed/names/a/a3_ke_wa_ta\|a3-ke-wa-ta]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 1 |
+| [[wiki/linear-b-names/mycenaean-greek/names/a3_ke_wa_ta\|a3-ke-wa-ta]] | Greek personal name \*Aigewātās (variant of a3-ke-wa-to / a3-ki-wa-to; beside a-ke-wa-ta / a-ki-wa-ta) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | No Greek etymology | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/a/a3_ke_wa_to\|a3-ke-wa-to]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 2 |
 | [[wiki/linear-b-names/egyptian/names/a3_ku_pi_ti_jo\|a3-ku-pi-ti-jo]] | Aiguptios (Egyptian; &lt; Eg. ḥwt-kꜣ-ptḥ 'Memphis' via Greek Aigyptos) | [[wiki/linear-b-names/egyptian/_index\|Egyptian]] | Unhedged Greek | 1 |
 | [[wiki/linear-b-names/mycenaean-greek/names/a3_ta_ro_we\|a3-ta-ro-we]] | Αἰθαλόεις | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | 3 |
@@ -42,7 +42,7 @@ Personal names and toponyms on the Knossos Da–Dg flock records (Ilievski 1992;
 | [[wiki/linear-b-names/unanalyzed/names/a/a_ke_e_to\|a-ke-e-to]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_ke_u\|a-ke-u]] | Ἀλκεύς, Αγκέος, Αλκέος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 3 |
 | [[wiki/linear-b-names/mycenaean-greek/names/a_ko_mo_ni_jo\|a-ko-mo-ni-jo]] | Ἄκμων, Ἀκμονίδης, Αγμόνιος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | 3 |
-| [[wiki/linear-b-names/mycenaean-greek/names/a_ko_ro_qo_ro\|a-ko-ro-qo-ro]] |  | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | 1 |
+| [[wiki/linear-b-names/mycenaean-greek/names/a_ko_ro_qo_ro\|a-ko-ro-qo-ro]] | βόλλο, ἀγέλος, ἀγρός | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_ku_di_ri_jo\|a-ku-di-ri-jo]] | Αγγι, Αγχ, Αγχόδριος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 2 |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_me_a\|a-me-a]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 2 |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_na_ki_ti\|a-na-ki-ti]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | 1 |
@@ -79,7 +79,7 @@ Personal names and toponyms on the Knossos Da–Dg flock records (Ilievski 1992;
 | [[wiki/linear-b-names/unanalyzed/names/d/da_ra_mu_ro\|da-ra-mu-ro]] | δρασμ, υλος, Γλαμυλος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 1 |
 | [[wiki/linear-b-names/aegean/names/da_star22_to\|da-\*22-to]] | Pre-Greek Cretan toponym (\*Λάβινθος per Melena 1987:229, or -t(h)o-) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | 36 |
 | [[wiki/linear-b-names/aegean/names/da_star83_ja\|da-\*83-ja]] | Cretan Pre-Greek sanctuary and district toponym with undeciphered \*83 (KN Db 1086.B, Fh 365.a, Fh 9067; allative da-\*83-ja-de, ethnic da-\*83-jo) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | 2 |
-| [[wiki/linear-b-names/mycenaean-greek/names/da_star83_jo\|da-\*83-jo]] | δέσμοι | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | 3 |
+| [[wiki/linear-b-names/aegean/names/da_star83_jo\|da-\*83-jo]] | Knossian personal name/ethnic containing undeciphered \*83 paired with the toponym da-\*83-ja (not Greek 'δέσμοι') | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | 3 |
 | [[wiki/linear-b-names/unanalyzed/names/d/da_ta_ja_ro\|da-ta-ja-ro]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/d/da_wi\|da-wi]] | Δάγες | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/d/da_wo\|da-wo]] | ΔάFος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 44 |
@@ -89,7 +89,7 @@ Personal names and toponyms on the Knossos Da–Dg flock records (Ilievski 1992;
 | [[wiki/linear-b-names/unanalyzed/names/d/di_ro\|di-ro]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 4 |
 | [[wiki/linear-b-names/unanalyzed/names/d/do_ti_ja\|do-ti-ja]] | Δώτιον, πεδίον, Δοτιά | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 28 |
 | [[wiki/linear-b-names/unanalyzed/names/d/du_ni\|du-ni]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 2 |
-| [[wiki/linear-b-names/unanalyzed/names/d/du_pu2_ra_zo\|du-pu2-ra-zo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 2 |
+| [[wiki/linear-b-names/unanalyzed/names/d/du_pu2_ra_zo\|du-pu2-ra-zo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | 2 |
 | [[wiki/linear-b-names/mycenaean-greek/names/du_ri\|du-ri]] | Δύρις | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/d/du_ta_so\|du-ta-so]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/e/e_ke_me_de\|e-ke-me-de]] | χεμήδης, μήδεα, χεμήδα | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 4 |
@@ -126,7 +126,7 @@ Personal names and toponyms on the Knossos Da–Dg flock records (Ilievski 1992;
 | [[wiki/linear-b-names/aegean/names/ke_star83_star18\|ke-\*83-\*18]] | Knossian shepherd personal name containing two undeciphered signs \*83 and \*18 (KN Dd 1425.B, DAMOS 1298, Hand 117) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/k/ke_ti_ro\|ke-ti-ro]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | 4 |
 | [[wiki/linear-b-names/unanalyzed/names/k/ke_to\|ke-to]] | Γείτων, Κέντρο, Κήτος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 5 |
-| [[wiki/linear-b-names/unanalyzed/names/k/ki_mu_ko\|ki-mu-ko]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 1 |
+| [[wiki/linear-b-names/aegean/names/ki_mu_ko\|ki-mu-ko]] | Knossian Hand 117 shepherd name forming a Pre-Hellenic -u → -o thematization pair with ki-mu-ku (KN De 1085.b, DAMOS 992) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/k/ki_mu_ku\|ki-mu-ku]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 1 |
 | [[wiki/linear-b-names/aegean/names/ki_ri_ne_to\|ki-ri-ne-to]] | Knossian Pre-Greek -ne-to shepherd name pairing with te-ki-ri-ne-to and ki-ta-ne-to (KN Dg 1248.B, DAMOS 1153) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/k/ki_sa_nu_mo\|ki-sa-nu-mo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 1 |
@@ -222,10 +222,10 @@ Personal names and toponyms on the Knossos Da–Dg flock records (Ilievski 1992;
 | [[wiki/linear-b-names/aegean/names/ra_wi_zo\|ra-wi-zo]] | Knossian Pre-Greek -zo/-σσός shepherd personal name (Hand 117, at tu-ri-so) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/r/re_me_to\|re-me-to]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 2 |
 | [[wiki/linear-b-names/unanalyzed/names/r/ri_jo\|ri-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | 13 |
-| [[wiki/linear-b-names/unanalyzed/names/r/ri_jo_no\|ri-jo-no]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 28 |
+| [[wiki/linear-b-names/aegean/names/ri_jo_no\|ri-jo-no]] | Major central Cretan Pre-Greek toponym forming triad with ri-u-no and ri-\*65-no (28 KN occ., Wilson Group II) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | 28 |
 | [[wiki/linear-b-names/aegean/names/ri_ma_zo\|ri-ma-zo]] | Knossian Pre-Greek -zo shepherd personal name (Hand 117, at tu-ni-ja) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | 1 |
 | [[wiki/linear-b-names/aegean/names/ri_wi_so\|ri-wi-so]] | Pre-Greek -ssos Knossos personal name (KN Dv 1111, Dv 1114, Ga 419) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | 3 |
-| [[wiki/linear-b-names/aegean/names/ru_ki_so\|ru-ki-so]] | Cretan Pre-Greek -so toponym alternating with ru-ki-to (KN Db 1297.B, DAMOS 1196, Hand 117; scribal-error rival ru-ki-&lt;to&gt; noted) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | 1 |
+| [[wiki/linear-b-names/aegean/names/ru_ki_so\|ru-ki-so]] | Cretan Pre-Greek -so toponym alternating with ru-ki-to (KN Db 1297.B, DAMOS 1196, Hand 117; scribal-error rival ru-ki-⟨to⟩ noted) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | 1 |
 | [[wiki/linear-b-names/aegean/names/ru_ki_to\|ru-ki-to]] | Lyktos / Lykastos (\*Λύκι(σ)τος—Pre-Greek Cretan -to toponym) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Hedged Greek | 37 |
 | [[wiki/linear-b-names/unanalyzed/names/r/ru_ma_no\|ru-ma-no]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | 1 |
 | [[wiki/linear-b-names/aegean/names/ru_na_mo\|ru-na-mo]] | Knossian Hand 117 Pre-Greek -mo shepherd name in internal triad ru-na / ru-na-so / ru-na-mo (KN Da 1098.B, Da 1277) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Footnote only | 2 |
@@ -235,7 +235,7 @@ Personal names and toponyms on the Knossos Da–Dg flock records (Ilievski 1992;
 | [[wiki/linear-b-names/unanalyzed/names/s/sa_ma_ri_jo\|sa-ma-ri-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 2 |
 | [[wiki/linear-b-names/unanalyzed/names/s/sa_nu_we_ta\|sa-nu-we-ta]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 1 |
 | [[wiki/linear-b-names/aegean/names/sa_sa_jo\|sa-sa-jo]] | Pre-Greek reduplicated personal name (\*Σασαῖος, cf. Σάσανδα and Knossian sa-sa-wo) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Footnote only | 1 |
-| [[wiki/linear-b-names/unanalyzed/names/s/sa_ze_ro\|sa-ze-ro]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 1 |
+| [[wiki/linear-b-names/aegean/names/sa_ze_ro\|sa-ze-ro]] | Knossian Hand 117 Pre-Greek shepherd name in triad with sa-zo and sa-za-ro (KN Db 1262+, DAMOS 1161) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/s/se_do\|se-do]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 1 |
 | [[wiki/linear-b-names/aegean/names/se_me_tu_ro\|se-me-tu-ro]] | Knossian Pre-Greek shepherd name (Hand 117; cf. Knossian pi-ja-se-me) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Footnote only | 1 |
 | [[wiki/linear-b-names/aegean/names/se_to_i_ja\|se-to-i-ja]] | Minoan Cretan toponym (exact Linear A SE-TO-I-JA) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Hedged Greek | 17 |
@@ -244,14 +244,14 @@ Personal names and toponyms on the Knossos Da–Dg flock records (Ilievski 1992;
 | [[wiki/linear-b-names/aegean/names/si_ni_to\|si-ni-to]] | Knossian Hand 117 Pre-Greek -to shepherd personal name (KN Dg 1280.B, DAMOS 1179) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/s/si_ra_ko\|si-ra-ko]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 3 |
 | [[wiki/linear-b-names/unanalyzed/names/s/si_ta_ro\|si-ta-ro]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 3 |
-| [[wiki/linear-b-names/mycenaean-greek/names/star34_zo\|\*34-zo]] | Λύσσος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | 1 |
+| [[wiki/linear-b-names/aegean/names/star34_zo\|\*34-zo]] | Knossian personal name combining undeciphered \*34 with Pre-Greek -zo suffix | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Unhedged Greek | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/star/star49_wo\|\*49-wo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 1 |
 | [[wiki/linear-b-names/aegean/names/star56_du_nu_ka\|\*56-du-nu-ka]] | Knossian D-series shepherd name containing Linear A–inherited AB56 (KN Da 1132.b at do-ti-ja, Da 1191.B at ra-to) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | 2 |
 | [[wiki/linear-b-names/aegean/names/star56_ko_we\|\*56-ko-we]] | Major west-central Cretan Pre-Greek -es- toponym containing Linear A–inherited AB56 (ethnic \*56-ko-we-i-jo / -ja; stirrup jars TI Z 27, KN Z 1718) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | 27 |
 | [[wiki/linear-b-names/aegean/names/star56_ri_to\|\*56-ri-to]] | Minoan -to MN containing undeciphered \*56 (KN Db 1423, Xe 6020) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | 2 |
 | [[wiki/linear-b-names/unanalyzed/names/s/su_di_ni_ko\|su-di-ni-ko]] | Σύδνικος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 1 |
 | [[wiki/linear-b-names/aegean/names/su_ki_ri_ta\|su-ki-ri-ta]] | Sybrita / Sygrita (Σύβριτα; exact Linear A SU-KI-RI-TA) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Hedged Greek | 6 |
-| [[wiki/linear-b-names/unanalyzed/names/s/su_po\|su-po]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 1 |
+| [[wiki/linear-b-names/aegean/names/su_po\|su-po]] | Knossian Hand 117 shepherd name forming a three-link Cretan -u → -o chain: Linear A SU-PU₂ → Knossos u-stem gen. su-pu-wo → thematized su-po (Melena 2014:121 n. 164) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | 1 |
 | [[wiki/linear-b-names/aegean/names/su_ri_mo\|su-ri-mo]] | Pre-Greek central Cretan -mo toponym (Wilson Group III; ethnic su-ri-mi-jo) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Footnote only | 27 |
 | [[wiki/linear-b-names/unanalyzed/names/s/su_ru_so\|su-ru-so]] | \*Ṣurru-s(s)o-s? | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/s/su_se\|su-se]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 1 |
@@ -279,7 +279,7 @@ Personal names and toponyms on the Knossos Da–Dg flock records (Ilievski 1992;
 | [[wiki/linear-b-names/unanalyzed/names/t/to_tu_no\|to-tu-no]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 7 |
 | [[wiki/linear-b-names/aegean/names/tu_ma_da_ro\|tu-ma-da-ro]] | Knossian Pre-Greek -da-ro shepherd name pairing with tu-\*56-da-ro and tu-da-ra (KN Db 1368.B, DAMOS 1255, Hand 117) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/t/tu_ni_ja\|tu-ni-ja]] | Ἐλτυνία, Ελτυνία | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 23 |
-| [[wiki/linear-b-names/mycenaean-greek/names/tu_qa_ni_ja_so\|tu-qa-ni-ja-so]] | πανέαι | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | 2 |
+| [[wiki/linear-b-names/aegean/names/tu_qa_ni_ja_so\|tu-qa-ni-ja-so]] | Knossian Pre-Greek -σσος name/toponym | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Unhedged Greek | 2 |
 | [[wiki/linear-b-names/unanalyzed/names/t/tu_ri_so\|tu-ri-so]] | Τυλισός | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 8 |
 | [[wiki/linear-b-names/aegean/names/tu_star56_da_ro\|tu-\*56-da-ro]] | Knossian Pre-Greek -da-ro shepherd name with AB56 pairing directly with tu-ma-da-ro and tu-da-ra (KN Dc 1370.b, DAMOS 1257) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/u/u_ra_jo\|u-ra-jo]] | Ὑλαῖος, ὕλη, Υλαῖος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 5 |
@@ -287,7 +287,7 @@ Personal names and toponyms on the Knossos Da–Dg flock records (Ilievski 1992;
 | [[wiki/linear-b-names/unanalyzed/names/u/u_ro2\|u-ro2]] | Υλλος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/u/u_star56\|u-\*56]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/u/u_ta_jo\|u-ta-jo]] | Υρταίος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 23 |
-| [[wiki/linear-b-names/unanalyzed/names/u/u_ta_no\|u-ta-no]] | Ἴτανος, Τάνος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 18 |
+| [[wiki/linear-b-names/aegean/names/u_ta_no\|u-ta-no]] | Central Cretan Pre-Greek toponym (Wilson Group III; parent of the ethnic u-ta-ni-jo) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Hedged Greek | 18 |
 | [[wiki/linear-b-names/unanalyzed/names/u/u_wa_ta\|u-wa-ta]] | Ὑᾶται, Ὑάντες, Υάτος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 2 |
 | [[wiki/linear-b-names/unanalyzed/names/w/wa_du_ka_sa_ro\|wa-du-ka-sa-ro]] | \*Αγέλαος, \*Αμφίαλος, \*Αμφίδωρος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 1 |
 | [[wiki/linear-b-names/anatolian/names/wa_du_na_ro\|wa-du-na-ro]] | Anatolian-like Knossos personal name | [[wiki/linear-b-names/anatolian/_index\|Anatolian]] | Hedged Greek | 4 |

@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/unanalyzed/names/d/du_pu2_so
 title: "du-pu2-so"
-desc: "Linear B male personal name at Knossos. Unanalyzed; No Greek etymology."
+desc: "Linear B male personal name at Knossos. Unanalyzed; Footnote only."
 tags: ["linear-b-names", "unanalyzed", "personal-name"]
 kind: "lb_name"
 form: "du-pu2-so"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
-greek_certainty: "none"
+greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:41Z
 ---
 
 # du-pu2-so
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (No Greek etymology) · `𐀉𐁆𐀰`.
+Male personal name (Footnote only) · `𐀉𐁆𐀰`.
 
 | Field | Value |
 |---|---|
@@ -31,7 +31,8 @@ Male personal name (No Greek etymology) · `𐀉𐁆𐀰`.
 | Linear B script | `𐀉𐁆𐀰` |
 | Language layer | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] |
 | Standing | Unanalyzed |
-| Greek certainty | No Greek etymology |
+| Greek certainty | Footnote only |
+| Greek candidates | Δίφους, Δυσφοδίασσων, Δυσφοσός, Δύφους, δός, φυσάσις |
 | Consonantal skeleton | `d-p-s` |
 
 ## Compared forms
@@ -57,6 +58,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. du-pu-so; Vol. I, p. 197 |
 | Killen 2024 | Glossary, p. 949 |
 | linearb.xyz | Chadwick & Ventris 1973 |
 

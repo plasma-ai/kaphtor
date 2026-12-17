@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:39Z
 ---
 
 # pa-i-ti-ja
@@ -44,7 +44,7 @@ Female personal name (Unhedged Greek) · `𐀞𐀂𐀴𐀊`.
 | Tablet series | Ak(3), Ap(1), Dp, E, Ga(5), Lc(1), Le, Og(1), X |
 | Administrative domains | fragment unknown, landholding, livestock, personnel, spices aromatics, textile, wool textile |
 | Scribal hands | H102a, H103, H117, H221 |
-| Tablets | KN Ak(3) 828.1, KN Ap(1) 639\[+\]5864.14, KN $Dp 1061.1, KN E 777.3, KN Ga(5) 1536+5776.1, KN Lc(1) 546.1, KN Le 641+$frr..2, KN Og(1) 180.1, KN X 7554.1 |
+| Tablets | KN Ak(3) 828.1, KN Ap(1) 639\[+\]5864.14, KN $Dp 1061.1, KN E 777.3, KN Ga(5) 1536+5776.1, KN Lc(1) 546.1, KN Le 641+$frr.2, KN Og(1) 180.1, KN X 7554.1 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

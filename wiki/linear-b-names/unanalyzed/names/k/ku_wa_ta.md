@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ku-wa-ta
@@ -34,15 +34,14 @@ Male personal name (Footnote only) · `𐀓𐀷𐀲`.
 | Greek certainty | Footnote only |
 | Greek candidates | Κωστάς |
 | Consonantal skeleton | `k-w-t` |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_ta_anthroponym\|Pre-Greek -ta anthroponyms]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_ta_anthroponym\|Aegean -ta anthroponyms]] |
 
 ## Compared forms
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Greek | Κοάτᾱς | speculative | KN Ws &lt;8754&gt;.β, DAMOS 3253; cf. KN Bk 5172.2, DAMOS 1681. DMic I 416 n. 2; DMic Supl. 2020, 199; Killen 2024, 984 | Milani, RIL 103, 1969, 643 via DMic I 416 n. 2 | Rival: Milani (RIL 103, 1969, 643, via DMic I 416 n. 2; misread Κωστάς in OCR) reads Κοάτᾱς (implying lost intervocalic digamma from \*Kowātās). Nodule KN Ws &lt;8754&gt; records ku-wa-ta opposite o-pi a-nu-wi-ko without fixing a Greek gloss, while the KT VI editors (p. 35, cited in DMic Supl. 2020, 199) note \[•\]-wa-ta on KN Bk 5172.2 as a possible second witness. |
-| Mycenaean Greek / Pre-Greek or Anatolian loanword | ku-wa-no (κύανος) | control | KN Ws &lt;8754&gt;.β, DAMOS 3253; PY Ta 642.1, Ta 714.1, DAMOS 4973, 4980; MY Oi 703.2, DAMOS 5611. Killen 2024, 984; Beekes 2010, 793 s.v. κύανος; Jiménez Delgado 2024, 444 | Project comparison; Jiménez Delgado 2024, 444 | Opening ku-wa- echoes Mycenaean ku-wa-no 'blue glass paste, smalt' (κύανος, a Pre-Greek or Anatolian loanword, Beekes 2010, 793). Greek attests no derivative \*kuanātās, and the extant Linear A corpus lacks KU-WA-TA, while Jiménez Delgado (2024, 444) places ku-wa-ta inside the Knossian Pre-Greek -ta series. |
-| Luwian / Anatolian | Kuwatalla / k(u)w(ay)ata- | weak | KN Ws &lt;8754&gt;.β, DAMOS 3253. KUB 32.9+, KUB 35.23, KBo 4.14 iii 42 apud Melchert 1993, 118–119; Melchert 2001; cf. LAMAN no. 2247 Kuwa (NH 659); Hurrian Kupata, Monti 2017, 402 | Project comparison | Cuneiform Luwian attests feminine ritual practitioner Kuwatalla and verbal stem k(u)w(ay)ata- 'be an object of fear, respect' (Melchert 1993, 118–119), beside Anatolian Kuwa (NH 659) and Hurrian Kupata (Monti 2017, 402). Anatolian -watta/-wati is primarily toponymic or feminine, whereas KN Ws &lt;8754&gt; records a probable Cretan man's name (and automated Egyptian gwꜣ.t/kꜣ.w.t, PNM v6, are Middle Kingdom women's names). |
+| Greek | Κοάτᾱς | speculative | KN Ws &lt;8754&gt;.β, DAMOS 3253; cf. KN Bk 5172.2, DAMOS 1681. DMic I 416 n. 2; DMic Supl. 2020, 199; Killen 2024, 984 | Milani, RIL 103, 1969, 643 via DMic I 416 n. 2 | Rival: Milani (RIL 103, 1969, 643, via DMic I 416 n. 2) reads Κοάτᾱς (implying lost intervocalic digamma from \*Kowātās). Nodule KN Ws &lt;8754&gt; records ku-wa-ta opposite o-pi a-nu-wi-ko without fixing a Greek gloss, while the KT VI editors (p. 35, cited in DMic Supl. 2020, 199) note \[•\]-wa-ta on KN Bk 5172.2 as a possible second witness. |
+| Mycenaean Greek / Pre-Greek or Anatolian loanword | ku-wa-no (κύανος) | control | KN Ws &lt;8754&gt;.β, DAMOS 3253; PY Ta 642.1, Ta 714.1, DAMOS 4973, 4980; MY Oi 703.2, DAMOS 5611. Killen 2024, 984; Beekes 2010, 793 s.v. κύανος; Jiménez Delgado 2024, 444 | di Mino (corpus evaluation); Jiménez Delgado 2024, 444 | Opening ku-wa- echoes Mycenaean ku-wa-no 'blue glass paste, smalt' (κύανος, a Pre-Greek or Anatolian loanword, Beekes 2010, 793). Greek attests no derivative \*kuanātās, and the extant Linear A corpus lacks KU-WA-TA, while Jiménez Delgado (2024, 444) places ku-wa-ta inside the Knossian Pre-Greek -ta series. |
 
 ## Attestations (DAMOS)
 

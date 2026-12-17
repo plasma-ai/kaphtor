@@ -3,7 +3,7 @@ name: wiki/linear-b-names/mycenaean-greek/names
 title: "Mycenaean Greek names"
 desc: "Active intact Mycenaean Greek Linear B names, one page each."
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:02:17Z
+updated: 2026-12-18T02:54:55Z
 ---
 
 # Mycenaean Greek names
@@ -12,11 +12,23 @@ updated: 2026-12-13T14:02:17Z
 
 [[wiki/linear-b-names/mycenaean-greek/names/a2_pa_a2_de|a2_pa_a2_de]]: Linear B place name at Thebes (Unhedged Greek: φαίηθα, Αφαία). Mycenaean Greek.
 
+[[wiki/linear-b-names/mycenaean-greek/names/a3_ke_ta|a3_ke_ta]]: Linear B male personal name at Knossos: Greek masculine personal name compound in αἰγ-, queried as…. Mycenaean Greek, Candidate.
+
+[[wiki/linear-b-names/mycenaean-greek/names/a3_ke_wa_ta|a3_ke_wa_ta]]: Linear B male personal name at Knossos: Greek personal name *Aigewātās. Mycenaean Greek, Candidate.
+
 [[wiki/linear-b-names/mycenaean-greek/names/a3_ki_e_we|a3_ki_e_we]]: Linear B male personal name at Pylos (Unhedged Greek: Αἰγιεύς, Αἴγιον). Mycenaean Greek.
+
+[[wiki/linear-b-names/mycenaean-greek/names/a3_ki_po|a3_ki_po]]: Linear B male personal name at Knossos: Greek compound personal name *Αἰγίπους. Mycenaean Greek, Probable.
+
+[[wiki/linear-b-names/mycenaean-greek/names/a3_ki_po_de|a3_ki_po_de]]: Linear B place name at Pylos: Greek compound toponym *Αἰγιπόδει / *Αἰγίποδες. Mycenaean Greek, Probable.
 
 [[wiki/linear-b-names/mycenaean-greek/names/a3_ki_si_jo|a3_ki_si_jo]]: Linear B male personal name at Knossos: *Aigisios / *Aigisiōn. Mycenaean Greek, Probable.
 
+[[wiki/linear-b-names/mycenaean-greek/names/a3_ki_wa_to|a3_ki_wa_to]]: Linear B male personal name at Knossos: Greek compound personal name *Αἰγίϝαστος. Mycenaean Greek, Candidate.
+
 [[wiki/linear-b-names/mycenaean-greek/names/a3_nu_me_no|a3_nu_me_no]]: Linear B male personal name at Pylos (Unhedged Greek: αἴνυμοι). Mycenaean Greek.
+
+[[wiki/linear-b-names/mycenaean-greek/names/a3_ta_jo|a3_ta_jo]]: Linear B male personal name at Knossos: Greek masculine personal name *Αἰθαῖος. Mycenaean Greek, Candidate.
 
 [[wiki/linear-b-names/mycenaean-greek/names/a3_ta_ro|a3_ta_ro]]: Linear B male personal name at Pylos (Unhedged Greek: Αἴθαλος). Mycenaean Greek.
 
@@ -27,6 +39,10 @@ updated: 2026-12-13T14:02:17Z
 [[wiki/linear-b-names/mycenaean-greek/names/a3_ti_jo_qo|a3_ti_jo_qo]]: Linear B male personal name at Pylos (Unhedged Greek: Αἰθίοπες). Mycenaean Greek.
 
 [[wiki/linear-b-names/mycenaean-greek/names/a3_wo_ro|a3_wo_ro]]: Linear B ox name at Knossos (Unhedged Greek: αἰόλος). Mycenaean Greek.
+
+[[wiki/linear-b-names/mycenaean-greek/names/a_e_ri_qe|a_e_ri_qe]]: Linear B male personal name: Greek man's personal name *Āheris. Mycenaean Greek, Candidate.
+
+[[wiki/linear-b-names/mycenaean-greek/names/a_ka_i_je_ja|a_ka_i_je_ja]]: Linear B female personal name at Thebes: Greek feminine -e-ja derivative of personal name a-ka-i-jo. Mycenaean Greek, Candidate.
 
 [[wiki/linear-b-names/mycenaean-greek/names/a_ka_sa_no|a_ka_sa_no]]: Linear B male personal name at Pylos (Unhedged Greek: Ἀλχσήνορ, Αλέξανω). Mycenaean Greek.
 
@@ -44,9 +60,9 @@ updated: 2026-12-13T14:02:17Z
 
 [[wiki/linear-b-names/mycenaean-greek/names/a_ko_ro_da_mo|a_ko_ro_da_mo]]: Linear B male personal name at Thebes: Akrodāmos. Mycenaean Greek, Confirmed.
 
-[[wiki/linear-b-names/mycenaean-greek/names/a_ko_ro_qa_ro|a_ko_ro_qa_ro]]: Linear B male personal name (Unhedged Greek: βόλλο, ἀγέλος). Mycenaean Greek.
+[[wiki/linear-b-names/mycenaean-greek/names/a_ko_ro_da_mo_jo|a_ko_ro_da_mo_jo]]: Linear B male personal name at Knossos: Greek genitive singular -oio of confirmed compound personal…. Mycenaean Greek, Confirmed.
 
-[[wiki/linear-b-names/mycenaean-greek/names/a_ko_ro_qo_ro|a_ko_ro_qo_ro]]: Linear B male personal name at Knossos. Mycenaean Greek; Unhedged Greek.
+[[wiki/linear-b-names/mycenaean-greek/names/a_ko_ro_qo_ro|a_ko_ro_qo_ro]]: Linear B male personal name at Knossos (Unhedged Greek: βόλλο, ἀγέλος). Mycenaean Greek.
 
 [[wiki/linear-b-names/mycenaean-greek/names/a_ko_te_u|a_ko_te_u]]: Linear B male personal name at Pylos (Unhedged Greek: Ἀκοντεύς, ἀκοντίζω). Mycenaean Greek.
 
@@ -54,7 +70,9 @@ updated: 2026-12-13T14:02:17Z
 
 [[wiki/linear-b-names/mycenaean-greek/names/a_ma_ru_ta|a_ma_ru_ta]]: Linear B male personal name at Pylos (Unhedged Greek: Ἀμαρυγχεύς, Ἀμαρύνθιος). Mycenaean Greek.
 
-[[wiki/linear-b-names/mycenaean-greek/names/a_ma_ru_to|a_ma_ru_to]]: Linear B personal name at Thebes (Unhedged Greek: Ἀμάρυνθος, Κάρυνθος). Mycenaean Greek.
+[[wiki/linear-b-names/mycenaean-greek/names/a_mi_ni_si_ja|a_mi_ni_si_ja]]: Linear B ethnonym at Knossos: Greek feminine -iā ethnic of confirmed Cretan Pre-Greek…. Mycenaean Greek, Probable.
+
+[[wiki/linear-b-names/mycenaean-greek/names/a_mi_ni_si_jo|a_mi_ni_si_jo]]: Linear B male personal name at Knossos: Greek masculine -ios ethnic. Mycenaean Greek, Probable.
 
 [[wiki/linear-b-names/mycenaean-greek/names/a_mu_ta_wo|a_mu_ta_wo]]: Linear B male personal name at Pylos, Thebes (Unhedged Greek: Ἀμυθάων). Mycenaean Greek.
 
@@ -62,11 +80,15 @@ updated: 2026-12-13T14:02:17Z
 
 [[wiki/linear-b-names/mycenaean-greek/names/a_ne_o|a_ne_o]]: Linear B male personal name at Pylos (Unhedged Greek: Ανέιδων, Ανέιος). Mycenaean Greek.
 
+[[wiki/linear-b-names/mycenaean-greek/names/a_no|a_no]]: Linear B male personal name at Pylos: Greek first element of compound personal name *Ἀνο-δέξιϝος /…. Mycenaean Greek, Candidate.
+
 [[wiki/linear-b-names/mycenaean-greek/names/a_no_me_de|a_no_me_de]]: Linear B male personal name at Pylos (Unhedged Greek: Ἀνδρομήδης, Ανδρομήδης). Mycenaean Greek.
 
 [[wiki/linear-b-names/mycenaean-greek/names/a_pa_re_u_pi|a_pa_re_u_pi]]: Linear B place name at Pylos (Unhedged Greek: Μινάκιος, Ἀφαρεός). Mycenaean Greek.
 
-[[wiki/linear-b-names/mycenaean-greek/names/a_pa_ta_wa_jo|a_pa_ta_wa_jo]]: Linear B place name at Knossos (Unhedged Greek: Ἀπταρα, Ἀπταρταίος). Mycenaean Greek.
+[[wiki/linear-b-names/mycenaean-greek/names/a_pa_ta_wa_ja|a_pa_ta_wa_ja]]: Linear B ethnonym at Knossos: Greek feminine -iā ethnic of the western Cretan Pre-Greek…. Mycenaean Greek, Probable.
+
+[[wiki/linear-b-names/mycenaean-greek/names/a_pa_ta_wa_jo|a_pa_ta_wa_jo]]: Linear B ethnonym at Knossos: Greek masculine -ios ethnic of the western Cretan Pre-Greek…. Mycenaean Greek, Probable.
 
 [[wiki/linear-b-names/mycenaean-greek/names/a_pi_a_zo|a_pi_a_zo]]: Linear B male personal name (Unhedged Greek: Ἀμφίαλος). Mycenaean Greek.
 
@@ -84,6 +106,8 @@ updated: 2026-12-13T14:02:17Z
 
 [[wiki/linear-b-names/mycenaean-greek/names/a_ra_ko|a_ra_ko]]: Linear B male personal name at Knossos (Unhedged Greek: Ἄρακος, Αλαχος). Mycenaean Greek.
 
+[[wiki/linear-b-names/mycenaean-greek/names/a_ra_ko_qe|a_ra_ko_qe]]: Linear B male personal name at Knossos: Greek masculine personal name Arakos. Mycenaean Greek, Probable.
+
 [[wiki/linear-b-names/mycenaean-greek/names/a_re_ka_sa_da_ra|a_re_ka_sa_da_ra]]: Linear B female personal name: Aleksandrā. Mycenaean Greek, Confirmed.
 
 [[wiki/linear-b-names/mycenaean-greek/names/a_re_ku_tu_ru_wo|a_re_ku_tu_ru_wo]]: Linear B male personal name at Pylos (Unhedged Greek: Αλεκτρών, ἀλεκτρών). Mycenaean Greek.
@@ -94,11 +118,15 @@ updated: 2026-12-13T14:02:17Z
 
 [[wiki/linear-b-names/mycenaean-greek/names/a_se_e|a_se_e]]: Linear B place name at Pylos (Unhedged Greek: ἄλσος, Ἀλσέει). Mycenaean Greek.
 
+[[wiki/linear-b-names/mycenaean-greek/names/a_so_qi_je_ja|a_so_qi_je_ja]]: Linear B female personal name at Pylos: Greek feminine -e-ja derivative of personal name a-so-qi-jo. Mycenaean Greek, Candidate.
+
 [[wiki/linear-b-names/mycenaean-greek/names/a_so_qi_jo|a_so_qi_jo]]: Linear B male personal name at Knossos (Unhedged Greek: Ἀσωπός, Ασάκιος). Mycenaean Greek.
 
 [[wiki/linear-b-names/mycenaean-greek/names/a_ta|a_ta]]: Linear B male personal name (Unhedged Greek: Ανάκις, Αντάκις). Mycenaean Greek.
 
 [[wiki/linear-b-names/mycenaean-greek/names/a_ta_na_po_ti_ni_ja|a_ta_na_po_ti_ni_ja]]: Linear B place name at Knossos (Unhedged Greek: πότνι, Ἀθηναίη). Mycenaean Greek.
+
+[[wiki/linear-b-names/mycenaean-greek/names/a_ta_qe|a_ta_qe]]: Linear B male personal name at Knossos: Greek masculine personal name a-ta. Mycenaean Greek, Candidate.
 
 [[wiki/linear-b-names/mycenaean-greek/names/a_ta_ro_we|a_ta_ro_we]]: Linear B male personal name at Pylos (Unhedged Greek: ταλάγενς, χός). Mycenaean Greek.
 
@@ -126,17 +154,21 @@ updated: 2026-12-13T14:02:17Z
 
 [[wiki/linear-b-names/mycenaean-greek/names/au_ke_wa|au_ke_wa]]: Linear B male personal name at Pylos (Unhedged Greek: Αὐγείας, Αὐγέας). Mycenaean Greek.
 
+[[wiki/linear-b-names/mycenaean-greek/names/au_to_a2_ta|au_to_a2_ta]]: Linear B male personal name at Pylos: Greek compound personal name /Auto-han-tās/. Mycenaean Greek, Probable.
+
+[[wiki/linear-b-names/mycenaean-greek/names/au_to_a3_ta|au_to_a3_ta]]: Linear B male personal name at Knossos: Greek compound personal name *Αὐτοαίτᾱς. Mycenaean Greek, Probable.
+
 [[wiki/linear-b-names/mycenaean-greek/names/da_da_re_jo_de|da_da_re_jo_de]]: Linear B place name at Knossos (Unhedged Greek: Δαίδαλος, Δαιδαλείον). Mycenaean Greek.
 
 [[wiki/linear-b-names/mycenaean-greek/names/da_i_qo_ta|da_i_qo_ta]]: Linear B male personal name at Knossos (Unhedged Greek: Δηφώντης, δαί). Mycenaean Greek.
 
-[[wiki/linear-b-names/mycenaean-greek/names/da_star83_jo|da_star83_jo]]: Linear B male personal name at Knossos (Unhedged Greek: δέσμοι). Mycenaean Greek.
+[[wiki/linear-b-names/mycenaean-greek/names/da_te_wa|da_te_wa]]: Linear B male personal name at Knossos: Greek personal name /Daitēwās/. Mycenaean Greek, Candidate.
 
 [[wiki/linear-b-names/mycenaean-greek/names/de_ki_si_wo_jo|de_ki_si_wo_jo]]: Linear B personal name at Pylos. Mycenaean Greek; Unhedged Greek.
 
-[[wiki/linear-b-names/mycenaean-greek/names/de_u_ka_ri_jo|de_u_ka_ri_jo]]: Linear B male personal name at Pylos (Unhedged Greek: Δεκαλίας, Δεκαλίων). Mycenaean Greek.
+[[wiki/linear-b-names/mycenaean-greek/names/de_mi_ni_jo|de_mi_ni_jo]]: Linear B male personal name at Knossos, Pylos: Greek personal name formed on δέμνιον / δέμνια. Mycenaean Greek, Probable.
 
-[[wiki/linear-b-names/mycenaean-greek/names/di_ka_ta_de|di_ka_ta_de]]: Linear B place name at Knossos (Unhedged Greek: Δίκτη, Δίκτα). Mycenaean Greek.
+[[wiki/linear-b-names/mycenaean-greek/names/de_u_ka_ri_jo|de_u_ka_ri_jo]]: Linear B male personal name at Pylos (Unhedged Greek: Δεκαλίας, Δεκαλίων). Mycenaean Greek.
 
 [[wiki/linear-b-names/mycenaean-greek/names/di_ka_ta_jo|di_ka_ta_jo]]: Linear B ethnonym at Knossos (Unhedged Greek: Δίκταίος, Δίκτη). Mycenaean Greek.
 
@@ -144,11 +176,23 @@ updated: 2026-12-13T14:02:17Z
 
 [[wiki/linear-b-names/mycenaean-greek/names/di_wa_jo|di_wa_jo]]: Linear B male personal name at Knossos (Unhedged Greek: Δίγας, Δίγειος). Mycenaean Greek.
 
+[[wiki/linear-b-names/mycenaean-greek/names/di_we|di_we]]: Linear B divine name at Pylos, Knossos and 1 more: Dative singular Διϝεί. Mycenaean Greek, Confirmed.
+
+[[wiki/linear-b-names/mycenaean-greek/names/di_wi_ja|di_wi_ja]]: Linear B divine name at Knossos, Thebes and 1 more: Greek theonym *Διϝία / Δῖα. Mycenaean Greek, Confirmed.
+
+[[wiki/linear-b-names/mycenaean-greek/names/di_wi_ja_ta|di_wi_ja_ta]]: Linear B place name at Pylos: Greek -ātās ethnic *Διϝιᾶται formed on the Greek Diw- stem…. Mycenaean Greek, Probable.
+
 [[wiki/linear-b-names/mycenaean-greek/names/di_wi_je_u|di_wi_je_u]]: Linear B male personal name at Pylos (Unhedged Greek: Διεύς). Mycenaean Greek.
 
 [[wiki/linear-b-names/mycenaean-greek/names/di_wi_je_we|di_wi_je_we]]: Linear B personal name at Pylos. Mycenaean Greek; Unhedged Greek.
 
+[[wiki/linear-b-names/mycenaean-greek/names/di_wi_jo|di_wi_jo]]: Linear B place name at Pylos: Greek sanctuary of Zeus *Δίϝιον / *Δίϝyον. Mycenaean Greek, Confirmed.
+
+[[wiki/linear-b-names/mycenaean-greek/names/di_wo|di_wo]]: Linear B male personal name at Knossos, Pylos: Mycenaean Greek homographs: DN gen. sg. Διϝός. Mycenaean Greek, Confirmed.
+
 [[wiki/linear-b-names/mycenaean-greek/names/di_wo_nu_so|di_wo_nu_so]]: Linear B divine name at Khania, Pylos: Diwonūsos. Mycenaean Greek, Confirmed.
+
+[[wiki/linear-b-names/mycenaean-greek/names/di_wo_nu_so_jo|di_wo_nu_so_jo]]: Linear B divine name at Pylos: Genitive singular /Diwonūsoio/ of the theonym Διόνυσος. Mycenaean Greek, Confirmed.
 
 [[wiki/linear-b-names/mycenaean-greek/names/do_ri_je_we|do_ri_je_we]]: Linear B male personal name at Pylos (Unhedged Greek: Δωριεύς, Δωριέος). Mycenaean Greek.
 
@@ -194,11 +238,21 @@ updated: 2026-12-13T14:02:17Z
 
 [[wiki/linear-b-names/mycenaean-greek/names/e_pi_ja_ta|e_pi_ja_ta]]: Linear B male personal name at Pylos (Unhedged Greek: Ἐπιδάλας, Ἐφιάλτας). Mycenaean Greek.
 
+[[wiki/linear-b-names/mycenaean-greek/names/e_pi_qo_ra|e_pi_qo_ra]]: Linear B place name (Unhedged Greek: Ἐπιπολαί). Mycenaean Greek.
+
 [[wiki/linear-b-names/mycenaean-greek/names/e_po_wi_ja|e_po_wi_ja]]: Linear B place name at Pylos (Unhedged Greek: δίς, οἷς). Mycenaean Greek.
+
+[[wiki/linear-b-names/mycenaean-greek/names/e_qe_ra_wo|e_qe_ra_wo]]: Linear B male personal name: Greek compound man's personal name *Hekʷelāwos. Mycenaean Greek, Candidate.
+
+[[wiki/linear-b-names/mycenaean-greek/names/e_ra_ja|e_ra_ja]]: Linear B ethnonym at Knossos: Greek feminine -iā ethnic of Cretan Pre-Greek toponym e-ra. Mycenaean Greek, Probable.
+
+[[wiki/linear-b-names/mycenaean-greek/names/e_ra_jo|e_ra_jo]]: Linear B ethnonym at Knossos: Greek masculine/neuter ethnic derived from Pre-Greek Cretan…. Mycenaean Greek, Probable.
 
 [[wiki/linear-b-names/mycenaean-greek/names/e_ra_te_i|e_ra_te_i]]: Linear B place name at Pylos (Unhedged Greek: Ἑλάτεια, Κοσάουσος). Mycenaean Greek.
 
 [[wiki/linear-b-names/mycenaean-greek/names/e_ra_te_i_jo|e_ra_te_i_jo]]: Linear B place name at Pylos (Unhedged Greek: Ελατέ, νιος). Mycenaean Greek.
+
+[[wiki/linear-b-names/mycenaean-greek/names/e_ra_te_re_wa_pi|e_ra_te_re_wa_pi]]: Linear B place name at Pylos: Greek instrumental-locative plural -wāphi. Mycenaean Greek, Candidate.
 
 [[wiki/linear-b-names/mycenaean-greek/names/e_ra_wo|e_ra_wo]]: Linear B male personal name at Knossos, Pylos (Unhedged Greek: Ἔλαιον). Mycenaean Greek.
 
@@ -210,7 +264,13 @@ updated: 2026-12-13T14:02:17Z
 
 [[wiki/linear-b-names/mycenaean-greek/names/e_re_pa_i_ro|e_re_pa_i_ro]]: Linear B male personal name at Knossos (Unhedged Greek: χρυσόιο, ἐλέφανος). Mycenaean Greek.
 
+[[wiki/linear-b-names/mycenaean-greek/names/e_re_u_te_ri|e_re_u_te_ri]]: Linear B uncertain name at Thebes: Non-onomastic Greek official title *ἐρευτήρ. Mycenaean Greek, Probable.
+
 [[wiki/linear-b-names/mycenaean-greek/names/e_ri_ke_re_we|e_ri_ke_re_we]]: Linear B male personal name at Knossos (Unhedged Greek: κλέος, ρος). Mycenaean Greek.
+
+[[wiki/linear-b-names/mycenaean-greek/names/e_ri_ma_si_jo|e_ri_ma_si_jo]]: Linear B male personal name at Pylos: Greek personal name *Ἐριμάσιος / *Ἐριμάνσιος / *Ἐρυμάνσιος. Mycenaean Greek, Candidate.
+
+[[wiki/linear-b-names/mycenaean-greek/names/e_ri_no_wo|e_ri_no_wo]]: Linear B place name at Pylos: Greek -wōns toponym *Ἐρινοῦς / *Erinowōns. Mycenaean Greek, Probable.
 
 [[wiki/linear-b-names/mycenaean-greek/names/e_ri_nu_we|e_ri_nu_we]]: Linear B divine name at Knossos. Mycenaean Greek; Unhedged Greek.
 
@@ -232,6 +292,10 @@ updated: 2026-12-13T14:02:17Z
 
 [[wiki/linear-b-names/mycenaean-greek/names/e_te_wo_ke_re_we_i_jo|e_te_wo_ke_re_we_i_jo]]: Linear B patronymic at Pylos: Etewoklewehios. Mycenaean Greek, Confirmed.
 
+[[wiki/linear-b-names/mycenaean-greek/names/e_ti_wa_ja|e_ti_wa_ja]]: Linear B female personal name at Knossos: Greek feminine -iā ethnic/woman's name derived from Cretan…. Mycenaean Greek, Probable.
+
+[[wiki/linear-b-names/mycenaean-greek/names/e_ti_wa_ja_qe|e_ti_wa_ja_qe]]: Linear B female personal name at Knossos: Greek feminine -iā ethnic/woman's name + enclitic -qe derived…. Mycenaean Greek, Probable.
+
 [[wiki/linear-b-names/mycenaean-greek/names/e_u_da_i_ta|e_u_da_i_ta]]: Linear B male personal name at Knossos (Unhedged Greek: Εὐδαίτας, αδάτως). Mycenaean Greek.
 
 [[wiki/linear-b-names/mycenaean-greek/names/e_u_da_mo|e_u_da_mo]]: Linear B male personal name at Knossos, Thebes (Unhedged Greek: Εὔδαμος, Εὐδαίμων). Mycenaean Greek.
@@ -252,11 +316,11 @@ updated: 2026-12-13T14:02:17Z
 
 [[wiki/linear-b-names/mycenaean-greek/names/e_u_o_mo|e_u_o_mo]]: Linear B male personal name at Knossos (Unhedged Greek: Εὐαυμήνης, Εὐαυτρός). Mycenaean Greek.
 
+[[wiki/linear-b-names/mycenaean-greek/names/e_u_ro_to_qo|e_u_ro_to_qo]]: Linear B male personal name at Pylos (Unhedged Greek: Εδτροκνος, Εδτροπος). Mycenaean Greek.
+
 [[wiki/linear-b-names/mycenaean-greek/names/e_u_ru_da_mo|e_u_ru_da_mo]]: Linear B male personal name at Knossos (Unhedged Greek: Εὐρύδαμος, εὐρύς). Mycenaean Greek.
 
 [[wiki/linear-b-names/mycenaean-greek/names/e_u_ru_po_to_re_mo_jo|e_u_ru_po_to_re_mo_jo]]: Linear B male personal name at Pylos (Unhedged Greek: Εὐρυπτόλεμος, Εδρωπόλεμος). Mycenaean Greek.
-
-[[wiki/linear-b-names/mycenaean-greek/names/e_u_to_to_qo|e_u_to_to_qo]]: Linear B male personal name (Unhedged Greek: Εδτροκνος, Εδτροπος). Mycenaean Greek.
 
 [[wiki/linear-b-names/mycenaean-greek/names/e_u_wa_ko_ro|e_u_wa_ko_ro]]: Linear B male personal name at Pylos (Unhedged Greek: Εὐάγορος, Εὐάγρος). Mycenaean Greek.
 
@@ -272,7 +336,11 @@ updated: 2026-12-13T14:02:17Z
 
 [[wiki/linear-b-names/mycenaean-greek/names/i_do_me_ne_ja|i_do_me_ne_ja]]: Linear B female personal name at Pylos (Unhedged Greek: Ἰδομενεύς). Mycenaean Greek.
 
+[[wiki/linear-b-names/mycenaean-greek/names/i_ja_pu2_wi_ja|i_ja_pu2_wi_ja]]: Linear B ethnonym: Greek feminine plural ethnic. Mycenaean Greek, Candidate.
+
 [[wiki/linear-b-names/mycenaean-greek/names/i_ke_ta|i_ke_ta]]: Linear B male personal name (Unhedged Greek: Ἱκετάων, ἴκω). Mycenaean Greek.
+
+[[wiki/linear-b-names/mycenaean-greek/names/i_qo_qe|i_qo_qe]]: Linear B uncertain name at Pylos: Non-onomastic Greek appellative. Mycenaean Greek, Confirmed.
 
 [[wiki/linear-b-names/mycenaean-greek/names/i_su_ku_wo_do_to|i_su_ku_wo_do_to]]: Linear B male personal name at Knossos (Unhedged Greek: ἰσχύς, Διδοδοτος). Mycenaean Greek.
 
@@ -280,7 +348,13 @@ updated: 2026-12-13T14:02:17Z
 
 [[wiki/linear-b-names/mycenaean-greek/names/i_wa_ka_o|i_wa_ka_o]]: Linear B personal name at Pylos. Mycenaean Greek; Unhedged Greek.
 
+[[wiki/linear-b-names/mycenaean-greek/names/ka_ma_jo|ka_ma_jo]]: Linear B ethnonym at Knossos: Greek -aios ethnic derived from Cretan toponym ka-ma. Mycenaean Greek, Probable.
+
 [[wiki/linear-b-names/mycenaean-greek/names/ka_pa_ti_ja|ka_pa_ti_ja]]: Linear B female personal name at Pylos, Thebes: Karpathiā. Mycenaean Greek, Confirmed.
+
+[[wiki/linear-b-names/mycenaean-greek/names/ka_ra_do_ro|ka_ra_do_ro]]: Linear B place name at Pylos: Greek toponym Χάραδρος. Mycenaean Greek, Confirmed.
+
+[[wiki/linear-b-names/mycenaean-greek/names/ka_ra_do_ro_de|ka_ra_do_ro_de]]: Linear B place name at Pylos: Greek allative *Χάραδρόν-δε of Pylian Hither Province 8th…. Mycenaean Greek, Confirmed.
 
 [[wiki/linear-b-names/mycenaean-greek/names/ka_ra_na_ko|ka_ra_na_ko]]: Linear B male personal name at Knossos (Unhedged Greek: Κράνάρχος, κράνά). Mycenaean Greek.
 
@@ -291,8 +365,6 @@ updated: 2026-12-13T14:02:17Z
 [[wiki/linear-b-names/mycenaean-greek/names/ka_ri_si_jo|ka_ri_si_jo]]: Linear B male personal name at Pylos (Unhedged Greek: Χαρίσιος, ίαν). Mycenaean Greek.
 
 [[wiki/linear-b-names/mycenaean-greek/names/ka_so|ka_so]]: Linear B male personal name at Knossos, Pylos (Unhedged Greek: Κάσος). Mycenaean Greek.
-
-[[wiki/linear-b-names/mycenaean-greek/names/ka_ta_ra|ka_ta_ra]]: Linear B place name at Knossos (Unhedged Greek: Κατρεύς, Κάτρα). Mycenaean Greek.
 
 [[wiki/linear-b-names/mycenaean-greek/names/ka_te_u|ka_te_u]]: Linear B male personal name at Knossos (Unhedged Greek: Κάστωρ, Καρτεύς). Mycenaean Greek.
 
@@ -312,9 +384,13 @@ updated: 2026-12-13T14:02:17Z
 
 [[wiki/linear-b-names/mycenaean-greek/names/ke_sa_do_ro|ke_sa_do_ro]]: Linear B male personal name at Knossos, Pylos: Kessandros. Mycenaean Greek, Confirmed.
 
-[[wiki/linear-b-names/mycenaean-greek/names/ki_e_u|ki_e_u]]: Linear B male personal name at Pylos (Unhedged Greek: Σκιός, Χίος). Mycenaean Greek.
+[[wiki/linear-b-names/mycenaean-greek/names/ke_sa_do_ro_jo|ke_sa_do_ro_jo]]: Linear B male personal name: Greek genitive singular -oio of confirmed compound personal…. Mycenaean Greek, Confirmed.
 
-[[wiki/linear-b-names/mycenaean-greek/names/ki_ni_di_ja_o|ki_ni_di_ja_o]]: Linear B ethnonym at Pylos. Mycenaean Greek; Unhedged Greek.
+[[wiki/linear-b-names/mycenaean-greek/names/ki_e_u|ki_e_u]]: Linear B male personal name at Pylos: Greek personal name / ex-ethnic *Χιhεύς. Mycenaean Greek, Probable.
+
+[[wiki/linear-b-names/mycenaean-greek/names/ki_e_wo|ki_e_wo]]: Linear B male personal name at Pylos: Genitive singular of Greek personal name / ex-ethnic ki-e-u. Mycenaean Greek, Probable.
+
+[[wiki/linear-b-names/mycenaean-greek/names/ki_je_u|ki_je_u]]: Linear B male personal name at Knossos: Greek personal name / ex-ethnic *Χιhεύς / *Χιεύς. Mycenaean Greek, Probable.
 
 [[wiki/linear-b-names/mycenaean-greek/names/ki_nu_ra|ki_nu_ra]]: Linear B male personal name at Pylos (Unhedged Greek: Κινύρης, Κινόρβς). Mycenaean Greek.
 
@@ -322,13 +398,17 @@ updated: 2026-12-13T14:02:17Z
 
 [[wiki/linear-b-names/mycenaean-greek/names/ki_ri_ta_de|ki_ri_ta_de]]: Linear B place name at Knossos: Greek allative enclitic -de attached to Cretan toponym ki-ri-ta. Mycenaean Greek, Probable.
 
+[[wiki/linear-b-names/mycenaean-greek/names/ki_ri_ta_i|ki_ri_ta_i]]: Linear B place name at Knossos: Greek dative-locative plural /klitāhi/. Mycenaean Greek, Probable.
+
 [[wiki/linear-b-names/mycenaean-greek/names/ki_si_wi_ja|ki_si_wi_ja]]: Linear B female personal name at Pylos: Kswiai / Khiai. Mycenaean Greek, Confirmed.
+
+[[wiki/linear-b-names/mycenaean-greek/names/ki_si_wi_je_ja|ki_si_wi_je_ja]]: Linear B female personal name at Knossos: Greek feminine -eia derivative of Chian ethnic ki-si-wi-ja. Mycenaean Greek, Candidate.
+
+[[wiki/linear-b-names/mycenaean-greek/names/ko_i_ro|ko_i_ro]]: Linear B male personal name at Pylos: Greek personal name Κοῖρος or Χοῖρος. Mycenaean Greek, Candidate.
 
 [[wiki/linear-b-names/mycenaean-greek/names/ko_ma_we_to|ko_ma_we_to]]: Linear B personal name at Knossos. Mycenaean Greek; Unhedged Greek.
 
-[[wiki/linear-b-names/mycenaean-greek/names/ko_no_so|ko_no_so]]: Linear B place name at Knossos (Unhedged Greek: Κνωσός, Κκόσσος). Mycenaean Greek.
-
-[[wiki/linear-b-names/mycenaean-greek/names/ko_no_so_de|ko_no_so_de]]: Linear B ethnonym at Knossos. Mycenaean Greek; Unhedged Greek.
+[[wiki/linear-b-names/mycenaean-greek/names/ko_no_si_ja|ko_no_si_ja]]: Linear B ethnonym at Knossos: Greek feminine ethnic Κνωσία / Κνώσιαι derived from Pre-Greek…. Mycenaean Greek, Probable.
 
 [[wiki/linear-b-names/mycenaean-greek/names/ko_pe_re_u|ko_pe_re_u]]: Linear B male personal name at Pylos, Knossos (Unhedged Greek: Κοπρεύς, Αλτῆς). Mycenaean Greek.
 
@@ -340,11 +420,11 @@ updated: 2026-12-13T14:02:17Z
 
 [[wiki/linear-b-names/mycenaean-greek/names/ko_ro_ku_ra_i_jo|ko_ro_ku_ra_i_jo]]: Linear B ethnonym at Pylos (Unhedged Greek: Κόρκυρα, Κέρκυρα). Mycenaean Greek.
 
+[[wiki/linear-b-names/mycenaean-greek/names/ko_ro_qe|ko_ro_qe]]: Linear B uncertain name at Thebes: Non-onomastic Mycenaean Greek masculine appellative ko-ro. Mycenaean Greek, Probable.
+
 [[wiki/linear-b-names/mycenaean-greek/names/ku_da_jo_qe|ku_da_jo_qe]]: Linear B male personal name at Knossos (Unhedged Greek: Κυδαίος, δαίος). Mycenaean Greek.
 
-[[wiki/linear-b-names/mycenaean-greek/names/ku_do_ni_ja|ku_do_ni_ja]]: Linear B place name at Knossos (Unhedged Greek: Κυδωνία, Κύδωνες). Mycenaean Greek.
-
-[[wiki/linear-b-names/mycenaean-greek/names/ku_do_ni_ja_de|ku_do_ni_ja_de]]: Linear B place name at Knossos. Mycenaean Greek; Unhedged Greek.
+[[wiki/linear-b-names/mycenaean-greek/names/ku_do_ni_jo|ku_do_ni_jo]]: Linear B ethnonym at Knossos: Greek masculine/neuter ethnic Κυδώνιος derived from Cretan…. Mycenaean Greek, Probable.
 
 [[wiki/linear-b-names/mycenaean-greek/names/ku_ka_ro|ku_ka_ro]]: Linear B male personal name at Knossos (Unhedged Greek: Κύκαλα, Κάκαλα). Mycenaean Greek.
 
@@ -355,6 +435,10 @@ updated: 2026-12-13T14:02:17Z
 [[wiki/linear-b-names/mycenaean-greek/names/ku_pa_ri_si_jo|ku_pa_ri_si_jo]]: Linear B ethnonym at Pylos (Unhedged Greek: Κυπαρίσσεως, κυπάρισσος). Mycenaean Greek.
 
 [[wiki/linear-b-names/mycenaean-greek/names/ku_pe_se_ro|ku_pe_se_ro]]: Linear B male personal name at Knossos (Unhedged Greek: Κύψελος, Κόπαρος). Mycenaean Greek.
+
+[[wiki/linear-b-names/mycenaean-greek/names/ku_ro2_jo|ku_ro2_jo]]: Linear B male personal name at Knossos: Greek genitive singular -oio of pan-Mycenaean personal name…. Mycenaean Greek, Candidate.
+
+[[wiki/linear-b-names/mycenaean-greek/names/ku_ru_me_ne_jo|ku_ru_me_ne_jo]]: Linear B male personal name at Knossos: Greek possessive adjective *Κλυμένειος. Mycenaean Greek, Probable.
 
 [[wiki/linear-b-names/mycenaean-greek/names/ku_ru_me_no|ku_ru_me_no]]: Linear B male personal name at Knossos, Pylos and 1 more (Unhedged Greek: Κλύμενος, Κλώμενος). Mycenaean Greek.
 
@@ -370,11 +454,13 @@ updated: 2026-12-13T14:02:17Z
 
 [[wiki/linear-b-names/mycenaean-greek/names/ma_na_si_we_ko|ma_na_si_we_ko]]: Linear B male personal name at Pylos (Unhedged Greek: Μνησίεργος, Μναϊδεέργος). Mycenaean Greek.
 
+[[wiki/linear-b-names/mycenaean-greek/names/ma_ra3_wa|ma_ra3_wa]]: Linear B female personal name at Pylos (Unhedged Greek: Μαραβήτα, Μαραβός). Mycenaean Greek.
+
 [[wiki/linear-b-names/mycenaean-greek/names/ma_ra_ta|ma_ra_ta]]: Linear B male personal name at Pylos: *Malantās / *Malātās / *Marathās. Mycenaean Greek, Probable.
 
-[[wiki/linear-b-names/mycenaean-greek/names/ma_ra_wa|ma_ra_wa]]: Linear B female personal name (Unhedged Greek: Μαρραῖος, Μαραβήτα). Mycenaean Greek.
-
 [[wiki/linear-b-names/mycenaean-greek/names/ma_re_u|ma_re_u]]: Linear B male personal name at Pylos (Unhedged Greek: λεύς, λέα). Mycenaean Greek.
+
+[[wiki/linear-b-names/mycenaean-greek/names/ma_re_wo|ma_re_wo]]: Linear B male personal name at Pylos: Greek genitive singular -ēwos of personal name ma-re-u. Mycenaean Greek, Probable.
 
 [[wiki/linear-b-names/mycenaean-greek/names/ma_ri_ta|ma_ri_ta]]: Linear B male personal name at Pylos (Unhedged Greek: Μαλίτης, Μαλιγέρι). Mycenaean Greek.
 
@@ -390,11 +476,15 @@ updated: 2026-12-13T14:02:17Z
 
 [[wiki/linear-b-names/mycenaean-greek/names/me_ta_pi_jo|me_ta_pi_jo]]: Linear B ethnonym at Pylos (Unhedged Greek: τὸς, Μεταπίος). Mycenaean Greek.
 
+[[wiki/linear-b-names/mycenaean-greek/names/me_ta_ra_wo|me_ta_ra_wo]]: Linear B male personal name at Knossos: Greek compound personal name *Μετάλᾱϝος. Mycenaean Greek, Probable.
+
 [[wiki/linear-b-names/mycenaean-greek/names/me_to_qe_u|me_to_qe_u]]: Linear B male personal name at Pylos (Unhedged Greek: Μέτωπος, Μέταπος). Mycenaean Greek.
 
 [[wiki/linear-b-names/mycenaean-greek/names/me_tu_ro|me_tu_ro]]: Linear B male personal name at Knossos (Unhedged Greek: Μέθυλλος, Μέγωλος). Mycenaean Greek.
 
 [[wiki/linear-b-names/mycenaean-greek/names/me_za_na|me_za_na]]: Linear B place name at Pylos (Unhedged Greek: Μεσσάνα, Μεσάλων). Mycenaean Greek.
+
+[[wiki/linear-b-names/mycenaean-greek/names/mi_jo_qa|mi_jo_qa]]: Linear B female personal name at Pylos: Greek compound woman's name *Μιōκʷᾱ. Mycenaean Greek, Candidate.
 
 [[wiki/linear-b-names/mycenaean-greek/names/mi_ka_ri_jo|mi_ka_ri_jo]]: Linear B male personal name at Pylos (Unhedged Greek: Μικ, Μικάλι). Mycenaean Greek.
 
@@ -417,6 +507,8 @@ updated: 2026-12-13T14:02:17Z
 [[wiki/linear-b-names/mycenaean-greek/names/ne_da_wa_ta|ne_da_wa_ta]]: Linear B male personal name at Pylos (Unhedged Greek: Νέδα, Νέβα). Mycenaean Greek.
 
 [[wiki/linear-b-names/mycenaean-greek/names/ne_de_we_e|ne_de_we_e]]: Linear B place name at Pylos (Unhedged Greek: Νέβρος, Νέδα). Mycenaean Greek.
+
+[[wiki/linear-b-names/mycenaean-greek/names/ne_do_wo_ta_de|ne_do_wo_ta_de]]: Linear B place name at Pylos: Accusative singular + allative -de. Mycenaean Greek, Probable.
 
 [[wiki/linear-b-names/mycenaean-greek/names/ne_do_wo_te|ne_do_wo_te]]: Linear B place name at Pylos (Unhedged Greek: Νέδων). Mycenaean Greek.
 
@@ -454,8 +546,6 @@ updated: 2026-12-13T14:02:17Z
 
 [[wiki/linear-b-names/mycenaean-greek/names/o_ru_ma_si_ja_jo|o_ru_ma_si_ja_jo]]: Linear B ethnonym at Pylos (Unhedged Greek: Ορυμανθία, χώρα). Mycenaean Greek.
 
-[[wiki/linear-b-names/mycenaean-greek/names/o_ru_ma_to|o_ru_ma_to]]: Linear B place name at Pylos (Unhedged Greek: Ἐρύμανθος, Ορυμανθος). Mycenaean Greek.
-
 [[wiki/linear-b-names/mycenaean-greek/names/o_ti_na_wo|o_ti_na_wo]]: Linear B male personal name at Pylos: Ortināwos. Mycenaean Greek, Confirmed.
 
 [[wiki/linear-b-names/mycenaean-greek/names/o_tu_wo_we|o_tu_wo_we]]: Linear B male personal name at Pylos (Unhedged Greek: Ὀρθ, ώμης). Mycenaean Greek.
@@ -463,6 +553,8 @@ updated: 2026-12-13T14:02:17Z
 [[wiki/linear-b-names/mycenaean-greek/names/pa_di_jo|pa_di_jo]]: Linear B male personal name at Knossos (Unhedged Greek: Πανδίων). Mycenaean Greek.
 
 [[wiki/linear-b-names/mycenaean-greek/names/pa_i_ti_ja|pa_i_ti_ja]]: Linear B female personal name at Knossos. Mycenaean Greek; Unhedged Greek.
+
+[[wiki/linear-b-names/mycenaean-greek/names/pa_ja_wo_ne|pa_ja_wo_ne]]: Linear B divine name at Knossos: Dative singular *Παιάϝονει of the healing god Παιήων / Παιάν. Mycenaean Greek, Confirmed.
 
 [[wiki/linear-b-names/mycenaean-greek/names/pa_ko_we|pa_ko_we]]: Linear B male personal name at Pylos (Unhedged Greek: φακρόειν, σφάκος). Mycenaean Greek.
 
@@ -485,6 +577,12 @@ updated: 2026-12-13T14:02:17Z
 [[wiki/linear-b-names/mycenaean-greek/names/pe_ra2_ko_ra_i_ja|pe_ra2_ko_ra_i_ja]]: Linear B place name (Unhedged Greek: πέρα, Αιγαλέον). Mycenaean Greek.
 
 [[wiki/linear-b-names/mycenaean-greek/names/pe_ra3_ko_ra_i_ja|pe_ra3_ko_ra_i_ja]]: Linear B place name at Pylos (Unhedged Greek: πέρα, πέραν). Mycenaean Greek.
+
+[[wiki/linear-b-names/mycenaean-greek/names/pe_ra_ko_ra_i_ja|pe_ra_ko_ra_i_ja]]: Linear B place name at Pylos: Simple-ra orthographic variant. Mycenaean Greek, Probable.
+
+[[wiki/linear-b-names/mycenaean-greek/names/pe_re_qo_no|pe_re_qo_no]]: Linear B male personal name at Pylos: Greek compound personal name *Πηλεγʷʰόνος or *Πρέσγʷονος. Mycenaean Greek, Probable.
+
+[[wiki/linear-b-names/mycenaean-greek/names/pe_re_qo_no_jo|pe_re_qo_no_jo]]: Linear B male personal name at Pylos: Greek genitive singular -oio of compound personal name…. Mycenaean Greek, Probable.
 
 [[wiki/linear-b-names/mycenaean-greek/names/pe_re_u_ro_na_de|pe_re_u_ro_na_de]]: Linear B place name at Pylos (Unhedged Greek: Πλευρών, Πλευρῶν). Mycenaean Greek.
 
@@ -534,7 +632,11 @@ updated: 2026-12-13T14:02:17Z
 
 [[wiki/linear-b-names/mycenaean-greek/names/po_ri_wo|po_ri_wo]]: Linear B male personal name at Knossos (Unhedged Greek: Πόλιος, Πόλιρος). Mycenaean Greek.
 
+[[wiki/linear-b-names/mycenaean-greek/names/po_ro_tu_qo_no|po_ro_tu_qo_no]]: Linear B male personal name at Knossos: Greek poetic -gʷhonos compound personal name Plōtu-qᵘhonos or…. Mycenaean Greek, Candidate.
+
 [[wiki/linear-b-names/mycenaean-greek/names/po_ro_u_te_u|po_ro_u_te_u]]: Linear B male personal name at Knossos, Pylos (Unhedged Greek: Πλουτεύς, πλοῦτος). Mycenaean Greek.
+
+[[wiki/linear-b-names/mycenaean-greek/names/po_ru_da_si_jo|po_ru_da_si_jo]]: Linear B male personal name at Knossos, Pylos: Greek patronymic/possessive personal name *Πολυδαίσιος. Mycenaean Greek, Probable.
 
 [[wiki/linear-b-names/mycenaean-greek/names/po_ru_ka_to|po_ru_ka_to]]: Linear B male personal name at Knossos (Unhedged Greek: Πολυκάστη, Πολύ). Mycenaean Greek.
 
@@ -548,6 +650,12 @@ updated: 2026-12-13T14:02:17Z
 
 [[wiki/linear-b-names/mycenaean-greek/names/po_ti_ni_ja|po_ti_ni_ja]]: Linear B divine name at Pylos, Knossos and 2 more (Unhedged Greek: πότνια). Mycenaean Greek.
 
+[[wiki/linear-b-names/mycenaean-greek/names/po_ti_ni_ja_we|po_ti_ni_ja_we]]: Linear B uncertain name at Knossos: Scribal omission po-ti-ni-ja-we<-jo>. Mycenaean Greek, Confirmed.
+
+[[wiki/linear-b-names/mycenaean-greek/names/po_ti_ni_ja_we_jo_jo|po_ti_ni_ja_we_jo_jo]]: Linear B uncertain name at Pylos: Genitive singular *Potniaweioio of the Greek possessive…. Mycenaean Greek, Confirmed.
+
+[[wiki/linear-b-names/mycenaean-greek/names/po_to_a_ja_de|po_to_a_ja_de]]: Linear B place name (Unhedged Greek: Πτῷον). Mycenaean Greek.
+
 [[wiki/linear-b-names/mycenaean-greek/names/po_to_re_ma_ta|po_to_re_ma_ta]]: Linear B male personal name at Pylos (Unhedged Greek: Πολεμάτας, Πτολεματάς). Mycenaean Greek.
 
 [[wiki/linear-b-names/mycenaean-greek/names/po_to_ri_jo|po_to_ri_jo]]: Linear B male personal name at Knossos (Unhedged Greek: Πτολίων, πτόλις). Mycenaean Greek.
@@ -560,6 +668,10 @@ updated: 2026-12-13T14:02:17Z
 
 [[wiki/linear-b-names/mycenaean-greek/names/pu_ro_jo|pu_ro_jo]]: Linear B place name at Pylos. Mycenaean Greek; Unhedged Greek.
 
+[[wiki/linear-b-names/mycenaean-greek/names/pu_si_ja|pu_si_ja]]: Linear B ethnonym at Knossos: Greek feminine/neuter -ia ethnic derived from Wilson Group…. Mycenaean Greek, Probable.
+
+[[wiki/linear-b-names/mycenaean-greek/names/pu_si_jo|pu_si_jo]]: Linear B ethnonym at Knossos: Greek masculine -ios ethnic of Wilson Group III Cretan…. Mycenaean Greek, Probable.
+
 [[wiki/linear-b-names/mycenaean-greek/names/pu_wa|pu_wa]]: Linear B female personal name at Knossos (Unhedged Greek: Πύρρα, Πύρ). Mycenaean Greek.
 
 [[wiki/linear-b-names/mycenaean-greek/names/pu_wi_no|pu_wi_no]]: Linear B male personal name at Pylos (Unhedged Greek: Πύρρινος, Πυρ). Mycenaean Greek.
@@ -569,6 +681,8 @@ updated: 2026-12-13T14:02:17Z
 [[wiki/linear-b-names/mycenaean-greek/names/qa_da_ro|qa_da_ro]]: Linear B male personal name at Knossos (Unhedged Greek: Πάνδαρος, Καναδάρος). Mycenaean Greek.
 
 [[wiki/linear-b-names/mycenaean-greek/names/qa_mi_ja|qa_mi_ja]]: Linear B ethnonym at Knossos: Greek feminine -iā ethnic of Cretan toponym qa-mo. Mycenaean Greek, Probable.
+
+[[wiki/linear-b-names/mycenaean-greek/names/qa_mi_jo|qa_mi_jo]]: Linear B ethnonym at Knossos: Greek masculine ethnic derived from Pre-Greek Cretan toponym…. Mycenaean Greek, Probable.
 
 [[wiki/linear-b-names/mycenaean-greek/names/qa_nu_wa_so|qa_nu_wa_so]]: Linear B male personal name at Knossos (Unhedged Greek: Πανύασος, Πανυ). Mycenaean Greek.
 
@@ -590,6 +704,10 @@ updated: 2026-12-13T14:02:17Z
 
 [[wiki/linear-b-names/mycenaean-greek/names/qo_wi_ro|qo_wi_ro]]: Linear B male personal name at Pylos (Unhedged Greek: βοῦς, λος). Mycenaean Greek.
 
+[[wiki/linear-b-names/mycenaean-greek/names/ra_je_u|ra_je_u]]: Linear B ethnonym at Knossos: Greek -eus ethnic derived from Wilson Group II Cretan toponym…. Mycenaean Greek, Probable.
+
+[[wiki/linear-b-names/mycenaean-greek/names/ra_je_we|ra_je_we]]: Linear B ethnonym at Knossos: Greek -ēwes nominative plural ethnic derived from Wilson…. Mycenaean Greek, Probable.
+
 [[wiki/linear-b-names/mycenaean-greek/names/ra_ke_da_mi_ni_jo|ra_ke_da_mi_ni_jo]]: Linear B male personal name at Thebes (Unhedged Greek: Λακεδαίμων). Mycenaean Greek.
 
 [[wiki/linear-b-names/mycenaean-greek/names/ra_ke_da_no|ra_ke_da_no]]: Linear B male personal name at Mycenae (Unhedged Greek: Λακεδαίμων, Λάκων). Mycenaean Greek.
@@ -606,9 +724,9 @@ updated: 2026-12-13T14:02:17Z
 
 [[wiki/linear-b-names/mycenaean-greek/names/ra_su_ti_jo|ra_su_ti_jo]]: Linear B place name at Knossos. Mycenaean Greek; Unhedged Greek.
 
-[[wiki/linear-b-names/mycenaean-greek/names/ra_wa_ra_ta2|ra_wa_ra_ta2]]: Linear B place name at Pylos (Unhedged Greek: Λαυρανθία, λαύρα). Mycenaean Greek.
-
 [[wiki/linear-b-names/mycenaean-greek/names/ra_wa_ra_ti_jo|ra_wa_ra_ti_jo]]: Linear B ethnonym at Pylos (Unhedged Greek: λαυρανθιος). Mycenaean Greek.
+
+[[wiki/linear-b-names/mycenaean-greek/names/ra_wa_si_jo|ra_wa_si_jo]]: Linear B ethnonym at Knossos: Probable scribal omission for Mycenaean Greek ra-wa-⟨ke⟩-si-jo. Mycenaean Greek, Candidate.
 
 [[wiki/linear-b-names/mycenaean-greek/names/ra_wi_to|ra_wi_to]]: Linear B male personal name at Thebes (Unhedged Greek: Λάριτος, Λήπος). Mycenaean Greek.
 
@@ -650,13 +768,11 @@ updated: 2026-12-13T14:02:17Z
 
 [[wiki/linear-b-names/mycenaean-greek/names/si_ra_ri_ja|si_ra_ri_ja]]: Linear B ethnonym at Knossos: Greek feminine -iā ethnic of western Cretan toponym si-ra-ro. Mycenaean Greek, Probable.
 
-[[wiki/linear-b-names/mycenaean-greek/names/star34_zo|star34_zo]]: Linear B male personal name at Knossos (Unhedged Greek: Λύσσος). Mycenaean Greek.
-
-[[wiki/linear-b-names/mycenaean-greek/names/star35_ke_ja|star35_ke_ja]]: Linear B female personal name at Pylos (Unhedged Greek: κεια, Λυγκεύς). Mycenaean Greek.
+[[wiki/linear-b-names/mycenaean-greek/names/star56_ko_we_i_jo|star56_ko_we_i_jo]]: Linear B ethnonym at Knossos: Mycenaean -i-jo ethnic of confirmed Cretan Pre-Greek toponym…. Mycenaean Greek, Probable.
 
 [[wiki/linear-b-names/mycenaean-greek/names/su_ki_ri_ta_jo|su_ki_ri_ta_jo]]: Linear B ethnonym at Knossos. Mycenaean Greek; Unhedged Greek.
 
-[[wiki/linear-b-names/mycenaean-greek/names/su_ko_pu2_te_e|su_ko_pu2_te_e]]: Linear B male personal name at Thebes. Mycenaean Greek; Unhedged Greek.
+[[wiki/linear-b-names/mycenaean-greek/names/su_ri_mi_jo|su_ri_mi_jo]]: Linear B ethnonym at Knossos: Greek -ios ethnic derived from Pre-Greek Wilson Group III…. Mycenaean Greek, Probable.
 
 [[wiki/linear-b-names/mycenaean-greek/names/ta_na_wo|ta_na_wo]]: Linear B male personal name at Pylos (Unhedged Greek: Τάναρος, ταναός). Mycenaean Greek.
 
@@ -668,13 +784,13 @@ updated: 2026-12-13T14:02:17Z
 
 [[wiki/linear-b-names/mycenaean-greek/names/ta_ta_ke_u|ta_ta_ke_u]]: Linear B male personal name at Pylos (Unhedged Greek: σταρτος, στρατός). Mycenaean Greek.
 
-[[wiki/linear-b-names/mycenaean-greek/names/ta_ti_qo_we_u|ta_ti_qo_we_u]]: Linear B male personal name at Pylos (Unhedged Greek: Στήσιππος). Mycenaean Greek.
-
 [[wiki/linear-b-names/mycenaean-greek/names/ta_u_ro|ta_u_ro]]: Linear B male personal name at Knossos (Unhedged Greek: Ταῦρος, Ταύρος). Mycenaean Greek.
 
 [[wiki/linear-b-names/mycenaean-greek/names/te_de_ne_o|te_de_ne_o]]: Linear B male personal name at Thebes (Unhedged Greek: Θεσ, δήνης). Mycenaean Greek.
 
 [[wiki/linear-b-names/mycenaean-greek/names/te_i_ja|te_i_ja]]: Linear B personal name at Knossos, Pylos (Unhedged Greek: θεῖος, θεός). Mycenaean Greek.
+
+[[wiki/linear-b-names/mycenaean-greek/names/te_ko_to_a_pe|te_ko_to_a_pe]]: Linear B place name at Pylos: Mycenaean Greek compound toponym variant of te-ko-to-na-pe. Mycenaean Greek, Probable.
 
 [[wiki/linear-b-names/mycenaean-greek/names/te_ko_to_na_pe|te_ko_to_na_pe]]: Linear B place name at Pylos (Unhedged Greek: τέκτων, ἄππο). Mycenaean Greek.
 
@@ -690,6 +806,8 @@ updated: 2026-12-13T14:02:17Z
 
 [[wiki/linear-b-names/mycenaean-greek/names/te_qa_jo_i|te_qa_jo_i]]: Linear B ethnonym at Thebes (Unhedged Greek: Θηγ, Θηβα). Mycenaean Greek.
 
+[[wiki/linear-b-names/mycenaean-greek/names/te_ra_pe_te|te_ra_pe_te]]: Linear B male personal name at Knossos: Greek personal name *Θεραπτήρ or Τελαπένθης. Mycenaean Greek, Candidate.
+
 [[wiki/linear-b-names/mycenaean-greek/names/te_ra_po_si_jo|te_ra_po_si_jo]]: Linear B male personal name at Knossos: Theraponsios. Mycenaean Greek, Probable.
 
 [[wiki/linear-b-names/mycenaean-greek/names/te_ra_wo|te_ra_wo]]: Linear B male personal name at Mycenae (Unhedged Greek: Τελών, Τελάφων). Mycenaean Greek.
@@ -700,6 +818,8 @@ updated: 2026-12-13T14:02:17Z
 
 [[wiki/linear-b-names/mycenaean-greek/names/ti_ri_se_ro_e|ti_ri_se_ro_e]]: Linear B divine name at Pylos (Unhedged Greek: Τριτοπάτορες, τρεῖς). Mycenaean Greek.
 
+[[wiki/linear-b-names/mycenaean-greek/names/ti_ri_ti_ja|ti_ri_ti_ja]]: Linear B ethnonym at Knossos: Greek feminine -iā ethnic derived from confirmed Pre-Greek…. Mycenaean Greek, Probable.
+
 [[wiki/linear-b-names/mycenaean-greek/names/to_ko_so_ta|to_ko_so_ta]]: Linear B male personal name at Knossos (Unhedged Greek: τοξότης). Mycenaean Greek.
 
 [[wiki/linear-b-names/mycenaean-greek/names/to_ma_ko|to_ma_ko]]: Linear B ox name (Unhedged Greek: στόμαργος). Mycenaean Greek.
@@ -707,8 +827,6 @@ updated: 2026-12-13T14:02:17Z
 [[wiki/linear-b-names/mycenaean-greek/names/to_si_ta|to_si_ta]]: Linear B male personal name at Pylos (Unhedged Greek: Θοροττάς, Θεροττής). Mycenaean Greek.
 
 [[wiki/linear-b-names/mycenaean-greek/names/tu_ma_i_ta|tu_ma_i_ta]]: Linear B male personal name at Knossos (Unhedged Greek: Θυμαίτης, Θυμαιτάδαι). Mycenaean Greek.
-
-[[wiki/linear-b-names/mycenaean-greek/names/tu_qa_ni_ja_so|tu_qa_ni_ja_so]]: Linear B male personal name at Knossos (Unhedged Greek: πανέαι). Mycenaean Greek.
 
 [[wiki/linear-b-names/mycenaean-greek/names/tu_ri_si_jo_jo|tu_ri_si_jo_jo]]: Linear B male personal name at Pylos (Unhedged Greek: Τυλίσιος). Mycenaean Greek.
 
@@ -722,6 +840,8 @@ updated: 2026-12-13T14:02:17Z
 
 [[wiki/linear-b-names/mycenaean-greek/names/u_re_u|u_re_u]]: Linear B male personal name at Pylos (Unhedged Greek: ὕλη, Ὑλη). Mycenaean Greek.
 
+[[wiki/linear-b-names/mycenaean-greek/names/u_ta_ni_jo|u_ta_ni_jo]]: Linear B ethnonym at Knossos: Greek -ios ethnic of central Cretan Pre-Greek toponym u-ta-no. Mycenaean Greek, Candidate.
+
 [[wiki/linear-b-names/mycenaean-greek/names/u_wa_mi_ja|u_wa_mi_ja]]: Linear B female personal name at Pylos (Unhedged Greek: Υάμεια, Υαμία). Mycenaean Greek.
 
 [[wiki/linear-b-names/mycenaean-greek/names/wa_do_me_no|wa_do_me_no]]: Linear B male personal name at Pylos (Unhedged Greek: ἥδομαι, ῥάδομαι). Mycenaean Greek.
@@ -734,11 +854,19 @@ updated: 2026-12-13T14:02:17Z
 
 [[wiki/linear-b-names/mycenaean-greek/names/wa_ra_pi_si_ro|wa_ra_pi_si_ro]]: Linear B male personal name at Mycenae, Pylos and 1 more (Unhedged Greek: ράψιλος, ραψίλαρος). Mycenaean Greek.
 
+[[wiki/linear-b-names/mycenaean-greek/names/wa_ra_qi_si_ro|wa_ra_qi_si_ro]]: Linear B male personal name at Khania: *Wrakʷsilos / *Wrapsilos. Mycenaean Greek, Candidate.
+
+[[wiki/linear-b-names/mycenaean-greek/names/wa_ti_jo|wa_ti_jo]]: Linear B male personal name at Khania: Greek masculine -ios ethnic. Mycenaean Greek, Probable.
+
+[[wiki/linear-b-names/mycenaean-greek/names/wa_tu_o|wa_tu_o]]: Linear B male personal name at Pylos: Greek masculine personal name *Wastuōn. Mycenaean Greek, Candidate.
+
 [[wiki/linear-b-names/mycenaean-greek/names/wa_tu_o_ko|wa_tu_o_ko]]: Linear B male personal name at Pylos (Unhedged Greek: Ἀστυόχη, ραστινόδος). Mycenaean Greek.
 
 [[wiki/linear-b-names/mycenaean-greek/names/wa_tu_wa_o_ko|wa_tu_wa_o_ko]]: Linear B male personal name at Pylos (Unhedged Greek: πολιόχος, πολιήχος). Mycenaean Greek.
 
 [[wiki/linear-b-names/mycenaean-greek/names/we_ka_di_jo|we_ka_di_jo]]: Linear B male personal name at Knossos (Unhedged Greek: Ἐργάδεις, Ἐπεκαδάμοε). Mycenaean Greek.
+
+[[wiki/linear-b-names/mycenaean-greek/names/we_na_ko_jo|we_na_ko_jo]]: Linear B male personal name at Thebes: *Wrēnākoio / *Wrēnāgoio. Mycenaean Greek, Candidate.
 
 [[wiki/linear-b-names/mycenaean-greek/names/we_re_na_ko|we_re_na_ko]]: Linear B male personal name at Thebes: Wrēnāgos / Wrēnarkhos. Mycenaean Greek, Probable.
 
@@ -749,6 +877,10 @@ updated: 2026-12-13T14:02:17Z
 [[wiki/linear-b-names/mycenaean-greek/names/wi_pi_no_o|wi_pi_no_o]]: Linear B male personal name at Knossos (Unhedged Greek: Ἰφίνοος, νέομαι). Mycenaean Greek.
 
 [[wiki/linear-b-names/mycenaean-greek/names/wi_pi_o|wi_pi_o]]: Linear B male personal name at Knossos (Unhedged Greek: Ἰφίων). Mycenaean Greek.
+
+[[wiki/linear-b-names/mycenaean-greek/names/wo_ki_ro|wo_ki_ro]]: Linear B male personal name at Pylos: Greek masculine personal name /Worgilos/. Mycenaean Greek, Candidate.
+
+[[wiki/linear-b-names/mycenaean-greek/names/wo_ne_wa|wo_ne_wa]]: Linear B male personal name at Pylos: Mycenaean Greek masculine personal name *Woinēwās. Mycenaean Greek, Candidate.
 
 [[wiki/linear-b-names/mycenaean-greek/names/wo_wi_ja_ta|wo_wi_ja_ta]]: Linear B male personal name at Pylos (Unhedged Greek: οὔρης, ρορρῶτα). Mycenaean Greek.
 

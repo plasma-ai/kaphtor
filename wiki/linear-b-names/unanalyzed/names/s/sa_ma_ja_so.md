@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # sa-ma-ja-so
@@ -33,7 +33,7 @@ updated: 2026-12-13T14:34:21Z
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `s-m-y-s` |
 | Root or stratum | Šamaya + -σ(σ)ο- |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_ssos_sa_suffix\|Pre-Greek -ssos / -sa suffix]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_ssos_sa_suffix\|Aegean -ssos / -sa suffix]] |
 
 ## Note
 
@@ -52,7 +52,7 @@ Di Mino proposes that Mycenaean Greek speakers added -σ(σ)ο- to adapt Semitic
 | Linear B, Knossos | pa-ja-so | control | KN Dc 1203, Dv 8290.B, DAMOS 1109, 2954. Civitillo 2025, 4 n. 13 | di Mino | Compare the ending -ja-so within the Knossian series in -so. A boundary before so in sa-ma-ja-so remains unproved. |
 | Linear A | SA-MA-RO | control | KN Dv 5054.B, Wm 8207, DAMOS 1596, 2908. DMic II 276. HT 88, KI-RO list. Linear A lexicon s.v. SA-MA-RO. Huffmon 1965, 251 | di Mino | SA-MA-RO among six one-unit entries. The proposed root š-m-r depends on RO, absent from sa-ma-ja-so. |
 | Mycenaean Greek, proposed adaptation of borrowings | -σ(σ)ο- | candidate | KN Dv 5054.B, Wm 8207, DAMOS 1596, 2908. Jiménez Delgado 2022, JIES 50, 207 (abstract), Ariadne suppl. 5 (2024), 444 and 445 n. 29. Civitillo 2025, 4 n. 13 | di Mino on Semitic and Hurrian borrowings, Jiménez Delgado on the pre-Hellenic suffix, Civitillo on the names in -σος and -σσος | Di Mino proposes that Mycenaean Greek speakers added -σ(σ)ο- to adapt Semitic and Hurrian loanwords and personal names. In \*Šamaya-s(s)o-s the final -s marks the nominative. |
-| Linear B, Knossos | tu-qa-ni-ja-so | control | KN Dv 5054.B, Wm 8207, DAMOS 1596, 2908. KN Db 1279.B, Np 5721, DAMOS 1178, 1962. Civitillo 2025, 4 n. 13 | di Mino | Another Knossian name in -ja-so. No independent short form sa-ma-ja in the active registry. |
+| Linear B, Knossos | tu-qa-ni-ja-so | control | KN Dv 5054.B, Wm 8207, DAMOS 1596, 2908. KN Db 1279.B, Np 5721, DAMOS 1178, 1962. Civitillo 2025, 4 n. 13 | di Mino | Another Knossian name in -ja-so. No Linear B text has an independent short form sa-ma-ja. |
 | Linear B, Knossos | ku-ke-so | control | KN Dv 5054.B, Wm 8207, DAMOS 1596, 2908. KN Dd 1306.B, Da 1392.B, Vs 5946.2, DAMOS 1205, 1276, 2076. Jiménez Delgado, Ariadne suppl. 5 (2024), 445 | Jiménez Delgado on the series, comparison by di Mino | Compare ku-ke-to and ku-ke-ṃọ\[. For sa-ma-ja-so the evidence for a separate ending is weaker. |
 | Linear B, Khania | u-ṣọ | control | KN Dv 5054.B, Wm 8207, DAMOS 1596, 2908. KH Z 22, KN V 7512.1, DAMOS 5700, 2450. Jiménez Delgado, Ariadne suppl. 5 (2024), 443 | Jiménez Delgado | Compare u-su and u-ṣọ. In the proposed doublet s is present in both forms. Only the final vowel changes. |
 | Mycenaean Greek, Semitic loan | ku-ru-so | control | KN Dv 5054.B, Wm 8207, DAMOS 1596, 2908. KN K 872.3a, PY Ta 714.2, DAMOS 804, 4980. Weilhartner, Ariadne suppl. 5 (2024), 382 nn. 6–7. Ventris and Chadwick 1956, 45–46 §§8, 10 | Weilhartner on the noun and adjective, comparison by di Mino | χρυσός ‘gold’ and the adjective /khrussos/ ‘golden’ share the spelling. The borrowed stem already contains s. Final so has no single translation. |

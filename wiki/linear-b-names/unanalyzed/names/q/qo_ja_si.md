@@ -8,10 +8,10 @@ form: "qo-ja-si"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # qo-ja-si
@@ -33,6 +33,13 @@ Male personal name (No Greek etymology) · `𐀦𐀊𐀯`.
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `q-y-s` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Hurrian onomastics, Mari | Kiyazi | weak | KN Bk 799.3, qo-ja-si VIR. DMic II 207, Supl. 300. Killen 2024, 1021. ARM XVI/1, 137. Monti 2017, 259, ki-\[x-\]PI-zi. Cf. me-me-en-ki-ia-zi, ibid. 268 | di Mino | The restored Mari name is feminine. The compound secures -ki-ia-zi, but the Knossian man’s name has qo for ki and si for zi. |
+| Linear B | qo-ja-te | control | KN Bk 799.3, qo-ja-si VIR. DMic II 207, Supl. 300. Killen 2024, 1021. KN Od 667 lower edge, Od 681.b. DMic II 207 | di Mino | A second Knossian name shares qo-ja-. No inflection establishes an alternation between final -te and -si. |
 
 ## Attestations (DAMOS)
 

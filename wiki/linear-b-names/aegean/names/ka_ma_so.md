@@ -5,13 +5,13 @@ desc: "Linear B place name at Knossos: Cretan Pre-Greek -so toponym pairing with
 tags: ["linear-b-names", "aegean", "place-name"]
 kind: "lb_name"
 form: "ka-ma-so"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
 greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ka-ma-so
@@ -33,7 +33,7 @@ updated: 2026-12-13T14:34:21Z
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `k-m-s` |
 | Root or stratum | Pre-Greek / Minoan ka-ma- + -so/-to alternation |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_to_so_alternation\|Pre-Greek -to / -so alternation]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_to_so_alternation\|Aegean -to / -so alternation]] |
 
 ## Note
 
@@ -44,8 +44,7 @@ Cretan district in the Hand 132 Mc taxation series forming a -so/-to pair with k
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Linear B, Knossos | ka-ma-to | candidate | KN Mc 4460.B, DAMOS 1533. KN Da 1275.B, DAMOS 1174. Melena, Minos 31–32, 1996–1997, 417. DMic Supl. 148; DMic I 311. Jiménez Delgado 2024, Ariadne suppl. 5, 438–439, 445 | Melena on the join; Jiménez Delgado on the pair | Hand 132 records toponym ka-ma-so (restored by Melena's join Mc 4460 + Xf 5111) in the district slot of KN Mc 4460.B beside a-wa-so. Jiménez Delgado (2024, 438–439, 445) pairs ka-ma-so with the Knossian herder ka-ma-to as a Pre-Greek -so/-to alternation, weakening a Greek \*Κάματος reading for ka-ma-to. |
-| Neo-Assyrian onomastic context | Kamasu ({1}ka-ma-su) | weak | KN Mc 4460.B, DAMOS 1533. SAA 06 326 obv. 10′, ORACC P335410.14 | di Mino | SAA 06 326 obv. 10′ has an agricultural worker named {1}ka-ma-su. Despite exact three-syllable CV correspondence, Kamasu is a first-millennium Neo-Assyrian anthroponym rather than a Bronze Age Cretan toponym. |
-| Ugaritic / Moabite / Egyptian | kmt / kmš / Kms | weak | KN Mc 4460.B, DAMOS 1533. DULAT 442 s.v. kmt; KAI 181:3 (kmš). TLA v18 s.v. Kms | di Mino | Levantine theonym kmt/kmš and Egyptian anthroponym Kms match the K-M-S consonantal skeleton alone. Neither provides a Bronze Age toponymic donor for Cretan ka-ma-so. |
+| Neo-Assyrian onomastic context | Kamasu ({1}ka-ma-su) | weak | KN Mc 4460.B, DAMOS 1533. SAA 06 326 obv. 10′, ORACC P335410.14 | di Mino | SAA 06 326 obv. 10′ has an agricultural worker named {1}ka-ma-su. Despite an exact correspondence in all three syllables, Kamasu is a first-millennium Neo-Assyrian anthroponym rather than a Bronze Age Cretan toponym. |
 
 ## Attestations (DAMOS)
 

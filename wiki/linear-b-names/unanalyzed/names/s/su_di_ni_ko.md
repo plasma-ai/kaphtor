@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:50Z
 ---
 
 # su-di-ni-ko
@@ -52,6 +52,9 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. \]su-di-ni-ko; Vol. II, p. 302 |
+| Killen 2024 | Glossary, p. 1032 |
 | linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | DMic II, p. 302 (s.v. \]su-di-ni-ko); Killen 2024 Glossary, p. 1032 |
 
 <!-- END kaphtor:record -->

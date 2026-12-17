@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # si-pa-ta-no
@@ -39,7 +39,7 @@ Male personal name (No Greek etymology) · `𐀯𐀞𐀲𐀜`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Undetermined | ṣbṭn | weak | DULAT 767, KTU 4.807:14 | Project comparison | The comparison merges ṣ with s, b with p and ṭ with t. No vocalized witness or distinctive context ties it to the Pylian smith (Nakassis 2013, no. 787). |
+| Undetermined | ṣbṭn | weak | DULAT 767, KTU 4.807:14 | di Mino (corpus evaluation) | The comparison merges ṣ with s, b with p and ṭ with t. No vocalized witness or distinctive context ties it to the Pylian smith (Nakassis 2013, no. 787). |
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -61,7 +61,7 @@ Male personal name (No Greek etymology) · `𐀯𐀞𐀲𐀜`.
 | Tablet series | Jn |
 | Administrative domains | bronze metal |
 | Scribal hands | H2 |
-| Tablets | PY Jn 832+$FR..14 |
+| Tablets | PY Jn 832+$FR.14 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ka-do-wo
@@ -42,7 +42,6 @@ Male personal name (Footnote only) · `𐀏𐀈𐀺`.
 |---|---|---|---|---|---|
 | Anatolian / Luwian | Katuwa | speculative | PY Aq 64.3, Cn(3) 719.1, DAMOS 4364, 4402. DMic I 305 n. 1. Killen 2024, 965. Nakassis 2013, 291 no. 320. Landau 1958, 61, 272. LAMAN no. 1932. HPN 0.1 no. 1112 (Bo 2005/13) | Landau 1958, 61, 272 via DMic I 305 | Landau (1958, 61, 272) compares Anatolian Katuwa (cf. Lydian Katova-, LAMAN no. 1932, and queried ká-tu-wa on Bo 2005/13 in HPN 0.1 no. 1112). Linear B do-wo has voiced d and two o vowels against tu-wa, while Lejeune (Mém. I 262) classifies ka-do-wo as probably Pre-Hellenic. |
 | Greek | \*Κᾶδ- (Ἐπίκᾱδος, Κᾶδυς) | weak | PY Aq 64.3, Cn(3) 719.1, DAMOS 4364, 4402. DMic I 305 n. 1. Georgiev 1955, s.v. | Georgiev 1955 via DMic I 305 | Rival: Georgiev compares Greek names built on \*Κᾶδ- (Ἐπίκᾱδος, Κᾶδυς), leaving the -wo ending unexplained. Both Killen (2024, 965) and Nakassis (2013, 291 no. 320) leave the Pylian mo-ro-qa and herder name untranslated. |
-| Egyptian | qdw | weak | PY Aq 64.3, Cn(3) 719.1, DAMOS 4364, 4402. PNM v6 (attestations 67126896, 67147450) | di Mino | Consonantal screening matches Egyptian qdw (K-T-W, attested for both men and women in PNM v6). Neither vocalization nor prosopography links qdw to a Pylian official or shepherd at ma-ro-pi. |
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -73,7 +72,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. ka-do-wo; Vol. I, p. 305; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. ka-do-wo; Vol. I, p. 305; apparatus: aegean |
 | Nakassis 2013 | #320, p. 272, certain |
 | Ventris & Chadwick 1956 | p. 419, Appendix II: Index of Personal Names |
 

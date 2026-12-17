@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:42Z
 ---
 
 # e-ko-so
@@ -44,7 +44,7 @@ Place name (Hedged Greek: Ἄξος, Εξος) · `𐀁𐀒𐀰`.
 | Tablet series | Cg, Da, Db, Dc, Dd, De, Dh(2), Dk, Dl(1b), Dm, Dn, Dq(3), Dv, F(1), L, Uf(3) |
 | Administrative domains | livestock, mixed accounting, oil food ritual, textile |
 | Scribal hands | H109, H117, H118, H120, H123, H124-D, H217 |
-| Tablets | KN Cg 1030+7055.1, KN Da 1137+1437.2, KN Da 1273+1440\[+\]8788.1, KN Da 1275+7687.2, KN Da 1276+2018.2, KN Da 1277+1441+5247+$fr..1, KN Da 5218+6064+$fr..1, KN Da 5245+5299.2, KN Db 1168+7168+$fr..2, KN Db 1274+8376+$frr..2, KN Dc 1270.2, KN Dc 1272+5411.2, KN Dd 1271+1356.2, KN De 1136+1358+5202.2, KN De 1409+1617+5791.2, KN De 1618+7171+7174+$fr..2, KN De 7176+8236+8281.2, KN Dh(2) 1646+7919.1, KN $Dk 727.1, KN Dl(1b) 790.2 and 18 more |
+| Tablets | KN Cg 1030+7055.1, KN Da 1137+1437.2, KN Da 1273+1440\[+\]8788.1, KN Da 1275+7687.2, KN Da 1276+2018.2, KN Da 1277+1441+5247+$fr.1, KN Da 5218+6064+$fr.1, KN Da 5245+5299.2, KN Db 1168+7168+$fr.2, KN Db 1274+8376+$frr.2, KN Dc 1270.2, KN Dc 1272+5411.2, KN Dd 1271+1356.2, KN De 1136+1358+5202.2, KN De 1409+1617+5791.2, KN De 1618+7171+7174+$fr.2, KN De 7176+8236+8281.2, KN Dh(2) 1646+7919.1, KN $Dk 727.1, KN Dl(1b) 790.2 and 18 more |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

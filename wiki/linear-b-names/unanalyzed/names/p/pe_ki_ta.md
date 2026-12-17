@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # pe-ki-ta
@@ -39,8 +39,8 @@ Male personal name (No Greek etymology) · `𐀟𐀑𐀲`.
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Greek | πέκω | candidate | PY En 74.3,23 and Eo 276.2, 160.3B, DAMOS 4558, 4568, 4562. DMic II 97 n. 1. Nakassis 2013 no. 603 p. 335 | Tovar, Minos 7 (1961) p. 102 n. 3 via DMic | The association with wool processing suits a royal fuller, ka-na-pe-u wa-na-ka-te-ro. The two pairs record the same man with two plots, GRA T 1 and T 2. An occupational association alone cannot explain the precise name formation. |
-| Mycenaean Greek | pe-ki-ti-ra₂ | control | PY Ab 578.B, DAMOS 4241. DMic II 97–98 s.v. pe-ki-ti-ra₂ | Project lexical control following DMic | The seven women are conventionally understood as wool carders. This gives the opening pe-ki- a local textile parallel. The two occupational terms have different endings and functions. |
-| Linear A | \[?\]-KI-TA | held | HT 29 between SA-\*323-MI 1 and A-RE-DA-I 2 in the local corpus | Project epigraphic control | The entry has quantity 2 but its first sign is unresolved. Supplying PE from the Pylian comparison would create the resemblance being tested. |
+| Mycenaean Greek | pe-ki-ti-ra₂ | control | PY Ab 578.B, DAMOS 4241. DMic II 97–98 s.v. pe-ki-ti-ra₂ | di Mino (corpus evaluation), following DMic | The seven women are conventionally understood as wool carders. This gives the opening pe-ki- a local textile parallel. The two occupational terms have different endings and functions. |
+| Linear A | \[?\]-KI-TA | held | HT 29 between SA-\*323-MI 1 and A-RE-DA-I 2 in the local corpus | di Mino (corpus evaluation) | The entry has quantity 2 but its first sign is unresolved. Supplying PE from the Pylian comparison would create the resemblance in question. |
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -63,7 +63,7 @@ Male personal name (No Greek etymology) · `𐀟𐀑𐀲`.
 | Tablet series | En, Eo |
 | Administrative domains | landholding |
 | Scribal hands | H1, H41 |
-| Tablets | PY En 74+$frr..3, PY En 74+$frr..23, PY Eo 160.4, PY Eo 276.2 |
+| Tablets | PY En 74+$frr.3, PY En 74+$frr.23, PY Eo 160.4, PY Eo 276.2 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

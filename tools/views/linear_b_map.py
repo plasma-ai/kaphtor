@@ -39,7 +39,7 @@ SITES = {
 
 COLORS = {
     "mycenaean_greek": "#89afd6",
-    "pre_greek_minoan": "#e8e4dc",
+    "aegean": "#e8e4dc",
     "anatolian": "#b499c1",
     "cypriot": "#d5a77b",
     "semitic": "#87bfab",

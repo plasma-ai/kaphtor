@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # du-ni
@@ -41,7 +41,7 @@ Male personal name (No Greek etymology) · `𐀉𐀛`.
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Linear B, Knossos | du-ni-jo | held | KN Dd 1201.B, 1271.B, DAMOS 1107, 1170. DMic I 196. KN As 1516.21, DAMOS 1352. Killen 2024, 949 | di Mino | du-ni at ra-ja and e-ko-so. Compare du-ni-jo VIR 1 in the personnel list. The two flock entries have a complete short spelling. |
-| Hurrian, Mari | du-ni-ia | weak | KN Dd 1201.B, 1271.B, DAMOS 1107, 1170. DMic I 196. VHN 315 apud Monti 2017, 306 s.v. Tuniya | Monti on Tuniya, comparison by di Mino | Monti analyzes to/un=i=ya ‘he/she provided him’. No final -ya in du-ni. Compare du-ni-ja on KN Fh 341 first. |
+| Hurrian, Mari | du-ni-ia | weak | KN Dd 1201.B, 1271.B, DAMOS 1107, 1170. DMic I 196. VHN 315 apud Monti 2017, 306 s.v. Tuniya | Monti on Tuniya, comparison by di Mino | Monti analyzes to/un=i=ya ‘he/she provided him’. No final -ya in du-ni. Compare du-ni-ja on KN Fh 341. |
 
 ## Attestations (DAMOS)
 

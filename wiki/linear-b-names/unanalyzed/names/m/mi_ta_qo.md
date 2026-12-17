@@ -8,10 +8,10 @@ form: "mi-ta-qo"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:45Z
 ---
 
 # mi-ta-qo
@@ -33,6 +33,13 @@ Male personal name (No Greek etymology) · `𐀖𐀲𐀦`.
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `m-t-q` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Linear A | MI-TA | control | KN Dv 1292.B, ru-ki-to. DMic I 455. Killen 2024, 990. HT 128a, MI-TA followed by grain and ½ | di Mino | The Hagia Triada allocation supplies the first two signs. No independent evidence here separates -qo or identifies the language of MI-TA. |
+| Hittite archive | Mida | weak | KN Dv 1292.B, ru-ki-to. DMic I 455. Killen 2024, 990. KUB 58.21 obv. 4 (HPN 0.1 no. 1531) | di Mino | The Anatolian witness is a woman. Linear B distinguishes d from t, and Mida leaves the labiovelar unexplained. |
 
 ## Attestations (DAMOS)
 

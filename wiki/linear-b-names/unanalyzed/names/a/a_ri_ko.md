@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # a-ri-ko
@@ -40,8 +40,6 @@ Male personal name (Footnote only) · `𐀀𐀪𐀒`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Kassite | Ašriqu (ᵐAš-ri-qu) | rejected | Balkan 1954 p. 47 (List 1), citing BE 14, 44:10. KN Da 1353.B, DAMOS 1244, hand 117 | Project test of Kassite classifier match (Balkan 1954) | Balkan (1954, 47) parses ᵐAš-ri-qu as Kassite ašrik + Akkadian -u ('der Weise') on a Nippur tablet. Aligning that form with Knossian a-ri-ko deletes the coda sibilant -š- of ašrik- across a brief shepherd name at da-\*22-to (hand 117) with no Mesopotamian connection. |
-| Akkadian / Amorite | Aliku ({m}a-li-ku) / ʾALIK-UM (ḪA-LI-KU-UM) | weak | MARV 2, 01 o iv 34, ORACC P282931 (Kār-Tukultī-Ninurta, Middle Assyrian); NAOMA p. 193 (Āliku); Gelb AS 21 p. 584 nos. 2071–2072 | Project test of Akkadian and Amorite classifier hits | MARV 2, 01 records Middle Assyrian {m}a-li-ku (Āliku), matching the three-sign CV outline a-ri-ko through l/r merger and -u/-o shift, whereas Gelb (AS 21, 584 nos. 2071–2072) lists Amorite spellings ḪA-LI-KU-UM and ḪA-LI-KUM with initial Ḫa-. Short V-CV-CV names collide readily across unrelated languages, so one Middle Assyrian witness does not establish Near Eastern origin for a Knossian herder. |
 | Greek / Mycenaean Greek context | \*Ἁλικός / a-ri-ke-u | control | DMic I 103 n. 2, citing Georgiev, Suppl. I s.v., Stella, Civiltà 151 n. 59, and Chantraine, Cambridge Coll. 171; KN Ai(3) 966.b, DAMOS 887, hand 204; Killen 2024 p. 934 | Georgiev, Stella, and Chantraine via DMic | Georgiev and Stella read \*Ἁλικός, though Aura Jorro notes no Greek etymology stands securely after Chantraine's critique. DMic I 103 also cross-references a-ri-ke-u on KN Ai(3) 966.b (DAMOS 887, \*Ἁλικεύς or \*Ἀρριχεύς), anchoring an internal Knossian stem a-ri-k-. |
 
 ## Attestations (DAMOS)
@@ -53,7 +51,7 @@ Male personal name (Footnote only) · `𐀀𐀪𐀒`.
 | Tablet series | Da |
 | Administrative domains | livestock |
 | Scribal hands | H117 |
-| Tablets | KN Da 1353+1467+$fr..2 |
+| Tablets | KN Da 1353+1467+$fr.2 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

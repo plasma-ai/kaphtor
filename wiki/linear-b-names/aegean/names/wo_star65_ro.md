@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Knossos: Knossian shepherd personal name c
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "wo-*65-ro"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
 greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # wo-*65-ro
@@ -44,7 +44,7 @@ Opaque Hand 117 shepherd name with \*65 = ju (wo-ju-ro) and zero Greek proposals
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Linear B, Mycenae | wo-\*65-\[ | held | KN Dv 1492.B, DAMOS 1335 (misprinted Dv 1429.B in DMic II 452); cf. MY Au 653.6, DAMOS 5564. Sacconi, CIM 63 and TITHEMY 54 apud DMic II 452. Killen 2024, 1053. Judson 2020, 293–294 | Sacconi via DMic; Killen 2024; Judson 2020 | Hand 62 lists wo-\*65-\[ among men's names on MY Au 653.6, where Sacconi (CIM 63) and TITHEMY 54 note that wo-\*65-ṛọ\[ is not excluded. Because the Mycenae tablet breaks after the second sign and KN Dv 1492.B (misprinted Dv 1429.B in DMic II 452 and uncorrected in the 2020 Supplement) has damaged -ṛọ, the cross-site equation stays unconfirmed. |
-| Linear B, Knossos | wo-ju-ro (\*65 = ju) | candidate | KN Dv 1492.B, DAMOS 1335; cf. KN Dc 1403.B, Np(1) 49, DAMOS 1283, 46. DMic II 452. Judson 2020, 106–112, 122, 293. Killen 2024, 1053 | Judson 2020 on \*65 = ju; collation by di Mino | Hand 117 records wo-\*65-ṛọ at ru-ki-ṭọ on Dv 1492 + 7099 alongside wi-\*65-te-u at \*56-ko-we on Dc 1403.B. Judson's (2020, 111–112, 122) value \*65 = ju reads wo-ju-ro, a three-sign Knossian name left without any Greek gloss in DMic II 452 or Killen (2024, 1053). |
+| Linear B, Knossos | wo-ju-ro (\*65 = ju) | candidate | KN Dv 1492.B, DAMOS 1335; cf. KN Dc 1403.B, Np(1) 49, DAMOS 1283, 46. DMic II 452. Judson 2020, 106–112, 122, 293. Killen 2024, 1053 | Judson 2020 on \*65 = ju; collation by di Mino | Hand 117 records wo-\*65-ṛọ at ru-ki-ṭọ on Dv 1492 + 7099 alongside wi-\*65-te-u at \*56-ko-we on Dc 1403.B. Judson's (2020, 111–112, 122) value \*65 = ju gives wo-ju-ro, a three-sign Knossian name left without any Greek gloss in DMic II 452 or Killen (2024, 1053). |
 
 ## Attestations (DAMOS)
 

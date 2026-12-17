@@ -8,10 +8,10 @@ form: "a-wi-je-mo"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # a-wi-je-mo
@@ -33,6 +33,13 @@ Personal name (No Greek etymology).
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `w-y-m` |
 
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Linear B, Knossos broken reading | \]a-wi-je-mo | control | KN X 7635+7977.2. DMic I 123. DMic Supl. 2020, 62. Killen 2024, 938 | Aura Jorro (DMic I 123; Supl. 62); Killen 2024, 938 | Unclassified fragment reading \]̣a-wi-je-mo , \[ below \]̣ qa\[ with no ideograms or administrative frame. Aura Jorro (DMic Supl. 2020, 62, citing Olivier, Docs.² 536, and Landenius Enegren 2008, 109) marks masculine personal-name status with a query, and the left break prevents verifying whether a- is word-initial. |
+| Cuneiform Luwian | wayamman- | rejected | Melchert 1993 (CLL), s.v. wayamman- | di Mino | Common noun ('howl, wail') sharing only the prefix w-y-m. Not an attested personal name, lacks initial a-, and diverges in final stem morphology (-an against -o). |
+
 ## Attestations (DAMOS)
 
 | Field | Value |
@@ -49,6 +56,9 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. \]a-wi-je-mo; Vol. I, p. 123 |
+| DMic Supl. 2020 | s.v. \]a-wi-je-mo; p. 62; modification; Nueva redacción |
 | linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | DMic I, p. 123 (s.v. \]a-wi-je-mo); DMic Supl. 2020, p. 62 (s.v. \]a-wi-je-mo); Killen 2024, Vol. II, Glossary, p. 938 (s.v. \]a-wi-je-mo) |
 
 <!-- END kaphtor:record -->

@@ -8,10 +8,10 @@ form: "wa-wi"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # wa-wi
@@ -33,6 +33,13 @@ Male personal name (No Greek etymology) · `𐀷𐀹`.
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `w-w` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Linear B, Knossos and Thebes | wa-wa-ka / wa-wa-ko | control | KN Vf 756+7806.A, DAMOS 690 (Hand 125; '\[po-\]ṭị-ro' , wa-wi 1 a-mu-ta-wo-q̣ẹ\[). KN Ln 1568.1b, DAMOS 1395; TH Av 102.1, DAMOS 5202. DMic II 411; DMic Supl. 2020, 383–384; Killen 2024, 1047–1048 | di Mino | Cross-site Mycenaean names sharing the reduplicated wa-w- onset without a Greek etymology. On KN Vf 756.A (reclassified from V 756 in DMic Supl. 2020, 384), wa-wi is paired with Greek a-mu-ta-wo (\*Amuthāwōn) under da-\*22-ti-ja / po-ti-ro. |
+| Linear B, Pylos and Knossos | pa-wa-wo / wa-wo-u-de | control | KN Vf 756+7806.A, DAMOS 690. PY Cn 285.10, Vn 493.2, KN Sc 254 (pa-wa-wo); PY An 654.15 (wa-wo-u-de). DMic II 96, 411; Killen 2024, 1005, 1048 | di Mino | Mycenaean names containing -wa-w-. Unlike pa-wa-wo (interpreted as Greek \*Phawāwōn), bare two-syllable i-stem wa-wi has no accepted Greek etymology. |
 
 ## Attestations (DAMOS)
 

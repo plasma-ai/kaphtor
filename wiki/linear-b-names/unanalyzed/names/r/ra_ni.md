@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ra-ni
@@ -38,7 +38,7 @@ Male personal name (No Greek etymology) · `𐀨𐀛`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Linear B, Pylos | ra-ni-jo-ne | control | KN B 41.1, X 1801.2, DAMOS 38, 1436. DMic II 219. PY An 207.17, DAMOS 4336. Killen 2024, 1023 | di Mino | ra-ni VIR 1 at Knossos. For ra-ni-jo-ne before ra-pte-re Killen considers a plural ethnic or a place. The longer form cannot identify the man’s origin. |
+| Linear B, Pylos | ra-ni-jo-ne | control | KN B 41.1, X 1801.2, DAMOS 38, 1436. DMic II 219. PY An 207.17, DAMOS 4336. Killen 2024, 1023 | di Mino | ra-ni VIR 1 at Knossos. For ra-ni-jo-ne before ra-pte-re Killen considers a plural ethnic or a place. The longer form does not show the man’s origin. |
 
 ## Attestations (DAMOS)
 

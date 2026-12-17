@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # we-da-ne-wo
@@ -39,7 +39,7 @@ updated: 2026-12-13T14:34:21Z
 
 ## Note
 
-Explicitly guarded against false Greek auto-seeding from DMic II:415's morphological note «εὔς».
+DMic II:415's morphological note «εὔς» gives the declension only, not a Greek etymology.
 
 ## Rival readings
 

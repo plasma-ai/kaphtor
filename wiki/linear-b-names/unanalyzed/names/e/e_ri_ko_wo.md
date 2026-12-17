@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["PY", "KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:42Z
 ---
 
 # e-ri-ko-wo
@@ -57,7 +57,7 @@ Male personal name (Hedged Greek: κοέω, κορος, ἐρι, Ἐρι) · `�
 | Tablet series | An, Ep, Jn, Xd |
 | Administrative domains | bronze metal, fragment unknown, landholding, personnel |
 | Scribal hands | H1, H124, H2 |
-| Tablets | KN Xd 7783+$fr..1, PY Ep 212+1018+1162.2, PY Jn 845.8, PY Jn 927\[+\]937+$frr.(3)\[+\]939\[+\]944\[+\]1164.11, PY An 656.2 |
+| Tablets | KN Xd 7783+$fr.1, PY Ep 212+1018+1162.2, PY Jn 845.8, PY Jn 927\[+\]937+$frr.(3)\[+\]939\[+\]944\[+\]1164.11, PY An 656.2 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

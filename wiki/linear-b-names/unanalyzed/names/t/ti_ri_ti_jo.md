@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:51Z
 ---
 
 # ti-ri-ti-jo
@@ -43,7 +43,7 @@ Ethnonym (Hedged Greek: Τρίττιος, Τριτ, Τριτία, χώρα) · `
 | Tablet series | E |
 | Administrative domains | landholding |
 | Scribal hands | H136 |
-| Tablets | KN E 749+5532+$fr..4 |
+| Tablets | KN E 749+5532+$fr.4 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

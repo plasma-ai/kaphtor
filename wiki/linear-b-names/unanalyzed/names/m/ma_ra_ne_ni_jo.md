@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:45Z
 ---
 
 # ma-ra-ne-ni-jo
@@ -51,7 +51,9 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. ma-ra-ne-ni-jo; Vol. I, p. 422 |
 | Killen 2024 | Glossary, p. 985 |
 | linearb.xyz | listed |
+| Literature | DMic I, p. 422 (s.v. ma-ra-ne-ni-jo); Killen 2024, p. 985 (s.v. ma-ra-ne-ni-jo) |
 
 <!-- END kaphtor:record -->

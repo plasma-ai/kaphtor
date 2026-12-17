@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["TH"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ja-so-ro
@@ -37,12 +37,12 @@ Male personal name (No Greek etymology).
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Mycenaean Greek context | ja-sa-ro | control | TH Fq 171.2, 214.9, 276.5, DAMOS 5225, 5235, 5261. KN V 832.7, DAMOS 765. DMic Supl. 137 n. 1 | TFC I p. 181 via DMic Supl. | All three indexed Theban readings have damage to ja. On 171 and 276 a Z 1 entry precedes the line with e-pi-do-ro-mo. Knossos supplies a similar name but sa and so are different signs. A dative alone does not predict this medial change. |
-| Ugaritic | yšr | weak | KTU 4.780:16–17, ORACC P521341 o 16–17. KTU 4.50:6, X900195 o 6′. DULAT 973 (II) | Project extension of West’s comparison for ja-sa-ro via DULAT | The intact record has yšr followed by bn pdn. West’s Linear B comparison concerns ja-sa-ro. The Theban spelling shares the consonants but the alphabetic text does not supply its o vowels. The Ugaritic name’s etymology remains uncertain. |
-| Ugaritic | ysr | control | KTU 4.281:29, ORACC X900421 r 13. DULAT 969 | Project sibilant control | The patronymic bn ysr admits another match if sibilants are collapsed. An unvocalized match leaves s and š open in a proposed donor. |
-| Ugaritic | yṣr | control | KTU 4.90:10 and 4.86:5,12, ORACC X900235 b.e. 2 and X900231 o 5′, 12′. DULAT 972 (II) | Project control following DULAT | A further alphabetic spelling occurs after bn. Possible relationships among the Ugaritic forms prevent counting three independent confirmations of the Theban name. |
-| Akkadian context at Ugarit | {m}ia-ši-ra | control | RS 15.118:16, ORACC P503328 r 6. DULAT 973 (II) | Project collation of DULAT’s comparison | The syllabic form identifies a scribe and ORACC indexes the name as Yaʿṣiranu. The i after š supplies no support for Theban so. The equation with yšr is uncertain. |
-| Neo-Assyrian context | {m}ia-su-ru | control | BATSH 6 113 r 9, ORACC P527238, Tell Sheikh Hamad | Project chronological control | The vowels are closer if u is compared with o. This witness from a much later period cannot supply the missing Late Bronze Age vocalization of yšr. |
+| Mycenaean Greek context | ja-sa-ro | control | TH Fq 171.2, 214.9, 276.5, DAMOS 5225, 5235, 5261. KN V 832.7, DAMOS 765. DMic Supl. 137 n. 1 | TFC I p. 181 via DMic Supl. | All three Theban readings have damage to ja. On 171 and 276 a Z 1 entry precedes the line with e-pi-do-ro-mo. At Knossos a similar name occurs, but sa and so are different signs. A dative alone does not predict this medial change. |
+| Ugaritic | yšr | weak | KTU 4.780:16–17, ORACC P521341 o 16–17. KTU 4.50:6, X900195 o 6′. DULAT 973 (II) | di Mino (corpus evaluation), extending West’s comparison for ja-sa-ro via DULAT | The intact record has yšr followed by bn pdn. West’s Linear B comparison concerns ja-sa-ro. The Theban spelling shares the consonants but the alphabetic text does not supply its o vowels. The Ugaritic name’s etymology remains uncertain. |
+| Ugaritic | ysr | control | KTU 4.281:29, ORACC X900421 r 13. DULAT 969 | di Mino (corpus evaluation) | The patronymic bn ysr offers another comparison if the sibilants are merged. Unvocalized consonants leave s and š open in a proposed donor. |
+| Ugaritic | yṣr | control | KTU 4.90:10 and 4.86:5,12, ORACC X900235 b.e. 2 and X900231 o 5′, 12′. DULAT 972 (II) | di Mino (corpus evaluation), following DULAT | A further alphabetic spelling occurs after bn. Possible relationships among the Ugaritic forms prevent counting three independent confirmations of the Theban name. |
+| Akkadian context at Ugarit | {m}ia-ši-ra | control | RS 15.118:16, ORACC P503328 r 6. DULAT 973 (II) | di Mino (corpus evaluation), on DULAT’s comparison | The syllabic form is the name of a scribe, and ORACC indexes it as Yaʿṣiranu. The i after š supplies no support for Theban so. The equation with yšr is uncertain. |
+| Neo-Assyrian context | {m}ia-su-ru | control | BATSH 6 113 r 9, ORACC P527238, Tell Sheikh Hamad | di Mino (corpus evaluation) | The vowels are closer if u is compared with o. This witness from a much later period cannot supply the missing Late Bronze Age vocalization of yšr. |
 
 ## Attestations (DAMOS)
 

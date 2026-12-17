@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:40Z
 ---
 
 # a-no-ra-ta
@@ -57,7 +57,7 @@ Male personal name (Hedged Greek: Ανήρ, Ανολάτας, Ανολος, Αν
 | Tablet series | An, Jn |
 | Administrative domains | bronze metal, personnel |
 | Scribal hands | H2, H22 |
-| Tablets | PY An 340+$frr.(5).12, PY Jn 832+$FR..15 |
+| Tablets | PY An 340+$frr.(5).12, PY Jn 832+$FR.15 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

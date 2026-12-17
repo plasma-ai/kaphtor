@@ -8,10 +8,10 @@ form: "ki-si"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ki-si
@@ -32,6 +32,13 @@ Female personal name (No Greek etymology).
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `k-s` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Linear B, Knossos and Pylos | ki-si-wi-jo\[ / ki-si-wi-ja | held | KN X 7796, DAMOS 2658 (\]ki-si\[); KN Od(1) 570.b, DAMOS 521 (Hand 103, o-pi ki-si-\[). KN V(2) 60.2, DAMOS 57 (ki-si-wi-jo\[); KN Xd 98+196, DAMOS 94 (ki-si-wi-je-ja); PY Aa 770, DAMOS 4190 (ki-si-wi-ja). DMic I 364–365; DMic Supl. 2020, 174–175; Killen 2024, 975–976 | Aura Jorro | Both Knossian ki-si witnesses are edge-broken (\]ki-si\[ on contextless X 7796; o-pi ki-si-\[ on Od(1) 570.b, where DMic I 364 also lists ki-si-wi\[ as a reading). Restoration to the Chian ethnic stem ki-si-wi- remains unconfirmed without an intact boundary. |
+| Linear B, Knossos | \]re-ki-si / a-re-ki-si-to | control | KN X 7796, DAMOS 2658 (\]ki-si\[). KN X 7712.b, DAMOS 2593 (\]re-ki-si, restored \[\*a-\]re-ki-si = \*Alēksis by Killen 2024, 1019); KN So 4433, PY Vn 865.5 (a-re-ki-si-to). DMic I 96, 364; DMic Supl. 2020, 174–175 | di Mino | Doubly broken \]ki-si\[ on X 7796 matches medial Greek -ksi- clusters (as in a-re-ki-si-to, de-ki-si-wo, e-ki-si-jo, \]re-ki-si) as readily as word-initial ki-si-, blocking identification as a complete two-sign personal name. |
 
 ## Attestations (DAMOS)
 

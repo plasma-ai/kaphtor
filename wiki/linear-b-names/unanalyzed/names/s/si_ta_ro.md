@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # si-ta-ro
@@ -39,11 +39,11 @@ Male personal name (No Greek etymology) · `𐀯𐀲𐀫`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Linear A | SI-DA-RE | candidate | HT 17 and HT 122a. KN De 1138.B, Dg 1316.B, X 7774, DAMOS 1044, 1214, 2639. Davis 2026 p. 119 table 3.24 no. 3 and n. 451 | Davis on the stem correspondence, project tablet collation | Davis proposes that a dental written d could be represented by Linear B t through a voiceless dental realization. HT 17 has 5 in a wine account and HT 122a has 1 in a roster. The final vowels differ. Davis prints Dc 1138, whereas DAMOS and DMic II 298 give De 1138. |
-| Linear A | SI-DA-RO | speculative | GO 2 recto .3, Gournia. KN De 1138.B and Dg 1316.B, DAMOS 1044, 1214. Linear A lexicon s.vv. SI-DA-RO and SI-DA-RE | Project extension of Davis’s comparison of SI-DA-RE | The Gournia form retains final RO. Only DA versus TA differs. The damaged account has a quarter after the word and no explicit person marker. A commodity is possible. This is a single witness and does not verify the proposed Semitic reading. |
-| Linear A | JA-SI-DA-RA\[ | held | PH 7a, after \]JA-RU-MA-NE\[. Linear A lexicon s.v. SI-DA-RE | Project comparison | The sequence is broken on the right and has an additional initial JA. It cannot establish a complete name or a three-way alternation of final vowels. |
-| Akkadian | sadāru | weak | CAD S 11 s.v. sadāru. Semitic root index K0390. Linear A lexicon s.v. SI-DA-RE | Project test of the proposed Semitic reading | The verb ‘to arrange’ supplies a semantic possibility for an agent name. It does not attest the proposed name Siddāri. The Cretan accounts supply quantities without specifying an arranger. A second step is needed to explain DA versus TA. |
-| Eblaite lexical context | si-da-ru₁₂ | control | GlOS 2 p. 187 s.v. sid(a)r, GÀR.SAR = si-da-ru₁₂, citing Sjöberg, Fs. Kienast p. 553 | Project commodity control following the Linear A lexicon | The lexical equation denotes a plant. It shows why a fractional entry at Gournia cannot uniquely select a personal name. It supplies no direct etymology for the Knossian flock records. |
+| Linear A | SI-DA-RE | candidate | HT 17 and HT 122a. KN De 1138.B, Dg 1316.B, X 7774, DAMOS 1044, 1214, 2639. Davis 2026 p. 119 table 3.24 no. 3 and n. 451 | Davis on the stem correspondence; di Mino (corpus evaluation) | Davis proposes that a dental written d could be represented by Linear B t through a voiceless dental realization. HT 17 has 5 in a wine account and HT 122a has 1 in a roster. The final vowels differ. Davis prints Dc 1138, whereas DAMOS and DMic II 298 give De 1138. |
+| Linear A | SI-DA-RO | speculative | GO 2 recto .3, Gournia. KN De 1138.B and Dg 1316.B, DAMOS 1044, 1214. Linear A lexicon s.vv. SI-DA-RO and SI-DA-RE | di Mino (corpus evaluation), following Davis’s comparison of SI-DA-RE | The Gournia form retains final RO. Only DA versus TA differs. The damaged account has a quarter after the word and no explicit person marker. A commodity is possible. This is a single witness and does not verify the proposed Semitic reading. |
+| Linear A | JA-SI-DA-RA\[ | held | PH 7a, after \]JA-RU-MA-NE\[. Linear A lexicon s.v. SI-DA-RE | di Mino (corpus evaluation) | The sequence is broken on the right and has an additional initial JA. It cannot establish a complete name or a three-way alternation of final vowels. |
+| Akkadian | sadāru | weak | CAD S 11 s.v. sadāru. Semitic root index K0390. Linear A lexicon s.v. SI-DA-RE | di Mino (corpus evaluation), on the proposed Semitic reading | The verb ‘to arrange’ supplies a semantic possibility for an agent name. It is no attestation of the proposed name Siddāri. The Cretan accounts supply quantities without specifying an arranger. A second step is needed to explain DA versus TA. |
+| Eblaite lexical context | si-da-ru₁₂ | control | GlOS 2 p. 187 s.v. sid(a)r, GÀR.SAR = si-da-ru₁₂, citing Sjöberg, Fs. Kienast p. 553 | di Mino (corpus evaluation) | The lexical equation denotes a plant. It shows why a fractional entry at Gournia need not be a personal name. It supplies no direct etymology for the Knossian flock records. |
 | Mycenaean Greek context | qi-ta-ro | held | KN Dk 936, DAMOS 865. DMic II 298 n. 1. Melena 2014 p. 43 | Palmer’s comparison via DMic, distinct reading in Melena | Both are associated with sheep. Initial qi and si are distinct signs and the places differ. No alternating record of the same flock requires a single name. |
 
 ## Attestations (DAMOS)
@@ -55,7 +55,7 @@ Male personal name (No Greek etymology) · `𐀯𐀲𐀫`.
 | Tablet series | De, Dg, X |
 | Administrative domains | fragment unknown, livestock |
 | Scribal hands | H117 |
-| Tablets | KN De 1138+7645.2, KN Dg 1316.2, KN X 7774+$fr..1 |
+| Tablets | KN De 1138+7645.2, KN Dg 1316.2, KN X 7774+$fr.1 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

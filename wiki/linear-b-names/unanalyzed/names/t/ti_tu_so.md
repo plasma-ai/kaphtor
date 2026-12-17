@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["MY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ti-tu-so
@@ -38,7 +38,7 @@ Personal name (No Greek etymology) · `𐀴𐀶𐀰`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Linear B, Pylos | ti-tu\[ | held | MY Oe 112.1, DAMOS 5588. DMic II 356 n. 1. Killen 2024, 1040. PY Cn 254.2, DAMOS 4380. Nakassis 2013 no. 849 | di Mino | A herder at Pylos and a wool recipient at Mycenae. The break leaves the Pylian ending unknown. DMic and Killen differ on the recipient’s gender. |
+| Linear B, Pylos | ti-tu\[ | held | MY Oe 112.1, DAMOS 5588. DMic II 356 n. 1. Killen 2024, 1040. PY Cn 254.2, DAMOS 4380. Nakassis 2013 no. 849 | di Mino | A herder at Pylos and a wool recipient at Mycenae. The break leaves the Pylian ending unknown. Aura Jorro (DMic) and Killen differ on the recipient’s gender. |
 | Linear A | TE-TU | weak | MY Oe 112.1, DAMOS 5588. DMic II 356 n. 1. Killen 2024, 1040. HT 7a, TE-TU 1. HT 13, TE-TU 56 | di Mino | Compare ti-tu- before -so. The first vowel differs. The two Haghia Triada accounts also differ in scale. |
 | Ugaritic | tt | control | MY Oe 112.1, DAMOS 5588. DMic II 356 n. 1. Killen 2024, 1040. DULAT 869 s.v. tt. RS 17.334:4, RS 17.135+ obv. 3, RS 17.388:6 | di Mino | Syllabic te-et-te, tu-ut-ti and tu-tu give no exact ti-tu. The etymology of tt is uncertain. |
 | Hurrian onomastic context, Mari | tu-ut-tu | control | MY Oe 112.1, DAMOS 5588. DMic II 356 n. 1. Killen 2024, 1040. VHN 322 apud Monti 2017, 308 s.v. Tuttu | di Mino | The second vowel agrees with ti-tu-. The first differs. A repeated dental alone has little weight. |

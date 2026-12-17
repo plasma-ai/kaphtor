@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["MY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # qa-da-wa-so
@@ -38,7 +38,7 @@ Male personal name (No Greek etymology) · `𐀣𐀅𐀷𐀰`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Linear B, Knossos | qa-da-so | candidate | MY Oe 130.a, DAMOS 5604. DMic II 182. Killen 2024, 1018. KN Db 1297.B, DAMOS 1196. DMic II 182 | di Mino | The Knossian herder has no wa. The Mycenae wool account allows a dative personal name or a place. |
+| Linear B, Knossos | qa-da-so | candidate | MY Oe 130.a, DAMOS 5604. DMic II 182. Killen 2024, 1018. KN Db 1297.B, DAMOS 1196. DMic II 182 | di Mino | The Knossian herder’s name has no wa. The Mycenae wool account allows a dative personal name or a place. |
 | Linear B, Knossos | qa-da-ro | control | MY Oe 130.a, DAMOS 5604. DMic II 182. Killen 2024, 1018. KN V 831.5, DAMOS 764. DMic II 182 | di Mino | The list has qa-da-ro 1. A shared qa-da- leaves both -ro and -wa-so open. |
 | Ugaritic | qdš | weak | MY Oe 130.a, DAMOS 5604. DMic II 182. Killen 2024, 1018. RIH 84/8:22. Watson, AuOr 13 (1995), 224. DULAT 686–687 s.v. qdš | di Mino | Compare the proposed q-d-š reading of qa-da-so. Even if qa writes q and so carries š, the w in qa-da-wa-so has no counterpart. |
 

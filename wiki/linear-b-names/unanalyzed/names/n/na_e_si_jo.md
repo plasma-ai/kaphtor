@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN", "PY", "TH"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # na-e-si-jo
@@ -42,7 +42,7 @@ Male personal name (No Greek etymology) · `𐀙𐀁𐀯𐀍`.
 | Greek | Nahesios | candidate | KN V 147.3, PY Jn 750.6, TH Av 106.4, DAMOS 141, 4695, 5204. Nakassis 2013 no. 516 p. 317. DMic Supl. 224 n. 2 | Nakassis also offers Nahesiōn. García Ramón proposes Naésios via DMic Supl. | A name in -ios fits the ending. The Pylian smith receives AES M 1 N 2 while the Theban roster has VIR 1. The same spelling across sites gives no proof of a single individual or of the stem’s origin. |
 | Mycenaean Greek context | na-si-jo | held | KN Bk 800.3 and V 147.3, DAMOS 733, 141. DMic Supl. 224 n. 4 | Lejeune’s possibility questioned by DMic Supl. | The shorter spelling lacks e. There is no secure common individual and no case opposition accounting for the missing syllable. |
 | Egyptian transcription | nȝ-y-sw-w-j-j | held | BM EA 5647 recto I 3. Dautais and Gabolde 2025 pp. 13–14 and table 2. Vercoutter 1956 doc. 4 (d) pp. 46, 48 | Dautais and Gabolde compare na-e-si-jo secondarily | Their leading Linear B parallel is na-si-jo. The additional e in na-e-si-jo remains unresolved. Vercoutter’s Nsy is an earlier treatment of the board and cannot count as another witness. |
-| Middle Assyrian context | {⸢f}na-i-si⸣ | control | MARV 2, 06 o ii 85′, ORACC P281931, Kār-Tukultī-Ninurta | Project control | The damaged female name shares a short sequence under vowel substitution. It lacks the ending -jo. The men listed in the Aegean records supply no independent connection. |
+| Middle Assyrian context | {⸢f}na-i-si⸣ | control | MARV 2, 06 o ii 85′, ORACC P281931, Kār-Tukultī-Ninurta | di Mino (corpus evaluation) | The damaged female name shares a short sequence under vowel substitution. It lacks the ending -jo. The men listed in the Aegean records supply no independent connection. |
 
 ## Pylos prosopography (Nakassis 2013)
 

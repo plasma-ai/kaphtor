@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/unanalyzed/names/k/ko_ro_ki_ja_o
 title: "ko-ro-ki-ja-o"
-desc: "Linear B ethnonym at Pylos. Unanalyzed; No Greek etymology."
+desc: "Linear B ethnonym at Pylos (Unhedged Greek: Κρο, Κροκεία). Unanalyzed."
 tags: ["linear-b-names", "unanalyzed", "ethnonym"]
 kind: "lb_name"
 form: "ko-ro-ki-ja-o"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
-greek_certainty: "none"
+greek_certainty: "unhedged"
 substantive: false
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:44Z
 ---
 
 # ko-ro-ki-ja-o
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Ethnonym (No Greek etymology) · `𐀒𐀫𐀑𐀊𐀃`.
+Ethnonym (Unhedged Greek: Κρο, Κροκεία, Κρόκων, δίων) · `𐀒𐀫𐀑𐀊𐀃`.
 
 | Field | Value |
 |---|---|
@@ -30,7 +30,8 @@ Ethnonym (No Greek etymology) · `𐀒𐀫𐀑𐀊𐀃`.
 | Linear B script | `𐀒𐀫𐀑𐀊𐀃` |
 | Language layer | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] |
 | Standing | Unanalyzed |
-| Greek certainty | No Greek etymology |
+| Greek certainty | Unhedged Greek |
+| Greek candidates | Κρο, Κροκεία, Κρόκων, δίων, κεία, κρόκη, κρόκος, χοίρος |
 | Consonantal skeleton | `k-r-k-y` |
 
 ## Attestations (DAMOS)

@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY", "KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:39Z
 ---
 
 # a-tu-ko
@@ -54,7 +54,7 @@ Male personal name (Unhedged Greek: Ατοχος, τόχη) · `𐀀𐀶𐀒`.
 | Tablet series | Dg, En, Eo, Ep, Jn, K(1) |
 | Administrative domains | bronze metal, landholding, livestock, textile |
 | Scribal hands | H1, H117, H2, H21, H41 |
-| Tablets | KN Dg 1102.2, KN K(1) 877\[+\]1052.1, PY En 609.6, PY Eo 211+$fr..2, PY Ep 301.6, PY Jn 658.10, PY Jn 927\[+\]937+$frr.(3)\[+\]939\[+\]944\[+\]1164.11, PY Jn 725+$frr.(35).7 |
+| Tablets | KN Dg 1102.2, KN K(1) 877\[+\]1052.1, PY En 609.6, PY Eo 211+$fr.2, PY Ep 301.6, PY Jn 658.10, PY Jn 927\[+\]937+$frr.(3)\[+\]939\[+\]944\[+\]1164.11, PY Jn 725+$frr.(35).7 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

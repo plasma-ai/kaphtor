@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:40Z
 ---
 
 # a-da-ma-o
@@ -57,7 +57,7 @@ Male personal name (Hedged Greek: Αδραιός, Αδραστος) · `𐀀𐀅
 | Tablet series | Eb, Eo, Ep, Jn |
 | Administrative domains | bronze metal, landholding |
 | Scribal hands | H1, H2, H41 |
-| Tablets | PY Eb 747.1, PY Eo 351.2, PY Ep 301.5, PY Jn 832+$FR..15 |
+| Tablets | PY Eb 747.1, PY Eo 351.2, PY Ep 301.5, PY Jn 832+$FR.15 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

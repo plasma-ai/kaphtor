@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Thebes: Non-Greek personal name combining 
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "*56-pu-so"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
 greek_certainty: "none"
 substantive: true
 sites: ["TH"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # *56-pu-so
@@ -63,7 +63,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. \*56-pu-so; Vol. II, p. 472; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. \*56-pu-so; Vol. II, p. 472; apparatus: aegean |
 | Literature | DMic Supl. 2020; Killen 2024; Judson 2020 |
 
 <!-- END kaphtor:record -->

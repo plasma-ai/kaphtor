@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # qe-wa-ra
@@ -39,7 +39,7 @@ Personal name (No Greek etymology) · `𐀤𐀷𐀨`.
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Mycenaean Greek context | da-wa-no | control | KN Mc 4461.B, DAMOS 1534. KN Mc 4459.B, DAMOS 1532. KN Mc 4455, DAMOS 1529. DMic II 203 (citing Melena, Minos 13, 1973, 32). Killen 2024 pp. 706, 943, 1021 | Killen’s structural control on the Mc series supplementary slot | On Mc 4459.B, qe-wa-ra stands between the toponym ku-\]ta-to and \*142 M 10 CORN 20 beneath the man’s name a-ko-ro-ta on line A. While Aura Jorro (DMic II 203, citing Melena) treats qe-wa-ra as a personal name, Killen (2024, p. 706) contrasts da-wa-no—the sole name on Mc 4461.B—and proposes that qe-wa-ra denotes a sub-district of ku-ta-to subject to its own assessment (compare Mc 4455). Personal-name status therefore remains unestablished. |
-| Hurrian personal name list from Mari | ke-wa-ar | weak | Monti 2017 p. 256 (PDF 268), row 14, citing VHN 162 | Project phonological test of Monti’s Mari entry Kewar | Old Babylonian Mari Kewar (listed without normalization or translation in Monti) aligns with qe-wa-ra if Aegean qe- adapts a non-Greek velar or uvular stop and -ra supplies a supporting or thematic final vowel absent in ke-wa-ar. Standard Mycenaean orthography uses qe- for labiovelar kʷe- and omits word-final -r rather than adding -a, while Killen (2024, p. 706) offers a sub-district alternative to Melena's personal-name reading on Mc 4459.B. |
+| Hurrian personal name list from Mari | ke-wa-ar | weak | Monti 2017 p. 256 (PDF 268), row 14, citing VHN 162 | di Mino (corpus evaluation), from Monti’s Mari entry Kewar | Old Babylonian Mari Kewar (listed without normalization or translation in Monti) aligns with qe-wa-ra if Aegean qe- writes a non-Greek velar or uvular stop and -ra supplies a supporting or thematic final vowel absent in ke-wa-ar. Standard Mycenaean orthography uses qe- for labiovelar kʷe- and omits word-final -r rather than adding -a, while Killen (2024, p. 706) offers a sub-district alternative to Melena's personal-name reading on Mc 4459.B. |
 
 ## Attestations (DAMOS)
 

@@ -8,10 +8,10 @@ form: "na-u-ti"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:46Z
 ---
 
 # na-u-ti
@@ -33,6 +33,14 @@ Male personal name (No Greek etymology).
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `n-t` |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]] |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Mycenaean Greek | /Nau-tis/ | candidate | KN Da 1091 v.2, ṇạ-ụ-ṭị ka-ta-ḍọ-qe. DMic Supl. 227. Ilievski, Mykenaika, 337 | Ilievski | The reading preserves the written diphthong and permits unwritten final /s/. All three signs are uncertain. |
+| West Semitic | a-na-ti | weak | KN Da 1091 v.2, ṇạ-ụ-ṭị ka-ta-ḍọ-qe. DMic Supl. 227. EA 170:43. Hess 1993, 34–35 no. 25 | di Mino | Hess relates the name to Anat and questions the last sign. Initial a- and medial -u- prevent a direct equation. |
+| Hittite archive | Ḫannutti | weak | KN Da 1091 v.2, ṇạ-ụ-ṭị ka-ta-ḍọ-qe. DMic Supl. 227. MSH02G-i0 193:2 (HPN 0.1 no. 0585) | di Mino | The Anatolian name has an extra initial syllable. The sequence -nutti does not account for na-u-ti. |
 
 ## Attestations (DAMOS)
 

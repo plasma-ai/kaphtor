@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:37Z
 ---
 
 # o-tu
@@ -36,7 +36,7 @@ updated: 2026-12-13T14:34:21Z
 | Consonantal skeleton | `t` |
 | Root or stratum | Anatolian/Paphlagonian -u stem PN |
 | Strata | [[wiki/linear-b-names/guide/strata/py_an\|Pylos An personnel]] |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_u_stem\|Pre-Greek -u stems]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_u_stem\|Aegean -u stems]] |
 
 ## Note
 

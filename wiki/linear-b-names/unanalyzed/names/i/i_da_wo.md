@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:43Z
 ---
 
 # i-da-wo
@@ -58,6 +58,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. i-da-wo; Vol. I, p. 272; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. i-da-wo; Vol. I, p. 272; apparatus: aegean |
 
 <!-- END kaphtor:record -->

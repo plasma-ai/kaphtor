@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ka-da-si-jo
@@ -40,9 +40,9 @@ Male personal name (Footnote only) · `𐀏𐀅𐀯𐀍`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Hurrian | ka-dam-ze | weak | Monti 2017 p. 254 (Katamze), citing VHN 154 (Old Babylonian Mari). PY An 519.2, DAMOS 4347, hand 1 | Project test of the Hurrian lead in Monti | Old Babylonian tablets from Mari record ka-dam-ze roughly five centuries before Pylos, with no established Hurrian etymology. Matching that unanalyzed stem to the o-ka officer ka-da-si-jo on PY An 519.2 requires dropping coda m before a sibilant, replacing final -ze with -si-, and attaching a Greek -ios suffix. |
+| Hurrian | ka-dam-ze | weak | Monti 2017 p. 254 (Katamze), citing VHN 154 (Old Babylonian Mari). PY An 519.2, DAMOS 4347, hand 1 | di Mino (corpus evaluation), on Monti's Hurrian lead | Old Babylonian tablets from Mari record ka-dam-ze roughly five centuries before Pylos, with no established Hurrian etymology. Matching that unanalyzed stem to the o-ka officer ka-da-si-jo on PY An 519.2 requires dropping coda m before a sibilant, replacing final -ze with -si-, and attaching a Greek -ios suffix. |
 | Greek | \*Κανδάσιος | control | DMic I 304 n. 2, citing Ruijgh Études 151 and Georgiev Suppl. II (cf. Carian Κάνδασα). PY An 519.2, DAMOS 4347 | Ruijgh and Georgiev via DMic | Regular omission of n before d in Linear B spelling yields a Greek -ios formation alongside Carian Κάνδασα, though that toponym appears only in late sources. Aura Jorro (DMic I 304 n. 2) also lists Mühlestein's \*Γδάσιος and Χαδήσιαι (Docs. 419), leaving the etymology open. |
-| Mycenaean Greek context | ka-da-i-so | control | KN De 5018.B, DAMOS 1573, hand 117. DMic I 304, citing Docs.² 549 | Project comparison following Ventris and Chadwick | This Knossian shepherd shares the opening sequence ka-da- before a -so ending. Pairing it with Pylian ka-da-si-jo cautions against treating ka-da-si- as an indivisible foreign stem. |
+| Mycenaean Greek context | ka-da-i-so | control | KN De 5018.B, DAMOS 1573, hand 117. DMic I 304, citing Docs.² 549 | di Mino (corpus evaluation), following Ventris and Chadwick | This Knossian shepherd shares the opening sequence ka-da- before a -so ending. Pairing it with Pylian ka-da-si-jo cautions against treating ka-da-si- as an indivisible foreign stem. |
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -65,7 +65,7 @@ Male personal name (Footnote only) · `𐀏𐀅𐀯𐀍`.
 | Tablet series | An |
 | Administrative domains | personnel |
 | Scribal hands | H1 |
-| Tablets | PY An 519+$fr..2 |
+| Tablets | PY An 519+$fr.2 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

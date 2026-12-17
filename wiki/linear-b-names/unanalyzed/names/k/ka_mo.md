@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:44Z
 ---
 
 # ka-mo
@@ -35,7 +35,7 @@ Personal name (Hedged Greek: Κάμων, Σκάμων) · `𐀏𐀗`.
 | Greek candidates | Κάμων, Σκάμων |
 | Consonantal skeleton | `k-m` |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]] |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_mo_series\|Pre-Greek -mo series]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_mo_series\|Aegean -mo series]] |
 
 ## Attestations (DAMOS)
 
@@ -46,7 +46,7 @@ Personal name (Hedged Greek: Κάμων, Σκάμων) · `𐀏𐀗`.
 | Tablet series | As(1), Db, Dq(1) |
 | Administrative domains | livestock, personnel |
 | Scribal hands | H103, H117, H121 |
-| Tablets | KN As(1) 604+606+5863+$fr..1, KN Db 1263.2, KN Dq(1) 440.2 |
+| Tablets | KN As(1) 604+606+5863+$fr.1, KN Db 1263.2, KN Dq(1) 440.2 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

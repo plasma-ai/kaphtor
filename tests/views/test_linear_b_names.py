@@ -40,7 +40,7 @@ def sample_entry(
         "tablet_series": ["Da"],
         "administrative_domains": ["livestock"],
         "prosopographical_slices": ["kn_da_dg"],
-        "morphological_tags": ["pre_greek_to_anthroponym"],
+        "morphological_tags": ["aegean_to_anthroponym"],
         "scribal_hands": ["H117"],
         "attestations": ["KN Da 1156.2"],
         "frequency": 1,
@@ -63,7 +63,7 @@ def sample_entry(
 
 def test_only_active_intact_entries_ship():
     lb = linear_b_names.LinearBNames([
-        sample_entry("pa-i-to", affiliation="pre_greek_minoan", categories=["place_name"], gender=None),
+        sample_entry("pa-i-to", affiliation="aegean", categories=["place_name"], gender=None),
         sample_entry("]broken", intact=False),
         sample_entry("ghost-name", intact=True, suppressed=True),
         sample_entry("*83-re-jo", affiliation="unknown", undeciphered_signs=["*83"]),

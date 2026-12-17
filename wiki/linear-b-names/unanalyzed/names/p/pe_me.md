@@ -8,10 +8,10 @@ form: "pe-me"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # pe-me
@@ -32,6 +32,13 @@ Male personal name (No Greek etymology).
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `p-m` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Linear B, Pylos | pe-\[•\] | held | PY Ae 26, DAMOS 4306 (pe-ṃẹ). PTT3 13 (\*pe-me\*: \*pe-\[•\]\* is perhaps better). DMic II 98 (pe-mẹ). Ventris and Chadwick 1956, 176 (pe-mo). Killen 2024, 1006. Nakassis 2013, 335 no. 604 | Melena and Firth 2021; Aura Jorro; Killen 2024 | Severe damage to the second sign leaves the lemma epigraphically unstable: DAMOS 4306 prints pe-ṃẹ, DMic II 98 prints pe-mẹ, Ventris and Chadwick (1956, 176) initially preferred pe-mo (spermōi), and PTT3 13 reads pe-\[•\], precluding etymological adjudication. |
+| Linear B, Pylos | o-pi | control | PY Ae 26, DAMOS 4306. Morpurgo Davies 1983, 292. DMic II 37 s.v. o-pi. Nakassis 2013, 335 no. 604 and n. 371 | Morpurgo Davies 1983; Nakassis 2013 | Syntactic evidence from the slot: in Mycenaean personnel registers the preposition o-pi governing a dative (ko-ru-da-ro-jo do-e-ro o-pi pe-ṃẹ VIR 4\[) regularly introduces a personal supervisor's name, supporting an anthroponym despite the damaged second sign. |
 
 ## Pylos prosopography (Nakassis 2013)
 

@@ -8,10 +8,10 @@ form: "ti-ma"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ti-ma
@@ -34,6 +34,13 @@ Male personal name (No Greek etymology) · `𐀴𐀔`.
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `t-m` |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_rct\|Knossos Room of the Chariot Tablets]] |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Greek proposal | Τίμας | rejected | KN Vc &lt;317&gt;, DAMOS 298. CoMIK I 125 (missing tablet; recto from Scripta Minoa II, verso from Handlist). Georgiev, Lexique s.v.; Ét. Myc. 57, 187, rejected in DMic II 347 n. 1. Killen 2024, 1039 | Georgiev, rejected by DMic | Georgiev reads Τίμας, which Aura Jorro rejects in DMic II 347 n. 1 on labiovelar grounds. Greek τιμή derives from PIE \*kʷi-, which Mycenaean scribes spell with qi-, not dental ti-. |
+| Linear A, Haghia Triada | TI-MA | held | KN Vc &lt;317&gt;, DAMOS 298. HTZf(HM767), bronze figurine (Kanta; RILA-S1 D 21, status doubtful) | di Mino | HTZf(HM767) has the exact two-sign Linear A sequence TI-MA on a bronze figurine from Haghia Triada. RILA-S1 lists the inscription as doubtful, and Vc &lt;317&gt; is a missing Knossos tablet known only from Scripta Minoa II and the Handlist. |
 
 ## Attestations (DAMOS)
 

@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:44Z
 ---
 
 # ko-ru-ta-ta
@@ -64,8 +64,10 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. ko-ru-ta-ta; Vol. I, p. 387 |
 | Killen 2024 | Glossary, p. 979 |
 | Nakassis 2013 | #432, p. 298, certain |
 | linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | DMic I, p. 387 (s.v. ko-ru-ta-ta); Killen 2024, p. 979 (s.v. ko-ru-ta-ta); Nakassis 2013, p. 298 (no. 432, s.v. ko-ru-ta-ta) |
 
 <!-- END kaphtor:record -->

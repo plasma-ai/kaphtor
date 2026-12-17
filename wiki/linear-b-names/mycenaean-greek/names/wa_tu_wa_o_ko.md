@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:39Z
 ---
 
 # wa-tu-wa-o-ko
@@ -57,7 +57,7 @@ Male personal name (Unhedged Greek: πολιόχος, πολιήχος, πολι
 | Tablet series | An |
 | Administrative domains | personnel |
 | Scribal hands | H1 |
-| Tablets | PY An 519+$fr..3 |
+| Tablets | PY An 519+$fr.3 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

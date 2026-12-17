@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # a3-ku-pi-ti-jo
@@ -46,10 +46,10 @@ Killen 2024:940 confirms MN Aiguptios (KN Db 1105); Nikoloudis 2024:313.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Egyptian | ḥwt-kꜣ-ptḥ | candidate | KN Db 1105+1446.B, DAMOS 1012. DULAT 353 s.v. ḥkpt. Killen 2024 p. 940 for Aiguptios | Existing project etymology, Egyptian source comparison | The Egyptian place name associated with Memphis provides a proposed ultimate source for Greek Αἴγυπτος. The Greek ethnic used as a personal name does not identify the bearer’s birthplace. |
-| Ugaritic | ḥkpt | speculative | KTU 4.247:26 and 1.3 VI 15. DULAT 353 | Project comparison, cf. Cline 1999 on possible mediation | The name circulated in a Northwest Semitic setting in both administrative and mythological texts. Its spelling cannot establish the vowels or demonstrate passage through Ugaritic. |
-| Akkadian context at Amarna | hi-ku-up-⸢ta⸣-ah | control | EA 84:37, ORACC P271080 r 037. DULAT 353 | Project comparison | The spelling preserves the labial and a damaged ta. Compare Greek Aiguptios, whose initial diphthong and final adaptation require explanation. |
-| Akkadian context at Amarna | hi-ku-ta-ah | control | EA 139:8, ORACC P270930 o 008 | Project collation | ORACC indexes this as Ḥikuptaḥ but does not write up in the line. A normalized headword would hide this difference from EA 84. |
+| Egyptian | ḥwt-kꜣ-ptḥ | candidate | KN Db 1105+1446.B, DAMOS 1012. DULAT 353 s.v. ḥkpt. Killen 2024 p. 940 for Aiguptios | di Mino (corpus evaluation), on the Egyptian source | The Egyptian place name associated with Memphis provides a proposed ultimate source for Greek Αἴγυπτος. The Greek ethnic used as a personal name does not identify the bearer’s birthplace. |
+| Ugaritic | ḥkpt | speculative | KTU 4.247:26 and 1.3 VI 15. DULAT 353 | di Mino (corpus evaluation), cf. Cline 1999 on possible mediation | The name circulated in a Northwest Semitic setting in both administrative and mythological texts. Its spelling cannot establish the vowels or demonstrate passage through Ugaritic. |
+| Akkadian context at Amarna | hi-ku-up-⸢ta⸣-ah | control | EA 84:37, ORACC P271080 r 037. DULAT 353 | di Mino (corpus evaluation) | The spelling preserves the labial and a damaged ta. Compare Greek Aiguptios, whose initial diphthong and final adaptation require explanation. |
+| Akkadian context at Amarna | hi-ku-ta-ah | control | EA 139:8, ORACC P270930 o 008 | di Mino (corpus evaluation) | ORACC gives the headword Ḥikuptaḥ, but the line has no up (hi-ku-ta-ah). A normalized headword would hide this difference from EA 84. |
 
 ## Attestations (DAMOS)
 

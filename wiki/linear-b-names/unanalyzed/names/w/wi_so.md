@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # wi-so
@@ -41,7 +41,7 @@ Female personal name (No Greek etymology) · `𐀹𐀰`.
 |---|---|---|---|---|---|
 | Linear B, Pylos | wi-sa-to | control | KN Ap 639B.4, DAMOS 582. DMic II 436, Supl. 397. Killen 2024, 1051. PY Vn 130.10, Cn 328.12, DAMOS 5036, 4385. DMic II 436 | di Mino | The Knossian list counts one woman. Only wi-s- recurs in the Pylian man’s name. |
 | Linear A | WI-SA | weak | KN Ap 639B.4, DAMOS 582. DMic II 436, Supl. 397. Killen 2024, 1051. HT 113.2, GORILA I 184–185 | di Mino | Compare the Haghia Triada recipient. The final vowel differs. These two signs alone cannot identify a donor. |
-| Mycenaean Greek | wi-so-wo-pa-na | held | KN Ap 639B.4, DAMOS 582. DMic II 436, Supl. 397. Killen 2024, 1051. PY Sh 740, DAMOS 4967. DMic II 436, Supl. 397 | di Mino | DMic compares the adjective with Greek ἴσος ‘equal’. The supplement prints wi-so-wo-pa-\[. The shared beginning cannot establish this meaning for the woman’s name. |
+| Mycenaean Greek | wi-so-wo-pa-na | held | KN Ap 639B.4, DAMOS 582. DMic II 436, Supl. 397. Killen 2024, 1051. PY Sh 740, DAMOS 4967. DMic II 436, Supl. 397 | di Mino | Aura Jorro (DMic) compares the adjective with Greek ἴσος ‘equal’. The supplement prints wi-so-wo-pa-\[. The shared beginning cannot establish this meaning for the woman’s name. |
 
 ## Attestations (DAMOS)
 

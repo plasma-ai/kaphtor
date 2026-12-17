@@ -5,13 +5,13 @@ desc: "Linear B place name at Knossos, Pylos and 2 more: Homograph pair:. Aegean
 tags: ["linear-b-names", "aegean", "place-name", "theonym"]
 kind: "lb_name"
 form: "e-ra"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "PROBABLE"
 greek_certainty: "hedged"
 substantive: true
 sites: ["KN", "PY", "MY", "TH"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # e-ra
@@ -57,7 +57,7 @@ Encodes two distinct Pre-Greek names under one spelling: Wilson Group I Cretan t
 | Tablet series | Ak(2), D, Da, Db, Dc, Dd, De, Dl(1a), Dq(1), Dq(3), Dv, F, L, Of, Pp, Tn, X, Xa, Xd, Xe, Z |
 | Administrative domains | fragment unknown, livestock, mixed accounting, oil food ritual, personnel, textile, vase inscription, vessels furniture, wool textile |
 | Scribal hands | H103, H108, H117, H118, H119, H121, H217, H303, H44 |
-| Tablets | KN Ak(2) 7022\[+\]7024.3, KN Da 1323+5243+5325+$fr..2, KN Da 1343+7637.2, KN Da 5576+7160.2, KN Db 5680.2, KN Dc 1298.2, KN Dc 1364+1397.2, KN Dc 1370+1488+7189.2, KN Dd 1144+8416+8513.2, KN Dd 5105+7106+8831.2, KN De 7203+8230+8418+9631.2, KN Dl(1a) 940+8779.2, KN Dl(1a) 944.2, KN Dq(3) 45.2, KN Dq(1) 440.1, KN Dv 1330+1404.2, KN Dv 1332.1, KN Dv 1466.2, KN Dv 7140.2, KN Dv 8392+$frr..2 and 14 more |
+| Tablets | KN Ak(2) 7022\[+\]7024.3, KN Da 1323+5243+5325+$fr.2, KN Da 1343+7637.2, KN Da 5576+7160.2, KN Db 5680.2, KN Dc 1298.2, KN Dc 1364+1397.2, KN Dc 1370+1488+7189.2, KN Dd 1144+8416+8513.2, KN Dd 5105+7106+8831.2, KN De 7203+8230+8418+9631.2, KN Dl(1a) 940+8779.2, KN Dl(1a) 944.2, KN Dq(3) 45.2, KN Dq(1) 440.1, KN Dv 1330+1404.2, KN Dv 1332.1, KN Dv 1466.2, KN Dv 7140.2, KN Dv 8392+$frr.2 and 14 more |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 
@@ -65,7 +65,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. e-ra; Vol. I, p. 232; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. e-ra; Vol. I, p. 232; apparatus: aegean |
 | DMic Supl. 2020 | s.v. e-ra; p. 109; modification |
 | Killen 2024 | Glossary, p. 955 |
 | linearb.xyz | goddess name (hera) |

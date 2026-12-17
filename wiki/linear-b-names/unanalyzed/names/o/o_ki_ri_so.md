@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # o-ki-ri-so
@@ -40,7 +40,6 @@ Male personal name (No Greek etymology) · `𐀃𐀑𐀪𐀰`.
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Linear B, Pylos | o-ki-ra | control | PY Cn 202.2, DAMOS 4378. DMic II 22. Nakassis 2013, 323 no. 551. PY Cn 285.13, DAMOS 4382. Nakassis 2013, 323 no. 550 | di Mino | Two shepherds, with 80 and 116 rams. Nakassis suggests Orkhil(l)ās for o-ki-ra and leaves o-ki-ri-so open. |
-| Ugaritic | krs | weak | PY Cn 202.2, DAMOS 4378. DMic II 22. Nakassis 2013, 323 no. 551. DULAT 452 s.v. krs, KTU 4.631:13 | di Mino | The consonants agree if s belongs to the base. Initial o lacks a counterpart and the Ugaritic vowels are unknown. |
 | Ugaritic | ġlṣ | rejected | PY Cn 202.2, DAMOS 4378. DMic II 22. Nakassis 2013, 323 no. 551. DULAT 317 s.v. ġlṣ, KTU 4.52:9 | di Mino | The comparison requires ġ for k, l for r and ṣ for s, with no account of initial o. |
 
 ## Pylos prosopography (Nakassis 2013)

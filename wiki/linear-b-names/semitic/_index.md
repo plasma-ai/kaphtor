@@ -20,7 +20,7 @@ updated: 2026-12-13T14:02:17Z
 | Active intact names | 2 |
 | Kinds | personal names 2, ethnonyms 2 |
 | Greek certainty | Hedged Greek 2 |
-| Standing | Candidate 1, Probable 1 |
+| Standing | Candidate 1, Speculative 1 |
 | Chief sites | Knossos 1 |
 | With compared forms | 2 |
 <!-- END kaphtor:summary -->

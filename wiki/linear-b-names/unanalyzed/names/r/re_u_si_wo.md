@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # re-u-si-wo
@@ -39,7 +39,7 @@ Male personal name (No Greek etymology) · `𐀩𐀄𐀯𐀺`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Mycenaean Greek | re-u-si-wo-qe | candidate | PY Jn 692.6, 725.19, DAMOS 4691, 4694. DMic II 247. PY An 1281.3, DAMOS 4361. Nakassis 2013, 366 no. 745. Killen 2024, 1026 | Nakassis and Killen | a-ka re-u-si-wo-qe VIR 2. The conjunction -qe masks a third occurrence in an exact spelling count. The entry on Jn 725 belongs to the erased draft. |
+| Mycenaean Greek | re-u-si-wo-qe | candidate | PY Jn 692.6, 725.19, DAMOS 4691, 4694. DMic II 247. PY An 1281.3, DAMOS 4361. Nakassis 2013, 366 no. 745. Killen 2024, 1026 | Nakassis and Killen | a-ka re-u-si-wo-qe VIR 2. With the conjunction -qe attached, this is a third occurrence of the name. The entry on Jn 725 belongs to the erased draft. |
 | Linear B, Pylos | ma-ra-si-jo | control | PY Jn 692.6, 725.19, DAMOS 4691, 4694. DMic II 247. PY An 1281.11, Jn 706.9, DAMOS 4361, 4693. Nakassis 2013, §3.1.7, 305–306 no. 467 | di Mino | A second name common to An 1281 and the smith lists. The overlap supports the identification across series, independently of name origin. |
 
 ## Pylos prosopography (Nakassis 2013)

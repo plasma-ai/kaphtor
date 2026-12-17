@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # pu-ma-ra-ko
@@ -39,14 +39,13 @@ Male personal name (No Greek etymology) · `𐀢𐀔𐀨𐀒`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Semitic | pmlk | speculative | DULAT 663, KTU 4.159:4 (RS 15.064), ORACC P520875 o 4 | Project comparison | A complete personal name in a list. The r-series permits l. The explicit ra requires explanation if the donor had a cluster lk. No vocalized witness for this entire name was located. |
-| Semitic | ảbmlk | rejected | DULAT 10, KTU 4.75 IV 10 and RS 19.42:17 | Project comparison | The screen loses initial ả and merges b with p. The spelling a-bi-ma-al-ku rules against a direct equation. |
-| Amorite | MU-TU-MA-LA-KA | control | Gelb AS 21, pp. 152, 626, no. 4823. Huffmon APNM, ARM VIII 6:33′ | Project comparison | Evidence for a written MA-LA-KA sequence in an earlier name. Neither the first element nor the bearer is shared. |
-| Amorite | D-DA-GAN-MA-LA-KU | control | Gelb AS 21, pp. 152, 574, no. 1446. A.3151 III 3 | Project comparison | Feliu 2003, no. 30 n. 648 interprets the second element as ‘messenger’ (mlʾk). This spelling cannot establish the meaning or vocalization of pmlk. |
-| Mycenaean Greek | ka-ko | control | PY Jn 389, Killen 2024, glossary s.v. ka-ko. Meissner 2024, pp. 121–122 | Project comparison | The spelling of khalkos suppresses l before k. A simple \*-malkos would normally give -ma-ko. |
-| Semitic | a-bi-ma-al-ku | control | RS 19.42:17, PRU 6 no. 79. DULAT 10 | Project comparison | This vocalized ảbmlk supports a closed syllable in a different compound. A parallel form for pmlk remains necessary. |
-| Amorite | MA-LA-KU-IL | control | Gelb AS 21, pp. 152, 620, no. 4475. Huffmon APNM, ARM VIII 2:20 | Project comparison | Huffmon discusses distinct nominal and verbal possibilities under malak-. The spelling supplies an initial element in a different name. |
-| Amorite | PU-MA-\[E\]L | control | Gelb AS 21, p. 631, no. 5171 | Project comparison | Gelb segments PU+MA+ʾEL. This is not evidence for a unitary Puma- element. |
+| Semitic | pmlk | speculative | DULAT 663, KTU 4.159:4 (RS 15.064), ORACC P520875 o 4 | di Mino (corpus evaluation) | A complete personal name in a list. The r-series permits l. The explicit ra requires explanation if the donor had a cluster lk. |
+| Amorite | MU-TU-MA-LA-KA | control | Gelb AS 21, pp. 152, 626, no. 4823. Huffmon APNM, ARM VIII 6:33′ | di Mino (corpus evaluation) | Evidence for a written MA-LA-KA sequence in an earlier name. Neither the first element nor the bearer is shared. |
+| Amorite | D-DA-GAN-MA-LA-KU | control | Gelb AS 21, pp. 152, 574, no. 1446. A.3151 III 3 | di Mino (corpus evaluation) | Feliu 2003, no. 30 n. 648 interprets the second element as ‘messenger’ (mlʾk). This spelling cannot establish the meaning or vocalization of pmlk. |
+| Mycenaean Greek | ka-ko | control | PY Jn 389, Killen 2024, glossary s.v. ka-ko. Meissner 2024, pp. 121–122 | di Mino (corpus evaluation) | The spelling of khalkos suppresses l before k. A simple \*-malkos would normally give -ma-ko. |
+| Semitic | a-bi-ma-al-ku | control | RS 19.42:17, PRU 6 no. 79. DULAT 10 | di Mino (corpus evaluation) | This vocalized ảbmlk supports a closed syllable in a different compound. A parallel form for pmlk remains necessary. |
+| Amorite | MA-LA-KU-IL | control | Gelb AS 21, pp. 152, 620, no. 4475. Huffmon APNM, ARM VIII 2:20 | di Mino (corpus evaluation) | Huffmon discusses distinct nominal and verbal possibilities under malak-. The spelling supplies an initial element in a different name. |
+| Amorite | PU-MA-\[E\]L | control | Gelb AS 21, p. 631, no. 5171 | di Mino (corpus evaluation) | Gelb segments PU+MA+ʾEL. This is not evidence for a unitary Puma- element. |
 
 ## Pylos prosopography (Nakassis 2013)
 

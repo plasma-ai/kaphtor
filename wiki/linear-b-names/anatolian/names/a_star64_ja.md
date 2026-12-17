@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:37Z
 ---
 
 # a-*64-ja
@@ -72,7 +72,7 @@ Groups with West Anatolian coastal workgroups on PY Aa/Ab/Ad and matches confirm
 | Tablet series | Aa, Ab, Vn |
 | Administrative domains | personnel, vessels |
 | Scribal hands | H1, H21 |
-| Tablets | PY Aa 701.1, PY Ab 515.2, PY Vn 34+1006+1191\[+\]$fr..2 |
+| Tablets | PY Aa 701.1, PY Ab 515.2, PY Vn 34+1006+1191\[+\]$fr.2 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

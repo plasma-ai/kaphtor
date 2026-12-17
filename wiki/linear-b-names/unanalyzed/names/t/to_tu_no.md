@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["TH", "KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # to-tu-no
@@ -39,9 +39,8 @@ Male personal name (No Greek etymology) · `𐀵𐀶𐀜`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Akkadian context at Ugarit | tu-tu-na | speculative | RS 19.033, PRU 6 no. 54:18, ORACC P503760 r 6. DULAT 870 ttn | Project comparison | ORACC indexes Tutunu among witnesses associated with Siniptiya. The Alašiya label is supplied by repetition from r 3. Initial to- differs from tu- and the ending needs adaptation. Lejeune’s expressive reduplication remains possible (DMic II 372). This is the same document as ka-ša₂-ri, in a different part of the list. |
-| Ugaritic context | ttn | weak | KTU 4.825 VII 2, ORACC P521277 r vii 2′. DULAT 870 | Project comparison | DULAT compares both tu-tu-na and ta-TE-nu. ORACC indexes this alphabetic occurrence as Tatenu. The consonants alone do not identify its vowels or establish a Semitic origin. |
-| Hurrian | tu-du-un-ni | control | Monti 2017 p. 308, Mari register, Tutunni, VHN 323 | Project comparison | A similar repeated sequence occurs in another language. The medial written d, ending and chronological gap need separate explanations. |
+| Akkadian context at Ugarit | tu-tu-na | speculative | RS 19.033, PRU 6 no. 54:18, ORACC P503760 r 6. DULAT 870 ttn | di Mino (corpus evaluation) | ORACC indexes Tutunu among witnesses associated with Siniptiya. The Alašiya label is supplied by repetition from r 3. Initial to- differs from tu- and the ending needs adaptation. Lejeune’s expressive reduplication remains possible (DMic II 372). This is the same document as ka-ša₂-ri, in a different part of the list. |
+| Hurrian | tu-du-un-ni | control | Monti 2017 p. 308, Mari register, Tutunni, VHN 323 | di Mino (corpus evaluation) | A similar repeated sequence occurs in another language. The medial written d, ending and chronological gap need separate explanations. |
 
 ## Attestations (DAMOS)
 

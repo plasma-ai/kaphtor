@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: false
 sites: ["KN", "PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:44Z
 ---
 
 # ka-ke
@@ -45,7 +45,7 @@ Male personal name (Footnote only) · `𐀏𐀐`.
 | Tablet series | An, As(2), Se |
 | Administrative domains | military equipment, personnel |
 | Scribal hands | H1, H101, H127 |
-| Tablets | KN As(2) 1516.10, KN Se 893.1, PY An 519+$fr..6 |
+| Tablets | KN As(2) 1516.10, KN Se 893.1, PY An 519+$fr.6 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

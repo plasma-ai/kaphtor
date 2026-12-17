@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # to-wa-te-u
@@ -37,7 +37,7 @@ Male personal name (No Greek etymology).
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Greek proposal | Thowanteus | candidate | PY Eb 1188.A, Ep 539.11. DMic II 373. Killen 2024, 1043. Nakassis 2013, 391 no. 863 n. 466, following Leukart 1994, 221. Cf. to-wa, PY An 654.11, no. 861 | Leukart via Nakassis | A derivative in -εύς from Thowant- fits the spelling with unwritten nasal before t. ṭọ-wa-te-u and to-wa-te\[-u\] name the same dependent of a-pi-me-de. |
+| Greek proposal | Thowanteus | candidate | PY Eb 1188.A, Ep 539.11. DMic II 373. Killen 2024, 1043. Nakassis 2013, 391 no. 863 n. 466, following Leukart 1994, 221. Cf. to-wa, PY An 654.11, no. 861 | Leukart via Nakassis | A derivative in -εύς from Thowant- fits the spelling with unwritten nasal before t. ṭọ-wa-te-u and to-wa-te\[-u\] are two spellings of the name of one dependent of a-pi-me-de. |
 | Amarna, possible Anatolian | ti₄-wa-te / te-ú-wa-at-ti | weak | PY Eb 1188.A, Ep 539.11. DMic II 373. Killen 2024, 1043. EA 193:2 and 53:57, ORACC P271064 and P270922. Hess 1993, 158 no. 169 | di Mino | Two spellings of the ruler of Lapana. Neither supplies initial to- or accounts for the Pylian ending -e-u. |
 | Ugarit, syllabic personal name | te-wa-⸢ti⸣ | control | PY Eb 1188.A, Ep 539.11. DMic II 373. Killen 2024, 1043. RS 16.145:19, ORACC P503389 rev. 12. Hess 1993, 158 no. 169 | di Mino | A patronymic after DUMU, with a damaged final sign. It illustrates the Near Eastern name family without establishing a Pylian borrowing. |
 

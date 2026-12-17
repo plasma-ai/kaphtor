@@ -8,10 +8,10 @@ form: "na-me"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:46Z
 ---
 
 # na-me
@@ -32,6 +32,14 @@ Personal name (No Greek etymology).
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `n-m` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Middle Assyrian archive | na-i-me | held | PY Mb 1379, pa-ro na-me\[ \*146. DMic I 464 and Supl. s.v. na-me\[. Nakassis 2013, 317. KAM 10, 25 top edge 28 (ORACC P545387), DUMU na-i-me | di Mino | Naʾime occurs under Naʾimu. The Pylian fragment lacks internal i and may preserve only the beginning of a dative. |
+| Ugaritic | nʕmy | weak | PY Mb 1379, pa-ro na-me\[ \*146. DMic I 464 and Supl. s.v. na-me\[. Nakassis 2013, 317. KTU 4.75 v 6. DULAT 607, nʕmy II. Cf. nu-ú-ma-ya, RS 20.07:1 | di Mino | The proposed comparison rests on n and m. The syllabic form supplies a different vowel pattern. |
+| Linear B | pa-ro-na-me\[ | control | PY Mb 1379, pa-ro na-me\[ \*146. DMic I 464 and Supl. s.v. na-me\[. Nakassis 2013, 317. PTT I 271. DMic II 87 s.v. pa-ro-na-me\[ | PTT and DMic | Joining pa-ro to the following signs removes the independent name. The editors of DMic Supl. 2020 prefer a word division after pa-ro. |
 
 ## Attestations (DAMOS)
 

@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # da-o-ta
@@ -39,8 +39,8 @@ Male personal name (No Greek etymology) · `𐀅𐀃𐀲`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Mycenaean Greek context, Cretan place name | da-wo | control | KN Ce 59.2b, Dn 1094.2, F(2) 852.1, DAMOS 56, 1001, 785. Ethnic da-wi-jo on KN Am(1) 568.b, Ga(2) 427.1, DAMOS 519, 395. KN Vc(5) 125, DAMOS 121. DMic I 156, 160. Killen 2024 p. 943 | Project Cretan onomastic control | Vc(5) 125 records only da-o-ta 1 with no administrative context. Scribes at Knossos write intervocalic w regularly in the major Cretan toponym da-wo and its ethnic da-wi-jo, so deriving da-o-ta from \*Dawo- requires explaining the absence of w—especially in the early Room of the Chariot Tablets hand 124-S. Even so, an internal Aegean base da-o- with masculine suffix -tās remains untested and prior to distant phonetic matches. |
-| Anatolian context | Tarḫunta | rejected | BoHa 22.29 (hieroglyphic seal, BONUS2 SCRIBA), Hittite Personal Names 0.1 no. 2481. LAMAN row 4147. Hittite Divine Names 0.2 no. 903 | Project phonological test of the Anatolian storm-god and personal name | Deriving da-o-ta from Tarḫunta demands five unmotivated adjustments across three signs: voicing initial t- to d-, dropping coda r, deleting the Anatolian fricative ḫ, shifting u to o, and leaving nasal n unmarked. No Mycenaean spelling renders Anatolian -ḫun- as plain hiatus vowel o, ruling out this equation. |
+| Mycenaean Greek context, Cretan place name | da-wo | control | KN Ce 59.2b, Dn 1094.2, F(2) 852.1, DAMOS 56, 1001, 785. Ethnic da-wi-jo on KN Am(1) 568.b, Ga(2) 427.1, DAMOS 519, 395. KN Vc(5) 125, DAMOS 121. DMic I 156, 160. Killen 2024 p. 943 | di Mino (corpus evaluation) | Vc(5) 125 records only da-o-ta 1 with no administrative context. Scribes at Knossos write intervocalic w regularly in the major Cretan toponym da-wo and its ethnic da-wi-jo, so deriving da-o-ta from \*Dawo- requires explaining the absence of w—especially in the early Room of the Chariot Tablets hand 124-S. Even so, an internal Aegean base da-o- with masculine suffix -tās remains untested and prior to distant phonetic matches. |
+| Anatolian context | Tarḫunta | rejected | BoHa 22.29 (hieroglyphic seal, BONUS2 SCRIBA), Hittite Personal Names 0.1 no. 2481. LAMAN row 4147. Hittite Divine Names 0.2 no. 903 | di Mino (corpus evaluation), on the Anatolian storm-god and personal name | Deriving da-o-ta from Tarḫunta demands five unmotivated adjustments across three signs: voicing initial t- to d-, dropping coda r, deleting the Anatolian fricative ḫ, shifting u to o, and leaving nasal n unmarked. No Mycenaean spelling renders Anatolian -ḫun- as plain hiatus vowel o, ruling out this equation. |
 
 ## Attestations (DAMOS)
 

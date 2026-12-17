@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ma-ti-ri
@@ -38,7 +38,7 @@ Personal name (No Greek etymology).
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Linear A | \]MA-TE-RE | held | KN Xd 209, DAMOS 198. DMic I 431 s.v. ma-ti-ri\[. PH 15a, GORILA I 305 | di Mino | Phaistos has \]MA-TE-RE \*339 11\[. Knossos has ma-ti-ri\[ alone. Two vowels differ and neither context secures a name. |
+| Linear A | \]MA-TE-RE | held | KN Xd 209, DAMOS 198. DMic I 431 s.v. ma-ti-ri\[. PH 15a, GORILA I 305 | di Mino | A Phaistos record has \]MA-TE-RE \*339 11\[. The Knossos tablets have ma-ti-ri\[ alone. Two vowels differ and neither context secures a name. |
 
 ## Attestations (DAMOS)
 

@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["TI"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # no-di-zo
@@ -38,7 +38,7 @@ Male personal name (No Greek etymology).
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Mycenaean Greek context | di-no-zo | candidate | TI Z 11, &lt;12&gt;, 16 and TH Z 857, 858, DAMOS 5832, 5833, 5837, 5773, 5774. DMic I 476 n. 2. Judson 2013 §3 and Appendix A p. 103 | Judson’s palaeographic comparison | Reversal of the two initial signs and a distinctive form of no link the Theban jars to the Tiryns group. This is an explanation of the written sequence. It does not demonstrate spoken metathesis or identify the language. |
-| Mycenaean Greek context | no-ḍị\[-zo | control | TI Z &lt;13&gt;, &lt;14&gt;, 15, DAMOS 5834–5836. Judson 2013 Appendix A p. 103 n. 138 | Project collation of the larger jar group | These fragmentary records restore the final sign. They supplement the group without providing three more intact readings. Even shorter traces of no alone cannot determine the full name. |
+| Mycenaean Greek context | no-ḍị\[-zo | control | TI Z &lt;13&gt;, &lt;14&gt;, 15, DAMOS 5834–5836. Judson 2013 Appendix A p. 103 n. 138 | di Mino (corpus evaluation), on the larger jar group | The final sign is restored on these fragmentary records. They supplement the group without providing three more intact readings. Even shorter traces of no alone cannot determine the full name. |
 
 ## Attestations (DAMOS)
 

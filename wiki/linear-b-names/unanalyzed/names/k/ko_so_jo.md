@@ -8,10 +8,10 @@ form: "ko-so-jo"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ko-so-jo
@@ -34,6 +34,15 @@ Male personal name (No Greek etymology) · `𐀒𐀰𐀍`.
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `k-s-y` |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_ap\|Knossos Ap textile women]] |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Mycenaean Greek context | ko-so / ko-so-ne | candidate | KN Ap(1) 637.2, DAMOS 580; KN As 40.5, DAMOS 37; KN Db 8383.B, DAMOS 3010; PY Cn 45.2, DAMOS 4375. DMic I 388; Killen 2024, 979–980 | Aura Jorro and Killen | Hand 103 enters ko-so-jo , MUL 1 tu 2\[ under ạ-ke-si-ja , ka-ṃạ\[ on KN Ap(1) 637.2. Aura Jorro and Killen parse the word as the thematic masculine genitive of Knossian ko-so (As 40.5 at da-\*22-to; Db 8383.B \]̣ko-ṣọ at ra-to), denoting an owner of female personnel rather than Palmer's queried woman's nominative (Interpr. 430); Pylian dative pa-ro ko-so-ne on Cn 45.2 reflects a contrasting n-stem. |
+| Linear B, Knossos | \]\*56-so-jo | speculative | KN Ai(3) 1036.1, DAMOS 945; KN Ap(1) 637.2, DAMOS 580. Judson 2020, 116 (citing Lejeune and Godart 1997, 267–268) | Godart; assessed by Judson | Both \]\*56-so-jo at Amnisos (Ai(3) 1036.1, with do-e-ra) and ko-so-jo (with ka-ṃạ\[ on Ap(1) 637) appear as Knossian masculine genitives denoting owners of female slaves. Judson (2020, 116) rejects using the pair to establish \*56 = ko₂ because separate districts prevent identifying one owner and only a single stem sign (-so-) overlaps. |
+| Greek | \*Κόρσων (-ος) | control | KN Ap(1) 637.2, DAMOS 580. DMic I 388 n. 1 s.vv. ko-so, ko-so-ne (citing Landau 1958, 74, 181, 188 and Georgiev, Lexique). Killen 2024, 979–980 | Landau and Georgiev via DMic | Rival: Greek \*Κόρσος / \*Κόρσων (cf. Aeolic κόρσα, Attic κόρρη) accommodates thematic genitive ko-so-jo (\*Κόρσοιο) and nasal dative ko-so-ne (\*Κόρσωνει) with unwritten coda r. Disyllabic ko-so equally aligns with Knossos -so shepherd names (Civitillo 2025, 4 n. 13), and Killen (2024, 980) prints no Greek equivalent. |
+| Hurrian / Ugarit onomastic context | ku-ši-ia / ku-šá-ya | weak | KN Ap(1) 637.2, DAMOS 580. Mari, VHN 183, Monti 2017, 263 (ko/už=i=ya); Šemšara 1:168, Monti 2017, 409 (ku-ši-ya); RS 19.65:13 (PRU 6 72), DULAT 511 s.v. kṯy II; cf. BM 103198:10–11 (ku-sí-ia), de Boer 2014, 377 | di Mino | Tablets from Mari, Šušarrā, and Ugarit have masculine names in ku-š/s-i/a-ya (alongside alphabetic bn kšy on KTU 4.794:2, DULAT 505, and Egyptian kšjj in PNM v6). Because ko-so-jo carries Greek thematic genitive -o-jo on two-sign stem ko-so, comparing the whole three-sign string conflates an inflectional ending with Near Eastern hypocoristic -ya. |
 
 ## Attestations (DAMOS)
 

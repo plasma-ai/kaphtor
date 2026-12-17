@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ka-pu-ro
@@ -38,8 +38,8 @@ Male personal name (No Greek etymology) · `𐀏𐀢𐀫`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Hurrian? | ka-bu-li | candidate | RS 18.022, PRU 6 no. 55:30, ORACC P503712 r 13. DULAT 423 s.v. kb/pl(n) | Project comparison following DULAT for the possible affiliation | DUMU.MUNUS identifies the daughter of Kabulu. The comparison with KN V(4) 832.2 needs p for b, r for l and an adapted ending. The Greek reading also fits these signs. |
-| Hurrian | ka-ap-ú-lu | speculative | Šemšara 2:94, Monti 2017 p. 408, Šušarrā register s.v. Kapulu | Project comparison | Monti normalizes kab=o/ul=o. This older name supports a Hurrian alternative for the Ugarit comparison. It cannot establish a route to Crete. |
+| Hurrian? | ka-bu-li | candidate | RS 18.022, PRU 6 no. 55:30, ORACC P503712 r 13. DULAT 423 s.v. kb/pl(n) | di Mino (corpus evaluation), following DULAT for the possible affiliation | DUMU.MUNUS marks the daughter of Kabulu. The comparison with KN V(4) 832.2 needs p for b, r for l and an adapted ending. The Greek reading also fits these signs. |
+| Hurrian | ka-ap-ú-lu | speculative | Šemšara 2:94, Monti 2017 p. 408, Šušarrā register s.v. Kapulu | di Mino (corpus evaluation) | Monti normalizes kab=o/ul=o. This older name supports a Hurrian alternative for the Ugarit comparison. It cannot establish a route to Crete. |
 | Greek | \*Κάμπυλος | candidate | DMic I 317 n. 1, citing Ilievski, Acta Myc. II 270, 278–279 | Ilievski via DMic | Greek καμπύλος fits with unexpressed nasal before p, r-series for l and unwritten final s. The KN V(4) 832.2 roster gives no distinguishing description. |
 | Linear A | KA-PO-RU | weak | HT 115a.5, GORILA I 189. DMic Supl. 2020 p. 151 s.v. ka-pu-ro | Landenius Enegren p. 128 via DMic Supl. | Middle PO differs from pu even if final -u and -o alternate. The administrative entry followed by 1 need not denote a person. |
 
@@ -52,7 +52,7 @@ Male personal name (No Greek etymology) · `𐀏𐀢𐀫`.
 | Tablet series | V(4) |
 | Administrative domains | vessels |
 | Scribal hands | H225 |
-| Tablets | KN V(4) 832+961+8666+$fr..2 |
+| Tablets | KN V(4) 832+961+8666+$fr.2 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

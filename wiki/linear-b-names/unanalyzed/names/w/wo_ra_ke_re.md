@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # wo-ra-ke-re
@@ -38,8 +38,8 @@ Male personal name (No Greek etymology).
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Hurrian | ỉwrġl | held | DULAT 129, KTU 4.244:26 | Project comparison | KN Vc 170 has wo-ra-ke-re\[. The comparison also drops the initial vowel and assumes a value for ġ. |
-| Hurrian | ỉwrkl | held | DULAT 129, KTU 3.4:2, 13, 18 | Project comparison | The right boundary is open. DMic II, pp. 445–446 records the rival restoration wo-ra-ke-re\[-we\]. |
+| Hurrian | ỉwrġl | held | DULAT 129, KTU 4.244:26 | di Mino (corpus evaluation) | KN Vc 170 has wo-ra-ke-re\[. The comparison also requires dropping the initial vowel and assuming a value for ġ. |
+| Hurrian | ỉwrkl | held | DULAT 129, KTU 3.4:2, 13, 18 | di Mino (corpus evaluation) | The right boundary is open. DMic II, pp. 445–446 records the rival restoration wo-ra-ke-re\[-we\]. |
 
 ## Attestations (DAMOS)
 
@@ -58,6 +58,8 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. wo-ra-ke-re\[; Vol. II, p. 445 |
 | Killen 2024 | Glossary, p. 1052 |
+| Literature | DMic II, pp. 445–446 (s.v. wo-ra-ke-re\[); Killen 2024, Vol. II, p. 1052 (s.v. wo-ra-ke-re\[) |
 
 <!-- END kaphtor:record -->

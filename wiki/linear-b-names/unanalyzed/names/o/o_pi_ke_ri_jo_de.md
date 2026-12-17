@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/unanalyzed/names/o/o_pi_ke_ri_jo_de
 title: "o-pi-ke-ri-jo-de"
-desc: "Linear B place name at Pylos. Unanalyzed; No Greek etymology."
+desc: "Linear B place name at Pylos (Hedged Greek: Σχεῖον, σχεδόν). Unanalyzed."
 tags: ["linear-b-names", "unanalyzed", "place-name"]
 kind: "lb_name"
 form: "o-pi-ke-ri-jo-de"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
-greek_certainty: "none"
+greek_certainty: "hedged"
 substantive: false
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:47Z
 ---
 
 # o-pi-ke-ri-jo-de
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Place name (No Greek etymology) · `𐀃𐀠𐀐𐀪𐀍𐀆`.
+Place name (Hedged Greek: Σχεῖον, σχεδόν, σχεδός, χεῖον) · `𐀃𐀠𐀐𐀪𐀍𐀆`.
 
 | Field | Value |
 |---|---|
@@ -30,7 +30,8 @@ Place name (No Greek etymology) · `𐀃𐀠𐀐𐀪𐀍𐀆`.
 | Linear B script | `𐀃𐀠𐀐𐀪𐀍𐀆` |
 | Language layer | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] |
 | Standing | Unanalyzed |
-| Greek certainty | No Greek etymology |
+| Greek certainty | Hedged Greek |
+| Greek candidates | Σχεῖον, σχεδόν, σχεδός, χεῖον, χεῖος, ἐπι, ἐπισχεῖον, Ἐπισχεῖον |
 | Consonantal skeleton | `p-k-r-y-d` |
 | Strata | [[wiki/linear-b-names/guide/strata/py_an\|Pylos An personnel]] |
 

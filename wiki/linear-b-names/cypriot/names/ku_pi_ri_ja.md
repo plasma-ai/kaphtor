@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: []
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ku-pi-ri-ja
@@ -36,7 +36,7 @@ updated: 2026-12-13T14:34:21Z
 
 ## Note
 
-DMic Supl. 2020:197 confirms unanimous interpretation Κύπριος 'Cypriot' (Killen 2024:983).
+Aura Jorro (DMic Supl. 2020:197) confirms unanimous interpretation Κύπριος 'Cypriot' (Killen 2024:983).
 
 ## Attestations (DAMOS)
 

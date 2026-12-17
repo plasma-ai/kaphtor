@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # si-ra-ta
@@ -39,7 +39,7 @@ Male personal name (No Greek etymology) · `𐀯𐀨𐀲`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Greek proposal | \*Σιλάτας | held | PY Jn 750.6. DMic II 297. Killen 2024, 1032. Landau, Namen 129, cited with a question mark in DMic II 297 n. 1 | Landau, via DMic | Linear B ra can write /la/ and final /s/ can go unwritten. The bronze allotment identifies a smith but gives no lexical gloss. |
+| Greek proposal | \*Σιλάτας | held | PY Jn 750.6. DMic II 297. Killen 2024, 1032. Landau, Namen 129, cited with a question mark in DMic II 297 n. 1 | Landau, via DMic | Linear B ra can write /la/ and final /s/ can go unwritten. The bronze allotment records a smith but gives no lexical gloss. |
 | Hurrian, Karana | zi-ri-it-ta | weak | PY Jn 750.6. DMic II 297. Killen 2024, 1032. Monti 2017, 397 s.v. Ziritta, citing Sasson 1979, 12 | di Mino | The double consonant could go unmarked. Initial zi beside si and medial ri beside ra still require explanation. |
 | Linear A | SI-RA | control | PY Jn 750.6. DMic II 297. Killen 2024, 1032. HT 49a, SI-RA 1 before A-RU 1 | di Mino | Only the first two syllables recur. The list gives no evidence for treating -ta as a suffix here. |
 

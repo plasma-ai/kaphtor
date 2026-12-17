@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ka-ta-ni-ja
@@ -38,8 +38,7 @@ Ethnonym (Footnote only).
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Aegean toponym? in Mycenaean Greek context | ka-ta-no | candidate | KN X 795, DAMOS 728. KN L 771.1–2, DAMOS 704. DMic I 329. Killen 2024 p. 970 | Killen and DMic on southwestern Cretan Kantanos | On KN X 795 ka-ta-no stands beside wa-tu\[, which Killen (2024, 970) tentatively takes as the place name Kantanos (Κάντανος in southwestern Crete), yielding the cloth ethnic \*Kantaniai? on L 771.1–2. Fragmentary context on X 795 leaves the toponymic identification less secure than e-ko-so or qa-mo. |
-| Mycenaean Greek | ka-ta-no | control | PY Eb 890.1 and Ep 705.2, DAMOS 4522 and 4580. Nakassis 2013 p. 280 no. 355. Killen 2024 p. 970 | Nakassis and Killen on the Pylos man's name | At Pylos an identical spelling writes a servant of the god, read as \*Katānōr? (Killen 2024, 970) or Kastanōr (Nakassis 2013, 280 no. 355). Separate this anthroponym from the Knossos place-name candidate on X 795. |
-| Amorite / Akkadian at Mari | QA-TA-NIM-KI | rejected | Gelb AS 21 p. 631 no. 5207 (cf. no. 5211 QA-ṬA₃-NIM-KI, lemma QAṬAN-IM, GN genitive at Mari; nominative/oblique no. 5206 QA-TA-NA-KI) | Project test of automated Amorite comparison | Gelb (AS 21, 631 no. 5207) indexes QA-TA-NIM-KI as the Akkadian genitive singular of Syrian Qaṭna (gentilic QA-TA-NA-A-JI-KI, no. 5203). Equating -ni- of ka-ta-ni-ja with the inflectional case ending -im cuts across morpheme boundaries, while KN X 795 attests a local base ka-ta-no. |
+| Mycenaean Greek | ka-ta-no | control | PY Eb 890.1 and Ep 705.2, DAMOS 4522 and 4580. Nakassis 2013 p. 280 no. 355. Killen 2024 p. 970 | Nakassis and Killen on the Pylos man's name | At Pylos an identical spelling is the name of a servant of the god, read as \*Katānōr? (Killen 2024, 970) or Kastanōr (Nakassis 2013, 280 no. 355). This anthroponym is distinct from the Knossos place-name candidate on X 795. |
 
 ## Attestations (DAMOS)
 
@@ -49,7 +48,7 @@ Ethnonym (Footnote only).
 | Sites | Knossos (2) |
 | Tablet series | L |
 | Administrative domains | textile |
-| Tablets | KN L 771+$fr..1, KN L 771+$fr..2 |
+| Tablets | KN L 771+$fr.1, KN L 771+$fr.2 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

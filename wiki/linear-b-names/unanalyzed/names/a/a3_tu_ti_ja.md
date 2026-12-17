@@ -8,10 +8,10 @@ form: "a3-tu-ti-ja"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # a3-tu-ti-ja
@@ -32,6 +32,12 @@ Ethnonym (No Greek etymology).
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `t-t-y` |
 
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Linear B, Knossos | \]a₃-tu-ti-wạ\[ | held | KN L(1) 5949.b, DAMOS 2078. DMic I 140 s.v. \]a₃-tu-ti-jạ\[, 141 s.v. \]a₃-tu-ti-wạ\[. KT IV 235. Docs.² 537 | KT IV 235; Aura Jorro, DMic I 140–141 | KN L(1) 5949.b (Hand 103, below \] , pa-we-a\[ in .a) preserves \]a3-tu-ti-j̣ạ\[ broken at both edges with an underdotted final sign. DMic I 140 enters the bracketed fragment \]a₃-tu-ti-jạ\[ as a possible feminine ethnic (Docs.² 537), and DMic I 141 records the competing reading \]a₃-tu-ti-wạ\[ (KT IV 235); because both ends are lost and the final sign is disputed, the word is fragmentary rather than intact. |
+
 ## Attestations (DAMOS)
 
 | Field | Value |
@@ -49,6 +55,9 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. a3-tu-ti-ja; Vol. I, p. 140 |
+| Killen 2024 | Glossary, p. 940 |
 | linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | DMic I, p. 140; DMic I, p. 141; Killen 2024, p. 940 |
 
 <!-- END kaphtor:record -->

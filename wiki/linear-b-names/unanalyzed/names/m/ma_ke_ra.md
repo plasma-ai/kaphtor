@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ma-ke-ra
@@ -42,7 +42,7 @@ Male personal name (No Greek etymology) · `𐀔𐀐𐀨`.
 | Greek lexical proposal | μάχαιρα | held | KN V 831.3. DMic I 419. Killen 2024, 985. Stella, SMEA 4 (1967), 121–122, cited in DMic I 419 n. 1. LARES s.v. machaira, Etymology and morphology | Stella via DMic | Stella compares a common noun. The personnel list gives no independent support for that reading. |
 | Biblical Hebrew | מְכֵרֹתֵיהֶם | held | KN V 831.3. DMic I 419. Killen 2024, 985. Gen 49:5. HALOT no. 5180 s.v. \*מְכֵרָה. DMic I 419 n. 1. LARES s.v. machaira | Stella via DMic, checked against HALOT | Stella compares Hebrew makhērā through μάχαιρα. HALOT gives “plan, recommendation” for the disputed plural. This cannot establish a Hebrew source for the Knossian name. |
 | Biblical Hebrew | מָכִיר | control | KN V 831.3. DMic I 419. Killen 2024, 985. Gen 50:23. 2 Sam 9:4–5. HALOT no. 5152 | di Mino | Māḵîr is a personal name. The different medial vowel, final -a and later documentation limit the comparison. |
-| Middle Assyrian archive, Ṭabete | ma-ki-ri | weak | KN V 831.3. DMic I 419. Killen 2024, 985. TabT05A-617+ obv. 9′ and lower edge 11′, ORACC P532049, Makiru | di Mino | Both lines have a male determinative. The sequence m-k-r recurs, but ki-ri differs from ke-ra and the archive alone cannot identify the name’s language. |
+| Middle Assyrian archive, Ṭabete | ma-ki-ri | weak | KN V 831.3. DMic I 419. Killen 2024, 985. TabT05A-617+ obv. 9′ and lower edge 11′, ORACC P532049, Makiru | di Mino | Both lines have a male determinative. The sequence m-k-r recurs, but ki-ri differs from ke-ra, and the name’s language cannot be identified from the archive alone. |
 
 ## Attestations (DAMOS)
 

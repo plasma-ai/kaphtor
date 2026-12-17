@@ -8,10 +8,10 @@ form: "e-wi-ku-wo-te"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # e-wi-ku-wo-te
@@ -32,6 +32,13 @@ Place name (No Greek etymology) · `𐀁𐀹𐀓𐀺𐀳`.
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `w-k-w-t` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Greek | \*-wontei (e-ri-no-wo-te / sa-ri-nu-wo-te) | candidate | PY Na 604, DAMOS 4849. PY Mn 456.8–9, DAMOS 4771. DMic I 267 n. 1. Killen 2024, 961. Ventris and Chadwick, Docs. 148, Docs.² 547 | Ventris, Chadwick, and Killen via DMic | Ventris, Chadwick, and Killen (2024, 961) identify the productive Mycenaean Greek locative toponymic ending -wontei (\*-ϝοντει), parallel to Pylian e-ri-no-wo-te and sa-ri-nu-wo-te on PY Mn 456.8–9. |
+| Greek proposal | \*ἐϝρίκη (ἐρείκη) / \*ἐλϝικ- | speculative | PY Na 604, DAMOS 4849. Doria, Toponomastica 102; Heubeck, BN 11 (1960), 7, 10 n. 26; Deroy, Leveurs 86, via DMic I 267 n. 1. Chantraine, DELG 367 s.v. ἐρείκη | Doria, Heubeck, and Deroy via DMic | Doria derives the base from a phytonym \*ἐϝρίκη (ἐρείκη 'tree-heather', cf. toponym Ἐρεικοῦς in Chantraine DELG 367), while Heubeck queries \*ἐλϝικ- or \*ἐρϝικ- and Deroy compares \*Εὐίσχϝων. None accounts smoothly for the -u- vowel of -ku- before -wo-te without positing an unattested u-stem variant, leaving the root uncertain despite the clear Greek -wontei suffix. |
 
 ## Attestations (DAMOS)
 

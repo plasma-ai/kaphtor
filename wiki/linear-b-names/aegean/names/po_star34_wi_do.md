@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Knossos: Knossian RCT personal name contai
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "po-*34-wi-do"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
 greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # po-*34-wi-do
@@ -38,7 +38,7 @@ updated: 2026-12-13T14:34:21Z
 
 ## Note
 
-Pairs with po-\*34\[ on KN Sc(3) 255 v. (DAMOS 242, fixing Melena 2000 typo Sc 225.v) and carries undeciphered \*34 (DMic II:164–165; Judson 2020).
+Pairs with po-\*34\[ on KN Sc(3) 255 v. (DAMOS 242; Melena 2000 prints Sc 225.v by typo) and carries undeciphered \*34 (DMic II:164–165; Judson 2020).
 
 ## Rival readings
 

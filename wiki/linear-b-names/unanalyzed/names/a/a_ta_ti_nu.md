@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # a-ta-ti-nu
@@ -38,7 +38,7 @@ Male personal name (No Greek etymology).
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Akkadian context at Ugarit | ta-te-nu | weak | RS 19.121, PRU 6 no. 75 rev. 3, ORACC P503814 r 3′. DULAT 870 | Project comparison | An additional initial a- and ti versus te are required. KN F 153A.1 has ạ-ṭạ-ti-nu and Vd 137 a-ta-ti-ṇụ (DAMOS 146, 131). The uncertain signs differ between the two records. |
+| Akkadian context at Ugarit | ta-te-nu | weak | RS 19.121, PRU 6 no. 75 rev. 3, ORACC P503814 r 3′. DULAT 870 | di Mino (corpus evaluation) | An additional initial a- and ti versus te are required. KN F 153A.1 has ạ-ṭạ-ti-nu and Vd 137 a-ta-ti-ṇụ (DAMOS 146, 131). The uncertain signs differ between the two records. |
 
 ## Attestations (DAMOS)
 

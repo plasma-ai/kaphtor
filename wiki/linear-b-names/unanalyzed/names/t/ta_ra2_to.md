@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ta-ra2-to
@@ -38,12 +38,12 @@ Male personal name (No Greek etymology) · `𐀲𐁈𐀵`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Mycenaean Greek context | ta-ra-to | candidate | PY En 74.11–15 and Eo 247.1,6, DAMOS 4558 and 4565. Judson 2020 pp. 73–74 n. 269. Nakassis 2013 no. 806 p. 380 | Judson and Nakassis on the paired land records | Both accounts assign GRA T 1 to a te-o-jo do-e-ro holding land from a3-ti-jo-qo (Eo 247.1, with pa-ro a3-ti-jo-qe on .6). This identifies one holding and supports two spellings of one name. The separate ta-ra-to on An 192.10 need not be the same person. |
-| Ugaritic context, possibly Hurrian | trtn | weak | DMic II 318 s.v. ta-ra-to n. 1 citing K. D. Ktistopoulos, Europa pp. 191 ff. KTU 4.609:28, ORACC X900737 o 28. DULAT 865, 867 | Ktistopoulos via DMic, project test against trd/tn | The name occurs in an alphabetic roster. The proposal was made for ta-ra-to. Extending it to the landholder must also explain ra₂. Final n could be unwritten in Linear B, but the alphabetic text supplies no vowels. DULAT considers a Hurrian connection. |
-| Ugaritic context | trdn | control | KTU 4.617 II 23, ORACC X900745 bottom 2 1. DULAT 865 trd/tn | Project comparison following DULAT | The patronymic bn trdn gives a voiced dental in the alternative spelling. Identifying this with trtn is a lexicographic proposal. It supplies no additional evidence for ra₂ at Pylos. |
-| Akkadian context at Ugarit | {m}ta-ar-ta₂-⸢a⸣-nu | control | RS 19.0121 r 5′, PRU 6 no. 75, ORACC P503814. DULAT 865 cites ta-ar-DA-a-nu | Project collation of DULAT’s syllabic comparison | The syllabic spelling has ar before the dental and -a-nu after it. Reading the Linear B sequence as the same name requires an account of ra₂, the final o and the nasal. The damaged a and alternative sign readings belong to one witness. |
-| Alalakh IV | ᵐ?Ta-ra-at-ta | held | ATmB 342.2:2, AlT 73. Niedorf 2008 pp. 334–335, 491, PDF 352–353, 509 | Project comparison following Niedorf’s uncertainty | The fragment could end in a longer name. The personal determinative is doubtful. Even as Taratta it would put the gemination on the dental, unlike a reading of ra₂ with a doubled liquid. The final vowel also differs. |
-| Ugaritic context | ṯlṭ | control | KTU 4.63 III 5 and 4.96:11, ORACC X900208 r iii 5 and X900241 b.e. 1. DULAT 894 | Project consonant control | The alternative liquid l yields another apparent match if both dental distinctions are neutralized. The alphabetic spelling leaves the liquid, gemination and vowels open. No occupational link to the Pylos landholder is apparent. |
+| Mycenaean Greek context | ta-ra-to | candidate | PY En 74.11–15 and Eo 247.1,6, DAMOS 4558 and 4565. Judson 2020 pp. 73–74 n. 269. Nakassis 2013 no. 806 p. 380 | Judson and Nakassis on the paired land records | Both accounts record GRA T 1 for a te-o-jo do-e-ro holding land from a3-ti-jo-qo (Eo 247.1, with pa-ro a3-ti-jo-qe on .6). This identifies one holding and supports two spellings of one name. The separate ta-ra-to on An 192.10 need not be the same person. |
+| Ugaritic context, possibly Hurrian | trtn | weak | DMic II 318 s.v. ta-ra-to n. 1 citing K. D. Ktistopoulos, Europa pp. 191 ff. KTU 4.609:28, ORACC X900737 o 28. DULAT 865, 867 | Ktistopoulos via DMic; di Mino (corpus evaluation), against trd/tn | The name occurs in an alphabetic roster. The proposal was made for ta-ra-to. Extending it to the landholder must also explain ra₂. Final n could be unwritten in Linear B, but the alphabetic text supplies no vowels. Del Olmo Lete and Sanmartín (DULAT) consider a Hurrian connection. |
+| Ugaritic context | trdn | control | KTU 4.617 II 23, ORACC X900745 bottom 2 1. DULAT 865 trd/tn | di Mino (corpus evaluation), following DULAT | The patronymic bn trdn gives a voiced dental in the alternative spelling. Identifying this with trtn is a lexicographic proposal. It supplies no additional evidence for ra₂ at Pylos. |
+| Akkadian context at Ugarit | {m}ta-ar-ta₂-⸢a⸣-nu | control | RS 19.0121 r 5′, PRU 6 no. 75, ORACC P503814. DULAT 865 cites ta-ar-DA-a-nu | di Mino (corpus evaluation), on the syllabic comparison in DULAT | The syllabic spelling has ar before the dental and -a-nu after it. Reading the Linear B sequence as the same name requires an account of ra₂, the final o and the nasal. The damaged a and alternative sign readings belong to one witness. |
+| Alalakh IV | ᵐ?Ta-ra-at-ta | held | ATmB 342.2:2, AlT 73. Niedorf 2008 pp. 334–335, 491, PDF 352–353, 509 | di Mino (corpus evaluation), following Niedorf’s uncertainty | The fragment could end in a longer name. The personal determinative is doubtful. Even as Taratta it would put the gemination on the dental, unlike a reading of ra₂ with a doubled liquid. The final vowel also differs. |
+| Ugaritic context | ṯlṭ | control | KTU 4.63 III 5 and 4.96:11, ORACC X900208 r iii 5 and X900241 b.e. 1. DULAT 894 | di Mino (corpus evaluation) | With the alternative liquid l, ṯlṭ agrees with the Linear B name in its consonants only if both dental distinctions are neutralized. The alphabetic spelling leaves the liquid, gemination and vowels open. No occupational link to the Pylos landholder is apparent. |
 | Greek | Στράτων | control | PY An 192.10, DAMOS 4334. DMic II 318 s.v. ta-ra-to. Killen 2024 p. 1035 | Killen’s tentative reading restricted to the An occurrence | A possible Greek reading of ta-ra-to on a personnel list does not automatically apply to the En and Eo landholder. His ra₂ spelling remains material to the analysis. |
 
 ## Pylos prosopography (Nakassis 2013)
@@ -67,7 +67,7 @@ Male personal name (No Greek etymology) · `𐀲𐁈𐀵`.
 | Tablet series | En, Eo |
 | Administrative domains | landholding |
 | Scribal hands | H1, H41 |
-| Tablets | PY En 74+$frr..15, PY En 659.6, PY En 659.10, PY En 659.13, PY Eo 351.2, PY Eo 444+$frr..5, PY Eo 471\[+\]855.2 |
+| Tablets | PY En 74+$frr.15, PY En 659.6, PY En 659.10, PY En 659.13, PY Eo 351.2, PY Eo 444+$frr.5, PY Eo 471\[+\]855.2 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

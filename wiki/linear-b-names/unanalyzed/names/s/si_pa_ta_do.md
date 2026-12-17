@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # si-pa-ta-do
@@ -38,9 +38,9 @@ Male personal name (No Greek etymology) · `𐀯𐀞𐀲𐀈`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Mycenaean Greek context | si-pa-ta-no | candidate | KN Dv 5663, DAMOS 1934. PY Jn 832.14, DAMOS 4697. DMic II 295 | Project comparison | Three initial signs are identical across sites. The final do and no distinguish two names. Test a shared base before assigning a divine element to the Knossos ending. |
-| Northwest Semitic | ši-ip-ṭi₃-{d}IŠKUR | weak | RSOu 7 no. 31, ORACC P347869 t.e. 2. DULAT 913 | Project test of a proposed storm-god compound | ORACC reads Šipṭi-Baʿlu. The logogram does not spell out Haddu. The syllabic first member also fails to account regularly for si-pa-ta-. |
-| Ugaritic | ṯpṭbʿl | control | KTU 4.861:5, ORACC P521289 o 5. DULAT 913 | Project comparison | An alphabetic name explicitly contains bʿl. It cautions against choosing a reading of IŠKUR solely to account for Linear B -do. |
+| Mycenaean Greek context | si-pa-ta-no | candidate | KN Dv 5663, DAMOS 1934. PY Jn 832.14, DAMOS 4697. DMic II 295 | di Mino (corpus evaluation) | Three initial signs are identical across sites. The final do and no distinguish two names. A shared base is not established, and a divine element in the Knossos ending depends on one. |
+| Northwest Semitic | ši-ip-ṭi₃-{d}IŠKUR | weak | RSOu 7 no. 31, ORACC P347869 t.e. 2. DULAT 913 | di Mino (corpus evaluation), on a proposed storm-god compound | ORACC reads Šipṭi-Baʿlu. The logogram does not spell out Haddu. The syllabic first member also fails to account regularly for si-pa-ta-. |
+| Ugaritic | ṯpṭbʿl | control | KTU 4.861:5, ORACC P521289 o 5. DULAT 913 | di Mino (corpus evaluation) | An alphabetic name spells out bʿl, which weighs against choosing a reading of IŠKUR solely to account for Linear B -do. |
 
 ## Attestations (DAMOS)
 

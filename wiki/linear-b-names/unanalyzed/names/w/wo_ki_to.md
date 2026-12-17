@@ -8,10 +8,10 @@ form: "wo-ki-to"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # wo-ki-to
@@ -34,6 +34,13 @@ Male personal name (No Greek etymology) · `𐀺𐀑𐀵`.
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `w-k-t` |
 | Strata | [[wiki/linear-b-names/guide/strata/py_cn\|Pylos Cn livestock]] |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Greek proposal | \*Ϝοίκιστος (cf. Οἶκις, Οἴκιος, οἰκίστης, Οἰκίστωρ) | speculative | PY Cn 131.12, DAMOS 4376. DMic II 442 n. 1 citing Georgiev, Lexique s.v. Nakassis 2013 no. 945, p. 410 ('Perhaps Woikistos'). Killen 2024, 1052 | Georgiev apud DMic II; tentatively retained by Nakassis | Georgiev reconstructs a Greek superlative or -to- formation \*Woikistos from \*woikos 'house', and Nakassis (2013, 410) lists 'Perhaps Woikistos' for this Hand 1 herder of 73 sheep at ma-ro. Omission of diphthongal -i- is paralleled on TH Of 36.2 (wo-ko-de, DAMOS 5435, beside KN As 1519.11 wo-i-ko-de, DAMOS 1355), yet DMic II 442 records no accepted Greek reading in its main text. |
+| Linear B, Pylos | wo-ki-ro | control | PY Cn 131.12, DAMOS 4376. PY Cn 328.7, DAMOS 4385. DMic II 441–442. Nakassis 2013 no. 944, p. 410 | di Mino | Within Hand 1's own Pylian Cn livestock archive, wo-ki-ro designates another herder sharing the opening wo-ki- sequence for which García Ramón (2000, 433) and Bartoněk (2003, 409) propose Greek /Worgilos/ while Killen (2024) and Nakassis (2013) leave it unglossed. This same-series pair bears on whether wo-ki-to carries a non-Greek stem with -to suffixation rather than Greek \*Woikistos. |
 
 ## Pylos prosopography (Nakassis 2013)
 

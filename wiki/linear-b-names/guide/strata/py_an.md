@@ -5,7 +5,7 @@ desc: "Names attested on the Pylos An personnel and coastal-watcher tablets (Nak
 tags: ["linear-b-names", "stratum"]
 kind: "lb_guide"
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:02:17Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # Pylos An personnel
@@ -21,9 +21,9 @@ Names attested on the Pylos An personnel and coastal-watcher tablets (Nakassis 2
 | Metric | Value |
 |---|---|
 | Names | 284 |
-| Zero-Greek floor (`none`) | 65 (22.9%) |
-| Without body Greek (`none` + footnote) | 111 (39.1%) |
-| Layers | Unanalyzed 225, Mycenaean Greek 53, Aegean 4, Anatolian 2 |
+| Zero-Greek floor (`none`) | 62 (21.8%) |
+| Without body Greek (`none` + footnote) | 110 (38.7%) |
+| Layers | Unanalyzed 213, Mycenaean Greek 59, Aegean 10, Anatolian 2 |
 
 ## Names in this stratum
 
@@ -52,7 +52,7 @@ Names attested on the Pylos An personnel and coastal-watcher tablets (Nakassis 2
 | [[wiki/linear-b-names/unanalyzed/names/a/a_ki_wo_ni_jo\|a-ki-wo-ni-jo]] | νες, ἀρχω, Ἀλγιγώνιος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_ko_so_ta\|a-ko-so-ta]] | Ἀλκοίτας, αλκς, ἀγω | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 8 |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_ma_to_wo\|a-ma-to-wo]] | Ἀμάθορος, Ἀμαθοῦς, ἀμάω | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 1 |
-| [[wiki/linear-b-names/unanalyzed/names/a/a_mi_ni_so\|a-mi-ni-so]] | Ἀμνισός, Αμν, Εἰλεί | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 12 |
+| [[wiki/linear-b-names/aegean/names/a_mi_ni_so\|a-mi-ni-so]] | Major Cretan Pre-Greek -σσος port and sanctuary toponym Ἀμνισός (base of allative a-mi-ni-so-de; Egyptian ʾa-m(a,i)-ni-š(a,u)) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Hedged Greek | 12 |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_no_ke_we\|a-no-ke-we]] | Ανάγων, Ανδρόγους, Ανοργέες | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 2 |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_no_ra_ta\|a-no-ra-ta]] | Ανήρ, Ανολάτας, Ανολος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 2 |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_nu_wa\|a-nu-wa]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 1 |
@@ -95,9 +95,9 @@ Names attested on the Pylos An personnel and coastal-watcher tablets (Nakassis 2
 | [[wiki/linear-b-names/unanalyzed/names/d/de_wi_jo\|de-wi-jo]] | Δέρριος, Δίος, Δίριος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 2 |
 | [[wiki/linear-b-names/unanalyzed/names/d/di_ko_na_ro\|di-ko-na-ro]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/d/di_qo\|di-qo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | 1 |
-| [[wiki/linear-b-names/unanalyzed/names/d/di_wi_ja\|di-wi-ja]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 3 |
+| [[wiki/linear-b-names/mycenaean-greek/names/di_wi_ja\|di-wi-ja]] | Greek theonym \*Διϝία / Δῖα (&lt; PIE \*diw-iH₂-; spelling variant of di-u-ja) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | No Greek etymology | 3 |
 | [[wiki/linear-b-names/mycenaean-greek/names/di_wi_je_u\|di-wi-je-u]] | Διεύς | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | 1 |
-| [[wiki/linear-b-names/unanalyzed/names/d/di_wo\|di-wo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | 3 |
+| [[wiki/linear-b-names/mycenaean-greek/names/di_wo\|di-wo]] | Mycenaean Greek homographs: DN gen. sg. Διϝός (Διός, Zeus) and MN Δίϝων (Δίων) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Footnote only | 3 |
 | [[wiki/linear-b-names/unanalyzed/names/d/do_qe_ja\|do-qe-ja]] | δορπεία | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 6 |
 | [[wiki/linear-b-names/unanalyzed/names/d/do_qo_ro\|do-qo-ro]] | Δωκ, ολος, ἀμφίπολος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 1 |
 | [[wiki/linear-b-names/mycenaean-greek/names/do_ro_me_u\|do-ro-me-u]] | Δρομεύς, Δρωμές, Δωριός | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | 1 |
@@ -130,7 +130,7 @@ Names attested on the Pylos An personnel and coastal-watcher tablets (Nakassis 2
 | [[wiki/linear-b-names/unanalyzed/names/i/i_na_ne\|i-na-ne]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/i/i_na_ni_ja\|i-na-ni-ja]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | 3 |
 | [[wiki/linear-b-names/unanalyzed/names/i/i_na_o\|i-na-o]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | 3 |
-| [[wiki/linear-b-names/unanalyzed/names/i/i_na_pi\|i-na-pi]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 1 |
+| [[wiki/linear-b-names/unanalyzed/names/i/i_na_pi\|i-na-pi]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/i/i_wa_so\|i-wa-so]] | Ἰασον, Ἄργος, Ἰασος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 4 |
 | [[wiki/linear-b-names/unanalyzed/names/k/ka_da_si_jo\|ka-da-si-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/k/ka_e_sa_me_no\|ka-e-sa-me-no]] | Καλα, Καλε, Καλεσάμενος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 2 |
@@ -138,7 +138,7 @@ Names attested on the Pylos An personnel and coastal-watcher tablets (Nakassis 2
 | [[wiki/linear-b-names/unanalyzed/names/k/ka_ma\|ka-ma]] | Κοιμάν, Κρήτες, Χάρμας | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 12 |
 | [[wiki/linear-b-names/unanalyzed/names/k/ka_nu_ta_jo\|ka-nu-ta-jo]] | Γάνος, Γανωμήδης, Γανωσθέα | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/k/ka_pa_ra2_de\|ka-pa-ra2-de]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | 2 |
-| [[wiki/linear-b-names/unanalyzed/names/k/ka_ra_do_ro\|ka-ra-do-ro]] | χάραδρος, Χάραβρος, Χαλάβριοι | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 11 |
+| [[wiki/linear-b-names/mycenaean-greek/names/ka_ra_do_ro\|ka-ra-do-ro]] | Greek toponym Χάραδρος (8th of the Nine Towns of the Pylian Hither Province; base of the allative ka-ra-do-ro-de) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | 11 |
 | [[wiki/linear-b-names/unanalyzed/names/k/ka_ra_u_ro\|ka-ra-u-ro]] | Κάλυρος, Καλαυρία, Γλαύρος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 2 |
 | [[wiki/linear-b-names/unanalyzed/names/k/ka_ro_ke_e\|ka-ro-ke-e]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/k/ka_sa_to\|ka-sa-to]] | Ξάνθος, Ξανθός, Ξαντο | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 5 |
@@ -151,16 +151,16 @@ Names attested on the Pylos An personnel and coastal-watcher tablets (Nakassis 2
 | [[wiki/linear-b-names/unanalyzed/names/k/ke_re_te\|ke-re-te]] | Κρής, Κρήτης | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/k/ke_wo_no_jo\|ke-wo-no-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/k/ki_du_ro\|ki-du-ro]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | 1 |
-| [[wiki/linear-b-names/mycenaean-greek/names/ki_e_u\|ki-e-u]] | Σκιός, Χίος, κίδος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | 1 |
+| [[wiki/linear-b-names/mycenaean-greek/names/ki_e_u\|ki-e-u]] | Greek personal name / ex-ethnic \*Χιhεύς (beside ki-je-u and ki-e-wo; DMic I:358) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/k/ki_ri_ja_i_jo\|ki-ri-ja-i-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/k/ko_ki_jo\|ko-ki-jo]] | Κοκκίων, Γοργίων, Γόργιος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/k/ko_ma_we\|ko-ma-we]] | κομήεις, Κωμά, βεν | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 3 |
-| [[wiki/linear-b-names/unanalyzed/names/k/ko_ni_ja\|ko-ni-ja]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 1 |
+| [[wiki/linear-b-names/unanalyzed/names/k/ko_ni_ja\|ko-ni-ja]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/k/ko_ni_jo\|ko-ni-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | 1 |
 | [[wiki/linear-b-names/mycenaean-greek/names/ko_ri_si_jo\|ko-ri-si-jo]] | Κορίνθιος, Κορινθίδος, Κορινσίδος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | 2 |
 | [[wiki/linear-b-names/mycenaean-greek/names/ko_ro_ki_ja\|ko-ro-ki-ja]] | Κρο, Κροκεία, Κρόκων | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | 3 |
 | [[wiki/linear-b-names/mycenaean-greek/names/ko_ro_ku_ra_i_jo\|ko-ro-ku-ra-i-jo]] | Κόρκυρα, Κέρκυρα, Κροκύλεια | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | 6 |
-| [[wiki/linear-b-names/unanalyzed/names/k/ko_ro_ze_ka\|ko-ro-ze-ka]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 1 |
+| [[wiki/linear-b-names/aegean/names/ko_ro_ze_ka\|ko-ro-ze-ka]] | Pylian Pre-Greek personal name on PY An 192.6 (single witness shared with ko-ro-su-ka; Lejeune 'prehelénico' on DMic I:387) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/k/ko_sa_ma_ne\|ko-sa-ma-ne]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/k/ko_tu_we\|ko-tu-we]] | Γόρτυς, Γόρτυ, Γόρτυος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 3 |
 | [[wiki/linear-b-names/mycenaean-greek/names/ku_pa_ri_si_jo\|ku-pa-ri-si-jo]] | Κυπαρίσσεως, κυπάρισσος, κυπαρίσσεως | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | 2 |
@@ -174,21 +174,21 @@ Names attested on the Pylos An personnel and coastal-watcher tablets (Nakassis 2
 | [[wiki/linear-b-names/unanalyzed/names/m/ma_ra_te_u\|ma-ra-te-u]] | Μάλαστος, Μάλθεύς, Μαλανθεύς | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 3 |
 | [[wiki/linear-b-names/unanalyzed/names/m/ma_ra_ti_sa\|ma-ra-ti-sa]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 1 |
 | [[wiki/linear-b-names/mycenaean-greek/names/ma_re_u\|ma-re-u]] | λεύς, λέα, λιεῖς | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | 1 |
-| [[wiki/linear-b-names/unanalyzed/names/m/ma_re_wo\|ma-re-wo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 1 |
+| [[wiki/linear-b-names/mycenaean-greek/names/ma_re_wo\|ma-re-wo]] | Greek genitive singular -ēwos of personal name ma-re-u (\*Μᾶλεύς / \*Μαλλεύς, PY An 657.2, DAMOS 4355) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | No Greek etymology | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/m/ma_ri_ti_wi_jo\|ma-ri-ti-wi-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 4 |
 | [[wiki/linear-b-names/unanalyzed/names/m/ma_ta_i\|ma-ta-i]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/m/me_nu_wa\|me-nu-wa]] | Μίνως, Μείνος, Μεινός | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 4 |
 | [[wiki/linear-b-names/mycenaean-greek/names/me_ta_ka_wa\|me-ta-ka-wa]] | Μετακάλ, καλγαίς, μετά | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | 2 |
 | [[wiki/linear-b-names/unanalyzed/names/m/me_ta_pa\|me-ta-pa]] | Μέταπα, Κόκκλος, Μέτανα | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 14 |
 | [[wiki/linear-b-names/mycenaean-greek/names/me_ta_pi_jo\|me-ta-pi-jo]] | τὸς, Μεταπίος, Μέτα | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | 1 |
-| [[wiki/linear-b-names/unanalyzed/names/m/me_te_to_de\|me-te-to-de]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 1 |
+| [[wiki/linear-b-names/aegean/names/me_te_to_de\|me-te-to-de]] | Greek allative -de of Pylian Pre-Greek -to toponym me-te-to (PY An 35.2) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | 1 |
 | [[wiki/linear-b-names/mycenaean-greek/names/me_to_qe_u\|me-to-qe-u]] | Μέτωπος, Μέταπος, Μεταστικός | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | 1 |
-| [[wiki/linear-b-names/unanalyzed/names/m/mi_jo_qa\|mi-jo-qa]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 3 |
+| [[wiki/linear-b-names/mycenaean-greek/names/mi_jo_qa\|mi-jo-qa]] | Greek compound woman's name \*Μιōκʷᾱ (paralleling Knossian -o-qa compound ti-ri-jo-qa) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | No Greek etymology | 3 |
 | [[wiki/linear-b-names/unanalyzed/names/m/mi_ko_no\|mi-ko-no]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/m/mu_ko\|mu-ko]] | Μύκων, Μύσχων, Μόσχων | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 2 |
 | [[wiki/linear-b-names/unanalyzed/names/m/mu_ta_pi\|mu-ta-pi]] | Μυρτών, Μύρτα, μύρτα | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 2 |
 | [[wiki/linear-b-names/unanalyzed/names/m/mu_to_na\|mu-to-na]] | Μύρτων, Μοθωνα, Μυρτώνις | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 2 |
-| [[wiki/linear-b-names/unanalyzed/names/n/ne_do_wo_ta_de\|ne-do-wo-ta-de]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 1 |
+| [[wiki/linear-b-names/mycenaean-greek/names/ne_do_wo_ta_de\|ne-do-wo-ta-de]] | Accusative singular + allative -de (\*Nedwonta-de, 'to the Nedōn') of the eastern Messenian river toponym ne-do-wo-te (Νέδων) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | No Greek etymology | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/n/ne_wo_ki_to\|ne-wo-ki-to]] | \*Αγέλαος, \*Αμφίαλος, \*Αμφίδωρος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 3 |
 | [[wiki/linear-b-names/aegean/names/o_du_star56_ro\|o-du-\*56-ro]] | Non-Greek personal name containing Linear A–inherited sign \*56 (PY An 261.5) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/o/o_ka\|o-ka]] | ἔχω, ὀρχᾶ, ὀρχὴ | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 15 |
@@ -197,7 +197,7 @@ Names attested on the Pylos An personnel and coastal-watcher tablets (Nakassis 2
 | [[wiki/linear-b-names/unanalyzed/names/o/o_pe_ro\|o-pe-ro]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | 46 |
 | [[wiki/linear-b-names/unanalyzed/names/o/o_pi_e_de_i\|o-pi-e-de-i]] | ἐδίαι, ἕδος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/o/o_pi_ke_ri_jo\|o-pi-ke-ri-jo]] | Σχεῖον, σχεδόν, σχεδός | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 1 |
-| [[wiki/linear-b-names/unanalyzed/names/o/o_pi_ke_ri_jo_de\|o-pi-ke-ri-jo-de]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 1 |
+| [[wiki/linear-b-names/unanalyzed/names/o/o_pi_ke_ri_jo_de\|o-pi-ke-ri-jo-de]] | Σχεῖον, σχεδόν, σχεδός | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 1 |
 | [[wiki/linear-b-names/mycenaean-greek/names/o_re_ta\|o-re-ta]] | Ὀρέστης, ὅρος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/o/o_ro_ti_jo\|o-ro-ti-jo]] | Ολόντιος, Ολύνθιος, δλύνθος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 1 |
 | [[wiki/linear-b-names/mycenaean-greek/names/o_ru_ma_si_ja_jo\|o-ru-ma-si-ja-jo]] | Ορυμανθία, χώρα, Ὀρυμανουαῖος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | 1 |
@@ -219,7 +219,7 @@ Names attested on the Pylos An personnel and coastal-watcher tablets (Nakassis 2
 | [[wiki/linear-b-names/mycenaean-greek/names/pi_ri_ja_me_ja\|pi-ri-ja-me-ja]] | Πρίαμος, Πρια, μείας | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | 1 |
 | [[wiki/linear-b-names/aegean/names/pi_ru_te\|pi-ru-te]] | \*Piruns, dative-locative \*Pirunthei (Pre-Greek -νθ- toponym parallel to Τίρυνς, -υνθος) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | 2 |
 | [[wiki/linear-b-names/unanalyzed/names/p/pi_star19_te\|pi-\*19-te]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 1 |
-| [[wiki/linear-b-names/unanalyzed/names/p/pi_star82\|pi-\*82]] | Πίσα, Πίο, Πίοά | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 14 |
+| [[wiki/linear-b-names/aegean/names/pi_star82\|pi-\*82]] | Major Pylian Hither Province district toponym containing undeciphered sign \*82 (allative pi-\*82-de) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Hedged Greek | 14 |
 | [[wiki/linear-b-names/unanalyzed/names/p/pi_wa_to\|pi-wa-to]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 1 |
 | [[wiki/linear-b-names/mycenaean-greek/names/po_ki_ro_qo\|po-ki-ro-qo]] | Ποικιλ, όκες, οκας | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | 3 |
 | [[wiki/linear-b-names/unanalyzed/names/p/po_ra_i\|po-ra-i]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 1 |
@@ -243,7 +243,7 @@ Names attested on the Pylos An personnel and coastal-watcher tablets (Nakassis 2
 | [[wiki/linear-b-names/unanalyzed/names/r/ra_pe_do\|ra-pe-do]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/r/ra_u_ta\|ra-u-ta]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 2 |
 | [[wiki/linear-b-names/unanalyzed/names/r/ra_wa_ra_ta\|ra-wa-ra-ta]] | ΛάFρανθα(ι) | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 1 |
-| [[wiki/linear-b-names/mycenaean-greek/names/ra_wa_ra_ta2\|ra-wa-ra-ta2]] | Λαυρανθία, λαύρα | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | 2 |
+| [[wiki/linear-b-names/aegean/names/ra_wa_ra_ta2\|ra-wa-ra-ta2]] | Pylian Further Province Pre-Greek -nth- toponym \*Λαυρανθία / ra-u-ra-ti-ja | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Unhedged Greek | 2 |
 | [[wiki/linear-b-names/unanalyzed/names/r/re_a_mo\|re-a-mo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/r/re_ka_ta_ne\|re-ka-ta-ne]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/r/re_si_we_i\|re-si-we-i]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 1 |
@@ -268,8 +268,8 @@ Names attested on the Pylos An personnel and coastal-watcher tablets (Nakassis 2
 | [[wiki/linear-b-names/unanalyzed/names/t/ta_nu_ko\|ta-nu-ko]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/t/ta_ra_ke_wi\|ta-ra-ke-wi]] | Αἰτύ, Θραχέγγα, Τράχεια | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/t/ta_ra_to\|ta-ra-to]] | Στράτων, Στράτον | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 2 |
-| [[wiki/linear-b-names/mycenaean-greek/names/ta_ti_qo_we_u\|ta-ti-qo-we-u]] | Στήσιππος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | 1 |
-| [[wiki/linear-b-names/unanalyzed/names/t/te_ko_to_a_pe\|te-ko-to-a-pe]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 5 |
+| [[wiki/linear-b-names/unanalyzed/names/t/ta_ti_qo_we_u\|ta-ti-qo-we-u]] | Στήσιππος, Στάαππος, Στααβογεύς | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 1 |
+| [[wiki/linear-b-names/mycenaean-greek/names/te_ko_to_a_pe\|te-ko-to-a-pe]] | Mycenaean Greek compound toponym variant of te-ko-to-na-pe (τέκτων ἄπης, PY An 5.1–.5, DAMOS 4324) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | No Greek etymology | 5 |
 | [[wiki/linear-b-names/mycenaean-greek/names/te_ko_to_na_pe\|te-ko-to-na-pe]] | τέκτων, ἄππο, εἰμί | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | 3 |
 | [[wiki/linear-b-names/unanalyzed/names/t/te_pe_u\|te-pe-u]] | Τέρπανδρος, Τέχνης | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/t/te_re_ne_we\|te-re-ne-we]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 1 |
@@ -291,7 +291,7 @@ Names attested on the Pylos An personnel and coastal-watcher tablets (Nakassis 2
 | [[wiki/linear-b-names/unanalyzed/names/t/tu_si_je_u\|tu-si-je-u]] | σούς | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 1 |
 | [[wiki/linear-b-names/mycenaean-greek/names/u_pa_ra_ki_ri_ja\|u-pa-ra-ki-ri-ja]] | Υπεράκρια, άγρια, αγία | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/u/u_pi_ja_ki_ri_jo\|u-pi-ja-ki-ri-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | 1 |
-| [[wiki/linear-b-names/unanalyzed/names/u/u_ru_pi_ja_jo\|u-ru-pi-ja-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 4 |
+| [[wiki/linear-b-names/aegean/names/u_ru_pi_ja_jo\|u-ru-pi-ja-jo]] | Pylian ethnic in -iaioi on Pre-Greek substrate stem (PY An 519.11, 654.16, 661.12, Cn 3.6, Na 928.b; Killen 2024:484–485; Beekes 2014:164) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | 4 |
 | [[wiki/linear-b-names/unanalyzed/names/u/u_wa_si\|u-wa-si]] | Υανοι, Υαντες, βαντες | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/w/wa_a2_te_we\|wa-a2-te-we]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/w/wa_ka_ti_ja_ta\|wa-ka-ti-ja-ta]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 1 |
@@ -304,7 +304,7 @@ Names attested on the Pylos An personnel and coastal-watcher tablets (Nakassis 2
 | [[wiki/linear-b-names/unanalyzed/names/w/wi_do_wo_i_jo\|wi-do-wo-i-jo]] | ἰδυῖοι, εἰδὼς | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 2 |
 | [[wiki/linear-b-names/unanalyzed/names/w/wi_nu_ri_jo\|wi-nu-ri-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/w/wi_ri_wo\|wi-ri-wo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 1 |
-| [[wiki/linear-b-names/unanalyzed/names/w/wo_ne_wa\|wo-ne-wa]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 1 |
+| [[wiki/linear-b-names/mycenaean-greek/names/wo_ne_wa\|wo-ne-wa]] | Mycenaean Greek masculine personal name \*Woinēwās (\*Ϝοινήϝας / Οἰνέας, paired with Οἰνεύς from οἶνος 'wine') | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | No Greek etymology | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/w/wo_qe_we\|wo-qe-we]] | FοκέFει(Fοκεύς) | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 2 |
 | [[wiki/linear-b-names/unanalyzed/names/w/wo_ro_tu_mi_ni_jo\|wo-ro-tu-mi-ni-jo]] | Ριθυμνία | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/w/wo_ti_jo\|wo-ti-jo]] | Ὄρθιος, ρόφθος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 3 |

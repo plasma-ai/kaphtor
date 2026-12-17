@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # pe-ri-ta
@@ -41,9 +41,9 @@ Male personal name (Hedged Greek: Περίτας, Πειρίνθος) · `𐀟�
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Semitic | bỉrt | weak | DULAT 201 (II), KTU 4.771:10 | D. R. West 1995, p. 35, cited by DULAT | A place-derived name is possible. Greek Peritās also fits. The register gives no place of origin. |
-| Akkadian context at Amarna | be-ru-ta | weak | EA 114:13, ORACC P270899 o 013. KN V(2) 60.5, DAMOS 57 | Project test of the Beirut comparison | The syllabic city name agrees in the first and last vowels if p represents b. The middle vowel remains u against i. No ethnic label occurs in the Knossos list. |
-| Akkadian context at Ugarit | bi-ru-u₂-ti | control | RS 17.341:14, ORACC P503630 o 14′. DULAT 201 bỉrt (I) | Project comparison | This independent place-name spelling also preserves u. The shared consonants in bỉrt mask this problem. |
-| Greek | Περίτας | candidate | Killen 2024 p. 1008. KN K(1) 875.2 and V(2) 60.5 | Killen 2024 | The Greek name matches the written vowels and permits unwritten final s. This is a stronger formal fit than the tested syllabic spellings of Beirut. |
+| Akkadian context at Amarna | be-ru-ta | weak | EA 114:13, ORACC P270899 o 013. KN V(2) 60.5, DAMOS 57 | di Mino (corpus evaluation), on the Beirut comparison | The syllabic city name agrees in the first and last vowels if p represents b. The middle vowel remains u against i. No ethnic label occurs in the Knossos list. |
+| Akkadian context at Ugarit | bi-ru-u₂-ti | control | RS 17.341:14, ORACC P503630 o 14′. DULAT 201 bỉrt (I) | di Mino (corpus evaluation) | This independent place-name spelling also preserves u. The shared consonants in bỉrt mask this problem. |
+| Greek | Περίτας | candidate | Killen 2024 p. 1008. KN K(1) 875.2 and V(2) 60.5 | Killen 2024 | The Greek name matches the written vowels and permits unwritten final s. This is a stronger formal fit than the syllabic spellings of Beirut. |
 
 ## Attestations (DAMOS)
 

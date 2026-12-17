@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: false
 sites: ["KN", "PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:40Z
 ---
 
 # a-ro-ja
@@ -54,7 +54,7 @@ Personal name (Footnote only) · `𐀀𐀫𐀊`.
 | Tablet series | E, Fn |
 | Administrative domains | landholding, oil food ritual |
 | Scribal hands | H102a, H2 |
-| Tablets | KN E 843+$frr.(4)\[+\]9916\[+\]$fr..6, PY Fn 187.20 |
+| Tablets | KN E 843+$frr.(4)\[+\]9916\[+\]$fr.6, PY Fn 187.20 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

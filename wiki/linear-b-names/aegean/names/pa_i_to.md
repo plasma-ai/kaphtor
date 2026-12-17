@@ -5,13 +5,13 @@ desc: "Linear B place name at Knossos: Phaistos. Aegean, Confirmed."
 tags: ["linear-b-names", "aegean", "place-name"]
 kind: "lb_name"
 form: "pa-i-to"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CONFIRMED"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # pa-i-to
@@ -35,7 +35,7 @@ updated: 2026-12-13T14:34:21Z
 | Consonantal skeleton | `p-t` |
 | Root or stratum | Pre-Greek / Minoan -to (-sto-) toponym |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]] |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_to_toponym\|Pre-Greek -to toponyms]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_to_toponym\|Aegean -to toponyms]] |
 
 ## Note
 
@@ -72,7 +72,7 @@ Read-only cross-link ([[wiki/linear-b-names/guide/linear_a_overlaps|all Linear A
 | Tablet series | Da, Db, Dd, De, Dg, Dm, Dn, Dq(3), Dv, E, F(2), Ga(2), L(6), Le, Od, Od(5), Pp, Sd, So(1), U, Wb, X, Xf |
 | Administrative domains | fragment unknown, landholding, livestock, military equipment, mixed accounting, oil food ritual, sealings labels, spices aromatics, textile, wool textile |
 | Scribal hands | H103, H117, H119, H128, H130, H136, H210, H217, H227, H117 / H132 |
-| Tablets | KN Da 1156+7236.2, KN Da 1161+7187+$fr..2, KN Da 1163+1400.2, KN Da 1164+1421+7169+$fr..2, KN Da 1170+$fr..2, KN Da 1172+$frr.(4).2, KN Da 1173+7121.1, KN Da 1352+5634+$frr..2, KN Da 1378+1405.2, KN Da 1495+5175+5563.2, KN Da 8201+$fr..2, KN Db 1159.2, KN Db 1160+8428+8671.2, KN Db 1344+6017+7268+7950+8235.2, KN Db 1464+7070.2, KN Db 1507.2, KN Dd 1157.2, KN Dd 1171.2, KN Dd 1342.2, KN Dd 1429+5264+5327.2 and 27 more |
+| Tablets | KN Da 1156+7236.2, KN Da 1161+7187+$fr.2, KN Da 1163+1400.2, KN Da 1164+1421+7169+$fr.2, KN Da 1170+$fr.2, KN Da 1172+$frr.(4).2, KN Da 1173+7121.1, KN Da 1352+5634+$frr.2, KN Da 1378+1405.2, KN Da 1495+5175+5563.2, KN Da 8201+$fr.2, KN Db 1159.2, KN Db 1160+8428+8671.2, KN Db 1344+6017+7268+7950+8235.2, KN Db 1464+7070.2, KN Db 1507.2, KN Dd 1157.2, KN Dd 1171.2, KN Dd 1342.2, KN Dd 1429+5264+5327.2 and 27 more |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 
@@ -80,7 +80,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. pa-i-to; Vol. II, p. 68; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. pa-i-to; Vol. II, p. 68; apparatus: aegean |
 | Killen 2024 | Glossary, p. 1001 |
 | Ventris & Chadwick 1956 | p. 146, V.10 |
 | Literature | DMic II:68; Killen 2024; Jiménez Delgado 2024:436-437 |

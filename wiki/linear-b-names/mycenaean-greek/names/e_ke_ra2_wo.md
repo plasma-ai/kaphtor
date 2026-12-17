@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:39Z
 ---
 
 # e-ke-ra2-wo
@@ -32,7 +32,7 @@ updated: 2026-12-13T14:34:21Z
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
 | Standing | Probable |
 | Greek certainty | Hedged Greek |
-| Greek candidates | Ἐχέλαος |
+| Greek candidates | Εγγελάς, λάγος, άγων, γάγων, έγειρα |
 | Consonantal skeleton | `k-r-w` |
 | Root or stratum | Greek ἔχω + λαός (or ἔγχελυς- / \*Enkherr'āwōn) |
 
@@ -73,6 +73,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. e-ke-ra2-wo; Vol. I, p. 210 |
 | DMic Supl. 2020 | s.v. e-ke-ra2-wo; p. 101; modification |
 | Nakassis 2013 | #201, p. 243, certain |
 | Ventris & Chadwick 1956 | p. 417, Appendix II: Index of Personal Names |

@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN", "PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:49Z
 ---
 
 # ri-zo
@@ -62,7 +62,7 @@ Male personal name (Footnote only) · `𐀪𐀿`.
 | Tablet series | An, As, As(3), Bk, V(3), Vs(2) |
 | Administrative domains | livestock or mixed commodities, personnel, vessels |
 | Scribal hands | H101, H102, H104, H105, H115, H1 / H43 |
-| Tablets | KN As 1517.9, KN As(3) 1520\[+\]1526.5, KN Bk 800+$fr..5, KN Vs(2) 1523.9, KN V(3) 7524.2, PY An 261+857+$fr.\[+\]283.9 |
+| Tablets | KN As 1517.9, KN As(3) 1520\[+\]1526.5, KN Bk 800+$fr.5, KN Vs(2) 1523.9, KN V(3) 7524.2, PY An 261+857+$fr.\[+\]283.9 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 
@@ -70,7 +70,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. ri-zo; Vol. II, p. 258; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. ri-zo; Vol. II, p. 258; apparatus: aegean |
 | DMic Supl. 2020 | s.v. ri-zo; p. 317; modification |
 | Killen 2024 | Glossary, p. 1027 |
 | Nakassis 2013 | #750, p. 367, certain |

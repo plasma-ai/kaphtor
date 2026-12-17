@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: true
 sites: []
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # a-re-ka-sa-da-ra
@@ -38,7 +38,7 @@ updated: 2026-12-13T14:34:21Z
 
 ## Note
 
-Keystone Greek → Anatolian onomastic interchange control (Greek o-stem adapted as Anatolian u-stem; Merlin & Obrador-Cursach 2025:328 on Lydian aλikšantru-; Gális 2026:45-51; DMic I:98).
+Keystone case of Greek → Anatolian onomastic interchange (Greek o-stem adapted as Anatolian u-stem; Merlin & Obrador-Cursach 2025:328 on Lydian aλikšantru-; Gális 2026:45-51; DMic I:98).
 
 ## Attestations (DAMOS)
 

@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # i-na-ni-ja
@@ -40,8 +40,6 @@ Place name (Footnote only) · `𐀂𐀙𐀛𐀊`.
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Aegean toponym in Mycenaean Greek context | i-na-ne | candidate | PY An 18.7, DAMOS 4325 (cf. deleted ⟦i-na-pi⟧ on PY An 5.8, DAMOS 4324). PY Ae 8.b, Ae 72.b and An 18.3, DAMOS 4305, 4308 and 4325. DMic I 281. Killen 2024 p. 962 | DMic and Killen on the Pylos toponym pair | Line 7 of PY An 18 records i-na-ne four lines below i-na-ni-ja, paralleling the Messenian alternation of pa-ki-ja-ne and pa-ki-ja-ni-ja (\*-ānes beside derivative \*-āniā). Deleted instrumental-locative ⟦i-na-pi⟧ on An 5.8 reinforces an internal Pylian place-name paradigm whose root stem remains open. |
-| Neo-Assyrian | {1}⸢in⸣-na-an-ni | rejected | SAA 06 338, ORACC P335969 r 14' (Nineveh, normalized Innanni) | Project test of automated Nineveh comparison | Damaged Iron Age witness name at Nineveh postdates Pylos by centuries and belongs to a different onomastic category. Equating its geminate stem with i-na-ni-ja ignores the co-occurring Pylos paradigm i-na-ne and i-na-pi. |
-| Neo-Assyrian | {m}ir-na-ni | rejected | Marqasu 08, ORACC P522553 r 27; Marqasu 21, ORACC P522566 r 27 (Kahramanmaraş, normalized Irnani) | Project test of automated Marqasu comparison | Neo-Assyrian legal witness name from Iron Age Marqasu contains medial r and postdates the Pylos tablets by centuries. Category mismatch and the local pair i-na-ne/i-na-ni-ja rule it out. |
 
 ## Attestations (DAMOS)
 

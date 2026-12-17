@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Knossos: Knossian personal name combining 
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "*49-sa-ro"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
 greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # *49-sa-ro
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-**Knossian personal name combining Linear A–inherited AB49 with Cretan -sa-ro series (KN Vs(1) 653.2, DAMOS 594)** · Knossos personal name (KN Vs(1) 653.2; reclassified from V 653.2)
+**Knossian personal name combining Linear A–inherited AB49 with Cretan -sa-ro series (KN Vs(1) 653.2, DAMOS 594)** · Knossos personal name (KN Vs(1) 653.2; formerly V 653.2)
 
 | Field | Value |
 |---|---|

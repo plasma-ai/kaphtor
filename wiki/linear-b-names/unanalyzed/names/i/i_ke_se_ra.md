@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: false
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:43Z
 ---
 
 # i-ke-se-ra
@@ -45,7 +45,7 @@ Male personal name (Footnote only) · `𐀂𐀐𐀮𐀨`.
 | Tablet series | Df, Dk(2) |
 | Administrative domains | livestock |
 | Scribal hands | H117, H119 |
-| Tablets | KN Df 1496+7228+7244+$fr..2, KN Dk(2) 1077+5292.2 |
+| Tablets | KN Df 1496+7228+7244+$fr.2, KN Dk(2) 1077+5292.2 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

@@ -8,10 +8,10 @@ form: "re-wa-jo"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # re-wa-jo
@@ -33,6 +33,13 @@ Male personal name (No Greek etymology) · `𐀩𐀷𐀍`.
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `r-w-y` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Linear B, Pylos | re-wa-o | candidate | KN L 871.a, DAMOS 803 (Hand 114?). PY Fn 324.13, DAMOS 4612. DMic II 247. Killen 2024, 735, 1026 | Ventris and Chadwick, Docs. 425; Gallavotti, SMEA 5 (1968), 48; Killen 2024, 1026 | Pylian barley recipient re-wa-o stands in the dative singular parallel to Knossian pa-ro , re-wa-jo (textile delivery on L 871.a). Ventris and Chadwick (Docs. 425), Doria, and Gallavotti analyze re-wa-o as a glide-less spelling of re-wa-jo, whereas Ruijgh (Études 225, 235 n. 78) separates them as twin hypocoristics on one stem. |
+| Greek proposal | \*Λεϝαῖος / Λει(ϝ)αῖος | speculative | KN L 871.a, DAMOS 803. Georgiev, Suppl. I s.v.; Ruijgh, Études 225 and n. 78 via DMic II 247 n. 1. Killen 2024, 735, 1026 | Georgiev; Ruijgh via DMic II 247 n. 1 | Ruijgh derives re-wa-jo as a patronymic \*Λεϝαῖος from \*Λεϝᾶς, a hypocoristic built on the lion stem of λέαινα, while Georgiev proposes Λει(ϝ)αῖος. Both rely on unattested Greek intermediate formations, and Killen (2024, 735, 1026) prints MN, dat. without adopting either. |
 
 ## Attestations (DAMOS)
 

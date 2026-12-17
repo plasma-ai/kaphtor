@@ -8,10 +8,10 @@ form: "sa-mu"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # sa-mu
@@ -33,6 +33,13 @@ Male personal name (No Greek etymology).
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `s-m` |
 
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Middle Assyrian archive | sa-a-mu | weak | KN Od 667 lat. inf. DMic II 278. KAJ 131 obv. 6 (ORACC P282145). A 0582 left edge 51 (P282477) | di Mino | Both records permit a male name. Linear B does not mark vowel length. Assur sa-mi belongs to the same lemma Samu and adds no independent support for borrowing. |
+| Linear B | sa-mu-ta-jo | control | KN Od 667 lat. inf. DMic II 278. KN L 520, PY Jn 389.4, Vn 865.3. DMic II 278–279 | di Mino | The longer personal name recurs in wool and personnel records. The break after sa-mu leaves the shorter reading uncertain. |
+
 ## Attestations (DAMOS)
 
 | Field | Value |
@@ -42,7 +49,7 @@ Male personal name (No Greek etymology).
 | Tablet series | Od(1) |
 | Administrative domains | wool textile |
 | Scribal hands | H103 |
-| Tablets | KN Od(1) 667+5898+8292+$fr..3 |
+| Tablets | KN Od(1) 667+5898+8292+$fr.3 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

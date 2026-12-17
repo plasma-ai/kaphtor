@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # pu-nu-so
@@ -34,13 +34,13 @@ Male personal name (No Greek etymology) · `𐀢𐀝𐀰`.
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `p-n-s` |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]] |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_ssos_sa_suffix\|Pre-Greek -ssos / -sa suffix]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_ssos_sa_suffix\|Aegean -ssos / -sa suffix]] |
 
 ## Compared forms
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Linear B, Knossos | pu-na-so | control | KN Df 1233.B, DAMOS 1138. DMic II 171. KN Dn 1096.2, DAMOS 1003. DMic II 170–171. Civitillo 2025, 4 n. 13 | di Mino | The herder at ti-ri-to has nu. The place name beside pu-na-to has na. Keep the two spellings separate. |
+| Linear B, Knossos | pu-na-so | control | KN Df 1233.B, DAMOS 1138. DMic II 171. KN Dn 1096.2, DAMOS 1003. DMic II 170–171. Civitillo 2025, 4 n. 13 | di Mino | At ti-ri-to the herder’s name has nu. The place name beside pu-na-to has na. These are two distinct spellings. |
 
 ## Attestations (DAMOS)
 

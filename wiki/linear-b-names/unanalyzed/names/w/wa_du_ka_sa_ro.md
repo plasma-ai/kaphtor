@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # wa-du-ka-sa-ro
@@ -40,8 +40,8 @@ Male personal name (Hedged Greek: \*Αγέλαος, \*Αμφίαλος, \*Αμφ
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Aegean | ka-sa-ro | candidate | KN C(2) 912+5027.8 and Dv 1450+7270.B, DAMOS 843 and 1313 | Project comparison | The last three signs occur independently as a male name in two hands. Hand 117 also writes the longer form on KN Da 1445+5807.B. A local compound could contain a borrowed element. |
-| Aegean | wa-du-na-ro | control | KN C(2) 912+5027.3, Db 1242.B, Dc 1118.B. Billigmeier, Minos 10, pp. 178, 181 | Billigmeier on wa-du-, project check of scribes | The same initial pair occurs under hands 111 and 117. The proposed Lycian connection is a separate hypothesis. Do not restore the damaged wa-du-\[•\]-to on KN As 1516.8 from this pattern. |
+| Aegean | ka-sa-ro | candidate | KN C(2) 912+5027.8 and Dv 1450+7270.B, DAMOS 843 and 1313 | di Mino (corpus evaluation) | The last three signs occur independently as a male name in two hands. Hand 117 also writes the longer form on KN Da 1445+5807.B. A local compound could contain a borrowed element. |
+| Aegean | wa-du-na-ro | control | KN C(2) 912+5027.3, Db 1242.B, Dc 1118.B. Billigmeier, Minos 10, pp. 178, 181 | Billigmeier on wa-du-, di Mino (corpus evaluation) | The same initial pair occurs under hands 111 and 117. The proposed Lycian connection is a separate hypothesis. This pattern is no ground for restoring the damaged wa-du-\[•\]-to on KN As 1516.8. |
 
 ## Attestations (DAMOS)
 

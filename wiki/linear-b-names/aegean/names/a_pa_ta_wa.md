@@ -5,13 +5,13 @@ desc: "Linear B place name at Knossos: *Aptarwa. Aegean, Probable."
 tags: ["linear-b-names", "aegean", "place-name"]
 kind: "lb_name"
 form: "a-pa-ta-wa"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "PROBABLE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # a-pa-ta-wa
@@ -38,7 +38,7 @@ updated: 2026-12-13T14:34:21Z
 
 ## Note
 
-Reclassified from auto-seeded Greek; classical Ἄπτερα is Greek popular etymology for the Pre-Greek Western Cretan toponym \*Aptarwa (Chadwick 1976:59; DMic I:75; Killen 2024:930).
+Classical Ἄπτερα is Greek popular etymology for the Pre-Greek Western Cretan toponym \*Aptarwa (Chadwick 1976:59; DMic I:75; Killen 2024:930).
 
 ## Rival readings
 
@@ -61,7 +61,7 @@ Reclassified from auto-seeded Greek; classical Ἄπτερα is Greek popular et
 | Tablet series | C, Ce, Co |
 | Administrative domains | livestock |
 | Scribal hands | H107, H124-B, H201 |
-| Tablets | KN Ce 144.3, KN Co 909+7133+7835+$fr..1, KN C 902.10 |
+| Tablets | KN Ce 144.3, KN Co 909+7133+7835+$fr.1, KN C 902.10 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 
@@ -69,7 +69,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. a-pa-ta-wa; Vol. I, p. 75; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. a-pa-ta-wa; Vol. I, p. 75; apparatus: aegean |
 | DMic Supl. 2020 | s.v. a-pa-ta-wa; p. 48; modification |
 | Killen 2024 | Glossary, p. 930 |
 | Ventris & Chadwick 1956 | p. 141, V.10 |

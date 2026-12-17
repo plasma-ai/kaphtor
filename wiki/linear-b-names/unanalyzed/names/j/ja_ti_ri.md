@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ja-ti-ri
@@ -39,9 +39,9 @@ Male personal name (No Greek etymology) · `𐀊𐀴𐀪`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Semitic | ytr | speculative | DULAT 977, KTU 4.710:6 and 4.611 I 15 | Project comparison | A short independent name exists. The consonants agree, but the alphabetic form supplies no vowels. |
-| Undetermined | ia-ti-⸢ri⸣-\[...\] | held | RS 16.286:5, ORACC P503485 o 5. Kinlaw 1967, p. 135. DULAT 977 | Project comparison | Kinlaw lists Yatiri. ORACC reads Yatri-X. The break prevents confirmation of a complete name. |
-| Semitic | ia-ta-ri | weak | RS 15.42+ I 13, ORACC P503308. DULAT 977 | Project comparison | An intact spelling with ta, where Linear B has ti. The Ugarit occurrence follows DUMU. |
+| Semitic | ytr | speculative | DULAT 977, KTU 4.710:6 and 4.611 I 15 | di Mino (corpus evaluation) | A short independent name exists. The consonants agree, but the alphabetic form supplies no vowels. |
+| Undetermined | ia-ti-⸢ri⸣-\[...\] | held | RS 16.286:5, ORACC P503485 o 5. Kinlaw 1967, p. 135. DULAT 977 | di Mino (corpus evaluation) | Kinlaw lists Yatiri. ORACC reads Yatri-X. The break prevents confirmation of a complete name. |
+| Semitic | ia-ta-ri | weak | RS 15.42+ I 13, ORACC P503308. DULAT 977 | di Mino (corpus evaluation) | An intact spelling with ta, where Linear B has ti. The Ugarit occurrence follows DUMU. |
 | Mycenaean Greek | i-ja-te | control | PY Eq 146. Killen 2024, glossary s.v. i-ja-te. DMic I 298, n. 1 | Greek rival after Georgiev | The proposed Greek name \*Ἴατρις invites comparison with iātēr ‘physician’. The difference in the opening spelling needs explanation. |
 
 ## Attestations (DAMOS)

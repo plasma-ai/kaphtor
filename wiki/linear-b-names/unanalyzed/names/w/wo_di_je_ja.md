@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["PY", "KN", "MY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:53Z
 ---
 
 # wo-di-je-ja
@@ -54,7 +54,7 @@ Female personal name (Hedged Greek: ῥόδον, ροδία, δοδία, δόδ�
 | Tablet series | Ap(1), Ub, V, Vn |
 | Administrative domains | mixed accounting, personnel, vessels |
 | Scribal hands | H103, H32, H61 |
-| Tablets | KN Ap(1) 639\[+\]5864.13, MY V 659.1, PY Ub 1318+$FR.+$frr.(11).3, PY Vn 34+1006+1191\[+\]$fr..1 |
+| Tablets | KN Ap(1) 639\[+\]5864.13, MY V 659.1, PY Ub 1318+$FR.+$frr.(11).3, PY Vn 34+1006+1191\[+\]$fr.1 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

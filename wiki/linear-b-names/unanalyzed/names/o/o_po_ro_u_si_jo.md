@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # o-po-ro-u-si-jo
@@ -37,7 +37,7 @@ Male personal name (No Greek etymology).
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Semitic | plsy | rejected | DULAT 662, RS 11.839:2 | Project comparison | píl-sí-ia does not explain the initial o- or medial -ro-u-. Killen (Minos 10, p. 152) considers an ethnic in -o-u-si-jo. |
+| Semitic | plsy | rejected | DULAT 662, RS 11.839:2 | di Mino (corpus evaluation) | píl-sí-ia does not explain the initial o- or medial -ro-u-. Killen (Minos 10, p. 152) considers an ethnic in -o-u-si-jo. |
 
 ## Attestations (DAMOS)
 
@@ -48,7 +48,7 @@ Male personal name (No Greek etymology).
 | Tablet series | As(1) |
 | Administrative domains | personnel |
 | Scribal hands | H103 |
-| Tablets | KN As(1) 603+8157+$fr..2 |
+| Tablets | KN As(1) 603+8157+$fr.2 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

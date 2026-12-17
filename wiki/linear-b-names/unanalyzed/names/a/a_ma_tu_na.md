@@ -8,10 +8,10 @@ form: "a-ma-tu-na"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "footnote_only"
-substantive: false
+substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # a-ma-tu-na
@@ -34,6 +34,13 @@ Personal name (Footnote only) · `𐀀𐀔𐀶𐀙`.
 | Greek certainty | Footnote only |
 | Greek candidates | ἄματος, ἄμτος |
 | Consonantal skeleton | `m-t-n` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Greek proposal | ἄμητος / ἄματος | rejected | PY Fn 187.11, DAMOS 4611. DMic I 54 n. 2. Stella, Civiltà 188 n. 61. Gérard, Mentions 31 | Stella via DMic | Stella connected a-ma-tu-na to Greek ἄμητος or ἄματος 'harvest', and Palmer (Gnomon 34, 1962, 711) posited a cult attendant of u-po-jo-po-ti-ni-ja. Neither proposal accounts for the -u-na ending; Gérard (Mentions 31) and Aura Jorro (DMic I 54) reject both as lacking plausible Greek derivation. DMic I 54 reads ἄμητος. |
+| Egyptian | Mṯn-Ꞽnꞽ | control | PY Fn 187.11, DAMOS 4611. TLA v18. Compare PNM v6 s.v. mꜣj-m-ṯnj | di Mino (corpus evaluation) | Egyptian personal names that share the consonants m-t-n lack initial a- and come from multi-element compounds unrelated to the single Pylian dative. Agreement in three bare consonants alone arises by chance. |
 
 ## Pylos prosopography (Nakassis 2013)
 

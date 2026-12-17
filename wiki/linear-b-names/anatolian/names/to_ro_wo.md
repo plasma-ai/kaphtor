@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["PY", "KN", "TH"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # to-ro-wo
@@ -49,10 +49,10 @@ Proposed Anatolian → Greek ethnic personal name linked to Taruisa/Troy (Milani
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Mycenaean Greek context | to-ro-o | control | PY An 519.1, DAMOS 4347. Killen 2024 p. 1041. Gális 2026 p. 92. Palaima 2007 pp. 202–203 | Project correction to the tablet citation in Gális | An 519.1 reads to-ro-o , o-ka , ro-o-wa. The possible genitive Trō(h)os belongs to to-ro-o. Citing this line for to-ro-wo as Τρωός conflates two spellings and cannot support the inherited Trojan analysis of this entry. |
+| Mycenaean Greek context | to-ro-o | control | PY An 519.1, DAMOS 4347. Killen 2024 p. 1041. Gális 2026 p. 92. Palaima 2007 pp. 202–203 | di Mino (corpus evaluation), on the tablet citation in Gális | An 519.1 reads to-ro-o , o-ka , ro-o-wa. The possible genitive Trō(h)os belongs to to-ro-o. Citing this line for to-ro-wo as Τρωός conflates two spellings and cannot support the Trojan analysis. |
 | Greek | Θρό(ϝ)ος | candidate | PY An 129.5 and Vn 130.8, DAMOS 4332, 5036. TH Gp 164 lat. inf., DAMOS 5389. KN Ag 89, DAMOS 85. DMic II 368 n. 1 and Supl. 366. Palaima 2007 p. 203. Nakassis 2013 no. 857 p. 390 | Lejeune’s Greek analysis as discussed by Palaima | The proposed ‘crier’ permits nominative Θρό(ϝ)ος with ri-na-ko-ro VIR 1 on An and dative Θρό(ϝ)ωι in the phrase pa-ro , to-ro-wo on Vn. The Vn line is .8 in DAMOS, the ninth row counting .2a and .2b. The Theban entry is on the lower edge. The broken Knossos entry and the identity of bearers remain uncertain. |
-| Anatolian place name | Ta-ru-i-sa | held | KUB 23.11 ii 19. LAMAN place 4203, Taruiša. Palaima 2007 pp. 200–203 n. 25. Gális 2026 pp. 91–92 | Project reassessment of the inherited Troy comparison | Even granting the identification of the place with Troy, the vocalism and initial cluster require an account. The genitive cited for the comparison belongs to a different spelling. No context for the bearer independently establishes a Trojan affiliation. |
-| Mycenaean Greek context | to-ro-ja | control | PY Ep 705.6, DAMOS 4580. Killen 2024 p. 1041 | Project comparison following Killen’s tentative Trōiā | This woman is recorded as te-o-jo do-e-ra. The possible geographic interpretation of her name cannot establish a matching masculine name in -wo or a shared origin for the bearers. |
+| Anatolian place name | Ta-ru-i-sa | held | KUB 23.11 ii 19. LAMAN place 4203, Taruiša. Palaima 2007 pp. 200–203 n. 25. Gális 2026 pp. 91–92 | di Mino (corpus evaluation), on the Troy comparison | Even granting the identification of the place with Troy, the vocalism and initial cluster require an account. The genitive cited for the comparison belongs to a different spelling. No context for the bearer independently establishes a Trojan affiliation. |
+| Mycenaean Greek context | to-ro-ja | control | PY Ep 705.6, DAMOS 4580. Killen 2024 p. 1041 | di Mino (corpus evaluation), following Killen’s tentative Trōiā | This woman is recorded as te-o-jo do-e-ra. The possible geographic interpretation of her name cannot establish a matching masculine name in -wo or a shared origin for the bearers. |
 
 ## Pylos prosopography (Nakassis 2013)
 

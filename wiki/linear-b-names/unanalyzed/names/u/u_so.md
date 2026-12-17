@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KH"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # u-so
@@ -37,8 +37,8 @@ Male personal name (No Greek etymology).
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Linear B, Knossos | u-su | candidate | KH Z 22, DAMOS 5700. DMic II 391. KN V 7512.1, DAMOS 2450. Jiménez Delgado, Ariadne suppl. 5 (2024), 443 | Jiménez Delgado on the doublet | The proposed u-su and u-ṣọ doublet keeps s before both vowels. Greek thematization could explain the shift from u to o. The second sign at Khania is uncertain. |
-| Linear A | U-SU | control | KH Z 22, DAMOS 5700. DMic II 391. HT 117a.2, GORILA I 197. KN V 7512.1, DAMOS 2450 | di Mino | Haghia Triada has U-SU 1, Knossos u-su 4. The spelling matches the Knossian form directly. Its relation to Khania depends on the vowel comparison. |
+| Linear B, Knossos | u-su | candidate | KH Z 22, DAMOS 5700. DMic II 391. KN V 7512.1, DAMOS 2450. Jiménez Delgado, Ariadne suppl. 5 (2024), 443 | Jiménez Delgado on the doublet | Both members of the proposed u-su and u-ṣọ doublet have s. Greek thematization could explain the shift from u to o. The second sign at Khania is uncertain. |
+| Linear A | U-SU | control | KH Z 22, DAMOS 5700. DMic II 391. HT 117a.2, GORILA I 197. KN V 7512.1, DAMOS 2450 | di Mino | A Haghia Triada tablet has U-SU 1, a Knossos tablet u-su 4. The spelling matches the Knossian form directly. Its relation to Khania depends on the vowel comparison. |
 | Amorite | UZ-ZU | weak | KH Z 22, DAMOS 5700. DMic II 391. Gelb 1980, AS 21 no. 6278. Monti 2017, 316 s.v. Uzzu | di Mino | A feminine name. Comparing it with the proposed masculine u-ṣọ requires z as s and a change of final vowel. The two catalogues may reflect the same name. |
 
 ## Attestations (DAMOS)

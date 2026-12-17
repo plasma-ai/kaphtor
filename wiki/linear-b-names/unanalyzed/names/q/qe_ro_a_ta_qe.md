@@ -8,10 +8,10 @@ form: "qe-ro-a-ta-qe"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: []
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # qe-ro-a-ta-qe
@@ -33,6 +33,14 @@ Male personal name (No Greek etymology).
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `q-r-t-q` |
 
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Linear B, Knossos | qe-ro a-ta-qe | candidate | KN As(1) 602+650+1639+fr., line 3, DAMOS 550; KN Db 1204.B, V 479.1; PY An 39 v. 9. DMic I 111 s.v. a-ta; DMic II 199 s.v. qe-ro; Killen 2024, 936, 1020 | Aura Jorro; DAMOS; di Mino | DAMOS 550 and Aura Jorro (DMic I 111; DMic II 199) divide the sequence on KN As(1) 602.3 into two coordinated masculine names—qe-ro and a-ta plus enclitic -qe—followed by VIR 2 TELA1 1. Independent attestations of qe-ro on KN Db 1204.B and V 479.1 and of a-ta on PY An 39 v. 9 support the two-name parse matching the count of two men. |
+| Linear B, Knossos | ka-nu-se-u , ta-to-qe / \]ḍạ-ro , a-ka-sa-no\[-qe / p̣ẹ-re-\*82-ta , qo-wa-ke-se-u\[-qe | control | KN As(1) 602+650+1639+fr., lines 3–4, DAMOS 550. CoMIK I 219; Killen 2024, 1020 | di Mino | Hand 103 enters three parallel male pairs on KN As(1) 602.3–4, each carrying a word divider before the -qe-coordinated second name and summing to VIR 2 TELA1 1. That repeated layout favors treating the undivided string on line 3 as an omitted divider between qe-ro and a-ta-qe rather than a single five-sign personal name. |
+| Linear B, Knossos editorial reading | qe-ro-a-ta-qe | held | KN As(1) 602+650+1639+fr., line 3, DAMOS 550. CoMIK I 219; Killen 2024, 1020 | CoMIK I; Killen 2024 | CoMIK I 219 prints qe-ro-a-ta-qe as one continuous sequence with no visible divider, and Killen (2024, 1020) tentatively proposes a single masculine name plus enclitic -kʷe rather than separate qe-ro and a-ta plus -kʷe. Because no Greek or Pre-Greek compound explains qe-ro-a-ta- and the entry tallies VIR 2, the undivided reading stays open. |
+
 ## Attestations (DAMOS)
 
 | Field | Value |
@@ -46,6 +54,8 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. a-ta; Vol. I, p. 111 |
 | Killen 2024 | Glossary, p. 1020 |
+| Literature | DMic I, p. 111 (s.v. a-ta); DMic I, p. 113 (s.v. -A-TA-QE); DMic II, pp. 198–199 (s.v. qe-ro); Killen 2024 Glossary, p. 1020 |
 
 <!-- END kaphtor:record -->

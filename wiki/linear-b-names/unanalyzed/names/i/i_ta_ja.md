@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # i-ta-ja
@@ -40,8 +40,8 @@ Female personal name (Footnote only) · `𐀂𐀲𐀊`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Linear A | I-TA-JA | candidate | HT 28a.6, GORILA I 53. KN Ap 769.2 and Od(1) 537.2, DAMOS 702 and 493. DMic I 288 | Project collation of the existing Linear A match | I-TA-JA is followed by OLE+DI 10. Knossos has i-ta-ja MUL 1 and separately o-pi i-ta-ja\[. Only Ap 769 explicitly identifies a woman. The oil allocation does not establish the recipient’s sex or language. |
-| Biblical Hebrew | ʾIttay | weak | 2 Sam 15:19 and 23:29. Linear A lexicon s.v. I-TA-JA | Project test of the proposed Hebrew name comparison | Gemination could go unwritten, but the later male names end in -ay. A feminine adaptation or a different ending is needed to account for final -ja at Knossos. A short shared sequence cannot identify the source. |
+| Linear A | I-TA-JA | candidate | HT 28a.6, GORILA I 53. KN Ap 769.2 and Od(1) 537.2, DAMOS 702 and 493. DMic I 288 | di Mino (corpus evaluation), on the Linear A parallel | I-TA-JA is followed by OLE+DI 10. The Knossos tablets have i-ta-ja MUL 1 and separately o-pi i-ta-ja\[. Only Ap 769 explicitly records a woman. The oil allocation does not establish the recipient’s sex or language. |
+| Biblical Hebrew | ʾIttay | weak | 2 Sam 15:19 and 23:29. Linear A lexicon s.v. I-TA-JA | di Mino (corpus evaluation), on the proposed Hebrew name comparison | Gemination could go unwritten, but the later male names end in -ay. A feminine adaptation or a different ending is needed to account for final -ja at Knossos. A short shared sequence cannot identify the source. |
 | Greek | \*Ἱσταίᾱ | control | DMic I 288 n. 1, Ruijgh, Études pp. 224 and 226 | Ruijgh’s patronymic interpretation via DMic | An internal feminine formation is possible since initial h and preconsonantal s need not appear in Linear B. The earlier spelling fits this reading as well as continuity of a local name. |
 
 ## Linear A counterpart

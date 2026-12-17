@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:39Z
 ---
 
 # e-ko-to
@@ -56,7 +56,7 @@ Male personal name (Unhedged Greek: Ἔκτωρ, Εκτω) · `𐀁𐀒𐀵`.
 | Tablet series | Eb, En, Eo, Ep |
 | Administrative domains | landholding |
 | Scribal hands | H1, H41 |
-| Tablets | PY Eb 913\[+\]935.2, PY En 74+$frr..7, PY En 74+$frr..17, PY Eo 247.2, PY Eo 276.6, PY Ep 212+1018+1162.3, PY Ep 705.8 |
+| Tablets | PY Eb 913\[+\]935.2, PY En 74+$frr.7, PY En 74+$frr.17, PY Eo 247.2, PY Eo 276.6, PY Ep 212+1018+1162.3, PY Ep 705.8 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

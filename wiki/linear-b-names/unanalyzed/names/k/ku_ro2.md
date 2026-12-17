@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: false
 sites: ["TH", "KN", "PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:44Z
 ---
 
 # ku-ro2
@@ -53,7 +53,7 @@ Personal name (Footnote only) · `𐀓𐁊`.
 | Tablet series | As(1), Ea, Fq, U |
 | Administrative domains | landholding, mixed accounting, oil food ritual, personnel |
 | Scribal hands | H103, H202, H305, H307, H43 |
-| Tablets | KN As(1) 603+8157+$fr..3, KN U 4478+5645+5795+$frr.(6)\[+\]$fr..19, PY Ea 814.1, TH Fq(-) 120.2, TH Fq(-) 138.3, TH Fq(-) 205.2 |
+| Tablets | KN As(1) 603+8157+$fr.3, KN U 4478+5645+5795+$frr.(6)\[+\]$fr.19, PY Ea 814.1, TH Fq(-) 120.2, TH Fq(-) 138.3, TH Fq(-) 205.2 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

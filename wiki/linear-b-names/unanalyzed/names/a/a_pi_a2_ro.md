@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:40Z
 ---
 
 # a-pi-a2-ro
@@ -55,7 +55,7 @@ Personal name (Hedged Greek: Αμφίhαλος) · `𐀀𐀠𐁀𐀫`.
 | Tablet series | An, Ea, On, Qa |
 | Administrative domains | landholding, mixed accounting, personnel, wool textile |
 | Scribal hands | H15, H22, H43, H47 |
-| Tablets | PY Ea 109.2, PY Ea 270.2, PY Ea 922.1, PY Qa 1297.1, PY An 192+$fr..1, PY On 300+375+1446+$frr.(7)\[+\]1074.2 |
+| Tablets | PY Ea 109.2, PY Ea 270.2, PY Ea 922.1, PY Qa 1297.1, PY An 192+$fr.1, PY On 300+375+1446+$frr.(7)\[+\]1074.2 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 
@@ -63,7 +63,11 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. a-pi-a₂-ro; Vol. I, p. 80 |
+| DMic Supl. 2020 | s.v. a-pi-a₂-ro; p. 49; modification |
+| Killen 2024 | Glossary, p. 930 |
 | Nakassis 2013 | #72, p. 206, certain |
 | linearb.xyz | Chadwick & Ventris 1973, Jorro 1985 |
+| Literature | DMic I, p. 80 (s.v. a-pi-a₂-ro); DMic Supl. 2020, p. 49 (s.v. a-pi-a₂-ro); Killen 2024, p. 930 (s.v. a-pi-a₂-ro); Nakassis 2013, pp. 206–207 (Appendix, s.v. a-pi-a₂-ro); Ventris & Chadwick 1956, p. 416 (Index of Personal Names, s.v. a-pi-a₂-ro) |
 
 <!-- END kaphtor:record -->

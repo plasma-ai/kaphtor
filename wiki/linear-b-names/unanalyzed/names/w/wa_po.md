@@ -8,10 +8,10 @@ form: "wa-po"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # wa-po
@@ -34,6 +34,14 @@ Male personal name (No Greek etymology) · `𐀷𐀡`.
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `w-p` |
 
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Greek | Ἤπιος / ἠπύω | rejected | KN Fh 5429+fr., DAMOS 1800 (Hand 141?). Georgiev, Suppl. I s.v. via DMic II 406 n. 1; Landau, Namen 145; Palmer, Interpr. 462; Godart, SMEA 8 (1969), 41, 44; Docs.² 590; Killen 2024, 1047 | Georgiev via DMic | Georgiev tentatively compared Greek Ἤπιος and ἠπύω, while Landau, Palmer, Godart, Aura Jorro, and Killen leave wa-po unetymologized (dative recipient of OLE). Neither Ἤπιος nor ἠπύω possesses an etymological initial digamma (w-), disqualifying the derivation. |
+| Linear B, Pylos | wa-pa-ro-jo / wa-pa-no | control | KN Fh 5429+fr., DAMOS 1800. PY An 656.1, DAMOS 4354; PY Jn 601.4, DAMOS 4688. DMic II 406; Killen 2024, 1047 | di Mino | Pylian masculine names opening in wa-pa- (with competing Greek proposals \*Wapaloio? and \*Walpanos / \*Warpānōr). Two-syllable Knossian wa-po lacks diagnostic suffixes to confirm a shared root. |
+| Linear A | A-WA-PI | control | KN Fh 5429+fr., DAMOS 1800. KN Zf 31, GORILA IV 156–157 and Linear A corpus | di Mino | Knossian Linear A personal name sharing the w-p consonantal sequence (cf. JA-WA-PI). It differs in both the initial vowel (a-) and final vowel (-i vs -o), preventing direct identification with Linear B wa-po. |
+
 ## Attestations (DAMOS)
 
 | Field | Value |
@@ -43,7 +51,7 @@ Male personal name (No Greek etymology) · `𐀷𐀡`.
 | Tablet series | Fh |
 | Administrative domains | oil food ritual |
 | Scribal hands | H141 |
-| Tablets | KN $Fh 5429+$fr..1 |
+| Tablets | KN $Fh 5429+$fr.1 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

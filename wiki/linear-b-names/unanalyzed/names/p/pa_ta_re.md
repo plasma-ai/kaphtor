@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # pa-ta-re
@@ -40,8 +40,8 @@ Male personal name (Footnote only).
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Mycenaean Greek restoration | pa-ta-re\[-u | held | KN Xd 58, DAMOS 55 (ra-to / pa-ta-re\[). Compare \]pa-ta-re\[ on KN X 7765.2, DAMOS 2632. DMic II 89 and n. 1 (citing Stella, Civiltà 209 n. 45). Killen 2024 p. 1004 | Stella’s queried restoration via DMic II 89, collated with X 7765.2 | Every Knossos attestation breaks off after re: Xd 58 preserves ra-to / pa-ta-re\[, and X 7765.2 has doubly broken \]pa-ta-re\[ beneath an erased line. Stella queries an -eus restoration pa-ta-re\[-u linked to Lycian Πατάρη, whereas Killen (2024, p. 1004) leaves pa-ta-re\[ obscure. Right-edge breakage forbids treating pa-ta-re as a complete word. |
-| Mycenaean Greek context | pa-ta-u-na | control | KN As(1) 608 \[+\] 625.2–3, DAMOS 555. DMic II 89. Killen 2024 p. 1004 | Project Knossian stem control | Recorded with VIR entries on a Knossos personnel tablet, pa-ta-u-na (alongside the derivative adjective pa-ta-ti-jo on KN C 911.4, DMic II 89) illustrates intact Knossian names opening with pa-ta-. Until a complete witness of pa-ta-re\[ surfaces, its final segment cannot be bounded. |
-| Hurrian personal name list from Mari | pa-aš-ta-ar-e | rejected | Monti 2017 p. 280 (PDF 292), row 13, citing VHN 228 | Project epigraphic and linguistic test of Monti’s Mari entry Paš-tari | Monti classifies Paš-tari (normalised faž(?)-tari, ‘The fire entered’) as a feminine verbal sentence name from Old Babylonian Mari. Although Mycenaean orthography omits coda s before stops, both Knossos witnesses (Xd 58 and X 7765.2) break off immediately after re\[, giving no evidence of word-final -e, feminine gender, or a Hurrian verbal compound. |
+| Mycenaean Greek context | pa-ta-u-na | control | KN As(1) 608 \[+\] 625.2–3, DAMOS 555. DMic II 89. Killen 2024 p. 1004 | di Mino (corpus evaluation) | Recorded with VIR entries on a Knossos personnel tablet, pa-ta-u-na (alongside the derivative adjective pa-ta-ti-jo on KN C 911.4, DMic II 89) illustrates intact Knossian names opening with pa-ta-. Until a complete witness of pa-ta-re\[ surfaces, its final segment cannot be bounded. |
+| Hurrian personal name list from Mari | pa-aš-ta-ar-e | rejected | Monti 2017 p. 280 (PDF 292), row 13, citing VHN 228 | di Mino (corpus evaluation), on Monti’s Mari entry Paš-tari | Monti classifies Paš-tari (normalised faž(?)-tari, ‘The fire entered’) as a feminine verbal sentence name from Old Babylonian Mari. Although Mycenaean orthography omits coda s before stops, both Knossos witnesses (Xd 58 and X 7765.2) break off immediately after re\[, giving no evidence of word-final -e, feminine gender, or a Hurrian verbal compound. |
 
 ## Attestations (DAMOS)
 

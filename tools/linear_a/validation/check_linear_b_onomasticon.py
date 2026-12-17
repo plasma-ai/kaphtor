@@ -55,12 +55,12 @@ NAME_TYPE_TO_CATEGORY = {
 }
 VALID_GREEK_CERTAINTY = {"unhedged", "hedged", "footnote_only", "none"}
 VALID_LANGUAGE_AFFILIATIONS = {
-    "mycenaean_greek", "pre_greek_minoan", "anatolian", "semitic",
+    "mycenaean_greek", "aegean", "anatolian", "semitic",
     "egyptian", "cypriot", "hurrian", "unknown",
 }
 VALID_CONFIDENCE_TIERS = {"CONFIRMED", "PROBABLE", "CANDIDATE", "SPECULATIVE", "UNANALYZED"}
 VALID_PROVENANCE = {"auto_seeded", "override_curated", "adjudicated"}
-VALID_DMIC_FAMILIES = {"anatolian", "semitic", "egyptian", "cypriot", "hurrian", "pre_greek_minoan"}
+VALID_DMIC_FAMILIES = {"anatolian", "semitic", "egyptian", "cypriot", "hurrian", "aegean"}
 VALID_LA_MATCH_TYPES = {"exact", "exact_lexicon", "stem_variant"}
 LANDMARK_EXACT_OVERLAPS = {"pa-i-to", "se-to-i-ja", "su-ki-ri-ta", "da-i-pi-ta", "pa-de"}
 REQUIRED_RECOVERED_ENTRIES = {
@@ -392,7 +392,7 @@ def check_payload(
         default_prov = "auto_seeded" if set(ov) == {"compared_forms"} else "override_curated"
         if e.get("provenance") != ov.get("provenance", default_prov):
             ov_errors.append(f"{tok}:provenance")
-        for field in ("language_affiliation", "confidence_tier", "name_type", "affiliation_evidence"):
+        for field in ("language_affiliation", "confidence_tier", "name_type", "affiliation_evidence", "greek_certainty"):
             if field in ov and e.get(field) != ov[field]:
                 ov_errors.append(f"{tok}:{field}")
         if "etymology" in ov:

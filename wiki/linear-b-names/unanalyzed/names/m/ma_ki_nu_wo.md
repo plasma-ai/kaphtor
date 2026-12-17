@@ -8,10 +8,10 @@ form: "ma-ki-nu-wo"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:45Z
 ---
 
 # ma-ki-nu-wo
@@ -32,6 +32,13 @@ Male personal name (No Greek etymology).
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `m-k-n-w` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Ugaritic, syllabic personal name | ma-ga-ni | weak | KN Np 858, \]ma-ki-nu-wo CROC. DMic I 419. Killen 2024, 985. RS 17.150+:4, DUMU ma-ga-ni. DULAT 526, mgn III. Cf. KTU 4.617 i 6 | di Mino | The k-series permits /g/. The vowels of -ki-nu- and final -wo remain unexplained. The name may extend to the left. |
+| Linear B | pi-ki-nu-wo, di-ki-nu-wo | control | KN Np 858, \]ma-ki-nu-wo CROC. DMic I 419. Killen 2024, 985. KN Da 5217, Dv 1502 | di Mino | The two flock records repeat the last three signs. This is better evidence for a local name pattern than for division after ma-ki. |
 
 ## Attestations (DAMOS)
 

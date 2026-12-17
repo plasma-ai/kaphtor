@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["KN", "PY", "TH"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:41Z
 ---
 
 # di-wi-ja-wo
@@ -57,7 +57,7 @@ Male personal name (Hedged Greek: Δίγιόγων, Δίον, Διγάγων, ά
 | Tablet series | Na, Ug, Vc(2) |
 | Administrative domains | grain, mixed accounting, vessels |
 | Scribal hands | H1, H124-G, H301 |
-| Tablets | KN Vc(2) 293.1, PY Na 406+1088+$fr..2, TH Ug(-) 11.1 |
+| Tablets | KN Vc(2) 293.1, PY Na 406+1088+$fr.2, TH Ug(-) 11.1 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

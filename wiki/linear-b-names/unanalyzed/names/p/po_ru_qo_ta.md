@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:47Z
 ---
 
 # po-ru-qo-ta
@@ -57,7 +57,7 @@ Male personal name (Hedged Greek: Πολυφόντης, Πολυ, Πολυβώτ
 | Tablet series | Cn, Jn |
 | Administrative domains | bronze metal, livestock |
 | Scribal hands | H1, H2, H21 |
-| Tablets | PY Cn 40.5, PY Cn 437+1063+$frr.\[+\]490+$fr..3, PY Jn 845.3 |
+| Tablets | PY Cn 40.5, PY Cn 437+1063+$frr.\[+\]490+$fr.3, PY Jn 845.3 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

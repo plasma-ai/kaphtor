@@ -8,10 +8,10 @@ form: "wi-ja-we-ra2"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # wi-ja-we-ra2
@@ -34,6 +34,12 @@ Place name (No Greek etymology) · `𐀹𐀊𐀸𐁈`.
 | Consonantal skeleton | `w-y-w-r` |
 | Strata | [[wiki/linear-b-names/guide/strata/py_cn\|Pylos Cn livestock]], [[wiki/linear-b-names/guide/strata/py_jn\|Pylos Jn bronzesmiths]] |
 
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Greek | ἄελλα (\*I-awella / \*Hu-awella) | speculative | PY Cn 643.2, DAMOS 4399. PY Cn 719.9, .11, .12, DAMOS 4402. PY Jn 478.1, DAMOS 4687. PY Mn 1410.1, DAMOS 4780 (wi-ja-ẉẹ\[). DMic II 430 n. 1. Killen 2024, 1050 | Gallavotti, PP 15 (1960), 274; Palmer, Interpr. 280, 463; Heubeck, Coll. Myc. 249 via DMic II 430 n. 1 | Three scholars analyze -we-ra₂ via Greek ἄελλα 'storm-wind' (Aeolic ἄυελλα, with -ra₂ spelling -lla &lt; \*-lya): Heubeck reads \*I-awella, Gallavotti suggests \*Hu-awella (compare εὐήνεμος), and Palmer tentatively offers ϝῖς Ἀϝέλλας (all in DMic II 430). Topographic evidence for this Hither Province locality near pi-\*82 does not confirm a wind compound. |
+
 ## Attestations (DAMOS)
 
 | Field | Value |
@@ -51,6 +57,8 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. wi-ja-we-ra₂; Vol. II, p. 430 |
 | Killen 2024 | Glossary, p. 1050 |
+| Literature | DMic II, p. 430 (s.v. wi-ja-we-ra₂); Killen 2024, Vol. II, p. 1050 |
 
 <!-- END kaphtor:record -->

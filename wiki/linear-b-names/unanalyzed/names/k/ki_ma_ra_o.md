@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/unanalyzed/names/k/ki_ma_ra_o
 title: "ki-ma-ra-o"
-desc: "Linear B ethnonym at Pylos. Unanalyzed; No Greek etymology."
+desc: "Linear B ethnonym at Pylos (Hedged Greek: Κιμαραί, Κιμαρος). Unanalyzed."
 tags: ["linear-b-names", "unanalyzed", "ethnonym"]
 kind: "lb_name"
 form: "ki-ma-ra-o"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
-greek_certainty: "none"
-substantive: false
+greek_certainty: "hedged"
+substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ki-ma-ra-o
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Ethnonym (No Greek etymology) · `𐀑𐀔𐀨𐀃`.
+Ethnonym (Hedged Greek: Κιμαραί, Κιμαρος) · `𐀑𐀔𐀨𐀃`.
 
 | Field | Value |
 |---|---|
@@ -30,8 +30,16 @@ Ethnonym (No Greek etymology) · `𐀑𐀔𐀨𐀃`.
 | Linear B script | `𐀑𐀔𐀨𐀃` |
 | Language layer | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] |
 | Standing | Unanalyzed |
-| Greek certainty | No Greek etymology |
+| Greek certainty | Hedged Greek |
+| Greek candidates | Κιμαραί, Κιμαρος |
 | Consonantal skeleton | `k-m-r` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Linear B, Pylos | ki-ma-ra | candidate | PY Ad 668, DAMOS 4280. PY Aa 63, DAMOS 4168. DMic I 359. Killen 2024, 975 | Palmer, Lejeune, and Killen via DMic | Nominative plural feminine of the same women's textile group on PY Aa 63 (Hand 4), confirming that ki-ma-ra-o on PY Ad 668 (Hand 23, stationed at Further Province capital re-u-ko-to-ro) carries the Mycenaean Greek feminine genitive plural ending -āōn. |
+| Aegean / Cretan toponym | Κίμαρος (\*Κιμαραί) | speculative | PY Ad 668, DAMOS 4280. Strabo 10.4.2. Ruijgh, Forum der Letteren 4 (1963), 237 and Études 366; Lindgren, People II 80–81, via DMic I 359 nn. 3–4 | Ruijgh via DMic | Ruijgh compares the northwestern Cretan promontory Κίμαρος (Strabo 10.4.2), parsing ki-ma-ra / ki-ma-ra-o as an ethnic \*Κιμαραί / \*Κιμαράων matching other Aegean coastal ethnics in Pylian Aa / Ad women's lists (mi-ra-ti-ja, ki-ni-di-ja, ra-mi-ni-ja). Rival: Lindgren (People II 80–81) keeps an occupational term open. |
 
 ## Attestations (DAMOS)
 

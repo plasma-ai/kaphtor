@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ma-ra-si-jo
@@ -38,7 +38,7 @@ updated: 2026-12-13T14:34:21Z
 
 ## Note
 
-Compare pa-qo-ta and pa-qo-si-jo among the smiths. The father’s identity remains open. Mari has -ṣa-ya beside Pylian -si-jo.
+Compare pa-qo-ta and pa-qo-si-jo among the smiths. The father’s identity remains open. At Mari the spelling has -ṣa-ya, beside Pylian -si-jo.
 
 ## Rival readings
 
@@ -53,7 +53,7 @@ Compare pa-qo-ta and pa-qo-si-jo among the smiths. The father’s identity remai
 | Greek reconstruction | \*Ma-ra-to | held | PY An 1281.11, Jn 706.9, DAMOS 4361, 4693. Petruševski 1966, ŽAnt 16, 198, MA-RA-SI-JO, MA-RA-TA | Petruševski | Petruševski derives the name with possessive -io- from unattested \*Ma-ra-to or from ma-ra-ta. |
 | Mycenaean Greek | pa-qo-si-jo | control | PY An 1281.11, Jn 706.9, DAMOS 4361, 4693. PY Jn 310.8, 658.4, DAMOS 4681, 4690. Nakassis 2013, 306 n. 315 | Nakassis | pa-qo-ta beside pa-qo-si-jo, a second pair in -ta and -si-jo among Pylian smiths. |
 | Amorite | Ma-ar-ṣa-ya | weak | PY An 1281.11, Jn 706.9, DAMOS 4361, 4693. ARM IX 291 iii 56′. Huffmon 1965, 52, 135, 234. Gelb 1980, AS 21, 620 no. 4432 | di Mino | A woman at Mari. For the Pylian man, ṣ as s and a change from -ṣa-ya to -si-jo. The Greek patronymic accounts for the ending. |
-| Amorite | MARṢ-AJA | control | PY An 1281.11, Jn 706.9, DAMOS 4361, 4693. Gelb 1980, AS 21, 620 no. 4432, MA-AR-ZA-IA, FN, M. Huffmon 1965, 52 | Gelb on the name, collation by di Mino | Gelb’s analysis of the Mari spelling. Count once with Ma-ar-ṣa-ya. |
+| Amorite | MARṢ-AJA | control | PY An 1281.11, Jn 706.9, DAMOS 4361, 4693. Gelb 1980, AS 21, 620 no. 4432, MA-AR-ZA-IA, FN, M. Huffmon 1965, 52 | Gelb on the name, collation by di Mino | Gelb’s analysis of the Mari spelling. The same name as Ma-ar-ṣa-ya, not a second witness. |
 | Amorite | MA-RU-ZA-IA | control | PY An 1281.11, Jn 706.9, DAMOS 4361, 4693. RA LXV 61 IV 64. Gelb 1980, AS 21, 621 no. 4544 | di Mino | MARUṢ-AJA, a woman’s name. The second vowel differs from both the Mari form and ma-ra-si-jo. |
 
 ## Pylos prosopography (Nakassis 2013)
@@ -83,6 +83,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. ma-ra-si-jo; Vol. I, p. 423 |
 | Killen 2024 | Glossary, p. 985 |
 | Nakassis 2013 | #467, p. 305, certain |
 | Ventris & Chadwick 1956 | p. 421, Appendix II: Index of Personal Names |

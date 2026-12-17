@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:40Z
 ---
 
 # a-na-qo-ta
@@ -50,8 +50,10 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. ạ-na-qo-ta; Vol. I, p. 63 |
 | Killen 2024 | Glossary, p. 928 |
 | Ventris & Chadwick 1956 | p. 415, Appendix II: Index of Personal Names |
 | linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | DMic I, p. 63 (s.v. ạ-na-qo-ta); Killen 2024, p. 928 (s.v. ạ-na-qo-ta) |
 
 <!-- END kaphtor:record -->

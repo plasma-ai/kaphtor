@@ -8,10 +8,10 @@ form: "ri-na-jo"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ri-na-jo
@@ -31,6 +31,14 @@ Place name (No Greek etymology).
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `r-n-y` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Linear B, Knossos | \]ri-na-j̣ọ\[ | control | KN Mc 5818 + 5820 + 8447 + frr.(6).B, DAMOS 2014. DMic II 254. Killen 2024, 705, 1027. Godart, Killen, and Olivier, Minos 24 (1989), 221 | DMic II 254; Killen 2024, 705, 1027; DAMOS 2014 | Primary witness KN Mc 5818.B (Hand 132) preserves damage brackets at both ends and an underdotted final sign (\]ri-na-j̣ọ\[), confirming that the headword is fragmentary rather than intact. Godart, Killen, and Olivier place it in the toponym/ethnic slot of the Mc series alongside ku-ta-to and da-\*22-ti-jo, while the left break leaves a longer stem possible. |
+| Linear B, Knossos | \]ṇạ-jo | held | KN Mc 5818.B, DAMOS 2014. KN C(2) 912.6, DAMOS 843. KT VI 52 via DMic Supl. 2020, 316. Killen 2024, 705 | KT VI 52 via DMic Supl. 2020, 316; Killen 2024, 705 | On KN C(2) 912.6 (Hand 111), DAMOS 843 reads i-ro-to , \[ \]ṇạ-jo OVIS:m 80. KT VI 52 (cited in DMic Supl. 2020, 316 and Killen 2024, 705) notes rị-na-jọ as 'not impossible' in the damaged gap, yet neither witness establishes intact word boundaries. |
+| Linear B, Knossos and Pylos | ri-no / ri-ni-jo | control | KN Mc 5818.B, DAMOS 2014. KN L 693.1, X 722.b, PY Nn 228.1, DAMOS 630, 658, 4888. Killen 2024, 1027 | di Mino | Mycenaean Greek ri-no (/linon/ 'flax, linen') and uncertain KN X 722.b ri-ni-jo share initial ri-n- with \]ri-na-j̣ọ\[. Medial -na- differs from -ni-, and the broken left edge of \]ri-na-j̣ọ\[ prevents confirming a derivative of λίνον. |
 
 ## Attestations (DAMOS)
 

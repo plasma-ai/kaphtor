@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # pa-i
@@ -37,7 +37,7 @@ Male personal name (No Greek etymology).
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Linear B, Knossos | pa-i-to | held | KN E 7339.1, X 9721.B, DAMOS 2317, 3952. DMic II 67. KN E 36, DAMOS 33. Killen 2024, 1001. HT 97a, 120 | di Mino | Compare pi-ra-me-no / pa-i-to GRA 10\[. Both pa-ị\[ entries follow a divider and break before a possible to. Leave the destination unrestored. |
+| Linear B, Knossos | pa-i-to | held | KN E 7339.1, X 9721.B, DAMOS 2317, 3952. DMic II 67. KN E 36, DAMOS 33. Killen 2024, 1001. HT 97a, 120 | di Mino | Compare pi-ra-me-no / pa-i-to GRA 10\[. Both pa-ị\[ entries follow a divider and break before a possible to. The destination stays unrestored. |
 | Greek | παῖς | rejected | KN E 7339.1, X 9721.B, DAMOS 2317, 3952. DMic II 67. Killen 1989, Minos 24, 225 apud DMic II 67 n. 1 | Killen apud DMic | For ‘child, son’ Killen objects that the expected digamma is absent from pa-i. |
 
 ## Attestations (DAMOS)

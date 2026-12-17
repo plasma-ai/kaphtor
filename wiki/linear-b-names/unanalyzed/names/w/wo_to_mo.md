@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # wo-to-mo
@@ -34,16 +34,15 @@ Male personal name (Footnote only) · `𐀺𐀵𐀗`.
 | Greek certainty | Footnote only |
 | Greek candidates | φέρει, φάρμακον, Γόρτομος |
 | Consonantal skeleton | `w-t-m` |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_mo_series\|Pre-Greek -mo series]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_mo_series\|Aegean -mo series]] |
 
 ## Compared forms
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Linear B, Pylos and Knossos | re-ta-mo / a-nu-mo / da-na-mo | control | PY Vn 1314.2, DAMOS 5042; PY Cn(1) 285.3, DAMOS 4382; KN Da 5204.b, De 1362.B, V(3) 503.1, DAMOS 1701, 1249, 465; KN E 847.2, DAMOS 780. DMic II 449; DMic Supl. 2020, 402; Jiménez Delgado 2024, 445 | Jiménez Delgado 2024, 445 | Jiménez Delgado (2024, 445) groups wo-to-mo alongside Pylian re-ta-mo and Knossian -mo names as forms thus far without Indo-European etymology. Hand 49 enters wo-to-mo as the subject of pe-re 'brings' on PY Vn 1314.2 (reclassified from Un 1314.2), though Nakassis (2013, no. 956) and Milani (cited in DMic Supl. 2020, 402 n. 1) treat its personal-name status as conditional. |
-| Greek | Ϝόρτομος | speculative | PY Vn 1314.2, DAMOS 5042. DMic Supl. 2020, 402 n. 1 citing Jiménez Delgado, Sintaxis 106; cf. Jiménez Delgado 2024, 445 | Jiménez Delgado, Sintaxis 106 via DMic Supl. 2020, 402 | Rival: Jiménez Delgado (Sintaxis 106, via DMic Supl. 2020, 402 n. 1) proposes Greek Ϝόρτομος (with initial digamma, misread Γόρτομος in OCR). Six years later, Jiménez Delgado (2024, 445) sets wo-to-mo among Pre-Greek -mo anthroponyms lacking an Indo-European etymology, leaving that compound unconfirmed. |
-| Linear B, Thebes | wo-to-we-ro | control | PY Vn 1314.2, DAMOS 5042; TH V 160, DAMOS 5481. DMic Supl. 2020, 402; Killen 2024, 1053 | Project comparison | Hand 314 records wo-to-we-ro without context on TH V 160, sharing opening wo-to- with Pylian wo-to-mo. Neither hapax yields a Greek gloss or prosopographical link. |
-| Egyptian | Ḥw.t-tmꜣ | weak | PY Vn 1314.2, DAMOS 5042. TLA v18 lemma 885335 | Automated consonant-skeleton screen; vetted by di Mino | Automated W-T-M screening matches Egyptian domain name Ḥw.t-tmꜣ. An estate compound opening with ḥw.t 'enclosure' has no onomastic or contextual link to a Pylian bearer bringing one pa-ma-ko drug. |
+| Linear B, Pylos and Knossos | re-ta-mo / a-nu-mo / da-na-mo | control | PY Vn 1314.2, DAMOS 5042; PY Cn(1) 285.3, DAMOS 4382; KN Da 5204.b, De 1362.B, V(3) 503.1, DAMOS 1701, 1249, 465; KN E 847.2, DAMOS 780. DMic II 449; DMic Supl. 2020, 402; Jiménez Delgado 2024, 445 | Jiménez Delgado 2024, 445 | Jiménez Delgado (2024, 445) groups wo-to-mo alongside Pylian re-ta-mo and Knossian -mo names as forms thus far without Indo-European etymology. Hand 49 enters wo-to-mo as the subject of pe-re 'brings' on PY Vn 1314.2 (formerly Un 1314.2), though Nakassis (2013, no. 956) and Milani (cited in DMic Supl. 2020, 402 n. 1) treat its personal-name status as conditional. |
+| Greek | Ϝόρτομος | speculative | PY Vn 1314.2, DAMOS 5042. DMic Supl. 2020, 402 n. 1 citing Jiménez Delgado, Sintaxis 106; cf. Jiménez Delgado 2024, 445 | Jiménez Delgado, Sintaxis 106 via DMic Supl. 2020, 402 | Rival: Jiménez Delgado (Sintaxis 106, via DMic Supl. 2020, 402 n. 1) proposes Greek Ϝόρτομος. Six years later, Jiménez Delgado (2024, 445) sets wo-to-mo among Pre-Greek -mo anthroponyms lacking an Indo-European etymology, leaving that compound unconfirmed. |
+| Linear B, Thebes | wo-to-we-ro | control | PY Vn 1314.2, DAMOS 5042; TH V 160, DAMOS 5481. DMic Supl. 2020, 402; Killen 2024, 1053 | di Mino (corpus evaluation) | Hand 314 records wo-to-we-ro without context on TH V 160, sharing opening wo-to- with Pylian wo-to-mo. Neither hapax yields a Greek gloss or prosopographical link. |
 
 ## Pylos prosopography (Nakassis 2013)
 

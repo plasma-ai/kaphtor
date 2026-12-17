@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Knossos: Thematized Minoan MN correspondin
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "ma-si-dwo"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "PROBABLE"
 greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ma-si-dwo
@@ -46,8 +46,8 @@ LA -U -&gt; LB -wo thematization pair (Jiménez Delgado 2024:443-444).
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Linear A | MA-SI-DU | candidate | HT 43.1, GORILA I 83. KN Fh 360.b, DAMOS 341. Davis 2026b p. 118 table 3.22 no. 3 and n. 449 | Davis; Woudhuizen | Heading on HT 43 before PA-\*342-I · I · GRA+PA 5, with all three signs intact. Final -DU to Linear B -dwo parallels Linear A -u to Linear B -o thematization, preserving the u-glide before thematic -o; Davis (2026b, 118) lists the pair as a potential male-name match. |
-| Mycenaean Greek | \]-si-du-wo | held | KN Np(2) 1000+5004, DAMOS 916, hand 134. DMic I 428 n. 1, citing Risch, Minos 5 (1957) p. 32 n. 4. Killen 2024 p. 986 | Risch via DMic; Killen | Formerly numbered KN X 1000 before the join with 5004, the saffron tablet preserves \]-si-du-wo CROC N\[. Killen (2024, 986) takes \[ma-\]si-du-wo, if rightly restored, as perhaps a variant spelling of ma-si-dwo; left-edge loss keeps the equation held. |
-| Ugaritic | mṣd | weak | Ugaritic mṣd (I) ‘(feast of) game’ (DULAT 578) and toponym mṣd ‘Fortress’ (Watson 2001 p. 118). Linear A lexicon s.v. MA-SI-DU | Project test of the Linear A lexicon’s √ṣ-w-d proposal | Rival: Semitic \*maṣīdu ‘provisions’ or toponym ‘Fortress’ proposed for Linear A MA-SI-DU. On KN Fh 360.b ma-si-dwo stands in a dative recipient slot on an oil tablet, and neither Ugaritic word is attested as a personal name. |
+| Mycenaean Greek | \]-si-du-wo | held | KN Np(2) 1000+5004, DAMOS 916, hand 134. DMic I 428 n. 1, citing Risch, Minos 5 (1957) p. 32 n. 4. Killen 2024 p. 986 | Risch via DMic; Killen | Formerly numbered KN X 1000 before the join with 5004, the saffron tablet preserves \]-si-du-wo CROC N\[. Killen (2024, 986) takes \[ma-\]si-du-wo, if rightly restored, as perhaps a variant spelling of ma-si-dwo; the left edge is lost, and the equation remains unconfirmed. |
+| Ugaritic | mṣd | weak | Ugaritic mṣd (I) ‘(feast of) game’ (DULAT 578) and toponym mṣd ‘Fortress’ (Watson 2001 p. 118). Linear A lexicon s.v. MA-SI-DU | di Mino (corpus evaluation), on the Linear A √ṣ-w-d proposal | Rival: Semitic \*maṣīdu ‘provisions’ or toponym ‘Fortress’ proposed for Linear A MA-SI-DU. On KN Fh 360.b ma-si-dwo stands in a dative recipient slot on an oil tablet, and neither Ugaritic word is attested as a personal name. |
 
 ## Attestations (DAMOS)
 
@@ -66,7 +66,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. ma-si-dwo; Vol. I, p. 428; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. ma-si-dwo; Vol. I, p. 428; apparatus: aegean |
 | Killen 2024 | Glossary, p. 986 |
 | Literature | Jiménez Delgado 2024:443-444 |
 

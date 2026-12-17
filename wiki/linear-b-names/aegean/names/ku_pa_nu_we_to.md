@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Knossos: Minoan -to MN parallel to Linear 
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "ku-pa-nu-we-to"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "PROBABLE"
 greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ku-pa-nu-we-to
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-**Minoan -to MN parallel to Linear A KU-PA3-NA-TU (HT 67a, 119) / KU-PA3-NU** · Knossos personal name (KN As(2) 1517.8) · `𐀓𐀞𐀝𐀸𐀵`
+**Minoan -to MN parallel to Linear A KU-PA3-NA-TU (HT 47a, 119) / KU-PA3-NU** · Knossos personal name (KN As(2) 1517.8) · `𐀓𐀞𐀝𐀸𐀵`
 
 | Field | Value |
 |---|---|
@@ -34,7 +34,7 @@ updated: 2026-12-13T14:34:21Z
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `k-p-n-w-t` |
 | Root or stratum | Pre-Greek / Minoan -to/-tu anthroponym |
-| Morphology | [[wiki/linear-b-names/guide/morphology/la_u_to_lb_o_thematization\|Linear A -u to Linear B -o thematization]], [[wiki/linear-b-names/guide/morphology/pre_greek_to_anthroponym\|Pre-Greek -to anthroponyms]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_to_anthroponym\|Aegean -to anthroponyms]], [[wiki/linear-b-names/guide/morphology/la_u_to_lb_o_thematization\|Linear A -u to Linear B -o thematization]] |
 
 ## Note
 
@@ -44,9 +44,9 @@ Table 2 Minoan -to anthroponym with direct Linear A parallel (Jiménez Delgado 2
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Linear A | KU-PA₃-NU | speculative | HT 117a.3 and HT 88.5, GORILA I 197 and 139. KN As(2) 1517.8, DAMOS 1353. DMic I 403 | Jiménez Delgado 2024 p. 439, project assessment | The first and third signs agree. Linear B writes ordinary pa where Linear A has AB56, and the extension -we-to remains unexplained. DAMOS has the numeral 1 immediately after the name. |
-| Linear A | KU-PA₃-NA-TU | weak | HT 47a.1–2 and 119.3, GORILA I 91 and 203. Jiménez Delgado 2024 p. 439 | Published alternative, project collation | This requires both an account of PA versus AB56 and an account of -nu-we-to against -na-tu. The cited HT 67a.1–2 cannot be confirmed in GORILA I 121. The closer Knossos form is ka-\*56-na-to. |
-| Amorite | KU-UB-BA-NU-UM | weak | Gelb AS 21 p. 139 and no. 4148, B 45 | Project alternative to the AB56 comparison | The first three signs could represent Kubānu with ordinary pa for ba. The name in Gelb supplies no -we-to. An analysis of that extension is needed before treating this as a loan. |
+| Linear A | KU-PA₃-NU | speculative | HT 117a.3 and HT 88.5, GORILA I 197 and 139. KN As(2) 1517.8, DAMOS 1353. DMic I 403 | Jiménez Delgado 2024 p. 439; di Mino (corpus evaluation) | The first and third signs agree. Linear B scribes wrote ordinary pa where Linear A has AB56, and the extension -we-to remains unexplained. DAMOS has the numeral 1 immediately after the name. |
+| Linear A | KU-PA₃-NA-TU | weak | HT 47a.1–2 and 119.3, GORILA I 91 and 203. Jiménez Delgado 2024 p. 439 | Published alternative; di Mino (corpus evaluation) | This requires both an account of PA versus AB56 and an account of -nu-we-to against -na-tu. The cited HT 67a.1–2 cannot be confirmed in GORILA I 121. The closer Knossos form is ka-\*56-na-to. |
+| Amorite | KU-UB-BA-NU-UM | weak | Gelb AS 21 p. 139 and no. 4148, B 45 | di Mino (corpus evaluation), as an alternative to the AB56 comparison | The first three signs could represent Kubānu with ordinary pa for ba. The name in Gelb supplies no -we-to. An analysis of that extension is needed before treating this as a loan. |
 
 ## Attestations (DAMOS)
 

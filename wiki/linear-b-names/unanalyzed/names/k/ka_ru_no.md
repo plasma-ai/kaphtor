@@ -8,10 +8,10 @@ form: "ka-ru-no"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ka-ru-no
@@ -32,6 +32,13 @@ Place name (No Greek etymology) · `𐀏𐀬𐀜`.
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `k-r-n` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Egyptian | krn | control | KN Dl(1a) 412.B, DAMOS 380; KN Dl(1a) 7147.B, DAMOS 2231. Cairo CG 34091, Eighteenth Dynasty (Thutmose IV–Amenhotep III); PNM v6 s.v. krn | di Mino (corpus evaluation) | Eighteenth Dynasty feminine personal name krn (alongside PNM v6 compounds kꜣ-rn and kꜣ-rnn) demonstrates that the bare consonants K-R-N recur in unrelated unvocalized names across multiple language families without supporting a Cretan toponymic etymology. |
+| Linear A | KA-RU | control | KN Dl(1a) 412.B, DAMOS 380. HT 97a.1, HT 75.1, GORILA I 125, 158–159. di Mino, data/linear-a/lexicon.json s.v. KA-RU | di Mino | Haghia Triada heading KA-RU (beside broken KA-RU\[ on HT 75.1) shares only the opening two syllables with Knossian ka-ru-no and leaves the final -no syllable unaccounted for. |
 
 ## Attestations (DAMOS)
 

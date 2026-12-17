@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # si-ra-si-ja
@@ -38,7 +38,6 @@ Place name (No Greek etymology).
 |---|---|---|---|---|---|
 | Aegean toponym in Mycenaean Greek context | si-ra-so | candidate | KN As(1) 604+606+5863+fr.1, DAMOS 552, hand 103. KN X 974+5742.a, DAMOS 894. DMic II 296–297. Killen 2024 p. 1031 | DMic and Killen on the Cretan place-name derivative | As(1) 604.1 lists si-ṛạ-so alongside Knossos toponyms ka-mo, ra-su-to, wi-na-to, pu-so and u-ta-no. Aura Jorro (DMic II 296–297) and Killen (2024, 1031) take \] ṣị-ra-si-ja on X 974.a as an uncertain feminine ethnic in -iā from this base, parallel to a-mi-ni-so/a-mi-ni-si-ja. |
 | Greek? (superseded reading) | pi-ra-si-ja | control | KN X 974.a, older reading cited in DMic II 297 n. 1 (Landau, Namen p. 104; Ruijgh, Études p. 176) | DMic epigraphic caution | Initial ṣị- is damaged on X 974.a; earlier editions printed pi-ra-si-ja, prompting Greek reconstructions such as \*Φιλασία(ς). Epigraphic uncertainty on the first sign limits any etymological claim. |
-| Neo-Assyrian | {f}⸢si⸣-ra-ar-⸢ši⸣ | rejected | JNES 71 13, ORACC P509068 r i 15 (Ziyaret Tepe / Tušhan, normalized Sirarši) | Project test of automated Tušhan comparison | Damaged Neo-Assyrian woman's name from Iron Age Tušhan contains an extra medial -r- before -ši, postdates Knossos by centuries and belongs to a different onomastic category. Combined with the damaged initial sign on X 974.a and the Cretan base si-ra-so, the match fails. |
 
 ## Attestations (DAMOS)
 

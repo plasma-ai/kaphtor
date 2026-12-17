@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["PY", "KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:37Z
 ---
 
 # a-*64-jo
@@ -74,7 +74,7 @@ Parallel to confirmed Anatolian ethnic a-si-wi-jo under Melena and Judson's \*64
 | Tablet series | Cn, Fn, Jn, Sc(1) |
 | Administrative domains | bronze metal, livestock, military equipment, oil food ritual |
 | Scribal hands | H124-F, H2, H31 |
-| Tablets | KN Sc(1) 261.1, PY Cn 1287.1, PY Jn 832+$FR..11, PY Fn 324+1031+1454+$frr.(13).3 |
+| Tablets | KN Sc(1) 261.1, PY Cn 1287.1, PY Jn 832+$FR.11, PY Fn 324+1031+1454+$frr.(13).3 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

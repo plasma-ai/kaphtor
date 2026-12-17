@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Mycenae: *Ἀλεισύνθιος. Aegean,
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "a-re-su-ti-jo"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
 greek_certainty: "hedged"
 substantive: true
 sites: ["MY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # a-re-su-ti-jo
@@ -60,7 +60,7 @@ Ruijgh's Pre-Greek -υνθος derivation (\*Ἀλεισύνθιος, DMic I:102
 | Tablet series | Au |
 | Administrative domains | personnel |
 | Scribal hands | H57 |
-| Tablets | MY Au 609+$frr..11 |
+| Tablets | MY Au 609+$frr.11 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 
@@ -68,7 +68,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. a-re-su-ti-jo; Vol. I, p. 102; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. a-re-su-ti-jo; Vol. I, p. 102; apparatus: aegean |
 | Killen 2024 | Glossary, p. 934 |
 | Literature | DMic I:102; Killen 2024; García Ramón 2025:47 |
 

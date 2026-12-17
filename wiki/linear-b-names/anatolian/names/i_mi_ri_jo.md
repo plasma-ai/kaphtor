@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:37Z
 ---
 
 # i-mi-ri-jo
@@ -55,7 +55,7 @@ Plausible but not certain Anatolian-Aegean personal name at Knossos (Gális 2026
 | Tablet series | Db |
 | Administrative domains | livestock |
 | Scribal hands | H117 |
-| Tablets | KN Db 1186+$fr..1 |
+| Tablets | KN Db 1186+$fr.1 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

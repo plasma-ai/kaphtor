@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:45Z
 ---
 
 # mu-to-wo-ti
@@ -43,7 +43,7 @@ Place name (Hedged Greek: Μυρτά, Μυρτο, Μυρτοδάση, Μυρτο
 | Tablet series | Eb |
 | Administrative domains | landholding |
 | Scribal hands | H41 |
-| Tablets | PY Eb 495+833+$FR..3 |
+| Tablets | PY Eb 495+833+$FR.3 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

@@ -8,10 +8,10 @@ form: "te-wa-ko-no"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # te-wa-ko-no
@@ -34,6 +34,13 @@ Male personal name (No Greek etymology) · `𐀳𐀷𐀒𐀜`.
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `t-w-k-n` |
 | Strata | [[wiki/linear-b-names/guide/strata/py_an\|Pylos An personnel]] |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Linear B, Pylos and Knossos | te-wa-jo / mi-ko-no | control | PY An 209.4–.5, DAMOS 4337 (Hand 1). KN Ce 156, DAMOS 148; PY Fn 324.1, DAMOS 4612; MY Oe 111.5 (te-wa-ro), DAMOS 5587. DMic II 344–345 citing Ruijgh, Études 225 n. 79. Nakassis 2013, 386 no. 837. Killen 2024, 1038 | Ruijgh via DMic; di Mino | Hand 1 lists te-wa-ko-no VIR 1 among thirteen Korinthian ta-te-re on PY An 209.4, immediately above mi-ko-no VIR 1 sharing -ko-no. Initial te-wa- recurs in te-wa-jo and Mycenae te-wa-ro (Ruijgh, Études 225 n. 79), while DMic II 344–345, Nakassis (2013, 386 no. 837), and Killen (2024, 1038) supply no Greek etymology. |
+| Ugaritic / Hurrian | tkn | weak | PY An 209.4, DAMOS 4337. KTU 4.631:14, RS 17.036:13 (ták-ka-na), DULAT 855 s.v. tkn (III); cf. tkn (I) 'inspector', DULAT 854 | di Mino | KTU 4.631:14 has personal name tkn at Ugarit—syllabic ták-ka-na, Hurrian Takʾānu in DULAT 855—beside Semitic occupational tkn 'inspector'. Both lack any labial glide corresponding to -wa-, and Proto-Semitic \*twk 'midst' drops final -no. |
 
 ## Pylos prosopography (Nakassis 2013)
 

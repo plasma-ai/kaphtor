@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:53Z
 ---
 
 # wi-do-wo-i-jo
@@ -57,7 +57,7 @@ Male personal name (Hedged Greek: ἰδυῖοι, εἰδὼς) · `𐀹𐀈𐀺
 | Tablet series | Ae, An |
 | Administrative domains | personnel |
 | Scribal hands | H22 |
-| Tablets | PY Ae 344+1051+$frr..1, PY An 5.3 |
+| Tablets | PY Ae 344+1051+$frr.1, PY An 5.3 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

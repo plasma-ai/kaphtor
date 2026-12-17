@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:47Z
 ---
 
 # pa-de-we-u
@@ -51,7 +51,9 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. pa-de-we-u; Vol. II, p. 66 |
 | Killen 2024 | Glossary, p. 1001 |
 | Ventris & Chadwick 1956 | p. 263, VIII.5 |
+| Literature | DMic II, pp. 66–67 (s.v. pa-de-we-u); DMic II, p. 65 (s.v. pa-da-je-u); Killen 2024 Glossary, p. 1001 (s.v. pa-de-we-u) |
 
 <!-- END kaphtor:record -->

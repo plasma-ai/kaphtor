@@ -8,10 +8,10 @@ form: "po-ti"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # po-ti
@@ -32,6 +32,13 @@ Personal name (No Greek etymology).
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `p-t` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Linear B, Knossos | po-ti\[ | held | KN Vs(1) 653.2, DAMOS 594 (Hand 103). DMic II 159 s.v. po-ti\[; DMic Supl. 2020, 282 | Aura Jorro | Hand 103's personnel list (\*49-sa-ro 1 / po-ti\[, updated from V 653.2 to Vs 653.2 in DMic Supl. 2020, 282) fractures directly after ti. Because the right edge is lost, two-sign po-ti\[ is a truncated word opening unsuitable for etymological attribution. |
+| Linear B, Knossos and Pylos | po-ti-jo / po-ti-ro / po-ti-na-jo | control | KN Vs(1) 653.2, DAMOS 594. KN Bk 804.3 (po-ti-jo), DAMOS 737; KN Vf 1002.A (po-ti-ro), DAMOS 917; PY Jn 692.7, Jn 725.20 (po-ti-na-jo), DAMOS 4691, 4694. DMic II 159, 163; Supl. 2020, 282 | di Mino | Complete Knossian and Pylian personal names beginning with po-ti- (Greek Pontios on KN Bk 804.3, Knossian po-ti-ro, Pylian po-ti-na-jo) present multiple competing restorations for the broken right edge of po-ti\[ on Vs(1) 653.2. |
 
 ## Attestations (DAMOS)
 

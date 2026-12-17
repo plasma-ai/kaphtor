@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["KN", "TH"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:39Z
 ---
 
 # e-u-da-mo
@@ -45,7 +45,7 @@ Male personal name (Unhedged Greek: Εὔδαμος, Εὐδαίμων, Εὐδ�
 | Tablet series | Bk, V(1), Z |
 | Administrative domains | livestock or mixed commodities, vase inscription, vessels |
 | Scribal hands | H104, H124 |
-| Tablets | KN Bk 799+8306.5, KN V(1) 57+8036+$fr..1, TH Z 853.1 |
+| Tablets | KN Bk 799+8306.5, KN V(1) 57+8036+$fr.1, TH Z 853.1 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

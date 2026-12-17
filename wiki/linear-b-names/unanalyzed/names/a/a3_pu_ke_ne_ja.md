@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:40Z
 ---
 
 # a3-pu-ke-ne-ja
@@ -62,8 +62,10 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. a₃-pu-ke-ne-ja; Vol. I, p. 137 |
 | Killen 2024 | Glossary, p. 940 |
 | Nakassis 2013 | #137, p. 223, certain |
 | linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | DMic I, p. 137 (s.v. a₃-pu-ke-ne-ja); Killen 2024, Vol. II, Glossary, p. 940 (s.v. a₃-pu-ke-ne-ja); Nakassis 2013, p. 223 (no. 137, s.v. a₃-pu-ke-ne-ja) |
 
 <!-- END kaphtor:record -->

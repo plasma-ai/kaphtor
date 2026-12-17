@@ -1716,12 +1716,12 @@ def main() -> int:
     p.add_argument("--hand", help="Filter by scribal hand (e.g., H103)")
     p.add_argument(
         "--dmic-tag",
-        choices=("any", "anatolian", "pre_greek_minoan", "semitic", "egyptian", "cypriot", "hurrian"),
+        choices=("any", "anatolian", "aegean", "semitic", "egyptian", "cypriot", "hurrian"),
         help="Filter by DMic I-II or DMic Supl. 2020 full-text non-Greek family tag",
     )
     p.add_argument(
         "--morph-tag",
-        help="Filter by morphological tag (e.g., any, pre_greek_to_anthroponym, graeco_anatolian_interchange)",
+        help="Filter by morphological tag (e.g., any, aegean_to_anthroponym, graeco_anatolian_interchange)",
     )
     p.add_argument("--intact-only", action="store_true", help="Keep only intact entries")
     p.add_argument("--stats", action="store_true", help="Print summary breakdown (full or filtered subset)")

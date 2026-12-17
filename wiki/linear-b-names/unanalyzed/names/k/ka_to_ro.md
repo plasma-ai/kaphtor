@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:44Z
 ---
 
 # ka-to-ro
@@ -45,7 +45,7 @@ Personal name (Hedged Greek: Γλαῦκος, Εὐμήδης, Εὐρυβάτη
 | Tablet series | Do, Dq(4), Ga(2), L(4) |
 | Administrative domains | livestock, spices aromatics, textile |
 | Scribal hands | H106, H208 |
-| Tablets | KN $Do 1054.2, KN $Do 7613.2, KN $Do 7740.2, KN Dq(4) 438.2, KN $Dq(4) 686.2, KN Ga(2) 7367+7368+7874+$frr..1, KN $L(4) 489.1 |
+| Tablets | KN $Do 1054.2, KN $Do 7613.2, KN $Do 7740.2, KN Dq(4) 438.2, KN $Dq(4) 686.2, KN Ga(2) 7367+7368+7874+$frr.1, KN $L(4) 489.1 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

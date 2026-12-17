@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["PY", "KN", "MY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:49Z
 ---
 
 # re-u-ko
@@ -52,8 +52,11 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. re-u-ko; Vol. II, p. 244 |
+| DMic Supl. 2020 | s.v. re-u-ḳọ\[; p. 312; modification |
 | Killen 2024 | Glossary, p. 1026 |
 | Ventris & Chadwick 1956 | p. 408, Appendix I |
 | linearb.xyz | Chadwick & Ventris 1973, Wiktionary |
+| Literature | DMic II, p. 244 (s.v. re-u-ko); DMic II, p. 245 (s.v. re-u-ko\[); DMic Supl. 2020, p. 312 (s.v. re-u-ḳọ\[); Killen 2024 Glossary, p. 1026; Nakassis 2013, p. 366 (no. 742, \]ṛẹ-u-ko) |
 
 <!-- END kaphtor:record -->

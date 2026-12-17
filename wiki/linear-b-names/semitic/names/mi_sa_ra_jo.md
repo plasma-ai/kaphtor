@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/semitic/names/mi_sa_ra_jo
 title: "mi-sa-ra-jo"
-desc: "Linear B male personal name: Misraios. Semitic, Probable."
+desc: "Linear B male personal name: Misraios. Semitic, Speculative."
 tags: ["linear-b-names", "semitic", "personal-name", "ethnonym"]
 kind: "lb_name"
 form: "mi-sa-ra-jo"
 language_affiliation: "semitic"
-confidence_tier: "PROBABLE"
+confidence_tier: "SPECULATIVE"
 greek_certainty: "hedged"
 substantive: true
 sites: []
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # mi-sa-ra-jo
@@ -29,7 +29,7 @@ updated: 2026-12-13T14:34:21Z
 | Kind | [[wiki/linear-b-names/guide/kinds/people\|Personal name]], [[wiki/linear-b-names/guide/kinds/peoples\|Ethnonym]] |
 | Gender | Male |
 | Language layer | [[wiki/linear-b-names/semitic/_index\|Semitic]] |
-| Standing | Probable |
+| Standing | Speculative |
 | Greek certainty | Hedged Greek |
 | Greek candidates | Μισραίος |
 | Consonantal skeleton | `m-s-r-y` |
@@ -49,8 +49,8 @@ Mainstream handbook Semitic-mediated ethnic; DMic I:454 (\*Μισραίος) and
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Semitic | mṣry | held | DULAT 582 (II), KTU 4.753:15 and RS 15.42+ II 15 | D. R. West 1995, p. 34, cited by DULAT | The Egyptian ethnic is well attested. New imaging of KN F(2) 841.4 rules out the final jo required for this proposal. |
-| Linear B (undetermined) | mi-sa-ra-ṣọ | control | KN F(2) 841+867.4, LiBER 3907. Greco and Flouda, pa-i-to project §2.2.1. Del Freo 2024, p. 110 | Greco and Flouda | CoMIK I p. 335 and DAMOS 774 print mi-sa-ra-jo. Imaging excludes jo and favors so. The older ethnic proposal is on hold. |
-| Semitic | mi-iṣ-ri-ya | held | PRU 3 p. 196, RS 15.42+ II 15. DULAT 582 (II) | Project comparison | The donor-side comparison survives independently of the superseded final sign at Knossos. |
+| Linear B (undetermined) | mi-sa-ra-ṣọ | control | KN F(2) 841+867.4, LiBER 3907. Greco and Flouda, pa-i-to project §2.2.1. Del Freo 2024, p. 110 | Greco and Flouda | CoMIK I p. 335 and DAMOS 774 print mi-sa-ra-jo. Imaging excludes jo and favors so. The older ethnic proposal is in doubt. |
+| Semitic | mi-iṣ-ri-ya | held | PRU 3 p. 196, RS 15.42+ II 15. DULAT 582 (II) | di Mino (corpus evaluation) | The donor-side comparison survives independently of the superseded final sign at Knossos. |
 
 ## Attestations (DAMOS)
 

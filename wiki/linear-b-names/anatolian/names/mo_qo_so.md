@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/anatolian/names/mo_qo_so
 title: "mo-qo-so"
-desc: "Linear B male personal name at Knossos: Mokʷsos. Anatolian, Probable."
+desc: "Linear B male personal name at Knossos: Mokʷsos. Anatolian, Candidate."
 tags: ["linear-b-names", "anatolian", "personal-name"]
 kind: "lb_name"
 form: "mo-qo-so"
 language_affiliation: "anatolian"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:37Z
 ---
 
 # mo-qo-so
@@ -30,13 +30,13 @@ updated: 2026-12-13T14:34:21Z
 | Gender | Male |
 | Linear B script | `𐀗𐀦𐀰` |
 | Language layer | [[wiki/linear-b-names/anatolian/_index\|Anatolian]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Μόψος, Μόκι, Μόφος, μόφος, σος |
 | Consonantal skeleton | `m-q-s` |
 | Root or stratum | Graeco-Anatolian PN \*Mokʷsos / Mukšuš (directionality actively debated) |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]] |
-| Morphology | [[wiki/linear-b-names/guide/morphology/graeco_anatolian_interchange\|Graeco-Anatolian interchange]], [[wiki/linear-b-names/guide/morphology/pre_greek_ssos_sa_suffix\|Pre-Greek -ssos / -sa suffix]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_ssos_sa_suffix\|Aegean -ssos / -sa suffix]], [[wiki/linear-b-names/guide/morphology/graeco_anatolian_interchange\|Graeco-Anatolian interchange]] |
 
 ## Note
 
@@ -55,7 +55,7 @@ Attested as nominative mo-qo-so on KN De 1381 and genitive mo-qo-so-jo on PY Sa 
 | Tablet series | De |
 | Administrative domains | livestock |
 | Scribal hands | H117 |
-| Tablets | KN De 1381+1497+7267+7963+$fr..2 |
+| Tablets | KN De 1381+1497+7267+7963+$fr.2 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

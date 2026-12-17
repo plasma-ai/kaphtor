@@ -8,10 +8,10 @@ form: "ne-se-e-we"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ne-se-e-we
@@ -32,6 +32,13 @@ Place name (No Greek etymology) · `𐀚𐀮𐀁𐀸`.
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `n-s-w` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Linear B, Pylos | a3-se-we | control | PY Cr 868 + 875.1–.2, DAMOS 4411 (Hand 1: a3-se-we \[CERV above ne-se-e-we C̣ẸṚṾ\[). DMic I 138, 471; DMic Supl. 2020, 67, 229; Killen 2024, 940, 992 | Aura Jorro (DMic I 471; Supl. 2020, 229) | Immediately preceding toponym on PY Cr 868 + 875.1 in the same deer-supplying register, sharing the -e-we termination (locative singular -ēwei or nominative plural -ēwes) where Lejeune (Mém. II 345 n. 21) compares defective a3-se-⟨e⟩-we from an -es stem. |
+| Mycenaean Greek morphology | -e-e-we | control | PY Cr 868 + 875.2, DAMOS 4411; PY Jn 750.2 (pa-ra-ke-te-e-we). DMic I 471 n. 1 citing Galiano, Acta Myc. II 216; Perpillou, Substantifs 156 | Galiano and Perpillou via DMic I 471 n. 1 | The termination -e-e-we matches Mycenaean -eus derivatives of -es stems (-e(h)-ēwei / -e(h)-ēwes), and Galiano considers a dative personal name used as a toponym. While the inflectional ending is productive Mycenaean Greek, the stem ne-se- lacks any established etymology. |
 
 ## Attestations (DAMOS)
 

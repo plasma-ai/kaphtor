@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:39Z
 ---
 
 # we-ka-di-jo
@@ -44,7 +44,7 @@ Male personal name (Unhedged Greek: Ἐργάδεις, Ἐπεκαδάμοε, ί
 | Tablet series | U, V(4) |
 | Administrative domains | mixed accounting, vessels |
 | Scribal hands | H202, H203 |
-| Tablets | KN U 4478+5645+5795+$frr.(6)\[+\]$fr..17, KN V(4) 831.3 |
+| Tablets | KN U 4478+5645+5795+$frr.(6)\[+\]$fr.17, KN V(4) 831.3 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

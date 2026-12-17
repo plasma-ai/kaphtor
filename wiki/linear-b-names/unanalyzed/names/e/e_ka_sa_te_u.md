@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: []
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:42Z
 ---
 
 # e-ka-sa-te-u
@@ -46,6 +46,8 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. e-ka-sa-te-u; Vol. I, p. 205 |
 | Killen 2024 | Glossary, p. 950 |
+| Literature | DMic I, p. 205; Killen 2024, p. 950; Nakassis 2013, pp. 241–242 |
 
 <!-- END kaphtor:record -->

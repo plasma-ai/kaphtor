@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["MY", "PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # za-ku-si-jo
@@ -48,7 +48,6 @@ Standard Mycenaean assibilated ethnic of Homeric Ζάκυνθος (Iliad 2.634; 
 |---|---|---|---|---|---|
 | Greek | Ζάκυνθος | candidate | Iliad 2.634. PY An 610.12 and MY Oe 122, DAMOS 4350 and 5596. DMic II 454–455. DMic Supl. 2020 pp. 405–406. Killen 2024 p. 1053 | Ventris, Chadwick, DMic and Killen | Established Greek ethnic \*Dzakunsios formed from the island name Ζάκυνθος with regular Mycenaean assibilation of -tʰ-i- to -s-i-. On PY An 610.12, ẓạ-ku-si-jo VIR 7̣ lists seven Zakynthian rowers, while MY Oe 122 records the same ethnic as a man's name in the dative. |
 | Mycenaean Greek | za-ku-si-ja | control | PY Sa 751 and Sa 787.B, DAMOS 4933 and 4945. DMic II 454. Killen 2024 p. 1053 | DMic paradigm grouping | Neuter plural \*Dzakunsia modifies chariot wheels (ROTA) on both Sa tablets, confirming the productivity of the Zakynthian ethnic adjective across administrative genres. |
-| Eblaite | sa₂-gu-si | rejected | Pagan 1998 seq. 1635, element s^agus^i (attestations sa₂-gu-si, sa₂-gu₂-si, root \*šgš 'to slay/strike down', gloss 'afflicted(?)') | Project test of automated Eblaite comparison | Mycenaean -si- in za-ku-si-jo arises from assibilated -ntʰ-i- of Greek Ζάκυνθος rather than a third Semitic radical š. Roughly a millennium separates Early Bronze III Ebla from LH IIIB Pylos and Mycenae, ruling out the match. |
 
 ## Attestations (DAMOS)
 
@@ -68,7 +67,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Work | Citation |
 |---|---|
 | DMic I–II | s.v. za-ku-si-jo; Vol. II, p. 454 |
-| DMic Supl. 2020 | s.v. za-ku-si-jo; p. 405; modification; apparatus: pre_greek_minoan |
+| DMic Supl. 2020 | s.v. za-ku-si-jo; p. 405; modification; apparatus: aegean |
 | Killen 2024 | Glossary, p. 1053 |
 | Ventris & Chadwick 1956 | p. 412, Appendix I |
 | Literature | DMic II:454-455; DMic Supl. 2020:405-406; Killen 2024:1053 |

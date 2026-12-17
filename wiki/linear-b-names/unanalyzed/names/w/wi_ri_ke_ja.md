@@ -8,10 +8,10 @@ form: "wi-ri-ke-ja"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-18T02:54:55Z
 ---
 
 # wi-ri-ke-ja
@@ -33,6 +33,14 @@ Female personal name (No Greek etymology) · `𐀹𐀪𐀐𐀊`.
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `w-r-k-y` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Greek / Linear B, Knossos | Wrikeia / wi-ri-ki-no (ῥικνός) | candidate | PY Vn 851.8, DAMOS 5038 (Hand 12; sa-nu-we 1 X wi-ri-ke-ja 1 X under \] , de-mi-ni-ja). KN V 831.7 (wi-ri-ki-no), DAMOS 764. Ruijgh, Études 254; Ilievski, Coll. Myc. 142 (Wrikeia, cf. Wrikinos, ῥικνός 'stiff, shriveled') via DMic II 434 n. 1 (verified visually on PDF p. 434). Nakassis 2013, 408 no. 933; Killen 2024, 1051 | Ruijgh and Ilievski apud DMic II; cited by Nakassis | On PY Vn 851.8, Hand 12 records wi-ri-ke-ja (woman's name, dative per Aura Jorro) as recipient of one bed (de-mi-ni-ja). Ruijgh links the stem to Knossian masculine wi-ri-ki-no (KN V 831.7), and Ilievski reads Wrikeia from Greek ῥικνός (&lt; \*wrik-), echoed tentatively by Nakassis (2013, 408 no. 933); Killen (2024, 1051) leaves the name unglossed. |
+| Greek | Λίγεια | rejected | PY Vn 851.8, DAMOS 5038. Georgiev, Suppl. II s.v. (= ? Λίγεια) via DMic II 434 n. 1 (verified visually on PDF p. 434) | Georgiev apud DMic II; rejected by Aura Jorro | Rival: Georgiev equates wi-ri-ke-ja with Λίγεια ("= ? Λίγεια"), which Aura Jorro (DMic II 434 n. 1) rejects without giving a reason. Λίγεια has no initial w- to match the spelling wi-. |
+| Linear B, Pylos | \]-ru-ke-ja / te-do-ne-ja / e-ti-je-ja / ta-zo-te-ja\[ | control | PY Vn 851.5, .8, .10, .11, DAMOS 5038 (Hand 12). PTT3; DMic II 434 | di Mino | Four co-occurring women's names on the same Hand 12 tablet Vn 851 share the feminine -e-ja (-eia) termination—including \]-ru-ke-ja on line .5—confirming productive Mycenaean -eia feminine formation regardless of whether stem wi-ri-k- is Greek or substrate. |
 
 ## Pylos prosopography (Nakassis 2013)
 

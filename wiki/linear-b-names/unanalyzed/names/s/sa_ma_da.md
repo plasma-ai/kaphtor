@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # sa-ma-da
@@ -39,9 +39,8 @@ Male personal name (No Greek etymology) · `𐀭𐀔𐀅`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Linear B, Knossos | sa-ma-ri-jo | control | KN Np(1) 267.1. DMic II 276. Killen 2024, 1029. KN Np(2) 857.1 and Da 1147.1. DMic II 277. Billigmeier, An Inquiry, 178 | di Mino | The Np series also has a personal name in sa-ma-. The saffron entry sa-ma-da could name a man or a place. |
+| Linear B, Knossos | sa-ma-ri-jo | control | KN Np(1) 267.1. DMic II 276. Killen 2024, 1029. KN Np(2) 857.1 and Da 1147.1. DMic II 277. Billigmeier, An Inquiry, 178 | di Mino | The Np series also has a personal name in sa-ma-. The saffron entry sa-ma-da could be a man's name or a place name. |
 | Linear A | SA-MA-TI | control | KN Np(1) 267.1. DMic II 276. Killen 2024, 1029. HT 39, SA-MA-TI 10. Cf. KN Ap 639, sa-ma-ti-ja, DMic II 278 | di Mino | SA-MA recurs with a different third sign. The Knossian sa-ma-ti-ja preserves all three syllables of the Haghia Triada form. |
-| West Semitic | šu-um-ad-da | weak | KN Np(1) 267.1. DMic II 276. Killen 2024, 1029. EA 8:18, 35. Hess 1993, 145 no. 155. Cf. šum-ad-d\[a\] EA 224:3 | di Mino | The Amarna personal name offers the consonant sequence. The first vowel differs and the Knossos referent remains uncertain. |
 | Sumerian god list | {d}ša-ma-da | control | KN Np(1) 267.1. DMic II 276. Killen 2024, 1029. Abu Salabikh God List 418, ORACC edlex Q000036.418.1 | di Mino | The close spelling bears a divine determinative. The Early Dynastic list supplies no link to a Cretan person or place. |
 
 ## Attestations (DAMOS)

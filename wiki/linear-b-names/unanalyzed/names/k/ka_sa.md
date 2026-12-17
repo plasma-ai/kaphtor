@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["PY", "TH"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ka-sa
@@ -39,7 +39,7 @@ Male personal name (No Greek etymology).
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Linear A | KA-SA | held | PY Cn 202.3, TH Gp 158.1b, DAMOS 4378, 5387. DMic Supl. 155. Nakassis 2013, 279 no. 351. KE 1, Linear A corpus | di Mino | KA-SA without a surviving quantity. Pylos \] ka-sa OVIS:m 102, Thebes ka-sa\[. No shared function is secure. |
-| Linear A | KA-SA-RU | control | PY Cn 202.3, TH Gp 158.1b, DAMOS 4378, 5387. DMic Supl. 155. Nakassis 2013, 279 no. 351. HT 10b.3, GORILA I 21. KN C 912.8, DAMOS 843. Jiménez Delgado, Ariadne suppl. 5, 443 | di Mino on the reading, Jiménez Delgado on the longer pair | Compare KA-SA-RU 6 first with ka-sa-ro. The proposed Qaṣṣāru ‘fuller’ depends on the final liquid. |
+| Linear A | KA-SA-RU | control | PY Cn 202.3, TH Gp 158.1b, DAMOS 4378, 5387. DMic Supl. 155. Nakassis 2013, 279 no. 351. HT 10b.3, GORILA I 21. KN C 912.8, DAMOS 843. Jiménez Delgado, Ariadne suppl. 5, 443 | di Mino on the reading, Jiménez Delgado on the longer pair | Compare KA-SA-RU 6 with ka-sa-ro. The proposed Qaṣṣāru ‘fuller’ depends on the final liquid. |
 
 ## Pylos prosopography (Nakassis 2013)
 

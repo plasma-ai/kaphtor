@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # du-tu-wa
@@ -38,8 +38,8 @@ Female personal name (No Greek etymology).
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Anatolian / Hieroglyphic Luwian | Tutuwa | held | BoHa 19.469, HPN 0.1 no. 2790 (hieroglyphic seal, title SCRIBA, AVIS?.VIR₂). LAMAN nos. 4593 (person), 4594 (place). KN Ap(1) 639 \[+\] 5864 fr. B.13, DAMOS 582. DMic I 198 | Project comparison using HPN and LAMAN; held on Knossos epigraphic damage | Anatolian Tutuwa matches the CV sequence with stop voicing neutralized, yet DAMOS 582 prints \]ḍụ-tu-wa with a left break and dotted du (entered as \]-tu-wa in Landau and MGL). BoHa 19.469 also records a male scribe, whereas Ap 639B.13 lists a woman with two girls (MUL 1 ko-wa 2). |
-| Mycenaean Greek context | \]-tu-wa | control | KN Ap(1) 639 \[+\] 5864 fr. B.13, DAMOS 582 (\]ḍụ-tu-wa MUL 1 ko-wa 2). DMic I 198 n. 1 citing O. Landau, Namen p. 142 and MGL s.v. \]-tu-wa | Landau and MGL via DMic; project epigraphic control | Before tu-wa, the tablet edge is broken away and the reading du is uncertain. Because missing left-hand signs could belong to a longer compound or another opening syllable, whole-word external comparisons stay held until the left boundary is secure. |
+| Anatolian / Hieroglyphic Luwian | Tutuwa | held | BoHa 19.469, HPN 0.1 no. 2790 (hieroglyphic seal, title SCRIBA, AVIS?.VIR₂). LAMAN nos. 4593 (person), 4594 (place). KN Ap(1) 639 \[+\] 5864 fr. B.13, DAMOS 582. DMic I 198 | di Mino (corpus evaluation), on HPN and LAMAN | Anatolian Tutuwa matches du-tu-wa syllable for syllable with stop voicing neutralized, yet DAMOS 582 prints \]ḍụ-tu-wa with a left break and dotted du (entered as \]-tu-wa in Landau and MGL). BoHa 19.469 also records a male scribe, whereas Ap 639B.13 lists a woman with two girls (MUL 1 ko-wa 2). |
+| Mycenaean Greek context | \]-tu-wa | control | KN Ap(1) 639 \[+\] 5864 fr. B.13, DAMOS 582 (\]ḍụ-tu-wa MUL 1 ko-wa 2). DMic I 198 n. 1 citing O. Landau, Namen p. 142 and MGL s.v. \]-tu-wa | Landau and MGL via DMic; di Mino (corpus evaluation) | Before tu-wa, the tablet edge is broken away and the reading du is uncertain. Because missing left-hand signs could belong to a longer compound or another opening syllable, whole-word external comparisons stay open until the left boundary is secure. |
 
 ## Attestations (DAMOS)
 

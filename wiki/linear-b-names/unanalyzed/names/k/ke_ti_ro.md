@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN", "PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:44Z
 ---
 
 # ke-ti-ro
@@ -62,7 +62,7 @@ Male personal name (Footnote only) · `𐀐𐀴𐀫`.
 | Tablet series | Da, Jn, U(1), Vc(7) |
 | Administrative domains | bronze metal, livestock, mixed accounting, vessels |
 | Scribal hands | H117, H124-V, H2 |
-| Tablets | KN Da 1323+5243+5325+$fr..2, KN U(1) 172.1, KN Vc(7) 7813+7953.1, PY Jn 415+$frr.(3).3 |
+| Tablets | KN Da 1323+5243+5325+$fr.2, KN U(1) 172.1, KN Vc(7) 7813+7953.1, PY Jn 415+$frr.(3).3 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

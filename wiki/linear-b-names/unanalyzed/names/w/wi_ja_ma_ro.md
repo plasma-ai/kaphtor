@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:53Z
 ---
 
 # wi-ja-ma-ro
@@ -34,7 +34,7 @@ Male personal name (No Greek etymology) · `𐀹𐀊𐀔𐀫`.
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `w-y-m-r` |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]] |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_daro_maro\|Pre-Greek -daro / -maro series]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_daro_maro\|Aegean -daro / -maro series]] |
 
 ## Compared forms
 

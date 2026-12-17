@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:40Z
 ---
 
 # a-no-zo-jo
@@ -45,7 +45,7 @@ Male personal name (Hedged Greek: Ανδρόβιος, Ανορ, ανήρ, απρ
 | Tablet series | Ak(2) |
 | Administrative domains | personnel |
 | Scribal hands | H108 |
-| Tablets | KN Ak(2) 627+7025+$fr..1 |
+| Tablets | KN Ak(2) 627+7025+$fr.1 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

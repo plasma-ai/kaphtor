@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:39Z
 ---
 
 # e-u-me-ne
@@ -56,7 +56,7 @@ Male personal name (Unhedged Greek: Εὐμένης, Εὐμήνης, εὐς, �
 | Tablet series | Ea, Jn |
 | Administrative domains | bronze metal, landholding |
 | Scribal hands | H2, H43 |
-| Tablets | PY Ea 757+819+$FR..2, PY Ea 822.2, PY Jn 725+$frr.(35).15 |
+| Tablets | PY Ea 757+819+$FR.2, PY Ea 822.2, PY Jn 725+$frr.(35).15 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

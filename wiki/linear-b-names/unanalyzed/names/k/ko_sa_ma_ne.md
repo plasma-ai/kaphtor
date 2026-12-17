@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ko-sa-ma-ne
@@ -39,7 +39,7 @@ Male personal name (No Greek etymology) · `𐀒𐀭𐀔𐀚`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Semitic | ġṣmn | weak | DULAT 323, KTU 4.75 I 4 | Project comparison | Watson 1990, p. 123 tentatively compares ḫu-ṣa(?)-mi. The final n and opening consonant need independent support. Compare local ko-sa-ma-to. |
+| Semitic | ġṣmn | weak | DULAT 323, KTU 4.75 I 4 | di Mino (corpus evaluation) | Watson 1990, p. 123 tentatively compares ḫu-ṣa(?)-mi. The final n and opening consonant need independent support. Compare local ko-sa-ma-to. |
 
 ## Pylos prosopography (Nakassis 2013)
 

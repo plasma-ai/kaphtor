@@ -8,10 +8,10 @@ form: "ko-to-wa"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: []
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ko-to-wa
@@ -32,6 +32,13 @@ Male personal name (No Greek etymology).
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `k-t-w` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Linear B, Pylos | ko-to-wa-p̣ẹ\[ | held | PY Jn(1) 601.7, DAMOS 4688 (Hand 2: ko-to-wa-p̣ẹ\[ \]AES M 8). DMic I 393 s.vv. ko-to-wa-\[, ko-to-wa-p̣ẹ\[; Killen 2024, 980; Nakassis 2013, 298–299 no. 438; Melena and Firth 2021 (PTT3) Jn 601.7 apparatus | Aura Jorro; Nakassis 2013; Melena and Firth 2021 | On Hand 2's po-wi-te-ja bronze-working register (PY Jn 601.7), the tablet surface is broken directly after ko-to-wa-, with traces of a fourth sign recorded as possible -p̣ẹ\[ in DAMOS 4688, DMic I 393, Nakassis (2013, 299 no. 438), and PTT3. Because at least one sign is lost at the right edge, ko-to-wa cannot be adjudicated as a complete stem. |
+| Linear B, Pylos | ko-ta-wo / a-ko-to-wo / ka-ta-wa | control | PY Jn(1) 601.7, DAMOS 4688; PY Jn(1) 431.4, .18, DAMOS 4686 (a-ko-to-wo, ko-ta-wo); PY Jn(1) 605.4, DAMOS 4689 (ka-ta-wa). DMic I 42, 330, 389; Killen 2024, 926, 970, 980; Nakassis 2013, 298 no. 437 | di Mino | Hand 2 records three intact smith names on adjacent Jn tablets sharing the K-T-W consonant sequence (ko-ta-wo at a-pe-ke-e, a-ko-to-wo, and ka-ta-wa). None matches both the vocalism and the right-broken boundary of ko-to-wa-\[ / ko-to-wa-p̣ẹ\[, so they serve only as local Pylian comparanda. |
 
 ## Attestations (DAMOS)
 

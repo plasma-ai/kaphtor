@@ -8,10 +8,10 @@ form: "e-pi-ta"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # e-pi-ta
@@ -34,6 +34,13 @@ Male personal name (No Greek etymology).
 | Consonantal skeleton | `p-t` |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_rct\|Knossos Room of the Chariot Tablets]] |
 
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Greek proposal | \*Ἐπίσθας | held | KN Xd ‹318› (\]e-pi-ta), DAMOS 299. DMic I 226 n. 1. Killen 2024, 954. Melena, EM 44 (1976), 432 via DMic I 226 n. 1 | Melena via DMic | Melena queries \*Ἐπίσθας, a hypocoristic of Ἐπισθένης parallel to the Pylian patronymic e-pi-ta-jo. Because both DAMOS 299 and DMic I 226 print \]e-pi-ta broken at the left without context, completeness of the word stays unverified. |
+| Linear B, Pylos | e-pi-ta-jo | control | KN Xd ‹318›, DAMOS 299. PY Jn 927.12, DAMOS 4701. DMic I 226. Killen 2024, 954. Ruijgh, Études 224 n. 71 | di Mino, following Ruijgh and Melena | Intact Pylian smith's name carrying the same e-pi-ta- sequence, analyzed as \*Ἐπισταῖος (Georgiev; Ruipérez) or \*Ἐπισθαῖος (Ruijgh; Melena). Its preserved initial e- bears on whether \]e-pi-ta on KN Xd ‹318› is complete at the left. |
+
 ## Attestations (DAMOS)
 
 | Field | Value |
@@ -51,6 +58,8 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. \]e-pi-ta; Vol. I, p. 226 |
 | Killen 2024 | Glossary, p. 954 |
+| Literature | DMic I, p. 226 (s.v. \]e-pi-ta); Killen 2024 (Docs.³), p. 954 (s.v. \]e-pi-ta) |
 
 <!-- END kaphtor:record -->

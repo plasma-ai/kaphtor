@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:51Z
 ---
 
 # ti-mi-za
@@ -34,7 +34,7 @@ Male personal name (No Greek etymology) · `𐀴𐀖𐀼`.
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `t-m-z` |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]] |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_zo_za_suffix\|Pre-Greek -zo / -za suffix]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_zo_za_suffix\|Aegean -zo / -za suffix]] |
 
 ## Compared forms
 

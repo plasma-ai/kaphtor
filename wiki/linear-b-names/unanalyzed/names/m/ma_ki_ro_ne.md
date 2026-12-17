@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ma-ki-ro-ne
@@ -38,7 +38,7 @@ Male personal name (No Greek etymology) · `𐀔𐀑𐀫𐀚`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Undetermined | mġln | weak | DULAT 526, KTU 4.129:12 | Project comparison | KN Gg 995 may name a man or a deity. The proposed Magirōn in DMic and the dative ending require separate evaluation. |
+| Undetermined | mġln | weak | DULAT 526, KTU 4.129:12 | di Mino (corpus evaluation) | KN Gg 995 may record a man or a deity. The proposed Magirōn in DMic and the dative ending require separate evaluation. |
 
 ## Attestations (DAMOS)
 

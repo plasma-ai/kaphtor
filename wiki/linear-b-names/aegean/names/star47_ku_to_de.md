@@ -5,13 +5,13 @@ desc: "Linear B place name at Knossos: Cretan Pre-Greek cult sanctuary allative 
 tags: ["linear-b-names", "aegean", "place-name"]
 kind: "lb_name"
 form: "*47-ku-to-de"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "PROBABLE"
 greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # *47-ku-to-de
@@ -37,7 +37,7 @@ updated: 2026-12-13T14:34:21Z
 
 ## Note
 
-Knossian oil-offering sanctuary on KN Fp(1) 13.1 (correcting DMic II:467 printed typo PY Fp 13.1), sharing \*47- with \*47-da-de, \*47-so-de, and Linear A \*47-KU-NA (Killen 2024:860; Judson 2020).
+Knossian oil-offering sanctuary on KN Fp(1) 13.1 (DMic II:467 misprints PY Fp 13.1), sharing \*47- with \*47-da-de, \*47-so-de, and Linear A \*47-KU-NA (Killen 2024:860; Judson 2020).
 
 ## Rival readings
 

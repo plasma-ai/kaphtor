@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # e-mi-ja-ta
@@ -41,7 +41,7 @@ Male personal name (Footnote only) · `𐀁𐀖𐀊𐀲`.
 |---|---|---|---|---|---|
 | Greek | Ἑρμιάτας | speculative | KN V(4) 831.1, DAMOS 764. DMic I 216 n. 1 citing Ruijgh, Études 195 n. 482. Compare KN D 411, DAMOS 379 and PY Tn 316.7, DAMOS 4985 (e-ma-a₂). Killen 2024 p. 952 | Ruijgh via DMic | V(4) 831.1 lists e-mi-ja-ta 1 in a Knossian register of men's names. Ruijgh (Études 195 n. 482 via DMic I 216) interprets the token as Ἑρμιάτας, with preconsonantal r unwritten before m and the productive masculine suffix -tās. Mycenaean tablets give the theonym Hermes as e-ma-a₂ (Hermāhās) rather than e-mi-, leaving the stem vowel in -mi- unresolved for Ruijgh's derivation. |
 | Anatolian (Lycian) | ermẽ | speculative | DMic I 216 n. 1 citing Billigmeier, Minos 10 (1970) pp. 178, 181, 183 | Billigmeier via DMic | Billigmeier compares the opening signs with Lycian ermẽ in his study of non-Greek Knossian personal names. That stem-only comparison leaves the ending -ja-ta unexplained and leaps across nearly a thousand years to late Anatolian Lycian. |
-| Old Babylonian Akkadian | Išme-Adad | weak | MHET II/1 6:34–35 (iš-me-{d}IM, Sippar, Immerum), CT 2 50 (= MHET II/1 45):28 (Sabium 12), CT 4 26b (= MHET II/1 35):20 (Sabium). de Boer 2014 pp. 302, 308–309 (PDF 304, 310–311) | Project phonological test of ORACC / de Boer Akkadian compound | De Boer classifies Sippar Išme-Adad among standard Akkadian and Sumerian theophoric names. Aligning it with e-mi-ja-ta imposes five adjustments across four signs—e for i, deletion of coda š before m, raising -me- to -mi- with a glide -j- into Adad, devoicing d to t, and loss of final -d—without any contact route from Old Babylonian Sippar to Knossos. |
+| Old Babylonian Akkadian | Išme-Adad | weak | MHET II/1 6:34–35 (iš-me-{d}IM, Sippar, Immerum), CT 2 50 (= MHET II/1 45):28 (Sabium 12), CT 4 26b (= MHET II/1 35):20 (Sabium). de Boer 2014 pp. 302, 308–309 (PDF 304, 310–311) | di Mino (corpus evaluation), on the ORACC / de Boer Akkadian compound | De Boer classifies Sippar Išme-Adad among standard Akkadian and Sumerian theophoric names. Aligning it with e-mi-ja-ta imposes five adjustments across four signs—e for i, deletion of coda š before m, raising -me- to -mi- with a glide -j- into Adad, devoicing d to t, and loss of final -d—without any contact route from Old Babylonian Sippar to Knossos. |
 
 ## Attestations (DAMOS)
 

@@ -8,10 +8,10 @@ form: "ta-mi-ta-na"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ta-mi-ta-na
@@ -32,6 +32,14 @@ Place name (No Greek etymology) · `𐀲𐀖𐀲𐀙`.
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `t-m-t-n` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Aegean toponyms in Greek | Ἀθᾱνᾱ / Κυρᾱνᾱ | control | PY Na 248.b, DAMOS 4797, Hand 1; PTT3 165. Doria, Avviamento 250 via DMic II 311 n. 1; Killen 2024, 1034 | Doria via DMic | Doria (Avviamento 250, via DMic II 311 n. 1) compares the Aegean toponymic suffix -ᾱνᾱ in Ἀθᾱνᾱ and Κυρᾱνᾱ for final -ta-na. The parallel shows a known Aegean suffixal type without resolving stem ta-mi-t-. |
+| Greek | Θαμία | weak | PY Na 248.b, DAMOS 4797. Georgiev, Suppl. II s.v. via DMic II 311 n. 1 | Georgiev via DMic | Georgiev tentatively compares Greek Θαμία (DMic II 311 n. 1), leaving medial -ta- and the -ta-na termination unexplained. Killen (2024, 1034) enters no Greek gloss. |
+| Linear A | DA-MA-TE | control | PY Na 248.b, DAMOS 4797. KY Za 2, GORILA IV 146–147 and Linear A corpus | di Mino | Kythera stone ladle KY Za 2 has DA-MA-TE (also prefixed I-DA-MA-TE on AR Zf 1–2). The word agrees with ta-mi-ta-na only in the stem consonants T-M-T, once voicing is merged. Mycenaean distinguishes t- from d- (ta- vs. da-), and DA-MA-TE lacks the -na suffix and any Peloponnesian toponymic role. |
 
 ## Attestations (DAMOS)
 

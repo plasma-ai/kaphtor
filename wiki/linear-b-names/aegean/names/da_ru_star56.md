@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Knossos: Knossian personal name containing
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "da-ru-*56"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
 greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # da-ru-*56
@@ -37,15 +37,14 @@ updated: 2026-12-13T14:34:21Z
 
 ## Note
 
-Contains Linear A AB56 with zero Greek etymology; DMic I:158 OCR garbled ḍạ-ru-\*56 as da-ra-56 and da-ru-pa₃ as da-ru-paj (Judson 2020; Killen 2024).
+Contains Linear A AB56 with zero Greek etymology (DMic I:158; Judson 2020; Killen 2024).
 
 ## Compared forms
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Linear B transliteration proposal | da-ru-pa₃ | held | KN Uf 432.7, DAMOS 400. DMic I 158 & n. 1. Landau, Namen 39. Palmer, Interpr. 412. Killen 2024, 943. Judson 2020, 113–122, 271 | Landau 1958, 39 and Palmer 1963, 412 via DMic I 158 n. 1 | Transcribing \*56 = pa₃ (Judson 2020, 113–122) yields ḍạ-ru-pa₃; DMic I 158 prints ḍạ-ru-\*56 (misread as da-ra-56 in the Mistral OCR) and cites da-ru-pa₃ in n. 1. On Uf 432.7 ḍạ-ru-\*56 DA\[ fills the same personal-name slot as pu₂-ru-da-ro (.3) and di-ra (.4), with no transparent Greek etymology. |
+| Linear B transliteration proposal | da-ru-pa₃ | held | KN Uf 432.7, DAMOS 400. DMic I 158 & n. 1. Landau, Namen 39. Palmer, Interpr. 412. Killen 2024, 943. Judson 2020, 113–122, 271 | Landau 1958, 39 and Palmer 1963, 412 via DMic I 158 n. 1 | Transcribing \*56 = pa₃ (Judson 2020, 113–122) yields ḍạ-ru-pa₃; DMic I 158 prints ḍạ-ru-\*56 and cites da-ru-pa₃ in n. 1. On Uf 432.7 ḍạ-ru-\*56 DA\[ fills the same personal-name slot as pu₂-ru-da-ro (.3) and di-ra (.4), with no transparent Greek etymology. |
 | Linear A | DA-RU-\*329 | control | KN Uf 432.7, DAMOS 400. HT 7b.2, GORILA I 15. Compare DA-RU-NE-TE, HT 98b.2, GORILA I 161 | di Mino | HT 7b and HT 98b list two Linear A personal names opening with DA-RU- (DA-RU-\*329 and DA-RU-NE-TE). Only the opening disyllable matches Knossian ḍạ-ru-\*56 (where ḍạ- is dotted), leaving final -\*56 (-pa₃) unrepresented in Linear A. |
-| Hittite | tarupp- | weak | KN Uf 432.7, DAMOS 400. Hoffner and Melchert 2024, s.v. tarupp- ('gather, assemble') | di Mino | Under \*56 = pa₃, the consonant frame d/t-r-p resembles the Hittite verbal root tarupp- 'gather, assemble'. A Hittite verb without an attested Anatolian personal name in Taruppa- cannot ground an etymology for a dotted Knossian hapax. |
 
 ## Attestations (DAMOS)
 

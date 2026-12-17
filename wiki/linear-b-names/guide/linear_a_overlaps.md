@@ -16,7 +16,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-All 31 active intact Linear B names sharing an exact or stem-level form with the Linear A record. Cross-links are strictly read-only: Linear A readings never auto-assign Linear B language layers.
+All 30 active intact Linear B names sharing an exact or stem-level form with the Linear A record. Cross-links are strictly read-only: Linear A readings never auto-assign Linear B language layers.
 
 | Linear B | Linear A counterpart | Match | Linear B layer | Linear A layer | Linear B sites |
 |---|---|---|---|---|---|
@@ -35,7 +35,6 @@ All 31 active intact Linear B names sharing an exact or stem-level form with the
 | [[wiki/linear-b-names/unanalyzed/names/m/ma_ri\|ma-ri]] | MA-RI | exact | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | aegean | KN |
 | [[wiki/linear-b-names/unanalyzed/names/m/ma_ri_jo\|ma-ri-jo]] | MA-RI | stem variant | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | aegean | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/ma_ri_ta\|ma-ri-ta]] | MA-RI | stem variant | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | aegean | PY |
-| [[wiki/linear-b-names/unanalyzed/names/m/ma_zu\|ma-zu]] | MA-ZU | exact lexicon | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | semitic |  |
 | [[wiki/linear-b-names/aegean/names/pa_de\|pa-de]] | PA-DE | exact | [[wiki/linear-b-names/aegean/_index\|Aegean]] | semitic | KN |
 | [[wiki/linear-b-names/aegean/names/pa_i_to\|pa-i-to]] | PA-I-TO | exact | [[wiki/linear-b-names/aegean/_index\|Aegean]] | aegean | KN |
 | [[wiki/linear-b-names/unanalyzed/names/p/pa_ja\|pa-ja]] | PA-JA | exact | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | egyptian | KN |

@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # sa-ma-ti-ja
@@ -39,11 +39,11 @@ Female personal name (No Greek etymology) · `𐀭𐀔𐀴𐀊`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Linear A | SA-MA-TI | speculative | HT 39.3. KN Ap(1) 639 \[+\] 5864 fr. B.8, DAMOS 582. DMic II 278. DMic Supl. 329. Killen 2024 p. 1029 | Project comparison of the Linear A stem against the Knossos woman's name | Three opening signs match the Haghia Triada ledger entry SA-MA-TI 10, extended at Knossos by feminine or ethnic -ja. HT 39 lists no gender or origin, and the Semitic reading Ṣamidi rests on a single witness. |
-| Alalakh VII, Hurrian name list | ša-ma-ti-aš\[-x\] | held | AlT 455:46. Draffkorn 1959 p. 140. Monti 2017 p. 482 (PDF 494) row 5, Šamatiaš | Project collation of Monti's Alalakh VII index | Draffkorn marks #ša-ma-ti-aš\[-x\] as broken at the end and supplies neither analysis nor gender. Final -aš\[-x\] diverges from Knossos -ja, so a damaged Old Babylonian spelling cannot confirm a Hurrian source for sa-ma-ti-ja. |
-| Hurrian | Sarma- | speculative | DMic II 278 s.v. sa-ma-ti-ja n. 1 citing J. C. Billigmeier, Minos 10 (1971) pp. 178, 183. Laroche, Glossaire de la langue hourrite s.v. Šarruma | Billigmeier via DMic | Billigmeier proposes a link, which DMic reports as tentative, with the Hurrian-Anatolian theonym Šarruma/Sarma-. Because Linear B omits preconsonantal r, sa-ma- can write Sarma-, yet -ti-ja lacks a demonstrated Hurrian derivation. |
-| Akkadian context, Neo-Assyrian | {1}sa-ma-a-ti | weak | SAA 14 281 r 2′, ORACC P335470.6, normalized Samati | Project stem control from ORACC | Attested once in a Neo-Assyrian legal text from Nineveh, this masculine witness name postdates Knossos by centuries and writes long -ā-. Three shared CV syllables leave both -ja and the chronological gap unbridged. |
-| Greek | \*Σαμανθία | control | DMic II 278 s.v. sa-ma-ti-ja n. 1 citing C. J. Ruijgh, Études p. 156 n. 299, pp. 162–163, 178; L. Baumbach, O-o-pe-ro-si p. 275 (/Sarmantiā/). Compare sa-me-ti-jo, KN K(1) 875.5, DAMOS 806 | Ruijgh and Baumbach via DMic; project Aegean control | Ruijgh reconstructs an ethnic from a pre-Greek toponym \*Σάμανθος (like Σάμος and Ἐρύμανθος), while Baumbach favors /Sarmantiā/ and Landau compares Σαρματία. Aegean -nt- and -ti-ja morphology accounts for the ending without invoking Hurrian or Semitic. |
+| Linear A | SA-MA-TI | speculative | HT 39.3. KN Ap(1) 639 \[+\] 5864 fr. B.8, DAMOS 582. DMic II 278. DMic Supl. 329. Killen 2024 p. 1029 | di Mino (corpus evaluation) | Three opening signs match the Haghia Triada ledger entry SA-MA-TI 10, extended at Knossos by feminine or ethnic -ja. HT 39 lists no gender or origin, and the Semitic reading Ṣamidi rests on a single witness. |
+| Alalakh VII, Hurrian name list | ša-ma-ti-aš\[-x\] | held | AlT 455:46. Draffkorn 1959 p. 140. Monti 2017 p. 482 (PDF 494) row 5, Šamatiaš | di Mino (corpus evaluation), from Monti's Alalakh VII index | Draffkorn marks #ša-ma-ti-aš\[-x\] as broken at the end and supplies neither analysis nor gender. Final -aš\[-x\] diverges from Knossos -ja, so a damaged Old Babylonian spelling cannot confirm a Hurrian source for sa-ma-ti-ja. |
+| Hurrian | Sarma- | speculative | DMic II 278 s.v. sa-ma-ti-ja n. 1 citing J. C. Billigmeier, Minos 10 (1971) pp. 178, 183. Laroche, Glossaire de la langue hourrite s.v. Šarruma | Billigmeier via DMic | Billigmeier proposes a link, which DMic reports as tentative, with the Hurrian-Anatolian theonym Šarruma/Sarma-. Because Linear B spelling omits preconsonantal r, sa-ma- can write Sarma-, yet -ti-ja lacks a demonstrated Hurrian derivation. |
+| Akkadian context, Neo-Assyrian | {1}sa-ma-a-ti | weak | SAA 14 281 r 2′, ORACC P335470.6, normalized Samati | di Mino (corpus evaluation), from ORACC | Attested once in a Neo-Assyrian legal text from Nineveh, this masculine witness name postdates Knossos by centuries and is written with long -ā-. Three shared CV syllables leave both -ja and the chronological gap unbridged. |
+| Greek | \*Σαμανθία | control | DMic II 278 s.v. sa-ma-ti-ja n. 1 citing C. J. Ruijgh, Études p. 156 n. 299, pp. 162–163, 178; L. Baumbach, O-o-pe-ro-si p. 275 (/Sarmantiā/). Compare sa-me-ti-jo, KN K(1) 875.5, DAMOS 806 | Ruijgh and Baumbach via DMic; di Mino (corpus evaluation) | Ruijgh reconstructs an ethnic from a pre-Greek toponym \*Σάμανθος (like Σάμος and Ἐρύμανθος), while Baumbach favors /Sarmantiā/ and Landau compares Σαρματία. Aegean -nt- and -ti-ja morphology accounts for the ending without invoking Hurrian or Semitic. |
 
 ## Linear A counterpart
 

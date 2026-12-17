@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # to-wo
@@ -39,7 +39,7 @@ Male personal name (No Greek etymology) · `𐀵𐀺`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Linear B, Mycenae | to-wo-ṇạ\[ | control | KN Sc 7480, X 7708, DAMOS 2423, 2590. Killen 2024, 1043. MY Fu 711 v.2, DAMOS 5571. Killen 2024, 1043 | di Mino | At Mycenae a possible name with a third sign. At Knossos to-wo precedes TUN and \]to-wo precedes ti-ri-to. Neither attests -na. |
+| Linear B, Mycenae | to-wo-ṇạ\[ | control | KN Sc 7480, X 7708, DAMOS 2423, 2590. Killen 2024, 1043. MY Fu 711 v.2, DAMOS 5571. Killen 2024, 1043 | di Mino | At Mycenae a possible name with a third sign. At Knossos to-wo precedes TUN and \]to-wo precedes ti-ri-to. Neither has -na. |
 | Linear B, Knossos | ro-ru | control | KN Sc 7480, X 7708, DAMOS 2423, 2590. Killen 2024, 1043. KN Dq 1234.B, DAMOS 1139 | di Mino | Compare ro-ru / ti-ri-to in a flock account. The position before the locality supports a personal name on X 7708. |
 
 ## Attestations (DAMOS)

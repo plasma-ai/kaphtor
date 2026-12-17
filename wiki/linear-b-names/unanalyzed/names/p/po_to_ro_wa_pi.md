@@ -8,10 +8,10 @@ form: "po-to-ro-wa-pi"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # po-to-ro-wa-pi
@@ -32,6 +32,13 @@ Place name (No Greek etymology) · `𐀡𐀵𐀫𐀷𐀠`.
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `p-t-r-w-p` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Greek | \*Βοθρο-ϝα(τ)-φι | speculative | PY Aa 76, DAMOS 4169. PY Ad 678, DAMOS 4288. PY La 623, DAMOS 4707. PY Na 262.B, DAMOS 4799. DMic II 164 n. 1; Supl. 2020, 284. Killen 2024, 1016 | Heubeck, Minos 8 (1963), 18–19; Doria, Toponomastica 98, 110 via DMic II 164 n. 1 | Instrumental-locative plural in Greek -pi of a Further Province town (Sainer, SMEA 17, 1976, 51; Nakassis 2013, 249). Heubeck and Doria derive the base from βόθρος 'pit, trench' with zero-grade \*-wṇt-phi (compare Κατάβοθρα, 'abounding in trenches'; DMic II 164 n. 1 prints Bothro-wa(t)phi &lt; \*bothro-wṇt-phi), though multiple competing Greek parses leave the etymon open. |
+| Greek | \*Ποντορροϝᾱφι | speculative | PY Aa 76, DAMOS 4169. PY Ad 678, DAMOS 4288. PY Na 262.B, DAMOS 4799. DMic II 164 n. 1 | Georgiev, Lexique s.v.; Ilievski, Abl., Instrum. and Loc. 55–56, 66, 129 via DMic II 164 n. 1 | Rival: Georgiev and Ilievski parse a compound \*Pontorowāphi (comparing πόντος and ῥοή), Gallavotti (Documenti 78) compares ro-o-wa with preposition poti-, Sergent (RA 1978, 7, 9) suggests \*Ptolowas (compare Πτελεός), and Chadwick (Studies E. L. Bennett 86–87) tentatively compares Peloponnesian Φολόη (/Phtholowāphi/?). Linear B stop and liquid neutralization leaves all four Greek proposals equally unverified. |
 
 ## Attestations (DAMOS)
 

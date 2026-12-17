@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # te-do-ne-ja
@@ -38,7 +38,7 @@ Female personal name (No Greek etymology) · `𐀳𐀈𐀚𐀊`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Undetermined | ṯdny | weak | DULAT 886, KTU 3.10:20 and 3.30:16 | Project comparison | The final glide may belong to a Greek feminine formation. PY Vn 851.10 is a dative recipient (Nakassis 2013, no. 815). |
+| Undetermined | ṯdny | weak | DULAT 886, KTU 3.10:20 and 3.30:16 | di Mino (corpus evaluation) | The final glide may belong to a Greek feminine formation. On PY Vn 851.10 the name is in the dative, as a recipient (Nakassis 2013, no. 815). |
 
 ## Pylos prosopography (Nakassis 2013)
 

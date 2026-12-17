@@ -8,10 +8,10 @@ form: "ka-pe-se-wa-o"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:44Z
 ---
 
 # ka-pe-se-wa-o
@@ -34,6 +34,13 @@ Male personal name (No Greek etymology) · `𐀏𐀟𐀮𐀷𐀃`.
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `k-p-s-w` |
 | Strata | [[wiki/linear-b-names/guide/strata/py_cn\|Pylos Cn livestock]] |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Mycenaean Greek | \*Skapsēwās | candidate | PY Cn 453.1, ka-pe-se-wa-o wo-wo. DMic I 316–317. Killen 2024, 967. Heubeck 1963, IF 68, 21, apud DMic I 317 n. 1 | Heubeck | Heubeck derives the name from \*Skapseus. The genitive in -āo with wo-wo accounts for the place designation. The proposed base is less secure. |
+| Anatolian onomastics | Kappazuwa | weak | PY Cn 453.1, ka-pe-se-wa-o wo-wo. DMic I 316–317. Killen 2024, 967. NH 513. LAMAN 1769 | di Mino | After allowing Greek genitive inflection, pe-se still differs from -pazu-. The shared initial ka and glide do not establish borrowing. |
 
 ## Attestations (DAMOS)
 

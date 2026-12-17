@@ -8,10 +8,10 @@ form: "e-ro-e"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:42Z
 ---
 
 # e-ro-e
@@ -34,6 +34,13 @@ Male personal name (No Greek etymology) · `𐀁𐀫𐀁`.
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `r` |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_rct\|Knossos Room of the Chariot Tablets]] |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Linear B, Knossos | e-ro-e-o | candidate | KN Sc(3) 244, DAMOS 231, hand 124-I. KN Xd 116.b, DAMOS 112, hand 124. DMic I 248, citing Ruijgh, Études p. 269 n. 170. Killen 2024 p. 958 | Ruijgh apud DMic; Killen 2024 | Hand 124 scribes record both e-ro-e (KN Sc(3) 244, \]ṇọ / e-ro-e BIG\[) and \]̣ e-ro-e-o \[ (KN Xd 116.b) inside the Room of the Chariot Tablets. Pairing the two as nominative or oblique stem and genitive singular (-e-o) anchors an internal Knossian paradigm. |
+| Greek | (h)ērō(h)ei / ἥρως | speculative | KN Sc(3) 244, DAMOS 231. PY Fr 1204, DAMOS 4633; PY Tn 316.5, DAMOS 4985. Bartoněk 2003 p. 294, citing M. Peters. DMic I 248 n. 1, citing Gérard-Rousseau, Mentions p. 223 | Peters apud Bartoněk 2003; Gérard-Rousseau apud DMic | Bartoněk (2003, 294) cites Peters in analyzing e-ro-e as dative singular (h)ērō(h)ei? of Greek ἥρως ('hero') used as a personal name, parallel to Pylian theonym ti-ri-se-ro-e (Tris-(h)ērō(h)ei?). Two morphological constraints limit the equation: Sc chariot holders normally stand in the nominative, and if Xd 116.b e-ro-e-o is the same name's genitive, its -e-o ending points to an -ēs stem rather than \*(h)ērō(h)os. |
 
 ## Attestations (DAMOS)
 

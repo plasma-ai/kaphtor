@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:51Z
 ---
 
 # tu-ri-so
@@ -44,7 +44,7 @@ Place name (Hedged Greek: Τυλισός) · `𐀶𐀪𐀰`.
 | Tablet series | Ce, Da, Db, Dd, Dh(1), X |
 | Administrative domains | fragment unknown, livestock |
 | Scribal hands | H117, H124-C |
-| Tablets | KN Ce 59.5, KN Da 8385+8400+$fr..2, KN Db 1241.2, KN Db 1242.2, KN Db 1245+7216.2, KN Dd 1244+$fr..2, KN Dh(1) 1243.2, KN X ‹506›.2 |
+| Tablets | KN Ce 59.5, KN Da 8385+8400+$fr.2, KN Db 1241.2, KN Db 1242.2, KN Db 1245+7216.2, KN Dd 1244+$fr.2, KN Dh(1) 1243.2, KN X ‹506›.2 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

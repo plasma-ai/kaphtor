@@ -8,10 +8,10 @@ form: "pi-mo-no"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # pi-mo-no
@@ -33,6 +33,13 @@ Male personal name (No Greek etymology) · `𐀠𐀗𐀜`.
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `p-m-n` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Mycenaean Greek | \*Phil-mnō, \*-mnos | speculative | KN Ws(1) 8499.α, DAMOS 3084; KN Od(1) 692.1b, DAMOS 629. DMic II 121 n. 1, Supl. 273. Killen 2024, 1009. Mühlestein, Atti Roma 661; Ilievski 1972, 100 | Mühlestein and Ilievski apud DMic II | Proposed hypocoristic of Φιλόμνηστος, with unwritten preconsonantal /l/ before /m/. DMic II 121 prints Φιλόμνηστος in a footnote. Gender and stem remain disputed between masculine -mnos and feminine -mnō. |
+| Linear B | pi-ma-na-ro, u-ra-mo-no | control | KN Ws(1) 8499.α, DAMOS 3084; KN Od(1) 692.1b, DAMOS 629. KN As(3) 1520, Vs(2) 1523, DAMOS 1356, 1359; KN As(2) 1516.6, Da 1315.B, DAMOS 1352, 1213 | di Mino | Knossian textile and personnel records have both initial pi-m- and final -mo-no independently without an accepted Greek base, pointing to a local onomastic pattern alongside Mühlestein’s hypocoristic. |
 
 ## Attestations (DAMOS)
 

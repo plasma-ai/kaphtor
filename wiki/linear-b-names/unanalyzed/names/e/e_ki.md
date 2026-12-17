@@ -8,10 +8,10 @@ form: "e-ki"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # e-ki
@@ -33,6 +33,14 @@ Personal name (No Greek etymology) · `𐀁𐀑`.
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `k` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Linear B, Knossos and Pylos | e-ki-no / e-ki-wo | control | KN Od(1) 688.a, DAMOS 625 (Hand 103). KN Da 1078.B, DAMOS 985 (e-ki-no); PY An 661.1, DAMOS 4356 (e-ki-no-jo); PY Jn 320.2, DAMOS 4682 (e-ki-wo). DMic I 212–213; Killen 2024, 952 | di Mino | Mycenaean Greek names in e-ki- (\*Ekhīnos, \*Ekhiwos) show the same two-sign opening, but bare e-ki above ri-\]jo-ni-ja / to-sa LANA 30 on Od(1) 688.a lacks a clear case ending or syntactic parallel proving a personal name. |
+| Greek | ἔχις | weak | KN Od(1) 688.a, DAMOS 625. LSJ s.v. ἔχις ('viper'). DMic I 212; Killen 2024, 952 | di Mino | Formal two-syllable match (\*Ekhis), yet neither Aura Jorro (DMic I 212, tentative personal name) nor Killen (2024, 952, 'Obscure') adopts a Greek reading, and the broken left margin of Od(1) 688.a leaves the function of e-ki unresolved. |
+| Linear B, Knossos | e-ki-si-jo | control | KN Od(1) 688.a, DAMOS 625. KN Am(2) 821.2, KN Lc(1) 527.B (e-ki-si-ja). DMic I 212–213; Killen 2024, 952 | di Mino | Knossian ethnic of e-ko-so written in Hand 103 wool records (e-ki-si-ja on Lc 527), which weighs against treating two-sign e-ki in the upper register of Od(1) 688 as a guaranteed full personal name rather than an administrative annotation or abbreviation. |
 
 ## Attestations (DAMOS)
 

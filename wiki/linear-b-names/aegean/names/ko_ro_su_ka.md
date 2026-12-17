@@ -5,13 +5,13 @@ desc: "Linear B male personal name: Pre-Hellenic Pylos personal name. Aegean, Ca
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "ko-ro-su-ka"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
 greek_certainty: "none"
 substantive: true
 sites: []
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ko-ro-su-ka
@@ -36,7 +36,7 @@ updated: 2026-12-13T14:34:21Z
 
 ## Note
 
-DMic Supl. 2020:187 adopts Melena's reading ko-ro-su-ka and cites Lejeune's Pre-Hellenic classification; Nakassis 2013:297 #428.
+Aura Jorro (DMic Supl. 2020:187) adopts Melena's reading ko-ro-su-ka and cites Lejeune's Pre-Hellenic classification; Nakassis 2013:297 #428.
 
 ## Rival readings
 
@@ -72,7 +72,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic Supl. 2020 | s.v. ko-ro-su-ka; p. 187; addition; apparatus: pre_greek_minoan |
+| DMic Supl. 2020 | s.v. ko-ro-su-ka; p. 187; addition; apparatus: aegean |
 | Nakassis 2013 | #428, p. 297, certain |
 | Literature | DMic Supl. 2020:187; Nakassis 2013:297 |
 

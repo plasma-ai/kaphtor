@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # su-ma-no
@@ -38,10 +38,10 @@ Male personal name (No Greek etymology) · `𐀱𐀔𐀜`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Amorite | SU-MA-AN | speculative | Gelb AS 21 §6 no. 5580, B 39 (Bauer 1926), PDF 653 | Project comparison | The spelling gives suman- before a possible thematic -o at KN Dh(1) 1406.B. An older single index parallel offers no Late Bronze intermediary. Compare the Greek ethnic proposal. |
-| Greek | \*Συμηνός | control | DMic II 303 n. 1, citing Georgiev, Lexique s.v. | Georgiev via DMic | The comparison with Σύμη proposes an ethnic. The vowel of the suffix requires explanation against written -ma-. |
-| Semitic | ša-mu-nu | weak | RS 17.426, PRU 6 no. 51 rev. 9, ORACC P503681 t.e. 1. DULAT 817 šmn (IV) | Project comparison | The syllabic witness has a then u, the reverse of su-ma-. Alphabetic šmn masks that difference. |
-| Egyptian context | šmn | control | PNM v6 attestation 67147372, Barracco 16, Ahmose | Project comparison | An Egyptian male name yields a similar consonantal sequence. No vowels or specific contact link decide the comparison. |
+| Amorite | SU-MA-AN | speculative | Gelb AS 21 §6 no. 5580, B 39 (Bauer 1926), PDF 653 | di Mino (corpus evaluation) | The spelling gives suman- before a possible thematic -o at KN Dh(1) 1406.B. A single older parallel offers no Late Bronze intermediary. Compare the Greek ethnic proposal. |
+| Greek | \*Συμηνός | control | DMic II 303 n. 1, citing Georgiev, Lexique s.v. | Georgiev via DMic | Compared with Σύμη, su-ma-no would be an ethnic. The vowel of the suffix requires explanation against written -ma-. |
+| Semitic | ša-mu-nu | weak | RS 17.426, PRU 6 no. 51 rev. 9, ORACC P503681 t.e. 1. DULAT 817 šmn (IV) | di Mino (corpus evaluation) | The syllabic witness has a then u, the reverse of su-ma-. Alphabetic šmn masks that difference. |
+| Egyptian context | šmn | control | PNM v6 attestation 67147372, Barracco 16, Ahmose | di Mino (corpus evaluation) | An Egyptian male name yields a similar consonantal sequence. No vowels or specific contact link decide the comparison. |
 
 ## Attestations (DAMOS)
 
@@ -52,7 +52,7 @@ Male personal name (No Greek etymology) · `𐀱𐀔𐀜`.
 | Tablet series | Dh(1) |
 | Administrative domains | livestock |
 | Scribal hands | H117 |
-| Tablets | KN Dh(1) 1406+5678+8046+$fr..2 |
+| Tablets | KN Dh(1) 1406+5678+8046+$fr.2 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

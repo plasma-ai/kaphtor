@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["KN", "PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:45Z
 ---
 
 # me-nu-wa
@@ -45,7 +45,7 @@ Male personal name (Hedged Greek: Μίνως, Μείνος, Μεινός, Μεν
 | Tablet series | An, Sc, V(2), Xd |
 | Administrative domains | fragment unknown, military equipment, personnel, vessels |
 | Scribal hands | H124, H124-B, H1 / H10 |
-| Tablets | KN Sc 238.1, KN V(2) 60\[+\]151.4, KN Xd 7702+7957+$fr..1, PY An 724+$frr.(3).2 |
+| Tablets | KN Sc 238.1, KN V(2) 60\[+\]151.4, KN Xd 7702+7957+$fr.1, PY An 724+$frr.(3).2 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

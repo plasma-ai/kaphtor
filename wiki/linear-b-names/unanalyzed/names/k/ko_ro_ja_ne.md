@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ko-ro-ja-ne
@@ -38,9 +38,9 @@ Male personal name (No Greek etymology) · `𐀒𐀫𐀊𐀚`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Disputed | ġlyn | weak | DULAT 318, KTU 4.214 II 19 | Project comparison | No secure correspondence from ġ to the first sign. DULAT records rival analyses. |
-| Hurrian | klyn | weak | DULAT 438, KTU 4.80:11 and RS 15.81:1 | Project comparison | The two o vowels lack support in ki-li-ia-nu. KN Fh 382 has a dative. |
-| Undetermined | kryn | weak | DULAT 454, KTU 4.110:5 and RS 15.81:2 | Project comparison | Neither kar-ia-nu nor ki-ir-ia-na accounts for ko-ro- without further assumptions. |
+| Disputed | ġlyn | weak | DULAT 318, KTU 4.214 II 19 | di Mino (corpus evaluation) | No secure correspondence from ġ to the first sign. DULAT records rival analyses. |
+| Hurrian | klyn | weak | DULAT 438, KTU 4.80:11 and RS 15.81:1 | di Mino (corpus evaluation) | The two o vowels lack support in ki-li-ia-nu. KN Fh 382 has a dative. |
+| Undetermined | kryn | weak | DULAT 454, KTU 4.110:5 and RS 15.81:2 | di Mino (corpus evaluation) | Neither kar-ia-nu nor ki-ir-ia-na accounts for ko-ro- without further assumptions. |
 
 ## Attestations (DAMOS)
 

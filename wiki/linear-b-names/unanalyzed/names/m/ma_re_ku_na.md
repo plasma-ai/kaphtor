@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ma-re-ku-na
@@ -38,8 +38,8 @@ Personal name (No Greek etymology) · `𐀔𐀩𐀓𐀙`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Middle Assyrian context | mil-ka-ni | weak | TR 3014 o 7, Qaṭṭara, ORACC P282846. PY En 74.6 and Eo 276.5, Nakassis 2013 no. 471 | Project comparison | ORACC Milkanu shares m-l-k-n if r writes l. The syllabic sequence fails to explain ma-re-ku-. The Pylos records concern one plot and disagree between do-e-ro and do-e-ra, so gender cannot secure the comparison. |
-| Hurrian or Amorite? | mu-lu-ga-an | control | Monti 2017 p. 270, Mari register, Mulukkan, VHN 198. Gelb AS 21 §6 no. 4743, MULUK-AN | Project comparison | The same spelling appears in rival name inventories. Its vowels differ from the Pylos form. Neither the consonant pattern nor overlapping catalogue labels establish descent. |
+| Middle Assyrian context | mil-ka-ni | weak | TR 3014 o 7, Qaṭṭara, ORACC P282846. PY En 74.6 and Eo 276.5, Nakassis 2013 no. 471 | di Mino (corpus evaluation) | ORACC Milkanu shares m-l-k-n if r writes l. The syllabic sequence fails to explain ma-re-ku-. The Pylos records concern one plot and disagree between do-e-ro and do-e-ra, so gender cannot secure the comparison. |
+| Hurrian or Amorite? | mu-lu-ga-an | control | Monti 2017 p. 270, Mari register, Mulukkan, VHN 198. Gelb AS 21 §6 no. 4743, MULUK-AN | di Mino (corpus evaluation) | The same spelling appears in the name lists of Monti and Gelb. Its vowels differ from the Pylos form. Neither the consonant pattern nor its place in both lists establishes descent. |
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -62,7 +62,7 @@ Personal name (No Greek etymology) · `𐀔𐀩𐀓𐀙`.
 | Tablet series | En, Eo |
 | Administrative domains | landholding |
 | Scribal hands | H1, H41 |
-| Tablets | PY En 74+$frr..6, PY Eo 276.5 |
+| Tablets | PY En 74+$frr.6, PY Eo 276.5 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

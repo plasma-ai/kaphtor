@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ja-sa-ro
@@ -39,9 +39,9 @@ Male personal name (No Greek etymology) · `𐀊𐀭𐀫`.
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Semitic | yšr | speculative | DULAT 973 (II), KTU 4.780:16 | D. R. West 1995, p. 31, cited by DULAT | The name is attested independently of the noun yšr (I). Its etymology remains uncertain. See also the Aegean rival a-sa-ro. |
-| Disputed | ia-ši-ra | held | RS 15.118:16, ORACC P503328 rev. 6. DULAT 973 | Project comparison following DULAT s.v. yšr (II) | DULAT offers a comparison. ORACC gives the citation form Yaʿṣiranu for the scribe. The orthography does not secure the identification with yšr. |
-| Aegean | a-sa-ro | candidate | KN As 40.4, DAMOS 37. Meissner 2024, p. 117 §5. DMic I 297 | Meissner 2024 | An initial glide alternation would fit an Aegean naming pattern. DMic questions whether the forms are doublets. |
-| Mycenaean Greek context | ja-so-ro | control | TH Fq 171.2, 214.9, 276.5. DMic Supl. 2020 s.v. ja-so-ro | Project comparison | The Theban dative has the same consonants. Keep the distinct vowel and damaged readings separate. |
+| Disputed | ia-ši-ra | held | RS 15.118:16, ORACC P503328 rev. 6. DULAT 973 | di Mino (corpus evaluation), following DULAT s.v. yšr (II) | Del Olmo Lete and Sanmartín (DULAT) offer a comparison. ORACC gives the citation form Yaʿṣiranu for the scribe. The orthography does not secure the identification with yšr. |
+| Aegean | a-sa-ro | candidate | KN As 40.4, DAMOS 37. Meissner 2024, p. 117 §5. DMic I 297 | Meissner 2024 | An initial glide alternation would fit an Aegean naming pattern. Aura Jorro (DMic) questions whether the forms are doublets. |
+| Mycenaean Greek context | ja-so-ro | control | TH Fq 171.2, 214.9, 276.5. DMic Supl. 2020 s.v. ja-so-ro | di Mino (corpus evaluation) | The Theban dative has the same consonants. Its vowel differs, and its readings are damaged. |
 
 ## Attestations (DAMOS)
 
@@ -52,7 +52,7 @@ Male personal name (No Greek etymology) · `𐀊𐀭𐀫`.
 | Tablet series | V(4) |
 | Administrative domains | vessels |
 | Scribal hands | H225 |
-| Tablets | KN V(4) 832+961+8666+$fr..7 |
+| Tablets | KN V(4) 832+961+8666+$fr.7 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 
@@ -60,7 +60,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. ja-sa-ro; Vol. I, p. 297; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. ja-sa-ro; Vol. I, p. 297; apparatus: aegean |
 | DMic Supl. 2020 | s.v. ja-sa-ro; p. 136; modification |
 | linearb.xyz | Chadwick & Ventris 1973 |
 

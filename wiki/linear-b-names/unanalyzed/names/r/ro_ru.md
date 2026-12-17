@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN", "TH"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ro-ru
@@ -40,7 +40,7 @@ Male personal name (No Greek etymology) · `𐀫𐀬`.
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Anatolian onomastic context | Lullu | weak | KN Ce 50.2 and v.2, Dq 1234.B, Fh 5443, TH Gp 179.1, DAMOS 47, 1139, 1809, 5397. DMic II 262, Supl. 320. HKM 66 lo.e. 27, Hittite Personal Names 0.1 no. 1350 | di Mino | With both liquids read l, Lullu still differs in its first vowel. The Theban wine entry ends in ro-ṛụ\[. No secure link to the Knossian herder. |
-| Linear B, Knossos | a-nu-ko | control | KN Ce 50.2 and v.2, Dq 1234.B, Fh 5443, TH Gp 179.1, DAMOS 47, 1139, 1809, 5397. DMic II 262, Supl. 320. KN Ce 50.2 and v.2, DAMOS 47. Killen 2024, 1027 | di Mino | a-nu-ko OVIS:f 51 ro-ru OVIS:f 32 on both faces. Count one document. At ti-ri-to ro-ru occurs with OVIS:m 75. |
+| Linear B, Knossos | a-nu-ko | control | KN Ce 50.2 and v.2, Dq 1234.B, Fh 5443, TH Gp 179.1, DAMOS 47, 1139, 1809, 5397. DMic II 262, Supl. 320. KN Ce 50.2 and v.2, DAMOS 47. Killen 2024, 1027 | di Mino | a-nu-ko OVIS:f 51 ro-ru OVIS:f 32 on both faces. The two faces belong to one document. At ti-ri-to ro-ru occurs with OVIS:m 75. |
 
 ## Attestations (DAMOS)
 
@@ -59,7 +59,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. ro-ru; Vol. II, p. 262; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. ro-ru; Vol. II, p. 262; apparatus: aegean |
 | DMic Supl. 2020 | s.v. ro-ru; p. 320; modification |
 | Killen 2024 | Glossary, p. 1027 |
 | linearb.xyz | Chadwick & Ventris 1973 |

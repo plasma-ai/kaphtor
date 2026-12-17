@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # wi-ra-ne
@@ -39,8 +39,8 @@ Male personal name (No Greek etymology) · `𐀹𐀨𐀚`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Alalakh IV, language uncertain | Ú-i-ra-na | speculative | KN Da 5193. DMic II s.v. wi-ra-ne. AlT 71:6 (BM 131478). Niedorf 2008, 323–324, 341.6:6, 492 | di Mino | Niedorf reads Wirana, a witness. The first two syllables match. Final -na differs from -ne. Da 5193 places wi-ra-ne at ku-ta-to. Only wi-ra-ne-to occurs in the se-to-i-ja group. |
-| Linear B, Knossos | wi-ra-ne-to | control | KN Da 5193. DMic II s.v. wi-ra-ne. KN As 1516.20–22, Da 1205. DMic II s.vv. wi-ra-ne, wi-ra-ne-to. DMic Supl. 396 | Olivier via DMic, comparison by di Mino | The man under su-ke-re-o bears the longer name. Olivier considers an omitted to on Da 5193. The second flock record locates wi-ra-ne-to at ri-jo-no. |
+| Alalakh IV, language uncertain | Ú-i-ra-na | speculative | KN Da 5193. DMic II s.v. wi-ra-ne. AlT 71:6 (BM 131478). Niedorf 2008, 323–324, 341.6:6, 492 | di Mino | Niedorf reads Wirana, a witness. The first two syllables match. Final -na differs from -ne. Da 5193 records wi-ra-ne at ku-ta-to. Only wi-ra-ne-to occurs in the se-to-i-ja group. |
+| Linear B, Knossos | wi-ra-ne-to | control | KN Da 5193. DMic II s.v. wi-ra-ne. KN As 1516.20–22, Da 1205. DMic II s.vv. wi-ra-ne, wi-ra-ne-to. DMic Supl. 396 | Olivier via DMic, comparison by di Mino | The man under su-ke-re-o bears the longer name. Olivier considers an omitted to on Da 5193. The second flock record has wi-ra-ne-to at ri-jo-no. |
 
 ## Attestations (DAMOS)
 
@@ -51,7 +51,7 @@ Male personal name (No Greek etymology) · `𐀹𐀨𐀚`.
 | Tablet series | Da |
 | Administrative domains | livestock |
 | Scribal hands | H117 |
-| Tablets | KN Da 5193+5354+7205+7521+$fr..1 |
+| Tablets | KN Da 5193+5354+7205+7521+$fr.1 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:41Z
 ---
 
 # do-ti-ja
@@ -44,7 +44,7 @@ Place name (Hedged Greek: Δώτιον, πεδίον, Δοτιά, Δότιον) 
 | Tablet series | Ap(1), Ce, Cg, Da, Db, Dc, Dd, De, Df, Dm, Dn, Dv, E, L, L(4), Le, Xe |
 | Administrative domains | fragment unknown, landholding, livestock, personnel, textile |
 | Scribal hands | H103, H109, H117, H124-B, H208 |
-| Tablets | KN Ap(1) 629.2, KN Ce 139+$fr..2, KN Cg 979+1032+7051+7052+7657.1, KN Da 1132+6023.2, KN Da 1299.2, KN Db 1302.2, KN Db 1304.2, KN Db 1305.2, KN Db 1367+1391+1513.2, KN Db 1426+5847+7225.2, KN Dc 1303.2, KN Dd 1300.2, KN Dd 1306+8409.2, KN De 1301.2, KN De 1307+5685+8424+$frr.(3).2, KN De 1510+7068+7265.2, KN De 5018+7693+7980+$fr..2, KN Df 1360+5304+7679.2, KN Dm 1181+1431.2, KN Dn 1200.1 and 8 more |
+| Tablets | KN Ap(1) 629.2, KN Ce 139+$fr.2, KN Cg 979+1032+7051+7052+7657.1, KN Da 1132+6023.2, KN Da 1299.2, KN Db 1302.2, KN Db 1304.2, KN Db 1305.2, KN Db 1367+1391+1513.2, KN Db 1426+5847+7225.2, KN Dc 1303.2, KN Dd 1300.2, KN Dd 1306+8409.2, KN De 1301.2, KN De 1307+5685+8424+$frr.(3).2, KN De 1510+7068+7265.2, KN De 5018+7693+7980+$fr.2, KN Df 1360+5304+7679.2, KN Dm 1181+1431.2, KN Dn 1200.1 and 8 more |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

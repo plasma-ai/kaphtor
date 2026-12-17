@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Knossos: Minoan da-i- / Pre-Greek -ssos pe
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "da-i-mi-so"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
 greek_certainty: "hedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # da-i-mi-so
@@ -35,11 +35,11 @@ updated: 2026-12-13T14:34:21Z
 | Greek candidates | μίσος, Δηφροβος, σος |
 | Consonantal skeleton | `d-m-s` |
 | Root or stratum | Pre-Greek / Minoan da-i- base (cf. da-i-pi-ta, da-i-ta-ra-ro) + -ssos |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_ssos_sa_suffix\|Pre-Greek -ssos / -sa suffix]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_ssos_sa_suffix\|Aegean -ssos / -sa suffix]] |
 
 ## Note
 
-DMic Supl. 2020:72 explicitly notes supposed Minoan origin alongside Olivier's Linear A DA-I-PI-TA parallel and Ilievski's Pre-Greek classification.
+DMic Supl. 2020:72 explicitly records supposed Minoan origin alongside Olivier's Linear A DA-I-PI-TA parallel and Ilievski's Pre-Greek classification.
 
 ## Rival readings
 
@@ -65,7 +65,7 @@ DMic Supl. 2020:72 explicitly notes supposed Minoan origin alongside Olivier's L
 | Tablet series | Do |
 | Administrative domains | livestock |
 | Scribal hands | H106 |
-| Tablets | KN Do 996+7235+$frr.(8)\[+\]$fr..2 |
+| Tablets | KN Do 996+7235+$frr.(8)\[+\]$fr.2 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 
@@ -73,7 +73,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic Supl. 2020 | s.v. da-i-mi-so; p. 72; addition; apparatus: pre_greek_minoan |
+| DMic Supl. 2020 | s.v. da-i-mi-so; p. 72; addition; apparatus: aegean |
 | Killen 2024 | Glossary, p. 942 |
 | Literature | DMic I:146; DMic Supl. 2020:72; Civitillo 2025:4 |
 

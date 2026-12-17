@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:44Z
 ---
 
 # ko-ri-to
@@ -34,7 +34,7 @@ Personal name (Hedged Greek: Κόρινθος, Κορφθείς) · `𐀒𐀪�
 | Greek certainty | Hedged Greek |
 | Greek candidates | Κόρινθος, Κορφθείς |
 | Consonantal skeleton | `k-r-t` |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_ntho_toponym\|Pre-Greek -nthos toponyms]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_ntho_toponym\|Aegean -nthos toponyms]] |
 
 ## Attestations (DAMOS)
 

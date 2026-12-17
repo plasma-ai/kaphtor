@@ -8,10 +8,10 @@ form: "wa-da-ko"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-18T02:54:55Z
 ---
 
 # wa-da-ko
@@ -35,6 +35,13 @@ Male personal name (No Greek etymology) · `𐀷𐀅𐀒`.
 | Consonantal skeleton | `w-d-k` |
 | Strata | [[wiki/linear-b-names/guide/strata/py_cn\|Pylos Cn livestock]] |
 
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Greek | \*Ϝάδα-γος / \*Ϝάδ-αρχος / \*Ϝᾱδ-ακος | speculative | PY Cn 285.7, DAMOS 4382 (Hand 1; wa-da-ko CAP:m 86). PTT3. Landau, Namen 144, 170, 202 (\*Ϝάδα-γος, -αρχος); Georgiev, Suppl. I s.v. (\*Ϝᾱδ-ακος, -άκων) via DMic II 397 n. 1 (verified visually on PDF p. 397). Killen 2024, 1046; Nakassis 2013, 397 no. 893 | Landau and Georgiev apud DMic II | Hand 1 lists wa-da-ko at ro-u-so with CAP:m 86 (male goats; Nakassis 2013, 397 no. 893 inadvertently prints sheep). Landau (\*Ϝάδα-γος / -αρχος) and Georgiev (\*Ϝᾱδ-ακος / -άκων) propose Greek \*swād- / \*wād- derivations, yet neither Killen (2024, 1046) nor Nakassis endorses a Greek reading. |
+| Mycenaean Greek | wa-de-o / wa-do-me-no | control | PY Cn 285.7, DAMOS 4382. PY Sa 766 (wa-de-o), Vn 130.5 (wa-do-me-no), DAMOS 4940, 5036. DMic II 397; Killen 2024, 1046 | di Mino | Pylian personal names wa-de-o (\*Ϝάδης) and wa-do-me-no (\*Ϝᾱδόμενος, cf. ἥδομαι) show productive initial wa-d- from Greek \*swād- in the same archive, though the -a-ko termination of wa-da-ko lacks a clear Greek parallel on that stem. |
+
 ## Pylos prosopography (Nakassis 2013)
 
 | Field | Value |
@@ -56,7 +63,7 @@ Male personal name (No Greek etymology) · `𐀷𐀅𐀒`.
 | Tablet series | Cn |
 | Administrative domains | livestock |
 | Scribal hands | H1 |
-| Tablets | PY Cn 285+$frr..7 |
+| Tablets | PY Cn 285+$frr.7 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

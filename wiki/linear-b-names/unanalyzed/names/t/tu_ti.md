@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # tu-ti
@@ -39,7 +39,7 @@ Male personal name (No Greek etymology) · `𐀶𐀴`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Linear B, Pylos | tu-ti-je-u | held | KN Dv 1621.b, Vs 652.1, DAMOS 1416, 593. DMic II 380, Supl. 369. PY Cn 4.6, DAMOS 4373. Killen 2024, 1044 | Killen on tu-si-je-u, comparison by di Mino | tu-ti 1 among individuals at Knossos, tu-ti-je-u at ne-do-wo-te. Compare tu-si-je-u for the Pylian form before deriving it from the shorter name. |
+| Linear B, Pylos | tu-ti-je-u | held | KN Dv 1621.b, Vs 652.1, DAMOS 1416, 593. DMic II 380, Supl. 369. PY Cn 4.6, DAMOS 4373. Killen 2024, 1044 | Killen on tu-si-je-u, comparison by di Mino | tu-ti 1 among individuals at Knossos, tu-ti-je-u at ne-do-wo-te. Compare tu-si-je-u for the Pylian form. The derivation of tu-ti-je-u from the shorter name is not established. |
 
 ## Attestations (DAMOS)
 

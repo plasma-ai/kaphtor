@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Pylos: Pre-Hellenic personal name. Aegean,
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "a-mi-nu-wa-ta"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
 greek_certainty: "footnote_only"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # a-mi-nu-wa-ta
@@ -45,10 +45,10 @@ Lejeune via DMic I:57 takes a-mi-nu-wa-ta as probably Pre-Hellenic and rejects G
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Linear B, Knossos | a-mi-nwa\[ (a-mi-nwa) | candidate | PY Cn 436.3, DAMOS 4387; KN V(3) 482.2, DAMOS 446. DMic I 57; DMic Supl. 45–46 citing KT VI 300; Nakassis 2013 no. 51 pp. 202, 247 n. 189; Killen 2024 p. 928 | Lejeune, Landau, and Palmer apud DMic; Nakassis and Killen | Hand 115 records a-mi-nwa\[ on KN V(3) 482.2 alongside qe-ra-jo, while Hand 1 enters a-mi-nu-wa-ta for a herder of 50 ewes on PY Cn 436.3. Lejeune (DMic I 57 n. 2–3) judges a-mi-nu-wa-ta probably Pre-Hellenic and cites the -nu-wa-/-nwa- graphic alternation seen in qa-nu-wa-so ~ qa-nwa-so, whereas KT VI (DMic Supl. 45–46) prefers incomplete a-mi-nwa-\[ over a complete hypocoristic a-mi-nwa. |
+| Linear B, Knossos | a-mi-nwa\[ (a-mi-nwa) | candidate | PY Cn 436.3, DAMOS 4387; KN V(3) 482.2, DAMOS 446. DMic I 57; DMic Supl. 45–46 citing KT VI 300; Nakassis 2013 no. 51 pp. 202, 247 n. 189; Killen 2024 p. 928 | Lejeune, Landau, and Palmer apud DMic; Nakassis and Killen | Hand 115 records a-mi-nwa\[ on KN V(3) 482.2 alongside qe-ra-jo, while Hand 1 enters a-mi-nu-wa-ta for a herder of 50 ewes on PY Cn 436.3. Lejeune (DMic I 57 n. 2–3) judges a-mi-nu-wa-ta probably Pre-Hellenic and cites the -nu-wa-/-nwa- graphic alternation seen in qa-nu-wa-so ~ qa-nwa-so, whereas the KT VI editors (DMic Supl. 45–46) prefer incomplete a-mi-nwa-\[ over a complete hypocoristic a-mi-nwa. |
 | Greek | \*Ἀμινυ-ϝάστᾱς | rejected | PY Cn 436.3, DAMOS 4387. DMic I 57 n. 2 citing Georgiev (Suppl. I, s.v.) | Georgiev apud DMic; rejected by Aura Jorro | Rival: Georgiev reconstructs \*Ἀμινυ-ϝάστᾱς from \*Ἀμυνο- (ἀμύνω) plus -ϝάστᾱς on the model of Mycenaean -wa-ta compounds such as a-ke-wa-ta. Aura Jorro (DMic I 57) dismisses this sole Greek analysis as implausible because metathesizing u-i to i-u lacks parallel. |
-| Anatolian / Luwian suffixal context | -watta / -wati | control | PY Cn 436.3, DAMOS 4387. DMic I 57 n. 2 | Project morphological control | Final -wa-ta recalls Anatolian -watta/-wati suffixes as well as Mycenaean Greek -wātās/-wastās compounds. No attested Anatolian personal name matches the full five-syllable stem a-mi-nu-wa-ta. |
-| Amorite / Akkadian and Egyptian contexts | A-MI-NU / mnwt | control | PY Cn 436.3, DAMOS 4387. Gelb AS 21 p. 559 no. 420 (A-MI-NU); ORACC Q005616 (Aminu); PNM v6 s.v. mnwt and mn-njwt | Project ANE screening control | Old Assyrian and Amorite Aminu agrees only with the first three syllables and leaves -wa-ta unaccounted for, while unvocalized Egyptian female names mnwt and mn-njwt omit initial a-. Neither Near Eastern corpus explains the complete Pylian herding name. |
+| Anatolian / Luwian suffixal context | -watta / -wati | control | PY Cn 436.3, DAMOS 4387. DMic I 57 n. 2 | di Mino (corpus evaluation) | Final -wa-ta recalls Anatolian -watta/-wati suffixes as well as Mycenaean Greek -wātās/-wastās compounds. No attested Anatolian personal name matches the full five-syllable stem a-mi-nu-wa-ta. |
+| Amorite / Akkadian and Egyptian contexts | A-MI-NU / mnwt | control | PY Cn 436.3, DAMOS 4387. Gelb AS 21 p. 559 no. 420 (A-MI-NU); ORACC Q005616 (Aminu); PNM v6 s.v. mnwt and mn-njwt | di Mino (corpus evaluation) | Old Assyrian and Amorite Aminu agrees only with the first three syllables and leaves -wa-ta unaccounted for, while unvocalized Egyptian female names mnwt and mn-njwt omit initial a-. Neither Near Eastern corpus explains the complete Pylian herding name. |
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -77,7 +77,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. a-mi-nu-wa-ta; Vol. I, p. 57; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. a-mi-nu-wa-ta; Vol. I, p. 57; apparatus: aegean |
 | Killen 2024 | Glossary, p. 927 |
 | Nakassis 2013 | #51, p. 202, certain |
 | Ventris & Chadwick 1956 | p. 415, Appendix II: Index of Personal Names |

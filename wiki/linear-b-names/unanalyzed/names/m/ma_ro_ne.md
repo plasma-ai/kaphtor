@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: false
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:45Z
 ---
 
 # ma-ro-ne
@@ -44,7 +44,7 @@ Male personal name (Footnote only) · `𐀔𐀫𐀚`.
 | Tablet series | Fh |
 | Administrative domains | oil food ritual |
 | Scribal hands | H141 |
-| Tablets | KN Fh 347+9093+$fr..1, KN Fh 5246+8504+9046+$frr.(7).1 |
+| Tablets | KN Fh 347+9093+$fr.1, KN Fh 5246+8504+9046+$frr.(7).1 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

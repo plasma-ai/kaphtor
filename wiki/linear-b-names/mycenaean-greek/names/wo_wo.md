@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY", "KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:39Z
 ---
 
 # wo-wo
@@ -46,7 +46,7 @@ Male personal name (Unhedged Greek: ὅρος, οὖρος, ὄρρος, φόρ�
 | Tablet series | An, Cn, Dc, Dk(2), Na, Xn |
 | Administrative domains | fragment unknown, grain, livestock, personnel |
 | Scribal hands | H1, H117, H119, H21, H3, H1 / H21 |
-| Tablets | KN Dc 5228+5261+5419+5571.2, KN Dk(2) 1071.2, PY An 424+$frr.(3).3, PY An 615.15, PY Cn 40.2, PY Cn 40.3, PY Cn 40.4, PY Cn 40.5, PY Cn 437+1063+$frr.\[+\]490+$fr..3, PY Cn 437+1063+$frr.\[+\]490+$fr..4, PY Cn 437+1063+$frr.\[+\]490+$fr..5, PY Cn 453\[+\]836.3, PY Cn 599.3, PY Cn 599.8, PY Cn 600.2, PY Cn 600.3, PY Cn 600.4, PY Cn 600.5, PY Cn 600.6, PY Cn 600.7 and 7 more |
+| Tablets | KN Dc 5228+5261+5419+5571.2, KN Dk(2) 1071.2, PY An 424+$frr.(3).3, PY An 615.15, PY Cn 40.2, PY Cn 40.3, PY Cn 40.4, PY Cn 40.5, PY Cn 437+1063+$frr.\[+\]490+$fr.3, PY Cn 437+1063+$frr.\[+\]490+$fr.4, PY Cn 437+1063+$frr.\[+\]490+$fr.5, PY Cn 453\[+\]836.3, PY Cn 599.3, PY Cn 599.8, PY Cn 600.2, PY Cn 600.3, PY Cn 600.4, PY Cn 600.5, PY Cn 600.6, PY Cn 600.7 and 7 more |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

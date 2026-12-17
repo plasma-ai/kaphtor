@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # sa-na-so
@@ -38,9 +38,7 @@ Male personal name (No Greek etymology).
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Linear B, Knossos | sa-na-to-de | held | KN Nc 5787, DAMOS 2006. DMic II 279. KN Fs 2.B, DAMOS 2. DMic II 279 | di Mino | The directional ending -de points to a place in -to. Nc 5787 breaks immediately after so. The pair would require both a complete name and alternation of -to with -so. |
-| Ugaritic | sn | weak | KN Nc 5787, DAMOS 2006. DMic II 279. KTU 4.723:15. DULAT 752 s.v. sn | di Mino | A personal name with the two consonants of sa-na-. Neither its vowels nor a connection to Knossos is secure. |
-| Ugaritic | šns | rejected | KN Nc 5787, DAMOS 2006. DMic II 279. KTU 1.3 II 12. DULAT 821 s.v. /š-n-s/ | di Mino | The verb ‘gird oneself’ fits the full consonant sequence under a sibilant merger. The context supplies no personal name. |
-| Anatolian onomastic context | Šana | control | KN Nc 5787, DAMOS 2006. DMic II 279. LAMAN no. 3507 | di Mino | The index classifies Šana as a place. The spelling offers no evidence that the bearer on Nc 5787 came from there. |
+| Anatolian onomastic context | Šana | control | KN Nc 5787, DAMOS 2006. DMic II 279. LAMAN no. 3507 | di Mino | The index lists Šana as a place. The spelling offers no evidence that the bearer on Nc 5787 came from there. |
 | Neo-Assyrian onomastic context | sa-na-a | control | KN Nc 5787, DAMOS 2006. DMic II 279. BATSH 6 049 rev. 11, ORACC P527174.32 | di Mino | Sana is a witness in a much later text. The two open syllables carry little weight alone. |
 
 ## Attestations (DAMOS)

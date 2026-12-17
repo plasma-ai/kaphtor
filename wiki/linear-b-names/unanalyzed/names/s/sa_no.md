@@ -8,10 +8,10 @@ form: "sa-no"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # sa-no
@@ -33,6 +33,13 @@ Male personal name (No Greek etymology).
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `s-n` |
 
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Linear B, Knossos | \]sa-no | control | KN Dq(3) 46 + fr., line .B, DAMOS 43 (Hand 217). Olivier, BCH 112 (1988), 61. DMic II 279. Compare ka-sa-no (KN V(4) 831.5, DAMOS 764), ja-sa-no (KN As(2) 1516.4, DAMOS 1352), ko-ro-sa-no (KN Vc(5) 53.1, DAMOS 50) | Olivier, BCH 112 (1988), 61; Aura Jorro, DMic II 279; collation by di Mino | Aura Jorro (DMic II 279) and Aurora (DAMOS 43) print \]sa-no , / e-ko-so \[ with an open left break (joined from Dq 46 + FR IV-54 by Olivier, below collector pe-ri-qo-ta-o\[). Because the left edge is missing, \]sa-no stands as an incomplete word-ending compatible with longer Knossian men's names such as ka-sa-no, ja-sa-no, or ko-ro-sa-no. |
+| Linear B and Greek | sa-ni-jo / to-sa-no / Σάννος | control | KN Dq(3) 46 + fr., line .B, DAMOS 43. PY An 5.6, Cn 4.3, Fn 79.4, DAMOS 4610. DMic II 279, 368. Beekes, EDG 1307 | di Mino | If complete on the left, sa-no aligns either with Greek Σάννος (Hipponax; Beekes, EDG 1307, beside Pylian sa-ni-jo) or with the -sa-no termination of Pre-Hellenic Pylian to-sa-no (Lejeune, Mém. II 109). Neither option is testable across an open left break. |
+
 ## Attestations (DAMOS)
 
 | Field | Value |
@@ -42,7 +49,7 @@ Male personal name (No Greek etymology).
 | Tablet series | Dq(3) |
 | Administrative domains | livestock |
 | Scribal hands | H217 |
-| Tablets | KN Dq(3) 46+$fr..2 |
+| Tablets | KN Dq(3) 46+$fr.2 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

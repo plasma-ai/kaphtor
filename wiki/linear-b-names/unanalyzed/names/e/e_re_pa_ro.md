@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # e-re-pa-ro
@@ -40,7 +40,7 @@ Male personal name (No Greek etymology) · `𐀁𐀩𐀞𐀫`.
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Ugaritic, Semitic | ỉlbʕl | weak | KN Ce 144. DMic I 241 with Supl. 111. Killen 2024, 957. KTU 4.75 V 12, DULAT 51 s.v. ỉlbʕl. KTU 4.775 rev. 1, ORACC P521311.22 | di Mino | Compare ʾIli-Baʿlu. Linear B r can render both liquids and p can render b. The two e vowels require explanation. BOS ZE also leaves a place name possible. |
-| Linear B, Greek proposal | e-re-pa-i-ro | control | KN Ce 144. DMic I 241 with Supl. 111. Killen 2024, 957. KN Vc 212. DMic I 240–241 s.vv. e-re-pa-i-ro, e-re-pa-ro. Killen 2024, 957 | DMic and Killen | DMic compares e-re-pa-i-ro with ἐλεφαίρομαι. Applying that explanation to e-re-pa-ro requires a spelling variant. |
+| Linear B, Greek proposal | e-re-pa-i-ro | control | KN Ce 144. DMic I 241 with Supl. 111. Killen 2024, 957. KN Vc 212. DMic I 240–241 s.vv. e-re-pa-i-ro, e-re-pa-ro. Killen 2024, 957 | DMic and Killen | Aura Jorro (DMic) compares e-re-pa-i-ro with ἐλεφαίρομαι. Applying that explanation to e-re-pa-ro requires a spelling variant. |
 
 ## Attestations (DAMOS)
 

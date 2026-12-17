@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ke-ro-wo
@@ -41,7 +41,7 @@ Male personal name (Hedged Greek: Κέρδος, κεραός) · `𐀐𐀫𐀺`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Anatolian | krw | weak | DULAT 453, KTU 4.188:4 | D. R. West 1995, p. 33, cited by DULAT | DULAT classifies the Ugarit name as Anatolian. No diagnostic transfer of the full name is established. |
+| Anatolian | krw | weak | DULAT 453, KTU 4.188:4 | D. R. West 1995, p. 33, cited by DULAT | In DULAT, del Olmo Lete and Sanmartín classify the Ugarit name as Anatolian. No diagnostic transfer of the full name is established. |
 
 ## Pylos prosopography (Nakassis 2013)
 

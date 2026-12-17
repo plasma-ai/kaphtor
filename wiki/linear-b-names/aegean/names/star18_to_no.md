@@ -5,13 +5,13 @@ desc: "Linear B female personal name at Knossos: Knossos-only woman's personal n
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "*18-to-no"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
 greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # *18-to-no
@@ -49,7 +49,7 @@ Contains Knossos-exclusive \*18 (probable Linear A A333/A347 antecedent per Juds
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Mycenaean Greek context | tu (\*18-to-no , / ṭụ , MUL 2) | control | KN Ap(1) 639 B.4, DAMOS 582. Killen 1966, 210–212; DMic II 461; DMic Supl. 2020, 411; Judson 2020, 154 n. 617; Killen 2024, 1054 | Killen; Olivier; Judson 2020 | Hand 103 enters \*18-to-no , / ṭụ , MUL 2 on KN Ap(1) 639 B.4—updated from Ap 639.4 in DMic Supl. 2020, 411—within a list of women's names. Killen (1966, 210–212; 2024, 1054) and Judson (2020, 154 n. 617) parse \*18-to-no as a woman's nominative plus her daughter (tu-ka-te), whereas Olivier (AC 33, 1964, 5–9) and Melena (2000, 3–4) interpret it as a masculine genitive. |
-| Greek | \*Strotonos / /Stortonos/ (\*18 = to₂) | speculative | KN Ap(1) 639 B.4, DAMOS 582. DMic II 461 n. 2 citing Melena (Serta Gratulatoria J. Régulo 483 n. 21); Melena 2000, 3–4; Judson 2020, 154 n. 615 | Melena apud DMic II; assessed by Judson | Rival: Melena assigns \*18 the value to₂—garbled as to₃ in DMic II OCR—for a substandard /sto/ notation, reading \*18-to-no as masculine genitive /Stortonos/ or \*Strotonos from /Strtōn/. Accepting Killen's feminine nominative reading eliminates the genitive morphology, and Judson (2020, 154–155) leaves \*18 undeciphered. |
+| Greek | \*Strotonos / /Stortonos/ (\*18 = to₂) | speculative | KN Ap(1) 639 B.4, DAMOS 582. DMic II 461 n. 2 citing Melena (Serta Gratulatoria J. Régulo 483 n. 21); Melena 2000, 3–4; Judson 2020, 154 n. 615 | Melena apud DMic II; assessed by Judson | Rival: Melena assigns \*18 the value to₂ for a substandard /sto/ notation, reading \*18-to-no as masculine genitive /Stortonos/ or \*Strotonos from /Strtōn/. Accepting Killen's feminine nominative reading eliminates the genitive morphology, and Judson (2020, 154–155) leaves \*18 undeciphered. |
 | Greek | \*Ζαθοινώ (\*18 = za) | rejected | KN Ap(1) 639 B.4, DAMOS 582. DMic II 461 n. 1 citing Georgiev (Ét. Myc. 80). Judson 2020, 151 n. 599 | Georgiev apud DMic II; refuted by Judson | Rival: Georgiev treats \*18 and \*19 as graphic variants of \*17 = za to read feminine \*Ζαθοινώ. Knossian Hands 103, 117, and 118 consistently separate \*18 from za by the horned projections atop the head (Judson 2020, 151 n. 599). |
 | Linear A / Linear B | A333 / A347 and ki-\*18-i-so | control | HT Wc 3009.a, 3010, MO Zf 1, KH 6.3, GORILA. KN Da 1363, Da 1098 lat. inf., Dl(1a) 950.B, DAMOS 1250, 1005, 878. Olivier 1989a, 143–144; Faure 1979, 131 n. 1; Killen, Nestor 1-V-1975, 979; Judson 2020, 153–155 | Olivier, Faure, Killen, and Judson | Seven certain examples of \*18 occur exclusively at Knossos—all in proper names—with Judson (2020, 153–155) judging Linear A A333 and A347 a probable antecedent. Plene -i- in ki-\*18-i-so on KN Da 1363 and Da 1098 favors a vowel in -a, -e, or -o after Killen refuted Melena's earlier ki-re-i-so reading, leaving \*18-to-no without a Greek etymology. |
 

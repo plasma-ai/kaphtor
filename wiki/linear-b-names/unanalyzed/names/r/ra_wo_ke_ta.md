@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["KN", "PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:49Z
 ---
 
 # ra-wo-ke-ta
@@ -57,7 +57,7 @@ Male personal name (Hedged Greek: Λαρο, χέτας) · `𐀨𐀺𐀐𐀲`.
 | Tablet series | As(1), Jn |
 | Administrative domains | bronze metal, personnel |
 | Scribal hands | H103, H2 |
-| Tablets | KN As(1) 605+5869+5911+5931+$frr..1, PY Jn 478.3 |
+| Tablets | KN As(1) 605+5869+5911+5931+$frr.1, PY Jn 478.3 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

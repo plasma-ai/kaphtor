@@ -8,10 +8,10 @@ form: "pa-ke-ta"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # pa-ke-ta
@@ -34,6 +34,13 @@ Male personal name (No Greek etymology) · `𐀞𐀐𐀲`.
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `p-k-t` |
 
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Linear B, Pylos | pa-ke-te-ja / pa-ke-te-ja-o-qe | candidate | KN U 4478.23 (DMic .21), DAMOS 1547 (Hand 202). PY Aa 662, Ab 745.B, Ab 746.B, Ad 671.B, DAMOS 4181, 4247, 4248, 4283. Killen 1983, TPhS 80; Killen 2024, 1002; Chadwick 1988, 82; DMic II 70–71 | Killen 1983, 2024; Chadwick 1988 | Killen and Chadwick analyze Pylian feminine plural pa-ke-te-ja (genitive pa-ke-te-ja-o-qe on Ad 671.B, parallel to ka-ru-ti-je-ja-o-qe) as a possessive adjective in -e-ja derived from a collector's name pa-ke-ta, matching Knossian MN pa-ke-ta on U 4478.23. Cross-site attestation confirms Aegean elite currency without determining the base language. |
+| Greek | \*Σφαγέτας | speculative | KN U 4478.23, DAMOS 1547. MY Fo 101.9 (older reading e-ro-pa-ke-ta, corrected to feminine e-ro-pa-ke-ja in TITHEMY 57 and DMic Supl. 2020, 114), DAMOS 5570. Landau, Namen 95, 212; Guglielmino, SMEA 23 (1982), 187 via DMic II 70 n. 1; DMic I 246 | Landau; Guglielmino via DMic II 70 | Landau and Guglielmino derive pa-ke-ta from σφάζω / σφαγεύς as \*Σφαγέτας (initial s- omitted before labial stop in Linear B, as in pa-ka-na = φάσγανα), while Aura Jorro and Killen (2024, 1002) leave the name uninterpreted. Compare also Mycenaean -tās compound e-ro-pa-ke-ta (MY Fo 101.9) and rival root πήγνυμι (cf. pa-ke-te-re). |
+
 ## Attestations (DAMOS)
 
 | Field | Value |
@@ -43,7 +50,7 @@ Male personal name (No Greek etymology) · `𐀞𐀐𐀲`.
 | Tablet series | U |
 | Administrative domains | mixed accounting |
 | Scribal hands | H202 |
-| Tablets | KN U 4478+5645+5795+$frr.(6)\[+\]$fr..23 |
+| Tablets | KN U 4478+5645+5795+$frr.(6)\[+\]$fr.23 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

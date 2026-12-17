@@ -8,10 +8,10 @@ form: "sa-mi"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:50Z
 ---
 
 # sa-mi
@@ -34,6 +34,13 @@ Female personal name (No Greek etymology) · `𐀭𐀖`.
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `s-m` |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_ap\|Knossos Ap textile women]] |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Middle Assyrian archive | sa-mi | held | KN Ap 639B.10, sa-mi MUL 1. DMic II 278, Supl. 329. Killen 2024, 1029. A 0582 left edge 51 (ORACC P282477). Cf. KAJ 131 obv. 6 (P282145) | di Mino | The Assur wool record has ša ŠU {m}sa-mi. The index gives Sami under Samu. The Knossian woman’s name agrees in writing only. The male Assur form occurs in a dependent position. |
+| Greek | Σαμίς | candidate | KN Ap 639B.10, sa-mi MUL 1. DMic II 278, Supl. 329. Killen 2024, 1029. Georgiev, Lexique s.v. Landau, Namen 126, 175, 218, 229. Contra Ilievski 1975, 418 | Georgiev and Landau | Final /s/ would go unwritten. Landau compares Σάμος. The list gives no place of origin. Ilievski counts sa-mi among the non-Greek names. |
 
 ## Attestations (DAMOS)
 

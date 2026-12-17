@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # si-ra-ri-ja
@@ -43,7 +43,6 @@ Productive Greek -iā ethnic derived from western Cretan toponym si-ra-ro (DMic 
 |---|---|---|---|---|---|
 | Aegean toponym in Mycenaean Greek context | si-ra-ro | candidate | KN C 902.4 and Co 907.1, DAMOS 833 and 838. KN Lc(2) 512.B, DAMOS 468. DMic II 296. DMic Supl. 2020 pp. 337–338. Killen 2024 p. 1031 | DMic and Killen on the western Cretan place name | Standard Greek feminine ethnic in -iā formed from the western Cretan toponym si-ra-ro, attested in livestock and ko-re-te lists on C 902.4 and Co 907.1. Wool and cloth allocations on Lc(2) 512.B mirror the textile-group pattern of other Knossos ethnics in -i-ja. |
 | Mycenaean Greek | si-ra-\]ṛị-jo | held | TI Z 29, DAMOS 5849. DMic II 296. Killen 2024 p. 1031 | DMic on the restored stirrup-jar ethnic | Stirrup jar TI Z 29 preserves si-ra-\]ṛị-jo wa-na-ḳạ\[-te-ro, supplying a masculine counterpart to si-ra-ri-ja if the restoration holds. Damage across the first two syllables keeps this witness provisional. |
-| Hurrian | zi-ra-ri | rejected | Monti 2017 p. 397 (Karana, row 4, citing Sasson 1979:12, normalized Zirari) | Project test of automated Karana comparison | Attested as a woman's name at Old Babylonian Karana, Zirari ends in -i whereas the Cretan toponymic base of si-ra-ri-ja is si-ra-ro. Stripping Greek feminine -ja to equate the stem with an unrelated Hurrian anthroponym severs the Knossos ethnic from its attested local place name. |
 
 ## Attestations (DAMOS)
 
@@ -54,7 +53,7 @@ Productive Greek -iā ethnic derived from western Cretan toponym si-ra-ro (DMic 
 | Tablet series | Lc(2) |
 | Administrative domains | textile |
 | Scribal hands | H113 / H115 |
-| Tablets | KN Lc(2) 512+$fr.\[+\]7438+$frr..2 |
+| Tablets | KN Lc(2) 512+$fr.\[+\]7438+$frr.2 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

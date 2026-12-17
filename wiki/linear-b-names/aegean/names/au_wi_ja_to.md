@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Mycenae: Mycenae Pre-Greek -to personal na
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "au-wi-ja-to"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
 greek_certainty: "footnote_only"
 substantive: true
 sites: ["MY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # au-wi-ja-to
@@ -35,7 +35,7 @@ updated: 2026-12-13T14:34:21Z
 | Greek candidates | Αυιᾶτόν, Αὐρίανθος, Αὐτο, ιᾶτόν |
 | Consonantal skeleton | `w-w-y-t` |
 | Root or stratum | Pre-Greek / Aegean au-(wi-)ja-to stem |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_to_anthroponym\|Pre-Greek -to anthroponyms]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_to_anthroponym\|Aegean -to anthroponyms]] |
 
 ## Note
 
@@ -52,7 +52,7 @@ Same four-man cohort (na-su-to, te-ra-wo, e-ke-ne, mo-i-da) proves Hand 62's au-
 | Aegean | au-ja-to | candidate | MY Au 102.5, DAMOS 5562. MY Au 653.4, 657.2, DAMOS 5564, 5565. DMic I 143, 147. Killen 2024 pp. 465, 941. Jiménez Delgado 2024 pp. 438, 440 | Chadwick, MT III p. 54 n. 4; Lejeune, Mém. III pp. 186, 197; Killen 2024 p. 465 | Hand 52 lists au-ja-to on MY Au 102.5 beside na-su-to, te-ra-wo, e-ke-ne, and mo-i-da, the same personnel cohort that recurs with Hand 62's au-wi-ja-to on Au 653.4 and Au 657.2. Prosopographical overlap secures that both spellings denote one Mycenae man, with -wi- writing a labial glide after au-. |
 | Mycenaean Greek context | \]a-u-ja\[ | held | TH X 180.2, DAMOS 5548. DMic Supl. 62 (citing TFC I p. 311; TFC IV p. 137) | Aravantinos, Godart, and Sacconi, TFC I p. 311, via DMic Supl. 62 | Aravantinos, Godart, and Sacconi compare broken \]a-u-ja\[ on TH X 180.2 with Mycenae au-ja-to and au-wi-ja-to, querying whether a-u- spells au-. Both edges are lost and no context beyond a possible wine entry on line 1 confirms a personal name. |
 | Greek | \*Αὐ-ιάτωρ (\*Auto-iātōr) / \*Αὐϝίανθος | weak | MY Au 653.4, 657.2, DAMOS 5564, 5565. DMic I 143 n. 3, 147 n. 3. Killen 2024 p. 465. Jiménez Delgado 2024 p. 438 | Lejeune, Mém. III p. 197; Petruševski and Ilievski, ŽAnt. 8 (1958) p. 277; Docs.² p. 425 | Lejeune read \*Αὐ-ιάτωρ ('self-healer', by regressive dissimilation from \*Auto-iātōr; Docs.² 425), while Petruševski and Ilievski offered \*Αὐϝίανθος. Aura Jorro (DMic I 147) deems no Greek reading satisfactory; Jiménez Delgado (2024, 438, 440) places both Mycenae forms among Pre-Greek -to anthroponyms. |
-| Semitic | a-wi-ia-tum (ʾAWIJ-AT-UM) | weak | TIM I 11:10+, Gelb 1980 (AS 21) no. 560 (cf. ḫa-wi-ia-tum, Birot TEA 39:14, no. 2208). MY Au 653.4, DAMOS 5564 | Project ANE onomastic comparison | Old Babylonian Amorite attests the personal name ʾAwiyatum (A-WI-IA-TUM; variant ḪA-WI-IA-TUM), matching medial -wi-ja-t-. Initial au- versus a-/ḫa-, the feminine -at- suffix against masculine VIR, and the lack of an attested Late Bronze Age contact route keep the parallel weak. |
+| Semitic | a-wi-ia-tum (ʾAWIJ-AT-UM) | weak | TIM I 11:10+, Gelb 1980 (AS 21) no. 560 (cf. ḫa-wi-ia-tum, Birot TEA 39:14, no. 2208). MY Au 653.4, DAMOS 5564 | di Mino (corpus evaluation) | Old Babylonian Amorite attests the personal name ʾAwiyatum (A-WI-IA-TUM; variant ḪA-WI-IA-TUM), matching medial -wi-ja-t-. Initial au- versus a-/ḫa-, the feminine -at- suffix against masculine VIR, and the lack of an attested Late Bronze Age contact route keep the parallel weak. |
 
 ## Attestations (DAMOS)
 

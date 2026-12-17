@@ -8,10 +8,10 @@ form: "to-ro-wa-so"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # to-ro-wa-so
@@ -32,6 +32,13 @@ Place name (No Greek etymology) · `𐀵𐀫𐀷𐀰`.
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `t-r-w-s` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Linear B, Pylos | ko-ro-ku-ra-i-jo | control | PY Na 405.b, DAMOS 4814, Hand 1; PTT3 165–166. PY Na 396, Na 543, An 656.7, .18, DAMOS 4813, 4836, 4354. Sainer, SMEA 17 (1976), 59; DMic II 367; Killen 2024, 1042 | Sainer, Aura Jorro, and Killen | Hand 1 records flax holdings of the ko-ro-ku-ra-i-jo coastal-guard group at to-ro-wa-so on PY Na 405, paralleling their entries at wo-no-qe-wa (Na 396) and ka-ra-do-ro (Na 543). Sainer (1976, 59) locates to-ro-wa-so in the southern Hither Province without offering a Greek etymon. |
+| Linear B, Pylos and Knossos | to-ro-wo / to-ro-wi | control | PY Na 405.b, DAMOS 4814. PY An 129.5, Vn 130.8 (to-ro-wo), DAMOS 4332, 5036; PY Cn 131.6, Jn 601.2 (to-ro-wi), DAMOS 4376, 4688. DMic II 367–368; Killen 2024, 1042 | di Mino | Mycenaean masculine names to-ro-wo and to-ro-wi share the initial to-ro-w- sequence with to-ro-wa-so. Contested Greek (Θρό(ϝ)ος) and Anatolian (Taruiša) analyses of to-ro-wo do not establish a derivational relationship with this -a-so Messenian place name. |
 
 ## Attestations (DAMOS)
 

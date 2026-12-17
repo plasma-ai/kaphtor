@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["KN", "PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:40Z
 ---
 
 # a-re
@@ -45,7 +45,7 @@ Male personal name (Hedged Greek: Ἄρης, Ἄρηι, Αρης) · `𐀀𐀩`.
 | Tablet series | Cn, Fp(1), Mc, X, Xd |
 | Administrative domains | fragment unknown, livestock, mixed accounting, oil food ritual |
 | Scribal hands | H1, H132, H138 |
-| Tablets | KN Fp(1) 14+27+28+$frr..3, KN Mc 4462+5792+5808+5816+8450+$frr.(3).2, KN $Xd 9126.1, KN X 5716.2, PY Cn 485+1076+1077+$frr.\[+\]$fr.\[+\]1075(α)\[+\]1078(β)\[+\]1167+$fr.(γ)\[+\]1470(δ).9 |
+| Tablets | KN Fp(1) 14+27+28+$frr.3, KN Mc 4462+5792+5808+5816+8450+$frr.(3).2, KN $Xd 9126.1, KN X 5716.2, PY Cn 485+1076+1077+$frr.\[+\]$fr.\[+\]1075(α)\[+\]1078(β)\[+\]1167+$fr.(γ)\[+\]1470(δ).9 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

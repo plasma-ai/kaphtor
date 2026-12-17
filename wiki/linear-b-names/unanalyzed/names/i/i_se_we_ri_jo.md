@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # i-se-we-ri-jo
@@ -39,9 +39,9 @@ Male personal name (No Greek etymology) · `𐀂𐀮𐀸𐀪𐀍`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Mycenaean Greek context | qa-ra / i-se-we-ri-jo | control | KN L 473.B, B 798.11 and Dd 5105.B, DAMOS 440, 731, 1632. DMic I 287 and Supl. 130. Killen 2024 pp. 964, 1018 | DMic’s personal-name analysis with the MGL alternative | The textile record pairs a place and a name. Dd reverses the order with e-ra, and B has VIR 3 in a list. The distribution supports a name while leaving a collective interpretation of the personnel entry possible. None establishes the donor. |
-| Mycenaean Greek | a-mi-ni-si-jo | control | KN Am 601.b and Vc 289, DAMOS 549, 271. DMic I 56–57 | Project morphological control | An ethnic in -i-jo can occur with several men or as a single name. The analogy tests VIR 3, but no independently identified place underlying i-se-we-ri-jo establishes the same derivation. |
-| Anatolian onomastic context | Šawariya | control | LAMAN deity 3662, normalized form. KN Dd 5105.B, DAMOS 1632 | Project consonant control | Matching s-w-r-y suppresses the initial i and multiple vowel differences. The index identifies a deity, while the Knossian entries concern people and production. No theophoric construction is demonstrated. |
+| Mycenaean Greek context | qa-ra / i-se-we-ri-jo | control | KN L 473.B, B 798.11 and Dd 5105.B, DAMOS 440, 731, 1632. DMic I 287 and Supl. 130. Killen 2024 pp. 964, 1018 | DMic’s personal-name analysis with the MGL alternative | The textile record pairs a place and a name. In Dd the order is reversed with e-ra, and B has VIR 3 in a list. The distribution supports a name while leaving a collective interpretation of the personnel entry possible. None establishes the donor. |
+| Mycenaean Greek | a-mi-ni-si-jo | control | KN Am 601.b and Vc 289, DAMOS 549, 271. DMic I 56–57 | di Mino (corpus evaluation) | An ethnic in -i-jo can occur with several men or as a single name. The analogy bears on VIR 3, but no independently identified place underlying i-se-we-ri-jo establishes the same derivation. |
+| Anatolian onomastic context | Šawariya | control | LAMAN deity 3662, normalized form. KN Dd 5105.B, DAMOS 1632 | di Mino (corpus evaluation) | A comparison on the consonants s-w-r-y alone suppresses the initial i and multiple vowel differences. The index lists a deity, while the Knossian entries concern people and production. No theophoric construction is demonstrated. |
 
 ## Attestations (DAMOS)
 

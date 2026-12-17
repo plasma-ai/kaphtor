@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:48Z
 ---
 
 # qe-ro
@@ -45,7 +45,7 @@ Male personal name (Hedged Greek: Θήρων, Κηλων, Τηλων, Χηρ) ·
 | Tablet series | As(1), Db, V(3), Vs(1) |
 | Administrative domains | livestock, personnel, vessels |
 | Scribal hands | H103, H115, H117 |
-| Tablets | KN As(1) 602+650+1639+$fr..3, KN Db 1204+5306.1, KN Vs(1) 5946+$frr..1, KN V(3) 479.1 |
+| Tablets | KN As(1) 602+650+1639+$fr.3, KN Db 1204+5306.1, KN Vs(1) 5946+$frr.1, KN V(3) 479.1 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

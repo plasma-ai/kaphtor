@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # a-ko-i-da
@@ -38,8 +38,7 @@ Male personal name (No Greek etymology) · `𐀀𐀒𐀂𐀅`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Amorite | ʾA-ŠKUR+HEDD-A (AŠ-KUR-E-DA) | rejected | Gelb AS 21 p. 567 no. 949, citing Alalakh 54:25 (A. 54 25). KN Dl(1a) 943.B, DAMOS 871, hand 118 | Project test of Amorite classifier match (Gelb AS 21) | Gelb (AS 21, 567 no. 949) indexes ʾA-ŠKUR+HEDD-A (spelled AŠ-KUR-E-DA at Alalakh VII, AT 54:25), a verbal compound naming the storm god Haddu/Hedda. Matching Knossian a-ko-i-da deletes medial -š- and -r- alongside initial h-, alters -u- to -o- and -e- to -i-, and arises only from stripping closed-syllable codas. |
-| Mycenaean Greek context | mo-i-da / \]ta-i-da | control | MY Au 102.8, DAMOS 5562, hand 52; MY Au 657.3, DAMOS 5565, hand 62; TH Ug 13, DAMOS 5455, hand 302. DMic I 46; DMic II 311 s.v. \]ta-i-da, citing Chadwick, Minos 10 (1971) 133; Killen 2024 pp. 516, 925 | Chadwick via DMic; project morphological control | Chadwick (Minos 10, 1971, 133) groups a-ko-i-da with mo-i-da at Mycenae and \]ta-i-da at Thebes as a Mycenaean series of men's names in -i-da (Greek -ίδᾱς or Aegean -ida). That cross-site suffix pattern accounts for the ending morphologically without invoking the Semitic theonym Haddu. |
+| Mycenaean Greek context | mo-i-da / \]ta-i-da | control | MY Au 102.8, DAMOS 5562, hand 52; MY Au 657.3, DAMOS 5565, hand 62; TH Ug 13, DAMOS 5455, hand 302. DMic I 46; DMic II 311 s.v. \]ta-i-da, citing Chadwick, Minos 10 (1971) 133; Killen 2024 pp. 516, 925 | Chadwick via DMic; di Mino (corpus evaluation) | Chadwick (Minos 10, 1971, 133) groups a-ko-i-da with mo-i-da at Mycenae and \]ta-i-da at Thebes as a Mycenaean series of men's names in -i-da (Greek -ίδᾱς or Aegean -ida). That cross-site suffix pattern accounts for the ending morphologically, with no need for the Semitic theonym Haddu. |
 
 ## Attestations (DAMOS)
 

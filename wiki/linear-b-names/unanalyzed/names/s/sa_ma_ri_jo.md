@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # sa-ma-ri-jo
@@ -41,7 +41,7 @@ Male personal name (No Greek etymology) · `𐀭𐀔𐀪𐀍`.
 |---|---|---|---|---|---|
 | Aegean | sa-ma-ra | candidate | PY Ma 378.1, DAMOS 4736. KN Da 1147, DAMOS 1053. DMic II 277 n. 2 | DMic following Landau and Ruijgh | An attested Pylian place name supplies a base for a Mycenaean ethnic in -i-jo. The form alone cannot locate the Knossian bearer’s birthplace. |
 | Semitic? | Samaros | weak | Stella, Civiltà 207 n. 39 as reported in DMic II 277 n. 2 | Stella via DMic | The proposed Semitic ethnic lacks a specific Bronze Age donor in the cited notice. The Pylian place name offers a direct alternative. |
-| Mycenaean Greek context | su-ma-ri-jo | held | KN Np(2) 857, DAMOS 790 versus CoMIK I 345, LiBER 75 and Killen 2024 p. 1029 | Project collation of conflicting readings | DAMOS reads su- where the other editions read sa-. Count the object once. KN Da 1147 independently secures sa-ma-ri-jo. |
+| Mycenaean Greek context | su-ma-ri-jo | held | KN Np(2) 857, DAMOS 790 versus CoMIK I 345, LiBER 75 and Killen 2024 p. 1029 | di Mino (corpus evaluation) | DAMOS reads su- where the other editions read sa-. Both readings are of one object. KN Da 1147 independently secures sa-ma-ri-jo. |
 
 ## Attestations (DAMOS)
 
@@ -60,7 +60,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. sa-ma-ri-jo; Vol. II, p. 277; apparatus: semitic, pre_greek_minoan |
+| DMic I–II | s.v. sa-ma-ri-jo; Vol. II, p. 277; apparatus: semitic, aegean |
 | Killen 2024 | Glossary, p. 1029 |
 | linearb.xyz | Chadwick & Ventris 1973 |
 

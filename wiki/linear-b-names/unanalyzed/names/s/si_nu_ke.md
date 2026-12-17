@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # si-nu-ke
@@ -39,7 +39,7 @@ Female personal name (No Greek etymology) · `𐀯𐀝𐀐`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Mari, Hurrian onomastic context | ši-nu-k\[a\] | candidate | KN Ap 639B.11. DMic II 294–295. DMic Supl. 336. ARM IX 287:7. Sasson 1974, 368 s.v. Šinu-ka. Monti 2017, 296 s.v. Šinuka | di Mino | Both entries name women. Mari specifies a palace woman, Knossos records MUL 1. With š written s the stems agree through k. The restored final a differs from e. Risch allows a dative at Knossos. |
+| Mari, Hurrian onomastic context | ši-nu-k\[a\] | candidate | KN Ap 639B.11. DMic II 294–295. DMic Supl. 336. ARM IX 287:7. Sasson 1974, 368 s.v. Šinu-ka. Monti 2017, 296 s.v. Šinuka | di Mino | Both entries are of women. The Mari text has a palace woman, and the Knossos tablet records MUL 1. With š written s the stems agree through k. The restored final a differs from e. Risch allows a dative at Knossos. |
 
 ## Attestations (DAMOS)
 

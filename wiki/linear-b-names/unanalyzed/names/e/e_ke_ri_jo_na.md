@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # e-ke-ri-jo-na
@@ -37,9 +37,9 @@ Personal name (No Greek etymology).
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Disputed | ġlyn | held | DULAT 318, KTU 4.214 II 19 | Project comparison | PY Vn 851.2 reads \]e-ke-ri-jo-na. The left edge may be incomplete. DULAT reports both Hurrian and Semitic analyses. |
-| Hurrian | klyn | weak | DULAT 438, KTU 4.80:11 and RS 15.81:1 | Project comparison | The spelling ki-li-ia-nu does not account for initial e- or the full vowel sequence. |
-| Undetermined | kryn | weak | DULAT 454, KTU 4.110:5 and RS 15.81:2 | Project comparison | The comparison with kar-ia-nu leaves the opening vowel unexplained. The recipient is in the dative (Nakassis 2013, no. 202). |
+| Disputed | ġlyn | held | DULAT 318, KTU 4.214 II 19 | di Mino (corpus evaluation) | PY Vn 851.2 reads \]e-ke-ri-jo-na. The left edge may be incomplete. DULAT reports both Hurrian and Semitic analyses. |
+| Hurrian | klyn | weak | DULAT 438, KTU 4.80:11 and RS 15.81:1 | di Mino (corpus evaluation) | The spelling ki-li-ia-nu does not account for initial e- or the full vowel sequence. |
+| Undetermined | kryn | weak | DULAT 454, KTU 4.110:5 and RS 15.81:2 | di Mino (corpus evaluation) | The comparison with kar-ia-nu leaves the opening vowel unexplained. The recipient is in the dative (Nakassis 2013, no. 202). |
 
 ## Attestations (DAMOS)
 
@@ -58,7 +58,9 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. \]e-ke-ri-jo-na; Vol. I, p. 211 |
 | Killen 2024 | Glossary, p. 951 |
 | linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | DMic I, p. 211 (s.v. \]e-ke-ri-jo-na); Killen 2024 (Docs.³), p. 951 (s.v. \]e-ke-ri-jo-na); Nakassis 2013, p. 244 (no. 202, s.v. \]e-ke-ri-jo-na) |
 
 <!-- END kaphtor:record -->

@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Knossos: Pēdasos / Kʷādasos. Aegean, Pr
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "qa-da-so"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "PROBABLE"
 greek_certainty: "hedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # qa-da-so
@@ -36,7 +36,7 @@ updated: 2026-12-13T14:34:21Z
 | Consonantal skeleton | `q-d-s` |
 | Root or stratum | Pre-Greek -ssos suffix |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]] |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_ssos_sa_suffix\|Pre-Greek -ssos / -sa suffix]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_ssos_sa_suffix\|Aegean -ssos / -sa suffix]] |
 
 ## Note
 
@@ -55,7 +55,6 @@ Cited by Civitillo (2025:4 fn. 13, 9, 10) as a Homeric-parallel name whose -ssos
 | Linear B, Mycenae | qa-da-wa-so | control | KN Db 1297.B, DAMOS 1196. MY Oe 130.a, DAMOS 5604. DMic II 182. Killen 2024, 1016 | di Mino | MY Oe 130.a preserves qa-da-wa-so, sharing initial qa-da- and final -so with medial -wa-. Because the Mycenae wool record leaves person versus place undecided, direct derivation from qa-da-so remains unproved. |
 | Linear B, Knossos | qa-da-ro | control | KN Db 1297.B, DAMOS 1196. KN V(4) 831.5, DAMOS 764. DMic II 182. Killen 2024, 1016 | di Mino | KN V(4) 831.5 lists qa-da-ro 1, tentatively read \*Kʷandaros (Πάνδαρος) by Killen. Sharing qa-da- with a different ending cautions against assigning a single stem to all Knossian qa-da- names. |
 | Greek | \*Πάν-δασος | rejected | KN Db 1297.B, DAMOS 1196. Georgiev, Suppl. I s.v. and Ét. Myc. 53 apud DMic II 182 n. 2 | Georgiev apud DMic, rejection by Aura Jorro | Aura Jorro rejects Georgiev's \*Πάν-δασος because Mycenaean scribes spell πᾶς with labial pa-, never labiovelar qa-. |
-| Ugaritic | qdš / ktš | weak | KN Db 1297.B, DAMOS 1196. RIH 84/8:22. Watson, AuOr 13 (1995), 224. Compare KTU³ 2.97 t.e. 1, ORACC P521256 | di Mino | Consonantal q-d-š matches qa-da-so if Linear B qa- renders Semitic q, beside the Ugaritic personal name ktš/qdš ('Holy') and the toponym Qidšu. Unvocalized alphabetic witnesses provide no syllabic \*Qadašu personal name, and Homeric Πήδασος furnishes a closer Aegean match. |
 
 ## Attestations (DAMOS)
 

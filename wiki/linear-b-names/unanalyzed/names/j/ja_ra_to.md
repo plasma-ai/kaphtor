@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ja-ra-to
@@ -34,16 +34,16 @@ Male personal name (No Greek etymology) · `𐀊𐀨𐀵`.
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `y-r-t` |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]] |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_to_anthroponym\|Pre-Greek -to anthroponyms]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_to_anthroponym\|Aegean -to anthroponyms]] |
 
 ## Compared forms
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Amorite | IA-RA-AḪ-TUM | speculative | Gelb AS 21 §6 p. 604 no. 3419, B 29+ (PDF 620). KN De 1424+5023.B, DAMOS 1297 | Project comparison extending the JA-RA dossier to the full name | Gelb analyzes JARAḪ-T-UM and marks a masculine name. The written t is promising, but the comparison requires loss or nonrepresentation of ḫ and adaptation of -um to a Greek o-stem. The print reads B 29+, against B 20+ in the imported index. No intermediate bearer is established. |
-| Amorite | IA-RA-AḪ-TIM | control | Gelb AS 21 §6 p. 604 no. 3418, YOS XII (PDF 620) | Project morphological control | The masculine genitive JARAḪ-T-IM retains t before a different case ending. This tests the Amorite stem. It does not establish the boundary of -to at Knossos. |
-| Linear A | JA-RA | control | KN Wc 30, GORILA II PDF 145, SigLA AB57 AB60, East Temple Repository | Project comparison, earlier JA-RA dossier | A two-sign sequence at the same site permits testing local extension by -to. Neither a personal name nor a moon-god reading is secure on the roundel. This form led to the Gelb lookup and is not independent support. |
-| Ugaritic | yrḫ | weak | DULAT 963 s.v. yrḫ | Project lexical control | The noun for moon or month also names the moon god. This is a lexical parallel for the proposed element only. The flock account supplies no lunar or cultic indication. |
+| Amorite | IA-RA-AḪ-TUM | speculative | Gelb AS 21 §6 p. 604 no. 3419, B 29+ (PDF 620). KN De 1424+5023.B, DAMOS 1297 | di Mino (corpus evaluation), extending the JA-RA comparison to the full name | Gelb analyzes JARAḪ-T-UM and marks a masculine name. The written t is promising, but the comparison requires loss or nonrepresentation of ḫ and adaptation of -um to a Greek o-stem. Gelb prints B 29+. No intermediate bearer is established. |
+| Amorite | IA-RA-AḪ-TIM | control | Gelb AS 21 §6 p. 604 no. 3418, YOS XII (PDF 620) | di Mino (corpus evaluation) | The masculine genitive JARAḪ-T-IM retains t before a different case ending. This bears on the Amorite stem. It does not establish the boundary of -to at Knossos. |
+| Linear A | JA-RA | control | KN Wc 30, GORILA II PDF 145, SigLA AB57 AB60, East Temple Repository | di Mino (corpus evaluation), on JA-RA | A two-sign sequence at the same site opens the question of a local extension by -to. Neither a personal name nor a moon-god reading is secure on the roundel. The Gelb comparison starts from this form, which is therefore not independent support. |
+| Ugaritic | yrḫ | weak | DULAT 963 s.v. yrḫ | di Mino (corpus evaluation) | The noun for moon or month is also the moon god's name. This is a lexical parallel for the proposed element only. The flock account supplies no lunar or cultic indication. |
 
 ## Linear A counterpart
 

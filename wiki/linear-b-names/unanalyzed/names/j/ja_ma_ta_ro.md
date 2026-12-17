@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ja-ma-ta-ro
@@ -37,9 +37,8 @@ Personal name (No Greek etymology).
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Mycenaean Greek context | \[•\]-ma-ta-ro\[ | held | KN Xe 7437.1, DAMOS 2389. KT VI 328 via DMic Supl. 2020 s.v. \]-ma-ta-ro\[. KN V(3) 655.2, DAMOS 596 | Project collation following KT VI | Both ja and si have been considered for the damaged opening on Xe 7437. V 655 itself ends in a break after ro. Keep the uncertain second occurrence separate. |
-| Aegean | ja-ma-ra | control | KN V(3) 503.2 and V(3) 655.2, DAMOS 465 and 596, hand 115 | Project comparison | The same hand writes both ja-ma- openings in personnel contexts. The different endings cannot be equated on this evidence. |
-| Ugaritic | ymtšr | weak | KTU 4.313:3, DULAT 954 s.v. ymtḏ/šr | Project comparison | The shorter Linear B consonant sequence leaves š unexplained. The syllabic comparison ia-mu-ut(!)-šar-ri at RS 34.147:4 also disagrees in vocalism. |
+| Mycenaean Greek context | \[•\]-ma-ta-ro\[ | held | KN Xe 7437.1, DAMOS 2389. KT VI 328 via DMic Supl. 2020 s.v. \]-ma-ta-ro\[. KN V(3) 655.2, DAMOS 596 | di Mino (corpus evaluation), following KT VI | Both ja and si have been considered for the damaged opening on Xe 7437. V 655 itself ends in a break after ro. The uncertain second occurrence stays distinct. |
+| Aegean | ja-ma-ra | control | KN V(3) 503.2 and V(3) 655.2, DAMOS 465 and 596, hand 115 | di Mino (corpus evaluation) | The same hand writes both ja-ma- openings in personnel contexts. The different endings cannot be equated on this evidence. |
 
 ## Attestations (DAMOS)
 
@@ -58,6 +57,9 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. ja-ma-ta-ro\[; Vol. I, p. 295 |
+| DMic Supl. 2020 | s.v. ja-ma-ta-ro\[; p. 135; modification; Nueva redacción |
 | linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | DMic I, p. 295 (s.v. ja-ma-ta-ro\[); DMic Supl. 2020, p. 135 (s.v. ja-ma-ta-ro\[); Killen 2024 (Docs.³), p. 965 (s.v. ja-ma-ta-ro\[) |
 
 <!-- END kaphtor:record -->

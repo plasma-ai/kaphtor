@@ -5,13 +5,13 @@ desc: "Linear B male personal name: Pre-Greek personal name *Ἀψάκιος. Ae
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "a-pa-sa-ki-jo"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
 greek_certainty: "hedged"
 substantive: true
 sites: []
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # a-pa-sa-ki-jo
@@ -45,7 +45,7 @@ Intact superlinear 'a-pa-sa-ki-jo' on KN Mc 4455.A (DAMOS 1529; DMic I:74 citing
 |---|---|---|---|---|---|
 | Pre-Greek / Greek | \*Ἀψάκιος / \*Ἄψακος (cf. Ἄψινθος, Λάμψακος) | candidate | KN Mc 4455.A, DAMOS 1529. DMic I 74 n. 2. Ruijgh, Études 141 n. 200; Olivier, ABSA 62 (1967), 331; Killen 2024, glossary s.v. a-pa-sa-ki-jo | Ruijgh, Études 141 n. 200 via DMic I 74 | KN Mc 4455.A records supralinear 'a-pa-sa-ki-jo' with \*150 28 CAP:f 17 above ku-ta-to in line .B, occupying the Mc 'collector' slot (Olivier, ABSA 62, 1967, 331). Ruijgh (Études, 141 n. 200) analyses \*Ἀψάκιος as an ethnic from Pre-Hellenic \*Ἄψακος, pairing the root of Ἄψινθος with the -ακος suffix of Λάμψακος. |
 | Mycenaean Greek context | a-pa-sa-\[ | held | PY Jn 927 \[+\] 937.5, DAMOS 4701. DMic I 74; Killen 2024, glossary s.v. a-pa-sa-ki-jo | Killen 2024, glossary s.v. a-pa-sa-ki-jo; DMic I 74 | PY Jn 927 \[+\] 937.5 lists a bronze-smith a-pa-sa-\[ before AES M 1\[, which Killen cites with a query under a-pa-sa-ki-jo. Surface loss after the third sign prevents deciding among a-pa-sa-ki-jo, a-pa-si-jo, or another stem. |
-| Hittite onomastic context | Apaššija / Pašakki | weak | KBo 50.273 Ro I 22 (Apaššija); HKM 100 Ro 4 (Pašakki). Trémouille 2014 s.vv. | Project comparative control | Anatolian records attest Apaššija and Pašakki individually, alongside the toponym Apaša. Neither form combines initial a- with medial -k- in one attested Anatolian personal name. |
+| Hittite onomastic context | Apaššija / Pašakki | weak | KBo 50.273 Ro I 22 (Apaššija); HKM 100 Ro 4 (Pašakki). Trémouille 2014 s.vv. | di Mino (corpus evaluation) | Anatolian records attest Apaššija and Pašakki individually, alongside the toponym Apaša. Neither form combines initial a- with medial -k- in one attested Anatolian personal name. |
 
 ## Attestations (DAMOS)
 
@@ -60,7 +60,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. a-pa-sa-ki-jo; Vol. I, p. 74; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. a-pa-sa-ki-jo; Vol. I, p. 74; apparatus: aegean |
 | Killen 2024 | Glossary, p. 930 |
 | Literature | DMic I:74; Killen 2024 |
 

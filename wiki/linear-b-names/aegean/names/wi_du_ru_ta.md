@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Knossos: Knossian Pre-Greek -ta personal n
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "wi-du-ru-ta"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
 greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # wi-du-ru-ta
@@ -34,7 +34,7 @@ updated: 2026-12-13T14:34:21Z
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `w-d-r-t` |
 | Root or stratum | Pre-Greek / Minoan wi-du-ru- + -ta series |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_ta_anthroponym\|Pre-Greek -ta anthroponyms]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_ta_anthroponym\|Aegean -ta anthroponyms]] |
 
 ## Note
 
@@ -44,8 +44,8 @@ Zero Greek proposals in DMic II or Killen 2024; grouped in Jiménez Delgado's (2
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Mycenaean Greek context | wi-du-ro | control | KN Bk 799.2, DAMOS 732. KN Ch 5754, DAMOS 1990. PY Jn 310.5, DAMOS 4681. DMic II 429. Killen 2024 p. 1050. Jiménez Delgado 2024 p. 444 | Project Aegean stem control | Two Knossos men's names open with wi-du- (wi-du-ro on Bk 799.2; wi-du-ru-ta on Ch 5754, alongside a3-wo-ro\[), and PY Jn 310.5 has wi-du-wa-ko. Killen (2024, 1050) compares the river name Ἰδύρος only for wi-du-ro, leaving wi-du-ru-ta without a Greek reading; Jiménez Delgado (2024, 444) counts it among probable Pre-Greek -ta men's names. |
-| Linear A | \]-WI-DU | held | HT 5, Linear A corpus. KN Ch 5754, DAMOS 1990. DMic II 429 | Project Linear A sign-sequence control | HT 5 preserves the broken entry \]-WI-DU 10\[, sharing two signs with the opening of wi-du-ru-ta. Because the left edge is lost and the sequence ends after DU, no lexical or onomastic equation can rest on it. |
+| Mycenaean Greek context | wi-du-ro | control | KN Bk 799.2, DAMOS 732. KN Ch 5754, DAMOS 1990. PY Jn 310.5, DAMOS 4681. DMic II 429. Killen 2024 p. 1050. Jiménez Delgado 2024 p. 444 | di Mino (corpus evaluation) | Two Knossos men's names open with wi-du- (wi-du-ro on Bk 799.2; wi-du-ru-ta on Ch 5754, alongside a3-wo-ro\[), and PY Jn 310.5 has wi-du-wa-ko. Killen (2024, 1050) compares the river name Ἰδύρος only for wi-du-ro, leaving wi-du-ru-ta without a Greek reading; Jiménez Delgado (2024, 444) counts it among probable Pre-Greek -ta men's names. |
+| Linear A | \]-WI-DU | held | HT 5, Linear A corpus. KN Ch 5754, DAMOS 1990. DMic II 429 | di Mino (corpus evaluation) | HT 5 preserves the broken entry \]-WI-DU 10\[, sharing two signs with the opening of wi-du-ru-ta. Because the left edge is lost and the sequence ends after DU, no lexical or onomastic equation can rest on it. |
 
 ## Attestations (DAMOS)
 
@@ -56,7 +56,7 @@ Zero Greek proposals in DMic II or Killen 2024; grouped in Jiménez Delgado's (2
 | Tablet series | Ch |
 | Administrative domains | livestock |
 | Scribal hands | H110 |
-| Tablets | KN Ch 5754+5975+6009+$fr..1 |
+| Tablets | KN Ch 5754+5975+6009+$fr.1 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

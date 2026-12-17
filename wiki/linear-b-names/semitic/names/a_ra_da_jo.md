@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # a-ra-da-jo
@@ -50,8 +50,8 @@ Mentioned in DMic I:93 footnote apparatus alongside Levantine Arwad and Cretan A
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Undetermined | ảrwd(n) | speculative | DULAT 107–108, KTU 3.16:7 | D. R. West 1995, p. 30, cited by DULAT | The proposed Arwad connection must explain the missing glide. Compare ko-ni-da-jo on the same roster and the Cretan place-name alternative. |
-| Northwest Semitic | Ar-wa-da | weak | EA 98:14 and 105:87. Belmonte RGTC 12/2, p. 39 | Project comparison following DMic I 93 | The Amarna spelling preserves w. A transfer into a-ra-da-jo would require a historical explanation for its absence. |
-| Northwest Semitic | a-ru-a-di-yu | speculative | RS 19.42:7–8, PRU 6 no. 79. Belmonte RGTC 12/2, p. 39 | Project comparison following DULAT 107–108 | A geographic designation for Arwad is attested. The Greek adaptation of the stem remains uncertain. |
+| Northwest Semitic | Ar-wa-da | weak | EA 98:14 and 105:87. Belmonte RGTC 12/2, p. 39 | di Mino (corpus evaluation), following DMic I 93 | The Amarna spelling preserves w. A transfer into a-ra-da-jo would require a historical explanation for its absence. |
+| Northwest Semitic | a-ru-a-di-yu | speculative | RS 19.42:7–8, PRU 6 no. 79. Belmonte RGTC 12/2, p. 39 | di Mino (corpus evaluation), following DULAT 107–108 | A geographic designation for Arwad is attested. The Greek adaptation of the stem remains uncertain. |
 | Aegean | ko-ni-da-jo | control | KN As 1516.7. Billigmeier, Minos 10, p. 178 | Billigmeier | A second -da-jo name occurs in this very group. The ending alone cannot distinguish an Arwadian ethnic. |
 | Greek | Ἄραδος | weak | DMic I 93 n. 2 | Georgiev and Ruijgh via DMic | The Greek toponym supplies a comparable stem. It does not establish the Bronze Age route of transmission. |
 

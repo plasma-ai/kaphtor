@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: false
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:47Z
 ---
 
 # pu-so
@@ -44,7 +44,7 @@ Place name (Footnote only) · `𐀢𐀰`.
 | Tablet series | Da, Dc, Dn, Dv, X |
 | Administrative domains | fragment unknown, livestock |
 | Scribal hands | H117 |
-| Tablets | KN Da 1339+5289+$fr..2, KN Da 5195+5596+8227.1, KN Da 5209+5248.1, KN Dc 926.2, KN Dc 1410+1514.2, KN Dn 5318+8388.2, KN Dv 5253+5413+$fr..1, KN Dv 5258+8600.2, KN Dv 5315.1, KN Dv 5349.1, KN Dv 6056.1, KN X 8530.1 |
+| Tablets | KN Da 1339+5289+$fr.2, KN Da 5195+5596+8227.1, KN Da 5209+5248.1, KN Dc 926.2, KN Dc 1410+1514.2, KN Dn 5318+8388.2, KN Dv 5253+5413+$fr.1, KN Dv 5258+8600.2, KN Dv 5315.1, KN Dv 5349.1, KN Dv 6056.1, KN X 8530.1 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

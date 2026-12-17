@@ -5,13 +5,13 @@ desc: "Linear B personal name at Knossos: Knossian Pre-Greek -ma-ra/-ma-ro perso
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "ja-ma-ra"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
-greek_certainty: "hedged"
+greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ja-ma-ra
@@ -31,8 +31,7 @@ updated: 2026-12-13T14:34:21Z
 | Linear B script | `𐀊𐀔𐀨` |
 | Language layer | [[wiki/linear-b-names/aegean/_index\|Aegean]] |
 | Standing | Candidate |
-| Greek certainty | Hedged Greek |
-| Greek candidates | κάπρος, κάπριος, κάρδαμον, καρδαμίς, κῆδος, Κάδιστον, ὄρος, καίνυμαι |
+| Greek certainty | No Greek etymology |
 | Consonantal skeleton | `y-m-r` |
 | Root or stratum | Pre-Greek / Aegean stem ja-ma-ra |
 
@@ -44,9 +43,9 @@ Zero Greek etymology in DMic I:295 or Killen 2024; pairs with Hand 115 ja-ma-ta-
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Linear B, Knossos | ja-ma-ta-ro\[ | control | KN V(3) 503.2, DAMOS 465; KN V(3) 655.2, DAMOS 596 (both Hand 115). DMic I 295; Killen 2024 pp. 964–965 | Project local control | Hand 115 writes both ja-ma-ra on KN V(3) 503.2 (between \*47-ti-jo and pa-ja\[) and ja-ma-ta-ro\[ on V(3) 655.2 in parallel Knossian personnel lists. Recurring ja-ma- establishes a local naming opening without equating the endings -ra and -ta-ro. |
+| Linear B, Knossos | ja-ma-ta-ro\[ | control | KN V(3) 503.2, DAMOS 465; KN V(3) 655.2, DAMOS 596 (both Hand 115). DMic I 295; Killen 2024 pp. 964–965 | di Mino (corpus evaluation) | Hand 115 writes both ja-ma-ra on KN V(3) 503.2 (between \*47-ti-jo and pa-ja\[) and ja-ma-ta-ro\[ on V(3) 655.2 in parallel Knossian personnel lists. Recurring ja-ma- establishes a local naming opening without equating the endings -ra and -ta-ro. |
 | Lycian / Anatolian and Pre-Greek suffixal context | ija + -ma-ro/a | speculative | KN V(3) 503.2, DAMOS 465. DMic I 295 n. 1 citing Billigmeier (Minos 10, 1970, 178, 181). Civitillo 2025 p. 4 n. 16 | Billigmeier apud DMic | Billigmeier splits ja-ma-ra into a non-Greek prefix ja- (compared to Lycian ija) and a substrate suffix -ma-ro/a (cf. Knossian wi-da-ma-ro and wi-ja-ma-ro, Civitillo 2025, 4 n. 16). Segmentation alone supplies no lexical root, and Lycian ija postdates Knossos by a millennium. |
-| Linear A and Punic/Berber controls | JA-MA-U-TI / YMR | control | KN V(3) 503.2, DAMOS 465. MA 2c, GORILA I 270–271; Benz 1972 p. 354 s.v. YMR | Project comparative control | Malia clay bar MA 2c has JA-MA-U-TI, sharing only the initial two signs JA-MA- with an unrelated ending, while the lone ANE onomastic hit YMR (Benz 1972, 354) is a late Punic Berber element. No Bronze Age Near Eastern name matches ja-ma-ra as a unit. |
+| Linear A and Punic/Berber controls | JA-MA-U-TI / YMR | control | KN V(3) 503.2, DAMOS 465. MA 2c, GORILA I 270–271; Benz 1972 p. 354 s.v. YMR | di Mino (corpus evaluation) | Malia clay bar MA 2c has JA-MA-U-TI, sharing only the initial two signs JA-MA- with an unrelated ending, while the lone Near Eastern name compared, YMR (Benz 1972, 354), is a late Punic Berber element. |
 
 ## Attestations (DAMOS)
 
@@ -65,7 +64,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. ja-ma-ra; Vol. I, p. 295; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. ja-ma-ra; Vol. I, p. 295; apparatus: aegean |
 | Killen 2024 | Glossary, p. 964 |
 | linearb.xyz | Chadwick & Ventris 1973 |
 | Literature | DMic I:295; Killen 2024 |

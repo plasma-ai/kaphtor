@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:47Z
 ---
 
 # pi-ri-u-wo
@@ -49,7 +49,7 @@ Male personal name (No Greek etymology).
 | Tablet series | Bk |
 | Administrative domains | livestock or mixed commodities |
 | Scribal hands | H104 |
-| Tablets | KN Bk 803+$fr..4 |
+| Tablets | KN Bk 803+$fr.4 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

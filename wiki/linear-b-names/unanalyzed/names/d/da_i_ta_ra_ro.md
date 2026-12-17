@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # da-i-ta-ra-ro
@@ -40,9 +40,9 @@ Male personal name (Hedged Greek: δατ, ατατρορος) · `𐀅𐀂𐀲�
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Linear A | MI-RU-TA-RA-RE | speculative | HT 117a.4–5, GORILA I 197. KN De 1231.B, DAMOS 1136. DMic I 150 | Davis and Valério 2020 p. 26 | Only the proposed ending -TA-RA-RE compares with -ta-ra-ro. The two opening signs differ. Each ending occurs on just one distinct word in the respective local searches. A productive suffix and a shared gloss remain unproved. |
+| Linear A | MI-RU-TA-RA-RE | speculative | HT 117a.4–5, GORILA I 197. KN De 1231.B, DAMOS 1136. DMic I 150 | Davis and Valério 2020 p. 26 | Only the proposed ending -TA-RA-RE compares with -ta-ra-ro. The two opening signs differ. Each ending occurs on just one distinct word in its own script's corpus. A productive suffix and a shared gloss remain unproved. |
 | Greek | \*Δαίτραρος | control | DMic I 150 n. 2, Georgiev, Minoica p. 150 and Cambridge Coll. p. 114 | Georgiev via DMic | An internal Greek compound with δαΐ and a proposed second member related to τραρόν competes with the proposed local ending. The flock register supplies no gloss for the name. |
-| Greek | \*Δαιτάλαρος | control | DMic I 150 n. 2, Landau, Namen pp. 37, 180, 201 | Landau via DMic | The r-series could instead represent l in the second part. The alternative readings caution against fixing a Semitic r on spelling alone. |
+| Greek | \*Δαιτάλαρος | control | DMic I 150 n. 2, Landau, Namen pp. 37, 180, 201 | Landau via DMic | The r-series could instead represent l in the second part. The alternative readings weigh against fixing a Semitic r on spelling alone. |
 
 ## Attestations (DAMOS)
 

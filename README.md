@@ -374,8 +374,8 @@ python3 models/language-id-kernel/kaphtor_kernel.py calibrate --n-perm 10000
     headwords and glosses, Perseus Diodorus Books 1–5, EUPT Ugaritic and LiLa LatInfLexi Latin
     (CC BY-SA 4.0 / CC BY 4.0 / CC0 1.0); ORACC Ugarit, Amarna and Idrimi editions (CC BY-SA 3.0); OSHB Hebrew and TLHdig 0.3
     Anatolian/Hurrian/Hattic (CC BY 4.0); ORACC Akkadian/Sumerian and ePSD2 Sumerian lexicon (CC0 1.0); and
-    Pylos/Knossos Linear B tokens plus the firewalled Linear B onomasticon control layer (3,537 entries, 625 curated
-    overrides, 1,897 source-level comparisons; CC BY-NC-SA 4.0 DAMOS telemetry / CC BY 4.0 schema and overrides,
+    Pylos/Knossos Linear B tokens plus the firewalled Linear B onomasticon control layer (3,448 entries, 1,108 curated
+    overrides, 3,019 source-level comparisons; CC BY-NC-SA 4.0 DAMOS telemetry / CC BY 4.0 schema and overrides,
     non-commercial)
 - `docs/`: the repository's rules and methods, and the corpus guides, starting with [docs/anatomy.md](docs/anatomy.md)
 - `models/`: replicable probabilistic and statistical models, starting with [models/language-id-kernel/_index.md](models/language-id-kernel/_index.md), [models/cypro-minoan-kernel/_index.md](models/cypro-minoan-kernel/_index.md), and [models/cretan-hieroglyphic-kernel/_index.md](models/cretan-hieroglyphic-kernel/_index.md)

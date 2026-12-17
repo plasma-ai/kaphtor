@@ -8,10 +8,10 @@ form: "to-ze-u"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: []
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # to-ze-u
@@ -32,6 +32,13 @@ Male personal name (No Greek etymology).
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `t-z` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Linear B, Pylos | a-pi-e-ṛạ⸤ ⸥to-ze-u | control | PY An 1281.8, DAMOS 4361. DMic II 373; DMic Supl. 2020, 51; PoN IV; Killen 2024, 462–463, 1043; Nakassis 2013, 207 no. 73, 392 no. 864 | Aura Jorro; Killen; Nakassis | Hand 12 lists a-pi-e-ṛạ⸤ ⸥to-ze-u VIR 1 on PY An 1281.8—with PoN IV reading a-pi-e-ra , to-ze-u and DMic Supl. 2020, 51 giving a possible reading a-pi-e-ra\[ \], to-ze-u—allocating to-ze-u to the female recipient a-pi-e-ra in a personnel tablet headed by po-\]ti-ni-ja , i-qe-ja. Nakassis (2013, 207 no. 73) pairs to-ze-u with a-pi-e-ra, whereas in entry no. 864 on p. 392 he inadvertently names mi-jo-qa. |
+| Linear B, Knossos | a-ta-ze-u | control | KN As(2) 1516.10, DAMOS 1352. DMic I 113; Perpillou, Substantifs 152, 159 | di Mino | Only one other intact Linear B personal name ends in -ze-u, Knossian a-ta-ze-u on KN As(2) 1516.10, which Aura Jorro (DMic I 113) leaves without a Greek etymology. Both names combine the productive Mycenaean -e-u (-eus) suffix with a z-series stem, while to-z- matches no established Greek root (\*Τοξ- requires -k-s- rather than z-). |
 
 ## Pylos prosopography (Nakassis 2013)
 

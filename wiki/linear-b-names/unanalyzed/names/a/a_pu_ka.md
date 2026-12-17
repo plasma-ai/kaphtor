@@ -8,10 +8,10 @@ form: "a-pu-ka"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # a-pu-ka
@@ -33,6 +33,13 @@ Ethnonym (No Greek etymology) · `𐀀𐀢𐀏`.
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `p-k` |
 
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Linear B, Pylos and Knossos | a-pu2-ka / a-pu2-ka-ne | candidate | PY Aq 218.15, DAMOS 4365. PY An 656.13, .20, DAMOS 4354; PY An 657.13, DAMOS 4355; KN Uf(1) 111.a, DAMOS 107; KN Xd &lt;331&gt;, DAMOS 312. DMic I 89, 91; DMic Supl. 2020, 53; Killen 2024, 486–487, 932; Nakassis 2013, 128 n. 90; Judson 2020, 55 n. 175 | Aura Jorro, DMic I 89, 91; Killen 2024, 486–487, 932; Judson 2020, 55 | Direct orthographic variant at Pylos: Hand 21 spells nominative singular a-pu-ka on PY Aq 218.15 (qualifying \]ma-ra-te-u, whom Killen 2024, 486 connects with ma-ra-te-u on PY An 657.7) with core sign pu for /pʰu/, where Hand 1 spells singular a-pu2-ka (PY An 656.20, qualifying Follower ka-e-sa-me-no) and plural a-pu2-ka-ne (-ānes, PY An 656.13, An 657.13). DMic I 89 cites a-pu₂-ka, and DMic Supl. 2020 (p. 53) updates the Knossian a-pu2-ka witness from Xd 111.a to Uf 111.a (a-p̣ụ2-ka). |
+| Linear B, Pylos | a-pu2-de / a-pu2-we / a-pu2-ja | control | PY Aq 218.15, DAMOS 4365. PY Vn 20.7, DAMOS 5033; PY Jn 829.8, DAMOS 4696; PY Jo 438.11, DAMOS 4705. DMic I 90–91 n. 3; Killen 2024, 932 | Aura Jorro, DMic I 91; Killen 2024, 932 | Aura Jorro (DMic I 91) and Killen (2024, 932) separate the -ān ethnic a-pu-ka / a-pu2-ka from the Pylian Hither Province toponym \*a-pu2 (attested in a-pu2-de, a-pu2-we, a-pu2-ja), since \*a-pu2 is a u-stem that does not account for -k- (contrast Ruijgh, Études 302, who posits an extended stem a-pu₂-k-). |
+
 ## Attestations (DAMOS)
 
 | Field | Value |
@@ -42,7 +49,7 @@ Ethnonym (No Greek etymology) · `𐀀𐀢𐀏`.
 | Tablet series | Aq |
 | Administrative domains | personnel |
 | Scribal hands | H21 |
-| Tablets | PY Aq 218+$fr..16 |
+| Tablets | PY Aq 218+$fr.16 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 
@@ -51,7 +58,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Work | Citation |
 |---|---|
 | DMic I–II | s.v. a-pu-ka; Vol. I, p. 89 |
-| DMic Supl. 2020 | s.v. a-pu-ka; p. 53; modification |
 | Killen 2024 | Glossary, p. 932 |
 
 <!-- END kaphtor:record -->

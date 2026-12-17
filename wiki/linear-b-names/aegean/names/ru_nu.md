@@ -5,13 +5,13 @@ desc: "Linear B female personal name at Knossos: Knossian Pre-Hellenic feminine 
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "ru-nu"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
 greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ru-nu
@@ -34,7 +34,7 @@ updated: 2026-12-13T14:34:21Z
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `r-n` |
 | Root or stratum | Pre-Greek / Minoan feminine -u personal-name class |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_u_stem\|Pre-Greek -u stems]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_u_stem\|Aegean -u stems]] |
 
 ## Note
 
@@ -48,9 +48,9 @@ Attested alongside Pre-Hellenic -u/-tu weavers ta-su and ma-tu-ẉẹ on Hand 10
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Pre-Hellenic feminine name formation | -u (Knossos feminine -u series) | candidate | KN Ln 1568.4b, DAMOS 1395. DMic II 270. Killen 2024, 1028. Jiménez Delgado 2024, Ariadne suppl. 5, 443 | Jiménez Delgado | Hand 103 enters ru-nu beside \]tu-na-no as a female weaver on KN Ln 1568.4b (DMic II 270 OCR misprints \]ru-na-no, and Jiménez Delgado 2024, 443 misprints KN Ln 1564.4). On the same tablet Hand 103 records two more Pre-Greek feminine -u names, ta-su (.2b) and dative ma-tu-ẉẹ (lat. inf. b), reinforcing a local Knossian feminine -u group. |
-| Pre-Greek / Anatolian | /Lurnus/ (cf. ru-na-so, Λυρνησσός) | speculative | KN Ln 1568.4b, DAMOS 1395. Melena, Serta Gratulatoria J. Régulo 481 via DMic II 270 n. 1 | Melena via DMic | Melena (apud DMic II 270 n. 1, verified visually where OCR printed Seria and Lurnas) tentatively reads /Lurnus/, comparing the Knossian ru-na- group (ru-na, ru-na-mo, ru-na-so) and Anatolian Λυρνησσός. Linear B allows an unwritten preconsonantal r, yet two open syllables cannot verify the cluster. |
-| Linear A | RU-NI | control | KN Ln 1568.4b, DAMOS 1395. HT 25a.2, GORILA I. Linear A lexicon and onomasticon s.v. RU-NI | di Mino | Bare RU-NU is unattested in Linear A; HT 25a.2 lists RU-NI 1 among personal names, read as Semitic Runni ‘Jubilation’ in the Linear A lexicon. Final -NI diverges from Knossian -nu, keeping RU-NI as a graphic control. |
+| Pre-Hellenic feminine name formation | -u (Knossos feminine -u series) | candidate | KN Ln 1568.4b, DAMOS 1395. DMic II 270. Killen 2024, 1028. Jiménez Delgado 2024, Ariadne suppl. 5, 443 | Jiménez Delgado | Hand 103 enters ru-nu beside \]tu-na-no as a female weaver on KN Ln 1568.4b (DMic II 270), which Jiménez Delgado (2024, 443) misprints as KN Ln 1564.4. On the same tablet Hand 103 records two more Pre-Greek feminine -u names, ta-su (.2b) and dative ma-tu-ẉẹ (lat. inf. b), reinforcing a local Knossian feminine -u group. |
+| Pre-Greek / Anatolian | /Lurnus/ (cf. ru-na-so, Λυρνησσός) | speculative | KN Ln 1568.4b, DAMOS 1395. Melena, Serta Gratulatoria J. Régulo 481 via DMic II 270 n. 1 | Melena via DMic | Melena (apud DMic II 270 n. 1) tentatively reads /Lurnus/, comparing the Knossian ru-na- group (ru-na, ru-na-mo, ru-na-so) and Anatolian Λυρνησσός. Linear B allows an unwritten preconsonantal r, yet two open syllables cannot verify the cluster. |
+| Linear A | RU-NI | control | KN Ln 1568.4b, DAMOS 1395. HT 25a.2, GORILA I. Linear A lexicon and onomasticon s.v. RU-NI | di Mino | Bare RU-NU is unattested in Linear A; HT 25a.2 lists RU-NI 1 among personal names, and di Mino reads it as Semitic Runni ‘Jubilation’. Final -NI diverges from Knossian -nu, and RU-NI stands only as a graphic comparison. |
 
 ## Attestations (DAMOS)
 

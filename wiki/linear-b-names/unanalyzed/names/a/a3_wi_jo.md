@@ -8,10 +8,10 @@ form: "a3-wi-jo"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-18T02:54:55Z
 ---
 
 # a3-wi-jo
@@ -33,6 +33,13 @@ Place name (No Greek etymology) · `𐁁𐀹𐀍`.
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `w-y` |
 
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Greek proposal | \*Αἶϝιον / Αἴϝιοι (cf. αἶα) | speculative | PY Na 533, DAMOS 4832. DMic I 141 nn. 1–2, citing Ruijgh, Études 167, 181. Killen 2024, 940 | Ruijgh, Études 167, 181 and Aura Jorro (DMic I 141) | Hand 1 writes a₃-wi-jo , SA 7 on PY Na 533. Aura Jorro (DMic I 141) gives a hedged Greek reading (following Ruijgh: toponym \*Αἶϝιον or ethnic Αἴϝιοι, cf. \*Αἶϝα and poetic αἶα 'land'). Although the spelling fits /Aiwyon/ or /Aiwioi/, the etymology of αἶα is itself unsettled and Killen (2024, 940) prints no Greek rendering. |
+| Mycenaean Greek context | a₃-wa-ja | control | PY Na 533, DAMOS 4832; PY En 74.22, DAMOS 4558; PY Eo 160.2, DAMOS 4562. DMic I 141. Ruijgh, Études 181, 225–226 | Ruijgh, Études 181, 225–226 via DMic I 141 | Feminine personal name \*Aiwaiā on PY En 74.22 and Eo 160.2, derived by Ruijgh from the same base \*Αἶϝα (cf. Αἴη, Od. 12.268), furnishing the closest internal Pylian lexical parallel to a₃-wi-jo. |
+
 ## Attestations (DAMOS)
 
 | Field | Value |
@@ -50,6 +57,8 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. a3-wi-jo; Vol. I, p. 141 |
 | Killen 2024 | Glossary, p. 940 |
+| Literature | DMic I, p. 141; Killen 2024, p. 940 |
 
 <!-- END kaphtor:record -->

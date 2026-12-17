@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: false
 sites: ["MY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:48Z
 ---
 
 # qa-ru-ko
@@ -44,7 +44,7 @@ Male personal name (Footnote only) · `𐀣𐀬𐀒`.
 | Tablet series | Au |
 | Administrative domains | personnel |
 | Scribal hands | H62 |
-| Tablets | MY Au 657.10, MY Au 660+$fr..3 |
+| Tablets | MY Au 657.10, MY Au 660+$fr.3 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

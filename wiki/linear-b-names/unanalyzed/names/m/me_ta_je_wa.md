@@ -8,10 +8,10 @@ form: "me-ta-je-wa"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["MY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # me-ta-je-wa
@@ -33,6 +33,13 @@ Male personal name (No Greek etymology) · `𐀕𐀲𐀋𐀷`.
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `m-t-y-w` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Linear B, Mycenae | me-ta-\*47-wa | control | MY Go 610.1, DAMOS 5578. Piteros, Olivier, and Melena, BCH 114, 1990, 143 n. 93; TITHEMY 63; DMic Supl. 2020, 215; Judson 2020, 136–138; Killen 2024, 988 | Piteros, Olivier, and Melena; Judson 2020 | Hand 57 writes me-ta-je-wa \*190 S 2 at the head of MY Go 610 above a-ko-ro-ta, ka-sa-to, and pu-i-re-wi. Piteros, Olivier, and Melena (1990, 143 n. 93; cited with year 1982 in DMic Supl. 2020, 215) and TITHEMY 63 superseded the ghost reading me-ta-\*47-wa—removing \*47 from Mycenae—while leaving the dative name without a Greek analysis. |
+| Linear B, Pylos / Knossos | me-ta-ka-wa / \]me-ta-ra-wo\[ | weak | PY An 1281.6, .12; KN Bk 799 v.4; MY Go 610.1, DAMOS 5578. Doria 1972, 37–39; DMic I 442; Judson 2020, 137 n. 542; Killen 2024, 988 | Doria; assessed by Judson 2020 | Opening me-ta- occurs in Mycenaean Greek compounds with μετά such as Pylian me-ta-ka-wa (\*Metakalwāi\*?, Killen 2024, 988) and Knossian \]me-ta-ra-wo\[ (Doria 1972, 37–39). Judson (2020, 137 n. 542) rejects these as secure morphological equations because -je-wa yields no transparent Greek second member and masculine dative -wa stays unexplained. |
 
 ## Attestations (DAMOS)
 

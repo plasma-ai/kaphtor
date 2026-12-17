@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:42Z
 ---
 
 # e-ke-ja
@@ -40,7 +40,7 @@ Personal name (No Greek etymology) · `𐀁𐀐𐀊`.
 |---|---|---|---|---|---|
 | Linear B, Pylos | e-ke-i-ja | candidate | PY Vn 1339.1, DAMOS 5043. DMic I 209, Supl. 100. PY Va 1324.1, DAMOS 5030. Lang, AJA 69 (1965), 101 | Lang on the variant | Compare e-ke-i-ja 30 with e-ke-ja 3̣2̣\[. Both precede large counts. The status of e-ke-ja as a name remains doubtful. |
 | Linear B, Knossos | e-ke-a | held | PY Vn 1339.1, DAMOS 5043. DMic I 209, Supl. 100. KN V 831.1, DAMOS 764. Lang, AJA 69 (1965), 101 | Lang | The Knossian entry has 1. The comparison requires a different spelling of the final sequence. |
-| Hurrian onomastic context, Šušarrā | i-gi-⸢ia⸣ | rejected | PY Vn 1339.1, DAMOS 5043. DMic I 209, Supl. 100. Šemšara 2:93 apud Monti 2017, 407 s.v. Ikiya | di Mino | Ikiya requires two changes of i to e. The Pylian parallels explain the spelling more closely. |
+| Hurrian onomastic context, Šušarrā | i-gi-⸢ia⸣ | weak | PY Vn 1339.1, DAMOS 5043. DMic I 209, Supl. 100. Šemšara 2:93 apud Monti 2017, 407 s.v. Ikiya | di Mino | Ikiya requires two changes of i to e. The Pylian parallels explain the spelling more closely. |
 
 ## Attestations (DAMOS)
 

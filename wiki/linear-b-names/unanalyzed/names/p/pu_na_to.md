@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # pu-na-to
@@ -33,13 +33,13 @@ Male personal name (No Greek etymology) · `𐀢𐀙𐀵`.
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `p-n-t` |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_to_anthroponym\|Pre-Greek -to anthroponyms]], [[wiki/linear-b-names/guide/morphology/pre_greek_to_so_alternation\|Pre-Greek -to / -so alternation]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_to_anthroponym\|Aegean -to anthroponyms]], [[wiki/linear-b-names/guide/morphology/aegean_to_so_alternation\|Aegean -to / -so alternation]] |
 
 ## Compared forms
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Linear B, Knossos | pu-na-so | control | KN C 912.5, DAMOS 843. DMic II 171. KN Dn 1096.2, DAMOS 1003. DMic II 170. Jiménez Delgado 2024, Ariadne suppl. 5, 445 | Jiménez Delgado on the pair, Aura Jorro on the place name | The account calls pu-na-to a do-e-ro of e-te-wa-tu-wo. The parallel in -so names a place. |
+| Linear B, Knossos | pu-na-so | control | KN C 912.5, DAMOS 843. DMic II 171. KN Dn 1096.2, DAMOS 1003. DMic II 170. Jiménez Delgado 2024, Ariadne suppl. 5, 445 | Jiménez Delgado on the pair, Aura Jorro on the place name | On the account pu-na-to is a do-e-ro of e-te-wa-tu-wo. The parallel in -so is a place name. |
 
 ## Attestations (DAMOS)
 

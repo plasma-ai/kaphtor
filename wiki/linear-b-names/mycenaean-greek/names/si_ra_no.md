@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # si-ra-no
@@ -38,7 +38,7 @@ updated: 2026-12-13T14:34:21Z
 
 ## Note
 
-Matches classical Greek Σιλᾱνός (DMic II:296; DMic Supl. 2020:337 deletes cross-ref to \]ṛa-no); Bartoněk notes ultimate substrate/adstrate origin of Σιληνός.
+It corresponds to classical Greek Σιλᾱνός (DMic II:296; Aura Jorro deletes the cross-ref to \]ṛa-no in DMic Supl. 2020:337); Bartoněk notes ultimate substrate/adstrate origin of Σιληνός.
 
 ## Rival readings
 
@@ -49,8 +49,8 @@ Matches classical Greek Σιλᾱνός (DMic II:296; DMic Supl. 2020:337 delete
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Greek | Σιλᾱνός / Σιληνός | candidate | KN V(3) 466.1, DAMOS 433. DMic II 296; DMic Supl. 2020, 337. Killen 2024, 1031 | Docs. 425; Killen 2024, 1031; DMic II 296 n. 2 | Mycenaean lexica standardly read si-ra-no as Silānos, directly matching alphabetic Greek Σιλανός / Σιληνός with unshifted long ā. Bartoněk (Tractata Myc. 42) attributes the name to an Indo-European substrate or adstrate, whereas Lejeune (Mém. II 109) classifies it as Pre-Hellenic; Aura Jorro (DMic Supl. 2020, 337) deletes the earlier cross-reference to \]ṛa-no on KN B 799 v.3. |
-| Linear B, Knossos | si-ra-ro / si-ra-so / si-ra-ko | control | KN V(3) 466.1, DAMOS 433; KN Co 907.1, C 902.4, As(1) 604.1, Db 8352, DAMOS 838, 833, 552, 2996; PY Jn 750.6, DAMOS 4695. DMic II 296 | Project comparison | Knossian tablets preserve a West Cretan toponym si-ra-ro, a second locality si-ra-so, and an occupational or personal name si-ra-ko (beside Pylian si-ra-ta, PY Jn 750.6, DAMOS 4695), all opening with si-ra-. Whether si-ra-no belongs to that Cretan onomastic stem or independently renders Greek Σιλᾱνός remains unresolved. |
-| Semitic / Undetermined | Suranu / srn | weak | KN V(3) 466.1, DAMOS 433. Kinlaw 1967 s.v. Suranu, Bin-Surana; ORACC QPN ad19ff91be96bf10033d ({m}su₂-ra-nu); Pagan 1998, row 4309 (s^a-a-r\|a-nu) | Project comparison | Ugarit texts have alphabetic srn, spelled syllabically as Suranu ({m}su₂-ra-nu, alongside Eblaite śaʿrānu and Neo-Assyrian Ṣeranu). First-syllable vocalic mismatch against Linear B si- and the exact Greek match Σιλᾱνός keep the Near Eastern comparison weak. |
+| Linear B, Knossos | si-ra-ro / si-ra-so / si-ra-ko | control | KN V(3) 466.1, DAMOS 433; KN Co 907.1, C 902.4, As(1) 604.1, Db 8352, DAMOS 838, 833, 552, 2996; PY Jn 750.6, DAMOS 4695. DMic II 296 | di Mino (corpus evaluation) | Knossian tablets preserve a West Cretan toponym si-ra-ro, a second locality si-ra-so, and an occupational or personal name si-ra-ko (beside Pylian si-ra-ta, PY Jn 750.6, DAMOS 4695), all opening with si-ra-. Whether si-ra-no belongs to that Cretan onomastic stem or independently renders Greek Σιλᾱνός remains unresolved. |
+| Semitic / Undetermined | Suranu / srn | weak | KN V(3) 466.1, DAMOS 433. Kinlaw 1967 s.v. Suranu, Bin-Surana; ORACC QPN ad19ff91be96bf10033d ({m}su₂-ra-nu); Pagan 1998, row 4309 (s^a-a-r\|a-nu) | di Mino (corpus evaluation) | Ugarit texts have alphabetic srn, spelled syllabically as Suranu ({m}su₂-ra-nu, alongside Eblaite śaʿrānu and Neo-Assyrian Ṣeranu). First-syllable vocalic mismatch against Linear B si- and the exact Greek match Σιλᾱνός keep the Near Eastern comparison weak. |
 
 ## Attestations (DAMOS)
 
@@ -69,7 +69,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. si-ra-no; Vol. II, p. 296; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. si-ra-no; Vol. II, p. 296; apparatus: aegean |
 | DMic Supl. 2020 | s.v. si-ra-no; p. 337; modification |
 | Ventris & Chadwick 1956 | p. 425, Appendix II: Index of Personal Names |
 | Literature | DMic II:296; DMic Supl. 2020:337; Killen 2024 |

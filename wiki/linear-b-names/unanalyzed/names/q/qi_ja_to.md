@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:48Z
 ---
 
 # qi-ja-to
@@ -35,7 +35,7 @@ Male personal name (Hedged Greek: Τίατος) · `𐀥𐀊𐀵`.
 | Greek candidates | Τίατος |
 | Consonantal skeleton | `q-y-t` |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]] |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_to_so_alternation\|Pre-Greek -to / -so alternation]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_to_so_alternation\|Aegean -to / -so alternation]] |
 
 ## Attestations (DAMOS)
 

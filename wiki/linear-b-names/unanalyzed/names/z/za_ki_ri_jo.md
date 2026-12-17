@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # za-ki-ri-jo
@@ -39,8 +39,8 @@ Male personal name (No Greek etymology) · `𐀼𐀑𐀪𐀍`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Semitic | ḏkry | weak | DULAT 283, KTU 4.261:5 and RS 17.388:25 | Project comparison | The syllabic zu-ku-ri-ia and zu-uk-ri-ia weaken the za-ki- comparison. A local ethnic is also possible. |
-| Semitic | zu-ku-ri-ia | weak | PRU 6 no. 50, RS 17.388:25. DULAT 283 | Project comparison | Vocalized control for ḏkry. The first vowel differs. |
+| Semitic | ḏkry | weak | DULAT 283, KTU 4.261:5 and RS 17.388:25 | di Mino (corpus evaluation) | The syllabic zu-ku-ri-ia and zu-uk-ri-ia weaken the za-ki- comparison. A local ethnic is also possible. |
+| Semitic | zu-ku-ri-ia | weak | PRU 6 no. 50, RS 17.388:25. DULAT 283 | di Mino (corpus evaluation) | Vocalized spelling of ḏkry. The first vowel differs. |
 
 ## Attestations (DAMOS)
 

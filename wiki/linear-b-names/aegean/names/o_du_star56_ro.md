@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Pylos: Non-Greek personal name containing 
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "o-du-*56-ro"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
 greek_certainty: "none"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # o-du-*56-ro
@@ -45,8 +45,8 @@ Contains undeciphered sign \*56 (DMic II:19; Judson 2020:122–123, 272; Nakassi
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Linear B, Knossos | \*56-ra-ku-ja / pa-ra-ku-ja | control | PY An 261.5, DAMOS 4339; KN Ld(1) 587.2, Ld(1) 575.b, DAMOS 537, 526. DMic II 19 n. 1. Judson 2020, 122–123, 272. Killen 2024, 994. Nakassis 2013, 322 no. 545 | Melena 1987b, 214, 224–231 via DMic II 19 n. 1; Judson 2020, 122–123 | Sign \*56 remains formally undeciphered, although Judson (2020, 122–123) ranks pa₃ = /pʰa/—anchored by the Knossian cloth alternation \*56-ra-ku-ja ~ pa-ra-ku-ja—among the strongest candidates for decipherment. Melena (Tractata Myc. 214, 231) assigns o-du-\*56-ro a non-Greek origin, while Killen (2024, 994) and Nakassis (2013, 322 no. 545) leave this member of o-two-we's ke-ro-si-ja uninterpreted. |
-| Linear B, Knossos | o-du-ru-we / o-du-we | control | PY An 261.5, DAMOS 4339; KN L 696.1, DAMOS 633; KN C 902.2, DAMOS 833; PY Eo 269, DAMOS 4567. DMic II 19 | Project comparison | Initial o-du- recurs in West Cretan toponymy (o-du-ru-we, ethnic o-du-ru-wi-jo) and Knossian o-du-we, alongside a small mainland set of personal names using Linear A-inherited \*56 (such as ka-ra-\*56-so on PY Eo 269, DAMOS 4567). Without a confirmed value for \*56, segmentation after o-du- stays provisional. |
-| Anatolian / Eblaite | Tupari / du-ba-ra | held | PY An 261.5, DAMOS 4339. BoHa 19.467, Hittite Personal Names 0.1 s.v. Tupari; LAMAN s.v. Tupari; EbDA ARET 12 1369 (du-ba-ra) | Project comparison | Under the proposed value \*56 = pa₃ (/pʰa/ or /ba/), the consonant sequence -d-p/b-r resembles Anatolian Tupari and Eblaite du-ba-ra. Initial o- lacks a counterpart in those forms, and evaluation remains suspended until \*56 receives a confirmed reading. |
+| Linear B, Knossos | o-du-ru-we / o-du-we | control | PY An 261.5, DAMOS 4339; KN L 696.1, DAMOS 633; KN C 902.2, DAMOS 833; PY Eo 269, DAMOS 4567. DMic II 19 | di Mino (corpus evaluation) | Initial o-du- recurs in West Cretan toponymy (o-du-ru-we, ethnic o-du-ru-wi-jo) and Knossian o-du-we, alongside a small mainland set of personal names written with Linear A-inherited \*56 (such as ka-ra-\*56-so on PY Eo 269, DAMOS 4567). Without a confirmed value for \*56, segmentation after o-du- stays provisional. |
+| Anatolian / Eblaite | Tupari / du-ba-ra | held | PY An 261.5, DAMOS 4339. BoHa 19.467, Hittite Personal Names 0.1 s.v. Tupari; LAMAN s.v. Tupari; EbDA ARET 12 1369 (du-ba-ra) | di Mino (corpus evaluation) | Under the proposed value \*56 = pa₃ (/pʰa/ or /ba/), the consonant sequence -d-p/b-r resembles Anatolian Tupari and Eblaite du-ba-ra. Initial o- lacks a counterpart in those forms, and the comparison stays open until \*56 receives a confirmed reading. |
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -75,7 +75,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. o-du-\*56-ro; Vol. II, p. 19; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. o-du-\*56-ro; Vol. II, p. 19; apparatus: aegean |
 | Killen 2024 | Glossary, p. 994 |
 | Nakassis 2013 | #545, p. 322, certain |
 | Literature | DMic II:19; Judson 2020:122-123, 272; Nakassis 2013:322 |

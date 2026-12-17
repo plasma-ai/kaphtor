@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Knossos: Minoan/Pre-Greek -u personal name
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "ja-ru"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "PROBABLE"
 greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ja-ru
@@ -49,9 +49,9 @@ Pre-Hellenic Knossian -u stem (Lejeune; Melena; Jiménez Delgado 2024:201) match
 |---|---|---|---|---|---|
 | Linear A | A 538 (JA+RU) | candidate | KN C(2) 911.4, DAMOS 842. HT 6a.3, GORILA I 12–13. Salgarella 2022, TALANTA 54, Fig. 15 | Salgarella 2022 | Salgarella (2022, Fig. 15) aligns Haghia Triada vertical composite sign A 538 (JA \| RU, hapax on HT 6a.3 before a fraction) with the Knossian man's name ja-ru on KN C(2) 911.4 as a syllabic full spelling of the earlier Minoan ligature. Because HT 6a.3 records a hapax sign preceding a fraction rather than a transparent personnel register, formal identity does not guarantee identical reference. |
 | Pre-Greek / Linear B | e-ru / i-ru / ko-ru / na-ru / pa-ru / ro-ru (-u stems) | candidate | KN C(2) 911.4, DAMOS 842. DMic I 297 n. 1 citing Lejeune (Mém. I 198, 208 n. 11; II 73–74). Melena, Untransliterated Syllabograms §5.3; Jiménez Delgado 2024, Pasiphae 18, pp. 201–212 | Lejeune apud DMic; Melena; Jiménez Delgado 2024 | Lejeune deems ja-ru (a do-e-ro herding 230 female goats on KN C(2) 911.4) probably Pre-Hellenic, Melena groups it with six other disyllabic Mycenaean -ru names (e-ru, i-ru, ko-ru, na-ru, pa-ru, ro-ru), and Jiménez Delgado (2024, 201) shows that Linear B -u-stem anthroponyms cluster at Knossos as a Minoan stock. On C(2) 911, Hand 111 lists ja-ru beside clearly Pre-Greek personal names such as ma-mi-di-zo and a-\*56-da-ro. |
-| Linear A | \]JA-RU-MA-NE\[ / A-MI-JA-RU | control | KN C(2) 911.4, DAMOS 842. PH 7a.3, GORILA I 294–295; ZA Zg 35 (Kopaka 1989) | Project Linear A corpus control | Phaistos tablet PH 7a.3 preserves \]JA-RU-MA-NE\[ and Zakros bone label ZA Zg 35 has A-MI-JA-RU (also read \]ME-MI-JA-RU), attesting the two-sign string JA-RU inside longer Minoan names. On a two-sign Linear B form, embedded JA-RU sequences cannot establish a shared stem with standalone ja-ru. |
+| Linear A | \]JA-RU-MA-NE\[ / A-MI-JA-RU | control | KN C(2) 911.4, DAMOS 842. PH 7a.3, GORILA I 294–295; ZA Zg 35 (Kopaka 1989) | di Mino (corpus evaluation) | Phaistos tablet PH 7a.3 preserves \]JA-RU-MA-NE\[ and Zakros bone label ZA Zg 35 has A-MI-JA-RU (also read \]ME-MI-JA-RU), attesting the two-sign string JA-RU inside longer Minoan names. On a two-sign Linear B form, embedded JA-RU sequences cannot establish a shared stem with standalone ja-ru. |
 | Greek | \*Ἴαρυς / \*Ἴαλος | weak | KN C(2) 911.4, DAMOS 842. DMic I 297 n. 1 citing Georgiev (Lexique, s.v.) and Landau (Namen 60, 219, 269) | Georgiev and Landau apud DMic | Rival: Georgiev restores \*Ἴαρυς (comparing Attic Ἴερυς) and Landau queries \*Ἴαλος from a geographical name. Mycenaean scribes spell ἱερός with initial i- (i-je-ro), leaving initial ja- unexplained for either Greek proposal. |
-| Egyptian | jrw | control | KN C(2) 911.4, DAMOS 842. PNM v6 s.v. jrw (attestations 67109337, 67114962) | Project ANE screening control | Unvocalized Egyptian feminine jrw matches only two consonants against disyllabic ja-ru. Two-syllable CV names generate frequent chance collisions across unrelated scripts, and the tested Semitic and Anatolian corpora yield no standalone vocalized cognate. |
+| Egyptian | jrw | control | KN C(2) 911.4, DAMOS 842. PNM v6 s.v. jrw (attestations 67109337, 67114962) | di Mino (corpus evaluation) | Unvocalized Egyptian feminine jrw agrees with disyllabic ja-ru only in two consonants. Two-syllable CV names often coincide by chance across unrelated scripts. |
 
 ## Attestations (DAMOS)
 
@@ -70,7 +70,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. ja-ru; Vol. I, p. 297; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. ja-ru; Vol. I, p. 297; apparatus: aegean |
 | linearb.xyz | Chadwick & Ventris 1973 |
 | Literature | DMic I:297; Killen 2024; Jiménez Delgado 2024:201; Salgarella 2022 |
 

@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # i-pe-ra-ta
@@ -40,8 +40,7 @@ Male personal name (Footnote only) · `𐀂𐀟𐀨𐀲`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Anatolian / Kassite context | Abi-Ra/ut(t)aš (E-bi-Ra-at-ta) | weak | Balkan 1954 p. 45 (List 1), citing Wiseman, The Alalakh Tablets pp. 126, 129. PY Jn 601.12, DAMOS 4688, hand 2 | Project test of Balkan 1954 List 1 entry | In List 1, Balkan (1954, 45) parses both elements of Abi-Ra/ut(t)aš as Luwian rather than Kassite, citing E-bi-Ra-at-ta for a private person at Alalakh alongside the fifth Kassite king and a ruler of Parga. Matching i-pe-ra-ta requires raising initial e-/a- to i- and lowering -bi- to -pe-, with no prosopographical basis to separate this Pylian a-ta-ra-si-jo smith from internal Greek compounds. |
-| Akkadian | Epir-Adad ({m}e-pir₂-{d}IŠKUR) | rejected | KAV 19 r 11'', ORACC P281791 (Aššur); MARV 2, 01 r vi 23, ORACC P282931 (Kār-Tukultī-Ninurta), Middle Assyrian | Project test of Middle Assyrian classifier hit (ORACC) | Two Middle Assyrian tablets record {m}e-pir₂-{d}IŠKUR and e-pir₂-10, a theophoric compound ending in closed -d (Adad). Aligning that name with i-pe-ra-ta forces e- to i-, shifts -ir- to -e-r-, and deletes final -d while devoicing the preceding stop. |
+| Anatolian / Kassite context | Abi-Ra/ut(t)aš (E-bi-Ra-at-ta) | weak | Balkan 1954 p. 45 (List 1), citing Wiseman, The Alalakh Tablets pp. 126, 129. PY Jn 601.12, DAMOS 4688, hand 2 | di Mino (corpus evaluation), on the Balkan 1954 List 1 entry | In List 1, Balkan (1954, 45) parses both elements of Abi-Ra/ut(t)aš as Luwian rather than Kassite, citing E-bi-Ra-at-ta for a private person at Alalakh alongside the fifth Kassite king and a ruler of Parga. Matching i-pe-ra-ta requires raising initial e-/a- to i- and lowering -bi- to -pe-, with no prosopographical basis to separate this Pylian a-ta-ra-si-jo smith from internal Greek compounds. |
 | Greek | ἱππηλάτα / \*Ἰφηλάτας | control | DMic I 282 n. 1, citing Čop, ŽAnt. 8 (1958) 258, Georgiev, Suppl. II s.v. and Ét. Myc. 57, Landau, Namen 58, 162, 183, 206, and Lejeune, Mém. I 301 n. 77; Killen 2024 p. 963; Nakassis 2013 p. 268 no. 297 | Čop, Georgiev, Landau, and Lejeune via DMic | Čop and Georgiev connect i-pe-ra-ta to Homeric ἱππηλάτα 'horse-driver', Landau proposes \*Ἰφ-ελάτας (cf. ἐλάω), and Lejeune suggests \*Ἱμπελά(σ)τας or a pre-Hellenic origin. Mycenaean i-pe- names such as i-pe-se-wa on PY Fr 1184.3 (DAMOS 4626, also hand 2) and i-pe-ta on KN Dl(1a) 949.B (DAMOS 877) reinforce an Aegean formation. |
 
 ## Pylos prosopography (Nakassis 2013)

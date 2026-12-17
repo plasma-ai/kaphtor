@@ -17,11 +17,11 @@ updated: 2026-12-13T14:02:17Z
 <!-- BEGIN kaphtor:summary -->
 | Field | Value |
 |---|---|
-| Active intact names | 180 |
-| Kinds | personal names 128, place names 43, divine names 10, uncertain names 3, ethnonyms 2 |
-| Greek certainty | No Greek etymology 86, Footnote only 56, Hedged Greek 27, Unhedged Greek 11 |
-| Standing | Candidate 113, Probable 53, Confirmed 14 |
-| Chief sites | Knossos 148, Pylos 24, Mycenae 5, Thebes 5, Eleusis 1 |
-| With compared forms | 180 |
+| Active intact names | 222 |
+| Kinds | personal names 141, place names 72, divine names 13, uncertain names 3, ethnonym 1 |
+| Greek certainty | No Greek etymology 109, Footnote only 58, Hedged Greek 31, Unhedged Greek 24 |
+| Standing | Candidate 134, Probable 62, Confirmed 26 |
+| Chief sites | Knossos 179, Pylos 34, Thebes 8, Mycenae 5, Eleusis 1 |
+| With compared forms | 206 |
 | With Linear A counterpart | 6 |
 <!-- END kaphtor:summary -->

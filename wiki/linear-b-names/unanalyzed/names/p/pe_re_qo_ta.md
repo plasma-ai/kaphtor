@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["PY", "KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:47Z
 ---
 
 # pe-re-qo-ta
@@ -57,7 +57,7 @@ Male personal name (Hedged Greek: Πείλε, Τήλεφος, Περεφόντα
 | Tablet series | An, Ce, En |
 | Administrative domains | landholding, livestock, personnel |
 | Scribal hands | H1, H124-B, H22 |
-| Tablets | KN Ce 50.2, PY En 659.5, PY An 192+$fr..12 |
+| Tablets | KN Ce 50.2, PY En 659.5, PY An 192+$fr.12 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

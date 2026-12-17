@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN", "PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # qo-ta
@@ -39,7 +39,7 @@ Female personal name (No Greek etymology) · `𐀦𐀲`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Linear B, Pylos | qo-ta-wo | control | PY Na 532, KN V 60.1a, Dl 7771.B, DAMOS 4831, 57, 2636. PY An 39 v.8, DAMOS 4329. DMic II 208. Killen 2024, 1021 | di Mino | qo-ta SA 7\[ at Pylos is a place. qo-ta-wo before VIR is a man. Keep KN qo-ta\[ and \]qo-ta separate from the Pylian place. |
+| Linear B, Pylos | qo-ta-wo | control | PY Na 532, KN V 60.1a, Dl 7771.B, DAMOS 4831, 57, 2636. PY An 39 v.8, DAMOS 4329. DMic II 208. Killen 2024, 1021 | di Mino | qo-ta SA 7\[ at Pylos is a place. qo-ta-wo before VIR is a man. KN qo-ta\[ and \]qo-ta are distinct from the Pylian place. |
 
 ## Attestations (DAMOS)
 

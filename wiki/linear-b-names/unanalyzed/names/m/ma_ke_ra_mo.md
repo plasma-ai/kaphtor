@@ -8,10 +8,10 @@ form: "ma-ke-ra-mo"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ma-ke-ra-mo
@@ -34,6 +34,13 @@ Male personal name (No Greek etymology).
 | Consonantal skeleton | `m-k-r-m` |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_rct\|Knossos Room of the Chariot Tablets]] |
 
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Linear B, Knossos | ma-ke-ra | candidate | KN Xd 154.2, DAMOS 147, hand 124 (ma-ke-ra-mo\[). KN V(4) 831.3, DAMOS 764, hand 203. DMic I 419. Killen 2024 p. 985 | di Mino | KN Xd 154 lists personal names (qa-ra-su-ti-jo\[, i-da-ra-ta) under ra-wa-ke-ṣị\[, with ma-ke-ra-mo\[ broken at right (Landau, Namen 79, 270 and Palmer, Interpr. 432 cited an earlier misreading ma-ka-re-mo\[). Intact Knossian man's name ma-ke-ra on KN V(4) 831.3 shares the exact three-sign opening ma-ke-ra-. |
+| Pre-Greek / Linear B, Knossos | da-ta-ra-mo / ki-sa-nu-mo / wi-je-mo | control | KN Xd 154.2, DAMOS 147. KN Dl(1a) 935.B, DAMOS 864; KN Da 1485, DAMOS 1331; KN As(1) 609.2 and Dv 1266.B, DAMOS 556, 1165 | di Mino | If ma-ke-ra-mo\[ is complete at the right break, its final -mo aligns with the productive Knossian Pre-Greek -mo anthroponymic series (including four-sign da-ta-ra-mo and ki-sa-nu-mo). The right break prevents confirming whether signs followed -mo. |
+
 ## Attestations (DAMOS)
 
 | Field | Value |
@@ -51,7 +58,9 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. ma-ke-ra-mo\[; Vol. I, p. 419 |
 | Killen 2024 | Glossary, p. 985 |
 | linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | DMic I, p. 419 (s.v. ma-ke-ra-mo\[); Killen 2024, p. 985 (s.v. ma-ke-ra-mo\[) |
 
 <!-- END kaphtor:record -->

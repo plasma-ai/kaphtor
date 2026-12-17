@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["MY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # to-ti-ja
@@ -39,7 +39,7 @@ Personal name (No Greek etymology) · `𐀵𐀴𐀊`.
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Hurrian onomastic context, Šušarrā | tu-di-ia | weak | MY Fo 101.3, DAMOS 5570. DMic II 371. Šemšara 2:99 apud Monti 2017, 415 s.v. Tutiya | di Mino | Tutiya? The normalized name gives -ti-ya. Initial o beside written u remains uncertain. |
-| Greek | Δωτία | held | MY Fo 101.3, DAMOS 5570. DMic II 371. Georgiev, Suppl. I s.v. apud DMic II 371 n. 1. Killen 2024, 1042 | Georgiev via Aura Jorro, di Mino on the dental | Georgiev proposes a feminine name. Initial to for do is difficult. DMic takes the oil recipient as female, Killen as male. |
+| Greek | Δωτία | held | MY Fo 101.3, DAMOS 5570. DMic II 371. Georgiev, Suppl. I s.v. apud DMic II 371 n. 1. Killen 2024, 1042 | Georgiev via Aura Jorro, di Mino on the dental | Georgiev proposes a feminine name. Initial to for do is difficult. Aura Jorro (DMic) takes the oil recipient as female, Killen as male. |
 
 ## Attestations (DAMOS)
 

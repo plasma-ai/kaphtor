@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/unanalyzed/names/m/ma_to_pu_ro
 title: "ma-to-pu-ro"
-desc: "Linear B place name at Pylos. Unanalyzed; No Greek etymology."
+desc: "Linear B place name at Pylos (Hedged Greek: Μάτρη, Μάτροπολος). Unanalyzed."
 tags: ["linear-b-names", "unanalyzed", "place-name"]
 kind: "lb_name"
 form: "ma-to-pu-ro"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
-greek_certainty: "none"
+greek_certainty: "hedged"
 substantive: false
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:45Z
 ---
 
 # ma-to-pu-ro
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Place name (No Greek etymology) · `𐀔𐀵𐀢𐀫`.
+Place name (Hedged Greek: Μάτρη, Μάτροπολος, Παλαίπολος, Πυλαίπολος) · `𐀔𐀵𐀢𐀫`.
 
 | Field | Value |
 |---|---|
@@ -30,7 +30,8 @@ Place name (No Greek etymology) · `𐀔𐀵𐀢𐀫`.
 | Linear B script | `𐀔𐀵𐀢𐀫` |
 | Language layer | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] |
 | Standing | Unanalyzed |
-| Greek certainty | No Greek etymology |
+| Greek certainty | Hedged Greek |
+| Greek candidates | Μάτρη, Μάτροπολος, Παλαίπολος, Πυλαίπολος, Πύλος, μάτρο, μήτηρ, μητρόπολις |
 | Consonantal skeleton | `m-t-p-r` |
 
 ## Attestations (DAMOS)

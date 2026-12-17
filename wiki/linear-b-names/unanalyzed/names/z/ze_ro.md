@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ze-ro
@@ -39,7 +39,6 @@ Male personal name (No Greek etymology) · `𐀽𐀫`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Karana, Hurrian onomastic context | zi-ru | weak | KN Da 5218, As &lt;4493&gt;.3, DAMOS 1709, 1559. DMic II 457. Sasson 1979, 12 apud Monti 2017, 397 s.v. Ziru | di Mino | Both vowels differ. A common z in transliteration cannot establish the consonant value. The flock at e-ko-so offers no link with Karana. |
 | Linear B, Knossos | te-jo | control | KN Da 5218, As &lt;4493&gt;.3, DAMOS 1709, 1559. DMic II 457. KN Dv 7617.B, DAMOS 2535. Killen 2024, 1036, 1054 | di Mino | Both precede e-ko-so. Da 5218 has OVIS:m 100. The second spelling ze-ro\[ on As &lt;4493&gt; lacks a secure ending. |
 
 ## Attestations (DAMOS)
@@ -51,7 +50,7 @@ Male personal name (No Greek etymology) · `𐀽𐀫`.
 | Tablet series | As, Da |
 | Administrative domains | livestock, personnel |
 | Scribal hands | H117 |
-| Tablets | KN As ‹4493›.3, KN Da 5218+6064+$fr..1 |
+| Tablets | KN As ‹4493›.3, KN Da 5218+6064+$fr.1 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

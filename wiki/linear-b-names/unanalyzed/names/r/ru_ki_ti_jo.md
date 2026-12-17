@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:49Z
 ---
 
 # ru-ki-ti-jo
@@ -43,7 +43,7 @@ Ethnonym (Hedged Greek) · `𐀬𐀑𐀴𐀍`.
 | Tablet series | C, E, E(2), Ga(2), Og, X, Xd |
 | Administrative domains | fragment unknown, landholding, livestock, spices aromatics, wool textile |
 | Scribal hands | H103, H124, H136, H201 |
-| Tablets | KN C 902.9, KN E(2) 668.1, KN E(2) 670.2, KN E 749+5532+$fr..3, KN Ga(2) 415.1, KN Og 833+959.7, KN Xd 168.2, KN X 37.1 |
+| Tablets | KN C 902.9, KN E(2) 668.1, KN E(2) 670.2, KN E 749+5532+$fr.3, KN Ga(2) 415.1, KN Og 833+959.7, KN Xd 168.2, KN X 37.1 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Knossos: *Kʷraisos. Aegean, Probable."
 tags: ["linear-b-names", "aegean", "personal-name", "place-name"]
 kind: "lb_name"
 form: "qa-ra-i-so"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "PROBABLE"
 greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # qa-ra-i-so
@@ -35,7 +35,7 @@ updated: 2026-12-13T14:34:21Z
 | Greek candidates | Πραισός, Βλαϊσός, Βλαιός, Κραϊσός, Παριστός, Πραϊσός |
 | Consonantal skeleton | `q-r-s` |
 | Root or stratum | Pre-Greek / Eteocretan toponymic stem \*Kʷrais- |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_ssos_sa_suffix\|Pre-Greek -ssos / -sa suffix]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_ssos_sa_suffix\|Aegean -ssos / -sa suffix]] |
 
 ## Note
 
@@ -53,7 +53,6 @@ Triply anchored by labiovelar q- ~ π- ~ Eteocretan φ-, plene -ra-i-, and Mycen
 | Eteocretan | φ̣ραισοι | candidate | Praisos 2 (PRA 2, IC III vi 2 line 2, 4th c. BCE). Guarducci, IC III 139–140. Duhoux 1982, 68–75. Davis 2026b, 88 | Duhoux and Davis | Inscribed at Praisos itself in the 4th century BCE, Eteocretan φ̣ραισοι (cited by Davis 2026b, 88 as Φραισο-) exhibits an aspirated labial φ- against Greek Πραισός and Linear B qa-ra-i-so. That three-way initial alternation (q- ~ π- ~ φ-) points directly to a non-Greek Cretan stop. |
 | Mycenaean Greek | qa-ra-si-jo | candidate | MY Au 657.6, DAMOS 5565 (cf. \[qa-\]ra-si-jo, MY Au 658.1). DMic II 186 (citing Chadwick, MT III 55; Ruijgh, Études 152). Killen 2024, 1017 | Chadwick and Ruijgh via DMic | Hand 62 at Mycenae lists qa-ra-si-jo VIR\[ on Au 657.6, which Chadwick and Ruijgh analyze as \*Kʷραίσιος (&gt;Πραίσιος), the -ios ethnic of qa-ra-i-so with unwritten diphthongal i. |
 | Greek | Βλαισός | control | DMic II 186 n. 1 (citing Palmer, BICS 2, 1955, 38; Georgiev, Ét. Myc. 53; Docs.² 576). Killen 2024, 1017 | Palmer and Georgiev via DMic | Rival: Greek nickname Βλαισός 'bandy-legged' (with \*gʷl- &gt; βλ-), kept as an alternative in Killen (2024, 1017). Although qa-ra-i-so can spell \*Gʷlaisos, βλαισός itself has no secure Indo-European etymology and lacks the local Cretan anchor of Πραισός and Eteocretan φ̣ραισοι. |
-| Ugaritic / Egyptian | krs / kꜣrs / prs | weak | KTU 4.631:13 (Watson, AuOr 11, 1993, 216); KTU 4.715:6 (Watson, AuOr 8, 1990, 124; AuOr 21, 2003, 247). PNM v6 attestations 67146306, 67146312 (Ilin-Tomich 2025) | Project comparison via Watson and PNM v6 | While Linear B q- can correspond to Near Eastern velar, uvular, or labial stops, none of these three-consonant skeletons accounts for the explicitly written medial -i- diphthong in qa-ra-i-so, which aligns directly with Cretan Πραισός and φ̣ραισοι. |
 
 ## Attestations (DAMOS)
 

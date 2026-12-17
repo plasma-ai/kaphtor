@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/unanalyzed/names/a/a_ma_no
 title: "a-ma-no"
-desc: "Linear B personal name at Knossos (Hedged Greek: ἀνωρ, ἄμα). Unanalyzed."
+desc: "Linear B male personal name at Knossos (Hedged Greek: ἀνωρ, ἄμα). Unanalyzed."
 tags: ["linear-b-names", "unanalyzed", "personal-name"]
 kind: "lb_name"
 form: "a-ma-no"
@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:40Z
 ---
 
 # a-ma-no
@@ -22,12 +22,12 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Personal name (Hedged Greek: ἀνωρ, ἄμα, Ἀμαδρόδες) · `𐀀𐀔𐀜`.
+Male personal name (Hedged Greek: ἀνωρ, ἄμα, Ἀμαδρόδες) · `𐀀𐀔𐀜`.
 
 | Field | Value |
 |---|---|
 | Kind | [[wiki/linear-b-names/guide/kinds/people\|Personal name]] |
-| Gender | Mixed |
+| Gender | Male |
 | Linear B script | `𐀀𐀔𐀜` |
 | Language layer | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] |
 | Standing | Unanalyzed |

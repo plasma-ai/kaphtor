@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["KN", "PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:47Z
 ---
 
 # pe-ko
@@ -45,7 +45,7 @@ Male personal name (Hedged Greek: περκνός, πέρκος) · `𐀟𐀒`.
 | Tablet series | Cn, Dc, Dv |
 | Administrative domains | livestock |
 | Scribal hands | H117, H42 |
-| Tablets | KN Dc 8080 (= 7067 bis).1, KN Dv 1621+5116.1, KN Dv 7098+7111+$frr..1, PY Cn 418+1471+$frr.(4).3, PY Cn 418+1471+$frr.(4).7 |
+| Tablets | KN Dc 8080 (= 7067 bis).1, KN Dv 1621+5116.1, KN Dv 7098+7111+$frr.1, PY Cn 418+1471+$frr.(4).3, PY Cn 418+1471+$frr.(4).7 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

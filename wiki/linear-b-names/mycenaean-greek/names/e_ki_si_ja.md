@@ -7,11 +7,11 @@ kind: "lb_name"
 form: "e-ki-si-ja"
 language_affiliation: "mycenaean_greek"
 confidence_tier: "PROBABLE"
-greek_certainty: "none"
+greek_certainty: "hedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # e-ki-si-ja
@@ -29,7 +29,8 @@ updated: 2026-12-13T14:34:21Z
 | Kind | [[wiki/linear-b-names/guide/kinds/peoples\|Ethnonym]] |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
 | Standing | Probable |
-| Greek certainty | No Greek etymology |
+| Greek certainty | Hedged Greek |
+| Greek candidates | Εξιος |
 | Consonantal skeleton | `k-s-y` |
 | Root or stratum | Cretan toponym e-ko-so + Greek feminine ethnic suffix -iā |
 
@@ -43,7 +44,6 @@ Productive Greek -iā ethnic derived from Cretan toponym e-ko-so (DMic I:213–2
 |---|---|---|---|---|---|
 | Aegean toponym in Mycenaean Greek context | e-ko-so | candidate | KN Dn 1092.1, F(1) 157.1 and Uf(3) 983.b, DAMOS 999, 149 and 900. KN Lc(1) 527.B, Ga(5) 1533 and Le 5629.2, DAMOS 483, 1366 and 1923. DMic I 213–214. Killen 2024 p. 952 | DMic and Killen on the Cretan place name | Regular Greek feminine ethnic in -iā derived from this Knossos toponym, which Aura Jorro (DMic I 214) and Killen (2024, 952) link to \*Eksos and later Ἄξος. Textile deliveries on Lc(1) 527.B and Le 5629.2 and aromatics on Ga(5) 1533 match the administrative profile of e-ko-so across forty-five Knossos tablets. |
 | Mycenaean Greek | e-ki-si-jo | control | KN Am(2) 821.2, Bo 985 and X 7569, DAMOS 754, 902 and 2496. DMic I 212–213. DMic Supl. 2020 p. 101 | DMic paradigm grouping | Masculine counterpart of the same Knossos ethnic, pairing e-ki-si-jo with e-ki-si-ja in the regular -ios/-iā alternation. On PY Cn 4.8 an identical spelling writes a distinct Pylos man's name. |
-| Akkadian | i-qi₂-še-ia | rejected | KAJ 012, ORACC P282027 o 6; KAJ 023, ORACC P282038 o 4 (Middle Assyrian Aššur, normalized Iqišeya, citation form Iqišu) | Project test of automated Middle Assyrian comparison | Middle Assyrian patronymic Iqišeya, a hypocoristic of Akkadian qiāšu 'to bestow', denotes a male individual rather than a place or ethnic. Derivation of e-ki-si-ja from the attested Cretan toponym e-ko-so with Greek feminine -iā rules out equating the Knossos derivative with an Akkadian anthroponym. |
 
 ## Attestations (DAMOS)
 

@@ -124,7 +124,7 @@ def _build_fixture_payload() -> tuple[dict, dict, list[dict]]:
             sites=["KN"],
             site_counts={"KN": 2},
             tablet_series=["Da"],
-            language_affiliation="pre_greek_minoan",
+            language_affiliation="aegean",
             affiliation_evidence="override_curated",
             confidence_tier="PROBABLE",
             provenance="override_curated",
@@ -147,7 +147,7 @@ def _build_fixture_payload() -> tuple[dict, dict, list[dict]]:
                 "la_affiliation": "semitic",
                 "la_sites": ["Zakros"],
             },
-            dmic_block={"lemma": "da-i-pi-ta", "volume": 1, "page": 150, "footnote_family_tags": ["pre_greek_minoan"]},
+            dmic_block={"lemma": "da-i-pi-ta", "volume": 1, "page": 150, "footnote_family_tags": ["aegean"]},
         ),
         _make_entry(
             "e-te-wo-ke-re-we-i-jo",
@@ -262,7 +262,7 @@ def _build_fixture_payload() -> tuple[dict, dict, list[dict]]:
         "authors": "di Mino",
         "overrides": {
             "a-ka": {
-                "language_affiliation": "pre_greek_minoan",
+                "language_affiliation": "aegean",
                 "confidence_tier": "PROBABLE",
                 "name_type": ["TN"],
                 "affiliation_evidence": "override_curated",
@@ -537,6 +537,11 @@ def test_validator_catches_leaks_and_drift():
     bad_obj["entries"].append("a-ka")
     assert _check_map(bad_obj, overrides)["required_entry_keys"] is False
 
+    # 7. compared_forms of the wrong type fails the check without stopping the validator
+    bad_type = copy.deepcopy(payload)
+    bad_type["entries"][1]["compared_forms"] = "foo"
+    assert _check_map(bad_type, overrides)["compared_forms"] is False
+
 
 @pytest.mark.unit
 def test_manifest_counts_must_match_the_data():
@@ -567,7 +572,9 @@ def test_shipped_cli_and_sql_smoke():
     pytest.importorskip("duckdb")
     done = _run_cmd(LB_QUERY, "onomasticon", "--category", "theonym", "--intact-only", "--stats", "--json")
     assert done.returncode == 0, done.stderr
-    assert json.loads(done.stdout)["total"] == 70
+    # 68 intact theonyms after reclassifying po-ti-ni-ja-we / po-ti-ni-ja-we-jo-jo -> uncertain_name (-2),
+    # adding DN to pa-ze (+1), and retiring unattested misspelling i-qe-a (for i-qe-ja, -1)
+    assert json.loads(done.stdout)["total"] == 68
 
     an = _run_cmd(LB_QUERY, "onomasticon-analyze", "e-te-wo-ke-re-we-i-jo", "--json")
     assert an.returncode == 0, an.stderr

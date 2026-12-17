@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["TI", "TH"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # a-do-we
@@ -39,8 +39,8 @@ Male personal name (No Greek etymology) · `𐀀𐀈𐀸`.
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Mycenaean Greek context | a-ḍọ-ẉẹ\[ | candidate | TH Z 842 and TI Z 24, DAMOS 5758, 5845. DMic I 27. Judson 2013 Appendix A p. 103. Killen 2024 p. 923 | Judson’s jar grouping, with DMic’s discussion of Palmer | The intact Theban inscription anchors the damaged Tiryns reading. A personal label is plausible. The earlier perfume interpretation was withdrawn by Palmer. Single-word jars provide little evidence for the bearer or the language. |
-| Mycenaean Greek context | \]ạ-do-we \[ | held | TI Z &lt;25&gt;, DAMOS 5846. Judson 2013 n. 131 and Appendix A p. 103 | Judson on disputed group membership | The uncertain signs and different fabric assignment CC/B versus WCα for the other jars weaken membership in the same group. Keep the third indexed document distinct from the two stronger witnesses. |
-| Alalakh IV | A-du-wa-ši | weak | ATmB 341.2:3. Niedorf 2008 pp. 487 and commentary to 341.2, Putini’s patronymic | Project comparison | The A-d-V-w opening is approximate. The final ši is explicit in Niedorf’s correction to the copy, and we does not match wa-ši. No parallel jar formula or semantic connection supports truncation. |
+| Mycenaean Greek context | \]ạ-do-we \[ | held | TI Z &lt;25&gt;, DAMOS 5846. Judson 2013 n. 131 and Appendix A p. 103 | Judson on disputed group membership | The uncertain signs and different fabric assignment CC/B versus WCα for the other jars weaken membership in the same group. This third document stands apart from the two stronger witnesses. |
+| Alalakh IV | A-du-wa-ši | weak | ATmB 341.2:3. Niedorf 2008 pp. 487 and commentary to 341.2, Putini’s patronymic | di Mino (corpus evaluation) | The A-d-V-w opening is approximate. The final ši is explicit in Niedorf’s correction to the copy, and we does not match wa-ši. No parallel jar formula or semantic connection supports truncation. |
 
 ## Attestations (DAMOS)
 

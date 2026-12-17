@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY", "KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:39Z
 ---
 
 # ko-pe-re-u
@@ -54,7 +54,7 @@ Male personal name (Unhedged Greek: Κοπρεύς, Αλτῆς, Κάσις, Κ�
 | Tablet series | Am(2), Es |
 | Administrative domains | landholding, personnel |
 | Scribal hands | H1, H11 |
-| Tablets | KN Am(2) 821+$frr..2, PY Es 646.1, PY Es 650+$fr..1 |
+| Tablets | KN Am(2) 821+$frr.2, PY Es 646.1, PY Es 650+$fr.1 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

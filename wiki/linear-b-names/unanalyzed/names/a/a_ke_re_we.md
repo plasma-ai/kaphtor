@@ -8,10 +8,10 @@ form: "a-ke-re-we"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # a-ke-re-we
@@ -32,6 +32,13 @@ Place name (No Greek etymology) · `𐀀𐀐𐀩𐀸`.
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `k-r-w` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Mycenaean Greek | a-ke-re-wa / \]a-ke-re-u\[ / a-ke-re-wi-ja | candidate | PY Un 1193.3, DAMOS 5017, hand 49. PY Cn 441.2–.3, DAMOS 4390, hand 1; PY Un 1482.4, DAMOS 5024, hand 22; PY Vn 20.8, DAMOS 5033, hand 25. DMic I 39–40, PDF 17–18; DMic Supl. 38, PDF 40; Killen 2024, 924 | Palmer, Ruijgh, Sainer, and Killen | On PY Un 1193.3, a-ke-re-we occupies the same toponym slot as wo-no-qe-we (l. 2) before collector genitive we-da-ne-wo, serving as the locative singular (/-ēwei/) of an -eus place name paired with a-ke-re-wa and ethnic a-ke-re-wi-ja (Killen, Minos 35–36, 2000–2001, 386 apud DMic Supl. 38; Killen 2024, 924 cites Xn 1482 where DAMOS 5024 classifies Un 1482). Parallel wo-no-qe-wa beside wo-no-qe-we confirms the Messenian -e-wa / -e-we alternation. |
+| Greek reconstruction | \*Ἀγρεῖς / \*Ἀκρεύς / Ἀγγελεῖς | speculative | PY Un 1193.3, DAMOS 5017. Georgiev, PP 20, 1965, 244; Ruijgh, Études 160 n. 326; Galiano, Acta Myc. II 215, 238, 254; Lejeune, Mém. I 143 n. 52 apud DMic I 39 nn. 1–4, PDF 17 | Georgiev, Ruijgh, and Galiano apud DMic | Under \]a-ke-re-u\[, scholars compare Aetolian Ἀγρεῖς (Georgiev 1965, 244), \*Ἀκρεύς (Ruijgh, Études 160 n. 326), or Attic deme Ἀγγελεῖς (Galiano, DMic I 39 nn. 1–3). Rival: Lejeune (Mém. I 143 n. 52) and Lindgren (People I 23) consider a masculine dative personal name on Un 1193.3. |
 
 ## Attestations (DAMOS)
 

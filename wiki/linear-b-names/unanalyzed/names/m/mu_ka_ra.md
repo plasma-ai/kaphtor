@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # mu-ka-ra
@@ -39,10 +39,10 @@ Personal name (Footnote only) · `𐀘𐀏𐀨`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Mycenaean Greek context | o-mu-ka-ra | candidate | KN Od 666 lat. sup., DAMOS 603. KN Pp 498.2, DAMOS 461. DMic I 460. DMic II 24. DMic Supl. 222. Killen 2024 pp. 991, 995 | Vandenabeele and Olivier (Idéogrammes 281), Melena (Studies 128, 132), and Killen on the Knossos wool edge entry | Recorded on the upper edge of Od 666 before LANA 3 N 2 P 2, this form matches mu-ka-ra on Pp 498.2 if initial o- stands apart as a particle or deficit sign. Killen (2024, p. 995) asks whether to divide the sequence as o mu-ka-ra. Both tablets come from Knossos, giving an internal parallel prior to any external search. |
+| Mycenaean Greek context | o-mu-ka-ra | candidate | KN Od 666 lat. sup., DAMOS 603. KN Pp 498.2, DAMOS 461. DMic I 460. DMic II 24. DMic Supl. 222. Killen 2024 pp. 991, 995 | Vandenabeele and Olivier (Idéogrammes 281), Melena (Studies 128, 132), and Killen on the Knossos wool edge entry | Recorded on the upper edge of Od 666 before LANA 3 N 2 P 2, this form matches mu-ka-ra on Pp 498.2 if initial o- stands apart as a particle or deficit sign. Killen (2024, p. 995) asks whether to divide the sequence as o mu-ka-ra. Both tablets come from Knossos, giving an internal parallel. |
 | Greek | Μυκάλη | control | Docs. 421 via DMic I 460 n. 1. KN Pp 498.2, DAMOS 461 | Ventris and Chadwick’s feminine Mukalā comparison via DMic | Reading ra as la yields a Greek feminine name Mukalā, whereas Pp 498.2 lists mu-ka-ra alongside the toponym pa-i-to and \*168\[, below e-ra / ta-ta-ro \*168 30\[ (DMic Supl. 222). Aura Jorro (DMic I 460 n. 1) rejects Mühlestein’s geographic identification with Μυκάλη and Gallavotti’s mukhla gloss. Gender and etymon both remain unresolved. |
-| Anatolian context | Mukkarra | weak | KUB 56.19 ii 29 (?), Hittite Personal Names 0.1 no. 1552. Trémouille 2014 section I no. 259 | Project comparison against the Hittite name catalogues | Unmarked gemination in Linear B allows mu-ka-ra to align with Mukkarra, yet both catalogues mark the sole attestation on KUB 56.19 ii 29 with a query. Neither catalogue prints a raw cuneiform spelling, grammatical analysis, or borrowing path to Crete. That single queried entry does not outweigh the Knossian parallel o-mu-ka-ra. |
-| Akkadian context, Neo-Assyrian | {1}⸢mu-ga⸣-ra | rejected | STT 406+ / SAA 12 091 line 27, ORACC P338720, Sultantepe (Huzirina) | Project chronological and epigraphic test of the ORACC match | Half-brackets mark mu-ga as damaged on a Neo-Assyrian votive donation from Sultantepe roughly six centuries after the Knossos tablets. No Late Bronze Age bridge connects this first-millennium Mesopotamian personal name to Linear B mu-ka-ra. |
+| Anatolian context | Mukkarra | weak | KUB 56.19 ii 29 (?), Hittite Personal Names 0.1 no. 1552. Trémouille 2014 section I no. 259 | di Mino (corpus evaluation), from the Hittite name catalogues | Unmarked gemination in Linear B allows mu-ka-ra to align with Mukkarra, yet both catalogues mark the sole attestation on KUB 56.19 ii 29 with a query. Neither catalogue prints a raw cuneiform spelling, grammatical analysis, or borrowing path to Crete. That single queried entry does not outweigh the Knossian parallel o-mu-ka-ra. |
+| Akkadian context, Neo-Assyrian | {1}⸢mu-ga⸣-ra | rejected | STT 406+ / SAA 12 091 line 27, ORACC P338720, Sultantepe (Huzirina) | di Mino (corpus evaluation), on the date and epigraphy of the ORACC name | Half-brackets mark mu-ga as damaged on a Neo-Assyrian votive donation from Sultantepe roughly six centuries after the Knossos tablets. No Late Bronze Age bridge connects this first-millennium Mesopotamian personal name to Linear B mu-ka-ra. |
 
 ## Attestations (DAMOS)
 

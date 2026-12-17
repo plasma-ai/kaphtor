@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:47Z
 ---
 
 # pa-ja
@@ -64,7 +64,7 @@ Read-only cross-link ([[wiki/linear-b-names/guide/linear_a_overlaps|all Linear A
 | Tablet series | Uf(1), V(3) |
 | Administrative domains | mixed accounting, vessels |
 | Scribal hands | H115, H124-R |
-| Tablets | KN Uf(1) 111+134+$fr..2, KN V(3) 503.2 |
+| Tablets | KN Uf(1) 111+134+$fr.2, KN V(3) 503.2 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

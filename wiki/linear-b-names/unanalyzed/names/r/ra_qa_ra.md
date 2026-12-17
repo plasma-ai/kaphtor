@@ -8,10 +8,10 @@ form: "ra-qa-ra"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ra-qa-ra
@@ -33,6 +33,13 @@ Male personal name (No Greek etymology) · `𐀨𐀣𐀨`.
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `r-q-r` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Linear B, Knossos | ra-qa-ra-to\[ | candidate | KN Xe 7437.3, DAMOS 2389 (Hand 103). KN Xf 8212, DAMOS 2913. DMic II 223; DMic Supl. 2020, 306. Killen 2024, 1023 | Killen 2024, 1023 | On fragmentary KN Xf 8212, ra-qa-ṛạ-to\[ survives, which Killen (2024, 1023) queries as a genitive of ra-qa-ra (pointing to a -t- or -nt- stem, or an Aegean -to suffix). On KN Xe 7437.3, Hand 103 writes ra-qa-ra \[ before a right break, leaving word class uncertain (Killen: 'Obscure, MN?'). |
+| Linear B, Knossos | di-qa-ra\[ / ta-qa-ra-te\[ | control | KN Xe 7437.3, DAMOS 2389. KN Ap(1) 628.2, DAMOS 573; KN Od(1) 524.2, DAMOS 480; KN V(3) 7512.2, DAMOS 2450. DMic I 177, II 223, 314 | di Mino | Two other Knossian textile-sector personal names contain the medial sequence -qa-ra- (di-qa-ra\[ on Ap(1) 628.2 and ta-qa-ra-te\[ on Od(1) 524.2 beside ta-qa-ra-ti on V(3) 7512.2). None carries an accepted Greek etymology, pointing to a recurrent Knossian onomastic sequence. |
 
 ## Attestations (DAMOS)
 

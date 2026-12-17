@@ -8,10 +8,10 @@ form: "te-re-no"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # te-re-no
@@ -32,6 +32,14 @@ Place name (No Greek etymology) · `𐀳𐀩𐀜`.
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `t-r-n` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Greek, Cretan hydronym | Θήρην | speculative | KN Fp(2) 363.1, DAMOS 344. Diodorus Siculus 5.72.3. Docs. 147. van Leuven, BICS 22 (1975), 204; Kadmos 18 (1979), 113 via DMic II 338 n. 1. Killen 2024, 1038 | Ventris and Chadwick, Docs. 147; van Leuven via DMic II 338 n. 1 | Van Leuven compares the Cretan river Θήρην near Knossos, where Diodorus Siculus (5.72.3) places a sanctuary (τόπον πλησίον τοῦ Θήρηνος ποταμοῦ, καθ᾿ ὃν νῦν ἱερόν), matching i-je-ro in line 2 of KN Fp(2) 363. While the n-stem genitive fits the religious oil context, a single tablet leaves syntactic role and vowel length undetermined. |
+| Greek proposal | τέρην | control | KN Fp(2) 363.1, DAMOS 344. KN Fh 340, DAMOS 321. Lejeune, Mém. II 86 n. 6, 302; Milani, Aevum 35 (1961), 174 n. 19; Gérard, Mentions 215 via DMic II 338 n. 2. Melena, Companion 3, 133 via DMic Supl. 2020, 349 s.v. te (\*04) II | Lejeune, Milani, Gérard and Melena via DMic | Rival: Lejeune, Milani, and Gérard parse te-re-no as genitive τέρενος 'fine, soft' qualifying OLE (via DMic II 338 n. 2), and Melena suggests that the adjunct 'te' before OLE on KN Fh 340 abbreviates the same adjective. This appellative analysis competes directly with the toponymic reading. |
+| Greek proposal | θρήνῳ / θρήνοις | rejected | KN Fp(2) 363.1, DAMOS 344. Doria, PP 15 (1960), 192; 16 (1961), 404; Avviamento 42 via DMic II 338 n. 2. Duhoux, Aspects 140; Guidi, Aevum 61 (1987), 70 via DMic II 338 n. 1 | Doria via DMic II 338 n. 2 | Doria proposed dative θρήνῳ or θρήνοις 'for a funeral lamentation rite', a reading Aura Jorro (DMic II 338 n. 2) rejects on contextual and semantic grounds. Duhoux and Guidi separately propose a man's name on the same tablet. |
 
 ## Attestations (DAMOS)
 

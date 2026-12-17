@@ -5,7 +5,7 @@ desc: "Women's names on the Knossos Ap textile personnel tablets (Baumbach 1983;
 tags: ["linear-b-names", "stratum"]
 kind: "lb_guide"
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:02:17Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # Knossos Ap textile women
@@ -23,7 +23,7 @@ Women's names on the Knossos Ap textile personnel tablets (Baumbach 1983; Firth 
 | Names | 60 |
 | Zero-Greek floor (`none`) | 30 (50.0%) |
 | Without body Greek (`none` + footnote) | 47 (78.3%) |
-| Layers | Unanalyzed 42, Aegean 10, Mycenaean Greek 7, Anatolian 1 |
+| Layers | Unanalyzed 37, Aegean 13, Mycenaean Greek 9, Anatolian 1 |
 
 ## Names in this stratum
 
@@ -37,10 +37,10 @@ Women's names on the Knossos Ap textile personnel tablets (Baumbach 1983; Firth 
 | [[wiki/linear-b-names/unanalyzed/names/d/da_te_ne_ja\|da-te-ne-ja]] | Δασ, Δασθένεια, Δατηνεία | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/d/di_qa_ra\|di-qa-ra]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/d/do_ti_ja\|do-ti-ja]] | Δώτιον, πεδίον, Δοτιά | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 28 |
-| [[wiki/linear-b-names/unanalyzed/names/d/du_sa_ni\|du-sa-ni]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 1 |
+| [[wiki/linear-b-names/aegean/names/du_sa_ni\|du-sa-ni]] | Knossian woman's personal name matching Linear A DU-SU-NI (KN Ap(1) 639.3) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/d/du_tu_wa\|du-tu-wa]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 1 |
-| [[wiki/linear-b-names/unanalyzed/names/e/e_ra_ja\|e-ra-ja]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | 5 |
-| [[wiki/linear-b-names/unanalyzed/names/e/e_ti_wa_ja\|e-ti-wa-ja]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | 1 |
+| [[wiki/linear-b-names/mycenaean-greek/names/e_ra_ja\|e-ra-ja]] | Greek feminine -iā ethnic of Cretan Pre-Greek toponym e-ra (KN Ap 639.5, Lc 528.B) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Footnote only | 5 |
+| [[wiki/linear-b-names/mycenaean-greek/names/e_ti_wa_ja\|e-ti-wa-ja]] | Greek feminine -iā ethnic/woman's name derived from Cretan e-ti-wa (cf. e-ti-wa-ja-qe) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Footnote only | 1 |
 | [[wiki/linear-b-names/aegean/names/i_du\|i-du]] | Pre-Greek/Minoan feminine -u stem anthroponym (KN Ap 639.7) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/i/i_ta_ja\|i-ta-ja]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | 2 |
 | [[wiki/linear-b-names/unanalyzed/names/i/i_ta_mo\|i-ta-mo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | 1 |
@@ -65,7 +65,7 @@ Women's names on the Knossos Ap textile personnel tablets (Baumbach 1983; Firth 
 | [[wiki/linear-b-names/mycenaean-greek/names/pu_wa\|pu-wa]] | Πύρρα, Πύρ, πυρρός | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | 2 |
 | [[wiki/linear-b-names/unanalyzed/names/p/pu_zo\|pu-zo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | 1 |
 | [[wiki/linear-b-names/mycenaean-greek/names/qa_mi_ja\|qa-mi-ja]] | Greek feminine -iā ethnic of Cretan toponym qa-mo (paired with masc. qa-mi-jo) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | No Greek etymology | 4 |
-| [[wiki/linear-b-names/unanalyzed/names/r/ri_jo_no\|ri-jo-no]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 28 |
+| [[wiki/linear-b-names/aegean/names/ri_jo_no\|ri-jo-no]] | Major central Cretan Pre-Greek toponym forming triad with ri-u-no and ri-\*65-no (28 KN occ., Wilson Group II) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | 28 |
 | [[wiki/linear-b-names/unanalyzed/names/r/ru_ta2_no\|ru-ta2-no]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/s/sa_ma_ti_ja\|sa-ma-ti-ja]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/s/sa_mi\|sa-mi]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 1 |
@@ -78,7 +78,7 @@ Women's names on the Knossos Ap textile personnel tablets (Baumbach 1983; Firth 
 | [[wiki/linear-b-names/unanalyzed/names/t/ti_no\|ti-no]] | θινός, θίς | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 2 |
 | [[wiki/linear-b-names/unanalyzed/names/t/ti_wa_ti_ja\|ti-wa-ti-ja]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/t/tu_ka_na\|tu-ka-na]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | 3 |
-| [[wiki/linear-b-names/unanalyzed/names/t/tu_ka_to\|tu-ka-to]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 1 |
+| [[wiki/linear-b-names/aegean/names/tu_ka_to\|tu-ka-to]] | Knossian Pre-Greek feminine -to (/-ō/) personal name completing the four-member Hand 103 cohort with a-nu-wa-to, o-sa-po-to, and sa-ti-qi-to (KN Ap(1) 639B.8) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/t/tu_ni_ja\|tu-ni-ja]] | Ἐλτυνία, Ελτυνία | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 23 |
 | [[wiki/linear-b-names/aegean/names/tu_star49_mi\|tu-\*49-mi]] | Knossian woman's personal name combining Linear A AB49 with the Cretan -mi series (KN Ap(1) 639B.7, DAMOS 582) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/t/tu_zo\|tu-zo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 2 |

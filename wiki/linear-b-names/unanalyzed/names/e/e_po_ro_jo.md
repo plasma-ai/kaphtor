@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN", "TH"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # e-po-ro-jo
@@ -38,8 +38,7 @@ Male personal name (No Greek etymology) · `𐀁𐀡𐀫𐀍`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Greek | \*Ἔμπορος | rejected | DMic I 229 n. 2, citing Ruijgh, Études p. 297 n. 33. Refuted by TH Uq 434.5, DAMOS 5914, DMic Supl. 2020 p. 107 and Killen 2024 p. 954 | Ruijgh via DMic, refuted by Aravantinos, Godart and Sacconi | Older studies took KN Ch 897 e-po-ro-jo as a thematic genitive in -oio from \*Emporos or Peruzzi's \*Ephoros (Minos 14, 1975, 166). Dative pa-ro e-po-ro-jo on TH Uq 434.5 rules out that genitive analysis; Aravantinos, Godart and Sacconi (Colloquium Romanum 25) and Killen (2024, 954) establish a nominative and dative stem in -oios/-oiōi. |
-| Anatolian? (lexicon index) | Epḫron | weak | LAMAN 0744, citing Laroche NH 234 (no cuneiform tablet locator in LAMAN) | Project test of automated LAMAN comparison | Epḫron is cited only from Laroche, NH 234, with no Bronze Age tablet, and the pairing takes -jo for a suffix, though TH Uq 434.5 shows that the ending belongs to the stem -oios. The final -n of Epḫron stays unexplained, and the pairing unsupported. |
+| Greek | \*Ἔμπορος | rejected | DMic I 229 n. 2, citing Ruijgh, Études p. 297 n. 33. Refuted by TH Uq 434.5, DAMOS 5914, DMic Supl. 2020 p. 107 and Killen 2024 p. 954 | Ruijgh via DMic, refuted by Aravantinos, Godart and Sacconi | Earlier scholars took KN Ch 897 e-po-ro-jo as a thematic genitive in -oio from \*Emporos or Peruzzi's \*Ephoros (Minos 14, 1975, 166). Dative pa-ro e-po-ro-jo on TH Uq 434.5 rules out that genitive analysis; Aravantinos, Godart and Sacconi (Colloquium Romanum 25) and Killen (2024, 954) establish a nominative and dative stem in -oios/-oiōi. |
 
 ## Attestations (DAMOS)
 

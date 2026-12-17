@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/unanalyzed/names/p/pa_zo_jo
 title: "pa-zo-jo"
-desc: "Linear B male personal name at Midea. Unanalyzed; No Greek etymology."
-tags: ["linear-b-names", "unanalyzed", "personal-name"]
+desc: "Linear B uncertain name at Midea. Unanalyzed; No Greek etymology."
+tags: ["linear-b-names", "unanalyzed", "uncertain-name"]
 kind: "lb_name"
 form: "pa-zo-jo"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["MI"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # pa-zo-jo
@@ -22,17 +22,23 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (No Greek etymology) · `𐀞𐀿𐀍`.
+Uncertain name (No Greek etymology) · `𐀞𐀿𐀍`.
 
 | Field | Value |
 |---|---|
-| Kind | [[wiki/linear-b-names/guide/kinds/people\|Personal name]] |
-| Gender | Male |
+| Kind | [[wiki/linear-b-names/guide/kinds/uncertain\|Uncertain name]] |
 | Linear B script | `𐀞𐀿𐀍` |
 | Language layer | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] |
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `p-z-y` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Mycenaean Greek / Pre-Greek phytonym | {pa}-zo / φάσκος / σφάκος | candidate | MI Wv 5.β, Wv 1.β, DAMOS 5674, 5672. Melena, Textos 76; Companion 3, 52 n. 62; Shelmerdine, Perfume Pylos 32; Jiménez Delgado, IF 118, 2013, 112; DMic Supl. 2020, 264 s.v. {pa}-zo; Beekes 2014 (Pre-Greek), no. 187 | Melena; Jiménez Delgado; Aura Jorro (DMic Supl. 2020) | On Midea nodule Wv 5 (α: OLE supra sigillum, β: pa-zo-jo), Aura Jorro (DMic Supl. 2020, 264) rejects Walberg's personal-name reading and classifies pa-zo-jo as the genitive singular of phytonym {pa}-zo—comparing φάσκος (Hsch.) and σφάκος (Thphr. HP 6.1.4) 'sage' (Salvia calycina) as an oil aromatic parallel to Pylian pa-ko-we (DMic II 76). Beekes (Pre-Greek 2014, no. 187; EDG 2010, 1428) tags σφάκος as Pre-Greek, while the -zo- spelling against pa-ko-we stays hedged ('Posiblemente') in DMic Supl. 2020. |
+| Linear B, Midea | pa-zo-jo (MN, gen.?) | held | MI Wv 5.β, DAMOS 5674. Walberg, Minos 31–32, 1996–1997, 133–134, pl. I; Killen 2024, 1005; DMic Supl. 2020, 264 n. 3 | Walberg; Killen 2024; contested by Aura Jorro | Rival: Walberg (1996–1997, 133–134) parsed pa-zo-jo as a masculine personal name in the thematic genitive -o-jo, a gloss retained tentatively by Killen (2024, 1005: 'MN, gen.?') despite Olivier's confirmation of OLE on face α and Melena's sage-oil proposal. Because Aura Jorro (DMic Supl. 2020) and Killen (2024) diverge on whether the word is an aromatic plant or an anthroponym, its onomastic status remains open. |
 
 ## Attestations (DAMOS)
 

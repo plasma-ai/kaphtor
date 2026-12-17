@@ -8,10 +8,10 @@ form: "si-qa"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # si-qa
@@ -32,6 +32,13 @@ Male personal name (No Greek etymology).
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `s-q` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Linear B, Knossos | si-za | held | KN Ai(3) 7745.1, DAMOS 2617 (Hand 204?). KN As(3) 1520 \[+\] 1526 A.6, DAMOS 1356. DMic II 295, 299. Killen 2024, 1032 | Aura Jorro, DMic II 295 | Aura Jorro prints si-q̣ạ with a dotted second sign (\]j̣ạ-to , si-q̣ạ \[ on DAMOS 2617) and cross-references si-za ('Cf. si-ẓạ', DMic II p. 295), a Knossian Pre-Greek -za man's name on As(3) 1520A.6. Graphic proximity between damaged qa and za renders the lemma epigraphically unstable. |
+| Linear B, Knossos | qi-ri-ja-to | control | KN Ai(3) 7745.1, DAMOS 2617. KN Ai(3) 5976.1, DAMOS 2092; KN B 822.1b, DAMOS 755; KN B(1) 988.a, DAMOS 905. KT V 5 via DMic II 205 s.v. qi-ri-ja-to | KT V 5 via DMic II 205 | Under qi-ri-ja-to ('bought', \*kʷriato), Aura Jorro (DMic II 205, citing KT V 5) notes the restoration qi-ri-\]ja-to? si-q̣ạ on KN Ai(3) 7745.1, placing the fragment in Hand 204's slave-purchase series beside Ai(3) 5976. Context supports a personal name without resolving its reading or affiliation. |
 
 ## Attestations (DAMOS)
 

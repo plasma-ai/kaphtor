@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # qi-qe-ro
@@ -40,8 +40,8 @@ Male personal name (No Greek etymology) · `𐀥𐀤𐀫`.
 |---|---|---|---|---|---|
 | Mycenaean Greek context | ki-ke-ro | control | KN As(2) 1519.8, DAMOS 1355. KN As(2) 1517.5, DAMOS 1353. DMic I 359. DMic II 205. Killen 2024 pp. 455, 974, 1021 | Expressive-reduplication grouping in Lejeune (Mém. I 285 n. 5; III 203) via DMic | Standing in the same Knossos As(2) personnel series—qi-qe-ro 1 on As(2) 1517.5 (Hand 102b) and ki-ke-ro VIR 1 on As(2) 1519.8 (Hand 101)—these two names share the Ci-Ce-ro template also seen in di-de-ro (KN Dv 1504.B, DAMOS 1343). Consistent choice of labiovelar q- in both syllables distinguishes qi-qe-ro phonologically from plain-velar ki-ke-ro. |
 | Greek | Τίτελος | control | Lejeune, Mém. III 204 and Georgiev, Suppl. I (Τί(τ)ελος) via DMic II 205 n. 1 | Georgiev and Lejeune via DMic | Mycenaean labiovelars before front vowels i and e regularly yield Greek dental τ-, producing \*Kʷikʷelos &gt; Τίτελος. Although unattested in later onomastics, this Greek reading respects both labiovelar signs directly. |
-| Anatolian context | Kikkilu | weak | HKM 99 obv. 10, Hittite Personal Names 0.1 no. 1125. Trémouille 2014 section I no. 188 (HKM 99 Ro 10) | Project phonological test of the Anatolian comparison | Both opening syllables of qi-qe-ro write q- while Hittite Kikkilu has plain velar k- and diverging vowels i-i-u against i-e-o. Because Hand 101 in the same Knossos As(2) series uses plain-velar ki-ke-ro alongside qi-qe-ro, double q- points toward a labiovelar or non-Greek contrast rather than a direct transcription of Kikkilu. |
-| Akkadian context, Middle Assyrian | ki-ir-ki-ru | weak | KAM 11, 004 rev. 15 and t.e. 22, ORACC P522663, Aššur | Project phonological test of ORACC Kirkiru | Middle Assyrian Kirkiru from Aššur diverges from qi-qe-ro in consonant series (plain k- against double q-), medial r, and vowels (i-i-u against i-e-o). A single Mesopotamian attestation supplies no contact route to Knossos. |
+| Anatolian context | Kikkilu | weak | HKM 99 obv. 10, Hittite Personal Names 0.1 no. 1125. Trémouille 2014 section I no. 188 (HKM 99 Ro 10) | di Mino (corpus evaluation), on the Anatolian comparison | Both opening syllables of qi-qe-ro write q- while Hittite Kikkilu has plain velar k- and diverging vowels i-i-u against i-e-o. Because Hand 101 in the same Knossos As(2) series uses plain-velar ki-ke-ro alongside qi-qe-ro, double q- points toward a labiovelar or non-Greek contrast rather than a direct transcription of Kikkilu. |
+| Akkadian context, Middle Assyrian | ki-ir-ki-ru | weak | KAM 11, 004 rev. 15 and t.e. 22, ORACC P522663, Aššur | di Mino (corpus evaluation), from ORACC | Middle Assyrian Kirkiru from Aššur diverges from qi-qe-ro in consonant series (plain k- against double q-), medial r, and vowels (i-i-u against i-e-o). A single Mesopotamian attestation supplies no contact route to Knossos. |
 
 ## Attestations (DAMOS)
 

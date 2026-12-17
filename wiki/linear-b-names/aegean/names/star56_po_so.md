@@ -5,13 +5,13 @@ desc: "Linear B female personal name at Knossos: Knossian woman's personal name 
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "*56-po-so"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
 greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # *56-po-so
@@ -45,7 +45,6 @@ Attested on Hand 103's non-Greek-heavy weaver roster Ln 1568 with Linear A AB56 
 |---|---|---|---|---|---|
 | Linear B, Thebes | \*56-pu-so | candidate | KN Ln 1568.1b, DAMOS 1395. TH Wu 45.β, DAMOS 5483. DMic II 472. Piteros, Olivier, and Melena, BCH 114 (1990), 156. Killen 2024, 1055 | Piteros, Olivier, and Melena 1990, 156 | Piteros, Olivier and Melena (1990, 156) compare this Knossian textile weaver's name—classed as a woman's name in DMic II 472 and Judson (2020, 267), queried wN? MN? in Killen (2024, 1055)—with Theban man's name \*56-pu-so. Both share \*56- and -so with an o/u vowel alternation familiar from Aegean non-Greek names; those editors reject connecting -pu-so to Greek \*pursos (&gt; pu-wo). |
 | Linear B, Pylos | pa-pu-so | held | KN Ln 1568.1b, DAMOS 1395. PY Jn(1) 415.4, DAMOS 4685. Melena 1987, 211, 215, 231. DMic II 472 s.v. \*56-pu-so n. 1. Killen 2024, 1055 | Melena 1987, 211, 215, 231; Killen 2024, 1055 | Under \*56 = pa₃ (Judson 2020, 113–122), \*56-po-so (pa₃-po-so) and \*56-pu-so (pa₃-pu-so) align with Pylian smith pa-pu-so as Pre-Hellenic variants (Melena 1987, 215, 231). Medial po beside pu and the split between a Knossian textile list and mainland men leave direct identity unconfirmed. |
-| Amorite | PA-PU-ZI | weak | KN Ln 1568.1b, DAMOS 1395. ARM XIII 1 iii 14. Gelb 1980 (AS 21), no. 5153, s.v. PAPUZ-I | di Mino | ARM XIII 1 iii 14 has the personal name PA-PU-ZI (papuzi), offering a rough p-p-s/z skeleton under \*56 = pa₃. Divergent medial and final vowels, together with the closer Aegean triad \*56-po-so, \*56-pu-so and pa-pu-so, weigh against a Semitic derivation. |
 
 ## Attestations (DAMOS)
 

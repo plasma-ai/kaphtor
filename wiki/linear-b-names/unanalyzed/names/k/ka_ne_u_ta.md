@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # ka-ne-u-ta
@@ -35,15 +35,14 @@ Male personal name (Footnote only) · `𐀏𐀚𐀄𐀲`.
 | Greek candidates | Καινεώς |
 | Consonantal skeleton | `k-n-t` |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]] |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_ta_anthroponym\|Pre-Greek -ta anthroponyms]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_ta_anthroponym\|Aegean -ta anthroponyms]] |
 
 ## Compared forms
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Greek | Καινεύς | speculative | KN Da 1350.B, X 7559, DAMOS 1241, 2489. Il. 1.264; DMic I 314 n. 1 (citing Milani, RIL 103, 1969, 642; Docs.² 550); Killen 2024, 967 | Milani, RIL 103, 1969, 642 via DMic I 314 n. 1 | Rival: Milani (RIL 103, 1969, 642, via DMic I 314 n. 1; misread Καινεώς in OCR) compares Lapith king Καινεύς (Il. 1.264). Although Linear B ka- can represent Kai-, no Greek derivative \*Kaineutās occurs beside Καινεύς, and Killen (2024, 967) leaves ka-ne-u-ta unglossed. |
+| Greek | Καινεύς | speculative | KN Da 1350.B, X 7559, DAMOS 1241, 2489. Il. 1.264; DMic I 314 n. 1 (citing Milani, RIL 103, 1969, 642; Docs.² 550); Killen 2024, 967 | Milani, RIL 103, 1969, 642 via DMic I 314 n. 1 | Rival: Milani (RIL 103, 1969, 642, via DMic I 314 n. 1) compares Lapith king Καινεύς (Il. 1.264). Although Linear B ka- can represent Kai-, no Greek derivative \*Kaineutās occurs beside Καινεύς, and Killen (2024, 967) leaves ka-ne-u-ta unglossed. |
 | Linear B, Thebes and Pylos | ka-ne-jo / ka-ne-ja | control | KN Da 1350.B, DAMOS 1241; TH Fq 254.3, DAMOS 5252; PY Ub(1) 1318.2, DAMOS 4999. DMic I 314; DMic Supl. 2020, 148; Killen 2024, 967; Jiménez Delgado 2024, 444 | Jiménez Delgado 2024, 444; collation by di Mino | Pylian adjective ka-ne-ja (\*κάνειος 'of wicker, reed') and Theban dative ka-ne-jo (a probable man's name on TH Fq 254.3, DMic Supl. 2020, 148) share opening ka-ne-. Neither parallels the -u-ta ending, which Jiménez Delgado (2024, 444) groups inside the Knossian Pre-Greek masculine -ta anthroponyms. |
-| Amorite onomastic context | ka-nu-ti-im (Kanutim) | weak | KN Da 1350.B, DAMOS 1241. R 58:9–10 apud de Boer 2014, 401; cf. Phoenician-Punic KNT, Benz 1972, 333; Krahmalkov 2000, 237; Ugaritic ḏqnt, Watson 1995, 229 | Project comparison | Old Babylonian patronymic DUMU ka-nu-ti-im (Mananâ period, de Boer 2014, 401) and Punic KNT (meaning uncertain, Krahmalkov 2000, 237) share K-N-T consonants, while Ugaritic ḏqnt (Watson 1995, 229) adds initial ḏ-. None matches medial -e-u- in ka-ne-u-ta or bridges the chronological gap to Knossos. |
 
 ## Attestations (DAMOS)
 

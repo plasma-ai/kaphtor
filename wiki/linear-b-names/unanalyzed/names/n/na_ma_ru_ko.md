@@ -8,10 +8,10 @@ form: "na-ma-ru-ko"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:46Z
 ---
 
 # na-ma-ru-ko
@@ -34,6 +34,15 @@ Male personal name (No Greek etymology) · `𐀙𐀔𐀬𐀒`.
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `n-m-r-k` |
 | Strata | [[wiki/linear-b-names/guide/strata/py_cn\|Pylos Cn livestock]] |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Akkadian, Middle Assyrian archive | nam-ru | weak | PY Cn 1287.3, CAPf 1. Killen 2024, 991. Nakassis 2013 no. 517. KAJ 099 top edge 25 (ORACC P282113), IGI nam-ru | di Mino | The index normalises the witness as Namru under Nawru. Writing /mr/ as ma-ru would require justification. Final -ko remains unexplained. |
+| Ebla, personal name | na-ma | held | PY Cn 1287.3, CAPf 1. Killen 2024, 991. Nakassis 2013 no. 517. ARET 15 0025 rev. ii 12 (EbDA tablet 2895, word 193856) | di Mino | A whole name at Ebla, many centuries earlier. Its use as a first member at Pylos would require evidence for a compound. |
+| Linear A | NA-MA-MA-TI-TI-\*319 | control | PY Cn 1287.3, CAPf 1. Killen 2024, 991. Nakassis 2013 no. 517. HT Zd 155. Cf. HT Zd 157. GORILA IV 130–131 | di Mino | The proposed NA-MA division depends on the parallel ending on HT Zd 157. The undivided sequence cannot independently establish a Semitic first member at Pylos. |
+| Linear B | ru-ko | control | PY Cn 1287.3, CAPf 1. Killen 2024, 991. Nakassis 2013 no. 517. PY Pn 30.4. Cf. Nonnvlla spes ivventvtis, PDF p. 172, table s.v. na-ma-ru-ko | di Mino | An independent Pylian name supplies the last two signs. A compound division na-ma \| ru-ko remains open. |
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -62,7 +71,9 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. na-ma-ru-ko; Vol. I, p. 463 |
 | Killen 2024 | Glossary, p. 991 |
 | Nakassis 2013 | #517, p. 317, certain |
+| Literature | DMic I, p. 463 (s.v. na-ma-ru-ko); Killen 2024 Glossary, p. 991 (s.v. na-ma-ru-ko); Nakassis 2013, p. 317 (No. 517) |
 
 <!-- END kaphtor:record -->

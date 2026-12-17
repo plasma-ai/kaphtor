@@ -8,10 +8,10 @@ form: "*47-da"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "footnote_only"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:51Z
 ---
 
 # *47-da
@@ -34,6 +34,14 @@ Place name (Footnote only).
 | Consonantal skeleton | `\*47-d` |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_rct\|Knossos Room of the Chariot Tablets]] |
 | Undeciphered signs | \*47 ([[wiki/linear-b-names/guide/undeciphered_signs\|all undeciphered-sign names]]) |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Linear B | \*47-da-de | candidate | KN Xd 100.1, DAMOS 96. KN Fp(1) 1.9, DAMOS 1; cf. \]\*4̣7̣-ḍạ-ḍẹ\[ KN X 9186, DAMOS 3486. DMic II 467; DMic Supl. 2020, 415; Killen 2024, 1055; Judson 2020, 136–138 | DMic; DMic Supl.; Killen; Judson | Allative counterpart in -de on KN Fp(1) 1.9 (Killen 2024, 1055 misprints PY 317 = Fp 1 for KN) securing \]\*47-da on KN Xd 100 (hand 124) as the base toponym, complete at left despite the break. Parallels Knossian \*47-so-de (KN Fh 351, DAMOS 332) and \*47-ku-to-de (KN Fp(1) 13.1, DAMOS 13). |
+| Linear B | i-da-i-jo | weak | KN K(1) 875.4, DAMOS 806; PY An 661.2, DAMOS 4356; TH Of 28.2, DAMOS 5427. DMic Supl. 2020, 415, citing Melena, Structure 22; Judson 2020, 136–138 | Melena via DMic Supl. | Melena proposed \*47 = i₂ to compare Mount Ida (Ἴδα, cf. i-da-i-jo). No Linear B spelling alternation pairs \*47-da with i-da, and Judson (2020, 136–138) keeps \*47 completely undeciphered. |
+| Greek | δάρδασδε | rejected | KN Fp(1) 1.9, DAMOS 1; KN Xd 100.1, DAMOS 96. DMic Supl. 2020, 415, citing Janda 1988 and Hesychius s.v. δάρδα | Janda via DMic Supl. | Rival: Janda read \*47-da-de as δάρδασδε via Hesychius δάρδα· μέλισσα 'bee'. Aura Jorro (DMic Supl. 2020, 415) notes that Latte edits Hesychius as μόλυσμα 'stain' rather than μέλισσα, and a CVC value dar is incompatible with the Linear B CV syllabary. |
 
 ## Attestations (DAMOS)
 

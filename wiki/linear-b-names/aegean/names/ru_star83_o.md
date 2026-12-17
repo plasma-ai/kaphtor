@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Pylos: Non-Greek personal name containing 
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "ru-*83-o"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
 greek_certainty: "footnote_only"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # ru-*83-o
@@ -73,7 +73,7 @@ Carries undeciphered sign \*83 (Judson 2020:287); DMic Supl. 2020:323 deletes Eo
 | Tablet series | En |
 | Administrative domains | landholding |
 | Scribal hands | H1 |
-| Tablets | PY En 74+$frr..1, PY En 74+$frr..2 |
+| Tablets | PY En 74+$frr.1, PY En 74+$frr.2 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 
@@ -81,7 +81,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. ru-\*83-o; Vol. II, p. 272; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. ru-\*83-o; Vol. II, p. 272; apparatus: aegean |
 | DMic Supl. 2020 | s.v. ru-\*83-o; p. 323; modification |
 | Killen 2024 | Glossary, p. 1028 |
 | Nakassis 2013 | #769, p. 371, certain |

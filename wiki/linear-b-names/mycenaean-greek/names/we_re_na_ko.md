@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: true
 sites: ["TH"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # we-re-na-ko
@@ -37,7 +37,7 @@ updated: 2026-12-13T14:34:21Z
 
 ## Note
 
-Post-1993 Thebes personal name recovered via Killen 2024:1049 and Džukeska 2024:409.
+Post-1993 Thebes personal name, given in Killen 2024:1049 and Džukeska 2024:409.
 
 ## Rival readings
 

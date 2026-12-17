@@ -8,10 +8,10 @@ form: "wa-ra-ki-no"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # wa-ra-ki-no
@@ -34,6 +34,14 @@ Male personal name (No Greek etymology) · `𐀷𐀨𐀑𐀜`.
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `w-r-k-n` |
 | Strata | [[wiki/linear-b-names/guide/strata/py_an\|Pylos An personnel]] |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Old Babylonian archive | Warakki | weak | PY An 615.15, VIR 1. DMic II 407. Killen 2024, 1047. Nakassis 2013 no. 908. OECT 13, 036 obv. ii 1′ (ORACC P385565), {m}IR₃-ra-ki | di Mino | The index gives Warakki under Warakku. The opening is logographic. Taking -no as a Greek addition would require independent evidence, as would transmission from this earlier archive. |
+| Linear B | wa-ra-ko-no | control | PY An 615.15, VIR 1. DMic II 407. Killen 2024, 1047. Nakassis 2013 no. 908. PY Jn 845.12, Nakassis 2013 no. 909. Cf. Georgiev, Suppl. II and Landau, Namen 145, 182, apud DMic II 407 | di Mino | One vowel distinguishes the personnel entry from the smith. Nothing in either record links their bearers. Georgiev compares Greek ῥάχις for wa-ra-ki-no. |
+| Cilician royal name | Warika | held | PY An 615.15, VIR 1. DMic II 407. Killen 2024, 1047. Nakassis 2013 no. 908. Beckman, Bryce and Cline 2011, The Ahhiyawa Texts, AhT 28, 265 | di Mino | The eighth-century king of Que is too late to establish a Bronze Age source. Warika also has -ri-ka where the Pylos tablets have -ra-ki-no. |
 
 ## Pylos prosopography (Nakassis 2013)
 

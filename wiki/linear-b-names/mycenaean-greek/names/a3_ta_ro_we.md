@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY", "KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:39Z
 ---
 
 # a3-ta-ro-we
@@ -57,7 +57,7 @@ Male personal name (Unhedged Greek: Αἰθαλόεις) · `𐁁𐀲𐀫𐀸`.
 | Tablet series | Cn, Da |
 | Administrative domains | livestock |
 | Scribal hands | H1, H117 |
-| Tablets | KN Da 1221+8200.2, PY Cn 285+$frr..2, PY Cn 328+$fr..15 |
+| Tablets | KN Da 1221+8200.2, PY Cn 285+$frr.2, PY Cn 328+$fr.15 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

@@ -8,10 +8,10 @@ form: "me-na-wa-te"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # me-na-wa-te
@@ -32,6 +32,14 @@ Male personal name (No Greek etymology).
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `m-n-w-t` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Linear B, Knossos | me-na / me-nu-wa | control | KN X 5723, DAMOS 1964 (written me-na-wa-te\[). KN E 842.3, DAMOS 775; KN Fs 3.B, DAMOS 3 (me-na); KN Sc 238, DAMOS 225; KN V(2) 60.3, DAMOS 57 (me-nu-wa). DMic I 435–437; DMic Supl. 2020, 213; Killen 2024, 987 | di Mino | Internal Knossian comparanda in me-n-; Godart (Atti Roma 601; SMEA 8, 1969, 42, 44) read me-na-wa-te\[ as a masculine dative personal name when 5723 was still classed in Fh, but KT VI and DMic Supl. 2020 (213) list it as contextless X 5723 and Killen (2024, 987) marks it 'Obscure' with an open right break. |
+| Greek | Μεν- / -αϝατ- | weak | KN X 5723, DAMOS 1964. Cf. Linear B me-ne-u, me-ri-wa-ta, a₃-ki-wa-ta, ko-ne-wa-ta; DMic I 435; Killen 2024, 987 | di Mino | Right-broken me-na-wa-te\[ fits a Greek consonant-stem dative in -tei or a longer stem (-te-u, -te-jo, -te-re), yet no Greek compound \*Menāwātēs is attested and no tablet context survives. |
+| Luwian / Anatolian | Tarḫu(nta)manawa | weak | KN X 5723, DAMOS 1964. LAMAN 3875, 4148 (Laroche NH 1259, D10-manawa / Tarḫu(nta)manawa) | di Mino | Shares a three-syllable sequence comparable to me-na-wa- (with e/a vowel shift), yet leaves the following -te\[ unexplained and lacks syntactic context on the broken X 5723 fragment. |
 
 ## Attestations (DAMOS)
 

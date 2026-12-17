@@ -8,10 +8,10 @@ form: "su-se"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # su-se
@@ -35,6 +35,14 @@ Male personal name (No Greek etymology) · `𐀱𐀮`.
 | Consonantal skeleton | `s-s` |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]] |
 
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Linear B, Knossos | wi-ra-ne / i-ke-se | control | KN Da 5192 + 5572 + fr., DAMOS 1694; KN Da 5193, DAMOS 1695; KN Vc(2) 143, DAMOS 137; KN Sc(3) 258, DAMOS 245. DMic II 306 n. 1 (citing Risch, Tractata Myc. 290). Killen 2024, 1033 | Risch via DMic; collation by di Mino | Hand 117 records su-se , / ra-to OVIS:m 100 on KN Da 5192, adjacent to Hand 117's wi-ra-ne on Da 5193 (and parallel to Knossian -se names i-ke-se and i-ka-se). Risch (Tractata Myc. 290 apud DMic II 306 n. 1) classes su-se among Mycenaean personal names in -e, and neither Aura Jorro (DMic II 306) nor Killen (2024, 1033) offers a Greek etymology. |
+| Ugarit / Assyrian personal names | {m}su-su / {1}su-si-i | weak | KN Da 5192, DAMOS 1694. RS 19.42:34, ORACC P503767.34 ({m}su-su {iri}a-ki-yu); SAA 6 31, ORACC P337149.61 ({1}su-si-i); cf. KTU 4.75 iii 9 (ss, syllabic sà-as-si, su-su, Watson, AuOr 8, 1990, 122); ARET 4 6 v.3,13, EbDA word 70039 (šu-še₃) | di Mino | RS 19.42 at Ugarit lists masculine {m}su-su (a man from Acco), ARET 4 6 at Ebla has šu-še₃, and SAA 6 31 has Neo-Assyrian {1}su-si-i. Reduplicated two-sibilant s-u-s-V names arise independently as Lallnamen or short forms across Near Eastern corpora and do not account for the Knossian -e ending. |
+| Anatolian / Mari toponym | Šusa / Susâ | control | KN Da 5192, DAMOS 1694. LAMAN no. 3839 (Šusa); ARM 26/2, 549 (Susâ, su-sa-u{ki}); FM 5, 280 (Suse) | di Mino | Anatolian Šusa and Mari Susâ/Suse are place names rather than personal names, so a shared short s-u-s- sequence gives no ground for equating them with a personal name. |
+
 ## Attestations (DAMOS)
 
 | Field | Value |
@@ -44,7 +52,7 @@ Male personal name (No Greek etymology) · `𐀱𐀮`.
 | Tablet series | Da |
 | Administrative domains | livestock |
 | Scribal hands | H117 |
-| Tablets | KN Da 5192+5572+$fr..1 |
+| Tablets | KN Da 5192+5572+$fr.1 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:41Z
 ---
 
 # de-u-ki-jo
@@ -50,7 +50,10 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. de-u-ki-jo; Vol. I, p. 168 |
+| DMic Supl. 2020 | s.v. de-u-ki-jo; p. 81; modification |
 | Killen 2024 | Glossary, p. 945 |
 | linearb.xyz | month name (deukios) |
+| Literature | DMic Supl. 2020, p. 81; DMic I, pp. 168–169; Killen 2024, p. 945; V&C 1956, p. 417 |
 
 <!-- END kaphtor:record -->

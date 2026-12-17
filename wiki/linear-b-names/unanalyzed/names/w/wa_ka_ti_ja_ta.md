@@ -8,10 +8,10 @@ form: "wa-ka-ti-ja-ta"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # wa-ka-ti-ja-ta
@@ -34,6 +34,14 @@ Male personal name (No Greek etymology) · `𐀷𐀏𐀴𐀊𐀲`.
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `w-k-t-y-t` |
 | Strata | [[wiki/linear-b-names/guide/strata/py_an\|Pylos An personnel]] |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Linear B, Pylos | wa-ka-ta | control | PY An 656.4, DAMOS 4354, Hand 1; PTT3 39–40. PY Jn 658.7 (wa-ka-ta), DAMOS 4690; PY Jn 725.5 (wa-tu-ta), DAMOS 4694. Lang, Hesperia 35 (1966), 408; Hiller, SMEA 15 (1972), 66 n. 41; DMic II 399; Killen 2024, 717–718, 1046 | Lang, Hiller, Aura Jorro, and Killen | Pylian smith name wa-ka-ta on PY Jn 658.7 shares the opening wa-ka-t-, but corresponds prosopographically to wa-tu-ta (\*Wastutās) on PY Jn 725.5, establishing a scribal error in one of the two spellings (Killen 2024, 717–718). Accordingly, wa-ka-ta provides no independent support for a wa-ka-t- root in wa-ka-ti-ja-ta. |
+| Greek reconstruction | \*Ϝαχατιᾶτᾱ(ς) | weak | PY An 656.4, DAMOS 4354. Georgiev, Suppl. II s.v. via DMic II 399 n. 1; Killen 2024, 1046 | Georgiev via DMic | Georgiev (Suppl. II s.v., via DMic II 399 n. 1) proposes \*Ϝαχατιᾶτᾱ(ς) with the productive Mycenaean Greek -iātās ethnic suffix. Because no Greek stem \*wakhat- or \*wakat- is attested, Killen (2024, 1046) enters no Greek etymon. |
+| Linear B, Pylos | ke-ki-de / me-ta-pi-jo | control | PY An 656.4, DAMOS 4354. PY An 654.3 (me-ta-pi-jo , ke-ki-de), DAMOS 4353; An 656.13 (a-pu₂-ka-ne , ke-ki-de), DAMOS 4354. Palmer, Interpr. 153, 158; DMic II 399; Nakassis 2013, 398 no. 900; Killen 2024, 1046 | Palmer, Killen, and Nakassis | Parallel o-ka lines have plural ethnics directly before ke-ki-de, favoring Palmer, Lejeune, and Killen's analysis of wa-ka-ti-ja-ta as a masculine nominative plural ethnic (-iātai) modifying ke-ki-de. Rival: Ruijgh (Études 197), Chadwick (Minos 14, 1975, 49), and Nakassis (2013, 398 no. 900) allow a personal name for the final officer of wa-pa-ro's unit. |
 
 ## Pylos prosopography (Nakassis 2013)
 

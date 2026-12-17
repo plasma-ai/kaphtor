@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # te-ro-ri-jo
@@ -38,7 +38,7 @@ Male personal name (No Greek etymology) · `𐀳𐀫𐀪𐀍`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Undetermined | ṯrry | weak | DULAT 920 (II), KTU 4.85:9 | Project comparison | The ending -i-jo can supply the final glide independently. Neither the donor vowels nor a contact route are secure. |
+| Undetermined | ṯrry | weak | DULAT 920 (II), KTU 4.85:9 | di Mino (corpus evaluation) | The ending -i-jo can supply the final glide independently. Neither the donor vowels nor a contact route are secure. |
 
 ## Attestations (DAMOS)
 

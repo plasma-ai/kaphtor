@@ -8,10 +8,10 @@ form: "i-pe-ta"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # i-pe-ta
@@ -33,6 +33,13 @@ Male personal name (No Greek etymology) · `𐀂𐀟𐀲`.
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `p-t` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Linear B, Pylos | i-pe-ra-ta / i-pe-se-wa | control | KN Dl(1a) 949+7145+7660.B, DAMOS 877 (Hand 118). PY Jn 601.12, DAMOS 4688 (i-pe-ra-ta); PY Fr 1184.3, DAMOS 4626 (i-pe-se-wa); PY Tn 316 v.6, DAMOS 4985 (i-pe-me-de-ja). DMic I 282–283; Killen 2024, 963 | di Mino | Establishes a cross-site Aegean i-pe- onomastic group whose labial p blocks direct derivation from Mycenaean i-qo (\*hikkʷos, 'horse') in the absence of a second labiovelar triggering dissimilation. |
+| Greek | \*Ἰφίτᾱς | speculative | KN Dl(1a) 949+7145+7660.B, DAMOS 877. Cf. Greek ἶφι, Homeric Ἴφιτος (Il. 2.518+); Landau, Namen 58 (s.v. i-pe-\[) via DMic I 283 n. 1; Killen 2024, 963 | di Mino | Formally matches a Greek -tās personal name, yet Mycenaean derivatives of ἶφι (\*wi-phi) regularly write initial wi- and medial -pi- (wi-pi-no-o, wi-pi-o), and neither Aura Jorro nor Killen adopts a Greek reading for this su-ri-mo shepherd. |
 
 ## Attestations (DAMOS)
 

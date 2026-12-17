@@ -8,10 +8,10 @@ form: "sa-pi-da"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # sa-pi-da
@@ -33,6 +33,14 @@ Place name (No Greek etymology) · `𐀭𐀠𐀅`.
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `s-p-d` |
 | Strata | [[wiki/linear-b-names/guide/strata/py_an\|Pylos An personnel]] |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Linear B, Pylos | sa-pe-ra | control | PY An 656.4, DAMOS 4354, Hand 1; PTT3 39–40. PY Fr 1215.2, DAMOS 4641, Hand 19. Docs.² 581; DMic II 280–281; Killen 2024, 1029 | Chadwick, Aura Jorro, and Killen | Hand 1 writes wa-ka-ti-ja-ta , ke-ki-de , sa-pi-da on PY An 656.4 with no VIR numeral, mirroring sa-pe-ra ra on PY Fr 1215.2 where an oil measure is omitted. Chadwick (Docs.² 581) and Killen (2024, 1029) treat both as obscure terms substituting for a numerical entry rather than secure place names. |
+| Greek | \*σαλπίδαι / \*σαλπίδα(ς) | speculative | PY An 656.4, DAMOS 4354. Georgiev, Suppl. II s.v.; Merlingen, Atti Roma 649–650; Hiller, Geographie 60 n. 53; all via DMic II 281 n. 1 | Georgiev and Merlingen via DMic | Georgiev and Merlingen parse sa-pi-da as an agent noun 'signal-trumpeters' related to σαλπίζω. Hiller (Geographie 60 n. 53) and Aura Jorro (DMic II 280–281) reject this reading because An 656.4 lacks a VIR total and parallel lines (.13, .15) have a toponym or epithet before VIR. |
+| Greek | \*ψᾱφῖδα / \*ψαφίνδα | weak | PY An 656.4, DAMOS 4354; cf. sa-pi-de on PY Vn 19, DAMOS 5032. Deroy, Leveurs 38; Was, Anatolica 3 (1969–1970), 171; via DMic II 281 n. 1 | Deroy and Was via DMic | Deroy and Was derive sa-pi-da from ψῆφος / ψηφίζω ('according to count' or 'drafted by lot'), linking it to counted commodity sa-pi-de. That analysis relies on unattested adverbial morphology and conflicts with the standard gloss of sa-pi-de as 'boxes' (σαρπίδες, Killen 2024, 1029). |
 
 ## Attestations (DAMOS)
 

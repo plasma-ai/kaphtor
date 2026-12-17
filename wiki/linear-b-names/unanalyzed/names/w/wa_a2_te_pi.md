@@ -8,10 +8,10 @@ form: "wa-a2-te-pi"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # wa-a2-te-pi
@@ -32,6 +32,13 @@ Place name (No Greek etymology) · `𐀷𐁀𐀳𐀠`.
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `w-t-p` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Linear B, Pylos | wa-a₂-te-we | candidate | PY Mb 1377, Na 1009, DAMOS 4745, hand 14; DAMOS 4863, hand 1. PY An 207.9, Mn 1371.1, DAMOS 4336, hand 43; DAMOS 4776, hand 14. DMic II 397, PDF 197; DMic Supl. 380; Killen 2024, 1046; Bartoněk 2003, 276; Judson 2022, 145 | Palmer, Lejeune, Aura Jorro, and Killen | Palmer (Minos 4, 1956, 138), Lejeune (Mém. I 143, 166), and Killen (2024, 1046) pair instrumental-locative plural wa-a₂-te-pi with dative-locative singular wa-a₂-te-we (also \]a₂-te-we\[ on Mn 1371.1 by Hand 14, who writes wa-a₂-te-pi on Mb 1377, reclassified from Xa 1377 in DMic Supl. 380). Lejeune derives -te-pi from \*-te-(u)-pi by dissimilation, though Aura Jorro (DMic II 397 n. 2) observes that two separate scribes omit -u-, keeping the stem alternation open while root wa-a₂-t- remains obscure. |
+| Greek reconstruction | \*Ϝαντεφι | weak | PY Mb 1377, Na 1009, DAMOS 4745, 4863. Georgiev, Lexique s.v. apud DMic II 397 n. 1, PDF 197; Killen 2024, 1046 | Georgiev apud DMic | Rival: Georgiev (Lexique s.v., via DMic II 397 n. 1) tentatively proposes \*Ϝαντεφι. That reading leaves internal aspirate sign a₂ (/ha/) unaccounted for, and Killen (2024, 1046) enters no Greek gloss. |
 
 ## Attestations (DAMOS)
 

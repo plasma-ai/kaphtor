@@ -8,10 +8,10 @@ form: "we-wo-ni-jo"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T21:48:24Z
 ---
 
 # we-wo-ni-jo
@@ -33,6 +33,13 @@ Male personal name (No Greek etymology) · `𐀸𐀺𐀛𐀍`.
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `w-w-n-y` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Linear B, Knossos | me-wo-ni-jo | control | KN C 954+&lt;1632&gt;+5016.1, DAMOS 882. KN U 4478.2, DAMOS 1547 (Hand 202); KN K(2) 7599, DAMOS 2522 (Hand 224). DMic I 444 (citing Ruijgh, Études 145); DMic II 426; Docs.² 591; Killen 2024, 1050 | di Mino | Knossian masculine name sharing the exact -wo-ni-jo (-wōnios) ending, analyzed by Ruijgh as a patronymic in -ios from \*Meiwōn. On KN C 954.1 (we-wo-ni-jo C̣ẠP̣:f̣\[, alongside mo-ro-qa, ke-to-ro, pe-ri-te-u, me-tu-ro), we-wo-ni-jo carries the same productive -i-jo suffix on an unanalyzed base we-wo-n-. |
+| Linear B, Knossos | o-no-we-wo-ro\[ / we-we-si-jo | control | KN C 954.1, DAMOS 882. KN Od 657.2, DAMOS 598 (Hand 103?); KN Ak/De/Le, PY Jn 658/725. DMic II 425–426; Killen 2024, 1050 | di Mino | Knossian personal names with reduplicated we-w- onsets. Unlike collector we-we-si-jo (\*Werwesios?), neither we-wo-ni-jo nor -we-wo-ro has an established Greek stem. |
 
 ## Attestations (DAMOS)
 
