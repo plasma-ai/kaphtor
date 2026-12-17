@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/unanalyzed/names/d/de_we_ro_a3_ko_ra_i_ja
 title: "de-we-ro-a3-ko-ra-i-ja"
-desc: "Linear B place name at Pylos (Hedged Greek: δεFροαιχωραίαι(= ‘ενδο-χώρα’)). Unanalyzed."
+desc: "Linear B place name at Pylos (Hedged Greek: Αιγαλέον, Αιγαλείον). Unanalyzed."
 tags: ["linear-b-names", "unanalyzed", "place-name"]
 kind: "lb_name"
 form: "de-we-ro-a3-ko-ra-i-ja"
@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:41Z
 ---
 
 # de-we-ro-a3-ko-ra-i-ja
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Place name (Hedged Greek: δεFροαιχωραίαι(= ‘ενδο-χώρα’)) · `𐀆𐀸𐀫𐁁𐀒𐀨𐀂𐀊`.
+Place name (Hedged Greek: Αιγαλέον, Αιγαλείον, Αιγολαίον, Αιγουλάλα) · `𐀆𐀸𐀫𐁁𐀒𐀨𐀂𐀊`.
 
 | Field | Value |
 |---|---|
@@ -31,7 +31,7 @@ Place name (Hedged Greek: δεFροαιχωραίαι(= ‘ενδο-χώρα’)
 | Language layer | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] |
 | Standing | Unanalyzed |
 | Greek certainty | Hedged Greek |
-| Greek candidates | δεFροαιχωραίαι(= ‘ενδο-χώρα’) |
+| Greek candidates | Αιγαλέον, Αιγαλείον, Αιγολαίον, Αιγουλάλα, Αιγός, Δέρρο, Δευρο, αιγολαία |
 | Consonantal skeleton | `d-w-r-k-r-y` |
 
 ## Attestations (DAMOS)
@@ -51,6 +51,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. de-we-ro-a-jo-ra-ja; Vol. I, p. 169 |
 | linearb.xyz | Chadwick & Ventris 1973, Ramón 2011 |
 
 <!-- END kaphtor:record -->

@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:50Z
 ---
 
 # si-ja-du-we
@@ -44,7 +44,7 @@ Personal name (Hedged Greek: ΣιγαδύFει(ς)) · `𐀯𐀊𐀉𐀸`.
 | Tablet series | Am(2), Dk(1), Dl(1a) |
 | Administrative domains | livestock, personnel |
 | Scribal hands | H118, H120 |
-| Tablets | KN Am(2) 821+$frr..2, KN $Dk(1) 969.1, KN Dl(1a) 930+7284+7290+7333+8002.2, KN Dl(1a) 933+968+975.2, KN Dl(1a) 946+$fr..2, KN Dl(1a) 7503+7638+7847.2, KN Dl(1a) 7905+9328+9332+$fr..2 |
+| Tablets | KN Am(2) 821+$frr.2, KN $Dk(1) 969.1, KN Dl(1a) 930+7284+7290+7333+8002.2, KN Dl(1a) 933+968+975.2, KN Dl(1a) 946+$fr.2, KN Dl(1a) 7503+7638+7847.2, KN Dl(1a) 7905+9328+9332+$fr.2 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

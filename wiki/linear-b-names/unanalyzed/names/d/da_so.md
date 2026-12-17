@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:41Z
 ---
 
 # da-so
@@ -38,7 +38,7 @@ Male personal name (No Greek etymology) · `𐀅𐀰`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Linear B, Knossos | \[•~•\]-so | held | KN C 911.10, Nc 4479, DAMOS 842, 1548. DMic Supl. 75. DAMOS 842. DMic Supl. 75 s.v. da-so | Aura Jorro on da-so, collation by di Mino | Aura Jorro reads da-so before a-pi-me-de-o. DAMOS leaves the opening lost. Nc 4479 has \]da-so SA M 1. |
+| Linear B, Knossos | \[•~•\]-so | held | KN C 911.10, Nc 4479, DAMOS 842, 1548. DMic Supl. 75 s.v. da-so | Aura Jorro on da-so, collation by di Mino | Aura Jorro reads da-so before a-pi-me-de-o. DAMOS leaves the opening lost. Nc 4479 has \]da-so SA M 1. |
 | Amorite | DA-ŠU | weak | KN C 911.10, Nc 4479, DAMOS 842, 1548. DMic Supl. 75. Gelb 1980, AS 21 no. 1487, U | di Mino | DAʾŠ-U. The comparison needs loss of ʾ, š as s and an ending in -o. Neither Knossian edge secures the full name. |
 
 ## Attestations (DAMOS)

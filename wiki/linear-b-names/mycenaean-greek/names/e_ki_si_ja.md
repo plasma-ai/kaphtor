@@ -7,11 +7,11 @@ kind: "lb_name"
 form: "e-ki-si-ja"
 language_affiliation: "mycenaean_greek"
 confidence_tier: "PROBABLE"
-greek_certainty: "none"
+greek_certainty: "hedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:39Z
 ---
 
 # e-ki-si-ja
@@ -29,7 +29,8 @@ updated: 2026-12-13T14:34:21Z
 | Kind | [[wiki/linear-b-names/guide/kinds/peoples\|Ethnonym]] |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
 | Standing | Probable |
-| Greek certainty | No Greek etymology |
+| Greek certainty | Hedged Greek |
+| Greek candidates | Εξιος |
 | Consonantal skeleton | `k-s-y` |
 | Root or stratum | Cretan toponym e-ko-so + Greek feminine ethnic suffix -iā |
 

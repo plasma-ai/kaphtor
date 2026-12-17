@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: false
 sites: ["MY", "PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:42Z
 ---
 
 # e-ru-ta-ra
@@ -57,7 +57,7 @@ Male personal name (Footnote only) · `𐀁𐀬𐀲𐀨`.
 | Tablet series | An, Aq, Ge, Ub |
 | Administrative domains | mixed accounting, personnel, spices aromatics |
 | Scribal hands | H1, H21, H31, H32, H57, H58a |
-| Tablets | MY Ge 602.5, MY Ge 602.7, MY Ge 603+$frr..2, MY Ge 604.2, MY Ge 604.4, MY Ge 604.5, MY Ge 605+607+$fr.\[+\]605a+$fr.\[+\]605b+$frr..3, MY Ge 605+607+$fr.\[+\]605a+$fr.\[+\]605b+$frr..7, MY Ge 606+$fr..7, PY An 654.2, PY Aq 64.18, PY Ub 1315.1, PY Ub 1318+$FR.+$frr.(11).3 |
+| Tablets | MY Ge 602.5, MY Ge 602.7, MY Ge 603+$frr.2, MY Ge 604.2, MY Ge 604.4, MY Ge 604.5, MY Ge 605+607+$fr.\[+\]605a+$fr.\[+\]605b+$frr.3, MY Ge 605+607+$fr.\[+\]605a+$fr.\[+\]605b+$frr.7, MY Ge 606+$fr.7, PY An 654.2, PY Aq 64.18, PY Ub 1315.1, PY Ub 1318+$FR.+$frr.(11).3 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Knossos: Thematized Minoan MN correspondin
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "ma-si-dwo"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "PROBABLE"
 greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # ma-si-dwo
@@ -66,7 +66,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. ma-si-dwo; Vol. I, p. 428; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. ma-si-dwo; Vol. I, p. 428; apparatus: aegean |
 | Killen 2024 | Glossary, p. 986 |
 | Literature | Jiménez Delgado 2024:443-444 |
 

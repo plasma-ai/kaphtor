@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:51Z
 ---
 
 # tu-ma-ko
@@ -51,7 +51,9 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. tu-ma-ko; Vol. II, p. 375 |
 | Killen 2024 | Glossary, p. 1043 |
 | linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | DMic II, p. 375; Killen 2024, Vol. II, p. 1043 |
 
 <!-- END kaphtor:record -->

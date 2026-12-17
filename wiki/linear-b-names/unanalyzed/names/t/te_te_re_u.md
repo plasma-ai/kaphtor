@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:51Z
 ---
 
 # te-te-re-u
@@ -65,8 +65,11 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. \]te-te-re-u; Vol. II, p. 342 |
+| DMic Supl. 2020 | s.v. \]te-te-re-u; p. 356; modification |
 | Killen 2024 | Glossary, p. 1038 |
 | Nakassis 2013 | #831, p. 385, certain |
 | linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | DMic II, p. 342 (s.v. \]te-te-re-u); DMic Supl. 2020, p. 356 (s.v. \]te-te-re-u); Killen 2024 Glossary, p. 1038; Nakassis 2013, p. 385 (no. 831, te-te-re-u) |
 
 <!-- END kaphtor:record -->

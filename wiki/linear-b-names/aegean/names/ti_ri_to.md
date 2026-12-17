@@ -5,13 +5,13 @@ desc: "Linear B place name at Knossos: Trita / Triton. Aegean, Confirmed."
 tags: ["linear-b-names", "aegean", "place-name"]
 kind: "lb_name"
 form: "ti-ri-to"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CONFIRMED"
 greek_certainty: "hedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # ti-ri-to
@@ -35,7 +35,7 @@ updated: 2026-12-13T14:34:21Z
 | Consonantal skeleton | `t-r-t` |
 | Root or stratum | Pre-Greek / Minoan -to toponym |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_rct\|Knossos Room of the Chariot Tablets]], [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]] |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_to_toponym\|Pre-Greek -to toponyms]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_to_toponym\|Aegean -to toponyms]] |
 
 ## Note
 
@@ -58,7 +58,7 @@ Table 1 pre-Greek Cretan -to toponym (Jiménez Delgado 2024:436-437).
 | Tablet series | Da, Db, De, Df, Dg, Dh(1), Dn, Dq(2), Dv, L(3), Pp, Uf(1), Uf(3), V(2), X, Xd |
 | Administrative domains | fragment unknown, livestock, mixed accounting, textile, vessels |
 | Scribal hands | H117, H119, H123, H124, H207, H216 |
-| Tablets | KN Da 1238.2, KN Da 1239+$fr..2, KN Da 1394\[+\]5052+$fr..2, KN Db 1232.2, KN Db 1236.2, KN Db 1389+1590+7197.2, KN De 1231.2, KN Df 1233.2, KN Dg 1235+5400.2, KN Dh(1) 1240.2, KN Dh(1) 1406+5678+8046+$fr..2, KN Dn 1095+5015+5194.1, KN Dq(2) 1234+7261+7266.2, KN Dq(2) 1377+$frr.(3).1, KN Dq(2) 1603+7083.2, KN $Dq(2) 5595+5638.1, KN $Dq(2) 7177+8387.1, KN Dv 1237+$frr..2, KN Dv 1386+8575.2, KN Dv 7098+7111+$frr..2 and 11 more |
+| Tablets | KN Da 1238.2, KN Da 1239+$fr.2, KN Da 1394\[+\]5052+$fr.2, KN Db 1232.2, KN Db 1236.2, KN Db 1389+1590+7197.2, KN De 1231.2, KN Df 1233.2, KN Dg 1235+5400.2, KN Dh(1) 1240.2, KN Dh(1) 1406+5678+8046+$fr.2, KN Dn 1095+5015+5194.1, KN Dq(2) 1234+7261+7266.2, KN Dq(2) 1377+$frr.(3).1, KN Dq(2) 1603+7083.2, KN $Dq(2) 5595+5638.1, KN $Dq(2) 7177+8387.1, KN Dv 1237+$frr.2, KN Dv 1386+8575.2, KN Dv 7098+7111+$frr.2 and 11 more |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

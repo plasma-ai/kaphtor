@@ -5,13 +5,13 @@ desc: "Linear B uncertain name at Knossos: Knossian personal name or official ti
 tags: ["linear-b-names", "aegean", "uncertain-name"]
 kind: "lb_name"
 form: "*83-re-te"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
 greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # *83-re-te

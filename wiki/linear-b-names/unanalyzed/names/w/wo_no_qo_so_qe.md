@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:53Z
 ---
 
 # wo-no-qo-so-qe
@@ -52,6 +52,8 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. wo-no-qo-so-qe; Vol. II, p. 444 |
 | linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | DMic II, p. 444 (s.v. wo-no-qo-so-qe); DMic II, p. 444 (s.v. wo-no-qo-so) |
 
 <!-- END kaphtor:record -->

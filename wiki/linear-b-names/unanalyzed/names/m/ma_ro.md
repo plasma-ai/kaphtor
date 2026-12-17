@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["KN", "PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:45Z
 ---
 
 # ma-ro
@@ -57,7 +57,7 @@ Male personal name (Hedged Greek: Εὐμάρων, Κρωμμώδων, Μάλι�
 | Tablet series | Cn, Dc, V(3), X |
 | Administrative domains | fragment unknown, livestock, vessels |
 | Scribal hands | H1, H115, H117, H21 |
-| Tablets | KN Dc 1148.2, KN V(3) 7513.1, KN X 7947.1, PY Cn 40.11, PY Cn 40.13, PY Cn 328+$fr..2 |
+| Tablets | KN Dc 1148.2, KN V(3) 7513.1, KN X 7947.1, PY Cn 40.11, PY Cn 40.13, PY Cn 328+$fr.2 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

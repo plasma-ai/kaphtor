@@ -5,13 +5,13 @@ desc: "Linear B place name at Knossos: Pre-Greek Cretan -to toponym. Aegean, Can
 tags: ["linear-b-names", "aegean", "place-name"]
 kind: "lb_name"
 form: "qa-na-no-to"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
 greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # qa-na-no-to
@@ -34,7 +34,7 @@ updated: 2026-12-13T14:34:21Z
 | Consonantal skeleton | `q-n-n-t` |
 | Root or stratum | Pre-Greek / Minoan -to toponym qa-na-no-to |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]] |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_to_toponym\|Pre-Greek -to toponyms]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_to_toponym\|Aegean -to toponyms]] |
 
 ## Note
 
@@ -58,7 +58,7 @@ Fourfold Hand 117 Cretan -to locality with zero Greek etymology (DMic II:184; Ki
 | Tablet series | Da, Db, Dv |
 | Administrative domains | livestock |
 | Scribal hands | H117 |
-| Tablets | KN Da 1351+5255.1, KN Db 7118+7229+7881+$fr..2, KN Dv 1493+7248+7885+$frr.(3).1, KN Dv 7181+7227+$fr..2 |
+| Tablets | KN Da 1351+5255.1, KN Db 7118+7229+7881+$fr.2, KN Dv 1493+7248+7885+$frr.(3).1, KN Dv 7181+7227+$fr.2 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: []
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:47Z
 ---
 
 # po-da-ko
@@ -46,7 +46,10 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. po-da-ko-qe; Vol. II, p. 132 |
+| Killen 2024 | Glossary, p. 1011 |
 | Ventris & Chadwick 1956 | p. 427, Appendix II: Names of Oxen |
 | linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | DMic II, p. 132 (s.v. po-da-ko-qe); Killen 2024 Glossary, p. 1011 (s.v. po-da-ko(-qe)) |
 
 <!-- END kaphtor:record -->

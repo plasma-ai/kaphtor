@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["PY", "KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:44Z
 ---
 
 # ko-ma-we
@@ -56,7 +56,7 @@ Male personal name (Hedged Greek: κομήεις, Κωμά, βεν, εις) · `
 | Tablet series | An, Dk(1), Jn |
 | Administrative domains | bronze metal, livestock, personnel |
 | Scribal hands | H1, H120, H2 |
-| Tablets | KN $Dk(1) 9434.3, PY An 519+$fr..10, PY Jn 750.9 |
+| Tablets | KN $Dk(1) 9434.3, PY An 519+$fr.10, PY Jn 750.9 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

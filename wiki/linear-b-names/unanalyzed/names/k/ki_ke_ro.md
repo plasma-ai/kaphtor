@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:44Z
 ---
 
 # ki-ke-ro
@@ -54,7 +54,7 @@ Male personal name (Footnote only) · `𐀑𐀐𐀫`.
 | Tablet series | As(2) |
 | Administrative domains | personnel |
 | Scribal hands | H101 |
-| Tablets | KN As(2) 1519+$fr..8 |
+| Tablets | KN As(2) 1519+$fr.8 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

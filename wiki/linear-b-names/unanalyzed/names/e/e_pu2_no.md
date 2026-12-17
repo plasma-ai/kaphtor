@@ -2,7 +2,7 @@
 name: wiki/linear-b-names/unanalyzed/names/e/e_pu2_no
 title: "e-pu2-no"
 desc: "Linear B male personal name at Knossos. Unanalyzed; No Greek etymology."
-tags: ["linear-b-names", "unanalyzed", "personal-name"]
+tags: ["linear-b-names", "unanalyzed", "personal-name", "place-name"]
 kind: "lb_name"
 form: "e-pu2-no"
 language_affiliation: "unknown"
@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:42Z
 ---
 
 # e-pu2-no
@@ -26,7 +26,7 @@ Male personal name (No Greek etymology) · `𐀁𐁆𐀜`.
 
 | Field | Value |
 |---|---|
-| Kind | [[wiki/linear-b-names/guide/kinds/people\|Personal name]] |
+| Kind | [[wiki/linear-b-names/guide/kinds/people\|Personal name]], [[wiki/linear-b-names/guide/kinds/places\|Place name]] |
 | Gender | Male |
 | Linear B script | `𐀁𐁆𐀜` |
 | Language layer | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] |
@@ -58,6 +58,8 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. e-pu-no; Vol. I, p. 229 |
+| DMic Supl. 2020 | s.v. e-pu2-no; p. 107; modification |
 | Killen 2024 | Glossary, p. 955 |
 | linearb.xyz | Chadwick & Ventris 1973 |
 

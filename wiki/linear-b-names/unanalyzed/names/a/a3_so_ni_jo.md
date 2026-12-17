@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: false
 sites: ["PY", "MI", "MY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:40Z
 ---
 
 # a3-so-ni-jo
@@ -57,7 +57,7 @@ Male personal name (Footnote only) · `𐁁𐀰𐀛𐀍`.
 | Tablet series | An, Jn, Ui, Wv |
 | Administrative domains | bronze metal, mixed accounting, personnel, sealings labels |
 | Scribal hands | H2, H21, H1 / H43 |
-| Tablets | MI Wv 6.4, MY Ui 651.4, PY An 261+857+$fr.\[+\]283.13, PY Jn 706.11, PY Jn 310+$frr..3 |
+| Tablets | MI Wv 6.4, MY Ui 651.4, PY An 261+857+$fr.\[+\]283.13, PY Jn 706.11, PY Jn 310+$frr.3 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

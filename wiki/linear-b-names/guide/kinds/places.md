@@ -16,13 +16,13 @@ updated: 2026-12-13T14:02:17Z
 
 <!-- BEGIN kaphtor:record -->
 
-475 place names across the active intact Linear B onomasticon.
+453 place names across the active intact Linear B onomasticon.
 
 | Field | Value |
 |---|---|
-| Count | 475 |
-| Layers | Unanalyzed 376, Mycenaean Greek 55, Aegean 43, Anatolian 1 |
-| Chief sites | Pylos 281, Knossos 153, Thebes 31, Mycenae 8, Tiryns 3, Eleusis 1 |
+| Count | 453 |
+| Layers | Unanalyzed 322, Aegean 72, Mycenaean Greek 58, Anatolian 1 |
+| Chief sites | Pylos 280, Knossos 148, Thebes 30, Mycenae 7, Tiryns 3, Eleusis 1 |
 
 ## All place names
 
@@ -31,7 +31,7 @@ updated: 2026-12-13T14:02:17Z
 | [[wiki/linear-b-names/unanalyzed/names/a/a2_ka_a2_ki_ri_jo\|a2-ka-a2-ki-ri-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |
 | [[wiki/linear-b-names/unanalyzed/names/a/a2_ki_ja\|a2-ki-ja]] | Αγία, Ακία, χοράς | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/a/a2_ki_ra\|a2-ki-ra]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
-| [[wiki/linear-b-names/unanalyzed/names/a/a2_ne_u_te\|a2-ne-u-te]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
+| [[wiki/linear-b-names/aegean/names/a2_ne_u_te\|a2-ne-u-te]] | Messenian toponym variant of a-ne-u-te explicitly classified in DMic I:64 & 128 body as 'probablemente prehelénico' (PY Cn 599.2) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/a2_pa_a2_de\|a2-pa-a2-de]] | φαίηθα, Αφαία, ἁρπάζω | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | TH |
 | [[wiki/linear-b-names/unanalyzed/names/a/a2_pa_tu_wo_te\|a2-pa-tu-wo-te]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/unanalyzed/names/a/a2_ra_tu_a\|a2-ra-tu-a]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
@@ -39,7 +39,7 @@ updated: 2026-12-13T14:02:17Z
 | [[wiki/linear-b-names/unanalyzed/names/a/a2_te_po\|a2-te-po]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/unanalyzed/names/a/a2_zo_qi_jo\|a2-zo-qi-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/unanalyzed/names/a/a3_ki_a2_ri_ja\|a3-ki-a2-ri-ja]] | αἰγιαλός | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | TH |
-| [[wiki/linear-b-names/unanalyzed/names/a/a3_ki_po_de\|a3-ki-po-de]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/a3_ki_po_de\|a3-ki-po-de]] | Greek compound toponym \*Αἰγιπόδει / \*Αἰγίποδες (DMic I:136 body 'Quizá \*Αἰγιπόδει'; cf. a₃-ki-po) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/unanalyzed/names/a/a3_se_we\|a3-se-we]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/unanalyzed/names/a/a3_ta_re_u_si\|a3-ta-re-u-si]] | Αιθαλεύσι(Αιθαλεύς) | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/a/a3_wa_ja\|a3-wa-ja]] | Αἰαίη | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
@@ -49,24 +49,23 @@ updated: 2026-12-13T14:02:17Z
 | [[wiki/linear-b-names/unanalyzed/names/a/a_ka_na_jo\|a-ka-na-jo]] | Αγγά, Αγγή, Αγγαίος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_ka_re_u_te\|a-ka-re-u-te]] | θετ | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_ka_si_jo_ne\|a-ka-si-jo-ne]] | Ακανοιόν, ἀκάνθιον, ἄκανθος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
-| [[wiki/linear-b-names/unanalyzed/names/a/a_ka_ta_ra_te_so_de\|a-ka-ta-ra-te-so-de]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/aegean/names/a_ka_ta_ra_te_so_de\|a-ka-ta-ra-te-so-de]] | Knossian Pre-Greek -so sanctuary toponym with Greek allative -de (KN Fp(2) 5504, DAMOS 1844, OLE 10̣) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/a_ka_wi_ja_de\|a-ka-wi-ja-de]] | Akhaiwiān-de ('to Achaea', KN C 914.B; Greek → Anatolian Hittite Aḫḫiyawā / HLuw. Hiyawa) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_ke_re_u\|a-ke-re-u]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_ke_re_u_te\|a-ke-re-u-te]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | MY |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_ke_re_wa\|a-ke-re-wa]] | Αγρήγες, Αγρήγᾱ, Μησάνης | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
-| [[wiki/linear-b-names/unanalyzed/names/a/a_ke_re_wa_de\|a-ke-re-wa-de]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
+| [[wiki/linear-b-names/unanalyzed/names/a/a_ke_re_wa_de\|a-ke-re-wa-de]] | Αγρήγες, Αγρήγᾱ, Μησάνης | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_ke_re_wa_qe\|a-ke-re-wa-qe]] | ΑγρέFα | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_ke_re_we\|a-ke-re-we]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_ke_re_wi_jo\|a-ke-re-wi-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | MY |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_ki_a2_ri_ja_de\|a-ki-a2-ri-ja-de]] | Αιγιhάλιανδε(Αιγιhάλια) | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | TH |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_ko_so_ta\|a-ko-so-ta]] | Ἀλκοίτας, αλκς, ἀγω | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
-| [[wiki/linear-b-names/unanalyzed/names/a/a_ko_so_ta_o\|a-ko-so-ta-o]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
+| [[wiki/linear-b-names/unanalyzed/names/a/a_ko_so_ta_o\|a-ko-so-ta-o]] | Ἀλκοίτας, αλκς, ἀγω | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_ku_na_i\|a-ku-na-i]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
-| [[wiki/linear-b-names/mycenaean-greek/names/a_ma_ru_to\|a-ma-ru-to]] | Ἀμάρυνθος, Κάρυνθος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | TH |
-| [[wiki/linear-b-names/unanalyzed/names/a/a_ma_ru_to_de\|a-ma-ru-to-de]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | TH |
-| [[wiki/linear-b-names/unanalyzed/names/a/a_mi_ni_si_ja\|a-mi-ni-si-ja]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
-| [[wiki/linear-b-names/unanalyzed/names/a/a_mi_ni_si_jo\|a-mi-ni-si-jo]] | Αμν, Αμνί, Εἰλείδωσε | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | KN |
-| [[wiki/linear-b-names/unanalyzed/names/a/a_mi_ni_so\|a-mi-ni-so]] | Ἀμνισός, Αμν, Εἰλεί | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | KN, PY |
+| [[wiki/linear-b-names/aegean/names/a_ma_ru_to\|a-ma-ru-to]] | Euboean Pre-Greek -νθος toponym Ἀμάρυνθος (parent of curated a-ma-ru-to-de; TH Wu 58.γ) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Unhedged Greek | TH |
+| [[wiki/linear-b-names/aegean/names/a_ma_ru_to_de\|a-ma-ru-to-de]] | Greek allative -de of textbook Euboean Pre-Greek -νθος toponym Ἀμάρυνθος (/Amarunthon-de/, TH Of 25.2, DAMOS 5424) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | TH |
+| [[wiki/linear-b-names/aegean/names/a_mi_ni_so\|a-mi-ni-so]] | Major Cretan Pre-Greek -σσος port and sanctuary toponym Ἀμνισός (parent of curated a-mi-ni-so-de; Egyptian ʾa-m(a,i)-ni-š(a,u)) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Hedged Greek | KN, PY |
+| [[wiki/linear-b-names/aegean/names/a_mi_ni_so_de\|a-mi-ni-so-de]] | Greek allative -de of major Cretan Pre-Greek port and sanctuary toponym a-mi-ni-so (Ἀμνισός; Egyptian ʾa-m(a,i)-ni-š(a,u)) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_mu_ne_u_te\|a-mu-ne-u-te]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | TH |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_ne_u_te\|a-ne-u-te]] | θει, θευ, Ἄρνη | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_nu_wa\|a-nu-wa]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
@@ -77,9 +76,7 @@ updated: 2026-12-13T14:02:17Z
 | [[wiki/linear-b-names/aegean/names/a_pa_ri_ka_na_we_ja\|a-pa-ri-ka-na-we-ja]] |  | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_pa_ta\|a-pa-ta]] | Ἀσπαρτα, Ἀσπαρτος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/aegean/names/a_pa_ta_wa\|a-pa-ta-wa]] | \*Aptarwa (Western Cretan Pre-Greek -wa toponym; classical Ἄπταρα / popular-etymology Ἄπτερα) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Unhedged Greek | KN |
-| [[wiki/linear-b-names/unanalyzed/names/a/a_pa_ta_wa_ja\|a-pa-ta-wa-ja]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_pa_ta_wa_je\|a-pa-ta-wa-je]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only |  |
-| [[wiki/linear-b-names/mycenaean-greek/names/a_pa_ta_wa_jo\|a-pa-ta-wa-jo]] | Ἀπταρα, Ἀπταρταίος, Ἀπταρτος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_pe_ke_e\|a-pe-ke-e]] | Αφενγής, ἀφενγής | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_pe_we_de\|a-pe-we-de]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | MY |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_pi_no_e_wi_jo\|a-pi-no-e-wi-jo]] | Ἀμφίνος, Ἀμφινολήτων, Ἀμφινολιός | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
@@ -97,7 +94,7 @@ updated: 2026-12-13T14:02:17Z
 | [[wiki/linear-b-names/unanalyzed/names/a/a_ro_ka\|a-ro-ka]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/a_ro_wo\|a-ro-wo]] | ἄλωος, ἄλως | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_sa_pi\|a-sa-pi]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
-| [[wiki/linear-b-names/unanalyzed/names/a/a_sa_ti_ja\|a-sa-ti-ja]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
+| [[wiki/linear-b-names/aegean/names/a_sa_ti_ja\|a-sa-ti-ja]] | Spelling variant of curated Further Province district a-si-ja-ti-ja (PY Mn 162\[+\]1011.8, DAMOS 4770, Hand 2) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/a_se_e\|a-se-e]] | ἄλσος, Ἀλσέει, Ἀλσέλει | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/aegean/names/a_si_ja_ti_ja\|a-si-ja-ti-ja]] | Pre-Greek Messenian Further Province toponym (variant a-sa-ti-ja, PY Mn 162.8) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_so_na\|a-so-na]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
@@ -105,7 +102,6 @@ updated: 2026-12-13T14:02:17Z
 | [[wiki/linear-b-names/mycenaean-greek/names/a_te_re_wi_ja\|a-te-re-wi-ja]] | Atrēwiā (Pylos district derived from Greek Ἀτρεύς &lt; \*n̥-tres-u-; cf. Greek → Anatolian Hittite Attarissiyas) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_ti_ri_ja\|a-ti-ri-ja]] | Ατρεός, Ατρηγέα, Ἀτριᾶ | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_wa_si_ja\|a-wa-si-ja]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |
-| [[wiki/linear-b-names/unanalyzed/names/a/a_we_te_pi\|a-we-te-pi]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology |  |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_we_u_pi\|a-we-u-pi]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/unanalyzed/names/a/au_ri_mo_de\|au-ri-mo-de]] | Αὐλίμος, Αὐλισμός, αὐλός | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/da_da_re_jo_de\|da-da-re-jo-de]] | Δαίδαλος, Δαιδαλείον | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
@@ -123,17 +119,14 @@ updated: 2026-12-13T14:02:17Z
 | [[wiki/linear-b-names/aegean/names/da_ta_ra_mo\|da-ta-ra-mo]] | Knossian Hand 118 Pre-Greek -mo toponym (KN Dl(1a) 935.B, DAMOS 864; fixing upstream MN tag to TN) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/d/da_we_u_pi\|da-we-u-pi]] | ΔαFεύφι | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/d/da_wo\|da-wo]] | ΔάFος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | KN |
-| [[wiki/linear-b-names/unanalyzed/names/d/de_we_ro_a3_ko_ra_i_ja\|de-we-ro-a3-ko-ra-i-ja]] | δεFροαιχωραίαι(= ‘ενδο-χώρα’) | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
-| [[wiki/linear-b-names/unanalyzed/names/d/de_we_ro_a_jo_ra_ja\|de-we-ro-a-jo-ra-ja]] | Αιγαλέον, Αιγαλείον, Αιγολαίον | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek |  |
-| [[wiki/linear-b-names/mycenaean-greek/names/di_ka_ta_de\|di-ka-ta-de]] | Δίκτη, Δίκτα, δίκτωνα | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
+| [[wiki/linear-b-names/unanalyzed/names/d/de_we_ro_a3_ko_ra_i_ja\|de-we-ro-a3-ko-ra-i-ja]] | Αιγαλέον, Αιγαλείον, Αιγολαίον | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
+| [[wiki/linear-b-names/aegean/names/di_ka_ta_de\|di-ka-ta-de]] | Greek allative -de of Cretan Pre-Greek mountain sanctuary Δίκτα (Linear A DI-KI-TE / JA-DI-KI-TU) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Unhedged Greek | KN |
 | [[wiki/linear-b-names/unanalyzed/names/d/di_pi_ja\|di-pi-ja]] | Δίπαια, Διπία | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | KN |
-| [[wiki/linear-b-names/unanalyzed/names/d/di_pi_so_i\|di-pi-so-i]] | Διψώι (Διψός) | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek |  |
 | [[wiki/linear-b-names/unanalyzed/names/d/di_ro\|di-ro]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
-| [[wiki/linear-b-names/unanalyzed/names/d/di_wi_ja_ta\|di-wi-ja-ta]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
-| [[wiki/linear-b-names/unanalyzed/names/d/di_wi_jo\|di-wi-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/di_wi_ja_ta\|di-wi-ja-ta]] | Greek -ātās ethnic \*Διϝιᾶται formed on the Greek Diw- stem used as a Messenian toponym (PY Nn 228.4, DAMOS 4888) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | No Greek etymology | PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/di_wi_jo\|di-wi-jo]] | Greek sanctuary of Zeus \*Δίϝιον / \*Δίϝyον (spelling variant of di-u-jo; allative di-wi-jo-de) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/unanalyzed/names/d/do_ro_qo\|do-ro-qo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY, TH |
 | [[wiki/linear-b-names/unanalyzed/names/d/do_ti_ja\|do-ti-ja]] | Δώτιον, πεδίον, Δοτιά | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | KN |
-| [[wiki/linear-b-names/unanalyzed/names/e/e_ke_ra_ne\|e-ke-ra-ne]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/unanalyzed/names/e/e_ko_me_no\|e-ko-me-no]] | Ἐρχομενός, Ὄρχ, ΓΕΥΑΒ | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/e/e_ko_so\|e-ko-so]] | Ἄξος, Εξος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/unanalyzed/names/e/e_ko_so_no\|e-ko-so-no]] | Εξώνος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
@@ -142,20 +135,19 @@ updated: 2026-12-13T14:02:17Z
 | [[wiki/linear-b-names/unanalyzed/names/e/e_no_wa_ro\|e-no-wa-ro]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |
 | [[wiki/linear-b-names/unanalyzed/names/e/e_pi_ja_ta_ni_ja\|e-pi-ja-ta-ni-ja]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology |  |
 | [[wiki/linear-b-names/unanalyzed/names/e/e_pi_jo_ta_na\|e-pi-jo-ta-na]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |
-| [[wiki/linear-b-names/unanalyzed/names/e/e_pi_ko_e\|e-pi-ko-e]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
+| [[wiki/linear-b-names/unanalyzed/names/e/e_pi_ko_e\|e-pi-ko-e]] | κοέω, κοῦς, κῶς | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/e/e_pi_ko_o\|e-pi-ko-o]] | κοέω, κοῦς, κῶς | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
-| [[wiki/linear-b-names/unanalyzed/names/e/e_pi_qo_ra\|e-pi-qo-ra]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only |  |
-| [[wiki/linear-b-names/unanalyzed/names/e/e_pi_qo_ra2\|e-pi-qo-ra2]] | ἐπίπολος, ἐπιβολή, ἐπιβολία | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/e_pi_qo_ra\|e-pi-qo-ra]] | Ἐπιπολαί | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek |  |
+| [[wiki/linear-b-names/unanalyzed/names/e/e_pi_qo_ra2\|e-pi-qo-ra2]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/e_po_wi_ja\|e-po-wi-ja]] | δίς, οἷς, ἐσθύμναις | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
-| [[wiki/linear-b-names/unanalyzed/names/e/e_pu_no\|e-pu-no]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology |  |
+| [[wiki/linear-b-names/unanalyzed/names/e/e_pu2_no\|e-pu2-no]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/aegean/names/e_ra\|e-ra]] | Homograph pair: (1) Cretan Mesara toponym e-ra (Wilson Group I, ethnic e-ra-jo/-ja); (2) Pre-Greek theonym Ἥρα (PY Tn 316 v.9, TH Of 28.2) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Hedged Greek | KN, PY, MY, TH |
-| [[wiki/linear-b-names/unanalyzed/names/e/e_ra_ja\|e-ra-ja]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN |
-| [[wiki/linear-b-names/unanalyzed/names/e/e_ra_jo\|e-ra-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/aegean/names/e_ra_de\|e-ra-de]] | Greek allative -de of curated Cretan Pre-Greek toponym e-ra (KN Fh 357.2, DAMOS 338, Hand 141) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/e/e_ra_po\|e-ra-po]] | Ἔλαφος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/e_ra_te_i\|e-ra-te-i]] | Ἑλάτεια, Κοσάουσος, Πρότη | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/e_ra_te_i_jo\|e-ra-te-i-jo]] | Ελατέ, νιος, Ἔλατθιος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/e/e_ra_te_re_wa_o\|e-ra-te-re-wa-o]] | Ἑλατρεύς, Ελα, Ελατρήσαι | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
-| [[wiki/linear-b-names/unanalyzed/names/e/e_ra_te_re_wa_pi\|e-ra-te-re-wa-pi]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/e_ra_te_re_wa_pi\|e-ra-te-re-wa-pi]] | Greek instrumental-locative plural -wāphi (\*Ἐλατρῆϝαι) of Pylian Further Province town (beside e-ra-te-re-wa-o / e-ra-te-re-we) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/e/e_ra_te_re_we\|e-ra-te-re-we]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/e_re_de\|e-re-de]] | ελε, ερε, εός | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/e/e_re_e\|e-re-e]] | ἐρέσσω, ἐρέτ, Πρακτικά | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
@@ -163,18 +155,14 @@ updated: 2026-12-13T14:02:17Z
 | [[wiki/linear-b-names/mycenaean-greek/names/e_re_o_ni\|e-re-o-ni]] | λεών, ἐλεόν, Ἐλεών | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | TH |
 | [[wiki/linear-b-names/unanalyzed/names/e/e_re_pa_ro\|e-re-pa-ro]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/e/e_re_te_ri_ja\|e-re-te-ri-ja]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |
-| [[wiki/linear-b-names/unanalyzed/names/e/e_re_u_te_ri\|e-re-u-te-ri]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | TH |
 | [[wiki/linear-b-names/unanalyzed/names/e/e_ri_ka_we_e\|e-ri-ka-we-e]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
-| [[wiki/linear-b-names/unanalyzed/names/e/e_ri_na_wo\|e-ri-na-wo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only |  |
-| [[wiki/linear-b-names/unanalyzed/names/e/e_ri_no_wo\|e-ri-no-wo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/e_ri_no_wo\|e-ri-no-wo]] | Greek -wōns toponym \*Ἐρινοῦς / \*Erinowōns ('Wild-Fig Place', &lt; ἐρινεός; paradigm e-ri-no-wo-to / e-ri-no-wo-te) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Footnote only | PY |
 | [[wiki/linear-b-names/unanalyzed/names/e/e_ri_to_ti_no\|e-ri-to-ti-no]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |
-| [[wiki/linear-b-names/unanalyzed/names/e/e_ro2_ne\|e-ro2-ne]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
+| [[wiki/linear-b-names/unanalyzed/names/e/e_ro2_ne\|e-ro2-ne]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |
 | [[wiki/linear-b-names/aegean/names/e_ro_ma_to\|e-ro-ma-to]] | Pre-Greek -ntho- Pylian toponym (\*Ἐρόμανθος, cf. Ἐρύμανθος and o-ru-ma-to) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Hedged Greek | PY |
-| [[wiki/linear-b-names/unanalyzed/names/e/e_ro_ne\|e-ro-ne]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only |  |
 | [[wiki/linear-b-names/unanalyzed/names/e/e_sa_re_wi_ja\|e-sa-re-wi-ja]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY, KN |
 | [[wiki/linear-b-names/unanalyzed/names/e/e_star83_ra\|e-\*83-ra]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology |  |
 | [[wiki/linear-b-names/unanalyzed/names/e/e_ti_wa\|e-ti-wa]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN |
-| [[wiki/linear-b-names/unanalyzed/names/e/e_ti_wa_ja_qe\|e-ti-wa-ja-qe]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/e_u_de_we_ro\|e-u-de-we-ro]] | Εὐδείελος, Εὐδέρειον, Εὐδαίελος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/e/e_u_ta_re_wo\|e-u-ta-re-wo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |
 | [[wiki/linear-b-names/unanalyzed/names/e/e_u_te_re_u\|e-u-te-re-u]] | Εὐτρεύς, Εὐτρήιοι, Εὐτρηοις | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | TH |
@@ -182,15 +170,14 @@ updated: 2026-12-13T14:02:17Z
 | [[wiki/linear-b-names/mycenaean-greek/names/e_wi_ri_po\|e-wi-ri-po]] | Εὔριτος, Εβριπος, Εριπος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/e/e_wi_te_wi_jo\|e-wi-te-wi-jo]] | Εβριτος, εριος, ηριον | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/e/e_wo_ta_de\|e-wo-ta-de]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN |
-| [[wiki/linear-b-names/unanalyzed/names/i/i_ja_pu2_we\|i-ja-pu2-we]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
-| [[wiki/linear-b-names/aegean/names/i_ja_pu_we\|i-ja-pu-we]] |  | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology |  |
+| [[wiki/linear-b-names/aegean/names/i_ja_pu2_we\|i-ja-pu2-we]] | Locative of Cretan Pre-Greek toponym \*i-ja-pu₂ (KN Lc(1) 646.C, DAMOS 588; DMic I:273 body explicitly calls it 'top. prehelénico') | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/i/i_ka_sa_ja\|i-ka-sa-ja]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |
 | [[wiki/linear-b-names/unanalyzed/names/i/i_na_ne\|i-na-ne]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |
 | [[wiki/linear-b-names/unanalyzed/names/i/i_na_ni_ja\|i-na-ni-ja]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |
-| [[wiki/linear-b-names/unanalyzed/names/i/i_na_pi\|i-na-pi]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
-| [[wiki/linear-b-names/unanalyzed/names/i/i_pe_me_de_ja_qe\|i-pe-me-de-ja-qe]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
+| [[wiki/linear-b-names/unanalyzed/names/i/i_na_pi\|i-na-pi]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |
+| [[wiki/linear-b-names/aegean/names/i_pe_me_de_ja_qe\|i-pe-me-de-ja-qe]] | Sanctuary haplography i-pe-me-de-ja&lt;-jo&gt;-qe of Pre-Greek goddess i-pe-me-de-ja (adapted into Greek Ἰφιμέδεια; PY Tn 316 v.4) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/unanalyzed/names/i/i_te_re_wa\|i-te-re-wa]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |
-| [[wiki/linear-b-names/unanalyzed/names/j/ja_pe_re_so\|ja-pe-re-so]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/aegean/names/ja_pe_re_so\|ja-pe-re-so]] | Knossian Fs-series Pre-Greek -so sanctuary/recipient (KN Fs 23.1, DAMOS 23; beside pa-de, e-ti-wa, sa-na-to-de) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/j/ja_po\|ja-po]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/j/ja_qo\|ja-qo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/k/ka_di_ti_ja\|ka-di-ti-ja]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN |
@@ -199,16 +186,16 @@ updated: 2026-12-13T14:02:17Z
 | [[wiki/linear-b-names/unanalyzed/names/k/ka_mo\|ka-mo]] | Κάμων, Σκάμων | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/unanalyzed/names/k/ka_pa\|ka-pa]] | Σκάφᾶ, Σκάφη, καρπά | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | TH, PY, KN |
 | [[wiki/linear-b-names/unanalyzed/names/k/ka_pe_se_wa_o\|ka-pe-se-wa-o]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
-| [[wiki/linear-b-names/unanalyzed/names/k/ka_ra_do_ro\|ka-ra-do-ro]] | χάραδρος, Χάραβρος, Χαλάβριοι | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
-| [[wiki/linear-b-names/unanalyzed/names/k/ka_ra_do_ro_de\|ka-ra-do-ro-de]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/ka_ra_do_ro\|ka-ra-do-ro]] | Greek toponym Χάραδρος (8th of the Nine Towns of the Pylian Hither Province; parent of confirmed ka-ra-do-ro-de) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/ka_ra_do_ro_de\|ka-ra-do-ro-de]] | Greek allative \*Χάραδρόν-δε of Pylian Hither Province 8th town ka-ra-do-ro (Χάραδρος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/k/ka_ro\|ka-ro]] | Κάλλων, Χάρων, Χαίρων | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | KN, PY, TH |
 | [[wiki/linear-b-names/unanalyzed/names/k/ka_ro_ke_e\|ka-ro-ke-e]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |
 | [[wiki/linear-b-names/unanalyzed/names/k/ka_ru_no\|ka-ru-no]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/k/ka_ru_to\|ka-ru-to]] | Κάρυστος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | TH |
 | [[wiki/linear-b-names/unanalyzed/names/k/ka_ta_no\|ka-ta-no]] | Κάντανος, Κάν, Καστάνωρ | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY, KN |
-| [[wiki/linear-b-names/mycenaean-greek/names/ka_ta_ra\|ka-ta-ra]] | Κατρεύς, Κάτρα, Κάτρη | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
-| [[wiki/linear-b-names/unanalyzed/names/k/ka_ta_ra_i\|ka-ta-ra-i]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
-| [[wiki/linear-b-names/unanalyzed/names/k/ka_ta_ra_pi\|ka-ta-ra-pi]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/aegean/names/ka_ta_ra\|ka-ta-ra]] | Western Cretan Pre-Greek toponym Κάτρη / \*Κάτραι (parent of ka-ta-ra-i, ka-ta-ra-pi) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Unhedged Greek | KN |
+| [[wiki/linear-b-names/aegean/names/ka_ta_ra_i\|ka-ta-ra-i]] | Greek dative-locative plural -āhi of western Cretan Pre-Greek toponym ka-ta-ra (KN Co 906.1, DAMOS 837) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Unhedged Greek | KN |
+| [[wiki/linear-b-names/aegean/names/ka_ta_ra_pi\|ka-ta-ra-pi]] | Greek instrumental-locative plural -āphi of western Cretan Pre-Greek toponym ka-ta-ra (KN V(2) 145.4, DAMOS 139) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Unhedged Greek | KN |
 | [[wiki/linear-b-names/unanalyzed/names/k/ka_u_da\|ka-u-da]] | Γαύδα, Γαύδος, Καύδα | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/unanalyzed/names/k/ka_zo_de\|ka-zo-de]] | Χαλκιόν, Χαλκίς, κασκός | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | TH |
 | [[wiki/linear-b-names/unanalyzed/names/k/ke_e\|ke-e]] | Κέες, Κέως, Κηλε | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
@@ -221,20 +208,21 @@ updated: 2026-12-13T14:02:17Z
 | [[wiki/linear-b-names/unanalyzed/names/k/ki_ka_ne_wi_jo_de\|ki-ka-ne-wi-jo-de]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/unanalyzed/names/k/ki_ra_di_ja\|ki-ra-di-ja]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/ki_ri_ta_de\|ki-ri-ta-de]] | Greek allative enclitic -de attached to Cretan toponym ki-ri-ta (cf. locative ki-ri-ta-i, KN Od 5003.A) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Footnote only | KN |
-| [[wiki/linear-b-names/unanalyzed/names/k/ki_ri_ta_i\|ki-ri-ta-i]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/ki_ri_ta_i\|ki-ri-ta-i]] | Greek dative-locative plural /klitāhi/ (&lt; κλίτη / κλισίη; matching curated ki-ri-ta-de) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Footnote only | KN |
 | [[wiki/linear-b-names/unanalyzed/names/k/ki_wo_na_de\|ki-wo-na-de]] | κίων | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/k/ko_i_no\|ko-i-no]] | βλήχων, γλάχων, γλήχων | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | MY |
 | [[wiki/linear-b-names/unanalyzed/names/k/ko_ni_da_jo\|ko-ni-da-jo]] | Κοντιδάς, Κοντιδαίος, κονίς | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/unanalyzed/names/k/ko_no\|ko-no]] | Σχοίνον, κοινόν, κοτήριον | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | KN, MY, PY, MA |
-| [[wiki/linear-b-names/mycenaean-greek/names/ko_no_so\|ko-no-so]] | Κνωσός, Κκόσσος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
+| [[wiki/linear-b-names/aegean/names/ko_no_so\|ko-no-so]] | Cretan Pre-Greek -σσος palatial capital Κνωσός (Egyptian ku-nu-šꜣ; parent of ko-no-so-de, ko-no-si-ja) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Unhedged Greek | KN |
+| [[wiki/linear-b-names/aegean/names/ko_no_so_de\|ko-no-so-de]] | Greek allative -de of confirmed Cretan Pre-Greek capital ko-no-so (Κνωσόν-δε; fixing upstream ethn tag) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Unhedged Greek | KN |
 | [[wiki/linear-b-names/unanalyzed/names/k/ko_ri_to\|ko-ri-to]] | Κόρινθος, Κορφθείς | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/k/ko_ro_du_wo\|ko-ro-du-wo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/unanalyzed/names/k/ko_ro_jo_wo_wi_ja\|ko-ro-jo-wo-wi-ja]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |
 | [[wiki/linear-b-names/unanalyzed/names/k/ko_ro_te_wi_jo\|ko-ro-te-wi-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only |  |
 | [[wiki/linear-b-names/unanalyzed/names/k/ko_tu_we\|ko-tu-we]] | Γόρτυς, Γόρτυ, Γόρτυος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/k/ko_tu_wo\|ko-tu-wo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
-| [[wiki/linear-b-names/mycenaean-greek/names/ku_do_ni_ja\|ku-do-ni-ja]] | Κυδωνία, Κύδωνες | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
-| [[wiki/linear-b-names/mycenaean-greek/names/ku_do_ni_ja_de\|ku-do-ni-ja-de]] |  | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
+| [[wiki/linear-b-names/aegean/names/ku_do_ni_ja\|ku-do-ni-ja]] | Western Cretan Pre-Greek toponym Κυδωνία (Egyptian ktny; parent of ku-do-ni-ja-de, ku-do-ni-jo) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Unhedged Greek | KN |
+| [[wiki/linear-b-names/aegean/names/ku_do_ni_ja_de\|ku-do-ni-ja-de]] | Greek allative -de of confirmed western Cretan Pre-Greek toponym ku-do-ni-ja (Κυδωνίαν-δε) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Unhedged Greek | KN |
 | [[wiki/linear-b-names/unanalyzed/names/k/ku_pa_ri_so\|ku-pa-ri-so]] | Κυπαρισσός | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek |  |
 | [[wiki/linear-b-names/unanalyzed/names/k/ku_pa_sa\|ku-pa-sa]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/aegean/names/ku_ta_i_to\|ku-ta-i-to]] | \*Kutaiton (explicit -ai- spelling variant of Cretan toponym ku-ta-to; classical Κύταιον) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
@@ -242,7 +230,6 @@ updated: 2026-12-13T14:02:17Z
 | [[wiki/linear-b-names/unanalyzed/names/k/ku_te_ra3\|ku-te-ra3]] | θηρα | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/k/ku_te_re_u_pi\|ku-te-re-u-pi]] | Κύθηρα, Χυτρεύω, χυτρεός | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/k/ku_te_we_so\|ku-te-we-so]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | TH |
-| [[wiki/linear-b-names/unanalyzed/names/k/ku_te_we_wo\|ku-te-we-wo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology |  |
 | [[wiki/linear-b-names/unanalyzed/names/m/ma_ne\|ma-ne]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/unanalyzed/names/m/ma_no_we\|ma-no-we]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/m/ma_ra_ne_nu_we\|ma-ra-ne-nu-we]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
@@ -253,14 +240,13 @@ updated: 2026-12-13T14:02:17Z
 | [[wiki/linear-b-names/unanalyzed/names/m/ma_ro\|ma-ro]] | Εὐμάρων, Κρωμμώδων, Μάλιγος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | KN, PY |
 | [[wiki/linear-b-names/unanalyzed/names/m/ma_ro_pi\|ma-ro-pi]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/m/ma_sa\|ma-sa]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN |
-| [[wiki/linear-b-names/unanalyzed/names/m/ma_sa_de\|ma-sa-de]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/unanalyzed/names/m/ma_sa_de\|ma-sa-de]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN |
 | [[wiki/linear-b-names/unanalyzed/names/m/ma_se\|ma-se]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/m/ma_se_de\|ma-se-de]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |
 | [[wiki/linear-b-names/aegean/names/ma_so_mo\|ma-so-mo]] | Knossian Hand 118 Pre-Greek -mo toponym (KN Dl(1a) 932.B, 7721.B; beside da-ta-ra-mo, qa-mo, su-ri-mo, u-qa-mo) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/m/ma_so_qe\|ma-so-qe]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN |
 | [[wiki/linear-b-names/unanalyzed/names/m/ma_ta\|ma-ta]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |
-| [[wiki/linear-b-names/unanalyzed/names/m/ma_ta_qe\|ma-ta-qe]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | MY |
-| [[wiki/linear-b-names/unanalyzed/names/m/ma_to_pu_ro\|ma-to-pu-ro]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
+| [[wiki/linear-b-names/unanalyzed/names/m/ma_to_pu_ro\|ma-to-pu-ro]] | Μάτρη, Μάτροπολος, Παλαίπολος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/m/ma_to_ro_pu_ro\|ma-to-ro-pu-ro]] | Μάτρη, Μάτροπολος, Παλαίπολος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/m/me_a_de\|me-a-de]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/m/me_ka_o\|me-ka-o]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |
@@ -270,18 +256,17 @@ updated: 2026-12-13T14:02:17Z
 | [[wiki/linear-b-names/unanalyzed/names/m/me_ra_de\|me-ra-de]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN |
 | [[wiki/linear-b-names/unanalyzed/names/m/me_sa_po\|me-sa-po]] | Μεσσαπέαι, Μέσοστος, Μεσοσάιος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/m/me_ta_pa\|me-ta-pa]] | Μέταπα, Κόκκλος, Μέτανα | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
-| [[wiki/linear-b-names/unanalyzed/names/m/me_ta_pa_de\|me-ta-pa-de]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
+| [[wiki/linear-b-names/unanalyzed/names/m/me_ta_pa_de\|me-ta-pa-de]] | Μέταπα, Κόκκλος, Μέτανα | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/aegean/names/me_te_to\|me-te-to]] | Pre-Greek Pylian -to toponym (allative me-te-to-de, PY An 35.2) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | PY |
-| [[wiki/linear-b-names/unanalyzed/names/m/me_te_to_de\|me-te-to-de]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
+| [[wiki/linear-b-names/aegean/names/me_te_to_de\|me-te-to-de]] | Greek allative -de of curated Pylian Pre-Greek -to toponym me-te-to (PY An 35.2) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/me_za_na\|me-za-na]] | Μεσσάνα, Μεσάλων | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/m/mo_ro_ko_wo_wo_pi\|mo-ro-ko-wo-wo-pi]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |
 | [[wiki/linear-b-names/unanalyzed/names/m/mu_ta_pi\|mu-ta-pi]] | Μυρτών, Μύρτα, μύρτα | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/m/mu_to_wo_ti\|mu-to-wo-ti]] | Μυρτά, Μυρτο, Μυρτοδάση | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/n/na_i_se_wi_jo\|na-i-se-wi-jo]] | ΝαϊσέFιος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/n/na_pe_re_wa\|na-pe-re-wa]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |
-| [[wiki/linear-b-names/unanalyzed/names/n/ne_de_we\|ne-de-we]] | ΝεδεFεί(ει) | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek |  |
 | [[wiki/linear-b-names/mycenaean-greek/names/ne_de_we_e\|ne-de-we-e]] | Νέβρος, Νέδα, Νεβρένι | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
-| [[wiki/linear-b-names/unanalyzed/names/n/ne_do_wo_ta_de\|ne-do-wo-ta-de]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/ne_do_wo_ta_de\|ne-do-wo-ta-de]] | Accusative singular + allative -de (\*Nedwonta-de, 'to the Nedōn') of the eastern Messenian river toponym ne-do-wo-te (Νέδων) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/ne_do_wo_te\|ne-do-wo-te]] | Νέδων | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/n/ne_se_e_we\|ne-se-e-we]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/unanalyzed/names/n/ne_wo_ki_to\|ne-wo-ki-to]] | \*Αγέλαος, \*Αμφίαλος, \*Αμφίδωρος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
@@ -291,12 +276,12 @@ updated: 2026-12-13T14:02:17Z
 | [[wiki/linear-b-names/unanalyzed/names/o/o_ke_u_ri_jo\|o-ke-u-ri-jo]] | Ὡκαλέα, Οἰχαλία, Ὀγχητός | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | TH |
 | [[wiki/linear-b-names/unanalyzed/names/o/o_na\|o-na]] | βία, κλά, φορ | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | KN, PY |
 | [[wiki/linear-b-names/unanalyzed/names/o/o_pi_ke_ri_jo\|o-pi-ke-ri-jo]] | Σχεῖον, σχεδόν, σχεδός | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
-| [[wiki/linear-b-names/unanalyzed/names/o/o_pi_ke_ri_jo_de\|o-pi-ke-ri-jo-de]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
+| [[wiki/linear-b-names/unanalyzed/names/o/o_pi_ke_ri_jo_de\|o-pi-ke-ri-jo-de]] | Σχεῖον, σχεδόν, σχεδός | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/o/o_pi_me_ne\|o-pi-me-ne]] | μήν, μήνός, μηνί | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/o/o_pi_ra_i_ja\|o-pi-ra-i-ja]] | Κυθηροδίους, Λούπιος, ίαν | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/o_re_e_wo\|o-re-e-wo]] | ήρων, ὀρεός, ὄρος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/o/o_re_mo_a_ke_re_u\|o-re-mo-a-ke-re-u]] | Τρυπ, μος, ἄγρεός | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
-| [[wiki/linear-b-names/mycenaean-greek/names/o_ru_ma_to\|o-ru-ma-to]] | Ἐρύμανθος, Ορυμανθος, Ἐρυμανθος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
+| [[wiki/linear-b-names/aegean/names/o_ru_ma_to\|o-ru-ma-to]] | Peloponnesian Pre-Greek -νθος toponym Ἐρύμανθος (tagged aegean_ntho_toponym) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/o/o_ta_re_wo\|o-ta-re-wo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/o/o_te_pe_o_jo\|o-te-pe-o-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/unanalyzed/names/o/o_wi_to_no\|o-wi-to-no]] | ΌFιτνος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
@@ -315,17 +300,16 @@ updated: 2026-12-13T14:02:17Z
 | [[wiki/linear-b-names/unanalyzed/names/p/pe_ra2\|pe-ra2]] | Πέλγα, Πέλλα, Φηραί | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | KN, PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/pe_ra2_ko_ra_i_ja\|pe-ra2-ko-ra-i-ja]] | πέρα, Αιγαλέον | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek |  |
 | [[wiki/linear-b-names/mycenaean-greek/names/pe_ra3_ko_ra_i_ja\|pe-ra3-ko-ra-i-ja]] | πέρα, πέραν, πέρας | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
-| [[wiki/linear-b-names/unanalyzed/names/p/pe_ra_a_ko_ra_i_ja\|pe-ra-a-ko-ra-i-ja]] | περαίαιχωραίαι(= ‘πέρα- χώρα’) | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek |  |
-| [[wiki/linear-b-names/unanalyzed/names/p/pe_ra_ko_ra_i_ja\|pe-ra-ko-ra-i-ja]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/pe_ra_ko_ra_i_ja\|pe-ra-ko-ra-i-ja]] | Simple-ra orthographic variant (or scribal spelling) of the Pylian Further Province toponym pe-ra3-ko-ra-i-ja (\*Perā-aigolaiā / \*Peraigolaiā, 'beyond Aigaleon') | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/aegean/names/pe_re_star82_jo\|pe-re-\*82-jo]] | Pylian sanctuary derivative in -jo of Pre-Greek theonym pe-re-\*82 (PY Tn 316 v.4, DAMOS 4985) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Footnote only | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/pe_re_u_ro_na_de\|pe-re-u-ro-na-de]] | Πλευρών, Πλευρῶν, Πλευρῶνα | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/p/pe_re_wo_te\|pe-re-wo-te]] | φρέαρ, φλεώς, φλεγόν | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/p/pe_to_no\|pe-to-no]] | Πέθνος, Πέψνος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
-| [[wiki/linear-b-names/unanalyzed/names/p/pe_to_no_de\|pe-to-no-de]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
+| [[wiki/linear-b-names/unanalyzed/names/p/pe_to_no_de\|pe-to-no-de]] | Πέθνος, Πέψνος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/p/pi_ka_na\|pi-ka-na]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/aegean/names/pi_ru_te\|pi-ru-te]] | \*Piruns, dative-locative \*Pirunthei (Pre-Greek -νθ- toponym parallel to Τίρυνς, -υνθος) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/unanalyzed/names/p/pi_star19_te\|pi-\*19-te]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
-| [[wiki/linear-b-names/unanalyzed/names/p/pi_star82\|pi-\*82]] | Πίσα, Πίο, Πίοά | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
+| [[wiki/linear-b-names/aegean/names/pi_star82\|pi-\*82]] | Major Pylian Hither Province district toponym containing undeciphered sign \*82 (parent of curated pi-\*82-de) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/aegean/names/pi_star82_de\|pi-\*82-de]] | Greek allative -de of Pylian Hither Province district toponym pi-\*82 (PY Vn 20.3, DAMOS 5033) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Footnote only | PY |
 | [[wiki/linear-b-names/unanalyzed/names/p/pi_we_re\|pi-we-re]] | Πίέος, Πίερος, Πίον | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/p/po_i_ti_jo\|po-i-ti-jo]] | Φοιτίαι, Φοίτιος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | KN |
@@ -333,13 +317,13 @@ updated: 2026-12-13T14:02:17Z
 | [[wiki/linear-b-names/unanalyzed/names/p/po_ru_ko_ro_te_wi_jo\|po-ru-ko-ro-te-wi-jo]] | πολύκροτος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/p/po_ti_ja_ke_e\|po-ti-ja-ke-e]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |
 | [[wiki/linear-b-names/unanalyzed/names/p/po_ti_ro\|po-ti-ro]] | ναυτίλοι, ποντίλος, ναοτίλος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | KN |
-| [[wiki/linear-b-names/unanalyzed/names/p/po_to_a_ja_de\|po-to-a-ja-de]] | Πτωία, Πτώς, Πτωλαιος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek |  |
+| [[wiki/linear-b-names/mycenaean-greek/names/po_to_a_ja_de\|po-to-a-ja-de]] | Πτῷον | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek |  |
 | [[wiki/linear-b-names/unanalyzed/names/p/po_to_ro_wa_pi\|po-to-ro-wa-pi]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/unanalyzed/names/p/po_wi_te_ja\|po-wi-te-ja]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/unanalyzed/names/p/pu2_ra2_a_ke_re_u\|pu2-ra2-a-ke-re-u]] | Αχιλλεύς, Πυλία, Πυραγρεύς | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/p/pu2_ra2_a_ki_ri_jo\|pu2-ra2-a-ki-ri-jo]] | Πυραγρεύς, Φυλλάθ, αγροί | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/aegean/names/pu_na_so\|pu-na-so]] | Major central Cretan Pre-Greek -σσος toponym (10 KN witnesses incl. Cg 979 pu-na-so-qe; ethnic pu-na-si-jo; pair pu-na-to) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
-| [[wiki/linear-b-names/unanalyzed/names/p/pu_na_so_qe\|pu-na-so-qe]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/aegean/names/pu_na_so_qe\|pu-na-so-qe]] | Enclitic -qe form of confirmed central Cretan Pre-Greek -σσος toponym pu-na-so (KN Cg 979+, DAMOS 896, Hand 109) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/pu_ro\|pu-ro]] | Πύλος, αλακότεια, φύλον | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/pu_ro_jo\|pu-ro-jo]] |  | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/p/pu_so\|pu-so]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN |
@@ -347,13 +331,13 @@ updated: 2026-12-13T14:02:17Z
 | [[wiki/linear-b-names/aegean/names/qa_na_no_to\|qa-na-no-to]] | Pre-Greek Cretan -to toponym (4× KN Hand 117 sheep records) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/q/qa_nwa_so\|qa-nwa-so]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN |
 | [[wiki/linear-b-names/unanalyzed/names/q/qa_ra\|qa-ra]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN |
-| [[wiki/linear-b-names/unanalyzed/names/q/qa_ra2_to_de\|qa-ra2-to-de]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | TH |
+| [[wiki/linear-b-names/unanalyzed/names/q/qa_ra2_to_de\|qa-ra2-to-de]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | TH |
 | [[wiki/linear-b-names/aegean/names/qa_ra_i_so\|qa-ra-i-so]] | \*Kʷraisos (classical Πραισός, Eteocretan φ̣ραισοι on PRA 2; MY ethnic qa-ra-si-jo) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Footnote only | KN |
 | [[wiki/linear-b-names/unanalyzed/names/q/qa_sa_ro_we\|qa-sa-ro-we]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN |
 | [[wiki/linear-b-names/unanalyzed/names/q/qe_re_me_e\|qe-re-me-e]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |
-| [[wiki/linear-b-names/unanalyzed/names/q/qe_re_me_ti_re\|qe-re-me-ti-re]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
+| [[wiki/linear-b-names/unanalyzed/names/q/qe_re_me_ti_re\|qe-re-me-ti-re]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |
 | [[wiki/linear-b-names/unanalyzed/names/q/qe_re_me_ti_wo\|qe-re-me-ti-wo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |
-| [[wiki/linear-b-names/unanalyzed/names/q/qi_ko_we_e\|qi-ko-we-e]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/aegean/names/qi_ko_we_e\|qi-ko-we-e]] | Cretan Pre-Greek -es- locative toponym directly paralleling confirmed \*56-ko-we / \*56-ko-we-e (KN C(2) 911.5, DAMOS 842, Hand 111) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/q/qi_wo\|qi-wo]] | βίων, βίος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | TH |
 | [[wiki/linear-b-names/unanalyzed/names/q/qo_pi_ja\|qo-pi-ja]] | Βελφοί, Δελφοί, Δολφοί | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/q/qo_ro_mu_ro\|qo-ro-mu-ro]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |
@@ -369,7 +353,7 @@ updated: 2026-12-13T14:02:17Z
 | [[wiki/linear-b-names/aegean/names/ra_to\|ra-to]] | Lato (\*Λατός / Λάτω—Pre-Greek Cretan -to toponym) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/unanalyzed/names/r/ra_u_ra_ti_ja\|ra-u-ra-ti-ja]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |
 | [[wiki/linear-b-names/unanalyzed/names/r/ra_wa_ra_ta\|ra-wa-ra-ta]] | ΛάFρανθα(ι) | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
-| [[wiki/linear-b-names/mycenaean-greek/names/ra_wa_ra_ta2\|ra-wa-ra-ta2]] | Λαυρανθία, λαύρα | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
+| [[wiki/linear-b-names/aegean/names/ra_wa_ra_ta2\|ra-wa-ra-ta2]] | Pylian Further Province Pre-Greek -nth- toponym \*Λαυρανθία / ra-u-ra-ti-ja | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/r/re_ka_ta_ne\|re-ka-ta-ne]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/re_pe_u_ri_jo\|re-pe-u-ri-jo]] | Λέπρεον, Λεπέ, Λεπέβλος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/r/re_qa_se_wo\|re-qa-se-wo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |
@@ -378,14 +362,14 @@ updated: 2026-12-13T14:02:17Z
 | [[wiki/linear-b-names/unanalyzed/names/r/re_u_ko_to\|re-u-ko-to]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/re_u_ko_to_ro\|re-u-ko-to-ro]] | Λεῦκτρον, Λεύκτρον | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/r/ri_jo\|ri-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY, KN, TI |
-| [[wiki/linear-b-names/unanalyzed/names/r/ri_jo_no\|ri-jo-no]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/aegean/names/ri_jo_no\|ri-jo-no]] | Major central Cretan Pre-Greek toponym forming triad with ri-u-no and curated ri-\*65-no (28 KN occ., Wilson Group II) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/r/ri_na_jo\|ri-na-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/r/ri_na_ko_ro\|ri-na-ko-ro]] | Λιναγύροι, άγιέρω, άγυρος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/r/ri_sa_pi\|ri-sa-pi]] | Λίσα, Λισα, Λισσα | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/r/ri_so_wa\|ri-so-wa]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN, PY |
 | [[wiki/linear-b-names/unanalyzed/names/r/ri_so_we_ja\|ri-so-we-ja]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/aegean/names/ri_star65_no\|ri-\*65-no]] | Cretan Pre-Greek toponym forming Judson's strongest \*65 = ju triad with ri-jo-no and ri-u-no (KN Np(1) 49, DAMOS 46) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
-| [[wiki/linear-b-names/unanalyzed/names/r/ri_u_no\|ri-u-no]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/aegean/names/ri_u_no\|ri-u-no]] | Cretan Pre-Greek toponym completing the triad with curated ri-jo-no and ri-\*65-no (KN Xd 149+3121.4, DAMOS 143, RCT 124-θ) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/r/ro_o_wa\|ro-o-wa]] | ΡοόFα | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/r/ro_ro_ni_ja\|ro-ro-ni-ja]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/unanalyzed/names/r/ro_ru\|ro-ru]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN, TH |
@@ -395,8 +379,7 @@ updated: 2026-12-13T14:02:17Z
 | [[wiki/linear-b-names/aegean/names/ru_ki_so\|ru-ki-so]] | Cretan Pre-Greek -so toponym alternating with ru-ki-to (KN Db 1297.B, DAMOS 1196, Hand 117; scribal-error rival ru-ki-&lt;to&gt; noted) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/aegean/names/ru_ki_to\|ru-ki-to]] | Lyktos / Lykastos (\*Λύκι(σ)τος—Pre-Greek Cretan -to toponym) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/ru_ko\|ru-ko]] | Λύγκος, Λύκος, Λύκων | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
-| [[wiki/linear-b-names/unanalyzed/names/r/ru_ko_a2_ke_re_u_te\|ru-ko-a2-ke-re-u-te]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
-| [[wiki/linear-b-names/unanalyzed/names/r/ru_ko_a_ze_re_u_te\|ru-ko-a-ze-re-u-te]] | Λυγὸς, Λυκία, Λυκο | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek |  |
+| [[wiki/linear-b-names/unanalyzed/names/r/ru_ko_a2_ke_re_u_te\|ru-ko-a2-ke-re-u-te]] | Λυγὸς, Λυκία, Λυκο | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/s/sa_jo\|sa-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/s/sa_ma_da\|sa-ma-da]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/s/sa_ma_ra\|sa-ma-ra]] | Σαμάρα | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
@@ -415,7 +398,6 @@ updated: 2026-12-13T14:02:17Z
 | [[wiki/linear-b-names/unanalyzed/names/s/si_ra_si_ja\|si-ra-si-ja]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/s/si_ra_so\|si-ra-so]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology |  |
 | [[wiki/linear-b-names/unanalyzed/names/s/si_re_wa\|si-re-wa]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
-| [[wiki/linear-b-names/unanalyzed/names/s/si_za\|si-za]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/s/so_ro_pe_o\|so-ro-pe-o]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/unanalyzed/names/s/so_wo_te\|so-wo-te]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/unanalyzed/names/star/star47_da\|\*47-da]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN |
@@ -433,9 +415,8 @@ updated: 2026-12-13T14:02:17Z
 | [[wiki/linear-b-names/unanalyzed/names/t/ta_ra_ke_wi\|ta-ra-ke-wi]] | Αἰτύ, Θραχέγγα, Τράχεια | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/t/ta_ra_qo\|ta-ra-qo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/t/ta_to\|ta-to]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |
-| [[wiki/linear-b-names/unanalyzed/names/t/ta_to_qe\|ta-to-qe]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
-| [[wiki/linear-b-names/unanalyzed/names/t/ta_u_pa_du_we\|ta-u-pa-du-we]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
-| [[wiki/linear-b-names/unanalyzed/names/t/te_ko_to_a_pe\|te-ko-to-a-pe]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
+| [[wiki/linear-b-names/aegean/names/ta_u_pa_du_we\|ta-u-pa-du-we]] | Knossian Pre-Greek -du-we toponym sharing Cretan termination with si-ja-du-we and o-du-we (KN E 843A.4, DAMOS 776, Hand 102a) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/te_ko_to_a_pe\|te-ko-to-a-pe]] | Mycenaean Greek compound toponym variant of te-ko-to-na-pe (τέκτων ἄπης, PY An 5.1–.5, DAMOS 4324) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/te_ko_to_na_pe\|te-ko-to-na-pe]] | τέκτων, ἄππο, εἰμί | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/t/te_mi_ti_ja\|te-mi-ti-ja]] | θέμις | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/t/te_pa_ra\|te-pa-ra]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
@@ -463,7 +444,7 @@ updated: 2026-12-13T14:02:17Z
 | [[wiki/linear-b-names/unanalyzed/names/t/to_ro_wa_so\|to-ro-wa-so]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/unanalyzed/names/t/to_wa\|to-wa]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY, TH |
 | [[wiki/linear-b-names/unanalyzed/names/t/tu_ni_ja\|tu-ni-ja]] | Ἐλτυνία, Ελτυνία | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | KN |
-| [[wiki/linear-b-names/mycenaean-greek/names/tu_qa_ni_ja_so\|tu-qa-ni-ja-so]] | πανέαι | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
+| [[wiki/linear-b-names/aegean/names/tu_qa_ni_ja_so\|tu-qa-ni-ja-so]] | Knossian Pre-Greek -σσος name/toponym (auto-seeded Greek only via spurious OCR candidate 'πανέαι') | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Unhedged Greek | KN |
 | [[wiki/linear-b-names/unanalyzed/names/t/tu_ri_so\|tu-ri-so]] | Τυλισός | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/tu_ru_we_u\|tu-ru-we-u]] | Θρύον, Θρυ, εός | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/t/tu_wi_jo\|tu-wi-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
@@ -476,7 +457,7 @@ updated: 2026-12-13T14:02:17Z
 | [[wiki/linear-b-names/unanalyzed/names/u/u_po_jo\|u-po-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/aegean/names/u_qa_mo\|u-qa-mo]] | Cretan district toponym built on qa-mo with Pre-Greek prefix u- | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/aegean/names/u_ra_star86\|u-ra-\*86]] | Pylian toponym containing Linear A–inherited undeciphered sign AB86 (PY Na 466, DAMOS 4818, Hand 1) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | PY |
-| [[wiki/linear-b-names/unanalyzed/names/u/u_ta_no\|u-ta-no]] | Ἴτανος, Τάνος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | KN |
+| [[wiki/linear-b-names/aegean/names/u_ta_no\|u-ta-no]] | Central Cretan Pre-Greek toponym (Wilson Group III; parent of curated ethnic u-ta-ni-jo) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/unanalyzed/names/u/u_wa_si\|u-wa-si]] | Υανοι, Υαντες, βαντες | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/w/wa_a2_te_pi\|wa-a2-te-pi]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/unanalyzed/names/w/wa_a2_te_we\|wa-a2-te-we]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
@@ -484,7 +465,6 @@ updated: 2026-12-13T14:02:17Z
 | [[wiki/linear-b-names/unanalyzed/names/w/wa_no_jo\|wa-no-jo]] | Άρνος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/w/wa_re_u_ka_ra\|wa-re-u-ka-ra]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology |  |
 | [[wiki/linear-b-names/unanalyzed/names/w/wa_si_ro\|wa-si-ro]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN |
-| [[wiki/linear-b-names/unanalyzed/names/w/wa_ti_jo\|wa-ti-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KH |
 | [[wiki/linear-b-names/aegean/names/wa_to\|wa-to]] | Unidentified West Cretan Pre-Greek -to toponym (KN C 902, Co 903; TH Z ISJs) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Footnote only | TH, KN |
 | [[wiki/linear-b-names/unanalyzed/names/w/wa_wo_u_de\|wa-wo-u-de]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/unanalyzed/names/w/wi_ja_da_ra\|wi-ja-da-ra]] | Ἰάνειρα, δφά, Τάννιφα | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
@@ -497,10 +477,8 @@ updated: 2026-12-13T14:02:17Z
 | [[wiki/linear-b-names/unanalyzed/names/w/wo_tu_wa_ne\|wo-tu-wa-ne]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/wo_wo\|wo-wo]] | ὅρος, οὖρος, ὄρρος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY, KN |
 | [[wiki/linear-b-names/unanalyzed/names/z/za_e_to_ro\|za-e-to-ro]] | Ζαέθροι | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
-| [[wiki/linear-b-names/unanalyzed/names/z/za_ma_e_wi_a\|za-ma-e-wi-a]] | ΖαμαέFια(ι) | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek |  |
 | [[wiki/linear-b-names/unanalyzed/names/z/za_ma_e_wi_ja\|za-ma-e-wi-ja]] | Αἰγαλέον | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/z/za_ma_e_wi_ja_qe\|za-ma-e-wi-ja-qe]] | ΖαμαέFια(ι) | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/z/ze_i_ja_ka_ra_na\|ze-i-ja-ka-ra-na]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |
-| [[wiki/linear-b-names/unanalyzed/names/z/ze_pu2_ra\|ze-pu2-ra]] | Ἀδρήστεια | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek |  |
 | [[wiki/linear-b-names/mycenaean-greek/names/ze_pu2_ro\|ze-pu2-ro]] | Ζέφυρος, Ξεφύρων, ξέφυρος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek |  |
 <!-- END kaphtor:record -->

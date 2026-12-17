@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY", "KN", "MY", "TH"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:39Z
 ---
 
 # po-ti-ni-ja
@@ -44,7 +44,7 @@ Divine name (Unhedged Greek: πότνια) · `𐀡𐀴𐀛𐀊`.
 | Tablet series | An, Cc, Fr, Gg(1), M, Of, Oi, Tn, Un, Vn, X |
 | Administrative domains | fragment unknown, livestock, mixed accounting, oil food ritual, personnel, spices aromatics, vessels, vessels furniture, wool textile |
 | Scribal hands | H103, H12, H140, H15, H18, H2, H21, H303, H44, H64 |
-| Tablets | KN Gg(1) 702.2, KN M 729.2, KN M 745\[+\]7374.2, KN X 444.1, MY Oi 704.1, PY An 1281+$frr.(11).9, PY Cc 665.1, PY Fr 1206+1210+1260.1, PY Fr 1225.1, PY Fr 1231+$fr..1, PY Fr 1235.2, PY Fr 1236.1, PY Un 219+$frr..7, TH Of(-) 36.2, PY Vn 1341.4, PY Tn 316.4 |
+| Tablets | KN Gg(1) 702.2, KN M 729.2, KN M 745\[+\]7374.2, KN X 444.1, MY Oi 704.1, PY An 1281+$frr.(11).9, PY Cc 665.1, PY Fr 1206+1210+1260.1, PY Fr 1225.1, PY Fr 1231+$fr.1, PY Fr 1235.2, PY Fr 1236.1, PY Un 219+$frr.7, TH Of(-) 36.2, PY Vn 1341.4, PY Tn 316.4 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

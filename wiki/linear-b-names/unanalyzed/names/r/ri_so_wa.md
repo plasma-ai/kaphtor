@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN", "PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:49Z
 ---
 
 # ri-so-wa
@@ -54,7 +54,7 @@ Personal name (Footnote only) · `𐀪𐀰𐀷`.
 | Tablet series | Aq, Sc |
 | Administrative domains | military equipment, personnel |
 | Scribal hands | H21 |
-| Tablets | KN Sc 7756.3, PY Aq 218+$fr..3 |
+| Tablets | KN Sc 7756.3, PY Aq 218+$fr.3 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

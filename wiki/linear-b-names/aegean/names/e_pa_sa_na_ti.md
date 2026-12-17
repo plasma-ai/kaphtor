@@ -5,13 +5,13 @@ desc: "Linear B female personal name at Pylos: Pre-Greek woman's name showing e-
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "e-pa-sa-na-ti"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
 greek_certainty: "footnote_only"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # e-pa-sa-na-ti
@@ -74,7 +74,7 @@ Textbook Pre-Greek initial e-/i- fluctuation attested across Hand 1 (e-pa-sa-na-
 | Tablet series | En, Ep |
 | Administrative domains | landholding |
 | Scribal hands | H1 |
-| Tablets | PY En 74+$frr..13, PY Ep 212+1018+1162.5 |
+| Tablets | PY En 74+$frr.13, PY Ep 212+1018+1162.5 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 
@@ -82,7 +82,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. e-pa-sa-na-ti; Vol. I, p. 222; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. e-pa-sa-na-ti; Vol. I, p. 222; apparatus: aegean |
 | Killen 2024 | Glossary, p. 953 |
 | Nakassis 2013 | #217, p. 248, certain |
 | Literature | DMic I:222, 281; Killen 2024:954; Nakassis 2013 |

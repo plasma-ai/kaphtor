@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Knossos: Knossian Pre-Greek -zo shepherd p
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "ri-ma-zo"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
 greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # ri-ma-zo
@@ -35,7 +35,7 @@ updated: 2026-12-13T14:34:21Z
 | Consonantal skeleton | `r-m-z` |
 | Root or stratum | Pre-Greek / Minoan -zo suffixal series at Knossos |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]] |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_zo_za_suffix\|Pre-Greek -zo / -za suffix]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_zo_za_suffix\|Aegean -zo / -za suffix]] |
 
 ## Note
 
@@ -66,7 +66,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. ri-ma-zo; Vol. II, p. 254; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. ri-ma-zo; Vol. II, p. 254; apparatus: aegean |
 | Killen 2024 | Glossary, p. 1026 |
 | Literature | DMic II:255; Killen 2024:1027; Civitillo 2025:4 n. 17 |
 

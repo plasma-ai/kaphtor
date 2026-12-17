@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Pylos: Pylian personal name with Linear A 
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "ka-ra-*56-so"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
 greek_certainty: "none"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # ka-ra-*56-so

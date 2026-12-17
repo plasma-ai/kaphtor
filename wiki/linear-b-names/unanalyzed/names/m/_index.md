@@ -3,7 +3,7 @@ name: wiki/linear-b-names/unanalyzed/names/m
 title: "M"
 desc: "Unanalyzed active intact Linear B names opening with the letter M."
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:02:17Z
+updated: 2026-12-17T17:41:45Z
 ---
 
 # M
@@ -30,8 +30,6 @@ updated: 2026-12-13T14:02:17Z
 
 [[wiki/linear-b-names/unanalyzed/names/m/ma_ki_ro_ne|ma_ki_ro_ne]]: Linear B male personal name at Knossos. Unanalyzed; No Greek etymology.
 
-[[wiki/linear-b-names/unanalyzed/names/m/ma_na_so|ma_na_so]]: Linear B male personal name. Unanalyzed; No Greek etymology.
-
 [[wiki/linear-b-names/unanalyzed/names/m/ma_ne|ma_ne]]: Linear B place name at Pylos. Unanalyzed; No Greek etymology.
 
 [[wiki/linear-b-names/unanalyzed/names/m/ma_ni_ko|ma_ni_ko]]: Linear B male personal name at Pylos (Hedged Greek: Μάνιχος, Μανίχειος). Unanalyzed.
@@ -43,10 +41,6 @@ updated: 2026-12-13T14:02:17Z
 [[wiki/linear-b-names/unanalyzed/names/m/ma_no_we|ma_no_we]]: Linear B place name at Knossos. Unanalyzed; No Greek etymology.
 
 [[wiki/linear-b-names/unanalyzed/names/m/ma_ra|ma_ra]]: Linear B male personal name at Knossos, Pylos. Unanalyzed; No Greek etymology.
-
-[[wiki/linear-b-names/unanalyzed/names/m/ma_ra2_wa|ma_ra2_wa]]: Linear B personal name (Hedged Greek: Μαρραίος). Unanalyzed.
-
-[[wiki/linear-b-names/unanalyzed/names/m/ma_ra3_wa|ma_ra3_wa]]: Linear B personal name at Pylos. Unanalyzed; No Greek etymology.
 
 [[wiki/linear-b-names/unanalyzed/names/m/ma_ra_me_na|ma_ra_me_na]]: Linear B female personal name at Pylos. Unanalyzed; Footnote only.
 
@@ -68,8 +62,6 @@ updated: 2026-12-13T14:02:17Z
 
 [[wiki/linear-b-names/unanalyzed/names/m/ma_re_wa|ma_re_wa]]: Linear B personal name at Malia. Unanalyzed; No Greek etymology.
 
-[[wiki/linear-b-names/unanalyzed/names/m/ma_re_wo|ma_re_wo]]: Linear B male personal name at Pylos. Unanalyzed; No Greek etymology.
-
 [[wiki/linear-b-names/unanalyzed/names/m/ma_ri|ma_ri]]: Linear B place name at Knossos. Unanalyzed; Footnote only.
 
 [[wiki/linear-b-names/unanalyzed/names/m/ma_ri_jo|ma_ri_jo]]: Linear B place name at Knossos. Unanalyzed; No Greek etymology.
@@ -77,8 +69,6 @@ updated: 2026-12-13T14:02:17Z
 [[wiki/linear-b-names/unanalyzed/names/m/ma_ri_ne_we|ma_ri_ne_we]]: Linear B male personal name at Knossos. Unanalyzed; Footnote only.
 
 [[wiki/linear-b-names/unanalyzed/names/m/ma_ri_ne_wo|ma_ri_ne_wo]]: Linear B male personal name at Knossos. Unanalyzed; No Greek etymology.
-
-[[wiki/linear-b-names/unanalyzed/names/m/ma_ri_ti_jo|ma_ri_ti_jo]]: Linear B ethnonym (Hedged Greek: μαλθί(Fι)ος). Unanalyzed.
 
 [[wiki/linear-b-names/unanalyzed/names/m/ma_ri_ti_wi_jo|ma_ri_ti_wi_jo]]: Linear B male personal name at Pylos, Knossos and 1 more. Unanalyzed; No Greek etymology.
 
@@ -90,13 +80,11 @@ updated: 2026-12-13T14:02:17Z
 
 [[wiki/linear-b-names/unanalyzed/names/m/ma_sa|ma_sa]]: Linear B place name at Knossos. Unanalyzed; Footnote only.
 
-[[wiki/linear-b-names/unanalyzed/names/m/ma_sa_de|ma_sa_de]]: Linear B place name at Knossos. Unanalyzed; No Greek etymology.
+[[wiki/linear-b-names/unanalyzed/names/m/ma_sa_de|ma_sa_de]]: Linear B place name at Knossos. Unanalyzed; Footnote only.
 
 [[wiki/linear-b-names/unanalyzed/names/m/ma_se|ma_se]]: Linear B place name at Knossos. Unanalyzed; No Greek etymology.
 
 [[wiki/linear-b-names/unanalyzed/names/m/ma_se_de|ma_se_de]]: Linear B male personal name at Pylos. Unanalyzed; Footnote only.
-
-[[wiki/linear-b-names/unanalyzed/names/m/ma_si_du_wo|ma_si_du_wo]]: Linear B male personal name. Unanalyzed; No Greek etymology.
 
 [[wiki/linear-b-names/unanalyzed/names/m/ma_so_ni_jo|ma_so_ni_jo]]: Linear B male personal name at Pylos (Hedged Greek: Μάσσων, Μασσόνιος). Unanalyzed.
 
@@ -108,13 +96,11 @@ updated: 2026-12-13T14:02:17Z
 
 [[wiki/linear-b-names/unanalyzed/names/m/ma_ta_i|ma_ta_i]]: Linear B male personal name at Pylos. Unanalyzed; Footnote only.
 
-[[wiki/linear-b-names/unanalyzed/names/m/ma_ta_qe|ma_ta_qe]]: Linear B place name at Mycenae. Unanalyzed; No Greek etymology.
+[[wiki/linear-b-names/unanalyzed/names/m/ma_ta_qe|ma_ta_qe]]: Linear B female personal name at Mycenae. Unanalyzed; No Greek etymology.
 
 [[wiki/linear-b-names/unanalyzed/names/m/ma_ta_u_ro|ma_ta_u_ro]]: Linear B male personal name at Knossos (Hedged Greek: Μάσταυρος). Unanalyzed.
 
 [[wiki/linear-b-names/unanalyzed/names/m/ma_ta_wo|ma_ta_wo]]: Linear B male personal name at Pylos (Hedged Greek: Μάργος, Μάτ). Unanalyzed.
-
-[[wiki/linear-b-names/unanalyzed/names/m/ma_te_we|ma_te_we]]: Linear B personal name. Unanalyzed; No Greek etymology.
 
 [[wiki/linear-b-names/unanalyzed/names/m/ma_ti_jo|ma_ti_jo]]: Linear B male personal name at Knossos (Hedged Greek: Μάντιος, μάντις). Unanalyzed.
 
@@ -122,15 +108,13 @@ updated: 2026-12-13T14:02:17Z
 
 [[wiki/linear-b-names/unanalyzed/names/m/ma_ti_ri|ma_ti_ri]]: Linear B personal name at Knossos. Unanalyzed; No Greek etymology.
 
-[[wiki/linear-b-names/unanalyzed/names/m/ma_to_pu_ro|ma_to_pu_ro]]: Linear B place name at Pylos. Unanalyzed; No Greek etymology.
+[[wiki/linear-b-names/unanalyzed/names/m/ma_to_pu_ro|ma_to_pu_ro]]: Linear B place name at Pylos (Hedged Greek: Μάτρη, Μάτροπολος). Unanalyzed.
 
 [[wiki/linear-b-names/unanalyzed/names/m/ma_to_ro_pu_ro|ma_to_ro_pu_ro]]: Linear B place name at Pylos (Hedged Greek: Μάτρη, Μάτροπολος). Unanalyzed.
 
 [[wiki/linear-b-names/unanalyzed/names/m/ma_u_ti_jo|ma_u_ti_jo]]: Linear B male personal name at Pylos. Unanalyzed; Footnote only.
 
 [[wiki/linear-b-names/unanalyzed/names/m/ma_wa_si_jo|ma_wa_si_jo]]: Linear B male personal name at Pylos. Unanalyzed; No Greek etymology.
-
-[[wiki/linear-b-names/unanalyzed/names/m/ma_zu|ma_zu]]: Linear B female personal name. Unanalyzed; No Greek etymology.
 
 [[wiki/linear-b-names/unanalyzed/names/m/me_a_de|me_a_de]]: Linear B male personal name at Knossos. Unanalyzed; No Greek etymology.
 
@@ -162,13 +146,9 @@ updated: 2026-12-13T14:02:17Z
 
 [[wiki/linear-b-names/unanalyzed/names/m/me_ta_pa|me_ta_pa]]: Linear B place name at Pylos (Hedged Greek: Μέταπα, Κόκκλος). Unanalyzed.
 
-[[wiki/linear-b-names/unanalyzed/names/m/me_ta_pa_de|me_ta_pa_de]]: Linear B place name at Pylos. Unanalyzed; No Greek etymology.
-
-[[wiki/linear-b-names/unanalyzed/names/m/me_ta_ra_wo|me_ta_ra_wo]]: Linear B personal name at Knossos. Unanalyzed; No Greek etymology.
+[[wiki/linear-b-names/unanalyzed/names/m/me_ta_pa_de|me_ta_pa_de]]: Linear B place name at Pylos (Hedged Greek: Μέταπα, Κόκκλος). Unanalyzed.
 
 [[wiki/linear-b-names/unanalyzed/names/m/me_ta_ri_ko_wo|me_ta_ri_ko_wo]]: Linear B male personal name at Knossos. Unanalyzed; Footnote only.
-
-[[wiki/linear-b-names/unanalyzed/names/m/me_te_to_de|me_te_to_de]]: Linear B place name at Pylos. Unanalyzed; No Greek etymology.
 
 [[wiki/linear-b-names/unanalyzed/names/m/me_te_we|me_te_we]]: Linear B male personal name at Pylos. Unanalyzed; Footnote only.
 
@@ -187,8 +167,6 @@ updated: 2026-12-13T14:02:17Z
 [[wiki/linear-b-names/unanalyzed/names/m/me_za_wo|me_za_wo]]: Linear B male personal name at Knossos. Unanalyzed; Hedged Greek.
 
 [[wiki/linear-b-names/unanalyzed/names/m/mi_ja_ra_ro|mi_ja_ra_ro]]: Linear B male personal name at Knossos. Unanalyzed; No Greek etymology.
-
-[[wiki/linear-b-names/unanalyzed/names/m/mi_jo_qa|mi_jo_qa]]: Linear B female personal name at Pylos. Unanalyzed; No Greek etymology.
 
 [[wiki/linear-b-names/unanalyzed/names/m/mi_ka_to|mi_ka_to]]: Linear B male personal name at Knossos. Unanalyzed; No Greek etymology.
 
@@ -215,8 +193,6 @@ updated: 2026-12-13T14:02:17Z
 [[wiki/linear-b-names/unanalyzed/names/m/mo_re|mo_re]]: Linear B male personal name at Knossos. Unanalyzed; Footnote only.
 
 [[wiki/linear-b-names/unanalyzed/names/m/mo_ro_ko_wo_wo_pi|mo_ro_ko_wo_wo_pi]]: Linear B place name at Pylos. Unanalyzed; Footnote only.
-
-[[wiki/linear-b-names/unanalyzed/names/m/mo_ro_po_ro|mo_ro_po_ro]]: Linear B personal name (Hedged Greek: Mόροπλος). Unanalyzed.
 
 [[wiki/linear-b-names/unanalyzed/names/m/mu_da|mu_da]]: Linear B personal name at Knossos. Unanalyzed; No Greek etymology.
 

@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:47Z
 ---
 
 # pu-ra-ko
@@ -52,7 +52,11 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. pu-ra-ko\[; Vol. II, p. 171 |
+| DMic Supl. 2020 | s.v. pu-ra-ko\[; p. 287; modification |
+| Killen 2024 | Glossary, p. 1016 |
 | Ventris & Chadwick 1956 | p. 424, Appendix II: Index of Personal Names |
 | linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | DMic II, p. 171 (s.v. pu-ra-ko\[); DMic Supl. 2020, p. 287 (s.v. pu-ra-ko\[); Killen 2024 Glossary, p. 1016 (s.v. pu-ra-ko\[) |
 
 <!-- END kaphtor:record -->

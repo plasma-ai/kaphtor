@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: false
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:42Z
 ---
 
 # e-wi-te-u
@@ -57,7 +57,7 @@ Male personal name (Footnote only) · `𐀁𐀹𐀳𐀄`.
 | Tablet series | Cn |
 | Administrative domains | livestock |
 | Scribal hands | H1 |
-| Tablets | PY Cn 437+1063+$frr.\[+\]490+$fr..5 |
+| Tablets | PY Cn 437+1063+$frr.\[+\]490+$fr.5 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

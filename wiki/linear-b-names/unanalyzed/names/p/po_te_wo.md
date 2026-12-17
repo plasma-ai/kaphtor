@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/unanalyzed/names/p/po_te_wo
 title: "po-te-wo"
-desc: "Linear B personal name at Pylos. Unanalyzed; No Greek etymology."
+desc: "Linear B personal name at Pylos (Hedged Greek: Ποντεύς, Ποσθεύς). Unanalyzed."
 tags: ["linear-b-names", "unanalyzed", "personal-name"]
 kind: "lb_name"
 form: "po-te-wo"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
-greek_certainty: "none"
+greek_certainty: "hedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:47Z
 ---
 
 # po-te-wo
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Personal name (No Greek etymology) · `𐀡𐀳𐀺`.
+Personal name (Hedged Greek: Ποντεύς, Ποσθεύς, πέφθω, πόντος) · `𐀡𐀳𐀺`.
 
 | Field | Value |
 |---|---|
@@ -31,7 +31,8 @@ Personal name (No Greek etymology) · `𐀡𐀳𐀺`.
 | Linear B script | `𐀡𐀳𐀺` |
 | Language layer | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] |
 | Standing | Unanalyzed |
-| Greek certainty | No Greek etymology |
+| Greek certainty | Hedged Greek |
+| Greek candidates | Ποντεύς, Ποσθεύς, πέφθω, πόντος, στολόσοφος |
 | Consonantal skeleton | `p-t-w` |
 
 ## Compared forms
@@ -62,7 +63,7 @@ Personal name (No Greek etymology) · `𐀡𐀳𐀺`.
 | Tablet series | En, Eo |
 | Administrative domains | landholding |
 | Scribal hands | H1, H41 |
-| Tablets | PY En 467+$frr..3, PY Eo 268.1 |
+| Tablets | PY En 467+$frr.3, PY Eo 268.1 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

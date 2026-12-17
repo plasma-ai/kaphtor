@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:49Z
 ---
 
 # ru-da-to
@@ -34,7 +34,7 @@ Male personal name (Footnote only) · `𐀬𐀅𐀵`.
 | Greek certainty | Footnote only |
 | Greek candidates | Αυγκήρος, Αυγκύς, Λυδής, Λυδία, Λυδός, Λυκία, Λυκίας, Λυκτία |
 | Consonantal skeleton | `r-d-t` |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_to_anthroponym\|Pre-Greek -to anthroponyms]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_to_anthroponym\|Aegean -to anthroponyms]] |
 
 ## Compared forms
 

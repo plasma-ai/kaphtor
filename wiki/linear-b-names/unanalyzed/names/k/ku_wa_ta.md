@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:44Z
 ---
 
 # ku-wa-ta
@@ -34,7 +34,7 @@ Male personal name (Footnote only) · `𐀓𐀷𐀲`.
 | Greek certainty | Footnote only |
 | Greek candidates | Κωστάς |
 | Consonantal skeleton | `k-w-t` |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_ta_anthroponym\|Pre-Greek -ta anthroponyms]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_ta_anthroponym\|Aegean -ta anthroponyms]] |
 
 ## Compared forms
 

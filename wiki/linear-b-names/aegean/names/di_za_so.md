@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Knossos: Knossian Pre-Greek -so personal n
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "di-za-so"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
 greek_certainty: "hedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # di-za-so
@@ -35,7 +35,7 @@ updated: 2026-12-13T14:34:21Z
 | Greek candidates | ζας, ζασ |
 | Consonantal skeleton | `d-z-s` |
 | Root or stratum | Pre-Greek / Minoan di-z- + -so/-zo stem |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_ssos_sa_suffix\|Pre-Greek -ssos / -sa suffix]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_ssos_sa_suffix\|Aegean -ssos / -sa suffix]] |
 
 ## Note
 

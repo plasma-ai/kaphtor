@@ -5,13 +5,13 @@ desc: "Linear B place name at Pylos: Pre-Greek Messenian Further Province topony
 tags: ["linear-b-names", "aegean", "place-name"]
 kind: "lb_name"
 form: "a-si-ja-ti-ja"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
 greek_certainty: "hedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # a-si-ja-ti-ja
@@ -70,7 +70,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. a-si-ja-ti-ja; Vol. I, p. 109; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. a-si-ja-ti-ja; Vol. I, p. 109; apparatus: aegean |
 | DMic Supl. 2020 | s.v. a-si-ja-ti-ja; p. 58; modification |
 | Killen 2024 | Glossary, p. 935 |
 | Ventris & Chadwick 1956 | p. 143, V.9 |

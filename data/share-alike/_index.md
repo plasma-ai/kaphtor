@@ -4,7 +4,7 @@ title: Share-alike data
 desc: "Share-alike reference corpora: ORAEC/TLA Earlier/Late Egyptian & Demotic, UD_Egyptian-PC, SAE Leipzig glossary, ORACC Amarna Egyptian & Levant LBA, Coptic Lexicon v1.2, Wiktionary Egyptian, Trismegistos, LSJ & Diodorus, OSHB Hebrew, EUPT Ugaritic, LatInfLexi Latin, TLHdig Anatolian/Hurrian/Hattic, BONUS_SCRIBA, Hittite Divine Names, ORACC CC0/ePSD2, and DAMOS Linear B."
 tags: [data, share-alike]
 created: 2026-10-22T18:14:10Z
-updated: 2026-12-13T14:02:29Z
+updated: 2026-12-17T17:33:14Z
 ---
 
 # Share-alike data
@@ -31,7 +31,7 @@ updated: 2026-12-13T14:02:29Z
 
 [[data/share-alike/latin/_index|latin/]]: The 816,985 inflected Latin word forms of the LiLa LatInfLexi lexicon, CC BY-SA 4.0.
 
-[[data/share-alike/linear-b/_index|linear-b/]]: Linear B syllabic tokens of Pylos and Knossos plus the firewalled Linear B onomasticon control layer (3,537 entries, 625 curated overrides, 1,897 source-level comparisons), CC BY-NC-SA 4.0 / CC BY 4.0.
+[[data/share-alike/linear-b/_index|linear-b/]]: Linear B syllabic tokens of Pylos and Knossos plus the firewalled Linear B onomasticon control layer (3,448 entries, 1,108 curated overrides, 3,475 source-level comparisons), CC BY-NC-SA 4.0 / CC BY 4.0.
 
 [[data/share-alike/oracc-levant/_index|oracc-levant/]]: The 2,583 ORACC editions of Ugarit's Akkadian texts, the Amarna letters and the Statue of Idrimi, with 7,122 translation units, 1,153 find numbers and 11,155 proper-name occurrences, CC BY-SA 3.0.
 

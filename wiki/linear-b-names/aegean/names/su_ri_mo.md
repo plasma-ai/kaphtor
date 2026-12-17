@@ -5,13 +5,13 @@ desc: "Linear B place name at Knossos: Pre-Greek central Cretan -mo toponym. Aeg
 tags: ["linear-b-names", "aegean", "place-name"]
 kind: "lb_name"
 form: "su-ri-mo"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "PROBABLE"
 greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # su-ri-mo
@@ -35,7 +35,7 @@ updated: 2026-12-13T14:34:21Z
 | Consonantal skeleton | `s-r-m` |
 | Root or stratum | Pre-Greek / Minoan -mo toponymic series |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]] |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_mo_series\|Pre-Greek -mo series]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_mo_series\|Aegean -mo series]] |
 
 ## Note
 
@@ -58,7 +58,7 @@ Major Wilson Group III central-Cretan toponym in the Pre-Greek -mo series alongs
 | Tablet series | Am(2), Da, Db, Dd, De, Df, Dg, Dl(1a), Dn, Dv, L(4), Od, Pp, X |
 | Administrative domains | fragment unknown, livestock, mixed accounting, personnel, textile, wool textile |
 | Scribal hands | H117, H118, H119, H208 |
-| Tablets | KN Am(2) 821+$frr..1, KN Da 1108.2, KN Da 1162.2, KN Db 1105+1446.2, KN Db 1340+5263+$fr..2, KN Dd 1106+1489+5591.2, KN Dd 1402+1593+2007.2, KN Dd 2010+5180+5266.2, KN Dd 5344+5408.2, KN De 5336+7201+7263+$frr..2, KN Df 5391+5395+5658.2, KN Dg 1101.2, KN Dg 1102.2, KN Dg 1107+1465.2, KN Dg 1438+1604+5387.2, KN Dl(1a) 949+7145+7660.2, KN Dn 1089+1414+5373.1, KN Dv 1103.2, KN Dv 1104.2, KN Dv 5219+5574.2 and 7 more |
+| Tablets | KN Am(2) 821+$frr.1, KN Da 1108.2, KN Da 1162.2, KN Db 1105+1446.2, KN Db 1340+5263+$fr.2, KN Dd 1106+1489+5591.2, KN Dd 1402+1593+2007.2, KN Dd 2010+5180+5266.2, KN Dd 5344+5408.2, KN De 5336+7201+7263+$frr.2, KN Df 5391+5395+5658.2, KN Dg 1101.2, KN Dg 1102.2, KN Dg 1107+1465.2, KN Dg 1438+1604+5387.2, KN Dl(1a) 949+7145+7660.2, KN Dn 1089+1414+5373.1, KN Dv 1103.2, KN Dv 1104.2, KN Dv 5219+5574.2 and 7 more |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

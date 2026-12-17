@@ -5,13 +5,13 @@ desc: "Linear B place name at Knossos: Minoan Cretan toponym. Aegean, Confirmed.
 tags: ["linear-b-names", "aegean", "place-name"]
 kind: "lb_name"
 form: "se-to-i-ja"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CONFIRMED"
 greek_certainty: "hedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # se-to-i-ja
@@ -74,7 +74,7 @@ Read-only cross-link ([[wiki/linear-b-names/guide/linear_a_overlaps|all Linear A
 | Tablet series | Ak(1), As, As(1), As(2), Da, Dc, Do, Dq(4), Lc(1), Le, Mc, Sd, Ws(1), X |
 | Administrative domains | fragment unknown, livestock, military equipment, mixed accounting, personnel, sealings labels, textile |
 | Scribal hands | H101, H103, H106, H117, H124, H128, H132 |
-| Tablets | KN Ak(1) 634+5767.2, KN As 40+5093.7, KN As(2) 1516.20, KN As(1) 5755.1, KN Da 1392+1619+7112+$fr..2, KN Dc 5687+7154+7209+8414+8683.2, KN $Do 1054.1, KN $Do 7740.1, KN Dq(4) 438.1, KN $Dq(4) 686.1, KN Lc(1) 525.2, KN Le 654.4, KN Mc 4464+8305+8613+$frr.(4).2, KN Sd 4407+4414.2, KN Ws(1) 8493.1, KN X 660.2, KN X 5040+7600.2 |
+| Tablets | KN Ak(1) 634+5767.2, KN As 40+5093.7, KN As(2) 1516.20, KN As(1) 5755.1, KN Da 1392+1619+7112+$fr.2, KN Dc 5687+7154+7209+8414+8683.2, KN $Do 1054.1, KN $Do 7740.1, KN Dq(4) 438.1, KN $Dq(4) 686.1, KN Lc(1) 525.2, KN Le 654.4, KN Mc 4464+8305+8613+$frr.(4).2, KN Sd 4407+4414.2, KN Ws(1) 8493.1, KN X 660.2, KN X 5040+7600.2 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

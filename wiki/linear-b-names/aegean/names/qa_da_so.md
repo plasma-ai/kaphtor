@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Knossos: Pēdasos / Kʷādasos. Aegean, Pr
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "qa-da-so"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "PROBABLE"
 greek_certainty: "hedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # qa-da-so
@@ -36,7 +36,7 @@ updated: 2026-12-13T14:34:21Z
 | Consonantal skeleton | `q-d-s` |
 | Root or stratum | Pre-Greek -ssos suffix |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]] |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_ssos_sa_suffix\|Pre-Greek -ssos / -sa suffix]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_ssos_sa_suffix\|Aegean -ssos / -sa suffix]] |
 
 ## Note
 

@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:40Z
 ---
 
 # a-ta-no
@@ -50,7 +50,7 @@ Male personal name (Hedged Greek: Ἀντήνωρ, Αντάνων, Αντήνω�
 | Tablet series | As(1), As(3), Ve |
 | Administrative domains | personnel, vessels |
 | Scribal hands | H103, H105, H115 |
-| Tablets | KN As(1) 603+8157+$fr..1, KN As(3) 1520\[+\]1526.3, KN Ve 569.1 |
+| Tablets | KN As(1) 603+8157+$fr.1, KN As(3) 1520\[+\]1526.3, KN Ve 569.1 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

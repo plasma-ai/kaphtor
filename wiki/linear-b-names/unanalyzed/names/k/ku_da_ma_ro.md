@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: false
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:44Z
 ---
 
 # ku-da-ma-ro
@@ -53,7 +53,7 @@ Male personal name (Footnote only) · `𐀓𐀅𐀔𐀫`.
 | Tablet series | Es |
 | Administrative domains | landholding |
 | Scribal hands | H1, H11 |
-| Tablets | PY Es 644.13, PY Es 650+$fr..14, PY Es 652\[+\]1453\[+\]$frr..1 |
+| Tablets | PY Es 644.13, PY Es 650+$fr.14, PY Es 652\[+\]1453\[+\]$frr.1 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

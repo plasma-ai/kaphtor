@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: []
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:42Z
 ---
 
 # e-u-po-ro
@@ -47,6 +47,8 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. e-u-po-ro-qe; Vol. I, p. 263 |
 | Ventris & Chadwick 1956 | p. 418, Appendix II: Index of Personal Names |
+| Literature | DMic I, p. 263 (s.v. e-u-po-ro-qe); Killen 2024 (Docs.³), p. 960 (s.v. e-u-po-ro(-qe)); Ventris & Chadwick 1956 (Docs.), p. 418 (s.v. e-u-po-ro) |
 
 <!-- END kaphtor:record -->

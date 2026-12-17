@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/semitic/names/mi_sa_ra_jo
 title: "mi-sa-ra-jo"
-desc: "Linear B male personal name: Misraios. Semitic, Probable."
+desc: "Linear B male personal name: Misraios. Semitic, Speculative."
 tags: ["linear-b-names", "semitic", "personal-name", "ethnonym"]
 kind: "lb_name"
 form: "mi-sa-ra-jo"
 language_affiliation: "semitic"
-confidence_tier: "PROBABLE"
+confidence_tier: "SPECULATIVE"
 greek_certainty: "hedged"
 substantive: true
 sites: []
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:40Z
 ---
 
 # mi-sa-ra-jo
@@ -29,7 +29,7 @@ updated: 2026-12-13T14:34:21Z
 | Kind | [[wiki/linear-b-names/guide/kinds/people\|Personal name]], [[wiki/linear-b-names/guide/kinds/peoples\|Ethnonym]] |
 | Gender | Male |
 | Language layer | [[wiki/linear-b-names/semitic/_index\|Semitic]] |
-| Standing | Probable |
+| Standing | Speculative |
 | Greek certainty | Hedged Greek |
 | Greek candidates | Μισραίος |
 | Consonantal skeleton | `m-s-r-y` |

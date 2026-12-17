@@ -8,10 +8,10 @@ form: "ke-i-ja"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:44Z
 ---
 
 # ke-i-ja
@@ -33,6 +33,13 @@ Female personal name (No Greek etymology) · `𐀐𐀂𐀊`.
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `k-y` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Mycenaean Greek | ke-e, ke-i-jo | candidate | PY Qa 1303, ke-i-ja i\[-je-re-ja \]\*189 2. DMic I 336. Killen 2024, 971. Nakassis 2013 no. 365. PY Aa 93, Ad 295, Na 577. DMic I 336–337 s.vv. ke-e, ke-i-ja, ke-i-jo | DMic | A local place and its ethnic supply the base of the feminine. The word may be the recipient’s name or an ethnic designation. The title “priestess” is partly restored. |
+| Middle Assyrian archive | e-gi-ia | weak | PY Qa 1303, ke-i-ja i\[-je-re-ja \]\*189 2. DMic I 336. Killen 2024, 971. Nakassis 2013 no. 365. BATSH 18, 29 obv. 19 (ORACC P531144), DUMU e-gi-ia | di Mino | Egiya begins with a separate vowel. The Pylian ethnic series accounts more closely for ke-i-ja. |
 
 ## Pylos prosopography (Nakassis 2013)
 

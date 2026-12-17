@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Knossos: Minoan -ta personal name survivin
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "da-i-pi-ta"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "PROBABLE"
 greek_certainty: "hedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # da-i-pi-ta
@@ -35,7 +35,7 @@ updated: 2026-12-13T14:34:21Z
 | Greek candidates | δαί, ταξ |
 | Consonantal skeleton | `d-p-t` |
 | Root or stratum | Pre-Greek / Minoan -ta onomastic stratum |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_ta_anthroponym\|Pre-Greek -ta anthroponyms]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_ta_anthroponym\|Aegean -ta anthroponyms]] |
 
 ## Note
 

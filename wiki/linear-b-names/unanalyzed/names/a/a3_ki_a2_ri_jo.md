@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:40Z
 ---
 
 # a3-ki-a2-ri-jo
@@ -54,7 +54,7 @@ Male personal name (Hedged Greek: αἰγιαλός) · `𐁁𐀑𐁀𐀪𐀍`.
 | Tablet series | Fn |
 | Administrative domains | oil food ritual |
 | Scribal hands | H45 |
-| Tablets | PY Fn 79+1192.16, PY Fn 50+$fr..4 |
+| Tablets | PY Fn 79+1192.16, PY Fn 50+$fr.4 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 
@@ -62,9 +62,11 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. a₃-ki-a₂-ri-jo; Vol. I, p. 134 |
 | Killen 2024 | Glossary, p. 939 |
 | Nakassis 2013 | #131, p. 222, certain |
 | Ventris & Chadwick 1956 | p. 385, Appendix I |
 | linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | DMic I, p. 134 (s.v. a₃-ki-a₂-ri-jo); Killen 2024, Vol. II, Glossary, p. 939 (s.v. a₃-ki-a₂-ri-jo); Nakassis 2013, p. 222 (no. 131, s.v. a₃-ki-a₂-ri-jo) |
 
 <!-- END kaphtor:record -->

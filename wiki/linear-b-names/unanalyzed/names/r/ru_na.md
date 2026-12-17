@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: true
 sites: ["KN", "PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:49Z
 ---
 
 # ru-na
@@ -69,7 +69,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. ru-na; Vol. II, p. 270; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. ru-na; Vol. II, p. 270; apparatus: aegean |
 | Killen 2024 | Glossary, p. 1028 |
 | Nakassis 2013 | #766, p. 371, certain |
 | Ventris & Chadwick 1956 | p. 425, Appendix II: Index of Personal Names |

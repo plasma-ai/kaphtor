@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:39Z
 ---
 
 # sa-pa-ka-te-ri-ja
@@ -60,7 +60,7 @@ DMic Supl. 2020 (pp. 329–330) and Killen (1994:75; 2024:525, 1029) reject the 
 | Tablet series | Cf |
 | Administrative domains | livestock |
 | Scribal hands | H112 |
-| Tablets | KN Cf 941+1016+$fr..2 |
+| Tablets | KN Cf 941+1016+$fr.2 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 
@@ -69,7 +69,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Work | Citation |
 |---|---|
 | DMic I–II | s.v. sa-pa-ka-te-ri-ja; Vol. II, p. 280 |
-| DMic Supl. 2020 | s.v. sa-pa-ka-te-ri-ja; p. 329; modification; Nueva redacción; apparatus: pre_greek_minoan |
+| DMic Supl. 2020 | s.v. sa-pa-ka-te-ri-ja; p. 329; modification; Nueva redacción; apparatus: aegean |
 | Killen 2024 | Glossary, p. 1029 |
 | Literature | DMic Supl. 2020:329-330; Killen 2024:525, 1029; Judson 2020:78 n. 299 |
 

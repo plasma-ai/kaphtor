@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:51Z
 ---
 
 # ta-so
@@ -34,13 +34,13 @@ Male personal name (Hedged Greek: Στάσων) · `𐀲𐀰`.
 | Greek certainty | Hedged Greek |
 | Greek candidates | Στάσων |
 | Consonantal skeleton | `t-s` |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_ssos_sa_suffix\|Pre-Greek -ssos / -sa suffix]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_ssos_sa_suffix\|Aegean -ssos / -sa suffix]] |
 
 ## Compared forms
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Greek | Θάσος / Θάρσων / Στάσων | control | KN As(1) 608.4, Dv 5200.B, C(2) 911.9, .11, DAMOS 555, 1698, 842. DMic II 319 nn. 1, 3. Georgiev, Lexique s.v.; Docs. 425; Killen 2024, glossary s.v. ta-so | Georgiev; Docs. 425 via DMic II 319 n. 1 | Georgiev floats Θάσος? and Θάρσων?, Docs. (425) suggests Stasōn (Στάσων), and DMic II 319 n. 3 rejects Stella's τάρσος. Because Linear B omits initial s- before t, coda r, and final -n, two open signs overgenerate Greek readings; Killen leaves ta-so uninterpreted. |
+| Greek | Θάσος / Θάρσων / Στάσων | control | KN As(1) 608.4, Dv 5200.B, C(2) 911.9, .11, DAMOS 555, 1698, 842. DMic II 319 nn. 1, 3. Georgiev, Lexique s.v.; Docs. 425; Killen 2024, glossary s.v. ta-so | Georgiev; Docs. 425 via DMic II 319 n. 1 | Georgiev floats Θάσος? and Θάρσων?, Docs. (425) suggests Stasōn (Στάσων), and DMic II 319 n. 3 rejects Stella's τάρσος. Because Linear B spelling omits initial s- before t, coda r, and final -n, two open signs overgenerate Greek readings; Killen leaves ta-so uninterpreted. |
 | Mycenaean Greek context | ta-so (toponym hypothesis on KN C 911) | held | KN C(2) 911.9, .11, DAMOS 842. Lejeune, Mém. II 71 n. 33, 75 n. 55; MGL s.v. via DMic II 319 n. 3 | Lejeune; MGL via DMic II 319 n. 3 | Lejeune and MGL interpret ṭạ-so before do-e-ro on KN C(2) 911.9 and .11 as a toponym rather than a personal owner. Both signs are dotted in those two lines, whereas KN As(1) 608.4 (DAMOS 555) and KN Dv 5200.B (DAMOS 1698) firmly establish ta-so as a masculine anthroponym. |
 | Mycenaean Greek context | ta-su | control | KN Ln 1568.2b, DAMOS 1395. DMic II 319; Killen 2024, glossary s.v. ta-su | DMic II 319; Killen 2024, glossary s.v. ta-su | KN Ln 1568.2b records ta-su in a textile list of personal names, where scholars likewise split between Greek \*Θάρσυς and an unanalyzed Cretan s-stem. Comparison with ta-so at su-ri-mo highlights the ambiguity of disyllabic Cretan ta-sV names. |
 | Mycenaean Greek context | du-ta-so | control | KN Db 1159.B, DAMOS 1065. DMic I 198; Civitillo 2025, 4 n. 13 | Civitillo 2025, 4 n. 13 | Knossian flock keeper du-ta-so at pa-i-to belongs to Civitillo's inventory of Cretan -σσος personal names. Pairing with ta-so at su-ri-mo situates the shorter name inside the local pastoral -so group. |

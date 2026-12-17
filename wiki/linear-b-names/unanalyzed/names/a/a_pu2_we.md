@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:40Z
 ---
 
 # a-pu2-we
@@ -44,7 +44,7 @@ Place name (Hedged Greek: AφύFει) · `𐀀𐁆𐀸`.
 | Tablet series | An, Cn, Jn, Ma, Qa |
 | Administrative domains | bronze metal, livestock, mixed accounting, personnel |
 | Scribal hands | H1, H15, H2, H3 |
-| Tablets | PY An 427.1, PY Cn 608.7, PY Jn 693.6, PY Jn 829.8, PY Ma 124+$fr..1, PY Qa 1294+$fr..1 |
+| Tablets | PY An 427.1, PY Cn 608.7, PY Jn 693.6, PY Jn 829.8, PY Ma 124+$fr.1, PY Qa 1294+$fr.1 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 
@@ -52,7 +52,9 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. a-pu₂-we and a-pu₂-de; Vol. I, p. 90 |
 | Killen 2024 | Glossary, p. 932 |
 | linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | DMic I, pp. 90–91 (s.v. a-pu₂-we and a-pu₂-de); Killen 2024, p. 932 (s.v. a-pu₂-we) |
 
 <!-- END kaphtor:record -->

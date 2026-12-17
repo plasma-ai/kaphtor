@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/unanalyzed/names/a/a_ko_so_ta_o
 title: "a-ko-so-ta-o"
-desc: "Linear B male personal name at Pylos. Unanalyzed; No Greek etymology."
+desc: "Linear B male personal name at Pylos (Hedged Greek: Ἀλκοίτας, αλκς). Unanalyzed."
 tags: ["linear-b-names", "unanalyzed", "personal-name", "place-name"]
 kind: "lb_name"
 form: "a-ko-so-ta-o"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
-greek_certainty: "none"
+greek_certainty: "hedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:40Z
 ---
 
 # a-ko-so-ta-o
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (No Greek etymology) · `𐀀𐀒𐀰𐀲𐀃`.
+Male personal name (Hedged Greek: Ἀλκοίτας, αλκς, ἀγω, ἀλκς) · `𐀀𐀒𐀰𐀲𐀃`.
 
 | Field | Value |
 |---|---|
@@ -31,7 +31,8 @@ Male personal name (No Greek etymology) · `𐀀𐀒𐀰𐀲𐀃`.
 | Linear B script | `𐀀𐀒𐀰𐀲𐀃` |
 | Language layer | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] |
 | Standing | Unanalyzed |
-| Greek certainty | No Greek etymology |
+| Greek certainty | Hedged Greek |
+| Greek candidates | Ἀλκοίτας, αλκς, ἀγω, ἀλκς, ἀξων, Ἀλξάγων, Ἀλξότας, Ἀλξότᾱς |
 | Consonantal skeleton | `k-s-t` |
 | Strata | [[wiki/linear-b-names/guide/strata/py_cn\|Pylos Cn livestock]] |
 

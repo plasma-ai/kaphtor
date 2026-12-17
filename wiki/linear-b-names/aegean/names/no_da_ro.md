@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Knossos: Minoan -da-ro / thematized LA NO-
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "no-da-ro"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
 greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # no-da-ro
@@ -36,7 +36,7 @@ updated: 2026-12-13T14:34:21Z
 | Consonantal skeleton | `n-d-r` |
 | Root or stratum | Pre-Greek / Minoan -da-ro series (cf. LA NO-DA-RE, qa-si-da-ro, tu-ma-da-ro) |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]] |
-| Morphology | [[wiki/linear-b-names/guide/morphology/la_u_to_lb_o_thematization\|Linear A -u to Linear B -o thematization]], [[wiki/linear-b-names/guide/morphology/pre_greek_daro_maro\|Pre-Greek -daro / -maro series]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_daro_maro\|Aegean -daro / -maro series]], [[wiki/linear-b-names/guide/morphology/la_u_to_lb_o_thematization\|Linear A -u to Linear B -o thematization]] |
 
 ## Note
 
@@ -66,7 +66,7 @@ Civitillo (2025:5 fn. 15, 20; p. 9) flags no-da-ro as an exemplary case of Garc�
 | Tablet series | As(1), Dc |
 | Administrative domains | livestock, personnel |
 | Scribal hands | H103, H117 |
-| Tablets | KN As(1) 609+5866+8589+$fr..3, KN Dc 1228+1455+$fr..2 |
+| Tablets | KN As(1) 609+5866+8589+$fr.3, KN Dc 1228+1455+$fr.2 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 
@@ -74,7 +74,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. no-da-ro; Vol. I, p. 476; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. no-da-ro; Vol. I, p. 476; apparatus: aegean |
 | Literature | DMic I:476; Civitillo 2025:5, 9 |
 
 <!-- END kaphtor:record -->

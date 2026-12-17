@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/unanalyzed/names/e/e_pi_qo_ra2
 title: "e-pi-qo-ra2"
-desc: "Linear B place name at Pylos (Hedged Greek: ἐπίπολος, ἐπιβολή). Unanalyzed."
+desc: "Linear B place name at Pylos. Unanalyzed; Footnote only."
 tags: ["linear-b-names", "unanalyzed", "place-name"]
 kind: "lb_name"
 form: "e-pi-qo-ra2"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
-greek_certainty: "hedged"
+greek_certainty: "footnote_only"
 substantive: false
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:42Z
 ---
 
 # e-pi-qo-ra2
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Place name (Hedged Greek: ἐπίπολος, ἐπιβολή, ἐπιβολία) · `𐀁𐀠𐀦𐁈`.
+Place name (Footnote only) · `𐀁𐀠𐀦𐁈`.
 
 | Field | Value |
 |---|---|
@@ -30,8 +30,8 @@ Place name (Hedged Greek: ἐπίπολος, ἐπιβολή, ἐπιβολία)
 | Linear B script | `𐀁𐀠𐀦𐁈` |
 | Language layer | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] |
 | Standing | Unanalyzed |
-| Greek certainty | Hedged Greek |
-| Greek candidates | ἐπίπολος, ἐπιβολή, ἐπιβολία |
+| Greek certainty | Footnote only |
+| Greek candidates | Επι, Επιπολά, Εριφ, επιβολή, επιβολία, ολά, πολά, ωδία |
 | Consonantal skeleton | `p-q-r` |
 
 ## Attestations (DAMOS)
@@ -51,6 +51,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. e-pi-qo-ra; Vol. I, p. 226 |
 | Ventris & Chadwick 1956 | p. 391, Appendix I |
 
 <!-- END kaphtor:record -->

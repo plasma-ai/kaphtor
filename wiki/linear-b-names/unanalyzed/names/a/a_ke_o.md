@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:40Z
 ---
 
 # a-ke-o
@@ -57,7 +57,7 @@ Male personal name (Hedged Greek: κεος, λλος, ἀρκέω, ἄγειρα
 | Tablet series | An, Cc, Mb |
 | Administrative domains | livestock, mixed accounting, personnel |
 | Scribal hands | H14, H21, H22 |
-| Tablets | PY Cc 660.1, PY Mb 1378.1, PY Mb 1434.2, PY An 192+$fr..14 |
+| Tablets | PY Cc 660.1, PY Mb 1378.1, PY Mb 1434.2, PY An 192+$fr.14 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

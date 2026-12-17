@@ -5,13 +5,13 @@ desc: "Linear B place name at Knossos: Sybrita / Sygrita. Aegean, Confirmed."
 tags: ["linear-b-names", "aegean", "place-name"]
 kind: "lb_name"
 form: "su-ki-ri-ta"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CONFIRMED"
 greek_certainty: "hedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # su-ki-ri-ta
@@ -75,7 +75,7 @@ Read-only cross-link ([[wiki/linear-b-names/guide/linear_a_overlaps|all Linear A
 | Tablet series | Da, Db, Df, Dn, Dv |
 | Administrative domains | livestock |
 | Scribal hands | H117 |
-| Tablets | KN Da 1091+1413.3, KN Db 1324.2, KN Db 1327+1345+7681+7992+$fr..1, KN Df 1325+1494+5191+5267.2, KN Dn 1092+5379+$fr..2, KN Dv 5232+5686+8386+$fr..2 |
+| Tablets | KN Da 1091+1413.3, KN Db 1324.2, KN Db 1327+1345+7681+7992+$fr.1, KN Df 1325+1494+5191+5267.2, KN Dn 1092+5379+$fr.2, KN Dv 5232+5686+8386+$fr.2 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 
@@ -83,7 +83,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. su-ki-ri-ta; Vol. II, p. 302; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. su-ki-ri-ta; Vol. II, p. 302; apparatus: aegean |
 | Killen 2024 | Glossary, p. 1032 |
 | Ventris & Chadwick 1956 | p. 425, Appendix II: Index of Personal Names |
 | linearb.xyz | Chadwick & Ventris 1973, McArthur 1993 |

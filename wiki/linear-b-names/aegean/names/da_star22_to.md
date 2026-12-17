@@ -5,13 +5,13 @@ desc: "Linear B place name at Knossos, Eleusis: Pre-Greek Cretan toponym. Aegean
 tags: ["linear-b-names", "aegean", "place-name"]
 kind: "lb_name"
 form: "da-*22-to"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CONFIRMED"
 greek_certainty: "none"
 substantive: true
 sites: ["KN", "EL"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # da-*22-to
@@ -33,7 +33,7 @@ updated: 2026-12-13T14:34:21Z
 | Consonantal skeleton | `d-\*22-t` |
 | Root or stratum | Pre-Greek -ntʰo-/-to- toponym containing undeciphered \*22 |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_rct\|Knossos Room of the Chariot Tablets]], [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]], [[wiki/linear-b-names/guide/strata/kn_ak\|Knossos Ak textile workshops]] |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_ntho_toponym\|Pre-Greek -nthos toponyms]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_ntho_toponym\|Aegean -nthos toponyms]] |
 | Undeciphered signs | \*22 ([[wiki/linear-b-names/guide/undeciphered_signs\|all undeciphered-sign names]]) |
 
 ## Note
@@ -58,7 +58,7 @@ Pre-Greek Cretan toponym with \*22 (Jiménez Delgado 2024:434; Melena 1987:229).
 | Tablet series | Ak(2), As, C, Ce, Da, Db, Dc, Dd, De, Dk(1), Dn, Dq(1), Dq(3), Dv, F, Ga(3), Mc, Uf(2), X, Xd, Z |
 | Administrative domains | fragment unknown, livestock, mixed accounting, oil food ritual, personnel, spices aromatics, vase inscription |
 | Scribal hands | H101, H108, H117, H120, H121, H122, H124, H124-C, H132, H217, H223 |
-| Tablets | EL Z 1.1, KN Ak(2) 627+7025+$fr..1, KN As 40+5093.3, KN As 40+5093.4, KN As 40+5093.5, KN As 40+5093.6, KN Ce 59.3, KN C 5730.2, KN Da 1127.2, KN Da 1147.1, KN Da 1353+1467+$fr..2, KN Da 1401+7998+$fr..1, KN Da 7090.2, KN Db 1373+1475.1, KN Dc 1129.2, KN Dc 1130.2, KN Dc 1148.2, KN Dd 1149.2, KN Dd 1150.2, KN Dd 1380+7151+8608.2 and 16 more |
+| Tablets | EL Z 1.1, KN Ak(2) 627+7025+$fr.1, KN As 40+5093.3, KN As 40+5093.4, KN As 40+5093.5, KN As 40+5093.6, KN Ce 59.3, KN C 5730.2, KN Da 1127.2, KN Da 1147.1, KN Da 1353+1467+$fr.2, KN Da 1401+7998+$fr.1, KN Da 7090.2, KN Db 1373+1475.1, KN Dc 1129.2, KN Dc 1130.2, KN Dc 1148.2, KN Dd 1149.2, KN Dd 1150.2, KN Dd 1380+7151+8608.2 and 16 more |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

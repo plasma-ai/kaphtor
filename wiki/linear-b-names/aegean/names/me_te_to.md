@@ -5,13 +5,13 @@ desc: "Linear B place name at Pylos: Pre-Greek Pylian -to toponym. Aegean, Candi
 tags: ["linear-b-names", "aegean", "place-name"]
 kind: "lb_name"
 form: "me-te-to"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
 greek_certainty: "none"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # me-te-to
@@ -33,7 +33,7 @@ updated: 2026-12-13T14:34:21Z
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `m-t-t` |
 | Root or stratum | Pre-Greek -to toponymic stem me-te-to |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_to_toponym\|Pre-Greek -to toponyms]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_to_toponym\|Aegean -to toponyms]] |
 
 ## Note
 

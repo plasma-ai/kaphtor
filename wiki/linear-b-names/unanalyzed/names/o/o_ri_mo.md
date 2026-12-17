@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:47Z
 ---
 
 # o-ri-mo
@@ -34,7 +34,7 @@ Female personal name (No Greek etymology) · `𐀃𐀪𐀗`.
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `r-m` |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_ap\|Knossos Ap textile women]] |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_mo_series\|Pre-Greek -mo series]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_mo_series\|Aegean -mo series]] |
 
 ## Compared forms
 
@@ -53,7 +53,7 @@ Female personal name (No Greek etymology) · `𐀃𐀪𐀗`.
 | Tablet series | Ap(1) |
 | Administrative domains | personnel |
 | Scribal hands | H103 |
-| Tablets | KN Ap(1) 5748+5901+5923+8558+$frr..2 |
+| Tablets | KN Ap(1) 5748+5901+5923+8558+$frr.2 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

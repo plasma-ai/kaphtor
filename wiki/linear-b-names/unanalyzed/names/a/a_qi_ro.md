@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:40Z
 ---
 
 # a-qi-ro
@@ -60,7 +60,9 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. a-qi-ro; Vol. I, p. 92 |
 | Killen 2024 | Glossary, p. 932 |
 | linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | DMic I, p. 92 (s.v. a-qi-ro); Killen 2024, p. 932 (s.v. a-qi-ro) |
 
 <!-- END kaphtor:record -->

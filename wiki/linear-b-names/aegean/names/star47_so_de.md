@@ -5,13 +5,13 @@ desc: "Linear B place name at Knossos: Cretan Pre-Greek sanctuary toponym with L
 tags: ["linear-b-names", "aegean", "place-name"]
 kind: "lb_name"
 form: "*47-so-de"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "PROBABLE"
 greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # *47-so-de
@@ -61,7 +61,7 @@ Recurring Knossian oil-offering sanctuary combining Linear A–inherited AB47 wi
 | Tablet series | Fh |
 | Administrative domains | oil food ritual |
 | Scribal hands | H141 |
-| Tablets | KN Fh 351.1, KN Fh 357.1, KN Fh 393.1, KN $Fh 462+2008+5470.2, KN Fh 5430.1, KN $Fh 5479.1, KN $Fh 5501+$fr..1, KN Fh 9064+$fr..1 |
+| Tablets | KN Fh 351.1, KN Fh 357.1, KN Fh 393.1, KN $Fh 462+2008+5470.2, KN Fh 5430.1, KN $Fh 5479.1, KN $Fh 5501+$fr.1, KN Fh 9064+$fr.1 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:39Z
 ---
 
 # si-ma
@@ -68,7 +68,7 @@ Read-only cross-link ([[wiki/linear-b-names/guide/linear_a_overlaps|all Linear A
 | Tablet series | En, Eo |
 | Administrative domains | landholding |
 | Scribal hands | H1, H41 |
-| Tablets | PY En 609.9, PY Eo 211+$fr..5 |
+| Tablets | PY En 609.9, PY Eo 211+$fr.5 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 
@@ -76,7 +76,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. si-ma; Vol. II, p. 293; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. si-ma; Vol. II, p. 293; apparatus: aegean |
 | Nakassis 2013 | #783, p. 375, certain |
 | Ventris & Chadwick 1956 | p. 425, Appendix II: Index of Personal Names |
 

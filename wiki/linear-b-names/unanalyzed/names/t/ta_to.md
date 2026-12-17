@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:51Z
 ---
 
 # ta-to
@@ -62,7 +62,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. ta-to; Vol. II, p. 321; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. ta-to; Vol. II, p. 321; apparatus: aegean |
 | Killen 2024 | Glossary, p. 1035 |
 
 <!-- END kaphtor:record -->

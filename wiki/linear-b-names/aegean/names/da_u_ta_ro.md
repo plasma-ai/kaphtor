@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Pylos: Pre-Greek personal name doublet wit
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "da-u-ta-ro"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
 greek_certainty: "hedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # da-u-ta-ro
@@ -82,7 +82,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Work | Citation |
 |---|---|
 | DMic I–II | s.v. da-u-ta-ro; Vol. I, p. 159 |
-| DMic Supl. 2020 | s.v. da-u-ta-ro; p. 75; modification; Nueva redacción; apparatus: pre_greek_minoan |
+| DMic Supl. 2020 | s.v. da-u-ta-ro; p. 75; modification; Nueva redacción; apparatus: aegean |
 | Killen 2024 | Glossary, p. 943 |
 | Nakassis 2013 | #158, p. 229, certain |
 | Literature | DMic I:159; DMic Supl. 2020:75; Nakassis 2013:229; Killen 2024:943 |

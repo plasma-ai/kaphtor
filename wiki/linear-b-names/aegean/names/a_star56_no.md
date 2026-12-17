@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Knossos: Knossos-only personal name contai
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "a-*56-no"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
 greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # a-*56-no
@@ -61,7 +61,7 @@ Knossos-exclusive MN with Linear A AB56 and no standalone a-pa-no doublet; DMic 
 | Tablet series | As(3), C(2), Dv |
 | Administrative domains | livestock, personnel |
 | Scribal hands | H105, H111, H117 |
-| Tablets | KN As(3) 1520\[+\]1526.14, KN C(2) 912+5027.10, KN Dv 5232+5686+8386+$fr..2 |
+| Tablets | KN As(3) 1520\[+\]1526.14, KN C(2) 912+5027.10, KN Dv 5232+5686+8386+$fr.2 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

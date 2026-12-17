@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: true
 sites: ["PY", "TH"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:39Z
 ---
 
 # ka-pa-ti-ja
@@ -62,7 +62,7 @@ High-status religious official and landholder at Pylos (Nikoloudis 2024:314, 321
 | Tablet series | Eb, Ep, U, Un |
 | Administrative domains | damos import unclassified, landholding, mixed accounting |
 | Scribal hands | H1, H41, H6 |
-| Tablets | PY Eb 338+$fr..1, PY Ep 539+1084+1095+$frr.(3).9, PY Ep 704+619.7, TH Uq(-) 434.12, PY Un 443+998.3 |
+| Tablets | PY Eb 338+$fr.1, PY Ep 539+1084+1095+$frr.(3).9, PY Ep 704+619.7, TH Uq(-) 434.12, PY Un 443+998.3 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

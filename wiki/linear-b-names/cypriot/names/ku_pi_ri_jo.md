@@ -63,7 +63,7 @@ Attested as MN/collector at PY Cn 719, Jn 320, Un 443 and as commodity/agent mod
 | Tablet series | Cn, Fh, Fp(2), Ga(1), Ga(3), Gg(2), Jn, K(2), Un |
 | Administrative domains | bronze metal, livestock, mixed accounting, oil food ritual, spices aromatics, textile |
 | Scribal hands | H1, H135, H141, H2, H222, H223, H224, H6 |
-| Tablets | KN Fh 347+9093+$fr..1, KN Fh 361+9069+9096+$fr..2, KN Fh 371+5448.1, KN Fh 372+5440+5474+$frr.(3).1, KN Fh 5246+8504+9046+$frr.(7).1, KN Fh 5446.1, KN $Fp(2) 5472+5476+$frr.(5).1, KN $Ga(3) 468.1, KN Ga(1) 517.1, KN Ga(1) 676.2, KN Ga(1) 677+7769.1, KN Gg(2) 995+7370+7591+7764.1, KN K(2) 773+1809 (1809 = 776 bis a).2, PY Cn 131.3, PY Cn 719+$frr.(11).7, PY Jn 320+$frr.(34).3, PY Un 443+998.1 |
+| Tablets | KN Fh 347+9093+$fr.1, KN Fh 361+9069+9096+$fr.2, KN Fh 371+5448.1, KN Fh 372+5440+5474+$frr.(3).1, KN Fh 5246+8504+9046+$frr.(7).1, KN Fh 5446.1, KN $Fp(2) 5472+5476+$frr.(5).1, KN $Ga(3) 468.1, KN Ga(1) 517.1, KN Ga(1) 676.2, KN Ga(1) 677+7769.1, KN Gg(2) 995+7370+7591+7764.1, KN K(2) 773+1809 (1809 = 776 bis a).2, PY Cn 131.3, PY Cn 719+$frr.(11).7, PY Jn 320+$frr.(34).3, PY Un 443+998.1 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

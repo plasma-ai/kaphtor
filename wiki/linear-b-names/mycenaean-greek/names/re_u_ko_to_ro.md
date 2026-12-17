@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:39Z
 ---
 
 # re-u-ko-to-ro
@@ -44,7 +44,7 @@ Place name (Unhedged Greek: Λεῦκτρον, Λεύκτρον) · `𐀩𐀄�
 | Tablet series | Ad, An, Ma, Na |
 | Administrative domains | grain, mixed accounting, personnel |
 | Scribal hands | H1, H2, H23, H3 |
-| Tablets | PY Ad 290.1, PY Ad 308+$fr..1, PY Ad 326.1, PY Ad 668.1, PY Ad 669.1, PY An 35.3, PY Ma 225.2, PY Na 419+$fr..1 |
+| Tablets | PY Ad 290.1, PY Ad 308+$fr.1, PY Ad 326.1, PY Ad 668.1, PY Ad 669.1, PY An 35.3, PY Ma 225.2, PY Na 419+$fr.1 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

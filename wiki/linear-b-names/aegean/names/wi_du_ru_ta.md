@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Knossos: Knossian Pre-Greek -ta personal n
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "wi-du-ru-ta"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
 greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # wi-du-ru-ta
@@ -34,7 +34,7 @@ updated: 2026-12-13T14:34:21Z
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `w-d-r-t` |
 | Root or stratum | Pre-Greek / Minoan wi-du-ru- + -ta series |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_ta_anthroponym\|Pre-Greek -ta anthroponyms]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_ta_anthroponym\|Aegean -ta anthroponyms]] |
 
 ## Note
 
@@ -56,7 +56,7 @@ Zero Greek proposals in DMic II or Killen 2024; grouped in Jiménez Delgado's (2
 | Tablet series | Ch |
 | Administrative domains | livestock |
 | Scribal hands | H110 |
-| Tablets | KN Ch 5754+5975+6009+$fr..1 |
+| Tablets | KN Ch 5754+5975+6009+$fr.1 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

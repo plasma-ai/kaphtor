@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:45Z
 ---
 
 # ma-di-qo
@@ -59,7 +59,7 @@ Male personal name (No Greek etymology) · `𐀔𐀇𐀦`.
 | Tablet series | Bk, Db, Dl(1a) |
 | Administrative domains | livestock, livestock or mixed commodities |
 | Scribal hands | H104, H117, H118 |
-| Tablets | KN Bk 806+6053+$frr..5, KN Db 1460+1610+7150.2, KN Dl(1a) 930+7284+7290+7333+8002.2 |
+| Tablets | KN Bk 806+6053+$frr.5, KN Db 1460+1610+7150.2, KN Dl(1a) 930+7284+7290+7333+8002.2 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

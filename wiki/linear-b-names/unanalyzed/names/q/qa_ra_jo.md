@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: false
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:48Z
 ---
 
 # qa-ra-jo
@@ -44,7 +44,7 @@ Personal name (Footnote only) · `𐀣𐀨𐀍`.
 | Tablet series | As, E, Ga(2), Og, Uf, V(3) |
 | Administrative domains | landholding, mixed accounting, personnel, spices aromatics, vessels, wool textile |
 | Scribal hands | H102, H115, H136 |
-| Tablets | KN As 1517.8, KN E 749+5532+$fr..2, KN Ga(2) 423+7366.2, KN Og 833+959.9, KN Uf 432.9, KN V(3) 429.1 |
+| Tablets | KN As 1517.8, KN E 749+5532+$fr.2, KN Ga(2) 423+7366.2, KN Og 833+959.9, KN Uf 432.9, KN V(3) 429.1 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN", "PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:42Z
 ---
 
 # e-ri
@@ -57,6 +57,9 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. e-ri\[; Vol. I, p. 244 |
+| DMic Supl. 2020 | s.v. e-ri\[; p. 112; modification; Nueva redacción |
 | linearb.xyz | listed |
+| Literature | DMic I, p. 244 (s.v. e-ri\[); DMic I, p. 244 (s.v. \]ẹ-ri\[); DMic Supl. 2020, p. 112 (s.v. e-ri\[) |
 
 <!-- END kaphtor:record -->

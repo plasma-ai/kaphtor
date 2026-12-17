@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["PY", "KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:41Z
 ---
 
 # du-ni-jo
@@ -57,7 +57,7 @@ Male personal name (Hedged Greek: Δυναμενός, Δύνιος, δύναμα
 | Tablet series | Ae, Ag, An, As(2), Ea, Eb, Ep, Fn, Ga(2), Un |
 | Administrative domains | landholding, mixed accounting, oil food ritual, personnel, spices aromatics |
 | Scribal hands | H1, H101, H124-A, H136, H22, H41, H42, H43, H45 |
-| Tablets | KN $Ag 204.1, KN As(2) 1516.21, KN Ga(2) 426.2, PY Ae 264+$fr..1, PY Ea 59.7, PY Ea 811.1, PY Eb 169.1, PY Ep 705.3, PY Fn 79+1192.4, PY Un 138.1, PY An 192+$fr..3, PY An 192+$fr..5 |
+| Tablets | KN $Ag 204.1, KN As(2) 1516.21, KN Ga(2) 426.2, PY Ae 264+$fr.1, PY Ea 59.7, PY Ea 811.1, PY Eb 169.1, PY Ep 705.3, PY Fn 79+1192.4, PY Un 138.1, PY An 192+$fr.3, PY An 192+$fr.5 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

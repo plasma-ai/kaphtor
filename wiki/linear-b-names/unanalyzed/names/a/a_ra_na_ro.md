@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:40Z
 ---
 
 # a-ra-na-ro
@@ -38,7 +38,7 @@ Male personal name (No Greek etymology) · `𐀀𐀨𐀙𐀫`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Hurrian | ảlnr | speculative | DULAT 57, KTU 4.16:6 and 5.7:1, 3 | D. R. West 1995, p. 30, cited by DULAT | DULAT gives the name as Hurrian. Linear B r can render l or r. Watson 1996, p. 94 and n. 20, also considers a scribal error for alrn. Compare local -na-ro names. |
+| Hurrian | ảlnr | speculative | DULAT 57, KTU 4.16:6 and 5.7:1, 3 | D. R. West 1995, p. 30, cited by DULAT | del Olmo Lete and Sanmartín (DULAT) assign the name to Hurrian. Linear B r can render l or r. Watson 1996, p. 94 and n. 20, also considers a scribal error for alrn. Compare local -na-ro names. |
 | Linear A (undetermined) | A-RA-NA-RE | control | HT 1.6, project transcription. Gordon 1975, discussion of a-ra-na-re | Project comparison | The earlier Cretan spelling differs in its final vowel. Gordon proposes an Egyptian derivation for the Linear A form. Its interpretation cannot independently establish the language of the Knossian name. |
 | Amorite | AL-LI-NI-RI | weak | Alalakh, Gelb AS 21, no. 709 (FN). Watson 1996, p. 94 n. 20 | Watson 1996 | Gelb indexes a feminine name. The Knossos entry accompanies VIR 1 and the vowels differ. This is a separate witness from Ugaritic ảlnr. |
 | Aegean | pi-ma-na-ro | control | KN As 1520 A.12 (DAMOS 1356, older .14). Billigmeier, Minos 10, p. 178 | Billigmeier | The local -na-ro series provides a rival to identifying the full form with a foreign name. |

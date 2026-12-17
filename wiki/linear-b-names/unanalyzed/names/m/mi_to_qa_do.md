@@ -8,10 +8,10 @@ form: "mi-to-qa-do"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["TH"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:45Z
 ---
 
 # mi-to-qa-do
@@ -32,6 +32,14 @@ Male personal name (No Greek etymology).
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `m-t-q-d` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Linear B, Thebes | ṃị-ṭọ-qa-do | control | TH Gf 134.3, DAMOS 5365. TFC I 275; DMic Supl. 2020, 220 | Aravantinos, Godart, and Sacconi; Aura Jorro | Below a-me-ro &#91;&#91;M&#93;&#93; te\[ on TH Gf 134.2, line .3 preserves ṃị-ṭọ-qa-do M \[ with both opening syllabograms dotted (DAMOS 5365; DMic Supl. 2020, 220). No Greek etymology stands on record, and damage to the first two signs prevents secure morphological segmentation. |
+| Greek | mi-to-we-sa (μίλτος) + -qa-do | weak | TH Gf 134.3, DAMOS 5365. DMic I 454 s.v. mi-to-we-sa; LSJ s.v. μίλτος | di Mino | Mycenaean mi-to- spells /milto-/ 'red ochre' in chariot adjective mi-to-we-sa (DMic I 454), and labiovelar -qa- fits Greek \*kʷ/\*gʷ/\*gʷʰ or Pre-Greek substrate phonology. Even with ṃị-ṭọ- accepted, -qa-do matches no attested Greek second compound member or dative singular ending. |
+| Ugaritic | mṯpd | rejected | DULAT 597 (PDF 639) s.v. mṯpd. TH Gf 134.3, DAMOS 5365 | di Mino | Four-consonant screening under labiovelar-to-labial folding hits Ugaritic common noun mṯpd 'layer, stratum' (DULAT 597), not a personal name. Equating Mycenaean labiovelar qa (/kʷa/) with Northwest Semitic /p/ violates Bronze Age phonology, and Anatolian, Hurrian, and Egyptian name lists yield no parallel. |
 
 ## Attestations (DAMOS)
 

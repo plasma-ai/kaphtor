@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:52Z
 ---
 
 # u-ra-mo-no
@@ -45,7 +45,7 @@ Male personal name (Hedged Greek: Ύλαμνος) · `𐀄𐀨𐀗𐀜`.
 | Tablet series | As(2), Da |
 | Administrative domains | livestock, personnel |
 | Scribal hands | H101, H117 |
-| Tablets | KN As(2) 1516.6, KN Da 1315+1458+5311+$fr..2 |
+| Tablets | KN As(2) 1516.6, KN Da 1315+1458+5311+$fr.2 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:50Z
 ---
 
 # si-po-ro
@@ -49,7 +49,7 @@ Divine name (No Greek etymology).
 | Tablet series | Aq, Xa |
 | Administrative domains | fragment unknown, personnel |
 | Scribal hands | H21 |
-| Tablets | PY Aq 218+$fr..20, PY Xa 412+$fr..3 |
+| Tablets | PY Aq 218+$fr.20, PY Xa 412+$fr.3 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: false
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:48Z
 ---
 
 # qa-sa-ro-we
@@ -44,7 +44,7 @@ Place name (Footnote only) · `𐀣𐀭𐀫𐀸`.
 | Tablet series | Db, E, Np(1) |
 | Administrative domains | grain, landholding, livestock |
 | Scribal hands | H102a, H117, H124-E |
-| Tablets | KN Db 1329+5698+$frr..2, KN $E 848\[+\]8040.1, KN Np(1) 5013\[+\]7923+8461+$fr..1 |
+| Tablets | KN Db 1329+5698+$frr.2, KN $E 848\[+\]8040.1, KN Np(1) 5013\[+\]7923+8461+$fr.1 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

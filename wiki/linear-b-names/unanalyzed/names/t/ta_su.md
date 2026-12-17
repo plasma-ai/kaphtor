@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:51Z
 ---
 
 # ta-su
@@ -34,7 +34,7 @@ Personal name (Hedged Greek: Θάρσυς) · `𐀲𐀱`.
 | Greek certainty | Hedged Greek |
 | Greek candidates | Θάρσυς |
 | Consonantal skeleton | `t-s` |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_u_stem\|Pre-Greek -u stems]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_u_stem\|Aegean -u stems]] |
 
 ## Attestations (DAMOS)
 

@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:40Z
 ---
 
 # a-pi-ja-ko-ro-jo
@@ -50,7 +50,10 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. \]a-pi-ja-ko-ro-jo\[; Vol. I, p. 81 |
+| Killen 2024 | Glossary, p. 931 |
 | Ventris & Chadwick 1956 | p. 97, IV.1(a) compounds |
 | linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | DMic I, p. 81 (s.v. \]a-pi-ja-ko-ro-jo\[); Killen 2024, p. 931 (s.v. \]a-pi-ja-ko-ro-jo\[); Ventris & Chadwick 1956, p. 416 (Index of Personal Names, s.v. a-pi-ja-ko-ro-jo) |
 
 <!-- END kaphtor:record -->

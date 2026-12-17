@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Knossos: Knossian Pre-Greek -da-ro shepher
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "tu-ma-da-ro"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "PROBABLE"
 greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # tu-ma-da-ro
@@ -35,7 +35,7 @@ updated: 2026-12-13T14:34:21Z
 | Consonantal skeleton | `t-m-d-r` |
 | Root or stratum | Pre-Greek / Minoan tu-ma- + -da-ro personal-name series |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]] |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_daro_maro\|Pre-Greek -daro / -maro series]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_daro_maro\|Aegean -daro / -maro series]] |
 
 ## Note
 
@@ -66,7 +66,7 @@ Core Hand 117 Knossian -da-ro shepherd name paired with tu-\*56-da-ro after Goda
 | Tablet series | Db |
 | Administrative domains | livestock |
 | Scribal hands | H117 |
-| Tablets | KN Db 1368+5906+5936+$frr..2 |
+| Tablets | KN Db 1368+5906+5936+$frr.2 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

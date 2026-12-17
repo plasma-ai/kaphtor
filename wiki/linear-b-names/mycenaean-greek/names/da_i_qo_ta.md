@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:39Z
 ---
 
 # da-i-qo-ta
@@ -46,7 +46,7 @@ Male personal name (Unhedged Greek: Δηφώντης, δαί, όντας, Δηί
 | Tablet series | Da |
 | Administrative domains | livestock |
 | Scribal hands | H117 |
-| Tablets | KN Da 1164+1421+7169+$fr..2 |
+| Tablets | KN Da 1164+1421+7169+$fr.2 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

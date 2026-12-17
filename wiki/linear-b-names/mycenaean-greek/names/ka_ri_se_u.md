@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["KN", "PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:39Z
 ---
 
 # ka-ri-se-u
@@ -56,7 +56,7 @@ Male personal name (Unhedged Greek: Χαριακός, γάρις, γαριζώ, 
 | Tablet series | As(1), As(2), Jn |
 | Administrative domains | bronze metal, personnel |
 | Scribal hands | H101, H103, H2 |
-| Tablets | KN As(1) 609+5866+8589+$fr..2, KN As(2) 1516.9, PY Jn 431+433+1058+1154+$frr.(6).22 |
+| Tablets | KN As(1) 609+5866+8589+$fr.2, KN As(2) 1516.9, PY Jn 431+433+1058+1154+$frr.(6).22 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

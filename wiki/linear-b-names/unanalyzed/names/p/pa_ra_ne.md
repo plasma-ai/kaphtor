@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:47Z
 ---
 
 # pa-ra-ne
@@ -74,7 +74,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. pa-ra-ne; Vol. II, p. 84; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. pa-ra-ne; Vol. II, p. 84; apparatus: aegean |
 | Killen 2024 | Glossary, p. 1003 |
 
 <!-- END kaphtor:record -->

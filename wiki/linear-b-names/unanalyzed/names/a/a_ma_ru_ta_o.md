@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/unanalyzed/names/a/a_ma_ru_ta_o
 title: "a-ma-ru-ta-o"
-desc: "Linear B personal name at Pylos. Unanalyzed; No Greek etymology."
+desc: "Linear B personal name at Pylos (Unhedged Greek: Ἀμαρυγχεύς, Ἀμαρύνθιος). Unanalyzed."
 tags: ["linear-b-names", "unanalyzed", "personal-name"]
 kind: "lb_name"
 form: "a-ma-ru-ta-o"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
-greek_certainty: "none"
+greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:40Z
 ---
 
 # a-ma-ru-ta-o
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Personal name (No Greek etymology) · `𐀀𐀔𐀬𐀲𐀃`.
+Personal name (Unhedged Greek: Ἀμαρυγχεύς, Ἀμαρύνθιος, θας, θος) · `𐀀𐀔𐀬𐀲𐀃`.
 
 | Field | Value |
 |---|---|
@@ -31,7 +31,8 @@ Personal name (No Greek etymology) · `𐀀𐀔𐀬𐀲𐀃`.
 | Linear B script | `𐀀𐀔𐀬𐀲𐀃` |
 | Language layer | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] |
 | Standing | Unanalyzed |
-| Greek certainty | No Greek etymology |
+| Greek certainty | Unhedged Greek |
+| Greek candidates | Ἀμαρυγχεύς, Ἀμαρύνθιος, θας, θος, ρυγενός, Ἀμάρυν, Ἀμάρυνθος, Ἀμαρ |
 | Consonantal skeleton | `m-r-t` |
 
 ## Compared forms

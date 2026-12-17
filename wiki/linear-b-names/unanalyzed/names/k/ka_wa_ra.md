@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:44Z
 ---
 
 # ka-wa-ra
@@ -62,7 +62,7 @@ Female personal name (No Greek etymology) · `𐀏𐀷𐀨`.
 | Tablet series | Qa |
 | Administrative domains | mixed accounting |
 | Scribal hands | H23 |
-| Tablets | PY Qa 1289+$fr..1 |
+| Tablets | PY Qa 1289+$fr.1 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

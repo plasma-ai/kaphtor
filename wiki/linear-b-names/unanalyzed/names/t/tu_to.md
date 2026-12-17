@@ -8,10 +8,10 @@ form: "tu-to"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:51Z
 ---
 
 # tu-to
@@ -33,6 +33,15 @@ Male personal name (No Greek etymology) · `𐀶𐀵`.
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `t-t` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Greek | Θύτωρ / Θύστωρ / Τυτθός | speculative | KN Ga(2) 419+5806.2b, DAMOS 387 (Hand 136). Landau, Namen 142, 173, 212 (Θύτωρ); Gérard-Rousseau, Mentions 228 (Τυτθός, critiquing Milani, Aevum 32, 1958, 118 θυτῷ); Doria, Acta Myc. II 43 (Θύτωρ or Θύστωρ); all via DMic II 381 n. 1 (verified on DMic II 381 PDF); Killen 2024, 1044 | Landau; Gérard-Rousseau; Doria via DMic | Three rival Greek interpretations fit Linear B spelling rules for tu-to—\*Thutōr / \*Thustōr (from θύω) and \*Tutthos (Hom. τυτθός 'small')—yet Killen 2024 (1044) leaves the name unetymologized. Two CV signs cannot discriminate among rival Greek and non-Greek readings. |
+| Linear B, Knossos | du-to / tu-ti / \[•\]-tu-to | control | KN Ga(2) 419.2b, DAMOS 387. KN As(2) 1516.14, .16, DAMOS 1352; KN Dc 8354.B, DAMOS 2998; KN Dv 1621.b, DAMOS 1416; KN Vs(1) 652.1, DAMOS 593; KN Db 1344.B, DAMOS 1240. DMic II 381; Gallavotti, SMEA 5 (1968), 46; Killen 2024, 1044 | Gallavotti via DMic; collation by di Mino | Knossian personal names sharing a short dental-reduplicated shape without settled Greek etymologies; Gallavotti also compared ta-to under a/u vocalic alternation. |
+| Anatolian and Hurrian onomastic context | Tuttu | weak | KN Ga(2) 419.2b, DAMOS 387. HKM 98 Ro 12+, HPN 0.1 nos. 2771–2785, Trémouille 2014, LAMAN 4579; Mari VHN 322 (tu-ut-tu), Monti 2017, 308 no. monti2017-320-13; Alalakh IV, Niedorf 2008, 492 nos. niedorf2008:p492-13, -14 | di Mino | Widespread Bronze Age Lallname attested across Hittite, Hurrian, and Syrian archives (paralleling the curated du-to comparison). Linear B omits geminates and adapts -u stems to thematic -o, but a two-syllable Lallname cannot isolate a donor language. |
+| Ugarit, alphabetic and syllabic personal name | tt, tu-tu, tu-ut-ti | weak | KN Ga(2) 419.2b, DAMOS 387. KTU 4.7:16, 4.102:26; RS 17.388:6 (PRU 6 50); RS 17.135+ obv. 3 (tu-ut-ti). DULAT 869; Kinlaw 1967, 123; Burlingame 2020, 203 no. burlingame2020:p203:004 | di Mino | High-frequency Late Bronze Age personal name at Ugarit classed as uncertain in origin by DULAT (869). Confirms pan-Eastern Mediterranean collision for short t-t names without identifying a source language for Knossian tu-to. |
 
 ## Attestations (DAMOS)
 

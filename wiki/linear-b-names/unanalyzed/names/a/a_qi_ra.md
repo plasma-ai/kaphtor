@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:40Z
 ---
 
 # a-qi-ra
@@ -72,6 +72,9 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. a-qi-ra\[; Vol. I, p. 92 |
+| DMic Supl. 2020 | s.v. a-qi-ra\[; p. 54; modification |
+| Killen 2024 | Glossary, p. 932 |
 | linearb.xyz | Chadwick & Ventris 1973 |
 | Literature | KN Ce 166.1, Xd &lt;300&gt;. DMic Supl. 54; Gelb 1980, AS 21, 558 nos. 338–340; Ventris and Chadwick 1956, 45 §7; Monti 2017, 220 |
 

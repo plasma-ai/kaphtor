@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["KN", "PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:53Z
 ---
 
 # we-we-si-jo
@@ -58,7 +58,7 @@ Male personal name (Hedged Greek: Γέρεος, Γερεσίους, Για, Ε�
 | Tablet series | Da, Db, Dd, De, Dg, Dv, Jn, L(9), Le, X |
 | Administrative domains | bronze metal, fragment unknown, livestock, textile |
 | Scribal hands | H103, H117, H2, H21 |
-| Tablets | KN Da 1156+7236.1, KN Da 1161+7187+$fr..1, KN Da 1163+1400.1, KN Da 1164+1421+7169+$fr..1, KN Da 1420+7149+7241+$fr..1, KN Db 1155+5378+5688.1, KN Db 1165+7110+7226.1, KN Dd 1579+1586+$fr..1, KN De 1151.1, KN De 1169.1, KN De 5989+7224+$frr.(3).1, KN Dg 1158.1, KN Dv 1430+7200+8410+$fr..1, KN Dv 1607+5978+7276+$fr..1, KN Dv 5075.1, KN Dv 8241.1, KN Le 654.6, KN $L(9) 7396\[+\]7921+$frr.(5).1, KN X 9606.1, PY Jn 658.2 and 2 more |
+| Tablets | KN Da 1156+7236.1, KN Da 1161+7187+$fr.1, KN Da 1163+1400.1, KN Da 1164+1421+7169+$fr.1, KN Da 1420+7149+7241+$fr.1, KN Db 1155+5378+5688.1, KN Db 1165+7110+7226.1, KN Dd 1579+1586+$fr.1, KN De 1151.1, KN De 1169.1, KN De 5989+7224+$frr.(3).1, KN Dg 1158.1, KN Dv 1430+7200+8410+$fr.1, KN Dv 1607+5978+7276+$fr.1, KN Dv 5075.1, KN Dv 8241.1, KN Le 654.6, KN $L(9) 7396\[+\]7921+$frr.(5).1, KN X 9606.1, PY Jn 658.2 and 2 more |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

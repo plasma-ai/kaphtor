@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: true
 sites: ["MY", "PY", "KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:37Z
 ---
 
 # a-si-wi-jo
@@ -67,7 +67,7 @@ Masculine counterpart of a-si-wi-ja across three Mycenaean palaces (DMic I:110-1
 | Tablet series | Au, Cn, Df, Eq |
 | Administrative domains | landholding, livestock, personnel |
 | Scribal hands | H1, H117, H62 |
-| Tablets | KN Df 1469+1584+$fr..2, MY Au 653.6, MY Au 657.12, PY Cn 285+$frr..12, PY Eq 146+$frr.(5).11 |
+| Tablets | KN Df 1469+1584+$fr.2, MY Au 653.6, MY Au 657.12, PY Cn 285+$frr.12, PY Eq 146+$frr.(5).11 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 
@@ -75,7 +75,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. a-si-wi-jo; Vol. I, p. 110; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. a-si-wi-jo; Vol. I, p. 110; apparatus: aegean |
 | Killen 2024 | Glossary, p. 936 |
 | Nakassis 2013 | #96, p. 213, certain |
 | Ventris & Chadwick 1956 | p. 416, Appendix II: Index of Personal Names |

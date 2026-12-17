@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["KN", "TH", "PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:40Z
 ---
 
 # a-pi-qo-ta
@@ -56,7 +56,7 @@ Male personal name (Hedged Greek: βότης, βόϊτάς, τάς, φοντάς
 | Tablet series | Cf, Jn, U |
 | Administrative domains | bronze metal, damos import unclassified, livestock |
 | Scribal hands | H112, H2 |
-| Tablets | KN Cf 915.2, KN Cf 941+1016+$fr..2, TH Uq(-) 434.11, PY Jn 431+433+1058+1154+$frr.(6).6 |
+| Tablets | KN Cf 915.2, KN Cf 941+1016+$fr.2, TH Uq(-) 434.11, PY Jn 431+433+1058+1154+$frr.(6).6 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

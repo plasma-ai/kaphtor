@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["PY", "KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:40Z
 ---
 
 # a3-ko-ta
@@ -57,7 +57,7 @@ Male personal name (Hedged Greek: Αικόντας) · `𐁁𐀒𐀲`.
 | Tablet series | An, Aq, As(2) |
 | Administrative domains | personnel |
 | Scribal hands | H1, H101, H21 |
-| Tablets | KN As(2) 1516.9, PY An 657.14, PY Aq 218+$fr..7 |
+| Tablets | KN As(2) 1516.9, PY An 657.14, PY Aq 218+$fr.7 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 
@@ -65,9 +65,11 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. a₃-ko-ta; Vol. I, p. 136 |
 | Killen 2024 | Glossary, p. 940 |
 | Nakassis 2013 | #134, p. 223, certain |
 | Ventris & Chadwick 1956 | p. 414, Appendix II: Index of Personal Names |
 | linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | DMic I, p. 136 (s.v. a₃-ko-ta); Killen 2024, Vol. II, Glossary, p. 940 (s.v. a₃-ko-ta); Nakassis 2013, p. 223 (no. 134, s.v. a₃-ko-ta) |
 
 <!-- END kaphtor:record -->

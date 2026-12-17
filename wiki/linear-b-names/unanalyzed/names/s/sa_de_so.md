@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:50Z
 ---
 
 # sa-de-so
@@ -73,7 +73,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Work | Citation |
 |---|---|
 | DMic I–II | s.v. sa-de-so; Vol. II, p. 273 |
-| DMic Supl. 2020 | s.v. sa-de-so; p. 328; modification; Nueva redacción; apparatus: pre_greek_minoan |
+| DMic Supl. 2020 | s.v. sa-de-so; p. 328; modification; Nueva redacción; apparatus: aegean |
 | Killen 2024 | Glossary, p. 1029 |
 | linearb.xyz | Chadwick & Ventris 1973 |
 | Literature | KN L 868, DAMOS 800. DMic II 273, Supl. 328, 345; DULAT 799 s.vv. šdy I–II. Watson 2018b, 379; RS 8.146:33, 16.131:4, 19.041 rev. 4, 15.091:9; HT 111b.1, GORILA I 181 |

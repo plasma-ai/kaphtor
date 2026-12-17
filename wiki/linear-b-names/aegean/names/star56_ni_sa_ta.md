@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Knossos: Knossian personal name combining 
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "*56-ni-sa-ta"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
 greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # *56-ni-sa-ta
@@ -33,7 +33,7 @@ updated: 2026-12-13T14:34:21Z
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `\*56-n-s-t` |
 | Root or stratum | Pre-Greek / Minoan \*56-ni-sa- + -ta series |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_ta_anthroponym\|Pre-Greek -ta anthroponyms]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_ta_anthroponym\|Aegean -ta anthroponyms]] |
 | Undeciphered signs | \*56 ([[wiki/linear-b-names/guide/undeciphered_signs\|all undeciphered-sign names]]) |
 
 ## Note

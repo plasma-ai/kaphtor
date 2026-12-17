@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:46Z
 ---
 
 # na-e-ra-ja
@@ -57,7 +57,9 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. na-e-ṛạ-j̣ạ; Vol. I, p. 463 |
 | Killen 2024 | Glossary, p. 991 |
 | linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | DMic I, p. 463 (s.v. na-e-ṛạ-j̣ạ); Killen 2024 Glossary, p. 991 (s.v. na-e-ṛạ-j̣ạ) |
 
 <!-- END kaphtor:record -->

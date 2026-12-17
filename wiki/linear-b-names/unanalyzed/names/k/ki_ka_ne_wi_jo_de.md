@@ -8,10 +8,10 @@ form: "ki-ka-ne-wi-jo-de"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:44Z
 ---
 
 # ki-ka-ne-wi-jo-de
@@ -33,6 +33,14 @@ Place name (No Greek etymology) · `𐀑𐀏𐀚𐀹𐀍𐀆`.
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `k-k-n-w-y-d` |
 
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Linear B, Pylos alternative word division | ki-ka-ne wi-jo-de | control | PY Vn 48.2, DAMOS 5035. DMic I 359. Killen 2024, 974, 1050. Heubeck, Kadmos 1 (1962), 62 | DMic; Killen; Heubeck | Earlier editions printed a word divider after ki-ka-ne (DMic I 359; Killen 2024, 974, where OCR collapsed the line-break space back into ki-ka-ne-wi-jo-de), and Heubeck took wi-jo-de alone as a separate allative toponym. DAMOS 5035 (PY Vn 48.2, indexed at physical row .3 in automated extracts) reads continuous ki-ka-ne-wi-jo-de, and Aura Jorro (DMic I 359) favors one allative toponym or sanctuary name parallel to ḳị-wo-na-de on Vn 48.4. |
+| Greek morphological proposal | \*-ēwion-de (derived from -εύς) | speculative | PY Vn 48.2, DAMOS 5035. Lejeune, Mém. I 224; Ruijgh, Études 182; Perpillou, Substantifs 35; Sainer, SMEA 17 (1976), 42, via DMic I 359 n. 1 | Lejeune, Ruijgh, Perpillou, and Sainer via DMic | Lejeune, Ruijgh, Perpillou, and Sainer analyze -ne-wi-jo-de as the productive Mycenaean Greek sanctuary or toponymic suffix -ήϝιον (garbled to -ήρτος in DMic OCR) plus allative -δε built on an unattested -εύς stem \*ki-ka-ne-u, rejecting Georgiev's derivation from κιχάνω. The root ki-ka-n- remains unanalyzed. |
+| Egyptian | qnjwjjt | weak | PY Vn 48.2, DAMOS 5035. PNM v6 | di Mino | On a five-consonant skeleton (K-N-W-J-T), the tail of ki-ka-ne-wi-jo-de corresponds to the Egyptian personal name qnjwjjt. Reaching qnjwjjt requires dropping the opening velar of ki-ka-, subsuming Greek suffixal -wi-jo- (-ēwion) and allative -de into an Egyptian personal-name stem, and comparing an anthroponym with a Pylian directional toponym. |
+
 ## Attestations (DAMOS)
 
 | Field | Value |
@@ -50,6 +58,8 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. ki-ka-ne wi-jo-de; Vol. I, p. 359 |
 | Killen 2024 | Glossary, p. 974 |
+| Literature | DMic I, p. 359 (s.v. ki-ka-ne wi-jo-de); Killen 2024, p. 974 (s.v. ki-ka-ne-wi-jo-de) |
 
 <!-- END kaphtor:record -->

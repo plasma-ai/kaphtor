@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:40Z
 ---
 
 # au-ke-i-ja-te-we
@@ -39,8 +39,8 @@ Male personal name (No Greek etymology) · `𐁂𐀐𐀂𐀊𐀳𐀸`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Linear B, Pylos | au\[-ke-i-\]ja-te-wo | candidate | PY An 1281.4, .10, Ub 1318.1–2, DAMOS 4361, 4999. Nakassis 2013, 226 no. 144. PY Fn 50.11, DAMOS 4609. PTT³ Fn 50.11 apparatus. DMic I 143 | Aura Jorro and Nakassis | Before do-e-ro-i HORD T 1. DMic takes a genitive here. Nakassis identifies the man of An and Fn, probably also the recipient of hides on Ub. |
-| Greek reconstruction | \*au-ke-i-ja-te-u | candidate | PY An 1281.4, .10, Ub 1318.1–2, DAMOS 4361, 4999. Nakassis 2013, 226 no. 144. Nakassis 2013, 226 no. 144. Killen 2024, 941 | Nakassis | Augeiāteus, compare Αὐγείας. The nominative is reconstructed from the oblique forms. |
+| Linear B, Pylos | au\[-ke-i-\]ja-te-wo | candidate | PY An 1281.4, .10, Ub 1318.1–2, DAMOS 4361, 4999. Nakassis 2013, 226 no. 144. PY Fn 50.11, DAMOS 4609. PTT³ Fn 50.11 apparatus. DMic I 143 | Aura Jorro and Nakassis | Before do-e-ro-i HORD T 1. DMic takes a genitive here. Nakassis identifies the man of An and Fn, identified by Nakassis (2013, 226) as the recipient of hides on Ub. |
+| Greek reconstruction | \*au-ke-i-ja-te-u | candidate | PY An 1281.4, .10, Ub 1318.1–2, DAMOS 4361, 4999. Nakassis 2013, 226 no. 144. Killen 2024, 941 | Nakassis | Augeiāteus, compare Αὐγείας. The nominative is reconstructed from the oblique forms. |
 | Mycenaean Greek | au-ke-wa | control | PY An 1281.4, .10, Ub 1318.1–2, DAMOS 4361, 4999. Nakassis 2013, 226 no. 144. PY An 192.4, Jo 438.23, DAMOS 4334, 4705. Killen 2024, 941 | Killen on au-ke-wa, comparison by di Mino | Augewās. The common opening au-ke- is compatible with a Greek name. The endings differ. |
 
 ## Pylos prosopography (Nakassis 2013)

@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:42Z
 ---
 
 # e-ra-ta-ra
@@ -39,7 +39,7 @@ Female personal name (Footnote only) · `𐀁𐀨𐀲𐀨`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Akkadian | {1}i⸣-ra—⸢dal₃⸣-a | weak | SAA 15 070, ORACC P334507 o 5 (Nineveh, Neo-Assyrian; normalized Erra-dala). PY Eo 224.6, DAMOS 4564; PY En 609.16, DAMOS 4560 | Project test of the East Semitic ORACC lead | SAA 15 070, a first-millennium letter from Nineveh, records this damaged i-initial masculine theophoric name centuries after Pylos. On PY Eo 224.6 (hand 41) and in the restored left break of PY En 609.16 (hand 1), e-ra-ta-ra identifies a woman holding GRA T 1 as servant of the priestess of pa-ki-ja-ne. |
+| Akkadian | {1}⸢i⸣-ra--⸢dal₃⸣-a | weak | SAA 15 070, ORACC P334507 o 5 (Nineveh, Neo-Assyrian; normalized Erra-dala). PY Eo 224.6, DAMOS 4564; PY En 609.16, DAMOS 4560 | Project test of the East Semitic ORACC lead | SAA 15 070, a first-millennium letter from Nineveh, records this damaged i-initial masculine theophoric name centuries after Pylos. On PY Eo 224.6 (hand 41) and in the restored left break of PY En 609.16 (hand 1), e-ra-ta-ra identifies a woman holding GRA T 1 as servant of the priestess of pa-ki-ja-ne. |
 | Amorite | DINGIR-DA-RA-AN | weak | Gelb 1980 no. 1529 (ʾiladaran, Old Babylonian Mari) | Project check on Gelb's Amorite comparator | Gelb analyzes this Old Babylonian masculine compound as ʾila plus daran. Initial i- disagrees with e-ra-ta-ra, final -n has no reflex in the Pylian spelling, and gender differs. |
 | Greek | \*Ἔλατρα | control | DMic I 235 n. 1, citing Georgiev Lexique and Landau Namen 50, 206 (cf. Ἐλάτρια, Ἐλατρεύς). Killen 2024 p. 956 | Georgiev and Landau via DMic | Greek feminine \*Ἔλατρα accounts directly for all four signs of e-ra-ta-ra without invoking a foreign masculine compound. Pylian place-names e-ra-te-i and e-ra-te-re-wa-o (Killen 2024, 956) further show that an e-ra-t- stem sits comfortably inside the local archive. |
 

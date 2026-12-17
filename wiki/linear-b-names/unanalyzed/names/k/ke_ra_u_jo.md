@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:44Z
 ---
 
 # ke-ra-u-jo
@@ -64,9 +64,11 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. ke-ra-u-jo; Vol. I, p. 346 |
 | Killen 2024 | Glossary, p. 972 |
 | Nakassis 2013 | #372, p. 284, certain |
 | Ventris & Chadwick 1956 | p. 420, Appendix II: Index of Personal Names |
 | linearb.xyz | listed |
+| Literature | DMic I, p. 346 (s.v. ke-ra-u-jo); Killen 2024 (Docs.³), p. 972 (s.v. ke-ra-u-jo); Nakassis 2013, p. 284 (no. 372, s.v. ke-ra-u-jo); Ventris & Chadwick 1956 (Docs.), p. 420 (s.v. ke-ra-u-jo) |
 
 <!-- END kaphtor:record -->

@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:53Z
 ---
 
 # wo-do
@@ -38,7 +38,7 @@ Male personal name (No Greek etymology) · `𐀺𐀈`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Greek | Ῥόδων | candidate | KN V 282, 7049, DAMOS 265, 2167. DMic II 439, Supl. 400. Ruijgh, Études 125 n. 132 apud DMic II 439 n. 1. Killen 2024, 1052 | Ruijgh apud DMic | Ruijgh compares the name Ῥόδων if wo-do is a personal name. The supplement favours a man on both tablets. Killen leaves the reading open. |
+| Greek | Ῥόδων | candidate | KN V 282, 7049, DAMOS 265, 2167. DMic II 439, Supl. 400. Ruijgh, Études 125 n. 132 apud DMic II 439 n. 1. Killen 2024, 1052 | Ruijgh apud DMic | Ruijgh compares the name Ῥόδων if wo-do is a personal name. The editors of DMic Supl. 2020 favour a man on both tablets. Killen leaves the reading open. |
 | Mycenaean Greek | wo-do-we | control | KN V 282, 7049, DAMOS 265, 2167. DMic II 439, Supl. 400. PY Fr 1203, 1204, DAMOS 4632, 4633. DMic II s.v. wo-do-we | di Mino | An adjective for rose-scented oil. The lexical stem supports the formal comparison. The Knossian records give no oil context. |
 
 ## Attestations (DAMOS)

@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:39Z
 ---
 
 # a3-wo-ro
@@ -43,7 +43,7 @@ Ox name (Unhedged Greek: αἰόλος) · `𐁁𐀺𐀫`.
 | Tablet series | Ch |
 | Administrative domains | livestock |
 | Scribal hands | H110 |
-| Tablets | KN Ch 896.1, KN Ch 5754+5975+6009+$fr..1 |
+| Tablets | KN Ch 896.1, KN Ch 5754+5975+6009+$fr.1 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

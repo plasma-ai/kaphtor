@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["KN", "MY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:39Z
 ---
 
 # pu-wo
@@ -44,7 +44,7 @@ Male personal name (Unhedged Greek: Πύρρος, Πυρρος, Πύρ, Πύρσ
 | Tablet series | As(2), C(2), Ge |
 | Administrative domains | livestock, personnel, spices aromatics |
 | Scribal hands | H101, H111, H58a |
-| Tablets | KN As(2) 1516.10, KN C(2) 912+5027.2, MY Ge 603+$frr..9 |
+| Tablets | KN As(2) 1516.10, KN C(2) 912+5027.2, MY Ge 603+$frr.9 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:47Z
 ---
 
 # pe-da-i-ra
@@ -40,7 +40,7 @@ Male personal name (No Greek etymology) · `𐀟𐀅𐀂𐀨`.
 |---|---|---|---|---|---|
 | West Semitic | bi-di-ʾi-lu | weak | KN Fh 341. DMic II 94. Killen 2024, 1005. RS 20.172:7, 23, ORACC P503869. DULAT 213 s.v. bdỉl. Watson 2016, 350, KTU 4.75 ii 2 bdỉl\[ | di Mino | Linear B p and r could represent /b/ and /l/. The Ugarit spelling has bi-di- beside pe-da-. No independent evidence identifies final -i-ra as the divine name ʾIl. |
 | Hurrian, Mari | bi-da-ri | weak | KN Fh 341. DMic II 94. Killen 2024, 1005. Monti 2017, 282 s.v. Petari, VHN 234 | di Mino | Petari comes closer to the first two syllables but lacks the separate i before ra. The oil entry gives no further link. |
-| Greek proposal | πεδὰ ἱρά | rejected | KN Fh 341. DMic II 94. Killen 2024, 1005. Doria, Kadmos 19 (1980), 31, cited and rejected in DMic II 94 n. 1. Cf. Guidi, Aevum 61 (1987), 61 | Doria, evaluated by DMic | DMic prefers a masculine dative over Doria’s locative reading. Killen queries the personal name. Guidi considers an oil term. |
+| Greek proposal | πεδὰ ἱρά | rejected | KN Fh 341. DMic II 94. Killen 2024, 1005. Doria, Kadmos 19 (1980), 31, cited and rejected in DMic II 94 n. 1. Cf. Guidi, Aevum 61 (1987), 61 | Doria, evaluated by DMic | Aura Jorro prefers a masculine dative over Doria’s locative reading. Killen queries the personal name. Guidi considers an oil term. |
 
 ## Attestations (DAMOS)
 

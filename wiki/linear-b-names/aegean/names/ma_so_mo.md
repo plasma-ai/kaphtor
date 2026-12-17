@@ -5,13 +5,13 @@ desc: "Linear B place name at Knossos: Knossian Hand 118 Pre-Greek -mo toponym. 
 tags: ["linear-b-names", "aegean", "place-name"]
 kind: "lb_name"
 form: "ma-so-mo"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "PROBABLE"
 greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # ma-so-mo
@@ -33,7 +33,7 @@ updated: 2026-12-13T14:34:21Z
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `m-s-m` |
 | Root or stratum | Pre-Greek / Minoan ma-so- + -mo toponymic series |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_mo_series\|Pre-Greek -mo series]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_mo_series\|Aegean -mo series]] |
 
 ## Note
 

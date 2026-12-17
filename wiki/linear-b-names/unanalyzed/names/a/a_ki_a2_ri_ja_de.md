@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["TH"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:40Z
 ---
 
 # a-ki-a2-ri-ja-de
@@ -50,7 +50,9 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. a-ki-a₂-ri-ja-de; Vol. I, p. 44 |
 | Killen 2024 | Glossary, p. 925 |
 | linearb.xyz | listed |
+| Literature | DMic I, p. 44 (s.v. a-ki-a₂-ri-ja-de); DMic I, p. 134 (s.v. a₃-ki-a₂-ri-ja); Killen 2024, p. 925 (s.v. a-ki-a₂-ri-ja-de) and p. 939 (s.v. a₃-ki-a₂-ri-ja) |
 
 <!-- END kaphtor:record -->

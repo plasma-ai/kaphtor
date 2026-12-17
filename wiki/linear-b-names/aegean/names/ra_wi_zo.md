@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Knossos: Knossian Pre-Greek -zo/-σσός 
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "ra-wi-zo"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
 greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # ra-wi-zo
@@ -35,7 +35,7 @@ updated: 2026-12-13T14:34:21Z
 | Consonantal skeleton | `r-w-z` |
 | Root or stratum | Pre-Greek / Minoan -zo suffixal series at Knossos |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]] |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_to_so_alternation\|Pre-Greek -to / -so alternation]], [[wiki/linear-b-names/guide/morphology/pre_greek_zo_za_suffix\|Pre-Greek -zo / -za suffix]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_to_so_alternation\|Aegean -to / -so alternation]], [[wiki/linear-b-names/guide/morphology/aegean_zo_za_suffix\|Aegean -zo / -za suffix]] |
 
 ## Note
 
@@ -72,7 +72,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. ra-wi-zo; Vol. II, p. 234; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. ra-wi-zo; Vol. II, p. 234; apparatus: aegean |
 | Killen 2024 | Glossary, p. 1024 |
 | linearb.xyz | Chadwick & Ventris 1973 |
 | Literature | DMic II:234; Killen 2024:1025; Civitillo 2025:4 n. 17 |

@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["KN", "PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:47Z
 ---
 
 # o-na-jo
@@ -56,7 +56,7 @@ Male personal name (Hedged Greek: Ὀναῖος) · `𐀃𐀙𐀍`.
 | Tablet series | Dd, E(2), Jn |
 | Administrative domains | bronze metal, landholding, livestock |
 | Scribal hands | H103, H117, H2 |
-| Tablets | KN Dd 1511+7193+7198+9654+$frr..2, KN E(2) 670.2, PY Jn 832+$FR..14 |
+| Tablets | KN Dd 1511+7193+7198+9654+$frr.2, KN E(2) 670.2, PY Jn 832+$FR.14 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

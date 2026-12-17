@@ -3,7 +3,7 @@ name: wiki/linear-b-names/anatolian/names
 title: "Anatolian names"
 desc: "Active intact Anatolian Linear B names, one page each."
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:02:17Z
+updated: 2026-12-17T17:41:37Z
 ---
 
 # Anatolian names
@@ -22,13 +22,15 @@ updated: 2026-12-13T14:02:17Z
 
 [[wiki/linear-b-names/anatolian/names/ki_ni_di_ja|ki_ni_di_ja]]: Linear B female personal name at Pylos: Knidiai. Anatolian, Confirmed.
 
+[[wiki/linear-b-names/anatolian/names/ki_ni_di_ja_o|ki_ni_di_ja_o]]: Linear B ethnonym at Pylos: Greek genitive plural -āōn of confirmed Anatolian ethnic…. Anatolian, Confirmed.
+
 [[wiki/linear-b-names/anatolian/names/ku_ka_da_ro|ku_ka_da_ro]]: Linear B male personal name at Knossos: Anatolian-like Knossos personal name. Anatolian, Candidate.
 
 [[wiki/linear-b-names/anatolian/names/mi_ra_ti_ja|mi_ra_ti_ja]]: Linear B female personal name at Pylos: Milātiai. Anatolian, Confirmed.
 
 [[wiki/linear-b-names/anatolian/names/mi_ra_ti_jo|mi_ra_ti_jo]]: Linear B male personal name at Thebes: Milātios. Anatolian, Confirmed.
 
-[[wiki/linear-b-names/anatolian/names/mo_qo_so|mo_qo_so]]: Linear B male personal name at Knossos: Mokʷsos. Anatolian, Probable.
+[[wiki/linear-b-names/anatolian/names/mo_qo_so|mo_qo_so]]: Linear B male personal name at Knossos: Mokʷsos. Anatolian, Candidate.
 
 [[wiki/linear-b-names/anatolian/names/o_tu|o_tu]]: Linear B male personal name at Pylos: Otys. Anatolian, Candidate.
 

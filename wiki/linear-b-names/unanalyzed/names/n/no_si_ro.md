@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:46Z
 ---
 
 # no-si-ro
@@ -51,7 +51,7 @@ Male personal name (No Greek etymology) · `𐀜𐀯𐀫`.
 | Tablet series | As(1), Ln |
 | Administrative domains | personnel, textile |
 | Scribal hands | H103 |
-| Tablets | KN As(1) 603+8157+$fr..1, KN Ln 1568.9 |
+| Tablets | KN As(1) 603+8157+$fr.1, KN Ln 1568.9 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 
@@ -59,6 +59,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. no-si-ro; Vol. I, p. 479; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. no-si-ro; Vol. I, p. 479; apparatus: aegean |
 
 <!-- END kaphtor:record -->

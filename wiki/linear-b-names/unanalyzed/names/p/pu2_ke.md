@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["MY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:47Z
 ---
 
 # pu2-ke
@@ -44,7 +44,7 @@ Personal name (Hedged Greek: Φύγης) · `𐁆𐀐`.
 | Tablet series | G, Ge |
 | Administrative domains | damos import unclassified, spices aromatics |
 | Scribal hands | H57 |
-| Tablets | MY Ge 602.3, MY Ge 605+607+$fr.\[+\]605a+$fr.\[+\]605b+$frr..4, MY Ge 608a+$frr.+$frr.\[+\]608b.5, MY Ge(-) 608.5 |
+| Tablets | MY Ge 602.3, MY Ge 605+607+$fr.\[+\]605a+$fr.\[+\]605b+$frr.4, MY Ge 608a+$frr.+$frr.\[+\]608b.5, MY Ge(-) 608.5 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

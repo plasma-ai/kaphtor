@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:51Z
 ---
 
 # tu-zo
@@ -39,7 +39,7 @@ Personal name (No Greek etymology) · `𐀶𐀿`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Linear B, Knossos | je-zo | control | KN Ap 639B.1, C 7698, DAMOS 582, 2583. DMic II 382, Supl. 370. KN De 5989.B, DAMOS 2100. Killen 2024, 1044. Jiménez Delgado, Ariadne suppl. 5, 444–445 | di Mino | tu-zo X MUL 1 among women, tu-zo BOS ZE 1\[ probably a man. Final -zo can cover different Greek inflections. Compare the herder je-zo. |
+| Linear B, Knossos | je-zo | control | KN Ap 639B.1, C 7698, DAMOS 582, 2583. DMic II 382, Supl. 370. KN De 5989.B, DAMOS 2100. Killen 2024, 1044. Jiménez Delgado, Ariadne suppl. 5, 444–445 | di Mino | tu-zo X MUL 1 among women, tu-zo BOS ZE 1\[ classified in DMic II as a personal name. Final -zo can cover different Greek inflections. Compare the herder je-zo. |
 | Linear B, Knossos | ko-pi | control | KN Ap 639B.1, C 7698, DAMOS 582, 2583. DMic II 382, Supl. 370. KN Ap 639B.1, DAMOS 582. Killen 2024, 978 | di Mino | ko-pi X MUL 1 follows tu-zo X MUL 1. The formula fixes the gender here. |
 
 ## Attestations (DAMOS)
@@ -51,7 +51,7 @@ Personal name (No Greek etymology) · `𐀶𐀿`.
 | Tablet series | Ap(1), C |
 | Administrative domains | livestock, personnel |
 | Scribal hands | H103 |
-| Tablets | KN Ap(1) 639\[+\]5864.11, KN C 7698+7892+8223+$frr..1 |
+| Tablets | KN Ap(1) 639\[+\]5864.11, KN C 7698+7892+8223+$frr.1 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 
@@ -59,7 +59,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. tu-zo; Vol. II, p. 382; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. tu-zo; Vol. II, p. 382; apparatus: aegean |
 | DMic Supl. 2020 | s.v. tu-zo; p. 370; modification |
 | Killen 2024 | Glossary, p. 1044 |
 | Ventris & Chadwick 1956 | p. 101, IV.2 Women's names |

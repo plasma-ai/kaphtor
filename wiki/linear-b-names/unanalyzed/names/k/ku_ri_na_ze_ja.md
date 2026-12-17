@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:44Z
 ---
 
 # ku-ri-na-ze-ja
@@ -70,7 +70,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. ku-ri-na-ze-ja; Vol. I, p. 407; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. ku-ri-na-ze-ja; Vol. I, p. 407; apparatus: aegean |
 | Killen 2024 | Glossary, p. 983 |
 | Nakassis 2013 | #446, p. 301, possible |
 

@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Pylos: *Idomenios. Aegean, Candidate."
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "i-do-me-ni-jo"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
 greek_certainty: "hedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # i-do-me-ni-jo
@@ -73,7 +73,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. i-do-me-ni-jo; Vol. I, p. 272; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. i-do-me-ni-jo; Vol. I, p. 272; apparatus: aegean |
 | Killen 2024 | Glossary, p. 961 |
 | Nakassis 2013 | #284, p. 266, certain |
 | Literature | DMic I:272; Killen 2024:961; Nakassis 2013:266; Kanavou 2015:50-52 |

@@ -8,10 +8,10 @@ form: "sa-*65"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "footnote_only"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:50Z
 ---
 
 # sa-*65
@@ -35,6 +35,15 @@ Female personal name (Footnote only).
 | Consonantal skeleton | `s-\*65` |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_ap\|Knossos Ap textile women]] |
 | Undeciphered signs | \*65 ([[wiki/linear-b-names/guide/undeciphered_signs\|all undeciphered-sign names]]) |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Linear B, Pylos and Knossos | i-\*65 / ri-\*65-no | control | KN Ap(1) 639B.10, DAMOS 582; PY Ae 344, Aq 64.7, Aq 218.16, DAMOS 4315, 4364, 4365; KN Np(1) 49, DAMOS 46. DMic II 286; DMic Supl. 2020, 331; Melena 2013, 77–78; Judson 2020, 111–112, 278 | Ephron; Melena 2013; Judson 2020 | Control for the strongest candidate value \*65 = ju, grounded in i-\*65 /(h)iyus/ ‘son’ and the Knossian toponym alternation ri-jo-no ~ ri-u-no ~ ri-\*65-no. Reading sa-ju yields a disyllabic woman’s name in -u, matching the Pre-Greek/Minoan feminine -u profile on Ap(1) 639 alongside i-du and ke-pu. |
+| Greek | \*Σαΐα / sa-jo | weak | KN Ap(1) 639B.10, DAMOS 582. Landau, Namen 13, 127, 216 apud DMic II 286 n. 1; cf. Georgiev, Suppl. I s.v. (\*Σαν(ν)ις). Judson 2020, 111–112 | Landau apud DMic | Rival: Greek reading \*Σαΐα under \*65 = ja₂, alongside Georgiev’s \*Σαν(ν)ις under \*65 = ni₂. Both rely on obsolete values superseded by the convergence on \*65 = ju. |
+| Eblaite | sa-u₉ | weak | KN Ap(1) 639B.10, DAMOS 582. Pagan 1998, row 4117 (s^ayu(?) ‘lamb(?)’). Cf. Ugaritic PN šy, DULAT 841, and sy, DULAT 762 | Project comparison | Near Eastern control under \*65 = ju: matches a two-syllable sa-ju sequence, but two-sign parallels across Bronze Age onomastica occur readily by chance and Pagan marks both the transcription s^ayu(?) and gloss ‘lamb(?)’ uncertain. |
+| Linear B, Knossos | sa-mi | control | KN Ap(1) 639B.10, DAMOS 582. DMic II 286; Killen 2024, 1030 | Collation by di Mino | Disyllabic woman’s name written two entries after sa-\*65 on the same line of Hand 103’s Ap(1) 639B register, illustrating the high density of short, opaque women’s names in this Knossian textile roster. |
 
 ## Attestations (DAMOS)
 

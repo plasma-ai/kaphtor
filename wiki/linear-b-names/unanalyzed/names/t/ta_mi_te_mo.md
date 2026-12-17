@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:51Z
 ---
 
 # ta-mi-te-mo
@@ -38,7 +38,7 @@ Male personal name (No Greek etymology) · `𐀲𐀖𐀳𐀗`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Middle Assyrian | tam-mi-⸢it-te-ma⸣ | rejected | KN Fs 11.B. DMic II 311. Killen 2024, 865–866 no. 321, 1034. T 93-007 obv. 4, ORACC tcma P532058. T 97-017 obv. 3, P532064. Cf. Huehnergard 2011 §24.5 | di Mino | The final -ma belongs to the letter formula umma PN(-ma). The edition identifies the sender as Tammitte. The apparent four-syllable name disappears on segmentation. |
+| Middle Assyrian | tam-mi-⸢it-te-ma⸣ | rejected | KN Fs 11.B. DMic II 311. Killen 2024, 865–866 no. 321, 1034. T 93-007 obv. 4, ORACC tcma P532058. T 97-017 obv. 3, P532064. Cf. Huehnergard 2011 §24.5 | di Mino | The final -ma belongs to the letter formula umma PN(-ma). The editors identify the sender as Tammitte. The apparent four-syllable name disappears on segmentation. |
 | Middle Assyrian | tam-mi-te | control | KN Fs 11.B. DMic II 311. Killen 2024, 865–866 no. 321, 1034. T 97-017 obv. 3, ORACC P532064. Cf. tam-me-te, T 98-033 obv. 2, P532065 | di Mino | The shorter spelling leaves Knossian -mo unexplained. The doubled offerings on Fs 11 allow a second recipient, whose status remains uncertain. |
 | Linear A | TA-MI | control | KN Fs 11.B. DMic II 311. Killen 2024, 865–866 no. 321, 1034. HT 66, between TA-\[ and RE 1 | di Mino | Only the first two signs agree. The damaged Haghia Triada list gives no grounds for isolating a stem in the Knossos form. |
 

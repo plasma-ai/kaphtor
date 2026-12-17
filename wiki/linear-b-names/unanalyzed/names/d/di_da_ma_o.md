@@ -8,10 +8,10 @@ form: "di-da-ma-o"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:41Z
 ---
 
 # di-da-ma-o
@@ -33,6 +33,14 @@ Male personal name (No Greek etymology) · `𐀇𐀅𐀔𐀃`.
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `d-d-m` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Linear B, Knossos and Mycenae | di-du-me / di-du-mo | control | PY Xa 184.b, DAMOS 5093. KN L 588+644+5777+fr., DAMOS 538. KN X 5751+5986, DAMOS 1987. MY Oe 129, DAMOS 5603. DMic I 171–172. Killen 2024, 945. Nakassis 2013, 232 no. 170. Dautais and Gabolde, JAEI 47 (2025), 14–15 | di Mino | Aegean di-du-me and di-du-mo (cf. Greek Δίδυμος and the 18th Dynasty writing-board name {d-j}-d-ȝ-d-ȝ-m{a} on BM EA 5647 v. I 3a) share the reduplicated d-d-m consonant frame. Pylian di-da-ma-o differs in its medial -da-ma- vowels and final -o (compatible with a masculine genitive -āo on a fragmentary ka-\[ / ka-ma\[ landholding slip, PTT3 228). |
+| Linear A | DU-DA-MA | speculative | PY Xa 184.b, DAMOS 5093. HT 6b.4 (DU-DA-MA 66), GORILA I 12–13 | di Mino | Haghia Triada roster name DU-DA-MA shares -da-ma and the reduplicated dental-nasal sequence with Pylian di-da-ma-o (taking -o as a Mycenaean genitive ending on a -ma stem). Initial u beside i and the fragmentary Pylos context leave the match untested. |
+| Amorite | DI-DA-MA-NU-UM | weak | PY Xa 184.b, DAMOS 5093. Gelb 1980 (AS 21), no. 1503 (DIDAM-AN-UM, B 44). Cf. DA-DU-MA (DAWD-U+MA, Gelb 1980, no. 1433, HARRIS 49 5) | di Mino | Old Babylonian Amorite DI-DA-MA-NU-UM matches the opening three syllables di-da-ma- verbatim. Amorite closes in -n-um rather than -o, and PY Xa 184 preserves only di-da-ma-o under ka-\[ with no contextual link to Near Eastern onomastics. |
 
 ## Pylos prosopography (Nakassis 2013)
 

@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: []
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:40Z
 ---
 
 # a-ta-na
@@ -46,6 +46,8 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. A-TA-NA-; Vol. I, p. 112 |
 | linearb.xyz | listed |
+| Literature | DMic I, p. 112 (s.v. A-TA-NA-); DMic I, p. 112 (s.v. a-ta-na-po-ti-ni-ja); Killen 2024, Vol. II, Glossary, p. 936 (s.v. a-ta-na-po-ti-ni-ja) |
 
 <!-- END kaphtor:record -->

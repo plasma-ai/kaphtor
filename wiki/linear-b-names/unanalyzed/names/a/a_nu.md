@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: false
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:40Z
 ---
 
 # a-nu
@@ -43,7 +43,7 @@ Male personal name (Footnote only).
 | Tablet series | U, Vs(2) |
 | Administrative domains | mixed accounting, vessels |
 | Scribal hands | H105, H202 |
-| Tablets | KN U 4478+5645+5795+$frr.(6)\[+\]$fr..11, KN Vs(2) 1521.3, KN Vs(2) 1521.4 |
+| Tablets | KN U 4478+5645+5795+$frr.(6)\[+\]$fr.11, KN Vs(2) 1521.3, KN Vs(2) 1521.4 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

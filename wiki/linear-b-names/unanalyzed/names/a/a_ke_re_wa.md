@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:40Z
 ---
 
 # a-ke-re-wa
@@ -44,7 +44,7 @@ Place name (Hedged Greek: Αγρήγες, Αγρήγᾱ, Μησάνης, αει)
 | Tablet series | Ac, An, Cn, Eq, Jn, Jo, Ma |
 | Administrative domains | bronze metal, landholding, livestock, mixed accounting, personnel |
 | Scribal hands | H1, H2, H20, H1 / H10 |
-| Tablets | PY Ac 1277+$frr.(4).1, PY An 610+1136+$frr.(17)\[+\]1151.7, PY Cn 202.1, PY Cn 608.8, PY Eq 213.2, PY Jn 829.9, PY Jo 438+$frr.(3)\[+\]590.29, PY An 656.11, PY An 656.18, PY Jn 310+$frr..1, PY Jn 725+$frr.(35).23, PY Ma 222+$fr..1, PY An 724+$frr.(3).9 |
+| Tablets | PY Ac 1277+$frr.(4).1, PY An 610+1136+$frr.(17)\[+\]1151.7, PY Cn 202.1, PY Cn 608.8, PY Eq 213.2, PY Jn 829.9, PY Jo 438+$frr.(3)\[+\]590.29, PY An 656.11, PY An 656.18, PY Jn 310+$frr.1, PY Jn 725+$frr.(35).23, PY Ma 222+$fr.1, PY An 724+$frr.(3).9 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["MY", "PY", "KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:44Z
 ---
 
 # ka-sa-to
@@ -54,7 +54,7 @@ Male personal name (Hedged Greek: Ξάνθος, Ξανθός, Ξαντο, βίθ
 | Tablet series | An, Go, Jn, Oe, Ve |
 | Administrative domains | bronze metal, personnel, spices aromatics, vessels, wool textile |
 | Scribal hands | H115, H2, H54, H57, H10 / H9 / Ci |
-| Tablets | KN Ve 7537+7652.1, MY Go 610.4, MY Oe 113+114+135+$fr..3, PY An 39.7, PY Jn 320+$frr.(34).5 |
+| Tablets | KN Ve 7537+7652.1, MY Go 610.4, MY Oe 113+114+135+$fr.3, PY An 39.7, PY Jn 320+$frr.(34).5 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

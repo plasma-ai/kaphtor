@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: []
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:53Z
 ---
 
 # wa-na-so
@@ -46,6 +46,8 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. wa-na-so-i; Vol. II, p. 403 |
 | linearb.xyz | listed |
+| Literature | DMic II, pp. 403–404 (s.v. wa-na-so-i); Killen 2024, Vol. II, p. 1047 (s.v. wa-na-so-i) |
 
 <!-- END kaphtor:record -->

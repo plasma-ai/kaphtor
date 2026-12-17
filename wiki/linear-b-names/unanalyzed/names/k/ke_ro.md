@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["KN", "PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:44Z
 ---
 
 # ke-ro
@@ -55,7 +55,7 @@ Male personal name (Hedged Greek: ΚΕΡΟ, Γέρον, Χείλον, Χείρο
 | Tablet series | Bk, Jn, X |
 | Administrative domains | bronze metal, fragment unknown, livestock or mixed commodities |
 | Scribal hands | H104, H2 |
-| Tablets | KN Bk 799+8306.16, KN X 5990.1, PY Jn 881+969\[+\]896\[+\]$fr..5, PY Jn 410+413+1065+1067+$frr.(9).10 |
+| Tablets | KN Bk 799+8306.16, KN X 5990.1, PY Jn 881+969\[+\]896\[+\]$fr.5, PY Jn 410+413+1065+1067+$frr.(9).10 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

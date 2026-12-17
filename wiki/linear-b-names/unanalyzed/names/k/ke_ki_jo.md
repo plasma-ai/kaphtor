@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:44Z
 ---
 
 # ke-ki-jo
@@ -54,7 +54,7 @@ Male personal name (Hedged Greek: Κέρκιος, Κέρκος, Κερκίων, 
 | Tablet series | An, Aq |
 | Administrative domains | personnel |
 | Scribal hands | H1, H21 |
-| Tablets | PY An 657.11, PY Aq 218+$fr..13 |
+| Tablets | PY An 657.11, PY Aq 218+$fr.13 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

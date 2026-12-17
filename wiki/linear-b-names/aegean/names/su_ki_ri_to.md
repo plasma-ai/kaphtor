@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Knossos: Minoan -to MN related to Cretan t
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "su-ki-ri-to"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "PROBABLE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # su-ki-ri-to
@@ -35,7 +35,7 @@ updated: 2026-12-13T14:34:21Z
 | Greek candidates | Συγ, χίτος |
 | Consonantal skeleton | `s-k-r-t` |
 | Root or stratum | Pre-Greek / Minoan \*Sybrita |
-| Morphology | [[wiki/linear-b-names/guide/morphology/la_u_to_lb_o_thematization\|Linear A -u to Linear B -o thematization]], [[wiki/linear-b-names/guide/morphology/pre_greek_to_anthroponym\|Pre-Greek -to anthroponyms]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_to_anthroponym\|Aegean -to anthroponyms]], [[wiki/linear-b-names/guide/morphology/la_u_to_lb_o_thematization\|Linear A -u to Linear B -o thematization]] |
 
 ## Note
 
@@ -66,7 +66,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. su-ki-ri-to; Vol. II, p. 303; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. su-ki-ri-to; Vol. II, p. 303; apparatus: aegean |
 | Killen 2024 | Glossary, p. 1033 |
 | Ventris & Chadwick 1956 | p. 425, Appendix II: Index of Personal Names |
 | Literature | Jiménez Delgado 2024:438-441, 444 |

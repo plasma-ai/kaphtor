@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:53Z
 ---
 
 # wi-je-mo
@@ -33,7 +33,7 @@ Male personal name (No Greek etymology) · `𐀹𐀋𐀗`.
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `w-y-m` |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_mo_series\|Pre-Greek -mo series]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_mo_series\|Aegean -mo series]] |
 
 ## Compared forms
 
@@ -51,7 +51,7 @@ Male personal name (No Greek etymology) · `𐀹𐀋𐀗`.
 | Tablet series | As(1), Dv |
 | Administrative domains | livestock, personnel |
 | Scribal hands | H103, H117 |
-| Tablets | KN As(1) 609+5866+8589+$fr..2, KN Dv 1266+$fr..2 |
+| Tablets | KN As(1) 609+5866+8589+$fr.2, KN Dv 1266+$fr.2 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

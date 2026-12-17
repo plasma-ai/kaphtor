@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/a_ko_ro_qo_ro
 title: "a-ko-ro-qo-ro"
-desc: "Linear B male personal name at Knossos. Mycenaean Greek; Unhedged Greek."
+desc: "Linear B male personal name at Knossos (Unhedged Greek: βόλλο, ἀγέλος). Mycenaean Greek."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "a-ko-ro-qo-ro"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:39Z
 ---
 
 # a-ko-ro-qo-ro
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek) · `𐀀𐀒𐀫𐀦𐀫`.
+Male personal name (Unhedged Greek: βόλλο, ἀγέλος, ἀγρός, ἀγόρος) · `𐀀𐀒𐀫𐀦𐀫`.
 
 | Field | Value |
 |---|---|
@@ -32,6 +32,7 @@ Male personal name (Unhedged Greek) · `𐀀𐀒𐀫𐀦𐀫`.
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
 | Standing | Probable |
 | Greek certainty | Unhedged Greek |
+| Greek candidates | βόλλο, ἀγέλος, ἀγρός, ἀγόρος, Ἀγροκώλος, Ἀγροσόλος, Ἀκρόβολος, Ἀκρόχωλος |
 | Consonantal skeleton | `k-r-q-r` |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]] |
 
@@ -52,6 +53,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. a-ko-ro-qa-ro; Vol. I, p. 49 |
 | Killen 2024 | Glossary, p. 926 |
 | Ventris & Chadwick 1956 | p. 97, IV.1(a) compounds |
 | linearb.xyz | Chadwick & Ventris 1973 |

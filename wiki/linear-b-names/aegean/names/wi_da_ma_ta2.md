@@ -5,13 +5,13 @@ desc: "Linear B female personal name at Knossos: Knossian Pre-Greek wi-da- woman
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "wi-da-ma-ta2"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # wi-da-ma-ta2
@@ -71,7 +71,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. wi-da-ma-ta2; Vol. II, p. 427; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. wi-da-ma-ta2; Vol. II, p. 427; apparatus: aegean |
 | Killen 2024 | Glossary, p. 1050 |
 | linearb.xyz | Chadwick & Ventris 1973 |
 | Literature | DMic II:427; DMic Supl. 2020:395; Killen 2024:1050 |

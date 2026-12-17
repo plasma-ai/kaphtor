@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: false
 sites: ["KN", "PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:45Z
 ---
 
 # me-to-re
@@ -55,7 +55,7 @@ Male personal name (Footnote only) · `𐀕𐀵𐀩`.
 | Tablet series | Da, Na, Og(2) |
 | Administrative domains | grain, livestock, wool textile |
 | Scribal hands | H1, H117 |
-| Tablets | KN Da 5295+5384+$fr..2, KN Og(2) ‹4467›.2, PY Na 924.2 |
+| Tablets | KN Da 5295+5384+$fr.2, KN Og(2) ‹4467›.2, PY Na 924.2 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

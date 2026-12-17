@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Knossos: Minoan personal name thematized i
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "ta-na-to"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "PROBABLE"
 greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # ta-na-to
@@ -64,7 +64,7 @@ Attested on KN De 1618.B (DAMOS 1415); dual Linear A match TA-NA-TI and TA-NA-TE
 | Tablet series | De |
 | Administrative domains | livestock |
 | Scribal hands | H117 |
-| Tablets | KN De 1618+7171+7174+$fr..2 |
+| Tablets | KN De 1618+7171+7174+$fr.2 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 
@@ -72,7 +72,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. ta-na-to; Vol. II, p. 312; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. ta-na-to; Vol. II, p. 312; apparatus: aegean |
 | Killen 2024 | Glossary, p. 1034 |
 | Literature | DMic II:312; Killen 2024:1035; Davis 2026b:18, 104 |
 

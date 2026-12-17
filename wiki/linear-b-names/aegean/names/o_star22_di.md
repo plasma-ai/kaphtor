@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Knossos: Knossian personal name containing
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "o-*22-di"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
 greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # o-*22-di
@@ -48,7 +48,7 @@ Combines Linear A AB22 with non-Greek -di ending on KN As(3) 1520A.11 (line upda
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Linear A | ZU-\*22F-DI | control | KN As(3) 1520 A.11, DAMOS 1356. DMic II 60; DMic Supl. 2020, 253. Killen 2024, 996. HT 101.1, GORILA I 166–167. Judson 2020, 126–128. Linear A Decipherment, data/onomasticon.json s.v. ZU-\*22F-DI | Judson and di Mino | Both names share the final -\*22-di sequence, while their opening signs differ. Judson (2020, 126–128) identifies HT 101.1 as the sole certain syllabic Linear A attestation of AB22 and shows that \*22 favours -i vocalism (zi, pi₂ or nwi) in 73% of its Linear B occurrences. |
+| Linear A | ZU-\*22F-DI | control | KN As(3) 1520 A.11, DAMOS 1356. DMic II 60; DMic Supl. 2020, 253. Killen 2024, 996. HT 101.1, GORILA I 166–167. Judson 2020, 126–128. di Mino, data/linear-a/onomasticon.json s.v. ZU-\*22F-DI | Judson and di Mino | Both names share the final -\*22-di sequence, while their opening signs differ. Judson (2020, 126–128) identifies HT 101.1 as the sole certain syllabic Linear A attestation of AB22 and shows that \*22 favours -i vocalism (zi, pi₂ or nwi) in 73% of its Linear B occurrences. |
 | Linear B transliteration proposals | o-pi₂-di / o-mu-di | control | KN As(3) 1520 A.11, DAMOS 1356. DMic II 60 n. 1; DMic Supl. 2020, 253. Melena, Tractata Myc. 221, 231. Landau, Namen 90. Palmer, Interpr. 437. Judson 2020, 127–128 & n. 497 | Melena, Landau and Palmer via DMic and Judson | Melena reads o-pi₂-di while Landau and Palmer read o-mu-di. Meißner (apud Judson 2020, 127–128 & n. 497) observes that none of the favoured -i values (zi, pi₂, nwi) yields a plausible /CCi/ cluster in o-\*22-di, so \*22 need not carry a dummy vowel. |
 | Greek proposal | \*Ὄτραδις / \*Ὀτλᾶτις | weak | KN As(3) 1520 A.11, DAMOS 1356. DMic II 60 n. 1. Georgiev, Ét. Myc. 87. Judson 2020, 126–128 | Georgiev via DMic | Both Greek restorations depend on \*22 = tra. Distributional evidence rules out tra in favour of an -i vowel value (Judson 2020, 126–128). |
 

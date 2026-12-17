@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY", "KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:39Z
 ---
 
 # ru-ro
@@ -54,7 +54,7 @@ Male personal name (Unhedged Greek: Λύρος, Λύρα, λύρα) · `𐀬𐀫
 | Tablet series | Aq, Jo, V(4) |
 | Administrative domains | bronze metal, personnel, vessels |
 | Scribal hands | H2, H21, H225 |
-| Tablets | KN V(4) 832+961+8666+$fr..4, PY Aq 64.5, PY Jo 438+$frr.(3)\[+\]590.7 |
+| Tablets | KN V(4) 832+961+8666+$fr.4, PY Aq 64.5, PY Jo 438+$frr.(3)\[+\]590.7 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

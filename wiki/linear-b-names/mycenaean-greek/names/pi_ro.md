@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["KN", "PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:39Z
 ---
 
 # pi-ro
@@ -44,7 +44,7 @@ Male personal name (Unhedged Greek: Φίλων) · `𐀠𐀫`.
 | Tablet series | B, Es |
 | Administrative domains | landholding, livestock or mixed commodities |
 | Scribal hands | H11 |
-| Tablets | KN B 822.2, PY Es 650+$fr..15 |
+| Tablets | KN B 822.2, PY Es 650+$fr.15 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

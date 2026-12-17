@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/aegean/names/da_star22_to_qe
 title: "da-*22-to-qe"
-desc: "Linear B place name at Knossos: Enclitic -qe form of confirmed Cretan Pre-Greek toponym da-*22-to. Aegean, Probable."
+desc: "Linear B place name at Knossos: Enclitic -qe form of confirmed Cretan Pre-Greek toponym da-*22-to. Aegean, Confirmed."
 tags: ["linear-b-names", "aegean", "place-name"]
 kind: "lb_name"
 form: "da-*22-to-qe"
-language_affiliation: "pre_greek_minoan"
-confidence_tier: "PROBABLE"
+language_affiliation: "aegean"
+confidence_tier: "CONFIRMED"
 greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # da-*22-to-qe
@@ -28,7 +28,7 @@ updated: 2026-12-13T14:34:21Z
 |---|---|
 | Kind | [[wiki/linear-b-names/guide/kinds/places\|Place name]] |
 | Language layer | [[wiki/linear-b-names/aegean/_index\|Aegean]] |
-| Standing | Probable |
+| Standing | Confirmed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `d-\*22-t-q` |
 | Root or stratum | Pre-Greek / Minoan toponym da-\*22-to + Greek enclitic -qe |

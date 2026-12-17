@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: false
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:46Z
 ---
 
 # nu-to
@@ -44,7 +44,7 @@ Male personal name (Footnote only) · `𐀝𐀵`.
 | Tablet series | V(3), Vs(1) |
 | Administrative domains | vessels |
 | Scribal hands | H103, H115 |
-| Tablets | KN Vs(1) 5913+5921+8738+8818+$frr..3, KN V(3) 482+7868.3 |
+| Tablets | KN Vs(1) 5913+5921+8738+8818+$frr.3, KN V(3) 482+7868.3 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

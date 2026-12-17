@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:39Z
 ---
 
 # a-ra-ko
@@ -53,7 +53,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. a-ra-ko; Vol. I, p. 94; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. a-ra-ko; Vol. I, p. 94; apparatus: aegean |
 | DMic Supl. 2020 | s.v. a-ra-ko; p. 54; modification |
 | Killen 2024 | Glossary, p. 933 |
 | Ventris & Chadwick 1956 | p. 416, Appendix II: Index of Personal Names |

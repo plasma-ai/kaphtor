@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Knossos: Minoan -to theonym or personal na
 tags: ["linear-b-names", "aegean", "personal-name", "theonym"]
 kind: "lb_name"
 form: "si-ja-ma-to"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "PROBABLE"
 greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # si-ja-ma-to
@@ -34,11 +34,11 @@ updated: 2026-12-13T14:34:21Z
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `s-y-m-t` |
 | Root or stratum | Pre-Greek / Minoan si-ja- + -to |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_to_anthroponym\|Pre-Greek -to anthroponyms]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_to_anthroponym\|Aegean -to anthroponyms]] |
 
 ## Note
 
-Table 2 pre-Greek -to name; possibly a Minoan theonym in KN Fp(1) 48.1 (Jiménez Delgado 2024:439, 441).
+Table 2 pre-Greek -to name; interpreted as a Minoan theonym on KN Fp(1) 48.1 (Jiménez Delgado 2024:439, 441).
 
 ## Compared forms
 
@@ -58,7 +58,7 @@ Table 2 pre-Greek -to name; possibly a Minoan theonym in KN Fp(1) 48.1 (Jiménez
 | Tablet series | Fp(1), U, X |
 | Administrative domains | fragment unknown, mixed accounting, oil food ritual |
 | Scribal hands | H138, H202 |
-| Tablets | KN Fp(1) 48.1, KN U 4478+5645+5795+$frr.(6)\[+\]$fr..1, KN X 451.1 |
+| Tablets | KN Fp(1) 48.1, KN U 4478+5645+5795+$frr.(6)\[+\]$fr.1, KN X 451.1 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

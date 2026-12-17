@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:44Z
 ---
 
 # ku-te-ra3
@@ -51,7 +51,9 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. ku-te-ra₃; Vol. I, p. 413 |
 | Killen 2024 | Glossary, p. 984 |
 | linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | DMic I, p. 413 (s.v. ku-te-ra₃); Killen 2024, p. 984 (s.v. ku-te-ra3) |
 
 <!-- END kaphtor:record -->

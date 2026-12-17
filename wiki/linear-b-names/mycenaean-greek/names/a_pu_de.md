@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: []
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:39Z
 ---
 
 # a-pu-de
@@ -46,6 +46,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. a-pu-de; Vol. I, p. 90; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. a-pu-de; Vol. I, p. 90; apparatus: aegean |
 
 <!-- END kaphtor:record -->

@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["KN", "TH"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:40Z
 ---
 
 # a-ka-to
@@ -45,7 +45,7 @@ Male personal name (Hedged Greek: Ἄγαθος, Ἀγάθων, Ακα, σίος
 | Tablet series | Dv, Sc(3), Ug, Xd |
 | Administrative domains | fragment unknown, livestock, military equipment, mixed accounting |
 | Scribal hands | H117, H124, H124-I, H302 |
-| Tablets | KN Dv 5256+5300+5347.1, KN Sc(3) 256\[+\]5163.1, KN Xd 84+$fr..1, TH Ug(-) 7.1 |
+| Tablets | KN Dv 5256+5300+5347.1, KN Sc(3) 256\[+\]5163.1, KN Xd 84+$fr.1, TH Ug(-) 7.1 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

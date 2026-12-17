@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: false
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:51Z
 ---
 
 # ta-pa-no
@@ -44,7 +44,7 @@ Male personal name (Footnote only) · `𐀲𐀞𐀜`.
 | Sites | Knossos (3) |
 | Tablet series | F(1), Sc, X |
 | Administrative domains | fragment unknown, military equipment, oil food ritual |
-| Tablets | KN F(1) 153+7348+$fr.\[+\]7748+8529.19, KN Sc 240.1, KN X 7795+$fr..1 |
+| Tablets | KN F(1) 153+7348+$fr.\[+\]7748+8529.19, KN Sc 240.1, KN X 7795+$fr.1 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

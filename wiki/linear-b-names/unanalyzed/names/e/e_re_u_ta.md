@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN", "PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:42Z
 ---
 
 # e-re-u-ta
@@ -69,7 +69,8 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic Supl. 2020 | s.v. e-re-u-ta; p. 111; addition; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. e-re-te-ta; Vol. I, p. 242 |
+| DMic Supl. 2020 | s.v. e-re-u-ta; p. 111; addition; apparatus: aegean |
 | Killen 2024 | Glossary, p. 957 |
 | Nakassis 2013 | #229, p. 251, certain |
 

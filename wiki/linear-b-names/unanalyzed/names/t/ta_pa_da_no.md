@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:51Z
 ---
 
 # ta-pa-da-no
@@ -59,7 +59,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. ta-pa-da-no; Vol. II, p. 313; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. ta-pa-da-no; Vol. II, p. 313; apparatus: aegean |
 | Killen 2024 | Glossary, p. 1034 |
 
 <!-- END kaphtor:record -->

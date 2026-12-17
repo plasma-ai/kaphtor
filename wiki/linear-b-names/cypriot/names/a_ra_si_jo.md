@@ -63,7 +63,7 @@ Candidate ethnic for Alašiya (Cyprus) attested at Knossos only (KN Df 1229, Fh 
 | Tablet series | Df, Fh, X |
 | Administrative domains | fragment unknown, livestock, oil food ritual |
 | Scribal hands | H117, H141 |
-| Tablets | KN Df 1229+5222+5342+$fr..2, KN Fh 369.1, KN X 1463.1 |
+| Tablets | KN Df 1229+5222+5342+$fr.2, KN Fh 369.1, KN X 1463.1 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

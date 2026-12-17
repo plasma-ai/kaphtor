@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:49Z
 ---
 
 # ra-wo-ti-jo
@@ -45,7 +45,7 @@ Male personal name (Hedged Greek: λαρόσθιος, λαροσθένης) · `
 | Tablet series | Ce, Vc(5) |
 | Administrative domains | livestock, vessels |
 | Scribal hands | H124-B, H124-S |
-| Tablets | KN Ce 61+$fr..3, KN Vc(5) 203.1 |
+| Tablets | KN Ce 61+$fr.3, KN Vc(5) 203.1 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

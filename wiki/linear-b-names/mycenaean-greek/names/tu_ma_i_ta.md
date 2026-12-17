@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:39Z
 ---
 
 # tu-ma-i-ta
@@ -44,7 +44,7 @@ Male personal name (Unhedged Greek: Θυμαίτης, Θυμαιτάδαι, Θυ
 | Tablet series | As(1) |
 | Administrative domains | personnel |
 | Scribal hands | H103 |
-| Tablets | KN As(1) 605+5869+5911+5931+$frr..3 |
+| Tablets | KN As(1) 605+5869+5911+5931+$frr.3 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

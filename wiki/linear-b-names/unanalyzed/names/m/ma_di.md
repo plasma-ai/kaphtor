@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:45Z
 ---
 
 # ma-di
@@ -70,7 +70,7 @@ Read-only cross-link ([[wiki/linear-b-names/guide/linear_a_overlaps|all Linear A
 | Tablet series | As(1), Db |
 | Administrative domains | livestock, personnel |
 | Scribal hands | H103, H117 |
-| Tablets | KN As(1) 603+8157+$fr..2, KN Db 1168+7168+$fr..2 |
+| Tablets | KN As(1) 603+8157+$fr.2, KN Db 1168+7168+$fr.2 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 
@@ -79,7 +79,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Work | Citation |
 |---|---|
 | DMic I–II | s.v. ma-di; Vol. I, p. 418 |
-| DMic Supl. 2020 | s.v. ma-di; p. 203; modification; Nueva redacción; apparatus: pre_greek_minoan |
+| DMic Supl. 2020 | s.v. ma-di; p. 203; modification; Nueva redacción; apparatus: aegean |
 | Killen 2024 | Glossary, p. 985 |
 | linearb.xyz | Chadwick & Ventris 1973 |
 

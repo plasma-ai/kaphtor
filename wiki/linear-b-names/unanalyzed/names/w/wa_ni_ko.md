@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:53Z
 ---
 
 # wa-ni-ko
@@ -52,7 +52,9 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. \]ẉạ-ni-ko; Vol. II, p. 405 |
 | Ventris & Chadwick 1956 | p. 426, Appendix II: Index of Personal Names |
 | linearb.xyz | listed |
+| Literature | DMic II, p. 405 (s.v. \]ẉạ-ni-ko); Killen 2024, Vol. II, p. 1047 (s.v. \]ẉạ-ni-ko); Nakassis 2013, p. 399 (no. 904, s.v. \]ẉạ-ni-ko) |
 
 <!-- END kaphtor:record -->

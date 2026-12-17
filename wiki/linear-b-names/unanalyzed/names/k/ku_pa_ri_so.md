@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: []
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:44Z
 ---
 
 # ku-pa-ri-so
@@ -46,6 +46,9 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. ku-\]pa-ri-so; Vol. I, p. 403 |
+| Killen 2024 | Glossary, p. 982 |
 | linearb.xyz | listed |
+| Literature | DMic I, p. 403 (s.v. ku-\]pa-ri-so); Killen 2024, p. 982 (s.v. \[ku-\]pa-ri-so) |
 
 <!-- END kaphtor:record -->

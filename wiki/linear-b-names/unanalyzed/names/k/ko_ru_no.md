@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:44Z
 ---
 
 # ko-ru-no
@@ -75,8 +75,10 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. ko-ru-no; Vol. I, p. 387 |
 | Killen 2024 | Glossary, p. 979 |
 | Nakassis 2013 | #431, p. 297, certain |
 | linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | DMic I, p. 387 (s.v. ko-ru-no); Killen 2024, p. 979 (s.v. ko-ru-no); Nakassis 2013, p. 297 (no. 431, s.v. ko-ru-no) |
 
 <!-- END kaphtor:record -->

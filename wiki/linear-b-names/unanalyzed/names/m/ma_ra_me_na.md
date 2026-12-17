@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: false
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:45Z
 ---
 
 # ma-ra-me-na
@@ -51,7 +51,7 @@ Female personal name (Footnote only).
 | Sites | Pylos (1) |
 | Tablet series | Vn |
 | Administrative domains | vessels |
-| Tablets | PY Vn 34+1006+1191\[+\]$fr..6 |
+| Tablets | PY Vn 34+1006+1191\[+\]$fr.6 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/unanalyzed/names/p/pa_da_je_we
 title: "pa-da-je-we"
-desc: "Linear B personal name at Pylos. Unanalyzed; No Greek etymology."
+desc: "Linear B personal name at Pylos. Unanalyzed; Footnote only."
 tags: ["linear-b-names", "unanalyzed", "personal-name"]
 kind: "lb_name"
 form: "pa-da-je-we"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
-greek_certainty: "none"
+greek_certainty: "footnote_only"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:47Z
 ---
 
 # pa-da-je-we
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Personal name (No Greek etymology) · `𐀞𐀅𐀋𐀸`.
+Personal name (Footnote only) · `𐀞𐀅𐀋𐀸`.
 
 | Field | Value |
 |---|---|
@@ -31,7 +31,8 @@ Personal name (No Greek etymology) · `𐀞𐀅𐀋𐀸`.
 | Linear B script | `𐀞𐀅𐀋𐀸` |
 | Language layer | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] |
 | Standing | Unanalyzed |
-| Greek certainty | No Greek etymology |
+| Greek certainty | Footnote only |
+| Greek candidates | Πάνδα, Πάνδης, Παν, Πανδαία, Πανδαῖος, Πανδηρεύς, Πανδωεύς, δάλων |
 | Consonantal skeleton | `p-d-y-w` |
 
 ## Compared forms
@@ -51,7 +52,7 @@ Personal name (No Greek etymology) · `𐀞𐀅𐀋𐀸`.
 | Tablet series | Eb, Eo |
 | Administrative domains | landholding |
 | Scribal hands | H41 |
-| Tablets | PY Eb 1347+$fr..1, PY Eo 444+$frr..2, PY Eo 444+$frr..3, PY Eo 444+$frr..4, PY Eo 444+$frr..5 |
+| Tablets | PY Eb 1347+$fr.1, PY Eo 444+$frr.2, PY Eo 444+$frr.3, PY Eo 444+$frr.4, PY Eo 444+$frr.5 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

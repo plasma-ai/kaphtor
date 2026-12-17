@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:40Z
 ---
 
 # a-ke-re-wa-qe
@@ -50,6 +50,9 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. a-ke-re-wa-q̣ẹ; Vol. I, p. 40 |
+| Killen 2024 | Glossary, p. 924 |
 | linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | DMic I, p. 40 (s.v. a-ke-re-wa-q̣ẹ); DMic I, p. 39 (s.v. a-ke-re-wa); Killen 2024, p. 924 (s.v. a-ke-re-wa) |
 
 <!-- END kaphtor:record -->

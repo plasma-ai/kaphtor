@@ -8,10 +8,10 @@ form: "a-ma-tu-na"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "footnote_only"
-substantive: false
+substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:40Z
 ---
 
 # a-ma-tu-na
@@ -34,6 +34,14 @@ Personal name (Footnote only) · `𐀀𐀔𐀶𐀙`.
 | Greek certainty | Footnote only |
 | Greek candidates | ἄματος, ἄμτος |
 | Consonantal skeleton | `m-t-n` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Greek proposal | ἄμητος / ἄματος | rejected | PY Fn 187.11, DAMOS 4611. DMic I 54 n. 2. Stella, Civiltà 188 n. 61. Gérard, Mentions 31 | Stella via DMic | Stella connected a-ma-tu-na to Greek ἄμητος or ἄματος 'harvest', and Palmer (Gnomon 34, 1962, 711) posited a cult attendant of u-po-jo-po-ti-ni-ja. Neither proposal accounts for the -u-na ending; Gérard (Mentions 31) and DMic I 54 reject both as lacking plausible Greek derivation. Printed DMic I 54 reads ἄμητος, where Mistral OCR dropped η as ἄμτος. |
+| Ugaritic | mtn / Mattena | weak | PY Fn 187.11, DAMOS 4611. Kinlaw 1967, 80. Watson 1995, 225, 229; 1996, 101. Compare Phoenician Mi-e-te-en-na, Benz 1972, 356 | Project comparison | Triconsonantal skeleton extraction (M-T-N) aligns the Pylian dative with Ugaritic personal names mtn / Mattena and Phoenician Mi-e-te-en-na (element MTN 'gift'). Initial a- and medial -u- remain unexplained, and PY Fn 187.11 does not establish whether a-ma-tu-na names a person, an office, or a deity (Killen 2024, 927; Nakassis 2013, 201 no. 46). |
+| Egyptian | Mṯn-Ꞽnꞽ | control | PY Fn 187.11, DAMOS 4611. TLA v18. Compare PNM v6 s.v. mꜣj-m-ṯnj | Project comparison | Skeleton-only M-T-N hits in Egyptian personal names drop initial a- and draw from multi-element compounds unrelated to the single Pylian dative. This control demonstrates the chance collision rate of bare three-consonant skeletons. |
 
 ## Pylos prosopography (Nakassis 2013)
 

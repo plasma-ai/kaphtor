@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:48Z
 ---
 
 # qi-nwa-so
@@ -34,7 +34,7 @@ Male personal name (No Greek etymology) · `𐀥𐁅𐀰`.
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `q-nw-s` |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]] |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_ssos_sa_suffix\|Pre-Greek -ssos / -sa suffix]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_ssos_sa_suffix\|Aegean -ssos / -sa suffix]] |
 
 ## Compared forms
 
@@ -55,7 +55,7 @@ Male personal name (No Greek etymology) · `𐀥𐁅𐀰`.
 | Tablet series | Dc |
 | Administrative domains | livestock |
 | Scribal hands | H117 |
-| Tablets | KN Dc 1515+5682+5713+8237+$fr..2 |
+| Tablets | KN Dc 1515+5682+5713+8237+$fr.2 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

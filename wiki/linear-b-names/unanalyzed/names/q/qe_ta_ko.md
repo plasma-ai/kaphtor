@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: false
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:48Z
 ---
 
 # qe-ta-ko
@@ -57,7 +57,7 @@ Male personal name (Footnote only) · `𐀤𐀲𐀒`.
 | Tablet series | Cn, Jn |
 | Administrative domains | bronze metal, livestock |
 | Scribal hands | H1, H2, H21, H31, H1 / H21 |
-| Tablets | PY Cn 45.16, PY Cn 600.15, PY Cn 1287.4, PY Cn 570+1445+$fr..4, PY Jn 431+433+1058+1154+$frr.(6).3 |
+| Tablets | PY Cn 45.16, PY Cn 600.15, PY Cn 1287.4, PY Cn 570+1445+$fr.4, PY Jn 431+433+1058+1154+$frr.(6).3 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

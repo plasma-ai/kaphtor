@@ -8,10 +8,10 @@ form: "a-ra-ka-jo"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:40Z
 ---
 
 # a-ra-ka-jo
@@ -34,6 +34,15 @@ Male personal name (No Greek etymology) · `𐀀𐀨𐀏𐀍`.
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `r-k-y` |
 
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Greek proposal | \*Ἀρακαῖος | speculative | KN Bk 806+6053+frr., line 3 (old B 806.2), DAMOS 739, hand 104; printed DMic I 93 (headword omitted in Mistral OCR, body merged under a-ra-ka-te-ja); DMic Supl. 2020, 54; Landau, Namen 27, 236 (ἀράκη); Ruijgh, Études 221, 226–227 (Ἀράκυνθος); Beekes, Pre-Greek 58, EDG 122 (ἄρακος); Killen 2024, 933 | Landau; Ruijgh; Aura Jorro | Aura Jorro (DMic I 93) queries \*Ἀρακαῖος, citing Landau's comparison with Hesychius ἀράκην ('bowl') and Ruijgh's ethnic-derived analysis beside Ἀράκυνθος. Both ἄρακος ('wild chickling', Beekes, Pre-Greek 58, EDG 122) and -νθ- toponym Ἀράκυνθος carry Pre-Greek morphology, and Killen (2024, 933) withholds a Greek reading. |
+| Linear B, Knossos | a-ra-ko | control | KN Bk 806+6053+frr., line 3, DAMOS 739; KN As(1) 607.1, C(2) 911.13, Db 1236.B, De 1307.B, DAMOS 554, 842, 1141, 1206; DMic I 94; Killen 2024, 933 | Aura Jorro; di Mino | Knossian man's name a-ra-ko (attested four times in Knossos personnel and sheep tablets; compared in DMic I 94 to Ἄρακος, Ἄλακος, and Lycian a-ra-ka) provides an exact Knossos stem parallel to a-ra-ka-jo (-a-jo derivative) on a roster that also includes ethnic name pu-na-si-jo. |
+| Anatolian / Lycian | ara | weak | KN Bk 806+6053+frr., line 3, DAMOS 739; Billigmeier, Minos 10 (1970), 177, 181 apud DMic I 93 n. 1; cf. HPN / LAMAN s.v. Alakšandu | Billigmeier 1970 apud DMic | Billigmeier groups Knossian a-ra-ka-jo with a-ra-da-jo, a-ra-ko, and a-ra-na-ro as non-Greek names sharing an element comparable to Lycian ara-. The Lycian parallel is brief and Iron Age, and -kajo lacks an established Anatolian suffixal counterpart at Knossos. |
+| Mycenaean Greek | a-ra-ka-te-ja | control | KN Ak(1) 5009.C, Lc(1) 531.B, PY Aa 89, TH Of 34.2; DMic I 93–94; Killen 2024, 933 | di Mino | Lexical and OCR control: Mycenaean Greek \*ᾱ̓λακάτειαι ('spinning-women', from ἠλακάτη) shares initial a-ra-ka- and accidentally absorbed the article of a-ra-ka-jo in Mistral OCR of DMic I 93, yet a-ra-ka-jo lacks the dental stem -t- of ἠλακάτη and designates a man. |
+
 ## Attestations (DAMOS)
 
 | Field | Value |
@@ -43,7 +52,7 @@ Male personal name (No Greek etymology) · `𐀀𐀨𐀏𐀍`.
 | Tablet series | Bk |
 | Administrative domains | livestock or mixed commodities |
 | Scribal hands | H104 |
-| Tablets | KN Bk 806+6053+$frr..3 |
+| Tablets | KN Bk 806+6053+$frr.3 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

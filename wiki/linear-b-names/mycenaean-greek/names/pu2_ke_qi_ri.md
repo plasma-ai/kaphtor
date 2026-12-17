@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:39Z
 ---
 
 # pu2-ke-qi-ri
@@ -68,8 +68,8 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. pu₂-ke-qi-ri; Vol. II, p. 177; apparatus: pre_greek_minoan |
-| DMic Supl. 2020 | s.v. pu2-ke-qi-ri; p. 287; modification; Nueva redacción; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. pu₂-ke-qi-ri; Vol. II, p. 177; apparatus: aegean |
+| DMic Supl. 2020 | s.v. pu2-ke-qi-ri; p. 287; modification; Nueva redacción; apparatus: aegean |
 | Killen 2024 | Glossary, p. 1017 |
 | Nakassis 2013 | #687, p. 354, certain |
 | linearb.xyz | Chadwick & Ventris 1973 |

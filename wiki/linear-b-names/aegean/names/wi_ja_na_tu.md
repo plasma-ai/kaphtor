@@ -5,13 +5,13 @@ desc: "Linear B female personal name at Knossos: Knossian Pre-Hellenic feminine 
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "wi-ja-na-tu"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
 greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # wi-ja-na-tu
@@ -34,7 +34,7 @@ updated: 2026-12-13T14:34:21Z
 | Consonantal skeleton | `w-y-n-t` |
 | Root or stratum | Pre-Greek / Minoan feminine -na-tu / -tu personal-name class |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_ap\|Knossos Ap textile women]] |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_u_stem\|Pre-Greek -u stems]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_u_stem\|Aegean -u stems]] |
 
 ## Note
 

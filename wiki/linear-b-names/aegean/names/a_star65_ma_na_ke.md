@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Knossos: Knossian Fs-series cult recipient
 tags: ["linear-b-names", "aegean", "personal-name", "theonym"]
 kind: "lb_name"
 form: "a-*65-ma-na-ke"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
 greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # a-*65-ma-na-ke

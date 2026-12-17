@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:50Z
 ---
 
 # su-ru-so
@@ -35,7 +35,7 @@ updated: 2026-12-13T14:34:21Z
 | Consonantal skeleton | `s-r-s` |
 | Root or stratum | Ṣurr- + -u + -σ(σ)ο- |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]] |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_ssos_sa_suffix\|Pre-Greek -ssos / -sa suffix]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_ssos_sa_suffix\|Aegean -ssos / -sa suffix]] |
 
 ## Note
 
@@ -54,7 +54,7 @@ Di Mino proposes Greek -σ(σ)ο- on Amorite Ṣurru after loss of final -m. Gel
 | Amorite | ZU-UR-RI | control | KN Da 1312.B, DAMOS 1210. DMic II 306, Supl. 342. Gelb 1980, AS 21 no. 6650 | di Mino | ṢURR-I supports the personal name base Ṣurr-. The final vowel differs. |
 | Ugaritic, place name | ṣr | weak | KN Da 1312.B, DAMOS 1210. DMic II 306, Supl. 342. DULAT 779 s.v. ṣr, RS 17.424C+:2, RS 34.167+:15 | di Mino | Rival: \*Ṣurru or \*Ṣūru, Tyre. Both fit su-ru if ṣ gives s. The flock at da-wo gives no evidence of Tyrian origin. |
 | Linear B, Knossos | su-ri-jo | control | KN Da 1312.B, DAMOS 1210. DMic II 306, Supl. 342. KN X 5962, DAMOS 2085. Huehnergard UVST 228, PRU 6 no. 79:6 | di Mino | The proposed Tyrian ethnic has a closer model in ṣu-ri-yu. Its ending differs from -so. |
-| Ugaritic, place name | šrš | rejected | KN Da 1312.B, DAMOS 1210. DMic II 306, Supl. 342. DULAT 832–833 s.v. šrš II, RS 10.44:12 | di Mino | The full consonants fit. Syllabic šu-ra-šu points to a in the second syllable. |
+| Ugaritic, place name | šrš | weak | KN Da 1312.B, DAMOS 1210. DMic II 306, Supl. 342. DULAT 832–833 s.v. šrš II, RS 10.44:12 | di Mino | The three consonants align, but syllabic šu-ra-šu points to a in the second syllable and refers to a Ugaritian locality rather than a Mycenaean personal name. |
 | Akkadian, geographical name | ṣur-ri | control | KN Da 1312.B, DAMOS 1210. RS 17.424+ obv. 2, ORACC P503531.4. RS varia 25 obv. 2, P504252.4 | di Mino | The Amarna and Ugarit editions write ṣur-ri for Tyre. Ṣurru is the dictionary form. These city references supply no personal name. |
 | Northwest Semitic, ethnic | ṣu-ri-yu | control | KN Da 1312.B, DAMOS 1210. RS 19.042:6, PRU 6 no. 79, ORACC P503767. Huehnergard UVST 228. DULAT 779 | di Mino | ‘Tyrian’ fits the ending of su-ri-jo more closely. DULAT reads ṣu-ri-ya on the same tablet. |
 | Linear B, Knossos | sa-ma-ja-so | control | KN Da 1312.B, DAMOS 1210. KN Dv 5054.B, Wm 8207, DAMOS 1596, 2908. Monti 2017, 482. Civitillo 2025, 4 n. 13 | di Mino | Compare the proposed Greek adaptation of Hurrian Šamaya. Both derivations depend on separating -so. |
@@ -68,7 +68,7 @@ Di Mino proposes Greek -σ(σ)ο- on Amorite Ṣurru after loss of final -m. Gel
 | Tablet series | Da |
 | Administrative domains | livestock |
 | Scribal hands | H117 |
-| Tablets | KN Da 1312+$frr..2 |
+| Tablets | KN Da 1312+$frr.2 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

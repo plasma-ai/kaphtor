@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Pylos: Pre-Greek -zo personal name at Pylo
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "ke-zo"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
 greek_certainty: "footnote_only"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # ke-zo
@@ -74,7 +74,7 @@ Pylian hapax in the non-Greek -zo shepherd class (Lejeune Mém. II:116; DMic I:3
 | Tablet series | Cn |
 | Administrative domains | livestock |
 | Scribal hands | H1 |
-| Tablets | PY Cn 328+$fr..10 |
+| Tablets | PY Cn 328+$fr.10 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 
@@ -82,7 +82,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. ke-zo; Vol. I, p. 357; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. ke-zo; Vol. I, p. 357; apparatus: aegean |
 | Killen 2024 | Glossary, p. 974 |
 | Nakassis 2013 | #395, p. 290, certain |
 | Literature | DMic I:350; Nakassis 2013:290; Killen 2024:974 |

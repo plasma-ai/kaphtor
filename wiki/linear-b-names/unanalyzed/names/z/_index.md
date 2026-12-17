@@ -3,7 +3,7 @@ name: wiki/linear-b-names/unanalyzed/names/z
 title: "Z"
 desc: "Unanalyzed active intact Linear B names opening with the letter Z."
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:02:17Z
+updated: 2026-12-17T17:41:54Z
 ---
 
 # Z
@@ -16,8 +16,6 @@ updated: 2026-12-13T14:02:17Z
 
 [[wiki/linear-b-names/unanalyzed/names/z/za_ku_si_ja|za_ku_si_ja]]: Linear B ethnonym at Pylos (Hedged Greek: Ζάκυνθος, Ζακύνυος). Unanalyzed.
 
-[[wiki/linear-b-names/unanalyzed/names/z/za_ma_e_wi_a|za_ma_e_wi_a]]: Linear B place name (Hedged Greek: ΖαμαέFια(ι)). Unanalyzed.
-
 [[wiki/linear-b-names/unanalyzed/names/z/za_ma_e_wi_ja|za_ma_e_wi_ja]]: Linear B place name at Pylos (Hedged Greek: Αἰγαλέον). Unanalyzed.
 
 [[wiki/linear-b-names/unanalyzed/names/z/za_ma_e_wi_ja_qe|za_ma_e_wi_ja_qe]]: Linear B place name at Pylos (Hedged Greek: ΖαμαέFια(ι)). Unanalyzed.
@@ -27,8 +25,6 @@ updated: 2026-12-13T14:02:17Z
 [[wiki/linear-b-names/unanalyzed/names/z/ze_i_ja_ka_ra_na|ze_i_ja_ka_ra_na]]: Linear B place name at Pylos. Unanalyzed; Footnote only.
 
 [[wiki/linear-b-names/unanalyzed/names/z/ze_me_qe|ze_me_qe]]: Linear B male personal name at Knossos. Unanalyzed; No Greek etymology.
-
-[[wiki/linear-b-names/unanalyzed/names/z/ze_pu2_ra|ze_pu2_ra]]: Linear B place name (Hedged Greek: Ἀδρήστεια). Unanalyzed.
 
 [[wiki/linear-b-names/unanalyzed/names/z/ze_ro|ze_ro]]: Linear B male personal name at Knossos. Unanalyzed; No Greek etymology.
 

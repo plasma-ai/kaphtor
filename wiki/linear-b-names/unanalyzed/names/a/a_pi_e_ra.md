@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["PY", "MY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:40Z
 ---
 
 # a-pi-e-ra
@@ -55,7 +55,7 @@ Female personal name (Hedged Greek: Αμφι, θέη, θήκα, πολος) · `
 | Tablet series | An, Fn, Oe |
 | Administrative domains | oil food ritual, personnel, wool textile |
 | Scribal hands | H12, H52 |
-| Tablets | MY Oe 103+105.2, PY An 1281+$frr.(11).13, PY Fn 50+$fr..13 |
+| Tablets | MY Oe 103+105.2, PY An 1281+$frr.(11).13, PY Fn 50+$fr.13 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

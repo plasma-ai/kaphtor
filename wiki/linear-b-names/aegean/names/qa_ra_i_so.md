@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Knossos: *Kʷraisos. Aegean, Probable."
 tags: ["linear-b-names", "aegean", "personal-name", "place-name"]
 kind: "lb_name"
 form: "qa-ra-i-so"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "PROBABLE"
 greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # qa-ra-i-so
@@ -35,7 +35,7 @@ updated: 2026-12-13T14:34:21Z
 | Greek candidates | Πραισός, Βλαϊσός, Βλαιός, Κραϊσός, Παριστός, Πραϊσός |
 | Consonantal skeleton | `q-r-s` |
 | Root or stratum | Pre-Greek / Eteocretan toponymic stem \*Kʷrais- |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_ssos_sa_suffix\|Pre-Greek -ssos / -sa suffix]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_ssos_sa_suffix\|Aegean -ssos / -sa suffix]] |
 
 ## Note
 

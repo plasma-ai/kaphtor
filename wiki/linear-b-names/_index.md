@@ -29,27 +29,27 @@ updated: 2026-12-13T14:34:21Z
 ***
 
 <!-- BEGIN kaphtor:summary -->
-The Mycenaean Linear B archives attest 2,656 active intact names (2,476 localized across 13 sites, plus 180 handbook entries without DAMOS site assignments); Knossos personal names show a 38.7% zero-Greek floor vs. 18.7% at Pylos—a 2.07× substrate ratio. Compiled as a firewalled control layer from the five-authority union (DMic I–II, DMic Suplemento 2020, Killen 2024, Ventris & Chadwick 1956, `linearb.xyz`), DAMOS telemetry (CC BY-NC-SA 4.0), and Nakassis (2013) Pylos prosopography, with Linear A readings strictly quarantined.
+The Mycenaean Linear B archives attest 2,559 active intact names (2,476 localized across 13 sites, plus 83 handbook entries without DAMOS site assignments); Knossos personal names show a 38.6% zero-Greek floor vs. 17.2% at Pylos—a 2.25× substrate ratio. Compiled as a firewalled control layer from the five-authority union (DMic I–II, DMic Suplemento 2020, Killen 2024, Ventris & Chadwick 1956, `linearb.xyz`), DAMOS telemetry (CC BY-NC-SA 4.0), and Nakassis (2013) Pylos prosopography, with Linear A readings strictly quarantined.
 
 | Layer | Names | Compared | LA overlap | Chief sites |
 |---|---|---|---|---|
-| [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | 374 | 14 | 4 | Pylos 220, Knossos 138, Thebes 30 |
-| [[wiki/linear-b-names/aegean/_index\|Aegean]] | 180 | 180 | 6 | Knossos 148, Pylos 24, Mycenae 5 |
-| [[wiki/linear-b-names/anatolian/_index\|Anatolian]] | 22 | 8 | 0 | Pylos 12, Knossos 12, Thebes 2 |
+| [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | 440 | 88 | 4 | Pylos 248, Knossos 174, Thebes 33 |
+| [[wiki/linear-b-names/aegean/_index\|Aegean]] | 222 | 206 | 6 | Knossos 179, Pylos 34, Thebes 8 |
+| [[wiki/linear-b-names/anatolian/_index\|Anatolian]] | 23 | 8 | 0 | Pylos 13, Knossos 12, Thebes 2 |
 | [[wiki/linear-b-names/cypriot/_index\|Cypriot]] | 3 | 1 | 0 | Knossos 2, Pylos 1 |
 | [[wiki/linear-b-names/semitic/_index\|Semitic]] | 2 | 2 | 0 | Knossos 1 |
 | [[wiki/linear-b-names/egyptian/_index\|Egyptian]] | 1 | 1 | 0 | Knossos 1 |
-| [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | 2,074 | 379 | 21 | Knossos 960, Pylos 903, Thebes 147 |
+| [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | 1,868 | 733 | 20 | Knossos 894, Pylos 863, Thebes 141 |
 
 | Kind | Names | Layers |
 |---|---|---|
-| [[wiki/linear-b-names/guide/kinds/people\|People]] | 2,139 | Unanalyzed 1,685, Mycenaean Greek 301, Aegean 128, Anatolian 20, Semitic 2, Cypriot 2, Egyptian 1 |
-| [[wiki/linear-b-names/guide/kinds/places\|Places]] | 475 | Unanalyzed 376, Mycenaean Greek 55, Aegean 43, Anatolian 1 |
-| [[wiki/linear-b-names/guide/kinds/peoples\|Peoples]] | 181 | Unanalyzed 128, Mycenaean Greek 38, Anatolian 7, Cypriot 3, Semitic 2, Aegean 2, Egyptian 1 |
-| [[wiki/linear-b-names/guide/kinds/gods\|Gods]] | 70 | Unanalyzed 46, Mycenaean Greek 13, Aegean 10, Anatolian 1 |
-| [[wiki/linear-b-names/guide/kinds/patronymics\|Patronymics]] | 14 | Unanalyzed 11, Mycenaean Greek 3 |
+| [[wiki/linear-b-names/guide/kinds/people\|People]] | 2,052 | Unanalyzed 1,550, Mycenaean Greek 336, Aegean 141, Anatolian 20, Semitic 2, Cypriot 2, Egyptian 1 |
+| [[wiki/linear-b-names/guide/kinds/places\|Places]] | 453 | Unanalyzed 322, Aegean 72, Mycenaean Greek 58, Anatolian 1 |
+| [[wiki/linear-b-names/guide/kinds/peoples\|Peoples]] | 167 | Unanalyzed 98, Mycenaean Greek 54, Anatolian 8, Cypriot 3, Semitic 2, Egyptian 1, Aegean 1 |
+| [[wiki/linear-b-names/guide/kinds/gods\|Gods]] | 68 | Unanalyzed 36, Mycenaean Greek 18, Aegean 13, Anatolian 1 |
+| [[wiki/linear-b-names/guide/kinds/patronymics\|Patronymics]] | 14 | Unanalyzed 10, Mycenaean Greek 4 |
 | [[wiki/linear-b-names/guide/kinds/oxen\|Ox names]] | 6 | Unanalyzed 4, Mycenaean Greek 2 |
-| [[wiki/linear-b-names/guide/kinds/uncertain\|Uncertain names]] | 5 | Aegean 3, Mycenaean Greek 1, Unanalyzed 1 |
+| [[wiki/linear-b-names/guide/kinds/uncertain\|Uncertain names]] | 13 | Mycenaean Greek 6, Unanalyzed 4, Aegean 3 |
 
 Start with the [[wiki/linear-b-names/guide/_index|Guide]]: [[wiki/linear-b-names/guide/how_to|how to read a page]], the [[wiki/linear-b-names/guide/map|Aegean map by find site]], [[wiki/linear-b-names/guide/kinds/_index|kinds of name]], [[wiki/linear-b-names/guide/strata/_index|prosopographical strata]], [[wiki/linear-b-names/guide/morphology/_index|morphological registries]], [[wiki/linear-b-names/guide/linear_a_overlaps|Linear A overlaps]], [[wiki/linear-b-names/guide/undeciphered_signs|undeciphered signs]], and the [[wiki/linear-b-names/guide/ledger|classified ledger]].
 <!-- END kaphtor:summary -->

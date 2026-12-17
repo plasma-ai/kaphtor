@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["KN", "PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:39Z
 ---
 
 # e-ke-da-mo
@@ -57,7 +57,7 @@ Male personal name (Unhedged Greek: Ἐχέδαμος, Ἐχέδημος, Ἐγ�
 | Tablet series | Cn, Uf |
 | Administrative domains | livestock, mixed accounting |
 | Scribal hands | H1 |
-| Tablets | KN Uf 1522.5, PY Cn 285+$frr..11 |
+| Tablets | KN Uf 1522.5, PY Cn 285+$frr.11 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

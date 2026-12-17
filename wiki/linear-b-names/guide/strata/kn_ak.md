@@ -23,13 +23,13 @@ Names and toponyms on the Knossos Ak textile workgroup tablets (Killen 1972; Fir
 | Names | 14 |
 | Zero-Greek floor (`none`) | 2 (14.3%) |
 | Without body Greek (`none` + footnote) | 2 (14.3%) |
-| Layers | Unanalyzed 9, Aegean 3, Mycenaean Greek 2 |
+| Layers | Unanalyzed 8, Aegean 4, Mycenaean Greek 2 |
 
 ## Names in this stratum
 
 | Name | Proposal or Greek comparison | Layer | Greek certainty | Freq |
 |---|---|---|---|---|
-| [[wiki/linear-b-names/unanalyzed/names/a/a_mi_ni_so\|a-mi-ni-so]] | Ἀμνισός, Αμν, Εἰλεί | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 12 |
+| [[wiki/linear-b-names/aegean/names/a_mi_ni_so\|a-mi-ni-so]] | Major Cretan Pre-Greek -σσος port and sanctuary toponym Ἀμνισός (parent of curated a-mi-ni-so-de; Egyptian ʾa-m(a,i)-ni-š(a,u)) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Hedged Greek | 12 |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_no_qo_ta\|a-no-qo-ta]] | ἀνδρεφόντης, Ανο, Ανορ | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 5 |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_no_zo_jo\|a-no-zo-jo]] | Ανδρόβιος, Ανορ, ανήρ | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_ra_ka_te_ja\|a-ra-ka-te-ja]] | ἡλακάτη, φιόλην, ἀράκην | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 5 |

@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Knossos: Knossian Pre-Greek shepherd name.
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "no-sa-ro"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
 greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # no-sa-ro
@@ -70,7 +70,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. no-sa-ro; Vol. I, p. 478; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. no-sa-ro; Vol. I, p. 478; apparatus: aegean |
 | Literature | DMic I:478; Killen 2024 |
 
 <!-- END kaphtor:record -->

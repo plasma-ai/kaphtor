@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["KN", "PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:43Z
 ---
 
 # i-wa-ka
@@ -56,7 +56,7 @@ Male personal name (Hedged Greek) · `𐀂𐀷𐀏`.
 | Tablet series | Jn, Ub, Uf(1), V(2) |
 | Administrative domains | bronze metal, mixed accounting, vessels |
 | Scribal hands | H124-B, H2, H32 |
-| Tablets | KN Uf(1) 120.2, KN V(2) 60\[+\]151.3, PY Ub 1317.2, PY Jn 310+$frr..16 |
+| Tablets | KN Uf(1) 120.2, KN V(2) 60\[+\]151.3, PY Ub 1317.2, PY Jn 310+$frr.16 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

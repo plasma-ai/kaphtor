@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: false
 sites: ["KN", "PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:47Z
 ---
 
 # pu-to-ro
@@ -45,7 +45,7 @@ Male personal name (Footnote only) · `𐀢𐀵𐀫`.
 | Tablet series | As(2), Da, Vn |
 | Administrative domains | livestock, personnel, vessels |
 | Scribal hands | H101, H117, H43 |
-| Tablets | KN As(2) 1516.9, KN Da 1333+2015.2, PY Vn 46+$fr..10, PY Vn 46+$fr..11 |
+| Tablets | KN As(2) 1516.9, KN Da 1333+2015.2, PY Vn 46+$fr.10, PY Vn 46+$fr.11 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

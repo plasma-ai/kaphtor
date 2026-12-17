@@ -5,7 +5,7 @@ desc: "Linear B -o stems paired with Linear A -u stems through Mycenaean themati
 tags: ["linear-b-names", "morphology"]
 kind: "lb_guide"
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:02:17Z
+updated: 2026-12-17T17:41:38Z
 ---
 
 # Linear A -u to Linear B -o thematization
@@ -24,7 +24,7 @@ Linear B -o stems paired with Linear A -u stems through Mycenaean thematization.
 | [[wiki/linear-b-names/aegean/names/di_de_ro\|di-de-ro]] | Thematized Minoan MN corresponding to Linear A DI-DE-RU (HT 86a, 95a/b) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | KN | Footnote only |
 | [[wiki/linear-b-names/unanalyzed/names/i/i_ku_to\|i-ku-to]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | MY | No Greek etymology |
 | [[wiki/linear-b-names/aegean/names/ka_sa_ro\|ka-sa-ro]] | Thematized Minoan MN corresponding to Linear A KA-SA-RU (HT 10b.3) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | KN | No Greek etymology |
-| [[wiki/linear-b-names/aegean/names/ku_pa_nu_we_to\|ku-pa-nu-we-to]] | Minoan -to MN parallel to Linear A KU-PA3-NA-TU (HT 67a, 119) / KU-PA3-NU | [[wiki/linear-b-names/aegean/_index\|Aegean]] | KN | No Greek etymology |
+| [[wiki/linear-b-names/aegean/names/ku_pa_nu_we_to\|ku-pa-nu-we-to]] | Minoan -to MN parallel to Linear A KU-PA3-NA-TU (HT 47a, 119) / KU-PA3-NU | [[wiki/linear-b-names/aegean/_index\|Aegean]] | KN | No Greek etymology |
 | [[wiki/linear-b-names/aegean/names/ma_si_dwo\|ma-si-dwo]] | Thematized Minoan MN corresponding to Linear A MA-SI-DU (HT 43.1-2) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | KN | Footnote only |
 | [[wiki/linear-b-names/aegean/names/no_da_ro\|no-da-ro]] | Minoan -da-ro / thematized LA NO-DA-RE personal name (KN Dc 1228) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | KN | Footnote only |
 | [[wiki/linear-b-names/aegean/names/qa_qa_ro\|qa-qa-ro]] | Thematized Minoan MN corresponding to Linear A QA-QA-RU (HT 93a, 118, 122b) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | KN | Footnote only |

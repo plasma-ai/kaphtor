@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:47Z
 ---
 
 # o-ku
@@ -45,7 +45,7 @@ Male personal name (Hedged Greek: Οκυ, Ωκυς, ὠκύς) · `𐀃𐀓`.
 | Tablet series | As(1), Da, Dl(1b) |
 | Administrative domains | livestock, personnel |
 | Scribal hands | H103, H117, H118 |
-| Tablets | KN As(1) 8161.3, KN Da 1170+$fr..2, KN Dl(1b) 792+7619.2 |
+| Tablets | KN As(1) 8161.3, KN Da 1170+$fr.2, KN Dl(1b) 792+7619.2 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

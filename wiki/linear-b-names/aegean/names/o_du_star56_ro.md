@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Pylos: Non-Greek personal name containing 
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "o-du-*56-ro"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
 greek_certainty: "none"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # o-du-*56-ro
@@ -75,7 +75,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. o-du-\*56-ro; Vol. II, p. 19; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. o-du-\*56-ro; Vol. II, p. 19; apparatus: aegean |
 | Killen 2024 | Glossary, p. 994 |
 | Nakassis 2013 | #545, p. 322, certain |
 | Literature | DMic II:19; Judson 2020:122-123, 272; Nakassis 2013:322 |

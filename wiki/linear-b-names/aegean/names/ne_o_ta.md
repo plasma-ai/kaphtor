@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Knossos: Knossian Hand 101 Pre-Greek -ta p
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "ne-o-ta"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "PROBABLE"
 greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # ne-o-ta
@@ -35,7 +35,7 @@ updated: 2026-12-13T14:34:21Z
 | Greek candidates | Νεότης, νεοττός, Ἡεστῆς |
 | Consonantal skeleton | `n-t` |
 | Root or stratum | Pre-Greek / Minoan ne-o- + -ta/-to alternation |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_ta_anthroponym\|Pre-Greek -ta anthroponyms]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_ta_anthroponym\|Aegean -ta anthroponyms]] |
 
 ## Note
 
@@ -50,7 +50,7 @@ Same-hand doublet of ne-o-to in Hand 101's Knossos personnel lists; missing -w- 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Aegean | ne-o-to | candidate | KN As(2) 1519.3, DAMOS 1355. KN As(2) 1516.13, DAMOS 1352. DMic I 469. Killen 2024 p. 992. Jiménez Delgado 2024 pp. 441, 444 | Jiménez Delgado 2024, p. 444 | Scribe 101 wrote both names on Knossos As(2) personnel rosters: ne-o-ta VIR 1 on As(2) 1516.13 and ne-o-to VIR 1 on As(2) 1519.3. Jiménez Delgado (2024, 444) groups ne-o-to : ne-o-ta beside ki-ma-to : ki-ma-ta as a Minoan -to/-ta adaptation pair. |
-| Greek | Νεότης / \*Νεοττᾶς | weak | KN As(2) 1516.13, DAMOS 1352. DMic I 469 n. 1 (citing Georgiev, Lexique s.u. ne-o-ta). Beekes, EDG p. 1009 s.v. νέος | Georgiev, Lexique s.u. ne-o-ta, via DMic I 469 n. 1 | Georgiev proposed Νεότης or \*Νεοττᾶς (comparing νεοττός 'young bird', also his candidate for ne-o-to), whereas Aura Jorro and Killen (2024, 992) leave the Knossian name uninterpreted. Mycenaean preserves digamma in ne-wo (νέος &lt; \*newos), so open ne-o- without -w- weighs against a \*newo- derivation. |
+| Greek | Νεότης / \*Νεοττᾶς | weak | KN As(2) 1516.13, DAMOS 1352. DMic I 469 n. 1 (citing Georgiev, Lexique s.v. ne-o-ta). Beekes, EDG p. 1009 s.v. νέος | Georgiev, Lexique s.v. ne-o-ta, via DMic I 469 n. 1 | Georgiev proposed Νεότης or \*Νεοττᾶς (comparing νεοττός 'young bird', also his candidate for ne-o-to), whereas Aura Jorro and Killen (2024, 992) leave the Knossian name uninterpreted. Mycenaean preserves digamma in ne-wo (νέος &lt; \*newos), so open ne-o- without -w- weighs against a \*newo- derivation. |
 
 ## Attestations (DAMOS)
 

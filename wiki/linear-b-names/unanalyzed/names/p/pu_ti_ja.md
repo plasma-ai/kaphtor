@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:47Z
 ---
 
 # pu-ti-ja
@@ -57,7 +57,7 @@ Male personal name (Hedged Greek: Πυθίας, Πυθαγόρας) · `𐀢𐀴
 | Tablet series | An, Qa |
 | Administrative domains | mixed accounting, personnel |
 | Scribal hands | H15, H22 |
-| Tablets | PY An 340+$frr.(5).10, PY Qa 1294+$fr..1 |
+| Tablets | PY An 340+$frr.(5).10, PY Qa 1294+$fr.1 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Knossos: Knossian Pre-Greek -da-ro shepher
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "qa-si-da-ro"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "PROBABLE"
 greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # qa-si-da-ro
@@ -36,7 +36,7 @@ updated: 2026-12-13T14:34:21Z
 | Consonantal skeleton | `q-s-d-r` |
 | Root or stratum | Pre-Greek qa-si- + -da-ro personal-name series |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]] |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_daro_maro\|Pre-Greek -daro / -maro series]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_daro_maro\|Aegean -daro / -maro series]] |
 
 ## Note
 

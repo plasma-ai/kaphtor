@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:48Z
 ---
 
 # qe-te-se-u
@@ -44,7 +44,7 @@ Male personal name (Hedged Greek: φθεισήνωρ, φθίσι, ετρεύς) 
 | Tablet series | As(1) |
 | Administrative domains | personnel |
 | Scribal hands | H103 |
-| Tablets | KN As(1) 609+5866+8589+$fr..3 |
+| Tablets | KN As(1) 609+5866+8589+$fr.3 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

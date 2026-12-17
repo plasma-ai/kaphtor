@@ -5,13 +5,13 @@ desc: "Linear B divine name at Pylos: Pre-Hellenic mainland goddess Ma-na-sa. Ae
 tags: ["linear-b-names", "aegean", "theonym"]
 kind: "lb_name"
 form: "ma-na-sa"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "PROBABLE"
 greek_certainty: "hedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # ma-na-sa
@@ -66,7 +66,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. ma-na-sa; Vol. I, p. 420; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. ma-na-sa; Vol. I, p. 420; apparatus: aegean |
 | Killen 2024 | Glossary, p. 985 |
 | Literature | Killen 2024:311, 845, 985; DMic I:420 |
 

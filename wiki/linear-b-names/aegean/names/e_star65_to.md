@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Pylos: Pylian landholder personal name con
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "e-*65-to"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
 greek_certainty: "none"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # e-*65-to
@@ -33,7 +33,7 @@ updated: 2026-12-13T14:34:21Z
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `\*65-t` |
 | Root or stratum | Pre-Greek / Aegean stem e-\*65-to (e-ju-to) |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_to_anthroponym\|Pre-Greek -to anthroponyms]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_to_anthroponym\|Aegean -to anthroponyms]] |
 | Undeciphered signs | \*65 ([[wiki/linear-b-names/guide/undeciphered_signs\|all undeciphered-sign names]]) |
 
 ## Note
@@ -72,7 +72,7 @@ Well-attested Pylian MN with \*65 = ju (e-ju-to); DMic I:270 OCR dropped the ast
 | Tablet series | En, Eo |
 | Administrative domains | landholding |
 | Scribal hands | H1, H41 |
-| Tablets | PY En 74+$frr..9, PY En 609.8, PY Eo 211+$fr..4, PY Eo 276.8 |
+| Tablets | PY En 74+$frr.9, PY En 609.8, PY Eo 211+$fr.4, PY Eo 276.8 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

@@ -5,13 +5,13 @@ desc: "Linear B female personal name at Knossos: Knossian Pre-Greek feminine -to
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "o-sa-po-to"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
 greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # o-sa-po-to
@@ -35,7 +35,7 @@ updated: 2026-12-13T14:34:21Z
 | Consonantal skeleton | `s-p-t` |
 | Root or stratum | Pre-Greek / Minoan o-sa- + -po-to feminine -to series |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_ap\|Knossos Ap textile women]] |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_to_anthroponym\|Pre-Greek -to anthroponyms]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_to_anthroponym\|Aegean -to anthroponyms]] |
 
 ## Note
 
@@ -64,7 +64,7 @@ Co-occurs on Hand 103's Ap(1) 5748 with pi-ja-mu-nu, o-ri-mo, ki-zo, and pu-zo; 
 | Tablet series | Ap(1) |
 | Administrative domains | personnel |
 | Scribal hands | H103 |
-| Tablets | KN Ap(1) 5748+5901+5923+8558+$frr..3 |
+| Tablets | KN Ap(1) 5748+5901+5923+8558+$frr.3 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

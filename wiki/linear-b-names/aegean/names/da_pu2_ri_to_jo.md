@@ -5,13 +5,13 @@ desc: "Linear B place name at Knossos: Daburinṭʰoio / Laburinṭʰoio. Aegean
 tags: ["linear-b-names", "aegean", "place-name"]
 kind: "lb_name"
 form: "da-pu2-ri-to-jo"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "PROBABLE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # da-pu2-ri-to-jo

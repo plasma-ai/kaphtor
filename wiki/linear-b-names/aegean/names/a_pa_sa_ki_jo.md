@@ -5,13 +5,13 @@ desc: "Linear B male personal name: Pre-Greek personal name *Ἀψάκιος. Ae
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "a-pa-sa-ki-jo"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
 greek_certainty: "hedged"
 substantive: true
 sites: []
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # a-pa-sa-ki-jo
@@ -60,7 +60,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. a-pa-sa-ki-jo; Vol. I, p. 74; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. a-pa-sa-ki-jo; Vol. I, p. 74; apparatus: aegean |
 | Killen 2024 | Glossary, p. 930 |
 | Literature | DMic I:74; Killen 2024 |
 

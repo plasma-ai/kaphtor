@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["PY", "KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:43Z
 ---
 
 # i-ra-ta
@@ -64,7 +64,7 @@ Male personal name (Footnote only) · `𐀂𐀨𐀲`.
 | Tablet series | En, Eo, Uf(3) |
 | Administrative domains | landholding, mixed accounting |
 | Scribal hands | H1, H123, H41 |
-| Tablets | KN Uf(3) 1011.1, PY En 659.16, PY Eo 281+$FRR..2 |
+| Tablets | KN Uf(3) 1011.1, PY En 659.16, PY Eo 281+$FRR.2 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

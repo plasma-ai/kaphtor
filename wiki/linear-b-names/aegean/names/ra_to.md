@@ -5,13 +5,13 @@ desc: "Linear B place name at Knossos: Lato. Aegean, Confirmed."
 tags: ["linear-b-names", "aegean", "place-name"]
 kind: "lb_name"
 form: "ra-to"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CONFIRMED"
 greek_certainty: "hedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # ra-to
@@ -35,7 +35,7 @@ updated: 2026-12-13T14:34:21Z
 | Consonantal skeleton | `r-t` |
 | Root or stratum | Pre-Greek / Minoan -to toponym |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_rct\|Knossos Room of the Chariot Tablets]], [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]] |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_to_toponym\|Pre-Greek -to toponyms]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_to_toponym\|Aegean -to toponyms]] |
 
 ## Note
 
@@ -58,7 +58,7 @@ Table 1 pre-Greek Cretan -to toponym (Jiménez Delgado 2024:436-437).
 | Tablet series | Da, Db, Dd, Df, Dm, Dn, Dv, V(4), Wb(1), X, Xd |
 | Administrative domains | fragment unknown, livestock, sealings labels, vessels |
 | Scribal hands | H117, H203 |
-| Tablets | KN Da 1191+$fr..2, KN Da 1321+5101+5773.2, KN Da 1390+5351+5382+5417+$frr..2, KN Da 5192+5572+$fr..1, KN Da 5217+5230+$fr..1, KN Db 1185.1, KN Db 1186+$fr..1, KN Db 1190+1444.1, KN Db 1192+5390.2, KN Db 5212+5257+7237+8369.1, KN Db 5231+5394.1, KN Db 5367+6063.1, KN Db 8383+8415+8426+8547.2, KN Dd 1193+5370.2, KN Dd 1471+5404.2, KN Dd 1592+5199+5598.2, KN Df 1187+7191.1, KN Df 1602+5196+5229+$fr..1, KN Df 5211+5313+5381.1, KN Dm 5237+5277+$fr..2 and 10 more |
+| Tablets | KN Da 1191+$fr.2, KN Da 1321+5101+5773.2, KN Da 1390+5351+5382+5417+$frr.2, KN Da 5192+5572+$fr.1, KN Da 5217+5230+$fr.1, KN Db 1185.1, KN Db 1186+$fr.1, KN Db 1190+1444.1, KN Db 1192+5390.2, KN Db 5212+5257+7237+8369.1, KN Db 5231+5394.1, KN Db 5367+6063.1, KN Db 8383+8415+8426+8547.2, KN Dd 1193+5370.2, KN Dd 1471+5404.2, KN Dd 1592+5199+5598.2, KN Df 1187+7191.1, KN Df 1602+5196+5229+$fr.1, KN Df 5211+5313+5381.1, KN Dm 5237+5277+$fr.2 and 10 more |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 
@@ -66,7 +66,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. ra-to; Vol. II, p. 226; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. ra-to; Vol. II, p. 226; apparatus: aegean |
 | Killen 2024 | Glossary, p. 1023 |
 | linearb.xyz | Chadwick & Ventris 1973, McArthur 1993 |
 | Literature | Jiménez Delgado 2024:436-437; Killen 2024 |

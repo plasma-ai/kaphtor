@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:39Z
 ---
 
 # qa-mi-ja
@@ -56,7 +56,7 @@ Productive Greek -iā ethnic derived from Cretan toponym qa-mo (DMic II:183–18
 | Tablet series | Ak(2), Ap(1), Lc(1), Le |
 | Administrative domains | personnel, textile |
 | Scribal hands | H103, H108 |
-| Tablets | KN Ak(2) 613.1, KN Ap(1) 5876+5928+5971+6068+$frr.(3).1, KN Lc(1) 543.2, KN Le 641+$frr..3 |
+| Tablets | KN Ak(2) 613.1, KN Ap(1) 5876+5928+5971+6068+$frr.(3).1, KN Lc(1) 543.2, KN Le 641+$frr.3 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

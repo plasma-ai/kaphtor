@@ -8,10 +8,10 @@ form: "ko-de-wa-o"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["TH"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:44Z
 ---
 
 # ko-de-wa-o
@@ -32,6 +32,15 @@ Male personal name (No Greek etymology).
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `k-d-w` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Linear B, Thebes | di-u-ja-wo , do-de / o-\*34-ta-o , do-de | control | TH Of 26.2, .3, DAMOS 5425; TH Of 33.1, DAMOS 5432. DMic Supl. 2020, 88, 181 (citing Lejeune, Mém. IV 180 s.v. \[•\]-ḍẹ-wa-o, and Pierini, Ricerche 86) | Lejeune, Pierini, and Aura Jorro | Hand 303 records ko-ḍẹ-wa-o , do-de ku LANA PA 1 on TH Of 26.2 directly above di-u-ja-wo , do-de on line 3 (parallel to o-\*34-ta-o , do-de on Of 33.1). This syntactic frame establishes a Greek masculine ā-stem genitive in -āo ('to the house of \*ko-de-wa'), while underdotted -ḍẹ- and the lack of a lexical root keep the stem unaffiliated. |
+| Linear B, Thebes and Pylos | pu₂-re-wa / qe-re-wa-o | control | TH Of 26.1, .2, DAMOS 5425; PY Cn 655.1, DAMOS 4400. García Ramón 2000, 440 | di Mino | Line 1 of the exact same tablet attests pu₂-re-wa (\*Phulēwās, beside Pylian genitive qe-re-wa-o = \*Kʷhērēwāo; García Ramón 2000, 440). This -e-wa / -e-wa-o series shows Greek -ēwās morphology on ko-ḍẹ-wa-o, even though no Greek root explains ko-d-. |
+| Anatolian toponym | Kuduwa | weak | TH Of 26.2, DAMOS 5425. LAMAN no. 2244 (Kuduwa) | di Mino | Anatolian place name Kuduwa matches the consonants k-d-w, yet is a geographic locality rather than a person and leaves the Mycenaean genitive inflection -āo unaccounted for. |
+| Ugaritic | kdwṯ | rejected | TH Of 26.2, DAMOS 5425. DULAT 427–428 (KTU 4.152:11, 4.270:3, 'garment' &lt; /kindapanṯ-/) | di Mino | Ugaritic textile noun kdwṯ matches only the bare k-d-w skeleton and derives via assimilation from Hurro-Akkadian kindabašše, bearing no relation to a Mycenaean masculine personal name in -āo. |
 
 ## Attestations (DAMOS)
 

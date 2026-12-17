@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/unanalyzed/names/k/ko_ni_ja
 title: "ko-ni-ja"
-desc: "Linear B ethnonym at Pylos. Unanalyzed; No Greek etymology."
+desc: "Linear B ethnonym at Pylos. Unanalyzed; Footnote only."
 tags: ["linear-b-names", "unanalyzed", "ethnonym"]
 kind: "lb_name"
 form: "ko-ni-ja"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
-greek_certainty: "none"
+greek_certainty: "footnote_only"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:44Z
 ---
 
 # ko-ni-ja
@@ -22,14 +22,15 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Ethnonym (No Greek etymology).
+Ethnonym (Footnote only).
 
 | Field | Value |
 |---|---|
 | Kind | [[wiki/linear-b-names/guide/kinds/peoples\|Ethnonym]] |
 | Language layer | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] |
 | Standing | Unanalyzed |
-| Greek certainty | No Greek etymology |
+| Greek certainty | Footnote only |
+| Greek candidates | κοινίοι, κοινόν, σχοινίον, χοριόι, χόρα |
 | Consonantal skeleton | `k-n-y` |
 | Strata | [[wiki/linear-b-names/guide/strata/py_an\|Pylos An personnel]] |
 

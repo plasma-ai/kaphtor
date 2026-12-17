@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:40Z
 ---
 
 # a2-ku-ni-jo
@@ -73,9 +73,11 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. a₂-ku-ni-jo; Vol. I, p. 128 |
 | Killen 2024 | Glossary, p. 939 |
 | Nakassis 2013 | #121, p. 220, certain |
 | Ventris & Chadwick 1956 | p. 415, Appendix II: Index of Personal Names |
 | linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | DMic I, p. 128 (s.v. a₂-ku-ni-jo); Killen 2024, Vol. II, Glossary, p. 939 (s.v. a₂-ku-ni-jo); Nakassis 2013, p. 220 (no. 121, s.v. a₂-ku-ni-jo) |
 
 <!-- END kaphtor:record -->

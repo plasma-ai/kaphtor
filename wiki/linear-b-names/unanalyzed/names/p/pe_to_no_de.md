@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/unanalyzed/names/p/pe_to_no_de
 title: "pe-to-no-de"
-desc: "Linear B place name at Pylos. Unanalyzed; No Greek etymology."
+desc: "Linear B place name at Pylos (Hedged Greek: Πέθνος, Πέψνος). Unanalyzed."
 tags: ["linear-b-names", "unanalyzed", "place-name"]
 kind: "lb_name"
 form: "pe-to-no-de"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
-greek_certainty: "none"
+greek_certainty: "hedged"
 substantive: false
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:47Z
 ---
 
 # pe-to-no-de
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Place name (No Greek etymology) · `𐀟𐀵𐀜𐀆`.
+Place name (Hedged Greek: Πέθνος, Πέψνος) · `𐀟𐀵𐀜𐀆`.
 
 | Field | Value |
 |---|---|
@@ -30,7 +30,8 @@ Place name (No Greek etymology) · `𐀟𐀵𐀜𐀆`.
 | Linear B script | `𐀟𐀵𐀜𐀆` |
 | Language layer | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] |
 | Standing | Unanalyzed |
-| Greek certainty | No Greek etymology |
+| Greek certainty | Hedged Greek |
+| Greek candidates | Πέθνος, Πέψνος |
 | Consonantal skeleton | `p-t-n-d` |
 
 ## Attestations (DAMOS)

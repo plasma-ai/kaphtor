@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: false
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:48Z
 ---
 
 # qa-ra
@@ -44,7 +44,7 @@ Place name (Footnote only) · `𐀣𐀨`.
 | Tablet series | Am(2), Da, Db, De, Dl, Dn, Dv, Gv, L(3), Od, Pp, Uf, Uf(2), V(4), X, Xd |
 | Administrative domains | fragment unknown, livestock, mixed accounting, personnel, spices aromatics, textile, vessels, wool textile |
 | Scribal hands | H117, H119, H122, H124, H207 |
-| Tablets | KN Am(2) 819.2, KN Da 1098.2, KN Da 1098.3, KN Da 1268.2, KN Da 1363+1428+$fr..1, KN Db 1140+1499+5700.2, KN Db 1261.2, KN Db 1262+1486+7162.2, KN Db 1265+1477.2, KN Db 1267+7175+7215+$fr..2, KN Db 1601+5399.2, KN De 1254.2, KN De 1255+5405.2, KN De 1260.2, KN De 1264+5424+8234.2, KN De 1269+1408.2, KN De 1362+1473.2, KN De 1424+5023.2, KN De 5032+5426+5564+$fr..2, KN Dl 9199+$fr..2 and 17 more |
+| Tablets | KN Am(2) 819.2, KN Da 1098.2, KN Da 1098.3, KN Da 1268.2, KN Da 1363+1428+$fr.1, KN Db 1140+1499+5700.2, KN Db 1261.2, KN Db 1262+1486+7162.2, KN Db 1265+1477.2, KN Db 1267+7175+7215+$fr.2, KN Db 1601+5399.2, KN De 1254.2, KN De 1255+5405.2, KN De 1260.2, KN De 1264+5424+8234.2, KN De 1269+1408.2, KN De 1362+1473.2, KN De 1424+5023.2, KN De 5032+5426+5564+$fr.2, KN Dl 9199+$fr.2 and 17 more |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

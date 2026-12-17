@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["TH", "PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:40Z
 ---
 
 # a-e-ri-qo
@@ -56,7 +56,7 @@ Male personal name (Hedged Greek: ερίχωω, έριχος, Ἀερίφων, �
 | Tablet series | An, Jn, U, Wu |
 | Administrative domains | bronze metal, damos import unclassified, personnel, sealings labels |
 | Scribal hands | H2, H22, α |
-| Tablets | TH Wu(-) 70.1, TH Wu(-) 76.1, TH Uq(-) 434.6, PY An 192+$fr..2, PY Jn 431+433+1058+1154+$frr.(6).13 |
+| Tablets | TH Wu(-) 70.1, TH Wu(-) 76.1, TH Uq(-) 434.6, PY An 192+$fr.2, PY Jn 431+433+1058+1154+$frr.(6).13 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

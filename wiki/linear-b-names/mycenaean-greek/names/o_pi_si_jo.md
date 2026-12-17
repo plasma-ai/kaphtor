@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["KN", "PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:39Z
 ---
 
 # o-pi-si-jo
@@ -56,7 +56,7 @@ Male personal name (Unhedged Greek: Οψιος, Ὅψιος, ὄψιος, ὄψ�
 | Tablet series | As(2), Jn |
 | Administrative domains | bronze metal, personnel |
 | Scribal hands | H101, H2 |
-| Tablets | KN As(2) 1516.14, KN As(2) 1519+$fr..6, PY Jn 927\[+\]937+$frr.(3)\[+\]939\[+\]944\[+\]1164.11 |
+| Tablets | KN As(2) 1516.14, KN As(2) 1519+$fr.6, PY Jn 927\[+\]937+$frr.(3)\[+\]939\[+\]944\[+\]1164.11 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

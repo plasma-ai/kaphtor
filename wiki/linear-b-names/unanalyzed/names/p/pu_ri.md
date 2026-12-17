@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:47Z
 ---
 
 # pu-ri
@@ -44,7 +44,7 @@ Male personal name (Hedged Greek: Πύρις, Πυριλάμνης) · `𐀢𐀪
 | Tablet series | Bk, Ch, Dv, F, V(3) |
 | Administrative domains | livestock, livestock or mixed commodities, oil food ritual, vessels |
 | Scribal hands | H104, H110, H115, H117 |
-| Tablets | KN Bk 799+8306.7, KN Ch 1029+5760+7625+$frr..1, KN Dv 5696+7934+8331+9592.2, KN F 452.2, KN V(3) 479.2 |
+| Tablets | KN Bk 799+8306.7, KN Ch 1029+5760+7625+$frr.1, KN Dv 5696+7934+8331+9592.2, KN F 452.2, KN V(3) 479.2 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

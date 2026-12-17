@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:47Z
 ---
 
 # pi-di-jo
@@ -39,7 +39,7 @@ Male personal name (No Greek etymology) · `𐀠𐀇𐀍`.
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Ugaritic, etymology uncertain | pdy | weak | KN Uf 836.b. DMic II 118. Killen 2024, 1009. DULAT 653–654 s.v. pdy II | di Mino | The consonants fit a comparison with p-d-y. The spelling supplies no vowels and the function of pi-di-jo on Uf 836 remains uncertain. |
-| Ugarit, syllabic spelling | pa-di-ia₈ | weak | KN Uf 836.b. DMic II 118. Killen 2024, 1009. RS 11.787 obv. 2, ORACC P503281.4. DULAT 653 s.v. pdy II | di Mino | Padiya begins with pa where Knossos has pi. A Greek ending could explain the final vowel alone. |
+| Ugarit, syllabic spelling | pa-di-ia₈ | weak | KN Uf 836.b. DMic II 118. Killen 2024, 1009. RS 11.787 obv. 2, ORACC P503281.4. DULAT 653 s.v. pdy II | di Mino | Padiya begins with pa where The Knossos tablets have pi. A Greek ending could explain the final vowel alone. |
 | Ugarit, place name | pi₂-di | control | KN Uf 836.b. DMic II 118. Killen 2024, 1009. RS 94.2285 + RS 94.2286 rev. 1, ORACC P504078.24 | di Mino | The city determinative marks a place, normalized Pedu. The spelling cannot establish a personal name Pidi. |
 | Greek proposal | Phidios | control | KN Uf 836.b. DMic II 118. Killen 2024, 1009. Ventris and Chadwick 1956, 271. DMic II 118 n. 1 | Ventris and Chadwick | Phidios fits the syllabic spelling. The editors question both the interpretation and the role of the supposed second party. |
 

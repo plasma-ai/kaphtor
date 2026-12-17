@@ -5,13 +5,13 @@ desc: "Linear B personal name at Knossos: Knossian Pre-Greek -ma-ra/-ma-ro perso
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "ja-ma-ra"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
-greek_certainty: "hedged"
+greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # ja-ma-ra
@@ -31,8 +31,7 @@ updated: 2026-12-13T14:34:21Z
 | Linear B script | `𐀊𐀔𐀨` |
 | Language layer | [[wiki/linear-b-names/aegean/_index\|Aegean]] |
 | Standing | Candidate |
-| Greek certainty | Hedged Greek |
-| Greek candidates | κάπρος, κάπριος, κάρδαμον, καρδαμίς, κῆδος, Κάδιστον, ὄρος, καίνυμαι |
+| Greek certainty | No Greek etymology |
 | Consonantal skeleton | `y-m-r` |
 | Root or stratum | Pre-Greek / Aegean stem ja-ma-ra |
 
@@ -65,7 +64,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. ja-ma-ra; Vol. I, p. 295; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. ja-ma-ra; Vol. I, p. 295; apparatus: aegean |
 | Killen 2024 | Glossary, p. 964 |
 | linearb.xyz | Chadwick & Ventris 1973 |
 | Literature | DMic I:295; Killen 2024 |

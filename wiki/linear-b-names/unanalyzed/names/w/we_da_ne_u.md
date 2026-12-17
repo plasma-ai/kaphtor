@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: []
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:53Z
 ---
 
 # we-da-ne-u
@@ -59,7 +59,9 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. we-da-ne-wo; Vol. II, p. 415 |
 | Nakassis 2013 | #919, p. 402, certain |
 | linearb.xyz | listed |
+| Literature | DMic II, p. 415 (s.v. we-da-ne-wo); Killen 2024, Vol. II, p. 1048 (s.v. we-da-ne-wo); Nakassis 2013, pp. 402–403 (no. 919, s.v. \*we-da-ne-u) |
 
 <!-- END kaphtor:record -->

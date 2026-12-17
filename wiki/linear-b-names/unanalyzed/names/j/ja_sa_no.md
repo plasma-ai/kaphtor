@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:44Z
 ---
 
 # ja-sa-no
@@ -57,7 +57,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. ja-sa-no; Vol. I, p. 297; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. ja-sa-no; Vol. I, p. 297; apparatus: aegean |
 | Ventris & Chadwick 1956 | p. 419, Appendix II: Index of Personal Names |
 | linearb.xyz | Chadwick & Ventris 1973 |
 

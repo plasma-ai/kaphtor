@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Knossos: Thematized Minoan MN correspondin
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "di-de-ro"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "PROBABLE"
 greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # di-de-ro
@@ -59,7 +59,7 @@ Canonical LA -U -&gt; LB -o thematization pair (Jiménez Delgado 2024:443; Kille
 | Tablet series | Dl, Dv |
 | Administrative domains | livestock |
 | Scribal hands | H117 |
-| Tablets | KN Dl 9016+9428+$frr.(4).2, KN Dv 1504+$fr..2 |
+| Tablets | KN Dl 9016+9428+$frr.(4).2, KN Dv 1504+$fr.2 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 
@@ -67,7 +67,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. di-de-ro; Vol. I, p. 171; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. di-de-ro; Vol. I, p. 171; apparatus: aegean |
 | DMic Supl. 2020 | s.v. di-de-ro; p. 83; modification |
 | Killen 2024 | Glossary, p. 945 |
 | Literature | Jiménez Delgado 2024:443; Killen 2024:945 |

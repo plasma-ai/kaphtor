@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:53Z
 ---
 
 # we-wa-do-ro
@@ -45,7 +45,7 @@ Male personal name (Hedged Greek: ἐρυμαι, Γεράς, Γερρόνδρο�
 | Tablet series | Db, Sc(3) |
 | Administrative domains | livestock, military equipment |
 | Scribal hands | H117, H124-I |
-| Tablets | KN Db 1601+5399.2, KN Sc(3) 252+7455+7458+$frr..1 |
+| Tablets | KN Db 1601+5399.2, KN Sc(3) 252+7455+7458+$frr.1 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

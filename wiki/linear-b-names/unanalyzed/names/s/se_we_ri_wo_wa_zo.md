@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:50Z
 ---
 
 # se-we-ri-wo-wa-zo
@@ -49,7 +49,7 @@ Chadwick isolates /swer/ or /swel/ in four names. Di Mino compares Hurrian swr a
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Linear B, Pylos | se-we-ri-ko-jo | candidate | PY Fn 324.4, DAMOS 4612, PTT³. DMic II 289. Nakassis 2013, 375 no. 782. PY Sa 753, DAMOS 4934. Lejeune, Mém. II 122. Chantraine, Cambridge Coll. 171 | Lejeune and Chantraine on the short name | A possible short name \*se-we-ri-ko beside the compound in -wo-wa-zo. DAMOS dots we on Fn 324. PTT³ prints it without dots. |
-| Hurrian name at Ugarit | swr | weak | PY Fn 324.4, DAMOS 4612, PTT³. DMic II 289. Nakassis 2013, 375 no. 782. KTU 4.39:5, Copenhagen corpus 218295. DULAT 762 s.v. swr, citing Gröndahl PTU 34, 205, 256 | DULAT on swr, di Mino on se-we-ri- | The field list has šd swr. DULAT assigns the name to Hurrian. Only the consonants of se-we-ri- agree. |
+| Hurrian name at Ugarit | swr | weak | PY Fn 324.4, DAMOS 4612, PTT³. DMic II 289. Nakassis 2013, 375 no. 782. KTU 4.39:5, Copenhagen corpus 218295. DULAT 762 s.v. swr, citing Gröndahl PTU 34, 205, 256 | DULAT on swr, di Mino on se-we-ri- | The field list has šd swr. del Olmo Lete and Sanmartín (DULAT) assign the name to Hurrian. Only the consonants of se-we-ri- agree. |
 | Hurrian onomastic context, Mari | še-ew-rum-bi-ra-te | weak | PY Fn 324.4, DAMOS 4612, PTT³. DMic II 289. Nakassis 2013, 375 no. 782. ARM XVI/1 196 apud Monti 2017, 294 s.v. Šewrum-pirati | di Mino | Compare the first element ševr=o=m. Its vocalism differs. The second element offers no parallel to -wo-wa-zo. |
 | Amorite | SA-WI-RA-NI-IM | control | PY Fn 324.4, DAMOS 4612, PTT³. DMic II 289. Nakassis 2013, 375 no. 782. Gelb 1980, AS 21 nos. 5511–5512 | di Mino | ŚAWIR-AN-IM and ŚAWIR-AT-UM also have s-w-r. Neither supplies the vowels of se-we-ri- or the rest of the compound. |
 | Linear B, Knossos | i-se-we-ri-jo | candidate | PY Fn 324.4, DAMOS 4612. Chadwick, Minos 9 (1968), 63. KN L 473.B, B 798.11, Dd 5105.B, DAMOS 440, 731, 1632 | Chadwick | The same se-we-ri sequence follows initial i- at Knossos. |
@@ -83,7 +83,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. se-we-ri-wo-wa-zo; Vol. II, p. 289; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. se-we-ri-wo-wa-zo; Vol. II, p. 289; apparatus: aegean |
 | Nakassis 2013 | #782, p. 375, certain |
 | Literature | PY Fn 324.4, DAMOS 4612, PTT³. DMic II 289; Chadwick, Minos 9 (1968), 63. Lejeune, Mém. II 122; Nakassis 2013, 374–375 nos. 781–782; KTU 4.39:5. DULAT 762 s.v. swr; Monti 2017, 294. Gelb 1980, AS 21 nos. 5511–5512 |
 

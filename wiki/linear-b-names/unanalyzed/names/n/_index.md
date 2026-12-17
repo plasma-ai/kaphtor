@@ -3,7 +3,7 @@ name: wiki/linear-b-names/unanalyzed/names/n
 title: "N"
 desc: "Unanalyzed active intact Linear B names opening with the letter N."
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:02:17Z
+updated: 2026-12-17T17:41:46Z
 ---
 
 # N
@@ -44,15 +44,9 @@ updated: 2026-12-13T14:02:17Z
 
 [[wiki/linear-b-names/unanalyzed/names/n/ne_a2_ri_da|ne_a2_ri_da]]: Linear B personal name at Thebes. Unanalyzed; No Greek etymology.
 
-[[wiki/linear-b-names/unanalyzed/names/n/ne_de_wa_ta|ne_de_wa_ta]]: Linear B personal name (Hedged Greek: ΝεδFάτας). Unanalyzed.
-
-[[wiki/linear-b-names/unanalyzed/names/n/ne_de_we|ne_de_we]]: Linear B place name (Hedged Greek: ΝεδεFεί(ει)). Unanalyzed.
-
-[[wiki/linear-b-names/unanalyzed/names/n/ne_do_wo_ta_de|ne_do_wo_ta_de]]: Linear B place name at Pylos. Unanalyzed; No Greek etymology.
-
 [[wiki/linear-b-names/unanalyzed/names/n/ne_e_to|ne_e_to]]: Linear B male personal name at Thebes. Unanalyzed; Footnote only.
 
-[[wiki/linear-b-names/unanalyzed/names/n/ne_je_ta|ne_je_ta]]: Linear B personal name at Knossos. Unanalyzed; No Greek etymology.
+[[wiki/linear-b-names/unanalyzed/names/n/ne_je_ta|ne_je_ta]]: Linear B male personal name at Knossos. Unanalyzed; No Greek etymology.
 
 [[wiki/linear-b-names/unanalyzed/names/n/ne_ka_ta_ta|ne_ka_ta_ta]]: Linear B personal name at Pylos. Unanalyzed; Footnote only.
 
@@ -77,8 +71,6 @@ updated: 2026-12-13T14:02:17Z
 [[wiki/linear-b-names/unanalyzed/names/n/no_do_ro_we|no_do_ro_we]]: Linear B male personal name at Knossos. Unanalyzed; No Greek etymology.
 
 [[wiki/linear-b-names/unanalyzed/names/n/no_nu_we|no_nu_we]]: Linear B female personal name at Knossos. Unanalyzed; No Greek etymology.
-
-[[wiki/linear-b-names/unanalyzed/names/n/no_pu_ta|no_pu_ta]]: Linear B male personal name. Unanalyzed; No Greek etymology.
 
 [[wiki/linear-b-names/unanalyzed/names/n/no_si_ro|no_si_ro]]: Linear B male personal name at Knossos. Unanalyzed; No Greek etymology.
 

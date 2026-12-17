@@ -3,7 +3,7 @@ name: wiki/linear-b-names/unanalyzed/names/star
 title: "*NN"
 desc: "Unanalyzed active intact Linear B names opening with an undeciphered sign (*NN)."
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:02:17Z
+updated: 2026-12-17T17:41:51Z
 ---
 
 # *NN
@@ -13,6 +13,8 @@ updated: 2026-12-13T14:02:17Z
 [[wiki/linear-b-names/unanalyzed/names/star/star22_ka_ne|star22_ka_ne]]: Linear B male personal name. Unanalyzed; No Greek etymology.
 
 [[wiki/linear-b-names/unanalyzed/names/star/star34_ke_te_si|star34_ke_te_si]]: Linear B uncertain name at Pylos: Mycenaean Greek dative plural -tērsi cult title or official…. Unanalyzed, Speculative.
+
+[[wiki/linear-b-names/unanalyzed/names/star/star35_ke_ja|star35_ke_ja]]: Linear B female personal name at Pylos (Unhedged Greek: κεια, Λυγκεύς). Unanalyzed.
 
 [[wiki/linear-b-names/unanalyzed/names/star/star47_da|star47_da]]: Linear B place name at Knossos. Unanalyzed; Footnote only.
 

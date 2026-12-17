@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Knossos, Thebes: Cretan Pre-Greek -σσο�
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "ta-de-so"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "PROBABLE"
 greek_certainty: "hedged"
 substantive: true
 sites: ["KN", "TH"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # ta-de-so
@@ -36,7 +36,7 @@ updated: 2026-12-13T14:34:21Z
 | Consonantal skeleton | `t-d-s` |
 | Root or stratum | Pre-Greek / Minoan -σσος personal-name cluster |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]] |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_ssos_sa_suffix\|Pre-Greek -ssos / -sa suffix]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_ssos_sa_suffix\|Aegean -ssos / -sa suffix]] |
 
 ## Note
 
@@ -64,7 +64,7 @@ Core six-attestation Cretan -σσος pastoral name linking Knossos Hand 117/103
 | Tablet series | As(1), De, Df, V(3), X, Z |
 | Administrative domains | fragment unknown, livestock, personnel, vase inscription, vessels |
 | Scribal hands | H103, H115, H117 |
-| Tablets | KN As(1) 604+606+5863+$fr..2, KN De 1409+1617+5791.2, KN Df 1285.2, KN V(3) 655+5606+5865+5988+8507.3, KN X 7758.2, TH Z 869.1 |
+| Tablets | KN As(1) 604+606+5863+$fr.2, KN De 1409+1617+5791.2, KN Df 1285.2, KN V(3) 655+5606+5865+5988+8507.3, KN X 7758.2, TH Z 869.1 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

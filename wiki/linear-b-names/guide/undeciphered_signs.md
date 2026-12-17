@@ -35,7 +35,7 @@ Active intact Linear B names containing undeciphered signs (`*18`–`*89`): 92 n
 | [[wiki/linear-b-names/aegean/names/da_star22_to_qe\|da-\*22-to-qe]] | \*22 | [[wiki/linear-b-names/aegean/_index\|Aegean]] | place name | KN |
 | [[wiki/linear-b-names/aegean/names/da_star83_ja\|da-\*83-ja]] | \*83 | [[wiki/linear-b-names/aegean/_index\|Aegean]] | place name | KN |
 | [[wiki/linear-b-names/aegean/names/da_star83_ja_i\|da-\*83-ja-i]] | \*83 | [[wiki/linear-b-names/aegean/_index\|Aegean]] | place name | KN |
-| [[wiki/linear-b-names/mycenaean-greek/names/da_star83_jo\|da-\*83-jo]] | \*83 | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | personal name | KN |
+| [[wiki/linear-b-names/aegean/names/da_star83_jo\|da-\*83-jo]] | \*83 | [[wiki/linear-b-names/aegean/_index\|Aegean]] | personal name | KN |
 | [[wiki/linear-b-names/unanalyzed/names/d/di_star65_pa_ta\|di-\*65-pa-ta]] | \*65 | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | personal name | KN |
 | [[wiki/linear-b-names/aegean/names/e_ri_star19\|e-ri-\*19]] | \*19 | [[wiki/linear-b-names/aegean/_index\|Aegean]] | personal name | KN |
 | [[wiki/linear-b-names/aegean/names/e_star65_to\|e-\*65-to]] | \*65 | [[wiki/linear-b-names/aegean/_index\|Aegean]] | personal name | PY |
@@ -61,7 +61,7 @@ Active intact Linear B names containing undeciphered signs (`*18`–`*89`): 92 n
 | [[wiki/linear-b-names/aegean/names/pe_re_star82_jo\|pe-re-\*82-jo]] | \*82 | [[wiki/linear-b-names/aegean/_index\|Aegean]] | place name | PY |
 | [[wiki/linear-b-names/unanalyzed/names/p/pe_re_star82_ta\|pe-re-\*82-ta]] | \*82 | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | personal name | KN |
 | [[wiki/linear-b-names/unanalyzed/names/p/pi_star19_te\|pi-\*19-te]] | \*19 | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | place name | PY |
-| [[wiki/linear-b-names/unanalyzed/names/p/pi_star82\|pi-\*82]] | \*82 | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | place name | PY |
+| [[wiki/linear-b-names/aegean/names/pi_star82\|pi-\*82]] | \*82 | [[wiki/linear-b-names/aegean/_index\|Aegean]] | place name | PY |
 | [[wiki/linear-b-names/aegean/names/pi_star82_de\|pi-\*82-de]] | \*82 | [[wiki/linear-b-names/aegean/_index\|Aegean]] | place name | PY |
 | [[wiki/linear-b-names/aegean/names/po_star34_wi_do\|po-\*34-wi-do]] | \*34 | [[wiki/linear-b-names/aegean/_index\|Aegean]] | personal name | KN |
 | [[wiki/linear-b-names/unanalyzed/names/q/qa_star83_to\|qa-\*83-to]] | \*83 | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | personal name | KN |
@@ -75,8 +75,8 @@ Active intact Linear B names containing undeciphered signs (`*18`–`*89`): 92 n
 | [[wiki/linear-b-names/unanalyzed/names/star/star22_ka_ne\|\*22-ka-ne]] | \*22 | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | personal name |  |
 | [[wiki/linear-b-names/aegean/names/star22_ri_ta_ro\|\*22-ri-ta-ro]] | \*22 | [[wiki/linear-b-names/aegean/_index\|Aegean]] | personal name | KN |
 | [[wiki/linear-b-names/unanalyzed/names/star/star34_ke_te_si\|\*34-ke-te-si]] | \*34 | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | uncertain name | PY |
-| [[wiki/linear-b-names/mycenaean-greek/names/star34_zo\|\*34-zo]] | \*34 | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | personal name | KN |
-| [[wiki/linear-b-names/mycenaean-greek/names/star35_ke_ja\|\*35-ke-ja]] | \*35 | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | personal name | PY |
+| [[wiki/linear-b-names/aegean/names/star34_zo\|\*34-zo]] | \*34 | [[wiki/linear-b-names/aegean/_index\|Aegean]] | personal name | KN |
+| [[wiki/linear-b-names/unanalyzed/names/star/star35_ke_ja\|\*35-ke-ja]] | \*35 | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | personal name | PY |
 | [[wiki/linear-b-names/unanalyzed/names/star/star47_da\|\*47-da]] | \*47 | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | place name | KN |
 | [[wiki/linear-b-names/aegean/names/star47_ku_to_de\|\*47-ku-to-de]] | \*47 | [[wiki/linear-b-names/aegean/_index\|Aegean]] | place name | KN |
 | [[wiki/linear-b-names/aegean/names/star47_so_de\|\*47-so-de]] | \*47 | [[wiki/linear-b-names/aegean/_index\|Aegean]] | place name | KN |
@@ -87,7 +87,7 @@ Active intact Linear B names containing undeciphered signs (`*18`–`*89`): 92 n
 | [[wiki/linear-b-names/aegean/names/star56_du_nu_ka\|\*56-du-nu-ka]] | \*56 | [[wiki/linear-b-names/aegean/_index\|Aegean]] | personal name | KN |
 | [[wiki/linear-b-names/aegean/names/star56_i_ti\|\*56-i-ti]] | \*56 | [[wiki/linear-b-names/aegean/_index\|Aegean]] | personal name, divine name | KN |
 | [[wiki/linear-b-names/aegean/names/star56_ko_we\|\*56-ko-we]] | \*56 | [[wiki/linear-b-names/aegean/_index\|Aegean]] | place name | KN, TI |
-| [[wiki/linear-b-names/aegean/names/star56_ko_we_i_jo\|\*56-ko-we-i-jo]] | \*56 | [[wiki/linear-b-names/aegean/_index\|Aegean]] | ethnonym | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/star56_ko_we_i_jo\|\*56-ko-we-i-jo]] | \*56 | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | ethnonym | KN |
 | [[wiki/linear-b-names/aegean/names/star56_ni_sa_ta\|\*56-ni-sa-ta]] | \*56 | [[wiki/linear-b-names/aegean/_index\|Aegean]] | personal name | KN |
 | [[wiki/linear-b-names/aegean/names/star56_po_so\|\*56-po-so]] | \*56 | [[wiki/linear-b-names/aegean/_index\|Aegean]] | personal name | KN |
 | [[wiki/linear-b-names/aegean/names/star56_pu_so\|\*56-pu-so]] | \*56 | [[wiki/linear-b-names/aegean/_index\|Aegean]] | personal name | TH |
@@ -102,7 +102,7 @@ Active intact Linear B names containing undeciphered signs (`*18`–`*89`): 92 n
 | [[wiki/linear-b-names/unanalyzed/names/star/star83_re_jo_de\|\*83-re-jo-de]] | \*83 | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | place name | KN |
 | [[wiki/linear-b-names/aegean/names/star83_re_te\|\*83-re-te]] | \*83 | [[wiki/linear-b-names/aegean/_index\|Aegean]] | uncertain name | KN |
 | [[wiki/linear-b-names/aegean/names/ta_di_star22_so\|ta-di-\*22-so]] | \*22 | [[wiki/linear-b-names/aegean/_index\|Aegean]] | personal name | KN |
-| [[wiki/linear-b-names/unanalyzed/names/t/ta_star22_de_so\|ta-\*22-de-so]] | \*22 | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | personal name | TH |
+| [[wiki/linear-b-names/aegean/names/ta_star22_de_so\|ta-\*22-de-so]] | \*22 | [[wiki/linear-b-names/aegean/_index\|Aegean]] | personal name | TH |
 | [[wiki/linear-b-names/aegean/names/ta_star49_ro\|ta-\*49-ro]] | \*49 | [[wiki/linear-b-names/aegean/_index\|Aegean]] | personal name | KN |
 | [[wiki/linear-b-names/aegean/names/tu_star49_mi\|tu-\*49-mi]] | \*49 | [[wiki/linear-b-names/aegean/_index\|Aegean]] | personal name | KN |
 | [[wiki/linear-b-names/aegean/names/tu_star56_da_ro\|tu-\*56-da-ro]] | \*56 | [[wiki/linear-b-names/aegean/_index\|Aegean]] | personal name | KN |

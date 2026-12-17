@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["KN", "MY", "PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:47Z
 ---
 
 # po-ro
@@ -45,7 +45,7 @@ Male personal name (Hedged Greek: πῶλος, Πόλιος, Πόρος, Φόλ�
 | Tablet series | Ca, Dd, Mn, Ue |
 | Administrative domains | livestock, mixed accounting |
 | Scribal hands | H117, H14 |
-| Tablets | KN Ca 895+$fr..1, KN Ca 895+$fr..2, KN Dd 1171.2, MY Ue 652+656.4, PY Mn 1412.7 |
+| Tablets | KN Ca 895+$fr.1, KN Ca 895+$fr.2, KN Dd 1171.2, MY Ue 652+656.4, PY Mn 1412.7 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

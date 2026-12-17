@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:54Z
 ---
 
 # za-ma-e-wi-ja-qe
@@ -50,6 +50,8 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. ẓạ-ma-e-wi-ja-qe; Vol. II, p. 454 |
 | linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | DMic II, p. 454 (s.v. ẓạ-ma-e-wi-ja-qe); DMic II, p. 454 (s.v. za-ma-e-wi-ja); Killen 2024, Vol. II, p. 1054 (s.v. za-ma-e-wi-ja) |
 
 <!-- END kaphtor:record -->

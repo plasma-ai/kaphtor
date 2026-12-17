@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY", "MY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:39Z
 ---
 
 # ka-ra-u-ko
@@ -57,7 +57,7 @@ Male personal name (Unhedged Greek: Γλαύκος, γλαυκός) · `𐀏𐀨
 | Tablet series | Cn, Jn, Z |
 | Administrative domains | bronze metal, livestock, vase inscription |
 | Scribal hands | H1, H2, H21 |
-| Tablets | MY Z 717.1, PY Cn 285+$frr..4, PY Jn 706.8, PY Jn 832+$FR..5 |
+| Tablets | MY Z 717.1, PY Cn 285+$frr.4, PY Jn 706.8, PY Jn 832+$FR.5 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

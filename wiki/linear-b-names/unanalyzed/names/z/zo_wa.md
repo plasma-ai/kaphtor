@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: true
 sites: ["TH", "KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:54Z
 ---
 
 # zo-wa
@@ -52,7 +52,7 @@ Male personal name (Hedged Greek: φάσγανα, ωρᾶς, Ζωης, σκευ�
 | Tablet series | Av, Fq, Nc, Ra(2), X |
 | Administrative domains | fragment unknown, grain, mixed accounting, oil food ritual, personnel |
 | Scribal hands | H127, H304, H305 |
-| Tablets | KN Nc 4473+5779\[+\]10123.1, KN Ra(2) 984+$fr..2, KN Ra(2) 1028+9040+10014+$frr.(9).2, KN X 766.1, TH Av(-) 100.4b, TH Fq(-) 240.5, TH Fq(-) 241.5, TH Fq(-) 254.5, TH Fq(-) 257.5, TH Fq(-) 258.5, TH Fq(-) 275.4, TH Fq(-) 276.2, TH Fq(-) 305.3 |
+| Tablets | KN Nc 4473+5779\[+\]10123.1, KN Ra(2) 984+$fr.2, KN Ra(2) 1028+9040+10014+$frr.(9).2, KN X 766.1, TH Av(-) 100.4b, TH Fq(-) 240.5, TH Fq(-) 241.5, TH Fq(-) 254.5, TH Fq(-) 257.5, TH Fq(-) 258.5, TH Fq(-) 275.4, TH Fq(-) 276.2, TH Fq(-) 305.3 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 
@@ -60,7 +60,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. zo-wa; Vol. II, p. 460; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. zo-wa; Vol. II, p. 460; apparatus: aegean |
 | DMic Supl. 2020 | s.v. zo-wa; p. 409; modification; Nueva redacción |
 | Killen 2024 | Glossary, p. 1054 |
 | Ventris & Chadwick 1956 | p. 413, Appendix I |

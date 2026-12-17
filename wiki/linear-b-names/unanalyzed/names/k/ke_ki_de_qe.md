@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:44Z
 ---
 
 # ke-ki-de-qe
@@ -52,6 +52,8 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. ke-ki-de-qe; Vol. I, p. 340 |
 | linearb.xyz | listed |
+| Literature | DMic I, p. 340 (s.v. ke-ki-de-qe); DMic I, p. 340 (s.v. ke-ki); Killen 2024 (Docs.³), p. 971 (s.v. ke-ki-de) |
 
 <!-- END kaphtor:record -->

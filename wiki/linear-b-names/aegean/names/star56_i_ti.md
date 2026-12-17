@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Knossos: Minoan/Pre-Greek name containing 
 tags: ["linear-b-names", "aegean", "personal-name", "theonym"]
 kind: "lb_name"
 form: "*56-i-ti"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
 greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # *56-i-ti
@@ -68,7 +68,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. \*56-i-ti; Vol. II, p. 468; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. \*56-i-ti; Vol. II, p. 468; apparatus: aegean |
 | linearb.xyz | Chadwick & Ventris 1973 |
 | Literature | DMic II:471; Killen 2024:860, 1055; Judson 2020 |
 

@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:39Z
 ---
 
 # ka-ra-na-ko
@@ -43,7 +43,7 @@ Male personal name (Unhedged Greek: Κράνάρχος, κράνά, αρχος, 
 | Sites | Knossos (1) |
 | Tablet series | B(1) |
 | Administrative domains | livestock or mixed commodities |
-| Tablets | KN B(1) 988+5761+7040+7601+$frr..2 |
+| Tablets | KN B(1) 988+5761+7040+7601+$frr.2 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/unanalyzed/names/k/ko_tu_ro2
 title: "ko-tu-ro2"
-desc: "Linear B male personal name at Pylos, Thebes (Hedged Greek: Κότυλος). Unanalyzed."
+desc: "Linear B male personal name at Pylos, Thebes. Unanalyzed; Footnote only."
 tags: ["linear-b-names", "unanalyzed", "personal-name"]
 kind: "lb_name"
 form: "ko-tu-ro2"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
-greek_certainty: "hedged"
+greek_certainty: "footnote_only"
 substantive: false
 sites: ["PY", "TH"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:44Z
 ---
 
 # ko-tu-ro2
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Hedged Greek: Κότυλος) · `𐀒𐀶𐁊`.
+Male personal name (Footnote only) · `𐀒𐀶𐁊`.
 
 | Field | Value |
 |---|---|
@@ -31,8 +31,8 @@ Male personal name (Hedged Greek: Κότυλος) · `𐀒𐀶𐁊`.
 | Linear B script | `𐀒𐀶𐁊` |
 | Language layer | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] |
 | Standing | Unanalyzed |
-| Greek certainty | Hedged Greek |
-| Greek candidates | Κότυλος |
+| Greek certainty | Footnote only |
+| Greek candidates | Κότυλος, Κοκτύλλος, Κοτυλός, Κοτύλλων, Κοτύλων, κοτύ, κοτύλη, κότυλος |
 | Consonantal skeleton | `k-t-r` |
 | Strata | [[wiki/linear-b-names/guide/strata/py_cn\|Pylos Cn livestock]], [[wiki/linear-b-names/guide/strata/py_jn\|Pylos Jn bronzesmiths]] |
 
@@ -65,6 +65,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. ko-tu-ro; Vol. I |
 | DMic Supl. 2020 | s.v. ko-tu-ro2; p. 189; modification |
 | Killen 2024 | Glossary, p. 980 |
 | Nakassis 2013 | #439, p. 299, certain |

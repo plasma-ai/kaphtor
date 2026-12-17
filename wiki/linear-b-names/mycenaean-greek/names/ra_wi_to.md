@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["TH"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:39Z
 ---
 
 # ra-wi-to
@@ -33,7 +33,7 @@ Male personal name (Unhedged Greek: Λάριτος, Λήπος, Λήιτος).
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Λάριτος, Λήπος, Λήιτος |
 | Consonantal skeleton | `r-w-t` |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_to_so_alternation\|Pre-Greek -to / -so alternation]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_to_so_alternation\|Aegean -to / -so alternation]] |
 
 ## Attestations (DAMOS)
 

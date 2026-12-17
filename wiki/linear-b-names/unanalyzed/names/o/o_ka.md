@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["PY", "KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:47Z
 ---
 
 # o-ka
@@ -54,7 +54,7 @@ Male personal name (Hedged Greek: ἔχω, ὀρχᾶ, ὀρχὴ, ὄρχομο
 | Tablet series | An, Es, Sc(6), Ub |
 | Administrative domains | landholding, military equipment, mixed accounting, personnel |
 | Scribal hands | H1, H11, H124-R, H32 |
-| Tablets | KN Sc(6) 70.1, PY An 519+$fr..1, PY An 519+$fr..6, PY An 654.1, PY An 654.11, PY An 657.2, PY An 657.6, PY Es 644.11, PY Es 650+$fr..12, PY Es 727.1, PY Ub 1318+$FR.+$frr.(11).1, PY An 656.1, PY An 656.11, PY An 661.1, PY An 661.9 |
+| Tablets | KN Sc(6) 70.1, PY An 519+$fr.1, PY An 519+$fr.6, PY An 654.1, PY An 654.11, PY An 657.2, PY An 657.6, PY Es 644.11, PY Es 650+$fr.12, PY Es 727.1, PY Ub 1318+$FR.+$frr.(11).1, PY An 656.1, PY An 656.11, PY An 661.1, PY An 661.9 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

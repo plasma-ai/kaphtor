@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:37Z
 ---
 
 # pi-ja-mu-nu
@@ -36,7 +36,7 @@ updated: 2026-12-13T14:34:21Z
 | Consonantal skeleton | `p-y-m-n` |
 | Root or stratum | Luwian piya- |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_ap\|Knossos Ap textile women]] |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_u_stem\|Pre-Greek -u stems]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_u_stem\|Aegean -u stems]] |
 
 ## Note
 
@@ -64,7 +64,7 @@ Part of the Aegean pi-ja- group (Knossos pi-ja-mu-nu, pi-ja-se-me, pi-ja-si-ro; 
 | Tablet series | Ap(1) |
 | Administrative domains | personnel |
 | Scribal hands | H103 |
-| Tablets | KN Ap(1) 5748+5901+5923+8558+$frr..2 |
+| Tablets | KN Ap(1) 5748+5901+5923+8558+$frr.2 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

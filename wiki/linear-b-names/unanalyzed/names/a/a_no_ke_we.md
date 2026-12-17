@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["KN", "PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:40Z
 ---
 
 # a-no-ke-we
@@ -55,7 +55,7 @@ Male personal name (Hedged Greek: Ανάγων, Ανδρόγους, Ανοργέ
 | Tablet series | An, Db |
 | Administrative domains | livestock, personnel |
 | Scribal hands | H117, H22 |
-| Tablets | KN Db 1261.2, PY An 192+$fr..13 |
+| Tablets | KN Db 1261.2, PY An 192+$fr.13 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

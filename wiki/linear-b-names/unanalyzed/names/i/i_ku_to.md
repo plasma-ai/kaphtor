@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["MY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:43Z
 ---
 
 # i-ku-to
@@ -32,7 +32,7 @@ Male personal name (No Greek etymology).
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `k-t` |
-| Morphology | [[wiki/linear-b-names/guide/morphology/la_u_to_lb_o_thematization\|Linear A -u to Linear B -o thematization]], [[wiki/linear-b-names/guide/morphology/pre_greek_to_anthroponym\|Pre-Greek -to anthroponyms]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_to_anthroponym\|Aegean -to anthroponyms]], [[wiki/linear-b-names/guide/morphology/la_u_to_lb_o_thematization\|Linear A -u to Linear B -o thematization]] |
 
 ## Compared forms
 

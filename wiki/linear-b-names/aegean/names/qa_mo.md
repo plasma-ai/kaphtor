@@ -2,16 +2,16 @@
 name: wiki/linear-b-names/aegean/names/qa_mo
 title: "qa-mo"
 desc: "Linear B place name at Knossos: Pre-Greek central Cretan -mo toponym. Aegean, Probable."
-tags: ["linear-b-names", "aegean", "place-name", "ethnonym"]
+tags: ["linear-b-names", "aegean", "place-name"]
 kind: "lb_name"
 form: "qa-mo"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "PROBABLE"
 greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # qa-mo
@@ -26,7 +26,7 @@ updated: 2026-12-13T14:34:21Z
 
 | Field | Value |
 |---|---|
-| Kind | [[wiki/linear-b-names/guide/kinds/places\|Place name]], [[wiki/linear-b-names/guide/kinds/peoples\|Ethnonym]] |
+| Kind | [[wiki/linear-b-names/guide/kinds/places\|Place name]] |
 | Linear B script | `𐀣𐀗` |
 | Language layer | [[wiki/linear-b-names/aegean/_index\|Aegean]] |
 | Standing | Probable |
@@ -35,7 +35,7 @@ updated: 2026-12-13T14:34:21Z
 | Consonantal skeleton | `q-m` |
 | Root or stratum | Pre-Greek / Minoan -mo toponymic series |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_rct\|Knossos Room of the Chariot Tablets]], [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]] |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_mo_series\|Pre-Greek -mo series]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_mo_series\|Aegean -mo series]] |
 
 ## Note
 
@@ -62,7 +62,7 @@ Major Wilson Group III central-Cretan toponym pairing with u-qa-mo and ethnics q
 | Tablet series | D(1), Da, Db, Dg, Dn, Dv, F(1), Ga(2), Pp, X |
 | Administrative domains | fragment unknown, livestock, mixed accounting, oil food ritual, spices aromatics |
 | Scribal hands | H117, H118, H119, H124-D, H136 |
-| Tablets | KN Da 1317+5316+5397.1, KN Db 1099.2, KN Dg 1316.2, KN Dg 1318.2, KN Dn 5559.2, KN Dv 5278+5338+8557.2, KN Dv 5297.2, KN $D(1) 8787.1, KN F(1) 148\[+\]7707+8014+$frr..2, KN Ga(2) 417.2, KN Pp 497+$fr..1, KN X 9424.1 |
+| Tablets | KN Da 1317+5316+5397.1, KN Db 1099.2, KN Dg 1316.2, KN Dg 1318.2, KN Dn 5559.2, KN Dv 5278+5338+8557.2, KN Dv 5297.2, KN $D(1) 8787.1, KN F(1) 148\[+\]7707+8014+$frr.2, KN Ga(2) 417.2, KN Pp 497+$fr.1, KN X 9424.1 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

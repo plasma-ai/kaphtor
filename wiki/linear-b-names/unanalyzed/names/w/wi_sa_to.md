@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:53Z
 ---
 
 # wi-sa-to
@@ -35,7 +35,7 @@ Male personal name (Footnote only) · `𐀹𐀭𐀵`.
 | Greek candidates | Γιο, αντος, ανθος, άντιος, άνθης, ανδρος |
 | Consonantal skeleton | `w-s-t` |
 | Strata | [[wiki/linear-b-names/guide/strata/py_cn\|Pylos Cn livestock]] |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_to_anthroponym\|Pre-Greek -to anthroponyms]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_to_anthroponym\|Aegean -to anthroponyms]] |
 
 ## Compared forms
 
@@ -79,7 +79,7 @@ Read-only cross-link ([[wiki/linear-b-names/guide/linear_a_overlaps|all Linear A
 | Tablet series | Cn, Vn |
 | Administrative domains | livestock, vessels |
 | Scribal hands | H1 |
-| Tablets | PY Vn 130.11, PY Cn 328+$fr..12 |
+| Tablets | PY Vn 130.11, PY Cn 328+$fr.12 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

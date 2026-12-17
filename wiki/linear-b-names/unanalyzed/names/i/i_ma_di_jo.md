@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:43Z
 ---
 
 # i-ma-di-jo
@@ -57,7 +57,7 @@ Male personal name (Hedged Greek: δίος, Ἐρμαδίος, Ἐρμαδίων
 | Tablet series | Cn, Ea, Jn |
 | Administrative domains | bronze metal, landholding, livestock |
 | Scribal hands | H2, H43, H1 / Cii |
-| Tablets | PY Cn 436+1062+$frr.(11).5, PY Ea 29.1, PY Jn 310+$frr..15 |
+| Tablets | PY Cn 436+1062+$frr.(11).5, PY Ea 29.1, PY Jn 310+$frr.15 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

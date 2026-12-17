@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:53Z
 ---
 
 # wa-du-na
@@ -37,7 +37,7 @@ updated: 2026-12-13T14:34:21Z
 
 ## Note
 
-For wa- ‘and’ in Linear A WA-DU-NI-MI see HT 6b, 85b. Neither Knossian list establishes that division. The supplement favours two men.
+For wa- ‘and’ in Linear A WA-DU-NI-MI see HT 6b, 85b. Neither Knossian list establishes that division. The editors of DMic Supl. 2020 favour two men.
 
 ## Rival readings
 
@@ -48,7 +48,7 @@ For wa- ‘and’ in Linear A WA-DU-NI-MI see HT 6b, 85b. Neither Knossian list 
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Linear B, Knossos | wa-du-na-ro | candidate | KN V 503.3, Vs 1523.1b, DAMOS 465, 1359. DMic II 398, Supl. 380. KN C 912.3, Db 1242.B, DAMOS 843, 1147. Landenius Enegren, The People of Knossos 68 apud DMic Supl. | di Mino | wa-du-na 1 on V 503, wa-du-na on damaged Vs 1523. The supplement favours two men. The longer form adds ro in flock records. |
+| Linear B, Knossos | wa-du-na-ro | candidate | KN V 503.3, Vs 1523.1b, DAMOS 465, 1359. DMic II 398, Supl. 380. KN C 912.3, Db 1242.B, DAMOS 843, 1147. Landenius Enegren, The People of Knossos 68 apud DMic Supl. | di Mino | wa-du-na 1 on V 503, wa-du-na on damaged Vs 1523. The editors of DMic Supl. 2020 favour two men. The longer form adds ro in flock records. |
 | Linear B, Knossos | wa-du-ka-sa-ro | control | KN V 503.3, Vs 1523.1b, DAMOS 465, 1359. DMic II 398, Supl. 380. KN Da 1445, C 912.8, DAMOS 1310, 843. Billigmeier 1970, 178, 181 | di Mino | ka-sa-ro occurs separately on C 912 beside wa-du-na-ro. Compare wa-du- as a unit before dividing wa-du-na after wa. |
 | Lycian comparison | wa-du(n) | held | KN V 503.3, Vs 1523.1b, DAMOS 465, 1359. DMic II 398, Supl. 380. Billigmeier 1970, Minos 10, 178, 181 apud DMic Supl. 380 n. 1 | Billigmeier apud DMic, spelling as cited | Billigmeier compares the opening wa-du-. The citation leaves the formation of the full name open. |
 | Linear A | WA-DU-NI-MI | weak | KN V 503.3, Vs 1523.1b, DAMOS 465, 1359. DMic II 398, Supl. 380. HT 6b, HT 85b. Linear A onomasticon s.v. WA-DU-NI-MI, lexicon s.v. DU-NI-MI | di Mino | Read wa- ‘and’ before the title ʾadunim or ʾadunīm. The Knossian lists give no independent reason to detach a conjunction. |

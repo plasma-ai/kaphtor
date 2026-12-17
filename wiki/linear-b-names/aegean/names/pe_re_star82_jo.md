@@ -5,13 +5,13 @@ desc: "Linear B place name at Pylos: Pylian sanctuary derivative in -jo of Pre-G
 tags: ["linear-b-names", "aegean", "place-name"]
 kind: "lb_name"
 form: "pe-re-*82-jo"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "PROBABLE"
 greek_certainty: "footnote_only"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # pe-re-*82-jo

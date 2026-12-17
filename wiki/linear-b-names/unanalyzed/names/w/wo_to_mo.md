@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:53Z
 ---
 
 # wo-to-mo
@@ -34,7 +34,7 @@ Male personal name (Footnote only) · `𐀺𐀵𐀗`.
 | Greek certainty | Footnote only |
 | Greek candidates | φέρει, φάρμακον, Γόρτομος |
 | Consonantal skeleton | `w-t-m` |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_mo_series\|Pre-Greek -mo series]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_mo_series\|Aegean -mo series]] |
 
 ## Compared forms
 

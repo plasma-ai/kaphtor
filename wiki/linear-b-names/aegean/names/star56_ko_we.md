@@ -5,13 +5,13 @@ desc: "Linear B place name at Knossos, Tiryns: Major west-central Cretan Pre-Gre
 tags: ["linear-b-names", "aegean", "place-name"]
 kind: "lb_name"
 form: "*56-ko-we"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CONFIRMED"
 greek_certainty: "none"
 substantive: true
 sites: ["KN", "TI"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # *56-ko-we
@@ -62,7 +62,7 @@ Major Cretan administrative district attested across Knossos tablets and transpo
 | Tablet series | C, Da, Db, Dc, Dd, Df, Dg, Le, X, Z |
 | Administrative domains | fragment unknown, livestock, textile, vase inscription |
 | Scribal hands | H103, H117, H201 |
-| Tablets | KN C 902.6, KN Da 1134.2, KN Da 1135+7182.2, KN Da 1221+8200.2, KN Da 1384+5684+5702+7247+8548+$fr..2, KN Da 1461+7091.1, KN Da 7080.1, KN Db 1225+5177+5703.1, KN Db 1227+$fr..2, KN Dc 1220+5811+7277.1, KN Dc 1228+1455+$fr..2, KN Dc 1359+1387.2, KN Dc 1403+5587+7217+7234.2, KN Dc 5190+7157+8194.2, KN Dc 5771.1, KN Dd 1218.2, KN Df 1219.2, KN Df 1222+5393.2, KN Df 1223+7904.2, KN Df 1229+5222+5342+$fr..2 and 7 more |
+| Tablets | KN C 902.6, KN Da 1134.2, KN Da 1135+7182.2, KN Da 1221+8200.2, KN Da 1384+5684+5702+7247+8548+$fr.2, KN Da 1461+7091.1, KN Da 7080.1, KN Db 1225+5177+5703.1, KN Db 1227+$fr.2, KN Dc 1220+5811+7277.1, KN Dc 1228+1455+$fr.2, KN Dc 1359+1387.2, KN Dc 1403+5587+7217+7234.2, KN Dc 5190+7157+8194.2, KN Dc 5771.1, KN Dd 1218.2, KN Df 1219.2, KN Df 1222+5393.2, KN Df 1223+7904.2, KN Df 1229+5222+5342+$fr.2 and 7 more |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:53Z
 ---
 
 # wa-ke-i-jo
@@ -53,6 +53,8 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. wa-ke-i-jo; Vol. II, p. 399 |
 | Killen 2024 | Glossary, p. 1046 |
+| Literature | DMic II, p. 399; Killen 2024, Vol. II, p. 1046 |
 
 <!-- END kaphtor:record -->

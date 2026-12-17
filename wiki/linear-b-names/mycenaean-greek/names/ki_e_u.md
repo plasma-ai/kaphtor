@@ -1,8 +1,8 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/ki_e_u
 title: "ki-e-u"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Σκιός, Χίος). Mycenaean Greek."
-tags: ["linear-b-names", "mycenaean-greek", "personal-name", "ethnonym"]
+desc: "Linear B male personal name at Pylos: Greek personal name / ex-ethnic *Χιhεύς. Mycenaean Greek, Probable."
+tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "ki-e-u"
 language_affiliation: "mycenaean_greek"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:39Z
 ---
 
 # ki-e-u
@@ -22,11 +22,11 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Σκιός, Χίος, κίδος, κιός) · `𐀑𐀁𐀄`.
+**Greek personal name / ex-ethnic \*Χιhεύς (parent of curated ki-je-u and ki-e-wo; DMic I:358)** · Pylos personal name (PY An 724.9, Aq 64.16; narrowing ethn tag to match ki-je-u / ki-e-wo) · `𐀑𐀁𐀄`
 
 | Field | Value |
 |---|---|
-| Kind | [[wiki/linear-b-names/guide/kinds/people\|Personal name]], [[wiki/linear-b-names/guide/kinds/peoples\|Ethnonym]] |
+| Kind | [[wiki/linear-b-names/guide/kinds/people\|Personal name]] |
 | Gender | Male |
 | Linear B script | `𐀑𐀁𐀄` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
@@ -34,7 +34,12 @@ Male personal name (Unhedged Greek: Σκιός, Χίος, κίδος, κιός) 
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Σκιός, Χίος, κίδος, κιός, χιός |
 | Consonantal skeleton | `k` |
+| Root or stratum | Greek Χῖος + -eus |
 | Strata | [[wiki/linear-b-names/guide/strata/py_an\|Pylos An personnel]] |
+
+## Note
+
+Unified with curated Knossian spelling ki-je-u and Pylian genitive ki-e-wo (DMic I:358; DMic Supl. 2020:173; Killen 2024).
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -70,5 +75,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 974 |
 | Nakassis 2013 | #398, p. 290, certain |
 | Ventris & Chadwick 1956 | p. 420, Appendix II: Index of Personal Names |
+| Literature | DMic I:358; DMic Supl. 2020:173; Killen 2024 |
 
 <!-- END kaphtor:record -->

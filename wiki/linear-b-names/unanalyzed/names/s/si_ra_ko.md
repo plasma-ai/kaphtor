@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:50Z
 ---
 
 # si-ra-ko
@@ -53,7 +53,7 @@ Male personal name (No Greek etymology) · `𐀯𐀨𐀒`.
 | Tablet series | Ai(3), B, Db |
 | Administrative domains | livestock, livestock or mixed commodities, personnel |
 | Scribal hands | H117, H204 |
-| Tablets | KN Ai(3) 5976+8268+$frr..1, KN B 822.2, KN Db 8352.1 |
+| Tablets | KN Ai(3) 5976+8268+$frr.1, KN B 822.2, KN Db 8352.1 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

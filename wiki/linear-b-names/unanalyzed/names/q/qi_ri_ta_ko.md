@@ -8,10 +8,10 @@ form: "qi-ri-ta-ko"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:48Z
 ---
 
 # qi-ri-ta-ko
@@ -34,6 +34,14 @@ Male personal name (No Greek etymology) · `𐀥𐀪𐀲𐀒`.
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `q-r-t-k` |
 | Strata | [[wiki/linear-b-names/guide/strata/py_cn\|Pylos Cn livestock]] |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Hurrian onomastics | ki-ir-tu-uk | weak | PY Cn 655.11 (DAMOS row 12), OVISm 90. DMic II 205. Killen 2024, 1021. Nakassis 2013 no. 703. Tigunāni, Ḫabiru Prism viii 32. Monti 2017, 433 | di Mino | Kirtuk requires an unmotivated labiovelar for k and a change of tu to ta. |
+| Mycenaean Greek | /Gʷrītʰ-arkʰos/ | candidate | PY Cn 655.11 (DAMOS row 12), OVISm 90. DMic II 205. Killen 2024, 1021. Nakassis 2013 no. 703. Heubeck 1958, 57. García Ramón, Mycenaean Onomastics, n. 48 | Heubeck | “Of heavy power”. The labiovelar and the unwritten liquid before k fit the spelling. The flock record cannot distinguish this from a derivative. |
+| Mycenaean Greek | /Gʷrītʰ-ā̆kos/ | candidate | PY Cn 655.11 (DAMOS row 12), OVISm 90. DMic II 205. Killen 2024, 1021. Nakassis 2013 no. 703. García Ramón, Mycenaean Onomastics, n. 48. Cf. Pinault 1979, 170 n. 19 | García Ramón | García Ramón prefers a derivative of the adjective “heavy”, after re-wa-ko at Thebes. Pinault instead proposes /Gʷrī-stakʰos/. |
 
 ## Pylos prosopography (Nakassis 2013)
 

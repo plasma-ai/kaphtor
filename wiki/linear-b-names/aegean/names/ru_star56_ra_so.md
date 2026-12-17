@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Knossos: Knossian Pre-Greek -σσος shep
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "ru-*56-ra-so"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "PROBABLE"
 greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # ru-*56-ra-so
@@ -35,7 +35,7 @@ updated: 2026-12-13T14:34:21Z
 | Consonantal skeleton | `r-\*56-r-s` |
 | Root or stratum | Pre-Greek / Minoan -σσος suffixal series with sign \*56 |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]] |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_ssos_sa_suffix\|Pre-Greek -ssos / -sa suffix]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_ssos_sa_suffix\|Aegean -ssos / -sa suffix]] |
 | Undeciphered signs | \*56 ([[wiki/linear-b-names/guide/undeciphered_signs\|all undeciphered-sign names]]) |
 
 ## Note
@@ -72,7 +72,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. ru-\*56-ra-so; Vol. II, p. 272; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. ru-\*56-ra-so; Vol. II, p. 272; apparatus: aegean |
 | Killen 2024 | Glossary, p. 1028 |
 | Literature | DMic II:272; Killen 2024:1028; Judson 2020; Civitillo 2025:4 n. 13 |
 

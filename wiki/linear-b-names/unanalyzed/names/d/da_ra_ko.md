@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:41Z
 ---
 
 # da-ra-ko
@@ -44,7 +44,7 @@ Place name (Hedged Greek: Δάκοντα, Δάκοντος, Δακάντιος, 
 | Tablet series | Db, Dd, De, Dk(1), Dv, X |
 | Administrative domains | fragment unknown, livestock |
 | Scribal hands | H117, H120 |
-| Tablets | KN Db 1165+7110+7226.2, KN Dd 1579+1586+$fr..2, KN De 1169.2, KN De 5989+7224+$frr.(3).2, KN Dk(1) 936.1, KN Dv 1430+7200+8410+$fr..2, KN X 7759+$fr..1, KN X 7760.1 |
+| Tablets | KN Db 1165+7110+7226.2, KN Dd 1579+1586+$fr.2, KN De 1169.2, KN De 5989+7224+$frr.(3).2, KN Dk(1) 936.1, KN Dv 1430+7200+8410+$fr.2, KN X 7759+$fr.1, KN X 7760.1 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

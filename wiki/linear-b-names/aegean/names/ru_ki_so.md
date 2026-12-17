@@ -5,13 +5,13 @@ desc: "Linear B place name at Knossos: Cretan Pre-Greek -so toponym alternating 
 tags: ["linear-b-names", "aegean", "place-name"]
 kind: "lb_name"
 form: "ru-ki-so"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
 greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # ru-ki-so
@@ -34,7 +34,7 @@ updated: 2026-12-13T14:34:21Z
 | Consonantal skeleton | `r-k-s` |
 | Root or stratum | Pre-Greek / Minoan ru-ki- + -so/-to (cf. Lyktos) |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]] |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_to_so_alternation\|Pre-Greek -to / -so alternation]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_to_so_alternation\|Aegean -to / -so alternation]] |
 
 ## Note
 

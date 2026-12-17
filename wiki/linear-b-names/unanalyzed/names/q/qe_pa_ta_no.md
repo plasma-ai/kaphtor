@@ -8,10 +8,10 @@ form: "qe-pa-ta-no"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:48Z
 ---
 
 # qe-pa-ta-no
@@ -33,6 +33,13 @@ Female personal name (No Greek etymology) · `𐀤𐀞𐀲𐀜`.
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `q-p-t-n` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Hittite archive | Ḫepate | speculative | KN Ln 1568.3b. DMic II 193. Killen 2024, 1019. KUB 52.15 ii 7, iii 1 (HPN 0.1 nos. 0736–0737) | di Mino | The Anatolian record identifies a woman. The Knossian textile entry may do so too. A labiovelar rendering of initial ḫ needs a parallel. Neither final -te nor -ta-no follows from that substitution. |
+| Hurrian | ᵈḫe-bat-še!-ḫi-ir-ni | held | KN Ln 1568.3b. DMic II 193. Killen 2024, 1019. Alalaḫ VII, Kienast 1980, 53. Monti 2017, 473 | di Mino | Ḫebat- is a divine element in a personal name. The p-series permits /b/. The compound supplies no model for qe- or -no. |
 
 ## Attestations (DAMOS)
 

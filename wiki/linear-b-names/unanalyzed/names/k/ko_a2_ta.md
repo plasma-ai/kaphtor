@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:44Z
 ---
 
 # ko-a2-ta
@@ -64,8 +64,11 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. ko-a₂-ta; Vol. I, p. 371 |
+| DMic Supl. 2020 | s.v. ko-a2-ta; p. 181; modification |
 | Killen 2024 | Glossary, p. 977 |
 | Nakassis 2013 | #410, p. 292, certain |
 | Ventris & Chadwick 1956 | p. 420, Appendix II: Index of Personal Names |
+| Literature | DMic I, p. 371 (s.v. ko-a₂-ta); DMic Supl. 2020, p. 181 (s.v. ko-a2-ta); Killen 2024, p. 977 (s.v. ko-a2-ta); Nakassis 2013, p. 292 (no. 410, s.v. ko-a2-ta) |
 
 <!-- END kaphtor:record -->

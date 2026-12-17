@@ -5,13 +5,13 @@ desc: "Linear B place name at Knossos: Cretan district toponym built on qa-mo wi
 tags: ["linear-b-names", "aegean", "place-name"]
 kind: "lb_name"
 form: "u-qa-mo"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "PROBABLE"
 greek_certainty: "hedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # u-qa-mo
@@ -34,7 +34,7 @@ updated: 2026-12-13T14:34:21Z
 | Greek candidates | ὕπατος |
 | Consonantal skeleton | `q-m` |
 | Root or stratum | Pre-Greek prefix u- + Cretan toponym qa-mo |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_mo_series\|Pre-Greek -mo series]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_mo_series\|Aegean -mo series]] |
 
 ## Note
 
@@ -57,7 +57,7 @@ Stands in the fixed Knossos Mc district slot; DMic II:389 n. 1 rejects Greek \*H
 | Tablet series | Mc |
 | Administrative domains | mixed accounting |
 | Scribal hands | H132 |
-| Tablets | KN Mc 4454+4458+$fr..2 |
+| Tablets | KN Mc 4454+4458+$fr.2 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 
@@ -65,7 +65,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. u-qa-mo; Vol. II, p. 389; apparatus: pre_greek_minoan |
+| DMic I–II | s.v. u-qa-mo; Vol. II, p. 389; apparatus: aegean |
 | Killen 2024 | Glossary, p. 1045 |
 | Ventris & Chadwick 1956 | p. 426, Appendix II: Index of Personal Names |
 | linearb.xyz | Chadwick & Ventris 1973, McArthur 1993 |

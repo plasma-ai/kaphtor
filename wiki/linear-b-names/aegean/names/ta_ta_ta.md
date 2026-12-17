@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Knossos: Minoan triplicated/reduplicated p
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "ta-ta-ta"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "CANDIDATE"
 greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # ta-ta-ta
@@ -35,7 +35,7 @@ updated: 2026-12-13T14:34:21Z
 | Consonantal skeleton | `t-t-t` |
 | Root or stratum | Reduplicated Aegean stem ta-ta- + -ta |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_rct\|Knossos Room of the Chariot Tablets]] |
-| Morphology | [[wiki/linear-b-names/guide/morphology/minoan_reduplicated_name\|Minoan reduplicated names]], [[wiki/linear-b-names/guide/morphology/pre_greek_ta_anthroponym\|Pre-Greek -ta anthroponyms]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_ta_anthroponym\|Aegean -ta anthroponyms]], [[wiki/linear-b-names/guide/morphology/minoan_reduplicated_name\|Minoan reduplicated names]] |
 
 ## Note
 

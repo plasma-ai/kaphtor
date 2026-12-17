@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:51Z
 ---
 
 # ta-u-na-so
@@ -34,7 +34,7 @@ Male personal name (No Greek etymology) · `𐀲𐀄𐀙𐀰`.
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `t-n-s` |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]] |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_ssos_sa_suffix\|Pre-Greek -ssos / -sa suffix]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_ssos_sa_suffix\|Aegean -ssos / -sa suffix]] |
 
 ## Compared forms
 
@@ -43,7 +43,7 @@ Male personal name (No Greek etymology) · `𐀲𐀄𐀙𐀰`.
 | Mycenaean Greek context | ru-na-so | control | KN Dv 1439, 1442, DAMOS 1308, 1309. KN De 1269.B, Db 8357.B, Ga 417 lat. inf., DAMOS 1168, 3001, 385. DMic II 322. Civitillo 2025 n. 13 | Project comparison of Civitillo’s series, with Melena’s distinction via DMic | The shared ending -na-so occurs in a local series. The two sheep records and the separate spice entry need not belong to one man. A geographic origin remains possible without a secure underlying place. Earlier editions label 8357 Dv. |
 | Greek | νῆσος | held | DMic II 322 n. 1 citing Georgiev, Suppl. I and Landau, Namen pp. 134, 185, 219 | Georgiev’s island comparison via DMic | A geographic compound has been proposed, with -na-so compared to the word for island. The records do not establish an island referent, the proposed first member or the name’s ultimate origin. |
 | Neo-Assyrian context | {m}ta-nu-us | control | Tiglath-pileser III 15 line 12 and Series B Annals fragment 2 line 24, ORACC Q003428 and Q006330 | Project chronological control | The later royal name Tanus lacks the vowel sequence ta-u and differs in the second syllable. Parallel annalistic passages cannot establish a Bronze Age donor. |
-| Anatolian / Hieroglyphic Luwian | Tarḫuna(šu) | weak | BoHa 22.5B, HPN 0.1 no. 2466 (hieroglyphic seal). LAMAN no. 4140. KN De 1269 + 1408.B, DAMOS 1168; KN Db 8357 + fr..B, DAMOS 3001; KN Ga(2) 417 lat. inf., DAMOS 385. DMic II 322 | Project comparison using HPN and LAMAN | Equating ta-u-na-so with Anatolian Tarḫuna(šu) requires deleting both -r- and velar fricative -ḫ- to yield ta-u-, while (šu) is editorially parenthesized on the seal and ends in -u rather than -o. No borrowing route connects Luwian storm-god names to Knossos flock herders. |
+| Anatolian / Hieroglyphic Luwian | Tarḫuna(šu) | weak | BoHa 22.5B, HPN 0.1 no. 2466 (hieroglyphic seal). LAMAN no. 4140. KN De 1269 + 1408.B, DAMOS 1168; KN Db 8357 + fr. .B, DAMOS 3001; KN Ga(2) 417 lat. inf., DAMOS 385. DMic II 322 | Project comparison using HPN and LAMAN | Equating ta-u-na-so with Anatolian Tarḫuna(šu) requires deleting both -r- and velar fricative -ḫ- to yield ta-u-, while (šu) is editorially parenthesized on the seal and ends in -u rather than -o. No borrowing route connects Luwian storm-god names to Knossos flock herders. |
 
 ## Attestations (DAMOS)
 
@@ -54,7 +54,7 @@ Male personal name (No Greek etymology) · `𐀲𐀄𐀙𐀰`.
 | Tablet series | Db, De, Ga(2) |
 | Administrative domains | livestock, spices aromatics |
 | Scribal hands | H117, H136 |
-| Tablets | KN Db 8357+$fr..2, KN De 1269+1408.2, KN Ga(2) 417.3 |
+| Tablets | KN Db 8357+$fr.2, KN De 1269+1408.2, KN Ga(2) 417.3 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

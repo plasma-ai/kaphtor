@@ -5,13 +5,13 @@ desc: "Linear B male personal name at Knossos: Minoan -to MN containing undeciph
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "*56-ri-to"
-language_affiliation: "pre_greek_minoan"
+language_affiliation: "aegean"
 confidence_tier: "PROBABLE"
 greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:36Z
 ---
 
 # *56-ri-to
@@ -34,7 +34,7 @@ updated: 2026-12-13T14:34:21Z
 | Consonantal skeleton | `\*56-r-t` |
 | Root or stratum | Pre-Greek / Minoan -to anthroponym |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]] |
-| Morphology | [[wiki/linear-b-names/guide/morphology/pre_greek_to_anthroponym\|Pre-Greek -to anthroponyms]] |
+| Morphology | [[wiki/linear-b-names/guide/morphology/aegean_to_anthroponym\|Aegean -to anthroponyms]] |
 | Undeciphered signs | \*56 ([[wiki/linear-b-names/guide/undeciphered_signs\|all undeciphered-sign names]]) |
 
 ## Note

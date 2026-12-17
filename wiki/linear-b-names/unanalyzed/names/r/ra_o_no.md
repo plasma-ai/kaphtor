@@ -8,10 +8,10 @@ form: "ra-o-no"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:49Z
 ---
 
 # ra-o-no
@@ -33,6 +33,14 @@ Male personal name (No Greek etymology) · `𐀨𐀃𐀜`.
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `r-n` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Greek proposal | \*Λα(ϝ)ωνος / Λάων | speculative | KN Dv 1249.B, DAMOS 1154. Georgiev, Suppl. I s.v. and Minoica 158 via DMic II 220 n. 1. Killen 2024, 1023 | Georgiev via DMic II 220 n. 1 | Georgiev connects ra-o-no to Greek Λάων through \*Λα(ϝ)ωνος (verified visually on DMic II p. 220, where OCR corrupted digamma to \*Λα(ρ)-υνος). Mycenaean Greek retains intervocalic /w/ in ra-wo- compounds (λᾱϝός), which is absent here; Aura Jorro and Killen (2024, 1023) give no Greek gloss. |
+| Linear B, Knossos | tu-ni-ja | control | KN Dv 1249.B, DAMOS 1154 (Hand 117). DMic II 220. Firth 2016, 388–395. Civitillo 2025, 4–5 | di Mino | Hand 117 enters ra-o-no as a shepherd at tu-ni-ja, a Wilson Group II central Cretan district characterized by elevated free-vowel frequencies in non-Greek names (Firth 2016, 388–395). Internal vocalic hiatus (-a-o-) matches either substrate phonology or loss of an intervocalic consonant without fixing a Greek base. |
+| Linear A | RU-NI | weak | KN Dv 1249.B, DAMOS 1154. HT 25a.2, GORILA I 45 | di Mino | Two-consonant r-n matching retrieves Haghia Triada RU-NI alongside Hittite aruna ('sea') and Ugaritic arn ('chest'), yet trisyllabic ra-o-no (a-o-o) shares neither syllable count nor vocalism with disyllabic RU-NI (u-i). |
 
 ## Attestations (DAMOS)
 

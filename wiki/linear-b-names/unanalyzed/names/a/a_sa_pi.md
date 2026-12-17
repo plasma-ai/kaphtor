@@ -8,10 +8,10 @@ form: "a-sa-pi"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: false
+substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:40Z
 ---
 
 # a-sa-pi
@@ -32,6 +32,13 @@ Place name (No Greek etymology) · `𐀀𐀭𐀠`.
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `s-p` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Mycenaean Greek | da-ka-ja-pi / po-ra-pi / ma-ro-pi | control | PY Na 523, DAMOS 4827; PY Gn 720.1, DAMOS 4678; PY Nn 228.6, DAMOS 4888; PY Cn 40.8–.9, DAMOS 4374. DMic I 108. Killen 2024, 935. Lejeune, Mém. I 141, 165; Ilievski, SMEA 12 (1970), 107 | Lejeune, Ilievski, and Aura Jorro via DMic I 108 | Hand 1 enters a-sa-pi before SA\[ on the single-line flax tablet PY Na 523. Final -pi is the productive Mycenaean instrumental-locative plural ending -phi (Ilievski, SMEA 12, 1970, 107 critiques Shipp's singular reading), leaving a two-syllable stem a-sa- with only one consonant and no diagnostic base etymology. |
+| Akkadian (Neo-Assyrian) | {1}a-ša₂-pi (Ašapi) | rejected | PY Na 523, DAMOS 4827. SAA 01 177 r 13, ORACC P334284 (Nineveh, Neo-Assyrian) | di Mino | Automated classifier match against an eighth-century Neo-Assyrian masculine personal name (DUMU {1}a-ša₂-pi on SAA 01 177 r 13). Final -pi in a-sa-pi is the Greek locative-instrumental plural suffix -phi rather than part of the root a-sa-, so matching the inflected Pylian toponym as a three-syllable base slices across a Greek case ending. |
 
 ## Attestations (DAMOS)
 

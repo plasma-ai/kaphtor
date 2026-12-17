@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:51Z
 ---
 
 # tu-ri-jo
@@ -74,9 +74,12 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. tu-ri-jo; Vol. II, p. 378 |
+| DMic Supl. 2020 | s.v. zo-wa, n. 3; p. 409; modification |
 | Killen 2024 | Glossary, p. 1043 |
 | Nakassis 2013 | #870, p. 393, certain |
 | Ventris & Chadwick 1956 | p. 98, IV.1(a) from place-names |
 | linearb.xyz | man from tyre |
+| Literature | DMic II, p. 378; DMic Supl. 2020, p. 409 (s.v. zo-wa, n. 3); Killen 2024, Vol. II, p. 1043; Nakassis 2013, p. 393 (no. 870) |
 
 <!-- END kaphtor:record -->

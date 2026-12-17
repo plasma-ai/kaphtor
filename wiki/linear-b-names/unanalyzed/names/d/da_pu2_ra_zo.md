@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["EL"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:41Z
 ---
 
 # da-pu2-ra-zo
@@ -58,7 +58,9 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
+| DMic I–II | s.v. da-pu2-ra-zo; Vol. I, p. 156 |
 | Killen 2024 | Glossary, p. 943 |
 | linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | DMic I, p. 156; Killen 2024, p. 943; V&C 1956, p. 417 |
 
 <!-- END kaphtor:record -->

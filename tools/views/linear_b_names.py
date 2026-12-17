@@ -29,7 +29,7 @@ GUIDE = f"{ROOT}/guide"
 # language_affiliation -> (folder, display title)
 LAYERS = {
     "mycenaean_greek": ("mycenaean-greek", "Mycenaean Greek"),
-    "pre_greek_minoan": ("aegean", "Aegean"),
+    "aegean": ("aegean", "Aegean"),
     "anatolian": ("anatolian", "Anatolian"),
     "cypriot": ("cypriot", "Cypriot"),
     "semitic": ("semitic", "Semitic"),
@@ -40,7 +40,7 @@ LAYERS = {
 
 LAYER_NOTE = {
     "mycenaean_greek": "Linear B names assigned to Mycenaean Greek by the handbooks or curated adjudication.",
-    "pre_greek_minoan": "Linear B names assigned to the Aegean substrate layer.",
+    "aegean": "Linear B names assigned to the Aegean substrate layer.",
     "anatolian": "Linear B names assigned to an Anatolian language or documented Graeco-Anatolian contact.",
     "cypriot": "Linear B names assigned to a Cypriot or Cypro-Minoan onomastic layer.",
     "semitic": "Linear B names assigned to a Semitic personal name, ethnonym, or loan layer.",
@@ -129,12 +129,12 @@ STRATA = {
 
 # 17 scholarship-vetted morphological registries -> (title, description)
 MORPHOLOGY = {
-    "pre_greek_to_anthroponym": (
-        "Pre-Greek -to anthroponyms",
+    "aegean_to_anthroponym": (
+        "Aegean -to anthroponyms",
         "Personal names ending in the Pre-Hellenic -to suffix analyzed by Jiménez Delgado (2024).",
     ),
-    "pre_greek_ssos_sa_suffix": (
-        "Pre-Greek -ssos / -sa suffix",
+    "aegean_ssos_sa_suffix": (
+        "Aegean -ssos / -sa suffix",
         "Toponyms and names bearing the Aegean -so / -sa (-ssos / -ssa) suffix.",
     ),
     "greek_poetic_compound": (
@@ -145,28 +145,28 @@ MORPHOLOGY = {
         "Foreign ethnics and immigrants",
         "Personal names derived from foreign ethnics or Mediterranean place names (Nikoloudis 2024).",
     ),
-    "pre_greek_mo_series": (
-        "Pre-Greek -mo series",
+    "aegean_mo_series": (
+        "Aegean -mo series",
         "Non-Greek personal names and toponyms built on the Aegean -mo formation.",
     ),
     "graeco_anatolian_interchange": (
         "Graeco-Anatolian interchange",
         "Names attesting bidirectional Mycenaean Greek and Anatolian contact (Merlin & Obrador-Cursach 2025; Gális 2026).",
     ),
-    "pre_greek_to_so_alternation": (
-        "Pre-Greek -to / -so alternation",
-        "Names showing the Pre-Greek dental-sibilant (-to / -so) suffix alternation.",
+    "aegean_to_so_alternation": (
+        "Aegean -to / -so alternation",
+        "Names showing the Aegean dental-sibilant (-to / -so) suffix alternation.",
     ),
-    "pre_greek_to_toponym": (
-        "Pre-Greek -to toponyms",
-        "Cretan and Aegean place names formed with the Pre-Greek -to suffix.",
+    "aegean_to_toponym": (
+        "Aegean -to toponyms",
+        "Cretan and Aegean place names formed with the Aegean -to suffix.",
     ),
-    "pre_greek_u_stem": (
-        "Pre-Greek -u stems",
+    "aegean_u_stem": (
+        "Aegean -u stems",
         "Pre-Hellenic personal names in -u documented in Linear B (Jiménez Delgado 2024).",
     ),
-    "pre_greek_ta_anthroponym": (
-        "Pre-Greek -ta anthroponyms",
+    "aegean_ta_anthroponym": (
+        "Aegean -ta anthroponyms",
         "Non-Greek personal names ending in -ta across Knossos and the mainland.",
     ),
     "la_u_to_lb_o_thematization": (
@@ -181,17 +181,17 @@ MORPHOLOGY = {
         "Pastoral occupational names",
         "Names derived from Greek herding, flock, or animal-colour vocabulary (Džukeska 2024).",
     ),
-    "pre_greek_zo_za_suffix": (
-        "Pre-Greek -zo / -za suffix",
+    "aegean_zo_za_suffix": (
+        "Aegean -zo / -za suffix",
         "Non-Greek names exhibiting the Aegean palatalized -zo / -za suffix.",
     ),
-    "pre_greek_daro_maro": (
-        "Pre-Greek -daro / -maro series",
+    "aegean_daro_maro": (
+        "Aegean -daro / -maro series",
         "Names built with the recurring Aegean -da-ro and -ma-ro finals.",
     ),
-    "pre_greek_ntho_toponym": (
-        "Pre-Greek -nthos toponyms",
-        "Place names formed with the classic Pre-Greek -nthos suffix.",
+    "aegean_ntho_toponym": (
+        "Aegean -nthos toponyms",
+        "Place names formed with the classic Aegean -nthos suffix.",
     ),
     "minoan_reduplicated_name": (
         "Minoan reduplicated names",

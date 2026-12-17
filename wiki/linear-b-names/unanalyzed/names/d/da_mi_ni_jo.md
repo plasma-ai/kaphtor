@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN", "PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-17T17:41:41Z
 ---
 
 # da-mi-ni-jo
@@ -65,7 +65,7 @@ Male personal name (Footnote only) · `𐀅𐀖𐀛𐀍`.
 | Tablet series | An, Da, Dc, Df, Dk(2), Dq(1), Dv, V(2), X |
 | Administrative domains | fragment unknown, livestock, personnel, vessels |
 | Scribal hands | H1, H117, H119, H121, H124-I |
-| Tablets | KN Da 1116.1, KN Dc 1117.1, KN Dc 1118.1, KN Dc 1122+7685+$frr.(4).1, KN Df 1119.1, KN Df 1120+$fr..1, KN Df 1121+7689.1, KN Df 1496+7228+7244+$fr..1, KN Dk(2) 1076+8052.2, KN Dk(2) 1077+5292.2, KN Dk(2) 1320+$frr.(3).2, KN Dk(2) 5201+5281.2, KN Dk(2) 8209.2, KN Dq(1) 447.1, KN Dv 1113+5221.1, KN V(2) 337.3, KN X 1019.1, PY An 610+1136+$frr.(17)\[+\]1151.13 |
+| Tablets | KN Da 1116.1, KN Dc 1117.1, KN Dc 1118.1, KN Dc 1122+7685+$frr.(4).1, KN Df 1119.1, KN Df 1120+$fr.1, KN Df 1121+7689.1, KN Df 1496+7228+7244+$fr.1, KN Dk(2) 1076+8052.2, KN Dk(2) 1077+5292.2, KN Dk(2) 1320+$frr.(3).2, KN Dk(2) 5201+5281.2, KN Dk(2) 8209.2, KN Dq(1) 447.1, KN Dv 1113+5221.1, KN V(2) 337.3, KN X 1019.1, PY An 610+1136+$frr.(17)\[+\]1151.13 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 
