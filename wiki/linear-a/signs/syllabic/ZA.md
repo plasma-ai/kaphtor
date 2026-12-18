@@ -10,7 +10,7 @@ sign_number: "AB17"
 status: "conventional"
 value: "za"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T05:48:37Z
+updated: 2026-12-18T17:28:40Z
 ---
 
 # ZA
@@ -51,7 +51,7 @@ updated: 2026-12-13T05:48:37Z
 
 | Word | Reading | Confidence |
 |---|---|---|
-| [[wiki/linear-a/words/A/A_star325_ZA\|A-\*325-ZA]] | ʾabūs(a) | CANDIDATE |
+| [[wiki/linear-a/words/A/A_star325_ZA\|A-\*325-ZA]] | Ḥaduṯ | CANDIDATE |
 | [[wiki/linear-a/words/A/A_DU_ZA\|A-DU-ZA]] | Ḥaduṯ | SPECULATIVE |
 | [[wiki/linear-a/words/D/DI_DI_ZA_KE\|DI-DI-ZA-KE]] | Dīdī-zakī | SPECULATIVE |
 | [[wiki/linear-a/words/D/DU_RE_ZA_SE\|DU-RE-ZA-SE]] | turēṯa-se | CANDIDATE |
@@ -65,7 +65,7 @@ updated: 2026-12-13T05:48:37Z
 | [[wiki/linear-a/words/T/TA_SA_ZA\|TA-SA-ZA]] | taḫsaz | SPECULATIVE |
 | [[wiki/linear-a/words/T/TA_TE_I_KE_ZA_RE\|TA-TE-I-KE-ZA-RE]] | ṯāt ʾikezzer | SPECULATIVE |
 | [[wiki/linear-a/words/T/TU_MI_TI_ZA_SE\|TU-MI-TI-ZA-SE]] | tumtiṣa-se | SPECULATIVE |
-| [[wiki/linear-a/words/U/U_star325_ZA\|U-\*325-ZA]] | ʾubūs(a) | CANDIDATE |
+| [[wiki/linear-a/words/U/U_star325_ZA\|U-\*325-ZA]] | Ḥuduṯ | CANDIDATE |
 | [[wiki/linear-a/words/U/U_DE_ZA\|U-DE-ZA]] | Ḥudeṯ | CANDIDATE |
 | [[wiki/linear-a/words/Z/ZA_TI\|ZA-TI]] | zāt | CANDIDATE |
 

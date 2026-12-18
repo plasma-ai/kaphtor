@@ -39,7 +39,7 @@ is SEDRA's. For 123 it is SEDRA's root as SEDRA writes hollow, geminate and weak
 
 **Not included.** The private build fills this slot with SEDRA III (Kiraz 1996, Beth Mardutho's terms), which is not
 redistributed. No SEDRA row or field is here, and this file's lexemes are not SEDRA's, so a run on it is not the
-private configuration (see the note to [the pre-registration](../../docs/shoresh-preregistration.md)).
+private configuration (see [shoresh-v2-preregistration.md](../../docs/shoresh-v2-preregistration.md)).
 `tools/linear_a/fetch_sedra.py` builds a Syriac lexicon for this slot on the user's own machine from Sedra's weekly
 data release (Sedra V, CC BY-NC 4.0), with a data overlay to build an index on, and leaves this file as it is. Its
 rows carry the etymologies Sedra records; of the 85 lexemes in the 2026-10-25 build that have one, 57 are ruled loans

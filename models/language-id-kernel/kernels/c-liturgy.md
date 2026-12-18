@@ -1,13 +1,13 @@
 ---
 name: models/language-id-kernel/kernels/c-liturgy
-title: "Test C: Size-Locked Liturgical Cohesion"
-desc: "Dirichlet log-odds Biblical Hebrew cultic vocabulary and shipped CC0 Akkadian vs size-locked K=300 rival vocabularies scored on IO Za 2 and the 33-vessel formula family."
+title: "Test C: Size-Locked Inflected Phrase-Segmentation Cohesion"
+desc: "Exact size-locked inflected running-text CV vocabularies (Semitic, Anatolian, Hurrian, Greek) scored continuously via Forward semi-Markov segmentation on IO Za 2 and the 33-vessel libation formula family."
 tags: [linear-a, kernel-c, liturgy, io-za-2]
 created: 2026-11-23T19:35:00Z
-updated: 2026-11-23T19:35:00Z
+updated: 2026-12-18T11:02:00Z
 ---
 
-# Test C: Size-Locked Liturgical Cohesion
+# Test C: Size-Locked Inflected Phrase-Segmentation Cohesion
 
 [[models/language-id-kernel/kernels/_index|..]]
 
@@ -15,50 +15,62 @@ updated: 2026-11-23T19:35:00Z
 
 ## 1. Role & Reproduction
 
-- **Script:** `models/language-id-kernel/liturgy_c.py` (+ `stress_test_cd.py`)
+- **Script:** `models/language-id-kernel/liturgy_c.py`
 - **Unit Test:** `models/language-id-kernel/tests/test_liturgy_c.py`
-- **Run Ledgers:** `runs/kaphtor-kernel-linear-a-20261122T222434Z.json`, `runs/stress-test-cd-2026-11-22.json`
-- **Channel Classification:** Supporting consonant-specific channel (votive libation register)
-- **Command:** `uv run --no-sync python models/language-id-kernel/liturgy_c.py --run-linear-a --n-perm 1000 --conv plene`
+- **Run Ledger:** `runs/liturgy-c-2026-12-18.json`
+- **Channel Classification:** Exploratory / Inconclusive (unanchored votive libation register)
+- **Command:** `uv run --no-sync python models/language-id-kernel/liturgy_c.py --calibrate --run-linear-a --n-perm 2000 --conv plene`
 
 ## 2. Method & Statistic
 
-Mechanically builds exact **size-locked (`K = 300` distinct CV word types per arm)** vocabularies from `train` splits only:
+Builds exact **size-locked inflected running-text CV vocabularies** (cap `K = 3,000`, locked to the smallest family arm: `K = 3,000` in `plene`, `K = 2,836` in `omission`) strictly from `train` splits across four symmetric families:
 
-- `hebrew_lit`: Monroe et al. (2008) informative Dirichlet log-odds contrasting OSHB Psalms/Leviticus/Lamentations/Joel/Habakkuk/Song against narrative prose (strictly excluding calibration control chapters).
-- `akkadian_lit` *(shipped in `v1.3.0`)*: Top-300 CC0 ORACC Old/Standard Babylonian forms.
-- `anatolian_lit`, `hurrian_lit`, `greek_lit` *(plus optional `syriac_lit` when `KAPHTOR_ANE_DIR` holds Ephrem)*: Top-300 `train` forms.
+- `semitic`: balanced OSHB Hebrew + ORACC Akkadian + Ugaritic (`--semitic-mode ba_only` restricts to 2nd-millennium Akkadian + Ugaritic).
+- `anatolian`: TLHdig Hittite + Luwian.
+- `hurrian`: TLHdig Hurrian.
+- `greek`: Diodorus.
 
-Scores any prayer inscription on mean bounded CV alignment ($\tau = 0.35$, up to 1 prefix/suffix sign stripped at `0.10`/sign penalty) against consonant-series grid permutations.
+Every word in a prayer or formula slice is scored continuously (with no hard distance cliff) via a **Forward semi-Markov segmentation DP** (`oov_eps = 0.15`, `split_pen = 1.5`, `max_seg = 6`) mixing exact inflected CV forms, 1-sign-stripped stems, length-locked consonant skeletons, smoothed CV bigrams, and a shared OOV / proper-name fallback. Opaque Linear A signs (`*301`, `*307`, `*314`, `PA₃`, `PU₂`, `ZU`, `NWA`) act as neutral 1-sign boundaries identically across all families and are never deleted or crossed by multi-sign spans.
+
+Three permutation nulls are evaluated under coherent consonant-series grid swaps (`full12` and `common8 = {D, K, M, N, P, R, S, T}`, holding vowels and opaque signs fixed):
+1. `p_sem_margin`: Semitic margin over its best rival.
+2. `p_max_margin`: max-over-all-families discriminative margin (controlling for multiple-language selection under randomized sign values).
+3. `p_l1wo_margin`: Leave-One-Word-Out Semitic margin after dropping the single strongest word.
 
 ## 3. Data Called Upon
 
-- **Target:** `IO Za 2` (7 strict-LB words, `*301` kept opaque) and the full 33-vessel libation formula family (`n = 41` undamaged types).
-- **Shipped corpora:** `data/share-alike/hebrew/oshb_words.jsonl` (CC BY 4.0), `data/share-alike/cuneiform/oracc_akkadian.jsonl` (CC0 1.0), `data/share-alike/anatolian/tlhdig_docs.jsonl` (CC BY 4.0), `data/share-alike/greek/diodorus_1_5.jsonl` (CC BY-SA 4.0).
+- **Targets:** `IO Za 2` (`7` strict-LB words, `*301` opaque), `CORE_RECURRING_4` (`4` undamaged types attested verbatim on `>= 2` vessels), `FORMULA_FAMILY_ALL_39` (`39` deduplicated undamaged strict-LB readable types across 33 vessels—stripping trailing commodity logograms `OLIV`/`OLE` on `SY Za 2`, deduplicating `U-NA-KA-NA-SI`, and excluding 1-readable-sign `PA₃-E`), and `FORMULA_FAMILY_EXCL_32` (`32` non-`IO Za 2` types).
+- **Shipped corpora:** `data/share-alike/hebrew/oshb_words.jsonl` (CC BY 4.0), `data/share-alike/cuneiform/oracc_akkadian.jsonl` (CC0 1.0), `data/share-alike/ugaritic/eupt_tokens.jsonl`, `data/share-alike/anatolian/tlhdig_docs.jsonl` (CC BY 4.0), `data/share-alike/greek/diodorus_1_5.jsonl` (CC BY-SA 4.0), plus `data/share-alike/cuneiform/oracc_sumerian.jsonl` (CC0 1.0) as an out-of-family isolate calibration control.
 
-## 4. Calibration Gate (104 Protocol D v3 Controls, `K = 300`, `B = 200`)
+## 4. Shipped Calibration Gate (`101` Controls in `plene` / `102` in `omission`, `B = 200`)
 
-- `H1_semitic_prayer` (`n = 15`): mean `Z = +2.15`, `8/15` (53%) at `p <= 0.05`.
-- `H3_semitic_nonprayer` (`n = 23`): mean `Z = +1.27`, `6/23` (26%).
-- Non-Semitic controls: `FAB` `0/10` (`+0.45`), `H2_luwian` `0/8` wins (`+0.12`), `H2_hurrian` `0/8` wins (`+0.37`), `NEG_linear_b` `2/20` (`+0.37`), `H2_egyptian` (Afroasiatic, drawn vowels) `8/20` (`+1.47`).
+Evaluated on strictly disjoint held-out `dev` 7-word excerpts from shipped `kaphtor` corpora (`15` Akkadian, `15` Hebrew, `15` Greek, `15` Hittite, `15` Hurrian, `11`/`12` Luwian) plus `15` out-of-family ORACC Sumerian isolate excerpts (all deposited in `runs/liturgy-c-2026-12-18.json`, reproducible on a fresh clone with zero external files):
 
-## 5. Linear A Results
+- **Positive Semitic controls (`n = 30`):**
+  - **Bronze Age Akkadian (`n = 15`):** `15/15` Semitic wins (`+15.43b` mean margin `plene`, `+17.54b` `omission`); `8/15` (`53%`) `full12` / `10/15` (`67%`) `common8` pass `p_max_margin < 0.05` (`8/15` in `omission`).
+  - **Hebrew (`n = 15`):** `15/15` Semitic wins (`+20.53b` `plene`, `+16.43b` `omission`); `11/15` (`73%`) `full12` / `12/15` (`80%`) `common8` pass `p_max_margin < 0.05` (`9/15` in `omission`).
+- **Non-Semitic / negative controls (`n = 71` `plene` / `72` `omission` across Greek, Hittite, Hurrian, Luwian, and Sumerian isolate):**
+  - `plene` (`full12`): **`0/71` (`0.0%`)** false positives on `p_sem_margin`, `p_max_margin`, and `L1WO`.
+  - `plene` (`common8`): **`0/71` (`0.0%`)** false positives on `p_max_margin` and `L1WO` (note: Sumerian trips `p_sem_margin` `5/15` under `common8` before `p_max_margin` eliminates all 5 to `0/15`, illustrating why `p_max_margin` is required).
+  - `omission` (`full12`): **`0/72` (`0.0%`)** false positives on `p_sem_margin`, `p_max_margin`, and `L1WO`.
 
-### `IO Za 2` (`v1.3.0` Standalone, `K = 300`, `B = 1,000`, `plene`)
+## 5. Linear A Results (`B = 2,000`, `runs/liturgy-c-2026-12-18.json`)
 
-| Arm | Score | `Z_perm` | `p_perm` |
-| --- | ---: | ---: | ---: |
-| **`hebrew_lit`** | **`0.1020`** | **`+3.04`** | **`0.02697`** |
-| **`akkadian_lit`** | `0.1088` | `+1.67` | `0.06294` |
-| `hurrian_lit` | `0.0612` | `+1.03` | `0.18681` |
-| `anatolian_lit` | `0.0136` | `-0.31` | `0.48052` |
-| `greek_lit` | `0.0000` | `-0.66` | `1.00000` |
-
-### 33-Vessel Formula-Family Stress Test (`runs/stress-test-cd-2026-11-22.json`, `B = 2,000`)
-
-- `IO Za 2` (`n = 7`): `hebrew_lit` #1 (`Z = +2.908, p = 0.03248`); every rival `Z <= +1.01, p >= 0.18`.
-- Full 33-vessel family (`n = 41` undamaged types): `hebrew_lit` #1 (`Z = +0.73, p = 0.231`), followed by `syriac_lit` (`Z = +0.56, p = 0.293`) — not significant once diluted by 34 site-specific proper names and dedicant/deity variants.
+| Config / Perm | Slice (`n`) | Winner | `SemM` | `Z_M` | PosW | `p_sem_margin` | `p_max_margin` | `p_l1wo_margin` (drop) |
+| --- | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
+| `ane_combined` · `plene` · `full12` (`K=3,000`) | `IO_ZA_2_7` (`7`) | `semitic` | `+1.91b` | `-0.15` | `3/7` | `0.54623` | `0.68566` | `0.76812` (`JA-DI-KI-TU`) |
+| `ane_combined` · `plene` · `full12` (`K=3,000`) | `CORE_RECURRING_4` (`4`) | `hurrian` | `-0.48b` | `-0.27` | `2/4` | `0.59770` | `0.82409` | `0.62069` (`SI-RU-TE`) |
+| `ane_combined` · `plene` · `full12` (`K=3,000`) | `FORMULA_FAMILY_ALL_39` (`39`) | `semitic` | `+20.71b` | `+0.38` | `22/39` | `0.35132` | `0.35582` | `0.45777` (`I-DA-MI`) |
+| `ane_combined` · `plene` · `full12` (`K=3,000`) | `FORMULA_FAMILY_EXCL_32` (`32`) | `semitic` | `+18.80b` | `+0.64` | `19/32` | `0.25387` | `0.25637` | `0.39130` (`I-DA-MI`) |
+| `ane_combined` · `plene` · `common8` (`K=3,000`) | `FORMULA_FAMILY_EXCL_32` (`32`) | `semitic` | `+18.80b` | `+0.17` | `19/32` | `0.42279` | `0.42279` | `0.62169` (`I-DA-MI`) |
+| `ane_combined` · `omission` · `full12` (`K=2,836`) | `IO_ZA_2_7` (`7`) | `semitic` | `+3.60b` | `+0.17` | `3/7` | `0.42679` | `0.49575` | `0.71814` (`JA-DI-KI-TU`) |
+| `ane_combined` · `omission` · `full12` (`K=2,836`) | `FORMULA_FAMILY_ALL_39` (`39`) | `semitic` | `+28.26b` | `+0.70` | `22/39` | `0.25137` | `0.25187` | `0.38481` (`I-DA-MI`) |
+| `ane_combined` · `omission` · `full12` (`K=2,836`) | `FORMULA_FAMILY_EXCL_32` (`32`) | `semitic` | `+24.66b` | `+0.91` | `19/32` | `0.18941` | `0.19040` | `0.35432` (`I-DA-MI`) |
+| `ba_only` (Akk+Ug) · `plene` · `full12` (`K=3,000`) | `IO_ZA_2_7` (`7`) | `hurrian` | `-1.08b` | `-0.24` | `3/7` | `0.61369` | `0.74413` | `0.68416` (`SI-RU-TE`) |
+| `ba_only` (Akk+Ug) · `plene` · `full12` (`K=3,000`) | `FORMULA_FAMILY_ALL_39` (`39`) | `semitic` | `+16.54b` | `+1.00` | `18/39` | `0.16442` | `0.18541` | `0.27086` (`I-DA-MI`) |
+| `ba_only` (Akk+Ug) · `plene` · `full12` (`K=3,000`) | `FORMULA_FAMILY_EXCL_32` (`32`) | `semitic` | `+17.62b` | `+1.50` | `15/32` | `0.06797` | `0.07496` | `0.16342` (`I-DA-MI`) |
+| `ba_only` (Akk+Ug) · `plene` · `common8` (`K=3,000`) | `FORMULA_FAMILY_EXCL_32` (`32`) | `semitic` | `+17.62b` | `+0.86` | `15/32` | `0.19740` | `0.19740` | `0.36732` (`I-DA-MI`) |
 
 ## 6. What It Proves & Honest Limits
 
-Provides consonant-specific supporting evidence that the canonical peak-sanctuary inscription `IO Za 2` selectively matches automated Northwest Semitic cultic vocabulary (with East Semitic `akkadian_lit` placing second), while transparently documenting dilution across the wider proper-name-heavy libation corpus.
+Semitic ranks `#1` across the combined-ANE `IO Za 2` and wider 33-vessel slices (and across all 33-vessel slices under `ba_only`), **but** every slice and configuration remains null under randomized consonant-series swaps (`IO Za 2`: `p_max_margin = 0.496–0.744`; `FORMULA_FAMILY_EXCL_32`: `p_max_margin = 0.075–0.423`, `L1WO = 0.163–0.622`). Four of `IO Za 2`'s seven unsegmented archaic strings (`A-TA-I-*301-WA-JA`, `JA-SA-SA-RA-ME`, `U-NA-KA-NA-SI`, `TA-NA-RA-TE-U-TI-NU`) fall back to the shared OOV/bigram floor across all four families. Without pre-linguistic semantic anchors, unanchored libation formulas remain **Exploratory / Inconclusive** under strict randomized-sign-value nulls; language identification rests instead on pre-linguistic anchor channels (Tests D, J, and K).

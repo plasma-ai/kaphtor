@@ -8,7 +8,7 @@ form: "DA-MA-TE"
 datasets: ["lexicon"]
 tier: 2
 confidence: "CANDIDATE"
-confidence_score: 0.6
+confidence_score: 0.35
 reading: "damat"
 attestations: ["KYZa2"]
 created: 2026-10-24T16:17:50Z
@@ -27,7 +27,7 @@ updated: 2026-12-13T14:34:21Z
 
 ## Lexicon
 
-**CANDIDATE**, tier 2 of 4, score 0.60
+**CANDIDATE**, tier 2 of 4, score 0.35
 
 | Field | Value |
 |---|---|
@@ -43,17 +43,17 @@ updated: 2026-12-13T14:34:21Z
 
 KY Za 2 has these three signs alone on the lip of a steatite ladle from the Minoan peak sanctuary of Agios Georgios sto Vouno on Kythera (Sakellarakis and Olivier 1994, 345–349). The editors treat the group as self-sufficient to dedicate the vessel, and the same word recurs with prothetic I- as I-DA-MA-TE on two votive double axes from the Arkhalokhori cave.
 
-damat ‘the Tower’ matches Ugaritic dmt ‘tower’, attested in ‘the window which is in the tower of the mother of(?) the god\[s(?)’ (KTU 2.31:46; DULAT 272), the town dmt (syllabic du-ma-tu, Watson 2001, 114), and dmtqdš (du-ma-at qi-id-ši, ‘Tower of the Sanctuary’, a royal sanctuary farm, DULAT 272). Akkadian dimtu denotes a tower, a fortified rural estate that ‘as a rule, contained threshing floors’, and an administrative district (CAD D 144–147); at Ugarit a legal tablet lists a field with a tower, an olive grove and a vineyard (RS 15.127:6; CAD D 147), and Old Syrian preserves Eblaite dimat and Ugarit syllabic dumt (GlOS 1, 147). The first vowel shifts across the family: i in Akkadian dimtu and Eblaite dimat, u at Ugarit (du-ma-tu, dumt), and a in Linear A.
+damat ‘the Tower’ matches Ugaritic dmt ‘tower’, attested in ‘the window which is in the tower of the mother of(?) the god\[s(?)’ (KTU 2.31:46; DULAT 272), the town dmt (syllabic du-ma-tu), and dmtqdš (du-ma-at qi-id-ši, ‘Tower of the Sanctuary’, a royal sanctuary farm, DULAT 272). Akkadian dimtu denotes a tower, a fortified rural estate that ‘as a rule, contained threshing floors’, and an administrative district (CAD D 144–147); at Ugarit a legal tablet lists a field with a tower, an olive grove and a vineyard (RS 15.127:6; CAD D 144), and Old Syrian preserves Eblaite dimat and Ugarit syllabic dumt (GlOS 1, 147). The first vowel shifts across the family: i in Akkadian dimtu and Eblaite dimat, u at Ugarit (du-ma-tu, dumt), and a in Linear A.
 
-The tower is a title of a goddess and a woman across the Levant. Ugarit’s sacrificial lists record twenty-four offerings to ỉlt mgdl, ‘the goddess of the tower’, in the palace and presentation rituals alongside grain (dṭt w ksm), Tirāṯu (‘New Wine’), and the royal-house goddesses (KTU 1.39:9–11; 1.112:24–26; Pardee 2000, 17, 66, 908; Pardee 2002, 36–38, 67–68, 222). In the Song of Songs, the beloved says, ‘I am a wall, and my breasts are like towers’ (Song 8:10), and Mary Magdalene has been read as ‘the Tower’ since Jerome, Ep. 127 (Taylor 2014; Schrader and Taylor 2021). In the Aegean, Linear B da-ma-te heads a tally of forty landholdings on PY En 609.1 (pa-ki-ja-ni-ja to-sa da-ma-te DA 40), preserving the estate-and-threshing-floor sense of dimtu (DMic I 151). Doric, Arcadian and Boeotian Δαμάτηρ (Thessalian Δαμμάτερι, Aeolic Δωμάτηρ) keeps the a of DA-MA-TE, a connection Sakellarakis and Olivier already called ‘loin d’être impossible’ (1994, 349; DELG 272–273): Beekes rejects the old ‘Mother Earth’ split because nothing shows δά meant ‘earth’ (Beekes 2010, 324), and Hesychius records Cypriot δαματρίζειν ‘to collect the harvest belonging to Demeter’.
+The tower is a woman’s title in the Levant, and in Pardee’s rendering a goddess’s at Ugarit. Ugarit’s sacrificial lists record twenty-four offerings to ỉlt mgdl in the palace and presentation rituals, alongside grain (dṭt w ksm), Tirāṯu (‘New Wine’), and the royal-house goddesses (KTU 1.39:9–11; 1.112:24–26; Pardee 2000, 17, 908; Pardee 2002, 36–38, 67–68, 222). Pardee renders the name ‘perhaps ʾIlatu-Magdali, “The-Goddess-of-the-Tower”’ (2002, 36) and keeps open the goddess of the town Magdalu (2000, 65–66); mgdl is migdāl, a synonym of dmt. In the Song of Songs, the beloved says, ‘I am a wall, and my breasts are like towers’ (Song 8:10), and Mary Magdalene has been read as ‘the Tower’ since Jerome, Ep. 127 (Taylor 2014; Schrader and Taylor 2021). In the Aegean, Linear B da-ma-te heads a tally of forty landholdings on PY En 609.1 (pa-ki-ja-ni-ja to-sa da-ma-te DA 40), a land term (DMic I 151) beside the Old Babylonian dimtu-areas that ‘as a rule, contained threshing floors’ (CAD D 146). Doric, Arcadian and Boeotian Δαμάτηρ (Thessalian Δαμμάτερι, Aeolic Δωμάτηρ) keeps the a of DA-MA-TE, a connection Sakellarakis and Olivier already called ‘loin d’être impossible’ (1994, 349; DELG 272–273): Beekes rejects the old ‘Mother Earth’ split because nothing shows δά meant ‘earth’ (Beekes 2010, 324), and Hesychius records Cypriot δαματρίζειν ‘to collect the harvest belonging to Demeter’.
 
-Rival: a personal name on the same noun, as Ugaritic dmty and dmtn (DULAT 272; GlOS 1, 147) or Eblaite ti-ma-ti (Pagan 1998, row 4489). One attestation, on Kythera. See I-DA-MA-TE.
+Rival: a personal name on the same noun, as Ugaritic dmty and dmtn (DULAT 272; GlOS 1, 147) or Eblaite ti-ma-ti (Pagan 1998, row 4489). Rival: √d-m-ʿ, Hebrew demaʿ, the priest’s share of the produce (HALOT 227), which fits both spellings and a libation ladle; its Bronze Age sense is ‘tear’ (DULAT 270–271). See DA-ME. One attestation, on Kythera. See I-DA-MA-TE.
 
 ### Cognates
 
 | Language | Comparison |
 |---|---|
-| Ugaritic | dmt (I) ‘tower’ (DULAT 272); the places dmt (du-ma-tu, ‘Tower’, Watson 2001, 114) and dmtqdš (du-ma-at qi-id-ši, royal sanctuary farm, DULAT 272); ỉlt mgdl ‘the goddess of the tower’ (KTU 1.39:11; 1.112:25; Pardee 2000, 17, 66, 908; Pardee 2002, 36–38, 67–68, 222) |
+| Ugaritic | dmt (I) ‘tower’ (DULAT 272); the places dmt (du-ma-tu) and dmtqdš (du-ma-at qi-id-ši, royal sanctuary farm, DULAT 272); ỉlt mgdl (mgdl = migdāl), ‘perhaps … The-Goddess-of-the-Tower’ or the goddess of the town Magdalu (KTU 1.39:11; 1.112:25; Pardee 2000, 17, 65–66, 908; Pardee 2002, 36–38, 67–68, 222) |
 | Akkadian | dimtu 'tower; fortified area; district' (CAD D 144–147) |
 | Linear A | I-DA-MA-TE, with prothetic I- (AR Zf 1, AR Zf 2) |
 | Linear B | da-ma-te, PY En 609.1 (pa-ki-ja-ni-ja to-sa da-ma-te DA 40), read δάμαρτες 'household estates' or Δαμάτηρ (= Δημήτηρ) as a unit of land (DMic I 151) |
@@ -61,7 +61,7 @@ Rival: a personal name on the same noun, as Ugaritic dmty and dmtn (DULAT 272; G
 
 ### Source
 
-di Mino; Sakellarakis and Olivier 1994; DULAT; CAD D; GlOS 1; Pagan 1998; Watson 2001; Pardee 2000; Pardee 2002; DELG; Beekes 2010; DMic; Taylor 2014; Schrader and Taylor 2021
+di Mino; Sakellarakis and Olivier 1994; DULAT; CAD D; GlOS 1; Pagan 1998; HALOT; Pardee 2000; Pardee 2002; DELG; Beekes 2010; DMic; Taylor 2014; Schrader and Taylor 2021
 
 ## Attestations
 

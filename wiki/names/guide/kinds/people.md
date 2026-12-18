@@ -5,7 +5,7 @@ desc: "The personal names, across every layer."
 tags: ["names", "kind"]
 kind: "ledger"
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-13T18:49:28Z
+updated: 2026-12-18T17:42:18Z
 ---
 
 # People
@@ -57,6 +57,7 @@ updated: 2026-12-13T18:49:28Z
 | [[wiki/names/semitic/names/A_TI_KA\|A-TI-KA]] | ʿAtīqa | personal name, 'enduring'; compare Linear B a-ti-ka | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/A_TI_RU\|A-TI-RU]] | ʿAttiru | ʿAttiru, personal name, the nisbe 'man of ʿAṯtar' | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/A_WA_PI\|A-WA-PI]] | ʾAwpiʿ | personal name, 'he shone forth' (causative of w-p-ʿ 'be brilliant') | [[wiki/names/semitic/_index\|Semitic]] | 1 |
+| [[wiki/names/semitic/names/A_star325_ZA\|A-\*325-ZA]] | Ḥaduṯ | personal name, 'New Moon'; a spelling of U-DE-ZA Ḥudeṯ | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/DA_DU_MI_NE\|DA-DU-MI-NE]] | dādu-Mīnō | Beloved of Minos (theophoric PN) | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/DA_I_PI_TA\|DA-I-PI-TA]] | Ṭayyibat | Good (f.) (personal name) | [[wiki/names/semitic/_index\|Semitic]] | 2 |
 | [[wiki/names/semitic/names/DA_KU_NA\|DA-KU-NA]] | Daguna | personal name on Dagan, Daguna | [[wiki/names/semitic/_index\|Semitic]] | 1 |
@@ -257,6 +258,7 @@ updated: 2026-12-13T18:49:28Z
 | [[wiki/names/semitic/names/U_TA2\|U-TA₂]] | ʿŪta | personal name, 'Help', heading the fig (NI) entry on HT 103 | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/U_TA_I_SE\|U-TA-I-SE]] | ʿUtay-se | personal name: ʿUtay with the -SE suffix, a recipient of cyperus | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/hurrian/names/U_TI\|U-TI]] | Utti | Utti (Hurrian personal name), stem utt- | [[wiki/names/hurrian/_index\|Hurrian]] | 1 |
+| [[wiki/names/semitic/names/U_star325_ZA\|U-\*325-ZA]] | Ḥuduṯ | personal name, 'New Moon'; a spelling of U-DE-ZA Ḥudeṯ | [[wiki/names/semitic/_index\|Semitic]] | 2 |
 | [[wiki/names/semitic/names/WA_DI_NI\|WA-DI-NI]] | Waḏnī | personal name, as Ugaritic wḏny | [[wiki/names/semitic/_index\|Semitic]] | 2 |
 | [[wiki/names/unread/names/WA_O_MI\|WA-O-MI]] |  |  | [[wiki/names/unread/_index\|Unread]] | 1 |
 | [[wiki/names/unread/names/WA_PI_TI_NA_RA2\|WA-PI-TI-NA-RA₂]] |  |  | [[wiki/names/unread/_index\|Unread]] | 1 |

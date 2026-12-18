@@ -49,7 +49,8 @@ def test_steelman_open_study_calibrates_and_matches_pinned_ledger() -> None:
 
     kj = sls.run_kernel_j_open_steelman(tables, signs, n_perm=100)
     assert kj["open_anatolian_concepts_covered"] == 10
-    assert kj["open_anatolian_total_hits"] == 67
+    # 63 clean hits after removing 'finished|complete|end' antonym false positives from DEFICIT (was 67)
+    assert kj["open_anatolian_total_hits"] == 63
     # Linear B calibration must identify Greek first and register Anatolian as IE cousin runner-up
     lb = kj["batteries"]["LB_ANCHORS_EXT9_calibration"]
     assert lb["winner"] == "greek"

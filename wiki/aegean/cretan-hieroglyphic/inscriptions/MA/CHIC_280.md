@@ -9,7 +9,7 @@ site: "Malia"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-16T21:18:11Z
+updated: 2026-12-19T00:36:20Z
 ---
 
 # CHIC_280—Four-sided prism #280
@@ -48,11 +48,21 @@ updated: 2026-12-16T21:18:11Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_028|CH_028]] (three-pronged plant / branch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)).
 
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | alpha: 042-028-005 &gt;&lt; |
+| Words | A-U\*-Ṯ |
+| Gloss | Ġawṯ, 'Help' (a-u\*-ṯ, PN) |
+| Notes | Four-sided chalcedony prism from Malia with one inscribed face, read rightward: 042 stands first in 69 CH groups and 005 last in 46. The initial guttural goes unwritten, as in the Old Babylonian spellings of the same root. |
+
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_U\|A-U\*-Ṯ]] | `042-028-005` | Tier 0 (UNASSIGNED) | unassigned group on face α of the Malia prism CHIC_280 |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_U\|A-U\*-Ṯ]] | `042-028-005` | Tier 1 (SPECULATIVE) | Ġawṯ, 'Help' (personal name) |
 
 ## Source
 

@@ -8,11 +8,11 @@ created: 2026-10-25T22:00:00Z
 updated: 2026-11-02T22:00:00Z
 ---
 
-Four files of keys for the competitor null (§2, A15 and, for Hattic, A23 of
-[the pre-registration](../../docs/shoresh-preregistration.md)), which `tools/core/competitors.py` reads. Each holds the entries that the default run uses: those that give a key under
-A15 and that A15's name test does not flag. The private files these are exported from give the same key spaces, key
-for key and entry number for entry number, which `tests/linear_a/test_rival_roots.py` pins along with each file's
-exact content.
+Four files of rival-language root keys scored alongside Semitic in Shoresh v2
+([shoresh-v2-preregistration.md](../../docs/shoresh-v2-preregistration.md)) and read by `tools/core/competitors.py`
+and `tools/core/shoresh_v2/lexicon.py`. Each holds the entries that pass name-filtering; the private files these are
+exported from give the same key spaces, key for key and entry number for entry number, which
+`tests/linear_a/test_rival_roots.py` pins along with each file's exact content.
 
 | File | Entries | Keys | Fields |
 | --- | --- | --- | --- |

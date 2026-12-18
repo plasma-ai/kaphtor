@@ -9,7 +9,7 @@ site: "Malia"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-16T21:18:11Z
+updated: 2026-12-19T00:36:20Z
 ---
 
 # CHIC_187—Round stamp seal #187
@@ -49,11 +49,21 @@ updated: 2026-12-16T21:18:11Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_053|CH_053]] (one-handled spouted jug), [[wiki/aegean/cretan-hieroglyphic/signs/CH_008|CH_008]] (hand).
 
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | alpha: 053-008 &gt;&lt; |
+| Words | SE\*-I\* |
+| Gloss | ʾIše, 'Man (of …)' (i\*-se\*, PN) |
+| Notes | Rock-crystal round signet from Malia, read from the hand: 008 stands first in all four of its groups of fixed direction. The legend is the owner's name, the short form of a name in ʾIš- 'man of', as the Ugarit name išbʿl. |
+
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/SE_I\|SE\*-I\*]] | `053-008` | Tier 0 (UNASSIGNED) | unassigned legend of the round signet CHIC_187 from Malia |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/SE_I\|SE\*-I\*]] | `053-008` | Tier 1 (SPECULATIVE) | ʾIše, 'Man (of …)' (personal name) |
 
 ## Source
 

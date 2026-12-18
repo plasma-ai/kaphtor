@@ -9,7 +9,7 @@ site: "Crete (provenance uncertain)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-16T17:26:12Z
+updated: 2026-12-19T00:36:20Z
 ---
 
 # CHIC_303—Four-sided prism #303
@@ -58,15 +58,15 @@ updated: 2026-12-16T17:26:12Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | beta: 042-054-061 \| gamma: 019-039-038-031 &gt;&lt; \| delta: 044-049 |
 | Words | \[062\]-PI\*-U\*, A-MA-TA₂\*, SA-DI-JA-RE, \[044\]-TA\* |
-| Gloss | \[062\]-pi\*-u\* \| maidservant (a-ma-ta₂\*, ʾamat) \| sạ-di-jạ-re \| \[044\]-ta\* |
-| Notes | Hard-stone prism with the four-sign legend (sạ-di-jạ-re) on γ, written &gt;&lt;, beside a-ma-ta₂\* and 044-049. |
+| Gloss | \[062\]-pi\*-u\* \| maidservant (a-ma-ta₂\*, ʾamat) \| Šadiya-ʾil, 'Šadday is El' (sạ-di-jạ-re, PN) \| \[044\]-ta\* |
+| Notes | Hard-stone prism with the name sạ-di-jạ-re Šadiya-ʾil on γ, written &gt;&lt;, beside a-ma-ta₂\* and 044-049, the two groups that stand beside ja-ro\*-re on the Adromili prism CHIC_293. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/A_MA_TA\|A-MA-TA₂\*]] | `042-054-061` | Tier 1 (SPECULATIVE) | maidservant, handmaid (plural where counted in bulk) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/SA_DI_JA_RE\|SA-DI-JA-RE]] | `019-039-038-031` | Tier 0 (UNASSIGNED) | unassigned group on face γ of the four-sided prism CHIC_303 |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/SA_DI_JA_RE\|SA-DI-JA-RE]] | `019-039-038-031` | Tier 1 (SPECULATIVE) | Šadiya-ʾil, 'Šadday is El' (personal name) |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | unassigned group of the seals and the Knossos accounts; on the bar CHIC_056 it stands beside each amount at about a tenth of it |
 
 ## Apparatus

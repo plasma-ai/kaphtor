@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/star
 desc: "Words that open with a sign known by its number, such as *306."
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T16:15:53Z
+updated: 2026-12-19T00:36:23Z
 ---
 
 # wiki/linear-a/words/star
@@ -273,7 +273,7 @@ updated: 2026-12-08T16:15:53Z
 
 [[wiki/linear-a/words/star/star406_VS|star406_VS]]: kās: cup, drinking vessel (*406VAS without KE). Lexicon, SPECULATIVE (tier 1).
 
-[[wiki/linear-a/words/star/star407_plus_A|star407_plus_A]]: (logogram): two-handled boiling-pan (*407VAS with A). Lexicon, SPECULATIVE (tier 1).
+[[wiki/linear-a/words/star/star407_plus_A|star407_plus_A]]: ʾagānu: two-handled basin (*407VAS with A). Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/star/star408_VS|star408_VS]]: (logogram): handled vessel on three legs with a tapering body (vessel logogram). Lexicon, CANDIDATE (tier 2).
 

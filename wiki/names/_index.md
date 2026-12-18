@@ -31,11 +31,11 @@ updated: 2026-12-13T05:48:48Z
 ***
 
 <!-- BEGIN kaphtor:summary -->
-The tablets of Minoan Crete carry 396 names: 263 personal names, 29 place names, 36 divine names, 52 titles, 12 gentilics, 4 place names or gentilics. Each name is filed here under the language it is read through, and under each language lie the roots the names are built from. A root page shows every name that grows from it; a name page shows its reading, its root, its cognates, the documents it stands on and the words that keep it company.
+The tablets of Minoan Crete carry 398 names: 265 personal names, 29 place names, 36 divine names, 52 titles, 12 gentilics, 4 place names or gentilics. Each name is filed here under the language it is read through, and under each language lie the roots the names are built from. A root page shows every name that grows from it; a name page shows its reading, its root, its cognates, the documents it stands on and the words that keep it company.
 
 | Layer | Names | Roots | Chief sites |
 |---|---|---|---|
-| [[wiki/names/semitic/_index\|Semitic]] | 323 | 235 | Haghia Triada 188, Zakros 42, Khania 18 |
+| [[wiki/names/semitic/_index\|Semitic]] | 325 | 235 | Haghia Triada 189, Zakros 42, Khania 18 |
 | [[wiki/names/hurrian/_index\|Hurrian]] | 38 | 1 | Haghia Triada 22, Khania 5, Palaikastro 4 |
 | [[wiki/names/egyptian/_index\|Egyptian]] | 11 | 5 | Haghia Triada 7, Zakros 4, Troullos 1 |
 | [[wiki/names/aegean/_index\|Aegean]] | 9 | 2 | Haghia Triada 6, Zakros 2, Khania 1 |
@@ -46,7 +46,7 @@ The tablets of Minoan Crete carry 396 names: 263 personal names, 29 place names,
 
 | Kind | Names | Layers |
 |---|---|---|
-| [[wiki/names/guide/kinds/people\|People]] | 263 | Semitic 200, Hurrian 36, Unread 11, Egyptian 9, Aegean 4, Indo-European 2, Anatolian 1 |
+| [[wiki/names/guide/kinds/people\|People]] | 265 | Semitic 202, Hurrian 36, Unread 11, Egyptian 9, Aegean 4, Indo-European 2, Anatolian 1 |
 | [[wiki/names/guide/kinds/places\|Places]] | 29 | Semitic 24, Aegean 4, Egyptian 1 |
 | [[wiki/names/guide/kinds/gods\|Gods]] | 36 | Semitic 33, Hurrian 1, Sumerian 1, Egyptian 1 |
 | [[wiki/names/guide/kinds/titles\|Titles]] | 52 | Semitic 51, Hurrian 1 |

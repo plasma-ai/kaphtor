@@ -169,7 +169,7 @@ Every number on this page is computed from the data files.
 | [[wiki/linear-a/words/star/star412\|\*412]] | ʾigān | large open bowl or basin for liquids; wine bowl | 0.45 |
 | [[wiki/linear-a/words/star/star516\|\*516]] | šipru | account, register (šipru), a transaction logogram | 0.55 |
 | [[wiki/linear-a/words/star/starOLIV_plus_TU\|\*OLIV+TU]] | TU-qualified olive product | olive product qualified by TU (cf. OLE+TU ṭuhūru 'purified') | 0.40 |
-| [[wiki/linear-a/words/A/A_star325_ZA\|A-\*325-ZA]] | ʾabūs(a) | the stall, storehouse | 0.40 |
+| [[wiki/linear-a/words/A/A_star325_ZA\|A-\*325-ZA]] | Ḥaduṯ | personal name, 'New Moon'; a spelling of U-DE-ZA Ḥudeṯ | 0.40 |
 | [[wiki/linear-a/words/A/A_DA_star21F_RI\|A-DA-\*21F-RI]] | ha-dāhari | the Charioteer (PN, √d-h-r 'dash, gallop'; \*21F = ha) | 0.35 |
 | [[wiki/linear-a/words/A/A_DU\|A-DU]] | adû | work assignment; the ration allotted to it (heading of personnel and ration lists) | 0.60 |
 | [[wiki/linear-a/words/A/A_DU_HT92_HT133\|A-DU (HT92, HT133)]] | ʾAddu | Addu (Haddu), the storm god, as recipient of a contribution | 0.45 |
@@ -211,7 +211,7 @@ Every number on this page is computed from the data files.
 | [[wiki/linear-a/words/D/DA_JU_TE\|DA-JU-TE]] | dalut | writing tablet, the scribe naming it in the heading | 0.50 |
 | [[wiki/linear-a/words/D/DA_KA\|DA-KA]] | dāga | fish (collective, as a foodstuff) | 0.50 |
 | [[wiki/linear-a/words/D/DA_KU_SE_NE_TI\|DA-KU-SE-NE-TI]] | Takušenni-ti | the Hurrian name Takušenni with TI: a partner's share of 45½ | 0.40 |
-| [[wiki/linear-a/words/D/DA_MA_TE\|DA-MA-TE]] | damat | the Tower (sacred title; the unprefixed base of I-DA-MA-TE) | 0.60 |
+| [[wiki/linear-a/words/D/DA_MA_TE\|DA-MA-TE]] | damat | the Tower (sacred title; the unprefixed base of I-DA-MA-TE) | 0.35 |
 | [[wiki/linear-a/words/D/DA_QE_RA\|DA-QE-RA]] | ḏā-Qīra | the (district) of Qīr, the walled town; heading opposite KA-PA 'village' | 0.50 |
 | [[wiki/linear-a/words/D/DA_RE\|DA-RE]] | dār | estate, household (a unit receiving men and grain) | 0.50 |
 | [[wiki/linear-a/words/D/DA_SI_star118\|DA-SI-\*118]] | Ḏā-šiṭṭa | those of Acacia (gentilic, a roster unit) | 0.40 |
@@ -240,7 +240,7 @@ Every number on this page is computed from the data files.
 | [[wiki/linear-a/words/G/GRA_plus_QE\|GRA+QE]] | qemāḥu | flour/meal as a grain subtype; processed grain product for rations and offerings | 0.55 |
 | [[wiki/linear-a/words/H/HIDE\|HIDE]] | (logogram) | hide (logogram, AB 180) | 0.50 |
 | [[wiki/linear-a/words/I/I\|I]] | ḥipru | ration: ḥipru written by its first sign | 0.45 |
-| [[wiki/linear-a/words/I/I_DA_MA_TE\|I-DA-MA-TE]] | ʾidmat | the Tower, a sacred title (DA-MA-TE with prothetic I-) | 0.60 |
+| [[wiki/linear-a/words/I/I_DA_MA_TE\|I-DA-MA-TE]] | ʾidmat | the Tower, a sacred title (DA-MA-TE with prothetic I-) | 0.35 |
 | [[wiki/linear-a/words/I/I_DA_MI\|I-DA-MI]] | ʾIda=mi | Ida, 'the Hand', the sacred mountain, with emphatic enclitic -mi | 0.50 |
 | [[wiki/linear-a/words/I/I_DA_PA3_I_SA_RI\|I-DA-PA₃-I-SA-RI]] | ʾIdā bi-ʾišarī | Ida, in righteousness (toponym + prepositional phrase written as one word) | 0.55 |
 | [[wiki/linear-a/words/I/I_JA\|I-JA]] | ʾiya | island | 0.35 |
@@ -400,8 +400,8 @@ Every number on this page is computed from the data files.
 | [[wiki/linear-a/words/T/TU_PI_TA\|TU-PI-TA]] | ṯūpiṭa | judge (title) | 0.50 |
 | [[wiki/linear-a/words/T/TU_QE_NU\|TU-QE-NU]] | Tuqnu | personal name: tuqnu 'good order, safety'; the flute-player of ZU-JU-PU₂ | 0.45 |
 | [[wiki/linear-a/words/U/U\|U]] | u | and (conjunction) | 0.50 |
-| [[wiki/linear-a/words/U/U_star325_ZA\|U-\*325-ZA]] | ʾubūs(a) | the stall, storehouse | 0.40 |
-| [[wiki/linear-a/words/U/U_DE_ZA\|U-DE-ZA]] | Ḥudeṯ | personal name, 'New Moon'; Ḥudeṯ of ʾArāyu on HT 122b | 0.45 |
+| [[wiki/linear-a/words/U/U_star325_ZA\|U-\*325-ZA]] | Ḥuduṯ | personal name, 'New Moon'; a spelling of U-DE-ZA Ḥudeṯ | 0.40 |
+| [[wiki/linear-a/words/U/U_DE_ZA\|U-DE-ZA]] | Ḥudeṯ | personal name, 'New Moon'; Ḥudeṯ of ʾArāyu on HT 122b | 0.50 |
 | [[wiki/linear-a/words/U/U_DI_RI_KI\|U-DI-RI-KI]] | u-dirik | and the way (u- 'and' with dirik 'way, path') | 0.40 |
 | [[wiki/linear-a/words/U/U_MI_NA_SI\|U-MI-NA-SI]] | Ummī-naśiʾ | My mother is chief/exalted (sentence name) | 0.55 |
 | [[wiki/linear-a/words/U/U_NA_RU_KA_NA_SI\|U-NA-RU-KA-NA-SI]] | wannā lū kanāsī | and behold, may my gathering \[take place\] (proposed precative lū) | 0.55 |
@@ -413,7 +413,7 @@ Every number on this page is computed from the data files.
 | [[wiki/linear-a/words/U/U_TI_NU\|U-TI-NU]] | -u-tī-n(u) | verbal ending: indicative -u + 2fs -tī + -n(u) 'us' | 0.40 |
 | [[wiki/linear-a/words/V/VIN_plus_RA\|VIN+RA]] | raqḥ | spiced wine (Hebrew yayin hāreqaḥ) | 0.35 |
 | [[wiki/linear-a/words/V/VIN_plus_TE\|VIN+TE]] | terûmā | contribution wine (VIN with TE) | 0.45 |
-| [[wiki/linear-a/words/V/VIR_plus_KA\|VIR+KA]] | VIR+KA | kāribū, intercessory priests (VIR with the KA complement) | 0.35 |
+| [[wiki/linear-a/words/V/VIR_plus_KA\|VIR+KA]] | kāhinū | priests (VIR with the KA complement) | 0.35 |
 | [[wiki/linear-a/words/W/WA\|WA]] | (logogram) | cloth (logogram, standing alone before a quantity) | 0.45 |
 | [[wiki/linear-a/words/Z/ZA_TI\|ZA-TI]] | zāt | this (f.sg. demonstrative) | 0.50 |
 | [[wiki/linear-a/words/Z/ZE\|ZE]] | zēru | seed-grain (agricultural category marker for planting stock allocations) | 0.40 |
@@ -424,7 +424,7 @@ Every number on this page is computed from the data files.
 
 ## SPECULATIVE
 
-417 entries.
+419 entries.
 
 | Word | Reading | Meaning | Score |
 |---|---|---|---|
@@ -461,7 +461,7 @@ Every number on this page is computed from the data files.
 | [[wiki/linear-a/words/star/star404_plus_A\|\*404+A]] | (logogram) | one-handled straight-sided cup (\*404VAS with A) | 0.30 |
 | [[wiki/linear-a/words/star/star405_plus\|\*405+Ω]] | (logogram) | two-handled tapering bucket (\*405VAS with Ω) | 0.30 |
 | [[wiki/linear-a/words/star/star406_VS\|\*406-VS]] | kās | cup, drinking vessel (\*406VAS without KE) | 0.35 |
-| [[wiki/linear-a/words/star/star407_plus_A\|\*407+A]] | (logogram) | two-handled boiling-pan (\*407VAS with A) | 0.35 |
+| [[wiki/linear-a/words/star/star407_plus_A\|\*407+A]] | ʾagānu | two-handled basin (\*407VAS with A) | 0.35 |
 | [[wiki/linear-a/words/star/star412_plus_E\|\*412+E]] | (logogram) | one-handled ewer of quarter size (\*412VAS with E) | 0.35 |
 | [[wiki/linear-a/words/star/star412_plus_F\|\*412+F]] | (logogram) | one-handled ewer of eighth size (\*412VAS with F) | 0.35 |
 | [[wiki/linear-a/words/star/star413_plus_SU\|\*413+SU]] | (logogram) | one-handled jug (\*413VAS with SU) | 0.30 |
@@ -666,7 +666,8 @@ Every number on this page is computed from the data files.
 | [[wiki/linear-a/words/O/O_RA2_DI_NE\|O-RA₂-DI-NE]] | ʾŌl-dīn | personal name, 'the Foremost is judge' (Ugaritic PN ảwldn) | 0.25 |
 | [[wiki/linear-a/words/O/O_TA_NI_ZA_SE\|O-TA-NI-ZA-SE]] | Utanizza-se | for the (men) of Itanos (gentilic with the terminative -SE) | 0.20 |
 | [[wiki/linear-a/words/O/O_TE_JA\|O-TE-JA]] | Ḫuteya | personal name, Hurrian Ḫutiya | 0.25 |
-| [[wiki/linear-a/words/O/OLE_plus_E\|OLE+E]] | ḥemʾat | ghee (OLE with E) | 0.35 |
+| [[wiki/linear-a/words/O/OLE_plus_A\|OLE+A]] | ḫalṣu | first-pressed oil (OLE with A) | 0.30 |
+| [[wiki/linear-a/words/O/OLE_plus_E\|OLE+E]] | ellu | pure oil (OLE with E) | 0.30 |
 | [[wiki/linear-a/words/O/OLE_plus_KI_plus_ME\|OLE+KI+ME]] | kīnu mesek | blended standard-grade olive oil (OLE+KI with ME) | 0.30 |
 | [[wiki/linear-a/words/O/OLE_plus_KI_plus_U\|OLE+KI+U]] | kīnu ʿuṣār | standard-grade pressed olive oil (OLE+KI with U) | 0.35 |
 | [[wiki/linear-a/words/O/OLE_plus_QE_plus_DI\|OLE+QE+DI]] |  | oil with flour and honey, a compound (A623) | 0.30 |
@@ -826,6 +827,7 @@ Every number on this page is computed from the data files.
 | [[wiki/linear-a/words/U/U_TA_I_SE\|U-TA-I-SE]] | ʿUtay-se | personal name: ʿUtay with the -SE suffix, a recipient of cyperus | 0.30 |
 | [[wiki/linear-a/words/U/U_TI\|U-TI]] | Utti | Utti (Hurrian personal name), stem utt- | 0.20 |
 | [[wiki/linear-a/words/V/VIN_plus_KA\|VIN+KA]] | ḫamr | fermenting wine, the new wine: VIN with KA set at it for ḫamr | 0.30 |
+| [[wiki/linear-a/words/V/VIN_plus_SA\|VIN+SA]] | šakār | intoxicating wine (VIN with SA) | 0.30 |
 | [[wiki/linear-a/words/V/VIN_plus_WA\|VIN+WA]] | wayn | wine (VIN with WA) | 0.35 |
 | [[wiki/linear-a/words/V/VINb_plus_WI\|VINb+WI]] | wīn | wine (VINb with WI) | 0.30 |
 | [[wiki/linear-a/words/W/WA_star362\|WA-\*362]] | waynu | wine, spelled out before the must on a Zakros wine tablet | 0.30 |

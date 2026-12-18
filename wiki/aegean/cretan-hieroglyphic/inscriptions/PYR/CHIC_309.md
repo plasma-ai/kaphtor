@@ -9,7 +9,7 @@ site: "Myrtos-Pyrgos"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-16T21:18:11Z
+updated: 2026-12-19T00:36:20Z
 ---
 
 # CHIC_309—Four-sided prism #309
@@ -56,7 +56,7 @@ updated: 2026-12-16T21:18:11Z
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/A_MI_SE_NU\|A-MI\*-SE\*-NU\*]] | `042-040-053-041` | Tier 1 (SPECULATIVE) | ʿAmisānu (personal name) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_RO_RE\|JA-RO\*-RE]] | `038-010-031` | Tier 0 (UNASSIGNED) | unassigned legend of twenty-five seals and sealings |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_RO_RE\|JA-RO\*-RE]] | `038-010-031` | Tier 1 (SPECULATIVE) | one who fears El (seal formula) |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/044\|&#91;044&#93;-Ṯ]] | `044-005` | Tier 0 (UNASSIGNED) | unassigned group of the seals and sealings, counted 40\[ on the Knossos bar CHIC_059 |
 
 ## External viewers and seal records

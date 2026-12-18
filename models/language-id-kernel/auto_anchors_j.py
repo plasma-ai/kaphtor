@@ -44,12 +44,15 @@ SUMERIAN_LEX = Path(
     )
 )
 CONSONANT_SERIES = ("D", "J", "K", "M", "N", "P", "Q", "R", "S", "T", "W", "Z")
+# Frequency-matched core 8 consonant series (freezes sparse {J, W, Q, Z} to prevent
+# uniform 12! markedness inflation when anchor lists omit rare series).
+COMMON8_SERIES = ("D", "K", "M", "N", "P", "R", "S", "T")
 Word = tuple[tuple[str, str], ...]
 
 # Pure English (+ German for TLA Egyptian) concept regexes applied identically to every dictionary's `meaning` field.
 CONCEPT_PATTERNS: dict[str, re.Pattern] = {
     "TOTAL": re.compile(r"\b(total|all|whole|entirety|sum|altogether|so much|so many|gesamt|summe|alle)\b", re.I),
-    "DEFICIT": re.compile(r"\b(deficit|owe|debt|missing|shortfall|lack|lacking|finished|complete|end|schuld|mangel|fehlbetrag)\b", re.I),
+    "DEFICIT": re.compile(r"\b(deficit|owe|owed|debt|missing|shortfall|lack|lacking|schuld|mangel|fehlbetrag)\b", re.I),
     "BOWL": re.compile(r"\b(bowl|basin|dish|cup|goblet|chalice|schale|becken|becher|napf)\b", re.I),
     "JAR": re.compile(r"\b(jar|pitcher|amphora|jug|flask|vessel|pot|urn|krug|gefäß|topf|flasche)\b", re.I),
     "WHEAT": re.compile(r"\b(wheat|emmer|grain|barley|corn|cereal|spelt|weizen|gerste|getreide|korn)\b", re.I),
@@ -58,6 +61,16 @@ CONCEPT_PATTERNS: dict[str, re.Pattern] = {
     "WOOL": re.compile(r"\b(wool|fleece|cloth|linen|garment|textile|fabric|weave|wolle|tuch|leinen|gewand)\b", re.I),
     "OIL": re.compile(r"\b(oil|olive|fat|unguent|salve|grease|anoint|öl|salbe|fett)\b", re.I),
     "WINE": re.compile(r"\b(wine|must|vineyard|grape|raisin|vine|wein|most|traube)\b", re.I),
+}
+
+# Hardened concept regexes adding a single ship-free merged VESSEL concept (BOWL ∪ JAR without nautical 'vessel')
+HARDENED_CONCEPT_PATTERNS: dict[str, re.Pattern] = {
+    **CONCEPT_PATTERNS,
+    "VESSEL": re.compile(
+        r"\b(bowl|basin|dish|cup|goblet|chalice|jar|pitcher|amphora|jug|flask|pot|urn|"
+        r"schale|becken|becher|napf|krug|gefäß|topf|flasche)\b",
+        re.I,
+    ),
 }
 
 # Zero-curation commodity-qualifier regexes for Kernel F ligature acrophony audit
@@ -96,7 +109,8 @@ LB_ANCHORS_EXT9: list[tuple[str, str]] = LB_ANCHORS + [
     ("E-RA-WO", "OIL"),
 ]
 
-# Linear A pre-linguistic anchors (signed baseline n=8: 6 shared with Kernel D plus PO-TO-KU-RO and KA-PA)
+# Linear A post-registration baseline (n=8: 6 shared with signed Kernel D plus PO-TO-KU-RO and KA-PA;
+# KA-PA has zero vessel pictograms and is quarantined from the hardened LA_VESSEL_CLEAN_* tiers below)
 LA_ANCHORS: list[tuple[str, str]] = [
     ("KU-RO", "TOTAL"),
     ("KI-RO", "DEFICIT"),
@@ -150,6 +164,23 @@ LA_DROPK_5: list[tuple[str, str]] = [
     ("DA-RO-PA", "JAR"),
     ("PA-RA", "WHEAT"),
     ("MA-RU", "WOOL"),
+]
+
+# Hardened replication tiers (2026-12-17):
+#   * Quarantine KA-PA (zero vessel pictograms; already excluded from clean tiers in Test D').
+#   * Collapse BOWL/JAR into a single ship-free VESSEL concept (eliminating bowl-vs-jar sub-typing
+#     and nautical 'vessel, ship' false positives).
+LB_VESSEL_EXT9: list[tuple[str, str]] = [
+    (w, "VESSEL" if c in ("BOWL", "JAR") else c) for w, c in LB_ANCHORS_EXT9
+]
+LA_VESSEL_CLEAN_8: list[tuple[str, str]] = [
+    (w, "VESSEL" if c in ("BOWL", "JAR") else c) for w, c in LA_DEDUP_9 if w != "KA-PA"
+]
+LA_VESSEL_CLEAN_7: list[tuple[str, str]] = [
+    (w, "VESSEL" if c in ("BOWL", "JAR") else c) for w, c in LA_DEDUP_9 if w not in ("KA-PA", "KA-DI")
+]
+LA_VESSEL_CLEAN_10: list[tuple[str, str]] = [
+    (w, "VESSEL" if c in ("BOWL", "JAR") else c) for w, c in LA_DEDUP_12 if w not in ("KA-PA", "KA-DI")
 ]
 
 
@@ -236,24 +267,37 @@ def extract_auto_synsets(
     max_per_concept: int | None = 40,
     patterns: dict[str, re.Pattern] | None = None,
     acrophone_only: bool = False,
+    unpooled_semitic: bool = False,
 ) -> tuple[dict[str, dict[str, list[Word]]], dict[str, dict[str, int]]]:
     """Automatically extract concept synsets from independent JSONL lexica with zero human selection."""
     pats = patterns or CONCEPT_PATTERNS
     greek_path = CONTACT_DIR / "greek_lexicon.jsonl"
     if not greek_path.is_file():
         greek_path = LSJ_GLOSSES
-    sources: dict[str, list[Path]] = {
-        "semitic": [
-            CONTACT_DIR / "akkadian_lexicon.jsonl",
-            CONTACT_DIR / "ugaritic_lexicon.jsonl",
-            CONTACT_DIR / "hebrew_lexicon.jsonl",
-        ],
-        "greek": [greek_path],
-        "sumerian": [SUMERIAN_LEX],
-        "anatolian": [CONTACT_DIR / "anatolian_lexicon.jsonl"],
-        "hurrian": [CONTACT_DIR / "hurrian_lexicon.jsonl"],
-        "egyptian": [CONTACT_DIR / "egyptian_lexicon.jsonl"],
-    }
+    if unpooled_semitic:
+        sources: dict[str, list[Path]] = {
+            "akkadian": [CONTACT_DIR / "akkadian_lexicon.jsonl"],
+            "ugaritic": [CONTACT_DIR / "ugaritic_lexicon.jsonl"],
+            "hebrew": [CONTACT_DIR / "hebrew_lexicon.jsonl"],
+            "greek": [greek_path],
+            "sumerian": [SUMERIAN_LEX],
+            "anatolian": [CONTACT_DIR / "anatolian_lexicon.jsonl"],
+            "hurrian": [CONTACT_DIR / "hurrian_lexicon.jsonl"],
+            "egyptian": [CONTACT_DIR / "egyptian_lexicon.jsonl"],
+        }
+    else:
+        sources = {
+            "semitic": [
+                CONTACT_DIR / "akkadian_lexicon.jsonl",
+                CONTACT_DIR / "ugaritic_lexicon.jsonl",
+                CONTACT_DIR / "hebrew_lexicon.jsonl",
+            ],
+            "greek": [greek_path],
+            "sumerian": [SUMERIAN_LEX],
+            "anatolian": [CONTACT_DIR / "anatolian_lexicon.jsonl"],
+            "hurrian": [CONTACT_DIR / "hurrian_lexicon.jsonl"],
+            "egyptian": [CONTACT_DIR / "egyptian_lexicon.jsonl"],
+        }
     # Keep only languages that have at least one present lexicon file
     active_sources = {
         lang: [p for p in paths if p.is_file()]
@@ -267,6 +311,7 @@ def extract_auto_synsets(
     }
 
     for lang, paths in active_sources.items():
+        render_lang = "semitic" if lang in ("akkadian", "ugaritic", "hebrew") else lang
         for p in paths:
             with p.open("r", encoding="utf-8") as fh:
                 for line in fh:
@@ -280,7 +325,7 @@ def extract_auto_synsets(
                     matched_concepts = [c for c, pat in pats.items() if pat.search(meaning)]
                     if not matched_concepts:
                         continue
-                    w = _word_to_cv_keys(rec, lang, tables, signs)
+                    w = _word_to_cv_keys(rec, render_lang, tables, signs)
                     if not w:
                         continue
                     key_w: Word = (w[0],) if acrophone_only else w
@@ -399,9 +444,9 @@ def run_battery(
 ) -> dict:
     parsed = [(tuple(a.keys(_normalize_doublet(w), sign_table)), c) for w, c in raw_anchors]
     first_c = next(iter(synsets))
-    langs = tuple(
-        l for l in ("semitic", "greek", "sumerian", "anatolian", "hurrian", "egyptian")
-        if l in synsets[first_c]
+    preferred = ("semitic", "akkadian", "ugaritic", "hebrew", "greek", "sumerian", "anatolian", "hurrian", "egyptian")
+    langs = tuple(l for l in preferred if l in synsets[first_c]) + tuple(
+        l for l in sorted(synsets[first_c]) if l not in preferred
     )
     rng = random.Random(seed)
     perms: list[dict[str, str]] = []
@@ -409,6 +454,13 @@ def run_battery(
         shuf = list(CONSONANT_SERIES)
         rng.shuffle(shuf)
         perms.append(dict(zip(CONSONANT_SERIES, shuf)))
+
+    rng8 = random.Random(seed)
+    perms8: list[dict[str, str]] = []
+    for _ in range(n_perm):
+        shuf8 = list(COMMON8_SERIES)
+        rng8.shuffle(shuf8)
+        perms8.append(dict(zip(COMMON8_SERIES, shuf8)))
 
     def _perm_word(w: Word, pm: dict[str, str]) -> Word:
         return tuple((pm.get(c, c), v) for c, v in w)
@@ -425,6 +477,17 @@ def run_battery(
         z = (obs - mu) / sd if sd > 0 else 0.0
         ge = sum(1 for x in nulls if x >= obs - 1e-12)
         p = (ge + 1) / (n_perm + 1)
+
+        nulls8 = [
+            score_anchors([(_perm_word(w, pm), c) for w, c in parsed], synsets, lang, beta=beta)
+            for pm in perms8
+        ]
+        mu8 = sum(nulls8) / len(nulls8)
+        sd8 = math.sqrt(sum((x - mu8) ** 2 for x in nulls8) / len(nulls8))
+        z8 = (obs - mu8) / sd8 if sd8 > 0 else 0.0
+        ge8 = sum(1 for x in nulls8 if x >= obs - 1e-12)
+        p8 = (ge8 + 1) / (n_perm + 1)
+
         c_res = exact_concept_shuffle(parsed, synsets, lang, beta=beta, n_mc=max(n_perm, 10000), seed=seed)
         res[lang] = {
             "ll": round(obs, 4),
@@ -432,6 +495,8 @@ def run_battery(
             "null_sd": round(sd, 4),
             "z_perm": round(z, 3),
             "p_perm": round(p, 5),
+            "z_perm_common8": round(z8, 3),
+            "p_perm_common8": round(p8, 5),
             **c_res,
         }
     ranked = sorted(res.items(), key=lambda kv: -kv[1]["ll"])
@@ -451,6 +516,8 @@ def main() -> int:
     ap.add_argument("--beta", type=float, default=6.0)
     ap.add_argument("--seed", type=int, default=20261123)
     ap.add_argument("--ligatures", action="store_true", help="Run zero-curation audit on Kernel F commodity ligatures")
+    ap.add_argument("--unpooled", action="store_true", help="Score Akkadian and Hebrew as separate single-language arms")
+    ap.add_argument("--hardened", action="store_true", help="Run hardened KA-PA-free, ship-free VESSEL-merged tiers")
     ap.add_argument("--json", action="store_true")
     args = ap.parse_args()
 
@@ -495,7 +562,60 @@ def main() -> int:
                 print(f"  {l:<12} LL={d['ll']:+8.3f}  null={d['null_mean']:+8.3f}±{d['null_sd']:.3f}  Z={d['z_perm']:+6.2f}  p={d['p_perm']:.5f}{c_str}")
         return 0
 
-    synsets, counts = extract_auto_synsets(tables, signs, max_per_concept=cap)
+    synsets, counts = extract_auto_synsets(
+        tables,
+        signs,
+        max_per_concept=cap,
+        patterns=HARDENED_CONCEPT_PATTERNS if args.hardened else CONCEPT_PATTERNS,
+        unpooled_semitic=args.unpooled or args.hardened,
+    )
+
+    if args.hardened:
+        cal_lb_v = run_battery(LB_VESSEL_EXT9, synsets, sign_table, n_perm=args.n_perm, seed=args.seed, beta=args.beta)
+        out_h: dict = {
+            "mode": "hardened_vessel_unpooled",
+            "cap": cap,
+            "beta": args.beta,
+            "n_perm": args.n_perm,
+            "seed": args.seed,
+            "synset_raw_counts": counts,
+            "calibration_linear_b_vessel_ext9": cal_lb_v,
+        }
+        if SIGNATURE.exists():
+            out_h["linear_a_vessel_clean_8"] = run_battery(
+                LA_VESSEL_CLEAN_8, synsets, sign_table, n_perm=args.n_perm, seed=args.seed, beta=args.beta
+            )
+            out_h["linear_a_vessel_clean_7"] = run_battery(
+                LA_VESSEL_CLEAN_7, synsets, sign_table, n_perm=args.n_perm, seed=args.seed, beta=args.beta
+            )
+            out_h["linear_a_vessel_clean_10"] = run_battery(
+                LA_VESSEL_CLEAN_10, synsets, sign_table, n_perm=args.n_perm, seed=args.seed, beta=args.beta
+            )
+        if args.json:
+            print(json.dumps(out_h, indent=2))
+            return 0
+        print(f"=== Kernel J (--hardened): KA-PA-Free, Ship-Free VESSEL, Unpooled Single-Language Audit (cap={cap}, n_perm={args.n_perm}) ===")
+        for label in (
+            "calibration_linear_b_vessel_ext9",
+            "linear_a_vessel_clean_8",
+            "linear_a_vessel_clean_7",
+            "linear_a_vessel_clean_10",
+        ):
+            if label not in out_h:
+                continue
+            b = out_h[label]
+            print(f"\n--- {label} (n={b['n_anchors']}, winner={b['winner']}, ΔLL={b['delta_ll']:+.3f}) ---")
+            for l, d in sorted(b["languages"].items(), key=lambda kv: -kv[1]["ll"]):
+                c_str = (
+                    f"  Z_concept={d['z_concept']:+6.2f} p_concept={d['p_concept']:.5f} (n={d['n_concept_perms']})"
+                    if d["p_concept"] is not None
+                    else ""
+                )
+                print(
+                    f"  {l:<12} LL={d['ll']:+8.3f}  p_perm={d['p_perm']:.5f}  "
+                    f"p_c8={d['p_perm_common8']:.5f}{c_str}"
+                )
+        return 0
 
     cal_lb = run_battery(LB_ANCHORS, synsets, sign_table, n_perm=args.n_perm, seed=args.seed, beta=args.beta)
     cal_lb_ext9 = run_battery(LB_ANCHORS_EXT9, synsets, sign_table, n_perm=args.n_perm, seed=args.seed, beta=args.beta)

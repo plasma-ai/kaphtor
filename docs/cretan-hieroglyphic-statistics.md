@@ -1,16 +1,16 @@
 ---
 name: docs/cretan-hieroglyphic-statistics
 title: "Cretan Hieroglyphic Statistical Evidence & Control Reference"
-desc: "Quantitative evidence ledger for Cretan Hieroglyphic (397 records (331 CHIC + 64 post-CHIC + 2 reference), 47 sign values (the coverage map gives 92.8% of Linear A tokens), 176 lexicon entries, 93 translations): phonotactic holdouts, Minoan 3-vowel triangle & imāla placebo controls, 7-family morphology benchmarks, pan-Cretan replication, seal combinatorial grammar, FMV graphic-replacement proofs, logo-syllabic dual-use & binary fraction laws, and hard empirical negative controls."
+desc: "Quantitative evidence ledger for Cretan Hieroglyphic (397 records (331 CHIC + 64 post-CHIC + 2 reference), 47 sign values (the coverage map gives 92.8% of Linear A tokens), 176 lexicon entries, 99 translations): phonotactic holdouts, Minoan 3-vowel triangle & imāla placebo controls, 7-family morphology benchmarks, pan-Cretan replication, seal combinatorial grammar, FMV graphic-replacement proofs, logo-syllabic dual-use & binary fraction laws, and hard empirical negative controls."
 tags: [docs, cretan-hieroglyphic, statistics, phonology, morphology, aegean]
 authors: "di Mino"
 created: 2026-12-05T22:12:00Z
-updated: 2026-12-17T16:27:14Z
+updated: 2026-12-19T00:36:19Z
 ---
 
 # Cretan Hieroglyphic Statistical Evidence & Control Reference
 
-> **Scope:** Living quantitative reference for Cretan Hieroglyphic (`CHIC` + post-CHIC, `397` records; `129` signs, `47` phonetic hypotheses (the coverage map gives `92.8%` of Linear A token mass); `176` lexicon entries; `93` tiered translations). Pairs directly with [[docs/cretan-hieroglyphic-guide|Cretan Hieroglyphic Guide]], [[data/linear-a/cretan-hieroglyphic/_index|data/linear-a/cretan-hieroglyphic/]], and [[models/cretan-hieroglyphic-kernel/README|models/cretan-hieroglyphic-kernel/]]. All `CH → Linear A` analyses enforce `merge_into_linear_a: false` and `promotion_allowed: false`.
+> **Scope:** Living quantitative reference for Cretan Hieroglyphic (`CHIC` + post-CHIC, `397` records; `129` signs, `47` phonetic hypotheses (the coverage map gives `92.8%` of Linear A token mass); `176` lexicon entries; `99` tiered translations). Pairs directly with [[docs/cretan-hieroglyphic-guide|Cretan Hieroglyphic Guide]], [[data/linear-a/cretan-hieroglyphic/_index|data/linear-a/cretan-hieroglyphic/]], and [[models/cretan-hieroglyphic-kernel/README|models/cretan-hieroglyphic-kernel/]]. All `CH → Linear A` analyses enforce `merge_into_linear_a: false` and `promotion_allowed: false`.
 
 ---
 

@@ -6357,7 +6357,7 @@
       "sign_sequences": [
         {
           "face": "a",
-          "sequence": "070-028-041 0",
+          "sequence": "070-028-041 {!} 0",
           "direction": "ring",
           "state": "signs",
           "reader_confidence": "high"

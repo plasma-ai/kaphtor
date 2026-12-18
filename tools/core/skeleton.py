@@ -70,7 +70,7 @@ SIGN_DECOMPOSITION: dict[str, SignDecomposition] = {
     "*86": ("n", "a"),     # /na/, speculative; the emphatic ṇ is an alternate (phonetics folds ṇ to n)
     "*324": ("ṯ", "a"),    # ṮA (voiceless interdental); SO is the alternate
     "*34": ("q", "i"),     # QI
-    "*325": ("b", "u"),    # BU (voiced labial)
+    "*325": ("d", "o"),    # DO (the d-series' open slot); BU is the alternate
     "*47": ("m", "o"),     # MO (glyph variant)
     "*28B": ("y", "i"),    # JI (semivowel)
     "*305": ("ḏ", "a"),    # PS *ḏ (voiced interdental) — synchronic /da/
@@ -86,7 +86,8 @@ SIGN_STATUS: dict[str, str] = {
     "PA3": "proposed", "JU": "proposed", "ZU": "proposed", "*306": "proposed",
     "*28B": "proposed", "*310": "proposed", "*301": "proposed",
     "*314": "proposed", "*21F": "proposed", "*118": "proposed", "*34": "proposed", "*305": "proposed",
-    "*86": "speculative", "*324": "speculative", "*325": "speculative", "*47": "speculative",
+    "*325": "proposed",
+    "*86": "speculative", "*324": "speculative", "*47": "speculative",
 }
 
 

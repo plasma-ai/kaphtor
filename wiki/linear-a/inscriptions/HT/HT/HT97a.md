@@ -79,13 +79,13 @@ Unicode (Linear A block):
 
 **SPECULATIVE**, incomplete (status: incomplete).
 
-> Pasture · the sanctuaries · intercessory priests 82; \*327 33; Ganuti 25; Phaistos 6; DI 4; the Plantation 4; Maʾdi 5; JU 15; KI 3; ZU\[ \]5; Tati 2; DE-\[·\] 3\[; \]A 5.
+> Pasture · the sanctuaries · priests 82; \*327 33; Ganuti 25; Phaistos 6; DI 4; the Plantation 4; Maʾdi 5; JU 15; KI 3; ZU\[ \]5; Tati 2; DE-\[·\] 3\[; \]A 5.
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
 | [[wiki/linear-a/words/K/KA_RU\|KA-RU]] | karru | pasture, meadow (estate heading) | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/star/star307_plus_star307\|\*307+\*307]] |  | the sanctuaries (\*307 doubled, A 638) | CANDIDATE | CANDIDATE (lexicon) |
-| [[wiki/linear-a/words/V/VIR_plus_KA\|VIR+KA]] | VIR+KA | kāribū, intercessory priests, 82 | CANDIDATE | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/V/VIR_plus_KA\|VIR+KA]] | kāhinū | priests, 82 | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/star/star327\|\*327]] |  | personnel-class logogram, 33 | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/K/KA_NU_TI\|KA-NU-TI]] | Ganuti | place name, 25 | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/P/PA_I_TO\|PA-I-TO]] | Paito | Phaistos, 6 | CONFIRMED | CONFIRMED (lexicon) |

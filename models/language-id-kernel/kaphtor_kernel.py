@@ -282,10 +282,19 @@ def cmd_run(n_perm_d: int = 10000, n_perm_ab: int = 200, n_perm_c: int = 1000, d
     res_b = _perm_margin_z(la_words, score_b, "semitic", n_perm=n_perm_ab, seed=pilot.SEED + 1)
     res_d = ad.run_battery(ad.LINEAR_A_ANCHORS_STRICT, tables, sign_table, signs, n_perm=n_perm_d, seed=pilot.SEED)
 
-    # Supporting Channel C: IO Za 2 strict
-    lex_c = lc.build_size_locked_lexicons(k_top=300, conv="plene")
-    ioza2_words = [a.keys(w, sign_table) for w in lc.IO_ZA_2_STRICT]
-    res_c = {arm: lc.perm_z_score(ioza2_words, vocab, n_perm=n_perm_c, seed=pilot.SEED) for arm, vocab in lex_c.items()}
+    # Supporting Channel C: IO Za 2 strict (size-locked inflected semi-Markov DP)
+    lms_c, bg_c, def_bg_c = lc.build_inflected_models(k_types=3000, conv="plene")
+    res_c = lc.eval_slice(
+        "IO_ZA_2_7",
+        lc.IO_ZA_2_STRICT,
+        lms_c,
+        bg_c,
+        def_bg_c,
+        sign_table,
+        n_perm=n_perm_c,
+        perm_mode="full12",
+        seed=pilot.SEED,
+    )
 
     z_primary = [res_a["z_perm"], res_b["z_perm"], res_d["languages"]["semitic"]["z_perm"]]
     z_joint = round(stouffer_z(z_primary), 3)
@@ -312,7 +321,10 @@ def cmd_run(n_perm_d: int = 10000, n_perm_ab: int = 200, n_perm_c: int = 1000, d
     print(f"  Kernel B (Kober Trios)  : winner={res_b['winner']}, M(Sem)={res_b['margin']:+.4f}, Z_perm={res_b['z_perm']:+.2f}, p={res_b['p_perm']:.5f}")
     print(f"  Kernel D (Anchors)      : winner={res_d['winner']}, LL(Sem)={res_d['languages']['semitic']['ll']:.3f}, Z_perm={res_d['languages']['semitic']['z_perm']:+.2f}, p={res_d['languages']['semitic']['p_perm']:.5f}")
     print(f"  Joint Stouffer Z (A+B+D): {z_joint:+.3f}")
-    print(f"  Kernel C (Supporting)   : IO Za 2 heb_lit Z_perm={res_c['hebrew_lit']['z_perm']:+.2f}, p={res_c['hebrew_lit']['p_perm']:.5f}")
+    print(
+        f"  Kernel C (Exploratory)  : IO Za 2 winner={res_c['winner']}, SemM={res_c['sem_margin_bits']:+.2f}b, "
+        f"pSemM={res_c['p_sem_margin']:.5f}, pMaxM={res_c['p_max_margin']:.5f}, pL1WO={res_c['p_l1wo_margin']:.5f}"
+    )
     return 0
 
 

@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/A
 desc: "Words whose first sign begins with A."
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-17T14:01:37Z
+updated: 2026-12-18T17:28:41Z
 ---
 
 # wiki/linear-a/words/A
@@ -271,6 +271,6 @@ updated: 2026-12-17T14:01:37Z
 
 [[wiki/linear-a/words/A/A_star301_KI_TA_A|A_star301_KI_TA_A]]: Unread (role only): personal name; 1 occurrence(s).
 
-[[wiki/linear-a/words/A/A_star325_ZA|A_star325_ZA]]: ʾabūs(a): the stall, storehouse. Lexicon, CANDIDATE (tier 2).
+[[wiki/linear-a/words/A/A_star325_ZA|A_star325_ZA]]: Ḥaduṯ: personal name, 'New Moon'; a spelling of U-DE-ZA Ḥudeṯ. Lexicon, CANDIDATE (tier 2).
 
 ***

@@ -1,11 +1,11 @@
 ---
 name: data/linear-a/cretan-hieroglyphic
 title: Cretan Hieroglyphic reference layer
-desc: "Cretan Hieroglyphic reference layer: 129 CHIC signs (G-series PUA map, no .ttf), 397 inscriptions (331 CHIC + 64 post-CHIC + Archanes + Arkalochori), 397-object physical-support/SNA table, 47 sign values of 60 signs tracked (92.8% LA token coverage), 176-entry lexicon, 93 translations, 66 CH–LA links (Del Freo 2023 tiered), 105-row CH–LA regional sign matrix (10 corpora), 96 syllabogram words, 56 Phaistos–CH–Egyptian bridges, FMV 2021 (98 signs), and 31 INSCRIBE 3D links; CC BY 4.0."
+desc: "Cretan Hieroglyphic reference layer: 129 CHIC signs (G-series PUA map, no .ttf), 397 inscriptions (331 CHIC + 64 post-CHIC + Archanes + Arkalochori), 397-object physical-support/SNA table, 47 sign values of 60 signs tracked (92.8% LA token coverage), 176-entry lexicon, 99 translations, 66 CH–LA links (Del Freo 2023 tiered), 105-row CH–LA regional sign matrix (10 corpora), 96 syllabogram words, 56 Phaistos–CH–Egyptian bridges, FMV 2021 (98 signs), and 31 INSCRIBE 3D links; CC BY 4.0."
 tags: [data, linear-a, cretan-hieroglyphic, aegean, epigraphy]
 license: CC BY 4.0
 created: 2026-12-01T00:34:57Z
-updated: 2026-12-17T16:27:14Z
+updated: 2026-12-19T00:36:18Z
 ---
 
 # Cretan Hieroglyphic reference layer
@@ -22,7 +22,7 @@ updated: 2026-12-17T16:27:14Z
 
 [[data/linear-a/cretan-hieroglyphic/cretan_hieroglyphic_inscriptions.json|cretan_hieroglyphic_inscriptions.json]]: Structured catalogue of 397 inscriptions (331 CHIC + 64 post-CHIC including the Petras archive and cemetery seals verified against `MoDIA 21`, Malia Sector Pi `MA_V_Yb_004`, Mt. Vrysinas prism, Mt. Juktas cushion seal, Katalimata Chamaizi vase, Knossos Bougada Metochi, and Palaikastro Seal 484 + Archanes formula and Arkalochori axe) with findspots, support classes, sign sequences, Jasink/Civitillo/Notti/Santamaría 2025 apparatus notes, and 4 public monitoring queue items.
 
-[[data/linear-a/cretan-hieroglyphic/cretan_hieroglyphic_lexicon.json|cretan_hieroglyphic_lexicon.json]]: Word-level Cretan Hieroglyphic lexicon modeled directly after Linear A `lexicon.json` (`176` entries: `1` tier 3 `PROBABLE`, `7` tier 2 `CANDIDATE`, `116` tier 1 `SPECULATIVE`, `52` tier 0 `UNASSIGNED` controls) with corpus attestations, `DULAT`/ANE primary-source cognates, Linear A parallels, and explicit symmetric multi-family rivals.
+[[data/linear-a/cretan-hieroglyphic/cretan_hieroglyphic_lexicon.json|cretan_hieroglyphic_lexicon.json]]: Word-level Cretan Hieroglyphic lexicon modeled directly after Linear A `lexicon.json` (`176` entries: `1` tier 3 `PROBABLE`, `7` tier 2 `CANDIDATE`, `128` tier 1 `SPECULATIVE`, `40` tier 0 `UNASSIGNED` controls) with corpus attestations, `DULAT`/ANE primary-source cognates, Linear A parallels, and explicit symmetric multi-family rivals.
 
 [[data/linear-a/cretan-hieroglyphic/cretan_hieroglyphic_missing_sound_values.json|cretan_hieroglyphic_missing_sound_values.json]]: Complete 52-value Linear A syllabary coverage map for Cretan Hieroglyphic (`16` core `44.1%` strict / `44.1%` coarse + `23` speculative = `39/52` values covering `92.8%` of Linear A token mass; `13` missing values = `11` polyvalency-underspecified `/e/`/`/o/`/homorganic slots + `2` core-3-vowel targets `wi, mu`), tracking full-syllabary hub stress-tests, 5-vowel and 3-vowel archiphonemic calibrations, Ventris consonant-skeleton grids, and hard-stone vs. soft-steatite seal stratigraphy.
 
@@ -34,7 +34,7 @@ updated: 2026-12-17T16:27:14Z
 
 [[data/linear-a/cretan-hieroglyphic/cretan_hieroglyphic_source_manifest.json|cretan_hieroglyphic_source_manifest.json]]: Source provenance manifest recording primary editions, secondary sign-list tables, the Woudhuizen (1997) Bee-Sign attribution correction, public bibliographic DOIs/locators (`51` registry entries), and source-blocked items.
 
-[[data/linear-a/cretan-hieroglyphic/cretan_hieroglyphic_translations.json|cretan_hieroglyphic_translations.json]]: Strictly tiered Cretan Hieroglyphic reading and translation ledger (`93` entries: `1` tier 3 `PROBABLE`, `10` tier 2 `CANDIDATE`, `82` tier 1 `SPECULATIVE`) using Linear A's ascending tier convention.
+[[data/linear-a/cretan-hieroglyphic/cretan_hieroglyphic_translations.json|cretan_hieroglyphic_translations.json]]: Strictly tiered Cretan Hieroglyphic reading and translation ledger (`99` entries: `1` tier 3 `PROBABLE`, `10` tier 2 `CANDIDATE`, `88` tier 1 `SPECULATIVE`) using Linear A's ascending tier convention.
 
 [[data/linear-a/cretan-hieroglyphic/cretan_regional_sign_matrix.json|cretan_regional_sign_matrix.json]]: Zero-redundancy `105`-row cross-regional CH↔LA sign-presence and media-stratigraphy matrix across `10` Cretan corpora (`5` CH + `5` LA), linking canonical foreign keys (`sign-registry.json`, `cretan_hieroglyphic_signs.json`, `cretan_hieroglyphic_ch_la_correspondences.json`) under Melchert's (2027, Table 2.4) 4-class local-repertoire taxonomy (`11` pan-Cretan anchors, `23` local adaptations, `32` regional/graphic-phonetic splits, `39` restricted) and Marazzi's (2027, §2.3 & Plate 3.VIII) synchronic ductus stratigraphy (`37/43` shared rows in synchronic coexistence).
 

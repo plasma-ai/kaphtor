@@ -15,22 +15,22 @@
     "compound": "a logogram or sign joined to others by a hyphen"
   },
   "stats": {
-    "listed": 88,
+    "listed": 86,
     "by_status": {
-      "component_read": 30,
+      "component_read": 28,
       "unread": 55,
       "value_on_file": 3
     },
     "by_kind": {
       "compound": 18,
-      "ligature": 19,
+      "ligature": 17,
       "logogram": 1,
       "sign": 30,
       "syllabogram": 19,
       "vessel": 1
     },
-    "occurrences": 130,
-    "hapax": 61,
+    "occurrences": 127,
+    "hapax": 60,
     "cross_site": 9
   },
   "excluded": {
@@ -401,27 +401,6 @@
       ],
       "cross_site": true,
       "note": "Already CONFIRMED /lu/ in sign_values.json (dedicatory particle lū on KN Zb 4); standalone HT 97a JU 1 and ZA 11a JU 1 remain open. No lexicon entry for standalone JU."
-    },
-    {
-      "sign": "OLE+A",
-      "kind": "ligature",
-      "status": "component_read",
-      "components": [
-        "OLE",
-        "A"
-      ],
-      "read_components": [
-        "OLE"
-      ],
-      "frequency": 2,
-      "attestations": [
-        "HT2"
-      ],
-      "sites": [
-        "Haghia Triada"
-      ],
-      "cross_site": false,
-      "note": ""
     },
     {
       "sign": "TWE",
@@ -1510,28 +1489,6 @@
       ],
       "cross_site": false,
       "note": ""
-    },
-    {
-      "sign": "VIN+SA",
-      "kind": "ligature",
-      "status": "component_read",
-      "components": [
-        "VIN",
-        "SA"
-      ],
-      "read_components": [
-        "VIN",
-        "SA"
-      ],
-      "frequency": 1,
-      "attestations": [
-        "HT131b"
-      ],
-      "sites": [
-        "Haghia Triada"
-      ],
-      "cross_site": false,
-      "note": "HT 131b: GORILA A 589 (VIN+SA), incorporated reversed-order counterpart of cross-site lexicon entry SA-VIN (A 522, HT 114b, ZA 15a)."
     },
     {
       "sign": "VIN-MI",

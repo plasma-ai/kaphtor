@@ -27,10 +27,10 @@ Every number on this page is computed from the data files.
 | Translations incomplete | 125 |
 | Corpus records | 1,719 |
 | Documents | 1,603 |
-| Lexicon entries | 800 |
+| Lexicon entries | 802 |
 | Resolved signs (syllabic + logogram) | 5 (2 + 3) |
 | Fraction values resolved | 3 |
-| Onomasticon entries | 396 |
+| Onomasticon entries | 398 |
 | Unread words listed | 350 |
 
 ## Intact corpus coverage
@@ -69,13 +69,13 @@ GORILA 1,427 and RILA-S1 107 documents are published to the end of 2023 (1,534 i
 | CONFIRMED | 4 | 19 |
 | PROBABLE | 3 | 79 |
 | CANDIDATE | 2 | 285 |
-| SPECULATIVE | 1 | 417 |
+| SPECULATIVE | 1 | 419 |
 
 ## Signs by status
 
 | Kind | Resolved | Proposed | Speculative | Conventional |
 |---|---|---|---|---|
-| syllabic | 2 | 16 | 11 | 58 |
+| syllabic | 2 | 17 | 10 | 58 |
 | logograms | 3 | 21 | 15 | 0 |
 | fractions | 3 | 11 | 3 | 0 |
 
@@ -83,7 +83,7 @@ GORILA 1,427 and RILA-S1 107 documents are published to the end of 2023 (1,534 i
 
 | Type | Entries |
 |---|---|
-| personal name | 263 |
+| personal name | 265 |
 | title | 52 |
 | theonym | 36 |
 | toponym | 29 |
@@ -94,8 +94,8 @@ GORILA 1,427 and RILA-S1 107 documents are published to the end of 2023 (1,534 i
 
 | Layer | Entries | Share |
 |---|---|---|
-| Semitic | 323 | 81.6% |
-| Hurrian | 38 | 9.6% |
+| Semitic | 325 | 81.7% |
+| Hurrian | 38 | 9.5% |
 | Egyptian | 11 | 2.8% |
 | Unread | 11 | 2.8% |
 | Aegean | 9 | 2.3% |
@@ -117,7 +117,7 @@ Sites with ten or more records; every site is in [[wiki/linear-a/by_site|by site
 
 | Site | Records | Documents | Translated (complete) | Lexicon words attested |
 |---|---|---|---|---|
-| Haghia Triada | 1,111 | 1,053 | 390 | 444 |
+| Haghia Triada | 1,111 | 1,053 | 390 | 446 |
 | Khania | 226 | 223 | 60 | 101 |
 | Phaistos | 66 | 48 | 16 | 51 |
 | Knossos | 57 | 51 | 21 | 66 |

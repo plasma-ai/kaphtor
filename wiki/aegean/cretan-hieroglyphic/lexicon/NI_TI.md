@@ -12,7 +12,7 @@ reading: "ni*-ti*"
 attestations: 1
 status: "UNASSIGNED"
 created: 2026-12-08T23:46:27Z
-updated: 2026-12-09T20:12:21Z
+updated: 2026-12-19T00:36:20Z
 ---
 
 # NI*-TI* (024-050)
@@ -44,6 +44,6 @@ updated: 2026-12-09T20:12:21Z
 
 ## Notes
 
-Face a2 of the Knossos medallion CHIC_043 (HM 1269; CHIC 1996, 95), after a₂\*-ro\*; a1 reads \[007\]-ro\*-\[006\]-ri\* &gt;?, face b na\*-ka-ka 'it was allotted' \*153 (wheat) 32.
+Face a2 of the Knossos medallion CHIC_043 (HM 1269; CHIC 1996, 95), after a₂\*-ro\*; a1 reads \[007\]-ro\*-qa\*-ri\* &gt;?, face b na\*-ka-ka 'it was allotted' \*153 (wheat) 32.
 
 <!-- END kaphtor:record -->

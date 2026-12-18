@@ -9,7 +9,7 @@ site: "Xida (Lyttos)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-19T00:36:20Z
 ---
 
 # CHIC_312—Four-sided prism #312
@@ -58,14 +58,14 @@ updated: 2026-12-07T22:45:49Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | gamma: 047-049-013 &gt;&lt; |
 | Words | JA-RO\*-RE, \[036\]-RU\*-RE, KA-TA\*-RA, \[076\]-RA |
-| Gloss | ja-ro\*-re \| \[036\]-ru\*-re \| Kothar (ka-ta\*-ra, Kaṯar-) \| \[076\]-ra |
+| Gloss | one who fears El (ja-ro\*-re, yarēʾ-ʾil) \| \[036\]-ru\*-re \| Kothar (ka-ta\*-ra, Kaṯar-) \| \[076\]-ra |
 | Notes | Four-sided dark green jasper prism from Xida (Lyttos), AM 1910.234 (CHIC 1996, 289); γ has ka-ta\*-ra, Kothar, with 013 in italics, as doubtful. Rival: Katara, a town of western Crete, written KA-TA-RE on the Khania tablet KH 41 and ka-ta-ra in Linear B. The Malia tablets CHIC_119 and CHIC_120 have ku-ta\*-ra (073-049-013), its -ta\*-ra upright; δ X \[076\]-ra recurs with -re as \[076\]-ra-re on δ of CHIC_304. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_RO_RE\|JA-RO\*-RE]] | `038-010-031` | Tier 0 (UNASSIGNED) | unassigned legend of twenty-five seals and sealings |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_RO_RE\|JA-RO\*-RE]] | `038-010-031` | Tier 1 (SPECULATIVE) | one who fears El (seal formula) |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/KA_TA_RA\|KA-TA\*-RA]] | `047-049-013` | Tier 1 (SPECULATIVE) | Kothar (divine name) |
 
 ## Source

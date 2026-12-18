@@ -1,11 +1,11 @@
 ---
 name: wiki/names/guide/map
 title: "Crete by find site"
-desc: "A map of Crete with the 402 dots of the names, one for each name at each of 26 find sites, coloured by language layer."
+desc: "A map of Crete with the 404 dots of the names, one for each name at each of 26 find sites, coloured by language layer."
 tags: ["names", "guide", "map"]
 kind: "ledger"
 created: 2026-11-12T00:18:21Z
-updated: 2026-12-08T05:01:05Z
+updated: 2026-12-18T17:42:18Z
 ---
 
 # Crete by find site
@@ -24,7 +24,7 @@ Each name stands where its inscriptions were found. A dot is one name at one sit
 
 | Site | Names | Layers | Kinds | Most attested |
 |---|---|---|---|---|
-| Haghia Triada | 233 | Semitic 188, Hurrian 22, Egyptian 7, Unread 7, Aegean 6, Sumerian 1, Indo-European 1, Anatolian 1 | personal names 159, titles 36, place names 19, divine names 9, gentilics 6, place names or gentilics 4 | [[wiki/names/semitic/names/SA_RA2\|SA-RA₂]], [[wiki/names/semitic/names/I_RA2\|I-RA₂]], [[wiki/names/semitic/names/KU_PA3_NU\|KU-PA₃-NU]], [[wiki/names/semitic/names/DI_NA_U\|DI-NA-U]], [[wiki/names/semitic/names/KA_PA\|KA-PA]], [[wiki/names/semitic/names/MA_DI\|MA-DI]], [[wiki/names/semitic/names/star306_TU\|\*306-TU]], [[wiki/names/semitic/names/A_SE\|A-SE]] and 225 more |
+| Haghia Triada | 234 | Semitic 189, Hurrian 22, Egyptian 7, Unread 7, Aegean 6, Sumerian 1, Indo-European 1, Anatolian 1 | personal names 160, titles 36, place names 19, divine names 9, gentilics 6, place names or gentilics 4 | [[wiki/names/semitic/names/SA_RA2\|SA-RA₂]], [[wiki/names/semitic/names/I_RA2\|I-RA₂]], [[wiki/names/semitic/names/KU_PA3_NU\|KU-PA₃-NU]], [[wiki/names/semitic/names/DI_NA_U\|DI-NA-U]], [[wiki/names/semitic/names/KA_PA\|KA-PA]], [[wiki/names/semitic/names/MA_DI\|MA-DI]], [[wiki/names/semitic/names/star306_TU\|\*306-TU]], [[wiki/names/semitic/names/A_SE\|A-SE]] and 226 more |
 | Zakros | 49 | Semitic 42, Egyptian 4, Aegean 2, Hurrian 1 | personal names 31, titles 7, divine names 6, gentilics 3, place names 2 | [[wiki/names/semitic/names/I_DA\|I-DA]], [[wiki/names/semitic/names/A_SE\|A-SE]], [[wiki/names/egyptian/names/PA_JA_RE\|PA-JA-RE]], [[wiki/names/semitic/names/star28B_NU_MA_RE\|\*28B-NU-MA-RE]], [[wiki/names/semitic/names/A_RI_NI_TA\|A-RI-NI-TA]], [[wiki/names/semitic/names/DA_I_PI_TA\|DA-I-PI-TA]], [[wiki/names/semitic/names/MA_KA_I_TA\|MA-KA-I-TA]], [[wiki/names/semitic/names/SI_TE\|SI-TE]] and 41 more |
 | Khania | 24 | Semitic 18, Hurrian 5, Aegean 1 | personal names 16, place names 3, titles 3, gentilics 1, divine names 1 | [[wiki/names/semitic/names/A_KI_DA_RO\|A-KI-DA-RO]], [[wiki/names/semitic/names/PI_SA\|PI-SA]], [[wiki/names/semitic/names/A_DA_star21F_RI\|A-DA-\*21F-RI]], [[wiki/names/semitic/names/A_DA_KI_SI_KA\|A-DA-KI-SI-KA]], [[wiki/names/hurrian/names/A_KI_PI_E_TE\|A-KI-PI-E-TE]], [[wiki/names/semitic/names/A_MA_JA\|A-MA-JA]], [[wiki/names/semitic/names/A_RA_U_DA\|A-RA-U-DA]], [[wiki/names/semitic/names/A_SI_KI_RA\|A-SI-KI-RA]] and 16 more |
 | Palaikastro | 18 | Semitic 12, Hurrian 4, Unread 1, Indo-European 1 | personal names 13, divine names 3, titles 1, place names 1 | [[wiki/names/semitic/names/I_DA\|I-DA]], [[wiki/names/semitic/names/JA_DI_KI_TE_TE\|JA-DI-KI-TE-TE]], [[wiki/names/semitic/names/JA_JA\|JA-JA]], [[wiki/names/semitic/names/MA_KA_I_TA\|MA-KA-I-TA]], [[wiki/names/semitic/names/A_DI_KI_TE_TE\|A-DI-KI-TE-TE]], [[wiki/names/semitic/names/A_DU_ZA\|A-DU-ZA]], [[wiki/names/semitic/names/A_KO_A_NE\|A-KO-A-NE]], [[wiki/names/semitic/names/A_PA3_DI\|A-PA₃-DI]] and 10 more |
@@ -33,7 +33,7 @@ Each name stands where its inscriptions were found. A dot is one name at one sit
 | Arkhanes | 8 | Semitic 8 | personal names 5, titles 2, gentilics 1 | [[wiki/names/semitic/names/TE_RI\|TE-RI]], [[wiki/names/semitic/names/A_DA_RO\|A-DA-RO]], [[wiki/names/semitic/names/A_DU_NI_TA_NA\|A-DU-NI-TA-NA]], [[wiki/names/semitic/names/A_KI_RO\|A-KI-RO]], [[wiki/names/semitic/names/A_SI_DA_TO_I\|A-SI-DA-TO-I]], [[wiki/names/semitic/names/DA_NA_TU\|DA-NA-TU]], [[wiki/names/semitic/names/KI_NU\|KI-NU]], [[wiki/names/semitic/names/ZU_star301_SE_DE_star21F_star118\|ZU-\*301-SE-DE-\*21F-\*118]] |
 | Syme | 7 | Semitic 7 | divine names 4, personal names 1, place names 1, titles 1 | [[wiki/names/semitic/names/A_JA\|A-JA]], [[wiki/names/semitic/names/JA_JA\|JA-JA]], [[wiki/names/semitic/names/DA_SE_RA_TE\|DA-SE-RA-TE]], [[wiki/names/semitic/names/I_DA_MI\|I-DA-MI]], [[wiki/names/semitic/names/JA_I_NWA_RO\|JA-I-NWA-RO]], [[wiki/names/semitic/names/JA_SU_MA_TU\|JA-SU-MA-TU]], [[wiki/names/semitic/names/PA3_NI_WI\|PA₃-NI-WI]] |
 | Malia | 5 | Semitic 5 | personal names 5 | [[wiki/names/semitic/names/QE_DE_MI_NU\|QE-DE-MI-NU]], [[wiki/names/semitic/names/A_SA_DA_KA\|A-SA-DA-KA]], [[wiki/names/semitic/names/I_DU_WI\|I-DU-WI]], [[wiki/names/semitic/names/JA_KU\|JA-KU]], [[wiki/names/semitic/names/JA_MA_U_TI\|JA-MA-U-TI]] |
-| Petras | 4 | Semitic 4 | divine names 2, personal names 2 | [[wiki/names/semitic/names/A_JA\|A-JA]], [[wiki/names/semitic/names/A_RI_PA\|A-RI-PA]], [[wiki/names/semitic/names/JA_WA_PI\|JA-WA-PI]], [[wiki/names/semitic/names/TA_NA_MA_JE\|TA-NA-MA-JE]] |
+| Petras | 5 | Semitic 5 | personal names 3, divine names 2 | [[wiki/names/semitic/names/A_JA\|A-JA]], [[wiki/names/semitic/names/A_star325_ZA\|A-\*325-ZA]], [[wiki/names/semitic/names/A_RI_PA\|A-RI-PA]], [[wiki/names/semitic/names/JA_WA_PI\|JA-WA-PI]], [[wiki/names/semitic/names/TA_NA_MA_JE\|TA-NA-MA-JE]] |
 | Iouktas (approx.) | 3 | Semitic 2, Hurrian 1 | divine names 3 | [[wiki/names/semitic/names/I_NA_TA_I_ZU_DI_SI_KA\|I-NA-TA-I-ZU-DI-SI-KA]], [[wiki/names/semitic/names/JA_DI_KI_TU\|JA-DI-KI-TU]], [[wiki/names/hurrian/names/JA_TI_star321\|JA-TI-\*321]] |
 | Kophinas | 3 | Semitic 3 | place names 1, personal names 1, divine names 1 | [[wiki/names/semitic/names/I_DA_A\|I-DA-A]], [[wiki/names/semitic/names/TO_MA_RO\|TO-MA-RO]], [[wiki/names/semitic/names/TU_RU_SA\|TU-RU-SA]] |
 | Platanos (approx.) | 2 | Semitic 2 | personal names 2 | [[wiki/names/semitic/names/U_QE_TI\|U-QE-TI]], [[wiki/names/semitic/names/WI_TE_JA_MU\|WI-TE-JA-MU]] |

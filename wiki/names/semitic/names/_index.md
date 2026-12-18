@@ -3,7 +3,7 @@ name: wiki/names/semitic/names
 title: "Semitic names"
 desc: "The Semitic names, one page each."
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-14T18:44:49Z
+updated: 2026-12-18T17:42:19Z
 ---
 
 # Semitic names
@@ -111,6 +111,8 @@ updated: 2026-12-14T18:44:49Z
 [[wiki/names/semitic/names/A_WA_PI|A_WA_PI]]: ʾAwpiʿ: personal name, 'he shone forth' (causative of w-p-ʿ 'be brilliant'). Semitic, SPECULATIVE.
 
 [[wiki/names/semitic/names/A_ZU_RA|A_ZU_RA]]: ʾAṯirat: Athirat (divine name: the Goddess). Semitic, CANDIDATE.
+
+[[wiki/names/semitic/names/A_star325_ZA|A_star325_ZA]]: Ḥaduṯ: personal name, 'New Moon'; a spelling of U-DE-ZA Ḥudeṯ. Semitic, CANDIDATE.
 
 [[wiki/names/semitic/names/DA_DU_MI_NE|DA_DU_MI_NE]]: dādu-Mīnō: Beloved of Minos (theophoric PN). Semitic, SPECULATIVE.
 
@@ -603,6 +605,8 @@ updated: 2026-12-14T18:44:49Z
 [[wiki/names/semitic/names/U_TA2|U_TA2]]: ʿŪta: personal name, 'Help', heading the fig (NI) entry on HT 103. Semitic, CANDIDATE.
 
 [[wiki/names/semitic/names/U_TA_I_SE|U_TA_I_SE]]: ʿUtay-se: personal name: ʿUtay with the -SE suffix, a recipient of cyperus. Semitic, SPECULATIVE.
+
+[[wiki/names/semitic/names/U_star325_ZA|U_star325_ZA]]: Ḥuduṯ: personal name, 'New Moon'; a spelling of U-DE-ZA Ḥudeṯ. Semitic, CANDIDATE.
 
 [[wiki/names/semitic/names/WA_DI_NI|WA_DI_NI]]: Waḏnī: personal name, as Ugaritic wḏny. Semitic, SPECULATIVE.
 

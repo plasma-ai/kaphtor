@@ -9,7 +9,7 @@ site: "Crete (exact provenance unrecorded)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-10T16:50:26Z
+updated: 2026-12-19T00:36:20Z
 ---
 
 # CHIC_254—Three-sided prism #254
@@ -54,7 +54,7 @@ updated: 2026-12-10T16:50:26Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/RO_RE\|RO\*-RE]] | `010-031` | Tier 0 (UNASSIGNED) | unassigned group on face α of the three-sided prism CHIC_254 |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/RO_RE\|RO\*-RE]] | `010-031` | Tier 1 (SPECULATIVE) | one who fears El (seal formula, with 038 restored) |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/044\|&#91;044&#93;-Ṯ]] | `044-005` | Tier 0 (UNASSIGNED) | unassigned group of the seals and sealings, counted 40\[ on the Knossos bar CHIC_059 |
 
 ## Apparatus

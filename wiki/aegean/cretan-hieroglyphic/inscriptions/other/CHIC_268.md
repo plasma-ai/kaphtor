@@ -9,7 +9,7 @@ site: "Lakonia (Crete)"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-19T00:36:20Z
 ---
 
 # CHIC_268—Three-sided prism #268
@@ -58,14 +58,14 @@ updated: 2026-12-13T14:34:21Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: 044-005 \| beta: 038-010 \| gamma: 006-070 &gt;&lt; |
 | Words | \[044\]-Ṯ, JA-RO\*, QA\*-NA\* |
-| Gloss | \[044\]-ṯ \| ja-ro\* \| reed (qa\*-na\*, qan-) |
+| Gloss | \[044\]-ṯ \| God-fearing (ja-ro\*, yārēʾ) \| reed (qa\*-na\*, qan-) |
 | Notes | Three-sided prism of green jasper from Lakonia (HM/Coll. G. 3580; CHIC 1996, 261). Read the other way, γ gives na\*-qa\*; the Kritsa prism CHIC_246 reads qa\*-nu\* beside the same 044-005, and the Malia medallion CHIC_081 has 028-070 in the same frame. 006 = qa is still to be tested against the groups with 062 and 033. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_RO\|JA-RO\*]] | `038-010` | Tier 0 (UNASSIGNED) | unassigned legend of fourteen seals |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_RO\|JA-RO\*]] | `038-010` | Tier 1 (SPECULATIVE) | God-fearing, reverent (seal formula) |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/QA_NA\|QA\*-NA\*]] | `006-070` | Tier 1 (SPECULATIVE) | reed, cane |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/044\|&#91;044&#93;-Ṯ]] | `044-005` | Tier 0 (UNASSIGNED) | unassigned group of the seals and sealings, counted 40\[ on the Knossos bar CHIC_059 |
 

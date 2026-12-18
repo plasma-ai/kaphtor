@@ -3,7 +3,7 @@ name: models/language-id-kernel/runs
 title: runs
 desc: Timestamped JSON ledgers of the signed Linear A multi-test run, Test C and D stress-test ablations, Tests I, J, K, and L runs, and exploratory sensitivity expansions (Test D′, Tests F′/F″, and Luwian steelman).
 created: 2026-11-22T00:00:00Z
-updated: 2026-12-08T17:38:19Z
+updated: 2026-12-18T11:00:00Z
 ---
 
 # runs
@@ -11,6 +11,8 @@ updated: 2026-12-08T17:38:19Z
 [[models/language-id-kernel/_index|..]]
 
 [[models/language-id-kernel/runs/auto-anchors-j-2026-11-23.json|auto-anchors-j-2026-11-23.json]]: ...
+
+[[models/language-id-kernel/runs/auto-anchors-j-hardened-2026-12-17.json|auto-anchors-j-hardened-2026-12-17.json]]: ...
 
 [[models/language-id-kernel/runs/auto-anchors-j-standalone-2026-11-23.json|auto-anchors-j-standalone-2026-11-23.json]]: ...
 
@@ -23,6 +25,8 @@ updated: 2026-12-08T17:38:19Z
 [[models/language-id-kernel/runs/kernel-f-sensitivity-2026-12-08.json|kernel-f-sensitivity-2026-12-08.json]]: ...
 
 [[models/language-id-kernel/runs/kernels-kl-2026-11-24.json|kernels-kl-2026-11-24.json]]: ...
+
+[[models/language-id-kernel/runs/liturgy-c-2026-12-18.json|liturgy-c-2026-12-18.json]]: ...
 
 [[models/language-id-kernel/runs/luwian-steelman-sensitivity-2026-11-30.json|luwian-steelman-sensitivity-2026-11-30.json]]: ...
 

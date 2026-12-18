@@ -9,7 +9,7 @@ site: "Adromili"
 period: "Géom."
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-11T18:10:16Z
+updated: 2026-12-19T00:36:20Z
 ---
 
 # CHIC_293—Four-sided prism #293
@@ -59,7 +59,7 @@ updated: 2026-12-11T18:10:16Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: 077-038 &gt;&lt; |
 | Words | RU-JA, JA-RO\*-RE, A-MA-TA₂\*, \[044\]-TA\* |
-| Gloss | Ruya (ru-ja, PN) \| ja-ro\*-re \| a-ma-ta₂\* 'maidservant' (ʾamat; Linear A A-MI-TA) \| \[044\]-ta\* |
+| Gloss | Ruya (ru-ja, PN) \| one who fears El (ja-ro\*-re, yarēʾ-ʾil) \| a-ma-ta₂\* 'maidservant' (ʾamat; Linear A A-MI-TA) \| \[044\]-ta\* |
 | Notes | Four-sided green jasper prism from Adromili (HM 1694; CHIC 1996, 277); on γ CHIC notes that the cross after the decorative motif is not initial. CHIC prints the 077 of α in italics, as doubtful; read as printed, ru-ja is the Linear A name RU-JA of the Knossos roundel KN Wc 26. |
 
 ## Lexicon entries attested
@@ -67,7 +67,7 @@ updated: 2026-12-11T18:10:16Z
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/A_MA_TA\|A-MA-TA₂\*]] | `042-054-061` | Tier 1 (SPECULATIVE) | maidservant, handmaid (plural where counted in bulk) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_RO_RE\|JA-RO\*-RE]] | `038-010-031` | Tier 0 (UNASSIGNED) | unassigned legend of twenty-five seals and sealings |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_RO_RE\|JA-RO\*-RE]] | `038-010-031` | Tier 1 (SPECULATIVE) | one who fears El (seal formula) |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/RU_JA\|RU-JA]] | `077-038` | Tier 1 (SPECULATIVE) | Ruya (personal name) |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | unassigned group of the seals and the Knossos accounts; on the bar CHIC_056 it stands beside each amount at about a tenth of it |
 

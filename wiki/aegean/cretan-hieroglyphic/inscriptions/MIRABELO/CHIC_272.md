@@ -9,7 +9,7 @@ site: "Mirabello"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-12T16:14:37Z
+updated: 2026-12-19T00:36:20Z
 ---
 
 # CHIC_272—Seal #272
@@ -57,7 +57,7 @@ updated: 2026-12-12T16:14:37Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: X 038-010-031 \| beta: 036-092-031 &gt;? \| gamma: X 068-010-011-020 &gt;&lt; |
 | Words | JA-RO\*-RE, \[036\]-RU\*-RE, \*28B-RO\*-SI\*-PI\* |
-| Gloss | X ja-ro\*-re \| \[036\]-ru\*-re \| X Rašap (\*28b-ro\*-si\*-pi\*, Iršip) |
+| Gloss | X one who fears El (ja-ro\*-re, yarēʾ-ʾil) \| \[036\]-ru\*-re \| X Rašap (\*28b-ro\*-si\*-pi\*, Iršip) |
 | Notes | Three-sided green jasper prism from Mirabello (CdM N 3444; CMS IX, 21 D; CHIC 1996, 263), with the common seal legends ja-ro\*-re on α and \[036\]-ru\*-re on β. On γ the cross between 068 and 020 leaves the direction open; the god's name is read in CHIC's order, \*28b giving the vowel before r-š-p of ʿAbdi-Iršappa. CHIC prints 068 in italics, as doubtful; ro\*-si\*-pi\* gives r-š-p without it. |
 
 ## Lexicon entries attested
@@ -65,7 +65,7 @@ updated: 2026-12-12T16:14:37Z
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/28B_RO_SI_PI\|\*28B-RO\*-SI\*-PI\*]] | `068-010-011-020` | Tier 1 (SPECULATIVE) | Rašap (divine name) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_RO_RE\|JA-RO\*-RE]] | `038-010-031` | Tier 0 (UNASSIGNED) | unassigned legend of twenty-five seals and sealings |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_RO_RE\|JA-RO\*-RE]] | `038-010-031` | Tier 1 (SPECULATIVE) | one who fears El (seal formula) |
 
 ## Apparatus
 

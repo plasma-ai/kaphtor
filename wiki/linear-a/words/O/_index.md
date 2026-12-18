@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/O
 desc: "Words whose first sign begins with O."
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T13:51:10Z
+updated: 2026-12-19T00:36:22Z
 ---
 
 # wiki/linear-a/words/O
@@ -13,11 +13,11 @@ updated: 2026-12-08T13:51:10Z
 
 [[wiki/linear-a/words/O/OLE|OLE]]: šamnu 'oil, olive oil'. Lexicon, PROBABLE (tier 3).
 
-[[wiki/linear-a/words/O/OLE_plus_A|OLE_plus_A]]: Unread sign (ligature, component read); 2 occurrence(s).
+[[wiki/linear-a/words/O/OLE_plus_A|OLE_plus_A]]: ḫalṣu: first-pressed oil (OLE with A). Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/O/OLE_plus_DI|OLE_plus_DI]]: dišpu: honeyed oil (DI for dišpu 'honey'). Lexicon, CANDIDATE (tier 2).
 
-[[wiki/linear-a/words/O/OLE_plus_E|OLE_plus_E]]: ḥemʾat: ghee (OLE with E). Lexicon, SPECULATIVE (tier 1).
+[[wiki/linear-a/words/O/OLE_plus_E|OLE_plus_E]]: ellu: pure oil (OLE with E). Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/O/OLE_plus_KI|OLE_plus_KI]]: kīnu: genuine, standard-grade oil (kīnu). Lexicon, CANDIDATE (tier 2).
 

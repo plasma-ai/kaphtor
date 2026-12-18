@@ -24,10 +24,10 @@
     "auto"
   ],
   "stats": {
-    "total": 396,
+    "total": 398,
     "by_type": {
       "gentilic": 12,
-      "personal_name": 263,
+      "personal_name": 265,
       "theonym": 36,
       "title": 52,
       "toponym": 29,
@@ -39,7 +39,7 @@
       "egyptian": 11,
       "hurrian": 38,
       "indo_european": 2,
-      "semitic": 323,
+      "semitic": 325,
       "sumerian": 1,
       "unknown": {
         "total": 11,
@@ -54,16 +54,16 @@
       "Egyptian": 11,
       "Hurro-Urartian": 38,
       "Indo-European": 3,
-      "Semitic": 323,
+      "Semitic": 325,
       "Sumerian": 1,
       "unassigned": 20
     },
     "by_provenance": {
-      "manual": 396
+      "manual": 398
     },
-    "manual_count": 396,
+    "manual_count": 398,
     "auto_count": 0,
-    "total_entries": 396
+    "total_entries": 398
   },
   "entries": [
     {
@@ -797,6 +797,42 @@
       "bucket": "onomastic",
       "weak_cognates": [],
       "note": "Šū-nūraya 'He is light', as Ebla su-nu-ri₂ šū-nūrī (Pagan 1998, row 4282) and Ugaritic nu-ri-ia (DULAT 634); on the same palimpsest as *301-U-RA naura. Rival: mənōrāya 'lampstand (man)'."
+    },
+    {
+      "token": "A-*325-ZA",
+      "normalized": "a325za",
+      "type": "personal_name",
+      "type_confidence": "CANDIDATE",
+      "affiliation": "semitic",
+      "language_family": "Semitic",
+      "affiliation_confidence": "CANDIDATE",
+      "affiliation_evidence": "lexicon_reading",
+      "contact_ref": null,
+      "lexicon_ref": "A-*325-ZA",
+      "reading": "Ḥaduṯ",
+      "meaning": "personal name, 'New Moon'; a spelling of U-DE-ZA Ḥudeṯ",
+      "frequency": 1,
+      "attestations": [
+        "PE2"
+      ],
+      "sites": [
+        "Petras"
+      ],
+      "cross_site": false,
+      "genre_supports": {
+        "Tablet": 1
+      },
+      "position_summary": {
+        "follows": {
+          "fraction": 1
+        },
+        "heads_document": 0
+      },
+      "co_occurring_known": [],
+      "provenance": "manual",
+      "bucket": "onomastic",
+      "weak_cognates": [],
+      "note": "PE 2 A-*325-ZA ¼, in a list of fractions beside A-RI-PA ¼ and QA-QA-DA ½. Ḥaduṯ 'New Moon', with *325 read do: the name spelled A-DU-ZA on PK 1 and U-DE-ZA Ḥudeṯ on HT 122a; Ugarit ḥdṯ, syll. ḫu-da-ši (DULAT 351). Rival: with *325 = bu, ʾabūs(a) 'the stall, storehouse' (CAD A/1 92), a unit, not a name."
     },
     {
       "token": "A-DA-*21F-RI",
@@ -17588,6 +17624,62 @@
         }
       ],
       "note": ""
+    },
+    {
+      "token": "U-*325-ZA",
+      "normalized": "u325za",
+      "type": "personal_name",
+      "type_confidence": "CANDIDATE",
+      "affiliation": "semitic",
+      "language_family": "Semitic",
+      "affiliation_confidence": "CANDIDATE",
+      "affiliation_evidence": "lexicon_reading",
+      "contact_ref": null,
+      "lexicon_ref": "U-*325-ZA",
+      "reading": "Ḥuduṯ",
+      "meaning": "personal name, 'New Moon'; a spelling of U-DE-ZA Ḥudeṯ",
+      "frequency": 3,
+      "attestations": [
+        "HT10a",
+        "HT85a"
+      ],
+      "sites": [
+        "Haghia Triada"
+      ],
+      "cross_site": false,
+      "genre_supports": {
+        "Tablet": 2
+      },
+      "position_summary": {
+        "follows": {
+          "numeral": 3
+        },
+        "heads_document": 0
+      },
+      "co_occurring_known": [
+        {
+          "word": "KU-NI-SU",
+          "reading": "kunīšu",
+          "meaning": "emmer (Akkadian loan)",
+          "category": "commodity"
+        },
+        {
+          "word": "*301",
+          "reading": "nawā",
+          "meaning": "abode, encampment: the pastoral camp as a unit of people, counted and supplied; perhaps the peak sanctuary shrines",
+          "category": "personnel"
+        },
+        {
+          "word": "VIR+[?]",
+          "reading": "(logogram)",
+          "meaning": "men, a counted personnel class (the person sign with an unnamed element)",
+          "category": "personnel"
+        }
+      ],
+      "provenance": "manual",
+      "bucket": "onomastic",
+      "weak_cognates": [],
+      "note": "HT 85a .3 U-*325-ZA 6, directly before DA-SI-*118, where HT 122a, by the same hand, has U-DE-ZA (Montecchi 2010, 22); HT 10a U-*325-ZA 4 and U-*325-ZA 14 in the KU-NI-SU list (GORILA I 20–21). Ḥuduṯ 'New Moon', with *325 read do; Ugarit ḥdṯ, syll. ḫu-da-ši (DULAT 351). Rival: with *325 = bu, ʾubūs(a) 'the stall, storehouse' (CAD A/1 92), a unit, not a name."
     },
     {
       "token": "U-DE-ZA",

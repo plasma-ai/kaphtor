@@ -5,7 +5,7 @@ desc: "Every name in one table: reading, layer, kind, root, standing and documen
 tags: ["names", "ledger"]
 kind: "ledger"
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-13T18:49:28Z
+updated: 2026-12-18T17:42:18Z
 ---
 
 # Ledger
@@ -77,6 +77,7 @@ updated: 2026-12-13T18:49:28Z
 | [[wiki/names/semitic/names/A_TU_RI_SI_TI\|A-TU-RI-SI-TI]] | ha-Turisīt: the Tylissian (f.): provenance label on a jar | Semitic gentilic | [[wiki/names/semitic/roots/ha\|ha-]] + [[wiki/names/semitic/roots/turis\|Turis-]] | CANDIDATE | 1 |
 | [[wiki/names/semitic/names/A_WA_PI\|A-WA-PI]] | ʾAwpiʿ: personal name, 'he shone forth' (causative of w-p-ʿ 'be brilliant') | Semitic personal name | [[wiki/names/semitic/roots/w-p-ayin\|w-p-ʿ]] | SPECULATIVE | 1 |
 | [[wiki/names/semitic/names/A_ZU_RA\|A-ZU-RA]] | ʾAṯirat: Athirat (divine name: the Goddess) | Semitic divine name | [[wiki/names/semitic/roots/alef-th-r-holy-place\|ʾ-ṯ-r 'holy place']] | CANDIDATE | 1 |
+| [[wiki/names/semitic/names/A_star325_ZA\|A-\*325-ZA]] | Ḥaduṯ: personal name, 'New Moon'; a spelling of U-DE-ZA Ḥudeṯ | Semitic personal name | [[wiki/names/semitic/roots/hh-d-th\|ḥ-d-ṯ]] | CANDIDATE | 1 |
 | [[wiki/names/semitic/names/DA_DU_MI_NE\|DA-DU-MI-NE]] | dādu-Mīnō: Beloved of Minos (theophoric PN) | Semitic personal name | [[wiki/names/semitic/roots/d-w-d\|d-w-d]] + [[wiki/names/semitic/roots/m-n-n\|m-n-n]] | SPECULATIVE | 1 |
 | [[wiki/names/semitic/names/DA_I_PI_TA\|DA-I-PI-TA]] | Ṭayyibat: Good (f.) (personal name) | Semitic personal name | [[wiki/names/semitic/roots/tt-y-b\|ṭ-y-b]] | SPECULATIVE | 2 |
 | [[wiki/names/semitic/names/DA_KI_TI\|DA-KI-TI]] | Daqqiti: of Daqqitu, the goddess to whom the incense is offered | Semitic divine name | [[wiki/names/semitic/roots/d-q-q\|d-q-q]] | SPECULATIVE | 1 |
@@ -381,6 +382,7 @@ updated: 2026-12-13T18:49:28Z
 | [[wiki/names/semitic/names/U_TA2\|U-TA₂]] | ʿŪta: personal name, 'Help', heading the fig (NI) entry on HT 103 | Semitic personal name | [[wiki/names/semitic/roots/ayin-w-t\|ʿ-w-t]] | CANDIDATE | 1 |
 | [[wiki/names/semitic/names/U_TA_I_SE\|U-TA-I-SE]] | ʿUtay-se: personal name: ʿUtay with the -SE suffix, a recipient of cyperus | Semitic personal name | [[wiki/names/semitic/roots/ayin-t-w\|ʿ-t-w]] | SPECULATIVE | 1 |
 | [[wiki/names/hurrian/names/U_TI\|U-TI]] | Utti: Utti (Hurrian personal name), stem utt- | Hurrian personal name |  | SPECULATIVE | 1 |
+| [[wiki/names/semitic/names/U_star325_ZA\|U-\*325-ZA]] | Ḥuduṯ: personal name, 'New Moon'; a spelling of U-DE-ZA Ḥudeṯ | Semitic personal name | [[wiki/names/semitic/roots/hh-d-th\|ḥ-d-ṯ]] | CANDIDATE | 2 |
 | [[wiki/names/semitic/names/WA_DI_NI\|WA-DI-NI]] | Waḏnī: personal name, as Ugaritic wḏny | Semitic personal name |  | SPECULATIVE | 2 |
 | [[wiki/names/semitic/names/WA_DU_NI_MI\|WA-DU-NI-MI]] | ʾadunim / ʾadunīm: (to) the lord / lords—recipient entry; written only as WA-DU-NI-MI 'and (to) the lord(s)' | Semitic title | [[wiki/names/semitic/roots/alef-d-n\|ʾ-d-n]] | CANDIDATE | 2 |
 | [[wiki/names/unread/names/WA_O_MI\|WA-O-MI]] | no reading | Unread personal name |  |  | 1 |

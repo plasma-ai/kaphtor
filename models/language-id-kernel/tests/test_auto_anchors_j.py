@@ -129,3 +129,50 @@ def test_expanded_dedup_tiers_pass_live_on_shipped_dictionaries():
     dropk = aj.run_battery(aj.LA_DROPK_5, synsets, sign_table, n_perm=5000, seed=20261125)
     assert dropk["winner"] == "semitic"
     assert dropk["languages"]["semitic"]["p_perm"] <= 0.05
+
+
+def test_deficit_and_vessel_regexes_exclude_known_false_positives():
+    # DEFICIT must never match antonyms ('complete, perfect', 'end, completeness')
+    dpat = aj.CONCEPT_PATTERNS["DEFICIT"]
+    assert not dpat.search("complete, perfect")
+    assert not dpat.search("end, completeness")
+    assert not dpat.search("finished")
+    assert dpat.search("shortfall, deficit")
+    assert dpat.search("debt, owed")
+
+    # Merged VESSEL excludes nautical 'vessel, ship' while keeping bowls, cups, jars, pots
+    vpat = aj.HARDENED_CONCEPT_PATTERNS["VESSEL"]
+    assert not vpat.search("vessel, ship")
+    assert vpat.search("bowl, basin")
+    assert vpat.search("jar, pot, amphora")
+
+
+def test_hardened_unpooled_vessel_clean_tiers_and_common8_null():
+    tables, signs = r.load_tables(), lid.sign_keys()
+    sign_table = a.load_signs()
+    # Hardened tiers must exclude KA-PA and use merged VESSEL
+    assert all(w != "KA-PA" for w, _ in aj.LA_VESSEL_CLEAN_8)
+    assert all(w not in ("KA-PA", "KA-DI") for w, _ in aj.LA_VESSEL_CLEAN_7)
+    assert len(aj.LA_VESSEL_CLEAN_8) == 8
+    assert len(aj.LA_VESSEL_CLEAN_7) == 7
+    assert len(aj.LA_VESSEL_CLEAN_10) == 10
+
+    syn_unp, _ = aj.extract_auto_synsets(
+        tables, signs, max_per_concept=40, patterns=aj.HARDENED_CONCEPT_PATTERNS, unpooled_semitic=True
+    )
+    assert "akkadian" in syn_unp["TOTAL"] and "hebrew" in syn_unp["TOTAL"]
+
+    lb = aj.run_battery(aj.LB_VESSEL_EXT9, syn_unp, sign_table, n_perm=500, seed=20261125)
+    assert lb["winner"] == "greek"
+    assert lb["languages"]["greek"]["p_perm_common8"] <= 0.01
+    assert lb["languages"]["greek"]["p_concept"] <= 0.01
+    assert lb["languages"]["akkadian"]["p_concept"] > 0.10
+
+    la7 = aj.run_battery(aj.LA_VESSEL_CLEAN_7, syn_unp, sign_table, n_perm=500, seed=20261125)
+    assert la7["winner"] == "akkadian"
+    assert la7["languages"]["akkadian"]["p_perm_common8"] <= 0.02
+    assert la7["languages"]["akkadian"]["p_concept"] <= 0.05
+    assert la7["languages"]["greek"]["p_perm_common8"] > 0.05
+    assert la7["languages"]["greek"]["p_concept"] > 0.50
+    assert la7["languages"]["sumerian"]["p_perm_common8"] > 0.05
+    assert la7["languages"]["sumerian"]["p_concept"] > 0.25

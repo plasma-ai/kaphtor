@@ -9,7 +9,7 @@ site: "Crete (exact provenance unrecorded)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-19T00:36:20Z
 ---
 
 # CHIC_257—Three-sided prism #257
@@ -57,14 +57,14 @@ updated: 2026-12-07T22:45:49Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: 038-010-031 \| beta: 036-092-031 \| gamma: X 046-044 |
 | Words | JA-RO\*-RE, \[036\]-RU\*-RE, \[046\]-\[044\] |
-| Gloss | ja-ro\*-re \| \[036\]-ru\*-re \| \[046\]-\[044\] |
+| Gloss | one who fears El (ja-ro\*-re, yarēʾ-ʾil) \| \[036\]-ru\*-re \| \[046\]-\[044\] |
 | Notes | Three-sided red carnelian prism (AM 1938.791; CHIC 1996, 254–255); on face α a seated cat stands among the signs of ja-ro\*-re. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_RO_RE\|JA-RO\*-RE]] | `038-010-031` | Tier 0 (UNASSIGNED) | unassigned legend of twenty-five seals and sealings |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_RO_RE\|JA-RO\*-RE]] | `038-010-031` | Tier 1 (SPECULATIVE) | one who fears El (seal formula) |
 
 ## Apparatus
 

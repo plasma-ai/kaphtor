@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/JA_RO_RE
 title: "JA-RO*-RE (038-010-031)"
-desc: "Cretan Hieroglyphic word JA-RO*-RE [038-010-031], Tier 0 UNASSIGNED: unassigned legend of twenty-five seals and sealings."
-tags: ["aegean", "cretan-hieroglyphic", "lexicon", "unassigned"]
+desc: "Cretan Hieroglyphic word JA-RO*-RE [038-010-031], Tier 1 SPECULATIVE: one who fears El (seal formula)."
+tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
 form: "JA-RO*-RE"
-tier: 0
-confidence: "UNASSIGNED"
-confidence_score: 0.0
-reading: "ja-ro*-re"
+tier: 1
+confidence: "SPECULATIVE"
+confidence_score: 0.2
+reading: "yarēʾ-ʾil"
 attestations: 25
-status: "UNASSIGNED"
+status: "SPECULATIVE"
 created: 2026-12-08T23:46:27Z
-updated: 2026-12-10T16:50:26Z
+updated: 2026-12-19T00:36:20Z
 ---
 
 # JA-RO*-RE (038-010-031)
@@ -30,11 +30,25 @@ updated: 2026-12-10T16:50:26Z
 | Headword | JA-RO\*-RE |
 | CH sequence | `038-010-031` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_038\|CH_038]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_010\|CH_010]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_031\|CH_031]]) |
 | Sign-value basis | 038=ja PROBABLE; 010=ro SPECULATIVE; 031=re PROBABLE |
-| Proposed reading | ja-ro\*-re |
-| Meaning | unassigned legend of twenty-five seals and sealings |
-| Tier / Confidence | Tier 0 (UNASSIGNED, score 0.0) |
-| Semantic field | unassigned |
-| Language layer / family | Unassigned / Unassigned |
+| Proposed reading | yarēʾ-ʾil |
+| Meaning | one who fears El (seal formula) |
+| Root | y-r-ʾ + ʾil |
+| Proto-Semitic | \*yarVʾ- (ID S17) |
+| Tier / Confidence | Tier 1 (SPECULATIVE, score 0.2) |
+| Semantic field | title |
+| Language layer / family | Semitic / Semitic |
+
+## Cognates & primary sources
+
+| Language | Citation |
+|---|---|
+| Hebrew | yārēʾ, cs. yərēʾ 'in fear of', with the genitive of God: yərēʾ ʾĕlōhîm (Gen 22:12), yərēʾ YHWH (Isa 50:10; HALOT 433) |
+| Ugaritic | /y-r-ʔ/ 'to be afraid, frightened' (KTU 1.5 II 6; 1.6 VI 30; DULAT 962) |
+| Canaanite | ir-e, of yrʾ 'be(come) afraid', beside Akkadian pal-ha-ku 'I am afraid' (EA 155:33) |
+
+## Linear A parallels
+
+[[wiki/linear-a/words/I/I_NA_JA_RE_TA|I-NA-JA-RE-TA]] hinna yarēʾat-\[…\] 'behold, she who reveres…', yarēʾat the feminine construct of yārēʾ, broken after TA ([[wiki/linear-a/inscriptions/AP/APZa/APZa2|AP Za 2]]).
 
 ## Attestations
 
@@ -68,6 +82,6 @@ updated: 2026-12-10T16:50:26Z
 
 ## Notes
 
-Legend of twenty-five seals and sealings, most of them three- and four-sided prisms; the others are the elliptical seal CHIC_195, the eight-sided prism CHIC_314 from Neapolis, and impressions on a nodule and a sealing from Knossos (CHIC_162, CHIC_169). Find-places run from Knossos to Palaikastro, Zakros and the Petras prism PE S (3/4) 01 (CHIC 1996, 205–291). On the prisms it stands beside 036-092(-031), \[044\]-ṯ (044-005) and \[044\]-ta\* (044-049); no seal carries both ja-ro\*-re and ja-ro\* (038-010). CHIC places the X between 038 and 010 on CHIC_272 α and CHIC_298 γ.
+Legend of twenty-five seals and sealings, most of them three- and four-sided prisms; the others are the elliptical seal CHIC_195, the eight-sided prism CHIC_314 from Neapolis, and impressions on a nodule and a sealing from Knossos (CHIC_162, CHIC_169). Find-places run from Knossos to Palaikastro, Zakros and the Petras prism PE S (3/4) 01 (CHIC 1996, 205–291). On the prisms it stands beside 036-092(-031), \[044\]-ṯ (044-005) and \[044\]-ta\* (044-049); no seal carries both ja-ro\*-re and ja-ro\* (038-010). CHIC places the X between 038 and 010 on CHIC_272 α and CHIC_298 γ.  yarēʾ-ʾil 'one who fears El': yārēʾ 'fearing' in construct with ʾil, as Hebrew has yərēʾ ʾĕlōhîm 'one who fears God' (Gen 22:12) and yərēʾ YHWH (Isa 50:10; HALOT 433). Bare ja-ro\* stands on fourteen seals, as ka-na\* Qanay is the short form of ka-na\*-re Qanāʾil. Its partner on seven prisms, 036-092-031, reads dr ỉl 'the circle of El' (KTU 1.15 III 19; DULAT 277) with de, the value Facchetti and Negri (2003, 149) give 036. Ugaritic has /y-r-ʔ/ 'to be afraid, frightened' (KTU 1.5 II 6; DULAT 962), and in the Tyre letter EA 155 the Canaanite ir-e, of yrʾ 'be(come) afraid', stands beside Akkadian pal-ha-ku 'I am afraid' (EA 155:33). Sanmartín (2024, 352) sets the Alalakh names ia-ri-la and ya-ra-a-ni beside the names of \|y-r-ʔ\| 'to fear', marked "Cf." and "(?)".  Rival reading: the name Jeriel, Ιαρουηλ in the Lucianic Septuagint, 'may God see' or 'God saw (me)' (1 Chr 7:2; HALOT 438). Gelb (1980, nos. 2786, 3062) lists an Amorite pair of the same build, ia-a-ar JAʾAR and ia-ar-i-i\[l-....\] JAʾAR+ʾIL, broken after IL, and gives JAʾAR no root. Rival root: r-w-m, yarīm-ʾil 'El is exalted', as in the Amorite Yarīm- names, ia-ri-im- (Gelb 1980, nos. 3432–3442), the m unwritten as in Linear A JA-RU-MA-NE Yarīmān (PH 7a) and A-MI-JA-RU ʿAmmī-yarūm.
 
 <!-- END kaphtor:record -->

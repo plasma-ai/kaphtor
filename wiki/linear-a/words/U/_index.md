@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/U
 desc: "Words whose first sign begins with U."
 created: 2026-10-24T16:17:50Z
-updated: 2026-11-20T14:16:45Z
+updated: 2026-12-18T17:28:42Z
 ---
 
 # wiki/linear-a/words/U
@@ -63,7 +63,7 @@ updated: 2026-11-20T14:16:45Z
 
 [[wiki/linear-a/words/U/U_TI_NU_broken_start|U_TI_NU_broken_start]]: Unread (edge overlap): no role; 1 occurrence(s).
 
-[[wiki/linear-a/words/U/U_star325_ZA|U_star325_ZA]]: ʾubūs(a): the stall, storehouse. Lexicon, CANDIDATE (tier 2).
+[[wiki/linear-a/words/U/U_star325_ZA|U_star325_ZA]]: Ḥuduṯ: personal name, 'New Moon'; a spelling of U-DE-ZA Ḥudeṯ. Lexicon, CANDIDATE (tier 2).
 
 [[wiki/linear-a/words/U/U_star34_SI|U_star34_SI]]: u-qīš: and the gift (heading over oil and grain amounts). Lexicon, SPECULATIVE (tier 1).
 

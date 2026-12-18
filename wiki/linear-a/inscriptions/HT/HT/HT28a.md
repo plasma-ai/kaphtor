@@ -79,14 +79,14 @@ Unicode (Linear A block):
 
 **CANDIDATE**, complete.
 
-> Fine-flour (account): Yāh—grain+QE 5, U-oil 2, KI-oil ½, anointing oil 1, TU-oil ¹⁄₂₀. The queen/royal establishment—honey-oil 1, figs 2, wine 3. The kāribū (VIR+KA)—wine 6. Arum-adal—grain 5, \*304 2, honey-oil 3. ʾIttaya—honey-oil 10.
+> Fine-flour (account): Yāh—grain+QE 5, U-oil 2, KI-oil ½, anointing oil 1, TU-oil ¹⁄₂₀. The queen/royal establishment—honey-oil 1, figs 2, wine 3. The priests (VIR+KA)—wine 6. Arum-adal—grain 5, \*304 2, honey-oil 3. ʾIttaya—honey-oil 10.
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
 | [[wiki/linear-a/words/A/A_SI_JA_KA\|A-SI-JA-KA]] | šawīqu | fine flour, the account heading, as on HT28b | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/J/JA_star21F\|JA-\*21F]] | Yāh(a) | Yāh, divine name; grain+QE 5, OLE+U 2, OLE+KI ½, OLE+MI 1, OLE+TU ¹⁄₂₀ | SPECULATIVE |  |
 | [[wiki/linear-a/words/S/SA_RA2\|SA-RA₂]] | šarra | the queen or royal establishment; OLE+DI 1, figs 2, wine 3 | CANDIDATE | CANDIDATE (lexicon) |
-| [[wiki/linear-a/words/V/VIR_plus_KA\|VIR+KA]] | kāribū | intercessory priests (VIR with KA), recipients of wine 6 | CANDIDATE | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/V/VIR_plus_KA\|VIR+KA]] | kāhinū | priests (VIR with KA), recipients of wine 6 | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/V/VIN\|VIN]] |  | wine | PROBABLE | PROBABLE (lexicon) |
 | [[wiki/linear-a/words/A/A_RU_DA_RA\|A-RU-DA-RA]] | Arum-adal | Arum-adal (Hurrian personal name), 'The Strong one gave him'; grain 5, \*304 2, OLE+DI 3 | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/I/I_TA_JA\|I-TA-JA]] | ʾIttaya | ʾIttaya (personal name); OLE+DI 10 | SPECULATIVE | SPECULATIVE (lexicon) |

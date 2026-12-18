@@ -35,6 +35,7 @@ Evidence: the meaning is given; no \*wayn- record (Ugaritic yn), and Hittite wiy
 | [[wiki/linear-a/words/V/VIN\|VIN]] |  | PROBABLE |
 | [[wiki/linear-a/words/V/VIN_plus_KA\|VIN+KA]] | ḫamr | SPECULATIVE |
 | [[wiki/linear-a/words/V/VIN_plus_RA\|VIN+RA]] | raqḥ | CANDIDATE |
+| [[wiki/linear-a/words/V/VIN_plus_SA\|VIN+SA]] | šakār | SPECULATIVE |
 | [[wiki/linear-a/words/V/VIN_plus_TE\|VIN+TE]] | terûmā | CANDIDATE |
 | [[wiki/linear-a/words/V/VIN_plus_WA\|VIN+WA]] | wayn | SPECULATIVE |
 

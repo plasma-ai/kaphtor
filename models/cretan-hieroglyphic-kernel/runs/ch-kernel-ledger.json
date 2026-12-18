@@ -11,8 +11,8 @@
     "inputs": {
       "ch_inscriptions": {
         "path": "data/linear-a/cretan-hieroglyphic/cretan_hieroglyphic_inscriptions.json",
-        "bytes": 573360,
-        "sha256": "8c2a21596102b1dc3f384502cf7abfab8ab566a4b9ff926dd6681efc5012bac5"
+        "bytes": 573364,
+        "sha256": "23fb9ad5a7345cefba17c009fd37c4d1a141635a7d7dc5487759ae20ea324322"
       },
       "ch_chic_italics": {
         "path": "data/linear-a/cretan-hieroglyphic/cretan_hieroglyphic_chic_italics.json",

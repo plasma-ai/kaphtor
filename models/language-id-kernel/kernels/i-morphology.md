@@ -1,10 +1,10 @@
 ---
 name: models/language-id-kernel/kernels/i-morphology
 title: "Test I: Unsupervised Bound-Affix Morphology"
-desc: "Strict one-sided stem-containment prefix/suffix polarity and CV-affix identity tested under a discriminative margin-permutation null."
-tags: [linear-a, kernel-i, morphology, primary]
+desc: "Five-family Bronze Age bound-affix morphology model in cuneiform-safe V3 with joint alphabet-permutation Z-standardization, comparing strict-LB (n=505) and full opaque-stem (n=710) Linear A coverage across administrative and votive registers."
+tags: [linear-a, kernel-i, morphology, exploratory, inconclusive]
 created: 2026-11-23T19:35:00Z
-updated: 2026-12-13T05:48:54Z
+updated: 2026-12-18T10:35:00Z
 ---
 
 # Test I: Unsupervised Bound-Affix Morphology
@@ -17,50 +17,45 @@ updated: 2026-12-13T05:48:54Z
 
 - **Script:** `models/language-id-kernel/morphology_i.py`
 - **Unit Test:** `models/language-id-kernel/tests/test_morphology_i.py`
-- **Run Ledgers:** `runs/morphology-i-2026-11-23.json`, `runs/morphology-i-robustness-2026-11-23.json`
-- **Channel Classification:** **Primary consonant-specific grammatical proof**
-- **Command:** `uv run --no-sync python models/language-id-kernel/morphology_i.py --mode omission --n-perm 5000`
+- **Channel Classification:** Exploratory / Inconclusive (lexicon-free morphology & corpus-coverage diagnostic)
+- **Command:** `uv run --no-sync python models/language-id-kernel/morphology_i.py --n-perm 1000 --seed 20261218`
 
 ## 2. Method & Statistic
 
-Automatically extracts **strict one-sided bound affixes** from distinct word types (`S` vs `p+S` / `S+s` with `len(S) >= 2`, plus `len(S) >= 3` single-sided alternations) and scores two orthogonal channels:
+Automatically extracts **strict one-sided bound affixes** from distinct word types (`alen = 1` on `len(stem) >= 2`, `alen = 2` strictly on `len(stem) >= 3` to prevent 2-sign slicing of 4-sign words, plus `len(stem) >= 3` single-sided alternations) and fits five Bronze Age language-family arms under sample-size-invariant proportional Dirichlet smoothing (`lam = 0.05`):
 
-1. **Prefix-vs-suffix polarity** (`ll_pol`, distinguishing Semitic's balanced prefix+suffix inflection from heavily suffixing Greek/Anatolian/Hurrian/Latin).
-2. **Bound affix CV-sign identity** (`ll_cv`), tested against $B = 5{,}000$ consonant-series swaps under the **discriminative margin-permutation null** $M_L(\pi) = \text{LL}_L(\pi) - \max_{R \neq L} \text{LL}_R(\pi)$, which cancels universal cross-linguistic suffix consonants (`T, R, M, N, S`).
+1. **Cuneiform-safe three-vowel projection (`V3: e → i, o → u`):** Places cuneiform corpora (which write no `/o/`) and vocalized Aegean/Semitic corpora on the exact same vowel grid, evaluated under both **`c8_v3`** (`COMMON8 = {D, K, M, N, P, R, S, T} × V3`, masking sparse `{J, W, Q, Z}`) and **`c12_v3`** (`12 series × V3`).
+2. **Batch permutation Z-standardization & FWER dual gate:** Scores prefix and suffix CV log-likelihoods across $B = 1{,}000$ joint $S_C \times S_3$ consonant-and-vowel relabelings, standardizing each family to $Z_f = (S_f - \mu_f) / \sigma_f$. A target passes (`PASS:<winner>`) iff both FWER margin (`p_m <= 0.05`) and FWER top-score (`p_t <= 0.05`) clear `0.05`; otherwise the verdict is `INCONCLUSIVE`.
+3. **Strict-LB (`n = 505`) vs. Full Opaque-Stem (`n = 710`) Coverage & GORILA Registers:** Because morphological segmentation requires phonetic values *only* on the extracted prefix/suffix edge sign—not inside the stem—Test I evaluates both the `505` strict-Linear-B types and all `710` undamaged multi-sign Linear A types (retaining Linear A-only stem signs like `*301`, `*306`, `*310`, `*188`, `PA₃`, `RA₂`, `TA₂` as opaque symbols while requiring 100% agreed core Linear B values on the extracted edge sign), alongside GORILA clay administrative (`non-Z*`) vs. votive/libation (`Za–Zg`) splits.
 
-Greek is trained **strictly on inflected running prose** (`diodorus_1_5.jsonl`, never uninflected LSJ dictionary lemmas) so Greek's true inflectional suffix profile is preserved (`p_pre = 0.355` vs Linear B `0.349`).
+## 3. Data Called Upon
 
-## 3. Data Called Upon (Shipped Defaults in `v1.3.0`)
+- **Target:** `data/linear-a/corpus.json` (`505` undamaged strict-LB types; `710` undamaged opaque-stem types; `Admin` vs. `Votive Za–Zg` splits).
+- **Five Bronze Age training arms:** **Greek** (`diodorus_1_5.jsonl`, inflected running prose—never uninflected LSJ lemmas), **Bronze Age Semitic** (`oracc_akkadian.jsonl` + `eupt_tokens.jsonl` + `oracc-levant/oracc_documents.jsonl` Ugarit/Amarna Middle Babylonian), **Anatolian** (`tlhdig_docs.jsonl` `Hit`/`Luw`), **Hurrian** (`tlhdig_docs.jsonl` `Hur`), and **Hattic** (`tlhdig_docs.jsonl` `Hat`/`Hattian`).
+- **Calibration & negative controls:** DAMOS-verified Mycenaean Linear B (`linear_b_tokens.jsonl`), held-out Bronze Age Semitic dev split, out-of-set **Latin** (`latinf_forms.jsonl`), and length-matched zero-morphology bigram Markov pseudo-corpora (`n = 505`).
 
-- **Target:** 505 undamaged strict-Linear-B Linear A types (`data/linear-a/corpus.json`), plus administrative (`n = 404`) and votive (`n = 110`) splits.
-- **Training arms:** Ancient Near Eastern Semitic (`oshb_words.jsonl`, `eupt_tokens.jsonl`, `oracc_akkadian.jsonl`), Diodorus Greek (`diodorus_1_5.jsonl`), TLHdig Anatolian/Hurrian/Hattic (`tlhdig_docs.jsonl`), ORACC CC0 Sumerian (`oracc_sumerian.jsonl`), LiLa Latin (`latinf_forms.jsonl`); calibrated on DAMOS-verified Linear B (`linear_b_tokens.jsonl`).
+## 4. Calibration & Negative Controls (`B = 1,000`, `seed = 20261218`)
 
-## 4. Calibration Gate (`v1.3.0` Standalone, `omission`, `B = 5,000`)
+- **Linear B (`n = 2,500`, `1,185` pairs):** **`PASS:greek`** in `c12_v3` (`Z = +2.66`, `p_m = 0.0090`, `p_t = 0.0080`; Semitic `-0.13σ`); Greek `#1` in `c8_v3` (`Z = +2.97`, `p_t = 0.0010`, `p_m = 0.0609`; `10/10` Greek wins on `@505` subsamples).
+- **Bronze Age Semitic Dev (`n = 2,500`, `1,602` pairs):** **`PASS:semitic_ba`** in `c8_v3` (`Z = +4.27`, `p_m = 0.0310`, `p_t = 0.0010`); Semitic `#1` in `c12_v3` (`Z = +3.88`, `p_t = 0.0010`; `10/10` Semitic wins on `@505` subsamples).
+- **Out-of-Set Latin (`n = 2,500`, `759` pairs):** **`INCONCLUSIVE`** in both `c8_v3` (`p_m = 0.1039`, `p_t = 0.6244`) and `c12_v3` (`p_m = 0.3437`, `p_t = 0.0769`), `0/10` (`0%` FP) on `@505` subsamples in `c8_v3`.
+- **Length-Matched Zero-Morphology Bigram Markov (`20` draws @ `n = 505`):** **`0/20` (`0%` FP)** in `c8_v3`.
 
-- **Dev-Split Calibration:** **7 / 7 (100%) PASS**, every family (`anatolian`, `greek`, `hattic`, `hurrian`, `latin`, `semitic`, `sumerian`) at `p_cv = 0.00050`.
-- **Linear B Gate (`n = 2,500`, `p_pre = 0.349`):** **Greek only pass** — **`M = +472.95, Z_M = +1.84, p_M = 0.02679`**; Semitic rejected (`M = -472.95, p_M = 0.87522`); all 6 non-Greek rivals `p_M >= 0.53`.
+## 5. Linear A Results (`B = 1,000`, `seed = 20261218`)
 
-## 5. Linear A Results
+| Target | `n` Types | Pairs | `c8_v3` (`COMMON8 × V3`) Verdict & Z-Scores | `c12_v3` (`12 series × V3`) Verdict & Z-Scores |
+| --- | ---: | ---: | --- | --- |
+| **Strict-LB All** | `505` | `107` | `INCONCLUSIVE` (`anat +2.47, hat +2.44, sem +2.18, hur +2.11, grk +1.05`; `p_m=0.949`) | `INCONCLUSIVE` (**`sem_ba #1 +2.75σ`**, `hur +2.49, hat +2.44, anat +2.44, grk +2.24`; `p_m=0.567`) |
+| **Strict-LB Admin (`non-Z*`)** | `398` | `68` | `INCONCLUSIVE` (`hat +2.45, anat +2.35, hur +2.26, sem +1.97, grk +1.01`; `p_m=0.831`) | `INCONCLUSIVE` (`hat +2.97, sem +2.91, hur +2.87, anat +2.72, grk +2.44`; `p_m=0.869`) |
+| **Strict-LB Votive (`Za–Zg`)** | `116` | `22` | `INCONCLUSIVE` (`anat +1.40, sem +1.13, hat +0.86, hur +0.68, grk -0.50`; `p_m=0.559`) | `INCONCLUSIVE` (**`sem_ba #1 +1.01σ`**, `anat +0.49, hur +0.12, hat +0.08, grk -0.52`; `p_m=0.257`) |
+| **Full Opaque-Stem All** | `710` | `117` | `INCONCLUSIVE` (`hat +2.42, anat +2.37, hur +2.14, sem +2.06, grk +1.06`; `p_m=0.901`) | `INCONCLUSIVE` (**`sem_ba #1 +2.95σ`**, `hur +2.70, hat +2.66, anat +2.58, grk +2.52`; `p_m=0.550`) |
+| **Full Opaque-Stem Admin** | `565` | `74` | `INCONCLUSIVE` (`hat +2.41, anat +2.26, hur +2.24, sem +1.85, grk +1.08`; `p_m=0.764`) | `INCONCLUSIVE` (**`sem_ba #1 +3.12σ`**, `hur +3.04, hat +3.04, anat +2.80, grk +2.77`; `p_m=0.841`) |
+| **Full Opaque-Stem Votive** | `155` | `24` | `INCONCLUSIVE` (`anat +1.42, sem +1.19, hat +0.88, hur +0.77, grk -0.71`; `p_m=0.596`) | `INCONCLUSIVE` (**`sem_ba #1 +1.07σ`**, `anat +0.68, hur +0.33, hat +0.31, grk -0.59`; `p_m=0.355`) |
 
-### `v1.3.0` Standalone ANE Semitic (`omission`, seed `20261123`, `B = 5,000`, `p_pre = 0.419`)
+Expanding coverage from the `505` strict-Linear-B types to all `710` undamaged multi-sign types (`+205` words containing Linear A-only stem signs) adds only **`+10`–`+11` strict-LB-affix pairs** (`107 → 117`, e.g., `A-SA-RA₂`, `I-QA-*118`, `PA₃-NI-NA`, `A-TA-I-*301-WA-E/JA`; plus `1` prefix and `4` suffixes whose edge sign itself is non-LB). Observed prefix shares under strict one-sided containment (`extract_affixes_v3`): Linear B `0.300` (`355/1,185`), Greek `0.330` (`4,670/14,155`), Bronze Age Semitic `0.424` (`5,029/11,853`), and Linear A `0.458` (`49/107` strict-LB; `0.444` across `710` opaque-stem types).
 
-| Family | `ll_joint_cv` | Margin `M` | `Z_M` | `p_M` | `Z_cv` | `p_cv` |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **Semitic** | **`-703.58`** | **`+40.03`** | **`+2.63`** | **`0.00360`** | **`+2.55`** | **`0.00040`** |
-| Sumerian | `-743.61` | `-40.03` | `-2.68` | `0.99520` | `+1.25` | `0.10958` |
-| Hattic | `-748.28` | `-44.70` | `-0.51` | `0.70986` | `+1.76` | `0.02719` |
-| Anatolian | `-769.99` | `-66.41` | `+0.29` | `0.40452` | `+1.80` | `0.02659` |
-| Hurrian | `-773.19` | `-69.61` | `+0.69` | `0.25835` | `+1.91` | `0.01780` |
-| Latin | `-788.30` | `-84.73` | `+0.36` | `0.36253` | `+2.25` | `0.01220` |
-| Greek | `-790.85` | `-87.27` | `+0.86` | `0.19956` | `+2.35` | `0.00900` |
+## 6. What It Demonstrates & Corpus-Size Ceiling
 
-### 5-Seed × Mode & Register Robustness (`runs/morphology-i-robustness-2026-11-23.json`, full 7-member Semitic, `B = 2,000`)
-
-- **`omission` (5 seeds):** Semitic wins **5 / 5 seeds** (`mean M = +32.35`, `mean p_M = 0.03848`; per-seed `p_M = 0.0510, 0.0400, 0.0120, 0.0125, 0.0770`; seed 0 reaches `p_M = 0.04359` at `B = 5,000`).
-- **Register splits (`omission`, seed 0):** Semitic wins both administrative (`n = 404, pre_rate = 0.485, M = +13.56, p_M = 0.04898`) and votive (`n = 110, pre_rate = 0.318, M = +5.04, p_M = 0.312`).
-- **`plene` mode:** Linear B still selects Greek 5/5 seeds, while Linear A weakens to `mean p_M = 0.599` (consistent with Linear A's coda-omission orthography).
-- **External word-division & single-series ablations ([[models/language-id-kernel/kernels/l-homomorph|Test L]]):** On Salgarella & Castellan's independent SigLA segmentation (`data/linear-a/sigla_db.json`, `686` words / `495` types), Semitic remains the **sole pass** (`M = +35.12, Z_M = +2.66, p_M = 0.00200`; all 6 rivals `0.172–1.000`). Across all 12 single-series drops, **`10 / 12`** pass (`drop Q+Z` strengthens to `M = +44.33`; **`drop T`** causes the #1 deepest collapse at `p_M = 0.26547`—Semitic `t-`/`-t`).
-
-## 6. What It Proves & Honest Limits
-
-Provides lexicon-free, consonant-specific **grammatical** proof that Linear A's bound prefix and suffix consonants match Ancient Near Eastern Semitic rather than Greek, Anatolian, Hurrian, Hattic, Sumerian, or Latin, while honestly recording that the margin null holds under Linear A's `omission` orthography and weakens under `plene`. Paired with non-overlapping-method [[models/language-id-kernel/kernels/j-auto-anchors|Test J]] (`LA_DEDUP_9` pure strict-LB `p_concept = 0.01310`; zero shared dictionaries, glosses, or anchor lists, though 6 of J's 9 anchor types appear in Test I's 505 strict types and 3 participate in extracted affix pairs), Fisher's combined null reaches **`p = 0.00052` (`1 in 1,930`)**, pure $\text{SBB}_{\max} = 94 : 1$ (`LA_DEDUP_12` folding `PA₃` + Test I: **`p = 0.00029`**, pure $\text{SBB}_{\max} = 157 : 1$).
+1. **Sharply non-Greek across all splits:** Greek ranks dead last on every Linear A split (`+1.05σ` on all strict-LB words and `-0.50σ` to `-0.71σ` on votive `Za–Zg`), in sharp contrast to Mycenaean Linear B (`PASS:greek` in `c12_v3`, `+2.97σ` in `c8_v3`).
+2. **Bronze Age Semitic ranks `#1` across All, Admin, and Votive under `c12_v3` (full opaque-stem corpus):** Retaining `{J, W}` glides lifts `semitic_ba` to `#1` on full (`+2.95σ`), administrative (`+3.12σ`), and votive (`+1.07σ`) Linear A—consistent with `JA-`/`A-`/`I-` prefix enrichment above Linear A's non-affixing singletons (`A-` `23.8%` vs. `9.6%`, `JA-` `7.9%` vs. `4.4%`, `-TA` `9.3%` vs. `3.8%`, `-ME` `5.8%` vs. `< 3.5%`).
+3. **Why unsupervised morphology remains `INCONCLUSIVE`:** All four `/a, i, u/` Ancient Near Eastern families (Bronze Age Semitic, Anatolian, Hurrian, Hattic) cluster within `~0.3σ` of one another (`p_m = 0.26–0.95`). Even restoring all `205` undamaged words with Linear A-only stem signs (`505 → 710`) adds only `10–11` bound pairs because of Linear A's `81.8%` hapax rate—demonstrating an absolute corpus-size ceiling on unanchored bound-affix language identification. Test I is therefore held as **Exploratory / Inconclusive** and never combined with [[models/language-id-kernel/kernels/j-auto-anchors|Test J]].

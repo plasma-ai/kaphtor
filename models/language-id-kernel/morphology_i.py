@@ -1,16 +1,20 @@
-"""Kernel I: Unsupervised Bound-Affix Morphology & Prefix/Suffix Polarity Kernel.
+"""Test I: Unsupervised Bound-Affix Morphology & Corpus-Coverage Kernel.
 
-Extracts strict one-sided morphological affixes from distinct word types in any CV-sign
-corpus (stem containment `S` vs `p+S` / `S+s` with `len(S) >= 2`, plus `len(S) >= 3`
-single-sided alternations) and scores two orthogonal channels:
-  1. Prefix-vs-suffix polarity rate (`ll_pol`).
-  2. Bound affix CV-sign identity (`ll_cv` over prefix and suffix CV signs, and
-     consonant-only `ll_cons`), tested against consonant-series grid permutations
-     (holding vowels fixed so permutation Z measures strictly consonant-specific affix
-     identity).
+Extracts strict one-sided bound affixes from distinct word types (single-sign affixes on
+len(stem) >= 2; two-sign affixes strictly on len(stem) >= 3; plus len(stem) >= 3 single-sided
+alternations) and scores five Bronze Age language families (Greek [inflected Diodorus],
+Bronze Age Semitic [ORACC OB/SB Akkadian + Ugaritic + ORACC Levant MB], Anatolian [TLHdig],
+Hurrian [TLHdig], and Hattic [TLHdig]) with Latin held out as an out-of-set negative control.
 
-Requires inflected running Greek text via `KAPHTOR_DIODORUS_XML` (not uninflected LSJ
-dictionary lemmas) so Greek's inflectional suffix distribution is accurately represented.
+Uses cuneiform-safe three-vowel projection (V3: e->i, o->u) under both COMMON8 x V3 (c8_v3)
+and 12-series x V3 (c12_v3), sample-size-invariant proportional Dirichlet smoothing (lam=0.05),
+and batch permutation Z-standardization under joint S_C x S_3 alphabet relabeling with an FWER
+dual gate (p_margin <= 0.05 and p_top <= 0.05).
+
+Evaluates Linear A across both strict-Linear-B undamaged types (n=505) and all undamaged
+multi-sign types with opaque Linear A-only stem signs (n=710, requiring agreed core Linear B
+values strictly on the extracted prefix/suffix edge sign), plus GORILA administrative vs.
+votive (Za-Zg) register splits.
 
 Attribution: di Mino
 """
@@ -18,14 +22,17 @@ from __future__ import annotations
 
 import argparse
 import collections
+import hashlib
 import json
 import math
 import random
+import re
 import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE / "render"))
+import c_align as a          # noqa: E402
 import c_render as r         # noqa: E402
 import kaphtor_kernel as kk  # noqa: E402
 import lid                   # noqa: E402
@@ -33,12 +40,427 @@ import pilot                 # noqa: E402
 
 CONSONANT_SERIES = ("D", "J", "K", "M", "N", "P", "Q", "R", "S", "T", "W", "Z")
 CSET = set(CONSONANT_SERIES)
+COMMON8 = ("D", "K", "M", "N", "P", "R", "S", "T")
+C8_SET = frozenset(COMMON8)
+V3 = ("a", "i", "u")
+V3_MAP = {"a": "a", "e": "i", "i": "i", "o": "u", "u": "u"}
+
 SIGNATURE = HERE / "SIGNATURE.txt"
+CORPUS_JSON = HERE.parents[1] / "data/linear-a/corpus.json"
+ORACC_LEVANT_DOCS = HERE.parents[1] / "data/share-alike/oracc-levant/oracc_documents.jsonl"
+
+_LOGOGRAMS = frozenset({
+    "GRA", "VIN", "OLE", "FIC", "OLIV", "VIR", "MUL", "OVIS", "BOS",
+    "SUS", "CAP", "TELA", "AES", "CYP", "FAR", "HORD", "AROM", "LANA",
+})
+_VOTIVE_CODES = ("Za", "Zb", "Zc", "Zd", "Ze", "Zf", "Zg")
+
 Key = tuple[str, str]
 
 
+def _proj_v3_key(k: Key, alphabet_mode: str) -> Key:
+    c, v = k
+    v3 = V3_MAP[v]
+    if alphabet_mode == "c8_v3":
+        return (c if c in C8_SET else "", v3)
+    return (c, v3)
+
+
+def extract_affixes_v3(words: list[tuple], alphabet_mode: str = "c8_v3") -> dict:
+    """Extract strict one-sided bound affixes projected onto cuneiform-safe V3.
+
+    - Single-sign affix (alen=1): requires len(stem) >= 2.
+    - Two-sign affix (alen=2): requires len(stem) >= 3 (prevents 2-sign slicing of 4-sign words).
+    - Single-sided 1-sign alternations on shared len(stem) >= 3 stems.
+    """
+    types = sorted(set(w for w in words if len(w) >= 2))
+    type_set = set(types)
+    pre_keys: list[Key] = []
+    suf_keys: list[Key] = []
+    seen_pairs: set[tuple[tuple, tuple]] = set()
+
+    for w in types:
+        lw = len(w)
+        for alen in (1, 2):
+            min_stem = 2 if alen == 1 else 3
+            if lw - alen < min_stem:
+                continue
+            stem_p = w[alen:]
+            if stem_p in type_set and (stem_p, w) not in seen_pairs:
+                seen_pairs.add((stem_p, w))
+                pre_keys.append(_proj_v3_key(w[0], alphabet_mode))
+            stem_s = w[:-alen]
+            if stem_s in type_set and (stem_s, w) not in seen_pairs:
+                seen_pairs.add((stem_s, w))
+                suf_keys.append(_proj_v3_key(w[-1], alphabet_mode))
+
+    by_tail3: dict[tuple, list[tuple]] = collections.defaultdict(list)
+    by_head3: dict[tuple, list[tuple]] = collections.defaultdict(list)
+    for w in types:
+        if len(w) >= 4:
+            by_tail3[w[1:]].append(w)
+            by_head3[w[:-1]].append(w)
+    for grp in by_tail3.values():
+        if 2 <= len(grp) <= 8:
+            for i in range(len(grp)):
+                for j in range(i + 1, len(grp)):
+                    if (grp[i], grp[j]) not in seen_pairs:
+                        seen_pairs.add((grp[i], grp[j]))
+                        pre_keys.append(_proj_v3_key(grp[i][0], alphabet_mode))
+                        pre_keys.append(_proj_v3_key(grp[j][0], alphabet_mode))
+    for grp in by_head3.values():
+        if 2 <= len(grp) <= 8:
+            for i in range(len(grp)):
+                for j in range(i + 1, len(grp)):
+                    if (grp[i], grp[j]) not in seen_pairs:
+                        seen_pairs.add((grp[i], grp[j]))
+                        suf_keys.append(_proj_v3_key(grp[i][-1], alphabet_mode))
+                        suf_keys.append(_proj_v3_key(grp[j][-1], alphabet_mode))
+
+    return {
+        "n_types": len(types),
+        "n_pre": len(pre_keys),
+        "n_suf": len(suf_keys),
+        "pre_rate": len(pre_keys) / (len(pre_keys) + len(suf_keys)) if (pre_keys or suf_keys) else 0.0,
+        "pre_counts": dict(collections.Counter(pre_keys)),
+        "suf_counts": dict(collections.Counter(suf_keys)),
+    }
+
+
+def load_linear_a_opaque_stem_types(
+    corpus_path: Path = CORPUS_JSON,
+    *,
+    register: str = "all",
+) -> list[tuple[str, ...]]:
+    """All undamaged >=2-sign Linear A syllabic word types keeping Linear A-only stem signs opaque.
+
+    register in {'all', 'admin', 'votive'} splits strictly by agreed GORILA support codes (Za-Zg vs clay admin).
+    """
+    raw = json.loads(corpus_path.read_text(encoding="utf-8"))
+    out: set[tuple[str, ...]] = set()
+    for doc_id, rec in sorted(raw.items()):
+        is_vot = any(code in doc_id for code in _VOTIVE_CODES)
+        if register == "admin" and is_vot:
+            continue
+        if register == "votive" and not is_vot:
+            continue
+        for tok in rec.get("transliteratedWords") or []:
+            if not isinstance(tok, str) or any(ch in tok for ch in "[]?+/\\· "):
+                continue
+            parts = [p.strip() for p in tok.split("-") if p.strip()]
+            if len(parts) < 2:
+                continue
+            if any(
+                p.isdigit() or p in _LOGOGRAMS or not re.match(r"^(\*\d{2,3}|[A-Z]{1,3}[0-9₂₃]*)$", p)
+                for p in parts
+            ):
+                continue
+            out.add(tuple(parts))
+    return sorted(out)
+
+
+def extract_opaque_stem_affixes_v3(
+    raw_types: list[tuple[str, ...]],
+    sign_table: dict,
+    valid_signs: set,
+    alphabet_mode: str = "c8_v3",
+) -> dict:
+    """Extract affixes allowing opaque Linear A-only signs in stems, requiring agreed LB values on edges."""
+    tset = set(raw_types)
+    seen: set[tuple[tuple[str, ...], tuple[str, ...]]] = set()
+    pre_keys: list[Key] = []
+    suf_keys: list[Key] = []
+    pre_non_lb = 0
+    suf_non_lb = 0
+
+    def edge_key(sign_str: str) -> Key | None:
+        try:
+            ks = tuple(a.keys(sign_str, sign_table))
+            if len(ks) == 1 and ks[0] in valid_signs:
+                return _proj_v3_key(ks[0], alphabet_mode)
+        except Exception:
+            pass
+        return None
+
+    for w in sorted(tset):
+        lw = len(w)
+        for alen in (1, 2):
+            min_stem = 2 if alen == 1 else 3
+            if lw - alen < min_stem:
+                continue
+            sp = w[alen:]
+            if sp in tset and (sp, w) not in seen:
+                seen.add((sp, w))
+                k = edge_key(w[0])
+                if k is not None:
+                    pre_keys.append(k)
+                else:
+                    pre_non_lb += 1
+            ss = w[:-alen]
+            if ss in tset and (ss, w) not in seen:
+                seen.add((ss, w))
+                k = edge_key(w[-1])
+                if k is not None:
+                    suf_keys.append(k)
+                else:
+                    suf_non_lb += 1
+
+    by_tail3: dict[tuple[str, ...], list[tuple[str, ...]]] = collections.defaultdict(list)
+    by_head3: dict[tuple[str, ...], list[tuple[str, ...]]] = collections.defaultdict(list)
+    for w in sorted(tset):
+        if len(w) >= 4:
+            by_tail3[w[1:]].append(w)
+            by_head3[w[:-1]].append(w)
+    for grp in by_tail3.values():
+        if 2 <= len(grp) <= 8:
+            for i in range(len(grp)):
+                for j in range(i + 1, len(grp)):
+                    if (grp[i], grp[j]) not in seen:
+                        seen.add((grp[i], grp[j]))
+                        for x in (grp[i], grp[j]):
+                            k = edge_key(x[0])
+                            if k is not None:
+                                pre_keys.append(k)
+                            else:
+                                pre_non_lb += 1
+    for grp in by_head3.values():
+        if 2 <= len(grp) <= 8:
+            for i in range(len(grp)):
+                for j in range(i + 1, len(grp)):
+                    if (grp[i], grp[j]) not in seen:
+                        seen.add((grp[i], grp[j]))
+                        for x in (grp[i], grp[j]):
+                            k = edge_key(x[-1])
+                            if k is not None:
+                                suf_keys.append(k)
+                            else:
+                                suf_non_lb += 1
+
+    return {
+        "n_types": len(tset),
+        "n_pre": len(pre_keys),
+        "n_suf": len(suf_keys),
+        "n_pre_non_lb": pre_non_lb,
+        "n_suf_non_lb": suf_non_lb,
+        "pre_rate": len(pre_keys) / (len(pre_keys) + len(suf_keys)) if (pre_keys or suf_keys) else 0.0,
+        "pre_counts": dict(collections.Counter(pre_keys)),
+        "suf_counts": dict(collections.Counter(suf_keys)),
+    }
+
+
+def _cap_types(words: list[tuple], max_types: int = 2500, seed: int = 20261123) -> list[tuple]:
+    types = sorted(set(words))
+    if len(types) <= max_types:
+        return types
+    return random.Random(seed).sample(types, max_types)
+
+
+def load_ba_semitic_splits(tables: r.Tables, signs: set, mode: str = "omission") -> tuple[list[tuple], list[tuple]]:
+    """Bronze Age Semitic (ORACC OB/SB Akkadian + Ugaritic + ORACC Levant Ugarit/myAmarna MB)."""
+    tr: list[tuple] = []
+    dv: list[tuple] = []
+    for lang in ("akkadian", "ugaritic"):
+        seg = lid.segment_docs(lang)
+        docs, _ = lid.written_docs(seg, lang, mode, tables, signs)
+        tr.extend(pilot.flat(lid.select(docs, "train")))
+        dv.extend(pilot.flat(lid.select(docs, "dev")))
+    if ORACC_LEVANT_DOCS.is_file():
+        with ORACC_LEVANT_DOCS.open(encoding="utf-8") as fh:
+            for line in fh:
+                if not line.strip():
+                    continue
+                rec = json.loads(line)
+                if rec.get("source_project") not in ("aemw/ugarit", "aemw/myamarna"):
+                    continue
+                if rec.get("period") != "Middle Babylonian":
+                    continue
+                did = str(rec.get("canonical_id") or rec.get("id"))
+                ws: list[tuple] = []
+                for tok in rec.get("tokens") or []:
+                    if tok.get("lang") != "akk-x-mbperi" or tok.get("damaged") or not tok.get("norm"):
+                        continue
+                    segs = lid.norm_segments(tok["norm"])
+                    if not segs:
+                        continue
+                    w = r.word(segs, "akkadian", tables, mode)
+                    if w:
+                        w = tuple(lid.glide(w, signs))
+                        if len(w) >= 2 and all(k in signs for k in w):
+                            ws.append(w)
+                if ws:
+                    hb = hashlib.sha256(("ba_sem/" + did).encode("utf-8")).digest()[0]
+                    (tr if hb % 4 in (2, 3) else dv).extend(ws)
+    return tr, dv
+
+
+def load_family_splits(
+    tables: r.Tables,
+    signs: set,
+    mode: str = "omission",
+) -> tuple[dict[str, list[tuple]], dict[str, list[tuple]]]:
+    by_lang_train: dict[str, list[tuple]] = {}
+    by_lang_dev: dict[str, list[tuple]] = {}
+    for language in pilot.TEST_LANGUAGES:
+        if language == "diodorus":
+            continue
+        seg = lid.segment_docs(language)
+        docs, _ = lid.written_docs(seg, language, mode, tables, signs)
+        by_lang_train[language] = pilot.flat(lid.select(docs, "train"))
+        by_lang_dev[language] = pilot.flat(lid.select(docs, "dev"))
+
+    if not lid.DIODORUS.is_file():
+        raise SystemExit(
+            f"Test I requires inflected Greek running text via KAPHTOR_DIODORUS_XML (missing {lid.DIODORUS})."
+        )
+    dio_docs, _ = lid.diodorus_docs(signs)
+    dio_train = pilot.flat(lid.select(dio_docs, "train"))
+    dio_dev = pilot.flat(lid.select(dio_docs, "dev"))
+
+    fam_train: dict[str, list[tuple]] = {}
+    fam_dev: dict[str, list[tuple]] = {}
+    for arm, member_list in lid.ARMS.items():
+        if arm == "greek":
+            fam_train[arm] = list(dio_train)
+            fam_dev[arm] = list(dio_dev)
+        else:
+            tr_w: list[tuple] = []
+            dv_w: list[tuple] = []
+            for m in member_list:
+                if m in by_lang_train:
+                    tr_w.extend(by_lang_train[m])
+                    dv_w.extend(by_lang_dev[m])
+            if tr_w:
+                fam_train[arm] = tr_w
+                fam_dev[arm] = dv_w
+    return fam_train, fam_dev
+
+
+def fit_v3_models(
+    train_by_fam: dict[str, list[tuple]],
+    *,
+    alphabet_mode: str = "c8_v3",
+    seed: int = 20261218,
+    lam: float = 0.05,
+) -> tuple[list[Key], dict[str, list[float]], dict[str, list[float]]]:
+    """Fit proportional-Dirichlet V3 prefix/suffix log-probability vectors for each family."""
+    cons = COMMON8 if alphabet_mode == "c8_v3" else CONSONANT_SERIES
+    keys = [(c, v) for c in ("",) + cons for v in V3]
+    k_len = len(keys)
+    log_pre: dict[str, list[float]] = {}
+    log_suf: dict[str, list[float]] = {}
+    for f in sorted(train_by_fam.keys()):
+        ft_tr = extract_affixes_v3(_cap_types(train_by_fam[f], max_types=2500, seed=seed), alphabet_mode)
+        vp = [float(ft_tr["pre_counts"].get(k, 0)) for k in keys]
+        vs = [float(ft_tr["suf_counts"].get(k, 0)) for k in keys]
+        sp_tot = sum(vp) or 1.0
+        ss_tot = sum(vs) or 1.0
+        log_pre[f] = [math.log((x / sp_tot + lam / k_len) / (1.0 + lam)) for x in vp]
+        log_suf[f] = [math.log((x / ss_tot + lam / k_len) / (1.0 + lam)) for x in vs]
+    return keys, log_pre, log_suf
+
+
+def score_affix_features_v3(
+    ft: dict,
+    keys: list[Key],
+    log_pre: dict[str, list[float]],
+    log_suf: dict[str, list[float]],
+    *,
+    alphabet_mode: str = "c8_v3",
+    n_perm: int = 1000,
+    seed: int = 20261218,
+) -> dict:
+    """Batch permutation Z-standardized FWER dual-gate evaluation under joint S_C x S_3 relabeling."""
+    cons = COMMON8 if alphabet_mode == "c8_v3" else CONSONANT_SERIES
+    k2i = {k: i for i, k in enumerate(keys)}
+    k_len = len(keys)
+    fams = sorted(log_pre.keys())
+
+    qp = [float(ft["pre_counts"].get(k, 0)) for k in keys]
+    qs = [float(ft["suf_counts"].get(k, 0)) for k in keys]
+
+    rng = random.Random(seed)
+    perms: list[list[int]] = []
+    for _ in range(n_perm):
+        c_shuf = list(cons)
+        v_shuf = list(V3)
+        rng.shuffle(c_shuf)
+        rng.shuffle(v_shuf)
+        cm = dict(zip(cons, c_shuf))
+        vm = dict(zip(V3, v_shuf))
+        perms.append([k2i[(cm.get(c, c), vm.get(v, v))] for (c, v) in keys])
+
+    s_obs = {
+        f: sum(qp[i] * log_pre[f][i] + qs[i] * log_suf[f][i] for i in range(k_len))
+        for f in fams
+    }
+    s_perm: dict[str, list[float]] = {f: [] for f in fams}
+    for idx_map in perms:
+        for f in fams:
+            lp, ls = log_pre[f], log_suf[f]
+            s_perm[f].append(sum(qp[i] * lp[idx_map[i]] + qs[i] * ls[idx_map[i]] for i in range(k_len)))
+
+    z_obs: dict[str, float] = {}
+    z_perm: dict[str, list[float]] = {}
+    for f in fams:
+        mu = sum(s_perm[f]) / n_perm
+        var = sum((x - mu) ** 2 for x in s_perm[f]) / n_perm
+        sd = max(math.sqrt(var), 1e-6)
+        z_obs[f] = (s_obs[f] - mu) / sd
+        z_perm[f] = [(x - mu) / sd for x in s_perm[f]]
+
+    ranked = sorted(fams, key=lambda f: z_obs[f], reverse=True)
+    winner, runner_up = ranked[0], ranked[1]
+    z_margin = z_obs[winner] - z_obs[runner_up]
+    ge_m, ge_t = 0, 0
+    for pi in range(n_perm):
+        vals = sorted((z_perm[f][pi] for f in fams), reverse=True)
+        if (vals[0] - vals[1]) >= z_margin - 1e-12:
+            ge_m += 1
+        if vals[0] >= z_obs[winner] - 1e-12:
+            ge_t += 1
+    p_m = (ge_m + 1) / (n_perm + 1)
+    p_t = (ge_t + 1) / (n_perm + 1)
+    passed = (p_m <= 0.05) and (p_t <= 0.05)
+    out = {
+        "alphabet_mode": alphabet_mode,
+        "n_types": ft["n_types"],
+        "n_pre": ft["n_pre"],
+        "n_suf": ft["n_suf"],
+        "observed_pre_rate": round(ft["pre_rate"], 4),
+        "winner": winner,
+        "runner_up": runner_up,
+        "Z_obs": {f: round(z_obs[f], 4) for f in fams},
+        "Z_margin": round(z_margin, 4),
+        "p_margin_fwer": round(p_m, 5),
+        "p_top_fwer": round(p_t, 5),
+        "passes_fwer_dual": passed,
+        "verdict": f"PASS:{winner}" if passed else "INCONCLUSIVE",
+    }
+    if "n_pre_non_lb" in ft:
+        out["n_pre_non_lb"] = ft["n_pre_non_lb"]
+        out["n_suf_non_lb"] = ft["n_suf_non_lb"]
+    return out
+
+
+def evaluate_v3(
+    words: list[tuple],
+    train_by_fam: dict[str, list[tuple]],
+    *,
+    alphabet_mode: str = "c8_v3",
+    n_perm: int = 1000,
+    seed: int = 20261218,
+    max_types: int = 2500,
+    lam: float = 0.05,
+) -> dict:
+    keys, log_pre, log_suf = fit_v3_models(train_by_fam, alphabet_mode=alphabet_mode, seed=seed, lam=lam)
+    ft = extract_affixes_v3(_cap_types(words, max_types=max_types, seed=seed), alphabet_mode)
+    return score_affix_features_v3(ft, keys, log_pre, log_suf, alphabet_mode=alphabet_mode, n_perm=n_perm, seed=seed)
+
+
+# ---- Shared CV-grid interface used by Test L (homomorph_l.py), CH kernel, and sign_audit_core ----
+
 def extract_bound_affixes(words: list[tuple]) -> dict:
-    """Extract strict one-sided morphological affixes from distinct word types."""
+    """Extract strict one-sided morphological affixes from distinct CV word types."""
     types = sorted(set(w for w in words if len(w) >= 2))
     type_set = set(types)
     n_pre = 0
@@ -47,7 +469,6 @@ def extract_bound_affixes(words: list[tuple]) -> dict:
     suf_keys: list[Key] = []
     seen_pairs: set[tuple[tuple, tuple]] = set()
 
-    # 1. Exact stem containment: S vs p+S and S vs S+s
     for w in types:
         lw = len(w)
         for alen in (1, 2):
@@ -68,14 +489,12 @@ def extract_bound_affixes(words: list[tuple]) -> dict:
                     n_suf += 1
                     suf_keys.append(w[-1])
 
-    # 2. Strict >=3-sign shared stem with 1-sign single-sided affix alternation
     by_tail3: dict[tuple, list[tuple]] = collections.defaultdict(list)
     by_head3: dict[tuple, list[tuple]] = collections.defaultdict(list)
     for w in types:
         if len(w) >= 4:
             by_tail3[w[1:]].append(w)
             by_head3[w[:-1]].append(w)
-
     for grp in by_tail3.values():
         if 2 <= len(grp) <= 8:
             for i in range(len(grp)):
@@ -86,7 +505,6 @@ def extract_bound_affixes(words: list[tuple]) -> dict:
                         n_pre += 1
                         pre_keys.append(grp[i][0])
                         pre_keys.append(grp[j][0])
-
     for grp in by_head3.values():
         if 2 <= len(grp) <= 8:
             for i in range(len(grp)):
@@ -172,56 +590,6 @@ class BoundAffixModel:
         return ll_pol, ll_cv, ll_cons
 
 
-def _cap_types(words: list[tuple], max_types: int = 2500, seed: int = 20261123) -> list[tuple]:
-    types = sorted(set(words))
-    if len(types) <= max_types:
-        return types
-    return random.Random(seed).sample(types, max_types)
-
-
-def load_family_splits(
-    tables: r.Tables,
-    signs: set,
-    mode: str = "omission",
-) -> tuple[dict[str, list[tuple]], dict[str, list[tuple]]]:
-    by_lang_train: dict[str, list[tuple]] = {}
-    by_lang_dev: dict[str, list[tuple]] = {}
-    for language in pilot.TEST_LANGUAGES:
-        if language == "diodorus":
-            continue
-        seg = lid.segment_docs(language)
-        docs, _ = lid.written_docs(seg, language, mode, tables, signs)
-        by_lang_train[language] = pilot.flat(lid.select(docs, "train"))
-        by_lang_dev[language] = pilot.flat(lid.select(docs, "dev"))
-
-    if not lid.DIODORUS.is_file():
-        raise SystemExit(
-            f"Kernel I requires inflected Greek running text via KAPHTOR_DIODORUS_XML (missing {lid.DIODORUS})."
-        )
-    dio_docs, _ = lid.diodorus_docs(signs)
-    dio_train = pilot.flat(lid.select(dio_docs, "train"))
-    dio_dev = pilot.flat(lid.select(dio_docs, "dev"))
-
-    fam_train: dict[str, list[tuple]] = {}
-    fam_dev: dict[str, list[tuple]] = {}
-    for arm, member_list in lid.ARMS.items():
-        if arm == "greek":
-            # Strictly inflected running Greek text (no uninflected LSJ lemmas)
-            fam_train[arm] = list(dio_train)
-            fam_dev[arm] = list(dio_dev)
-        else:
-            tr_w: list[tuple] = []
-            dv_w: list[tuple] = []
-            for m in member_list:
-                if m in by_lang_train:
-                    tr_w.extend(by_lang_train[m])
-                    dv_w.extend(by_lang_dev[m])
-            if tr_w:
-                fam_train[arm] = tr_w
-                fam_dev[arm] = dv_w
-    return fam_train, fam_dev
-
-
 def evaluate_corpus(
     words: list[tuple],
     models: dict[str, BoundAffixModel],
@@ -267,8 +635,6 @@ def evaluate_corpus(
             "train_pre_rate": round(m.p_pre, 4),
         }
 
-    # Discriminative margin-permutation null: M_L(pi) = LL_L(pi) - max_{R != L} LL_R(pi)
-    # Cancels universal cross-linguistic suffix consonants (T, R, M, N, S).
     fams = list(models.keys())
     for fam in fams:
         obs_m = results[fam]["ll_joint_cv"] - max(results[r]["ll_joint_cv"] for r in fams if r != fam)
@@ -296,152 +662,97 @@ def evaluate_corpus(
     }
 
 
-def run_robustness(
-    tables: r.Tables,
-    signs: set,
-    alphabet: list[Key],
-    n_perm: int = 2000,
-    seeds: tuple[int, ...] = (20261123, 20261124, 20261125, 20261126, 20261127),
-) -> dict:
-    """Multi-seed × (omission, plene) stability check + votive-vs-admin Linear A split."""
-    lb_docs, _ = lid.linear_b_docs(signs)
-    lb_words = pilot.flat(lb_docs)
-    la_docs, _ = kk.load_linear_a_strict_words()
-    la_all = [w for _, ws in la_docs for w in ws]
-    votive_series = ("Za", "Zb", "Zc", "Zf", "Zg")
-    la_votive = [w for doc_id, ws in la_docs if any(s in doc_id for s in votive_series) for w in ws]
-    la_admin = [w for doc_id, ws in la_docs if not any(s in doc_id for s in votive_series) for w in ws]
-
-    sweep: dict[str, dict] = {}
-    for mode in ("omission", "plene"):
-        fam_train, _ = load_family_splits(tables, signs, mode=mode)
-        lb_runs = []
-        la_runs = []
-        for s in seeds:
-            models = {
-                fam: BoundAffixModel(extract_bound_affixes(_cap_types(words, seed=s)), alphabet)
-                for fam, words in sorted(fam_train.items())
-            }
-            lb_r = evaluate_corpus(lb_words, models, n_perm=n_perm, seed=s)
-            la_r = evaluate_corpus(la_all, models, n_perm=n_perm, seed=s)
-            lb_runs.append({
-                "seed": s,
-                "winner": lb_r["winner_joint_cv"],
-                "greek_M": lb_r["families"]["greek"]["margin_obs"],
-                "greek_p_M": lb_r["families"]["greek"]["p_margin_perm"],
-                "semitic_p_M": lb_r["families"]["semitic"]["p_margin_perm"],
-            })
-            la_runs.append({
-                "seed": s,
-                "winner": la_r["winner_joint_cv"],
-                "semitic_M": la_r["families"]["semitic"]["margin_obs"],
-                "semitic_p_M": la_r["families"]["semitic"]["p_margin_perm"],
-                "semitic_p_cv": la_r["families"]["semitic"]["p_cv_perm"],
-            })
-        # Register split on primary seed
-        models0 = {
-            fam: BoundAffixModel(extract_bound_affixes(_cap_types(words, seed=seeds[0])), alphabet)
-            for fam, words in sorted(fam_train.items())
-        }
-        vot_r = evaluate_corpus(la_votive, models0, n_perm=n_perm, seed=seeds[0])
-        adm_r = evaluate_corpus(la_admin, models0, n_perm=n_perm, seed=seeds[0])
-        sweep[mode] = {
-            "linear_b_seeds": lb_runs,
-            "linear_b_greek_wins": sum(1 for x in lb_runs if x["winner"] == "greek"),
-            "linear_a_seeds": la_runs,
-            "linear_a_semitic_wins": sum(1 for x in la_runs if x["winner"] == "semitic"),
-            "linear_a_mean_M": round(sum(x["semitic_M"] for x in la_runs) / len(la_runs), 2),
-            "linear_a_mean_p_M": round(sum(x["semitic_p_M"] for x in la_runs) / len(la_runs), 5),
-            "linear_a_votive": {
-                "n_types": vot_r["n_types"],
-                "pre_rate": vot_r["observed_pre_rate"],
-                "n_pre": vot_r["n_pre"],
-                "n_suf": vot_r["n_suf"],
-                "winner": vot_r["winner_joint_cv"],
-                "semitic_M": vot_r["families"]["semitic"]["margin_obs"],
-                "semitic_p_M": vot_r["families"]["semitic"]["p_margin_perm"],
-            },
-            "linear_a_admin": {
-                "n_types": adm_r["n_types"],
-                "pre_rate": adm_r["observed_pre_rate"],
-                "n_pre": adm_r["n_pre"],
-                "n_suf": adm_r["n_suf"],
-                "winner": adm_r["winner_joint_cv"],
-                "semitic_M": adm_r["families"]["semitic"]["margin_obs"],
-                "semitic_p_M": adm_r["families"]["semitic"]["p_margin_perm"],
-            },
-        }
-    return sweep
-
-
 def main() -> int:
-    ap = argparse.ArgumentParser(description="Kernel I: Bound Affix Morphology (inflected Greek).")
+    ap = argparse.ArgumentParser(description="Test I: Unsupervised Bound-Affix Morphology & Corpus-Coverage Kernel.")
     ap.add_argument("--mode", choices=("omission", "plene"), default="omission")
-    ap.add_argument("--n-perm", type=int, default=5000)
-    ap.add_argument("--seed", type=int, default=20261123)
-    ap.add_argument("--robustness", action="store_true", help="Run 5-seed x (omission, plene) + votive/admin split")
+    ap.add_argument("--n-perm", type=int, default=1000)
+    ap.add_argument("--seed", type=int, default=20261218)
     ap.add_argument("--json", action="store_true")
     args = ap.parse_args()
 
     tables, signs = r.load_tables(), lid.sign_keys()
-    alphabet = sorted(signs)
-    if args.robustness:
-        if not SIGNATURE.exists():
-            raise SystemExit(f"Refusing to score Linear A without {SIGNATURE}")
-        rob = run_robustness(tables, signs, alphabet, n_perm=min(args.n_perm, 2000))
-        if args.json:
-            print(json.dumps(rob, indent=2))
-            return 0
-        for mode, d in rob.items():
-            print(f"\n=== Robustness ({mode}) ===")
-            print(f"  Linear B Greek wins: {d['linear_b_greek_wins']}/5  p_M={[x['greek_p_M'] for x in d['linear_b_seeds']]}")
-            print(f"  Linear A Semitic wins: {d['linear_a_semitic_wins']}/5  mean_M={d['linear_a_mean_M']:+.2f}  mean_p_M={d['linear_a_mean_p_M']:.5f}  p_M={[x['semitic_p_M'] for x in d['linear_a_seeds']]}")
-            print(f"  Votive split: {d['linear_a_votive']}")
-            print(f"  Admin  split: {d['linear_a_admin']}")
-        return 0
+    sign_table = a.load_signs()
     fam_train, fam_dev = load_family_splits(tables, signs, mode=args.mode)
-    models = {
-        fam: BoundAffixModel(extract_bound_affixes(_cap_types(words)), alphabet)
-        for fam, words in sorted(fam_train.items())
-    }
-
-    cal_dev = {
-        fam: evaluate_corpus(words, models, n_perm=min(args.n_perm, 2000), seed=args.seed)
-        for fam, words in sorted(fam_dev.items())
-        if words
+    ba_tr, ba_dv = load_ba_semitic_splits(tables, signs, mode=args.mode)
+    train_arms = {
+        "greek": fam_train["greek"],
+        "semitic_ba": ba_tr,
+        "anatolian": fam_train["anatolian"],
+        "hurrian": fam_train["hurrian"],
+        "hattic": fam_train["hattic"],
     }
     lb_docs, _ = lid.linear_b_docs(signs)
-    cal_lb = evaluate_corpus(pilot.flat(lb_docs), models, n_perm=args.n_perm, seed=args.seed)
+    lb_words = pilot.flat(lb_docs)
 
-    out: dict = {"mode": args.mode, "n_perm": args.n_perm, "calibration_dev": cal_dev, "calibration_linear_b": cal_lb}
-    if SIGNATURE.exists():
-        la_docs, _ = kk.load_linear_a_strict_words()
-        out["linear_a"] = evaluate_corpus([w for _, ws in la_docs for w in ws], models, n_perm=args.n_perm, seed=args.seed)
+    out: dict = {
+        "mode": args.mode,
+        "n_perm": args.n_perm,
+        "seed": args.seed,
+        "arms": sorted(train_arms.keys()),
+    }
+    for amode in ("c8_v3", "c12_v3"):
+        keys, log_pre, log_suf = fit_v3_models(train_arms, alphabet_mode=amode, seed=args.seed)
+        block: dict = {
+            "calibration_linear_b": score_affix_features_v3(
+                extract_affixes_v3(_cap_types(lb_words, max_types=2500, seed=args.seed), amode),
+                keys, log_pre, log_suf, alphabet_mode=amode, n_perm=args.n_perm, seed=args.seed,
+            ),
+            "calibration_semitic_ba_dev": score_affix_features_v3(
+                extract_affixes_v3(_cap_types(ba_dv, max_types=2500, seed=args.seed), amode),
+                keys, log_pre, log_suf, alphabet_mode=amode, n_perm=args.n_perm, seed=args.seed,
+            ),
+            "calibration_out_of_set_latin": score_affix_features_v3(
+                extract_affixes_v3(_cap_types(fam_dev["latin"], max_types=2500, seed=args.seed), amode),
+                keys, log_pre, log_suf, alphabet_mode=amode, n_perm=args.n_perm, seed=args.seed,
+            ),
+        }
+        if SIGNATURE.exists():
+            la_docs, _ = kk.load_linear_a_strict_words()
+            la_all = [w for _, ws in la_docs for w in ws]
+            la_adm = [w for doc_id, ws in la_docs if not any(s in doc_id for s in _VOTIVE_CODES) for w in ws]
+            la_vot = [w for doc_id, ws in la_docs if any(s in doc_id for s in _VOTIVE_CODES) for w in ws]
+
+            block["linear_a_strict_lb_all"] = score_affix_features_v3(
+                extract_affixes_v3(la_all, amode),
+                keys, log_pre, log_suf, alphabet_mode=amode, n_perm=args.n_perm, seed=args.seed,
+            )
+            block["linear_a_strict_lb_admin"] = score_affix_features_v3(
+                extract_affixes_v3(la_adm, amode),
+                keys, log_pre, log_suf, alphabet_mode=amode, n_perm=args.n_perm, seed=args.seed,
+            )
+            block["linear_a_strict_lb_votive"] = score_affix_features_v3(
+                extract_affixes_v3(la_vot, amode),
+                keys, log_pre, log_suf, alphabet_mode=amode, n_perm=args.n_perm, seed=args.seed,
+            )
+            # Full undamaged corpus keeping Linear A-only signs opaque inside stems (strict-LB edge signs only)
+            raw_all = load_linear_a_opaque_stem_types(register="all")
+            raw_adm = load_linear_a_opaque_stem_types(register="admin")
+            raw_vot = load_linear_a_opaque_stem_types(register="votive")
+            block["linear_a_opaque_stems_all"] = score_affix_features_v3(
+                extract_opaque_stem_affixes_v3(raw_all, sign_table, signs, amode),
+                keys, log_pre, log_suf, alphabet_mode=amode, n_perm=args.n_perm, seed=args.seed,
+            )
+            block["linear_a_opaque_stems_admin"] = score_affix_features_v3(
+                extract_opaque_stem_affixes_v3(raw_adm, sign_table, signs, amode),
+                keys, log_pre, log_suf, alphabet_mode=amode, n_perm=args.n_perm, seed=args.seed,
+            )
+            block["linear_a_opaque_stems_votive"] = score_affix_features_v3(
+                extract_opaque_stem_affixes_v3(raw_vot, sign_table, signs, amode),
+                keys, log_pre, log_suf, alphabet_mode=amode, n_perm=args.n_perm, seed=args.seed,
+            )
+        out[amode] = block
 
     if args.json:
         print(json.dumps(out, indent=2))
         return 0
 
-    print(f"=== Kernel I: Bound Affix Morphology (mode={args.mode}, inflected Greek, n_perm={args.n_perm}) ===")
-    print("Trained family prefix rates:")
-    for fam, m in sorted(models.items()):
-        print(f"  {fam:<12} p_pre={m.p_pre:.3f} (n_pre={m.train_n_pre}, n_suf={m.train_n_suf})")
-
-    print("\n--- Dev-Split Calibration ---")
-    for fam, res in cal_dev.items():
-        f = res["families"][fam]
-        ok = "PASS" if res["winner_joint_cv"] == fam else f"MISS(got {res['winner_joint_cv']})"
-        print(f"  dev:{fam:<10} pre_rate={res['observed_pre_rate']:.3f}  win={res['winner_joint_cv']:<10}  Z_cv={f['z_cv_perm']:+6.2f} p_cv={f['p_cv_perm']:.5f}  [{ok}]")
-
-    print(f"\n--- Linear B Gate (n_types={cal_lb['n_types']}, pre_rate={cal_lb['observed_pre_rate']:.3f}, winner={cal_lb['winner_joint_cv']}) ---")
-    for fam, d in sorted(cal_lb["families"].items(), key=lambda kv: -kv[1]["ll_joint_cv"]):
-        print(f"  {fam:<12} ll_joint={d['ll_joint_cv']:+9.2f}  M={d['margin_obs']:+8.2f} Z_M={d['z_margin_perm']:+6.2f} p_M={d['p_margin_perm']:.5f}  Z_cv={d['z_cv_perm']:+6.2f} p_cv={d['p_cv_perm']:.5f}")
-
-    if "linear_a" in out:
-        la = out["linear_a"]
-        print(f"\n--- Linear A Target (n_types={la['n_types']}, pre_rate={la['observed_pre_rate']:.3f}, winner={la['winner_joint_cv']}) ---")
-        for fam, d in sorted(la["families"].items(), key=lambda kv: -kv[1]["ll_joint_cv"]):
-            print(f"  {fam:<12} ll_joint={d['ll_joint_cv']:+9.2f}  M={d['margin_obs']:+8.2f} Z_M={d['z_margin_perm']:+6.2f} p_M={d['p_margin_perm']:.5f}  Z_cv={d['z_cv_perm']:+6.2f} p_cv={d['p_cv_perm']:.5f}")
+    for amode in ("c8_v3", "c12_v3"):
+        print(f"\n=== Test I: Bound-Affix Morphology ({amode}, BA Semitic, B={args.n_perm}) ===")
+        for lbl, res in out[amode].items():
+            print(
+                f"  {lbl:<30} n={res['n_types']:4d} pairs={res['n_pre']+res['n_suf']:4d} "
+                f"verdict={res['verdict']:<16} p_m={res['p_margin_fwer']:.4f} p_t={res['p_top_fwer']:.4f} Z={res['Z_obs']}"
+            )
     return 0
 
 

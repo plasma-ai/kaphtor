@@ -18,8 +18,8 @@
     "total_entries": 176,
     "tier_3_PROBABLE": 1,
     "tier_2_CANDIDATE": 7,
-    "tier_1_SPECULATIVE": 116,
-    "tier_0_UNASSIGNED": 52
+    "tier_1_SPECULATIVE": 128,
+    "tier_0_UNASSIGNED": 40
   },
   "entries": [
     {
@@ -1134,24 +1134,31 @@
       "word": "A-SA-NA*-I*",
       "ch_sequence": "042-019-070-009",
       "sign_value_basis": "042=a PROBABLE; 019=sa PROBABLE; 070=na SPECULATIVE; 009=i SPECULATIVE",
-      "reading": "a-sa-na*-i*",
-      "meaning": "unassigned group on face β of the prism CHIC_222",
-      "root": "",
-      "proto_semitic": null,
-      "cognates": {},
+      "reading": "ʾaṣanay",
+      "meaning": "axe",
+      "root": "ḫaṣṣin- (loanword)",
+      "proto_semitic": {
+        "id": "1570",
+        "form": "*ḫaṣṣ-"
+      },
+      "cognates": {
+        "Akkadian": "ḫaṣṣinnu 'axe', from Old Akkadian on; a loanword in Sumerian and Hittite (CAD Ḫ, 133)",
+        "Aramaic": "ḥaṣṣīnā 'axe' (Tg. Isa 44:12)",
+        "Greek": "ἀξίνη 'axe', δίστομος πέλεκυς 'two-edged axe' (Hesychius); \"LW\" (Beekes 2010, 111)"
+      },
       "symmetric_rivals": {},
       "linear_a_parallels": [],
-      "tier": 0,
-      "confidence": "UNASSIGNED",
-      "confidence_score": 0.0,
-      "semantic_field": "unassigned",
+      "tier": 1,
+      "confidence": "SPECULATIVE",
+      "confidence_score": 0.2,
+      "semantic_field": "cult",
       "tags": [
         "seal",
         "prism",
-        "unassigned_control"
+        "cult"
       ],
-      "language_layer": "Unassigned",
-      "language_family": "Unassigned",
+      "language_layer": "Semitic",
+      "language_family": "Semitic",
       "attestation_count": 1,
       "attestations": [
         "CHIC_222"
@@ -1164,7 +1171,7 @@
           "raw_sequence": "042-019-070-009 ><"
         }
       ],
-      "note": "Face β of the three-sided prism CHIC_222, of unknown provenance, hard stone (?) and known from a cast, 042-019-070-009 >< (CHIC 1996, 237)."
+      "note": "Face β of the three-sided prism CHIC_222, of unknown provenance, hard stone (?) and known from a cast, 042-019-070-009 ><, or 042-019-009-070; face c is missing (CMS XI, 331; CHIC 1996, 237).\n\nʾaṣanay 'axe', written with the double axe 042 at its head. Akkadian attests ḫaṣṣinnu 'axe' from Old Akkadian on, a loanword in Sumerian and Hittite (CAD Ḫ, 133), and Targum Jonathan has ḥaṣṣīnā (Isa 44:12). Greek ἀξίνη 'axe', in Hesychius δίστομος πέλεκυς 'two-edged axe', lacks the laryngeal, and the CH spelling writes none. Beekes (2010, 111) reports Ruijgh's remark that -in- is a typical substrate suffix and that \"the sign for a in Linear B is a double axe\", and Szemerényi's that the Akkadian and Aramaic words \"must be the same word\"; he himself proposes that the Semitic and Greek words are loans from an Anatolian language. Rival reading: a personal name, as Amorite ʾASIN-I, A-SI-NI (Gelb 1980, no. 519), beside ʾAŚIN-U and ʾAŚIN-UM (nos. 520, 522), or Hebrew ʾAsnāh, \"? Eg.\" (Ezr 2:50; HALOT 74)."
     },
     {
       "word": "A-SA-RE",
@@ -1450,26 +1457,33 @@
       "word": "A-U*-Ṯ",
       "ch_sequence": "042-028-005",
       "sign_value_basis": "042=a PROBABLE; 028=u SPECULATIVE; 005=ṯ CANDIDATE (alt: z)",
-      "reading": "a-u*-ṯ",
-      "meaning": "unassigned group on face α of the Malia prism CHIC_280",
-      "root": "",
+      "reading": "Ġawṯ",
+      "meaning": "Ġawṯ, 'Help' (personal name)",
+      "root": "ġ-w-ṯ",
       "proto_semitic": null,
-      "cognates": {},
+      "cognates": {
+        "Arabic": "ġawṯ, proper name, of ġwṯ IV 'to help' (HALOT 804); Yaġūṯ, idol of the Madhḥij at Jurash (Faris 1952, 9–10)",
+        "Hebrew": "ʿûšû (Joel 4:11), \"meaning uncertain\", perhaps 'come to help!' (HALOT 804); yĕʿûš Jeush, 'may (God) help' (Gen 36:5; HALOT 420)",
+        "Amorite": "ʾ?WŠ?, probably ʿWŠ 'to help' (Gelb 1980, 15): Yaʾūšu, IA-U₂-ŠU (no. 3575); Yaʾūš-Haddu, IA-UŠ-DIM, IA-U₂-UŠ-DIM, IA-UŠ₂-DIM (nos. 3587, 3579, 3589); ʾUwšān, ḪU-ŠA-NU-UM (no. 2332) beside U₂-ŠA-AN (no. 6204)",
+        "Ancient North Arabian": "Thamudic ġwṯ, Safaitic ġ(w)ṯ and ġwṯʾl, proper names (HALOT 804); Safaitic ġṯ 'aid; provision; rain', ʾġṯ 'to send rain; to aid' (Al-Jallad 2026, 57–58)",
+        "Nabataean": "ʿwtw, ʿwtʾl, proper names (HALOT 804)",
+        "Mehri": "ġōṯ 'to help' (HALOT 804)"
+      },
       "symmetric_rivals": {},
       "linear_a_parallels": [],
-      "tier": 0,
-      "confidence": "UNASSIGNED",
-      "confidence_score": 0.0,
-      "semantic_field": "unassigned",
+      "tier": 1,
+      "confidence": "SPECULATIVE",
+      "confidence_score": 0.2,
+      "semantic_field": "personal_name",
       "tags": [
         "seal",
         "prism",
         "hard_stone",
         "malia",
-        "unassigned_control"
+        "personal_name"
       ],
-      "language_layer": "Unassigned",
-      "language_family": "Unassigned",
+      "language_layer": "Semitic",
+      "language_family": "Semitic",
       "attestation_count": 1,
       "attestations": [
         "CHIC_280"
@@ -1482,7 +1496,7 @@
           "raw_sequence": "042-028-005 ><"
         }
       ],
-      "note": "Face α of the four-sided chalcedony prism CHIC_280 from Malia, 042-028-005 >< (HM/Coll. G. 3336; CHIC 1996, 267)."
+      "note": "Face α of the four-sided chalcedony prism CHIC_280 from Malia, its one inscribed face, 042-028-005 >< (HM/Coll. G. 3336; CHIC 1996, 267).\n\nĠawṯ 'Help' (personal name), read rightward, as 042 stands first in 69 CH groups and 005 last in 46. The initial guttural goes unwritten, as Old Babylonian scribes left it in names of the same root: Gelb (1980, 15) sets \"ʾ?WŠ?, probably ʿWŠ 'to help'\" over Yaʾūšu, IA-U₂-ŠU (no. 3575), and Yaʾūš-Haddu, IA-UŠ-DIM at Mari (no. 3587), and over ʾUwšān, spelled ḪU-ŠA-NU-UM (no. 2332) beside U₂-ŠA-AN (no. 6204). Hebrew attests the root in Jeush, yĕʿûš, \"'may (God) help'\" (Gen 36:5; HALOT 420), and HALOT 804 sets ʿûšû (Joel 4:11), \"meaning uncertain\", beside Arabic ġwṯ IV 'to help' and the name ġawṯ. Safaitic attests ġṯ 'aid; provision; rain' (Al-Jallad 2026, 57), and Yaġūṯ was the idol of the Madhḥij at Jurash (Faris 1952, 9–10). Rival reading: leftward, ṯ-u-a, ṯuʿ 'hero, noble', the title of Kirta and of the dead kings of Ugarit (DULAT 879–880), Hebrew šôaʿ 'noble, eminent' (HALOT 1444)."
     },
     {
       "word": "A₂*-DU-Ṯ",
@@ -1533,22 +1547,26 @@
       "word": "A₂*-RO*",
       "ch_sequence": "025-010",
       "sign_value_basis": "025=a₂ (ḥa) SPECULATIVE (alt: da₂; te rejected vs. 029); 010=ro SPECULATIVE",
-      "reading": "a₂*-ro* (ḥa*-ro*)",
-      "meaning": "unassigned group on face a2 of the Knossos medallion CHIC_043",
+      "reading": "Ḥār",
+      "meaning": "Hur (personal name)",
       "root": "",
-      "cognates": {},
+      "cognates": {
+        "Hebrew": "Ḥûr, the name of Moses' companion and of Bezalel's grandfather (Exod 17:10; 31:2; HALOT 299)",
+        "Egyptian": "Ḥr 'Horus', ḫa-a-ra- in the name ḫa-a-ra-ma-aš-ši 'Horus is born' (EA 20:33; Hess 1993, 73–74)",
+        "Phoenician": "ḤR 'Hor or Hur, meaning uncertain'; ʿBDḤR ʿAbd-Ḥor 'servant of Horus' (Krahmalkov 2000, 195, 355)"
+      },
       "symmetric_rivals": {},
       "linear_a_parallels": [],
-      "tier": 0,
-      "confidence": "UNASSIGNED",
-      "confidence_score": 0.0,
-      "semantic_field": "administrative",
+      "tier": 1,
+      "confidence": "SPECULATIVE",
+      "confidence_score": 0.2,
+      "semantic_field": "personal_name",
       "tags": [
         "medallion",
-        "unassigned_control"
+        "personal_name"
       ],
-      "language_layer": "Unassigned",
-      "language_family": "Unassigned",
+      "language_layer": "Northwest Semitic loanword (Egyptian origin)",
+      "language_family": "Semitic",
       "attestation_count": 1,
       "attestations": [
         "CHIC_043"
@@ -1561,7 +1579,7 @@
           "raw_sequence": "025-010 | 024-050"
         }
       ],
-      "note": "Face a2 of the Knossos medallion CHIC_043 (HM 1269; CHIC 1996, 95), before ni*-ti*; a1 reads [007]-ro*-[006]-ri*, face b na*-ka-ka *153 (wheat) 32.",
+      "note": "Face a2 of the Knossos medallion CHIC_043 (HM 1269; CHIC 1996, 95), before ni*-ti*; a1 reads [007]-ro*-qa*-ri* >?, face b na*-ka-ka *153 (wheat) 32, with *153 in italics, as doubtful.\n\nḤār, Hur, a personal name on the medallion that has an allotment of wheat on face b: Hebrew Ḥûr, the name of Moses' companion (Exod 17:10) and of Bezalel's grandfather (Exod 31:2), also borne in Egyptian Aramaic, Old South Arabian, Safaitic, Thamudic and Nabataean, from Arabic ḥuwār 'baby camel or donkey', Akkadian ḫūru 'son' or Egyptian Ḥr 'Horus' (HALOT 299). In the Amarna letters Horus is ḫa-a-ra-, with the a of 025, in the Egyptian name ḫa-a-ra-ma-aš-ši 'Horus is born' (EA 20:33; Hess 1993, 73–74). Krahmalkov (2000, 195) keeps the Phoenician and Punic name ḤR, Hōr or Hūr, \"meaning uncertain\", apart from ḤR Horus in ʿbdḥr 'Servant of Horus'. Rival reading: Ḫaru, the Hurrian name of Linear A A-RU (HT 9a, HT 49a); with 025 at its alternate value da₂, dr 'circle' (DULAT 277).",
       "proto_semitic": null
     },
     {
@@ -3359,24 +3377,33 @@
       "word": "JA-RO*",
       "ch_sequence": "038-010",
       "sign_value_basis": "038=ja PROBABLE; 010=ro SPECULATIVE",
-      "reading": "ja-ro*",
-      "meaning": "unassigned legend of fourteen seals",
-      "root": "",
-      "proto_semitic": null,
-      "cognates": {},
+      "reading": "yārēʾ",
+      "meaning": "God-fearing, reverent (seal formula)",
+      "root": "y-r-ʾ",
+      "proto_semitic": {
+        "id": "S17",
+        "form": "*yarVʾ-"
+      },
+      "cognates": {
+        "Hebrew": "yārēʾ 'fearing, in fear of' (HALOT 433)",
+        "Ugaritic": "/y-r-ʔ/ 'to be afraid, frightened' (KTU 1.5 II 6; 1.6 VI 30; DULAT 962)",
+        "Amorite": "ia-ra-a-nu, a name of |y-r-ʔ| 'to fear' (GlOS 2, 352)"
+      },
       "symmetric_rivals": {},
-      "linear_a_parallels": [],
-      "tier": 0,
-      "confidence": "UNASSIGNED",
-      "confidence_score": 0.0,
-      "semantic_field": "unassigned",
+      "linear_a_parallels": [
+        "I-NA-JA-RE-TA hinna yarēʾat-[…] 'behold, she who reveres…', yarēʾat the feminine construct of yārēʾ, broken after TA (AP Za 2)"
+      ],
+      "tier": 1,
+      "confidence": "SPECULATIVE",
+      "confidence_score": 0.2,
+      "semantic_field": "title",
       "tags": [
         "seal_formula",
         "prism",
-        "unassigned_control"
+        "title"
       ],
-      "language_layer": "Unassigned",
-      "language_family": "Unassigned",
+      "language_layer": "Semitic",
+      "language_family": "Semitic",
       "attestation_count": 14,
       "attestations": [
         "CHIC_181",
@@ -3480,7 +3507,7 @@
           "raw_sequence": "038-010"
         }
       ],
-      "note": "Legend of fourteen seals, the round seal CHIC_181 and three- and four-sided prisms from Malia, Sitia, Kastelli, Lakonia, Mirabello and unrecorded find-places (CHIC 1996, 216–289); CHIC prints both signs in italics, as doubtful, on α of CHIC_311. On the prisms it stands beside [044]-ta* (044-049), [044]-ṯ (044-005) and 036-092; no seal carries both ja-ro* and ja-ro*-re (038-010-031)."
+      "note": "Legend of fourteen seals, the round seal CHIC_181 and three- and four-sided prisms from Malia, Sitia, Kastelli, Lakonia, Mirabello and unrecorded find-places (CHIC 1996, 216–289); CHIC prints both signs in italics, as doubtful, on α of CHIC_311. On the prisms it stands beside [044]-ta* (044-049), [044]-ṯ (044-005) and 036-092; no seal carries both ja-ro* and ja-ro*-re (038-010-031).\n\nyārēʾ 'God-fearing', ja-ro*-re yarēʾ-ʾil without ʾil, as ka-na* Qanay is the short form of ka-na*-re Qanāʾil. CHIC_286 has the two short forms together, ja-ro* on α and ka-na* on β. Bare 036-092 stands beside it on CHIC_265 and CHIC_288, the full 036-092-031 on CHIC_258; on CHIC_297, beside the same [044] groups, 038-008 and 036-010 take the places of ja-ro* and 036-092. The root is Hebrew yārēʾ 'fearing' (HALOT 433) and Ugaritic /y-r-ʔ/ 'to be afraid, frightened' (DULAT 962), with the Amorite name ia-ra-a-nu (GlOS 2, 352). Rival root: r-w-m, yarūm 'is exalted', as Linear A JA-RE-MI Yarīm (HT 87), JA-RU-MA-NE Yarīmān (PH 7a) and JA-RU in A-MI-JA-RU ʿAmmī-yarūm. Rival reading: the Amorite name ia-a-ar, JAʾAR, which Gelb (1980, no. 2786) leaves without a root, beside ia-ar-i-i[l-....], JAʾAR+ʾIL, broken after IL (no. 3062)."
     },
     {
       "word": "JA-RO*-*28B",
@@ -3523,23 +3550,31 @@
       "word": "JA-RO*-RE",
       "ch_sequence": "038-010-031",
       "sign_value_basis": "038=ja PROBABLE; 010=ro SPECULATIVE; 031=re PROBABLE",
-      "reading": "ja-ro*-re",
-      "meaning": "unassigned legend of twenty-five seals and sealings",
-      "root": "",
-      "proto_semitic": null,
-      "cognates": {},
+      "reading": "yarēʾ-ʾil",
+      "meaning": "one who fears El (seal formula)",
+      "root": "y-r-ʾ + ʾil",
+      "proto_semitic": {
+        "id": "S17",
+        "form": "*yarVʾ-"
+      },
+      "cognates": {
+        "Hebrew": "yārēʾ, cs. yərēʾ 'in fear of', with the genitive of God: yərēʾ ʾĕlōhîm (Gen 22:12), yərēʾ YHWH (Isa 50:10; HALOT 433)",
+        "Ugaritic": "/y-r-ʔ/ 'to be afraid, frightened' (KTU 1.5 II 6; 1.6 VI 30; DULAT 962)",
+        "Canaanite": "ir-e, of yrʾ 'be(come) afraid', beside Akkadian pal-ha-ku 'I am afraid' (EA 155:33)"
+      },
       "symmetric_rivals": {},
-      "tier": 0,
-      "confidence": "UNASSIGNED",
-      "confidence_score": 0.0,
-      "semantic_field": "unassigned",
+      "tier": 1,
+      "confidence": "SPECULATIVE",
+      "confidence_score": 0.2,
+      "semantic_field": "title",
       "tags": [
         "seal_formula",
         "prism",
-        "unassigned_control"
+        "title",
+        "theophoric"
       ],
-      "language_layer": "Unassigned",
-      "language_family": "Unassigned",
+      "language_layer": "Semitic",
+      "language_family": "Semitic",
       "attestation_count": 25,
       "attestations": [
         "CHIC_162",
@@ -3720,8 +3755,10 @@
           "raw_sequence": "038-010-031["
         }
       ],
-      "note": "Legend of twenty-five seals and sealings, most of them three- and four-sided prisms; the others are the elliptical seal CHIC_195, the eight-sided prism CHIC_314 from Neapolis, and impressions on a nodule and a sealing from Knossos (CHIC_162, CHIC_169). Find-places run from Knossos to Palaikastro, Zakros and the Petras prism PE S (3/4) 01 (CHIC 1996, 205–291). On the prisms it stands beside 036-092(-031), [044]-ṯ (044-005) and [044]-ta* (044-049); no seal carries both ja-ro*-re and ja-ro* (038-010). CHIC places the X between 038 and 010 on CHIC_272 α and CHIC_298 γ.",
-      "linear_a_parallels": []
+      "note": "Legend of twenty-five seals and sealings, most of them three- and four-sided prisms; the others are the elliptical seal CHIC_195, the eight-sided prism CHIC_314 from Neapolis, and impressions on a nodule and a sealing from Knossos (CHIC_162, CHIC_169). Find-places run from Knossos to Palaikastro, Zakros and the Petras prism PE S (3/4) 01 (CHIC 1996, 205–291). On the prisms it stands beside 036-092(-031), [044]-ṯ (044-005) and [044]-ta* (044-049); no seal carries both ja-ro*-re and ja-ro* (038-010). CHIC places the X between 038 and 010 on CHIC_272 α and CHIC_298 γ.\n\nyarēʾ-ʾil 'one who fears El': yārēʾ 'fearing' in construct with ʾil, as Hebrew has yərēʾ ʾĕlōhîm 'one who fears God' (Gen 22:12) and yərēʾ YHWH (Isa 50:10; HALOT 433). Bare ja-ro* stands on fourteen seals, as ka-na* Qanay is the short form of ka-na*-re Qanāʾil. Its partner on seven prisms, 036-092-031, reads dr ỉl 'the circle of El' (KTU 1.15 III 19; DULAT 277) with de, the value Facchetti and Negri (2003, 149) give 036. Ugaritic has /y-r-ʔ/ 'to be afraid, frightened' (KTU 1.5 II 6; DULAT 962), and in the Tyre letter EA 155 the Canaanite ir-e, of yrʾ 'be(come) afraid', stands beside Akkadian pal-ha-ku 'I am afraid' (EA 155:33). Sanmartín (2024, 352) sets the Alalakh names ia-ri-la and ya-ra-a-ni beside the names of |y-r-ʔ| 'to fear', marked \"Cf.\" and \"(?)\".\n\nRival reading: the name Jeriel, Ιαρουηλ in the Lucianic Septuagint, 'may God see' or 'God saw (me)' (1 Chr 7:2; HALOT 438). Gelb (1980, nos. 2786, 3062) lists an Amorite pair of the same build, ia-a-ar JAʾAR and ia-ar-i-i[l-....] JAʾAR+ʾIL, broken after IL, and gives JAʾAR no root. Rival root: r-w-m, yarīm-ʾil 'El is exalted', as in the Amorite Yarīm- names, ia-ri-im- (Gelb 1980, nos. 3432–3442), the m unwritten as in Linear A JA-RU-MA-NE Yarīmān (PH 7a) and A-MI-JA-RU ʿAmmī-yarūm.",
+      "linear_a_parallels": [
+        "I-NA-JA-RE-TA hinna yarēʾat-[…] 'behold, she who reveres…', yarēʾat the feminine construct of yārēʾ, broken after TA (AP Za 2)"
+      ]
     },
     {
       "word": "JA-RO*-SU",
@@ -4716,7 +4753,7 @@
           "raw_sequence": "070-047-047 | *153 32"
         }
       ],
-      "note": "Face b of the Knossos clay medallion CHIC_043 (HM 1269; CHIC 1996, 95), na*-ka-ka over *153 32, with *153 in italics, as doubtful; face a has [007]-ro*-[006]-ri* and a₂*-ro* | ni*-ti*. Ja-ka-ka (038-047-047) heads the first row of the Phaistos tablet CHIC_122 before *153 and three other commodities (CHIC 1996, 182). Rival: ḥ-g-g 'we keep the feast', Hebrew ḥgg 'to celebrate a feast, make pilgrimage' (HALOT 290); kakkaru 'metal disk (weighing one talent), round loaf of bread' (CAD K 49), Ugaritic kkr 'talent' (DULAT 430–431).",
+      "note": "Face b of the Knossos clay medallion CHIC_043 (HM 1269; CHIC 1996, 95), na*-ka-ka over *153 32, with *153 in italics, as doubtful; face a has [007]-ro*-qa*-ri* >? and a₂*-ro* | ni*-ti*. Ja-ka-ka (038-047-047) heads the first row of the Phaistos tablet CHIC_122 before *153 and three other commodities (CHIC 1996, 182). Rival: ḥ-g-g 'we keep the feast', Hebrew ḥgg 'to celebrate a feast, make pilgrimage' (HALOT 290); kakkaru 'metal disk (weighing one talent), round loaf of bread' (CAD K 49), Ugaritic kkr 'talent' (DULAT 430–431).",
       "linear_a_parallels": []
     },
     {
@@ -4896,24 +4933,32 @@
       "word": "NA*-U*-NU*",
       "ch_sequence": "070-028-041",
       "sign_value_basis": "070=na SPECULATIVE; 028=u SPECULATIVE; 041=nu SPECULATIVE",
-      "reading": "na*-u*-nu*",
-      "meaning": "unassigned seal legend on the vase handle CHIC_133 from Myrtos-Pyrgos",
-      "root": "",
-      "proto_semitic": null,
-      "cognates": {},
+      "reading": "Nawnu",
+      "meaning": "Nawnu, 'Fish' (personal name)",
+      "root": "n-w-n",
+      "proto_semitic": {
+        "id": "2463",
+        "form": "*nūn-"
+      },
+      "cognates": {
+        "Hebrew": "nûn, n.m. 'fish', the father of Joshua (Ex 33:11), nôn at 1 Chr 7:27; Septuagint and Josephus Ναυη, from ΝΑΥΝ (HALOT 681)",
+        "Akkadian": "nūnu 'fish', from Old Babylonian on, spelled nu-ū-nu, accusative nu-ū-na (CAD N/2 336–337); the name Nūnu (HALOT 681)",
+        "Arabic": "nūn, pl. ʾanwān and nīnān, 'poisson, surtout grand'; nūnat 'un gros poisson'; ḏū n-nūn 'l'homme au poisson', Jonah (Kazimirski 2, 1373; Q 21:87)",
+        "Aramaic": "nūn 'fish' in Jewish, Samaritan, Christian Palestinian, Syriac and Mandaic Aramaic (HALOT 681)"
+      },
       "symmetric_rivals": {},
       "linear_a_parallels": [],
-      "tier": 0,
-      "confidence": "UNASSIGNED",
-      "confidence_score": 0.0,
-      "semantic_field": "unassigned",
+      "tier": 1,
+      "confidence": "SPECULATIVE",
+      "confidence_score": 0.2,
+      "semantic_field": "personal_name",
       "tags": [
         "seal_impression",
         "vase",
-        "unassigned_control"
+        "personal_name"
       ],
-      "language_layer": "Unassigned",
-      "language_family": "Unassigned",
+      "language_layer": "Semitic",
+      "language_family": "Semitic",
       "attestation_count": 1,
       "attestations": [
         "CHIC_133"
@@ -4923,10 +4968,10 @@
           "id": "CHIC_133",
           "site": "Myrtos-Pyrgos",
           "face": "a",
-          "raw_sequence": "070-028-041 0"
+          "raw_sequence": "070-028-041 {!} 0"
         }
       ],
-      "note": "Stamped on the clay vase handle CHIC_133 from Myrtos-Pyrgos, the seal legend 070-028-041 (HM 1096; CHIC 1996, 191)."
+      "note": "Clay vase handle CHIC_133 from Myrtos-Pyrgos (HM 1096), impressed by a one-faced seal: 070-028-041 {!} 0, a ring with a sign used as decoration after 041 (CHIC 1996, 191).\n\nNawnu 'Fish' (personal name). CHIC marks the group as a ring, but the decoration stands between 041 and 070, where its ends meet: a start at 028 would set it inside the word. Read rightward, 028 after na writes the w of -aw, as in a-u*-ṯ Ġawṯ, and the final u keeps the nominative. Hebrew attests the name in Nûn 'fish', the father of Joshua (Ex 33:11; HALOT 681); 1 Chr 7:27 has nôn, and the Septuagint and Josephus have Ναυη, from ΝΑΥΝ, with the diphthong that na-u- writes. Akkadian has nūnu 'fish' from Old Babylonian on (CAD N/2 336) and the name Nūnu (HALOT 681). In Arabic, nūn 'poisson, surtout grand' takes the plural ʾanwān, and ḏū n-nūn 'the man of the fish' is Jonah (Kazimirski 2, 1373; Q 21:87). Leftward, nu-u-na gives the same word, which Akkadian scribes spelled nu-ū-nu and, in the accusative, nu-ū-na (CAD N/2 336–337). Rival reading: Egyptian Nwn 'Nun', the primeval waters (LGG III, 543), Coptic ⲛⲟⲩⲛ 'abyss; depth'."
     },
     {
       "word": "NE-DU-TA*-SU",
@@ -5054,7 +5099,7 @@
           "raw_sequence": "025-010 | 024-050"
         }
       ],
-      "note": "Face a2 of the Knossos medallion CHIC_043 (HM 1269; CHIC 1996, 95), after a₂*-ro*; a1 reads [007]-ro*-[006]-ri* >?, face b na*-ka-ka 'it was allotted' *153 (wheat) 32."
+      "note": "Face a2 of the Knossos medallion CHIC_043 (HM 1269; CHIC 1996, 95), after a₂*-ro*; a1 reads [007]-ro*-qa*-ri* >?, face b na*-ka-ka 'it was allotted' *153 (wheat) 32."
     },
     {
       "word": "SI*-RE-NU*",
@@ -5241,24 +5286,28 @@
       "word": "PI*-KI-NU*",
       "ch_sequence": "020-016-041",
       "sign_value_basis": "020=pi SPECULATIVE; 016=ki CANDIDATE; 041=nu SPECULATIVE",
-      "reading": "pi*-ki-nu*",
-      "meaning": "unassigned group on face α of the Malia medallion CHIC_082",
-      "root": "",
+      "reading": "bikīnu",
+      "meaning": "trough, tub",
+      "root": "bukinn- (loanword)",
       "proto_semitic": null,
-      "cognates": {},
+      "cognates": {
+        "Akkadian": "buginnu, bukinnu, lexical bu-ki-i-nu, bu-ki-nu-um 'trough, bucket (a watertight container made of reeds or wood for holding liquids)' (CAD B, 306–307)",
+        "Hittite": "GIŠ.BUGIN, wooden vessels that draw water, hold wine or pour libations (CAD B, 307)",
+        "Sumerian": "bunin, bugin (CAD B, 306)"
+      },
       "symmetric_rivals": {},
       "linear_a_parallels": [],
-      "tier": 0,
-      "confidence": "UNASSIGNED",
-      "confidence_score": 0.0,
-      "semantic_field": "unassigned",
+      "tier": 1,
+      "confidence": "SPECULATIVE",
+      "confidence_score": 0.2,
+      "semantic_field": "vessel",
       "tags": [
         "medallion",
         "malia_mu",
-        "unassigned_control"
+        "vessel"
       ],
-      "language_layer": "Unassigned",
-      "language_family": "Unassigned",
+      "language_layer": "Semitic",
+      "language_family": "Semitic",
       "attestation_count": 1,
       "attestations": [
         "CHIC_082"
@@ -5271,7 +5320,7 @@
           "raw_sequence": "020-016-041 ><"
         }
       ],
-      "note": "Face α of the clay medallion CHIC_082 from Malia, Quartier Mu, 020-016-041 ><, with face β blank (HM 1664; CHIC 1996, 135)."
+      "note": "Face α of the clay medallion CHIC_082 from Malia, Quartier Mu, 020-016-041 ><, with face β blank: one of twelve medallions from the quarter with one inscribed face and no numbers (HM 1664; CHIC 1996, 135), among them si*-ja-te* 'dry land' (CHIC_072) and i*-du-ra 'granary' (CHIC_076).\n\nbikīnu 'trough, tub'. Akkadian attests buginnu, also bukinnu, in the lexical lists bu-ki-i-nu and bu-ki-nu-um, 'trough, bucket (a watertight container made of reeds or wood for holding liquids)', which drew water for rites, served beer and held dough; Hittite scribes wrote GIŠ.BUGIN for wooden vessels that draw water, hold wine or pour libations, and Sumerian has bunin and bugin (CAD B, 306–307). CH does not mark voicing, so 020 writes the b. Rival reading: the Amorite name BIKIN-UM (Gelb 1980, nos. 1211, 1248), with BIKIN-IJA (no. 1249); read leftward, nu-ki-pi gives Ugaritic nqp(n)t 'turn, (yearly) cycle' (DULAT 632)."
     },
     {
       "word": "RA-DU-*28B",
@@ -5966,25 +6015,34 @@
       "word": "U*-TA₂*-TA*-KA",
       "ch_sequence": "028-061-049-047",
       "sign_value_basis": "028=u SPECULATIVE; 061=ta₂ SPECULATIVE; 049=ta SPECULATIVE; 047=ka CANDIDATE",
-      "reading": "u*-ta₂*-ta*-ka",
-      "meaning": "unassigned legend of the round signet CHIC_186 from Kalo Chorio",
-      "root": "",
-      "proto_semitic": null,
-      "cognates": {},
+      "reading": "ʿUqdat",
+      "meaning": "ʿUqdat, 'Knot' (personal name)",
+      "root": "ʿ-q-d",
+      "proto_semitic": {
+        "id": "409",
+        "form": "*ʕVḳid-"
+      },
+      "cognates": {
+        "Arabic": "ʿuqdah 'knot' (Q 2:235, 2:237, 20:27), pl. ʿuqad (Q 113:4); ʿaqada 'to tie a knot, bind' (HALOT 873)",
+        "Hebrew": "ʿāqad 'to truss together the legs of an animal for sacrifice' (Gen 22:9); ʿāqōd 'banded, striped'; the place name ʿēqed (HALOT 873)",
+        "Aramaic": "Jewish Aramaic ʿqd 'to bind hands or feet rigid'; Syriac 'to put in fetters' (HALOT 873)",
+        "Geʿez": "ʿaqada 'to bind, put in fetters, tie up' (HALOT 873)",
+        "Ancient North Arabian": "ʿqdt and ʿqd, personal names (Harding 1971, 426)"
+      },
       "symmetric_rivals": {},
       "linear_a_parallels": [],
-      "tier": 0,
-      "confidence": "UNASSIGNED",
-      "confidence_score": 0.0,
-      "semantic_field": "unassigned",
+      "tier": 1,
+      "confidence": "SPECULATIVE",
+      "confidence_score": 0.2,
+      "semantic_field": "personal_name",
       "tags": [
         "seal",
         "round_signet",
         "hard_stone",
-        "unassigned_control"
+        "personal_name"
       ],
-      "language_layer": "Unassigned",
-      "language_family": "Unassigned",
+      "language_layer": "Semitic",
+      "language_family": "Semitic",
       "attestation_count": 1,
       "attestations": [
         "CHIC_186"
@@ -5997,7 +6055,7 @@
           "raw_sequence": "X 028-061-049-047 0"
         }
       ],
-      "note": "The legend of the white carnelian round signet CHIC_186 from Kalo Chorio, X u*-ta₂*-ta*-ka (AM 1938.932; CHIC 1996, 218)."
+      "note": "The white carnelian round signet CHIC_186 from Kalo Chorio, X 028-061-049-047 0, a ring with an initial cross (AM 1938.932; CHIC 1996, 218–219).\n\nʿUqdat 'Knot' (personal name), read from the cross against the printed order; CHIC (1996, 63) takes a ring with an initial cross either way. So read, u-ka-ta-ta₂ ends in 061, the sign's usual place, as da-ka-ta₂ daqqat does, and ta₂ writes the feminine -t. Harding (1971, 426) indexes the name ʿqdt from four inscriptions, beside ʿqd. The root is ʿ-q-d 'bind, knot': Arabic ʿuqdah 'knot' (Q 20:27), Hebrew ʿāqad 'to truss together the legs of an animal for sacrifice' at Gen 22:9, Jewish Aramaic and Syriac ʿqd and Geʿez ʿaqada (HALOT 873). U writes ʿu as in Linear A U-TA₂ ʿŪta. Here 049 writes d, which 057 da writes elsewhere; del Olmo Lete and Sanmartín (2015, 264) compare the syllabic da-dá-a and ta-di-e, both with TA, for the Ugarit name ddy. Al-Jallad (2026b, 33) glosses the Taymanitic name ʿqds¹ 'Perhaps his bond'. Rival reading: ʿUkdat, the same signs with k for q, Safaitic ʿkdt 'power, strength' (Harding 1971, 428)."
     },
     {
       "word": "U*-TE*-PU*",
@@ -6140,23 +6198,31 @@
       "word": "RO*-RE",
       "ch_sequence": "010-031",
       "sign_value_basis": "010=ro SPECULATIVE; 031=re PROBABLE",
-      "reading": "ro*-re",
-      "meaning": "unassigned group on face α of the three-sided prism CHIC_254",
-      "root": "",
-      "proto_semitic": null,
-      "cognates": {},
+      "reading": "⟨ya⟩rēʾ-ʾil",
+      "meaning": "one who fears El (seal formula, with 038 restored)",
+      "root": "y-r-ʾ + ʾil",
+      "proto_semitic": {
+        "id": "S17",
+        "form": "*yarVʾ-"
+      },
+      "cognates": {
+        "Hebrew": "yārēʾ, cs. yərēʾ 'in fear of', with the genitive of God (Gen 22:12; Isa 50:10; HALOT 433)",
+        "Ugaritic": "/y-r-ʔ/ 'to be afraid, frightened' (DULAT 962)"
+      },
       "symmetric_rivals": {},
       "linear_a_parallels": [],
-      "tier": 0,
-      "confidence": "UNASSIGNED",
-      "confidence_score": 0.0,
-      "semantic_field": "unassigned",
+      "tier": 1,
+      "confidence": "SPECULATIVE",
+      "confidence_score": 0.15,
+      "semantic_field": "title",
       "tags": [
         "prism",
-        "unassigned_control"
+        "seal_formula",
+        "title",
+        "theophoric"
       ],
-      "language_layer": "Unassigned",
-      "language_family": "Unassigned",
+      "language_layer": "Semitic",
+      "language_family": "Semitic",
       "attestation_count": 1,
       "attestations": [
         "CHIC_254"
@@ -6169,7 +6235,7 @@
           "raw_sequence": "010-031"
         }
       ],
-      "note": "Face α of the three-sided grey and brown jasper prism CHIC_254, from Crete with no recorded findspot (Metaxas Collection 181; CMS IV, 137; CHIC 1996, 253). Face β has 044-005, and γ 036-092-031 >?, which CHIC compares with β of CHIC_272. For α its apparatus reads \"Compléter <038>-010-031 (24 exemples) ??\", the group ja-ro*-re; on seven other prisms ja-ro*-re stands beside 036-092-031, as here."
+      "note": "Face α of the three-sided grey and brown jasper prism CHIC_254, from Crete with no recorded findspot (Metaxas Collection 181; CMS IV, 137; CHIC 1996, 253). Face β has 044-005, and γ 036-092-031 >?, which CHIC compares with β of CHIC_272. For α its apparatus reads \"Compléter <038>-010-031 (24 exemples) ??\", the group ja-ro*-re; on seven other prisms ja-ro*-re stands beside 036-092-031, as here.\n\nWith 038 restored, ⟨ja⟩-ro*-re reads yarēʾ-ʾil 'one who fears El', the legend of twenty-five other seals and sealings. Rival readings, as for ja-ro*-re: the name Jeriel 'may God see' (HALOT 438) and, of r-w-m, yarīm-ʾil 'El is exalted'."
     },
     {
       "word": "RO*-RU*-U*",
@@ -6422,22 +6488,32 @@
       "word": "SA-DI-JA-RE",
       "ch_sequence": "019-039-038-031",
       "sign_value_basis": "019=sa PROBABLE; 039=di CANDIDATE; 038=ja PROBABLE; 031=re PROBABLE",
-      "reading": "sa-di-ja-re",
-      "meaning": "unassigned group on face γ of the four-sided prism CHIC_303",
-      "root": "",
-      "cognates": {},
+      "reading": "Šadiya-ʾil",
+      "meaning": "Šadiya-ʾil, 'Šadday is El' (personal name)",
+      "root": "š-d-(d) + ʾil",
+      "cognates": {
+        "Amorite": "ŠADW-I+ʾIL, SA-DI-DINGIR (Gelb 1980, no. 5384); ŠADW-I+MA+ʾIL, ŠA-DI-MA-DINGIR (no. 5783); Šadā or Šadaj, DN, beside šadūm 'mountain', \"also deified\" (Gelb 1980, 33)",
+        "Hebrew": "šadday, DN, in ʾēl šadday (Gen 17:1; HALOT 1420) and the name ʿammîšadday (Num 1:12; HALOT 845)",
+        "Egyptian": "śa-di-ʿ-m-i, śadê-ʿammi (HALOT 1421)",
+        "Ugaritic": "šdy, PN, ša-du-ya, ša-de₄-ya (DULAT 799); šdyn, PN, ša-de₄-ia-nu (DULAT 799–800)",
+        "Phoenician": "ŠD (ŠDʾ), \"a deity worshipped at Sidon\" (Krahmalkov 2000, 457); ŠDʾ 'Mountain', \"Deity or divine epithet\" (Benz 1972, 414)"
+      },
       "symmetric_rivals": {},
-      "linear_a_parallels": [],
-      "tier": 0,
-      "confidence": "UNASSIGNED",
-      "confidence_score": 0.0,
-      "semantic_field": "unassigned",
-      "tags": [
-        "prism",
-        "unassigned_control"
+      "linear_a_parallels": [
+        "SI-DI-JA 'Šidiya' (HT 126a)"
       ],
-      "language_layer": "Unassigned",
-      "language_family": "Unassigned",
+      "tier": 1,
+      "confidence": "SPECULATIVE",
+      "confidence_score": 0.2,
+      "semantic_field": "personal_name",
+      "tags": [
+        "seal",
+        "prism",
+        "personal_name",
+        "theophoric"
+      ],
+      "language_layer": "Semitic",
+      "language_family": "Semitic",
       "attestation_count": 1,
       "attestations": [
         "CHIC_303"
@@ -6450,8 +6526,11 @@
           "raw_sequence": "019-039-038-031 ><"
         }
       ],
-      "note": "Face γ of the four-sided chalcedony prism CHIC_303, of uncertain provenance, 019-039-038-031 >< with 019 and 038 in italics, as doubtful (Metropolitan Museum 26.31.157; CMS XII, 109; CHIC 1996, 282–283). Face α has X 062-020-028, β a-ma-ta₂* 'maidservant' and δ 044-049. CHIC marks the direction ><, so re-ja-di-sa reads as well.",
-      "proto_semitic": null
+      "note": "Face γ of the four-sided chalcedony prism CHIC_303, of uncertain provenance, 019-039-038-031 >< with 019 and 038 in italics, as doubtful (Metropolitan Museum 26.31.157; CMS XII, 109; CHIC 1996, 282–283). The other faces have X 062-020-028 on α, a-ma-ta₂* 'maidservant' on β and 044-049 on δ; the Adromili prism CHIC_293 has the same two groups beside ja-ro*-re yarēʾ-ʾil.\n\nŠadiya-ʾil 'Šadday is El': the god Šadday, written Šadiya as the Ugaritic name šdy is written ša-de₄-ya, with -031 ʾil, as ka-na*-re Qanāʾil stands beside ka-na* Qanay. Amorite attests the build in SA-DI-DINGIR, Šadwi-ʾil (Gelb 1980, no. 5384), and Gelb's glossary lists Šadā or Šadaj as a divine name beside šadūm 'mountain', \"also deified\" (1980, 33). In Hebrew the two elements stand in the other order, ʾēl šadday (Gen 17:1), and an Egyptian text has the name śa-di-ʿ-m-i, śadê-ʿammi (HALOT 1421). The Ugaritic šdy is also written ša-du-ya, and the name šdyn ša-de₄-ia-nu (DULAT 799–800); the Linear A tablet HT 126a has SI-DI-JA Šidiya. Krahmalkov (2000, 457) gives ŠD as a deity worshipped at Sidon. Rival reading: Šadiya-ʾūr 'Šadday is light', the name Shedeur, Samaritan šådiyyor, Septuagint Σεδιουρ (Num 1:5; HALOT 1422), with -031 for the r of ʾūr.",
+      "proto_semitic": {
+        "id": "2514",
+        "form": "*šad(d)-"
+      }
     },
     {
       "word": "SA-MI*-TA₂*",
@@ -6822,26 +6901,34 @@
       "word": "SE*-I*",
       "ch_sequence": "053-008",
       "sign_value_basis": "053=se SPECULATIVE; 008=i SPECULATIVE",
-      "reading": "se*-i*",
-      "meaning": "unassigned legend of the round signet CHIC_187 from Malia",
-      "root": "",
-      "proto_semitic": null,
-      "cognates": {},
+      "reading": "ʾIše",
+      "meaning": "ʾIše, 'Man (of …)' (personal name)",
+      "root": "ʾ-š",
+      "proto_semitic": {
+        "id": "5",
+        "form": "*ʾiš-"
+      },
+      "cognates": {
+        "Ugaritic": "išbʿl, syllabic i-ši-ᵈU, personal name (DULAT 112)",
+        "Phoenician": "ʾš 'man' (HALOT 43); the name element ʾŠ 'Man of' and the Punic name ʾŠʾ (Benz 1972, 277–278)",
+        "Hebrew": "ʾîš 'man' (HALOT 43–44); ʾÎšay beside Yišay, Jesse (1 Chr 2:13; HALOT 44, 446–447); the name ʾšʾ on a Samaria ostracon (Benz 1972, 278)",
+        "Old South Arabian": "ʾ(y)s 'someone, anybody' (HALOT 43)"
+      },
       "symmetric_rivals": {},
       "linear_a_parallels": [],
-      "tier": 0,
-      "confidence": "UNASSIGNED",
-      "confidence_score": 0.0,
-      "semantic_field": "unassigned",
+      "tier": 1,
+      "confidence": "SPECULATIVE",
+      "confidence_score": 0.2,
+      "semantic_field": "personal_name",
       "tags": [
         "seal",
         "round_signet",
         "hard_stone",
         "malia",
-        "unassigned_control"
+        "personal_name"
       ],
-      "language_layer": "Unassigned",
-      "language_family": "Unassigned",
+      "language_layer": "Semitic",
+      "language_family": "Semitic",
       "attestation_count": 1,
       "attestations": [
         "CHIC_187"
@@ -6854,7 +6941,7 @@
           "raw_sequence": "053-008 ><"
         }
       ],
-      "note": "On the rock-crystal round signet CHIC_187 from Malia, 053-008 >< (HM/Coll. G. 3344; CHIC 1996, 218)."
+      "note": "The rock-crystal round signet CHIC_187 from Malia, 053-008 >< (HM/Coll. G. 3344; CHIC 1996, 218–219).\n\nʾIše 'Man (of …)' (personal name), read from the hand against the printed order; CHIC (1996, 219) leaves the direction open. Over groups of fixed direction, 008 stands first in all four and last in none. The Ugarit texts have the name išbʿl, syllabic i-ši-ᵈU (DULAT 112). Of the explanations Benz (1972, 277–278) gives for the Phoenician name element ʾŠ, 'Man of' is the one he holds 'now confirmed' by that Ugarit name; under the element he lists the Punic name ʾŠʾ, and he notes a Hebrew ʾŠʾ on a Samaria ostracon. Jesse is once ʾÎšay (1 Chr 2:13), and among its etymologies HALOT (446–447) gives Noth's 'man of ?'. The root is *ʾiš- 'man', Hebrew ʾîš, Phoenician ʾš (HALOT 43). Rival reading: ʾiššê 'fire offerings', Linear A I-SI, with 053 as si; in CHIC's order, se-i, Hebrew śeh < *śay 'small livestock beast, sheep or goat' (HALOT 1310)."
     },
     {
       "word": "SE*-JA-DI",
@@ -7425,19 +7512,30 @@
       "word": "TA*-NU*-QA*-A₂*",
       "ch_sequence": "049-041-006-025",
       "sign_value_basis": "049=ta SPECULATIVE; 041=nu SPECULATIVE; 006=qa SPECULATIVE; 025=a₂ (ḥa) SPECULATIVE",
-      "reading": "ta*-nu*-qa*-a₂*",
-      "meaning": "unassigned group on two incised clay vases from Malia",
+      "reading": "tanūqah",
+      "meaning": "lament, cry",
+      "root": "ʾ-n-q",
+      "proto_semitic": {
+        "id": "K0586",
+        "form": "*ʾVnVq-"
+      },
+      "cognates": {
+        "Akkadian": "tanūqātu, written ta-nu-qa-tum, plurale tantum, 'cry, lament', OB, SB (CAD T 176)",
+        "Ugaritic": "tnqt (I) 'scream (?)': tṣr trm tnq[t] 'she sobbed, a scream (?) went up' (KTU 1.16 II 26, 34; DULAT 861)",
+        "Hebrew": "נָאַק 'to groan' (HALOT 658) and I אֲנָקָה 'sighing' (HALOT 72)"
+      },
       "symmetric_rivals": {},
-      "tier": 0,
-      "confidence": "UNASSIGNED",
-      "confidence_score": 0.0,
-      "semantic_field": "unassigned",
+      "linear_a_parallels": [],
+      "tier": 1,
+      "confidence": "SPECULATIVE",
+      "confidence_score": 0.2,
+      "semantic_field": "ritual",
       "tags": [
         "chamaizi_vase",
-        "unassigned_control"
+        "malia"
       ],
-      "language_layer": "Unassigned",
-      "language_family": "Unassigned",
+      "language_layer": "Semitic",
+      "language_family": "Semitic",
       "attestation_count": 2,
       "attestations": [
         "CHIC_316",
@@ -7457,11 +7555,7 @@
           "raw_sequence": "049-041-006-057"
         }
       ],
-      "note": "X 049-041-006-025 on the incised clay vase CHIC_316 from Malia Quartier Mu, MA/M Yb 01 (HM 18382; CHIC 1996, 295), and 049-041-006-057, with 057 in italics, as doubtful, on the incised clay vase CHIC_327 from the Malia Palace, MA/P Yb 03 (CHIC 1996, 311). CHIC cross-refers the two.",
-      "root": "",
-      "proto_semitic": null,
-      "cognates": {},
-      "linear_a_parallels": []
+      "note": "X 049-041-006-025 on the incised clay vase CHIC_316 from Malia Quartier Mu, MA/M Yb 01 (HM 18382; CHIC 1996, 295), and 049-041-006-057, with 057 in italics, as doubtful, on the incised clay vase CHIC_327 from the Malia Palace, MA/P Yb 03 (CHIC 1996, 311), where the fourth sign is only partly preserved. CHIC cross-refers the two. Alone on each vase, the word stands in pause, and a₂* writes the -ah of the pausal feminine, tanūqah for tanūqat-. Streck finds no trace of */ah/ in the Amorite names but gives /ah/, beside /a/ and /ā/, among the Semitic pausal endings (2000, 311–312 n. 1). Where the -t was lost, Hebrew, Aramaic and Arabic spelling marks the final vowel with h (Lipiński 1997, 198–199, 231). Rival: tanqītu 'libation' (CAD T 175), of naqû 'to pour out as a libation', for a pouring vessel."
     },
     {
       "word": "TE*-RU-TA*",
@@ -9105,5 +9199,5 @@
       "note": "Face c of the Knossos four-sided clay bar CHIC_066, KN Hh (08) 02, ]005-063 1, broken at the left before 005 (HM 1292; CHIC 1996, 121). On its sister bar CHIC_065, KN Hh (08) 01, the group of 1 on face a ends in the same two signs, 072-049-071-050-005-063 1, and both bars count *167, figs (*155) and *161 with the fractions Λ, Δ and Θ. Face a has ]ΛΔ *167 ΛΘ *155 Λ, face b ]029 and face d ]*182 12 *161 Θ."
     }
   ],
-  "updated_at": "2026-12-16"
+  "updated_at": "2026-12-18"
 }

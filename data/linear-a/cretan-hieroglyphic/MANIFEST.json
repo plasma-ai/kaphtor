@@ -59,7 +59,7 @@
     "syllabogram_comparative_words": 96,
     "syllabogram_words_pictured": 86,
     "syllabogram_words_abstract": 10,
-    "translations": 93,
+    "translations": 99,
     "lexicon_entries": 176,
     "regional_sign_matrix_rows": 105,
     "regional_sign_matrix_corpora": 10
@@ -78,12 +78,12 @@
       "sha256": "e670d2defa8eafced7d0d771589cdf9f9864fa433c855cd23cd4180ac0a65ef8"
     },
     "cretan_hieroglyphic_inscriptions.json": {
-      "bytes": 573360,
-      "sha256": "8c2a21596102b1dc3f384502cf7abfab8ab566a4b9ff926dd6681efc5012bac5"
+      "bytes": 573364,
+      "sha256": "23fb9ad5a7345cefba17c009fd37c4d1a141635a7d7dc5487759ae20ea324322"
     },
     "cretan_hieroglyphic_lexicon.json": {
-      "bytes": 333078,
-      "sha256": "1aa8308177a320a334c38f50757b0647fa7f6605d029fc48b770579bbf3009e0"
+      "bytes": 349376,
+      "sha256": "3e88ce3fd0ec8b8b8ea421cca1ba1056d367ef10cb0fc8b063fd249bd8b670ec"
     },
     "cretan_hieroglyphic_missing_sound_values.json": {
       "bytes": 31880,
@@ -106,8 +106,8 @@
       "sha256": "b97eaaac0b1b1f062a053fe66d5aafeb4a8a9c7bd1b38de27295997997e87cb8"
     },
     "cretan_hieroglyphic_translations.json": {
-      "bytes": 122715,
-      "sha256": "0ecf2b7eb0e763959a5aed34161f571e55057fb0bcda5bbbb48392063b89e04a"
+      "bytes": 134540,
+      "sha256": "e10a3b1a4bad315756598352b206cc629f50e35b1c0b341660034ecc7b0437b6"
     },
     "cretan_regional_sign_matrix.json": {
       "bytes": 167315,
@@ -130,5 +130,5 @@
       "sha256": "11a75de993377b20636b90820dce72a199160ccb1671a252da0cc8694fdc7b8c"
     }
   },
-  "updated_at": "2026-12-17T16:17:09Z"
+  "updated_at": "2026-12-18T19:45:00Z"
 }

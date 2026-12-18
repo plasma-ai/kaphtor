@@ -8,7 +8,7 @@ form: "I-DA-MA-TE"
 datasets: ["lexicon"]
 tier: 2
 confidence: "CANDIDATE"
-confidence_score: 0.6
+confidence_score: 0.35
 reading: "ʾidmat"
 attestations: ["ARZf1", "ARZf2"]
 created: 2026-10-24T16:17:50Z
@@ -27,7 +27,7 @@ updated: 2026-12-13T14:34:21Z
 
 ## Lexicon
 
-**CANDIDATE**, tier 2 of 4, score 0.60
+**CANDIDATE**, tier 2 of 4, score 0.35
 
 | Field | Value |
 |---|---|
@@ -45,13 +45,13 @@ This four-sign word stands alone on AR Zf 1 and AR Zf 2, a gold and a silver min
 
 ʾidmat ‘the Tower’ prefixes a prothetic I- (ʾi-) to the unprefixed base DA-MA-TE on KY Za 2. Prothetic vowels occur regularly before dentals and sibilants across Northwest and Early Semitic: Eblaite ʔidmaʕt ‘tear’ (written ì-ti-ma-a-tum, GlOS 1, 147, showing the same ʾi-d-m- onset beside dmʕt), Ugaritic ủdmʿt ‘tears’ and itml /(ʾ)itmāl-/ ‘yesterday’ (KTU 1.119:19; Tropper 2000, §§33.211.1–2, 33.423), Eblaite iš-ba-um ‘finger’ (Lipiński 1997, §27.17), and Hebrew ʾezrōaʿ beside zərōaʿ ‘arm’ (HALOT 28).
 
-Rival: a compound of I-DA (Mount Ida; see I-DA) and MA-TE (‘Mother of Ida’), against which DA-MA-TE stands alone on KY Za 2 as an independent votive word without I- (Sakellarakis and Olivier 1994, 349). Single-word dedications with no sentence around them. Two attestations, both Arkhalokhori. See DA-MA-TE.
+Rival: a compound of I-DA (Mount Ida; see I-DA) and MA-TE (‘Mother of Ida’), against which DA-MA-TE stands alone on KY Za 2 as an independent votive word without I- (Sakellarakis and Olivier 1994, 349). Rival: √d-m-ʿ, whose own words are the Eblaite ʔidmaʕt ‘tear’ and Ugaritic ủdmʿt ‘tears’ cited above, and Hebrew demaʿ, the priest’s share of the produce (HALOT 227); see DA-ME. Single-word dedications with no sentence around them. Two attestations, both Arkhalokhori. See DA-MA-TE.
 
 ### Cognates
 
 | Language | Comparison |
 |---|---|
-| Ugaritic | dmt "tower", in "the tower of the mother of(?) the god\[s(?)" (KTU 2.31:46; DULAT 272); the places dmt, syllabic du-ma-tu, 'Tower' or 'Stop, station' (Watson 2001, 114), and dmtqdš, a royal farm of the sanctuary (DULAT 272) |
+| Ugaritic | dmt "tower", in "the tower of the mother of(?) the god\[s(?)" (KTU 2.31:46; DULAT 272); the town dmt, syllabic du-ma-tu (DULAT 272), and dmtqdš, a royal farm of the sanctuary (DULAT 272) |
 | Akkadian | dimtu "tower; fortified area, settlement; district" (CAD D 144–147; Huehnergard 1997) |
 | Old Syrian | dimat 'pillar, tower' (Ebla ti-ma-ti), dumt 'tower' (Ugarit syll. du-ma-tu, du-ma-at-qi-id-ši); prothetic ʔi- parallel in Eblaite ʔidmaʕt 'tear' (ì-ti-ma-a-tum, root d-m-ʿ) (GlOS 1, 147) |
 | Linear A | DA-MA-TE, the unprefixed base (KY Za 2) |

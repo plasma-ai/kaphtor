@@ -19,11 +19,11 @@ updated: 2026-12-13T05:48:48Z
 <!-- BEGIN kaphtor:summary -->
 | Field | Value |
 |---|---|
-| Names | 323 |
-| Kinds | personal names 200, titles 51, divine names 33, place names 24, gentilics 11, place names or gentilics 4 |
+| Names | 325 |
+| Kinds | personal names 202, titles 51, divine names 33, place names 24, gentilics 11, place names or gentilics 4 |
 | Roots | 235 |
-| Sites | Haghia Triada 188, Zakros 42, Khania 18, Knossos 17, Palaikastro 12, Phaistos 11, Arkhanes 8, Syme 7, Malia 5, Petras 4, Crete 3, Thera 2, Kophinas 2, Iouktas 2, Tylissos 2, Platanos 2, Nerokurou 1, Milos 1, Skoteino Cave 1, Inatos 1, Kamilari 1, Lachish 1, Prassa 1, Gournia 1, Miletos 1, Pyrgos 1, Kophinas (?) 1, Poros Herakleiou 1, Mokhlos 1 |
-| Standing | SPECULATIVE 201, CANDIDATE 96, PROBABLE 23, CONFIRMED 3 |
+| Sites | Haghia Triada 189, Zakros 42, Khania 18, Knossos 17, Palaikastro 12, Phaistos 11, Arkhanes 8, Syme 7, Petras 5, Malia 5, Crete 3, Thera 2, Kophinas 2, Iouktas 2, Tylissos 2, Platanos 2, Nerokurou 1, Milos 1, Skoteino Cave 1, Inatos 1, Kamilari 1, Lachish 1, Prassa 1, Gournia 1, Miletos 1, Pyrgos 1, Kophinas (?) 1, Poros Herakleiou 1, Mokhlos 1 |
+| Standing | SPECULATIVE 201, CANDIDATE 98, PROBABLE 23, CONFIRMED 3 |
 
 ## Roots that carry more than one name
 
@@ -41,6 +41,7 @@ updated: 2026-12-13T05:48:48Z
 | [[wiki/names/semitic/roots/q-w-y\|q-w-y]] | [[wiki/names/semitic/names/JA_KU\|JA-KU]], [[wiki/names/semitic/names/JA_KU_TI\|JA-KU-TI]], [[wiki/names/semitic/names/KO_A_DU_WA\|KO-A-DU-WA]], [[wiki/names/semitic/names/KO_JA\|KO-JA]] |
 | [[wiki/names/semitic/roots/y-t-n\|y-t-n]] | [[wiki/names/semitic/names/A_TA_NA_JE\|A-TA-NA-JE]], [[wiki/names/semitic/names/A_TA_NA_TE\|A-TA-NA-TE]], [[wiki/names/semitic/names/I_TI_NI_SA\|I-TI-NI-SA]], [[wiki/names/semitic/names/JE_TA_NA\|JE-TA-NA]] |
 | [[wiki/names/semitic/roots/alef-l\|ʾ-l]] | [[wiki/names/semitic/names/I_RA2\|I-RA₂]], [[wiki/names/semitic/names/I_RU_JA\|I-RU-JA]], [[wiki/names/semitic/names/PI_RU_E_JU\|PI-RU-E-JU]], [[wiki/names/semitic/names/SA_RE_JU\|SA-RE-JU]] |
+| [[wiki/names/semitic/roots/hh-d-th\|ḥ-d-ṯ]] | [[wiki/names/semitic/names/A_DU_ZA\|A-DU-ZA]], [[wiki/names/semitic/names/A_star325_ZA\|A-\*325-ZA]], [[wiki/names/semitic/names/U_DE_ZA\|U-DE-ZA]], [[wiki/names/semitic/names/U_star325_ZA\|U-\*325-ZA]] |
 | [[wiki/names/semitic/roots/b-n-y\|b-n-y]] | [[wiki/names/semitic/names/PA3_NI\|PA₃-NI]], [[wiki/names/semitic/names/PA3_NI_NA\|PA₃-NI-NA]], [[wiki/names/semitic/names/PA3_NI_WI\|PA₃-NI-WI]] |
 | [[wiki/names/semitic/roots/d-w-r\|d-w-r]] | [[wiki/names/semitic/names/DA_RU_NE_TE\|DA-RU-NE-TE]], [[wiki/names/semitic/names/DA_RU_star329\|DA-RU-\*329]], [[wiki/names/semitic/names/JA_DU_RA_TI\|JA-DU-RA-TI]] |
 | [[wiki/names/semitic/roots/d-th-r\|d-ṯ-r]] | [[wiki/names/semitic/names/DA_SE_RA_TE\|DA-SE-RA-TE]], [[wiki/names/semitic/names/DA_TA_RA\|DA-TA-RA]], [[wiki/names/semitic/names/DA_TA_RE\|DA-TA-RE]] |
@@ -98,7 +99,6 @@ updated: 2026-12-13T05:48:48Z
 | [[wiki/names/semitic/roots/alef-w-r\|ʾ-w-r]] | [[wiki/names/semitic/names/AU_RE_TE\|AU-RE-TE]], [[wiki/names/semitic/names/U_RE_WI\|U-RE-WI]] |
 | [[wiki/names/semitic/roots/ayin-b-r\|ʿ-b-r]] | [[wiki/names/semitic/names/A_PA_RA_NE\|A-PA-RA-NE]], [[wiki/names/semitic/names/PA_RA_NE\|PA-RA-NE]] |
 | [[wiki/names/semitic/roots/ayin-th-t-r\|ʿ-ṯ-t-r]] | [[wiki/names/semitic/names/A_TA_RE\|A-TA-RE]], [[wiki/names/semitic/names/A_TI_RU\|A-TI-RU]] |
-| [[wiki/names/semitic/roots/hh-d-th\|ḥ-d-ṯ]] | [[wiki/names/semitic/names/A_DU_ZA\|A-DU-ZA]], [[wiki/names/semitic/names/U_DE_ZA\|U-DE-ZA]] |
 | [[wiki/names/semitic/roots/q-d-r\|ḳ-d-r]] | [[wiki/names/semitic/names/A_KI_DA_RO\|A-KI-DA-RO]], [[wiki/names/semitic/names/KI_DA_RO\|KI-DA-RO]] |
 | [[wiki/names/semitic/roots/ss-d-q\|ṣ-d-q]] | [[wiki/names/semitic/names/A_SA_DA_KA\|A-SA-DA-KA]], [[wiki/names/semitic/names/SI_DU_star34_KU_MI\|SI-DU-\*34-KU-MI]] |
 | [[wiki/names/semitic/roots/th-w-r\|ṯ-w-r]] | [[wiki/names/semitic/names/I_ZU_RI_NI_TA\|I-ZU-RI-NI-TA]], [[wiki/names/semitic/names/ZU_RI_NI_MA\|ZU-RI-NI-MA]] |

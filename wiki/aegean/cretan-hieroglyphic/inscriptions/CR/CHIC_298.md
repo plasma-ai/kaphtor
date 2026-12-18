@@ -9,7 +9,7 @@ site: "Crete (exact provenance unrecorded)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-10T16:50:26Z
+updated: 2026-12-19T00:36:20Z
 ---
 
 # CHIC_298—Four-sided prism #298
@@ -58,7 +58,7 @@ updated: 2026-12-10T16:50:26Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: X 056-070-040 \| gamma: X 038-010-031 \| delta: 044-005 \| 044-049 |
 | Words | DU-NA\*-MI\*, NA\*-TA₂\*-SA-\[045\]-NA\*, JA-RO\*-RE, \[044\]-Ṯ \| \[044\]-TA\* |
-| Gloss | He of Grace (du-na\*-mi\*, ḏū-naʿmi) \| na\*-ta₂\*-sa-\[045\]-na\* \| ja-ro\*-re \| \[044\]-ṯ \| \[044\]-ta\* |
+| Gloss | He of Grace (du-na\*-mi\*, ḏū-naʿmi) \| na\*-ta₂\*-sa-\[045\]-na\* \| one who fears El (ja-ro\*-re, yarēʾ-ʾil) \| \[044\]-ṯ \| \[044\]-ta\* |
 | Notes | Carnelian four-sided prism (CHIC 1996, 279), with "γ X entre 038 et 010" and δ as on CHIC_259, 276, 283 and 297. |
 
 ## Lexicon entries attested
@@ -66,7 +66,7 @@ updated: 2026-12-10T16:50:26Z
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/DU_NA_MI\|DU-NA\*-MI\*]] | `056-070-040` | Tier 1 (SPECULATIVE) | He of Grace (personal name) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_RO_RE\|JA-RO\*-RE]] | `038-010-031` | Tier 0 (UNASSIGNED) | unassigned legend of twenty-five seals and sealings |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_RO_RE\|JA-RO\*-RE]] | `038-010-031` | Tier 1 (SPECULATIVE) | one who fears El (seal formula) |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | unassigned group of the seals and the Knossos accounts; on the bar CHIC_056 it stands beside each amount at about a tenth of it |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/044\|&#91;044&#93;-Ṯ]] | `044-005` | Tier 0 (UNASSIGNED) | unassigned group of the seals and sealings, counted 40\[ on the Knossos bar CHIC_059 |
 

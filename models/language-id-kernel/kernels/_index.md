@@ -4,7 +4,7 @@ title: "Individual Test Reference Docs (Tests A–L)"
 desc: "Per-test technical specifications covering method, corpora called, calibration gates, verified Linear A ledgers, and honest limits for all twelve probabilistic tests (A–L)."
 tags: [linear-a, probabilistic-model, kernels, reference]
 created: 2026-11-23T19:35:00Z
-updated: 2026-11-25T02:10:00Z
+updated: 2026-12-18T12:25:00Z
 ---
 
 # Individual Test Reference Docs (Tests A–L)
@@ -15,7 +15,7 @@ updated: 2026-11-25T02:10:00Z
 
 [[models/language-id-kernel/kernels/b-kober-trios|b-kober-trios]]: Unsupervised extraction and hierarchical Witten-Bell modeling of stem-sharing paradigm transitions (Kober pairs and trios) over strict-Linear-B words.
 
-[[models/language-id-kernel/kernels/c-liturgy|c-liturgy]]: Dirichlet log-odds Biblical Hebrew cultic vocabulary and shipped CC0 Akkadian vs size-locked K=300 rival vocabularies scored on IO Za 2 and the 33-vessel formula family.
+[[models/language-id-kernel/kernels/c-liturgy|c-liturgy]]: Exact size-locked inflected running-text CV vocabularies (Semitic, Anatolian, Hurrian, Greek) scored continuously via Forward semi-Markov segmentation on IO Za 2 and the 33-vessel libation formula family.
 
 [[models/language-id-kernel/kernels/d-anchors|d-anchors]]: Bayesian marginal log-likelihood over eight arithmetic, vessel, and grain anchors fixed before any language is named, with 11-way ablations.
 
@@ -27,7 +27,7 @@ updated: 2026-11-25T02:10:00Z
 
 [[models/language-id-kernel/kernels/h-onomastics|h-onomastics]]: Compares 57 structurally-identified Linear A personal-name slots (WORD 1) against shipped Bronze Age onomastic pools without dictionary peeking.
 
-[[models/language-id-kernel/kernels/i-morphology|i-morphology]]: Strict one-sided stem-containment prefix/suffix polarity and CV-affix identity tested under a discriminative margin-permutation null.
+[[models/language-id-kernel/kernels/i-morphology|i-morphology]]: Five-family Bronze Age bound-affix morphology model in cuneiform-safe V3 with joint alphabet-permutation Z-standardization, comparing strict-LB (n=505) and full opaque-stem (n=710) Linear A coverage across administrative and votive registers.
 
 [[models/language-id-kernel/kernels/j-auto-anchors|j-auto-anchors]]: Audits pre-linguistic anchors with zero hand-picked synsets over shipped open JSONL lexica (including CC0 ePSD2 Sumerian) under dual phonetic and semantic nulls.
 
@@ -43,13 +43,13 @@ Each document below isolates one test in `models/language-id-kernel/`, recording
 | --- | --- | --- | --- |
 | Macro-Typology | [[models/language-id-kernel/kernels/a-word-shape|Kernel A: Word-Shape LID]] | `lid.py` + `pilot_fix1.py` | Primary macro-typology (`A+B+D`) |
 | Macro-Typology | [[models/language-id-kernel/kernels/b-kober-trios|Test B: Unsupervised Kober Trios]] | `kober_b.py` | Primary macro-typology (`A+B+D`) |
-| Register | [[models/language-id-kernel/kernels/c-liturgy|Test C: Liturgical Cohesion]] | `liturgy_c.py` | Supporting (`IO Za 2` & vessel family) |
+| Register | [[models/language-id-kernel/kernels/c-liturgy|Test C: Liturgical Phrase-Segmentation]] | `liturgy_c.py` | **Exploratory / Inconclusive** (`IO Za 2` & vessel family) |
 | Lexical Anchors | [[models/language-id-kernel/kernels/d-anchors|Kernel D: Pre-Linguistic Anchors]] | `anchors_d.py` | **Primary phonetic proof** (`A+B+D`) |
 | Morphology | [[models/language-id-kernel/kernels/e-verbal-frames|Kernel E: Verbal Edge-Frames]] | `verbs_e.py` | Exploratory (votive `>=4`-sign) |
 | Lexical Anchors | [[models/language-id-kernel/kernels/f-acrophony|Test F: Ligature Acrophony]] | `acrophony_f.py` | Auxiliary phonetic |
 | Dialect | [[models/language-id-kernel/kernels/g-dialect|Test G: Palaikastro Dialect]] | `dialect_g.py` | Supporting phonological coherence |
 | Onomastics | [[models/language-id-kernel/kernels/h-onomastics|Test H: Roster Onomastics]] | `onomastics_h.py` | Cultural/onomastic milieu |
-| Morphology | [[models/language-id-kernel/kernels/i-morphology|Test I: Bound Affix Morphology]] | `morphology_i.py` | **Primary grammatical proof** |
+| Morphology | [[models/language-id-kernel/kernels/i-morphology|Test I: Bound Affix Morphology]] | `morphology_i.py` | **Exploratory / Inconclusive** *(corpus hapax ceiling)* |
 | Lexical Anchors | [[models/language-id-kernel/kernels/j-auto-anchors|Kernel J: Zero-Curation Dict Audit]] | `auto_anchors_j.py` | **Primary anti-bias audit** |
 | Metrology | [[models/language-id-kernel/kernels/k-fractions|Test K: Corazza–Ferrara Fractions]] | `fractions_k.py` | **Accounting-only confirmation + 3D ledger** |
 | Robustness | [[models/language-id-kernel/kernels/l-homomorph|Kernel L: Backward-Projection Audit]] | `homomorph_l.py` | **Adversarial stress-test & negative controls** |
