@@ -121,7 +121,7 @@ def test_cli_live_queries() -> None:
     assert missing.returncode == 0, missing.stderr
     ms_doc = json.loads(missing.stdout)
     assert ms_doc["summary"]["total_linear_a_distinct_values"] == 52
-    # 053 = se covers se, so ra2 is now the most frequent Linear A value with no CH sign.
-    assert ms_doc["count"] == 13
+    # 10 Linear A values have no active CH sign; ro is the most frequent missing value after 010 moved from ro to wi and 094 took e.
+    assert ms_doc["count"] == 10
     assert ms_doc["count"] == ms_doc["summary"]["missing_completely_values"]
-    assert ms_doc["values"][0]["sound_value"] == "ra2"
+    assert ms_doc["values"][0]["sound_value"] == "ro"

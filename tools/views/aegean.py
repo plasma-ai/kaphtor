@@ -15,6 +15,7 @@ from __future__ import annotations
 
 import json
 import re
+from collections import Counter
 from pathlib import Path
 
 from .markdown import escape as esc
@@ -603,10 +604,6 @@ def _ch_lex_slug(word: str) -> str:
     return re.sub(r"[^A-Za-z0-9]+", "_", cleaned).strip("_")
 
 
-def _ch_lex_path(word: str) -> str:
-    return f"{CH}/lexicon/{_ch_lex_slug(word)}"
-
-
 def _la_corpus_key(siglum: str, la_corpus_keys: set[str]) -> str | None:
     """The corpus key a Linear A siglum names, spaces dropped ('SY Za 2' -> 'SYZa2'), then a line number
     ('HT 62+73.3' -> 'HT62+73'); None when neither is a key."""
@@ -753,6 +750,16 @@ def cretan_hieroglyphic(folder: Path) -> dict[str, str]:
                 lex_by_sign.setdefault(n, []).append(entry)
         for att_id in entry.get("attestations") or []:
             lex_by_inscr.setdefault(att_id, []).append(entry)
+
+    lex_slug_counts = Counter(_ch_lex_slug(e["word"]).casefold() for e in lex_entries)
+
+    def lex_path(entry: dict) -> str:
+        word_slug = _ch_lex_slug(entry["word"])
+        if lex_slug_counts[word_slug.casefold()] > 1:
+            seq_slug = re.sub(r"[^A-Za-z0-9]+", "_", str(entry.get("ch_sequence") or "")).strip("_")
+            if seq_slug:
+                return f"{CH}/lexicon/{word_slug}_{seq_slug}"
+        return f"{CH}/lexicon/{word_slug}"
 
     out: list[tuple[str, str]] = []
 
@@ -969,7 +976,7 @@ def cretan_hieroglyphic(folder: Path) -> dict[str, str]:
         if sign_lex:
             lex_rows = [
                 [
-                    link(_ch_lex_path(e["word"]), esc(e["word"])),
+                    link(lex_path(e), esc(e["word"])),
                     f"`{esc(e.get('ch_sequence') or '')}`",
                     f"Tier {e.get('tier', 0)} ({esc(e.get('confidence') or '')})",
                     esc(e.get("meaning") or ""),
@@ -1083,7 +1090,7 @@ def cretan_hieroglyphic(folder: Path) -> dict[str, str]:
         if inscr_lex:
             il_rows = [
                 [
-                    link(_ch_lex_path(e["word"]), esc(e["word"])),
+                    link(lex_path(e), esc(e["word"])),
                     f"`{esc(e.get('ch_sequence') or '')}`",
                     f"Tier {e.get('tier', 0)} ({esc(e.get('confidence') or '')})",
                     esc(e.get("meaning") or ""),
@@ -1216,7 +1223,7 @@ def cretan_hieroglyphic(folder: Path) -> dict[str, str]:
         if entry.get("note"):
             body += ["## Notes", "", esc(entry["note"]), ""]
 
-        out.append(_page(_ch_lex_path(word), fields, body))
+        out.append(_page(lex_path(entry), fields, body))
 
     # 3. Indexes
     sign_idx_rows = []
@@ -1294,7 +1301,7 @@ def cretan_hieroglyphic(folder: Path) -> dict[str, str]:
     if lex_entries:
         lex_idx_rows = [
             [
-                link(_ch_lex_path(e["word"]), esc(e["word"])),
+                link(lex_path(e), esc(e["word"])),
                 f"`{esc(e.get('ch_sequence') or '')}`",
                 f"T{e.get('tier', 0)} {esc(e.get('confidence') or '')}",
                 esc(e.get("reading") or "—"),
@@ -1341,12 +1348,12 @@ def cretan_hieroglyphic(folder: Path) -> dict[str, str]:
                 f"{CH}/translations",
                 {
                     "title": "Cretan Hieroglyphic tiered translations",
-                    "desc": f"All {len(tr_map)} tiered Cretan Hieroglyphic inscription readings and exploratory parses (Tier 3 PROBABLE to Tier 1 SPECULATIVE).",
+                    "desc": f"All {len(tr_map)} tiered Cretan Hieroglyphic inscription readings and exploratory parses (Tier 3 PROBABLE to Tier 0 UNASSIGNED).",
                     "tags": ["aegean", "cretan-hieroglyphic", "translations", "index"],
                     "kind": "cretan_hieroglyphic_index",
                 },
                 [
-                    "Ascending tier scale matching Linear A (`tier 1 SPECULATIVE` → `tier 4 CONFIRMED`); no CH reading mutates Linear A.",
+                    "Ascending tier scale matching Linear A (`tier 0 UNASSIGNED` → `tier 4 CONFIRMED`); no CH reading mutates Linear A.",
                     "",
                     *table(["Inscription", "Tier", "Focus sequence", "Words", "Gloss"], tr_rows),
                     "",

@@ -50,7 +50,7 @@ updated: 2026-12-13T14:34:21Z
 
 | Family | Assessment |
 |---|---|
-| Hurrian | šiye 'water' (Laroche GLH 237) |
+| Hurrian | šiye 'water' (Laroche GLH 230) |
 | Egyptian | sjꜣ.t '\[a fringed cloth of linen\]' (Wb 4, 29.3–7) |
 
 ## Attestations

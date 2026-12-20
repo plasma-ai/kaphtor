@@ -32,11 +32,11 @@ updated: 2026-12-08T16:53:31Z
 | Reading's standing | SPECULATIVE |
 | Standing as a divine name | SPECULATIVE |
 | Standing of the layer | SPECULATIVE (lexicon_reading) |
-| Source | di Mino; GORILA I; Biella 1982; CAD M/1; Gelb 1980 |
+| Source | di Mino; GORILA I; Biella 1982; CAD M/1; Gelb 1980; DNWSI; Astour 1965 |
 
 ## Note
 
-Second word of HT 90 SI-RU-MA-RI-TA₂ šīru marʾitā 'singer of the Lady' (GORILA I 143). Feminine of marʾ- 'lord' (see MA-RE), with the i of Amorite MA-RI-TUM maʾritum. The glottal stop is unwritten, and TA₂ gives final -ta as in KI-RE-TA₂.
+Second word of HT 90 SI-RU-MA-RI-TA₂ šīru marʾitā 'singer of the Lady' (GORILA I 143). Feminine of marʾ- 'lord' (see MA-RE), with the i of Amorite MA-RI-TUM maʾritum. The glottal stop is unwritten, and TA₂ gives final -ta as in KI-RE-TA₂. At Hatra the noun is a goddess's title, mrtn 'our lady' (DNWSI 684–85), and Astour takes the second member of Cretan Βριτόμαρτις as Akkadian mārtu (1965, 144).
 
 One attestation.
 
@@ -51,6 +51,7 @@ HT 90, the second word of SI-RU-MA-RI-TA₂ šīru marʾitā 'singer of the Lady
 | Sabaic | mrʾt 'woman, girl; lady, divine or human' (Biella 1982, 283) |
 | Akkadian | mārtu (marʾatu, merʾatu) 'daughter, girl, woman' (CAD M/1 300) |
 | Amorite | MA-RA-TUM maʾratum, MA-RI-TUM maʾritum, names (Gelb 1980, nos. 4536, 4541) |
+| Aramaic | mrʾ f. 'lady, mistress'; Hatran mrtn 'our lady' (DNWSI 683–85) |
 
 ## Attestations
 

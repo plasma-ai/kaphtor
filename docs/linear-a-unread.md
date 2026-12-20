@@ -68,7 +68,7 @@ Direct cross-checking of the **`113`** raw-intact syllabic word types in `kaphto
 | **`*349`** | Unresolved | `A-TO-*349-TO-I` (`KH11`) | `len = 5`, `-TO-I` gentilic; testable against Melena's `*349 = jo`. |
 | **`*301`** | `na` (`0.80`) | `A-*301-KI-TA-A` (`TYZb4`), `*301-NA` (`KH5`) | Tests `A-NA-KI-TA-A` (`len = 5` pithos) with zero new sign conjecture. |
 | **`*305`** | `da` (`0.60`) | `RI-*305` (`HT146`) | Whole, undotted `RI-DA` (`30` list); subject to `len = 2` + WP4 firewall. |
-| **`*164` / `*86`** | Tentative (`0.30`/`0.40`) | `*164-RI-DA` (`THEZg15`), `*86-SI-NI` (`HT140`) | Cloth logogram on loom weight (`*164`) vs. Uchitel ship+`SI`+`NI` split (`*86`). |
+| **`*164` / `*86`** | Tentative (`0.30`) / Retired (`0.0`) | `*164-RI-DA` (`THEZg15`), `*86-SI-NI` (`HT140`) | Cloth logogram on loom weight (`*164`) vs. Uchitel ship+`SI`+`NI` split (`*86`, syllabic value retired). |
 | **`*321` / `*345` / `*806`** | Unresolved | `KU-*321` (`ZA18a`), `JA-*345` (`HT119`), `*806-VIN` (`PYR1`) | Undotted `len = 2` / wine-qualifier frames awaiting independent sign locks. |
 
 ---

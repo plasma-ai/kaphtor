@@ -25,4 +25,4 @@ uv run --no-sync python tools/ane/query_anatolian_open.py iecor --language Luvia
 uv run --no-sync python tools/ane/query_anatolian_open.py emotions --luwian-only
 ```
 
-Both datasets are CC BY 4.0. Comparative Anatolian reference only; never enters Linear A data or language-identification kernels.
+Both datasets are CC BY 4.0. Comparative Anatolian reference only; never enters Linear A data or the frozen baseline kernels (read only as a comparative rival lexicon by `auto_anchors_j.py --six-family` and sensitivity audits).

@@ -39,7 +39,7 @@ it looked for and exits 2. Outputs, caches and saved runs go to `--out` or the u
 | `build_root_index.py` | Builds, checks or diffs Shoresh's root index in the user cache (`CACHE/root_index.sqlite`). Five of the eleven contact lexica it reads ship, so build with `--allow-missing` | `semitic_roots.json`, `data/contact/` |
 | `build_sigla_db.py` | Decodes SigLA's own database file into `sigla_db.json`, matching each document to its corpus.json record; `--dry-run` reports and writes nothing, and the old file is backed up to `tools.paths.BACKUPS` first | `sigla/database.js`, `sigla/corpus_key_overrides.json`, `corpus.json` |
 | `build_sign_positions.py` | Builds the sign-position model in the user cache (`CACHE/linear-a/sign_positions.jsonl`, or `--out`): one row per sign, keyed record/token/sign, with its registry codes, damage, glyph and SigLA's reading of the same place with its match class; `--report` writes the corpus-against-SigLA disagreement report to a new file; `--dry-run` writes no data, and the old files are backed up to `tools.paths.BACKUPS` first | `corpus.json`, `sigla_db.json`, `sign-registry.json`, `sign_crosswalk_overrides.json` |
-| `root_match.py` | Shoresh: is a sign group closer to a Semitic root than its own decoys (pre-registered in `docs/shoresh-preregistration.md`). Refuses gold-set words outside the gold run | the root index, the gold set `tests/fixtures/root_match_gold.v3.json`, `corpus.json`; the competitor lexica `luwian_roots.json`, `egyptian_roots.json`, `hurrian_roots.json` and `hattic_roots.json` (without one, it stops with exit 2 and names the file; `--no-competitors` skips them) |
+| `shoresh_v2.py` | Shoresh v2 (`docs/shoresh-v2-preregistration.md`): directional Aegean-CV scribal-convention scorer (`LA` and `CH`) reporting information gain `I_F` (bits), direct five-family margins `M_F`, Null G / T / V calibration, Viterbi scribal traces (`--explain`), and root-matched semantic gating. `--build-index` writes `CACHE/root_index_cv.v1.sqlite`. Refuses gold-set words before loading SQLite (exit 3) | `CACHE/root_index_cv.v1.sqlite` (built from `semitic_roots.json`, `data/contact/`, and the four competitor `*_roots.json`), `tests/fixtures/root_match_gold.v3.json`, `corpus.json` |
 | `sign_audit.py` | Seven-plane zero-LLM sign auditor & unread-sign narrower (`calibrate`, `audit-proposed`, `narrow-unread`, `sign`): strict-LB LOSO Shoresh CV sweep + 4-rival margins + Family C null, Kernel I/B morphology delta, minimal-pair alternation frames, LB ROC ideogram score, Kernel K Corazza fractions, and optional ANE DuckDB corroboration; never reads `lexicon.json`, `translations.json`, or `onomasticon.json` during scoring | the root index, `corpus.json`, `sigla_db.json`, `sign-registry.json`, `sign_values.json`, `unread_signs.json`, `missing_sound_map.json`, 4 rival root files, shipped `data/ane/` and `data/share-alike/linear-b/`; optional `--skill-dir` and `--ane-dir`; writes to `--out` or `CACHE/linear-a/sign-audit/` |
 | `sign_proposer.py` | Ranked candidate CV values for an undeciphered sign; `--reflexes` also scores against a root header's other alternates and the forms in every Semitic language cell (root index) | `sign-registry.json`, `sign_values.json`, `corpus.json`, `missing_sound_map.json` (`--polyvalent`); `sign-evolution-map.json`, `rejected_sign_values.json` (not shipped yet) |
 | `ventris_decode.py` | The Ventris Engine: statistics, grid, propagation, paradigms, ideograms, toponyms | `sign_values.json`, `corpus.json`, `lexicon.json`, `semitic_roots.json`, `morphemes.json` |
@@ -59,7 +59,7 @@ install a run; the file it replaces is backed up first). By default outputs go t
 
 `validation/` holds `null_model_audit.py` (permutation nulls for the skeleton matcher and its lenses),
 `root_match_phase0.py` (the Shoresh gold set and baselines; its `gold*` and `baseline*` commands write fixtures),
-`root_match_checks.py` (the Shoresh pre-gold checks), the database and guttural audits (`db_composition_audit.py`,
+`shoresh_v2_checks.py` (Shoresh v2 A8 calibration, A9 five-family planted power and bounded-vs-exhaustive retrieval exactness), the database and guttural audits (`db_composition_audit.py`,
 `guttural_audit.py`, `guttural_compression_analysis.py`), `hapax_analysis.py`, `blind_corpus_test.py`,
 `meaning_shuffle.py` (the meaning-shuffle test, refused without its signed pre-registration, `--prereg`),
 `meaning_shuffle_power.py` (that test's calibration and power on fabricated and planted words; writes `--out`),
@@ -90,8 +90,10 @@ no language, and the ranking tools (`cognate_search.py`, `sign_proposer.py`, the
 - `lb_onomastic_bridge.py`: whether Linear A names, read with Linear B values, recur in the Linear B archives. It tests
   the values and the names Crete shared, not the language. The syllable-shuffle null is lenient: report the
   position-matched null and exact match first.
-- `root_match.py` (Shoresh): pre-registered; the gold run (`--calibrate`) is not built. A per-word p is uncorrected
-  across words, and the default readings include proposed sign values: family C alone tests the value grid.
+- `shoresh_v2.py` (Shoresh v2): pre-gold calibrated across all five families (`docs/shoresh-v2-preregistration.md`; no
+  gold run). Per-word p-values are uncorrected across words, default readings include proposed values beyond Linear B
+  (use `--conventional-values` for Linear B values alone), and `ba_attested` keeps vocalized Proto-Luwian
+  (`reconstructed` provenance) beside attested Semitic/Hurrian/Hattic and abjad Egyptian.
 - `meaning_shuffle.py`: the pre-registration is unsigned and the test has not run. The registered values include
   proposed sign values, so `--conventional-values` (Linear B values only) is the check that no proposed value carries
   the result.

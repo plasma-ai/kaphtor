@@ -3,7 +3,7 @@ name: wiki/linear-b-names/unanalyzed/names/n
 title: "N"
 desc: "Unanalyzed active intact Linear B names opening with the letter N."
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:46Z
+updated: 2026-12-26T04:17:13Z
 ---
 
 # N
@@ -25,8 +25,6 @@ updated: 2026-12-17T17:41:46Z
 [[wiki/linear-b-names/unanalyzed/names/n/na_ne_mo|na_ne_mo]]: Linear B male personal name at Thebes (Hedged Greek: άνεμος, νήνεμος). Unanalyzed.
 
 [[wiki/linear-b-names/unanalyzed/names/n/na_pe_re_wa|na_pe_re_wa]]: Linear B place name at Pylos. Unanalyzed; Footnote only.
-
-[[wiki/linear-b-names/unanalyzed/names/n/na_pu_ti_jo|na_pu_ti_jo]]: Linear B male personal name at Knossos, Pylos (Hedged Greek: νηπύτιος, Μαπότος). Unanalyzed.
 
 [[wiki/linear-b-names/unanalyzed/names/n/na_ru|na_ru]]: Linear B male personal name at Knossos. Unanalyzed; Footnote only.
 

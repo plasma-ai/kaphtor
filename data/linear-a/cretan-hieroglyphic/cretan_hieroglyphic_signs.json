@@ -158,6 +158,11 @@
           "label": "Ferrara, Montecchi & Valério 2022",
           "locator": "Appendix 1",
           "use": "CH->Linear A correspondence"
+        },
+        {
+          "label": "sign-evolution-map.json",
+          "locator": "sign-18",
+          "use": "local derived metadata"
         }
       ],
       "metadata_completion_status": "COMPLETE_FOR_STAGED_SIGN_WITH_SOURCE_BLOCKED_CHIC_ROWS",
@@ -180,7 +185,7 @@
           "target_label": "ko",
           "relationship_type": "downstream_control",
           "source_label": "Linear A to Linear B homomorph control",
-          "source_locator": "Linear A to Linear B control",
+          "source_locator": "Linear A to Linear B control in sign-evolution-map.json",
           "confidence": "REVIEW_ONLY",
           "notes": "Use as later Aegean control, not as independent CH phonetic proof."
         }
@@ -206,7 +211,17 @@
           "source_label": "Montecchi, Streccioni & Ferrara 2024, Fig. 8",
           "source_locator": "Montecchi, Streccioni & Ferrara 2024, 278, Fig. 8 (CH 002 on #328)",
           "confidence": "LOW_MEDIUM",
-          "notes": "Montecchi, Streccioni and Ferrara (2024, 278, Fig. 8) set PD 03 beside CH 002 among the most significant formal comparisons of their palaeographic analysis, and allow that Cretan Hieroglyphic was one source of inspiration for the Disc's script."
+          "notes": "Montecchi, Streccioni and Ferrara (2024, 278, Fig. 8) set PD 03 beside CH 002 among the most significant formal comparisons of their palaeographic analysis, and allow that Cretan Hieroglyphic was one source of inspiration for the Disc's script.",
+          "source_access_status": "local",
+          "visual_basis": [],
+          "semantic_basis": [],
+          "negative_controls": [],
+          "promotion_requirements": [
+            "Independent corpus-internal validation in both CH and Phaistos Disc"
+          ],
+          "rejection_requirements": [
+            "Corpus-internal falsification in CH or fixed-anchor PD tests"
+          ]
         }
       ],
       "llm_visual_comparanda_opinion": [],
@@ -280,7 +295,7 @@
       "llm_visual_comparanda_opinion": [],
       "llm_phaistos_disc_visual_opinion": [],
       "source_blocked_fields": [],
-      "notes": "Dual-use counterpart of logogram *151 (merged into 003 in FMV 2021). Replaces an earlier misreading as a seated figure; unvalued syllabically (4 tokens)."
+      "notes": "Dual-use counterpart of logogram *151 (merged into 003 in FMV 2021). Replaces an earlier misreading as a seated figure. Reads mu, of mutu 'man'."
     },
     {
       "id": "CH_004",
@@ -686,6 +701,11 @@
           "label": "Ferrara, Montecchi & Valério 2022",
           "locator": "Appendix 1",
           "use": "CH->Linear A correspondence"
+        },
+        {
+          "label": "sign-evolution-map.json",
+          "locator": "sign-11",
+          "use": "local derived metadata"
         }
       ],
       "metadata_completion_status": "COMPLETE_FOR_STAGED_SIGN_WITH_SOURCE_BLOCKED_CHIC_ROWS",
@@ -708,7 +728,7 @@
           "target_label": "se",
           "relationship_type": "downstream_control",
           "source_label": "Linear A to Linear B homomorph control",
-          "source_locator": "Linear A to Linear B control",
+          "source_locator": "Linear A to Linear B control in sign-evolution-map.json",
           "confidence": "REVIEW_ONLY",
           "notes": "Use as later Aegean control, not as independent CH phonetic proof."
         }
@@ -841,6 +861,11 @@
           "label": "Ferrara, Montecchi & Valério 2022",
           "locator": "Appendix 1",
           "use": "CH->Linear A correspondence"
+        },
+        {
+          "label": "sign-evolution-map.json",
+          "locator": "sign-02",
+          "use": "local derived metadata"
         }
       ],
       "metadata_completion_status": "COMPLETE_FOR_STAGED_SIGN_WITH_SOURCE_BLOCKED_CHIC_ROWS",
@@ -863,7 +888,7 @@
           "target_label": "i",
           "relationship_type": "downstream_control",
           "source_label": "Linear A to Linear B homomorph control",
-          "source_locator": "Linear A to Linear B control",
+          "source_locator": "Linear A to Linear B control in sign-evolution-map.json",
           "confidence": "REVIEW_ONLY",
           "notes": "Use as later Aegean control, not as independent CH phonetic proof."
         }
@@ -889,7 +914,17 @@
           "source_label": "Montecchi, Streccioni & Ferrara 2024",
           "source_locator": "Montecchi, Streccioni & Ferrara 2024, 277",
           "confidence": "LOW_MEDIUM",
-          "notes": "Montecchi, Streccioni and Ferrara (2024, 277) take the Cretan Hieroglyphic hand sign, number 8, as the probable iconic origin of AB 28, and note that some scholars compare AB 28 with the Disc's hand-like sign. The link runs through AB 28."
+          "notes": "Montecchi, Streccioni and Ferrara (2024, 277) take the Cretan Hieroglyphic hand sign, number 8, as the probable iconic origin of AB 28, and note that some scholars compare AB 28 with the Disc's hand-like sign. The link runs through AB 28.",
+          "source_access_status": "local",
+          "visual_basis": [],
+          "semantic_basis": [],
+          "negative_controls": [],
+          "promotion_requirements": [
+            "Independent corpus-internal validation in both CH and Phaistos Disc"
+          ],
+          "rejection_requirements": [
+            "Corpus-internal falsification in CH or fixed-anchor PD tests"
+          ]
         }
       ],
       "llm_visual_comparanda_opinion": [],
@@ -1013,6 +1048,11 @@
           "label": "Ferrara, Montecchi & Valério 2022",
           "locator": "Appendix 1",
           "use": "CH->Linear A correspondence"
+        },
+        {
+          "label": "sign-evolution-map.json",
+          "locator": "sign-04",
+          "use": "local derived metadata"
         }
       ],
       "metadata_completion_status": "COMPLETE_FOR_STAGED_SIGN_WITH_SOURCE_BLOCKED_CHIC_ROWS",
@@ -1035,7 +1075,7 @@
           "target_label": "o",
           "relationship_type": "downstream_control",
           "source_label": "Linear A to Linear B homomorph control",
-          "source_locator": "Linear A to Linear B control",
+          "source_locator": "Linear A to Linear B control in sign-evolution-map.json",
           "confidence": "REVIEW_ONLY",
           "notes": "Use as later Aegean control, not as independent CH phonetic proof."
         }
@@ -1061,7 +1101,19 @@
           "source_label": "Younger in Meissner & Salgarella 2024, Table 7.1",
           "source_locator": "Meissner & Salgarella 2024, ch. 7 Table 7.1, p. 145 (in Civitillo, Ferrara & Meissner eds., CUP)",
           "confidence": "LOW_MEDIUM",
-          "notes": "Paired via AB28 i. CH 009 = i (SPECULATIVE) and PD 08 = i (EXPLORATORY-ADOPTED) match"
+          "notes": "Paired via AB28 i. CH 009 = i (SPECULATIVE) and PD 08 = i (EXPLORATORY-ADOPTED) match",
+          "source_access_status": "local",
+          "visual_basis": [],
+          "semantic_basis": [],
+          "negative_controls": [
+            "Meissner & Salgarella (2024, 145) register skepticism toward several of Younger's eight PD/CH equations"
+          ],
+          "promotion_requirements": [
+            "Independent corpus-internal validation in both CH and Phaistos Disc"
+          ],
+          "rejection_requirements": [
+            "Corpus-internal falsification in CH or fixed-anchor PD tests"
+          ]
         }
       ],
       "llm_visual_comparanda_opinion": [],
@@ -1098,28 +1150,24 @@
       },
       "ferrara_2024_status": "source_family_labeled_not_individually_verified",
       "corpus_stats": {
-        "total_occurrences": 56,
-        "seal_occurrences": 46,
+        "total_occurrences": 55,
+        "seal_occurrences": 45,
         "clay_occurrences": 9,
         "other_occurrences": 1,
         "initial": 4,
         "medial": 32,
-        "final": 20,
+        "final": 19,
         "sole": 0,
-        "p_init": 0.0714,
-        "p_med": 0.5714,
-        "p_fin": 0.3571,
+        "p_init": 0.0727,
+        "p_med": 0.5818,
+        "p_fin": 0.3455,
         "p_sole": 0.0,
-        "left_entropy": 1.3993,
+        "left_entropy": 1.3262,
         "right_entropy": 1.7196,
         "top_left": [
           {
             "ch_number": "038",
             "count": 41
-          },
-          {
-            "ch_number": "034",
-            "count": 2
           },
           {
             "ch_number": "054",
@@ -1131,6 +1179,10 @@
           },
           {
             "ch_number": "011",
+            "count": 1
+          },
+          {
+            "ch_number": "025",
             "count": 1
           }
         ],
@@ -1178,6 +1230,11 @@
           "label": "Ferrara, Montecchi & Valério 2022",
           "locator": "Appendix 1",
           "use": "CH->Linear A correspondence"
+        },
+        {
+          "label": "sign-evolution-map.json",
+          "locator": "sign-16",
+          "use": "local derived metadata"
         }
       ],
       "metadata_completion_status": "COMPLETE_FOR_STAGED_SIGN_WITH_SOURCE_BLOCKED_CHIC_ROWS",
@@ -1200,7 +1257,7 @@
           "target_label": "ri",
           "relationship_type": "downstream_control",
           "source_label": "Linear A to Linear B homomorph control",
-          "source_locator": "Linear A to Linear B control",
+          "source_locator": "Linear A to Linear B control in sign-evolution-map.json",
           "confidence": "REVIEW_ONLY",
           "notes": "Use as later Aegean control, not as independent CH phonetic proof."
         }
@@ -1232,7 +1289,7 @@
       "llm_visual_comparanda_opinion": [],
       "llm_phaistos_disc_visual_opinion": [],
       "source_blocked_fields": [],
-      "notes": "Entered at SPECULATIVE ro (AB 02): ro fits the sign best in the corpus test (di Mino, corpus evaluation), both among the Linear A values no CH sign yet carries and among all values, and it gives the syllable before final 031 (-re) a back or low vowel in all 10 valued word types (43 tokens). Same-word co-occurrence with 023 = ri on Knossos medallion CHIC_043 alpha1 (007-010-006-023, CHIC 1996, 94–95) rules out 010 = ri."
+      "notes": "Read wi: ja-wi* Yawī '(he) gives life' and ja-wi*-re Yawī-ʾil 'El gives life', the names of the seal formula, as Amorite Ya-wi-AN and Ya-wi-i-la at Mari (Huffmon 1965, 39, 70–72); ro is its alternate value. Same-word co-occurrence with 023 = ri on Knossos medallion CHIC_043 alpha1 (007-010-006-023, CHIC 1996, 94–95) rules out 010 = ri."
     },
     {
       "id": "CH_011",
@@ -1264,25 +1321,21 @@
       },
       "ferrara_2024_status": "source_family_labeled_not_individually_verified",
       "corpus_stats": {
-        "total_occurrences": 32,
-        "seal_occurrences": 11,
-        "clay_occurrences": 21,
+        "total_occurrences": 29,
+        "seal_occurrences": 10,
+        "clay_occurrences": 19,
         "other_occurrences": 0,
-        "initial": 12,
-        "medial": 6,
-        "final": 13,
+        "initial": 11,
+        "medial": 5,
+        "final": 12,
         "sole": 1,
-        "p_init": 0.375,
-        "p_med": 0.1875,
-        "p_fin": 0.4062,
-        "p_sole": 0.0312,
-        "left_entropy": 3.8924,
-        "right_entropy": 3.0386,
+        "p_init": 0.3793,
+        "p_med": 0.1724,
+        "p_fin": 0.4138,
+        "p_sole": 0.0345,
+        "left_entropy": 3.9698,
+        "right_entropy": 3.0778,
         "top_left": [
-          {
-            "ch_number": "033",
-            "count": 3
-          },
           {
             "ch_number": "037",
             "count": 2
@@ -1298,12 +1351,16 @@
           {
             "ch_number": "023",
             "count": 1
+          },
+          {
+            "ch_number": "029",
+            "count": 1
           }
         ],
         "top_right": [
           {
             "ch_number": "056",
-            "count": 5
+            "count": 4
           },
           {
             "ch_number": "029",
@@ -1314,11 +1371,11 @@
             "count": 2
           },
           {
-            "ch_number": "040",
-            "count": 2
+            "ch_number": "001",
+            "count": 1
           },
           {
-            "ch_number": "001",
+            "ch_number": "006",
             "count": 1
           }
         ]
@@ -1344,6 +1401,11 @@
           "label": "Ferrara, Montecchi & Valério 2022",
           "locator": "Appendix 1",
           "use": "CH->Linear A correspondence"
+        },
+        {
+          "label": "sign-evolution-map.json",
+          "locator": "sign-10",
+          "use": "local derived metadata"
         }
       ],
       "metadata_completion_status": "COMPLETE_FOR_STAGED_SIGN_WITH_SOURCE_BLOCKED_CHIC_ROWS",
@@ -1366,7 +1428,7 @@
           "target_label": "si",
           "relationship_type": "downstream_control",
           "source_label": "Linear A to Linear B homomorph control",
-          "source_locator": "Linear A to Linear B control",
+          "source_locator": "Linear A to Linear B control in sign-evolution-map.json",
           "confidence": "REVIEW_ONLY",
           "notes": "Use as later Aegean control, not as independent CH phonetic proof."
         }
@@ -1491,6 +1553,11 @@
           "label": "Ferrara, Montecchi & Valério 2022",
           "locator": "Appendix 1",
           "use": "CH->Linear A correspondence"
+        },
+        {
+          "label": "sign-evolution-map.json",
+          "locator": "sign-06",
+          "use": "local derived metadata"
         }
       ],
       "metadata_completion_status": "COMPLETE_FOR_STAGED_SIGN_WITH_SOURCE_BLOCKED_CHIC_ROWS",
@@ -1513,7 +1580,7 @@
           "target_label": "mu",
           "relationship_type": "downstream_control",
           "source_label": "Linear A to Linear B homomorph control",
-          "source_locator": "Linear A to Linear B control",
+          "source_locator": "Linear A to Linear B control in sign-evolution-map.json",
           "confidence": "REVIEW_ONLY",
           "notes": "Use as later Aegean control, not as independent CH phonetic proof."
         }
@@ -1655,8 +1722,8 @@
     {
       "id": "CH_014",
       "ch_number": "014",
-      "label": "bucranium / frontal horned bull head",
-      "pictographic_description": "bucranium / frontal horned bull head",
+      "label": "donkey head",
+      "pictographic_description": "donkey head",
       "douros_pua": "U+F20F8",
       "douros_glyph": "󲃸",
       "douros_g_series_variants": [
@@ -1894,8 +1961,8 @@
     {
       "id": "CH_017",
       "ch_number": "017",
-      "label": "animal head in profile",
-      "pictographic_description": "small pointed animal head in profile",
+      "label": "pig's head",
+      "pictographic_description": "pig's head in profile (Meissner & Salgarella 2024, Table 7.2)",
       "douros_pua": "U+F20FC",
       "douros_glyph": "󲃼",
       "douros_g_series_variants": [
@@ -2087,7 +2154,8 @@
       "scholarly_phaistos_disc_comparanda": [],
       "llm_visual_comparanda_opinion": [],
       "llm_phaistos_disc_visual_opinion": [],
-      "source_blocked_fields": []
+      "source_blocked_fields": [],
+      "notes": "As a logogram, DOG, read kalbu: alone on seals and sealings (Ferrara and Weingarten 2022, 118 nn. 6, 9), and Linear A *336 on KH 14. Inside words ka, from kalbu, writing q too: mu*-pe*-ka* mupīq- 'provider' on four seals and da*-ka*-ti* daqqati 'ewe' (CHIC_306 δ). Rival for the logogram: qašʿ 'hyena'."
     },
     {
       "id": "CH_019",
@@ -2199,6 +2267,11 @@
           "label": "Ferrara, Montecchi & Valério 2022",
           "locator": "Appendix 1",
           "use": "CH->Linear A correspondence"
+        },
+        {
+          "label": "sign-evolution-map.json",
+          "locator": "sign-07",
+          "use": "local derived metadata"
         }
       ],
       "metadata_completion_status": "COMPLETE_FOR_STAGED_SIGN_WITH_SOURCE_BLOCKED_CHIC_ROWS",
@@ -2221,7 +2294,7 @@
           "target_label": "sa",
           "relationship_type": "downstream_control",
           "source_label": "Linear A to Linear B homomorph control",
-          "source_locator": "Linear A to Linear B control",
+          "source_locator": "Linear A to Linear B control in sign-evolution-map.json",
           "confidence": "REVIEW_ONLY",
           "notes": "Use as later Aegean control, not as independent CH phonetic proof."
         }
@@ -2374,6 +2447,11 @@
           "label": "Ferrara, Montecchi & Valério 2022",
           "locator": "Appendix 1",
           "use": "CH->Linear A correspondence"
+        },
+        {
+          "label": "sign-evolution-map.json",
+          "locator": "sign-20",
+          "use": "local derived metadata"
         }
       ],
       "metadata_completion_status": "COMPLETE_FOR_STAGED_SIGN_WITH_SOURCE_BLOCKED_CHIC_ROWS",
@@ -2396,7 +2474,7 @@
           "target_label": "me",
           "relationship_type": "downstream_control",
           "source_label": "Linear A to Linear B homomorph control",
-          "source_locator": "Linear A to Linear B control",
+          "source_locator": "Linear A to Linear B control in sign-evolution-map.json",
           "confidence": "REVIEW_ONLY",
           "notes": "Use as later Aegean control, not as independent CH phonetic proof."
         }
@@ -2422,7 +2500,15 @@
           "source_label": "Meissner & Salgarella 2024, Table 7.1; di Mino sign bridge",
           "source_locator": "Meissner & Salgarella 2024, ch. 7 Table 7.1, p. 145 (assigning PD 34 BEE to CH 021); Duhoux 1983, 34 n. 2; Davis 2026, Table 8.2 trio 3, p. 318",
           "confidence": "MEDIUM",
-          "notes": "Published Table 7.1 paired PD 34 BEE with CH 021 (moth, rejected in CH); active CH 020 (bee) = pi (SPECULATIVE) converges with PD 34 BEE = pi as a project sign-bridge entry rather than a direct Table 7.1 claim."
+          "notes": "Published Table 7.1 paired PD 34 BEE with CH 021 (moth, rejected in CH); active CH 020 (bee) = pi (SPECULATIVE) converges with PD 34 BEE = pi as a project sign-bridge entry rather than a direct Table 7.1 claim.",
+          "source_access_status": "local",
+          "visual_basis": [],
+          "semantic_basis": [],
+          "negative_controls": [
+            "Table 7.1 cites CH 021 rather than CH 020; CH 020 <-> PD 34 remains a project bridge convergence"
+          ],
+          "promotion_requirements": [],
+          "rejection_requirements": []
         }
       ],
       "llm_visual_comparanda_opinion": [],
@@ -2526,8 +2612,8 @@
     {
       "id": "CH_022",
       "ch_number": "022",
-      "label": "horned insect/spider-like pictogram",
-      "pictographic_description": "horned insect/spider-like pictogram",
+      "label": "horned insect (locust)",
+      "pictographic_description": "horned insect (locust)",
       "douros_pua": "U+F2106",
       "douros_glyph": "󲄆",
       "douros_g_series_variants": [
@@ -2755,6 +2841,11 @@
           "label": "Ferrara, Montecchi & Valério 2022",
           "locator": "Appendix 1",
           "use": "CH->Linear A correspondence"
+        },
+        {
+          "label": "sign-evolution-map.json",
+          "locator": "sign-15",
+          "use": "local derived metadata"
         }
       ],
       "metadata_completion_status": "COMPLETE_FOR_STAGED_SIGN_WITH_SOURCE_BLOCKED_CHIC_ROWS",
@@ -2777,7 +2868,7 @@
           "target_label": "ni",
           "relationship_type": "downstream_control",
           "source_label": "Linear A to Linear B homomorph control",
-          "source_locator": "Linear A to Linear B control",
+          "source_locator": "Linear A to Linear B control in sign-evolution-map.json",
           "confidence": "REVIEW_ONLY",
           "notes": "Use as later Aegean control, not as independent CH phonetic proof."
         }
@@ -2931,6 +3022,11 @@
           "label": "Ferrara, Montecchi & Valério 2022",
           "locator": "Appendix 1",
           "use": "CH->Linear A correspondence"
+        },
+        {
+          "label": "sign-evolution-map.json",
+          "locator": "sign-09",
+          "use": "local derived metadata"
         }
       ],
       "metadata_completion_status": "COMPLETE_FOR_STAGED_SIGN_WITH_SOURCE_BLOCKED_CHIC_ROWS",
@@ -2953,7 +3049,7 @@
           "target_label": "te",
           "relationship_type": "downstream_control",
           "source_label": "Linear A to Linear B homomorph control",
-          "source_locator": "Linear A to Linear B control",
+          "source_locator": "Linear A to Linear B control in sign-evolution-map.json",
           "confidence": "REVIEW_ONLY",
           "notes": "Use as later Aegean control, not as independent CH phonetic proof."
         }
@@ -2979,7 +3075,19 @@
           "source_label": "Younger in Meissner & Salgarella 2024, Table 7.1",
           "source_locator": "Meissner & Salgarella 2024, ch. 7 Table 7.1, p. 145 (in Civitillo, Ferrara & Meissner eds., CUP)",
           "confidence": "LOW_MEDIUM",
-          "notes": "Paired via AB04 te. PD 35 = te holds on the Disc, while CH 025 = te is REJECTED in CH (active CH te is CH 029)"
+          "notes": "Paired via AB04 te. PD 35 = te holds on the Disc, while CH 025 = te is REJECTED in CH (active CH te is CH 029)",
+          "source_access_status": "local",
+          "visual_basis": [],
+          "semantic_basis": [],
+          "negative_controls": [
+            "Meissner & Salgarella (2024, 145) register skepticism toward several of Younger's eight PD/CH equations"
+          ],
+          "promotion_requirements": [
+            "Independent corpus-internal validation in both CH and Phaistos Disc"
+          ],
+          "rejection_requirements": [
+            "Corpus-internal falsification in CH or fixed-anchor PD tests"
+          ]
         }
       ],
       "llm_visual_comparanda_opinion": [],
@@ -3238,6 +3346,11 @@
           "label": "Ferrara, Montecchi & Valério 2022",
           "locator": "Appendix 1",
           "use": "CH->Linear A correspondence"
+        },
+        {
+          "label": "sign-evolution-map.json",
+          "locator": "sign-03",
+          "use": "local derived metadata"
         }
       ],
       "metadata_completion_status": "COMPLETE_FOR_STAGED_SIGN_WITH_SOURCE_BLOCKED_CHIC_ROWS",
@@ -3260,7 +3373,7 @@
           "target_label": "e",
           "relationship_type": "downstream_control",
           "source_label": "Linear A to Linear B homomorph control",
-          "source_locator": "Linear A to Linear B control",
+          "source_locator": "Linear A to Linear B control in sign-evolution-map.json",
           "confidence": "REVIEW_ONLY",
           "notes": "Use as later Aegean control, not as independent CH phonetic proof."
         }
@@ -3570,6 +3683,11 @@
           "label": "Ferrara, Montecchi & Valério 2022",
           "locator": "Appendix 1",
           "use": "CH->Linear A correspondence"
+        },
+        {
+          "label": "sign-evolution-map.json",
+          "locator": "sign-14",
+          "use": "local derived metadata"
         }
       ],
       "metadata_completion_status": "COMPLETE_FOR_STAGED_SIGN_WITH_SOURCE_BLOCKED_CHIC_ROWS",
@@ -3592,7 +3710,7 @@
           "target_label": "re",
           "relationship_type": "downstream_control",
           "source_label": "Linear A to Linear B homomorph control",
-          "source_locator": "Linear A to Linear B control",
+          "source_locator": "Linear A to Linear B control in sign-evolution-map.json",
           "confidence": "REVIEW_ONLY",
           "notes": "Use as later Aegean control, not as independent CH phonetic proof."
         }
@@ -3753,28 +3871,28 @@
       },
       "ferrara_2024_status": "LISTED",
       "corpus_stats": {
-        "total_occurrences": 8,
+        "total_occurrences": 6,
         "seal_occurrences": 2,
-        "clay_occurrences": 6,
+        "clay_occurrences": 4,
         "other_occurrences": 0,
         "initial": 2,
-        "medial": 4,
+        "medial": 2,
         "final": 2,
         "sole": 0,
-        "p_init": 0.25,
-        "p_med": 0.5,
-        "p_fin": 0.25,
+        "p_init": 0.3333,
+        "p_med": 0.3333,
+        "p_fin": 0.3333,
         "p_sole": 0.0,
-        "left_entropy": 1.4591,
-        "right_entropy": 1.7925,
+        "left_entropy": 1.5,
+        "right_entropy": 2.0,
         "top_left": [
-          {
-            "ch_number": "042",
-            "count": 3
-          },
           {
             "ch_number": "016",
             "count": 2
+          },
+          {
+            "ch_number": "042",
+            "count": 1
           },
           {
             "ch_number": "092",
@@ -3784,7 +3902,7 @@
         "top_right": [
           {
             "ch_number": "011",
-            "count": 3
+            "count": 1
           },
           {
             "ch_number": "018",
@@ -3843,24 +3961,28 @@
       },
       "ferrara_2024_status": "source_family_labeled_not_individually_verified",
       "corpus_stats": {
-        "total_occurrences": 45,
-        "seal_occurrences": 20,
+        "total_occurrences": 44,
+        "seal_occurrences": 18,
         "clay_occurrences": 22,
-        "other_occurrences": 3,
-        "initial": 9,
-        "medial": 20,
+        "other_occurrences": 4,
+        "initial": 7,
+        "medial": 21,
         "final": 14,
         "sole": 2,
-        "p_init": 0.2,
-        "p_med": 0.4444,
-        "p_fin": 0.3111,
-        "p_sole": 0.0444,
-        "left_entropy": 3.6741,
-        "right_entropy": 2.6303,
+        "p_init": 0.1591,
+        "p_med": 0.4773,
+        "p_fin": 0.3182,
+        "p_sole": 0.0455,
+        "left_entropy": 3.6776,
+        "right_entropy": 2.5715,
         "top_left": [
           {
             "ch_number": "057",
             "count": 11
+          },
+          {
+            "ch_number": "049",
+            "count": 3
           },
           {
             "ch_number": "010",
@@ -3872,10 +3994,6 @@
           },
           {
             "ch_number": "042",
-            "count": 2
-          },
-          {
-            "ch_number": "049",
             "count": 2
           }
         ],
@@ -3894,7 +4012,7 @@
           },
           {
             "ch_number": "010",
-            "count": 2
+            "count": 1
           },
           {
             "ch_number": "028",
@@ -3934,6 +4052,11 @@
           "label": "Ferrara, Montecchi & Valério 2022",
           "locator": "Appendix 1",
           "use": "CH->Linear A correspondence"
+        },
+        {
+          "label": "sign-evolution-map.json",
+          "locator": "sign-08",
+          "use": "local derived metadata"
         }
       ],
       "metadata_completion_status": "COMPLETE_FOR_STAGED_SIGN_WITH_SOURCE_BLOCKED_CHIC_ROWS",
@@ -3956,7 +4079,7 @@
           "target_label": "ta",
           "relationship_type": "downstream_control",
           "source_label": "Linear A to Linear B homomorph control",
-          "source_locator": "Linear A to Linear B control",
+          "source_locator": "Linear A to Linear B control in sign-evolution-map.json",
           "confidence": "REVIEW_ONLY",
           "notes": "Use as later Aegean control, not as independent CH phonetic proof."
         }
@@ -3982,7 +4105,19 @@
           "source_label": "Younger in Meissner & Salgarella 2024, Table 7.1",
           "source_locator": "Meissner & Salgarella 2024, ch. 7 Table 7.1, p. 145 (in Civitillo, Ferrara & Meissner eds., CUP)",
           "confidence": "LOW_MEDIUM",
-          "notes": "Paired via AB59 ta. CH 034 = su (CANDIDATE) holds in CH, while PD 14 fits no value on the Disc (UNRESOLVABLE)"
+          "notes": "Paired via AB59 ta. CH 034 = su (CANDIDATE) holds in CH, while PD 14 fits no value on the Disc (UNRESOLVABLE)",
+          "source_access_status": "local",
+          "visual_basis": [],
+          "semantic_basis": [],
+          "negative_controls": [
+            "Meissner & Salgarella (2024, 145) register skepticism toward several of Younger's eight PD/CH equations"
+          ],
+          "promotion_requirements": [
+            "Independent corpus-internal validation in both CH and Phaistos Disc"
+          ],
+          "rejection_requirements": [
+            "Corpus-internal falsification in CH or fixed-anchor PD tests"
+          ]
         }
       ],
       "llm_visual_comparanda_opinion": [],
@@ -3993,7 +4128,7 @@
       "id": "CH_035",
       "ch_number": "035",
       "label": "open rectilinear spiral / square meander",
-      "pictographic_description": "open rectilinear spiral / meander",
+      "pictographic_description": "square line turned in on itself, one long side open: a spiral, or the simplified plan of a building (CHIC 1996 p. 398; Soldani 2013, 96)",
       "douros_pua": "U+F211A",
       "douros_glyph": "󲄚",
       "douros_g_series_variants": [
@@ -4064,6 +4199,11 @@
           "label": "Ferrara, Montecchi & Valério 2022",
           "locator": "Appendix 1",
           "use": "CH->Linear A correspondence"
+        },
+        {
+          "label": "sign-evolution-map.json",
+          "locator": "sign-17",
+          "use": "local derived metadata"
         }
       ],
       "metadata_completion_status": "COMPLETE_FOR_STAGED_SIGN_WITH_SOURCE_BLOCKED_CHIC_ROWS",
@@ -4086,7 +4226,7 @@
           "target_label": "su",
           "relationship_type": "downstream_control",
           "source_label": "Linear A to Linear B homomorph control",
-          "source_locator": "Linear A to Linear B control",
+          "source_locator": "Linear A to Linear B control in sign-evolution-map.json",
           "confidence": "REVIEW_ONLY",
           "notes": "Use as later Aegean control, not as independent CH phonetic proof."
         }
@@ -4122,8 +4262,8 @@
     {
       "id": "CH_036",
       "ch_number": "036",
-      "label": "gate / portal / arch",
-      "pictographic_description": "gate / portal / arch",
+      "label": "template / gate",
+      "pictographic_description": "template (Evans 1909, 187), a gate for Ferrara, Montecchi and Valério (2022, 84)",
       "douros_pua": "U+F211B",
       "douros_glyph": "󲄛",
       "douros_g_series_variants": [
@@ -4297,6 +4437,11 @@
           "label": "Ferrara, Montecchi & Valério 2022",
           "locator": "Appendix 1",
           "use": "CH->Linear A correspondence"
+        },
+        {
+          "label": "sign-evolution-map.json",
+          "locator": "sign-13",
+          "use": "local derived metadata"
         }
       ],
       "metadata_completion_status": "COMPLETE_FOR_STAGED_SIGN_WITH_SOURCE_BLOCKED_CHIC_ROWS",
@@ -4319,7 +4464,7 @@
           "target_label": "wa",
           "relationship_type": "downstream_control",
           "source_label": "Linear A to Linear B homomorph control",
-          "source_locator": "Linear A to Linear B control",
+          "source_locator": "Linear A to Linear B control in sign-evolution-map.json",
           "confidence": "REVIEW_ONLY",
           "notes": "Use as later Aegean control, not as independent CH phonetic proof."
         }
@@ -4345,7 +4490,17 @@
           "source_label": "Montecchi, Streccioni & Ferrara 2024, Fig. 8",
           "source_locator": "Montecchi, Streccioni & Ferrara 2024, 278, Fig. 8 (CH 037 on #057.d)",
           "confidence": "LOW_MEDIUM",
-          "notes": "Montecchi, Streccioni and Ferrara (2024, 278, Fig. 8) set PD 24 beside CH 037 among the most significant formal comparisons of their palaeographic analysis, and allow that Cretan Hieroglyphic was one source of inspiration for the Disc's script."
+          "notes": "Montecchi, Streccioni and Ferrara (2024, 278, Fig. 8) set PD 24 beside CH 037 among the most significant formal comparisons of their palaeographic analysis, and allow that Cretan Hieroglyphic was one source of inspiration for the Disc's script.",
+          "source_access_status": "local",
+          "visual_basis": [],
+          "semantic_basis": [],
+          "negative_controls": [],
+          "promotion_requirements": [
+            "Independent corpus-internal validation in both CH and Phaistos Disc"
+          ],
+          "rejection_requirements": [
+            "Corpus-internal falsification in CH or fixed-anchor PD tests"
+          ]
         }
       ],
       "llm_visual_comparanda_opinion": [],
@@ -4462,6 +4617,11 @@
           "label": "Ferrara, Montecchi & Valério 2022",
           "locator": "Appendix 1",
           "use": "CH->Linear A correspondence"
+        },
+        {
+          "label": "sign-evolution-map.json",
+          "locator": "sign-12",
+          "use": "local derived metadata"
         }
       ],
       "metadata_completion_status": "COMPLETE_FOR_STAGED_SIGN_WITH_SOURCE_BLOCKED_CHIC_ROWS",
@@ -4484,7 +4644,7 @@
           "target_label": "ja",
           "relationship_type": "downstream_control",
           "source_label": "Linear A to Linear B homomorph control",
-          "source_locator": "Linear A to Linear B control",
+          "source_locator": "Linear A to Linear B control in sign-evolution-map.json",
           "confidence": "REVIEW_ONLY",
           "notes": "Use as later Aegean control, not as independent CH phonetic proof."
         }
@@ -4651,25 +4811,21 @@
       },
       "ferrara_2024_status": "LISTED",
       "corpus_stats": {
-        "total_occurrences": 20,
+        "total_occurrences": 18,
         "seal_occurrences": 5,
-        "clay_occurrences": 15,
+        "clay_occurrences": 13,
         "other_occurrences": 0,
         "initial": 5,
         "medial": 5,
-        "final": 8,
-        "sole": 2,
-        "p_init": 0.25,
-        "p_med": 0.25,
-        "p_fin": 0.4,
-        "p_sole": 0.1,
-        "left_entropy": 3.2389,
+        "final": 7,
+        "sole": 1,
+        "p_init": 0.2778,
+        "p_med": 0.2778,
+        "p_fin": 0.3889,
+        "p_sole": 0.0556,
+        "left_entropy": 3.2516,
         "right_entropy": 2.9219,
         "top_left": [
-          {
-            "ch_number": "011",
-            "count": 2
-          },
           {
             "ch_number": "042",
             "count": 2
@@ -4680,6 +4836,10 @@
           },
           {
             "ch_number": "007",
+            "count": 1
+          },
+          {
+            "ch_number": "011",
             "count": 1
           },
           {
@@ -4885,20 +5045,20 @@
       },
       "ferrara_2024_status": "source_family_labeled_not_individually_verified",
       "corpus_stats": {
-        "total_occurrences": 81,
+        "total_occurrences": 79,
         "seal_occurrences": 22,
-        "clay_occurrences": 56,
+        "clay_occurrences": 54,
         "other_occurrences": 3,
-        "initial": 68,
+        "initial": 66,
         "medial": 3,
         "final": 4,
         "sole": 6,
-        "p_init": 0.8395,
-        "p_med": 0.037,
-        "p_fin": 0.0494,
-        "p_sole": 0.0741,
+        "p_init": 0.8354,
+        "p_med": 0.038,
+        "p_fin": 0.0506,
+        "p_sole": 0.0759,
         "left_entropy": 2.2359,
-        "right_entropy": 4.1409,
+        "right_entropy": 4.1103,
         "top_left": [
           {
             "ch_number": "049",
@@ -4965,6 +5125,11 @@
           "label": "Ferrara, Montecchi & Valério 2022",
           "locator": "Appendix 1",
           "use": "CH->Linear A correspondence"
+        },
+        {
+          "label": "sign-evolution-map.json",
+          "locator": "sign-01",
+          "use": "local derived metadata"
         }
       ],
       "metadata_completion_status": "COMPLETE_FOR_STAGED_SIGN_WITH_SOURCE_BLOCKED_CHIC_ROWS",
@@ -4987,7 +5152,7 @@
           "target_label": "a",
           "relationship_type": "downstream_control",
           "source_label": "Linear A to Linear B homomorph control",
-          "source_locator": "Linear A to Linear B control",
+          "source_locator": "Linear A to Linear B control in sign-evolution-map.json",
           "confidence": "REVIEW_ONLY",
           "notes": "Use as later Aegean control, not as independent CH phonetic proof."
         }
@@ -5121,6 +5286,11 @@
           "label": "Ferrara, Montecchi & Valério 2022",
           "locator": "Appendix 1",
           "use": "CH->Linear A correspondence"
+        },
+        {
+          "label": "sign-evolution-map.json",
+          "locator": "sign-05",
+          "use": "local derived metadata"
         }
       ],
       "metadata_completion_status": "COMPLETE_FOR_STAGED_SIGN_WITH_SOURCE_BLOCKED_CHIC_ROWS",
@@ -5143,7 +5313,7 @@
           "target_label": "da",
           "relationship_type": "downstream_control",
           "source_label": "Linear A to Linear B homomorph control",
-          "source_locator": "Linear A to Linear B control",
+          "source_locator": "Linear A to Linear B control in sign-evolution-map.json",
           "confidence": "REVIEW_ONLY",
           "notes": "Use as later Aegean control, not as independent CH phonetic proof."
         }
@@ -5169,7 +5339,19 @@
           "source_label": "Younger in Meissner & Salgarella 2024, Table 7.1",
           "source_locator": "Meissner & Salgarella 2024, ch. 7 Table 7.1, p. 145 (in Civitillo, Ferrara & Meissner eds., CUP)",
           "confidence": "LOW_MEDIUM",
-          "notes": "Paired via LB *12 so; Younger's Table 7.1 equation has no Linear A homomorph"
+          "notes": "Paired via LB *12 so; Younger's Table 7.1 equation has no Linear A homomorph",
+          "source_access_status": "local",
+          "visual_basis": [],
+          "semantic_basis": [],
+          "negative_controls": [
+            "Meissner & Salgarella (2024, 145) register skepticism toward several of Younger's eight PD/CH equations"
+          ],
+          "promotion_requirements": [
+            "Independent corpus-internal validation in both CH and Phaistos Disc"
+          ],
+          "rejection_requirements": [
+            "Corpus-internal falsification in CH or fixed-anchor PD tests"
+          ]
         }
       ],
       "llm_visual_comparanda_opinion": [],
@@ -5309,20 +5491,20 @@
       },
       "ferrara_2024_status": "source_family_labeled_not_individually_verified",
       "corpus_stats": {
-        "total_occurrences": 6,
+        "total_occurrences": 5,
         "seal_occurrences": 2,
         "clay_occurrences": 3,
-        "other_occurrences": 1,
+        "other_occurrences": 0,
         "initial": 0,
-        "medial": 4,
+        "medial": 3,
         "final": 2,
         "sole": 0,
         "p_init": 0.0,
-        "p_med": 0.6667,
-        "p_fin": 0.3333,
+        "p_med": 0.6,
+        "p_fin": 0.4,
         "p_sole": 0.0,
-        "left_entropy": 2.585,
-        "right_entropy": 1.5,
+        "left_entropy": 2.3219,
+        "right_entropy": 1.585,
         "top_left": [
           {
             "ch_number": "016",
@@ -5347,11 +5529,11 @@
         ],
         "top_right": [
           {
-            "ch_number": "056",
-            "count": 2
+            "ch_number": "029",
+            "count": 1
           },
           {
-            "ch_number": "029",
+            "ch_number": "056",
             "count": 1
           },
           {
@@ -5381,6 +5563,11 @@
           "label": "Ferrara, Montecchi & Valério 2022",
           "locator": "Appendix 1",
           "use": "CH->Linear A correspondence"
+        },
+        {
+          "label": "sign-evolution-map.json",
+          "locator": "sign-19",
+          "use": "local derived metadata"
         }
       ],
       "metadata_completion_status": "COMPLETE_FOR_STAGED_SIGN_WITH_SOURCE_BLOCKED_CHIC_ROWS",
@@ -5403,7 +5590,7 @@
           "target_label": "ze",
           "relationship_type": "downstream_control",
           "source_label": "Linear A to Linear B homomorph control",
-          "source_locator": "Linear A to Linear B control",
+          "source_locator": "Linear A to Linear B control in sign-evolution-map.json",
           "confidence": "REVIEW_ONLY",
           "notes": "Use as later Aegean control, not as independent CH phonetic proof."
         }
@@ -5429,7 +5616,17 @@
           "source_label": "Montecchi, Streccioni & Ferrara 2024, Fig. 8",
           "source_locator": "Montecchi, Streccioni & Ferrara 2024, 278, Fig. 8 (CH 045 beside Egyptian T30)",
           "confidence": "LOW_MEDIUM",
-          "notes": "Montecchi, Streccioni and Ferrara (2024, 278, Fig. 8) set PD 16 beside Egyptian T30 and CH 045 among the most significant formal comparisons of their palaeographic analysis, and allow that Cretan Hieroglyphic was one source of inspiration for the Disc's script."
+          "notes": "Montecchi, Streccioni and Ferrara (2024, 278, Fig. 8) set PD 16 beside Egyptian T30 and CH 045 among the most significant formal comparisons of their palaeographic analysis, and allow that Cretan Hieroglyphic was one source of inspiration for the Disc's script.",
+          "source_access_status": "local",
+          "visual_basis": [],
+          "semantic_basis": [],
+          "negative_controls": [],
+          "promotion_requirements": [
+            "Independent corpus-internal validation in both CH and Phaistos Disc"
+          ],
+          "rejection_requirements": [
+            "Corpus-internal falsification in CH or fixed-anchor PD tests"
+          ]
         }
       ],
       "llm_visual_comparanda_opinion": [],
@@ -5440,7 +5637,7 @@
       "id": "CH_046",
       "ch_number": "046",
       "label": "limb-like outline",
-      "pictographic_description": "bent organic limb profile, often pierced by a vertical or horizontal shaft on hard-stone seals (CHIC 1996 p. 405; distinct from 060)",
+      "pictographic_description": "hind leg of a hoofed animal, bent at the thigh and hock, on an upright stake (CHIC 1996 p. 405; Ferrara, Montecchi & Valério 2022, 84 n. 9; distinct from 060)",
       "douros_pua": "U+F212E",
       "douros_glyph": "󲄮",
       "douros_g_series_variants": [
@@ -5651,8 +5848,8 @@
     {
       "id": "CH_048",
       "ch_number": "048",
-      "label": "cruciform / dagger-like cross",
-      "pictographic_description": "cruciform / dagger-like cross",
+      "label": "bow with an arrow on the string",
+      "pictographic_description": "bow with an arrow on the string",
       "douros_pua": "U+F2132",
       "douros_glyph": "󲄲",
       "douros_g_series_variants": [
@@ -5754,7 +5951,7 @@
         "p_fin": 0.7324,
         "p_sole": 0.0211,
         "left_entropy": 2.5295,
-        "right_entropy": 4.1719,
+        "right_entropy": 4.0931,
         "top_left": [
           {
             "ch_number": "044",
@@ -5791,12 +5988,12 @@
             "count": 3
           },
           {
-            "ch_number": "049",
+            "ch_number": "034",
             "count": 3
           },
           {
-            "ch_number": "034",
-            "count": 2
+            "ch_number": "049",
+            "count": 3
           }
         ]
       },
@@ -6058,7 +6255,8 @@
       "scholarly_phaistos_disc_comparanda": [],
       "llm_visual_comparanda_opinion": [],
       "llm_phaistos_disc_visual_opinion": [],
-      "source_blocked_fields": []
+      "source_blocked_fields": [],
+      "notes": "Read pa, from Akkadian patru 'dagger': sa-pa*-na* Ṣapān, Mount Zaphon (CHIC_328), pa*-ru*-ru* pārūr 'cooking pot' (CHIC_318), da*-ri*-pa* ṭarip 'food' 120 (CHIC_039 b) and pa*-re-ṯ parez 'dweller in the open country' (CHIC_290 γ). As a logogram, DAGGER: three side by side with 041 TELA on CHIC_089 b, as Linear A ligatures TELA+*312 (HT 38)."
     },
     {
       "id": "CH_052",
@@ -6374,8 +6572,8 @@
     {
       "id": "CH_055",
       "ch_number": "055",
-      "label": "horned/winged motif or lyre",
-      "pictographic_description": "horned/winged motif or lyre",
+      "label": "two-handled pot with a sprig",
+      "pictographic_description": "two-handled pot on short legs with a leafy sprig in it",
       "douros_pua": "U+F213F",
       "douros_glyph": "󲄿",
       "douros_g_series_variants": [
@@ -6395,20 +6593,20 @@
       },
       "ferrara_2024_status": "LISTED",
       "corpus_stats": {
-        "total_occurrences": 6,
+        "total_occurrences": 5,
         "seal_occurrences": 0,
         "clay_occurrences": 5,
-        "other_occurrences": 1,
-        "initial": 3,
+        "other_occurrences": 0,
+        "initial": 2,
         "medial": 2,
         "final": 1,
         "sole": 0,
-        "p_init": 0.5,
-        "p_med": 0.3333,
-        "p_fin": 0.1667,
+        "p_init": 0.4,
+        "p_med": 0.4,
+        "p_fin": 0.2,
         "p_sole": 0.0,
         "left_entropy": 1.585,
-        "right_entropy": 2.3219,
+        "right_entropy": 2.0,
         "top_left": [
           {
             "ch_number": "019",
@@ -6424,10 +6622,6 @@
           }
         ],
         "top_right": [
-          {
-            "ch_number": "005",
-            "count": 1
-          },
           {
             "ch_number": "020",
             "count": 1
@@ -6490,20 +6684,20 @@
       },
       "ferrara_2024_status": "LISTED",
       "corpus_stats": {
-        "total_occurrences": 70,
-        "seal_occurrences": 30,
+        "total_occurrences": 68,
+        "seal_occurrences": 28,
         "clay_occurrences": 36,
         "other_occurrences": 4,
         "initial": 16,
-        "medial": 22,
-        "final": 31,
+        "medial": 21,
+        "final": 30,
         "sole": 1,
-        "p_init": 0.2286,
-        "p_med": 0.3143,
-        "p_fin": 0.4429,
-        "p_sole": 0.0143,
-        "left_entropy": 3.8537,
-        "right_entropy": 4.1556,
+        "p_init": 0.2353,
+        "p_med": 0.3088,
+        "p_fin": 0.4412,
+        "p_sole": 0.0147,
+        "left_entropy": 3.8347,
+        "right_entropy": 4.0876,
         "top_left": [
           {
             "ch_number": "034",
@@ -6515,7 +6709,7 @@
           },
           {
             "ch_number": "011",
-            "count": 5
+            "count": 4
           },
           {
             "ch_number": "031",
@@ -6593,20 +6787,20 @@
       },
       "ferrara_2024_status": "LISTED",
       "corpus_stats": {
-        "total_occurrences": 47,
+        "total_occurrences": 48,
         "seal_occurrences": 17,
         "clay_occurrences": 27,
-        "other_occurrences": 3,
-        "initial": 28,
+        "other_occurrences": 4,
+        "initial": 29,
         "medial": 14,
         "final": 4,
         "sole": 1,
-        "p_init": 0.5957,
-        "p_med": 0.2979,
-        "p_fin": 0.0851,
-        "p_sole": 0.0213,
+        "p_init": 0.6042,
+        "p_med": 0.2917,
+        "p_fin": 0.0833,
+        "p_sole": 0.0208,
         "left_entropy": 3.4194,
-        "right_entropy": 3.6165,
+        "right_entropy": 3.6918,
         "top_left": [
           {
             "ch_number": "006",
@@ -7151,7 +7345,8 @@
       "scholarly_phaistos_disc_comparanda": [],
       "llm_visual_comparanda_opinion": [],
       "llm_phaistos_disc_visual_opinion": [],
-      "source_blocked_fields": []
+      "source_blocked_fields": [],
+      "notes": "Read je: je*-ra-da*-nu* yeradānu, the Jordan (PE Hh 016), je*-pi*-u* Yepīʿu 'he shone forth' (CHIC_303) and je*-mi* yemm 'Sea' (CHIC_127, CHIC_171); it closes pe*-ka-i*-du-je* Peqīdye 'Overseer' (CHIC_126) and stands in qa*-je*-u* gāyeu 'clan' (CHIC_302 γ)."
     },
     {
       "id": "CH_063",
@@ -7251,7 +7446,7 @@
       "llm_visual_comparanda_opinion": [],
       "llm_phaistos_disc_visual_opinion": [],
       "source_blocked_fields": [],
-      "notes": "Entered at SPECULATIVE ko (AB 70): it fits ko best in the corpus test (di Mino, corpus evaluation) without clashing with any other CH value, giving CHIC_141 ko*-re (Linear A KU-RE), CHIC_112 ti*-na*-ra-ko*-ja and CHIC_052 ko*-ka-t*-re. Held at SPECULATIVE until it is attested after CHIC, and because the test does not support ko when o and u are merged."
+      "notes": "Read me at SPECULATIVE: the seal legend me*-re mārē 'lord' on CHIC_141 and me*-ka-ta₂*-re migdal 'tower' on CHIC_052, the two groups whose other signs are all read; ko and je are its alternate values."
     },
     {
       "id": "CH_064",
@@ -7567,8 +7762,8 @@
     {
       "id": "CH_068",
       "ch_number": "068",
-      "label": "feathered double-stem / parallel fronded vertical",
-      "pictographic_description": "herringbone / feathered vertical",
+      "label": "two parallel branches",
+      "pictographic_description": "two branches side by side",
       "douros_pua": "U+F2156",
       "douros_glyph": "󲅖",
       "douros_g_series_variants": [
@@ -7868,8 +8063,8 @@
     {
       "id": "CH_071",
       "ch_number": "071",
-      "label": "triple wavy vertical lines (water)",
-      "pictographic_description": "triple wavy vertical lines (water)",
+      "label": "triple wavy vertical lines (cords)",
+      "pictographic_description": "triple wavy vertical lines (cords)",
       "douros_pua": "U+F215C",
       "douros_glyph": "󲅜",
       "douros_g_series_variants": [
@@ -8288,7 +8483,7 @@
       "llm_visual_comparanda_opinion": [],
       "llm_phaistos_disc_visual_opinion": [],
       "source_blocked_fields": [],
-      "notes": "Primary plates (CHIC 1996, 417; #304 delta, #306 beta, #312 delta; FMV 2023, 117–118) depict a rectangular chest or block with an angled top projection rather than an arched dome. Three seal attestations are too few to test; wi fits all three and is the value to watch."
+      "notes": "Primary plates (CHIC 1996, 417; #304 delta, #306 beta, #312 delta; FMV 2023, 117–118) depict a rectangular chest or block with an angled top projection rather than an arched dome. Read ze, from Akkadian ze'pu 'clay tag with a seal impression': ze*-ra zeraʿ 'seed, offspring' (CHIC_312 δ) and ze*-ra-re zeraʿ-ʾil 'Seed of El' (CHIC_304 δ). As a logogram, TAG. Rival for the picture: Egyptian ḏbꜣt 'shrine; sarcophagus'."
     },
     {
       "id": "CH_077",
@@ -8399,8 +8594,8 @@
     {
       "id": "CH_078",
       "ch_number": "078",
-      "label": "looped pin / key",
-      "pictographic_description": "looped pin / key",
+      "label": "flower or bud on a stem / rosette",
+      "pictographic_description": "flower or bud on a long stem: two curved arms with a separate dot between them",
       "douros_pua": "U+F2165",
       "douros_glyph": "󲅥",
       "douros_g_series_variants": [
@@ -8651,8 +8846,8 @@
     {
       "id": "CH_082",
       "ch_number": "082",
-      "label": "barred circle / horizontal oval",
-      "pictographic_description": "barred circle / horizontal oval",
+      "label": "round, open-topped bowl with one cross-line",
+      "pictographic_description": "round, open-topped bowl with one cross-line",
       "douros_pua": "U+F2169",
       "douros_glyph": "󲅩",
       "douros_g_series_variants": [
@@ -8712,8 +8907,8 @@
     {
       "id": "CH_083",
       "ch_number": "083",
-      "label": "double-horned / winged motif",
-      "pictographic_description": "double-horned / winged motif",
+      "label": "round, open-topped bowl with two cross-lines",
+      "pictographic_description": "round, open-topped bowl with two cross-lines and two short strokes below",
       "douros_pua": "U+F216A",
       "douros_glyph": "󲅪",
       "douros_g_series_variants": [
@@ -8947,7 +9142,7 @@
       "llm_visual_comparanda_opinion": [],
       "llm_phaistos_disc_visual_opinion": [],
       "source_blocked_fields": [],
-      "notes": "Alternates directly with CH 068 (*28b) in the intact Petras archival pair PE_Hh_016 b (X 039-070-086 50) <-> PE_Ha_003 b (039-070-068), matching Del Freo's 086/068 alternation note on Iouktas seal IO_S_2_2_001. Merged as the closed-frame archival allograph of CH 068 (*28b; FMV 2021, 19–20, Table 1): on Petras compilation bar PE_Hh_016 b (X 039-070-086 50; Tsipopoulou & Hallager 2010, 70–71, 241), the scribe copied the exact sign group of incoming crescent PE_Ha_003 beta (039-070-068 = di-na*-*28b)."
+      "notes": "Alternates directly with CH 068 (i) in the intact Petras archival pair PE_Hh_016 b (X 039-070-086 50) <-> PE_Ha_003 b (039-070-068), matching Del Freo's 086/068 alternation note on Iouktas seal IO_S_2_2_001. Merged as the closed-frame archival allograph of CH 068 (i; FMV 2021, 19–20, Table 1): on Petras compilation bar PE_Hh_016 b (X 039-070-086 50; Tsipopoulou & Hallager 2010, 70–71, 241), the scribe copied the exact sign group of incoming crescent PE_Ha_003 beta (039-070-068 = di-na*-i*)."
     },
     {
       "id": "CH_087",
@@ -9286,19 +9481,19 @@
       },
       "ferrara_2024_status": "LISTED",
       "corpus_stats": {
-        "total_occurrences": 41,
-        "seal_occurrences": 24,
+        "total_occurrences": 40,
+        "seal_occurrences": 23,
         "clay_occurrences": 15,
         "other_occurrences": 2,
         "initial": 10,
         "medial": 15,
-        "final": 15,
+        "final": 14,
         "sole": 1,
-        "p_init": 0.2439,
-        "p_med": 0.3659,
-        "p_fin": 0.3659,
-        "p_sole": 0.0244,
-        "left_entropy": 2.058,
+        "p_init": 0.25,
+        "p_med": 0.375,
+        "p_fin": 0.35,
+        "p_sole": 0.025,
+        "left_entropy": 1.9109,
         "right_entropy": 2.8431,
         "top_left": [
           {
@@ -9434,7 +9629,7 @@
     {
       "id": "CH_094",
       "ch_number": "094",
-      "label": "barred arch",
+      "label": "arched building front",
       "pictographic_description": "pointed arch with crossbars",
       "douros_pua": "U+F2176",
       "douros_glyph": "󲅶",
@@ -9703,7 +9898,7 @@
       "llm_visual_comparanda_opinion": [],
       "llm_phaistos_disc_visual_opinion": [],
       "source_blocked_fields": [],
-      "notes": "Counted in whole numbers on Knossos tablet #068 r.A (*151 5 beside 10 wine, 1 double-axe, 15 wheat, and 8 olives), functioning as the personnel/head-count logogram (domain of Linear A/B VIR). Replaces a stale horned-quadruped description; CH 003 is unvalued, so no spoken word is locked."
+      "notes": "Counted in whole numbers on Knossos tablet #068 r.A (*151 5 beside 10 wine, 1 double-axe, 15 wheat, and 8 olives), functioning as the personnel/head-count logogram (domain of Linear A/B VIR). Replaces a stale horned-quadruped description; CH 003 reads mu, of mutu 'man'."
     },
     {
       "id": "CH_152",
@@ -10056,8 +10251,8 @@
     {
       "id": "CH_158",
       "ch_number": "*158",
-      "label": "saffron / crocus spray logogram (CHIC *158)",
-      "pictographic_description": "saffron / crocus spray logogram (CHIC *158)",
+      "label": "olive oil logogram, a one-sided sprig (CHIC *158)",
+      "pictographic_description": "olive oil logogram, a one-sided sprig (CHIC *158)",
       "douros_pua": "U+F2184",
       "douros_glyph": "󲆄",
       "douros_g_series_variants": [
@@ -10894,7 +11089,7 @@
       "llm_visual_comparanda_opinion": [],
       "llm_phaistos_disc_visual_opinion": [],
       "source_blocked_fields": [],
-      "notes": "Attested across three sites: Knossos #067 a (with underdotted 1̣0̣0̣, CHIC p. 121), Malia Palace #118 a (1Γ beside *159), and Kato Syme SY_Hf_001 (paired again with *159 and fraction *308). Merged into *158 (saffron) in FMV 2021; graphically unrelated to Linear A/B AB 171."
+      "notes": "Attested across three sites: Knossos #067 a (with underdotted 1̣0̣0̣, CHIC p. 121), Malia Palace #118 a (1Γ beside *159), and Kato Syme SY_Hf_001 (paired again with *159 and fraction *308). Merged into *158 (olive oil) in FMV 2021; graphically unrelated to Linear A/B AB 171."
     },
     {
       "id": "CH_172",

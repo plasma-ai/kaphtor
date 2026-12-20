@@ -49,7 +49,24 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_017|CH_017]] (animal head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]] (twin peaks / mountain), [[wiki/aegean/cretan-hieroglyphic/signs/CH_153|CH_\*153]] (grain / wheat logogram (GRA, CHIC \*153)).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_017|CH_017]] (pig's head), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]] (twin peaks / mountain), [[wiki/aegean/cretan-hieroglyphic/signs/CH_153|CH_\*153]] (grain / wheat logogram (GRA, CHIC \*153)).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | γ: X 038-017-049-034 \| δ: \*153 |
+| Words | JA-ḪU\*-TA\*-SU, \*153 |
+| Gloss | γ: he received it (ja-ḫu\*-ta\*-su, yaʾḫudaššu) \| δ: WHEAT (\*153) |
+| Notes | Face α is sealed and β blank. CHIC prints the \*153 of δ in italics, as doubtful, and allows the order 038-017-034-049 on γ. The nodule reads as a receipt for wheat. |
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_U_TA_SU\|JA-ḪU\*-TA\*-SU]] | `038-017-049-034` | Tier 1 (SPECULATIVE) | he took it, he received it |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/153\|\*153]] | `\*153` | Tier 1 (SPECULATIVE) | wheat |
 
 ## Apparatus
 

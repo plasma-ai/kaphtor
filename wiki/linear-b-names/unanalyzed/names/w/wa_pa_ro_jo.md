@@ -8,7 +8,7 @@ form: "wa-pa-ro-jo"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "hedged"
-substantive: false
+substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
 updated: 2026-12-13T14:34:21Z
@@ -35,6 +35,13 @@ Male personal name (Hedged Greek: ἀπαλός) · `𐀷𐀞𐀫𐀍`.
 | Greek candidates | ἀπαλός |
 | Consonantal skeleton | `w-p-r-y` |
 | Strata | [[wiki/linear-b-names/guide/strata/py_an\|Pylos An personnel]] |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Eblaite, Semitic name | wa-ba-rum₂ | weak | ARET 1, 12 r. vii 4. Pagan 1998, no. 4697 | di Mino | Wabarum, 'friend'. With p for b and Greek -os it gives \*wa-pa-ro. Ebla is about a thousand years earlier, and the later Assyrian name is Ubru. |
+| Greek | ἁπαλός | speculative | DMic II 406. Killen 2024, 1047 | Ventris and Chadwick, Docs. 426, via DMic | Rival: genitive Wapaloio, from the word for 'tender'. Nakassis (2013, 400 no. 907) leaves the name uncertain. |
 
 ## Pylos prosopography (Nakassis 2013)
 

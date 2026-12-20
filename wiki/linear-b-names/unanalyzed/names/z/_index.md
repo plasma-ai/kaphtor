@@ -3,7 +3,7 @@ name: wiki/linear-b-names/unanalyzed/names/z
 title: "Z"
 desc: "Unanalyzed active intact Linear B names opening with the letter Z."
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:54Z
+updated: 2026-12-25T21:45:24Z
 ---
 
 # Z
@@ -11,8 +11,6 @@ updated: 2026-12-17T17:41:54Z
 [[wiki/linear-b-names/unanalyzed/names/_index|..]]
 
 [[wiki/linear-b-names/unanalyzed/names/z/za_e_to_ro|za_e_to_ro]]: Linear B place name at Pylos (Hedged Greek: Ζαέθροι). Unanalyzed.
-
-[[wiki/linear-b-names/unanalyzed/names/z/za_ki_ri_jo|za_ki_ri_jo]]: Linear B male personal name at Knossos. Unanalyzed; No Greek etymology.
 
 [[wiki/linear-b-names/unanalyzed/names/z/za_ku_si_ja|za_ku_si_ja]]: Linear B ethnonym at Pylos (Hedged Greek: Ζάκυνθος, Ζακύνυος). Unanalyzed.
 

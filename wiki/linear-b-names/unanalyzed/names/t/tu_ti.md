@@ -40,6 +40,7 @@ Male personal name (No Greek etymology) · `𐀶𐀴`.
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Linear B, Pylos | tu-ti-je-u | held | KN Dv 1621.b, Vs 652.1, DAMOS 1416, 593. DMic II 380, Supl. 369. PY Cn 4.6, DAMOS 4373. Killen 2024, 1044 | Killen on tu-si-je-u, comparison by di Mino | tu-ti 1 among individuals at Knossos, tu-ti-je-u at ne-do-wo-te. Compare tu-si-je-u for the Pylian form. The derivation of tu-ti-je-u from the shorter name is not established. |
+| Akkadian context at Ugarit | {m}tu-ut-ti | weak | RS 17.135+ rev. 8′, ORACC P503571. DULAT 869 | di Mino | Genitive of Tuttu, tu-ut-tu on the same tablet, so -i is a case ending. |
 
 ## Attestations (DAMOS)
 

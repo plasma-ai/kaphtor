@@ -49,6 +49,22 @@ updated: 2026-12-07T22:45:49Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross), [[wiki/aegean/cretan-hieroglyphic/signs/CH_060|CH_060]] (right-angle crook / carpenter's square), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel).
 
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | alpha: 042-070-060-044 &gt;&lt; \| beta: vacat |
+| Words | A-NA\*-TA\*-MU\* |
+| Gloss | Anatum (a-na\*-ta\*-mu\*, ʿAnatum, personal name) |
+| Notes | Clay medallion with one inscribed face and no numeral (HM 1656; CHIC 1996, 128–129), read from 042. |
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_NA_TA_MU\|A-NA\*-TA\*-MU\*]] | `042-070-060-044` | Tier 1 (SPECULATIVE) | Anatum (personal name) |
+
 ## Source
 
 CHIC (Olivier & Godart 1996)

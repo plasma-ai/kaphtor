@@ -49,6 +49,22 @@ updated: 2026-12-07T22:45:49Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]] (twin peaks / mountain), [[wiki/aegean/cretan-hieroglyphic/signs/CH_066|CH_066]] (double vertical strokes (stiktogram)).
 
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | α: X 038-034-066 |
+| Words | JA-SU |
+| Gloss | Yašuʿ, 'he helps' (ja-su, PN) |
+| Notes | One name is the whole text of the seal. The two strokes after it are uneven and stop short of the edges, so the divider 066 is doubtful. |
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_SU\|JA-SU]] | `038-034` | Tier 1 (SPECULATIVE) | Yašuʿ, 'he helps' (personal name) |
+
 ## Source
 
 CHIC (Olivier & Godart 1996)

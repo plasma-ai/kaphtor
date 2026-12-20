@@ -47,7 +47,13 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_036|CH_036]] (gate / portal / arch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_047|CH_047]] (ring / circular loop with handle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_009|CH_009]] (mitten), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar), [[wiki/aegean/cretan-hieroglyphic/signs/CH_062|CH_062]] (headed pin / vertical stylus).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_036|CH_036]] (template / gate), [[wiki/aegean/cretan-hieroglyphic/signs/CH_047|CH_047]] (ring / circular loop with handle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_009|CH_009]] (mitten), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar), [[wiki/aegean/cretan-hieroglyphic/signs/CH_062|CH_062]] (headed pin / vertical stylus).
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/PE_KA_I_DU_JE\|PE\*-KA-I\*-DU-JE\*]] | `036-047-009-056-062` | Tier 1 (SPECULATIVE) | 'Overseer' (personal name) |
 
 ## Apparatus
 

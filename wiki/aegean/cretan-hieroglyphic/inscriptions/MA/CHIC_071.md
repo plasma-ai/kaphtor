@@ -46,7 +46,23 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_022|CH_022]] (horned insect/spider-like pictogram), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_022|CH_022]] (horned insect (locust)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | alpha: X 022-056-070-061 |
+| Words | A\*-DU-NA\*-TA₂\* |
+| Gloss | Adunatum (a\*-du-na\*-ta₂\*, a man's name) |
+| Notes | The name is the whole text of the cone, whole at both ends after an opening cross. No numeral follows. |
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_DU_NA_TA\|A\*-DU-NA\*-TA₂\*]] | `022-056-070-061` | Tier 1 (SPECULATIVE) | Adunatum (personal name) |
 
 ## Apparatus
 

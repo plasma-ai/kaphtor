@@ -53,6 +53,6 @@ updated: 2026-12-13T14:34:21Z
 
 ## Notes
 
-Face β of the four-sided green jasper prism CHIC_283, X du-ra-tu\*, after X \[044\]-ṯ \| X \[044\]-ta\* on face α (AM 1938.793; CHIC 1996, 269). The green jasper prism CHIC_293 has the name ru-ja beside \[044\]-ta\* in the same way. On the bars drt 'bran' is spelled with da-: da\*-ru\*-ta₂\*, da\*-ra-ta\*. Rival: dôrôt 'generations', plural of Hebrew dôr (HALOT 217–218).
+Face β of the four-sided green jasper prism CHIC_283, X du-ra-tu\*, after X mu\*-ṯ \| X mu\*-ta\* on face α (AM 1938.793; CHIC 1996, 269). The green jasper prism CHIC_293 has the name ru-ja beside mu\*-ta\* in the same way. On the bars drt 'bran' is spelled with da-: da\*-ru\*-ta₂\*, da\*-ra-ta\*. Rival: dôrôt 'generations', plural of Hebrew dôr (HALOT 217–218).
 
 <!-- END kaphtor:record -->

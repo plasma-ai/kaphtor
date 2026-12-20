@@ -12,7 +12,7 @@ reading: "ʾarānu / *a-ri-nu"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-10T22:11:12Z
-updated: 2026-12-10T22:11:12Z
+updated: 2026-12-21T15:11:58Z
 ---
 
 # A-RI*-NU* (042-023-041)
@@ -61,6 +61,6 @@ updated: 2026-12-10T22:11:12Z
 
 ## Notes
 
-Face a of the Petras bar PE_Hh_016, a-ri\*-nu\* 60, after threshed grain 10 and \[062\]-ra-da\*-nu\* 20; face b counts Dīnay 50 (Tsipopoulou and Hallager 2010, 70–71). Weak point: the i where the cognates have a. Rival: a recipient's name, Ugaritic ảrn (KTU 4.832:3), Edomite ʾărān (HALOT 89).
+Face a of the Petras bar PE Hh 016, a-ri\*-nu\* 60, after threshed grain 10 and je\*-ra-da\*-nu\* yeradānu 20; face b counts Dīnay 50, the name on face β of the crescent PE Ha 003 (Tsipopoulou and Hallager 2010, 70–71). The editors (241) find their argument for entries carried onto the bars 'may perhaps also be valid' for the three groups opening 042-023: this one, a-ri\*-si\* on that crescent and a-ri\*-ta\* on the medallion PE He 006. Its i stands where the cognates have a. Rival: a recipient's name, Ugaritic ảrn (KTU 4.832:3), Edomite ʾărān (HALOT 89).
 
 <!-- END kaphtor:record -->

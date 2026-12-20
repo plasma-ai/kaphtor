@@ -9,7 +9,7 @@ site: "Crete (exact provenance unrecorded)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-19T00:36:20Z
 ---
 
 # CHIC_257—Three-sided prism #257
@@ -48,7 +48,7 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (leg (curved stroke in Douros)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_036|CH_036]] (gate / portal / arch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (lyre?), [[wiki/aegean/cretan-hieroglyphic/signs/CH_046|CH_046]] (limb-like outline), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (leg (curved stroke in Douros)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_036|CH_036]] (template / gate), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (lyre?), [[wiki/aegean/cretan-hieroglyphic/signs/CH_046|CH_046]] (limb-like outline), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel).
 
 ## Tiered reading / translation
 
@@ -56,15 +56,17 @@ updated: 2026-12-07T22:45:49Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: 038-010-031 \| beta: 036-092-031 \| gamma: X 046-044 |
-| Words | JA-RO\*-RE, \[036\]-RU\*-RE, \[046\]-\[044\] |
-| Gloss | ja-ro\*-re \| \[036\]-ru\*-re \| \[046\]-\[044\] |
-| Notes | Three-sided red carnelian prism (AM 1938.791; CHIC 1996, 254–255); on face α a seated cat stands among the signs of ja-ro\*-re. |
+| Words | JA-WI\*-RE, PE\*-RU\*-RE, NA\*-MU\* |
+| Gloss | El gives life (ja-wi\*-re, Yawī-ʾil) \| Offspring of El (pe\*-ru\*-re, pirʾ-ʾil) \| grace, well-being (na\*-mu\*, naʿmu) |
+| Notes | Three-sided red carnelian prism (AM 1938.791; CHIC 1996, 254–255); on face α a seated cat stands among the signs of ja-wi\*-re. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_RO_RE\|JA-RO\*-RE]] | `038-010-031` | Tier 0 (UNASSIGNED) | unassigned legend of twenty-five seals and sealings |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_WI_RE\|JA-WI\*-RE]] | `038-010-031` | Tier 1 (SPECULATIVE) | El gives life (seal formula, personal name) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/PE_RU_RE\|PE\*-RU\*-RE]] | `036-092-031` | Tier 1 (SPECULATIVE) | Offspring of El (seal formula) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/NA_MU\|NA\*-MU\*]] | `046-044` | Tier 1 (SPECULATIVE) | grace, well-being (seal formula) |
 
 ## Apparatus
 

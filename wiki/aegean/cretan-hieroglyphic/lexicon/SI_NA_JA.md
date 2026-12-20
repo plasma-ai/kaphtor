@@ -50,7 +50,7 @@ updated: 2026-12-12T16:14:37Z
 
 | Family | Assessment |
 |---|---|
-| Hurrian | šena 'brother' (Laroche GLH 229) |
+| Hurrian | šeni 'brother' (Laroche GLH 225) |
 | Egyptian | Snj 'Seni', a personal name (Ranke PN I 310.11) |
 
 ## Attestations

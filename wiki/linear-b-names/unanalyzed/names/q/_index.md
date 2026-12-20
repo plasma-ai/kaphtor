@@ -3,7 +3,7 @@ name: wiki/linear-b-names/unanalyzed/names/q
 title: "Q"
 desc: "Unanalyzed active intact Linear B names opening with the letter Q."
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:48Z
+updated: 2026-12-26T04:17:13Z
 ---
 
 # Q
@@ -11,8 +11,6 @@ updated: 2026-12-17T17:41:48Z
 [[wiki/linear-b-names/unanalyzed/names/_index|..]]
 
 [[wiki/linear-b-names/unanalyzed/names/q/qa_da_wa_so|qa_da_wa_so]]: Linear B male personal name at Mycenae. Unanalyzed; No Greek etymology.
-
-[[wiki/linear-b-names/unanalyzed/names/q/qa_di_ja|qa_di_ja]]: Linear B male personal name at Knossos. Unanalyzed; Footnote only.
 
 [[wiki/linear-b-names/unanalyzed/names/q/qa_i_po|qa_i_po]]: Linear B male personal name at Knossos. Unanalyzed; Footnote only.
 
@@ -56,8 +54,6 @@ updated: 2026-12-17T17:41:48Z
 
 [[wiki/linear-b-names/unanalyzed/names/q/qa_star83_to|qa_star83_to]]: Linear B male personal name at Knossos. Unanalyzed; No Greek etymology.
 
-[[wiki/linear-b-names/unanalyzed/names/q/qa_ti_ja|qa_ti_ja]]: Linear B male personal name at Knossos. Unanalyzed; No Greek etymology.
-
 [[wiki/linear-b-names/unanalyzed/names/q/qa_to_no_ro|qa_to_no_ro]]: Linear B male personal name at Knossos. Unanalyzed; No Greek etymology.
 
 [[wiki/linear-b-names/unanalyzed/names/q/qa_wo|qa_wo]]: Linear B male personal name at Knossos. Unanalyzed; No Greek etymology.
@@ -81,8 +77,6 @@ updated: 2026-12-17T17:41:48Z
 [[wiki/linear-b-names/unanalyzed/names/q/qe_re_ro|qe_re_ro]]: Linear B male personal name at Thebes (Hedged Greek: ηλελος, ηλερος). Unanalyzed.
 
 [[wiki/linear-b-names/unanalyzed/names/q/qe_re_wa|qe_re_wa]]: Linear B male personal name at Knossos (Hedged Greek: Τηλέας, Κηλερᾶς). Unanalyzed.
-
-[[wiki/linear-b-names/unanalyzed/names/q/qe_ri_jo|qe_ri_jo]]: Linear B male personal name at Knossos. Unanalyzed; Footnote only.
 
 [[wiki/linear-b-names/unanalyzed/names/q/qe_ri_ta|qe_ri_ta]]: Linear B female personal name at Pylos. Unanalyzed; Footnote only.
 

@@ -41,7 +41,7 @@ updated: 2026-12-13T14:34:21Z
 
 ### Note
 
-PH Wc 40, a whole roundel: face a \*320-\*320-MA, face b RO (GORILA II 155). With \*320 the Phaistos form of TI (CANDIDATE), TI-TI-MA = ṯiṯṯīma: Ug. ṯṯm 'sixty', nom. /ṯiṯṯūma/ (Huehnergard 2012, 50), consonant for consonant, the geminate ṯṯ spelled with the doubled sign. The second TI writes the ī of the oblique, ṯṯm ksp 'sixty (shekels of) silver' (CAT 2.26:20–21; Huehnergard 2012, 49), the form preserved in Heb. šiššîm. RO on face b is the grade mark, as on PH Wc 39. Salgarella reads one sign-group across the faces, 320-320-MA-RO (2020, 324). Weak points: the editors of GORILA and Salgarella keep A 320 apart from TI, and on the Phaistos roundels counts are written as numerals (PH Wc 41 VIN 1½), never spelled out elsewhere. Rival: a personal name, in the slot JA-DI fills on PH Wc 39. One attestation. Cf. TI-DA-TA, ṯidṯīt- 'sixth', from the same root.
+PH Wc 40, a whole roundel: face a \*320-\*320-MA, face b RO (GORILA II 155). With \*320 the Phaistos form of TI (CANDIDATE), TI-TI-MA = ṯiṯṯīma: Ug. ṯṯm 'sixty', nom. /ṯiṯṯūma/ (Huehnergard 2012, 50), consonant for consonant, the geminate ṯṯ spelled with the doubled sign. The second TI writes the ī of the oblique, ṯṯm ksp 'sixty (shekels of) silver' (CAT 2.26:20–21; Huehnergard 2012, 49), the form preserved in Heb. šiššîm. RO on face b is the grade mark, as on PH Wc 39. Salgarella reads one sign-group across the faces, 320-320-MA-RO (2020, 324). Weak points: the editors of GORILA and Salgarella keep A 320 apart from TI, and on the Phaistos roundels counts are written as numerals (PH Wc 41 VIN 1½), never spelled out elsewhere. Rival: a personal name, in the slot JA-DI fills on PH Wc 39. One attestation.
 
 ### Cognates
 

@@ -69,7 +69,7 @@ Unicode (Linear A block):
 
 **CANDIDATE**, complete (status: complete).
 
-> Work assignment · the sanctuaries · men: Dardaʿ 12; builders 12; the storehouse 6; those of Acacia 24; Kuṯinu 5; Tegi 3; the estate 4. Total 66.
+> Work assignment · the sanctuaries · men: Dardaʿ 12; builders 12; Ḥuduṯ 6; those of Acacia 24; Kuṯinu 5; Tegi 3; the estate 4. Total 66.
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
@@ -78,7 +78,7 @@ Unicode (Linear A block):
 | [[wiki/linear-a/words/V/VIR_plus_q_broken_end\|VIR+&#91;?&#93;]] |  | men (personnel logogram) | PROBABLE | PROBABLE (lexicon) |
 | [[wiki/linear-a/words/D/DA_RI_DA\|DA-RI-DA]] | Dardaʿ | personal name | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/P/PA3_NI\|PA₃-NI]] | bānī | builders | CANDIDATE | CANDIDATE (lexicon) |
-| [[wiki/linear-a/words/U/U_star325_ZA\|U-\*325-ZA]] | ʾubūs | the storehouse (PS \*ʾabūs-), a standing unit like DA-RE | CANDIDATE | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/U/U_star325_ZA\|U-\*325-ZA]] | Ḥuduṯ | Ḥuduṯ, 'New Moon' (personal name), with 6 | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/D/DA_SI_star118\|DA-SI-\*118]] | Ḏā-šiṭṭa | those of Acacia (a group of 24 men) | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/K/KU_ZU_NI\|KU-ZU-NI]] | Kuṯinu | personal name, 5 personnel; Ugaritic kṯn | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/T/TE_KE\|TE-KE]] | Tegi | personal name; Hurrian tegi 'beautiful' (spelling of TE-KI) | SPECULATIVE | SPECULATIVE (lexicon) |
@@ -87,7 +87,7 @@ Unicode (Linear A block):
 
 ### Notes
 
-A roster of 66 men under A-DU · the doubled \*307 · VIR, the heading of HT 97a (KA-RU · \*307+\*307 · VIR+KA 82); A-DU heads men again on HT 88 (VIR+KA 20). The seven entries sum exactly: 12+12+6+24+5+3+4 = 66. Hand 9 wrote this tablet and HT 122, found with it in room 7 of the Casa del Lebete; the two share DA-RI-DA, DA-SI-\*118, DA-RE and TE-KE/TE-KI, and HT 122's KU-DA 1 with KU-RO 65 makes the same 66 (Montecchi 2010, 22). KU-ZU-NI, TE-KI and DA-SI-\*118 stand together on HT 13, and DA-RE, U-\*325-ZA and DA-RI-DA on HT 10a: standing units, drawn on for men, wine and emmer. At Ugarit, rosters close the same way: tgmr bnš mlk 'sum total of the men of the king' (KTU 4.141 II 25; DULAT 848–849). On .5 the DA of DA-RE is dotted; KU-RO\[ is broken after RO, and a seventh stroke on .6 is a nail mark (GORILA I 130–31). Rival for A-DU: a place of dispatch or receipt, or a person who sends and receives men and grain (Montecchi 2008, 319).
+A roster of 66 men under A-DU · the doubled \*307 · VIR, the heading of HT 97a (KA-RU · \*307+\*307 · VIR+KA 82); A-DU heads men again on HT 88 (VIR+KA 20). The seven entries sum exactly: 12+12+6+24+5+3+4 = 66. Hand 9 wrote this tablet and HT 122, found with it in room 7 of the Casa del Lebete; the two share DA-RI-DA, DA-SI-\*118, DA-RE, TE-KE/TE-KI and U-\*325-ZA/U-DE-ZA, and HT 122's KU-DA 1 with KU-RO 65 makes the same 66 (Montecchi 2010, 22). KU-ZU-NI, TE-KI and DA-SI-\*118 stand together on HT 13, and DA-RE, U-\*325-ZA and DA-RI-DA on HT 10a: standing units, drawn on for men, wine and emmer. At Ugarit, rosters close the same way: tgmr bnš mlk 'sum total of the men of the king' (KTU 4.141 II 25; DULAT 848–849). On .5 the DA of DA-RE is dotted; KU-RO\[ is broken after RO, and a seventh stroke on .6 is a nail mark (GORILA I 130–31). Rival for A-DU: a place of dispatch or receipt, or a person who sends and receives men and grain (Montecchi 2008, 319).
 
 ### Source
 

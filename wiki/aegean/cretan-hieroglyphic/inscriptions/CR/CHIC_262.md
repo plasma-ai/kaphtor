@@ -9,7 +9,7 @@ site: "Crete (provenance uncertain)"
 period: "MM III"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-10T16:50:26Z
+updated: 2026-12-19T00:36:20Z
 ---
 
 # CHIC_262—Three-sided prism #262
@@ -49,14 +49,15 @@ updated: 2026-12-10T16:50:26Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_036|CH_036]] (gate / portal / arch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (lyre?), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (leg (curved stroke in Douros)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_036|CH_036]] (template / gate), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (lyre?), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (leg (curved stroke in Douros)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)).
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_RO_RE\|JA-RO\*-RE]] | `038-010-031` | Tier 0 (UNASSIGNED) | unassigned legend of twenty-five seals and sealings |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044\|&#91;044&#93;-Ṯ]] | `044-005` | Tier 0 (UNASSIGNED) | unassigned group of the seals and sealings, counted 40\[ on the Knossos bar CHIC_059 |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_WI_RE\|JA-WI\*-RE]] | `038-010-031` | Tier 1 (SPECULATIVE) | El gives life (seal formula, personal name) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/PE_RU_RE\|PE\*-RU\*-RE]] | `036-092-031` | Tier 1 (SPECULATIVE) | Offspring of El (seal formula) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/MU\|MU\*-Ṯ]] | `044-005` | Tier 1 (SPECULATIVE) | boy, infant (seal formula) |
 
 ## Source
 

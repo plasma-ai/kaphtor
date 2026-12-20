@@ -50,7 +50,7 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_055|CH_055]] (horned/winged motif or lyre), [[wiki/aegean/cretan-hieroglyphic/signs/CH_020|CH_020]] (bee), [[wiki/aegean/cretan-hieroglyphic/signs/CH_011|CH_011]] (frontal horned head), [[wiki/aegean/cretan-hieroglyphic/signs/CH_040|CH_040]] (ship).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_055|CH_055]] (two-handled pot with a sprig), [[wiki/aegean/cretan-hieroglyphic/signs/CH_020|CH_020]] (bee), [[wiki/aegean/cretan-hieroglyphic/signs/CH_011|CH_011]] (frontal horned head), [[wiki/aegean/cretan-hieroglyphic/signs/CH_040|CH_040]] (ship).
 
 ## Apparatus
 

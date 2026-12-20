@@ -70,7 +70,7 @@ updated: 2026-12-08T14:23:58Z
 
 [[wiki/names/hurrian/names/TA2_TI_TE|TA2_TI_TE]]: Tati-te: Tati-te, '(Teššup) loved' (Hurrian personal name, hypocoristic). Hurrian, SPECULATIVE.
 
-[[wiki/names/hurrian/names/TA_I|TA_I]]: Taḫe: Taḫe 'Man' (Hurrian personal name). Hurrian, CANDIDATE.
+[[wiki/names/hurrian/names/TA_I|TA_I]]: Tai: Tai (Hurrian personal name). Hurrian, CANDIDATE.
 
 [[wiki/names/hurrian/names/TA_RI_NA|TA_RI_NA]]: Tarinna: Tarinna (Hurrian personal name), stem tarinn-. Hurrian, SPECULATIVE.
 

@@ -2,7 +2,7 @@
 name: wiki/semitic-roots/d
 desc: "Semitic roots whose first radical is d."
 created: 2026-10-22T17:38:31Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-19T17:53:32Z
 ---
 
 # wiki/semitic-roots/d
@@ -91,7 +91,7 @@ updated: 2026-12-08T00:04:16Z
 
 [[wiki/semitic-roots/d/1844_red|1844_red]]: Proto-Semitic *(ʾa-)dām-, 'red': reflexes in 8 language(s).
 
-[[wiki/semitic-roots/d/1845_all_inhabited_arable_land_earth_area|1845_all_inhabited_arable_land_earth_area]]: Proto-Semitic *daym(-ūm)- ~ *damdam- ~ *ʾadam(-at)-, 'all (inhabited, arable) land, earth, area': reflexes in 9 language(s).
+[[wiki/semitic-roots/d/1845_all_inhabited_arable_land_earth_area|1845_all_inhabited_arable_land_earth_area]]: Proto-Semitic *daym(-ūm)- ~ *damdam- ~ *ʾadam(-at)-, 'all (inhabited, arable) land, earth, area': reflexes in 8 language(s).
 
 [[wiki/semitic-roots/d/185_to_hit_someone_in_the_jaw|185_to_hit_someone_in_the_jaw]]: Proto-Semitic *dḳn-, 'to hit someone in the jaw': reflexes in 1 language(s).
 

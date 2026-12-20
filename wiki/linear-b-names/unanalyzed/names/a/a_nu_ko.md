@@ -8,7 +8,7 @@ form: "a-nu-ko"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "footnote_only"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
 updated: 2026-12-13T14:34:21Z
@@ -35,6 +35,12 @@ Male personal name (Footnote only) · `𐀀𐀝𐀒`.
 | Greek candidates | νυχος, ἑνυχος |
 | Consonantal skeleton | `n-k` |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_rct\|Knossos Room of the Chariot Tablets]], [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]] |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Hurrian context, Nuzi | ḫa-nu-qa | speculative | NPN 55 | di Mino | Ḫanuka, a man. The vowels agree, with Greek -os for final -a. The reading needs the first ḫ unwritten. |
 
 ## Attestations (DAMOS)
 

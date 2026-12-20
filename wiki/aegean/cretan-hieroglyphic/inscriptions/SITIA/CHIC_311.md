@@ -9,7 +9,7 @@ site: "Sitia"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-10T16:50:26Z
+updated: 2026-12-19T00:36:20Z
 ---
 
 # CHIC_311—Seal #311
@@ -55,9 +55,9 @@ updated: 2026-12-10T16:50:26Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_RO\|JA-RO\*]] | `038-010` | Tier 0 (UNASSIGNED) | unassigned legend of fourteen seals |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | unassigned group of the seals and the Knossos accounts; on the bar CHIC_056 it stands beside each amount at about a tenth of it |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044\|&#91;044&#93;-Ṯ]] | `044-005` | Tier 0 (UNASSIGNED) | unassigned group of the seals and sealings, counted 40\[ on the Knossos bar CHIC_059 |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_WI\|JA-WI\*]] | `038-010` | Tier 1 (SPECULATIVE) | he gives life (seal formula, personal name) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/MU_TA\|MU\*-TA\*]] | `044-049` | Tier 1 (SPECULATIVE) | man, member |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/MU\|MU\*-Ṯ]] | `044-005` | Tier 1 (SPECULATIVE) | boy, infant (seal formula) |
 
 ## Apparatus
 

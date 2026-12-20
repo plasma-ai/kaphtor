@@ -4,7 +4,7 @@ title: Aegean and Anatolian comparative corpora
 desc: The Hurrian, Cypro-Minoan, Cypriot, Old Assyrian and Eblaite layers indexed as controls for Linear A, with their coverage, boundaries and acquisition gaps.
 tags: [corpora, docs]
 created: 2026-10-22T18:14:10Z
-updated: 2026-12-12T03:36:00Z
+updated: 2026-12-20T08:20:00Z
 ---
 
 # Aegean and Anatolian comparative corpora
@@ -16,6 +16,7 @@ rival-evidence layers; none can confirm a Linear A analysis on its own.
 
 | Layer | Coverage | Boundary |
 |---|---:|---|
+| ORACC Hurro-Urartian glossary | 1,029 lemmatized rows (154 unique `xhu` Hurrian across `dcclt`, `aemw/amarna`, `aemw/ugarit` + 121 `dcclt/signlists` mirrors; 754 Urartian `xur`/`xur-944`/`xur-946` from `ecut`) | Shipped under `data/share-alike/oracc-hurro-urartian/` (`CC BY-SA 3.0`), queried via `tools/ane/query_hurro_urartian_glossary.py`; deduplicates `dcclt/signlists` mirrors by default; never merged into Linear A |
 | TLHdig 0.3 | 23,936 XML records; 1,651,388 word rows; 13,442 Hurrian-tagged lines | 23,783 canonical designations; 144 repeated-designation groups; 223 recovery-parsed files are row-labeled; counts are not independent-artifact totals |
 | IG XV 1 | 311 of 410 records; 397 edition parts | Mixed corpus: 230 Cypriot Greek, 27 Eteocypriot, 2 Phoenician, and 138 unclassified parts; only labeled Greek syllabic parts are known-language CV controls; 199 parts pass the strict preservation filter |
 | Cypro-Minoan open layers | 213 Sign2Vec witnesses / 220 components / 2,899 retained sign instances; 232 PASP CM-related metadata rows | Overlapping layers, not additive: Sign2Vec supplies edition sign-number sequences without images; PASP supplies c. 1996 metadata without transcription or preservation typing |
@@ -27,12 +28,13 @@ rival-evidence layers; none can confirm a Linear A analysis on its own.
 | Morphology evidence bank | 3,917,227 unique source-qualified rows from ORACC, Old Assyrian, TLHdig, and DAPCA | Analysis/token rows, not witness counts; 2,026,874 pass the strict typed-preservation filter |
 | Witness graph | 182,912 nodes; 12,187 links | Partial identity/discovery graph; only 5,953 adjudicated identity links are deduplicable |
 
-Of these, the repository ships the Cypro-Minoan catalogue, di Mino's readings of 98 translated texts, and the
-read-word analytical layers (`grammar_hypotheses.json`, `lexicon.json`, `onomasticon.json`, `grid.json` in
-`data/ane/cypro-minoan/`, read by `tools/linear_a/cypro_minoan_lookup.py` and rendered under
-`wiki/aegean/cypro-minoan/`) alongside IG XV 1's records (`data/ane/ig-xv-1-cypriot/`); the other layers are
-described here and not shipped. The three Cypriot scripts, their editions, sign values and language proposals:
-[cypriot-scripts.md](cypriot-scripts.md).
+Of these, the repository ships the ORACC Hurro-Urartian glossary (`data/share-alike/oracc-hurro-urartian/`, read by
+`tools/ane/query_hurro_urartian_glossary.py`), the TLHdig 0.3 document records (`data/share-alike/anatolian/`), the
+Cypro-Minoan catalogue, di Mino's readings of 98 translated texts, and the read-word analytical layers
+(`grammar_hypotheses.json`, `lexicon.json`, `onomasticon.json`, `grid.json` in `data/ane/cypro-minoan/`, read by
+`tools/linear_a/cypro_minoan_lookup.py` and rendered under `wiki/aegean/cypro-minoan/`) alongside IG XV 1's records
+(`data/ane/ig-xv-1-cypriot/`); the other layers are described here and not shipped. The three Cypriot scripts, their
+editions, sign values and language proposals: [cypriot-scripts.md](cypriot-scripts.md).
 
 The TLHdig raw archive inventory finds 13,466 `<lb lg="Hur">` markers; the
 normalized index contains 13,442 Hurrian-tagged lines after excluding filesystem

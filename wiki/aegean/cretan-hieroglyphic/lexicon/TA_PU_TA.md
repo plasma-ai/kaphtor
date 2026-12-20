@@ -58,6 +58,6 @@ updated: 2026-12-10T16:50:26Z
 
 ## Notes
 
-Face δ of the Knossos four-sided clay bar CHIC_050, 049-021-061 1,240\[ (HM 1291; CHIC 1996, 103). The other faces count a-ma-ta₂\* 'maidservants' 250\[, da\*-ke\* 'fish' 407 and \[044\]-ta\* 420\[, and CHIC suggests a join with #051. Read as ṭābt- 'salt', the cluster bt written pu₂-ta₂. Weak point: the empty vowel u of pu₂ copies neither neighbour, whereas Linear A more often copies the following syllable (Consani 2021, 49). Ugaritic mlḥt 'salt' is from another root, m-l-ḥ (DULAT 542). Rival: Pre-Greek τάπης, τάβης 'carpet, rug' (Mycenaean te-pa), a textile count beside the maidservants of face α.
+Face δ of the Knossos four-sided clay bar CHIC_050, 049-021-061 1,240\[ (HM 1291; CHIC 1996, 103). The other faces count a-ma-ta₂\* 'maidservants' 250\[, da\*-ke\* 'fish' 407 and mu\*-ta\* 420\[, and CHIC suggests a join with #051. Read as ṭābt- 'salt', the cluster bt written pu₂-ta₂. The empty vowel u of pu₂ copies neither neighbour, whereas Linear A more often copies the following syllable (Consani 2021, 49). Ugaritic mlḥt 'salt' is from another root, m-l-ḥ (DULAT 542). Rival: Pre-Greek τάπης, τάβης 'carpet, rug' (Mycenaean te-pa), a textile count beside the maidservants of face α.
 
 <!-- END kaphtor:record -->

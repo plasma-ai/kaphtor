@@ -63,6 +63,6 @@ updated: 2026-12-12T16:14:37Z
 
 ## Notes
 
-Face α of the Knossos clay medallion CHIC_042, KN He (06) 03, X 037-011-029 X 043-070 100, the 100 lightly incised; face β has X \[044\]-ta\* 634 \| 243 (AM 1910.208; CHIC 1996, 95). On b of the Knossos bar CHIC_061 it is counted 1, one of eight entries of 1 on faces a–d, and face e counts du-na\*-na\* 'vats' 12 (HM 1297; CHIC 1996, 115). In Akkadian accounts ṣītu is the debit item, written ZI.GA (Hh. II 155; CAD Ṣ 215). Its three signs stand in another order on d of CHIC_057, X 011-029-037 50. Rival: wasaṭ 'middle, midst' (Arabic; Lane 2941).
+Face α of the Knossos clay medallion CHIC_042, KN He (06) 03, X 037-011-029 X 043-070 100, the 100 lightly incised; face β has X mu\*-ta\* 634 \| 243 (AM 1910.208; CHIC 1996, 95). On b of the Knossos bar CHIC_061 it is counted 1, one of eight entries of 1 on faces a–d, and face e counts du-na\*-na\* 'vats' 12 (HM 1297; CHIC 1996, 115). In Akkadian accounts ṣītu is the debit item, written ZI.GA (Hh. II 155; CAD Ṣ 215). Its three signs stand in another order on d of CHIC_057, X 011-029-037 50. Rival: wasaṭ 'middle, midst' (Arabic; Lane 2941).
 
 <!-- END kaphtor:record -->

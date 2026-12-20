@@ -49,6 +49,22 @@ updated: 2026-12-07T22:45:49Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_027|CH_027]] (angled leafy spray / plant branch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]] (twin peaks / mountain), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross).
 
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | alpha: 027-034-070 &gt;&lt; \| beta: vacat |
+| Words | DA\*-SU-NA\* |
+| Gloss | Dašuna (da\*-su-na\*, personal name) |
+| Notes | The name is the whole text of the medallion, 027 cut over an erasure. The direction of the group is open. No numeral follows. |
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_SU_NA\|DA\*-SU-NA\*]] | `027-034-070` | Tier 1 (SPECULATIVE) | 'Mighty' (personal name) |
+
 ## Apparatus
 
 a 027 sur &#91;&#91; &#93;&#93;.; Pas de trou de suspension, mais le tenon semble avoir ete &lt;&lt; pince &gt;&gt; autour d'une &lt;&lt; ficelle &gt;&gt; (processus qui a sans doute eu lieu avant la gravure, qui n'en a pas ete affectee).

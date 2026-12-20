@@ -23,15 +23,15 @@ High-status Mycenaean collector names across the Knossos livestock and textile s
 | Names | 30 |
 | Zero-Greek floor (`none`) | 3 (10.0%) |
 | Without body Greek (`none` + footnote) | 11 (36.7%) |
-| Layers | Unanalyzed 25, Mycenaean Greek 5 |
+| Layers | Unanalyzed 23, Mycenaean Greek 7 |
 
 ## Names in this stratum
 
 | Name | Proposal or Greek comparison | Layer | Greek certainty | Freq |
 |---|---|---|---|---|
 | [[wiki/linear-b-names/unanalyzed/names/a/a_di_je_wo\|a-di-je-wo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 2 |
-| [[wiki/linear-b-names/unanalyzed/names/a/a_ka_i_jo\|a-ka-i-jo]] | Αγιαίος, Ακκαίος, Αλκαίος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 5 |
-| [[wiki/linear-b-names/unanalyzed/names/a/a_ka_ta_jo\|a-ka-ta-jo]] | Ἀκταῖος, ἀκτή, Ἀγαθάς | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 3 |
+| [[wiki/linear-b-names/mycenaean-greek/names/a_ka_i_jo\|a-ka-i-jo]] | Ethnic in -aios of the Cretan place a-ka | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | 5 |
+| [[wiki/linear-b-names/mycenaean-greek/names/a_ka_ta_jo\|a-ka-ta-jo]] | Aktaios (Ἀκταῖος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | 3 |
 | [[wiki/linear-b-names/mycenaean-greek/names/a_ke_ta\|a-ke-ta]] | Ἀγήτας, Ἀκέστης, Αγέτας | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | 2 |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_no_qo_ta\|a-no-qo-ta]] | ἀνδρεφόντης, Ανο, Ανορ | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 5 |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_te_jo\|a-te-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | 9 |

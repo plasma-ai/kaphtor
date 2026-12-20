@@ -49,6 +49,12 @@ updated: 2026-12-07T22:45:49Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_023|CH_023]] (3-leaved flowering sprig on a sinuous stem), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt), [[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement).
 
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/RI_TA_SA_DA\|RI\*-TA₂\*-SA-DA\*]] | `023-061-019-057` | Tier 1 (SPECULATIVE) | pasture of the field |
+
 ## Source
 
 CHIC (Olivier & Godart 1996)

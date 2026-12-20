@@ -42,7 +42,7 @@ updated: 2026-12-10T16:50:26Z
 
 | Language | Citation |
 |---|---|
-| Akkadian | rabûtu, also rabbûtu 'greatness, majesty', of gods, ina šubat rabûtišu 'in his majestic dwelling' (Yaḫdun-Lim, Syria 32 15 iv 9); rubûtu 'princess', of Ištar and Ninlil (CAD R 57, 401) |
+| Akkadian | rabûtu, also rabbûtu 'greatness, majesty', of gods, ina šubat rabûtišu 'in his majestic dwelling' (Yaḫdun-Lim, Syria 32 15 iv 9); rubûtu A 'rulership', from Old Assyrian and Old Babylonian on (CAD R 57, 401) |
 | Biblical Aramaic | rəbû 'greatness': ûrəbûtāk rəbāt 'and your greatness has grown' (Dan 4:19); rəbûtā beside malkûtā 'kingship' (Dan 7:27) |
 | Ugaritic | rbt (I) 'Lady, (Great) Lady', title of ảṯrt and špš (DULAT 720) |
 
@@ -57,6 +57,6 @@ updated: 2026-12-10T16:50:26Z
 
 ## Notes
 
-Sole legend of the black steatite elliptical seal CHIC_197 from Malia Quartier Mu, X re-pu₂\*-ta₂\* (HM 2390; CHIC 1996, 224), and of the seal impression CHIC_149 from the same quarter (HM 1090; CHIC 1996, 199). Face cB of the Knossos four-sided bar CHIC_059 has \]re-pu₂\*-ta₂\* X \[044\]-ta\*\[, broken at the left (AM 1910.210; CHIC 1996, 113). Face d of the jasper four-sided prism P.TSK05/291 from House Tomb 2 at Petras has 031-021-061 &gt;&lt;, the direction open, and its face a shows a female figure in a pleated robe beside an outsized spear (Krzyszkowska 2012, 151). Read as rabbūt-, the abstract in -ūt of √r-b-b; Akkadian rubûtu 'princess' is the same form used of a woman of rank.
+Sole legend of the black steatite elliptical seal CHIC_197 from Malia Quartier Mu, X re-pu₂\*-ta₂\* (HM 2390; CHIC 1996, 224), and of the seal impression CHIC_149 from the same quarter (HM 1090; CHIC 1996, 199). Face cB of the Knossos four-sided bar CHIC_059 has \]re-pu₂\*-ta₂\* X mu\*-ta\*\[, broken at the left (AM 1910.210; CHIC 1996, 113). Face d of the jasper four-sided prism P.TSK05/291 from House Tomb 2 at Petras has 031-021-061 &gt;&lt;, the direction open, and its face a shows a female figure in a pleated robe beside an outsized spear (Krzyszkowska 2012, 151). Read as rabbūt-, the abstract in -ūt of √r-b-b, as Akkadian rabûtu 'majesty' and rubûtu 'rulership'. Akkadian rubûtu 'princess', of Ištar and Ninlil, is a separate and later word (CAD R 401).
 
 <!-- END kaphtor:record -->

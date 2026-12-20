@@ -49,6 +49,22 @@ updated: 2026-12-07T22:45:49Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_052|CH_052]] (stemmed cup), [[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]] (twin peaks / mountain), [[wiki/aegean/cretan-hieroglyphic/signs/CH_045|CH_045]] (serrated toothed blade / saw).
 
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | a: 042-052-034-045 0 |
+| Words | SU-SA\*-A-NE |
+| Gloss | Lily (su-sa\*-a-ne, šūšān-, a personal name) |
+| Notes | The ring may be begun at any sign and read either way; the word is read from 034 in the printed order. CHIC prints 034 in italics, as doubtful, and the impression is worn at its edge. |
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/SU_SA_A_NE\|SU-SA\*-A-NE]] | `034-045-042-052` | Tier 1 (SPECULATIVE) | Lily (personal name) |
+
 ## Source
 
 CHIC (Olivier & Godart 1996)

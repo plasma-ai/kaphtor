@@ -5,7 +5,7 @@ desc: Reference for the read-only Linear A Lexicon REST API (api.linear-a.ai), M
 tags: [docs, linear-a, api, mcp, probabilistic-model]
 authors: "di Mino"
 created: 2026-11-23T00:00:00Z
-updated: 2026-11-24T00:00:00Z
+updated: 2026-12-21T13:30:00Z
 ---
 
 # Linear A Lexicon API & MCP
@@ -35,11 +35,11 @@ Every REST route maps one-to-one to an MCP tool with identical input and output 
 
 ### 1. Live Probabilistic Language-ID Evaluation Suite
 
-Backed by the zero-LLM, deterministic twelve-test suite in [`models/language-id-kernel/`](../models/language-id-kernel/README.md) under strict Linear B sign values:
+Backed by the zero-LLM, deterministic thirteen-test suite in [`models/language-id-kernel/`](../models/language-id-kernel/README.md) under strict Linear B sign values:
 
 | REST Route (`GET`) | MCP Tool | Parameters | Purpose |
 | --- | --- | --- | --- |
-| `/v1/kernel/summary` | `kernel_summary` | *(none)* | Signed twelve-test scoreboard (`Tests A–L`), calibration gates, Bayes factors, backward-projection stress-tests, and permutation p-values |
+| `/v1/kernel/summary` | `kernel_summary` | *(none)* | Signed twelve-test API scoreboard (`Tests A–L`; repo suite adds conditional Test M), calibration gates, Bayes factors, backward-projection stress-tests, and permutation p-values |
 | `/v1/kernel/anchors` | `run_anchor_kernel` | `subset` (`full_8`, `drop_3_trade_loans`, `arithmetic_only_2`, `linear_b_cal`), `drop` (comma-separated words), `perms`, `seed`, `beta` | Runs live **Test D** consonant-series grid permutations on Linear A pre-linguistic anchors, custom leave-any-out ablations, or the Mycenaean Linear B Greek calibration control |
 | `/v1/kernel/ligatures` | `run_ligature_kernel` | `target` (`linear_a`, `linear_b_cal`), `perms`, `seed`, `beta` | Runs live **Test F** commodity ligature acrophony permutations (`GRA`/`OLE`/`VIN`) or the Linear B Greek calibration control |
 

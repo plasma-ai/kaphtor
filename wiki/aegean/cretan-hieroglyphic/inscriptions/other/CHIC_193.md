@@ -62,7 +62,7 @@ updated: 2026-12-07T22:45:49Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/KI_SA_DU\|KI-SA-DU]] | `016-019-056` | Tier 1 (SPECULATIVE) | member of the ksd, an occupation or social group |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/KI_SA_DU_016_019_056\|KI-SA-DU]] | `016-019-056` | Tier 1 (SPECULATIVE) | member of the ksd, an occupation or social group |
 
 ## Source
 

@@ -5,11 +5,11 @@ desc: The phonetic values of the Linear A syllabograms, the logograms and the fr
 tags: [data, linear-a, signs]
 license: CC BY 4.0
 created: 2026-10-22T18:19:34Z
-updated: 2026-10-22T18:19:34Z
+updated: 2026-12-18T17:21:53Z
 ---
 
 `sign_values.json` holds `schema_version` (2), `description`, `neutralization_classes`, `linear_b_notes`,
-`resolution_summary`, `signs` (77 syllabograms), `logograms` (38, and a `_note`) and `fractions` (17 signs, 11 attested
+`resolution_summary`, `signs` (87 syllabograms), `logograms` (39, and a `_note`) and `fractions` (17 signs, 11 attested
 composites). Values beyond Linear B are di Mino's unless a record names another scholar.
 
 | Key | Content |
@@ -24,8 +24,8 @@ composites). Values beyond Linear B are di Mino's unless a record names another 
 A value is **resolved** only on support that does not depend on a Semitic match: a Linear B value, a scribe's
 arithmetic, or a spelling variant of the same word. `resolution_summary.proposed` lists the proposed values, each
 `{entry, evidence}`, with the evidence where given. A **speculative** value sits in its sign's record only, whatever
-its tier: *325's bu, CANDIDATE in the lexicon, is one. The resolved total counts phonemic values and logograms; fractions are counted apart. The file holds 42 values:
-5 resolved (2 phonemic, 3 logograms) and 37 proposed (16 phonemic, 21 logograms), plus 3 resolved and 11 proposed
+its tier. The resolved total counts phonemic values and logograms; fractions are counted apart. The file holds 43 values:
+5 resolved (2 phonemic, 3 logograms) and 38 proposed (17 phonemic, 21 logograms), plus 3 resolved and 11 proposed
 fraction values.
 
 Each syllabogram record:

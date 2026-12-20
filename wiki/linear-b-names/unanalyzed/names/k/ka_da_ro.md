@@ -8,7 +8,7 @@ form: "ka-da-ro"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "footnote_only"
-substantive: false
+substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
 updated: 2026-12-13T14:34:21Z
@@ -35,6 +35,13 @@ Male personal name (Footnote only) · `𐀏𐀅𐀫`.
 | Greek candidates | Κάνδαλος, αρος, θολερόν, καδαρασί, καθαρόν |
 | Consonantal skeleton | `k-d-r` |
 | Strata | [[wiki/linear-b-names/guide/strata/py_cn\|Pylos Cn livestock]] |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Ugaritic, Semitic name | gdl | weak | DULAT 291 (III), KTU 4.788:3, 4.240:2 | di Mino | A personal name. With Greek -os the consonants agree, and its vowels are unknown. |
+| Greek | Κάνδαλος | speculative | DMic I 304 n. 1 | Georgiev, Lexique, via DMic | Rival: a Greek name with the nasal unwritten. Landau has \*Κάδαρος with a question mark, and Nakassis (2013, 272 no. 318) leaves the name uncertain. |
 
 ## Pylos prosopography (Nakassis 2013)
 

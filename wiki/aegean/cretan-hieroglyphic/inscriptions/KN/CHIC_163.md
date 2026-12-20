@@ -63,7 +63,7 @@ updated: 2026-12-07T22:45:49Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_NA_JA\|A-NA\*-JA]] | `042-070-038` | Tier 1 (SPECULATIVE) | personal name (a Knossos seal owner stamping crescent CHIC_022 twice) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_NA_JA\|A-NA\*-JA]] | `042-070-038` | Tier 1 (SPECULATIVE) | personal name |
 
 ## Apparatus
 

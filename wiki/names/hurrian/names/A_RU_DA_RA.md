@@ -62,7 +62,7 @@ Read words on the same documents.
 
 | Word | Reading | Meaning |
 |---|---|---|
-| A-SI-JA-KA | šawīqu | fine flour, semolina |
+| A-SI-JA-KA | ha-siyāq | the consignment, what is sent (heading of a list of goods issued) |
 | [[wiki/names/semitic/names/SA_RA2\|SA-RA₂]] | šarra | queen/princess; by metonymy the queen's or royal establishment (recipient/institutional heading) |
 | [[wiki/names/semitic/names/I_TA_JA\|I-TA-JA]] | ʾIttaya | personal name, 'with me (is God)', hypocoristic in -aya (cf. Hebrew ʾIttay) |
 

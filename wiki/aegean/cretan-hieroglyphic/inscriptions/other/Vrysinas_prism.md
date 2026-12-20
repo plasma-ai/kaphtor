@@ -52,9 +52,9 @@ updated: 2026-12-12T16:14:37Z
 |---|---|
 | Tier | Tier 2 (CANDIDATE) |
 | Focus sequence | d: 042-038 |
-| Words | A-JA, \[044\]-Ṯ, \[044\]-TA\*, TA\*-PA\* |
-| Gloss | 'the Living One' (Goddess epithet / divine title on a peak-sanctuary jasper prism, cf. Linear A SY Za 2 & PE Zc 4 A-JA) \| partner (ta\*-pa\*, tappāʾ) \| \[044\]-ṯ \| \[044\]-ta\* |
-| Notes | Fifth attestation of 042-038 (a-ja) in Cretan Hieroglyphic and the first from a peak sanctuary. Face c 049-072 reads ta\*-pa\*, as Linear A TA-PA; the other two faces carry \[044\]-ṯ and \[044\]-ta\*. |
+| Words | A-JA, MU\*-Ṯ, MU\*-TA\*, TA\*-PA\* |
+| Gloss | 'the Living One' (Goddess epithet / divine title on a peak-sanctuary jasper prism, cf. Linear A SY Za 2 & PE Zc 4 A-JA) \| partner (ta\*-pa\*, tappāʾ) \| boy (mu\*-ṯ, muṯu) \| man (mu\*-ta\*, mutu) |
+| Notes | Fifth attestation of 042-038 (a-ja) in Cretan Hieroglyphic and the first from a peak sanctuary. Face c 049-072 reads ta\*-pa\*, as Linear A TA-PA; the other two faces carry mu\*-ṯ and mu\*-ta\*. |
 
 ## Lexicon entries attested
 
@@ -62,8 +62,8 @@ updated: 2026-12-12T16:14:37Z
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/A_JA\|A-JA]] | `042-038` | Tier 2 (CANDIDATE) | 'the Living One', title of the Goddess |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/TA_PA\|TA\*-PA\*]] | `049-072` | Tier 1 (SPECULATIVE) | partner, associate, or member of a collegial body |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | unassigned group of the seals and the Knossos accounts; on the bar CHIC_056 it stands beside each amount at about a tenth of it |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044\|&#91;044&#93;-Ṯ]] | `044-005` | Tier 0 (UNASSIGNED) | unassigned group of the seals and sealings, counted 40\[ on the Knossos bar CHIC_059 |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/MU_TA\|MU\*-TA\*]] | `044-049` | Tier 1 (SPECULATIVE) | man, member |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/MU\|MU\*-Ṯ]] | `044-005` | Tier 1 (SPECULATIVE) | boy, infant (seal formula) |
 
 ## External viewers and seal records
 
@@ -73,6 +73,6 @@ updated: 2026-12-12T16:14:37Z
 
 ## Source
 
-Younger, Hieroglyphic Sealstones and Seal Impressions, after Hallager, Papadopoulou and Tzachili 2011, 63–74
+Del Freo 2024
 
 <!-- END kaphtor:record -->

@@ -51,6 +51,12 @@ updated: 2026-12-07T22:45:49Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_156|CH_\*156]] (wine logogram (VIN, CHIC \*156)).
 
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/156\|\*156]] | `\*156` | Tier 1 (SPECULATIVE) | wine |
+
 ## Apparatus
 
 γ CMS II, 8, 83 (#161) et CMS II, 8, 85.; δ L'inscription n'a pas été mise en γ, l'espace étant déjà occupé par les empreintes (normalement apposées en α) \[cf. #020\].

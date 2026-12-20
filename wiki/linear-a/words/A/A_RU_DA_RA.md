@@ -81,6 +81,6 @@ Arum-adal: Hurrian Arum-atal, ar=o=m-adal 'The strong gave him', a-rum-a-tal at 
 
 ### Co-occurring lexicon words
 
-Readings from the lexicon as it stands: [[wiki/linear-a/words/A/A_SI_JA_KA|A-SI-JA-KA]] šawīqu, [[wiki/linear-a/words/I/I_TA_JA|I-TA-JA]] ʾIttaya, [[wiki/linear-a/words/S/SA_RA2|SA-RA₂]] šarra.
+Readings from the lexicon as it stands: [[wiki/linear-a/words/A/A_SI_JA_KA|A-SI-JA-KA]] ha-siyāq, [[wiki/linear-a/words/I/I_TA_JA|I-TA-JA]] ʾIttaya, [[wiki/linear-a/words/S/SA_RA2|SA-RA₂]] šarra.
 
 <!-- END kaphtor:record -->

@@ -46,7 +46,7 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_094|CH_094]] (barred arch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_036|CH_036]] (gate / portal / arch).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_094|CH_094]] (arched building front), [[wiki/aegean/cretan-hieroglyphic/signs/CH_036|CH_036]] (template / gate).
 
 ## Apparatus
 

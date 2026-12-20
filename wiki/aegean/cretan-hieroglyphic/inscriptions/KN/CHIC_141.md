@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-21T15:12:00Z
 ---
 
 # CHIC_141—Nodule #141
@@ -53,7 +53,7 @@ updated: 2026-12-07T22:45:49Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/KO_RE\|KO\*-RE]] | `063-031` | Tier 0 (UNASSIGNED) | unassigned legend of a three-sided seal, impressed on the Knossos nodule CHIC_023 |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/ME_RE\|ME\*-RE]] | `063-031` | Tier 1 (SPECULATIVE) | lord (seal legend) |
 
 ## Apparatus
 

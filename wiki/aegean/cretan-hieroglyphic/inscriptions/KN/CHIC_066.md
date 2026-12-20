@@ -55,7 +55,7 @@ updated: 2026-12-10T16:50:26Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/KO\|&#93;Ṯ-KO\*]] | `005-063` | Tier 0 (UNASSIGNED) | unassigned group broken at the left, counted 1, on face c of the Knossos bar CHIC_066 |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/ME\|&#93;Ṯ-ME\*]] | `005-063` | Tier 0 (UNASSIGNED) | unassigned group broken at the left, counted 1, on face c of the Knossos bar CHIC_066 |
 
 ## External viewers and seal records
 

@@ -56,7 +56,7 @@ updated: 2026-12-13T14:34:21Z
 | Tier | Tier 2 (CANDIDATE) |
 | Focus sequence | 056-047-031 |
 | Words | DU-KA-RE, TI\*-KI, DA\*-KA-TA₂\* |
-| Gloss | male animal (du-ka-re) · ti-ki ‖ ewe (da-ka-ta₂, daqqat; cf. Ug. dqt 'sacrificial ewe', DULAT 276) |
+| Gloss | male animal (du-ka-re) · dappled (?) (animal) (ti\*-ki, tiqqi; Akk. tiqqû, a colour of sheep and lambs, CAD T 423) ‖ ewe (da-ka-ta₂, daqqat; cf. Ug. dqt 'sacrificial ewe', DULAT 276) |
 | Notes | Knossos clay medallion: face a X 056-047-031 X 050-016 \|\| face b X 057-047-061, the central zone of b erased (CHIC p. 87). |
 
 ## Lexicon entries attested
@@ -65,6 +65,7 @@ updated: 2026-12-13T14:34:21Z
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_KA_TA\|DA\*-KA-TA₂\*]] | `057-047-061` | Tier 1 (SPECULATIVE) | ewe, female head of small livestock |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/DU_KA_RE\|DU-KA-RE]] | `056-047-031` | Tier 2 (CANDIDATE) | male (animal or person) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/TI_KI\|TI\*-KI]] | `050-016` | Tier 1 (SPECULATIVE) | dappled (?), a colour of sheep and lambs |
 
 ## Significance
 

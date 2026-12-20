@@ -17,10 +17,10 @@ updated: 2026-12-13T14:02:17Z
 <!-- BEGIN kaphtor:summary -->
 | Field | Value |
 |---|---|
-| Active intact names | 1 |
-| Kinds | personal name 1, ethnonym 1 |
-| Greek certainty | Unhedged Greek 1 |
-| Standing | Confirmed 1 |
-| Chief sites | Knossos 1 |
-| With compared forms | 1 |
+| Active intact names | 2 |
+| Kinds | personal names 2, ethnonym 1 |
+| Greek certainty | Unhedged Greek 1, Footnote only 1 |
+| Standing | Confirmed 1, Speculative 1 |
+| Chief sites | Knossos 2 |
+| With compared forms | 2 |
 <!-- END kaphtor:summary -->

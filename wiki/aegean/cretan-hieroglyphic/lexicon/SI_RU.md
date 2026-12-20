@@ -51,7 +51,7 @@ updated: 2026-12-12T16:14:37Z
 | Family | Assessment |
 |---|---|
 | Luwian | saru- 'loot' (ACLT s.v.) |
-| Hurrian | šūri 'weapon; battle implement' (Laroche GLH 245) |
+| Hurrian | šauri 'weapon' (Laroche GLH 219) |
 | Egyptian | sr 'nobleman; official' (Wb 4, 188.3–189.9) |
 
 ## Linear A parallels

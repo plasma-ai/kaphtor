@@ -8,7 +8,7 @@ form: "da-ra-mu-ro"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "hedged"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
 updated: 2026-12-13T14:34:21Z
@@ -35,6 +35,12 @@ Male personal name (Hedged Greek: δρασμ, υλος, Γλαμυλος, άμυ
 | Greek candidates | δρασμ, υλος, Γλαμυλος, άμυλος, δράσιμος, δρα, δραμειν, δρασιμ |
 | Consonantal skeleton | `d-r-m-r` |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]] |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Undetermined, Ebla | da-ra-mu-ru₁₂ | weak | MEE 12 7 r. I 3, II 2, EbDA 2966 | di Mino | A personal name with Armi, third millennium. All four syllables agree. Rivals: Greek Drāmulos (Killen 2024, 943) and a name with Lycian dara (Billigmeier 1970, 177, 181). |
 
 ## Attestations (DAMOS)
 

@@ -56,8 +56,8 @@ updated: 2026-12-10T16:50:26Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: 044-049 \| beta: 070-061-069 &gt;&lt; \| delta: 044-005 |
-| Words | \[044\]-TA\*, KE\*-TA₂\*-NA\*, \[044\]-Ṯ |
-| Gloss | \[044\]-ta\* (α) \| linen (ke\*-ta₂\*-na\*, kitān) (β) \| \[044\]-ṯ (δ) |
+| Words | MU\*-TA\*, KE\*-TA₂\*-NA\*, MU\*-Ṯ |
+| Gloss | man (mu\*-ta\*, mutu) (α) \| linen (ke\*-ta₂\*-na\*, kitān) (β) \| boy (mu\*-ṯ, muṯu) (δ) |
 | Notes | Face β is read from 069; faces α and δ carry the paired signs 044-049 and 044-005. |
 
 ## Lexicon entries attested
@@ -65,8 +65,8 @@ updated: 2026-12-10T16:50:26Z
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/KE_TA_NA\|KE\*-TA₂\*-NA\*]] | `069-061-070` | Tier 1 (SPECULATIVE) | linen |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | unassigned group of the seals and the Knossos accounts; on the bar CHIC_056 it stands beside each amount at about a tenth of it |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044\|&#91;044&#93;-Ṯ]] | `044-005` | Tier 0 (UNASSIGNED) | unassigned group of the seals and sealings, counted 40\[ on the Knossos bar CHIC_059 |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/MU_TA\|MU\*-TA\*]] | `044-049` | Tier 1 (SPECULATIVE) | man, member |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/MU\|MU\*-Ṯ]] | `044-005` | Tier 1 (SPECULATIVE) | boy, infant (seal formula) |
 
 ## Source
 

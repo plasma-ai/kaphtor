@@ -59,8 +59,8 @@ updated: 2026-12-12T16:14:37Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | r.A: 073-049-013 \| v.A: X 008-019-013 \| |
-| Words | KU-TA\*-RA, JA-RE-A₂\*, TI\*-DA\*-DU, I\*-SA-RA |
-| Gloss | members of the kutturu (ku-ta\*-ra, kuttur-) \| fine barley (ja-re-a₂\*, yaraḫ-) 100\[ \| sixth (ti\*-da\*-du, ṯidṯu) \| upright (i\*-sa-ra, yišār) \| \]300 |
+| Words | KU-TA\*-RA, JA-RE-TE, TI\*-DA\*-DU, I\*-SA-RA |
+| Gloss | members of the kutturu (ku-ta\*-ra, kuttur-) \| ja-re-te 100\[ \| Tīdaʿ-Haddu, 'Haddu knows' (ti\*-da\*-du, PN) \| upright (i\*-sa-ra, yišār) \| \]300 |
 | Notes | Malia Palace tablet (HM 1379; CHIC 1996, 174–175). The tablet CHIC_119 also has ku-ta\*-ra and ti\*-da\*-du. |
 
 ## Lexicon entries attested
@@ -68,9 +68,9 @@ updated: 2026-12-12T16:14:37Z
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/I_SA_RA\|I\*-SA-RA]] | `008-019-013` | Tier 1 (SPECULATIVE) | upright, straight |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_RE_A\|JA-RE-A₂\*]] | `038-031-025` | Tier 1 (SPECULATIVE) | fine barley |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_RE_TE\|JA-RE-TE]] | `038-031-025` | Tier 0 (UNASSIGNED) | unassigned group on a Malia tablet |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/KU_TA_RA\|KU-TA\*-RA]] | `073-049-013` | Tier 1 (SPECULATIVE) | kutturu, members of a profession |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/TI_DA_DU\|TI\*-DA\*-DU]] | `050-057-056` | Tier 1 (SPECULATIVE) | sixth |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/TI_DA_DU\|TI\*-DA\*-DU]] | `050-057-056` | Tier 1 (SPECULATIVE) | Tīdaʿ-Haddu, 'Haddu knows' (personal name) |
 
 ## Significance
 

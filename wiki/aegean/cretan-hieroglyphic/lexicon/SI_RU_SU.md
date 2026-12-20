@@ -52,7 +52,7 @@ updated: 2026-12-13T14:34:21Z
 | Family | Assessment |
 |---|---|
 | Luwian | zarza- 'to grow' (ACLT s.v.) |
-| Hurrian | šūri 'weapon' (Laroche GLH 245) |
+| Hurrian | šauri 'weapon' (Laroche GLH 219) |
 | Egyptian | sr 'to foretell' (Wb 4, 189.15–190.17) |
 
 ## Attestations

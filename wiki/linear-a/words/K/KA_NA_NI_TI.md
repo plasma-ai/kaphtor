@@ -90,6 +90,6 @@ di Mino; GORILA III 115; Younger, Linear A Texts; Krahmalkov 2000; Davis 2026b; 
 
 ### Note
 
-KH Wc 2005, a roundel, the word alone. Nisbe -ītī, as DU-RU-WI ḏu-luwwī; Hebrew kĕnaʿanī; Punic Chanani (Krahmalkov 2000, 236).
+KH Wc 2005, a roundel, the word alone. Nisbe -ītī, as DU-RU-WI ḏu-l(e)wī; Hebrew kĕnaʿanī; Punic Chanani (Krahmalkov 2000, 236).
 
 <!-- END kaphtor:record -->

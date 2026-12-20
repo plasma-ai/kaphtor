@@ -36,7 +36,7 @@ updated: 2026-11-11T23:39:03Z
 | [[wiki/names/semitic/names/DU_JA\|DU-JA]] | Ḏū-Ya | personal name, 'He of Ya' | 1 |
 | [[wiki/names/semitic/names/DU_MA_I_NA\|DU-MA-I-NA]] | ḏū-maʿīna | He of the Spring (personal name; ḏū 'he of' + maʿīn 'spring, flowing water') | 1 |
 | [[wiki/names/semitic/names/DU_NE_MI\|DU-NE-MI]] | ḏū-naʿmi | He of Grace (personal name; ḏū 'he of' + naʿm 'grace, pleasantness') | 1 |
-| [[wiki/names/semitic/names/DU_RU_WI\|DU-RU-WI]] | ḏu-luwwī | the Levite (ethnonymic designation) | 1 |
+| [[wiki/names/semitic/names/DU_RU_WI\|DU-RU-WI]] | ḏu-l(e)wī | the Levite (ethnonymic designation) | 1 |
 | [[wiki/names/semitic/names/DU_ZU_WA\|DU-ZU-WA]] | ḏū-ṯuwāʕ | He of the Lord (personal name; ḏū 'he of' + ṯuwāʕ 'lord') | 1 |
 
 <!-- END kaphtor:record -->

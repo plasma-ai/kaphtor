@@ -29,7 +29,7 @@ updated: 2026-12-16T17:26:10Z
 |---|---|
 | Headword | ṢU\*-I\*-DU |
 | CH sequence | `032-009-056` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_032\|CH_032]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_009\|CH_009]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_056\|CH_056]]) |
-| Sign-value basis | 032=ṣu SPECULATIVE (alt: zu); 009=i SPECULATIVE; 056=du CANDIDATE |
+| Sign-value basis | 032=ṣu SPECULATIVE; 009=i SPECULATIVE; 056=du CANDIDATE |
 | Proposed reading | ṣaydu |
 | Meaning | game |
 | Root | ṣ-y-d |
@@ -51,7 +51,7 @@ updated: 2026-12-16T17:26:10Z
 | Family | Assessment |
 |---|---|
 | Egyptian | zw.t '\[a kind of wheat\]' (Wb 3, 426.12–17) |
-| Hurrian | šid- 'to curse' (Laroche GLH 234) |
+| Hurrian | šed- 'to curse' (Laroche GLH 221) |
 | Luwian | zita/i- 'man' (Melchert 1993, 284) |
 | Pre-Greek | σῐ́δη 'pomegranate (tree)' (Beekes 2014, 57) |
 

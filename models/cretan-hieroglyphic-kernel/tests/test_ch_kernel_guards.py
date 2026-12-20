@@ -149,8 +149,8 @@ def test_ch_role_gate_and_small_corpus_guard_live(tmp_path: Path) -> None:
     f14_t12, aud_t12 = ch_kernel.filter_map_by_la_anchor_tier(exp14, "df_t1_t2")
     assert set(f14_t1).issubset(set(f14_t12))
     assert set(f14_t12).issubset(set(exp14))
-    assert aud_t1["retained_signs"] == 4
-    assert aud_t12["retained_signs"] == 9
+    assert aud_t1["retained_signs"] == 5
+    assert aud_t12["retained_signs"] == 10
 
 
 @pytest.mark.data
@@ -174,8 +174,10 @@ def test_guards_read_words_under_the_doubt_rule() -> None:
 
     rg_doubt = ch_kernel.run_role_gate(exp14, exp24, syl_to_key, models, n_perm=20, seed=20261203)
     rg_kept = ch_kernel.run_role_gate(exp14, exp24, syl_to_key, models, italics_path=None, n_perm=20, seed=20261203)
-    assert rg_doubt["slices"]["baseline_all"]["n_types"] == len(ch_all) == 226
-    assert rg_kept["slices"]["baseline_all"]["n_types"] == len(kept_all) == 279
+    # 226 / 279 before PE Hh 017 a opened with a lost sign, [•]-080-057-070 (Tsipopoulou & Hallager 2010, 72);
+    # 225 / 278 before PK_S_484, a second publication of CHIC_289, was excluded.
+    assert rg_doubt["slices"]["baseline_all"]["n_types"] == len(ch_all) == 223
+    assert rg_kept["slices"]["baseline_all"]["n_types"] == len(kept_all) == 276
 
     # The Zipf-tail sign counts come from the inscriptions, not from ch_all: the same words, read twice.
     def zipf(italics_path):
@@ -186,8 +188,23 @@ def test_guards_read_words_under_the_doubt_rule() -> None:
         z = sg["corazza_2024_zipf_tail_ablation"]
         return z["total_distinct_signs"], z["signs_retained_ge_threshold"]
 
-    assert zipf(ch_kernel.CH_ITALICS_PATH) == (82, 43)
-    assert zipf(None) == (87, 52)
+    # 82 / 87 distinct signs before PE Hh 017 a opened with a lost sign: 080 stood in no other word.
+    # 81 before CMS VI Add. 2 b read 057-005-031 (CMS VI.2, 696): 055 stands in no other word but italic ones.
+    assert zipf(ch_kernel.CH_ITALICS_PATH) == (80, 43)
+    assert zipf(None) == (86, 52)
+
+
+@pytest.mark.data
+def test_duplicate_publications_are_excluded_from_statistics() -> None:
+    """A record that republishes another (duplicate_of) is the same object. The kernel skips records only by
+    default_stats_excluded, so a duplicate must carry it, or one seal counts twice (PK_S_484 = CHIC_289)."""
+    records = json.loads(ch_kernel.CH_INSC_PATH.read_text(encoding="utf-8"))["records"]
+    ids = {r["id"] for r in records}
+    duplicates = [r for r in records if r.get("duplicate_of")]
+    assert duplicates, "no record carries duplicate_of, so this guard tests nothing"
+    for r in duplicates:
+        assert r["duplicate_of"] in ids, r["id"]
+        assert r.get("default_stats_excluded") is True, r["id"]
 
 
 @pytest.mark.data
@@ -254,6 +271,6 @@ def test_ch_kernel_cli_new_flags_and_backward_compatibility(tmp_path: Path) -> N
     assert "ch_role_gate" in d1
     assert "ch_small_corpus_guard" in d1
     assert d1["la_anchor_tier_audit"]["la_anchor_tier"] == "df_t1_t2"
-    assert d1["corpora_counts"]["exp14_core_signs"] == 9
+    assert d1["corpora_counts"]["exp14_core_signs"] == 10
     assert d1["manifest"]["policy"]["merge_into_linear_a"] is False
     assert d1["manifest"]["policy"]["promotion_allowed"] is False

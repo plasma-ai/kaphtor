@@ -8,7 +8,7 @@ form: "a-pi-re-jo"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "hedged"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
 updated: 2026-12-13T14:34:21Z
@@ -35,6 +35,12 @@ Male personal name (Hedged Greek: Αμφίλαβος, Αμφίλας, Ἀμφι�
 | Greek candidates | Αμφίλαβος, Αμφίλας, Ἀμφιλικίος |
 | Consonantal skeleton | `p-r-y` |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_rct\|Knossos Room of the Chariot Tablets]] |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Hurrian, Alalakh VII | ab-ri-ya | candidate | Monti 2017, 469 | di Mino | Apriya, bearer's sex not given. With Greek -os it gives every sign, with e for i. Rival: Greek \*Amphileios, a patronymic (DMic I 85, with queries). |
 
 ## Attestations (DAMOS)
 

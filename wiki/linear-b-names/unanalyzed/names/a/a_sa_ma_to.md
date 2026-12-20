@@ -40,6 +40,7 @@ Male personal name (No Greek etymology) · `𐀀𐀭𐀔𐀵`.
 |---|---|---|---|---|---|
 | Ugaritic, Semitic | ʕẓmt | weak | PY Sa 761. DMic I s.v. a-sa-ma-to. Killen 2024, 935. KTU 4.352:7, DULAT 195 s.v. ʕẓmt | di Mino | The comparison assumes initial ʕ went unwritten and ẓ was rendered by s. The possible Pylian genitive makes the assignment of t to the borrowed stem uncertain. |
 | Linear B, Pylos | a-sa-ma-o | control | PY Sa 761. DMic I s.v. a-sa-ma-to. Killen 2024, 935. PY Cn 1287.8. DMic I s.v. a-sa-ma-o. Killen 2024, 935 | di Mino | A local nominative shares a-sa-ma-. No paradigm links the two entries. |
+| Amorite | AŠ-MA-AT | weak | Gelb 1980, AS 21 no. 953, Mari | di Mino | ʾAŚM-AT, a man's name. With the Greek genitive -os it would give a-sa-ma-to, but the t may be Greek. Sasson (1974, 358) lists it as doubtfully Hurrian. |
 
 ## Pylos prosopography (Nakassis 2013)
 

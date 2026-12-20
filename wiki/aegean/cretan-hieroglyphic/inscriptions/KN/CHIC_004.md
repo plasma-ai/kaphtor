@@ -51,6 +51,22 @@ updated: 2026-12-07T22:45:49Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_059|CH_059]] (crooked staff / hook).
 
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | γ: X 019-038-059 |
+| Words | SA-JA-KA\* |
+| Gloss | drover (sa-ja-ka\*, sayyāq-) |
+| Notes | Face α is sealed, β and δ blank; the word on γ is written over an erasure. |
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/SA_JA_KA\|SA-JA-KA\*]] | `019-038-059` | Tier 1 (SPECULATIVE) | drover, cattle-driver |
+
 ## Apparatus
 
 α CMS II, 8, 44.; γ Sur ⟦ ⟧.

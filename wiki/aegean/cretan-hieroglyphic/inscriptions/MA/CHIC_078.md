@@ -47,7 +47,7 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_083|CH_083]] (double-horned / winged motif), [[wiki/aegean/cretan-hieroglyphic/signs/CH_047|CH_047]] (ring / circular loop with handle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_083|CH_083]] (round, open-topped bowl with two cross-lines), [[wiki/aegean/cretan-hieroglyphic/signs/CH_047|CH_047]] (ring / circular loop with handle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y).
 
 ## Apparatus
 

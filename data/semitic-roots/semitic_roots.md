@@ -5,10 +5,10 @@ desc: Proto-Semitic roots with their reflexes across the Semitic languages, each
 tags: [data, semitic-roots]
 license: CC BY 4.0
 created: 2026-10-22T18:14:10Z
-updated: 2026-12-15T20:18:00Z
+updated: 2026-12-20T08:35:00Z
 ---
 
-`semitic_roots.json` holds `schema_version` (2), `description` and `roots`: 5,189 records with 26,459 reflexes.
+`semitic_roots.json` holds `schema_version` (2), `description` and `roots`: 5,189 records with 26,458 reflexes.
 Most reconstructions and meanings come from the Semitic Etymological Dictionary; `sed` cites the SEDonline entry
 (2,624 records) or the printed volume, SED I or SED II (23 records). The SA series are Epigraphic South Arabian headwords (Beeston 1982; Biella 1982), not comparative
 reconstructions.
@@ -61,9 +61,9 @@ number; the glosses beside those forms are our English.
 
 | `source_class` | Reflexes |
 | --- | --- |
-| closed | 17,649 |
+| closed | 17,653 |
 | open | 3,446 |
-| none | 2,746 |
+| none | 2,741 |
 | mixed | 1,853 |
 | unknown | 410 |
 | open_nc | 355 |

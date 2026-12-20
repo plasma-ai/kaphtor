@@ -1,11 +1,11 @@
 ---
 name: data/share-alike/linear-b
 title: Linear B control corpus and onomasticon
-desc: Linear B syllabic tokens of Pylos and Knossos plus the firewalled Linear B onomasticon control layer (3,448 entries, 1,108 curated overrides, 3,019 source-level comparisons), CC BY-NC-SA 4.0 / CC BY 4.0.
+desc: Linear B syllabic tokens of Pylos and Knossos plus the firewalled Linear B onomasticon control layer (3,447 entries, 1,195 curated overrides, 3,232 source-level comparisons), CC BY-NC-SA 4.0 / CC BY 4.0.
 tags: [data, linear-b]
 license: CC BY-NC-SA 4.0 AND CC BY 4.0
 created: 2026-11-23T15:30:00Z
-updated: 2026-12-17T17:33:14Z
+updated: 2026-12-25T21:44:00Z
 ---
 
 # Linear B control corpus and onomasticon
@@ -14,9 +14,9 @@ updated: 2026-12-17T17:33:14Z
 
 [[data/share-alike/linear-b/MANIFEST.json|MANIFEST.json]]: Licence policy, closed-source pointer rules, works cited, counts, and SHA-256 pins.
 
-[[data/share-alike/linear-b/linear_b_onomasticon.json|linear_b_onomasticon.json]]: Firewalled Linear B onomasticon control layer (3,448 entries: 2,567 intact [2,559 active + 8 DMic Supl. 2020 suppressed], 881 fragmentary/editorial; citation pointers only, no closed-source prose).
+[[data/share-alike/linear-b/linear_b_onomasticon.json|linear_b_onomasticon.json]]: Firewalled Linear B onomasticon control layer (3,447 entries: 2,566 intact [2,558 active + 8 DMic Supl. 2020 suppressed], 881 fragmentary/editorial; citation pointers only, no closed-source prose).
 
-[[data/share-alike/linear-b/linear_b_onomasticon_overrides.json|linear_b_onomasticon_overrides.json]]: Hand-curated scholarly adjudications, rival etymologies, and source-level `compared_forms` for the Linear B onomasticon (1,108 overrides: 392 curate the entry itself, 369 of them its affiliation, and 716 add compared forms only; 3,019 compared forms in 1,040 entries; CC BY 4.0).
+[[data/share-alike/linear-b/linear_b_onomasticon_overrides.json|linear_b_onomasticon_overrides.json]]: Hand-curated scholarly adjudications, rival etymologies, and source-level `compared_forms` for the Linear B onomasticon (1,195 overrides: 515 curate the entry itself, 494 of them its affiliation, and 680 add compared forms only; 3,232 compared forms in 1,115 entries; CC BY 4.0).
 
 [[data/share-alike/linear-b/linear_b_tokens.jsonl|linear_b_tokens.jsonl]]: One row per syllabic token of a Pylos or Knossos tablet, in tablet, line and token order (13,254).
 
@@ -49,7 +49,7 @@ with `--check` it compares the two and writes nothing.
 
 ## Linear B onomasticon (`linear_b_onomasticon.json` & `linear_b_onomasticon_overrides.json`)
 
-A strictly firewalled Mycenaean proper-name baseline ([[docs/linear-b-onomasticon|guide]]): 3,448 entries built from
+A strictly firewalled Mycenaean proper-name baseline ([[docs/linear-b-onomasticon|guide]]): 3,447 entries built from
 the 5-authority union (DMic I–II, DMic Suplemento 2020, Killen 2024 Glossary, Ventris & Chadwick 1956, `linearb.xyz`),
 joined to DAMOS occurrence counts, scribal hands, undeciphered signs (`*18`–`*89`), Nakassis (2013) Pylos
 prosopography (861 entries across 17 social/economic roles), prosopographical strata (`kn_ap`, `kn_da_dg`, `kn_rct`,

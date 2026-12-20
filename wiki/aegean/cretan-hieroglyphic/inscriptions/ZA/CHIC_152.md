@@ -49,6 +49,22 @@ updated: 2026-12-11T18:10:16Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_054|CH_054]] (two-handled jug), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel).
 
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | alpha: 054-044 &gt;&lt; |
+| Words | MU\*-MA |
+| Gloss | craftsman, creator (mu\*-ma, mumma) |
+| Notes | The direction is open, and the word is read here from 044. A curled figure as tall as the jug stands beside 044; CHIC does not count it as a sign. |
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/MU_MA\|MU\*-MA]] | `044-054` | Tier 1 (SPECULATIVE) | craftsman, creator (seal legend) |
+
 ## Source
 
 CHIC (Olivier & Godart 1996)

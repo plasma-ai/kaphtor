@@ -69,7 +69,7 @@ updated: 2026-12-11T18:10:16Z
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/A_MA_TA\|A-MA-TA₂\*]] | `042-054-061` | Tier 1 (SPECULATIVE) | maidservant, handmaid (plural where counted in bulk) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_SU_TA\|A-SU-TA\*]] | `042-034-049` | Tier 1 (SPECULATIVE) | woman, married woman (heading an account of female personnel) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_SU_TA\|A-SU-TA\*]] | `042-034-049` | Tier 1 (SPECULATIVE) | woman, married woman |
 
 ## Apparatus
 

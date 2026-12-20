@@ -87,6 +87,6 @@ HT 25a and ZA 8. ʾarīnīt 'She-of-the-Lion': feminine -īt on ari 'lion', as I
 
 ### Co-occurring lexicon words
 
-Readings from the lexicon as it stands: [[wiki/linear-a/words/D/DU_RU_WI|DU-RU-WI]] ḏu-luwwī.
+Readings from the lexicon as it stands: [[wiki/linear-a/words/D/DU_RU_WI|DU-RU-WI]] ḏu-l(e)wī.
 
 <!-- END kaphtor:record -->

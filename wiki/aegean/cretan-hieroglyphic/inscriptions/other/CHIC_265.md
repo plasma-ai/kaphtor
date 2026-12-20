@@ -9,7 +9,7 @@ site: "Kastelli"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-19T00:36:20Z
 ---
 
 # CHIC_265—Three-sided prism #265
@@ -48,13 +48,15 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (leg (curved stroke in Douros)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_043|CH_043]] (axe-like head on a shaft), [[wiki/aegean/cretan-hieroglyphic/signs/CH_009|CH_009]] (mitten), [[wiki/aegean/cretan-hieroglyphic/signs/CH_036|CH_036]] (gate / portal / arch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (lyre?).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (leg (curved stroke in Douros)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_043|CH_043]] (axe-like head on a shaft), [[wiki/aegean/cretan-hieroglyphic/signs/CH_009|CH_009]] (mitten), [[wiki/aegean/cretan-hieroglyphic/signs/CH_036|CH_036]] (template / gate), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (lyre?).
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_RO\|JA-RO\*]] | `038-010` | Tier 0 (UNASSIGNED) | unassigned legend of fourteen seals |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_WI\|JA-WI\*]] | `038-010` | Tier 1 (SPECULATIVE) | he gives life (seal formula, personal name) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/PE_RU\|PE\*-RU\*]] | `036-092` | Tier 1 (SPECULATIVE) | offspring (seal formula) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/QA_I\|QA\*-I\*]] | `043-009` | Tier 1 (SPECULATIVE) | clan, people (seal legend) |
 
 ## Apparatus
 

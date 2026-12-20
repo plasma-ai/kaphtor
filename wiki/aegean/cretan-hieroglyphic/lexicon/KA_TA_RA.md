@@ -53,6 +53,6 @@ updated: 2026-12-09T20:12:21Z
 
 ## Notes
 
-Face γ of the dark green jasper four-sided prism CHIC_312 from Xida (Lyttos), 047-049-013, its direction open; the other faces have ja-ro\*-re, \[036\]-ru\*-re and X \[076\]-ra (AM 1910.234; CMS VI, •; CHIC 1996, 289). CHIC prints 013 in italics, as doubtful. Read as printed, the group has the three radicals of Kothar, and its -ta\*-ra ends ku-ta\*-ra (073-049-013), upright, on the Malia tablets CHIC_119 and CHIC_120. Rival: Katara, a town of western Crete, written KA-TA-RE on the Khania tablet KH 41 and ka-ta-ra in Linear B; or ktr, the name of a group or profession, "etym. unc.", listed between potters and cymbalists in KTU 4.126:29 (DULAT 465).
+Face γ of the dark green jasper four-sided prism CHIC_312 from Xida (Lyttos), 047-049-013, its direction open; the other faces have ja-wi\*-re, pe\*-ru\*-re and X ze\*-ra 'seed, offspring' (AM 1910.234; CMS VI, •; CHIC 1996, 289). CHIC prints 013 in italics, as doubtful. Read as printed, the group has the three radicals of Kothar, and its -ta\*-ra ends ku-ta\*-ra (073-049-013), upright, on the Malia tablets CHIC_119 and CHIC_120. Rival: Katara, a town of western Crete, written KA-TA-RE on the Khania tablet KH 41 and ka-ta-ra in Linear B; or ktr, the name of a group or profession, "etym. unc.", listed between potters and cymbalists in KTU 4.126:29 (DULAT 465).
 
 <!-- END kaphtor:record -->

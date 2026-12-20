@@ -8,7 +8,7 @@ form: "ku-tu-qa-no"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "footnote_only"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
 updated: 2026-12-17T17:41:44Z
@@ -35,6 +35,12 @@ Female personal name (Footnote only) · `𐀓𐀶𐀣𐀜`.
 | Greek candidates | Θεανώ, Κυτρεύω |
 | Consonantal skeleton | `k-t-q-n` |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]], [[wiki/linear-b-names/guide/strata/kn_ap\|Knossos Ap textile women]] |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Hurrian context, Nuzi | ku-ut-ta-qa-ni | speculative | NPN 93 s.v. Kuttakani | di Mino | Kuttakani, listed once. It has a for u, and a plain velar where Linear B qa writes a labiovelar. Rival: Greek \*Ktupanō for the woman (Merlingen, in DMic I 415). |
 
 ## Attestations (DAMOS)
 

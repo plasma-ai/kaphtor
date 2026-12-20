@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/star
 desc: "Words that open with a sign known by its number, such as *306."
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T16:15:53Z
+updated: 2026-12-23T04:19:26Z
 ---
 
 # wiki/linear-a/words/star
@@ -203,7 +203,7 @@ updated: 2026-12-08T16:15:53Z
 
 [[wiki/linear-a/words/star/star335|star335]]: Unread sign (sign, unread); 0 occurrence(s), whole beside a break on 2 document(s).
 
-[[wiki/linear-a/words/star/star336|star336]]: (logogram): quadruped (logogram). Lexicon, SPECULATIVE (tier 1).
+[[wiki/linear-a/words/star/star336|star336]]: kalbu: dog (logogram). Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/star/star337_plus_star188|star337_plus_star188]]: buṭnu: terebinth carried by ship, the ship drawn with an upright and a spar (a variant of *86+*188). Lexicon, SPECULATIVE (tier 1).
 
@@ -273,7 +273,7 @@ updated: 2026-12-08T16:15:53Z
 
 [[wiki/linear-a/words/star/star406_VS|star406_VS]]: kās: cup, drinking vessel (*406VAS without KE). Lexicon, SPECULATIVE (tier 1).
 
-[[wiki/linear-a/words/star/star407_plus_A|star407_plus_A]]: (logogram): two-handled boiling-pan (*407VAS with A). Lexicon, SPECULATIVE (tier 1).
+[[wiki/linear-a/words/star/star407_plus_A|star407_plus_A]]: ʾagānu: two-handled basin (*407VAS with A). Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/star/star408_VS|star408_VS]]: (logogram): handled vessel on three legs with a tapering body (vessel logogram). Lexicon, CANDIDATE (tier 2).
 

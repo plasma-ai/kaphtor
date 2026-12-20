@@ -1,14 +1,14 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/DA_SU_DU
 title: "DA*-SU-DU (057-034-056)"
-desc: "Cretan Hieroglyphic word DA*-SU-DU [057-034-056], Tier 1 SPECULATIVE: seal formula (prefixal da- extension of su-du)."
+desc: "Cretan Hieroglyphic word DA*-SU-DU [057-034-056], Tier 1 SPECULATIVE: he of the field (seal formula)."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
 form: "DA*-SU-DU"
 tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.3
-reading: "dašudu / *da-su-du"
+reading: "ḏā-ŝadû"
 attestations: 10
 status: "SPECULATIVE"
 created: 2026-12-03T00:51:40Z
@@ -30,19 +30,32 @@ updated: 2026-12-12T16:14:37Z
 | Headword | DA\*-SU-DU |
 | CH sequence | `057-034-056` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_057\|CH_057]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_034\|CH_034]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_056\|CH_056]]) |
 | Sign-value basis | 057=da SPECULATIVE; 034=su CANDIDATE; 056=du CANDIDATE |
-| Proposed reading | dašudu / \*da-su-du |
-| Meaning | seal formula (prefixal da- extension of su-du) |
-| Root | ŝ-d-y |
+| Proposed reading | ḏā-ŝadû |
+| Meaning | he of the field (seal formula) |
+| Root | ḏ + ŝ-d-y |
 | Proto-Semitic | \*ŝady- (ID 1804) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
 | Semantic field | formula |
-| Language layer / family | Minoan / Semitic / Unassigned |
+| Language layer / family | Minoan / Semitic / Semitic |
 
 ## Cognates & primary sources
 
 | Language | Citation |
 |---|---|
-| Ugaritic | šd (I) 'open field' (DULAT 795–797), as su-du |
+| Ugaritic | d 'the one(s) of' (DULAT 252–256) and šd (I) 'open field' (DULAT 795–797), as su-du |
+| Hebrew | ʾîš śādeh 'a man of the field', Esau the hunter (Gen 25:27; HALOT 1307–1309) |
+| Arabic | ḏū, ḏā 'possessor of' (DULAT 252) |
+
+## Symmetric multi-family rivals
+
+| Family | Assessment |
+|---|---|
+| Hebrew | ḏā-sūd- 'he of the council': sôd 'council, circle of confidants' (HALOT 745), Ugaritic sd 'council (?)' (DULAT 742), Sabaic ms³wd 'council of clan-heads' (Biella 502) |
+| Arabic | dasīʿat- 'big wooden vessel' |
+
+## Linear A parallels
+
+[[wiki/linear-a/words/D/DA_MI_NU|DA-MI-NU]] Ḏā-Mīnu, DA-QE-RA ḏā-Qīra, DA-NA-SI Ḏā-Naśiʾ (ḏā 'he of').
 
 ## Attestations
 
@@ -61,6 +74,6 @@ updated: 2026-12-12T16:14:37Z
 
 ## Notes
 
-Seal formula on nine seals (steatite, jasper and carnelian: Mochlos, Palaikastro, Malia, Sitia, Petras and unknown sites), stamped three times on the Malia sealing CHIC_173. CHIC prints 056 in italics, as doubtful, on CHIC_281 β and CHIC_295 γ, and all three signs on CHIC_244 β. It shares a seal with \[044\]-ta\* four times and with ja-ro\*-re twice, PE S (3/4) 01 adding \[036\]-ru\*-re. Without da\*, su-du 'field' is counted 6,400 on the Knossos bar CHIC_049.
+Seal formula on nine seals (steatite, jasper and carnelian: Mochlos, Palaikastro, Malia, Sitia, Petras and unknown sites), stamped three times on the Malia sealing CHIC_173. CHIC prints 056 in italics, as doubtful, on CHIC_281 β and CHIC_295 γ, and all three signs on CHIC_244 β. It shares a seal with mu\*-ta\* four times and with ja-wi\*-re twice, PE S (3/4) 01 adding pe\*-ru\*-re. Without da\*, su-du 'field' is counted 6,400 on the Knossos bar CHIC_049.  ḏā 'he of' stands before the noun, as in Linear A DA-MI-NU Ḏā-Mīnu 'He of the Portion', which keeps -u after ḏā as -du does here. CHIC_296 has mu\*-ta\* 'man', se\*-ja-di 'hunter' and da\*-su-du on three faces, the words of Esau, 'a man who knew the hunt, a man of the field' (Gen 25:27). Here su writes u where ŝadû has a, and se\*-ja-di stands on a face whose direction is open. The prism CMS VI Add. 2 has 049-034-056, ta\*-su-du, unexplained. Rival: 'he of the council', which has the u of su, beside mu\*-ta\* 'man' as Job 19:19 has mətê sôdî 'the men of my council'; the one Ugaritic sd stands in an unclear passage (KTU 1.20 I 4; DULAT 742).
 
 <!-- END kaphtor:record -->

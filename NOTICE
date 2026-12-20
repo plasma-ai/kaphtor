@@ -41,7 +41,9 @@ hattic_roots.json)
   are set out in data/linear-a/rival-roots.md. Anything derived from the Wiktionary entries carries CC BY-SA 4.0.
   The Hattic file takes only head forms, recast as keys, and their page numbers from Oğuz Soysal, Hattischer
   Wortschatz in hethitischer Textüberlieferung (Brill 2004), © Koninklijke Brill NV, all rights reserved; none of
-  its text ships. The selection, keys and citations are CC BY 4.0.
+  its text ships. Entries 948-1065 of hurrian_roots.json take bare forms, consonantal keys, categories and ORACC IDs
+  from data/share-alike/oracc-hurro-urartian/ (ORACC dcclt, aemw/amarna, aemw/ugarit; CC BY-SA 3.0 / ORACC CC0 JSON).
+  The selection, keys and citations are CC BY 4.0.
 
 Contact lexica (data/contact/)
   Hebrew: TBESH, STEPBible Data, Tyndale House, Cambridge, CC BY 4.0, with Brown, Driver and Briggs (1906), public
@@ -119,6 +121,23 @@ ORACC editions of the Late Bronze Age Levant (data/share-alike/oracc-levant/)
   electronic transliterations by Shlomo Izre'el; the aemw/myamarna Project; the Statue of Idrimi, Jacob Lauinger.
   All from ORACC (https://oracc.museum.upenn.edu/aemw/), CC BY-SA 3.0 as the projects' pages state; their JSON
   archives say CC0. Anything derived from these files carries the same terms.
+
+ORACC 2nd-Millennium Bronze Age Administrative Semitic Lexicon (data/share-alike/oracc-ba-semitic/)
+  3,984 vocalized 2nd-millennium Bronze Age administrative Semitic lemmas (3,851 Akkadian and 133 Amarna Canaanite)
+  extracted from open ORACC archives: the AEMW Ugarit Corpus (The AEMW Project), The Amarna Letters (Jacob Lauinger
+  and Tyler Yoder, on Shlomo Izre'el's electronic transliterations), the aemw/myamarna Project, TCMA (Text Corpus of
+  Middle Assyrian, excluding tcma/laws and 13 Neo-Assyrian documents), rimanum, obta, Bronze Age kish, ckst, and csik.
+  ORACC JSON archives state CC0 1.0 and project pages state CC BY-SA 3.0; the stricter CC BY-SA 3.0 terms are followed
+  here. Anything derived from these files carries the same terms.
+
+ORACC Hurro-Urartian Glossary (data/share-alike/oracc-hurro-urartian/)
+  1,029 lemmatized Hurrian (154 unique xhu across dcclt, aemw/amarna, and aemw/ugarit plus 121 dcclt/signlists
+  mirrors) and Urartian (754 xur/xur-944/xur-946 from ecut) ORACC glossary entries: Digital Corpus of Cuneiform
+  Lexical Texts (Niek Veldhuis, DCCLT), Electronic Corpus of Urartian Texts (Birgit Christiansen and Mirjo Salvini,
+  MOCCI LMU, eCUT), The Amarna Letters (Jacob Lauinger and Tyler Yoder, on Shlomo Izre'el's transliterations,
+  aemw/amarna), and The AEMW Ugarit Corpus (aemw/ugarit). ORACC JSON archives state CC0 1.0 and project pages state
+  CC BY-SA 3.0; the stricter CC BY-SA 3.0 terms are followed here. Anything derived from these files carries the
+  same terms.
 
 TLA v18 names (data/share-alike/tla-v18-names/)
   Thesaurus Linguae Aegyptiae, Original Earlier Egyptian sentences, corpus v18, premium, v1.1, 2024-02-16, ed. T. S.

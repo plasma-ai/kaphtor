@@ -51,12 +51,23 @@ updated: 2026-12-10T16:50:26Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_051|CH_051]] (upright dagger / spearhead with tang and pommel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_077|CH_077]] (pomegranate (paired dotted/seeded lobes / twin hanging fruits)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_016|CH_016]] (long-horned goat / agrimi head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_033|CH_033]] (pinwheel / spiral cross (swastika)).
 
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | β: 044-049 \| γ: X 051-031-005 \| δ: 077-016-033 &gt;&lt; |
+| Words | MU\*-TA\*, PA\*-RE-Ṯ, DA\*-KI-RU |
+| Gloss | man (mu\*-ta\*, mutu) ‖ dweller in the open country (pa\*-re-ṯ, parez) ‖ Ḏākiru (da\*-ki-ru, a man's name) |
+| Notes | Seal of one man, with his name on face δ, read leftward from 033; CHIC leaves the direction open. The Petras seal PE S (1/1) 01 has the same group with 049 after it, 077-016-033-049, which favours the other order, ru-ki-da\*. |
+
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | unassigned group of the seals and the Knossos accounts; on the bar CHIC_056 it stands beside each amount at about a tenth of it |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/051_RE\|&#91;051&#93;-RE-Ṯ]] | `051-031-005` | Tier 0 (UNASSIGNED) | unassigned group on face γ of the four-sided jasper prism CHIC_290 |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/PA_RE\|PA\*-RE-Ṯ]] | `051-031-005` | Tier 1 (SPECULATIVE) | dweller in the open country (seal legend) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/MU_TA\|MU\*-TA\*]] | `044-049` | Tier 1 (SPECULATIVE) | man, member |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_KI_RU\|DA\*-KI-RU]] | `033-016-077` | Tier 1 (SPECULATIVE) | Ḏākiru (personal name) |
 
 ## Source
 

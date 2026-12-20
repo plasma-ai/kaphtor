@@ -27,7 +27,7 @@ Names showing the Aegean dental-sibilant (-to / -so) suffix alternation. (14 act
 | [[wiki/linear-b-names/unanalyzed/names/k/ku_ke_so\|ku-ke-so]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | KN | No Greek etymology |
 | [[wiki/linear-b-names/aegean/names/ku_ke_to\|ku-ke-to]] | Knossian Hand 117 Pre-Greek -to shepherd name with diagnostic -to/-so pair ku-ke-so (KN Da 1392.B, DAMOS 1276) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | KN | Footnote only |
 | [[wiki/linear-b-names/aegean/names/pu_na_so\|pu-na-so]] | Major central Cretan Pre-Greek -σσος toponym (10 KN witnesses incl. Cg 979 pu-na-so-qe; ethnic pu-na-si-jo; pair pu-na-to) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | KN | No Greek etymology |
-| [[wiki/linear-b-names/unanalyzed/names/p/pu_na_to\|pu-na-to]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | KN | No Greek etymology |
+| [[wiki/linear-b-names/semitic/names/pu_na_to\|pu-na-to]] | Bunatos (Bunat- + Greek -os) | [[wiki/linear-b-names/semitic/_index\|Semitic]] | KN | No Greek etymology |
 | [[wiki/linear-b-names/unanalyzed/names/q/qi_ja_to\|qi-ja-to]] | Τίατος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | KN | Hedged Greek |
 | [[wiki/linear-b-names/aegean/names/qi_ja_zo\|qi-ja-zo]] | Knossian Pre-Greek -zo shepherd name in triple paradigm with qi-zo and qi-ja-to | [[wiki/linear-b-names/aegean/_index\|Aegean]] | KN | No Greek etymology |
 | [[wiki/linear-b-names/mycenaean-greek/names/ra_wi_to\|ra-wi-to]] | Λάριτος, Λήπος, Λήιτος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | TH | Unhedged Greek |

@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/D
 desc: "Words whose first sign begins with D."
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-15T21:56:07Z
+updated: 2026-12-23T04:19:26Z
 ---
 
 # wiki/linear-a/words/D
@@ -187,7 +187,7 @@ updated: 2026-12-15T21:56:07Z
 
 [[wiki/linear-a/words/D/DU_RI_TE|DU_RI_TE]]: Unread (role only): personal name; 1 occurrence(s).
 
-[[wiki/linear-a/words/D/DU_RU_WI|DU_RU_WI]]: ḏu-luwwī: the Levite (ethnonymic designation). Lexicon, CANDIDATE (tier 2).
+[[wiki/linear-a/words/D/DU_RU_WI|DU_RU_WI]]: ḏu-l(e)wī: the Levite (ethnonymic designation). Lexicon, CANDIDATE (tier 2).
 
 [[wiki/linear-a/words/D/DU_SU_NI|DU_SU_NI]]: Dišon: personal name, 'antelope'. Lexicon, SPECULATIVE (tier 1).
 

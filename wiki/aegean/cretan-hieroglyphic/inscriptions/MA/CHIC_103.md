@@ -47,7 +47,23 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross), [[wiki/aegean/cretan-hieroglyphic/signs/CH_055|CH_055]] (horned/winged motif or lyre), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar), [[wiki/aegean/cretan-hieroglyphic/signs/CH_163|CH_\*163]] (fringed rectangular textile logogram (TELA, CHIC \*163)).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross), [[wiki/aegean/cretan-hieroglyphic/signs/CH_055|CH_055]] (two-handled pot with a sprig), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar), [[wiki/aegean/cretan-hieroglyphic/signs/CH_163|CH_\*163]] (fringed rectangular textile logogram (TELA, CHIC \*163)).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | a: \]070-055-057-056\[ &gt;&lt; \| b: \]\*163\[ |
+| Words | \]NA\*-MA\*-DA\*-DU\[ |
+| Gloss | \]measuring vessel\[ (na\*-ma\*-da\*-du, namaddu) ‖ \]\*163\[ |
+| Notes | One side of the medallion is lost. The four signs of face a follow one another with no break between them, and the text is broken before 070 and after 056, so the word may be longer at either end. CHIC prints 056, and \*163 on face b, in italics, as doubtful. The direction of reading is open; the other way the signs give du-da\*-ma\*-na\*. |
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/NA_MA_DA_DU\|&#93;NA\*-MA\*-DA\*-DU&#91;]] | `070-055-057-056` | Tier 1 (SPECULATIVE) | measuring vessel |
 
 ## Source
 

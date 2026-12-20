@@ -3,7 +3,7 @@ name: wiki/linear-a/signs/syllabic
 title: Syllabic signs
 desc: Each syllabic sign with its value, its Linear B counterpart, the forms cited for it and the words written with it.
 created: 2026-10-22T18:14:10Z
-updated: 2026-12-08T16:03:58Z
+updated: 2026-12-18T17:28:40Z
 ---
 
 # Syllabic signs
@@ -160,7 +160,7 @@ updated: 2026-12-08T16:03:58Z
 
 [[wiki/linear-a/signs/syllabic/star324|star324]]: Linear A syllabic *324, speculative: ṯa.
 
-[[wiki/linear-a/signs/syllabic/star325|star325]]: Linear A syllabic *325, speculative: bu.
+[[wiki/linear-a/signs/syllabic/star325|star325]]: Linear A syllabic *325, proposed: do.
 
 [[wiki/linear-a/signs/syllabic/star329|star329]]: Linear A syllabic *329, speculative: mo.
 

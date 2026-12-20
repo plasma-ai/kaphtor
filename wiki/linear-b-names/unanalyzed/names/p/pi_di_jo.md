@@ -41,6 +41,7 @@ Male personal name (No Greek etymology) · `𐀠𐀇𐀍`.
 | Ugarit, syllabic spelling | pa-di-ia₈ | weak | KN Uf 836.b. DMic II 118. Killen 2024, 1009. RS 11.787 obv. 2, ORACC P503281.4. DULAT 653 s.v. pdy II | di Mino | Padiya begins with pa where the Knossos tablets have pi. A Greek ending could explain the final vowel alone. |
 | Ugarit, place name | pi₂-di | control | KN Uf 836.b. DMic II 118. Killen 2024, 1009. RS 94.2285 + RS 94.2286 rev. 1, ORACC P504078.24 | di Mino | The city determinative marks a place, normalized Pedu. The spelling cannot establish a personal name Pidi. |
 | Greek proposal | Phidios | control | KN Uf 836.b. DMic II 118. Killen 2024, 1009. Ventris and Chadwick 1956, 271. DMic II 118 n. 1 | Ventris and Chadwick | Phidios fits the syllabic spelling. The editors question both the interpretation and the role of the supposed second party. |
+| Akkadian context at Ugarit | DUMU-pi₂-di-yi | weak | RS 15.09 B I 15, ORACC P503298. Kinlaw 1967, 41 | di Mino | Bin-Pidiya. The vowels agree, but Pidiya occurs only in this compound. |
 
 ## Attestations (DAMOS)
 

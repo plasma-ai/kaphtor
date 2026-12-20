@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/A
 desc: "Words whose first sign begins with A."
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-17T14:01:37Z
+updated: 2026-12-26T04:17:13Z
 ---
 
 # wiki/linear-a/words/A
@@ -72,6 +72,8 @@ updated: 2026-12-17T14:01:37Z
 [[wiki/linear-a/words/A/A_KA_RU|A_KA_RU]]: Agaru: field, estate (heading). Lexicon, PROBABLE (tier 3).
 
 [[wiki/linear-a/words/A/A_KA_TA|A_KA_TA]]: ʾAkkata: personal name; compare Amorite ʾAkkatum. Lexicon, SPECULATIVE (tier 1).
+
+[[wiki/linear-a/words/A/A_KA_WI_JA|A_KA_WI_JA]]: ʾaḫḫawiya: of the brotherhood (gentilic ethnonym). Lexicon, PROBABLE (tier 3).
 
 [[wiki/linear-a/words/A/A_KI_DA_RO|A_KI_DA_RO]]: ha-Qidaru: personal name, 'the Dark' (article ha- with KI-DA-RO). Lexicon, SPECULATIVE (tier 1).
 
@@ -143,9 +145,9 @@ updated: 2026-12-17T14:01:37Z
 
 [[wiki/linear-a/words/A/A_RA_NA_RE|A_RA_NA_RE]]: Aranare: personal name; Ugaritic ålnr (Hurrian), Linear B a-ra-na-ro. Lexicon, CANDIDATE (tier 2).
 
-[[wiki/linear-a/words/A/A_RA_TU|A_RA_TU]]: ʾarṣ̂atu: earth (feminine noun—PS *ʾar(V)ṣ̂- "earth"). Lexicon, CANDIDATE (tier 2).
+[[wiki/linear-a/words/A/A_RA_TU|A_RA_TU]]: ʾarṣ̂u: earth (feminine noun without the feminine ending—PS *ʾar(V)ṣ̂- "earth"). Lexicon, CANDIDATE (tier 2).
 
-[[wiki/linear-a/words/A/A_RA_TU_ME|A_RA_TU_ME]]: ʾarṣ̂atum: earth (feminine noun with mimation—cf. Akk. erṣetum). Lexicon, CANDIDATE (tier 2).
+[[wiki/linear-a/words/A/A_RA_TU_ME|A_RA_TU_ME]]: ʾarṣ̂um: earth (feminine noun without the feminine ending, with mimation). Lexicon, CANDIDATE (tier 2).
 
 [[wiki/linear-a/words/A/A_RA_U_DA|A_RA_U_DA]]: ʾArwada: Arwad (island city of the Phoenician coast), the home of the man named before it. Lexicon, SPECULATIVE (tier 1).
 
@@ -213,7 +215,7 @@ updated: 2026-12-17T14:01:37Z
 
 [[wiki/linear-a/words/A/A_SI_DA_TO_I|A_SI_DA_TO_I]]: ʾAšdōdī: the Ashdodite, a man of Ashdod (gentilic). Lexicon, CANDIDATE (tier 2).
 
-[[wiki/linear-a/words/A/A_SI_JA_KA|A_SI_JA_KA]]: šawīqu: fine flour, semolina. Lexicon, CANDIDATE (tier 2).
+[[wiki/linear-a/words/A/A_SI_JA_KA|A_SI_JA_KA]]: ha-siyāq: the consignment, what is sent (heading of a list of goods issued). Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/A/A_SI_KI_RA|A_SI_KI_RA]]: ha-Śikira: personal name, 'the Hired' (article ha- + SI-KI-RA). Lexicon, SPECULATIVE (tier 1).
 
@@ -271,6 +273,6 @@ updated: 2026-12-17T14:01:37Z
 
 [[wiki/linear-a/words/A/A_star301_KI_TA_A|A_star301_KI_TA_A]]: Unread (role only): personal name; 1 occurrence(s).
 
-[[wiki/linear-a/words/A/A_star325_ZA|A_star325_ZA]]: ʾabūs(a): the stall, storehouse. Lexicon, CANDIDATE (tier 2).
+[[wiki/linear-a/words/A/A_star325_ZA|A_star325_ZA]]: Ḥaduṯ: personal name, 'New Moon'; a spelling of U-DE-ZA Ḥudeṯ. Lexicon, CANDIDATE (tier 2).
 
 ***

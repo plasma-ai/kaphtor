@@ -60,6 +60,13 @@ updated: 2026-12-13T14:34:21Z
 | Gloss | Wine: 10; Men: 5; Double-axe: 1 + 3/4 (or 3/8); Wheat: 15; Olives: 8 + 3/4 (or 3/8) \[5-man ration / ceremonial banquet ledger\] |
 | Notes | \*151 is a human head in profile, CH 003 (VIR), not a horned quadruped: the tablet lists five men beside 10 wine, 15 wheat, 8 olives and a double axe, a ration or banquet list of the kind found in Linear A accounts. The fraction 306 Π is ¼ or ⅛. CHIC prints \*175, the double axe, in italics, as doubtful. |
 
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/156\|\*156]] | `\*156` | Tier 1 (SPECULATIVE) | wine |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/153\|\*153]] | `\*153` | Tier 1 (SPECULATIVE) | wheat |
+
 ## External viewers and seal records
 
 | Resource | Label | URL |

@@ -52,11 +52,11 @@ Unicode (Linear A block):
 
 **SPECULATIVE**, complete.
 
-> Timar the Levite: wine (\*806-VIN) 90.
+> Tamar the Levite: wine (\*806-VIN) 90.
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
-| [[wiki/linear-a/words/T/TI_MA_RU_WI_TE\|TI-MA-RU-WI-TE]] | Tīmar-luwwīt | Timar the Levite (f.), priestess (woman's name and title) | SPECULATIVE | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/T/TI_MA_RU_WI_TE\|TI-MA-RU-WI-TE]] | Tīmar-l(e)wīt | Tamar the Levite (f.) (woman's name and title) | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/V/VIN\|VIN]] |  | wayn 'wine' | PROBABLE | PROBABLE (lexicon) |
 
 ### Notes

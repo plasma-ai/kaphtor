@@ -5,7 +5,7 @@ desc: "The personal names, across every layer."
 tags: ["names", "kind"]
 kind: "ledger"
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-13T18:49:28Z
+updated: 2026-12-18T17:42:18Z
 ---
 
 # People
@@ -57,6 +57,7 @@ updated: 2026-12-13T18:49:28Z
 | [[wiki/names/semitic/names/A_TI_KA\|A-TI-KA]] | ʿAtīqa | personal name, 'enduring'; compare Linear B a-ti-ka | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/A_TI_RU\|A-TI-RU]] | ʿAttiru | ʿAttiru, personal name, the nisbe 'man of ʿAṯtar' | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/A_WA_PI\|A-WA-PI]] | ʾAwpiʿ | personal name, 'he shone forth' (causative of w-p-ʿ 'be brilliant') | [[wiki/names/semitic/_index\|Semitic]] | 1 |
+| [[wiki/names/semitic/names/A_star325_ZA\|A-\*325-ZA]] | Ḥaduṯ | personal name, 'New Moon'; a spelling of U-DE-ZA Ḥudeṯ | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/DA_DU_MI_NE\|DA-DU-MI-NE]] | dādu-Mīnō | Beloved of Minos (theophoric PN) | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/DA_I_PI_TA\|DA-I-PI-TA]] | Ṭayyibat | Good (f.) (personal name) | [[wiki/names/semitic/_index\|Semitic]] | 2 |
 | [[wiki/names/semitic/names/DA_KU_NA\|DA-KU-NA]] | Daguna | personal name on Dagan, Daguna | [[wiki/names/semitic/_index\|Semitic]] | 1 |
@@ -230,7 +231,7 @@ updated: 2026-12-13T18:49:28Z
 | [[wiki/names/semitic/names/SU_PU2\|SU-PU₂]] | Ṣubʾu | Ṣubʾu (personal name) | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/hurrian/names/TA2_TA_RE\|TA₂-TA-RE]] | Tatare | personal name (Hurrian); cf. Linear B ta-ta-ro, Mari ᶠTatara | [[wiki/names/hurrian/_index\|Hurrian]] | 1 |
 | [[wiki/names/hurrian/names/TA2_TI_TE\|TA₂-TI-TE]] | Tati-te | Tati-te, '(Teššup) loved' (Hurrian personal name, hypocoristic) | [[wiki/names/hurrian/_index\|Hurrian]] | 1 |
-| [[wiki/names/hurrian/names/TA_I\|TA-I]] | Taḫe | Taḫe 'Man' (Hurrian personal name) | [[wiki/names/hurrian/_index\|Hurrian]] | 3 |
+| [[wiki/names/hurrian/names/TA_I\|TA-I]] | Tai | Tai (Hurrian personal name) | [[wiki/names/hurrian/_index\|Hurrian]] | 3 |
 | [[wiki/names/egyptian/names/TA_I_NU_MA_PA\|TA-I-NU-MA-PA]] | Tainumapa | She of Memphis: Egyptian woman's name Tꜣ-n.t-Mn-nfr | [[wiki/names/egyptian/_index\|Egyptian]] | 1 |
 | [[wiki/names/semitic/names/TA_NA_MA_JE\|TA-NA-MA-JE]] | Tanʿamay | personal name, 'She is gracious' | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/hurrian/names/TA_RI_NA\|TA-RI-NA]] | Tarinna | Tarinna (Hurrian personal name), stem tarinn- | [[wiki/names/hurrian/_index\|Hurrian]] | 1 |
@@ -242,7 +243,7 @@ updated: 2026-12-13T18:49:28Z
 | [[wiki/names/semitic/names/TE_TU\|TE-TU]] | Tetu | personal name; Ugaritic tt, syllabic te-et-te, tu-tu | [[wiki/names/semitic/_index\|Semitic]] | 3 |
 | [[wiki/names/semitic/names/TE_star301\|TE-\*301]] | Tēnā | Fig (personal name); a recipient in allocation lists | [[wiki/names/semitic/_index\|Semitic]] | 2 |
 | [[wiki/names/unread/names/TI_DU_NI\|TI-DU-NI]] |  |  | [[wiki/names/unread/_index\|Unread]] | 1 |
-| [[wiki/names/semitic/names/TI_MA_RU_WI_TE\|TI-MA-RU-WI-TE]] | Tīmar-luwwīt | Timar the Levite (f.), priestess (woman's name and title) | [[wiki/names/semitic/_index\|Semitic]] | 1 |
+| [[wiki/names/semitic/names/TI_MA_RU_WI_TE\|TI-MA-RU-WI-TE]] | Tīmar-l(e)wīt | Tamar the Levite (f.) (woman's name and title) | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/TI_NU_JA\|TI-NU-JA]] | Ṯinuya | personal name, 'Second(-born)' | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/TO_MA_RO\|TO-MA-RO]] | Tōmar | personal name, 'palm' | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/TU_JU_MA\|TU-JU-MA]] | Tuʿluma | personal name, 'hidden one' | [[wiki/names/semitic/_index\|Semitic]] | 1 |
@@ -253,10 +254,11 @@ updated: 2026-12-13T18:49:28Z
 | [[wiki/names/semitic/names/U_DE_ZA\|U-DE-ZA]] | Ḥudeṯ | personal name, 'New Moon'; Ḥudeṯ of ʾArāyu on HT 122b | [[wiki/names/semitic/_index\|Semitic]] | 2 |
 | [[wiki/names/semitic/names/U_MI_NA_SI\|U-MI-NA-SI]] | Ummī-naśiʾ | My mother is chief/exalted (sentence name) | [[wiki/names/semitic/_index\|Semitic]] | 2 |
 | [[wiki/names/semitic/names/U_QE_TI\|U-QE-TI]] | wōqedt | the burning one (f.); name or epithet | [[wiki/names/semitic/_index\|Semitic]] | 1 |
-| [[wiki/names/semitic/names/U_RE_WI\|U-RE-WI]] | ʾūr-lēwī | light of the Levite (compound PN) | [[wiki/names/semitic/_index\|Semitic]] | 1 |
+| [[wiki/names/semitic/names/U_RE_WI\|U-RE-WI]] | u-lēwī | and Levi (personal name) | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/U_TA2\|U-TA₂]] | ʿŪta | personal name, 'Help', heading the fig (NI) entry on HT 103 | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/U_TA_I_SE\|U-TA-I-SE]] | ʿUtay-se | personal name: ʿUtay with the -SE suffix, a recipient of cyperus | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/hurrian/names/U_TI\|U-TI]] | Utti | Utti (Hurrian personal name), stem utt- | [[wiki/names/hurrian/_index\|Hurrian]] | 1 |
+| [[wiki/names/semitic/names/U_star325_ZA\|U-\*325-ZA]] | Ḥuduṯ | personal name, 'New Moon'; a spelling of U-DE-ZA Ḥudeṯ | [[wiki/names/semitic/_index\|Semitic]] | 2 |
 | [[wiki/names/semitic/names/WA_DI_NI\|WA-DI-NI]] | Waḏnī | personal name, as Ugaritic wḏny | [[wiki/names/semitic/_index\|Semitic]] | 2 |
 | [[wiki/names/unread/names/WA_O_MI\|WA-O-MI]] |  |  | [[wiki/names/unread/_index\|Unread]] | 1 |
 | [[wiki/names/unread/names/WA_PI_TI_NA_RA2\|WA-PI-TI-NA-RA₂]] |  |  | [[wiki/names/unread/_index\|Unread]] | 1 |

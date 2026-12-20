@@ -70,8 +70,9 @@ No CH ancestor—Linear A innovation, possibly from MM seal whirl motif (Ferrara
 | [[wiki/linear-a/words/A/A_KA_NU\|A-KA-NU]] | ʾagānu | CONFIRMED |
 | [[wiki/linear-a/words/A/A_KA_RU\|A-KA-RU]] | Agaru | PROBABLE |
 | [[wiki/linear-a/words/A/A_KA_TA\|A-KA-TA]] | ʾAkkata | SPECULATIVE |
+| [[wiki/linear-a/words/A/A_KA_WI_JA\|A-KA-WI-JA]] | ʾaḫḫawiya | PROBABLE |
 | [[wiki/linear-a/words/A/A_SA_DA_KA\|A-SA-DA-KA]] | ʾaṣdaqa | CANDIDATE |
-| [[wiki/linear-a/words/A/A_SI_JA_KA\|A-SI-JA-KA]] | šawīqu | CANDIDATE |
+| [[wiki/linear-a/words/A/A_SI_JA_KA\|A-SI-JA-KA]] | ha-siyāq | SPECULATIVE |
 | [[wiki/linear-a/words/A/A_TA_I_star301_DE_KA\|A-TA-I-\*301-DE-KA]] | ʾataʿinā dēka | CANDIDATE |
 | [[wiki/linear-a/words/A/A_TI_KA\|A-TI-KA]] | ʿAtīqa | SPECULATIVE |
 | [[wiki/linear-a/words/D/DA_KA\|DA-KA]] | dāga | CANDIDATE |
@@ -129,6 +130,6 @@ No CH ancestor—Linear A innovation, possibly from MM seal whirl motif (Ferrara
 | [[wiki/linear-a/words/U/U_NA_RU_KA_NA_SI\|U-NA-RU-KA-NA-SI]] | wannā lū kanāsī | CANDIDATE |
 | [[wiki/linear-a/words/U/U_NA_RU_KA_NA_TI\|U-NA-RU-KA-NA-TI]] | wannā lū kanasti / winnā lū kanasti | CANDIDATE |
 | [[wiki/linear-a/words/V/VIN_plus_KA\|VIN+KA]] | ḫamr | SPECULATIVE |
-| [[wiki/linear-a/words/V/VIR_plus_KA\|VIR+KA]] | VIR+KA | CANDIDATE |
+| [[wiki/linear-a/words/V/VIR_plus_KA\|VIR+KA]] | kāhinū | CANDIDATE |
 
 <!-- END kaphtor:record -->

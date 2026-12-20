@@ -61,6 +61,6 @@ updated: 2026-12-07T22:45:49Z
 
 ## Source
 
-CMS II.6, no. 230; Del Freo 2008; Ferrara, Weingarten & Cadogan 2016, 2024
+CMS II.6, no. 230; Del Freo 2008: 200 n. 6 (PYR I (1/1) 02 = #133bis); Weingarten 2015: 73-74, Fig. 7; Ferrara, Weingarten & Cadogan 2016: 82-86, Fig. 5:4, 94; Ferrara, Weingarten & Cadogan 2024, BSA 119, item 11, Fig. 12
 
 <!-- END kaphtor:record -->

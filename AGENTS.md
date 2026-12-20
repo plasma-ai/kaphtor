@@ -13,8 +13,9 @@ Run from the repository root.
 - Gate (everything): `uv run --no-sync kaphtor gate`; `kaphtor gate --list` names each step and whether it is built
 - Tests: `PYTHONDONTWRITEBYTECODE=1 uv run --no-sync python -m pytest` (`-m unit` for inline-input tests only)
 - Model tests (outside default `testpaths = ["tests"]`):
-  - Linear A (`Tests A–L`): `PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=models/language-id-kernel uv run --no-sync python -m pytest -q models/language-id-kernel/tests/`
+  - Linear A (`Tests A–M`): `PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=models/language-id-kernel uv run --no-sync python -m pytest -q models/language-id-kernel/tests/`
   - Cypro-Minoan (`CM-G/E/O/B/I/H`): `PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=models/cypro-minoan-kernel uv run --no-sync python -m pytest -q models/cypro-minoan-kernel/tests/`
+  - Cretan Hieroglyphic (`CH-I/L`): `PYTHONDONTWRITEBYTECODE=1 uv run --no-sync python -m pytest -q tests/linear_a/test_cretan_hieroglyphic_kernel.py`
 - Check the generated pages: `uv run --no-sync python -m tools.views.build --data data/linear-a --out wiki`
   (`--write` writes them, after a backup)
 - Check the census blocks: `uv run --no-sync python -m tools.views.census_doc --data data/linear-a`
@@ -34,7 +35,7 @@ Run from the repository root.
 - `data/`: the datasets, each with a datasheet `<name>.md` or a manifest giving its licence (the gate checks it)
 - `wiki/`: pages generated from `data/` by `tools/views/`
 - `docs/`: rules, methods and corpus guides
-- `models/`: deterministic, zero-LLM probabilistic suites (`models/language-id-kernel/` twelve-test Linear A suite `Tests A–L`; `models/cypro-minoan-kernel/` six-test T3-isolated Cypro-Minoan suite `CM-G/E/O/B/I/H`)
+- `models/`: deterministic, zero-LLM probabilistic suites (`models/language-id-kernel/` thirteen-test Linear A suite `Tests A–M`; `models/cypro-minoan-kernel/` six-test T3-isolated Cypro-Minoan suite `CM-G/E/O/B/I/H`; `models/cretan-hieroglyphic-kernel/` isolated Cretan Hieroglyphic evaluation suite)
 - `tools/`: the `tools` package behind `kaphtor`: `tools/core/` (the shared library), `tools/linear_a/`
   (the Linear A tools and validation scripts), `tools/ane/` (the query clients), `tools/views/` (the page builder),
   `tools/scratchpad/` (the live diff feed and two-way Markdown scratchpad companion), `tools/cli/` (the command); data
@@ -76,7 +77,7 @@ For the Phaistos Disc (`phaistos_disc.json`, `phaistos_disc_sign_map.json`) and 
   `tests/views/test_hieroglyph_wikis.py`.
 - No audit fields (`*_audit_*`), extraction provenance, goal blocks or generation stamps, and no file names or tool
   flags in prose: write "not readable" or "not a word", never `unread_words.json` or `role_only`.
-- In the CH lexicon `language_family` names one family (`Semitic`, `Pre-Greek`, `Aegean (Cycladic)`, `Unassigned`).
+- In the CH lexicon `language_family` names one family (`Semitic`, `Hurro-Urartian`, `Egyptian`, `Pre-Greek`, `Sumerian`, `Aegean (Cycladic)`, `Unassigned`).
   Rivals go in `symmetric_rivals`, one key per language, or on the note's `Rival:` line, never in `language_family`
   or a catch-all key such as `Other`.
 - CH inscription sequences keep CHIC's sign numbers and its sub-faces as separate faces (`eta1`, `eta2`). A
@@ -99,7 +100,7 @@ To find names in `data/linear-a/onomasticon.json` that split like DA-MI-NU (ḏ�
 4. Give each part its root and meaning under every parse. The lexicon entry carries the root, its
    `semitic_roots.json` id, one to three spelling analogs and the rivals, never the full reflex set.
 5. Read a tail as a title when a source writes name + title (Minaean lwʾtn S¹lmy "the priestess Salmay" for
-   TI-MA-RU-WI-TE Tīmar-luwwīt). A coda may go unwritten at the join: the r of Tīmar before the l of luwwīt.
+   TI-MA-RU-WI-TE Tīmar-l(e)wīt). A coda may go unwritten at the join: the r of Tīmar before the l of l(e)wīt.
 6. A catalogue's own spelling licenses a sign value: Gelb writes ṭaybatum DA-BA-TUM, so DA writes ṭ in DA-I-PI-TA.
 7. Vocalize the reading as spoken, gemination and length restored: Ṭayyibat, not Ṭaybat.
 8. Confirm every cited form against its catalogue row or page image, an agent's citations included, before it

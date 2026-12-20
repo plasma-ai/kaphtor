@@ -52,17 +52,17 @@ updated: 2026-12-12T16:14:37Z
 
 | Field | Value |
 |---|---|
-| Tier | Tier 1 (SPECULATIVE) |
+| Tier | Tier 0 (UNASSIGNED) |
 | Focus sequence | alpha: 056-025-029-011 0 |
-| Words | SI\*-DU-A₂\*-TE\* |
-| Gloss | Si-Ḏuḥat, 'Son of Thoth' (si\*-du-a₂\*-te\*, PN) |
-| Notes | Round metal seal, Ø 1.25 cm, from an old collection (CMS X, 53; CHIC 1996, 216–217). The legend is read from the bull's head 011, as the round signet CHIC_185 is read for Ṣid-ʾadun, and is the owner's name: SI writes sꜣ 'son', and DU, A₂ and TE the ḏ, ḥ and t of Ḏḥwtj. |
+| Words | DU-TE-TE\*-SI\* |
+| Gloss | du-te-te\*-si\* |
+| Notes | Round metal seal, Ø 1.25 cm, from an old collection (CMS X, 53; CHIC 1996, 216–217). The signs stand in a ring with no fixed order, and the group stays unread. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/SI_DU_A_TE\|SI\*-DU-A₂\*-TE\*]] | `011-056-025-029` | Tier 1 (SPECULATIVE) | Son of Thoth (personal name) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/DU_TE_TE_SI\|DU-TE-TE\*-SI\*]] | `056-025-029-011` | Tier 0 (UNASSIGNED) | unassigned group set in a ring on a round metal seal |
 
 ## Source
 

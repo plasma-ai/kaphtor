@@ -42,10 +42,12 @@ updated: 2026-12-13T14:34:21Z
 
 | Language | Citation |
 |---|---|
-| Hebrew | sap 'bowl, basin', a metal bowl of the cult, among the Temple vessels (1 Kgs 7:50; Jer 52:19); HALOT sets Minoan su-pu under it (HALOT 762) |
+| Hebrew | sap 'bowl, basin', a metal bowl of the cult, among the Temple vessels (1 Kgs 7:50; Jer 52:19), compared with Minoan su-pu by Gordon (HALOT 762) |
+| Phoenician | sp 'bowl, basin', Punic too (DNWSI 796) |
 | Ugaritic | sp 'bowl', counted by the piece: arbʿ spm 'four bowls' (KTU 2.87:6) (DULAT 753) |
 | Akkadian | šappu 'a container', on stands and for libations (CAD Š/1 479) |
-| Eblaite | zu-bù, zú-bù /supp/ (GlOS 2, 203), with the u that su-pu writes |
+| Eblaite | cf. zu-bù, zú-bù, supp 'a type of glass', with u (GlOS 2, 203) |
+| Hittite | zuppa-, a silver vessel for liquids, with u (DULAT 753) |
 
 ## Linear A parallels
 
@@ -60,6 +62,6 @@ updated: 2026-12-13T14:34:21Z
 
 ## Notes
 
-Face c of the Knossos four-sided clay bar CHIC_058, ro\*-na\*-ṯ 60 X su-pu\* 20, with 002 in italics, as doubtful, for wear at the lower edge (HM 1287; CHIC 1996, 111). Signs 2–3 of the blue limestone offering table CHIC_328 from Malia, \[062\]-su-pu\*-du-…, where the pair stands undamaged (HM E 415; CHIC 1996, 315). Linear A SU-PU is the bowl of HT 31, written into the vessel sign \*415 and counted 10; the Knossos bar records 20. On the offering table the word can designate the vessel itself, as Akkadian šappu stands on its stand for libations. Rival: on CHIC_328, su-pu\*-du from √s-p-d 'lament' (Akkadian sapādu 'to mourn', CAD S 150).
+Face c of the Knossos four-sided clay bar CHIC_058, wi\*-na\*-ṯ 60 X su-pu\* 20, with 002 in italics, as doubtful, for wear at the lower edge (HM 1287; CHIC 1996, 111). Signs 2–3 of the blue limestone offering table CHIC_328 from Malia, after a dubious first sign and before du-na\* 'vat', where the pair stands undamaged (HM E 415; CHIC 1996, 315). Linear A SU-PU is the bowl of HT 31, written into the vessel sign \*415 and counted 10; the Knossos bar records 20. Gordon (1966, § 147) thought the u of Linear A su-pu a possible exception beside Hebrew sap; Ebla and Hittite have it, in what Sanmartín calls a culture word (GlOS 2, 203). On the offering table the word can designate the vessel itself, as Akkadian šappu stands on its stand for libations. Rival: on CHIC_328, su-pu\*-du from √s-p-d 'lament' (Akkadian sapādu 'to mourn', CAD S 150).
 
 <!-- END kaphtor:record -->

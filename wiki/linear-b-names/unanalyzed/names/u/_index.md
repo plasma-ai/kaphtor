@@ -3,7 +3,7 @@ name: wiki/linear-b-names/unanalyzed/names/u
 title: "U"
 desc: "Unanalyzed active intact Linear B names opening with the letter U."
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:52Z
+updated: 2026-12-26T04:17:13Z
 ---
 
 # U
@@ -13,8 +13,6 @@ updated: 2026-12-17T17:41:52Z
 [[wiki/linear-b-names/unanalyzed/names/u/u_de_wi_ne|u_de_wi_ne]]: Linear B place name at Pylos. Unanalyzed; No Greek etymology.
 
 [[wiki/linear-b-names/unanalyzed/names/u/u_de_wi_ni_jo|u_de_wi_ni_jo]]: Linear B male personal name at Pylos. Unanalyzed; No Greek etymology.
-
-[[wiki/linear-b-names/unanalyzed/names/u/u_du_ru_wo|u_du_ru_wo]]: Linear B place name at Knossos. Unanalyzed; Footnote only.
 
 [[wiki/linear-b-names/unanalyzed/names/u/u_jo|u_jo]]: Linear B personal name at Knossos. Unanalyzed; No Greek etymology.
 

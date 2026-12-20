@@ -9,7 +9,7 @@ site: "Petras"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-15T20:22:23Z
+updated: 2026-12-21T15:12:00Z
 ---
 
 # PE_Hh_017—PE Hh 017
@@ -38,7 +38,7 @@ updated: 2026-12-15T20:22:23Z
 
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
-| a | `080-057-070` |  | signs |  |
+| a | `\[•\]-080-057-070` |  | signs |  |
 | b | `042` |  | signs |  |
 | c | `X vest.–\[•\]–vest.` |  | vest |  |
 | d | `vacat` |  | vacat |  |

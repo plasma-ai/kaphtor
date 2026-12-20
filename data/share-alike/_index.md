@@ -1,10 +1,10 @@
 ---
 name: data/share-alike
 title: Share-alike data
-desc: "Share-alike reference corpora: ORAEC/TLA Earlier/Late Egyptian & Demotic, UD_Egyptian-PC, SAE Leipzig glossary, ORACC Amarna Egyptian & Levant LBA, Coptic Lexicon v1.2, Wiktionary Egyptian, Trismegistos, LSJ & Diodorus, OSHB Hebrew, EUPT Ugaritic, LatInfLexi Latin, TLHdig Anatolian/Hurrian/Hattic, BONUS_SCRIBA, Hittite Divine Names, ORACC CC0/ePSD2, and DAMOS Linear B."
+desc: "Share-alike reference corpora: ORAEC/TLA Earlier/Late Egyptian & Demotic, UD_Egyptian-PC, SAE Leipzig glossary, ORACC Amarna Egyptian, Levant LBA, 2nd-millennium Bronze Age Semitic & Hurro-Urartian, Coptic Lexicon v1.2, Wiktionary Egyptian, Trismegistos, LSJ & Diodorus, OSHB Hebrew, EUPT Ugaritic, LatInfLexi Latin, TLHdig Anatolian/Hurrian/Hattic, BONUS_SCRIBA, Hittite Divine Names, ORACC CC0/ePSD2, and DAMOS Linear B."
 tags: [data, share-alike]
 created: 2026-10-22T18:14:10Z
-updated: 2026-12-17T17:33:14Z
+updated: 2026-12-26T04:17:11Z
 ---
 
 # Share-alike data
@@ -31,7 +31,11 @@ updated: 2026-12-17T17:33:14Z
 
 [[data/share-alike/latin/_index|latin/]]: The 816,985 inflected Latin word forms of the LiLa LatInfLexi lexicon, CC BY-SA 4.0.
 
-[[data/share-alike/linear-b/_index|linear-b/]]: Linear B syllabic tokens of Pylos and Knossos plus the firewalled Linear B onomasticon control layer (3,448 entries, 1,108 curated overrides, 3,019 source-level comparisons), CC BY-NC-SA 4.0 / CC BY 4.0.
+[[data/share-alike/linear-b/_index|linear-b/]]: Linear B syllabic tokens of Pylos and Knossos plus the firewalled Linear B onomasticon control layer (3,447 entries, 1,195 curated overrides, 3,232 source-level comparisons), CC BY-NC-SA 4.0 / CC BY 4.0.
+
+[[data/share-alike/oracc-ba-semitic/_index|oracc-ba-semitic/]]: 3,984 unique vocalized 2nd-millennium Bronze Age administrative Semitic lemmas (3,851 Akkadian and 133 Amarna Canaanite) extracted from open ORACC archives (OB, MB/Amarna, Ugarit Akkadian, and Middle Assyrian TCMA) with zero 1st-millennium leakage, CC BY-SA 3.0.
+
+[[data/share-alike/oracc-hurro-urartian/_index|oracc-hurro-urartian/]]: 1,029 lemmatized Hurrian (154 unique xhu across dcclt, aemw/amarna, and aemw/ugarit plus 121 dcclt/signlists mirrors) and Urartian (754 xur/xur-944/xur-946 from ecut) ORACC glossary entries, CC BY-SA 3.0.
 
 [[data/share-alike/oracc-levant/_index|oracc-levant/]]: The 2,583 ORACC editions of Ugarit's Akkadian texts, the Amarna letters and the Statue of Idrimi, with 7,122 translation units, 1,153 find numbers and 11,155 proper-name occurrences, CC BY-SA 3.0.
 
@@ -54,5 +58,6 @@ updated: 2026-12-17T17:33:14Z
 ***
 
 Anything derived from these files carries the same share-alike terms; the Linear B tokens are also for
-non-commercial use. The Syriac lexicon in `data/contact/` and the
-Egyptian and Luwian rival-root keys in `data/linear-a/` also carry CC BY-SA 4.0, named in their datasheets.
+non-commercial use. Outside this folder, the Syriac lexicon in `data/contact/` and the Egyptian and Luwian rival-root
+keys in `data/linear-a/` carry CC BY-SA 4.0, and `data/linear-a/hurrian_roots.json` carries CC BY-SA 3.0 for its 117
+ORACC `xhu` entries, as named in their datasheets.

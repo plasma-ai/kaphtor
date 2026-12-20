@@ -53,7 +53,7 @@ updated: 2026-12-11T18:48:41Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/018_DI\|&#91;018&#93;-DI-Ṯ]] | `018-039-005` | Tier 0 (UNASSIGNED) | unassigned group of a seal impressed twice on the Knossos nodule CHIC_142 |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/DI_KA\|Ṯ-DI-KA\*]] | `005-039-018` | Tier 1 (SPECULATIVE) | justice, legitimacy (seal legend) |
 
 ## Apparatus
 

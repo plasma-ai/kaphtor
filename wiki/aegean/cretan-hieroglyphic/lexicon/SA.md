@@ -29,7 +29,7 @@ updated: 2026-12-13T14:34:21Z
 |---|---|
 | Headword | Ṯ-SA |
 | CH sequence | `005-019` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_005\|CH_005]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_019\|CH_019]]) |
-| Sign-value basis | 005=ṯ CANDIDATE (alt: z); 019=sa PROBABLE |
+| Sign-value basis | 005=ṯ CANDIDATE; 019=sa PROBABLE |
 | Proposed reading | zūz |
 | Meaning | half, half-shekel (weight) |
 | Root | z-w-z |
@@ -58,6 +58,6 @@ updated: 2026-12-13T14:34:21Z
 
 ## Notes
 
-Ends the group 057-070-061-005-019, da\*-na\*-ta₂\* zu-sa, on face a of the Malia Palace bar CHIC_112 (HM 1391; CHIC 1996, 162–163), after \]•-a-ta\*-ki-ki-ru, which ends in ki-ki-ru kikkāru 'talent'. Face a carries no numeral: the talent and the half are written as words. 005 writes the first z, as AB 79 writes zu, and sa the second, as SA writes z in Linear A SE-SA-PA₃ Zizapa (PH 2). Cretan Hieroglyphic has fraction signs, and the Nuzi scribe, who had ½, still writes zu-uz beside it: 2 GÍN zu-uz \[u\] ½ TUR KÙ.GI (HSS 15 229:15; CAD Z 170). The Aramaic word came from Akkadian (CAD Z 170). Weak point: the noun is attested from Middle Babylonian and Nuzi on, centuries after the bar. Rival: ʿazz- 'strong', an epithet of the name, with ʿ unwritten (Ugaritic ʿz, DULAT 193).
+Ends the group 057-070-061-005-019, da\*-na\*-ta₂\* ṯ-sa, on face a of the Malia Palace bar CHIC_112 (HM 1391; CHIC 1996, 162–163), after \]•-a-ta\*-ki-ki-ru, which ends in ki-ki-ru kikkāru 'talent'. Face a carries no numeral: the talent and the half are written as words. 005 writes the first z, as AB 79 writes zu, and sa the second, as SA writes z in Linear A SE-SA-PA₃ Zizapa (PH 2). Cretan Hieroglyphic has fraction signs, and the Nuzi scribe, who had ½, still writes zu-uz beside it: 2 GÍN zu-uz \[u\] ½ TUR KÙ.GI (HSS 15 229:15; CAD Z 170). The Aramaic word came from Akkadian (CAD Z 170). The noun is attested from Middle Babylonian and Nuzi on, centuries after the bar. Rival: ʿazz- 'strong', an epithet of the name, with ʿ unwritten (Ugaritic ʿz, DULAT 193).
 
 <!-- END kaphtor:record -->

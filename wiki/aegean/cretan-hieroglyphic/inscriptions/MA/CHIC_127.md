@@ -49,6 +49,12 @@ updated: 2026-12-07T22:45:49Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_062|CH_062]] (headed pin / vertical stylus), [[wiki/aegean/cretan-hieroglyphic/signs/CH_040|CH_040]] (ship).
 
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/JE_MI\|JE\*-MI\*]] | `062-040` | Tier 1 (SPECULATIVE) | Sea; Yamm, the god Sea |
+
 ## External viewers and seal records
 
 | Resource | Label | URL |

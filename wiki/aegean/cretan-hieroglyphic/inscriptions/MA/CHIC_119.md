@@ -48,26 +48,26 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_050|CH_050]] (upright arrow / spear), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar), [[wiki/aegean/cretan-hieroglyphic/signs/CH_073|CH_073]] (circle / ring), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_013|CH_013]] (bull/calf head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_035|CH_035]] (open rectilinear spiral / square meander), [[wiki/aegean/cretan-hieroglyphic/signs/CH_068|CH_068]] (feathered double-stem / parallel fronded vertical), [[wiki/aegean/cretan-hieroglyphic/signs/CH_009|CH_009]] (mitten), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_050|CH_050]] (upright arrow / spear), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar), [[wiki/aegean/cretan-hieroglyphic/signs/CH_073|CH_073]] (circle / ring), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_013|CH_013]] (bull/calf head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_035|CH_035]] (open rectilinear spiral / square meander), [[wiki/aegean/cretan-hieroglyphic/signs/CH_068|CH_068]] (two parallel branches), [[wiki/aegean/cretan-hieroglyphic/signs/CH_009|CH_009]] (mitten), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross).
 
 ## Tiered reading / translation
 
 | Field | Value |
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
-| Focus sequence | r.: 050-057-056 073-049-013 49 \| l.i.: 042-056-035 |
-| Words | TI\*-DA\*-DU, KU-TA\*-RA 49, A-DU-\[035\], \*28b-I\*-DU-TI\*-NA\* |
-| Gloss | sixth (ti\*-da\*-du, ṯidṯu)\[ \] · members of the kutturu (ku-ta\*-ra, kuttur-) 49 ‖ a-du-\[035\] ‖ \*28b-i\*-du-ti\*-na\* |
-| Notes | Malia Palace tablet (HM 1378; CHIC 1996, 172–173). The tablet CHIC_120 also has ku-ta\*-ra and ti\*-da\*-du. |
+| Focus sequence | r.: 050-057-056 073-049-013 49 \| l.i.: 042-056-035 \| v.: 068-009-056-050-070 |
+| Words | TI\*-DA\*-DU, KU-TA\*-RA 49, A-DU-SU\*, I\*-I\*-DU-TI\*-NA\* |
+| Gloss | Tīdaʿ-Haddu, 'Haddu knows' (ti\*-da\*-du, PN)\[ \] · members of the kutturu (ku-ta\*-ra, kuttur-) 49 ‖ his work assignment (a-du-su\*, adû-šu) ‖ Yidutin (i\*-i\*-du-ti\*-na\*, PN) |
+| Notes | Malia Palace tablet (HM 1378; CHIC 1996, 172–173). The tablet CHIC_120 also has ku-ta\*-ra and ti\*-da\*-du. The verso has only the name Yidutin, Hebrew Jeduthun. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/28B_I_DU_TI_NA\|\*28B-I\*-DU-TI\*-NA\*]] | `068-009-056-050-070` | Tier 0 (UNASSIGNED) | unassigned entry, the whole verso of the Malia Palace tablet |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_DU_035\|A-DU-&#91;035&#93;]] | `042-056-035` | Tier 0 (UNASSIGNED) | unassigned lower-edge docket on Malia Palace tablet CHIC_119 |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/I_I_DU_TI_NA\|I\*-I\*-DU-TI\*-NA\*]] | `068-009-056-050-070` | Tier 1 (SPECULATIVE) | Yidutin, the name Jeduthun (personal name) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_DU_SU\|A-DU-SU\*]] | `042-056-035` | Tier 1 (SPECULATIVE) | his work assignment |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/KU_TA_RA\|KU-TA\*-RA]] | `073-049-013` | Tier 1 (SPECULATIVE) | kutturu, members of a profession |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/TI_DA_DU\|TI\*-DA\*-DU]] | `050-057-056` | Tier 1 (SPECULATIVE) | sixth |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/TI_DA_DU\|TI\*-DA\*-DU]] | `050-057-056` | Tier 1 (SPECULATIVE) | Tīdaʿ-Haddu, 'Haddu knows' (personal name) |
 
 ## Source
 

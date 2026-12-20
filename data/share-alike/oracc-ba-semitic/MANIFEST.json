@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "dataset": "2nd-millennium Bronze Age administrative Semitic lexicon (3,851 Akkadian and 133 vocalized Amarna Canaanite entries) cut from open ORACC archives",
+  "licence": "CC BY-SA 3.0. All contributing ORACC JSON archives declare CC0 1.0, while contributing project pages (including AEMW and TCMA) state CC BY-SA 3.0; the stricter share-alike licence is followed here. Anything derived from these files carries the same terms.",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "credit": {
+    "aemw": "The AEMW Ugarit Corpus (The AEMW Project); The Amarna Letters (Jacob Lauinger and Tyler Yoder, on Shlomo Izre'el's electronic transliterations); The aemw/myamarna Project; ORACC",
+    "tcma": "Text Corpus of Middle Assyrian (TCMA), ORACC",
+    "babylonian": "ORACC rimanum, obta, kish, ckst, and csik projects"
+  },
+  "sources": {
+    "oracc_projects": [
+      "rimanum (Old Babylonian Uruk)",
+      "obta (Old Babylonian Larsa)",
+      "kish (Bronze Age documents only)",
+      "ckst (Middle Babylonian)",
+      "csik (Middle Babylonian)",
+      "aemw/ugarit (Akkadian tokens only)",
+      "aemw/amarna",
+      "aemw/myamarna (excluding scholarly genre)",
+      "tcma/* (28 Middle Assyrian subprojects; excluding tcma/laws and 13 Neo-Assyrian documents outside tcma/laws)"
+    ]
+  },
+  "filtering": {
+    "licence_guard": "Per-document check permitting only CC0 1.0 or CC BY-SA 3.0 (rejecting NC, ND, or missing licences).",
+    "excluded_periods": "All 1st-millennium periods (Neo-Assyrian, Neo-Babylonian, Late Babylonian, Achaemenid, Hellenistic, Seleucid, Parthian, Persian) and akk-x-neoass/neobab/ltebab tokens. 2nd-millennium tablets carrying akk-x-stdbab tags (e.g. Kassite seals and MA lexical tablets) are retained.",
+    "excluded_tokens": "Proper names (PN/DN/GN/RN/TN/MN/SN/QN/WN/EN/FN/ON/CN/LN), ALL-CAPS or subscripted Sumerograms, (meaning unknown) entries, and unvocalized Ugaritic abjad tokens (zero invented vowels).",
+    "normalization": "ORACC Akkadian h restored to uvular ḫ, curly/ASCII apostrophes normalized to ʾ, optional-letter parentheses unwrapped, soft hyphens normalized to ASCII -, and redundant gw (gw) glosses deduplicated; Amarna qca retains vocalized norm."
+  },
+  "counts": {
+    "lemmas": 3984,
+    "akkadian": 3851,
+    "canaanite": 133
+  },
+  "outputs": {
+    "ba_semitic_admin_lexicon.jsonl": {
+      "rows": 3984,
+      "sha256": "2e8ab55869a0adcd4291411e66e4317b97705253fe540b4d6fa50ca4e5a6e3e2"
+    }
+  }
+}

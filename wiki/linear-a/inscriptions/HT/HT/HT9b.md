@@ -74,7 +74,7 @@ Unicode (Linear A block):
 
 **SPECULATIVE**, incomplete (status: incomplete).
 
-> PA₃ · WA-JA-PI\[…\]. Likewise: Padī 3, A-SI 3, ʿAttu 8, the waitress 2, the official 2, Taḫe 2, Dīnāyu 4. Total 24.
+> PA₃ · WA-JA-PI\[…\]. Likewise: Padī 3, A-SI 3, ʿAttu 8, the waitress 2, the official 2, Tai 2, Dīnāyu 4. Total 24.
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
@@ -86,7 +86,7 @@ Unicode (Linear A block):
 | [[wiki/linear-a/words/star/star306_TU\|\*306-TU]] | ʿAttu | personal name (cf. Hebrew ʿAttay; \*306 = ʿa) | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/star/star324_DI_RA\|\*324-DI-RA]] | ṯadira | waitress, serving-girl (title; √ṯ-d-r) | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/Q/QE_PU\|QE-PU]] | qēpu | official, commissioner; rival: the personal name Qīpu | SPECULATIVE | SPECULATIVE (lexicon) |
-| TA-I-AROM | Taḫe | Taḫe 'Man' (Hurrian personal name) | CANDIDATE |  |
+| TA-I-AROM | Tai | Tai (Hurrian personal name) | CANDIDATE |  |
 | [[wiki/linear-a/words/D/DI_NA_U\|DI-NA-U]] | Dīnāyu | personal name: hypocoristic of a √d-y-n name ('Judge') | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/K/KU_RO\|KU-RO]] | kull | total | CONFIRMED | CONFIRMED (lexicon) |
 

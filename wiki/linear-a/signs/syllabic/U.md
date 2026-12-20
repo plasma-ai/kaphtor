@@ -10,7 +10,7 @@ sign_number: "AB10"
 status: "conventional"
 value: "u"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-11T18:10:16Z
+updated: 2026-12-18T17:28:40Z
 ---
 
 # U
@@ -61,7 +61,7 @@ updated: 2026-12-11T18:10:16Z
 | [[wiki/linear-a/words/U/U\|U]] | u | CANDIDATE |
 | [[wiki/linear-a/words/U/U_star34_SI\|U-\*34-SI]] | u-qīš | SPECULATIVE |
 | [[wiki/linear-a/words/U/U_star49\|U-\*49]] | ʾummi | SPECULATIVE |
-| [[wiki/linear-a/words/U/U_star325_ZA\|U-\*325-ZA]] | ʾubūs(a) | CANDIDATE |
+| [[wiki/linear-a/words/U/U_star325_ZA\|U-\*325-ZA]] | Ḥuduṯ | CANDIDATE |
 | [[wiki/linear-a/words/U/U_DE_ZA\|U-DE-ZA]] | Ḥudeṯ | CANDIDATE |
 | [[wiki/linear-a/words/U/U_DI_MI\|U-DI-MI]] | ʾUdmī | SPECULATIVE |
 | [[wiki/linear-a/words/U/U_DI_RI_KI\|U-DI-RI-KI]] | u-dirik | CANDIDATE |
@@ -75,7 +75,7 @@ updated: 2026-12-11T18:10:16Z
 | [[wiki/linear-a/words/U/U_NA_RU_KA_NA_TI\|U-NA-RU-KA-NA-TI]] | wannā lū kanasti / winnā lū kanasti | CANDIDATE |
 | [[wiki/linear-a/words/U/U_NU_star21F\|U-NU-\*21F]] | Unuḫu | SPECULATIVE |
 | [[wiki/linear-a/words/U/U_QE_TI\|U-QE-TI]] | wōqedt | SPECULATIVE |
-| [[wiki/linear-a/words/U/U_RE_WI\|U-RE-WI]] | ʾūr-lēwī | CANDIDATE |
+| [[wiki/linear-a/words/U/U_RE_WI\|U-RE-WI]] | u-lēwī | SPECULATIVE |
 | [[wiki/linear-a/words/U/U_SU\|U-SU]] | ʾUšu | CANDIDATE |
 | [[wiki/linear-a/words/U/U_TA_I_SE\|U-TA-I-SE]] | ʿUtay-se | SPECULATIVE |
 | [[wiki/linear-a/words/U/U_TA_RO\|U-TA-RO]] | watru | CANDIDATE |

@@ -24,10 +24,10 @@
     "auto"
   ],
   "stats": {
-    "total": 396,
+    "total": 398,
     "by_type": {
       "gentilic": 12,
-      "personal_name": 263,
+      "personal_name": 265,
       "theonym": 36,
       "title": 52,
       "toponym": 29,
@@ -39,7 +39,7 @@
       "egyptian": 11,
       "hurrian": 38,
       "indo_european": 2,
-      "semitic": 323,
+      "semitic": 325,
       "sumerian": 1,
       "unknown": {
         "total": 11,
@@ -54,16 +54,16 @@
       "Egyptian": 11,
       "Hurro-Urartian": 38,
       "Indo-European": 3,
-      "Semitic": 323,
+      "Semitic": 325,
       "Sumerian": 1,
       "unassigned": 20
     },
     "by_provenance": {
-      "manual": 396
+      "manual": 398
     },
-    "manual_count": 396,
+    "manual_count": 398,
     "auto_count": 0,
-    "total_entries": 396
+    "total_entries": 398
   },
   "entries": [
     {
@@ -797,6 +797,42 @@
       "bucket": "onomastic",
       "weak_cognates": [],
       "note": "Šū-nūraya 'He is light', as Ebla su-nu-ri₂ šū-nūrī (Pagan 1998, row 4282) and Ugaritic nu-ri-ia (DULAT 634); on the same palimpsest as *301-U-RA naura. Rival: mənōrāya 'lampstand (man)'."
+    },
+    {
+      "token": "A-*325-ZA",
+      "normalized": "a325za",
+      "type": "personal_name",
+      "type_confidence": "CANDIDATE",
+      "affiliation": "semitic",
+      "language_family": "Semitic",
+      "affiliation_confidence": "CANDIDATE",
+      "affiliation_evidence": "lexicon_reading",
+      "contact_ref": null,
+      "lexicon_ref": "A-*325-ZA",
+      "reading": "Ḥaduṯ",
+      "meaning": "personal name, 'New Moon'; a spelling of U-DE-ZA Ḥudeṯ",
+      "frequency": 1,
+      "attestations": [
+        "PE2"
+      ],
+      "sites": [
+        "Petras"
+      ],
+      "cross_site": false,
+      "genre_supports": {
+        "Tablet": 1
+      },
+      "position_summary": {
+        "follows": {
+          "fraction": 1
+        },
+        "heads_document": 0
+      },
+      "co_occurring_known": [],
+      "provenance": "manual",
+      "bucket": "onomastic",
+      "weak_cognates": [],
+      "note": "PE 2 A-*325-ZA ¼, in a list of fractions beside A-RI-PA ¼ and QA-QA-DA ½. Ḥaduṯ 'New Moon', with *325 read do: the name spelled A-DU-ZA on PK 1 and U-DE-ZA Ḥudeṯ on HT 122a; Ugarit ḥdṯ, syll. ḫu-da-ši (DULAT 351). Rival: with *325 = bu, ʾabūs(a) 'the stall, storehouse' (CAD A/1 92), a unit, not a name."
     },
     {
       "token": "A-DA-*21F-RI",
@@ -2568,8 +2604,8 @@
       "co_occurring_known": [
         {
           "word": "A-SI-JA-KA",
-          "reading": "šawīqu",
-          "meaning": "fine flour, semolina",
+          "reading": "ha-siyāq",
+          "meaning": "the consignment, what is sent (heading of a list of goods issued)",
           "category": "vocabulary"
         },
         {
@@ -5404,7 +5440,7 @@
       "affiliation_evidence": "lexicon_reading",
       "contact_ref": null,
       "lexicon_ref": "DU-RU-WI",
-      "reading": "ḏu-luwwī",
+      "reading": "ḏu-l(e)wī",
       "meaning": "the Levite (ethnonymic designation)",
       "frequency": 1,
       "attestations": [
@@ -5443,7 +5479,7 @@
           "distance": 1.0
         }
       ],
-      "note": "ḏu 'the one of' + luwwī 'joined' (√l-w-y, the u of the D-stem, Ebla lu-wu, GlOS 2, 19)."
+      "note": "ḏu 'the one of' + l(e)wī 'Levite' (√l-w-y), RU writing l alone, its u repeated from DU; Hebrew lēwî, plural ləwiyyim (HALOT 523–524)."
     },
     {
       "token": "DU-SU-NI",
@@ -5795,7 +5831,7 @@
       "provenance": "manual",
       "bucket": "onomastic",
       "weak_cognates": [],
-      "note": "HT 13 .5–6, I-DU-NE-SI 5, intact, the sixth recipient in the VIN · TE list headed KA-U-DE-TA; lines .4–7 are written over an erasure (GORILA I 27). yidu 'strength' + naḥši 'alive', the Eblaite name i-du na-sa yidu-naḥša 'strength is alive' (Pagan 1998, row 2469). Rival: Hurrian nešše 'prosperity' (Laroche, GLH 181)."
+      "note": "HT 13 .5–6, I-DU-NE-SI 5, intact, the sixth recipient in the VIN · TE list headed KA-U-DE-TA; lines .4–7 are written over an erasure (GORILA I 27). yidu 'strength' + naḥši 'alive', the Eblaite name i-du na-sa yidu-naḥša 'strength is alive' (Pagan 1998, row 2469). Rival: Hurrian nešše 'prosperity ?' (Laroche, GLH 181)."
     },
     {
       "token": "I-DU-TI",
@@ -8054,7 +8090,7 @@
       "provenance": "manual",
       "bucket": "onomastic",
       "weak_cognates": [],
-      "note": "KH Wc 2005, a roundel, the word alone. Nisbe -ītī, as DU-RU-WI ḏu-luwwī; Hebrew kĕnaʿanī; Punic Chanani (Krahmalkov 2000, 236)."
+      "note": "KH Wc 2005, a roundel, the word alone. Nisbe -ītī, as DU-RU-WI ḏu-l(e)wī; Hebrew kĕnaʿanī; Punic Chanani (Krahmalkov 2000, 236)."
     },
     {
       "token": "KA-NI-JA-MI",
@@ -16014,8 +16050,8 @@
       "affiliation_evidence": "lexicon_reading",
       "contact_ref": null,
       "lexicon_ref": "TA-I",
-      "reading": "Taḫe",
-      "meaning": "Taḫe 'Man' (Hurrian personal name)",
+      "reading": "Tai",
+      "meaning": "Tai (Hurrian personal name)",
       "frequency": 3,
       "attestations": [
         "HT9a",
@@ -16052,7 +16088,7 @@
       "provenance": "manual",
       "bucket": "onomastic",
       "weak_cognates": [],
-      "note": "Taḫe 'Man', the Hurrian name ta-ḫe at Mari and ta-ḫi at Ašnakkum and Karana (Monti 2017, 298, 374, 393), ḫ unwritten as in A-RU; a recipient of wine on HT 9a and 9b, always with *123."
+      "note": "Tai, Ta-i at Nuzi sign for sign (NPN 142), on the Hurrian element tai (NPN 261); a recipient of wine on HT 9a and 9b, always with *123. Rival: Taḫe 'Man', ta-ḫe at Mari and ta-ḫi at Ašnakkum and Karana (Monti 2017, 298, 374, 393), ḫ unwritten as in A-RU."
     },
     {
       "token": "TA-I-NU-MA-PA",
@@ -16459,7 +16495,7 @@
           "distance": 0.2
         }
       ],
-      "note": "Tatta: Hurrian ᶠTatta, tatt=a, a woman at Mari (Monti 2017, 302), heading the KH 7a section I-JA-PA-ME · TA-TA · before QA-TI-KI Kattike. Rival: the Anatolian name Tata/Tatta (Hittite Personal Names 0.1)."
+      "note": "Tatta: Hurrian ᶠTatta, tatt=a, a woman at Mari (Monti 2017, 302) and a man at Nippur (Clay 1912, PBS 2/2, 83), heading the KH 7a section I-JA-PA-ME · TA-TA · before QA-TI-KI Kattike. Rival: the Anatolian name Tata/Tatta (Hittite Personal Names 0.1)."
     },
     {
       "token": "TA-TI",
@@ -17031,8 +17067,8 @@
       "affiliation_evidence": "lexicon_reading",
       "contact_ref": null,
       "lexicon_ref": "TI-MA-RU-WI-TE",
-      "reading": "Tīmar-luwwīt",
-      "meaning": "Timar the Levite (f.), priestess (woman's name and title)",
+      "reading": "Tīmar-l(e)wīt",
+      "meaning": "Tamar the Levite (f.) (woman's name and title)",
       "frequency": 1,
       "attestations": [
         "PYR1"
@@ -17054,7 +17090,7 @@
       "provenance": "manual",
       "bucket": "onomastic",
       "weak_cognates": [],
-      "note": "PY R 1 .1–2 TI-MA-RU-WI-TE, a ligature and VIN 90, the only entry (GORILA I 322). Tīmar 'palm', final r unwritten, + luwwīt, fem. of luwwī as in DU-RU-WI: name and title, as Minaean lwʾtn S¹lmy 'the priestess Salmay' (M 333). Rival: TA-MA-RU Tamar (Gelb no. 6027) + WI-TE."
+      "note": "PY R 1 .1–2 TI-MA-RU-WI-TE, a ligature and VIN 90, the only entry (GORILA I 322). Tīmar, a dialect form of Tamar 'palm' (Amorite TA-MA-RU, Gelb no. 6027), final r unwritten, + l(e)wīt, fem. of l(e)wī as in DU-RU-WI: name, then title, as Ugaritic ủšy šbnt (KTU 4.147:12)."
     },
     {
       "token": "TI-NI-TA",
@@ -17590,6 +17626,62 @@
       "note": ""
     },
     {
+      "token": "U-*325-ZA",
+      "normalized": "u325za",
+      "type": "personal_name",
+      "type_confidence": "CANDIDATE",
+      "affiliation": "semitic",
+      "language_family": "Semitic",
+      "affiliation_confidence": "CANDIDATE",
+      "affiliation_evidence": "lexicon_reading",
+      "contact_ref": null,
+      "lexicon_ref": "U-*325-ZA",
+      "reading": "Ḥuduṯ",
+      "meaning": "personal name, 'New Moon'; a spelling of U-DE-ZA Ḥudeṯ",
+      "frequency": 3,
+      "attestations": [
+        "HT10a",
+        "HT85a"
+      ],
+      "sites": [
+        "Haghia Triada"
+      ],
+      "cross_site": false,
+      "genre_supports": {
+        "Tablet": 2
+      },
+      "position_summary": {
+        "follows": {
+          "numeral": 3
+        },
+        "heads_document": 0
+      },
+      "co_occurring_known": [
+        {
+          "word": "KU-NI-SU",
+          "reading": "kunīšu",
+          "meaning": "emmer (Akkadian loan)",
+          "category": "commodity"
+        },
+        {
+          "word": "*301",
+          "reading": "nawā",
+          "meaning": "abode, encampment: the pastoral camp as a unit of people, counted and supplied; perhaps the peak sanctuary shrines",
+          "category": "personnel"
+        },
+        {
+          "word": "VIR+[?]",
+          "reading": "(logogram)",
+          "meaning": "men, a counted personnel class (the person sign with an unnamed element)",
+          "category": "personnel"
+        }
+      ],
+      "provenance": "manual",
+      "bucket": "onomastic",
+      "weak_cognates": [],
+      "note": "HT 85a .3 U-*325-ZA 6, directly before DA-SI-*118, where HT 122a, by the same hand, has U-DE-ZA (Montecchi 2010, 22); HT 10a U-*325-ZA 4 and U-*325-ZA 14 in the KU-NI-SU list (GORILA I 20–21). Ḥuduṯ 'New Moon', with *325 read do; Ugarit ḥdṯ, syll. ḫu-da-ši (DULAT 351). Rival: with *325 = bu, ʾubūs(a) 'the stall, storehouse' (CAD A/1 92), a unit, not a name."
+    },
+    {
       "token": "U-DE-ZA",
       "normalized": "udeza",
       "type": "personal_name",
@@ -17929,15 +18021,15 @@
       "token": "U-RE-WI",
       "normalized": "urewi",
       "type": "personal_name",
-      "type_confidence": "CANDIDATE",
+      "type_confidence": "SPECULATIVE",
       "affiliation": "semitic",
       "language_family": "Semitic",
-      "affiliation_confidence": "CANDIDATE",
+      "affiliation_confidence": "SPECULATIVE",
       "affiliation_evidence": "lexicon_reading",
       "contact_ref": null,
       "lexicon_ref": "U-RE-WI",
-      "reading": "ʾūr-lēwī",
-      "meaning": "light of the Levite (compound PN)",
+      "reading": "u-lēwī",
+      "meaning": "and Levi (personal name)",
       "frequency": 1,
       "attestations": [
         "HT25a"

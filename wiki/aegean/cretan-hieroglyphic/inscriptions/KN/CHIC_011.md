@@ -51,6 +51,22 @@ updated: 2026-12-07T22:45:49Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_028|CH_028]] (three-pronged plant / branch).
 
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | γ: 049-049 ⟦028⟧\[ |
+| Words | TA\*-TA\* |
+| Gloss | α: seals, male (du-ka-re, dakar) and boy (\]mu\*-ṯ, muṯu) \| γ: Tatta (ta\*-ta\*, PN) \[ |
+| Notes | The nodule is broken at one end. The erased sign on γ, a doubtful 028, is no part of the finished text. |
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/TA_TA\|TA\*-TA\*]] | `049-049` | Tier 1 (SPECULATIVE) | Tatta (Hurrian personal name) |
+
 ## Apparatus
 
 α CMS II, 8, 76 (#165) et CMS II, 8, 73 (#166).; β Marque d'ongle.; γ Effacement non accidentel: commence sous -049.

@@ -9,7 +9,7 @@ site: "Malia"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-19T00:36:20Z
 ---
 
 # CHIC_286—Four-sided prism #286
@@ -53,8 +53,8 @@ updated: 2026-12-07T22:45:49Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_RO\|JA-RO\*]] | `038-010` | Tier 0 (UNASSIGNED) | unassigned legend of fourteen seals |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/KA_NA\|KA-NA\*]] | `047-070` | Tier 1 (SPECULATIVE) | Qanay (personal name, the short form of Qanāʾil) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_WI\|JA-WI\*]] | `038-010` | Tier 1 (SPECULATIVE) | he gives life (seal formula, personal name) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/KA_NA_047_070\|KA-NA\*]] | `047-070` | Tier 1 (SPECULATIVE) | Qanay (personal name, the short form of Qanāʾil) |
 
 ## Apparatus
 

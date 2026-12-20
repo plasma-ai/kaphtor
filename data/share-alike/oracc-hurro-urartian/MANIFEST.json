@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "corpus_id": "oracc-hurro-urartian",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "policy": {
+    "merge_into_linear_a": false,
+    "promotion_allowed": false,
+    "scope": "Open ORACC Hurrian (xhu) and Urartian (xur, xur-944, xur-946) lemmatized glossary entries across DCCLT, eCUT, AEMW Amarna, and AEMW Ugarit. Comparative reference and negative-control layer; never merged into Linear A data."
+  },
+  "records": 1029,
+  "summary": {
+    "total_rows": 1029,
+    "unique_xhu_by_oracc_id": 154,
+    "subproject_overlap_note": "All 121 dcclt/signlists:xhu entries mirror parent dcclt:xhu (154 unique xhu entries across dcclt, aemw/amarna, and aemw/ugarit). tools/ane/query_hurro_urartian_glossary.py deduplicates dcclt/signlists mirrors by default (--all-projects shows both).",
+    "by_lang": {
+      "xhu": 275,
+      "xur": 602,
+      "xur-944": 5,
+      "xur-946": 147
+    },
+    "by_project": {
+      "aemw/amarna": 9,
+      "aemw/ugarit": 8,
+      "dcclt": 137,
+      "dcclt/signlists": 121,
+      "ecut": 754
+    }
+  },
+  "files": {
+    "hurro_urartian_oracc_glossary.jsonl": {
+      "sha256": "ebf76f45e4c33d0435f1d87e5a436e68f4dd6237ba4a3599b965230553cc6400",
+      "bytes": 577175,
+      "records": 1029
+    }
+  },
+  "works": {
+    "ORACC dcclt & dcclt/signlists": "Digital Corpus of Cuneiform Lexical Texts (Niek Veldhuis, ORACC), CC BY-SA 3.0 / ORACC CC0 JSON.",
+    "ORACC ecut": "Electronic Corpus of Urartian Texts (Birgit Christiansen and Mirjo Salvini, MOCCI LMU, ORACC), CC BY-SA 3.0 / ORACC CC0 JSON.",
+    "ORACC aemw/amarna": "The Amarna Letters (Jacob Lauinger and Tyler Yoder, on electronic transliterations by Shlomo Izre'el, ORACC), CC BY-SA 3.0 / ORACC CC0 JSON.",
+    "ORACC aemw/ugarit": "The AEMW Ugarit Corpus (The AEMW Project, ORACC), CC BY-SA 3.0 / ORACC CC0 JSON."
+  }
+}

@@ -49,11 +49,21 @@ updated: 2026-12-16T21:18:11Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (leg (curved stroke in Douros)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (lyre?), [[wiki/aegean/cretan-hieroglyphic/signs/CH_028|CH_028]] (three-pronged plant / branch).
 
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | alpha: 010-092-028 &gt;&lt; |
+| Words | WI\*-RU\*-U\* |
+| Gloss | copper (wi\*-ru\*-u\*, werû) |
+| Notes | Impressions of one seal on clay nodules from Malia, Quartier Mu (HM 1083–1085, 1088; CHIC 1996, 211); HM 1083 also bears an impression without signs (CMS II, 6, •). ru\*-u\* writes the long final vowel. |
+
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/RO_RU_U\|RO\*-RU\*-U\*]] | `010-092-028` | Tier 0 (UNASSIGNED) | unassigned seal legend on the nodules CHIC_172 from Malia, Quartier Mu |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/WI_RU_U\|WI\*-RU\*-U\*]] | `010-092-028` | Tier 1 (SPECULATIVE) | copper |
 
 ## Apparatus
 

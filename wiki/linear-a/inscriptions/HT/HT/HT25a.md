@@ -74,18 +74,18 @@ Unicode (Linear A block):
 
 **SPECULATIVE**, incomplete (status: incomplete).
 
-> \[…\] 1; Dīnāyu; Runni 1; ʾŪr-lēwī 1; Dīnāyu 1; She-of-the-Lion 1; Tuqnu the flautist 1; the Levite, the farmer 1; PA 1.
+> \[…\] 1; Dīnāyu; Runni 1 and Levi 1; Dīnāyu 1; She-of-the-Lion 1; Tuqnu the flautist 1; the Levite, the farmer 1; PA 1.
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
 | [[wiki/linear-a/words/D/DI_NA_U\|DI-NA-U]] | Dīnāyu | personal name, hypocoristic of a √d-y-n name ('Judge') | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/R/RU_NI\|RU-NI]] | Runni | personal name, 'Jubilation', 1; rival 'the crier', Dīnāyu's trade | SPECULATIVE | SPECULATIVE (lexicon) |
-| [[wiki/linear-a/words/U/U_RE_WI\|U-RE-WI]] | ʾūr-lēwī | personal name, 'light of the Levite', 1 | CANDIDATE | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/U/U_RE_WI\|U-RE-WI]] | u-lēwī | and Levi, personal name, 1 | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/D/DI_NA_U\|DI-NA-U]] | Dīnāyu | personal name, 1 | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/A/A_RI_NI_TA\|A-RI-NI-TA]] | ʾarīnīt | She-of-the-Lion (priestess or cult title), 1 | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/T/TU_QE_NU\|TU-QE-NU]] | Tuqnu | personal name, 'good order' | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/Z/ZU_JU_PU2\|ZU-JU-PU₂]] | ṯulpu | the flute-player, Tuqnu's trade, 1; rival Hurrian Tulbiya | CANDIDATE | CANDIDATE (lexicon) |
-| [[wiki/linear-a/words/D/DU_RU_WI\|DU-RU-WI]] | ḏu-luwwī | the Levite (ethnonymic designation) | CANDIDATE | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/D/DU_RU_WI\|DU-RU-WI]] | ḏu-l(e)wī | the Levite (ethnonymic designation) | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/I/I_KI_RA\|I-KI-RA]] | ikkara | farmer, tenant farmer, 1 | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/P/PA\|PA]] |  | single sign with 1 |  | CANDIDATE (lexicon) |
 

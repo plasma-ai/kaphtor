@@ -43,14 +43,14 @@ updated: 2026-12-12T16:14:37Z
 | Language | Citation |
 |---|---|
 | Ugaritic | ảdn (I) 'lord, master; noble father' (DULAT 19–20) |
-| Amorite | ʾadanum 'lord, master' (Gelb 1980, 13); name element aduna (Huffmon 1965, 159) |
+| Amorite | ʾadanum 'lord, master' (Gelb 1980, 13); the name element aduna, which Huffmon (1965, 159) calls unclear, with 'lord' as one of three analyses |
 | Hebrew | ʾādôn 'lord, master' (HALOT 12–13) |
 
 ## Symmetric multi-family rivals
 
 | Family | Assessment |
 |---|---|
-| Hurrian | attani 'father' (Laroche 1980, 62), set beside Ugaritic a-da-nu in the polyglot (Ugaritica V, 233) |
+| Hurrian | attanni 'father' (Laroche 1980, 63), set beside Ugaritic a-da-nu in the polyglot (Ugaritica V, 233) |
 | Egyptian | jdn.w 'deputy' (Wb 1, 154.6–9; Ward, Titles, no. 573) |
 
 ## Linear A parallels

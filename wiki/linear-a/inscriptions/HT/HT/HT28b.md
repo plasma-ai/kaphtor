@@ -71,11 +71,11 @@ Unicode (Linear A block):
 
 **CANDIDATE**, complete (status: complete).
 
-> Fine-flour (account), Ummī-naśiʾ: for the queen/royal establishment—grain 20, honey-oil 5, figs 2, wine 4. Baʿal—figs 6. Yāh—wine 6. Widdinā—honey-oil 3, wine 3¼
+> The consignment, (by) Ummī-naśiʾ: for the queen/royal establishment—grain 20, honey-oil 5, figs 2, wine 4. Baʿal—figs 6. Yāh—wine 6. Widdinā—honey-oil 3, wine 3¼
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
-| [[wiki/linear-a/words/A/A_SI_JA_KA\|A-SI-JA-KA]] | šawīqu | fine flour, semolina (account heading) |  | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/A/A_SI_JA_KA\|A-SI-JA-KA]] | ha-siyāq | the consignment, what is sent (heading) | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/U/U_MI_NA_SI\|U-MI-NA-SI]] | Ummī-naśiʾ | My mother is exalted (sentence name); heading |  | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/S/SA_RA2\|SA-RA₂]] | šarra | queen/princess or royal establishment |  | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/G/GRA\|GRA]] | dagān | grain, cereal |  | PROBABLE (lexicon) |
@@ -88,7 +88,7 @@ Unicode (Linear A block):
 
 ### Notes
 
-Verso of HT28a/b. A-SI-JA-KA and U-MI-NA-SI form the account heading. The principal allocation is assigned to SA-RA₂, read as a royal recipient or establishment rather than 'remainder,' followed by three named sub-recipients: PU-RA₂, JA-HA, and WI-DI-NA. JA-HA is attested on both sides; its proposed relation to Yāh remains SPECULATIVE. HT28a shares the A-SI-JA-KA heading.
+Verso of HT28a/b. A-SI-JA-KA, the consignment, and U-MI-NA-SI, the person responsible, form the heading. The principal allocation is assigned to SA-RA₂, read as a royal recipient or establishment rather than 'remainder,' followed by three named sub-recipients: PU-RA₂, JA-HA, and WI-DI-NA. JA-HA is attested on both sides; its proposed relation to Yāh remains SPECULATIVE. HT28a shares the A-SI-JA-KA heading.
 
 ### Source
 

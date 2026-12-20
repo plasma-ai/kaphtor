@@ -45,8 +45,24 @@ updated: 2026-12-17T16:29:53Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_023|CH_023]] (3-leaved flowering sprig on a sinuous stem), [[wiki/aegean/cretan-hieroglyphic/signs/CH_025|CH_025]] (single upright leafy branch / stalk), [[wiki/aegean/cretan-hieroglyphic/signs/CH_003|CH_003]] (profile human head (VIR = \*151)).
 
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | 023-025-003 |
+| Words | RI\*-TE-MU\* |
+| Gloss | broom (ri\*-te-mu\*, ritemu) |
+| Notes | Three signs incised on the vessel before firing. 003 is doubtful, and the full edition has not appeared. On a pot the word is the contents or the owner's name. |
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/RI_TE_MU\|RI\*-TE-MU\*]] | `023-025-003` | Tier 1 (SPECULATIVE) | broom (plant) |
+
 ## Source
 
-Pomadère 2009, BCH 133, p. 636 Fig. 5; Knappett, Pomadère et al. 2017, BCH 141.2, p. 487 & n. 4; Del Freo 2017, 6; Del Freo 2024, 90; Younger Wayback (preliminary)
+Pomadère 2009, BCH 133, p. 636 Fig. 5; Knappett et al. 2017, BCH 141.2, p. 487 n. 4 (full epigraphic edition forthcoming in BCH)
 
 <!-- END kaphtor:record -->

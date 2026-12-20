@@ -3,7 +3,7 @@ name: wiki/names/semitic/names
 title: "Semitic names"
 desc: "The Semitic names, one page each."
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-14T18:44:49Z
+updated: 2026-12-23T04:19:26Z
 ---
 
 # Semitic names
@@ -112,6 +112,8 @@ updated: 2026-12-14T18:44:49Z
 
 [[wiki/names/semitic/names/A_ZU_RA|A_ZU_RA]]: ʾAṯirat: Athirat (divine name: the Goddess). Semitic, CANDIDATE.
 
+[[wiki/names/semitic/names/A_star325_ZA|A_star325_ZA]]: Ḥaduṯ: personal name, 'New Moon'; a spelling of U-DE-ZA Ḥudeṯ. Semitic, CANDIDATE.
+
 [[wiki/names/semitic/names/DA_DU_MI_NE|DA_DU_MI_NE]]: dādu-Mīnō: Beloved of Minos (theophoric PN). Semitic, SPECULATIVE.
 
 [[wiki/names/semitic/names/DA_I_PI_TA|DA_I_PI_TA]]: Ṭayyibat: Good (f.) (personal name). Semitic, SPECULATIVE.
@@ -178,7 +180,7 @@ updated: 2026-12-14T18:44:49Z
 
 [[wiki/names/semitic/names/DU_PA3_NA|DU_PA3_NA]]: Dubbān: personal name, 'bear' with -ān. Semitic, SPECULATIVE.
 
-[[wiki/names/semitic/names/DU_RU_WI|DU_RU_WI]]: ḏu-luwwī: the Levite (ethnonymic designation). Semitic, CANDIDATE.
+[[wiki/names/semitic/names/DU_RU_WI|DU_RU_WI]]: ḏu-l(e)wī: the Levite (ethnonymic designation). Semitic, CANDIDATE.
 
 [[wiki/names/semitic/names/DU_SU_NI|DU_SU_NI]]: Dišon: personal name, 'antelope'. Semitic, SPECULATIVE.
 
@@ -566,7 +568,7 @@ updated: 2026-12-14T18:44:49Z
 
 [[wiki/names/semitic/names/TE_star301|TE_star301]]: Tēnā: Fig (personal name); a recipient in allocation lists. Semitic, CANDIDATE.
 
-[[wiki/names/semitic/names/TI_MA_RU_WI_TE|TI_MA_RU_WI_TE]]: Tīmar-luwwīt: Timar the Levite (f.), priestess (woman's name and title). Semitic, SPECULATIVE.
+[[wiki/names/semitic/names/TI_MA_RU_WI_TE|TI_MA_RU_WI_TE]]: Tīmar-l(e)wīt: Tamar the Levite (f.) (woman's name and title). Semitic, SPECULATIVE.
 
 [[wiki/names/semitic/names/TI_NI_TA|TI_NI_TA]]: Tinit: Tinit (goddess, = Phoenician Tanit). Semitic, CONFIRMED.
 
@@ -596,13 +598,15 @@ updated: 2026-12-14T18:44:49Z
 
 [[wiki/names/semitic/names/U_QE_TI|U_QE_TI]]: wōqedt: the burning one (f.); name or epithet. Semitic, SPECULATIVE.
 
-[[wiki/names/semitic/names/U_RE_WI|U_RE_WI]]: ʾūr-lēwī: light of the Levite (compound PN). Semitic, CANDIDATE.
+[[wiki/names/semitic/names/U_RE_WI|U_RE_WI]]: u-lēwī: and Levi (personal name). Semitic, SPECULATIVE.
 
 [[wiki/names/semitic/names/U_SU|U_SU]]: ʾUšu: man of Ušu (mainland Tyre)—origin-labeled worker. Semitic, CANDIDATE.
 
 [[wiki/names/semitic/names/U_TA2|U_TA2]]: ʿŪta: personal name, 'Help', heading the fig (NI) entry on HT 103. Semitic, CANDIDATE.
 
 [[wiki/names/semitic/names/U_TA_I_SE|U_TA_I_SE]]: ʿUtay-se: personal name: ʿUtay with the -SE suffix, a recipient of cyperus. Semitic, SPECULATIVE.
+
+[[wiki/names/semitic/names/U_star325_ZA|U_star325_ZA]]: Ḥuduṯ: personal name, 'New Moon'; a spelling of U-DE-ZA Ḥudeṯ. Semitic, CANDIDATE.
 
 [[wiki/names/semitic/names/WA_DI_NI|WA_DI_NI]]: Waḏnī: personal name, as Ugaritic wḏny. Semitic, SPECULATIVE.
 

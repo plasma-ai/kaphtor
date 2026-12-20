@@ -3,7 +3,7 @@ name: wiki/linear-b-names/unanalyzed/names/j
 title: "J"
 desc: "Unanalyzed active intact Linear B names opening with the letter J."
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:44Z
+updated: 2026-12-25T21:45:24Z
 ---
 
 # J
@@ -22,11 +22,7 @@ updated: 2026-12-17T17:41:44Z
 
 [[wiki/linear-b-names/unanalyzed/names/j/ja_sa_no|ja_sa_no]]: Linear B male personal name at Knossos. Unanalyzed; No Greek etymology.
 
-[[wiki/linear-b-names/unanalyzed/names/j/ja_sa_ro|ja_sa_ro]]: Linear B male personal name at Knossos. Unanalyzed; No Greek etymology.
-
 [[wiki/linear-b-names/unanalyzed/names/j/ja_so_ro|ja_so_ro]]: Linear B male personal name at Thebes. Unanalyzed; No Greek etymology.
-
-[[wiki/linear-b-names/unanalyzed/names/j/ja_ti_ri|ja_ti_ri]]: Linear B male personal name at Knossos. Unanalyzed; No Greek etymology.
 
 [[wiki/linear-b-names/unanalyzed/names/j/je_ri_ta_ri_jo|je_ri_ta_ri_jo]]: Linear B male personal name. Unanalyzed; Footnote only.
 

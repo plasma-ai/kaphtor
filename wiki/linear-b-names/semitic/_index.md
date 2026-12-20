@@ -17,10 +17,11 @@ updated: 2026-12-13T14:02:17Z
 <!-- BEGIN kaphtor:summary -->
 | Field | Value |
 |---|---|
-| Active intact names | 2 |
-| Kinds | personal names 2, ethnonyms 2 |
-| Greek certainty | Hedged Greek 2 |
-| Standing | Candidate 1, Speculative 1 |
-| Chief sites | Knossos 1 |
-| With compared forms | 2 |
+| Active intact names | 45 |
+| Kinds | personal names 45, ethnonyms 2 |
+| Greek certainty | No Greek etymology 21, Footnote only 14, Hedged Greek 10 |
+| Standing | Speculative 36, Candidate 9 |
+| Chief sites | Knossos 34, Pylos 10, Mycenae 1 |
+| With compared forms | 45 |
+| With Linear A counterpart | 5 |
 <!-- END kaphtor:summary -->

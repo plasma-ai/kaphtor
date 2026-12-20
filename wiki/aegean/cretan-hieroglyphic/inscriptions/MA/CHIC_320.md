@@ -48,6 +48,22 @@ updated: 2026-12-07T22:45:49Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_041|CH_041]] (fringed rectangular frame with diagonal (textile/banner)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_059|CH_059]] (crooked staff / hook), [[wiki/aegean/cretan-hieroglyphic/signs/CH_025|CH_025]] (single upright leafy branch / stalk).
 
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | a: 041-060-025 &gt;? (CHIC 041-059-025 &gt;?) |
+| Words | TE-TA\*-NU\* |
+| Gloss | Ditānu (te-ta\*-nu\*, PN) |
+| Notes | Cut on the base of a small vase, 5.3 cm across (CHIC 1996, 298), and read leftward from 025; CHIC leaves the direction in doubt. The middle sign has the pointed hook of 060, where CHIC prints 059. The name stands alone on the vase. |
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/TE_TA_NU\|TE-TA\*-NU\*]] | `025-060-041` | Tier 1 (SPECULATIVE) | Ditānu (personal name) |
+
 ## Source
 
 CHIC (Olivier & Godart 1996)

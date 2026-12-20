@@ -59,7 +59,7 @@ updated: 2026-12-12T16:14:37Z
 | Tier | Tier 2 (CANDIDATE) |
 | Focus sequence | a: \]023-032 1 \| 042-056-031 1 |
 | Words | \]RI\*-ṢU\* 1, A-DU-RE 1, \]•-SU-DU 1, WA\*-SI\*-TE\* 1, NA\*-SA-I\* 1, RU\*-TA\* 1, SU-DU-SA-TA\* 1, DU-NA\*-NA\* 12 |
-| Gloss | \]ri\*-ṣu\* 1 \| noble (a-du-re, ʾaddūr) 1 ‖ \]•-su-du 1 \| issue (wa\*-si\*-te\*, wāṣīt) 1 ‖ \]• \[1\] \| chief (na\*-sa-i\*, naśīʾ-) 1 ‖ \]ru\*-ta\* 1 \| the sixth (su-du-sa-ta\*, šudušt-) 1 ‖ vats (du-na\*-na\*) 12 |
+| Gloss | \]ri\*-ṣu\* 1 \| noble (a-du-re, ʾaddūr) 1 ‖ \]•-su-du 1 \| issue (wa\*-si\*-te\*, wāṣīt) 1 ‖ \]• \[1\] \| chief (na\*-sa-i\*, naśīʾ-) 1 ‖ \]ru\*-ta\* 1 \| Šu-Dusadu (su-du-sa-ta\*, PN) 1 ‖ vats (du-na\*-na\*) 12 |
 | Notes | Knossos bar (HM 1297; CHIC 1996, 115). Faces a–d, each broken at the left, keep eight entries of 1; face e has du-na\*-na\* 12. CHIC prints 009 on c and 092 on d in italics, as doubtful; without 009, na\*-sa is the stem of the Myrtos–Pyrgos seal impression. |
 
 ## Lexicon entries attested
@@ -69,7 +69,7 @@ updated: 2026-12-12T16:14:37Z
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/A_DU_RE\|A-DU-RE]] | `042-056-031` | Tier 2 (CANDIDATE) | noble, great (an official title or estate) |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/DU_NA_NA\|DU-NA\*-NA\*]] | `056-070-070` | Tier 1 (SPECULATIVE) | vats (plural of du-na\*, with the bar's count of 12) |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/NA_SA_I\|NA\*-SA-I\*]] | `070-019-009` | Tier 1 (SPECULATIVE) | chief, prince, with a final -i |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/SU_DU_SA_TA\|SU-DU-SA-TA\*]] | `034-056-019-049` | Tier 1 (SPECULATIVE) | sixth (feminine ordinal), an entry counted 1 on the Knossos bar CHIC_061 |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/SU_DU_SA_TA\|SU-DU-SA-TA\*]] | `034-056-019-049` | Tier 1 (SPECULATIVE) | Šu-Dusadu, 'he of Dusadu' (personal name) |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/WA_SI_TE\|WA\*-SI\*-TE\*]] | `037-011-029` | Tier 1 (SPECULATIVE) | outgoing, issue |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/RI_U\|&#93;RI\*-ṢU\*]] | `023-032` | Tier 0 (UNASSIGNED) | unassigned group broken at the left, counted 1 before a-du-re 1 on the Knossos bar CHIC_061 |
 

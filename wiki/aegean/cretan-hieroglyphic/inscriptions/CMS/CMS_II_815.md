@@ -45,6 +45,6 @@ updated: 2026-12-07T22:45:49Z
 
 ## Source
 
-CMS II.8.1, Nr. 15, p. 161
+CMS II.8.1, Nr. 15, p. 161 (KSM P92/SF162); Weingarten in Evely et al., Labyrinth: 177-178 n. 19; Macdonald 2000: 63, Fig. 15
 
 <!-- END kaphtor:record -->

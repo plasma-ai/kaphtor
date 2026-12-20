@@ -21,7 +21,7 @@ updated: 2026-12-17T21:48:24Z
 | Field | Value |
 |---|---|
 | Count | 167 |
-| Layers | Unanalyzed 98, Mycenaean Greek 54, Anatolian 8, Cypriot 3, Semitic 2, Egyptian 1, Aegean 1 |
+| Layers | Unanalyzed 90, Mycenaean Greek 61, Anatolian 8, Cypriot 3, Semitic 2, Egyptian 1, Hurrian 1, Aegean 1 |
 | Chief sites | Pylos 82, Knossos 71, Thebes 15, Mycenae 4, Khania 1 |
 
 ## All ethnonyms
@@ -36,7 +36,7 @@ updated: 2026-12-17T21:48:24Z
 | [[wiki/linear-b-names/unanalyzed/names/a/a3_tu_ti_ja\|a3-tu-ti-ja]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/a/a3_wa_ja\|a3-wa-ja]] | Αἰαίη | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_da_ra_te_ja\|a-da-ra-te-ja]] | Ἀδρήστεια, Αδράτεια, Αδρήτεια | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
-| [[wiki/linear-b-names/unanalyzed/names/a/a_di_ri_jo\|a-di-ri-jo]] | Ἄνδριος, Ἀνδρίων, ἀνδρ | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/a_di_ri_jo\|a-di-ri-jo]] | Andrios (Ἄνδριος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_ke_re_wi_ja\|a-ke-re-wi-ja]] | Ἀκρήεια, Ἀγρήεια | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_ke_re_wi_jo\|a-ke-re-wi-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | MY |
 | [[wiki/linear-b-names/mycenaean-greek/names/a_mi_ni_si_ja\|a-mi-ni-si-ja]] | Greek feminine -iā ethnic of confirmed Cretan Pre-Greek toponym a-mi-ni-so (KN E 777.2) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | KN |
@@ -49,7 +49,7 @@ updated: 2026-12-17T21:48:24Z
 | [[wiki/linear-b-names/unanalyzed/names/a/a_pu2_ka_ne\|a-pu2-ka-ne]] | Αφύγανες | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_pu_ka\|a-pu-ka]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/semitic/names/a_ra_da_jo\|a-ra-da-jo]] | Aradaios (from Levantine Arwad / Arados) | [[wiki/linear-b-names/semitic/_index\|Semitic]] | Hedged Greek | KN |
-| [[wiki/linear-b-names/unanalyzed/names/a/a_ra_o\|a-ra-o]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | TH |
+| [[wiki/linear-b-names/mycenaean-greek/names/a_ra_o\|a-ra-o]] | Alaos (Ἀλαός) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | No Greek etymology | TH |
 | [[wiki/linear-b-names/cypriot/names/a_ra_si_jo\|a-ra-si-jo]] | Alashiyos (from Alašiya / Cyprus) | [[wiki/linear-b-names/cypriot/_index\|Cypriot]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/anatolian/names/a_si_wi_ja\|a-si-wi-ja]] | Aswiā (Lady of Assuwa / Asia) | [[wiki/linear-b-names/anatolian/_index\|Anatolian]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/anatolian/names/a_si_wi_jo\|a-si-wi-jo]] | Aswios (Homeric Ἄσιος, 'man of Assuwa / Asia') | [[wiki/linear-b-names/anatolian/_index\|Anatolian]] | Hedged Greek | MY, PY, KN |
@@ -84,8 +84,8 @@ updated: 2026-12-17T21:48:24Z
 | [[wiki/linear-b-names/unanalyzed/names/k/ka_pa_ra2_de\|ka-pa-ra2-de]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |
 | [[wiki/linear-b-names/unanalyzed/names/k/ka_pa_si_ja\|ka-pa-si-ja]] | Καρπαλία | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/ka_pa_ti_ja\|ka-pa-ti-ja]] | Karpathiā (woman of Karpathos, Κάρπαθος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY, TH |
-| [[wiki/linear-b-names/unanalyzed/names/k/ka_ta_ni_ja\|ka-ta-ni-ja]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN |
-| [[wiki/linear-b-names/unanalyzed/names/k/ka_wi_jo\|ka-wi-jo]] | Σκαῖος, Καλλίας, κύδει | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | TH, PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/ka_ta_ni_ja\|ka-ta-ni-ja]] | Greek feminine ethnic in -iā of ka-ta-no, Kantanos | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Footnote only | KN |
+| [[wiki/linear-b-names/hurrian/names/ka_wi_jo\|ka-wi-jo]] | Kawiya + Greek -os | [[wiki/linear-b-names/hurrian/_index\|Hurrian]] | Hedged Greek | TH, PY |
 | [[wiki/linear-b-names/unanalyzed/names/k/ke_i_ja\|ke-i-ja]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/ke_i_jo\|ke-i-jo]] | Κηλιοί, Κηλιος, κρήνη | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY, TH |
 | [[wiki/linear-b-names/unanalyzed/names/k/ke_ki_de_qe\|ke-ki-de-qe]] | Κελχίδες | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
@@ -120,14 +120,14 @@ updated: 2026-12-17T21:48:24Z
 | [[wiki/linear-b-names/semitic/names/mi_sa_ra_jo\|mi-sa-ra-jo]] | Misraios (&lt; Semitic Miṣr / Miṣrayim 'Egypt' + Greek -aios) | [[wiki/linear-b-names/semitic/_index\|Semitic]] | Hedged Greek |  |
 | [[wiki/linear-b-names/unanalyzed/names/n/na_i_se_wi_jo\|na-i-se-wi-jo]] | ΝαϊσέFιος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/na_u_pi_ri_jo_i\|na-u-pi-ri-jo-i]] | Ναύπλιος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek |  |
-| [[wiki/linear-b-names/unanalyzed/names/o/o_du_ru_wi_jo\|o-du-ru-wi-jo]] | ΟδρύFιος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | KN, TH |
+| [[wiki/linear-b-names/mycenaean-greek/names/o_du_ru_wi_jo\|o-du-ru-wi-jo]] | Greek ethnic in -ios of o-du-ru-we | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | KN, TH |
 | [[wiki/linear-b-names/unanalyzed/names/o/o_ke_u_ri_jo\|o-ke-u-ri-jo]] | Ὡκαλέα, Οἰχαλία, Ὀγχητός | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | TH |
 | [[wiki/linear-b-names/unanalyzed/names/o/o_na_jo\|o-na-jo]] | Ὀναῖος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | KN, PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/o_ru_ma_si_ja_jo\|o-ru-ma-si-ja-jo]] | Ορυμανθία, χώρα, Ὀρυμανουαῖος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/o/o_wi_ti_ni_jo\|o-wi-ti-ni-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
-| [[wiki/linear-b-names/unanalyzed/names/p/pa_da_je_u\|pa-da-je-u]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |
-| [[wiki/linear-b-names/unanalyzed/names/p/pa_da_je_wo\|pa-da-je-wo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |
-| [[wiki/linear-b-names/unanalyzed/names/p/pa_de_we_u\|pa-de-we-u]] | λάχε, λαγχάνω | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/pa_da_je_u\|pa-da-je-u]] | pa-de + Greek -eus | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Footnote only | PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/pa_da_je_wo\|pa-da-je-wo]] | Genitive of pa-da-je-u | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Footnote only | PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/pa_de_we_u\|pa-de-we-u]] | pa-de + Greek -eus, a second spelling of pa-da-je-u | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/pa_i_ti_ja\|pa-i-ti-ja]] |  | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
 | [[wiki/linear-b-names/unanalyzed/names/p/pa_i_ti_jo\|pa-i-ti-jo]] | Φαϊστρος, Φαιστία | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek |  |
 | [[wiki/linear-b-names/unanalyzed/names/p/pa_ki_ja_ni_jo\|pa-ki-ja-ni-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |

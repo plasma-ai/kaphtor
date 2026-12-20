@@ -49,6 +49,22 @@ updated: 2026-12-07T22:45:49Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_013|CH_013]] (bull/calf head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_077|CH_077]] (pomegranate (paired dotted/seeded lobes / twin hanging fruits)).
 
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | alpha: 038-049-013-077 &gt;&lt; |
+| Words | JA-TA\*-RA-RU |
+| Gloss | Yatar-ʾilu, 'ʾIlu is surpassing' (ja-ta\*-ra-ru, PN) |
+| Notes | Impressions of one seal on two clay sealings. CHIC marks the direction open and prints 013 and 077 in italics, as doubtful. The first vowel of ʾilu is unwritten. |
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_TA_RA_RU\|JA-TA\*-RA-RU]] | `038-049-013-077` | Tier 1 (SPECULATIVE) | Yatar-ʾilu, 'ʾIlu is surpassing' (personal name) |
+
 ## Apparatus
 
 Rem.: sur HM 185 α, également notre #176 (et pas d'inscription gravée).; CHIC p. 207 transcribes 038-049-013̣-077̣ &gt;&lt; (013 and 077 dotted/worn on HM 185 & HM 195).

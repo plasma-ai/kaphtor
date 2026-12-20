@@ -23,7 +23,7 @@ Names attested on the Pylos Cn herding and livestock tablets (Nakassis 2013).
 | Names | 212 |
 | Zero-Greek floor (`none`) | 43 (20.3%) |
 | Without body Greek (`none` + footnote) | 88 (41.5%) |
-| Layers | Unanalyzed 162, Mycenaean Greek 39, Aegean 8, Anatolian 2, Cypriot 1 |
+| Layers | Unanalyzed 155, Mycenaean Greek 43, Aegean 8, Anatolian 2, Semitic 2, Cypriot 1, Hurrian 1 |
 
 ## Names in this stratum
 
@@ -59,7 +59,7 @@ Names attested on the Pylos Cn herding and livestock tablets (Nakassis 2013).
 | [[wiki/linear-b-names/aegean/names/a_si_ja_ti_ja\|a-si-ja-ti-ja]] | Pre-Greek Messenian Further Province toponym (variant a-sa-ti-ja, PY Mn 162.8) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Hedged Greek | 14 |
 | [[wiki/linear-b-names/anatolian/names/a_si_wi_jo\|a-si-wi-jo]] | Aswios (Homeric Ἄσιος, 'man of Assuwa / Asia') | [[wiki/linear-b-names/anatolian/_index\|Anatolian]] | Hedged Greek | 5 |
 | [[wiki/linear-b-names/anatolian/names/a_star64_jo\|a-\*64-jo]] | Anatolian ethnic personal name \*Aswios (= a-si-wi-jo &lt; Hittite/W. Anatolian Aššuwa under \*64 = swi) | [[wiki/linear-b-names/anatolian/_index\|Anatolian]] | No Greek etymology | 4 |
-| [[wiki/linear-b-names/unanalyzed/names/a/a_ta_ma_ne_u\|a-ta-ma-ne-u]] | Ἀθαμᾶνες, Αθαμάνας, Αθαμάνες | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 1 |
+| [[wiki/linear-b-names/mycenaean-greek/names/a_ta_ma_ne_u\|a-ta-ma-ne-u]] | Athamāneus (\*Ἀθαμανεύς) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_ta_tu_ro\|a-ta-tu-ro]] | θαλος, λάσιος, ἀντατιλός | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 2 |
 | [[wiki/linear-b-names/mycenaean-greek/names/a_te_re_wi_ja\|a-te-re-wi-ja]] | Atrēwiā (Pylos district derived from Greek Ἀτρεύς &lt; \*n̥-tres-u-; cf. Greek → Anatolian Hittite Attarissiyas) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | 4 |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_we_ke_se_u\|a-we-ke-se-u]] | ἀξω, Αρτεξός, Αόξι | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 4 |
@@ -144,7 +144,7 @@ Names attested on the Pylos Cn herding and livestock tablets (Nakassis 2013).
 | [[wiki/linear-b-names/mycenaean-greek/names/mi_ka_ri_jo\|mi-ka-ri-jo]] | Μικ, Μικάλι, Μικάλιος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | 2 |
 | [[wiki/linear-b-names/mycenaean-greek/names/mo_ri_wo\|mo-ri-wo]] | Μολίων, Μολίξων | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/m/mu_ta_pi\|mu-ta-pi]] | Μυρτών, Μύρτα, μύρτα | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 2 |
-| [[wiki/linear-b-names/unanalyzed/names/m/mu_ti_ri_ko\|mu-ti-ri-ko]] | Μυρτιλίκος, Μυστιλίκος, Μυστρίκος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 1 |
+| [[wiki/linear-b-names/mycenaean-greek/names/mu_ti_ri_ko\|mu-ti-ri-ko]] | Murtiliskos (\*Μυρτιλίσκος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/n/na_ma_ru_ko\|na-ma-ru-ko]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 1 |
 | [[wiki/linear-b-names/mycenaean-greek/names/ne_de_we_e\|ne-de-we-e]] | Νέβρος, Νέδα, Νεβρένι | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | 1 |
 | [[wiki/linear-b-names/mycenaean-greek/names/ne_do_wo_te\|ne-do-wo-te]] | Νέδων | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | 1 |
@@ -186,7 +186,7 @@ Names attested on the Pylos Cn herding and livestock tablets (Nakassis 2013).
 | [[wiki/linear-b-names/unanalyzed/names/p/po_ru_qo_ta\|po-ru-qo-ta]] | Πολυφόντης, Πολυ, Πολυβώτης | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 3 |
 | [[wiki/linear-b-names/unanalyzed/names/p/po_so_pe_re_i\|po-so-pe-re-i]] | προσοφείλω, Ποσ, Προσοπέλω | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/p/po_te_u\|po-te-u]] | Ποντεύς, Ποσθεύς, πέφθω | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 2 |
-| [[wiki/linear-b-names/unanalyzed/names/p/pu_ma_ra_ko\|pu-ma-ra-ko]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 1 |
+| [[wiki/linear-b-names/semitic/names/pu_ma_ra_ko\|pu-ma-ra-ko]] | Pumalakos (Pu-malak- + Greek -os) | [[wiki/linear-b-names/semitic/_index\|Semitic]] | No Greek etymology | 1 |
 | [[wiki/linear-b-names/mycenaean-greek/names/pu_ro\|pu-ro]] | Πύλος, αλακότεια, φύλον | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | 62 |
 | [[wiki/linear-b-names/mycenaean-greek/names/pu_wi_no\|pu-wi-no]] | Πύρρινος, Πυρ, Πύρ | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | 2 |
 | [[wiki/linear-b-names/unanalyzed/names/p/pu_za_ko\|pu-za-ko]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | 1 |
@@ -194,7 +194,7 @@ Names attested on the Pylos Cn herding and livestock tablets (Nakassis 2013).
 | [[wiki/linear-b-names/unanalyzed/names/q/qe_ta_ko\|qe-ta-ko]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | 5 |
 | [[wiki/linear-b-names/unanalyzed/names/q/qi_ri_ta_ko\|qi-ri-ta-ko]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/r/ra_ke_u\|ra-ke-u]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | 1 |
-| [[wiki/linear-b-names/unanalyzed/names/r/ra_ma_jo\|ra-ma-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 3 |
+| [[wiki/linear-b-names/semitic/names/ra_ma_jo\|ra-ma-jo]] | Ramaios (Ramaya + Greek -os) | [[wiki/linear-b-names/semitic/_index\|Semitic]] | No Greek etymology | 3 |
 | [[wiki/linear-b-names/mycenaean-greek/names/ra_mi_ni_jo\|ra-mi-ni-jo]] | Λάμνιος, Λήμνος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | 3 |
 | [[wiki/linear-b-names/mycenaean-greek/names/ra_pa_sa_ko\|ra-pa-sa-ko]] | Λάμψακος, Λάμφα, χος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | 1 |
 | [[wiki/linear-b-names/mycenaean-greek/names/ra_wa_ra_ti_jo\|ra-wa-ra-ti-jo]] | λαυρανθιος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | 6 |
@@ -206,7 +206,7 @@ Names attested on the Pylos Cn herding and livestock tablets (Nakassis 2013).
 | [[wiki/linear-b-names/unanalyzed/names/r/ro_ko\|ro-ko]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/r/ro_u_so\|ro-u-so]] | Λουσολ, Λουσός, Λουσοί | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 13 |
 | [[wiki/linear-b-names/unanalyzed/names/r/ru_we_ta\|ru-we-ta]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | 1 |
-| [[wiki/linear-b-names/unanalyzed/names/s/sa_ni_jo\|sa-ni-jo]] | Σαννίων, Σάννιος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 2 |
+| [[wiki/linear-b-names/mycenaean-greek/names/sa_ni_jo\|sa-ni-jo]] | Sannios or Sanniōn (Σάννιος, Σαννίων) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | 2 |
 | [[wiki/linear-b-names/unanalyzed/names/s/se_no\|se-no]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | 5 |
 | [[wiki/linear-b-names/unanalyzed/names/s/si_jo_wo_te\|si-jo-wo-te]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/s/si_no_u_ro\|si-no-u-ro]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 1 |
@@ -220,8 +220,8 @@ Names attested on the Pylos Cn herding and livestock tablets (Nakassis 2013).
 | [[wiki/linear-b-names/unanalyzed/names/t/to_ro_wi\|to-ro-wi]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | 2 |
 | [[wiki/linear-b-names/unanalyzed/names/t/to_ru_ko_ro\|to-ru-ko-ro]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 1 |
 | [[wiki/linear-b-names/mycenaean-greek/names/to_si_ta\|to-si-ta]] | Θοροττάς, Θεροττής, θάροος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | 1 |
-| [[wiki/linear-b-names/unanalyzed/names/t/tu_ni_jo\|tu-ni-jo]] | Θῦνός, Θύνιος, Θύνος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 3 |
-| [[wiki/linear-b-names/unanalyzed/names/t/tu_ri_ta\|tu-ri-ta]] | Τύλιτας | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 1 |
+| [[wiki/linear-b-names/hurrian/names/tu_ni_jo\|tu-ni-jo]] | Tuniya + Greek -os | [[wiki/linear-b-names/hurrian/_index\|Hurrian]] | Hedged Greek | 3 |
+| [[wiki/linear-b-names/mycenaean-greek/names/tu_ri_ta\|tu-ri-ta]] | Turitās (Τυρίτας) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | 1 |
 | [[wiki/linear-b-names/mycenaean-greek/names/tu_ru_we_u\|tu-ru-we-u]] | Θρύον, Θρυ, εός | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | 2 |
 | [[wiki/linear-b-names/unanalyzed/names/t/tu_ti_je_u\|tu-ti-je-u]] | Θύσταον, Θύτιον | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/u/u_de_wi_ne\|u-de-wi-ne]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 1 |

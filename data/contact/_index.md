@@ -38,9 +38,7 @@ Akkadian slots with open lexica in place of the private build's SEDRA Syriac and
 Bible Akkadian, so their lexemes are not the private ones. The other six (Ugaritic, Geʿez, South Arabian,
 Phoenician, Amorite, the Phoenician names) rest on dictionaries or databases whose terms bar redistribution or allow
 only non-commercial use, so build the index with `--allow-missing`; each absent file is recorded as missing in the
-index's provenance. The statistic runs on root clusters (A17 of
-[the pre-registration](../../docs/shoresh-preregistration.md)), and a lexeme that joins a cluster brings its keys
-into d\*, its language into branch breadth and its gloss into the semantic gate (A18). A missing lexicon therefore
-can move d\*, p and the verdicts: a run on this checkout is not the private configuration the baseline was measured
-on. On the 326 unread words the engine scored when the pre-registration measured them, the two gave the same
-verdicts (its note has the counts).
+index's provenance. Shoresh v2 (`tools/core/shoresh_v2/`, [shoresh-v2-preregistration.md](../../docs/shoresh-v2-preregistration.md))
+compiles every shipped contact lexicon alongside `semitic_roots.json` into its stratified five-family index
+(`root_index_cv.v1.sqlite`), recording exact open-checkout provenance; a build on this open checkout therefore
+differs from private builds that include non-redistributable dictionaries.

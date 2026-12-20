@@ -433,8 +433,7 @@ def written_consonants(registry: dict, conventional: bool = False) -> frozenset[
 
 def spelled(c: str, written: frozenset[str], sub=_sub) -> str | None:
     """How the script spells consonant c: itself if written, else its cheapest substitute under sub, then its
-    shadow class (A9's series rule, root_match_checks.series_consonant). A guttural with no substitute under 1.0
-    goes unwritten (None)."""
+    shadow class. A guttural with no substitute under 1.0 goes unwritten (None)."""
     if c in written:
         return c
     cls = shadow_key((c,))[0]

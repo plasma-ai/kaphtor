@@ -40,7 +40,7 @@ updated: 2026-12-07T02:51:06Z
 
 ### Note
 
-A logogram, the first syllable of šaḫū 'pig'; the pictographic ancestor of AB 58 is a pig or boar (CH 035; Ferrara 2022). Seven standalone occurrences at three sites (KH 4, HT 2, ZA 1), most followed by numerals; HT 115a's fraction (2 ¹⁄₅) marks a measured commodity, meat by weight, not a head count. On KH 11 it stands with VIN, NI, SI and CYP. Akk. šaḫû, a Sumerian loanword: the ḫ is unwritten and šaū contracts to šū. Linear B parted the pig logogram (\*85 SUS₂) from the syllabogram B 58, so AB 58 served both in Linear A. Rival: NWS ḫuzīr (PS 2170 \*ḫV(n)zīr-), Mari names ḫu-zi-ra-nu-um, ḫu-zi-ra-tum 'sow' (GlOS 1, 277).
+A logogram for šaḫū 'pig'. Seven standalone occurrences at three sites (KH 4, HT 2, ZA 1), most followed by numerals; HT 115a's fraction (2 ¹⁄₆) marks a measured commodity, meat by weight, not a head count. On KH 11 it stands with VIN, NI, SI and CYP. Akk. šaḫû, a Sumerian loanword: the ḫ is unwritten and šaū contracts to šū. The sign that pictures a pig is AB 85, AU, from the pig's head CH 017 (Meissner and Salgarella 2024, Table 7.2), and it is the pig logogram SUS on HT 38 and HT 118; AB 58 comes from CH 035, a square spiral or the plan of a building (Soldani 2013, 96). Rival: NWS ḫuzīr (PS 2170 \*ḫV(n)zīr-), Mari names ḫu-zi-ra-nu-um, ḫu-zi-ra-tum 'sow' (GlOS 1, 277).
 
 ### Cognates
 
@@ -55,7 +55,7 @@ A logogram, the first syllable of šaḫū 'pig'; the pictographic ancestor of A
 
 ### Source
 
-di Mino; Ferrara 2022; GlOS 1; CAD; AHw
+di Mino; Meissner and Salgarella 2024; Soldani 2013; GlOS 1; CAD; AHw
 
 ## Attestations
 

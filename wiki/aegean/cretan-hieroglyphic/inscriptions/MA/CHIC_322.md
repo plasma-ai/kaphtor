@@ -46,13 +46,23 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_008|CH_008]] (hand), [[wiki/aegean/cretan-hieroglyphic/signs/CH_068|CH_068]] (feathered double-stem / parallel fronded vertical).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_008|CH_008]] (hand), [[wiki/aegean/cretan-hieroglyphic/signs/CH_068|CH_068]] (two parallel branches).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | a: X 096-068 (CHIC: X 008-068) |
+| Words | RI\*-I\* |
+| Gloss | Fragrance (ri\*-i\*, rīḥ) |
+| Notes | CHIC prints the first sign, 008, in italics, as doubtful, and asks 'Ou 096- ?'. It is read as 096, a flower on a stalk. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/I_28B\|I\*-\*28B]] | `008-068` | Tier 0 (UNASSIGNED) | unassigned painted legend of the Malia clay vase CHIC_322 |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/RI_I\|RI\*-I\*]] | `096-068` | Tier 1 (SPECULATIVE) | fragrance, perfume |
 
 ## Apparatus
 

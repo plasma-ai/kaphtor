@@ -3,7 +3,7 @@ name: wiki/linear-b-names/aegean/names
 title: "Aegean names"
 desc: "Active intact Aegean Linear B names, one page each."
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-26T04:17:13Z
 ---
 
 # Aegean names
@@ -37,6 +37,8 @@ updated: 2026-12-17T21:48:24Z
 [[wiki/linear-b-names/aegean/names/a_pa_sa_ki_jo|a_pa_sa_ki_jo]]: Linear B male personal name: Pre-Greek personal name *Ἀψάκιος. Aegean, Candidate.
 
 [[wiki/linear-b-names/aegean/names/a_pa_ta_wa|a_pa_ta_wa]]: Linear B place name at Knossos: *Aptarwa. Aegean, Probable.
+
+[[wiki/linear-b-names/aegean/names/a_qi_ro|a_qi_ro]]: Linear B male personal name at Knossos: The same name as a-qi-ru, with -o for -u. Aegean, Candidate.
 
 [[wiki/linear-b-names/aegean/names/a_qi_ru|a_qi_ru]]: Linear B male personal name at Knossos: Knossian Pre-Hellenic -u/-o doublet with a-qi-ro. Aegean, Candidate.
 
@@ -96,8 +98,6 @@ updated: 2026-12-17T21:48:24Z
 
 [[wiki/linear-b-names/aegean/names/du_sa_ni|du_sa_ni]]: Linear B female personal name at Knossos: Knossian woman's personal name matching Linear A DU-SU-NI. Aegean, Candidate.
 
-[[wiki/linear-b-names/aegean/names/e_pa_sa_na_ti|e_pa_sa_na_ti]]: Linear B female personal name at Pylos: Pre-Greek woman's name showing e-/i- alternation with…. Aegean, Candidate.
-
 [[wiki/linear-b-names/aegean/names/e_ra|e_ra]]: Linear B place name at Knossos, Pylos and 2 more: Homograph pair:. Aegean, Probable.
 
 [[wiki/linear-b-names/aegean/names/e_ra_de|e_ra_de]]: Linear B place name at Knossos: Greek allative -de of Cretan Pre-Greek toponym e-ra. Aegean, Probable.
@@ -145,6 +145,8 @@ updated: 2026-12-17T21:48:24Z
 [[wiki/linear-b-names/aegean/names/ka_star56_na_to|ka_star56_na_to]]: Linear B male personal name at Knossos: Minoan -to derivative of ka-*56-no. Aegean, Probable.
 
 [[wiki/linear-b-names/aegean/names/ka_star56_so_ta|ka_star56_so_ta]]: Linear B female personal name at Knossos: Knossian woman's personal name combining Linear A AB56. Aegean, Candidate.
+
+[[wiki/linear-b-names/aegean/names/ka_ta_no|ka_ta_no]]: Linear B male personal name at Pylos, Knossos: Kantanos. Aegean, Candidate.
 
 [[wiki/linear-b-names/aegean/names/ka_ta_ra|ka_ta_ra]]: Linear B place name at Knossos: Western Cretan Pre-Greek toponym Κάτρη / *Κάτραι. Aegean, Probable.
 
@@ -202,6 +204,12 @@ updated: 2026-12-17T21:48:24Z
 
 [[wiki/linear-b-names/aegean/names/ma_na_sa|ma_na_sa]]: Linear B divine name at Pylos: Pre-Hellenic mainland goddess Ma-na-sa. Aegean, Probable.
 
+[[wiki/linear-b-names/aegean/names/ma_ri|ma_ri]]: Linear B place name at Knossos: Cretan place name Mari. Aegean, Candidate.
+
+[[wiki/linear-b-names/aegean/names/ma_sa|ma_sa]]: Linear B place name at Knossos: Cretan place name ma-sa. Aegean, Candidate.
+
+[[wiki/linear-b-names/aegean/names/ma_sa_de|ma_sa_de]]: Linear B place name at Knossos: Cretan toponym ma-sa + Greek allative -de. Aegean, Candidate.
+
 [[wiki/linear-b-names/aegean/names/ma_si_dwo|ma_si_dwo]]: Linear B male personal name at Knossos: Thematized Minoan MN corresponding to Linear A MA-SI-DU. Aegean, Probable.
 
 [[wiki/linear-b-names/aegean/names/ma_so_mo|ma_so_mo]]: Linear B place name at Knossos: Knossian Hand 118 Pre-Greek -mo toponym. Aegean, Probable.
@@ -226,6 +234,8 @@ updated: 2026-12-17T21:48:24Z
 
 [[wiki/linear-b-names/aegean/names/no_sa_ro|no_sa_ro]]: Linear B male personal name at Knossos: Knossian Pre-Greek shepherd name. Aegean, Candidate.
 
+[[wiki/linear-b-names/aegean/names/o_du_ru_we|o_du_ru_we]]: Linear B place name at Knossos: Cretan place name *Odrus. Aegean, Candidate.
+
 [[wiki/linear-b-names/aegean/names/o_du_star56_ro|o_du_star56_ro]]: Linear B male personal name at Pylos: Non-Greek personal name containing Linear A–inherited sign *56. Aegean, Candidate.
 
 [[wiki/linear-b-names/aegean/names/o_ro_qa|o_ro_qa]]: Linear B male personal name at Knossos: Knossian Pre-Greek personal name. Aegean, Candidate.
@@ -241,6 +251,8 @@ updated: 2026-12-17T21:48:24Z
 [[wiki/linear-b-names/aegean/names/pa_i_to|pa_i_to]]: Linear B place name at Knossos: Phaistos. Aegean, Confirmed.
 
 [[wiki/linear-b-names/aegean/names/pa_ja_so|pa_ja_so]]: Linear B male personal name at Knossos: Knossian Pre-Greek -σσος shepherd name sharing pa-ja- with…. Aegean, Candidate.
+
+[[wiki/linear-b-names/aegean/names/pa_ra_ti_jo|pa_ra_ti_jo]]: Linear B male personal name at Knossos: Phalanthios. Aegean, Candidate.
 
 [[wiki/linear-b-names/aegean/names/pa_ra_to|pa_ra_to]]: Linear B male personal name at Knossos: Phālanthos. Aegean, Probable.
 
@@ -321,6 +333,8 @@ updated: 2026-12-17T21:48:24Z
 [[wiki/linear-b-names/aegean/names/ru_star56_ra_so|ru_star56_ra_so]]: Linear B male personal name at Knossos: Knossian Pre-Greek -σσος shepherd name containing Linear…. Aegean, Probable.
 
 [[wiki/linear-b-names/aegean/names/ru_star83_o|ru_star83_o]]: Linear B male personal name at Pylos: Non-Greek personal name containing undeciphered sign *83. Aegean, Candidate.
+
+[[wiki/linear-b-names/aegean/names/sa_me_ti_jo|sa_me_ti_jo]]: Linear B male personal name at Knossos: Saminthios. Aegean, Speculative.
 
 [[wiki/linear-b-names/aegean/names/sa_na_to_de|sa_na_to_de]]: Linear B place name at Knossos: Cretan Pre-Greek sanctuary toponym with Greek allative -de. Aegean, Candidate.
 
@@ -425,6 +439,8 @@ updated: 2026-12-17T21:48:24Z
 [[wiki/linear-b-names/aegean/names/tu_star49_mi|tu_star49_mi]]: Linear B female personal name at Knossos: Knossian woman's personal name combining Linear A AB49 with…. Aegean, Candidate.
 
 [[wiki/linear-b-names/aegean/names/tu_star56_da_ro|tu_star56_da_ro]]: Linear B male personal name at Knossos: Knossian Pre-Greek -da-ro shepherd name with AB56 pairing…. Aegean, Probable.
+
+[[wiki/linear-b-names/aegean/names/u_du_ru_wo|u_du_ru_wo]]: Linear B place name at Knossos: Genitive of the Cretan place name o-du-ru-we, with u- for o-. Aegean, Candidate.
 
 [[wiki/linear-b-names/aegean/names/u_qa_mo|u_qa_mo]]: Linear B place name at Knossos: Cretan district toponym built on qa-mo with Pre-Greek prefix u-. Aegean, Probable.
 

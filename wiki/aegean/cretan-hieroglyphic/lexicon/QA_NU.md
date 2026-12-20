@@ -57,6 +57,6 @@ updated: 2026-12-13T14:34:21Z
 
 ## Notes
 
-Face β of the blackish-brown steatite three-sided prism CHIC_246 from Kritsa, its direction open; face α has 044-005 (AM AE.1771; CHIC 1996, 255). The Lakonia prism CHIC_268 has qa\*-na\* beside 044-005; Linear A attests QA-NU-MA 'reeds' (HT 116a, KH 88). Read the other way, the face gives nu\*-qa\*. Rival: √q-n-y 'to acquire; to create, forge; to procreate' (DULAT 696).
+Face β of the blackish-brown steatite three-sided prism CHIC_246 from Kritsa, its direction open; face α has 044-005 (AM AE.1771; CHIC 1996, 255). The Lakonia prism CHIC_268 has qa\*-na\* beside 044-005; Linear A has QA-NU-MA 'reeds' (HT 116a, KH 88). Read the other way, the face gives nu\*-qa\*. Rival: √q-n-y 'to acquire; to create, forge; to procreate' (DULAT 696).
 
 <!-- END kaphtor:record -->

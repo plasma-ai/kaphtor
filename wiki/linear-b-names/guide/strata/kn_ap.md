@@ -23,7 +23,7 @@ Women's names on the Knossos Ap textile personnel tablets (Baumbach 1983; Firth 
 | Names | 60 |
 | Zero-Greek floor (`none`) | 30 (50.0%) |
 | Without body Greek (`none` + footnote) | 47 (78.3%) |
-| Layers | Unanalyzed 37, Aegean 13, Mycenaean Greek 9, Anatolian 1 |
+| Layers | Unanalyzed 35, Aegean 13, Mycenaean Greek 9, Semitic 2, Anatolian 1 |
 
 ## Names in this stratum
 
@@ -42,7 +42,7 @@ Women's names on the Knossos Ap textile personnel tablets (Baumbach 1983; Firth 
 | [[wiki/linear-b-names/mycenaean-greek/names/e_ra_ja\|e-ra-ja]] | Greek feminine -iā ethnic of Cretan Pre-Greek toponym e-ra (KN Ap 639.5, Lc 528.B) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Footnote only | 5 |
 | [[wiki/linear-b-names/mycenaean-greek/names/e_ti_wa_ja\|e-ti-wa-ja]] | Greek feminine -iā ethnic/woman's name derived from Cretan e-ti-wa (cf. e-ti-wa-ja-qe) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Footnote only | 1 |
 | [[wiki/linear-b-names/aegean/names/i_du\|i-du]] | Pre-Greek/Minoan feminine -u stem anthroponym (KN Ap 639.7) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | 1 |
-| [[wiki/linear-b-names/unanalyzed/names/i/i_ta_ja\|i-ta-ja]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | 2 |
+| [[wiki/linear-b-names/semitic/names/i_ta_ja\|i-ta-ja]] | ʾIttaya | [[wiki/linear-b-names/semitic/_index\|Semitic]] | Footnote only | 2 |
 | [[wiki/linear-b-names/unanalyzed/names/i/i_ta_mo\|i-ta-mo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/i/i_ta_no\|i-ta-no]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 2 |
 | [[wiki/linear-b-names/unanalyzed/names/k/ka_ma\|ka-ma]] | Κοιμάν, Κρήτες, Χάρμας | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 12 |
@@ -67,7 +67,7 @@ Women's names on the Knossos Ap textile personnel tablets (Baumbach 1983; Firth 
 | [[wiki/linear-b-names/mycenaean-greek/names/qa_mi_ja\|qa-mi-ja]] | Greek feminine -iā ethnic of Cretan toponym qa-mo (paired with masc. qa-mi-jo) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | No Greek etymology | 4 |
 | [[wiki/linear-b-names/aegean/names/ri_jo_no\|ri-jo-no]] | Major central Cretan Pre-Greek toponym forming triad with ri-u-no and ri-\*65-no (28 KN occ., Wilson Group II) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | 28 |
 | [[wiki/linear-b-names/unanalyzed/names/r/ru_ta2_no\|ru-ta2-no]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | 1 |
-| [[wiki/linear-b-names/unanalyzed/names/s/sa_ma_ti_ja\|sa-ma-ti-ja]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 1 |
+| [[wiki/linear-b-names/semitic/names/sa_ma_ti_ja\|sa-ma-ti-ja]] | Ṣamidi (Linear A SA-MA-TI) + feminine -ja | [[wiki/linear-b-names/semitic/_index\|Semitic]] | No Greek etymology | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/s/sa_mi\|sa-mi]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 1 |
 | [[wiki/linear-b-names/unanalyzed/names/s/sa_star65\|sa-\*65]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | 1 |
 | [[wiki/linear-b-names/aegean/names/sa_ti_qi_to\|sa-ti-qi-to]] | Knossian Pre-Greek feminine -to (/-ō/) personal name on Hand 103's Ap(1) 639B.9 (DAMOS 582, dotted sa-ti-q̣ị-ṭọ) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | 1 |

@@ -666,12 +666,14 @@ class TestSoundLaws:
         assert rm.alignment(("k", "k"), ("k",)) == [(0, None), (1, 0)]      # not [(0, 0), (1, None)]
 
     def test_spelled_is_the_a9_series_rule(self):
-        from tools.linear_a.validation.root_match_checks import series_consonant
-        series = {c: {} for c in WRITTEN}
+        from tools.core.root_index import shadow_key
         for c in ALPHABET + ["ḏ", "ẓ", "ś", "ġ", "f"]:
-            want = series_consonant(c, series)
-            if c in rm.GUTTURAL_PHONEMES and rm._sub(c, want) >= 1.0:
-                want = None                                              # unwritten: a bare vowel sign
+            if c in WRITTEN:
+                want = c
+            else:
+                cls = shadow_key((c,))[0]
+                best = min(WRITTEN, key=lambda w: (rm._sub(c, w), shadow_key((w,))[0] != cls, w))
+                want = None if c in rm.GUTTURAL_PHONEMES and rm._sub(c, best) >= 1.0 else best
             assert rm.spelled(c, WRITTEN) == want, c
         assert rm.spelled("ḫ", WRITTEN) == "k" and rm.spelled("ḥ", WRITTEN) is None
 

@@ -59,6 +59,6 @@ updated: 2026-12-12T16:14:37Z
 
 ## Notes
 
-Face α of the green jasper prism CHIC_304, read leftward, with a non-script motif after it (CHIC 1996, 283); the other faces read \[036\]-ra, si\*-ro\* šīr 'singer' and \[076\]-ra-re.
+Face α of the green jasper prism CHIC_304, read leftward, with a non-script motif after it (CHIC 1996, 283); the other faces read pe\*-ra, si\*-wi\* zīw 'glow' and ze\*-ra-re 'Seed of El'.
 
 <!-- END kaphtor:record -->

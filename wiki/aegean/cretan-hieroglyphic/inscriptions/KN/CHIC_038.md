@@ -56,7 +56,7 @@ updated: 2026-12-10T16:50:26Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | a: 019-077-029 \| b: 057-013-049 X 057-069-070 110 |
 | Words | SA-RU-TE\*, DA\*-RA-TA\*, DA\*-KE\*-NA\* 110 |
-| Gloss | a: sa-ru-te\* ('kingship, royal status', šarrūt-) \| b: da\*-ra-ta\* ('bran, chaff', drt) · grain (da\*-ke\*-na\*, dagān) 110 |
+| Gloss | a: sa-ru-te\* ('queenship, royal status', šarrūt-) \| b: da\*-ra-ta\* ('bran, chaff', drt) · grain (da\*-ke\*-na\*, dagān) 110 |
 | Notes | Knossos medallion (HM 1276; CHIC 1996, 91), with "b 11 moins vraisemblable (cf. #039)". |
 
 ## Lexicon entries attested
@@ -65,7 +65,7 @@ updated: 2026-12-10T16:50:26Z
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_RA_TA\|DA\*-RA-TA\*]] | `057-013-049` | Tier 1 (SPECULATIVE) | bran, chaff (a counted commodity on Knossos accounts) |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_KE_NA\|DA\*-KE\*-NA\*]] | `057-069-070` | Tier 1 (SPECULATIVE) | grain |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/SA_RU_TE\|SA-RU-TE\*]] | `019-077-029` | Tier 1 (SPECULATIVE) | kingship, royal status |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/SA_RU_TE\|SA-RU-TE\*]] | `019-077-029` | Tier 1 (SPECULATIVE) | queenship, royal status |
 
 ## Apparatus
 

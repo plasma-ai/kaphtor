@@ -47,7 +47,23 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_012|CH_012]] (horned bull/ox head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_082|CH_082]] (barred circle / horizontal oval).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_012|CH_012]] (horned bull/ox head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_082|CH_082]] (round, open-topped bowl with one cross-line).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | a: 012-031-082 &gt;&lt; |
+| Words | U\*-RE-NU\* |
+| Gloss | cedar (u\*-re-nu\*, urinu) |
+| Notes | Malia Quartier Mu medallion, face b blank, of the class that holds pi\*-ki-nu\* 'trough, tub' (CHIC_082) and i\*-du-ra 'granary' (CHIC_076). CHIC prints the 031 as doubtful. |
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/U_RE_NU\|U\*-RE-NU\*]] | `012-031-082` | Tier 1 (SPECULATIVE) | cedar |
 
 ## Apparatus
 

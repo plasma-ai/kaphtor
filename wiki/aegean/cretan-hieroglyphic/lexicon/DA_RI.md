@@ -8,7 +8,7 @@ form: "DA*-RI*"
 tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.3
-reading: "dirʿ"
+reading: "darʿi"
 attestations: 2
 status: "SPECULATIVE"
 created: 2026-12-03T00:51:40Z
@@ -30,7 +30,7 @@ updated: 2026-12-10T16:50:26Z
 | Headword | DA\*-RI\* |
 | CH sequence | `057-023` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_057\|CH_057]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_023\|CH_023]]) |
 | Sign-value basis | 057=da SPECULATIVE; 023=ri SPECULATIVE |
-| Proposed reading | dirʿ |
+| Proposed reading | darʿi |
 | Meaning | seed, seed-grain |
 | Root | ḏ-r-ʿ |
 | Proto-Semitic | \*ʒVry/ʾ/ʕ- ~ \*ǯVry/ʾ/ʕ (ID 1815) |
@@ -43,6 +43,8 @@ updated: 2026-12-10T16:50:26Z
 | Language | Citation |
 |---|---|
 | Ugaritic | d/ḏrʕ 'seed, seed-grain, sowing' (DULAT 278) |
+| Soqotri | deri 'seed' (LS 135) |
+| Amorite | da-ra-um /daraʿ-/ 'seed; offspring', Ur III (GlOS 1, 167) |
 | Hebrew | zeraʿ 'seed' (HALOT 282) |
 
 ## Symmetric multi-family rivals
@@ -61,6 +63,6 @@ updated: 2026-12-10T16:50:26Z
 
 ## Notes
 
-Counted 20 on face b of the Knossos bar CHIC_049, over an erasure (CHIC 1996, 101), where face c books su-du 'field' 6400 and sa-mi\*-ta₂\* 1300\[; on face γ of the seal CHIC_243 (CHIC 1996, 247). The medallion CHIC_039 has da\*-ri\*-\[051\] 120 (CHIC 1996, 93). Rival: dr 'circle; association' (DULAT 277).
+Counted 20 on face b of the Knossos bar CHIC_049, over an erasure (CHIC 1996, 101), where face c books su-du 'field' 6400 and sa-mi\*-ta₂\* 1300\[; on face γ of the seal CHIC_243 (CHIC 1996, 247). The medallion CHIC_039 has da\*-ri\*-pa\* 120 (CHIC 1996, 93). darʿi has the vowels of the signs, with the a of Ur III Amorite da-ra-um and Emar za-ar-ḫa (GlOS 1, 167). The d is that of the Amorite form and of Soqotri deri; Ugaritic has the word with d and with ḏ (DULAT 278), as Crete has da\*-ri\* and ze\*-ra. Rival: dr 'circle; association' (DULAT 277).
 
 <!-- END kaphtor:record -->

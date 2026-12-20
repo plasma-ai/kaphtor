@@ -52,7 +52,7 @@ updated: 2026-12-12T16:14:37Z
 | Family | Assessment |
 |---|---|
 | Luwian | zid(i)- 'man' (ACLT s.v.) |
-| Hurrian | šid- 'to curse' (Laroche GLH 234) |
+| Hurrian | šed- 'to curse' (Laroche GLH 221) |
 | Egyptian | Sd 'Sed', a god (Wb 4, 365.10) |
 
 ## Linear A parallels

@@ -1,14 +1,18 @@
 ---
 name: wiki/linear-a/words/V/VIN_plus_SA
 title: "VIN+SA"
-desc: "Unread sign (ligature, component read); 1 occurrence(s)."
-tags: ["linear-a", "word", "unread"]
+desc: "šakār: intoxicating wine (VIN with SA). Lexicon, SPECULATIVE (tier 1)."
+tags: ["linear-a", "word", "tier-1", "beverage", "commodity", "foodstuff", "hapax", "ligature", "logogram"]
 kind: "word"
 form: "VIN+SA"
-datasets: ["unread_signs"]
+datasets: ["lexicon"]
 attestations: ["HT131b"]
+tier: 1
+confidence: "SPECULATIVE"
+confidence_score: 0.3
+reading: "šakār"
 created: 2026-11-12T00:26:03Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-19T00:36:23Z
 ---
 
 # VIN+SA
@@ -21,6 +25,41 @@ updated: 2026-12-07T02:51:06Z
 
 **Signs.** [[wiki/linear-a/signs/logograms/VIN|VIN]] · [[wiki/linear-a/signs/syllabic/SA|SA]]
 
+## Lexicon
+
+**SPECULATIVE**, tier 1 of 4, score 0.30
+
+| Field | Value |
+|---|---|
+| Reading | šakār |
+| Meaning | intoxicating wine (VIN with SA) |
+| Root | š-k-r |
+| Proto-Semitic | \*šakār- (#K0519) |
+| Language layer | Semitic |
+| Tags | beverage, commodity, foodstuff, hapax, ligature, logogram |
+| Semantic field | commodity |
+
+### Note
+
+SA set inside the wine sign (A 589), once, on HT 131b .3 \]OLIV 2 · VIN+SA\[, with PO-TO-KU-RO on .4 (GORILA I 227). Salgarella lists A 589 as a hapax and keeps it apart from A 522, SA written before VIN (2020, 120).
+
+SA writes the first syllable of šakār 'intoxicating drink', as in SA-VIN on HT 114b and ZA 15a: wine of the strong kind.
+
+Weak point: the tablet breaks after the sign, and its amount is lost.
+
+One tablet, at Haghia Triada. See SA-VIN, SA.
+
+### Cognates
+
+| Language | Comparison |
+|---|---|
+| Hebrew | šēkār 'intoxicating drink, beer', usually beside yayin (HALOT 1501) |
+| Akkadian | šikaru '1. beer (made from grain), 2. fermented alcoholic beverage' (CAD Š/2 420) |
+
+### Source
+
+di Mino; GORILA I; Salgarella 2020; HALOT; CAD Š/2
+
 ## Attestations
 
 | Document | Site | Support | Translation |
@@ -31,14 +70,6 @@ updated: 2026-12-07T02:51:06Z
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT131b\|HT131b]] |  | compound logogram: wine + SA qualifier (unresolved; numeral damaged) |  |
-
-## Unread sign
-
-A ligature. Status **component read** (a combined sign with a component the lexicon reads).
-
-The lexicon reads [[wiki/linear-a/words/V/VIN|VIN]], [[wiki/linear-a/words/S/SA|SA]].
-
-HT 131b: GORILA A 589 (VIN+SA), incorporated reversed-order counterpart of cross-site lexicon entry SA-VIN (A 522, HT 114b, ZA 15a).
+| [[wiki/linear-a/inscriptions/HT/HT/HT131b\|HT131b]] | šakār | intoxicating wine (VIN with SA); broken after the sign | SPECULATIVE |
 
 <!-- END kaphtor:record -->

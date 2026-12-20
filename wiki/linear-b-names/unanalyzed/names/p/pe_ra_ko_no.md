@@ -8,7 +8,7 @@ form: "pe-ra-ko-no"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "footnote_only"
-substantive: false
+substantive: true
 sites: ["MY"]
 created: 2026-12-13T14:02:17Z
 updated: 2026-12-13T14:34:21Z
@@ -34,6 +34,12 @@ Male personal name (Footnote only) · `𐀟𐀨𐀒𐀜`.
 | Greek certainty | Footnote only |
 | Greek candidates | Πελαγονία, Πελαγόνος, Πελαγών |
 | Consonantal skeleton | `p-r-k-n` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Semitic, Ugarit | bu-ra-qu-nu | speculative | Kinlaw 1967, 46 s.v. Buraqunu. DULAT s.v. brqn | di Mino | Buraqunu, a Semitic name for Gröndahl. It has u for e, and the word at Mycenae may be an occupation. Rival: Greek \*Pelagonos (Georgiev, in DMic II 102). |
 
 ## Attestations (DAMOS)
 

@@ -2,7 +2,7 @@
 name: wiki/aegean/cretan-hieroglyphic/signs
 desc: "All 129 Cretan Hieroglyphic signs (CH_001–CH_309) with CHIC p. 17 visual labels, G-series PUA codepoints, corpus distributions, and attesting inscriptions."
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-11T20:22:44Z
+updated: 2026-12-25T17:57:01Z
 ---
 
 # wiki/aegean/cretan-hieroglyphic/signs
@@ -27,21 +27,21 @@ updated: 2026-12-11T20:22:44Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_009|CH_009]]: Cretan Hieroglyphic sign CH_009 (mitten), CHIC G-series PUA U+F20EE; 14 corpus occurrences.
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]]: Cretan Hieroglyphic sign CH_010 (leg (curved stroke in Douros)), CHIC G-series PUA U+F20F0; 56 corpus occurrences.
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]]: Cretan Hieroglyphic sign CH_010 (leg (curved stroke in Douros)), CHIC G-series PUA U+F20F0; 55 corpus occurrences.
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_011|CH_011]]: Cretan Hieroglyphic sign CH_011 (frontal horned head), CHIC G-series PUA U+F20F2; 32 corpus occurrences.
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_011|CH_011]]: Cretan Hieroglyphic sign CH_011 (frontal horned head), CHIC G-series PUA U+F20F2; 29 corpus occurrences.
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_012|CH_012]]: Cretan Hieroglyphic sign CH_012 (horned bull/ox head in profile), CHIC G-series PUA U+F20F4; 5 corpus occurrences.
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_013|CH_013]]: Cretan Hieroglyphic sign CH_013 (bull/calf head in profile), CHIC G-series PUA U+F20F6; 37 corpus occurrences.
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_014|CH_014]]: Cretan Hieroglyphic sign CH_014 (bucranium / frontal horned bull head), CHIC G-series PUA U+F20F8; 5 corpus occurrences.
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_014|CH_014]]: Cretan Hieroglyphic sign CH_014 (donkey head), CHIC G-series PUA U+F20F8; 5 corpus occurrences.
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_015|CH_015]]: Cretan Hieroglyphic sign CH_015 (calf / horned animal head in frontal-profile view), CHIC G-series PUA U+F20F9; 1 corpus occurrences.
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_016|CH_016]]: Cretan Hieroglyphic sign CH_016 (long-horned goat / agrimi head in profile), CHIC G-series PUA U+F20FA; 27 corpus occurrences.
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_017|CH_017]]: Cretan Hieroglyphic sign CH_017 (animal head in profile), CHIC G-series PUA U+F20FC; 6 corpus occurrences.
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_017|CH_017]]: Cretan Hieroglyphic sign CH_017 (pig's head), CHIC G-series PUA U+F20FC; 6 corpus occurrences.
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_018|CH_018]]: Cretan Hieroglyphic sign CH_018 (canid or feline head with protruding tongue), CHIC G-series PUA U+F20FE; 14 corpus occurrences.
 
@@ -51,7 +51,7 @@ updated: 2026-12-11T20:22:44Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_021|CH_021]]: Cretan Hieroglyphic sign CH_021 (winged insect / moth with triangular wings), CHIC G-series PUA U+F2104; 5 corpus occurrences.
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_022|CH_022]]: Cretan Hieroglyphic sign CH_022 (horned insect/spider-like pictogram), CHIC G-series PUA U+F2106; 1 corpus occurrences.
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_022|CH_022]]: Cretan Hieroglyphic sign CH_022 (horned insect (locust)), CHIC G-series PUA U+F2106; 1 corpus occurrences.
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_023|CH_023]]: Cretan Hieroglyphic sign CH_023 (3-leaved flowering sprig on a sinuous stem), CHIC G-series PUA U+F2107; 16 corpus occurrences.
 
@@ -73,13 +73,13 @@ updated: 2026-12-11T20:22:44Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_032|CH_032]]: Cretan Hieroglyphic sign CH_032 (trefoil / floral bud on stem), CHIC G-series PUA U+F2115; 9 corpus occurrences.
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_033|CH_033]]: Cretan Hieroglyphic sign CH_033 (pinwheel / spiral cross (swastika)), CHIC G-series PUA U+F2116; 8 corpus occurrences.
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_033|CH_033]]: Cretan Hieroglyphic sign CH_033 (pinwheel / spiral cross (swastika)), CHIC G-series PUA U+F2116; 6 corpus occurrences.
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]]: Cretan Hieroglyphic sign CH_034 (twin peaks / mountain), CHIC G-series PUA U+F2118; 45 corpus occurrences.
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]]: Cretan Hieroglyphic sign CH_034 (twin peaks / mountain), CHIC G-series PUA U+F2118; 44 corpus occurrences.
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_035|CH_035]]: Cretan Hieroglyphic sign CH_035 (open rectilinear spiral / square meander), CHIC G-series PUA U+F211A; 3 corpus occurrences.
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_036|CH_036]]: Cretan Hieroglyphic sign CH_036 (gate / portal / arch), CHIC G-series PUA U+F211B; 33 corpus occurrences.
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_036|CH_036]]: Cretan Hieroglyphic sign CH_036 (template / gate), CHIC G-series PUA U+F211B; 33 corpus occurrences.
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_037|CH_037]]: Cretan Hieroglyphic sign CH_037 (peaked / gabled hut or shrine), CHIC G-series PUA U+F211D; 3 corpus occurrences.
 
@@ -87,23 +87,23 @@ updated: 2026-12-11T20:22:44Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_039|CH_039]]: Cretan Hieroglyphic sign CH_039 (tall vertical cross-hatched lattice / stacked-X panel), CHIC G-series PUA U+F2120; 11 corpus occurrences.
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_040|CH_040]]: Cretan Hieroglyphic sign CH_040 (ship), CHIC G-series PUA U+F2122; 20 corpus occurrences.
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_040|CH_040]]: Cretan Hieroglyphic sign CH_040 (ship), CHIC G-series PUA U+F2122; 18 corpus occurrences.
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_041|CH_041]]: Cretan Hieroglyphic sign CH_041 (fringed rectangular frame with diagonal (textile/banner)), CHIC G-series PUA U+F2124; 28 corpus occurrences.
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]]: Cretan Hieroglyphic sign CH_042 (double-axe / labrys), CHIC G-series PUA U+F2126; 81 corpus occurrences.
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]]: Cretan Hieroglyphic sign CH_042 (double-axe / labrys), CHIC G-series PUA U+F2126; 79 corpus occurrences.
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_043|CH_043]]: Cretan Hieroglyphic sign CH_043 (axe-like head on a shaft), CHIC G-series PUA U+F2128; 6 corpus occurrences.
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]]: Cretan Hieroglyphic sign CH_044 (trowel), CHIC G-series PUA U+F212A; 142 corpus occurrences.
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_045|CH_045]]: Cretan Hieroglyphic sign CH_045 (serrated toothed blade / saw), CHIC G-series PUA U+F212C; 6 corpus occurrences.
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_045|CH_045]]: Cretan Hieroglyphic sign CH_045 (serrated toothed blade / saw), CHIC G-series PUA U+F212C; 5 corpus occurrences.
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_046|CH_046]]: Cretan Hieroglyphic sign CH_046 (limb-like outline), CHIC G-series PUA U+F212E; 11 corpus occurrences.
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_047|CH_047]]: Cretan Hieroglyphic sign CH_047 (ring / circular loop with handle), CHIC G-series PUA U+F2130; 24 corpus occurrences.
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_048|CH_048]]: Cretan Hieroglyphic sign CH_048 (cruciform / dagger-like cross), CHIC G-series PUA U+F2132; 1 corpus occurrences.
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_048|CH_048]]: Cretan Hieroglyphic sign CH_048 (bow with an arrow on the string), CHIC G-series PUA U+F2132; 1 corpus occurrences.
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]]: Cretan Hieroglyphic sign CH_049 (arrow-like stem with drooping arms), CHIC G-series PUA U+F2133; 142 corpus occurrences.
 
@@ -117,11 +117,11 @@ updated: 2026-12-11T20:22:44Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_054|CH_054]]: Cretan Hieroglyphic sign CH_054 (two-handled jug), CHIC G-series PUA U+F213D; 23 corpus occurrences.
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_055|CH_055]]: Cretan Hieroglyphic sign CH_055 (horned/winged motif or lyre), CHIC G-series PUA U+F213F; 6 corpus occurrences.
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_055|CH_055]]: Cretan Hieroglyphic sign CH_055 (two-handled pot with a sprig), CHIC G-series PUA U+F213F; 5 corpus occurrences.
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]]: Cretan Hieroglyphic sign CH_056 (flared-neck flask / cylindrical jar), CHIC G-series PUA U+F2140; 70 corpus occurrences.
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]]: Cretan Hieroglyphic sign CH_056 (flared-neck flask / cylindrical jar), CHIC G-series PUA U+F2140; 68 corpus occurrences.
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]]: Cretan Hieroglyphic sign CH_057 (plow / crooked implement), CHIC G-series PUA U+F2142; 47 corpus occurrences.
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]]: Cretan Hieroglyphic sign CH_057 (plow / crooked implement), CHIC G-series PUA U+F2142; 48 corpus occurrences.
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_058|CH_058]]: Cretan Hieroglyphic sign CH_058 (hatched oval / shield or loom-weight), CHIC G-series PUA U+F2144; 5 corpus occurrences.
 
@@ -143,13 +143,13 @@ updated: 2026-12-11T20:22:44Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_067|CH_067]]: Cretan Hieroglyphic sign CH_067 (triple vertical strokes with bar), CHIC G-series PUA U+F2155; 1 corpus occurrences.
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_068|CH_068]]: Cretan Hieroglyphic sign CH_068 (feathered double-stem / parallel fronded vertical), CHIC G-series PUA U+F2156; 12 corpus occurrences.
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_068|CH_068]]: Cretan Hieroglyphic sign CH_068 (two parallel branches), CHIC G-series PUA U+F2156; 12 corpus occurrences.
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_069|CH_069]]: Cretan Hieroglyphic sign CH_069 (doubled zigzag band), CHIC G-series PUA U+F2158; 4 corpus occurrences.
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]]: Cretan Hieroglyphic sign CH_070 (knobbed cross), CHIC G-series PUA U+F215A; 76 corpus occurrences.
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_071|CH_071]]: Cretan Hieroglyphic sign CH_071 (triple wavy vertical lines (water)), CHIC G-series PUA U+F215C; 2 corpus occurrences.
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_071|CH_071]]: Cretan Hieroglyphic sign CH_071 (triple wavy vertical lines (cords)), CHIC G-series PUA U+F215C; 2 corpus occurrences.
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_072|CH_072]]: Cretan Hieroglyphic sign CH_072 (open triangle / wedge (△/▽)), CHIC G-series PUA U+F215D; 9 corpus occurrences.
 
@@ -163,7 +163,7 @@ updated: 2026-12-11T20:22:44Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_077|CH_077]]: Cretan Hieroglyphic sign CH_077 (pomegranate (paired dotted/seeded lobes / twin hanging fruits)), CHIC G-series PUA U+F2163; 21 corpus occurrences.
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_078|CH_078]]: Cretan Hieroglyphic sign CH_078 (looped pin / key), CHIC G-series PUA U+F2165; 4 corpus occurrences.
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_078|CH_078]]: Cretan Hieroglyphic sign CH_078 (flower or bud on a stem / rosette), CHIC G-series PUA U+F2165; 4 corpus occurrences.
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_079|CH_079]]: Cretan Hieroglyphic sign CH_079 (stemmed cross / dagger), CHIC G-series PUA U+F2166; 1 corpus occurrences.
 
@@ -171,9 +171,9 @@ updated: 2026-12-11T20:22:44Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_081|CH_081]]: Cretan Hieroglyphic sign CH_081 (radiate / starred disc), CHIC G-series PUA U+F2168; 1 corpus occurrences.
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_082|CH_082]]: Cretan Hieroglyphic sign CH_082 (barred circle / horizontal oval), CHIC G-series PUA U+F2169; 1 corpus occurrences.
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_082|CH_082]]: Cretan Hieroglyphic sign CH_082 (round, open-topped bowl with one cross-line), CHIC G-series PUA U+F2169; 1 corpus occurrences.
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_083|CH_083]]: Cretan Hieroglyphic sign CH_083 (double-horned / winged motif), CHIC G-series PUA U+F216A; 1 corpus occurrences.
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_083|CH_083]]: Cretan Hieroglyphic sign CH_083 (round, open-topped bowl with two cross-lines), CHIC G-series PUA U+F216A; 1 corpus occurrences.
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_084|CH_084]]: Cretan Hieroglyphic sign CH_084 (stemmed chalice / T-cup), CHIC G-series PUA U+F216B; 1 corpus occurrences.
 
@@ -191,11 +191,11 @@ updated: 2026-12-11T20:22:44Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_091|CH_091]]: Cretan Hieroglyphic sign CH_091 (triple-peaked zigzag / waves), CHIC G-series PUA U+F2172; 1 corpus occurrences.
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]]: Cretan Hieroglyphic sign CH_092 (lyre?), CHIC G-series PUA U+F2173; 41 corpus occurrences.
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]]: Cretan Hieroglyphic sign CH_092 (lyre?), CHIC G-series PUA U+F2173; 40 corpus occurrences.
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_093|CH_093]]: Cretan Hieroglyphic sign CH_093 (tall narrow arch), CHIC G-series PUA U+F2175; 1 corpus occurrences.
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_094|CH_094]]: Cretan Hieroglyphic sign CH_094 (barred arch), CHIC G-series PUA U+F2176; 3 corpus occurrences.
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_094|CH_094]]: Cretan Hieroglyphic sign CH_094 (arched building front), CHIC G-series PUA U+F2176; 3 corpus occurrences.
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_095|CH_095]]: Cretan Hieroglyphic sign CH_095 (hooked curl), CHIC G-series PUA U+F2178; 9 corpus occurrences.
 
@@ -215,7 +215,7 @@ updated: 2026-12-11T20:22:44Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_157|CH_157]]: Cretan Hieroglyphic sign CH_157 (vessel / jar with neck logogram (CHIC *157)), CHIC G-series PUA U+F2183; 2 corpus occurrences.
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_158|CH_158]]: Cretan Hieroglyphic sign CH_158 (saffron / crocus spray logogram (CHIC *158)), CHIC G-series PUA U+F2184; 3 corpus occurrences.
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_158|CH_158]]: Cretan Hieroglyphic sign CH_158 (olive oil logogram, a one-sided sprig (CHIC *158)), CHIC G-series PUA U+F2184; 3 corpus occurrences.
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_159|CH_159]]: Cretan Hieroglyphic sign CH_159 (barley / grain stalk logogram (HORD, CHIC *159)), CHIC G-series PUA U+F2185; 2 corpus occurrences.
 

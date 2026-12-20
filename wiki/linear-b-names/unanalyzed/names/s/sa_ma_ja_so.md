@@ -48,6 +48,7 @@ Di Mino proposes that Mycenaean Greek speakers added -σ(σ)ο- to adapt Semitic
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Hurrian, Alalaḫ VII | ša-ma-ya | weak | KN Dv 5054.B, Wm 8207, DAMOS 1596, 2908. DMic II 276. Draffkorn 1959, 51 apud Monti 2017, 482 s.v. Šamaya. Killen 2024, 1029. DMic II 277 n. 1 | Monti on Šamaya, comparison by di Mino | Hurrian Šamaya, šam=a=ya (Monti 2017, 482). With š as s the first three signs agree. Di Mino takes -so as the Greek adaptation of the name. |
+| Akkadian context, Middle Assyrian | ša-ma-ia | candidate | KAV 125 obv. 5, ORACC P281744 | di Mino | Šamaya at Assur, a second witness to the whole name before -so. Its language is open. |
 | Amorite | SA-MI-IA | control | KN Dv 5054.B, Wm 8207, DAMOS 1596, 2908. DMic II 276. Gelb 1980, AS 21 no. 5454, EBPN 140\*, NAM II/3 pl. XXXIX\* | di Mino | ŚAM-IJA has mi beside ma and no final -so. |
 | Linear B, Knossos | pa-ja-so | control | KN Dc 1203, Dv 8290.B, DAMOS 1109, 2954. Civitillo 2025, 4 n. 13 | di Mino | Compare the ending -ja-so within the Knossian series in -so. A boundary before so in sa-ma-ja-so remains unproved. |
 | Linear A | SA-MA-RO | control | KN Dv 5054.B, Wm 8207, DAMOS 1596, 2908. DMic II 276. HT 88, KI-RO list. Linear A lexicon s.v. SA-MA-RO. Huffmon 1965, 251 | di Mino | SA-MA-RO among six one-unit entries. The proposed root š-m-r depends on RO, absent from sa-ma-ja-so. |

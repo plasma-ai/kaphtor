@@ -57,9 +57,16 @@ updated: 2026-12-10T16:50:26Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | a: 042-066-077-042 270\[ \| b: 061-062-042 890\[ |
-| Words | A, RU-A 270\[, -TA₂\*-\[062\]-A 890\[ |
-| Gloss | a \|\| ru-a 270\[, the double axe 042 set off from ru-a by the divider 066 ‖ -ta₂\*-\[062\]-a 890\[ |
-| Notes | With 066 read as a divider (FMV 2021), face a divides into a \|\| ru-a 270\[. |
+| Words | A-RU-A 270\[, TA₂\*-JE\*-A 890\[ |
+| Gloss | votive offerings (a-ru-a, arua) 270\[ ‖ offerings (ta₂\*-je\*-a, ṯaʿyea) 890\[ |
+| Notes | The divider 066 sets off the axe within the word a-ru-a. Both numbers are broken at the end; on face b CHIC sees a trace of a sign after 890. |
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/TA_JE_A\|TA₂\*-JE\*-A]] | `061-062-042` | Tier 1 (SPECULATIVE) | offering |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_RU_A\|A-RU-A]] | `042-066-077-042` | Tier 1 (SPECULATIVE) | votive offering |
 
 ## Apparatus
 

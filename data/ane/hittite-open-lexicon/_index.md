@@ -25,4 +25,4 @@ uv run --no-sync python tools/ane/query_anatolian_open.py tlhdig watar
 uv run --no-sync python tools/ane/query_anatolian_open.py sturtevant pahhur
 ```
 
-Contains strictly CC BY 4.0 and Public Domain lexical data—zero copyrighted or CC BY-NC-ND dictionary text. Comparative Anatolian reference only; never enters Linear A data or language-identification kernels.
+Contains strictly CC BY 4.0 and Public Domain lexical data—zero copyrighted or CC BY-NC-ND dictionary text. Comparative Anatolian reference only; never enters Linear A data or the frozen baseline kernels (read only as a comparative rival lexicon by `auto_anchors_j.py --six-family` and sensitivity audits).

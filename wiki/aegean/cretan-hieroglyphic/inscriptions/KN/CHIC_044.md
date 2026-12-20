@@ -47,13 +47,24 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (leg (curved stroke in Douros)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_068|CH_068]] (feathered double-stem / parallel fronded vertical), [[wiki/aegean/cretan-hieroglyphic/signs/CH_153|CH_\*153]] (grain / wheat logogram (GRA, CHIC \*153)).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (leg (curved stroke in Douros)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_068|CH_068]] (two parallel branches), [[wiki/aegean/cretan-hieroglyphic/signs/CH_153|CH_\*153]] (grain / wheat logogram (GRA, CHIC \*153)).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | alpha: \]038-010-068 &gt;&lt; \| beta: \*153 200 •\[ |
+| Words | JA-WI\*-I\*, \*153 200 |
+| Gloss | \]Yawiy (ja-wi\*-i\*, PN) \| WHEAT (\*153 GRA) 200 •\[ |
+| Notes | Knossos clay medallion (HM 1282; CHIC 1996, 95). Face α is broken at the left and its direction open; on face β CHIC asks whether the sign at the break is a fraction. The medallion CHIC_043 also counts \*153. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_RO_28B\|JA-RO\*-\*28B]] | `038-010-068` | Tier 0 (UNASSIGNED) | unassigned legend of the Knossos medallion CHIC_044, broken at the left |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_WI_I\|JA-WI\*-I\*]] | `038-010-068` | Tier 1 (SPECULATIVE) | Yawiy, short form of Yawī (personal name) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/153\|\*153]] | `\*153` | Tier 1 (SPECULATIVE) | wheat |
 
 ## Apparatus
 

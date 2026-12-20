@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-a/words/O/OLE_plus_E
 title: "OLE+E"
-desc: "ḥemʾat: ghee (OLE with E). Lexicon, SPECULATIVE (tier 1)."
+desc: "ellu: pure oil (OLE with E). Lexicon, SPECULATIVE (tier 1)."
 tags: ["linear-a", "word", "tier-1", "commodity", "foodstuff", "ligature", "logogram", "oil"]
 kind: "word"
 form: "OLE+E"
@@ -9,10 +9,10 @@ datasets: ["lexicon"]
 attestations: ["HT2", "HT21", "HT50a", "HT58"]
 tier: 1
 confidence: "SPECULATIVE"
-confidence_score: 0.35
-reading: "ḥemʾat"
+confidence_score: 0.3
+reading: "ellu"
 created: 2026-11-12T00:26:03Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-19T00:36:22Z
 ---
 
 # OLE+E
@@ -27,43 +27,43 @@ updated: 2026-12-08T00:04:16Z
 
 ## Lexicon
 
-**SPECULATIVE**, tier 1 of 4, score 0.35
+**SPECULATIVE**, tier 1 of 4, score 0.30
 
 | Field | Value |
 |---|---|
-| Reading | ḥemʾat |
-| Meaning | ghee (OLE with E) |
-| Root | ḥ-m-ʾ |
-| Proto-Semitic | \*ḫimʔ-at- (#2751) |
+| Reading | ellu |
+| Meaning | pure oil (OLE with E) |
+| Root | ḥ-l-l |
+| Proto-Semitic | \*ḥVl- (#1557) |
 | Language layer | Semitic |
 | Tags | commodity, foodstuff, ligature, logogram, oil |
 | Semantic field | commodity |
 
 ### Note
 
-OLE with the syllabogram E fused to it (A 613), on four Haghia Triada tablets, each time the last of the oils and in a small amount: HT 2 .2 OLE+E 3\[ after OLE+U 20 and OLE+A 17, HT 21 .3 OLE+E 3 JE after OLE+U 11, HT 50a .3 OLE+E J after OLE+KI and OLE+MI, HT 58 .3 OLE+E 3 after OLE+U 19 and OLE+MI (Schoep 2002, 119). On HT 21 .3 the fraction E stands after the numeral, apart from the E inside the ligature, and \*304 7 JE follows (GORILA I 39).
+OLE with the syllabogram E fused to it (A 613), on four Haghia Triada tablets, each time the last of the oils and in a small amount: HT 2 .2 OLE+E 3\[ after OLE+U 20 and OLE+A 17, HT 21 .3 OLE+E 3 JE after OLE+U 11, HT 50a .3 OLE+E J after OLE+KI and OLE+MI, HT 58 .3 OLE+E 3 after OLE+U 19 and OLE+MI (Schoep 2002, 119). On HT 21 and HT 50a \*304 follows it. On HT 21 .3 the fraction E stands after the numeral, apart from the E inside the ligature (GORILA I 39).
 
-E reads ḥemʾat 'butter' (see E), and oil of butter is ghee. Akkadian ḫimētu 'ghee' is written Ì.NUN.(NA), with the sign for oil, and in the medical texts it is rubbed over the body like an oil (CAD Ḫ 189). A Middle Euphrates text has Ì.NUN.NA-at, that logogram with the ending of Eblaite ḫi-ma-ad ximʔat 'butter, curd' (GlOS 1, 272), oil-sign and Semitic word together as on OLE+E.
+E writes the e of ellu 'pure oil'. The word list Hh. XXIV has ì = šamnu 'oil', ì.giš = ellu and ì.giš.bár.ag.a = ḫalṣu, an Old Babylonian medical text has ellu set against ḫilšu 'refined oil', and Ludlul has ellu-oil offered with ghee and cereals (KAR 11 r. 13; CAD E 106). HT 2 likewise lists OLE+E beside OLE+A ḫalṣu. Eblaite attests ḥell 'pure' with the same e, and GlOS (1, 237) gives e-am for comparison (ARET 11 145).
 
-Salgarella gives A 613 as 302+E, at HT 21.3 'also on 3 other HT tablets' (2020, 82, 124), the syllabogram e fused with 302 (87). Schoep (2002, 117) places it among the oil ligatures found only in the mixed and specialised formats of Haghia Triada, in a set order headed by A 610, OLE+U, the oil handled in the largest quantities.
+Salgarella gives A 613 as 302+E, the syllabogram e fused with 302 (2020, 82, 87). Schoep (2002, 117) places it among the oil ligatures found only in the mixed and specialised formats of Haghia Triada, in a set order headed by A 610, OLE+U.
 
-Rival: E a note on the commodity's handling or administrative status, with no second substance in the vessel (Schoep 2002, 117).
+Rival: ḥemʾat 'ghee', as E alone reads ḥemʾat 'butter' (see E): Ug. ḫmảt (DULAT 390), Akk. ḫimētu, written Ì.NUN.(NA) with the oil sign (CAD Ḫ 189).
 
-Weak point: E gives one vowel of ḥemʾat, the guttural unwritten, and OLE+E never shares a tablet with E standing alone.
+Weak point: CAD restricts ellu B to sesame oil, and Cretan oil is olive oil.
 
-Four documents, all at Haghia Triada.
+Four documents, all at Haghia Triada. See OLE+A, OLE+TU.
 
 ### Cognates
 
 | Language | Comparison |
 |---|---|
-| Akkadian | ḫimētu 'ghee', wr. Ì.NUN.(NA) (CAD Ḫ 189) |
-| Eblaite | ḫi-ma-ad ximʔat 'butter, curd'; Middle Euphrates Ì.NUN.NA-at (GlOS 1, 272) |
-| Ugaritic | ḫmảt 'butter, curd' (DULAT 390) |
+| Akkadian | ellu B 'sesame oil (of a specific quality)', Hh. XXIV ì.giš = ellu (CAD E 106); ellu 'clean, holy' |
+| Eblaite | ḥell 'pure', cf. e-am, accus. (ARET 11 145; GlOS 1, 237) |
+| Ugaritic | ḥl 'pure, free from cultic duties' (GlOS 1, 237) |
 
 ### Source
 
-di Mino; GORILA I; Salgarella 2020; Schoep 2002; CAD Ḫ; GlOS 1; DULAT
+di Mino; GORILA I; Salgarella 2020; Schoep 2002; CAD E; GlOS 1; CAD Ḫ; DULAT
 
 ## Attestations
 
@@ -78,9 +78,9 @@ di Mino; GORILA I; Salgarella 2020; Schoep 2002; CAD Ḫ; GlOS 1; DULAT
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT2\|HT2]] | ḥemʾat | ghee (OLE with E) | SPECULATIVE |
-| [[wiki/linear-a/inscriptions/HT/HT/HT21\|HT21]] | ḥemʾat | ghee (OLE with E) | SPECULATIVE |
-| [[wiki/linear-a/inscriptions/HT/HT/HT50a\|HT50a]] | ḥemʾat | ghee (OLE with E) | SPECULATIVE |
-| [[wiki/linear-a/inscriptions/HT/HT/HT58\|HT58]] | ḥemʾat | ghee (OLE with E) | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT2\|HT2]] | ellu | pure oil (OLE with E) | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT21\|HT21]] | ellu | pure oil (OLE with E) | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT50a\|HT50a]] | ellu | pure oil (OLE with E) | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT58\|HT58]] | ellu | pure oil (OLE with E) | SPECULATIVE |
 
 <!-- END kaphtor:record -->

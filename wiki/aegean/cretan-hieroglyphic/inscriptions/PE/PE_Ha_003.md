@@ -45,7 +45,7 @@ updated: 2026-12-12T16:14:37Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_039|CH_039]] (tall vertical cross-hatched lattice / stacked-X panel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross), [[wiki/aegean/cretan-hieroglyphic/signs/CH_068|CH_068]] (feathered double-stem / parallel fronded vertical), [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_023|CH_023]] (3-leaved flowering sprig on a sinuous stem), [[wiki/aegean/cretan-hieroglyphic/signs/CH_011|CH_011]] (frontal horned head), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_039|CH_039]] (tall vertical cross-hatched lattice / stacked-X panel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross), [[wiki/aegean/cretan-hieroglyphic/signs/CH_068|CH_068]] (two parallel branches), [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_023|CH_023]] (3-leaved flowering sprig on a sinuous stem), [[wiki/aegean/cretan-hieroglyphic/signs/CH_011|CH_011]] (frontal horned head), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)).
 
 ## Tiered reading / translation
 
@@ -53,8 +53,8 @@ updated: 2026-12-12T16:14:37Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | c: 042-023-011 |
-| Words | DI-NA\*-\*28B, A-RI\*-SI\*, \[•\]-RE-DI?-\[•\] |
-| Gloss | Dīnay (beta: di-na\*-\*28b, matching PE_Hh_016 b1 X 039-070-086 50 and Linear A DI-NA-U) ‖ craftsman (a-ri\*-si\*, ḥāriš) |
+| Words | DI-NA\*-I\*, A-RI\*-SI\*, \[•\]-RE-DI?-\[•\] |
+| Gloss | Dīnay (beta: di-na\*-i\*, matching PE_Hh_016 b1 X 039-070-086 50 and Linear A DI-NA-U) ‖ craftsman (a-ri\*-si\*, ḥāriš) |
 | Notes | Face β matches PE Hh 016 b1 X 039-070-086 50. On face δ 039 is uncertain on a worn area (Tsipopoulou and Hallager 2010, 84). |
 
 ## Lexicon entries attested
@@ -62,7 +62,7 @@ updated: 2026-12-12T16:14:37Z
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/A_RI_SI\|A-RI\*-SI\*]] | `042-023-011` | Tier 1 (SPECULATIVE) | craftsman |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/DI_NA_28B\|DI-NA\*-\*28B]] | `039-070-068` | Tier 1 (SPECULATIVE) | Dīnay (personal name, an account holder) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/DI_NA_I\|DI-NA\*-I\*]] | `039-070-068` | Tier 1 (SPECULATIVE) | Dīnay (personal name, an account holder) |
 
 ## Apparatus
 

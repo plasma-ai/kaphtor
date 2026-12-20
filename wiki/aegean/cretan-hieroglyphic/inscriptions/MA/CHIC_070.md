@@ -48,6 +48,22 @@ updated: 2026-12-07T22:45:49Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]] (twin peaks / mountain), [[wiki/aegean/cretan-hieroglyphic/signs/CH_007|CH_007]] (bent arm), [[wiki/aegean/cretan-hieroglyphic/signs/CH_040|CH_040]] (ship).
 
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | alpha: 042-034-007-040 0 |
+| Words | A-SU-MI\*-MI\* |
+| Gloss | the garlic (a-su-mi\*-mi\*, ha-šūmīm) |
+| Notes | The signs run round the cone in a ring, and the group is read from a, where CHIC begins it. CHIC prints 007 in italics, as doubtful. No numeral follows. |
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_SU_MI_MI\|A-SU-MI\*-MI\*]] | `042-034-007-040` | Tier 1 (SPECULATIVE) | the garlic |
+
 ## Source
 
 CHIC (Olivier & Godart 1996)

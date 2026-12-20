@@ -44,6 +44,7 @@ Male personal name (No Greek etymology) · `𐀳𐀬𐀭`.
 | Mari geographical index | Tursa | control | Charpin and Ziegler 2003, FM V pp. 134, 281 | di Mino (corpus evaluation), on the geographic comparison for the Linear A reading | Tursa near Arrapha and Dur-ubla, a place. No evidence here for ‘shield’ at Knossos. |
 | Akkadian context at Ugarit | {m}tu-li-ia-ša | control | RS 8.333:8,12, ORACC P503271 o 8 and 12. DULAT 858. Compare Mari tu-li-iš, Monti 2017, 306 | di Mino (corpus evaluation), on the syllabic comparison for tlš in DULAT | Beside {m}tu-li-⸢ša⸣ on the same tablet. Neither li nor li-ia agrees with ru. |
 | Phoenician and Punic onomastics | TRŠ | held | Krahmalkov 2000, 499. Benz 1972, 276, 432. Semitic root index 3789 | di Mino (corpus evaluation), on the proposed Tursa reading | Krahmalkov tentatively compares an ethnic. The vowels are unknown. A gloss ‘shield’ for Tursa needs independent evidence. |
+| Hittite context, place name | Te-ru-uš-ša-aš | weak | KUB 26.41 rev. 20, CTH 133 | di Mino | Terušša, compared with the probable place on TH Of 29 only. All three vowels agree. The language of the name is unknown. |
 
 ## Attestations (DAMOS)
 

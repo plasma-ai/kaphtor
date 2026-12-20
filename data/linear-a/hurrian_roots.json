@@ -65,7 +65,7 @@
   "Consonantal_Root": "tt",
   "Category": "nominal_root",
   "Sources": [
-   "Laroche GLH p. 62",
+   "Laroche GLH p. 63",
    "Wegner, Einführung (2007) §4.1",
    "Campbell, Grammar of Hurrian (2007) glossary"
   ]
@@ -76,29 +76,29 @@
   "Consonantal_Root": "nr",
   "Category": "nominal_root",
   "Sources": [
-   "Laroche GLH p. 183",
+   "Richter BGH p. 275",
    "Wegner, Einführung (2007) §4.1",
    "Campbell, Grammar of Hurrian (2007) glossary"
   ]
  },
  {
   "Number": "787",
-  "Hurrian": "šena",
+  "Hurrian": "šeni",
   "Consonantal_Root": "sn",
   "Category": "nominal_root",
   "Sources": [
-   "Laroche GLH p. 229",
+   "Laroche GLH p. 225",
    "Wegner, Einführung (2007) §4.1",
    "Campbell, Grammar of Hurrian (2007) glossary"
   ]
  },
  {
   "Number": "788",
-  "Hurrian": "šala",
+  "Hurrian": "šali",
   "Consonantal_Root": "sl",
   "Category": "nominal_root",
   "Sources": [
-   "Laroche GLH p. 220",
+   "Laroche GLH p. 212",
    "Wegner, Einführung (2007) §4.1",
    "Campbell, Grammar of Hurrian (2007) glossary"
   ]
@@ -111,7 +111,8 @@
   "Sources": [
    "Laroche GLH p. 85",
    "Wegner, Einführung (2007) §4.1",
-   "Campbell, Grammar of Hurrian (2007) glossary"
+   "Campbell, Grammar of Hurrian (2007) glossary",
+   "Richter BGH p. 92"
   ]
  },
  {
@@ -120,7 +121,7 @@
   "Consonantal_Root": "ll",
   "Category": "nominal_root",
   "Sources": [
-   "Laroche GLH p. 36",
+   "Laroche GLH p. 42",
    "Wegner, Einführung (2007) §4.1",
    "Campbell, Grammar of Hurrian (2007) glossary"
   ]
@@ -131,17 +132,17 @@
   "Consonantal_Root": "srr",
   "Category": "nominal_root",
   "Sources": [
-   "Laroche GLH p. 225",
+   "Laroche GLH p. 217",
    "Wegner, Einführung (2007) §4.1"
   ]
  },
  {
   "Number": "793",
-  "Hurrian": "šawala",
+  "Hurrian": "šawali",
   "Consonantal_Root": "swl",
   "Category": "nominal_root",
   "Sources": [
-   "Laroche GLH p. 228",
+   "Laroche GLH p. 221",
    "Wegner, Einführung (2007) §4.2",
    "Campbell, Grammar of Hurrian (2007) glossary"
   ]
@@ -152,7 +153,7 @@
   "Consonantal_Root": "hwr",
   "Category": "nominal_root",
   "Sources": [
-   "Laroche GLH p. 100",
+   "Richter BGH p. 130",
    "Wegner, Einführung (2007) §4.2",
    "Campbell, Grammar of Hurrian (2007) glossary"
   ]
@@ -163,30 +164,19 @@
   "Consonantal_Root": "sy",
   "Category": "nominal_root",
   "Sources": [
-   "Laroche GLH p. 237",
+   "Laroche GLH p. 230",
    "Wegner, Einführung (2007) §4.2",
    "Campbell, Grammar of Hurrian (2007) glossary"
   ]
  },
  {
   "Number": "797",
-  "Hurrian": "paba",
+  "Hurrian": "pabani",
   "Consonantal_Root": "pb",
   "Category": "nominal_root",
   "Sources": [
-   "Laroche GLH p. 192",
+   "Laroche GLH p. 190",
    "Wegner, Einführung (2007) §4.2",
-   "Campbell, Grammar of Hurrian (2007) glossary"
-  ]
- },
- {
-  "Number": "800",
-  "Hurrian": "šeniffu",
-  "Consonantal_Root": "sn",
-  "Category": "nominal_root",
-  "Sources": [
-   "Laroche GLH p. 230",
-   "Wilhelm, The Hurrians (1989) p. 52",
    "Campbell, Grammar of Hurrian (2007) glossary"
   ]
  },
@@ -196,7 +186,7 @@
   "Consonantal_Root": "tw",
   "Category": "nominal_root",
   "Sources": [
-   "Laroche GLH p. 268",
+   "Laroche GLH p. 267",
    "Wegner, Einführung (2007) §4.2",
    "Campbell, Grammar of Hurrian (2007) glossary"
   ]
@@ -207,7 +197,7 @@
   "Consonantal_Root": "hs",
   "Category": "nominal_root",
   "Sources": [
-   "Laroche GLH p. 107",
+   "Richter BGH p. 157",
    "Wegner, Einführung (2007) §4.2"
   ]
  },
@@ -217,17 +207,18 @@
   "Consonantal_Root": "hs",
   "Category": "nominal_root",
   "Sources": [
-   "Laroche GLH p. 99",
-   "Wegner, Einführung (2007) §4.2"
+   "Laroche GLH p. 97",
+   "Wegner, Einführung (2007) §4.2",
+   "Richter BGH p. 140"
   ]
  },
  {
   "Number": "805",
-  "Hurrian": "ḫirbi",
-  "Consonantal_Root": "hrb",
+  "Hurrian": "ḫari",
+  "Consonantal_Root": "hr",
   "Category": "nominal_root",
   "Sources": [
-   "Laroche GLH p. 108",
+   "Laroche GLH p. 94",
    "Wegner, Einführung (2007) §4.2"
   ]
  },
@@ -237,8 +228,7 @@
   "Consonantal_Root": "tbr",
   "Category": "nominal_root",
   "Sources": [
-   "Laroche GLH p. 252",
-   "Richter BGH s.v. tabri"
+   "Richter BGH p. 441"
   ]
  },
  {
@@ -247,19 +237,9 @@
   "Consonantal_Root": "prl",
   "Category": "nominal_root",
   "Sources": [
-   "Laroche GLH p. 207",
+   "Laroche GLH p. 206",
    "Wegner, Einführung (2007) §4.2",
    "Campbell, Grammar of Hurrian (2007) glossary"
-  ]
- },
- {
-  "Number": "808",
-  "Hurrian": "tumni",
-  "Consonantal_Root": "tmn",
-  "Category": "nominal_root",
-  "Sources": [
-   "Laroche GLH p. 274",
-   "Wilhelm, The Hurrians (1989) ch. 4"
   ]
  },
  {
@@ -268,19 +248,20 @@
   "Consonantal_Root": "gr",
   "Category": "nominal_root",
   "Sources": [
-   "Laroche GLH p. 30",
+   "Laroche GLH p. 37",
    "Richter BGH s.v. agri"
   ]
  },
  {
   "Number": "810",
-  "Hurrian": "šidari",
+  "Hurrian": "šidarni",
   "Consonantal_Root": "sdr",
   "Category": "nominal_root",
   "Sources": [
-   "Laroche GLH p. 234",
+   "Laroche GLH p. 229",
    "Richter BGH s.v. šidari",
-   "Song of Release ed. Neu (1996)"
+   "Song of Release ed. Neu (1996)",
+   "ORACC dcclt (dcclt:xhu:x0026129, CC BY-SA 3.0)"
   ]
  },
  {
@@ -289,18 +270,18 @@
   "Consonantal_Root": "krn",
   "Category": "nominal_root",
   "Sources": [
-   "Laroche GLH p. 154",
+   "Richter BGH p. 211",
    "Neu, Das hurritische Epos der Freilassung (1996)",
    "Wilhelm, The Hurrians (1989) p. 83"
   ]
  },
  {
   "Number": "812",
-  "Hurrian": "elḫi",
-  "Consonantal_Root": "lh",
+  "Hurrian": "eḫ(e)li",
+  "Consonantal_Root": "hl",
   "Category": "nominal_root",
   "Sources": [
-   "Laroche GLH p. 76",
+   "Laroche GLH pp. 75–76",
    "Wegner, Einführung (2007) §4.2"
   ]
  },
@@ -310,17 +291,17 @@
   "Consonantal_Root": "ksh",
   "Category": "nominal_root",
   "Sources": [
-   "Laroche GLH p. 160",
+   "Laroche GLH p. 156",
    "Wegner, Einführung (2007) §7"
   ]
  },
  {
   "Number": "814",
-  "Hurrian": "šimige",
+  "Hurrian": "Šimigi",
   "Consonantal_Root": "smg",
   "Category": "nominal_root",
   "Sources": [
-   "Laroche GLH p. 235",
+   "Laroche GLH p. 232",
    "Wegner, Einführung (2007) §7"
   ]
  },
@@ -330,7 +311,7 @@
   "Consonantal_Root": "tn",
   "Category": "verbal_root",
   "Sources": [
-   "Laroche GLH p. 255",
+   "Laroche GLH p. 254",
    "Wegner, Einführung (2007) §5.1",
    "Campbell, Grammar of Hurrian (2007) ch. 4"
   ]
@@ -341,7 +322,7 @@
   "Consonantal_Root": "pl",
   "Category": "verbal_root",
   "Sources": [
-   "Laroche GLH p. 193",
+   "Laroche GLH p. 194",
    "Wegner, Einführung (2007) §5.1",
    "Campbell, Grammar of Hurrian (2007) ch. 4"
   ]
@@ -352,7 +333,7 @@
   "Consonantal_Root": "hs",
   "Category": "verbal_root",
   "Sources": [
-   "Laroche GLH p. 100",
+   "Laroche GLH p. 95",
    "Wegner, Einführung (2007) §5.1",
    "Campbell, Grammar of Hurrian (2007) ch. 4"
   ]
@@ -363,9 +344,10 @@
   "Consonantal_Root": "kl",
   "Category": "verbal_root",
   "Sources": [
-   "Laroche GLH p. 157",
+   "Laroche GLH p. 153",
    "Wegner, Einführung (2007) §5.1",
-   "Campbell, Grammar of Hurrian (2007) ch. 4"
+   "Campbell, Grammar of Hurrian (2007) ch. 4",
+   "Richter BGH p. 218"
   ]
  },
  {
@@ -374,7 +356,7 @@
   "Consonantal_Root": "rb",
   "Category": "verbal_root",
   "Sources": [
-   "Laroche GLH p. 283",
+   "Laroche GLH p. 298",
    "Wegner, Einführung (2007) §5.1"
   ]
  },
@@ -384,7 +366,7 @@
   "Consonantal_Root": "td",
   "Category": "verbal_root",
   "Sources": [
-   "Laroche GLH p. 250",
+   "Laroche GLH p. 248",
    "Wegner, Einführung (2007) §5.1",
    "Campbell, Grammar of Hurrian (2007) ch. 4"
   ]
@@ -395,7 +377,7 @@
   "Consonantal_Root": "ss",
   "Category": "verbal_root",
   "Sources": [
-   "Laroche GLH p. 285",
+   "Richter BGH p. 502",
    "Wegner, Einführung (2007) §5.1, §3.2 (causative tušš-)"
   ]
  },
@@ -405,18 +387,8 @@
   "Consonantal_Root": "ph",
   "Category": "verbal_root",
   "Sources": [
-   "Laroche GLH p. 192",
+   "Richter BGH p. 285",
    "Wegner, Einführung (2007) §3.2, §5.1"
-  ]
- },
- {
-  "Number": "826",
-  "Hurrian": "šukk-",
-  "Consonantal_Root": "sk",
-  "Category": "verbal_root",
-  "Sources": [
-   "Laroche GLH p. 243",
-   "Wegner, Einführung (2007) §5.1"
   ]
  },
  {
@@ -425,29 +397,29 @@
   "Consonantal_Root": "hl",
   "Category": "verbal_root",
   "Sources": [
-   "Laroche GLH p. 93",
+   "Richter BGH p. 119",
    "Wegner, Einführung (2007) §5.1",
    "Neu, Das hurritische Epos der Freilassung (1996)"
   ]
  },
  {
   "Number": "828",
-  "Hurrian": "šid-",
+  "Hurrian": "šed-",
   "Consonantal_Root": "sd",
   "Category": "verbal_root",
   "Sources": [
-   "Laroche GLH p. 234",
+   "Laroche GLH p. 221",
    "Richter BGH s.v. šid-",
    "Neu (1996)"
   ]
  },
  {
   "Number": "829",
-  "Hurrian": "mann-",
+  "Hurrian": "man-",
   "Consonantal_Root": "mn",
   "Category": "verbal_root",
   "Sources": [
-   "Laroche GLH p. 168",
+   "Laroche GLH p. 165",
    "Wegner, Einführung (2007) §5.1",
    "Campbell, Grammar of Hurrian (2007) ch. 4"
   ]
@@ -458,17 +430,18 @@
   "Consonantal_Root": "nh",
   "Category": "verbal_root",
   "Sources": [
-   "Laroche GLH p. 177",
-   "Wegner, Einführung (2007) §5.1"
+   "Laroche GLH pp. 175–176",
+   "Wegner, Einführung (2007) §5.1",
+   "Richter BGH p. 259"
   ]
  },
  {
   "Number": "831",
-  "Hurrian": "ḫab-",
-  "Consonantal_Root": "hb",
+  "Hurrian": "pukl(u)-",
+  "Consonantal_Root": "pkl",
   "Category": "verbal_root",
   "Sources": [
-   "Laroche GLH p. 89",
+   "Laroche GLH p. 204",
    "Wegner, Einführung (2007) §5.1"
   ]
  },
@@ -478,7 +451,7 @@
   "Consonantal_Root": "kld",
   "Category": "verbal_root",
   "Sources": [
-   "Laroche GLH p. 148",
+   "Laroche GLH p. 141",
    "Campbell, Grammar of Hurrian (2007) glossary"
   ]
  },
@@ -488,7 +461,7 @@
   "Consonantal_Root": "tss",
   "Category": "verbal_root",
   "Sources": [
-   "Laroche GLH p. 277",
+   "Richter BGH p. 479",
    "Wegner, Einführung (2007) §3.2 (causative prefix tu-)"
   ]
  },
@@ -498,17 +471,17 @@
   "Consonantal_Root": "fr",
   "Category": "verbal_root",
   "Sources": [
-   "Laroche GLH p. 87",
+   "Laroche GLH p. 298",
    "Richter BGH s.v. pur-/fur-"
   ]
  },
  {
   "Number": "835",
-  "Hurrian": "šurv-/šurb-",
-  "Consonantal_Root": "srb",
+  "Hurrian": "pašš-",
+  "Consonantal_Root": "ps",
   "Category": "verbal_root",
   "Sources": [
-   "Laroche GLH p. 245",
+   "Laroche GLH p. 197",
    "Wegner, Einführung (2007) §5.1",
    "Campbell, Grammar of Hurrian (2007) ch. 4"
   ]
@@ -519,19 +492,9 @@
   "Consonantal_Root": "tl",
   "Category": "verbal_root",
   "Sources": [
-   "Laroche GLH p. 267",
-   "Richter BGH s.v. till-",
+   "Laroche GLH p. 266",
+   "Richter BGH p. 459",
    "Neu, Das hurritische Epos der Freilassung (1996)"
-  ]
- },
- {
-  "Number": "837",
-  "Hurrian": "šūk-",
-  "Consonantal_Root": "sk",
-  "Category": "verbal_root",
-  "Sources": [
-   "Laroche GLH p. 242",
-   "Richter BGH s.v. šūk-"
   ]
  },
  {
@@ -540,18 +503,18 @@
   "Consonantal_Root": "kd",
   "Category": "verbal_root",
   "Sources": [
-   "Laroche GLH p. 140",
+   "Laroche GLH p. 132",
    "Richter BGH s.v. kad-",
    "Campbell, Grammar of Hurrian (2007) glossary"
   ]
  },
  {
   "Number": "839",
-  "Hurrian": "šal-",
-  "Consonantal_Root": "sl",
+  "Hurrian": "šar-",
+  "Consonantal_Root": "sr",
   "Category": "verbal_root",
   "Sources": [
-   "Laroche GLH p. 219",
+   "Laroche GLH p. 215",
    "Wegner, Einführung (2007) §5.1"
   ]
  },
@@ -561,17 +524,18 @@
   "Consonantal_Root": "nh",
   "Category": "verbal_root",
   "Sources": [
-   "Laroche GLH p. 185",
-   "Wegner, Einführung (2007) §5.1"
+   "Laroche GLH p. 187",
+   "Wegner, Einführung (2007) §5.1",
+   "Richter BGH p. 281"
   ]
  },
  {
   "Number": "841",
-  "Hurrian": "turob-",
+  "Hurrian": "tur(u)bi",
   "Consonantal_Root": "trb",
   "Category": "verbal_root",
   "Sources": [
-   "Laroche GLH p. 276",
+   "Laroche GLH p. 274",
    "Wilhelm, The Hurrians (1989)"
   ]
  },
@@ -581,28 +545,8 @@
   "Consonantal_Root": "ng",
   "Category": "verbal_root",
   "Sources": [
-   "Laroche GLH p. 176",
+   "Richter BGH p. 261",
    "Neu, Das hurritische Epos der Freilassung (1996)"
-  ]
- },
- {
-  "Number": "845",
-  "Hurrian": "tiwena",
-  "Consonantal_Root": "twn",
-  "Category": "adjective",
-  "Sources": [
-   "Laroche GLH p. 269",
-   "Wegner, Einführung (2007) §4.3"
-  ]
- },
- {
-  "Number": "847",
-  "Hurrian": "turōže",
-  "Consonantal_Root": "trz",
-  "Category": "adjective",
-  "Sources": [
-   "Laroche GLH p. 276",
-   "Wilhelm, The Hurrians (1989)"
   ]
  },
  {
@@ -617,22 +561,12 @@
  },
  {
   "Number": "849",
-  "Hurrian": "katk-",
+  "Hurrian": "katki",
   "Consonantal_Root": "ktk",
-  "Category": "adjective",
+  "Category": "nominal_root",
   "Sources": [
-   "Laroche GLH p. 147",
-   "Richter BGH s.v. katk-"
-  ]
- },
- {
-  "Number": "850",
-  "Hurrian": "šukko",
-  "Consonantal_Root": "sk",
-  "Category": "adjective",
-  "Sources": [
-   "Laroche GLH p. 243",
-   "Richter BGH s.v. šukk-"
+   "Laroche GLH p. 139",
+   "Richter BGH p. 196"
   ]
  },
  {
@@ -641,18 +575,19 @@
   "Consonantal_Root": "sk",
   "Category": "numeral",
   "Sources": [
-   "Laroche GLH p. 244",
+   "Laroche GLH p. 241",
    "Wegner, Einführung (2007) §4.5",
-   "Wilhelm, The Hurrians (1989) p. 61"
+   "Wilhelm, The Hurrians (1989) p. 61",
+   "Richter BGH p. 406"
   ]
  },
  {
   "Number": "852",
-  "Hurrian": "šin(a)",
+  "Hurrian": "šini",
   "Consonantal_Root": "sn",
   "Category": "numeral",
   "Sources": [
-   "Laroche GLH p. 236",
+   "Laroche GLH p. 234",
    "Wegner, Einführung (2007) §4.5",
    "Wilhelm, The Hurrians (1989) p. 61"
   ]
@@ -663,7 +598,7 @@
   "Consonantal_Root": "kg",
   "Category": "numeral",
   "Sources": [
-   "Laroche GLH p. 151",
+   "Laroche GLH p. 146",
    "Wegner, Einführung (2007) §4.5"
   ]
  },
@@ -673,7 +608,7 @@
   "Consonantal_Root": "tmn",
   "Category": "numeral",
   "Sources": [
-   "Laroche GLH p. 274",
+   "Laroche GLH p. 271",
    "Wegner, Einführung (2007) §4.5"
   ]
  },
@@ -683,7 +618,7 @@
   "Consonantal_Root": "nry",
   "Category": "numeral",
   "Sources": [
-   "Laroche GLH p. 181",
+   "Richter BGH p. 267",
    "Wegner, Einführung (2007) §4.5"
   ]
  },
@@ -693,17 +628,18 @@
   "Consonantal_Root": "sz",
   "Category": "numeral",
   "Sources": [
-   "Laroche GLH p. 232",
-   "Wegner, Einführung (2007) §4.5"
+   "Laroche GLH p. 228",
+   "Wegner, Einführung (2007) §4.5",
+   "Richter BGH p. 397"
   ]
  },
  {
   "Number": "857",
-  "Hurrian": "šindi",
+  "Hurrian": "šinti",
   "Consonantal_Root": "snd",
   "Category": "numeral",
   "Sources": [
-   "Laroche GLH p. 236",
+   "Laroche GLH p. 235",
    "Wegner, Einführung (2007) §4.5"
   ]
  },
@@ -713,7 +649,7 @@
   "Consonantal_Root": "kr",
   "Category": "numeral",
   "Sources": [
-   "Laroche GLH p. 154",
+   "Richter BGH p. 212",
    "Wegner, Einführung (2007) §4.5"
   ]
  },
@@ -724,7 +660,8 @@
   "Category": "numeral",
   "Sources": [
    "Laroche GLH p. 254",
-   "Wegner, Einführung (2007) §4.5"
+   "Wegner, Einführung (2007) §4.5",
+   "Richter BGH p. 436"
   ]
  },
  {
@@ -733,7 +670,7 @@
   "Consonantal_Root": "mn",
   "Category": "numeral",
   "Sources": [
-   "Laroche GLH p. 77",
+   "Laroche GLH p. 79",
    "Wegner, Einführung (2007) §4.5"
   ]
  },
@@ -769,32 +706,22 @@
  },
  {
   "Number": "890",
-  "Hurrian": "ḫiare",
+  "Hurrian": "ḫiyari",
   "Consonantal_Root": "hr",
   "Category": "nominal_root",
   "Sources": [
-   "Laroche GLH p. 106",
+   "Laroche GLH p. 105",
    "Wegner, Einführung (2007) §4.2",
    "Campbell, Grammar of Hurrian (2007) glossary"
   ]
  },
  {
-  "Number": "891",
-  "Hurrian": "ḫaburni",
-  "Consonantal_Root": "hbr",
-  "Category": "nominal_root",
-  "Sources": [
-   "Laroche GLH p. 88",
-   "Richter BGH s.v. ḫaburni"
-  ]
- },
- {
   "Number": "892",
-  "Hurrian": "ḫišaḫre",
-  "Consonantal_Root": "hsr",
+  "Hurrian": "ušḫuni",
+  "Consonantal_Root": "šhn",
   "Category": "nominal_root",
   "Sources": [
-   "Laroche GLH p. 109",
+   "Laroche GLH p. 289",
    "Campbell, Grammar of Hurrian (2007) glossary"
   ]
  },
@@ -804,17 +731,18 @@
   "Consonantal_Root": "rb",
   "Category": "nominal_root",
   "Sources": [
-   "Laroche GLH p. 81",
-   "Wegner, Einführung (2007) §4.2"
+   "Laroche GLH p. 83",
+   "Wegner, Einführung (2007) §4.2",
+   "Richter BGH p. 100"
   ]
  },
  {
   "Number": "894",
-  "Hurrian": "ešše",
+  "Hurrian": "ešši",
   "Consonantal_Root": "ss",
   "Category": "nominal_root",
   "Sources": [
-   "Laroche GLH p. 83",
+   "Laroche GLH p. 85",
    "Wegner, Einführung (2007) §4.2"
   ]
  },
@@ -824,7 +752,7 @@
   "Consonantal_Root": "hrd",
   "Category": "nominal_root",
   "Sources": [
-   "Laroche GLH p. 116",
+   "Laroche GLH p. 114",
    "Wilhelm, The Hurrians (1989) ch. 3"
   ]
  },
@@ -834,38 +762,28 @@
   "Consonantal_Root": "mr",
   "Category": "nominal_root",
   "Sources": [
-   "Laroche GLH p. 170",
-   "Richter BGH s.v. māri"
-  ]
- },
- {
-  "Number": "897",
-  "Hurrian": "pudal",
-  "Consonantal_Root": "pdl",
-  "Category": "nominal_root",
-  "Sources": [
-   "Laroche GLH p. 204",
-   "Wegner, Einführung (2007) §4.2"
+   "Laroche GLH p. 168",
+   "Richter BGH p. 244"
   ]
  },
  {
   "Number": "898",
-  "Hurrian": "ardi",
+  "Hurrian": "arde",
   "Consonantal_Root": "rd",
   "Category": "nominal_root",
   "Sources": [
-   "Laroche GLH p. 53",
+   "Laroche GLH p. 54",
    "Wegner, Einführung (2007) §4.2",
    "Campbell, Grammar of Hurrian (2007) glossary"
   ]
  },
  {
   "Number": "899",
-  "Hurrian": "ḫurwōḫe",
+  "Hurrian": "Ḫurruḫe",
   "Consonantal_Root": "hrw",
   "Category": "nominal_root",
   "Sources": [
-   "Laroche GLH p. 117",
+   "Laroche GLH p. 115",
    "Wilhelm, The Hurrians (1989) ch. 1"
   ]
  },
@@ -875,8 +793,8 @@
   "Consonantal_Root": "kz",
   "Category": "nominal_root",
   "Sources": [
-   "Laroche GLH p. 147",
-   "Richter BGH s.v. kāzi"
+   "Laroche GLH p. 140",
+   "Richter BGH p. 192"
   ]
  },
  {
@@ -885,7 +803,7 @@
   "Consonantal_Root": "zrg",
   "Category": "nominal_root",
   "Sources": [
-   "Laroche GLH p. 299",
+   "Laroche GLH p. 309",
    "Wegner, Einführung (2007) §4.2"
   ]
  },
@@ -896,17 +814,8 @@
   "Category": "nominal_root",
   "Sources": [
    "Laroche GLH p. 262",
-   "Wegner, Einführung (2007) §4.2"
-  ]
- },
- {
-  "Number": "903",
-  "Hurrian": "ḫapše",
-  "Consonantal_Root": "hps",
-  "Category": "nominal_root",
-  "Sources": [
-   "Laroche GLH p. 96",
-   "Richter BGH s.v. ḫapše"
+   "Wegner, Einführung (2007) §4.2",
+   "Richter BGH p. 460"
   ]
  },
  {
@@ -915,7 +824,7 @@
   "Consonantal_Root": "krs",
   "Category": "nominal_root",
   "Sources": [
-   "Laroche GLH p. 145",
+   "Laroche GLH p. 137",
    "Wegner, Einführung (2007) §4.2"
   ]
  },
@@ -925,17 +834,18 @@
   "Consonantal_Root": "hz",
   "Category": "nominal_root",
   "Sources": [
-   "Laroche GLH p. 101",
-   "Wegner, Einführung (2007) §4.2"
+   "Laroche GLH p. 96",
+   "Wegner, Einführung (2007) §4.2",
+   "Richter BGH p. 137"
   ]
  },
  {
   "Number": "906",
-  "Hurrian": "tānōšše",
+  "Hurrian": "tan-",
   "Consonantal_Root": "tn",
   "Category": "nominal_root",
   "Sources": [
-   "Laroche GLH p. 255",
+   "Laroche GLH p. 254",
    "Wegner, Einführung (2007) §4.4 (verbal noun formation)"
   ]
  },
@@ -945,29 +855,18 @@
   "Consonantal_Root": "kld",
   "Category": "nominal_root",
   "Sources": [
-   "Laroche GLH p. 148",
+   "Laroche GLH p. 141",
    "Wegner, Einführung (2007) §4.4",
    "Campbell, Grammar of Hurrian (2007) glossary"
   ]
  },
  {
-  "Number": "908",
-  "Hurrian": "olḫi",
-  "Consonantal_Root": "lh",
-  "Category": "adjective",
-  "Sources": [
-   "Laroche GLH p. 190",
-   "Richter BGH s.v. olḫi"
-  ]
- },
- {
   "Number": "909",
-  "Hurrian": "tide/tite",
+  "Hurrian": "tid-",
   "Consonantal_Root": "td",
-  "Category": "adjective",
+  "Category": "verbal_root",
   "Sources": [
-   "Laroche GLH p. 266",
-   "Richter BGH s.v. tide"
+   "Richter BGH p. 464"
   ]
  },
  {
@@ -976,7 +875,7 @@
   "Consonantal_Root": "rn",
   "Category": "nominal_root",
   "Sources": [
-   "Laroche GLH p. 54",
+   "Laroche GLH p. 55",
    "Wegner, Einführung (2007) §4.2",
    "Campbell, Grammar of Hurrian (2007) glossary"
   ]
@@ -987,18 +886,8 @@
   "Consonantal_Root": "sr",
   "Category": "nominal_root",
   "Sources": [
-   "Laroche GLH p. 245",
-   "Richter BGH s.v. šūri"
-  ]
- },
- {
-  "Number": "912",
-  "Hurrian": "ḫurāde",
-  "Consonantal_Root": "hrd",
-  "Category": "nominal_root",
-  "Sources": [
-   "Laroche GLH p. 116",
-   "Richter BGH s.v. ḫurāde"
+   "Laroche GLH p. 244",
+   "Richter BGH p. 419"
   ]
  },
  {
@@ -1007,8 +896,8 @@
   "Consonantal_Root": "kl",
   "Category": "nominal_root",
   "Sources": [
-   "Laroche GLH p. 148",
-   "Richter BGH s.v. kelli"
+   "Laroche GLH p. 147",
+   "Richter BGH p. 202"
   ]
  },
  {
@@ -1017,29 +906,9 @@
   "Consonantal_Root": "nhr",
   "Category": "nominal_root",
   "Sources": [
-   "Laroche GLH p. 183",
+   "Laroche GLH p. 182",
    "Wilhelm, The Hurrians (1989) p. 54",
    "Campbell, Grammar of Hurrian (2007) glossary"
-  ]
- },
- {
-  "Number": "916",
-  "Hurrian": "maḫri",
-  "Consonantal_Root": "mhr",
-  "Category": "nominal_root",
-  "Sources": [
-   "Laroche GLH p. 167",
-   "Richter BGH s.v. maḫri"
-  ]
- },
- {
-  "Number": "917",
-  "Hurrian": "pūrli",
-  "Consonantal_Root": "prl",
-  "Category": "nominal_root",
-  "Sources": [
-   "Laroche GLH p. 207",
-   "Richter BGH s.v. pūrli"
   ]
  },
  {
@@ -1048,8 +917,8 @@
   "Consonantal_Root": "lm",
   "Category": "nominal_root",
   "Sources": [
-   "Laroche GLH p. 190",
-   "Richter BGH s.v. olmi"
+   "Laroche GLH p. 280",
+   "Richter BGH p. 485"
   ]
  },
  {
@@ -1058,8 +927,7 @@
   "Consonantal_Root": "tp",
   "Category": "verbal_root",
   "Sources": [
-   "Laroche GLH p. 275",
-   "Richter BGH s.v. tupp-"
+   "Richter BGH p. 471"
   ]
  },
  {
@@ -1068,8 +936,9 @@
   "Consonantal_Root": "th",
   "Category": "verbal_root",
   "Sources": [
-   "Laroche GLH p. 259",
-   "Wegner, Einführung (2007) §5.1"
+   "Laroche GLH p. 261",
+   "Wegner, Einführung (2007) §5.1",
+   "Richter BGH p. 457"
   ]
  },
  {
@@ -1078,18 +947,18 @@
   "Consonantal_Root": "st",
   "Category": "verbal_root",
   "Sources": [
-   "Laroche GLH p. 59",
-   "Richter BGH s.v. ašt-"
+   "Richter BGH p. 58"
   ]
  },
  {
   "Number": "922",
-  "Hurrian": "keb-",
+  "Hurrian": "ki(b)-",
   "Consonantal_Root": "kb",
   "Category": "verbal_root",
   "Sources": [
-   "Laroche GLH p. 147",
-   "Wegner, Einführung (2007) §5.1"
+   "Laroche GLH p. 145",
+   "Wegner, Einführung (2007) §5.1",
+   "Richter BGH p. 199"
   ]
  },
  {
@@ -1098,18 +967,8 @@
   "Consonantal_Root": "nl",
   "Category": "verbal_root",
   "Sources": [
-   "Laroche GLH p. 178",
-   "Richter BGH s.v. nāl-"
-  ]
- },
- {
-  "Number": "924",
-  "Hurrian": "nūb-",
-  "Consonantal_Root": "nb",
-  "Category": "verbal_root",
-  "Sources": [
-   "Laroche GLH p. 185",
-   "Richter BGH s.v. nūb-"
+   "Laroche GLH p. 177",
+   "Richter BGH p. 264"
   ]
  },
  {
@@ -1118,18 +977,7 @@
   "Consonantal_Root": "st",
   "Category": "verbal_root",
   "Sources": [
-   "Laroche GLH p. 134",
-   "Richter BGH s.v. išt-"
-  ]
- },
- {
-  "Number": "926",
-  "Hurrian": "tinari",
-  "Consonantal_Root": "tnr",
-  "Category": "nominal_root",
-  "Sources": [
-   "Laroche GLH p. 267",
-   "Richter BGH s.v. tinari"
+   "Richter BGH p. 107"
   ]
  },
  {
@@ -1138,8 +986,7 @@
   "Consonantal_Root": "kz",
   "Category": "nominal_root",
   "Sources": [
-   "Laroche GLH p. 161",
-   "Richter BGH s.v. kuzi"
+   "Richter BGH p. 230"
   ]
  },
  {
@@ -1148,8 +995,7 @@
   "Consonantal_Root": "prd",
   "Category": "nominal_root",
   "Sources": [
-   "Laroche GLH p. 196",
-   "Richter BGH s.v. pardi"
+   "Richter BGH p. 302"
   ]
  },
  {
@@ -1158,18 +1004,7 @@
   "Consonantal_Root": "tl",
   "Category": "nominal_root",
   "Sources": [
-   "Laroche GLH p. 253",
-   "Richter BGH s.v. tāli"
-  ]
- },
- {
-  "Number": "930",
-  "Hurrian": "ḫalbi",
-  "Consonantal_Root": "hlb",
-  "Category": "nominal_root",
-  "Sources": [
-   "Laroche GLH p. 93",
-   "Richter BGH s.v. ḫalbi"
+   "Richter BGH p. 431"
   ]
  },
  {
@@ -1178,7 +1013,7 @@
   "Consonantal_Root": "hbr",
   "Category": "nominal_root",
   "Sources": [
-   "Laroche GLH p. 89",
+   "Richter BGH p. 128",
    "Wilhelm, The Hurrians (1989) ch. 3"
   ]
  },
@@ -1194,22 +1029,12 @@
   ]
  },
  {
-  "Number": "933",
-  "Hurrian": "tilla",
-  "Consonantal_Root": "tl",
-  "Category": "nominal_root",
-  "Sources": [
-   "Laroche GLH p. 267",
-   "Gelb NPN s.v. -tilla"
-  ]
- },
- {
   "Number": "934",
-  "Hurrian": "muša",
+  "Hurrian": "muš(u)",
   "Consonantal_Root": "ms",
   "Category": "adjective",
   "Sources": [
-   "Laroche GLH p. 175",
+   "Laroche GLH p. 173",
    "Gelb NPN s.v. -muša"
   ]
  },
@@ -1217,9 +1042,9 @@
   "Number": "935",
   "Hurrian": "pendi/penti",
   "Consonantal_Root": "pnd",
-  "Category": "nominal_root",
+  "Category": "verbal_root",
   "Sources": [
-   "Laroche GLH p. 198",
+   "Richter BGH p. 311",
    "Gelb NPN s.v. Penti-"
   ]
  },
@@ -1229,8 +1054,8 @@
   "Consonantal_Root": "kp",
   "Category": "verbal_root",
   "Sources": [
-   "Laroche GLH p. 153",
-   "Richter BGH s.v. kip-"
+   "Laroche GLH p. 145",
+   "Richter BGH p. 199"
   ]
  },
  {
@@ -1239,7 +1064,7 @@
   "Consonantal_Root": "slw",
   "Category": "verbal_root",
   "Sources": [
-   "Laroche GLH p. 235",
+   "Richter BGH p. 377",
    "Gelb NPN s.v. Šilwa-"
   ]
  },
@@ -1249,17 +1074,17 @@
   "Consonantal_Root": "klp",
   "Category": "verbal_root",
   "Sources": [
-   "Laroche GLH p. 148",
+   "Richter BGH p. 206",
    "Gelb NPN s.v. Kelip-"
   ]
  },
  {
   "Number": "939",
-  "Hurrian": "ḫašip-",
+  "Hurrian": "ḫaš-",
   "Consonantal_Root": "hsp",
   "Category": "verbal_root",
   "Sources": [
-   "Laroche GLH p. 100",
+   "Laroche GLH p. 95",
    "Gelb NPN s.v. Ḫašip-"
   ]
  },
@@ -1269,17 +1094,18 @@
   "Consonantal_Root": "hn",
   "Category": "nominal_root",
   "Sources": [
-   "Laroche GLH p. 95",
-   "Wegner, Einführung (2007) §4.1"
+   "Laroche GLH p. 92",
+   "Wegner, Einführung (2007) §4.1",
+   "Richter BGH p. 125"
   ]
  },
  {
   "Number": "942",
-  "Hurrian": "senni",
+  "Hurrian": "šeni",
   "Consonantal_Root": "sn",
   "Category": "nominal_root",
   "Sources": [
-   "Laroche GLH p. 229",
+   "Laroche GLH p. 225",
    "Wegner, Einführung (2007) §6.2",
    "Campbell, Grammar of Hurrian (2007) glossary"
   ]
@@ -1290,7 +1116,7 @@
   "Consonantal_Root": "twn",
   "Category": "nominal_root",
   "Sources": [
-   "Laroche GLH p. 257",
+   "Richter BGH p. 440",
    "Wilhelm, The Hurrians (1989) p. 78"
   ]
  },
@@ -1300,18 +1126,8 @@
   "Consonantal_Root": "dr",
   "Category": "nominal_root",
   "Sources": [
-   "Laroche GLH p. 278",
+   "Richter BGH p. 507",
    "Wegner, Einführung (2007) §4.2"
-  ]
- },
- {
-  "Number": "945",
-  "Hurrian": "kuže",
-  "Consonantal_Root": "kz",
-  "Category": "nominal_root",
-  "Sources": [
-   "Laroche GLH p. 161",
-   "Richter BGH s.v. kuže"
   ]
  },
  {
@@ -1320,7 +1136,7 @@
   "Consonantal_Root": "wr",
   "Category": "nominal_root",
   "Sources": [
-   "Laroche GLH p. 63",
+   "Laroche GLH p. 65",
    "Richter BGH s.v. awari"
   ]
  },
@@ -1330,8 +1146,1072 @@
   "Consonantal_Root": "br",
   "Category": "nominal_root",
   "Sources": [
-   "Laroche GLH p. 121",
-   "Richter BGH s.v. ibri"
+   "Laroche GLH p. 85",
+   "Richter BGH p. 92"
+  ]
+ },
+ {
+  "Number": "948",
+  "Hurrian": "abušk",
+  "Consonantal_Root": "bšk",
+  "Category": "verbal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026128, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "949",
+  "Hurrian": "alad",
+  "Consonantal_Root": "ld",
+  "Category": "verbal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026058, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "950",
+  "Hurrian": "amm",
+  "Consonantal_Root": "mm",
+  "Category": "verbal_root",
+  "Sources": [
+   "ORACC aemw/amarna (aemw/amarna:xhu:x000000020, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "951",
+  "Hurrian": "ammade",
+  "Consonantal_Root": "mmd",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC aemw/amarna (aemw/amarna:xhu:x000000010, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "952",
+  "Hurrian": "amumiašše",
+  "Consonantal_Root": "mmšš",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026168, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "953",
+  "Hurrian": "aphe",
+  "Consonantal_Root": "pḫ",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026003, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "954",
+  "Hurrian": "apši",
+  "Consonantal_Root": "pš",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026015, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "955",
+  "Hurrian": "ašhe",
+  "Consonantal_Root": "šḫ",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026172, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "956",
+  "Hurrian": "ašhu",
+  "Consonantal_Root": "šḫ",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026160, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "957",
+  "Hurrian": "aštugari",
+  "Consonantal_Root": "štgr",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026107, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "958",
+  "Hurrian": "ayakki",
+  "Consonantal_Root": "ykk",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026145, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "959",
+  "Hurrian": "eǵl",
+  "Consonantal_Root": "ġl",
+  "Category": "verbal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026034, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "960",
+  "Hurrian": "ehlipakki",
+  "Consonantal_Root": "ḫlpkk",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC aemw/ugarit (aemw/ugarit:xhu:x000000020, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "961",
+  "Hurrian": "elami",
+  "Consonantal_Root": "lm",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026122, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "962",
+  "Hurrian": "eradi",
+  "Consonantal_Root": "rd",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026146, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "964",
+  "Hurrian": "faǵrože",
+  "Consonantal_Root": "fġrz",
+  "Category": "adjective",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026243, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "965",
+  "Hurrian": "faž",
+  "Consonantal_Root": "fz",
+  "Category": "verbal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026048, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "966",
+  "Hurrian": "faži",
+  "Consonantal_Root": "fz",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026040, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "967",
+  "Hurrian": "funǵi",
+  "Consonantal_Root": "fnġ",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026046, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "968",
+  "Hurrian": "fūri",
+  "Consonantal_Root": "fr",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026201, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "969",
+  "Hurrian": "furollinni",
+  "Consonantal_Root": "frllnn",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026188, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "970",
+  "Hurrian": "halmi",
+  "Consonantal_Root": "ḫlm",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026069, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "971",
+  "Hurrian": "hamri",
+  "Consonantal_Root": "ḫmr",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026180, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "972",
+  "Hurrian": "hapte",
+  "Consonantal_Root": "ḫpt",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026077, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "973",
+  "Hurrian": "heldi",
+  "Consonantal_Root": "ḫld",
+  "Category": "adjective",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026105, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "974",
+  "Hurrian": "hež",
+  "Consonantal_Root": "ḫz",
+  "Category": "adjective",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026038, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "975",
+  "Hurrian": "hežl",
+  "Consonantal_Root": "ḫzl",
+  "Category": "adjective",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026133, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "976",
+  "Hurrian": "hižalli",
+  "Consonantal_Root": "ḫzll",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026064, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "977",
+  "Hurrian": "hubidi",
+  "Consonantal_Root": "ḫbd",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026151, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "978",
+  "Hurrian": "huri",
+  "Consonantal_Root": "ḫr",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026192, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "979",
+  "Hurrian": "idenni",
+  "Consonantal_Root": "dnn",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026099, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "980",
+  "Hurrian": "immuri",
+  "Consonantal_Root": "mmr",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026096, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "981",
+  "Hurrian": "inni",
+  "Consonantal_Root": "nn",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026228, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "982",
+  "Hurrian": "ippi",
+  "Consonantal_Root": "pp",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026209, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "983",
+  "Hurrian": "išharinni",
+  "Consonantal_Root": "šḫrnn",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026154, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "984",
+  "Hurrian": "itki",
+  "Consonantal_Root": "tk",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026202, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "985",
+  "Hurrian": "ižena",
+  "Consonantal_Root": "zn",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026074, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "986",
+  "Hurrian": "izuri",
+  "Consonantal_Root": "zr",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026210, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "987",
+  "Hurrian": "kade",
+  "Consonantal_Root": "kd",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026141, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "988",
+  "Hurrian": "karubi",
+  "Consonantal_Root": "krb",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026177, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "989",
+  "Hurrian": "keri",
+  "Consonantal_Root": "kr",
+  "Category": "adjective",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026008, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "990",
+  "Hurrian": "kipšandi",
+  "Consonantal_Root": "kpšnd",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC aemw/ugarit (aemw/ugarit:xhu:x000000070, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "991",
+  "Hurrian": "kizali",
+  "Consonantal_Root": "kzl",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026106, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "992",
+  "Hurrian": "kud",
+  "Consonantal_Root": "kd",
+  "Category": "verbal_root",
+  "Sources": [
+   "ORACC aemw/amarna (aemw/amarna:xhu:x000000030, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "993",
+  "Hurrian": "laštinan",
+  "Consonantal_Root": "lštnn",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC aemw/amarna (aemw/amarna:xhu:x000000040, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "994",
+  "Hurrian": "maǵazi",
+  "Consonantal_Root": "mġz",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026214, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "995",
+  "Hurrian": "maǵiri",
+  "Consonantal_Root": "mġr",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026011, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "996",
+  "Hurrian": "malaže",
+  "Consonantal_Root": "mlz",
+  "Category": "adjective",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026084, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "997",
+  "Hurrian": "maziri",
+  "Consonantal_Root": "mzr",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026070, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "998",
+  "Hurrian": "mukni",
+  "Consonantal_Root": "mkn",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026047, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "999",
+  "Hurrian": "mužni",
+  "Consonantal_Root": "mzn",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026025, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1000",
+  "Hurrian": "nabr",
+  "Consonantal_Root": "nbr",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC aemw/amarna (aemw/amarna:xhu:x000000050, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1001",
+  "Hurrian": "nadi",
+  "Consonantal_Root": "nd",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026028, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1002",
+  "Hurrian": "nagiri",
+  "Consonantal_Root": "ngr",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026089, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1003",
+  "Hurrian": "nakti",
+  "Consonantal_Root": "nkt",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026078, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1004",
+  "Hurrian": "neǵerni",
+  "Consonantal_Root": "nġrn",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026143, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1005",
+  "Hurrian": "nirubade",
+  "Consonantal_Root": "nrbd",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026088, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1006",
+  "Hurrian": "omini",
+  "Consonantal_Root": "mn",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026092, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1007",
+  "Hurrian": "paǵi",
+  "Consonantal_Root": "pġ",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026014, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1008",
+  "Hurrian": "parišhu",
+  "Consonantal_Root": "pršḫ",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC aemw/ugarit (aemw/ugarit:xhu:x000000030, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1009",
+  "Hurrian": "pella",
+  "Consonantal_Root": "pll",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026161, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1010",
+  "Hurrian": "piri",
+  "Consonantal_Root": "pr",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026043, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1011",
+  "Hurrian": "pirri",
+  "Consonantal_Root": "prr",
+  "Category": "adjective",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026081, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1012",
+  "Hurrian": "puhugarušši",
+  "Consonantal_Root": "pḫgršš",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC aemw/ugarit (aemw/ugarit:xhu:x000000040, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1013",
+  "Hurrian": "purame",
+  "Consonantal_Root": "prm",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026212, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1014",
+  "Hurrian": "šalmi",
+  "Consonantal_Root": "šlm",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026110, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1015",
+  "Hurrian": "sambahunni",
+  "Consonantal_Root": "smbḫnn",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026252, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1016",
+  "Hurrian": "šarišše",
+  "Consonantal_Root": "šršš",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026198, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1017",
+  "Hurrian": "šatt",
+  "Consonantal_Root": "štt",
+  "Category": "verbal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026231, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1018",
+  "Hurrian": "šehel",
+  "Consonantal_Root": "šḫl",
+  "Category": "adjective",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026170, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1019",
+  "Hurrian": "šelli",
+  "Consonantal_Root": "šll",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026057, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1020",
+  "Hurrian": "šidarni",
+  "Consonantal_Root": "šdrn",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026129, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1021",
+  "Hurrian": "silumba",
+  "Consonantal_Root": "slmb",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026197, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1022",
+  "Hurrian": "šinni",
+  "Consonantal_Root": "šnn",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026127, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1023",
+  "Hurrian": "šišihe",
+  "Consonantal_Root": "ššḫ",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026063, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1024",
+  "Hurrian": "siyanni",
+  "Consonantal_Root": "synn",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026241, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1025",
+  "Hurrian": "siyari",
+  "Consonantal_Root": "syr",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026224, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1026",
+  "Hurrian": "šuǵe",
+  "Consonantal_Root": "šġ",
+  "Category": "adjective",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026091, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1027",
+  "Hurrian": "sugi",
+  "Consonantal_Root": "sg",
+  "Category": "adjective",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026194, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1028",
+  "Hurrian": "šuǵurni",
+  "Consonantal_Root": "šġrn",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026102, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1029",
+  "Hurrian": "šukkalli",
+  "Consonantal_Root": "škkll",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026251, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1030",
+  "Hurrian": "šulli",
+  "Consonantal_Root": "šll",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026037, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1031",
+  "Hurrian": "sulud",
+  "Consonantal_Root": "sld",
+  "Category": "verbal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026184, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1032",
+  "Hurrian": "šummi",
+  "Consonantal_Root": "šmm",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026178, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1033",
+  "Hurrian": "šummižummi",
+  "Consonantal_Root": "šmmzmm",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026199, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1034",
+  "Hurrian": "supini",
+  "Consonantal_Root": "spn",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026155, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1035",
+  "Hurrian": "šurathe",
+  "Consonantal_Root": "šrtḫ",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026121, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1036",
+  "Hurrian": "šurve",
+  "Consonantal_Root": "šrw",
+  "Category": "adjective",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026147, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1037",
+  "Hurrian": "tagi",
+  "Consonantal_Root": "tg",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026002, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1038",
+  "Hurrian": "tahhe",
+  "Consonantal_Root": "tḫḫ",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026044, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1039",
+  "Hurrian": "tapš",
+  "Consonantal_Root": "tpš",
+  "Category": "verbal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026036, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1040",
+  "Hurrian": "tapšaǵalže",
+  "Consonantal_Root": "tpšġlz",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026006, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1041",
+  "Hurrian": "tāri",
+  "Consonantal_Root": "tr",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026108, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1042",
+  "Hurrian": "taridi",
+  "Consonantal_Root": "trd",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026185, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1043",
+  "Hurrian": "tarmani",
+  "Consonantal_Root": "trmn",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026083, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1044",
+  "Hurrian": "taržuwāni",
+  "Consonantal_Root": "trzwn",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026112, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1045",
+  "Hurrian": "teari",
+  "Consonantal_Root": "tr",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026018, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1046",
+  "Hurrian": "temari",
+  "Consonantal_Root": "tmr",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026085, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1047",
+  "Hurrian": "tibni",
+  "Consonantal_Root": "tbn",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026103, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1048",
+  "Hurrian": "tippallennu",
+  "Consonantal_Root": "tppllnn",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC aemw/ugarit (aemw/ugarit:xhu:x000000050, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1049",
+  "Hurrian": "tiža",
+  "Consonantal_Root": "tz",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026167, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1050",
+  "Hurrian": "torbi",
+  "Consonantal_Root": "trb",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026041, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1051",
+  "Hurrian": "turi",
+  "Consonantal_Root": "tr",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026068, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1052",
+  "Hurrian": "turuhhe",
+  "Consonantal_Root": "trḫḫ",
+  "Category": "adjective",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026227, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1053",
+  "Hurrian": "turže",
+  "Consonantal_Root": "trz",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026005, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1054",
+  "Hurrian": "udr",
+  "Consonantal_Root": "dr",
+  "Category": "verbal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026222, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1055",
+  "Hurrian": "ugri",
+  "Consonantal_Root": "gr",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026173, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1056",
+  "Hurrian": "uhhurri",
+  "Consonantal_Root": "ḫḫrr",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026166, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1057",
+  "Hurrian": "ulme",
+  "Consonantal_Root": "lm",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026219, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1058",
+  "Hurrian": "unušši",
+  "Consonantal_Root": "nšš",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC aemw/ugarit (aemw/ugarit:xhu:x000000010, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1059",
+  "Hurrian": "urmi",
+  "Consonantal_Root": "rm",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026119, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1060",
+  "Hurrian": "urunni",
+  "Consonantal_Root": "rnn",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026020, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1061",
+  "Hurrian": "ušhune",
+  "Consonantal_Root": "šḫn",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026042, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1062",
+  "Hurrian": "uštanni",
+  "Consonantal_Root": "štnn",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026090, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1063",
+  "Hurrian": "utte",
+  "Consonantal_Root": "tt",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC dcclt (dcclt:xhu:x0026130, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1064",
+  "Hurrian": "zinhanaše",
+  "Consonantal_Root": "znḫnš",
+  "Category": "nominal_root",
+  "Sources": [
+   "ORACC aemw/ugarit (aemw/ugarit:xhu:x000000060, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1065",
+  "Hurrian": "zuz",
+  "Consonantal_Root": "zz",
+  "Category": "verbal_root",
+  "Sources": [
+   "ORACC aemw/amarna (aemw/amarna:xhu:x000000080, CC BY-SA 3.0)"
+  ]
+ },
+ {
+  "Number": "1066",
+  "Hurrian": "ewerni",
+  "Consonantal_Root": "wrn",
+  "Category": "nominal_root",
+  "Sources": [
+   "Laroche GLH p. 86",
+   "Richter BGH p. 94",
+   "ORACC dcclt (dcclt:xhu:x0026073, CC BY-SA 3.0)"
   ]
  }
 ]

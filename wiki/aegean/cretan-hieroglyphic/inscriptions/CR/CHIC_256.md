@@ -52,7 +52,7 @@ updated: 2026-12-07T22:45:49Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_043_TA\|JA-&#91;043&#93;-TA\*]] | `038-043-049` | Tier 0 (UNASSIGNED) | unassigned legend of the prism CHIC_256, one sign to a face |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_QA_TA\|JA-QA\*-TA\*]] | `038-043-049` | Tier 1 (SPECULATIVE) | obedience (seal legend) |
 
 ## Source
 

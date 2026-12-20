@@ -59,6 +59,6 @@ updated: 2026-12-10T16:50:26Z
 
 ## Notes
 
-Face β of the four-sided dark grey jasper prism CHIC_295, CR S (4/4) 02, X 029-077-049, its find-place on Crete unrecorded (HM 1537; CMS II, 2, 316; CHIC 1996, 276–277). The other faces carry \[044\]-ta\*, X da\*-su-du with 056 in italics, and X \[044\]-ṯ followed by a cat's head, which CHIC marks {!} and Ferrara, Weingarten and Cadogan (2016, 89) count among the cat heads beside the trowel-eye formula. Rival: Ugaritic trṯ 'new wine' (DULAT 867), the word ti\*-re-su of the Neapolis prism CHIC_314.
+Face β of the four-sided dark grey jasper prism CHIC_295, CR S (4/4) 02, X 029-077-049, its find-place on Crete unrecorded (HM 1537; CMS II, 2, 316; CHIC 1996, 276–277). The other faces carry mu\*-ta\*, X da\*-su-du with 056 in italics, and X mu\*-ṯ followed by a cat's head, which CHIC marks {!} and Ferrara, Weingarten and Cadogan (2016, 89) count among the cat heads beside the trowel-eye formula. Rival: Ugaritic trṯ 'new wine' (DULAT 867), the word ti\*-re-su of the Neapolis prism CHIC_314.
 
 <!-- END kaphtor:record -->

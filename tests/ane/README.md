@@ -17,5 +17,6 @@ and the name-layer checks read the shipped data or a fixture, so no test reaches
 | `test_withheld_sources.py` | `ane_keys`, `query_proper_names`: no view or source for data this repository does not ship (the Sabaic dictionaries, Harding, the Kitāb al-Aṣnām, the Zohar, Pagan's Ebla names, the Egyptian foreign-name index, Sanmartín's Glossary of Old Syrian, Pentiuc's Emar vocabulary, Streck's Amorite loanwords, Heimpel's Mari letters), and the views that stay spell queries as before |
 | `test_query_diconab.py` | `query_diconab`: parsers, conservative defaults, the refusals, the throttle on every live call, and auditable page requests |
 | `test_query_hathitrust.py` | `query_hathitrust`: the Extracted Features path for plain, ark and dotted volume ids, page search across header, body and footer with the printed-page offset, catalog items, a local file read with no request, and the refusals |
+| `test_hurro_urartian_glossary.py` | `data/share-alike/oracc-hurro-urartian/` (1,029 ORACC `xhu`/`xur` rows) and `query_hurro_urartian_glossary.py`: `MANIFEST.json` SHA-256/byte/count pins, T5 copyright & path firewall, NFKD folding, gloss search, and default `dcclt/signlists` deduplication |
 
 Run with `PYTHONDONTWRITEBYTECODE=1 uv run --with pytest python -m pytest tests/ane`.

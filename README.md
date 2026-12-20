@@ -7,11 +7,11 @@
 <!-- BEGIN kaphtor:badges -->
   <a href="wiki/linear-a/inscriptions/_index.md"><img alt="corpus: 1,719 records" src="assets/badges/corpus.svg"></a>
   <a href="wiki/linear-a/inscriptions/_index.md"><img alt="translations: 591" src="assets/badges/translations.svg"></a>
-  <a href="wiki/linear-a/words/_index.md"><img alt="lexicon: 800 entries" src="assets/badges/lexicon.svg"></a>
-  <a href="wiki/linear-a/words/_index.md"><img alt="names: 396" src="assets/badges/names.svg"></a>
+  <a href="wiki/linear-a/words/_index.md"><img alt="lexicon: 804 entries" src="assets/badges/lexicon.svg"></a>
+  <a href="wiki/linear-a/words/_index.md"><img alt="names: 398" src="assets/badges/names.svg"></a>
   <a href="wiki/semitic-roots/_index.md"><img alt="Semitic roots: 5,189" src="assets/badges/semitic-roots.svg"></a>
-  <a href="wiki/linear-a/signs/_index.md"><img alt="sign values: 42" src="assets/badges/sign-values.svg"></a>
-  <a href="wiki/aegean/cretan-hieroglyphic/lexicon_index.md"><img alt="CH lexicon: 176 entries" src="assets/badges/ch-lexicon.svg"></a>
+  <a href="wiki/linear-a/signs/_index.md"><img alt="sign values: 43" src="assets/badges/sign-values.svg"></a>
+  <a href="wiki/aegean/cretan-hieroglyphic/lexicon_index.md"><img alt="CH lexicon: 290 entries" src="assets/badges/ch-lexicon.svg"></a>
   <br>
   <a href="https://github.com/plasma-ai/kaphtor/actions/workflows/gate.yml"><img alt="gate" src="https://github.com/plasma-ai/kaphtor/actions/workflows/gate.yml/badge.svg"></a>
   <a href="LICENSE"><img alt="code: Apache-2.0" src="assets/badges/code.svg"></a>
@@ -45,14 +45,15 @@ The case for the readings is set out in [Opening Linear A](https://plasma.ai/res
 [10.5281/zenodo.21903481](https://doi.org/10.5281/zenodo.21903481)), the grammar of the peak
 sanctuary libation formula.
 
-**Statistical verification:** The shipped twelve-test probabilistic suite
+**Statistical verification:** The shipped thirteen-test probabilistic suite
 ([models/language-id-kernel/README.md](models/language-id-kernel/README.md)) and five-command adversarial workbench
 ([ferrara-vetting-guide.md](models/language-id-kernel/ferrara-vetting-guide.md)) evaluate Linear A under strict agreed
 Linear B sign values alone, calibrated on Mycenaean Linear B → Greek. Unanchored form-only matching—both bulk
-consonant-skeleton lookup ([docs/shoresh-preregistration.md](docs/shoresh-preregistration.md) §0) and whole-corpus CV
-word-shape models (Tests A & B)—is already logged as null; language identification rests on meaning-locked
-pre-linguistic anchors (Tests D, J, K) and lexicon-free bound-affix morphology (Test I), stress-tested under
-backward-projection corruption and independent SigLA segmentation (Test L).
+consonant-skeleton lookup ([docs/shoresh-v2-preregistration.md](docs/shoresh-v2-preregistration.md) §1) and whole-corpus CV
+word-shape models (Tests A & B)—is logged as null, and unsupervised bound-affix morphology (Test I) remains
+inconclusive under Linear A's `409/505` (`81.0%`) strict-sample hapax rate; language identification rests on
+meaning-locked pre-linguistic anchors (Tests D, hardened six-family J, and K), cross-domain anchor-to-ligature transfer
+(conditional Test M), and backward-projection corruption and L1SO stress-tests (Test L).
 
 > I opened this record so that anyone can test the decipherment, inscription by inscription and root by root. Every
 > reading stands beside its evidence, its tier and its rivals.
@@ -110,10 +111,10 @@ licence. [Repository guidance](docs/_index.md) covers how to read, contribute to
 Beside Linear A, kaphtor maintains a structured **Cretan Hieroglyphic** reference layer
 ([browse wiki](wiki/aegean/cretan-hieroglyphic/_index.md), [data](data/linear-a/cretan-hieroglyphic/_index.md)):
 129 signs with CHIC p. 17 labels and PUA codepoints, 397 inscriptions (331 CHIC + 64 post-CHIC finds, Archanes formula,
-and Arkalochori axe), a [176-entry tiered lexicon](wiki/aegean/cretan-hieroglyphic/lexicon_index.md) (1 `PROBABLE`, 7
-`CANDIDATE`, 116 `SPECULATIVE`, 52 `UNASSIGNED` controls), and [93 tiered readings](wiki/aegean/cretan-hieroglyphic/translations.md).
+and Arkalochori axe), a [290-entry tiered lexicon](wiki/aegean/cretan-hieroglyphic/lexicon_index.md) (1 `PROBABLE`, 6
+`CANDIDATE`, 271 `SPECULATIVE`, 12 `UNASSIGNED` controls), and [152 tiered readings](wiki/aegean/cretan-hieroglyphic/translations.md).
 An isolated, zero-LLM evaluation suite ([`models/cretan-hieroglyphic-kernel/`](models/cretan-hieroglyphic-kernel/README.md))
-benchmarks Cretan Hieroglyphic on the 7-family bound-affix ruler with `n = 226` power ceilings, anchor corruption curves,
+benchmarks Cretan Hieroglyphic on the 7-family bound-affix ruler with `n = 223` power ceilings, anchor corruption curves,
 and a `CHIC → Post-CHIC` holdout while keeping `merge_into_linear_a: false` and `promotion_allowed: false`.
 
 ## Run your first query
@@ -162,20 +163,20 @@ No reading skips a tier. A rejected reading leaves the record for the archive, w
 
 A sign value counts as resolved only on support independent of a Semitic match: a Linear B value, balancing arithmetic,
 or a spelling variant of the same word. All other `CANDIDATE`-and-above readings are listed as proposed with their
-evidence where given, while speculative values remain in their individual sign records. The summary holds 42 sign
-values: 5 resolved (2 phonemic, 3 logograms) and 37 proposed (16 phonemic, 21 logograms). The 14 metrological fraction
+evidence where given, while speculative values remain in their individual sign records. The summary holds 43 sign
+values: 5 resolved (2 phonemic, 3 logograms) and 38 proposed (17 phonemic, 21 logograms). The 14 metrological fraction
 signs are counted apart: 3 resolved (`J`, `E`, `F`) and 11 proposed. The probabilistic language-identification suite
-below never reads these 37 proposed sign values and scores Linear A strictly on agreed Linear B values.
+below never reads these 38 proposed sign values and scores Linear A strictly on agreed Linear B values.
 
 Linear A has no deductive proof kernel. Instead, [`models/language-id-kernel/`](#probabilistic-language-identification)
-ships a deterministic, zero-LLM twelve-test probabilistic suite (`Tests A–L`) that runs end-to-end from a fresh clone
+ships a deterministic, zero-LLM thirteen-test probabilistic suite (`Tests A–M`) that runs end-to-end from a fresh clone
 under strict Linear B values, Linear B Greek calibration gates, consonant-grid and concept-label permutation nulls,
 Corazza–Ferrara (2021) fraction arithmetic, and backward-projection corruption stress-tests.
 Counts, distributions, arithmetic and reproducibility are checked mechanically, while individual segmentations, sound
-correspondences and meanings stay graded and open to revision. Every Semitic match in `root_match.py` is rescored
-against the four shipped rival-language files (Luwian, Egyptian, Hurrian and Hattic roots) with margins reported where
-each rival gives a p-value. Without them `root_match.py` stops and names the first missing file, and under
-`--no-competitors` no word can reach `CONVERGENT`. [Confidence](docs/confidence.md) gives the tiers and the rule for a
+correspondences and meanings stay graded and open to revision. In Shoresh v2 (`tools/linear_a/shoresh_v2.py`), every
+word is scored across all five comparative families (Semitic alongside Luwian, Egyptian, Hurrian and Hattic roots)
+under the same Aegean scribal channel, requiring a positive calibrated five-family margin to reach
+`FAMILY_DISCRIMINATING` or `CONTEXT_SUPPORTED`. [Confidence](docs/confidence.md) gives the tiers and the rule for a
 resolved sign value.
 
 ## Using the skills
@@ -246,7 +247,7 @@ the data from another folder.
 
 ## Probabilistic Language Identification
 
-Using strict Linear B sign values alone, zero LLMs, and zero project-lexicon inputs, the twelve-test suite
+Using strict Linear B sign values alone, zero LLMs, and zero project-lexicon inputs, the thirteen-test suite
 (`models/language-id-kernel/`) establishes consonant-specific phonetic and grammatical matches to Semitic across
 pre-linguistic channels: standalone arithmetic/vessel/grain anchors at a **~794,000 : 1 Bayes Factor** (`ΔLL = +13.58`,
 `Z_perm = +7.37`, `p = 0.00010`, 0/10,000 consonant-grid permutations—holding across all eight leave-one-out
@@ -255,11 +256,10 @@ at `p = 0.00640`), blind accounting-only discovery from Corazza–Ferrara (2021)
 sums; accounting triad ranks Semitic #1 at `Z = +3.22, p = 0.00500`, modest `ΔLL = +0.691` on 3 shared `K–R` words),
 backward-projection stress-testing (`8/8` Test D and `7/7` Test J leave-one-series-out drops pass `p_perm <= 0.05`;
 `99.67%` Semitic rank-1 win rate at 20% random consonant-series corruption on Test D),
-commodity ligature acrophony (`Z_perm = +5.53`, `p = 0.00010`), Palaikastro dialectal sound-law coherence (`5/5` minimal
-pairs, `p = 0.00010`), and an automated size-locked (`K = 300`) Biblical Hebrew liturgical match on `IO Za 2`
-(`Z = +2.91` to `+3.05`, `p = 0.027`–`0.032`). The same anchor, accounting, morphology, and ligature instruments first
-identify Linear B as Greek (`Z = +7.97`, `+2.48`, `p_M = 0.027`, and `+4.31`) and reject Semitic (`p = 0.11`, `0.40`,
-`0.88`, and `0.36`). Corpus-wide word-shape, unsupervised Kober-trio, and votive verbal-frame models likewise rank
+commodity ligature acrophony (`Z_perm = +5.53`, `p = 0.00010`), and Palaikastro dialectal sound-law coherence (`5/5` minimal
+pairs, `p = 0.00010`). The same anchor, accounting, morphology, and ligature instruments first
+identify Linear B as Greek (`Z = +7.97`, `+2.48`, `p_m = 0.0080`, and `+4.31`) and reject Semitic (`p = 0.11`, `0.43`,
+`-0.34σ`, and `0.36`). Corpus-wide word-shape, unsupervised Kober-trio, and votive verbal-frame models likewise rank
 Semitic first (joint primary Stouffer `Z = +3.504`, `p = 0.00023`).
 
 The repository ships two complementary, zero-LLM, deterministic frameworks:
@@ -270,13 +270,14 @@ The repository ships two complementary, zero-LLM, deterministic frameworks:
   [2026-11-23 baseline report](models/language-id-kernel/results-significance-2026-11-23.md),
   [per-test specs](models/language-id-kernel/kernels/_index.md),
   [reference](models/language-id-kernel/reference.md),
-  [replication guide](models/language-id-kernel/replication-guide.md)): self-contained twelve-test suite (`Tests A–L`)
+  [replication guide](models/language-id-kernel/replication-guide.md)): self-contained thirteen-test suite (`Tests A–M`)
   under strict Linear B sign values with consonant-grid and concept-label permutation nulls, backward-projection
   stress-tests, and known-language calibration gates:
   - **A (Word-Shape LID)** & **B (Unsupervised Kober Trios):** rank Semitic first across 505 undamaged Linear A types
     (`M = +0.623` bits/sign; `M = +2.288` bits/transition), capturing `/a, i, u/` vowel-core typology.
-  - **C (Liturgical Cohesion):** size-locked (`K = 300`) Dirichlet log-odds Psalms/Leviticus vocabulary on `IO Za 2`
-    (`Z = +2.91`–`+3.05`, `p = 0.027`–`0.032`).
+  - **C (Liturgical Cohesion):** size-locked (`K = 3,000`) inflected running-text CV phrase-segmentation DP on `IO Za 2`
+    and the 33-vessel libation formula (`0.0%` non-Semitic FP on 101 shipped controls; Semitic ranks `#1`, exploratory
+    under `p_max_margin` and `L1WO` nulls).
   - **D (Pre-Linguistic Anchors):** 8 arithmetic/logogram anchors (`Z = +7.37`, `p = 0.00010`; Linear B gate: Greek
     `Z = +7.97`).
   - **E (Verbal Edge-Frames):** Semitic verbs first on 46 votive `>=4`-sign words (`M = +1.056`, `Z = +0.85`; 5/5 dev
@@ -285,25 +286,34 @@ The repository ships two complementary, zero-LLM, deterministic frameworks:
     `Z = +4.31`).
   - **G (Dialect Coherence):** 5 Central Crete ↔ Palaikastro minimal pairs match a 4-rule NWS isogloss bundle
     (`p = 0.00010`).
-  - **H (Roster Onomastics):** 57 structurally-gated `WORD 1` roster names match shared Knossos/Pylos Linear B first
-    (`5.88`) and shipped ORACC Levant LBA Semitic second (`6.14`, `Z = +1.56`, ahead of Kassite `6.93`, Hurrian `7.19`
-    and Anatolian `7.43`).
-  - **I (Bound Affix Morphology):** unsupervised strict stem-containment affixes (`S` vs `p+S`/`S+s`) scored under a
-    discriminative margin-permutation null ($B = 5{,}000$) that cancels universal suffix consonants; 7/7 dev pass;
-    Linear B picks Greek (`M = +472.95`, `p_M = 0.02679`, only pass; Semitic `0.875`) and Linear A picks Semitic
-    (`M = +40.03`, `Z_M = +2.63`, `p_M = 0.00360`, `p_cv = 0.00040` on shipped ANE Semitic; `mean p_M = 0.0385` across
-    5 seeds on the full 7-member arm).
-  - **J (Zero-Curation Dictionary Audit):** replaces hand-curated anchor synsets with automated regex extraction over
-    shipped open dictionaries (Akkadian/Hebrew, LSJ Greek, and CC0 ePSD2 Sumerian as a non-Semitic Bronze Age isolate
-    control) under 10,000 consonant-grid swaps and concept-label shuffling; calibrates Linear B as Greek (`n = 6`:
-    `0.00010 / 0.01389`; `EXT9`: `481:1`, `0.00010 / 0.00020`; Semitic rejected `0.222 / 0.392`) and identifies Linear A
-    as Semitic across signed `FULL_8` (`ΔLL = +4.13`, `p_perm = 0.00020`, `p_concept = 0.01409` standalone; `0.00893` on
-    the pre-Sumerian 5-language panel), deduplicated `LA_DEDUP_7` (`74.1:1`, `p_concept = 0.00556`), purest strict-LB
-    `LA_DEDUP_9` including blind untranslated `DA-RO-PA` (`HT 38 *403-VS`: `36.0:1`, `p_perm = 0.00030`,
-    `p_concept = 0.01310`; Greek `0.626`, Sumerian `0.663`), and sensitivity tiers folding `AB 56 / PA₃ → PA`
-    (`LA_DEDUP_12`: `46.8:1`, `p_perm = 0.00030`, `p_concept = 0.00690`; `LA_DEDUP_14` adding `PA-RA` header & `MA+RU`
-    monogram: `52.9:1`, `p_perm = 0.00030`, `p_concept = 0.11569`, with `K`-free `LA_DROPK_5` passing `p_perm = 0.04200`,
-    `p_concept = 0.900`).
+  - **H (Roster Onomastics & Continuity):** zero-renderer Knossos-vs-Pylos overlap establishes Minoan-to-Knossian
+    continuity (`16/830` KN vs `1/656` PY personal names, Fisher `p = 0.000685`; `5/114` vs `0/238` place names,
+    `p = 0.003354`); in `V3` names-only comparisons calibrated on disjoint Pylos Greek PNs (`p = 0.00200` on both
+    grids), shipped ORACC Levant LBA Semitic personal names rank `#1` on the 57 structurally-gated `WORD 1` slots
+    (`5.23` vs Greek `5.52`, `p_full12 = 0.042–0.096`, `p_common8 = 0.80–0.90`).
+  - **I (Bound Affix Morphology):** five Bronze Age families in cuneiform-safe `V3` (`e→i, o→u`, cleanly omitting
+    `{J, W, Q, Z}` under `c8_v3`) with stable-hash capping (`PASS:greek` on Linear B and `PASS:semitic_ba` on Bronze
+    Age Semitic dev in both `c8_v3` and `c12_v3`; `0/20` Semitic FP on exact length-histogram Markov controls). Across
+    Linear A's `409/505 = 81.0%` strict-sample hapax corpus (`101` distinct relations; `91` `c8_v3` / `107` `c12_v3`
+    obs), relations cluster significantly by site (`44` vs `26.25` null, `p = 0.0010`) and physical tablet (`4` vs
+    `1.17`, `p = 0.027`), and `semitic_ba` ranks `#1` on `c12_v3` All (`+3.06σ` opaque) and votive splits, yet ANE
+    arms cluster tightly (`p_m = 0.131–0.999`, `10%–25%` dual-gate power at `n = 505`, `semitic_ba` `97.3%` Akkadian;
+    exploratory/inconclusive).
+  - **J (Zero-Curation Dictionary Audit):** automated regex extraction over shipped open dictionaries (ORACC Akkadian,
+    Hebrew, LSJ Greek, and CC0 ePSD2 Sumerian) under `COMMON8` consonant-grid swaps and exact/MC concept-label
+    shuffles; Linear B calibrates as **Greek** (`LB_VESSEL_EXT9`: `318.9:1`, `0.00010 / 0.00020`), and single-language
+    **ORACC Akkadian** is the sole dual-null pass on Linear A across `LA_VESSEL_CLEAN_7` (`27.0:1`,
+    `0.00300 / 0.01429`), `LA_VESSEL_CLEAN_8` (`29.6:1`, `0.00960 / 0.01190`), and `LA_VESSEL_CLEAN_10` (`+ PA₃`,
+    `28.6:1`, `0.00230 / 0.00380`), while Greek (`0.093–0.169 / 0.988–1.000`) and Sumerian
+    (`0.053–0.125 / 0.539–0.723`) fail both nulls; an optional `--bronze-age` chronological-sensitivity arm
+    (`data/share-alike/oracc-ba-semitic/`, `3,984` strictly 2nd-millennium Akkadian and Amarna Canaanite lemmas)
+    strengthens the Semitic log-likelihood lead on all five Linear A tiers (`CLEAN_7` `47.3:1`, `CLEAN_8` `56.7:1`,
+    `CLEAN_10` `76.8:1`, `p_c8 = 0.0002–0.0016`, passing both nulls on unmerged `LA_DEDUP_9/12` at `p_slot = 0.0145/0.0358`
+    uncapped; `0.100–0.133` on merged `VESSEL`), and `--six-family` extends the exact `40,320` `COMMON8` + exact multiset
+    concept-shuffle audit across all six open families (`BA Semitic`, `Akkadian`, `Greek`, `Anatolian`, `Egyptian abjad`,
+    `Hurrian`, `Sumerian`) side-by-side at `cap = 40` and uncapped (restoring `TO-SO`/`O-PE-RO`/`SI-TO` on Linear B to
+    tighten Greek `p_slot` to `2/181,440 = 0.000011`, while all five non-Semitic rivals fail Linear A at
+    `p_slot = 0.352–0.986`).
   - **K (Corazza–Ferrara Fractions & Blind Accounting):** applies Corazza et al. (2021, *JAS* 125: 105214) `A700`
     fraction values to raw Aegean Unicode numerals (`data/linear-a/corpus.json`): verifies `0` strict `> 1`
     compound-fraction violations across `55` compound fractions (resolving `HT 27a` `JE+B = 19/20`, vs Bennett legacy
@@ -312,20 +322,24 @@ The repository ships two complementary, zero-LLM, deterministic frameworks:
     scores *only* accounting words against open dictionaries (Linear B `TO-SO`/`O-PE-RO` → Greek `Z = +2.48, p = 0.01440`;
     Linear A deduplicated `KU-RO`/`KI-RO` → Semitic #1 `Z = +3.44, p = 0.00720, ΔLL = +1.214`, rejecting LSJ Greek at
     `p = 0.05439`; full triad `KU-RO`/`PO-TO-KU-RO`/`KI-RO` → Semitic #1 `Z = +3.22, p = 0.00500, ΔLL = +0.691`).
-  - **L (Backward-Projection Stress-Testing & Negative Controls):** operationalizes Steele & Meißner (2017) and
-    Salgarella (2020) alongside Valério & Ferrara (2020) and Ferrara, Montecchi & Valério (2022) on CH↔LA continuity:
-    on Salgarella & Castellan's independent SigLA word segmentation (`sigla_db.json`, `686` words / `495` types),
-    Semitic is the sole pass (`M = +35.12, Z_M = +2.66, p_M = 0.00200`; all 6 rivals `0.172–1.000`); across all 12
-    single-series drops on Test I, `10/12` pass `p_M <= 0.05` (`drop T` is the #1 deepest collapse at `p_M = 0.26547`;
-    dropping `Q+Z` strengthens Test I to `M = +44.33, p_M = 0.00200`); `8/8` Test D and `7/7` Test J L1SO drops
-    pass `p_perm <= 0.05` (Test J `p_concept` `2/7`; `drop K` leaves `n = 1` in J vs `n = 3` in D and `M = +47.30` in
-    I); under 20% / 30% random consonant-series corruption, Test D Semitic holds `99.67%` / `95.67%` rank-1 (`90%` /
-    `80%` `p_perm <= 0.05`) and lexicon-free Test I holds `86%` / `70%` rank-1; and Stage L4 explicitly logs
-    calibrated nulls (Tests A/B `Z_perm < 0`, CH→LA pictographic acrophony `3/20, p ≈ 0.31`, and live Linear B
-    single-sign open-dictionary ligature saturation `p = 0.39521`).
-- **Shoresh (`tools/core/root_match.py`, `shoresh_cv.py`, `shoresh_kernel_bridge.py`):** the per-word root matcher
-  used by the skill, upgraded with fast O(1) exact-match retrieval, vocalized CV distance and Bayesian marginal
-  log-likelihood (`ΔLL`, Amendment A24), and Kober-cluster / Test C–D domain tagging (Amendment A25).
+  - **L (Backward-Projection Stress-Testing & Negative Controls):** operationalizes Steele & Meißner (2017), Salgarella
+    (2020), and Valério & Ferrara (2020): `8/8` Test D and `7/7` Test J L1SO drops pass `p_perm <= 0.05` (Test J
+    `p_concept` `2/7`); under 20% / 30% random consonant-series corruption, Test D holds `99.67%` / `95.67%` Semitic
+    rank-1 (`90%` / `80%` `p_perm <= 0.05`); and Stage L4 logs calibrated nulls (Tests A/B `Z_perm < 0`, CH→LA
+    acrophony `3/20, p ≈ 0.31`, and Linear B single-sign ligature saturation `p = 0.39521`).
+  - **M (Cross-Domain Posterior Transfer & Dictionary-Free QAP):** conditional supporting evidence transferring Test J's
+    exact `40,320`-permutation `COMMON8` posterior (`LA_VESSEL_CLEAN_7`/`8`) onto Test F″'s equal-capacity ligatures
+    (`ULTRA_29`, `STRICT_26`, `FULL_36`): calibrated on Linear B (`greek → greek` `p_dom = 0.00032`, `p_train = 0.00050`),
+    Linear A `akkadian → semitic` clears all four nulls (`p_left = 0.0017–0.0020`, `p_right = 0.0018–0.0066`,
+    `p_dom = 0.016–0.043`, exact `p_train = 0.033–0.048`) and `ba_sem_admin → semitic` clears `p_left`/`p_right`/`p_dom`
+    (`0.021–0.047`; `p_train = 0.107–0.238`, `drop_OIL = 0.246–0.256`), while Greek, Anatolian, and Hurrian fail
+    (`p_dom = 0.65–0.89`). Companion `--qap` (zero dictionaries, zero anchors, `perm_then_res`, `0/482` Semitic FP,
+    Linear B → Greek `p_maxM = 0.0089–0.0205`) ranks `ba_semitic` `#1` across all five Linear A slices (exploratory,
+    `p_maxM = 0.042` HT / `0.129–0.141` All).
+- **Shoresh v2 (`tools/core/shoresh_v2/`, `tools/linear_a/shoresh_v2.py`):** directional Aegean-CV cognate matcher for
+  Linear A and Cretan Hieroglyphic (`--script CH`), scoring five comparative families (`Semitic`, `Luwian`, `Egyptian`,
+  `Hurrian`, `Hattic`) with normalized Forward/Viterbi DP (`Z ≤ 1.0`), Null G / T / V calibration, and a fail-closed
+  union gold guard ([docs/shoresh-v2-preregistration.md](docs/shoresh-v2-preregistration.md)).
 - **`models/cypro-minoan-kernel/`** ([executive summary](models/cypro-minoan-kernel/README.md)): strictly Linear A-isolated
   (T3), T5-compliant six-test Cypro-Minoan suite (`CM-G` subcorpus continuity, `CM-E` 3-regime `013`/`008` *IG XV 1*
   Amathus Eteocypriot alignment, `CM-O` glide/bare-vowel laws, `CM-B` position-preserving stem-extension productivity,
@@ -372,17 +386,18 @@ python3 models/language-id-kernel/kaphtor_kernel.py calibrate --n-perm 10000
     TLA Late Egyptian v19, TLA Demotic v18, Coptic Lexicon v1.2, UD Egyptian-PC, SAE Egyptian medical/botanical
     glossary, Amarna cuneiform Egyptian glosses, Wiktionary Egyptian (with dated IPA), Trismegistos Geo, LSJ
     headwords and glosses, Perseus Diodorus Books 1–5, EUPT Ugaritic and LiLa LatInfLexi Latin
-    (CC BY-SA 4.0 / CC BY 4.0 / CC0 1.0); ORACC Ugarit, Amarna and Idrimi editions (CC BY-SA 3.0); OSHB Hebrew and TLHdig 0.3
+    (CC BY-SA 4.0 / CC BY 4.0 / CC0 1.0); ORACC Ugarit, Amarna, Idrimi, 2nd-millennium Bronze Age administrative
+    Semitic (3,984 entries) and Hurro-Urartian glossary (1,029 entries) sets (CC BY-SA 3.0); OSHB Hebrew and TLHdig 0.3
     Anatolian/Hurrian/Hattic (CC BY 4.0); ORACC Akkadian/Sumerian and ePSD2 Sumerian lexicon (CC0 1.0); and
-    Pylos/Knossos Linear B tokens plus the firewalled Linear B onomasticon control layer (3,448 entries, 1,108 curated
-    overrides, 3,019 source-level comparisons; CC BY-NC-SA 4.0 DAMOS telemetry / CC BY 4.0 schema and overrides,
+    Pylos/Knossos Linear B tokens plus the firewalled Linear B onomasticon control layer (3,447 entries, 1,195 curated
+    overrides, 3,232 source-level comparisons; CC BY-NC-SA 4.0 DAMOS telemetry / CC BY 4.0 schema and overrides,
     non-commercial)
 - `docs/`: the repository's rules and methods, and the corpus guides, starting with [docs/anatomy.md](docs/anatomy.md)
 - `models/`: replicable probabilistic and statistical models, starting with [models/language-id-kernel/_index.md](models/language-id-kernel/_index.md), [models/cypro-minoan-kernel/_index.md](models/cypro-minoan-kernel/_index.md), and [models/cretan-hieroglyphic-kernel/_index.md](models/cretan-hieroglyphic-kernel/_index.md)
 - `assets/`: Noto Sans fonts for the Aegean scripts (OFL 1.1) and the README banner
 - `tools/`: the Python package (`import tools`) behind the `kaphtor` command, described in
   [tools/README.md](tools/README.md)
-  - `core/`: skeletons, morphology, phonetics, null models, and the Shoresh root matcher (`root_match.py`, vocalized CV `shoresh_cv.py`, and kernel bridge `shoresh_kernel_bridge.py`)
+  - `core/`: skeletons, morphology, phonetics, null models, and the Shoresh v2 Aegean-CV engine (`shoresh_v2/`)
   - `linear_a/`: the Linear A tools (search, paradigms, accounting, sign tests)
   - `ane/`: query clients for the ancient Near East corpora
   - `views/`: the builder that writes `wiki/` from `data/`
@@ -438,12 +453,13 @@ out below and in the `license` key of each datasheet:
   it; both stay under CC BY-NC-SA 4.0, apart from the `corpus_key` and `corpus_match` fields and
   `sigla/corpus_key_overrides.json`, which are CC BY 4.0. The screenshots in `docs/human-review/` show SigLA's
   drawings and sign crops and carry its CC BY-NC-SA 4.0 terms.
-- **Share-alike and open reference data.** Most files in `data/share-alike/` remain under CC BY-SA 4.0 (`oracc-levant/`
-  under CC BY-SA 3.0, and `linear-b/` under CC BY-NC-SA 4.0, for non-commercial use), and anything derived from them
-  carries the same terms; alongside them sit `hebrew/` and `anatolian/` under CC BY 4.0 and `cuneiform/` under CC0 1.0. Four more files under CC BY-SA 4.0 sit outside that folder, where the tools read them:
-  `data/linear-a/egyptian_roots.json` and `luwian_roots.json`, which hold entries from Wiktionary,
-  `data/contact/syriac_lexicon.jsonl`, drawn from Wiktionary's Classical Syriac entries, and
-  `data/pre-greek/pregreek_wiktionary_glosses.json`, short glosses from Wiktionary's Pre-Greek category. A Pre-Greek
+- **Share-alike and open reference data.** Most files in `data/share-alike/` remain under CC BY-SA 4.0 (`oracc-levant/`,
+  `oracc-ba-semitic/` and `oracc-hurro-urartian/` under CC BY-SA 3.0, and `linear-b/` under CC BY-NC-SA 4.0, for non-commercial use), and anything derived from them
+  carries the same terms; alongside them sit `hebrew/` and `anatolian/` under CC BY 4.0 and `cuneiform/` under CC0 1.0. Five more share-alike files sit outside that folder, where the tools read them:
+  `data/linear-a/egyptian_roots.json` and `luwian_roots.json` (CC BY-SA 4.0, Wiktionary entries),
+  `data/linear-a/hurrian_roots.json` (CC BY-SA 3.0 for its 117 ORACC `xhu` entries in `#948–1065`; selection and citations CC BY 4.0),
+  `data/contact/syriac_lexicon.jsonl`, drawn from Wiktionary's Classical Syriac entries (CC BY-SA 4.0), and
+  `data/pre-greek/pregreek_wiktionary_glosses.json`, short glosses from Wiktionary's Pre-Greek category (CC BY-SA 4.0). A Pre-Greek
   word page that shows one of those glosses names its licence beside it.
 - **Rival-language keys and contact lexica.** The Egyptian, Luwian, Hurrian and Hattic root files give each form, its
   key and its source labels, with no meaning; the Hattic forms and page numbers come from Soysal 2004 (Brill), none

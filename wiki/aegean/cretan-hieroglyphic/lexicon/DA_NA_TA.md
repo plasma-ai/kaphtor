@@ -59,6 +59,6 @@ updated: 2026-12-10T16:50:26Z
 
 ## Notes
 
-Opens the group 057-070-061-005-019, da\*-na\*-ta₂\* zu-sa, on face a of the Malia Palace bar CHIC_112, after the divider that closes \]•-a-ta\*-ki-ki-ru (HM 1391; CHIC 1996, 162–163). The group ends in zu-sa zūz 'half-shekel': a name and its weight written together, as ki-ki-ru 'talent' ends the group before it. The feminine participle dānat-, √d-y-n 'to judge', as Linear A DA-NA-TU heads ARKH 6. Weak point: the Babylonian Da-na-tum is a man. Rival: dannatu 'hardship; fortress' (CAD D 87), a heading; Ugaritic dnt (II) 'plight, distress' (DULAT 274).
+Opens the group 057-070-061-005-019, da\*-na\*-ta₂\* ṯ-sa, on face a of the Malia Palace bar CHIC_112, after the divider that closes \]•-a-ta\*-ki-ki-ru (HM 1391; CHIC 1996, 162–163). The group ends in ṯ-sa zūz 'half-shekel': a name and its weight written together, as ki-ki-ru 'talent' ends the group before it. The feminine participle dānat-, √d-y-n 'to judge', as Linear A DA-NA-TU heads ARKH 6. The Babylonian Da-na-tum is a man. Rival: dannatu 'hardship; fortress' (CAD D 87), a heading; Ugaritic dnt (II) 'plight, distress' (DULAT 274).
 
 <!-- END kaphtor:record -->

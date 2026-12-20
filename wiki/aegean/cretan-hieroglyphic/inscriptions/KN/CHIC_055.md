@@ -56,6 +56,7 @@ updated: 2026-12-11T18:48:41Z
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/NA_TU\|&#93;NA\*-TU\*&#91;]] | `070-058` | Tier 0 (UNASSIGNED) | unassigned group broken on both sides, on face β of the Knossos bar CHIC_055 |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_KA_NA\|&#93;DA\*-KA\*-NA\*&#91;]] | `033-018-070` | Tier 1 (SPECULATIVE) | grain |
 
 ## Apparatus
 

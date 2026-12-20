@@ -42,8 +42,8 @@ updated: 2026-12-16T21:18:11Z
 
 | Language | Citation |
 |---|---|
-| Amorite | ʿAMIS-AN-U (Gelb 1980, no. 2143); Ḫa-mi-za-nu, ARM VII 219:50 (Huffmon 1965, 34) |
-| Ugaritic | ʕmsn 'load, cargo', KTU 4.370:2 (DULAT 163); Sivan (UF 22, 1990, 315) takes it as a name |
+| Amorite | ʿAMIS-AN-U (Gelb 1980, no. 2143), of ʿ-m-s; Huffmon divides Ḫa-mi-za-nu (ARM VII 219:50) as ḥamm- 'paternal uncle' and an unexplained zan- (1965, 188, 196) |
+| Ugaritic | ʕmsn 'load, cargo', of the same root (KTU 4.370:2; DULAT 163); Sivan (UF 22, 1990, 315) takes it as a name |
 
 ## Symmetric multi-family rivals
 
@@ -59,6 +59,6 @@ updated: 2026-12-16T21:18:11Z
 
 ## Notes
 
-Face β of the four-sided green jasper prism CHIC_309 from Myrtos-Pyrgos, X a-mi\*-se\*-nu\* (HM 2595; CHIC 1996, 287). Face α has \[044\]-ṯ with a seated cat between the two signs (Ferrara, Weingarten and Cadogan 2016, 88–91), γ ja-ro\*-re and δ 036-092-031. A man's name on ʿ-m-s 'to carry', the root of ja-ma-su Yaʿmasu on the Knossos bar CHIC_057, with the ʿ unwritten as there.
+Face β of the four-sided green jasper prism CHIC_309 from Myrtos-Pyrgos, X a-mi\*-se\*-nu\* (HM 2595; CHIC 1996, 287). Face α has mu\*-ṯ with a seated cat between the two signs (Ferrara, Weingarten and Cadogan 2016, 88–91), γ ja-wi\*-re and δ 036-092-031. A man's name on ʿ-m-s 'to carry', the root of ja-ma-su Yaʿmasu on the Knossos bar CHIC_057, with the ʿ unwritten as there.
 
 <!-- END kaphtor:record -->

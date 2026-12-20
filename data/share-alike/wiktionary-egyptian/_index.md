@@ -25,4 +25,4 @@ uv run --no-sync python tools/ane/query_egyptian_open.py wiktionary pr
 uv run --no-sync python tools/ane/query_egyptian_open.py wiktionary --gloss olive
 ```
 
-CC BY-SA 4.0 (Wiktionary / Kaikki.org). Comparative Egyptian lexicon only; never enters Linear A data or language-identification kernels.
+CC BY-SA 4.0 (Wiktionary / Kaikki.org). Comparative Egyptian lexicon only; never enters Linear A data or the frozen baseline kernels (read only as a comparative abjad rival by `auto_anchors_j.py --six-family`).

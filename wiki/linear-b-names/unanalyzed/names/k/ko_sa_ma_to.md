@@ -8,7 +8,7 @@ form: "ko-sa-ma-to"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "footnote_only"
-substantive: false
+substantive: true
 sites: ["KN", "PY"]
 created: 2026-12-13T14:02:17Z
 updated: 2026-12-13T14:34:21Z
@@ -34,6 +34,12 @@ Male personal name (Footnote only) · `𐀒𐀭𐀔𐀵`.
 | Greek certainty | Footnote only |
 | Greek candidates | Κοσμάτωρ, Κοσμητής, Κόρμαντος, κοσμάτωρ, κοσμητός |
 | Consonantal skeleton | `k-s-m-t` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Alalakh, language not given | ku-ša-am-ma-ti | candidate | Niedorf 2008, 490 | di Mino | Kušammati, a man. With Greek -os for -i, and o for u, it gives every sign. Rival: Greek \*Kosmātōr (Georgiev, DMic I 388). |
 
 ## Pylos prosopography (Nakassis 2013)
 

@@ -61,6 +61,6 @@ updated: 2026-12-10T16:50:26Z
 
 ## Notes
 
-Face α of the eight-sided veined agate prism CHIC_314 from Neapolis, NEAPOLIS S (8/8) 01, X 050-031-034 (AM 1938.1166; CHIC 1996, 291). Its other faces carry \[044\]-ta\* twice, ja-ro\*-re, X 050-007-018, X 046-044 with a non-script motif between the two signs, X 036-092-031, 018-043 twice, and \[044\]-ṯ with 044 restored.
+Face α of the eight-sided veined agate prism CHIC_314 from Neapolis, NEAPOLIS S (8/8) 01, X 050-031-034 (AM 1938.1166; CHIC 1996, 291). Its other faces carry mu\*-ta\* twice, ja-wi\*-re, X 050-007-018, X 046-044 with a non-script motif between the two signs, X 036-092-031, 018-043 twice, and mu\*-ṯ with 044 restored.
 
 <!-- END kaphtor:record -->

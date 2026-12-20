@@ -7,13 +7,7 @@
     "Krzyszkowska 2012, Seals from the Petras Cemetery (MoDIA 16)",
     "Younger 2019, Appendix A: Inscriptions in Cretan Hieroglyphic on Seal 484",
     "Del Freo 2024, Rapport 2016–2021 sur les textes en écriture hiéroglyphique crétoise, en linéaire A et en linéaire B",
-    "Civitillo, Ferrara & Meissner (eds.) 2024, Cretan Hieroglyphic, Cambridge University Press",
-    "Del Freo (2017), Rapport 2011-2015 sur les textes en écriture hiéroglyphique crétoise, en linéaire A et en linéaire B (Aegean Scripts, Incunabula Graeca 105, 3-30)",
-    "Krzyszkowska (2017), Further seals from the cemetery at Petras (MoDIA 21, 143-157)",
-    "Knappett, Pomadère et al. 2017, Deux dépôts MM IIA du secteur Pi à Malia (BCH 141.2, 485–552, DOI 10.4000/bch.560)",
-    "Alberti, Dionisio & Jasink (eds.) 2025, Meaningful Practices (Firenze University Press, DOI 10.36253/979-12-215-0765-2)",
-    "Santamaría 2025, A Social Network Approach to Cretan Hieroglyphic Seals (Classical Continuum, DOI 10.71160/CASU3920)",
-    "16th International Colloquium on Mycenaean Studies: Book of Abstracts (Madrid, 2025)"
+    "Civitillo, Ferrara & Meissner (eds.) 2024, Cretan Hieroglyphic, Cambridge University Press"
   ],
   "records": [
     {
@@ -188,6 +182,7 @@
       "cms_ref": null,
       "page_ref": 73,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -243,6 +238,7 @@
       "cms_ref": null,
       "page_ref": 73,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -304,6 +300,7 @@
       "cms_ref": null,
       "page_ref": 73,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -359,6 +356,7 @@
       "cms_ref": null,
       "page_ref": 75,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -414,6 +412,7 @@
       "cms_ref": null,
       "page_ref": 75,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_verified",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -470,6 +469,7 @@
       "cms_ref": null,
       "page_ref": 75,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -524,6 +524,7 @@
       "cms_ref": null,
       "page_ref": 77,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -579,6 +580,7 @@
       "cms_ref": null,
       "page_ref": 77,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -633,6 +635,7 @@
       "cms_ref": null,
       "page_ref": 77,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay"
@@ -684,6 +687,7 @@
       "cms_ref": null,
       "page_ref": 79,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -740,6 +744,7 @@
       "cms_ref": null,
       "page_ref": 79,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -796,6 +801,7 @@
       "cms_ref": null,
       "page_ref": 79,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -850,6 +856,7 @@
       "cms_ref": null,
       "page_ref": 81,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -904,6 +911,7 @@
       "cms_ref": null,
       "page_ref": 81,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -959,6 +967,7 @@
       "cms_ref": null,
       "page_ref": 81,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -1013,6 +1022,7 @@
       "cms_ref": null,
       "page_ref": 83,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -1068,6 +1078,7 @@
       "cms_ref": null,
       "page_ref": 83,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -1122,6 +1133,7 @@
       "cms_ref": null,
       "page_ref": 83,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -1177,6 +1189,7 @@
       "cms_ref": null,
       "page_ref": 85,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -1234,6 +1247,7 @@
       "cms_ref": null,
       "page_ref": 85,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -1290,6 +1304,7 @@
       "cms_ref": null,
       "page_ref": 85,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_verified",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -1297,7 +1312,7 @@
         "α CMS II, 8, 55.",
         "γ Ou 038-017-034-049 ?"
       ],
-      "adjudication_note": "B apparatus alternative 'Ou.. ?' parsed as primary"
+      "adjudication_note": "B apparatus alternative 'Ou. ?' parsed as primary"
     },
     {
       "id": "CHIC_022",
@@ -1346,6 +1361,7 @@
       "cms_ref": null,
       "page_ref": 87,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -1402,6 +1418,7 @@
       "cms_ref": null,
       "page_ref": 87,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -1456,6 +1473,7 @@
       "cms_ref": null,
       "page_ref": 87,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -1510,6 +1528,7 @@
       "cms_ref": null,
       "page_ref": 89,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -1565,6 +1584,7 @@
       "cms_ref": null,
       "page_ref": 89,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -1619,6 +1639,7 @@
       "cms_ref": null,
       "page_ref": 89,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -1674,6 +1695,7 @@
       "cms_ref": null,
       "page_ref": 91,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -1729,6 +1751,7 @@
       "cms_ref": null,
       "page_ref": 91,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -1767,6 +1790,7 @@
       "cms_ref": null,
       "page_ref": 93,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay"
@@ -1804,6 +1828,7 @@
       "cms_ref": null,
       "page_ref": 93,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay"
@@ -1841,6 +1866,7 @@
       "cms_ref": null,
       "page_ref": 93,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -1882,6 +1908,7 @@
       "cms_ref": null,
       "page_ref": 95,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -1920,6 +1947,7 @@
       "cms_ref": null,
       "page_ref": 95,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay"
@@ -1957,6 +1985,7 @@
       "cms_ref": null,
       "page_ref": 95,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay"
@@ -1994,6 +2023,7 @@
       "cms_ref": null,
       "page_ref": 97,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -2032,6 +2062,7 @@
       "cms_ref": null,
       "page_ref": 97,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -2073,6 +2104,7 @@
       "cms_ref": null,
       "page_ref": 97,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_verified",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -2114,6 +2146,7 @@
       "cms_ref": null,
       "page_ref": 99,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -2163,6 +2196,7 @@
       "cms_ref": null,
       "page_ref": 99,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -2203,6 +2237,7 @@
       "cms_ref": null,
       "page_ref": 99,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay"
@@ -2240,6 +2275,7 @@
       "cms_ref": null,
       "page_ref": 101,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -2281,6 +2317,7 @@
       "cms_ref": null,
       "page_ref": 101,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay"
@@ -2318,6 +2355,7 @@
       "cms_ref": null,
       "page_ref": 101,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -2358,6 +2396,7 @@
       "cms_ref": null,
       "page_ref": 103,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -2398,6 +2437,7 @@
       "cms_ref": null,
       "page_ref": 103,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_verified",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -2436,6 +2476,7 @@
       "cms_ref": null,
       "page_ref": 103,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_verified",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -2484,6 +2525,7 @@
       "cms_ref": null,
       "page_ref": 105,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay"
@@ -2535,6 +2577,7 @@
       "cms_ref": null,
       "page_ref": 107,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_verified",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -2591,6 +2634,7 @@
       "cms_ref": null,
       "page_ref": 109,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_verified",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -2647,6 +2691,7 @@
       "cms_ref": null,
       "page_ref": 109,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_verified",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -2702,6 +2747,7 @@
       "cms_ref": null,
       "page_ref": 111,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_verified",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -2761,6 +2807,7 @@
       "cms_ref": null,
       "page_ref": 111,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_verified",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -2823,6 +2870,7 @@
       "cms_ref": null,
       "page_ref": 113,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_verified",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -2879,6 +2927,7 @@
       "cms_ref": null,
       "page_ref": 113,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_verified",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -2935,6 +2984,7 @@
       "cms_ref": null,
       "page_ref": 115,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -2990,6 +3040,7 @@
       "cms_ref": null,
       "page_ref": 116,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_verified",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -3047,6 +3098,7 @@
       "cms_ref": null,
       "page_ref": 117,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -3131,6 +3183,7 @@
       "cms_ref": null,
       "page_ref": 119,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_verified",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -3189,6 +3242,7 @@
       "cms_ref": null,
       "page_ref": 119,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_verified",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -3251,6 +3305,7 @@
       "cms_ref": null,
       "page_ref": 121,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -3327,6 +3382,7 @@
       "cms_ref": null,
       "page_ref": 121,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -3406,6 +3462,7 @@
       "cms_ref": null,
       "page_ref": 123,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_verified",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -3463,6 +3520,7 @@
       "cms_ref": null,
       "page_ref": 123,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay"
@@ -3514,6 +3572,7 @@
       "cms_ref": null,
       "page_ref": 125,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_verified",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -3570,6 +3629,7 @@
       "cms_ref": null,
       "page_ref": 127,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay"
@@ -3621,6 +3681,7 @@
       "cms_ref": null,
       "page_ref": 127,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_verified",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -3671,6 +3732,7 @@
       "cms_ref": null,
       "page_ref": 129,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -3716,6 +3778,7 @@
       "cms_ref": null,
       "page_ref": 129,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay"
@@ -3746,6 +3809,7 @@
       "cms_ref": null,
       "page_ref": 133,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay"
@@ -3776,6 +3840,7 @@
       "cms_ref": null,
       "page_ref": 133,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -3816,6 +3881,7 @@
       "cms_ref": null,
       "page_ref": 135,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_verified",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -3857,6 +3923,7 @@
       "cms_ref": null,
       "page_ref": 135,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_verified",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -3899,6 +3966,7 @@
       "cms_ref": null,
       "page_ref": 135,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay"
@@ -3936,6 +4004,7 @@
       "cms_ref": null,
       "page_ref": 137,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -3976,6 +4045,7 @@
       "cms_ref": null,
       "page_ref": 137,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay"
@@ -4013,6 +4083,7 @@
       "cms_ref": null,
       "page_ref": 137,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -4053,6 +4124,7 @@
       "cms_ref": null,
       "page_ref": 139,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_verified",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -4094,6 +4166,7 @@
       "cms_ref": null,
       "page_ref": 139,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_verified",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -4135,6 +4208,7 @@
       "cms_ref": null,
       "page_ref": 139,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_verified",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -4176,6 +4250,7 @@
       "cms_ref": null,
       "page_ref": 141,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -4216,6 +4291,7 @@
       "cms_ref": null,
       "page_ref": 141,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay"
@@ -4253,6 +4329,7 @@
       "cms_ref": null,
       "page_ref": 141,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_verified",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -4294,6 +4371,7 @@
       "cms_ref": null,
       "page_ref": 143,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay"
@@ -4331,6 +4409,7 @@
       "cms_ref": null,
       "page_ref": 143,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay"
@@ -4368,6 +4447,7 @@
       "cms_ref": null,
       "page_ref": 145,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_verified",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -4406,6 +4486,7 @@
       "cms_ref": null,
       "page_ref": 145,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -4446,6 +4527,7 @@
       "cms_ref": null,
       "page_ref": 147,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay"
@@ -4483,6 +4565,7 @@
       "cms_ref": null,
       "page_ref": 147,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay"
@@ -4520,6 +4603,7 @@
       "cms_ref": null,
       "page_ref": 149,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay"
@@ -4557,6 +4641,7 @@
       "cms_ref": null,
       "page_ref": 149,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_verified",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -4598,6 +4683,7 @@
       "cms_ref": null,
       "page_ref": 151,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -4638,6 +4724,7 @@
       "cms_ref": null,
       "page_ref": 151,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay"
@@ -4675,6 +4762,7 @@
       "cms_ref": null,
       "page_ref": 153,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay"
@@ -4726,6 +4814,7 @@
       "cms_ref": null,
       "page_ref": 153,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_verified",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -4781,6 +4870,7 @@
       "cms_ref": null,
       "page_ref": 154,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay"
@@ -4832,6 +4922,7 @@
       "cms_ref": null,
       "page_ref": 157,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -4872,6 +4963,7 @@
       "cms_ref": null,
       "page_ref": 157,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay"
@@ -4909,6 +5001,7 @@
       "cms_ref": null,
       "page_ref": 159,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay"
@@ -4946,6 +5039,7 @@
       "cms_ref": null,
       "page_ref": 159,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -4984,6 +5078,7 @@
       "cms_ref": null,
       "page_ref": 159,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay"
@@ -5021,6 +5116,7 @@
       "cms_ref": null,
       "page_ref": 161,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay"
@@ -5058,6 +5154,7 @@
       "cms_ref": null,
       "page_ref": 161,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay"
@@ -5095,6 +5192,7 @@
       "cms_ref": null,
       "page_ref": 161,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_verified",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -5143,6 +5241,7 @@
       "cms_ref": null,
       "page_ref": 163,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_verified",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -5184,6 +5283,7 @@
       "cms_ref": null,
       "page_ref": 163,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -5224,6 +5324,7 @@
       "cms_ref": null,
       "page_ref": 163,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay"
@@ -5261,6 +5362,7 @@
       "cms_ref": null,
       "page_ref": 165,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -5301,6 +5403,7 @@
       "cms_ref": null,
       "page_ref": 165,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -5342,6 +5445,7 @@
       "cms_ref": null,
       "page_ref": 165,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -5410,6 +5514,7 @@
       "cms_ref": null,
       "page_ref": 167,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay"
@@ -5461,6 +5566,7 @@
       "cms_ref": null,
       "page_ref": 169,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_verified",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -5533,6 +5639,7 @@
       "cms_ref": null,
       "page_ref": 171,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_verified",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -5590,6 +5697,7 @@
       "cms_ref": null,
       "page_ref": 173,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_verified",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -5646,6 +5754,7 @@
       "cms_ref": null,
       "page_ref": 173,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -5700,6 +5809,7 @@
       "cms_ref": null,
       "page_ref": 175,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay"
@@ -5758,6 +5868,7 @@
       "cms_ref": null,
       "page_ref": 175,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_verified",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -5814,6 +5925,7 @@
       "cms_ref": null,
       "page_ref": 176,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_verified",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -5859,6 +5971,7 @@
       "cms_ref": null,
       "page_ref": 178,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay"
@@ -5924,6 +6037,7 @@
       "cms_ref": null,
       "page_ref": 180,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -5980,6 +6094,7 @@
       "cms_ref": null,
       "page_ref": 184,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay"
@@ -6024,6 +6139,7 @@
       "cms_ref": null,
       "page_ref": 188,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -6057,6 +6173,7 @@
       "cms_ref": "CMS II, 8, 90",
       "page_ref": 193,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -6090,6 +6207,7 @@
       "cms_ref": "CMS II, 8, 89",
       "page_ref": 193,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -6112,6 +6230,7 @@
         {
           "face": "a",
           "sequence": "042-052-034-045 0",
+          "sequence_di_mino": "034-045-042-052",
           "direction": "ring",
           "state": "signs",
           "reader_confidence": "high"
@@ -6123,6 +6242,7 @@
       "cms_ref": "CMS II, 8, 84",
       "page_ref": 193,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay"
@@ -6153,6 +6273,7 @@
       "cms_ref": "CMS II, 6, •",
       "page_ref": 193,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -6186,6 +6307,7 @@
       "cms_ref": "CMS II, 6, •",
       "page_ref": 195,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay"
@@ -6216,6 +6338,7 @@
       "cms_ref": "CMS II, 6, •",
       "page_ref": 195,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -6249,6 +6372,7 @@
       "cms_ref": "CMS II, 6, •",
       "page_ref": 195,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay"
@@ -6279,6 +6403,7 @@
       "cms_ref": "CMS II, 6, •",
       "page_ref": 195,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay"
@@ -6309,6 +6434,7 @@
       "cms_ref": "CMS II, 6, •",
       "page_ref": 197,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay"
@@ -6339,6 +6465,7 @@
       "cms_ref": "CMS •, •",
       "page_ref": 197,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay"
@@ -6357,7 +6484,7 @@
       "sign_sequences": [
         {
           "face": "a",
-          "sequence": "070-028-041 0",
+          "sequence": "070-028-041 {!} 0",
           "direction": "ring",
           "state": "signs",
           "reader_confidence": "high"
@@ -6369,9 +6496,11 @@
       "cms_ref": "CMS II, 6, •",
       "page_ref": 197,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
-      "material": "clay"
+      "material": "clay",
+      "epigraphic_note": "CHIC p. 191 (#133 PYR I (1/1) 01): 070-028-041 in a ring, with a sign used as decoration, {!}, after 041. Ferrara, Montecchi and Valério (2023, 117 n. 4) cite #133 among the inscriptions whose graph they set aside as damaged or uncertain."
     },
     {
       "id": "CHIC_134",
@@ -6399,6 +6528,7 @@
       "cms_ref": "CMS II, 8, 56",
       "page_ref": 197,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -6432,6 +6562,7 @@
       "cms_ref": "CMS V, Suppl. 1B, 326",
       "page_ref": 199,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -6465,6 +6596,7 @@
       "cms_ref": "CMS V, Suppl. 1B, 325",
       "page_ref": 199,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -6498,6 +6630,7 @@
       "cms_ref": "CMS V, Suppl. 1B, 327",
       "page_ref": 199,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -6531,6 +6664,7 @@
       "cms_ref": "CMS II, 7, 215",
       "page_ref": 199,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -6562,6 +6696,7 @@
       "cms_ref": "CMS II, 8, 80",
       "page_ref": 201,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -6595,6 +6730,7 @@
       "cms_ref": "CMS II, 8, 64",
       "page_ref": 201,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -6629,6 +6765,7 @@
       "cms_ref": "CMS II, 8, 86",
       "page_ref": 201,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -6662,6 +6799,7 @@
       "cms_ref": "CMS II, 8, 75",
       "page_ref": 201,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -6695,6 +6833,7 @@
       "cms_ref": "CMS II, 8, 81",
       "page_ref": 203,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -6729,6 +6868,7 @@
       "cms_ref": "CMS II, 8, 77",
       "page_ref": 203,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -6762,6 +6902,7 @@
       "cms_ref": "CMS II, 8, 78",
       "page_ref": 203,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -6795,6 +6936,7 @@
       "cms_ref": "CMS II, 8, 87",
       "page_ref": 203,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -6828,6 +6970,7 @@
       "cms_ref": "CMS II, 8, 88",
       "page_ref": 205,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -6861,6 +7004,7 @@
       "cms_ref": "CMS II, 6, •",
       "page_ref": 205,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay"
@@ -6891,6 +7035,7 @@
       "cms_ref": "CMS II, 6, •",
       "page_ref": 205,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay"
@@ -6921,6 +7066,7 @@
       "cms_ref": "CMS II, 6, •",
       "page_ref": 205,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay"
@@ -6951,6 +7097,7 @@
       "cms_ref": "CMS II, 5, 239",
       "page_ref": 207,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -6985,6 +7132,7 @@
       "cms_ref": "CMS II, 7, 213",
       "page_ref": 207,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay"
@@ -7015,6 +7163,7 @@
       "cms_ref": "CMS II, 7, 214",
       "page_ref": 207,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -7048,6 +7197,7 @@
       "cms_ref": "CMS II, 6, •",
       "page_ref": 207,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay"
@@ -7078,6 +7228,7 @@
       "cms_ref": "CMS II, 6, •",
       "page_ref": 209,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay"
@@ -7108,6 +7259,7 @@
       "cms_ref": "CMS II, 8, 74",
       "page_ref": 209,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -7141,6 +7293,7 @@
       "cms_ref": "CMS II, 8, 82",
       "page_ref": 209,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay"
@@ -7171,6 +7324,7 @@
       "cms_ref": "CMS II, 8, 65",
       "page_ref": 209,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -7206,6 +7360,7 @@
       "cms_ref": "CMS II, 8, 63",
       "page_ref": 211,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -7240,6 +7395,7 @@
       "cms_ref": "CMS II, 8, 62",
       "page_ref": 211,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -7274,6 +7430,7 @@
       "cms_ref": "CMS II, 8, 83",
       "page_ref": 211,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -7307,6 +7464,7 @@
       "cms_ref": "CMS II, 8, 67",
       "page_ref": 211,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -7340,6 +7498,7 @@
       "cms_ref": "CMS II, 8, 68",
       "page_ref": 213,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -7374,6 +7533,7 @@
       "cms_ref": "CMS II, 8, 79",
       "page_ref": 213,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -7409,6 +7569,7 @@
       "cms_ref": "CMS II, 8, 76",
       "page_ref": 213,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -7442,6 +7603,7 @@
       "cms_ref": "CMS II, 8, 73",
       "page_ref": 213,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -7475,6 +7637,7 @@
       "cms_ref": "CMS II, 8, 71",
       "page_ref": 215,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -7508,6 +7671,7 @@
       "cms_ref": "CMS II, 8, 72",
       "page_ref": 215,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -7541,6 +7705,7 @@
       "cms_ref": "CMS II, 8, 69",
       "page_ref": 215,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -7576,6 +7741,7 @@
       "cms_ref": "CMS II, 8, 70",
       "page_ref": 215,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -7611,6 +7777,7 @@
       "cms_ref": "CMS II, 6, •",
       "page_ref": 217,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay"
@@ -7641,6 +7808,7 @@
       "cms_ref": "CMS II, 6, •",
       "page_ref": 217,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -7674,6 +7842,7 @@
       "cms_ref": "CMS II, 6, •",
       "page_ref": 217,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -7707,6 +7876,7 @@
       "cms_ref": "CMS II, 6, •",
       "page_ref": 217,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -7741,6 +7911,7 @@
       "cms_ref": "CMS II, 6, •",
       "page_ref": 217,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay"
@@ -7771,6 +7942,7 @@
       "cms_ref": "CMS II, 8, 66",
       "page_ref": 219,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -7804,6 +7976,7 @@
       "cms_ref": "CMS II, 8, 120",
       "page_ref": 219,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
@@ -7837,6 +8010,7 @@
       "cms_ref": "CMS II, 8, 57",
       "page_ref": 219,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay"
@@ -7874,6 +8048,7 @@
       "cms_ref": "CMS II, 8, 29",
       "page_ref": 219,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay"
@@ -7904,6 +8079,7 @@
       "cms_ref": "CMS III, •",
       "page_ref": 222,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "Stéatite",
@@ -7937,6 +8113,7 @@
       "cms_ref": "CMS VII, 255",
       "page_ref": 222,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "Jaspe vert",
@@ -7968,6 +8145,7 @@
       "cms_ref": "CMS X, 53",
       "page_ref": 222,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "Substance métallique",
@@ -7999,6 +8177,7 @@
       "cms_ref": "CMS XII, 101",
       "page_ref": 222,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "Jaspe vert",
@@ -8030,6 +8209,7 @@
       "cms_ref": "CMS XII, 102",
       "page_ref": 224,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "Jaspe brun",
@@ -8061,6 +8241,7 @@
       "cms_ref": "CMS •, •",
       "page_ref": 224,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "Jaspe vert",
@@ -8098,9 +8279,11 @@
       "cms_ref": "CMS VI, •",
       "page_ref": 224,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
-      "material": "Cornaline blanche"
+      "material": "Cornaline blanche",
+      "epigraphic_note": "CHIC p. 219 (#186 KALO HORIO S (1/1) 01): X 028-061-049-047 in a ring with an initial cross. CHIC (1996, 63) takes the sign after an initial cross as the first, the reading then running either way."
     },
     {
       "id": "CHIC_187",
@@ -8128,6 +8311,7 @@
       "cms_ref": "CMS III, •",
       "page_ref": 224,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "Cristal de roche"
@@ -8158,6 +8342,7 @@
       "cms_ref": "CMS II, Suppl. 1, •",
       "page_ref": 226,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "Stéatite noire"
@@ -8188,6 +8373,7 @@
       "cms_ref": "CMS II, Suppl. 1, •",
       "page_ref": 226,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "Stéatite noire"
@@ -8218,6 +8404,7 @@
       "cms_ref": "CMS IV, 131",
       "page_ref": 226,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "Pierre brune tachetée"
@@ -8248,6 +8435,7 @@
       "cms_ref": "CMS II, 2, 249",
       "page_ref": 226,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "Calcédoine bleu pâle"
@@ -8278,6 +8466,7 @@
       "cms_ref": "CMS VI, •",
       "page_ref": 228,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "Métal"
@@ -8308,6 +8497,7 @@
       "cms_ref": "CMS VI, •",
       "page_ref": 228,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "Jaspe vert"
@@ -8338,6 +8528,7 @@
       "cms_ref": "CMS VI, •",
       "page_ref": 228,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "Calcédoine"
@@ -8368,6 +8559,7 @@
       "cms_ref": "CMS VII, 41",
       "page_ref": 228,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "Jaspe vert",
@@ -8399,6 +8591,7 @@
       "cms_ref": "CMS VI, •",
       "page_ref": 228,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_only",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "Calcédoine",
@@ -8433,6 +8626,7 @@
       "cms_ref": "CMS II, Suppl. 1, •",
       "page_ref": 230,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "Stéatite noire"
@@ -8463,6 +8657,7 @@
       "cms_ref": "CMS VI, •",
       "page_ref": 230,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "Calcédoine"
@@ -8493,6 +8688,7 @@
       "cms_ref": "CMS II, 2, 112",
       "page_ref": 230,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "Ivoire",
@@ -8515,6 +8711,7 @@
         {
           "face": "α",
           "sequence": "029-041-056-038-077 ><",
+          "sequence_di_mino": "038-077-056-041-029",
           "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
@@ -8526,6 +8723,7 @@
       "cms_ref": "CMS II, 2, 227",
       "page_ref": 230,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "Sardoine",
@@ -8559,6 +8757,7 @@
       "cms_ref": "CMS XI, 73",
       "page_ref": 230,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "Stéatite noire",
@@ -8600,6 +8799,7 @@
       "cms_ref": "CMS II, 1, 394",
       "page_ref": 232,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Ivoire"
@@ -8637,6 +8837,7 @@
       "cms_ref": "CMS VI, •",
       "page_ref": 232,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Stéatite verte"
@@ -8667,6 +8868,7 @@
       "cms_ref": "CMS II, 3, 151",
       "page_ref": 232,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Stéatite brun sombre à vert olive"
@@ -8704,6 +8906,7 @@
       "cms_ref": "CMS VII, 35",
       "page_ref": 234,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Agate grise et blanche",
@@ -8745,6 +8948,7 @@
       "cms_ref": "CMS III, •",
       "page_ref": 234,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "Onyx",
@@ -8786,6 +8990,7 @@
       "cms_ref": "CMS II, 1, 420",
       "page_ref": 234,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Ivoire"
@@ -8816,6 +9021,7 @@
       "cms_ref": "CMS II, 2, 220",
       "page_ref": 237,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Stéatite noire"
@@ -8846,6 +9052,7 @@
       "cms_ref": "CMS III, •",
       "page_ref": 237,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Stéatite olivâtre"
@@ -8876,6 +9083,7 @@
       "cms_ref": "CMS III, •",
       "page_ref": 237,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Stéatite olivâtre"
@@ -8906,6 +9114,7 @@
       "cms_ref": "CMS III, •",
       "page_ref": 237,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Stéatite olivâtre"
@@ -8936,6 +9145,7 @@
       "cms_ref": "CMS VI, •",
       "page_ref": 239,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Stéatite jaune"
@@ -8966,6 +9176,7 @@
       "cms_ref": "CMS VI, •",
       "page_ref": 239,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Stéatite brun noir"
@@ -8996,6 +9207,7 @@
       "cms_ref": "CMS XI, 299",
       "page_ref": 239,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Stéatite brune"
@@ -9026,6 +9238,7 @@
       "cms_ref": "CMS VI, •",
       "page_ref": 239,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Stéatite jaune",
@@ -9059,6 +9272,7 @@
       "cms_ref": "CMS VII, 28",
       "page_ref": 241,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Stéatite crème et verte",
@@ -9092,6 +9306,7 @@
       "cms_ref": "CMS IX, 22",
       "page_ref": 241,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Stéatite gris jaune",
@@ -9125,6 +9340,7 @@
       "cms_ref": "CMS IX, 23",
       "page_ref": 241,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Stéatite brunâtre",
@@ -9158,6 +9374,7 @@
       "cms_ref": "CMS XI, 10",
       "page_ref": 241,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Stéatite brun sombre",
@@ -9191,6 +9408,7 @@
       "cms_ref": "CMS XI, 11",
       "page_ref": 243,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Stéatite brune",
@@ -9224,6 +9442,7 @@
       "cms_ref": "CMS XI, 81",
       "page_ref": 243,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_verified",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Stéatite vert olive clair",
@@ -9258,6 +9477,7 @@
       "cms_ref": "CMS XI, 331",
       "page_ref": 243,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_only",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "Pierre dure ?",
@@ -9293,6 +9513,7 @@
       "cms_ref": "CMS XII, 83",
       "page_ref": 243,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Stéatite verte",
@@ -9326,6 +9547,7 @@
       "cms_ref": "CMS XII, 84",
       "page_ref": 245,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Stéatite crème et fauve",
@@ -9359,6 +9581,7 @@
       "cms_ref": "CMS XII, 93",
       "page_ref": 245,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Agate rouge et blanche",
@@ -9366,7 +9589,8 @@
         "Site: CR (?)—uncertain Cretan provenance.",
         "\"Quasi hieroglyphs\" CMS."
       ],
-      "authenticity": "quasi-hieroglyphs (CHIC 1996, 239: italicized transcription citing '« Quasi hieroglyphs » CMS'; non-standard fish, curved branch, and starburst-quadruped motifs)"
+      "authenticity": "quasi-hieroglyphs (CHIC 1996, 239, citing '« Quasi hieroglyphs » CMS'; 068 in italics)",
+      "epigraphic_note": "CHIC p. 239 (#225 CR (?) S (1/3) 17): 068-009-011 ><, with 068 in italics. In the drawing on p. 238 the figure at the place of 068 is a fish-like body with fins and a forked tail, unlike the two branches of 068, and the figure at the place of 011 is rounded, with a circle and pointed rays, and not clearly a horned head. The middle figure, a bar with one projection, can be the hand, 009. The group is left unread."
     },
     {
       "id": "CHIC_226",
@@ -9394,6 +9618,7 @@
       "cms_ref": "CMS VI, •",
       "page_ref": 245,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Stéatite blanche"
@@ -9424,6 +9649,7 @@
       "cms_ref": "CMS II, 2, 277",
       "page_ref": 245,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Stéatite miel"
@@ -9454,6 +9680,7 @@
       "cms_ref": "CMS •, •",
       "page_ref": 247,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "Stéatite verdâtre",
@@ -9487,6 +9714,7 @@
       "cms_ref": "CMS II, 2, 230",
       "page_ref": 247,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_verified",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Onyx pâle",
@@ -9521,6 +9749,7 @@
       "cms_ref": "CMS •, •",
       "page_ref": 247,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "Stéatite verte",
@@ -9554,6 +9783,7 @@
       "cms_ref": "CMS II, 2, 100",
       "page_ref": 247,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Stéatite jaunâtre"
@@ -9584,6 +9814,7 @@
       "cms_ref": "CMS II, 2, 103",
       "page_ref": 249,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Stéatite gris vert"
@@ -9614,6 +9845,7 @@
       "cms_ref": "CMS II, 2, 116",
       "page_ref": 249,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Stéatite brun clair"
@@ -9644,6 +9876,7 @@
       "cms_ref": "CMS II, 2, 168",
       "page_ref": 249,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Conglomérat noir et orange"
@@ -9674,6 +9907,7 @@
       "cms_ref": "CMS II, Suppl. 1, •",
       "page_ref": 249,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Stéatite blanche",
@@ -9707,6 +9941,7 @@
       "cms_ref": "CMS II, 2, 78",
       "page_ref": 251,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Stéatite noirâtre"
@@ -9737,6 +9972,7 @@
       "cms_ref": "CMS II, 2, 269",
       "page_ref": 251,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Stéatite vert olive"
@@ -9767,6 +10003,7 @@
       "cms_ref": "CMS V, 25",
       "page_ref": 251,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Stéatite gris vert"
@@ -9797,6 +10034,7 @@
       "cms_ref": "CMS VI, •",
       "page_ref": 251,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_verified",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Stéatite blanche",
@@ -9833,6 +10071,7 @@
       "cms_ref": "CMS III, •",
       "page_ref": 253,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Calcédoine",
@@ -9870,6 +10109,7 @@
       "cms_ref": "CMS VI, •",
       "page_ref": 253,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "apparatus": [
@@ -9910,6 +10150,7 @@
       "cms_ref": "CMS III, •",
       "page_ref": 253,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Cristal de roche"
@@ -9947,6 +10188,7 @@
       "cms_ref": "CMS XI, 12",
       "page_ref": 253,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Jaspe vert sombre"
@@ -9984,6 +10226,7 @@
       "cms_ref": "CMS XII, 72",
       "page_ref": 255,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Stéatite brunâtre"
@@ -10021,6 +10264,7 @@
       "cms_ref": "CMS XII, 115",
       "page_ref": 255,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Cristal de roche"
@@ -10058,6 +10302,7 @@
       "cms_ref": "CMS VI, •",
       "page_ref": 255,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Stéatite brun noirâtre"
@@ -10095,6 +10340,7 @@
       "cms_ref": "CMS IV, 156",
       "page_ref": 255,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Jaspe vert",
@@ -10133,6 +10379,7 @@
       "cms_ref": "CMS II, 2, 259",
       "page_ref": 257,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Stéatite blanche"
@@ -10170,6 +10417,7 @@
       "cms_ref": "CMS •, •",
       "page_ref": 257,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Jaspe vert"
@@ -10207,6 +10455,7 @@
       "cms_ref": "CMS •, Suppl. •, •",
       "page_ref": 257,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Stéatite brunâtre"
@@ -10251,6 +10500,7 @@
       "cms_ref": "CMS VI, •",
       "page_ref": 259,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Stéatite verte",
@@ -10300,6 +10550,7 @@
       "cms_ref": "CMS II, 1, 393",
       "page_ref": 259,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Ivoire",
@@ -10347,6 +10598,7 @@
       "cms_ref": "CMS II, 2, 296",
       "page_ref": 259,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Onyx"
@@ -10391,6 +10643,7 @@
       "cms_ref": "CMS IV, 137",
       "page_ref": 259,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Jaspe gris et brun",
@@ -10439,6 +10692,7 @@
       "cms_ref": "CMS VI, •",
       "page_ref": 261,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_verified",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Cornaline blanche",
@@ -10473,6 +10727,7 @@
       "cms_ref": "CMS VI, •",
       "page_ref": 261,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "Cornaline blanche"
@@ -10517,6 +10772,7 @@
       "cms_ref": "CMS VI, •",
       "page_ref": 261,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Cornaline rouge",
@@ -10565,6 +10821,7 @@
       "cms_ref": "CMS XI, 13",
       "page_ref": 261,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Cornaline jaune brun",
@@ -10605,6 +10862,7 @@
       "cms_ref": "CMS VI, •",
       "page_ref": 263,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Stéatite blanche",
@@ -10653,6 +10911,7 @@
       "cms_ref": "CMS XII, 89",
       "page_ref": 263,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Jaspe rouge et noir"
@@ -10697,6 +10956,7 @@
       "cms_ref": "CMS XII, 110",
       "page_ref": 263,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Agate blanche ou calcédoine"
@@ -10741,6 +11001,7 @@
       "cms_ref": "CMS XII, 117",
       "page_ref": 263,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Basalte ?"
@@ -10785,6 +11046,7 @@
       "cms_ref": "CMS XII, 10 D",
       "page_ref": 265,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Jaspe vert"
@@ -10829,6 +11091,7 @@
       "cms_ref": "CMS VI, 92",
       "page_ref": 265,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Jaspe vert"
@@ -10873,6 +11136,7 @@
       "cms_ref": "CMS VI, •",
       "page_ref": 265,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Cornaline blanche",
@@ -10920,6 +11184,7 @@
       "cms_ref": "CMS •, •",
       "page_ref": 265,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Jaspe vert"
@@ -10964,6 +11229,7 @@
       "cms_ref": "CMS VII, 36",
       "page_ref": 267,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Agate jaune",
@@ -11015,6 +11281,7 @@
       "cms_ref": "CMS III, •",
       "page_ref": 267,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_verified",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Jaspe vert",
@@ -11063,6 +11330,7 @@
       "cms_ref": "CMS III, •",
       "page_ref": 267,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Calcédoine",
@@ -11115,6 +11383,7 @@
       "cms_ref": "CMS IV, 27 D",
       "page_ref": 267,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Cristal de roche",
@@ -11162,6 +11431,7 @@
       "cms_ref": "CMS II, 2, 244",
       "page_ref": 269,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Stéatite vert olive",
@@ -11214,6 +11484,7 @@
       "cms_ref": "CMS IX, 21 D",
       "page_ref": 269,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_verified",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "apparatus": [
@@ -11264,6 +11535,7 @@
       "cms_ref": "CMS X, 312",
       "page_ref": 269,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_verified",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "apparatus": [
@@ -11312,6 +11584,7 @@
       "cms_ref": "CMS XII, 105",
       "page_ref": 269,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_verified",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "apparatus": [
@@ -11360,6 +11633,7 @@
       "cms_ref": "CMS •, •",
       "page_ref": 271,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_only",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "Jaspe vert"
@@ -11404,6 +11678,7 @@
       "cms_ref": "CMS IV, 135",
       "page_ref": 271,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_verified",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Stéatite brune",
@@ -11452,6 +11727,7 @@
       "cms_ref": "CMS IV, 29 D",
       "page_ref": 271,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_verified",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Jaspe vert",
@@ -11486,6 +11762,7 @@
       "cms_ref": "CMS XII, 111",
       "page_ref": 273,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Calcédoine jaune pâle",
@@ -11527,6 +11804,7 @@
       "cms_ref": "CMS •, Suppl. •, •",
       "page_ref": 273,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Stéatite vert clair",
@@ -11558,6 +11836,7 @@
       "cms_ref": "CMS III, •",
       "page_ref": 273,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Calcédoine"
@@ -11588,6 +11867,7 @@
       "cms_ref": "CMS IV, 128",
       "page_ref": 275,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Stéatite brune"
@@ -11618,11 +11898,13 @@
       "cms_ref": "CMS II, Suppl. 1, •",
       "page_ref": 275,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_verified",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "apparatus": [
         "α 019 ou 011 ?"
       ],
+      "epigraphic_note": "CHIC's drawing sets a 036 in braces, as decoration, after the group 008-019-036, and dots 019 and 036 (CHIC 1996, 269).",
       "adjudication_note": "B apparatus alternative '019 ou 011 ?' parsed as face",
       "material": null
     },
@@ -11666,6 +11948,7 @@
       "cms_ref": "CMS VI, •",
       "page_ref": 275,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Jaspe vert"
@@ -11703,6 +11986,7 @@
       "cms_ref": "CMS XII, 70",
       "page_ref": 277,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Stéatite crème",
@@ -11741,6 +12025,7 @@
       "cms_ref": "CMS XII, 87",
       "page_ref": 277,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Stéatite crème",
@@ -11779,6 +12064,7 @@
       "cms_ref": "CMS III, •",
       "page_ref": 277,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Jaspe vert",
@@ -11826,6 +12112,7 @@
       "cms_ref": "CMS XII, 112",
       "page_ref": 279,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Cornaline brun sombre",
@@ -11871,6 +12158,7 @@
       "cms_ref": "CMS II, Suppl. 1, •",
       "page_ref": 279,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Stéatite blanche"
@@ -11915,6 +12203,7 @@
       "cms_ref": "CMS V, Suppl. 1B, 337",
       "page_ref": 279,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_verified",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Stéatite noire",
@@ -11963,6 +12252,7 @@
       "cms_ref": "CMS I, Suppl., 73",
       "page_ref": 281,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Jaspe vert",
@@ -12008,6 +12298,7 @@
       "cms_ref": "CMS II, 2, 315",
       "page_ref": 281,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_verified",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Stéatite noire",
@@ -12064,6 +12355,7 @@
       "cms_ref": "CMS II, 2, 217",
       "page_ref": 281,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Marbre blanc jaune",
@@ -12118,6 +12410,7 @@
       "cms_ref": "CMS II, 2, 256",
       "page_ref": 283,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Jaspe vert",
@@ -12140,6 +12433,7 @@
         {
           "face": "alpha",
           "sequence": "X 025-049 (•?) 040 (•?)",
+          "sequence_di_mino": "X",
           "direction": "unmarked",
           "state": "signs",
           "reader_confidence": "low"
@@ -12179,6 +12473,7 @@
       "cms_ref": "CMS •, Suppl. •, •",
       "page_ref": 283,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "Stéatite blanche",
@@ -12238,6 +12533,7 @@
       "cms_ref": "CMS II, 2, 316",
       "page_ref": 283,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Jaspe gris sombre",
@@ -12293,6 +12589,7 @@
       "cms_ref": "CMS VI, •",
       "page_ref": 285,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Cornaline rouge"
@@ -12344,6 +12641,7 @@
       "cms_ref": "CMS VI, •",
       "page_ref": 285,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Cornaline blanche"
@@ -12395,6 +12693,7 @@
       "cms_ref": "CMS XI, 14",
       "page_ref": 285,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_verified",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Cornaline",
@@ -12451,6 +12750,7 @@
       "cms_ref": "CMS VII, 40",
       "page_ref": 287,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Jaspe vert",
@@ -12503,6 +12803,7 @@
       "cms_ref": "CMS X, 52",
       "page_ref": 287,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_verified",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Stéatite jaune pâle",
@@ -12559,6 +12860,7 @@
       "cms_ref": "CMS XII, 106",
       "page_ref": 287,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Agate blanche et grise",
@@ -12611,6 +12913,7 @@
       "cms_ref": "CMS XII, 107",
       "page_ref": 289,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Calcédoine",
@@ -12666,6 +12969,7 @@
       "cms_ref": "CMS XII, 109",
       "page_ref": 289,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Calcédoine",
@@ -12722,6 +13026,7 @@
       "cms_ref": "CMS XII, 113",
       "page_ref": 289,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Jaspe vert",
@@ -12775,6 +13080,7 @@
       "cms_ref": "CMS IV, 136",
       "page_ref": 291,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_verified",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Jaspe vert",
@@ -12828,6 +13134,7 @@
       "cms_ref": "CMS III, •",
       "page_ref": 291,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_verified",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Or",
@@ -12886,6 +13193,7 @@
       "cms_ref": "CMS •, •",
       "page_ref": 291,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "Stéatite noire tachée de vert",
@@ -12940,6 +13248,7 @@
       "cms_ref": "CMS VI, •",
       "page_ref": 293,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Jaspe vert foncé"
@@ -12990,7 +13299,8 @@
       "museum": "HM 2595",
       "cms_ref": "CMS II, Suppl. 1, •",
       "page_ref": 293,
-      "source": "CHIC (Olivier & Godart 1996); Ferrara, Weingarten & Cadogan 2016",
+      "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Jaspe vert",
@@ -13043,6 +13353,7 @@
       "cms_ref": "CMS I, 425",
       "page_ref": 293,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Cornaline",
@@ -13097,6 +13408,7 @@
       "cms_ref": "CMS IV, 138",
       "page_ref": 295,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "apparatus": [
@@ -13152,6 +13464,7 @@
       "cms_ref": "CMS VI, •",
       "page_ref": 295,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_verified",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Jaspe vert foncé",
@@ -13190,6 +13503,7 @@
       "cms_ref": "CMS II, Suppl. 1, •",
       "page_ref": 295,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_only",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "Ivoire"
@@ -13283,6 +13597,7 @@
       "cms_ref": "CMS VI, •",
       "page_ref": 297,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Agate veinée",
@@ -13324,6 +13639,7 @@
       "cms_ref": "CMS II, 1, 391",
       "page_ref": 297,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "Ivoire",
@@ -13357,6 +13673,7 @@
       "cms_ref": null,
       "page_ref": 301,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "apparatus": [
@@ -13380,17 +13697,20 @@
         {
           "face": "a",
           "sequence": "042-057-010-034-028-093-065 ><",
+          "sequence_di_mino": "042-057-088 034-028-049-065 ><",
           "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
       ],
+      "epigraphic_note": "CHIC (1996, 295) prints the third sign as 010 and the sixth as 093, both in italics, with 088 and 049 as alternatives. di Mino reads 088, a narrow bent band with a straight-cut end and no foot, and 049, whose middle and right strokes a crack has damaged. The space between the two words is di Mino's.",
       "identification": "Yb 02",
       "edition_ref": "Mu I, 37.",
       "museum": "MASM M 67/260",
       "cms_ref": null,
       "page_ref": 301,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "apparatus": [
@@ -13426,6 +13746,7 @@
       "cms_ref": null,
       "page_ref": 303,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "apparatus": [
@@ -13460,6 +13781,7 @@
       "cms_ref": null,
       "page_ref": 305,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "apparatus": [
@@ -13483,17 +13805,20 @@
         {
           "face": "a",
           "sequence": "041-059-025 >?",
+          "sequence_di_mino": "041-060-025 >?",
           "direction": "uncertain",
           "state": "signs",
           "reader_confidence": "high"
         }
       ],
+      "epigraphic_note": "CHIC (1996, 299) prints the middle sign as 059. di Mino reads 060: on the photograph (CHIC 1996, 298) the shaft ends in a point with a short slanting stroke, the shape of the other hooks from Malia, not in a rounded crook.",
       "identification": "Yb 05",
       "edition_ref": "Mu I, 40.",
       "museum": "MASM 68 M/H 205",
       "cms_ref": null,
       "page_ref": 305,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "Argile"
@@ -13524,6 +13849,7 @@
       "cms_ref": null,
       "page_ref": 307,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "Argile"
@@ -13543,6 +13869,7 @@
         {
           "face": "a",
           "sequence": "X 008-068",
+          "sequence_di_mino": "X 096-068",
           "direction": "unmarked",
           "state": "signs",
           "reader_confidence": "high"
@@ -13554,6 +13881,7 @@
       "cms_ref": null,
       "page_ref": 307,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "apparatus": [
@@ -13588,6 +13916,7 @@
       "cms_ref": null,
       "page_ref": 311,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "Argile"
@@ -13618,6 +13947,7 @@
       "cms_ref": null,
       "page_ref": 311,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "Argile"
@@ -13648,6 +13978,7 @@
       "cms_ref": null,
       "page_ref": 315,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "Argile"
@@ -13678,6 +14009,7 @@
       "cms_ref": null,
       "page_ref": 315,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "apparatus": [
@@ -13711,6 +14043,7 @@
       "cms_ref": null,
       "page_ref": 317,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "apparatus": [
@@ -13745,6 +14078,7 @@
       "cms_ref": null,
       "page_ref": 321,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "Calcaire bleu",
@@ -13778,6 +14112,7 @@
       "cms_ref": null,
       "page_ref": 323,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "Argile"
@@ -13808,6 +14143,7 @@
       "cms_ref": null,
       "page_ref": 323,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_unverified",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "Argile"
@@ -13838,6 +14174,7 @@
       "cms_ref": null,
       "page_ref": 324,
       "source": "CHIC (Olivier & Godart 1996)",
+      "extraction_provenance": "channel_a_only",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "apparatus": [
@@ -14090,7 +14427,7 @@
           "raw_transcription": "070-019"
         }
       ],
-      "source": "CMS II.6, no. 230; Del Freo 2008; Ferrara, Weingarten & Cadogan 2016, 2024",
+      "source": "CMS II.6, no. 230; Del Freo 2008: 200 n. 6 (PYR I (1/1) 02 = #133bis); Weingarten 2015: 73-74, Fig. 7; Ferrara, Weingarten & Cadogan 2016: 82-86, Fig. 5:4, 94; Ferrara, Weingarten & Cadogan 2024, BSA 119, item 11, Fig. 12",
       "review_status": "SOURCE_BACKED",
       "reconciliation": {
         "concordance": "PYR I (1/1) 02 = #133bis = MP/94/2 = CMS II.6, no. 230",
@@ -14146,7 +14483,7 @@
           "raw_transcription": "008"
         }
       ],
-      "source": "CMS II.8.1, Nr. 15, p. 161",
+      "source": "CMS II.8.1, Nr. 15, p. 161 (KSM P92/SF162); Weingarten in Evely et al., Labyrinth: 177-178 n. 19; Macdonald 2000: 63, Fig. 15",
       "review_status": "SOURCE_BACKED",
       "reconciliation": {
         "single_isolated_sign": true,
@@ -14184,8 +14521,8 @@
         {
           "face": "a",
           "state": "signs",
-          "sequence": "049-045-056",
-          "raw_transcription": "049-045-056",
+          "sequence": "049-034-056",
+          "raw_transcription": "049-034-056",
           "tokens": [
             {
               "t": "sign",
@@ -14194,7 +14531,7 @@
             },
             {
               "t": "sign",
-              "v": "045",
+              "v": "034",
               "certain": true
             },
             {
@@ -14209,12 +14546,12 @@
         {
           "face": "b",
           "state": "signs",
-          "sequence": "055-005-031",
-          "raw_transcription": "055-005-031",
+          "sequence": "057-005-031",
+          "raw_transcription": "057-005-031",
           "tokens": [
             {
               "t": "sign",
-              "v": "055",
+              "v": "057",
               "certain": true
             },
             {
@@ -14235,18 +14572,19 @@
       "sign_sequences": [
         {
           "face": "a",
-          "sequence": "049-045-056",
+          "sequence": "049-034-056",
           "state": "signs",
-          "raw_transcription": "049-045-056"
+          "raw_transcription": "049-034-056"
         },
         {
           "face": "b",
-          "sequence": "055-005-031",
+          "sequence": "057-005-031",
           "state": "signs",
-          "raw_transcription": "055-005-031"
+          "raw_transcription": "057-005-031"
         }
       ],
       "source": "CMS; Del Freo 2024",
+      "epigraphic_note": "CMS VI.2 (695–696) prints face a as 049-034-056 and face b as 057-005-031, the corrected reading of the 045 and 055 in Younger's list, and its drawing of face a shows the paired peaks of 034. Face c bears a device like an animal's head. The Ashmolean register has the stone as 'Thought to be false'. Olivier and Godart at one time doubted it, Olivier accepted it after examining impressions, and the editors judge that 'The stone and the workmanship look genuine'.",
       "review_status": "SOURCE_BACKED",
       "reconciliation": {},
       "site": "Crete (provenance unknown)"
@@ -14400,7 +14738,7 @@
           "raw_transcription": "X 042-003["
         }
       ],
-      "source": "Del Freo 2017, 4-5; Younger Wayback (inv. 14.1029)",
+      "source": "Del Freo 2017, 4-5 (forthcoming study by J. G. Younger)",
       "review_status": "SOURCE_BACKED",
       "reconciliation": {},
       "site": "Gournia (Area 106NE, TR 99/3)",
@@ -14473,7 +14811,7 @@
           "raw_transcription": "]042-028["
         }
       ],
-      "source": "Schoep 1995 (Kadmos 34, 63-77); Younger Wayback",
+      "source": "Schoep 1995, 'A New Cretan Hieroglyphic Inscription from Malia (MA/V Yb 03)', Kadmos 34, 63-77",
       "review_status": "SOURCE_BACKED",
       "reconciliation": {},
       "site": "Malia, Town",
@@ -14545,7 +14883,7 @@
           "raw_transcription": "023-025-003̣"
         }
       ],
-      "source": "Pomadère 2009, BCH 133, p. 636 Fig. 5; Knappett, Pomadère et al. 2017, BCH 141.2, p. 487 & n. 4; Del Freo 2017, 6; Del Freo 2024, 90; Younger Wayback (preliminary)",
+      "source": "Pomadère 2009, BCH 133, p. 636 Fig. 5; Knappett et al. 2017, BCH 141.2, p. 487 n. 4 (full epigraphic edition forthcoming in BCH)",
       "review_status": "SOURCE_BACKED",
       "reconciliation": {},
       "site": "Malia, Town (Building Π, Court 25)",
@@ -15192,8 +15530,8 @@
         {
           "face": "a",
           "state": "signs",
-          "sequence": "042-033-011",
-          "raw_transcription": "X \n042-033-011",
+          "sequence": "X 042-033-011",
+          "raw_transcription": "X 042-033-011",
           "tokens": [
             {
               "t": "x_mark"
@@ -15220,7 +15558,7 @@
         {
           "face": "b",
           "state": "signs",
-          "sequence": "040",
+          "sequence": "040+[•] 703",
           "raw_transcription": "040 + [•] 703",
           "tokens": [
             {
@@ -15252,18 +15590,18 @@
       "sign_sequences": [
         {
           "face": "a",
-          "sequence": "042-033-011",
+          "sequence": "X 042-033-011",
           "state": "signs",
-          "raw_transcription": "X \n042-033-011"
+          "raw_transcription": "X 042-033-011"
         },
         {
           "face": "b",
-          "sequence": "040",
+          "sequence": "040+[•] 703",
           "state": "signs",
           "raw_transcription": "040 + [•] 703"
         }
       ],
-      "epigraphic_note": "Younger writes the medallion on one line, 'X 042-033-011 040 + [•] 703', and in a second line reads face b as A*566: '042-033-011 A*566 703' (source line 159). Both lines join face a to face b, so neither stands as a face or a word. Civitillo, Ferrara and Meissner (2024) list PE He 001 as 042-033-011.",
+      "epigraphic_note": "Primary edition Tsipopoulou & Hallager 1996 (SMEA 37, pp. 39–42, Fig. 16) prints obverse x H 042-033-011 (with incised initial cross X beside the perforation) and reverse H 040+[.] 703 (ship 040 with a possible ligatured sign on the mast and numeral 703). Younger writes both faces on one line ('X 042-033-011 040 + [•] 703' and '042-033-011 A*566 703', source line 159), joining face a to face b; Civitillo, Ferrara and Meissner (2024) list PE He 001 as 042-033-011.",
       "source": "Tsipopoulou & Hallager 2010 (MoDIA 9)",
       "review_status": "SOURCE_BACKED",
       "reconciliation": {
@@ -15290,7 +15628,8 @@
           }
         ]
       },
-      "site": "Petras"
+      "site": "Petras",
+      "material": "clay"
     },
     {
       "id": "PE_He_006",
@@ -17053,8 +17392,8 @@
         {
           "face": "a",
           "state": "signs",
-          "sequence": "080-057-070",
-          "raw_transcription": "[•]–080–057–070 740",
+          "sequence": "[•]-080-057-070",
+          "raw_transcription": "[•]–080̣–057̣–070 740",
           "tokens": [
             {
               "t": "break",
@@ -17070,12 +17409,12 @@
             {
               "t": "sign",
               "v": "080",
-              "certain": true
+              "certain": false
             },
             {
               "t": "sign",
               "v": "057",
-              "certain": true
+              "certain": false
             },
             {
               "t": "sign",
@@ -17175,9 +17514,9 @@
       "sign_sequences": [
         {
           "face": "a",
-          "sequence": "080-057-070",
+          "sequence": "[•]-080-057-070",
           "state": "signs",
-          "raw_transcription": "[•]–080–057–070 740"
+          "raw_transcription": "[•]–080̣–057̣–070 740"
         },
         {
           "face": "b",
@@ -17199,6 +17538,7 @@
         }
       ],
       "source": "Tsipopoulou & Hallager 2010 (MoDIA 9)",
+      "epigraphic_note": "Tsipopoulou & Hallager 2010 (MoDIA 9, p. 72) print face a as [•]–080̣–057̣–070 740, with 080 and 057 dotted: the second sign 'is not immediately recognisable', hence 'an elaborate 080', and 057 'seems a bit unusual with the bent lower stroke'. Ferrara, Montecchi and Valério (2021, 22 and n. 6, Fig. 20) rule out 080 and make 'a tentative suggestion' of 069, reading [+]-069-057-070, which recalls X 057-069-070 on #038 b.",
       "review_status": "SOURCE_BACKED",
       "reconciliation": {
         "checks": [
@@ -18249,7 +18589,7 @@
           "raw_transcription": "042-038"
         }
       ],
-      "source": "Younger, Hieroglyphic Sealstones and Seal Impressions, after Hallager, Papadopoulou and Tzachili 2011, 63–74",
+      "source": "Del Freo 2024",
       "identification": "VRY S (4/4) 01",
       "review_status": "SOURCE_BACKED",
       "reconciliation": {},
@@ -18559,7 +18899,8 @@
           "raw_transcription": "β 077-051̣ ><"
         }
       ],
-      "source": "Krzyszkowska 2017, MoDIA 21, pp. 149–151 & n. 33, Fig. 6; Tsipopoulou 2017, MoDIA 21, p. 91 n. 104; Del Freo 2017, 8; Del Freo 2024, 90",
+      "source": "Krzyszkowska 2017, MoDIA 21, pp. 149–151 & n. 33, Fig. 6 (PTSK12.1249)",
+      "epigraphic_note": "Face b 'seems to read 077-051' for Krzyszkowska (2017, 151), who adds that 'alternative readings for the second sign might be 64 or 65' (n. 33).",
       "review_status": "SOURCE_BACKED",
       "reconciliation": {},
       "publication": "Krzyszkowska 2017, MoDIA 21, pp. 149–151 & n. 33, Fig. 6 (PTSK12.1249)",
@@ -18627,7 +18968,7 @@
           "raw_transcription": "γ 041-025̣-065̣ ><"
         }
       ],
-      "source": "Krzyszkowska 2017, MoDIA 21, pp. 149–150 & n. 28, Fig. 5; Tsipopoulou 2017, MoDIA 21, p. 92 n. 113; Del Freo 2017, 8 n. 31; Del Freo 2024, 90",
+      "source": "Krzyszkowska 2017, MoDIA 21, pp. 149–150 & n. 28, Fig. 5 (PTSK13.1485)",
       "review_status": "SOURCE_BACKED",
       "reconciliation": {},
       "publication": "Krzyszkowska 2017, MoDIA 21, pp. 149–150 & n. 28, Fig. 5 (PTSK13.1485)",
@@ -18699,7 +19040,7 @@
           "raw_transcription": "β X 044-036-018̣"
         }
       ],
-      "source": "Krzyszkowska 2017, MoDIA 21, pp. 150–151, Fig. 5; Del Freo 2017, 8; Del Freo 2024, 90",
+      "source": "Krzyszkowska 2017, MoDIA 21, pp. 150–151, Fig. 5 (PTSK14.2604)",
       "review_status": "SOURCE_BACKED",
       "reconciliation": {},
       "publication": "Krzyszkowska 2017, MoDIA 21, pp. 150–151, Fig. 5 (PTSK14.2604)",
@@ -18764,7 +19105,7 @@
           "raw_transcription": "047-070 ><"
         }
       ],
-      "source": "Krzyszkowska 2017, MoDIA 21, p. 154 (Postscript item 3); Tsipopoulou 2017, MoDIA 21, p. 94 & n. 128; Del Freo 2024, 90",
+      "source": "Krzyszkowska 2017, MoDIA 21, p. 154 (Postscript); Tsipopoulou 2017, MoDIA 21, p. 94 n. 128 (full plate edition forthcoming)",
       "review_status": "SOURCE_BACKED",
       "reconciliation": {},
       "publication": "Krzyszkowska 2017, MoDIA 21, p. 154 (Postscript); Tsipopoulou 2017, MoDIA 21, p. 94 n. 128 (full plate edition forthcoming)",
@@ -18773,8 +19114,8 @@
         "Flat oval base divided by three horizontal lines: upper register bears 047-070 >< (explicit bidirectional reading, previously attested once on CHIC #286 beta = CMS III 235a); lower register bears a radiating ornamental pattern (Krzyszkowska 2017, p. 154)."
       ],
       "site": "Petras (Kephala hill, House Tomb 8)",
-      "date": "MM II",
-      "material": "Vibrant orange-red carnelian"
+      "material": "Vibrant orange-red carnelian",
+      "date": "MM II"
     },
     {
       "id": "PE_I_1_3_001",
@@ -19165,7 +19506,7 @@
       "publication": "Krzyszkowska 2012, MoDIA 16, p. 152 nn. 30–31, Fig. 7; Krzyszkowska 2017, MoDIA 21, p. 151 n. 31, pp. 152–153 n. 47 (PTSK05.291 = Siteia Museum 13888)",
       "provenance_notes": [
         "Mottled claret-red and yellow jasper 4-sided prism (L. 1.85 cm, Siteia Museum 13888) from Petras House Tomb 2, Room 3; same distinctive East Cretan jasper variety as Petras cushion PTSK11.38, Palaikastro CMS VII 221, Episkopi CMS II.2 75, and Getty CMS X 50 (Krzyszkowska 2017, MoDIA 21, pp. 152–153); Hieroglyphic Deposit Group (Anastasiadou 2025, p. 94 n. 8).",
-        "Face (a) depicts a robed female figure in a long pleated dress with tasseled waist girdle and bun/polos raising her hand toward an outsized spear (Krzyszkowska notes possible hieroglyphs 004 explétif + 050, comparing CMS II.8 38 and CMS VI 92a; MoDIA 21, p. 151 n. 31). Civitillo (2023, 118–119) reads face (a) as 050-004 >< and asks whether 004 may be fully syllabic on seals, as on the bar CHIC #049 δ; face (a) stays out of the sign sequences until one reading prevails.",
+        "Face (a) depicts a robed female figure in a long pleated dress with tasseled waist girdle and bun/polos raising her hand toward an outsized spear (Krzyszkowska notes possible hieroglyphs 004 explétif + 050, comparing CMS II.8 38 and CMS VI 92a; MoDIA 21, p. 151 n. 31).",
         "Face (d) 031-021-061 >< (re-pu₂*-ta₂*, 'Majesty/Ladyship', rabbūt-) is the 4th attestation of CHIC #059 cB / #149 / #197, here on the same prism as the robed female figure on face (a). Face (c) 028-044-049 >< adds a hard-stone 028-initial seal token."
       ],
       "museum": "Siteia Museum 13888"
@@ -19184,7 +19525,7 @@
       "source_status": "TRANSCRIBED",
       "single_source": true,
       "attribution_debated": false,
-      "default_stats_excluded": false,
+      "default_stats_excluded": true,
       "transcription_confidence": "medium",
       "reconciliation_class": "single_source",
       "faces": [
@@ -19637,7 +19978,7 @@
           "raw_transcription": "X •[ ]-010̣-049"
         }
       ],
-      "source": "Nowicki 2001, 35-36 Fig. 6 Pl. 2a; Nowicki 2008, 29, 48, 111, 122 Fig. 81 Pl. 33A; Del Freo 2017, 6",
+      "source": "Nowicki 2001, 35-36 Fig. 6 Pl. 2a; Nowicki 2008, Fig. 81 Pl. 33A; Del Freo 2017, 6",
       "review_status": "SOURCE_BACKED",
       "reconciliation": {},
       "publication": "Nowicki 2001, 35-36 Fig. 6 Pl. 2a; Nowicki 2008, Fig. 81 Pl. 33A; Del Freo 2017, 6",
@@ -19647,32 +19988,5 @@
       ]
     }
   ],
-  "records_count": 397,
-  "updated_at": "2026-12-11",
-  "source_acquisition_queue": [
-    {
-      "source": "16th International Colloquium on Mycenaean Studies Proceedings (Madrid 2025)—incl. Del Freo Rapport 2022–2025 full text",
-      "priority": "P1",
-      "content": "Full 2022–2025 CH/LA/LB find census (abstract p. 40 holds programmatic summary only), Civitillo CH compound signs, Notti Phaistos #122 RTI/HDR, Kanta & Perna Anetaki ivory fractions, Meißner & Salgarella LA syllabary",
-      "status": "MONITORING"
-    },
-    {
-      "source": "Knossos Cult Center (Anetaki plot) unpublished ivory 'scepter' & ring-handle (Kanta & Perna; Civitillo 2025)",
-      "priority": "P1",
-      "content": "Compartmentalized Linear A compound signs (15th Colloquium Proceedings) and 4-fraction decreasing sequence on ivory handle (16th Colloquium)",
-      "status": "MONITORING"
-    },
-    {
-      "source": "Malia Sector Pi second incised CH sherd (Espace 25 west, Knappett & Pomadère 2017 p. 487) + MA/V S (1/3) 02",
-      "priority": "P1",
-      "content": "BCH epigraphic edition of both Espace 25 western sherds (MA/V Yb 04 + uncatalogued 2nd sherd) and Bâtiment Pi prism",
-      "status": "MONITORING"
-    },
-    {
-      "source": "Tsipopoulou, Petras, Siteia III (House Tombs 8–10 full publication)",
-      "priority": "P2",
-      "content": "Full photographic plates for PE S (1/1) 02 (PTSK15.2079, House Tomb 8) and post-2015 Petras cemetery seals",
-      "status": "MONITORING"
-    }
-  ]
+  "records_count": 397
 }

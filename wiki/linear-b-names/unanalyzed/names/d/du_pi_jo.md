@@ -41,6 +41,7 @@ Male personal name (No Greek etymology) · `𐀉𐀠𐀍`.
 |---|---|---|---|---|---|
 | Alalakh IV, Hurrian/Syrian onomastic context | Tup-pi-ia | speculative | KN Vc(5) 287, DAMOS 269. DMic I 197, Supl. 92. Killen 2024, 949. Alalakh IV ATMB 353.3:2, 5; 353.4:9; 341.2:14 (Tup-pi-a); 341.3:15 (Tup-pi-ia); Niedorf 2008, 259, 492. Cf. Ugarit {1}tup-pí-ya-nu, RS 15.Y:7, 14; 16.142:7; Kinlaw 1967, 122 | di Mino | Three male bearers at Alalakh IV, including a scribe, carry Tup-pi-ia beside Tup-pi-a, and the Ugarit texts have the -nu derivative Tuppiyanu. Linear B du-pi-jo aligns with tupp-i- plus thematic -o, though Linear B distinguishes voiced d from voiceless t and no Aegean suffixal parallel confirms the link. |
 | Linear A | \]DU̇-PI-TE-WA | control | KN Vc(5) 287, DAMOS 269. DMic I 197, Supl. 92. MA 10b.1, GORILA V 52–53 | di Mino | Four-sided Malia bar opening with broken \]DU̇-PI-TE-WA before vessel logograms. Only two signs match du-pi-jo, and the sequence supplies no independent boundary before -TE-WA. |
+| Hurrian, Mari | tu-bi-ia | speculative | Monti 2017, 307 | di Mino | Tupiya. The foreign spelling has t, and du writes d. |
 
 ## Attestations (DAMOS)
 
