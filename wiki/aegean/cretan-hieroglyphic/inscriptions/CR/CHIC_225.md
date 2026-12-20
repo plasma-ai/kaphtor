@@ -46,7 +46,7 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_068|CH_068]] (feathered double-stem / parallel fronded vertical), [[wiki/aegean/cretan-hieroglyphic/signs/CH_009|CH_009]] (mitten), [[wiki/aegean/cretan-hieroglyphic/signs/CH_011|CH_011]] (frontal horned head).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_068|CH_068]] (two parallel branches), [[wiki/aegean/cretan-hieroglyphic/signs/CH_009|CH_009]] (mitten), [[wiki/aegean/cretan-hieroglyphic/signs/CH_011|CH_011]] (frontal horned head).
 
 ## Apparatus
 

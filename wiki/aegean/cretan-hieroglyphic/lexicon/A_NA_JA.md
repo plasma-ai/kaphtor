@@ -1,7 +1,7 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/A_NA_JA
 title: "A-NA*-JA (042-070-038)"
-desc: "Cretan Hieroglyphic word A-NA*-JA [042-070-038], Tier 1 SPECULATIVE: personal name (a Knossos seal owner stamping crescent CHIC_022 twice)."
+desc: "Cretan Hieroglyphic word A-NA*-JA [042-070-038], Tier 1 SPECULATIVE: personal name."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
 form: "A-NA*-JA"
@@ -31,7 +31,7 @@ updated: 2026-12-09T20:12:21Z
 | CH sequence | `042-070-038` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_042\|CH_042]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_070\|CH_070]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_038\|CH_038]]) |
 | Sign-value basis | 042=a PROBABLE; 070=na SPECULATIVE; 038=ja PROBABLE |
 | Proposed reading | ʿAnāya / ʾAnāya |
-| Meaning | personal name (a Knossos seal owner stamping crescent CHIC_022 twice) |
+| Meaning | personal name |
 | Root | ʿ-n-y / ʾ-n-y |
 | Proto-Semitic | \*ʕVnVy- (ID 606) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |

@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:40Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # a-qi-ra
@@ -51,7 +51,7 @@ Di Mino proposes that Mycenaean speakers approximated a Semitic stop with their 
 |---|---|---|---|---|---|
 | Linear B, Knossos | a-qi-ru | held | KN Ce 166.1, Xd &lt;300&gt;, DAMOS 157, 282. DMic Supl. 54 s.v. a-qi-ra\[. KN Ce 50.1a and v.1a, DAMOS 47. DMic I 92 | di Mino | Both records of a-qi-ra\[ break after ra. The final vowel of a complete name is unknown. Compare a-qi-ru with sheep on both faces of Ce 50. |
 | Linear B, Knossos | a-qi-ro | held | KN Ce 166.1, Xd &lt;300&gt;, DAMOS 157, 282. DMic Supl. 54 s.v. a-qi-ra\[. KN Da 1123, DAMOS 1030. DMic I 92 s.v. a-qi-ru | di Mino | a-qi-ro at ku-ta-to with OVIS:m 100. Aura Jorro pairs -ro and -ru. Extending the pair to -ra needs a complete ending. |
-| Linear A | A-KI-RO | weak | KN Ce 166.1, Xd &lt;300&gt;, DAMOS 157, 282. DMic Supl. 54 s.v. a-qi-ra\[. ARKH 4b.4, GORILA III 14–15. Linear A lexicon s.v. A-KI-RO | di Mino | A-KI-RO 3. Compare a-qi-ro first. Both the medial series and the last vowel differ from a-qi-ra\[. |
+| Linear A | A-KI-RO | weak | KN Ce 166.1, Xd &lt;300&gt;, DAMOS 157, 282. DMic Supl. 54 s.v. a-qi-ra\[. ARKH 4b.4, GORILA III 14–15. Linear A lexicon s.v. A-KI-RO | di Mino | A-KI-RO 3. Compare a-qi-ro first. Both the medial series and the last vowel differ from a-qi-ra\[. Project reading (SPECULATIVE, personal_name): ʾAkiru—ʾAkiru (personal name; Amorite ʾAkir-, cf. ʾikkār 'plowman') (di Mino, data/linear-a/onomasticon.json s.v. A-KI-RO, data/lexicon.json s.v. A-KI-RO) |
 | Amorite | A-KI-RA | weak | KN Ce 166.1, Xd &lt;300&gt;, DAMOS 157, 282. DMic Supl. 54 s.v. a-qi-ra\[. Gelb 1980, AS 21, 558 no. 338, FN, M. Compare nos. 339–340, A-KI-RI, A-KI-RU-UM | Gelb on ʾAKIR-AH, di Mino on qi | A woman at Mari. The vowels agree through ra. Di Mino proposes qi for the Semitic stop written KI. The Aegean spelling alone cannot establish its pronunciation. |
 | Hurrian analysis of a Mari name | a-ki-ra | held | KN Ce 166.1, Xd &lt;300&gt;, DAMOS 157, 282. DMic Supl. 54 s.v. a-qi-ra\[. ARM XVI/1, 56. Sasson 1974, 357 apud Monti 2017, 220 s.v. Akira | Monti on Akira, comparison by di Mino | Rival: agir(i)=a, a woman’s name at Mari. The spelling a-ki-ra admits both analyses. A second bearer is unproved. |
 

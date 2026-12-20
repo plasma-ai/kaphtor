@@ -56,6 +56,7 @@ updated: 2026-12-12T16:14:37Z
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/SI_DU\|SI\*-DU]] | `011-056` | Tier 1 (SPECULATIVE) | provisions |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/153\|\*153]] | `\*153` | Tier 1 (SPECULATIVE) | wheat |
 
 ## Apparatus
 

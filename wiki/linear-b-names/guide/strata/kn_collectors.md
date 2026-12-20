@@ -5,7 +5,7 @@ desc: "High-status Mycenaean collector names across the Knossos livestock and te
 tags: ["linear-b-names", "stratum"]
 kind: "lb_guide"
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:02:17Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # Knossos collectors
@@ -23,15 +23,15 @@ High-status Mycenaean collector names across the Knossos livestock and textile s
 | Names | 30 |
 | Zero-Greek floor (`none`) | 3 (10.0%) |
 | Without body Greek (`none` + footnote) | 11 (36.7%) |
-| Layers | Unanalyzed 25, Mycenaean Greek 5 |
+| Layers | Unanalyzed 22, Mycenaean Greek 7, Semitic 1 |
 
 ## Names in this stratum
 
 | Name | Proposal or Greek comparison | Layer | Greek certainty | Freq |
 |---|---|---|---|---|
 | [[wiki/linear-b-names/unanalyzed/names/a/a_di_je_wo\|a-di-je-wo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 2 |
-| [[wiki/linear-b-names/unanalyzed/names/a/a_ka_i_jo\|a-ka-i-jo]] | Αγιαίος, Ακκαίος, Αλκαίος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 5 |
-| [[wiki/linear-b-names/unanalyzed/names/a/a_ka_ta_jo\|a-ka-ta-jo]] | Ἀκταῖος, ἀκτή, Ἀγαθάς | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 3 |
+| [[wiki/linear-b-names/mycenaean-greek/names/a_ka_i_jo\|a-ka-i-jo]] | Ethnic in -aios of the Cretan place a-ka | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | 5 |
+| [[wiki/linear-b-names/mycenaean-greek/names/a_ka_ta_jo\|a-ka-ta-jo]] | Aktaios (Ἀκταῖος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | 3 |
 | [[wiki/linear-b-names/mycenaean-greek/names/a_ke_ta\|a-ke-ta]] | Ἀγήτας, Ἀκέστης, Αγέτας | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | 2 |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_no_qo_ta\|a-no-qo-ta]] | ἀνδρεφόντης, Ανο, Ανορ | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 5 |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_te_jo\|a-te-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | 9 |
@@ -56,7 +56,7 @@ High-status Mycenaean collector names across the Knossos livestock and textile s
 | [[wiki/linear-b-names/unanalyzed/names/s/se_wo_to\|se-wo-to]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | 1 |
 | [[wiki/linear-b-names/mycenaean-greek/names/te_ra_po_si_jo\|te-ra-po-si-jo]] | Theraponsios (&lt; Greek θεράπων 'attendant, companion', itself a Bronze Age loanword) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | 4 |
 | [[wiki/linear-b-names/unanalyzed/names/t/te_ru_ro\|te-ru-ro]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | 1 |
-| [[wiki/linear-b-names/unanalyzed/names/u/u_ta_jo\|u-ta-jo]] | Υρταίος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 23 |
+| [[wiki/linear-b-names/semitic/names/u_ta_jo\|u-ta-jo]] | ʿUtay | [[wiki/linear-b-names/semitic/_index\|Semitic]] | Hedged Greek | 23 |
 | [[wiki/linear-b-names/unanalyzed/names/w/we_we_si_jo\|we-we-si-jo]] | Γέρεος, Γερεσίους, Για | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 22 |
 | [[wiki/linear-b-names/unanalyzed/names/w/wi_jo_qo_ta\|wi-jo-qo-ta]] | Ἰορῶν | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | 1 |
 <!-- END kaphtor:record -->

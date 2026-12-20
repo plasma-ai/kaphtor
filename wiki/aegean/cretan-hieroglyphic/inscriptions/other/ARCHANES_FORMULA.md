@@ -53,7 +53,7 @@ updated: 2026-12-07T22:45:49Z
 | Tier | Tier 3 (PROBABLE) |
 | Words | A-SA-SA-RA-NE |
 | Gloss | Yasharan (a-sa \| sa-ra-ne) |
-| Notes | CHIC prints 095 in italics, as doubtful, on eight of the nine CHIC documents, and 052 on two; the five signs recur in the same split on all of them, whole and upright on CHIC_203. The formula continues in Linear A as (J)A-SA-SA-RA-ME 'in righteousness' on the libation tables. |
+| Notes | CHIC prints 095 in italics, as doubtful, on eight of the nine CHIC documents, and 052 on two; the five signs recur in the same split on all of them but CHIC_179, broken after 095, and stand whole and upright on CHIC_203. The formula continues in Linear A as (J)A-SA-SA-RA-ME 'in righteousness' on the libation tables. |
 
 ## Significance
 

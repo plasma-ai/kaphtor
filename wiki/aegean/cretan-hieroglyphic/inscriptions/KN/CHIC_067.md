@@ -56,6 +56,7 @@ updated: 2026-12-07T22:45:49Z
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/RU_RE\|RU\*-RE]] | `092-031` | Tier 1 (SPECULATIVE) | Reuel, 'friend of El' (personal name) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/156\|\*156]] | `\*156` | Tier 1 (SPECULATIVE) | wine |
 
 ## Apparatus
 

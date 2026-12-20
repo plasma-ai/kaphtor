@@ -51,7 +51,7 @@ updated: 2026-12-09T20:12:21Z
 
 | Family | Assessment |
 |---|---|
-| Hurrian | Attaya, personal name at Mari (Monti 2017, 231), on attai 'father' (Laroche 1980, 62) |
+| Hurrian | Attaya, personal name at Mari (Monti 2017, 231), on attai 'father' (Laroche 1980, 63) |
 | Hittite | atta- 'father' (Kloekhorst 2008, 225) |
 | Egyptian | Jdj, personal name (TLA) |
 

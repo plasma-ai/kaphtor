@@ -42,13 +42,14 @@ updated: 2026-12-08T15:45:56Z
 
 | Word | Reading | Confidence |
 |---|---|---|
-| [[wiki/linear-a/words/D/DU_RU_WI\|DU-RU-WI]] | ḏu-luwwī | CANDIDATE |
+| [[wiki/linear-a/words/A/A_KA_WI_JA\|A-KA-WI-JA]] | ʾaḫḫawiya | PROBABLE |
+| [[wiki/linear-a/words/D/DU_RU_WI\|DU-RU-WI]] | ḏu-l(e)wī | CANDIDATE |
 | [[wiki/linear-a/words/I/I_DU_WI\|I-DU-WI]] | Yaduwi | SPECULATIVE |
 | [[wiki/linear-a/words/J/JA_WI\|JA-WI]] | Yawī | CANDIDATE |
 | [[wiki/linear-a/words/N/NU_WI\|NU-WI]] | nōwē | SPECULATIVE |
 | [[wiki/linear-a/words/P/PA3_NI_WI\|PA₃-NI-WI]] | bānīy | CANDIDATE |
-| [[wiki/linear-a/words/T/TI_MA_RU_WI_TE\|TI-MA-RU-WI-TE]] | Tīmar-luwwīt | SPECULATIVE |
-| [[wiki/linear-a/words/U/U_RE_WI\|U-RE-WI]] | ʾūr-lēwī | CANDIDATE |
+| [[wiki/linear-a/words/T/TI_MA_RU_WI_TE\|TI-MA-RU-WI-TE]] | Tīmar-l(e)wīt | SPECULATIVE |
+| [[wiki/linear-a/words/U/U_RE_WI\|U-RE-WI]] | u-lēwī | SPECULATIVE |
 | [[wiki/linear-a/words/V/VINb_plus_WI\|VINb+WI]] | wīn | SPECULATIVE |
 | [[wiki/linear-a/words/W/WI_DI_NA\|WI-DI-NA]] | Widdinā | SPECULATIVE |
 | [[wiki/linear-a/words/W/WI_NA_DU\|WI-NA-DU]] | Winadu | SPECULATIVE |

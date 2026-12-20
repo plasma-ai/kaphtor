@@ -48,7 +48,7 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_047|CH_047]] (ring / circular loop with handle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_153|CH_\*153]] (grain / wheat logogram (GRA, CHIC \*153)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_158|CH_\*158]] (saffron / crocus spray logogram (CHIC \*158)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_154|CH_\*154]] (olive / fruit cluster logogram (CHIC \*154)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_155|CH_\*155]] (fig branch logogram (FIC, CHIC \*155 = CH 024 ni)).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_047|CH_047]] (ring / circular loop with handle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_153|CH_\*153]] (grain / wheat logogram (GRA, CHIC \*153)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_158|CH_\*158]] (olive oil logogram, a one-sided sprig (CHIC \*158)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_154|CH_\*154]] (olive / fruit cluster logogram (CHIC \*154)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_155|CH_\*155]] (fig branch logogram (FIC, CHIC \*155 = CH 024 ni)).
 
 ## Tiered reading / translation
 
@@ -56,15 +56,17 @@ updated: 2026-12-07T22:45:49Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | r.1: 038-047-047 |
-| Words | JA-KA-KA, \*153 20∆, \*158 20∆, \*154 20∆, \*155 20∆ |
-| Gloss | he allots (ja-ka-ka, yaḥaqq-): four commodities at 20∆ each; a second row of the same four at 25 each |
-| Notes | Phaistos tablet, HM 1 (CHIC 1996, 182); the verso is blank. CHIC prints both 047 and the four logograms of both rows in italics, as doubtful. The Knossos medallion CHIC_043 has na\*-ka-ka before \*153 32, its 047-047 upright. |
+| Words | JA-KA-KA, \*153 20∆, \*158 20∆, \*154 20∆, \*155 20∆, \*153 25∆Σ, \*158 25∆Σ, \*154 25Σ, \*155 25 |
+| Gloss | he allots (ja-ka-ka, yaḥaqq-): wheat (\*153, ḥiṭṭ-) 20¼, olive oil (\*158, šamn-) 20¼, olives (\*154) 20¼, figs (\*155) 20¼ ‖ wheat 25 and a fraction, olive oil 25 and a fraction, olives 25 and a fraction, figs 25 |
+| Notes | Phaistos tablet, HM 1 (CHIC 1996, 182); the verso is blank. CHIC prints both 047 and the four logograms of both rows in italics, as doubtful. The Knossos medallion CHIC_043 has na\*-ka-ka before \*153 32, its 047-047 upright. Grain, oil, olives and figs stand in the same order on the Linear A tablets HT 44a and HT 91. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_KA_KA\|JA-KA-KA]] | `038-047-047` | Tier 1 (SPECULATIVE) | he allots, it is allotted |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/153\|\*153]] | `\*153` | Tier 1 (SPECULATIVE) | wheat |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/158\|\*158]] | `\*158` | Tier 1 (SPECULATIVE) | olive oil |
 
 ## External viewers and seal records
 

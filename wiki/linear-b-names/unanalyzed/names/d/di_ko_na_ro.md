@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # di-ko-na-ro
@@ -41,7 +41,8 @@ Male personal name (No Greek etymology).
 | Linear B, Tiryns | di-ko-na-re-ja | candidate | PY An 656.14, DAMOS 4354. TI Ef 3 (di-ko-na-re-ja / ke-ke-me\[), DAMOS 5645. DMic I 174. Killen 2024, 631, 946. Godart and Olivier, Tiryns 8 (1975), 49–50. Lejeune, RPh 50 (1976), 194–195 | Godart, Olivier, Lejeune, Killen, and DMic | Tiryns landholding fragment TI Ef 3 attests the direct Mycenaean -e-ja feminine personal name or possessive adjective formed on the exact four-sign stem di-ko-na-r-. This cross-palatial derivative confirms the underdotted initial sign ḍị- in DAMOS 4354 and DMic I 174 and proves mainland circulation of the name base. |
 | Greek proposal | \*Dikonalos | speculative | PY An 656.14, DAMOS 4354. Neumann 1995, 150 via Nakassis 2013, 232 no. 171 and n. 148 ('Perhaps Dikonalos'). DMic I 174 ('Sin interpr. gr. satisfactoria') | Neumann via Nakassis | Neumann renders ḍị-ko-na-ro tentatively as \*Dikonalos, while Aura Jorro (DMic I 174) records no satisfactory Greek etymology. Although this hekwetās bears the transparent Greek patronymic a-da-ra-ti-jo (Adrāstios, brother of a₃-ko-ta on PY Aq 218.6, DAMOS 4365), the etymology of his personal name remains unresolved. |
 | Linear B, Knossos | wa-du-na-ro / a-ra-na-ro / pi-ma-na-ro | control | PY An 656.14, DAMOS 4354. KN C(2) 912.3 (wa-du-na-ro), DAMOS 843. KN As(2) 1516.11 (a-ra-na-ro), DAMOS 1352. KN As(3) 1520.12 (pi-ma-na-ro), DAMOS 1356 | di Mino | Three intact Knossian men's names share the non-Greek-looking -na-ro ending (beside wa-du-ka-sa-ro and the Cretan -da-ro / -ma-ro series), which bears on whether di-ko-na-ro reflects a broader Aegean onomastic ending rather than a Greek -alos formation. |
-| Linear A | DI-NA-RO | weak | PY An 656.14, DAMOS 4354. HT 108.1 (DI-NA-RO 2), GORILA I 174–175 | di Mino | Haghia Triada grain-list entry DI-NA-RO shares DI- and -NA-RO with Pylian di-ko-na-ro, yet lacks medial -ko- and leaves the second syllable unexplained. |
+| Linear A | DI-NA-RO | weak | PY An 656.14, DAMOS 4354. HT 108.1 (DI-NA-RO 2), GORILA I 174–175 | di Mino | Haghia Triada grain-list entry DI-NA-RO shares DI- and -NA-RO with Pylian di-ko-na-ro, yet lacks medial -ko- and leaves the second syllable unexplained. Project reading (CANDIDATE, personal_name): Dīnalu—personal name, 'El is judgment' (di Mino, data/linear-a/onomasticon.json s.v. DI-NA-RO, data/lexicon.json s.v. DI-NA-RO) |
+| Hurrian, Puzriš-Dagan | ti-ki-na-ri | speculative | Monti 2017, 188 s.v. Tiki-nari | di Mino | Tiki-nari, Ur III. It has t for d and i for o, and is about 800 years older. The Pylian's father has a Greek name. |
 
 ## Pylos prosopography (Nakassis 2013)
 

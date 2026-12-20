@@ -40,6 +40,8 @@ Personal name (No Greek etymology).
 | Disputed | ġlyn | held | DULAT 318, KTU 4.214 II 19 | di Mino (corpus evaluation) | PY Vn 851.2 reads \]e-ke-ri-jo-na. The left edge may be incomplete. DULAT reports both Hurrian and Semitic analyses. |
 | Hurrian | klyn | weak | DULAT 438, KTU 4.80:11 and RS 15.81:1 | di Mino (corpus evaluation) | The spelling ki-li-ia-nu does not account for initial e- or the full vowel sequence. |
 | Undetermined | kryn | weak | DULAT 454, KTU 4.110:5 and RS 15.81:2 | di Mino (corpus evaluation) | The comparison with kar-ia-nu leaves the opening vowel unexplained. The recipient is in the dative (Nakassis 2013, no. 202). |
+| Hurrian onomastic context, Mari | eḫ-li-ia-an | weak | ARM XVI/1 89. VHN 94. Compare IḪ-LI-IA-AN, Gelb 1980, AS 21 no. 3667 | di Mino | Eḫliyan supplies the initial e. The o of -jo-na and the extra vowel in ke-ri are unexplained. Gelb takes his form as Amorite. |
+| Greek | \*Ἐγχελιόνα | candidate | DMic I 211 n. 1 | Georgiev, Suppl. II, via DMic | Rival: a Greek name beside Ἐγχελεύς, Ἐγχέλεια and the place Ἐγχελία. It accounts for every surviving sign, but the left edge is broken. |
 
 ## Attestations (DAMOS)
 

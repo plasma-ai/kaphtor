@@ -8,10 +8,10 @@ form: "ti-ri-da-ro"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "hedged"
-substantive: false
+substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:51Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # ti-ri-da-ro
@@ -34,6 +34,12 @@ Male personal name (Hedged Greek: Τρίδαρος, Τρίδαλος) · `𐀴�
 | Greek certainty | Hedged Greek |
 | Greek candidates | Τρίδαρος, Τρίδαλος |
 | Consonantal skeleton | `t-r-d-r` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Amorite | ti-ir-eš₄-dar | speculative | Gelb 1980, no. 6077 | di Mino | A name with the goddess ʿAštar. With s unwritten before d and Greek -os it gives every sign, if i-e is contracted to i. Rival: Greek \*Tridaros or \*Tridalos, with 'perhaps' in DMic II 351. |
 
 ## Pylos prosopography (Nakassis 2013)
 

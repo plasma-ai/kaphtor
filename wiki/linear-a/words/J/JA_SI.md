@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-KN Zb 4 \]-JU · JA-SI · SI\[ and PE Zc 4 A-JA · JA-SI. yašīʿ 'salvation', √y-š-ʿ 'to help, save' (semitic_roots 3332): Heb. yēšaʿ 'help, salvation' (HALOT 449), Amorite yiṯʿu 'salvation' (Buck 2019, 335). In the Mesha inscription the high place for Kemosh is made with the same root, ky hšʿny 'for he saved me' (Mesha 4). SI writes the ṯ as cuneiform writes it in the Amorite names, ia-aš-ḫa (GlOS 2, 379). On KN Zb 4 inside the votive frame JU · JA-SI · SI, l(u) 'for' + yašīʿ + šay 'tribute'; on PE Zc 4 after A-JA: 'Living One!—Salvation!'; JA-SI-E on the lamp KE Zb 4 is its vocative, 'O Salvation!'. Rivals: yāṯiʿ 'saviour', Amorite yāṯiʿa (Buck 2019, 335), and the verb 'he saves', Heb. hôšîaʿ (HALOT 448). Gordon's ya-ne 'wine' (Gordon 1966 §123, his text II,3) is this KN Zb 4 group; its second sign reads SI (Packard 1974, 260; GORILA IV).
+KN Zb 4 \]-JU · JA-SI · SI\[ and PE Zc 4 A-JA · JA-SI. yašīʿ 'salvation', √y-š-ʿ 'to help, save' (semitic_roots 3332): Heb. yēšaʿ 'help, salvation' (HALOT 449), Amorite yiṯʿu 'salvation' (Buck 2019, 335). In the Mesha inscription the high place for Kemosh is made with the same root, ky hšʿny 'for he saved me' (Mesha 4). yašīʿ has š for older ṯ. The two sounds had merged in some Semitic dialects of the second millennium and not in others: Semitic words in Egyptian have š for ṯ in about 30% of cases (Hoch 1994, 402–403). The Amorite names have this root with Š 21 times and with S twice, though Streck (2000, 215–217) takes the sound as still ṯ. Linear A scribes write old ṯ with Z in U-DE-ZA and with S in JA-SA-JA, where ZA was available. In JA-SI they had no choice, since no ZI sign is known, and SI would serve for ši and ṯi alike. On KN Zb 4 inside the votive frame JU · JA-SI · SI, l(u) 'for' + yašīʿ + šay 'tribute'; on PE Zc 4 after A-JA: 'Living One!—Salvation!'; JA-SI-E on the lamp KE Zb 4 is yašīʿ-ē 'my Saviour', of the same root. Rivals: yāṯiʿ 'saviour', Amorite yāṯiʿa (Buck 2019, 335), and the verb 'he saves', Heb. hôšîaʿ (HALOT 448). Gordon's ya-ne 'wine' (Gordon 1966 §123, his text II,3) is this KN Zb 4 group; its second sign reads SI (Packard 1974, 260; GORILA IV).
 
 ### Cognates
 
@@ -54,7 +54,7 @@ KN Zb 4 \]-JU · JA-SI · SI\[ and PE Zc 4 A-JA · JA-SI. yašīʿ 'salvation', 
 
 ### Source
 
-di Mino; HALOT; Buck 2019; GlOS 2; Gordon 1966; Packard 1974; GORILA IV; Compston 1919
+di Mino; HALOT; Buck 2019; GlOS 2; Streck 2000; Hoch 1994; Gordon 1966; Packard 1974; GORILA IV; Compston 1919
 
 ## Attestations
 

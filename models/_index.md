@@ -4,7 +4,7 @@ title: Models
 desc: Replicable computational and probabilistic models for Linear A language identification, Cretan Hieroglyphic evaluation, and Cypro-Minoan statistical analysis.
 tags: [models, linear-a, cretan-hieroglyphic, cypro-minoan]
 created: 2026-11-22T00:00:00Z
-updated: 2026-12-03T15:55:00Z
+updated: 2026-12-21T13:30:00Z
 ---
 
 # Models
@@ -15,7 +15,7 @@ updated: 2026-12-03T15:55:00Z
 
 [[models/cypro-minoan-kernel/_index|cypro-minoan-kernel/]]: Zero-LLM, T5-compliant six-test statistical suite (CM-G, CM-E, CM-O, CM-B, CM-I, CM-H) testing Cypro-Minoan subcorpora, IG XV 1 Amathus Eteocypriot continuity vs. 7 ancient language families, orthographic glide laws, stem productivity, and clay-ball onomastics strictly from shipped kaphtor files.
 
-[[models/language-id-kernel/_index|language-id-kernel/]]: Replicable, zero-LLM twelve-test probabilistic framework (Tests A–L: word-shape LID, Kober trios, liturgical cohesion, pre-linguistic anchors, verbal frames, ligature acrophony, dialect coherence, roster onomastics, bound-affix morphology, zero-curation dictionary audit, Corazza–Ferrara fractions, and backward-projection stress-testing) with permutation and corruption controls.
+[[models/language-id-kernel/_index|language-id-kernel/]]: Replicable, zero-LLM thirteen-test probabilistic framework (Tests A–M: word-shape LID, Kober trios, liturgical cohesion, pre-linguistic anchors, verbal frames, ligature acrophony, dialect coherence, roster onomastics & continuity, bound-affix morphology, zero-curation dictionary audit, Corazza–Ferrara fractions, backward-projection stress-testing, and cross-domain posterior transfer / QAP) with permutation and corruption controls.
 
 ***
 

@@ -1,16 +1,16 @@
 ---
 name: docs/cretan-hieroglyphic-statistics
 title: "Cretan Hieroglyphic Statistical Evidence & Control Reference"
-desc: "Quantitative evidence ledger for Cretan Hieroglyphic (397 records (331 CHIC + 64 post-CHIC + 2 reference), 47 sign values (the coverage map gives 92.8% of Linear A tokens), 176 lexicon entries, 93 translations): phonotactic holdouts, Minoan 3-vowel triangle & imāla placebo controls, 7-family morphology benchmarks, pan-Cretan replication, seal combinatorial grammar, FMV graphic-replacement proofs, logo-syllabic dual-use & binary fraction laws, and hard empirical negative controls."
+desc: "Quantitative evidence ledger for Cretan Hieroglyphic (397 records (331 CHIC + 64 post-CHIC + 2 reference), 90 sign values (the coverage map gives 91.4% of Linear A tokens), 290 lexicon entries, 152 translations): phonotactic holdouts, Minoan 3-vowel triangle & imāla placebo controls, 7-family morphology benchmarks, pan-Cretan replication, seal combinatorial grammar, FMV graphic-replacement proofs, logo-syllabic dual-use & binary fraction laws, and hard empirical negative controls."
 tags: [docs, cretan-hieroglyphic, statistics, phonology, morphology, aegean]
 authors: "di Mino"
 created: 2026-12-05T22:12:00Z
-updated: 2026-12-17T16:27:14Z
+updated: 2026-12-25T21:44:00Z
 ---
 
 # Cretan Hieroglyphic Statistical Evidence & Control Reference
 
-> **Scope:** Living quantitative reference for Cretan Hieroglyphic (`CHIC` + post-CHIC, `397` records; `129` signs, `47` phonetic hypotheses (the coverage map gives `92.8%` of Linear A token mass); `176` lexicon entries; `93` tiered translations). Pairs directly with [[docs/cretan-hieroglyphic-guide|Cretan Hieroglyphic Guide]], [[data/linear-a/cretan-hieroglyphic/_index|data/linear-a/cretan-hieroglyphic/]], and [[models/cretan-hieroglyphic-kernel/README|models/cretan-hieroglyphic-kernel/]]. All `CH → Linear A` analyses enforce `merge_into_linear_a: false` and `promotion_allowed: false`.
+> **Scope:** Living quantitative reference for Cretan Hieroglyphic (`CHIC` + post-CHIC, `397` records; `129` signs, `90` active phonetic hypotheses across `91` tracked signs (the coverage map gives `91.4%` of Linear A token mass); `290` lexicon entries; `152` tiered translations). Pairs directly with [[docs/cretan-hieroglyphic-guide|Cretan Hieroglyphic Guide]], [[data/linear-a/cretan-hieroglyphic/_index|data/linear-a/cretan-hieroglyphic/]], and [[models/cretan-hieroglyphic-kernel/README|models/cretan-hieroglyphic-kernel/]]. All `CH → Linear A` analyses enforce `merge_into_linear_a: false` and `promotion_allowed: false`.
 
 ---
 
@@ -76,7 +76,7 @@ All bigram-PMI scores use authenticity-filtered CH (`CHIC_270` and `CHIC_307` do
 
 ## 3. Independent Non-Linear-A 7-Family Morphology Ruler (`ch_kernel.py` `View D`, `Test L3`, & LOO Ablation)
 
-Evaluated strictly on [[models/cretan-hieroglyphic-kernel/README|models/cretan-hieroglyphic-kernel/ch_kernel.py]] (`BoundAffixModel` trained on 7 external language families—zero Linear A data; pinned ledger `runs/ch-kernel-ledger.json`, `seed = 20261203`, `B = 5,000`).
+Evaluated strictly on [[models/cretan-hieroglyphic-kernel/README|models/cretan-hieroglyphic-kernel/ch_kernel.py]] (`BoundAffixModel` trained on 7 external language families—zero Linear A data; historical `n = 286` pre-italics benchmark snapshot below; see `models/cretan-hieroglyphic-kernel/README.md` for the live pinned `n = 223` CHIC-italics-filtered `runs/ch-kernel-ledger.json` with `16`-sign core `M = +3.09` / `Exp24` `25`-sign `M = +7.52`).
 
 | Sign Table & Corpus State | View D `ALL` (`B = 5,000`) | Winner / Runner-Up | Semitic Margin `M` | `p_M` | Notes |
 | --- | --- | --- | ---: | ---: | --- |
@@ -299,7 +299,7 @@ All 42 sign-value proposals active when the calibration was drawn (`8 PROBABLE`,
 ## 17. Active CV Collision Adjudication & Whole-Tablet Discourse Controls (2026-12-07)
 
 - **Primary-Plate Collision Adjudication (`Active-42 → Active-36`, `83.1%` Linear A Coverage Preserved):** Direct `CHIC (1996)` plate inspection (`#043` pp. 94–95, `#182` pp. 216–217, `#225` pp. 238–239, `#293–295` pp. 276–277, `#306` pp. 284–285) and Petras `PE_Hh_016` retire six duplicate `SPECULATIVE` collision values to `REJECTED` without reducing `31/52` (`83.1%`) Linear A sound-value coverage:
-  - **`te` (`029` retained; `025` `REJECTED`):** Unforked stalk `025` and Y-forked frond `029` co-occur on signet `CHIC_182` (`056-025-029-011 0`) and Petras bar `PE_Hh_016` (`L1 = 0.57`: `025` `42%` initial vs. `029` `53%` final).
+  - **`te` (`029` retained; `025` `REJECTED`):** Unforked stalk `025` and Y-forked frond `029` co-occur on signet `CHIC_182` (`056-025-029-011 0`) and Petras bar `PE_Hh_016` (`L1 = 0.57`: `025` `42%` initial vs. `029` `53%` final). *(Subsequently superseded: `025=te` promoted to `PROBABLE` alongside `029=te` `SPECULATIVE`.)*
   - **`ri` (`023` retained; `010` `REJECTED`):** On Knossos medallion `CHIC_043` (`HM 1269`), the same scribe incised bent leg `010` twice (`a1, a2`) and three-leaved sprig `023` inside `a1 007-010-006-023`, refuting clay/seal allography while `010` fails `ri` LLO (`p = 0.35–0.57` vs. `023` `p = 0.010`).
   - **`da` (`057` retained; `027, 043` `REJECTED`; `036` `UNVALUED`):** The same hand cut arch/gate `036` and barred plow `057` on Malia gold prism `#306`, Malia bar `#112`, and Petras prism `PE_S_3_4_001` (refuting `036 ↔ 057` media-allography); low-count `027` (`n = 3`) and divergent `043` (`n = 6`, `L1 = 0.46`) retired.
   - **`pi` (`020` retained; `021` `REJECTED`) & `su` (`034` retained; `035` `REJECTED`):** `021` (`n = 5` tokens / `2` types, `100%` medial, `L1 = 1.71`) coexists synchronically with `020 = pi` in Knossos and Malia Mu archives; `035` (`n = 3` Malia clay tokens) is superseded by cross-media `CANDIDATE` `034 = su` (`45` tokens).
@@ -315,7 +315,7 @@ All 42 sign-value proposals active when the calibration was drawn (`8 PROBABLE`,
 
 ### 18.1 Del Freo (2023) LA–LB Anchor Stratification of `active_core_17` (`4 / 5 / 6 / 2`)
 
-Stratifying the `17` `PROBABLE` + `CANDIDATE` Cretan Hieroglyphic signs (`active_core_17`) against Del Freo's (2023, pp. 73–74, 87 Fig. 6) exact Linear A–B homophony tiers exposes where `LB → LA → CH` transfer compounds two layers of approximation (`Steele 2026: 20`):
+Stratifying the historical `17`-sign `active_core_17` snapshot (retained for kernel compatibility prior to `025=te` entering `PROBABLE` as a 5th `DF-T1` anchor and `068` moving to `i` `SPECULATIVE`) against Del Freo's (2023, pp. 73–74, 87 Fig. 6) exact Linear A–B homophony tiers exposes where `LB → LA → CH` transfer compounds two layers of approximation (`Steele 2026: 20`):
 
 | Del Freo (2023) LA–LB Tier | Share of `active_core_17` | CH Signs (`P` = `PROBABLE`, `C` = `CANDIDATE`) | Epistemic Weight |
 | --- | ---: | --- | --- |

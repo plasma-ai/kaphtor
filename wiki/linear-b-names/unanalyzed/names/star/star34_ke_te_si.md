@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # *34-ke-te-si
@@ -30,7 +30,7 @@ updated: 2026-12-17T21:48:24Z
 | Language layer | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] |
 | Standing | Speculative |
 | Greek certainty | No Greek etymology |
-| Consonantal skeleton | `\*34-k-t-s` |
+| Consonantal skeleton | `*34-k-t-s` |
 | Root or stratum | Undeciphered \*34- + Greek agent suffix -tēr (dat. pl. -tērsi) |
 | Undeciphered signs | \*34 ([[wiki/linear-b-names/guide/undeciphered_signs\|all undeciphered-sign names]]) |
 

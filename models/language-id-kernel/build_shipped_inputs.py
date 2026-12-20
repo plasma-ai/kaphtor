@@ -13,6 +13,7 @@ Each cut retains only the fields read by the kernels, under each source's open l
   data/share-alike/cuneiform/oracc_akkadian.jsonl      ORACC Old/Standard Babylonian CC0 docs (CC0 1.0)
   data/share-alike/cuneiform/oracc_sumerian.jsonl      ORACC ePSD2/ETCSRI Sumerian CC0 docs (CC0 1.0)
   data/share-alike/cuneiform/sumerian_epsd2_lexicon.jsonl  Clean vocalized Sumerian ePSD2 glossed lemmas (CC0 1.0)
+  data/share-alike/oracc-ba-semitic/ba_semitic_admin_lexicon.jsonl  2nd-mill. BA admin Semitic lemmas (CC BY-SA 3.0)
 
 --check compares what the sources give with the shipped files and writes nothing. Without it, an existing output
 is never overwritten: move it aside first.
@@ -26,6 +27,7 @@ import json
 import re
 import sys
 import xml.etree.ElementTree as ET
+from collections import Counter
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
@@ -40,6 +42,7 @@ TLHDIG_OUT = REPO / "data/share-alike/anatolian/tlhdig_docs.jsonl"
 ORACC_AKK_OUT = REPO / "data/share-alike/cuneiform/oracc_akkadian.jsonl"
 ORACC_SUX_OUT = REPO / "data/share-alike/cuneiform/oracc_sumerian.jsonl"
 EPSD2_LEX_OUT = REPO / "data/share-alike/cuneiform/sumerian_epsd2_lexicon.jsonl"
+BA_SEM_LEX_OUT = REPO / "data/share-alike/oracc-ba-semitic/ba_semitic_admin_lexicon.jsonl"
 TLH_CODES = ("Akk", "Hit", "Hur", "Hat", "Hattian", "Luw")
 AKK_CODES = ("akk-x-oldbab", "akk-x-stdbab")
 SITES = ("PY", "KN")
@@ -219,6 +222,211 @@ def epsd2_lexicon_lines(source: Path) -> list[str]:
     ]
 
 
+_BA_PROPER_NAME_POS = frozenset(
+    {"PN", "DN", "GN", "RN", "TN", "MN", "SN", "QN", "WN", "EN", "FN", "ON", "CN", "LN"}
+)
+_BA_FORBIDDEN_PERIOD = re.compile(
+    r"(neo|achaemenid|hellenistic|seleucid|first millennium|late babylonian|parthian|persian|8th|9th|7th|6th)",
+    re.I,
+)
+_BA_FORBIDDEN_LANG = ("akk-x-neoass", "akk-x-neobab", "akk-x-ltebab")
+_BA_PURE_PROJECTS = frozenset(
+    {
+        "aemw/ugarit",
+        "aemw/amarna",
+        "aemw/myamarna",
+        "aemw/alalakh/idrimi",
+        "rimanum",
+        "obta",
+        "obmc",
+        "nere",
+        "dcclt/ebla",
+        "dsst",
+        "csik",
+    }
+)
+_BA_ADMIN_PROJECTS = frozenset(
+    {
+        "rimanum",
+        "obta",
+        "aemw/ugarit",
+        "aemw/amarna",
+        "aemw/myamarna",
+        "ckst",
+        "csik",
+        "kish",
+    }
+)
+_BA_OPT_PAREN = re.compile(r"\(([a-zšḫṭṣʾʿāēīōūâêîôû]+)\)")
+_BA_SUBSCRIPT_OR_DIGIT = re.compile(r"[0-9₀-₉]")
+
+
+def _is_ba_doc(proj: str, period: str | None) -> bool:
+    p = (period or "").strip()
+    if p and _BA_FORBIDDEN_PERIOD.search(p):
+        return False
+    if p in ("", "None", "Unknown", "Uncertain"):
+        return proj in _BA_PURE_PROJECTS or (proj.startswith("tcma/") and proj != "tcma/nineveh")
+    return True
+
+
+def _is_open_oracc_license(lic: str | None) -> bool:
+    s = str(lic or "")
+    if not s or "NC" in s or "ND" in s:
+        return False
+    return "CC0" in s or "CC BY-SA 3.0" in s
+
+
+def _is_sumerogram_cf(cf: str) -> bool:
+    if _BA_SUBSCRIPT_OR_DIGIT.search(cf):
+        return True
+    letters = [ch for ch in cf if ch.isalpha()]
+    return not letters or any(ch.isupper() for ch in letters)
+
+
+def _clean_akk_cf(cf: str) -> str:
+    s = cf.strip().replace("’", "ʾ").replace("'", "ʾ")
+    s = _BA_OPT_PAREN.sub(r"\1", s)
+    if "/" in s:
+        s = s.split("/", 1)[0].strip()
+    return s.replace("h", "ḫ").replace("H", "Ḫ")
+
+
+def _clean_gloss(text: str) -> str:
+    return text.replace("\u00ad", "-").strip()
+
+
+def ba_semitic_admin_lexicon_lines(oracc_dir: Path) -> list[str]:
+    """2nd-millennium Bronze Age administrative Semitic lemmas from open ORACC + shipped Amarna Canaanite."""
+    kernel_dir = str(Path(__file__).resolve().parent)
+    if kernel_dir not in sys.path:
+        sys.path.insert(0, kernel_dir)
+    import lid  # noqa: PLC0415
+
+    sources = [
+        oracc_dir / "oracc_documents.jsonl",
+        oracc_dir / "oracc_documents_supplement_aemw_myamarna.jsonl",
+        oracc_dir / "oracc_documents_supplement_ckst_csik_ecut.jsonl",
+        oracc_dir / "oracc_documents_supplement_kish_ria1.jsonl",
+        REPO / "data/share-alike/oracc-levant/oracc_documents.jsonl",
+    ]
+    missing = [str(p) for p in sources if not p.is_file()]
+    if missing:
+        raise FileNotFoundError(f"Missing required ORACC source files: {', '.join(missing)}")
+
+    seen_docs: set[tuple[str, str]] = set()
+    table: dict[tuple[str, str, str], dict] = {}
+
+    for src in sources:
+        for d in _rows(src):
+            if not _is_open_oracc_license(d.get("license")):
+                continue
+            proj = d.get("source_project") or ""
+            in_tcma = proj.startswith("tcma/")
+            if not (proj in _BA_ADMIN_PROJECTS or (in_tcma and proj != "tcma/laws")):
+                continue
+            doc_key = (proj, str(d.get("canonical_id") or d.get("id")))
+            if doc_key in seen_docs:
+                continue
+            seen_docs.add(doc_key)
+            if not _is_ba_doc(proj, d.get("period")):
+                continue
+            if proj == "aemw/myamarna" and str(d.get("genre") or "").lower() == "scholarly":
+                continue
+
+            for tok in d.get("tokens") or []:
+                lg = tok.get("lang") or ""
+                if not lg or lg.startswith(_BA_FORBIDDEN_LANG) or lg.startswith("uga"):
+                    continue
+                is_akk = lg.startswith("akk")
+                is_qca = lg.startswith("qca")
+                if not (is_akk or is_qca):
+                    continue
+                pos = str(tok.get("pos") or "")
+                epos = str(tok.get("epos") or "")
+                if pos in _BA_PROPER_NAME_POS or epos in _BA_PROPER_NAME_POS:
+                    continue
+                gw = _clean_gloss(str(tok.get("gw") or ""))
+                sense = _clean_gloss(str(tok.get("sense") or ""))
+                if (not gw and not sense) or (gw == "1" and sense in ("", "1")):
+                    continue
+                if gw == "(meaning unknown)" and sense in ("", "(meaning unknown)"):
+                    continue
+                if is_akk:
+                    cf_orig = str(tok.get("cf") or "").strip()
+                    if not cf_orig or _is_sumerogram_cf(cf_orig):
+                        continue
+                    cf_key = _clean_akk_cf(cf_orig)
+                else:
+                    norm = str(tok.get("norm") or "").strip().replace("’", "ʾ").replace("'", "ʾ")
+                    if not norm or _is_sumerogram_cf(norm):
+                        continue
+                    cf_key = norm
+                entry_key = (cf_key, gw, pos)
+                slot = table.get(entry_key)
+                if slot is None:
+                    slot = {
+                        "lang": "Akkadian" if is_akk else "Canaanite",
+                        "senses": set(),
+                        "projects": Counter(),
+                        "freq": 0,
+                    }
+                    table[entry_key] = slot
+                if sense and sense != "(meaning unknown)":
+                    slot["senses"].add(sense)
+                slot["projects"][proj] += 1
+                slot["freq"] += 1
+
+    existing_dehyphen = {(k[0].replace("-", ""), k[1], k[2]) for k in table}
+    ac_path = REPO / "data/contact/amarna_canaanite.jsonl"
+    if ac_path.is_file():
+        for rec in _rows(ac_path):
+            pos = str(rec.get("pos") or "")
+            meaning = _clean_gloss(str(rec.get("meaning") or ""))
+            if pos in _BA_PROPER_NAME_POS or not meaning or meaning == "(meaning unknown)":
+                continue
+            voc_keys = [
+                k
+                for k in (rec.get("match_keys") or [])
+                if "{" not in k and not _is_sumerogram_cf(k) and lid.norm_segments(k) is not None
+            ]
+            if not voc_keys:
+                continue
+            voc = voc_keys[-1]
+            entry_key = (voc, meaning, pos)
+            if entry_key not in table and (voc.replace("-", ""), meaning, pos) not in existing_dehyphen:
+                cnt = int(rec.get("instance_count", 1))
+                table[entry_key] = {
+                    "lang": "Canaanite",
+                    "senses": set(),
+                    "projects": Counter({"amarna_canaanite.jsonl": cnt}),
+                    "freq": cnt,
+                }
+                existing_dehyphen.add((voc.replace("-", ""), meaning, pos))
+
+    out: list[str] = []
+    for (cf_key, gw, pos), info in sorted(table.items()):
+        extra_senses = [s for s in sorted(info["senses"]) if s != gw]
+        if gw and extra_senses:
+            meaning = f"{gw} ({'; '.join(extra_senses)})"
+        else:
+            meaning = gw or "; ".join(sorted(info["senses"]))
+        out.append(
+            json.dumps(
+                {
+                    "normalized": cf_key,
+                    "meaning": meaning,
+                    "pos": pos,
+                    "language": info["lang"],
+                    "frequency": info["freq"],
+                    "projects": dict(info["projects"].most_common(5)),
+                },
+                ensure_ascii=False,
+            )
+        )
+    return out
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--lsj", type=Path, help="the full LSJ lexicon, one JSON object per line")
@@ -231,9 +439,28 @@ def main() -> int:
     ap.add_argument("--tlhdig", type=Path, help="the full TLHdig words.jsonl (CC BY 4.0)")
     ap.add_argument("--oracc-akk", type=Path, help="the full ORACC oracc_documents.jsonl (CC0 Akkadian)")
     ap.add_argument("--oracc-sux", type=Path, help="the full ORACC Sumerian ePSD2/ETCSRI supplement (CC0)")
+    ap.add_argument(
+        "--oracc-ba-semitic",
+        type=Path,
+        help="directory of ORACC derived JSONLs to cut 2nd-millennium BA administrative Semitic lemmas",
+    )
     ap.add_argument("--check", action="store_true", help="compare with the shipped files; write nothing")
     args = ap.parse_args()
-    if not any((args.lsj, args.lsj_glosses, args.linear_b, args.diodorus, args.eupt, args.oshb, args.latin, args.tlhdig, args.oracc_akk, args.oracc_sux)):
+    if not any(
+        (
+            args.lsj,
+            args.lsj_glosses,
+            args.linear_b,
+            args.diodorus,
+            args.eupt,
+            args.oshb,
+            args.latin,
+            args.tlhdig,
+            args.oracc_akk,
+            args.oracc_sux,
+            args.oracc_ba_semitic,
+        )
+    ):
         ap.error("give at least one input flag")
     rc = 0
     if args.lsj:
@@ -257,6 +484,8 @@ def main() -> int:
     if args.oracc_sux:
         rc |= _emit(oracc_lines(args.oracc_sux, ("sux",)), ORACC_SUX_OUT, args.check)
         rc |= _emit(epsd2_lexicon_lines(args.oracc_sux), EPSD2_LEX_OUT, args.check)
+    if args.oracc_ba_semitic:
+        rc |= _emit(ba_semitic_admin_lexicon_lines(args.oracc_ba_semitic), BA_SEM_LEX_OUT, args.check)
     return rc
 
 

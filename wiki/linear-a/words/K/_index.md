@@ -2,12 +2,14 @@
 name: wiki/linear-a/words/K
 desc: "Words whose first sign begins with K."
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-14T18:44:47Z
+updated: 2026-12-23T04:19:26Z
 ---
 
 # wiki/linear-a/words/K
 
 [[wiki/linear-a/words/_index|..]]
+
+[[wiki/linear-a/words/K/K3_F_TJW|K3_F_TJW]]: Kaptār: Kaptār 'the Knob', Crete (place name; Egyptian Kftjw, Ugaritic kptr, Hebrew Kaptôr). Lexicon, CANDIDATE (tier 2).
 
 [[wiki/linear-a/words/K/KA|KA]]: kapp: palm-measure, bowl (unit of dry/liquid measure; administrative commodity category). Lexicon, CANDIDATE (tier 2).
 

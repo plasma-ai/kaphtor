@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # *47-so-de
@@ -31,7 +31,7 @@ updated: 2026-12-17T21:48:24Z
 | Standing | Probable |
 | Greek certainty | Footnote only |
 | Greek candidates | Λάσον, Ἰσούν |
-| Consonantal skeleton | `\*47-s-d` |
+| Consonantal skeleton | `*47-s-d` |
 | Root or stratum | Pre-Greek / Minoan toponym \*47-so + Greek allative -de |
 | Undeciphered signs | \*47 ([[wiki/linear-b-names/guide/undeciphered_signs\|all undeciphered-sign names]]) |
 

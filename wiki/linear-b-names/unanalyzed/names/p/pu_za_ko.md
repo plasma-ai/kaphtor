@@ -8,7 +8,7 @@ form: "pu-za-ko"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "footnote_only"
-substantive: false
+substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
 updated: 2026-12-17T17:41:47Z
@@ -35,6 +35,13 @@ Male personal name (Footnote only) · `𐀢𐀼𐀒`.
 | Greek candidates | Βυζάκος, Βυζακές, Βύζακος, Πυθ, Φύλακος, θγα, θια, νυχος |
 | Consonantal skeleton | `p-z-k` |
 | Strata | [[wiki/linear-b-names/guide/strata/py_cn\|Pylos Cn livestock]] |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Hurrian, Šubat-Enlil | pu-za-ak-ki | speculative | Monti 2017, 349 | di Mino | Puzakki, a woman. The Pylos herder is a man. |
+| Greek | Βύζακος | candidate | DMic II 177 n. 1 | Georgiev via DMic | Rival: Buzakos, with a query. Nakassis (2013, 354) has 'perhaps Phuzakos'. |
 
 ## Pylos prosopography (Nakassis 2013)
 

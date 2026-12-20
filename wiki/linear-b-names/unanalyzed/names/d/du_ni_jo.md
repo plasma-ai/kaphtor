@@ -8,7 +8,7 @@ form: "du-ni-jo"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "hedged"
-substantive: false
+substantive: true
 sites: ["PY", "KN"]
 created: 2026-12-13T14:02:17Z
 updated: 2026-12-17T17:41:41Z
@@ -35,6 +35,14 @@ Male personal name (Hedged Greek: Δυναμενός, Δύνιος, δύναμα
 | Greek candidates | Δυναμενός, Δύνιος, δύναμαι |
 | Consonantal skeleton | `d-n-y` |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_rct\|Knossos Room of the Chariot Tablets]], [[wiki/linear-b-names/guide/strata/py_an\|Pylos An personnel]] |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Hurrian, Mari | du-ni-ia | speculative | Monti 2017, 306 | di Mino | Tuniya, compare tu-ni-jo. The first stop of a Hurrian word is voiceless, so tu- is the expected spelling. |
+| Greek | \*Δύνιος | candidate | DMic I 196. Nakassis 2013, 237 no. 186 | Ruijgh via DMic, Nakassis | Rival: Dunios, a short form of Δυναμενός. |
+| Linear B, Knossos | du-ni | control | KN Dd 1201, Dd 1271. DMic I 196 | di Mino | A man's name. With Greek -ios it gives du-ni-jo. |
 
 ## Pylos prosopography (Nakassis 2013)
 

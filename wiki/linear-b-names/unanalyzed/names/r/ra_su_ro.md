@@ -8,10 +8,10 @@ form: "ra-su-ro"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "footnote_only"
-substantive: false
+substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:49Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # ra-su-ro
@@ -34,6 +34,12 @@ Male personal name (Footnote only) · `𐀨𐀱𐀫`.
 | Greek certainty | Footnote only |
 | Greek candidates | Λάσος, Λασός, λάσυ, λάσυλος, σύλος |
 | Consonantal skeleton | `r-s-r` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Kassite period | La-ar-su-rum(?) | speculative | Clay 1912, 102 | di Mino | Larsurum, sex not given; Clay queries the reading. With r unwritten and Greek -os it gives every sign. |
 
 ## Pylos prosopography (Nakassis 2013)
 

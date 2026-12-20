@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # sa-ke-re-u
@@ -40,6 +40,7 @@ Male personal name (Hedged Greek: Ζαγρεύς) · `𐀭𐀐𐀩𐀄`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
+| Ugaritic | ṣġr | weak | Astour 1965, 343. DULAT 769 (II), KTU 4.232:43 | Astour | A man's name, compare the adjective ṣġr 'small'. With Greek -eus it gives every sign only if k stands for ġ, for which no secure case is known. The vowels are not recorded. Georgiev compares Zagreus, where za- is expected (DMic II 276). |
 | Undetermined | sgr | weak | DULAT 743 (III), KTU 4.69 VI 12 | D. R. West 1995, p. 35, cited by DULAT | The Greek -eus formation requires separate treatment. The comparator lacks a secure etymology. |
 
 ## Pylos prosopography (Nakassis 2013)

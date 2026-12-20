@@ -8,7 +8,7 @@ form: "pe-re-ko"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "hedged"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
 updated: 2026-12-13T14:34:21Z
@@ -35,6 +35,12 @@ Male personal name (Hedged Greek: πλέκω, πρέσγων, Πρεῖγων, �
 | Greek candidates | πλέκω, πρέσγων, Πρεῖγων, Φλέβων, Πέλεκκος, πρέσγος, νες, πρεσβύτερα |
 | Consonantal skeleton | `p-r-k` |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_rct\|Knossos Room of the Chariot Tablets]] |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Hurrian context, Nuzi | bi-ri-ku | weak | NPN 115 | di Mino | Piriku, a man. The consonants agree. Both vowels before the k differ. |
 
 ## Attestations (DAMOS)
 

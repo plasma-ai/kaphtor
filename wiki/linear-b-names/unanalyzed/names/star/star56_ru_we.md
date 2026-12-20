@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["TH"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # *56-ru-we
@@ -32,7 +32,7 @@ Male personal name (Hedged Greek: Μήρυς, βήρυς, ισχύς, μήρυξ
 | Standing | Unanalyzed |
 | Greek certainty | Hedged Greek |
 | Greek candidates | Μήρυς, βήρυς, ισχύς, μήρυξ |
-| Consonantal skeleton | `\*56-r-w` |
+| Consonantal skeleton | `*56-r-w` |
 | Undeciphered signs | \*56 ([[wiki/linear-b-names/guide/undeciphered_signs\|all undeciphered-sign names]]) |
 
 ## Attestations (DAMOS)

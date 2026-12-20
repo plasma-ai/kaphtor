@@ -5,7 +5,7 @@ desc: "Active intact Linear B patronymics filed across every language layer and 
 tags: ["linear-b-names", "kind"]
 kind: "lb_guide"
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:02:17Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # Linear B patronymics
@@ -21,7 +21,7 @@ updated: 2026-12-13T14:02:17Z
 | Field | Value |
 |---|---|
 | Count | 14 |
-| Layers | Unanalyzed 10, Mycenaean Greek 4 |
+| Layers | Unanalyzed 8, Mycenaean Greek 5, Hurrian 1 |
 | Chief sites | Pylos 11, Knossos 4, Thebes 1, Mycenae 1 |
 
 ## All patronymics
@@ -32,8 +32,8 @@ updated: 2026-12-13T14:02:17Z
 | [[wiki/linear-b-names/unanalyzed/names/a/a_re_i_jo\|a-re-i-jo]] | Ἀρήιος, Αρέιος, Αρένιος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | KN, PY |
 | [[wiki/linear-b-names/unanalyzed/names/d/de_wi_jo\|de-wi-jo]] | Δέρριος, Δίος, Δίριος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/e_te_wo_ke_re_we_i_jo\|e-te-wo-ke-re-we-i-jo]] | Etewoklewehios ('son of Eteokles', PY An 654.8-9, Aq 64.15; cf. Greek → Anatolian Hittite Tawagalawas) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
-| [[wiki/linear-b-names/unanalyzed/names/k/ka_wi_jo\|ka-wi-jo]] | Σκαῖος, Καλλίας, κύδει | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | TH, PY |
-| [[wiki/linear-b-names/unanalyzed/names/k/ke_ki_jo\|ke-ki-jo]] | Κέρκιος, Κέρκος, Κερκίων | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
+| [[wiki/linear-b-names/hurrian/names/ka_wi_jo\|ka-wi-jo]] | Kawiya + Greek -os | [[wiki/linear-b-names/hurrian/_index\|Hurrian]] | Hedged Greek | TH, PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/ke_ki_jo\|ke-ki-jo]] | Kerkios (Κέρκιος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/ke_ro_ke_re_we_o\|ke-ro-ke-re-we-o]] | Σκελο, Χειρο, Χερρο | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/k/ku_ru_me_ni_jo\|ku-ru-me-ni-jo]] | Κλωμένος, Κλώμενος, κλέω | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/ku_sa_me_ni_jo\|ku-sa-me-ni-jo]] | κυσσάμενος, κυδ, σάμην | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |

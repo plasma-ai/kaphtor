@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # su-ja-to
@@ -45,7 +45,7 @@ Amnisos offering-record -to personal name with Cretan Συία parallel and zero
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Pre-Greek Cretan toponym | Συία | candidate | KN M 719.2, DAMOS 655. IC II xxvii. Stella, Civiltà 14 n. 32 via DMic II 302 n. 1. Killen 2024, 875, 1032. Jiménez Delgado 2024, Ariadne suppl. 5, 438, 441, table 2 | Stella via DMic; Jiménez Delgado | Hand 140 lists su-ja-to right after the deity e-ne-si-da-o-ne at Amnisos on KN M 719.2, where Killen (2024, 875, 1032) suggests a human donor or priestly intermediary for a \*146 textile offering. Jiménez Delgado (2024, 438, 441) treats su-ja-to as a fairly certain Pre-Greek anthroponym tied to southwestern Cretan Συία, parallel to su-ki-ri-to beside su-ki-ri-ta, whereas Stella took su-ja-to itself as a toponym. |
-| Linear A | A-SU-JA | control | KN M 719.2, DAMOS 655. HT 11a.5, GORILA I. Linear A lexicon and onomasticon s.v. A-SU-JA | di Mino | HT 11a lists A-SU-JA 1 among counted personnel. Opening A- and the absence of final -TO set A-SU-JA apart from Knossian su-ja-to. |
+| Linear A | A-SU-JA | control | KN M 719.2, DAMOS 655. HT 11a.5, GORILA I. Linear A lexicon and onomasticon s.v. A-SU-JA | di Mino | HT 11a lists A-SU-JA 1 among counted personnel. Opening A- and the absence of final -TO set A-SU-JA apart from Knossian su-ja-to. Project reading (SPECULATIVE, personal_name): Azzuya—Azzuya (woman's name; Hurrian hypocoristic on az(z)-) (di Mino, data/linear-a/onomasticon.json s.v. A-SU-JA, data/lexicon.json s.v. A-SU-JA) |
 | Anatolian onomastic context | Šuita | weak | KN M 719.2, DAMOS 655. LAMAN 3774 | di Mino | LAMAN lists an Anatolian divine name Šuita. Medial -i- beside -ja- and divine rather than human donor status count against an equation. |
 
 ## Attestations (DAMOS)

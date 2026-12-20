@@ -4,7 +4,7 @@ title: Aegean Scripts Databases
 desc: The open online databases for Linear A, Linear B and the scripts beside them (SigLA, DAMOS, MNAMON and INSCRIBE), with what each holds, how to reach it and its licence.
 tags: [corpora, docs]
 created: 2026-10-22T18:14:10Z
-updated: 2026-10-22T18:14:10Z
+updated: 2026-12-28T03:51:39Z
 ---
 
 # Aegean Scripts Databases
@@ -66,6 +66,13 @@ https://damos.hf.uio.no/about/online/     # related online resources
 
 Aurora, F. (2015). "DĀMOS (Database of Mycenaean at Oslo). Annotating a Fragmentarily Attested Language." *Procedia –
 Social and Behavioral Sciences* 198: 21–31. https://doi.org/10.1016/j.sbspro.2015.07.415.
+
+**Local copy in kaphtor:** All 5,932 published DAMOS documents across 22 Mycenaean sites ship under CC BY-NC-SA 4.0 in
+`data/share-alike/linear-b/linear_b_documents.jsonl` ([[data/share-alike/linear-b/_index|datasheet]]), beside the Pylos
+and Knossos syllabic token extract (`linear_b_tokens.jsonl`) and the firewalled Linear B onomasticon control layer
+(`linear_b_onomasticon.json`). Query locally with `tools/linear_a/linear_b_query.py` (`inscription`, `search`,
+`context`, `site`, `series`, `scribe`, `word`, `ideogram`, `onomasticon`) or DuckDB SQL (`tools/linear_a/lq.py`, views
+`linear_b_documents`, `linear_b_tokens`, and `linear_b_onomasticon`).
 
 ## MNAMON: Ancient Writing Systems in the Mediterranean
 

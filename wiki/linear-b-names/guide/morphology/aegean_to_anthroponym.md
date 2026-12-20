@@ -48,7 +48,7 @@ Personal names ending in the Pre-Hellenic -to suffix analyzed by Jiménez Delgad
 | [[wiki/linear-b-names/aegean/names/ne_o_to\|ne-o-to]] | Knossian Hand 101 Pre-Greek -to personal name forming a same-scribe doublet with ne-o-ta (KN As(2) 1519.3, DAMOS 1355) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | KN | Footnote only |
 | [[wiki/linear-b-names/aegean/names/o_sa_po_to\|o-sa-po-to]] | Knossian Pre-Greek feminine -to (/-ō/) personal name (KN Ap(1) 5748.3, DAMOS 1984, Hand 103; cf. a-nu-wa-to, sa-ti-qi-to, a-du-po-to) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | KN | No Greek etymology |
 | [[wiki/linear-b-names/unanalyzed/names/p/pi_wa_to\|pi-wa-to]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | PY | No Greek etymology |
-| [[wiki/linear-b-names/unanalyzed/names/p/pu_na_to\|pu-na-to]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | KN | No Greek etymology |
+| [[wiki/linear-b-names/semitic/names/pu_na_to\|pu-na-to]] | Bunatos (Bunat- + Greek -os) | [[wiki/linear-b-names/semitic/_index\|Semitic]] | KN | No Greek etymology |
 | [[wiki/linear-b-names/unanalyzed/names/q/qa_star83_to\|qa-\*83-to]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | KN | No Greek etymology |
 | [[wiki/linear-b-names/unanalyzed/names/r/re_me_to\|re-me-to]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | KN | No Greek etymology |
 | [[wiki/linear-b-names/unanalyzed/names/r/ru_da_to\|ru-da-to]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | KN | Footnote only |

@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["TH"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:51Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # *63-te-ra-de
@@ -31,7 +31,7 @@ Place name (Footnote only).
 | Standing | Unanalyzed |
 | Greek certainty | Footnote only |
 | Greek candidates | κλαστήρ, κλάτήρ, κλάω, κλαστήριον, σχίζω, Σχιστήραδε |
-| Consonantal skeleton | `\*63-t-r-d` |
+| Consonantal skeleton | `*63-t-r-d` |
 | Undeciphered signs | \*63 ([[wiki/linear-b-names/guide/undeciphered_signs\|all undeciphered-sign names]]) |
 
 ## Compared forms

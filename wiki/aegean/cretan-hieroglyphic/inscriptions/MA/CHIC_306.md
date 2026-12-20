@@ -49,16 +49,16 @@ updated: 2026-12-11T18:48:41Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_052|CH_052]] (stemmed cup), [[wiki/aegean/cretan-hieroglyphic/signs/CH_050|CH_050]] (upright arrow / spear), [[wiki/aegean/cretan-hieroglyphic/signs/CH_054|CH_054]] (two-handled jug), [[wiki/aegean/cretan-hieroglyphic/signs/CH_036|CH_036]] (gate / portal / arch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_076|CH_076]] (arched dome outline), [[wiki/aegean/cretan-hieroglyphic/signs/CH_039|CH_039]] (tall vertical cross-hatched lattice / stacked-X panel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar), [[wiki/aegean/cretan-hieroglyphic/signs/CH_014|CH_014]] (bucranium / frontal horned bull head), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_018|CH_018]] (canid or feline head with protruding tongue).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_052|CH_052]] (stemmed cup), [[wiki/aegean/cretan-hieroglyphic/signs/CH_050|CH_050]] (upright arrow / spear), [[wiki/aegean/cretan-hieroglyphic/signs/CH_054|CH_054]] (two-handled jug), [[wiki/aegean/cretan-hieroglyphic/signs/CH_036|CH_036]] (template / gate), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_076|CH_076]] (arched dome outline), [[wiki/aegean/cretan-hieroglyphic/signs/CH_039|CH_039]] (tall vertical cross-hatched lattice / stacked-X panel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar), [[wiki/aegean/cretan-hieroglyphic/signs/CH_014|CH_014]] (donkey head), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_018|CH_018]] (canid or feline head with protruding tongue).
 
 ## Tiered reading / translation
 
 | Field | Value |
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
-| Focus sequence | alpha: 052-050-054 &gt;&lt; (top-down: 054-050-052) \| gamma: 039-056-014 &gt;&lt; |
-| Words | MA-TI\*-NE, \[036\]-JA-\[076\], DI-DU-\[014\], DA\*-\[018\]-TI\* |
-| Gloss | Mattān, a personal name, 'gift' (ma-ti\*-ne) \| \[036\]-ja-\[076̣\] \| di-du-\[014̣\] (CHIC apparatus: or -013 ra?) \| da\*-\[018\]-ti\* |
+| Focus sequence | alpha: 052-050-054 &gt;&lt; (top-down: 054-050-052) \| beta: 036-038-076 &gt;&lt; \| gamma: 039-056-014 &gt;&lt; \| delta: 057-018-050 &gt;&lt; |
+| Words | MA-TI\*-NE, PE\*-JA-ZE\*, DI-DU-ḤI\*, DA\*-KA\*-TI\* |
+| Gloss | Mattān, a personal name, 'gift' (ma-ti\*-ne) \| pure gold (pe\*-ja-zẹ\*, piḏḏ-) \| Dīdu-ḥī, a personal name, 'the beloved lives' (di-du-ḥị\*) \| ewe (da\*-ka\*-ti\*, daqqati) |
 | Notes | Four-sided prism of solid gold from Malia. Face α read from top to bottom gives ma-ti\*-ne; for the dotted 014 of γ the apparatus (CHIC 1996, 285) offers 013. |
 
 ## Lexicon entries attested
@@ -66,6 +66,9 @@ updated: 2026-12-11T18:48:41Z
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/MA_TI_NE\|MA-TI\*-NE]] | `054-050-052` | Tier 1 (SPECULATIVE) | Mattān, a personal name, 'gift' |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_KA_TI\|DA\*-KA\*-TI\*]] | `057-018-050` | Tier 1 (SPECULATIVE) | ewe, female head of small livestock |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/PE_JA_ZE\|PE\*-JA-ZE\*]] | `036-038-076` | Tier 1 (SPECULATIVE) | pure gold |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/DI_DU_I\|DI-DU-ḤI\*]] | `039-056-014` | Tier 1 (SPECULATIVE) | 'The beloved lives' (personal name) |
 
 ## External viewers and seal records
 

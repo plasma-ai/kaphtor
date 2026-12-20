@@ -38,6 +38,7 @@ Personal name (No Greek etymology).
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Linear B, Knossos broken reading | \]̣a-pa-ni-jo | control | KN Dv 5224+fr.B, DAMOS 1713. DMic I 74 (\]a-pa-ni-jo). Killen 2024, 930 (\]a-pa-ni-jo). Ruijgh, Études 142 | DAMOS; DMic; Killen | DAMOS 1713, DMic I 74, and Killen (2024, 930) all record a break before a-, with an uncertain trace at the left edge on Dv 5224.B. Ruijgh identifies only the productive Mycenaean -ιος or -ίων suffix; every root comparison assuming word-initial a- rests on an unconfirmed word start. |
+| Middle Assyrian Akkadian context | {m}a-pa-nu | weak | MARV 3, 03, ORACC P281936.58. Compare Amorite A-PA-NU-UM, Gelb 1980, AS 21 no. 494 | di Mino | Apanu, a man's name. With Greek -ios it gives \*Apanios, if nothing is lost before a-. Rival: Ugarit ab-ba-nu (RS 17.001 rev. 17). |
 
 ## Attestations (DAMOS)
 

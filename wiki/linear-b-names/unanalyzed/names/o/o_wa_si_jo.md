@@ -8,7 +8,7 @@ form: "o-wa-si-jo"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "footnote_only"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
 updated: 2026-12-13T14:34:21Z
@@ -34,6 +34,12 @@ Male personal name (Footnote only) · `𐀃𐀷𐀯𐀍`.
 | Greek certainty | Footnote only |
 | Greek candidates | Οἰάνθη, Οἰάνθιος, Οἰάται, Οἰάτις, Οἱράτιος, Ὑράνιος, ὡβά, ὡρά |
 | Consonantal skeleton | `w-s-y` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Hurrian context, Nuzi | ū-ar-si-a | speculative | NPN 161 s.v. Ūarsija | di Mino | Ūarsiya, four men. It has u for o, with r unwritten before s. Rivals: Greek Ōwasios (Ruijgh), or the same name as u-wa-si-jo (Landau), both in DMic II 57. |
 
 ## Attestations (DAMOS)
 

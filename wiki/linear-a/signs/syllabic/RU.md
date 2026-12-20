@@ -52,7 +52,7 @@ updated: 2026-12-08T05:01:03Z
 | [[wiki/linear-a/words/D/DA_RU_star329\|DA-RU-\*329]] | Dārum | SPECULATIVE |
 | [[wiki/linear-a/words/D/DA_RU_NE_TE\|DA-RU-NE-TE]] | Dāru-ʿAnēt | SPECULATIVE |
 | [[wiki/linear-a/words/D/DI_DE_RU\|DI-DE-RU]] | ʾaddīru | PROBABLE |
-| [[wiki/linear-a/words/D/DU_RU_WI\|DU-RU-WI]] | ḏu-luwwī | CANDIDATE |
+| [[wiki/linear-a/words/D/DU_RU_WI\|DU-RU-WI]] | ḏu-l(e)wī | CANDIDATE |
 | [[wiki/linear-a/words/I/I_RU_JA\|I-RU-JA]] | ʾIlūya | SPECULATIVE |
 | [[wiki/linear-a/words/J/JA_RU_MA_NE\|JA-RU-MA-NE]] | Yarīmān | CANDIDATE |
 | [[wiki/linear-a/words/K/KA_PO_RU\|KA-PO-RU]] | kapōru | SPECULATIVE |
@@ -88,7 +88,7 @@ updated: 2026-12-08T05:01:03Z
 | [[wiki/linear-a/words/S/SI_RU\|SI-RU]] | šīru | SPECULATIVE |
 | [[wiki/linear-a/words/S/SI_RU_MA_RI_TA2\|SI-RU-MA-RI-TA₂]] | šīru marʾitā | SPECULATIVE |
 | [[wiki/linear-a/words/S/SI_RU_TE\|SI-RU-TE]] | šīrūt | PROBABLE |
-| [[wiki/linear-a/words/T/TI_MA_RU_WI_TE\|TI-MA-RU-WI-TE]] | Tīmar-luwwīt | SPECULATIVE |
+| [[wiki/linear-a/words/T/TI_MA_RU_WI_TE\|TI-MA-RU-WI-TE]] | Tīmar-l(e)wīt | SPECULATIVE |
 | [[wiki/linear-a/words/T/TU_RU_PA3_SE_ME\|TU-RU-PA₃-SE-ME]] | turbaṣim | SPECULATIVE |
 | [[wiki/linear-a/words/T/TU_RU_SA\|TU-RU-SA]] | Tursa | SPECULATIVE |
 | [[wiki/linear-a/words/U/U_NA_RU_KA_NA_SI\|U-NA-RU-KA-NA-SI]] | wannā lū kanāsī | CANDIDATE |

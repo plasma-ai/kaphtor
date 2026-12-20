@@ -1,9 +1,9 @@
 ---
 name: models/language-id-kernel/tests
 title: tests
-desc: Unit tests (44 total across 14 files) for Tests B–L, the unified kaphtor_kernel.py CLI, and exploratory Test D′, Tests F′/F″, and Luwian steelman sensitivity runners.
+desc: Unit tests (69 total across 15 files) for Tests B–M, the unified kaphtor_kernel.py CLI, and exploratory Test D′, Tests F′/F″, and Luwian steelman sensitivity runners.
 created: 2026-11-22T00:00:00Z
-updated: 2026-12-08T16:45:22Z
+updated: 2026-12-21T12:20:00Z
 ---
 
 # tests
@@ -38,6 +38,8 @@ updated: 2026-12-08T16:45:22Z
 
 [[models/language-id-kernel/tests/test_sensitivity_luwian_steelman.py|test_sensitivity_luwian_steelman.py]]: ...
 
+[[models/language-id-kernel/tests/test_transfer_m.py|test_transfer_m.py]]: ...
+
 ***
 
-44 unit tests across 14 files covering Tests B–L, `kaphtor_kernel.py`, and exploratory sensitivity runners (`test_sensitivity_d_prime.py`, `test_sensitivity_f_prime.py`, `test_sensitivity_luwian_steelman.py`); paired with 8 shipped-input guards in `tests/test_kernel_shipped_inputs.py` (52 total).
+69 unit tests across 15 files covering Tests B–M, `kaphtor_kernel.py`, and exploratory sensitivity runners (`test_sensitivity_d_prime.py`, `test_sensitivity_f_prime.py`, `test_sensitivity_luwian_steelman.py`); paired with 8 shipped-input guards in `tests/test_kernel_shipped_inputs.py` (77 total).

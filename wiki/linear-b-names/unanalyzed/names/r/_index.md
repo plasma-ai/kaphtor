@@ -3,7 +3,7 @@ name: wiki/linear-b-names/unanalyzed/names/r
 title: "R"
 desc: "Unanalyzed active intact Linear B names opening with the letter R."
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:49Z
+updated: 2026-12-26T04:17:13Z
 ---
 
 # R
@@ -23,10 +23,6 @@ updated: 2026-12-17T17:41:49Z
 [[wiki/linear-b-names/unanalyzed/names/r/ra_ku|ra_ku]]: Linear B male personal name at Knossos. Unanalyzed; Footnote only.
 
 [[wiki/linear-b-names/unanalyzed/names/r/ra_ku_ro|ra_ku_ro]]: Linear B male personal name at Pylos (Hedged Greek: Βάθος, Βαθύλος). Unanalyzed.
-
-[[wiki/linear-b-names/unanalyzed/names/r/ra_ma_jo|ra_ma_jo]]: Linear B male personal name at Pylos. Unanalyzed; No Greek etymology.
-
-[[wiki/linear-b-names/unanalyzed/names/r/ra_ma_o|ra_ma_o]]: Linear B male personal name at Pylos. Unanalyzed; No Greek etymology.
 
 [[wiki/linear-b-names/unanalyzed/names/r/ra_mo|ra_mo]]: Linear B male personal name at Knossos. Unanalyzed; No Greek etymology.
 
@@ -183,8 +179,6 @@ updated: 2026-12-17T17:41:49Z
 [[wiki/linear-b-names/unanalyzed/names/r/ru_ko_ro|ru_ko_ro]]: Linear B male personal name at Pylos (Hedged Greek: Λύγρος, Λύκισρος). Unanalyzed.
 
 [[wiki/linear-b-names/unanalyzed/names/r/ru_ko_wo_ro|ru_ko_wo_ro]]: Linear B male personal name at Pylos (Hedged Greek: Λυκουρία, Λυκουρεύς). Unanalyzed.
-
-[[wiki/linear-b-names/unanalyzed/names/r/ru_ma_no|ru_ma_no]]: Linear B male personal name at Knossos. Unanalyzed; Footnote only.
 
 [[wiki/linear-b-names/unanalyzed/names/r/ru_na|ru_na]]: Linear B male personal name at Knossos, Pylos (Hedged Greek: Λυρνετία, Λύρνας). Unanalyzed.
 

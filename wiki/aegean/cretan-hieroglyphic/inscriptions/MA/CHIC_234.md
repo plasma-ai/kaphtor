@@ -46,7 +46,23 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_017|CH_017]] (animal head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_050|CH_050]] (upright arrow / spear).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_017|CH_017]] (pig's head), [[wiki/aegean/cretan-hieroglyphic/signs/CH_050|CH_050]] (upright arrow / spear).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | α: 017-050 &gt;&lt; |
+| Words | ḪU\*-TI\* |
+| Gloss | Ḫudi (ḫu\*-ti\*, a man's name, 'joy') |
+| Notes | Three-sided prism with one inscribed face, the owner's name, which the prism CHIC_310 from Sitia has too. CHIC leaves the direction open and prints 017 in italics, as doubtful. |
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/U_TI_017_050\|ḪU\*-TI\*]] | `017-050` | Tier 1 (SPECULATIVE) | Ḫudi 'joy' (personal name) |
 
 ## Source
 

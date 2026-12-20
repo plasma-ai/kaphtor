@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-10T16:50:26Z
+updated: 2026-12-21T15:12:00Z
 ---
 
 # CHIC_054—Four-sided bar #054
@@ -59,15 +59,15 @@ updated: 2026-12-10T16:50:26Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | a: X 057-013-049 170 \| e: X 070-031-019 60 |
 | Words | \]A-TA₂\*\[ \]110, DA\*-RA-TA\* 170, \]TE\*-TA\* 450, NA\*-RE-SA 60 |
-| Gloss | \]a-ta₂\*\[ \]110 · bran / chaff (da\*-ra-ta\*, drt) 170 ‖ \]160 150 50 ‖ \]tẹ\*-ta\* 450 ‖ na\*-re-sa 60 |
-| Notes | Knossos bar (CHIC 1996, 107). The heading X 070-031-019, na\*-re-sa, recurs on the bar CHIC_056 with 800; da\*-ra-ta\*, here counted 170, stands on b of CHIC_038 as well. |
+| Gloss | \]a-ta₂\*\[ \]110 · bran / chaff (da\*-ra-ta\*, drt) 170 ‖ \]160 150 50 ‖ \]tẹ\*-ta\* 450 ‖ her retainers (na\*-re-sa, naʿr-ša) 60 |
+| Notes | Knossos bar (CHIC 1996, 107). The heading X 070-031-019, na\*-re-sa 'her retainers', recurs on the bar CHIC_056 with 800; da\*-ra-ta\*, here counted 170, stands on b of CHIC_038 as well. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_RA_TA\|DA\*-RA-TA\*]] | `057-013-049` | Tier 1 (SPECULATIVE) | bran, chaff (a counted commodity on Knossos accounts) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/NA_RE_SA\|NA\*-RE-SA]] | `070-031-019` | Tier 0 (UNASSIGNED) | unassigned account heading on the Knossos bars CHIC_054 and CHIC_056 |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/NA_RE_SA\|NA\*-RE-SA]] | `070-031-019` | Tier 1 (SPECULATIVE) | her retainers |
 
 ## Apparatus
 

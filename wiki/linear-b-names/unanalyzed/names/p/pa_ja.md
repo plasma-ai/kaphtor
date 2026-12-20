@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:47Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # pa-ja
@@ -38,7 +38,7 @@ Male personal name (No Greek etymology).
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Linear A | PA-JA | candidate | KN V 503.2, Uf 111.b, DAMOS 465, 107. DMic II 67. HT 41a.4, GORILA I 79 | di Mino | HT 41a MI-DA-NI · PA-JA 2 with fractions. At Knossos \]p̣ạ-ja before za-mi-so, pa-ja\[ after ja-ma-ra 1. Both edges matter. |
+| Linear A | PA-JA | candidate | KN V 503.2, Uf 111.b, DAMOS 465, 107. DMic II 67. HT 41a.4, GORILA I 79 | di Mino | HT 41a MI-DA-NI · PA-JA 2 with fractions. At Knossos \]p̣ạ-ja before za-mi-so, pa-ja\[ after ja-ma-ra 1. Both edges matter. Project reading (SPECULATIVE, personal_name): Pay—personal name; Egyptian pꜣ.jj, the first element of PA-JA-RE (di Mino, data/linear-a/onomasticon.json s.v. PA-JA, data/lexicon.json s.v. PA-JA) |
 | Egyptian | Pꜣjj | speculative | KN V 503.2, Uf 111.b, DAMOS 465, 107. DMic II 67. PNM v6 s.v. pꜣjj. Linear A lexicon s.v. PA-JA. KN As 1519.6, DAMOS 1355 | di Mino | Pay, compare PA-JA-RE and pa-ja-ro. The short spelling alone cannot distinguish an Egyptian name from Paya. |
 | Alalaḫ VII, Hurrian onomastic context | pa-a-ya | weak | KN V 503.2, Uf 111.b, DAMOS 465, 107. DMic II 67. Draffkorn 1959, 46 apud Monti 2017, 481 s.v. Paya | di Mino | Rival: Paya. With ja for ya the same two signs fit the Alalaḫ name. |
 | Anatolian onomastic context | Paya | control | KN V 503.2, Uf 111.b, DAMOS 465, 107. DMic II 67. KBo 14.50 2′, 8′. Hittite Personal Names 0.1 no. 1765 | di Mino | The index also records Paya in Anatolia. This occurrence leaves the language of the Knossian bearer open. |

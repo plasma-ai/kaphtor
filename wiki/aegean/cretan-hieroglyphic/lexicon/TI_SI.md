@@ -29,7 +29,7 @@ updated: 2026-12-12T16:14:37Z
 |---|---|
 | Headword | TI\*-SI\* |
 | CH sequence | `050-011` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_050\|CH_050]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_011\|CH_011]]) |
-| Sign-value basis | 050=ti SPECULATIVE; 011=si SPECULATIVE (alt: i) |
+| Sign-value basis | 050=ti SPECULATIVE; 011=si SPECULATIVE |
 | Proposed reading | tīš |
 | Meaning | he-goat |
 | Root | t-y-š |
@@ -52,7 +52,7 @@ updated: 2026-12-12T16:14:37Z
 
 | Family | Assessment |
 |---|---|
-| Hurrian | tiša 'heart' (Laroche GLH 134) |
+| Hurrian | tiša 'heart' (Laroche GLH 266) |
 
 ## Attestations
 
@@ -62,6 +62,6 @@ updated: 2026-12-12T16:14:37Z
 
 ## Notes
 
-Face γ of the yellow agate three-sided prism CHIC_267 from Kythera, X 050-011 (BM GR/R 1900.6-13.2; CMS VII, 36; CHIC 1996, 261); α reads ma-ro\*-ma marōma 'height' and β X 036-092. SI writes the final š, its vowel dead. Rival: tišʿ 'nine', the ʿ unwritten, Ugaritic tšʿ (DULAT 868); Hurrian tiša 'heart' (Laroche GLH 134), which fits both signs.
+Face γ of the yellow agate three-sided prism CHIC_267 from Kythera, X 050-011 (BM GR/R 1900.6-13.2; CMS VII, 36; CHIC 1996, 261); α reads ma-wi\*-ma mawima 'waters' and β X 036-092. SI writes the final š, its vowel dead. Rival: tišʿ 'nine', the ʿ unwritten, Ugaritic tšʿ (DULAT 868); Hurrian tiša 'heart' (Laroche GLH 266), which fits both signs.
 
 <!-- END kaphtor:record -->

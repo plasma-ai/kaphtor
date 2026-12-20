@@ -3,7 +3,7 @@ name: wiki/names/semitic/roots
 title: "Semitic roots"
 desc: "The roots under the Semitic names, each with the names it carries."
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-17T14:01:24Z
+updated: 2026-12-23T04:19:26Z
 ---
 
 # Semitic roots
@@ -44,7 +44,7 @@ updated: 2026-12-17T14:01:24Z
 
 [[wiki/names/semitic/roots/alef-w-l|alef-w-l]]: 1 name: O-RA₂-DI-NE.
 
-[[wiki/names/semitic/roots/alef-w-r|alef-w-r]]: 2 names: AU-RE-TE, U-RE-WI.
+[[wiki/names/semitic/roots/alef-w-r|alef-w-r]]: 1 name: AU-RE-TE.
 
 [[wiki/names/semitic/roots/alef-y|alef-y]]: 1 name: A-JA-KU.
 
@@ -146,7 +146,7 @@ updated: 2026-12-17T14:01:24Z
 
 [[wiki/names/semitic/roots/ha|ha]]: 1 name: A-TU-RI-SI-TI.
 
-[[wiki/names/semitic/roots/hh-d-th|hh-d-th]]: 2 names: A-DU-ZA, U-DE-ZA.
+[[wiki/names/semitic/roots/hh-d-th|hh-d-th]]: 4 names: A-DU-ZA, A-*325-ZA, U-DE-ZA, U-*325-ZA.
 
 [[wiki/names/semitic/roots/hh-n-n|hh-n-n]]: 1 name: A-NA-NU-SI-JA-SE.
 
@@ -429,6 +429,8 @@ updated: 2026-12-17T14:01:24Z
 [[wiki/names/semitic/roots/udm|udm]]: 1 name: U-DI-MI.
 
 [[wiki/names/semitic/roots/unukhu|unukhu]]: 1 name: U-NU-*21F.
+
+[[wiki/names/semitic/roots/w|w]]: 1 name: U-RE-WI.
 
 [[wiki/names/semitic/roots/w-d-d|w-d-d]]: 2 names: WI-DI-NA, WI-TE-JA-MU.
 

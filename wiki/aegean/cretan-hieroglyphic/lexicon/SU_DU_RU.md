@@ -1,16 +1,16 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/SU_DU_RU
 title: "SU-DU-RU* (034-056-092)"
-desc: "Cretan Hieroglyphic word SU-DU-RU* [034-056-092], Tier 1 SPECULATIVE: inscribed."
-tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
+desc: "Cretan Hieroglyphic word SU-DU-RU* [034-056-092], Tier 0 UNASSIGNED: unassigned group on a worn Palaikastro prism, a damaged sign at each end."
+tags: ["aegean", "cretan-hieroglyphic", "lexicon", "unassigned"]
 kind: "cretan_hieroglyphic_word"
 form: "SU-DU-RU*"
-tier: 1
-confidence: "SPECULATIVE"
-confidence_score: 0.25
-reading: "šaṭru"
+tier: 0
+confidence: "UNASSIGNED"
+confidence_score: 0.0
+reading: "•-su-du-ru*-•"
 attestations: 1
-status: "SPECULATIVE"
+status: "UNASSIGNED"
 created: 2026-12-05T20:16:48Z
 updated: 2026-12-09T20:12:21Z
 ---
@@ -30,21 +30,11 @@ updated: 2026-12-09T20:12:21Z
 | Headword | SU-DU-RU\* |
 | CH sequence | `034-056-092` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_034\|CH_034]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_056\|CH_056]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_092\|CH_092]]) |
 | Sign-value basis | 034=su CANDIDATE; 056=du CANDIDATE; 092=ru SPECULATIVE |
-| Proposed reading | šaṭru |
-| Meaning | inscribed |
-| Root | š-ṭ-r |
-| Proto-Semitic | \*šaṭār- (ID K0559) |
-| Tier / Confidence | Tier 1 (SPECULATIVE, score 0.25) |
-| Semantic field | administrative |
-| Language layer / family | Semitic / Semitic |
-
-## Cognates & primary sources
-
-| Language | Citation |
-|---|---|
-| Akkadian | šaṭru 'inscribed (stela, seal, etc.)', from šaṭāru 'to write … to inscribe a tablet or other object' (CAD Š/2 225, 241) |
-| Sabaic | s¹ṭr 'inscribe, write', n. 'inscription, document' (Biella 1982, 331–332) |
-| Hebrew | šōṭēr, an official title, from \*šṭr 'to write' (HALOT 1475) |
+| Proposed reading | •-su-du-ru\*-• |
+| Meaning | unassigned group on a worn Palaikastro prism, a damaged sign at each end |
+| Tier / Confidence | Tier 0 (UNASSIGNED, score 0.0) |
+| Semantic field | seal_formula |
+| Language layer / family | Unassigned / Unassigned |
 
 ## Attestations
 
@@ -54,6 +44,6 @@ updated: 2026-12-09T20:12:21Z
 
 ## Notes
 
-Face c of the Palaikastro seal PK_S_484 in Younger's reading (2019, 334), read retrograde, the flanking signs damaged. It is the worn steatite prism CHIC_289, PK S (3/4) 01, where CHIC (1996, 273) reads γ \]•-092-056-034-•\[ &gt;&lt; and notes "Très usé" (Sit. M 8254; CMS V, Suppl. 1B, 337). The same stem stands in su-du-ru-ta\* 'inscription' on the Malia offering table CHIC_328. Rival: ztr 'cippus, votive stela' (DULAT 985).
+Face γ of the worn black steatite prism CHIC_289 from Palaikastro, PK S (3/4) 01, \]•-092-056-034-•\[ &gt;&lt;, a damaged sign at each end and the direction open (Sit. M 8254; CMS V, Suppl. 1B, 337; CHIC 1996, 273, "Très usé"). Younger publishes the same seal as Palaikastro Seal 484, this face as c, and reads it leftward (2019, 334). The two other inscribed faces are damaged at both ends as well.  Read leftward, a damaged sign follows ru\*, and the group may be the start of su-du-ru-ta\*, the word of the Malia offering table CHIC_328, which writes ru with 077.
 
 <!-- END kaphtor:record -->

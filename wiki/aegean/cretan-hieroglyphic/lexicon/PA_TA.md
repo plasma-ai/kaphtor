@@ -62,6 +62,6 @@ updated: 2026-12-12T16:14:37Z
 
 ## Notes
 
-Face dA of the Knossos four-sided bar CHIC_059, pa\*-ta\* 11 X \[044\]-ta\* 6 X 092-036\[, with 6 in italics (AM 1910.210; CHIC 1996, 113), and face d of the Knossos bar CHIC_065, pa\*-ta\* 1 before \*158 (saffron) ¼, \*167 ⅛ and \*155 (figs) ⅜ (HM 1294+1300; CHIC 1996, 119). Face a of CHIC_065 opens with the six-sign group pa\*-ta\*-\[071\]-ti\*-ṯ-ko\* 1, and face b of the Knossos medallion CHIC_034 has \]pa\*-ta\* 10, broken at the left (HM 1279; CHIC 1996, 89). Rival: Ugaritic pṯt (I) 'linen, linen fabric' (DULAT 677–678).
+Face dA of the Knossos four-sided bar CHIC_059, pa\*-ta\* 11 X mu\*-ta\* 6 X 092-036\[, with 6 in italics (AM 1910.210; CHIC 1996, 113), and face d of the Knossos bar CHIC_065, pa\*-ta\* 1 before \*158 (olive oil) ¼, \*167 ⅛ and \*155 (figs) ⅜ (HM 1294+1300; CHIC 1996, 119). Face a of CHIC_065 opens with the name pa\*-ta\*-ḥa\*-ti\*-ṯ-me\* 1, and face b of the Knossos medallion CHIC_034 has \]pa\*-ta\* 10, broken at the left (HM 1279; CHIC 1996, 89). Rival: Ugaritic pṯt (I) 'linen, linen fabric' (DULAT 677–678).
 
 <!-- END kaphtor:record -->

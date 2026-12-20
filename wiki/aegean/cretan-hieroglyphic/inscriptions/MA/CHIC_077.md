@@ -47,7 +47,23 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_055|CH_055]] (horned/winged motif or lyre), [[wiki/aegean/cretan-hieroglyphic/signs/CH_081|CH_081]] (radiate / starred disc).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_055|CH_055]] (two-handled pot with a sprig), [[wiki/aegean/cretan-hieroglyphic/signs/CH_081|CH_081]] (radiate / starred disc).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | a: 031-055-081 &gt;&lt; |
+| Words | SA\*-MA\*-RE |
+| Gloss | fennel (sa\*-ma\*-re, šamār) |
+| Notes | Malia Quartier Mu medallion, read from the rayed ring, 081, at the left. CHIC prints 031 in italics, as doubtful. |
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/SA_MA_RE\|SA\*-MA\*-RE]] | `081-055-031` | Tier 1 (SPECULATIVE) | fennel |
 
 ## Apparatus
 

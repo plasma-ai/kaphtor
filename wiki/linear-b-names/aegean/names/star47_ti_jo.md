@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:36Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # *47-ti-jo
@@ -32,7 +32,7 @@ updated: 2026-12-17T17:41:36Z
 | Standing | Candidate |
 | Greek certainty | Footnote only |
 | Greek candidates | Χαίτιος, Λάτιος |
-| Consonantal skeleton | `\*47-t-y` |
+| Consonantal skeleton | `*47-t-y` |
 | Root or stratum | Pre-Greek / Minoan \*47- + ethnic suffix -ti-jo |
 | Undeciphered signs | \*47 ([[wiki/linear-b-names/guide/undeciphered_signs\|all undeciphered-sign names]]) |
 

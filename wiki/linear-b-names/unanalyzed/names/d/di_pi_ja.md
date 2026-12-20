@@ -8,7 +8,7 @@ form: "di-pi-ja"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "hedged"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
 updated: 2026-12-13T14:34:21Z
@@ -33,6 +33,13 @@ Place name (Hedged Greek: Δίπαια, Διπία) · `𐀇𐀠𐀊`.
 | Greek certainty | Hedged Greek |
 | Greek candidates | Δίπαια, Διπία |
 | Consonantal skeleton | `d-p-y` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Middle Assyrian context, language open | {f}di-pi-ia | weak | MARV 3, 3, ORACC P281936 | di Mino | Dipiya, a woman at Assur. All three signs agree. Killen (2024, 946) takes the Knossian word as a feminine ethnic. |
+| Greek context, Arcadian place name | Δίπαια | speculative | DMic I 175 | Ruijgh, Études 172 n. 373, via DMic | Rival: a place \*Διπία. |
 
 ## Attestations (DAMOS)
 

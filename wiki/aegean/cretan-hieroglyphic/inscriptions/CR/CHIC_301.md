@@ -57,17 +57,18 @@ updated: 2026-12-16T21:18:11Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: X 044-049 \| beta: X 044-005 \| delta: X 042-019-031 |
-| Words | \[044\]-TA\*, \[044\]-Ṯ, \[018\]-\[046\], A-SA-RE |
-| Gloss | \[044\]-ta\* \| \[044\]-ṯ \| \[018\]-\[046\] \| a-sa-re ('place, sanctuary', Akk. ašru) |
-| Notes | Face δ a-sa-re stands with the seal formulas \[044\]-ta\* (α) and \[044\]-ṯ (β) on one prism (CHIC 1996, 281). |
+| Words | MU\*-TA\*, MU\*-Ṯ, KA\*-NA\*, A-SA-RE |
+| Gloss | man (mu\*-ta\*, mutu) \| boy (mu\*-ṯ, muṯu) \| Qanay (ka\*-na\*, PN) \| ʿAśāʾil, 'El has made' (a-sa-re, PN) |
+| Notes | Two names stand with the seal formulas mu\*-ta\* (α) and mu\*-ṯ (β) on one prism (CHIC 1996, 281). CHIC_299 has the same formulas on α and β, and ja-wi\*-re Yawī-ʾil on δ. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_SA_RE\|A-SA-RE]] | `042-019-031` | Tier 2 (CANDIDATE) | place, sanctuary |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | unassigned group of the seals and the Knossos accounts; on the bar CHIC_056 it stands beside each amount at about a tenth of it |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044\|&#91;044&#93;-Ṯ]] | `044-005` | Tier 0 (UNASSIGNED) | unassigned group of the seals and sealings, counted 40\[ on the Knossos bar CHIC_059 |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_SA_RE\|A-SA-RE]] | `042-019-031` | Tier 1 (SPECULATIVE) | ʿAśāʾil, 'El has made' (personal name) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/MU_TA\|MU\*-TA\*]] | `044-049` | Tier 1 (SPECULATIVE) | man, member |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/MU\|MU\*-Ṯ]] | `044-005` | Tier 1 (SPECULATIVE) | boy, infant (seal formula) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/KA_NA_018_046\|KA\*-NA\*]] | `018-046` | Tier 1 (SPECULATIVE) | Qanay (personal name, the short form of Qanāʾil) |
 
 ## Source
 

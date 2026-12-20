@@ -51,6 +51,22 @@ updated: 2026-12-11T18:10:16Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_028|CH_028]] (three-pronged plant / branch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_041|CH_041]] (fringed rectangular frame with diagonal (textile/banner)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_003|CH_003]] (profile human head (VIR = \*151)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_009|CH_009]] (mitten), [[wiki/aegean/cretan-hieroglyphic/signs/CH_054|CH_054]] (two-handled jug), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt).
 
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | a: X 028-049-041-003\[ \| c: X 009-054-061-•\[ |
+| Words | U\*-TA\*-NU\*-MU\*, I\*-MA-TA₂\*-•\[ |
+| Gloss | ʿŪtānum (u\*-ta\*-nu\*-mu\*, a man's name) ‖ i\*-ma-ta₂\*-•\[ |
+| Notes | Knossos four-sided bar with writing on two faces, each group after the opening cross and broken at the right. The bar CHIC_053 has the same name whole. CHIC prints the 009 of face c in italics, as doubtful. |
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/U_TA_NU_MU\|U\*-TA\*-NU\*-MU\*]] | `028-049-041-003` | Tier 1 (SPECULATIVE) | ʿŪtānum (personal name) |
+
 ## Apparatus
 
 c 009 sur ⟦ ⟧.

@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # da-ta-ja-ro
@@ -41,7 +41,7 @@ Male personal name (No Greek etymology) · `𐀅𐀲𐀊𐀫`.
 |---|---|---|---|---|---|
 | Linear B, KT VI and DAMOS reading | da-to-ja-ro | candidate | KN De 1153 + 7212.B, DAMOS 1059. DMic I 158 (lemma da-ta-ja-ro, misprinted da-ta-ra-jo in quoted text). Killen 2024, 943 | KT VI and DAMOS | DAMOS 1059 reads da-to-ja-ro on KN De 1153 + 7212.B, superseding the older DMic I 158 lemma da-ta-ja-ro (whose quoted text line misprinted da-ta-ra-jo). As a reading of this single Hand 117 witness, da-ta-ja-ro is obsolete. |
 | Linear B, Knossos | da-ja-ro, da-to-ro | control | KN De 1153.B, DAMOS 1059. KN Da 1420.B, De 1167.B, DAMOS 1294, 1073; KN Dk(1) 964.B, Dv 1104.B, DAMOS 885, 1011 | di Mino | Hand 117 wrote da-ja-ro on two flock records and da-to-ro on Dv 1104.B, alongside Knossian -ja-ro names (te-ja-ro, pa-ja-ro, ku-ja-ro, mo-ni-ja-ro). These local patterns fit either da-to-ja-ro or da-ta-ja-ro better than an external borrowing. |
-| Linear A | DA-TA-RA | control | KN De 1153.B, DAMOS 1059. HT 6a.1–2, GORILA I 13; cf. DA-TA-RE, HT 88.6 | di Mino | Haghia Triada name sharing DA-TA- under the older Knossian reading da-ta-ja-ro, but lacking medial -ja-. The revised KT VI / DAMOS reading da-to-ja-ro diverges in the second vowel as well. |
+| Linear A | DA-TA-RA | control | KN De 1153.B, DAMOS 1059. HT 6a.1–2, GORILA I 13; cf. DA-TA-RE, HT 88.6 | di Mino | Haghia Triada name sharing DA-TA- under the older Knossian reading da-ta-ja-ro, but lacking medial -ja-. The revised KT VI / DAMOS reading da-to-ja-ro diverges in the second vowel as well. Project reading (SPECULATIVE, personal_name): Daṯar—Old (man's name) (di Mino, data/linear-a/onomasticon.json s.v. DA-TA-RA, data/lexicon.json s.v. DA-TA-RA) |
 
 ## Attestations (DAMOS)
 

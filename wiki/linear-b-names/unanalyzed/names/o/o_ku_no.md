@@ -8,10 +8,10 @@ form: "o-ku-no"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "footnote_only"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # o-ku-no
@@ -35,6 +35,12 @@ Male personal name (Footnote only) · `𐀃𐀓𐀜`.
 | Greek candidates | Ωκυν, Ωκυνος |
 | Consonantal skeleton | `k-n` |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]] |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Hurrian, Karana | ú-ku-un-nu | speculative | Monti 2017, 395 | di Mino | Ukkunnu. With Greek -os it gives every sign, with o for the first u. Rival: Greek \*Ōkunos (Landau, Georgiev), DMic II 23 n. 1. |
 
 ## Attestations (DAMOS)
 

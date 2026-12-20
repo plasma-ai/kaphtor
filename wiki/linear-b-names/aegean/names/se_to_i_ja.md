@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # se-to-i-ja
@@ -48,7 +48,7 @@ Exact multi-sign Linear A counterpart SE-TO-I-JA (PR Za 1b); zero Greek etymolog
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Linear A | SE-TO-I-JA | candidate | PR Za 1b, Linear A corpus. KN As(2) 1516.20, Lc(1) 525.b, Da 1392.B, Sd 4407.b, Ws(1) 8493.α, DAMOS 1352, 481, 1276, 1486, 3078. Godart, Hommage van Effenterre p. 127 apud DMic II 289 n. 5. Davis 2026b p. 104 table 3.7 no. 2 | Godart via DMic; Davis | Exact four-sign match on the Prassa stone libation vessel (PR Za 1b), standing in slot 2 between TA-NA-SU-TE-\[?\]-KE and A-SA-SA-RA-ME. At Knossos se-to-i-ja designates a central Cretan textile, livestock, and chariot center; Godart locates it near Prassa itself. |
+| Linear A | SE-TO-I-JA | candidate | PR Za 1b, Linear A corpus. KN As(2) 1516.20, Lc(1) 525.b, Da 1392.B, Sd 4407.b, Ws(1) 8493.α, DAMOS 1352, 481, 1276, 1486, 3078. Godart, Hommage van Effenterre p. 127 apud DMic II 289 n. 5. Davis 2026b p. 104 table 3.7 no. 2 | Godart via DMic; Davis | Exact four-sign match on the Prassa stone libation vessel (PR Za 1b), standing in slot 2 between TA-NA-SU-TE-\[?\]-KE and A-SA-SA-RA-ME. At Knossos se-to-i-ja designates a central Cretan textile, livestock, and chariot center; Godart locates it near Prassa itself. Project reading (PROBABLE, toponym): Ṣētiya—the Eastern (place), a central Cretan toponym (di Mino, data/linear-a/onomasticon.json s.v. SE-TO-I-JA, data/lexicon.json s.v. SE-TO-I-JA) |
 | Greek | Σηταία | weak | DMic II 288–289 n. 6, citing Ruijgh, Études p. 210 n. 559 and Docs.² pp. 414, 582 | Georgiev and Ruijgh via DMic, opposed by Chadwick and Aura Jorro | Rival: classical Siteia in far eastern Crete. Tablet links with tu-ni-ja, ri-jo-no, and Knossos textile workshops point to central Crete (Malia, Archanes, or Prassa), and medial -o-i- does not match Σηταία without assuming secondary reshaping. |
 | Mycenaean Greek | \]se-to-i-je-we\[ | held | KN V &lt;1631&gt;.1, DAMOS 1417. DMic Supl. 2020 s.v. \]se-to-i-je-we\[, citing KT VI 301 and Killen, ŽAnt. 64 (2014) p. 68 | Killen via DMic Supl. 2020 | DAMOS 1417 prints only \]-to-i-j̣ẹ\[, while Killen and Olivier (KT VI) allow \]se-to-i-je\[ or \]se-to-i-je-we\[. Killen proposes an ethnic in -eus derived from se-to-i-ja, though both edges are broken. |
 | Northwest Semitic | ṣēʾt / ṣītum | weak | Hebrew ṣēʾt (Judg 5:31), Akkadian ṣītum ‘sunrise, east’ (CAD Ṣ 215), Ugaritic yṣả (DULAT 969). Linear A lexicon s.v. SE-TO-I-JA | di Mino (corpus evaluation), on the √y-ṣ-ʾ proposal | Rival: Semitic \*ṣēt ‘east’ with gentilic -iya for ‘the Eastern (place)’. This reading requires TO-I to write /ti/ with a dead o-vowel before I-JA, and no Semitic toponym \*Ṣētiya is independently attested. |

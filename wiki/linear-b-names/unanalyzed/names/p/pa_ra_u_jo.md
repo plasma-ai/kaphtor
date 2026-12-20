@@ -8,10 +8,10 @@ form: "pa-ra-u-jo"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "footnote_only"
-substantive: false
+substantive: true
 sites: []
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # pa-ra-u-jo
@@ -33,6 +33,12 @@ Male personal name (Footnote only).
 | Greek certainty | Footnote only |
 | Greek candidates | Παράγιος, παρήγονο |
 | Consonantal skeleton | `p-r-y` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Old Babylonian | Palhūya | weak | De Boer 2014, 391 | di Mino | A man's name, not marked as Amorite. Before a consonant l is normally unwritten, so pa-u-jo is expected. Ruijgh compares Greek \*Parawios (DMic II 84). |
 
 ## Attestations (DAMOS)
 

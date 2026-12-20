@@ -36,7 +36,7 @@ updated: 2026-12-13T05:48:48Z
 
 ## Note
 
-KH 41 (Khania, LM IB): .1 \]3, .2 \]KA-TA-RE\[, KA dotted at the broken left edge (GORILA III 67–68). Katara, the town the Knossos flock tablets list with Kydonia: ka-ta-ra-i heads KN Co 906 as ku-do-ni-ja heads Co 904, and KH 41 is from Khania, Kydonia itself; Uchitel makes the same identification on KN Co 906 (Uchitel 2016a, 18 n. 4). -RE for Linear B -ra, as DI-KI-TE for di-ka-ta. The name is 'the Enclosures', √k-t-r 'to enclose, fence in'. Kaptār, the Semitic name of Crete, would be spelled KA-TA-RA in Linear A, p before t unwritten; the Linear B scribes write p, and they write this town ka-ta-ra, so the word here is Katara. One attestation.
+KH 41 (Khania, LM IB): .1 \]3, .2 \]KA-TA-RE\[, KA dotted at the broken left edge (GORILA III 67–68). Katara, the town the Knossos flock tablets list with Kydonia: ka-ta-ra-i heads KN Co 906 as ku-do-ni-ja heads Co 904, and KH 41 is from Khania, Kydonia itself; Uchitel makes the same identification on KN Co 906 (Uchitel 2016a, 18 n. 4). -RE for Linear B -ra, as DI-KI-TE for di-ka-ta. The name is 'the Enclosures', √k-t-r 'to enclose, fence in'. Kaptār, the Semitic name of Crete, would be spelled KA-TA-RA in Linear A, p before t unwritten; the Linear B scribes write p, and they write this town ka-ta-ra, so the word here is Katara. One attestation. See K3-F-TJW.
 
 ## As a name
 

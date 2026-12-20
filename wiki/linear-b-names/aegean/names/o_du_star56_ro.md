@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # o-du-*56-ro
@@ -31,7 +31,7 @@ updated: 2026-12-17T21:48:24Z
 | Language layer | [[wiki/linear-b-names/aegean/_index\|Aegean]] |
 | Standing | Candidate |
 | Greek certainty | No Greek etymology |
-| Consonantal skeleton | `d-\*56-r` |
+| Consonantal skeleton | `d-*56-r` |
 | Root or stratum | Pre-Greek / Aegean stem with undeciphered \*56 |
 | Strata | [[wiki/linear-b-names/guide/strata/py_an\|Pylos An personnel]] |
 | Undeciphered signs | \*56 ([[wiki/linear-b-names/guide/undeciphered_signs\|all undeciphered-sign names]]) |

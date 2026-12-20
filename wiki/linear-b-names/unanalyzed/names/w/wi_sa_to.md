@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # wi-sa-to
@@ -41,7 +41,7 @@ Male personal name (Footnote only) · `𐀹𐀭𐀵`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Linear A | WI-SA | speculative | PY Vn 130.10, Cn 328.12, DAMOS 5036, 4385. DMic II 436, Supl. 397. HT 113.2, GORILA I 184–185. Linear A lexicon and onomasticon s.v. WI-SA | di Mino | HT 113.2 has WI-SA · as a recipient entry. PY Cn 328.12 was read wi-sa\[ until DMic Supl. 397 restored wi-sa-to. Linking WI-SA to wi-sa-to requires a -to suffix; PY Vn 130.10 and Cn 328.12 supply the two Pylian witnesses, not Vn 851.7, and Nakassis (2013, 408 no. 935) grades their prosopographical identification as tenuous. |
+| Linear A | WI-SA | speculative | PY Vn 130.10, Cn 328.12, DAMOS 5036, 4385. DMic II 436, Supl. 397. HT 113.2, GORILA I 184–185. Linear A lexicon and onomasticon s.v. WI-SA | di Mino | HT 113.2 has WI-SA · as a recipient entry. PY Cn 328.12 was read wi-sa\[ until DMic Supl. 397 restored wi-sa-to. Linking WI-SA to wi-sa-to requires a -to suffix; PY Vn 130.10 and Cn 328.12 supply the two Pylian witnesses, not Vn 851.7, and Nakassis (2013, 408 no. 935) grades their prosopographical identification as tenuous. Project reading (SPECULATIVE, personal_name): Wisa—Wisa (personal name) (di Mino, data/linear-a/onomasticon.json s.v. WI-SA, data/lexicon.json s.v. WI-SA) |
 | Linear B, Knossos | wi-so | control | PY Vn 130.10, Cn 328.12, DAMOS 5036, 4385. KN Ap(1) 639.4, DAMOS 582. DMic II 436, Supl. 397. Killen 2024, 1051 | di Mino | KN Ap(1) 639.4 lists wi-so ṂỤḶ 1 X, a woman's name (DMic Supl. 397 prints Ap 639B.4), sharing initial wi-s- without -a-to. Gender and site separate this short Knossian spelling from the Pylian man. |
 | Greek | \*Ϝίσ-αντος / \*Ϝίσ-ανθος | weak | PY Vn 130.10, Cn 328.12, DAMOS 5036, 4385. Georgiev, Lexique s.v. apud DMic II 436 n. 1 and Supl. 397 n. 1. Compare PY Sh 740 wi-so-wo-pa-na, DAMOS 4967 | Georgiev apud DMic | Rival: Georgiev compares Greek compounds in Ἰσ- (Ἰσάντιος, Ἰσάνθης, Ἰσανδρος) via \*wisw- 'equal'. Mycenaean spelling regularly preserves -wo- in wi-so-wo-pa-na on PY Sh 740, leaving the missing w unexplained in wi-sa-to. |
 | Egyptian | Wꜣs.t / wšdtj | control | PY Vn 130.10, Cn 328.12, DAMOS 5036, 4385. TLA v18 s.v. Wꜣs.t. PNM v6 s.vv. wšdtj, wsḫt | di Mino | The toponym Thebes (Wꜣs.t) and Egyptian personal names containing ḫ or d share with wi-sa-to only the consonants W-S-T. Neither vocalism nor Pylian -to morphology aligns with those forms. |

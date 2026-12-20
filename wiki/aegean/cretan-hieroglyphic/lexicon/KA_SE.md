@@ -1,14 +1,14 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/KA_SE
 title: "KA-SE* (047-053)"
-desc: "Cretan Hieroglyphic word KA-SE* [047-053], Tier 1 SPECULATIVE: cup, goblet."
+desc: "Cretan Hieroglyphic word KA-SE* [047-053], Tier 1 SPECULATIVE: Kase (personal name)."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
 form: "KA-SE*"
 tier: 1
 confidence: "SPECULATIVE"
-confidence_score: 0.3
-reading: "kās"
+confidence_score: 0.2
+reading: "Kase"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-16T17:26:10Z
@@ -30,28 +30,17 @@ updated: 2026-12-16T17:26:10Z
 | Headword | KA-SE\* |
 | CH sequence | `047-053` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_047\|CH_047]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_053\|CH_053]]) |
 | Sign-value basis | 047=ka CANDIDATE; 053=se SPECULATIVE |
-| Proposed reading | kās |
-| Meaning | cup, goblet |
-| Root | k-ʾ-s |
-| Proto-Semitic | \*kaʾs- (ID 297) |
-| Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
-| Semantic field | vessel |
-| Language layer / family | Semitic / Semitic |
+| Proposed reading | Kase |
+| Meaning | Kase (personal name) |
+| Tier / Confidence | Tier 1 (SPECULATIVE, score 0.2) |
+| Semantic field | personal_name |
+| Language layer / family | Hurrian / Hurro-Urartian |
 
 ## Cognates & primary sources
 
 | Language | Citation |
 |---|---|
-| Ugaritic | ks (I) 'cup, goblet' (DULAT 454–455) |
-| Akkadian | kāsu 'goblet, cup; cup as a capacity measure' (CAD K 253) |
-
-## Symmetric multi-family rivals
-
-| Family | Assessment |
-|---|---|
-| Hittite | kazzi, a container (Watson, cited in DULAT 454–455) |
-| Hurrian | /kazi=/, KBo 32 14 I 56, from Akkadian kāsu (cited in DULAT 454–455) |
-| Egyptian | ku=ṯi₂ 'cup, goblet' (Watson, cited in DULAT 454–455) |
+| Hurrian | Kase, spelled Qa-si and Qa-si-e, at Nuzi a son of Šar-muštal, the father of Nabû-nāṣir, and a scribe (Gelb, Purves and MacRae 1943, 80) |
 
 ## Attestations
 
@@ -61,6 +50,6 @@ updated: 2026-12-16T17:26:10Z
 
 ## Notes
 
-Face a of the Knossos bar CHIC_065, X ka-se\* 1, after X pa\*-ta\*-\[071\]-ti\*-ṯ-ko\* 1; its second sign, 053, is drawn as a spouted jug. Faces b–d list logograms with whole numbers and fractions (HM 1294+1300; CHIC 1996, 119). Rival: kṯ (I) 'flask, bottle, jar; a measure and a container' (DULAT 466).
+Face a of the Knossos bar CHIC_065, X ka-se\* 1 (HM 1294+1300; CHIC 1996, 119). Kase stands between two other names counted 1, Ptaḥ Tiṯam before it and Reuel (ru\*-re) at the head of face b.
 
 <!-- END kaphtor:record -->

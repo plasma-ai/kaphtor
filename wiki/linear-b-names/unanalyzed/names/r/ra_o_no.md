@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # ra-o-no
@@ -40,7 +40,7 @@ Male personal name (No Greek etymology) · `𐀨𐀃𐀜`.
 |---|---|---|---|---|---|
 | Greek proposal | \*Λα(ϝ)ωνος / Λάων | speculative | KN Dv 1249.B, DAMOS 1154. Georgiev, Suppl. I s.v. and Minoica 158 via DMic II 220 n. 1. Killen 2024, 1023 | Georgiev via DMic II 220 n. 1 | Georgiev connects ra-o-no to Greek Λάων through \*Λα(ϝ)ωνος (via DMic II p. 220). Mycenaean Greek retains intervocalic /w/ in ra-wo- compounds (λᾱϝός), which is absent here; Aura Jorro and Killen (2024, 1023) give no Greek gloss. |
 | Linear B, Knossos | tu-ni-ja | control | KN Dv 1249.B, DAMOS 1154 (Hand 117). DMic II 220. Firth 2016, 388–395. Civitillo 2025, 4–5 | di Mino | Hand 117 enters ra-o-no as a shepherd at tu-ni-ja, a Wilson Group II central Cretan district characterized by elevated free-vowel frequencies in non-Greek names (Firth 2016, 388–395). Internal vocalic hiatus (-a-o-) matches either substrate phonology or loss of an intervocalic consonant without fixing a Greek base. |
-| Linear A | RU-NI | weak | KN Dv 1249.B, DAMOS 1154. HT 25a.2, GORILA I 45 | di Mino | Haghia Triada RU-NI, Hittite aruna ('sea'), and Ugaritic arn ('chest') agree with ra-o-no only in the consonants r-n, yet trisyllabic ra-o-no (a-o-o) shares neither syllable count nor vocalism with disyllabic RU-NI (u-i). |
+| Linear A | RU-NI | weak | KN Dv 1249.B, DAMOS 1154. HT 25a.2, GORILA I 45 | di Mino | Haghia Triada RU-NI, Hittite aruna ('sea'), and Ugaritic arn ('chest') agree with ra-o-no only in the consonants r-n, yet trisyllabic ra-o-no (a-o-o) shares neither syllable count nor vocalism with disyllabic RU-NI (u-i). Project reading (SPECULATIVE, personal_name): Runni—personal name, 'Jubilation' (di Mino, data/linear-a/onomasticon.json s.v. RU-NI, data/lexicon.json s.v. RU-NI) |
 
 ## Attestations (DAMOS)
 

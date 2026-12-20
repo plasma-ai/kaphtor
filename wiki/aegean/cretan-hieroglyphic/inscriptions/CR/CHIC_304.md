@@ -49,7 +49,7 @@ updated: 2026-12-12T16:14:37Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_039|CH_039]] (tall vertical cross-hatched lattice / stacked-X panel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_013|CH_013]] (bull/calf head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_036|CH_036]] (gate / portal / arch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_011|CH_011]] (frontal horned head), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (leg (curved stroke in Douros)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_076|CH_076]] (arched dome outline), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_039|CH_039]] (tall vertical cross-hatched lattice / stacked-X panel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_013|CH_013]] (bull/calf head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_036|CH_036]] (template / gate), [[wiki/aegean/cretan-hieroglyphic/signs/CH_011|CH_011]] (frontal horned head), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (leg (curved stroke in Douros)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_076|CH_076]] (arched dome outline), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)).
 
 ## Tiered reading / translation
 
@@ -57,16 +57,18 @@ updated: 2026-12-12T16:14:37Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: 039-013 {!} &gt;&lt; \| beta: 036-013 &gt;&lt; \| gamma: 011-010 &gt;&lt; \| delta: 076-013-031 &gt;&lt; |
-| Words | DI-RA, \[036\]-RA, SI\*-RO\*, \[076\]-RA-RE |
-| Gloss | di-ra ('circle, association', dr) \| \[036\]-ra \| singer (si\*-ro\*, šīr) \| \[076\]-ra-re |
-| Notes | Green jasper prism (CHIC 1996, 283), every face read leftward; a non-script motif follows di-ra. The prism CHIC_312 δ has X \[076\]-ra without -re. CHIC prints the 010 of si\*-ro\* in italics, as doubtful; si\*-ru\* names the same title on the nodule CHIC_026. |
+| Words | DI-RA, PE\*-RA, SI\*-WI\*, ZE\*-RA-RE |
+| Gloss | di-ra ('circle, association', dr) \| Wild Ass, a personal name (pe\*-ra, Pereʾ) \| glow (si\*-wi\*, zīw) \| Seed of El (ze\*-ra-re, zeraʿ-ʾil) |
+| Notes | Green jasper prism (CHIC 1996, 283), every face read leftward; a non-script motif follows di-ra. The prism CHIC_312 δ has X ze\*-ra 'seed, offspring' without -re. CHIC prints the 010 of si\*-wi\* in italics, as doubtful. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/DI_RA\|DI-RA]] | `039-013` | Tier 1 (SPECULATIVE) | circle, association |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/SI_RO\|SI\*-RO\*]] | `011-010` | Tier 1 (SPECULATIVE) | singer |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/SI_WI\|SI\*-WI\*]] | `011-010` | Tier 1 (SPECULATIVE) | Radiance, 'glow, bloom' (personal name or epithet) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/PE_RA\|PE\*-RA]] | `036-013` | Tier 1 (SPECULATIVE) | Pereʾ, 'Wild Ass' (personal name) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/ZE_RA_RE\|ZE\*-RA-RE]] | `076-013-031` | Tier 1 (SPECULATIVE) | Seed of El (seal legend) |
 
 ## Source
 

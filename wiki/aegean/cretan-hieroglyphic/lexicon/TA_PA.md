@@ -50,7 +50,7 @@ updated: 2026-12-12T16:14:37Z
 | Family | Assessment |
 |---|---|
 | Luwian | tappa- 'spit (on)' (?) (Melchert 1993, 206) |
-| Hurrian | tupp- 'to strike, to hit, to beat' (Laroche GLH 275) |
+| Hurrian | tupp- 'to be strong' (Laroche GLH 272) |
 
 ## Linear A parallels
 
@@ -64,6 +64,6 @@ updated: 2026-12-12T16:14:37Z
 
 ## Notes
 
-Face c of the four-sided dark brown-red jasper prism VRY S (4/4) 01 from a mixed MM and LM deposit at the Mt. Vrysinas peak sanctuary, after the edition of Hallager, Papadopoulou and Tzachili (2011, 63–74) as Younger's list of sealstones gives it. Faces a and b carry \[044\]-ṯ and \[044\]-ta\*, face d a-ja 'the Living One'. In Linear A, TA-PA 'partners' heads a shares account on HT 104. Rival: Hebrew ṭap 'small children' (HALOT 378); Ugaritic tp (I) 'drum' (DULAT 861), Hebrew tōp 'hand-drum, tambourine' (HALOT 1771–1772).
+Face c of the four-sided dark brown-red jasper prism VRY S (4/4) 01 from a mixed MM and LM deposit at the Mt. Vrysinas peak sanctuary, after the edition of Hallager, Papadopoulou and Tzachili (2011, 63–74) as Younger's list of sealstones gives it. Faces a and b carry mu\*-ṯ and mu\*-ta\*, face d a-ja 'the Living One'. In Linear A, TA-PA 'partners' heads a shares account on HT 104. Rival: Hebrew ṭap 'small children' (HALOT 378); Ugaritic tp (I) 'drum' (DULAT 861), Hebrew tōp 'hand-drum, tambourine' (HALOT 1771–1772).
 
 <!-- END kaphtor:record -->

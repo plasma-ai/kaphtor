@@ -8,10 +8,10 @@ form: "wa-si-ro"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "footnote_only"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:53Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # wa-si-ro
@@ -35,6 +35,12 @@ Male personal name (Footnote only) · `𐀷𐀯𐀫`.
 | Greek candidates | Ασύλος, ράσ, ρασίδαμος, ραστιλόμος, τιλος |
 | Consonantal skeleton | `w-s-r` |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_rct\|Knossos Room of the Chariot Tablets]] |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Hittite texts | Wašili | weak | Trémouille 2014, KBo 51.121, KUB 56.1 | di Mino | A man's name. With Greek -os it gives every sign, but wa-si-ro is probably a place (DMic II 408). Rivals: Greek \*Warsilos (Landau), and a short form of \*Wastilawos (Heubeck). |
 
 ## Attestations (DAMOS)
 

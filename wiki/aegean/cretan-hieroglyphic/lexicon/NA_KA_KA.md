@@ -12,7 +12,7 @@ reading: "naḥaqq-"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-05T20:16:48Z
-updated: 2026-12-09T20:12:21Z
+updated: 2026-12-21T15:11:58Z
 ---
 
 # NA*-KA-KA (070-047-047)
@@ -53,6 +53,6 @@ updated: 2026-12-09T20:12:21Z
 
 ## Notes
 
-Face b of the Knossos clay medallion CHIC_043 (HM 1269; CHIC 1996, 95), na\*-ka-ka over \*153 32, with \*153 in italics, as doubtful; face a has \[007\]-ro\*-\[006\]-ri\* and a₂\*-ro\* \| ni\*-ti\*. Ja-ka-ka (038-047-047) heads the first row of the Phaistos tablet CHIC_122 before \*153 and three other commodities (CHIC 1996, 182). Rival: ḥ-g-g 'we keep the feast', Hebrew ḥgg 'to celebrate a feast, make pilgrimage' (HALOT 290); kakkaru 'metal disk (weighing one talent), round loaf of bread' (CAD K 49), Ugaritic kkr 'talent' (DULAT 430–431).
+Face b of the Knossos clay medallion CHIC_043 (HM 1269; CHIC 1996, 95), na\*-ka-ka over \*153 32, with \*153 in italics, as doubtful; face a has mi\*-wi\*-qa\*-ri\* &gt;? and te-wi\* \| ni\*-ti\*, the names Tewi and Niti. Ja-ka-ka (038-047-047) heads the first row of the Phaistos tablet CHIC_122 before \*153 and three other commodities (CHIC 1996, 182). Rival: ḥ-g-g 'we keep the feast', Hebrew ḥgg 'to celebrate a feast, make pilgrimage' (HALOT 290); kakkaru 'metal disk (weighing one talent), round loaf of bread' (CAD K 49), Ugaritic kkr 'talent' (DULAT 430–431).
 
 <!-- END kaphtor:record -->

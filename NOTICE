@@ -41,7 +41,9 @@ hattic_roots.json)
   are set out in data/linear-a/rival-roots.md. Anything derived from the Wiktionary entries carries CC BY-SA 4.0.
   The Hattic file takes only head forms, recast as keys, and their page numbers from Oğuz Soysal, Hattischer
   Wortschatz in hethitischer Textüberlieferung (Brill 2004), © Koninklijke Brill NV, all rights reserved; none of
-  its text ships. The selection, keys and citations are CC BY 4.0.
+  its text ships. Entries 948-1065 of hurrian_roots.json take bare forms, consonantal keys, categories and ORACC IDs
+  from data/share-alike/oracc-hurro-urartian/ (ORACC dcclt, aemw/amarna, aemw/ugarit; CC BY-SA 3.0 / ORACC CC0 JSON).
+  The selection, keys and citations are CC BY 4.0.
 
 Contact lexica (data/contact/)
   Hebrew: TBESH, STEPBible Data, Tyndale House, Cambridge, CC BY 4.0, with Brown, Driver and Briggs (1906), public
@@ -120,6 +122,23 @@ ORACC editions of the Late Bronze Age Levant (data/share-alike/oracc-levant/)
   All from ORACC (https://oracc.museum.upenn.edu/aemw/), CC BY-SA 3.0 as the projects' pages state; their JSON
   archives say CC0. Anything derived from these files carries the same terms.
 
+ORACC 2nd-Millennium Bronze Age Administrative Semitic Lexicon (data/share-alike/oracc-ba-semitic/)
+  3,984 vocalized 2nd-millennium Bronze Age administrative Semitic lemmas (3,851 Akkadian and 133 Amarna Canaanite)
+  extracted from open ORACC archives: the AEMW Ugarit Corpus (The AEMW Project), The Amarna Letters (Jacob Lauinger
+  and Tyler Yoder, on Shlomo Izre'el's electronic transliterations), the aemw/myamarna Project, TCMA (Text Corpus of
+  Middle Assyrian, excluding tcma/laws and 13 Neo-Assyrian documents), rimanum, obta, Bronze Age kish, ckst, and csik.
+  ORACC JSON archives state CC0 1.0 and project pages state CC BY-SA 3.0; the stricter CC BY-SA 3.0 terms are followed
+  here. Anything derived from these files carries the same terms.
+
+ORACC Hurro-Urartian Glossary (data/share-alike/oracc-hurro-urartian/)
+  1,029 lemmatized Hurrian (154 unique xhu across dcclt, aemw/amarna, and aemw/ugarit plus 121 dcclt/signlists
+  mirrors) and Urartian (754 xur/xur-944/xur-946 from ecut) ORACC glossary entries: Digital Corpus of Cuneiform
+  Lexical Texts (Niek Veldhuis, DCCLT), Electronic Corpus of Urartian Texts (Birgit Christiansen and Mirjo Salvini,
+  MOCCI LMU, eCUT), The Amarna Letters (Jacob Lauinger and Tyler Yoder, on Shlomo Izre'el's transliterations,
+  aemw/amarna), and The AEMW Ugarit Corpus (aemw/ugarit). ORACC JSON archives state CC0 1.0 and project pages state
+  CC BY-SA 3.0; the stricter CC BY-SA 3.0 terms are followed here. Anything derived from these files carries the
+  same terms.
+
 TLA v18 names (data/share-alike/tla-v18-names/)
   Thesaurus Linguae Aegyptiae, Original Earlier Egyptian sentences, corpus v18, premium, v1.1, 2024-02-16, ed. T. S.
   Richter and D. A. Werning (BBAW) and H.-W. Fischer-Elfert and P. Dils (SAW). Thesaurus Linguae Aegyptiae Lemmata in
@@ -154,17 +173,18 @@ LiLa LatInfLexi Latin forms (data/share-alike/latin/)
 EUPT Ugaritic vocalized tokens (data/share-alike/ugaritic/)
   Electronic Ugaritic Poetic Texts (EUPT), CC BY-SA 4.0. Anything derived from this file carries the same terms.
 
-Linear B tokens of Pylos and Knossos & Linear B onomasticon (data/share-alike/linear-b/)
+Linear B corpus (DAMOS), Pylos/Knossos tokens & Linear B onomasticon (data/share-alike/linear-b/)
   DAMOS, the Database of Mycenaean at Oslo (https://damos.hf.uio.no), by Federico Aurora, University of Oslo,
+  CC BY-NC-SA 4.0. linear_b_documents.jsonl holds all 5,932 published DAMOS documents across 22 Mycenaean sites under
   CC BY-NC-SA 4.0. The transliterations in linear_b_tokens.jsonl were taken from LiBER, Linear B Electronic Resources
   (https://liber.cnr.it), by Maurizio Del Freo and Francesco Di Filippo, CNR, which states no licence, and
-  checked tablet by tablet against DAMOS. For non-commercial use; anything derived from linear_b_tokens.jsonl, or
-  from the DAMOS figures in linear_b_onomasticon.json (site counts, tablet series, administrative domains, scribal
-  hands, attestations, source_verified_count), carries CC BY-NC-SA 4.0. The onomasticon schema, analytical tags,
-  and linear_b_onomasticon_overrides.json are di Mino, CC BY 4.0. The closed handbooks (DMic I-II, DMic Suplemento
-  2020, Killen 2024, Nakassis 2013, Ventris & Chadwick 1956) and the web site linearb.xyz, which states no licence,
-  are cited strictly by work, lemma, printed page, and structured analytical codes; no verbatim prose from them
-  ships.
+  checked tablet by tablet against DAMOS. For non-commercial use; anything derived from linear_b_documents.jsonl,
+  linear_b_tokens.jsonl, or from the DAMOS figures in linear_b_onomasticon.json (site counts, tablet series,
+  administrative domains, scribal hands, attestations, source_verified_count), carries CC BY-NC-SA 4.0. The
+  onomasticon schema, analytical tags, and linear_b_onomasticon_overrides.json are di Mino, CC BY 4.0. The closed
+  handbooks (DMic I-II, DMic Suplemento 2020, Killen 2024, Nakassis 2013, Ventris & Chadwick 1956) and the web site
+  linearb.xyz, which states no licence, are cited strictly by work, lemma, printed page, and structured analytical
+  codes; no verbatim prose from them ships.
 
 Noto Sans Linear A, Noto Sans Linear B, Noto Sans Cypro-Minoan and Noto Sans Anatolian Hieroglyphs (assets/fonts/)
   SIL Open Font License 1.1 (assets/fonts/OFL.txt).

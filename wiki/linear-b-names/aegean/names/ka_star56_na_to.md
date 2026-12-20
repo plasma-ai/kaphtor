@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # ka-*56-na-to
@@ -31,7 +31,7 @@ updated: 2026-12-17T21:48:24Z
 | Language layer | [[wiki/linear-b-names/aegean/_index\|Aegean]] |
 | Standing | Probable |
 | Greek certainty | No Greek etymology |
-| Consonantal skeleton | `k-\*56-n-t` |
+| Consonantal skeleton | `k-*56-n-t` |
 | Root or stratum | Pre-Greek / Minoan ka-\*56-n- + -to |
 | Morphology | [[wiki/linear-b-names/guide/morphology/aegean_to_anthroponym\|Aegean -to anthroponyms]] |
 | Undeciphered signs | \*56 ([[wiki/linear-b-names/guide/undeciphered_signs\|all undeciphered-sign names]]) |
@@ -44,7 +44,7 @@ Demonstrates derivational -to on a Knossos \*56 base (Jiménez Delgado 2024:439-
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Linear A | KU-PA₃-NA-TU | candidate | HT 47a.1–2 and HT 119.3, GORILA I 91 and 203. KN As(2) 1516.16, DAMOS 1352 | Davis and Valério 2020 p. 25, Davis 2026 table 3.59, di Mino (corpus evaluation) | The sequence retains AB56 and NA in the same positions. HT 47a has 20\[ and HT 119 has 7. At Knossos a single man is counted. The correspondence cannot establish a feminine group at Haghia Triada. The GORILA witnesses are HT 47a and 119. |
+| Linear A | KU-PA₃-NA-TU | candidate | HT 47a.1–2 and HT 119.3, GORILA I 91 and 203. KN As(2) 1516.16, DAMOS 1352 | Davis and Valério 2020 p. 25, Davis 2026 table 3.59, di Mino (corpus evaluation) | The sequence retains AB56 and NA in the same positions. HT 47a has 20\[ and HT 119 has 7. At Knossos a single man is counted. The correspondence cannot establish a feminine group at Haghia Triada. The GORILA witnesses are HT 47a and 119. Project reading (CANDIDATE, title): Kubānatu—devotee(s) of Kubaba (Kubaba + -ān- + feminine -atu), a counted personnel group (di Mino, data/linear-a/onomasticon.json and data/linear-a/lexicon.json s.v. KU-PA₃-NA-TU) |
 | Linear A | \]-KU-PA₃-NA-TU-NA-TE-\[ | control | AP Za 2.1, GORILA IV 4–5. Davis 2026 p. 77 nn. 289–290. di Mino, data/linear-a/corpus.json APZa2 | di Mino (corpus evaluation), following Davis on the Apodoulou vessel | The four signs of KU-PA₃-NA-TU occur within a longer damaged sequence on a stone vessel. No divider separates TU from NA-TE. The two standalone forms on HT 47a and HT 119 count separately. The vessel does not establish a third standalone title or the proposed feminine analysis. |
 | Mycenaean Greek context | ka-\*56-no | candidate | KN Df 1219.B, DAMOS 1125. DMic I 334 | di Mino (corpus evaluation), following Jiménez Delgado 2024 p. 439 | The shorter name occurs before the divider in a flock account. Linear A already has a short and a long form. A formation with -to created only in Greek is therefore unnecessary if both comparisons hold. |
 | Mycenaean Greek context | a-\*56-no | control | KN As(3) 1520 \[+\] 1526.13, DAMOS 1356. Compare KN C(2) 911.12, DAMOS 842 | di Mino (corpus evaluation) | Another name ends in \*56-no. Compare a-\*56-da-ṛọ with a damaged final sign. The sign recurs in other formations. Its presence alone has little diagnostic value for a particular foreign name. |

@@ -51,6 +51,6 @@ updated: 2026-12-16T17:26:10Z
 
 ## Notes
 
-Face d of the Knossos four-sided clay bar CHIC_058, u\*-ja-pu\* 90 \[078\]-ṣu\*-na\*-ri\*-\[045\] 30 (HM 1287; CHIC 1996, 111), a dry measure counted as the Hebrew ʾêpāh is counted. Face bA of the Knossos bar CHIC_059 has u\*-te\*-pu\*, with the same first and last signs.
+Face d of the Knossos four-sided clay bar CHIC_058, u\*-ja-pu\* 90 ṣi\*-ṣu\*-na\*-ri\*-sa\* 30 (HM 1287; CHIC 1996, 111), a dry measure counted as the Hebrew ʾêpāh is counted. Face bA of the Knossos bar CHIC_059 has u\*-te\*-pu\*, with the same first and last signs.
 
 <!-- END kaphtor:record -->

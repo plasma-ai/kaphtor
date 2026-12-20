@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # no-si-ro
@@ -38,6 +38,7 @@ Male personal name (No Greek etymology) · `𐀜𐀯𐀫`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
+| Amorite | na-ṣí-rum | weak | Buck 2018, 344 | di Mino | Nāṣirum, '(The god) is my guardian'. The consonants fit, but Knossos has o where the name has a. |
 | Linear B, Knossos | no-da-ro | control | KN As 603.1, Ln 1568.5, DAMOS 551, 1395. DMic I 479. KN As 609.3, Dc 1228.B, DAMOS 556, 1133. Billigmeier 1970, 178 apud DMic I 479 n. 1. Civitillo 2025, 5 n. 15 | Billigmeier on no-, comparison by di Mino | Billigmeier takes no- as non-Greek. Compare no-da-ro in another list of men. The two forms alone leave the boundary after no uncertain. |
 | Anatolian onomastic context | Našaili | control | KN As 603.1, Ln 1568.5, DAMOS 551, 1395. DMic I 479. HKM 103 rev.! 24, Hittite Personal Names 0.1 no. 1709 | di Mino | A comparison on n-š-l requires s for š and l for the liquid in ro. The vowels differ. |
 | Hurrian | Ú-nu-úš-ša-li | control | KN As 603.1, Ln 1568.5, DAMOS 551, 1395. DMic I 479. Loretz 1969, 24 and Talon 1997, 137 apud Monti 2017, 376 s.v. Unuš-šalli | di Mino | A woman’s name, un=o=ž-šal(a)=ni. Ignoring initial U and the vowels gives a misleading resemblance to the Knossian man’s name. |

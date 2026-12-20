@@ -8,10 +8,10 @@ form: "na-ru"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "footnote_only"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # na-ru
@@ -35,6 +35,12 @@ Male personal name (Footnote only) · `𐀙𐀬`.
 | Greek candidates | Μάριος, Νηρές, Νηρεός, Νηρικός, λεός |
 | Consonantal skeleton | `n-r` |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]] |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Nuzi | Na-ri-ia | weak | Astour 1965, 343. Gelb, Purves and MacRae 1943, s.v. NARIIA | Astour | Astour also has Na-ra-a-a at Nuzi and Na-ra-ḫi at Alalakh. Each has a further ending, and none ends in -u. His Ugaritic nrn is spelled nu-ra-nu (DULAT 633), with u. |
 
 ## Attestations (DAMOS)
 

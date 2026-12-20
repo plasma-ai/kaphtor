@@ -48,6 +48,22 @@ updated: 2026-12-07T22:45:49Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross), [[wiki/aegean/cretan-hieroglyphic/signs/CH_073|CH_073]] (circle / ring).
 
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | alpha: 070-073 &gt;&lt; |
+| Words | KU-NA\* |
+| Gloss | Kunna (ku-na\*, PN) |
+| Notes | Stamp seal, its direction open, read from 073. |
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/KU_NA\|KU-NA\*]] | `073-070` | Tier 1 (SPECULATIVE) | Kunna (personal name) |
+
 ## Source
 
 CHIC (Olivier & Godart 1996)

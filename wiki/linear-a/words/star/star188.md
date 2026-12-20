@@ -41,7 +41,7 @@ updated: 2026-12-13T14:34:21Z
 
 ### Note
 
-HT 123+124b, damaged, has three forms: \*188-\*308 11, \*188 1 and \*188-DU 10, quantities with no recoverable relation. \*308, pressed oil, also follows OLIV on HT 123+124a. \*188 stands with VIN on HT 98b, on the Khania roundels, and on damaged pithos fragment PSI Za 1 (= PSE Zb 1, \*188-DU-SE\[ with DU and SE doubtful; excluded as a -DU anchor). It is counted alone, 13 on HT 103, and owed, KI-RO 400 on HT 15, as the Knossos Ga tablets record terebinth, ki-ta-no, under a-pu-do-si 'delivery' and o-pe-ro 'deficit' (KN Ga 1530, Ga 1532; DMic I, s.v. ki-ta-no).
+HT 123+124b, damaged, has three forms: \*188-\*308 11, \*188 1 and \*188-DU 10, quantities with no recoverable relation. \*308, pressed oil, also follows OLIV on HT 123+124a. \*188 stands with VIN on HT 98b, on the Khania roundels, and on damaged pithos fragment PSI Za 1 (= PSE Zb 1, \*188-DU-SE\[ with DU and SE doubtful; excluded as a -DU anchor). It is counted alone, 13 on HT 103, and owed, KI-RO 400 on HT 15, as the Knossos scribes record terebinth, ki-ta-no, under a-pu-do-si 'delivery' and o-pe-ro 'deficit' (KN Ga 1530, Ga 1532; DMic I, s.v. ki-ta-no).
 
 buṭnu, a Pistacia product: Heb. boṭnîm 'pistachio nuts' (Gen 43:11; HALOT 121), Akk. buṭnu 'terebinth' (CAD B 358), Arb. buṭm 'terebinth, its fruit' (Lane 219). The Ebla texts have bù-da-ma-tim and GIŠ.EŠ₁₁ = buₓ-du-du 'pistachio' (GlOS 1, 131), and bu₃-du-du as a name (Pagan 1998, row 1278). The pistachio is Akk. buṭumtu, budumtu, Mari bu-du-um-ti (CAD B 359): \*188-DU writes the dental as a phonetic complement. A Mari letter has the nuts sent as a gift, 'pears and pistachio nuts of GN' (ARM 4 42:18; CAD B 359), as Jacob sends boṭnîm to Egypt.
 

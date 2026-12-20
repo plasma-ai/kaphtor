@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # pa-ja-so
@@ -51,7 +51,7 @@ Hand 117 -σσος shepherd at ra-ja linked to the Cretan pa-ja- onomastic stem 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Linear B, Knossos | pa-ja-ro | control | KN Dc 1203, Dv 8290.B, DAMOS 1109, 2954; cf. KN As(2) 1519.6, DAMOS 1355. DMic II 69. Killen 2024, 1002. Civitillo 2025, 4 n. 13 | Civitillo on the -ssos series; comparison by di Mino | Hand 117 records one shepherd pa-ja-so at ra-ja on Dc 1203 and Dv 8290.B, within Civitillo's Knossian -ssos group. On As(2) 1519.6, Hand 101 writes pa-ja-ro VIR 1, sharing the exact pa-ja- opening before a different Pre-Greek ending (-ro vs. -so). |
-| Linear A | PA-JA | speculative | HT 41a.4, GORILA I 79; cf. PA-JA-RE, HT 8b.5, 29.2, 88.5, ZA 10b.5–6, GORILA I 17, 55, 139, III 171. Davis 2026b, 18, 76 | di Mino | HT 41a.4 preserves intact disyllabic PA-JA beside the two-site personal name PA-JA-RE (four attestations at Haghia Triada and Zakros, matched to Knossian pa-ja-ro by Landau, Palmer, Baumbach, and Davis). Whether pa-ja-so adds Cretan -ssos to the same Minoan or Egyptian pꜣjj base remains unproved. |
+| Linear A | PA-JA | speculative | HT 41a.4, GORILA I 79; cf. PA-JA-RE, HT 8b.5, 29.2, 88.5, ZA 10b.5–6, GORILA I 17, 55, 139, III 171. Davis 2026b, 18, 76 | di Mino | HT 41a.4 preserves intact disyllabic PA-JA beside the two-site personal name PA-JA-RE (four attestations at Haghia Triada and Zakros, matched to Knossian pa-ja-ro by Landau, Palmer, Baumbach, and Davis). Whether pa-ja-so adds Cretan -ssos to the same Minoan or Egyptian pꜣjj base remains unproved. Project reading (SPECULATIVE, personal_name): Pay—personal name; Egyptian pꜣ.jj, the first element of PA-JA-RE (di Mino, data/linear-a/onomasticon.json s.v. PA-JA, data/lexicon.json s.v. PA-JA) |
 | Greek | \*Φαιασ(σ)ος | weak | DMic II 69 n. 1 (citing Landau 1958, 95, 185, 195). Killen 2024, 1002 | Landau via DMic | Landau derives \*Φαιασ(σ)ος from Greek φαιός 'dusky, grey', yet the name is unattested in alphabetic Greek and attaches a Pre-Greek -ssos suffix to a Greek adjective. Killen (2024, 1002) leaves pa-ja-so uninterpreted. |
 | Egyptian | pꜣjj⸗s | weak | PNM v6 attestation 67152607 (Ilin-Tomich 2025) | di Mino (corpus evaluation), from PNM v6 | PNM v6 records pꜣjj⸗s as a feminine name built with the 3sg.f. suffix pronoun ⸗s, conflicting with a masculine Knossian shepherd name in the -ssos series. Any Egyptian tie for pa-ja- would run through PA-JA / PA-JA-RE (pꜣjj-rꜥ), not feminine pꜣjj⸗s. |
 

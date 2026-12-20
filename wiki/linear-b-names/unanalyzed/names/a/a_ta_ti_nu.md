@@ -39,6 +39,7 @@ Male personal name (No Greek etymology).
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Akkadian context at Ugarit | ta-te-nu | weak | RS 19.121, PRU 6 no. 75 rev. 3, ORACC P503814 r 3′. DULAT 870 | di Mino (corpus evaluation) | An additional initial a- and ti versus te are required. KN F 153A.1 has ạ-ṭạ-ti-nu and Vd 137 a-ta-ti-ṇụ (DAMOS 146, 131). The uncertain signs differ between the two records. |
+| Akkadian of Ugarit | {m}at-ta-ni | weak | RS 16.281:17, ORACC P503480.17. Compare At-ta-nu, Nuzi, NPN 38 | di Mino | Attanu, a man's name. It lacks the third sign, ti. |
 
 ## Attestations (DAMOS)
 

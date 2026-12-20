@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # di-ko-to
@@ -45,7 +45,7 @@ Zero Greek proposals in DMic I or Killen 2024; grouped with Knossian -ko-to name
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Aegean | i-ra-ko-to / ta-wa-ko-to | control | KN V(3) 466.2, DAMOS 433; KN Od(2) 715.b, DAMOS 651. KN D 411, DAMOS 379. DMic I 174. Killen 2024 p. 946. Jiménez Delgado 2024 p. 440 | Jiménez Delgado 2024, p. 440 | Jiménez Delgado (2024, 440) groups Knossian di-ko-to (herder tending Hermes's ewes on D 411: di-ko-to / e-ma-a2-o OVIS:f 60 WE 30\[) with i-ra-ko-to, \]ka-mu-ko-to, and ta-wa-ko-to as Pre-Greek anthroponyms in -ko-to (/-k(ʰ)t(ʰ)o-/). Neither Aura Jorro (DMic I 174) nor Killen (2024, 946) offers a Greek etymology. |
-| Linear A | JA-DI-KI-TU | weak | IO Za 2.1, Linear A corpus. KN D 411, DAMOS 379. Jiménez Delgado 2024 p. 442 | di Mino (corpus evaluation); cf. Jiménez Delgado 2024 p. 442 | IO Za 2.1 on Mount Juktas preserves the Cretan libation-table theonym JA-DI-KI-TU, which Jiménez Delgado (2024, 442) cites in his survey of Linear A -TO/-TU forms. Knossian di-ko-to diverges in medial vowel (o versus Minoan i and Mycenaean di-ka-ta-, Δίκτη) and designates a herder rather than a deity or mountain. |
+| Linear A | JA-DI-KI-TU | weak | IO Za 2.1, Linear A corpus. KN D 411, DAMOS 379. Jiménez Delgado 2024 p. 442 | di Mino (corpus evaluation); cf. Jiménez Delgado 2024 p. 442 | IO Za 2.1 on Mount Juktas preserves the Cretan libation-table theonym JA-DI-KI-TU, which Jiménez Delgado (2024, 442) cites in his survey of Linear A -TO/-TU forms. Knossian di-ko-to diverges in medial vowel (o versus Minoan i and Mycenaean di-ka-ta-, Δίκτη) and designates a herder rather than a deity or mountain. Project reading (PROBABLE, theonym): yā Diqqitu—O Diqqitu! (vocative invocation of the proposed goat-goddess Diqqitu) (di Mino, data/linear-a/onomasticon.json s.v. JA-DI-KI-TU, data/lexicon.json s.v. JA-DI-KI-TU) |
 | Undetermined | ṯgd (ši-ku-ti / ši-gu-ti) | weak | KTU 4.382:30, 4.69 VI 28, 4.761:11; RS 14.016:24, RS 16.257+ III 46. DULAT pp. 887–888. Watson, AuOr 14 (1996) p. 105. KN D 411, DAMOS 379 | di Mino (corpus evaluation) | Ugaritic attests the personal name ṯgd alongside syllabic spellings ši-ku-ti and ši-gu-ti (etymology uncertain). Initial ṯ/š conflicts with Linear B voiced dental di-, and the final vowel -i differs from -to. |
 
 ## Attestations (DAMOS)

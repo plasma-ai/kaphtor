@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # sa-de-so
@@ -49,7 +49,7 @@ Di Mino proposes Greek -σ(σ)ο- in place of -ya. The Ugarit texts have ša-de�
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Ugaritic | ša-de₄-ya | speculative | KN L 868, DAMOS 800. DMic II 273, Supl. 328. RS 8.146 \[= 8.213bis\]:33. DULAT 799 s.v. šdy II. Civitillo 2010, 190 apud DMic Supl. 328 n. 1 | di Mino on šdy, Civitillo on -so | \*Šade-s(s)o-s? The personal name šdy supplies ša-de-. Greek -σ(σ)ο- would replace -ya. No short form is established here. |
-| Linear A | SA-DI | weak | KN L 868, DAMOS 800. DMic II 273, Supl. 328. HT 111b, SA-DI 4. DULAT 799 s.v. šdy I, KTU 4.868:4 | di Mino | The Linear A reading draws on an occupational term. It requires i beside e and cannot independently confirm the personal name. |
+| Linear A | SA-DI | weak | KN L 868, DAMOS 800. DMic II 273, Supl. 328. HT 111b, SA-DI 4. DULAT 799 s.v. šdy I, KTU 4.868:4 | di Mino | The Linear A reading draws on an occupational term. It requires i beside e and cannot independently confirm the personal name. Project reading (SPECULATIVE, title): šadī—field worker, Ug. šdy 'land labourer' or 'weaver, spinner' (di Mino, data/linear-a/onomasticon.json s.v. SA-DI, data/lexicon.json s.v. SA-DI) |
 | Linear B, Knossos | \]tạ-de-so | held | KN L 868, DAMOS 800. DMic II 273, Supl. 328. KN Ve 488.2, DAMOS 452. KT VI 290 apud DMic Supl. 345 | KT VI and Aura Jorro | DAMOS reads \]ṣạ-de-so. The supplement allows \]tạ-de-so. Only L 868 secures sa-de-so. |
 | Ugarit, personal name | ša-de₄-ia-nu | candidate | KN L 868, DAMOS 800. RS 16.131 obv. 4, ORACC P503375.7 | di Mino | Šadeyanu, son of Muluzi. The initial vowels agree with sa-de-. The longer ending differs. |
 | Ugarit, personal name | ⸢ša⸣-de-ia-a-nu | control | KN L 868, DAMOS 800. RS 19.041 rev. 4, ORACC P503766.38 | di Mino | A second spelling of Šadeyanu. The first sign is damaged. |

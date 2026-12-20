@@ -5,7 +5,7 @@ desc: "Active intact Linear B personal names filed across every language layer a
 tags: ["linear-b-names", "kind"]
 kind: "lb_guide"
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-18T02:54:55Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # Linear B people
@@ -16,17 +16,17 @@ updated: 2026-12-18T02:54:55Z
 
 <!-- BEGIN kaphtor:record -->
 
-2,052 personal names across the active intact Linear B onomasticon.
+2,051 personal names across the active intact Linear B onomasticon.
 
 | Field | Value |
 |---|---|
-| Count | 2,052 |
-| Layers | Unanalyzed 1,550, Mycenaean Greek 336, Aegean 141, Anatolian 20, Semitic 2, Cypriot 2, Egyptian 1 |
+| Count | 2,051 |
+| Layers | Unanalyzed 1,334, Mycenaean Greek 468, Aegean 144, Semitic 58, Hurrian 23, Anatolian 20, Egyptian 2, Cypriot 2 |
 | Chief sites | Knossos 1,086, Pylos 868, Thebes 152, Mycenae 99, Tiryns 11, Khania 7 |
 
-## Classified and compared personal names (1,130)
+## Classified and compared personal names (1,305)
 
-The remaining 922 unanalyzed personal names are browsable alphabetically under [[wiki/linear-b-names/unanalyzed/names/_index|Unanalyzed names]].
+The remaining 746 unanalyzed personal names are browsable alphabetically under [[wiki/linear-b-names/unanalyzed/names/_index|Unanalyzed names]].
 
 | Name | Proposal or Greek comparison | Layer | Greek certainty | Sites |
 |---|---|---|---|---|
@@ -39,7 +39,7 @@ The remaining 922 unanalyzed personal names are browsable alphabetically under [
 | [[wiki/linear-b-names/unanalyzed/names/a/a3_ka_ra\|a3-ka-ra]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/a3_ke_ta\|a3-ke-ta]] | Greek masculine personal name compound in αἰγ-, queried as \*Αἰγέστᾱς (cf. Αἰγέστης; DMic I 133) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/a3_ke_wa_ta\|a3-ke-wa-ta]] | Greek personal name \*Aigewātās (variant of a3-ke-wa-to / a3-ki-wa-to; beside a-ke-wa-ta / a-ki-wa-ta) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | No Greek etymology | KN |
-| [[wiki/linear-b-names/unanalyzed/names/a/a3_ke_wa_to\|a3-ke-wa-to]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/a3_ke_wa_to\|a3-ke-wa-to]] | Aigewastos (\*Αἰγ(ε)ίϝαστος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/a3_ki_e_we\|a3-ki-e-we]] | Αἰγιεύς, Αἴγιον | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/a3_ki_po\|a3-ki-po]] | Greek compound personal name \*Αἰγίπους (matching the toponym a3-ki-po-de) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/a3_ki_si_jo\|a3-ki-si-jo]] | \*Aigisios / \*Aigisiōn (or Aixios; cf. a₃-ki-po \*Aigipōs six lines below on KN U 4478.9) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | No Greek etymology | KN |
@@ -53,22 +53,31 @@ The remaining 922 unanalyzed personal names are browsable alphabetically under [
 | [[wiki/linear-b-names/mycenaean-greek/names/a3_ta_ro_we\|a3-ta-ro-we]] | Αἰθαλόεις | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY, KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/a3_ti_jo_qe\|a3-ti-jo-qe]] |  | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/a3_ti_jo_qo\|a3-ti-jo-qo]] | Αἰθίοπες | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
-| [[wiki/linear-b-names/unanalyzed/names/a/a_da_ra_ro\|a-da-ra-ro]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/a_da_ma_o\|a-da-ma-o]] | Adamaos (\*Ἄδαμαος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
+| [[wiki/linear-b-names/unanalyzed/names/a/a_da_ra_ko\|a-da-ra-ko]] | Ανδρ, Ανδραρχος, Ινσασχος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | KN |
+| [[wiki/linear-b-names/semitic/names/a_da_ra_ro\|a-da-ra-ro]] | Adallalos (Akkadian Adallal + Greek -os) | [[wiki/linear-b-names/semitic/_index\|Semitic]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_de_ra2\|a-de-ra2]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_di_je_wo\|a-di-je-wo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
-| [[wiki/linear-b-names/unanalyzed/names/a/a_di_ri_jo\|a-di-ri-jo]] | Ἄνδριος, Ἀνδρίων, ἀνδρ | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/a_di_ri_jo\|a-di-ri-jo]] | Andrios (Ἄνδριος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_di_star22_sa\|a-di-\*22-sa]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_do_we\|a-do-we]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | TI, TH |
 | [[wiki/linear-b-names/aegean/names/a_du_po_to\|a-du-po-to]] | Knossian Pre-Greek -po-to personal name (KN C(2) 911.5, DAMOS 842, Hand 111; cf. o-sa-po-to, a-du-ru-po-to) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/a_e_ri_qe\|a-e-ri-qe]] | Greek man's personal name \*Āheris (\*Ἀ(h)ερις) plus enclitic -qe (/kʷe/ 'and'), hypocoristic of a-e-ri-qo-ta (PY Jn 832.11, DAMOS 4697, written .11a -qe / .11b a-e-ri-) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | No Greek etymology |  |
 | [[wiki/linear-b-names/mycenaean-greek/names/a_ka_i_je_ja\|a-ka-i-je-ja]] | Greek feminine -e-ja derivative of personal name a-ka-i-jo (Thebes Of wool series) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | No Greek etymology | TH |
+| [[wiki/linear-b-names/mycenaean-greek/names/a_ka_i_jo\|a-ka-i-jo]] | Ethnic in -aios of the Cretan place a-ka | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | KN |
+| [[wiki/linear-b-names/unanalyzed/names/a/a_ka_me_ne\|a-ka-me-ne]] | Αλκαμένη, Αχαίοι, Αχαμένη | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | KN |
+| [[wiki/linear-b-names/semitic/names/a_ka_re_u\|a-ka-re-u]] | ʿAgal- + Greek -eus | [[wiki/linear-b-names/semitic/_index\|Semitic]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/a_ka_sa_no\|a-ka-sa-no]] | Ἀλχσήνορ, Αλέξανω, Αλέξινω | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
-| [[wiki/linear-b-names/unanalyzed/names/a/a_ka_ta_jo\|a-ka-ta-jo]] | Ἀκταῖος, ἀκτή, Ἀγαθάς | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | KN, PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/a_ka_ta_jo\|a-ka-ta-jo]] | Aktaios (Ἀκταῖος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | KN, PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/a_ka_to\|a-ka-to]] | Agathos (Ἀγαθός) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | KN, TH |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_ke_e_to\|a-ke-e-to]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/a_ke_ra_no\|a-ke-ra-no]] | Agelānōr (\*Ἀγελάνωρ) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/a_ke_ta\|a-ke-ta]] | Ἀγήτας, Ἀκέστης, Αγέτας | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN, PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/a_ke_ti_jo\|a-ke-ti-jo]] | Akestios (Ἀκέστιος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Footnote only | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/a_ke_wa_to\|a-ke-wa-to]] | Αρχέτατος, ἄρχω, ἄστο | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/a_ki_to\|a-ki-to]] | Ἀλκίθος, Ἀλγιόθος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY, TH |
 | [[wiki/linear-b-names/mycenaean-greek/names/a_ki_wa_ta\|a-ki-wa-ta]] | τας, ἀγχι, ἀρχω | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/a_ko_da_mo\|a-ko-da-mo]] | Arkhodāmos (Ἀρχόδαμος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Footnote only | TH |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_ko_i_da\|a-ko-i-da]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/a_ko_mo_ni_jo\|a-ko-mo-ni-jo]] | Ἄκμων, Ἀκμονίδης, Αγμόνιος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/a_ko_ro_da_mo\|a-ko-ro-da-mo]] | Akrodāmos (Ἀκρόδημος 'highest of the dāmos / citadel of the people') | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | TH |
@@ -77,11 +86,17 @@ The remaining 922 unanalyzed personal names are browsable alphabetically under [
 | [[wiki/linear-b-names/unanalyzed/names/a/a_ko_so_ta_o\|a-ko-so-ta-o]] | Ἀλκοίτας, αλκς, ἀγω | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/a_ko_te_u\|a-ko-te-u]] | Ἀκοντεύς, ἀκοντίζω, ἄκων | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/a_ko_to\|a-ko-to]] | Ἄκτωρ, ἀγω | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/a_ku_wo\|a-ku-wo]] | Alkuōn (\*Ἀλκυϝών) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | KN |
+| [[wiki/linear-b-names/semitic/names/a_ma_no\|a-ma-no]] | ʾAman- + Greek -os | [[wiki/linear-b-names/semitic/_index\|Semitic]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/a_ma_ru_ta\|a-ma-ru-ta]] | Ἀμαρυγχεύς, Ἀμαρύνθιος, θας | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_ma_ru_ta_o\|a-ma-ru-ta-o]] | Ἀμαρυγχεύς, Ἀμαρύνθιος, θας | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_ma_ti\|a-ma-ti]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | TI |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_ma_tu_na\|a-ma-tu-na]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |
-| [[wiki/linear-b-names/unanalyzed/names/a/a_me_a\|a-me-a]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/semitic/names/a_me_a\|a-me-a]] | ʿAmmiya | [[wiki/linear-b-names/semitic/_index\|Semitic]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/semitic/names/a_me_ja\|a-me-ja]] | ʿAmmiya | [[wiki/linear-b-names/semitic/_index\|Semitic]] | Footnote only | KN |
+| [[wiki/linear-b-names/semitic/names/a_me_ja_si\|a-me-ja-si]] | ʿAmmī-yašiʿ | [[wiki/linear-b-names/semitic/_index\|Semitic]] | Footnote only | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/a_me_no\|a-me-no]] | Ameinōn (Ἀμείνων) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
+| [[wiki/linear-b-names/semitic/names/a_mi_ja\|a-mi-ja]] | ʿAmmiya | [[wiki/linear-b-names/semitic/_index\|Semitic]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/a_mi_ni_si_jo\|a-mi-ni-si-jo]] | Greek masculine -ios ethnic (and personal name) derived from confirmed Cretan Pre-Greek toponym a-mi-ni-so | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/aegean/names/a_mi_nu_wa_ta\|a-mi-nu-wa-ta]] | Pre-Hellenic personal name (cf. a-mi-nwa\[; Lejeune via DMic I:57) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Footnote only | PY |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_mi_nwa\|a-mi-nwa]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
@@ -89,54 +104,71 @@ The remaining 922 unanalyzed personal names are browsable alphabetically under [
 | [[wiki/linear-b-names/unanalyzed/names/a/a_mi_to_no\|a-mi-to-no]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_mu_ne_u_te\|a-mu-ne-u-te]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | TH |
 | [[wiki/linear-b-names/mycenaean-greek/names/a_mu_ta_wo\|a-mu-ta-wo]] | Ἀμυθάων | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY, TH |
-| [[wiki/linear-b-names/unanalyzed/names/a/a_na_ka\|a-na-ka]] | Annakka? | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/hurrian/names/a_na_ka\|a-na-ka]] | Annakka? | [[wiki/linear-b-names/hurrian/_index\|Hurrian]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_na_re_u\|a-na-re-u]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_na_star82\|a-na-\*82]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | MY |
+| [[wiki/linear-b-names/semitic/names/a_na_te_u\|a-na-te-u]] | ʿAnat- + Greek -eus | [[wiki/linear-b-names/semitic/_index\|Semitic]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/a_ne_o\|a-ne-o]] | Ανέιδων, Ανέιος, Ανιος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_ne_u_da\|a-ne-u-da]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/a_ni_ja_to\|a-ni-ja-to]] | Aniātos (\*Ἀνίατος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/a_no\|a-no]] | Greek first element of compound personal name \*Ἀνο-δέξιϝος / \*Ἀνορ-δέξιϝος (with de-ki-si-wo; cf. a-no-me-de, a-no-qo-ta) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/a_no_me_de\|a-no-me-de]] | Ἀνδρομήδης, Ανδρομήδης, Ανομήδης | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
+| [[wiki/linear-b-names/unanalyzed/names/a/a_nu_ko\|a-nu-ko]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN |
 | [[wiki/linear-b-names/aegean/names/a_nu_mo\|a-nu-mo]] | Knossian Pre-Greek -mo personal name pairing with Hand 117's ki-sa-nu-mo (KN De 1362.B, Da 5204.b, V(3) 503.1) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Footnote only | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/a_nu_to\|a-nu-to]] | Anutos (Ἄνυτος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | TH, KN |
 | [[wiki/linear-b-names/aegean/names/a_nu_wa_to\|a-nu-wa-to]] | Knossian Pre-Greek feminine -to (/-ō/) personal name linked to a-nu-wa, o-sa-po-to, and sa-ti-qi-to (KN Ap(1) 639B.14, DAMOS 582) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Footnote only | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/a_pa_je_u\|a-pa-je-u]] | Aphaieus (\*Ἀφαιεύς) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_pa_ni_jo\|a-pa-ni-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/aegean/names/a_pa_sa_ki_jo\|a-pa-sa-ki-jo]] | Pre-Greek personal name \*Ἀψάκιος (cf. \*Ἄψακος, Ἄψινθος, Λάμψακος; Ruijgh Études 141 n. 200) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Hedged Greek |  |
 | [[wiki/linear-b-names/mycenaean-greek/names/a_pi_a_zo\|a-pi-a-zo]] | Ἀμφίαλος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek |  |
+| [[wiki/linear-b-names/mycenaean-greek/names/a_pi_da_ta\|a-pi-da-ta]] | Amphidaitās (\*Ἀμφιδαίτας) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/a_pi_do_ra\|a-pi-do-ra]] | Αμφιδόρα, δίδωμι, ἀμφί | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | MY |
+| [[wiki/linear-b-names/mycenaean-greek/names/a_pi_do_ro\|a-pi-do-ro]] | Amphidōros (Ἀμφίδωρος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/a_pi_ja_re\|a-pi-ja-re]] | Amphiarēs (\*Ἀμφιάρης) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/a_pi_je_ta\|a-pi-je-ta]] | Amphiertās (\*Ἀμφιέρτας) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | KN, PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/a_pi_jo\|a-pi-jo]] | Amphiōn (Ἀμφίων) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/a_pi_jo_to\|a-pi-jo-to]] |  | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/a_pi_me_de\|a-pi-me-de]] | Ἀμφιμήδης, μίβος, ἀμφί | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN, PY |
+| [[wiki/linear-b-names/unanalyzed/names/a/a_pi_re_jo\|a-pi-re-jo]] | Αμφίλαβος, Αμφίλας, Ἀμφιλικίος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_pi_re_we\|a-pi-re-we]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
-| [[wiki/linear-b-names/unanalyzed/names/a/a_pu_wa\|a-pu-wa]] | μπας, Ἀρμυκας, Ἀφυάς | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | TH |
+| [[wiki/linear-b-names/mycenaean-greek/names/a_pu_wa\|a-pu-wa]] | Āpuwās | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | TH |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_qa_ro\|a-qa-ro]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/unanalyzed/names/a/a_qa_to\|a-qa-to]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_qi_ra\|a-qi-ra]] | ʾAkira? Compare Amorite A-KI-RA | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
-| [[wiki/linear-b-names/unanalyzed/names/a/a_qi_ro\|a-qi-ro]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/aegean/names/a_qi_ro\|a-qi-ro]] | The same name as a-qi-ru, with -o for -u | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/aegean/names/a_qi_ru\|a-qi-ru]] | Knossian Pre-Hellenic -u/-o doublet with a-qi-ro (KN Ce 50, Da 1123) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/a_qi_ti_ta\|a-qi-ti-ta]] | ἀφθίτος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | MY |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_qi_zo_we\|a-qi-zo-we]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/semitic/names/a_ra_da_jo\|a-ra-da-jo]] | Aradaios (from Levantine Arwad / Arados) | [[wiki/linear-b-names/semitic/_index\|Semitic]] | Hedged Greek | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/a_ra_i_jo\|a-ra-i-jo]] | Araios (\*Ἄραιος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_ra_ka_jo\|a-ra-ka-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_ra_ki_to\|a-ra-ki-to]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | TH |
 | [[wiki/linear-b-names/mycenaean-greek/names/a_ra_ko\|a-ra-ko]] | Ἄρακος, Αλαχος, Αλκων | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/a_ra_ko_qe\|a-ra-ko-qe]] | Greek masculine personal name Arakos (a-ra-ko, Ἄρακος) with enclitic conjunction -qe (-kʷe, Attic τε 'and') | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | No Greek etymology | KN |
-| [[wiki/linear-b-names/unanalyzed/names/a/a_ra_na_ro\|a-ra-na-ro]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
-| [[wiki/linear-b-names/unanalyzed/names/a/a_ra_o\|a-ra-o]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | TH |
+| [[wiki/linear-b-names/hurrian/names/a_ra_na_ro\|a-ra-na-ro]] | Allanar- + Greek -os | [[wiki/linear-b-names/hurrian/_index\|Hurrian]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/a_ra_o\|a-ra-o]] | Alaos (Ἀλαός) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | No Greek etymology | TH |
 | [[wiki/linear-b-names/cypriot/names/a_ra_si_jo\|a-ra-si-jo]] | Alashiyos (from Alašiya / Cyprus) | [[wiki/linear-b-names/cypriot/_index\|Cypriot]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/a_re_ka_sa_da_ra\|a-re-ka-sa-da-ra]] | Aleksandrā (Ἀλεξάνδρα 'who wards off / protects men', attested with -qe on MY V 659.2) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek |  |
 | [[wiki/linear-b-names/mycenaean-greek/names/a_re_ku_tu_ru_wo\|a-re-ku-tu-ru-wo]] | Αλεκτρών, ἀλεκτρών, ἀλέξω | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/a_re_pe_se_u\|a-re-pe-se-u]] | Aleipseus (\*Ἀλειψεύς) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | TH |
 | [[wiki/linear-b-names/aegean/names/a_re_su_ti_jo\|a-re-su-ti-jo]] | \*Ἀλεισύνθιος (ethnic/personal name from a Pre-Greek -υνθος toponym \*Ἀλείσυνθος; Ruijgh via DMic I:102) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Hedged Greek | MY |
 | [[wiki/linear-b-names/mycenaean-greek/names/a_re_ta_wo\|a-re-ta-wo]] | ἀρετή, Ἀρετάων | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_re_te_re_u\|a-re-te-re-u]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_re_u_ke\|a-re-u-ke]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_re_wo\|a-re-wo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
-| [[wiki/linear-b-names/unanalyzed/names/a/a_ri_ke_u\|a-ri-ke-u]] | Ἀλιακέος, Ἀλικέος, Ἀρριχέος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | KN |
-| [[wiki/linear-b-names/unanalyzed/names/a/a_ri_ko\|a-ri-ko]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/a_ri_ja_wo\|a-ri-ja-wo]] | Ariāwōn (\*Ἀριάϝων) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | KN |
+| [[wiki/linear-b-names/semitic/names/a_ri_ke_u\|a-ri-ke-u]] | ʾAlik- + Greek -eus, on the base of a-ri-ko | [[wiki/linear-b-names/semitic/_index\|Semitic]] | Hedged Greek | KN |
+| [[wiki/linear-b-names/semitic/names/a_ri_ko\|a-ri-ko]] | ʾAlik- + Greek -os | [[wiki/linear-b-names/semitic/_index\|Semitic]] | Footnote only | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/a_ri_qa\|a-ri-qa]] | Arisgʷās (Ἀρίσβας) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_ri_we_we\|a-ri-we-we]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/a_ri_wo\|a-ri-wo]] | Ariwōn (Ἀρίων) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_ro_do_ro_o\|a-ro-do-ro-o]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_ro_ka\|a-ro-ka]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_ro_wo_ta\|a-ro-wo-ta]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_sa_ma_o\|a-sa-ma-o]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_sa_ma_to\|a-sa-ma-to]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_sa_mi\|a-sa-mi]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN |
-| [[wiki/linear-b-names/unanalyzed/names/a/a_sa_ro\|a-sa-ro]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN |
+| [[wiki/linear-b-names/semitic/names/a_sa_ro\|a-sa-ro]] | ʾAšar- + Greek -os | [[wiki/linear-b-names/semitic/_index\|Semitic]] | Footnote only | KN |
 | [[wiki/linear-b-names/anatolian/names/a_si_wi_jo\|a-si-wi-jo]] | Aswios (Homeric Ἄσιος, 'man of Assuwa / Asia') | [[wiki/linear-b-names/anatolian/_index\|Anatolian]] | Hedged Greek | MY, PY, KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/a_so_qi_je_ja\|a-so-qi-je-ja]] | Greek feminine -e-ja derivative of personal name a-so-qi-jo (Thebes Of wool series) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/a_so_qi_jo\|a-so-qi-jo]] | Ἀσωπός, Ασάκιος, Ασωπός | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
@@ -148,15 +180,21 @@ The remaining 922 unanalyzed personal names are browsable alphabetically under [
 | [[wiki/linear-b-names/aegean/names/a_star65_ma_na_ke\|a-\*65-ma-na-ke]] | Knossian Fs-series cult recipient or attendant name with \*65 = ju (KN Fs 3.B, DAMOS 3; cf. a-\*65-ma\[ Fs 20) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_star79\|a-\*79]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN, MY |
 | [[wiki/linear-b-names/mycenaean-greek/names/a_ta\|a-ta]] | Ανάκις, Αντάκις, Αντών | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek |  |
+| [[wiki/linear-b-names/mycenaean-greek/names/a_ta_ma_ne_u\|a-ta-ma-ne-u]] | Athamāneus (\*Ἀθαμανεύς) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_ta_ma_no_we\|a-ta-ma-no-we]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | TI |
-| [[wiki/linear-b-names/unanalyzed/names/a/a_ta_no\|a-ta-no]] | Ἀντήνωρ, Αντάνων, Αντήνων | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/a_ta_ma_ta\|a-ta-ma-ta]] | Athamātās (Ἀθαμάτας) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/a_ta_no\|a-ta-no]] | Antānōr (Ἀντήνωρ) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/a_ta_qe\|a-ta-qe]] | Greek masculine personal name a-ta (Ἄνθᾶς, Ἀντᾶς, or Ἀρτᾶς) with enclitic conjunction -qe (-kʷe, Attic τε 'and') | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/semitic/names/a_ta_ro\|a-ta-ro]] | ʿAṯtaru + Greek -os | [[wiki/linear-b-names/semitic/_index\|Semitic]] | Footnote only | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/a_ta_ro_we\|a-ta-ro-we]] | ταλάγενς, χός, ἀταλ | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_ta_ti_nu\|a-ta-ti-nu]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/hurrian/names/a_ta_ze_u\|a-ta-ze-u]] | Attazze | [[wiki/linear-b-names/hurrian/_index\|Hurrian]] | Footnote only | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/a_te_i_ja_ta\|a-te-i-ja-ta]] | θεϊάτος, της, Ἀνθεία | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
+| [[wiki/linear-b-names/unanalyzed/names/a/a_te_jo\|a-te-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/a_te_mo\|a-te-mo]] | Anthemos (\*Ἄνθεμος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/a_te_ra_wo\|a-te-ra-wo]] | Ανθαγόρας, Ανθελάρος, Αντέλαρος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/a_ti_jo\|a-ti-jo]] | Πολυάνθης, ἄντιος, Ἀνθίος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
-| [[wiki/linear-b-names/unanalyzed/names/a/a_ti_ka\|a-ti-ka]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN |
+| [[wiki/linear-b-names/semitic/names/a_ti_ka\|a-ti-ka]] | ʿAtīqa | [[wiki/linear-b-names/semitic/_index\|Semitic]] | Footnote only | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/a_ti_ke_ne_ja\|a-ti-ke-ne-ja]] | Ἀντιγένεια, γίγνοιαι, ἀντί | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | MY |
 | [[wiki/linear-b-names/mycenaean-greek/names/a_ti_ro\|a-ti-ro]] | Ἀντίλος, Ἀντίλαρος, ἀντί | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN, PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/a_to\|a-to]] | Ἄνθος, Ανθος, Αντων | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
@@ -167,6 +205,7 @@ The remaining 922 unanalyzed personal names are browsable alphabetically under [
 | [[wiki/linear-b-names/unanalyzed/names/a/a_wa_ne_u\|a-wa-ne-u]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_wa_ra_ka_na_o\|a-wa-ra-ka-na-o]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/aegean/names/a_wa_so\|a-wa-so]] | Knossian non-Greek -σσος flock-tender personal name (beside pa-wa-so, ke-nu-wa-so) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Footnote only | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/a_wa_ta\|a-wa-ta]] | Arwātās (\*Ἀρϝάτας) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_wi_je_mo\|a-wi-je-mo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/a/a_wo_ro\|a-wo-ro]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/a_wo_ti_jo\|a-wo-ti-jo]] | Αριστός, Αριστών, ἄρωτος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
@@ -180,15 +219,17 @@ The remaining 922 unanalyzed personal names are browsable alphabetically under [
 | [[wiki/linear-b-names/aegean/names/da_i_mi_so\|da-i-mi-so]] | Minoan da-i- / Pre-Greek -ssos personal name at Knossos (KN Do 996.B) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/aegean/names/da_i_pi_ta\|da-i-pi-ta]] | Minoan -ta personal name surviving at Knossos (exact Linear A DA-I-PI-TA) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/da_i_qo_ta\|da-i-qo-ta]] | Δηφώντης, δαί, όντας | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
-| [[wiki/linear-b-names/unanalyzed/names/d/da_i_ra\|da-i-ra]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/semitic/names/da_i_ra\|da-i-ra]] | Dāʾira | [[wiki/linear-b-names/semitic/_index\|Semitic]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/d/da_i_ta_ra_ro\|da-i-ta-ra-ro]] | δατ, ατατρορος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/unanalyzed/names/d/da_je_we\|da-je-we]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/unanalyzed/names/d/da_jo\|da-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/d/da_mi_ni_jo\|da-mi-ni-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN, PY |
 | [[wiki/linear-b-names/unanalyzed/names/d/da_na\|da-na]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/da_na_jo\|da-na-jo]] | Danaios | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/aegean/names/da_na_mo\|da-na-mo]] | Knossian Pre-Greek -mo personal name sharing recurring da-na- base with da-na, \]da-na-ro, da-na-ko (KN E 847.2, DAMOS 780) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/d/da_o_ta\|da-o-ta]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/d/da_pu2_ra_zo\|da-pu2-ra-zo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | EL |
+| [[wiki/linear-b-names/unanalyzed/names/d/da_ra_mu_ro\|da-ra-mu-ro]] | δρασμ, υλος, Γλαμυλος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/aegean/names/da_ru_star56\|da-ru-\*56]] | Knossian personal name containing Linear A–inherited AB56 (KN Uf 432.7, DAMOS 400, ḍạ-ru-\*56) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/d/da_so\|da-so]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/aegean/names/da_star83_jo\|da-\*83-jo]] | Knossian personal name/ethnic containing undeciphered \*83 paired with the toponym da-\*83-ja (not Greek 'δέσμοι') | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
@@ -233,15 +274,18 @@ The remaining 922 unanalyzed personal names are browsable alphabetically under [
 | [[wiki/linear-b-names/mycenaean-greek/names/do_ro_me_u\|do-ro-me-u]] | Δρομεύς, Δρωμές, Δωριός | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/d/do_ti_jo_no\|do-ti-jo-no]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/d/du_ni\|du-ni]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/unanalyzed/names/d/du_ni_jo\|du-ni-jo]] | Δυναμενός, Δύνιος, δύναμαι | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY, KN |
 | [[wiki/linear-b-names/unanalyzed/names/d/du_pi_jo\|du-pi-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/d/du_pu2_ra_zo\|du-pu2-ra-zo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN |
 | [[wiki/linear-b-names/unanalyzed/names/d/du_pu2_so\|du-pu2-so]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN |
 | [[wiki/linear-b-names/unanalyzed/names/d/du_qo_te_ja\|du-qo-te-ja]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | TH |
 | [[wiki/linear-b-names/mycenaean-greek/names/du_ri\|du-ri]] | Δύρις | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
+| [[wiki/linear-b-names/hurrian/names/du_ru_po\|du-ru-po]] | Turup- + Greek -os | [[wiki/linear-b-names/hurrian/_index\|Hurrian]] | Footnote only | KN |
 | [[wiki/linear-b-names/aegean/names/du_sa_ni\|du-sa-ni]] | Knossian woman's personal name matching Linear A DU-SU-NI (KN Ap(1) 639.3) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/d/du_ta_so\|du-ta-so]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/d/du_to\|du-to]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/d/du_tu_wa\|du-tu-wa]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/e_ke_a\|e-ke-a]] | Enkheās (Ἐγχέας) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Footnote only | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/e_ke_da_mo\|e-ke-da-mo]] | Ἐχέδαμος, Ἐχέδημος, Ἐγγέλθος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN, PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/e_ke_i_ja_ta\|e-ke-i-ja-ta]] | ἐγγεῖα, ἐγχεῖα, ἐγχος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/e/e_ke_ja\|e-ke-ja]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
@@ -249,6 +293,7 @@ The remaining 922 unanalyzed personal names are browsable alphabetically under [
 | [[wiki/linear-b-names/mycenaean-greek/names/e_ke_ra2_wo\|e-ke-ra2-wo]] | Enkhellāwōn / Enkheljāwōn ('he who holds/marshals the host', cf. variant \]e-ke-ri-ja-wo) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/e/e_ke_ra_ne\|e-ke-ra-ne]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/unanalyzed/names/e/e_ke_ri_jo_na\|e-ke-ri-jo-na]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/e_ke_ro\|e-ke-ro]] | Ekhelos (\*Ἔχελος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | MY, PY |
 | [[wiki/linear-b-names/unanalyzed/names/e/e_ke_se\|e-ke-se]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/e/e_ki\|e-ki]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/e_ki_no\|e-ki-no]] | ἐχῖνος, Εχίνος, ἐχίνος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
@@ -256,11 +301,11 @@ The remaining 922 unanalyzed personal names are browsable alphabetically under [
 | [[wiki/linear-b-names/mycenaean-greek/names/e_ko_me_na_ta_o\|e-ko-me-na-ta-o]] | Ἐρχομενός, Ερχομενάτος, Ερχομενός | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/e_ko_to\|e-ko-to]] | Ἔκτωρ, Εκτω | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/e_ko_to_ri_jo\|e-ko-to-ri-jo]] | Εκτόριος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
-| [[wiki/linear-b-names/unanalyzed/names/e/e_mi_ja_ta\|e-mi-ja-ta]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/e_mi_ja_ta\|e-mi-ja-ta]] | Hermiātās (Ἑρμιάτας) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Footnote only | KN |
 | [[wiki/linear-b-names/unanalyzed/names/e/e_na_po_na\|e-na-po-na]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/e_ne_ke_se_u\|e-ne-ke-se-u]] | Ἐνεξιός | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/e_pa_re\|e-pa-re]] | Ἐκάρης | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
-| [[wiki/linear-b-names/aegean/names/e_pa_sa_na_ti\|e-pa-sa-na-ti]] | Pre-Greek woman's name showing e-/i- alternation with i-pa-sa-na-ti (PY Eo 247.4 i- over erased e) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Footnote only | PY |
+| [[wiki/linear-b-names/hurrian/names/e_pa_sa_na_ti\|e-pa-sa-na-ti]] | \*Ipša-nati, spelled with e- | [[wiki/linear-b-names/hurrian/_index\|Hurrian]] | Footnote only | PY |
 | [[wiki/linear-b-names/unanalyzed/names/e/e_pa_ta\|e-pa-ta]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/e_pe_ke_u\|e-pe-ke-u]] | Ἐπειγεύς, Εκτιγιός, ἐκίχω | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/e_pi_da_o\|e-pi-da-o]] | Ἐκίδα | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
@@ -268,12 +313,14 @@ The remaining 922 unanalyzed personal names are browsable alphabetically under [
 | [[wiki/linear-b-names/mycenaean-greek/names/e_pi_ja_ta\|e-pi-ja-ta]] | Ἐπιδάλας, Ἐφιάλτας, Ἐφιάλτης | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/e/e_pi_ni_ja\|e-pi-ni-ja]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | TH |
 | [[wiki/linear-b-names/unanalyzed/names/e/e_pi_ta\|e-pi-ta]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/e_pi_ta_jo\|e-pi-ta-jo]] | Episthaios (\*Ἐπισθαῖος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/e/e_po_ro_jo\|e-po-ro-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN, TH |
 | [[wiki/linear-b-names/unanalyzed/names/e/e_pu2_no\|e-pu2-no]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/e/e_qa\|e-qa]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/unanalyzed/names/e/e_qa_jo\|e-qa-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/e_qe_ra_wo\|e-qe-ra-wo]] | Greek compound man's personal name \*Hekʷelāwos (ἕπομαι + λᾱϝός 'host, people'; KN Bk 5025.2, DAMOS 1577, written \]ẹ-qe-ra-wo) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | No Greek etymology |  |
 | [[wiki/linear-b-names/unanalyzed/names/e/e_ra_ta_ra\|e-ra-ta-ra]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/e_ra_to\|e-ra-to]] | Eratos (Ἔρατος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/e_ra_wo\|e-ra-wo]] | Ἔλαιον | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN, PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/e_re_de\|e-re-de]] | ελε, ερε, εός | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/e/e_re_ke\|e-re-ke]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
@@ -289,6 +336,7 @@ The remaining 922 unanalyzed personal names are browsable alphabetically under [
 | [[wiki/linear-b-names/unanalyzed/names/e/e_ri_sa_ta\|e-ri-sa-ta]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/aegean/names/e_ri_star19\|e-ri-\*19]] | Knossian personal name containing undeciphered sign \*19 (KN Ag 90, DAMOS 86; cf. pi-\*19-te, ti-ri-\*19) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Footnote only | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/e_ri_ta\|e-ri-ta]] | \*Erithā (\*Ἐρίθᾱ, cf. Ἔριθος; hypocoristic of \*Erithaleia or \*Eritimā) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Footnote only | PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/e_ri_ta_ri_jo\|e-ri-ta-ri-jo]] | Erithalios (\*Ἐριθάλιος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/unanalyzed/names/e/e_ri_tu_pi_na\|e-ri-tu-pi-na]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | MY |
 | [[wiki/linear-b-names/mycenaean-greek/names/e_ri_we_ro\|e-ri-we-ro]] | ἐρίπρος, Ερίπρος, έρι | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/e/e_ro2_qo\|e-ro2-qo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |
@@ -307,7 +355,7 @@ The remaining 922 unanalyzed personal names are browsable alphabetically under [
 | [[wiki/linear-b-names/unanalyzed/names/e/e_te_re_ro\|e-te-re-ro]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/e_te_wa_jo\|e-te-wa-jo]] | Ετεραῖος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/e_te_wa_tu_wo\|e-te-wa-tu-wo]] | Ετεράστος, Ετερόραστος, χροτ | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
-| [[wiki/linear-b-names/unanalyzed/names/e/e_ti_ri_ja\|e-ti-ri-ja]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/e_ti_ri_ja\|e-ti-ri-ja]] | Esthlia (\*Ἐσθλία) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/e_ti_wa_ja\|e-ti-wa-ja]] | Greek feminine -iā ethnic/woman's name derived from Cretan e-ti-wa (cf. e-ti-wa-ja-qe) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Footnote only | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/e_ti_wa_ja_qe\|e-ti-wa-ja-qe]] | Greek feminine -iā ethnic/woman's name + enclitic -qe derived from e-ti-wa (KN Od(1) 681.a, DAMOS 618) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/e_u_da_i_ta\|e-u-da-i-ta]] | Εὐδαίτας, αδάτως, δαίμων | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
@@ -326,10 +374,13 @@ The remaining 922 unanalyzed personal names are browsable alphabetically under [
 | [[wiki/linear-b-names/mycenaean-greek/names/e_u_wa_ko_ro\|e-u-wa-ko-ro]] | Εὐάγορος, Εὐάγρος, Εδάγρος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/e_u_wa_re\|e-u-wa-re]] | Εὐήρης, Εδάρης, Εὔφρης | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/e_u_we_to\|e-u-we-to]] | Εὔεστης, Εὔη, Εὔφρης | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/e_wa_ko_ro\|e-wa-ko-ro]] | Euagoros (Εὐάγορος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Footnote only | KN |
 | [[wiki/linear-b-names/unanalyzed/names/e/e_we_wa_ta\|e-we-wa-ta]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/e/e_we_za_no\|e-we-za-no]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
+| [[wiki/linear-b-names/hurrian/names/e_wi_te_u\|e-wi-te-u]] | Ewittu | [[wiki/linear-b-names/hurrian/_index\|Hurrian]] | Footnote only | PY |
 | [[wiki/linear-b-names/unanalyzed/names/e/e_wi_to_wo\|e-wi-to-wo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/e/e_wo_ta_o\|e-wo-ta-o]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
+| [[wiki/linear-b-names/hurrian/names/e_zo_wo\|e-zo-wo]] | Ezua | [[wiki/linear-b-names/hurrian/_index\|Hurrian]] | Footnote only | PY, KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/i_da_i_jo\|i-da-i-jo]] | Ἰδαῖος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN, TH, PY |
 | [[wiki/linear-b-names/unanalyzed/names/i/i_da_ra_ta\|i-da-ra-ta]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/i/i_da_wo\|i-da-wo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
@@ -343,18 +394,21 @@ The remaining 922 unanalyzed personal names are browsable alphabetically under [
 | [[wiki/linear-b-names/unanalyzed/names/i/i_ku_tu_re\|i-ku-tu-re]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/anatolian/names/i_mi_ri_jo\|i-mi-ri-jo]] | Imrios / Imbrios (~ Graeco-Lycian Ἰμβρας ~ Luwian Imrassa- 'belonging to the plain') | [[wiki/linear-b-names/anatolian/_index\|Anatolian]] | Unhedged Greek | KN |
 | [[wiki/linear-b-names/unanalyzed/names/i/i_na\|i-na]] | ινάς, ινάω, ινα | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
-| [[wiki/linear-b-names/unanalyzed/names/i/i_pa_sa_na_ti\|i-pa-sa-na-ti]] | Variant of e-pa-sa-na-ti. Compare Hurrian ipš- | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/i_na_o\|i-na-o]] | Inaōn (\*Ἰνάων) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Footnote only | MY, PY |
+| [[wiki/linear-b-names/hurrian/names/i_ni_ja\|i-ni-ja]] | Iniya | [[wiki/linear-b-names/hurrian/_index\|Hurrian]] | Hedged Greek | PY |
+| [[wiki/linear-b-names/hurrian/names/i_pa_sa_na_ti\|i-pa-sa-na-ti]] | \*Ipša-nati | [[wiki/linear-b-names/hurrian/_index\|Hurrian]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/unanalyzed/names/i/i_pe_ra_ta\|i-pe-ra-ta]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |
 | [[wiki/linear-b-names/unanalyzed/names/i/i_pe_ta\|i-pe-ta]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/aegean/names/i_ra_ko_to\|i-ra-ko-to]] | Knossian Pre-Greek -ko-to personal name (KN V(3) 466.2, DAMOS 433, Hand 115; cf. di-ko-to, ta-wa-ko-to) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/i/i_ra_ta\|i-ra-ta]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY, KN |
 | [[wiki/linear-b-names/aegean/names/i_ro_to\|i-ro-to]] | Knossian Pre-Greek -to personal name in triple -to sequence on KN C(2) 912.6 (DAMOS 843, Hand 111; beside pu-na-to, \[•\]-qa-to) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/i/i_ru\|i-ru]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | TH |
+| [[wiki/linear-b-names/semitic/names/i_sa_wo\|i-sa-wo]] | ʾIśaw- + Greek -os | [[wiki/linear-b-names/semitic/_index\|Semitic]] | Footnote only | KN |
 | [[wiki/linear-b-names/unanalyzed/names/i/i_se_we_ri_jo\|i-se-we-ri-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/i/i_so_e_ko\|i-so-e-ko]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/i_su_ku_wo_do_to\|i-su-ku-wo-do-to]] | ἰσχύς, Διδοδοτος, βίοχον | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
 | [[wiki/linear-b-names/unanalyzed/names/i/i_ta_da_wa\|i-ta-da-wa]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | MY |
-| [[wiki/linear-b-names/unanalyzed/names/i/i_ta_ja\|i-ta-ja]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN |
+| [[wiki/linear-b-names/semitic/names/i_ta_ja\|i-ta-ja]] | ʾIttaya | [[wiki/linear-b-names/semitic/_index\|Semitic]] | Footnote only | KN |
 | [[wiki/linear-b-names/unanalyzed/names/i/i_ta_no\|i-ta-no]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/i/i_ta_ra_jo\|i-ta-ra-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/i_te_u\|i-te-u]] | ιστεύς, ἰστός | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
@@ -362,78 +416,96 @@ The remaining 922 unanalyzed personal names are browsable alphabetically under [
 | [[wiki/linear-b-names/unanalyzed/names/i/i_to_ma\|i-to-ma]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/i_wa_ka_o\|i-wa-ka-o]] |  | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/i/i_we_ro\|i-we-ro]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
-| [[wiki/linear-b-names/unanalyzed/names/i/i_wi_ro\|i-wi-ro]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/hurrian/names/i_wi_ro\|i-wi-ro]] | Iwri + Greek -os | [[wiki/linear-b-names/hurrian/_index\|Hurrian]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/i/i_za_re\|i-za-re]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN |
 | [[wiki/linear-b-names/aegean/names/ja_ma_ra\|ja-ma-ra]] | Knossian Pre-Greek -ma-ra/-ma-ro personal name (cf. Hand 115 ja-ma-ta-ro\[) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/j/ja_ma_ta_ro\|ja-ma-ta-ro]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/j/ja_pa_ra_ro\|ja-pa-ra-ro]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/j/ja_ra_to\|ja-ra-to]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/aegean/names/ja_ru\|ja-ru]] | Minoan/Pre-Greek -u personal name (cf. Linear A vertical ligature A 538 JA\|RU on HT 6a.3) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
-| [[wiki/linear-b-names/unanalyzed/names/j/ja_sa_no\|ja-sa-no]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
-| [[wiki/linear-b-names/unanalyzed/names/j/ja_sa_ro\|ja-sa-ro]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/semitic/names/ja_sa_no\|ja-sa-no]] | Yasanos (Yašan- + Greek -os) | [[wiki/linear-b-names/semitic/_index\|Semitic]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/semitic/names/ja_sa_ro\|ja-sa-ro]] | Yasaros (Yašar- + Greek -os) | [[wiki/linear-b-names/semitic/_index\|Semitic]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/j/ja_so_ro\|ja-so-ro]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | TH |
-| [[wiki/linear-b-names/unanalyzed/names/j/ja_ti_ri\|ja-ti-ri]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/semitic/names/ja_ti_ri\|ja-ti-ri]] | Yatiri (Yatir- + -i) | [[wiki/linear-b-names/semitic/_index\|Semitic]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/j/je_zo\|je-zo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/k/ka_da_i_so\|ka-da-i-so]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/aegean/names/ka_da_i_to\|ka-da-i-to]] | Knossian Pre-Greek -to personal name with diagnostic -to/-so pair ka-da-i-so and plene -i- (KN Uf 5726.2, DAMOS 1967) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Footnote only | KN |
-| [[wiki/linear-b-names/unanalyzed/names/k/ka_da_no\|ka-da-no]] | Καδά, Χαλδάνος, κῆβος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/ka_da_no\|ka-da-no]] | Kādānōr (\*Καδάνωρ) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/unanalyzed/names/k/ka_da_ra_so\|ka-da-ra-so]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
-| [[wiki/linear-b-names/unanalyzed/names/k/ka_da_si_jo\|ka-da-si-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |
+| [[wiki/linear-b-names/unanalyzed/names/k/ka_da_ro\|ka-da-ro]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |
+| [[wiki/linear-b-names/semitic/names/ka_da_si_jo\|ka-da-si-jo]] | Kadasios (Qadaš- + Greek -ios) | [[wiki/linear-b-names/semitic/_index\|Semitic]] | Footnote only | PY |
 | [[wiki/linear-b-names/unanalyzed/names/k/ka_do_wo\|ka-do-wo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |
-| [[wiki/linear-b-names/unanalyzed/names/k/ka_ka_po\|ka-ka-po]] | Κακκάβω, Κακκαβος, Καρκαβος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
+| [[wiki/linear-b-names/semitic/names/ka_ka_po\|ka-ka-po]] | Kakkabos (Kakkab- + Greek -os) | [[wiki/linear-b-names/semitic/_index\|Semitic]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/k/ka_ma_to\|ka-ma-to]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/aegean/names/ka_mi_ni_to\|ka-mi-ni-to]] | Knossian Pre-Greek -to shepherd personal name (KN De 1260.B, Dk(2) 1073.B, Hands 117 and 119; cf. \]mi-ni-to) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Footnote only | KN |
-| [[wiki/linear-b-names/unanalyzed/names/k/ka_mo_ni_jo\|ka-mo-ni-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/ka_mo_ni_jo\|ka-mo-ni-jo]] | Skamōnios (\*Σκαμώνιος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Footnote only | KN |
 | [[wiki/linear-b-names/unanalyzed/names/k/ka_na_a_po\|ka-na-a-po]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/k/ka_na_to_po\|ka-na-to-po]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/ka_ne_jo\|ka-ne-jo]] | Kaneios | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | TH |
 | [[wiki/linear-b-names/unanalyzed/names/k/ka_ne_u_ta\|ka-ne-u-ta]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/ka_ni_to\|ka-ni-to]] | Kanithos (\*Κάνιθος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/ka_pa_ri_jo\|ka-pa-ri-jo]] | Karpaliōn (Καρπαλίων) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/ka_pa_si_ja\|ka-pa-si-ja]] | Karpasiā (\*Καρπασία) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/ka_pa_ti_ja\|ka-pa-ti-ja]] | Karpathiā (woman of Karpathos, Κάρπαθος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY, TH |
 | [[wiki/linear-b-names/unanalyzed/names/k/ka_pe_se_wa_o\|ka-pe-se-wa-o]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/unanalyzed/names/k/ka_pu_ro\|ka-pu-ro]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/ka_ra_na_ko\|ka-ra-na-ko]] | Κράνάρχος, κράνά, αρχος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
-| [[wiki/linear-b-names/unanalyzed/names/k/ka_ra_pi\|ka-ra-pi]] | Κράμβις, Καραβίς, κράμβος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
+| [[wiki/linear-b-names/unanalyzed/names/k/ka_ra_na_ta\|ka-ra-na-ta]] | Κράνη, κεφαλή, κράνα | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/ka_ra_pi\|ka-ra-pi]] | Krambis (Κράμβις) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/aegean/names/ka_ra_star56_so\|ka-ra-\*56-so]] | Pylian personal name with Linear A AB56 pairing with ka-ra-pa-so (PY En 659.19, Eo 269 lat. sup.; cf. KN ki-ra-\*56-so) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/unanalyzed/names/k/ka_ra_star82\|ka-ra-\*82]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |
+| [[wiki/linear-b-names/semitic/names/ka_ra_su_no\|ka-ra-su-no]] | Garašunos (Garašunu + Greek -os) | [[wiki/linear-b-names/semitic/_index\|Semitic]] | Footnote only | PY |
 | [[wiki/linear-b-names/unanalyzed/names/k/ka_ra_te_mi_de\|ka-ra-te-mi-de]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/ka_ra_u_ko\|ka-ra-u-ko]] | Γλαύκος, γλαυκός | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY, MY |
+| [[wiki/linear-b-names/mycenaean-greek/names/ka_ra_wi_ja\|ka-ra-wi-ja]] | Grāwiā (\*Γρᾱ́ϝια) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | TH |
 | [[wiki/linear-b-names/unanalyzed/names/k/ka_ri_pi_jo\|ka-ri-pi-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/ka_ri_se_u\|ka-ri-se-u]] | Χαριακός, γάρις, γαριζώ | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN, PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/ka_ri_si_jo\|ka-ri-si-jo]] | Χαρίσιος, ίαν, χάρις | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/k/ka_sa\|ka-sa]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY, TH |
+| [[wiki/linear-b-names/mycenaean-greek/names/ka_sa_no\|ka-sa-no]] | Kassanōr (\*Κασσάνωρ) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/aegean/names/ka_sa_ro\|ka-sa-ro]] | Thematized Minoan MN corresponding to Linear A KA-SA-RU (HT 10b.3) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/ka_sa_to\|ka-sa-to]] | Xanthos (Ξάνθος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | MY, PY, KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/ka_so\|ka-so]] | Κάσος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN, PY |
 | [[wiki/linear-b-names/aegean/names/ka_star56_na_to\|ka-\*56-na-to]] | Minoan -to derivative of ka-\*56-no (KN Df 1219), containing undeciphered \*56 | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/k/ka_star56_no\|ka-\*56-no]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN |
 | [[wiki/linear-b-names/aegean/names/ka_star56_so_ta\|ka-\*56-so-ta]] | Knossian woman's personal name combining Linear A AB56 (ka-\*56- triad) with rare Pre-Greek feminine -ta (KN Ap 769.1, DAMOS 702) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Footnote only | KN |
-| [[wiki/linear-b-names/unanalyzed/names/k/ka_ta_no\|ka-ta-no]] | Κάντανος, Κάν, Καστάνωρ | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY, KN |
+| [[wiki/linear-b-names/aegean/names/ka_ta_no\|ka-ta-no]] | Kantanos (Κάντανος) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Hedged Greek | PY, KN |
+| [[wiki/linear-b-names/unanalyzed/names/k/ka_ta_ro\|ka-ta-ro]] | καθαρός, Ελαιρόν, καθαρόν | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | KN, MY |
+| [[wiki/linear-b-names/mycenaean-greek/names/ka_ta_wo\|ka-ta-wo]] | Katāwōn (\*Κατάϝων) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/ka_te_u\|ka-te-u]] | Κάστωρ, Καρτεύς, Καστεύς | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
-| [[wiki/linear-b-names/unanalyzed/names/k/ka_ti_jo\|ka-ti-jo]] | Γάθων, γηθι, γήθης | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | TH |
+| [[wiki/linear-b-names/hurrian/names/ka_ti_jo\|ka-ti-jo]] | Katiya + Greek -os | [[wiki/linear-b-names/hurrian/_index\|Hurrian]] | Hedged Greek | TH |
 | [[wiki/linear-b-names/mycenaean-greek/names/ka_u_so\|ka-u-so]] | Γαύδος, γαυτός | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/k/ka_u_ti_ta\|ka-u-ti-ta]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/unanalyzed/names/k/ka_wa_ra\|ka-wa-ra]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/unanalyzed/names/k/ka_wa_ro\|ka-wa-ro]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/hurrian/names/ka_wi_jo\|ka-wi-jo]] | Kawiya + Greek -os | [[wiki/linear-b-names/hurrian/_index\|Hurrian]] | Hedged Greek | TH, PY |
 | [[wiki/linear-b-names/unanalyzed/names/k/ke_e_pe\|ke-e-pe]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | MY |
 | [[wiki/linear-b-names/unanalyzed/names/k/ke_i_ja\|ke-i-ja]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/unanalyzed/names/k/ke_ka_to\|ke-ka-to]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN, PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/ke_ki_jo\|ke-ki-jo]] | Kerkios (Κέρκιος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/ke_ko_jo\|ke-ko-jo]] | Κέρκιος, Κέρκος, κέρκος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | MY, PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/ke_ku_ro\|ke-ku-ro]] | Kerkulos (\*Κερκύλος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | KN, PY |
 | [[wiki/linear-b-names/aegean/names/ke_pu\|ke-pu]] | Knossian Pre-Hellenic feminine -u personal name (KN Ap(1) 639B.13, DAMOS 582, Hand 103) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Footnote only | KN |
 | [[wiki/linear-b-names/unanalyzed/names/k/ke_ra_ja\|ke-ra-ja]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/ke_ra_me_ja\|ke-ra-me-ja]] | κεραμεύς | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/ke_ra_so\|ke-ra-so]] | κέρασος, Γέλασος, Γελάσιος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | MY |
+| [[wiki/linear-b-names/mycenaean-greek/names/ke_re_no\|ke-re-no]] | Gerēnos (\*Γερηνός) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | MY, PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/ke_re_te_u\|ke-re-te-u]] | Κρηθεύς, Κρησίω, Κρητά | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/ke_re_u\|ke-re-u]] | Krētheus (Κρηθεύς) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY, KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/ke_ro_ke_re_we_o\|ke-ro-ke-re-we-o]] | Σκελο, Χειρο, Χερρο | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
-| [[wiki/linear-b-names/unanalyzed/names/k/ke_ro_wo\|ke-ro-wo]] | Κέρδος, κεραός | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/ke_ro_wo\|ke-ro-wo]] | Kerowos (\*Κέροϝος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/ke_sa_do_ro\|ke-sa-do-ro]] | Kessandros (&lt; \*kens-ti-andro- 'who speaks authoritatively to men'; cf. Ved. narāśāmsa-) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | KN, PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/ke_sa_do_ro_jo\|ke-sa-do-ro-jo]] | Greek genitive singular -oio of confirmed compound personal name ke-sa-do-ro (\*Κέσσανδρος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | No Greek etymology |  |
 | [[wiki/linear-b-names/aegean/names/ke_star83_star18\|ke-\*83-\*18]] | Knossian shepherd personal name containing two undeciphered signs \*83 and \*18 (KN Dd 1425.B, DAMOS 1298, Hand 117) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/k/ke_ti_de_qe\|ke-ti-de-qe]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | MY |
-| [[wiki/linear-b-names/unanalyzed/names/k/ke_ti_ro\|ke-ti-ro]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN, PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/ke_ti_ro\|ke-ti-ro]] | Kestilos (\*Κέστιλος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Footnote only | KN, PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/ke_to_ro\|ke-to-ro]] | Kentros (\*Κέντρος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/unanalyzed/names/k/ke_u_sa\|ke-u-sa]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/k/ke_wa_to\|ke-wa-to]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | TH |
 | [[wiki/linear-b-names/unanalyzed/names/k/ke_we_no\|ke-we-no]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/unanalyzed/names/k/ke_wo_no_jo\|ke-wo-no-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/aegean/names/ke_zo\|ke-zo]] | Pre-Greek -zo personal name at Pylos (cf. Knossian qi-zo, ra-wi-zo, je-zo) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Footnote only | PY |
-| [[wiki/linear-b-names/unanalyzed/names/k/ki_da_ro\|ki-da-ro]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN |
+| [[wiki/linear-b-names/semitic/names/ki_da_ro\|ki-da-ro]] | Qidaru + Greek -os | [[wiki/linear-b-names/semitic/_index\|Semitic]] | Footnote only | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/ki_e_u\|ki-e-u]] | Greek personal name / ex-ethnic \*Χιhεύς (beside ki-je-u and ki-e-wo; DMic I:358) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/ki_e_wo\|ki-e-wo]] | Genitive singular of Greek personal name / ex-ethnic ki-e-u (\*Χιhεύς, cf. Χῖος; PY Aq 64.16, DAMOS 4364) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/ki_je_u\|ki-je-u]] | Greek personal name / ex-ethnic \*Χιhεύς / \*Χιεύς (spelling variant of Pylian ki-e-u) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
@@ -447,6 +519,7 @@ The remaining 922 unanalyzed personal names are browsable alphabetically under [
 | [[wiki/linear-b-names/mycenaean-greek/names/ki_ra_qe\|ki-ra-qe]] | γίλλᾶ, Πρακτικά, νεογιλλός | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | MY |
 | [[wiki/linear-b-names/aegean/names/ki_ra_star56_so\|ki-ra-\*56-so]] | Knossian personal name containing Linear A AB56 and -so ending (KN Fh 360.a, DAMOS 341; cf. PY ka-ra-\*56-so) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/k/ki_ri\|ki-ri]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/ki_ri_ja_i_jo\|ki-ri-ja-i-jo]] | Killaios (\*Kiljaios, Κίλλαιος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Footnote only | PY |
 | [[wiki/linear-b-names/aegean/names/ki_ri_ne_to\|ki-ri-ne-to]] | Knossian Pre-Greek -ne-to shepherd name pairing with te-ki-ri-ne-to and ki-ta-ne-to (KN Dg 1248.B, DAMOS 1153) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/k/ki_ri_star82_jo\|ki-ri-\*82-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |
 | [[wiki/linear-b-names/unanalyzed/names/k/ki_sa_nu_mo\|ki-sa-nu-mo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
@@ -457,30 +530,40 @@ The remaining 922 unanalyzed personal names are browsable alphabetically under [
 | [[wiki/linear-b-names/aegean/names/ki_star18_i_so\|ki-\*18-i-so]] | Knossian Pre-Greek -i-so (-σσος) shepherd name containing Knossos-exclusive undeciphered sign \*18 | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/aegean/names/ki_ta_ne_to\|ki-ta-ne-to]] | Pre-Greek -to Knossos personal name (KN Da 1108, Am(2) 821) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Footnote only | KN |
 | [[wiki/linear-b-names/unanalyzed/names/k/ko_de_wa_o\|ko-de-wa-o]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | TH |
-| [[wiki/linear-b-names/unanalyzed/names/k/ko_do_ro\|ko-do-ro]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/ko_do_ro\|ko-do-ro]] | Kodros (Κόδρος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Footnote only | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/ko_i_ro\|ko-i-ro]] | Greek personal name Κοῖρος or Χοῖρος (PY Eb 862.A, DAMOS 4513, ko-i-ṛọ; epigraphic rival ko-i-da noted) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | No Greek etymology | PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/ko_ka_ro\|ko-ka-ro]] | Kōkalos (Κώκαλος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/k/ko_ki\|ko-ki]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/ko_ki_jo\|ko-ki-jo]] | Kokkiōn (Κοκκίων) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/k/ko_ko\|ko-ko]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/ko_ku_ro\|ko-ku-ro]] | Gongulos (Γόγγυλος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/ko_ma_we_to\|ko-ma-we-to]] |  | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/ko_pe_re_u\|ko-pe-re-u]] | Κοπρεύς, Αλτῆς, Κάσις | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY, KN |
 | [[wiki/linear-b-names/unanalyzed/names/k/ko_pi\|ko-pi]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/ko_pi_na\|ko-pi-na]] | Kophina (\*Κοφίνα) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/k/ko_pi_no\|ko-pi-no]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/k/ko_pu_ra\|ko-pu-ra]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/k/ko_ra\|ko-ra]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | MY |
+| [[wiki/linear-b-names/mycenaean-greek/names/ko_ri_jo\|ko-ri-jo]] | Skolios (\*Σκολιός) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/ko_ri_si_ja\|ko-ri-si-ja]] | Κορινθία, Κορινσίδα, Κόρινθος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/ko_ri_si_jo\|ko-ri-si-jo]] | Κορίνθιος, Κορινθίδος, Κορινσίδος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/k/ko_ro_ja_ne\|ko-ro-ja-ne]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/semitic/names/ko_ro_sa_no\|ko-ro-sa-no]] | Ḫuruṣānum + Greek -os | [[wiki/linear-b-names/semitic/_index\|Semitic]] | Footnote only | KN |
 | [[wiki/linear-b-names/aegean/names/ko_ro_su_ka\|ko-ro-su-ka]] | Pre-Hellenic Pylos personal name (PY An 192.6, Melena's reading superseding ko-ro-ze-ka) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology |  |
 | [[wiki/linear-b-names/aegean/names/ko_ro_ze_ka\|ko-ro-ze-ka]] | Pylian Pre-Greek personal name on PY An 192.6 (single witness shared with ko-ro-su-ka; Lejeune 'prehelénico' on DMic I:387) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/unanalyzed/names/k/ko_ru_no\|ko-ru-no]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/unanalyzed/names/k/ko_ru_we\|ko-ru-we]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | TH |
 | [[wiki/linear-b-names/unanalyzed/names/k/ko_sa_ma_ne\|ko-sa-ma-ne]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
+| [[wiki/linear-b-names/unanalyzed/names/k/ko_sa_ma_to\|ko-sa-ma-to]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN, PY |
 | [[wiki/linear-b-names/unanalyzed/names/k/ko_so\|ko-so]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN |
 | [[wiki/linear-b-names/unanalyzed/names/k/ko_so_jo\|ko-so-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/aegean/names/ko_star18\|ko-\*18]] | Knossos shepherd name containing undeciphered \*18 (KN Dv 5296.b, replacing suppressed ru-\*18) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Footnote only | KN |
 | [[wiki/linear-b-names/unanalyzed/names/k/ko_ta\|ko-ta]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | TH |
+| [[wiki/linear-b-names/hurrian/names/ko_te_u\|ko-te-u]] | Kutte | [[wiki/linear-b-names/hurrian/_index\|Hurrian]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/aegean/names/ko_ti\|ko-ti]] | Knossian Minoan disyllabic -i shepherd name (beside pa-ti, du-ni, ma-di, mi-ti) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/unanalyzed/names/k/ko_to_wa\|ko-to-wa]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology |  |
+| [[wiki/linear-b-names/mycenaean-greek/names/ko_tu_ro2\|ko-tu-ro2]] | Kotullōn (\*Κοτύλλων) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Footnote only | PY, TH |
+| [[wiki/linear-b-names/semitic/names/ko_za_ro\|ko-za-ro]] | Ḫuzālu + Greek -os | [[wiki/linear-b-names/semitic/_index\|Semitic]] | Footnote only | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/ku_da_jo_qe\|ku-da-jo-qe]] | Κυδαίος, δαίος, κύδος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
 | [[wiki/linear-b-names/unanalyzed/names/k/ku_i_so\|ku-i-so]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/anatolian/names/ku_ka_da_ro\|ku-ka-da-ro]] | Anatolian-like Knossos personal name (cf. Asia Minor -daro/-taro) | [[wiki/linear-b-names/anatolian/_index\|Anatolian]] | Footnote only | KN |
@@ -499,15 +582,21 @@ The remaining 922 unanalyzed personal names are browsable alphabetically under [
 | [[wiki/linear-b-names/mycenaean-greek/names/ku_pe_se_ro\|ku-pe-se-ro]] | Κύψελος, Κόπαρος, κόπαρον | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
 | [[wiki/linear-b-names/cypriot/names/ku_pi_ri_jo\|ku-pi-ri-jo]] | Kuprios (Cypriot / commodity designation 'Cypriot-style') | [[wiki/linear-b-names/cypriot/_index\|Cypriot]] | Hedged Greek | KN, PY |
 | [[wiki/linear-b-names/unanalyzed/names/k/ku_po\|ku-po]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | MY |
-| [[wiki/linear-b-names/unanalyzed/names/k/ku_ra_no\|ku-ra-no]] | Κύλληνος, Κυράνω, Κυράνων | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | KN |
+| [[wiki/linear-b-names/semitic/names/ku_ra_no\|ku-ra-no]] | Kuranos (Kuran- + Greek -os) | [[wiki/linear-b-names/semitic/_index\|Semitic]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/unanalyzed/names/k/ku_ri_na_ze_ja\|ku-ri-na-ze-ja]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/ku_ro2_jo\|ku-ro2-jo]] | Greek genitive singular -oio of pan-Mycenaean personal name ku-ro₂ (\*Κύλλος, \*Κύρρος, or \*Κύριος; KN B 822.1b, DAMOS 755) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | No Greek etymology | KN |
-| [[wiki/linear-b-names/unanalyzed/names/k/ku_ru_ka\|ku-ru-ka]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN |
+| [[wiki/linear-b-names/hurrian/names/ku_ru_ka\|ku-ru-ka]] | Kurruka | [[wiki/linear-b-names/hurrian/_index\|Hurrian]] | Footnote only | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/ku_ru_me_ne_jo\|ku-ru-me-ne-jo]] | Greek possessive adjective \*Κλυμένειος (or personal name) derived via -eios from Mycenaean Greek ku-ru-me-no (Κλύμενος; KN Fh 5502.b, DAMOS 1842) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/ku_ru_me_no\|ku-ru-me-no]] | Κλύμενος, Κλώμενος, κλέω | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN, PY, TH |
 | [[wiki/linear-b-names/unanalyzed/names/k/ku_ru_ni_ta\|ku-ru-ni-ta]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/k/ku_ru_no_jo\|ku-ru-no-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
+| [[wiki/linear-b-names/unanalyzed/names/k/ku_ru_zo\|ku-ru-zo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | TH |
+| [[wiki/linear-b-names/semitic/names/ku_so_no\|ku-so-no]] | Kusuna | [[wiki/linear-b-names/semitic/_index\|Semitic]] | Footnote only | PY |
 | [[wiki/linear-b-names/aegean/names/ku_star63_so\|ku-\*63-so]] | Pylian personal name containing undeciphered sign \*63 (PY En 74.14, Eo 247.5, DAMOS 4558, 4565) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/ku_ta_i_jo\|ku-ta-i-jo]] | Ethnic of Κύταιον | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Footnote only | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/ku_te_re_u\|ku-te-re-u]] | Kuthēreus (\*Κυθηρεύς) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/ku_te_ro\|ku-te-ro]] | Kuthēros (Κύθηρος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | KN |
+| [[wiki/linear-b-names/unanalyzed/names/k/ku_tu_qa_no\|ku-tu-qa-no]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN |
 | [[wiki/linear-b-names/unanalyzed/names/k/ku_wa_ta\|ku-wa-ta]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN |
 | [[wiki/linear-b-names/unanalyzed/names/m/ma_di\|ma-di]] | Μαδύλος, Μηδύλλος, Μήδιος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/unanalyzed/names/m/ma_di_qo\|ma-di-qo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
@@ -523,10 +612,13 @@ The remaining 922 unanalyzed personal names are browsable alphabetically under [
 | [[wiki/linear-b-names/aegean/names/ma_mi_di_zo\|ma-mi-di-zo]] | Knossian Pre-Greek -zo personal name (Hand 111; beside du-pu₂-ra-zo, di-zo, je-zo, ri-ma-zo) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Footnote only | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/ma_na_je_u\|ma-na-je-u]] | Μναίδος, μνά, μνάος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/ma_na_si_we_ko\|ma-na-si-we-ko]] | Μνησίεργος, Μναϊδεέργος, μιμνήσαι | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/ma_ni_ko\|ma-ni-ko]] | Manikhos (Μάνιχος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/m/ma_ra\|ma-ra]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN, PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/ma_ra3_wa\|ma-ra3-wa]] | Μαραβήτα, Μαραβός, Μολαγά | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/ma_ra_pi_jo\|ma-ra-pi-jo]] | Maraphios (Μαράφιος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/unanalyzed/names/m/ma_ra_si_jo\|ma-ra-si-jo]] | Mālāsios? Patronymic of Mālātās | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/ma_ra_ta\|ma-ra-ta]] | \*Malantās / \*Malātās / \*Marathās (anchored by assibilated patronymic ma-ra-si-jo, PY Jn 706.9) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | No Greek etymology | PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/ma_ra_te_u\|ma-ra-te-u]] | Malantheus (\*Μαλανθεύς) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/m/ma_re_ku_na\|ma-re-ku-na]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/ma_re_u\|ma-re-u]] | λεύς, λέα, λιεῖς | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/m/ma_re_wa\|ma-re-wa]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | MA |
@@ -540,13 +632,17 @@ The remaining 922 unanalyzed personal names are browsable alphabetically under [
 | [[wiki/linear-b-names/unanalyzed/names/m/ma_star79\|ma-\*79]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/ma_ta_ko\|ma-ta-ko]] | Μάλθακος, Μαλθάκη, Μαλθάκιον | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/m/ma_ta_qe\|ma-ta-qe]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | MY |
+| [[wiki/linear-b-names/hurrian/names/ma_ti_jo\|ma-ti-jo]] | Matiya + Greek -os | [[wiki/linear-b-names/hurrian/_index\|Hurrian]] | Hedged Greek | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/ma_ti_ko\|ma-ti-ko]] | Matikhos (\*Μάτιχος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/unanalyzed/names/m/ma_ti_ri\|ma-ti-ri]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/aegean/names/ma_tu_we\|ma-tu-we]] | Dative singular (/-tuwei/) of a Knossian Pre-Hellenic feminine -tu personal name (KN Ln 1568 lat. inf. b, DAMOS 1395, ma-tu-ẉẹ) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Footnote only | KN |
 | [[wiki/linear-b-names/unanalyzed/names/m/ma_wa_si_jo\|ma-wa-si-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/unanalyzed/names/m/me_a_de\|me-a-de]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/me_de_i_jo\|me-de-i-jo]] | Μήδειος, Μήδελα, Μηδέλιος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/me_ki_ti\|me-ki-ti]] | Megistis | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Footnote only | KN |
 | [[wiki/linear-b-names/unanalyzed/names/m/me_na_wa_te\|me-na-wa-te]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/me_ra_to\|me-ra-to]] | Μέλανθος, μέλας | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/me_re_u\|me-re-u]] | Mēleus (\*Μηλεύς) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/aegean/names/me_star86_ta\|me-\*86-ta]] | Knossian personal name containing Linear A–inherited undeciphered sign AB86 (KN Ce 61.2, DAMOS 58) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/m/me_ta_je_wa\|me-ta-je-wa]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | MY |
 | [[wiki/linear-b-names/mycenaean-greek/names/me_ta_ka_wa\|me-ta-ka-wa]] | Μετακάλ, καλγαίς, μετά | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
@@ -560,6 +656,7 @@ The remaining 922 unanalyzed personal names are browsable alphabetically under [
 | [[wiki/linear-b-names/mycenaean-greek/names/mi_ka_ri_jo\|mi-ka-ri-jo]] | Μικ, Μικάλι, Μικάλιος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/m/mi_ka_to\|mi-ka-to]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/m/mi_ko\|mi-ko]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/mi_ko_no\|mi-ko-no]] | Mikkonos (\*Μίκκονος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Footnote only | PY |
 | [[wiki/linear-b-names/anatolian/names/mi_ra_ti_ja\|mi-ra-ti-ja]] | Milātiai (women of Miletus / Millawanda) | [[wiki/linear-b-names/anatolian/_index\|Anatolian]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/anatolian/names/mi_ra_ti_jo\|mi-ra-ti-jo]] | Milātios (man of Miletus / Millawanda, masculine counterpart of mi-ra-ti-ja) | [[wiki/linear-b-names/anatolian/_index\|Anatolian]] | Unhedged Greek | TH |
 | [[wiki/linear-b-names/semitic/names/mi_sa_ra_jo\|mi-sa-ra-jo]] | Misraios (&lt; Semitic Miṣr / Miṣrayim 'Egypt' + Greek -aios) | [[wiki/linear-b-names/semitic/_index\|Semitic]] | Hedged Greek |  |
@@ -574,12 +671,16 @@ The remaining 922 unanalyzed personal names are browsable alphabetically under [
 | [[wiki/linear-b-names/unanalyzed/names/m/mu_da\|mu-da]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/m/mu_ka_ra\|mu-ka-ra]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/mu_ti_ri\|mu-ti-ri]] | Μυρτιλίς, Μυρτίας, μύρτος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/mu_ti_ri_ko\|mu-ti-ri-ko]] | Murtiliskos (\*Μυρτιλίσκος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/m/mu_to\|mu-to]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/mu_to_na\|mu-to-na]] | Murtōnās (\*Μυρτώνας) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/n/na_e_ra_ja\|na-e-ra-ja]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/n/na_e_si_jo\|na-e-si-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN, PY, TH |
 | [[wiki/linear-b-names/unanalyzed/names/n/na_ki_zo\|na-ki-zo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/n/na_ma_ru_ko\|na-ma-ru-ko]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/unanalyzed/names/n/na_me\|na-me]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/na_pu_ti_jo\|na-pu-ti-jo]] | Nāputios (Νηπύτιος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | KN, PY |
+| [[wiki/linear-b-names/unanalyzed/names/n/na_ru\|na-ru]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/na_si_jo\|na-si-jo]] | Νήσιος, νήσος, Μάσιος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
 | [[wiki/linear-b-names/aegean/names/na_su_to\|na-su-to]] | Mycenae Pre-Greek -to personal name sharing na-su- base with Knossian na-su-wo (MY Au 102.2, 657.8, 660.1) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Footnote only | MY |
 | [[wiki/linear-b-names/unanalyzed/names/n/na_su_wo\|na-su-wo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology |  |
@@ -608,12 +709,18 @@ The remaining 922 unanalyzed personal names are browsable alphabetically under [
 | [[wiki/linear-b-names/unanalyzed/names/o/o_ki_ri_so\|o-ki-ri-so]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/unanalyzed/names/o/o_ki_ro\|o-ki-ro]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/o_ko_me_ne_u\|o-ko-me-ne-u]] | Ὀρχομενός, Ερχομενός, Ορχομενεύς | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
+| [[wiki/linear-b-names/hurrian/names/o_ko_te\|o-ko-te]] | Uškute | [[wiki/linear-b-names/hurrian/_index\|Hurrian]] | Footnote only | KN |
 | [[wiki/linear-b-names/unanalyzed/names/o/o_ko_we_i\|o-ko-we-i]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | TH |
+| [[wiki/linear-b-names/mycenaean-greek/names/o_ku_ka\|o-ku-ka]] | Ōgugās (\*Ὠγύγας) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/o_ku_na_wo\|o-ku-na-wo]] | Οκύαλος, Ωκύναρος, Ωκύνους | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
+| [[wiki/linear-b-names/unanalyzed/names/o/o_ku_no\|o-ku-no]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN |
 | [[wiki/linear-b-names/unanalyzed/names/o/o_mi_ri_so\|o-mi-ri-so]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/o/o_na_ja\|o-na-ja]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/o_na_jo\|o-na-jo]] | Onaios (\*Ὀναῖος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | KN, PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/o_na_se_u\|o-na-se-u]] | Ὄνασι, ὀνίνημι, Ὀναοῦ | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY, KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/o_ne_u\|o-ne-u]] | Orneus (Ὀρνεύς) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/unanalyzed/names/o/o_pe_qa\|o-pe-qa]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/o_pe_ra_no\|o-pe-ra-no]] | Ophelānōr (\*Ὀφελάνωρ) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/o_pe_ta\|o-pe-ta]] | Ὀφέλτας, ὀφέλ, ὀφέλος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
 | [[wiki/linear-b-names/unanalyzed/names/o/o_pe_to\|o-pe-to]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | TH |
 | [[wiki/linear-b-names/mycenaean-greek/names/o_pi_ja_ro\|o-pi-ja-ro]] | φίαλος, πίλαλος, όπι | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | TH |
@@ -631,9 +738,10 @@ The remaining 922 unanalyzed personal names are browsable alphabetically under [
 | [[wiki/linear-b-names/aegean/names/o_ro_qa\|o-ro-qa]] | Knossian Pre-Greek personal name (KN V(3) 479.2 beside du-pu₂-ra-zo, di-zo, wi-da-ma-ro) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Footnote only | KN |
 | [[wiki/linear-b-names/aegean/names/o_sa_po_to\|o-sa-po-to]] | Knossian Pre-Greek feminine -to (/-ō/) personal name (KN Ap(1) 5748.3, DAMOS 1984, Hand 103; cf. a-nu-wa-to, sa-ti-qi-to, a-du-po-to) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/aegean/names/o_star22_di\|o-\*22-di]] | Knossian personal name containing Linear A–inherited AB22 (KN As(3) 1520A.11, DAMOS 1356) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Footnote only | KN |
+| [[wiki/linear-b-names/hurrian/names/o_ta_ki\|o-ta-ki]] | Untanki | [[wiki/linear-b-names/hurrian/_index\|Hurrian]] | Hedged Greek | MY |
 | [[wiki/linear-b-names/unanalyzed/names/o/o_ta_re_wo\|o-ta-re-wo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/o/o_te_ra\|o-te-ra]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | MY |
-| [[wiki/linear-b-names/unanalyzed/names/o/o_te_se_u\|o-te-se-u]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/semitic/names/o_te_se_u\|o-te-se-u]] | Ḥudeṯ, Linear A U-DE-ZA | [[wiki/linear-b-names/semitic/_index\|Semitic]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/o_ti_na_wo\|o-ti-na-wo]] | Ortināwos ('who powers the ship', exact Vedic formula iyarti nāvam) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/o/o_to_ke_se_we\|o-to-ke-se-we]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | TH |
 | [[wiki/linear-b-names/unanalyzed/names/o/o_to_ro_no\|o-to-ro-no]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | TH |
@@ -641,30 +749,40 @@ The remaining 922 unanalyzed personal names are browsable alphabetically under [
 | [[wiki/linear-b-names/anatolian/names/o_tu\|o-tu]] | Otys (Ὅτυς, Paphlagonian king name in Xen. HG 4.1.3) | [[wiki/linear-b-names/anatolian/_index\|Anatolian]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/o_tu_wo_we\|o-tu-wo-we]] | Ὀρθ, ώμης, ρορθ | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/o/o_u_wa_ja_wo_ni\|o-u-wa-ja-wo-ni]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | TH |
+| [[wiki/linear-b-names/unanalyzed/names/o/o_wa_si_jo\|o-wa-si-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN |
 | [[wiki/linear-b-names/unanalyzed/names/o/o_we_to\|o-we-to]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/o_wi_ro\|o-wi-ro]] | Owilos (\*Ὄϝιλος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/unanalyzed/names/o/o_wo_ta\|o-wo-ta]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN, PY |
 | [[wiki/linear-b-names/unanalyzed/names/o/o_wo_to\|o-wo-to]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
-| [[wiki/linear-b-names/unanalyzed/names/p/pa_da_je_we\|pa-da-je-we]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |
-| [[wiki/linear-b-names/unanalyzed/names/p/pa_da_je_wo\|pa-da-je-wo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/pa_da_je_u\|pa-da-je-u]] | pa-de + Greek -eus | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Footnote only | PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/pa_da_je_we\|pa-da-je-we]] | Dative of pa-da-je-u | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Footnote only | PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/pa_da_je_wo\|pa-da-je-wo]] | Genitive of pa-da-je-u | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Footnote only | PY |
 | [[wiki/linear-b-names/unanalyzed/names/p/pa_de_we\|pa-de-we]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/pa_di_jo\|pa-di-jo]] | Πανδίων | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
 | [[wiki/linear-b-names/unanalyzed/names/p/pa_i\|pa-i]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/pa_i_ti_ja\|pa-i-ti-ja]] |  | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
 | [[wiki/linear-b-names/unanalyzed/names/p/pa_ja\|pa-ja]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
-| [[wiki/linear-b-names/unanalyzed/names/p/pa_ja_ro\|pa-ja-ro]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN |
+| [[wiki/linear-b-names/egyptian/names/pa_ja_ro\|pa-ja-ro]] | Pꜣ-Rꜥ + Greek -os | [[wiki/linear-b-names/egyptian/_index\|Egyptian]] | Footnote only | KN |
 | [[wiki/linear-b-names/aegean/names/pa_ja_so\|pa-ja-so]] | Knossian Pre-Greek -σσος shepherd name sharing pa-ja- with pa-ja-ro and Linear A PA-JA / PA-JA-RE | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Footnote only | KN |
 | [[wiki/linear-b-names/unanalyzed/names/p/pa_ke_ta\|pa-ke-ta]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/pa_ko_we\|pa-ko-we]] | φακρόειν, σφάκος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/pa_ku_ro2\|pa-ku-ro2]] | Pakhullos (Πάχυλος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/p/pa_na_ki\|pa-na-ki]] | Φαίναξ | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | MY |
 | [[wiki/linear-b-names/mycenaean-greek/names/pa_na_re_jo\|pa-na-re-jo]] | Πανάρης, Παν, άριος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN, PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/pa_pa_jo\|pa-pa-jo]] | Pamphaios (Πάμφαιος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/p/pa_pa_ra_ki\|pa-pa-ra-ki]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | TH |
+| [[wiki/linear-b-names/mycenaean-greek/names/pa_pa_ro\|pa-pa-ro]] | Barbaros (Βάρβαρος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | KN, PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/pa_pu_so\|pa-pu-so]] | Αγά, Πάμ, πυρος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/pa_qo_si_jo\|pa-qo-si-jo]] | Παμβωτάδαι, Βράχος, Πάμ | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY, KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/pa_qo_si_jo_jo\|pa-qo-si-jo-jo]] |  | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/pa_qo_ta\|pa-qo-ta]] | Παγ, ωτάς, Παμβοτάς | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/pa_ra_ke_se_we\|pa-ra-ke-se-we]] | Πραξέος, Πραξάς, Πραξιτέλης | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
-| [[wiki/linear-b-names/unanalyzed/names/p/pa_ra_ne\|pa-ra-ne]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/pa_ra_ko\|pa-ra-ko]] | Phalaikos (Φάλαικος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/pa_ra_ku\|pa-ra-ku]] | Brakhus (Βραχύς) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY, KN |
+| [[wiki/linear-b-names/semitic/names/pa_ra_ne\|pa-ra-ne]] | Barān (Linear A PA-RA-NE) | [[wiki/linear-b-names/semitic/_index\|Semitic]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/aegean/names/pa_ra_ti_jo\|pa-ra-ti-jo]] | Phalanthios (\*Φαλάνθιος) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/aegean/names/pa_ra_to\|pa-ra-to]] | Phālanthos (Φάλανθος, Pre-Greek -ntʰo- formation) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Hedged Greek | KN |
+| [[wiki/linear-b-names/unanalyzed/names/p/pa_ra_u_jo\|pa-ra-u-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only |  |
 | [[wiki/linear-b-names/unanalyzed/names/p/pa_ru\|pa-ru]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/p/pa_sa_ja\|pa-sa-ja]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/p/pa_ta_re\|pa-ta-re]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN |
@@ -680,17 +798,22 @@ The remaining 922 unanalyzed personal names are browsable alphabetically under [
 | [[wiki/linear-b-names/unanalyzed/names/p/pe_me\|pe-me]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/pe_pi_te_me_no_jo\|pe-pi-te-me-no-jo]] | Πεπιθμένος, πεπιθμένος, πεύθω | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | TH |
 | [[wiki/linear-b-names/unanalyzed/names/p/pe_qo_no\|pe-qo-no]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/pe_ra_ko\|pe-ra-ko]] | Pherakos (Φέρακος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | TH |
+| [[wiki/linear-b-names/unanalyzed/names/p/pe_ra_ko_no\|pe-ra-ko-no]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | MY |
+| [[wiki/linear-b-names/unanalyzed/names/p/pe_re_ko\|pe-re-ko]] | πλέκω, πρέσγων, Πρεῖγων | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/pe_re_qo_no\|pe-re-qo-no]] | Greek compound personal name \*Πηλεγʷʰόνος or \*Πρέσγʷονος (genitive pe-re-qo-no-jo) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/pe_re_qo_no_jo\|pe-re-qo-no-jo]] | Greek genitive singular -oio of compound personal name pe-re-qo-no (\*Πηλεγʷʰόνος or \*Πρέσγʷονος; PY Ea 270.b, Jn 605.10) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/p/pe_re_star82_ta\|pe-re-\*82-ta]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/pe_re_u_ro_ni_jo\|pe-re-u-ro-ni-jo]] | Βηρο, Βηροαγενής, Βηροσάς | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/p/pe_ri_je_ja\|pe-ri-je-ja]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/pe_ri_ra_wo\|pe-ri-ra-wo]] | Περίλαος, Περιλάρος, Περιλάος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
-| [[wiki/linear-b-names/unanalyzed/names/p/pe_ri_ta\|pe-ri-ta]] | Περίτας, Πειρίνθος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/pe_ri_ta\|pe-ri-ta]] | Peritās (Περίτας) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/pe_ri_to\|pe-ri-to]] | Perithos (Πέριθος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/pe_ri_to_wo\|pe-ri-to-wo]] | Πειρίθοος, Πει, Θέω | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/pe_se_ro\|pe-se-ro]] | Ψελλός | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | MY |
 | [[wiki/linear-b-names/mycenaean-greek/names/pe_ta_ro\|pe-ta-ro]] | Πέταλος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/p/pe_te_ki_ja\|pe-te-ki-ja]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/hurrian/names/pe_te_u\|pe-te-u]] | Pentu | [[wiki/linear-b-names/hurrian/_index\|Hurrian]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/unanalyzed/names/p/pe_to_no_qa\|pe-to-no-qa]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | TH |
 | [[wiki/linear-b-names/unanalyzed/names/p/pi_di_jo\|pi-di-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/anatolian/names/pi_ja_ma_so\|pi-ja-ma-so]] | Luwian piya- compound | [[wiki/linear-b-names/anatolian/_index\|Anatolian]] | Footnote only | PY |
@@ -702,6 +825,7 @@ The remaining 922 unanalyzed personal names are browsable alphabetically under [
 | [[wiki/linear-b-names/unanalyzed/names/p/pi_mo_no\|pi-mo-no]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/pi_ra_jo\|pi-ra-jo]] | Φίλαιος, Φιλόκυπρος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/pi_ra_ka_ra\|pi-ra-ka-ra]] | Φίλαγρος, κέστης, Φιλόκυπρος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/pi_ra_ko_ro\|pi-ra-ko-ro]] | Philagros (Φίλαγρος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | TH |
 | [[wiki/linear-b-names/mycenaean-greek/names/pi_re_ta\|pi-re-ta]] | Φιλητᾶς, Φιλήτᾱ | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/p/pi_ri_da_ke\|pi-ri-da-ke]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | MY |
 | [[wiki/linear-b-names/mycenaean-greek/names/pi_ri_ja_me_ja\|pi-ri-ja-me-ja]] | Πρίαμος, Πρια, μείας | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
@@ -726,12 +850,16 @@ The remaining 922 unanalyzed personal names are browsable alphabetically under [
 | [[wiki/linear-b-names/mycenaean-greek/names/po_mi_ni_jo\|po-mi-ni-jo]] | Ποιμνίων, Ποιμένιος, Ποίμνιος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
 | [[wiki/linear-b-names/unanalyzed/names/p/po_po\|po-po]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/po_ri_wo\|po-ri-wo]] | Πόλιος, Πόλιρος, πολίος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
+| [[wiki/linear-b-names/semitic/names/po_ro_ko\|po-ro-ko]] | Burruqu + Greek -os | [[wiki/linear-b-names/semitic/_index\|Semitic]] | Footnote only | KN, PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/po_ro_te_u\|po-ro-te-u]] | Prōteus (Πρωτεύς) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/po_ro_tu_qo_no\|po-ro-tu-qo-no]] | Greek poetic -gʷhonos compound personal name Plōtu-qᵘhonos or \*Πρωτύ?-γʷhονος (KN Vc 54, DAMOS 51, Hand 124-3) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/po_ro_u_te_u\|po-ro-u-te-u]] | Πλουτεύς, πλοῦτος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN, PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/po_ru_da_si_jo\|po-ru-da-si-jo]] | Greek patronymic/possessive personal name \*Πολυδαίσιος (&lt; Πολυδαίτας, Bechtel HP 377; Ruijgh) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | No Greek etymology | KN, PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/po_ru_ka_to\|po-ru-ka-to]] | Πολυκάστη, Πολύ, κάο | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/po_ru_to\|po-ru-to]] | Polutos (\*Πόλυτος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Footnote only | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/po_so_ra_ko\|po-so-ra-ko]] | Ψόλογος, δόχω, ψόλος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/po_so_ri_jo\|po-so-ri-jo]] | Ψολίων, Ψωφίων, Ψόλων | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/po_so_ro\|po-so-ro]] | Psolōn (Ψόλων) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/aegean/names/po_star34_wi_do\|po-\*34-wi-do]] | Knossian RCT personal name containing undeciphered sign \*34 (KN Sc(2) 235, DAMOS 222; cf. po-\*34\[ Sc(3) 255 v.) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/p/po_te_re_we\|po-te-re-we]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |
 | [[wiki/linear-b-names/unanalyzed/names/p/po_te_wo\|po-te-wo]] | Ποντεύς, Ποσθεύς, πέφθω | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
@@ -740,40 +868,50 @@ The remaining 922 unanalyzed personal names are browsable alphabetically under [
 | [[wiki/linear-b-names/mycenaean-greek/names/po_to_re_ma_ta\|po-to-re-ma-ta]] | Πολεμάτας, Πτολεματάς, Πολεματάς | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/po_to_ri_jo\|po-to-ri-jo]] | Πτολίων, πτόλις, πόλις | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/pu2_ke_qi_ri\|pu2-ke-qi-ri]] | Pʰuge-gʷrīns ('who escaped the heavy \[spear/evil/stone\]') | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Footnote only | PY |
+| [[wiki/linear-b-names/hurrian/names/pu2_ra_ne_jo\|pu2-ra-ne-jo]] | Puraneios (Puran- + Greek -eios) | [[wiki/linear-b-names/hurrian/_index\|Hurrian]] | Footnote only | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/pu2_ti_ja\|pu2-ti-ja]] | Phuthiās (\*Φυθίας) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/p/pu_da_so\|pu-da-so]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN |
 | [[wiki/linear-b-names/unanalyzed/names/p/pu_i_re_wi\|pu-i-re-wi]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | MY |
-| [[wiki/linear-b-names/unanalyzed/names/p/pu_ka_ro\|pu-ka-ro]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | MY |
-| [[wiki/linear-b-names/unanalyzed/names/p/pu_ko_ro\|pu-ko-ro]] | πύξος, Πυφ, Πύφ | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY, KN |
+| [[wiki/linear-b-names/semitic/names/pu_ka_ro\|pu-ka-ro]] | Bukaro (Bukar- + Greek feminine -ō) | [[wiki/linear-b-names/semitic/_index\|Semitic]] | No Greek etymology | MY |
+| [[wiki/linear-b-names/mycenaean-greek/names/pu_ko_ro\|pu-ko-ro]] | Purkoros (\*Πυρκόρος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY, KN |
+| [[wiki/linear-b-names/unanalyzed/names/p/pu_ko_to\|pu-ko-to]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/pu_ko_wo\|pu-ko-wo]] | Πυρκόοι, Πύρ, χορος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
-| [[wiki/linear-b-names/unanalyzed/names/p/pu_ma_ra_ko\|pu-ma-ra-ko]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
+| [[wiki/linear-b-names/semitic/names/pu_ma_ra_ko\|pu-ma-ra-ko]] | Pumalakos (Pu-malak- + Greek -os) | [[wiki/linear-b-names/semitic/_index\|Semitic]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/unanalyzed/names/p/pu_na_si_jo\|pu-na-si-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN, KH |
-| [[wiki/linear-b-names/unanalyzed/names/p/pu_na_to\|pu-na-to]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
-| [[wiki/linear-b-names/unanalyzed/names/p/pu_nu_so\|pu-nu-so]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
-| [[wiki/linear-b-names/unanalyzed/names/p/pu_re_wa\|pu-re-wa]] | Φυλεύς, Φυλέας, Φυλέρας | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | KN |
+| [[wiki/linear-b-names/semitic/names/pu_na_to\|pu-na-to]] | Bunatos (Bunat- + Greek -os) | [[wiki/linear-b-names/semitic/_index\|Semitic]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/semitic/names/pu_nu_so\|pu-nu-so]] | Bunusos (Bunuš- + Greek -os) | [[wiki/linear-b-names/semitic/_index\|Semitic]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/pu_ra_ta\|pu-ra-ta]] | Puraltās (\*Πυράλτας) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/pu_re_wa\|pu-re-wa]] | Phulewās (\*Φυλέϝας) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/unanalyzed/names/p/pu_ru_da_ka\|pu-ru-da-ka]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/unanalyzed/names/p/pu_sa_ra\|pu-sa-ra]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/pu_ti_ja\|pu-ti-ja]] | Puthias (Πυθίας) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
+| [[wiki/linear-b-names/semitic/names/pu_to_ro\|pu-to-ro]] | Puṭr- + Greek -os | [[wiki/linear-b-names/semitic/_index\|Semitic]] | Footnote only | KN, PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/pu_wa\|pu-wa]] | Πύρρα, Πύρ, πυρρός | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/pu_wi_no\|pu-wi-no]] | Πύρρινος, Πυρ, Πύρ | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/pu_wo\|pu-wo]] | Πύρρος, Πυρρος, Πύρ | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN, MY |
+| [[wiki/linear-b-names/unanalyzed/names/p/pu_za_ko\|pu-za-ko]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/qa_da_ro\|qa-da-ro]] | Πάνδαρος, Καναδάρος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
 | [[wiki/linear-b-names/aegean/names/qa_da_so\|qa-da-so]] | Pēdasos / Kʷādasos (Homeric Πήδασος built on Pre-Greek -ssos suffix) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/unanalyzed/names/q/qa_da_wa_so\|qa-da-wa-so]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | MY |
+| [[wiki/linear-b-names/mycenaean-greek/names/qa_di_ja\|qa-di-ja]] | Phaidiās (\*Φαιδίας) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Footnote only | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/qa_nu_wa_so\|qa-nu-wa-so]] | Πανύασος, Πανυ, Πανύασ | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
 | [[wiki/linear-b-names/unanalyzed/names/q/qa_nu_we\|qa-nu-we]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/aegean/names/qa_qa_ro\|qa-qa-ro]] | Thematized Minoan MN corresponding to Linear A QA-QA-RU (HT 93a, 118, 122b) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Footnote only | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/qa_ra2\|qa-ra2]] | Πάλλας, αντος, Καλλανς | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/aegean/names/qa_ra_i_so\|qa-ra-i-so]] | \*Kʷraisos (classical Πραισός, Eteocretan φ̣ραισοι on PRA 2; MY ethnic qa-ra-si-jo) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Footnote only | KN |
 | [[wiki/linear-b-names/unanalyzed/names/q/qa_ra_we_ta\|qa-ra-we-ta]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | MY |
+| [[wiki/linear-b-names/mycenaean-greek/names/qa_ru_ko\|qa-ru-ko]] | Kʷharukhos (Φάρυχος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Footnote only | MY |
 | [[wiki/linear-b-names/aegean/names/qa_si_da_ro\|qa-si-da-ro]] | Knossian Pre-Greek -da-ro shepherd name with labiovelar qa-si- (cf. qa-si-re-u, no-da-ro, tu-ma-da-ro) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Footnote only | KN |
 | [[wiki/linear-b-names/unanalyzed/names/q/qa_so_pi\|qa-so-pi]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | TH |
 | [[wiki/linear-b-names/unanalyzed/names/q/qa_star83_to\|qa-\*83-to]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
-| [[wiki/linear-b-names/unanalyzed/names/q/qa_ti_ja\|qa-ti-ja]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/qa_ti_ja\|qa-ti-ja]] | Kʷā(s)tiās | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/q/qa_to_no_ro\|qa-to-no-ro]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/q/qa_wo\|qa-wo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/q/qe_pa_ta_no\|qe-pa-ta-no]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/qe_ra_di_ri_jo\|qe-ra-di-ri-jo]] | Τήλανδρος, Κελένδερος, Κελανδέ | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/qe_re_qo_ta_o\|qe-re-qo-ta-o]] |  | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/qe_ri\|qe-ri]] | Greek personal name Θῆρις (Kurzform of Θηρι- compounds &lt; θήρ; beside qe-ri-jo, qe-ri-ta, qe-ro) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Footnote only | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/qe_ri_jo\|qe-ri-jo]] | Khwērios (cf. Θήριος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Footnote only | KN |
 | [[wiki/linear-b-names/unanalyzed/names/q/qe_ri_ta\|qe-ri-ta]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |
 | [[wiki/linear-b-names/unanalyzed/names/q/qe_ro_a_ta_qe\|qe-ro-a-ta-qe]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology |  |
 | [[wiki/linear-b-names/mycenaean-greek/names/qe_ta_ra_je_u\|qe-ta-ra-je-u]] | τετρα, Πετρόδιων, Τετράπολις | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
@@ -799,8 +937,9 @@ The remaining 922 unanalyzed personal names are browsable alphabetically under [
 | [[wiki/linear-b-names/mycenaean-greek/names/ra_ke_da_mi_ni_jo\|ra-ke-da-mi-ni-jo]] | Λακεδαίμων | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | TH |
 | [[wiki/linear-b-names/mycenaean-greek/names/ra_ke_da_no\|ra-ke-da-no]] | Λακεδαίμων, Λάκων, άνω | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | MY |
 | [[wiki/linear-b-names/unanalyzed/names/r/ra_ke_re_we\|ra-ke-re-we]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
-| [[wiki/linear-b-names/unanalyzed/names/r/ra_ma_jo\|ra-ma-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
-| [[wiki/linear-b-names/unanalyzed/names/r/ra_ma_o\|ra-ma-o]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
+| [[wiki/linear-b-names/unanalyzed/names/r/ra_ke_u\|ra-ke-u]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |
+| [[wiki/linear-b-names/semitic/names/ra_ma_jo\|ra-ma-jo]] | Ramaios (Ramaya + Greek -os) | [[wiki/linear-b-names/semitic/_index\|Semitic]] | No Greek etymology | PY |
+| [[wiki/linear-b-names/semitic/names/ra_ma_o\|ra-ma-o]] | Ramaya + Greek -os, as ra-ma-jo | [[wiki/linear-b-names/semitic/_index\|Semitic]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/ra_mi_jo\|ra-mi-jo]] | Λάμος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | TH |
 | [[wiki/linear-b-names/mycenaean-greek/names/ra_mi_ni_ja\|ra-mi-ni-ja]] | Lāmniai (women of Lemnos, Λῆμνος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/ra_mi_ni_jo\|ra-mi-ni-jo]] | Λάμνιος, Λήμνος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
@@ -811,6 +950,7 @@ The remaining 922 unanalyzed personal names are browsable alphabetically under [
 | [[wiki/linear-b-names/mycenaean-greek/names/ra_pa_sa_ko\|ra-pa-sa-ko]] | Λάμψακος, Λάμφα, χος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/r/ra_pe_do\|ra-pe-do]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/unanalyzed/names/r/ra_qa_ra\|ra-qa-ra]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/unanalyzed/names/r/ra_su_ro\|ra-su-ro]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |
 | [[wiki/linear-b-names/unanalyzed/names/r/ra_te_me\|ra-te-me]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/r/ra_tu_ko\|ra-tu-ko]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | IK |
 | [[wiki/linear-b-names/unanalyzed/names/r/ra_u_ta\|ra-u-ta]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
@@ -850,6 +990,7 @@ The remaining 922 unanalyzed personal names are browsable alphabetically under [
 | [[wiki/linear-b-names/anatolian/names/ru_ki_jo\|ru-ki-jo]] | Lukios (~ Hittite Lukka, southwestern Anatolia) | [[wiki/linear-b-names/anatolian/_index\|Anatolian]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/ru_ko\|ru-ko]] | Λύγκος, Λύκος, Λύκων | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/ru_ko_u_ro\|ru-ko-u-ro]] | Λυκοῦρος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
+| [[wiki/linear-b-names/semitic/names/ru_ma_no\|ru-ma-no]] | Rumanos (Rumān + Greek -os) | [[wiki/linear-b-names/semitic/_index\|Semitic]] | Footnote only | KN |
 | [[wiki/linear-b-names/unanalyzed/names/r/ru_na\|ru-na]] | Λυρνετία, Λύρνας | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | KN, PY |
 | [[wiki/linear-b-names/aegean/names/ru_na_mo\|ru-na-mo]] | Knossian Hand 117 Pre-Greek -mo shepherd name in internal triad ru-na / ru-na-so / ru-na-mo (KN Da 1098.B, Da 1277) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Footnote only | KN |
 | [[wiki/linear-b-names/aegean/names/ru_na_so\|ru-na-so]] | Knossian Pre-Greek -σσος shepherd name (internal family ru-na-so / ru-na-mo / ru-na; cf. Knossos LA RU-NA) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Hedged Greek | KN |
@@ -864,17 +1005,18 @@ The remaining 922 unanalyzed personal names are browsable alphabetically under [
 | [[wiki/linear-b-names/unanalyzed/names/s/sa_ke_re_u\|sa-ke-re-u]] | Ζαγρεύς | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/s/sa_ma_da\|sa-ma-da]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/s/sa_ma_ja_so\|sa-ma-ja-so]] | \*Šamaya-s(s)o-s? | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
-| [[wiki/linear-b-names/unanalyzed/names/s/sa_ma_ri_jo\|sa-ma-ri-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/semitic/names/sa_ma_ri_jo\|sa-ma-ri-jo]] | Samarios | [[wiki/linear-b-names/semitic/_index\|Semitic]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/s/sa_ma_ri_wa_ta\|sa-ma-ri-wa-ta]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/s/sa_ma_ru\|sa-ma-ru]] | \*Šamaru? | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
-| [[wiki/linear-b-names/unanalyzed/names/s/sa_ma_ti_ja\|sa-ma-ti-ja]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/semitic/names/sa_ma_ti_ja\|sa-ma-ti-ja]] | Ṣamidi (Linear A SA-MA-TI) + feminine -ja | [[wiki/linear-b-names/semitic/_index\|Semitic]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/s/sa_me\|sa-me]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
-| [[wiki/linear-b-names/unanalyzed/names/s/sa_me_ti_jo\|sa-me-ti-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
-| [[wiki/linear-b-names/unanalyzed/names/s/sa_me_u\|sa-me-u]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
-| [[wiki/linear-b-names/unanalyzed/names/s/sa_me_we\|sa-me-we]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | TH |
+| [[wiki/linear-b-names/aegean/names/sa_me_ti_jo\|sa-me-ti-jo]] | Saminthios (\*Σαμίνθιος) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/semitic/names/sa_me_u\|sa-me-u]] | Sameheus (Samehum + Greek -eus) | [[wiki/linear-b-names/semitic/_index\|Semitic]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/semitic/names/sa_me_we\|sa-me-we]] | Sameheus (Samehum + Greek -eus), dative | [[wiki/linear-b-names/semitic/_index\|Semitic]] | No Greek etymology | TH |
 | [[wiki/linear-b-names/unanalyzed/names/s/sa_mi\|sa-mi]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/s/sa_mu\|sa-mu]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/s/sa_na_so\|sa-na-so]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/sa_ni_jo\|sa-ni-jo]] | Sannios or Sanniōn (Σάννιος, Σαννίων) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/s/sa_no\|sa-no]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/s/sa_nu_we\|sa-nu-we]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/unanalyzed/names/s/sa_nu_we_ta\|sa-nu-we-ta]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
@@ -884,6 +1026,7 @@ The remaining 922 unanalyzed personal names are browsable alphabetically under [
 | [[wiki/linear-b-names/aegean/names/sa_sa_jo\|sa-sa-jo]] | Pre-Greek reduplicated personal name (\*Σασαῖος, cf. Σάσανδα and Knossian sa-sa-wo) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Footnote only | KN |
 | [[wiki/linear-b-names/unanalyzed/names/s/sa_star65\|sa-\*65]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN |
 | [[wiki/linear-b-names/aegean/names/sa_ti_qi_to\|sa-ti-qi-to]] | Knossian Pre-Greek feminine -to (/-ō/) personal name on Hand 103's Ap(1) 639B.9 (DAMOS 582, dotted sa-ti-q̣ị-ṭọ) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/sa_u_ri_jo\|sa-u-ri-jo]] | Saurios (\*Σαύριος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/unanalyzed/names/s/sa_za_ro\|sa-za-ro]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/aegean/names/sa_ze_ro\|sa-ze-ro]] | Knossian Hand 117 Pre-Greek shepherd name in triad with sa-zo and sa-za-ro (KN Db 1262+, DAMOS 1161) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/aegean/names/sa_zo\|sa-zo]] | Knossian Pre-Greek -zo personal name (triad sa-zo / sa-za-ro / sa-ze-ro; Lejeune Pre-Greek) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Footnote only | KN |
@@ -893,11 +1036,13 @@ The remaining 922 unanalyzed personal names are browsable alphabetically under [
 | [[wiki/linear-b-names/unanalyzed/names/s/se_we_ri_ko_jo\|se-we-ri-ko-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/unanalyzed/names/s/se_we_ri_wo_wa_zo\|se-we-ri-wo-wa-zo]] | \*swer- or \*swel- in a compound? | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/unanalyzed/names/s/se_wo_to\|se-wo-to]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
-| [[wiki/linear-b-names/unanalyzed/names/s/si_da_jo\|si-da-jo]] | Σίδαλος, Σίδη, Σίδαω | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | KN |
+| [[wiki/linear-b-names/semitic/names/si_da_jo\|si-da-jo]] | Ugaritic s/śdy, Linear A SI-DI-JA Šidiya | [[wiki/linear-b-names/semitic/_index\|Semitic]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/unanalyzed/names/s/si_ja_ma\|si-ja-ma]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/aegean/names/si_ja_ma_to\|si-ja-ma-to]] | Minoan -to theonym or personal name (built on si-ja-ma, cf. si-ja-pu2-ro) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
-| [[wiki/linear-b-names/unanalyzed/names/s/si_ki_to\|si-ki-to]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN |
+| [[wiki/linear-b-names/semitic/names/si_ki_to\|si-ki-to]] | Sikilt- + Greek -os | [[wiki/linear-b-names/semitic/_index\|Semitic]] | Footnote only | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/si_ma\|si-ma]] | Σιμη, Σιμᾶ, οιμός | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/si_ma_ko\|si-ma-ko]] | Simargos (Σίμαργος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
+| [[wiki/linear-b-names/semitic/names/si_mi_do\|si-mi-do]] | Śīmt- + Greek -os | [[wiki/linear-b-names/semitic/_index\|Semitic]] | Footnote only | KN |
 | [[wiki/linear-b-names/aegean/names/si_mi_te_u\|si-mi-te-u]] | Smintheus (Σμινθεύς, Greek -eus derivative of Pre-Greek -ntʰ- loanword σμίνθος 'mouse') | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Unhedged Greek | KN, TH |
 | [[wiki/linear-b-names/mycenaean-greek/names/si_mo\|si-mo]] | Σίμος, Σίμων, σίμος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
 | [[wiki/linear-b-names/unanalyzed/names/s/si_mu_ta\|si-mu-ta]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
@@ -907,15 +1052,16 @@ The remaining 922 unanalyzed personal names are browsable alphabetically under [
 | [[wiki/linear-b-names/unanalyzed/names/s/si_nu_ke\|si-nu-ke]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/s/si_nu_mo_ro\|si-nu-mo-ro]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology |  |
 | [[wiki/linear-b-names/unanalyzed/names/s/si_pa_ta_do\|si-pa-ta-do]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
-| [[wiki/linear-b-names/unanalyzed/names/s/si_pa_ta_no\|si-pa-ta-no]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
+| [[wiki/linear-b-names/semitic/names/si_pa_ta_no\|si-pa-ta-no]] | Sibatanos (Sibatan- + Greek -os) | [[wiki/linear-b-names/semitic/_index\|Semitic]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/unanalyzed/names/s/si_pu2\|si-pu2]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/s/si_qa\|si-qa]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/s/si_ra_ko\|si-ra-ko]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/si_ra_no\|si-ra-no]] | Σιλᾱνός (cf. Σιληνός; KN V(3) 466.1) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/unanalyzed/names/s/si_ra_pe_te_so\|si-ra-pe-te-so]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/s/si_ra_ta\|si-ra-ta]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
-| [[wiki/linear-b-names/unanalyzed/names/s/si_ri_pi_jo\|si-ri-pi-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
-| [[wiki/linear-b-names/unanalyzed/names/s/si_ta_ro\|si-ta-ro]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/hurrian/names/si_ri_jo\|si-ri-jo]] | Širiya + Greek -os | [[wiki/linear-b-names/hurrian/_index\|Hurrian]] | Hedged Greek | PY |
+| [[wiki/linear-b-names/semitic/names/si_ri_pi_jo\|si-ri-pi-jo]] | Siribios (Širib- + Greek -ios) | [[wiki/linear-b-names/semitic/_index\|Semitic]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/semitic/names/si_ta_ro\|si-ta-ro]] | Siddār- + Greek -os | [[wiki/linear-b-names/semitic/_index\|Semitic]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/aegean/names/si_za\|si-za]] | Knossian Pre-Greek -za personal name listed directly alongside ri-zo, di-zo, and sa-zo on KN As(3) 1520A.6 (DAMOS 1356) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/s/so_u_ro\|so-u-ro]] | Σούρος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/aegean/names/star18_to_no\|\*18-to-no]] | Knossos-only woman's personal name containing Knossos-exclusive undeciphered sign \*18 (KN Ap(1) 639B.4, DAMOS 582) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
@@ -937,15 +1083,16 @@ The remaining 922 unanalyzed personal names are browsable alphabetically under [
 | [[wiki/linear-b-names/unanalyzed/names/star/star63_u_ro\|\*63-u-ro]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | TH |
 | [[wiki/linear-b-names/unanalyzed/names/star/star82_de\|\*82-de]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |
 | [[wiki/linear-b-names/aegean/names/su_ja_to\|su-ja-to]] | Knossian Pre-Greek -to personal name (KN M 719.2, DAMOS 655, Hand 140; cf. Cretan Συία) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
-| [[wiki/linear-b-names/unanalyzed/names/s/su_ke_re\|su-ke-re]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/hurrian/names/su_ke_re\|su-ke-re]] | Šukre | [[wiki/linear-b-names/hurrian/_index\|Hurrian]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/aegean/names/su_ki_ri_to\|su-ki-ri-to]] | Minoan -to MN related to Cretan toponym su-ki-ri-ta / LA SU-KI-RI-TA | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Unhedged Greek | KN |
 | [[wiki/linear-b-names/unanalyzed/names/s/su_ko\|su-ko]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN, PY |
 | [[wiki/linear-b-names/unanalyzed/names/s/su_ko_ne\|su-ko-ne]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
-| [[wiki/linear-b-names/unanalyzed/names/s/su_ma_no\|su-ma-no]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/semitic/names/su_ma_no\|su-ma-no]] | Sumanos (Šumān- + Greek -os) | [[wiki/linear-b-names/semitic/_index\|Semitic]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/s/su_me_ra_we_jo\|su-me-ra-we-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | TH |
 | [[wiki/linear-b-names/unanalyzed/names/s/su_mo_no_qe\|su-mo-no-qe]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/aegean/names/su_po\|su-po]] | Knossian Hand 117 shepherd name forming a three-link Cretan -u → -o chain: Linear A SU-PU₂ → Knossos u-stem gen. su-pu-wo → thematized su-po (Melena 2014:121 n. 164) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
-| [[wiki/linear-b-names/unanalyzed/names/s/su_ri_jo\|su-ri-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/semitic/names/su_ri_jo\|su-ri-jo]] | Surios (Ṣūriya + Greek -os) | [[wiki/linear-b-names/semitic/_index\|Semitic]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/su_ro_no\|su-ro-no]] | Surōn (\*Σύρων), genitive Surōnos | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | TH |
 | [[wiki/linear-b-names/unanalyzed/names/s/su_ru_so\|su-ru-so]] | \*Ṣurru-s(s)o-s? | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/s/su_se\|su-se]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/s/su_ta_no\|su-ta-no]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
@@ -954,11 +1101,15 @@ The remaining 922 unanalyzed personal names are browsable alphabetically under [
 | [[wiki/linear-b-names/unanalyzed/names/t/ta_i_po\|ta-i-po]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/t/ta_ja_no\|ta-ja-no]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/aegean/names/ta_mi_de_so\|ta-mi-de-so]] | Knossian Pre-Greek -so shepherd name (parallel ta-de-so, ta-di-\*22-so, ta-\*22-de-so) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/ta_mi_je_u\|ta-mi-je-u]] | Tamieus (\*Ταμιεύς) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/t/ta_mi_te_mo\|ta-mi-te-mo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/t/ta_na_po_so\|ta-na-po-so]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/aegean/names/ta_na_to\|ta-na-to]] | Minoan personal name thematized in -o (Linear A TA-NA-TI / TA-NA-TE; cf. broken LB \]ta-na-ti) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/ta_na_wo\|ta-na-wo]] | Τάναρος, ταναός, τανυ | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/ta_ni_ko\|ta-ni-ko]] | Tainiskos (\*Ταινίσκος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/t/ta_pa_da_no\|ta-pa-da-no]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/ta_pa_no\|ta-pa-no]] | Thalpānōr (\*Θαλπάνωρ) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Footnote only | KN |
+| [[wiki/linear-b-names/semitic/names/ta_pe_ro\|ta-pe-ro]] | Ṭāb-bēl- + Greek -os | [[wiki/linear-b-names/semitic/_index\|Semitic]] | Footnote only | KN |
 | [[wiki/linear-b-names/unanalyzed/names/t/ta_qa_ra_te\|ta-qa-ra-te]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/t/ta_ra\|ta-ra]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN |
 | [[wiki/linear-b-names/unanalyzed/names/t/ta_ra2_to\|ta-ra2-to]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
@@ -966,14 +1117,15 @@ The remaining 922 unanalyzed personal names are browsable alphabetically under [
 | [[wiki/linear-b-names/mycenaean-greek/names/ta_ra_ma_ta_o\|ta-ra-ma-ta-o]] |  | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/aegean/names/ta_ra_me_to\|ta-ra-me-to]] | Knossian Room of the Chariot Tablets Pre-Greek -to personal name (KN Ce 59.2a, DAMOS 56, Hand 124-C) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/ta_ra_mi_ka\|ta-ra-mi-ka]] | Θαλάμαι, Θαλαμικά, Θαλαμωκά | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
-| [[wiki/linear-b-names/unanalyzed/names/t/ta_ra_to\|ta-ra-to]] | Στράτων, Στράτον | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/ta_ra_to\|ta-ra-to]] | Stratōn (Στράτων) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/t/ta_ra_to_no\|ta-ra-to-no]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/ta_re_u\|ta-re-u]] | Θαλῆς, Θαλεύς, Θαλής | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
-| [[wiki/linear-b-names/unanalyzed/names/t/ta_si_ko_no\|ta-si-ko-no]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/ta_si_ko_no\|ta-si-ko-no]] | Stāsigonos (\*Στᾱσίγονος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/t/ta_so\|ta-so]] | Στάσων | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/aegean/names/ta_star22_de_so\|ta-\*22-de-so]] | West Cretan stirrup-jar personal name with Linear A AB22 and -so pairing with ta-de-so (TH Z 871, 876, KH Z 39) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | TH |
 | [[wiki/linear-b-names/aegean/names/ta_star49_ro\|ta-\*49-ro]] | Knossian shepherd personal name containing Linear A–inherited AB49 (KN Da 1588.B, DAMOS 1404, Hand 117) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/ta_ta_ke_u\|ta-ta-ke-u]] | σταρτος, στρατός, Σταμαγιούς | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/ta_ta_ro\|ta-ta-ro]] | Tantalos (Τάνταλος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | KN, PY |
 | [[wiki/linear-b-names/aegean/names/ta_ta_ta\|ta-ta-ta]] | Minoan triplicated/reduplicated personal name (cf. Linear A TA-TA on KH 7a.3) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/t/ta_to\|ta-to]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | PY |
 | [[wiki/linear-b-names/unanalyzed/names/t/ta_to_qe\|ta-to-qe]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
@@ -981,12 +1133,13 @@ The remaining 922 unanalyzed personal names are browsable alphabetically under [
 | [[wiki/linear-b-names/unanalyzed/names/t/ta_u_po_no\|ta-u-po-no]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/ta_u_ro\|ta-u-ro]] | Ταῦρος, Ταύρος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
 | [[wiki/linear-b-names/aegean/names/ta_wa_ko_to\|ta-wa-ko-to]] | Knossian Pre-Greek -ko-to personal name (KN Od(2) 715.b, DAMOS 651, Hand 103; cf. di-ko-to, i-ra-ko-to) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/ta_we_si_jo\|ta-we-si-jo]] | Thawesios (\*Θαϝέσιος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/unanalyzed/names/t/ta_za_ro\|ta-za-ro]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/t/ta_zo_te_ja\|ta-zo-te-ja]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/te_de_ne_o\|te-de-ne-o]] | Θεσ, δήνης, δήνεα | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | TH |
 | [[wiki/linear-b-names/unanalyzed/names/t/te_do_ne_ja\|te-do-ne-ja]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/te_i_ja\|te-i-ja]] | θεῖος, θεός, θεία | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN, PY |
-| [[wiki/linear-b-names/unanalyzed/names/t/te_ja_ro\|te-ja-ro]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/semitic/names/te_ja_ro\|te-ja-ro]] | Teyar + Greek -os | [[wiki/linear-b-names/semitic/_index\|Semitic]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/t/te_jo\|te-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/aegean/names/te_ki_ri_ne_to\|te-ki-ri-ne-to]] | Knossian Pre-Greek -ne-to personal name with te- prefix pairing directly with ki-ri-ne-to (KN Dq(4) 686.b, DAMOS 623) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/t/te_me_u\|te-me-u]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
@@ -1006,8 +1159,11 @@ The remaining 922 unanalyzed personal names are browsable alphabetically under [
 | [[wiki/linear-b-names/unanalyzed/names/t/te_ru_sa\|te-ru-sa]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN, TH |
 | [[wiki/linear-b-names/unanalyzed/names/t/te_ru_wo_te\|te-ru-wo-te]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/te_se_u\|te-se-u]] | Θησεύς, Θησι, τίθημι | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
+| [[wiki/linear-b-names/semitic/names/te_te_u\|te-te-u]] | Tette | [[wiki/linear-b-names/semitic/_index\|Semitic]] | Footnote only | KN |
 | [[wiki/linear-b-names/unanalyzed/names/t/te_wa\|te-wa]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN, PY |
+| [[wiki/linear-b-names/unanalyzed/names/t/te_wa_jo\|te-wa-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN, PY |
 | [[wiki/linear-b-names/unanalyzed/names/t/te_wa_ko_no\|te-wa-ko-no]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
+| [[wiki/linear-b-names/hurrian/names/te_wa_ro\|te-wa-ro]] | Tiwar + Greek -os | [[wiki/linear-b-names/hurrian/_index\|Hurrian]] | Footnote only |  |
 | [[wiki/linear-b-names/unanalyzed/names/t/te_wo\|te-wo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/t/ti_ja\|ti-ja]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN, VOL |
 | [[wiki/linear-b-names/unanalyzed/names/t/ti_ko_ro\|ti-ko-ro]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN, PY |
@@ -1017,12 +1173,17 @@ The remaining 922 unanalyzed personal names are browsable alphabetically under [
 | [[wiki/linear-b-names/unanalyzed/names/t/ti_nwa_si_jo\|ti-nwa-si-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/ti_qa_jo\|ti-qa-jo]] | Θίσβη, Θιγάτος, Θίοβη | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY, KN |
 | [[wiki/linear-b-names/unanalyzed/names/t/ti_re_wo\|ti-re-wo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
+| [[wiki/linear-b-names/unanalyzed/names/t/ti_ri_da_ro\|ti-ri-da-ro]] | Τρίδαρος, Τρίδαλος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/ti_ri_jo\|ti-ri-jo]] | Triōn (Τρίων) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/t/ti_ri_jo_ko_so\|ti-ri-jo-ko-so]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN |
 | [[wiki/linear-b-names/unanalyzed/names/t/ti_tu_so\|ti-tu-so]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | MY |
 | [[wiki/linear-b-names/unanalyzed/names/t/ti_wa_ti_ja\|ti-wa-ti-ja]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/to_ke_u\|to-ke-u]] | Stoikheus (Στοιχεύς) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/to_ko_so_ta\|to-ko-so-ta]] | τοξότης | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
 | [[wiki/linear-b-names/unanalyzed/names/t/to_pe_si\|to-pe-si]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/t/to_qi_da_so\|to-qi-da-so]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
+| [[wiki/linear-b-names/unanalyzed/names/t/to_ri_jo\|to-ri-jo]] | Θωρίος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/to_ro_ja\|to-ro-ja]] | Trōiā (\*Τρωΐα) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/t/to_ro_wi_ka\|to-ro-wi-ka]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/anatolian/names/to_ro_wo\|to-ro-wo]] | Trōwos (Τρωός &lt; Hittite Taruisa → Homeric Τροίη) | [[wiki/linear-b-names/anatolian/_index\|Anatolian]] | No Greek etymology | PY, KN, TH |
 | [[wiki/linear-b-names/unanalyzed/names/t/to_ru_ko_ro\|to-ru-ko-ro]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
@@ -1036,17 +1197,24 @@ The remaining 922 unanalyzed personal names are browsable alphabetically under [
 | [[wiki/linear-b-names/unanalyzed/names/t/to_wo\|to-wo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/t/to_ze_u\|to-ze-u]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology |  |
 | [[wiki/linear-b-names/aegean/names/tu_da_ra\|tu-da-ra]] | Knossian Pre-Greek -dar- personal name (cf. tu-ma-da-ro, tu-\*56-da-ro, epic \*Τυνδάρᾱς) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Hedged Greek | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/tu_ka_na\|tu-ka-na]] | Stugna (\*Στύγνα) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Footnote only | KN |
 | [[wiki/linear-b-names/aegean/names/tu_ka_to\|tu-ka-to]] | Knossian Pre-Greek feminine -to (/-ō/) personal name completing the four-member Hand 103 cohort with a-nu-wa-to, o-sa-po-to, and sa-ti-qi-to (KN Ap(1) 639B.8) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/tu_ke_ne_u\|tu-ke-ne-u]] | Stugneus (\*Στυγνεύς) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/aegean/names/tu_ma_da_ro\|tu-ma-da-ro]] | Knossian Pre-Greek -da-ro shepherd name pairing with tu-\*56-da-ro and tu-da-ra (KN Db 1368.B, DAMOS 1255, Hand 117) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/tu_ma_i_ta\|tu-ma-i-ta]] | Θυμαίτης, Θυμαιτάδαι, Θυμαϊτάς | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | KN |
 | [[wiki/linear-b-names/unanalyzed/names/t/tu_me_ne_wo\|tu-me-ne-wo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | MY |
+| [[wiki/linear-b-names/hurrian/names/tu_ni_jo\|tu-ni-jo]] | Tuniya + Greek -os | [[wiki/linear-b-names/hurrian/_index\|Hurrian]] | Hedged Greek | PY, KN |
 | [[wiki/linear-b-names/aegean/names/tu_qa_ni_ja_so\|tu-qa-ni-ja-so]] | Knossian Pre-Greek -σσος name/toponym | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Unhedged Greek | KN |
-| [[wiki/linear-b-names/unanalyzed/names/t/tu_ri_jo\|tu-ri-jo]] | Τύριος, Θυρίων | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/tu_ri_ja_jo\|tu-ri-ja-jo]] | Thuriaios (Θυριαῖος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
+| [[wiki/linear-b-names/semitic/names/tu_ri_jo\|tu-ri-jo]] | Turios (Τύριος, from Semitic Ṣūr 'Tyre') | [[wiki/linear-b-names/semitic/_index\|Semitic]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/tu_ri_si_jo_jo\|tu-ri-si-jo-jo]] | Τυλίσιος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/tu_ri_ta\|tu-ri-ta]] | Turitās (Τυρίτας) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/tu_ru_we_u\|tu-ru-we-u]] | Θρύον, Θρυ, εός | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/tu_si_je_u\|tu-si-je-u]] | Thusieus (\*Θυσιεύς) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/aegean/names/tu_star49_mi\|tu-\*49-mi]] | Knossian woman's personal name combining Linear A AB49 with the Cretan -mi series (KN Ap(1) 639B.7, DAMOS 582) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/aegean/names/tu_star56_da_ro\|tu-\*56-da-ro]] | Knossian Pre-Greek -da-ro shepherd name with AB56 pairing directly with tu-ma-da-ro and tu-da-ra (KN Dc 1370.b, DAMOS 1257) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/t/tu_ti\|tu-ti]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/tu_ti_je_u\|tu-ti-je-u]] | Thutieus (\*Θυτιεύς) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/t/tu_to\|tu-to]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/tu_we_ta\|tu-we-ta]] | Θυέστης | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/t/tu_zo\|tu-zo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
@@ -1055,12 +1223,16 @@ The remaining 922 unanalyzed personal names are browsable alphabetically under [
 | [[wiki/linear-b-names/unanalyzed/names/u/u_jo_na\|u-jo-na]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/u/u_pa_ra\|u-pa-ra]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/u_po_di_jo_no\|u-po-di-jo-no]] | Ὑποδίων | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
+| [[wiki/linear-b-names/mycenaean-greek/names/u_ra_jo\|u-ra-jo]] | Hulaios (Ὑλαῖος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/u_re_u\|u-re-u]] | ὕλη, Ὑλη, Υλεύς | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/u/u_so\|u-so]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KH |
 | [[wiki/linear-b-names/unanalyzed/names/u/u_star56\|u-\*56]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/u/u_su\|u-su]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/semitic/names/u_ta_jo\|u-ta-jo]] | ʿUtay | [[wiki/linear-b-names/semitic/_index\|Semitic]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/aegean/names/u_ta_no\|u-ta-no]] | Central Cretan Pre-Greek toponym (Wilson Group III; parent of the ethnic u-ta-ni-jo) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | Hedged Greek | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/u_wa_mi_ja\|u-wa-mi-ja]] | Υάμεια, Υαμία, Υλάμεια | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
+| [[wiki/linear-b-names/unanalyzed/names/u/u_wa_si_jo\|u-wa-si-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/u_wa_ta\|u-wa-ta]] | Huātās (\*Ὑάτας) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | KN, PY |
 | [[wiki/linear-b-names/unanalyzed/names/w/wa_a2_ta\|wa-a2-ta]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | MY |
 | [[wiki/linear-b-names/unanalyzed/names/w/wa_da_ko\|wa-da-ko]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/wa_do_me_no\|wa-do-me-no]] | ἥδομαι, ῥάδομαι, ράδομενος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
@@ -1076,6 +1248,7 @@ The remaining 922 unanalyzed personal names are browsable alphabetically under [
 | [[wiki/linear-b-names/mycenaean-greek/names/wa_na_si_ja_ke\|wa-na-si-ja-ke]] | ρανασού, άγης, ραναξ | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/wa_na_ta_jo\|wa-na-ta-jo]] | Ἀρναῖος, μάνυσοις, Αρνάοις | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY, KN |
 | [[wiki/linear-b-names/unanalyzed/names/w/wa_pa_no\|wa-pa-no]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
+| [[wiki/linear-b-names/unanalyzed/names/w/wa_pa_ro_jo\|wa-pa-ro-jo]] | ἀπαλός | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/w/wa_po\|wa-po]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/w/wa_ra_ki_no\|wa-ra-ki-no]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/unanalyzed/names/w/wa_ra_ko_no\|wa-ra-ko-no]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
@@ -1084,6 +1257,7 @@ The remaining 922 unanalyzed personal names are browsable alphabetically under [
 | [[wiki/linear-b-names/unanalyzed/names/w/wa_ra_ti\|wa-ra-ti]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/w/wa_ra_wo_no\|wa-ra-wo-no]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology |  |
 | [[wiki/linear-b-names/unanalyzed/names/w/wa_ru_wo_qo\|wa-ru-wo-qo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/unanalyzed/names/w/wa_si_ro\|wa-si-ro]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | Footnote only | KN |
 | [[wiki/linear-b-names/aegean/names/wa_star86_re\|wa-\*86-re]] | Knossian shepherd personal name containing Linear A–inherited undeciphered sign AB86 (KN Dc 1117.B, DAMOS 1024, Hand 117) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/wa_ti_jo\|wa-ti-jo]] | Greek masculine -ios ethnic (used as a personal name) derived from West Cretan Pre-Greek toponym wa-to (KH Ar 4.1, DAMOS 5669) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | No Greek etymology | KH |
 | [[wiki/linear-b-names/mycenaean-greek/names/wa_tu_o\|wa-tu-o]] | Greek masculine personal name \*Wastuōn (\*Ϝαστύων), hypocoristic of Mycenaean wa-tu-o-ko (Wastuokhos) built on wa-tu (ἄστυ 'town') | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | No Greek etymology | PY |
@@ -1136,6 +1310,7 @@ The remaining 922 unanalyzed personal names are browsable alphabetically under [
 | [[wiki/linear-b-names/mycenaean-greek/names/wo_ne_wa\|wo-ne-wa]] | Mycenaean Greek masculine personal name \*Woinēwās (\*Ϝοινήϝας / Οἰνέας, paired with Οἰνεύς from οἶνος 'wine') | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/unanalyzed/names/w/wo_ne_wa_ta\|wo-ne-wa-ta]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KH |
 | [[wiki/linear-b-names/unanalyzed/names/w/wo_ra_ke_re\|wo-ra-ke-re]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/mycenaean-greek/names/wo_ro_ko_jo\|wo-ro-ko-jo]] | Wroikos (Ῥοῖκος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Hedged Greek | PY |
 | [[wiki/linear-b-names/unanalyzed/names/w/wo_ro_qo_ta\|wo-ro-qo-ta]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/unanalyzed/names/w/wo_ro_to\|wo-ro-to]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/w/wo_ro_to_qo\|wo-ro-to-qo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
@@ -1147,7 +1322,7 @@ The remaining 922 unanalyzed personal names are browsable alphabetically under [
 | [[wiki/linear-b-names/unanalyzed/names/w/wo_wa_ro\|wo-wa-ro]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/wo_wi_ja_ta\|wo-wi-ja-ta]] | οὔρης, ρορρῶτα, ρόρρια | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY |
 | [[wiki/linear-b-names/mycenaean-greek/names/wo_wo\|wo-wo]] | ὅρος, οὖρος, ὄρρος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Unhedged Greek | PY, KN |
-| [[wiki/linear-b-names/unanalyzed/names/z/za_ki_ri_jo\|za-ki-ri-jo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
+| [[wiki/linear-b-names/semitic/names/za_ki_ri_jo\|za-ki-ri-jo]] | Zakirios (Zakir- + Greek -ios) | [[wiki/linear-b-names/semitic/_index\|Semitic]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/mycenaean-greek/names/za_ku_si_jo\|za-ku-si-jo]] | \*Dzakunsios (Greek assibilated ethnic of Zakynthos, Ζάκυνθος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | Footnote only | MY, PY |
 | [[wiki/linear-b-names/unanalyzed/names/z/za_mi_so\|za-mi-so]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |
 | [[wiki/linear-b-names/unanalyzed/names/z/ze_me_qe\|ze-me-qe]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | No Greek etymology | KN |

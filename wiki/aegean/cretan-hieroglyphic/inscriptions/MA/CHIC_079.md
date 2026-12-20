@@ -47,7 +47,23 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_068|CH_068]] (feathered double-stem / parallel fronded vertical), [[wiki/aegean/cretan-hieroglyphic/signs/CH_077|CH_077]] (pomegranate (paired dotted/seeded lobes / twin hanging fruits)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_015|CH_015]] (calf / horned animal head in frontal-profile view).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_068|CH_068]] (two parallel branches), [[wiki/aegean/cretan-hieroglyphic/signs/CH_077|CH_077]] (pomegranate (paired dotted/seeded lobes / twin hanging fruits)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_015|CH_015]] (calf / horned animal head in frontal-profile view).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | a: 068-077-015 &gt;&lt; |
+| Words | I\*-RU-U\* |
+| Gloss | ʾIlḥu (i\*-ru-u\*, personal name) |
+| Notes | The name is the whole text of the medallion, with no numeral. The direction of the group is open. |
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/I_RU_U\|I\*-RU-U\*]] | `068-077-015` | Tier 1 (SPECULATIVE) | ʾIlḥu (personal name) |
 
 ## Apparatus
 

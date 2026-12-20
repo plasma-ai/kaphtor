@@ -58,8 +58,8 @@ updated: 2026-12-16T17:26:12Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: \]X 028-049-041-003 \| \]•-058-031-056 \| beta: \]X \*160 170 X \*176 160 \| gamma: \]• X 016-057-013-074-075\[ \| delta: \]\*160 110\[ \]X \*176 170\[ \| epsilon: X 058-002 22 |
-| Words | U\*-TA\*-NU\*-\[003\], \]•-TU\*-RE-DU, \*160 170, \*176 160, KI-DA\*-RA-\[074\]-\[075\]\[, \*160 110\[, \*176 170\[, TU\*-PU\* 22 |
-| Gloss | u\*-ta\*-nu\*-\[003\] \| \]•-tu\*-re-du ‖ \*160, an amphora, 170 · \*176, an arrow, 160 ‖ ki-da\*-ra-\[074\]-\[075\]\[ ‖ \*160, an amphora, 110\[ · \*176, an arrow, 170\[ ‖ apples (tu\*-pu\*, tuppūḥ) 22 |
+| Words | U\*-TA\*-NU\*-MU\*, \]•-TU\*-RE-DU, \*160 170, \*176 160, KI-DA\*-RA-\[074\]-\[075\]\[, \*160 110\[, \*176 170\[, TU\*-PU\* 22 |
+| Gloss | ʿŪtānum (u\*-ta\*-nu\*-mu\*, a man's name) \| \]•-tu\*-re-du ‖ \*160, an amphora, 170 · \*176, an arrow, 160 ‖ ki-da\*-ra-\[074\]-\[075\]\[ ‖ \*160, an amphora, 110\[ · \*176, an arrow, 170\[ ‖ apples (tu\*-pu\*, tuppūḥ) 22 |
 | Notes | Knossos four-sided bar (HM 1296; CHIC 1996, 105), which CHIC files with the bars for its form although its logograms would place it in Hh (08). Faces γ and δ are read with low confidence and break off at the right; \]•-tu\*-re-du on α is broken at the left. CHIC prints the 002 of tu\*-pu\* on ε, the 013 of γ and the amphora and arrow of β and δ in italics, as doubtful. |
 
 ## Lexicon entries attested
@@ -68,6 +68,7 @@ updated: 2026-12-16T17:26:12Z
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/TU_PU\|TU\*-PU\*]] | `058-002` | Tier 1 (SPECULATIVE) | apples, apple trees (counted 22 on the Knossos bar CHIC_053) |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/TU_RE_DU\|&#93;•-TU\*-RE-DU]] | `•-058-031-056` | Tier 0 (UNASSIGNED) | unassigned group broken at the left, on face α of the Knossos bar CHIC_053 |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/U_TA_NU_MU\|U\*-TA\*-NU\*-MU\*]] | `028-049-041-003` | Tier 1 (SPECULATIVE) | ʿŪtānum (personal name) |
 
 ## Apparatus
 

@@ -47,7 +47,23 @@ updated: 2026-12-11T18:21:04Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_008|CH_008]] (hand), [[wiki/aegean/cretan-hieroglyphic/signs/CH_053|CH_053]] (one-handled spouted jug), [[wiki/aegean/cretan-hieroglyphic/signs/CH_017|CH_017]] (animal head in profile).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_008|CH_008]] (hand), [[wiki/aegean/cretan-hieroglyphic/signs/CH_053|CH_053]] (one-handled spouted jug), [[wiki/aegean/cretan-hieroglyphic/signs/CH_017|CH_017]] (pig's head).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | a: 008-053-017 0 |
+| Words | ḪU\*-SE\*-I\* |
+| Gloss | Ḫušay (ḫu\*-se\*-i\*, personal name, '(My) brother is a gift') |
+| Notes | The signs stand in a ring with no cross to mark the first, and are read here from 017. CHIC prints 008 in italics, as doubtful. |
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/U_SE_I\|ḪU\*-SE\*-I\*]] | `017-053-008` | Tier 1 (SPECULATIVE) | Ḫušay, '(My) brother is a gift' (personal name) |
 
 ## Apparatus
 

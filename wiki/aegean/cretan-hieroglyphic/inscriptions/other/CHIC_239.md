@@ -52,7 +52,7 @@ updated: 2026-12-07T22:45:49Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_RO_SU\|JA-RO\*-SU]] | `038-010-034` | Tier 0 (UNASSIGNED) | unassigned legend of the Praisos prism CHIC_239 |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/SU_WI_JA\|SU-WI\*-JA]] | `034-010-038` | Tier 1 (SPECULATIVE) | Suwiya (personal name) |
 
 ## Apparatus
 

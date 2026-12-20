@@ -36,7 +36,7 @@ updated: 2026-12-13T05:48:48Z
 
 ## Note
 
-PK 1 .2 A-DU-ZA 1, the first name below the ruling, after KA-QA 2 and before TA₂-TA-RE 1, in a list of names at 1 each (GORILA I 281). The name U-DE-ZA Ḥudeṯ 'New Moon' (HT 122), spelled with A for ḥa, as in A-JA ḥayyā, DU for du, and ZA for the final ṯ, its vowel empty. The vowels of the name vary in Semitic too: ḥudṯ, ḥudaṯ, ḥuduṯ (GlOS 1, 232), Ugarit ḫu-da-ši (DULAT 351). On the Petras bar PE Hh 016 the scribe writes the same word in Cretan Hieroglyphic, a₂-du-ṯ, read ḥaduṯ 'new', with its final ṯ in 005, the ancestor of AB 79. Rival: hadas 'myrtle' (K0080), a woman's name as Hebrew Hădassāh (Est 2:7; HALOT 239). One witness.
+PK 1 .2 A-DU-ZA 1, the first name below the ruling, after KA-QA 2 and before TA₂-TA-RE 1, in a list of names at 1 each (GORILA I 281). The name U-DE-ZA Ḥudeṯ 'New Moon' (HT 122), spelled with A for ḥa, as in A-JA ḥayyā, DU for du, and ZA for the final ṯ, its vowel empty. The vowels of the name vary in Semitic too: ḥudṯ, ḥudaṯ, ḥuduṯ (GlOS 1, 232), Ugarit ḫu-da-ši (DULAT 351). Rival: hadas 'myrtle' (K0080), a woman's name as Hebrew Hădassāh (Est 2:7; HALOT 239). One witness.
 
 ## As a name
 

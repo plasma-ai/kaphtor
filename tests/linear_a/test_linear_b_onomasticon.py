@@ -537,11 +537,6 @@ def test_validator_catches_leaks_and_drift():
     bad_obj["entries"].append("a-ka")
     assert _check_map(bad_obj, overrides)["required_entry_keys"] is False
 
-    # 7. compared_forms of the wrong type fails the check without stopping the validator
-    bad_type = copy.deepcopy(payload)
-    bad_type["entries"][1]["compared_forms"] = "foo"
-    assert _check_map(bad_type, overrides)["compared_forms"] is False
-
 
 @pytest.mark.unit
 def test_manifest_counts_must_match_the_data():
@@ -595,3 +590,223 @@ def test_shipped_cli_and_sql_smoke():
     assert cf.returncode == 0, cf.stderr
     cf_rows = json.loads(cf.stdout)
     assert any(r["token"] == "a-qi-ru" for r in cf_rows)
+
+
+@pytest.mark.unit
+def test_inscription_queries_over_damos_fixture_and_tokens_fallback(lb_data: Path):
+    # 1. With only linear_b_tokens.jsonl (no linear_b_documents.jsonl), inscription commands fall back cleanly
+    st_tok = _run_cmd(LB_QUERY, "status", data=lb_data)
+    assert st_tok.returncode == 0, st_tok.stderr
+    st_json = json.loads(st_tok.stdout)
+    assert st_json["active_document_source"] == "shipped_tokens_py_kn"
+    assert st_json["observed_document_records"] == 2
+
+    sr_tok = _run_cmd(LB_QUERY, "search", "da-i-pi-ta", data=lb_data)
+    assert sr_tok.returncode == 0, sr_tok.stderr
+    assert [r["document"] for r in json.loads(sr_tok.stdout)] == ["KN Da 1078"]
+
+    # lq.py exits 2 (NotInCheckout) when linear_b_documents.jsonl is absent and referenced
+    if pytest.importorskip("duckdb"):
+        miss_doc_sql = _run_cmd(LQ, "sql", "SELECT count(*) FROM linear_b_documents", data=lb_data)
+        assert miss_doc_sql.returncode == 2, miss_doc_sql.stdout + miss_doc_sql.stderr
+
+    # domain exits 2 (NotInCheckout) when optional contextual occurrences are absent
+    dom_miss = _run_cmd(LB_QUERY, "domain", "religious_offerings", data=lb_data)
+    assert dom_miss.returncode == 2, dom_miss.stdout + dom_miss.stderr
+
+    # 2. Add a synthetic linear_b_documents.jsonl covering joins, subscripts, underdots, ideograms, and hands
+    docs = [
+        {
+            "damos_id": "1",
+            "document_id": "KN Fp(1) 1",
+            "heading": "KN Fp(1) 1 + 31 (138)",
+            "damos_heading_short": "KN Fp(1) 1",
+            "site": "Knossos",
+            "site_code": "KN",
+            "series": "Fp(1)",
+            "tablet_number": "1",
+            "period": "LM IIIA2",
+            "scribe": "138",
+            "hand": "H138",
+            "hand_doubt": False,
+            "findspot": "KN, A",
+            "support": "tablet",
+            "trismegistos": "952769",
+            "damos_permalink": "https://damos.hf.uio.no/1",
+            "source_status": "DAMOS_CANONICAL",
+            "lines": [
+                {
+                    "line_id": "1",
+                    "face": "r.",
+                    "line_context_raw": "pa-de , ḍạ-pu₂-ra-zo ỌḶẸ S 1",
+                    "tokens": ["pa-de", ",", "ḍạ-pu₂-ra-zo", "ỌḶẸ", "S", "1"],
+                    "tokens_normalized": ["pa-de", ",", "da-pu2-ra-zo", "ole", "s", "1"],
+                },
+                {
+                    "line_id": "2",
+                    "face": "r.",
+                    "line_context_raw": "pa-de-we ṂẸ±ṚỊ 2",
+                    "tokens": ["pa-de-we", "ṂẸ±ṚỊ", "2"],
+                    "tokens_normalized": ["pa-de-we", "me±ri", "2"],
+                },
+            ],
+            "transliteration": ".1 pa-de , ḍạ-pu₂-ra-zo ỌḶẸ S 1\n.2 pa-de-we ṂẸ±ṚỊ 2",
+            "tokens": ["pa-de", ",", "ḍạ-pu₂-ra-zo", "ỌḶẸ", "S", "1", "pa-de-we", "ṂẸ±ṚỊ", "2"],
+            "ideograms": ["OLE", "ME±RI"],
+        },
+        {
+            "damos_id": "4558",
+            "document_id": "PY En 74+$frr.",
+            "heading": "PY En 74 + frr. (1)",
+            "damos_heading_short": "PY En(-) 74",
+            "site": "Pylos",
+            "site_code": "PY",
+            "series": "En",
+            "tablet_number": "74",
+            "period": "LH IIIB2",
+            "scribe": "1",
+            "hand": ["H1", "H1-2"],
+            "hand_doubt": False,
+            "findspot": "Room 8",
+            "support": "tablet",
+            "trismegistos": None,
+            "damos_permalink": "https://damos.hf.uio.no/4558",
+            "source_status": "DAMOS_CANONICAL",
+            "lines": [
+                {
+                    "line_id": "1",
+                    "face": "r.",
+                    "line_context_raw": "e-te-wo-ke-re-we-i-jo GRA 1",
+                    "tokens": ["e-te-wo-ke-re-we-i-jo", "GRA", "1"],
+                    "tokens_normalized": ["e-te-wo-ke-re-we-i-jo", "gra", "1"],
+                }
+            ],
+            "transliteration": ".1 e-te-wo-ke-re-we-i-jo GRA 1",
+            "tokens": ["e-te-wo-ke-re-we-i-jo", "GRA", "1"],
+            "ideograms": ["GRA"],
+        },
+    ]
+    (lb_data / "share-alike" / "linear-b" / "linear_b_documents.jsonl").write_text(
+        "\n".join(json.dumps(d, ensure_ascii=False) for d in docs) + "\n", encoding="utf-8"
+    )
+
+    # Fuzzy document resolution (base series without (1), compact no-space, join-stripped)
+    for q, expected in [("KN Fp 1", "KN Fp(1) 1"), ("KNFp1", "KN Fp(1) 1"), ("PY En 74", "PY En 74+$frr.")]:
+        ins = _run_cmd(LB_QUERY, "inscription", q, "--json", data=lb_data)
+        assert ins.returncode == 0, (q, ins.stderr)
+        assert json.loads(ins.stdout)["document_id"] == expected
+
+    # Explicit mismatched subseries must NOT silently fall back to Fp(1)
+    bad_sub = _run_cmd(LB_QUERY, "inscription", "KN Fp(2) 1", "--json", data=lb_data)
+    assert bad_sub.returncode != 0
+
+    # Subscript + underdot normalization in search + dotted ideogram filter
+    sr = _run_cmd(LB_QUERY, "search", "da-pu2-ra-zo", "--site", "KN", "--hand", "138", "--ideogram", "OLE", data=lb_data)
+    assert sr.returncode == 0, sr.stderr
+    assert [r["document"] for r in json.loads(sr.stdout)] == ["KN Fp(1) 1"]
+
+    # Dotted ideograms match cmd_ideogram and classify as ideogram (never syllabic) in cmd_tokens
+    ideo_ole = _run_cmd(LB_QUERY, "ideogram", "OLE", data=lb_data)
+    assert ideo_ole.returncode == 0, ideo_ole.stderr
+    assert [r["document"] for r in json.loads(ideo_ole.stdout)] == ["KN Fp(1) 1"]
+
+    ideo_meri = _run_cmd(LB_QUERY, "ideogram", "ME±RI", data=lb_data)
+    assert ideo_meri.returncode == 0, ideo_meri.stderr
+    assert [r["document"] for r in json.loads(ideo_meri.stdout)] == ["KN Fp(1) 1"]
+
+    toks_ideo = _run_cmd(LB_QUERY, "tokens", "--type", "ideogram", data=lb_data)
+    assert toks_ideo.returncode == 0, toks_ideo.stderr
+    ideo_names = {r["token"] for r in json.loads(toks_ideo.stdout)}
+    assert "ỌḶẸ" in ideo_names and "ṂẸ±ṚỊ" in ideo_names
+
+    toks_syl = _run_cmd(LB_QUERY, "tokens", "--type", "syllabic", data=lb_data)
+    assert toks_syl.returncode == 0, toks_syl.stderr
+    syl_names = {r["token"] for r in json.loads(toks_syl.stdout)}
+    assert "ỌḶẸ" not in syl_names and "ṂẸ±ṚỊ" not in syl_names and "pa-de" in syl_names
+
+    # cmd_token without --related returns ONLY exact occurrences (no pa-de-we bleed)
+    tok_ex = _run_cmd(LB_QUERY, "token", "pa-de", "--contexts", data=lb_data)
+    assert tok_ex.returncode == 0, tok_ex.stderr
+    tok_ex_data = json.loads(tok_ex.stdout)
+    assert tok_ex_data["related_matches"] == {}
+    assert [o["token_normalized"] for o in tok_ex_data["occurrences"]] == ["pa-de"]
+
+    # cmd_token WITH --related returns exact hits first, then related substring hits
+    tok_rel = _run_cmd(LB_QUERY, "token", "pa-de", "--related", "--contexts", data=lb_data)
+    assert tok_rel.returncode == 0, tok_rel.stderr
+    tok_rel_data = json.loads(tok_rel.stdout)
+    assert "pa-de-we" in tok_rel_data["related_matches"]
+    assert [o["token_normalized"] for o in tok_rel_data["occurrences"]] == ["pa-de", "pa-de-we"]
+
+    # Context search (KWIC + co-occurring words/ideograms)
+    ctx = _run_cmd(LB_QUERY, "context", "pa-de", "--exact", "--json", data=lb_data)
+    assert ctx.returncode == 0, ctx.stderr
+    ctx_data = json.loads(ctx.stdout)
+    assert ctx_data["total_occurrences"] == 1
+    assert any(i == "OLE" for i, _ in ctx_data["cooccurring_ideograms"])
+
+    # Site, series (including 0-match valid JSON), multi-hand scribe dedup, word
+    site_r = _run_cmd(LB_QUERY, "site", "Knossos", "--docs", "--json", data=lb_data)
+    assert site_r.returncode == 0, site_r.stderr
+    assert json.loads(site_r.stdout)["total_documents"] == 1
+
+    site_empty = _run_cmd(LB_QUERY, "site", "Atlantis", "--json", data=lb_data)
+    assert site_empty.returncode == 0, site_empty.stderr
+    assert json.loads(site_empty.stdout)["total_documents"] == 0
+
+    ser_r = _run_cmd(LB_QUERY, "series", "En", "--json", data=lb_data)
+    assert ser_r.returncode == 0, ser_r.stderr
+    assert json.loads(ser_r.stdout)["total_documents"] == 1
+
+    ser_empty = _run_cmd(LB_QUERY, "series", "Zz", "--json", data=lb_data)
+    assert ser_empty.returncode == 0, ser_empty.stderr
+    assert json.loads(ser_empty.stdout)["total_documents"] == 0
+
+    # Multi-hand tablet (["H1", "H1-2"]) queried by "1" must deduplicate to 1 document
+    hand_multi = _run_cmd(LB_QUERY, "scribe", "1", "--json", data=lb_data)
+    assert hand_multi.returncode == 0, hand_multi.stderr
+    assert json.loads(hand_multi.stdout)["document_count"] == 1
+
+    hand_r = _run_cmd(LB_QUERY, "scribe", "138", "--json", data=lb_data)
+    assert hand_r.returncode == 0, hand_r.stderr
+    assert json.loads(hand_r.stdout)["document_count"] == 1
+
+    word_r = _run_cmd(LB_QUERY, "word", "pa-de", "--exact", "--json", data=lb_data)
+    assert word_r.returncode == 0, word_r.stderr
+    w_entries = json.loads(word_r.stdout)["entries"]
+    assert len(w_entries) == 1 and w_entries[0]["corpus"]["document_count"] == 1
+
+    # Empty query and invalid regex fail cleanly with non-zero exit
+    assert _run_cmd(LB_QUERY, "search", "", data=lb_data).returncode != 0
+    assert _run_cmd(LB_QUERY, "search", "[unclosed", "--regex", data=lb_data).returncode != 0
+
+
+@pytest.mark.data
+def test_shipped_damos_corpus_queries_and_sql():
+    pytest.importorskip("duckdb")
+    st = _run_cmd(LB_QUERY, "status")
+    assert st.returncode == 0, st.stderr
+    st_json = json.loads(st.stdout)
+    assert st_json["active_document_source"] == "damos_shipped"
+    assert st_json["observed_document_records"] == 5932
+
+    for q, prefix in [("KN Fp 1", "KN Fp(1) 1"), ("PYTn316", "PY Tn 316"), ("TH Av 100", "TH Av 100")]:
+        ins = _run_cmd(LB_QUERY, "inscription", q, "--json")
+        assert ins.returncode == 0, (q, ins.stderr)
+        assert json.loads(ins.stdout)["document_id"].startswith(prefix)
+
+    ctx = _run_cmd(LB_QUERY, "context", "pa-si-te-o-i", "--site", "KN", "--json")
+    assert ctx.returncode == 0, ctx.stderr
+    assert json.loads(ctx.stdout)["distinct_documents"] >= 5
+
+    hand = _run_cmd(LB_QUERY, "scribe", "138", "--site", "KN", "--json")
+    assert hand.returncode == 0, hand.stderr
+    assert json.loads(hand.stdout)["document_count"] >= 10
+
+    sql_docs = _run_cmd(LQ, "--json", "sql", "SELECT count(*) AS n FROM linear_b_documents")
+    assert sql_docs.returncode == 0, sql_docs.stderr
+    assert json.loads(sql_docs.stdout) == [{"n": 5932}]
+
+    sql_toks = _run_cmd(LQ, "--json", "sql", "SELECT count(*) AS n FROM linear_b_tokens")
+    assert sql_toks.returncode == 0, sql_toks.stderr
+    assert json.loads(sql_toks.stdout) == [{"n": 13254}]

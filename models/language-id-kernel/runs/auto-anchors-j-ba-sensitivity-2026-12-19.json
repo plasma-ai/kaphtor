@@ -1,0 +1,399 @@
+{
+  "mode": "hardened_vessel_unpooled_ba",
+  "cap": 40,
+  "beta": 6.0,
+  "n_perm": 10000,
+  "seed": 20261125,
+  "synset_raw_counts": {
+    "TOTAL": {
+      "akkadian": 19,
+      "hebrew": 2,
+      "greek": 1047,
+      "sumerian": 9,
+      "ba_sem_admin": 11
+    },
+    "DEFICIT": {
+      "akkadian": 5,
+      "hebrew": 1,
+      "greek": 129,
+      "sumerian": 1,
+      "ba_sem_admin": 9
+    },
+    "BOWL": {
+      "akkadian": 19,
+      "hebrew": 11,
+      "greek": 193,
+      "sumerian": 12,
+      "ba_sem_admin": 27
+    },
+    "JAR": {
+      "akkadian": 25,
+      "hebrew": 10,
+      "greek": 248,
+      "sumerian": 33,
+      "ba_sem_admin": 47
+    },
+    "WHEAT": {
+      "akkadian": 33,
+      "hebrew": 13,
+      "greek": 601,
+      "sumerian": 13,
+      "ba_sem_admin": 18
+    },
+    "TRIPOD": {
+      "akkadian": 1,
+      "hebrew": 0,
+      "greek": 21,
+      "sumerian": 1,
+      "ba_sem_admin": 3
+    },
+    "SWORD": {
+      "akkadian": 6,
+      "hebrew": 1,
+      "greek": 80,
+      "sumerian": 4,
+      "ba_sem_admin": 7
+    },
+    "WOOL": {
+      "akkadian": 46,
+      "hebrew": 16,
+      "greek": 350,
+      "sumerian": 40,
+      "ba_sem_admin": 83
+    },
+    "OIL": {
+      "akkadian": 16,
+      "hebrew": 10,
+      "greek": 393,
+      "sumerian": 9,
+      "ba_sem_admin": 19
+    },
+    "WINE": {
+      "akkadian": 3,
+      "hebrew": 14,
+      "greek": 1776,
+      "sumerian": 2,
+      "ba_sem_admin": 3
+    },
+    "VESSEL": {
+      "akkadian": 24,
+      "hebrew": 16,
+      "greek": 317,
+      "sumerian": 24,
+      "ba_sem_admin": 34
+    }
+  },
+  "calibration_linear_b_vessel_ext9": {
+    "n_anchors": 9,
+    "winner": "greek",
+    "runner_up": "ba_sem_admin",
+    "delta_ll": 5.4104,
+    "languages": {
+      "akkadian": {
+        "ll": -41.5467,
+        "null_mean": -43.4334,
+        "null_sd": 1.428,
+        "z_perm": 1.321,
+        "p_perm": 0.09939,
+        "z_perm_common8": 0.355,
+        "p_perm_common8": 0.34357,
+        "n_concept_perms": 10000,
+        "concept_null_mean": -42.2566,
+        "concept_null_sd": 1.109,
+        "z_concept": 0.64,
+        "p_concept": 0.25057
+      },
+      "ba_sem_admin": {
+        "ll": -39.6929,
+        "null_mean": -43.3091,
+        "null_sd": 1.5023,
+        "z_perm": 2.407,
+        "p_perm": 0.0096,
+        "z_perm_common8": 1.671,
+        "p_perm_common8": 0.05259,
+        "n_concept_perms": 10000,
+        "concept_null_mean": -41.6477,
+        "concept_null_sd": 0.9799,
+        "z_concept": 1.995,
+        "p_concept": 0.0234
+      },
+      "hebrew": {
+        "ll": -43.4901,
+        "null_mean": -44.483,
+        "null_sd": 1.6095,
+        "z_perm": 0.617,
+        "p_perm": 0.25017,
+        "z_perm_common8": 0.081,
+        "p_perm_common8": 0.43086,
+        "n_concept_perms": 10000,
+        "concept_null_mean": -43.6043,
+        "concept_null_sd": 1.6034,
+        "z_concept": 0.071,
+        "p_concept": 0.46455
+      },
+      "greek": {
+        "ll": -34.2825,
+        "null_mean": -39.9644,
+        "null_sd": 1.1581,
+        "z_perm": 4.906,
+        "p_perm": 0.0001,
+        "z_perm_common8": 4.864,
+        "p_perm_common8": 0.0001,
+        "n_concept_perms": 10000,
+        "concept_null_mean": -37.6711,
+        "concept_null_sd": 0.8141,
+        "z_concept": 4.162,
+        "p_concept": 0.0002
+      },
+      "sumerian": {
+        "ll": -40.0474,
+        "null_mean": -42.1414,
+        "null_sd": 1.506,
+        "z_perm": 1.39,
+        "p_perm": 0.09259,
+        "z_perm_common8": 0.537,
+        "p_perm_common8": 0.28417,
+        "n_concept_perms": 10000,
+        "concept_null_mean": -42.4896,
+        "concept_null_sd": 1.5471,
+        "z_concept": 1.579,
+        "p_concept": 0.06469
+      }
+    }
+  },
+  "include_ba_semitic": true,
+  "linear_a_vessel_clean_8": {
+    "n_anchors": 8,
+    "winner": "ba_sem_admin",
+    "runner_up": "akkadian",
+    "delta_ll": 0.6514,
+    "languages": {
+      "akkadian": {
+        "ll": -31.0191,
+        "null_mean": -37.0183,
+        "null_sd": 1.6518,
+        "z_perm": 3.632,
+        "p_perm": 0.0004,
+        "z_perm_common8": 2.654,
+        "p_perm_common8": 0.0096,
+        "n_concept_perms": 336,
+        "concept_null_mean": -32.6762,
+        "concept_null_sd": 0.7414,
+        "z_concept": 2.235,
+        "p_concept": 0.0119
+      },
+      "ba_sem_admin": {
+        "ll": -30.3677,
+        "null_mean": -37.4349,
+        "null_sd": 1.7253,
+        "z_perm": 4.096,
+        "p_perm": 0.0001,
+        "z_perm_common8": 3.218,
+        "p_perm_common8": 0.0016,
+        "n_concept_perms": 336,
+        "concept_null_mean": -31.2819,
+        "concept_null_sd": 0.7988,
+        "z_concept": 1.144,
+        "p_concept": 0.13095
+      },
+      "hebrew": {
+        "ll": -34.5875,
+        "null_mean": -39.1338,
+        "null_sd": 1.4818,
+        "z_perm": 3.068,
+        "p_perm": 0.005,
+        "z_perm_common8": 2.092,
+        "p_perm_common8": 0.0322,
+        "n_concept_perms": 336,
+        "concept_null_mean": -33.6281,
+        "concept_null_sd": 1.6,
+        "z_concept": -0.6,
+        "p_concept": 0.74702
+      },
+      "greek": {
+        "ll": -34.4054,
+        "null_mean": -36.6915,
+        "null_sd": 1.0875,
+        "z_perm": 2.102,
+        "p_perm": 0.0229,
+        "z_perm_common8": 0.999,
+        "p_perm_common8": 0.15668,
+        "n_concept_perms": 336,
+        "concept_null_mean": -33.722,
+        "concept_null_sd": 0.388,
+        "z_concept": -1.761,
+        "p_concept": 0.99107
+      },
+      "sumerian": {
+        "ll": -34.4309,
+        "null_mean": -38.1522,
+        "null_sd": 1.282,
+        "z_perm": 2.903,
+        "p_perm": 0.0073,
+        "z_perm_common8": 1.779,
+        "p_perm_common8": 0.05339,
+        "n_concept_perms": 336,
+        "concept_null_mean": -34.2663,
+        "concept_null_sd": 1.4048,
+        "z_concept": -0.117,
+        "p_concept": 0.53869
+      }
+    }
+  },
+  "linear_a_vessel_clean_7": {
+    "n_anchors": 7,
+    "winner": "ba_sem_admin",
+    "runner_up": "akkadian",
+    "delta_ll": 0.5618,
+    "languages": {
+      "akkadian": {
+        "ll": -26.9445,
+        "null_mean": -32.4223,
+        "null_sd": 1.3899,
+        "z_perm": 3.941,
+        "p_perm": 0.0003,
+        "z_perm_common8": 3.011,
+        "p_perm_common8": 0.003,
+        "n_concept_perms": 210,
+        "concept_null_mean": -28.6722,
+        "concept_null_sd": 0.7417,
+        "z_concept": 2.329,
+        "p_concept": 0.01429
+      },
+      "ba_sem_admin": {
+        "ll": -26.3827,
+        "null_mean": -32.7709,
+        "null_sd": 1.4413,
+        "z_perm": 4.432,
+        "p_perm": 0.0001,
+        "z_perm_common8": 3.672,
+        "p_perm_common8": 0.0002,
+        "n_concept_perms": 210,
+        "concept_null_mean": -27.4433,
+        "concept_null_sd": 0.8106,
+        "z_concept": 1.308,
+        "p_concept": 0.1
+      },
+      "hebrew": {
+        "ll": -30.334,
+        "null_mean": -34.3647,
+        "null_sd": 1.3424,
+        "z_perm": 3.003,
+        "p_perm": 0.0045,
+        "z_perm_common8": 1.994,
+        "p_perm_common8": 0.0341,
+        "n_concept_perms": 210,
+        "concept_null_mean": -29.559,
+        "concept_null_sd": 1.6622,
+        "z_concept": -0.466,
+        "p_concept": 0.69524
+      },
+      "greek": {
+        "ll": -30.2399,
+        "null_mean": -32.2035,
+        "null_sd": 0.9601,
+        "z_perm": 2.045,
+        "p_perm": 0.0263,
+        "z_perm_common8": 0.933,
+        "p_perm_common8": 0.16918,
+        "n_concept_perms": 210,
+        "concept_null_mean": -29.4818,
+        "concept_null_sd": 0.3983,
+        "z_concept": -1.903,
+        "p_concept": 1.0
+      },
+      "sumerian": {
+        "ll": -30.6254,
+        "null_mean": -33.4777,
+        "null_sd": 1.1144,
+        "z_perm": 2.56,
+        "p_perm": 0.012,
+        "z_perm_common8": 1.454,
+        "p_perm_common8": 0.08379,
+        "n_concept_perms": 210,
+        "concept_null_mean": -30.2453,
+        "concept_null_sd": 1.3668,
+        "z_concept": -0.278,
+        "p_concept": 0.60476
+      }
+    }
+  },
+  "linear_a_vessel_clean_10": {
+    "n_anchors": 10,
+    "winner": "ba_sem_admin",
+    "runner_up": "akkadian",
+    "delta_ll": 0.7276,
+    "languages": {
+      "akkadian": {
+        "ll": -39.3322,
+        "null_mean": -46.2227,
+        "null_sd": 1.991,
+        "z_perm": 3.461,
+        "p_perm": 0.0004,
+        "z_perm_common8": 2.921,
+        "p_perm_common8": 0.0023,
+        "n_concept_perms": 10000,
+        "concept_null_mean": -41.0962,
+        "concept_null_sd": 0.6702,
+        "z_concept": 2.632,
+        "p_concept": 0.0038
+      },
+      "ba_sem_admin": {
+        "ll": -38.6046,
+        "null_mean": -46.9556,
+        "null_sd": 2.1369,
+        "z_perm": 3.908,
+        "p_perm": 0.0001,
+        "z_perm_common8": 3.387,
+        "p_perm_common8": 0.0002,
+        "n_concept_perms": 10000,
+        "concept_null_mean": -39.4633,
+        "concept_null_sd": 0.8014,
+        "z_concept": 1.072,
+        "p_concept": 0.13429
+      },
+      "hebrew": {
+        "ll": -42.6872,
+        "null_mean": -48.1717,
+        "null_sd": 1.937,
+        "z_perm": 2.831,
+        "p_perm": 0.0041,
+        "z_perm_common8": 2.108,
+        "p_perm_common8": 0.0202,
+        "n_concept_perms": 10000,
+        "concept_null_mean": -41.7728,
+        "concept_null_sd": 1.4953,
+        "z_concept": -0.611,
+        "p_concept": 0.73513
+      },
+      "greek": {
+        "ll": -42.9463,
+        "null_mean": -46.1853,
+        "null_sd": 1.4924,
+        "z_perm": 2.17,
+        "p_perm": 0.0169,
+        "z_perm_common8": 1.345,
+        "p_perm_common8": 0.09319,
+        "n_concept_perms": 10000,
+        "concept_null_mean": -42.1381,
+        "concept_null_sd": 0.3982,
+        "z_concept": -2.029,
+        "p_concept": 0.9881
+      },
+      "sumerian": {
+        "ll": -44.0181,
+        "null_mean": -47.3667,
+        "null_sd": 1.7052,
+        "z_perm": 1.964,
+        "p_perm": 0.0293,
+        "z_perm_common8": 1.161,
+        "p_perm_common8": 0.12539,
+        "n_concept_perms": 10000,
+        "concept_null_mean": -43.2549,
+        "concept_null_sd": 1.3826,
+        "z_concept": -0.552,
+        "p_concept": 0.72343
+      }
+    }
+  }
+}

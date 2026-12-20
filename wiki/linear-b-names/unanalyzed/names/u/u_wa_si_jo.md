@@ -8,7 +8,7 @@ form: "u-wa-si-jo"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "hedged"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
 updated: 2026-12-13T14:34:21Z
@@ -34,6 +34,13 @@ Male personal name (Hedged Greek) · `𐀄𐀷𐀯𐀍`.
 | Greek certainty | Hedged Greek |
 | Consonantal skeleton | `w-s-y` |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_rct\|Knossos Room of the Chariot Tablets]] |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Hurrian context, Nuzi | ū-ar-si-a | speculative | NPN 161 | di Mino | Ūarsiya, a man. With r unwritten before s it gives every sign. |
+| Linear B, Knossos and Pylos | u-wa-ta | candidate | DMic II 394 n. 1 | Vilborg via DMic | Rival: a Greek patronymic, 'son of u-wa-ta'. Ruijgh and Gschnitzer have Huansios. |
 
 ## Attestations (DAMOS)
 

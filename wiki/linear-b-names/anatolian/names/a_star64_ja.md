@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:37Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # a-*64-ja
@@ -31,7 +31,7 @@ updated: 2026-12-17T17:41:37Z
 | Language layer | [[wiki/linear-b-names/anatolian/_index\|Anatolian]] |
 | Standing | Candidate |
 | Greek certainty | No Greek etymology |
-| Consonantal skeleton | `\*64-y` |
+| Consonantal skeleton | `*64-y` |
 | Root or stratum | Anatolian toponym Aššuwa + Greek -iā/-iai |
 | Undeciphered signs | \*64 ([[wiki/linear-b-names/guide/undeciphered_signs\|all undeciphered-sign names]]) |
 

@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # di-ki-nu-wo
@@ -40,7 +40,7 @@ Male personal name (No Greek etymology) · `𐀇𐀑𐀝𐀺`.
 |---|---|---|---|---|---|
 | Linear B, Knossos | di-ki\[ / -nu-wo | control | KN Dv 1502+2017.1 (Hand 117); KN Dv 5775, Xd 7651. DMic I 174 (citing Landau 1958, 42; Palmer Interpr. 413; Ilievski Acta Myc. II 264; Docs.² 540). Killen 2024, 946 | Ilievski and Aura Jorro (DMic I 174) | Intact shepherd's name on KN Dv 1502+2017.1 (di-ki-nu-wo , / ra-ṣụ\[-to?, formerly read ra-ja\[). Ilievski (Acta Myc. II 264) segments a second compound element -nu-wo, while Aura Jorro links the di-ki- opening to Knossian di-ki\[ without a Greek etymology. |
 | Hurrian personal name, Ur III | Tiki-nari | weak | Puzriš-Dagan TRU 157:8 (tig=i-nari). Monti 2017, 188 | di Mino | Shares the initial d/t-k-n consonant sequence and first two vowels, yet carries a distinct second element -nari instead of -nu-wo and predates LM IIIA2 Knossos by roughly seven centuries. |
-| Linear A | DI-KI-SE | weak | HT 87.3, HT 117b.2 (GORILA I) | di Mino | Partial opening overlap in DI-KI- only; Linear A -SE diverges completely from Knossian -nu-wo. |
+| Linear A | DI-KI-SE | weak | HT 87.3, HT 117b.2 (GORILA I) | di Mino | Partial opening overlap in DI-KI- only; Linear A -SE diverges completely from Knossian -nu-wo. Project reading (CANDIDATE, personal_name): Dikise—Dikise, personal name, Hurrian tagiše 'beauty' (di Mino, data/linear-a/onomasticon.json s.v. DI-KI-SE, data/lexicon.json s.v. DI-KI-SE) |
 
 ## Attestations (DAMOS)
 

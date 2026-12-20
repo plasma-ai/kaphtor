@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:36Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # ta-ta-ta
@@ -49,7 +49,7 @@ Zero Greek etymology in DMic II:320 or Killen (2024:1035); stands on recto line 
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Linear A | TA-TA | speculative | KN Ce 152.3, DAMOS 145. DMic II 320. Killen 2024, 1035. KH 7a.3, GORILA III 29. Linear A lexicon and onomasticon s.v. TA-TA | di Mino | KH 7a.3 has I-JA-PA-ME · TA-TA · as a section heading, sharing the reduplicated base without a third ta. Triplicated ta-ta-ta stands on recto line .3 of KN Ce 152 (not v.1, which reads ạ-re-ko-to-re), leaving the final syllable open between a -ta suffix and expressive triplication. |
+| Linear A | TA-TA | speculative | KN Ce 152.3, DAMOS 145. DMic II 320. Killen 2024, 1035. KH 7a.3, GORILA III 29. Linear A lexicon and onomasticon s.v. TA-TA | di Mino | KH 7a.3 has I-JA-PA-ME · TA-TA · as a section heading, sharing the reduplicated base without a third ta. Triplicated ta-ta-ta stands on recto line .3 of KN Ce 152 (not v.1, which reads ạ-re-ko-to-re), leaving the final syllable open between a -ta suffix and expressive triplication. Project reading (SPECULATIVE, personal_name): Tatta—Tatta (Hurrian personal name), stem tatt- (di Mino, data/linear-a/onomasticon.json s.v. TA-TA, data/lexicon.json s.v. TA-TA) |
 | Linear B, Knossos and Pylos | ta-ta-ro | control | KN Ce 152.3, DAMOS 145. KN As(1) 607.2, PY Eb 874.A, Eo 224.7, Ep 301.6, DAMOS 554, 4517, 4564, 4576. DMic II 320. Killen 2024, 1035 | di Mino | Reduplicated ta-ta- recurs with -ro at Knossos and Pylos, commonly identified with Τάνταλος. KN Ce 152.3 records ta-ta-ta beside da-na in line .4, showing an independent third syllable rather than a spelling variant of ta-ta-ro. |
 | Hurrian | ᶠTatta (ta-at-ta) | weak | KN Ce 152.3, DAMOS 145. VHN 301. Monti 2017, 302 (Mari), 325 (Terqa), 335 (Tuttul) | di Mino | Hurrian tatt=a occurs in texts from Mari, Terqa, and Tuttul and matches Linear A TA-TA directly, yet has only two syllables. No third -ta syllable appears in those witnesses. |
 | Anatolian | Tata / Tatta | weak | KN Ce 152.3, DAMOS 145. HKM 25 obv. 2, KBo 30.37 obv. i 7′, KBo 50.67 obv. ii 25′. Hittite Personal Names 0.1 nos. 2573, 2577–2578. LAMAN 4252, 4254 | di Mino | Anatolian Lallnamen Tata and Tatta match the two-syllable base ta-ta- equally well, showing how cross-linguistic nursery reduplication underdetermines the origin of triplicated ta-ta-ta. |

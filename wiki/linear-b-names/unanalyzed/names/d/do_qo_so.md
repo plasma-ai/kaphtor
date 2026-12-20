@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["MY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # do-qo-so
@@ -41,8 +41,8 @@ Male personal name (No Greek etymology) · `𐀈𐀦𐀰`.
 | Linear B, Pylos | do-qo-no | candidate | MY Au 609.3, DAMOS 5563. DMic I 190. PY Cn 131.12, DAMOS 4376. Nakassis 2013, 235 no. 179 | di Mino | The Pylian flock account has pa-ro do-qo-no. Compare do-qo-so VIR 1 at Mycenae. The shared sequence crosses sites and cases. |
 | Linear B, Pylos | do-qo-ro | candidate | MY Au 609.3, DAMOS 5563. DMic I 190. PY An 654.13, DAMOS 4353. Nakassis 2013, 235 no. 180 | di Mino | A third name in do-qo-. The series supports a shared base without identifying its language. |
 | Ugaritic | dg | control | MY Au 609.3, DAMOS 5563. DMic I 190. KTU 4.813:14. DULAT 265 s.v. dg II | di Mino | Allowing a second foreign stop for qo also admits dg. The two consonants cannot distinguish the proposals. |
-| Linear A | DI-KI-SE | weak | MY Au 609.3, DAMOS 5563. DMic I 190. HT 87, HT 117b. Linear A lexicon s.v. DI-KI-SE | di Mino | All three vowels diverge (i-i-e beside o-o-o), leaving the comparison weak without contextual support. |
-| Linear A | DI-DI-KA-SE | rejected | MY Au 609.3, DAMOS 5563. DMic I 190. ZA Zb 3. Linear A lexicon s.v. DI-DI-KA-SE | di Mino | The comparison collapses repeated d. It loses an entire syllable and none of the vowels agree. |
+| Linear A | DI-KI-SE | weak | MY Au 609.3, DAMOS 5563. DMic I 190. HT 87, HT 117b. Linear A lexicon s.v. DI-KI-SE | di Mino | All three vowels diverge (i-i-e beside o-o-o), leaving the comparison weak without contextual support. Project reading (CANDIDATE, personal_name): Dikise—Dikise, personal name, Hurrian tagiše 'beauty' (di Mino, data/linear-a/onomasticon.json s.v. DI-KI-SE, data/lexicon.json s.v. DI-KI-SE) |
+| Linear A | DI-DI-KA-SE | rejected | MY Au 609.3, DAMOS 5563. DMic I 190. ZA Zb 3. Linear A lexicon s.v. DI-DI-KA-SE | di Mino | The comparison collapses repeated d. It loses an entire syllable and none of the vowels agree. Project reading (SPECULATIVE, personal_name): Djed-ka(.s)—personal name, 'Her Ka endures' (Egyptian) (di Mino, data/linear-a/onomasticon.json s.v. DI-DI-KA-SE, data/lexicon.json s.v. DI-DI-KA-SE) |
 
 ## Attestations (DAMOS)
 

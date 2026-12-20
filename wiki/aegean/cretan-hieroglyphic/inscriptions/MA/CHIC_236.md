@@ -46,7 +46,23 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_012|CH_012]] (horned bull/ox head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross), [[wiki/aegean/cretan-hieroglyphic/signs/CH_048|CH_048]] (cruciform / dagger-like cross).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_012|CH_012]] (horned bull/ox head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross), [[wiki/aegean/cretan-hieroglyphic/signs/CH_048|CH_048]] (bow with an arrow on the string).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | α: X 012-070-048 |
+| Words | U\*-NA\*-QA\* |
+| Gloss | ring, signet (u\*-na\*-qa\*, unqa) |
+| Notes | One face is inscribed; the other two have ornament. The word denotes the object it is cut on, as Linear A \*314-TA-MA 'seal, signet' (PH Wc 38). |
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/U_NA_QA\|U\*-NA\*-QA\*]] | `012-070-048` | Tier 1 (SPECULATIVE) | ring, signet |
 
 ## External viewers and seal records
 

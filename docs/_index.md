@@ -4,7 +4,7 @@ title: Docs
 desc: The repository's rules and methods, and the guides to its corpora.
 tags: [docs]
 created: 2026-10-22T18:14:10Z
-updated: 2026-12-17T16:27:14Z
+updated: 2026-12-26T04:17:12Z
 ---
 
 # Docs
@@ -21,9 +21,9 @@ updated: 2026-12-17T16:27:14Z
 
 [[docs/corpus-census|corpus-census]]: How many Linear A documents GORILA and RILA-S1 publish, which of them corpus.json holds and under which keys, and why the corpus holds more.
 
-[[docs/cretan-hieroglyphic-guide|cretan-hieroglyphic-guide]]: How the Cretan Hieroglyphic reference layer (129 signs, 397 inscriptions, 47 sign values, 176-entry lexicon, 93 tiered translations) is structured, which data files to study and update, and the anti-circularity, hub-control, Ventris C-grid, and tiering rules enforced by kaphtor gate.
+[[docs/cretan-hieroglyphic-guide|cretan-hieroglyphic-guide]]: How the Cretan Hieroglyphic reference layer (129 signs, 397 inscriptions, 90 sign values, 290-entry lexicon, 152 tiered translations) is structured, which data files to study and update, and the anti-circularity, hub-control, Ventris C-grid, and tiering rules enforced by kaphtor gate.
 
-[[docs/cretan-hieroglyphic-statistics|cretan-hieroglyphic-statistics]]: Quantitative evidence ledger for Cretan Hieroglyphic (397 records (331 CHIC + 64 post-CHIC + 2 reference), 47 sign values (the coverage map gives 92.8% of Linear A tokens), 176 lexicon entries, 93 translations): phonotactic holdouts, Minoan 3-vowel triangle & imāla placebo controls, 7-family morphology benchmarks, pan-Cretan replication, seal combinatorial grammar, FMV graphic-replacement proofs, logo-syllabic dual-use & binary fraction laws, and hard empirical negative controls.
+[[docs/cretan-hieroglyphic-statistics|cretan-hieroglyphic-statistics]]: Quantitative evidence ledger for Cretan Hieroglyphic (397 records (331 CHIC + 64 post-CHIC + 2 reference), 90 sign values (the coverage map gives 91.4% of Linear A tokens), 290 lexicon entries, 152 translations): phonotactic holdouts, Minoan 3-vowel triangle & imāla placebo controls, 7-family morphology benchmarks, pan-Cretan replication, seal combinatorial grammar, FMV graphic-replacement proofs, logo-syllabic dual-use & binary fraction laws, and hard empirical negative controls.
 
 [[docs/human-review/_index|human-review/]]: The kinds of artifact that serve a person making the final call on a Linear A reading, what question each settles, and the two review pages with their templates, worked examples and screenshots.
 
@@ -41,9 +41,7 @@ updated: 2026-12-17T16:27:14Z
 
 [[docs/semitic-roots-scan|semitic-roots-scan]]: How the Semitic roots grow from the dictionaries they cite, entry by entry: the units and the coverage measure, the seven verdicts, the rules for joining a row or adding one, the cell form, and the gold sets that test a reader before a full scan.
 
-[[docs/shoresh-preregistration|shoresh-preregistration]]: The full pre-registration of the Shoresh root-match engine, with its Phase 0 baseline and the dated amendments A1–A21 and A23.
-
-[[docs/shoresh-usage|shoresh-usage]]: How to build Shoresh's index, run the root-match command and read its output, from the statistic and verdicts to the gold guard and exit codes.
+[[docs/shoresh-v2-preregistration|shoresh-v2-preregistration]]: Pre-registered specification, chronological strata, five-family symmetry, null battery, verdicts, and A8/A9 calibration results for Shoresh v2 (Linear A and Cretan Hieroglyphic).
 
 ***
 

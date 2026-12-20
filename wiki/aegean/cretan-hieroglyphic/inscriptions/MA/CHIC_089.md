@@ -49,11 +49,22 @@ updated: 2026-12-07T22:45:49Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_023|CH_023]] (3-leaved flowering sprig on a sinuous stem), [[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]] (twin peaks / mountain), [[wiki/aegean/cretan-hieroglyphic/signs/CH_041|CH_041]] (fringed rectangular frame with diagonal (textile/banner)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_084|CH_084]] (stemmed chalice / T-cup), [[wiki/aegean/cretan-hieroglyphic/signs/CH_051|CH_051]] (upright dagger / spearhead with tang and pommel).
 
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | a: X 044-049-023 \| vacat \| b: 034-041-084 \| 051-051-051-041 |
+| Words | MU\*-TA\*-RI\*, SU-NU\* |
+| Gloss | Mudari (mu\*-ta\*-ri\*, PN) ‖ sūnu-cloth (su-nu\*, sūnu), WOOL (084) \| 3 units (051 three times) of CLOTH (041) |
+| Notes | Pierced clay bar without numerals; the three 051 side by side take their place. Younger has the face as a textile account, wool equal to three double minas of cloth. 051 is also the logogram DAGGER, and Linear A joins its descendant \*312 to the cloth sign (HT 38). |
+
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | unassigned group of the seals and the Knossos accounts; on the bar CHIC_056 it stands beside each amount at about a tenth of it |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/MU_TA_RI\|MU\*-TA\*-RI\*]] | `044-049-023` | Tier 1 (SPECULATIVE) | Mudari (personal name) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/SU_NU\|SU-NU\*]] | `034-041` | Tier 1 (SPECULATIVE) | hem, band of cloth, sūnu-cloth |
 
 ## External viewers and seal records
 

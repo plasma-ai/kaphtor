@@ -50,7 +50,7 @@ Pure vowel sign — no consonant skeleton, so standard root-matching inapplicabl
 | [[wiki/linear-a/words/E/E_NA_SI\|E-NA-SI]] | ʾenāš | CANDIDATE |
 | [[wiki/linear-a/words/G/GRA_plus_E\|GRA+E]] | (logogram) | CANDIDATE |
 | [[wiki/linear-a/words/J/JA_SI_E\|JA-SI-E]] | yašīʿ-ē | CANDIDATE |
-| [[wiki/linear-a/words/O/OLE_plus_E\|OLE+E]] | ḥemʾat | SPECULATIVE |
+| [[wiki/linear-a/words/O/OLE_plus_E\|OLE+E]] | ellu | SPECULATIVE |
 | [[wiki/linear-a/words/P/PA3_E\|PA₃-E]] | bē | CANDIDATE |
 | [[wiki/linear-a/words/P/PI_RU_E_JU\|PI-RU-E-JU]] | Pirʾu-ʾēlu | SPECULATIVE |
 | [[wiki/linear-a/words/Q/QE_SI_ZU_E\|QE-SI-ZU-E]] | qīši ṯuʿē | SPECULATIVE |

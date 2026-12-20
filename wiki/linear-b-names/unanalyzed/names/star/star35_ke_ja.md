@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: false
 sites: ["PY"]
 created: 2026-12-17T17:41:51Z
-updated: 2026-12-17T17:41:51Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # *35-ke-ja
@@ -32,7 +32,7 @@ Female personal name (Unhedged Greek: κεια, Λυγκεύς, Λύκειος).
 | Standing | Unanalyzed |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | κεια, Λυγκεύς, Λύκειος |
-| Consonantal skeleton | `\*35-k-y` |
+| Consonantal skeleton | `*35-k-y` |
 | Undeciphered signs | \*35 ([[wiki/linear-b-names/guide/undeciphered_signs\|all undeciphered-sign names]]) |
 
 ## Pylos prosopography (Nakassis 2013)

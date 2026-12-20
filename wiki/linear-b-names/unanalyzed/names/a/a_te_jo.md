@@ -8,10 +8,10 @@ form: "a-te-jo"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "footnote_only"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:40Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # a-te-jo
@@ -35,6 +35,13 @@ Male personal name (Footnote only) · `𐀀𐀳𐀍`.
 | Greek candidates | τεῖος |
 | Consonantal skeleton | `t-y` |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]], [[wiki/linear-b-names/guide/strata/kn_collectors\|Knossos collectors]] |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Hurrian, Babylonian region | ar-te-ia | speculative | Monti 2017, 500 | di Mino | Arteya, sex not given. With r unwritten and Greek -os it gives every sign. Hurrian voices a stop after r (Wilhelm, "Hurrian," 98), so a-de-jo is the expected spelling. |
+| Hurrian, Nuzi | Ar-te-ia | speculative | NPN 34 | di Mino | The same name, common among the men of Nuzi. |
 
 ## Attestations (DAMOS)
 

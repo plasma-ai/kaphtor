@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # re-ka-ta-ne
@@ -40,7 +40,7 @@ Place name (No Greek etymology) · `𐀩𐀏𐀲𐀚`.
 |---|---|---|---|---|---|
 | Linear B, Pylos | ra-ni-jo-ne / te-ta-ra-ne / pa-ki-ja-ne | control | PY An 207.6–.8, .17, DAMOS 4336 (Hand 43: re-ka-ta-\]ne, ṛẹ-ka\[-ta\]-ne, re-ka-ta-ne; ra-ni-jo-ne); PY An(4) 610.9, DAMOS 4350 (te-ta-ra-ne). DMic II 237; Killen 2024, 467, 1025 | Aura Jorro (DMic II 237) and Killen (2024, 467, 1025) | Parallel Pylian toponyms or ethnics in -ne (masculine plural -ānes or locative singular -ānei, alongside ethnic ko-ri-si-jo on An 207.15) situate re-ka-ta-ne within a recurring Messenian suffixal class while leaving base re-ka-t- unetymologized. |
 | Linear B, Knossos | re-ka-ta | control | KN Bk 806.8, DAMOS 739 (re-ka-ṭạ VIR \[); PY An 207.8, DAMOS 4336. DMic II 237; DMic Supl. 2020, 310; Killen 2024, 1025 | di Mino | Knossian man's name re-ka-ta shares the first three signs re-ka-ta- but belongs to a different island, onomastic category (anthroponym versus Messenian toponym/ethnic), and lacks the -ne termination. |
-| Linear A | RI-KA-TA | weak | HT 146.5, GORILA I 241 (RI-KA-TA 30); PY An 207.8, DAMOS 4336. Davis 2026b, 81 table 2.24 n. 320 | di Mino | Haghia Triada hapax RI-KA-TA (compared with Kom el-Hetan ri-ka-ta and Cretan ru-ki-to, Λύκτος) differs in initial vowel (i versus e), lacks final -ne, and refers to Crete rather than Messenia. |
+| Linear A | RI-KA-TA | weak | HT 146.5, GORILA I 241 (RI-KA-TA 30); PY An 207.8, DAMOS 4336. Davis 2026b, 81 table 2.24 n. 320 | di Mino | Haghia Triada hapax RI-KA-TA (compared with Kom el-Hetan ri-ka-ta and Cretan ru-ki-to, Λύκτος) differs in initial vowel (i versus e), lacks final -ne, and refers to Crete rather than Messenia. Project reading (SPECULATIVE, toponym): Likata—Lyktos (place name); compare Egyptian Ri-ka-ta (di Mino, data/linear-a/onomasticon.json s.v. RI-KA-TA, data/lexicon.json s.v. RI-KA-TA) |
 
 ## Attestations (DAMOS)
 

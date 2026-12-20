@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # su-ki-ri-to
@@ -46,7 +46,7 @@ Table 2 pre-Greek -to anthroponym linked to su-ki-ri-ta (Jiménez Delgado 2024:4
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Mycenaean Greek | su-ki-ri-ta | candidate | KN As(2) 1516.12, DAMOS 1352. KN Db 1324.B, Dn 1092.2, DAMOS 1222, 999. DMic II 303 nn. 1–2. Killen 2024 p. 1033 | Ventris and Chadwick, Driessen, and Killen | Listed as su-ki-ri-to VIR 1 in the a-nu-to qa-si-re-wi-ja catalogue at Knossos. Masculine -o thematization of the Cretan toponym su-ki-ri-ta (\*Sugritos beside \*Sugrita), linking directly to Linear A SU-KI-RI-TA (PH Wa 32). |
-| Linear A | SU-KI-RI-TA | candidate | PH Wa 32, GORILA II 90. KN As(2) 1516.12, DAMOS 1352. Baumbach, Minoan Society p. 8 apud DMic II 303 n. 1 | Baumbach via DMic; di Mino (corpus evaluation) | Four-sign toponym on the Phaistos nodule, underlying the Knossos place name su-ki-ri-ta and, with masculine -o ending, the personal name su-ki-ri-to. Baumbach also compared Linear A SU-KI-RI-TE-I-JA on HT Zb 158b. |
+| Linear A | SU-KI-RI-TA | candidate | PH Wa 32, GORILA II 90. KN As(2) 1516.12, DAMOS 1352. Baumbach, Minoan Society p. 8 apud DMic II 303 n. 1 | Baumbach via DMic; di Mino (corpus evaluation) | Four-sign toponym on the Phaistos nodule, underlying the Knossos place name su-ki-ri-ta and, with masculine -o ending, the personal name su-ki-ri-to. Baumbach also compared Linear A SU-KI-RI-TE-I-JA on HT Zb 158b. Project reading (CANDIDATE, toponym): Sukrita—Sukrita (place name; Linear B su-ki-ri-ta) (di Mino, data/linear-a/onomasticon.json s.v. SU-KI-RI-TA, data/lexicon.json s.v. SU-KI-RI-TA) |
 | Greek | \*Σύγκριτος | control | DMic II 303 n. 2, citing Georgiev, État actuel s.v. and Ruijgh, Études p. 369 n. 84 | Georgiev and Ruijgh apud DMic | Rival: Greek \*Σύγκριτος (cf. σύγκριτος ‘chosen, combined’) with regressive dissimilation. Aura Jorro treats this analysis as plausible alongside derivation from su-ki-ri-ta. |
 
 ## Attestations (DAMOS)

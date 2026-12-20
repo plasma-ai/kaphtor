@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # wo-*65-ro
@@ -31,7 +31,7 @@ updated: 2026-12-17T21:48:24Z
 | Language layer | [[wiki/linear-b-names/aegean/_index\|Aegean]] |
 | Standing | Candidate |
 | Greek certainty | No Greek etymology |
-| Consonantal skeleton | `w-\*65-r` |
+| Consonantal skeleton | `w-*65-r` |
 | Root or stratum | Pre-Greek / Aegean stem wo-\*65-ro |
 | Undeciphered signs | \*65 ([[wiki/linear-b-names/guide/undeciphered_signs\|all undeciphered-sign names]]) |
 

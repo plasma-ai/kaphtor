@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-17T17:41:36Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # *34-zo
@@ -32,7 +32,7 @@ updated: 2026-12-17T21:48:24Z
 | Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Λύσσος |
-| Consonantal skeleton | `\*34-z` |
+| Consonantal skeleton | `*34-z` |
 | Root or stratum | Pre-Greek / Aegean stem \*34-zo |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]] |
 | Morphology | [[wiki/linear-b-names/guide/morphology/aegean_zo_za_suffix\|Aegean -zo / -za suffix]] |

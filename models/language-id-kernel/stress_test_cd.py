@@ -27,30 +27,6 @@ import c_render as r    # noqa: E402
 import liturgy_c as lc  # noqa: E402
 
 SIGNATURE = HERE / "SIGNATURE.txt"
-FORMULA_FAMILY = HERE.parents[1] / "ioza2-adjudication/data/formula_family.json"
-
-
-def load_formula_family_types(sign_table: dict) -> tuple[list[str], list[str]]:
-    """Return (all undamaged distinct formula types >= 2 signs, subset excluding IO Za 2's 7 forms)."""
-    raw = json.loads(FORMULA_FAMILY.read_text(encoding="utf-8"))
-    seen: list[str] = []
-    seen_set: set[str] = set()
-    for ins in raw.get("inscriptions", []):
-        for tok in ins.get("tokens", []):
-            if tok.get("damaged"):
-                continue
-            la = tok.get("linear_a", "").strip()
-            if not la or any(ch in la for ch in "[]?+0123456789/\\· "):
-                # Note: allow *301 etc. (a.keys keeps them as opaque symbols)
-                if "*" not in la:
-                    continue
-            keys = a.keys(la, sign_table)
-            if len(keys) >= 2 and la not in seen_set:
-                seen_set.add(la)
-                seen.append(la)
-    ioza2_set = set(lc.IO_ZA_2_STRICT)
-    non_ioza2 = [w for w in seen if w not in ioza2_set]
-    return seen, non_ioza2
 
 
 def main() -> int:
@@ -96,29 +72,28 @@ def main() -> int:
         )
 
     # ---- 2. Kernel C Stress Tests (2,000 grid perms each) ----
-    all_fam, non_ioza2_fam = load_formula_family_types(sign_table)
-    lex_c = lc.build_size_locked_lexicons(k_top=300, conv="plene")
+    all_fam = lc.FORMULA_FAMILY_39
+    non_ioza2_fam = lc.FORMULA_FAMILY_EXCL_32
+    lms_c, bg_c, def_bg_c = lc.build_inflected_models(k_types=3000, conv="plene")
     c_targets = [
         ("IO_ZA_2_7", lc.IO_ZA_2_STRICT),
+        ("CORE_RECURRING_4", lc.CORE_RECURRING_4),
         ("FORMULA_FAMILY_ALL", all_fam),
         ("FORMULA_FAMILY_EXCL_IOZA2", non_ioza2_fam),
     ]
     c_runs = {}
-    print("\n=== Kernel C Stress Tests (K=300 size-locked, B=2,000 consonant-grid perms) ===", flush=True)
+    print(f"\n=== Kernel C Stress Tests (K={lms_c['semitic'].n_types} size-locked, B=2,000 grid perms) ===", flush=True)
     for label, forms in c_targets:
-        parsed = [a.keys(w, sign_table) for w in forms]
-        res_arms = {arm: lc.perm_z_score(parsed, vocab, n_perm=2000, seed=20261122) for arm, vocab in lex_c.items()}
-        winner = max(res_arms, key=lambda arm: res_arms[arm]["z_perm"])
-        c_runs[label] = {"n_types": len(forms), "winner": winner, "arms": res_arms}
-        h = res_arms["hebrew_lit"]
+        res_s = lc.eval_slice(
+            label, forms, lms_c, bg_c, def_bg_c, sign_table, n_perm=2000, perm_mode="full12", seed=20261218
+        )
+        c_runs[label] = res_s
         print(
-            f"  {label:26s} (n={len(forms):2d}) | winner={winner:13s} "
-            f"| heb_lit score={h['score']:.4f} Z={h['z_perm']:+6.2f} p={h['p_perm']:.5f}",
+            f"  {label:26s} (n={res_s['n_types']:2d}) | winner={res_s['winner']:9s} "
+            f"| SemM={res_s['sem_margin_bits']:+6.2f}b Z={res_s['z_sem_margin']:+5.2f} "
+            f"| pSemM={res_s['p_sem_margin']:.5f} pMaxM={res_s['p_max_margin']:.5f} pL1WO={res_s['p_l1wo_margin']:.5f}",
             flush=True,
         )
-        for arm, s in res_arms.items():
-            if arm != "hebrew_lit":
-                print(f"      {arm:14s}: score={s['score']:.4f} Z={s['z_perm']:+6.2f} p={s['p_perm']:.5f}", flush=True)
 
     out_path = HERE / "runs" / "stress-test-cd-2026-11-22.json"
     record = {

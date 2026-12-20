@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-17T17:41:36Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # ka-ta-ra-i
@@ -45,7 +45,7 @@ Locative plural of the toponym ka-ta-ra, beside the RCT form ka-ta-ra-pi (DMic I
 |---|---|---|---|---|---|
 | Aegean toponym in Mycenaean Greek context | ka-ta-ra | candidate | KN Co 906.1, DAMOS 837. KN Np(1) 85, DAMOS 81. KN V(2) 145.4, DAMOS 139. DMic I 330; Supl. 2020, 156. Killen 2024, 259, 970 | Ventris and Chadwick, Docs.² 551; DMic I 330; Killen 2024, 259, 970 | Locative plural in Greek -āhi of the West Cretan toponym ka-ta-ra, attested in the nominative plural on Np(1) 85 and in the instrumental-locative plural ḳạ-ta-ra-pi on V(2) 145.4. Hand 107 lists ka-ta-ra-i in the Co livestock series alongside ku-do-ni-ja (Co 904, DAMOS 835) and a-pa-ta-wa (Co 909, DAMOS 840), anchoring the town in western Crete. |
 | Greek | Κάτρη | candidate | KN Co 906.1, DAMOS 837. Pausanias 8.53.3–4 (Κάτρη, Κατρεύς). DMic I 330 n. 5. Killen 2024, 970 | Georgiev 1958, 109 via DMic I 330 n. 5; Killen 2024, 970 | Georgiev equates the plural place name \*Κάτραι with Cretan Κάτρη (associated with Κατρεύς in Pausanias 8.53.3–4), an identification endorsed by Ilievski, Doria, Ventris and Chadwick (Docs.² 551), and Aura Jorro (DMic I 330), who rates Lejeune's rival Καθαραί (sc. πᾶγαι, 'pure springs'; Mém. I 163 n. 15) less convincing. |
-| Linear A | KA-TA-RE | speculative | KN Co 906.1, DAMOS 837. KH 41.2, GORILA III 68–69. DMic I 330 | Uchitel 2016a; di Mino | Attested at Khania in the same West Cretan administrative zone as Co 906, sharing the three-sign base with final vowel -e against Mycenaean -a. On KH 41 breaks flank both sides of the sequence (\]KA-TA-RE\[), leaving its word boundaries and toponymic status unconfirmed. |
+| Linear A | KA-TA-RE | speculative | KN Co 906.1, DAMOS 837. KH 41.2, GORILA III 68–69. DMic I 330 | Uchitel 2016a; di Mino | Attested at Khania in the same West Cretan administrative zone as Co 906, sharing the three-sign base with final vowel -e against Mycenaean -a. On KH 41 breaks flank both sides of the sequence (\]KA-TA-RE\[), leaving its word boundaries and toponymic status unconfirmed. Project reading (SPECULATIVE, toponym): Katare—Katara, a town of western Crete (place name; Linear B ka-ta-ra) (di Mino, data/linear-a/onomasticon.json s.v. KA-TA-RE, data/lexicon.json s.v. KA-TA-RE) |
 
 ## Attestations (DAMOS)
 

@@ -49,7 +49,7 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_078|CH_078]] (looped pin / key), [[wiki/aegean/cretan-hieroglyphic/signs/CH_047|CH_047]] (ring / circular loop with handle).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_078|CH_078]] (flower or bud on a stem / rosette), [[wiki/aegean/cretan-hieroglyphic/signs/CH_047|CH_047]] (ring / circular loop with handle).
 
 ## Apparatus
 

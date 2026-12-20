@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["PY"]
 created: 2026-12-17T17:41:39Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # ma-re-wo
@@ -46,7 +46,7 @@ Genitive singular of ma-re-u; DMic Supl. 2020 has 'V. en ma-ṛẹ-u' at this en
 |---|---|---|---|---|---|
 | Linear B, Pylos | ma-re-u | candidate | PY An 657.2, DAMOS 4355. PY An 661.10, DAMOS 4356 (where DAMOS reads ma-ị-u). DMic I 425. DMic Supl. 2020, 207 (ma-ṛẹ-u). Killen 2024, 986. Nakassis 2013, 307 no. 472 | Aura Jorro; Killen 2024; Nakassis 2013 | Nominative singular of the same -eu-stem name (genitive ma-re-wo = -ēwos), borne by a distinct military officer at ti-mi-to-a-ke-i on An 661.10 (transcribed ma-ṛẹ-u in DMic Supl. 2020, Killen 2024, and Nakassis 2013 against ma-ị-u in DAMOS 4356). |
 | Greek | \*Μᾶλεύς / \*Μαλλεύς | candidate | PY An 657.2, DAMOS 4355. DMic I 425 and n. 2 (printed \*Μᾶλεύς). DMic Supl. 2020, 207. Killen 2024, 986 (\*Mālēwos, \*Mallēwos?). Nakassis 2013, 307 no. 472 and n. 319 (Māleus, citing Bechtel \[1917\] 1964, 550 Μᾶλος). Ventris and Chadwick 1956, 421 | Ventris and Chadwick; Landau; Aura Jorro; Killen 2024; Nakassis 2013 | Standard Greek analysis of ma-re-wo as genitive \*Mālēwos (cf. Μᾶλος, Μαλέα, μᾶλον) or \*Mallēwos (cf. Μαλλός, μαλλός, Beekes EDG 899), carrying the productive Greek -εύς anthroponymic suffix; Aura Jorro (DMic Supl. 2020, 207) moved ma-re-wo under ma-ṛẹ-u without questioning its Greek affiliation. |
-| Linear A | MA-RE | control | HT 55a.1 (\]KI-RO · MA-RE 1), GORILA I 106–107 and Linear A corpus. PY An 657.2, DAMOS 4355 | di Mino | Rival: A Haghia Triada tablet has the bare two-sign sequence MA-RE without -u or -wo as a single deficit entry. Agreement in two open syllables readily arises by chance, and Pylian ma-re-wo already fits an established Mycenaean Greek -εύς paradigm. |
+| Linear A | MA-RE | control | HT 55a.1 (\]KI-RO · MA-RE 1), GORILA I 106–107 and Linear A corpus. PY An 657.2, DAMOS 4355 | di Mino | Rival: A Haghia Triada tablet has the bare two-sign sequence MA-RE without -u or -wo as a single deficit entry. Agreement in two open syllables readily arises by chance, and Pylian ma-re-wo already fits an established Mycenaean Greek -εύς paradigm. Project reading (SPECULATIVE, title): mārē—lord, master (title, an entry in a KI-RO roster) (di Mino, data/linear-a/onomasticon.json s.v. MA-RE, data/lexicon.json s.v. MA-RE) |
 
 ## Pylos prosopography (Nakassis 2013)
 

@@ -5,7 +5,7 @@ desc: "Names derived from Greek herding, flock, or animal-colour vocabulary (Dž
 tags: ["linear-b-names", "morphology"]
 kind: "lb_guide"
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # Pastoral occupational names
@@ -20,9 +20,9 @@ Names derived from Greek herding, flock, or animal-colour vocabulary (Džukeska 
 
 | Name | Proposal or Greek comparison | Layer | Sites | Greek certainty |
 |---|---|---|---|---|
-| [[wiki/linear-b-names/unanalyzed/names/k/ke_ro_wo\|ke-ro-wo]] | Κέρδος, κεραός | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | PY | Hedged Greek |
+| [[wiki/linear-b-names/mycenaean-greek/names/ke_ro_wo\|ke-ro-wo]] | Kerowos (\*Κέροϝος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | PY | Hedged Greek |
 | [[wiki/linear-b-names/mycenaean-greek/names/ko_pe_re_u\|ko-pe-re-u]] | Κοπρεύς, Αλτῆς, Κάσις | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | PY, KN | Unhedged Greek |
-| [[wiki/linear-b-names/unanalyzed/names/o/o_wi_ro\|o-wi-ro]] | Ὀνδύς, ὁριλος | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | KN | Hedged Greek |
+| [[wiki/linear-b-names/mycenaean-greek/names/o_wi_ro\|o-wi-ro]] | Owilos (\*Ὄϝιλος) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | KN | Hedged Greek |
 | [[wiki/linear-b-names/mycenaean-greek/names/pe_re_qo_no\|pe-re-qo-no]] | Greek compound personal name \*Πηλεγʷʰόνος or \*Πρέσγʷονος (genitive pe-re-qo-no-jo) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | PY | Hedged Greek |
 | [[wiki/linear-b-names/mycenaean-greek/names/pi_ra_jo\|pi-ra-jo]] | Φίλαιος, Φιλόκυπρος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | PY | Unhedged Greek |
 | [[wiki/linear-b-names/mycenaean-greek/names/po_ma_ko\|po-ma-ko]] | Poimarkhos (Ποίμαρχος 'chief of the shepherds') | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | PY | Hedged Greek |

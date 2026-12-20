@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # e-*65-to
@@ -31,7 +31,7 @@ updated: 2026-12-17T21:48:24Z
 | Language layer | [[wiki/linear-b-names/aegean/_index\|Aegean]] |
 | Standing | Candidate |
 | Greek certainty | No Greek etymology |
-| Consonantal skeleton | `\*65-t` |
+| Consonantal skeleton | `*65-t` |
 | Root or stratum | Pre-Greek / Aegean stem e-\*65-to (e-ju-to) |
 | Morphology | [[wiki/linear-b-names/guide/morphology/aegean_to_anthroponym\|Aegean -to anthroponyms]] |
 | Undeciphered signs | \*65 ([[wiki/linear-b-names/guide/undeciphered_signs\|all undeciphered-sign names]]) |

@@ -1,0 +1,1201 @@
+{
+  "seed": 20261221,
+  "signature_present": true,
+  "m3_transfer": {
+    "mode": "m3_conditional_posterior_transfer",
+    "evidentiary_status": "Conditional supporting evidence (overlaps Tests J and F'')",
+    "beta": 6.0,
+    "exact_common8_perms": 40320,
+    "calibration_linear_b": {
+      "greek_to_greek": {
+        "src_lang": "greek",
+        "tgt_lang": "greek",
+        "n_anchors": 9,
+        "n_ligatures": 18,
+        "net_gain_vs_unif59": 4.1598,
+        "gain_vs_perm_mean": 3.9825,
+        "left_exceedances": 71,
+        "p_left": 0.001761,
+        "right_exceedances": 62,
+        "p_right": 0.001538,
+        "p_dom": 0.00032,
+        "dom_draws": 25000,
+        "train_concept_shuffle": {
+          "p_train": 0.0005,
+          "exceedances": 1,
+          "n_evaluated": 2001,
+          "n_distinct_total": 181440,
+          "exact": false
+        }
+      },
+      "greek_to_semitic_specificity_check": {
+        "src_lang": "greek",
+        "tgt_lang": "semitic",
+        "n_anchors": 9,
+        "n_ligatures": 18,
+        "net_gain_vs_unif59": -8.931,
+        "gain_vs_perm_mean": 1.9626,
+        "left_exceedances": 1507,
+        "p_left": 0.037376,
+        "right_exceedances": 12,
+        "p_right": 0.000298,
+        "p_dom": 0.00488,
+        "dom_draws": 25000,
+        "train_concept_shuffle": {
+          "p_train": 0.0005,
+          "exceedances": 1,
+          "n_evaluated": 2001,
+          "n_distinct_total": 181440,
+          "exact": false
+        }
+      },
+      "ba_sem_to_semitic_negative": {
+        "src_lang": "ba_sem_admin",
+        "tgt_lang": "semitic",
+        "n_anchors": 9,
+        "n_ligatures": 18,
+        "net_gain_vs_unif59": -8.7418,
+        "gain_vs_perm_mean": 2.1518,
+        "left_exceedances": 684,
+        "p_left": 0.016964,
+        "right_exceedances": 734,
+        "p_right": 0.018204,
+        "p_dom": 0.0314,
+        "dom_draws": 25000,
+        "train_concept_shuffle": {
+          "p_train": 0.02349,
+          "exceedances": 47,
+          "n_evaluated": 2001,
+          "n_distinct_total": 181440,
+          "exact": false
+        }
+      }
+    },
+    "linear_a_transfer": {
+      "ba_sem_to_semitic_clean7_ultra29": {
+        "src_lang": "ba_sem_admin",
+        "tgt_lang": "semitic",
+        "n_anchors": 7,
+        "n_ligatures": 29,
+        "net_gain_vs_unif59": -14.9639,
+        "gain_vs_perm_mean": 5.9505,
+        "left_exceedances": 8,
+        "p_left": 0.000198,
+        "right_exceedances": 19,
+        "p_right": 0.000471,
+        "p_dom": 0.02996,
+        "dom_draws": 25000,
+        "train_concept_shuffle": {
+          "p_train": 0.14762,
+          "exceedances": 31,
+          "n_evaluated": 210,
+          "n_distinct_total": 210,
+          "exact": true
+        }
+      },
+      "akkadian_to_semitic_clean7_ultra29": {
+        "src_lang": "akkadian",
+        "tgt_lang": "semitic",
+        "n_anchors": 7,
+        "n_ligatures": 29,
+        "net_gain_vs_unif59": -15.7993,
+        "gain_vs_perm_mean": 5.115,
+        "left_exceedances": 69,
+        "p_left": 0.001711,
+        "right_exceedances": 73,
+        "p_right": 0.001811,
+        "p_dom": 0.02536,
+        "dom_draws": 25000,
+        "train_concept_shuffle": {
+          "p_train": 0.04286,
+          "exceedances": 9,
+          "n_evaluated": 210,
+          "n_distinct_total": 210,
+          "exact": true
+        }
+      },
+      "ba_sem_to_semitic_clean7_strict26": {
+        "src_lang": "ba_sem_admin",
+        "tgt_lang": "semitic",
+        "n_anchors": 7,
+        "n_ligatures": 26,
+        "net_gain_vs_unif59": -12.9547,
+        "gain_vs_perm_mean": 6.0209,
+        "left_exceedances": 65,
+        "p_left": 0.001612,
+        "right_exceedances": 91,
+        "p_right": 0.002257,
+        "p_dom": 0.021,
+        "dom_draws": 25000,
+        "train_concept_shuffle": {
+          "p_train": 0.2381,
+          "exceedances": 50,
+          "n_evaluated": 210,
+          "n_distinct_total": 210,
+          "exact": true
+        }
+      },
+      "akkadian_to_semitic_clean7_strict26": {
+        "src_lang": "akkadian",
+        "tgt_lang": "semitic",
+        "n_anchors": 7,
+        "n_ligatures": 26,
+        "net_gain_vs_unif59": -13.8348,
+        "gain_vs_perm_mean": 5.1408,
+        "left_exceedances": 81,
+        "p_left": 0.002009,
+        "right_exceedances": 268,
+        "p_right": 0.006647,
+        "p_dom": 0.01644,
+        "dom_draws": 25000,
+        "train_concept_shuffle": {
+          "p_train": 0.04762,
+          "exceedances": 10,
+          "n_evaluated": 210,
+          "n_distinct_total": 210,
+          "exact": true
+        }
+      },
+      "ba_sem_to_semitic_clean8_ultra29": {
+        "src_lang": "ba_sem_admin",
+        "tgt_lang": "semitic",
+        "n_anchors": 8,
+        "n_ligatures": 29,
+        "net_gain_vs_unif59": -13.5601,
+        "gain_vs_perm_mean": 7.3542,
+        "left_exceedances": 19,
+        "p_left": 0.000471,
+        "right_exceedances": 36,
+        "p_right": 0.000893,
+        "p_dom": 0.04696,
+        "dom_draws": 25000,
+        "train_concept_shuffle": {
+          "p_train": 0.10714,
+          "exceedances": 36,
+          "n_evaluated": 336,
+          "n_distinct_total": 336,
+          "exact": true
+        }
+      },
+      "akkadian_to_semitic_clean8_ultra29": {
+        "src_lang": "akkadian",
+        "tgt_lang": "semitic",
+        "n_anchors": 8,
+        "n_ligatures": 29,
+        "net_gain_vs_unif59": -14.6398,
+        "gain_vs_perm_mean": 6.2746,
+        "left_exceedances": 76,
+        "p_left": 0.001885,
+        "right_exceedances": 152,
+        "p_right": 0.00377,
+        "p_dom": 0.0432,
+        "dom_draws": 25000,
+        "train_concept_shuffle": {
+          "p_train": 0.03274,
+          "exceedances": 11,
+          "n_evaluated": 336,
+          "n_distinct_total": 336,
+          "exact": true
+        }
+      },
+      "ba_sem_to_semitic_clean7_full36": {
+        "src_lang": "ba_sem_admin",
+        "tgt_lang": "semitic",
+        "n_anchors": 7,
+        "n_ligatures": 36,
+        "net_gain_vs_unif59": -21.0317,
+        "gain_vs_perm_mean": 6.1584,
+        "left_exceedances": 6,
+        "p_left": 0.000149,
+        "right_exceedances": 20,
+        "p_right": 0.000496,
+        "p_dom": 0.04184,
+        "dom_draws": 25000,
+        "train_concept_shuffle": {
+          "p_train": 0.18571,
+          "exceedances": 39,
+          "n_evaluated": 210,
+          "n_distinct_total": 210,
+          "exact": true
+        }
+      },
+      "greek_to_greek_clean7_ultra29": {
+        "src_lang": "greek",
+        "tgt_lang": "greek",
+        "n_anchors": 7,
+        "n_ligatures": 29,
+        "net_gain_vs_unif59": -29.0709,
+        "gain_vs_perm_mean": 0.4148,
+        "left_exceedances": 5329,
+        "p_left": 0.132168,
+        "right_exceedances": 8690,
+        "p_right": 0.215526,
+        "p_dom": 0.65157,
+        "dom_draws": 25000,
+        "train_concept_shuffle": {
+          "p_train": 0.3381,
+          "exceedances": 71,
+          "n_evaluated": 210,
+          "n_distinct_total": 210,
+          "exact": true
+        }
+      },
+      "anatolian_to_anatolian_clean7_ultra29": {
+        "src_lang": "anatolian",
+        "tgt_lang": "anatolian",
+        "n_anchors": 7,
+        "n_ligatures": 29,
+        "net_gain_vs_unif59": -20.8277,
+        "gain_vs_perm_mean": -0.1612,
+        "left_exceedances": 21409,
+        "p_left": 0.530977,
+        "right_exceedances": 25566,
+        "p_right": 0.634077,
+        "p_dom": 0.82029,
+        "dom_draws": 25000,
+        "train_concept_shuffle": {
+          "p_train": 0.4,
+          "exceedances": 84,
+          "n_evaluated": 210,
+          "n_distinct_total": 210,
+          "exact": true
+        }
+      },
+      "hurrian_to_hurrian_clean7_ultra29": {
+        "src_lang": "hurrian",
+        "tgt_lang": "hurrian",
+        "n_anchors": 7,
+        "n_ligatures": 29,
+        "net_gain_vs_unif59": -26.8521,
+        "gain_vs_perm_mean": 0.9837,
+        "left_exceedances": 13090,
+        "p_left": 0.324653,
+        "right_exceedances": 14508,
+        "p_right": 0.359821,
+        "p_dom": 0.8872,
+        "dom_draws": 25000,
+        "train_concept_shuffle": {
+          "p_train": 0.48571,
+          "exceedances": 102,
+          "n_evaluated": 210,
+          "n_distinct_total": 210,
+          "exact": true
+        }
+      }
+    },
+    "linear_a_lodo_clean7_ultra29": {
+      "drop_GRAIN": {
+        "ba_sem_admin": {
+          "src_lang": "ba_sem_admin",
+          "tgt_lang": "semitic",
+          "n_anchors": 7,
+          "n_ligatures": 25,
+          "net_gain_vs_unif59": -12.2304,
+          "gain_vs_perm_mean": 4.525,
+          "left_exceedances": 6,
+          "p_left": 0.000149,
+          "right_exceedances": 134,
+          "p_right": 0.003323,
+          "p_dom": 0.06332,
+          "dom_draws": 25000
+        },
+        "akkadian": {
+          "src_lang": "akkadian",
+          "tgt_lang": "semitic",
+          "n_anchors": 7,
+          "n_ligatures": 25,
+          "net_gain_vs_unif59": -12.5023,
+          "gain_vs_perm_mean": 4.2531,
+          "left_exceedances": 4,
+          "p_left": 9.9e-05,
+          "right_exceedances": 22,
+          "p_right": 0.000546,
+          "p_dom": 0.03832,
+          "dom_draws": 25000
+        }
+      },
+      "drop_HIDE": {
+        "ba_sem_admin": {
+          "src_lang": "ba_sem_admin",
+          "tgt_lang": "semitic",
+          "n_anchors": 7,
+          "n_ligatures": 28,
+          "net_gain_vs_unif59": -14.6436,
+          "gain_vs_perm_mean": 5.9979,
+          "left_exceedances": 9,
+          "p_left": 0.000223,
+          "right_exceedances": 32,
+          "p_right": 0.000794,
+          "p_dom": 0.02392,
+          "dom_draws": 25000
+        },
+        "akkadian": {
+          "src_lang": "akkadian",
+          "tgt_lang": "semitic",
+          "n_anchors": 7,
+          "n_ligatures": 28,
+          "net_gain_vs_unif59": -15.2727,
+          "gain_vs_perm_mean": 5.3688,
+          "left_exceedances": 28,
+          "p_left": 0.000694,
+          "right_exceedances": 49,
+          "p_right": 0.001215,
+          "p_dom": 0.01184,
+          "dom_draws": 25000
+        }
+      },
+      "drop_LIVESTOCK": {
+        "ba_sem_admin": {
+          "src_lang": "ba_sem_admin",
+          "tgt_lang": "semitic",
+          "n_anchors": 7,
+          "n_ligatures": 27,
+          "net_gain_vs_unif59": -13.1571,
+          "gain_vs_perm_mean": 5.2184,
+          "left_exceedances": 17,
+          "p_left": 0.000422,
+          "right_exceedances": 30,
+          "p_right": 0.000744,
+          "p_dom": 0.02644,
+          "dom_draws": 25000
+        },
+        "akkadian": {
+          "src_lang": "akkadian",
+          "tgt_lang": "semitic",
+          "n_anchors": 7,
+          "n_ligatures": 27,
+          "net_gain_vs_unif59": -13.9867,
+          "gain_vs_perm_mean": 4.3887,
+          "left_exceedances": 123,
+          "p_left": 0.003051,
+          "right_exceedances": 112,
+          "p_right": 0.002778,
+          "p_dom": 0.0274,
+          "dom_draws": 25000
+        }
+      },
+      "drop_OIL": {
+        "ba_sem_admin": {
+          "src_lang": "ba_sem_admin",
+          "tgt_lang": "semitic",
+          "n_anchors": 7,
+          "n_ligatures": 19,
+          "net_gain_vs_unif59": -11.9643,
+          "gain_vs_perm_mean": 5.1793,
+          "left_exceedances": 40,
+          "p_left": 0.000992,
+          "right_exceedances": 80,
+          "p_right": 0.001984,
+          "p_dom": 0.24559,
+          "dom_draws": 25000
+        },
+        "akkadian": {
+          "src_lang": "akkadian",
+          "tgt_lang": "semitic",
+          "n_anchors": 7,
+          "n_ligatures": 19,
+          "net_gain_vs_unif59": -12.742,
+          "gain_vs_perm_mean": 4.4016,
+          "left_exceedances": 330,
+          "p_left": 0.008185,
+          "right_exceedances": 252,
+          "p_right": 0.00625,
+          "p_dom": 0.25583,
+          "dom_draws": 25000
+        }
+      },
+      "drop_OLIVE": {
+        "ba_sem_admin": {
+          "src_lang": "ba_sem_admin",
+          "tgt_lang": "semitic",
+          "n_anchors": 7,
+          "n_ligatures": 28,
+          "net_gain_vs_unif59": -13.1359,
+          "gain_vs_perm_mean": 6.077,
+          "left_exceedances": 7,
+          "p_left": 0.000174,
+          "right_exceedances": 12,
+          "p_right": 0.000298,
+          "p_dom": 0.02608,
+          "dom_draws": 25000
+        },
+        "akkadian": {
+          "src_lang": "akkadian",
+          "tgt_lang": "semitic",
+          "n_anchors": 7,
+          "n_ligatures": 28,
+          "net_gain_vs_unif59": -14.1352,
+          "gain_vs_perm_mean": 5.0776,
+          "left_exceedances": 94,
+          "p_left": 0.002331,
+          "right_exceedances": 120,
+          "p_right": 0.002976,
+          "p_dom": 0.02916,
+          "dom_draws": 25000
+        }
+      },
+      "drop_PERSONNEL": {
+        "ba_sem_admin": {
+          "src_lang": "ba_sem_admin",
+          "tgt_lang": "semitic",
+          "n_anchors": 7,
+          "n_ligatures": 28,
+          "net_gain_vs_unif59": -16.2916,
+          "gain_vs_perm_mean": 4.8978,
+          "left_exceedances": 25,
+          "p_left": 0.00062,
+          "right_exceedances": 19,
+          "p_right": 0.000471,
+          "p_dom": 0.0396,
+          "dom_draws": 25000
+        },
+        "akkadian": {
+          "src_lang": "akkadian",
+          "tgt_lang": "semitic",
+          "n_anchors": 7,
+          "n_ligatures": 28,
+          "net_gain_vs_unif59": -16.9672,
+          "gain_vs_perm_mean": 4.2222,
+          "left_exceedances": 125,
+          "p_left": 0.0031,
+          "right_exceedances": 103,
+          "p_right": 0.002555,
+          "p_dom": 0.03632,
+          "dom_draws": 25000
+        }
+      },
+      "drop_VESSEL": {
+        "ba_sem_admin": {
+          "src_lang": "ba_sem_admin",
+          "tgt_lang": "semitic",
+          "n_anchors": 7,
+          "n_ligatures": 25,
+          "net_gain_vs_unif59": -14.3463,
+          "gain_vs_perm_mean": 4.9317,
+          "left_exceedances": 22,
+          "p_left": 0.000546,
+          "right_exceedances": 50,
+          "p_right": 0.00124,
+          "p_dom": 0.0168,
+          "dom_draws": 25000
+        },
+        "akkadian": {
+          "src_lang": "akkadian",
+          "tgt_lang": "semitic",
+          "n_anchors": 7,
+          "n_ligatures": 25,
+          "net_gain_vs_unif59": -15.0809,
+          "gain_vs_perm_mean": 4.1972,
+          "left_exceedances": 101,
+          "p_left": 0.002505,
+          "right_exceedances": 235,
+          "p_right": 0.005828,
+          "p_dom": 0.01936,
+          "dom_draws": 25000
+        }
+      },
+      "drop_WINE": {
+        "ba_sem_admin": {
+          "src_lang": "ba_sem_admin",
+          "tgt_lang": "semitic",
+          "n_anchors": 7,
+          "n_ligatures": 23,
+          "net_gain_vs_unif59": -8.9782,
+          "gain_vs_perm_mean": 4.8261,
+          "left_exceedances": 9,
+          "p_left": 0.000223,
+          "right_exceedances": 36,
+          "p_right": 0.000893,
+          "p_dom": 0.06112,
+          "dom_draws": 25000
+        },
+        "akkadian": {
+          "src_lang": "akkadian",
+          "tgt_lang": "semitic",
+          "n_anchors": 7,
+          "n_ligatures": 23,
+          "net_gain_vs_unif59": -9.9081,
+          "gain_vs_perm_mean": 3.8961,
+          "left_exceedances": 175,
+          "p_left": 0.00434,
+          "right_exceedances": 301,
+          "p_right": 0.007465,
+          "p_dom": 0.07428,
+          "dom_draws": 25000
+        }
+      }
+    }
+  },
+  "qap_companion": {
+    "mode": "dictionary_free_qap_perm_then_res",
+    "evidentiary_status": "Exploratory diagnostic (zero dictionaries, zero anchors)",
+    "bnd_weight": 0.5,
+    "exact_common8_perms": 40320,
+    "conventions": {
+      "omission": {
+        "LINEAR_B": {
+          "winner": "greek",
+          "n_perms": 40320,
+          "families": {
+            "anatolian": {
+              "r": -0.2226,
+              "margin": -0.8829,
+              "p_single": 0.5432,
+              "p_margin": 0.98497,
+              "p_max_margin": 1.0
+            },
+            "ba_semitic": {
+              "r": 0.3469,
+              "margin": -0.3134,
+              "p_single": 0.0784,
+              "p_margin": 0.80712,
+              "p_max_margin": 1.0
+            },
+            "egyptian": {
+              "r": 0.042,
+              "margin": -0.6184,
+              "p_single": 0.67721,
+              "p_margin": 0.99283,
+              "p_max_margin": 1.0
+            },
+            "greek": {
+              "r": 0.6604,
+              "margin": 0.3134,
+              "p_single": 2e-05,
+              "p_margin": 0.00084,
+              "p_max_margin": 0.02051
+            },
+            "hattic": {
+              "r": -0.351,
+              "margin": -1.0113,
+              "p_single": 0.97312,
+              "p_margin": 0.99993,
+              "p_max_margin": 1.0
+            },
+            "hurrian": {
+              "r": -0.4447,
+              "margin": -1.1051,
+              "p_single": 0.95159,
+              "p_margin": 0.99993,
+              "p_max_margin": 1.0
+            },
+            "sumerian": {
+              "r": -0.1349,
+              "margin": -0.7953,
+              "p_single": 0.96314,
+              "p_margin": 1.0,
+              "p_max_margin": 1.0
+            }
+          }
+        },
+        "LA_ALL_505": {
+          "winner": "ba_semitic",
+          "n_perms": 40320,
+          "families": {
+            "anatolian": {
+              "r": -0.1846,
+              "margin": -0.5585,
+              "p_single": 0.51384,
+              "p_margin": 0.68733,
+              "p_max_margin": 1.0
+            },
+            "ba_semitic": {
+              "r": 0.3738,
+              "margin": 0.2062,
+              "p_single": 0.03867,
+              "p_margin": 0.05422,
+              "p_max_margin": 0.12865
+            },
+            "egyptian": {
+              "r": 0.06,
+              "margin": -0.3138,
+              "p_single": 0.62341,
+              "p_margin": 0.85647,
+              "p_max_margin": 1.0
+            },
+            "greek": {
+              "r": 0.1676,
+              "margin": -0.2062,
+              "p_single": 0.14819,
+              "p_margin": 0.38286,
+              "p_max_margin": 1.0
+            },
+            "hattic": {
+              "r": -0.1332,
+              "margin": -0.507,
+              "p_single": 0.66505,
+              "p_margin": 0.7905,
+              "p_max_margin": 1.0
+            },
+            "hurrian": {
+              "r": -0.2825,
+              "margin": -0.6564,
+              "p_single": 0.66181,
+              "p_margin": 0.79923,
+              "p_max_margin": 1.0
+            },
+            "sumerian": {
+              "r": -0.1053,
+              "margin": -0.4791,
+              "p_single": 0.92096,
+              "p_margin": 0.95461,
+              "p_max_margin": 1.0
+            }
+          }
+        },
+        "LA_HT": {
+          "winner": "ba_semitic",
+          "n_perms": 40320,
+          "families": {
+            "anatolian": {
+              "r": -0.1883,
+              "margin": -0.5819,
+              "p_single": 0.5627,
+              "p_margin": 0.80885,
+              "p_max_margin": 1.0
+            },
+            "ba_semitic": {
+              "r": 0.3936,
+              "margin": 0.2804,
+              "p_single": 0.01329,
+              "p_margin": 0.01372,
+              "p_max_margin": 0.04236
+            },
+            "egyptian": {
+              "r": -0.0165,
+              "margin": -0.4101,
+              "p_single": 0.78787,
+              "p_margin": 0.95352,
+              "p_max_margin": 1.0
+            },
+            "greek": {
+              "r": 0.1132,
+              "margin": -0.2804,
+              "p_single": 0.22034,
+              "p_margin": 0.54325,
+              "p_max_margin": 1.0
+            },
+            "hattic": {
+              "r": 0.0214,
+              "margin": -0.3721,
+              "p_single": 0.27522,
+              "p_margin": 0.6068,
+              "p_max_margin": 1.0
+            },
+            "hurrian": {
+              "r": -0.3011,
+              "margin": -0.6947,
+              "p_single": 0.74261,
+              "p_margin": 0.87418,
+              "p_max_margin": 1.0
+            },
+            "sumerian": {
+              "r": -0.1108,
+              "margin": -0.5044,
+              "p_single": 0.92889,
+              "p_margin": 0.9724,
+              "p_max_margin": 1.0
+            }
+          }
+        },
+        "LA_NON_HT": {
+          "winner": "ba_semitic",
+          "n_perms": 40320,
+          "families": {
+            "anatolian": {
+              "r": -0.1792,
+              "margin": -0.4131,
+              "p_single": 0.52426,
+              "p_margin": 0.4595,
+              "p_max_margin": 1.0
+            },
+            "ba_semitic": {
+              "r": 0.2338,
+              "margin": 0.0173,
+              "p_single": 0.21984,
+              "p_margin": 0.2815,
+              "p_max_margin": 0.87619
+            },
+            "egyptian": {
+              "r": 0.0635,
+              "margin": -0.1703,
+              "p_single": 0.63857,
+              "p_margin": 0.60947,
+              "p_max_margin": 1.0
+            },
+            "greek": {
+              "r": 0.2165,
+              "margin": -0.0173,
+              "p_single": 0.07924,
+              "p_margin": 0.09008,
+              "p_max_margin": 1.0
+            },
+            "hattic": {
+              "r": -0.1896,
+              "margin": -0.4235,
+              "p_single": 0.79035,
+              "p_margin": 0.65826,
+              "p_max_margin": 1.0
+            },
+            "hurrian": {
+              "r": -0.2152,
+              "margin": -0.4491,
+              "p_single": 0.44253,
+              "p_margin": 0.41835,
+              "p_max_margin": 1.0
+            },
+            "sumerian": {
+              "r": -0.0215,
+              "margin": -0.2553,
+              "p_single": 0.81845,
+              "p_margin": 0.79578,
+              "p_max_margin": 1.0
+            }
+          }
+        },
+        "LA_VOT_116": {
+          "winner": "ba_semitic",
+          "n_perms": 40320,
+          "families": {
+            "anatolian": {
+              "r": -0.0523,
+              "margin": -0.3651,
+              "p_single": 0.30094,
+              "p_margin": 0.53217,
+              "p_max_margin": 1.0
+            },
+            "ba_semitic": {
+              "r": 0.3128,
+              "margin": 0.2117,
+              "p_single": 0.02135,
+              "p_margin": 0.01411,
+              "p_max_margin": 0.07252
+            },
+            "egyptian": {
+              "r": -0.0639,
+              "margin": -0.3767,
+              "p_single": 0.89162,
+              "p_margin": 0.96101,
+              "p_max_margin": 1.0
+            },
+            "greek": {
+              "r": 0.1011,
+              "margin": -0.2117,
+              "p_single": 0.17054,
+              "p_margin": 0.38857,
+              "p_max_margin": 1.0
+            },
+            "hattic": {
+              "r": -0.0673,
+              "margin": -0.3801,
+              "p_single": 0.55037,
+              "p_margin": 0.69521,
+              "p_max_margin": 1.0
+            },
+            "hurrian": {
+              "r": 0.0111,
+              "margin": -0.3017,
+              "p_single": 0.04261,
+              "p_margin": 0.27624,
+              "p_max_margin": 1.0
+            },
+            "sumerian": {
+              "r": -0.2049,
+              "margin": -0.5177,
+              "p_single": 0.9875,
+              "p_margin": 0.99127,
+              "p_max_margin": 1.0
+            }
+          }
+        },
+        "LA_VOT_NOTOPO": {
+          "winner": "ba_semitic",
+          "n_perms": 40320,
+          "families": {
+            "anatolian": {
+              "r": -0.0062,
+              "margin": -0.3311,
+              "p_single": 0.18698,
+              "p_margin": 0.46054,
+              "p_max_margin": 1.0
+            },
+            "ba_semitic": {
+              "r": 0.3248,
+              "margin": 0.2175,
+              "p_single": 0.01404,
+              "p_margin": 0.0123,
+              "p_max_margin": 0.07051
+            },
+            "egyptian": {
+              "r": -0.0932,
+              "margin": -0.418,
+              "p_single": 0.91595,
+              "p_margin": 0.97121,
+              "p_max_margin": 1.0
+            },
+            "greek": {
+              "r": 0.1074,
+              "margin": -0.2175,
+              "p_single": 0.16778,
+              "p_margin": 0.39467,
+              "p_max_margin": 1.0
+            },
+            "hattic": {
+              "r": -0.0439,
+              "margin": -0.3687,
+              "p_single": 0.49013,
+              "p_margin": 0.67572,
+              "p_max_margin": 1.0
+            },
+            "hurrian": {
+              "r": 0.0411,
+              "margin": -0.2838,
+              "p_single": 0.02723,
+              "p_margin": 0.23812,
+              "p_max_margin": 1.0
+            },
+            "sumerian": {
+              "r": -0.2678,
+              "margin": -0.5926,
+              "p_single": 0.99593,
+              "p_margin": 0.99722,
+              "p_max_margin": 1.0
+            }
+          }
+        }
+      },
+      "plene": {
+        "LINEAR_B": {
+          "winner": "greek",
+          "n_perms": 40320,
+          "families": {
+            "anatolian": {
+              "r": 0.0682,
+              "margin": -0.6053,
+              "p_single": 0.01729,
+              "p_margin": 0.56096,
+              "p_max_margin": 1.0
+            },
+            "ba_semitic": {
+              "r": 0.2548,
+              "margin": -0.4187,
+              "p_single": 0.16659,
+              "p_margin": 0.89303,
+              "p_max_margin": 1.0
+            },
+            "egyptian": {
+              "r": 0.1305,
+              "margin": -0.5431,
+              "p_single": 0.54901,
+              "p_margin": 0.98797,
+              "p_max_margin": 1.0
+            },
+            "greek": {
+              "r": 0.6735,
+              "margin": 0.4187,
+              "p_single": 2e-05,
+              "p_margin": 0.0001,
+              "p_max_margin": 0.00893
+            },
+            "hattic": {
+              "r": -0.5026,
+              "margin": -1.1762,
+              "p_single": 0.99816,
+              "p_margin": 1.0,
+              "p_max_margin": 1.0
+            },
+            "hurrian": {
+              "r": -0.4699,
+              "margin": -1.1435,
+              "p_single": 0.98534,
+              "p_margin": 0.99985,
+              "p_max_margin": 1.0
+            },
+            "sumerian": {
+              "r": -0.1766,
+              "margin": -0.8501,
+              "p_single": 0.99,
+              "p_margin": 1.0,
+              "p_max_margin": 1.0
+            }
+          }
+        },
+        "LA_ALL_505": {
+          "winner": "ba_semitic",
+          "n_perms": 40320,
+          "families": {
+            "anatolian": {
+              "r": 0.0558,
+              "margin": -0.2934,
+              "p_single": 0.03137,
+              "p_margin": 0.13549,
+              "p_max_margin": 1.0
+            },
+            "ba_semitic": {
+              "r": 0.3492,
+              "margin": 0.2572,
+              "p_single": 0.04308,
+              "p_margin": 0.01902,
+              "p_max_margin": 0.14075
+            },
+            "egyptian": {
+              "r": 0.0815,
+              "margin": -0.2676,
+              "p_single": 0.64826,
+              "p_margin": 0.78941,
+              "p_max_margin": 1.0
+            },
+            "greek": {
+              "r": 0.0919,
+              "margin": -0.2572,
+              "p_single": 0.23507,
+              "p_margin": 0.39869,
+              "p_max_margin": 1.0
+            },
+            "hattic": {
+              "r": -0.2956,
+              "margin": -0.6448,
+              "p_single": 0.9217,
+              "p_margin": 0.90724,
+              "p_max_margin": 1.0
+            },
+            "hurrian": {
+              "r": -0.3229,
+              "margin": -0.672,
+              "p_single": 0.88557,
+              "p_margin": 0.87354,
+              "p_max_margin": 1.0
+            },
+            "sumerian": {
+              "r": -0.0083,
+              "margin": -0.3575,
+              "p_single": 0.83534,
+              "p_margin": 0.87765,
+              "p_max_margin": 1.0
+            }
+          }
+        },
+        "LA_HT": {
+          "winner": "ba_semitic",
+          "n_perms": 40320,
+          "families": {
+            "anatolian": {
+              "r": 0.0563,
+              "margin": -0.3394,
+              "p_single": 0.03058,
+              "p_margin": 0.19772,
+              "p_max_margin": 1.0
+            },
+            "ba_semitic": {
+              "r": 0.3957,
+              "margin": 0.3294,
+              "p_single": 0.01096,
+              "p_margin": 0.00412,
+              "p_max_margin": 0.07284
+            },
+            "egyptian": {
+              "r": 0.0222,
+              "margin": -0.3735,
+              "p_single": 0.77691,
+              "p_margin": 0.93507,
+              "p_max_margin": 1.0
+            },
+            "greek": {
+              "r": 0.0663,
+              "margin": -0.3294,
+              "p_single": 0.27413,
+              "p_margin": 0.52488,
+              "p_max_margin": 1.0
+            },
+            "hattic": {
+              "r": -0.1538,
+              "margin": -0.5495,
+              "p_single": 0.63733,
+              "p_margin": 0.7651,
+              "p_max_margin": 1.0
+            },
+            "hurrian": {
+              "r": -0.3675,
+              "margin": -0.7632,
+              "p_single": 0.95925,
+              "p_margin": 0.96064,
+              "p_max_margin": 1.0
+            },
+            "sumerian": {
+              "r": -0.0575,
+              "margin": -0.4532,
+              "p_single": 0.87984,
+              "p_margin": 0.92991,
+              "p_max_margin": 1.0
+            }
+          }
+        },
+        "LA_NON_HT": {
+          "winner": "ba_semitic",
+          "n_perms": 40320,
+          "families": {
+            "anatolian": {
+              "r": 0.0621,
+              "margin": -0.0885,
+              "p_single": 0.03633,
+              "p_margin": 0.02421,
+              "p_max_margin": 1.0
+            },
+            "ba_semitic": {
+              "r": 0.1506,
+              "margin": 0.0048,
+              "p_single": 0.33869,
+              "p_margin": 0.20838,
+              "p_max_margin": 0.9714
+            },
+            "egyptian": {
+              "r": 0.1004,
+              "margin": -0.0503,
+              "p_single": 0.62696,
+              "p_margin": 0.43123,
+              "p_max_margin": 1.0
+            },
+            "greek": {
+              "r": 0.1458,
+              "margin": -0.0048,
+              "p_single": 0.14154,
+              "p_margin": 0.06634,
+              "p_max_margin": 1.0
+            },
+            "hattic": {
+              "r": -0.3091,
+              "margin": -0.4598,
+              "p_single": 0.93767,
+              "p_margin": 0.66215,
+              "p_max_margin": 1.0
+            },
+            "hurrian": {
+              "r": -0.1793,
+              "margin": -0.3299,
+              "p_single": 0.50342,
+              "p_margin": 0.24799,
+              "p_max_margin": 1.0
+            },
+            "sumerian": {
+              "r": 0.0168,
+              "margin": -0.1339,
+              "p_single": 0.81215,
+              "p_margin": 0.57622,
+              "p_max_margin": 1.0
+            }
+          }
+        },
+        "LA_VOT_116": {
+          "winner": "ba_semitic",
+          "n_perms": 40320,
+          "families": {
+            "anatolian": {
+              "r": -0.1061,
+              "margin": -0.3296,
+              "p_single": 0.27371,
+              "p_margin": 0.29559,
+              "p_max_margin": 1.0
+            },
+            "ba_semitic": {
+              "r": 0.2235,
+              "margin": 0.1961,
+              "p_single": 0.06565,
+              "p_margin": 0.00809,
+              "p_max_margin": 0.22066
+            },
+            "egyptian": {
+              "r": -0.034,
+              "margin": -0.2575,
+              "p_single": 0.90702,
+              "p_margin": 0.89824,
+              "p_max_margin": 1.0
+            },
+            "greek": {
+              "r": 0.0266,
+              "margin": -0.197,
+              "p_single": 0.29462,
+              "p_margin": 0.30694,
+              "p_max_margin": 1.0
+            },
+            "hattic": {
+              "r": -0.1661,
+              "margin": -0.3897,
+              "p_single": 0.74769,
+              "p_margin": 0.62949,
+              "p_max_margin": 1.0
+            },
+            "hurrian": {
+              "r": 0.0112,
+              "margin": -0.2124,
+              "p_single": 0.12101,
+              "p_margin": 0.17666,
+              "p_max_margin": 1.0
+            },
+            "sumerian": {
+              "r": 0.0274,
+              "margin": -0.1961,
+              "p_single": 0.70694,
+              "p_margin": 0.63797,
+              "p_max_margin": 1.0
+            }
+          }
+        },
+        "LA_VOT_NOTOPO": {
+          "winner": "ba_semitic",
+          "n_perms": 40320,
+          "families": {
+            "anatolian": {
+              "r": -0.0702,
+              "margin": -0.3084,
+              "p_single": 0.20528,
+              "p_margin": 0.26431,
+              "p_max_margin": 1.0
+            },
+            "ba_semitic": {
+              "r": 0.2382,
+              "margin": 0.1696,
+              "p_single": 0.05355,
+              "p_margin": 0.01319,
+              "p_max_margin": 0.27964
+            },
+            "egyptian": {
+              "r": -0.0763,
+              "margin": -0.3144,
+              "p_single": 0.93993,
+              "p_margin": 0.94546,
+              "p_max_margin": 1.0
+            },
+            "greek": {
+              "r": 0.0218,
+              "margin": -0.2163,
+              "p_single": 0.30915,
+              "p_margin": 0.33819,
+              "p_max_margin": 1.0
+            },
+            "hattic": {
+              "r": -0.1464,
+              "margin": -0.3846,
+              "p_single": 0.69519,
+              "p_margin": 0.615,
+              "p_max_margin": 1.0
+            },
+            "hurrian": {
+              "r": 0.0685,
+              "margin": -0.1696,
+              "p_single": 0.05179,
+              "p_margin": 0.12371,
+              "p_max_margin": 1.0
+            },
+            "sumerian": {
+              "r": -0.02,
+              "margin": -0.2581,
+              "p_single": 0.79839,
+              "p_margin": 0.75317,
+              "p_max_margin": 1.0
+            }
+          }
+        }
+      }
+    }
+  }
+}

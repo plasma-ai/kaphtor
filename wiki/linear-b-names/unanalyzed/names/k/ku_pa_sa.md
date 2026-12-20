@@ -40,6 +40,7 @@ Place name (No Greek etymology) · `𐀓𐀞𐀭`.
 |---|---|---|---|---|---|
 | Kassite | Kurpa-Saḫ (Ku-ur-pa-Za-aḫ) | rejected | Balkan 1954 p. 68 (List 1), citing OIP 57 p. 230 (Nuzi). KN V(2) 145.3, DAMOS 139, hand 124-F | di Mino (corpus evaluation), on a Nuzi Kassite compound in Balkan 1954 | On p. 68, Balkan (1954) parses Kurpa-Saḫ (Ku-ur-pa-Za-aḫ, variants Gu-ur-pa-Za-aḫ, Gur-ba-Za-aḫ) as a three-element theophoric personal name containing the Kassite sun god Saḫ (kur + ba + Saḫ), attested at Nuzi. Equating that compound with the western Cretan toponym ku-pa-sa on KN V(2) 145.3 deletes medial -r- and final -ḫ while conflating an anthroponym with a place designation. |
 | Mycenaean Greek context | \]ku-pa-si-ja | control | KN Vf 1043.B (\]-p̣ạ-si-ja /), DAMOS 951, hand 125; KN Fh 462.1 (\]-si-ja), DAMOS 429, hand 141?. DMic I 405; DMic Supl. 2020 p. 197; Killen 2024 p. 982 | Killen–Olivier (KT VI) and Aura Jorro via DMic | KT VI and Aura Jorro in DMic Supl. 2020 (197) restore \]ku-pa-si-ja as the feminine ethnic derived from ku-pa-sa, paralleling da-\*22-ti-ja from da-\*22-to. On KN V(2) 145 itself, ku-pa-sa stands directly between the western Cretan toponyms u-du-ru-wo and ka-ta-ra-pi, placing it inside the local pre-Greek -s(s)a stratum. |
+| Middle Assyrian context, place name | ku-ba-sa | weak | KAJ 143, ORACC P282156.11 | di Mino | Kubasa, a settlement. All three signs agree, but nothing links the two places. |
 
 ## Attestations (DAMOS)
 

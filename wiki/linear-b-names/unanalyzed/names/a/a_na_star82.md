@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["MY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # a-na-*82
@@ -32,7 +32,7 @@ Female personal name (Footnote only).
 | Standing | Unanalyzed |
 | Greek certainty | Footnote only |
 | Greek candidates | ἄναστο |
-| Consonantal skeleton | `n-\*82` |
+| Consonantal skeleton | `n-*82` |
 | Undeciphered signs | \*82 ([[wiki/linear-b-names/guide/undeciphered_signs\|all undeciphered-sign names]]) |
 
 ## Compared forms

@@ -51,7 +51,7 @@ updated: 2026-12-15T20:22:23Z
 |---|---|
 | Egyptian | sr 'nobleman; official' (Wb 4, 188.3–189.9) |
 | Luwian | sarnu(wa)- 'to lay waste' (ACLT s.v.) |
-| Hurrian | šūri 'weapon' (Laroche GLH 245) |
+| Hurrian | šauri 'weapon' (Laroche GLH 219) |
 
 ## Attestations
 
@@ -61,6 +61,6 @@ updated: 2026-12-15T20:22:23Z
 
 ## Notes
 
-Face β of the olive-green steatite three-sided prism CHIC_271 from Malia, 041-031-011 with the direction open, read here from 011 (HM 97; CHIC 1996, 269), with 031 in italics, as doubtful; read with it, the face gives s-r-n whole. Santamaría (2023; 2025, §86) takes the prism for probable pseudo-writing or a trial piece. The Hebrew plural sarnê shows the base \*sarn-: RE writes the r of the cluster, its e dead, and NU the nominative nu, as in qa\*-da\*-ru qadru. Ugaritic srn may be an Anatolian loan (Garbini, cited in DULAT 759); the Hebrew Bible has the word only for the Philistine lords. Rival: the face read from 041, nu\*-re-si\*, on the stem of nu\*-re-\[044\] on δ of the Malia prism CHIC_307, Nūr- 'light', Ugaritic nr 'lamp' (DULAT 633).
+Face β of the olive-green steatite three-sided prism CHIC_271 from Malia, 041-031-011 with the direction open, read here from 011 (HM 97; CHIC 1996, 263), with 031 in italics, as doubtful; read with it, the face gives s-r-n whole. Santamaría (2023; 2025, §86) takes the prism for probable pseudo-writing or a trial piece. The Hebrew plural sarnê shows the base \*sarn-: RE writes the r of the cluster, its e dead, and NU the nominative nu, as in qa\*-da\*-ru\* qadru. Ugaritic srn may be an Anatolian loan (Garbini, cited in DULAT 759); the Hebrew Bible has the word only for the Philistine lords. Rival: the face read from 041, nu\*-re-si\*, on the stem of nu\*-re-mu\* on δ of the Malia prism CHIC_307, Nūr- 'light', Ugaritic nr 'lamp' (DULAT 633).
 
 <!-- END kaphtor:record -->

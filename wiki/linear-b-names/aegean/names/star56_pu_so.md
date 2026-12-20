@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["TH"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:36Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # *56-pu-so
@@ -31,7 +31,7 @@ updated: 2026-12-17T17:41:36Z
 | Language layer | [[wiki/linear-b-names/aegean/_index\|Aegean]] |
 | Standing | Candidate |
 | Greek certainty | No Greek etymology |
-| Consonantal skeleton | `\*56-p-s` |
+| Consonantal skeleton | `*56-p-s` |
 | Root or stratum | Pre-Greek / Minoan \*56-pu-so stem |
 | Undeciphered signs | \*56 ([[wiki/linear-b-names/guide/undeciphered_signs\|all undeciphered-sign names]]) |
 

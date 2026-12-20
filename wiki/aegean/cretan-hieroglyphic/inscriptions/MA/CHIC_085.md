@@ -9,7 +9,7 @@ site: "Malia (Quartier Mu)"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-10T16:50:26Z
+updated: 2026-12-21T15:12:00Z
 ---
 
 # CHIC_085—Two-faced lame #085
@@ -47,13 +47,13 @@ updated: 2026-12-10T16:50:26Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_068|CH_068]] (feathered double-stem / parallel fronded vertical), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_068|CH_068]] (two parallel branches), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt).
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/28B_TA\|\*28B-TA₂\*]] | `068-061` | Tier 0 (UNASSIGNED) | unassigned entry, the whole text of a Malia Quartier Mu lame |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/I_TA\|I\*-TA₂\*]] | `068-061` | Tier 1 (SPECULATIVE) | sign, mark |
 
 ## External viewers and seal records
 

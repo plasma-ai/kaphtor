@@ -55,8 +55,8 @@ updated: 2026-12-13T14:34:21Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: 044-005 \| beta: 006-041 &gt;&lt; |
-| Words | \[044\]-Ṯ, QA\*-NU\* |
-| Gloss | \[044\]-ṯ \| reed (qa\*-nu\*, qanu) |
+| Words | MU\*-Ṯ, QA\*-NU\* |
+| Gloss | boy (mu\*-ṯ, muṯu) \| reed (qa\*-nu\*, qanu) |
 | Notes | Three-sided prism of blackish-brown steatite from Kritsa (AM AE.1771; CHIC 1996, 255). The Lakonia prism CHIC_268 has qa\*-na\* beside the same 044-005. Read the other way, β gives nu\*-qa\*. |
 
 ## Lexicon entries attested
@@ -64,7 +64,7 @@ updated: 2026-12-13T14:34:21Z
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/QA_NU\|QA\*-NU\*]] | `006-041` | Tier 1 (SPECULATIVE) | reed, cane |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044\|&#91;044&#93;-Ṯ]] | `044-005` | Tier 0 (UNASSIGNED) | unassigned group of the seals and sealings, counted 40\[ on the Knossos bar CHIC_059 |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/MU\|MU\*-Ṯ]] | `044-005` | Tier 1 (SPECULATIVE) | boy, infant (seal formula) |
 
 ## Source
 

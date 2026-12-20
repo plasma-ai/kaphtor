@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # i-ro-to
@@ -46,7 +46,7 @@ Part of three consecutive -to personal names on KN C(2) 912.4–6 with zero Gree
 |---|---|---|---|---|---|
 | Linear B, Knossos | pu-na-to / \[•\]-qa-to | control | KN C(2) 912.4–6, DAMOS 843. CoMIK I 371. DMic I 287. Killen 2024, 963. Jiménez Delgado 2024, Ariadne suppl. 5, 439–441 | Jiménez Delgado 2024, 439–441; di Mino | Hand 111 enters three masculine -to names on consecutive lines of KN C(2) 912 (cited as C(4) in Jiménez Delgado 2024, 440 Table 2): \[•\]-qa-to (.4), pu-na-to (.5, paired with Cretan toponym pu-na-so), and i-ro-to (.6, followed by OVIS:m 80). Co-occurrence beside wa-du-na-ro, ka-sa-ro, and a-\*56-no anchors i-ro-to in the Knossian Pre-Greek -to cohort; Killen (2024, 963) offers no Greek gloss. |
 | Linear B, Thebes | i-ru | control | KN C(2) 912.6, DAMOS 843; TH Z 866, 867, DAMOS 5778, 5779. DMic I 287 | di Mino | Painted stirrup jars TH Z 866 and 867 have the short Cretan-provenance personal name i-ru. Two shared initial signs alone do not establish stem identity with trisyllabic i-ro-to. |
-| Linear A | I-RU-JA | weak | KN C(2) 912.6, DAMOS 843; HT 7a.2, GORILA I 15. di Mino, data/linear-a/lexicon.json s.v. I-RU-JA | di Mino | Haghia Triada tablet HT 7a.2 has I-RU-JA 3 opening a personnel list. While I-RU- aligns with i-ro- under an u/o vowel shift, final -JA diverges from -to, and di Mino's Semitic reading ʾIlūya fits a distinct morphological formation. |
+| Linear A | I-RU-JA | weak | KN C(2) 912.6, DAMOS 843; HT 7a.2, GORILA I 15. di Mino, data/linear-a/lexicon.json s.v. I-RU-JA | di Mino | Haghia Triada tablet HT 7a.2 has I-RU-JA 3 opening a personnel list. While I-RU- aligns with i-ro- under an u/o vowel shift, final -JA diverges from -to, and di Mino's Semitic reading ʾIlūya fits a distinct morphological formation. Project reading (SPECULATIVE, personal_name): ʾIlūya—personal name, 'My god' (di Mino, data/linear-a/lexicon.json s.v. I-RU-JA) |
 
 ## Attestations (DAMOS)
 

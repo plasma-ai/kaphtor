@@ -374,24 +374,30 @@ def run_kernel_e_open_steelman(tables: r.Tables, signs: set, n_perm: int = 1000)
     }
 
 
-def run_kernel_c_open_steelman(tables: r.Tables, signs: set, k_top: int = 300, n_perm: int = 1000) -> dict:
+def run_kernel_c_open_steelman(tables: r.Tables, signs: set, k_top: int = 3000, n_perm: int = 1000) -> dict:
     """Kernel C isolating pure shipped Luwian tokens from Hittite on IO Za 2."""
     sign_table = a.load_signs()
-    lexicons = lc.build_size_locked_lexicons(k_top=k_top, conv="plene")
     luw_docs, _ = lid.written_docs(lid.segment_docs("luwian"), "luwian", "plene", tables, signs)
     c_luw = collections.Counter(w for _, ws in luw_docs for w in ws)
-    lexicons["luwian_only_lit"] = [w for w, _ in c_luw.most_common(k_top)]
-
-    io_words = [tuple(a.keys(w, sign_table)) for w in lc.IO_ZA_2_STRICT]
-    results = {
-        arm: lc.perm_z_score(io_words, vocab, n_perm=n_perm, seed=20261122, tau=0.35)
-        for arm, vocab in lexicons.items()
-    }
+    lms, bg_lp, default_bg = lc.build_inflected_models(
+        k_types=k_top, conv="plene", extra_arms={"luwian_only": c_luw}
+    )
+    res = lc.eval_slice(
+        "IO_ZA_2_7",
+        lc.IO_ZA_2_STRICT,
+        lms,
+        bg_lp,
+        default_bg,
+        sign_table,
+        n_perm=n_perm,
+        perm_mode="full12",
+        seed=20261218,
+    )
     return {
-        "k_top": k_top,
-        "vocab_sizes": {k: len(v) for k, v in lexicons.items()},
+        "k_types_per_arm": res["k_types_per_arm"],
+        "vocab_sizes": {k: lm.n_types for k, lm in lms.items()},
         "n_perm": n_perm,
-        "io_za_2_scores": dict(sorted(results.items(), key=lambda kv: -kv[1]["score"])),
+        "io_za_2_eval": res,
     }
 
 
@@ -412,7 +418,7 @@ def run_all(n_perm_h: int = 1000, n_perm_j: int = 2000, n_perm_ec: int = 1000) -
         "kernel_h_onomastics": run_kernel_h_steelman(tables, signs, n_perm=n_perm_h),
         "kernel_j_auto_anchors": run_kernel_j_open_steelman(tables, signs, n_perm=n_perm_j),
         "kernel_e_verbs": run_kernel_e_open_steelman(tables, signs, n_perm=n_perm_ec),
-        "kernel_c_liturgy": run_kernel_c_open_steelman(tables, signs, k_top=300, n_perm=n_perm_ec),
+        "kernel_c_liturgy": run_kernel_c_open_steelman(tables, signs, k_top=3000, n_perm=n_perm_ec),
     }
 
 
@@ -464,7 +470,12 @@ def main(argv: list[str] | None = None) -> int:
         s_res = b["languages"]["semitic"]
         print(f"  {k}: winner={b['winner']} (dLL={b['delta_ll']}) | semitic LL={s_res['ll']} (p_c={s_res['p_concept']}) | anatolian LL={a_res['ll']} (p_c={a_res['p_concept']})")
     print(f"Kernel E (budget={ke['budget_per_arm']}): winner={ke['winner']} | fits={ke['fits']}")
-    print(f"Kernel C (IO Za 2, K=300): { {k: v['z_perm'] for k, v in kc['io_za_2_scores'].items()} }")
+    kc_eval = kc["io_za_2_eval"]
+    print(
+        f"Kernel C (IO Za 2, K={kc['k_types_per_arm']}): winner={kc_eval['winner']} "
+        f"| SemM={kc_eval['sem_margin_bits']:+.2f}b (Z={kc_eval['z_sem_margin']:+.2f}) "
+        f"| pSemM={kc_eval['p_sem_margin']:.5f} pMaxM={kc_eval['p_max_margin']:.5f}"
+    )
     return 0
 
 

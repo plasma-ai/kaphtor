@@ -57,18 +57,18 @@ updated: 2026-12-10T16:50:26Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: 044-049 \| beta: X 029-077-049 \| gamma: X 057-034-056 \| delta: X 044-005 {!} |
-| Words | \[044\]-TA\*, TE\*-RU-TA\*, DA\*-SU-DU, \[044\]-Ṯ |
-| Gloss | \[044\]-ta\* \| abundance (te\*-ru-ta\*, ṯarwat-) \| da\*-su-du (seal formula) \| \[044\]-ṯ, with a cat's head |
+| Words | MU\*-TA\*, TE\*-RU-TA\*, DA\*-SU-DU, MU\*-Ṯ |
+| Gloss | man (mu\*-ta\*, mutu) \| abundance (te\*-ru-ta\*, ṯarwat-) \| he of the field (da\*-su-du, ḏā-ŝadû) \| boy (mu\*-ṯ, muṯu), with a cat's head |
 | Notes | Dark grey jasper prism (HM 1537; CHIC 1996, 276–277): α 044-049; β X te\*-ru-ta\*; γ X da\*-su-du, with 056 in italics, as doubtful; δ X 044-005 and a cat's head. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_SU_DU\|DA\*-SU-DU]] | `057-034-056` | Tier 1 (SPECULATIVE) | seal formula (prefixal da- extension of su-du) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_SU_DU\|DA\*-SU-DU]] | `057-034-056` | Tier 1 (SPECULATIVE) | he of the field (seal formula) |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/TE_RU_TA\|TE\*-RU-TA\*]] | `029-077-049` | Tier 1 (SPECULATIVE) | abundance, fertility |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | unassigned group of the seals and the Knossos accounts; on the bar CHIC_056 it stands beside each amount at about a tenth of it |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044\|&#91;044&#93;-Ṯ]] | `044-005` | Tier 0 (UNASSIGNED) | unassigned group of the seals and sealings, counted 40\[ on the Knossos bar CHIC_059 |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/MU_TA\|MU\*-TA\*]] | `044-049` | Tier 1 (SPECULATIVE) | man, member |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/MU\|MU\*-Ṯ]] | `044-005` | Tier 1 (SPECULATIVE) | boy, infant (seal formula) |
 
 ## External viewers and seal records
 

@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["TH"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # ko-du-*22-je
@@ -32,7 +32,7 @@ Female personal name (Hedged Greek: Κολύμβις, κολυμβίς).
 | Standing | Unanalyzed |
 | Greek certainty | Hedged Greek |
 | Greek candidates | Κολύμβις, κολυμβίς |
-| Consonantal skeleton | `k-d-\*22-y` |
+| Consonantal skeleton | `k-d-*22-y` |
 | Undeciphered signs | \*22 ([[wiki/linear-b-names/guide/undeciphered_signs\|all undeciphered-sign names]]) |
 
 ## Attestations (DAMOS)

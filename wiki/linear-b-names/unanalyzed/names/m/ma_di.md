@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # ma-di
@@ -41,7 +41,7 @@ Male personal name (Hedged Greek: Μαδύλος, Μηδύλλος, Μήδιος
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Linear A | MA-DI | candidate | HT 3 MA-DI 2, HT 69 MA-DI 4, HT 85b MA-DI 1, HT 97a.4 MA-DI 5, HT 118 MA-DI 15, PH(?) 31a MA-DI \*21M 1. GORILA I 159. KN As 603.2, Db 1168.B, DAMOS 551, 1074 | di Mino (corpus evaluation); DMic Supl. s.v. ma-di | Exact shared spelling on two signs. HT 97a places it after NA-TI in a list that includes PA-I-TO. The Linear B entries identify men. Transfer of a place name to a personal name and chance resemblance both remain possible. |
+| Linear A | MA-DI | candidate | HT 3 MA-DI 2, HT 69 MA-DI 4, HT 85b MA-DI 1, HT 97a.4 MA-DI 5, HT 118 MA-DI 15, PH(?) 31a MA-DI \*21M 1. GORILA I 159. KN As 603.2, Db 1168.B, DAMOS 551, 1074 | di Mino (corpus evaluation); DMic Supl. s.v. ma-di | Exact shared spelling on two signs. HT 97a places it after NA-TI in a list that includes PA-I-TO. The Linear B entries identify men. Transfer of a place name to a personal name and chance resemblance both remain possible. Project reading (SPECULATIVE, toponym): Maʾdi—place name: a unit of men and livestock in the HT rosters (di Mino, data/linear-a/onomasticon.json and data/linear-a/lexicon.json s.v. MA-DI) |
 | Amorite onomastic corpus | MA-DI-IA | speculative | Gelb AS 21 no. 4453, RA LXV 55 XIII 49. Compare nos. 4454–4455. Semitic root index 1704 | Gelb’s MAʾD-IJA; di Mino (corpus evaluation) | The proposed m-ʾ-d ‘many, much’ analysis shares ma-di before the Amorite ending. The glottal stop and loss of the ending require justification. This suggestion rests on the matching Linear A sequence, which cannot independently confirm it. |
 | Hurrian | Madi | candidate | de Martino 2011 p. 68, KBo 23.1 + and KBo 31.8 + IV 26. Compare KUB 9.2 | di Mino (corpus evaluation), on de Martino’s account of the Kummani priest | An independently attested personal name with the same syllables and a Hurrian analysis from madi ‘wisdom’. The agreement is short. Neither shared office nor a transmission route to Knossos is documented. This rival also leaves qo unexplained. |
 | Mycenaean Greek context | ma-di-je | candidate | TH Av 101.5, Fq 214.2, 254.3, 258.2, DAMOS 5201, 5235, 5252, 5254. DMic Supl. s.v. ma-di. Kazansky 2020 pp. 109–110 | DMic Supl. and Kazansky on the dative | The Theban recipient spelling fits a dative of the name written ma-di at Knossos. A shared inflection need not mean a shared bearer. The proposed genitive ma-di-jo on KH Z 3 depends on an uncertain sign. |

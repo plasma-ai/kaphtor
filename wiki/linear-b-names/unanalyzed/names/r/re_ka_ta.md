@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:49Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # re-ka-ta
@@ -37,7 +37,7 @@ Male personal name (No Greek etymology).
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Linear A | RI-KA-TA | weak | KN Bk 806.8, DAMOS 739. DMic II 237, Supl. 310. HT 146.5, GORILA I 241 | di Mino | RI-KA-TA 30 beside other entries of 30. The Knossos tablets have re-ka-ṭạ VIR. The first vowel and the contexts differ. |
+| Linear A | RI-KA-TA | weak | KN Bk 806.8, DAMOS 739. DMic II 237, Supl. 310. HT 146.5, GORILA I 241 | di Mino | RI-KA-TA 30 beside other entries of 30. The Knossos tablets have re-ka-ṭạ VIR. The first vowel and the contexts differ. Project reading (SPECULATIVE, toponym): Likata—Lyktos (place name); compare Egyptian Ri-ka-ta (di Mino, data/linear-a/onomasticon.json s.v. RI-KA-TA, data/lexicon.json s.v. RI-KA-TA) |
 | Egyptian transcription of an Aegean place | ri-ka-ta | control | KN Bk 806.8, DAMOS 739. DMic II 237, Supl. 310. Kom el-Hetan, base Eₙ no. 12. Davis 2026b, 81 table 2.24 n. 320 | Davis on the Egyptian form | Davis compares ru-ki-to, Λύκτος. Applying the place name to the Knossian man would require a separate argument. |
 
 ## Attestations (DAMOS)

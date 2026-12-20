@@ -5,21 +5,23 @@
     "CONFIRMED": "tier 4: Ideographic, phonetic, and cross-script bilingual convergence",
     "PROBABLE": "tier 3: Cross-script CH–Linear A formulaic anchor independently verified in both scripts",
     "CANDIDATE": "tier 2: All-PROBABLE/CANDIDATE sign sequence with exact Linear A or primary Bronze Age textual match and rival check",
-    "SPECULATIVE": "tier 1: Exploratory reading invoking SPECULATIVE sign values, short parallels, or structural accounting parses"
+    "SPECULATIVE": "tier 1: Exploratory reading invoking SPECULATIVE sign values, short parallels, or structural accounting parses",
+    "UNASSIGNED": "tier 0: Structurally catalogued inscription retained unassigned as an explicit negative control"
   },
   "summary": {
-    "total_translations": 93,
+    "total_translations": 152,
     "by_tier": {
       "tier_3_PROBABLE": 1,
       "tier_2_CANDIDATE": 10,
-      "tier_1_SPECULATIVE": 82
+      "tier_1_SPECULATIVE": 140,
+      "tier_0_UNASSIGNED": 1
     }
   },
   "translations": {
     "ARCHANES_FORMULA": {
-      "site": "Archanes/Phourni (4), Knossos (1), Moni Odigitria (1)",
-      "support": "seals (6)",
-      "material": "bone, soft stone",
+      "site": "Archanes/Phourni (5), Knossos (3), Gouves (1), Moni Odigitria (1), Crete, provenance unrecorded (1)",
+      "support": "seals (10), sealing (1)",
+      "material": "ivory, bone, stone, clay",
       "date": "EM III – MM IA (c. 2100–1900 BCE)",
       "words": [
         "A-SA-SA-RA-NE"
@@ -32,7 +34,7 @@
         "Linear A parallel: (J)A-SA-SA-RA-ME across 13+ libation tables (IO Za 2, PK Za 11, TL Za 1, etc.)"
       ],
       "symmetric_rivals": "",
-      "notes": "CHIC prints 095 in italics, as doubtful, on eight of the nine CHIC documents, and 052 on two; the five signs recur in the same split on all of them, whole and upright on CHIC_203. The formula continues in Linear A as (J)A-SA-SA-RA-ME 'in righteousness' on the libation tables.",
+      "notes": "CHIC prints 095 in italics, as doubtful, on eight of the nine CHIC documents, and 052 on two; the five signs recur in the same split on all of them but CHIC_179, broken after 095, and stand whole and upright on CHIC_203. The formula continues in Linear A as (J)A-SA-SA-RA-ME 'in righteousness' on the libation tables.",
       "source": "CHIC 1996; Kanta, Palaima & Perna 2022; di Mino"
     },
     "CHIC_154": {
@@ -62,10 +64,10 @@
       "words": [
         "A-JA",
         "SU-QA*-RE",
-        "[044]-Ṯ",
-        "[044]-TA*"
+        "MU*-Ṯ",
+        "MU*-TA*"
       ],
-      "translation": "'the Living One' (Goddess epithet / divine title, cf. Linear A SY Za 2 & PE Zc 4 A-JA) | Sokar (su-qa*-re, Sōkar) | [044]-ṯ | [044]-ta*",
+      "translation": "'the Living One' (Goddess epithet / divine title, cf. Linear A SY Za 2 & PE Zc 4 A-JA) | Sokar (su-qa*-re, Sōkar) | boy (mu*-ṯ, muṯu) | man (mu*-ta*, mutu)",
       "confidence": "CANDIDATE",
       "tier": 2,
       "primary_sources": [
@@ -81,19 +83,40 @@
       "site": "Siteia",
       "support": "Prisme à 4 faces (S)",
       "material": "Cornaline",
-      "focus_sequence": "042-038 ><",
+      "focus_sequence": "alpha: 057-034-056 | beta: 017-050 >< | gamma: 046-044 | delta: 042-038 ><",
       "words": [
+        "DA*-SU-DU",
+        "ḪU*-TI*",
         "A-JA"
       ],
-      "translation": "'the Living One' (Goddess epithet / divine title, cf. Linear A SY Za 2 & PE Zc 4 A-JA)",
+      "translation": "he of the field (da*-su-du, ḏā-ŝadû) ‖ Ḫudi (ḫu*-ti*, PN), MAN (001) ‖ na*-mu* ‖ 'the Living One' (a-ja;Goddess epithet / divine title, cf. Linear A SY Za 2 & PE Zc 4 A-JA)",
       "confidence": "CANDIDATE",
       "tier": 2,
       "primary_sources": [
         "Linear A A-JA on SY Za 2 (Syme stone libation table) and PE Zc 4 (Petras inked cup)"
       ],
       "symmetric_rivals": "",
-      "notes": "Siteia 4-sided prism: delta 042-038 >< paired with alpha 057-034-056 and gamma 046-044.",
+      "notes": "Siteia 4-sided prism: delta 042-038 >< paired with alpha 057-034-056 and gamma 046-044. Beta 017-050 >< is ḫu*-ti*, the name Ḫudi 'joy' (Ebla hu-ti, Pagan 1998), with the crouched man 001 beside it, in braces in CHIC, as the logogram MAN.",
       "source": "CHIC 1996; di Mino"
+    },
+    "CHIC_240": {
+      "site": "Siteia",
+      "support": "Prisme à 3 faces (S)",
+      "material": "Calcédoine",
+      "focus_sequence": "alpha: {001} 044-049",
+      "words": [
+        "MU*-TA*"
+      ],
+      "translation": "man (mu*-ta*, mutu), MAN (001)",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC 1996, 246–247 (HM/Coll. G. 3111)",
+        "MU*-TA*: Akkadian mutu 'husband; man, warrior' (CAD M/2 313); Ugaritic mt 'man' (DULAT 590–591)"
+      ],
+      "symmetric_rivals": "",
+      "notes": "Three-sided prism with one inscribed face. The crouched man 001 stands beside mu*-ta*, in braces in CHIC, as Ugarit scribes set LÚ 'man' before mu-ut-ša 'her husband' (RS 16.200).",
+      "source": "CHIC 1996; CAD; DULAT; di Mino"
     },
     "CHIC_061": {
       "site": "Knossos",
@@ -111,13 +134,14 @@
         "SU-DU-SA-TA* 1",
         "DU-NA*-NA* 12"
       ],
-      "translation": "]ri*-ṣu* 1 | noble (a-du-re, ʾaddūr) 1 ‖ ]•-su-du 1 | issue (wa*-si*-te*, wāṣīt) 1 ‖ ]• [1] | chief (na*-sa-i*, naśīʾ-) 1 ‖ ]ru*-ta* 1 | the sixth (su-du-sa-ta*, šudušt-) 1 ‖ vats (du-na*-na*) 12",
+      "translation": "]ri*-ṣu* 1 | noble (a-du-re, ʾaddūr) 1 ‖ ]•-su-du 1 | issue (wa*-si*-te*, wāṣīt) 1 ‖ ]• [1] | chief (na*-sa-i*, naśīʾ-) 1 ‖ ]ru*-ta* 1 | Šu-Dusadu (su-du-sa-ta*, PN) 1 ‖ vats (du-na*-na*) 12",
       "confidence": "CANDIDATE",
       "tier": 2,
       "primary_sources": [
         "CHIC 1996, 115 (KN Hh (04) 06, HM 1297): faces a–d broken at the left; 009 on c and 092 on d in italics",
         "DULAT 21 s.v. ảdr (I) & ảdr (II): syll. Ug. a-du-rù (Ug 5 137 = RS 20.123+ II:34), EA Akk. a-du-ri (EA 256:24)",
-        "KTU 4.195:5 l ảḥd ảdr ('for 1 granary'), KTU 4.246:7 yn.. l ảdrm ('wine for the nobles'); CAD A/1 129 f. adru",
+        "KTU 4.195:5 l ảḥd ảdr ('for 1 granary'), KTU 4.246:7 yn. l ảdrm ('wine for the nobles'); CAD A/1 129 f. adru",
+        "SU-DU-SA-TA*: Eblaite du-sa-du, PN (ARET 3, 738), and du-sa-dum, a place (ARET 1, 8; EbDA); šu 'he of' (CAD Š/3, s.v. šu)",
         "NA*-SA-I*: Heb. nāśîʾ 'chieftain, prince' (HALOT 727–728); Ph. nšʾ 'ruler, chief' (KAI 60:2; DNWSI 763)",
         "WA*-SI*-TE*: Akk. āṣītu (wāṣitu) 'outbound contingent, exit' (CAD A/2 355) and ṣītu 'expenditure, debit item' (CAD Ṣ 215); Ug. ṣảt 'issue' (DULAT 764)"
       ],
@@ -136,7 +160,7 @@
         "TI*-KI",
         "DA*-KA-TA₂*"
       ],
-      "translation": "male animal (du-ka-re) · ti-ki ‖ ewe (da-ka-ta₂, daqqat; cf. Ug. dqt 'sacrificial ewe', DULAT 276)",
+      "translation": "male animal (du-ka-re) · dappled (?) (animal) (ti*-ki, tiqqi; Akk. tiqqû, a colour of sheep and lambs, CAD T 423) ‖ ewe (da-ka-ta₂, daqqat; cf. Ug. dqt 'sacrificial ewe', DULAT 276)",
       "confidence": "CANDIDATE",
       "tier": 2,
       "primary_sources": [
@@ -193,11 +217,11 @@
       "focus_sequence": "d: 042-038",
       "words": [
         "A-JA",
-        "[044]-Ṯ",
-        "[044]-TA*",
+        "MU*-Ṯ",
+        "MU*-TA*",
         "TA*-PA*"
       ],
-      "translation": "'the Living One' (Goddess epithet / divine title on a peak-sanctuary jasper prism, cf. Linear A SY Za 2 & PE Zc 4 A-JA) | partner (ta*-pa*, tappāʾ) | [044]-ṯ | [044]-ta*",
+      "translation": "'the Living One' (Goddess epithet / divine title on a peak-sanctuary jasper prism, cf. Linear A SY Za 2 & PE Zc 4 A-JA) | partner (ta*-pa*, tappāʾ) | boy (mu*-ṯ, muṯu) | man (mu*-ta*, mutu)",
       "confidence": "CANDIDATE",
       "tier": 2,
       "primary_sources": [
@@ -205,8 +229,8 @@
         "CHIC parallels: CHIC_154 (Malia), CHIC_276 (Pinakiano), CHIC_310 (Siteia) 042-038 ><; Linear A A-JA on SY Za 2 (Kato Syme) and PE Zc 4",
         "TA*-PA*: Akk. tappû A (tappāu) 'partner, colleague, friend, companion' (CAD T 184–190); Linear A TA-PA 'partners' (HT 104)"
       ],
-      "symmetric_rivals": "Rivals for ta*-pa*: Hebrew ṭap 'small children' (HALOT 378); Ugaritic tp (I) 'drum' (DULAT 861), Hebrew tōp 'hand-drum, tambourine' (HALOT 1771–1772); Luwian tappa- 'spit (on)' (?) (Melchert 1993, 206); Hurrian tupp- 'to strike, to hit, to beat' (Laroche 1980, 275).",
-      "notes": "Fifth attestation of 042-038 (a-ja) in Cretan Hieroglyphic and the first from a peak sanctuary. Face c 049-072 reads ta*-pa*, as Linear A TA-PA; the other two faces carry [044]-ṯ and [044]-ta*.",
+      "symmetric_rivals": "Rivals for ta*-pa*: Hebrew ṭap 'small children' (HALOT 378); Ugaritic tp (I) 'drum' (DULAT 861), Hebrew tōp 'hand-drum, tambourine' (HALOT 1771–1772); Luwian tappa- 'spit (on)' (?) (Melchert 1993, 206); Hurrian tupp- 'to be strong' (Laroche 1980, 272).",
+      "notes": "Fifth attestation of 042-038 (a-ja) in Cretan Hieroglyphic and the first from a peak sanctuary. Face c 049-072 reads ta*-pa*, as Linear A TA-PA; the other two faces carry mu*-ṯ and mu*-ta*.",
       "source": "Younger; Davis 2026; CHIC 1996; CAD; HALOT; DULAT; Melchert 1993; Laroche 1980; di Mino"
     },
     "PE_He_007": {
@@ -256,20 +280,21 @@
       "focus_sequence": "alpha: 077-038 ><",
       "words": [
         "RU-JA",
-        "JA-RO*-RE",
+        "JA-WI*-RE",
         "A-MA-TA₂*",
-        "[044]-TA*"
+        "MU*-TA*"
       ],
-      "translation": "Ruya (ru-ja, PN) | ja-ro*-re | a-ma-ta₂* 'maidservant' (ʾamat; Linear A A-MI-TA) | [044]-ta*",
+      "translation": "Ruya (ru-ja, PN) | El gives life (ja-wi*-re, Yawī-ʾil) | a-ma-ta₂* 'maidservant' (ʾamat; Linear A A-MI-TA) | man (mu*-ta*, mutu)",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
         "Linear A RU-JA, a personal name, the receiver on the Knossos roundel KN Wc 26 (Ug. rwy, DULAT 738); GlOS 2, 178 |r-w-y| 'to be well watered'",
-        "CHIC_050 and CHIC_058 also have 042-054-061 (a-ma-ta₂*)"
+        "CHIC_050 and CHIC_058 also have 042-054-061 (a-ma-ta₂*)",
+        "JA-WI*-RE Yawī-ʾil: Amorite Ya-wi-AN, Ya-wi-i-la (Huffmon 1965, 39, 70–72); Ug. /ḥ-w/y-y/ (I) 'to live' (DULAT 374–375)"
       ],
-      "symmetric_rivals": "Rivals for a-ma-ta₂*: ảmt (II) 'cubit' (DULAT 71–72); Luwian amatt(a)- '(estate component)', Hieroglyphic Luwian (ACLT s.v.); Hurrian ammati 'grandfather, ancestor' (Laroche 1980, 47).",
+      "symmetric_rivals": "Rivals for a-ma-ta₂*: ảmt (II) 'cubit' (DULAT 71–72); Luwian amatt(a)- '(estate component)', Hieroglyphic Luwian (ACLT s.v.); Hurrian ammati 'grandfather, ancestor' (Laroche 1980, 47). Rival for ja-wi*-re: yahwî-ʾilu 'ʾIlu shall exist' (Buck 2018, 336; Gelb 1980, no. 3591).",
       "notes": "Four-sided green jasper prism from Adromili (HM 1694; CHIC 1996, 277); on γ CHIC notes that the cross after the decorative motif is not initial. CHIC prints the 077 of α in italics, as doubtful; read as printed, ru-ja is the Linear A name RU-JA of the Knossos roundel KN Wc 26.",
-      "source": "CHIC 1996; DULAT; GlOS; di Mino"
+      "source": "CHIC 1996; DULAT; GlOS; HALOT; Gelb 1980; di Mino"
     },
     "CHIC_122": {
       "site": "Phaistos",
@@ -282,35 +307,51 @@
         "*153 20∆",
         "*158 20∆",
         "*154 20∆",
-        "*155 20∆"
+        "*155 20∆",
+        "*153 25∆Σ",
+        "*158 25∆Σ",
+        "*154 25Σ",
+        "*155 25"
       ],
-      "translation": "he allots (ja-ka-ka, yaḥaqq-): four commodities at 20∆ each; a second row of the same four at 25 each",
+      "translation": "he allots (ja-ka-ka, yaḥaqq-): wheat (*153, ḥiṭṭ-) 20¼, olive oil (*158, šamn-) 20¼, olives (*154) 20¼, figs (*155) 20¼ ‖ wheat 25 and a fraction, olive oil 25 and a fraction, olives 25 and a fraction, figs 25",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
-        "CHIC 1996, 182 (PH Hi 01, HM 1): the only Cretan Hieroglyphic clay tablet from Phaistos, headed 038-047-047"
+        "CHIC 1996, 182 (PH Hi 01, HM 1): the only Cretan Hieroglyphic clay tablet from Phaistos, headed 038-047-047",
+        "*158: olive oil (Ferrara, Montecchi and Valério 2021, § 4.1); Ug. šmn 'oil' (DULAT 815–817), Akk. šamnu (CAD Š/1 321–322)"
       ],
-      "symmetric_rivals": "ḥ-g-g, 'he keeps the feast' (*ḥagg- 'festival', Eblaite /ḥagg/); kakkaru 'talent, round loaf' (Ugaritic kkr, DULAT 430); a personal name.",
-      "notes": "Phaistos tablet, HM 1 (CHIC 1996, 182); the verso is blank. CHIC prints both 047 and the four logograms of both rows in italics, as doubtful. The Knossos medallion CHIC_043 has na*-ka-ka before *153 32, its 047-047 upright.",
-      "source": "CHIC 1996; DULAT; di Mino"
+      "symmetric_rivals": "ḥ-g-g, 'he keeps the feast' (*ḥagg- 'festival', Eblaite /ḥagg/); kakkaru 'talent, round loaf' (Ugaritic kkr, DULAT 430); a personal name. For *158, cyperus (CHIC 1996, 19).",
+      "notes": "Phaistos tablet, HM 1 (CHIC 1996, 182); the verso is blank. CHIC prints both 047 and the four logograms of both rows in italics, as doubtful. The Knossos medallion CHIC_043 has na*-ka-ka before *153 32, its 047-047 upright. Grain, oil, olives and figs stand in the same order on the Linear A tablets HT 44a and HT 91.",
+      "source": "CHIC 1996; Ferrara, Montecchi and Valério 2021; DULAT; CAD; di Mino"
     },
     "CHIC_294": {
       "site": "Crete (provenance unknown)",
       "support": "Prisme à 4 faces (S)",
       "material": "Stéatite blanche",
-      "focus_sequence": "delta: 016-056 ><",
+      "focus_sequence": "beta: X 059-057-014-041-019-047-070-092-019-044-050-019-028-056 | delta: 092-057 (•?) 034 (•?) 016-056 ><",
       "words": [
-        "KI-DU"
+        "KA*-DA*",
+        "ḤI*-NU*-SA",
+        "KA-NA*-RU*",
+        "SA-MU*-TI*-SA",
+        "U*-DU",
+        "RU*-DA*",
+        "SU-KI-DU"
       ],
-      "translation": "seal, signet (a₂*-ta*-mi*, ḥatami) ‖ ki-du ('jar', Ug. kd)",
+      "translation": "[picture: a ship among cypresses] ‖ Since her grace is the lyre of her husband, (there is) love (ka*-da* ḥị*-nu*-sa ka-na*-ru* sa-mu*-ti*-sa, u*-du; kad ḥinnu-ša kannāru ša muti-ša, uddu) ‖ Ruda, he of the open country (ru*-da* su-ki-du, šu-kīdu)",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
-        "DULAT 424–426 s.v. kd (I) 'jar, ~22 L measure' (syll. ka-du-mameš, RS 19.127:1) & kd (III), PN (KTU 4.244:25, cf. Hurr./Anat. kid-/kat-)"
+        "KA*-DA*: Ugaritic kd (II) (DULAT 425–426; Tropper 2000, § 83.152)",
+        "ḤI*-NU*-SA: Ugaritic ḥn, Amorite ḫinnum (DULAT 360–361); HALOT 332",
+        "KA-NA*-RU*: Akkadian kinnāru (CAD K 387); DULAT 445–446; Arabic kannārat (HALOT 484)",
+        "SA-MU*-TI*-SA: Old Babylonian ša mu-ti-ša 'of her husband' (BE 6/1 26:2; CAD M/2, s.v. mutu)",
+        "U*-DU: Arabic wudd 'love' (Lane 2931); Ugaritic yd (II) 'love' (DULAT 941)",
+        "SU-KI-DU: Akkadian kīdu 'outside, open country' (CAD K 345–347); šu 'he of' (CAD Š/3, s.v. šu)"
       ],
-      "symmetric_rivals": "Rival for ki-du: kd (III), a personal name (DULAT 426).",
-      "notes": "White steatite prism (NMA 8915; CHIC 1996, 277). CHIC (1996, 15 n. 39) sets aside the engraver's repetitions of 025 and of 034-057, marked (•?). Rival (δ): the personal name kd (III) (DULAT 426).",
-      "source": "CHIC 1996; DULAT; di Mino"
+      "symmetric_rivals": "Rival for ka*-da*: Akkadian qadu, also kadu, 'together with' (CAD A/1 121–123). Rival for u*-du: Eblaite ʿūd 'support' (GlOS 1, 96).",
+      "notes": "White steatite prism (NMA 8915; CHIC 1996, 277). Face β is one undivided line, and the word breaks are ours; CHIC prints its 014 in italics, as doubtful. The line has the matter of a wedding song, as in Ps 45, a king's marriage under the title šîr yədîdōt 'love-song', and in Prov 5:18–19, where a wife has grace (ḥēn) and love. The direction of δ is open, and γ is damaged. CHIC (1996, 15 n. 39) sets aside the engraver's repetitions of 025 and of 034-057, marked (•?).\n\nFace α is a picture, a ship among cypresses, with a large cross and an arrow. Evans (1928, 247–248) takes it for the export of cypress timber, and Jasink (2025, 117) thinks of a rich merchant's seal. For Jasink and Weingarten (2024, 87) the four trees in a row 'obviate any reading'.",
+      "source": "CHIC 1996; Evans 1928; Jasink and Weingarten 2024; Jasink 2025; DULAT; Tropper 2000; CAD; HALOT; Lane; GlOS; di Mino"
     },
     "CHIC_058": {
       "site": "Knossos",
@@ -321,22 +362,24 @@
       "words": [
         "A-MA-TA₂* 1640",
         "KA-NA*-RE 80",
-        "[078]-ṢU*-SU 50",
-        "RO*-NA*-Ṯ 60",
+        "ṢI*-ṢU*-SU 50",
+        "WI*-NA*-Ṯ 60",
         "SU-PU* 20",
         "U*-JA-PU* 90",
-        "[078]-ṢU*-NA*-RI*-[045] 30"
+        "ṢI*-ṢU*-NA*-RI*-SA* 30"
       ],
-      "translation": "maidservants (a-ma-ta₂*, ʾamat) 1,640 ‖ Qanāʾil (ka-na*-re) 80 · [078]-ṣu*-su 50 ‖ ro*-na*-ṯ 60 · bowls (su-pu*, suppu) 20 ‖ ephahs (u*-ja-pu*, ʾuypu) 90 · [078]-ṣu*-na*-ri*-[045] 30",
+      "translation": "maidservants (a-ma-ta₂*, ʾamat) 1,640 ‖ Qanāʾil (ka-na*-re) 80 · his rosettes (ṣi*-ṣu*-su, ṣīṣu-šu) 50 ‖ Inatos (wi*-na*-ṯ, Winaṯ) 60 · bowls (su-pu*, suppu) 20 ‖ ephahs (u*-ja-pu*, ʾuypu) 90 · rosettes of her retainers (ṣi*-ṣu*-na*-ri*-sa*, ṣīṣu naʿri-ša) 30",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
         "CHIC_050 alpha (042-054-061 250[), CHIC_058 a (042-054-061 1640), CHIC_049 gamma (019-040-061 1300[), CHIC_050 delta (049-021-061 1240[), CHIC_052 beta (057-092-061 290)",
         "A-MA-TA₂*: Ugaritic ảmt (I) '(female) slave, maidservant' (DULAT 71); Akkadian amtu, written GEMÉ and totalled in lists (CAD A/2 80–85); Linear A A-MI-TA 'handmaid (of the goddess)' (ZA 10b)",
+        "WI*-NA*-Ṯ: Linear A WI-NA-DU (KH 5); Linear B wi-na-to, a place, KN As 604.2–3 (DMic II 432: *Ϝίνατος, Ἴνατος)",
         "SU-PU*: Linear A SU-PU 'bowl', counted 10 on HT 31; Ugaritic sp 'bowl', counted by the piece (DULAT 753); Hebrew sap 'bowl, basin' (HALOT 762)",
-        "U*-JA-PU*: Hebrew ʾêpāh 'ephah, a dry measure', from Egyptian ypt, Coptic οιπι (HALOT 43)"
+        "U*-JA-PU*: Hebrew ʾêpāh 'ephah, a dry measure', from Egyptian ypt, Coptic οιπι (HALOT 43)",
+        "ṢI*-ṢU*-SU, ṢI*-ṢU*-NA*-RI*-SA*: Hebrew ṣîṣ 'flower, blossom; rosette' (HALOT 1023); Old Babylonian ṣiṣṣatu, an ornament of gold at Qatna (CAD Ṣ 214); for the retainers, Ugaritic nʕr (DULAT 607–608), as in NA*-RE-SA (CHIC_054, CHIC_056)"
       ],
-      "symmetric_rivals": "Rivals for a-ma-ta₂*: ảmt (II) 'cubit' (DULAT 71–72); Luwian amatt(a)- '(estate component)', Hieroglyphic Luwian (ACLT s.v.); Hurrian ammati 'grandfather, ancestor' (Laroche 1980, 47).",
+      "symmetric_rivals": "Rivals for a-ma-ta₂*: ảmt (II) 'cubit' (DULAT 71–72); Luwian amatt(a)- '(estate component)', Hieroglyphic Luwian (ACLT s.v.); Hurrian ammati 'grandfather, ancestor' (Laroche 1980, 47). Rival for wi*-na*-ṯ: wīn 'wine', with the -ṯ unexplained. Rival for ṣi*-ṣu*-: Ugaritic ṣṣ 'salt-works', syllabic ṣí-ṣú-ma (DULAT 781).",
       "notes": "Knossos bar (HM 1287; CHIC 1996, 111). The six entries of faces b–d sum to 330 against 1,640 on face a, so face a is the largest entry and no total of the others. CHIC sets 010 and 002 of face c and 023 and 045 of face d in italics, as doubtful, and notes traces of an erasure low on face b; su-pu* stands upright on the offering table CHIC_328.",
       "source": "CHIC 1996; di Mino"
     },
@@ -346,20 +389,22 @@
       "material": "Cornaline rouge",
       "focus_sequence": "alpha: 038-010-031 | beta: 036-092-031 | gamma: X 046-044",
       "words": [
-        "JA-RO*-RE",
-        "[036]-RU*-RE",
-        "[046]-[044]"
+        "JA-WI*-RE",
+        "PE*-RU*-RE",
+        "NA*-MU*"
       ],
-      "translation": "ja-ro*-re | [036]-ru*-re | [046]-[044]",
+      "translation": "El gives life (ja-wi*-re, Yawī-ʾil) | Offspring of El (pe*-ru*-re, pirʾ-ʾil) | grace, well-being (na*-mu*, naʿmu)",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
         "CHIC 1996, 43, 49, 254–255; SM I P. 23; PoM I Fig. 207 a; AM 1938.791; CS 174. Face α has Evans's seated cat, SM 75a, marked D on CHIC 1996, 49, among 038-010-031 and a snake",
-        "α 038-010-031, β 036-092-031, γ 046-044"
+        "α 038-010-031, β 036-092-031, γ 046-044",
+        "JA-WI*-RE Yawī-ʾil: Amorite Ya-wi-AN, Ya-wi-i-la (Huffmon 1965, 39, 70–72); Ug. /ḥ-w/y-y/ (I) 'to live' (DULAT 374–375)",
+        "NA*-MU*: Ug. nʿm (II) 'grace, elegance, comeliness; delight; health, well-being' (DULAT 605–606)"
       ],
-      "symmetric_rivals": "",
-      "notes": "Three-sided red carnelian prism (AM 1938.791; CHIC 1996, 254–255); on face α a seated cat stands among the signs of ja-ro*-re.",
-      "source": "CHIC 1996; DULAT; HALOT; DNWSI; di Mino"
+      "symmetric_rivals": "Rivals: for ja-wi*-re, yahwî-ʾilu 'ʾIlu shall exist' (Buck 2018, 336; Gelb 1980, no. 3591); for na*-mu*, li-mu, Ug. lỉm 'people, clan' (DULAT 483–484).",
+      "notes": "Three-sided red carnelian prism (AM 1938.791; CHIC 1996, 254–255); on face α a seated cat stands among the signs of ja-wi*-re.",
+      "source": "CHIC 1996; DULAT; HALOT; DNWSI; Gelb 1980; di Mino"
     },
     "CHIC_192": {
       "site": "Neapolis",
@@ -386,22 +431,24 @@
       "material": "Jaspe vert foncé",
       "focus_sequence": "gamma: 047-049-013 ><",
       "words": [
-        "JA-RO*-RE",
-        "[036]-RU*-RE",
+        "JA-WI*-RE",
+        "PE*-RU*-RE",
         "KA-TA*-RA",
-        "[076]-RA"
+        "ZE*-RA"
       ],
-      "translation": "ja-ro*-re | [036]-ru*-re | Kothar (ka-ta*-ra, Kaṯar-) | [076]-ra",
+      "translation": "El gives life (ja-wi*-re, Yawī-ʾil) | Offspring of El (pe*-ru*-re, pirʾ-ʾil) | Kothar (ka-ta*-ra, Kaṯar-) | seed, offspring (ze*-ra, zeraʿ)",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
         "CHIC 1996, 289: γ 047-049-013 ><, with α 038-010-031 and β 036-092-031; the Malia tablets CHIC_119 and CHIC_120 have 073-049-013",
         "Linear A KA-TA-RE (KH 41), Katara, a town of western Crete; Linear B ka-ta-ra",
-        "DULAT 467–468 kṯr (III), the god Kothar, with kptrh (KTU 1.100:46) and Ebla dkà-ša-lu; DULAT 465 ktr, a group or profession, with Hittite SAL katra-"
+        "DULAT 467–468 kṯr (III), the god Kothar, with kptrh (KTU 1.100:46) and Ebla dkà-ša-lu; DULAT 465 ktr, a group or profession, with Hittite SAL katra-",
+        "JA-WI*-RE Yawī-ʾil: Amorite Ya-wi-AN, Ya-wi-i-la (Huffmon 1965, 39, 70–72); Ug. /ḥ-w/y-y/ (I) 'to live' (DULAT 374–375)",
+        "ZE*-RA zeraʿ: Hebrew zeraʿ 'seed, offspring' (HALOT 282); Akkadian zēru (CAD Z 89); Ugaritic d/ḏrʿ (DULAT 278)"
       ],
-      "symmetric_rivals": "Rivals for ka-ta*-ra: Katara, a town of western Crete (Linear A KA-TA-RE, KH 41; Linear B ka-ta-ra); ktr, a group or profession, \"etym. unc.\" (DULAT 465).",
-      "notes": "Four-sided dark green jasper prism from Xida (Lyttos), AM 1910.234 (CHIC 1996, 289); γ has ka-ta*-ra, Kothar, with 013 in italics, as doubtful. Rival: Katara, a town of western Crete, written KA-TA-RE on the Khania tablet KH 41 and ka-ta-ra in Linear B. The Malia tablets CHIC_119 and CHIC_120 have ku-ta*-ra (073-049-013), its -ta*-ra upright; δ X [076]-ra recurs with -re as [076]-ra-re on δ of CHIC_304.",
-      "source": "CHIC 1996; DULAT; di Mino"
+      "symmetric_rivals": "Rivals for ka-ta*-ra: Katara, a town of western Crete (Linear A KA-TA-RE, KH 41; Linear B ka-ta-ra); ktr, a group or profession, \"etym. unc.\" (DULAT 465). Rival for ja-wi*-re: yahwî-ʾilu 'ʾIlu shall exist' (Buck 2018, 336; Gelb 1980, no. 3591).",
+      "notes": "Four-sided dark green jasper prism from Xida (Lyttos), AM 1910.234 (CHIC 1996, 289); γ has ka-ta*-ra, Kothar, with 013 in italics, as doubtful. Rival: Katara, a town of western Crete, written KA-TA-RE on the Khania tablet KH 41 and ka-ta-ra in Linear B. The Malia tablets CHIC_119 and CHIC_120 have ku-ta*-ra (073-049-013), its -ta*-ra upright; δ X ze*-ra recurs with -re, 'of El', as ze*-ra-re on δ of CHIC_304.",
+      "source": "CHIC 1996; DULAT; HALOT; Gelb 1980; di Mino"
     },
     "CHIC_120": {
       "site": "Malia, Palais",
@@ -411,18 +458,19 @@
       "focus_sequence": "r.A: 073-049-013 | v.A: X 008-019-013 |",
       "words": [
         "KU-TA*-RA",
-        "JA-RE-A₂*",
+        "JA-RE-TE",
         "TI*-DA*-DU",
         "I*-SA-RA"
       ],
-      "translation": "members of the kutturu (ku-ta*-ra, kuttur-) | fine barley (ja-re-a₂*, yaraḫ-) 100[ | sixth (ti*-da*-du, ṯidṯu) | upright (i*-sa-ra, yišār) | ]300",
+      "translation": "members of the kutturu (ku-ta*-ra, kuttur-) | ja-re-te 100[ | Tīdaʿ-Haddu, 'Haddu knows' (ti*-da*-du, PN) | upright (i*-sa-ra, yišār) | ]300",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
         "CHIC 1996, 174–175 (MA/P Hi 02, HM 1379): r.A 073-049-013 | 050[, r.B 038-031-025-073[, v.A X 008-019-013 |, v.B 050-057-056 |, ]300",
-        "CAD K 611 kutturu, \"(a profession)\", OB Alalakh; DULAT 465 ktr, \"a group or profession\"; DULAT 973 yšr (Eblaite VE 1119 i-sa-lum /yišārum/; Linear A I-MI-SA-RA, PH 6 I-DA-PA3-I-SA-RI); DULAT 887 ṯdṯ 'sixth'"
+        "CAD K 611 kutturu, \"(a profession)\", OB Alalakh; DULAT 465 ktr, \"a group or profession\"; DULAT 973 yšr (Eblaite VE 1119 i-sa-lum /yišārum/; Linear A I-MI-SA-RA, PH 6 I-DA-PA3-I-SA-RI)",
+        "TI*-DA*-DU: Eblaite ti-da 'she knows' (Pagan 1998); Amorite Yadaʿ-Haddu, and ni-iq-ma-du Niqm-Haddu (Gelb 1980, nos. 3565, 5042)"
       ],
-      "symmetric_rivals": "Rival for ku-ta*-ra: Kothar, syllabic ku-šar-ru (Ug 5 137; DULAT 467–468); or kṯrm 'skilful ones' (DULAT 467). i*-sa-ra: Luwian is(sa)r(i)- 'hand' (ACLT s.v.) and Egyptian jsr 'rushes' (Wb 1, 132.20); for ti*-da*-du, Hurrian tide/tite 'great, important; mighty' (Laroche 1980, 266).",
+      "symmetric_rivals": "Rival for ti*-da*-du: Egyptian Ddt, a personal name (PNM). Rival for ku-ta*-ra: Kothar, syllabic ku-šar-ru (Ug 5 137; DULAT 467–468); or kṯrm 'skilful ones' (DULAT 467). i*-sa-ra: Luwian is(sa)r(i)- 'hand' (ACLT s.v.) and Egyptian jsr 'rushes' (Wb 1, 132.20).",
       "notes": "Malia Palace tablet (HM 1379; CHIC 1996, 174–175). The tablet CHIC_119 also has ku-ta*-ra and ti*-da*-du.",
       "source": "CHIC 1996; DULAT; di Mino"
     },
@@ -437,7 +485,7 @@
         "DA*-RA-TA*",
         "DA*-KE*-NA* 110"
       ],
-      "translation": "a: sa-ru-te* ('kingship, royal status', šarrūt-) | b: da*-ra-ta* ('bran, chaff', drt) · grain (da*-ke*-na*, dagān) 110",
+      "translation": "a: sa-ru-te* ('queenship, royal status', šarrūt-) | b: da*-ra-ta* ('bran, chaff', drt) · grain (da*-ke*-na*, dagān) 110",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
@@ -447,6 +495,27 @@
       ],
       "symmetric_rivals": "Rival for da*-ke*-na*: the god Dagan, Ug. dgn (II) (DULAT 265), as receiver of the 110.",
       "notes": "Knossos medallion (HM 1276; CHIC 1996, 91), with \"b 11 moins vraisemblable (cf. #039)\".",
+      "source": "CHIC 1996; DULAT; CAD; di Mino"
+    },
+    "CHIC_021": {
+      "site": "Knossos",
+      "support": "Nodule (Ha)",
+      "material": "clay",
+      "date": "[MM II]",
+      "focus_sequence": "γ: X 038-017-049-034 | δ: *153",
+      "words": [
+        "JA-ḪU*-TA*-SU",
+        "*153"
+      ],
+      "translation": "γ: he received it (ja-ḫu*-ta*-su, yaʾḫudaššu) | δ: WHEAT (*153)",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC 1996, 78–79 (#021, KN Ha (04) 01, HM 176): α sigillum (non H), CMS II, 8, 55; β vacat; γ X 038-017-049-034; δ *153",
+        "JA-ḪU*-TA*-SU: Ugaritic ʾ-ḫ-d 'to collect, take, seize', of a measure of s.-(grain) (KTU 2.47:17; DULAT 35–37); Old Akkadian īḫuz 'he took', of silver and of animals (CAD A/1 177)"
+      ],
+      "symmetric_rivals": "",
+      "notes": "Face α is sealed and β blank. CHIC prints the *153 of δ in italics, as doubtful, and allows the order 038-017-034-049 on γ. The nodule reads as a receipt for wheat.",
       "source": "CHIC 1996; DULAT; CAD; di Mino"
     },
     "CHIC_026": {
@@ -466,7 +535,7 @@
         "CHIC 1996, 83 (#026, KN Ha (04) 06, HM 207): α 2 sigilla (un H et un non H), CMS II, 8, 72 (#168) and CMS II, 8, 58; β vacat; γ X 011-092; δ *153",
         "DULAT 828–829 šr (II) 'musician, singer' (KTU 4.103:41; 4.168:4); HALOT 1480–1481 šār 'singer'; DNWSI 1130 Ph. šyr, active participle 'singer'; Linear A SI-RU 1 (HT 55a.2) and SI-RU-MA-RI-TA₂ GRA 1 (HT 90; GORILA I 107, 143)"
       ],
-      "symmetric_rivals": "Rivals for si*-ru*: šīr 'song', syllabic Ugaritic ši-i-ru (DULAT 828), Akkadian šēru B (CAD Š/2 335); śar 'prince, official' (DULAT 829; HALOT 1350–1353); Luwian saru- 'loot' (ACLT s.v.); Hurrian šūri 'weapon; battle implement' (Laroche GLH 245); Egyptian sr 'nobleman; official' (Wb 4, 188.3–189.9).",
+      "symmetric_rivals": "Rivals for si*-ru*: šīr 'song', syllabic Ugaritic ši-i-ru (DULAT 828), Akkadian šēru B (CAD Š/2 335); śar 'prince, official' (DULAT 829; HALOT 1350–1353); Luwian saru- 'loot' (ACLT s.v.); Hurrian šauri 'weapon' (Laroche GLH 219); Egyptian sr 'nobleman; official' (Wb 4, 188.3–189.9).",
       "notes": "Faces γ and δ are incised, face α sealed twice; CHIC prints the *153 of δ in italics, as doubtful. The nodule records grain for a singer, as Linear A HT 90 gives GRA 1 to the singer of the Lady.",
       "source": "CHIC 1996; DULAT; HALOT; DNWSI; CAD; GORILA; di Mino"
     },
@@ -477,24 +546,26 @@
       "date": "[MM II]",
       "focus_sequence": "aA: X 070-031-019 X 044-049 85 | aB: 800 540 044 44 | b-e: X 042-057-070 800 X 044-049 83 | c: X 026-061 | dA: X 042-057-038 483 | dB: 044-049 46",
       "words": [
-        "[026]-[061]",
+        "SE*-TA₂*",
         "A-DA*-JA 483",
-        "[044]-TA* 46",
+        "MU*-TA* 46",
         "NA*-RE-SA 800",
-        "[044]-TA* 85",
-        "540 [044] 44",
+        "MU*-TA* 85",
+        "540 MU* 44",
         "A-DA*-NA* 800",
-        "[044]-TA* 83"
+        "MU*-TA* 83"
       ],
-      "translation": "[026]-ta₂ (heading) ‖ Adaya (a-da*-ja, ʾAdaya) 483, [044]-ta* 46 ‖ na*-re-sa 800, [044]-ta* 85; ⟨the same⟩ 540, [044]-ta* 44 ‖ Adan (a-da*-na*, ʾAdān) 800, [044]-ta* 83. Knossos ledger of three accounts; beside each amount stands [044]-ta* at about a tenth of it.",
+      "translation": "Balance (se*-ta₂*, šitt-) ‖ Adaya (a-da*-ja, ʾAdaya) 483, men (mu*-ta*, mutu) 46 ‖ her retainers (na*-re-sa, naʿr-ša) 800, men 85; ⟨the same⟩ 540, men 44 ‖ Adan (a-da*-na*, ʾAdān) 800, men 83. Knossos ledger of three accounts; beside each amount stands the number of men (mu*-ta*), at about a tenth of it.",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
         "CHIC 1996, 108–109 (KN Hh (04) 01): Olivier and Godart's synoptic two-column table, citing Brice 1991, 100–101; apparatus \"aB 044 pour 044-<049> ?\"",
-        "A-DA*-NA*: Ug. ảdn (I) 'lord, master' (DULAT 19–20); A-DA*-JA: Amarna ¹a-da-ya (EA 287:49)"
+        "A-DA*-NA*: Ug. ảdn (I) 'lord, master' (DULAT 19–20); A-DA*-JA: Amarna ¹a-da-ya (EA 287:49)",
+        "NA*-RE-SA: Ug. nʕr (I) 'lad, assistant, serving lad', PN w ảṯth w nʕrh 'PN and his wife and his lad(s)' (KTU 4.339:3; DULAT 607–608); suffix -ša 'her'",
+        "SE*-TA₂*: Akkadian šittu, sittu 'rest, remainder, balance' (CAD Š/3 136–138); šētu, še-e-tum, 'to be left over' (CAD Š/2 341)"
       ],
-      "symmetric_rivals": "",
-      "notes": "Face c has the heading X 026-061; FMV (2022, 104) map 026 to AB 09 se, and with 061 = ta₂ the heading ends like the feminines in -at. The layout follows CHIC's synoptic two-column table (CHIC 1996, 108–109).",
+      "symmetric_rivals": "Rival for na*-re-sa: Egyptian nnj-rs.tj 'Neni is awake', a Middle Kingdom man's name.",
+      "notes": "Face c has the heading X 026-061, with no number; Ferrara, Montecchi and Valério (2022, 104) derive AB 09 se from 026. Beside two named men the third account is her retainers'. The layout follows CHIC's synoptic two-column table (CHIC 1996, 108–109).",
       "source": "CHIC 1996; DULAT; di Mino"
     },
     "CHIC_072": {
@@ -513,7 +584,7 @@
         "CHIC #072 (Malia Quartier Mu clay medallion): alpha 011-038-029",
         "HALOT 1021–1022 ṣiyyâ 'dry land, desert' (Isa 35:1); Lane 1751 ṣawā, ṣawiya 'became dry'"
       ],
-      "symmetric_rivals": "Rivals for si*-ja-te*: šīt 'remnant', Eblaite si-tum /Siyt/ (Sanmartín GlOS 2, 269), Akkadian šêtu 'to remain' (AHw 1221); Hurrian šiye 'water' (Laroche GLH 237); Egyptian sjꜣ.t '[a fringed cloth of linen]' (Wb 4, 29.3–7).",
+      "symmetric_rivals": "Rivals for si*-ja-te*: šīt 'remnant', Eblaite si-tum /Siyt/ (Sanmartín GlOS 2, 269), Akkadian šêtu 'to remain' (AHw 1221); Hurrian šiye 'water' (Laroche GLH 230); Egyptian sjꜣ.t '[a fringed cloth of linen]' (Wb 4, 29.3–7).",
       "notes": "Malia Quartier Mu medallion, face b blank; CHIC prints the last sign in italics, as doubtful, \"a -030 moins vraisemblable\" (CHIC 1996, 129).",
       "source": "CHIC 1996; HALOT; di Mino"
     },
@@ -529,57 +600,134 @@
         "Ṯ-SA",
         "RU-A-TA*-KI-KI-DU-RU",
         "]PU*-TA₂*",
-        "TI*-NA*-RA-KO*-JA",
-        "A-KO*-[060]",
-        "I*-NA*-[060]",
-        "[036]-RE"
+        "TI*-NA*-RA-ME*-JA",
+        "A-ME*-TA*",
+        "I*-NA*-TA*",
+        "PE*-RE"
       ],
-      "translation": "]•-a-ta*-ki-ki-ru, with ki-ki-ru 'talent' (kikkāru) · Dānat (da*-na*-ta₂*), a half-shekel (zu-sa, zūz) ‖ ]ru-a-ta*-ki-ki-du-ru ‖ [ka]-pu*-ta₂* 'bowls' (kappāt) · *170 10 · ti*-na*-ra-ko*-ja ‖ ]a-ko*-[060] · i*-na*-[060] · [036]-re",
+      "translation": "]•-a-ta*-ki-ki-ru, with ki-ki-ru 'talent' (kikkāru) · Dānat (da*-na*-ta₂*), a half-shekel (ṯ-sa, zūz) ‖ ]ru-a-ta*-ki-ki-du-ru ‖ [ka]-pu*-ta₂* 'bowls' (kappāt) · *170 10 · figs, of Rāmeya (ti*-na*-ra-me*-ja, tīna Rāmeya) ‖ ]handmaid (a-me*-ta*, ʾamita) · Anat (i*-na*-ta*, ʿInata) · fruit (pe*-re, pərî)",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
         "CHIC 1996, 162–165: CHIC_112 (MA/P Hh (07) 01) and CHIC_113 (MA/P Hh (07) 02)",
         "DULAT 430–431 kkr 'talent'; CAD K 49 kakkaru 'metal disk (weighing one talent); round loaf of bread'; HALOT 473 kikkār 'round loaf, disk, talent'",
         "CAD Z 170 zūzu 'half, half-shekel, half-sila'; DNWSI 308 zwz 'half-shekel', later 'drachm'; DULAT 274 dnt (III), PN",
-        "KA-PU*-TA₂*: Ugaritic kp, plural kpt 'pan (of scales)' (DULAT 447); Akkadian kappu B 'bowl', counted by the piece (CAD K 188); Hebrew kappôt 'metal bowls' beside sippôt (1 Kgs 7:50; HALOT 491)"
+        "KA-PU*-TA₂*: Ugaritic kp, plural kpt 'pan (of scales)' (DULAT 447); Akkadian kappu B 'bowl', counted by the piece (CAD K 188); Hebrew kappôt 'metal bowls' beside sippôt (1 Kgs 7:50; HALOT 491)",
+        "A-ME*-TA* ʾamita: Linear A A-MI-TA (ZA 10b); Ugaritic ảmt (DULAT 71). I*-NA*-TA* ʿInata: Linear A I-NA-TA-I (IO Za 6); Ugaritic ʿnt (DULAT 167–168)",
+        "TI*-NA*-RA-ME*-JA: Ugaritic ti-[n]a-tu₄ 'figs' (GlOS 2, 290); Akkadian tittu, plural tinātu 'fig' (CAD T 435–436); the Ugaritic name rmy (KTU 4.170, 4.617, 4.839; DULAT 731)"
+      ],
+      "symmetric_rivals": "Rival for i*-na*-ta*: 'wheat', Arabic ḥinṭat (HALOT 307). Rival for ti*-na*-ra-me*-ja: one name, Tinʾi-Ramê, after Amorite TI-IN-E-RA-AḪ (Gelb 1980, no. 6073).",
+      "notes": "Malia Palace bar (HM 1391; CHIC 1996, 162–163); CHIC reads the second 016 of face a over an erased 056. Face a closes, after a divider, with 057-070-061-005-019, the name Dānat and zūz 'half-shekel', 005 in its second value z; the face has no numeral, and the talent and the half are written as words. Face c opens ]pu*-ta₂*, restored [ka]-pu*-ta₂* from face a of CHIC_113, before *170 10; CHIC prints 002, *170 and 013 of face c in italics, as doubtful. The Malia bar CHIC_113 also has 042-049-016-016[. On face d a divider parts the handmaid from Anat, so the two stand as separate items. The figs of face c have no numeral; on CHIC_113 ti*-na*- opens an entry counted 10.",
+      "source": "CHIC 1996; DULAT; CAD; GlOS; Gelb 1980; di Mino"
+    },
+    "CHIC_113": {
+      "site": "Malia",
+      "support": "Barre à 4 faces (Hh)",
+      "material": "clay",
+      "date": "MM III",
+      "focus_sequence": "a: X 047-002-061 | 049-038[ | b1: 050-070-•-•-019 10 | 057[ | b2: ]•-056-077 20 | 073-090 | cA: 012-050 / 042-049-016-016[ | cB: ]040-013 | d: X 057-023-042-063-060 | 008-070[",
+      "words": [
+        "KA-PU*-TA₂*",
+        "TA*-JA[",
+        "TI*-NA*-•-•-SA 10",
+        "DA*[",
+        "]•-DU-RU 20",
+        "KU-RI*",
+        "U*-TI*",
+        "A-TA*-KI-KI[",
+        "]MI*-RA",
+        "DA*-RI*-A-ME*-TA*",
+        "I*-NA*["
+      ],
+      "translation": "bowls (ka-pu*-ta₂*, kappāt) · ta*-ja[ ‖ ti*-na*-•-•-sa 10 · da*[ ‖ ]•-du-ru 20 · crucible, brazier (ku-ri*, kūri) ‖ span (u*-ti*, ʾūṭ-) / a-ta*-ki-ki[ ‖ ]mi*-ra ‖ seed of the handmaid (da*-ri*-a-me*-ta*, darʿi-ʾamita) · i*-na*[",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC 1996, 164–165: CHIC_113 (MA/P Hh (07) 02)",
+        "KA-PU*-TA₂*: Ugaritic kp, plural kpt 'pan (of scales)' (DULAT 447); Hebrew kappôt 'metal bowls' (HALOT 491)",
+        "KU-RI*: Akkadian kūru B 'crucible, kiln, brazier', Old Assyrian ina ku-ri-im, a-na ku-ri (CAD K 571); Hebrew kûr 'smelting furnace' (HALOT 466)",
+        "U*-TI*: Ugaritic ủṭm 'spans' (KTU 4.809; DULAT 120)",
+        "DA*-RI*-A-ME*-TA*: Ugaritic d/ḏrʕ 'seed, seed-grain' (DULAT 278) and ảmt 'maid' (DULAT 71); Linear A A-MI-TA (ZA 10b)"
+      ],
+      "symmetric_rivals": "Rival for ku-ri*: Guri, a man's name, Amorite GU-RI (Gelb 1980, no. 1785).",
+      "notes": "Malia Palace bar (HM 1390; CHIC 1996, 164–165), the twin of CHIC_112. ]•-du-ru 20 on face b may be a-ta*-ki-ki-du-ru of CHIC_112, its broken sign 016. CHIC prints the 047 of face a in italics, as doubtful. The broken i*-na*[ of face d stands where CHIC_112 has i*-na*-ta* 'Anat'.",
+      "source": "CHIC 1996; DULAT; HALOT; di Mino"
+    },
+    "CHIC_074": {
+      "site": "Malia (Quartier Mu)",
+      "support": "Médaillon (He)",
+      "material": "clay",
+      "date": "MM II",
+      "focus_sequence": "alpha: 042-070-060-044 >< | beta: vacat",
+      "words": [
+        "A-NA*-TA*-MU*"
+      ],
+      "translation": "Anatum (a-na*-ta*-mu*, ʿAnatum, personal name)",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC 1996, 128–129: CHIC_074 (MA/M He (01) 03)",
+        "A-NA*-TA*-MU*: a-na-tum in Old Babylonian texts from Nippur and Uruk (PBS 8/2 134; SANER 2, 41); Amorite ʿAnatum (Gelb 1980, nos. 481, 2176)"
       ],
       "symmetric_rivals": "",
-      "notes": "Malia Palace bar (HM 1391; CHIC 1996, 162–163); CHIC reads the second 016 of face a over an erased 056. Face a closes, after a divider, with 057-070-061-005-019, the name Dānat and zūz 'half-shekel', 005 in its second value z; the face has no numeral, and the talent and the half are written as words. Face c opens ]pu*-ta₂*, restored [ka]-pu*-ta₂* from face a of CHIC_113, before *170 10; CHIC prints 002, *170 and 013 of face c in italics, as doubtful. The Malia bar CHIC_113 also has 042-049-016-016[.",
-      "source": "CHIC 1996; DULAT; di Mino"
+      "notes": "Clay medallion with one inscribed face and no numeral (HM 1656; CHIC 1996, 128–129), read from 042.",
+      "source": "CHIC 1996; Gelb 1980; di Mino"
+    },
+    "CHIC_075": {
+      "site": "Malia (Quartier Mu)",
+      "support": "Médaillon (He)",
+      "material": "clay",
+      "focus_sequence": "alpha: ⟦•⟧ 060-009 >< | beta: vacat",
+      "words": [
+        "TA*-I*"
+      ],
+      "translation": "Tai (ta*-i*, personal name)",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC 1996, 130–131: CHIC_075 (MA/M He (01) 04)",
+        "TA*-I*: Ta-i at Nuzi (JEN 179:27; NPN 142); Linear A TA-I (HT 9a, HT 9b, HT 39)"
+      ],
+      "symmetric_rivals": "",
+      "notes": "Clay medallion, broken at the top, with one inscribed face and no numeral (HM 1657; CHIC 1996, 130–131), read from 060. CHIC marks a sign as erased beside the name.",
+      "source": "CHIC 1996; Gelb, Purves and MacRae 1943; di Mino"
     },
     "CHIC_119": {
       "site": "Malia, Palais",
       "support": "Tablette (Hi)",
       "material": "clay",
       "date": "MM III",
-      "focus_sequence": "r.: 050-057-056 073-049-013 49 | l.i.: 042-056-035",
+      "focus_sequence": "r.: 050-057-056 073-049-013 49 | l.i.: 042-056-035 | v.: 068-009-056-050-070",
       "words": [
         "TI*-DA*-DU",
         "KU-TA*-RA 49",
-        "A-DU-[035]",
-        "*28b-I*-DU-TI*-NA*"
+        "A-DU-SU*",
+        "I*-I*-DU-TI*-NA*"
       ],
-      "translation": "sixth (ti*-da*-du, ṯidṯu)[ ] · members of the kutturu (ku-ta*-ra, kuttur-) 49 ‖ a-du-[035] ‖ *28b-i*-du-ti*-na*",
+      "translation": "Tīdaʿ-Haddu, 'Haddu knows' (ti*-da*-du, PN)[ ] · members of the kutturu (ku-ta*-ra, kuttur-) 49 ‖ his work assignment (a-du-su*, adû-šu) ‖ Yidutin (i*-i*-du-ti*-na*, PN)",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
         "CHIC 1996, 172–173 (MA/P Hi 01, HM 1378)",
-        "CAD K 611 kutturu, \"(a profession)\", OB Alalakh; DULAT 465 ktr, \"a group or profession\"; DULAT 887 ṯdṯ 'sixth'"
+        "CAD K 611 kutturu, \"(a profession)\", OB Alalakh; DULAT 465 ktr, \"a group or profession\"",
+        "TI*-DA*-DU: Eblaite ti-da 'she knows' (Pagan 1998); Amorite Yadaʿ-Haddu, and ni-iq-ma-du Niqm-Haddu (Gelb 1980, nos. 3565, 5042)",
+        "CAD A/1 135 adû C, 'work quota per man-day, work assignment'",
+        "HALOT 389 Yədūtūn, twice Yədutūn, Yədītūn (Septuagint Ιδιθουν/ων/ωμ), n.m., '? II ידה': in charge of music for David (Neh 11:17; 1 Chr 9:16; 16:38, 41–42; 25:1, 3, 6; 2 Chr 5:12; 29:14), the king's seer (2 Chr 35:15)"
       ],
-      "symmetric_rivals": "Rival for ku-ta*-ra: Kothar, syllabic ku-šar-ru (Ug 5 137; DULAT 467–468); or kṯrm 'skilful ones' (DULAT 467). Rival for ti*-da*-du: Hurrian tide/tite 'great, important; mighty' (Laroche 1980, 266).",
-      "notes": "Malia Palace tablet (HM 1378; CHIC 1996, 172–173). The tablet CHIC_120 also has ku-ta*-ra and ti*-da*-du.",
-      "source": "CHIC 1996; DULAT; di Mino"
+      "symmetric_rivals": "Rival for ku-ta*-ra: Kothar, syllabic ku-šar-ru (Ug 5 137; DULAT 467–468); or kṯrm 'skilful ones' (DULAT 467). Rival for ti*-da*-du: Egyptian Ddt, a personal name (PNM). Rival for i*-i*-du-ti*-na*: ʾIyya-Ditāna 'where is Ditanu?', on ʾiy 'where?' (DULAT 130) and dtn, the founder of Ugarit's dynasty (DULAT 280), with du for di and ti for ta.",
+      "notes": "Malia Palace tablet (HM 1378; CHIC 1996, 172–173). The tablet CHIC_120 also has ku-ta*-ra and ti*-da*-du. The verso has only the name Yidutin, Hebrew Jeduthun.",
+      "source": "CHIC 1996; DULAT; HALOT; di Mino"
     },
     "PE_Ha_003": {
       "site": "Petras",
       "support": "Clay nodule (Ha)",
       "focus_sequence": "c: 042-023-011",
       "words": [
-        "DI-NA*-*28B",
+        "DI-NA*-I*",
         "A-RI*-SI*",
         "[•]-RE-DI?-[•]"
       ],
-      "translation": "Dīnay (beta: di-na*-*28b, matching PE_Hh_016 b1 X 039-070-086 50 and Linear A DI-NA-U) ‖ craftsman (a-ri*-si*, ḥāriš)",
+      "translation": "Dīnay (beta: di-na*-i*, matching PE_Hh_016 b1 X 039-070-086 50 and Linear A DI-NA-U) ‖ craftsman (a-ri*-si*, ḥāriš)",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
@@ -601,9 +749,9 @@
       "words": [
         "I*-DU-TA₂*",
         "PI*-KA",
-        "[044]-Ṯ"
+        "MU*-Ṯ"
       ],
-      "translation": "α: two seals of [044]-ṯ | β: Yidu-t (i*-du-ta₂*) | γ: pi*-ka · [044]-ṯ",
+      "translation": "α: two seal impressions, boy (mu*-ṯ, muṯu) | β: Yidu-t (i*-du-ta₂*) | γ: was provided (pi*-ka, pīqa) · boy (mu*-ṯ, muṯu)",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
@@ -621,23 +769,67 @@
       "date": "[MM II]",
       "focus_sequence": "alpha: 007-010-006-023 | 025-010 | 024-050 >? | beta: 070-047-047 | *153 32",
       "words": [
-        "[007]-RO*-QA*-RI*",
-        "A₂*-RO*",
+        "MI*-WI*-QA*-RI*",
+        "TE-WI*",
         "NI*-TI*",
         "NA*-KA-KA",
         "*153 32"
       ],
-      "translation": "Knossos grain-ration medallion: [007]-ro*-qa*-ri* | a₂*-ro* · ni*-ti* ‖ it was allotted (na*-ka-ka, naḥaqq-) | WHEAT (*153 GRA) 32",
+      "translation": "Load, consignment (mi*-wi*-qa*-ri*, miwqari) | Tewi (te-wi*, PN) · Niti (ni*-ti*, PN) ‖ it was allotted (na*-ka-ka, naḥaqq-) | WHEAT (*153 GRA) 32",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
         "CHIC 1996, 95 (KN He (08) 01, HM 1269): *153 in italics; compare the Phaistos tablet CHIC_122 (PH Hi 01)",
         "CHIC *153 = GRA (AB 120 wheat/grain)",
-        "NA*-KA-KA: Heb. ḥōq 'statute, portion' (HALOT 346); Ug. ḥq '?' (DULAT 362)"
+        "MI*-WI*-QA*-RI*: Arabic wiqr 'load' of a mule or an ass (Lane 1863, s.v.); Hebrew yāqar 'to be precious, heavy' (HALOT 431–432); Aramaic hwqr 'to make heavy' (DNWSI 467)",
+        "NA*-KA-KA: Heb. ḥōq 'statute, portion' (HALOT 346); Ug. ḥq '?' (DULAT 362)",
+        "TE-WI* Tewi: Nuzi Te-wi-ia, var. Te-wi-e (Gelb, Purves and MacRae 1943, 155)",
+        "NI*-TI* Niti: Ebla NI-ti, a man's name (ARET 8 524 v. 2:17; 527 r. 9:22; 534 r. 12:16′), which Pagan reads ni?(*NI)-ti, nidi(n) 'gift' (1998, no. 3900); Akk. nidnu 'gift' in OB names (CAD N/2 208)"
       ],
-      "symmetric_rivals": "Rivals for na*-ka-ka: ḥ-g-g 'we keep the feast', Hebrew ḥgg 'to celebrate a feast, make pilgrimage' (HALOT 290); kakkaru 'metal disk (weighing one talent), round loaf of bread' (CAD K 49), Ugaritic kkr 'talent' (DULAT 430–431).",
-      "notes": "Knossos medallion (HM 1269; CHIC 1996, 95): a1 [007]-ro*-qa*-ri* >?, a2 a₂*-ro* | ni*-ti*, b na*-ka-ka *153 32, *153 in italics, as doubtful. The Phaistos tablet CHIC_122 has ja-ka-ka *153.",
-      "source": "CHIC 1996; HALOT; DULAT; CAD; di Mino"
+      "symmetric_rivals": "Rival for mi*-wi*-qa*-ri*: 'overseer', Hebrew məbaqqēr (HALOT 151). Rival for ni*-ti*: the noun 'gift', Akk. nidnu (CAD N/2 208). Rivals for na*-ka-ka: ḥ-g-g 'we keep the feast', Hebrew ḥgg 'to celebrate a feast, make pilgrimage' (HALOT 290); kakkaru 'metal disk (weighing one talent), round loaf of bread' (CAD K 49), Ugaritic kkr 'talent' (DULAT 430–431).",
+      "notes": "Knossos medallion (HM 1269; CHIC 1996, 95): a1 mi*-wi*-qa*-ri* >?, a2 te-wi* | ni*-ti*, b na*-ka-ka *153 32, *153 in italics, as doubtful. The Phaistos tablet CHIC_122 has ja-ka-ka *153.",
+      "source": "CHIC 1996; HALOT; DULAT; CAD; Gelb, Purves and MacRae 1943; Pagan 1998; di Mino"
+    },
+    "CHIC_004": {
+      "site": "Knossos",
+      "support": "Nodule (Ha)",
+      "material": "clay",
+      "date": "[MM II]",
+      "focus_sequence": "γ: X 019-038-059",
+      "words": [
+        "SA-JA-KA*"
+      ],
+      "translation": "drover (sa-ja-ka*, sayyāq-)",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC 1996, 68–69 (#004, KN Ha (02) 01, HM 171): α sigillum (non H), CMS II, 8, 44; β vacat; γ X 019-038-059; δ vacat",
+        "SA-JA-KA*: Sabaic s³yq 'to drive cattle' (Biella 1982, 505); Arabic sāqa 'he drove (cattle)' (Lane 1470); Safaitic swq 'to drive beasts' (Al-Jallad 2026, 136)"
+      ],
+      "symmetric_rivals": "",
+      "notes": "Face α is sealed, β and δ blank; the word on γ is written over an erasure.",
+      "source": "CHIC 1996; Biella 1982; Lane; Al-Jallad 2026; di Mino"
+    },
+    "CHIC_002": {
+      "site": "Knossos",
+      "support": "Nodule (Ha)",
+      "material": "clay",
+      "date": "[MM II]",
+      "focus_sequence": "gamma: X 013-056-068 | delta: ]050-016 >?",
+      "words": [
+        "RA-DU-I*",
+        "TI*-KI"
+      ],
+      "translation": "Raduy (ra-du-i*, a man's name) ‖ dappled (?) (animal) (ti*-ki, tiqqi)",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC 1996, 66–67 (KN Ha (01) 02, HM 187): X ra-du-i* on γ, ]ti*-ki on δ, no seal impression",
+        "CAD T 423 tiqqû, a colour of lambs and sheep, and as a personal name"
+      ],
+      "symmetric_rivals": "Rival for ra-du-i*: Raddai, a son of Jesse (1 Chr 2:14; HALOT 1190).",
+      "notes": "013 is doubtful on γ. δ is broken at the left, with room for the X; the same group is on the medallion CHIC_032.",
+      "source": "CHIC 1996; CAD; HALOT; di Mino"
     },
     "CHIC_003": {
       "site": "Knossos",
@@ -673,19 +865,20 @@
       "words": [
         "SA-NA*-TA₂*",
         "PA*-DI",
-        "[044]-TA* 2",
-        "*28b-RE 4"
+        "MU*-TA* 2",
+        "I*-RE 4"
       ],
-      "translation": "year / yearlings (sa-na*-ta₂*, šanat) · Padī (pa*-di): 'year of Padī', or yearlings under their holder's name ‖ [044]-ta* 2 · *28b-re 4",
+      "translation": "year / yearlings (sa-na*-ta₂*, šanat) · Padī (pa*-di): 'year of Padī', or yearlings under their holder's name ‖ men (mu*-ta*, mutu) 2 · rams (i*-re, ʾil) 4",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
         "CHIC 1996, 93 (KN He (06) 01, HM 1274): a X 019-070-061 X 072-039 without a numeral, over b1 X 044-049 2 and b2 X 068-031 4, the 4 in italics",
         "PA*-DI: Ug. pdy (II), a personal name, syll. pa-di/dì-ya (DULAT 653–654); Heb. Pədāyāh (HALOT 913); Padi in the inscriptions of Sennacherib (RINAP 3/1, Sennacherib 4:42)",
-        "SA-NA*-TA₂*: Ug. šnt (I) 'year', syll. ša-an-tu₄ (ảlp šnt KTU 1.86:1–2; ʿglm dt šnt KTU 1.22 I 13; DULAT 821–822), Akk. šattu/šantu (CAD Š/2 197), Heb. šānāh (HALOT 1600)"
+        "SA-NA*-TA₂*: Ug. šnt (I) 'year', syll. ša-an-tu₄ (ảlp šnt KTU 1.86:1–2; ʿglm dt šnt KTU 1.22 I 13; DULAT 821–822), Akk. šattu/šantu (CAD Š/2 197), Heb. šānāh (HALOT 1600)",
+        "I*-RE: Ug. ảl (III) 'ram (of superior quality)', pl. ỉlm, šql ṯrm w mrỉ ỉlm 'they slaughtered bulls and fat rams' (KTU 1.22 I 13; DULAT 46); Heb. ʾayil, cs. ʾêl (HALOT 40)"
       ],
-      "symmetric_rivals": "Rivals: for sa-na*-ta₂*, šnt (II) 'sleep' (DULAT 822); for pa*-di, Luwian pāta- 'foot' (Melchert 1993, 173) and Egyptian p.t 'heaven(s)' (Wb 1, 490.10–492.1) and pḏ 'to stretch out, spread out' (Wb 1, 567.8–568.13).",
-      "notes": "Knossos medallion (HM 1274; CHIC 1996, 93). Face a heads the counted entries of face b, as a year-name or an age class of livestock would; CHIC prints only the numeral 4 on b2 in italics, as doubtful.",
+      "symmetric_rivals": "Rivals: for i*-re, yaʿil 'mountain goat', Ug. yʕl (DULAT 933–934), Heb. yāʿēl (HALOT 420), and ʾil 'god'; for sa-na*-ta₂*, šnt (II) 'sleep' (DULAT 822); for pa*-di, Luwian pāta- 'foot' (Melchert 1993, 173) and Egyptian p.t 'heaven(s)' (Wb 1, 490.10–492.1) and pḏ 'to stretch out, spread out' (Wb 1, 567.8–568.13).",
+      "notes": "Knossos medallion (HM 1274; CHIC 1996, 93). Face a heads the counted entries of face b, as a year-name or an age class of livestock would; CHIC prints only the numeral 4 on b2 in italics, as doubtful. The rams of b2 belong with the stock of the Knossos medallion CHIC_032, du-ka-re 'male' and da*-ka-ta₂* 'ewe'.",
       "source": "CHIC 1996; DULAT; CAD; HALOT; Kinlaw 1967; RINAP 3/1; Melchert 1993; Wb; di Mino"
     },
     "CHIC_042": {
@@ -696,19 +889,20 @@
       "focus_sequence": "alpha: X 037-011-029 X 043-070 100 | beta: X 044-049 634 | 243",
       "words": [
         "WA*-SI*-TE*",
-        "[043]-NA* 100",
-        "[044]-TA* 634",
+        "QA*-NA* 100",
+        "MU*-TA* 634",
         "243"
       ],
-      "translation": "issue (wa*-si*-te*, wāṣīt) · [043]-na* 100 ‖ [044]-ta* 634 | 243",
+      "translation": "issue (wa*-si*-te*, wāṣīt) · reeds (qa*-na*, qan-) 100 ‖ men (mu*-ta*, mutu) 634 | 243",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
         "CHIC 1996, 95 (KN He (06) 03, AM 1910.208): a X 037-011-029 X 043-070 100, the 100 in italics, \"assez faiblement incisé, mais difficilement accidentel\"; b1 X 044-049 634; b2 243",
-        "WA*-SI*-TE*: Akk. āṣītu (wāṣitu) 'outbound contingent, exit' (CAD A/2 355) and ṣītu 'expenditure, debit item' (CAD Ṣ 215); Ug. ṣảt 'issue' (DULAT 764); Pu. btṣʾt mqm 'at the expense of the temple' (KAI 122.2)"
+        "WA*-SI*-TE*: Akk. āṣītu (wāṣitu) 'outbound contingent, exit' (CAD A/2 355) and ṣītu 'expenditure, debit item' (CAD Ṣ 215); Ug. ṣảt 'issue' (DULAT 764); Pu. btṣʾt mqm 'at the expense of the temple' (KAI 122.2)",
+        "QA*-NA*: Ug. qn 'cane' (DULAT 694); Akk. qanû 'reed' (CAD Q 85)"
       ],
-      "symmetric_rivals": "Rivals for wa*-si*-te*: Arabic wasaṭ 'middle, midst' (Lane 2941); Luwian hwist(i)- 'cry of (birth)pain (?)' (ACLT s.v.); Egyptian ws.t 'sawdust' (Wb 1, 358.15).",
-      "notes": "Knossos medallion (AM 1910.208; CHIC 1996, 95): a X wa*-si*-te* X [043]-na* 100, the 100 lightly incised; b1 X 044-049 634, b2 243. The group wa*-si*-te* is counted 1 on b of CHIC_061; sign 043 has no value.",
+      "symmetric_rivals": "Rivals for wa*-si*-te*: Arabic wasaṭ 'middle, midst' (Lane 2941); Luwian hwist(i)- 'cry of (birth)pain (?)' (ACLT s.v.); Egyptian ws.t 'sawdust' (Wb 1, 358.15). For qa*-na*, with 043 as da: Ug. dn 'judgment' (DULAT 273).",
+      "notes": "Knossos medallion (AM 1910.208; CHIC 1996, 95): a X wa*-si*-te* X qa*-na* 100, the 100 lightly incised; b1 X 044-049 634, b2 243. The group wa*-si*-te* is counted 1 on b of CHIC_061; qa*-na* recurs on CHIC_039.",
       "source": "CHIC 1996; CAD; DULAT; di Mino"
     },
     "CHIC_049": {
@@ -718,19 +912,23 @@
       "date": "[MM II]",
       "focus_sequence": "alpha: X 046-063[ | beta: X 057-023 20 | gamma: X 034-056 6400 | X 019-040-061 1300[",
       "words": [
-        "[046]-KO*[",
-        "[044]-TA* 40",
+        "NA*-ME*[",
+        "MU*-TA* 40",
         "DA*-RI* 20",
-        "[044]-TA* 300",
+        "MU*-TA* 300",
         "SU-DU 6400",
-        "SA-MI*-TA₂* 1300["
+        "SA-MI*-TA₂* 1300[",
+        "U*-MI* 550[",
+        "JU*-MU* 160"
       ],
-      "translation": "Knossos bulk land/estate bar: [046]-ko* [ ] | u*-•-ta* 200[ ] | [044]-ta* 40 ‖ seed-grain (da*-ri*, dirʿ) 20 | [044]-ta* 300 | … 550 ‖ open field, cultivated land (su-du, ŝadū) 6,400 | fine flour / groats (sa-mi*-ta₂*, samīd-) 1,300[ ‖ u*-mi*-[004] 550[ ] | … [ ]160",
+      "translation": "Knossos bulk land/estate bar: na*-me* [ ] | u*-•-ta* 200[ ] | men (mu*-ta*, mutu) 40 ‖ seed-grain (da*-ri*, darʿi) 20 | men 300 | da*-[ ] 550 ‖ open field, cultivated land (su-du, ŝadū) 6,400 | fine flour / groats (sa-mi*-ta₂*, samīd-) 1,300[ ‖ mothers (u*-mi*, ʾumm-), WOMAN (004) 550[ ] | days (ju*-mu*, yumu) [ ]160",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
         "CHIC #049 (Knossos 4-sided bulk clay bar Hh (01) 01, HM 1286)",
-        "SU-DU: Ug. šd (I) 'open field; stretch of cultivated land, field, plot, estate, farm' (DULAT 795–797), Heb. śādeh 'field, open country, territory' (HALOT 1307–1309); SA-MI*-TA₂*: Akk. samīdu B '(a type of groats)' (CAD S 115–116), Aram. smydʾ 'fine flour' (Tg. Ps.-J. Exod 29:40), Ar. samīd (Lane 1424)"
+        "SU-DU: Ug. šd (I) 'open field; stretch of cultivated land, field, plot, estate, farm' (DULAT 795–797), Heb. śādeh 'field, open country, territory' (HALOT 1307–1309); SA-MI*-TA₂*: Akk. samīdu B '(a type of groats)' (CAD S 115–116), Aram. smydʾ 'fine flour' (Tg. Ps.-J. Exod 29:40), Ar. samīd (Lane 1424)",
+        "U*-MI*: Ug. ủm 'mother' (DULAT 67–68), Akk. ummu (CAD U/W 120); 004 WOMAN: Younger 2000–2021, Notes to Hieroglyphic Signs; Santamaria 2023, 84–85",
+        "JU*-MU*: Ug. ym 'day', in syllables yu-mu (DULAT 950–951; Tropper 2000, 188); Akk. ūmu (CAD U/W 138)"
       ],
       "symmetric_rivals": "Rivals: for su-du, sd 'council (?)' (DULAT 742); for sa-mi*-ta₂*, šmt (I) 'fat, grease' (DULAT 818) or šmt (II) 'reddish shade' (DULAT 818–819); for da*-ri*, dr 'circle; association' (DULAT 277), Luwian adari- 'to feed' (ACLT s.v.) and Egyptian dr 'to drive away, repel' (Wb 5, 473.1–474.12).",
       "notes": "Knossos four-sided bar (CHIC 1996, 101); 046 and 028 on face a and 023 on face b are cut over erasures, and CHIC prints 046 and the 049 of u*-•-ta* in italics, as doubtful. Without da*, su-du 6,400 recurs in the seal formula da*-su-du.",
@@ -741,22 +939,23 @@
       "support": "Barre à 4 faces (Hh)",
       "material": "clay",
       "date": "[MM II]",
-      "focus_sequence": "alpha: ]061 60 X 063-047-061-031 40 | beta: ]X 057-092-061 290",
+      "focus_sequence": "alpha: ]061 60 X 063-047-061-031 40 | beta: ]X 057-092-061 290 | gamma: ]50 50 70 | delta: ]029-070 710",
       "words": [
-        "KO*-KA-TA₂*-RE 40",
+        "ME*-KA-TA₂*-RE 40",
         "DA*-RU*-TA₂* 290",
         "TE*-NA* 710"
       ],
-      "translation": "… ko*-ka-ta₂*-re 40 ‖ bran / chaff (da*-ru*-ta₂*, dart) 290 ‖ ]50 50 70 ‖ ]te*-na* 710",
+      "translation": "]-ta₂* 60 · tower, Migdal (me*-ka-ta₂*-re, migdal) 40 ‖ bran / chaff (da*-ru*-ta₂*, dart) 290 ‖ ]50 50 70 ‖ ]te*-na* 710",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
         "CHIC 1996, 105: β ]X 057-092-061 290; α ]061 60 X 063-047-061-031 40",
+        "ME*-KA-TA₂*-RE: Ug. mgdl 'tower, watchtower' (DULAT 524); Heb. migdāl, Migdal-El (Josh 19:38; HALOT 543–544); Eg. mktr, a Semitic loan (Hoch 1994, no. 224)",
         "DA*-RU*-TA₂*: Ug. drt (I) 'bran, chaff', counted beside seed in KTU 4.243 and issued for cattle (drt l ảlpm KTU 4.636; DULAT 280)"
       ],
-      "symmetric_rivals": "",
-      "notes": "Knossos bar (HM 1293; CHIC 1996, 105). The count of 290 for da*-ru*-ta₂* 'bran, chaff' fits fodder; the stem 057-092 stands alone after 006 on CHIC_063 and CHIC_243. On α, 061 stands inside the group ko*-ka-ta₂*-re. CHIC prints the 061 of ]061 60 on α and the 029 of ]te*-na* on δ in italics, as doubtful.",
-      "source": "CHIC 1996; DULAT; di Mino"
+      "symmetric_rivals": "ME*-KA-TA₂*-RE: miqṭār 'incense altar' (Exod 30:1; HALOT 627)",
+      "notes": "Knossos bar (HM 1293; CHIC 1996, 105). me*-ka-ta₂*-re is migdal 'tower', or a town named Migdal, spelled with the k for g, t for d and r for l of Egyptian mktr. The count of 290 for da*-ru*-ta₂* 'bran, chaff' fits fodder; the stem 057-092 stands alone after 006 on CHIC_063 and CHIC_243. CHIC prints the 061 of ]061 60 on α and the 029 of ]te*-na* on δ in italics, as doubtful.",
+      "source": "CHIC 1996; DULAT; HALOT; Hoch 1994; di Mino"
     },
     "CHIC_062": {
       "site": "Knossos",
@@ -790,51 +989,163 @@
       "date": "[MM II]",
       "focus_sequence": "a1: ]006-057-092 | 105[ >< | a2: ]041-006 3 | 044-049[ | b1: ]057-053 20[ ]|[ ]049-061 20[ >< | d2: ]053-006[ ><",
       "words": [
-        "]QA*-DA*-RU 105[",
+        "]QA*-DA*-RU* 105[",
         "]NU*-QA* 3",
-        "[044]-TA*[",
+        "MU*-TA*[",
         "]DA*-SE* 20[",
         "]TA*-TA₂* 20[",
         "]SE*-QA*["
       ],
-      "translation": "]pots (qa*-da*-ru, qadr-) 105[ ‖ ]nu*-qa* 3 · [044]-ta*[ ‖ ]da*-se* 20[ · ]ta*-ta₂* 20[ ‖ ]se*-qa*[",
+      "translation": "]pots (qa*-da*-ru*, qadr-) 105[ ‖ ]nu*-qa* 3 · men (mu*-ta*[, mutu) ‖ ]da*-se* 20[ · ]ta*-ta₂* 20[ ‖ ]se*-qa*[",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
         "CHIC 1996, 117 (HM 1302): a1 ]006-057-092 | 105[, the 5 over an erasure; a2 ]041-006 3 | 044-049[; b1 ]057-053 20[ ]|[ ]049-061 20[; faces b2, c and d1 lost; d2 ]053-006[",
-        "QA*-DA*-RU: Ug. syllabic 2 qà-da-ru-maᵐᵉš '(containers)' in a list of items, mostly jars (PRU 6 158:12; UVST 172–173); Akk. diqāru 'a bowl with a round bottom, for serving and heating', pl. diqārātu (CAD D 157); Proto-Semitic *ḳidr- 'earthenware', Arabic qidr, Aramaic qidrā"
+        "QA*-DA*-RU*: Ug. syllabic 2 qà-da-ru-maᵐᵉš '(containers)' in a list of items, mostly jars (PRU 6 158:12; UVST 172–173); Akk. diqāru 'a bowl with a round bottom, for serving and heating', pl. diqārātu (CAD D 157); Proto-Semitic *ḳidr- 'earthenware', Arabic qidr, Aramaic qidrā"
       ],
-      "symmetric_rivals": "Rival for qa*-da*-ru: qaṭr- 'smoke, incense', Akk. qatāru (CAD Q 166). Rival for ]nu*-qa*: with 041 = tu, ]tu-qa*, the end of Linear A *21F-RI-TU-QA.",
+      "symmetric_rivals": "Rival for qa*-da*-ru*: qaṭr- 'smoke, incense', Akk. qatāru (CAD Q 166). Rival for ]nu*-qa*: with 041 = tu, ]tu-qa*, the end of Linear A *21F-RI-TU-QA.",
       "notes": "Knossos four-sided clay bar (HM 1302; CHIC 1996, 117), broken at both ends. The CHIC editors reject Bennett's join with CHIC_062 and note serious doubts about the direction of a1 and b1, and a trace before ]006-057-092. The pots are counted as su-pu* and ka-pu*-ta₂* are counted on the bars CHIC_058 and CHIC_112. 006 = qa is still to be tested against the groups with 062 and 033. CHIC prints the 057 of ]da*-se* in italics, as doubtful.",
       "source": "CHIC 1996; CAD; di Mino"
+    },
+    "CHIC_059": {
+      "site": "Knossos",
+      "support": "Barre à 4 faces (Hh)",
+      "material": "clay",
+      "date": "[MM II]",
+      "focus_sequence": "aA: X 028-049-049 X 044-005 40[ | aB: X 038-071-066-070 X 400[ | bA: X 060-013 X 028-029-002 X 013-•[ | cB: ]031-021-061 X 044-049[ | dA: 072-049 11 X 044-049 6 X 092-036[ | dB: X 028-049-007-042[ ]056-070-061 11[",
+      "words": [
+        "U*-TA*-TA*",
+        "MU*-Ṯ 40[",
+        "JA-ḤA*",
+        "NA* 400[",
+        "TA*-RA",
+        "U*-TE*-PU*",
+        "RA-•[",
+        "]RE-PU₂*-TA₂*",
+        "MU*-TA*[",
+        "PA*-TA* 11",
+        "MU*-TA* 6",
+        "RU*-PE*[",
+        "U*-TA*-MI*-A[",
+        "]DU-NA*-TA₂* 11["
+      ],
+      "translation": "grain (u*-ta*-ta*, uṭṭat-) · boys (mu*-ṯ, muṯu) 40[ ‖ for Yāh(a) (ja-ḥa*) || ladanum resin (na*, *nakʾat-) 400[ ‖ gatekeepers (ta*-ra, ṯa(ġ)ra) · fringed garment (u*-te*-pu*, ʾuṭb) · ra-•[ ‖ ]Ladyship (re-pu₂*-ta₂*, rabût-) · men (mu*-ta*[, mutu) ‖ pieces of bread (pa*-ta*, patt-) 11 · men (mu*-ta*, mutu) 6 · ru*-pe*[ ‖ u*-ta*-mi*-a[ · ]du-na*-ta₂* 11[",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC 1996, 113 (AM 1910.210)",
+        "NA*: Hebrew nəkōʾt 'ladanum resin' (HALOT 697); Akkadian nukkatu, a plant (CAD N/2, 328)",
+        "U*-TA*-TA*: Akkadian uṭṭatu 'edible grain (wheat or barley)' (CAD U/W 349)",
+        "TA*-RA: Linear A TA-RA (HT 89); Ugaritic ṯġr (II) 'gatekeeper' (DULAT 888–889)",
+        "U*-TE*-PU*: Ugaritic ủṭb, a garment with passementerie (DULAT 120)",
+        "RE-PU₂*-TA₂*: Akkadian rabûtu 'greatness, majesty' (CAD R 57)",
+        "MU*-Ṯ, MU*-TA*: Ugaritic mṯ (I) 'infant, baby boy' (DULAT 595–596); Akkadian mutu 'man' (CAD M/2 313)",
+        "PA*-TA*: Hebrew pat 'piece of bread' (HALOT 983)"
+      ],
+      "symmetric_rivals": "Rivals: for na*, naṣṣ- 'blossom' (HALOT 714) or nāṭāp 'stacte' (HALOT 694–695); for ta*-ra, Hebrew taḥrāʾ, the opening of a garment (HALOT 1720); for pa*-ta*, Egyptian pꜣw.t 'bread; cake (as offering)' (Wb 1, 495.6–9).",
+      "notes": "On aB the word divider 066 (||) sets ja-ḥa* apart from 070, the flower, read as a logogram before 400. Yāh(a) receives goods in the same order in Linear A, JA-HA on HT 28 (Hebrew yāh, HALOT 393). Faces bB, ]130, and cA, ]2300[ ]300[, keep numbers alone. CHIC prints 013 on bA and 007 on dB in italics, as doubtful.",
+      "source": "CHIC 1996; CAD; DULAT; HALOT; Wb; di Mino"
+    },
+    "CHIC_070": {
+      "site": "Malia (Quartier Mu)",
+      "support": "Cône (Hd)",
+      "material": "clay",
+      "date": "MM II",
+      "focus_sequence": "alpha: 042-034-007-040 0",
+      "words": [
+        "A-SU-MI*-MI*"
+      ],
+      "translation": "the garlic (a-su-mi*-mi*, ha-šūmīm)",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC 1996, 127 (MA/M Hd 01, HM 1091)",
+        "A-SU-MI*-MI*: Hebrew haššûmîm 'the garlic' (Num 11:5; HALOT 1442); Akkadian šūmū 'garlic', plural only (CAD Š/3 298)"
+      ],
+      "symmetric_rivals": "Rival for a-su-mi*-mi*: Ugaritic šmm (I) 'heavens' and the personal name Šmm (DULAT 814–815).",
+      "notes": "The signs run round the cone in a ring, and the group is read from a, where CHIC begins it. CHIC prints 007 in italics, as doubtful. No numeral follows.",
+      "source": "CHIC 1996; HALOT; CAD; DULAT; di Mino"
+    },
+    "CHIC_090": {
+      "site": "Malia (Quartier Mu)",
+      "support": "Lame à 2 faces (Hf)",
+      "material": "clay",
+      "date": "MM II",
+      "focus_sequence": "a: X 016-038-007-051 | b: 7000",
+      "words": [
+        "KI-JA-MI*-PA*",
+        "7000"
+      ],
+      "translation": "Kiya (ki-ja, a personal name): baked goods (mi*-pa*, miʾpa-) ‖ 7000",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC 1996, 143 (MA/M Hf (05) 01, HM 1679)",
+        "KI-JA: Ugaritic personal name ky(y), bn ky, bn kyy (KTU 4.110:6, 4.764:5; DULAT 469); Linear B ki-je-u, a man at Knossos (KN Vc(7) 94 + 187)",
+        "MI*-PA*: Hebrew maʾăpeh 'pastry, something baked' (Lev 2:4; HALOT 541); Ugaritic ảpy 'baker' (DULAT 89)"
+      ],
+      "symmetric_rivals": "Rival for ki-ja-mi*-pa*: Pre-Greek κύαμος 'bean' (Beekes 2010, 792–793), which leaves pa* unexplained.",
+      "notes": "Kiya is possibly an Aegean name. CHIC prints the four signs as one group, and the division into name and product is di Mino's.",
+      "source": "CHIC 1996; DULAT; HALOT; Beekes 2010; di Mino"
     },
     "CHIC_065": {
       "site": "Knossos",
       "support": "Barre à 4 faces (Hh)",
       "material": "clay",
       "date": "[MM II]",
-      "focus_sequence": "a: X 072-049-071-050-005-063 1 X 047-053 1 | b: X 092-031 1 | c–d: *156 VIN, *155 FIC, *158 CROC, fractions Λ/Δ/Θ",
+      "focus_sequence": "a: X 072-049-071-050-005-063 1 X 047-053 1 | b: X 092-031 1 | c–d: *156 VIN, *155 FIC, *158 OLE, fractions Λ/Δ/Θ",
       "words": [
-        "PA*-TA*-[071]-TI*-Ṯ-KO* 1",
+        "PA*-TA*-ḤA*-TI*-Ṯ-ME* 1",
         "KA-SE* 1",
         "RU*-RE 1",
+        "*161 Θ",
         "*161 300",
+        "DA* *152 1",
         "*156 2 Λ",
+        "*180 32",
+        "*152 1",
+        "DA*-KA",
+        "*178 Δ",
         "PA*-TA* 1",
+        "*158 Δ",
+        "*167 Θ",
         "*155 ΔΘ"
       ],
-      "translation": "pa*-ta*-[071]-ti*-ṯ-ko* 1 · cup, goblet (ka-se*, kās) 1 ‖ Reuel (ru*-re, Ruʿ-ʾil PN) 1 · a-qualified oil (*161) ⅛ + oil (*161) 300 · calf (*152) 1 ‖ WINE (*156) 2½ · *180 32 · calf (*152) 1 · … pomegranates? (*178, *rummān-) ¼ ‖ piece of bread (pa*-ta*, patt-) 1 · SAFFRON (*158) ¼ · *167 (061+072?) ⅛ · FIGS (*155) ⅜",
+      "translation": "Ptah, (son of) Titham (pa*-ta*-ḥa*-ti*-ṯ-me*, Ptaḥ Tiṯam PN) 1 · Kase (ka-se* PN) 1 ‖ Reuel (ru*-re, Ruʿ-ʾil PN) 1 · a-qualified oil (*161) ⅛ + oil (*161) 300 · calf (*152) for sacrifice (da*, dabḥ) 1 ‖ WINE (*156) 2½ · *180 32 · calf (*152) 1 · fish (da*-ka, dāg) · pomegranates? (*178, *rummān-) ¼ ‖ piece of bread (pa*-ta*, patt-) 1 · OLIVE OIL (*158, šamn-) ¼ · *167 (061+072?) ⅛ · FIGS (*155) ⅜",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
         "CHIC 1996, 119: the fractions in the order Λ (304) > Δ (302) > Θ (303), as in *155 ΔΘ",
-        "KA-SE*: Ugaritic ks (I) 'cup, goblet' (DULAT 454–455); Akkadian kāsu 'goblet, cup; cup as a capacity measure' (CAD K 253)",
+        "PA*-TA*-ḤA*-TI*-Ṯ-ME*: Egyptian Ptḥ, borne alone by men (Ilin-Tomich 2025, PNM v6); Hurrian Tišam at Mari (Monti 2017, 304)",
+        "KA-SE*: Hurrian Kase at Nuzi, Qa-si and Qa-si-e (Gelb, Purves and MacRae 1943, 80)",
+        "DA*, 089 before *152: Ugaritic dbḥ 'sacrifice', da-ab-ḫu (DULAT 259–260); Hebrew zābaḥ, of a fatted calf (1 Sam 28:24); sa before sacrificial animals on KN C 394 (Hiller 2011, 176)",
+        "DA*-KA: Ugaritic dg (I) 'fish' (DULAT 264–265); Hebrew dāg (HALOT 213)",
         "RU*-RE: Heb. Rəʿûʾēl (HALOT 1264–1265), Ug. rʿ 'companion, friend' (DULAT 715–716), Amorite riʿum 'friend' (Gelb 1980, 30), Akk. ruʾu 'friend' (CAD R 439)",
         "PA*-TA*: Heb. pat 'scrap, piece of bread', JArm. pittā 'bread' (HALOT 983)"
       ],
-      "symmetric_rivals": "Rivals: for ka-se*, kṯ (I) 'flask, bottle, jar; a measure and a container' (DULAT 466), DULAT 454–455 also citing Hittite kazzi, Hurrian /kazi=/ and Egyptian ku=ṯi₂; for pa*-ta*, Ugaritic pṯt (I) 'linen, linen fabric' (DULAT 677–678), Egyptian pꜣw.t 'bread; cake (as offering)' (Wb 1, 495.6–9) and Hittite pattar '(reed) tray, (wicker) hamper' (Puhvel 2011, 202); for ru*-re, with 092 = ko, ko-re.",
-      "notes": "Knossos bar (HM 1294+1300; CHIC 1996, 119). The second sign of ka-se*, 053, is drawn as a spouted jug. CHIC notes that X 092-031 1 on b is written leftward, perhaps over an erasure, and that the Δ of c is cut on face d. Its fractions are read Λ (304) ½, Δ (302) ¼ and Θ (303) ⅛. CHIC prints every logogram but the two *152 in italics, as doubtful.",
-      "source": "CHIC 1996; DULAT; CAD; HALOT; Gelb 1980; Wb; Puhvel 2011; di Mino"
+      "symmetric_rivals": "Rivals: for pa*-ta*-ḥa*-ti*-ṯ-me*, in the Egyptian order, 'Titham, son of Ptah'; for pa*-ta*, Ugaritic pṯt (I) 'linen, linen fabric' (DULAT 677–678), Egyptian pꜣw.t 'bread; cake (as offering)' (Wb 1, 495.6–9) and Hittite pattar '(reed) tray, (wicker) hamper' (Puhvel 2011, 202).",
+      "notes": "Knossos bar (HM 1294+1300; CHIC 1996, 119). Three names open the bar, each after X and counted 1. CHIC notes that X 092-031 1 on b is written leftward, perhaps over an erasure, and that the Δ of c is cut on face d. Its fractions are read Λ (304) ½, Δ (302) ¼ and Θ (303) ⅛. CHIC prints every logogram but the two *152 in italics, as doubtful.",
+      "source": "CHIC 1996; PNM v6; Gelb, Purves and MacRae 1943; Monti 2017; DULAT; CAD; HALOT; Gelb 1980; Wb; Puhvel 2011; di Mino"
+    },
+    "CHIC_128": {
+      "site": "Malia, Quartier Mu",
+      "support": "Boulette (I)",
+      "material": "clay",
+      "date": "MM II",
+      "focus_sequence": "a: 008-053-017 0",
+      "words": [
+        "ḪU*-SE*-I*"
+      ],
+      "translation": "Ḫušay (ḫu*-se*-i*, personal name, '(My) brother is a gift')",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC 1996, 188–189 (MA/M I (1/1) 03, HM 1057): impression of a one-faced seal, the signs in a circle, with four holes between them",
+        "Nuzi A-ḫu-še-e (NPN 11); Hebrew Ḥûšay (HALOT 300; 2 Sam 15:32; 1 Kgs 4:16); ḥšy on a Hebrew seal (AHI 101.397)"
+      ],
+      "symmetric_rivals": "",
+      "notes": "The signs stand in a ring with no cross to mark the first, and are read here from 017. CHIC prints 008 in italics, as doubtful.",
+      "source": "CHIC 1996; NPN; HALOT; AHI; di Mino"
     },
     "CHIC_130": {
       "site": "Malia, Quartier Mu",
@@ -903,19 +1214,19 @@
       "date": "MM II",
       "focus_sequence": "beta: 006-057-092 0 | gamma: 057-023 ><",
       "words": [
-        "QA*-DA*-RU",
+        "QA*-DA*-RU*",
         "DA*-RI*"
       ],
-      "translation": "pot (qa*-da*-ru, qadr-) | seed-grain (da*-ri*, dirʿ)",
+      "translation": "pot (qa*-da*-ru*, qadr-) | seed-grain (da*-ri*, darʿi)",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
         "CHIC 1996, 247 (Berlin SM FG 58): β 006-057-092 in a closed ring, γ 057-023 ><",
-        "QA*-DA*-RU: Ug. syllabic qà-da-ru-maᵐᵉš '(containers)' (PRU 6 158:12; UVST 172–173); Akk. diqāru 'a bowl with a round bottom, for serving and heating' (CAD D 157); Proto-Semitic *ḳidr- 'earthenware'",
+        "QA*-DA*-RU*: Ug. syllabic qà-da-ru-maᵐᵉš '(containers)' (PRU 6 158:12; UVST 172–173); Akk. diqāru 'a bowl with a round bottom, for serving and heating' (CAD D 157); Proto-Semitic *ḳidr- 'earthenware'",
         "DA*-RI*: Ug. d/ḏrʕ 'seed, seed-grain, sowing' (DULAT 278); Heb. zeraʿ 'seed' (HALOT 282)"
       ],
-      "symmetric_rivals": "Rival for qa*-da*-ru: qaṭr- 'smoke, incense', Akk. qatāru (CAD Q 166). Rival for da*-ri*: dr 'circle; association' (DULAT 277).",
-      "notes": "Three-sided prism of dark green jasper (Berlin SM FG 58; CHIC 1996, 247). The Knossos bar CHIC_063 counts qa*-da*-ru 105[, and the bar CHIC_049 counts da*-ri* 20. 006 = qa is still to be tested against the groups with 062 and 033.",
+      "symmetric_rivals": "Rival for qa*-da*-ru*: qaṭr- 'smoke, incense', Akk. qatāru (CAD Q 166). Rival for da*-ri*: dr 'circle; association' (DULAT 277).",
+      "notes": "Three-sided prism of dark green jasper (Berlin SM FG 58; CHIC 1996, 247). The Knossos bar CHIC_063 counts qa*-da*-ru* 105[, and the bar CHIC_049 counts da*-ri* 20. 006 = qa is still to be tested against the groups with 062 and 033.",
       "source": "CHIC 1996; CAD; DULAT; HALOT; di Mino"
     },
     "CHIC_246": {
@@ -925,10 +1236,10 @@
       "date": null,
       "focus_sequence": "alpha: 044-005 | beta: 006-041 ><",
       "words": [
-        "[044]-Ṯ",
+        "MU*-Ṯ",
         "QA*-NU*"
       ],
-      "translation": "[044]-ṯ | reed (qa*-nu*, qanu)",
+      "translation": "boy (mu*-ṯ, muṯu) | reed (qa*-nu*, qanu)",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
@@ -946,19 +1257,21 @@
       "date": "MM II",
       "focus_sequence": "alpha: 012-016-062-018 >< | beta: 041-031-011 >< | gamma: 060-044-056 ><",
       "words": [
-        "[012]-KI-[062]-[018]",
+        "U*-KI-JE*-KA*",
         "SI*-RE-NU*",
-        "[060]-[044]-DU"
+        "DU-MU*-TA*"
       ],
-      "translation": "[012]-ki-[062]-[018] | prince (si*-re-nu*, sirnu) | [060]-[044]-du",
+      "translation": "he protects you (u*-ki-je*-ka*, u-qiyeka) | prince (si*-re-nu*, sirnu) | Dumātu (du-mu*-ta*, a town)",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
-        "CHIC 1996, 269 (HM 97): α 012-016-062-018 ><, β 041-031-011 ><, γ 060-044-056 ><",
-        "SI*-RE-NU*: DULAT 759 srn 'prince', yn srnm 'wine of princes' (KTU 1.22 I 18); HALOT 770 II seren 'Philistine ruler' (Judg 3:3)"
+        "CHIC 1996, 263 (HM 97): α 012-016-062-018 ><, β 041-031-011 ><, γ 060-044-056 ><",
+        "SI*-RE-NU*: DULAT 759 srn 'prince', yn srnm 'wine of princes' (KTU 1.22 I 18); HALOT 770 II seren 'Philistine ruler' (Judg 3:3)",
+        "U*-KI-JE*-KA*: Lane 3059 waqā 'to guard, preserve', waqāhu llāhu s-sūʾa 'God preserved him from evil'",
+        "DU-MU*-TA*: Ugaritic dmt (II), a town, syllabic URU du-ma-tu (PRU 6 146; DULAT 272)"
       ],
-      "symmetric_rivals": "Rivals for si*-re-nu*: the face read from 041, nu*-re-si*, Nūr- 'light' (DULAT 633), as nu*-re-[044] on CHIC_307 δ; Egyptian sr 'nobleman; official' (Wb 4, 188.3–189.9); Luwian sarnu(wa)- 'to lay waste' (ACLT s.v.); Hurrian šūri 'weapon' (Laroche GLH 245).",
-      "notes": "Three-sided prism of olive-green steatite from Malia (HM 97; CHIC 1996, 269); all three faces have the direction open. Face β is read from 011, si*-re-nu*, the owner's title. CHIC prints 062 on α and 031 on β in italics, as doubtful; read with 031, β gives s-r-n whole.",
+      "symmetric_rivals": "Rivals for u*-ki-je*-ka*: Ukiya, a woman's name at Mari, ú-gi-ia (Monti 2017, 309), with the Hurrian suffix -ka, diminutive (Laroche 1980, 61) or honorific (de Martino and Giorgieri 2008, 138); wqy 'to obey, fear', Ugaritic d tqh 'the one you obey' (KTU 1.2 I 18), 'he reveres you'. Rivals for si*-re-nu*: the face read from 041, nu*-re-si*, Nūr- 'light' (DULAT 633), as nu*-re-mu* on CHIC_307 δ; Egyptian sr 'nobleman; official' (Wb 4, 188.3–189.9); Luwian sarnu(wa)- 'to lay waste' (ACLT s.v.); Hurrian šauri 'weapon' (Laroche GLH 219).",
+      "notes": "Three-sided prism of olive-green steatite from Malia (HM 97; CHIC 1996, 263); all three faces have the direction open. Face α gives u*-ki-je*-ka* u-qiyeka 'he protects you', of wqy. Face β is read from 011, si*-re-nu*, the owner's title, and face γ from 056, du-mu*-ta*, the town Dumātu. CHIC prints 062 on α and 031 on β in italics, as doubtful; read with 031, β gives s-r-n whole.",
       "source": "CHIC 1996; DULAT; HALOT; di Mino"
     },
     "CHIC_101": {
@@ -989,18 +1302,19 @@
       "date": "MM II",
       "focus_sequence": "alpha: 044-005 | beta: 038-010 | gamma: 006-070 ><",
       "words": [
-        "[044]-Ṯ",
-        "JA-RO*",
+        "MU*-Ṯ",
+        "JA-WI*",
         "QA*-NA*"
       ],
-      "translation": "[044]-ṯ | ja-ro* | reed (qa*-na*, qan-)",
+      "translation": "boy (mu*-ṯ, muṯu) | he gives life (ja-wi*, Yawī) | reed (qa*-na*, qan-)",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
         "CHIC 1996, 261 (HM/Coll. G. 3580): α 044-005, β 038-010, γ 006-070 ><, the middle sign of γ probably not 092",
-        "QA*-NA*: Ug. qn 'cane; part of the body; arrow' (DULAT 694); Ebla GIŠ.GI = ga-nu-wu (VE 416); Heb. qāneh 'reed' (HALOT 1113)"
+        "QA*-NA*: Ug. qn 'cane; part of the body; arrow' (DULAT 694); Ebla GIŠ.GI = ga-nu-wu (VE 416); Heb. qāneh 'reed' (HALOT 1113)",
+        "JA-WI* Yawī: Amorite Ya-wi-ya (ARM VII 169.5; Huffmon 1965, 39, 70–72); Linear A JA-WI (ZA 14); Ug. /ḥ-w/y-y/ (I) 'to live' (DULAT 374–375)"
       ],
-      "symmetric_rivals": "Rival for qa*-na*: √q-n-y 'to acquire; to create, forge; to procreate' (DULAT 696).",
+      "symmetric_rivals": "Rival for qa*-na*: √q-n-y 'to acquire; to create, forge; to procreate' (DULAT 696). Rival for ja-wi*: yahwî 'he shall be' (Buck 2018, 336).",
       "notes": "Three-sided prism of green jasper from Lakonia (HM/Coll. G. 3580; CHIC 1996, 261). Read the other way, γ gives na*-qa*; the Kritsa prism CHIC_246 reads qa*-nu* beside the same 044-005, and the Malia medallion CHIC_081 has 028-070 in the same frame. 006 = qa is still to be tested against the groups with 062 and 033.",
       "source": "CHIC 1996; DULAT; HALOT; di Mino"
     },
@@ -1010,19 +1324,19 @@
       "material": "Agate jaune",
       "focus_sequence": "alpha: 054-010-054 | beta: X 036-092 | gamma: X 050-011",
       "words": [
-        "MA-RO*-MA",
-        "[036]-RU*",
+        "MA-WI*-MA",
+        "PE*-RU*",
         "TI*-SI*"
       ],
-      "translation": "height, summit (ma-ro*-ma, marōma) | X [036]-ru* | X he-goat (ti*-si*, tīš)",
+      "translation": "waters (ma-wi*-ma, mawima) | X offspring (pe*-ru*, pirʾu) | X he-goat (ti*-si*, tīš)",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
         "CHIC 1996, 261: α 054-010-054, β X 036-092, γ X 050-011",
-        "Ugaritic mrm 'height' (KTU 1.169:8; DULAT 569); Thutmose III List I, 12 a–c, n. loc. 'Height(s)' (Hoch 1994, 137–138 no. 177); Hebrew mārôm 'height' (HALOT 633)",
+        "Amarna mé-e-ma, mé-ma /mēma/ < /mayma/ 'water' (Sivan GAGl 246, cited in DULAT 529); Ugaritic mym, mm, qr mym (KTU 1.19 III 46); Hebrew mayim (HALOT 576); Phoenician mm (Krahmalkov 2000, 292); Eblaite ma-wu (VE 619); Linear A MA-I-MI (HT 89)",
         "HALOT 1729 tayiš 'billy goat', Jewish Aramaic tēšā, Syriac tayšā, Akkadian daššu, also taššu 'goat', Arabic tais"
       ],
-      "symmetric_rivals": "Rival for ma-ro*-ma: Marōma, a place name, as ma₃=ra=ma₃ 'Height(s)' in Thutmose III List I, 12 (Hoch 1994, no. 177); or *maruʾ-ma, the stem of ma-ro* with -ma. Rivals for ti*-si*: tišʿ 'nine', Ugaritic tšʿ (DULAT 868); Hurrian tiša 'heart' (Laroche GLH 134).",
+      "symmetric_rivals": "Rivals for ti*-si*: tišʿ 'nine', Ugaritic tšʿ (DULAT 868); Hurrian tiša 'heart' (Laroche GLH 266).",
       "notes": "Three-sided prism of yellow agate from Kythera (BM GR/R 1900.6-13.2; CMS VII, 36; CHIC 1996, 261).",
       "source": "CHIC 1996; DULAT; Hoch 1994; HALOT; Laroche; di Mino"
     },
@@ -1033,44 +1347,51 @@
       "focus_sequence": "alpha: X 056-070-040 | gamma: X 038-010-031 | delta: 044-005 | 044-049",
       "words": [
         "DU-NA*-MI*",
-        "NA*-TA₂*-SA-[045]-NA*",
-        "JA-RO*-RE",
-        "[044]-Ṯ | [044]-TA*"
+        "NA*-TA₂*-SA-SA*-NA*",
+        "JA-WI*-RE",
+        "MU*-Ṯ | MU*-TA*"
       ],
-      "translation": "He of Grace (du-na*-mi*, ḏū-naʿmi) | na*-ta₂*-sa-[045]-na* | ja-ro*-re | [044]-ṯ | [044]-ta*",
+      "translation": "He of Grace (du-na*-mi*, ḏū-naʿmi) | Šašana gave (na*-ta₂*-sa-sa*-na*, nata(n) Šašana) | El gives life (ja-wi*-re, Yawī-ʾil) | boy (mu*-ṯ, muṯu) | man (mu*-ta*, mutu)",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
-        "CHIC 1996, 279: α X 056-070-040, with ja-ro*-re, 044-005 and 044-049 on the other faces",
-        "Linear A HT 127a DU-NE-MI ḏū-naʿmi; Ug. nʿm (II) 'grace, elegance, delight' (DULAT 605–606); Amorite NA-MI-ᵈDA-GAN, NA-AḪ-MI (Gelb 1980 nos. 4999, 4893)"
+        "CHIC 1996, 279: α X 056-070-040, with ja-wi*-re, 044-005 and 044-049 on the other faces",
+        "NA*-TA₂*-SA-SA*-NA*: Hebrew nātan 'to give' (HALOT 733–735); Ša-ša-na, a man's name at Ugarit (RS 16.257 iii 52; Kinlaw 1967, 107)",
+        "Linear A HT 127a DU-NE-MI ḏū-naʿmi; Ug. nʿm (II) 'grace, elegance, delight' (DULAT 605–606); Amorite NA-MI-ᵈDA-GAN, NA-AḪ-MI (Gelb 1980 nos. 4999, 4893)",
+        "JA-WI*-RE Yawī-ʾil: Amorite Ya-wi-AN, Ya-wi-i-la (Huffmon 1965, 39, 70–72); Ug. /ḥ-w/y-y/ (I) 'to live' (DULAT 374–375)"
       ],
-      "symmetric_rivals": "Rival for du-na*-mi*: Egyptian ṯnm 'a kind of beer' (Wb 5, 381.7).",
+      "symmetric_rivals": "Rival for du-na*-mi*: Egyptian ṯnm 'a kind of beer' (Wb 5, 381.7). Rival for ja-wi*-re: yahwî-ʾilu 'ʾIlu shall exist' (Buck 2018, 336; Gelb 1980, no. 3591).",
       "notes": "Carnelian four-sided prism (CHIC 1996, 279), with \"γ X entre 038 et 010\" and δ as on CHIC_259, 276, 283 and 297.",
-      "source": "CHIC 1996; DULAT; di Mino"
+      "source": "CHIC 1996; DULAT; HALOT; di Mino"
     },
     "CHIC_328": {
       "site": "Malia V.",
       "support": "Table à offrandes (Ya)",
       "material": "Calcaire bleu",
-      "focus_sequence": "closing clause: 034-056-077-049 | 038-029",
+      "focus_sequence": "062 | 034-002 | 056-070 | 025-019 | 051-070-094 | 034-056-077-049 | 038-029",
       "words": [
-        "[062]-SU-PU*-DU-NA*-A₂*-SA-[051]-NA*-E*",
+        "SU-PU*",
+        "DU-NA*",
+        "TE-SA",
+        "PA*-NA*-E*",
         "SU-DU-RU-TA*",
         "JA-TE*"
       ],
-      "translation": "[062]-su-pu*-du-na*-a₂*-sa-[051]-na*-e*, within it su-pu* 'basin' (suppu) and na*-a₂*-sa 'serpent' (naḥaš) | inscription (su-du-ru-ta*, šiṭirt-) | ja-te* (cf. Linear A PH Zb 4 I-JA-TE)",
+      "translation": "[je*?] Bowl (su-pu*, suppu), vat (du-na*, dunna). You lift up (te-sa, teśśaʾ) my face (pa*-na*-e*, pānē), my (ja-te*, yatti) Shelter (su-du-ru-ta*, sutruta)",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
         "CHIC 1996, 315, 319 (MA/V Ya 01, HM E 415): sixteen signs in one continuous inscription; the sign index on p. 319 cuts the line before 025 and before the second 034, deciding nothing",
         "SU-PU*: Linear A SU-PU 'bowl' (HT 31); Akk. šappu, on stands and for libations (CAD Š/1 479); Heb. sap 'bowl, basin' (HALOT 762)",
-        "NA*-A₂*-SA: Ug. nḥš 'serpent, snake' (DULAT 619–620); Heb. nāḥāš 'serpent' (HALOT 690–691)",
-        "SU-DU-RU-TA*: Akk. šiṭirtu 'inscription, text' (CAD Š/3 144); Sab. s¹ṭr 'inscription, document' (Biella 1982, 332)",
-        "JA-TE*: compare si*-ja-te* on CHIC_072 and Linear A I-JA-TE (PH Zb 4)"
+        "DU-NA*: Ug. dn 'vessel, vat' (DULAT 273); Akk. dannu 'vat' (CAD D 98); first on the Malia bar CHIC_118",
+        "TE-SA: Ug. nšʾ 'to raise, lift', tšả (DULAT 639–640); Heb. nāśāʾ pānîm 'to lift the face, show favour' (Gen 32:21; Mal 1:8); Akk. pānī abālu 'to forgive, favour' (CAD A/1 18; ARM 1 82:17)",
+        "PA*-NA*-E*: Ug. pny, Heb. pānāy 'my face' (DULAT 664; HALOT 938)",
+        "SU-DU-RU-TA*: Amorite sitr 'shelter' in names, fem. sí-it-ra-tum (GlOS 2, 209); Heb. sitrâ (Deut 32:38), sēter lî (Ps 32:7); the Mari women's names Eštar-andullī and Bēlet-ekallim-andullī, with andullu 'protection' (Ziegler 1999, 265, 269; CAD A/2 114)",
+        "JA-TE*: Akk. jā'u, fem. jattum 'mine' (CAD I/J 330)"
       ],
-      "symmetric_rivals": "Rivals: for su-pu*, su-pu*-du from √s-p-d 'lament' (Akk. sapādu 'to mourn', CAD S 150); for na*-a₂*-sa, naḥaš 'omen, magic curse' (HALOT 690), nĕḥōšet 'copper, bronze' (HALOT 691), Aramaic nḥš 'bronze' (DNWSI 726), Emar na-aḫ-šu /naḥšu/ 'bronze, copper' (Pentiuc 2001, 130), Luwian nahhassa- 'to fear', Hieroglyphic Luwian (ACLT s.v.), and Egyptian nḥs.j 'southerner, Nubian' (Wb 2, 303.3–7); for su-du-ru-ta*, Ugaritic ztr 'cippus, votive stela' (KTU 1.17 I 27; DULAT 985), Akkadian ziturru '(a container)' (CAD Z 149) and Hittite šittar(i-) 'Sonnenscheibe, Votivscheibe' (Friedrich HW 194, apud DULAT 985).",
-      "notes": "Blue limestone offering table from Malia (HM E 415), the longest continuous Cretan Hieroglyphic inscription, sixteen signs; 062, which CHIC prints in italics, as doubtful, and 051 have no value.",
-      "source": "CHIC 1996; DULAT; HALOT; CAD; Biella 1982; di Mino"
+      "symmetric_rivals": "Rivals: for signs 2–14, su-pu* du-na*-te sa-pa*-na*-e* su-du-ru-ta* 'basin of the strongholds (Akk. dunnāti, CAD D 184–185) of Ṣapān (Ug. ṣpn, DULAT 777); Great Seat (Eg. s.t-wr.t, Wb 4, 7.4–12)'; for su-pu*, su-pu*-du from √s-p-d 'lament' (Akk. sapādu 'to mourn', CAD S 150).",
+      "notes": "Blue limestone offering table from Malia (HM E 415), the longest continuous Cretan Hieroglyphic inscription, sixteen signs without dividers. The line names two vessels and then addresses a deity, in the order of the Linear A ring KN Zf 13, 'You lift up my head, O ʾAyaku'. Lifting the face is the favour shown to one who brings a gift (Gen 32:21; Mal 1:8), and Deut 32:38 has 'shelter' of the gods who drink libations. The first sign is dubious and stays unread. CHIC prints it as 062 (je*) in italics, a flake with its left end having been lost since the discovery, and allows 065 (ma*) in theory. Chapouthier took it in 1937 for a «trait initial», an opening stroke, which may be no sign at all.",
+      "source": "CHIC 1996; DULAT; HALOT; CAD; GlOS; Wb; Ziegler 1999; di Mino"
     },
     "PE_S_3_4_002": {
       "site": "Petras (House Tomb 2, Room 3)",
@@ -1079,19 +1400,20 @@
       "date": "MM II",
       "focus_sequence": "b: X 016-045-056 | c: 028-044-049 >< | d: 031-021-061 ><",
       "words": [
-        "KI-[045]-DU",
-        "U*-[044]-TA*",
+        "KI-SA*-DU",
+        "U*-MU*-TA*",
         "RE-PU₂*-TA₂*"
       ],
-      "translation": "ki-[045]-du (b) | u*-[044]-ta* (c) | Majesty, Ladyship (re-pu₂*-ta₂*, rabbūt) (d), opposite a robed female figure on face a",
+      "translation": "neck, necklace (ki-sa*-du, kišādu) (b) | and the man (u*-mu*-ta*, u-mut) (c) | Majesty, Ladyship (re-pu₂*-ta₂*, rabbūt) (d), opposite a robed female figure on face a",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
         "Krzyszkowska 2012, 151 nn. 30–31, fig. 7 (P.TSK05/291; Post-CHIC #57): four-sided prism of mottled claret-red and yellow jasper, with a female figure in a pleated robe raising her hand toward an outsized spear on face a",
-        "CHIC parallels for 031-021-061: CHIC_197 (Malia seal, sole legend), CHIC_149 (seal impression), CHIC_059 cB (Knossos 4-sided bar)"
+        "CHIC parallels for 031-021-061: CHIC_197 (Malia seal, sole legend), CHIC_149 (seal impression), CHIC_059 cB (Knossos 4-sided bar)",
+        "KI-SA*-DU kišādu: Akkadian kišādu 'neck; necklace, amulet worn around the neck' (CAD K 446–449)"
       ],
-      "symmetric_rivals": "",
-      "notes": "Hard-stone prism from the Petras cemetery: b ki-[045]-du, c 028-044-049 ><, d 031-021-061 ><, re-pu₂*-ta₂* rabbūt- 'Majesty, Ladyship' in its fourth attestation, with a female figure on face a. Krzyszkowska (2012, 151) finds that face 'perhaps' purely pictorial but 'cannot exclude' the signs 004 and 050, woman and spear.",
+      "symmetric_rivals": "Rival for ki-sa*-du: Ugaritic ksd, \"an occupation or social group\" (DULAT 456–457). Rival for u*-mu*-ta*: ummat 'family, clan', Ugaritic umt (DULAT 72), Hebrew ʾummâ 'tribe, people' (HALOT 62).",
+      "notes": "Hard-stone prism from the Petras cemetery: b ki-sa*-du, c 028-044-049 ><, d 031-021-061 ><, re-pu₂*-ta₂* rabbūt- 'Majesty, Ladyship' in its fourth attestation, with a female figure on face a. Krzyszkowska (2012, 151) finds that face 'perhaps' purely pictorial but 'cannot exclude' the signs 004 and 050, woman and spear.",
       "source": "Krzyszkowska 2012; di Mino"
     },
     "CHIC_197": {
@@ -1141,20 +1463,21 @@
       "date": "MM II",
       "focus_sequence": "b: X 036-092-031 | c: 038-010-031 | d: 057-034-056",
       "words": [
-        "[036]-RU*-RE",
-        "JA-RO*-RE",
+        "PE*-RU*-RE",
+        "JA-WI*-RE",
         "DA*-SU-DU"
       ],
-      "translation": "[036]-ru*-re (b) | ja-ro*-re (c) | da*-su-du (d)",
+      "translation": "Offspring of El (pe*-ru*-re, pirʾ-ʾil) (b) | El gives life (ja-wi*-re, Yawī-ʾil) (c) | he of the field (da*-su-du, ḏā-ŝadû) (d)",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
         "Krzyszkowska 2012, MoDIA 16, p. 151 n. 24, Fig. 6 (P.TSK05/259; Post-CHIC #56; replaces Del Freo 2008 #286bis/#288bis)",
-        "036-092-031 and 038-010-031 stand together on eleven seals, among them CHIC_257"
+        "036-092-031 and 038-010-031 stand together on eleven seals, among them CHIC_257",
+        "JA-WI*-RE Yawī-ʾil: Amorite Ya-wi-AN, Ya-wi-i-la (Huffmon 1965, 39, 70–72); Ug. /ḥ-w/y-y/ (I) 'to live' (DULAT 374–375)"
       ],
-      "symmetric_rivals": "",
+      "symmetric_rivals": "Rival for ja-wi*-re: yahwî-ʾilu 'ʾIlu shall exist' (Buck 2018, 336; Gelb 1980, no. 3591).",
       "notes": "Dark green jasper four-sided prism from House Tomb 2, Petras; faces b and c read from impressions, d from the stone, a figural.",
-      "source": "Tsipopoulou & Hallager 2010; DULAT; Krzyszkowska 2012; di Mino"
+      "source": "Tsipopoulou & Hallager 2010; DULAT; HALOT; Gelb 1980; Krzyszkowska 2012; di Mino"
     },
     "PK_S_484": {
       "site": "Palaikastro",
@@ -1165,9 +1488,9 @@
       "words": [
         "SI*-DU",
         "SU-DU-RU*",
-        "SU-RO*"
+        "SU-WI*["
       ],
-      "translation": "provisions (si*-du, ṣīdu) (b) | inscribed (su-du-ru*, šaṭru) (c) | su-ro* (d)",
+      "translation": "provisions (si*-du, ṣīdu) (b) | •-su-du-ru*-• (c) | •-je*[ ]su-wi*[ (d)",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
@@ -1175,8 +1498,8 @@
         "CHIC parallels: 011-056 (CHIC_013, #015, #024 *153 GRA, #297); 034-056-077-049 (Malia Altar CHIC_328); 034-056 (CHIC_049 c 6400); 034-056-019-049 (CHIC_061 d)",
         "CAD Ṣ 172–173 ṣidītu 'viaticum, travel provisions, provisions'; HALOT 1020–1021 II ṣayid 'food, provisions', ṣêdâ 'food for a journey'"
       ],
-      "symmetric_rivals": "Rivals for si*-du: Ṣid, the god of Ṣid-Tinnīt (CIS i 247–249; Krahmalkov 2000, 415); Luwian zid(i)- 'man' (ACLT s.v.); Hurrian šid- 'to curse' (Laroche GLH 234); Egyptian Sd 'Sed', a god (Wb 4, 365.10).",
-      "notes": "Duplicate publication (Younger 2019, 334, Seal 484) of worn Palaikastro prism CHIC_289 (PK S (3/4) 01, CHIC 1996, 273, where face δ reads ]•-062[ ]034-010[ ><, with 062, 034 and 010 in italics). Read retrograde, face c 034-056-092 (su-du-ru*) stands beside su-du-ru-ta* on the Malia altar CHIC_328.",
+      "symmetric_rivals": "Rivals for si*-du: Ṣid, the god of Ṣid-Tinnīt (CIS i 247–249; Krahmalkov 2000, 415); Luwian zid(i)- 'man' (ACLT s.v.); Hurrian šed- 'to curse' (Laroche GLH 221); Egyptian Sd 'Sed', a god (Wb 4, 365.10).",
+      "notes": "Duplicate publication (Younger 2019, 334, Seal 484) of worn Palaikastro prism CHIC_289 (PK S (3/4) 01, CHIC 1996, 273, where face δ reads ]•-062[ ]034-010[ ><, with 062, 034 and 010 in italics). Read retrograde, face c has •-su-du-ru*-•, a damaged sign at each end, and may be the start of su-du-ru-ta*, the word of the Malia offering table CHIC_328. ]su-wi*[ on face d may be the same name as su-wi*-ja Suwiya on the Praisos prism CHIC_239.",
       "source": "Younger 2019; CHIC 1996; CAD; HALOT; Krahmalkov 2000; di Mino"
     },
     "PE_S_1_1_001": {
@@ -1186,9 +1509,9 @@
       "date": "MM II",
       "focus_sequence": "a: X 077-016-033-049",
       "words": [
-        "RU-KI-[033]-TA*"
+        "RU-KI-DA*-TA*"
       ],
-      "translation": "ru-ki-[033]-ta*, or in the other order ki-ta*-ru-[033]",
+      "translation": "ru-ki-da*-ta*, or in the other order ki-ta*-ru-da*",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
@@ -1196,7 +1519,7 @@
         "CHIC parallel: CHIC_290 (Siteia green jasper 4-sided prism, 077-016-033 ><, noted by Karnava)"
       ],
       "symmetric_rivals": "",
-      "notes": "Karnava compares the Siteia prism CHIC_290, 077-016-033 ><; this seal has the same group with 049 after it. Its order is open: X 077-016-033-049 or X 016-049-077-033. Sign 033 has no value.",
+      "notes": "Karnava compares the Siteia prism CHIC_290, 077-016-033 ><; this seal has the same group with 049 after it. Its order is open: X 077-016-033-049 or X 016-049-077-033. The group has no reading in either order.",
       "source": "Tsipopoulou & Hallager 2010; Krzyszkowska 2012; di Mino"
     },
     "CHIC_068": {
@@ -1228,11 +1551,12 @@
       "support": "4-sided clay bar (Hh)",
       "material": "Clay",
       "date": "Protopalatial (MM II–III)",
-      "focus_sequence": "056-070 *159 10Λ ... | 040-057 *177 1Γ *173 2Δ | *155 4ΛΔ *156 20Λ",
+      "focus_sequence": "056-070 *159 10Λ.. | 040-057 *177 1Γ *173 2Δ | *155 4ΛΔ *156 20Λ",
       "words": [
         "DU-NA*",
         "*159 10Λ",
         "*171 1Γ",
+        "*172 1[",
         "*153 1Γ",
         "MI*-DA*",
         "*177 1Γ",
@@ -1275,6 +1599,28 @@
       "notes": "Knossos medallion (HM 1272; CHIC 1996, 97): ta*-sa-ri* on a and *166 100 on b, with 019 and *166 in italics, as doubtful.",
       "source": "CHIC 1996; DULAT; HALOT; di Mino"
     },
+    "CHIC_047": {
+      "site": "Knossos",
+      "support": "Clay medallion (He)",
+      "material": "Clay",
+      "date": "Protopalatial (MM II–III)",
+      "focus_sequence": "α: X 053-053-077 | β: X 089-044 *156 441",
+      "words": [
+        "SE*-SE*-RU",
+        "DA*-MU*",
+        "*156 441"
+      ],
+      "translation": "α: red (se*-se*-ru, šeššeru) ‖ β: blood (da*-mu*, dāmu), wine 441",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC 1996, 97 (KN He (08) 05, HM 1277): X 053-053-077 on face α, X 089-044 *156 441 on face β (*156 in italics)",
+        "DULAT 834–835 ššr 'reddish colouring agent': ʕšr šmn ššr 'ten (jars) of reddish oil (paint)' (KTU 4.780:12); CAD Š/2 124 šaršerru, var. šeššeru, 'red clay or paste'; HALOT 1666 šāšēr 'vermilion'"
+      ],
+      "symmetric_rivals": "Rival for se*-se*-ru: Sisera/Siseru, a man's name, Hebrew sîsǝrāʾ (HALOT 752) and Punic SSR (Benz 1972, 368; Krahmalkov 2000, 347).",
+      "notes": "Knossos medallion (HM 1277; CHIC 1996, 97), the third of the Knossos He series with CHIC_045 and CHIC_046, each with a word on α and a logogram with its count on β. Here šeššeru is the colour of the wine, as Ugaritic ššr is that of oil. Da*-mu* 'blood' is red wine, as in Hebrew dam ʿănābîm 'blood of grapes' (Gen 49:11) and Ugaritic dm ʿṣm 'juice of vines' (DULAT 270). CHIC prints *156 in italics, as doubtful.",
+      "source": "CHIC 1996; DULAT; CAD; HALOT; di Mino"
+    },
     "CHIC_076": {
       "site": "Malia",
       "support": "Médaillon (He)",
@@ -1296,6 +1642,51 @@
       "notes": "Malia Quartier Mu medallion, face b blank (CHIC 1996, 131). Rival: ʿēder 'herd' (HALOT 793).",
       "source": "CHIC 1996; DULAT; CAD; di Mino"
     },
+    "CHIC_077": {
+      "site": "Malia (Quartier Mu)",
+      "support": "Médaillon (He)",
+      "material": "clay",
+      "date": "MM II",
+      "focus_sequence": "a: 031-055-081 ><",
+      "words": [
+        "SA*-MA*-RE"
+      ],
+      "translation": "fennel (sa*-ma*-re, šamār)",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC 1996, 130–131 (MA/M He (01) 06, HM 1659): 031-055-081 ><, face b blank",
+        "Arabic šamār 'fennel' (Lane 1596); Akkadian šimru, Nuzi ší-mi-ru (CAD Š/3 8–9); Ugaritic ṯmr 'fennel (?)' (DULAT 904)"
+      ],
+      "symmetric_rivals": "",
+      "notes": "Malia Quartier Mu medallion, read from the rayed ring, 081, at the left. CHIC prints 031 in italics, as doubtful.",
+      "source": "CHIC 1996; CAD; DULAT; Lane; di Mino"
+    },
+    "CHIC_307": {
+      "site": "Malia",
+      "support": "Prisme à 4 faces (S)",
+      "material": "Stéatite noire tachée de vert",
+      "focus_sequence": "alpha: X 019-013-049 | beta: 070-028-031 >? | gamma: 070-031-056 >< | delta: X 041-031-044 X ><",
+      "words": [
+        "SA-RA-TA*",
+        "RE-U*-NA*",
+        "DU-RE-NA*",
+        "NU*-RE-MU*"
+      ],
+      "translation": "queen (sa-ra-ta*, šarratu) | Rēʾûna, '(He is) our shepherd' (re-u*-na*, PN) | Dūrna, '(He is) our fortress' (du-re-na*, PN) | Nurmû, 'Pomegranate' (nu*-re-mu*, PN)",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC 1996, 284–285: <MA S (4/4) 02>, private collection (?), after Chapouthier's photographs and drawings",
+        "SA-RA-TA*: Akkadian šarratu 'queen' (CAD Š/2 72–75)",
+        "RE-U*-NA*: Akkadian rēʾû 'shepherd', and the name Rēʾûšin '(He is) their shepherd' (CAD R 303–312)",
+        "DU-RE-NA*: Akkadian dūru 'wall, fortress' (CAD D 192–197); the Amorite name Du-ur-ni-DINGIR (Gelb 1980, no. 1589)",
+        "NU*-RE-MU*: Akkadian nurmû 'pomegranate' (CAD N/2 345–346); the Hebrew name Rimmôn (HALOT 1242)"
+      ],
+      "symmetric_rivals": "Rival for sa-ra-ta*: Luwian sarlatt(a)- 'offering' (ACLT s.v.). Rival for du-re-na*: 'our circle, our kin', Ugaritic dr (DULAT 277). Rival for nu*-re-mu*: the Akkadian name Nūrum 'Light'.",
+      "notes": "The authenticity of this prism is questioned, for its size, its childish engraving and its atypical text (CHIC 1996, 285). On the last point the editors compare CHIC_294, a genuine seal and a longer one. The direction of β, γ and δ is open; β and γ are read here from the last printed sign.",
+      "source": "CHIC 1996; CAD; di Mino"
+    },
     "CHIC_273": {
       "site": "Mirabello (region)",
       "support": "Prisme à 3 faces (S)",
@@ -1306,15 +1697,16 @@
         "SA-RE-TA₂*",
         "NA*-Ṯ-TI*"
       ],
-      "translation": "damsel, young lady (ma-ṯ-ti*, mṯt) | sa-re-ta₂* ('queen, lady', šarratu) | na*-ṯ-ti*",
+      "translation": "damsel, young lady (ma-ṯ-ti*, mṯt) | sa-re-ta₂* ('queen, lady', šarratu) | woman, lady (na*-ṯ-ti*, (ʾa)nṯati)",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
         "CHIC 1996, 262–263 (MIRABELO S (3/3) 02, CMS X, 312): dark green jasper prism; α and γ differ only in 054 against 070",
-        "DULAT 598 mṯt 'damsel, young lady', royal title in epic (mṯt ḥry, KTU 1.14 III 39; mṯt dnty, KTU 1.17 V 16); Akk. šarratu 'queen' (CAD Š/2 72), Heb. *śārāh 'princess, woman of rank' (HALOT 1354)"
+        "DULAT 598 mṯt 'damsel, young lady', royal title in epic (mṯt ḥry, KTU 1.14 III 39; mṯt dnty, KTU 1.17 V 16); Akk. šarratu 'queen' (CAD Š/2 72), Heb. *śārāh 'princess, woman of rank' (HALOT 1354)",
+        "NA*-Ṯ-TI*: Ug. ảṯt 'woman; married woman, wife; lady', ảṯt ảdrt 'noble lady' (KTU 4.102:4); OSA ʔnṯt 'woman, female, wife', with the n kept (DULAT 126–127)"
       ],
       "symmetric_rivals": "Rivals: for ma-ṯ-ti*, mazati, the Ugaritic personal name mzt, with 005 as za, Hurrian after Gröndahl (DULAT 600), Luwian masatt(i)- 'divine law (?)', Hieroglyphic Luwian (ACLT s.v.), and Egyptian ms.t 'woman, wench' (Wb 2, 140.10); for sa-re-ta₂*, Luwian sarlatt(a)- 'offering' (ACLT s.v.); for na*-ṯ-ti*, Luwian unzadi 'at your place', Hieroglyphic Luwian (ACLT s.v.), and Egyptian ns.t 'seat, throne' (Wb 2, 321.6–323.15).",
-      "notes": "Faces α X 054-005-050 and γ X 070-005-050 differ only in their first sign; β between them has sa-re-ta₂*. On α the apparatus places the cross between 054 and 005 (cf. γ), and α is read from 054 by analogy with γ.",
+      "notes": "Faces α X 054-005-050 and γ X 070-005-050 differ only in their first sign; β between them has sa-re-ta₂*. On α the apparatus places the cross between 054 and 005 (cf. γ), and α is read from 054 by analogy with γ. 054 and 070 are distinct signs on this seal, so γ is no miscut of α; γ reads (ʾa)nṯati with the initial ʾa- unwritten, the three faces carrying a woman's titles.",
       "source": "CHIC 1996; DULAT; CAD; HALOT; di Mino"
     },
     "CHIC_277": {
@@ -1323,19 +1715,20 @@
       "material": "Jaspe vert",
       "focus_sequence": "alpha: 044-005 | beta: 092-019-013 >< | gamma: 044-049",
       "words": [
-        "[044]-Ṯ",
+        "MU*-Ṯ",
         "RU*-SA-RA",
-        "[044]-TA*"
+        "MU*-TA*"
       ],
-      "translation": "[044]-ṯ | ru*-sa-ra | [044]-ta*",
+      "translation": "boy (mu*-ṯ, muṯu) | friend of the king (ru*-sa-ra, rūʿ-šar) | man (mu*-ta*, mutu)",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
-        "CHIC 1996, 265 (ZIROS S (3/3) 01, CMS IV, 29 D, Coll. Met. 1066): green jasper prism"
+        "CHIC 1996, 265 (ZIROS S (3/3) 01, CMS IV, 29 D, Coll. Met. 1066): green jasper prism; apparatus \"β Simple trait (pas signe) entre 013 et 019 ?\"",
+        "RU*-SA-RA: Amarna LÚ ru-hi šarri 'a friend of the king' (EA 288:11; CAD R 439); Heb. rēʿeh ham-melek 'friend, confidant, advisor of the king' (1 Kgs 4:5; HALOT 1264)"
       ],
       "symmetric_rivals": "",
-      "notes": "Green jasper prism from Ziros, with 044-005 on α and 044-049 on γ around ru*-sa-ra on β. CHIC marks β ><.",
-      "source": "CHIC 1996; di Mino"
+      "notes": "Green jasper prism from Ziros, with 044-005 on α and 044-049 on γ around ru*-sa-ra on β. CHIC marks β ><. β reads rūʿ-šar, a court title, ru as in ru*-re Reuel and sa-ra as in i*-sa-ra yišār; the stroke the editors query between 019 and 013 falls inside šar.",
+      "source": "CHIC 1996; CAD; HALOT; di Mino"
     },
     "CHIC_304": {
       "site": "Crete (provenance uncertain)",
@@ -1344,20 +1737,21 @@
       "focus_sequence": "alpha: 039-013 {!} >< | beta: 036-013 >< | gamma: 011-010 >< | delta: 076-013-031 ><",
       "words": [
         "DI-RA",
-        "[036]-RA",
-        "SI*-RO*",
-        "[076]-RA-RE"
+        "PE*-RA",
+        "SI*-WI*",
+        "ZE*-RA-RE"
       ],
-      "translation": "di-ra ('circle, association', dr) | [036]-ra | singer (si*-ro*, šīr) | [076]-ra-re",
+      "translation": "di-ra ('circle, association', dr) | Wild Ass, a personal name (pe*-ra, Pereʾ) | glow (si*-wi*, zīw) | Seed of El (ze*-ra-re, zeraʿ-ʾil)",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
         "CHIC 1996, 282–283 (CR (?) S (4/4) 11, Met. Mus. 26.31.152): γ prints 010 in italics; on α a non-script motif, {!}, follows 039-013",
         "DULAT 277 dr 'assembly, circle'; Linear A PH 1a.1 ]DI-RA-DI-NA (left-broken, unread), ZU-DI-RA; suffixation pair delta 076-013-031 <-> CHIC_312 delta X 076-013",
-        "DULAT 828–829 šr (II) 'musician, singer'; Linear A SI-RU šīru 'singer' (HT 55a.2); CH si*-ru* on the Knossos nodule CHIC_026"
+        "SI*-WI* zīw: Hebrew zîw 'glow, bloom', the month Ziv (1 Kgs 6:1, 37; HALOT 265–266); Akkadian zīmu, zīwu 'countenance, glow'",
+        "ZE*-RA-RE zeraʿ-ʾil: Hebrew zeraʿ 'seed, offspring' (HALOT 282); Old Babylonian zēr ili, of Samsuiluna (YOS 9 35:71; CAD Z 95)"
       ],
-      "symmetric_rivals": "Rivals for di-ra: Luwian adari- 'to feed' (ACLT s.v.); Egyptian ḏr 'end, limit, boundary' (Wb 5, 585–589.5). Rivals for si*-ro*: ṣīr 'messenger' (HALOT 1024); Egyptian sr 'nobleman; official' (Wb 4, 188.3–189.9).",
-      "notes": "Green jasper prism (CHIC 1996, 283), every face read leftward; a non-script motif follows di-ra. The prism CHIC_312 δ has X [076]-ra without -re. CHIC prints the 010 of si*-ro* in italics, as doubtful; si*-ru* names the same title on the nodule CHIC_026.",
+      "symmetric_rivals": "Rivals for di-ra: Luwian adari- 'to feed' (ACLT s.v.); Egyptian ḏr 'end, limit, boundary' (Wb 5, 585–589.5).",
+      "notes": "Green jasper prism (CHIC 1996, 283), every face read leftward; a non-script motif follows di-ra. The prism CHIC_312 δ has X ze*-ra 'seed, offspring' without -re. CHIC prints the 010 of si*-wi* in italics, as doubtful.",
       "source": "CHIC 1996; DULAT; HALOT; di Mino"
     },
     "CHIC_050": {
@@ -1369,10 +1763,10 @@
       "words": [
         "A-MA-TA₂* 250[",
         "DA*-KE* 407",
-        "[044]-TA* 420[",
+        "MU*-TA* 420[",
         "TA*-PU₂*-TA₂* 1240["
       ],
-      "translation": "maidservants (a-ma-ta₂*, ʾamat) 250[ ‖ fish (da*-ke*, dāg) 407 | ru*[ ‖ [044]-ta* 420[ ‖ salt (ta*-pu₂*-ta₂*, ṭābt) 1,240[",
+      "translation": "maidservants (a-ma-ta₂*, ʾamat) 250[ ‖ fish (da*-ke*, dāg) 407 | ru*[ ‖ men (mu*-ta*, mutu) 420[ ‖ salt (ta*-pu₂*-ta₂*, ṭābt) 1,240[",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
@@ -1392,11 +1786,11 @@
       "date": null,
       "focus_sequence": "alpha: 044-049 | beta: 070-061-069 >< | delta: 044-005",
       "words": [
-        "[044]-TA*",
+        "MU*-TA*",
         "KE*-TA₂*-NA*",
-        "[044]-Ṯ"
+        "MU*-Ṯ"
       ],
-      "translation": "[044]-ta* (α) | linen (ke*-ta₂*-na*, kitān) (β) | [044]-ṯ (δ)",
+      "translation": "man (mu*-ta*, mutu) (α) | linen (ke*-ta₂*-na*, kitān) (β) | boy (mu*-ṯ, muṯu) (δ)",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
@@ -1419,15 +1813,16 @@
         "]TE*-TA* 450",
         "NA*-RE-SA 60"
       ],
-      "translation": "]a-ta₂*[ ]110 · bran / chaff (da*-ra-ta*, drt) 170 ‖ ]160 150 50 ‖ ]tẹ*-ta* 450 ‖ na*-re-sa 60",
+      "translation": "]a-ta₂*[ ]110 · bran / chaff (da*-ra-ta*, drt) 170 ‖ ]160 150 50 ‖ ]tẹ*-ta* 450 ‖ her retainers (na*-re-sa, naʿr-ša) 60",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
         "CHIC 1996, 107 (KN Hh (03) 02): CHIC dots 029 on face d",
-        "DA*-RA-TA*: Ug. drt (I) 'bran, chaff' (DULAT 280; cf. CHIC_038 b and CHIC_052 da*-ru*-ta₂* 290); NA*-RE-SA recurs on face a of the Knossos bar CHIC_056 (800)"
+        "DA*-RA-TA*: Ug. drt (I) 'bran, chaff' (DULAT 280; cf. CHIC_038 b and CHIC_052 da*-ru*-ta₂* 290); NA*-RE-SA recurs on face a of the Knossos bar CHIC_056 (800)",
+        "NA*-RE-SA: Ug. nʕr (I) 'lad, assistant, serving lad' (DULAT 607–608); suffix -ša 'her'"
       ],
-      "symmetric_rivals": "",
-      "notes": "Knossos bar (CHIC 1996, 107). The heading X 070-031-019, na*-re-sa, recurs on the bar CHIC_056 with 800; da*-ra-ta*, here counted 170, stands on b of CHIC_038 as well.",
+      "symmetric_rivals": "Rival for na*-re-sa: Egyptian nnj-rs.tj 'Neni is awake', a Middle Kingdom man's name.",
+      "notes": "Knossos bar (CHIC 1996, 107). The heading X 070-031-019, na*-re-sa 'her retainers', recurs on the bar CHIC_056 with 800; da*-ra-ta*, here counted 170, stands on b of CHIC_038 as well.",
       "source": "CHIC 1996; DULAT; di Mino"
     },
     "CHIC_095": {
@@ -1437,20 +1832,125 @@
       "date": "MM II",
       "focus_sequence": "a: 042-066-077-042 270[ | b: 061-062-042 890[",
       "words": [
-        "A",
-        "RU-A 270[",
-        "-TA₂*-[062]-A 890["
+        "A-RU-A 270[",
+        "TA₂*-JE*-A 890["
       ],
-      "translation": "a || ru-a 270[, the double axe 042 set off from ru-a by the divider 066 ‖ -ta₂*-[062]-a 890[",
+      "translation": "votive offerings (a-ru-a, arua) 270[ ‖ offerings (ta₂*-je*-a, ṯaʿyea) 890[",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
         "CHIC 1996, 146–147 (MA/M Hh (07) 01, HM 1667): 066 (||) is cut from edge to edge as a horizontal divider",
-        "FMV 2021 §3.6 (Kadmos 60): reclassifies CH 066 as a non-syllabic stiktogram divider isolating 042 on #095 a and #305 alpha; Linear A MA-RU (note TY Zg 1 ]MẠ-RỤ-A is broken, dotted, and direction-open; GORILA IV 170, unread)"
+        "FMV 2021 §3.6 (Kadmos 60): 066 as a divider that isolates 042 on CHIC_095 a and CHIC_305 α",
+        "Sumerian a-ru-a 'given ex-voto' (Gelb, \"Prisoners of War in Early Mesopotamia\", 76, 81); Old Babylonian Ur (YOS 5, 23 and 61; UET 5, 291 and 293)",
+        "TA₂*-JE*-A: Ugaritic ṯʕ 'offering' (KTU 1.40:24; DULAT 879); Minaic mṯʿyt 'offerings' (Shaqab 1; Maʿīn 85)"
+      ],
+      "symmetric_rivals": "Rivals for a-ru-a: Akkadian ruʾu 'friend, companion' (CAD R 439), with the axe standing alone before ru-a; Ugaritic ảrḫ 'cow, heifer' (DULAT 98). Rival for ta₂*-je*-a: Ṯaʿiya, a woman's name at Ugarit, ša-ia-a (RS 16.267).",
+      "notes": "The divider 066 sets off the axe within the word a-ru-a. Both numbers are broken at the end; on face b CHIC sees a trace of a sign after 890.",
+      "source": "CHIC 1996; FMV 2021; Gelb; CAD; DULAT; DASI; ORACC; di Mino"
+    },
+    "CHIC_200": {
+      "site": "Malia",
+      "support": "Demi-cylindre (S)",
+      "material": "Sardoine",
+      "focus_sequence": "alpha: 029-041-056-038-077 ><",
+      "words": [
+        "JA-RU-DU-NU*-TE*"
+      ],
+      "translation": "She of Iardanos (ja-ru-du-nu*-te*, Yardunut-, a woman's name)",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC 1996, 224–225: MA S (1/1) 02, HM 1883; CMS II, 2, 227",
+        "JA-RU-DU-NU*-TE*: Iardanos, a river of Crete (Od. 3.292); Egyptian Yrdn, *Yarduna, and Hebrew Yardēn, the Jordan (HALOT 436); Gordon 1965, 284–285"
       ],
       "symmetric_rivals": "",
-      "notes": "With 066 read as a divider (FMV 2021), face a divides into a || ru-a 270[.",
-      "source": "CHIC 1996; FMV 2021; di Mino"
+      "notes": "CHIC prints 077 in italics, as doubtful, and marks the direction as open and the order of 038 and 077 as not assured (1996, 225); the word is read from the end where 077 stands above 038. The drawing has a small star or cross between nu* and te*, which the transcription leaves out.",
+      "source": "CHIC 1996; HALOT; Gordon 1965; di Mino"
+    },
+    "CHIC_204": {
+      "site": "Malia (Quartier Mu)",
+      "support": "Amygdaloïde (S)",
+      "material": "Stéatite brun sombre à vert olive",
+      "date": "MM II ?",
+      "focus_sequence": "α: X 038-034-066",
+      "words": [
+        "JA-SU"
+      ],
+      "translation": "Yašuʿ, 'he helps' (ja-su, PN)",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC 1996, 226 (CMS II.3, 151; HM 1796)",
+        "Amorite ia-su-um at Tuttul (Buck 2018, 335); Mu-ta-ia-su-uḫ (Streck 2000, 303); A-ḫi-ia-šu beside A-ḫi-ia-šu-uḫ (Streck 2000, 250)"
+      ],
+      "symmetric_rivals": "",
+      "notes": "One name is the whole text of the seal. The two strokes after it are uneven and stop short of the edges, so the divider 066 is doubtful.",
+      "source": "CHIC 1996; Buck 2018; Streck 2000; di Mino"
+    },
+    "CHIC_305": {
+      "site": "Lastros",
+      "support": "Prisme à 4 faces (S)",
+      "material": "Jaspe vert",
+      "focus_sequence": "alpha: 042-066-016-062 >< | beta: 044-049 | gamma: 044-005 | delta: X *181 | *180",
+      "words": [
+        "A",
+        "KI-JE*",
+        "MU*-TA*",
+        "MU*-Ṯ"
+      ],
+      "translation": "the Goddess (the double axe) ‖ Kiya (ki-je*, PN) | man (mu*-ta*, mutu) | boy (mu*-ṯ, muṯu) | *181 | *180",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC 1996, 285 (CMS IV, 136): green jasper four-sided prism",
+        "Ferrara, Montecchi & Valério 2021, § 3.6 (066 as a divider)",
+        "Kiya: Nuzi Ki-ia (Gelb, Purves and MacRae 1943, 84); Ugaritic ky(y) (DULAT 469)"
+      ],
+      "symmetric_rivals": "Rival for a ‖ ki-je*: Akiya, the axe as the syllable a, a common Hurrian name (EA 30:3; Hess 1993, no. 15), Ugaritic ảky (DULAT 44).",
+      "notes": "The double axe is set apart by the divider 066, as emblem of the Goddess, before the man's name. CHIC_276 and the Mt. Vrysinas prism have her title a-ja beside mu*-ta* and mu*-ṯ. Face α is marked ><, to be read either way.",
+      "source": "CHIC 1996; Ferrara, Montecchi & Valério 2021; Gelb, Purves and MacRae 1943; Hess 1993; DULAT; di Mino"
+    },
+    "CHIC_322": {
+      "site": "Malia (Quartier Mu)",
+      "support": "Vase de Chamaizi (Yc)",
+      "material": "Argile",
+      "date": "MM II",
+      "focus_sequence": "a: X 096-068 (CHIC: X 008-068)",
+      "words": [
+        "RI*-I*"
+      ],
+      "translation": "Fragrance (ri*-i*, rīḥ)",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC 1996, 300–301 (HM 18383)",
+        "RI*-I*: Ugaritic rḥ 'aroma, perfume' (DULAT 724); Hebrew rêaḥ 'odour, fragrance' (HALOT 1226–1227)"
+      ],
+      "symmetric_rivals": "",
+      "notes": "CHIC prints the first sign, 008, in italics, as doubtful, and asks 'Ou 096- ?'. It is read as 096, a flower on a stalk.",
+      "source": "CHIC 1996; DULAT; HALOT; di Mino"
+    },
+    "CHIC_317": {
+      "site": "Malia (Quartier Mu)",
+      "support": "Pithos (Yb)",
+      "material": "Argile",
+      "date": "MM II",
+      "focus_sequence": "a: 042-057-088 034-028-049-065 >< (CHIC: 042-057-010-034-028-093-065)",
+      "words": [
+        "A-DA*-JU*",
+        "SU-U*-TA*-MA*"
+      ],
+      "translation": "Addaya (a-da*-ju*, PN): a seah-measure (su-u*-ta*-ma*, sūtam)",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC 1996, 294–295 (MASM M 67/260)",
+        "A-DA*-JU*: Addaya in the archive of Nūr-Šamaš (TIM 3, 5, 91 and 93; Gonçalves 2026); Ugaritic ảdy (DULAT 23); a-da-ya (EA 287:49; Hess 1993, 19)",
+        "SU-U*-TA*-MA*: Akkadian sūtu 'seah', a vessel and a measure (CAD S 420–423); Hebrew səʾâ (HALOT 737–738)"
+      ],
+      "symmetric_rivals": "",
+      "notes": "CHIC prints the third, sixth and seventh signs in italics, as doubtful. The third is read as 088 and the sixth as 049, each an alternative in CHIC's apparatus. No divider parts the two words. The line is marked ><, to be read either way.",
+      "source": "CHIC 1996; CAD; DULAT; HALOT; Gonçalves 2026; Hess 1993; di Mino"
     },
     "CHIC_139": {
       "site": "Knossos",
@@ -1498,12 +1998,12 @@
       "material": "Cornaline rouge",
       "focus_sequence": "beta: 053-038-039 >< | gamma: 044-049 | delta: 057-034-056",
       "words": [
-        "U*-[007]-[018]",
+        "U*-MI*-KA*",
         "SE*-JA-DI",
-        "[044]-TA*",
+        "MU*-TA*",
         "DA*-SU-DU"
       ],
-      "translation": "u*-[007]-[018] | hunter (se*-ja-di, ṣayyād) | [044]-ta* | da*-su-du (seal formula)",
+      "translation": "u*-mi*-ka* | hunter (se*-ja-di, ṣayyād) | man (mu*-ta*, mutu) | he of the field (da*-su-du, ḏā-ŝadû)",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
@@ -1511,7 +2011,7 @@
         "DULAT 767 /ṣ-d/ 'to hunt' & ṣd (I) 'hunt, game'; HALOT 1021 *ṣayyād 'hunter'; DNWSI 966 ṣyd"
       ],
       "symmetric_rivals": "Rivals for se*-ja-di: Hurrian šed- 'to curse' (Laroche 1980, 221); Egyptian sd 'to be clothed' (Wb 4, 365.1–6) and sḏ 'to break' (Wb 4, 373.8–375.7).",
-      "notes": "Face β is written ><, so di-ja-se* is also possible. The prism has 044-049 and da*-su-du (057-034-056) on two faces; on α, u*-[007]-[018], 007 and 018 have no values.",
+      "notes": "Face β is written ><, so di-ja-se* is also possible. The prism has 044-049 and da*-su-du (057-034-056) on two faces, and u*-mi*-ka* on α. Man, hunter and he of the field together recall Esau, 'a man who knew the hunt, a man of the field' (ʾîš śādeh, Gen 25:27).",
       "source": "CHIC 1996; DULAT; HALOT; DNWSI; di Mino"
     },
     "CHIC_301": {
@@ -1520,65 +2020,104 @@
       "material": "Agate blanche et grise",
       "focus_sequence": "alpha: X 044-049 | beta: X 044-005 | delta: X 042-019-031",
       "words": [
-        "[044]-TA*",
-        "[044]-Ṯ",
-        "[018]-[046]",
+        "MU*-TA*",
+        "MU*-Ṯ",
+        "KA*-NA*",
         "A-SA-RE"
       ],
-      "translation": "[044]-ta* | [044]-ṯ | [018]-[046] | a-sa-re ('place, sanctuary', Akk. ašru)",
+      "translation": "man (mu*-ta*, mutu) | boy (mu*-ṯ, muṯu) | Qanay (ka*-na*, PN) | ʿAśāʾil, 'El has made' (a-sa-re, PN)",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
         "CHIC 1996, 281 (CR (?) S (4/4) 08): white and grey agate four-sided prism, every face opening with X",
-        "CAD A/2 456 ašru 'place, sanctuary'; DULAT 124 ảṯr (III) 'where', from 'place in which'; -031 (-re) suffixed form of 16x a-sa (042-019)"
+        "A-SA-RE: Hebrew ʿĂśāhʾēl (2 Sam 2:18; HALOT 893); Ugaritic /ʕ-š-y/ 'to make' (DULAT 187–188)"
       ],
-      "symmetric_rivals": "Rival for a-sa-re: Yašar 'upright', its y unwritten (ʾa- for ya-) as in a-sa and the Archanes formula a-sa | sa-ra-ne.",
-      "notes": "Face δ a-sa-re stands with the seal formulas [044]-ta* (α) and [044]-ṯ (β) on one prism (CHIC 1996, 281).",
-      "source": "CHIC 1996; CAD; DULAT; di Mino"
+      "symmetric_rivals": "Rivals for a-sa-re: ʾašar 'place, sanctuary', Akkadian ašru A, Old Akkadian ašaru (CAD A/2, 456–459); Yašar 'upright', its y unwritten (ʾa- for ya-) as in a-sa and the Archanes formula a-sa | sa-ra-ne.",
+      "notes": "Two names stand with the seal formulas mu*-ta* (α) and mu*-ṯ (β) on one prism (CHIC 1996, 281). CHIC_299 has the same formulas on α and β, and ja-wi*-re Yawī-ʾil on δ.",
+      "source": "CHIC 1996; CAD; DULAT; HALOT; di Mino"
     },
     "CHIC_303": {
       "site": "Crete (provenance uncertain)",
       "support": "Prisme à 4 faces (S)",
       "material": "Calcédoine",
-      "focus_sequence": "beta: 042-054-061 | gamma: 019-039-038-031 >< | delta: 044-049",
+      "focus_sequence": "alpha: X 062-020-028 | beta: 042-054-061 | gamma: 019-039-038-031 >< | delta: 044-049",
       "words": [
-        "[062]-PI*-U*",
+        "JE*-PI*-U*",
         "A-MA-TA₂*",
         "SA-DI-JA-RE",
-        "[044]-TA*"
+        "MU*-TA*"
       ],
-      "translation": "[062]-pi*-u* | maidservant (a-ma-ta₂*, ʾamat) | sạ-di-jạ-re | [044]-ta*",
+      "translation": "Yepīʿu, 'he shone forth' (je*-pi*-u*, PN) | maidservant (a-ma-ta₂*, ʾamat) | Šadiya-ʾil, 'Šadday is El' (sạ-di-jạ-re, PN) | man (mu*-ta*, mutu)",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
         "CHIC 1996, 282–283 (CR (?) S (4/4) 10, Met. Mus. 26.31.157): chalcedony prism; CHIC dots 019 and 038 on γ (019̣-039-038̣-031 ><)",
-        "DULAT 71 ảmt"
+        "DULAT 71 ảmt",
+        "SA-DI-JA-RE Šadiya-ʾil: Amorite ŠADW-I+ʾIL, SA-DI-DINGIR (Gelb 1980, no. 5384); Šadā or Šadaj, DN (Gelb 1980, 33); Heb. ʾēl šadday (Gen 17:1; HALOT 1420); Ug. šdy, šdyn, PNN (DULAT 799–800)",
+        "JE*-PI*-U* Yepīʿu: Heb. Yāpîaʿ, Japhia (Josh 10:3; 2 Sam 5:15; HALOT 424); Ug. ypʿ, PN (DULAT 958); Amorite jāpiʿ 'to shine' (Gelb 1980, 22)"
       ],
-      "symmetric_rivals": "Rivals: for a-ma-ta₂*, ảmt (II) 'cubit' (DULAT 71–72), Luwian amatt(a)- '(estate component)', Hieroglyphic Luwian (ACLT s.v.), and Hurrian ammati 'grandfather, ancestor' (Laroche 1980, 47).",
-      "notes": "Hard-stone prism with the four-sign legend (sạ-di-jạ-re) on γ, written ><, beside a-ma-ta₂* and 044-049.",
-      "source": "CHIC 1996; DULAT; di Mino"
+      "symmetric_rivals": "Rivals: for je*-pi*-u*, Ugaritic ypḥ 'witness' (DULAT 959). For a-ma-ta₂*,ảmt (II) 'cubit' (DULAT 71–72), Luwian amatt(a)- '(estate component)', Hieroglyphic Luwian (ACLT s.v.), and Hurrian ammati 'grandfather, ancestor' (Laroche 1980, 47). For sa-di-ja-re, Šadiya-ʾūr 'Šadday is light', the name Shedeur (Num 1:5; HALOT 1422).",
+      "notes": "Hard-stone prism with two names, je*-pi*-u* Yepīʿu on α, which opens with X, andsạ-di-jạ-re Šadiya-ʾil on γ, written ><, beside a-ma-ta₂* and 044-049, the two groups that stand beside ja-wi*-re on the Adromili prism CHIC_293.",
+      "source": "CHIC 1996; DULAT; Gelb 1980; HALOT; di Mino"
+    },
+    "CHIC_314": {
+      "site": "Neapolis",
+      "support": "Prisme à 8 faces (S)",
+      "material": "Agate veinée",
+      "focus_sequence": "alpha: X 050-031-034 | beta: 044-049 | gamma: X 050-007-018 | delta: X 046-{!}-044 | epsilon: 038-010-031 | zeta: X 036-092-031 | eta1: 044-049 | eta2: 018-043 | theta1: 018-043 | theta2: <044>-005",
+      "words": [
+        "TI*-RE-SU",
+        "MU*-TA*",
+        "TI*-MI*-KA*",
+        "NA*-MU*",
+        "JA-WI*-RE",
+        "PE*-RU*-RE",
+        "MU*-TA*",
+        "KA*-QA*",
+        "KA*-QA*",
+        "<MU*>-Ṯ"
+      ],
+      "translation": "new wine (ti*-re-su, tīrāṯu) | man (mu*-ta*, mutu) | Timik- (ti*-mi*-ka*, a personal name, 'he grasps, upholds') | grace, well-being (na*-mu*, naʿmu) | El gives life (ja-wi*-re, Yawī-ʾil) | Offspring of El (pe*-ru*-re, pirʾ-ʾil) | Man of Kakka (mu*-ta* ka*-qa*, mutu Kakka) | Kakka (ka*-qa*) · boy (<mu*>-ṯ, muṯu)",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC 1996, 291 (NEAPOLIS S (8/8) 01, AM 1938.1166)",
+        "TI*-RE-SU: Ugaritic trṯ 'new wine' (DULAT 867); Hebrew tîrôš 'must, new wine' (HALOT 1727–1728)",
+        "TI*-MI*-KA*: Phoenician tmkʾ and tmkʾl, names on seals (Benz 1972, 186, 429); Hebrew tāmak 'to grasp, hold' (HALOT 1751–1752)",
+        "NA*-MU*: Ugaritic nʿm (II) 'grace; health, well-being' (DULAT 605–606)",
+        "JA-WI*-RE: Mari Ya-wi-AN, Ya-wi-i-la (Huffmon 1965, 39, 70–72)",
+        "PE*-RU*-RE: Akkadian Pir-ḫi-ì-lí-šu 'Offspring-of-His-God' (CAD P 418)",
+        "MU*-TA*, MU*-Ṯ: Ugaritic mt (III) 'man' (DULAT 590–591) and mṯ (I) 'infant, baby boy' (DULAT 595–596)",
+        "KA*-QA*: Amorite Kakka, a divine name (Gelb AS 21, 22); Iddin-Kakka and Habdu-Kakka at Mari (FM IV, 292)"
+      ],
+      "symmetric_rivals": "Rivals: for ka*-qa*, Kakka, a Hurrian woman's name (Monti 2017, 252), or, with 043 as da, Ugaritic kd 'jar' (DULAT 424–425); for ti*-mi*-ka*, Akkadian damqu 'good, beautiful' (CAD D 68); for na*-mu*, with 046 as ri, Ugaritic lỉm 'people, clan' (DULAT 483–484); for ja-wi*-re, yahwî-ʾilu 'ʾIlu shall exist' (Buck 2018, 336); for ti*-re-su, Hieroglyphic Luwian tuwarsa 'vine' (cited in DULAT 867).",
+      "notes": "Mu*-ta* ka*-qa* on η is a name of the type of Mutu-Dagan (Buck 2019, 307). A motif outside the script stands between the two signs of na*-mu* on δ. CHIC supplies the 044 of θ and prints the 018 of η in italics, as doubtful. Jasink (2025, 109–122) questions that 018 and the 034 of ti*-re-su.",
+      "source": "CHIC 1996; Benz 1972; Huffmon 1965; Gelb 1980; DULAT; HALOT; CAD; Monti 2017; Buck 2018, 2019; Jasink 2025; di Mino"
     },
     "CHIC_306": {
       "site": "Malia",
       "support": "Prisme à 4 faces (S)",
       "material": "Or",
-      "focus_sequence": "alpha: 052-050-054 >< (top-down: 054-050-052) | gamma: 039-056-014 ><",
+      "focus_sequence": "alpha: 052-050-054 >< (top-down: 054-050-052) | beta: 036-038-076 >< | gamma: 039-056-014 >< | delta: 057-018-050 ><",
       "words": [
         "MA-TI*-NE",
-        "[036]-JA-[076]",
-        "DI-DU-[014]",
-        "DA*-[018]-TI*"
+        "PE*-JA-ZE*",
+        "DI-DU-ḤI*",
+        "DA*-KA*-TI*"
       ],
-      "translation": "Mattān, a personal name, 'gift' (ma-ti*-ne) | [036]-ja-[076̣] | di-du-[014̣] (CHIC apparatus: or -013 ra?) | da*-[018]-ti*",
+      "translation": "Mattān, a personal name, 'gift' (ma-ti*-ne) | pure gold (pe*-ja-zẹ*, piḏḏ-) | Dīdu-ḥī, a personal name, 'the beloved lives' (di-du-ḥị*) | ewe (da*-ka*-ti*, daqqati)",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
         "CHIC 1996, 284–285 (MA S (4/4) 01, HM/Coll. G. 3325): on α 054 stands above 050 and 052 below; CHIC dots 076 on β and 014 on γ, with the apparatus note 'γ Ou -013 ?'",
-        "DULAT 592 mtn (II) 'gift (?)' and mtn (III), a personal name, syll. ma-(at-)te-nu; HALOT 654–655 mattān; DNWSI 709 mtn (KAI 277:5 'as a gift in the temple')"
+        "DULAT 592 mtn (II) 'gift (?)' and mtn (III), a personal name, syll. ma-(at-)te-nu; HALOT 654–655 mattān; DNWSI 709 mtn (KAI 277:5 'as a gift in the temple')",
+        "PE*-JA-ZE* 'pure gold': Ug. pḏ 'gold' (DULAT 654); Heb. paz, Aram. pizzā (HALOT 921)",
+        "DI-DU-ḤI*: the Amorite name DI-DU-UM (Gelb 1980, no. 1505); DULAT 262 dd (I) 'love, loved one'; HALOT 307 ḥay 'living'",
+        "DULAT 276 dqt (I) 'sacrificial ewe', for da*-ka*-ti* on δ, the word of da*-ka-ta₂* on the Knossos medallion CHIC_032 b"
       ],
       "symmetric_rivals": "Rival for ma-ti*-ne: Egyptian mṯn 'road' (Wb 2, 176.1–7). Read the other way, ne-ti*-ma, compare Egyptian nḏm 'to be sweet' (Wb 2, 380.1–18).",
       "notes": "Four-sided prism of solid gold from Malia. Face α read from top to bottom gives ma-ti*-ne; for the dotted 014 of γ the apparatus (CHIC 1996, 285) offers 013.",
-      "source": "CHIC 1996; DULAT; HALOT; DNWSI; di Mino"
+      "source": "CHIC 1996; DULAT; HALOT; DNWSI; Gelb 1980; di Mino"
     },
     "PE_Hh_016": {
       "site": "Petras",
@@ -1588,27 +2127,29 @@
       "focus_sequence": "a: X 056-005 10 | 062-013-057-041 20 | 042-023-041 60 | b: X 039-070-086 50 | d: 025-056-005 20",
       "words": [
         "DU-Ṯ 10",
-        "[062]-RA-DA*-NU* 20",
+        "JE*-RA-DA*-NU* 20",
         "A-RI*-NU* 60",
-        "DI-NA*-*28B 50",
+        "DI-NA*-I* 50",
         "[•]-TE*-TA* 40",
-        "I*-QA*-RU*-[033] 64",
-        "MI*-TE*-[078]-[•]",
-        "A₂*-DU-Ṯ 20"
+        "SI*-QA*-RU*-DA* 64",
+        "MI*-TE*-ṢI*-[•]",
+        "TE-DU-Ṯ 20"
       ],
-      "translation": "threshed grain (du-ṯ, dūṯ) 10 · [062]-ra-da*-nu* 20 · chests (a-ri*-nu*, ʾarānu) 60 ‖ Dīnay (di-na*-*28b) 50 · [•]-te*-ta* 40 ‖ i*-qa*-ru*-[033] 64 · mi*-te*-[078]-[•] ‖ new (a₂*-du-ṯ, ḥaduṯ) 20",
+      "translation": "threshed grain (du-ṯ, dūṯ) 10 · the Jordan (je*-ra-da*-nu*, yeradānu) 20 · chests (a-ri*-nu*, ʾarānu) 60 ‖ Dīnay (di-na*-i*) 50 · [•]-te*-ta* 40 ‖ young servants (si*-qa*-ru*-da*, ṣiġarūta) 64 · mi*-te*-ṣi*-[•] ‖ renewal (te-du-ṯ, teduṯ) 20",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
         "Tsipopoulou and Hallager 2010, 70–71 (MoDIA 9; CB1, ME 96/0279, PE Hh 016): the edition, with the numerals 10, 20, 60, 50, 40, 64 and 20, the word dividers and c.2 040-029-078-[•]",
-        "FMV 2021 (Kadmos 60): merges CH 086 into CH 068 (*28b), making face b1 X 039-070-086 50 word-for-word identical to PE_Ha_003 beta 039-070-068; cf. Hallager p. 71 ('the 068/086 family')",
+        "FMV 2021 (Kadmos 60): merges CH 086 into CH 068 (i), making face b1 X 039-070-086 50 word-for-word identical to PE_Ha_003 beta 039-070-068; cf. Hallager p. 71 ('the 068/086 family')",
         "DU-Ṯ: Ug. /d-ṯ/ 'to smash, grind', beside Akk. dâšu 'to thresh' (DULAT 280–281); Heb. dayiš 'threshing' (HALOT 221), MHeb. מדושה 'what has been threshed' (HALOT 550)",
-        "A₂*-DU-Ṯ: Ug. ḥdṯ (I) 'new, recent' (DULAT 350–351); Linear A A-DU-ZA Ḥaduṯ (PK 1) and U-DE-ZA Ḥudeṯ (HT 122)",
-        "A-RI*-NU*: Ug. ảrn 'chest', ảrn w mznm 'a chest and scales' (KTU 4.385:5; DULAT 100); Heb. ʾărôn 'chest, ark' (HALOT 85); Akk. arānu 'chest, coffer' (CAD A/2 231)"
+        "SI*-QA*-RU*-DA*: Akk. ṣiḫḫirūtu 'small, young; servants, retainers' (CAD Ṣ 174–176); Ug. ṣġr (I) 'small, of tender years, young' (DULAT 769)",
+        "TE-DU-Ṯ: Akk. tēdištu 'renovation, renewal' (CAD T 323); Ug. ḥdṯ (I) 'new, recent' (DULAT 350–351)",
+        "A-RI*-NU*: Ug. ảrn 'chest', ảrn w mznm 'a chest and scales' (KTU 4.385:5; DULAT 100); Heb. ʾărôn 'chest, ark' (HALOT 85); Akk. arānu 'chest, coffer' (CAD A/2 231)",
+        "JE*-RA-DA*-NU*: Emar ia-ra-dá-a-ni, ia-ar-da-ni /yaradānu/, /yardānu/ 'river flowing downward' (Pentiuc 2001, 86–87); Heb. Yardēn, the Jordan (HALOT 436)"
       ],
-      "symmetric_rivals": "Rival for du-ṯ: Dūzu, Tammuz (Akk. Dūzu, Duʾūzu). Rival for a₂*-du-ṯ: the personal name Ḥaduṯ 'New Moon', as Linear A A-DU-ZA (PK 1). Rival for a-ri*-nu*: a recipient's name, Ugaritic ảrn (KTU 4.832:3), Edomite ʾărān (HALOT 89).",
+      "symmetric_rivals": "Rival for du-ṯ: Dūzu, Tammuz (Akk. Dūzu, Duʾūzu). Rival for je*-ra-da*-nu*: a personal name from yrd 'to go down', as Amorite i-ri-da-nu-um (GlOS 2, 353). Rival for te-du-ṯ: ṯdṯ 'sixth' (DULAT 887). Rival for a-ri*-nu*: a recipient's name, Ugaritic ảrn (KTU 4.832:3), Edomite ʾărān (HALOT 89).",
       "notes": "Petras four-sided bar (Tsipopoulou and Hallager 2010, 70–71). On face b, the group that appears with 068 on the crescent PE Ha 003 β is spelled with 086 (2010, 241). The reading of face d is \"reasonable\" on a worn face (2010, 71).",
-      "source": "Tsipopoulou & Hallager 2010 (MoDIA 9); FMV 2021; DULAT; di Mino"
+      "source": "Tsipopoulou & Hallager 2010 (MoDIA 9); FMV 2021; DULAT; HALOT; Pentiuc 2001; di Mino"
     },
     "CHIC_001": {
       "site": "Knossos",
@@ -1669,7 +2210,7 @@
         "DULAT 832 šrš (I) 'root, shoot'; Krahmalkov 2000, 482 šrš 'root; stock, family'; CAD Š/3 363 šuršu 'root, base, foundation'",
         "VE 781 si-li-sa-a 'the two roots' (Krebernik 1983, 30; Hajouz 2013, 729)"
       ],
-      "symmetric_rivals": "Rivals for si*-ru-su: Luwian zarza- 'to grow' (ACLT s.v.); Hurrian šūri 'weapon' (Laroche GLH 245); Egyptian sr 'to foretell' (Wb 4, 189.15–190.17).",
+      "symmetric_rivals": "Rivals for si*-ru-su: Luwian zarza- 'to grow' (ACLT s.v.); Hurrian šauri 'weapon' (Laroche GLH 219); Egyptian sr 'to foretell' (Wb 4, 189.15–190.17).",
       "notes": "Knossos medallion (HM 1280; CHIC 1996, 97), the only document with *174; the editors find 031 a less likely reading of b, which does not continue a. CHIC prints *174 in italics, as doubtful.",
       "source": "CHIC 1996; DULAT; Krahmalkov 2000; CAD; Krebernik 1983; di Mino"
     },
@@ -1685,18 +2226,19 @@
         "JA-MA-SU 20",
         "SI*-TE*-WA* 50"
       ],
-      "translation": "a-te*-ṣu*-si* 10 | ʿIṣṣūr (i*-ṣu*-ra) 20 | Yaʿmasu (ja-ma-su) 20 | the sum (si*-te*-wa*, šitwā) 50",
+      "translation": "Atteṣṣi (a-te*-ṣu*-si*) 10 | ʿIṣṣūr (i*-ṣu*-ra) 20 | Yaʿmasu (ja-ma-su) 20 | the sum (si*-te*-wa*, šitwā) 50",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
         "CHIC 1996, 110 (KN Hh (04) 02, HM 1288, SM I P. 107): four-sided bar from the same strip of clay as CHIC_058, and the only whole Cretan Hieroglyphic bar with a total, 10 + 20 + 20 = 50",
         "HALOT 1436–1438 I šwh 'to be the same, be equal; to be enough'; DNWSI 1116 šwy 'to equal, to be equal, to be of the same value'; Arabic VIII yastawī 'are equal', Quran 5:100",
+        "Ziegler 1999 (FM IV), 263: the Mari kezertum written at-ta-az-za, at-ta-an-za, at-ta-za and at-ta-az-zi (FM IV 6 ii 31′); Sasson 1974, 359 Atta-z(z)a; Monti 2017, 217, 231–232: Attazze at-ta-az-ze (VHN 90), Attizzi at-ti-zi and [A]ttezuya [a]t-te-zu-ia (VHN 91); Giorgieri 2000, 203 att(a)=a=šše 'patrimonio; paternità(?)'; Laroche 1980, 64 attašši 'patrimoine'; Huehnergard 2011, 2: one sign writes za and ṣa",
         "DULAT 184 ʿṣr (II), PN, bn ʿṣr (KTU 4.112 II 2); CAD I/J 212 Iṣ-ṣu-ru, PN, from iṣṣūru 'bird'; Ferrara, Montecchi & Valério 2021, 21: 079 a variant of 008",
         "Huffmon 1965, 40, 198 Ya-aḫ-mu-us-AN, G imperfect of ḪMS *ʿms 'load; carry'; Gelb 1980, no. 2860 JA-ʿMUS+ʾIL; DULAT 163 ʿms 'to load, to carry' and bn ʿms, PN (KTU 4.335:3); HALOT 846–847 ʿms, with God as subject in Ps 68:20"
       ],
       "symmetric_rivals": "Rival for i*-ṣu*-ra: ʿṣr (I) 'domestic fowl', counted in the accounts (KTU 4.14:5; DULAT 184). Rivals for si*-te*-wa*: ŝitāw 'winter', Hebrew sətāw (Song 2:11; HALOT 770–771); Egyptian šṯ.w 'turtle' (Wb 4, 559).",
-      "notes": "Knossos bar (HM 1288; CHIC 1996, 110); face d's 50 is the sum of faces a–c, and CHIC notes an erasure at the end of d, after the dividing bar. 079, found only on face b, is read as 008 turned over (Ferrara, Montecchi & Valério 2021, 21). CHIC prints the 054 of ja-ma-su in italics, as doubtful; the name stands with its count, as ʿIṣṣūr does on b.",
-      "source": "CHIC 1996; DULAT; HALOT; DNWSI; di Mino"
+      "notes": "Knossos bar (HM 1288; CHIC 1996, 110); face d's 50 is the sum of faces a–c, and CHIC notes an erasure at the end of d, after the dividing bar. 079, found only on face b, is read as 008 turned over (Ferrara, Montecchi & Valério 2021, 21). CHIC prints the 054 of ja-ma-su in italics, as doubtful; the name stands with its count, as ʿIṣṣūr does on b. Face a has the Hurrian woman's name Atteṣṣi, the Mari at-ta-az-zi.",
+      "source": "CHIC 1996; DULAT; HALOT; DNWSI; Ziegler 1999; Monti 2017; di Mino"
     },
     "CHIC_109": {
       "site": "Malia",
@@ -1706,9 +2248,9 @@
       "focus_sequence": "a: 019-034 | 003-•[ | b: 036-092[",
       "words": [
         "SA-SU",
-        "[036]-RU*["
+        "PE*-RU*["
       ],
-      "translation": "a: horse (sa-su, sūsu) | [003]-•[ ‖ b: [036]-ru*[ (broken)",
+      "translation": "a: horse (sa-su, sūsu) | mu*-•[ ‖ b: offspring (pe*-ru*[, pirʾu, broken)",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
@@ -1787,12 +2329,12 @@
       "material": "Jaspe gris sombre",
       "focus_sequence": "alpha: 044-049 | beta: X 029-077-049 | gamma: X 057-034-056 | delta: X 044-005 {!}",
       "words": [
-        "[044]-TA*",
+        "MU*-TA*",
         "TE*-RU-TA*",
         "DA*-SU-DU",
-        "[044]-Ṯ"
+        "MU*-Ṯ"
       ],
-      "translation": "[044]-ta* | abundance (te*-ru-ta*, ṯarwat-) | da*-su-du (seal formula) | [044]-ṯ, with a cat's head",
+      "translation": "man (mu*-ta*, mutu) | abundance (te*-ru-ta*, ṯarwat-) | he of the field (da*-su-du, ḏā-ŝadû) | boy (mu*-ṯ, muṯu), with a cat's head",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
@@ -1838,7 +2380,7 @@
         "CHIC 1996, 216 (CR (?) S (1/1) 04, Met. Mus. 26.31.169, CMS XII, 101): green jasper round seal, X 038-070-011 ><",
         "de Boer 2014, 385: Sînāya, sí-na-ia, son of Ibni-Sîn (R 29:10–11, Kiš); DULAT 753 PN sny, cf. ZI-ni-ya (RS 17.86+:3), bn sny (KTU 4.412 I 29); Watson 1990, 122; HALOT 751 Sînay 'Sinai', ? from Sîn"
       ],
-      "symmetric_rivals": "Rivals for si*-na*-ja: sinyā 'bramble, briar bush', Hebrew sǝneh (Exod 3:2; HALOT 760); Hurrian šena 'brother' (Laroche GLH 229); Egyptian Snj 'Seni', a personal name (Ranke PN I 310.11).",
+      "symmetric_rivals": "Rivals for si*-na*-ja: sinyā 'bramble, briar bush', Hebrew sǝneh (Exod 3:2; HALOT 760); Hurrian šeni 'brother' (Laroche GLH 225); Egyptian Snj 'Seni', a personal name (Ranke PN I 310.11).",
       "notes": "Green jasper round seal, its direction open, read here from 011 (Met. Mus. 26.31.169; CMS XII, 101; CHIC 1996, 216–217). The legend is the owner's name.",
       "source": "CHIC 1996; de Boer 2014; DULAT; Watson 1990; HALOT; di Mino"
     },
@@ -1857,9 +2399,29 @@
         "CHIC 1996, 218 (<CR (?) S (1/1) 06>, Coll. part. ? (Dessin ÉM), CMS •, •): green jasper round signet known from Chapouthier's drawing, with dotted initial cross X̣ 070-056-057-011 ><",
         "Krahmalkov 2000, 412 ṢD II, the god Ṣid in names (ṣdytn 'Sid grant!'), 415 ṢD-TNT; 82 ʾŠMNʾDN 'Esmūn is my lord'; 34 ʾDN; DULAT 19 adn 'lord, father'; HALOT 12 ʾādôn"
       ],
-      "symmetric_rivals": "Rivals for si*-da*-du-na*: šī Dadun 'that of Didānu', the relative šī before Ugaritic ddn, var. of dtn (KTU 1.161:10 qbṣ ddn; DULAT 264, 280); or, read from 070, na*-du-da*-si*, Ugaritic /n-d-d/ 'to go, move' (DULAT 611–612); Luwian sitta- 'spindle' (ACLT s.v.); Hurrian šid- 'to curse' (Laroche GLH 234); Egyptian sḏ.t 'fire; flame' (Wb 4, 375.12–377.7).",
+      "symmetric_rivals": "Rivals for si*-da*-du-na*: šī Dadun 'that of Didānu', the relative šī before Ugaritic ddn, var. of dtn (KTU 1.161:10 qbṣ ddn; DULAT 264, 280); or, read from 070, na*-du-da*-si*, Ugaritic /n-d-d/ 'to go, move' (DULAT 611–612); Luwian sitta- 'spindle' (ACLT s.v.); Hurrian šed- 'to curse' (Laroche GLH 221); Egyptian sḏ.t 'fire; flame' (Wb 4, 375.12–377.7).",
       "notes": "Known only from Chapouthier's drawing; CHIC lists it as Coll. part. ? (Dessin ÉM) on p. 218. Direction open, read here from 011; the legend is the owner's name.",
       "source": "CHIC 1996; Krahmalkov 2000; DULAT; HALOT; di Mino"
+    },
+    "CHIC_125": {
+      "site": "Knossos",
+      "support": "Scellé (I)",
+      "material": "clay",
+      "date": "MR I ?",
+      "focus_sequence": "a: 042-052-034-045 0",
+      "words": [
+        "SU-SA*-A-NE"
+      ],
+      "translation": "Lily (su-sa*-a-ne, šūšān-, a personal name)",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC 1996, 186–187 (#125, KN I (1/1) 03, HM 657): a 042-052-034-045 0; CMS II, 8, 84",
+        "SU-SA*-A-NE: Hebrew šûšan 'lily' (HALOT 1454); Egyptian sšn, older zššn, 'lotus', and the name Zššn (TLA lemma 706427); Greek σοῦσον 'lily' (Beekes 2010, 1373)"
+      ],
+      "symmetric_rivals": "Rival for su-sa*-a-ne: Akkadian šušānu, susānu 'horse trainer, groom', Middle Assyrian su-sa-a-ni (CAD Š/3 378).",
+      "notes": "The ring may be begun at any sign and read either way; the word is read from 034 in the printed order. CHIC prints 034 in italics, as doubtful, and the impression is worn at its edge.",
+      "source": "CHIC 1996; HALOT; TLA; Beekes 2010; CAD; di Mino"
     },
     "CHIC_124": {
       "site": "Knossos",
@@ -1881,6 +2443,26 @@
       "notes": "CHIC leaves the direction open (><); the reading starts from the cross X, beside 040.",
       "source": "CHIC 1996; CAD; HALOT; DNWSI; di Mino"
     },
+    "CHIC_152": {
+      "site": "Zakros",
+      "support": "Scellé (I)",
+      "material": "clay",
+      "date": "LM I B",
+      "focus_sequence": "alpha: 054-044 ><",
+      "words": [
+        "MU*-MA"
+      ],
+      "translation": "craftsman, creator (mu*-ma, mumma)",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC 1996, 200–201 (ZA I (1/3) 01, HM 33): 054-044 ><, one face of a three-sided seal",
+        "Akkadian mummu 'craftsman, creator' (CAD M/2 197); Old Babylonian mu-um-ma (CM 8 pl. 1 i 2, 4; SEAL 7498); Ebla mu-mu, a personal name (Pagan 1998)"
+      ],
+      "symmetric_rivals": "",
+      "notes": "The direction is open, and the word is read here from 044. A curled figure as tall as the jug stands beside 044; CHIC does not count it as a sign.",
+      "source": "CHIC 1996; CAD; SEAL; Pagan 1998; di Mino"
+    },
     "CHIC_155": {
       "site": "Hagia Triada",
       "support": "Nodule pendant (I)",
@@ -1888,17 +2470,17 @@
       "date": "MM III",
       "focus_sequence": "alpha: 054-010 ><",
       "words": [
-        "MA-RO*"
+        "MA-WI*"
       ],
-      "translation": "Maruʾ (ma-ro*, a personal name, 'Fattened')",
+      "translation": "water (ma-wi*, māwī)",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
         "CHIC 1996, 203: 054-010 ><, from a four-sided seal, on the nodules HM 556 (1–4), 599, 600",
-        "Linear A MA-RU (HT 117a); DULAT 563–564 mrủ (I) 'fattened; fatling'; Gelb 1980, nos. 4542–4543"
+        "Eblaite ma-wu /māwū/ 'water' (VE 619, 626a; DULAT 529); Sabaic mw (SD 88); Old Aramaic mwh (DULAT 529); Linear A MI-JA mayya 'water' (SY Za 5)"
       ],
-      "symmetric_rivals": "mrủ (III), \"member of a group or class\" (DULAT 564); Akkadian māru 'son; member of a group' (CAD M/1 308); Linear B ma-ro, a place name (PY Cn 40.10, 12).",
-      "notes": "Impressions of a four-sided seal on clay hanging nodules from Hagia Triada (HM 556, 599, 600; CMS II, 6, •; CHIC 1996, 203). Linear A MA-RU is a man's name on HT 117a.",
+      "symmetric_rivals": "",
+      "notes": "Impressions of a four-sided seal on clay hanging nodules from Hagia Triada (HM 556, 599, 600; CMS II, 6, •; CHIC 1996, 203). The Kythera prism CHIC_267 has the plural ma-wi*-ma mawima 'waters'.",
       "source": "CHIC 1996; DULAT; Hoch 1994; di Mino"
     },
     "CHIC_104": {
@@ -1929,7 +2511,7 @@
       "date": "[MA II]",
       "focus_sequence": "alpha: ]X 028-049-041-003 | ]•-058-031-056 | beta: ]X *160 170 X *176 160 | gamma: ]• X 016-057-013-074-075[ | delta: ]*160 110[ ]X *176 170[ | epsilon: X 058-002 22",
       "words": [
-        "U*-TA*-NU*-[003]",
+        "U*-TA*-NU*-MU*",
         "]•-TU*-RE-DU",
         "*160 170",
         "*176 160",
@@ -1938,11 +2520,12 @@
         "*176 170[",
         "TU*-PU* 22"
       ],
-      "translation": "u*-ta*-nu*-[003] | ]•-tu*-re-du ‖ *160, an amphora, 170 · *176, an arrow, 160 ‖ ki-da*-ra-[074]-[075][ ‖ *160, an amphora, 110[ · *176, an arrow, 170[ ‖ apples (tu*-pu*, tuppūḥ) 22",
+      "translation": "ʿŪtānum (u*-ta*-nu*-mu*, a man's name) | ]•-tu*-re-du ‖ *160, an amphora, 170 · *176, an arrow, 160 ‖ ki-da*-ra-[074]-[075][ ‖ *160, an amphora, 110[ · *176, an arrow, 170[ ‖ apples (tu*-pu*, tuppūḥ) 22",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
         "CHIC 1996, 105 (KN Hh (03) 01, HM 1296): α ]X 028-049-041-003 | ]•-058-031-056; β ]X *160 170 X *176 160; γ ]• X 016-057-013-074-075[; δ ]*160 110[ ]X *176 170[; ε X 058-002 22",
+        "U*-TA*-NU*-MU*: the Aramaic name ʿwtn (Benz 1972, 385); Hebrew ʿÛtay (HALOT 804); cf. Amorite ḪU-TA-NU-UM (Gelb 1980, no. 2335)",
         "TU*-PU*: Eblaite tuppuḥ 'apple' (GlOS 2, 299); Ugaritic tpḥ (I) 'apple' (KTU 1.20 II 11; DULAT 861–862); Hebrew tappûaḥ 'apple, apple tree' (HALOT 1773–1774); Egyptian tpḥ, a Semitic loan (Hoch 1994, no. 563)"
       ],
       "symmetric_rivals": "Rival for tu*-pu*: tōp 'drum', Ugaritic tp (KTU 1.108:4; DULAT 861), Hebrew tōp (HALOT 1771–1772).",
@@ -1976,11 +2559,11 @@
       "date": null,
       "focus_sequence": "alpha: X 044-005 | X 044-049 | beta: X 056-013-058",
       "words": [
-        "[044]-Ṯ",
-        "[044]-TA*",
+        "MU*-Ṯ",
+        "MU*-TA*",
         "DU-RA-TU*"
       ],
-      "translation": "[044]-ṯ | [044]-ta* ‖ Duratu (du-ra-tu*, PN)",
+      "translation": "boy (mu*-ṯ, muṯu) | man (mu*-ta*, mutu) ‖ Duratu (du-ra-tu*, PN)",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
@@ -1999,20 +2582,21 @@
       "date": null,
       "focus_sequence": "alpha: X 038-010-031 | beta: 036-092-031 >? | gamma: X 068-010-011-020 ><",
       "words": [
-        "JA-RO*-RE",
-        "[036]-RU*-RE",
-        "*28B-RO*-SI*-PI*"
+        "JA-WI*-RE",
+        "PE*-RU*-RE",
+        "I*-WI*-SI*-PI*"
       ],
-      "translation": "X ja-ro*-re | [036]-ru*-re | X Rašap (*28b-ro*-si*-pi*, Iršip)",
+      "translation": "X El gives life (ja-wi*-re, Yawī-ʾil) | Offspring of El (pe*-ru*-re, pirʾ-ʾil) | X he adds (i*-wi*-si*-pi*, Yiwsip)",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
         "CHIC 1996, 263 (S (3/3) 01, CdM N 3444; CMS IX, 21 D): α \"X entre 038 et 010\"; β \"Cf. #254.γ\"; γ \"X entre 068 et 020\"",
-        "DULAT 736 ršp, DN, god of pestilence; Kinlaw 1967, 9 ʿAbdi-Iršappa; HALOT 1297–1298 I rešep 'flame; Rašap, deity'; Iršappa (Aršappa), DN, KBo 49.237 8"
+        "I*-WI*-SI*-PI* Yiwsip: Sabaic wsf 'to add' (Beeston 1982, 164); Hebrew ysp hif. 'to add' (HALOT 418), Yôsēp (HALOT 403); Phoenician ysp (DNWSI 462)",
+        "JA-WI*-RE Yawī-ʾil: Amorite Ya-wi-AN, Ya-wi-i-la (Huffmon 1965, 39, 70–72); Ug. /ḥ-w/y-y/ (I) 'to live' (DULAT 374–375)"
       ],
-      "symmetric_rivals": "Rivals for *28b-ro*-si*-pi*: read the other way, Pišray, on p-š-r, as the Punic name pšr, \"vocalisation and meaning uncertain\" (Benz 177, apud Krahmalkov 2000, 408); Luwian pusuriya- '(a liquid)' (ACLT s.v.); Egyptian Pꜣ-sr, a man's name (RPN I 117.12).",
-      "notes": "Three-sided green jasper prism from Mirabello (CdM N 3444; CMS IX, 21 D; CHIC 1996, 263), with the common seal legends ja-ro*-re on α and [036]-ru*-re on β. On γ the cross between 068 and 020 leaves the direction open; the god's name is read in CHIC's order, *28b giving the vowel before r-š-p of ʿAbdi-Iršappa. CHIC prints 068 in italics, as doubtful; ro*-si*-pi* gives r-š-p without it.",
-      "source": "CHIC 1996; DULAT; HALOT; Kinlaw 1967; Krahmalkov 2000; di Mino"
+      "symmetric_rivals": "Rival for ja-wi*-re: yahwî-ʾilu 'ʾIlu shall exist' (Buck 2018, 336; Gelb 1980, no. 3591).",
+      "notes": "Three-sided green jasper prism from Mirabello (CdM N 3444; CMS IX, 21 D; CHIC 1996, 263), with the common seal legends ja-wi*-re on α and pe*-ru*-re on β. On γ the cross between 068 and 020 leaves the direction open; the name is read in CHIC's order, i* writing the yi- of the prefix verb, as with ja-wi*-re Yawī-ʾil on α. CHIC prints 068 in italics, as doubtful.",
+      "source": "CHIC 1996; DULAT; HALOT; Kinlaw 1967; Krahmalkov 2000; Gelb 1980; di Mino"
     },
     "CHIC_182": {
       "site": "Crete (provenance uncertain)",
@@ -2021,18 +2605,17 @@
       "date": null,
       "focus_sequence": "alpha: 056-025-029-011 0",
       "words": [
-        "SI*-DU-A₂*-TE*"
+        "DU-TE-TE*-SI*"
       ],
-      "translation": "Si-Ḏuḥat, 'Son of Thoth' (si*-du-a₂*-te*, PN)",
-      "confidence": "SPECULATIVE",
-      "tier": 1,
+      "translation": "du-te-te*-si*",
+      "confidence": "UNASSIGNED",
+      "tier": 0,
       "primary_sources": [
-        "CHIC 1996, 216–217 (S (1/1) 03, Anc. coll. Erl.; CMS X, 53): round seal of a metallic substance, legend marked 0, its four signs set round the bull's head 011",
-        "PNM sꜣ-ḏḥwtj, a man's name of the Middle Kingdom; TLA Ḏḥwtj 'Thoth'"
+        "CHIC 1996, 216–217 (S (1/1) 03, Anc. coll. Erl.; CMS X, 53): round seal of a metallic substance, legend marked 0, its four signs set round the bull's head 011"
       ],
-      "symmetric_rivals": "Rivals for si*-du-a₂*-te*: ṣidāt 'provisions', √ṣ-y-d, Hebrew ṣêdâ 'food for a journey' (HALOT 1021), Akkadian ṣidītu 'travel provisions' (CAD Ṣ 172–173), with Linear A SI-DA-TE ṣēdat (ARKH 2); Luwian sitta- 'spindle' (ACLT s.v.); Hurrian šid- 'to curse' (Laroche GLH 234).",
-      "notes": "Round metal seal, Ø 1.25 cm, from an old collection (CMS X, 53; CHIC 1996, 216–217). The legend is read from the bull's head 011, as the round signet CHIC_185 is read for Ṣid-ʾadun, and is the owner's name: SI writes sꜣ 'son', and DU, A₂ and TE the ḏ, ḥ and t of Ḏḥwtj.",
-      "source": "CHIC 1996; PNM; TLA; HALOT; CAD; di Mino"
+      "symmetric_rivals": "",
+      "notes": "Round metal seal, Ø 1.25 cm, from an old collection (CMS X, 53; CHIC 1996, 216–217). The signs stand in a ring with no fixed order, and the group stays unread.",
+      "source": "CHIC 1996; di Mino"
     },
     "CHIC_148": {
       "site": "Malia (Quartier Mu)",
@@ -2050,7 +2633,7 @@
         "CHIC 1996, 199 (MA/M I (1/3) 01, HM 1054 and 1055; CMS II, 6, •): one face of a three-sided seal impressed on two boulettes, 011-038-016 ><",
         "HALOT 1100 Qîš, \"perhaps meaning 'gift'\", more precisely 'given as a present'; CAD Q 280 qīšu 'granted, given as a present, as a votive gift'; Gelb 1980, 29 QJŠ 'to donate, to present'"
       ],
-      "symmetric_rivals": "Rival for ki-ja-si*: Hurrian Kiyashe, DN and name element (Laroche GLH 73).",
+      "symmetric_rivals": "Rival for ki-ja-si*: Hurrian Kiyashe, DN and name element (Laroche GLH 147).",
       "notes": "Two clay boulettes from Malia Quartier Mu, each stamped with one face of a three-sided seal (HM 1054, 1055; CHIC 1996, 199). The group is read from 016 against CHIC's print, as ke*-ta₂*-na* is; KI writes the q of q-y-š.",
       "source": "CHIC 1996; HALOT; CAD; Gelb 1980; Laroche; di Mino"
     },
@@ -2063,25 +2646,799 @@
       "words": [
         "RU*-TU*",
         "A-NU*-SI*",
-        "RU*-[067]-ṢU*",
-        "DA*-A₂*-SU["
+        "RU*-I*-ṢU*",
+        "DA*-TE-SU["
       ],
-      "translation": "α: Rūtu (ru*-tu*, PN), sealed twice, beside a non-hieroglyphic seal, twice | β: X ʾAnūš (a-nu*-si*, PN) | γ: X ru*-[067]-ṣu* | δ: X da*-a₂*-su[",
+      "translation": "α: Rūtu (ru*-tu*, PN), sealed twice, beside a non-hieroglyphic seal, twice | β: X ʾAnūš (a-nu*-si*, PN) | γ: X Ruḥiṣ (ru*-i*-ṣu*, PN) | δ: X da*-te-su[",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
         "CHIC 1996, 83 (#027, KN Ha (05) 01, HM 172; SM I P. 64): α \"2 sigilla (H) et 2 sigilla (non H)\", CMS II, 8, 90 (#123) and CMS II, 8, 37; β X 042-041-011; γ X 092-067-032, 092 and 067 over an erasure; δ X 057-025-034[",
         "CHIC 1996, 187: #123, 092-058 ><, the hieroglyphic seal on α",
-        "HALOT 70 I ʾĕnôš 'human being, man', II ʾĕnôš, the son of Seth (Gen 4:26); DULAT 81 ỉnš 'people'; Linear A E-NA-SI ʾenāš 'men, people' (KH 7a)"
+        "HALOT 70 I ʾĕnôš 'human being, man', II ʾĕnôš, the son of Seth (Gen 4:26); DULAT 81 ỉnš 'people'; Linear A E-NA-SI ʾenāš 'men, people' (KH 7a)",
+        "RU*-I*-ṢU*: Ebla ruḥṣ 'help' and rāḥiṣ 'helper' in names, ru₁₂-zu, ra-i-zu (Sanmartín GlOS 2, 161); Akkadian rēṣu 'helper' (CAD R 268)"
       ],
-      "symmetric_rivals": "Rival for a-nu*-si*: ʿAnūš, on ʿ-n-š 'to impose a fine', Hebrew ʿōneš 'fine' (HALOT 859–860).",
-      "notes": "Knossos clay nodule (HM 172; CHIC 1996, 83), sealed twice with the hieroglyphic seal #123, ru*-tu* Rūtu, and twice with a non-hieroglyphic seal. β has a second name, ʾAnūš; γ holds the unvalued 067 between ru* and ṣu*, and δ breaks off after su.",
-      "source": "CHIC 1996; HALOT; DULAT; di Mino"
+      "symmetric_rivals": "Rivals: for a-nu*-si*, ʿAnūš, on ʿ-n-š 'to impose a fine', Hebrew ʿōneš 'fine' (HALOT 859–860); for ru*-i*-ṣu*, the town Rūḫizu, Ru-ḫi-zi (EA 53:56; Belmonte Marín 2001, 235).",
+      "notes": "Knossos clay nodule (HM 172; CHIC 1996, 83), sealed twice with the hieroglyphic seal #123, ru*-tu* Rūtu, and twice with a non-hieroglyphic seal. β has a second name, ʾAnūš; γ a third, Ruḥiṣ 'Help', and δ breaks off after su.",
+      "source": "CHIC 1996; HALOT; DULAT; GlOS 2; CAD; Belmonte Marín 2001; di Mino"
+    },
+    "CHIC_222": {
+      "site": "Crete (provenance uncertain)",
+      "support": "Prisme à 3 faces (S)",
+      "material": "Pierre dure ?",
+      "focus_sequence": "beta: 042-019-070-009 ><",
+      "words": [
+        "A-SA-NA*-I*"
+      ],
+      "translation": "axe (a-sa-na*-i*, ʾaṣanay)",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC 1996, 237 (CR (?) S (1/3) 14, known from a cast; CMS XI, 331): 042-019-070-009 ><, or 042-019-009-070; face c missing",
+        "CAD Ḫ, 133 ḫaṣṣinnu 'axe'; Tg. Isa 44:12 ḥaṣṣīnā; Beekes 2010, 111 ἀξίνη 'axe', δίστομος πέλεκυς 'two-edged axe' (Hesychius)"
+      ],
+      "symmetric_rivals": "Rival for a-sa-na*-i*: a personal name, as Amorite ʾASIN-I, A-SI-NI (Gelb 1980, no. 519), or Hebrew ʾAsnāh (Ezr 2:50; HALOT 74).",
+      "notes": "Prism with one inscribed face, known from a cast: ʾaṣanay 'axe', the word for the axe written with the double-axe sign 042 at its head.",
+      "source": "CHIC 1996; CAD; Beekes 2010; Gelb 1980; HALOT; di Mino"
+    },
+    "CHIC_080": {
+      "site": "Malia",
+      "support": "Médaillon (He)",
+      "material": "clay",
+      "date": "MM II",
+      "focus_sequence": "a: 012-031-082 ><",
+      "words": [
+        "U*-RE-NU*"
+      ],
+      "translation": "cedar (u*-re-nu*, urinu)",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC 1996, 133 (MA/M He (01) 09, HM 1662): 012-031-082 ><, face b blank",
+        "CAD U/W 227 urinu 'cedar', at Nuzi, a byform of erēnu"
+      ],
+      "symmetric_rivals": "",
+      "notes": "Malia Quartier Mu medallion, face b blank, of the class that holds pi*-ki-nu* 'trough, tub' (CHIC_082) and i*-du-ra 'granary' (CHIC_076). CHIC prints the 031 as doubtful.",
+      "source": "CHIC 1996; CAD; di Mino"
+    },
+    "CHIC_082": {
+      "site": "Malia",
+      "support": "Médaillon (He)",
+      "material": "clay",
+      "date": "MM II",
+      "focus_sequence": "a: 020-016-041 ><",
+      "words": [
+        "PI*-KI-NU*"
+      ],
+      "translation": "trough, tub (pi*-ki-nu*, bikīnu)",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC 1996, 135 (MA/M He (01) 11, HM 1664): 020-016-041 ><, face b blank",
+        "CAD B 306–307 buginnu (bukinnu), lexical bu-ki-i-nu, bu-ki-nu-um 'trough, bucket'; GIŠ.BUGIN in Hittite texts"
+      ],
+      "symmetric_rivals": "Rivals for pi*-ki-nu*: the Amorite name BIKIN-UM (Gelb 1980, nos. 1211, 1248); read leftward, Ugaritic nqp(n)t 'turn, (yearly) cycle' (DULAT 632).",
+      "notes": "Malia Quartier Mu medallion, face b blank, of the class that holds si*-ja-te* 'dry land' (CHIC_072) and i*-du-ra 'granary' (CHIC_076).",
+      "source": "CHIC 1996; CAD; Gelb 1980; DULAT; di Mino"
+    },
+    "CHIC_280": {
+      "site": "Malia",
+      "support": "Prisme à 4 faces (S)",
+      "material": "Calcédoine",
+      "focus_sequence": "alpha: 042-028-005 ><",
+      "words": [
+        "A-U*-Ṯ"
+      ],
+      "translation": "Ġawṯ, 'Help' (a-u*-ṯ, PN)",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC 1996, 267 (MA S (1/4) 01, HM/Coll. G. 3336): 042-028-005 ><, the one inscribed face",
+        "HALOT 804 עושׁ: Arabic ġwṯ IV 'to help', proper name ġawṯ; Thamudic ġwṯ, Safaitic ġ(w)ṯ, ġwṯʾl, Nabataean ʿwtw, ʿwtʾl; HALOT 420 Jeush 'may (God) help'",
+        "Gelb 1980, 15 ʾ?WŠ?, probably ʿWŠ 'to help'; Amorite names with the guttural unwritten or written with a Ḫ-sign: IA-U₂-ŠU (no. 3575), IA-UŠ-DIM (no. 3587), U₂-ŠA-AN (no. 6204) beside ḪU-ŠA-NU-UM (no. 2332)",
+        "Al-Jallad 2026, 57–58: Safaitic ġṯ 'aid; provision; rain', ʾġṯ 'to send rain; to aid'"
+      ],
+      "symmetric_rivals": "Rival for a-u*-ṯ: leftward ṯuʿ 'hero, noble', Ugaritic ṯʕ (II), title of Kirta and of the dead kings (DULAT 879–880), Hebrew šôaʿ (HALOT 1444).",
+      "notes": "Four-sided chalcedony prism from Malia with one inscribed face, read rightward: 042 stands first in 69 CH groups and 005 last in 46. The initial guttural goes unwritten, as in the Old Babylonian spellings of the same root.",
+      "source": "CHIC 1996; HALOT; Gelb 1980; Al-Jallad 2026; DULAT; Faris 1952; di Mino"
+    },
+    "CHIC_133": {
+      "site": "Myrtos-Pyrgos",
+      "support": "Anse de vase (I)",
+      "material": "clay",
+      "focus_sequence": "a: 070-028-041 {!} 0",
+      "words": [
+        "NA*-U*-NU*"
+      ],
+      "translation": "Nawnu, 'Fish' (na*-u*-nu*, PN)",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC 1996, 191 (PYR I (1/1) 01, HM 1096): 070-028-041 {!} 0, a ring with a sign used as decoration after 041",
+        "HALOT 681 נוּן: nûn, nôn 1 Chr 7:27, Septuagint and Josephus Ναυη (ΝΑΥΗ < ΝΑΥΝ), n.m. 'fish', the father of Joshua; Akkadian nūnu, also the name Nūnu",
+        "CAD N/2 336–337 nūnu 'fish', from Old Babylonian on, spelled nu-ū-nu, accusative nu-ū-na",
+        "Kazimirski 2, 1373: nūn, pl. ʾanwān and nīnān, 'poisson, surtout grand'; ḏū n-nūn, Jonah (Q 21:87)"
+      ],
+      "symmetric_rivals": "Rival for na*-u*-nu*: Egyptian Nwn 'Nun', the primeval waters (LGG III, 543), Coptic ⲛⲟⲩⲛ 'abyss; depth'.",
+      "notes": "Clay vase handle from Myrtos-Pyrgos, impressed by a one-faced seal with its legend in a ring. The decoration after 041 stands where the ring closes; read rightward, 028 after na writes the w of -aw, as in a-u*-ṯ Ġawṯ. Leftward, nu-u-na gives the same word.",
+      "source": "CHIC 1996; HALOT; CAD N/2; Kazimirski 2; LGG; di Mino"
+    },
+    "CHIC_186": {
+      "site": "Kalo Chorio",
+      "support": "Cachet rond (S)",
+      "material": "Cornaline blanche",
+      "focus_sequence": "alpha: X 028-061-049-047 0",
+      "words": [
+        "U*-TA₂*-TA*-KA"
+      ],
+      "translation": "ʿUqdat, 'Knot' (u*-ka-ta*-ta₂*, PN)",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC 1996, 218–219 (KALO HORIO S (1/1) 01, AM 1938.932): white carnelian round signet, X 028-061-049-047 0, a ring with an initial cross; CHIC 1996, 63: after an initial cross the sign that follows is first, the reading then dextroverse or sinistroverse",
+        "Harding 1971, 426: ʿqdt (C 5349, WH 2436, 2496, Eut 632) and ʿqd (C 5113, W 3726), personal names",
+        "HALOT 873 עקד: 'bind, truss together'; qal Gen 22:9, of the legs of an animal for sacrifice; Jewish Aramaic ʿqd, Syriac 'to put in fetters', Arabic ʿaqada 'to tie a knot, bind', Geʿez ʿaqada; derived ʿāqōd 'banded, striped' and the place name ʿēqed",
+        "Q 2:235, 2:237, 20:27 ʿuqdah 'knot'; Q 113:4, plural ʿuqad"
+      ],
+      "symmetric_rivals": "Rivals for u*-ka-ta*-ta₂*: ʿUkdat, Safaitic ʿkdt 'power, strength' (Harding 1971, 428); or, in CHIC's printed order, u*-ta₂*-ta*-ka, the name ʿtq 'beauty, goodness, old age, etc' (Harding 1971, 405), with 061 inside the word and t written twice.",
+      "notes": "White carnelian round signet from Kalo Chorio, read from the cross against CHIC's printed order, so that 061 stands last, as in most of its words, and writes the feminine -t. The legend is the owner's name. Here 049 writes d, which 057 da writes elsewhere.",
+      "source": "CHIC 1996; Harding 1971; HALOT; di Mino"
+    },
+    "CHIC_187": {
+      "site": "Malia",
+      "support": "Cachet rond (S)",
+      "material": "Cristal de roche",
+      "focus_sequence": "alpha: 053-008 ><",
+      "words": [
+        "SE*-I*"
+      ],
+      "translation": "ʾIše, 'Man (of …)' (i*-se*, PN)",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC 1996, 218–219 (MA S (1/1) 01, HM/Coll. G. 3344): rock-crystal round signet, 053-008 ><, direction open; the drawing on p. 218 shows three round devices beside the jug and the hand",
+        "DULAT 112 ỉšbʕl: PN; syllabic, under 'cf.', i-ši-ᵈU, PRU 3 193 (RS 12.34+):25",
+        "Benz 1972, 277–278: five explanations of the name element ʾŠ, the fourth 'Man of', 'now confirmed by Ug. i-ši-dbaʿal (PRU III 12:34:25)'; under the element the Punic name ʾŠʾ, and 'On ʾŠʾ note Heb. ʾŠʾ in Sam. Ostracon (IPN no. 229)'",
+        "HALOT 44 and 446–447: ʾÎšay beside Yišay, Jesse (1 Chr 2:13); short form of Yiššiyyāh(û) (Mazar), 'man of ?' (Noth), or short form of ʾĂbîšay (Bauer); HALOT 43–44 ʾîš 'man', 'etym. unc.', Phoenician ʾš, Old South Arabian ʾ(y)s 'someone, anybody'"
+      ],
+      "symmetric_rivals": "Rivals for i*-se*: ʾiššê 'fire offerings', Linear A I-SI, with 053 as si; or, in CHIC's printed order, se*-i*, Hebrew śeh < *śay 'small livestock beast, sheep or goat' (HALOT 1310), with 008 last, where it stands in no group of fixed direction.",
+      "notes": "Rock-crystal round signet from Malia, read from the hand: 008 stands first in all four of its groups of fixed direction. The legend is the owner's name, the short form of a name in ʾIš- 'man of', as the Ugarit name išbʿl.",
+      "source": "CHIC 1996; DULAT; Benz 1972; HALOT; di Mino"
+    },
+    "CHIC_044": {
+      "site": "Knossos",
+      "support": "Médaillon (He)",
+      "material": "clay",
+      "date": "[MM II]",
+      "focus_sequence": "alpha: ]038-010-068 >< | beta: *153 200 •[",
+      "words": [
+        "JA-WI*-I*",
+        "*153 200"
+      ],
+      "translation": "]Yawiy (ja-wi*-i*, PN) | WHEAT (*153 GRA) 200 •[",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC 1996, 95 (KN He (08) 02, HM 1282; SM I, P. 82): α ]038-010-068 ><, β *153 200 •[, with \"Fraction en bordure de la lacune ?\" for β",
+        "CHIC *153 = GRA (AB 120 wheat/grain)",
+        "JA-WI*-I* Yawiy: Amorite Ya-wi-ya, the short form of the Ya-wi- names (ARM VII 169.5; Huffmon 1965, 39, 70–72); Linear A JA-WI (ZA 14)"
+      ],
+      "symmetric_rivals": "",
+      "notes": "Knossos clay medallion (HM 1282; CHIC 1996, 95). Face α is broken at the left and its direction open; on face β CHIC asks whether the sign at the break is a fraction. The medallion CHIC_043 also counts *153.",
+      "source": "CHIC 1996; Huffmon 1965; di Mino"
+    },
+    "CHIC_172": {
+      "site": "Malia (Quartier Mu)",
+      "support": "Nodules (I)",
+      "material": "clay",
+      "date": "MM II",
+      "focus_sequence": "alpha: 010-092-028 ><",
+      "words": [
+        "WI*-RU*-U*"
+      ],
+      "translation": "copper (wi*-ru*-u*, werû)",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC 1996, 211 (MA/M I (1/4) 02, HM 1083–1085, 1088; Mu II, 276–279): 010-092-028 ><",
+        "WI*-RU*-U* werû: Akkadian werû (OB), erû 'copper' (CAD E 321)"
+      ],
+      "symmetric_rivals": "",
+      "notes": "Impressions of one seal on clay nodules from Malia, Quartier Mu (HM 1083–1085, 1088; CHIC 1996, 211); HM 1083 also bears an impression without signs (CMS II, 6, •). ru*-u* writes the long final vowel.",
+      "source": "CHIC 1996; CAD; di Mino"
+    },
+    "CHIC_039": {
+      "site": "Knossos",
+      "support": "Médaillon (He)",
+      "material": "clay",
+      "date": "[MM II]",
+      "focus_sequence": "a: X 056-023 X 043-070 X 020-077 | b: X 042-017 X 057-023-051 120",
+      "words": [
+        "DU-RI*",
+        "QA*-NA*",
+        "PI*-RU",
+        "A-ḪU*",
+        "DA*-RI*-PA* 120"
+      ],
+      "translation": "circle, association (du-ri*, dūri) · reeds (qa*-na*, qan-) · fruit (pi*-ru, pirû) ‖ brother (a-ḫu*, ʾaḫu) · food, provisions (da*-ri*-pa*, ṭarip) 120",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC 1996, 93 (KN He (04) 06, HM 1270): a X 056-023 X 043-070 X 020-077; b X 042-017 X 057-023-051 120",
+        "QA*-NA*: Ug. qn 'cane' (DULAT 694); Akk. qanû 'reed' (CAD Q 85)",
+        "PI*-RU: Ug. pr 'fruit', pr ʿṣm 'the fruit of the trees' (KTU 1.5 II 5; DULAT 667); Heb. pərî (HALOT 967)",
+        "DA*-RI*-PA*: Heb. ṭerep 'prey, food', given to a household (Prov 31:15; HALOT 380)"
+      ],
+      "symmetric_rivals": "Rivals: for pi*-ru, Ug. pr 'young bull, bullock' (DULAT 667); for qa*-na*, with 043 as da, Ug. dn 'judgment' (DULAT 273); for da*-ri*-pa*, Sabaic drft 'sides, flanks (?)' (Biella 1982, 86).",
+      "notes": "Knossos medallion with one numeral, 120, after the last group. Du-ri* is the word du-re of the Petras medallion PE He 007, Ugaritic dr 'circle; association' (KTU 4.357:24; DULAT 277). A-ḫu* is 'brother' (DULAT 33–35) or the man's name Aḫum (Huffmon 1965, 20). CHIC prints the 023 of du-ri* and the 051 of da*-ri*-pa* in italics, as doubtful.",
+      "source": "CHIC 1996; DULAT; HALOT; CAD; Biella 1982; di Mino"
+    },
+    "CHIC_184": {
+      "site": "Crete (provenance uncertain)",
+      "support": "Cachet rond (S)",
+      "material": "Jaspe brun",
+      "focus_sequence": "alpha: X 044-013-070 ><",
+      "words": [
+        "NA*-RA-MU*"
+      ],
+      "translation": "beloved one (na*-ra-mu*, narāmu)",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC 1996, 218–219 (CR (?) S (1/1) 05, Met. Mus. 26.31.168; CMS XII, 102): X 044-013-070 ><",
+        "NA*-RA-MU*: Akk. narāmu 'beloved one, favorite' (CAD N/1 343); narām Adad 'the beloved one of Adad', on the seal of a vizier at Alalakh (CAD N/1 345)"
+      ],
+      "symmetric_rivals": "",
+      "notes": "Round stamp seal, read from 070. CHIC marks the direction open and prints 013 in italics, as doubtful.",
+      "source": "CHIC 1996; CAD; di Mino"
+    },
+    "CHIC_308": {
+      "site": "Palaikastro",
+      "support": "Prisme à 4 faces (S)",
+      "material": "Jaspe vert foncé",
+      "focus_sequence": "alpha: 036-092-031 | beta: 034-007 >< | gamma: 044-049 | delta: 044-005",
+      "words": [
+        "PE*-RU*-RE",
+        "SU-MI*",
+        "MU*-TA*",
+        "MU*-Ṯ"
+      ],
+      "translation": "Offspring of El (pe*-ru*-re, pirʾ-ʾil) | my name, my offspring (su-mi*, šumī) | man (mu*-ta*, mutu) | boy (mu*-ṯ, muṯu)",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC 1996, 287 (PK S (4/4) 01, AM AE.1774): α 036-092-031, β 034-007 ><, γ 044-049, δ 044-005",
+        "PE*-RU*-RE: Akk. Pir-ḫi-ì-lí-šu 'Offspring-of-His-God' (CAD P 418)",
+        "SU-MI*: Akk. šumu 'name' (CAD Š/3 284), 'offspring' (CAD Š/3 295); šu-mi u pirʾi lišir 'may my offspring and progeny prosper' (CAD Š/3 296)",
+        "MU*-TA*, MU*-Ṯ: Ug. mt (III) 'man' (DULAT 590–591) and mṯ (I) 'infant, baby boy' (DULAT 595–596)"
+      ],
+      "symmetric_rivals": "Rival for su-mi*: Eblaite šu-mi 'garlic', as in a-su-mi*-mi* 'the garlic' (CHIC_070).",
+      "notes": "Pe*-ru*-re and su-mi* are the two words of the Akkadian prayer, pirʾu and šumu. CHIC marks the direction of β open.",
+      "source": "CHIC 1996; CAD; DULAT; di Mino"
+    },
+    "CHIC_164": {
+      "site": "Knossos",
+      "support": "Nodule & Pastille (I)",
+      "material": "clay",
+      "date": "[MM II] + [MM III]",
+      "focus_sequence": "alpha: 038-049-013-077 ><",
+      "words": [
+        "JA-TA*-RA-RU"
+      ],
+      "translation": "Yatar-ʾilu, 'ʾIlu is surpassing' (ja-ta*-ra-ru, PN)",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC 1996, 207 (KN I (1/4) 09, HM 185, 195; CMS II, 8, 79): 038-049-013-077 ><",
+        "JA-TA*-RA-RU: Amorite ia-tar-AN yatar-ʾilu at Tuttul, ia-ta-ra-ia yataraya at Ugarit (Buck 2018, 336); Ug. ytr, a man's name, syllabic ia-ta-ri (DULAT 977)"
+      ],
+      "symmetric_rivals": "",
+      "notes": "Impressions of one seal on two clay sealings. CHIC marks the direction open and prints 013 and 077 in italics, as doubtful. The first vowel of ʾilu is unwritten.",
+      "source": "CHIC 1996; Buck 2018; DULAT; di Mino"
+    },
+    "CHIC_196": {
+      "site": "Gortyn",
+      "support": "Cachet elliptique (S)",
+      "material": "Calcédoine",
+      "focus_sequence": "alpha: X 019-061",
+      "words": [
+        "SA-TA₂*"
+      ],
+      "translation": "Šata (sa-ta₂*, PN)",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC 1996, 222–223 (S (1/1) 01, AM 1938.924): X 019-061",
+        "SA-TA₂*: Nuzi Ša-a-ta, Ša-ta, a man's name (NPN 126); Linear A SA-TA (HT 117a)"
+      ],
+      "symmetric_rivals": "Rival for sa-ta₂*: Ug. šd 'open field; field, plot, estate' (DULAT 795).",
+      "notes": "Stamp seal with a facing feline mask beside the signs.",
+      "source": "CHIC 1996; NPN; DULAT; di Mino"
+    },
+    "CHIC_198": {
+      "site": "Mirabello",
+      "support": "Cachet elliptique (S)",
+      "material": "Calcédoine",
+      "focus_sequence": "alpha: 070-073 ><",
+      "words": [
+        "KU-NA*"
+      ],
+      "translation": "Kunna (ku-na*, PN)",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC 1996, 224–225 (S (1/1) 01, AM 1938.920): 070-073 ><",
+        "KU-NA*: Ku-un-na at Alalakh (AlT 141; Monti 2017, 476) and Nuzi (NPN 90)"
+      ],
+      "symmetric_rivals": "Rival for ku-na*: Ug. knn, a personal name (DULAT 445).",
+      "notes": "Stamp seal, its direction open, read from 073.",
+      "source": "CHIC 1996; Monti 2017; NPN; DULAT; di Mino"
+    },
+    "CHIC_089": {
+      "site": "Malia (Quartier Mu)",
+      "support": "Lame à 2 faces (Hf)",
+      "material": "clay",
+      "focus_sequence": "a: X 044-049-023 | vacat | b: 034-041-084 | 051-051-051-041",
+      "words": [
+        "MU*-TA*-RI*",
+        "SU-NU*"
+      ],
+      "translation": "Mudari (mu*-ta*-ri*, PN) ‖ sūnu-cloth (su-nu*, sūnu), WOOL (084) | 3 units (051 three times) of CLOTH (041)",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "SU-NU*: Akk. sūnu 'a piece of clothing or part thereof' (CAD S 388–390); Ug. sỉn 'edge, hem', in syllables su-nu, PRU 6 126:2 (DULAT 740)",
+        "084 WOOL and 051 as the double mina: Younger 2000–2021, Notes to Hieroglyphic Signs; Ug. šʿrt 'wool' (DULAT 788–789)",
+        "CHIC 1996, 140–141 (MA/M Hf (04) 01, HM 1676): a X 044-049-023, b 034-041-084 | 051-051-051-041",
+        "MU*-TA*-RI*: Mudari, a personal name in Hittite texts (NH 829; LAMAN 2730)"
+      ],
+      "symmetric_rivals": "",
+      "notes": "Pierced clay bar without numerals; the three 051 side by side take their place. Younger has the face as a textile account, wool equal to three double minas of cloth. 051 is also the logogram DAGGER, and Linear A joins its descendant *312 to the cloth sign (HT 38).",
+      "source": "CHIC 1996; Younger 2000–2021; CAD; DULAT; LAMAN; di Mino"
+    },
+    "CHIC_254": {
+      "site": "Crete (provenance unknown)",
+      "support": "Prisme à 3 faces (S)",
+      "material": "Jaspe gris et brun",
+      "focus_sequence": "alpha: 010-031 | beta: 044-005 | gamma: 036-092-031 >?",
+      "words": [
+        "WI*-RE",
+        "MU*-Ṯ",
+        "PE*-RU*-RE"
+      ],
+      "translation": "El gives life (⟨ja⟩-wi*-re, ⟨Ya⟩wī-ʾil) | boy (mu*-ṯ, muṯu) | Offspring of El (pe*-ru*-re, pirʾ-ʾil)",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC 1996, 253 (S (3/3) 02, Coll. Met. 181; CMS IV, 137): α 010-031, \"Compléter <038>-010-031 (24 exemples) ??\"; γ \"Cf. #272.β\"",
+        "JA-WI*-RE Yawī-ʾil: Amorite Ya-wi-AN, Ya-wi-i-la (Huffmon 1965, 39, 70–72); Ug. /ḥ-w/y-y/ (I) 'to live' (DULAT 374–375)",
+        "MU*-Ṯ muṯu: Amorite muṯu 'infant' (Buck 2019, 329); Ug. mṯ (I) 'infant, baby boy' (DULAT 595–596)",
+        "PE*-RU*-RE pirʾ-ʾil: Akk. Pir-ḫi-ì-lí-šu 'Offspring-of-His-God' (CAD P 418), pirʾu, pirḫu 'offspring' (CAD P 416); Linear A PI-RU-E-JU (PH 2)"
+      ],
+      "symmetric_rivals": "Rival for ⟨ja⟩-wi*-re: yahwî-ʾilu 'ʾIlu shall exist' (Buck 2018, 336; Gelb 1980, no. 3591). Rival for mu*-ṯ: 044 as the logogram SIGILLUM 'seal' (Waal 2023, 185–190).",
+      "notes": "Three-sided prism of grey and brown jasper (Coll. Met. 181; CMS IV, 137; CHIC 1996, 253). CHIC restores 038 before the 010-031 of α, the ja-wi*-re of twenty-four other seals; γ is the pe*-ru*-re of CHIC_272 β.",
+      "source": "CHIC 1996; Huffmon 1965; Buck 2018; Buck 2019; DULAT; CAD; Gelb 1980; Waal 2023; di Mino"
+    },
+    "CHIC_011": {
+      "site": "Knossos",
+      "support": "Nodule (Ha)",
+      "material": "clay",
+      "date": "[MM II]",
+      "focus_sequence": "γ: 049-049 ⟦028⟧[",
+      "words": [
+        "TA*-TA*"
+      ],
+      "translation": "α: seals, male (du-ka-re, dakar) and boy (]mu*-ṯ, muṯu) | γ: Tatta (ta*-ta*, PN) [",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC 1996, 72–73 (#011, KN Ha (02) 08, HM 192): α 2 sigilla (H), CMS II, 8, 76 (#165) and CMS II, 8, 73 (#166); β vacat [; γ 049-049 ⟦028⟧[; δ vacat [",
+        "TA*-TA*: Tatta, ta-at-ta (Monti 2017, 302, 335); Ta-at-ta, a man (Clay 1912, PBS 2/2, 83); Linear A TA-TA (KH 7a)"
+      ],
+      "symmetric_rivals": "",
+      "notes": "The nodule is broken at one end. The erased sign on γ, a doubtful 028, is no part of the finished text.",
+      "source": "CHIC 1996; Monti 2017; Clay 1912; di Mino"
+    },
+    "CHIC_017": {
+      "site": "Knossos",
+      "support": "Nodule (Ha)",
+      "material": "clay",
+      "date": "MM II",
+      "focus_sequence": "beta: *153 | gamma: X 059-054-031",
+      "words": [
+        "*153",
+        "KA*-MA-RE"
+      ],
+      "translation": "*153 | priests (ka*-ma-re, kamarē)",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC 1996, 77 (HM 173): β *153, γ X 059-054-031",
+        "KA*-MA-RE: Emar kà-ma-ri /kamarū/ 'priests' (Pentiuc 2001, 95–96); Akkadian kumru, a priest (CAD K 534)"
+      ],
+      "symmetric_rivals": "",
+      "notes": "Knossos nodule (HM 173; CHIC 1996, 77). Face α has seal impressions without writing (CMS II.8, 45 and 47), face β the logogram *153, whose commodity is unknown, and face γ the word, its order fixed by the X.",
+      "source": "CHIC 1996; Pentiuc 2001; CAD; di Mino"
+    },
+    "PE_S_1_3_001": {
+      "site": "Petras (House Tomb 10)",
+      "support": "Three-sided prism (S 1/3, P.TSK13/1485)",
+      "material": "Reddish-brown limestone",
+      "date": "MM II",
+      "focus_sequence": "gamma: 041-025-065 ><",
+      "words": [
+        "MA*-TE-NU*"
+      ],
+      "translation": "Mattenu (ma*-te-nu*, a man's name, 'gift')",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "Krzyszkowska 2017, 149–150, Fig. 5 (P.TSK13/1485): γ 041-025-065 ><, with 025 and 065 dotted",
+        "MA*-TE-NU*: Ugaritic mtn (III), syllabic ma-(at-)te-nu/ni/na (PRU 3 199; PRU 6 54, 79; DULAT 592); Heb. mattān 'gift' (HALOT 654–655)"
+      ],
+      "symmetric_rivals": "",
+      "notes": "One face is inscribed; the others show frontal rams' heads and four two-handled pots (Krzyszkowska 2017, 149–150). The direction is open, and the name is read leftward. The rod 065 may be a filler ornament, as CHIC takes it on three other seals (1996, 414).",
+      "source": "Krzyszkowska 2017; CHIC 1996; DULAT; HALOT; di Mino"
+    },
+    "CHIC_320": {
+      "site": "Malia (Quartier Mu)",
+      "support": "Base of a small vase (Yb)",
+      "material": "clay",
+      "date": "MM II",
+      "focus_sequence": "a: 041-060-025 >? (CHIC 041-059-025 >?)",
+      "words": [
+        "TE-TA*-NU*"
+      ],
+      "translation": "Ditānu (te-ta*-nu*, PN)",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC 1996, 298–299 (MASM 68 M/H 205): 041-059-025 >?",
+        "TE-TA*-NU*: Amorite Ditanu, DI-TA-NU, and AM-MI-TE-TA-NA for Ammi-ditana (Gelb 1980, nos. 1516, 751); Ugaritic dtn (DULAT 280)"
+      ],
+      "symmetric_rivals": "Rival for te-ta*-nu*: Tatānum, a man's name, Ta-ta-nu-um (CDLI P309157).",
+      "notes": "Cut on the base of a small vase, 5.3 cm across (CHIC 1996, 298), and read leftward from 025; CHIC leaves the direction in doubt. The middle sign has the pointed hook of 060, where CHIC prints 059. The name stands alone on the vase.",
+      "source": "CHIC 1996; di Mino"
+    },
+    "CHIC_037": {
+      "site": "Knossos",
+      "support": "Médaillon (He)",
+      "material": "clay",
+      "focus_sequence": "a: X 042-054-061 | b: X 017-039 100",
+      "words": [
+        "A-MA-TA₂*",
+        "ḪU*-DI 100"
+      ],
+      "translation": "handmaids (a-ma-ta₂*, ʾamat) ‖ Ḫudi (ḫu*-di, a man's name, 'joy') 100",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC 1996, 91 (HM 1278): a X 042-054-061; b X 017-039 100",
+        "A-MA-TA₂*: Ug. ảmt (I) (DULAT 71)",
+        "ḪU*-DI: Ebla hu-ti, ḫudi 'joy' (Pagan 1998); Akk. ḫadû 'to be happy, rejoice' (CAD Ḫ 25)"
+      ],
+      "symmetric_rivals": "",
+      "notes": "Knossos medallion with one numeral, 100, after the last group: a hundred handmaids on Ḫudi's account, if both faces make one entry. CHIC finds the reading 1 for the number less likely.",
+      "source": "CHIC 1996; DULAT; CAD; Pagan 1998; di Mino"
+    },
+    "CHIC_234": {
+      "site": "Malia (Quartier Mu)",
+      "support": "Prisme à 3 faces (S)",
+      "material": "Black and orange conglomerate",
+      "focus_sequence": "α: 017-050 ><",
+      "words": [
+        "ḪU*-TI*"
+      ],
+      "translation": "Ḫudi (ḫu*-ti*, a man's name, 'joy')",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC 1996, 243 (HM 1840): α 017-050 ><",
+        "ḪU*-TI*: Ebla hu-ti, ḫudi 'joy' (Pagan 1998); Akk. ḫadû 'to be happy, rejoice' (CAD Ḫ 25)"
+      ],
+      "symmetric_rivals": "",
+      "notes": "Three-sided prism with one inscribed face, the owner's name, which the prism CHIC_310 from Sitia has too. CHIC leaves the direction open and prints 017 in italics, as doubtful.",
+      "source": "CHIC 1996; CAD; Pagan 1998; di Mino"
+    },
+    "CHIC_290": {
+      "site": "Sitia (provenance uncertain)",
+      "support": "Prisme à 4 faces (S)",
+      "material": "Green jasper",
+      "focus_sequence": "β: 044-049 | γ: X 051-031-005 | δ: 077-016-033 ><",
+      "words": [
+        "MU*-TA*",
+        "PA*-RE-Ṯ",
+        "DA*-KI-RU"
+      ],
+      "translation": "man (mu*-ta*, mutu) ‖ dweller in the open country (pa*-re-ṯ, parez) ‖ Ḏākiru (da*-ki-ru, a man's name)",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC 1996, 275 (NMA 9975; CMS I Suppl. 73): β 044-049; γ X 051-031-005; δ 077-016-033 ><",
+        "MU*-TA*: Ug. mt (III) 'man; individual, member' (DULAT 590–591)",
+        "PA*-RE-Ṯ: Heb. pərāzî 'dweller in the open country' (Deut 3:5; HALOT 965)",
+        "DA*-KI-RU: Amorite Ḏākirum, DA-KI-RU-UM (Gelb 1980, no. 1459)"
+      ],
+      "symmetric_rivals": "",
+      "notes": "Seal of one man, with his name on face δ, read leftward from 033; CHIC leaves the direction open. The Petras seal PE S (1/1) 01 has the same group with 049 after it, 077-016-033-049, which favours the other order, ru-ki-da*.",
+      "source": "CHIC 1996; DULAT; HALOT; Gelb 1980; di Mino"
+    },
+    "PE_He_001": {
+      "site": "Petras",
+      "support": "Medallion (He)",
+      "material": "clay",
+      "focus_sequence": "a: X 042-033-011 | b: 040+[•] 703",
+      "words": [
+        "A-DA*-SI*",
+        "MI*+[•] 703"
+      ],
+      "translation": "lentils (a-da*-si*, ʿadaš-) ‖ mi*+[•] 703",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "Tsipopoulou and Hallager 1996, 39–42, Fig. 16: a X 042-033-011; b 040+[•] 703",
+        "A-DA*-SI*: Heb. ʿădāšîm 'lentils' (Gen 25:34; HALOT 794)"
+      ],
+      "symmetric_rivals": "",
+      "notes": "Medallion from the corridor of the northern magazines. The ship 040 on face b may have a second sign on its mast, and stands where a unit or a container would before the 703; it has no reading.",
+      "source": "Tsipopoulou and Hallager 1996; HALOT; di Mino"
+    },
+    "CHIC_060": {
+      "site": "Knossos",
+      "support": "Barre à 4 faces (Hh)",
+      "material": "clay",
+      "date": "[MM II]",
+      "focus_sequence": "a: X 028-049-041-003[ | c: X 009-054-061-•[",
+      "words": [
+        "U*-TA*-NU*-MU*",
+        "I*-MA-TA₂*-•["
+      ],
+      "translation": "ʿŪtānum (u*-ta*-nu*-mu*, a man's name) ‖ i*-ma-ta₂*-•[",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC 1996, 113 (KN Hh (04) 05, HM 1295): a X 028-049-041-003[; c X 009-054-061-•[",
+        "U*-TA*-NU*-MU*: the Aramaic name ʿwtn (Benz 1972, 385); Hebrew ʿÛtay (HALOT 804); cf. Amorite ḪU-TA-NU-UM (Gelb 1980, no. 2335)"
+      ],
+      "symmetric_rivals": "",
+      "notes": "Knossos four-sided bar with writing on two faces, each group after the opening cross and broken at the right. The bar CHIC_053 has the same name whole. CHIC prints the 009 of face c in italics, as doubtful.",
+      "source": "CHIC 1996; Gelb 1980; di Mino"
+    },
+    "GO_Yb_001": {
+      "site": "Gournia (Area 106NE, TR 99/3)",
+      "support": "Potter's wheel, fragment (Yb)",
+      "material": "clay",
+      "date": "MM II–III",
+      "focus_sequence": "X 042-003[",
+      "words": [
+        "A-MU*["
+      ],
+      "translation": "kinsman (a-mu*[, ʿammu)",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "Del Freo 2017, 4–5 (GO Yb 01, inv. 14.1029): X 042-003[",
+        "A-MU*[: Ug. ʿm (II) 'lineage, ancestors' (DULAT 160); Heb. ʿam 'paternal uncle; kin, clan; people' (HALOT 837); Amorite ʿammum 'paternal uncle' (Gelb 1980, 15)"
+      ],
+      "symmetric_rivals": "",
+      "notes": "Incised on the rim of the wheel before firing. 003 is doubtful and the group breaks off after it, so a man's name in ʿAmmu- is also possible.",
+      "source": "Del Freo 2017; DULAT; HALOT; Gelb 1980; di Mino"
+    },
+    "MA_V_Yb_004": {
+      "site": "Malia, Town (Building Π, Court 25)",
+      "support": "Clay vessel, sherd (Yb)",
+      "material": "clay",
+      "date": "MM II",
+      "focus_sequence": "023-025-003",
+      "words": [
+        "RI*-TE-MU*"
+      ],
+      "translation": "broom (ri*-te-mu*, ritemu)",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "Del Freo 2017, 6 (MA/V Yb 04, inv. 5076.12): 023-025-003",
+        "RI*-TE-MU*: Heb. rōtem 'gorse, broom', Ritmâ (Num 33:18; HALOT 1300); Ar. ratam 'the shrub broom' (Lane 1029); Linear A RI-TA-MA Ritma (HT 115a)"
+      ],
+      "symmetric_rivals": "",
+      "notes": "Three signs incised on the vessel before firing. 003 is doubtful, and the full edition has not appeared. On a pot the word is the contents or the owner's name.",
+      "source": "Del Freo 2017; HALOT; Lane; di Mino"
+    },
+    "CHIC_103": {
+      "site": "Malia (Palace)",
+      "support": "Médaillon (He)",
+      "material": "clay",
+      "date": "MM III",
+      "focus_sequence": "a: ]070-055-057-056[ >< | b: ]*163[",
+      "words": [
+        "]NA*-MA*-DA*-DU["
+      ],
+      "translation": "]measuring vessel[ (na*-ma*-da*-du, namaddu) ‖ ]*163[",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC 1996, 155 (MA/P He (07) 01, HM 1398): a ]070-055-057-056[ ><; b ]*163[",
+        "]NA*-MA*-DA*-DU[: Akk. namaddu 'measuring vessel' (CAD N/1 206–207)"
+      ],
+      "symmetric_rivals": "",
+      "notes": "One side of the medallion is lost. The four signs of face a follow one another with no break between them, and the text is broken before 070 and after 056, so the word may be longer at either end. CHIC prints 056, and *163 on face b, in italics, as doubtful. The direction of reading is open; the other way the signs give du-da*-ma*-na*.",
+      "source": "CHIC 1996; CAD; di Mino"
+    },
+    "CHIC_022": {
+      "site": "Knossos",
+      "support": "Nodule (Ha)",
+      "material": "clay",
+      "date": "[MM II]",
+      "focus_sequence": "γ: X 055-070-049[ | δ: ]•-031",
+      "words": [
+        "MA*-NA*-TA*[",
+        "]•-RE"
+      ],
+      "translation": "portion, ration (ma*-na*-ta*[, manāt-) ‖ ]•-re",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC 1996, 81 (KN Ha (04) 02, HM 181): γ X 055-070-049[; δ ]•-031",
+        "MA*-NA*-TA*[: Ugaritic mnt (I) 'portion, ration' (DULAT 558); Hebrew mənāt 'share, portion' (HALOT 603)"
+      ],
+      "symmetric_rivals": "Rival for ma*-na*-ta*[: the Amorite man's name MA-NA-TA-AN, from manna 'who?' (Gelb 1980, no. 4511; Huffmon 1965, 138, 231–232; Buck 2018, 342), its last syllable lost.",
+      "notes": "Knossos crescent stamped twice with the seal CHIC_163, a-na*-ja. Face γ is whole at its start, after an opening cross that CHIC marks as doubtful, and broken after 049, where a further sign may be lost. Face δ is broken at its start, its first sign is illegible, and 031 is doubtful.",
+      "source": "CHIC 1996; Gelb 1980; Huffmon 1965; Buck 2018; DULAT; HALOT; di Mino"
+    },
+    "CHIC_071": {
+      "site": "Malia (Quartier Mu)",
+      "support": "Cône (Hd)",
+      "material": "clay",
+      "date": "MM II",
+      "focus_sequence": "alpha: X 022-056-070-061",
+      "words": [
+        "A*-DU-NA*-TA₂*"
+      ],
+      "translation": "Adunatum (a*-du-na*-ta₂*, a man's name)",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC 1996, 126–127 (MA/M Hd 02, HM 1092)",
+        "A*-DU-NA*-TA₂*: the Amorite man's name A-DU-NA-TUM (Gelb 1980, 47, no. 195)"
+      ],
+      "symmetric_rivals": "",
+      "notes": "The name is the whole text of the cone, whole at both ends after an opening cross. No numeral follows.",
+      "source": "CHIC 1996; Gelb 1980; di Mino"
+    },
+    "CHIC_300": {
+      "site": "Crete (provenance uncertain)",
+      "support": "Prisme à 4 faces (S)",
+      "material": "Stéatite jaune pâle",
+      "focus_sequence": "alpha: 044-049 | beta: 038-010-031 | gamma: X 044-036-018 | delta: 014-050 ><",
+      "words": [
+        "MU*-TA*",
+        "JA-WI*-RE",
+        "MU*-PE*-KA*",
+        "ḤI*-TI*"
+      ],
+      "translation": "man, member (mu*-ta*, mutu) | El gives life (ja-wi*-re, Yawī-ʾil) | provider (mu*-pe*-ka*, mupīq-) | wheat (ḥi*-ti*, ḥiṭṭi)",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC 1996, 281 (S (4/4) 07; CMS X, 52)",
+        "MU*-TA*: Akkadian mutu 'husband; man, warrior' (CAD M/2 313); DULAT 590–591",
+        "MU*-PE*-KA*: Hebrew məpîqîm 'providing' (Ps 144:13; HALOT 920); Ugaritic pq (DULAT 666–667)",
+        "ḤI*-TI*: Emar ḫi-iṭ-ṭi 'wheat' (Pentiuc 2001, 70); Ugaritic ḥṭt (DULAT 372–373); HALOT 307"
+      ],
+      "symmetric_rivals": "MU*-PE*-KA*: 'the attentive one' (Akkadian puqqu, CAD P 512–513); 'the appointed one' (p-q-d, HALOT 955)",
+      "notes": "Every face is whole. The direction of δ is open: read the other way it has ti-ḥi. CHIC takes a mark like 028 on γ for filling.",
+      "source": "CHIC 1996; CAD; DULAT; HALOT; Pentiuc 2001; di Mino"
+    },
+    "CHIC_073": {
+      "site": "Malia (Quartier Mu)",
+      "support": "Médaillon (He)",
+      "material": "clay",
+      "date": "MM II",
+      "focus_sequence": "alpha: 027-034-070 >< | beta: vacat",
+      "words": [
+        "DA*-SU-NA*"
+      ],
+      "translation": "Dašuna (da*-su-na*, personal name)",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC 1996, 129 (MA/M He (01) 02, HM 1655)",
+        "DA*-SU-NA*: the Ebla name daš-na, of daṯn 'mighty' (Sanmartín GlOS 1, 151)"
+      ],
+      "symmetric_rivals": "",
+      "notes": "The name is the whole text of the medallion, 027 cut over an erasure. The direction of the group is open. No numeral follows.",
+      "source": "CHIC 1996; Sanmartín GlOS; di Mino"
+    },
+    "CHIC_083": {
+      "site": "Malia",
+      "support": "Médaillon (He)",
+      "material": "clay",
+      "date": "MM II",
+      "focus_sequence": "a: 030-034 ><",
+      "words": [
+        "TE*-SU"
+      ],
+      "translation": "Teššu (te*-su, personal name)",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC 1996, 134 (MA/M He (01) 12, HM 1665): 030-034 ><, face b blank",
+        "TE*-SU: Hurrian Teššu, Te-šu at Alalakh (Niedorf 2008, 491), Te-eš-šu (Clay 1912, 138); Teššuja at Nuzi (NPN 154, 265)"
+      ],
+      "symmetric_rivals": "Rival for te*-su: tēšu 'he-goat', Semitic *tayš-, Jewish Aramaic tēšā, Hebrew tayiš (HALOT 1729).",
+      "notes": "The name is the whole text of the medallion, with no numeral. The direction of the group is open.",
+      "source": "CHIC 1996; Niedorf 2008; Clay 1912; NPN; HALOT; di Mino"
+    },
+    "CHIC_079": {
+      "site": "Malia",
+      "support": "Médaillon (He)",
+      "material": "clay",
+      "date": "MM II",
+      "focus_sequence": "a: 068-077-015 ><",
+      "words": [
+        "I*-RU-U*"
+      ],
+      "translation": "ʾIlḥu (i*-ru-u*, personal name)",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC 1996, 132 (MA/M He (01) 08, HM 1661): 068-077-015 ><, face b blank",
+        "I*-RU-U*: Ugaritic ỉlḥủ, the son of Kirta (KTU 1.16 I 46; DULAT 53; Watson 2016, 350)"
+      ],
+      "symmetric_rivals": "Rivals for i*-ru-u*: ʾIlu-hū 'His god', as Amorite -I-LU-U₂ (Gelb 1980, no. 1815); read from 015, u*-ru-i*, Hurrian Urḫi- 'true, faithful' (NPN 166).",
+      "notes": "The name is the whole text of the medallion, with no numeral. The direction of the group is open.",
+      "source": "CHIC 1996; DULAT; Watson 2016; Gelb 1980; NPN; di Mino"
+    },
+    "CHIC_302": {
+      "site": "Crete (provenance uncertain)",
+      "support": "Prisme à 4 faces (S)",
+      "material": "chalcedony",
+      "date": null,
+      "focus_sequence": "α: 057-034-044-049 >< | β: X 046-044 | γ: 006-062-012 >< | δ: 038-010-031",
+      "words": [
+        "DA*-SU-MU*-TA*",
+        "NA*-MU*",
+        "QA*-JE*-U*",
+        "JA-WI*-RE"
+      ],
+      "translation": "he of the names, man of renown (da*-su-mu*-ta*, ḏā-šumāt-) | well-being (na*-mu*, naʿmu) | clan (qa*-je*-u*, gāyeu) | El gives life (ja-wi*-re, Yawī-ʾil)",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC 1996, 282–283 (Met. Mus. 26.31.156; CMS XII, 107): α 057-034-044-049 ><, β X 046-044, γ 006-062-012 ><, δ 038-010-031",
+        "DA*-SU-MU*-TA*: Akkadian šumu 'name; fame, reputation', plural šumātu (CAD Š/3 284); Ugaritic šmt 'names' (DULAT 810–811)",
+        "NA*-MU*: Ugaritic nʿm 'grace; health, well-being' (DULAT 605–606)",
+        "QA*-JE*-U*: Eblaite ga-i-ù 'clan', Mari ga-ú-um (GlOS 1, 194); Amorite gāyu 'clan' (Buck 2019, 327); Hebrew gôy (HALOT 182)",
+        "JA-WI*-RE: Amorite Ya-wi-AN, Ya-wi-i-la (Huffmon 1965, 39, 70–72)"
+      ],
+      "symmetric_rivals": "Rivals for da*-su-mu*-ta*: Ugaritic šmt 'reddish shade', a purple, 'he of the purple' (DULAT 818–819); divided as CHIC asks, da*-su | mu*-ta* 'man'. Rivals for qa*-je*-u*: read leftward, u*-je*-qa* 'and he protects', wqy (Lane 3059; DULAT 961), or 'and he obeys', w-q-h (GlOS 2, 349); read rightward, Aramaic qayyām 'enduring' (Dan 6:27). Rival for ja-wi*-re: yahwî-ʾilu 'ʾIlu shall exist' (Buck 2018, 336).",
+      "notes": "Four-sided prism of chalcedony. The direction of faces α and γ is open; γ is read from 006, as CHIC prints it. The order in which the faces were meant to be read is not known.",
+      "source": "CHIC 1996; CAD; DULAT; HALOT; Lane; Huffmon 1965; GlOS; Buck 2018; di Mino"
+    },
+    "CHIC_236": {
+      "site": "Malia (Town)",
+      "support": "Prisme à 3 faces (S)",
+      "material": "blackish steatite",
+      "date": null,
+      "focus_sequence": "α: X 012-070-048",
+      "words": [
+        "U*-NA*-QA*"
+      ],
+      "translation": "ring, signet (u*-na*-qa*, unqa)",
+      "confidence": "SPECULATIVE",
+      "tier": 1,
+      "primary_sources": [
+        "CHIC 1996, 244–245 (HM 1304; CMS II 2, 78): α X 012-070-048",
+        "U*-NA*-QA*: Akkadian unqu 'ring; (royal) seal' (CAD U/W 167–169), Mari ú-nu-uq ubānim 'finger-ring' set with a seal stone (ARMT 23 535 i)"
+      ],
+      "symmetric_rivals": "Rival for u*-na*-qa*: Unakka, ú-na-ak-ka, a Hurrian woman's name at Mari (Sasson 1974, 370; Monti 2017, 311).",
+      "notes": "One face is inscribed; the other two have ornament. The word denotes the object it is cut on, as Linear A *314-TA-MA 'seal, signet' (PH Wc 38).",
+      "source": "CHIC 1996; CAD; Sasson 1974; Monti 2017; di Mino"
     }
   },
   "policy": {
     "merge_into_linear_a": false,
     "promotion_allowed": false
   },
-  "updated_at": "2026-12-16"
+  "updated_at": "2026-12-25"
 }

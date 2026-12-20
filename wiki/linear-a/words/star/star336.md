@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-a/words/star/star336
 title: "*336"
-desc: "(logogram): quadruped (logogram). Lexicon, SPECULATIVE (tier 1)."
+desc: "kalbu: dog (logogram). Lexicon, SPECULATIVE (tier 1)."
 tags: ["linear-a", "word", "tier-1", "commodity", "livestock", "logogram", "hapax"]
 kind: "word"
 form: "*336"
@@ -10,7 +10,7 @@ attestations: ["KH14"]
 tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.35
-reading: "(logogram)"
+reading: "kalbu"
 created: 2026-11-12T00:26:03Z
 updated: 2026-12-08T00:04:16Z
 ---
@@ -31,8 +31,9 @@ updated: 2026-12-08T00:04:16Z
 
 | Field | Value |
 |---|---|
-| Reading | (logogram) |
-| Meaning | quadruped (logogram) |
+| Reading | kalbu |
+| Meaning | dog (logogram) |
+| Root | k-l-b |
 | Language layer | logogram |
 | Tags | commodity, livestock, logogram, hapax |
 | Semantic field | commodity |
@@ -45,13 +46,15 @@ Schoep (2002, 126–127) reports the tentative identification as the dog, which 
 
 GORILA III 97 prints \]\*336\[ on KH 82 .4, dotted, and SigLA reads that sign as A 335.
 
-Weak point: the species is unknown, and so is the Minoan word.
+\*336 descends from Cretan Hieroglyphic 018, the canid or feline head with protruding tongue (Ferrara, Montecchi and Valério 2022, Appendix 1), which stands alone on seals and sealings as a logogram (Ferrara and Weingarten 2022, 118 nn. 6, 9). Read kalbu 'dog': Akkadian kalbu (CAD K 68), Ugaritic klb (DULAT 433), Hebrew keleb (HALOT 476). Rival: qašʿ 'hyena', Arabic qašʿ (BK 2 742), or Schoep's horse or donkey.
+
+Weak point: a dog stands among commodities and people on KH 14.
 
 One tablet.
 
 ### Source
 
-di Mino; GORILA III; Schoep 2002; SigLA
+di Mino; GORILA III; Schoep 2002; SigLA; Ferrara, Montecchi and Valério 2022; Ferrara and Weingarten 2022; CAD K; DULAT; HALOT
 
 ## Attestations
 

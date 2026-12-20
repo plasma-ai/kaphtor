@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # wa-ra-ti
@@ -39,6 +39,7 @@ Female personal name (No Greek etymology) · `𐀷𐀨𐀴`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
+| Linear A | AU-RE-TE | weak | KH 6 | di Mino | ʾawrēt, 'luminous one', also a woman's name. The consonants fit, but all three vowels differ, and wa for ʾaw has no parallel. |
 | Egyptian | Wr.t | weak | KN Ap 639B.13, wa-ra-ti MUL\[ 1. DMic II 407, Supl. 382. Killen 2024, 1047. Ranke, PN I 82.7. Prosopographia Memphitica, name 283, person 1174, SAK 2009-R8 | di Mino | Both names designate women. The Saqqara witness dates to Ramesses II. Egyptian spelling does not establish the Knossian vowels or the pronunciation of final t. |
 | Indo-European | \*Wlatis | held | KN Ap 639B.13, wa-ra-ti MUL\[ 1. DMic II 407, Supl. 382. Killen 2024, 1047. Ilievski 1975, ŽAnt 25, 414, 418. Cf. Scherer 1965, FF 39, 59, Messapic Valatis | Ilievski | Ilievski relates the name to \*wel- / \*wle-. This requires /l/ for r and unwritten final /s/. The later parallels do not identify the woman’s origin. |
 

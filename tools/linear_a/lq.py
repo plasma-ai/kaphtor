@@ -116,6 +116,8 @@ VIEWS: dict[str, tuple[Path, str]] = {
     "lexicon": (LINEAR_A_DATA / "lexicon.json", "entries"),
     "onomasticon": (LINEAR_A_DATA / "onomasticon.json", "entries"),
     "linear_b_onomasticon": (LINEAR_B_DATA / "linear_b_onomasticon.json", "entries"),
+    "linear_b_documents": (LINEAR_B_DATA / "linear_b_documents.jsonl", "lines"),
+    "linear_b_tokens": (LINEAR_B_DATA / "linear_b_tokens.jsonl", "lines"),
     "signs": (LINEAR_A_DATA / "sign_values.json", "object"),
     "semitic_roots": (SEMITIC_ROOTS_DATA / "semitic_roots.json", "roots"),
     "egyptian": (CONTACT_DATA / "egyptian_lexicon.jsonl", "lines"),

@@ -3,7 +3,7 @@ name: data/linear-a
 title: Linear A data
 desc: The Linear A corpus, SigLA's database, sign values, sign maps and registry, lexicon, affixes, translations, onomasticon and unread words, the rival-language root keys, the Cretan Hieroglyphic reference layer, the Phaistos Disc corpus and sign map, the Eteocretan inscriptions, and the Paradigm B and Protocol C records, each with a datasheet.
 created: 2026-10-22T18:14:10Z
-updated: 2026-12-17T16:27:14Z
+updated: 2026-12-26T04:17:11Z
 ---
 
 # Linear A data
@@ -16,7 +16,7 @@ updated: 2026-12-17T16:27:14Z
 
 [[data/linear-a/corpus.json|corpus.json]]: The inscriptions, one record per inscription or face; datasheet `corpus.md`; CC BY-NC-SA 4.0 and CC BY 4.0.
 
-[[data/linear-a/cretan-hieroglyphic/_index|cretan-hieroglyphic/]]: Cretan Hieroglyphic reference layer: 129 CHIC signs (G-series PUA map, no .ttf), 397 inscriptions (331 CHIC + 64 post-CHIC + Archanes + Arkalochori), 397-object physical-support/SNA table, 47 sign values of 60 signs tracked (92.8% LA token coverage), 176-entry lexicon, 93 translations, 66 CH–LA links (Del Freo 2023 tiered), 105-row CH–LA regional sign matrix (10 corpora), 96 syllabogram words, 56 Phaistos–CH–Egyptian bridges, FMV 2021 (98 signs), and 31 INSCRIBE 3D links; CC BY 4.0.
+[[data/linear-a/cretan-hieroglyphic/_index|cretan-hieroglyphic/]]: Cretan Hieroglyphic reference layer: 129 CHIC signs (G-series PUA map, no .ttf), 397 inscriptions (331 CHIC + 64 post-CHIC + Archanes + Arkalochori), 397-object physical-support/SNA table, 90 sign values of 91 signs tracked (91.4% LA token coverage), 290-entry lexicon, 152 translations, 66 CH–LA links (Del Freo 2023 tiered), 105-row CH–LA regional sign matrix (10 corpora), 96 syllabogram words, 56 Phaistos–CH–Egyptian bridges, FMV 2021 (98 signs), and 31 INSCRIBE 3D links; CC BY 4.0.
 
 [[data/linear-a/egyptian_roots.json|egyptian_roots.json]]: The Egyptian root keys of the competitor null, with forms and citations; datasheet `rival-roots.md`; CC BY-SA 4.0.
 
@@ -28,7 +28,7 @@ updated: 2026-12-17T16:27:14Z
 
 [[data/linear-a/hattic_roots.json|hattic_roots.json]]: The Hattic root keys of the competitor null, with Soysal 2004's forms and page citations; datasheet `rival-roots.md`; CC BY 4.0.
 
-[[data/linear-a/hurrian_roots.json|hurrian_roots.json]]: The Hurrian root keys of the competitor null, with forms and citations; datasheet `rival-roots.md`; CC BY 4.0.
+[[data/linear-a/hurrian_roots.json|hurrian_roots.json]]: The Hurrian root keys of the competitor null (228 entries, 184 keys), with forms and citations; datasheet `rival-roots.md`; CC BY 4.0 / CC BY-SA 3.0 for its ORACC entries.
 
 [[data/linear-a/inscription_image_files|inscription_image_files]]: Each corpus record's photograph and facsimile files, as paths inside a checkout of the image archive; names only, no images.
 

@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # pe-re-*82-ta
@@ -32,7 +32,7 @@ Male personal name (Footnote only).
 | Standing | Unanalyzed |
 | Greek certainty | Footnote only |
 | Greek candidates | pe-re-twa-ta |
-| Consonantal skeleton | `p-r-\*82-t` |
+| Consonantal skeleton | `p-r-*82-t` |
 | Undeciphered signs | \*82 ([[wiki/linear-b-names/guide/undeciphered_signs\|all undeciphered-sign names]]) |
 
 ## Compared forms

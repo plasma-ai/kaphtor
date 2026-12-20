@@ -8,10 +8,10 @@ form: "ku-ru-zo"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "footnote_only"
-substantive: false
+substantive: true
 sites: ["TH"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # ku-ru-zo
@@ -34,6 +34,12 @@ Male personal name (Footnote only) · `𐀓𐀬𐀿`.
 | Greek certainty | Footnote only |
 | Greek candidates | γλυκός, οἶνος |
 | Consonantal skeleton | `k-r-z` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Hurrian context, Ašnakkum | ku-ru-ur-zi | weak | Monti 2017, 369 | di Mino | Kururze, a woman. With r unwritten before z and Greek -os it gives every sign, but the jars probably name a man. |
 
 ## Attestations (DAMOS)
 

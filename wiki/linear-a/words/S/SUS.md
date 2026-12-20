@@ -39,7 +39,7 @@ updated: 2026-12-08T00:04:16Z
 
 ### Note
 
-HT 118 opens SUS · \*516 ·, the pig sign and the account sign as its heading, over four counted names, KU-RO 30 and KI 15. The sign is AB85, AU inside a word; here it is the logogram (SigLA), as Linear B SUS. Cf. Heb. ḥăzîr 'swine, boar' (HALOT 302). HT 38 counts the same sign, 1, between a vessel and three sheep; Peruzzi calls it sus without doubt (1958, 10).
+HT 118 opens SUS · \*516 ·, the pig sign and the account sign as its heading, over four counted names, KU-RO 30 and KI 15. The sign is AB85, AU inside a word; here it is the logogram (SigLA), as Linear B SUS. Its Cretan Hieroglyphic forerunner, CH 017, is a pig's head (Meissner and Salgarella 2024, Table 7.2). Cf. Heb. ḥăzîr 'swine, boar' (HALOT 302). HT 38 counts the same sign, 1, between a vessel and three sheep; Peruzzi calls it sus without doubt (1958, 10).
 
 ### Cognates
 
@@ -50,7 +50,7 @@ HT 118 opens SUS · \*516 ·, the pig sign and the account sign as its heading, 
 
 ### Source
 
-di Mino; HALOT; Peruzzi 1958; Benz 1972
+di Mino; HALOT; Peruzzi 1958; Benz 1972; Meissner and Salgarella 2024
 
 ## Attestations
 

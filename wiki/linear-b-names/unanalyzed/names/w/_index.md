@@ -3,7 +3,7 @@ name: wiki/linear-b-names/unanalyzed/names/w
 title: "W"
 desc: "Unanalyzed active intact Linear B names opening with the letter W."
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:53Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # W
@@ -211,8 +211,6 @@ updated: 2026-12-17T17:41:53Z
 [[wiki/linear-b-names/unanalyzed/names/w/wo_qe_we|wo_qe_we]]: Linear B personal name at Pylos (Hedged Greek: FοκέFει(Fοκεύς)). Unanalyzed.
 
 [[wiki/linear-b-names/unanalyzed/names/w/wo_ra_ke_re|wo_ra_ke_re]]: Linear B male personal name at Knossos. Unanalyzed; No Greek etymology.
-
-[[wiki/linear-b-names/unanalyzed/names/w/wo_ro_ko_jo|wo_ro_ko_jo]]: Linear B male personal name at Pylos (Hedged Greek: Ῥοικός, Ροικός). Unanalyzed.
 
 [[wiki/linear-b-names/unanalyzed/names/w/wo_ro_qo_ta|wo_ro_qo_ta]]: Linear B male personal name at Pylos. Unanalyzed; No Greek etymology.
 

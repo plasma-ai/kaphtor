@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:36Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # ru-*83-o
@@ -32,7 +32,7 @@ updated: 2026-12-17T17:41:36Z
 | Standing | Candidate |
 | Greek certainty | Footnote only |
 | Greek candidates | Λυδρώς, Λυπ, Λύδρως, Μίνως, Τρώς, αιος, φογεύς |
-| Consonantal skeleton | `r-\*83` |
+| Consonantal skeleton | `r-*83` |
 | Root or stratum | Substrate personal name with undeciphered \*83 |
 | Undeciphered signs | \*83 ([[wiki/linear-b-names/guide/undeciphered_signs\|all undeciphered-sign names]]) |
 

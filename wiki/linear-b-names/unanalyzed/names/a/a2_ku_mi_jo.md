@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # a2-ku-mi-jo
@@ -40,7 +40,7 @@ Male personal name (No Greek etymology) · `𐁀𐀓𐀖𐀍`.
 |---|---|---|---|---|---|
 | Linear B, Pylos | a₂-ku-ni-jo | control | PY Na 926.a, DAMOS 4859. PY An 656.12, DAMOS 4354. DMic I 128. Killen 2024, 938–939. Nakassis 2013, 220 nos. 120–121 | di Mino | Differs from a₂-ku-mi-jo by one nasal sign (ni beside mi) in the same Pylos archive, referring to an o-ka officer on An 656 beside the landholder on Na 926. Their shared aspirated opening a₂-ku- (/haku-/) and -jo ending warrant one account of both forms before isolating a contact root. |
 | Greek proposal | ἀχύρμιον | rejected | PY Na 926.a, DAMOS 4859. Lejeune, Mém. I 134, disputed by Ruijgh, Études 142 n. 211, 340, via DMic I 128 n. 1. Nakassis 2013, 220 n. 119 | Lejeune, rejected by Ruijgh and DMic | Lejeune proposed an appellative ἀχύρμιον, which Ruijgh and Aura Jorro (DMic I 128) reject on syntactic grounds: the clause e-ke-de-mi , a₂-ku-mi-jo (ekhei de min ..., 'and X holds it') requires a nominative personal subject. |
-| Linear A | A-KU-MI-NA | speculative | PY Na 926.a, DAMOS 4859. DMic I 128. ZA 10a (A-KU-MI-NA 1), GORILA III 168–169 | di Mino | Zakros roster entry sharing three signs (A-KU-MI-) with a₂-ku-mi-jo, where Linear B a₂ marks /ha-/. Final -NA differs from Mycenaean -jo, and A-KU-MI-NA occurs once beside A-DU-KU-MI-NA on ZA 10a. |
+| Linear A | A-KU-MI-NA | speculative | PY Na 926.a, DAMOS 4859. DMic I 128. ZA 10a (A-KU-MI-NA 1), GORILA III 168–169 | di Mino | Zakros roster entry sharing three signs (A-KU-MI-) with a₂-ku-mi-jo, where Linear B a₂ marks /ha-/. Final -NA differs from Mycenaean -jo, and A-KU-MI-NA occurs once beside A-DU-KU-MI-NA on ZA 10a. Project reading (SPECULATIVE, personal_name): ha-kummina—the one of the cella (cult title as a roster name) (di Mino, data/linear-a/onomasticon.json s.v. A-KU-MI-NA, data/lexicon.json s.v. A-KU-MI-NA) |
 
 ## Pylos prosopography (Nakassis 2013)
 

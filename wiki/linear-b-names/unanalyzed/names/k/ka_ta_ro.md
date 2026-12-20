@@ -8,7 +8,7 @@ form: "ka-ta-ro"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "hedged"
-substantive: false
+substantive: true
 sites: ["KN", "MY"]
 created: 2026-12-13T14:02:17Z
 updated: 2026-12-13T14:34:21Z
@@ -34,6 +34,13 @@ Male personal name (Hedged Greek: καθαρός, Ελαιρόν, καθαρόν
 | Greek certainty | Hedged Greek |
 | Greek candidates | καθαρός, Ελαιρόν, καθαρόν |
 | Consonantal skeleton | `k-t-r` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Amorite | qa-ta-ru-um | speculative | Gelb 1980, no. 5209 | di Mino | Qaṭarum. Greek -os takes the place of -um. DMic I 330 has 'perhaps' a man's name. |
+| Greek | καθαρός | candidate | DMic I 330 | DMic | Rival: 'clean', of the oil in the jar MY Z 202, and so no name. |
 
 ## Attestations (DAMOS)
 

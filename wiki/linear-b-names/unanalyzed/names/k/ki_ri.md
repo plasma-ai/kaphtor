@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # ki-ri
@@ -39,7 +39,7 @@ Male personal name (No Greek etymology).
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Hurrian, Alalaḫ VII | ki-ir-ri | weak | KN X 5173.2, Sc 7680, DAMOS 1682, 2576. DMic I s.v. ki-ri\[. Draffkorn 1959, 39 apud Monti 2017, 476 s.v. Kirri | di Mino | kirr=i ‘free him’. Gemination can go unwritten. Both Knossian readings end at a break. |
-| Linear A | KI-RI-SI | control | KN X 5173.2, Sc 7680, DAMOS 1682, 2576. DMic I s.v. ki-ri\[. TY 3b. ARM XIV 106:18, XIII 8:19. Linear A onomasticon s.v. KI-RI-SI | di Mino | For the proposed divine name Kiriš the sibilant matters. Neither Knossian fragment preserves SI. |
+| Linear A | KI-RI-SI | control | KN X 5173.2, Sc 7680, DAMOS 1682, 2576. DMic I s.v. ki-ri\[. TY 3b. ARM XIV 106:18, XIII 8:19. Linear A onomasticon s.v. KI-RI-SI | di Mino | For the proposed divine name Kiriš the sibilant matters. Neither Knossian fragment preserves SI. Project reading (SPECULATIVE, theonym): Kiriš—Kiriš, the god of the Amorite names, as oil recipient (di Mino, data/linear-a/onomasticon.json s.v. KI-RI-SI, data/lexicon.json s.v. KI-RI-SI) |
 
 ## Attestations (DAMOS)
 

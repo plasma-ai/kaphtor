@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-10T16:50:26Z
+updated: 2026-12-21T15:12:00Z
 ---
 
 # CHIC_040—Medallion #040
@@ -48,7 +48,7 @@ updated: 2026-12-10T16:50:26Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt), [[wiki/aegean/cretan-hieroglyphic/signs/CH_072|CH_072]] (open triangle / wedge (△/▽)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_039|CH_039]] (tall vertical cross-hatched lattice / stacked-X panel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_068|CH_068]] (feathered double-stem / parallel fronded vertical), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt), [[wiki/aegean/cretan-hieroglyphic/signs/CH_072|CH_072]] (open triangle / wedge (△/▽)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_039|CH_039]] (tall vertical cross-hatched lattice / stacked-X panel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_068|CH_068]] (two parallel branches), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)).
 
 ## Tiered reading / translation
 
@@ -56,18 +56,18 @@ updated: 2026-12-10T16:50:26Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | a: X 019-070-061 X 072-039 |
-| Words | SA-NA\*-TA₂\*, PA\*-DI, \[044\]-TA\* 2, \*28b-RE 4 |
-| Gloss | year / yearlings (sa-na\*-ta₂\*, šanat) · Padī (pa\*-di): 'year of Padī', or yearlings under their holder's name ‖ \[044\]-ta\* 2 · \*28b-re 4 |
-| Notes | Knossos medallion (HM 1274; CHIC 1996, 93). Face a heads the counted entries of face b, as a year-name or an age class of livestock would; CHIC prints only the numeral 4 on b2 in italics, as doubtful. |
+| Words | SA-NA\*-TA₂\*, PA\*-DI, MU\*-TA\* 2, I\*-RE 4 |
+| Gloss | year / yearlings (sa-na\*-ta₂\*, šanat) · Padī (pa\*-di): 'year of Padī', or yearlings under their holder's name ‖ men (mu\*-ta\*, mutu) 2 · rams (i\*-re, ʾil) 4 |
+| Notes | Knossos medallion (HM 1274; CHIC 1996, 93). Face a heads the counted entries of face b, as a year-name or an age class of livestock would; CHIC prints only the numeral 4 on b2 in italics, as doubtful. The rams of b2 belong with the stock of the Knossos medallion CHIC_032, du-ka-re 'male' and da\*-ka-ta₂\* 'ewe'. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/28B_RE\|\*28B-RE]] | `068-031` | Tier 0 (UNASSIGNED) | unassigned Knossos medallion entry (counted 4) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/PA_DI\|PA\*-DI]] | `072-039` | Tier 1 (SPECULATIVE) | Padī (personal name), after sa-na\*-\[061\] in the heading of the Knossos medallion CHIC_040 |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/I_RE\|I\*-RE]] | `068-031` | Tier 1 (SPECULATIVE) | ram |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/PA_DI\|PA\*-DI]] | `072-039` | Tier 1 (SPECULATIVE) | Padī (personal name) |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/SA_NA_TA\|SA-NA\*-TA₂\*]] | `019-070-061` | Tier 1 (SPECULATIVE) | year |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | unassigned group of the seals and the Knossos accounts; on the bar CHIC_056 it stands beside each amount at about a tenth of it |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/MU_TA\|MU\*-TA\*]] | `044-049` | Tier 1 (SPECULATIVE) | man, member |
 
 ## Apparatus
 

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "corpus_id": "linear-b-control-layer",
-  "license": "CC BY-NC-SA 4.0 (DAMOS-derived telemetry in linear_b_tokens.jsonl and linear_b_onomasticon.json); CC BY 4.0 (di Mino schema, tags, and linear_b_onomasticon_overrides.json)",
+  "license": "CC BY-NC-SA 4.0 (DAMOS corpus in linear_b_documents.jsonl and DAMOS-derived telemetry in linear_b_tokens.jsonl and linear_b_onomasticon.json); CC BY 4.0 (di Mino schema, tags, and linear_b_onomasticon_overrides.json)",
   "authors": "di Mino",
   "policy": {
     "merge_into_linear_a": false,
@@ -27,24 +27,29 @@
     "García Ramón 2011": "García Ramón, José Luis, Mycenaean Onomastics, Poetic Phraseology and Indo-European Comparison: The Man's Name pu₂-ke-qi-ri, in Yoshida & Vine (eds.), East and West: Papers in Indo-European Studies, Bremen, 2009, 1–26 (cited as García Ramón 2011)"
   },
   "counts": {
-    "total_entries": 3448,
-    "intact_entries": 2567,
-    "active_intact_entries": 2559,
+    "total_entries": 3447,
+    "intact_entries": 2566,
+    "active_intact_entries": 2558,
     "fragmentary_or_editorial": 881,
     "suppressed_in_dmic_supl_2020": 33,
-    "curated_overrides": 1108,
-    "affiliation_overrides": 369,
-    "entries_with_compared_forms": 1040,
-    "total_compared_forms": 3019
+    "curated_overrides": 1294,
+    "affiliation_overrides": 593,
+    "entries_with_compared_forms": 1194,
+    "total_compared_forms": 3336
   },
   "files": {
+    "linear_b_documents.jsonl": {
+      "bytes": 7222365,
+      "sha256": "cf3e6c1289e648b3307d21f05e5338442f944d47b227a3f299d29389e389b2b6"
+    },
     "linear_b_onomasticon.json": {
-      "bytes": 9381183,
-      "sha256": "e7c6f992ee814e7cc3f4da6fad1f37badc167db79cf7141fb419cdc4b749b22d"
+      "bytes": 9565183,
+      "sha256": "e8f3d37cee67ac2138e1caecb63dd2d7588046a61a79dce635de5ea564e2b40a"
     },
     "linear_b_onomasticon_overrides.json": {
-      "bytes": 2240789,
-      "sha256": "6ddf59d3cf48144c439d1517150a0a167fc7f348f5b4dc4d3e540d1f36c70c36"
+      "bytes": 2501901,
+      "sha256": "dfefec41b9004ded57fa2ba969caf270501439bd8ac0f545f6d5c6a5c6482071"
     }
-  }
+  },
+  "updated_at": "2026-12-28T03:50:00Z"
 }

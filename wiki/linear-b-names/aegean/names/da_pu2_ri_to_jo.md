@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:36Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # da-pu2-ri-to-jo
@@ -47,7 +47,7 @@ Both Merlin & Obrador-Cursach (2025:331) and Gális (2026:35, 165-166) treat the
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Linear A | DU-PU₂-RE | candidate | KN Gg 702.2, DAMOS 639. PK Za 15, HT Zb 160. GORILA IV 41. Judson 2020, The Mystery of the Mycenaean ‘Labyrinth’, 58–59. Davis 2026b, 108 n. 417, 161–163, table 3.60 | Valério and Judson on the stem, di Mino on dubur | KN Gg 702.2 da-pu₂-ri-to-jo po-ti-ni-ja. Valério compares DU-PU₂-RE, ‘sanctuary, shrine (vel sim.)’ apud Davis. |
+| Linear A | DU-PU₂-RE | candidate | KN Gg 702.2, DAMOS 639. PK Za 15, HT Zb 160. GORILA IV 41. Judson 2020, The Mystery of the Mycenaean ‘Labyrinth’, 58–59. Davis 2026b, 108 n. 417, 161–163, table 3.60 | Valério and Judson on the stem, di Mino on dubur | KN Gg 702.2 da-pu₂-ri-to-jo po-ti-ni-ja. Valério compares DU-PU₂-RE, ‘sanctuary, shrine (vel sim.)’ apud Davis. Project reading (PROBABLE, ritual): dubur—sanctuary, inner sanctum (dubur) (di Mino, data/linear-a/lexicon.json s.v. DU-PU₂-RE) |
 | Semitic | d-b-r | speculative | GlOS 1, 140, \|d-b-r\| (1) s.v. dabīr. Semitic root index no. 151, \*dVb(V)r-. Linear A lexicon s.v. DU-PU₂-RE | di Mino on the Aegean comparison | Semitic d-b-r ‘back, hind part’. Compare the rear room of the temple. The derivation of the labyrinth term remains disputed. |
 | Hebrew | dəbîr | weak | 1 Kgs 6:5, 19–20. HALOT 208. GlOS 1, 140. Judson 2020, 58 n. 5 | di Mino, with Judson’s objection | דְּבִיר ‘inner sanctuary’. Judson questions the comparison with the labyrinth term. |
 | Semitic, Egyptian group writing | dabīr | weak | GlOS 1, 140 s.v. dabīr, \|d-b-r\| (1), after Hoch, SWET 376 no. 561. Judson 2020, 58 n. 5 | Hoch apud GlOS, comparison by di Mino | ‘Naos, inner sanctuary’, the lemma for d-bi₄-r in GlOS. One Egyptian witness. |

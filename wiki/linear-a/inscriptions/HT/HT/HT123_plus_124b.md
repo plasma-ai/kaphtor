@@ -74,13 +74,13 @@ Unicode (Linear A block):
 
 **CANDIDATE**, incomplete (status: incomplete).
 
-> Pistacia/terebinth oil or processed product(?): 11; lengths of cloth (\*312): 1¾. Sixth(?) \[section\]. Pīsa(?): 4. Pistacia/terebinth product(?): 1. Pistachio nuts (\*188-DU): 10. The best of beer: J+L2. Sweet cane(?): \[quantity lost\]. \]SI-DU: A701. He of the Spring: ⅜. Total: 20. Owed: 5\[…\].
+> Pistacia/terebinth oil or processed product(?): 11; lengths of cloth (\*312): 1¾. Given: Pīsa(?): 4. Pistacia/terebinth product(?): 1. Pistachio nuts (\*188-DU): 10. The best of beer: J+L2. Sweet cane(?): \[quantity lost\]. \]SI-DU: A701. He of the Spring: ⅜. Total: 20. Owed: 5\[…\].
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
 | [[wiki/linear-a/words/star/star188_star308\|\*188-\*308]] | buṭnu šamni | Pistacia/terebinth oil or related processed product(?) | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/star/star312\|\*312]] | bitt(u) | a length of cloth (the sign BI, short for bitt), 1¾ | CANDIDATE | CANDIDATE (lexicon) |
-| [[wiki/linear-a/words/T/TI_DA_TA\|TI-DA-TA]] | ṯidṯīta | sixth, the sixth section | CANDIDATE | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/T/TI_DA_TA\|TI-DA-TA]] | tidatta | gift, giving (heading of what was given) | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/P/PI_SA\|PI-SA]] | Pīsa | recipient name | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/star/star188\|\*188]] | buṭnu | Pistacia/terebinth product(?) | PROBABLE | PROBABLE (lexicon) |
 | [[wiki/linear-a/words/star/star188_DU\|\*188-DU]] | budumtu | pistachio nuts | CANDIDATE | CANDIDATE (lexicon) |

@@ -65,6 +65,6 @@ updated: 2026-12-13T14:34:21Z
 
 ## Notes
 
-Incised on face β of the Knossos crescent CHIC_018, sealed on α by two seals of \[044\]-ṯ, the group the editors find again on γ (CHIC 1996, 77); the impression of a four-sided seal on the uninscribed boulette that also bears ʾIlu-rapiʾ's seal CHIC_139 (CHIC 1996, 203). Linear A I-DU-TI (HT 104) is the same name. Rival: idū 'hire, wages, rent' (CAD I/J 16).
+Incised on face β of the Knossos crescent CHIC_018, sealed on α by two seals of mu\*-ṯ, the group the editors find again on γ (CHIC 1996, 77); the impression of a four-sided seal on the uninscribed boulette that also bears ʾIlu-rapiʾ's seal CHIC_139 (CHIC 1996, 203). Linear A I-DU-TI (HT 104) is the same name. Rival: idū 'hire, wages, rent' (CAD I/J 16).
 
 <!-- END kaphtor:record -->

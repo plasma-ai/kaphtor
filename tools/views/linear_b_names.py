@@ -548,7 +548,8 @@ def name_page(lb: LinearBNames, entry: dict) -> tuple[str, str]:
     if entry.get("greek_candidates"):
         rows.append(["Greek candidates", esc(", ".join(entry["greek_candidates"][:8]))])
     if entry.get("consonantal_skeleton"):
-        rows.append(["Consonantal skeleton", f"`{esc(entry['consonantal_skeleton'])}`"])
+        skel = str(entry["consonantal_skeleton"]).replace("`", "'").replace("|", "\\|")
+        rows.append(["Consonantal skeleton", f"`{skel}`"])
     if etym.get("root"):
         rows.append(["Root or stratum", esc(_clean_text(etym["root"]))])
     if entry.get("prosopographical_slices"):
@@ -578,17 +579,26 @@ def name_page(lb: LinearBNames, entry: dict) -> tuple[str, str]:
 
     compared = entry.get("compared_forms") or []
     if compared:
-        c_rows = [
-            [
+        c_rows = []
+        for c in compared:
+            note_text = _clean_text(c.get("note") or "")
+            pr = c.get("project_reading")
+            if isinstance(pr, dict) and pr.get("reading"):
+                pr_meta = ", ".join(p for p in (pr.get("confidence"), pr.get("type")) if p)
+                pr_head = f"Project reading ({pr_meta}): {pr['reading']}" if pr_meta else f"Project reading: {pr['reading']}"
+                if pr.get("meaning"):
+                    pr_head += f"—{_clean_text(pr['meaning'])}"
+                if pr.get("source"):
+                    pr_head += f" ({_clean_text(pr['source'])})"
+                note_text = f"{note_text} {pr_head}".strip() if note_text else pr_head
+            c_rows.append([
                 esc(c.get("language") or ""),
                 esc(c.get("form") or ""),
                 esc(c.get("status") or ""),
                 esc(_clean_text(c.get("source") or "")),
                 esc(_clean_text(c.get("attribution") or "")),
-                esc(_clean_text(c.get("note") or "")),
-            ]
-            for c in compared
-        ]
+                esc(note_text),
+            ])
         body += ["## Compared forms", ""] + table(["Language", "Form", "Status", "Source", "Attribution", "Note"], c_rows) + [""]
 
     la = entry.get("la_counterpart")

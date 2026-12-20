@@ -45,8 +45,24 @@ updated: 2026-12-07T22:45:49Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_003|CH_003]] (profile human head (VIR = \*151)).
 
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | X 042-003\[ |
+| Words | A-MU\*\[ |
+| Gloss | kinsman (a-mu\*\[, ʿammu) |
+| Notes | Incised on the rim of the wheel before firing. 003 is doubtful and the group breaks off after it, so a man's name in ʿAmmu- is also possible. |
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_MU\|A-MU\*&#91;]] | `042-003` | Tier 1 (SPECULATIVE) | kinsman, paternal uncle |
+
 ## Source
 
-Del Freo 2017, 4-5; Younger Wayback (inv. 14.1029)
+Del Freo 2017, 4-5 (forthcoming study by J. G. Younger)
 
 <!-- END kaphtor:record -->

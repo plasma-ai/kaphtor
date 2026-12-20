@@ -52,7 +52,7 @@ updated: 2026-12-12T16:14:37Z
 | Family | Assessment |
 |---|---|
 | Luwian | sitta- 'spindle' (ACLT s.v.) |
-| Hurrian | šid- 'to curse' (Laroche GLH 234) |
+| Hurrian | šed- 'to curse' (Laroche GLH 221) |
 | Egyptian | sḏ.t 'fire; flame' (Wb 4, 375.12–377.7) |
 
 ## Attestations

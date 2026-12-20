@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # da-ta-ra-mo
@@ -43,7 +43,7 @@ Occupies the Hand 118 toponym slot after / (\]nu-ka , / da-ta-ra-mo) parallel to
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Linear A | DA-TA-RA | speculative | KN Dl(1a) 935.B, DAMOS 864; HT 6a.1–2, HT 88.6, GORILA I 13, 139. DMic I 158; Karnava 2016, 346 n. 5. Linear A onomasticon and lexicon s.v. DA-TA-RA | Karnava 2016, 346 n. 5; di Mino | Karnava (2016, 346 n. 5) pairs DA-TA-RA on HT 6a with Mycenaean toponym da-ta-ra-mo to support the value ra for AB 60. Hand 118 sets da-ta-ra-mo in the place-name slot after a slash on KN Dl(1a) 935.B (herder \]nu-ka under collector sa-qa-re-jo), whereas HT 6a and HT 88 (DA-TA-RE) record a personal name lacking -mo. |
+| Linear A | DA-TA-RA | speculative | KN Dl(1a) 935.B, DAMOS 864; HT 6a.1–2, HT 88.6, GORILA I 13, 139. DMic I 158; Karnava 2016, 346 n. 5. Linear A onomasticon and lexicon s.v. DA-TA-RA | Karnava 2016, 346 n. 5; di Mino | Karnava (2016, 346 n. 5) pairs DA-TA-RA on HT 6a with Mycenaean toponym da-ta-ra-mo to support the value ra for AB 60. Hand 118 sets da-ta-ra-mo in the place-name slot after a slash on KN Dl(1a) 935.B (herder \]nu-ka under collector sa-qa-re-jo), whereas HT 6a and HT 88 (DA-TA-RE) record a personal name lacking -mo. Project reading (SPECULATIVE, personal_name): Daṯar—Old (man's name) (di Mino, data/linear-a/onomasticon.json s.v. DA-TA-RA, data/lexicon.json s.v. DA-TA-RA) |
 | Linear B, Knossos | da-i-ta-ra-ro | weak | KN Dl(1a) 935.B, DAMOS 864; KN De 1231.B, DAMOS 1136; cf. KN De 1153.B, DAMOS 1059. DMic I 150, 158; Killen 2024, 943 | di Mino (corpus evaluation) | Hand 117 records flock keeper da-i-ta-ra-ro at ti-ri-to, sharing medial -ta-ra- yet adding -i- and ending in -ro instead of -mo. Unlike that herder, da-ta-ra-mo is a Cretan toponym (DMic I 158; Killen 2024, 943), and KN De 1153.B now reads da-to-ja-ro rather than da-ta-ja-ro. |
 | Linear B, Knossos | ma-so-mo / qa-mo / su-ri-mo / u-qa-mo | control | KN Dl(1a) 935.B, DAMOS 864; KN Dl(1a) 932.B, DAMOS 861; KN Mc 4454.B, DAMOS 1528. DMic I 158; Jiménez Delgado 2024, 445 | Jiménez Delgado 2024, 445 | Jiménez Delgado (2024, 445) places da-ta-ra-mo inside the Knossian Pre-Greek toponym series in -mo alongside ma-so-mo (also Hand 118 on KN Dl(1a) 932.B), ka-mo, qa-mo, su-ri-mo, and u-qa-mo. Its toponymic slot after a slash on Dl(1a) 935.B confirms that classification. |
 

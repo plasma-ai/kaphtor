@@ -12,7 +12,7 @@ confidence_score: 0.7
 reading: null
 attestations: ["HT133", "HT92", "HT86a", "HT99a", "HT21", "HT40", "ARKH3a", "KH104"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-19T17:53:38Z
 ---
 
 # GRA
@@ -40,7 +40,7 @@ updated: 2026-12-08T00:04:16Z
 
 ### Note
 
-A commodity logogram, grain: 60 standalone and 52 in compounds, on 47 tablets at 5 sites; Linear B uses it too. dagān 'grain': Heb. דָּגָן, Ug. dgn, Ph. dgn. In GRA+DA (HT 133) DA is the phonetic complement for the da- of dagān, and DA-KA on five HT Wa nodules writes daga(n). Four times it stands with A-DU, the Storm God, an agricultural and cultic setting. Rival: barley, HORD, with A 303 the wheat sign, an identification Schoep makes provisionally, following Palmer's barley for Linear B \*120 (Schoep 2002, 104–12, after Palmer 1992; Salgarella 2020, 219 n. 118). See DA-KU-NA.
+A commodity logogram, grain: 60 standalone and 52 in compounds, on 47 tablets at 5 sites; Linear B uses it too. dagān 'grain': Heb. דָּגָן, Ug. dgn, Ph. dgn. In GRA+DA (HT 133) the DA abbreviates DA-ME damʿu, the sanctuary's share (see GRA+DA). Four times GRA stands with A-DU, the Storm God, an agricultural and cultic setting. Rival: barley, HORD, with A 303 the wheat sign, an identification Schoep makes provisionally, following Palmer's barley for Linear B \*120 (Schoep 2002, 104–12, after Palmer 1992; Salgarella 2020, 219 n. 118). See DA-KU-NA.
 
 ### Cognates
 

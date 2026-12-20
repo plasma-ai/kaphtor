@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-17T17:41:36Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # pi-*82
@@ -31,7 +31,7 @@ updated: 2026-12-17T21:48:24Z
 | Standing | Probable |
 | Greek certainty | Hedged Greek |
 | Greek candidates | Πίσα, Πίο, Πίοά, Πίοα, Πίορα, Πίοσα, Πιτέα, Ποδύχος |
-| Consonantal skeleton | `p-\*82` |
+| Consonantal skeleton | `p-*82` |
 | Root or stratum | Pre-Greek / Aegean toponym pi-\*82 |
 | Strata | [[wiki/linear-b-names/guide/strata/py_an\|Pylos An personnel]], [[wiki/linear-b-names/guide/strata/py_cn\|Pylos Cn livestock]], [[wiki/linear-b-names/guide/strata/py_jn\|Pylos Jn bronzesmiths]] |
 | Undeciphered signs | \*82 ([[wiki/linear-b-names/guide/undeciphered_signs\|all undeciphered-sign names]]) |

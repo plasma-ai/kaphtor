@@ -18,13 +18,13 @@ updated: 2026-12-08T16:03:58Z
 
 Every number on this page is computed from the data files.
 
-88 single and combined signs stand as entries in the corpus without a lexicon entry. 62 records with no translation wait on one of them alone: every other token there is a numeral, a lexicon entry or a name with a reading.
+86 single and combined signs stand as entries in the corpus without a lexicon entry. 62 records with no translation wait on one of them alone: every other token there is a numeral, a lexicon entry or a name with a reading.
 
 ## By status
 
 | Status | Signs | Meaning |
 |---|---|---|
-| component read | 30 | a combined sign with a component the lexicon reads |
+| component read | 28 | a combined sign with a component the lexicon reads |
 | unread | 55 | nothing on file |
 | value on file | 3 | sign_values.json or a translation gives it a value; it has no lexicon entry |
 
@@ -72,7 +72,6 @@ Ordered by the records each one alone leaves unread, then by occurrences.
 | [[wiki/linear-a/words/W/WI\|WI]] | syllabogram | unread | 3 | 0 |  |  |
 | [[wiki/linear-a/words/star/star334\|\*334]] | sign | unread | 2 | 0 |  |  |
 | [[wiki/linear-a/words/J/JU\|JU]] | syllabogram | value on file | 2 | 0 |  | to/for (dedicatory preposition) or asseverative lū |
-| [[wiki/linear-a/words/O/OLE_plus_A\|OLE+A]] | ligature | component read | 2 | 0 |  | reads OLE |
 | [[wiki/linear-a/words/T/TWE\|TWE]] | syllabogram | unread | 2 | 0 |  |  |
 | [[wiki/linear-a/words/V/VIR_plus_q_I\|VIR+&#91;?&#93;-I]] | compound | component read | 2 | 0 |  | reads VIR, I |
 | [[wiki/linear-a/words/Z/ZO\|ZO]] | syllabogram | unread | 2 | 0 |  |  |
@@ -108,7 +107,6 @@ Ordered by the records each one alone leaves unread, then by occurrences.
 | [[wiki/linear-a/words/S/SI_plus_TA2_star304\|SI+TA2-\*304]] | compound | component read | 1 | 0 |  | reads SI, \*304 |
 | [[wiki/linear-a/words/T/TA2_CYP\|TA₂-CYP]] | compound | component read | 1 | 0 |  | reads CYP |
 | [[wiki/linear-a/words/T/TE_GRA_plus_F\|TE-GRA+F]] | compound | component read | 1 | 0 |  | reads TE, GRA |
-| [[wiki/linear-a/words/V/VIN_plus_SA\|VIN+SA]] | ligature | component read | 1 | 0 |  | reads VIN, SA |
 | [[wiki/linear-a/words/V/VIN_SU\|VIN-SU]] | compound | component read | 1 | 0 |  | reads VIN, SU |
 | [[wiki/linear-a/words/V/VIR_plus_q_star329\|VIR+&#91;?&#93;-\*329]] | compound | unread | 1 | 0 |  |  |
 | [[wiki/linear-a/words/Z/ZA\|ZA]] | syllabogram | unread | 1 | 0 |  |  |

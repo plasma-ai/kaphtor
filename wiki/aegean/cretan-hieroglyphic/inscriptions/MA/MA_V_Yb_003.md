@@ -46,6 +46,6 @@ updated: 2026-12-07T22:45:49Z
 
 ## Source
 
-Schoep 1995 (Kadmos 34, 63-77); Younger Wayback
+Schoep 1995, 'A New Cretan Hieroglyphic Inscription from Malia (MA/V Yb 03)', Kadmos 34, 63-77
 
 <!-- END kaphtor:record -->

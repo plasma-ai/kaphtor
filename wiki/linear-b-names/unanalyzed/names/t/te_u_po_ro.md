@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # te-u-po-ro
@@ -39,7 +39,7 @@ Place name (No Greek etymology).
 |---|---|---|---|---|---|
 | Linear B, Pylos | te-u-po-ro-no | held | PY An 830.8, DAMOS 4359, Hand 1; PTT3 43. DMic II 343; DMic Supl. 2020, 356 (citing PoN IV); Killen 2024, 1038 | Melena and Firth 2021; Aura Jorro | DAMOS 4359 prints te-u-po-ṛọ\[ over an erasure on PY An 830.8, and PTT3 (43) plus DMic Supl. 2020 (356) note that the damaged right edge does not exclude te-u-po-ro-no. Epigraphic truncation leaves stem length and inflection unresolved. |
 | Linear B, Pylos | e-sa-re-wi-ja / ro-ro-ni-ja | control | PY An 830.8, DAMOS 4359, Hand 1; PTT3 43. Doria, RAL 18 (1964), 514 via DMic II 343 n. 1; Killen 2024, 1038 | Doria, Aura Jorro, and Killen | On PY An 830.8, te-u-po-ṛọ\[ follows Further Province district e-sa-re-wi-ja and obscure ro-ro-ni-ja directly above \]no DA 50 (ke-ke-me-\]no). Doria (1964, 514) tentatively proposes a toponym, while Killen (2024, 1038) leaves the term obscure in a landholding header. |
-| Linear A | DU-PU₂-RE | control | PY An 830.8, DAMOS 4359. PK Za 8, PK Za 11, PK Za 15, HT Zb 160, GORILA IV and Linear A corpus | di Mino | Cretan ritual term DU-PU₂-RE corresponds only in its consonants, d-p-r to t-p-r, while diverging in vocalism (u-u-e vs. eu-o-o), administrative genre, and intactness against broken Pylian te-u-po-ṛọ\[. |
+| Linear A | DU-PU₂-RE | control | PY An 830.8, DAMOS 4359. PK Za 8, PK Za 11, PK Za 15, HT Zb 160, GORILA IV and Linear A corpus | di Mino | Cretan ritual term DU-PU₂-RE corresponds only in its consonants, d-p-r to t-p-r, while diverging in vocalism (u-u-e vs. eu-o-o), administrative genre, and intactness against broken Pylian te-u-po-ṛọ\[. Project reading (PROBABLE, ritual): dubur—sanctuary, inner sanctum (dubur) (di Mino, data/linear-a/lexicon.json s.v. DU-PU₂-RE) |
 
 ## Attestations (DAMOS)
 

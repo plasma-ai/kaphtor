@@ -61,6 +61,6 @@ updated: 2026-12-11T18:10:16Z
 
 ## Notes
 
-Face α of the solid-gold four-sided prism CHIC_306 from Malia (HM/Coll. G. 3325; CHIC 1996, 284–285), 052-050-054 &gt;&lt;. CHIC's drawing sets 054 above 050 and 052 below, so the face reads ma-ti\*-ne from the top. The other faces carry \[036\]-ja-\[076̣\], di-du-\[014̣\] (013 in the apparatus) and da\*-\[018\]-ti\*.
+Face α of the solid-gold four-sided prism CHIC_306 from Malia (HM/Coll. G. 3325; CHIC 1996, 284–285), 052-050-054 &gt;&lt;. CHIC's drawing sets 054 above 050 and 052 below, so the face reads ma-ti\*-ne from the top. The other faces carry pe\*-ja-zẹ\*, di-du-\[014̣\] (013 in the apparatus) and da\*-ka\*-ti\* daqqati 'ewe'.
 
 <!-- END kaphtor:record -->

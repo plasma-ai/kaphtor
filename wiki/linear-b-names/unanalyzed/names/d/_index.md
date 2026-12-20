@@ -3,7 +3,7 @@ name: wiki/linear-b-names/unanalyzed/names/d
 title: "D"
 desc: "Unanalyzed active intact Linear B names opening with the letter D."
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:41Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # D
@@ -11,8 +11,6 @@ updated: 2026-12-17T17:41:41Z
 [[wiki/linear-b-names/unanalyzed/names/_index|..]]
 
 [[wiki/linear-b-names/unanalyzed/names/d/da_i_ja_ke_re_u|da_i_ja_ke_re_u]]: Linear B male personal name at Pylos (Hedged Greek: δαί, αγρεός). Unanalyzed.
-
-[[wiki/linear-b-names/unanalyzed/names/d/da_i_ra|da_i_ra]]: Linear B male personal name at Knossos. Unanalyzed; No Greek etymology.
 
 [[wiki/linear-b-names/unanalyzed/names/d/da_i_ta_ra_ro|da_i_ta_ra_ro]]: Linear B male personal name at Knossos (Hedged Greek: δατ, ατατρορος). Unanalyzed.
 
@@ -41,8 +39,6 @@ updated: 2026-12-17T17:41:41Z
 [[wiki/linear-b-names/unanalyzed/names/d/da_mo_ke_re_we_i|da_mo_ke_re_we_i]]: Linear B personal name (Hedged Greek: Damokleiwēs (Δαμοκλῆς), Etewokleiwēs (Ἐτεοκλῆς)). Unanalyzed.
 
 [[wiki/linear-b-names/unanalyzed/names/d/da_na|da_na]]: Linear B male personal name at Knossos. Unanalyzed; No Greek etymology.
-
-[[wiki/linear-b-names/unanalyzed/names/d/da_na_jo|da_na_jo]]: Linear B male personal name at Knossos (Hedged Greek: Δαναός, Δανα). Unanalyzed.
 
 [[wiki/linear-b-names/unanalyzed/names/d/da_na_ko|da_na_ko]]: Linear B male personal name at Pylos. Unanalyzed; Footnote only.
 
@@ -239,8 +235,6 @@ updated: 2026-12-17T17:41:41Z
 [[wiki/linear-b-names/unanalyzed/names/d/du_qo_te_ja|du_qo_te_ja]]: Linear B female personal name at Thebes. Unanalyzed; No Greek etymology.
 
 [[wiki/linear-b-names/unanalyzed/names/d/du_re_u|du_re_u]]: Linear B male personal name at Pylos. Unanalyzed; Footnote only.
-
-[[wiki/linear-b-names/unanalyzed/names/d/du_ru_po|du_ru_po]]: Linear B male personal name at Knossos. Unanalyzed; Footnote only.
 
 [[wiki/linear-b-names/unanalyzed/names/d/du_ta_so|du_ta_so]]: Linear B male personal name at Knossos. Unanalyzed; No Greek etymology.
 

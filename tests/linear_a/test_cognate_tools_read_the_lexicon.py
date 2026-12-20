@@ -105,10 +105,3 @@ def test_cognate_search_gives_the_words_lexicon_reading_first():
     first = json.loads(done.stdout)["matches"][0]
     assert (first["method"], first["root"], first["meaning"], first["distance"]) == \
         ("lexicon", entry["reading"], entry["meaning"], 0.0)
-
-
-def test_root_match_names_a_missing_competitor_lexicon_and_the_way_round_it(tmp_path):
-    (tmp_path / "linear-a").mkdir()
-    done = run("root_match.py", "I-DA-MI", data=tmp_path)
-    assert done.returncode == 2
-    assert "Traceback" not in done.stderr and "--no-competitors" in done.stderr

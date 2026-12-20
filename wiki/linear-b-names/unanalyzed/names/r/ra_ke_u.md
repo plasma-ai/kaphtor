@@ -8,10 +8,10 @@ form: "ra-ke-u"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "footnote_only"
-substantive: false
+substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # ra-ke-u
@@ -35,6 +35,12 @@ Male personal name (Footnote only) · `𐀨𐀐𐀄`.
 | Greek candidates | Λάχος, Λάχων, Ρογετό, γίγει, γει, λαγχάνω, λαχεύς |
 | Consonantal skeleton | `r-k` |
 | Strata | [[wiki/linear-b-names/guide/strata/py_cn\|Pylos Cn livestock]] |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Kassite-period text, language not given | Ra-qu-ū | speculative | Clay 1912, 80 | di Mino | Raqû, a man. With Greek -eus it gives every sign. Rival: Greek \*Λαχεύς (Galiano). |
 
 ## Pylos prosopography (Nakassis 2013)
 

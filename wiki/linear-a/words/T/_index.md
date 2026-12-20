@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/T
 desc: "Words whose first sign begins with T."
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T05:01:03Z
+updated: 2026-12-25T19:12:12Z
 ---
 
 # wiki/linear-a/words/T
@@ -23,7 +23,7 @@ updated: 2026-12-08T05:01:03Z
 
 [[wiki/linear-a/words/T/TA_DI|TA_DI]]: dādī: my beloved, a name and name element. Lexicon, SPECULATIVE (tier 1).
 
-[[wiki/linear-a/words/T/TA_I|TA_I]]: Taḫe: Taḫe 'Man' (Hurrian personal name). Lexicon, CANDIDATE (tier 2).
+[[wiki/linear-a/words/T/TA_I|TA_I]]: Tai: Tai (Hurrian personal name). Lexicon, CANDIDATE (tier 2).
 
 [[wiki/linear-a/words/T/TA_I_NU_MA_PA|TA_I_NU_MA_PA]]: Tainumapa: She of Memphis: Egyptian woman's name Tꜣ-n.t-Mn-nfr. Lexicon, SPECULATIVE (tier 1).
 
@@ -123,7 +123,7 @@ updated: 2026-12-08T05:01:03Z
 
 [[wiki/linear-a/words/T/TI|TI]]: tiʾin: figs (logographic abbreviation of tiʾin). Lexicon, CANDIDATE (tier 2).
 
-[[wiki/linear-a/words/T/TI_DA_TA|TI_DA_TA]]: ṯidṯīta: sixth, the sixth section. Lexicon, CANDIDATE (tier 2).
+[[wiki/linear-a/words/T/TI_DA_TA|TI_DA_TA]]: tidatta: gift, giving (heading of what was given). Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/T/TI_DI_TE_QA_TI|TI_DI_TE_QA_TI]]: tidī teqaʿti: 'fix it, you have fastened it' (of the pin). Lexicon, SPECULATIVE (tier 1).
 
@@ -135,7 +135,7 @@ updated: 2026-12-08T05:01:03Z
 
 [[wiki/linear-a/words/T/TI_MA|TI_MA]]: Unread (role only): personal name; 1 occurrence(s).
 
-[[wiki/linear-a/words/T/TI_MA_RU_WI_TE|TI_MA_RU_WI_TE]]: Tīmar-luwwīt: Timar the Levite (f.), priestess (woman's name and title). Lexicon, SPECULATIVE (tier 1).
+[[wiki/linear-a/words/T/TI_MA_RU_WI_TE|TI_MA_RU_WI_TE]]: Tīmar-l(e)wīt: Tamar the Levite (f.) (woman's name and title). Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/T/TI_NI_TA|TI_NI_TA]]: Tinit: Tinit (goddess, = Phoenician Tanit). Lexicon, CONFIRMED (tier 4).
 

@@ -44,7 +44,7 @@ updated: 2026-12-16T17:26:10Z
 |---|---|
 | Hebrew | \*צַיָּד ṣayyād 'hunter' (HALOT 1021) |
 | Ugaritic | /ṣ-d/ 'to hunt', ṣd (I) 'hunt, game' (DULAT 767) |
-| Aramaic | ṣyd 'to hunt' (DNWSI 966) |
+| Aramaic | ṣyd 'hunt', a noun (KAI 261:5; DNWSI 966) |
 
 ## Attestations
 
@@ -54,6 +54,6 @@ updated: 2026-12-16T17:26:10Z
 
 ## Notes
 
-Face β of the four-sided red carnelian prism CHIC_296, 053-038-039 &gt;&lt; (AM 1889.998; CMS VI, •; CHIC 1996, 279). Face α has 028-007-018 &gt;&lt;, γ \[044\]-ta\* and δ da\*-su-du. CHIC marks the face &gt;&lt;, so di-ja-se\* reads as well.
+Face β of the four-sided red carnelian prism CHIC_296, 053-038-039 &gt;&lt; (AM 1889.998; CMS VI, •; CHIC 1996, 279). Face α has 028-007-018 &gt;&lt;, γ mu\*-ta\* and δ da\*-su-du. CHIC marks the face &gt;&lt;, so di-ja-se\* reads as well.
 
 <!-- END kaphtor:record -->

@@ -48,6 +48,12 @@ updated: 2026-12-07T22:45:49Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_051|CH_051]] (upright dagger / spearhead with tang and pommel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (lyre?).
 
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/PA_RU_RU\|PA\*-RU\*-RU\*]] | `051-092-092` | Tier 1 (SPECULATIVE) | cooking pot |
+
 ## Apparatus
 
 Dessin de 051 assez grossier; on pourrait aussi penser à 037.; Incisé après cuisson.

@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # ma-ri-ne-we
@@ -43,7 +43,7 @@ Male personal name (Footnote only) · `𐀔𐀪𐀚𐀸`.
 | Linear B, Thebes | ma-ri-ne-we-ja-i | candidate | KN Ga(1) 674.b, Gg(2) 713+994, DAMOS 611, 649; TH Of 25.1, Of 35.2, DAMOS 5424, 5434; cf. MY X 508.b (ma-ri-ne\[), DAMOS 5637. DMic I 426; Killen 2024, 986 | Chadwick, TT II 91, 93; Aura Jorro; Killen 2024 | Feminine possessive derivative in the dative plural receiving wool at Thebes, paired with ma-ri-ne\[ beside pu-ka-ta-ri-ja on MY X 508.b (misprinted X 503 in Killen 2024, 986). Attestation across Knossos, Thebes, and Mycenae strengthens the case for a shared cult figure or institutional title. |
 | Greek | \*Μαλλινεύς / μαλλός | speculative | KN Ga(1) 674.b, Gg(2) 713+994, DAMOS 611, 649. Palmer, Nestor 1-II-1979, 1338–1339 apud DMic I 425 n. 1; Beekes 2010, 899 s.v. μαλλός | Palmer apud DMic | Rival: \*Mallineus ‘God of Woolens’ from μαλλός ‘flock of wool’, aligned with the wool allocations at Thebes and cloth reference at Mycenae. The -ineus suffixation is irregular in Greek, and Beekes (2010, 899) tags μαλλός itself ‘PG?’. |
 | Greek | \*Μαλινεύς / Μαλινόη | speculative | KN Ga(1) 674.b, Gg(2) 713+994, DAMOS 611, 649. Pugliese Carratelli, PP 30 (1975), 245 apud DMic I 425 n. 1 | Pugliese Carratelli apud DMic | Rival: Greek \*Malineus compared with Μαλινόη. Matches the syllable sequence with r = /l/, but offers no independent contextual or morphological confirmation. |
-| Linear A | MA-RI | control | HT 128a, GORILA I 216–217 and Linear A corpus. KN Ga(1) 674.b, Gg(2) 713+994, DAMOS 611, 649; cf. KN Dl(1a) 947.B, 948.B (ma-ri), DAMOS 875, 876. DMic I 425–426 | di Mino (corpus evaluation) | Matches only the opening two signs, which independently recur as the Knossian place-name ma-ri on Dl(1a) 947.B and 948.B. Leaves the -ne-u suffix unexplained. |
+| Linear A | MA-RI | control | HT 128a, GORILA I 216–217 and Linear A corpus. KN Ga(1) 674.b, Gg(2) 713+994, DAMOS 611, 649; cf. KN Dl(1a) 947.B, 948.B (ma-ri), DAMOS 875, 876. DMic I 425–426 | di Mino (corpus evaluation) | Matches only the opening two signs, which independently recur as the Knossian place-name ma-ri on Dl(1a) 947.B and 948.B. Leaves the -ne-u suffix unexplained. Project reading (SPECULATIVE, toponym): Mari—Mari (place name; Linear B ma-ri) (di Mino, data/linear-a/onomasticon.json s.v. MA-RI, data/lexicon.json s.v. MA-RI) |
 
 ## Attestations (DAMOS)
 

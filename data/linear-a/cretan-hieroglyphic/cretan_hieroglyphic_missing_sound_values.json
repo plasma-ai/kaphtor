@@ -1,32 +1,32 @@
 {
   "schema": "cretan_hieroglyphic_missing_sound_values_v1",
   "title": "Cretan Hieroglyphic Missing Sound Values Map (vs. Complete Linear A Syllabary)",
-  "date": "2026-12-16",
+  "date": "",
   "policy": {
     "merge_into_linear_a": false,
     "promotion_allowed": false,
-    "notes": "Diagnostic coverage matrix comparing Linear A syllabic values against CH sign values, kept in step with cretan_hieroglyphic_sign_values.json: a row lists each CH sign whose value is that Linear A value, and under ch_rejected_historical each CH sign that has the value rejected. 39 of 52 values (4,282 of 4,612 Linear A tokens, 92.8%) have a CH sign holding them, 16 at CANDIDATE or PROBABLE and 23 at SPECULATIVE. Of the 13 values with no CH sign, 5 lie in the /e/ row (ze, qe, me, de, je), 3 in the /o/ row (o, to, po) and 3 in homorganic slots (ra2, bu, nwa), leaving 2 core 3-vowel open targets: wi and mu. Five CH values stand outside this 52-value map: 021 pu₂, 025 a₂, 061 ta₂, 068 *28b and 032 ṣu."
+    "notes": "Diagnostic coverage matrix comparing Linear A syllabic values against CH sign values, kept in step with cretan_hieroglyphic_sign_values.json: a row lists each CH sign whose value is that Linear A value, and under ch_rejected_historical each CH sign that has the value rejected. 42 of 52 values (4,217 of 4,612 Linear A tokens, 91.4%) have a CH sign holding them, 17 at CANDIDATE or PROBABLE and 25 at SPECULATIVE. Of the 10 values with no CH sign, 2 lie in the /e/ row (qe, de), 5 in the /o/ row (o, to, po, ro, ko) and 3 in homorganic slots (ra2, bu, nwa), leaving no core 3-vowel open target. Seven CH values stand outside this 52-value map: 021 pu₂, 071 ḥa, 061 ta₂, 032 ṣu, 078 ṣi, 017 ḫu and 036 pe."
   },
   "summary": {
     "total_linear_a_distinct_values": 52,
     "total_linear_a_syllabic_signs": 53,
     "total_linear_a_corpus_tokens": 4612,
-    "covered_expanded14_values": 16,
+    "covered_expanded14_values": 17,
     "coarse_merged_tu_du": 0,
-    "unverified_hypothesis_only_values": 23,
-    "missing_completely_values": 13,
-    "la_token_mass_covered_by_expanded14_strict_pct": 44.1,
-    "la_token_mass_covered_by_expanded14_coarse_pct": 44.1,
-    "la_token_mass_covered_incl_unverified_pct": 92.8,
-    "la_token_mass_completely_missing_pct": 7.2,
-    "covered_expanded14": 16,
+    "unverified_hypothesis_only_values": 25,
+    "missing_completely_values": 10,
+    "la_token_mass_covered_by_expanded14_strict_pct": 47.4,
+    "la_token_mass_covered_by_expanded14_coarse_pct": 47.4,
+    "la_token_mass_covered_incl_unverified_pct": 91.4,
+    "la_token_mass_completely_missing_pct": 8.6,
+    "covered_expanded14": 17,
     "coarse_only": 0,
-    "unverified_hypothesis_only": 23,
-    "missing_no_active_ch_sign": 13,
-    "covered_or_hypothesized_la_tokens": 4282,
+    "unverified_hypothesis_only": 25,
+    "missing_no_active_ch_sign": 10,
+    "covered_or_hypothesized_la_tokens": 4217,
     "total_la_tokens": 4612,
-    "covered_or_hypothesized_pct": 92.8,
-    "missing_pct": 7.2
+    "covered_or_hypothesized_pct": 91.4,
+    "missing_pct": 8.6
   },
   "values": [
     {
@@ -53,13 +53,17 @@
       "ch_coverage_status": "COVERED_EXPANDED14",
       "ch_expanded14": "CH_047",
       "ch_active_sign_values_json": [
-        "CH_047 (CANDIDATE)"
+        "CH_047 (CANDIDATE)",
+        "CH_018 (SPECULATIVE)",
+        "CH_059 (SPECULATIVE)"
       ],
       "ch_rejected_historical": [
         "CH_047 (REJECTED prior to 14-sign core)"
       ],
       "k1_sem_egy_unvalued_ch_candidates": [],
-      "k1_k5_leads_and_notes": []
+      "k1_k5_leads_and_notes": [
+        "Active hypotheses: CH_047 (CANDIDATE); CH_059 (SPECULATIVE), also CROOK as a logogram; and CH_018 (SPECULATIVE), the head with protruding tongue, also DOG as a logogram, kalbu: mu-pe-ka mupīq- 'provider' (four seals), da-ka-ti daqqati 'ewe' (CHIC_306)."
+      ]
     },
     {
       "sound_value": "si",
@@ -75,7 +79,7 @@
       "ch_rejected_historical": [],
       "k1_sem_egy_unvalued_ch_candidates": [],
       "k1_k5_leads_and_notes": [
-        "Active hypothesis: CH_011 (SPECULATIVE). CH_053, unassigned, keeps si as an alternate."
+        "Active hypothesis: CH_011 (SPECULATIVE). CH_053, read se, keeps si as an alternate."
       ],
       "ch_expanded14_historical": "CH_011"
     },
@@ -88,7 +92,8 @@
       "ch_coverage_status": "COVERED_EXPANDED14",
       "ch_expanded14": "CH_042",
       "ch_active_sign_values_json": [
-        "CH_042 (PROBABLE)"
+        "CH_042 (PROBABLE)",
+        "CH_022 (SPECULATIVE)"
       ],
       "ch_rejected_historical": [],
       "k1_sem_egy_unvalued_ch_candidates": [],
@@ -100,11 +105,9 @@
         "AB02"
       ],
       "linear_a_corpus_freq": 192,
-      "ch_coverage_status": "UNVERIFIED_HYPOTHESIS_ONLY",
+      "ch_coverage_status": "MISSING_NO_ACTIVE_CH_SIGN",
       "ch_expanded14": null,
-      "ch_active_sign_values_json": [
-        "CH_010 (SPECULATIVE)"
-      ],
+      "ch_active_sign_values_json": [],
       "ch_rejected_historical": [
         "CH_070 (REJECTED)"
       ],
@@ -112,7 +115,7 @@
         "CH_046 (bent leg/limb)"
       ],
       "k1_k5_leads_and_notes": [
-        "Active hypothesis: CH_010 (SPECULATIVE, formula-stripped M5 #1/21 missing p = 0.0020, Core-17 p = 0.0105, M3 #1/37 overall p = 0.0270; completes 10/10 word-type / 43/43 token back/low-vowel penult compliance before -031 -re; Davis's 070 = ro rejected on corpus, 070 active as SPECULATIVE na)."
+        "No active sign: CH_010 holds wi, with ro as its alternate value; Davis's 070 = ro rejected on corpus, 070 active as SPECULATIVE na."
       ]
     },
     {
@@ -125,7 +128,10 @@
       "ch_expanded14": null,
       "ch_active_sign_values_json": [
         "CH_008 (SPECULATIVE)",
-        "CH_009 (SPECULATIVE)"
+        "CH_009 (SPECULATIVE)",
+        "CH_068 (SPECULATIVE)",
+        "CH_067 (SPECULATIVE)",
+        "CH_079 (SPECULATIVE)"
       ],
       "ch_rejected_historical": [],
       "k1_sem_egy_unvalued_ch_candidates": [
@@ -136,7 +142,7 @@
         "CH_008 (hand)"
       ],
       "k1_k5_leads_and_notes": [
-        "Active hypotheses: Knossos-heavy CH_009 (SPECULATIVE, p = 0.001; zero reliable same-word collisions with 011 once italicized '« Quasi hieroglyphs » CMS' prism CHIC_225 is excluded), and Malia-concentrated initial hand-doublet CH_008 (SPECULATIVE, 8/10 Malia vs. Knossos 009, Fisher p = 0.018). CH_011 reads si and keeps i as an alternate."
+        "Active hypotheses: CH_009 (SPECULATIVE, p = 0.001; zero reliable same-word collisions with 011 once italicized '« Quasi hieroglyphs » CMS' prism CHIC_225 is excluded), also HAND, ʾid-, as a logogram, and CH_008 (SPECULATIVE), the open hand, which opens eight of its ten groups. The two are separate signs that share i. CH_068 (SPECULATIVE) also writes i, with SHOOT, ʾinbu, as its logogram, and CH_067 is a form of it. CH_011 reads si and keeps i as an alternate."
       ]
     },
     {
@@ -164,7 +170,10 @@
       "ch_coverage_status": "UNVERIFIED_HYPOTHESIS_ONLY",
       "ch_expanded14": null,
       "ch_active_sign_values_json": [
-        "CH_070 (SPECULATIVE)"
+        "CH_070 (SPECULATIVE)",
+        "CH_046 (SPECULATIVE)",
+        "CH_080 (SPECULATIVE)",
+        "CH_087 (SPECULATIVE)"
       ],
       "ch_rejected_historical": [
         "CH_062 (REJECTED)"
@@ -176,7 +185,7 @@
         "CH_068 (feather)"
       ],
       "k1_k5_leads_and_notes": [
-        "Active hypothesis: CH_070 (SPECULATIVE)."
+        "Active hypotheses: CH_070 (SPECULATIVE) and CH_046 (SPECULATIVE), the animal's hind leg, with LEG, našy-, as its logogram: na-mu naʿmu 'grace, well-being' on seven seals. CH_080 and CH_087 are forms of CH_046."
       ]
     },
     {
@@ -188,14 +197,15 @@
       "ch_coverage_status": "UNVERIFIED_HYPOTHESIS_ONLY",
       "ch_expanded14": null,
       "ch_active_sign_values_json": [
-        "CH_049 (SPECULATIVE)"
+        "CH_049 (SPECULATIVE)",
+        "CH_060 (SPECULATIVE)"
       ],
       "ch_rejected_historical": [
         "CH_034 (REJECTED)"
       ],
       "k1_sem_egy_unvalued_ch_candidates": [],
       "k1_k5_leads_and_notes": [
-        "Active hypothesis: CH_049 (SPECULATIVE)."
+        "Active hypotheses: CH_049 (SPECULATIVE) and CH_060 (SPECULATIVE), also MAST as a logogram."
       ],
       "ch_expanded14_historical": "CH_034"
     },
@@ -205,17 +215,17 @@
         "AB04"
       ],
       "linear_a_corpus_freq": 154,
-      "ch_coverage_status": "UNVERIFIED_HYPOTHESIS_ONLY",
-      "ch_expanded14": null,
+      "ch_coverage_status": "COVERED_EXPANDED14",
+      "ch_expanded14": "CH_025",
       "ch_active_sign_values_json": [
-        "CH_029 (SPECULATIVE)"
+        "CH_025 (PROBABLE)",
+        "CH_029 (SPECULATIVE)",
+        "CH_030 (SPECULATIVE)"
       ],
-      "ch_rejected_historical": [
-        "CH_025 (REJECTED)"
-      ],
+      "ch_rejected_historical": [],
       "k1_sem_egy_unvalued_ch_candidates": [],
       "k1_k5_leads_and_notes": [
-        "Active hypothesis: CH_029 (SPECULATIVE, blind C-grid p = 0.0475, AB 04). CH_025 ruled out for te by same-face/same-bar co-occurrence with CH_029 on CHIC_182 (pp. 216–217) and Petras PE_Hh_016 (42% initial vs. 53% final, L1 = 0.57)."
+        "025 has the shape of AB 04 TE. 029 writes te too, 030 being a form of it; 025 and 029 stand together on CHIC_182, CHIC_328 and PE Hh 016."
       ]
     },
     {
@@ -227,7 +237,8 @@
       "ch_coverage_status": "COVERED_EXPANDED14",
       "ch_expanded14": "CH_019",
       "ch_active_sign_values_json": [
-        "CH_019 (PROBABLE)"
+        "CH_019 (PROBABLE)",
+        "CH_045 (SPECULATIVE)"
       ],
       "ch_rejected_historical": [],
       "k1_sem_egy_unvalued_ch_candidates": [],
@@ -242,16 +253,15 @@
       "ch_coverage_status": "UNVERIFIED_HYPOTHESIS_ONLY",
       "ch_expanded14": null,
       "ch_active_sign_values_json": [
-        "CH_057 (SPECULATIVE)"
+        "CH_057 (SPECULATIVE)",
+        "CH_033 (SPECULATIVE)",
+        "CH_027 (SPECULATIVE)",
+        "CH_089 (SPECULATIVE)"
       ],
-      "ch_rejected_historical": [
-        "CH_027 (REJECTED)",
-        "CH_043 (REJECTED)",
-        "CH_009 (REJECTED)"
-      ],
+      "ch_rejected_historical": [],
       "k1_sem_egy_unvalued_ch_candidates": [],
       "k1_k5_leads_and_notes": [
-        "Active hypothesis: CH_057 (SPECULATIVE, clay LLO lock p = 0.014). Low-count graphic duplicates CH_027 (n = 3) and CH_043 (n = 6, L1 = 0.46) rejected; primary plates (#306, #112, PE_S_3_4_001) prove unvalued CH_036 and CH_057 were cut as distinct glyphs by the same hand."
+        "Active hypothesis: CH_057 (SPECULATIVE, clay LLO lock p = 0.014). CH_027 (SPECULATIVE, n = 3) also writes da, with BRANCH, *dālît, as its logogram; CH_043, read qa, keeps da as an alternate; primary plates (#306, #112, PE_S_3_4_001) prove CH_036, read pe, and CH_057 were cut as distinct glyphs by the same hand. CH_009, read i, keeps da as an alternate. CH_033 (SPECULATIVE) also writes da, with CIRCLE, *dawr-, as its logogram. CH_089 (SPECULATIVE, n = 2) writes da too, with KNIFE, Egyptian dm.t, as its logogram."
       ]
     },
     {
@@ -332,12 +342,15 @@
       "ch_coverage_status": "COVERED_EXPANDED14",
       "ch_expanded14": "CH_054",
       "ch_active_sign_values_json": [
-        "CH_054 (CANDIDATE)"
+        "CH_054 (CANDIDATE)",
+        "CH_065 (SPECULATIVE)",
+        "CH_055 (SPECULATIVE)"
       ],
       "ch_rejected_historical": [],
       "k1_sem_egy_unvalued_ch_candidates": [],
       "k1_k5_leads_and_notes": [
-        "Active hypothesis: CH_054 (CANDIDATE)."
+        "Active hypothesis: CH_054 (CANDIDATE).",
+        "CH_055 (SPECULATIVE), the pot with a sprig, *maṭṭaʿ- 'planting', in ]na-ma-da-du[ namaddu 'measuring vessel'."
       ]
     },
     {
@@ -387,7 +400,8 @@
       "ch_coverage_status": "UNVERIFIED_HYPOTHESIS_ONLY",
       "ch_expanded14": null,
       "ch_active_sign_values_json": [
-        "CH_072 (SPECULATIVE)"
+        "CH_072 (SPECULATIVE)",
+        "CH_051 (SPECULATIVE)"
       ],
       "ch_rejected_historical": [],
       "k1_sem_egy_unvalued_ch_candidates": [
@@ -397,7 +411,7 @@
         "CH_046 (limb-like outline)"
       ],
       "k1_k5_leads_and_notes": [
-        "Active hypothesis: CH_072 (SPECULATIVE)."
+        "Active hypotheses: CH_072 (SPECULATIVE) and CH_051 (SPECULATIVE), the dagger, also DAGGER as a logogram: sa-pa-na Ṣapān (CHIC_328), pa-ru-ru pārūr 'cooking pot' (CHIC_318)."
       ]
     },
     {
@@ -409,18 +423,15 @@
       "ch_coverage_status": "UNVERIFIED_HYPOTHESIS_ONLY",
       "ch_expanded14": null,
       "ch_active_sign_values_json": [
-        "CH_040 (SPECULATIVE)"
+        "CH_040 (SPECULATIVE)",
+        "CH_007 (SPECULATIVE)"
       ],
       "ch_rejected_historical": [
-        "CH_007 (REJECTED)"
+        "CH_007 (REJECTED before its present value)"
       ],
-      "k1_sem_egy_unvalued_ch_candidates": [
-        "CH_018 (canid or feline head with protruding tongue)",
-        "CH_071 (water)",
-        "CH_059 (crooked staff)"
-      ],
+      "k1_sem_egy_unvalued_ch_candidates": [],
       "k1_k5_leads_and_notes": [
-        "Active hypothesis: CH_040 (SPECULATIVE)."
+        "Active hypotheses: CH_040 (SPECULATIVE) and CH_007 (SPECULATIVE), also ELBOW as a logogram."
       ]
     },
     {
@@ -438,7 +449,7 @@
       "ch_rejected_historical": [],
       "k1_sem_egy_unvalued_ch_candidates": [],
       "k1_k5_leads_and_notes": [
-        "Covered in Expanded-14 by PROBABLE CH_077 (pomegranate = *178). Secondary SPECULATIVE CH_092 (lyre?), the sign the published chain to AB 26 starts from, shows no graphic descent from 077 on CHIC pp. 276–277 (#293–295; their one shared document, #294, is italicized on face γ1). Its rival ko meets 063 = ko on CHIC_052 and CHIC_065."
+        "Covered in 14-sign core by PROBABLE CH_077 (pomegranate = *178). Secondary SPECULATIVE CH_092 (lyre?), the sign the published chain to AB 26 starts from, shows no graphic descent from 077 on CHIC pp. 276–277 (#293–295; their one shared document, #294, is italicized on face γ1)."
       ]
     },
     {
@@ -512,7 +523,7 @@
       ],
       "k1_sem_egy_unvalued_ch_candidates": [],
       "k1_k5_leads_and_notes": [
-        "CH_053 holds se on a-se (Linear A A-SE) and ka-se (kāsu, counted 1 on CHIC_065 a), with si as its alternate."
+        "CH_053 holds se on a-se (Linear A A-SE) and ka-se (the Hurrian name Kase, counted 1 on CHIC_065 a), with si as its alternate."
       ]
     },
     {
@@ -525,6 +536,7 @@
       "ch_expanded14": null,
       "ch_active_sign_values_json": [
         "CH_012 (SPECULATIVE)",
+        "CH_015 (SPECULATIVE)",
         "CH_028 (SPECULATIVE)"
       ],
       "ch_rejected_historical": [
@@ -559,13 +571,15 @@
       "ch_coverage_status": "UNVERIFIED_HYPOTHESIS_ONLY",
       "ch_expanded14": null,
       "ch_active_sign_values_json": [
-        "CH_041 (SPECULATIVE)"
+        "CH_041 (SPECULATIVE)",
+        "CH_082 (SPECULATIVE)",
+        "CH_083 (SPECULATIVE)"
       ],
       "ch_rejected_historical": [],
       "k1_sem_egy_unvalued_ch_candidates": [],
       "k1_k5_leads_and_notes": [
-        "Active hypothesis: CH_041 (SPECULATIVE nu; alternate tu).",
-        "Data-blocked Core-3-Vowel watchlist lead: after splitting double-bar stiktogram CH_066 (||) on #059 aB (FMV 2021, 17–18), water sign CH_071 (n = 2 crisp clay tokens) scores 3/3 positive edges in M5 (+1.07, #2/52, p = 0.0325) and M3 (+0.88, #2/37, p = 0.0705) with type L1 = 0.26; held UNRESOLVED at n < 5."
+        "Active hypotheses: CH_041 (SPECULATIVE nu; alternate tu); CH_082 = CH_083 (SPECULATIVE nu, logogram LAMP).",
+        "Data-blocked Core-3-Vowel watchlist lead: after splitting double-bar stiktogram CH_066 (||) on #059 aB (FMV 2021, 17–18), CH_071 (n = 2 crisp clay tokens) scores 3/3 positive edges in M5 (+1.07, #2/52, p = 0.0325) and M3 (+0.88, #2/37, p = 0.0705) with type L1 = 0.26; CH_071 now holds ḥa."
       ]
     },
     {
@@ -600,17 +614,16 @@
       "ch_coverage_status": "COVERED_EXPANDED14",
       "ch_expanded14": "CH_034",
       "ch_active_sign_values_json": [
-        "CH_034 (CANDIDATE)"
+        "CH_034 (CANDIDATE)",
+        "CH_035 (SPECULATIVE)"
       ],
-      "ch_rejected_historical": [
-        "CH_035 (REJECTED)"
-      ],
+      "ch_rejected_historical": [],
       "k1_sem_egy_unvalued_ch_candidates": [
         "CH_050 (upright arrow / spear)",
         "CH_018 (canid or feline head with protruding tongue)"
       ],
       "k1_k5_leads_and_notes": [
-        "Active hypothesis: CH_034 (CANDIDATE, cross-media Clay p = 0.0414, Seal p = 0.0468). Low-count Malia clay duplicate CH_035 (n = 3, L1 = 1.46) rejected."
+        "Active hypotheses: CH_034 (CANDIDATE, cross-media Clay p = 0.0414, Seal p = 0.0468) and CH_035 (SPECULATIVE), the enclosure, with WALL, šūr, as its logogram: a-du-su adû-šu 'his work assignment' on CHIC_119."
       ]
     },
     {
@@ -658,15 +671,17 @@
         "AB74"
       ],
       "linear_a_corpus_freq": 47,
-      "ch_coverage_status": "MISSING_NO_ACTIVE_CH_SIGN",
+      "ch_coverage_status": "UNVERIFIED_HYPOTHESIS_ONLY",
       "ch_expanded14": null,
-      "ch_active_sign_values_json": [],
+      "ch_active_sign_values_json": [
+        "CH_076 (SPECULATIVE)"
+      ],
       "ch_rejected_historical": [
         "CH_045 (REJECTED)"
       ],
       "k1_sem_egy_unvalued_ch_candidates": [],
       "k1_k5_leads_and_notes": [
-        "3-vowel /e/-row gap: underspecified or merged with i-series under 3-vowel orthography (cf. Eblaite/Old Assyrian Ci=/Ci,Ce/)."
+        "Active hypothesis: CH_076 (SPECULATIVE), the block, ze'pu 'clay tag with a seal impression': ze-ra zeraʿ 'seed, offspring' (CHIC_312), ze-ra-re zeraʿ-ʾil 'Seed of El' (CHIC_304). Linear A ZE (AB 74) descends from 045, not 076."
       ]
     },
     {
@@ -698,14 +713,16 @@
       "ch_coverage_status": "UNVERIFIED_HYPOTHESIS_ONLY",
       "ch_expanded14": null,
       "ch_active_sign_values_json": [
-        "CH_006 (SPECULATIVE)"
+        "CH_006 (SPECULATIVE)",
+        "CH_043 (SPECULATIVE)",
+        "CH_048 (SPECULATIVE)"
       ],
       "ch_rejected_historical": [
         "CH_028 (REJECTED)"
       ],
       "k1_sem_egy_unvalued_ch_candidates": [],
       "k1_k5_leads_and_notes": [
-        "Active hypothesis: CH_006 (SPECULATIVE qa; alternate qe)."
+        "Active hypotheses: CH_006 (SPECULATIVE qa; alternate qe) and CH_043 (SPECULATIVE qa; alternate da)."
       ]
     },
     {
@@ -714,18 +731,19 @@
         "AB13"
       ],
       "linear_a_corpus_freq": 40,
-      "ch_coverage_status": "MISSING_NO_ACTIVE_CH_SIGN",
+      "ch_coverage_status": "UNVERIFIED_HYPOTHESIS_ONLY",
       "ch_expanded14": null,
-      "ch_active_sign_values_json": [],
+      "ch_active_sign_values_json": [
+        "CH_063 (SPECULATIVE)"
+      ],
       "ch_rejected_historical": [
         "CH_020 (REJECTED)"
       ],
       "k1_sem_egy_unvalued_ch_candidates": [
-        "CH_071 (water)",
         "CH_059 (crooked staff)"
       ],
       "k1_k5_leads_and_notes": [
-        "3-vowel /e/-row gap: underspecified or merged with i-series under 3-vowel orthography (cf. Eblaite/Old Assyrian Ci=/Ci,Ce/)."
+        "Active hypothesis: CH_063 (SPECULATIVE me): me*-re mārē 'lord' (CHIC_141), me*-ka-ta₂*-re migdal 'tower' (CHIC_052), a-me*-ta* ʾamita 'handmaid' (CHIC_112)."
       ]
     },
     {
@@ -845,14 +863,17 @@
         "AB40"
       ],
       "linear_a_corpus_freq": 23,
-      "ch_coverage_status": "MISSING_NO_ACTIVE_CH_SIGN",
+      "ch_coverage_status": "UNVERIFIED_HYPOTHESIS_ONLY",
       "ch_expanded14": null,
-      "ch_active_sign_values_json": [],
+      "ch_active_sign_values_json": [
+        "CH_010 (SPECULATIVE)"
+      ],
       "ch_rejected_historical": [],
       "k1_sem_egy_unvalued_ch_candidates": [],
       "k1_k5_leads_and_notes": [
-        "Core 3-vowel open target; prior pictorial candidate CH_040 (ship) is assigned to SPECULATIVE mi.",
-        "Data-blocked Core-3-Vowel watchlist lead: CH_076 (rectangular chest with angled top, n = 3 seal tokens; #306 beta underdotted) scores 3/3 positive edges in M5 (+1.59, #3/52, p = 0.0235; 100% Core-17) and M3 (+1.37, #3/37, p = 0.0260) with type L1 = 0.15; held UNRESOLVED at n < 5."
+        "Active hypothesis: CH_010 (SPECULATIVE wi; alternate ro).",
+        "Prior pictorial candidate CH_040 (ship) is assigned to SPECULATIVE mi.",
+        "CH_076, an earlier lead for wi, is read ze."
       ]
     },
     {
@@ -880,18 +901,21 @@
         "AB23"
       ],
       "linear_a_corpus_freq": 16,
-      "ch_coverage_status": "MISSING_NO_ACTIVE_CH_SIGN",
+      "ch_coverage_status": "UNVERIFIED_HYPOTHESIS_ONLY",
       "ch_expanded14": null,
-      "ch_active_sign_values_json": [],
+      "ch_active_sign_values_json": [
+        "CH_044 (SPECULATIVE)",
+        "CH_003 (SPECULATIVE)"
+      ],
       "ch_rejected_historical": [
         "CH_012 (REJECTED mu; superseded by SPECULATIVE u)"
       ],
       "k1_sem_egy_unvalued_ch_candidates": [
-        "CH_071 (water)",
         "CH_059 (crooked staff)"
       ],
       "k1_k5_leads_and_notes": [
-        "Core 3-vowel open target; unvalued candidates: CH_071 (water), CH_059 (crooked staff)."
+        "Active hypothesis: CH_044 (SPECULATIVE), in the seal formulas 044-049 mu-ta mutu 'man' and 044-005 mu-ṯ muṯu 'boy'.",
+        "CH_003 (SPECULATIVE), the man's head, mutu 'man', last in u-ta-nu-mu ʿŪtānum."
       ]
     },
     {
@@ -919,15 +943,15 @@
         "AB46"
       ],
       "linear_a_corpus_freq": 15,
-      "ch_coverage_status": "MISSING_NO_ACTIVE_CH_SIGN",
+      "ch_coverage_status": "UNVERIFIED_HYPOTHESIS_ONLY",
       "ch_expanded14": null,
-      "ch_active_sign_values_json": [],
-      "ch_rejected_historical": [
-        "CH_062 (REJECTED)"
+      "ch_active_sign_values_json": [
+        "CH_062 (SPECULATIVE)"
       ],
+      "ch_rejected_historical": [],
       "k1_sem_egy_unvalued_ch_candidates": [],
       "k1_k5_leads_and_notes": [
-        "3-vowel /e/-row gap: underspecified or merged with i-series under 3-vowel orthography (cf. Eblaite/Old Assyrian Ci=/Ci,Ce/)."
+        "Active hypothesis: CH_062 (SPECULATIVE je): je*-ra-da*-nu* yeradānu, the Jordan (PE Hh 016), je*-pi*-u* Yepīʿu (CHIC_303), je*-mi* yemm 'Sea' (CHIC_127, CHIC_171)."
       ]
     },
     {
@@ -936,17 +960,15 @@
         "AB70"
       ],
       "linear_a_corpus_freq": 14,
-      "ch_coverage_status": "UNVERIFIED_HYPOTHESIS_ONLY",
+      "ch_coverage_status": "MISSING_NO_ACTIVE_CH_SIGN",
       "ch_expanded14": null,
-      "ch_active_sign_values_json": [
-        "CH_063 (SPECULATIVE)"
-      ],
+      "ch_active_sign_values_json": [],
       "ch_rejected_historical": [
         "CH_002 (REJECTED)"
       ],
       "k1_sem_egy_unvalued_ch_candidates": [],
       "k1_k5_leads_and_notes": [
-        "Active hypothesis: CH_063 (SPECULATIVE, clean M5 #1/55 +0.16 p = 0.0050, Core-17 4/6, IMFS L1 = 0.09, 0 active CH collisions; unlocks CHIC_141 ko*-re ~ Linear A KU-RE; weakens under M3 ku-folding). Data-blocked CH_069 (n = 4) remains unpromoted."
+        "No sign: Cretan Hieroglyphic has no /o/ series."
       ]
     },
     {

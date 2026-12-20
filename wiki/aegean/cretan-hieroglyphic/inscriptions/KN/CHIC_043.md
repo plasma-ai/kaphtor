@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-10T22:11:12Z
+updated: 2026-12-21T15:12:00Z
 ---
 
 # CHIC_043—Archive document #043
@@ -55,17 +55,19 @@ updated: 2026-12-10T22:11:12Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: 007-010-006-023 \| 025-010 \| 024-050 &gt;? \| beta: 070-047-047 \| \*153 32 |
-| Words | \[007\]-RO\*-QA\*-RI\*, A₂\*-RO\*, NI\*-TI\*, NA\*-KA-KA, \*153 32 |
-| Gloss | Knossos grain-ration medallion: \[007\]-ro\*-qa\*-ri\* \| a₂\*-ro\* · ni\*-ti\* ‖ it was allotted (na\*-ka-ka, naḥaqq-) \| WHEAT (\*153 GRA) 32 |
-| Notes | Knossos medallion (HM 1269; CHIC 1996, 95): a1 \[007\]-ro\*-qa\*-ri\* &gt;?, a2 a₂\*-ro\* \| ni\*-ti\*, b na\*-ka-ka \*153 32, \*153 in italics, as doubtful. The Phaistos tablet CHIC_122 has ja-ka-ka \*153. |
+| Words | MI\*-WI\*-QA\*-RI\*, TE-WI\*, NI\*-TI\*, NA\*-KA-KA, \*153 32 |
+| Gloss | Load, consignment (mi\*-wi\*-qa\*-ri\*, miwqari) \| Tewi (te-wi\*, PN) · Niti (ni\*-ti\*, PN) ‖ it was allotted (na\*-ka-ka, naḥaqq-) \| WHEAT (\*153 GRA) 32 |
+| Notes | Knossos medallion (HM 1269; CHIC 1996, 95): a1 mi\*-wi\*-qa\*-ri\* &gt;?, a2 te-wi\* \| ni\*-ti\*, b na\*-ka-ka \*153 32, \*153 in italics, as doubtful. The Phaistos tablet CHIC_122 has ja-ka-ka \*153. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_RO\|A₂\*-RO\*]] | `025-010` | Tier 0 (UNASSIGNED) | unassigned group on face a2 of the Knossos medallion CHIC_043 |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/TE_WI\|TE-WI\*]] | `025-010` | Tier 1 (SPECULATIVE) | Tewi (personal name) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/MI_WI_QA_RI\|MI\*-WI\*-QA\*-RI\*]] | `007-010-006-023` | Tier 1 (SPECULATIVE) | load, consignment |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/NA_KA_KA\|NA\*-KA-KA]] | `070-047-047` | Tier 1 (SPECULATIVE) | it was allotted, we allot |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/NI_TI\|NI\*-TI\*]] | `024-050` | Tier 0 (UNASSIGNED) | unassigned group on face a2 of the Knossos medallion CHIC_043 |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/NI_TI\|NI\*-TI\*]] | `024-050` | Tier 1 (SPECULATIVE) | Niti, 'gift' (personal name) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/153\|\*153]] | `\*153` | Tier 1 (SPECULATIVE) | wheat |
 
 ## Source
 

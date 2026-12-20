@@ -45,7 +45,7 @@ Intact on the roundel pair HT Wc 3001–3002 (GORILA II 72); HT 93a .8 \]PA-SE-J
 | Language | Comparison |
 |---|---|
 | Nuzi | PAŠŠIJA, Pa-aš-ši-ia, two bearers, one the son of Pula-ḫali who also bears Pašši-tilla (Gelb, Purves, and MacRae 1943, 112); "Hypocoristic for Paššip-tilla" (ibid., 243) |
-| Hurrian | pašš- 'mander', Mitanni letter pa-aš-ši-en; paššithi 'messager' (Laroche 1980, 197–99); PN Paššitḫe, pa-aš-ši-it-ḫe 'messenger' (Karana; Monti 2017, 392) |
+| Hurrian | pašš- 'mander', Mitanni letter pa-aš-ši-en; paššithi 'messager' (Laroche 1980, 197–98); PN Paššitḫe, pa-aš-ši-it-ḫe 'messenger' (Karana; Monti 2017, 392) |
 
 ## Attestations
 

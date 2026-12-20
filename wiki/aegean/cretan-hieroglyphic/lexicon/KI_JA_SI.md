@@ -29,7 +29,7 @@ updated: 2026-12-12T16:14:37Z
 |---|---|
 | Headword | KI-JA-SI\* |
 | CH sequence | `016-038-011` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_016\|CH_016]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_038\|CH_038]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_011\|CH_011]]) |
-| Sign-value basis | 016=ki CANDIDATE; 038=ja PROBABLE; 011=si SPECULATIVE (alt: i) |
+| Sign-value basis | 016=ki CANDIDATE; 038=ja PROBABLE; 011=si SPECULATIVE |
 | Proposed reading | Qiyaš |
 | Meaning | Qiyaš, 'gift' (personal name) |
 | Root | q-y-š |
@@ -50,7 +50,7 @@ updated: 2026-12-12T16:14:37Z
 
 | Family | Assessment |
 |---|---|
-| Hurrian | Kiyashe, DN and name element (Laroche GLH 73) |
+| Hurrian | Kiyashe, DN and name element (Laroche GLH 147) |
 
 ## Attestations
 
@@ -60,6 +60,6 @@ updated: 2026-12-12T16:14:37Z
 
 ## Notes
 
-Impression of a three-sided seal on two boulettes from Malia Quartier Mu, HM 1054 and 1055 (CHIC 1996, 199), 011-038-016 &gt;&lt;, read from 016 against CHIC's print, as ke\*-ta₂\*-na\* is. KI writes the q of the root and JA the glide of Qiyaš, the full form of Hebrew Qîš. Rival: Kiyashe, a Hurrian divine name and name element (Laroche GLH 73), which fits the three signs vowel for vowel.
+Impression of a three-sided seal on two boulettes from Malia Quartier Mu, HM 1054 and 1055 (CHIC 1996, 199), 011-038-016 &gt;&lt;, read from 016 against CHIC's print, as ke\*-ta₂\*-na\* is. KI writes the q of the root and JA the glide of Qiyaš, the full form of Hebrew Qîš. Rival: Kiyashe, a Hurrian divine name and name element (Laroche GLH 147), which fits the three signs vowel for vowel.
 
 <!-- END kaphtor:record -->

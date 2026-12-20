@@ -55,15 +55,15 @@ updated: 2026-12-11T18:10:16Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: 054-010 &gt;&lt; |
-| Words | MA-RO\* |
-| Gloss | Maruʾ (ma-ro\*, a personal name, 'Fattened') |
-| Notes | Impressions of a four-sided seal on clay hanging nodules from Hagia Triada (HM 556, 599, 600; CMS II, 6, •; CHIC 1996, 203). Linear A MA-RU is a man's name on HT 117a. |
+| Words | MA-WI\* |
+| Gloss | water (ma-wi\*, māwī) |
+| Notes | Impressions of a four-sided seal on clay hanging nodules from Hagia Triada (HM 556, 599, 600; CMS II, 6, •; CHIC 1996, 203). The Kythera prism CHIC_267 has the plural ma-wi\*-ma mawima 'waters'. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/MA_RO\|MA-RO\*]] | `054-010` | Tier 1 (SPECULATIVE) | Maruʾ, 'Fattened' (personal name) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/MA_WI\|MA-WI\*]] | `054-010` | Tier 1 (SPECULATIVE) | water |
 
 ## Source
 

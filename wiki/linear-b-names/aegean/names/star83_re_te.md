@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:36Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # *83-re-te
@@ -31,7 +31,7 @@ updated: 2026-12-17T17:41:36Z
 | Standing | Candidate |
 | Greek certainty | Footnote only |
 | Greek candidates | nwe-re-te, ko-re-te |
-| Consonantal skeleton | `\*83-r-t` |
+| Consonantal skeleton | `*83-r-t` |
 | Root or stratum | Pre-Greek / Aegean stem \*83-re-te (cf. \]-\*83-re-to) |
 | Undeciphered signs | \*83 ([[wiki/linear-b-names/guide/undeciphered_signs\|all undeciphered-sign names]]) |
 

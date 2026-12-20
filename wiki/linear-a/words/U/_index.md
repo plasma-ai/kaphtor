@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/U
 desc: "Words whose first sign begins with U."
 created: 2026-10-24T16:17:50Z
-updated: 2026-11-20T14:16:45Z
+updated: 2026-12-23T04:19:26Z
 ---
 
 # wiki/linear-a/words/U
@@ -43,7 +43,7 @@ updated: 2026-11-20T14:16:45Z
 
 [[wiki/linear-a/words/U/U_QE_TI|U_QE_TI]]: wōqedt: the burning one (f.); name or epithet. Lexicon, SPECULATIVE (tier 1).
 
-[[wiki/linear-a/words/U/U_RE_WI|U_RE_WI]]: ʾūr-lēwī: light of the Levite (compound PN). Lexicon, CANDIDATE (tier 2).
+[[wiki/linear-a/words/U/U_RE_WI|U_RE_WI]]: u-lēwī: and Levi (personal name). Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/U/U_SU|U_SU]]: ʾUšu: man of Ušu (mainland Tyre)—origin-labeled worker. Lexicon, CANDIDATE (tier 2).
 
@@ -63,7 +63,7 @@ updated: 2026-11-20T14:16:45Z
 
 [[wiki/linear-a/words/U/U_TI_NU_broken_start|U_TI_NU_broken_start]]: Unread (edge overlap): no role; 1 occurrence(s).
 
-[[wiki/linear-a/words/U/U_star325_ZA|U_star325_ZA]]: ʾubūs(a): the stall, storehouse. Lexicon, CANDIDATE (tier 2).
+[[wiki/linear-a/words/U/U_star325_ZA|U_star325_ZA]]: Ḥuduṯ: personal name, 'New Moon'; a spelling of U-DE-ZA Ḥudeṯ. Lexicon, CANDIDATE (tier 2).
 
 [[wiki/linear-a/words/U/U_star34_SI|U_star34_SI]]: u-qīš: and the gift (heading over oil and grain amounts). Lexicon, SPECULATIVE (tier 1).
 

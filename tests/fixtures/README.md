@@ -7,5 +7,5 @@
 
 Both are the deposited files, byte for byte (A16: "gold v3 stays as built and hashed"). Their field names, notes and
 `provenance` (generator paths, input hashes, git head) are those of the build that produced them and are never
-edited here; `root_match.py` stamps every report with the gold set's sha256. `root_match_phase0.py gold-v3` and
-`baseline-v3` would rewrite them: never run those commands in this repository.
+edited here; `shoresh_v2.py` enforces a fail-closed union gold guard against `root_match_gold.v3.json` before loading
+SQLite. `root_match_phase0.py gold-v3` and `baseline-v3` would rewrite them: never run those commands in this repository.

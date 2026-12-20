@@ -29,7 +29,7 @@ updated: 2026-12-13T14:34:21Z
 |---|---|
 | Headword | DU-Ṯ |
 | CH sequence | `056-005` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_056\|CH_056]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_005\|CH_005]]) |
-| Sign-value basis | 056=du CANDIDATE; 005=ṯ CANDIDATE (alt: z) |
+| Sign-value basis | 056=du CANDIDATE; 005=ṯ CANDIDATE |
 | Proposed reading | dūṯ / \*du-ṯ |
 | Meaning | threshing, threshed grain |
 | Root | d-ṯ |

@@ -32,5 +32,6 @@ updated: 2026-10-22T18:14:10Z
 | `first_proposed_by` | on an entry of any tier whose reading an earlier scholar published first: `scholar`, `work`, `year` and `sections`, as the note cites them. It credits the proposer and stakes nothing: unlike `outside_scholar`, it is no part of a tier's test |
 | `alternative_readings`, `related_forms`, `corpus_forms`, `root_meaning`, `phonological_notes`, `cross_references`, `sigla_contested` and `sigla_note` | present on a few entries |
 
-Inscription ids match `translations.json` and the corpus, except `LMP-Spell33`, the Keftiu spell of the London
-Medical Papyrus (BM 10059), which the Linear A corpus does not hold. REJECTED readings are not shipped.
+Inscription ids match `translations.json` and the corpus, except external comparanda the Linear A corpus does not
+hold (`LMP-Spell33` and `LMP 7,4 (Egyptian)` from the London Medical Papyrus BM 10059, and Linear B `KN C 914`).
+REJECTED readings are not shipped.

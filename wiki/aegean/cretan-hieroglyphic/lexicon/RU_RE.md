@@ -62,6 +62,6 @@ updated: 2026-12-16T17:26:10Z
 
 ## Notes
 
-Two Knossos clay bars, each time after X and counted 1: on face b of the four-sided bar CHIC_065, X ru\*-re 1, written leftward and perhaps over an erasure, before oil and a calf (HM 1294+1300; CHIC 1996, 119); and on face c of CHIC_067, \]\*152 1 X ru\*-re 1 (HM 1299; CHIC 1996, 121). On CHIC_065 it is one of three groups after X counted 1, with ka-se\* 'cup' and pa\*-ta\*-\[071\]-ti\*-ṯ-ko\*. The same two signs close 036-092-031, a group on ten seals that on seven prisms stands beside ja-ro\*-re. Rival: with 092 = ko, the alternative value on record, the group reads ko-re.
+Two Knossos clay bars, each time after X and counted 1: on face b of the four-sided bar CHIC_065, X ru\*-re 1, written leftward and perhaps over an erasure, before oil and a calf (HM 1294+1300; CHIC 1996, 119); and on face c of CHIC_067, \]\*152 1 X ru\*-re 1 (HM 1299; CHIC 1996, 121). On CHIC_065 it is the third of three names counted 1, after Ptaḥ Tiṯam (pa\*-ta\*-ḥa\*-ti\*-ṯ-me\*) and Kase (ka-se\*). The same two signs close 036-092-031, a group on ten seals that on seven prisms stands beside ja-wi\*-re.
 
 <!-- END kaphtor:record -->

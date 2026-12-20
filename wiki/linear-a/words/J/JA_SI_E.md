@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-a/words/J/JA_SI_E
 title: "JA-SI-E"
-desc: "yašīʿ-ē: O Salvation—vocative/petitionary extension of yašīʿ. Lexicon, CANDIDATE (tier 2)."
+desc: "yašīʿ-ē: my Saviour. Lexicon, CANDIDATE (tier 2)."
 tags: ["linear-a", "word", "tier-2", "hapax", "noun", "ritual", "votive"]
 kind: "word"
 form: "JA-SI-E"
@@ -32,7 +32,7 @@ updated: 2026-10-24T16:17:50Z
 | Field | Value |
 |---|---|
 | Reading | yašīʿ-ē |
-| Meaning | O Salvation—vocative/petitionary extension of yašīʿ |
+| Meaning | my Saviour |
 | Root | y-š-ʿ |
 | Proto-Semitic | \*yṯʿ (#3332) |
 | Language layer | Semitic |
@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-KE Zb 4, a lamp from Kea: a one-word dedication. √y-š-ʿ 'save', as in JA-SI ('Salvation', KN Zb 4) and PE Zc 4 ('he saves'): one root at three sites. Š is written S and the final ʿ is unwritten. The vocative JA- is JA-DI-KI-TU's (IO Za 2). Amorite ia-še-ia carries the hypocoristic -iya on the same stem (GlOS 2, 379). Weak point: the -E extension, vocative or petitionary, against bare JA-SI. One attestation.
+KE Zb 4, a lamp from Kea: a dot, then this one word, whole. yašīʿ, the word of JA-SI, with the suffix 'my', as in A-TA-NA-JE 'my Giver' and PU₂-RE-JA 'my Creatress'; compare the name element yaṯiʿ 'helpful, saviour' at Alalakh and on the Euphrates (GlOS 2, 379), with the older ṯ (see JA-SI). The ʿ, unwritten, parts SI from E, as in RO-E rōʿē. On a lamp, compare 'YHWH is my light and my salvation', ʾôrî wᵉ-yišʿî (Ps 27:1). Weak point: 'my' is usually written -I or -JA; -JE in A-TA-NA-JE is nearest to -E. Rival: a personal name in -ay(a), as Amorite ia-še-ia (GlOS 2, 379) and Hebrew Yišʿî, a short form of Isaiah (HALOT 449), beside JA-SA-JA; 'my salvation', Hebrew yišʿî, which has no vowel after the š. One attestation.
 
 ### Cognates
 
@@ -49,7 +49,7 @@ see JA-SI
 
 ### Source
 
-di Mino; GlOS 2
+di Mino; GlOS 2; HALOT
 
 ## Attestations
 
@@ -61,6 +61,6 @@ di Mino; GlOS 2
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/KE/KEZb/KEZb4\|KEZb4]] | yašīʿē | O Salvation (√y-š-ʿ, vocative -ē) | CANDIDATE |
+| [[wiki/linear-a/inscriptions/KE/KEZb/KEZb4\|KEZb4]] | yašīʿ-ē | my Saviour (√y-š-ʿ, with 'my') | CANDIDATE |
 
 <!-- END kaphtor:record -->

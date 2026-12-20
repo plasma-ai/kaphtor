@@ -103,6 +103,7 @@ Davis takes the s-series for Minoan /s/ or /ʃ/, pronounced \[ʃ\] (2026b, 153, 
 | [[wiki/linear-a/words/S/SE_SA_PA3\|SE-SA-PA₃]] | Zizapa | SPECULATIVE |
 | [[wiki/linear-a/words/T/TA_SA_ZA\|TA-SA-ZA]] | taḫsaz | SPECULATIVE |
 | [[wiki/linear-a/words/T/TU_RU_SA\|TU-RU-SA]] | Tursa | SPECULATIVE |
+| [[wiki/linear-a/words/V/VIN_plus_SA\|VIN+SA]] | šakār | SPECULATIVE |
 | [[wiki/linear-a/words/W/WI_SA\|WI-SA]] | Wisa | SPECULATIVE |
 | [[wiki/linear-a/words/W/WI_SA_SA_NE\|WI-SA-SA-NE]] | Wiššān | SPECULATIVE |
 

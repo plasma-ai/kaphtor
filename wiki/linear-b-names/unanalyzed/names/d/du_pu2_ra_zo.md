@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:41Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # du-pu2-ra-zo
@@ -42,7 +42,7 @@ Male personal name (Footnote only) · `𐀉𐁆𐀨𐀿`.
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Linear B, Cretan onomastics | da-pu₂-ra-zo | candidate | EL Z 1.2, DAMOS 5677. KN Da 1173 and V 479.1, DAMOS 1079, 443. Killen 2024, 943, 949. Davis 2026b, 161–163, table 3.60 no. 1, nn. 624–625 | Lejeune apud Judson (2020, 58–59), Davis on vowel reduction | KN Da 1173 du-pu₂-ra-zo, pa-i-to OVIS:m 200 and V 479.1 du-pu₂-ra-zo 1. On the Eleusis jar da-pu₂-ra-zo, wa. Davis takes a for unstressed u reduced before a labial. |
-| Linear A | DU-PU₂-RE | candidate | PK Za 15, HT Zb 160. GORILA IV 41. Judson 2020, The Mystery of the Mycenaean ‘Labyrinth’, 58–59. Davis 2026b, 108 n. 417, 161–163, table 3.60 | Valério and Judson on the stem, di Mino on dubur | PK Za 15 JA-DI-KI-TE-TE-DU-PU₂-RE, HT Zb 160 PA-TA-DA-DU-PU₂-RE\[. Read dubur ‘sanctuary’ (Semitic d-b-r). The comparison with du-pu₂-ra-zo ends at du-pu₂-r-. |
+| Linear A | DU-PU₂-RE | candidate | PK Za 15, HT Zb 160. GORILA IV 41. Judson 2020, The Mystery of the Mycenaean ‘Labyrinth’, 58–59. Davis 2026b, 108 n. 417, 161–163, table 3.60 | Valério and Judson on the stem, di Mino on dubur | PK Za 15 JA-DI-KI-TE-TE-DU-PU₂-RE, HT Zb 160 PA-TA-DA-DU-PU₂-RE\[. Read dubur ‘sanctuary’ (Semitic d-b-r). The comparison with du-pu₂-ra-zo ends at du-pu₂-r-. Project reading (PROBABLE, ritual): dubur—sanctuary, inner sanctum (dubur) (di Mino, data/linear-a/lexicon.json s.v. DU-PU₂-RE) |
 | Linear A | JA-DI-KI-TE-TE-\*307-PU₂-RE | control | PK Za 8, local corpus. Compare PK Za 11, GORILA IV 34, and PK Za 15 | di Mino, sign and restoration control | PK Za 8 \*307 in the place of DU on PK Za 15. At PK Za 11 two signs are lost before RE. |
 | Mycenaean Greek context | da-pu₂-ri-to-jo | held | KN Gg 702.2, DAMOS 639. Valério 2017, Labyrinthos §1 n. 2. Judson 2020, 58–59 | Valério’s revised account and Judson’s assessment | KN Gg 702.2 da-pu₂-ri-to-jo po-ti-ni-ja, a honey offering. Valério withdrew the argument for ‘palace’ from ‘kingship’. The man’s name ends in -ra-zo. |
 | Semitic, Egyptian group writing | d-bi₄-r | weak | GlOS 1, 140 s.v. dabīr, \|d-b-r\| (1), after Hoch, SWET 376 no. 561. Judson 2020, 58 n. 5 | Hoch apud GlOS, comparison by di Mino | Egyptian group writing for dabīr ‘naos, inner sanctuary’, Semitic d-b-r. No sanctuary in either Knossian account. Judson questions the Hebrew comparison for the labyrinth. |

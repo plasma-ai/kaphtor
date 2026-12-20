@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-17T17:41:39Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # *56-ko-we-i-jo
@@ -30,7 +30,7 @@ updated: 2026-12-17T21:48:24Z
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
 | Standing | Probable |
 | Greek certainty | No Greek etymology |
-| Consonantal skeleton | `\*56-k-w-y` |
+| Consonantal skeleton | `*56-k-w-y` |
 | Root or stratum | Pre-Greek / Minoan toponym \*56-ko-we + Greek -i-jo |
 | Undeciphered signs | \*56 ([[wiki/linear-b-names/guide/undeciphered_signs\|all undeciphered-sign names]]) |
 

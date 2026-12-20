@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-KH 6, a Khania cyperus distribution tablet: a personal name or epithet. √ʾ-w-r 'to shine, be light', Heb. ʾōr &lt; \*ʾawr 'light', with feminine -ēt. Rival: -t also forms abstracts and unit nouns (Fischer 2002, §64), so ʾawrēt is 'light' itself, and the feminine rests on the name slot alone. Second rival: the Ugarit name ủrt, ú-ri-te, classed Hurrian (DULAT 107) or set beside Akk. uritannu, a textile term (Watson 1996b, 97), with u- where the sign is AU. See U-RE-WI.
+KH 6, a Khania cyperus distribution tablet: a personal name or epithet. √ʾ-w-r 'to shine, be light', Heb. ʾōr &lt; \*ʾawr 'light', with feminine -ēt. Rival: -t also forms abstracts and unit nouns (Fischer 2002, §64), so ʾawrēt is 'light' itself, and the feminine rests on the name slot alone. Second rival: the Ugarit name ủrt, ú-ri-te, classed Hurrian (DULAT 107) or set beside Akk. uritannu, a textile term (Watson 1996b, 97), with u- where the sign is AU.
 
 ### Cognates
 

@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # pi-*19-te
@@ -30,7 +30,7 @@ Place name (No Greek etymology).
 | Language layer | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] |
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
-| Consonantal skeleton | `p-\*19-t` |
+| Consonantal skeleton | `p-*19-t` |
 | Strata | [[wiki/linear-b-names/guide/strata/py_an\|Pylos An personnel]] |
 | Undeciphered signs | \*19 ([[wiki/linear-b-names/guide/undeciphered_signs\|all undeciphered-sign names]]) |
 

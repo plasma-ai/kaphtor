@@ -63,6 +63,6 @@ updated: 2026-12-10T16:50:26Z
 
 ## Notes
 
-Face α of the carnelian prism CHIC_298, after X (CHIC 1996, 279); the other faces read X na\*-ta₂\*-sa-\[045\]-na\*, X ja-ro\*-re, and \[044\]-ṯ \| \[044\]-ta\*. Linear A DU-NE-MI (HT 127a) is the same name.
+Face α of the carnelian prism CHIC_298, after X (CHIC 1996, 279); the other faces read X na\*-ta₂\*-sa-sa\*-na\*, X ja-wi\*-re, and mu\*-ṯ \| mu\*-ta\*. Linear A DU-NE-MI (HT 127a) is the same name.
 
 <!-- END kaphtor:record -->

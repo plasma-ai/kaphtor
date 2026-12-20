@@ -57,16 +57,16 @@ updated: 2026-12-12T16:14:37Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: sigillum_H sigillum_H sigillum_non_H sigillum_non_H \| beta: X 042-041-011 \| gamma: X 092-067-032 \| delta: X 057-025-034\[ |
-| Words | RU\*-TU\*, A-NU\*-SI\*, RU\*-\[067\]-ṢU\*, DA\*-A₂\*-SU\[ |
-| Gloss | α: Rūtu (ru\*-tu\*, PN), sealed twice, beside a non-hieroglyphic seal, twice \| β: X ʾAnūš (a-nu\*-si\*, PN) \| γ: X ru\*-\[067\]-ṣu\* \| δ: X da\*-a₂\*-su\[ |
-| Notes | Knossos clay nodule (HM 172; CHIC 1996, 83), sealed twice with the hieroglyphic seal #123, ru\*-tu\* Rūtu, and twice with a non-hieroglyphic seal. β has a second name, ʾAnūš; γ holds the unvalued 067 between ru\* and ṣu\*, and δ breaks off after su. |
+| Words | RU\*-TU\*, A-NU\*-SI\*, RU\*-I\*-ṢU\*, DA\*-TE-SU\[ |
+| Gloss | α: Rūtu (ru\*-tu\*, PN), sealed twice, beside a non-hieroglyphic seal, twice \| β: X ʾAnūš (a-nu\*-si\*, PN) \| γ: X Ruḥiṣ (ru\*-i\*-ṣu\*, PN) \| δ: X da\*-te-su\[ |
+| Notes | Knossos clay nodule (HM 172; CHIC 1996, 83), sealed twice with the hieroglyphic seal #123, ru\*-tu\* Rūtu, and twice with a non-hieroglyphic seal. β has a second name, ʾAnūš; γ a third, Ruḥiṣ 'Help', and δ breaks off after su. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/A_NU_SI\|A-NU\*-SI\*]] | `042-041-011` | Tier 1 (SPECULATIVE) | ʾAnūš, 'man' (personal name) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/RU_067_U\|RU\*-&#91;067&#93;-ṢU\*]] | `092-067-032` | Tier 0 (UNASSIGNED) | unassigned group on face γ of the Knossos nodule CHIC_027 |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/RU_I_U\|RU\*-I\*-ṢU\*]] | `092-067-032` | Tier 1 (SPECULATIVE) | Ruḥiṣ, 'Help' (personal name) |
 
 ## Apparatus
 

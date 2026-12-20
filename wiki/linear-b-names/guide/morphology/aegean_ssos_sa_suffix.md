@@ -35,7 +35,7 @@ Toponyms and names bearing the Aegean -so / -sa (-ssos / -ssa) suffix. (35 activ
 | [[wiki/linear-b-names/anatolian/names/mo_qo_so\|mo-qo-so]] | Mokʷsos (Greek Mopsos; Hittite Mukšuš; Hieroglyphic Luwian Muksas; Phoenician MPŠ) | [[wiki/linear-b-names/anatolian/_index\|Anatolian]] | KN | Unhedged Greek |
 | [[wiki/linear-b-names/aegean/names/pa_ja_so\|pa-ja-so]] | Knossian Pre-Greek -σσος shepherd name sharing pa-ja- with pa-ja-ro and Linear A PA-JA / PA-JA-RE | [[wiki/linear-b-names/aegean/_index\|Aegean]] | KN | Footnote only |
 | [[wiki/linear-b-names/unanalyzed/names/p/pu_da_so\|pu-da-so]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | KN | Footnote only |
-| [[wiki/linear-b-names/unanalyzed/names/p/pu_nu_so\|pu-nu-so]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | KN | No Greek etymology |
+| [[wiki/linear-b-names/semitic/names/pu_nu_so\|pu-nu-so]] | Bunusos (Bunuš- + Greek -os) | [[wiki/linear-b-names/semitic/_index\|Semitic]] | KN | No Greek etymology |
 | [[wiki/linear-b-names/aegean/names/qa_da_so\|qa-da-so]] | Pēdasos / Kʷādasos (Homeric Πήδασος built on Pre-Greek -ssos suffix) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | KN | Hedged Greek |
 | [[wiki/linear-b-names/aegean/names/qa_ra_i_so\|qa-ra-i-so]] | \*Kʷraisos (classical Πραισός, Eteocretan φ̣ραισοι on PRA 2; MY ethnic qa-ra-si-jo) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | KN | Footnote only |
 | [[wiki/linear-b-names/unanalyzed/names/q/qi_nwa_so\|qi-nwa-so]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | KN | No Greek etymology |

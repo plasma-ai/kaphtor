@@ -8,10 +8,10 @@ form: "to-ri-jo"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "hedged"
-substantive: false
+substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:51Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # to-ri-jo
@@ -35,6 +35,12 @@ Male personal name (Hedged Greek: Θωρίος) · `𐀵𐀪𐀍`.
 | Greek candidates | Θωρίος |
 | Consonantal skeleton | `t-r-y` |
 | Strata | [[wiki/linear-b-names/guide/strata/py_jn\|Pylos Jn bronzesmiths]] |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Hurrian, Mari | tu-ri-ia | speculative | Monti 2017, 308 | di Mino | Turiya. With Greek -os it gives every sign, with o for u. Rival: Greek \*Stolios (Georgiev, Landau) or Tholios (Ruijgh), DMic II 365. |
 
 ## Pylos prosopography (Nakassis 2013)
 

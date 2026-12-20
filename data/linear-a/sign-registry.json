@@ -4773,20 +4773,33 @@
   },
   {
    "ab_number": "A325",
-   "name": "bu",
+   "name": "do",
    "readings": [
+    {
+     "value": "do",
+     "consonant": "d",
+     "vowel": "o",
+     "source": "di Mino",
+     "confidence": "CANDIDATE",
+     "is_primary": true,
+     "implications": [
+      "U-*325-ZA = U-DE-ZA (HT 85a, HT 122a, HT Scribe 9) and A-*325-ZA = A-DU-ZA (PE 2, PK 1): Ḥuduṯ, Ḥaduṯ 'New Moon'",
+      "fills the open DO slot of the d-series"
+     ],
+     "status": "proposed"
+    },
     {
      "value": "bu",
      "consonant": "b",
      "vowel": "u",
      "source": "di Mino",
-     "confidence": "CANDIDATE",
-     "is_primary": true,
+     "confidence": "SPECULATIVE",
+     "is_primary": false,
      "implications": [
       "U-*325-ZA / A-*325-ZA = ʾubūs / ʾabūs 'stall, storehouse' (PS *ʾabūs-)",
       "fills the open /bu/ CV slot"
      ],
-     "status": "speculative"
+     "status": "proposed"
     },
     {
      "value": "at",
@@ -4798,7 +4811,7 @@
      "implications": [
       "VC sign (feminine -at); its discriminating witness, POZc1, ends in a sign RILA-S1 leaves unread"
      ],
-     "status": "speculative"
+     "status": "proposed"
     }
    ],
    "rendering": {

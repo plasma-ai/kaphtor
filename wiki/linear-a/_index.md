@@ -33,19 +33,19 @@ updated: 2026-12-08T05:01:03Z
 ***
 
 <!-- BEGIN kaphtor:summary -->
-The Kaphtor Lexicon sets out the Linear A record as read in kaphtor: 800 words drawn from 1,719 corpus records
+The Kaphtor Lexicon sets out the Linear A record as read in kaphtor: 804 words drawn from 1,719 corpus records
 at 60 sites, each with its reading, the evidence for it, its tier and its rivals. The readings follow the Semitic
 decipherment of Cyrus Gordon and Tom di Mino, in which Minoan is Tinitic, an archaic branch of Central Semitic written
-in the syllabary whose values Linear B inherited. 669 words read as Semitic, 40 as Hurrian, 13 as
-Egyptian and 15 as Aegean loans or names, and 625 derive their Proto-Semitic root from its associated
+in the syllabary whose values Linear B inherited. 674 words read as Semitic, 40 as Hurrian, 13 as
+Egyptian and 15 as Aegean loans or names, and 629 derive their Proto-Semitic root from its associated
 database, so a reading runs from the tablet to its cognates.
 
-The tier carries the doubt. 19 readings are CONFIRMED, where logogram, sound and arithmetic agree; 79
-are PROBABLE, 285 CANDIDATE and 417 SPECULATIVE, and a reading rises one tier at a time, on new
-evidence. The words are filed by field: personal names (256), commodities (161), administrative
-terms (82), personnel (68), ritual (69), toponyms (44) and divine names
+The tier carries the doubt. 19 readings are CONFIRMED, where logogram, sound and arithmetic agree; 80
+are PROBABLE, 283 CANDIDATE and 422 SPECULATIVE, and a reading rises one tier at a time, on new
+evidence. The words are filed by field: personal names (258), commodities (162), administrative
+terms (81), personnel (68), ritual (69), toponyms (46) and divine names
 (38). Beside them stand one page for every inscription, 591 of 716 translations, the
-396 names of the onomasticon, the signs with their 42 resolved and proposed values, and the 350
+398 names of the onomasticon, the signs with their 43 resolved and proposed values, and the 350
 legible words that have no reading yet, each with its witnesses. 77 of them are undamaged in every
 witness.
 <!-- END kaphtor:summary -->

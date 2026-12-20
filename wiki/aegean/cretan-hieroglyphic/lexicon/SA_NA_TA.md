@@ -12,7 +12,7 @@ reading: "šanat"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-10T16:50:26Z
-updated: 2026-12-10T16:50:26Z
+updated: 2026-12-21T15:11:58Z
 ---
 
 # SA-NA*-TA₂* (019-070-061)
@@ -55,6 +55,6 @@ updated: 2026-12-10T16:50:26Z
 
 ## Notes
 
-Heading of the Knossos clay medallion CHIC_040, face a X sa-na\*-ta₂\* X pa\*-di, without a numeral (HM 1274; CHIC 1996, 93). Below it face b counts X \[044\]-ta\* 2 and X \*28b-re 4, with 4 in italics. Before pa\*-di the word gives 'year of Padī', or yearlings under their holder's name, as ảlp šnt is 'a head of cattle of one year' (KTU 1.86:1–2). Rival: šnt (II) 'sleep' (DULAT 822).
+Heading of the Knossos clay medallion CHIC_040, face a X sa-na\*-ta₂\* X pa\*-di, without a numeral (HM 1274; CHIC 1996, 93). Below it face b counts X mu\*-ta\* 2 and X i\*-re 4, ʾil 'rams', with 4 in italics. Before pa\*-di the word gives 'year of Padī', or yearlings under their holder's name, as ảlp šnt is 'a head of cattle of one year' (KTU 1.86:1–2). Rival: šnt (II) 'sleep' (DULAT 822).
 
 <!-- END kaphtor:record -->

@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:43Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # i-na
@@ -39,7 +39,7 @@ Male personal name (Hedged Greek: ινάς, ινάω, ινα, ινησις) · `
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Linear A | I-NA | weak | PY Ep 539.3, Eb 885.A, DAMOS 4577, 4520. PK Za 11, AP Za 2. DMic I 280 | di Mino | Identical two-sign sequence in Linear A libation formulas (I-NA-JA-PA-QA on PK Za 11, I-NA-JA-RE-TA\[ on AP Za 2), functioning as a clause-initial particle rather than a personal name. Two open syllables alone cannot establish lexical or onomastic transfer. |
+| Linear A | I-NA | weak | PY Ep 539.3, Eb 885.A, DAMOS 4577, 4520. PK Za 11, AP Za 2. DMic I 280 | di Mino | Identical two-sign sequence in Linear A libation formulas (I-NA-JA-PA-QA on PK Za 11, I-NA-JA-RE-TA\[ on AP Za 2), functioning as a clause-initial particle rather than a personal name. Two open syllables alone cannot establish lexical or onomastic transfer. Project reading (CANDIDATE, particle): hinna—behold! (presentative particle) (di Mino, data/linear-a/lexicon.json s.v. I-NA) |
 | Greek | \*Ἰνᾶς | speculative | PY Ep 539.3, Eb 885.A, DAMOS 4577, 4520. DMic I 280 n. 2. Ruijgh 1967, 143. Nakassis 2013, 267 no. 292. Killen 2024, 962 | Georgiev; Ruijgh 1967; Nakassis 2013 | Rival: short name \*Inās compared with Ἰνώ or ἰνάω, retained tentatively by Nakassis (2013, 267) after Ruijgh, whereas Lejeune (Mém. II 73–74) considers it probably Pre-Hellenic and Killen (2024, 962) leaves the form unglossed. |
 | Linear B, Pylos and Mycenae | i-na-o | control | PY Ep 539.3, Eb 885.A, DAMOS 4577, 4520. PY An(1) 209.5, Fn(1) 837.2, MY Ge 603.3, 604.2, DAMOS 4337, 4613, 5573, 5574. DMic I 280–281, Supl. 127. Nakassis 2013, 267–268 nos. 292–293 | Aura Jorro; Nakassis 2013 | Related mainland stem (dative i-na-o-te at Mycenae), alongside feminine i-ni-ja at pa-ki-ja-ne and toponym i-na-ne/i-na-pi. Fragmentary i-na-\[ on PY Fn 837.2 leaves restoration between i-na-o and i-na open (Nakassis 2013, 267–268). |
 

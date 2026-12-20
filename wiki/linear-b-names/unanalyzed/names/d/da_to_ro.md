@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # da-to-ro
@@ -42,7 +42,7 @@ Male personal name (Hedged Greek: Δαίτωρ, Δάτυλος, Δαίτρος, 
 |---|---|---|---|---|---|
 | Greek | Δαῖτρος / δαιτρός | control | KN Dk(1) 964.B, Dv 1104.B, DAMOS 885, 1011. Od. 1.141; Il. 8.275. DMic I 159–160 n. 2. Killen 2024, 942. Civitillo 2025, 9 n. 47 | Docs. 417, Landau, Lejeune, and Killen | Rival: Greek \*Daitros (from δαιτρός 'carver', Od. 1.141) or Δαίτωρ (Il. 8.275); Aura Jorro (DMic I 159) takes \*Δαῖτρος as probable and Killen (2024, 942) keeps it queried. Hand 120? on Dk(1) 964.B and Hand 117 on Dv 1104.B both place da-to-ro at su-ri-mo, pointing to one shepherd. Maddoli (SMEA 7, 1968, 65–66) adds \*Δάτυλος with o for u as a minority alternative. |
 | Mycenaean Greek | da-to-re-u | control | PY Cn 328.6, DAMOS 4385. DMic I 159. Killen 2024, 942 | Georgiev and Ventris–Chadwick via DMic | Hand 1 at Pylos lists da-to-re-u with 30 male goats at ro-u-so, showing the exact same da-to-r- stem extended by Mycenaean -eus. Parallel pastoral use on the mainland strengthens an internal Greek analysis alongside Knossian da-to-ro. |
-| Linear A | DA-TA-RE | speculative | HT 88.6, GORILA I 139 (cf. DA-TA-RA, HT 6a.1–2, GORILA I 13). KN Dk(1) 964.B, Dv 1104.B, DAMOS 885, 1011. Ilievski 1992, 324 apud Civitillo 2025, 5 n. 20 | Ilievski via Civitillo | No Linear A form DA-TO-RU is attested in the corpus, so simple -u to -o thematization does not apply here. Ilievski (1992, 324) instead pairs da-to-ro with DA-TA-RE from the KI-RO roster on HT 88.6 (variant DA-TA-RA on HT 6a.1–2); both medial and final vowels shift between -ta-re and -to-ro, leaving the equation unconfirmed against Greek \*Daitros. |
+| Linear A | DA-TA-RE | speculative | HT 88.6, GORILA I 139 (cf. DA-TA-RA, HT 6a.1–2, GORILA I 13). KN Dk(1) 964.B, Dv 1104.B, DAMOS 885, 1011. Ilievski 1992, 324 apud Civitillo 2025, 5 n. 20 | Ilievski via Civitillo | No Linear A form DA-TO-RU is attested in the corpus, so simple -u to -o thematization does not apply here. Ilievski (1992, 324) instead pairs da-to-ro with DA-TA-RE from the KI-RO roster on HT 88.6 (variant DA-TA-RA on HT 6a.1–2); both medial and final vowels shift between -ta-re and -to-ro, leaving the equation unconfirmed against Greek \*Daitros. Project reading (SPECULATIVE, personal_name): Daṯar—Old (man's name) (di Mino, data/linear-a/onomasticon.json s.v. DA-TA-RE, data/lexicon.json s.v. DA-TA-RA) |
 
 ## Attestations (DAMOS)
 

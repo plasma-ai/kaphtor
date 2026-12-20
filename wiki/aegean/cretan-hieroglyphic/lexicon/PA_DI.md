@@ -1,7 +1,7 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/PA_DI
 title: "PA*-DI (072-039)"
-desc: "Cretan Hieroglyphic word PA*-DI [072-039], Tier 1 SPECULATIVE: Padī (personal name), after sa-na*-[061] in the heading of the Knossos medallion CHIC_040."
+desc: "Cretan Hieroglyphic word PA*-DI [072-039], Tier 1 SPECULATIVE: Padī (personal name)."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
 form: "PA*-DI"
@@ -12,7 +12,7 @@ reading: "Padī"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-05T20:16:48Z
-updated: 2026-12-10T16:50:26Z
+updated: 2026-12-21T15:11:58Z
 ---
 
 # PA*-DI (072-039)
@@ -31,7 +31,7 @@ updated: 2026-12-10T16:50:26Z
 | CH sequence | `072-039` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_072\|CH_072]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_039\|CH_039]]) |
 | Sign-value basis | 072=pa SPECULATIVE; 039=di CANDIDATE |
 | Proposed reading | Padī |
-| Meaning | Padī (personal name), after sa-na\*-\[061\] in the heading of the Knossos medallion CHIC_040 |
+| Meaning | Padī (personal name) |
 | Root | p-d-y |
 | Proto-Semitic | \*pVdVy- (ID K0246) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
@@ -65,6 +65,6 @@ updated: 2026-12-10T16:50:26Z
 
 ## Notes
 
-Face a of the Knossos clay medallion CHIC_040, X sa-na\*-\[061\] X pa\*-di, without a numeral (HM 1274; CHIC 1996, 93). Face b counts X \[044\]-ta\* 2 and X \*28b-re 4, with 4 in italics, and CHIC files the medallion among those with two inscribed faces, two numerals and no logogram. After sa-na\*-ta₂\* 'year' the heading reads 'year of Padī', or a class of yearlings under its holder's name.
+Face a of the Knossos clay medallion CHIC_040, X sa-na\*-ta₂\* X pa\*-di, without a numeral (HM 1274; CHIC 1996, 93). Face b counts X mu\*-ta\* 2 and X i\*-re (ʾil 'rams') 4, with 4 in italics, and CHIC files the medallion among those with two inscribed faces, two numerals and no logogram. After sa-na\*-ta₂\* 'year' the heading reads 'year of Padī', or a class of yearlings under its holder's name.
 
 <!-- END kaphtor:record -->

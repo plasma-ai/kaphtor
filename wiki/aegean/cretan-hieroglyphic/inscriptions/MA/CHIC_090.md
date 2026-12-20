@@ -49,6 +49,22 @@ updated: 2026-12-07T22:45:49Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_016|CH_016]] (long-horned goat / agrimi head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_007|CH_007]] (bent arm), [[wiki/aegean/cretan-hieroglyphic/signs/CH_051|CH_051]] (upright dagger / spearhead with tang and pommel).
 
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | a: X 016-038-007-051 \| b: 7000 |
+| Words | KI-JA-MI\*-PA\*, 7000 |
+| Gloss | Kiya (ki-ja, a personal name): baked goods (mi\*-pa\*, miʾpa-) ‖ 7000 |
+| Notes | Kiya is possibly an Aegean name. CHIC prints the four signs as one group, and the division into name and product is di Mino's. |
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/KI_JA_MI_PA\|KI-JA-MI\*-PA\*]] | `016-038-007-051` | Tier 1 (SPECULATIVE) | Kiya (personal name): baked goods |
+
 ## Source
 
 CHIC (Olivier & Godart 1996)

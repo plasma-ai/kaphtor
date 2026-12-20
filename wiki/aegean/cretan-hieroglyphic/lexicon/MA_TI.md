@@ -12,7 +12,7 @@ reading: "maṯati / *ma-ṯ-ti"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-10T16:50:26Z
-updated: 2026-12-12T16:14:37Z
+updated: 2026-12-21T15:11:58Z
 ---
 
 # MA-Ṯ-TI* (054-005-050)
@@ -29,7 +29,7 @@ updated: 2026-12-12T16:14:37Z
 |---|---|
 | Headword | MA-Ṯ-TI\* |
 | CH sequence | `054-005-050` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_054\|CH_054]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_005\|CH_005]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_050\|CH_050]]) |
-| Sign-value basis | 054=ma CANDIDATE; 005=ṯ CANDIDATE (alt: z); 050=ti SPECULATIVE |
+| Sign-value basis | 054=ma CANDIDATE; 005=ṯ CANDIDATE; 050=ti SPECULATIVE |
 | Proposed reading | maṯati / \*ma-ṯ-ti |
 | Meaning | damsel, young lady (royal title) |
 | Root | m-ṯ-t |
@@ -60,6 +60,6 @@ updated: 2026-12-12T16:14:37Z
 
 ## Notes
 
-Face α of the three-sided dark green jasper prism CHIC_273 from Mirabello (CMS X, 312; CHIC 1996, 262–263), X 054-005-050 &gt;&lt;. The apparatus places the cross between 054 and 005, "X entre 054 et 005 (cf. γ)", so α is read from 054 by analogy with γ, X 070-005-050 na\*-ṯ-ti\*, which differs only in its first sign. Read as mṯt 'damsel, young lady', the royal title of Ugaritic epic, borne by the wives of Kirta and Danel (KTU 1.14 III 39; 1.17 V 16; DULAT 598); β, between α and γ, has sa-re-ta₂\* 'queen, lady'. Rival: mazati, the personal name mzt of Ugarit, with 005 as za (KTU 3.28:6; 3.29:9; DULAT 600).
+Face α of the three-sided dark green jasper prism CHIC_273 from Mirabello (CMS X, 312; CHIC 1996, 262–263), X 054-005-050 &gt;&lt;. The apparatus places the cross between 054 and 005, "X entre 054 et 005 (cf. γ)", so α is read from 054 by analogy with γ, X 070-005-050 na\*-ṯ-ti\*, (ʾa)nṯati 'woman, lady', which differs only in its first sign. Read as mṯt 'damsel, young lady', the royal title of Ugaritic epic, borne by the wives of Kirta and Danel (KTU 1.14 III 39; 1.17 V 16; DULAT 598); β, between α and γ, has sa-re-ta₂\* 'queen, lady'. Rival: mazati, the personal name mzt of Ugarit, with 005 as za (KTU 3.28:6; 3.29:9; DULAT 600).
 
 <!-- END kaphtor:record -->

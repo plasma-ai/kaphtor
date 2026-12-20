@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # ma-di-qo
@@ -48,7 +48,7 @@ Male personal name (No Greek etymology) · `𐀔𐀇𐀦`.
 | Greek | χρυσωπός | control | Euripides, Electra 740. LSJ s.v. χρυσωπός. Weilhartner, Gold in the Linear B tablets p. 382. Compare PY An 207.10, DAMOS 4336 | di Mino (corpus evaluation), on Greek compounding with a Semitic loan | Later Greek attests borrowed χρυσός ‘gold’ compounded with the element of ὤψ in ‘golden-faced’. Mycenaean ku-ru-so-wo-ko ‘goldsmith’ already has the borrowed stem in a different compound. This shows a possible mechanism without establishing it in ma-di-qo. |
 | Mycenaean Greek context | di-ra-qo | control | KN Uf 432.4 and Dk 1075.B, DAMOS 400, 982. DMic I 177. Melena 2014 p. 44 | di Mino (corpus evaluation), on di-ra and di-ra-qo | Both exist independently. Melena groups the longer spelling with obscure Knossian names in -a-qo. No repeated alternation with a stable meaning demonstrates a Greek name-forming suffix. |
 | Mycenaean Greek context | wo-ro-to-qo | control | KN Vc 290, Do 5010.B and Dv 7863.B, DAMOS 272, 1569, 2705. DMic II 448 | di Mino (corpus evaluation), on wo-ro-to and wo-ro-to-qo | Both shorter readings are damaged. The long form has a proposed ‘round-faced’ interpretation in Heubeck via DMic. An apparent shorter name does not establish the segmentation of the longer one. |
-| Linear A | MA-DI | speculative | HT 3, 69, 85b, 97a.4, 118 and PH(?) 31a. GORILA I 159 for HT 97a. KN Db 1460.b, DAMOS 1317 | di Mino (corpus evaluation), on Linear A MA-DI | Six Linear A occurrences preserve the two-sign sequence. HT 97a and HT 118 allow a geographic or administrative label. Linear B ma-di is the exact short counterpart. The longer form adds qo, and neither script supplies the missing derivation. |
+| Linear A | MA-DI | speculative | HT 3, 69, 85b, 97a.4, 118 and PH(?) 31a. GORILA I 159 for HT 97a. KN Db 1460.b, DAMOS 1317 | di Mino (corpus evaluation), on Linear A MA-DI | Six Linear A occurrences preserve the two-sign sequence. HT 97a and HT 118 allow a geographic or administrative label. Linear B ma-di is the exact short counterpart. The longer form adds qo, and neither script supplies the missing derivation. Project reading (SPECULATIVE, toponym): Maʾdi—place name: a unit of men and livestock in the HT rosters (di Mino, data/linear-a/onomasticon.json and data/linear-a/lexicon.json s.v. MA-DI) |
 
 ## Attestations (DAMOS)
 

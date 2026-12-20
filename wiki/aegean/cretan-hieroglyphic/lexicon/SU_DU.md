@@ -53,6 +53,6 @@ updated: 2026-12-10T16:50:26Z
 
 ## Notes
 
-Face c of the Knossos four-sided clay bar CHIC_049, X su-du 6,400 before X sa-mi\*-ta₂\* 'groats' 1,300\[ (HM 1286; CHIC 1996, 101). The bar carries no logogram; face b counts da\*-ri\* 'seed-grain' 20 and \[044\]-ta\* 300. With da\* before it the word forms the seal formula da\*-su-du, and \]•-su-du 1 on face b of the Knossos bar CHIC_061 ends in the same two signs. Rival: sd 'council (?)' (DULAT 742).
+Face c of the Knossos four-sided clay bar CHIC_049, X su-du 6,400 before X sa-mi\*-ta₂\* 'groats' 1,300\[ (HM 1286; CHIC 1996, 101). The bar carries no logogram; face b counts da\*-ri\* 'seed-grain' 20 and mu\*-ta\* 300. With da\* before it the word forms the seal formula da\*-su-du, and \]•-su-du 1 on face b of the Knossos bar CHIC_061 ends in the same two signs. Cuneiform has a in the first syllable, Ugarit ša-du-u and Ebla sa-du-um (GlOS 2, 272), where su has u. Rival: sd 'council (?)' (DULAT 742).
 
 <!-- END kaphtor:record -->

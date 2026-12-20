@@ -16,11 +16,16 @@ from tools.core import competitors
 
 # key-space sizes and key -> entry-number digests of the export, equal to the private files' under names=False
 # Hurrian 95 -> 94 (A23): the shared name categories add "ethnic", which takes out 89 Ḫurri
-KEYS = {"luwian": 1441, "egyptian": 3011, "hurrian": 94, "hattic": 232}
-DIGEST = {"luwian": "78731e68e654ed1e", "egyptian": "97a284651f89ab08", "hurrian": "849db430aa14d1b0",
+# Hurrian 94 -> 192 (129 -> 247 entries): +118 deduplicated open ORACC xhu lexical roots (#948-#1065) from
+# data/share-alike/oracc-hurro-urartian/ (dcclt, aemw/amarna, aemw/ugarit; CC BY-SA 3.0)
+# Hurrian 192 -> 184 (247 -> 228 entries): Laroche 1980 and Richter 2012 read by page; 19 rows out (12 duplicates
+# of a row kept, 7 words in neither glossary), 1066 ewerni in and ORACC 963 everni out (one word); 11 keys of forms
+# neither glossary gives for the row's sense leave, and pukl(u)-, pašš- and ušḫuni bring theirs
+KEYS = {"luwian": 1441, "egyptian": 3011, "hurrian": 184, "hattic": 232}
+DIGEST = {"luwian": "78731e68e654ed1e", "egyptian": "97a284651f89ab08", "hurrian": "d36e687d738bf564",
           "hattic": "e5011491095bb99e"}
 # sha256 of each file as exported (first 16 hex digits)
-FILE_SHA = {"luwian": "dfcd439570329a58", "egyptian": "ac231e1a4b6e939a", "hurrian": "f15664aa1a3e4678",
+FILE_SHA = {"luwian": "dfcd439570329a58", "egyptian": "ac231e1a4b6e939a", "hurrian": "6a62810be8df85da",
             "hattic": "b698b5c8184e7c9e"}
 FIELDS = {
     "luwian": {"Number", "Proto-Luwian", "Consonantal_Root", "Analogue_Labels"},

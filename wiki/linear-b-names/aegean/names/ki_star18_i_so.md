@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:36Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # ki-*18-i-so
@@ -31,7 +31,7 @@ updated: 2026-12-17T17:41:36Z
 | Language layer | [[wiki/linear-b-names/aegean/_index\|Aegean]] |
 | Standing | Probable |
 | Greek certainty | No Greek etymology |
-| Consonantal skeleton | `k-\*18-s` |
+| Consonantal skeleton | `k-*18-s` |
 | Root or stratum | Pre-Greek / Minoan -i-so stem with undeciphered \*18 |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]] |
 | Morphology | [[wiki/linear-b-names/guide/morphology/aegean_ssos_sa_suffix\|Aegean -ssos / -sa suffix]] |

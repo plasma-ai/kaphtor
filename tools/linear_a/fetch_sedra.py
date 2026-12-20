@@ -17,7 +17,7 @@ Point the root index at the overlay with KAPHTOR_DATA and give the index its own
 the shipped configuration:
 
     KAPHTOR_DATA=<release>/data uv run tools/linear_a/build_root_index.py --allow-missing --out <release>/root_index.sqlite
-    KAPHTOR_DATA=<release>/data uv run tools/linear_a/root_match.py WORD --index <release>/root_index.sqlite
+    KAPHTOR_DATA=<release>/data uv run tools/linear_a/shoresh_v2.py --build-index --index <release>/root_index_cv.v1.sqlite
 
 A row is a lexeme that is not merged into another, has a root, and whose root Sedra classes `semitic` or
 `proper_name`; Sedra's `loanword`, `phrase` and `particle` roots are left out, since they name no Semitic radicals.
@@ -296,8 +296,9 @@ def _report(release_dir: Path, overlay: Path, n: int, tally: Counter) -> None:
     for reason, k in sorted(tally.items(), key=lambda kv: -kv[1]):
         print(f"  {reason}: {k:,}")
     index = release_dir / "root_index.sqlite"
+    cv_index = release_dir / "root_index_cv.v1.sqlite"
     print(f"\nKAPHTOR_DATA={overlay} uv run tools/linear_a/build_root_index.py --allow-missing --out {index}")
-    print(f"KAPHTOR_DATA={overlay} uv run tools/linear_a/root_match.py WORD --index {index}")
+    print(f"KAPHTOR_DATA={overlay} uv run tools/linear_a/shoresh_v2.py --build-index --index {cv_index}")
     print("\nSedra (ed. Kiraz and Bennett), Beth Mardutho: CC BY-NC 4.0. Keep these files to non-commercial use.")
 
 

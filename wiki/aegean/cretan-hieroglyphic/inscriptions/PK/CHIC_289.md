@@ -55,7 +55,7 @@ updated: 2026-12-07T22:45:49Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/SU_RO\|SU-RO\*]] | `034-010` | Tier 0 (UNASSIGNED) | unassigned group on face d of the Palaikastro seal CHIC_289 (PK_S_484) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/SU_WI\|SU-WI\*&#91;]] | `034-010` | Tier 0 (UNASSIGNED) | unassigned group on a worn Palaikastro prism, broken on both sides |
 
 ## Apparatus
 

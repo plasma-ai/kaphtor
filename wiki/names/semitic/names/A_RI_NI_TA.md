@@ -67,6 +67,6 @@ Read words on the same documents.
 
 | Word | Reading | Meaning |
 |---|---|---|
-| [[wiki/names/semitic/names/DU_RU_WI\|DU-RU-WI]] | ḏu-luwwī | the Levite (ethnonymic designation) |
+| [[wiki/names/semitic/names/DU_RU_WI\|DU-RU-WI]] | ḏu-l(e)wī | the Levite (ethnonymic designation) |
 
 <!-- END kaphtor:record -->

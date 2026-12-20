@@ -44,6 +44,6 @@ updated: 2026-12-16T17:26:10Z
 
 ## Notes
 
-Face α of the Knossos clay bar CHIC_053, \]X u\*-ta\*-nu\*-\[003\] \| \]•-tu\*-re-du, broken at the left before an unidentified sign (HM 1296; CHIC 1996, 105).
+Face α of the Knossos clay bar CHIC_053, \]X u\*-ta\*-nu\*-mu\* \| \]•-tu\*-re-du, broken at the left before an unidentified sign (HM 1296; CHIC 1996, 105).
 
 <!-- END kaphtor:record -->

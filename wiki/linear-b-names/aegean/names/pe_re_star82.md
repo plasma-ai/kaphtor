@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:36Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # pe-re-*82
@@ -31,7 +31,7 @@ updated: 2026-12-17T17:41:36Z
 | Standing | Candidate |
 | Greek certainty | Footnote only |
 | Greek candidates | Πέρση, Περσε, φόνη, Πέρα, Περσερόνη, Πέλεια, Πρέσβα |
-| Consonantal skeleton | `p-r-\*82` |
+| Consonantal skeleton | `p-r-*82` |
 | Root or stratum | Contains undeciphered sign \*82 |
 | Undeciphered signs | \*82 ([[wiki/linear-b-names/guide/undeciphered_signs\|all undeciphered-sign names]]) |
 

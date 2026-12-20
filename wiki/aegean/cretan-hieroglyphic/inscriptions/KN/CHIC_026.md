@@ -66,6 +66,7 @@ updated: 2026-12-12T16:14:37Z
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/SI_RU\|SI\*-RU\*]] | `011-092` | Tier 1 (SPECULATIVE) | singer |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/153\|\*153]] | `\*153` | Tier 1 (SPECULATIVE) | wheat |
 
 ## Apparatus
 

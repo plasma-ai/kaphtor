@@ -9,7 +9,7 @@ site: "Kalo Chorio"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-16T21:18:11Z
+updated: 2026-12-19T00:36:20Z
 ---
 
 # CHIC_186—Round stamp seal #186
@@ -48,11 +48,21 @@ updated: 2026-12-16T21:18:11Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_028|CH_028]] (three-pronged plant / branch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_047|CH_047]] (ring / circular loop with handle).
 
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | alpha: X 028-061-049-047 0 |
+| Words | U\*-TA₂\*-TA\*-KA |
+| Gloss | ʿUqdat, 'Knot' (u\*-ka-ta\*-ta₂\*, PN) |
+| Notes | White carnelian round signet from Kalo Chorio, read from the cross against CHIC's printed order, so that 061 stands last, as in most of its words, and writes the feminine -t. The legend is the owner's name. Here 049 writes d, which 057 da writes elsewhere. |
+
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/U_TA_TA_KA\|U\*-TA₂\*-TA\*-KA]] | `028-061-049-047` | Tier 0 (UNASSIGNED) | unassigned legend of the round signet CHIC_186 from Kalo Chorio |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/U_TA_TA_KA\|U\*-TA₂\*-TA\*-KA]] | `028-061-049-047` | Tier 1 (SPECULATIVE) | ʿUqdat, 'Knot' (personal name) |
 
 ## Source
 

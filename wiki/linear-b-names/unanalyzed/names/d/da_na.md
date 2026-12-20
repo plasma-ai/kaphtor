@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # da-na
@@ -39,7 +39,7 @@ Male personal name (No Greek etymology) · `𐀅𐀙`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Linear A | DA-NA-TU | weak | KN Ce 152.4, As 1516.3, DAMOS 145, 1352. DMic I 155. ARKH 6. KTU 1.17 V 16. Linear A lexicon s.v. DA-NA-TU | di Mino | DA-NA-TU · KU in a heading. The proposed dānatu and Ugaritic dnty have a dental after n. The livestock entry da-na OVIS 1 CAP 1 lacks it. |
+| Linear A | DA-NA-TU | weak | KN Ce 152.4, As 1516.3, DAMOS 145, 1352. DMic I 155. ARKH 6. KTU 1.17 V 16. Linear A lexicon s.v. DA-NA-TU | di Mino | DA-NA-TU · KU in a heading. The proposed dānatu and Ugaritic dnty have a dental after n. The livestock entry da-na OVIS 1 CAP 1 lacks it. Project reading (SPECULATIVE, personal_name): dānatu—personal name (f.), 'she who judges' (di Mino, data/linear-a/onomasticon.json s.v. DA-NA-TU, data/lexicon.json s.v. DA-NA-TU) |
 | Linear B, Knossos | da-na-jo | control | KN Ce 152.4, As 1516.3, DAMOS 145, 1352. DMic I 155. KN Db 1324.B, DAMOS 1222. Killen 2024, 942 | di Mino | Killen considers Danaios for the longer name at su-ki-ri-ta. No corresponding ethnic is secure for da-na. |
 
 ## Attestations (DAMOS)

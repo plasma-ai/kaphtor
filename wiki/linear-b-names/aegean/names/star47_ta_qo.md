@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:36Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # *47-ta-qo
@@ -31,7 +31,7 @@ updated: 2026-12-17T17:41:36Z
 | Standing | Candidate |
 | Greek certainty | Footnote only |
 | Greek candidates | Δύων, Λάτιος, Παγ, Πύσσος, Πύσσων, Σάνθης, Φαιατίς, Φαλλώρες |
-| Consonantal skeleton | `\*47-t-q` |
+| Consonantal skeleton | `*47-t-q` |
 | Root or stratum | Pre-Greek / Minoan \*47-ta-qo\[ stem |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_rct\|Knossos Room of the Chariot Tablets]] |
 | Undeciphered signs | \*47 ([[wiki/linear-b-names/guide/undeciphered_signs\|all undeciphered-sign names]]) |

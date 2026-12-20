@@ -56,8 +56,8 @@ updated: 2026-12-10T22:11:12Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: X 044-005 \| X 044-049 \| beta: X 056-013-058 |
-| Words | \[044\]-Ṯ, \[044\]-TA\*, DU-RA-TU\* |
-| Gloss | \[044\]-ṯ \| \[044\]-ta\* ‖ Duratu (du-ra-tu\*, PN) |
+| Words | MU\*-Ṯ, MU\*-TA\*, DU-RA-TU\* |
+| Gloss | boy (mu\*-ṯ, muṯu) \| man (mu\*-ta\*, mutu) ‖ Duratu (du-ra-tu\*, PN) |
 | Notes | Four-sided green jasper prism of unrecorded provenance (AM 1938.793; CHIC 1996, 269). |
 
 ## Lexicon entries attested
@@ -65,8 +65,8 @@ updated: 2026-12-10T22:11:12Z
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/DU_RA_TU\|DU-RA-TU\*]] | `056-013-058` | Tier 1 (SPECULATIVE) | Duratu (personal name) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | unassigned group of the seals and the Knossos accounts; on the bar CHIC_056 it stands beside each amount at about a tenth of it |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044\|&#91;044&#93;-Ṯ]] | `044-005` | Tier 0 (UNASSIGNED) | unassigned group of the seals and sealings, counted 40\[ on the Knossos bar CHIC_059 |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/MU_TA\|MU\*-TA\*]] | `044-049` | Tier 1 (SPECULATIVE) | man, member |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/MU\|MU\*-Ṯ]] | `044-005` | Tier 1 (SPECULATIVE) | boy, infant (seal formula) |
 
 ## Source
 

@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # wa-*86-re
@@ -31,7 +31,7 @@ updated: 2026-12-17T21:48:24Z
 | Language layer | [[wiki/linear-b-names/aegean/_index\|Aegean]] |
 | Standing | Candidate |
 | Greek certainty | No Greek etymology |
-| Consonantal skeleton | `w-\*86-r` |
+| Consonantal skeleton | `w-*86-r` |
 | Root or stratum | Pre-Greek / Minoan stem wa-\*86-re |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]] |
 | Undeciphered signs | \*86 ([[wiki/linear-b-names/guide/undeciphered_signs\|all undeciphered-sign names]]) |

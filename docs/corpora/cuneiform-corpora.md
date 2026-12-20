@@ -40,11 +40,14 @@ word divisions.
 
 ## Shipped in this repository
 
-Two of the layers above are in the checkout, so their lookups need no download:
+Five cuneiform-derived layers are in the checkout, so their lookups need no download:
 
 | Folder | Holds | Terms |
 |---|---|---|
 | `data/share-alike/oracc-levant/` | 2,583 ORACC editions with tokens (AEMW/Ugarit 1,900, Amarna 305, the second Amarna project 376, Idrimi 2), 7,122 translation units of 1,376 texts, 1,153 excavation numbers of the Ugarit texts and 11,155 name occurrences | CC BY-SA 3.0 |
+| `data/share-alike/oracc-ba-semitic/` | 3,984 vocalized 2nd-millennium Bronze Age administrative Semitic lemmas (3,851 Akkadian, 133 Amarna Canaanite) cut from OB/MB/MA ORACC archives for Test J `--bronze-age` | CC BY-SA 3.0 |
+| `data/share-alike/oracc-hurro-urartian/` | 1,029 lemmatized ORACC Hurrian (`154` unique `xhu` + `121` `dcclt/signlists` mirrors) and Urartian (`754` `xur*` from `ecut`) glossary entries, queried by `tools/ane/query_hurro_urartian_glossary.py` | CC BY-SA 3.0 |
+| `data/share-alike/cuneiform/` | 1,420 CC0 ORACC Old/Standard Babylonian Akkadian documents, 1,855 CC0 ORACC Sumerian documents, and 3,589 clean vocalized ePSD2 Sumerian glossed lemmas | CC0 1.0 |
 | `data/ane/ugarit-texts-database/` | 4,582 catalogue records | CC BY 4.0 |
 
 ```bash

@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # da-ru-*56
@@ -31,7 +31,7 @@ updated: 2026-12-17T21:48:24Z
 | Language layer | [[wiki/linear-b-names/aegean/_index\|Aegean]] |
 | Standing | Candidate |
 | Greek certainty | No Greek etymology |
-| Consonantal skeleton | `d-r-\*56` |
+| Consonantal skeleton | `d-r-*56` |
 | Root or stratum | Pre-Greek / Minoan stem da-ru-\*56 |
 | Undeciphered signs | \*56 ([[wiki/linear-b-names/guide/undeciphered_signs\|all undeciphered-sign names]]) |
 
@@ -44,7 +44,7 @@ Contains Linear A AB56 with zero Greek etymology (DMic I:158; Judson 2020; Kille
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Linear B transliteration proposal | da-ru-pa₃ | held | KN Uf 432.7, DAMOS 400. DMic I 158 & n. 1. Landau, Namen 39. Palmer, Interpr. 412. Killen 2024, 943. Judson 2020, 113–122, 271 | Landau 1958, 39 and Palmer 1963, 412 via DMic I 158 n. 1 | Transcribing \*56 = pa₃ (Judson 2020, 113–122) yields ḍạ-ru-pa₃; DMic I 158 prints ḍạ-ru-\*56 and cites da-ru-pa₃ in n. 1. On Uf 432.7 ḍạ-ru-\*56 DA\[ fills the same personal-name slot as pu₂-ru-da-ro (.3) and di-ra (.4), with no transparent Greek etymology. |
-| Linear A | DA-RU-\*329 | control | KN Uf 432.7, DAMOS 400. HT 7b.2, GORILA I 15. Compare DA-RU-NE-TE, HT 98b.2, GORILA I 161 | di Mino | HT 7b and HT 98b list two Linear A personal names opening with DA-RU- (DA-RU-\*329 and DA-RU-NE-TE). Only the opening disyllable matches Knossian ḍạ-ru-\*56 (where ḍạ- is dotted), leaving final -\*56 (-pa₃) unrepresented in Linear A. |
+| Linear A | DA-RU-\*329 | control | KN Uf 432.7, DAMOS 400. HT 7b.2, GORILA I 15. Compare DA-RU-NE-TE, HT 98b.2, GORILA I 161 | di Mino | HT 7b and HT 98b list two Linear A personal names opening with DA-RU- (DA-RU-\*329 and DA-RU-NE-TE). Only the opening disyllable matches Knossian ḍạ-ru-\*56 (where ḍạ- is dotted), leaving final -\*56 (-pa₃) unrepresented in Linear A. Project reading (SPECULATIVE, personal_name): Dārum—personal name, 'Eternal' (di Mino, data/linear-a/onomasticon.json s.v. DA-RU-\*329, data/lexicon.json s.v. DA-RU-\*329) |
 
 ## Attestations (DAMOS)
 

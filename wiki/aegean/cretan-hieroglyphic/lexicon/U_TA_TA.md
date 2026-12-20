@@ -60,6 +60,6 @@ updated: 2026-12-16T21:18:11Z
 
 ## Notes
 
-Face aA of the Knossos four-sided clay bar CHIC_059, X u\*-ta\*-ta\* X \[044\]-ṯ 40\[ (AM 1910.210; CHIC 1996, 113); face dA has pa\*-ta\* 'piece of bread' 11. Its u- is the Akkadian vowel, where Ugaritic ḥṭt and Hebrew ḥiṭṭā keep the ḥ, so the word came to Crete as an Akkadian loan. On face dB the same opening goes on differently, 028-049-007-042\[, so only face aA shows where the word ends.
+Face aA of the Knossos four-sided clay bar CHIC_059, X u\*-ta\*-ta\* X mu\*-ṯ 40\[ (AM 1910.210; CHIC 1996, 113); face dA has pa\*-ta\* 'piece of bread' 11. Its u- is the Akkadian vowel, where Ugaritic ḥṭt and Hebrew ḥiṭṭā keep the ḥ, so the word came to Crete as an Akkadian loan. Old Assyrian merchants at Kanesh spelled it u-ṭa-tam, of grain 'half barley, half wheat' (CAD U/W, s.v. uṭṭatu 1a), so it covers more than ḥi\*-ti\* 'wheat'. On face dB the same opening goes on differently, 028-049-007-042\[, so only face aA shows where the word ends.
 
 <!-- END kaphtor:record -->

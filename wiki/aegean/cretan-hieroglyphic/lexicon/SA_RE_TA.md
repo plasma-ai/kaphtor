@@ -12,7 +12,7 @@ reading: "šarrat-"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-10T16:50:26Z
-updated: 2026-12-10T16:50:26Z
+updated: 2026-12-21T15:11:58Z
 ---
 
 # SA-RE-TA₂* (019-031-061)
@@ -59,6 +59,6 @@ updated: 2026-12-10T16:50:26Z
 
 ## Notes
 
-Face β of the three-sided dark green jasper prism CHIC_273 from Mirabello, 019-031-061 &gt;&lt; (CMS X, 312; CHIC 1996, 262–263), between X 054-005-050 ma-ṯ-ti\* on α and X 070-005-050 na\*-ṯ-ti\* on γ, which differ only in their first sign. CHIC marks every face &gt;&lt;. Rival: Luwian sarlatt(a)- 'offering'.
+Face β of the three-sided dark green jasper prism CHIC_273 from Mirabello, 019-031-061 &gt;&lt; (CMS X, 312; CHIC 1996, 262–263), between X 054-005-050 ma-ṯ-ti\* on α and X 070-005-050 na\*-ṯ-ti\* on γ, which differ only in their first sign: maṯati 'damsel, young lady' and (ʾa)nṯati 'woman, lady'. CHIC marks every face &gt;&lt;. Rival: Luwian sarlatt(a)- 'offering'.
 
 <!-- END kaphtor:record -->

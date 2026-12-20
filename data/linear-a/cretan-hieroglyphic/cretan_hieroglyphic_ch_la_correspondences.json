@@ -59,13 +59,6 @@
         "b"
       ],
       "notes": "Source-backed graphic chain; downstream phonetic use requires Linear A corpus-internal support.",
-      "goal26_verdict": {
-        "verdict": "CONTRA_INDICATED",
-        "p_value": 0.6256,
-        "composite": 0.4811,
-        "occurrences": 7,
-        "battery": "corpus distributional validation (Phase 3)"
-      },
       "del_freo_2023_la_tier": "DF-T3"
     },
     {
@@ -83,13 +76,6 @@
       "proposed_by": "CHIC 1996, 19 (Davis 2024, 168 n. 10; Davis 2026, 342 n. 824)",
       "graphic_development_type": [],
       "notes": "Appendix 1 of Ferrara, Montecchi & Valério (2022, 96) gives the comparison from Evans 1921, Documents², Davis 1964, CHIC, Perna 2016, Soldani 2013 and Younger 2000–2020. Davis tests the 21 trios as a set; no trio has a statistic of its own.",
-      "goal26_verdict": {
-        "verdict": "CONTRA_INDICATED",
-        "p_value": 0.8126,
-        "composite": 0.4772,
-        "occurrences": 48,
-        "battery": "corpus distributional validation (Phase 3)"
-      },
       "del_freo_2023_la_tier": "DF-UnLB"
     },
     {
@@ -107,13 +93,6 @@
       "proposed_by": "CHIC 1996, 19, Linear B form only (Davis 2024, 168 n. 10; Davis 2026, 342 n. 824)",
       "graphic_development_type": [],
       "notes": "Evans 1921, CHIC, Perna 2016 and Younger 2000–2020 make the comparison, and Soldani 2013 sets 006 beside AB 48 and A 342 (Ferrara, Montecchi & Valério 2022, Appendix 1, 96). Davis tests the 21 trios as a set; no trio has a statistic of its own. nwa is a rare CV value.",
-      "goal26_verdict": {
-        "verdict": "CONTRA_INDICATED",
-        "p_value": 1.0,
-        "composite": 0.3402,
-        "occurrences": 12,
-        "battery": "corpus distributional validation (Phase 3)"
-      },
       "del_freo_2023_la_tier": "DF-T3"
     },
     {
@@ -121,11 +100,11 @@
       "ch_sign": "CH_007",
       "ch_number": "007",
       "linear_a_sign": "AB09",
-      "linear_a_unicode": "U+10608",
+      "linear_a_unicode": "U+1063B",
       "linear_a_name": "se",
       "linear_b_sign": "B 09",
-      "linear_b_value": "se",
-      "basis": "palaeographic CH->Linear A correspondence",
+      "linear_b_value": "mi",
+      "basis": "graphic trio in Davis's 21-trio syllabotactic test (Davis 2024, Table 8.2, trio #5)",
       "confidence": "HIGH",
       "source": "Ferrara, Montecchi & Valério 2022 Appendix 1",
       "graphic_development_type": [
@@ -133,20 +112,7 @@
         "e",
         "c"
       ],
-      "notes": "Source-backed graphic chain; downstream phonetic use requires Linear A corpus-internal support.",
-      "goal26_verdict": {
-        "verdict": "INDETERMINATE",
-        "p_value": 0.1426,
-        "composite": 0.6821,
-        "occurrences": 9,
-        "battery": "corpus distributional validation (Phase 3)"
-      },
-      "goal27_verdict": {
-        "verdict": "REJECTED",
-        "p_value": 0.476,
-        "note": "both competing values rejected in discriminating-context rescore; question reopened",
-        "battery": "corpus validation computational loop"
-      },
+      "notes": "ALTERNATIVE to Ferrara 2022 CH 007→AB09 (se). Documents² pair CH 007 with AB73 mi; Davis takes the pairing into his test of the 21 trios as a set. di Mino reads CH 007 as mi, with the logogram ELBOW, *ma-rpiḳ-.",
       "del_freo_2023_la_tier": "DF-T2"
     },
     {
@@ -163,20 +129,7 @@
       "source": "Davis 2024 in Civitillo, Ferrara & Meissner (eds.) Cretan Hieroglyphic, ch. 8, Table 8.2, 169; Davis 2026, Table 9.2, 343",
       "proposed_by": "Ventris & Chadwick, Documents², 33 fig. 6 (Davis 2024, 168 n. 10; Davis 2026, 342 n. 824); CHIC p. 19 draws no comparandum",
       "graphic_development_type": [],
-      "notes": "ALTERNATIVE to Ferrara 2022 CH 007→AB09 (se). Ventris and Chadwick (Documents²) pair CH 007 with AB73 mi; Davis takes the pairing into his test of the 21 trios as a set.",
-      "goal26_verdict": {
-        "verdict": "INDETERMINATE",
-        "p_value": 0.1122,
-        "composite": 0.6955,
-        "occurrences": 9,
-        "battery": "corpus distributional validation (Phase 3)"
-      },
-      "goal27_verdict": {
-        "verdict": "REJECTED",
-        "p_value": 0.421,
-        "note": "both competing values rejected in discriminating-context rescore; question reopened",
-        "battery": "corpus validation computational loop"
-      },
+      "notes": "ALTERNATIVE to Ferrara 2022 CH 007→AB09 (se). Documents² pair CH 007 with AB73 mi; Davis takes the pairing into his test of the 21 trios as a set. di Mino reads CH 007 as mi, with the logogram ELBOW, *ma-rpiḳ-.",
       "del_freo_2023_la_tier": "DF-T2"
     },
     {
@@ -198,13 +151,6 @@
         "e"
       ],
       "notes": "Source-backed graphic chain; downstream phonetic use requires Linear A corpus-internal support.",
-      "goal26_verdict": {
-        "verdict": "INDETERMINATE",
-        "p_value": 0.0796,
-        "composite": 0.7366,
-        "occurrences": 10,
-        "battery": "corpus distributional validation (Phase 3)"
-      },
       "del_freo_2023_la_tier": "DF-T1"
     },
     {
@@ -224,13 +170,6 @@
         "d"
       ],
       "notes": "Source-backed graphic chain; downstream phonetic use requires Linear A corpus-internal support.",
-      "goal26_verdict": {
-        "verdict": "CONTRA_INDICATED",
-        "p_value": 0.5736,
-        "composite": 0.59,
-        "occurrences": 14,
-        "battery": "corpus distributional validation (Phase 3)"
-      },
       "del_freo_2023_la_tier": "DF-T3"
     },
     {
@@ -253,13 +192,6 @@
         "e"
       ],
       "notes": "Source-backed graphic chain; downstream phonetic use requires Linear A corpus-internal support.",
-      "goal26_verdict": {
-        "verdict": "INDETERMINATE",
-        "p_value": 0.3075,
-        "composite": 0.6062,
-        "occurrences": 53,
-        "battery": "corpus distributional validation (Phase 3)"
-      },
       "del_freo_2023_la_tier": "DF-T1"
     },
     {
@@ -279,13 +211,6 @@
         "d"
       ],
       "notes": "Source-backed graphic chain; downstream phonetic use requires Linear A corpus-internal support.",
-      "goal26_verdict": {
-        "verdict": "INDETERMINATE",
-        "p_value": 0.1794,
-        "composite": 0.7475,
-        "occurrences": 26,
-        "battery": "corpus distributional validation (Phase 3)"
-      },
       "del_freo_2023_la_tier": "DF-T2"
     },
     {
@@ -308,13 +233,6 @@
         "d"
       ],
       "notes": "Source-backed graphic chain; downstream phonetic use requires Linear A corpus-internal support.",
-      "goal26_verdict": {
-        "verdict": "CONTRA_INDICATED",
-        "p_value": 0.7742,
-        "composite": 0.4092,
-        "occurrences": 5,
-        "battery": "corpus distributional validation (Phase 3)"
-      },
       "del_freo_2023_la_tier": "DF-T3"
     },
     {
@@ -330,7 +248,7 @@
       "confidence": "MEDIUM",
       "source": "Younger 2000–2020, in Ferrara, Montecchi & Valério 2022 Appendix 1",
       "graphic_development_type": [],
-      "notes": "In CH, 068 writes *28b. 014 has no value.",
+      "notes": "014 has no value.",
       "del_freo_2023_la_tier": "DF-AOnly"
     },
     {
@@ -348,13 +266,6 @@
       "proposed_by": "CHIC 1996, 19 (Davis 2024, 168 n. 10; Davis 2026, 342 n. 824)",
       "graphic_development_type": [],
       "notes": "Ferrara, Montecchi & Valério (2022, Appendix 1, 97) list the comparison from CHIC, Soldani 2013, Perna 2016 and Younger 2000–2020. Davis tests the 21 trios as a set; no trio has a statistic of its own.",
-      "goal26_verdict": {
-        "verdict": "CONTRA_INDICATED",
-        "p_value": 0.8971,
-        "composite": 0.4385,
-        "occurrences": 6,
-        "battery": "corpus distributional validation (Phase 3)"
-      },
       "del_freo_2023_la_tier": "DF-T3"
     },
     {
@@ -370,7 +281,7 @@
       "confidence": "MEDIUM",
       "source": "CHIC 1996 and Salgarella 2020, in Ferrara, Montecchi & Valério 2022 Appendix 1",
       "graphic_development_type": [],
-      "notes": "A 336 has no published value, and 018 has none.",
+      "notes": "A 336 has no published value. di Mino reads 018 as the logogram DOG, kalbu, writing ka inside words, and *336 as DOG.",
       "del_freo_2023_la_tier": "DF-AOnly"
     },
     {
@@ -392,13 +303,6 @@
         "b"
       ],
       "notes": "Source-backed graphic chain; downstream phonetic use requires Linear A corpus-internal support.",
-      "goal26_verdict": {
-        "verdict": "SUPPORTED",
-        "p_value": 0.0271,
-        "composite": 0.8353,
-        "occurrences": 62,
-        "battery": "corpus distributional validation (Phase 3)"
-      },
       "del_freo_2023_la_tier": "DF-T2"
     },
     {
@@ -406,25 +310,18 @@
       "ch_sign": "CH_020",
       "ch_number": "020",
       "linear_a_sign": "AB13",
-      "linear_a_unicode": "U+1060B",
+      "linear_a_unicode": "U+10626",
       "linear_a_name": "me",
       "linear_b_sign": "B 13",
-      "linear_b_value": "me",
-      "basis": "palaeographic CH->Linear A correspondence",
+      "linear_b_value": "pi",
+      "basis": "palaeographic CH->Mt. Iouktas->Linear A intermediate bridge + corpus distribution",
       "confidence": "HIGH",
       "source": "Ferrara, Montecchi & Valério 2022 Appendix 1",
       "graphic_development_type": [
         "a",
         "e"
       ],
-      "notes": "Source-backed graphic chain (FMV 2022 App. 1–2); downstream phonetic use contra-indicated on the CH corpus (p = 0.8752; the raw Linear A bigram lead for me comes from the (J)A-SA-SA-RA-ME formula in 11 of 13 cases, and me fits only 2 of 6 distinct CH sign pairs). Brice (1989, 6 Fig. 2) bridges CH 020 to L 56 = AB 39 (pi), NOT AB 13 (me = L 84); see CH_020_AB39.",
-      "goal26_verdict": {
-        "verdict": "CONTRA_INDICATED",
-        "p_value": 0.8752,
-        "composite": 0.5271,
-        "occurrences": 10,
-        "battery": "corpus distributional validation (Phase 3)"
-      },
+      "notes": "Primary-plate verification (corpus evaluation,: Brice (1989, 6 Fig. 2) bridges CH 020 (Evans SM I No. 86e bee, misprinted 'P 85') via Mt. Iouktas IO Za 2d.1 (I-PI-NA-MA; KGO 1985, 120 explicitly titled AB 39 = L 56) to Linear A AB 39 (pi). Matches PD 34 BEE = pi, Egyptian bj.t acrophony, and 4/6 distinct CH 020 edges in LA; held at SPECULATIVE under small-corpus guard (n=10, 5 Firm edges).",
       "del_freo_2023_la_tier": "DF-T2"
     },
     {
@@ -432,17 +329,17 @@
       "ch_sign": "CH_020",
       "ch_number": "020",
       "linear_a_sign": "AB39",
-      "linear_a_unicode": "U+10622",
+      "linear_a_unicode": "U+10626",
       "linear_a_name": "pi",
       "linear_b_sign": "B 39",
       "linear_b_value": "pi",
       "basis": "palaeographic CH->Mt. Iouktas->Linear A intermediate bridge + corpus distribution",
       "confidence": "MEDIUM",
-      "source": "Brice 1989, 6 Fig. 2; Karetsou, Godart & Olivier 1985, Kadmos 24, 120 (IO Za 2d.1); di Mino (P3.2)",
+      "source": "Brice 1989, 6 Fig. 2; Karetsou, Godart & Olivier 1985, Kadmos 24, 120 (IO Za 2d.1); di Mino (corpus evaluation)",
       "graphic_development_type": [
         "intermediate_libation_table"
       ],
-      "notes": "Read on the primary plate: Brice (1989, 6 Fig. 2) bridges CH 020 (Evans SM I No. 86e bee, misprinted 'P 85') via Mt. Iouktas IO Za 2d.1 (I-PI-NA-MA; KGO 1985, 120 explicitly titled AB 39 = L 56) to Linear A AB 39 (pi). Matches PD 34 BEE = pi, Egyptian bj.t acrophony, and 4/6 distinct CH 020 edges in LA; held at SPECULATIVE under small-corpus guard (n=10, 5 Firm edges).",
+      "notes": "Primary-plate verification (corpus evaluation,: Brice (1989, 6 Fig. 2) bridges CH 020 (Evans SM I No. 86e bee, misprinted 'P 85') via Mt. Iouktas IO Za 2d.1 (I-PI-NA-MA; KGO 1985, 120 explicitly titled AB 39 = L 56) to Linear A AB 39 (pi). Matches PD 34 BEE = pi, Egyptian bj.t acrophony, and 4/6 distinct CH 020 edges in LA; held at SPECULATIVE under small-corpus guard (n=10, 5 Firm edges).",
       "del_freo_2023_la_tier": "DF-T1"
     },
     {
@@ -459,13 +356,6 @@
       "source": "Meissner & Salgarella 2024, ch. 7 Table 7.1 (p. 145), in Civitillo, Ferrara & Meissner (eds.); cf. Owens (Daidalika)",
       "graphic_development_type": [],
       "notes": "PD 34 ↔ CH 021 ↔ AB39 (pi). Authors explicitly skeptical.",
-      "goal26_verdict": {
-        "verdict": "INDETERMINATE",
-        "p_value": null,
-        "composite": null,
-        "occurrences": 4,
-        "battery": "corpus distributional validation (Phase 3)"
-      },
       "del_freo_2023_la_tier": "DF-T1"
     },
     {
@@ -485,13 +375,6 @@
         "e"
       ],
       "notes": "Source-backed graphic chain; downstream phonetic use requires Linear A corpus-internal support.",
-      "goal26_verdict": {
-        "verdict": "INDETERMINATE",
-        "p_value": null,
-        "composite": null,
-        "occurrences": 1,
-        "battery": "corpus distributional validation (Phase 3)"
-      },
       "del_freo_2023_la_tier": "DF-T2"
     },
     {
@@ -513,13 +396,6 @@
         "e"
       ],
       "notes": "Source-backed graphic chain; downstream phonetic use requires Linear A corpus-internal support.",
-      "goal26_verdict": {
-        "verdict": "INDETERMINATE",
-        "p_value": 0.1967,
-        "composite": 0.712,
-        "occurrences": 13,
-        "battery": "corpus distributional validation (Phase 3)"
-      },
       "del_freo_2023_la_tier": "DF-T1"
     },
     {
@@ -527,22 +403,15 @@
       "ch_sign": "CH_027",
       "ch_number": "027",
       "linear_a_sign": "AB01",
-      "linear_a_unicode": "U+10600",
+      "linear_a_unicode": "U+10668",
       "linear_a_name": "da",
       "linear_b_sign": "B 01",
-      "linear_b_value": "da",
-      "basis": "Table 7.1 PD/CH/LA comparison (Meissner & Salgarella 2024)",
+      "linear_b_value": null,
+      "basis": "palaeographic CH->Linear A correspondence",
       "confidence": "MEDIUM",
       "source": "Meissner & Salgarella 2024, ch. 7 Table 7.1 (p. 145), in Civitillo, Ferrara & Meissner (eds.); cf. Owens (Daidalika)",
       "graphic_development_type": [],
-      "notes": "PD 19 ↔ CH 027 ↔ AB01 (da). Alternative CH sign for AB01; our Ferrara 2022 data has CH 043→AB01.",
-      "goal26_verdict": {
-        "verdict": "INDETERMINATE",
-        "p_value": null,
-        "composite": null,
-        "occurrences": 3,
-        "battery": "corpus distributional validation (Phase 3)"
-      },
+      "notes": "Ferrara, Montecchi and Valério draw 027 from #049.δ and #319 against A 316 on PH 1a.1, PH 8b.1, KH 91.2 and PYR 1.2. The Linear A model reads *316 as a logogram for beans; 027 has no value.",
       "del_freo_2023_la_tier": "DF-T1"
     },
     {
@@ -566,10 +435,10 @@
       "ch_sign": "CH_028",
       "ch_number": "028",
       "linear_a_sign": "AB38",
-      "linear_a_unicode": "U+10621",
+      "linear_a_unicode": "U+10608",
       "linear_a_name": "e",
       "linear_b_sign": "B 38",
-      "linear_b_value": "e",
+      "linear_b_value": "se",
       "basis": "palaeographic CH->Linear A correspondence",
       "confidence": "HIGH",
       "source": "Ferrara, Montecchi & Valério 2022 Appendix 1",
@@ -577,14 +446,7 @@
         "a",
         "b"
       ],
-      "notes": "Source-backed graphic chain; downstream phonetic use requires Linear A corpus-internal support.",
-      "goal26_verdict": {
-        "verdict": "CONTRA_INDICATED",
-        "p_value": 0.8555,
-        "composite": 0.525,
-        "occurrences": 25,
-        "battery": "corpus distributional validation (Phase 3)"
-      },
+      "notes": "se is rejected for 028 in the sign values.",
       "del_freo_2023_la_tier": "DF-T2"
     },
     {
@@ -622,13 +484,6 @@
         "d"
       ],
       "notes": "Source-backed graphic chain; downstream phonetic use requires Linear A corpus-internal support.",
-      "goal26_verdict": {
-        "verdict": "INDETERMINATE",
-        "p_value": 0.087,
-        "composite": 0.7054,
-        "occurrences": 71,
-        "battery": "corpus distributional validation (Phase 3)"
-      },
       "del_freo_2023_la_tier": "DF-T3"
     },
     {
@@ -636,15 +491,15 @@
       "ch_sign": "CH_033",
       "ch_number": "033",
       "linear_a_sign": "AB47",
-      "linear_a_unicode": "U+10628",
+      "linear_a_unicode": "U+10640",
       "linear_a_name": null,
       "linear_b_sign": "B 47",
-      "linear_b_value": null,
+      "linear_b_value": "zu",
       "basis": "palaeographic CH->Linear A correspondence",
       "confidence": "MEDIUM",
       "source": "Younger 2000–2020, in Ferrara, Montecchi & Valério 2022 Appendix 1",
       "graphic_development_type": [],
-      "notes": "AB 47 has no value.",
+      "notes": "CHIC gives 033 as a possible variant of AB 79 on IO Za 6. zu is rejected for 033 in the sign values.",
       "del_freo_2023_la_tier": "DF-UnLB"
     },
     {
@@ -680,13 +535,6 @@
         "c"
       ],
       "notes": "Source-backed graphic chain; downstream phonetic use requires Linear A corpus-internal support.",
-      "goal26_verdict": {
-        "verdict": "INDETERMINATE",
-        "p_value": 0.2483,
-        "composite": 0.7191,
-        "occurrences": 41,
-        "battery": "corpus distributional validation (Phase 3)"
-      },
       "del_freo_2023_la_tier": "DF-T1"
     },
     {
@@ -705,14 +553,7 @@
         "a",
         "e"
       ],
-      "notes": "Source-backed graphic chain; downstream phonetic use requires Linear A corpus-internal support.",
-      "goal26_verdict": {
-        "verdict": "INDETERMINATE",
-        "p_value": null,
-        "composite": null,
-        "occurrences": 3,
-        "battery": "corpus distributional validation (Phase 3)"
-      },
+      "notes": "035 is read su, as AB 58 is. The shape is a square spiral or the plan of an enclosure (Soldani 2013, 96).",
       "del_freo_2023_la_tier": "DF-T1"
     },
     {
@@ -732,13 +573,6 @@
         "e"
       ],
       "notes": "Source-backed graphic chain; downstream phonetic use requires Linear A corpus-internal support.",
-      "goal26_verdict": {
-        "verdict": "INDETERMINATE",
-        "p_value": null,
-        "composite": null,
-        "occurrences": 3,
-        "battery": "corpus distributional validation (Phase 3)"
-      },
       "del_freo_2023_la_tier": "DF-T2"
     },
     {
@@ -760,13 +594,6 @@
         "b"
       ],
       "notes": "Source-backed graphic chain; downstream phonetic use requires Linear A corpus-internal support.",
-      "goal26_verdict": {
-        "verdict": "INDETERMINATE",
-        "p_value": 0.4234,
-        "composite": 0.547,
-        "occurrences": 84,
-        "battery": "corpus distributional validation (Phase 3)"
-      },
       "del_freo_2023_la_tier": "DF-T1"
     },
     {
@@ -784,13 +611,6 @@
       "proposed_by": "CHIC 1996, 19 (Davis 2024, 168 n. 10; Davis 2026, 342 n. 824)",
       "graphic_development_type": [],
       "notes": "CHIC p. 19 sets the ship against the A and B ships (*86). *86 has no agreed Linear B value; Davis leaves it unvalued. Davis tests the 21 trios as a set; no trio has a statistic of its own.",
-      "goal26_verdict": {
-        "verdict": "DEFERRED",
-        "p_value": null,
-        "composite": null,
-        "occurrences": 17,
-        "battery": "corpus distributional validation (Phase 3)"
-      },
       "del_freo_2023_la_tier": "DF-UnLB"
     },
     {
@@ -808,13 +628,6 @@
       "proposed_by": "CHIC 1996, 19 (Davis 2024, 168 n. 10; Davis 2026, 342 n. 824)",
       "graphic_development_type": [],
       "notes": "Alternative to Ferrara 2022 CH 037→AB54. CHIC p. 19 sets CH 041 against AB54. FMV 2022 and Davis 2024 derive AB 54 from distinct CH sign variants (037 vs. 041). Davis tests the 21 trios as a set; no trio has a statistic of its own.",
-      "goal26_verdict": {
-        "verdict": "CONTRA_INDICATED",
-        "p_value": 0.7367,
-        "composite": 0.6138,
-        "occurrences": 24,
-        "battery": "corpus distributional validation (Phase 3)"
-      },
       "del_freo_2023_la_tier": "DF-T2"
     },
     {
@@ -836,13 +649,6 @@
         "b"
       ],
       "notes": "Source-backed graphic chain; downstream phonetic use requires Linear A corpus-internal support.",
-      "goal26_verdict": {
-        "verdict": "SUPPORTED",
-        "p_value": 0.0093,
-        "composite": 0.9806,
-        "occurrences": 71,
-        "battery": "corpus distributional validation (Phase 3)"
-      },
       "del_freo_2023_la_tier": "DF-T1"
     },
     {
@@ -850,11 +656,11 @@
       "ch_sign": "CH_043",
       "ch_number": "043",
       "linear_a_sign": "AB01",
-      "linear_a_unicode": "U+10600",
+      "linear_a_unicode": null,
       "linear_a_name": "da",
       "linear_b_sign": "B 01",
-      "linear_b_value": "da",
-      "basis": "palaeographic CH->Linear A correspondence",
+      "linear_b_value": "so",
+      "basis": "palaeographic CH->Linear B correspondence",
       "confidence": "HIGH",
       "source": "Davis 1964, in Ferrara, Montecchi & Valério 2022 Appendix 1 (Ferrara, Montecchi & Valério derive LA 01 from CH 009, §1.1)",
       "graphic_development_type": [
@@ -862,14 +668,7 @@
         "b",
         "c"
       ],
-      "notes": "Source-backed graphic chain; downstream phonetic use requires Linear A corpus-internal support.",
-      "goal26_verdict": {
-        "verdict": "INDETERMINATE",
-        "p_value": 0.1134,
-        "composite": 0.7055,
-        "occurrences": 6,
-        "battery": "corpus distributional validation (Phase 3)"
-      },
+      "notes": "so has no Linear A sign. It is rejected for 043 in the sign values.",
       "del_freo_2023_la_tier": "DF-T1"
     },
     {
@@ -877,15 +676,15 @@
       "ch_sign": "CH_043",
       "ch_number": "043",
       "linear_a_sign": "A364",
-      "linear_a_unicode": "U+10698",
+      "linear_a_unicode": null,
       "linear_a_name": null,
       "linear_b_sign": null,
-      "linear_b_value": null,
-      "basis": "palaeographic CH->Linear A correspondence",
+      "linear_b_value": "so",
+      "basis": "palaeographic CH->Linear B correspondence",
       "confidence": "MEDIUM",
       "source": "Evans 1921, CHIC 1996, Perna 2016 and Younger 2000–2020 (A 364 or B 12), Soldani 2013 and Salgarella 2020 (A 363 or 364), in Ferrara, Montecchi & Valério 2022 Appendix 1; Ferrara, Montecchi & Valério 2022 Appendix 2 (A 324, 363 or 364, queried)",
       "graphic_development_type": [],
-      "notes": "The Linear A model reads *324 and *364 as one sign, ṯa, which 005 writes in CH as ṯ. 043 has no value.",
+      "notes": "so has no Linear A sign. It is rejected for 043 in the sign values.",
       "del_freo_2023_la_tier": "DF-AOnly"
     },
     {
@@ -893,15 +692,15 @@
       "ch_sign": "CH_043",
       "ch_number": "043",
       "linear_a_sign": "AB11",
-      "linear_a_unicode": "U+1060A",
+      "linear_a_unicode": null,
       "linear_a_name": "po",
       "linear_b_sign": "B 11",
-      "linear_b_value": "po",
-      "basis": "palaeographic CH->Linear A correspondence",
+      "linear_b_value": "so",
+      "basis": "palaeographic CH->Linear B correspondence",
       "confidence": "MEDIUM",
       "source": "Soldani 2013, in Ferrara, Montecchi & Valério 2022 Appendix 1",
       "graphic_development_type": [],
-      "notes": "Soldani names A 363, A 364, AB 11 and B 12 together. po is rejected for 043 in the sign values.",
+      "notes": "so has no Linear A sign. It is rejected for 043 in the sign values.",
       "del_freo_2023_la_tier": "DF-T2"
     },
     {
@@ -935,15 +734,7 @@
       "graphic_development_type": [
         "a"
       ],
-      "notes": "Source-backed graphic chain; downstream phonetic use requires Linear A corpus-internal support. Del Freo (2023, 68 n. 17) notes AB 74 is logogram-only in Linear A; Weingarten (2025, 311–325) traces CH 045 ('saw') → LA AB 74 → LB *235 (wool-plucking comb, after Melena 1987). P3.3: LA AB 74 is 47/47 standalone logographic (0 polysyllabic), whereas CH 045 is 6/6 embedded polysyllabic and CHIC_023 *159bis is HORD (barley), not TELA.",
-      "goal26_verdict": {
-        "verdict": "INDETERMINATE",
-        "p_value": null,
-        "composite": null,
-        "occurrences": 4,
-        "battery": "corpus distributional validation (Phase 3)"
-      },
-      "goal28_verdict": "CONTRA_INDICATED at n=5 expanded-corpus re-test; was INDETERMINATE data-blocked at n=4",
+      "notes": "Source-backed graphic chain; downstream phonetic use requires Linear A corpus-internal support. Del Freo (2023, 68 n. 17) notes AB 74 is logogram-only in Linear A; Weingarten (2025, 311–325) traces CH 045 ('saw') → LA AB 74 → LB *235 (wool-plucking comb, after Melena 1987). corpus evaluation: LA AB 74 is 47/47 standalone logographic (0 polysyllabic), whereas CH 045 is 6/6 embedded polysyllabic and CHIC_023 *159bis is HORD (barley), not TELA.",
       "del_freo_2023_la_tier": "DF-T3"
     },
     {
@@ -959,7 +750,7 @@
       "confidence": "MEDIUM",
       "source": "Evans 1921, Documents², Brice 1991, Soldani 2013, Younger 2000–2020 and Salgarella 2020, in Ferrara, Montecchi & Valério 2022 Appendix 1; Ferrara, Montecchi & Valério 2022 Appendix 2",
       "graphic_development_type": [],
-      "notes": "Ferrara, Montecchi and Valério draw 046 from #049.a, #257.γ, #302.β and #310.γ against A 301 on AP Za 1, IO Za 6 and HT Wa 1029, 1783. The Linear A model reads *301 as na, which 070 writes in CH; 046 has no value. Weingarten (2025, 311–325) traces CH 046 → LA A 301 (inverted vertically, textile/wool administration, pairing with AB 74 on Khania/HT Group II nodules). P3.3: CH 046 is ROLE_BLOCKED (7/11 in 046-044, p=0.000229), paralleling LA A 301's 88.6% standalone nodule rate (240/271; 0 co-occurrence with ZE), while syllabic 046=na fails (#58/58).",
+      "notes": "Ferrara, Montecchi and Valério draw 046 from #049.a, #257.γ, #302.β and #310.γ against A 301 on AP Za 1, IO Za 6 and HT Wa 1029, 1783. The Linear A model reads *301 as na, and 046 is na in CH, beside 070. Weingarten (2025, 311–325) traces CH 046 → LA A 301 (inverted vertically, textile/wool administration, pairing with AB 74 on Khania/HT Group II nodules). Seven of the eleven groups with 046 are the seal formula 046-044; A 301 stands alone on most of its documents, and never beside ZE.",
       "del_freo_2023_la_tier": "DF-AOnly"
     },
     {
@@ -976,14 +767,6 @@
       "source": "Meissner & Salgarella 2024, ch. 7 Table 7.1 (p. 145), in Civitillo, Ferrara & Meissner (eds.); cf. Owens (Daidalika)",
       "graphic_development_type": [],
       "notes": "PD 12 ↔ CH 047 ↔ AB77 (ka). Authors explicitly skeptical: 'implausible in our view'. Alternative: AB78 (qe).",
-      "goal26_verdict": {
-        "verdict": "CONTRA_INDICATED",
-        "p_value": 0.6898,
-        "composite": 0.5931,
-        "occurrences": 23,
-        "battery": "corpus distributional validation (Phase 3)"
-      },
-      "expanded14_verdict": "CANDIDATE: ka beats ke/qe in the 14-sign bridge (clay Z = +3.16, holds under leave-one-out); pictograph doubt stands (cf. *ḫatm- 'ring, seal')",
       "del_freo_2023_la_tier": "DF-T3"
     },
     {
@@ -1001,13 +784,6 @@
       "proposed_by": "CHIC 1996, 19 (Davis 2024, 168 n. 10; Davis 2026, 342 n. 824), against the Linear B form of AB 37 only (Ferrara, Montecchi & Valério 2022, 98 n. 37); also Davis 1964, Soldani 2013 and Perna 2016 (Ferrara, Montecchi & Valério 2022, Appendix 1, 98)",
       "graphic_development_type": [],
       "notes": "Ferrara, Montecchi & Valério list the pair in Appendix 1 (98) and model 049 > AB 37 in Appendix 2 (106), under their tendency e, dots at the edges of strokes discarded (84). Davis tests the 21 trios as a set; no trio has a statistic of its own.",
-      "goal26_verdict": {
-        "verdict": "INDETERMINATE",
-        "p_value": 0.315,
-        "composite": 0.6936,
-        "occurrences": 132,
-        "battery": "corpus distributional validation (Phase 3)"
-      },
       "del_freo_2023_la_tier": "DF-T2"
     },
     {
@@ -1041,19 +817,6 @@
       "proposed_by": "CHIC 1996, 19 (Davis 2024, 168 n. 10; Davis 2026, 342 n. 824)",
       "graphic_development_type": [],
       "notes": "The comparison goes back to CHIC, Brice 1991, Soldani 2013, Perna 2016 and Younger 2000–2020 (Ferrara, Montecchi & Valério 2022, Appendix 1, 99). Davis tests the 21 trios as a set; no trio has a statistic of its own. Facchetti & Negri (2003, 149, 151) place *52/ne in their grid while mooting me on p. 151; Brice (1989, 5–6 Fig. 1) traces ewer P 40 via Mavro Spelio (KN Zf 13/31) to LA L 61.",
-      "goal26_verdict": {
-        "verdict": "INDETERMINATE",
-        "p_value": 0.1067,
-        "composite": 0.6841,
-        "occurrences": 12,
-        "battery": "corpus distributional validation (Phase 3)"
-      },
-      "goal27_verdict": {
-        "verdict": "CANDIDATE",
-        "p_value": 0.011,
-        "note": "re-scored with expanded seeds; formula-final -ne firmed (was p=0.107)",
-        "battery": "corpus validation computational loop"
-      },
       "del_freo_2023_la_tier": "DF-T3"
     },
     {
@@ -1061,15 +824,15 @@
       "ch_sign": "CH_055",
       "ch_number": "055",
       "linear_a_sign": "AB44",
-      "linear_a_unicode": "U+10625",
+      "linear_a_unicode": null,
       "linear_a_name": "ke",
       "linear_b_sign": "B 44",
-      "linear_b_value": "ke",
-      "basis": "palaeographic CH->Linear A correspondence",
+      "linear_b_value": "ro₂",
+      "basis": "palaeographic CH->Linear B correspondence",
       "confidence": "MEDIUM",
       "source": "Younger 2000–2020, in Ferrara, Montecchi & Valério 2022 Appendix 1",
       "graphic_development_type": [],
-      "notes": "In CH, 069 writes ke. ke is rejected for 055 in the sign values.",
+      "notes": "ro₂ has no Linear A sign. It is rejected for 055 in the sign values.",
       "del_freo_2023_la_tier": "DF-T2"
     },
     {
@@ -1093,10 +856,10 @@
       "ch_sign": "CH_058",
       "ch_number": "058",
       "linear_a_sign": "AB69",
-      "linear_a_unicode": "U+10639",
+      "linear_a_unicode": "U+1061C",
       "linear_a_name": "tu",
       "linear_b_sign": "B 69",
-      "linear_b_value": "tu",
+      "linear_b_value": "pu₂",
       "basis": "palaeographic CH->Linear A correspondence",
       "confidence": "MEDIUM",
       "source": "Soldani 2013, in Ferrara, Montecchi & Valério 2022 Appendix 1; Ferrara, Montecchi & Valério 2022, 84–85 and Appendix 2",
@@ -1104,7 +867,7 @@
         "c",
         "d"
       ],
-      "notes": "Ferrara, Montecchi and Valério draw 058 from #053, #123 and #283 β against Linear A TU on PH 2.1, AP Za 2.1, IO Za 2b.1 and KO Za 1b, and give the pair as a clear case of inner strokes reduced to one triangular mark or deleted (2022, 85).",
+      "notes": "Earlier proposal. In CH the value pu₂ is held by 021.",
       "del_freo_2023_la_tier": "DF-T2"
     },
     {
@@ -1128,15 +891,15 @@
       "ch_sign": "CH_059",
       "ch_number": "059",
       "linear_a_sign": "AB10",
-      "linear_a_unicode": "U+10609",
+      "linear_a_unicode": "U+10743",
       "linear_a_name": "u",
       "linear_b_sign": "B 10",
-      "linear_b_value": "u",
+      "linear_b_value": null,
       "basis": "palaeographic CH->Linear A correspondence",
       "confidence": "MEDIUM",
       "source": "Soldani 2013, in Ferrara, Montecchi & Valério 2022 Appendix 1",
       "graphic_development_type": [],
-      "notes": "In CH, 012 writes u. u is rejected for 059 in the sign values.",
+      "notes": "A 704 is a fraction sign; 059 stands inside words (CHIC_004, CHIC_017, CHIC_242).",
       "del_freo_2023_la_tier": "DF-T2"
     },
     {
@@ -1152,7 +915,7 @@
       "confidence": "MEDIUM",
       "source": "CHIC 1996, in Ferrara, Montecchi & Valério 2022 Appendix 1",
       "graphic_development_type": [],
-      "notes": "A 704 is a fraction sign; 059 stands inside words (CHIC_004, CHIC_017, CHIC_242, CHIC_320).",
+      "notes": "A 704 is a fraction sign; 059 stands inside words (CHIC_004, CHIC_017, CHIC_242).",
       "del_freo_2023_la_tier": "DF-AOnly"
     },
     {
@@ -1169,13 +932,6 @@
       "source": "Meissner & Salgarella 2024, ch. 7 Table 7.1 (p. 145), in Civitillo, Ferrara & Meissner (eds.); cf. Owens (Daidalika); Younger 2000–2020, in Ferrara, Montecchi & Valério 2022 Appendix 1",
       "graphic_development_type": [],
       "notes": "PD 23 ↔ CH 062 ↔ AB06 (na); Meissner and Salgarella are explicitly skeptical. Younger compares CH 062 with AB 06 directly.",
-      "goal26_verdict": {
-        "verdict": "CONTRA_INDICATED",
-        "p_value": 0.7621,
-        "composite": 0.5837,
-        "occurrences": 13,
-        "battery": "corpus distributional validation (Phase 3)"
-      },
       "del_freo_2023_la_tier": "DF-T2"
     },
     {
@@ -1193,13 +949,6 @@
       "proposed_by": "CHIC 1996, 19 (Davis 2024, 168 n. 10; Davis 2026, 342 n. 824)",
       "graphic_development_type": [],
       "notes": "CHIC p. 19 sets the doubled zigzag band against the A and B doubled wavy sign (*76). Davis tests the 21 trios as a set; no trio has a statistic of its own.",
-      "goal26_verdict": {
-        "verdict": "DEFERRED",
-        "p_value": null,
-        "composite": null,
-        "occurrences": 4,
-        "battery": "corpus distributional validation (Phase 3)"
-      },
       "del_freo_2023_la_tier": "DF-T3"
     },
     {
@@ -1217,13 +966,6 @@
       "proposed_by": "CHIC 1996, 19 (Davis 2024, 168 n. 10; Davis 2026, 342 n. 824)",
       "graphic_development_type": [],
       "notes": "Evans 1921, Documents², Davis 1964, CHIC, Soldani 2013, Perna 2016 and Younger 2000–2020 all set 070 beside AB 02 (Ferrara, Montecchi & Valério 2022, Appendix 1, 99). Davis tests the 21 trios as a set; no trio has a statistic of its own.",
-      "goal26_verdict": {
-        "verdict": "CONTRA_INDICATED",
-        "p_value": 0.6101,
-        "composite": 0.6495,
-        "occurrences": 69,
-        "battery": "corpus distributional validation (Phase 3)"
-      },
       "del_freo_2023_la_tier": "DF-T1"
     },
     {
@@ -1231,10 +973,10 @@
       "ch_sign": "CH_077",
       "ch_number": "077",
       "linear_a_sign": "AB78",
-      "linear_a_unicode": "U+1063F",
+      "linear_a_unicode": "U+10623",
       "linear_a_name": "qe",
       "linear_b_sign": "B 78",
-      "linear_b_value": "qe",
+      "linear_b_value": "wi",
       "basis": "palaeographic CH->Linear A correspondence",
       "confidence": "MEDIUM",
       "source": "Ferrara, Montecchi & Valério 2022, 84, 90 and Appendix 2, 108; Ferrara, Montecchi & Valério 2021 (Kadmos 60), 19–21; Santamaria 2023, 317–318, Table 6.6; CHIC 1996, 19 (for 074 and 075)",
@@ -1242,7 +984,7 @@
       "graphic_development_type": [
         "d"
       ],
-      "notes": "Ferrara, Montecchi and Valério derive LA 78 from 077 by their tendency d, internal dots discarded or reduced in number (2022, 84), and set 077, labelled '=074/075?', from #003.γ, #038.a, #039.a, #079.a and #095.a against AB 78 on PH 9.a, MA 1.a, MA 1.b and MA Ze 11, in bold as a comparison first proposed there (Appendix 2, 108). Their p. 90 has 'CH 078' for 077, whose glyphs follow the number. The pair builds on their merger of the hapax circles 074 and 075 into 077, with the varying dots of AB 78 as the parallel (2021, 19–21); Olivier and Godart draw AB 78 beside 074 and 075, not beside 077 (CHIC 1996, 19). Younger read 074 and 075 as the numerals 20 and 30 (Ferrara, Montecchi and Valério 2021, 20), and Soldani (2013, 117) finds their likeness to AB 78 accidental. Santamaria (2023, 317–318, Table 6.6) sets CH 077 beside AB 78/qe and finds a variant the two shared in MM II. Facchetti & Negri (2003, 149) also list *74-5/qe.",
+      "notes": "Soldani gathers the forms of 077, 'accomunate dalla netta divisione in due lobi', with Phaistos Disc 40 and sets them beside A40 and B40 wi: the Linear A sign has the ogival outline of some 077 variants, and some B40 forms have an inner division like the oldest (2013, 98–99). He calls the reading 'decisamente dubbia' and notes that no one had proposed these links before him (98 n. 2); in his grid 'H077a?' stands at wi (113). Ferrara, Montecchi and Valério list the pair after him (2022, Appendix 1, 100), and Meissner and Salgarella give AB 40/wi and A 311 for 077 (2024, Table 7.2, 153).",
       "del_freo_2023_la_tier": "DF-T2"
     },
     {
@@ -1277,13 +1019,6 @@
       "proposed_by": "CHIC 1996, 19 (Davis 2024, 168 n. 10; Davis 2026, 342 n. 824)",
       "graphic_development_type": [],
       "notes": "Ferrara, Montecchi and Valério (2022, Appendix 1, 100) list the comparison from Evans 1921, Documents², Davis 1964, CHIC, Perna 2016 and Younger 2000–2020, with A 361 beside AB 26 in Soldani 2013, and derive LA 26 from 092 by their tendency e, dots at the edges of strokes discarded (84–85). Meissner and Salgarella give the same pair and read the picture as a lyre (2024, Table 7.2, 153). Davis tests the 21 trios as a set; no trio has a statistic of its own. Facchetti & Negri (2003, 149, 151) list *92/ru.",
-      "goal26_verdict": {
-        "verdict": "INDETERMINATE",
-        "p_value": 0.3982,
-        "composite": 0.665,
-        "occurrences": 37,
-        "battery": "corpus distributional validation (Phase 3)"
-      },
       "del_freo_2023_la_tier": "DF-T2"
     },
     {
@@ -1301,13 +1036,6 @@
       "proposed_by": "CHIC 1996, 19 (Davis 2024, 168 n. 10; Davis 2026, 342 n. 824)",
       "graphic_development_type": [],
       "notes": "Alternative to Ferrara 2022 CH 028→AB38; CHIC p. 19 sets CH 094 against AB38 e. FMV 2022 and Davis 2024 link AB 38 to distinct CH signs (028 vs. 094). Davis tests the 21 trios as a set; no trio has a statistic of its own. Facchetti & Negri (2003, 149) independently list *94/e.",
-      "goal26_verdict": {
-        "verdict": "INDETERMINATE",
-        "p_value": null,
-        "composite": null,
-        "occurrences": 3,
-        "battery": "corpus distributional validation (Phase 3)"
-      },
       "del_freo_2023_la_tier": "DF-T2"
     },
     {
@@ -1325,13 +1053,6 @@
       "proposed_by": "CHIC 1996, 19 per Davis 2024, 168 n. 10 and Davis 2026, 342 n. 824; CHIC p. 19 draws no comparandum for 095",
       "graphic_development_type": [],
       "notes": "Brice 1965, Godart 1999, Perna 2019 and Younger 2000–2020 compare 095 with AB 60, and Soldani 2013 with AB 13 (Ferrara, Montecchi & Valério 2022, Appendix 1, 100). Davis tests the 21 trios as a set; no trio has a statistic of its own.",
-      "goal26_verdict": {
-        "verdict": "SUPPORTED",
-        "p_value": 0.0477,
-        "composite": 0.6462,
-        "occurrences": 9,
-        "battery": "corpus distributional validation (Phase 3)"
-      },
       "del_freo_2023_la_tier": "DF-T2"
     },
     {
@@ -1340,10 +1061,10 @@
       "ch_number": "056",
       "linear_a_sign": "AB51",
       "linear_b_value": "du",
-      "basis": "corpus-distributional (96x60 similarity matrix -> battery, p=0.028, NWS 0.989 vs best control 0.747)",
+      "basis": "corpus-distributional (96x60 similarity matrix -> comparison, p=0.028, NWS 0.989 vs best control 0.747)",
       "confidence": "CANDIDATE",
       "source": "di Mino (corpus evaluation)",
-      "notes": "Corpus-derived du chain (di Mino; CH 056 = jar/flask per CHIC plates). Published rivals: Facchetti & Negri (2003, 151) / Facchetti (2008, 279 Fig. 5) sV, Waal (2023, 189–190) SIGILLUM? (noting co-occurrence with 044 makes 'seal' less appealing), and Younger ku (cited Waal 2023, 189 n. 20). GRAPHIC_FILTER_PENDING: no palaeographic track to AB 51. P3.1: du beats all sV/ku across 4/4 LA bigram slices + 3 exact LA words; 056≠sa vetoed (4 same-word tokens); Waal SIGILLUM? falsified (18 independent 044 co-occurrences, p=0.640); se retained as open sV rival (019~056 4 minimal pairs p_FWER=0.0016, posL1=0.161).",
+      "notes": "Corpus-derived du chain (di Mino; CH 056 = jar/flask per CHIC plates). Published rivals: Facchetti & Negri (2003, 151) / Facchetti (2008, 279 Fig. 5) sV, Waal (2023, 189–190) SIGILLUM? (noting co-occurrence with 044 makes 'seal' less appealing), and Younger ku (cited Waal 2023, 189 n. 20). GRAPHIC_FILTER_PENDING: no palaeographic track to AB 51. corpus evaluation: du beats all sV/ku across 4/4 LA bigram slices + 3 exact LA words; 056≠sa vetoed (4 same-word tokens); Waal SIGILLUM? falsified (18 independent 044 co-occurrences, p=0.640); se retained as open sV rival (019~056 4 minimal pairs p_FWER=0.0016, posL1=0.161).",
       "del_freo_2023_la_tier": "DF-T3"
     },
     {
@@ -1364,7 +1085,7 @@
       "ch_number": "054",
       "linear_a_sign": "AB80",
       "linear_b_value": "ma",
-      "basis": "corpus-distributional near-miss (p=0.059, NWS 0.920 vs 0.741); feline-form sign per CHIC plates; predicted Egyptian-loan acrophone mjw 'cat'",
+      "basis": "corpus-distributional near-miss (p=0.059, NWS 0.920 vs 0.741); a two-handled jug (CHIC p. 410; Meissner & Salgarella 2024, Table 7.2), not a feline head",
       "confidence": "NEAR_MISS_PENDING_PALAEOGRAPHY",
       "source": "di Mino (corpus evaluation)",
       "notes": "One independent stream (P2a palaeographic comparison vs AB80 forms) from PROBABLE-eligibility.",
@@ -1380,11 +1101,11 @@
       "linear_a_name": "de",
       "linear_b_sign": "B 45",
       "linear_b_value": "de",
-      "basis": "homomorphic comparison (Facchetti & Negri 2003, Appendix I)",
+      "basis": "value only: Facchetti & Negri (2003, 149, 152) give *36 as de and name no Linear A sign; AB 45 is the sign of that value",
       "confidence": "LOW",
       "source": "Facchetti & Negri 2003, Appendix I, 149, 152",
       "graphic_development_type": [],
-      "notes": "Facchetti & Negri (2003, 149, 152) list *36/de (in de-ru ~ de-ru-re = 036-092 ~ 036-092-031). 036 remains Watchlist UNASSIGNED.",
+      "notes": "Facchetti & Negri (2003, 149, 152) list *36/de (in de-ru ~ de-ru-re = 036-092 ~ 036-092-031). 036 holds pe, with de as an alternate.",
       "del_freo_2023_la_tier": "DF-T3"
     },
     {
@@ -1392,15 +1113,15 @@
       "ch_sign": "CH_044",
       "ch_number": "044",
       "linear_a_sign": "AB61",
-      "linear_a_unicode": "U+10635",
+      "linear_a_unicode": "U+1063A",
       "linear_a_name": "o",
       "linear_b_sign": "B 61",
-      "linear_b_value": "o",
-      "basis": "mnemonic homomorphic comparison (Facchetti & Negri 2003, Appendix I)",
+      "linear_b_value": "ko",
+      "basis": "visual comparison (inverted AB 70; Younger, cited Waal 2023)",
       "confidence": "LOW",
       "source": "Facchetti & Negri 2003, Appendix I, 149",
       "graphic_development_type": [],
-      "notes": "Explicitly flagged uncertain by Facchetti & Negri (2003, 149); 044 is ROLE_BLOCKED / UNASSIGNED (Petschaft stamp seal; Waal 2023 SIGILLUM).",
+      "notes": "Rejected on CH corpus (#46/48, p = 0.80); 044 reads mu (Petschaft stamp seal; rival: Waal 2023 SIGILLUM).",
       "del_freo_2023_la_tier": "DF-T3"
     },
     {
@@ -1416,7 +1137,7 @@
       "confidence": "LOW",
       "source": "Younger (Web SignNotes), cited Waal 2023, 189 n. 20",
       "graphic_development_type": [],
-      "notes": "Rejected on CH corpus (#46/48, p = 0.80); 044 is ROLE_BLOCKED / UNASSIGNED (Petschaft stamp seal; Waal 2023 SIGILLUM).",
+      "notes": "Rejected on CH corpus (#46/48, p = 0.80); 044 reads mu (Petschaft stamp seal; rival: Waal 2023 SIGILLUM).",
       "del_freo_2023_la_tier": "DF-T3"
     },
     {
@@ -1427,7 +1148,7 @@
       "linear_a_unicode": "U+1063A",
       "linear_a_name": "ko",
       "linear_b_sign": "B 70",
-      "linear_b_value": "ko",
+      "linear_b_value": "ku",
       "basis": "visual comparison (inverted AB 70 → ku; Younger, cited Waal 2023)",
       "confidence": "LOW",
       "source": "Younger (Web SignNotes), cited Waal 2023, 189 n. 20",
@@ -1448,7 +1169,7 @@
       "confidence": "LOW",
       "source": "Facchetti & Negri 2003, Appendix I, 149, 151–152",
       "graphic_development_type": [],
-      "notes": "Facchetti & Negri (2003, 149, 151–152) list *57/u (u-ru-we, u-ta, u-rja); rival to SPECULATIVE 057 = da (Ferrara 2018 sistrum).",
+      "notes": "Facchetti & Negri (2003, 149, 151–152) list *57/u (u-ru-we, u-ta, u-rja); rival to SPECULATIVE 057 = da, the plough (Ferrara, Montecchi and Valério 2021).",
       "del_freo_2023_la_tier": "DF-T2"
     },
     {

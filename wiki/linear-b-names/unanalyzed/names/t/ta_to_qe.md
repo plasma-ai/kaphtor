@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # ta-to-qe
@@ -41,7 +41,7 @@ Male personal name (No Greek etymology) · `𐀲𐀵𐀤`.
 | Linear B, Knossos | ta-to | candidate | KN As(1) 602 + 650 + 1639 + fr. .3, DAMOS 550. PY Cn 4.4, DAMOS 4373. DMic II 321–322. Killen 2024, 1035 | DMic II 321–322; Killen 2024, 1035 | Direct base form of ta-to-qe, attaching the Mycenaean Greek enclitic conjunction -qe (-kʷe, Attic τε 'and') to the Knossian man's name ta-to (ta-to II in DMic II 321; ta-to¹ in Killen 2024, 1035). Hand 103 writes ka-nu-se-u , ta-to-qe VIR 2 TELA;1̣ 1\[ on KN As(1) 602.3, establishing a coordinated masculine personal name rather than a toponym. |
 | Linear B, Knossos | a-ta-qe / a-ka-sa-no\[-qe | control | KN As(1) 602 + 650 + 1639 + fr. .3–4, DAMOS 550. DMic II 321–322 | DMic II 321–322; DAMOS 550 | Every preserved entry on KN As(1) 602.3–4 coordinates two men's names with enclitic -qe before VIR 2 TELA;1 1: qe-ro a-ta-qe, ka-nu-se-u , ta-to-qe, \]ḍạ-ro , a-ka-sa-no\[-qe, and p̣ẹ-re-\*82-ta , qo-wa-ke-se-u\[-qe. This uniform syntax confirms both ta-to as a man's name and the morpheme boundary before -qe. |
 | Greek proposal | Στάτων / Statos | speculative | KN As(1) 602.3, DAMOS 550. Docs. 425; Lejeune, Mém. I 245 via DMic II 321 n. 2. Killen 2024, 1035 | Ventris and Chadwick, Docs. 425; Lejeune via DMic II 321 n. 2 | Rival: Ventris and Chadwick (Docs. 425, via DMic II p. 321 n. 2) tentatively suggest Statos, and Lejeune compares Στάτων, both compatible with Mycenaean omission of initial s- before t-. Killen (2024, 1035) leaves the Knossian man's name without a Greek gloss. |
-| Linear A | TA-TI | speculative | KN As(1) 602.3, DAMOS 550. HT 26a, HT 97a, Linear A corpus. Baumbach, Minoan Society 8 via DMic II 321 n. 2 | Baumbach via DMic II 321 n. 2 | Rival: Baumbach (via DMic II p. 321 n. 2) compares the Knossian base ta-to with Linear A TA-TI on HT 26a and HT 97a. Final -i shifting to -o matches Mycenaean thematization, though a short t-t nursery-name frame also recurs in Anatolian Tata, Hurrian Tatta, and Eblaite da-du. |
+| Linear A | TA-TI | speculative | KN As(1) 602.3, DAMOS 550. HT 26a, HT 97a, Linear A corpus. Baumbach, Minoan Society 8 via DMic II 321 n. 2 | Baumbach via DMic II 321 n. 2 | Rival: Baumbach (via DMic II p. 321 n. 2) compares the Knossian base ta-to with Linear A TA-TI on HT 26a and HT 97a. Final -i shifting to -o matches Mycenaean thematization, though a short t-t nursery-name frame also recurs in Anatolian Tata, Hurrian Tatta, and Eblaite da-du. Project reading (CANDIDATE, personal_name): Tati—personal name (di Mino, data/linear-a/onomasticon.json s.v. TA-TI, data/lexicon.json s.v. TA-TI) |
 
 ## Attestations (DAMOS)
 

@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # ka-ra-*82
@@ -32,7 +32,7 @@ Male personal name (Footnote only).
 | Standing | Unanalyzed |
 | Greek certainty | Footnote only |
 | Greek candidates | ka-ra-wa-ni-ta |
-| Consonantal skeleton | `k-r-\*82` |
+| Consonantal skeleton | `k-r-*82` |
 | Strata | [[wiki/linear-b-names/guide/strata/py_jn\|Pylos Jn bronzesmiths]] |
 | Undeciphered signs | \*82 ([[wiki/linear-b-names/guide/undeciphered_signs\|all undeciphered-sign names]]) |
 

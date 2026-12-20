@@ -5,14 +5,14 @@ desc: "How the firewalled Linear B onomasticon control layer is compiled: its fi
 tags: [docs, linear-b, onomasticon]
 authors: "di Mino"
 created: 2026-12-11T18:15:00Z
-updated: 2026-12-17T17:33:14Z
+updated: 2026-12-28T03:50:00Z
 ---
 
 # The Linear B Onomasticon
 
 [[docs/_index|..]]
 
-`linear_b_onomasticon.json` ([[data/share-alike/linear-b/_index|data/share-alike/linear-b/]]) is a strictly firewalled control layer of Mycenaean Linear B proper names: **3,448** total entries (**2,567** intact [2,559 active + 8 DMic Supl. 2020 suppressed], **881** fragmentary/editorial; **33** true DMic Supl. 2020 suppressions flagged and excluded from intact denominators; **172** active intact entries flagged `damos_edge_broken_only`). It is built deterministically from the **five-authority union** (DMic I–II ∪ DMic Suplemento 2020 [1,200 matched] ∪ Killen 2024 *New Documents* Glossary [2,420 matched] ∪ Ventris & Chadwick 1956 ∪ `linearb.xyz`) and joined to DAMOS/PTT3 occurrence counts, scribal hands, undeciphered signs (`*18`–`*89`), Nakassis (2013) Pylos prosopography (861 matched across 17 social/economic roles), prosopographical strata, 17 vetted morphological registries, human-readable `name_categories` + `gender`, and read-only Linear A counterparts. Hand-curated scholarly adjudications, rival analyses, and attributable source-level `compared_forms` sit in `linear_b_onomasticon_overrides.json` (**1,108** overrides—**392** curate the entry itself, **369** of them its affiliation, and **1,040** entries carry **3,019** source-level compared forms, `di Mino`, CC BY 4.0).
+`linear_b_onomasticon.json` ([[data/share-alike/linear-b/_index|data/share-alike/linear-b/]]) is a strictly firewalled control layer of Mycenaean Linear B proper names: **3,447** total entries (**2,566** intact [2,558 active + 8 DMic Supl. 2020 suppressed], **881** fragmentary/editorial; **33** true DMic Supl. 2020 suppressions flagged and excluded from intact denominators; **172** active intact entries flagged `damos_edge_broken_only`). It is built deterministically from the **five-authority union** (DMic I–II ∪ DMic Suplemento 2020 [1,200 matched] ∪ Killen 2024 *New Documents* Glossary [2,420 matched] ∪ Ventris & Chadwick 1956 ∪ `linearb.xyz`) and joined to DAMOS/PTT3 occurrence counts, scribal hands, undeciphered signs (`*18`–`*89`), Nakassis (2013) Pylos prosopography (861 matched across 17 social/economic roles), prosopographical strata, 17 vetted morphological registries, human-readable `name_categories` + `gender`, and read-only Linear A counterparts. Hand-curated scholarly adjudications, rival analyses, and attributable source-level `compared_forms` sit in `linear_b_onomasticon_overrides.json` (**1,294** overrides—**614** curate the entry itself, **593** of them its affiliation, and **1,194** entries carry **3,336** source-level compared forms, `di Mino`, CC BY 4.0). Beside the onomasticon in the same folder sits the full **5,932**-document DAMOS Linear B inscription corpus (`linear_b_documents.jsonl`, 22 Mycenaean sites, CC BY-NC-SA 4.0) for direct tablet, KWIC context, site, series, scribal-hand, and SQL querying.
 
 ## Purpose as a Firewalled Control Layer
 
@@ -77,17 +77,17 @@ No verbatim prose from closed scholarly works ships in Kaphtor. Closed handbooks
 
 ## Live Distribution & Scholarly Baseline Convergence
 
-- **Totals:** **3,448** entries (**2,567** intact [2,559 active + 8 DMic Supl. suppressed], **881** fragmentary/editorial).
-- **By `name_categories` (intact):** `personal_name` **2,052** active (**2,060** intact; `gender`: `male` 1,732, `female` 167, `mixed` 20, `unspecified` 141), `place_name` **453**, `ethnonym` **167**, `theonym` **68**, `patronymic` **14**, `ox_name` **6** (`a3-wa`, `a3-wo-ro`, `ke-ra-no`, `po-da-ko`, `to-ma-ko`, `wo-no-qo-so`), `uncertain_name` **13** (`*34-ke-te-si`, `*47-ta-qo`, `*83-re-te`, `a-mi-ke-te-to`, `e-re-u-te-ri`, `i-qo-qe`, `ko-ro-qe`, `pa-zo-jo`, `po-ti-ni-ja-we`, `po-ti-ni-ja-we-jo-jo`, `ro-zo`, `sa-pa-ka-te-ri-ja`, `ti-ta-ma-i`).
-- **By `language_affiliation` (intact / total):** `unknown` 1,876 / 2,741; `mycenaean_greek` 440 / 456; `aegean` 222 / 222; `anatolian` 23 / 23; `cypriot` 3 / 3; `semitic` 2 / 2; `egyptian` 1 / 1.
-- **By `confidence_tier` (total):** `CONFIRMED` 66, `PROBABLE` 462, `CANDIDATE` 181, `SPECULATIVE` 9, `UNANALYZED` 2,730.
-- **Source-level comparisons (`compared_forms`):** **3,019** attributable comparisons across **1,040** entries (**718** of them keep `provenance: "auto_seeded"`, so comparisons never force premature `language_affiliation` changes).
+- **Totals:** **3,447** entries (**2,566** intact [2,558 active + 8 DMic Supl. suppressed], **881** fragmentary/editorial).
+- **By `name_categories` (intact):** `personal_name` **2,051** active (**2,059** intact; `gender`: `male` 1,731, `female` 167, `mixed` 20, `unspecified` 141), `place_name` **453**, `ethnonym` **167**, `theonym` **68**, `patronymic` **14**, `ox_name` **6** (`a3-wa`, `a3-wo-ro`, `ke-ra-no`, `po-da-ko`, `to-ma-ko`, `wo-no-qo-so`), `uncertain_name` **13** (`*34-ke-te-si`, `*47-ta-qo`, `*83-re-te`, `a-mi-ke-te-to`, `e-re-u-te-ri`, `i-qo-qe`, `ko-ro-qe`, `pa-zo-jo`, `po-ti-ni-ja-we`, `po-ti-ni-ja-we-jo-jo`, `ro-zo`, `sa-pa-ka-te-ri-ja`, `ti-ta-ma-i`).
+- **By `language_affiliation` (intact / total):** `unknown` 1,651 / 2,516; `mycenaean_greek` 576 / 592; `aegean` 230 / 230; `semitic` 58 / 58; `anatolian` 23 / 23; `hurrian` 23 / 23; `cypriot` 3 / 3; `egyptian` 2 / 2.
+- **By `confidence_tier` (total):** `CONFIRMED` 66, `PROBABLE` 482, `CANDIDATE` 302, `SPECULATIVE` 90, `UNANALYZED` 2,507.
+- **Source-level comparisons (`compared_forms`):** **3,336** attributable comparisons across **1,194** entries (**682** of them keep `provenance: "auto_seeded"`, so comparisons never force premature `language_affiliation` changes).
 - **KN vs. PY zero-Greek floor (active intact PNs):** KN **38.6%** (`419/1,086`) vs. PY **17.2%** (`149/868`)—**2.25×** ratio (`kn_ap`: 60, `kn_ak`: 14, `kn_da_dg`: 279, `kn_rct`: 242, `kn_collectors`: 30, `kn_d_dual_role`: 4; active undeciphered signs: 92 intact, **63/92 = 68.5%** at KN).
 
 | Metric / Stratum | Published Scholarship | Shipped Onomasticon (Active `intact: true`) |
 | --- | --- | --- |
-| Total Linear B onomastika | Bartoněk (2003, pp. 400–402): ~2,450; Meissner (2019a): ~1,930 PNs | **2,559** active intact (2,567 intact / 3,448 total) |
-| Corpus-wide interpretable vs. opaque | Bartoněk (2003): 28.6% interpretable (~12.2% exact Greek), ~71.4% opaque | `unhedged` 372 (14.5%) + `hedged` 858 (33.5%); `footnote_only` 532 (20.8%) + `none` 797 (31.1%) = **51.9%** without body Greek |
+| Total Linear B onomastika | Bartoněk (2003, pp. 400–402): ~2,450; Meissner (2019a): ~1,930 PNs | **2,558** active intact (2,566 intact / 3,447 total) |
+| Corpus-wide interpretable vs. opaque | Bartoněk (2003): 28.6% interpretable (~12.2% exact Greek), ~71.4% opaque | `unhedged` 372 (14.5%) + `hedged` 857 (33.5%); `footnote_only` 532 (20.8%) + `none` 797 (31.2%) = **52.0%** without body Greek |
 | Knossos (`KN`) intact PNs | Firth (2016, pp. 383–384, 400): **43–44% non-Greek** (57% A / 56% B, RS 13/4); Morpurgo Davies (1999): 59% overall | **38.6%** zero-Greek floor (`419/1,086`); **60.1%** `none`+`fn`; live `onomasticon-firth`: **42.6% A / 41.2% B** non-Greek |
 | Pylos (`PY`) intact PNs | Firth (2016, pp. 383–384, 400): **12–16% non-Greek** (88% A / 84% B, RS 8/4) | **17.2%** zero-Greek floor (`149/868`); **KN/PY = 2.25×**; live `onomasticon-firth`: **9.5% A / 11.8% B** non-Greek |
 | Knossos `Ap` textile women | Baumbach: 82% non-Greek; Firth (2016, pp. 382, 399): **70% A / 63% B non-Greek** | `kn_ap` (*n* = 60): **50.0%** `none`, **78.3%** `none`+`fn` |
@@ -116,7 +116,16 @@ Firth's (2016, pp. 388–395) 13-bucket sign-frequency analysis across **Wilson 
 ## CLI, SQL & Validation
 
 ```bash
-# Lookup & filter via linear_b_query.py
+# Inscription corpus lookup, KWIC context, site/series/scribe & SQL (5,932 DAMOS documents)
+uv run --no-sync python tools/linear_a/linear_b_query.py status --pretty
+uv run --no-sync python tools/linear_a/linear_b_query.py inscription "PY Tn 316"
+uv run --no-sync python tools/linear_a/linear_b_query.py search po-ti-ni-ja --site KN --pretty
+uv run --no-sync python tools/linear_a/linear_b_query.py context pa-si-te-o-i
+uv run --no-sync python tools/linear_a/linear_b_query.py site TH --series Fq --docs
+uv run --no-sync python tools/linear_a/linear_b_query.py scribe 103
+uv run --no-sync python tools/linear_a/linear_b_query.py word pa-de --exact
+
+# Onomasticon lookup & filter via linear_b_query.py
 uv run --no-sync python tools/linear_a/linear_b_query.py onomasticon --token da-i-pi-ta
 uv run --no-sync python tools/linear_a/linear_b_query.py onomasticon --category theonym --intact-only
 uv run --no-sync python tools/linear_a/linear_b_query.py onomasticon --category personal_name --gender female --site KN --stats
@@ -136,6 +145,7 @@ uv run --no-sync python tools/linear_a/linear_b_query.py onomasticon-firth --kn-
 
 # Cross-script LA <-> LB overlap & SQL via DuckDB (lq.py)
 uv run --no-sync python tools/linear_a/lq.py lb-overlap
+uv run --no-sync python tools/linear_a/lq.py sql "SELECT site, COUNT(*) AS docs FROM linear_b_documents GROUP BY 1 ORDER BY 2 DESC LIMIT 10"
 uv run --no-sync python tools/linear_a/lq.py sql "SELECT cat AS category, COUNT(*) AS n FROM linear_b_onomasticon, UNNEST(name_categories) AS t(cat) WHERE intact AND NOT suppressed_in_dmic_supl_2020 GROUP BY 1 ORDER BY 2 DESC"
 
 # Integrity, firewall, MANIFEST pin & closed-source prose-leak validator

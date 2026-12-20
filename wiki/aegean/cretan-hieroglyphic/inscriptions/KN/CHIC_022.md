@@ -49,7 +49,23 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_055|CH_055]] (horned/winged motif or lyre), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_055|CH_055]] (two-handled pot with a sprig), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | γ: X 055-070-049\[ \| δ: \]•-031 |
+| Words | MA\*-NA\*-TA\*\[, \]•-RE |
+| Gloss | portion, ration (ma\*-na\*-ta\*\[, manāt-) ‖ \]•-re |
+| Notes | Knossos crescent stamped twice with the seal CHIC_163, a-na\*-ja. Face γ is whole at its start, after an opening cross that CHIC marks as doubtful, and broken after 049, where a further sign may be lost. Face δ is broken at its start, its first sign is illegible, and 031 is doubtful. |
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/MA_NA_TA\|MA\*-NA\*-TA\*&#91;]] | `055-070-049` | Tier 1 (SPECULATIVE) | portion, ration |
 
 ## Apparatus
 

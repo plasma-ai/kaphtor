@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-17T17:41:36Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # ka-ta-ra-pi
@@ -45,7 +45,7 @@ Instrumental-locative plural of the toponym ka-ta-ra, beside ka-ta-ra-i (DMic I:
 |---|---|---|---|---|---|
 | Aegean toponym in Mycenaean Greek context | ka-ta-ra | candidate | KN V(2) 145.4, DAMOS 139. KN Np(1) 85, DAMOS 81. KN Co 906.1, DAMOS 837. KN D 7773, DAMOS 2638 (\]-ta-ra-pi). DMic I 330; Supl. 2020, 156. Killen 2024, 970. Salgarella 2020, 183 | Olivier, Cambridge Coll. 48; DMic I 330; Salgarella 2020, 183 | Instrumental-locative plural in Greek -āphi of West Cretan ka-ta-ra; Hand 124-F writes underdotted ḳạ-ta-ra-pi on edition line .4 of V(2) 145, and the KT VI editors (144) note a second restoration \]ka-ta-ra-pi on D 7773. Salgarella (2020, 183) observes that locative -pi on Knossian toponyms occurs only in the Room of the Chariot Tablets (ka-ta-ra-pi and su-ki-ri-ta-pi on Dl 47, DAMOS 44). |
 | Greek | Κάτρη | candidate | KN V(2) 145.4, DAMOS 139. Pausanias 8.53.3–4 (Κάτρη, Κατρεύς). DMic I 330 n. 5. Killen 2024, 970 | Georgiev 1958, 109 via DMic I 330 n. 5 | Same Cretan toponymic equation \*Κάτραι (\*Κάτρᾱφι) accepted by Ilievski, Doria, Ventris and Chadwick (Docs.² 551), and Aura Jorro (DMic I 330) against Lejeune's rival Καθαραί (Mém. I 163 n. 15). Both Co 906 and Np(1) 85 anchor the underlying stem in western Crete. |
-| Linear A | KA-TA-RE | speculative | KN V(2) 145.4, DAMOS 139. KH 41.2, GORILA III 68–69. DMic I 330 | Uchitel 2016a; di Mino | Khania fragment \]KA-TA-RE\[ matches the trisyllabic stem preceding Greek -pi (-āphi) and comes from the same West Cretan region. Damage on both edges of KH 41 prevents confirming the full Linear A word. |
+| Linear A | KA-TA-RE | speculative | KN V(2) 145.4, DAMOS 139. KH 41.2, GORILA III 68–69. DMic I 330 | Uchitel 2016a; di Mino | Khania fragment \]KA-TA-RE\[ matches the trisyllabic stem preceding Greek -pi (-āphi) and comes from the same West Cretan region. Damage on both edges of KH 41 prevents confirming the full Linear A word. Project reading (SPECULATIVE, toponym): Katare—Katara, a town of western Crete (place name; Linear B ka-ta-ra) (di Mino, data/linear-a/onomasticon.json s.v. KA-TA-RE, data/lexicon.json s.v. KA-TA-RE) |
 
 ## Attestations (DAMOS)
 

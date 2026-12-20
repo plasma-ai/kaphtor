@@ -9,7 +9,7 @@ site: "Ziros"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-10T16:50:26Z
+updated: 2026-12-21T15:12:00Z
 ---
 
 # CHIC_277—Three-sided prism #277
@@ -56,17 +56,17 @@ updated: 2026-12-10T16:50:26Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: 044-005 \| beta: 092-019-013 &gt;&lt; \| gamma: 044-049 |
-| Words | \[044\]-Ṯ, RU\*-SA-RA, \[044\]-TA\* |
-| Gloss | \[044\]-ṯ \| ru\*-sa-ra \| \[044\]-ta\* |
-| Notes | Green jasper prism from Ziros, with 044-005 on α and 044-049 on γ around ru\*-sa-ra on β. CHIC marks β &gt;&lt;. |
+| Words | MU\*-Ṯ, RU\*-SA-RA, MU\*-TA\* |
+| Gloss | boy (mu\*-ṯ, muṯu) \| friend of the king (ru\*-sa-ra, rūʿ-šar) \| man (mu\*-ta\*, mutu) |
+| Notes | Green jasper prism from Ziros, with 044-005 on α and 044-049 on γ around ru\*-sa-ra on β. CHIC marks β &gt;&lt;. β reads rūʿ-šar, a court title, ru as in ru\*-re Reuel and sa-ra as in i\*-sa-ra yišār; the stroke the editors query between 019 and 013 falls inside šar. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/RU_SA_RA\|RU\*-SA-RA]] | `092-019-013` | Tier 0 (UNASSIGNED) | unassigned group on face β of the Ziros prism CHIC_277 |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | unassigned group of the seals and the Knossos accounts; on the bar CHIC_056 it stands beside each amount at about a tenth of it |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044\|&#91;044&#93;-Ṯ]] | `044-005` | Tier 0 (UNASSIGNED) | unassigned group of the seals and sealings, counted 40\[ on the Knossos bar CHIC_059 |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/RU_SA_RA\|RU\*-SA-RA]] | `092-019-013` | Tier 1 (SPECULATIVE) | friend of the king (court title) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/MU_TA\|MU\*-TA\*]] | `044-049` | Tier 1 (SPECULATIVE) | man, member |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/MU\|MU\*-Ṯ]] | `044-005` | Tier 1 (SPECULATIVE) | boy, infant (seal formula) |
 
 ## Apparatus
 

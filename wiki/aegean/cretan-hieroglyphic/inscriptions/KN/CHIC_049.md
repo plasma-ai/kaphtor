@@ -57,8 +57,8 @@ updated: 2026-12-16T17:26:12Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: X 046-063\[ \| beta: X 057-023 20 \| gamma: X 034-056 6400 \| X 019-040-061 1300\[ |
-| Words | \[046\]-KO\*\[, \[044\]-TA\* 40, DA\*-RI\* 20, \[044\]-TA\* 300, SU-DU 6400, SA-MI\*-TA₂\* 1300\[ |
-| Gloss | Knossos bulk land/estate bar: \[046\]-ko\* \[ \] \| u\*-•-ta\* 200\[ \] \| \[044\]-ta\* 40 ‖ seed-grain (da\*-ri\*, dirʿ) 20 \| \[044\]-ta\* 300 \| … 550 ‖ open field, cultivated land (su-du, ŝadū) 6,400 \| fine flour / groats (sa-mi\*-ta₂\*, samīd-) 1,300\[ ‖ u\*-mi\*-\[004\] 550\[ \] \| … \[ \]160 |
+| Words | NA\*-ME\*\[, MU\*-TA\* 40, DA\*-RI\* 20, MU\*-TA\* 300, SU-DU 6400, SA-MI\*-TA₂\* 1300\[, U\*-MI\* 550\[, JU\*-MU\* 160 |
+| Gloss | Knossos bulk land/estate bar: na\*-me\* \[ \] \| u\*-•-ta\* 200\[ \] \| men (mu\*-ta\*, mutu) 40 ‖ seed-grain (da\*-ri\*, darʿi) 20 \| men 300 \| da\*-\[ \] 550 ‖ open field, cultivated land (su-du, ŝadū) 6,400 \| fine flour / groats (sa-mi\*-ta₂\*, samīd-) 1,300\[ ‖ mothers (u\*-mi\*, ʾumm-), WOMAN (004) 550\[ \] \| days (ju\*-mu\*, yumu) \[ \]160 |
 | Notes | Knossos four-sided bar (CHIC 1996, 101); 046 and 028 on face a and 023 on face b are cut over erasures, and CHIC prints 046 and the 049 of u\*-•-ta\* in italics, as doubtful. Without da\*, su-du 6,400 recurs in the seal formula da\*-su-du. |
 
 ## Lexicon entries attested
@@ -68,7 +68,9 @@ updated: 2026-12-16T17:26:12Z
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_RI\|DA\*-RI\*]] | `057-023` | Tier 1 (SPECULATIVE) | seed, seed-grain |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/SA_MI_TA\|SA-MI\*-TA₂\*]] | `019-040-061` | Tier 1 (SPECULATIVE) | groats, fine flour |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/SU_DU\|SU-DU]] | `034-056` | Tier 1 (SPECULATIVE) | open field, cultivated land |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | unassigned group of the seals and the Knossos accounts; on the bar CHIC_056 it stands beside each amount at about a tenth of it |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/MU_TA\|MU\*-TA\*]] | `044-049` | Tier 1 (SPECULATIVE) | man, member |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/JU_MU\|JU\*-MU\*]] | `088-003` | Tier 1 (SPECULATIVE) | day(s) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/U_MI\|U\*-MI\*]] | `028-040` | Tier 1 (SPECULATIVE) | mother(s), counted as women |
 
 ## Apparatus
 

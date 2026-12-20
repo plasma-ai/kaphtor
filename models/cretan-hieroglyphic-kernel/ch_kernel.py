@@ -8,8 +8,8 @@ Cretan Hieroglyphic is evaluated on the exact same ruler as Linear A and Linear 
   1. CH-Calibrate:
      - Linear B full calibration gate (verifies Greek wins Test I cleanly).
      - Downsampled Linear B & Linear A power curves matched to CH's exact corpus size
-       (`n = 226` non-emblem word types) across anchor coverage levels (`TOP_12`, `TOP_20`,
-       `TOP_24`, `ALL_100%`), establishing the exact statistical power ceiling at `n = 226`.
+       (`n = 225` non-emblem word types) across anchor coverage levels (`TOP_12`, `TOP_20`,
+       `TOP_24`, `ALL_100%`), establishing the exact statistical power ceiling at `n = 225`.
 
   2. CH-Test I (Lexicon-Free Bound-Affix Morphology & Prefix/Suffix Polarity):
      - View A (`view_a_raw_polarity_*`, zero phonetic values): extracts exact stem-containment

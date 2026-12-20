@@ -1,0 +1,948 @@
+{
+  "calibration_shipped": {
+    "ane_combined_plene_full12": {
+      "k_types_per_arm": 3000,
+      "conv": "plene",
+      "semitic_mode": "ane_combined",
+      "perm_mode": "full12",
+      "n_perm": 200,
+      "seconds": 21.5,
+      "summary": {
+        "H1_akkadian_dev": {
+          "n": 15,
+          "sem_wins": 15,
+          "mean_sem_margin_bits": 15.433,
+          "pass_p_sem_margin_05": 8,
+          "pass_p_max_margin_05": 8,
+          "pass_p_l1wo_05": 4
+        },
+        "H1_hebrew_dev": {
+          "n": 15,
+          "sem_wins": 15,
+          "mean_sem_margin_bits": 20.528,
+          "pass_p_sem_margin_05": 11,
+          "pass_p_max_margin_05": 11,
+          "pass_p_l1wo_05": 9
+        },
+        "NEG_greek_dev": {
+          "n": 15,
+          "sem_wins": 0,
+          "mean_sem_margin_bits": -40.406,
+          "pass_p_sem_margin_05": 0,
+          "pass_p_max_margin_05": 0,
+          "pass_p_l1wo_05": 0
+        },
+        "NEG_hittite_dev": {
+          "n": 15,
+          "sem_wins": 0,
+          "mean_sem_margin_bits": -35.506,
+          "pass_p_sem_margin_05": 0,
+          "pass_p_max_margin_05": 0,
+          "pass_p_l1wo_05": 0
+        },
+        "NEG_hurrian_dev": {
+          "n": 15,
+          "sem_wins": 1,
+          "mean_sem_margin_bits": -19.683,
+          "pass_p_sem_margin_05": 0,
+          "pass_p_max_margin_05": 0,
+          "pass_p_l1wo_05": 0
+        },
+        "NEG_luwian_dev": {
+          "n": 11,
+          "sem_wins": 1,
+          "mean_sem_margin_bits": -11.21,
+          "pass_p_sem_margin_05": 0,
+          "pass_p_max_margin_05": 0,
+          "pass_p_l1wo_05": 0
+        },
+        "NEG_sumerian_iso": {
+          "n": 15,
+          "sem_wins": 13,
+          "mean_sem_margin_bits": 4.006,
+          "pass_p_sem_margin_05": 0,
+          "pass_p_max_margin_05": 0,
+          "pass_p_l1wo_05": 0
+        }
+      }
+    },
+    "ane_combined_plene_common8": {
+      "k_types_per_arm": 3000,
+      "conv": "plene",
+      "semitic_mode": "ane_combined",
+      "perm_mode": "common8",
+      "n_perm": 200,
+      "seconds": 21.5,
+      "summary": {
+        "H1_akkadian_dev": {
+          "n": 15,
+          "sem_wins": 15,
+          "mean_sem_margin_bits": 15.433,
+          "pass_p_sem_margin_05": 10,
+          "pass_p_max_margin_05": 10,
+          "pass_p_l1wo_05": 4
+        },
+        "H1_hebrew_dev": {
+          "n": 15,
+          "sem_wins": 15,
+          "mean_sem_margin_bits": 20.528,
+          "pass_p_sem_margin_05": 12,
+          "pass_p_max_margin_05": 12,
+          "pass_p_l1wo_05": 7
+        },
+        "NEG_greek_dev": {
+          "n": 15,
+          "sem_wins": 0,
+          "mean_sem_margin_bits": -40.406,
+          "pass_p_sem_margin_05": 0,
+          "pass_p_max_margin_05": 0,
+          "pass_p_l1wo_05": 0
+        },
+        "NEG_hittite_dev": {
+          "n": 15,
+          "sem_wins": 0,
+          "mean_sem_margin_bits": -35.506,
+          "pass_p_sem_margin_05": 0,
+          "pass_p_max_margin_05": 0,
+          "pass_p_l1wo_05": 0
+        },
+        "NEG_hurrian_dev": {
+          "n": 15,
+          "sem_wins": 1,
+          "mean_sem_margin_bits": -19.683,
+          "pass_p_sem_margin_05": 0,
+          "pass_p_max_margin_05": 0,
+          "pass_p_l1wo_05": 0
+        },
+        "NEG_luwian_dev": {
+          "n": 11,
+          "sem_wins": 1,
+          "mean_sem_margin_bits": -11.21,
+          "pass_p_sem_margin_05": 0,
+          "pass_p_max_margin_05": 0,
+          "pass_p_l1wo_05": 0
+        },
+        "NEG_sumerian_iso": {
+          "n": 15,
+          "sem_wins": 13,
+          "mean_sem_margin_bits": 4.006,
+          "pass_p_sem_margin_05": 5,
+          "pass_p_max_margin_05": 0,
+          "pass_p_l1wo_05": 0
+        }
+      }
+    },
+    "ane_combined_omission_full12": {
+      "k_types_per_arm": 2836,
+      "conv": "omission",
+      "semitic_mode": "ane_combined",
+      "perm_mode": "full12",
+      "n_perm": 200,
+      "seconds": 19.8,
+      "summary": {
+        "H1_akkadian_dev": {
+          "n": 15,
+          "sem_wins": 15,
+          "mean_sem_margin_bits": 17.542,
+          "pass_p_sem_margin_05": 8,
+          "pass_p_max_margin_05": 8,
+          "pass_p_l1wo_05": 6
+        },
+        "H1_hebrew_dev": {
+          "n": 15,
+          "sem_wins": 15,
+          "mean_sem_margin_bits": 16.431,
+          "pass_p_sem_margin_05": 9,
+          "pass_p_max_margin_05": 9,
+          "pass_p_l1wo_05": 6
+        },
+        "NEG_greek_dev": {
+          "n": 15,
+          "sem_wins": 0,
+          "mean_sem_margin_bits": -39.718,
+          "pass_p_sem_margin_05": 0,
+          "pass_p_max_margin_05": 0,
+          "pass_p_l1wo_05": 0
+        },
+        "NEG_hittite_dev": {
+          "n": 15,
+          "sem_wins": 0,
+          "mean_sem_margin_bits": -26.472,
+          "pass_p_sem_margin_05": 0,
+          "pass_p_max_margin_05": 0,
+          "pass_p_l1wo_05": 0
+        },
+        "NEG_hurrian_dev": {
+          "n": 15,
+          "sem_wins": 0,
+          "mean_sem_margin_bits": -16.075,
+          "pass_p_sem_margin_05": 0,
+          "pass_p_max_margin_05": 0,
+          "pass_p_l1wo_05": 0
+        },
+        "NEG_luwian_dev": {
+          "n": 12,
+          "sem_wins": 1,
+          "mean_sem_margin_bits": -11.807,
+          "pass_p_sem_margin_05": 0,
+          "pass_p_max_margin_05": 0,
+          "pass_p_l1wo_05": 0
+        },
+        "NEG_sumerian_iso": {
+          "n": 15,
+          "sem_wins": 7,
+          "mean_sem_margin_bits": 2.308,
+          "pass_p_sem_margin_05": 0,
+          "pass_p_max_margin_05": 0,
+          "pass_p_l1wo_05": 0
+        }
+      }
+    }
+  },
+  "linear_a_sweeps": {
+    "ane_combined_plene_full12": {
+      "k_types_per_arm": 3000,
+      "conv": "plene",
+      "semitic_mode": "ane_combined",
+      "perm_mode": "full12",
+      "n_perm": 2000,
+      "seconds": 19.0,
+      "slices": {
+        "IO_ZA_2_7": {
+          "slice": "IO_ZA_2_7",
+          "n_types": 7,
+          "k_types_per_arm": 3000,
+          "perm_mode": "full12",
+          "n_perm": 2000,
+          "winner": "semitic",
+          "tot_bits": {
+            "semitic": -11.025,
+            "anatolian": -16.396,
+            "hurrian": -12.935,
+            "greek": -17.552
+          },
+          "sem_margin_bits": 1.91,
+          "z_sem_margin": -0.151,
+          "p_sem_tot": 0.75362,
+          "p_sem_margin": 0.54623,
+          "p_max_margin": 0.68566,
+          "l1wo_dropped_word": "JA-DI-KI-TU",
+          "l1wo_sem_margin_bits": -1.329,
+          "p_l1wo_margin": 0.76812,
+          "n_pos_words": 3,
+          "top_word_share": 0.839,
+          "words": [
+            {
+              "word": "A-TA-I-*301-WA-JA",
+              "scores": {
+                "semitic": -5.595,
+                "anatolian": -6.733,
+                "hurrian": -4.548,
+                "greek": -7.059
+              },
+              "winner": "hurrian",
+              "focal_margin": -1.046,
+              "best_rival": "hurrian",
+              "focal_trace": [
+                "A-TA-I[bg/oov:-2.7b]",
+                "*[opaque]",
+                "WA-JA[stem:-0.1b]"
+              ],
+              "rival_trace": [
+                "A-TA-I[exact:+1.0b]",
+                "*[opaque]",
+                "WA[aff]",
+                "JA[aff]"
+              ]
+            },
+            {
+              "word": "JA-DI-KI-TU",
+              "scores": {
+                "semitic": 1.352,
+                "anatolian": -1.912,
+                "hurrian": -1.887,
+                "greek": -1.712
+              },
+              "winner": "semitic",
+              "focal_margin": 3.064,
+              "best_rival": "greek",
+              "focal_trace": [
+                "JA-DI-KI-TU[bg/oov:+0.8b]"
+              ],
+              "rival_trace": [
+                "JA-DI-KI-TU[bg/oov:-2.7b]"
+              ]
+            },
+            {
+              "word": "JA-SA-SA-RA-ME",
+              "scores": {
+                "semitic": -1.646,
+                "anatolian": -1.845,
+                "hurrian": -1.854,
+                "greek": -1.928
+              },
+              "winner": "semitic",
+              "focal_margin": 0.199,
+              "best_rival": "anatolian",
+              "focal_trace": [
+                "JA-SA-SA-RA-ME[bg/oov:-2.7b]"
+              ],
+              "rival_trace": [
+                "JA-SA-SA-RA-ME[bg/oov:-2.7b]"
+              ]
+            },
+            {
+              "word": "U-NA-KA-NA-SI",
+              "scores": {
+                "semitic": -1.692,
+                "anatolian": -0.943,
+                "hurrian": -1.66,
+                "greek": -1.868
+              },
+              "winner": "anatolian",
+              "focal_margin": -0.749,
+              "best_rival": "anatolian",
+              "focal_trace": [
+                "U-NA-KA-NA-SI[bg/oov:-2.6b]"
+              ],
+              "rival_trace": [
+                "U-NA-KA-NA-SI[bg/oov:-2.5b]"
+              ]
+            },
+            {
+              "word": "I-PI-NA-MA",
+              "scores": {
+                "semitic": -0.26,
+                "anatolian": -0.99,
+                "hurrian": 0.348,
+                "greek": -0.724
+              },
+              "winner": "hurrian",
+              "focal_margin": -0.608,
+              "best_rival": "hurrian",
+              "focal_trace": [
+                "I-PI-NA-MA[skel:-0.9b]"
+              ],
+              "rival_trace": [
+                "I-PI-NA-MA[skel:-0.3b]"
+              ]
+            },
+            {
+              "word": "SI-RU-TE",
+              "scores": {
+                "semitic": -0.64,
+                "anatolian": -1.572,
+                "hurrian": -1.032,
+                "greek": -1.859
+              },
+              "winner": "semitic",
+              "focal_margin": 0.391,
+              "best_rival": "hurrian",
+              "focal_trace": [
+                "SI-RU-TE[skel:-1.3b]"
+              ],
+              "rival_trace": [
+                "SI-RU-TE[skel:-1.7b]"
+              ]
+            },
+            {
+              "word": "TA-NA-RA-TE-U-TI-NU",
+              "scores": {
+                "semitic": -2.543,
+                "anatolian": -2.4,
+                "hurrian": -2.302,
+                "greek": -2.402
+              },
+              "winner": "hurrian",
+              "focal_margin": -0.241,
+              "best_rival": "hurrian",
+              "focal_trace": [
+                "TA-NA-RA-TE-U-TI[bg/oov:-2.7b]",
+                "NU[aff]"
+              ],
+              "rival_trace": [
+                "TA-NA-RA-TE-U-TI[bg/oov:-2.7b]",
+                "NU[aff]"
+              ]
+            }
+          ]
+        },
+        "CORE_RECURRING_4": {
+          "slice": "CORE_RECURRING_4",
+          "n_types": 4,
+          "k_types_per_arm": 3000,
+          "perm_mode": "full12",
+          "n_perm": 2000,
+          "winner": "hurrian",
+          "tot_bits": {
+            "semitic": -9.573,
+            "anatolian": -11.094,
+            "hurrian": -9.094,
+            "greek": -12.714
+          },
+          "sem_margin_bits": -0.48,
+          "z_sem_margin": -0.273,
+          "p_sem_tot": 0.65267,
+          "p_sem_margin": 0.5977,
+          "p_max_margin": 0.82409,
+          "l1wo_dropped_word": "SI-RU-TE",
+          "l1wo_sem_margin_bits": -0.871,
+          "p_l1wo_margin": 0.62069,
+          "n_pos_words": 2,
+          "top_word_share": 0.663,
+          "words": [
+            {
+              "word": "A-TA-I-*301-WA-JA",
+              "scores": {
+                "semitic": -5.595,
+                "anatolian": -6.733,
+                "hurrian": -4.548,
+                "greek": -7.059
+              },
+              "winner": "hurrian",
+              "focal_margin": -1.046,
+              "best_rival": "hurrian",
+              "focal_trace": [
+                "A-TA-I[bg/oov:-2.7b]",
+                "*[opaque]",
+                "WA-JA[stem:-0.1b]"
+              ],
+              "rival_trace": [
+                "A-TA-I[exact:+1.0b]",
+                "*[opaque]",
+                "WA[aff]",
+                "JA[aff]"
+              ]
+            },
+            {
+              "word": "JA-SA-SA-RA-ME",
+              "scores": {
+                "semitic": -1.646,
+                "anatolian": -1.845,
+                "hurrian": -1.854,
+                "greek": -1.928
+              },
+              "winner": "semitic",
+              "focal_margin": 0.199,
+              "best_rival": "anatolian",
+              "focal_trace": [
+                "JA-SA-SA-RA-ME[bg/oov:-2.7b]"
+              ],
+              "rival_trace": [
+                "JA-SA-SA-RA-ME[bg/oov:-2.7b]"
+              ]
+            },
+            {
+              "word": "U-NA-KA-NA-SI",
+              "scores": {
+                "semitic": -1.692,
+                "anatolian": -0.943,
+                "hurrian": -1.66,
+                "greek": -1.868
+              },
+              "winner": "anatolian",
+              "focal_margin": -0.749,
+              "best_rival": "anatolian",
+              "focal_trace": [
+                "U-NA-KA-NA-SI[bg/oov:-2.6b]"
+              ],
+              "rival_trace": [
+                "U-NA-KA-NA-SI[bg/oov:-2.5b]"
+              ]
+            },
+            {
+              "word": "SI-RU-TE",
+              "scores": {
+                "semitic": -0.64,
+                "anatolian": -1.572,
+                "hurrian": -1.032,
+                "greek": -1.859
+              },
+              "winner": "semitic",
+              "focal_margin": 0.391,
+              "best_rival": "hurrian",
+              "focal_trace": [
+                "SI-RU-TE[skel:-1.3b]"
+              ],
+              "rival_trace": [
+                "SI-RU-TE[skel:-1.7b]"
+              ]
+            }
+          ]
+        },
+        "FORMULA_FAMILY_ALL_39": {
+          "slice": "FORMULA_FAMILY_ALL_39",
+          "n_types": 39,
+          "k_types_per_arm": 3000,
+          "perm_mode": "full12",
+          "n_perm": 2000,
+          "winner": "semitic",
+          "tot_bits": {
+            "semitic": -82.052,
+            "anatolian": -108.334,
+            "hurrian": -102.763,
+            "greek": -112.14
+          },
+          "sem_margin_bits": 20.71,
+          "z_sem_margin": 0.376,
+          "p_sem_tot": 0.86757,
+          "p_sem_margin": 0.35132,
+          "p_max_margin": 0.35582,
+          "l1wo_dropped_word": "I-DA-MI",
+          "l1wo_sem_margin_bits": 15.142,
+          "p_l1wo_margin": 0.45777,
+          "n_pos_words": 22,
+          "top_word_share": 0.228
+        },
+        "FORMULA_FAMILY_EXCL_32": {
+          "slice": "FORMULA_FAMILY_EXCL_32",
+          "n_types": 32,
+          "k_types_per_arm": 3000,
+          "perm_mode": "full12",
+          "n_perm": 2000,
+          "winner": "semitic",
+          "tot_bits": {
+            "semitic": -71.028,
+            "anatolian": -91.938,
+            "hurrian": -89.828,
+            "greek": -94.588
+          },
+          "sem_margin_bits": 18.8,
+          "z_sem_margin": 0.641,
+          "p_sem_tot": 0.86607,
+          "p_sem_margin": 0.25387,
+          "p_max_margin": 0.25637,
+          "l1wo_dropped_word": "I-DA-MI",
+          "l1wo_sem_margin_bits": 13.232,
+          "p_l1wo_margin": 0.3913,
+          "n_pos_words": 19,
+          "top_word_share": 0.274
+        }
+      }
+    },
+    "ane_combined_plene_common8": {
+      "k_types_per_arm": 3000,
+      "conv": "plene",
+      "semitic_mode": "ane_combined",
+      "perm_mode": "common8",
+      "n_perm": 2000,
+      "seconds": 19.4,
+      "slices": {
+        "IO_ZA_2_7": {
+          "slice": "IO_ZA_2_7",
+          "n_types": 7,
+          "k_types_per_arm": 3000,
+          "perm_mode": "common8",
+          "n_perm": 2000,
+          "winner": "semitic",
+          "tot_bits": {
+            "semitic": -11.025,
+            "anatolian": -16.396,
+            "hurrian": -12.935,
+            "greek": -17.552
+          },
+          "sem_margin_bits": 1.91,
+          "z_sem_margin": -0.887,
+          "p_sem_tot": 0.63018,
+          "p_sem_margin": 0.8081,
+          "p_max_margin": 0.81759,
+          "l1wo_dropped_word": "JA-DI-KI-TU",
+          "l1wo_sem_margin_bits": -1.329,
+          "p_l1wo_margin": 0.94403,
+          "n_pos_words": 3,
+          "top_word_share": 0.839
+        },
+        "CORE_RECURRING_4": {
+          "slice": "CORE_RECURRING_4",
+          "n_types": 4,
+          "k_types_per_arm": 3000,
+          "perm_mode": "common8",
+          "n_perm": 2000,
+          "winner": "hurrian",
+          "tot_bits": {
+            "semitic": -9.573,
+            "anatolian": -11.094,
+            "hurrian": -9.094,
+            "greek": -12.714
+          },
+          "sem_margin_bits": -0.48,
+          "z_sem_margin": -0.972,
+          "p_sem_tot": 0.84108,
+          "p_sem_margin": 0.83758,
+          "p_max_margin": 0.83958,
+          "l1wo_dropped_word": "SI-RU-TE",
+          "l1wo_sem_margin_bits": -0.871,
+          "p_l1wo_margin": 0.83608,
+          "n_pos_words": 2,
+          "top_word_share": 0.663
+        },
+        "FORMULA_FAMILY_ALL_39": {
+          "slice": "FORMULA_FAMILY_ALL_39",
+          "n_types": 39,
+          "k_types_per_arm": 3000,
+          "perm_mode": "common8",
+          "n_perm": 2000,
+          "winner": "semitic",
+          "tot_bits": {
+            "semitic": -82.052,
+            "anatolian": -108.334,
+            "hurrian": -102.763,
+            "greek": -112.14
+          },
+          "sem_margin_bits": 20.71,
+          "z_sem_margin": -0.242,
+          "p_sem_tot": 0.55522,
+          "p_sem_margin": 0.57421,
+          "p_max_margin": 0.57421,
+          "l1wo_dropped_word": "I-DA-MI",
+          "l1wo_sem_margin_bits": 15.142,
+          "p_l1wo_margin": 0.71964,
+          "n_pos_words": 22,
+          "top_word_share": 0.228
+        },
+        "FORMULA_FAMILY_EXCL_32": {
+          "slice": "FORMULA_FAMILY_EXCL_32",
+          "n_types": 32,
+          "k_types_per_arm": 3000,
+          "perm_mode": "common8",
+          "n_perm": 2000,
+          "winner": "semitic",
+          "tot_bits": {
+            "semitic": -71.028,
+            "anatolian": -91.938,
+            "hurrian": -89.828,
+            "greek": -94.588
+          },
+          "sem_margin_bits": 18.8,
+          "z_sem_margin": 0.166,
+          "p_sem_tot": 0.51574,
+          "p_sem_margin": 0.42279,
+          "p_max_margin": 0.42279,
+          "l1wo_dropped_word": "I-DA-MI",
+          "l1wo_sem_margin_bits": 13.232,
+          "p_l1wo_margin": 0.62169,
+          "n_pos_words": 19,
+          "top_word_share": 0.274
+        }
+      }
+    },
+    "ane_combined_omission_full12": {
+      "k_types_per_arm": 2836,
+      "conv": "omission",
+      "semitic_mode": "ane_combined",
+      "perm_mode": "full12",
+      "n_perm": 2000,
+      "seconds": 19.5,
+      "slices": {
+        "IO_ZA_2_7": {
+          "slice": "IO_ZA_2_7",
+          "n_types": 7,
+          "k_types_per_arm": 2836,
+          "perm_mode": "full12",
+          "n_perm": 2000,
+          "winner": "semitic",
+          "tot_bits": {
+            "semitic": -8.766,
+            "anatolian": -14.605,
+            "hurrian": -12.37,
+            "greek": -17.451
+          },
+          "sem_margin_bits": 3.604,
+          "z_sem_margin": 0.168,
+          "p_sem_tot": 0.65267,
+          "p_sem_margin": 0.42679,
+          "p_max_margin": 0.49575,
+          "l1wo_dropped_word": "JA-DI-KI-TU",
+          "l1wo_sem_margin_bits": -0.93,
+          "p_l1wo_margin": 0.71814,
+          "n_pos_words": 3,
+          "top_word_share": 0.879
+        },
+        "CORE_RECURRING_4": {
+          "slice": "CORE_RECURRING_4",
+          "n_types": 4,
+          "k_types_per_arm": 2836,
+          "perm_mode": "full12",
+          "n_perm": 2000,
+          "winner": "semitic",
+          "tot_bits": {
+            "semitic": -8.658,
+            "anatolian": -10.607,
+            "hurrian": -8.672,
+            "greek": -12.78
+          },
+          "sem_margin_bits": 0.014,
+          "z_sem_margin": -0.218,
+          "p_sem_tot": 0.63718,
+          "p_sem_margin": 0.57721,
+          "p_max_margin": 0.9925,
+          "l1wo_dropped_word": "JA-SA-SA-RA-ME",
+          "l1wo_sem_margin_bits": -0.3,
+          "p_l1wo_margin": 0.61469,
+          "n_pos_words": 2,
+          "top_word_share": 0.519
+        },
+        "FORMULA_FAMILY_ALL_39": {
+          "slice": "FORMULA_FAMILY_ALL_39",
+          "n_types": 39,
+          "k_types_per_arm": 2836,
+          "perm_mode": "full12",
+          "n_perm": 2000,
+          "winner": "semitic",
+          "tot_bits": {
+            "semitic": -68.917,
+            "anatolian": -105.029,
+            "hurrian": -97.178,
+            "greek": -112.21
+          },
+          "sem_margin_bits": 28.261,
+          "z_sem_margin": 0.703,
+          "p_sem_tot": 0.75912,
+          "p_sem_margin": 0.25137,
+          "p_max_margin": 0.25187,
+          "l1wo_dropped_word": "I-DA-MI",
+          "l1wo_sem_margin_bits": 19.837,
+          "p_l1wo_margin": 0.38481,
+          "n_pos_words": 22,
+          "top_word_share": 0.275
+        },
+        "FORMULA_FAMILY_EXCL_32": {
+          "slice": "FORMULA_FAMILY_EXCL_32",
+          "n_types": 32,
+          "k_types_per_arm": 2836,
+          "perm_mode": "full12",
+          "n_perm": 2000,
+          "winner": "semitic",
+          "tot_bits": {
+            "semitic": -60.151,
+            "anatolian": -90.424,
+            "hurrian": -84.808,
+            "greek": -94.76
+          },
+          "sem_margin_bits": 24.657,
+          "z_sem_margin": 0.905,
+          "p_sem_tot": 0.74913,
+          "p_sem_margin": 0.18941,
+          "p_max_margin": 0.1904,
+          "l1wo_dropped_word": "I-DA-MI",
+          "l1wo_sem_margin_bits": 16.233,
+          "p_l1wo_margin": 0.35432,
+          "n_pos_words": 19,
+          "top_word_share": 0.33
+        }
+      }
+    },
+    "ba_only_plene_full12": {
+      "k_types_per_arm": 3000,
+      "conv": "plene",
+      "semitic_mode": "ba_only",
+      "perm_mode": "full12",
+      "n_perm": 2000,
+      "seconds": 19.5,
+      "slices": {
+        "IO_ZA_2_7": {
+          "slice": "IO_ZA_2_7",
+          "n_types": 7,
+          "k_types_per_arm": 3000,
+          "perm_mode": "full12",
+          "n_perm": 2000,
+          "winner": "hurrian",
+          "tot_bits": {
+            "semitic": -14.428,
+            "anatolian": -16.652,
+            "hurrian": -13.35,
+            "greek": -17.797
+          },
+          "sem_margin_bits": -1.078,
+          "z_sem_margin": -0.236,
+          "p_sem_tot": 0.84808,
+          "p_sem_margin": 0.61369,
+          "p_max_margin": 0.74413,
+          "l1wo_dropped_word": "SI-RU-TE",
+          "l1wo_sem_margin_bits": -1.929,
+          "p_l1wo_margin": 0.68416,
+          "n_pos_words": 3,
+          "top_word_share": 0.523
+        },
+        "CORE_RECURRING_4": {
+          "slice": "CORE_RECURRING_4",
+          "n_types": 4,
+          "k_types_per_arm": 3000,
+          "perm_mode": "full12",
+          "n_perm": 2000,
+          "winner": "hurrian",
+          "tot_bits": {
+            "semitic": -9.477,
+            "anatolian": -11.225,
+            "hurrian": -9.297,
+            "greek": -12.738
+          },
+          "sem_margin_bits": -0.18,
+          "z_sem_margin": 0.221,
+          "p_sem_tot": 0.51174,
+          "p_sem_margin": 0.42429,
+          "p_max_margin": 0.90605,
+          "l1wo_dropped_word": "SI-RU-TE",
+          "l1wo_sem_margin_bits": -1.031,
+          "p_l1wo_margin": 0.57371,
+          "n_pos_words": 2,
+          "top_word_share": 0.649
+        },
+        "FORMULA_FAMILY_ALL_39": {
+          "slice": "FORMULA_FAMILY_ALL_39",
+          "n_types": 39,
+          "k_types_per_arm": 3000,
+          "perm_mode": "full12",
+          "n_perm": 2000,
+          "winner": "semitic",
+          "tot_bits": {
+            "semitic": -87.529,
+            "anatolian": -109.235,
+            "hurrian": -104.067,
+            "greek": -112.639
+          },
+          "sem_margin_bits": 16.538,
+          "z_sem_margin": 1.0,
+          "p_sem_tot": 0.77861,
+          "p_sem_margin": 0.16442,
+          "p_max_margin": 0.18541,
+          "l1wo_dropped_word": "I-DA-MI",
+          "l1wo_sem_margin_bits": 10.03,
+          "p_l1wo_margin": 0.27086,
+          "n_pos_words": 18,
+          "top_word_share": 0.287
+        },
+        "FORMULA_FAMILY_EXCL_32": {
+          "slice": "FORMULA_FAMILY_EXCL_32",
+          "n_types": 32,
+          "k_types_per_arm": 3000,
+          "perm_mode": "full12",
+          "n_perm": 2000,
+          "winner": "semitic",
+          "tot_bits": {
+            "semitic": -73.101,
+            "anatolian": -92.583,
+            "hurrian": -90.717,
+            "greek": -94.842
+          },
+          "sem_margin_bits": 17.616,
+          "z_sem_margin": 1.496,
+          "p_sem_tot": 0.70315,
+          "p_sem_margin": 0.06797,
+          "p_max_margin": 0.07496,
+          "l1wo_dropped_word": "I-DA-MI",
+          "l1wo_sem_margin_bits": 11.108,
+          "p_l1wo_margin": 0.16342,
+          "n_pos_words": 15,
+          "top_word_share": 0.312
+        }
+      }
+    },
+    "ba_only_plene_common8": {
+      "k_types_per_arm": 3000,
+      "conv": "plene",
+      "semitic_mode": "ba_only",
+      "perm_mode": "common8",
+      "n_perm": 2000,
+      "seconds": 19.6,
+      "slices": {
+        "IO_ZA_2_7": {
+          "slice": "IO_ZA_2_7",
+          "n_types": 7,
+          "k_types_per_arm": 3000,
+          "perm_mode": "common8",
+          "n_perm": 2000,
+          "winner": "hurrian",
+          "tot_bits": {
+            "semitic": -14.428,
+            "anatolian": -16.652,
+            "hurrian": -13.35,
+            "greek": -17.797
+          },
+          "sem_margin_bits": -1.078,
+          "z_sem_margin": -1.115,
+          "p_sem_tot": 0.78061,
+          "p_sem_margin": 0.87856,
+          "p_max_margin": 0.77311,
+          "l1wo_dropped_word": "SI-RU-TE",
+          "l1wo_sem_margin_bits": -1.929,
+          "p_l1wo_margin": 0.90255,
+          "n_pos_words": 3,
+          "top_word_share": 0.523
+        },
+        "CORE_RECURRING_4": {
+          "slice": "CORE_RECURRING_4",
+          "n_types": 4,
+          "k_types_per_arm": 3000,
+          "perm_mode": "common8",
+          "n_perm": 2000,
+          "winner": "hurrian",
+          "tot_bits": {
+            "semitic": -9.477,
+            "anatolian": -11.225,
+            "hurrian": -9.297,
+            "greek": -12.738
+          },
+          "sem_margin_bits": -0.18,
+          "z_sem_margin": -0.193,
+          "p_sem_tot": 0.42679,
+          "p_sem_margin": 0.57321,
+          "p_max_margin": 0.89955,
+          "l1wo_dropped_word": "SI-RU-TE",
+          "l1wo_sem_margin_bits": -1.031,
+          "p_l1wo_margin": 0.67066,
+          "n_pos_words": 2,
+          "top_word_share": 0.649
+        },
+        "FORMULA_FAMILY_ALL_39": {
+          "slice": "FORMULA_FAMILY_ALL_39",
+          "n_types": 39,
+          "k_types_per_arm": 3000,
+          "perm_mode": "common8",
+          "n_perm": 2000,
+          "winner": "semitic",
+          "tot_bits": {
+            "semitic": -87.529,
+            "anatolian": -109.235,
+            "hurrian": -104.067,
+            "greek": -112.639
+          },
+          "sem_margin_bits": 16.538,
+          "z_sem_margin": 0.188,
+          "p_sem_tot": 0.38581,
+          "p_sem_margin": 0.4063,
+          "p_max_margin": 0.4063,
+          "l1wo_dropped_word": "I-DA-MI",
+          "l1wo_sem_margin_bits": 10.03,
+          "p_l1wo_margin": 0.56372,
+          "n_pos_words": 18,
+          "top_word_share": 0.287
+        },
+        "FORMULA_FAMILY_EXCL_32": {
+          "slice": "FORMULA_FAMILY_EXCL_32",
+          "n_types": 32,
+          "k_types_per_arm": 3000,
+          "perm_mode": "common8",
+          "n_perm": 2000,
+          "winner": "semitic",
+          "tot_bits": {
+            "semitic": -73.101,
+            "anatolian": -92.583,
+            "hurrian": -90.717,
+            "greek": -94.842
+          },
+          "sem_margin_bits": 17.616,
+          "z_sem_margin": 0.86,
+          "p_sem_tot": 0.25287,
+          "p_sem_margin": 0.1974,
+          "p_max_margin": 0.1974,
+          "l1wo_dropped_word": "I-DA-MI",
+          "l1wo_sem_margin_bits": 11.108,
+          "p_l1wo_margin": 0.36732,
+          "n_pos_words": 15,
+          "top_word_share": 0.312
+        }
+      }
+    }
+  }
+}

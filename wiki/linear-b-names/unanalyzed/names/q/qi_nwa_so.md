@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # qi-nwa-so
@@ -43,7 +43,7 @@ Male personal name (No Greek etymology) · `𐀥𐁅𐀰`.
 | Linear B, Knossos | qa-nwa-so | candidate | KN Dc 1515.B, DAMOS 1351. DMic II 205. KN Dl 943.B, DAMOS 871. DMic II 184 | di Mino | The place name after a-ko-i-da has qa. Before da-wo the herder’s name has qi. The two signs -nwa-so agree. |
 | Linear B, Knossos | qa-nu-wa-so | control | KN Dc 1515.B, DAMOS 1351. DMic II 205. KN As 1516.17, DAMOS 1352. DMic II 184 s.vv. qa-nu-wa-so, qa-nwa-so | di Mino | A man in the personnel list. Compare nu-wa beside nwa. The initial vowel still differs. |
 | Linear B, Knossos | ke-nu-wa-so | control | KN Dc 1515.B, DAMOS 1351. DMic II 205. KN Uf 839.b, DAMOS 772. DMic I 343 | di Mino | Expanding nwa to nu-wa would still require qi beside ke. The category of ke-nu-wa-so is uncertain. |
-| Linear A | KI-NU | weak | KN Dc 1515.B, DAMOS 1351. DMic II 205. ARKH 3a.4, GORILA III 9. Linear A lexicon s.v. KI-NU | di Mino | KI-NU GRA 13. The proposed Kīnu requires qi for ki, nu-wa for nwa and an explanation of -wa-so. |
+| Linear A | KI-NU | weak | KN Dc 1515.B, DAMOS 1351. DMic II 205. ARKH 3a.4, GORILA III 9. Linear A lexicon s.v. KI-NU | di Mino | KI-NU GRA 13. The proposed Kīnu requires qi for ki, nu-wa for nwa and an explanation of -wa-so. Project reading (CANDIDATE, personal_name): Kīnu—personal name, 'the True One' (kīnu 'true, reliable') (di Mino, data/linear-a/onomasticon.json s.v. KI-NU, data/lexicon.json s.v. KI-NU) |
 | Hurrian onomastic context, Šušarrā | ki-in-nu | control | KN Dc 1515.B, DAMOS 1351. DMic II 205. Šemšara 2:94 apud Monti 2017, 408 s.v. Kinnu | di Mino | Kinnu gives another possible ki-nu sequence. It supplies neither the initial labiovelar nor the w of nwa. |
 
 ## Attestations (DAMOS)

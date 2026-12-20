@@ -56,16 +56,16 @@ updated: 2026-12-10T22:11:12Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | beta: 006-057-092 0 \| gamma: 057-023 &gt;&lt; |
-| Words | QA\*-DA\*-RU, DA\*-RI\* |
-| Gloss | pot (qa\*-da\*-ru, qadr-) \| seed-grain (da\*-ri\*, dirʿ) |
-| Notes | Three-sided prism of dark green jasper (Berlin SM FG 58; CHIC 1996, 247). The Knossos bar CHIC_063 counts qa\*-da\*-ru 105\[, and the bar CHIC_049 counts da\*-ri\* 20. 006 = qa is still to be tested against the groups with 062 and 033. |
+| Words | QA\*-DA\*-RU\*, DA\*-RI\* |
+| Gloss | pot (qa\*-da\*-ru\*, qadr-) \| seed-grain (da\*-ri\*, darʿi) |
+| Notes | Three-sided prism of dark green jasper (Berlin SM FG 58; CHIC 1996, 247). The Knossos bar CHIC_063 counts qa\*-da\*-ru\* 105\[, and the bar CHIC_049 counts da\*-ri\* 20. 006 = qa is still to be tested against the groups with 062 and 033. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_RI\|DA\*-RI\*]] | `057-023` | Tier 1 (SPECULATIVE) | seed, seed-grain |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/QA_DA_RU\|QA\*-DA\*-RU]] | `006-057-092` | Tier 1 (SPECULATIVE) | pot, round-bottomed bowl |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/QA_DA_RU\|QA\*-DA\*-RU\*]] | `006-057-092` | Tier 1 (SPECULATIVE) | pot, round-bottomed bowl |
 
 ## Source
 

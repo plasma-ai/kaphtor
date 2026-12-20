@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-18T02:54:55Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # wo-*82-ni-jo
@@ -32,7 +32,7 @@ updated: 2026-12-18T02:54:55Z
 | Standing | Candidate |
 | Greek certainty | Footnote only |
 | Greek candidates | wo-twa-ni-jo |
-| Consonantal skeleton | `w-\*82-n-y` |
+| Consonantal skeleton | `w-*82-n-y` |
 | Root or stratum | Pre-Greek / Aegean stem wo-\*82-ni-jo |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]] |
 | Undeciphered signs | \*82 ([[wiki/linear-b-names/guide/undeciphered_signs\|all undeciphered-sign names]]) |

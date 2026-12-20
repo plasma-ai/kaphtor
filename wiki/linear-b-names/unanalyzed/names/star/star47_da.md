@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:51Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # *47-da
@@ -31,7 +31,7 @@ Place name (Footnote only).
 | Standing | Unanalyzed |
 | Greek certainty | Footnote only |
 | Greek candidates | Ἰδος, Λάδαν, δάρδα |
-| Consonantal skeleton | `\*47-d` |
+| Consonantal skeleton | `*47-d` |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_rct\|Knossos Room of the Chariot Tablets]] |
 | Undeciphered signs | \*47 ([[wiki/linear-b-names/guide/undeciphered_signs\|all undeciphered-sign names]]) |
 

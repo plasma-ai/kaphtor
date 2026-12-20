@@ -49,6 +49,22 @@ updated: 2026-12-07T22:45:49Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_060|CH_060]] (right-angle crook / carpenter's square), [[wiki/aegean/cretan-hieroglyphic/signs/CH_009|CH_009]] (mitten).
 
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | alpha: ⟦•⟧ 060-009 &gt;&lt; \| beta: vacat |
+| Words | TA\*-I\* |
+| Gloss | Tai (ta\*-i\*, personal name) |
+| Notes | Clay medallion, broken at the top, with one inscribed face and no numeral (HM 1657; CHIC 1996, 130–131), read from 060. CHIC marks a sign as erased beside the name. |
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/TA_I\|TA\*-I\*]] | `060-009` | Tier 1 (SPECULATIVE) | Tai (personal name) |
+
 ## Apparatus
 
 a &#91;&#91; &#93;&#93; accidentel ou non (peut-etre tout sur &#91;&#91; &#93;&#93;).

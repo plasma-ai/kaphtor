@@ -6,12 +6,12 @@
     "documents": 1603
   },
   "lexicon": {
-    "entries": 800,
+    "entries": 804,
     "tiers": {
       "CONFIRMED": 19,
-      "PROBABLE": 79,
-      "CANDIDATE": 285,
-      "SPECULATIVE": 417
+      "PROBABLE": 80,
+      "CANDIDATE": 283,
+      "SPECULATIVE": 422
     }
   },
   "translations": {
@@ -19,11 +19,11 @@
     "incomplete": 125
   },
   "sign_values": {
-    "total": 42,
+    "total": 43,
     "resolved": 5,
-    "phonemic": 18,
+    "phonemic": 19,
     "logographic": 24
   },
-  "names": 396,
+  "names": 398,
   "semitic_roots": 5189
 }

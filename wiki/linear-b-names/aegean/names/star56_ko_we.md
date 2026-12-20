@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN", "TI"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # *56-ko-we
@@ -30,7 +30,7 @@ updated: 2026-12-17T21:48:24Z
 | Language layer | [[wiki/linear-b-names/aegean/_index\|Aegean]] |
 | Standing | Confirmed |
 | Greek certainty | No Greek etymology |
-| Consonantal skeleton | `\*56-k-w` |
+| Consonantal skeleton | `*56-k-w` |
 | Root or stratum | Pre-Greek / Minoan toponymic stem \*56-ko-we- (cf. qi-ko-we-e) |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]] |
 | Undeciphered signs | \*56 ([[wiki/linear-b-names/guide/undeciphered_signs\|all undeciphered-sign names]]) |

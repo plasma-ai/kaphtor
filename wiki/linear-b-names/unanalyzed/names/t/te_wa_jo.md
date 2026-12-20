@@ -8,7 +8,7 @@ form: "te-wa-jo"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "footnote_only"
-substantive: false
+substantive: true
 sites: ["KN", "PY"]
 created: 2026-12-13T14:02:17Z
 updated: 2026-12-13T14:34:21Z
@@ -35,6 +35,14 @@ Male personal name (Footnote only) · `𐀳𐀷𐀍`.
 | Greek candidates | Διρο, Διροιος, Θεα, Θεαίος |
 | Consonantal skeleton | `t-w-y` |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_rct\|Knossos Room of the Chariot Tablets]] |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Akkadian context at Ugarit | te-wa-a | candidate | RS 17.129:14, ORACC P503565. Kinlaw 1967, 119 | di Mino | Tewa, a householder. Greek -ios would complete the Linear B spelling. The language of the name is unknown. |
+| Greek proposal | Θεαῖος | control | DMic II 344 n. 1 | Georgiev via DMic | Landau criticizes the proposal. |
+| Cretan Hieroglyphic | TE-WI\* | speculative | CHIC_043, Knossos. Cretan Hieroglyphic lexicon s.v. TE-WI\* | di Mino | Tewi, a personal name. Nuzi has Te-wi-ia and Te-wi-e, whose element tew is possibly Hurrian (NPN 155, 266). |
 
 ## Pylos prosopography (Nakassis 2013)
 

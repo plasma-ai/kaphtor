@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # di-ka-ta-ro
@@ -41,7 +41,7 @@ Male personal name (No Greek etymology) · `𐀇𐀏𐀲𐀫`.
 |---|---|---|---|---|---|
 | Mycenaean Greek | di-ka-ta-de | candidate | KN As 566.1, Dd 2010.B, DAMOS 517, 1460. DMic I 174. KN Fp 7.2, F 866.2, DAMOS 7, 799. Killen 2024, 946 | Killen on the destination, comparison by di Mino | Diktān-de ‘to Dicte’. Compare di-ka-ta- in the man’s name at su-ri-mo. The shared spelling leaves -ro unexplained. |
 | Mycenaean Greek | di-ka-ta-jo | control | KN As 566.1, Dd 2010.B, DAMOS 517, 1460. DMic I 174. KN Fp 1.2, DAMOS 1. Killen 2024, 946 | Killen on the ethnic, comparison by di Mino | di-ka-ta-jo di-we ‘to Zeus of Dicte’. The attested ethnic has -jo. No ethnic in -ro follows from it. |
-| Linear A | JA-DI-KI-TE-TE | held | KN As 566.1, Dd 2010.B, DAMOS 517, 1460. DMic I 174. PK Za 8, PK Za 15, GORILA IV 41. Linear A lexicon s.v. JA-DI-KI-TE-TE | di Mino | The proposed feminine nisbe rests on the Dicte comparison. KI-TE beside ka-ta. No independent support for deriving the man’s name from the mountain. |
+| Linear A | JA-DI-KI-TE-TE | held | KN As 566.1, Dd 2010.B, DAMOS 517, 1460. DMic I 174. PK Za 8, PK Za 15, GORILA IV 41. Linear A lexicon s.v. JA-DI-KI-TE-TE | di Mino | The proposed feminine nisbe rests on the Dicte comparison. KI-TE beside ka-ta. No independent support for deriving the man’s name from the mountain. Project reading (PROBABLE, theonym): yā Diqqitet—O Diktaean (f.), the feminine nisbe of Dikte (di Mino, data/linear-a/onomasticon.json s.v. JA-DI-KI-TE-TE, data/lexicon.json s.v. JA-DI-KI-TE-TE) |
 
 ## Attestations (DAMOS)
 

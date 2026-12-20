@@ -9,7 +9,7 @@ site: "Haghia Triada"
 support: "Tablet"
 period: "LMIB"
 translation: "complete"
-words: ["A-KA-RU", "KI-RE-TA-NA", "OLE+E", "OLE+U"]
+words: ["A-KA-RU", "KI-RE-TA-NA", "OLE+A", "OLE+E", "OLE+U"]
 created: 2026-10-24T16:17:50Z
 updated: 2026-12-08T00:04:16Z
 ---
@@ -62,14 +62,14 @@ Unicode (Linear A block):
 
 **PROBABLE**, complete.
 
-> Agaru, field or estate account: pressed oil (OLE+U) 20\[…\], A-oil 17, ghee (OLE+E) 3\[…\]. \[…\] Kretan, the Cretan: pressed oil (OLE+U) 54\[…\]. \[…\] A-oil 47. Isolated tally: 1.
+> Agaru, field or estate account: pressed oil (OLE+U) 20\[…\], first-pressed oil (OLE+A) 17, pure oil (OLE+E) 3\[…\]. \[…\] Kretan, the Cretan: pressed oil (OLE+U) 54\[…\]. \[…\] first-pressed oil (OLE+A) 47. Isolated tally: 1.
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
 | [[wiki/linear-a/words/A/A_KA_RU\|A-KA-RU]] | Agaru | field, estate (heading) | PROBABLE | PROBABLE (lexicon) |
 | [[wiki/linear-a/words/O/OLE_plus_U\|OLE+U]] | ʿuṣār | pressed oil (ʿuṣār) | CANDIDATE | CANDIDATE (lexicon) |
-| [[wiki/linear-a/words/O/OLE_plus_A\|OLE+A]] | \[ideogram\] | olive oil subtype A |  |  |
-| [[wiki/linear-a/words/O/OLE_plus_E\|OLE+E]] | ḥemʾat | ghee (OLE with E) | SPECULATIVE | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/O/OLE_plus_A\|OLE+A]] | ḫalṣu | first-pressed oil (OLE with A) | SPECULATIVE | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/O/OLE_plus_E\|OLE+E]] | ellu | pure oil (OLE with E) | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/K/KI_RE_TA_NA\|KI-RE-TA-NA]] | Kretan | Cretan (gentilic: 'of Crete') | CONFIRMED | CONFIRMED (lexicon) |
 
 ### Notes
@@ -79,11 +79,11 @@ GORILA I, p. 5 shows right-edge losses after 20, 3, and 54, and left-edge damage
 ### Source
 
 - Gordon 1966: A-KA-RU, KI-RE-TA-NA
-- di Mino: OLE+U, OLE+E
+- di Mino: OLE+U, OLE+A, OLE+E
 
 ## Lexicon words citing this document
 
-[[wiki/linear-a/words/A/A_KA_RU|A-KA-RU]], [[wiki/linear-a/words/K/KI_RE_TA_NA|KI-RE-TA-NA]], [[wiki/linear-a/words/O/OLE_plus_E|OLE+E]], [[wiki/linear-a/words/O/OLE_plus_U|OLE+U]].
+[[wiki/linear-a/words/A/A_KA_RU|A-KA-RU]], [[wiki/linear-a/words/K/KI_RE_TA_NA|KI-RE-TA-NA]], [[wiki/linear-a/words/O/OLE_plus_A|OLE+A]], [[wiki/linear-a/words/O/OLE_plus_E|OLE+E]], [[wiki/linear-a/words/O/OLE_plus_U|OLE+U]].
 
 ## Corpus note
 

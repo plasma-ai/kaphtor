@@ -8,10 +8,10 @@ form: "pu-ko-to"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "footnote_only"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # pu-ko-to
@@ -34,6 +34,13 @@ Male personal name (Footnote only) · `𐀢𐀒𐀵`.
 | Greek certainty | Footnote only |
 | Greek candidates | Δελφῶν, Κάρπων, Καρπίνες, Καρπουλίδης, Πίντος, Πανασός, Πνυσος, Πνυτ |
 | Consonantal skeleton | `p-k-t` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Ugarit | pur-ku-da | speculative | RS 17.319:19; Kinlaw 1967, 95 | di Mino | Purkuda, a man, father of Muniya. With r unwritten and Greek -os it gives every sign, with o for u. The name is spelled with d, so pu-ko-do is the expected spelling. |
+| Nuzi | Pu-ku-un-ta | speculative | NPN 118 | di Mino | Puku-anta, a man. With n unwritten and Greek -os it gives every sign, with o for u. Hurrian voices a stop after n (Wilhelm, "Hurrian," 98), so do is expected for to. |
 
 ## Attestations (DAMOS)
 

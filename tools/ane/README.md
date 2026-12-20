@@ -18,6 +18,7 @@ The remote clients fetch one bounded page per call, cache it, and send a project
 | `query_diconab.py` | One public DiCoNab query page or inscription record | remote |
 | `query_elephantine.py` | One public Elephantine query, object or text page | remote |
 | `query_hathitrust.py` | The pages of a HathiTrust volume (search-only ones included) that hold a token, from its HTRC Extracted Features file (CC BY 4.0, doi:10.13012/R2TE-C227); `docs/corpora/hathitrust-search-only-volumes.md` | remote |
+| `query_hurro_urartian_glossary.py` | Read-only lookup over the shipped ORACC Hurrian (`xhu`, 154 unique lemmas + 121 `dcclt/signlists` mirrors) and Urartian (`xur`, 754 `ecut` lemmas) glossary (`data/share-alike/oracc-hurro-urartian/`) with NFKD folding and `--lang`, `--project`, `--gloss`, `--all-projects`, `--stats` | local |
 | `query_idai_gazetteer.py` | Bounded, cached lookup in the public iDAI.gazetteer API | remote |
 | `query_place_authorities.py` | Pleiades and Trismegistos place records (iDAI records are not shipped) | local |
 | `query_portal_common.py` | Shared safeguards for the remote clients | — |

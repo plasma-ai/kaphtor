@@ -42,18 +42,18 @@ Four tests decide a reading's tier. They are judgments recorded on the reading's
 4. **Structural fit:** the value fits the CV grid and the Proto-Semitic consonant inventory.
 
 Tests 1 and 4 assume a Semitic language: they rank readings within that hypothesis and do not test it. Unanchored
-form-only matching—both bulk consonant-skeleton lookup (`shoresh-preregistration.md`, §0) and whole-corpus CV
+form-only matching—both bulk consonant-skeleton lookup (`shoresh-v2-preregistration.md`, §1) and whole-corpus CV
 word-shape models (Tests A & B in `models/language-id-kernel/README.md`)—saturates or collapses to vowel-core
 macro-typology and cannot test genetic affiliation. The tests of
-the hypothesis itself are `shoresh-preregistration.md` (Amendments A1–A23, plus code addenda A24–A25 in
-`tools/core/shoresh_cv.py` and `tools/core/shoresh_kernel_bridge.py`) and the deterministic, zero-LLM
-twelve-test probabilistic suite (Tests A–L) in `models/language-id-kernel/` (`preregistration-draft.md`,
+the hypothesis itself are the directional Aegean-CV five-family engine (`shoresh-v2-preregistration.md`,
+`tools/core/shoresh_v2/`) and the deterministic, zero-LLM
+thirteen-test probabilistic suite (Tests A–M) in `models/language-id-kernel/` (`preregistration-draft.md`,
 `kernel-specs.md`, `reference.md` and `replication-guide.md`), which runs under strict Linear B sign values alone and supersedes the
 earlier standalone pre-registrations preserved in git history (`paradigm-b`, `meaning-shuffle`, `protocol-c` and
 `d7-structural`).
 
-The competitor null rescores every Semitic match against the Luwian, Egyptian, Hurrian and Hattic keys
-(`shoresh-usage.md`, The competitor null).
+Direct five-family scoring rescores every Semitic match against Luwian, Egyptian, Hurrian and Hattic under the same
+Aegean scribal channel (`shoresh-v2-preregistration.md`, §2).
 
 ## Prohibited readings
 

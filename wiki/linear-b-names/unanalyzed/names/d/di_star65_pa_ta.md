@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # di-*65-pa-ta
@@ -32,7 +32,7 @@ Female personal name (Hedged Greek: Διαφάντας, Διωφάντας, δι
 | Standing | Unanalyzed |
 | Greek certainty | Hedged Greek |
 | Greek candidates | Διαφάντας, Διωφάντας, διφαντα, ὀφα |
-| Consonantal skeleton | `d-\*65-p-t` |
+| Consonantal skeleton | `d-*65-p-t` |
 | Undeciphered signs | \*65 ([[wiki/linear-b-names/guide/undeciphered_signs\|all undeciphered-sign names]]) |
 
 ## Attestations (DAMOS)

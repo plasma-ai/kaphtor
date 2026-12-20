@@ -8,7 +8,7 @@ form: "a-da-ra-ko"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "hedged"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
 updated: 2026-12-13T14:34:21Z
@@ -33,6 +33,12 @@ Male personal name (Hedged Greek: Ανδρ, Ανδραρχος, Ινσασχος
 | Greek certainty | Hedged Greek |
 | Greek candidates | Ανδρ, Ανδραρχος, Ινσασχος, άνδρ, άρχω, δραγόβρας |
 | Consonantal skeleton | `d-r-k` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Eblaite | a-da-ra-gu₂ | speculative | ARET 3 106, ARET 12 849. Pagan 1998 | di Mino | Yaʾtarak-u, 'he was generous(?)' (Pagan). The root has t, and the Knossos name is broken at the end. Rival: Greek \*Andrarkhos or Andragoras (DMic I 25). |
 
 ## Attestations (DAMOS)
 

@@ -8,7 +8,7 @@ form: "a-ka-me-ne"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "hedged"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
 updated: 2026-12-13T14:34:21Z
@@ -34,6 +34,12 @@ Male personal name (Hedged Greek: Αλκαμένη, Αχαίοι, Αχαμένη
 | Greek candidates | Αλκαμένη, Αχαίοι, Αχαμένη, μένος, ἀλκή |
 | Consonantal skeleton | `k-m-n` |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_rct\|Knossos Room of the Chariot Tablets]] |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Hurrian, Mari | a-ga-me-ni | candidate | Monti 2017, 218 | di Mino | Aka-menni, 'The sibling came up'. At Ugarit Akmeni is a father's name (Kinlaw 1967, 19). The Knossos name may continue after the break. Rival: Greek Alkamenēs (DMic I 32). |
 
 ## Attestations (DAMOS)
 

@@ -42,6 +42,7 @@ Male personal name (No Greek etymology) · `𐀏𐀢𐀫`.
 | Hurrian | ka-ap-ú-lu | speculative | Šemšara 2:94, Monti 2017 p. 408, Šušarrā register s.v. Kapulu | di Mino (corpus evaluation) | Monti normalizes kab=o/ul=o. This older name supports a Hurrian alternative for the Ugarit comparison. It cannot establish a route to Crete. |
 | Greek | \*Κάμπυλος | candidate | DMic I 317 n. 1, citing Ilievski, Acta Myc. II 270, 278–279 | Ilievski via DMic | Greek καμπύλος fits with unexpressed nasal before p, r-series for l and unwritten final s. The KN V(4) 832.2 roster gives no distinguishing description. |
 | Linear A | KA-PO-RU | weak | HT 115a.5, GORILA I 189. DMic Supl. 2020 p. 151 s.v. ka-pu-ro | Landenius Enegren p. 128 via DMic Supl. | Middle PO differs from pu even if final -u and -o alternate. The administrative entry followed by 1 need not denote a person. |
+| Amorite, Tuttul | ga-bu-lum | candidate | Buck 2018, 328 | di Mino | Gabūlum, a man. With Greek -os it gives every sign. The same list has ja-sa-ro. |
 
 ## Attestations (DAMOS)
 

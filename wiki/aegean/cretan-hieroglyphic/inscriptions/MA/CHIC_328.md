@@ -45,25 +45,28 @@ updated: 2026-12-10T22:11:12Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_062|CH_062]] (headed pin / vertical stylus), [[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]] (twin peaks / mountain), [[wiki/aegean/cretan-hieroglyphic/signs/CH_002|CH_002]] (waisted two-lobed outline (bust or jar)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross), [[wiki/aegean/cretan-hieroglyphic/signs/CH_025|CH_025]] (single upright leafy branch / stalk), [[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_051|CH_051]] (upright dagger / spearhead with tang and pommel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_094|CH_094]] (barred arch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_077|CH_077]] (pomegranate (paired dotted/seeded lobes / twin hanging fruits)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_029|CH_029]] (branching fern / palm frond).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_062|CH_062]] (headed pin / vertical stylus), [[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]] (twin peaks / mountain), [[wiki/aegean/cretan-hieroglyphic/signs/CH_002|CH_002]] (waisted two-lobed outline (bust or jar)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross), [[wiki/aegean/cretan-hieroglyphic/signs/CH_025|CH_025]] (single upright leafy branch / stalk), [[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_051|CH_051]] (upright dagger / spearhead with tang and pommel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_094|CH_094]] (arched building front), [[wiki/aegean/cretan-hieroglyphic/signs/CH_077|CH_077]] (pomegranate (paired dotted/seeded lobes / twin hanging fruits)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_029|CH_029]] (branching fern / palm frond).
 
 ## Tiered reading / translation
 
 | Field | Value |
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
-| Focus sequence | closing clause: 034-056-077-049 \| 038-029 |
-| Words | \[062\]-SU-PU\*-DU-NA\*-A₂\*-SA-\[051\]-NA\*-E\*, SU-DU-RU-TA\*, JA-TE\* |
-| Gloss | \[062\]-su-pu\*-du-na\*-a₂\*-sa-\[051\]-na\*-e\*, within it su-pu\* 'basin' (suppu) and na\*-a₂\*-sa 'serpent' (naḥaš) \| inscription (su-du-ru-ta\*, šiṭirt-) \| ja-te\* (cf. Linear A PH Zb 4 I-JA-TE) |
-| Notes | Blue limestone offering table from Malia (HM E 415), the longest continuous Cretan Hieroglyphic inscription, sixteen signs; 062, which CHIC prints in italics, as doubtful, and 051 have no value. |
+| Focus sequence | 062 \| 034-002 \| 056-070 \| 025-019 \| 051-070-094 \| 034-056-077-049 \| 038-029 |
+| Words | SU-PU\*, DU-NA\*, TE-SA, PA\*-NA\*-E\*, SU-DU-RU-TA\*, JA-TE\* |
+| Gloss | \[je\*?\] Bowl (su-pu\*, suppu), vat (du-na\*, dunna). You lift up (te-sa, teśśaʾ) my face (pa\*-na\*-e\*, pānē), my (ja-te\*, yatti) Shelter (su-du-ru-ta\*, sutruta) |
+| Notes | Blue limestone offering table from Malia (HM E 415), the longest continuous Cretan Hieroglyphic inscription, sixteen signs without dividers. The line names two vessels and then addresses a deity, in the order of the Linear A ring KN Zf 13, 'You lift up my head, O ʾAyaku'. Lifting the face is the favour shown to one who brings a gift (Gen 32:21; Mal 1:8), and Deut 32:38 has 'shelter' of the gods who drink libations. The first sign is dubious and stays unread. CHIC prints it as 062 (je\*) in italics, a flake with its left end having been lost since the discovery, and allows 065 (ma\*) in theory. Chapouthier took it in 1937 for a «trait initial», an opening stroke, which may be no sign at all. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/NA_A_SA\|NA\*-A₂\*-SA]] | `070-025-019` | Tier 1 (SPECULATIVE) | serpent |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/DU_NA\|DU-NA\*]] | `056-070` | Tier 1 (SPECULATIVE) | vat, storage vessel |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/TE_SA\|TE-SA]] | `025-019` | Tier 1 (SPECULATIVE) | you lift up |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_TE\|JA-TE\*]] | `038-029` | Tier 1 (SPECULATIVE) | mine |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/SU_PU\|SU-PU\*]] | `034-002` | Tier 1 (SPECULATIVE) | bowl, basin |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/SU_DU_RU_TA\|SU-DU-RU-TA\*]] | `034-056-077-049` | Tier 1 (SPECULATIVE) | inscription, text |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/PA_NA_E\|PA\*-NA\*-E\*]] | `051-070-094` | Tier 1 (SPECULATIVE) | my face |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/SU_DU_RU_TA\|SU-DU-RU-TA\*]] | `034-056-077-049` | Tier 1 (SPECULATIVE) | shelter (divine epithet) |
 
 ## External viewers and seal records
 

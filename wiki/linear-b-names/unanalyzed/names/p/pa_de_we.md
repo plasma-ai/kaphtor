@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # pa-de-we
@@ -42,7 +42,7 @@ Personal name (No Greek etymology) · `𐀞𐀆𐀸`.
 | Linear B, Pylos | pa-de-we-u | candidate | PY Un 219.2, DAMOS 5004; PY Ep 613.10, .13, DAMOS 4578; cf. pa-da-je-u on PY An 192.12, Eb 159.A, Eb 839.A, DAMOS 4334, 4478, 4507. DMic II 65–67; Killen 2024, 1001 | Bennett; Palmer; Ruijgh; Palaima | Title or ethnic alternating with pa-da-je-u for two Pylian ka-ma landholders, pe-re-qo-ta and ko-tu-ro₂. Palmer (Interpr. 440, reading pa-de-we&lt;-we&gt;) and Ruijgh (Études 88 n. 73) relate pa-de-we to this title as a temple functionary or priest of \*Pade, though pa-de-we lacks the expected second -we if inflected from pa-de-we-u. |
 | Greek | \*Πανδεύς / \*Πανδϝεύς | speculative | PY Un 219.2, DAMOS 5004. Mühlestein, Minos 4 (1956), 79–80; Landau, Namen 94, 211; Ruijgh, Études 88 n. 73; Deroy, AC 32 (1963), 433; all apud DMic II 66 nn. 1, 3 | Mühlestein; Ruijgh via DMic | Rival: Greek dative -ēwei from \*Παν-ζευς (Mühlestein) or priestly \*Πανδεύς ‘priest of \*Πάνδης’ (Ruijgh). No classical Greek deity \*Πανζεύς or \*Πάνδης is attested, and Deroy’s \*παυδεύς fails because παῖς &lt; \*πάϝις requires pa-wi-. |
 | Linear B, Pylos | \]de-u | control | PY Un 219.2, DAMOS 5004; PY Ea 1424 \[+\] 1438.b, DAMOS 4474. Melena 2002b, 379; Nakassis 2013, 231 n. 145; DMic Supl. 2020, 80 | Melena; Nakassis 2013 | Evidence on the personal-name hypothesis: Melena restored pa-\]de-u for this ra-wa-ke-si-jo landholder from Un 219.2 pa-de-we, whereas Nakassis (2013, 231 n. 145) argues that the double entry pa-de-we O 1 pa-de-we O 1 on Un 219.2 rules out an ordinary man’s name. |
-| Linear A | PA-DE | control | HT 9a, HT 9b (PẠ-DẸ), HT 122a, GORILA I 18–19 and Linear A corpus. PY Un 219.2, DAMOS 5004. Landau, Namen 94 apud DMic II 66 n. 1 | Landau apud DMic; collation by di Mino | Indirect comparison through Knossian pa-de: the Haghia Triada tablets have the two-sign sequence PA-DE without -we as a wine-roster heading and counted entry. Any link to Pylian pa-de-we depends on first establishing its derivation from Cretan pa-de. |
+| Linear A | PA-DE | control | HT 9a, HT 9b (PẠ-DẸ), HT 122a, GORILA I 18–19 and Linear A corpus. PY Un 219.2, DAMOS 5004. Landau, Namen 94 apud DMic II 66 n. 1 | Landau apud DMic; collation by di Mino | Indirect comparison through Knossian pa-de: the Haghia Triada tablets have the two-sign sequence PA-DE without -we as a wine-roster heading and counted entry. Any link to Pylian pa-de-we depends on first establishing its derivation from Cretan pa-de. Project reading (SPECULATIVE, personal_name): Padī—personal name 'redeemer' (p-d-y); recipient of wine (di Mino, data/linear-a/onomasticon.json s.v. PA-DE, data/lexicon.json s.v. PA-DE) |
 
 ## Attestations (DAMOS)
 

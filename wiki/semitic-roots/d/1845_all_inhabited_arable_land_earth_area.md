@@ -1,12 +1,12 @@
 ---
 name: wiki/semitic-roots/d/1845_all_inhabited_arable_land_earth_area
 title: "*daym(-ūm)- ~ *damdam- ~ *ʾadam(-at)-: 'all (inhabited, arable) land, earth, area'"
-desc: "Proto-Semitic *daym(-ūm)- ~ *damdam- ~ *ʾadam(-at)-, 'all (inhabited, arable) land, earth, area': reflexes in 9 language(s)."
+desc: "Proto-Semitic *daym(-ūm)- ~ *damdam- ~ *ʾadam(-at)-, 'all (inhabited, arable) land, earth, area': reflexes in 8 language(s)."
 tags: ["semitic-roots", "root"]
 kind: "semitic_root"
 id: "1845"
 created: 2026-10-22T17:38:31Z
-updated: 2026-10-22T17:38:31Z
+updated: 2026-12-19T17:53:32Z
 ---
 
 # *daym(-ūm)- ~ *damdam- ~ *ʾadam(-at)-: 'all (inhabited, arable) land, earth, area'
@@ -32,7 +32,6 @@ updated: 2026-10-22T17:38:31Z
 |---|---|---|---|
 | Arabic | daymūm-, daymūmat- 'vast waterless desert' \[BK 1 729\]; ʔadīm- 'earth; the whole expanse of sky and earth that the eye can take in' \[BK 1 19\], ʔīdāmat- 'hard ground, without stones or pebbles; surface of the earth' \[ibid. 20\] | BK 1 729; BK 1 19; BK 20 |  |
 | Akkadian | (OB on) dadmū pl. tant. \[CAD d 18\]; \[AHw 149\]; cf. dimatu | CAD d 18; AHw 149 | gloss withheld |
-| Ugaritic | dmt (DULAT 272) | DULAT 272 | gloss withheld |
 | Geez | ʔadyām \[LGz 146\] | LGz 146 | gloss withheld |
 | Punic | ʔdmt \[Estañol 60\] |  | gloss withheld |
 | Hebrew | ʔădāmā (HALOT 15); also ʔādām, ʕēn ʔ. (HALOT 14, 15) (in: Zech 9:1, Jr 32:20, etc.) | HALOT 15; HALOT 14, 15 | gloss withheld |

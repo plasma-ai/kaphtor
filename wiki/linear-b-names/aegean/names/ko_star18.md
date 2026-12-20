@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # ko-*18
@@ -32,7 +32,7 @@ updated: 2026-12-17T21:48:24Z
 | Standing | Candidate |
 | Greek certainty | Footnote only |
 | Greek candidates | γόμφος, Κόμβων |
-| Consonantal skeleton | `k-\*18` |
+| Consonantal skeleton | `k-*18` |
 | Root or stratum | Contains undeciphered sign \*18 (Melena proposes Minoan /mᵇo/ -&gt; /b(h)o/) |
 | Undeciphered signs | \*18 ([[wiki/linear-b-names/guide/undeciphered_signs\|all undeciphered-sign names]]) |
 

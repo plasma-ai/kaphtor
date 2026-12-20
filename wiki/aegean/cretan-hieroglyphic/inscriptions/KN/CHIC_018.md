@@ -57,8 +57,8 @@ updated: 2026-12-10T16:50:26Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: sigillum_H (#158 X 044-005 & #140 044-005) \| beta: X 009-056-061 \| gamma: X 020-047 X 044-005 |
-| Words | I\*-DU-TA₂\*, PI\*-KA, \[044\]-Ṯ |
-| Gloss | α: two seals of \[044\]-ṯ \| β: Yidu-t (i\*-du-ta₂\*) \| γ: pi\*-ka · \[044\]-ṯ |
+| Words | I\*-DU-TA₂\*, PI\*-KA, MU\*-Ṯ |
+| Gloss | α: two seal impressions, boy (mu\*-ṯ, muṯu) \| β: Yidu-t (i\*-du-ta₂\*) \| γ: was provided (pi\*-ka, pīqa) · boy (mu\*-ṯ, muṯu) |
 | Notes | Knossos crescent (CHIC 1996, 77), sealed by CHIC_158 and CHIC_140: "le groupe 044-005 se trouve sur les deux empreintes et en γ". |
 
 ## Lexicon entries attested
@@ -66,7 +66,8 @@ updated: 2026-12-10T16:50:26Z
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/I_DU_TA\|I\*-DU-TA₂\*]] | `009-056-061` | Tier 1 (SPECULATIVE) | Yidu 'strength' with ta₂ (personal name) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044\|&#91;044&#93;-Ṯ]] | `044-005` | Tier 0 (UNASSIGNED) | unassigned group of the seals and sealings, counted 40\[ on the Knossos bar CHIC_059 |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/MU\|MU\*-Ṯ]] | `044-005` | Tier 1 (SPECULATIVE) | boy, infant (seal formula) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/PI_KA\|PI\*-KA]] | `020-047` | Tier 1 (SPECULATIVE) | was provided, supplied |
 
 ## Apparatus
 

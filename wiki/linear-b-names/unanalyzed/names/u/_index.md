@@ -3,7 +3,7 @@ name: wiki/linear-b-names/unanalyzed/names/u
 title: "U"
 desc: "Unanalyzed active intact Linear B names opening with the letter U."
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:52Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # U
@@ -13,8 +13,6 @@ updated: 2026-12-17T17:41:52Z
 [[wiki/linear-b-names/unanalyzed/names/u/u_de_wi_ne|u_de_wi_ne]]: Linear B place name at Pylos. Unanalyzed; No Greek etymology.
 
 [[wiki/linear-b-names/unanalyzed/names/u/u_de_wi_ni_jo|u_de_wi_ni_jo]]: Linear B male personal name at Pylos. Unanalyzed; No Greek etymology.
-
-[[wiki/linear-b-names/unanalyzed/names/u/u_du_ru_wo|u_du_ru_wo]]: Linear B place name at Knossos. Unanalyzed; Footnote only.
 
 [[wiki/linear-b-names/unanalyzed/names/u/u_jo|u_jo]]: Linear B personal name at Knossos. Unanalyzed; No Greek etymology.
 
@@ -34,8 +32,6 @@ updated: 2026-12-17T17:41:52Z
 
 [[wiki/linear-b-names/unanalyzed/names/u/u_po_ra_ki_ri_ja|u_po_ra_ki_ri_ja]]: Linear B ethnonym at Pylos. Unanalyzed; Footnote only.
 
-[[wiki/linear-b-names/unanalyzed/names/u/u_ra_jo|u_ra_jo]]: Linear B male personal name at Knossos (Hedged Greek: Ὑλαῖος, ὕλη). Unanalyzed.
-
 [[wiki/linear-b-names/unanalyzed/names/u/u_ra_mo_no|u_ra_mo_no]]: Linear B male personal name at Knossos (Hedged Greek: Ύλαμνος). Unanalyzed.
 
 [[wiki/linear-b-names/unanalyzed/names/u/u_ro2|u_ro2]]: Linear B male personal name at Knossos (Hedged Greek: Υλλος). Unanalyzed.
@@ -46,12 +42,8 @@ updated: 2026-12-17T17:41:52Z
 
 [[wiki/linear-b-names/unanalyzed/names/u/u_su|u_su]]: Linear B male personal name at Knossos. Unanalyzed; No Greek etymology.
 
-[[wiki/linear-b-names/unanalyzed/names/u/u_ta_jo|u_ta_jo]]: Linear B male personal name at Knossos (Hedged Greek: Υρταίος). Unanalyzed.
-
 [[wiki/linear-b-names/unanalyzed/names/u/u_wa_si|u_wa_si]]: Linear B place name at Pylos (Hedged Greek: Υανοι, Υαντες). Unanalyzed.
 
 [[wiki/linear-b-names/unanalyzed/names/u/u_wa_si_jo|u_wa_si_jo]]: Linear B male personal name at Knossos. Unanalyzed; Hedged Greek.
-
-[[wiki/linear-b-names/unanalyzed/names/u/u_wa_ta|u_wa_ta]]: Linear B male personal name at Knossos, Pylos (Hedged Greek: Ὑᾶται, Ὑάντες). Unanalyzed.
 
 ***

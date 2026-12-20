@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # te-ri-ja
@@ -39,7 +39,7 @@ Personal name (Footnote only) · `𐀳𐀪𐀊`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Linear A | TE-RI | speculative | PY Un(2) 443.3, DAMOS 5008. ARKH 6, HT 91, PH(?) 31b. DMic II 340. Killen 2024, 1038 | di Mino | Cross-site Linear A recipient title (Arkhanes, Haghia Triada, Phaistos), identical in form to te-ri- before -ja. On PY Un 443.3 te-ri-ja remains syntactically ambiguous between a personal name, an official title, and a festival or commodity designation. |
+| Linear A | TE-RI | speculative | PY Un(2) 443.3, DAMOS 5008. ARKH 6, HT 91, PH(?) 31b. DMic II 340. Killen 2024, 1038 | di Mino | Cross-site Linear A recipient title (Arkhanes, Haghia Triada, Phaistos), identical in form to te-ri- before -ja. On PY Un 443.3 te-ri-ja remains syntactically ambiguous between a personal name, an official title, and a festival or commodity designation. Project reading (CANDIDATE, title): tēri—attendant, courtier (recipient) (di Mino, data/linear-a/onomasticon.json s.v. TE-RI, data/lexicon.json s.v. TE-RI) |
 | Greek | Τελία(ς) | weak | PY Un(2) 443.3, DAMOS 5008. Ruijgh 1967, 439 apud DMic II 340 n. 2. Killen 2024, 1038 | Ruijgh 1967 apud Aura Jorro | Rival: Greek hypocoristic of a compound such as Τελενίκος (or feminine Θηρία). Killen (2024, 1038) leaves te-ri-ja obscure and cross-references festival name po-re-no-zo-te-ri-ja on the preceding line. |
 | Hurrian onomastic context, Šušarrā | ti-ri-ia | weak | PY Un(2) 443.3, DAMOS 5008. Šemšara 2:98 apud Monti 2017, 414 s.v. Tiriya | di Mino | Hurrian personal name Tiriya (tir=i=ya), sharing the consonant sequence and final -iya. First-syllable i differs from Linear B te-, and the Pylos entry is not securely an anthroponym. |
 | Linear B, Pylos | po-re-no-zo-te-ri-ja | control | PY Un(2) 443.2–3, DAMOS 5008. TH Gp 157.2, DAMOS 5386. DMic II 340 n. 1. Killen 2024, 1013, 1038. Nakassis 2013, 130 n. 46 | Bennett; Killen 2024; Nakassis 2013 | Festival name on the preceding line of the same tablet, ending in -te-ri-ja. Aura Jorro (DMic II 340) notes a possible word-break in line 2, and Killen (2024, 1038) treats both entries together; compare also dative te-ri-a₂ on TH Gp 157.2. |

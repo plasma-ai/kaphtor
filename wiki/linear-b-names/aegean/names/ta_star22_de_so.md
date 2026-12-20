@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["TH"]
 created: 2026-12-17T17:41:36Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # ta-*22-de-so
@@ -31,7 +31,7 @@ updated: 2026-12-17T21:48:24Z
 | Language layer | [[wiki/linear-b-names/aegean/_index\|Aegean]] |
 | Standing | Candidate |
 | Greek certainty | No Greek etymology |
-| Consonantal skeleton | `t-\*22-d-s` |
+| Consonantal skeleton | `t-*22-d-s` |
 | Root or stratum | Pre-Greek / Minoan ta-\*22-de-so (cf. ta-de-so, ta-di-\*22-so) |
 | Undeciphered signs | \*22 ([[wiki/linear-b-names/guide/undeciphered_signs\|all undeciphered-sign names]]) |
 

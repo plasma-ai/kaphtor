@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: []
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:42Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # e-*83-ra
@@ -31,7 +31,7 @@ Male personal name (No Greek etymology).
 | Language layer | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] |
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
-| Consonantal skeleton | `\*83-r` |
+| Consonantal skeleton | `*83-r` |
 | Undeciphered signs | \*83 ([[wiki/linear-b-names/guide/undeciphered_signs\|all undeciphered-sign names]]) |
 
 ## Compared forms

@@ -84,6 +84,37 @@ def test_clean_text_strips_bare_urls():
     assert "Petruševski" in linear_b_names._clean_text(text)
 
 
+def test_skeleton_unescaped_in_backticks_and_project_reading_rendered():
+    e = sample_entry(
+        "*18-to-no",
+        affiliation="aegean",
+        consonantal_skeleton="*18-t-n",
+        undeciphered_signs=["*18"],
+        compared_forms=[
+            {
+                "form": "A-KI-RO",
+                "language": "Linear A",
+                "status": "speculative",
+                "source": "ARKH 4b.4",
+                "attribution": "di Mino",
+                "note": "Parallel form.",
+                "project_reading": {
+                    "reading": "ʾAkiru",
+                    "type": "personal_name",
+                    "meaning": "ʾAkiru (personal name)",
+                    "confidence": "SPECULATIVE",
+                    "source": "di Mino, data/linear-a/onomasticon.json s.v. A-KI-RO",
+                },
+            }
+        ],
+    )
+    lb = linear_b_names.LinearBNames([e])
+    _, rendered = linear_b_names.name_page(lb, e)
+    assert "`*18-t-n`" in rendered and "`\\*18-t-n`" not in rendered
+    assert "Project reading (SPECULATIVE, personal_name): ʾAkiru" in rendered
+    assert "data/linear-a/onomasticon.json s.v. A-KI-RO" in rendered
+
+
 def test_shipped_linear_b_names_are_self_contained_and_deterministic():
     pages = linear_b_names.pages(LINEAR_A_DATA)
     descs = linear_b_names.descs(LINEAR_A_DATA)

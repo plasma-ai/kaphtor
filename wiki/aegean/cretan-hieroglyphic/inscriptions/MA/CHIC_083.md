@@ -49,6 +49,22 @@ updated: 2026-12-07T22:45:49Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_030|CH_030]] (six-petaled rosette / flower), [[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]] (twin peaks / mountain).
 
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | a: 030-034 &gt;&lt; |
+| Words | TE\*-SU |
+| Gloss | Teššu (te\*-su, personal name) |
+| Notes | The name is the whole text of the medallion, with no numeral. The direction of the group is open. |
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/TE_SU\|TE\*-SU]] | `030-034` | Tier 1 (SPECULATIVE) | Teššu (Hurrian man's name), short for a name in Teššub |
+
 ## Apparatus
 
 a 034 sur &#91;&#91; &#93;&#93; ?

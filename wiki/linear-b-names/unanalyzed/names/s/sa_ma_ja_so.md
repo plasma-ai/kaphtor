@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # sa-ma-ja-so
@@ -48,9 +48,10 @@ Di Mino proposes that Mycenaean Greek speakers added -σ(σ)ο- to adapt Semitic
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Hurrian, Alalaḫ VII | ša-ma-ya | weak | KN Dv 5054.B, Wm 8207, DAMOS 1596, 2908. DMic II 276. Draffkorn 1959, 51 apud Monti 2017, 482 s.v. Šamaya. Killen 2024, 1029. DMic II 277 n. 1 | Monti on Šamaya, comparison by di Mino | Hurrian Šamaya, šam=a=ya (Monti 2017, 482). With š as s the first three signs agree. Di Mino takes -so as the Greek adaptation of the name. |
+| Akkadian context, Middle Assyrian | ša-ma-ia | candidate | KAV 125 obv. 5, ORACC P281744 | di Mino | Šamaya at Assur, a second witness to the whole name before -so. Its language is open. |
 | Amorite | SA-MI-IA | control | KN Dv 5054.B, Wm 8207, DAMOS 1596, 2908. DMic II 276. Gelb 1980, AS 21 no. 5454, EBPN 140\*, NAM II/3 pl. XXXIX\* | di Mino | ŚAM-IJA has mi beside ma and no final -so. |
 | Linear B, Knossos | pa-ja-so | control | KN Dc 1203, Dv 8290.B, DAMOS 1109, 2954. Civitillo 2025, 4 n. 13 | di Mino | Compare the ending -ja-so within the Knossian series in -so. A boundary before so in sa-ma-ja-so remains unproved. |
-| Linear A | SA-MA-RO | control | KN Dv 5054.B, Wm 8207, DAMOS 1596, 2908. DMic II 276. HT 88, KI-RO list. Linear A lexicon s.v. SA-MA-RO. Huffmon 1965, 251 | di Mino | SA-MA-RO among six one-unit entries. The proposed root š-m-r depends on RO, absent from sa-ma-ja-so. |
+| Linear A | SA-MA-RO | control | KN Dv 5054.B, Wm 8207, DAMOS 1596, 2908. DMic II 276. HT 88, KI-RO list. Linear A lexicon s.v. SA-MA-RO. Huffmon 1965, 251 | di Mino | SA-MA-RO among six one-unit entries. The proposed root š-m-r depends on RO, absent from sa-ma-ja-so. Project reading (SPECULATIVE, personal_name): Samarō—Samarō, personal name, 'guard' (di Mino, data/linear-a/onomasticon.json s.v. SA-MA-RO, data/lexicon.json s.v. SA-MA-RO) |
 | Mycenaean Greek, proposed adaptation of borrowings | -σ(σ)ο- | candidate | KN Dv 5054.B, Wm 8207, DAMOS 1596, 2908. Jiménez Delgado 2022, JIES 50, 207 (abstract), Ariadne suppl. 5 (2024), 444 and 445 n. 29. Civitillo 2025, 4 n. 13 | di Mino on Semitic and Hurrian borrowings, Jiménez Delgado on the pre-Hellenic suffix, Civitillo on the names in -σος and -σσος | Di Mino proposes that Mycenaean Greek speakers added -σ(σ)ο- to adapt Semitic and Hurrian loanwords and personal names. In \*Šamaya-s(s)o-s the final -s marks the nominative. |
 | Linear B, Knossos | tu-qa-ni-ja-so | control | KN Dv 5054.B, Wm 8207, DAMOS 1596, 2908. KN Db 1279.B, Np 5721, DAMOS 1178, 1962. Civitillo 2025, 4 n. 13 | di Mino | Another Knossian name in -ja-so. No Linear B text has an independent short form sa-ma-ja. |
 | Linear B, Knossos | ku-ke-so | control | KN Dv 5054.B, Wm 8207, DAMOS 1596, 2908. KN Dd 1306.B, Da 1392.B, Vs 5946.2, DAMOS 1205, 1276, 2076. Jiménez Delgado, Ariadne suppl. 5 (2024), 445 | Jiménez Delgado on the series, comparison by di Mino | Compare ku-ke-to and ku-ke-ṃọ\[. For sa-ma-ja-so the evidence for a separate ending is weaker. |

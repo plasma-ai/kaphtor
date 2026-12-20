@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # si-pu2
@@ -40,7 +40,7 @@ Male personal name (No Greek etymology) · `𐀯𐁆`.
 |---|---|---|---|---|---|
 | Greek proposal | Τῖφυς / Σῖφυς / \*Σίπυς | speculative | KN As(2) 1516.4, DAMOS 1352 (Hand 101). Georgiev, Suppl. I s.v. and Ét. Myc. 75, 184; Landau, Namen 129, 236; Stella, Civiltà 121 n. 62 (rejected); all via DMic II 295 n. 1. Killen 2024, 1032 | Georgiev and Landau via DMic II 295 n. 1 | Georgiev compares Boeotian Σῖφαι and Τῖφυς, while Landau tests \*Σίπυς beside σιπύη ('meal-jar', a Pre-Greek vessel term per Beekes, EDG; Aura Jorro explicitly rejects Stella's vessel-name reading on As(2) 1516.4, DMic II p. 295). Ventris and Chadwick (1956, 425; Docs.² 582) and Killen (2024, 1032) leave si-pu₂ unglossed. |
 | Linear B, Knossos | po-to / pu-te / su-mi / si-pe-we | control | KN As(2) 1516.4, .18, DAMOS 1352 (Hand 101). KN C 902.1, DAMOS 833. DMic II 295. Firth 2016, 383–384 | di Mino | Hand 101 enters si-pu₂ VIR 1 directly between disyllabic po-to and pu-te in the ko-no-si-ja ra-wa-ke-ja roster alongside su-mi, ka-ke, and du-to. Employment of Minoan-inherited doublet pu₂ (\*29, /pʰu/ or /bu/) and two-sign structure match the predominantly non-Greek disyllabic Knossian stratum (Firth 2016, 383–384), while Knossian toponym si-pe-we (C 902.1) shares only si-p-. |
-| Linear A | SU-PU₂ | weak | KN As(2) 1516.4, DAMOS 1352. HT 63.1, GORILA I 118–119 | di Mino | Haghia Triada SU-PU₂, in a personal-name list (HT 63.1, broken at the right corner), shares with si-pu₂ the rare Minoan doublet sign PU₂ (\*29) and the consonants S-P across two syllables, yet opens with u-vocalism (SU-) against Knossian i-vocalism (si-). |
+| Linear A | SU-PU₂ | weak | KN As(2) 1516.4, DAMOS 1352. HT 63.1, GORILA I 118–119 | di Mino | Haghia Triada SU-PU₂, in a personal-name list (HT 63.1, broken at the right corner), shares with si-pu₂ the rare Minoan doublet sign PU₂ (\*29) and the consonants S-P across two syllables, yet opens with u-vocalism (SU-) against Knossian i-vocalism (si-). Project reading (SPECULATIVE, personal_name): Ṣubʾu—Ṣubʾu (personal name) (di Mino, data/linear-a/onomasticon.json s.v. SU-PU₂, data/lexicon.json s.v. SU-PU₂) |
 
 ## Attestations (DAMOS)
 

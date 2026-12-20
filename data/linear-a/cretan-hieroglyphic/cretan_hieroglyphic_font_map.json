@@ -362,7 +362,7 @@
       "glyph": "󲃸",
       "clay_pua_codepoint": "U+F20F8",
       "clay_glyph": "󲃸",
-      "glyph_label": "bucranium / frontal horned bull head",
+      "glyph_label": "donkey head",
       "variants": [
         {
           "glyph_name": "G014.1",
@@ -432,7 +432,7 @@
       "glyph": "󲃼",
       "clay_pua_codepoint": "U+F20FD",
       "clay_glyph": "󲃽",
-      "glyph_label": "animal head in profile",
+      "glyph_label": "pig's head in profile",
       "variants": [
         {
           "glyph_name": "G017",
@@ -572,7 +572,7 @@
       "glyph": "󲄆",
       "clay_pua_codepoint": null,
       "clay_glyph": null,
-      "glyph_label": "horned insect/spider-like pictogram",
+      "glyph_label": "horned insect (locust)",
       "variants": [
         {
           "glyph_name": "G022",
@@ -915,7 +915,7 @@
       "glyph": "󲄛",
       "clay_pua_codepoint": "U+F211C",
       "clay_glyph": "󲄜",
-      "glyph_label": "gate / portal / arch",
+      "glyph_label": "template / gate",
       "variants": [
         {
           "glyph_name": "G036",
@@ -1244,7 +1244,7 @@
       "glyph": "󲄲",
       "clay_pua_codepoint": "U+F2132",
       "clay_glyph": "󲄲",
-      "glyph_label": "cruciform / dagger-like cross",
+      "glyph_label": "bow with an arrow on the string",
       "variants": [
         {
           "glyph_name": "G048.1",
@@ -1433,7 +1433,7 @@
       "glyph": "󲄿",
       "clay_pua_codepoint": null,
       "clay_glyph": null,
-      "glyph_label": "horned/winged motif or lyre",
+      "glyph_label": "two-handled pot with a sprig",
       "variants": [
         {
           "glyph_name": "G055",
@@ -1776,7 +1776,7 @@
       "glyph": "󲅖",
       "clay_pua_codepoint": "U+F2157",
       "clay_glyph": "󲅗",
-      "glyph_label": "feathered double-stem / parallel fronded vertical",
+      "glyph_label": "two parallel branches",
       "variants": [
         {
           "glyph_name": "G068",
@@ -1860,7 +1860,7 @@
       "glyph": "󲅜",
       "clay_pua_codepoint": null,
       "clay_glyph": null,
-      "glyph_label": "triple wavy vertical lines (water)",
+      "glyph_label": "triple wavy vertical lines (cords)",
       "variants": [
         {
           "glyph_name": "G071",
@@ -2021,7 +2021,7 @@
       "glyph": "󲅥",
       "clay_pua_codepoint": null,
       "clay_glyph": null,
-      "glyph_label": "looped pin / key",
+      "glyph_label": "flower or bud on a stem / rosette",
       "variants": [
         {
           "glyph_name": "G078",
@@ -2105,7 +2105,7 @@
       "glyph": "󲅩",
       "clay_pua_codepoint": null,
       "clay_glyph": null,
-      "glyph_label": "barred circle / horizontal oval",
+      "glyph_label": "round, open-topped bowl with one cross-line",
       "variants": [
         {
           "glyph_name": "G082",
@@ -2126,7 +2126,7 @@
       "glyph": "󲅪",
       "clay_pua_codepoint": null,
       "clay_glyph": null,
-      "glyph_label": "double-horned / winged motif",
+      "glyph_label": "round, open-topped bowl with two cross-lines",
       "variants": [
         {
           "glyph_name": "G083",
@@ -2364,7 +2364,7 @@
       "glyph": "󲅶",
       "clay_pua_codepoint": "U+F2177",
       "clay_glyph": "󲅷",
-      "glyph_label": "barred arch",
+      "glyph_label": "arched building front",
       "variants": [
         {
           "glyph_name": "G094",
@@ -2602,7 +2602,7 @@
       "glyph": "󲆄",
       "clay_pua_codepoint": null,
       "clay_glyph": null,
-      "glyph_label": "saffron / crocus spray logogram (CHIC *158)",
+      "glyph_label": "olive oil logogram, a one-sided sprig (CHIC *158)",
       "variants": [
         {
           "glyph_name": "G158",

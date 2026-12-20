@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/J
 desc: "Words whose first sign begins with J."
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-11T18:10:16Z
+updated: 2026-12-23T18:14:11Z
 ---
 
 # wiki/linear-a/words/J
@@ -85,7 +85,7 @@ updated: 2026-12-11T18:10:16Z
 
 [[wiki/linear-a/words/J/JA_SI_DA_RA_broken_end|JA_SI_DA_RA_broken_end]]: Unread (unread): no role; 1 occurrence(s).
 
-[[wiki/linear-a/words/J/JA_SI_E|JA_SI_E]]: yašīʿ-ē: O Salvation—vocative/petitionary extension of yašīʿ. Lexicon, CANDIDATE (tier 2).
+[[wiki/linear-a/words/J/JA_SI_E|JA_SI_E]]: yašīʿ-ē: my Saviour. Lexicon, CANDIDATE (tier 2).
 
 [[wiki/linear-a/words/J/JA_SU|JA_SU]]: Unread (role only): personal name; 1 occurrence(s).
 

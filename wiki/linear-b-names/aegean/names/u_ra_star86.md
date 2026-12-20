@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-18T02:54:55Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # u-ra-*86
@@ -30,7 +30,7 @@ updated: 2026-12-18T02:54:55Z
 | Language layer | [[wiki/linear-b-names/aegean/_index\|Aegean]] |
 | Standing | Candidate |
 | Greek certainty | No Greek etymology |
-| Consonantal skeleton | `r-\*86` |
+| Consonantal skeleton | `r-*86` |
 | Root or stratum | Pre-Greek / Aegean toponym u-ra-\*86 |
 | Undeciphered signs | \*86 ([[wiki/linear-b-names/guide/undeciphered_signs\|all undeciphered-sign names]]) |
 

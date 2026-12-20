@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:36Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # da-*22-to-qe
@@ -30,7 +30,7 @@ updated: 2026-12-17T17:41:36Z
 | Language layer | [[wiki/linear-b-names/aegean/_index\|Aegean]] |
 | Standing | Confirmed |
 | Greek certainty | No Greek etymology |
-| Consonantal skeleton | `d-\*22-t-q` |
+| Consonantal skeleton | `d-*22-t-q` |
 | Root or stratum | Pre-Greek / Minoan toponym da-\*22-to + Greek enclitic -qe |
 | Undeciphered signs | \*22 ([[wiki/linear-b-names/guide/undeciphered_signs\|all undeciphered-sign names]]) |
 

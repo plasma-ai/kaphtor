@@ -8,7 +8,7 @@ form: "a-qa-to"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "footnote_only"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
 updated: 2026-12-13T14:34:21Z
@@ -34,6 +34,12 @@ Male personal name (Footnote only) · `𐀀𐀣𐀵`.
 | Greek certainty | Footnote only |
 | Greek candidates | εινούς, ἀλφή, ἀλφαίνω, Ἀλφαντος, Ἀλφιάδης, Ἀφαντος, Ἡφαιστος |
 | Consonantal skeleton | `q-t` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Ugaritic | ảqht | weak | KTU 1.17–19. DULAT 89–90 | di Mino | Aqhat, the hero of the epic. West compares a-ka-to and a-ka-ta-jo, with plain k, where qa writes a labiovelar. Rival: Greek \*Alphantos (Georgiev) or \*Aphantos (Landau), DMic I 91. |
 
 ## Attestations (DAMOS)
 

@@ -4,7 +4,7 @@ title: Data
 desc: The datasets, each with a datasheet or manifest naming its licence, grouped by licence and subject.
 tags: [data]
 created: 2026-10-22T18:14:10Z
-updated: 2026-12-01T18:00:38Z
+updated: 2026-12-20T08:20:00Z
 ---
 
 # Data
@@ -21,7 +21,7 @@ updated: 2026-12-01T18:00:38Z
 
 [[data/semitic-roots/_index|semitic-roots/]]: The comparative Semitic root database and the consonant correspondence table, with a datasheet.
 
-[[data/share-alike/_index|share-alike/]]: Share-alike reference corpora: ORAEC/TLA Earlier/Late Egyptian & Demotic, UD_Egyptian-PC, SAE Leipzig glossary, ORACC Amarna Egyptian & Levant LBA, Coptic Lexicon v1.2, Wiktionary Egyptian, Trismegistos, LSJ & Diodorus, OSHB Hebrew, EUPT Ugaritic, LatInfLexi Latin, TLHdig Anatolian/Hurrian/Hattic, BONUS_SCRIBA, Hittite Divine Names, ORACC CC0/ePSD2, and DAMOS Linear B.
+[[data/share-alike/_index|share-alike/]]: Share-alike reference corpora: ORAEC/TLA Earlier/Late Egyptian & Demotic, UD_Egyptian-PC, SAE Leipzig glossary, ORACC Amarna Egyptian, Levant LBA, 2nd-millennium Bronze Age Semitic & Hurro-Urartian, Coptic Lexicon v1.2, Wiktionary Egyptian, Trismegistos, LSJ & Diodorus, OSHB Hebrew, EUPT Ugaritic, LatInfLexi Latin, TLHdig Anatolian/Hurrian/Hattic, BONUS_SCRIBA, Hittite Divine Names, ORACC CC0/ePSD2, and DAMOS Linear B.
 
 ***
 

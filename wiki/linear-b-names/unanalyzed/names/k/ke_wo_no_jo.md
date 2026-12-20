@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # ke-wo-no-jo
@@ -40,6 +40,7 @@ Male personal name (No Greek etymology) · `𐀐𐀺𐀜𐀍`.
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Undetermined | kwn | weak | DULAT 469, KTU 4.307:10 | D. R. West 1995, p. 33, cited by DULAT | The Pylos form is a genitive. Only the inferred stem, without -o-jo, enters the comparison. See Nakassis 2013, no. 394. |
+| Ugarit, Akkadian texts | ka-wa-na | weak | Astour 1965, 342. Kinlaw 1967, 71. DULAT 469 | Astour | Kawana, father of Tešamanu, with a where Pylos has e. DULAT also compares the element kaw- of the Nuzi names. |
 
 ## Pylos prosopography (Nakassis 2013)
 

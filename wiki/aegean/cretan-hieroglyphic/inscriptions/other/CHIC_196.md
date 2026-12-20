@@ -48,6 +48,22 @@ updated: 2026-12-07T22:45:49Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt).
 
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | alpha: X 019-061 |
+| Words | SA-TA₂\* |
+| Gloss | Šata (sa-ta₂\*, PN) |
+| Notes | Stamp seal with a facing feline mask beside the signs. |
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/SA_TA\|SA-TA₂\*]] | `019-061` | Tier 1 (SPECULATIVE) | Šata (personal name) |
+
 ## Apparatus
 
 CHIC pp. 41, 49, 222–223 (SM I P. 34; AM 1938.924, CS 141): elliptical chalcedony signet with convoluted back; CHIC p. 223 draws X 019-061 {!} alongside Evans's facing feline/lion mask with fleur-de-lis crest (SM 74, tagged D 'Décoration' on CHIC p. 49).

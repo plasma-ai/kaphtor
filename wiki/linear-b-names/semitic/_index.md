@@ -3,7 +3,7 @@ name: wiki/linear-b-names/semitic
 title: "Semitic"
 desc: "Linear B names assigned to a Semitic personal name, ethnonym, or loan layer."
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:02:17Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # Semitic
@@ -17,10 +17,11 @@ updated: 2026-12-13T14:02:17Z
 <!-- BEGIN kaphtor:summary -->
 | Field | Value |
 |---|---|
-| Active intact names | 2 |
-| Kinds | personal names 2, ethnonyms 2 |
-| Greek certainty | Hedged Greek 2 |
-| Standing | Candidate 1, Speculative 1 |
-| Chief sites | Knossos 1 |
-| With compared forms | 2 |
+| Active intact names | 58 |
+| Kinds | personal names 58, ethnonyms 2, place name 1 |
+| Greek certainty | No Greek etymology 25, Footnote only 21, Hedged Greek 12 |
+| Standing | Speculative 45, Candidate 13 |
+| Chief sites | Knossos 42, Pylos 15, Mycenae 1, Thebes 1 |
+| With compared forms | 58 |
+| With Linear A counterpart | 5 |
 <!-- END kaphtor:summary -->

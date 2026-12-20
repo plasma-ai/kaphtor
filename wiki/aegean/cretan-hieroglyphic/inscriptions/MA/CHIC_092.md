@@ -53,7 +53,7 @@ updated: 2026-12-11T18:21:04Z
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/TA_080_U\|&#93;TA₂\*-&#91;080&#93;-ṢU\*&#91;]] | `061-080-032` | Tier 0 (UNASSIGNED) | unassigned group broken at both ends on face a of the Malia two-faced clay lame CHIC_092 |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/TA_NA_U\|&#93;TA₂\*-NA\*-ṢU\*&#91;]] | `061-080-032` | Tier 0 (UNASSIGNED) | unassigned group broken at both ends on face a of the Malia two-faced clay lame CHIC_092 |
 
 ## Apparatus
 

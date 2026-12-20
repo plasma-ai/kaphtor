@@ -30,8 +30,9 @@ Evidence: the meaning is given; no SA rider in about 100
 | Word | Reading | Confidence |
 |---|---|---|
 | [[wiki/linear-a/words/O/OLE\|OLE]] |  | PROBABLE |
+| [[wiki/linear-a/words/O/OLE_plus_A\|OLE+A]] | ḫalṣu | SPECULATIVE |
 | [[wiki/linear-a/words/O/OLE_plus_DI\|OLE+DI]] | dišpu | CANDIDATE |
-| [[wiki/linear-a/words/O/OLE_plus_E\|OLE+E]] | ḥemʾat | SPECULATIVE |
+| [[wiki/linear-a/words/O/OLE_plus_E\|OLE+E]] | ellu | SPECULATIVE |
 | [[wiki/linear-a/words/O/OLE_plus_KI\|OLE+KI]] | kīnu | CANDIDATE |
 | [[wiki/linear-a/words/O/OLE_plus_KI_plus_ME\|OLE+KI+ME]] | kīnu mesek | SPECULATIVE |
 | [[wiki/linear-a/words/O/OLE_plus_KI_plus_U\|OLE+KI+U]] | kīnu ʿuṣār | SPECULATIVE |

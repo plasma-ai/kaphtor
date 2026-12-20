@@ -58,6 +58,6 @@ updated: 2026-12-10T16:50:26Z
 
 ## Notes
 
-Face c of the Knossos four-sided clay bar CHIC_049, X sa-mi\*-ta₂\* 1,300\[, broken after the numeral, after X su-du 'field' 6,400 (HM 1286; CHIC 1996, 101). The bar carries no logogram, and its other faces count da\*-ri\* 'seed-grain' 20 and \[044\]-ta\* 300 on b; sign 040 recurs on d, in X 028-040-004 550\[. Rival: šmt (I) 'fat, grease' (DULAT 818).
+Face c of the Knossos four-sided clay bar CHIC_049, X sa-mi\*-ta₂\* 1,300\[, broken after the numeral, after X su-du 'field' 6,400 (HM 1286; CHIC 1996, 101). The bar carries no logogram, and its other faces count da\*-ri\* 'seed-grain' 20 and mu\*-ta\* 300 on b; sign 040 recurs on d, in X 028-040-004 550\[. Rival: šmt (I) 'fat, grease' (DULAT 818).
 
 <!-- END kaphtor:record -->

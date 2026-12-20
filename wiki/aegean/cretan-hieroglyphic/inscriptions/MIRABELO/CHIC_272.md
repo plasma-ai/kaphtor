@@ -9,7 +9,7 @@ site: "Mirabello"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-12T16:14:37Z
+updated: 2026-12-19T00:36:20Z
 ---
 
 # CHIC_272—Seal #272
@@ -48,7 +48,7 @@ updated: 2026-12-12T16:14:37Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (leg (curved stroke in Douros)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_036|CH_036]] (gate / portal / arch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (lyre?), [[wiki/aegean/cretan-hieroglyphic/signs/CH_068|CH_068]] (feathered double-stem / parallel fronded vertical), [[wiki/aegean/cretan-hieroglyphic/signs/CH_011|CH_011]] (frontal horned head), [[wiki/aegean/cretan-hieroglyphic/signs/CH_020|CH_020]] (bee).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (leg (curved stroke in Douros)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_036|CH_036]] (template / gate), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (lyre?), [[wiki/aegean/cretan-hieroglyphic/signs/CH_068|CH_068]] (two parallel branches), [[wiki/aegean/cretan-hieroglyphic/signs/CH_011|CH_011]] (frontal horned head), [[wiki/aegean/cretan-hieroglyphic/signs/CH_020|CH_020]] (bee).
 
 ## Tiered reading / translation
 
@@ -56,16 +56,17 @@ updated: 2026-12-12T16:14:37Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: X 038-010-031 \| beta: 036-092-031 &gt;? \| gamma: X 068-010-011-020 &gt;&lt; |
-| Words | JA-RO\*-RE, \[036\]-RU\*-RE, \*28B-RO\*-SI\*-PI\* |
-| Gloss | X ja-ro\*-re \| \[036\]-ru\*-re \| X Rašap (\*28b-ro\*-si\*-pi\*, Iršip) |
-| Notes | Three-sided green jasper prism from Mirabello (CdM N 3444; CMS IX, 21 D; CHIC 1996, 263), with the common seal legends ja-ro\*-re on α and \[036\]-ru\*-re on β. On γ the cross between 068 and 020 leaves the direction open; the god's name is read in CHIC's order, \*28b giving the vowel before r-š-p of ʿAbdi-Iršappa. CHIC prints 068 in italics, as doubtful; ro\*-si\*-pi\* gives r-š-p without it. |
+| Words | JA-WI\*-RE, PE\*-RU\*-RE, I\*-WI\*-SI\*-PI\* |
+| Gloss | X El gives life (ja-wi\*-re, Yawī-ʾil) \| Offspring of El (pe\*-ru\*-re, pirʾ-ʾil) \| X he adds (i\*-wi\*-si\*-pi\*, Yiwsip) |
+| Notes | Three-sided green jasper prism from Mirabello (CdM N 3444; CMS IX, 21 D; CHIC 1996, 263), with the common seal legends ja-wi\*-re on α and pe\*-ru\*-re on β. On γ the cross between 068 and 020 leaves the direction open; the name is read in CHIC's order, i\* writing the yi- of the prefix verb, as with ja-wi\*-re Yawī-ʾil on α. CHIC prints 068 in italics, as doubtful. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/28B_RO_SI_PI\|\*28B-RO\*-SI\*-PI\*]] | `068-010-011-020` | Tier 1 (SPECULATIVE) | Rašap (divine name) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_RO_RE\|JA-RO\*-RE]] | `038-010-031` | Tier 0 (UNASSIGNED) | unassigned legend of twenty-five seals and sealings |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/I_WI_SI_PI\|I\*-WI\*-SI\*-PI\*]] | `068-010-011-020` | Tier 1 (SPECULATIVE) | he adds (personal name) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_WI_RE\|JA-WI\*-RE]] | `038-010-031` | Tier 1 (SPECULATIVE) | El gives life (seal formula, personal name) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/PE_RU_RE\|PE\*-RU\*-RE]] | `036-092-031` | Tier 1 (SPECULATIVE) | Offspring of El (seal formula) |
 
 ## Apparatus
 

@@ -8,7 +8,7 @@ labels: statistical-audit
 <!--
 Before opening an issue, review the shipped twelve-test suite (models/language-id-kernel/README.md) and calibration
 guide (models/language-id-kernel/ferrara-vetting-guide.md). Unanchored form-only matching—both bulk consonant-skeleton
-lookup (docs/shoresh-preregistration.md §0) and whole-corpus CV word-shape models (Tests A & B)—is already logged as
+lookup (docs/shoresh-v2-preregistration.md §1) and whole-corpus CV word-shape models (Tests A & B)—is already logged as
 null.
 -->
 

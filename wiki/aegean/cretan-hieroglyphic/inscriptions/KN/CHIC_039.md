@@ -47,13 +47,27 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar), [[wiki/aegean/cretan-hieroglyphic/signs/CH_023|CH_023]] (3-leaved flowering sprig on a sinuous stem), [[wiki/aegean/cretan-hieroglyphic/signs/CH_043|CH_043]] (axe-like head on a shaft), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross), [[wiki/aegean/cretan-hieroglyphic/signs/CH_020|CH_020]] (bee), [[wiki/aegean/cretan-hieroglyphic/signs/CH_077|CH_077]] (pomegranate (paired dotted/seeded lobes / twin hanging fruits)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_017|CH_017]] (animal head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_051|CH_051]] (upright dagger / spearhead with tang and pommel).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar), [[wiki/aegean/cretan-hieroglyphic/signs/CH_023|CH_023]] (3-leaved flowering sprig on a sinuous stem), [[wiki/aegean/cretan-hieroglyphic/signs/CH_043|CH_043]] (axe-like head on a shaft), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross), [[wiki/aegean/cretan-hieroglyphic/signs/CH_020|CH_020]] (bee), [[wiki/aegean/cretan-hieroglyphic/signs/CH_077|CH_077]] (pomegranate (paired dotted/seeded lobes / twin hanging fruits)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_017|CH_017]] (pig's head), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_051|CH_051]] (upright dagger / spearhead with tang and pommel).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | a: X 056-023 X 043-070 X 020-077 \| b: X 042-017 X 057-023-051 120 |
+| Words | DU-RI\*, QA\*-NA\*, PI\*-RU, A-ḪU\*, DA\*-RI\*-PA\* 120 |
+| Gloss | circle, association (du-ri\*, dūri) · reeds (qa\*-na\*, qan-) · fruit (pi\*-ru, pirû) ‖ brother (a-ḫu\*, ʾaḫu) · food, provisions (da\*-ri\*-pa\*, ṭarip) 120 |
+| Notes | Knossos medallion with one numeral, 120, after the last group. Du-ri\* is the word du-re of the Petras medallion PE He 007, Ugaritic dr 'circle; association' (KTU 4.357:24; DULAT 277). A-ḫu\* is 'brother' (DULAT 33–35) or the man's name Aḫum (Huffmon 1965, 20). CHIC prints the 023 of du-ri\* and the 051 of da\*-ri\*-pa\* in italics, as doubtful. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/043_NA\|&#91;043&#93;-NA\*]] | `043-070` | Tier 0 (UNASSIGNED) | unassigned entry on the Knossos medallions CHIC_042, counted 100, and CHIC_039 |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_RI_PA\|DA\*-RI\*-PA\*]] | `057-023-051` | Tier 1 (SPECULATIVE) | food, provisions |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/DU_RI\|DU-RI\*]] | `056-023` | Tier 1 (SPECULATIVE) | circle, association |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/QA_NA_043_070\|QA\*-NA\*]] | `043-070` | Tier 1 (SPECULATIVE) | reed, cane (counted 100 on the Knossos medallion CHIC_042) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/PI_RU\|PI\*-RU]] | `020-077` | Tier 1 (SPECULATIVE) | fruit |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_U_042_017\|A-ḪU\*]] | `042-017` | Tier 1 (SPECULATIVE) | brother |
 
 ## Apparatus
 

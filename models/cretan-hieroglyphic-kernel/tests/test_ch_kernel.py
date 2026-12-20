@@ -113,36 +113,41 @@ def test_extract_raw_ch_affix_pairs_containment_and_alternation() -> None:
 def test_load_ch_split_counts_and_emblem_exclusion() -> None:
     """Shipped CH corpus splits into exact audited counts with emblems and Archanes/Arkalochori excluded."""
     exp14, exp24, ch_all, ch_clay, ch_chic, ch_post = ch_kernel.load_ch_split()
-    # 15 vocalized CV values (005 = ṯ and 068 = *28b stay out). 279 types since groups with a lost sign (•)
+    # 16 vocalized CV values (005 = ṯ carries no vowel and stays out; 025 = te entered PROBABLE). 279 types since groups with a lost sign (•)
     # are no longer read as words (-11), numerals left the sign strings of PE He 001 and PE Hh 017 (+2), and
     # PE He 001 is no longer read across its two faces as 042-033-011-040 (-1); 226 since a group with a sign
-    # CHIC prints in italics, as doubtful, gives no word (-53, all CHIC).
-    assert len(exp14) == 15
-    assert len(exp24) == 24
+    # CHIC prints in italics, as doubtful, gives no word (-53, all CHIC); 225 since PE Hh 017 a opens with a lost
+    # sign, [•]-080-057-070 (Tsipopoulou & Hallager 2010, 72), and so gives no word (-1, post-CHIC, clay); 223
+    # since PK_S_484, Younger's Seal 484 (2019, 334), is excluded as a second publication of CHIC_289 (-2:
+    # 034-056-092 and 034-010; post-CHIC 32 to 29, its 011-056 standing also on CHIC seals).
+    assert len(exp14) == 16
+    assert len(exp24) == 25
     assert set(exp14).issubset(set(exp24))
-    assert len(ch_all) == 226
-    assert len(ch_clay) == 134
+    assert len(ch_all) == 223
+    assert len(ch_clay) == 133
     assert len(ch_chic) == 202
-    assert len(ch_post) == 33
+    assert len(ch_post) == 29
     _, _, kept_all, kept_clay, kept_chic, kept_post = ch_kernel.load_ch_split(italics_path=None)
-    assert (len(kept_all), len(kept_clay), len(kept_chic), len(kept_post)) == (279, 164, 255, 33)
+    assert (len(kept_all), len(kept_clay), len(kept_chic), len(kept_post)) == (276, 163, 255, 29)
     emblems = {("044", "049"), ("044", "005"), ("046", "044")}
     assert emblems.isdisjoint(set(ch_all))
 
 
 @pytest.mark.data
 def test_raw_ch_polarity_matches_audited_counts() -> None:
-    """Zero-phonetics View A yields exact 24 transitions (10 pre, 14 suf) and deterministic tie-breaking.
+    """Zero-phonetics View A yields exact 24 transitions (11 pre, 13 suf) and deterministic tie-breaking.
 
     Before groups with a sign CHIC prints in italics left the corpus: 28 (10 pre, 18 suf), clay 9 at 0.5556.
+    24 (10 pre) before CMS VI Add. 2 a read 049-034-056 as CMS VI.2 (695) prints it: 049 stands before 034-056.
+    25 (14 suf) before PK_S_484, a second publication of CHIC_289, left the corpus: its 034-056-092 gave -092.
     """
     _, _, ch_all, ch_clay, _, _ = ch_kernel.load_ch_split()
     raw_all = ch_kernel.extract_raw_ch_affix_pairs(ch_all)
     raw_clay = ch_kernel.extract_raw_ch_affix_pairs(ch_clay)
     assert raw_all["n_transitions"] == 24
-    assert raw_all["n_pre"] == 10
-    assert raw_all["n_suf"] == 14
-    assert raw_all["pre_rate"] == 0.4167
+    assert raw_all["n_pre"] == 11
+    assert raw_all["n_suf"] == 13
+    assert raw_all["pre_rate"] == 0.4583
     assert raw_all["top_prefix_signs"][0] == ("042", 2)
     assert raw_all["top_suffix_signs"][0] == ("031", 5)
     assert raw_clay["n_transitions"] == 8
@@ -203,6 +208,8 @@ def test_projected_affix_scoring_is_seed_deterministic() -> None:
     res2 = ch_kernel.score_projected_affix_feats(raw_all, exp14, syl_to_key, models, n_perm=200, seed=12345)
     assert json.dumps(res1, sort_keys=True) == json.dumps(res2, sort_keys=True)
     assert res1["winner_joint_cv"] == "semitic"
-    assert res1["mapped_pre_affix_tokens"] == "3/10"
-    # 7/19 before groups with a sign CHIC prints in italics left the corpus.
-    assert res1["mapped_suf_affix_tokens"] == "6/14"
+    # 3/10 before CMS VI Add. 2 a read 049-034-056 (CMS VI.2, 695); 3/11 before 025 = te entered PROBABLE.
+    assert res1["mapped_pre_affix_tokens"] == "4/11"
+    # 7/19 before groups with a sign CHIC prints in italics left the corpus; 6/14 before PK_S_484, a second
+    # publication of CHIC_289, left it, and with it the unmapped -092 of 034-056-092 beside 034-056.
+    assert res1["mapped_suf_affix_tokens"] == "6/13"

@@ -3,29 +3,29 @@ name: data/linear-a/rival-roots
 title: Rival-language root keys
 desc: The Egyptian, Luwian, Hurrian and Hattic root keys the competitor null rescores every Semitic match against, each with its form and its citations or source labels.
 tags: [data, linear-a, competitors, egyptian, luwian, hurrian, hattic]
-license: CC BY-SA 4.0 AND CC BY 4.0, with the ACLT, TIED and Brill terms set out below
+license: CC BY-SA 4.0, CC BY-SA 3.0 AND CC BY 4.0, with the ACLT, TIED and Brill terms set out below
 created: 2026-10-25T22:00:00Z
-updated: 2026-11-02T22:00:00Z
+updated: 2026-12-20T23:59:00Z
 ---
 
-Four files of keys for the competitor null (§2, A15 and, for Hattic, A23 of
-[the pre-registration](../../docs/shoresh-preregistration.md)), which `tools/core/competitors.py` reads. Each holds the entries that the default run uses: those that give a key under
-A15 and that A15's name test does not flag. The private files these are exported from give the same key spaces, key
-for key and entry number for entry number, which `tests/linear_a/test_rival_roots.py` pins along with each file's
-exact content.
+Four files of rival-language root keys scored alongside Semitic in Shoresh v2
+([shoresh-v2-preregistration.md](../../docs/shoresh-v2-preregistration.md)) and read by `tools/core/competitors.py`
+and `tools/core/shoresh_v2/lexicon.py`. Each holds the entries that pass name-filtering; the private files these are
+exported from give the same key spaces, key for key and entry number for entry number, which
+`tests/linear_a/test_rival_roots.py` pins along with each file's exact content.
 
 | File | Entries | Keys | Fields |
 | --- | --- | --- | --- |
 | `egyptian_roots.json` | 3,053 | 3,011 | `Number`, `Middle_Egyptian`, `Consonantal_Root`, `Sources` |
 | `luwian_roots.json` | 1,677 | 1,441 | `Number`, `Proto-Luwian`, `Consonantal_Root`, `Analogue_Labels` |
-| `hurrian_roots.json` | 129 | 94 | `Number`, `Hurrian`, `Consonantal_Root`, `Category`, `Sources` |
+| `hurrian_roots.json` | 228 | 184 | `Number`, `Hurrian`, `Consonantal_Root`, `Category`, `Sources` |
 | `hattic_roots.json` | 299 | 232 | `Number`, `Hattic`, `Consonantal_Root`, `Category`, `Sources` |
 
 No entry carries its meaning: the files give the form, the key and where the form is cited.
 
 **Names.** The name test reads an entry's meaning, name elements and semantic field, which are not shipped, so here it
 flags nothing and `--names` changes nothing. In the private run `--names` adds the flagged entries (245 Egyptian,
-369 Luwian, 562 Hurrian and 23 Hattic keys); that run cannot be reproduced from these files. The test misses some names, and
+369 Luwian, 564 Hurrian and 23 Hattic keys); that run cannot be reproduced from these files. The test misses some names, and
 they are in both key spaces: the 726 Persons and Names of the Middle Kingdom entries, 14 Egyptian royal names written
 "(PN/RN; …)" (Thutmose, Amenhotep, Ramesses, Hatshepsut) and about ten Luwian ruler and place names (Warpalawa,
 Muwatalli, Karkamiš). Five Hurrian entries sit at the edge: 51–54 are kinship words (father, mother, brother, wife)
@@ -52,13 +52,21 @@ recommended for direct citation, and asks to be credited with its URL. TIED desc
 project and states no licence. Wiktionary's entries are CC BY-SA 4.0, so the file carries that licence for them, and
 the entries give only the form, its consonantal key and these labels.
 
-**Hurrian.** 120 of the 129 entries cite Laroche's *Glossaire de la langue hourrite* by page. Others cite Wegner's
-*Einführung* by section (68), Richter's *Bibliographisches Glossar* by headword (38), Campbell's grammar by glossary
-or chapter (32), Wilhelm (17), Gelb's *Nuzi Personal Names* (12), Neu (6) or ORACC's proper-noun annotation (5). A
-few section references carry a note on the form ("§3.2 (causative prefix tu-)"). Entries 51–54 and 90 cite Gelb,
-Purves and MacRae and a group of sources, with no locator. The `Consonantal_Root` of a few entries leaves out a
-suffix (794 ḫawurni → hwr, 906 tānōšše → tn), and that of 51–54 and 90 is the whole form. The selection, keys and
-citations are ours, under CC BY 4.0.
+**Hurrian.** Of the 228 entries, 111 come from the private file. They cite Laroche's *Glossaire de la langue
+hourrite* by page (77), Richter's *Bibliographisches Glossar* by page (50) or by headword (8), Wegner's *Einführung*
+by section (65), Campbell's grammar by glossary or chapter (31), Wilhelm (14), Gelb's *Nuzi Personal Names* (11), Neu
+(6), ORACC's proper-noun annotation (5) or an ORACC `dcclt` lemma (2). Where Laroche's glossary has the word, the
+form is his headword; where he gives no sense, or Richter records a later one, Richter's page is cited. Two entries
+are spellings kept as rows of their own, so that their keys stay in the space: 936 kip- beside 922 ki(b)-, and 947
+ibri beside 790 ewri. A few section references carry a note on the form ("§3.2 (causative prefix tu-)"). Entries
+51–54 and 90 cite Gelb, Purves and MacRae and a group of sources, with no locator. The `Consonantal_Root` of a few
+entries leaves out a suffix (794 ḫawurni → hwr, 810 šidarni → sdr), and that of 51–54 and 90 is the whole form.
+Entries 948–1065 (117 non-name lexical roots) are harvested directly from `data/share-alike/oracc-hurro-urartian/`
+(ORACC `dcclt`, `aemw/amarna`, and `aemw/ugarit` `xhu` glossaries, deduplicated against existing forms and dropping
+single-consonant or broken lemmas), keeping each form, its consonantal key (`v → w`, `ž → z`, `ǵ → ġ`, `h → ḫ`), its
+category, and its ORACC ID with no gloss. 963 everni is out, since 1066 ewerni holds the word and cites the same
+`dcclt` lemma; 1020 šidarni stays beside 810, whose key leaves out the suffix. Those 117 entries follow ORACC's CC
+BY-SA 3.0 / CC0 JSON terms; our selection, keys and citations are under CC BY 4.0.
 
 **Hattic.** All 299 entries cite Oğuz Soysal, *Hattischer Wortschatz in hethitischer Textüberlieferung* (Brill
 2004), by page in its glossed list (Kapitel IV, pp. 274–330). Each form is Soysal's printed head, his marks kept:

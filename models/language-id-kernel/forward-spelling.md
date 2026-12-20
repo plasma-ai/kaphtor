@@ -1,7 +1,7 @@
 ---
 name: models/language-id-kernel/forward-spelling
 title: "Forward Spelling: How Ancient Languages Are Converted Into Linear B Sign Keys"
-desc: "Step-by-step specification and 25 worked examples across all seven candidate families (Latin, Greek, Hebrew, Ugaritic, Akkadian, Hittite, Luwian, Hurrian, Hattic, Sumerian) showing how the twelve-test suite converts each language's orthography into strict Linear B CV sign keys."
+desc: "Step-by-step specification and 25 worked examples across all seven candidate families (Latin, Greek, Hebrew, Ugaritic, Akkadian, Hittite, Luwian, Hurrian, Hattic, Sumerian) showing how the thirteen-test suite converts each language's orthography into strict Linear B CV sign keys."
 tags: [linear-a, linear-b, forward-spelling, phonology, syllabary, documentation]
 created: 2026-12-02T09:10:00Z
 updated: 2026-12-02T18:25:00Z

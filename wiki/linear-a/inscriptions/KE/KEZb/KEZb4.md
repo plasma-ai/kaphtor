@@ -52,11 +52,11 @@ Unicode (Linear A block):
 
 **CANDIDATE**, complete (status: complete).
 
-> O Salvation!
+> My Saviour!
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
-| [[wiki/linear-a/words/J/JA_SI_E\|JA-SI-E]] | yašīʿē | O Salvation (√y-š-ʿ, vocative -ē) | CANDIDATE | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/J/JA_SI_E\|JA-SI-E]] | yašīʿ-ē | my Saviour (√y-š-ʿ, with 'my') | CANDIDATE | CANDIDATE (lexicon) |
 
 ### Notes
 

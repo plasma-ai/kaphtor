@@ -51,6 +51,12 @@ updated: 2026-12-07T22:45:49Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_045|CH_045]] (serrated toothed blade / saw), [[wiki/aegean/cretan-hieroglyphic/signs/CH_029|CH_029]] (branching fern / palm frond), [[wiki/aegean/cretan-hieroglyphic/signs/CH_159BIS|CH_\*159bis]] (three-leaved flowering sprig logogram (CHIC \*159bis = CH 023 ri)).
 
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_SA_TE\|A-SA\*-TE\*]] | `042-045-029` | Tier 1 (SPECULATIVE) | wife, woman |
+
 ## Apparatus
 
 α CMS II, 8, 86 (2 x) (#141).

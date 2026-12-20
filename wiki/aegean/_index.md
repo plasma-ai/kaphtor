@@ -3,14 +3,14 @@ name: wiki/aegean
 title: Aegean scripts
 desc: "The Cretan Hieroglyphic reference layer, the Cypro-Minoan catalogue, the Eteocretan inscriptions, and the Phaistos Disc."
 created: 2026-10-22T18:14:10Z
-updated: 2026-12-07T22:45:50Z
+updated: 2026-12-26T04:17:13Z
 ---
 
 # Aegean scripts
 
 [[wiki/_index|..]]
 
-[[wiki/aegean/cretan-hieroglyphic/_index|cretan-hieroglyphic/]]: The Cretan Hieroglyphic reference layer: 129 sign pages with CHIC p. 17 labels and exact G-series PUA mappings, 397 CHIC and post-CHIC inscriptions, 133 lexicon entries, 76 tiered translations, and cross-linked indexes.
+[[wiki/aegean/cretan-hieroglyphic/_index|cretan-hieroglyphic/]]: The Cretan Hieroglyphic reference layer: 129 sign pages with CHIC p. 17 labels and exact G-series PUA mappings, 397 CHIC and post-CHIC inscriptions, 290 lexicon entries, 152 tiered translations, and cross-linked indexes.
 
 [[wiki/aegean/cypro-minoan/_index|cypro-minoan/]]: The Cypro-Minoan texts, one catalogue page per text with its site, object type, edition of record and the statements of held works with their pages, translated readings word by word, and indexes by site, object type, grammar hypotheses, lexicon, onomasticon, and 72-sign grid.
 

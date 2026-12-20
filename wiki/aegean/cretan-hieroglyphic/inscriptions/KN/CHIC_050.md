@@ -57,8 +57,8 @@ updated: 2026-12-11T18:10:16Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | a: X 042-054-061 250\[ \| b: 057-069 407 \| c: 044-049 420\[ \| d: 049-021-061 1240\[ |
-| Words | A-MA-TA₂\* 250\[, DA\*-KE\* 407, \[044\]-TA\* 420\[, TA\*-PU₂\*-TA₂\* 1240\[ |
-| Gloss | maidservants (a-ma-ta₂\*, ʾamat) 250\[ ‖ fish (da\*-ke\*, dāg) 407 \| ru\*\[ ‖ \[044\]-ta\* 420\[ ‖ salt (ta\*-pu₂\*-ta₂\*, ṭābt) 1,240\[ |
+| Words | A-MA-TA₂\* 250\[, DA\*-KE\* 407, MU\*-TA\* 420\[, TA\*-PU₂\*-TA₂\* 1240\[ |
+| Gloss | maidservants (a-ma-ta₂\*, ʾamat) 250\[ ‖ fish (da\*-ke\*, dāg) 407 \| ru\*\[ ‖ men (mu\*-ta\*, mutu) 420\[ ‖ salt (ta\*-pu₂\*-ta₂\*, ṭābt) 1,240\[ |
 | Notes | Knossos four-sided bar: a-ma-ta₂\* 250\[, da\*-ke\* 407, 044-049 420\[ and ta\*-pu₂\*-ta₂\* 1,240\[. Da\*-ke\*-na\* 'grain' is counted 110 on face b of CHIC_038. |
 
 ## Lexicon entries attested
@@ -68,7 +68,7 @@ updated: 2026-12-11T18:10:16Z
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/A_MA_TA\|A-MA-TA₂\*]] | `042-054-061` | Tier 1 (SPECULATIVE) | maidservant, handmaid (plural where counted in bulk) |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_KE\|DA\*-KE\*]] | `057-069` | Tier 1 (SPECULATIVE) | fish |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/TA_PU_TA\|TA\*-PU₂\*-TA₂\*]] | `049-021-061` | Tier 1 (SPECULATIVE) | salt |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | unassigned group of the seals and the Knossos accounts; on the bar CHIC_056 it stands beside each amount at about a tenth of it |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/MU_TA\|MU\*-TA\*]] | `044-049` | Tier 1 (SPECULATIVE) | man, member |
 
 ## Apparatus
 

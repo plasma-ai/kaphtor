@@ -41,6 +41,7 @@ Male personal name (No Greek etymology) · `𐀏𐀔𐀵`.
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Linear B, Knossos | ka-ma-so | control | KN Da 1275.B, DAMOS 1174. DMic I 311. KN Mc 4460.B, DAMOS 1533. DMic Supl. 148. Jiménez Delgado 2024, Ariadne suppl. 5, 445 | Jiménez Delgado on the pair, Aura Jorro on the place name | A herder at e-ko-so beside a place name in -so. The pair crosses name categories. |
+| Amorite | ka-ma-tum | weak | Gelb 1980, nos. 3966, 4011 | di Mino | It has the feminine ending -at, where the Knossos shepherd is a man. |
 
 ## Attestations (DAMOS)
 

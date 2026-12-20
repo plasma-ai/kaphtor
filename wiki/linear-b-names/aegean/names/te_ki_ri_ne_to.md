@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # te-ki-ri-ne-to
@@ -46,7 +46,7 @@ Forms a transparent prefix pair with Hand 117's ki-ri-ne-to inside the Knossian 
 |---|---|---|---|---|---|
 | Linear B, Knossos | ki-ri-ne-to | candidate | KN Dq(4) 686.b, DAMOS 623. KN Dg 1248.B, DAMOS 1153. DMic II 326; DMic I 362. Killen 2024, 975, 1035. Jiménez Delgado 2024, Ariadne suppl. 5, 439–441, table 2 | Jiménez Delgado | Hand 106? enters te-ki-ri-ne-to under collector ka-to-ro at se-to-i-ja on KN Dq(4) 686.b, whereas Hand 117/216? lists ki-ri-ne-to at tu-ni-ja on KN Dg 1248.B (cited as Dv 1248 in DMic I 362 and Jiménez Delgado 2024, 440). Jiménez Delgado (2024, 439) identifies a Pre-Greek prefix te- in te-ki-ri-ne-to directly beside unprefixed ki-ri-ne-to. |
 | Linear B, Knossos | ki-ta-ne-to | control | KN Dq(4) 686.b, DAMOS 623. KN Da 1108.B, Am(2) 821.1, DAMOS 1015, 754. DMic I 365. Civitillo 2025, 12–13 | di Mino | Knossian D-series tablets have a third anthroponym ending in -ne-to, ki-ta-ne-to at su-ri-mo. Together with ki-ri-ne-to and te-ki-ri-ne-to, this triple establishes a local -ne-to personal-name cluster with no viable Greek compound etymology. |
-| Linear A | TE-KI | control | KN Dq(4) 686.b, DAMOS 623. HT 13.4, HT 122a.4, GORILA I. Linear A lexicon and onomasticon s.v. TE-KI | di Mino | Linear A accounting lists on HT 13 and HT 122a record two-sign TE-KI, read as Hurrian Tegi ‘Beautiful’ by di Mino. Because Knossian ki-ri-ne-to points to segmentation te- + ki-ri-ne-to rather than te-ki- + -ri-ne-to, the agreement with TE-KI is graphic only. |
+| Linear A | TE-KI | control | KN Dq(4) 686.b, DAMOS 623. HT 13.4, HT 122a.4, GORILA I. Linear A lexicon and onomasticon s.v. TE-KI | di Mino | Linear A accounting lists on HT 13 and HT 122a record two-sign TE-KI, read as Hurrian Tegi ‘Beautiful’ by di Mino. Because Knossian ki-ri-ne-to points to segmentation te- + ki-ri-ne-to rather than te-ki- + -ri-ne-to, the agreement with TE-KI is graphic only. Project reading (SPECULATIVE, personal_name): Tegi—Tegi 'Beautiful' (personal name; Hurrian tagi/tegi 'beautiful') (di Mino, data/linear-a/onomasticon.json s.v. TE-KI, data/lexicon.json s.v. TE-KI) |
 
 ## Attestations (DAMOS)
 

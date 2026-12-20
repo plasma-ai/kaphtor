@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-21T15:12:00Z
 ---
 
 # CHIC_002—Nodule #002
@@ -49,13 +49,24 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_013|CH_013]] (bull/calf head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar), [[wiki/aegean/cretan-hieroglyphic/signs/CH_068|CH_068]] (feathered double-stem / parallel fronded vertical), [[wiki/aegean/cretan-hieroglyphic/signs/CH_050|CH_050]] (upright arrow / spear), [[wiki/aegean/cretan-hieroglyphic/signs/CH_016|CH_016]] (long-horned goat / agrimi head in profile).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_013|CH_013]] (bull/calf head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar), [[wiki/aegean/cretan-hieroglyphic/signs/CH_068|CH_068]] (two parallel branches), [[wiki/aegean/cretan-hieroglyphic/signs/CH_050|CH_050]] (upright arrow / spear), [[wiki/aegean/cretan-hieroglyphic/signs/CH_016|CH_016]] (long-horned goat / agrimi head in profile).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | gamma: X 013-056-068 \| delta: \]050-016 &gt;? |
+| Words | RA-DU-I\*, TI\*-KI |
+| Gloss | Raduy (ra-du-i\*, a man's name) ‖ dappled (?) (animal) (ti\*-ki, tiqqi) |
+| Notes | 013 is doubtful on γ. δ is broken at the left, with room for the X; the same group is on the medallion CHIC_032. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/RA_DU_28B\|RA-DU-\*28B]] | `013-056-068` | Tier 0 (UNASSIGNED) | unassigned group on face γ of the Knossos nodule CHIC_002 |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/RA_DU_I\|RA-DU-I\*]] | `013-056-068` | Tier 1 (SPECULATIVE) | Raduy, the Egyptian name rdj (personal name) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/TI_KI\|TI\*-KI]] | `050-016` | Tier 1 (SPECULATIVE) | dappled (?), a colour of sheep and lambs |
 
 ## Apparatus
 

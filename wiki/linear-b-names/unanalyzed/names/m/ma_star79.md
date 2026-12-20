@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # ma-*79
@@ -32,7 +32,7 @@ Female personal name (Footnote only).
 | Standing | Unanalyzed |
 | Greek certainty | Footnote only |
 | Greek candidates | Μαζώ, μαζα, μαζός |
-| Consonantal skeleton | `m-\*79` |
+| Consonantal skeleton | `m-*79` |
 | Undeciphered signs | \*79 ([[wiki/linear-b-names/guide/undeciphered_signs\|all undeciphered-sign names]]) |
 
 ## Compared forms
@@ -40,7 +40,7 @@ Female personal name (Footnote only).
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Greek | \*Μαζώ | speculative | PY En 74.8, DAMOS 4558; PY Eo 276.7, DAMOS 4568. DMic I 432 n. 1; Georgiev, Lexique s.v.; Docs. 243, 247, 421; Palmer, Interpr. 433; Landau, Namen 82; Killen 2024, 987; Nakassis 2013 no. 484, p. 309 | Georgiev; Ventris and Chadwick; Palmer | One woman (te-o-jo do-e-ra holding land from ru-\*83 at pa-ki-ja-ne). Under \*79 = zu (from e-wi-su-\*79-ko PY Va 404/482, DAMOS 5027–5028 ~ e-wi-su-zo-ko KN Se 965/1007, DAMOS 886, 921), Georgiev compares \*Μαζώ (μαζός, μᾶζα). Both \*79 = zu and the Greek nickname remain unconfirmed. |
-| Linear A | MA-ZU | speculative | HT 102.3–4, GORILA I 169; cf. MA-\*321 HT 6a, GORILA I 13. PY En 74.8, DAMOS 4558; PY Eo 276.7, DAMOS 4568 | di Mino | Rival: under conditional \*79 = zu (AB 79 = ZU), an exact two-sign Cretan parallel. On HT 102, Godart and Olivier (GORILA I 169) dot the second sign because its foot resembles \*321, and the entry MA-ZU 3 stands as a counted personnel category rather than a woman's personal name; di Mino's Ugaritic comparison mṯ 'infant' (KTU 1.5 V 22) has no attested vowels. |
+| Linear A | MA-ZU | speculative | HT 102.3–4, GORILA I 169; cf. MA-\*321 HT 6a, GORILA I 13. PY En 74.8, DAMOS 4558; PY Eo 276.7, DAMOS 4568 | di Mino | Rival: under conditional \*79 = zu (AB 79 = ZU), an exact two-sign Cretan parallel. On HT 102, Godart and Olivier (GORILA I 169) dot the second sign because its foot resembles \*321, and the entry MA-ZU 3 stands as a counted personnel category rather than a woman's personal name; di Mino's Ugaritic comparison mṯ 'infant' (KTU 1.5 V 22) has no attested vowels. Project reading (SPECULATIVE, personnel): maṯu—infants or young dependents (personnel category) (di Mino, data/linear-a/lexicon.json s.v. MA-ZU) |
 | Linear B | a-\*79 | control | KN Ap(1) 618.2, DAMOS 565; MY Oe 123.1, DAMOS 5597. DMic I 126, 432 n. 1; Lejeune, Mém. I 211, 217; Melena, V CEEC 751–755; Judson 2020, 145–148 | Lejeune; Melena; Judson | Paired two-sign woman's name ending in \*79. Lejeune and Melena invoke both names for \*79 = wo₂ (&lt; \*wyo), yielding Greek feminine names in -wō rather than -zu; the unresolved rivalry between wo₂ and zu keeps every etymology of ma-\*79 provisional. |
 
 ## Pylos prosopography (Nakassis 2013)

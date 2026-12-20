@@ -47,7 +47,7 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]] (twin peaks / mountain), [[wiki/aegean/cretan-hieroglyphic/signs/CH_003|CH_003]] (profile human head (VIR = \*151)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_036|CH_036]] (gate / portal / arch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (lyre?).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]] (twin peaks / mountain), [[wiki/aegean/cretan-hieroglyphic/signs/CH_003|CH_003]] (profile human head (VIR = \*151)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_036|CH_036]] (template / gate), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (lyre?).
 
 ## Tiered reading / translation
 
@@ -55,14 +55,15 @@ updated: 2026-12-07T22:45:49Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | a: 019-034 \| 003-•\[ \| b: 036-092\[ |
-| Words | SA-SU, \[036\]-RU\*\[ |
-| Gloss | a: horse (sa-su, sūsu) \| \[003\]-•\[ ‖ b: \[036\]-ru\*\[ (broken) |
+| Words | SA-SU, PE\*-RU\*\[ |
+| Gloss | a: horse (sa-su, sūsu) \| mu\*-•\[ ‖ b: offspring (pe\*-ru\*\[, pirʾu, broken) |
 | Notes | Broken two-sided blade from the Malia Palace (HM 1385): sa-su, whole, then a stroke and the broken 003-•\[; face b has 036-092\[. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/PE_RU\|PE\*-RU\*]] | `036-092` | Tier 1 (SPECULATIVE) | offspring (seal formula) |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/SA_SU\|SA-SU]] | `019-034` | Tier 1 (SPECULATIVE) | horse |
 
 ## Apparatus

@@ -57,17 +57,17 @@ updated: 2026-12-16T17:26:12Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | beta: 053-038-039 &gt;&lt; \| gamma: 044-049 \| delta: 057-034-056 |
-| Words | U\*-\[007\]-\[018\], SE\*-JA-DI, \[044\]-TA\*, DA\*-SU-DU |
-| Gloss | u\*-\[007\]-\[018\] \| hunter (se\*-ja-di, ṣayyād) \| \[044\]-ta\* \| da\*-su-du (seal formula) |
-| Notes | Face β is written &gt;&lt;, so di-ja-se\* is also possible. The prism has 044-049 and da\*-su-du (057-034-056) on two faces; on α, u\*-\[007\]-\[018\], 007 and 018 have no values. |
+| Words | U\*-MI\*-KA\*, SE\*-JA-DI, MU\*-TA\*, DA\*-SU-DU |
+| Gloss | u\*-mi\*-ka\* \| hunter (se\*-ja-di, ṣayyād) \| man (mu\*-ta\*, mutu) \| he of the field (da\*-su-du, ḏā-ŝadû) |
+| Notes | Face β is written &gt;&lt;, so di-ja-se\* is also possible. The prism has 044-049 and da\*-su-du (057-034-056) on two faces, and u\*-mi\*-ka\* on α. Man, hunter and he of the field together recall Esau, 'a man who knew the hunt, a man of the field' (ʾîš śādeh, Gen 25:27). |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_SU_DU\|DA\*-SU-DU]] | `057-034-056` | Tier 1 (SPECULATIVE) | seal formula (prefixal da- extension of su-du) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_SU_DU\|DA\*-SU-DU]] | `057-034-056` | Tier 1 (SPECULATIVE) | he of the field (seal formula) |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/SE_JA_DI\|SE\*-JA-DI]] | `053-038-039` | Tier 1 (SPECULATIVE) | hunter |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | unassigned group of the seals and the Knossos accounts; on the bar CHIC_056 it stands beside each amount at about a tenth of it |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/MU_TA\|MU\*-TA\*]] | `044-049` | Tier 1 (SPECULATIVE) | man, member |
 
 ## Source
 

@@ -44,7 +44,7 @@ Scribes at Ugarit and in Egypt tagged people by the same word. KTU 4.96, a list 
 
 ## As a name
 
-KH Wc 2005, a roundel, the word alone. Nisbe -ītī, as DU-RU-WI ḏu-luwwī; Hebrew kĕnaʿanī; Punic Chanani (Krahmalkov 2000, 236).
+KH Wc 2005, a roundel, the word alone. Nisbe -ītī, as DU-RU-WI ḏu-l(e)wī; Hebrew kĕnaʿanī; Punic Chanani (Krahmalkov 2000, 236).
 
 ## Cognates
 

@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # ri-*65-no
@@ -30,7 +30,7 @@ updated: 2026-12-17T21:48:24Z
 | Language layer | [[wiki/linear-b-names/aegean/_index\|Aegean]] |
 | Standing | Probable |
 | Greek certainty | No Greek etymology |
-| Consonantal skeleton | `r-\*65-n` |
+| Consonantal skeleton | `r-*65-n` |
 | Root or stratum | Pre-Greek / Minoan toponym ri-\*65-no / ri-jo-no / ri-u-no |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_rct\|Knossos Room of the Chariot Tablets]] |
 | Undeciphered signs | \*65 ([[wiki/linear-b-names/guide/undeciphered_signs\|all undeciphered-sign names]]) |

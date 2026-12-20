@@ -9,7 +9,7 @@ site: "Crete (provenance uncertain)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-16T21:18:11Z
+updated: 2026-12-19T00:36:20Z
 ---
 
 # CHIC_222—Three-sided prism #222
@@ -48,11 +48,21 @@ updated: 2026-12-16T21:18:11Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross), [[wiki/aegean/cretan-hieroglyphic/signs/CH_009|CH_009]] (mitten).
 
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | beta: 042-019-070-009 &gt;&lt; |
+| Words | A-SA-NA\*-I\* |
+| Gloss | axe (a-sa-na\*-i\*, ʾaṣanay) |
+| Notes | Prism with one inscribed face, known from a cast: ʾaṣanay 'axe', the word for the axe written with the double-axe sign 042 at its head. |
+
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_SA_NA_I\|A-SA-NA\*-I\*]] | `042-019-070-009` | Tier 0 (UNASSIGNED) | unassigned group on face β of the prism CHIC_222 |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_SA_NA_I\|A-SA-NA\*-I\*]] | `042-019-070-009` | Tier 1 (SPECULATIVE) | axe |
 
 ## Apparatus
 

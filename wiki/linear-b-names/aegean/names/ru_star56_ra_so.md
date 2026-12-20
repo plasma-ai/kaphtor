@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # ru-*56-ra-so
@@ -32,7 +32,7 @@ updated: 2026-12-17T21:48:24Z
 | Standing | Probable |
 | Greek certainty | Footnote only |
 | Greek candidates | Λυπά, Λύπραισος, Παυσίλυσος, αἴσα, λυπρός, ραισος, φαίω, Ἀγόραισος |
-| Consonantal skeleton | `r-\*56-r-s` |
+| Consonantal skeleton | `r-*56-r-s` |
 | Root or stratum | Pre-Greek / Minoan -σσος suffixal series with sign \*56 |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]] |
 | Morphology | [[wiki/linear-b-names/guide/morphology/aegean_ssos_sa_suffix\|Aegean -ssos / -sa suffix]] |

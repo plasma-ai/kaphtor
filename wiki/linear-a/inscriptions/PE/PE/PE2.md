@@ -69,12 +69,12 @@ Unicode (Linear A block):
 
 **SPECULATIVE**, complete.
 
-> \[…\] 3⅓; RU-PI-\[…\]-\*305-MI 1⅛; the storehouse (ʾabūs) ¼; ʾAripāʾ ¼; head / capital (qaqqadu) ½; TO-ME ⅓; date-palm produce (tōmir) 1 \[…\].
+> \[…\] 3⅓; RU-PI-\[…\]-\*305-MI 1⅛; Ḥaduṯ ¼; ʾAripāʾ ¼; head / capital (qaqqadu) ½; TO-ME ⅓; date-palm produce (tōmir) 1 \[…\].
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
 | [[wiki/linear-a/words/R/RU_PI_q_star305_MI\|RU-PI-&#91;?&#93;-\*305-MI]] |  | broken word |  | unread |
-| [[wiki/linear-a/words/A/A_star325_ZA\|A-\*325-ZA]] | ʾabūs(a) | the stall, storehouse | CANDIDATE | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/A/A_star325_ZA\|A-\*325-ZA]] | Ḥaduṯ | Ḥaduṯ, 'New Moon' (personal name) | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/A/A_RI_PA\|A-RI-PA]] | ʾaripāʾ | healer, of the Rephaim (√r-p-ʾ) | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/Q/QA_QA_DA\|QA-QA-DA]] | qaqqadu | head, top, capital (Akkadian qaqqadu(m)) | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/T/TO_ME\|TO-ME]] |  | personal name (unread) |  | unread |

@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/V
 desc: "Words whose first sign begins with V."
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-19T00:36:23Z
 ---
 
 # wiki/linear-a/words/V
@@ -19,7 +19,7 @@ updated: 2026-12-08T00:04:16Z
 
 [[wiki/linear-a/words/V/VIN_plus_RA|VIN_plus_RA]]: raqḥ: spiced wine (Hebrew yayin hāreqaḥ). Lexicon, CANDIDATE (tier 2).
 
-[[wiki/linear-a/words/V/VIN_plus_SA|VIN_plus_SA]]: Unread sign (ligature, component read); 1 occurrence(s).
+[[wiki/linear-a/words/V/VIN_plus_SA|VIN_plus_SA]]: šakār: intoxicating wine (VIN with SA). Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/V/VIN_plus_TE|VIN_plus_TE]]: terûmā: contribution wine (VIN with TE). Lexicon, CANDIDATE (tier 2).
 
@@ -27,7 +27,7 @@ updated: 2026-12-08T00:04:16Z
 
 [[wiki/linear-a/words/V/VINb_plus_WI|VINb_plus_WI]]: wīn: wine (VINb with WI). Lexicon, SPECULATIVE (tier 1).
 
-[[wiki/linear-a/words/V/VIR_plus_KA|VIR_plus_KA]]: VIR+KA: kāribū, intercessory priests (VIR with the KA complement). Lexicon, CANDIDATE (tier 2).
+[[wiki/linear-a/words/V/VIR_plus_KA|VIR_plus_KA]]: kāhinū: priests (VIR with the KA complement). Lexicon, CANDIDATE (tier 2).
 
 [[wiki/linear-a/words/V/VIR_plus_q_I|VIR_plus_q_I]]: Unread sign (compound, component read); 2 occurrence(s).
 

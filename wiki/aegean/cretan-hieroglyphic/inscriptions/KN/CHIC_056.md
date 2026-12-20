@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-12T16:14:37Z
+updated: 2026-12-21T15:12:00Z
 ---
 
 # CHIC_056—Four-sided bar #056
@@ -57,9 +57,9 @@ updated: 2026-12-12T16:14:37Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | aA: X 070-031-019 X 044-049 85 \| aB: 800 540 044 44 \| b-e: X 042-057-070 800 X 044-049 83 \| c: X 026-061 \| dA: X 042-057-038 483 \| dB: 044-049 46 |
-| Words | \[026\]-\[061\], A-DA\*-JA 483, \[044\]-TA\* 46, NA\*-RE-SA 800, \[044\]-TA\* 85, 540 \[044\] 44, A-DA\*-NA\* 800, \[044\]-TA\* 83 |
-| Gloss | \[026\]-ta₂ (heading) ‖ Adaya (a-da\*-ja, ʾAdaya) 483, \[044\]-ta\* 46 ‖ na\*-re-sa 800, \[044\]-ta\* 85; ⟨the same⟩ 540, \[044\]-ta\* 44 ‖ Adan (a-da\*-na\*, ʾAdān) 800, \[044\]-ta\* 83. Knossos ledger of three accounts; beside each amount stands \[044\]-ta\* at about a tenth of it. |
-| Notes | Face c has the heading X 026-061; FMV (2022, 104) map 026 to AB 09 se, and with 061 = ta₂ the heading ends like the feminines in -at. The layout follows CHIC's synoptic two-column table (CHIC 1996, 108–109). |
+| Words | SE\*-TA₂\*, A-DA\*-JA 483, MU\*-TA\* 46, NA\*-RE-SA 800, MU\*-TA\* 85, 540 MU\* 44, A-DA\*-NA\* 800, MU\*-TA\* 83 |
+| Gloss | Balance (se\*-ta₂\*, šitt-) ‖ Adaya (a-da\*-ja, ʾAdaya) 483, men (mu\*-ta\*, mutu) 46 ‖ her retainers (na\*-re-sa, naʿr-ša) 800, men 85; ⟨the same⟩ 540, men 44 ‖ Adan (a-da\*-na\*, ʾAdān) 800, men 83. Knossos ledger of three accounts; beside each amount stands the number of men (mu\*-ta\*), at about a tenth of it. |
+| Notes | Face c has the heading X 026-061, with no number; Ferrara, Montecchi and Valério (2022, 104) derive AB 09 se from 026. Beside two named men the third account is her retainers'. The layout follows CHIC's synoptic two-column table (CHIC 1996, 108–109). |
 
 ## Lexicon entries attested
 
@@ -67,8 +67,9 @@ updated: 2026-12-12T16:14:37Z
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/A_DA_JA\|A-DA\*-JA]] | `042-057-038` | Tier 1 (SPECULATIVE) | Adaya (personal name, the holder of an account) |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/A_DA_NA\|A-DA\*-NA\*]] | `042-057-070` | Tier 1 (SPECULATIVE) | Adanu (personal name, the holder of an account) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/NA_RE_SA\|NA\*-RE-SA]] | `070-031-019` | Tier 0 (UNASSIGNED) | unassigned account heading on the Knossos bars CHIC_054 and CHIC_056 |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/044_TA\|&#91;044&#93;-TA\*]] | `044-049` | Tier 0 (UNASSIGNED) | unassigned group of the seals and the Knossos accounts; on the bar CHIC_056 it stands beside each amount at about a tenth of it |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/NA_RE_SA\|NA\*-RE-SA]] | `070-031-019` | Tier 1 (SPECULATIVE) | her retainers |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/MU_TA\|MU\*-TA\*]] | `044-049` | Tier 1 (SPECULATIVE) | man, member |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/SE_TA\|SE\*-TA₂\*]] | `026-061` | Tier 1 (SPECULATIVE) | balance, remainder (of an account) |
 
 ## Apparatus
 

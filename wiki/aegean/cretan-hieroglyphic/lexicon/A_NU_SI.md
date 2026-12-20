@@ -29,7 +29,7 @@ updated: 2026-12-12T16:14:37Z
 |---|---|
 | Headword | A-NU\*-SI\* |
 | CH sequence | `042-041-011` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_042\|CH_042]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_041\|CH_041]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_011\|CH_011]]) |
-| Sign-value basis | 042=a PROBABLE; 041=nu SPECULATIVE (alt: tu); 011=si SPECULATIVE (alt: i) |
+| Sign-value basis | 042=a PROBABLE; 041=nu SPECULATIVE; 011=si SPECULATIVE |
 | Proposed reading | ʾAnūš |
 | Meaning | ʾAnūš, 'man' (personal name) |
 | Root | ʾ-n-š |
@@ -65,6 +65,6 @@ updated: 2026-12-12T16:14:37Z
 
 ## Notes
 
-Face β of the Knossos clay nodule CHIC_027 (HM 172; CHIC 1996, 83). Face α carries four seal impressions, two of the hieroglyphic seal #123 and two non-hieroglyphic; γ has X 092-067-032, 092 and 067 over an erasure, and δ X da\*-a₂\*-su\[. The name of Seth's son, on the noun 'man'. A writes ʾa and SI the final š, as in Linear A e-na-si ʾenāš. Rival: ʿAnūš, on ʿ-n-š 'to impose a fine', as Hebrew ʿōneš 'fine' (HALOT 859–860).
+Face β of the Knossos clay nodule CHIC_027 (HM 172; CHIC 1996, 83). Face α carries four seal impressions, two of the hieroglyphic seal #123 and two non-hieroglyphic; γ has X 092-067-032, 092 and 067 over an erasure, and δ X da\*-te-su\[. The name of Seth's son, on the noun 'man'. A writes ʾa and SI the final š, as in Linear A e-na-si ʾenāš. Rival: ʿAnūš, on ʿ-n-š 'to impose a fine', as Hebrew ʿōneš 'fine' (HALOT 859–860).
 
 <!-- END kaphtor:record -->

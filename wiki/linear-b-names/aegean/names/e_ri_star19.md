@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:36Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # e-ri-*19
@@ -32,7 +32,7 @@ updated: 2026-12-17T17:41:36Z
 | Standing | Candidate |
 | Greek certainty | Footnote only |
 | Greek candidates | Εριζα, Ερισα, ετι |
-| Consonantal skeleton | `r-\*19` |
+| Consonantal skeleton | `r-*19` |
 | Root or stratum | Pre-Greek / Aegean stem e-ri-\*19 |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_rct\|Knossos Room of the Chariot Tablets]] |
 | Undeciphered signs | \*19 ([[wiki/linear-b-names/guide/undeciphered_signs\|all undeciphered-sign names]]) |

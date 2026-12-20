@@ -1,12 +1,8 @@
-# Shoresh: the ids in the code
+# Shoresh: active v2 engine & shared internal helper ids
 
-Shoresh (`root_match.py`, `root_index.py`, `competitors.py`, `semantic_gate.py`, `shoresh_nulls.py`) and its
-corpus-level companion `meaning_shuffle.py` ask whether a Linear A sign group
-is closer to a Semitic root than chance. Its test was specified before it was run on the gold set, and the code cites
-that specification by section (§) and amendment (A). An amendment binds where it differs from a section. This page
-says what each id fixes; the specification itself, with its baseline and dated amendments, is
-[docs/shoresh-preregistration.md](../../docs/shoresh-preregistration.md), and how to build the index, run the command
-and read its output is [docs/shoresh-usage.md](../../docs/shoresh-usage.md).
+The active Shoresh engine is **Shoresh v2** (`tools/core/shoresh_v2/`, CLI `tools/linear_a/shoresh_v2.py`, checks `tools/linear_a/validation/shoresh_v2_checks.py`, spec [docs/shoresh-v2-preregistration.md](../../docs/shoresh-v2-preregistration.md)), supporting both Linear A (`LA`) and Cretan Hieroglyphic (`CH`).
+
+The standalone v1 CLI (`tools/linear_a/root_match.py`), its validation script (`root_match_checks.py`), and addenda (`shoresh_cv.py`, `shoresh_kernel_bridge.py`) have been retired. Internal library modules (`root_match.py`, `root_index.py`, `competitors.py`, `semantic_gate.py`, `shoresh_nulls.py`) remain in `tools/core/` strictly as shared helpers for `sign_audit_core.py`, `semitic_roots_lookup.py`, `cognate_search.py`, `ventris_propagate.py`, and `shoresh_v2`. The table below glosses the historical § and A ids still cited in comments inside those shared helper modules.
 
 ## Sections
 
@@ -58,7 +54,6 @@ and read its output is [docs/shoresh-usage.md](../../docs/shoresh-usage.md).
 
 | Id | Fixes |
 |---|---|
-| D14 | Shoresh's k ↔ ḫ at 0.3 (A11), added to each competitor's table on the letters its file writes the velar fricative with: ḫ for Egyptian and Hattic, ḫ and h for Luwian and Hurrian (`competitors.table`) |
-| L6 | The earlier competing-language test (`null_model_audit.py`), whose key extraction, defaults and guttural transparency the competitor null keeps |
-| A24 | Vocalized CV distance (`d_cv*`) and Bayesian marginal log-likelihood (`ΔLL`, log-mean-exp over bounded synsets with consonant-series grid permutation) in `tools/core/shoresh_cv.py`; rescues 2-consonant pre-linguistic anchors (`KU-RO`, `KI-RO`, `SU-PU`, `KA-DI`, `PA-RA`) from `UNINFORMATIVE` without altering consonant-skeleton `d*` |
-| A25 | Kober-cluster coupling and Kernel C/D domain annotations (`tools/core/shoresh_kernel_bridge.py`): unsupervised Kober pair/trio extraction, Stouffer cluster meta-Z, `KERNEL_D_ANCHORED` pre-linguistic anchor tagging, and `KERNEL_C_LITURGICAL` formula tagging |
+| D14 | Shared helper k ↔ ḫ at 0.3 (A11), added to each competitor's table on the letters its file writes the velar fricative with: ḫ for Egyptian and Hattic, ḫ and h for Luwian and Hurrian (`competitors.table`) |
+| L6 | The earlier competing-language test (`null_model_audit.py`), whose key extraction, defaults and guttural transparency the competitor helper keeps |
+| v2 | Active Shoresh v2 directional Aegean-CV scribal-convention engine (`tools/core/shoresh_v2/`, CLI `tools/linear_a/shoresh_v2.py`, checks `tools/linear_a/validation/shoresh_v2_checks.py`, spec [shoresh-v2-preregistration.md](../../docs/shoresh-v2-preregistration.md)): lossless `LA`/`CH` sign parsing, normalized forward DP (`Z ≤ 1.0`), exact abjad vowel marginalization, `SCHEMA_VERSION = 2` stratified five-family index (`root_index_cv.v1.sqlite`), direct five-family margins, coherent Null G / T / V calibration, monotonic verdicts (`CONTEXT_SUPPORTED`, `FAMILY_DISCRIMINATING`, `SYLLABIC_SIGNAL`, `SHORT_CONTEXT_RESCUE`, `LOW_POWER`, `NO_EXCESS_FIT`, `INSUFFICIENT_DATA`), and fail-closed union gold guard |

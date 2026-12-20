@@ -33,5 +33,5 @@ as ORACC asks.
 **Not included.** The private build fills this slot with the glossary of Huehnergard's *A Grammar of Akkadian*, which
 gives each word's root consonants, and Akkadian words gathered from the Anchor Bible commentaries; neither is
 redistributed. No row of either is here: the roots here are read from the citation form, and the words are
-first-millennium scholarly and literary Akkadian, so a run on this file is not the private configuration (see the
-note to [the pre-registration](../../docs/shoresh-preregistration.md)).
+first-millennium scholarly and literary Akkadian, so a run on this file is not the private configuration (see
+[shoresh-v2-preregistration.md](../../docs/shoresh-v2-preregistration.md)).

@@ -1,7 +1,7 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/A_SU_TA
 title: "A-SU-TA* (042-034-049)"
-desc: "Cretan Hieroglyphic word A-SU-TA* [042-034-049], Tier 1 SPECULATIVE: woman, married woman (heading an account of female personnel)."
+desc: "Cretan Hieroglyphic word A-SU-TA* [042-034-049], Tier 1 SPECULATIVE: woman, married woman."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
 form: "A-SU-TA*"
@@ -31,7 +31,7 @@ updated: 2026-12-10T16:50:26Z
 | CH sequence | `042-034-049` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_042\|CH_042]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_034\|CH_034]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_049\|CH_049]]) |
 | Sign-value basis | 042=a PROBABLE; 034=su CANDIDATE; 049=ta SPECULATIVE |
 | Proposed reading | ʾaṯṯatu / \*a-su-ta |
-| Meaning | woman, married woman (heading an account of female personnel) |
+| Meaning | woman, married woman |
 | Root | ʾ-n-ṯ |
 | Proto-Semitic | \*ʾanṯ-at- (ID 2566) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |

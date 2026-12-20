@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-28T03:50:10Z
 ---
 
 # au-to-*34-ta-ra
@@ -32,7 +32,7 @@ Male personal name (Hedged Greek: Αὐτο).
 | Standing | Unanalyzed |
 | Greek certainty | Hedged Greek |
 | Greek candidates | Αὐτο |
-| Consonantal skeleton | `w-t-\*34-t-r` |
+| Consonantal skeleton | `w-t-*34-t-r` |
 | Undeciphered signs | \*34 ([[wiki/linear-b-names/guide/undeciphered_signs\|all undeciphered-sign names]]) |
 
 ## Pylos prosopography (Nakassis 2013)

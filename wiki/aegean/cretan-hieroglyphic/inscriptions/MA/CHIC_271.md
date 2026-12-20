@@ -57,15 +57,17 @@ updated: 2026-12-12T16:14:37Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: 012-016-062-018 &gt;&lt; \| beta: 041-031-011 &gt;&lt; \| gamma: 060-044-056 &gt;&lt; |
-| Words | \[012\]-KI-\[062\]-\[018\], SI\*-RE-NU\*, \[060\]-\[044\]-DU |
-| Gloss | \[012\]-ki-\[062\]-\[018\] \| prince (si\*-re-nu\*, sirnu) \| \[060\]-\[044\]-du |
-| Notes | Three-sided prism of olive-green steatite from Malia (HM 97; CHIC 1996, 269); all three faces have the direction open. Face β is read from 011, si\*-re-nu\*, the owner's title. CHIC prints 062 on α and 031 on β in italics, as doubtful; read with 031, β gives s-r-n whole. |
+| Words | U\*-KI-JE\*-KA\*, SI\*-RE-NU\*, DU-MU\*-TA\* |
+| Gloss | he protects you (u\*-ki-je\*-ka\*, u-qiyeka) \| prince (si\*-re-nu\*, sirnu) \| Dumātu (du-mu\*-ta\*, a town) |
+| Notes | Three-sided prism of olive-green steatite from Malia (HM 97; CHIC 1996, 263); all three faces have the direction open. Face α gives u\*-ki-je\*-ka\* u-qiyeka 'he protects you', of wqy. Face β is read from 011, si\*-re-nu\*, the owner's title, and face γ from 056, du-mu\*-ta\*, the town Dumātu. CHIC prints 062 on α and 031 on β in italics, as doubtful; read with 031, β gives s-r-n whole. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/SI_RE_NU\|SI\*-RE-NU\*]] | `011-031-041` | Tier 1 (SPECULATIVE) | prince |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/U_KI_JE_KA\|U\*-KI-JE\*-KA\*]] | `012-016-062-018` | Tier 1 (SPECULATIVE) | he protects you (seal legend) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/DU_MU_TA\|DU-MU\*-TA\*]] | `056-044-060` | Tier 1 (SPECULATIVE) | Dumātu (a town) |
 
 ## Source
 

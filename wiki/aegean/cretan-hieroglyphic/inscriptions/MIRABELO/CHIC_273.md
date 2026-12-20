@@ -9,7 +9,7 @@ site: "Mirabello"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-11T18:10:16Z
+updated: 2026-12-21T15:12:00Z
 ---
 
 # CHIC_273—Seal #273
@@ -57,15 +57,15 @@ updated: 2026-12-11T18:10:16Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: X 054-005-050 &gt;&lt; \| beta: 019-031-061 &gt;&lt; \| gamma: X 070-005-050 &gt;&lt; |
 | Words | MA-Ṯ-TI\*, SA-RE-TA₂\*, NA\*-Ṯ-TI\* |
-| Gloss | damsel, young lady (ma-ṯ-ti\*, mṯt) \| sa-re-ta₂\* ('queen, lady', šarratu) \| na\*-ṯ-ti\* |
-| Notes | Faces α X 054-005-050 and γ X 070-005-050 differ only in their first sign; β between them has sa-re-ta₂\*. On α the apparatus places the cross between 054 and 005 (cf. γ), and α is read from 054 by analogy with γ. |
+| Gloss | damsel, young lady (ma-ṯ-ti\*, mṯt) \| sa-re-ta₂\* ('queen, lady', šarratu) \| woman, lady (na\*-ṯ-ti\*, (ʾa)nṯati) |
+| Notes | Faces α X 054-005-050 and γ X 070-005-050 differ only in their first sign; β between them has sa-re-ta₂\*. On α the apparatus places the cross between 054 and 005 (cf. γ), and α is read from 054 by analogy with γ. 054 and 070 are distinct signs on this seal, so γ is no miscut of α; γ reads (ʾa)nṯati with the initial ʾa- unwritten, the three faces carrying a woman's titles. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/MA_TI\|MA-Ṯ-TI\*]] | `054-005-050` | Tier 1 (SPECULATIVE) | damsel, young lady (royal title) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/NA_TI\|NA\*-Ṯ-TI\*]] | `070-005-050` | Tier 0 (UNASSIGNED) | unassigned group on face γ of the Mirabello prism CHIC_273 |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/NA_TI\|NA\*-Ṯ-TI\*]] | `070-005-050` | Tier 1 (SPECULATIVE) | woman, lady (title) |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/SA_RE_TA\|SA-RE-TA₂\*]] | `019-031-061` | Tier 1 (SPECULATIVE) | queen, princess |
 
 ## Apparatus

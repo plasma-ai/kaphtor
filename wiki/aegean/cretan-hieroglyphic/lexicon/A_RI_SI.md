@@ -12,7 +12,7 @@ reading: "ḥāriš"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-12T16:14:37Z
-updated: 2026-12-12T16:14:37Z
+updated: 2026-12-21T15:11:58Z
 ---
 
 # A-RI*-SI* (042-023-011)
@@ -66,6 +66,6 @@ updated: 2026-12-12T16:14:37Z
 
 ## Notes
 
-Petras crescent PE Ha 003, face γ (Tsipopoulou and Hallager 2010, 84); β reads di-na\*-\*28b (Dīnay), δ \[•\]-re-di-\[•\]. Ugarit's lists name a man and then his trade, PN ḥrš 'craftsman' (KTU 4.103:3; DULAT 366), and Kothar bears the title kṯr ḥrš 'the Craftsman' (KTU 1.92:17). A writes ḥa, the guttural unwritten. Rival: ʾarīš, a name on √ʾ-r-š 'to request, wish' (DULAT 104–105), as Amorite ʾARUŚ-U (Gelb 1980, no. 511).
+Petras crescent PE Ha 003, face γ (Tsipopoulou and Hallager 2010, 84); β reads di-na\*-i\* (Dīnay), δ \[•\]-re-di-\[•\]. Tsipopoulou and Hallager (2010, 241) take β, repeated on the bar PE Hh 016, as an entry carried onto the bar, and find the argument 'may perhaps also be valid' for the three groups opening 042-023: this one, a-ri\*-ta\* on the medallion PE He 006 and a-ri\*-nu\* 60 on PE Hh 016. Ugarit's lists name a man and then his trade, PN ḥrš 'craftsman' (KTU 4.103:3; DULAT 366), and Kothar bears the title kṯr ḥrš 'the Craftsman' (KTU 1.92:17). A writes ḥa, the guttural unwritten. Rival: ʾarīš, a name on √ʾ-r-š 'to request, wish' (DULAT 104–105), as Amorite ʾARUŚ-U (Gelb 1980, no. 511).
 
 <!-- END kaphtor:record -->
