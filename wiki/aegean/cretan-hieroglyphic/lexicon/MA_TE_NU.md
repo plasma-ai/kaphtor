@@ -12,7 +12,7 @@ reading: "Mattenu"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-25T17:57:00Z
-updated: 2026-12-25T17:57:00Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # MA*-TE-NU* (065-025-041)
@@ -29,7 +29,7 @@ updated: 2026-12-25T17:57:00Z
 |---|---|
 | Headword | MA\*-TE-NU\* |
 | CH sequence | `065-025-041` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_065\|CH_065]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_025\|CH_025]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_041\|CH_041]]) |
-| Sign-value basis | 065=ma SPECULATIVE; 025=te PROBABLE; 041=nu SPECULATIVE |
+| Sign-value basis | 065=ma SPECULATIVE; 025=te CANDIDATE; 041=nu SPECULATIVE |
 | Proposed reading | Mattenu |
 | Meaning | Mattenu, 'gift' (man's name) |
 | Root | n-t-n |

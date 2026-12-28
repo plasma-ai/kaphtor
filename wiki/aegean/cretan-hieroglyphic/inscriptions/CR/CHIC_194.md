@@ -9,7 +9,7 @@ site: "Crete (exact provenance unrecorded)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-10T16:50:26Z
+updated: 2026-12-30T15:25:41Z
 ---
 
 # CHIC_194—Elliptical stamp seal #194
@@ -46,7 +46,17 @@ updated: 2026-12-10T16:50:26Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (Petschaft stamp seal), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | X 044-005 |
+| Words | MU\*-Ṯ |
+| Gloss | boy (mu\*-ṯ, muṯ) |
+| Notes | The word is the whole legend of this one-faced stamp seal. |
 
 ## Lexicon entries attested
 

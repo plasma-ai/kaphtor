@@ -9,7 +9,7 @@ site: "Palaikastro"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-10T16:50:26Z
+updated: 2026-12-30T15:25:41Z
 ---
 
 # CHIC_308—Four-sided prism #308
@@ -50,7 +50,7 @@ updated: 2026-12-10T16:50:26Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_036|CH_036]] (template / gate), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (lyre?), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]] (twin peaks / mountain), [[wiki/aegean/cretan-hieroglyphic/signs/CH_007|CH_007]] (bent arm), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_036|CH_036]] (template / gate), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (lyre?), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]] (twin peaks / mountain), [[wiki/aegean/cretan-hieroglyphic/signs/CH_007|CH_007]] (bent arm), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (Petschaft stamp seal), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)).
 
 ## Tiered reading / translation
 
@@ -59,7 +59,7 @@ updated: 2026-12-10T16:50:26Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: 036-092-031 \| beta: 034-007 &gt;&lt; \| gamma: 044-049 \| delta: 044-005 |
 | Words | PE\*-RU\*-RE, SU-MI\*, MU\*-TA\*, MU\*-Ṯ |
-| Gloss | Offspring of El (pe\*-ru\*-re, pirʾ-ʾil) \| my name, my offspring (su-mi\*, šumī) \| man (mu\*-ta\*, mutu) \| boy (mu\*-ṯ, muṯu) |
+| Gloss | Offspring of El (pe\*-ru\*-re, pirʾ-ʾil) \| my name, my offspring (su-mi\*, šumī) \| man (mu\*-ta\*, mut) \| boy (mu\*-ṯ, muṯ) |
 | Notes | Pe\*-ru\*-re and su-mi\* are the two words of the Akkadian prayer, pirʾu and šumu. CHIC marks the direction of β open. |
 
 ## Lexicon entries attested

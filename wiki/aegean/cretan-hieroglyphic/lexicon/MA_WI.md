@@ -12,7 +12,7 @@ reading: "māwī"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-23T04:19:26Z
-updated: 2026-12-23T04:19:26Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # MA-WI* (054-010)
@@ -29,7 +29,7 @@ updated: 2026-12-23T04:19:26Z
 |---|---|
 | Headword | MA-WI\* |
 | CH sequence | `054-010` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_054\|CH_054]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_010\|CH_010]]) |
-| Sign-value basis | 054=ma CANDIDATE; 010=wi SPECULATIVE |
+| Sign-value basis | 054=ma CANDIDATE; 010=wi SPECULATIVE (alt: ro) |
 | Proposed reading | māwī |
 | Meaning | water |
 | Root | m-w-y |
@@ -59,6 +59,6 @@ updated: 2026-12-23T04:19:26Z
 
 ## Notes
 
-Impressions of a four-sided seal, 054-010, its direction open, on clay hanging nodules from Hagia Triada (HM 556, 599, 600; CMS II, 6, •; CHIC 1996, 203).  māwī 'water', the w-stem of the Semitic word: Eblaite ma-wu /māwū/ (VE 619, 626a; Krebernik 1983, 24, cited in DULAT 529), Sabaic mw 'water, water-supply' (SD 88), Old Aramaic mwh (DNWSI 620). Linear A writes it MI-JA mayya on the Syme libation vessel SY Za 5; ma-wi\*-ma on CHIC_267 is its plural.
+Impressions of a four-sided seal, 054-010, its direction open, on clay hanging nodules from Hagia Triada (HM 556, 599, 600; CMS II, 6, •; CHIC 1996, 203).  māwī 'water', the w-stem of the Semitic word: Eblaite ma-wu /māwū/ (VE 619, 626a; Krebernik 1983, 24, cited in DULAT 529), Sabaic mw 'water, water-supply' (SD 88), Old Aramaic mwh (DNWSI 620). In Linear A it is MI-JA mayya, on the Syme libation vessel SY Za 5; ma-wi\*-ma on CHIC_267 is its plural.
 
 <!-- END kaphtor:record -->

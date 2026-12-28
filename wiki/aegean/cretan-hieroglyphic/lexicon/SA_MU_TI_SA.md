@@ -12,7 +12,7 @@ reading: "ša muti-ša"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-25T19:56:18Z
-updated: 2026-12-25T19:56:18Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # SA-MU*-TI*-SA (019-044-050-019)
@@ -29,7 +29,7 @@ updated: 2026-12-25T19:56:18Z
 |---|---|
 | Headword | SA-MU\*-TI\*-SA |
 | CH sequence | `019-044-050-019` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_019\|CH_019]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_044\|CH_044]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_050\|CH_050]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_019\|CH_019]]) |
-| Sign-value basis | 019=sa PROBABLE; 044=mu SPECULATIVE; 050=ti SPECULATIVE |
+| Sign-value basis | 019=sa PROBABLE; 044=mu SPECULATIVE; 050=ti SPECULATIVE; 019=sa PROBABLE |
 | Proposed reading | ša muti-ša |
 | Meaning | of her husband |
 | Root | š + m-t |

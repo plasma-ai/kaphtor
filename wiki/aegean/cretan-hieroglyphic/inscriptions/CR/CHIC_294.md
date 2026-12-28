@@ -9,7 +9,7 @@ site: "Crete (exact provenance unrecorded)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-30T15:25:41Z
 ---
 
 # CHIC_294—Four-sided prism #294
@@ -50,7 +50,7 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_025|CH_025]] (single upright leafy branch / stalk), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_040|CH_040]] (ship), [[wiki/aegean/cretan-hieroglyphic/signs/CH_059|CH_059]] (crooked staff / hook), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_014|CH_014]] (donkey head), [[wiki/aegean/cretan-hieroglyphic/signs/CH_041|CH_041]] (fringed rectangular frame with diagonal (textile/banner)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_047|CH_047]] (ring / circular loop with handle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (lyre?), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_050|CH_050]] (upright arrow / spear), [[wiki/aegean/cretan-hieroglyphic/signs/CH_028|CH_028]] (three-pronged plant / branch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt), [[wiki/aegean/cretan-hieroglyphic/signs/CH_077|CH_077]] (pomegranate (paired dotted/seeded lobes / twin hanging fruits)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]] (twin peaks / mountain), [[wiki/aegean/cretan-hieroglyphic/signs/CH_016|CH_016]] (long-horned goat / agrimi head in profile).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_025|CH_025]] (single upright leafy branch / stalk), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_040|CH_040]] (ship), [[wiki/aegean/cretan-hieroglyphic/signs/CH_059|CH_059]] (crooked staff / hook), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_014|CH_014]] (donkey head), [[wiki/aegean/cretan-hieroglyphic/signs/CH_041|CH_041]] (fringed rectangular frame with diagonal (textile/banner)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_047|CH_047]] (ring / circular loop with handle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (lyre?), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (Petschaft stamp seal), [[wiki/aegean/cretan-hieroglyphic/signs/CH_050|CH_050]] (upright arrow / spear), [[wiki/aegean/cretan-hieroglyphic/signs/CH_028|CH_028]] (three-pronged plant / branch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt), [[wiki/aegean/cretan-hieroglyphic/signs/CH_077|CH_077]] (pomegranate (paired dotted/seeded lobes / twin hanging fruits)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]] (twin peaks / mountain), [[wiki/aegean/cretan-hieroglyphic/signs/CH_016|CH_016]] (long-horned goat / agrimi head in profile).
 
 ## Tiered reading / translation
 

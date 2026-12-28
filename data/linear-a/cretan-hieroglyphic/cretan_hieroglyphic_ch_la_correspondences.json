@@ -100,11 +100,11 @@
       "ch_sign": "CH_007",
       "ch_number": "007",
       "linear_a_sign": "AB09",
-      "linear_a_unicode": "U+1063B",
+      "linear_a_unicode": "U+10608",
       "linear_a_name": "se",
       "linear_b_sign": "B 09",
-      "linear_b_value": "mi",
-      "basis": "graphic trio in Davis's 21-trio syllabotactic test (Davis 2024, Table 8.2, trio #5)",
+      "linear_b_value": "se",
+      "basis": "palaeographic CH->Linear A correspondence",
       "confidence": "HIGH",
       "source": "Ferrara, Montecchi & Valério 2022 Appendix 1",
       "graphic_development_type": [
@@ -112,7 +112,7 @@
         "e",
         "c"
       ],
-      "notes": "ALTERNATIVE to Ferrara 2022 CH 007→AB09 (se). Documents² pair CH 007 with AB73 mi; Davis takes the pairing into his test of the 21 trios as a set. di Mino reads CH 007 as mi, with the logogram ELBOW, *ma-rpiḳ-.",
+      "notes": "Source-backed graphic chain; downstream phonetic use requires Linear A corpus-internal support.",
       "del_freo_2023_la_tier": "DF-T2"
     },
     {
@@ -129,7 +129,7 @@
       "source": "Davis 2024 in Civitillo, Ferrara & Meissner (eds.) Cretan Hieroglyphic, ch. 8, Table 8.2, 169; Davis 2026, Table 9.2, 343",
       "proposed_by": "Ventris & Chadwick, Documents², 33 fig. 6 (Davis 2024, 168 n. 10; Davis 2026, 342 n. 824); CHIC p. 19 draws no comparandum",
       "graphic_development_type": [],
-      "notes": "ALTERNATIVE to Ferrara 2022 CH 007→AB09 (se). Documents² pair CH 007 with AB73 mi; Davis takes the pairing into his test of the 21 trios as a set. di Mino reads CH 007 as mi, with the logogram ELBOW, *ma-rpiḳ-.",
+      "notes": "ALTERNATIVE to Ferrara 2022 CH 007→AB09 (se). Documents² pair CH 007 with AB73 mi; Davis takes the pairing into his test of the 21 trios as a set. di Mino reads CH 007 as mi, with the logogram FOREARM, Egyptian mḥ.",
       "del_freo_2023_la_tier": "DF-T2"
     },
     {
@@ -164,7 +164,7 @@
       "linear_b_value": "o",
       "basis": "palaeographic CH->Linear A correspondence",
       "confidence": "HIGH",
-      "source": "Ferrara, Montecchi & Valério 2022 Appendix 1",
+      "source": "Soldani 2013, listed in Ferrara, Montecchi & Valério 2022, Appendix 1; their own comparison is AB 01 da (Appendix 2)",
       "graphic_development_type": [
         "a",
         "d"
@@ -310,18 +310,18 @@
       "ch_sign": "CH_020",
       "ch_number": "020",
       "linear_a_sign": "AB13",
-      "linear_a_unicode": "U+10626",
+      "linear_a_unicode": "U+1060B",
       "linear_a_name": "me",
       "linear_b_sign": "B 13",
-      "linear_b_value": "pi",
-      "basis": "palaeographic CH->Mt. Iouktas->Linear A intermediate bridge + corpus distribution",
+      "linear_b_value": "me",
+      "basis": "palaeographic CH->Linear A correspondence",
       "confidence": "HIGH",
       "source": "Ferrara, Montecchi & Valério 2022 Appendix 1",
       "graphic_development_type": [
         "a",
         "e"
       ],
-      "notes": "Primary-plate verification (corpus evaluation,: Brice (1989, 6 Fig. 2) bridges CH 020 (Evans SM I No. 86e bee, misprinted 'P 85') via Mt. Iouktas IO Za 2d.1 (I-PI-NA-MA; KGO 1985, 120 explicitly titled AB 39 = L 56) to Linear A AB 39 (pi). Matches PD 34 BEE = pi, Egyptian bj.t acrophony, and 4/6 distinct CH 020 edges in LA; held at SPECULATIVE under small-corpus guard (n=10, 5 Firm edges).",
+      "notes": "Source-backed graphic chain (Ferrara, Montecchi & Valério 2022, Appendices 1–2). The CH corpus speaks against me: 11 of the 13 Linear A cases behind it are the (J)A-SA-SA-RA-ME formula, and me fits only 2 of 6 distinct CH sign pairs. Brice (1989, 6 Fig. 2) bridges CH 020 to L 56 = AB 39 (pi), not to AB 13 (me = L 84); see CH_020_AB39.",
       "del_freo_2023_la_tier": "DF-T2"
     },
     {
@@ -329,7 +329,7 @@
       "ch_sign": "CH_020",
       "ch_number": "020",
       "linear_a_sign": "AB39",
-      "linear_a_unicode": "U+10626",
+      "linear_a_unicode": "U+10622",
       "linear_a_name": "pi",
       "linear_b_sign": "B 39",
       "linear_b_value": "pi",
@@ -403,15 +403,15 @@
       "ch_sign": "CH_027",
       "ch_number": "027",
       "linear_a_sign": "AB01",
-      "linear_a_unicode": "U+10668",
+      "linear_a_unicode": "U+10600",
       "linear_a_name": "da",
       "linear_b_sign": "B 01",
-      "linear_b_value": null,
-      "basis": "palaeographic CH->Linear A correspondence",
+      "linear_b_value": "da",
+      "basis": "Table 7.1 PD/CH/LA comparison (Meissner & Salgarella 2024)",
       "confidence": "MEDIUM",
       "source": "Meissner & Salgarella 2024, ch. 7 Table 7.1 (p. 145), in Civitillo, Ferrara & Meissner (eds.); cf. Owens (Daidalika)",
       "graphic_development_type": [],
-      "notes": "Ferrara, Montecchi and Valério draw 027 from #049.δ and #319 against A 316 on PH 1a.1, PH 8b.1, KH 91.2 and PYR 1.2. The Linear A model reads *316 as a logogram for beans; 027 has no value.",
+      "notes": "PD 19 ↔ CH 027 ↔ AB01 (da). Alternative CH sign for AB01; our Ferrara 2022 data has CH 043→AB01.",
       "del_freo_2023_la_tier": "DF-T1"
     },
     {
@@ -435,10 +435,10 @@
       "ch_sign": "CH_028",
       "ch_number": "028",
       "linear_a_sign": "AB38",
-      "linear_a_unicode": "U+10608",
+      "linear_a_unicode": "U+10621",
       "linear_a_name": "e",
       "linear_b_sign": "B 38",
-      "linear_b_value": "se",
+      "linear_b_value": "e",
       "basis": "palaeographic CH->Linear A correspondence",
       "confidence": "HIGH",
       "source": "Ferrara, Montecchi & Valério 2022 Appendix 1",
@@ -446,7 +446,7 @@
         "a",
         "b"
       ],
-      "notes": "se is rejected for 028 in the sign values.",
+      "notes": "Source-backed graphic chain; downstream phonetic use requires Linear A corpus-internal support.",
       "del_freo_2023_la_tier": "DF-T2"
     },
     {
@@ -491,15 +491,15 @@
       "ch_sign": "CH_033",
       "ch_number": "033",
       "linear_a_sign": "AB47",
-      "linear_a_unicode": "U+10640",
+      "linear_a_unicode": "U+10628",
       "linear_a_name": null,
       "linear_b_sign": "B 47",
-      "linear_b_value": "zu",
+      "linear_b_value": null,
       "basis": "palaeographic CH->Linear A correspondence",
       "confidence": "MEDIUM",
       "source": "Younger 2000–2020, in Ferrara, Montecchi & Valério 2022 Appendix 1",
       "graphic_development_type": [],
-      "notes": "CHIC gives 033 as a possible variant of AB 79 on IO Za 6. zu is rejected for 033 in the sign values.",
+      "notes": "AB 47 has no value.",
       "del_freo_2023_la_tier": "DF-UnLB"
     },
     {
@@ -656,11 +656,11 @@
       "ch_sign": "CH_043",
       "ch_number": "043",
       "linear_a_sign": "AB01",
-      "linear_a_unicode": null,
+      "linear_a_unicode": "U+10600",
       "linear_a_name": "da",
       "linear_b_sign": "B 01",
-      "linear_b_value": "so",
-      "basis": "palaeographic CH->Linear B correspondence",
+      "linear_b_value": "da",
+      "basis": "palaeographic CH->Linear A correspondence",
       "confidence": "HIGH",
       "source": "Davis 1964, in Ferrara, Montecchi & Valério 2022 Appendix 1 (Ferrara, Montecchi & Valério derive LA 01 from CH 009, §1.1)",
       "graphic_development_type": [
@@ -668,7 +668,7 @@
         "b",
         "c"
       ],
-      "notes": "so has no Linear A sign. It is rejected for 043 in the sign values.",
+      "notes": "Source-backed graphic chain; downstream phonetic use requires Linear A corpus-internal support.",
       "del_freo_2023_la_tier": "DF-T1"
     },
     {
@@ -676,15 +676,15 @@
       "ch_sign": "CH_043",
       "ch_number": "043",
       "linear_a_sign": "A364",
-      "linear_a_unicode": null,
+      "linear_a_unicode": "U+10698",
       "linear_a_name": null,
       "linear_b_sign": null,
-      "linear_b_value": "so",
-      "basis": "palaeographic CH->Linear B correspondence",
+      "linear_b_value": null,
+      "basis": "palaeographic CH->Linear A correspondence",
       "confidence": "MEDIUM",
       "source": "Evans 1921, CHIC 1996, Perna 2016 and Younger 2000–2020 (A 364 or B 12), Soldani 2013 and Salgarella 2020 (A 363 or 364), in Ferrara, Montecchi & Valério 2022 Appendix 1; Ferrara, Montecchi & Valério 2022 Appendix 2 (A 324, 363 or 364, queried)",
       "graphic_development_type": [],
-      "notes": "so has no Linear A sign. It is rejected for 043 in the sign values.",
+      "notes": "The Linear A model reads *324 and *364 as one sign, ṯa, which 005 writes in CH as ṯ. 043 is read qa, with ṯa as a rival.",
       "del_freo_2023_la_tier": "DF-AOnly"
     },
     {
@@ -692,15 +692,15 @@
       "ch_sign": "CH_043",
       "ch_number": "043",
       "linear_a_sign": "AB11",
-      "linear_a_unicode": null,
+      "linear_a_unicode": "U+1060A",
       "linear_a_name": "po",
       "linear_b_sign": "B 11",
-      "linear_b_value": "so",
-      "basis": "palaeographic CH->Linear B correspondence",
+      "linear_b_value": "po",
+      "basis": "palaeographic CH->Linear A correspondence",
       "confidence": "MEDIUM",
       "source": "Soldani 2013, in Ferrara, Montecchi & Valério 2022 Appendix 1",
       "graphic_development_type": [],
-      "notes": "so has no Linear A sign. It is rejected for 043 in the sign values.",
+      "notes": "Soldani names A 363, A 364, AB 11 and B 12 together. po is rejected for 043 in the sign values.",
       "del_freo_2023_la_tier": "DF-T2"
     },
     {
@@ -824,15 +824,15 @@
       "ch_sign": "CH_055",
       "ch_number": "055",
       "linear_a_sign": "AB44",
-      "linear_a_unicode": null,
+      "linear_a_unicode": "U+10625",
       "linear_a_name": "ke",
       "linear_b_sign": "B 44",
-      "linear_b_value": "ro₂",
-      "basis": "palaeographic CH->Linear B correspondence",
+      "linear_b_value": "ke",
+      "basis": "palaeographic CH->Linear A correspondence",
       "confidence": "MEDIUM",
       "source": "Younger 2000–2020, in Ferrara, Montecchi & Valério 2022 Appendix 1",
       "graphic_development_type": [],
-      "notes": "ro₂ has no Linear A sign. It is rejected for 055 in the sign values.",
+      "notes": "In CH, 069 writes ke. ke is rejected for 055 in the sign values.",
       "del_freo_2023_la_tier": "DF-T2"
     },
     {
@@ -856,10 +856,10 @@
       "ch_sign": "CH_058",
       "ch_number": "058",
       "linear_a_sign": "AB69",
-      "linear_a_unicode": "U+1061C",
+      "linear_a_unicode": "U+10639",
       "linear_a_name": "tu",
       "linear_b_sign": "B 69",
-      "linear_b_value": "pu₂",
+      "linear_b_value": "tu",
       "basis": "palaeographic CH->Linear A correspondence",
       "confidence": "MEDIUM",
       "source": "Soldani 2013, in Ferrara, Montecchi & Valério 2022 Appendix 1; Ferrara, Montecchi & Valério 2022, 84–85 and Appendix 2",
@@ -867,7 +867,7 @@
         "c",
         "d"
       ],
-      "notes": "Earlier proposal. In CH the value pu₂ is held by 021.",
+      "notes": "Ferrara, Montecchi and Valério draw 058 from #053, #123 and #283 β against Linear A TU on PH 2.1, AP Za 2.1, IO Za 2b.1 and KO Za 1b, and give the pair as a clear case of inner strokes reduced to one triangular mark or deleted (2022, 85).",
       "del_freo_2023_la_tier": "DF-T2"
     },
     {
@@ -891,15 +891,15 @@
       "ch_sign": "CH_059",
       "ch_number": "059",
       "linear_a_sign": "AB10",
-      "linear_a_unicode": "U+10743",
+      "linear_a_unicode": "U+10609",
       "linear_a_name": "u",
       "linear_b_sign": "B 10",
-      "linear_b_value": null,
+      "linear_b_value": "u",
       "basis": "palaeographic CH->Linear A correspondence",
       "confidence": "MEDIUM",
       "source": "Soldani 2013, in Ferrara, Montecchi & Valério 2022 Appendix 1",
       "graphic_development_type": [],
-      "notes": "A 704 is a fraction sign; 059 stands inside words (CHIC_004, CHIC_017, CHIC_242).",
+      "notes": "In CH, 012 writes u. u is rejected for 059 in the sign values.",
       "del_freo_2023_la_tier": "DF-T2"
     },
     {
@@ -973,10 +973,10 @@
       "ch_sign": "CH_077",
       "ch_number": "077",
       "linear_a_sign": "AB78",
-      "linear_a_unicode": "U+10623",
+      "linear_a_unicode": "U+1063F",
       "linear_a_name": "qe",
       "linear_b_sign": "B 78",
-      "linear_b_value": "wi",
+      "linear_b_value": "qe",
       "basis": "palaeographic CH->Linear A correspondence",
       "confidence": "MEDIUM",
       "source": "Ferrara, Montecchi & Valério 2022, 84, 90 and Appendix 2, 108; Ferrara, Montecchi & Valério 2021 (Kadmos 60), 19–21; Santamaria 2023, 317–318, Table 6.6; CHIC 1996, 19 (for 074 and 075)",
@@ -984,7 +984,7 @@
       "graphic_development_type": [
         "d"
       ],
-      "notes": "Soldani gathers the forms of 077, 'accomunate dalla netta divisione in due lobi', with Phaistos Disc 40 and sets them beside A40 and B40 wi: the Linear A sign has the ogival outline of some 077 variants, and some B40 forms have an inner division like the oldest (2013, 98–99). He calls the reading 'decisamente dubbia' and notes that no one had proposed these links before him (98 n. 2); in his grid 'H077a?' stands at wi (113). Ferrara, Montecchi and Valério list the pair after him (2022, Appendix 1, 100), and Meissner and Salgarella give AB 40/wi and A 311 for 077 (2024, Table 7.2, 153).",
+      "notes": "Ferrara, Montecchi and Valério derive LA 78 from 077 by their tendency d, internal dots discarded or reduced in number (2022, 84), and set 077, labelled '=074/075?', from #003.γ, #038.a, #039.a, #079.a and #095.a against AB 78 on PH 9.a, MA 1.a, MA 1.b and MA Ze 11, in bold as a comparison first proposed there (Appendix 2, 108). Their p. 90 has 'CH 078' for 077, whose glyphs follow the number. The pair builds on their merger of the hapax circles 074 and 075 into 077, with the varying dots of AB 78 as the parallel (2021, 19–21); Olivier and Godart draw AB 78 beside 074 and 075, not beside 077 (CHIC 1996, 19). Younger read 074 and 075 as the numerals 20 and 30 (Ferrara, Montecchi and Valério 2021, 20), and Soldani (2013, 117) finds their likeness to AB 78 accidental. Santamaria (2023, 317–318, Table 6.6) sets CH 077 beside AB 78/qe and finds a variant the two shared in MM II. Facchetti & Negri (2003, 149) also list *74-5/qe.",
       "del_freo_2023_la_tier": "DF-T2"
     },
     {
@@ -1113,15 +1113,15 @@
       "ch_sign": "CH_044",
       "ch_number": "044",
       "linear_a_sign": "AB61",
-      "linear_a_unicode": "U+1063A",
+      "linear_a_unicode": "U+10635",
       "linear_a_name": "o",
       "linear_b_sign": "B 61",
-      "linear_b_value": "ko",
-      "basis": "visual comparison (inverted AB 70; Younger, cited Waal 2023)",
+      "linear_b_value": "o",
+      "basis": "mnemonic homomorphic comparison (Facchetti & Negri 2003, Appendix I)",
       "confidence": "LOW",
       "source": "Facchetti & Negri 2003, Appendix I, 149",
       "graphic_development_type": [],
-      "notes": "Rejected on CH corpus (#46/48, p = 0.80); 044 reads mu (Petschaft stamp seal; rival: Waal 2023 SIGILLUM).",
+      "notes": "Explicitly flagged uncertain by Facchetti & Negri (2003, 149); 044 reads mu (Petschaft stamp seal; rival: Waal 2023 SIGILLUM).",
       "del_freo_2023_la_tier": "DF-T3"
     },
     {
@@ -1148,7 +1148,7 @@
       "linear_a_unicode": "U+1063A",
       "linear_a_name": "ko",
       "linear_b_sign": "B 70",
-      "linear_b_value": "ku",
+      "linear_b_value": "ko",
       "basis": "visual comparison (inverted AB 70 → ku; Younger, cited Waal 2023)",
       "confidence": "LOW",
       "source": "Younger (Web SignNotes), cited Waal 2023, 189 n. 20",

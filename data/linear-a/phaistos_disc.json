@@ -4,7 +4,7 @@
     "authors": "di Mino",
     "version": "1.4",
     "created": "2026-06-25",
-    "updated": "2026-12-08",
+    "updated": "2026-12-28",
     "discovery": {
       "date": "1908-07-03",
       "excavator": "Luigi Pernier"
@@ -67,26 +67,6 @@
         "citations": "Reczko 2009, Archaeol Anthropol Sci 1:241–245, doi:10.1007/s12520-009-0015-2 (Gold OA; erratum doi:10.1007/s12520-009-0020-5); sources/reczko/"
       }
     ],
-    "translation_attempt": {
-      "status": "EXPLORATORY",
-      "date": "2026-10-19",
-      "method": "PD/LA homomorphs from held sources (phaistos_disc_sign_map.json v2.0): Duhoux 1983, 34 n. 2; Younger in Meissner & Salgarella 2024, Table 7.1, 145; Montecchi et al. 2024, 275, 280; Davis 2026, Table 8.2, 318 n. 802",
-      "signs_adopted": 11,
-      "signs_open": 8,
-      "signs_total": 45,
-      "adopted_token_coverage_pct": 40.1,
-      "groups_with_50pct_coverage": 25,
-      "groups_total": 61,
-      "semitic_root_matches": 0,
-      "conclusion": "Transliteration only. The earlier bridge through CH pictograph labels is withdrawn, and with it every root pattern built on it. The adopted set passes Davis's syllabotactic test (13 of 17 pairs, p 0.005; Davis 2026, ch. 8), which supports the values as a set without identifying the language.",
-      "superseded": {
-        "date": "2026-06-25",
-        "method": "Pictographic sign bridge: PD → CH (Ferrara 2022) → LA (Ferrara, Montecchi & Valério 2022, Appendix 1) → phonetic value",
-        "signs_mapped": 10,
-        "coverage_pct": 22.2,
-        "groups_with_50pct_coverage": 11
-      }
-    },
     "sources": {
       "Davis 2026": "Davis, Brent. The Undeciphered Aegean Scripts: Linguistic Investigations into the Languages They Encode. Cambridge University Press, 2026. Used here: Disc date, p. 22; Table 8.2 and n. 802, p. 318; ch. 8 syllabotactic test.",
       "Duhoux 1983": "Duhoux, Yves. Les langues du linéaire A et du disque de Phaestos. Minos 18 (1983): 33–68; 34 n. 2.",
@@ -125,12 +105,9 @@
       "name": "PEDESTRIAN",
       "description": "Walking figure",
       "la_correspondence": {
-        "la_value": "de?",
-        "bridge_confidence": "EXPLORATORY-OPEN",
+        "la_value": "unassigned",
+        "bridge_confidence": "UNRESOLVABLE",
         "bridge_basis": "No CH ancestor of the walking man is on record, and Linear A has no direct graphic parallel.",
-        "evidence": [
-          "Of all pairs of syllables free of other signs' values, PD 13 = pa? with PD 01 = de? best fits the sign sequences of Linear A (ka-pa 7x, pa-de 3x [HT 9a, 9b, 122a], i-pa 1x, di-de 4x [HT 86a/b, 95a/b]). This matches PD 01's place at the end of words (7 of its 11 occurrences final, 1 initial on A11) and reads B15 MA-DI-DE as Akkadian LÚ mādidu 'temple grain-measuring official' (CAD M/1 16–17, √m-d-d; cf. LA MA-DI and CH MI*-TE*-TE* / MI*-DA*)."
-        ],
         "la_sign": null,
         "ch_intermediary": null,
         "alternates": [
@@ -139,22 +116,6 @@
             "source": "Gordon",
             "evidence": [
               "Acrophonic from Ug. bunušu 'man'"
-            ]
-          },
-          {
-            "value": "VIR (post-determinative classifier)",
-            "source": "di Mino (2026)",
-            "evidence": [
-              "Rival: post-determinative classifier [VIR] (ruled out by initial position in A11, and under it B19 MA-I-[13] lacks a classifier)."
-            ]
-          }
-        ],
-        "rejected": [
-          {
-            "value": "VIR (standalone logogram)",
-            "source": "di Mino (2026)",
-            "evidence": [
-              "No group on the Disc is a single sign, and its signary, about fifty signs, is the size of a syllabary: VIR does not stand alone as a logogram."
             ]
           }
         ]
@@ -166,12 +127,9 @@
       "name": "PLUMED HEAD",
       "description": "Head with feathered headdress",
       "la_correspondence": {
-        "la_value": "det.",
-        "bridge_confidence": "EXPLORATORY-OPEN",
+        "la_value": "unassigned",
+        "bridge_confidence": "UNRESOLVABLE",
         "bridge_basis": "Most frequent sign on the Disc (19 occurrences), always group-initial. No secure LA homomorph in held sources; Anastasiadou's AB28 (via Montecchi et al. 2024, 277, 280) is recorded in phaistos_disc_sign_map.json.",
-        "evidence": [
-          "All 19 occurrences are group-initial (the same plumed head as Arkalochori AA 01), and the groups it opens are longer than the rest (A26 [02]-12-13-01 beside A30 13-01). Set aside as a determinative, it lets the Disc's remaining signs align with Linear A on all three sets of adopted values."
-        ],
         "la_sign": null,
         "ch_intermediary": null
       }
@@ -221,39 +179,11 @@
       "name": "WOMAN",
       "description": "Female figure",
       "la_correspondence": {
-        "la_value": "nu?",
-        "bridge_confidence": "EXPLORATORY-OPEN",
-        "bridge_basis": "No held-source LA syllabic homomorph; elevated to EXPLORATORY-OPEN nu? as the best fit of all syllables beside the adopted values around it, unlocking B28 [02]-nu?-te-na-ti (Semitic √n-t-n). Rival: o.",
-        "evidence": [
-          "Occurs 0/4 times word-final, refuting a post-determinative. The best fit of all syllables beside the adopted values around it (ka-nu, nu-te 2x), reading B28 [02]-nu?-te-na-ti on Semitic √n-t-n (CAD N/1 41 nadānu)."
-        ],
+        "la_value": "unassigned",
+        "bridge_confidence": "UNRESOLVABLE",
+        "bridge_basis": "No held-source LA homomorph.",
         "la_sign": null,
-        "ch_intermediary": null,
-        "alternates": [
-          {
-            "value": "o",
-            "source": "di Mino (2026)",
-            "evidence": [
-              "Rival: o, which also fits its positions, or ru?."
-            ]
-          },
-          {
-            "value": "ru?",
-            "source": "di Mino (2026)",
-            "evidence": [
-              "Rival: o, which also fits its positions, or ru?."
-            ]
-          }
-        ],
-        "rejected": [
-          {
-            "value": "post-determinative",
-            "source": "di Mino (2026)",
-            "evidence": [
-              "Occurs 0/4 times word-final, refuting a post-determinative."
-            ]
-          }
-        ]
+        "ch_intermediary": null
       }
     },
     "07": {
@@ -366,23 +296,11 @@
       "name": "ARROW",
       "description": "Arrow",
       "la_correspondence": {
-        "la_value": "ta?",
-        "bridge_confidence": "EXPLORATORY-OPEN",
-        "bridge_basis": "Arrow pictograph matching CH 049 = ta (SPECULATIVE); fits the adopted values around it better than Montecchi et al.'s AB 79 zu? (preserved in scholarly_homomorphs), unlocking A14/A20 -ta?-na-.",
-        "evidence": [
-          "Fits the adopted values around it better than held-source AB 79 zu?, and PD 14 = ta? finds no support, resolving the arrow/manacles collision and reading A14/A20 -ta?-na- (cf. HT 96a SI-MI-TA)."
-        ],
+        "la_value": "unassigned",
+        "bridge_confidence": "UNRESOLVABLE",
+        "bridge_basis": "Arrow pictograph, as in CH 049. Montecchi et al. compare AB 79 zu (2024, 280).",
         "la_sign": null,
-        "ch_intermediary": "CH_049",
-        "alternates": [
-          {
-            "value": "zu?",
-            "source": "di Mino (2026)",
-            "evidence": [
-              "Held-source AB 79 zu? fits the adopted values around it less well than ta."
-            ]
-          }
-        ]
+        "ch_intermediary": "CH_049"
       }
     },
     "11": {
@@ -451,30 +369,11 @@
       "name": "CLUB",
       "description": "Mace or club",
       "la_correspondence": {
-        "la_value": "pa?",
-        "bridge_confidence": "EXPLORATORY-OPEN",
-        "bridge_basis": "No held-source LA homomorph; elevated to EXPLORATORY-OPEN pa? conditional on PD 12 = ka? (CH 047). Fits the adopted values around it on every test and unlocks A1/A26/A30/B7/B8 pa?-[01] and B19 ma-i-pa? (Linear A PA-DE, Knossos pa-de, Semitic √p-d-y). Fails under PD 12 = qe. Rival: se? or ju?, each of which fails a test.",
-        "evidence": [
-          "Under PD 12 = ka? (CH 047), PD 13 = pa? fits the adopted values around it on every test, matching Linear A PA-DE (HT 9a/b, 122a) and Knossos pa-de (√p-d-y, DULAT 653). Caveats: it fails under PD 12 = qe and on Side B alone."
-        ],
+        "la_value": "unassigned",
+        "bridge_confidence": "UNRESOLVABLE",
+        "bridge_basis": "No held-source LA homomorph.",
         "la_sign": null,
-        "ch_intermediary": null,
-        "alternates": [
-          {
-            "value": "se?",
-            "source": "di Mino (2026)",
-            "evidence": [
-              "Rival: se? or ju?."
-            ]
-          },
-          {
-            "value": "ju?",
-            "source": "di Mino (2026)",
-            "evidence": [
-              "Rival: se? or ju?."
-            ]
-          }
-        ]
+        "ch_intermediary": null
       }
     },
     "14": {
@@ -485,9 +384,9 @@
       "la_correspondence": {
         "la_value": "unassigned",
         "bridge_confidence": "UNRESOLVABLE",
-        "bridge_basis": "Younger's AB 59 ta? equation (Meissner & Salgarella 2024, Table 7.1, 145, who doubt it; preserved in scholarly_homomorphs) is superseded by PD 10 = ta?, and no other value fits: the corpus tests divide among ri, su, ru and ni. Held unresolved.",
+        "bridge_basis": "Younger's AB 59 ta? equation (Meissner & Salgarella 2024, Table 7.1, 145, who doubt it; preserved in scholarly_homomorphs) is not adopted, and no other value fits: the corpus tests divide among ri, su, ru and ni. Held unresolved.",
         "evidence": [
-          "No consensus across independent strategies (ri, su, ru, ni); superseded for ta? by arrow sign PD 10 (CH 049)."
+          "No consensus across independent strategies (ri, su, ru, ni)."
         ],
         "la_sign": "AB59",
         "ch_intermediary": "CH_034",
@@ -522,15 +421,6 @@
             "evidence": [
               "No consensus across independent strategies (ri, su, ru, ni)",
               "Rival: Younger's AB 59 ta? on B14 (*kitn- 'linen') or ru? (CAD K 411 kirû)."
-            ]
-          }
-        ],
-        "rejected": [
-          {
-            "value": "ta?",
-            "source": "di Mino (2026)",
-            "evidence": [
-              "superseded for ta? by arrow sign PD 10 (CH 049)"
             ]
           }
         ]
@@ -584,7 +474,7 @@
         "bridge_confidence": "UNRESOLVABLE",
         "bridge_basis": "PD 'lid' semantically related to vessels but no direct CH/LA pictographic match.",
         "evidence": [
-          "Appears once, inside A24 nu?/ru?-NI-[17]-DA/. Full 2/2 Linear A bigram hits (ni-X, X-da) occur only on already-assigned values (mi, ki [matching Platanos PL Zf 1 NU-NI-KI + HT 27a KI-DA], ta, ti, na, ja, sa), while collision-free su? hits 1/2 (ni-su 5x, su-da 0)."
+          "Appears once, inside A24."
         ],
         "la_sign": null,
         "ch_intermediary": null
@@ -596,37 +486,11 @@
       "name": "BOOMERANG",
       "description": "Curved throwing stick",
       "la_correspondence": {
-        "la_value": "ni?",
-        "bridge_confidence": "EXPLORATORY-OPEN",
-        "bridge_basis": "No held-source LA homomorph; elevated to EXPLORATORY-OPEN ni? after retiring falsified PD 36 = ni?. Fits the adopted values around it on every test across its 12 tokens, on Side A and Side B alike, and holds under PD 12 = qe. Rival: za?, u?, or mi?.",
-        "evidence": [
-          "Unblocked by retiring PD 36 = ni?. Across its 12 tokens it fits the adopted values around it on every test, the only candidate to fit on both Side A and Side B, and it holds under PD 12 = qe."
-        ],
+        "la_value": "unassigned",
+        "bridge_confidence": "UNRESOLVABLE",
+        "bridge_basis": "No held-source LA homomorph.",
         "la_sign": null,
-        "ch_intermediary": null,
-        "alternates": [
-          {
-            "value": "za?",
-            "source": "di Mino (2026)",
-            "evidence": [
-              "Rival: za?, u?, or mi?."
-            ]
-          },
-          {
-            "value": "u?",
-            "source": "di Mino (2026)",
-            "evidence": [
-              "Rival: za?, u?, or mi?."
-            ]
-          },
-          {
-            "value": "mi?",
-            "source": "di Mino (2026)",
-            "evidence": [
-              "Rival: za?, u?, or mi?."
-            ]
-          }
-        ]
+        "ch_intermediary": null
       }
     },
     "19": {
@@ -639,7 +503,7 @@
         "bridge_confidence": "EXPLORATORY-ADOPTED",
         "bridge_basis": "PD 19 / CH 027 / AB01 da (Duhoux 1983, 34 n. 2; Younger in Meissner & Salgarella 2024, Table 7.1, 145; Montecchi et al. 2024, 275, 280; Davis 2026, Table 8.2 trio 1, 318 n. 802).",
         "evidence": [
-          "Retains held-source AB 01 da; historical CH_027 link (Meissner & Salgarella 2024, Table 7.1) was retired to REJECTED in CH (n = 3, superseded by clay-locked CH_057 = da)."
+          "Younger's Cretan Hieroglyphic counterpart, CH 027 (Meissner & Salgarella 2024, Table 7.1), reads da, as CH 057 does."
         ],
         "la_sign": "AB01",
         "ch_intermediary": "CH_027"
@@ -655,7 +519,7 @@
         "bridge_confidence": "UNRESOLVABLE",
         "bridge_basis": "No LA homomorph in held sources. Withdrawn: o via CH 009, which Younger pairs with PD 08 (Meissner & Salgarella 2024, Table 7.1, 145).",
         "evidence": [
-          "Appears twice, always in stem -[24]-[20]-KA/-TE (B5, B13). Fourteen syllables hit 2/2 on X-ka and X-te (collision-free e, u, a, ja, supporting *manśaʾt- > maśśāʾat- 'offering tribute', KAI 69 mšʾt), whereas joint scoring with PD 24 = za? favors se (za-se 6x) or ke (za-ke 1x; *mansakt- > massēkat- 'libation', BDB 651). Left unassigned on two occurrences."
+          "Appears twice, both times after PD 24 (B5, B13). Fourteen syllables hit 2/2 on X-ka and X-te (collision-free e, u, a, ja). Left unassigned on two occurrences."
         ],
         "la_sign": null,
         "ch_intermediary": null,
@@ -664,21 +528,7 @@
             "value": "e?",
             "source": "di Mino (2026)",
             "evidence": [
-              "Fourteen syllables hit 2/2 on X-ka and X-te (collision-free e, u, a, ja, supporting *manśaʾt- > maśśāʾat- 'offering tribute', KAI 69 mšʾt)"
-            ]
-          },
-          {
-            "value": "se?",
-            "source": "di Mino (2026)",
-            "evidence": [
-              "joint scoring with PD 24 = za? favors se (za-se 6x)"
-            ]
-          },
-          {
-            "value": "ke?",
-            "source": "di Mino (2026)",
-            "evidence": [
-              "ke (za-ke 1x; *mansakt- > massēkat- 'libation', BDB 651)"
+              "Fourteen syllables hit 2/2 on X-ka and X-te (collision-free e, u, a, ja)"
             ]
           }
         ],
@@ -714,9 +564,9 @@
       "la_correspondence": {
         "la_value": "sa?",
         "bridge_confidence": "EXPLORATORY-OPEN",
-        "bridge_basis": "PD 22 / AB31 sa (Duhoux 1983, 34 n. 2; Davis 2026, Table 8.2 trio 6, 318 n. 802). PD 37 is the rival claimant.",
+        "bridge_basis": "PD 22 / AB31 sa (Duhoux 1983, 34 n. 2; Davis 2026, Table 8.2 trio 6, 318 n. 802).",
         "evidence": [
-          "Corresponds to Cretan Hieroglyphic 019 (sa, CANDIDATE); commutes with Ø- before MA-[36]-TI-I/ in the Side B closing chorus (B18 vs. B21/B26)."
+          "Corresponds to Cretan Hieroglyphic 019 (sa, CANDIDATE); commutes with Ø- in the closing groups of Side B (B18 vs. B21/B26)."
         ],
         "la_sign": "AB31",
         "ch_intermediary": null
@@ -755,53 +605,11 @@
       "name": "BEEHIVE",
       "description": "Beehive shape",
       "la_correspondence": {
-        "la_value": "za?",
-        "bridge_confidence": "EXPLORATORY-OPEN",
-        "bridge_basis": "Duhoux's *321 and Schwartz's *54 are both rejected on shape (Davis 2026, 318 n. 802). Withdrawn: me via CH 020 (bee), a semantic link only.",
-        "evidence": [
-          "Root-initial C1 undergoing MA-C1C1 assimilation in B13 (cf. Linear A TI-TI-KU). Across 871 intact Linear A words, za? is the only syllable that fits its neighbours (ti-za 2x, ma-za 1x, ni-za 2x, plus di-za 1x), unlocking A2 ZA-NE-KA <-> B10 TI-ZA-NE-TE (CAD Z 43 zanānu B; DULAT 256 znt) and B25 TI-NA-NI-ZA (cf. ZA 5a O-TA-NI-ZA-SE)."
-        ],
+        "la_value": "unassigned",
+        "bridge_confidence": "UNRESOLVABLE",
+        "bridge_basis": "Duhoux's *321 and Schwartz's *54 are both rejected on shape (Davis 2026, 318 n. 802).",
         "la_sign": null,
-        "ch_intermediary": null,
-        "alternates": [
-          {
-            "value": "ta₂?",
-            "source": "di Mino (2026)",
-            "evidence": [
-              "Rival: ta₂?/ta? (6/7 working bigrams)."
-            ]
-          },
-          {
-            "value": "ta?",
-            "source": "di Mino (2026)",
-            "evidence": [
-              "Rival: ta₂?/ta? (6/7 working bigrams)."
-            ]
-          }
-        ],
-        "rejected": [
-          {
-            "value": "wa",
-            "source": "di Mino (2026)",
-            "evidence": [
-              "Schwartz's AB 54 wa fails (#25, 1/7)"
-            ]
-          },
-          {
-            "value": "di?",
-            "source": "di Mino (2026)",
-            "evidence": [
-              "di? fails B25 ni-di (0x)"
-            ]
-          },
-          {
-            "value": "me",
-            "via": "CH_020 read as 'bee'",
-            "evidence": [
-              "Semantic link only, and CH 020 = me is rejected in the CH sign values."
-            ]
-          }
-        ]
+        "ch_intermediary": null
       }
     },
     "25": {
@@ -812,7 +620,7 @@
       "la_correspondence": {
         "la_value": "*86",
         "bridge_confidence": "EXPLORATORY-ADOPTED",
-        "bridge_basis": "PD 25 / LA *86 (Duhoux 1983, 34 n. 2; Davis 2026, Table 8.2 trio 8, 318 n. 802; 0/2 clean syllabotactic pair hits in Table 8.2). Transliterated *86: LA *86 is syllabically unvalued (0 clean syllabic LA words; Linear B B 06 = na and B 73 = mi per Judson 2020, §3.9, 148–150). Davis's Table 9.2 trio 21 (343) sets CH 040 (SPECULATIVE mi) against *86 on boat shape; PD 25 keeps mi? as an alternate, which fits on one test but not the others, alone or with PD 27.",
+        "bridge_basis": "PD 25 / LA *86 (Duhoux 1983, 34 n. 2; Davis 2026, Table 8.2 trio 8, 318 n. 802; 0/2 clean syllabotactic pair hits in Table 8.2). Transliterated *86: LA *86 is syllabically unvalued (0 clean syllabic LA words; Linear B B 06 = na and B 73 = mi per Judson 2020, §3.9, 148–150). Davis's Table 9.2 trio 21 (343) sets CH 040 (SPECULATIVE mi) against *86 on boat shape; PD 25 keeps mi? as an alternate, which fits on one test but not the others.",
         "la_sign": "AB86",
         "ch_intermediary": null,
         "alternates": [
@@ -849,12 +657,9 @@
       "name": "HORN",
       "description": "Animal horn",
       "la_correspondence": {
-        "la_value": "ro?",
-        "bridge_confidence": "EXPLORATORY-OPEN",
+        "la_value": "unassigned",
+        "bridge_confidence": "UNRESOLVABLE",
         "bridge_basis": "No CH 'horn' sign in evolution map. CH_012 is bull HEAD (bucranium→mu), not horn specifically.",
-        "evidence": [
-          "On Side A [02]-KA-KU-[26]/ and KU-[26]-TE/-KA plus Side B B11 [02]-[26]-SU-NE, ro? achieves the broadest Pure Linear A bridge (ku-ro 38x, ro-te 1x, and B11 ro-su 2x [HT 104 PA-RO-SU-TI]), matching Semitic √k-l-l 'whole, complete offering' / Minoan ku-ro."
-        ],
         "la_sign": null,
         "ch_intermediary": null,
         "alternates": [
@@ -863,29 +668,6 @@
             "source": "Gordon",
             "evidence": [
               "From Sem. karn- 'horn'; used as logographic abbreviation for 'town' (kr-ku)"
-            ]
-          },
-          {
-            "value": "pa₃?",
-            "source": "di Mino (2026)",
-            "evidence": [
-              "Co-lead: pa₃? (ku-pa₃ 12x, pa₃-ka 1x; √k-p-r 'atonement' or √g-b-r, misses B11 pa₃-su 0x)."
-            ]
-          },
-          {
-            "value": "re?",
-            "source": "di Mino (2026)",
-            "evidence": [
-              "Rival: re? (best positional fit; ku-re 6x, re-te 1x, re-su 1x; collides with held-source OPEN PD 39 = AB 27 re?)."
-            ]
-          }
-        ],
-        "rejected": [
-          {
-            "value": "ni?",
-            "source": "di Mino (2026)",
-            "evidence": [
-              "Excluded from ni? by 1-to-1 bijection once ni? is assigned to PD 18."
             ]
           }
         ]
@@ -897,23 +679,11 @@
       "name": "HIDE",
       "description": "Animal skin",
       "la_correspondence": {
-        "la_value": "si?",
-        "bridge_confidence": "EXPLORATORY-OPEN",
+        "la_value": "unassigned",
+        "bridge_confidence": "UNRESOLVABLE",
         "bridge_basis": "Exact stroke-for-stroke palaeographic match to MM IIB Phaistos Linear A AB 180 (HIDE: PH 10, 12a, 13a, 15b; MA 4a–6d, Wc 7; GORILA I pp. 335–341, V p. XLV)—symmetrical pinched-waist pelt with four splayed legs and central top stub (MA Wc 7 bridges to Malia's profile half-hide). Primary-plate re-verification confirms AB 180 is 100% a standalone commodity logogram in Linear A (even on PH 12a and PH 13a) whereas PD 27 (n=15) is a productive CV syllabogram on the Disc, so the graphic bridge yields zero independent Linear A phonetic value.",
-        "evidence": [
-          "With PD 12 = ka?, no syllable free of other signs' values fits its eight neighbours (among them the geminate 27-27 and A23 ni-[27]), nor does any pairing with PD 25 = mi. With PD 12 = qe, the pairings mi-tu and mi-si fit best, yet neither tu nor si fits on its own, and tu breaks B22. The best-fitting syllables, ki and i, are held by PD 16 and PD 08."
-        ],
         "la_sign": null,
-        "ch_intermediary": null,
-        "alternates": [
-          {
-            "value": "tu?",
-            "source": "di Mino (2026)",
-            "evidence": [
-              "With PD 12 = qe, the pairing of PD 25 = mi with PD 27 = tu fits best, yet tu does not fit on its own and breaks B22."
-            ]
-          }
-        ]
+        "ch_intermediary": null
       }
     },
     "28": {
@@ -926,7 +696,7 @@
         "bridge_confidence": "UNRESOLVABLE",
         "bridge_basis": "No LA homomorph in held sources. Withdrawn: mu via CH 012 (bull head against leg).",
         "evidence": [
-          "Occurs twice, always group-initial before PD 01 (de?) in the stroked cadence A15/A21 [28]-DE?/ immediately following the A14/A20 refrain; left unassigned on two occurrences."
+          "Occurs twice, always group-initial before PD 01 in the stroked groups A15 and A21, which follow A14 and A20; left unassigned on two occurrences."
         ],
         "la_sign": null,
         "ch_intermediary": null,
@@ -1051,26 +821,10 @@
         "bridge_confidence": "UNRESOLVABLE",
         "bridge_basis": "No CH/LA 'dove' sign. Dove is distinct from eagle in PD inventory.",
         "evidence": [
-          "Surrounded by five anchored neighbors across A12, A23, and B16 (ka-X, X-na, ta-X, X-ni, te-X). Only ri fits all five, colliding with PD 37 = ri?; zu?, which collides with no other sign, fits three. Left unassigned."
+          "Appears on A12, A23 and B16. Left unassigned."
         ],
         "la_sign": null,
-        "ch_intermediary": null,
-        "alternates": [
-          {
-            "value": "ri",
-            "source": "di Mino (2026)",
-            "evidence": [
-              "Only ri fits all five neighbours, colliding with PD 37 = ri?"
-            ]
-          },
-          {
-            "value": "zu?",
-            "source": "di Mino (2026)",
-            "evidence": [
-              "zu?, which collides with no other sign, fits three of the five neighbours"
-            ]
-          }
-        ]
+        "ch_intermediary": null
       }
     },
     "33": {
@@ -1079,12 +833,9 @@
       "name": "TUNNY",
       "description": "Tuna fish",
       "la_correspondence": {
-        "la_value": "di?",
-        "bridge_confidence": "EXPLORATORY-OPEN",
-        "bridge_basis": "No held-source LA homomorph; elevated to EXPLORATORY-OPEN di? as the best fit of all syllables beside the adopted values around it, locking B15 ma-di?- (Linear A MA-DI, KN ma-di, Akkadian mādidu).",
-        "evidence": [
-          "The best fit of all syllables beside the adopted values around it (ma-di, di-na), reading B15 ma-di?- beside Linear A MA-DI (6x), Knossos Linear B ma-di, and Akkadian mādidu (CAD M/1 16–17)."
-        ],
+        "la_value": "unassigned",
+        "bridge_confidence": "UNRESOLVABLE",
+        "bridge_basis": "No held-source LA homomorph.",
         "la_sign": null,
         "ch_intermediary": null
       }
@@ -1140,7 +891,7 @@
         "bridge_confidence": "EXPLORATORY-ADOPTED",
         "bridge_basis": "PD 35 / CH 025 / AB04 te (Duhoux; Younger; Davis trio 7). Disc positions 0 initial, 4 medial, 7 final, matching LA TE, which is mostly word-final. Tested against the held hypothesis CH 025 = wa, PD 35 = wa fits none of its neighbours under either set of adopted values, supporting PD 35 = te.",
         "evidence": [
-          "Matches 3-branched twig AB 04 te on Phaistos pithos PH Zb 4 (GORILA IV, 93) and active CH_029 = te after CH_025 (unforked stalk, Table 7.1) was split from CH_029 on CHIC_182 and PE_Hh_016."
+          "Matches 3-branched twig AB 04 te on Phaistos pithos PH Zb 4 (GORILA IV, 93). Younger's Cretan Hieroglyphic counterpart, CH 025 (Meissner & Salgarella 2024, Table 7.1), reads te, as CH 029 does."
         ],
         "la_sign": "AB04",
         "ch_intermediary": "CH_025",
@@ -1193,32 +944,11 @@
       "name": "VINE",
       "description": "Grape vine",
       "la_correspondence": {
-        "la_value": "su?",
-        "bridge_confidence": "EXPLORATORY-OPEN",
-        "bridge_basis": "Davis's AB 30 ni equation (2026, Table 8.2 trio 13; preserved in scholarly_homomorphs) is retired from active use: ni? does not fit the adopted values around it (no ma-ni in Linear A) and weakens the Disc's alignment with Linear A, freeing ni? for PD 18. Leads: su? (no ma-su in Linear A), then u? (fits its neighbours, but not its positions, and has no context on Side A).",
-        "evidence": [
-          "su? (*maśʾatī, KAI 69; no ma-su in clean Linear A)"
-        ],
+        "la_value": "unassigned",
+        "bridge_confidence": "UNRESOLVABLE",
+        "bridge_basis": "Davis compares AB 30 ni (2026, Table 8.2 trio 13, 318 n. 802).",
         "la_sign": null,
-        "ch_intermediary": null,
-        "alternates": [
-          {
-            "value": "u?",
-            "source": "di Mino (2026)",
-            "evidence": [
-              "u? fits its neighbours, but not its positions in the groups, and has no context on Side A"
-            ]
-          }
-        ],
-        "rejected": [
-          {
-            "value": "ni?",
-            "source": "di Mino (2026)",
-            "evidence": [
-              "Retires falsified ni? (no ma-ni in Linear A; it weakens the Disc's alignment with Linear A), freeing ni? for PD 18."
-            ]
-          }
-        ]
+        "ch_intermediary": null
       }
     },
     "37": {
@@ -1227,30 +957,11 @@
       "name": "PAPYRUS",
       "description": "Papyrus plant",
       "la_correspondence": {
-        "la_value": "ri?",
-        "bridge_confidence": "EXPLORATORY-OPEN",
-        "bridge_basis": "The project's CH_019 / AB 31 sa? link does not fit the adopted values around it. Updated to EXPLORATORY-OPEN ri?, the best fit of all syllables there, matching Linear A PI-TE-RI and TE-RI.",
-        "evidence": [
-          "The best fit of all syllables beside the adopted values around it (te-ri 2x, ri-na), where the earlier sa? does not fit; holds on Side A and Side B alike."
-        ],
+        "la_value": "unassigned",
+        "bridge_confidence": "UNRESOLVABLE",
+        "bridge_basis": "No held-source LA homomorph.",
         "la_sign": null,
-        "ch_intermediary": null,
-        "rejected": [
-          {
-            "value": "sa?",
-            "source": "di Mino (2026)",
-            "evidence": [
-              "the earlier sa? does not fit beside the adopted values around it"
-            ]
-          },
-          {
-            "value": "sa (adopted)",
-            "via": "CH_019 read as 'plant/papyrus'",
-            "evidence": [
-              "No held source; PD 22 is the sourced claimant for sa."
-            ]
-          }
-        ]
+        "ch_intermediary": null
       }
     },
     "38": {
@@ -1263,7 +974,7 @@
         "bridge_confidence": "UNRESOLVABLE",
         "bridge_basis": "No CH/LA 'rosette/flower' sign in evolution map. Rosette is a common Minoan decorative motif but not in the 20-sign CH→LA chain.",
         "evidence": [
-          "Occurs four times: word-final on A12/, A28, and A31, and medial before PD 01 = de? on B12 SI-MI-[38]-DE?. Left unassigned until more contexts fix it (candidate tu?, or a post-determinative emblem)."
+          "Occurs four times: word-final on A12/, A28, and A31, and medial before PD 01 on B12. Left unassigned until more contexts fix it (candidate tu?, or a post-determinative emblem)."
         ],
         "la_sign": null,
         "ch_intermediary": null,
@@ -1304,53 +1015,11 @@
       "name": "OX BACK",
       "description": "Ox back/hide",
       "la_correspondence": {
-        "la_value": "ne?",
-        "bridge_confidence": "EXPLORATORY-OPEN",
+        "la_value": "unassigned",
+        "bridge_confidence": "UNRESOLVABLE",
         "bridge_basis": "No CH/LA 'ox back' sign. Resembles oxhide ingot shape but no syllabic value derived from it.",
-        "evidence": [
-          "With PD 25 = mi? and PD 36 moved to collision-free su?, PD 40 is the sole holder of ne? in the 28-syllabogram bijective grid, unlocking A2 ZA-NE-KA <-> B10 TI-ZA-NE-TE (CAD Z 43 zanānu B; DULAT 256 znt) and closing B11 [02]-RO-SU-NE."
-        ],
         "la_sign": null,
-        "ch_intermediary": null,
-        "alternates": [
-          {
-            "value": "qe?",
-            "source": "di Mino (2026)",
-            "evidence": [
-              "Rival: qe? (misses B10 qe-te, collides with Davis's PD 12 = qe) and lexical rival ru? (HT 10b KA-SA-RU; fails ru-ti 0/2)."
-            ]
-          },
-          {
-            "value": "ru?",
-            "source": "di Mino (2026)",
-            "evidence": [
-              "Rival: qe? (misses B10 qe-te, collides with Davis's PD 12 = qe) and lexical rival ru? (HT 10b KA-SA-RU; fails ru-ti 0/2)."
-            ]
-          }
-        ],
-        "rejected": [
-          {
-            "value": "pa",
-            "source": "di Mino (2026)",
-            "evidence": [
-              "Across five anchored neighbors (B1, A2/B10, B11, A11), pa, pu, and wa score 0/5, ruling out k-s-p and k-s-w on B1, while ro scores 2/5."
-            ]
-          },
-          {
-            "value": "pu",
-            "source": "di Mino (2026)",
-            "evidence": [
-              "Across five anchored neighbors (B1, A2/B10, B11, A11), pa, pu, and wa score 0/5, ruling out k-s-p and k-s-w on B1, while ro scores 2/5."
-            ]
-          },
-          {
-            "value": "wa",
-            "source": "di Mino (2026)",
-            "evidence": [
-              "Across five anchored neighbors (B1, A2/B10, B11, A11), pa, pu, and wa score 0/5, ruling out k-s-p and k-s-w on B1, while ro scores 2/5."
-            ]
-          }
-        ]
+        "ch_intermediary": null
       }
     },
     "41": {
@@ -1363,7 +1032,7 @@
         "bridge_confidence": "UNRESOLVABLE",
         "bridge_basis": "No CH/LA 'flute' sign in evolution map.",
         "evidence": [
-          "Appears only twice on the Disc (A10 [02]-KA-[41]-DA-TE and A11 DE-[41]-NE-TI). Giving si? to PD 27 (15 tokens) rather than PD 41 (2 tokens) leaves PD 41 unassigned, with as little evidence as PD 20 (DOLIUM): four syllables that collide with no other sign fit both its neighbours on A10 (u?, qa?, ru?, du?, best first)."
+          "Appears only twice on the Disc (A10 and A11). Left unassigned. Four syllables that collide with no other sign fit both its neighbours on A10 (u?, qa?, ru?, du?, best first)."
         ],
         "la_sign": null,
         "ch_intermediary": null,
@@ -1400,7 +1069,7 @@
             "value": "si?",
             "source": "di Mino (2026)",
             "evidence": [
-              "Rival: non-bijective si? reproduces intact Arkhanes Linear A ARKH 2 .1 SI-DA-TE 'provisions' (BDB 845 ṣêdāh; DULAT 578 mṣd/ṣd) and Akkadian kašādu, while mi? (*ḥemdat, DULAT 357) is held by PD 25."
+              "Rival: si? matches Linear A ARKH 2 .1 SI-DA-TE."
             ]
           }
         ]
@@ -1429,19 +1098,10 @@
         "bridge_confidence": "EXPLORATORY-OPEN",
         "bridge_basis": "Duhoux's match as restated by Davis, LA *66 (Davis 2026, 318 n. 802; Duhoux 1983, 34 n. 2). 1 token (B6).",
         "evidence": [
-          "Duhoux's AB 66 ta₂? trio (1983, 34 n. 2; excluded by Davis 2026, 318 n. 802 solely because PD 18 was unanchored) matches Linear A TA₂'s 7/8 (87.5%) word-final profile in HT/ZA and its feminine gentilic/title function (HT 122b *306-KI-TA₂ 'Akkoite woman', HT 90 SI-RU-MA-RI-TA₂), reading B6 KI-NA-NI-TA₂/ beside KH Wc 2005 KA-NA-NI-TI."
+          "Duhoux's AB 66 ta₂? trio (1983, 34 n. 2; excluded by Davis 2026, 318 n. 802 solely because PD 18 was unanchored) matches Linear A TA₂'s 7/8 (87.5%) word-final profile in HT/ZA and its feminine gentilic/title function (HT 122b *306-KI-TA₂ 'Akkoite woman', HT 90 SI-RU-MA-RI-TA₂)."
         ],
         "la_sign": "AB66",
-        "ch_intermediary": null,
-        "alternates": [
-          {
-            "value": "su?",
-            "source": "di Mino (2026)",
-            "evidence": [
-              "Rival: su? (#1 bigram after NI, ni-su 5x; cf. LA KU-NI-SU)."
-            ]
-          }
-        ]
+        "ch_intermediary": null
       }
     },
     "44": {
@@ -1476,7 +1136,7 @@
         "bridge_confidence": "EXPLORATORY-ADOPTED",
         "bridge_basis": "PD 45 / LA *76 ra₂ (project value /la/, 0.85), from Duhoux and Davis trio 5. In CH trio 20, Davis sets CH 069 against the same *76 (2026, Table 9.2, 343): CHIC p. 415 confirms CH 069 is a stippled zigzag ribbon, but CH 069 has only n=4 tokens (0 Post-CHIC) and fails ch_kernel as ra (data-blocked in CH). Flag: Disc positions 1 initial, 5 medial, 0 final, against LA RA₂, which is mostly word-final; every PD 45 is followed by PD 07.",
         "evidence": [
-          "Phaistos pithos PH Zb 5 (GORILA IV p. 94) preserves stroke-for-stroke wavy-band AB 76 ra₂; Linear A AB 76 splits 21 /r(r)/ (SA-RA2) vs. 16 /l(l)/ tokens, authorizing B.C06/B.C08 PI-NA ... RA2-TI (√r-ṣ-y)."
+          "Phaistos pithos PH Zb 5 (GORILA IV p. 94) preserves stroke-for-stroke wavy-band AB 76 ra₂; Linear A AB 76 splits 21 /r(r)/ (SA-RA2) vs. 16 /l(l)/ tokens."
         ],
         "la_sign": "AB76",
         "ch_intermediary": null,
@@ -1510,22 +1170,7 @@
         ],
         "sign_count": 5,
         "has_oblique_stroke": true,
-        "stroke_on_sign": 5,
-        "proposed_readings": {
-          "values": [
-            "?",
-            "qe",
-            "?",
-            "?",
-            "?"
-          ],
-          "partial_transliteration": "?-qe-?-?-?",
-          "coverage": 1,
-          "coverage_pct": 20,
-          "confidence": "EXPLORATORY",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": 5
       },
       {
         "group": "A2",
@@ -1536,20 +1181,7 @@
         ],
         "sign_count": 3,
         "has_oblique_stroke": false,
-        "stroke_on_sign": null,
-        "proposed_readings": {
-          "values": [
-            "?",
-            "?",
-            "qe"
-          ],
-          "partial_transliteration": "?-?-qe",
-          "coverage": 1,
-          "coverage_pct": 33,
-          "confidence": "EXPLORATORY",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": null
       },
       {
         "group": "A3",
@@ -1560,20 +1192,7 @@
         ],
         "sign_count": 3,
         "has_oblique_stroke": true,
-        "stroke_on_sign": 3,
-        "proposed_readings": {
-          "values": [
-            "ma",
-            "ra₂",
-            "ti"
-          ],
-          "partial_transliteration": "ma-ra₂-ti",
-          "coverage": 3,
-          "coverage_pct": 100,
-          "confidence": "EXPLORATORY",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": 3
       },
       {
         "group": "A4",
@@ -1584,20 +1203,7 @@
         ],
         "sign_count": 3,
         "has_oblique_stroke": false,
-        "stroke_on_sign": null,
-        "proposed_readings": {
-          "values": [
-            "ma",
-            "ma",
-            "pi"
-          ],
-          "partial_transliteration": "ma-ma-pi",
-          "coverage": 3,
-          "coverage_pct": 100,
-          "confidence": "EXPLORATORY",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": null
       },
       {
         "group": "A5",
@@ -1610,22 +1216,7 @@
         ],
         "sign_count": 5,
         "has_oblique_stroke": false,
-        "stroke_on_sign": null,
-        "proposed_readings": {
-          "values": [
-            "?",
-            "qe",
-            "?",
-            "?",
-            "?"
-          ],
-          "partial_transliteration": "?-qe-?-?-?",
-          "coverage": 1,
-          "coverage_pct": 20,
-          "confidence": "EXPLORATORY",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": null
       },
       {
         "group": "A6",
@@ -1637,21 +1228,7 @@
         ],
         "sign_count": 4,
         "has_oblique_stroke": false,
-        "stroke_on_sign": null,
-        "proposed_readings": {
-          "values": [
-            "?",
-            "ra₂",
-            "ti",
-            "qe"
-          ],
-          "partial_transliteration": "?-ra₂-ti-qe",
-          "coverage": 3,
-          "coverage_pct": 75,
-          "confidence": "EXPLORATORY",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": null
       },
       {
         "group": "A7",
@@ -1662,20 +1239,7 @@
         ],
         "sign_count": 3,
         "has_oblique_stroke": false,
-        "stroke_on_sign": null,
-        "proposed_readings": {
-          "values": [
-            "?",
-            "?",
-            "i"
-          ],
-          "partial_transliteration": "?-?-i",
-          "coverage": 1,
-          "coverage_pct": 33,
-          "confidence": "EXPLORATORY",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": null
       },
       {
         "group": "A8",
@@ -1690,22 +1254,7 @@
         "has_oblique_stroke": false,
         "stroke_on_sign": null,
         "has_unknown_sign": true,
-        "unknown_note": "Sign at this position is damaged/uncertain in published transcriptions",
-        "proposed_readings": {
-          "values": [
-            "?",
-            "qe",
-            "?",
-            "?",
-            "?DAMAGED"
-          ],
-          "partial_transliteration": "?-qe-?-?-?DAMAGED",
-          "coverage": 1,
-          "coverage_pct": 20,
-          "confidence": "EXPLORATORY",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "unknown_note": "Sign at this position is damaged/uncertain in published transcriptions"
       },
       {
         "group": "A9",
@@ -1716,20 +1265,7 @@
         ],
         "sign_count": 3,
         "has_oblique_stroke": false,
-        "stroke_on_sign": null,
-        "proposed_readings": {
-          "values": [
-            "ku",
-            "?",
-            "te"
-          ],
-          "partial_transliteration": "ku-?-te",
-          "coverage": 2,
-          "coverage_pct": 67,
-          "confidence": "EXPLORATORY",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": null
       },
       {
         "group": "A10",
@@ -1742,22 +1278,7 @@
         ],
         "sign_count": 5,
         "has_oblique_stroke": false,
-        "stroke_on_sign": null,
-        "proposed_readings": {
-          "values": [
-            "?",
-            "qe",
-            "?",
-            "da",
-            "te"
-          ],
-          "partial_transliteration": "?-qe-?-da-te",
-          "coverage": 3,
-          "coverage_pct": 60,
-          "confidence": "EXPLORATORY",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": null
       },
       {
         "group": "A11",
@@ -1769,21 +1290,7 @@
         ],
         "sign_count": 4,
         "has_oblique_stroke": false,
-        "stroke_on_sign": null,
-        "proposed_readings": {
-          "values": [
-            "?",
-            "?",
-            "?",
-            "ti"
-          ],
-          "partial_transliteration": "?-?-?-ti",
-          "coverage": 1,
-          "coverage_pct": 25,
-          "confidence": "EXPLORATORY",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": null
       },
       {
         "group": "A12",
@@ -1796,22 +1303,7 @@
         ],
         "sign_count": 5,
         "has_oblique_stroke": true,
-        "stroke_on_sign": 5,
-        "proposed_readings": {
-          "values": [
-            "?",
-            "qe",
-            "?",
-            "na",
-            "?"
-          ],
-          "partial_transliteration": "?-qe-?-na-?",
-          "coverage": 2,
-          "coverage_pct": 40,
-          "confidence": "EXPLORATORY",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": 5
       },
       {
         "group": "A13",
@@ -1821,19 +1313,7 @@
         ],
         "sign_count": 2,
         "has_oblique_stroke": false,
-        "stroke_on_sign": null,
-        "proposed_readings": {
-          "values": [
-            "re?",
-            "?"
-          ],
-          "partial_transliteration": "re?-?",
-          "coverage": 0,
-          "coverage_pct": 0,
-          "confidence": "NO-COVERAGE",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": null
       },
       {
         "group": "A14",
@@ -1847,23 +1327,7 @@
         ],
         "sign_count": 6,
         "has_oblique_stroke": false,
-        "stroke_on_sign": null,
-        "proposed_readings": {
-          "values": [
-            "?",
-            "?",
-            "*86",
-            "zu?",
-            "na",
-            "?"
-          ],
-          "partial_transliteration": "?-?-*86-zu?-na-?",
-          "coverage": 2,
-          "coverage_pct": 33,
-          "confidence": "EXPLORATORY",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": null
       },
       {
         "group": "A15",
@@ -1873,19 +1337,7 @@
         ],
         "sign_count": 2,
         "has_oblique_stroke": true,
-        "stroke_on_sign": 2,
-        "proposed_readings": {
-          "values": [
-            "?",
-            "?"
-          ],
-          "partial_transliteration": "?-?",
-          "coverage": 0,
-          "coverage_pct": 0,
-          "confidence": "NO-COVERAGE",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": 2
       },
       {
         "group": "A16",
@@ -1897,21 +1349,7 @@
         ],
         "sign_count": 4,
         "has_oblique_stroke": true,
-        "stroke_on_sign": 4,
-        "proposed_readings": {
-          "values": [
-            "?",
-            "qe",
-            "ku",
-            "?"
-          ],
-          "partial_transliteration": "?-qe-ku-?",
-          "coverage": 2,
-          "coverage_pct": 50,
-          "confidence": "EXPLORATORY",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": 4
       },
       {
         "group": "A17",
@@ -1926,24 +1364,7 @@
         ],
         "sign_count": 7,
         "has_oblique_stroke": false,
-        "stroke_on_sign": null,
-        "proposed_readings": {
-          "values": [
-            "?",
-            "qe",
-            "?",
-            "?",
-            "te",
-            "sa?",
-            "?"
-          ],
-          "partial_transliteration": "?-qe-?-?-te-sa?-?",
-          "coverage": 2,
-          "coverage_pct": 29,
-          "confidence": "EXPLORATORY",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": null
       },
       {
         "group": "A18",
@@ -1953,19 +1374,7 @@
         ],
         "sign_count": 2,
         "has_oblique_stroke": false,
-        "stroke_on_sign": null,
-        "proposed_readings": {
-          "values": [
-            "?",
-            "na"
-          ],
-          "partial_transliteration": "?-na",
-          "coverage": 1,
-          "coverage_pct": 50,
-          "confidence": "EXPLORATORY",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": null
       },
       {
         "group": "A19",
@@ -1977,21 +1386,7 @@
         ],
         "sign_count": 4,
         "has_oblique_stroke": true,
-        "stroke_on_sign": 4,
-        "proposed_readings": {
-          "values": [
-            "?",
-            "qe",
-            "ku",
-            "?"
-          ],
-          "partial_transliteration": "?-qe-ku-?",
-          "coverage": 2,
-          "coverage_pct": 50,
-          "confidence": "EXPLORATORY",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": 4
       },
       {
         "group": "A20",
@@ -2005,23 +1400,7 @@
         ],
         "sign_count": 6,
         "has_oblique_stroke": false,
-        "stroke_on_sign": null,
-        "proposed_readings": {
-          "values": [
-            "?",
-            "?",
-            "*86",
-            "zu?",
-            "na",
-            "?"
-          ],
-          "partial_transliteration": "?-?-*86-zu?-na-?",
-          "coverage": 2,
-          "coverage_pct": 33,
-          "confidence": "EXPLORATORY",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": null
       },
       {
         "group": "A21",
@@ -2031,19 +1410,7 @@
         ],
         "sign_count": 2,
         "has_oblique_stroke": true,
-        "stroke_on_sign": 2,
-        "proposed_readings": {
-          "values": [
-            "?",
-            "?"
-          ],
-          "partial_transliteration": "?-?",
-          "coverage": 0,
-          "coverage_pct": 0,
-          "confidence": "NO-COVERAGE",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": 2
       },
       {
         "group": "A22",
@@ -2055,21 +1422,7 @@
         ],
         "sign_count": 4,
         "has_oblique_stroke": true,
-        "stroke_on_sign": 4,
-        "proposed_readings": {
-          "values": [
-            "?",
-            "qe",
-            "ku",
-            "?"
-          ],
-          "partial_transliteration": "?-qe-ku-?",
-          "coverage": 2,
-          "coverage_pct": 50,
-          "confidence": "EXPLORATORY",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": 4
       },
       {
         "group": "A23",
@@ -2084,24 +1437,7 @@
         ],
         "sign_count": 7,
         "has_oblique_stroke": false,
-        "stroke_on_sign": null,
-        "proposed_readings": {
-          "values": [
-            "?",
-            "qe",
-            "?",
-            "ta?",
-            "?",
-            "?",
-            "?"
-          ],
-          "partial_transliteration": "?-qe-?-ta?-?-?-?",
-          "coverage": 1,
-          "coverage_pct": 14,
-          "confidence": "EXPLORATORY",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": null
       },
       {
         "group": "A24",
@@ -2113,21 +1449,7 @@
         ],
         "sign_count": 4,
         "has_oblique_stroke": true,
-        "stroke_on_sign": 4,
-        "proposed_readings": {
-          "values": [
-            "?",
-            "?",
-            "?",
-            "da"
-          ],
-          "partial_transliteration": "?-?-?-da",
-          "coverage": 1,
-          "coverage_pct": 25,
-          "confidence": "EXPLORATORY",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": 4
       },
       {
         "group": "A25",
@@ -2138,20 +1460,7 @@
         ],
         "sign_count": 3,
         "has_oblique_stroke": false,
-        "stroke_on_sign": null,
-        "proposed_readings": {
-          "values": [
-            "ku",
-            "?",
-            "qe"
-          ],
-          "partial_transliteration": "ku-?-qe",
-          "coverage": 2,
-          "coverage_pct": 67,
-          "confidence": "EXPLORATORY",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": null
       },
       {
         "group": "A26",
@@ -2163,21 +1472,7 @@
         ],
         "sign_count": 4,
         "has_oblique_stroke": false,
-        "stroke_on_sign": null,
-        "proposed_readings": {
-          "values": [
-            "?",
-            "qe",
-            "?",
-            "?"
-          ],
-          "partial_transliteration": "?-qe-?-?",
-          "coverage": 1,
-          "coverage_pct": 25,
-          "confidence": "EXPLORATORY",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": null
       },
       {
         "group": "A27",
@@ -2188,20 +1483,7 @@
         ],
         "sign_count": 3,
         "has_oblique_stroke": true,
-        "stroke_on_sign": 3,
-        "proposed_readings": {
-          "values": [
-            "na",
-            "da",
-            "te"
-          ],
-          "partial_transliteration": "na-da-te",
-          "coverage": 3,
-          "coverage_pct": 100,
-          "confidence": "EXPLORATORY",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": 3
       },
       {
         "group": "A28",
@@ -2212,20 +1494,7 @@
         ],
         "sign_count": 3,
         "has_oblique_stroke": false,
-        "stroke_on_sign": null,
-        "proposed_readings": {
-          "values": [
-            "zu?",
-            "?",
-            "?"
-          ],
-          "partial_transliteration": "zu?-?-?",
-          "coverage": 0,
-          "coverage_pct": 0,
-          "confidence": "NO-COVERAGE",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": null
       },
       {
         "group": "A29",
@@ -2240,24 +1509,7 @@
         ],
         "sign_count": 7,
         "has_oblique_stroke": false,
-        "stroke_on_sign": null,
-        "proposed_readings": {
-          "values": [
-            "?",
-            "qe",
-            "?",
-            "?",
-            "te",
-            "sa?",
-            "?"
-          ],
-          "partial_transliteration": "?-qe-?-?-te-sa?-?",
-          "coverage": 2,
-          "coverage_pct": 29,
-          "confidence": "EXPLORATORY",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": null
       },
       {
         "group": "A30",
@@ -2267,19 +1519,7 @@
         ],
         "sign_count": 2,
         "has_oblique_stroke": false,
-        "stroke_on_sign": null,
-        "proposed_readings": {
-          "values": [
-            "?",
-            "?"
-          ],
-          "partial_transliteration": "?-?",
-          "coverage": 0,
-          "coverage_pct": 0,
-          "confidence": "NO-COVERAGE",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": null
       },
       {
         "group": "A31",
@@ -2290,20 +1530,7 @@
         ],
         "sign_count": 3,
         "has_oblique_stroke": false,
-        "stroke_on_sign": null,
-        "proposed_readings": {
-          "values": [
-            "zu?",
-            "?",
-            "?"
-          ],
-          "partial_transliteration": "zu?-?-?",
-          "coverage": 0,
-          "coverage_pct": 0,
-          "confidence": "NO-COVERAGE",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": null
       }
     ],
     "side_B": [
@@ -2318,22 +1545,7 @@
         ],
         "sign_count": 5,
         "has_oblique_stroke": false,
-        "stroke_on_sign": null,
-        "proposed_readings": {
-          "values": [
-            "?",
-            "qe",
-            "sa?",
-            "?",
-            "ti"
-          ],
-          "partial_transliteration": "?-qe-sa?-?-ti",
-          "coverage": 2,
-          "coverage_pct": 40,
-          "confidence": "EXPLORATORY",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": null
       },
       {
         "group": "B2",
@@ -2345,21 +1557,7 @@
         ],
         "sign_count": 4,
         "has_oblique_stroke": false,
-        "stroke_on_sign": null,
-        "proposed_readings": {
-          "values": [
-            "?",
-            "ra₂",
-            "ti",
-            "te"
-          ],
-          "partial_transliteration": "?-ra₂-ti-te",
-          "coverage": 3,
-          "coverage_pct": 75,
-          "confidence": "EXPLORATORY",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": null
       },
       {
         "group": "B3",
@@ -2371,21 +1569,7 @@
         ],
         "sign_count": 4,
         "has_oblique_stroke": true,
-        "stroke_on_sign": 4,
-        "proposed_readings": {
-          "values": [
-            "?",
-            "sa?",
-            "na",
-            "?"
-          ],
-          "partial_transliteration": "?-sa?-na-?",
-          "coverage": 1,
-          "coverage_pct": 25,
-          "confidence": "EXPLORATORY",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": 4
       },
       {
         "group": "B4",
@@ -2396,20 +1580,7 @@
         ],
         "sign_count": 3,
         "has_oblique_stroke": false,
-        "stroke_on_sign": null,
-        "proposed_readings": {
-          "values": [
-            "sa?",
-            "*86",
-            "?"
-          ],
-          "partial_transliteration": "sa?-*86-?",
-          "coverage": 1,
-          "coverage_pct": 33,
-          "confidence": "EXPLORATORY",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": null
       },
       {
         "group": "B5",
@@ -2421,21 +1592,7 @@
         ],
         "sign_count": 4,
         "has_oblique_stroke": false,
-        "stroke_on_sign": null,
-        "proposed_readings": {
-          "values": [
-            "?",
-            "?",
-            "?",
-            "qe"
-          ],
-          "partial_transliteration": "?-?-?-qe",
-          "coverage": 1,
-          "coverage_pct": 25,
-          "confidence": "EXPLORATORY",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": null
       },
       {
         "group": "B6",
@@ -2447,21 +1604,7 @@
         ],
         "sign_count": 4,
         "has_oblique_stroke": true,
-        "stroke_on_sign": 4,
-        "proposed_readings": {
-          "values": [
-            "ki?",
-            "na",
-            "?",
-            "ta₂?"
-          ],
-          "partial_transliteration": "ki?-na-?-ta₂?",
-          "coverage": 1,
-          "coverage_pct": 25,
-          "confidence": "EXPLORATORY",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": 4
       },
       {
         "group": "B7",
@@ -2473,21 +1616,7 @@
         ],
         "sign_count": 4,
         "has_oblique_stroke": false,
-        "stroke_on_sign": null,
-        "proposed_readings": {
-          "values": [
-            "?",
-            "?",
-            "re?",
-            "?"
-          ],
-          "partial_transliteration": "?-?-re?-?",
-          "coverage": 0,
-          "coverage_pct": 0,
-          "confidence": "NO-COVERAGE",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": null
       },
       {
         "group": "B8",
@@ -2500,22 +1629,7 @@
         ],
         "sign_count": 5,
         "has_oblique_stroke": false,
-        "stroke_on_sign": null,
-        "proposed_readings": {
-          "values": [
-            "?",
-            "ti",
-            "?",
-            "?",
-            "?"
-          ],
-          "partial_transliteration": "?-ti-?-?-?",
-          "coverage": 1,
-          "coverage_pct": 20,
-          "confidence": "EXPLORATORY",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": null
       },
       {
         "group": "B9",
@@ -2527,21 +1641,7 @@
         ],
         "sign_count": 4,
         "has_oblique_stroke": false,
-        "stroke_on_sign": null,
-        "proposed_readings": {
-          "values": [
-            "sa?",
-            "sa?",
-            "?",
-            "*86"
-          ],
-          "partial_transliteration": "sa?-sa?-?-*86",
-          "coverage": 1,
-          "coverage_pct": 25,
-          "confidence": "EXPLORATORY",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": null
       },
       {
         "group": "B10",
@@ -2553,21 +1653,7 @@
         ],
         "sign_count": 4,
         "has_oblique_stroke": false,
-        "stroke_on_sign": null,
-        "proposed_readings": {
-          "values": [
-            "ti",
-            "?",
-            "?",
-            "te"
-          ],
-          "partial_transliteration": "ti-?-?-te",
-          "coverage": 2,
-          "coverage_pct": 50,
-          "confidence": "EXPLORATORY",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": null
       },
       {
         "group": "B11",
@@ -2579,21 +1665,7 @@
         ],
         "sign_count": 4,
         "has_oblique_stroke": false,
-        "stroke_on_sign": null,
-        "proposed_readings": {
-          "values": [
-            "?",
-            "?",
-            "ni?",
-            "?"
-          ],
-          "partial_transliteration": "?-?-ni?-?",
-          "coverage": 0,
-          "coverage_pct": 0,
-          "confidence": "NO-COVERAGE",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": null
       },
       {
         "group": "B12",
@@ -2605,21 +1677,7 @@
         ],
         "sign_count": 4,
         "has_oblique_stroke": false,
-        "stroke_on_sign": null,
-        "proposed_readings": {
-          "values": [
-            "?",
-            "*86",
-            "?",
-            "?"
-          ],
-          "partial_transliteration": "?-*86-?-?",
-          "coverage": 1,
-          "coverage_pct": 25,
-          "confidence": "EXPLORATORY",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": null
       },
       {
         "group": "B13",
@@ -2632,22 +1690,7 @@
         ],
         "sign_count": 5,
         "has_oblique_stroke": false,
-        "stroke_on_sign": null,
-        "proposed_readings": {
-          "values": [
-            "ma",
-            "?",
-            "?",
-            "?",
-            "te"
-          ],
-          "partial_transliteration": "ma-?-?-?-te",
-          "coverage": 2,
-          "coverage_pct": 40,
-          "confidence": "EXPLORATORY",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": null
       },
       {
         "group": "B14",
@@ -2658,20 +1701,7 @@
         ],
         "sign_count": 3,
         "has_oblique_stroke": false,
-        "stroke_on_sign": null,
-        "proposed_readings": {
-          "values": [
-            "ki?",
-            "ta?",
-            "?"
-          ],
-          "partial_transliteration": "ki?-ta?-?",
-          "coverage": 0,
-          "coverage_pct": 0,
-          "confidence": "NO-COVERAGE",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": null
       },
       {
         "group": "B15",
@@ -2682,20 +1712,7 @@
         ],
         "sign_count": 3,
         "has_oblique_stroke": false,
-        "stroke_on_sign": null,
-        "proposed_readings": {
-          "values": [
-            "ma",
-            "?",
-            "?"
-          ],
-          "partial_transliteration": "ma-?-?",
-          "coverage": 1,
-          "coverage_pct": 33,
-          "confidence": "EXPLORATORY",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": null
       },
       {
         "group": "B16",
@@ -2708,22 +1725,7 @@
         ],
         "sign_count": 5,
         "has_oblique_stroke": false,
-        "stroke_on_sign": null,
-        "proposed_readings": {
-          "values": [
-            "?",
-            "te",
-            "?",
-            "re?",
-            "?"
-          ],
-          "partial_transliteration": "?-te-?-re?-?",
-          "coverage": 1,
-          "coverage_pct": 20,
-          "confidence": "EXPLORATORY",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": null
       },
       {
         "group": "B17",
@@ -2735,21 +1737,7 @@
         ],
         "sign_count": 4,
         "has_oblique_stroke": false,
-        "stroke_on_sign": null,
-        "proposed_readings": {
-          "values": [
-            "?",
-            "?",
-            "?",
-            "?"
-          ],
-          "partial_transliteration": "?-?-?-?",
-          "coverage": 0,
-          "coverage_pct": 0,
-          "confidence": "NO-COVERAGE",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": null
       },
       {
         "group": "B18",
@@ -2761,21 +1749,7 @@
         ],
         "sign_count": 4,
         "has_oblique_stroke": true,
-        "stroke_on_sign": 4,
-        "proposed_readings": {
-          "values": [
-            "ma",
-            "ni?",
-            "ti",
-            "i"
-          ],
-          "partial_transliteration": "ma-ni?-ti-i",
-          "coverage": 3,
-          "coverage_pct": 75,
-          "confidence": "EXPLORATORY",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": 4
       },
       {
         "group": "B19",
@@ -2786,20 +1760,7 @@
         ],
         "sign_count": 3,
         "has_oblique_stroke": false,
-        "stroke_on_sign": null,
-        "proposed_readings": {
-          "values": [
-            "ma",
-            "i",
-            "?"
-          ],
-          "partial_transliteration": "ma-i-?",
-          "coverage": 2,
-          "coverage_pct": 67,
-          "confidence": "EXPLORATORY",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": null
       },
       {
         "group": "B20",
@@ -2810,20 +1771,7 @@
         ],
         "sign_count": 3,
         "has_oblique_stroke": true,
-        "stroke_on_sign": 3,
-        "proposed_readings": {
-          "values": [
-            "ma",
-            "ra₂",
-            "ti"
-          ],
-          "partial_transliteration": "ma-ra₂-ti",
-          "coverage": 3,
-          "coverage_pct": 100,
-          "confidence": "EXPLORATORY",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": 3
       },
       {
         "group": "B21",
@@ -2836,22 +1784,7 @@
         ],
         "sign_count": 5,
         "has_oblique_stroke": true,
-        "stroke_on_sign": 5,
-        "proposed_readings": {
-          "values": [
-            "sa?",
-            "ma",
-            "ni?",
-            "ti",
-            "i"
-          ],
-          "partial_transliteration": "sa?-ma-ni?-ti-i",
-          "coverage": 3,
-          "coverage_pct": 60,
-          "confidence": "EXPLORATORY",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": 5
       },
       {
         "group": "B22",
@@ -2863,21 +1796,7 @@
         ],
         "sign_count": 4,
         "has_oblique_stroke": false,
-        "stroke_on_sign": null,
-        "proposed_readings": {
-          "values": [
-            "?",
-            "pi",
-            "na",
-            "*86"
-          ],
-          "partial_transliteration": "?-pi-na-*86",
-          "coverage": 3,
-          "coverage_pct": 75,
-          "confidence": "EXPLORATORY",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": null
       },
       {
         "group": "B23",
@@ -2888,20 +1807,7 @@
         ],
         "sign_count": 3,
         "has_oblique_stroke": false,
-        "stroke_on_sign": null,
-        "proposed_readings": {
-          "values": [
-            "ti",
-            "?",
-            "te"
-          ],
-          "partial_transliteration": "ti-?-te",
-          "coverage": 2,
-          "coverage_pct": 67,
-          "confidence": "EXPLORATORY",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": null
       },
       {
         "group": "B24",
@@ -2912,20 +1818,7 @@
         ],
         "sign_count": 3,
         "has_oblique_stroke": true,
-        "stroke_on_sign": 3,
-        "proposed_readings": {
-          "values": [
-            "ti",
-            "ra₂",
-            "ti"
-          ],
-          "partial_transliteration": "ti-ra₂-ti",
-          "coverage": 3,
-          "coverage_pct": 100,
-          "confidence": "EXPLORATORY",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": 3
       },
       {
         "group": "B25",
@@ -2937,21 +1830,7 @@
         ],
         "sign_count": 4,
         "has_oblique_stroke": false,
-        "stroke_on_sign": null,
-        "proposed_readings": {
-          "values": [
-            "ti",
-            "na",
-            "?",
-            "?"
-          ],
-          "partial_transliteration": "ti-na-?-?",
-          "coverage": 2,
-          "coverage_pct": 50,
-          "confidence": "EXPLORATORY",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": null
       },
       {
         "group": "B26",
@@ -2964,22 +1843,7 @@
         ],
         "sign_count": 5,
         "has_oblique_stroke": true,
-        "stroke_on_sign": 5,
-        "proposed_readings": {
-          "values": [
-            "sa?",
-            "ma",
-            "ni?",
-            "ti",
-            "i"
-          ],
-          "partial_transliteration": "sa?-ma-ni?-ti-i",
-          "coverage": 3,
-          "coverage_pct": 60,
-          "confidence": "EXPLORATORY",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": 5
       },
       {
         "group": "B27",
@@ -2992,22 +1856,7 @@
         ],
         "sign_count": 5,
         "has_oblique_stroke": false,
-        "stroke_on_sign": null,
-        "proposed_readings": {
-          "values": [
-            "?",
-            "?",
-            "re?",
-            "?",
-            "ti"
-          ],
-          "partial_transliteration": "?-?-re?-?-ti",
-          "coverage": 1,
-          "coverage_pct": 20,
-          "confidence": "EXPLORATORY",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": null
       },
       {
         "group": "B28",
@@ -3020,22 +1869,7 @@
         ],
         "sign_count": 5,
         "has_oblique_stroke": false,
-        "stroke_on_sign": null,
-        "proposed_readings": {
-          "values": [
-            "?",
-            "?",
-            "te",
-            "na",
-            "ti"
-          ],
-          "partial_transliteration": "?-?-te-na-ti",
-          "coverage": 3,
-          "coverage_pct": 60,
-          "confidence": "EXPLORATORY",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": null
       },
       {
         "group": "B29",
@@ -3047,21 +1881,7 @@
         ],
         "sign_count": 4,
         "has_oblique_stroke": false,
-        "stroke_on_sign": null,
-        "proposed_readings": {
-          "values": [
-            "ma",
-            "pi",
-            "na",
-            "*86"
-          ],
-          "partial_transliteration": "ma-pi-na-*86",
-          "coverage": 4,
-          "coverage_pct": 100,
-          "confidence": "EXPLORATORY",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": null
       },
       {
         "group": "B30",
@@ -3071,19 +1891,7 @@
         ],
         "sign_count": 2,
         "has_oblique_stroke": true,
-        "stroke_on_sign": 2,
-        "proposed_readings": {
-          "values": [
-            "ra₂",
-            "ti"
-          ],
-          "partial_transliteration": "ra₂-ti",
-          "coverage": 2,
-          "coverage_pct": 100,
-          "confidence": "EXPLORATORY",
-          "method": "held-source PD/LA homomorphs (phaistos_disc_sign_map.json v2.0)",
-          "caveat": "EXPLORATORY — below regular decipherment confidence tiers"
-        }
+        "stroke_on_sign": 2
       }
     ]
   }

@@ -1,18 +1,18 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/I_TA
 title: "I*-TA₂* (068-061)"
-desc: "Cretan Hieroglyphic word I*-TA₂* [068-061], Tier 1 SPECULATIVE: sign, mark."
+desc: "Cretan Hieroglyphic word I*-TA₂* [068-061], Tier 1 SPECULATIVE: Ittay (personal name)."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
 form: "I*-TA₂*"
 tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.15
-reading: "ʾitt-"
+reading: "ʾIttā"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-23T04:19:26Z
-updated: 2026-12-23T04:19:26Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # I*-TA₂* (068-061)
@@ -30,26 +30,24 @@ updated: 2026-12-23T04:19:26Z
 | Headword | I\*-TA₂\* |
 | CH sequence | `068-061` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_068\|CH_068]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_061\|CH_061]]) |
 | Sign-value basis | 068=i SPECULATIVE; 061=ta₂ SPECULATIVE |
-| Proposed reading | ʾitt- |
-| Meaning | sign, mark |
-| Proto-Semitic | \*ʾayat- (ID 3162) |
+| Proposed reading | ʾIttā |
+| Meaning | Ittay (personal name) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.15) |
-| Semantic field | administrative |
+| Semantic field | personal_name |
 | Language layer / family | Semitic / Semitic |
 
 ## Cognates & primary sources
 
 | Language | Citation |
 |---|---|
-| Akkadian | ittu A 'mark, sign, feature, characteristic' (CAD I/J 304) |
-| Hebrew | I ʾôt 'sign' (HALOT 26) |
-| Ugaritic | ảt (II) 'prodigious, ominous sign' (DULAT 117–118) |
+| Akkadian | it-ta-ia, Ittāya, a woman's name in early Old Babylonian Kiš and Damrum (de Boer 2014, 402) |
+| Hebrew | ʾIttay, two of David's men (2 Sam 15:19; 23:29; HALOT 102) |
 
 ## Symmetric multi-family rivals
 
 | Family | Assessment |
 |---|---|
-| Semitic | the nota accusativi, Hebrew I ʾēt (HALOT 100), Aramaic ʾyt |
+| Akkadian | ittu A 'mark, sign, feature, characteristic' (CAD I/J 304); ittû A 'crude bitumen' (CAD I/J 310) |
 
 ## Linear A parallels
 
@@ -63,6 +61,6 @@ updated: 2026-12-23T04:19:26Z
 
 ## Notes
 
-Malia Quartier Mu lame CHIC_085, face α, the whole text; CHIC files it among the lames with one inscribed face and no numerals (CHIC 1996, 137). Face β is blank. The Quartier Mu lame CHIC_086 also opens with 068, in 068-016\[, broken after 016 (CHIC 1996, 139).  ʾitt- 'sign, mark': i\* writes the initial ʾi, as in i\*-re ʾil, and ta₂ the t. Akkadian has ittu "mark, sign, feature, characteristic" (CAD I/J 304), Hebrew ʾôt 'sign' (HALOT 26), Ugaritic ảt (II) "prodigious, ominous sign" (DULAT 117–118). The word is the label's whole text, as a mark would be. Many words fit two signs, and the value ta₂ is uncertain. Rival: the nota accusativi, Hebrew ʾēt (HALOT 100), Aramaic ʾyt.
+Malia Quartier Mu lame CHIC_085, face α, the whole text; CHIC files it among the lames with one inscribed face and no numerals (CHIC 1996, 137). Face β is blank. The Quartier Mu lame CHIC_086 also opens with 068, in 068-016\[, broken after 016 (CHIC 1996, 139).  ʾIttā, a short name in -ā. The Old Babylonian scribes have it-ta-ia, with the ending -ya, for a woman, the daughter of Ṣīssu-nawrat (RSM 31:16–17; de Boer 2014, 402). Hebrew ʾIttay is a short form of ʾIttîʾēl 'with me is El' or the like; for the Philistine officer of that name HALOT (102) asks whether it is Semitic. A name suits a pierced label with no other text, as on the Quartier Mu medallions CHIC_074, 075 and 079. Many words fit two signs, and the value ta₂ is uncertain. Rival: ittu 'mark, sign' (CAD I/J 304), or ittû 'crude bitumen' (CAD I/J 310), which ends in -û.
 
 <!-- END kaphtor:record -->

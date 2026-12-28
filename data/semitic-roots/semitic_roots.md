@@ -5,10 +5,10 @@ desc: Proto-Semitic roots with their reflexes across the Semitic languages, each
 tags: [data, semitic-roots]
 license: CC BY 4.0
 created: 2026-10-22T18:14:10Z
-updated: 2026-12-20T08:35:00Z
+updated: 2026-12-28T22:14:21Z
 ---
 
-`semitic_roots.json` holds `schema_version` (2), `description` and `roots`: 5,189 records with 26,458 reflexes.
+`semitic_roots.json` holds `schema_version` (2), `description` and `roots`: 5,193 records with 26,465 reflexes.
 Most reconstructions and meanings come from the Semitic Etymological Dictionary; `sed` cites the SEDonline entry
 (2,624 records) or the printed volume, SED I or SED II (23 records). The SA series are Epigraphic South Arabian headwords (Beeston 1982; Biella 1982), not comparative
 reconstructions.
@@ -61,11 +61,11 @@ number; the glosses beside those forms are our English.
 
 | `source_class` | Reflexes |
 | --- | --- |
-| closed | 17,653 |
+| closed | 17,656 |
 | open | 3,446 |
 | none | 2,741 |
 | mixed | 1,853 |
-| unknown | 410 |
+| unknown | 414 |
 | open_nc | 355 |
 
 `semitic_correspondences.json` is the consonant correspondence table (Huehnergard 2019, Table 3.2, p. 51): for
@@ -88,5 +88,5 @@ dictionaries the senses are read from, by siglum and page, as the reflexes cite 
 
 - **Uvular / emphatic `ḳ` (`U+1E33`):** 453 of 610 Proto-Semitic `*q` roots (74.3%) use `ḳ` (`*ḳull-`, `*ḳaʾid-`, `*ḏiḳan-`, `*ḳVrb-`), while 157 use `q`. Map `ḳ` to `q` / Linear B `Q`-series, **not** `K`.
 - **Underspecified vowel `V`:** `V` marks an unreconstructed vowel slot (`*dVd-`, `*bVlVl-`, `*ṭVpVp-`). Stripping `V` to an empty string before orthographic geminate checks turns 64 `CᵢVCᵢ` sequences (61 newly geminated) into contiguous double consonants (`dd`, `ll`, `pp`); treat `V` as a vowel placeholder, not an empty string.
-- **Multi-variant `ps` strings:** 492 of 5,189 entries (9.5%) list variant reconstructions separated by `~`, `/`, `,`, `;`, or `<` (e.g., `*yamīn- ~ *yamān-`, `*pas-/*pis-`, `*sVrw(-ay)- ~ (?) *sVran-`). Split on variant delimiters rather than concatenating variants into a single skeleton.
+- **Multi-variant `ps` strings:** 492 of 5,193 entries (9.5%) list variant reconstructions separated by `~`, `/`, `,`, `;`, or `<` (e.g., `*yamīn- ~ *yamān-`, `*pas-/*pis-`, `*sVrw(-ay)- ~ (?) *sVran-`). Split on variant delimiters rather than concatenating variants into a single skeleton.
 - **Citation prose in `reflexes[].text`:** `reflexes[].text` stores cited forms alongside bibliographic sigla and occasional editorial notes (`Cf.`, `pl.`, `(= ...)`); do not extract raw tokens without stripping parenthetical citations and editorial labels.

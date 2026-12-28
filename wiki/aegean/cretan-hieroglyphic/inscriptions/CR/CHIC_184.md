@@ -9,7 +9,7 @@ site: "Crete (provenance uncertain)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-30T15:25:41Z
 ---
 
 # CHIC_184—Round stamp seal #184
@@ -46,7 +46,7 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_013|CH_013]] (bull/calf head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (Petschaft stamp seal), [[wiki/aegean/cretan-hieroglyphic/signs/CH_013|CH_013]] (bull/calf head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross).
 
 ## Tiered reading / translation
 

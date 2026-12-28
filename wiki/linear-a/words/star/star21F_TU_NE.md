@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-HT 87: \*21F-TU-NE · MA-KA-RI-TE · heads six men at one unit each (PI-TA-KE-SI 1 … KU-RU-KU 1, A-RA-\[?\]-A-TU 1); HT 117b: \*21F-TU-NE · over KU-RE-JU 1, DI-KI-SE 1; HT 7b: \*21F-TU-NE 1 before DA-RU-\*329 2. A rubric or personnel category in all three. √ḫ-t-n 'bridegroom, son-in-law' is pan-Semitic: Akkadian ḫatānu (CAD Ḫ 148), Ugaritic ḫtn (DULAT 408–409), Hebrew ḥātān (HALOT 364–365) and Arabic ḫatan (Lane 703–704). Syllabic controls are Ugaritic {LU₂}ḫa-ta-nu (RSO 7, 7, P347845.31.1) and Neo-Assyrian ḫa-tu₂-nu /ḫatunu/ (WVDOG 152, P514187.11.1), genitive ḫa-ti-ni (CTN 2 001, P224527.12.5), ḫatunu the closest spelling to the Linear A, though much later. At Ugarit the word stands behind a gloss mark in an Akkadian deed, ḫa-at-ni (RS 16.136:4–5; Tropper 2000, § 55.22), and Amorite names are built on it: ʾAbī-ḫatan, Ḫatan-pî-ʾIl (Gelb 1980, nos. 81, 2200). ḫa-tu-ne writes /ḫatun-/, final E a dead vowel. Three attestations.
+HT 87: \*21F-TU-NE · MA-KA-RI-TE · heads six men at one unit each (PI-TA-KE-SI 1 … KU-RU-KU 1, A-RA-\[?\]-A-TU 1); HT 117b: \*21F-TU-NE · over KU-RE-JU 1, DI-KI-SE 1; HT 7b: \*21F-TU-NE 1 before DA-RU-\*329 2. A rubric or personnel category in all three. √ḫ-t-n 'bridegroom, son-in-law' is pan-Semitic: Akkadian ḫatānu (CAD Ḫ 148), Ugaritic ḫtn (DULAT 408–409), Hebrew ḥātān (HALOT 364–365) and Arabic ḫatan (Lane 703–704). Syllabic controls are Ugaritic {LU₂}ḫa-ta-nu (RSO 7, 7, P347845.31.1) and Neo-Assyrian ḫa-tu₂-nu /ḫatunu/ (WVDOG 152, P514187.11.1), genitive ḫa-ti-ni (CTN 2 001, P224527.12.5), ḫatunu the closest spelling to the Linear A, though much later. In the second millennium Tušratta of Mittani addresses the pharaoh as ḫa-ta-ni-ia 'my son-in-law' (EA 21:3; CAD Ḫ 148), and the abstract, 'wedding', is ḫa-ta-nu-tam at Mari (ARM 10 101:14; GlOS 1, 285) and ḫa-at-nu-tam at Taanach (CAD Ḫ 150). At Ugarit the word stands behind a gloss mark in an Akkadian deed, ḫa-at-ni (RS 16.136:4–5; Tropper 2000, § 55.22), and Amorite names are built on it: ʾAbī-ḫatan, Ḫatan-pî-ʾIl (Gelb 1980, nos. 81, 2200). ḫa-tu-ne writes /ḫatun-/, final E a dead vowel. Three attestations.
 
 ### Cognates
 
@@ -52,6 +52,8 @@ HT 87: \*21F-TU-NE · MA-KA-RI-TE · heads six men at one unit each (PI-TA-KE-SI
 | Akkadian | ḫatānu 'relative by marriage' (CAD Ḫ 148) |
 | Amorite | ḫatanum 'son-in-law' (Gelb AS 21, 20); names ʾAB-I+ḪATAN (Gelb AS 21 no. 81), ḪATAN+PI+ʾIL (no. 2200) |
 | Arabic | ḫātana 'he allied himself to him by marriage' (Lane 704) |
+| Aramaic | ḥtn 'son-in-law', and 'bridegroom' at Deir ʿAlla (DNWSI 414) |
+| Safaitic | ḫtn 'wife’s relation' (Al-Jallad 2026, 68) |
 
 ### Source
 

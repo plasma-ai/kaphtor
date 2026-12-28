@@ -9,7 +9,7 @@ site: "Malia (Quartier Mu)"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-30T15:25:41Z
 ---
 
 # CHIC_079—Medallion #079
@@ -47,7 +47,7 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_068|CH_068]] (two parallel branches), [[wiki/aegean/cretan-hieroglyphic/signs/CH_077|CH_077]] (pomegranate (paired dotted/seeded lobes / twin hanging fruits)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_015|CH_015]] (calf / horned animal head in frontal-profile view).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_068|CH_068]] (two parallel branches), [[wiki/aegean/cretan-hieroglyphic/signs/CH_077|CH_077]] (pomegranate (paired dotted/seeded lobes / twin hanging fruits)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_015|CH_015]] (ox head in profile, with a stroke for a horn).
 
 ## Tiered reading / translation
 

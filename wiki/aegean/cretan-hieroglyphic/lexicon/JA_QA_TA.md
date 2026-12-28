@@ -12,7 +12,7 @@ reading: "*yaqahat"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-23T04:19:26Z
-updated: 2026-12-23T04:19:26Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # JA-QA*-TA* (038-043-049)
@@ -29,7 +29,7 @@ updated: 2026-12-23T04:19:26Z
 |---|---|
 | Headword | JA-QA\*-TA\* |
 | CH sequence | `038-043-049` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_038\|CH_038]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_043\|CH_043]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_049\|CH_049]]) |
-| Sign-value basis | 038=ja PROBABLE; 043=qa SPECULATIVE; 049=ta SPECULATIVE |
+| Sign-value basis | 038=ja PROBABLE; 043=qa SPECULATIVE (alt: da); 049=ta SPECULATIVE |
 | Proposed reading | \*yaqahat |
 | Meaning | obedience (seal legend) |
 | Root | w-q-h |

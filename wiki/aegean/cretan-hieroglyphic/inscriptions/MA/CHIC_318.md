@@ -9,7 +9,7 @@ site: "Malia (Quartier Mu)"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-28T22:03:11Z
 ---
 
 # CHIC_318—Assiette #318
@@ -47,6 +47,16 @@ updated: 2026-12-07T22:45:49Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_051|CH_051]] (upright dagger / spearhead with tang and pommel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (lyre?).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | a: 051-092-092 &gt;&lt; |
+| Words | PA\*-RU\*-RU\* |
+| Gloss | cooking pot (pa\*-ru\*-ru\*, pārūr) |
+| Notes | A shallow plate, 16.5 cm across, incised after firing. The three signs stand far apart around the centre, so that both the first sign and the direction are open. CHIC prints 051 in italics, as doubtful, and thinks of 037 too. |
 
 ## Lexicon entries attested
 

@@ -9,7 +9,7 @@ site: "Malia"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-19T00:36:20Z
+updated: 2026-12-28T22:03:11Z
 ---
 
 # CHIC_228—Prisme a 3 faces aplati #228
@@ -47,6 +47,16 @@ updated: 2026-12-19T00:36:20Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (leg (curved stroke in Douros)).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | 038-010 |
+| Words | JA-WI\* |
+| Gloss | he gives life (ja-wi\*, Yawī) |
+| Notes | Face b, known from Demargne's drawing alone. Three small buckets, or other vessels with handles, stand beside the word (Ferrara, Montecchi and Valério 2023); CHIC leaves them out, and they are left untranslated. |
 
 ## Lexicon entries attested
 

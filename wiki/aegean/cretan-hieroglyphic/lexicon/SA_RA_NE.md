@@ -12,7 +12,7 @@ reading: "-šarān"
 attestations: 10
 status: "CANDIDATE"
 created: 2026-12-03T00:51:40Z
-updated: 2026-12-09T20:12:21Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # SA-RA-NE (019-095-052)
@@ -66,6 +66,6 @@ updated: 2026-12-09T20:12:21Z
 
 ## Notes
 
-Facing a-sa on another face or register on eight CHIC seals and KN S (4/4) 01, as on the Archanes ivory bar CHIC_315 (H, I), and on the Knossos sealing CHIC_179, where it breaks off after 095. The Phourni bone cylinder CMS II,1 392 has the pair too. It never stands without a-sa. CHIC prints 095 in italics, as doubtful, on eight of its nine CHIC faces, and 052 on two; the group stands upright on CHIC_203 β, always after a-sa, and Linear A writes the same SA-RA in (J)A-SA-SA-RA-ME.
+Facing a-sa on another face or register on eight CHIC seals and KN S (4/4) 01, as on the Archanes ivory bar CHIC_315 (H, I), and on the Knossos sealing CHIC_179, where it breaks off after 095. The Phourni bone cylinder CMS II,1 392 has the pair too. It never stands without a-sa. CHIC prints 095 in italics, as doubtful, on eight of its nine CHIC faces, and 052 on two; the group stands upright on CHIC_203 β, always after a-sa, and Linear A has the same SA-RA in (J)A-SA-SA-RA-ME.
 
 <!-- END kaphtor:record -->

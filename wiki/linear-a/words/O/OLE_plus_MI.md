@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "mišḥā"
 attestations: ["HT14", "HT28a", "HT42+59", "HT50a", "HT58", "HT90", "HT91", "HT100", "HT101", "HT116a", "HT125a", "HT137", "TY3a", "TY3b"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-30T18:37:35Z
 ---
 
 # OLE+MI
@@ -41,7 +41,7 @@ updated: 2026-12-13T14:34:21Z
 
 ### Note
 
-OLE with the complement MI, 19 tokens on 14 documents from Haghia Triada and Tylissos; it stands with OLE+U and OLE+KI on the allocation tablets HT 42+59, HT 91 and TY 3a, and with PA as PA-OLE+MI on TY 3b. MI writes mišḥ-, Northwest Semitic √m-š-ḥ 'to anoint': Ug. mšḥ 'to anoint, oil' (DULAT 582), Heb. māšaḥ. Biblical cult inventories list שֶׁמֶן הַמִּשְׁחָה šemen ham-mišḥā 'the anointing oil' (Exod 25:6; 29:7; 31:11; HALOT 644) and שֶׁמֶן מִשְׁחַת קֹדֶשׁ šemen mišḥat qōdeš 'holy anointing oil' (Exod 30:25, 31), a commodity qualified by its m-š-ḥ noun, as OLE is by MI. The Ebla texts have the verb, ma-zi-ʔà (ARET 11 160), and Akkadian muššuʔu 'to rub', muššuʔtu 'ointment' (GlOS 2, 55). At Mari Adad of Aleppo tells Zimri-Lim 'I have anointed you with the oil of my luminosity' (A. 1968; Malamat 1998, 152). Weak point: the single sign MI carries the whole reading.
+OLE with the complement MI, 19 tokens on 14 documents from Haghia Triada and Tylissos; it stands with OLE+U and OLE+KI on the allocation tablets HT 42+59, HT 91 and TY 3a, and with PA as PA-OLE+MI on TY 3b. MI writes mišḥ-, Northwest Semitic √m-š-ḥ 'to anoint': Ug. mšḥ 'to anoint, oil' (DULAT 582), Heb. māšaḥ. Biblical cult inventories list שֶׁמֶן הַמִּשְׁחָה šemen ham-mišḥā 'the anointing oil' (Exod 25:6; 29:7; 31:11; HALOT 644) and שֶׁמֶן מִשְׁחַת קֹדֶשׁ šemen mišḥat qōdeš 'holy anointing oil' (Exod 30:25, 31), a commodity qualified by its m-š-ḥ noun, as OLE is by MI. The Ebla texts have the verb, ma-zi-ʔà (ARET 11 160), and Akkadian muššuʔu 'to rub', muššuʔtu 'ointment' (GlOS 2, 55). At Mari Adad of Aleppo tells Zimri-Lim 'I have anointed you with the oil of my luminosity' (A. 1968; Malamat 1998, 152). The single sign MI carries the whole reading, as WE does in Linear B OLE+WE, 'prob. we-ja-re-pe', oil 'suitable for anointing' (Melena 2014, 130).
 
 ### Cognates
 
@@ -54,7 +54,7 @@ OLE with the complement MI, 19 tokens on 14 documents from Haghia Triada and Tyl
 
 ### Source
 
-Hebrew Bible, Exod 25:6; 29:7; 30:25, 31; 31:11; DULAT 582; GlOS 2; Malamat 1998; corpus distribution
+Hebrew Bible, Exod 25:6; 29:7; 30:25, 31; 31:11; DULAT 582; GlOS 2; Malamat 1998; Melena 2014; corpus distribution
 
 ## Attestations
 

@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-12T16:14:37Z
+updated: 2026-12-28T22:03:11Z
 ---
 
 # CHIC_024—Crescent-shaped nodule #024
@@ -50,6 +50,16 @@ updated: 2026-12-12T16:14:37Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_011|CH_011]] (frontal horned head), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar), [[wiki/aegean/cretan-hieroglyphic/signs/CH_153|CH_\*153]] (grain / wheat logogram (GRA, CHIC \*153)).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | γ: X 011-056 \| δ: \*153 |
+| Words | SI\*-DU, \*153 |
+| Gloss | γ: provisions (si\*-du, ṣīdu) \| δ: WHEAT (\*153) |
+| Notes | Face α is stamped twice with the seal CHIC_142, ṣidqa 'justice, legitimacy', and β is blank. Both signs of γ are whole, and the chipped edge is beside the cross. CHIC prints the \*153 of δ in italics, as doubtful. CHIC_021 and CHIC_026 have the same layout, a word on γ and \*153 on δ. At Uruk VS 13, 48 is likewise a sealed record of provisions. |
 
 ## Lexicon entries attested
 

@@ -9,7 +9,7 @@ site: "Xida (Lyttos)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-19T00:36:20Z
+updated: 2026-12-30T15:35:39Z
 ---
 
 # CHIC_312—Four-sided prism #312
@@ -49,7 +49,7 @@ updated: 2026-12-19T00:36:20Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (leg (curved stroke in Douros)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_036|CH_036]] (template / gate), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (lyre?), [[wiki/aegean/cretan-hieroglyphic/signs/CH_047|CH_047]] (ring / circular loop with handle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_013|CH_013]] (bull/calf head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_076|CH_076]] (arched dome outline).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (leg (curved stroke in Douros)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_036|CH_036]] (template / gate), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (lyre?), [[wiki/aegean/cretan-hieroglyphic/signs/CH_047|CH_047]] (ring / circular loop with handle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_013|CH_013]] (bull/calf head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_076|CH_076]] (rectangular block with a spike above its upper edge).
 
 ## Tiered reading / translation
 

@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-19T00:36:20Z
+updated: 2026-12-28T22:03:11Z
 ---
 
 # CHIC_162—Nodule #162
@@ -48,6 +48,16 @@ updated: 2026-12-19T00:36:20Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (leg (curved stroke in Douros)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | X 038-010-031 |
+| Words | JA-WI\*-RE |
+| Gloss | El gives life (ja-wi\*-re, Yawī-ʾil) |
+| Notes | Seal impression on the flat face of a nodule whose other faces are blank, with the impression of a seal without signs (CMS II,8, 40). |
 
 ## Lexicon entries attested
 

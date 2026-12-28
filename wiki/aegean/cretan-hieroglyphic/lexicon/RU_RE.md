@@ -12,7 +12,7 @@ reading: "Ruʿ-ʾil"
 attestations: 2
 status: "SPECULATIVE"
 created: 2026-12-04T02:02:51Z
-updated: 2026-12-16T17:26:10Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # RU*-RE (092-031)
@@ -51,7 +51,7 @@ updated: 2026-12-16T17:26:10Z
 | Ugaritic | rʿ 'companion, friend' (DULAT 715–716) |
 | Amorite | riʿum 'friend' (Gelb 1980, 30); the name LU₂-RI-ḪU, lu-riʿaj-hu (Gelb 1980, 146) |
 | Akkadian | ruʾu (raʾu) 'friend, companion', with LÚ ru-hi šarri 'a friend of the king' (EA 288:11; CAD R 439) |
-| Eblaite | la-ù-um = KU.LI, /raʿum (?)/ 'friend' (VE 1061; Krebernik 1983, 38) |
+| Eblaite | la-ù-um = KU.LI, /raʿum (?)/ 'friend' (VE 1061; Krebernik 1983, 38); ra-ù and ra-ì in personal names (Sanmartín 2024, 150) |
 
 ## Attestations
 

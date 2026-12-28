@@ -1036,12 +1036,8 @@ AEGEAN = {
                   "combining_oblique_stroke": {"unicode": "U+101FD", "name": "COMBINING OBLIQUE STROKE",
                                                "description": "Diacritical slash mark"}},
         "transcription": {
-            "side_A": [{"group": "A1", "signs": [12, 1], "has_oblique_stroke": True,
-                        "proposed_readings": {"partial_transliteration": "qe-?", "coverage_pct": 50,
-                                              "confidence": "EXPLORATORY"}}],
-            "side_B": [{"group": "B1", "signs": [1], "has_oblique_stroke": False,
-                        "proposed_readings": {"partial_transliteration": "?", "coverage_pct": 0,
-                                              "confidence": "EXPLORATORY"}}]}},
+            "side_A": [{"group": "A1", "signs": [12, 1], "has_oblique_stroke": True}],
+            "side_B": [{"group": "B1", "signs": [1], "has_oblique_stroke": False}]}},
     "phaistos_disc_sign_map.json": {"metadata": {"authors": "Fixture Author"}, "sign_bridge": [
         {"pd_sign": 12, "pd_name": "SHIELD", "ch_correspondent": "CH_047", "la_correspondent": "AB78",
          "la_phonetic_value": "qe", "bridge_confidence": "EXPLORATORY-ADOPTED", "bridge_basis": "PD 12 / AB78 qe"}]},
@@ -1339,7 +1335,8 @@ def test_phaistos_pages_merge_the_bridge_and_leave_the_file_metadata_out(data):
             "wiki/aegean/phaistos_disc/signs/PD12",
             "wiki/aegean/phaistos_disc/signs/combining_oblique_stroke"} <= set(pages)
     disc = pages["wiki/aegean/phaistos_disc/disc"]
-    assert "EXPLORATORY" in disc and "qe-?" in disc and "fired clay" in disc
+    assert "| Group | Signs | Oblique stroke |\n" in disc and "fired clay" in disc
+    assert "Partial reading" not in disc and "EXPLORATORY" not in disc  # the Disc carries no readings
     assert "held scholarship" not in disc
     assert "[[wiki/aegean/phaistos_disc/signs/PD12\\|12]]" in disc
     shield = pages["wiki/aegean/phaistos_disc/signs/PD12"]

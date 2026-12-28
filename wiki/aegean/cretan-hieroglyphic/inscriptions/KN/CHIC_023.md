@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-28T22:03:11Z
 ---
 
 # CHIC_023—Nodule #023
@@ -50,6 +50,16 @@ updated: 2026-12-07T22:45:49Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_045|CH_045]] (serrated toothed blade / saw), [[wiki/aegean/cretan-hieroglyphic/signs/CH_029|CH_029]] (branching fern / palm frond), [[wiki/aegean/cretan-hieroglyphic/signs/CH_159BIS|CH_\*159bis]] (three-leaved flowering sprig logogram (CHIC \*159bis = CH 023 ri)).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | γ: X 042-045-029 \| δ: \*159bis |
+| Words | A-SA\*-TE\*, \*159bis |
+| Gloss | γ: wife (a-sa\*-te\*, ʾaššat) \| δ: SAFFRON (\*159bis) |
+| Notes | Face α is stamped twice with the seal CHIC_141, me\*-re mārē 'lord', its direction open, and β is blank. CHIC prints 045 and \*159bis in italics, as doubtful. The logogram has no number, like \*153 on the nodules CHIC_021, CHIC_024 and CHIC_026. |
 
 ## Lexicon entries attested
 

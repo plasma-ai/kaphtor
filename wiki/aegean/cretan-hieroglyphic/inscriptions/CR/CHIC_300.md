@@ -9,7 +9,7 @@ site: "Crete (provenance uncertain)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-19T00:36:20Z
+updated: 2026-12-30T15:25:41Z
 ---
 
 # CHIC_300—Four-sided prism #300
@@ -49,7 +49,7 @@ updated: 2026-12-19T00:36:20Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (leg (curved stroke in Douros)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_036|CH_036]] (template / gate), [[wiki/aegean/cretan-hieroglyphic/signs/CH_018|CH_018]] (canid or feline head with protruding tongue), [[wiki/aegean/cretan-hieroglyphic/signs/CH_014|CH_014]] (donkey head), [[wiki/aegean/cretan-hieroglyphic/signs/CH_050|CH_050]] (upright arrow / spear).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (Petschaft stamp seal), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (leg (curved stroke in Douros)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_036|CH_036]] (template / gate), [[wiki/aegean/cretan-hieroglyphic/signs/CH_018|CH_018]] (canid or feline head with protruding tongue), [[wiki/aegean/cretan-hieroglyphic/signs/CH_014|CH_014]] (donkey head), [[wiki/aegean/cretan-hieroglyphic/signs/CH_050|CH_050]] (upright arrow / spear).
 
 ## Tiered reading / translation
 
@@ -58,7 +58,7 @@ updated: 2026-12-19T00:36:20Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: 044-049 \| beta: 038-010-031 \| gamma: X 044-036-018 \| delta: 014-050 &gt;&lt; |
 | Words | MU\*-TA\*, JA-WI\*-RE, MU\*-PE\*-KA\*, ḤI\*-TI\* |
-| Gloss | man, member (mu\*-ta\*, mutu) \| El gives life (ja-wi\*-re, Yawī-ʾil) \| provider (mu\*-pe\*-ka\*, mupīq-) \| wheat (ḥi\*-ti\*, ḥiṭṭi) |
+| Gloss | man, member (mu\*-ta\*, mut) \| El gives life (ja-wi\*-re, Yawī-ʾil) \| provider (mu\*-pe\*-ka\*, mupīq-) \| wheat (ḥi\*-ti\*, ḥiṭṭi) |
 | Notes | Every face is whole. The direction of δ is open: read the other way it has ti-ḥi. CHIC takes a mark like 028 on γ for filling. |
 
 ## Lexicon entries attested

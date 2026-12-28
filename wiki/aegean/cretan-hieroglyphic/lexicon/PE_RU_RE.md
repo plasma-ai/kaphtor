@@ -12,7 +12,7 @@ reading: "pirʾ-ʾil"
 attestations: 10
 status: "SPECULATIVE"
 created: 2026-12-23T04:19:26Z
-updated: 2026-12-23T04:19:26Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # PE*-RU*-RE (036-092-031)
@@ -65,6 +65,6 @@ updated: 2026-12-23T04:19:26Z
 
 ## Notes
 
-Legend of ten seals, three- and four-sided prisms from Palaikastro, Myrtos-Pyrgos, Xida, Mirabello, Petras and unrecorded find-places, and the eight-sided prism CHIC_314 from Neapolis; CHIC marks it &gt;? on γ of CHIC_254 and β of CHIC_272. Ja-wi\*-re stands beside it on seven prisms, ⟨ja⟩-wi\*-re on CHIC_254 and ja-wi\* on CHIC_258.  pirʾ-ʾil 'Offspring of El', pirʾu in construct with ʾil: Linear A writes the name PI-RU-E-JU Pirʾu-ʾēlu (PH 2), and Akkadian has Pir-ḫi-ì-lí-šu 'Offspring-of-His-God', also written Pi-ir-i-ì-lí-šu (CAD P 418). Amurru and Dagan stand in the god's place in other names of the type. Rival root: Hebrew pərî 'fruit, offspring' (HALOT 967), as in pi\*-ru 'fruit'. Rival: bēl-ʾil 'lord of the god' (CAD B 191), which names a god, as Old Babylonian Sîn-bēl-ilī (de Boer 2014, 292). Rival value: with de, dr ỉl 'the circle of El' (KTU 1.15 III 19; DULAT 277).
+Legend of ten seals, three- and four-sided prisms from Palaikastro, Myrtos-Pyrgos, Xida, Mirabello, Petras and unrecorded find-places, and the eight-sided prism CHIC_314 from Neapolis; CHIC marks it &gt;? on γ of CHIC_254 and β of CHIC_272. Ja-wi\*-re stands beside it on seven prisms, ⟨ja⟩-wi\*-re on CHIC_254 and ja-wi\* on CHIC_258.  pirʾ-ʾil 'Offspring of El', pirʾu in construct with ʾil: the name is PI-RU-E-JU Pirʾu-ʾēlu in Linear A (PH 2), and Akkadian has Pir-ḫi-ì-lí-šu 'Offspring-of-His-God', also written Pi-ir-i-ì-lí-šu (CAD P 418). Amurru and Dagan stand in the god's place in other names of the type. A Mari letter has 'this man is the offspring (pi-ir-ḫu-um) of PN' (ARMT 13 109:15; CAD P 417), and mu\*-ta\* 'man' shares CHIC_258 with this word. Rival root: Hebrew pərî 'fruit, offspring' (HALOT 967), as in pi\*-ru 'fruit'. Rival: bēl-ʾil 'lord of the god' (CAD B 191), which names a god, as Old Babylonian Sîn-bēl-ilī (de Boer 2014, 292). Rival value: with de, dr ỉl 'the circle of El' (KTU 1.15 III 19; DULAT 277).
 
 <!-- END kaphtor:record -->

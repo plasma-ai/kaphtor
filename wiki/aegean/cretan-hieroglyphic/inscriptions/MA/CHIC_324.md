@@ -9,7 +9,7 @@ site: "Malia (Necropolis)"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-11T18:48:41Z
+updated: 2026-12-28T22:03:11Z
 ---
 
 # CHIC_324—Chamaizi vase #324
@@ -47,6 +47,22 @@ updated: 2026-12-11T18:48:41Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_023|CH_023]] (3-leaved flowering sprig on a sinuous stem), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross), [[wiki/aegean/cretan-hieroglyphic/signs/CH_018|CH_018]] (canid or feline head with protruding tongue).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | a: X 057-023-070-018 |
+| Words | DA\*-RI\*-NA\*-KA\* |
+| Gloss | That of the scent of ladanum (da\*-ri\*-na\*-ka\*, ḏā-rīḥ-nakaʾa(t)) |
+| Notes | The label of a jug 6.5 cm high, complete after its opening cross. The final -t of the resin's name is unwritten. |
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_RI_NA_KA\|DA\*-RI\*-NA\*-KA\*]] | `057-023-070-018` | Tier 1 (SPECULATIVE) | that of the scent of ladanum (vessel label) |
 
 ## External viewers and seal records
 

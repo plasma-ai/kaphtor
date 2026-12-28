@@ -2,7 +2,7 @@
 name: wiki/semitic-roots/k
 desc: "Semitic roots whose first radical is k."
 created: 2026-10-22T17:38:31Z
-updated: 2026-11-16T17:25:52Z
+updated: 2026-12-28T22:16:11Z
 ---
 
 # wiki/semitic-roots/k
@@ -446,6 +446,10 @@ updated: 2026-11-16T17:25:52Z
 [[wiki/semitic-roots/k/4687_young_lion|4687_young_lion]]: Proto-Semitic *kapīr-, 'young lion': reflexes in 1 language(s).
 
 [[wiki/semitic-roots/k/4699_hunger|4699_hunger]]: Proto-Semitic *kpn, 'hunger': reflexes in 5 language(s).
+
+[[wiki/semitic-roots/k/4724_an_occupation_or_social_group|4724_an_occupation_or_social_group]]: Proto-Semitic *ksd, 'an occupation or social group': reflexes in 1 language(s).
+
+[[wiki/semitic-roots/k/4725_a_group_or_profession|4725_a_group_or_profession]]: Proto-Semitic *kuttur-, 'a group or profession': reflexes in 2 language(s).
 
 [[wiki/semitic-roots/k/47_daughter_in_law_1_bride_2_sister_in_law_3_wife_s|47_daughter_in_law_1_bride_2_sister_in_law_3_wife_s]]: Proto-Semitic *kall-, 'daughter-in-law' 1, 'bride' 2, 'sister-in-law' 3, 'wife's sister' 4: reflexes in 13 language(s).
 

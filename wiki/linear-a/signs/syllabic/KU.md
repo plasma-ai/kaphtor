@@ -90,7 +90,7 @@ No CH ancestor—Linear A innovation, possibly from MM flying bird motif (Ferrar
 | [[wiki/linear-a/words/K/KU_MA_JU\|KU-MA-JU]] | Qumalu | SPECULATIVE |
 | [[wiki/linear-a/words/K/KU_MI_NA\|KU-MI-NA]] | kumina | PROBABLE |
 | [[wiki/linear-a/words/K/KU_NI_SU\|KU-NI-SU]] | kunīšu | PROBABLE |
-| [[wiki/linear-a/words/K/KU_NI_TE\|KU-NI-TE]] | kuhnēt | SPECULATIVE |
+| [[wiki/linear-a/words/K/KU_NI_TE\|KU-NI-TE]] | Kunnīt | SPECULATIVE |
 | [[wiki/linear-a/words/K/KU_PA\|KU-PA]] | quppa | CANDIDATE |
 | [[wiki/linear-a/words/K/KU_PA_JA\|KU-PA-JA]] | Kubbaya | SPECULATIVE |
 | [[wiki/linear-a/words/K/KU_PA_RI\|KU-PA-RI]] | kuparī | SPECULATIVE |

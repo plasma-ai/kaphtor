@@ -12,7 +12,7 @@ reading: "Ptaḥ Tiṯam"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-23T18:14:06Z
-updated: 2026-12-23T18:14:06Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # PA*-TA*-ḤA*-TI*-Ṯ-ME* (072-049-071-050-005-063)
@@ -29,7 +29,7 @@ updated: 2026-12-23T18:14:06Z
 |---|---|
 | Headword | PA\*-TA\*-ḤA\*-TI\*-Ṯ-ME\* |
 | CH sequence | `072-049-071-050-005-063` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_072\|CH_072]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_049\|CH_049]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_071\|CH_071]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_050\|CH_050]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_005\|CH_005]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_063\|CH_063]]) |
-| Sign-value basis | 072=pa SPECULATIVE; 049=ta SPECULATIVE; 071=ḥa SPECULATIVE; 050=ti SPECULATIVE; 005=ṯ CANDIDATE; 063=me SPECULATIVE |
+| Sign-value basis | 072=pa SPECULATIVE; 049=ta SPECULATIVE; 071=ḥa SPECULATIVE; 050=ti SPECULATIVE; 005=ṯ CANDIDATE (alt: z); 063=me SPECULATIVE (alt: ko, je) |
 | Proposed reading | Ptaḥ Tiṯam |
 | Meaning | Ptah, (son of) Titham (personal name with the father's name) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.2) |

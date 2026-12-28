@@ -9,7 +9,7 @@ site: "Crete (exact provenance unrecorded)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-19T00:36:20Z
+updated: 2026-12-30T15:25:41Z
 ---
 
 # CHIC_253—Three-sided prism #253
@@ -48,7 +48,17 @@ updated: 2026-12-19T00:36:20Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (leg (curved stroke in Douros)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (leg (curved stroke in Douros)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (Petschaft stamp seal), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | α: {012} 038-010 \| β: 044-049 \| γ: 044-005 |
+| Words | JA-WI\*, MU\*-TA\*, MU\*-Ṯ |
+| Gloss | he gives life (ja-wi\*, Yawī) \| man (mu\*-ta\*, mut) \| boy (mu\*-ṯ, muṯ) |
+| Notes | Three recurring seal formulas and no separate name (Civitillo 2024). CHIC sets the bull's head 012 in braces, as possible decoration, before the word on α; it is left untranslated. |
 
 ## Lexicon entries attested
 

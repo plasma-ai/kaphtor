@@ -9,7 +9,7 @@ site: "Malia (Necropolis)"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-29T14:25:42Z
 ---
 
 # CHIC_323—Pithos lid #323
@@ -46,7 +46,7 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_006|CH_006]] (toothed bar over forked legs).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_006|CH_006]] (crossed arms with open hands).
 
 ## Source
 

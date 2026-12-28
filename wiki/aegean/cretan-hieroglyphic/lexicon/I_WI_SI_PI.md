@@ -12,7 +12,7 @@ reading: "Yiwsip"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-23T04:19:26Z
-updated: 2026-12-23T04:19:26Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # I*-WI*-SI*-PI* (068-010-011-020)
@@ -29,7 +29,7 @@ updated: 2026-12-23T04:19:26Z
 |---|---|
 | Headword | I\*-WI\*-SI\*-PI\* |
 | CH sequence | `068-010-011-020` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_068\|CH_068]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_010\|CH_010]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_011\|CH_011]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_020\|CH_020]]) |
-| Sign-value basis | 068=i SPECULATIVE; 010=wi SPECULATIVE; 011=si SPECULATIVE; 020=pi SPECULATIVE |
+| Sign-value basis | 068=i SPECULATIVE; 010=wi SPECULATIVE (alt: ro); 011=si SPECULATIVE (alt: i); 020=pi SPECULATIVE |
 | Proposed reading | Yiwsip |
 | Meaning | he adds (personal name) |
 | Root | w-s-p |

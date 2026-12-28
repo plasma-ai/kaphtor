@@ -9,7 +9,7 @@ site: "Malia (Quartier Mu)"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-16T21:18:11Z
+updated: 2026-12-28T22:03:11Z
 ---
 
 # CHIC_081—Medallion #081
@@ -49,11 +49,21 @@ updated: 2026-12-16T21:18:11Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_028|CH_028]] (three-pronged plant / branch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross).
 
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | a: 028-070 &gt;&lt; \| b: vacat |
+| Words | NA\*-U\* |
+| Gloss | pasture land, herds (na\*-u\*, nawu) |
+| Notes | The word is the whole text of the label. CHIC has it readable either way; it is read here from the left-hand sign as drawn. |
+
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/U_NA\|U\*-NA\*]] | `028-070` | Tier 1 (SPECULATIVE) | and behold |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/NA_U\|NA\*-U\*]] | `070-028` | Tier 1 (SPECULATIVE) | pasture land, herds |
 
 ## Apparatus
 

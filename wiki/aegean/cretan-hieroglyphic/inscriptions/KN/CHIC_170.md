@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MR]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-30T15:25:41Z
 ---
 
 # CHIC_170—Sealing #170
@@ -47,7 +47,17 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (Petschaft stamp seal), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | 044-049 |
+| Words | MU\*-TA\* |
+| Gloss | man (mu\*-ta\*, mut) |
+| Notes | Two impressions of one seal, on the sealing that also has CHIC_169, ja-wi\*-re 'El gives life'. CHIC asks whether both come from the same prism. |
 
 ## Lexicon entries attested
 

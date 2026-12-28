@@ -12,7 +12,7 @@ reading: "arua"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-25T21:45:17Z
-updated: 2026-12-25T21:45:17Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # A-RU-A (042-066-077-042)
@@ -29,7 +29,7 @@ updated: 2026-12-25T21:45:17Z
 |---|---|
 | Headword | A-RU-A |
 | CH sequence | `042-066-077-042` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_042\|CH_042]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_066\|CH_066]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_077\|CH_077]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_042\|CH_042]]) |
-| Sign-value basis | 042=a PROBABLE; 066 UNASSIGNED; 077=ru PROBABLE |
+| Sign-value basis | 042=a PROBABLE; 066=word divider UNASSIGNED; 077=ru PROBABLE |
 | Proposed reading | arua |
 | Meaning | votive offering |
 | Root | a-ru-a (Sumerian) |

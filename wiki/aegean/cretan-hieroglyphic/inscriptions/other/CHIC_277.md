@@ -9,7 +9,7 @@ site: "Ziros"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-21T15:12:00Z
+updated: 2026-12-30T15:25:41Z
 ---
 
 # CHIC_277—Three-sided prism #277
@@ -48,7 +48,7 @@ updated: 2026-12-21T15:12:00Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (lyre?), [[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_013|CH_013]] (bull/calf head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (Petschaft stamp seal), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (lyre?), [[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_013|CH_013]] (bull/calf head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms).
 
 ## Tiered reading / translation
 
@@ -57,7 +57,7 @@ updated: 2026-12-21T15:12:00Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: 044-005 \| beta: 092-019-013 &gt;&lt; \| gamma: 044-049 |
 | Words | MU\*-Ṯ, RU\*-SA-RA, MU\*-TA\* |
-| Gloss | boy (mu\*-ṯ, muṯu) \| friend of the king (ru\*-sa-ra, rūʿ-šar) \| man (mu\*-ta\*, mutu) |
+| Gloss | boy (mu\*-ṯ, muṯ) \| friend of the king (ru\*-sa-ra, rūʿ-šar) \| man (mu\*-ta\*, mut) |
 | Notes | Green jasper prism from Ziros, with 044-005 on α and 044-049 on γ around ru\*-sa-ra on β. CHIC marks β &gt;&lt;. β reads rūʿ-šar, a court title, ru as in ru\*-re Reuel and sa-ra as in i\*-sa-ra yišār; the stroke the editors query between 019 and 013 falls inside šar. |
 
 ## Lexicon entries attested

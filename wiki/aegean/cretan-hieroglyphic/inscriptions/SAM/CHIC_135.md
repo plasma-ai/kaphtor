@@ -9,7 +9,7 @@ site: "Samothrace"
 period: "MM II ?-[III]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-28T22:03:11Z
 ---
 
 # CHIC_135—Roundel #135
@@ -48,6 +48,16 @@ updated: 2026-12-07T22:45:49Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 2 (CANDIDATE) |
+| Focus sequence | a: 042-019 |
+| Words | A-SA |
+| Gloss | a-sa (the first half of Yasharan, written alone) |
+| Notes | A roundel stamped four times with one seal. CHIC lists it among the impressions of two-faced seals and takes the group as 'sans doute partie de 042-019/019-095-052'. The wheel beyond the ladder band has no number in CHIC; Ferrara, Montecchi and Valério (2021) call it a 'wheel-like motif (or sign AB 77?)'. |
 
 ## Lexicon entries attested
 

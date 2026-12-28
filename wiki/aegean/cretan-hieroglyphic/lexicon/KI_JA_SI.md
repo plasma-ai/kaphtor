@@ -12,7 +12,7 @@ reading: "Qiyaš"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-12T16:14:37Z
-updated: 2026-12-12T16:14:37Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # KI-JA-SI* (016-038-011)
@@ -29,7 +29,7 @@ updated: 2026-12-12T16:14:37Z
 |---|---|
 | Headword | KI-JA-SI\* |
 | CH sequence | `016-038-011` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_016\|CH_016]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_038\|CH_038]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_011\|CH_011]]) |
-| Sign-value basis | 016=ki CANDIDATE; 038=ja PROBABLE; 011=si SPECULATIVE |
+| Sign-value basis | 016=ki CANDIDATE; 038=ja PROBABLE; 011=si SPECULATIVE (alt: i) |
 | Proposed reading | Qiyaš |
 | Meaning | Qiyaš, 'gift' (personal name) |
 | Root | q-y-š |

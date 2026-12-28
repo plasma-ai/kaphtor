@@ -12,7 +12,7 @@
       "glyph": "󲃠",
       "clay_pua_codepoint": "U+F20E1",
       "clay_glyph": "󲃡",
-      "glyph_label": "walking man / pedestrian",
+      "glyph_label": "crouched or seated man, one hand raised",
       "variants": [
         {
           "glyph_name": "G001",
@@ -40,7 +40,7 @@
       "glyph": "󲃢",
       "clay_pua_codepoint": null,
       "clay_glyph": null,
-      "glyph_label": "waisted two-lobed outline (bust or jar)",
+      "glyph_label": "human head and shoulders in profile",
       "variants": [
         {
           "glyph_name": "G002",
@@ -138,7 +138,7 @@
       "glyph": "󲃨",
       "clay_pua_codepoint": "U+F20E9",
       "clay_glyph": "󲃩",
-      "glyph_label": "toothed bar over forked legs",
+      "glyph_label": "crossed arms with open hands",
       "variants": [
         {
           "glyph_name": "G006",
@@ -383,7 +383,7 @@
       "glyph": "󲃹",
       "clay_pua_codepoint": null,
       "clay_glyph": null,
-      "glyph_label": "calf / horned animal head in frontal-profile view",
+      "glyph_label": "ox head in profile, with a stroke for a horn",
       "variants": [
         {
           "glyph_name": "G015",
@@ -670,7 +670,7 @@
       "glyph": "󲄌",
       "clay_pua_codepoint": null,
       "clay_glyph": null,
-      "glyph_label": "upright leafy twig / branch",
+      "glyph_label": "arched line with five short strokes along its upper side",
       "variants": [
         {
           "glyph_name": "G026",
@@ -768,7 +768,7 @@
       "glyph": "󲄒",
       "clay_pua_codepoint": null,
       "clay_glyph": null,
-      "glyph_label": "six-petaled rosette / flower",
+      "glyph_label": "plant with three branches",
       "variants": [
         {
           "glyph_name": "G030",
@@ -1132,7 +1132,7 @@
       "glyph": "󲄪",
       "clay_pua_codepoint": "U+F212B",
       "clay_glyph": "󲄫",
-      "glyph_label": "trowel",
+      "glyph_label": "Petschaft stamp seal",
       "variants": [
         {
           "glyph_name": "G044",
@@ -1188,7 +1188,7 @@
       "glyph": "󲄮",
       "clay_pua_codepoint": "U+F212F",
       "clay_glyph": "󲄯",
-      "glyph_label": "limb-like outline",
+      "glyph_label": "adze",
       "variants": [
         {
           "glyph_name": "G046",
@@ -1349,7 +1349,7 @@
       "glyph": "󲄹",
       "clay_pua_codepoint": "U+F213A",
       "clay_glyph": "󲄺",
-      "glyph_label": "stemmed cup",
+      "glyph_label": "footed spouted pot",
       "variants": [
         {
           "glyph_name": "G052",
@@ -1972,7 +1972,7 @@
       "glyph": "󲅢",
       "clay_pua_codepoint": "U+F2162",
       "clay_glyph": "󲅢",
-      "glyph_label": "arched dome outline",
+      "glyph_label": "rectangular block with a spike above its upper edge",
       "variants": [
         {
           "glyph_name": "G076.1",
@@ -2042,7 +2042,7 @@
       "glyph": "󲅦",
       "clay_pua_codepoint": null,
       "clay_glyph": null,
-      "glyph_label": "stemmed cross / dagger",
+      "glyph_label": "hand, in a few strokes",
       "variants": [
         {
           "glyph_name": "G079",
@@ -2063,7 +2063,7 @@
       "glyph": "󲅧",
       "clay_pua_codepoint": null,
       "clay_glyph": null,
-      "glyph_label": "diagonal zigzag / Z-stroke",
+      "glyph_label": "straight stroke with a curving line to its right",
       "variants": [
         {
           "glyph_name": "G080",
@@ -2147,7 +2147,7 @@
       "glyph": "󲅫",
       "clay_pua_codepoint": null,
       "clay_glyph": null,
-      "glyph_label": "stemmed chalice / T-cup",
+      "glyph_label": "animal head, perhaps a sheep's",
       "variants": [
         {
           "glyph_name": "G084",
@@ -2189,7 +2189,7 @@
       "glyph": "󲅭",
       "clay_pua_codepoint": null,
       "clay_glyph": null,
-      "glyph_label": "inverted-U / arched bag",
+      "glyph_label": "two uprights joined by a bar at the top, with short strokes on each side",
       "variants": [
         {
           "glyph_name": "G086",
@@ -2210,7 +2210,7 @@
       "glyph": "󲅮",
       "clay_pua_codepoint": null,
       "clay_glyph": null,
-      "glyph_label": "looped ribbon / R-scroll",
+      "glyph_label": "straight stroke with a curving line to its right",
       "variants": [
         {
           "glyph_name": "G087",

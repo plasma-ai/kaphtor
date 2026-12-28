@@ -12,7 +12,7 @@ reading: "teśśaʾ"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-25T19:50:00Z
-updated: 2026-12-25T19:50:00Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # TE-SA (025-019)
@@ -29,7 +29,7 @@ updated: 2026-12-25T19:50:00Z
 |---|---|
 | Headword | TE-SA |
 | CH sequence | `025-019` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_025\|CH_025]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_019\|CH_019]]) |
-| Sign-value basis | 025=te PROBABLE; 019=sa PROBABLE |
+| Sign-value basis | 025=te CANDIDATE; 019=sa PROBABLE |
 | Proposed reading | teśśaʾ |
 | Meaning | you lift up |
 | Root | n-ś-ʾ |

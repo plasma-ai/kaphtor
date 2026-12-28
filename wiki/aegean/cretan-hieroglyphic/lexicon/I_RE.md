@@ -12,7 +12,7 @@ reading: "ʾil"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-23T04:19:26Z
-updated: 2026-12-23T04:19:26Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # I*-RE (068-031)
@@ -60,6 +60,6 @@ updated: 2026-12-23T04:19:26Z
 
 ## Notes
 
-Knossos medallion CHIC_040, face b2 (CHIC 1996, 93): X i\*-re 4, the 4 in italics, as doubtful, below X mu\*-ta\* 2 on b1, under the heading sa-na\*-ta₂\* pa\*-di on face a. In CHIC's apparatus a pebble in the lower field accounts for the layout of b2.  ʾil 'ram': i\* writes the initial ʾi, as in i\*-ta₂\* ʾitt-, and re the l of the root, since the suffix -re follows a, o or u. DULAT (46) has ảl (III) "ram (of superior quality)", with the plural ỉlm in šql ṯrm w mrỉ ỉlm 'they slaughtered bulls and fat rams' (KTU 1.22 I 13) and Emar Akkadian e-lu /ʔēlu/; Hebrew has ʾayil, construct ʾêl (HALOT 40). Rams fit a medallion that lists counted entries under 'year', in the archive where the medallion CHIC_032 records du-ka-re 'male' and da\*-ka-ta₂\* 'ewe'. The cognates have a or ē in the singular (ảl, ʾayil, /ʔēlu/), against i here. Rival: yaʿil 'mountain goat', with the ʿ unwritten, Ugaritic yʕl (DULAT 933–934), Hebrew yāʿēl (HALOT 420), Amorite jaʿilum (Gelb 1980, 21); or ʾil 'god'.
+Knossos medallion CHIC_040, face b2 (CHIC 1996, 93): X i\*-re 4, the 4 in italics, as doubtful, below X mu\*-ta\* 2 on b1, under the heading sa-na\*-ta₂\* pa\*-di on face a. In CHIC's apparatus a pebble in the lower field accounts for the layout of b2.  ʾil 'ram': i\* writes the initial ʾi, as in i\*-ta₂\* ʾIttā, and re the l of the root, since the suffix -re follows a, o or u. DULAT (46) has ảl (III) "ram (of superior quality)", with the plural ỉlm in šql ṯrm w mrỉ ỉlm 'they slaughtered bulls and fat rams' (KTU 1.22 I 13) and Emar Akkadian e-lu /ʔēlu/; Hebrew has ʾayil, construct ʾêl (HALOT 40). Rams fit a medallion that lists counted entries under 'year', in the archive where the medallion CHIC_032 records du-ka-re 'male' and da\*-ka-ta₂\* 'ewe'. The cognates have a or ē in the singular (ảl, ʾayil, /ʔēlu/), against i here. Rival: yaʿil 'mountain goat', with the ʿ unwritten, Ugaritic yʕl (DULAT 933–934), Hebrew yāʿēl (HALOT 420), Amorite jaʿilum (Gelb 1980, 21); or ʾil 'god'.
 
 <!-- END kaphtor:record -->

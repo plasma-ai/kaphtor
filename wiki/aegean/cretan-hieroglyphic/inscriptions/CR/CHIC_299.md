@@ -9,7 +9,7 @@ site: "Crete (provenance uncertain)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-19T00:36:20Z
+updated: 2026-12-30T15:25:41Z
 ---
 
 # CHIC_299—Four-sided prism #299
@@ -44,12 +44,22 @@ updated: 2026-12-19T00:36:20Z
 |---|---|---|---|---|
 | alpha | `X 044-049` | unmarked | signs |  |
 | beta | `X 044-005` | unmarked | signs |  |
-| gamma | `X 036-092` | unmarked | signs |  |
+| gamma | `XX 036-092` | unmarked | signs |  |
 | delta | `038-010-031` | unmarked | signs |  |
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_036|CH_036]] (template / gate), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (lyre?), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (leg (curved stroke in Douros)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (Petschaft stamp seal), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_036|CH_036]] (template / gate), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (lyre?), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (leg (curved stroke in Douros)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | α: X 044-049 \| β: X 044-005 \| γ: XX 036-092 \| δ: 038-010-031 |
+| Words | MU\*-TA\*, MU\*-Ṯ, PE\*-RU\*, JA-WI\*-RE |
+| Gloss | man (mu\*-ta\*, mut) \| boy (mu\*-ṯ, muṯ) \| offspring (pe\*-ru\*, pirʾu) \| El gives life (ja-wi\*-re, Yawī-ʾil) |
+| Notes | Four recurring seal formulas and no separate name. Civitillo (2024) counts it as the only four-sided prism with four 'formulae' and nothing else, and takes the formulas as administrative terms whose meaning is still open. On γ 036 is set apart from 092 inside the one word (Ferrara, Weingarten and Cadogan 2016, 90). |
 
 ## Lexicon entries attested
 
@@ -62,6 +72,6 @@ updated: 2026-12-19T00:36:20Z
 
 ## Source
 
-CHIC (Olivier & Godart 1996)
+CHIC (Olivier & Godart 1996); Ferrara, Weingarten & Cadogan 2016
 
 <!-- END kaphtor:record -->

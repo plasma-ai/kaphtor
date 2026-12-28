@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-30T15:25:41Z
 ---
 
 # CHIC_157—Sealing #157
@@ -47,7 +47,17 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (Petschaft stamp seal), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | 044-049 |
+| Words | MU\*-TA\* |
+| Gloss | man (mu\*-ta\*, mut), with a cat's mask |
+| Notes | CHIC sets the figure before the word in braces, as possible decoration; Civitillo (2021) takes it for a cat's mask. It is left untranslated, as on CHIC_247 and CHIC_295. |
 
 ## Lexicon entries attested
 

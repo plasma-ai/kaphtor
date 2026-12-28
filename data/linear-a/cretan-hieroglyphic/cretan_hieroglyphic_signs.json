@@ -4,8 +4,8 @@
     {
       "id": "CH_001",
       "ch_number": "001",
-      "label": "walking man / pedestrian",
-      "pictographic_description": "walking man / pedestrian",
+      "label": "crouched or seated man, one hand raised",
+      "pictographic_description": "crouched or seated man, one hand raised",
       "douros_pua": "U+F20E0",
       "douros_glyph": "󲃠",
       "douros_g_series_variants": [
@@ -70,8 +70,8 @@
     {
       "id": "CH_002",
       "ch_number": "002",
-      "label": "waisted two-lobed outline (bust or jar)",
-      "pictographic_description": "waisted two-lobed outline (bust or jar)",
+      "label": "human head and shoulders in profile",
+      "pictographic_description": "human head and shoulders in profile",
       "douros_pua": "U+F20E2",
       "douros_glyph": "󲃢",
       "douros_g_series_variants": [
@@ -295,7 +295,7 @@
       "llm_visual_comparanda_opinion": [],
       "llm_phaistos_disc_visual_opinion": [],
       "source_blocked_fields": [],
-      "notes": "Dual-use counterpart of logogram *151 (merged into 003 in FMV 2021). Replaces an earlier misreading as a seated figure. Reads mu, of mutu 'man'."
+      "notes": "Dual-use counterpart of logogram *151 (merged into 003 in FMV 2021). Replaces an earlier misreading as a seated figure. Reads mu, of mut 'man'."
     },
     {
       "id": "CH_004",
@@ -477,8 +477,8 @@
     {
       "id": "CH_006",
       "ch_number": "006",
-      "label": "toothed bar over forked legs",
-      "pictographic_description": "toothed bar over forked legs; bold form crossed limbs",
+      "label": "crossed arms with open hands",
+      "pictographic_description": "two crossed arms with open hands, often joined at the base",
       "douros_pua": "U+F20E8",
       "douros_glyph": "󲃨",
       "douros_g_series_variants": [
@@ -1062,10 +1062,10 @@
           "target_sign": "AB61",
           "target_label": "AB61",
           "relationship_type": "direct_source_claim",
-          "source_label": "Ferrara, Montecchi & Valério 2022",
-          "source_locator": "Ferrara, Montecchi & Valério 2022 Appendix 1",
+          "source_label": "Soldani 2013",
+          "source_locator": "Soldani 2013, listed in Ferrara, Montecchi & Valério 2022, Appendix 1",
           "confidence": "HIGH",
-          "notes": "Published CH→Linear A palaeographic correspondence (FMV 2022 Appendix 1)."
+          "notes": "Ferrara, Montecchi and Valério's own comparison for CH 009 is AB 01 da (2022, Appendix 2)."
         }
       ],
       "scholarly_linear_b_comparanda": [
@@ -1798,8 +1798,8 @@
     {
       "id": "CH_015",
       "ch_number": "015",
-      "label": "calf / horned animal head in frontal-profile view",
-      "pictographic_description": "long-horned goat/agrimi head",
+      "label": "ox head in profile, with a stroke for a horn",
+      "pictographic_description": "ox head in profile, with a stroke for a horn",
       "douros_pua": "U+F20F9",
       "douros_glyph": "󲃹",
       "douros_g_series_variants": [
@@ -1859,7 +1859,7 @@
       "id": "CH_016",
       "ch_number": "016",
       "label": "long-horned goat / agrimi head in profile",
-      "pictographic_description": "bird in profile",
+      "pictographic_description": "long-horned goat / agrimi head in profile",
       "douros_pua": "U+F20FA",
       "douros_glyph": "󲃺",
       "douros_g_series_variants": [
@@ -3011,7 +3011,7 @@
           "pd_sign": "PD 35",
           "pd_name": "PLANE TREE (Table 7.1)",
           "la_sign": "AB04/te",
-          "basis": "Table 7.1 equation; PD 35 = te holds on the Disc, while CH 025 = te is REJECTED in CH (active CH te is CH 029)",
+          "basis": "Table 7.1 equation; PD 35 = te holds on the Disc, and CH 025 reads te, as CH 029 does",
           "confidence": "LOW-MEDIUM",
           "source": "Meissner & Salgarella 2024 Table 7.1",
           "note": "Younger in Meissner & Salgarella 2024, Table 7.1, 145"
@@ -3075,7 +3075,7 @@
           "source_label": "Younger in Meissner & Salgarella 2024, Table 7.1",
           "source_locator": "Meissner & Salgarella 2024, ch. 7 Table 7.1, p. 145 (in Civitillo, Ferrara & Meissner eds., CUP)",
           "confidence": "LOW_MEDIUM",
-          "notes": "Paired via AB04 te. PD 35 = te holds on the Disc, while CH 025 = te is REJECTED in CH (active CH te is CH 029)",
+          "notes": "Paired via AB04 te. PD 35 = te holds on the Disc, and CH 025 reads te, as CH 029 does",
           "source_access_status": "local",
           "visual_basis": [],
           "semantic_basis": [],
@@ -3097,8 +3097,8 @@
     {
       "id": "CH_026",
       "ch_number": "026",
-      "label": "upright leafy twig / branch",
-      "pictographic_description": "upright leafy twig / branch",
+      "label": "arched line with five short strokes along its upper side",
+      "pictographic_description": "arched line with five short strokes along its upper side",
       "douros_pua": "U+F210C",
       "douros_glyph": "󲄌",
       "douros_g_series_variants": [
@@ -3217,7 +3217,7 @@
           "pd_sign": "PD 19",
           "pd_name": "CARPENTRY PLANE (Table 7.1)",
           "la_sign": "AB01/da",
-          "basis": "Table 7.1 equation; PD 19 = da holds on the Disc, while CH 027 = da is REJECTED in CH (active CH da is CH 057)",
+          "basis": "Table 7.1 equation; PD 19 = da holds on the Disc, and CH 027 reads da, as CH 057 does",
           "confidence": "MEDIUM",
           "source": "Meissner & Salgarella 2024 Table 7.1",
           "note": "Younger in Meissner & Salgarella 2024, Table 7.1, 145"
@@ -3514,8 +3514,8 @@
     {
       "id": "CH_030",
       "ch_number": "030",
-      "label": "six-petaled rosette / flower",
-      "pictographic_description": "six-petaled rosette / flower",
+      "label": "plant with three branches",
+      "pictographic_description": "plant with three branches",
       "douros_pua": "U+F2112",
       "douros_glyph": "󲄒",
       "douros_g_series_variants": [
@@ -5361,8 +5361,8 @@
     {
       "id": "CH_044",
       "ch_number": "044",
-      "label": "trowel",
-      "pictographic_description": "trowel",
+      "label": "Petschaft stamp seal",
+      "pictographic_description": "Petschaft stamp seal",
       "douros_pua": "U+F212A",
       "douros_glyph": "󲄪",
       "douros_g_series_variants": [
@@ -5636,8 +5636,8 @@
     {
       "id": "CH_046",
       "ch_number": "046",
-      "label": "limb-like outline",
-      "pictographic_description": "hind leg of a hoofed animal, bent at the thigh and hock, on an upright stake (CHIC 1996 p. 405; Ferrara, Montecchi & Valério 2022, 84 n. 9; distinct from 060)",
+      "label": "adze",
+      "pictographic_description": "adze, its handle shaped as an animal's leg and hoof (Evans 1909, 189, no. 21; CHIC 1996 p. 405; distinct from 060)",
       "douros_pua": "U+F212E",
       "douros_glyph": "󲄮",
       "douros_g_series_variants": [
@@ -5826,7 +5826,7 @@
           "pd_sign": "PD 12",
           "pd_name": "SHIELD (Table 7.1)",
           "la_sign": "AB77/ka or AB78/qe (Table 7.1); CH 047 = ka (CANDIDATE)",
-          "basis": "Table 7.1 lists AB77/ka or AB78/qe (Owens: AB78/qe); CH 047 reads ka (CANDIDATE) in CH, while PD 12 reads qe on the Disc, with ka? as an alternate that would let PD 13 read pa?",
+          "basis": "Table 7.1 lists AB77/ka or AB78/qe (Owens: AB78/qe); CH 047 reads ka (CANDIDATE) in CH, while PD 12 reads qe on the Disc, with ka? as an alternate",
           "confidence": "LOW-MEDIUM",
           "source": "Meissner & Salgarella 2024 Table 7.1",
           "note": "Younger in Meissner & Salgarella 2024, Table 7.1, 145 (authors consider AB77/ka implausible)"
@@ -6021,8 +6021,8 @@
         {
           "pd_sign": "PD 10",
           "pd_name": "ARROW",
-          "la_sign": "AB59/ta",
-          "basis": "Arrow pictograph convergence: CH 049 = ta (SPECULATIVE) matches PD 10 ARROW = ta? (EXPLORATORY-OPEN)",
+          "la_sign": null,
+          "basis": "Both signs show an arrow. PD 10 takes no value from the likeness.",
           "confidence": "MEDIUM",
           "source": "di Mino sign bridge"
         }
@@ -6261,8 +6261,8 @@
     {
       "id": "CH_052",
       "ch_number": "052",
-      "label": "stemmed cup",
-      "pictographic_description": "stemmed cup with handle",
+      "label": "footed spouted pot",
+      "pictographic_description": "footed pot with neck, handle and spout",
       "douros_pua": "U+F2139",
       "douros_glyph": "󲄹",
       "douros_g_series_variants": [
@@ -8423,8 +8423,8 @@
     {
       "id": "CH_076",
       "ch_number": "076",
-      "label": "arched dome outline",
-      "pictographic_description": "arched dome outline",
+      "label": "rectangular block with a spike above its upper edge",
+      "pictographic_description": "rectangular block with a spike above its upper edge",
       "douros_pua": "U+F2162",
       "douros_glyph": "󲅢",
       "douros_g_series_variants": [
@@ -8658,8 +8658,8 @@
     {
       "id": "CH_079",
       "ch_number": "079",
-      "label": "stemmed cross / dagger",
-      "pictographic_description": "stemmed cross / dagger",
+      "label": "hand, in a few strokes",
+      "pictographic_description": "hand, in a few strokes",
       "douros_pua": "U+F2166",
       "douros_glyph": "󲅦",
       "douros_g_series_variants": [
@@ -8718,8 +8718,8 @@
     {
       "id": "CH_080",
       "ch_number": "080",
-      "label": "diagonal zigzag / Z-stroke",
-      "pictographic_description": "diagonal zigzag / Z-stroke",
+      "label": "straight stroke with a curving line to its right",
+      "pictographic_description": "straight stroke with a curving line to its right",
       "douros_pua": "U+F2167",
       "douros_glyph": "󲅧",
       "douros_g_series_variants": [
@@ -8967,8 +8967,8 @@
     {
       "id": "CH_084",
       "ch_number": "084",
-      "label": "stemmed chalice / T-cup",
-      "pictographic_description": "stemmed chalice / T-cup",
+      "label": "animal head, perhaps a sheep's",
+      "pictographic_description": "animal head, perhaps a sheep's",
       "douros_pua": "U+F216B",
       "douros_glyph": "󲅫",
       "douros_g_series_variants": [
@@ -9086,8 +9086,8 @@
     {
       "id": "CH_086",
       "ch_number": "086",
-      "label": "inverted-U / arched bag",
-      "pictographic_description": "inverted-U / arched bag",
+      "label": "two uprights joined by a bar at the top, with short strokes on each side",
+      "pictographic_description": "two uprights joined by a bar at the top, with short strokes on each side",
       "douros_pua": "U+F216D",
       "douros_glyph": "󲅭",
       "douros_g_series_variants": [
@@ -9147,8 +9147,8 @@
     {
       "id": "CH_087",
       "ch_number": "087",
-      "label": "looped ribbon / R-scroll",
-      "pictographic_description": "looped ribbon / R-scroll",
+      "label": "straight stroke with a curving line to its right",
+      "pictographic_description": "straight stroke with a curving line to its right",
       "douros_pua": "U+F216E",
       "douros_glyph": "󲅮",
       "douros_g_series_variants": [
@@ -9898,7 +9898,7 @@
       "llm_visual_comparanda_opinion": [],
       "llm_phaistos_disc_visual_opinion": [],
       "source_blocked_fields": [],
-      "notes": "Counted in whole numbers on Knossos tablet #068 r.A (*151 5 beside 10 wine, 1 double-axe, 15 wheat, and 8 olives), functioning as the personnel/head-count logogram (domain of Linear A/B VIR). Replaces a stale horned-quadruped description; CH 003 reads mu, of mutu 'man'."
+      "notes": "Counted in whole numbers on Knossos tablet #068 r.A (*151 5 beside 10 wine, 1 double-axe, 15 wheat, and 8 olives), functioning as the personnel/head-count logogram (domain of Linear A/B VIR). Replaces a stale horned-quadruped description; CH 003 reads mu, of mut 'man'."
     },
     {
       "id": "CH_152",

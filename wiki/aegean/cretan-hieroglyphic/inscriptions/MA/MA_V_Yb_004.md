@@ -9,7 +9,7 @@ site: "Malia, Town (Building Π, Court 25)"
 period: "Protopalatial (MM IIA–IIB, Sector Pi Espace 25)"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-17T16:29:53Z
+updated: 2026-12-28T22:03:11Z
 ---
 
 # MA_V_Yb_004—MA/V Yb 04
@@ -63,6 +63,6 @@ updated: 2026-12-17T16:29:53Z
 
 ## Source
 
-Pomadère 2009, BCH 133, p. 636 Fig. 5; Knappett et al. 2017, BCH 141.2, p. 487 n. 4 (full epigraphic edition forthcoming in BCH)
+Pomadère 2009, BCH 133, p. 636 Fig. 5; Knappett, Pomadère et al. 2017, BCH 141.2, p. 487 & n. 4 (full epigraphic edition forthcoming in BCH); Del Freo 2017, 6; Del Freo 2024, 90
 
 <!-- END kaphtor:record -->

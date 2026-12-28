@@ -9,7 +9,7 @@ site: "Sitia"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-30T15:25:41Z
 ---
 
 # CHIC_310—Four-sided prism #310
@@ -49,7 +49,7 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]] (twin peaks / mountain), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar), [[wiki/aegean/cretan-hieroglyphic/signs/CH_017|CH_017]] (pig's head), [[wiki/aegean/cretan-hieroglyphic/signs/CH_050|CH_050]] (upright arrow / spear), [[wiki/aegean/cretan-hieroglyphic/signs/CH_046|CH_046]] (limb-like outline), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]] (twin peaks / mountain), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar), [[wiki/aegean/cretan-hieroglyphic/signs/CH_017|CH_017]] (pig's head), [[wiki/aegean/cretan-hieroglyphic/signs/CH_050|CH_050]] (upright arrow / spear), [[wiki/aegean/cretan-hieroglyphic/signs/CH_046|CH_046]] (adze), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (Petschaft stamp seal), [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle).
 
 ## Tiered reading / translation
 
@@ -57,8 +57,8 @@ updated: 2026-12-07T22:45:49Z
 |---|---|
 | Tier | Tier 2 (CANDIDATE) |
 | Focus sequence | alpha: 057-034-056 \| beta: 017-050 &gt;&lt; \| gamma: 046-044 \| delta: 042-038 &gt;&lt; |
-| Words | DA\*-SU-DU, ḪU\*-TI\*, A-JA |
-| Gloss | he of the field (da\*-su-du, ḏā-ŝadû) ‖ Ḫudi (ḫu\*-ti\*, PN), MAN (001) ‖ na\*-mu\* ‖ 'the Living One' (a-ja;Goddess epithet / divine title, cf. Linear A SY Za 2 & PE Zc 4 A-JA) |
+| Words | DA\*-SU-DU, ḪU\*-TI\*, NA\*-MU\*, A-JA |
+| Gloss | he of the field (da\*-su-du, ḏā-ŝadû) ‖ Ḫudi (ḫu\*-ti\*, PN), MAN (001) ‖ grace, well-being (na\*-mu\*, naʿmu) ‖ the Living One (a-ja, ḥayyā), title of the Goddess |
 | Notes | Siteia 4-sided prism: delta 042-038 &gt;&lt; paired with alpha 057-034-056 and gamma 046-044. Beta 017-050 &gt;&lt; is ḫu\*-ti\*, the name Ḫudi 'joy' (Ebla hu-ti, Pagan 1998), with the crouched man 001 beside it, in braces in CHIC, as the logogram MAN. |
 
 ## Lexicon entries attested

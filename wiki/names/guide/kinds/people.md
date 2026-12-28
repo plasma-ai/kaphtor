@@ -5,7 +5,7 @@ desc: "The personal names, across every layer."
 tags: ["names", "kind"]
 kind: "ledger"
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-18T17:42:18Z
+updated: 2026-12-29T14:25:47Z
 ---
 
 # People
@@ -21,7 +21,7 @@ updated: 2026-12-18T17:42:18Z
 | [[wiki/names/semitic/names/AU_RE_TE\|AU-RE-TE]] | ʾawrēt | luminous one (feminine) | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/A_DA_KI_SI_KA\|A-DA-KI-SI-KA]] | Ḫadki-šiqā | Ḫadki gives drink (personal name; Ḫadki, a Mari-area name of Adad, + šiqā 'who gives drink') | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/A_DA_RO\|A-DA-RO]] | ʾAddar | Addar, 'Mighty' (personal name) | [[wiki/names/semitic/_index\|Semitic]] | 1 |
-| [[wiki/names/semitic/names/A_DA_star21F_RI\|A-DA-\*21F-RI]] | ha-dāhari | the Charioteer (PN, √d-h-r 'dash, gallop'; \*21F = ha) | [[wiki/names/semitic/_index\|Semitic]] | 1 |
+| [[wiki/names/semitic/names/A_DA_star21F_RI\|A-DA-\*21F-RI]] | ʾAdda-ḫāri | personal name on the storm god Adda | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/A_DE\|A-DE]] | ʾAddē | Father (hypocoristic personal name, ʾAdday) | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/A_DU_KU_MI_NA\|A-DU-KU-MI-NA]] | ʾAddu-kummina | the one of Addu's cella (cult title as a roster name) | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/A_DU_NI_TA_NA\|A-DU-NI-TA-NA]] | ʾAddu-nittāna | given by Addu (compound theophoric PN) | [[wiki/names/semitic/_index\|Semitic]] | 1 |
@@ -87,7 +87,7 @@ updated: 2026-12-18T17:42:18Z
 | [[wiki/names/semitic/names/DI_RE_DI_NA\|DI-RE-DI-NA]] | ʾaddīr-dīnā | mighty is the verdict (compound sentence name) | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/DI_star306\|DI-\*306]] | Diʿa | Diʿa 'Knowledge' (personal name) | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/DU_DA_MA\|DU-DA-MA]] | Dūdāma | Beloved (personal name, √d-w-d + -ma) | [[wiki/names/semitic/_index\|Semitic]] | 1 |
-| [[wiki/names/semitic/names/DU_JA\|DU-JA]] | Ḏū-Ya | personal name, 'He of Ya' | [[wiki/names/semitic/_index\|Semitic]] | 1 |
+| [[wiki/names/semitic/names/DU_JA\|DU-JA]] | Ḏūya | personal name, 'He of (a god)', the god left unnamed | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/DU_MA_I_NA\|DU-MA-I-NA]] | ḏū-maʿīna | He of the Spring (personal name; ḏū 'he of' + maʿīn 'spring, flowing water') | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/DU_ME_DI\|DU-ME-DI]] | Dūmatī | Dūmatī (personal name—'the Enduring One', √dwm hypocoristic) | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/DU_NE_MI\|DU-NE-MI]] | ḏū-naʿmi | He of Grace (personal name; ḏū 'he of' + naʿm 'grace, pleasantness') | [[wiki/names/semitic/_index\|Semitic]] | 1 |
@@ -147,6 +147,7 @@ updated: 2026-12-18T17:42:18Z
 | [[wiki/names/semitic/names/KU_DA\|KU-DA]] | Gūda | Gūda 'luck' (personal name), Amorite Guʾuda | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/hurrian/names/KU_KU_DA_RA\|KU-KU-DA-RA]] | Kukkadal | Kukkadal (Hurrian personal name), kukk- + adal 'strong' | [[wiki/names/hurrian/_index\|Hurrian]] | 1 |
 | [[wiki/names/semitic/names/KU_MA_JU\|KU-MA-JU]] | Qumalu | Qumalu 'Louse' (personal name) | [[wiki/names/semitic/_index\|Semitic]] | 1 |
+| [[wiki/names/semitic/names/KU_NI_TE\|KU-NI-TE]] | Kunnīt | personal name, 'Honored' | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/KU_PA3_NU\|KU-PA₃-NU]] | Kubānu | devotee of Kubaba (Kubaba + -ān-), personal name or title | [[wiki/names/semitic/_index\|Semitic]] | 7 |
 | [[wiki/names/semitic/names/KU_PA_JA\|KU-PA-JA]] | Kubbaya | personal name, hypocoristic of Kubaba in -aya, cf. Amorite Kubbiya | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/hurrian/names/KU_PA_ZU\|KU-PA-ZU]] | Kapizzi | Kapizzi (Hurrian personal name), 'kapizzi-jewel' | [[wiki/names/hurrian/_index\|Hurrian]] | 1 |
@@ -187,7 +188,7 @@ updated: 2026-12-18T17:42:18Z
 | [[wiki/names/unread/names/PI_MI_TI_TA_RA2\|PI-MI-TI-TA-RA₂]] |  |  | [[wiki/names/unread/_index\|Unread]] | 2 |
 | [[wiki/names/semitic/names/PI_RU_E_JU\|PI-RU-E-JU]] | Pirʾu-ʾēlu | personal name, 'Offspring of El' | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/PI_SA\|PI-SA]] | Pīsa | personal name, '(a bird)', Akk. būṣu | [[wiki/names/semitic/_index\|Semitic]] | 2 |
-| [[wiki/names/semitic/names/PI_TA_JA\|PI-TA-JA]] | Bittaya | personal name, 'daughter of Ya' | [[wiki/names/semitic/_index\|Semitic]] | 1 |
+| [[wiki/names/semitic/names/PI_TA_JA\|PI-TA-JA]] | Bittaya | personal name, 'Daughter', with the ending -ya | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/PI_TE_RI\|PI-TE-RI]] | piṭrī | Piṭrī, personal name, 'my release' | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/hurrian/names/QA_KI_SE_NU_TI\|QA-KI-SE-NU-TI]] | Kakki-šenuti | personal name, Hurrian type in -šenni 'brother' | [[wiki/names/hurrian/_index\|Hurrian]] | 1 |
 | [[wiki/names/semitic/names/QA_MI_star47_NA_RA\|QA-MI-\*47-NA-RA]] | Qāmī-šū-nāra | personal name, 'who stands: He is fire' | [[wiki/names/semitic/_index\|Semitic]] | 1 |

@@ -9,7 +9,7 @@ site: "Palaikastro"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-19T00:36:20Z
+updated: 2026-12-28T22:03:11Z
 ---
 
 # CHIC_248—Three-sided prism #248
@@ -48,6 +48,16 @@ updated: 2026-12-19T00:36:20Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (leg (curved stroke in Douros)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]] (twin peaks / mountain), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | α: 038-010-031 \| β: 057-034-056 |
+| Words | JA-WI\*-RE, DA\*-SU-DU |
+| Gloss | El gives life (ja-wi\*-re, Yawī-ʾil) \| he of the field (da\*-su-du, ḏā-ŝadû) |
+| Notes | Two recurring seal formulas and no separate name (Civitillo 2024). The third face has a geometric design. |
 
 ## Lexicon entries attested
 

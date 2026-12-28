@@ -9,7 +9,7 @@ site: "Malia (Palace)"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-17T16:29:53Z
+updated: 2026-12-29T14:25:42Z
 ---
 
 # CHIC_327—Chamaizi vase #327
@@ -46,7 +46,17 @@ updated: 2026-12-17T16:29:53Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_041|CH_041]] (fringed rectangular frame with diagonal (textile/banner)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_006|CH_006]] (toothed bar over forked legs), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_041|CH_041]] (fringed rectangular frame with diagonal (textile/banner)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_006|CH_006]] (crossed arms with open hands), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | a: 049-041-006-057 |
+| Words | TA\*-NU\*-QA\*-TE |
+| Gloss | lament, cry (ta\*-nu\*-qa\*-\[te\], tanūqāt) |
+| Notes | A hole in the vase has left only the ends of a few strokes of the last sign, which CHIC prints as 057 in italics, as doubtful. The word is read from CHIC_316, where it ends in te. |
 
 ## Lexicon entries attested
 
@@ -56,7 +66,7 @@ updated: 2026-12-17T16:29:53Z
 
 ## Significance
 
-Near-duplicate of #316 with final sign 057 instead of 025. Demonstrates formulaic usage on votive vessels.
+The same three signs as #316, with a fourth that is doubtful.
 
 ## Apparatus
 

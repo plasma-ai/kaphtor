@@ -133,16 +133,11 @@ def phaistos(folder: Path) -> dict[str, str]:
 
     rows = [[name, _value(meta[key])] for name, key in DISC_FIELDS if meta.get(key) not in (None, "", [], {})]
     body = ["## Record", ""] + table(["Field", "Value"], rows) + [""]
-    body += ["## Groups", "", ("The partial readings are EXPLORATORY: below the decipherment's confidence tiers, read "
-                               "through the Phaistos and Linear A sign correspondences given, with their sources, on "
-                               "each sign page."), ""]
-    body += table(["Group", "Signs", "Oblique stroke", "Partial reading", "Coverage", "Confidence"], [
+    body += ["## Groups", "", "The groups are given by sign number and carry no readings.", ""]
+    body += table(["Group", "Signs", "Oblique stroke"], [
         [esc(g["group"]), " ".join(_sign_link(n, names) for n in g.get("signs") or []),
-         "yes" if g.get("has_oblique_stroke") else "",
-         esc((g.get("proposed_readings") or {}).get("partial_transliteration") or ""),
-         f"{(g.get('proposed_readings') or {}).get('coverage_pct', 0)}%",
-         esc((g.get("proposed_readings") or {}).get("confidence") or "")] for g in groups]) + [""]
-    fields = {"title": "Phaistos Disc", "desc": f"The Phaistos Disc: {len(groups)} sign groups, readings EXPLORATORY.",
+         "yes" if g.get("has_oblique_stroke") else ""] for g in groups]) + [""]
+    fields = {"title": "Phaistos Disc", "desc": f"The Phaistos Disc: {len(groups)} sign groups, by sign number.",
               "tags": ["aegean", "phaistos-disc"], "kind": "phaistos_disc"}
     out.append(_page("wiki/aegean/phaistos_disc/disc", fields, body))
 
@@ -1247,7 +1242,7 @@ def cretan_hieroglyphic(folder: Path) -> dict[str, str]:
             f"{CH}/sign_index",
             {
                 "title": "Cretan Hieroglyphic signary index",
-                "desc": f"All {len(signs)} Cretan Hieroglyphic signs with CHIC p. 17 labels, exact G-series PUA codepoints, corpus frequencies, and Linear A correspondences.",
+                "desc": f"All {len(signs)} Cretan Hieroglyphic signs numbered as in CHIC p. 17, each with its picture described, exact G-series PUA codepoints, corpus frequencies, and Linear A correspondences.",
                 "tags": ["aegean", "cretan-hieroglyphic", "index"],
                 "kind": "cretan_hieroglyphic_index",
             },
@@ -1382,7 +1377,7 @@ def descs(folder: Path) -> dict[str, str]:
     ch_tr = (_read(ch_dir, "cretan_hieroglyphic_translations.json") or {}).get("translations") or {}
     if ch_signs:
         out[CH] = (
-            f"The Cretan Hieroglyphic reference layer: {len(ch_signs)} sign pages with CHIC p. 17 labels and exact "
+            f"The Cretan Hieroglyphic reference layer: {len(ch_signs)} sign pages numbered as in CHIC p. 17, with exact "
             f"G-series PUA mappings, {len(ch_inscr)} CHIC and post-CHIC inscriptions, {len(ch_lex)} lexicon entries, "
             f"{len(ch_tr)} tiered translations, and cross-linked indexes."
         )

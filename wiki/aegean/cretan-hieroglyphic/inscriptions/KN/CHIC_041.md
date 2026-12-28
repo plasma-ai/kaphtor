@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-30T15:35:39Z
 ---
 
 # CHIC_041—Medallion #041
@@ -47,7 +47,23 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_069|CH_069]] (doubled zigzag band), [[wiki/aegean/cretan-hieroglyphic/signs/CH_047|CH_047]] (ring / circular loop with handle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_041|CH_041]] (fringed rectangular frame with diagonal (textile/banner)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_085|CH_085]] (A-frame / pointed tent), [[wiki/aegean/cretan-hieroglyphic/signs/CH_011|CH_011]] (frontal horned head), [[wiki/aegean/cretan-hieroglyphic/signs/CH_001|CH_001]] (walking man / pedestrian).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_069|CH_069]] (doubled zigzag band), [[wiki/aegean/cretan-hieroglyphic/signs/CH_047|CH_047]] (ring / circular loop with handle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_041|CH_041]] (fringed rectangular frame with diagonal (textile/banner)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_085|CH_085]] (A-frame / pointed tent), [[wiki/aegean/cretan-hieroglyphic/signs/CH_011|CH_011]] (frontal horned head), [[wiki/aegean/cretan-hieroglyphic/signs/CH_001|CH_001]] (crouched or seated man, one hand raised).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | a: X 069-047-041-• 12 \| b: X 085-011-•-001 32 |
+| Words | KE\*-KA-NU\*-• 12, WA\*-SI\* 32 |
+| Gloss | ke\*-ka-nu\*-• 12 ‖ departing (wa\*-si\*, wāṣiʾ) men (001), 32 |
+| Notes | Knossos medallion (HM 1285; CHIC 1996, 92–93). Face b counts 32 men after wa\*-si\*, as Pylos An 1 counts rowers going to Pleuron by MAN and a number. The figure is worn, and a stroke at the broken edge may belong to the horned head 011 or to a lost sign. The group on face a lacks its last sign and stays unread. |
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/WA_SI\|WA\*-SI\*]] | `085-011` | Tier 1 (SPECULATIVE) | going out, departing |
 
 ## Source
 

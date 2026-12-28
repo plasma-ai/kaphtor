@@ -1,18 +1,18 @@
 ---
 name: wiki/linear-a/words/J/JA_HA
 title: "JA-HA"
-desc: "Yāh(a): Yāh, divine name; deity receiving offerings alongside Baʿal on HT28b. Lexicon, SPECULATIVE (tier 1)."
+desc: "Iaḥ: Iah, the Egyptian moon god, receiving goods beside Baʿal on HT28b. Lexicon, SPECULATIVE (tier 1)."
 tags: ["linear-a", "word", "tier-1", "ritual", "theonym"]
 kind: "word"
 form: "JA-HA"
 datasets: ["lexicon"]
 tier: 1
 confidence: "SPECULATIVE"
-confidence_score: 0.4
-reading: "Yāh(a)"
+confidence_score: 0.25
+reading: "Iaḥ"
 attestations: ["HT28a", "HT28b"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-30T20:00:32Z
 ---
 
 # JA-HA
@@ -27,33 +27,30 @@ updated: 2026-10-24T16:17:50Z
 
 ## Lexicon
 
-**SPECULATIVE**, tier 1 of 4, score 0.40
+**SPECULATIVE**, tier 1 of 4, score 0.25
 
 | Field | Value |
 |---|---|
-| Reading | Yāh(a) |
-| Meaning | Yāh, divine name; deity receiving offerings alongside Baʿal on HT28b |
-| Root | y-h-w |
-| Proto-Semitic | \*yah- (#3790) |
-| Language layer | Semitic |
+| Reading | Iaḥ |
+| Meaning | Iah, the Egyptian moon god, receiving goods beside Baʿal on HT28b |
+| Root | jꜥḥ |
+| Language layer | Middle Egyptian |
 | Tags | ritual, theonym |
 | Semantic field | divine |
 
 ### Note
 
-Written JA-\*21F, with \*21F = HA (h, ḥ, ḫ). HT 28b: the recipient of VIN 6, between PU-RA₂ (Baʿal, NI 6) and WI-DI-NA (OLE+DI 3, VIN 3¼), as in the Ugaritic offering lists (KTU 1.39, 1.41). HT 28a: heads its own commodity list after A-SI-JA-KA. Yāh, the short form of the divine name (HALOT 393), the element a woman's name carries in PI-TA-JA Bittaya 'daughter of Ya' (HT 6a) and a man's in DU-JA Ḏū-Ya 'He of Ya' (HT 7a). Rivals: the Egyptian moon god Iah, jꜥḥ (Ilin-Tomich 2025); the Amorite verbal names Yahwiy-ʾIl, Yahwiy-Haddu (Gelb 1980, nos. 2871, 3593). DULAT 980 keeps Ugaritic yw apart from Hebrew yh. Weak point: Hebrew yh outside the Bible stands on jar handles from Jericho and Samaria and the Lachish altar (HALOT 393). Two attestations. See PI-TA-JA and DU-JA.
+Written JA-\*21F, with \*21F = HA (h, ḥ, ḫ). HT 28b: the recipient of VIN 6, between PU-RA₂ (Baʿal, NI 6) and WI-DI-NA (OLE+DI 3, VIN 3¼). HT 28a: heads the list after A-SI-JA-KA, before the queen's establishment, and is the only named recipient of OLE+TU, purified oil, at Haghia Triada. In an 18th Dynasty text a man is 'pure of hands' when he makes offerings to Iah-Thoth (Urk. IV 546.17–547.2; García Fernández 2024, 21). JA writes ja, as New Kingdom cuneiform spells the Egyptian word for moon (Peust 1999, 103), and \*21F the final ḥ, as a cuneiform Ḫ-sign writes the ḥ of Egyptian mḥy.t 'north wind' (Peust 1999, 224); ʿ goes unwritten. Iah is common in names of the Middle Kingdom and the Second Intermediate Period (Ilin-Tomich 2025). His cult is on record in Egypt and Nubia, and people named after him also in Sinai. Rival: a person called Iah, as HT 28 also lists persons. Women and men had the god's bare name: Queen Iah of the 11th Dynasty, 'king's mother' of Mentuhotep II and priestess of Hathor (García Fernández 2024, 15–16), and a man on a stela of Amenemhat III at Serabit el-Khadim (Ilin-Tomich 2025). Two attestations.
 
 ### Cognates
 
 | Language | Comparison |
 |---|---|
-| Hebrew | יָהּ Yāh (Ex 15:2 ʿozzī wə-zimrāt Yāh; Ps 68:5 bə-Yāh šemō; Ex 17:16 kēs Yāh) |
-| Ugaritic | yw, a name of the god Yam: šm bny yw 'the name of my son is yw' (KTU 1.1 IV 14; DULAT 980) |
-| Egyptian | tꜣ šꜣsw yhwꜣ 'land of the Shasu of YHW' (Soleb, Amenhotep III c. 1390 BCE; Amarah West, Ramesses II) |
+| Egyptian | Jꜥḥ 'Iah', the moon god (Wb 1, 42.8); Jꜥḥ 'Iah', queen of the 11th Dynasty, mother of Mentuhotep II (García Fernández 2024, 15–16); jꜥḥ-ms 'Ahmose', sꜣ-jꜥḥ 'son of Iah', sꜣt-jꜥḥ 'daughter of Iah' (Ilin-Tomich 2025) |
 
 ### Source
 
-di Mino; HALOT; Gelb 1980; DULAT; Ilin-Tomich 2025
+di Mino; Wb; Peust 1999; Ilin-Tomich 2025; García Fernández 2024
 
 ## Attestations
 
@@ -66,6 +63,6 @@ di Mino; HALOT; Gelb 1980; DULAT; Ilin-Tomich 2025
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT28b\|HT28b]] | Yāh(a) | Yāh (divine name, deity receiving offerings) |  |
+| [[wiki/linear-a/inscriptions/HT/HT/HT28b\|HT28b]] | Iaḥ | Iah (the Egyptian moon god) |  |
 
 <!-- END kaphtor:record -->

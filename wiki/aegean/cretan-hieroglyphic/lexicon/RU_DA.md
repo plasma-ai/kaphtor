@@ -12,7 +12,7 @@ reading: "Ruda"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-23T18:14:06Z
-updated: 2026-12-23T18:14:06Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # RU*-DA* (092-057)
@@ -34,7 +34,7 @@ updated: 2026-12-23T18:14:06Z
 | Meaning | Ruda (personal name) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.2) |
 | Semantic field | personal_name |
-| Language layer / family | Aegean / Unassigned |
+| Language layer / family | Aegean / unknown |
 
 ## Cognates & primary sources
 

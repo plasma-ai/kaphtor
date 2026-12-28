@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/J
 desc: "Words whose first sign begins with J."
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-23T18:14:11Z
+updated: 2026-12-29T14:25:50Z
 ---
 
 # wiki/linear-a/words/J
@@ -21,7 +21,7 @@ updated: 2026-12-23T18:14:11Z
 
 [[wiki/linear-a/words/J/JA_DU_RA_TI|JA_DU_RA_TI]]: Yadurati: personal name, an Amorite-type yaqtul name with feminine -at. Lexicon, CANDIDATE (tier 2).
 
-[[wiki/linear-a/words/J/JA_HA|JA_HA]]: Yāh(a): Yāh, divine name; deity receiving offerings alongside Baʿal on HT28b. Lexicon, SPECULATIVE (tier 1).
+[[wiki/linear-a/words/J/JA_HA|JA_HA]]: Iaḥ: Iah, the Egyptian moon god, receiving goods beside Baʿal on HT28b. Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/J/JA_I_NWA_RO|JA_I_NWA_RO]]: yā ʾanwaru: O Radiant One (vocative + elative of √n-w-r 'light'), divine epithet. Lexicon, SPECULATIVE (tier 1).
 
@@ -113,7 +113,7 @@ updated: 2026-12-23T18:14:11Z
 
 [[wiki/linear-a/words/J/JA_plus_RU|JA_plus_RU]]: Unread sign (ligature, unread); 1 occurrence(s).
 
-[[wiki/linear-a/words/J/JA_star21F|JA_star21F]]: Yāh(a): Yāh, divine name; deity receiving offerings alongside Baʿal on HT28b. Onomasticon theonym; lexicon entry JA-HA.
+[[wiki/linear-a/words/J/JA_star21F|JA_star21F]]: Iaḥ: Iah, the Egyptian moon god, receiving goods beside Baʿal on HT28b. Onomasticon theonym; lexicon entry JA-HA.
 
 [[wiki/linear-a/words/J/JA_star304|JA_star304]]: Unread (unread): no role; 1 occurrence(s).
 

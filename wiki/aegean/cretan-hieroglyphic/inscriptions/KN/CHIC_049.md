@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-16T17:26:12Z
+updated: 2026-12-30T15:25:41Z
 ---
 
 # CHIC_049—Four-sided bar #049
@@ -49,7 +49,7 @@ updated: 2026-12-16T17:26:12Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_046|CH_046]] (limb-like outline), [[wiki/aegean/cretan-hieroglyphic/signs/CH_063|CH_063]] (vertical shaft with central bulge), [[wiki/aegean/cretan-hieroglyphic/signs/CH_028|CH_028]] (three-pronged plant / branch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_023|CH_023]] (3-leaved flowering sprig on a sinuous stem), [[wiki/aegean/cretan-hieroglyphic/signs/CH_027|CH_027]] (angled leafy spray / plant branch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]] (twin peaks / mountain), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar), [[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_040|CH_040]] (ship), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt), [[wiki/aegean/cretan-hieroglyphic/signs/CH_004|CH_004]] (standing robed human figure), [[wiki/aegean/cretan-hieroglyphic/signs/CH_088|CH_088]] (curved horn / ladle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_003|CH_003]] (profile human head (VIR = \*151)).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_046|CH_046]] (adze), [[wiki/aegean/cretan-hieroglyphic/signs/CH_063|CH_063]] (vertical shaft with central bulge), [[wiki/aegean/cretan-hieroglyphic/signs/CH_028|CH_028]] (three-pronged plant / branch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (Petschaft stamp seal), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_023|CH_023]] (3-leaved flowering sprig on a sinuous stem), [[wiki/aegean/cretan-hieroglyphic/signs/CH_027|CH_027]] (angled leafy spray / plant branch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]] (twin peaks / mountain), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar), [[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_040|CH_040]] (ship), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt), [[wiki/aegean/cretan-hieroglyphic/signs/CH_004|CH_004]] (standing robed human figure), [[wiki/aegean/cretan-hieroglyphic/signs/CH_088|CH_088]] (curved horn / ladle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_003|CH_003]] (profile human head (VIR = \*151)).
 
 ## Tiered reading / translation
 
@@ -58,7 +58,7 @@ updated: 2026-12-16T17:26:12Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: X 046-063\[ \| beta: X 057-023 20 \| gamma: X 034-056 6400 \| X 019-040-061 1300\[ |
 | Words | NA\*-ME\*\[, MU\*-TA\* 40, DA\*-RI\* 20, MU\*-TA\* 300, SU-DU 6400, SA-MI\*-TA₂\* 1300\[, U\*-MI\* 550\[, JU\*-MU\* 160 |
-| Gloss | Knossos bulk land/estate bar: na\*-me\* \[ \] \| u\*-•-ta\* 200\[ \] \| men (mu\*-ta\*, mutu) 40 ‖ seed-grain (da\*-ri\*, darʿi) 20 \| men 300 \| da\*-\[ \] 550 ‖ open field, cultivated land (su-du, ŝadū) 6,400 \| fine flour / groats (sa-mi\*-ta₂\*, samīd-) 1,300\[ ‖ mothers (u\*-mi\*, ʾumm-), WOMAN (004) 550\[ \] \| days (ju\*-mu\*, yumu) \[ \]160 |
+| Gloss | Knossos bulk land/estate bar: na\*-me\* \[ \] \| u\*-•-ta\* 200\[ \] \| men (mu\*-ta\*, mut) 40 ‖ seed-grain (da\*-ri\*, darʿi) 20 \| men 300 \| da\*-\[ \] 550 ‖ open field, cultivated land (su-du, ŝadū) 6,400 \| fine flour / groats (sa-mi\*-ta₂\*, samīd-) 1,300\[ ‖ mothers (u\*-mi\*, ʾumm-), WOMAN (004) 550\[ \] \| days (ju\*-mu\*, yumu) \[ \]160 |
 | Notes | Knossos four-sided bar (CHIC 1996, 101); 046 and 028 on face a and 023 on face b are cut over erasures, and CHIC prints 046 and the 049 of u\*-•-ta\* in italics, as doubtful. Without da\*, su-du 6,400 recurs in the seal formula da\*-su-du. |
 
 ## Lexicon entries attested

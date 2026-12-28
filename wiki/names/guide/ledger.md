@@ -5,7 +5,7 @@ desc: "Every name in one table: reading, layer, kind, root, standing and documen
 tags: ["names", "ledger"]
 kind: "ledger"
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-18T17:42:18Z
+updated: 2026-12-30T14:52:38Z
 ---
 
 # Ledger
@@ -21,7 +21,7 @@ updated: 2026-12-18T17:42:18Z
 | [[wiki/names/semitic/names/AU_RE_TE\|AU-RE-TE]] | ʾawrēt: luminous one (feminine) | Semitic personal name | [[wiki/names/semitic/roots/alef-w-r\|ʾ-w-r]] | CANDIDATE | 1 |
 | [[wiki/names/semitic/names/A_DA_KI_SI_KA\|A-DA-KI-SI-KA]] | Ḫadki-šiqā: Ḫadki gives drink (personal name; Ḫadki, a Mari-area name of Adad, + šiqā 'who gives drink') | Semitic personal name | [[wiki/names/semitic/roots/kh-d-k\|ḫ-d-k]] + [[wiki/names/semitic/roots/sh-q-y\|š-q-y]] | SPECULATIVE | 1 |
 | [[wiki/names/semitic/names/A_DA_RO\|A-DA-RO]] | ʾAddar: Addar, 'Mighty' (personal name) | Semitic personal name | [[wiki/names/semitic/roots/alef-d-r\|ʾ-d-r]] | SPECULATIVE | 1 |
-| [[wiki/names/semitic/names/A_DA_star21F_RI\|A-DA-\*21F-RI]] | ha-dāhari: the Charioteer (PN, √d-h-r 'dash, gallop'; \*21F = ha) | Semitic personal name | [[wiki/names/semitic/roots/d-h-r\|d-h-r]] | CANDIDATE | 1 |
+| [[wiki/names/semitic/names/A_DA_star21F_RI\|A-DA-\*21F-RI]] | ʾAdda-ḫāri: personal name on the storm god Adda | Semitic personal name | [[wiki/names/semitic/roots/alef-d-d\|ʾ-d-d]] | SPECULATIVE | 1 |
 | [[wiki/names/semitic/names/A_DE\|A-DE]] | ʾAddē: Father (hypocoristic personal name, ʾAdday) | Semitic personal name | [[wiki/names/semitic/roots/alef-d\|ʾ-d]] | SPECULATIVE | 1 |
 | [[wiki/names/semitic/names/A_DI_KI_TE_TE\|A-DI-KI-TE-TE]] | ʾa-Diqqitet: O Diktaean (f.), the feminine nisbe of Dikte | Semitic divine name | [[wiki/names/semitic/roots/d-q-q\|d-q-q]] | PROBABLE | 1 |
 | [[wiki/names/semitic/names/A_DU\|A-DU]] | ʾAddu: Addu (Haddu), the storm god, as recipient of a contribution | Semitic divine name | [[wiki/names/semitic/roots/alef-d-d\|ʾ-d-d]] | CANDIDATE | 2 |
@@ -111,7 +111,7 @@ updated: 2026-12-18T17:42:18Z
 | [[wiki/names/semitic/names/DI_RE_DI_NA\|DI-RE-DI-NA]] | ʾaddīr-dīnā: mighty is the verdict (compound sentence name) | Semitic personal name | [[wiki/names/semitic/roots/alef-d-r\|ʾ-d-r]] + [[wiki/names/semitic/roots/d-y-n\|d-y-n]] | CANDIDATE | 1 |
 | [[wiki/names/semitic/names/DI_star306\|DI-\*306]] | Diʿa: Diʿa 'Knowledge' (personal name) | Semitic personal name | [[wiki/names/semitic/roots/y-d-ayin\|y-d-ʕ]] | SPECULATIVE | 1 |
 | [[wiki/names/semitic/names/DU_DA_MA\|DU-DA-MA]] | Dūdāma: Beloved (personal name, √d-w-d + -ma) | Semitic personal name | [[wiki/names/semitic/roots/d-w-d\|d-w-d]] | CANDIDATE | 1 |
-| [[wiki/names/semitic/names/DU_JA\|DU-JA]] | Ḏū-Ya: personal name, 'He of Ya' | Semitic personal name | [[wiki/names/semitic/roots/dh\|ḏ]] + [[wiki/names/semitic/roots/y-h-w\|y-h-w]] | SPECULATIVE | 1 |
+| [[wiki/names/semitic/names/DU_JA\|DU-JA]] | Ḏūya: personal name, 'He of (a god)', the god left unnamed | Semitic personal name | [[wiki/names/semitic/roots/dh\|ḏ]] | SPECULATIVE | 1 |
 | [[wiki/names/semitic/names/DU_MA_I_NA\|DU-MA-I-NA]] | ḏū-maʿīna: He of the Spring (personal name; ḏū 'he of' + maʿīn 'spring, flowing water') | Semitic personal name | [[wiki/names/semitic/roots/dh\|ḏ]] + [[wiki/names/semitic/roots/ayin-y-n\|ʿ-y-n]] | SPECULATIVE | 1 |
 | [[wiki/names/semitic/names/DU_ME_DI\|DU-ME-DI]] | Dūmatī: Dūmatī (personal name—'the Enduring One', √dwm hypocoristic) | Semitic personal name | [[wiki/names/semitic/roots/d-w-m\|d-w-m]] | CANDIDATE | 1 |
 | [[wiki/names/semitic/names/DU_NE_MI\|DU-NE-MI]] | ḏū-naʿmi: He of Grace (personal name; ḏū 'he of' + naʿm 'grace, pleasantness') | Semitic personal name | [[wiki/names/semitic/roots/dh\|ḏ]] + [[wiki/names/semitic/roots/n-ayin-m\|n-ʿ-m]] | SPECULATIVE | 1 |
@@ -161,13 +161,13 @@ updated: 2026-12-18T17:42:18Z
 | [[wiki/names/hurrian/names/JA_TI_star321\|JA-TI-\*321]] | yā Tiṯub\[a\]: O Teššub! (vocative yā + the Hurrian storm god), restored JA-TI-ZU-\[PA\] | Hurrian divine name |  | SPECULATIVE | 1 |
 | [[wiki/names/semitic/names/JA_WA_PI\|JA-WA-PI]] | Yawpiʿ: Yawpiʿ 'He has shone forth' (personal name) | Semitic personal name | [[wiki/names/semitic/roots/w-p-ayin\|w-p-ʿ]] | SPECULATIVE | 1 |
 | [[wiki/names/semitic/names/JA_WI\|JA-WI]] | Yawī: personal name, '(he) gives life', the bare form of the Amorite Yawi-DN names | Semitic personal name | [[wiki/names/semitic/roots/hh-w-y\|ḥ-w-y]] | CANDIDATE | 1 |
-| [[wiki/names/semitic/names/JA_star21F\|JA-\*21F]] | Yāh(a): Yāh, divine name; deity receiving offerings alongside Baʿal on HT28b | Semitic divine name | [[wiki/names/semitic/roots/y-h-w\|y-h-w]] | SPECULATIVE | 2 |
+| [[wiki/names/egyptian/names/JA_star21F\|JA-\*21F]] | Iaḥ: Iah, the Egyptian moon god, receiving goods beside Baʿal on HT28b | Egyptian divine name | [[wiki/names/egyptian/roots/jayinhh\|jꜥḥ]] | SPECULATIVE | 2 |
 | [[wiki/names/unread/names/JA_star345\|JA-\*345]] | no reading | Unread personal name |  |  | 1 |
 | [[wiki/names/semitic/names/JE_DI\|JE-DI]] | yedī: gentilic 'the Idaean' (of Mount Ida) | Semitic gentilic | [[wiki/names/semitic/roots/y-d\|y-d]] | CANDIDATE | 4 |
 | [[wiki/names/semitic/names/JE_TA_NA\|JE-TA-NA]] | Yatana: he gave (personal name) | Semitic personal name | [[wiki/names/semitic/roots/y-t-n\|y-t-n]] | PROBABLE | 1 |
 | [[wiki/names/semitic/names/KA_DU_MA_NE\|KA-DU-MA-NE]] | Qadmān: the Easterner, √q-d-m + -ān (Gordon: Cadmos + -ān) | Semitic personal name | [[wiki/names/semitic/roots/q-d-m\|q-d-m]] | CONFIRMED | 1 |
 | [[wiki/names/semitic/names/KA_I_RO\|KA-I-RO]] | kāʾil: Measurer (professional-title PN), of grain | Semitic personal name | [[wiki/names/semitic/roots/k-y-l\|k-y-l]] | SPECULATIVE | 1 |
-| [[wiki/names/semitic/names/KA_JU\|KA-JU]] | kallû: messenger, courier (title) | Semitic title | [[wiki/names/semitic/roots/q-l-l\|q-l-l]] | SPECULATIVE | 1 |
+| [[wiki/names/semitic/names/KA_JU\|KA-JU]] | qallu: messenger, courier (title) | Semitic title | [[wiki/names/semitic/roots/q-l-l\|q-l-l]] | SPECULATIVE | 1 |
 | [[wiki/names/hurrian/names/KA_KI\|KA-KI]] | Kakki: Kakki (Hurrian personal name) | Hurrian personal name |  | SPECULATIVE | 1 |
 | [[wiki/names/semitic/names/KA_KU\|KA-KU]] | Kakku: personal name, 'Weapon' (Amorite Kakku) | Semitic personal name | [[wiki/names/semitic/roots/k-k-k\|k-k-k]] | SPECULATIVE | 1 |
 | [[wiki/names/semitic/names/KA_KU_NE_TE\|KA-KU-NE-TE]] | Kakku-ʿAnēt: Weapon of Anat (theophoric personal name) | Semitic personal name | [[wiki/names/semitic/roots/k-k-k\|k-k-k]] + [[wiki/names/semitic/roots/ayin-n-t\|ʿ-n-t]] | SPECULATIVE | 1 |
@@ -205,7 +205,7 @@ updated: 2026-12-18T17:42:18Z
 | [[wiki/names/semitic/names/KU_DA\|KU-DA]] | Gūda: Gūda 'luck' (personal name), Amorite Guʾuda | Semitic personal name | [[wiki/names/semitic/roots/g-d\|g-d]] | SPECULATIVE | 1 |
 | [[wiki/names/hurrian/names/KU_KU_DA_RA\|KU-KU-DA-RA]] | Kukkadal: Kukkadal (Hurrian personal name), kukk- + adal 'strong' | Hurrian personal name |  | SPECULATIVE | 1 |
 | [[wiki/names/semitic/names/KU_MA_JU\|KU-MA-JU]] | Qumalu: Qumalu 'Louse' (personal name) | Semitic personal name | [[wiki/names/semitic/roots/q-m-l\|q-m-l]] | SPECULATIVE | 1 |
-| [[wiki/names/semitic/names/KU_NI_TE\|KU-NI-TE]] | kuhnēt: priestess (fem. singular) | Semitic title | [[wiki/names/semitic/roots/k-h-n-t\|k-h-n-t]] | SPECULATIVE | 1 |
+| [[wiki/names/semitic/names/KU_NI_TE\|KU-NI-TE]] | Kunnīt: personal name, 'Honored' | Semitic personal name | [[wiki/names/semitic/roots/k-n-y\|k-n-y]] | SPECULATIVE | 1 |
 | [[wiki/names/semitic/names/KU_PA3_NA_TU\|KU-PA₃-NA-TU]] | Kubānatu: devotee(s) of Kubaba (Kubaba + -ān- + feminine -atu), a counted personnel group | Semitic title | [[wiki/names/semitic/roots/kubaba\|Kubaba]] | CANDIDATE | 2 |
 | [[wiki/names/semitic/names/KU_PA3_NU\|KU-PA₃-NU]] | Kubānu: devotee of Kubaba (Kubaba + -ān-), personal name or title | Semitic personal name | [[wiki/names/semitic/roots/kubaba\|Kubaba]] | PROBABLE | 7 |
 | [[wiki/names/sumerian/names/KU_PA3_PA3\|KU-PA₃-PA₃]] | Kubaba: Kubaba, the goddess of Carchemish (divine or personal name) | Sumerian divine name | [[wiki/names/sumerian/roots/kubaba\|Kubaba]] | PROBABLE | 1 |
@@ -270,7 +270,7 @@ updated: 2026-12-18T17:42:18Z
 | [[wiki/names/unread/names/PI_MI_TI_TA_RA2\|PI-MI-TI-TA-RA₂]] | no reading | Unread personal name |  |  | 2 |
 | [[wiki/names/semitic/names/PI_RU_E_JU\|PI-RU-E-JU]] | Pirʾu-ʾēlu: personal name, 'Offspring of El' | Semitic personal name | [[wiki/names/semitic/roots/p-r-gh\|p-r-ɣ]] + [[wiki/names/semitic/roots/alef-l\|ʾ-l]] | SPECULATIVE | 1 |
 | [[wiki/names/semitic/names/PI_SA\|PI-SA]] | Pīsa: personal name, '(a bird)', Akk. būṣu | Semitic personal name | [[wiki/names/semitic/roots/b-ss\|b-ṣ]] | SPECULATIVE | 2 |
-| [[wiki/names/semitic/names/PI_TA_JA\|PI-TA-JA]] | Bittaya: personal name, 'daughter of Ya' | Semitic personal name | [[wiki/names/semitic/roots/b-n-t\|b-n-t]] | SPECULATIVE | 1 |
+| [[wiki/names/semitic/names/PI_TA_JA\|PI-TA-JA]] | Bittaya: personal name, 'Daughter', with the ending -ya | Semitic personal name | [[wiki/names/semitic/roots/b-n-t\|b-n-t]] | SPECULATIVE | 1 |
 | [[wiki/names/semitic/names/PI_TA_KA_SE\|PI-TA-KA-SE]] | Bīt-kissē: House of the Throne, the crown estate (institution heading) | Semitic place name | [[wiki/names/semitic/roots/b-y-t\|b-y-t]] + [[wiki/names/semitic/roots/k-s-alef\|k-s-ʾ]] | SPECULATIVE | 1 |
 | [[wiki/names/semitic/names/PI_TA_KE_SI\|PI-TA-KE-SI]] | Bīt-kissi: (Man) of the throne-house, crown dependant (title) | Semitic title | [[wiki/names/semitic/roots/b-y-t\|b-y-t]] + [[wiki/names/semitic/roots/k-s-alef\|k-s-ʾ]] | SPECULATIVE | 1 |
 | [[wiki/names/semitic/names/PI_TE_RI\|PI-TE-RI]] | piṭrī: Piṭrī, personal name, 'my release' | Semitic personal name | [[wiki/names/semitic/roots/p-tt-r\|p-ṭ-r]] | CANDIDATE | 1 |

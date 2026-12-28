@@ -563,9 +563,9 @@
         {
           "linear_a": "NA-*21F-NE-MI-NA",
           "reading": "naḫnemina",
-          "gloss": "nẖnm-oil, one of the seven sacred oils (Egyptian loanword), 1; rival personal name",
+          "gloss": "nẖnm-oil, one of the seven sacred oils (Egyptian loanword), 1",
           "confidence": "SPECULATIVE",
-          "note": "NA-*21F at the end of .2, NE-MI-NA at the head of .3 (GORILA I 189). Egyptian nẖnm (AED lemma 87760; Wb 2, 319.1–3) with the Semitic -n of Egyptian loans, as Hebrew ʾēṭûn 'linen' < jdm.j (HALOT 37)."
+          "note": "NA-*21F at the end of .2, NE-MI-NA at the head of .3 (GORILA I 189). Egyptian nẖnm (AED lemma 87760; Wb 2, 319.1–3) with the Semitic -n of Egyptian loans, as Hebrew qîqāyôn 'castor-oil plant' < kꜣkꜣ (HALOT 1099)."
         },
         {
           "linear_a": "SE-KU-TU",
@@ -608,7 +608,6 @@
         }
       ],
       "translation": "Šū-nūraya · ration · grain and he-goat: Ritma the steppe-dweller 2; ⟦Naura⟧; nẖnm-oil 1; Šakūtu ½; Barān 1; Asīya ⅔; the bowl 1; first quality: pigs 2 ⅙[…]",
-      "confidence": "SPECULATIVE",
       "status": "incomplete",
       "notes": "A list of persons with grain and he-goat under *47-NU-RA-JA Šū-nūraya, on a palimpsest; HT 115b repeats the frame with TI-NU-JA · NU-WI. *301-U-RA is erased on .2; in the copie tabulaire RỊ-TẠ-MẠ-NU-WI stands undivided, and GORILA's note on .2 allows the divider; the tablet breaks after SU 2 ⅙ (GORILA I, 188–91).",
       "source": {
@@ -629,7 +628,8 @@
         "Salgarella 2020": [
           "GRA+CAPm"
         ]
-      }
+      },
+      "confidence": "SPECULATIVE"
     },
     "APZa1": {
       "site": "Apodoulou",
@@ -2087,8 +2087,8 @@
         },
         {
           "linear_a": "KA-JU",
-          "reading": "kallû",
-          "gloss": "the messenger, courier (Akkadian title)",
+          "reading": "qallu",
+          "gloss": "the messenger, courier (title)",
           "confidence": "SPECULATIVE"
         },
         {
@@ -4848,9 +4848,9 @@
         {
           "linear_a": "*21F-*118",
           "reading": "ḥiṭṭa",
-          "gloss": "wheat; rivals ḫaṭṭu 'sceptre', ḥaṯ 'unleavened bread'",
+          "gloss": "wheat; rival ḥaṯ 'unleavened bread'",
           "confidence": "CANDIDATE",
-          "note": "Ug. ḥṭt 'wheat' (DULAT 372), Heb. ḥiṭṭâ (HALOT 306), -t unwritten. Heads the tablet beside VIN-SU. Also KH88, ZA14."
+          "note": "Ug. ḥṭt 'wheat' (DULAT 372), Heb. ḥiṭṭâ (HALOT 307), without -t as in Emar ḫi-iṭ-ṭi (Pentiuc 2001, 70). Heads the tablet beside VIN-SU. Also KH88, ZA14."
         },
         {
           "linear_a": "VIN-SU",
@@ -4882,7 +4882,6 @@
         }
       ],
       "translation": "Wheat; wine: priests 7; for the men of Itanos 6. Semolina.",
-      "confidence": "CANDIDATE",
       "notes": "Context: Ration list: wheat and wine distributed to priests and the men of Itanos\n\nRation tablet from Zakros. Wheat (ḥiṭṭa) and wine head the tablet, then priests (7 units) and the men of Itanos (6 units), followed by semolina. Commodity pattern (wine + grain + priestly recipients) parallels HT89, HT95a/b.",
       "source": {
         "di Mino": [
@@ -4890,7 +4889,8 @@
           "KI-NI-MA",
           "SA-MI-DA-E"
         ]
-      }
+      },
+      "confidence": "CANDIDATE"
     },
     "ZA6a": {
       "site": "Zakros",
@@ -10882,8 +10882,8 @@
         },
         {
           "linear_a": "JA-*21F",
-          "reading": "Yāh(a)",
-          "gloss": "Yāh, divine name; grain+QE 5, OLE+U 2, OLE+KI ½, OLE+MI 1, OLE+TU ¹⁄₂₀",
+          "reading": "Iaḥ",
+          "gloss": "Iah, the Egyptian moon god; grain+QE 5, OLE+U 2, OLE+KI ½, OLE+MI 1, OLE+TU ¹⁄₂₀",
           "confidence": "SPECULATIVE"
         },
         {
@@ -10918,7 +10918,7 @@
           "confidence": "SPECULATIVE"
         }
       ],
-      "translation": "The consignment: Yāh—grain+QE 5, U-oil 2, KI-oil ½, anointing oil 1, TU-oil ¹⁄₂₀. The queen/royal establishment—honey-oil 1, figs 2, wine 3. The priests (VIR+KA)—wine 6. Arum-adal—grain 5, *304 2, honey-oil 3. ʾIttaya—honey-oil 10.",
+      "translation": "The consignment: Iah—grain+QE 5, U-oil 2, KI-oil ½, anointing oil 1, TU-oil ¹⁄₂₀. The queen/royal establishment—honey-oil 1, figs 2, wine 3. The priests (VIR+KA)—wine 6. Arum-adal—grain 5, *304 2, honey-oil 3. ʾIttaya—honey-oil 10.",
       "confidence": "CANDIDATE",
       "notes": "Recto of HT28a/b; A-SI-JA-KA heads both faces, and JA-*21F and SA-RA₂ recur on 28b (GORILA I 53). The fraction after OLE+TU is L2, ¹⁄₂₀. VIR+KA stands apart from VIN 6 on .4, a recipient like A-RU-DA-RA and I-TA-JA, as JA-*21F VIN 6 stands on 28b.",
       "source": {
@@ -10974,7 +10974,7 @@
       "source": "GORILA",
       "site": "Haghia Triada",
       "support": "Tablet",
-      "translation": "The consignment, (by) Ummī-naśiʾ: for the queen/royal establishment—grain 20, honey-oil 5, figs 2, wine 4. Baʿal—figs 6. Yāh—wine 6. Widdinā—honey-oil 3, wine 3¼",
+      "translation": "The consignment, (by) Ummī-naśiʾ: for the queen/royal establishment—grain 20, honey-oil 5, figs 2, wine 4. Baʿal—figs 6. Iah—wine 6. Widdinā—honey-oil 3, wine 3¼",
       "words": [
         {
           "linear_a": "A-SI-JA-KA",
@@ -11020,8 +11020,8 @@
         },
         {
           "linear_a": "JA-HA",
-          "reading": "Yāh(a)",
-          "meaning": "Yāh (divine name, deity receiving offerings)"
+          "reading": "Iaḥ",
+          "meaning": "Iah (the Egyptian moon god)"
         },
         {
           "linear_a": "WI-DI-NA",
@@ -11030,7 +11030,7 @@
         }
       ],
       "confidence": "CANDIDATE",
-      "notes": "Verso of HT28a/b. A-SI-JA-KA, the consignment, and U-MI-NA-SI, the person responsible, form the heading. The principal allocation is assigned to SA-RA₂, read as a royal recipient or establishment rather than 'remainder,' followed by three named sub-recipients: PU-RA₂, JA-HA, and WI-DI-NA. JA-HA is attested on both sides; its proposed relation to Yāh remains SPECULATIVE. HT28a shares the A-SI-JA-KA heading.",
+      "notes": "Verso of HT28a/b. A-SI-JA-KA, the consignment, and U-MI-NA-SI, the person responsible, form the heading. The principal allocation is assigned to SA-RA₂, read as a royal recipient or establishment rather than 'remainder,' followed by three named sub-recipients: PU-RA₂, JA-HA, and WI-DI-NA. JA-HA is attested on both sides; it is read as the Egyptian moon god Iah, with a person called Iah as the rival. HT28a shares the A-SI-JA-KA heading.",
       "status": "complete"
     },
     "HT131a": {
@@ -12659,7 +12659,7 @@
         {
           "linear_a": "*21F-*118",
           "reading": "ḥiṭṭa",
-          "gloss": "wheat; rivals ḫaṭṭu 'sceptre', ḥaṯ 'unleavened bread'",
+          "gloss": "wheat; rival ḥaṯ 'unleavened bread'",
           "confidence": "CANDIDATE"
         },
         {
@@ -12676,13 +12676,13 @@
         }
       ],
       "translation": "Reeds: wheat; figs, 10; shares, 8 [...]",
-      "confidence": "CANDIDATE",
       "notes": "Context: Complete header + two lines.\n\nUnder the reeds heading, wheat and figs, then eight shares.",
       "source": {
         "di Mino": [
           "PU-DE"
         ]
-      }
+      },
+      "confidence": "CANDIDATE"
     },
     "KH91": {
       "site": "Khania",
@@ -15938,8 +15938,8 @@
         },
         {
           "linear_a": "DU-JA",
-          "reading": "Ḏū-Ya",
-          "gloss": "personal name, 'He of Ya', 4",
+          "reading": "Ḏūya",
+          "gloss": "personal name, 'He of (a god)', 4",
           "confidence": "SPECULATIVE"
         },
         {
@@ -15962,7 +15962,7 @@
           "note": "TE over an erasure (GORILA I 15). The same man takes 56 on the HT 13 wine list and 1 on the HT 85b roster."
         }
       ],
-      "translation": "List of men: ʾIlūya 3; Ḏū-Ya 4; Tanāti 1; the estate (DA-RE) 1; Tetu 1.",
+      "translation": "List of men: ʾIlūya 3; Ḏūya 4; Tanāti 1; the estate (DA-RE) 1; Tetu 1.",
       "confidence": "SPECULATIVE",
       "status": "incomplete",
       "notes": "QE-TI · VIR+[?] heads five entries totalling 10.",
@@ -16553,7 +16553,7 @@
         {
           "linear_a": "*21F-*118",
           "reading": "ḥiṭṭa",
-          "gloss": "wheat, 1; rivals ḫaṭṭu 'sceptre', ḥaṯ 'unleavened bread'",
+          "gloss": "wheat, 1; rival ḥaṯ 'unleavened bread'",
           "confidence": "CANDIDATE"
         },
         {
@@ -16594,7 +16594,7 @@
           "reading": "Yawī",
           "gloss": "personal name, '(he) gives life'; rival '(he) is'",
           "confidence": "CANDIDATE",
-          "note": "The last word, against the original right edge; more signs may have followed on the lost lower left. Mari Ya-wi-ya, Ya-wi-AN (Huffmon 1965, 39, 70)."
+          "note": "The last word, against the original right edge; more signs may have followed on the lost lower left. Mari Ya-wi-ya, Ya-wi-AN (Huffmon 1965, 39; Streck 2000, 237, 245)."
         }
       ],
       "translation": "Majd 1; wheat 1; bread, 3 loaves; Qātilu 8; KU-PI 1; for the fighting men 45; Panūq 2; Yawī.",
@@ -17473,7 +17473,7 @@
         {
           "linear_a": "PI-TA-JA",
           "reading": "Bittaya",
-          "gloss": "personal name, 'daughter of Ya', 24",
+          "gloss": "personal name, 'Daughter', with the ending -ya, 24",
           "confidence": "SPECULATIVE"
         },
         {
@@ -20875,19 +20875,19 @@
       "words": [
         {
           "linear_a": "A-DA-*21F-RI",
-          "reading": "ha-dāhari",
-          "gloss": "the Charioteer (PN, √d-h-r 'dash, gallop'; *21F = ha)",
-          "confidence": "CANDIDATE"
+          "reading": "ʾAdda-ḫāri",
+          "gloss": "personal name on the storm god Adda",
+          "confidence": "SPECULATIVE"
         },
         {
           "linear_a": "KU-NI-TE",
-          "reading": "kuhnēt",
-          "gloss": "priestess (fem. singular)",
+          "reading": "Kunnīt",
+          "gloss": "personal name, 'Honored'",
           "confidence": "SPECULATIVE"
         }
       ],
-      "translation": "Ha-dāhari, the priestess: 10[…] ]NA-KI 1 […]",
-      "notes": "The beginning is whole. Traces follow the 10 and precede the lower group.",
+      "translation": "ʾAdda-ḫāri: Kunnīt 10[…] ]NA-KI 1 […]",
+      "notes": "The beginning is whole. The third sign is damaged and its reading uncertain (Salgarella 2020, 169). Traces follow the 10 and precede the lower group.",
       "source": {
         "di Mino": [
           "A-DA-*21F-RI",
@@ -23269,7 +23269,7 @@
         },
         {
           "linear_a": "OLE+QIf",
-          "reading": "ḥilb",
+          "reading": "ḫilb",
           "gloss": "choicest olive oil (OLE with *21F)",
           "confidence": "SPECULATIVE"
         },

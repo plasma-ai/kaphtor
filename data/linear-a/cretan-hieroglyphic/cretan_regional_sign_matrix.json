@@ -1587,11 +1587,6 @@
           "ch_sign": "CH_009",
           "value": "i",
           "tier": "SPECULATIVE"
-        },
-        {
-          "ch_sign": "CH_011",
-          "value": "i",
-          "tier": "SPECULATIVE"
         }
       ],
       "fmv_2022_dev_types": [
@@ -2299,7 +2294,7 @@
       ],
       "active_ch_values": [
         {
-          "ch_sign": "CH_053",
+          "ch_sign": "CH_011",
           "value": "si",
           "tier": "SPECULATIVE"
         }

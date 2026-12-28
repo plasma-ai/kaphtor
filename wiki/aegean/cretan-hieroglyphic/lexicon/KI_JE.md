@@ -12,7 +12,7 @@ reading: "Kiye"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-25T21:45:17Z
-updated: 2026-12-25T21:45:17Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # KI-JE* (016-062)
@@ -36,7 +36,7 @@ updated: 2026-12-25T21:45:17Z
 | Proto-Semitic |  (ID ) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.2) |
 | Semantic field | personal_name |
-| Language layer / family | Foreign name / Hurro-Urartian |
+| Language layer / family | Foreign name / Hurrian |
 
 ## Cognates & primary sources
 

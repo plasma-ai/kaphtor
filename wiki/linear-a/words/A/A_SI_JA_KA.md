@@ -12,7 +12,7 @@ confidence_score: 0.25
 reading: "ha-siyāq"
 attestations: ["HT28a", "HT28b"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-29T14:25:51Z
 ---
 
 # A-SI-JA-KA
@@ -41,7 +41,7 @@ updated: 2026-12-13T14:34:21Z
 
 ### Note
 
-HT 28a and 28b: first word on both faces, set off by a divider and without a number, over grain, oils, figs and wine for the queen's establishment, Yāh, Baʿal, the priests and named persons (GORILA I 52–53). On HT 28b Ummī-naśiʾ follows, as on HT 117a, in the heading and outside the count, the person responsible.
+HT 28a and 28b: first word on both faces, set off by a divider and without a number, over grain, oils, figs and wine for the queen's establishment, Iah, Baʿal, the priests and named persons (GORILA I 52–53). On HT 28b Ummī-naśiʾ follows, as on HT 117a, in the heading and outside the count, the person responsible.
 
 The article ha- with the verbal noun siyāq, every vowel written; KA writes q. The verb passes from driving beasts to sending goods and gifts. Akkadian has the same kind of record under another root, šūbultu 'consignment, shipment, gift' (CAD Š/3 188–189): garments and sandals, šūbultum for the kings of Zalmāqum, via a named man (ARM 18 57:11); oil and barley, šūbulātum (CT 51 20:2). SA-RA₂, on both faces, never shares a tablet with TE, the term for incoming goods (Davis 2026, 104 n. 409), which suits goods sent out.
 

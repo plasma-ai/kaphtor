@@ -12,7 +12,7 @@ reading: "Tai"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-23T04:19:26Z
-updated: 2026-12-23T04:19:26Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # TA*-I* (060-009)
@@ -34,7 +34,7 @@ updated: 2026-12-23T04:19:26Z
 | Meaning | Tai (personal name) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.15) |
 | Semantic field | personal_name |
-| Language layer / family | Hurrian / Hurro-Urartian |
+| Language layer / family | Hurrian / Hurrian |
 
 ## Cognates & primary sources
 

@@ -9,7 +9,7 @@ site: "Malia"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-19T00:36:20Z
+updated: 2026-12-28T22:03:11Z
 ---
 
 # CHIC_286—Four-sided prism #286
@@ -48,6 +48,16 @@ updated: 2026-12-19T00:36:20Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (leg (curved stroke in Douros)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_047|CH_047]] (ring / circular loop with handle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | α: 038-010 \| β: 047-070 &gt;&lt; |
+| Words | JA-WI\*, KA-NA\* |
+| Gloss | he gives life (ja-wi\*, Yawī) \| Qanay (ka-na\*, personal name) |
+| Notes | Two faces are inscribed; γ and δ have ornament. Both words are short forms without ʾil, of Yawī-ʾil and Qanāʾil. The direction of β is open, and CHIC takes the zigzag between its two signs for filling, not 061. Petras has the pair 047-070 on a seal as well (PE S (1/1) 02). |
 
 ## Lexicon entries attested
 

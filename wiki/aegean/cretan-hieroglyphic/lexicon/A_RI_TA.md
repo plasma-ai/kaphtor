@@ -12,7 +12,7 @@ reading: "ʾarīt"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-07T22:45:49Z
-updated: 2026-12-21T15:11:58Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # A-RI*-TA* (042-023-049)
@@ -60,6 +60,6 @@ updated: 2026-12-21T15:11:58Z
 
 ## Notes
 
-Petras medallion PE He 006, face a; face b is blank (Tsipopoulou and Hallager 2010, 74, who mark 023 uncertain). Tušratta's gifts to Egypt count "one leather shield, its urukmannu overlaid with silver" and nine more, KUŠ a-ri-tum (EA 22 iii 42ff.; CAD A/2 269), and at Ugarit LÚ a-rit is the shield-bearer (RS 16.269:6; CAD A/2 270). Tsipopoulou and Hallager (2010, 241) find their argument for entries carried onto the bars 'may perhaps also be valid' for the three groups opening 042-023: a-ri\*-si\* on the crescent PE Ha 003, this one, and a-ri\*-nu\* 60 on the bar PE Hh 016. Rival: ʾaryat 'kinswoman', of Ugaritic ảry (I) 'fellow, friend, kin' (DULAT 108).
+Petras medallion PE He 006, face a; face b is blank (Tsipopoulou and Hallager 2010, 74, who mark 023 uncertain). Tušratta's gifts to Egypt count "one leather shield, its urukmannu overlaid with silver" and nine more, KUŠ a-ri-tum (EA 22 iii 42ff.; CAD A/2 269), and at Ugarit LÚ a-rit is the shield-bearer (RS 16.269:6; CAD A/2 270); a word list there has A.PAB = a-ri-tu₄ (Sanmartín 2019, 221). Tsipopoulou and Hallager (2010, 241) find their argument for entries carried onto the bars 'may perhaps also be valid' for the three groups opening 042-023: a-ri\*-si\* on the crescent PE Ha 003, this one, and a-ri\*-nu\* 60 on the bar PE Hh 016. Rival: ʾaryat 'kinswoman', of Ugaritic ảry (I) 'fellow, friend, kin' (DULAT 108).
 
 <!-- END kaphtor:record -->

@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/P
 desc: "Words whose first sign begins with P."
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-29T14:25:49Z
 ---
 
 # wiki/linear-a/words/P
@@ -111,7 +111,7 @@ updated: 2026-12-08T00:04:16Z
 
 [[wiki/linear-a/words/P/PI_SA|PI_SA]]: Pīsa: personal name, '(a bird)', Akk. būṣu. Lexicon, SPECULATIVE (tier 1).
 
-[[wiki/linear-a/words/P/PI_TA_JA|PI_TA_JA]]: Bittaya: personal name, 'daughter of Ya'. Lexicon, SPECULATIVE (tier 1).
+[[wiki/linear-a/words/P/PI_TA_JA|PI_TA_JA]]: Bittaya: personal name, 'Daughter', with the ending -ya. Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/P/PI_TA_KA_SE|PI_TA_KA_SE]]: Bīt-kissē: House of the Throne, the crown estate (institution heading). Lexicon, SPECULATIVE (tier 1).
 

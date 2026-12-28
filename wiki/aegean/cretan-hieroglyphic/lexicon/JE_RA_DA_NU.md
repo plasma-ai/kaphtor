@@ -12,7 +12,7 @@ reading: "yeradānu"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-23T04:19:26Z
-updated: 2026-12-23T04:19:26Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # JE*-RA-DA*-NU* (062-013-057-041)
@@ -61,6 +61,6 @@ updated: 2026-12-23T04:19:26Z
 
 ## Notes
 
-Face a of the Petras four-sided bar PE Hh 016, X du-ṯ 10 \| 062-013-057-041 20 \| a-ri\*-nu\* 60, between threshed grain and chests (Tsipopoulou and Hallager 2010, 70–71).  yeradānu 'river flowing downward', the Jordan: Emar spells the word ia-ra-dá-a-ni and ia-ar-da-ni (Pentiuc 2001, 86–87), Hebrew has Yardēn (HALOT 436) and Egyptian Yrdn (GDG I, 100). Crete has its own river Iardanos (Od. 3.292). In the account it may name a place. One witness. Rival: a personal name from yrd 'to go down', as Amorite i-ri-da-nu-um (GlOS 2, 353).
+Face a of the Petras four-sided bar PE Hh 016, X du-ṯ 10 \| 062-013-057-041 20 \| a-ri\*-nu\* 60, between threshed grain and chests (Tsipopoulou and Hallager 2010, 70–71).  yeradānu 'river flowing downward', the Jordan: at Emar scribes spelled the word ia-ra-dá-a-ni and ia-ar-da-ni (Pentiuc 2001, 86–87), Hebrew has Yardēn (HALOT 436) and Egyptian Yrdn (GDG I, 100). Crete has its own river Iardanos (Od. 3.292). In the account it may name a place. One witness. Rival: a personal name from yrd 'to go down', as Amorite i-ri-da-nu-um (GlOS 2, 353).
 
 <!-- END kaphtor:record -->

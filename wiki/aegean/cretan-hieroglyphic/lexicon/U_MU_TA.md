@@ -12,7 +12,7 @@ reading: "u-mut"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-23T04:19:26Z
-updated: 2026-12-23T04:19:26Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # U*-MU*-TA* (028-044-049)
@@ -29,7 +29,7 @@ updated: 2026-12-23T04:19:26Z
 |---|---|
 | Headword | U\*-MU\*-TA\* |
 | CH sequence | `028-044-049` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_028\|CH_028]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_044\|CH_044]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_049\|CH_049]]) |
-| Sign-value basis | 028=u SPECULATIVE; 044=mu SPECULATIVE; 049=ta SPECULATIVE |
+| Sign-value basis | 028=u SPECULATIVE; 044=mu SPECULATIVE (alt: me); 049=ta SPECULATIVE |
 | Proposed reading | u-mut |
 | Meaning | and the man (seal legend) |
 | Root | m-t |
@@ -64,6 +64,6 @@ updated: 2026-12-23T04:19:26Z
 
 ## Notes
 
-Face c of the Petras jasper prism PE S (3/4) 002, 028-044-049 &gt;&lt;, with the direction open (Krzyszkowska 2012, fig. 7). Read rightward it keeps the seal formula mu\*-ta\* mutu 'man' whole, with u- 'and' before it, as Linear A U-DI-RI-KI u-dirik 'and the way' and U-\*34-SI u-qīš 'and the gift'. Face d has re-pu₂\*-ta₂\* rabbūt 'Majesty, Ladyship', and face a a woman in a pleated robe beside an outsized spear; the Knossos bar CHIC_059 cB pairs the same title with mu\*-ta\* (\]re-pu₂\*-ta₂\* X mu\*-ta\*\[). The X stands on face b, ki-sa\*-du kišādu 'neck; necklace'. Rival: ummat 'family, clan', Ugaritic umt, syllabic um-ma-ti (DULAT 72), Hebrew ʾummâ 'tribe, people' (HALOT 62), though Linear A writes ʾumm- with the vowel after the mm, as U-MI-NA-SI Ummī-naśiʾ.
+Face c of the Petras jasper prism PE S (3/4) 002, 028-044-049 &gt;&lt;, with the direction open (Krzyszkowska 2012, fig. 7). Read rightward it keeps the seal formula mu\*-ta\* mut 'man' whole, with u- 'and' before it, as Linear A U-DI-RI-KI u-dirik 'and the way' and U-\*34-SI u-qīš 'and the gift'. Face d has re-pu₂\*-ta₂\* rabbūt 'Majesty, Ladyship', and face a a woman in a pleated robe beside an outsized spear; the Knossos bar CHIC_059 cB pairs the same title with mu\*-ta\* (\]re-pu₂\*-ta₂\* X mu\*-ta\*\[). The X stands on face b, ki-sa\*-du kišādu 'neck; necklace'. Rival: ummat 'family, clan', Ugaritic umt, syllabic um-ma-ti (DULAT 72), Hebrew ʾummâ 'tribe, people' (HALOT 62), though in Linear A ʾumm- has the vowel after the mm, as U-MI-NA-SI Ummī-naśiʾ.
 
 <!-- END kaphtor:record -->

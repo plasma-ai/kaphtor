@@ -12,7 +12,7 @@ reading: "ʿadaš-"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-23T04:19:26Z
-updated: 2026-12-23T04:19:26Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # A-DA*-SI* (042-033-011)
@@ -29,7 +29,7 @@ updated: 2026-12-23T04:19:26Z
 |---|---|
 | Headword | A-DA\*-SI\* |
 | CH sequence | `042-033-011` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_042\|CH_042]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_033\|CH_033]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_011\|CH_011]]) |
-| Sign-value basis | 042=a PROBABLE; 033=da SPECULATIVE; 011=si SPECULATIVE |
+| Sign-value basis | 042=a PROBABLE; 033=da SPECULATIVE; 011=si SPECULATIVE (alt: i) |
 | Proposed reading | ʿadaš- |
 | Meaning | lentils |
 | Root | ʿ-d-š |

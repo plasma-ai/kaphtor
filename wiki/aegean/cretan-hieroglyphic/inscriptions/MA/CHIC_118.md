@@ -9,7 +9,7 @@ site: "Malia (Palace)"
 period: "MM III"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-28T22:03:11Z
 ---
 
 # CHIC_118—Four-sided bar #118
@@ -56,9 +56,9 @@ updated: 2026-12-07T22:45:49Z
 | Field | Value |
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
-| Focus sequence | 056-070 \*159 10Λ.. \| 040-057 \*177 1Γ \*173 2Δ \| \*155 4ΛΔ \*156 20Λ |
+| Focus sequence | 056-070 \*159 10Λ ... \| 040-057 \*177 1Γ \*173 2Δ \| \*155 4ΛΔ \*156 20Λ |
 | Words | DU-NA\*, \*159 10Λ, \*171 1Γ, \*172 1\[, \*153 1Γ, MI\*-DA\*, \*177 1Γ, \*173 2Δ, \*155 4ΛΔ, \*156 20Λ, \*179 240, \*161 1, \*162 1 |
-| Gloss | Vat / storage container (du-na\*, dunn-): barley 10 ½, \*171 1Γ, \*172 1\[, wheat 1Γ; measure (mi\*-da\*, middat-): \*177 1Γ, \*173 2 ¼; figs 4 ¾, wine 20 ½, \*179 240; oil vessels \*161 1, \*162 1 |
+| Gloss | Vat / storage container (du-na\*, dunn-): barley 10 ½, olive oil (\*171, šamn-) 1Γ, \*172 1\[, wheat 1Γ; measure (mi\*-da\*, middat-): \*177 1Γ, \*173 2 ¼; figs 4 ¾, wine 20 ½, butter (\*179, ḥemʾat) 240; oil vessels \*161 1, \*162 1 |
 | Notes | Malia Palace bar (HM 1388) with more commodities than any other. Its fractions are read Λ (304) ½ and Δ (302) ¼, giving 10 ½ barley, 2 ¼ \*173, 4 ¾ figs and 20 ½ wine. CHIC prints every logogram but \*153 in italics, as doubtful. |
 
 ## Lexicon entries attested
@@ -69,6 +69,8 @@ updated: 2026-12-07T22:45:49Z
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/MI_DA\|MI\*-DA\*]] | `040-057` | Tier 1 (SPECULATIVE) | measure |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/156\|\*156]] | `\*156` | Tier 1 (SPECULATIVE) | wine |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/153\|\*153]] | `\*153` | Tier 1 (SPECULATIVE) | wheat |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/171\|\*171]] | `\*171` | Tier 1 (SPECULATIVE) | olive oil |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/180\|\*180]] | `\*180` | Tier 1 (SPECULATIVE) | butter, ghee |
 
 ## Source
 

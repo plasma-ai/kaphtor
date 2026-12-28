@@ -5,7 +5,7 @@ desc: "Lexicon entries grouped by a consonantal browse key of their root."
 tags: ["linear-a", "ledger"]
 kind: "ledger"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T05:48:37Z
+updated: 2026-12-29T14:26:01Z
 ---
 
 # By root
@@ -54,7 +54,6 @@ Entries grouped by a consonantal key of their `root` field. The key is lossy: it
 | ddmpsdmdm | d-d-m (PS \*damdam-) | [[wiki/linear-a/words/D/DA_DU_MA_TA\|DA-DU-MA-TA]] |
 | dg | d-g | [[wiki/linear-a/words/D/DA_KA\|DA-KA]] |
 | dgn | d-g-n | [[wiki/linear-a/words/D/DA_KU_NA\|DA-KU-NA]], [[wiki/linear-a/words/G/GRA\|GRA]] |
-| dhr | d-h-r | [[wiki/linear-a/words/A/A_DA_star21F_RI\|A-DA-\*21F-RI]] |
 | dkkdnsmrnlndddcd | adû (Akkadian, a Sumerian loan: á.du = ad-du-ú, CAD A/1 135) | [[wiki/linear-a/words/A/A_DU\|A-DU]] |
 | dlq | d-l-q | [[wiki/linear-a/words/D/DE_JU_KU\|DE-JU-KU]] |
 | dlt | d-l-t | [[wiki/linear-a/words/D/DA_JU_TE\|DA-JU-TE]] |
@@ -87,6 +86,7 @@ Entries grouped by a consonantal key of their `root` field. The key is lossy: it
 | hnnyrʔ | h-n-n + y-r-ʾ | [[wiki/linear-a/words/I/I_NA_JA_RE_TA\|I-NA-JA-RE-TA]] |
 | hrr | h-r-r | [[wiki/linear-a/words/A/A_RI\|A-RI]] |
 | htrsprgrkcfsffxισσbkst | ha- + Turis- (Pre-Greek; cf. suffix -ισ(σ)-, Beekes 2014, 37, 39) + -īt | [[wiki/linear-a/words/A/A_TU_RI_SI_TI\|A-TU-RI-SI-TI]] |
+| jꜥḥ | jꜥḥ | [[wiki/linear-a/words/J/JA_HA\|JA-HA]] |
 | kbbshrtbsfkbbsmrnkgbbhsy | Kubb-, short base of Kubaba (Sumerian Kug-Baba, Haas 1994, 406) + -aya | [[wiki/linear-a/words/K/KU_PA_JA\|KU-PA-JA]] |
 | kbbsmrnkgbbhsn | Kubaba (Sumerian Kug-Baba, Haas 1994, 406) + -ān- | [[wiki/linear-a/words/K/KU_PA3_NU\|KU-PA₃-NU]] |
 | kbbsmrnkgbbhsnt | Kubaba (Sumerian Kug-Baba, Haas 1994, 406) + -ān- + -at- | [[wiki/linear-a/words/K/KU_PA3_NA_TU\|KU-PA₃-NA-TU]] |
@@ -96,7 +96,6 @@ Entries grouped by a consonantal key of their `root` field. The key is lossy: it
 | kdn | k-d-n | [[wiki/linear-a/words/K/KI_DI_NI\|KI-DI-NI]] |
 | kdtprgrk | Kidata (Pre-Greek) | [[wiki/linear-a/words/K/KI_DA_TA\|KI-DA-TA]] |
 | khn | k-h-n | [[wiki/linear-a/words/A/A_KO_A_NE\|A-KO-A-NE]], [[wiki/linear-a/words/K/KI_NI_MA\|KI-NI-MA]], [[wiki/linear-a/words/V/VIR_plus_KA\|VIR+KA]] |
-| khnt | k-h-n-t | [[wiki/linear-a/words/K/KU_NI_TE\|KU-NI-TE]] |
 | kkb | k-k-b | [[wiki/linear-a/words/K/KA_KU_PA\|KA-KU-PA]] |
 | kkk | k-k-k | [[wiki/linear-a/words/K/KA_KU\|KA-KU]] |
 | kkkn | Kikkina | [[wiki/linear-a/words/K/KI_KI_NA\|KI-KI-NA]] |
@@ -112,6 +111,7 @@ Entries grouped by a consonantal key of their `root` field. The key is lossy: it
 | kmsdnsn | k-m-s + DN Sîn | [[wiki/linear-a/words/O/O_KA_MI_ZA_SI_I_NA\|O-KA-MI-ZA-SI-I-NA]] |
 | knr | k-n-r | [[wiki/linear-a/words/K/KI_star310_RE\|KI-\*310-RE]] |
 | kns | k-n-s | [[wiki/linear-a/words/K/KA_NA_TI\|KA-NA-TI]], [[wiki/linear-a/words/U/U_NA_KA_NA_SI\|U-NA-KA-NA-SI]], [[wiki/linear-a/words/U/U_NA_RU_KA_NA_SI\|U-NA-RU-KA-NA-SI]], [[wiki/linear-a/words/U/U_NA_RU_KA_NA_TI\|U-NA-RU-KA-NA-TI]] |
+| kny | k-n-y | [[wiki/linear-a/words/K/KU_NI_TE\|KU-NI-TE]] |
 | knʕ | k-n-ʿ | [[wiki/linear-a/words/K/KA_NA_NI_TI\|KA-NA-NI-TI]] |
 | knṯ | k-n-ṯ | [[wiki/linear-a/words/K/KU_NI_SU\|KU-NI-SU]] |
 | kpp | k-p-p | [[wiki/linear-a/words/K/KA\|KA]] |
@@ -310,7 +310,6 @@ Entries grouped by a consonantal key of their `root` field. The key is lossy: it
 | ydnḥš | y-d + n-ḥ-š | [[wiki/linear-a/words/I/I_DU_NE_SI\|I-DU-NE-SI]] |
 | ydʕ | y-d-ʕ | [[wiki/linear-a/words/D/DI_star306\|DI-\*306]] |
 | ydʕšm | y-d-ʿ + š-m | [[wiki/linear-a/words/J/JA_DA_SU\|JA-DA-SU]] |
-| yhw | y-h-w | [[wiki/linear-a/words/J/JA_HA\|JA-HA]] |
 | ypʕ | y-p-ʿ | [[wiki/linear-a/words/J/JA_PA\|JA-PA]] |
 | yrḫ | y-r-ḫ | [[wiki/linear-a/words/J/JA_RA\|JA-RA]] |
 | ytn | y-t-n | [[wiki/linear-a/words/A/A_TA_NA_JE\|A-TA-NA-JE]], [[wiki/linear-a/words/A/A_TA_NA_TE\|A-TA-NA-TE]], [[wiki/linear-a/words/I/I_TI_NI_SA\|I-TI-NI-SA]], [[wiki/linear-a/words/J/JE_TA_NA\|JE-TA-NA]] |
@@ -357,7 +356,7 @@ Entries grouped by a consonantal key of their `root` field. The key is lossy: it
 | šʔr | š-ʔ-r | [[wiki/linear-a/words/Q/QI_plus_SI\|QI+SI]], [[wiki/linear-a/words/S/SUS_plus_SI_plus_RE\|SUS+SI+RE]] |
 | šḫwsmrnšḫcdš | š-ḫ-w (Sumerian šaḫ; CAD Š/1 102) | [[wiki/linear-a/words/S/SU\|SU]] |
 | ʔd | ʾ-d | [[wiki/linear-a/words/A/A_DE\|A-DE]] |
-| ʔdd | ʾ-d-d | [[wiki/linear-a/words/A/A_DU_HT92_HT133\|A-DU (HT92, HT133)]] |
+| ʔdd | ʾ-d-d | [[wiki/linear-a/words/A/A_DA_star21F_RI\|A-DA-\*21F-RI]], [[wiki/linear-a/words/A/A_DU_HT92_HT133\|A-DU (HT92, HT133)]] |
 | ʔddntn | ʾ-d-d + n-t-n | [[wiki/linear-a/words/A/A_DU_NI_TA_NA\|A-DU-NI-TA-NA]] |
 | ʔdn | ʾ-d-n | [[wiki/linear-a/words/D/DU_NI_MI\|DU-NI-MI]] |
 | ʔdr | ʾ-d-r | [[wiki/linear-a/words/A/A_DA_RA\|A-DA-RA]], [[wiki/linear-a/words/A/A_DA_RO\|A-DA-RO]], [[wiki/linear-a/words/D/DI_DE_RU\|DI-DE-RU]] |
@@ -422,7 +421,7 @@ Entries grouped by a consonantal key of their `root` field. The key is lossy: it
 | ʕṯtr | ʿ-ṯ-t-r | [[wiki/linear-a/words/A/A_TA_RE\|A-TA-RE]], [[wiki/linear-a/words/A/A_TI_RU\|A-TI-RU]] |
 | θkr | θ-k-r | [[wiki/linear-a/words/S/SA\|SA]] |
 | φαιστόςprgrksffxιστbks | Φαιστός (Pre-Greek, suffix -ιστ-; Beekes 2014, 39, 164) | [[wiki/linear-a/words/P/PA_I_TO\|PA-I-TO]] |
-| ḏ | ḏ | [[wiki/linear-a/words/D/DA_TU\|DA-TU]], [[wiki/linear-a/words/D/DU\|DU]], [[wiki/linear-a/words/Z/ZA_TI\|ZA-TI]] |
+| ḏ | ḏ | [[wiki/linear-a/words/D/DA_TU\|DA-TU]], [[wiki/linear-a/words/D/DU\|DU]], [[wiki/linear-a/words/D/DU_JA\|DU-JA]], [[wiki/linear-a/words/Z/ZA_TI\|ZA-TI]] |
 | ḏdkꜣ | ḏd-kꜣ | [[wiki/linear-a/words/D/DI_DI_KA_SE\|DI-DI-KA-SE]] |
 | ḏdkꜣrꜥmtj | ḏd-kꜣ-rꜥ + mtj | [[wiki/linear-a/words/D/DI_DI_KO_RA_ME_TA2\|DI-DI-KO-RA-ME-TA₂]] |
 | ḏhrr | ḏ + h-r-r | [[wiki/linear-a/words/D/DU_star314_RE\|DU-\*314-RE]] |
@@ -433,12 +432,10 @@ Entries grouped by a consonantal key of their `root` field. The key is lossy: it
 | ḏnʕm | ḏ + n-ʿ-m | [[wiki/linear-a/words/D/DU_NE_MI\|DU-NE-MI]] |
 | ḏqyr | ḏ + q-y-r | [[wiki/linear-a/words/D/DA_QE_RA\|DA-QE-RA]] |
 | ḏrʕ | ḏ-r-ʕ | [[wiki/linear-a/words/star/star305_RU\|\*305-RU]] |
-| ḏyhw | ḏ + y-h-w | [[wiki/linear-a/words/D/DU_JA\|DU-JA]] |
 | ḏšnṭ | ḏ + š-n-ṭ | [[wiki/linear-a/words/D/DA_SI_star118\|DA-SI-\*118]] |
 | ḏʕyn | ḏ + ʿ-y-n | [[wiki/linear-a/words/D/DU_MA_I_NA\|DU-MA-I-NA]] |
 | ḏṯwʕ | ḏ + ṯ-w-ʕ | [[wiki/linear-a/words/D/DU_ZU_WA\|DU-ZU-WA]] |
 | ḥdṯ | ḥ-d-ṯ | [[wiki/linear-a/words/A/A_star325_ZA\|A-\*325-ZA]], [[wiki/linear-a/words/A/A_DU_ZA\|A-DU-ZA]], [[wiki/linear-a/words/U/U_star325_ZA\|U-\*325-ZA]], [[wiki/linear-a/words/U/U_DE_ZA\|U-DE-ZA]] |
-| ḥlb | ḥ-l-b | [[wiki/linear-a/words/O/OLE_plus_QIf\|OLE+QIf]] |
 | ḥll | ḥ-l-l | [[wiki/linear-a/words/O/OLE_plus_E\|OLE+E]] |
 | ḥmʔ | ḥ-m-ʾ | [[wiki/linear-a/words/E/E\|E]] |
 | ḥnn | ḥ-n-n | [[wiki/linear-a/words/A/A_NA_NE\|A-NA-NE]], [[wiki/linear-a/words/A/A_NA_NU\|A-NA-NU]] |
@@ -451,6 +448,7 @@ Entries grouped by a consonantal key of their `root` field. The key is lossy: it
 | ḥyy | ḥ-y-y | [[wiki/linear-a/words/A/A_JA\|A-JA]], [[wiki/linear-a/words/A/A_JU\|A-JU]], [[wiki/linear-a/words/J/JA_JA_etc_broken_end\|JA-JA-&#91;…&#93;]] |
 | ḥšš | ḥ-š-š | [[wiki/linear-a/words/A/A_SE_SI_NA\|A-SE-SI-NA]] |
 | ḫdkšqy | ḫ-d-k + š-q-y | [[wiki/linear-a/words/A/A_DA_KI_SI_KA\|A-DA-KI-SI-KA]] |
+| ḫlb | ḫ-l-b | [[wiki/linear-a/words/O/OLE_plus_QIf\|OLE+QIf]] |
 | ḫlṣ | ḫ-l-ṣ | [[wiki/linear-a/words/O/OLE_plus_A\|OLE+A]] |
 | ḫmr | ḫ-m-r | [[wiki/linear-a/words/E/E_plus_KA\|E+KA]], [[wiki/linear-a/words/V/VIN_plus_KA\|VIN+KA]] |
 | ḫss | ḫ-s-s | [[wiki/linear-a/words/T/TA_SA_ZA\|TA-SA-ZA]] |

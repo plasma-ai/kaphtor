@@ -12,7 +12,7 @@ reading: "dāg / *da-ke"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-10T16:50:26Z
-updated: 2026-12-13T19:09:36Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # DA*-KE* (057-069)
@@ -57,6 +57,6 @@ updated: 2026-12-13T19:09:36Z
 
 ## Notes
 
-Knossos four-sided bar CHIC_050, face b, counted 407 before 092\[ (CHIC 1996, 103), perhaps part of one bar with CHIC_051 (CHIC's "Peut-être \[+\] #051"). The same bar counts a-ma-ta₂\* 'maidservants' 250\[ and ta\*-pu₂\*-ta₂\* 'salt' 1,240\[. Rival: a short writing of da\*-ke\*-na\* dagān 'grain', counted 110 on the medallion CHIC_038.
+Knossos four-sided bar CHIC_050, face b, counted 407 before 092\[ (CHIC 1996, 103), perhaps part of one bar with CHIC_051 (CHIC's "Peut-être \[+\] #051"). The same bar lists a-ma-ta₂\* 'maidservants' 250\[ and ta\*-pu₂\*-ta₂\* 'salt' 1,240\[. Rival: a short writing of da\*-ke\*-na\* dagān 'grain', counted 110 on the medallion CHIC_038.
 
 <!-- END kaphtor:record -->

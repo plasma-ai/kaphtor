@@ -36,10 +36,10 @@
     "by_affiliation": {
       "aegean": 9,
       "anatolian": 1,
-      "egyptian": 11,
+      "egyptian": 12,
       "hurrian": 38,
       "indo_european": 2,
-      "semitic": 325,
+      "semitic": 324,
       "sumerian": 1,
       "unknown": {
         "total": 11,
@@ -51,10 +51,10 @@
       }
     },
     "by_family": {
-      "Egyptian": 11,
+      "Egyptian": 12,
       "Hurro-Urartian": 38,
       "Indo-European": 3,
-      "Semitic": 325,
+      "Semitic": 324,
       "Sumerian": 1,
       "unassigned": 20
     },
@@ -838,15 +838,15 @@
       "token": "A-DA-*21F-RI",
       "normalized": "ada21fri",
       "type": "personal_name",
-      "type_confidence": "CANDIDATE",
+      "type_confidence": "SPECULATIVE",
       "affiliation": "semitic",
       "language_family": "Semitic",
-      "affiliation_confidence": "CANDIDATE",
+      "affiliation_confidence": "SPECULATIVE",
       "affiliation_evidence": "lexicon_reading",
       "contact_ref": null,
       "lexicon_ref": "A-DA-*21F-RI",
-      "reading": "ha-dāhari",
-      "meaning": "the Charioteer (PN, √d-h-r 'dash, gallop'; *21F = ha)",
+      "reading": "ʾAdda-ḫāri",
+      "meaning": "personal name on the storm god Adda",
       "frequency": 1,
       "attestations": [
         "KH92"
@@ -5203,8 +5203,8 @@
       "affiliation_evidence": "lexicon_reading",
       "contact_ref": null,
       "lexicon_ref": "DU-JA",
-      "reading": "Ḏū-Ya",
-      "meaning": "personal name, 'He of Ya'",
+      "reading": "Ḏūya",
+      "meaning": "personal name, 'He of (a god)', the god left unnamed",
       "frequency": 1,
       "attestations": [
         "HT7a"
@@ -5233,7 +5233,7 @@
       "provenance": "manual",
       "bucket": "onomastic",
       "weak_cognates": [],
-      "note": "A man in the HT 7a list, DU-JA 4. Ḏū-Ya 'He of Ya', ḏū before a divine name as Tuttul's Ḏū-ʾIšḫara (Buck 2018, 352) and Ugarit's Zu-Aštarti (ORACC P347873). Rival: Tuya, the Nuzi name Tu-ú-ia (NPN 156)."
+      "note": "A man in the HT 7a list, DU-JA 4. Ḏūya 'He of (a god)', ḏū with the ending -ya, short for a name such as Tuttul's Ḏū-ʾIšḫara (Buck 2018, 352) and Ugarit's Zu-Aštarti (ORACC P347873); Ugarit has the short name Zuya (Kinlaw 1967, 137). Rival: Tuya, the Nuzi name Tu-ú-ia (NPN 156)."
     },
     {
       "token": "DU-MA-I-NA",
@@ -6560,14 +6560,14 @@
       "normalized": "ja21f",
       "type": "theonym",
       "type_confidence": "SPECULATIVE",
-      "affiliation": "semitic",
-      "language_family": "Semitic",
+      "affiliation": "egyptian",
+      "language_family": "Egyptian",
       "affiliation_confidence": "SPECULATIVE",
       "affiliation_evidence": "lexicon_reading",
       "contact_ref": null,
       "lexicon_ref": "JA-HA",
-      "reading": "Yāh(a)",
-      "meaning": "Yāh, divine name; deity receiving offerings alongside Baʿal on HT28b",
+      "reading": "Iaḥ",
+      "meaning": "Iah, the Egyptian moon god, receiving goods beside Baʿal on HT28b",
       "frequency": 2,
       "attestations": [
         "HT28a",
@@ -7596,7 +7596,7 @@
       "provenance": "manual",
       "bucket": "onomastic",
       "weak_cognates": [],
-      "note": "Reading from the lexicon (di Mino). The last word of ZA 14, against the original right edge (GORILA III 180–181). Mari Ya-wi-ya, Ya-wi-AN, Ya-wi-dIM (Huffmon 1965, 39, 70); rival √h-w-y, ia-wi-AN yahwî-ʾilu (Buck 2018, 336)."
+      "note": "Reading from the lexicon (di Mino). The last word of ZA 14, against the original right edge (GORILA III 180–181). Mari Ya-wi-ya, Ya-wi-AN, Ya-wi-dIM (Huffmon 1965, 39), of ḥwy 'live' (Streck 2000, 237, 245); rival √h-w-y, ia-wi-AN yahwî-ʾilu (Huffmon 1965, 159–160; Buck 2018, 336)."
     },
     {
       "token": "JE-DI",
@@ -7829,7 +7829,7 @@
       "affiliation_evidence": "lexicon_reading",
       "contact_ref": null,
       "lexicon_ref": "KA-JU",
-      "reading": "kallû",
+      "reading": "qallu",
       "meaning": "messenger, courier (title)",
       "frequency": 1,
       "attestations": [
@@ -9648,7 +9648,7 @@
     {
       "token": "KU-NI-TE",
       "normalized": "kunite",
-      "type": "title",
+      "type": "personal_name",
       "type_confidence": "SPECULATIVE",
       "affiliation": "semitic",
       "language_family": "Semitic",
@@ -9656,8 +9656,8 @@
       "affiliation_evidence": "lexicon_reading",
       "contact_ref": null,
       "lexicon_ref": "KU-NI-TE",
-      "reading": "kuhnēt",
-      "meaning": "priestess (fem. singular)",
+      "reading": "Kunnīt",
+      "meaning": "personal name, 'Honored'",
       "frequency": 1,
       "attestations": [
         "KH92"
@@ -9679,7 +9679,7 @@
       "provenance": "manual",
       "bucket": "onomastic",
       "weak_cognates": [],
-      "note": "Priestess (fem. singular)."
+      "note": "Personal name, 'Honored'."
     },
     {
       "token": "KU-PA-JA",
@@ -12837,7 +12837,7 @@
       "contact_ref": null,
       "lexicon_ref": "PI-TA-JA",
       "reading": "Bittaya",
-      "meaning": "personal name, 'daughter of Ya'",
+      "meaning": "personal name, 'Daughter', with the ending -ya",
       "frequency": 1,
       "attestations": [
         "HT6a"
@@ -12866,7 +12866,7 @@
       "provenance": "manual",
       "bucket": "onomastic",
       "weak_cognates": [],
-      "note": "A recipient in the HT 6a fig list, PI-TA-JA 24. Bitta-Ya 'daughter of Ya', as Alalakh Bittamalki and Ugarit Bitta-rapʾi, and Hebrew Bityāh, Bittĕ-Yâ (Steiner 1998, 396). Rivals: Pitaya, a hypocoristic in -ya on √p-t-ḥ 'open', as Amorite PATIḤ-UM; the Egyptian personal name ptjj."
+      "note": "A recipient in the HT 6a fig list, PI-TA-JA 24. Bittaya, a short name on bitt- 'daughter' with the ending -ya, beside Alalakh Bittamalki and Ugarit Bitta-rapʾi. Rivals: Bitta-Ya 'daughter of Ya', as Hebrew Bityāh, Bittĕ-Yâ (Steiner 1998, 396); Pitaya, a hypocoristic in -ya on √p-t-ḥ 'open', as Amorite PATIḤ-UM; the Egyptian personal name ptjj."
     },
     {
       "token": "PI-TA-KA-SE",

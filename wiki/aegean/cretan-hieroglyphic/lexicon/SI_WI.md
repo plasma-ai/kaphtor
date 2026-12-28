@@ -12,7 +12,7 @@ reading: "zīw"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-23T04:19:26Z
-updated: 2026-12-23T04:19:26Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # SI*-WI* (011-010)
@@ -29,7 +29,7 @@ updated: 2026-12-23T04:19:26Z
 |---|---|
 | Headword | SI\*-WI\* |
 | CH sequence | `011-010` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_011\|CH_011]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_010\|CH_010]]) |
-| Sign-value basis | 011=si SPECULATIVE; 010=wi SPECULATIVE |
+| Sign-value basis | 011=si SPECULATIVE (alt: i); 010=wi SPECULATIVE (alt: ro) |
 | Proposed reading | zīw |
 | Meaning | Radiance, 'glow, bloom' (personal name or epithet) |
 | Root | z-y-w |

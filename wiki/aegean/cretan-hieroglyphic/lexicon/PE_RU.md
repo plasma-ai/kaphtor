@@ -12,7 +12,7 @@ reading: "pirʾu"
 attestations: 9
 status: "SPECULATIVE"
 created: 2026-12-23T04:19:26Z
-updated: 2026-12-23T04:19:26Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # PE*-RU* (036-092)
@@ -65,6 +65,6 @@ updated: 2026-12-23T04:19:26Z
 
 ## Notes
 
-Legend of nine seals and sealings: prisms from Malia, Kastelli, Kythera and unrecorded find-places, the Quartier Mu nodule CHIC_131, the Malia Palace lame CHIC_109, broken after 092, and the MM IIA impression PE I (1/3) 001 on an amphora handle from Petras. CHIC prints 092 in italics, as doubtful, on α of CHIC_263. It stands beside ja-wi\* on CHIC_265 and CHIC_288 and beside ja-wi\*-re on CHIC_263 and CHIC_299; no seal carries both pe\*-ru\* and pe\*-ru\*-re.  pirʾu 'offspring', the short form of pe\*-ru\*-re pirʾ-ʾil, as ja-wi\* is of ja-wi\*-re: Akkadian pirʾu, pirḫu '1. shoot, offshoot, leaf, 2. offspring, descendants' (CAD P 416), the first element of Linear A PI-RU-E-JU Pirʾu-ʾēlu (PH 2). The ʾ goes unwritten. Old Babylonian has the same pair of names, Pirḫum alone and Pirḫi-ilišu 'Offspring-of-His-God' (CAD P 418). Rival: bēlu 'lord' (CAD B 191), its vowels exact, though Linear A writes Baʿal PU-RA₂ Bōl. Rival roots: Hebrew pərî 'fruit, offspring', with Syriac peryā 'descendants' (HALOT 967), the root of pi\*-ru 'fruit'; Ugaritic pr (II) 'young bull' (DULAT 667).
+Legend of nine seals and sealings: prisms from Malia, Kastelli, Kythera and unrecorded find-places, the Quartier Mu nodule CHIC_131, the Malia Palace lame CHIC_109, broken after 092, and the MM IIA impression PE I (1/3) 001 on an amphora handle from Petras. CHIC prints 092 in italics, as doubtful, on α of CHIC_263. It stands beside ja-wi\* on CHIC_265 and CHIC_288 and beside ja-wi\*-re on CHIC_263 and CHIC_299; no seal carries both pe\*-ru\* and pe\*-ru\*-re.  pirʾu 'offspring', the short form of pe\*-ru\*-re pirʾ-ʾil, as ja-wi\* is of ja-wi\*-re: Akkadian pirʾu, pirḫu '1. shoot, offshoot, leaf, 2. offspring, descendants' (CAD P 416), the first element of Linear A PI-RU-E-JU Pirʾu-ʾēlu (PH 2). The ʾ goes unwritten. Old Babylonian has the same pair of names, Pirḫum alone and Pirḫi-ilišu 'Offspring-of-His-God', and a later scribe at Emar wrote Pi-ir-i-Da-gan with no ḫ (CAD P 418). Descent is a common subject on later Anatolian Hieroglyphic seals, where REX.FILIUS 'king's son' is the owner's title on 177 of 1,172 (BONUS_SCRIBA). Rival: bēlu 'lord' (CAD B 191), its vowels exact, though Baʿal is PU-RA₂ Bōl in Linear A. Rival roots: Hebrew pərî 'fruit, offspring', with Syriac peryā 'descendants' (HALOT 967), the root of pi\*-ru 'fruit'; Ugaritic pr (II) 'young bull' (DULAT 667).
 
 <!-- END kaphtor:record -->

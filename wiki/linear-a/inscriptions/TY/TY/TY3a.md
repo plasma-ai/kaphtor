@@ -100,7 +100,7 @@ Unicode (Linear A block):
 | [[wiki/linear-a/words/O/OLE_plus_KI\|OLE+KI]] | kīnu | genuine, standard-grade oil (kīnu) | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/O/OLE_plus_U\|OLE+U]] | ʿuṣār | pressed oil (ʿuṣār) | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/N/NE_KI\|NE-KI]] |  | unread |  | unread |
-| [[wiki/linear-a/words/O/OLE_plus_QIf\|OLE+QIf]] | ḥilb | choicest olive oil (OLE with \*21F) | SPECULATIVE | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/O/OLE_plus_QIf\|OLE+QIf]] | ḫilb | choicest olive oil (OLE with \*21F) | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/O/OLE_plus_MI\|OLE+MI]] | mišḥā | anointing oil (mišḥā) | CANDIDATE | CANDIDATE (lexicon) |
 | A-DU-\[?\]-\[?\] |  | broken word |  |  |
 | [[wiki/linear-a/words/O/OLE_plus_KI_plus_U\|OLE+KI+U]] | kīnu ʿuṣār | standard-grade pressed olive oil (OLE+KI with U) | SPECULATIVE | SPECULATIVE (lexicon) |

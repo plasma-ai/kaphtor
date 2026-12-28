@@ -9,7 +9,7 @@ site: "Petras"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-21T15:12:00Z
+updated: 2026-12-30T15:35:39Z
 ---
 
 # PE_Hh_017—PE Hh 017
@@ -45,7 +45,7 @@ updated: 2026-12-21T15:12:00Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_080|CH_080]] (diagonal zigzag / Z-stroke), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross), [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_080|CH_080]] (straight stroke with a curving line to its right), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross), [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys).
 
 ## Source
 

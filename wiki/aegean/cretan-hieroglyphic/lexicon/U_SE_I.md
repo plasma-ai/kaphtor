@@ -12,7 +12,7 @@ reading: "Ḫušay"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-26T04:17:13Z
-updated: 2026-12-26T04:17:13Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # ḪU*-SE*-I* (017-053-008)
@@ -29,7 +29,7 @@ updated: 2026-12-26T04:17:13Z
 |---|---|
 | Headword | ḪU\*-SE\*-I\* |
 | CH sequence | `017-053-008` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_017\|CH_017]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_053\|CH_053]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_008\|CH_008]]) |
-| Sign-value basis | 017=ḫu SPECULATIVE; 053=se SPECULATIVE; 008=i SPECULATIVE |
+| Sign-value basis | 017=ḫu SPECULATIVE (alt: je); 053=se SPECULATIVE (alt: si); 008=i SPECULATIVE |
 | Proposed reading | Ḫušay |
 | Meaning | Ḫušay, '(My) brother is a gift' (personal name) |
 | Root | ʾ-ḫ + ṯ-y |

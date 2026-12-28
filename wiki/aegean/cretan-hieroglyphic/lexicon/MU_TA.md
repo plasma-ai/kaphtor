@@ -8,11 +8,11 @@ form: "MU*-TA*"
 tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.2
-reading: "mutu"
+reading: "mut"
 attestations: 71
 status: "SPECULATIVE"
 created: 2026-12-23T04:19:26Z
-updated: 2026-12-23T04:19:26Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # MU*-TA* (044-049)
@@ -29,8 +29,8 @@ updated: 2026-12-23T04:19:26Z
 |---|---|
 | Headword | MU\*-TA\* |
 | CH sequence | `044-049` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_044\|CH_044]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_049\|CH_049]]) |
-| Sign-value basis | 044=mu SPECULATIVE; 049=ta SPECULATIVE |
-| Proposed reading | mutu |
+| Sign-value basis | 044=mu SPECULATIVE (alt: me); 049=ta SPECULATIVE |
+| Proposed reading | mut |
 | Meaning | man, member |
 | Root | m-t |
 | Proto-Semitic | \*mi/ut- (ID 56) |
@@ -137,6 +137,6 @@ updated: 2026-12-23T04:19:26Z
 
 ## Notes
 
-Seal formula and account entry: mutu 'man', Amorite mutu (Buck 2019, 329), Akkadian mutu 'husband; man, warrior' (CAD M/2 313), Ugaritic mt 'man; individual, member' (DULAT 590–591), Hebrew mətîm 'men' (HALOT 653), the element of Mətûšāʾēl 'man of God' and Ugaritic mtbʿl (HALOT 653–654). Names at Alalakh and Emar have the spelling mu-ú-ta (Sanmartín 2024, 58). On the prism CHIC_240 the crouched man 001, the logogram MAN, stands beside it. On prisms it fills a face, often with mu\*-ṯ muṯu 'boy' on another (CHIC_264, 277, 295, 298, 301); on the Knossos medallions and bars it takes a number: 2 on CHIC_040, 634 on CHIC_042, 40 and 300 on CHIC_049, 420\[ on CHIC_050, 6 on CHIC_059. On the Knossos bar CHIC_056 it stands beside each of four amounts at about a tenth of it, the number of men for each: 46 beside 483, 85 beside 800, 44 beside 540, where CHIC prints 044 alone ("044 pour 044-&lt;049&gt; ?"), and 83 beside 800 (AM 1910.209; CHIC 1996, 108–109). Facchetti (2008, 280 Fig. 7) read the proportion as 'deficit?' and the group on seals as 'figlio' / 'piccolo?'. CHIC reads it by division on γ of CHIC_276 ("À lire γ1 044-005 et γ2 044-049 ?") and on α of CHIC_302 ("À diviser en 057-034 et 044-049 ?"). CHIC prints 049 in italics, as doubtful, on CHIC_188 α and CHIC_285 β, and both signs on CHIC_311 δ. Rivals: 044 as the logogram SIGILLUM 'seal' (Waal 2023, 185–190); with 044 as me\*, me-ta mit- (Tigre mit 'husband'); on the bars, Ugaritic mt (I) 'dead person' (DULAT 589).
+Seal formula and account entry: mut 'man', the a of ta being empty, as in u-mu-ta u-mut; tu is 058. Amorite mutu (Buck 2019, 329), Akkadian mutu 'husband; man, warrior' (CAD M/2 313), Ugaritic mt 'man; individual, member' (DULAT 590–591), Hebrew mətîm 'men' (HALOT 653), the element of Mətûšāʾēl 'man of God' and Ugaritic mtbʿl (HALOT 653–654). Mari has one man's name as mu-tu-bi-si-ir and mu-ut-bi-si-ir, another's as mu-tu-aš-kur and mu-ut-aš-kur (Streck 2000, 300); Huffmon puts the frequent mu-ut down to Akkadian influence (1965, 119). Ebla names end in -mu-ud, and names at Alalakh and Emar have mu-ú-ta (Sanmartín 2024, 57–58). Later Anatolian Hieroglyphic seals set the signs BONUS₂ 'good' and VIR₂ 'man' beside the owner's name, on 63 of 1,172 (BONUS_SCRIBA).On the prism CHIC_240 the crouched man 001, the logogram MAN, stands beside it. On prisms it fills a face, often with mu\*-ṯ muṯ 'boy' on another (CHIC_264, 277, 295, 298, 301); on the Knossos medallions and bars it takes a number: 2 on CHIC_040, 634 on CHIC_042, 40 and 300 on CHIC_049, 420\[ on CHIC_050, 6 on CHIC_059. On the Knossos bar CHIC_056 it stands beside each of four amounts at about a tenth of it, the number of men for each: 46 beside 483, 85 beside 800, 44 beside 540, where CHIC prints 044 alone ("044 pour 044-&lt;049&gt; ?"), and 83 beside 800 (AM 1910.209; CHIC 1996, 108–109). Facchetti (2008, 280 Fig. 7) read the proportion as 'deficit?' and the group on seals as 'figlio' / 'piccolo?'. CHIC reads it by division on γ of CHIC_276 ("À lire γ1 044-005 et γ2 044-049 ?") and on α of CHIC_302 ("À diviser en 057-034 et 044-049 ?"). CHIC prints 049 in italics, as doubtful, on CHIC_188 α and CHIC_285 β, and both signs on CHIC_311 δ. Rivals: 044 as the logogram SIGILLUM 'seal' (Waal 2023, 185–190); with 044 as me\*, me-ta mit- (Tigre mit 'husband'); on the bars, Ugaritic mt (I) 'dead person' (DULAT 589).
 
 <!-- END kaphtor:record -->

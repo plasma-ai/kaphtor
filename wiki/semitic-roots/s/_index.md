@@ -2,7 +2,7 @@
 name: wiki/semitic-roots/s
 desc: "Semitic roots whose first radical is s."
 created: 2026-10-22T17:38:31Z
-updated: 2026-11-10T05:25:35Z
+updated: 2026-12-28T22:16:11Z
 ---
 
 # wiki/semitic-roots/s
@@ -226,6 +226,8 @@ updated: 2026-11-10T05:25:35Z
 [[wiki/semitic-roots/s/4634_kiss|4634_kiss]]: Proto-Semitic *sVʕam-, 'kiss': reflexes in 7 language(s).
 
 [[wiki/semitic-roots/s/4635_help_benefit|4635_help_benefit]]: Proto-Semitic *sdy, 'help, benefit': reflexes in 3 language(s).
+
+[[wiki/semitic-roots/s/4722_Sin_the_moon_god|4722_Sin_the_moon_god]]: Proto-Semitic *sīn-, 'Sîn, the moon god': reflexes in 3 language(s).
 
 [[wiki/semitic-roots/s/762_sesame|762_sesame]]: Proto-Semitic *sim-sim-, 'sesame': reflexes in 5 language(s).
 

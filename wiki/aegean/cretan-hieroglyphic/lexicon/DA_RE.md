@@ -8,11 +8,11 @@ form: "DA*-Ṯ-RE"
 tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.2
-reading: "ḏā-ṯōri"
+reading: "ḏā-ṯōr"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-21T17:24:40Z
-updated: 2026-12-21T17:24:40Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # DA*-Ṯ-RE (057-005-031)
@@ -29,8 +29,8 @@ updated: 2026-12-21T17:24:40Z
 |---|---|
 | Headword | DA\*-Ṯ-RE |
 | CH sequence | `057-005-031` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_057\|CH_057]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_005\|CH_005]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_031\|CH_031]]) |
-| Sign-value basis | 057=da SPECULATIVE; 005=ṯ CANDIDATE; 031=re PROBABLE |
-| Proposed reading | ḏā-ṯōri |
+| Sign-value basis | 057=da SPECULATIVE; 005=ṯ CANDIDATE (alt: z); 031=re PROBABLE |
+| Proposed reading | ḏā-ṯōr |
 | Meaning | he of the bull (seal legend) |
 | Root | ḏ + ṯ-w-r |
 | Proto-Semitic | \*ṯawr- (ID 269) |
@@ -64,6 +64,6 @@ updated: 2026-12-21T17:24:40Z
 
 ## Notes
 
-Face b of the three-sided steatite prism CMS VI Add. 2, of unknown provenance, 057-005-031 (CMS VI.2, 695–696), the corrected reading of the 055 in Younger's list. Face a has 049-034-056.  ḏā-ṯōri 'he of the bull': ḏā 'he of', as in da\*-su-du ḏā-ŝadû 'he of the field', and 005 writing bare ṯ, as in mu\*-ṯ muṯu. One witness.
+Face b of the three-sided steatite prism CMS VI Add. 2, of unknown provenance, 057-005-031 (CMS VI.2, 695–696), the corrected reading of the 055 in Younger's list. Face a has 049-034-056.  ḏā-ṯōr 'he of the bull': ḏā 'he of', as in da\*-su-du ḏā-ŝadû 'he of the field', 005 writing bare ṯ, as in mu\*-ṯ muṯ, and re the final r, with no case vowel. One witness.
 
 <!-- END kaphtor:record -->

@@ -9,7 +9,7 @@ site: "Kastelli"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-19T00:36:20Z
+updated: 2026-12-28T22:03:11Z
 ---
 
 # CHIC_265—Three-sided prism #265
@@ -49,6 +49,16 @@ updated: 2026-12-19T00:36:20Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (leg (curved stroke in Douros)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_043|CH_043]] (axe-like head on a shaft), [[wiki/aegean/cretan-hieroglyphic/signs/CH_009|CH_009]] (mitten), [[wiki/aegean/cretan-hieroglyphic/signs/CH_036|CH_036]] (template / gate), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (lyre?).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | α: X 038-010 \| β: X 043-009 &gt;? \| γ: X 036-092 |
+| Words | JA-WI\*, QA\*-I\*, PE\*-RU\* |
+| Gloss | he gives life (ja-wi\*, Yawī) \| clan (qa\*-i\*, gayy) \| offspring (pe\*-ru\*, pirʾu) |
+| Notes | Three short legends, each after an X; CHIC finds the placing of the X unusual on all three faces, as on CHIC_258, and queries the direction of β. CHIC_302 likewise has 'clan' (qa\*-je\*-u\*) beside 'El gives life'. |
 
 ## Lexicon entries attested
 

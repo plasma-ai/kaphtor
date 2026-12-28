@@ -40,7 +40,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-HT 26a .3–4 U-NU-\*21F 5\[, whole and undotted, the numeral broken after (GORILA I 47): the last surviving entry under the cup heading \*406VAS+KE · \*312-TE-TE, after TA-TI 21 and MI-KI-SE-NA 15; side b counts men (VIR) under the same heading. \*21F writes the guttural: U-NU-\*21F spells ᵘʳᵘÚ-nu-ḫi, the town of a witness, 'man of Unuḫu', in a legal text from Ugarit (RS 17.251 \[PRU 4 236f.\]:19f.; RGTC 12/2, 324, location unknown).
+HT 26a .3–4 U-NU-\*21F 5\[, whole and undotted, the numeral broken after (GORILA I 47): the last surviving entry under the cup heading \*406VAS+KE · \*312-TE-TE, after TA-TI 21 and MI-KI-SE-NA 15; side b counts men (VIR) under the same heading. \*21F writes the guttural: U-NU-\*21F spells ᵘʳᵘÚ-nu-ḫi, the town of the witness Pilariya, 'man of Unuḫu', in a legal text from Ugarit (RS 17.251 \[PRU 4 236f.\]:19f.; RGTC 12/2, 324, location unknown). Rival: Egyptian wnḫ.w 'clothing' (Wb 1, 324.4), after MI-KI-SE-NA 'coverings' 15, with U for w.
 
 ### Cognates
 

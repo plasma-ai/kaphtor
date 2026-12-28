@@ -9,7 +9,7 @@ site: "Pinakiano"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-30T15:25:41Z
 ---
 
 # CHIC_276—Three-sided prism #276
@@ -48,7 +48,7 @@ updated: 2026-12-13T14:34:21Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_006|CH_006]] (toothed bar over forked legs), [[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]] (twin peaks / mountain), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_006|CH_006]] (crossed arms with open hands), [[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]] (twin peaks / mountain), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (Petschaft stamp seal), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms).
 
 ## Tiered reading / translation
 
@@ -57,7 +57,7 @@ updated: 2026-12-13T14:34:21Z
 | Tier | Tier 2 (CANDIDATE) |
 | Focus sequence | alpha: 042-038 &gt;&lt; \| beta: 031-006-034 &gt;&lt; \| gamma: 005-044-049 &gt;&lt; |
 | Words | A-JA, SU-QA\*-RE, MU\*-Ṯ, MU\*-TA\* |
-| Gloss | 'the Living One' (Goddess epithet / divine title, cf. Linear A SY Za 2 & PE Zc 4 A-JA) \| Sokar (su-qa\*-re, Sōkar) \| boy (mu\*-ṯ, muṯu) \| man (mu\*-ta\*, mutu) |
+| Gloss | 'the Living One' (Goddess epithet / divine title, cf. Linear A SY Za 2 & PE Zc 4 A-JA) \| Sokar (su-qa\*-re, Sōkar) \| boy (mu\*-ṯ, muṯ) \| man (mu\*-ta\*, mut) |
 | Notes | Pinakiano three-sided prism (CHIC 1996, 265). Face β, 031-006-034 with the direction open, is read from the right as su-qa\*-re, the three signs found in the deity slot of the Linear A libation formula; read the other way it gives re-qa\*-su. On γ one 044 stands between 005 and 049, and the CHIC editors ask whether to read it as 044-005 and 044-049, "À lire γ1 044-005 et γ2 044-049 ? (cf. #259, #283, #297 et surtout #298)", the pair that CHIC_277 has on two faces. |
 
 ## Lexicon entries attested

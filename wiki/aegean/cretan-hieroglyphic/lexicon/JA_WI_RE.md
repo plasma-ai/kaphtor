@@ -12,7 +12,7 @@ reading: "Yawī-ʾil"
 attestations: 25
 status: "SPECULATIVE"
 created: 2026-12-23T04:19:26Z
-updated: 2026-12-23T04:19:26Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # JA-WI*-RE (038-010-031)
@@ -29,7 +29,7 @@ updated: 2026-12-23T04:19:26Z
 |---|---|
 | Headword | JA-WI\*-RE |
 | CH sequence | `038-010-031` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_038\|CH_038]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_010\|CH_010]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_031\|CH_031]]) |
-| Sign-value basis | 038=ja PROBABLE; 010=wi SPECULATIVE; 031=re PROBABLE |
+| Sign-value basis | 038=ja PROBABLE; 010=wi SPECULATIVE (alt: ro); 031=re PROBABLE |
 | Proposed reading | Yawī-ʾil |
 | Meaning | El gives life (seal formula, personal name) |
 | Root | ḥ-w-y + ʾil |
@@ -42,14 +42,14 @@ updated: 2026-12-23T04:19:26Z
 
 | Language | Citation |
 |---|---|
-| Amorite | Ya-wi-AN, Ya-wi-i-la, names of ḥ-w-y with the god, beside Ya-wi-Dagan (Huffmon 1965, 39, 70–72) |
+| Amorite | Ya-wi-AN, Ya-wi-i-la, names of ḥ-w-y with the god, beside Ya-wi-Dagan (Huffmon 1965, 39; Streck 2000, 237, 245) |
 | Ugaritic | /ḥ-w/y-y/ (I) 'to live' (DULAT 374–375) |
 
 ## Symmetric multi-family rivals
 
 | Family | Assessment |
 |---|---|
-| Amorite | ia-wi-AN yahwî-ʾilu 'ʾIlu shall exist' (Buck 2018, 336; Gelb 1980, no. 3591) |
+| Amorite | ia-wi-AN yahwî-ʾilu 'ʾIlu shall exist' (Huffmon 1965, 159–160; Buck 2018, 336; Gelb 1980, no. 3591) |
 
 ## Linear A parallels
 
@@ -87,6 +87,6 @@ updated: 2026-12-23T04:19:26Z
 
 ## Notes
 
-Legend of twenty-five seals and sealings, most of them three- and four-sided prisms; the others are the elliptical seal CHIC_195, the eight-sided prism CHIC_314 from Neapolis, and impressions on a nodule and a sealing from Knossos (CHIC_162, CHIC_169). Find-places run from Knossos to Palaikastro, Zakros and the Petras prism PE S (3/4) 01 (CHIC 1996, 205–291). On the prisms it stands beside 036-092(-031), mu\*-ṯ (044-005) and mu\*-ta\* (044-049); no seal carries both ja-wi\*-re and ja-wi\* (038-010). CHIC places the X between 038 and 010 on CHIC_272 α and CHIC_298 γ.  Yawī-ʾil 'El gives life', the Mari names Ya-wi-AN and Ya-wi-i-la, of ḥ-w-y 'to live', beside Ya-wi-Dagan (Huffmon 1965, 39, 70–72). Bare ja-wi\* stands on fourteen seals, as ka-na\* Qanay is the short form of ka-na\*-re Qanāʾil. Its partner on seven prisms, 036-092-031, reads pe\*-ru\*-re pirʾ-ʾil 'Offspring of El', and on CHIC_272 γ i\*-wi\*-si\*-pi\* Yiwsip 'he adds' is a second name of the same build. Rival: yahwî-ʾilu 'ʾIlu shall exist', the reading of ia-wi-AN that Buck (2018, 336) gives (Gelb 1980, no. 3591).
+Legend of twenty-five seals and sealings, most of them three- and four-sided prisms; the others are the elliptical seal CHIC_195, the eight-sided prism CHIC_314 from Neapolis, and impressions on a nodule and a sealing from Knossos (CHIC_162, CHIC_169). Find-places run from Knossos to Palaikastro, Zakros and the Petras prism PE S (3/4) 01 (CHIC 1996, 205–291). On the prisms it stands beside 036-092(-031), mu\*-ṯ (044-005) and mu\*-ta\* (044-049); no seal carries both ja-wi\*-re and ja-wi\* (038-010). CHIC places the X between 038 and 010 on CHIC_272 α and CHIC_298 γ.  Yawī-ʾil 'El gives life', the Mari names Ya-wi-AN and Ya-wi-i-la, of ḥ-w-y 'to live', beside Ya-wi-Dagan (Huffmon 1965, 39; Streck 2000, 237, 245). Bare ja-wi\* stands on fourteen seals, as ka-na\* Qanay is the short form of ka-na\*-re Qanāʾil. Its partner on seven prisms, 036-092-031, reads pe\*-ru\*-re pirʾ-ʾil 'Offspring of El', and on CHIC_272 γ i\*-wi\*-si\*-pi\* Yiwsip 'he adds' is a second name of the same build. Streck takes ia-aḫ-wi-DINGIR and ia-wi-DINGIR as one name, Yaḥwī-ʾel 'the god has shown himself alive' (2000, 237, 245), and has Ia-wi-i-la as Yaḥwī-ʾila (272). Ugaritic yḥwy 'he gives life' is said of Baʿal (KTU 1.17 VI 30; DULAT 374–375). Rival: yahwî-ʾilu 'ʾIlu shall exist', from hwy 'be', the root under which Huffmon lists Ya-wi-AN (1965, 159–160), allowing ḥwy (72), and the reading of Buck (2018, 336; Gelb 1980, no. 3591).
 
 <!-- END kaphtor:record -->

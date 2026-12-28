@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/O
 desc: "Words whose first sign begins with O."
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-19T00:36:22Z
+updated: 2026-12-30T18:37:35Z
 ---
 
 # wiki/linear-a/words/O
@@ -31,7 +31,7 @@ updated: 2026-12-19T00:36:22Z
 
 [[wiki/linear-a/words/O/OLE_plus_QE_plus_DI|OLE_plus_QE_plus_DI]]: oil with flour and honey, a compound (A623). Lexicon, SPECULATIVE (tier 1).
 
-[[wiki/linear-a/words/O/OLE_plus_QIf|OLE_plus_QIf]]: ḥilb: choicest olive oil (OLE with *21F). Lexicon, SPECULATIVE (tier 1).
+[[wiki/linear-a/words/O/OLE_plus_QIf|OLE_plus_QIf]]: ḫilb: choicest olive oil (OLE with *21F). Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/O/OLE_plus_RA|OLE_plus_RA]]: raqḥ: perfumed olive oil (OLE with RA). Lexicon, SPECULATIVE (tier 1).
 

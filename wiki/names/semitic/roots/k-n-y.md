@@ -1,15 +1,15 @@
 ---
-name: wiki/names/semitic/roots/k-h-n-t
-title: "k-h-n-t"
+name: wiki/names/semitic/roots/k-n-y
+title: "k-n-y"
 desc: "1 name: KU-NI-TE."
 tags: ["names", "root", "semitic"]
 kind: "name_root"
-id: "semitic:k-h-n-t"
-created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+id: "semitic:k-n-y"
+created: 2026-12-30T18:37:37Z
+updated: 2026-12-30T18:37:37Z
 ---
 
-# k-h-n-t
+# k-n-y
 
 [[wiki/names/semitic/roots/_index|..]]
 
@@ -20,13 +20,13 @@ updated: 2026-11-11T23:39:03Z
 | Field | Value |
 |---|---|
 | Language layer | [[wiki/names/semitic/_index\|Semitic]] |
-| Proto-Semitic | \*kVhVn- (#2381) |
+| Proto-Semitic | \*kVnVy- (#1609) |
 | Names | 1 |
 
 ## Names from this root
 
 | Name | Reading | Meaning | Documents |
 |---|---|---|---|
-| [[wiki/names/semitic/names/KU_NI_TE\|KU-NI-TE]] | kuhnēt | priestess (fem. singular) | 1 |
+| [[wiki/names/semitic/names/KU_NI_TE\|KU-NI-TE]] | Kunnīt | personal name, 'Honored' | 1 |
 
 <!-- END kaphtor:record -->

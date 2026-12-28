@@ -9,7 +9,7 @@ site: "Crete (provenance uncertain)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-30T15:25:41Z
 ---
 
 # CHIC_285—Four-sided prism #285
@@ -47,7 +47,17 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_029|CH_029]] (branching fern / palm frond), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_029|CH_029]] (branching fern / palm frond), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (Petschaft stamp seal), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | α: 029-• \| β: \]044-049\[ &gt;&lt; |
+| Words | MU\*-TA\* |
+| Gloss | \[unread\] \| \] man (mu\*-ta\*, mut) \[ |
+| Notes | Face β is broken on both sides of the word, its direction open, and CHIC prints 049 in italics, as doubtful. A sign lost before 044 could make a longer word, as u\*-mu\*-ta\* and da\*-su-mu\*-ta\* are. The second sign of α cannot be read. |
 
 ## Lexicon entries attested
 

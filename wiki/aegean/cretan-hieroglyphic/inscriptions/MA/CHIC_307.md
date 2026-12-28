@@ -9,7 +9,7 @@ site: "Malia"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-30T15:25:41Z
 ---
 
 # CHIC_307—Four-sided prism #307
@@ -49,7 +49,7 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_013|CH_013]] (bull/calf head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross), [[wiki/aegean/cretan-hieroglyphic/signs/CH_028|CH_028]] (three-pronged plant / branch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar), [[wiki/aegean/cretan-hieroglyphic/signs/CH_041|CH_041]] (fringed rectangular frame with diagonal (textile/banner)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_013|CH_013]] (bull/calf head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross), [[wiki/aegean/cretan-hieroglyphic/signs/CH_028|CH_028]] (three-pronged plant / branch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar), [[wiki/aegean/cretan-hieroglyphic/signs/CH_041|CH_041]] (fringed rectangular frame with diagonal (textile/banner)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (Petschaft stamp seal).
 
 ## Tiered reading / translation
 
@@ -58,7 +58,7 @@ updated: 2026-12-07T22:45:49Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: X 019-013-049 \| beta: 070-028-031 &gt;? \| gamma: 070-031-056 &gt;&lt; \| delta: X 041-031-044 X &gt;&lt; |
 | Words | SA-RA-TA\*, RE-U\*-NA\*, DU-RE-NA\*, NU\*-RE-MU\* |
-| Gloss | queen (sa-ra-ta\*, šarratu) \| Rēʾûna, '(He is) our shepherd' (re-u\*-na\*, PN) \| Dūrna, '(He is) our fortress' (du-re-na\*, PN) \| Nurmû, 'Pomegranate' (nu\*-re-mu\*, PN) |
+| Gloss | queen (sa-ra-ta\*, šarrat) \| Rēʾûna, '(He is) our shepherd' (re-u\*-na\*, PN) \| Dūrna, '(He is) our fortress' (du-re-na\*, PN) \| Nurmû, 'Pomegranate' (nu\*-re-mu\*, PN) |
 | Notes | The authenticity of this prism is questioned, for its size, its childish engraving and its atypical text (CHIC 1996, 285). On the last point the editors compare CHIC_294, a genuine seal and a longer one. The direction of β, γ and δ is open; β and γ are read here from the last printed sign. |
 
 ## Lexicon entries attested

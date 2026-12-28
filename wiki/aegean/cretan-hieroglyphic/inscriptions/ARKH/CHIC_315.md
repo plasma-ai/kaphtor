@@ -9,7 +9,7 @@ site: "Archanes (Phourni)"
 period: "MM I A"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-29T14:25:45Z
 ---
 
 # CHIC_315—Four-sided bar #315
@@ -48,7 +48,17 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_095|CH_095]] (hooked curl), [[wiki/aegean/cretan-hieroglyphic/signs/CH_052|CH_052]] (stemmed cup).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_095|CH_095]] (hooked curl), [[wiki/aegean/cretan-hieroglyphic/signs/CH_052|CH_052]] (footed spouted pot).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 3 (PROBABLE) |
+| Focus sequence | I: 042-019 \| H: 019-095-052 |
+| Words | A-SA-SA-RA-NE |
+| Gloss | Yasharan, 'the upright one' (a-sa \| sa-ra-ne, Yaššarān) |
+| Notes | The Archanes formula on two of the bar's fourteen seal faces, both worn. CHIC prints 095 and 052 in italics, as doubtful. The possible signs on G and the lone signs on J and L are left untranslated. |
 
 ## Lexicon entries attested
 

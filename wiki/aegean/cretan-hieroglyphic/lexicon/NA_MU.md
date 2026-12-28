@@ -12,7 +12,7 @@ reading: "naʿmu"
 attestations: 7
 status: "SPECULATIVE"
 created: 2026-12-23T04:19:26Z
-updated: 2026-12-23T04:19:26Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # NA*-MU* (046-044)
@@ -64,6 +64,6 @@ updated: 2026-12-23T04:19:26Z
 
 ## Notes
 
-Legend of seven stone prisms, a face to itself on each. Its neighbours are ja-wi\*-re Yawī-ʾil 'El gives life' (CHIC_257, 269, 302, 314), ja-wi\* (CHIC_275), pe\*-ru\*-re 'offspring of El' (CHIC_257, 314) and mu\*-ta\* 'man' (CHIC_314). CHIC prints 046 in italics, as doubtful, on CHIC_269, where the face is broken before it, and a motif outside the script stands between the two signs on CHIC_314.  naʿmu 'grace, well-being', a wish on a seal beside the gift of life, or the short form of a name such as Amorite Naʿmu-Dagan. The ʿ goes unwritten, as in du-na\*-mi\* ḏū-naʿmi (CHIC_298), where 070 writes the na. Rival: with 046 as ri, li-mu, Ugaritic lỉm 'people, clan' (DULAT 483–484).
+Legend of seven stone prisms, a face to itself on each. Its neighbours are ja-wi\*-re Yawī-ʾil 'El gives life' (CHIC_257, 269, 302, 314), ja-wi\* (CHIC_275), pe\*-ru\*-re 'offspring of El' (CHIC_257, 314) and mu\*-ta\* 'man' (CHIC_314). CHIC prints 046 in italics, as doubtful, on CHIC_269, where the face is broken before it, and a motif outside the script stands between the two signs on CHIC_314.  naʿmu 'grace, well-being', a wish on a seal beside the gift of life, or the short form of a name such as Amorite Naʿmu-Dagan. The ʿ goes unwritten, as in du-na\*-mi\* ḏū-naʿmi (CHIC_298), where 070 writes the na. Old Babylonian scribes at Alalakh wrote one name with and without ḫ for the ʿ, na-(aḫ-)mi-ᵈda-gan, and left it out of um-mi-na-mi; the names na-aḫ-mu-um on the Euphrates and na-aḫ-mu at Emar have the -u (Sanmartín 2024, 69–70). Rival: with 046 as ri, li-mu, Ugaritic lỉm 'people, clan' (DULAT 483–484).
 
 <!-- END kaphtor:record -->

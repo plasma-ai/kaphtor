@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/K
 desc: "Words whose first sign begins with K."
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-23T04:19:26Z
+updated: 2026-12-30T18:37:34Z
 ---
 
 # wiki/linear-a/words/K
@@ -25,7 +25,7 @@ updated: 2026-12-23T04:19:26Z
 
 [[wiki/linear-a/words/K/KA_JE|KA_JE]]: Unread (role only): personal name; 1 occurrence(s).
 
-[[wiki/linear-a/words/K/KA_JU|KA_JU]]: kallû: messenger, courier (title). Lexicon, SPECULATIVE (tier 1).
+[[wiki/linear-a/words/K/KA_JU|KA_JU]]: qallu: messenger, courier (title). Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/K/KA_KI|KA_KI]]: Kakki: Kakki (Hurrian personal name). Lexicon, SPECULATIVE (tier 1).
 
@@ -185,7 +185,7 @@ updated: 2026-12-23T04:19:26Z
 
 [[wiki/linear-a/words/K/KU_NI_SU|KU_NI_SU]]: kunīšu: emmer (Akkadian loan). Lexicon, PROBABLE (tier 3).
 
-[[wiki/linear-a/words/K/KU_NI_TE|KU_NI_TE]]: kuhnēt: priestess (fem. singular). Lexicon, SPECULATIVE (tier 1).
+[[wiki/linear-a/words/K/KU_NI_TE|KU_NI_TE]]: Kunnīt: personal name, 'Honored'. Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/K/KU_NI_broken_both|KU_NI_broken_both]]: Unread (unread): no role; 1 occurrence(s).
 

@@ -9,7 +9,7 @@ site: "Crete (exact provenance unrecorded)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-10T16:50:26Z
+updated: 2026-12-30T15:25:41Z
 ---
 
 # CHIC_295—Four-sided prism #295
@@ -49,7 +49,7 @@ updated: 2026-12-10T16:50:26Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_029|CH_029]] (branching fern / palm frond), [[wiki/aegean/cretan-hieroglyphic/signs/CH_077|CH_077]] (pomegranate (paired dotted/seeded lobes / twin hanging fruits)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]] (twin peaks / mountain), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (Petschaft stamp seal), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_029|CH_029]] (branching fern / palm frond), [[wiki/aegean/cretan-hieroglyphic/signs/CH_077|CH_077]] (pomegranate (paired dotted/seeded lobes / twin hanging fruits)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]] (twin peaks / mountain), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)).
 
 ## Tiered reading / translation
 
@@ -58,7 +58,7 @@ updated: 2026-12-10T16:50:26Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: 044-049 \| beta: X 029-077-049 \| gamma: X 057-034-056 \| delta: X 044-005 {!} |
 | Words | MU\*-TA\*, TE\*-RU-TA\*, DA\*-SU-DU, MU\*-Ṯ |
-| Gloss | man (mu\*-ta\*, mutu) \| abundance (te\*-ru-ta\*, ṯarwat-) \| he of the field (da\*-su-du, ḏā-ŝadû) \| boy (mu\*-ṯ, muṯu), with a cat's head |
+| Gloss | man (mu\*-ta\*, mut) \| abundance (te\*-ru-ta\*, ṯarwat-) \| he of the field (da\*-su-du, ḏā-ŝadû) \| boy (mu\*-ṯ, muṯ), with a cat's head |
 | Notes | Dark grey jasper prism (HM 1537; CHIC 1996, 276–277): α 044-049; β X te\*-ru-ta\*; γ X da\*-su-du, with 056 in italics, as doubtful; δ X 044-005 and a cat's head. |
 
 ## Lexicon entries attested

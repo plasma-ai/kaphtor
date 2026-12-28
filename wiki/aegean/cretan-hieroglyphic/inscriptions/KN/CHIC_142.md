@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-11T18:48:41Z
+updated: 2026-12-28T22:03:11Z
 ---
 
 # CHIC_142—Nodule #142
@@ -48,6 +48,16 @@ updated: 2026-12-11T18:48:41Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_018|CH_018]] (canid or feline head with protruding tongue), [[wiki/aegean/cretan-hieroglyphic/signs/CH_039|CH_039]] (tall vertical cross-hatched lattice / stacked-X panel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | 018-039-005 0 |
+| Words | Ṯ-DI-KA\* |
+| Gloss | justice (ṯ-di-ka\*, ṣidqa) |
+| Notes | Two impressions of one seal on the nodule CHIC_024. The three signs stand in a ring with no cross, so the first is open; read here from 005. |
 
 ## Lexicon entries attested
 

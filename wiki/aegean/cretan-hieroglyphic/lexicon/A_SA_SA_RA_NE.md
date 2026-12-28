@@ -12,7 +12,7 @@ reading: "Yaššarān"
 attestations: 10
 status: "PROBABLE"
 created: 2026-12-03T00:51:40Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # A-SA-SA-RA-NE (042-019-019-095-052)
@@ -42,8 +42,11 @@ updated: 2026-12-13T14:34:21Z
 
 | Language | Citation |
 |---|---|
-| Hebrew | יְשֻׁרוּן Yəšurûn, the poetic name of Israel (HALOT 450; Deut 32:15; 33:5, 26; Isa 44:2) |
-| Ugaritic | yšr (I) 'uprightness, lawfulness' (DULAT 973) |
+| Eblaite | a-sar-a-nu Yašar-ānu, a personal name, 'the just one' (Pagan 1998 database, no. 808); a-sa-ar, a-sa-ra (GlOS 2, 377) |
+| Hebrew | יְשֻׁרוּן Yəšurûn, the poetic name of Israel (HALOT 450; Deut 32:15; 33:5, 26; Isa 44:2); Samaritan yāšāron (HALOT 450) |
+| Ugaritic | yšr (I) 'uprightness, lawfulness' (DULAT 973); ya-ša-ri-nu, a man's name (RS 19.41:7); ia-aš-ra-n\[u\] (GlOS 2, 377) |
+| Amorite | Ia-ša-ru-um, A-ša-ru-um Yašarum 'just' (Streck 2000, § 2.129) |
+| Sabaic | ysrn, a name, also Qatabanic (Harding 1971, 670); ysr 'cause to go straight, send' (Biella 232) |
 
 ## Linear A parallels
 
@@ -66,6 +69,6 @@ updated: 2026-12-13T14:34:21Z
 
 ## Notes
 
-Prepalatial and Protopalatial ivory, bone and stone seals bear it in two parts, a-sa \| sa-ra-ne, on two faces or two registers of one (KN S (4/4) 01, α; Del Freo 2024, 88–89); the Phourni bone cylinder CMS II,1 392 has it too. CHIC prints 095 in italics, as doubtful, on eight of the nine CHIC documents, and 052 on two; the five signs recur in the same split on all of them but CHIC_179, broken after 095, and stand whole and upright on CHIC_203. On each seal the break falls between the two SA, yaš \| šarān. SA-SA writes the geminate šš, as JA-SA-SA-RA-ME yaššaram does in Linear A, where a sign is doubled the same way in nouns: QA-QA-RU qaqqaru 'ground' (di Mino, Ya Diktu, 8 n. 17) and the name WI-SA-SA-NE Wiššān. A doubled middle radical forms Semitic adjectives of quality, as Hebrew ṣaddîq 'righteous', set beside yāšār in Deut 32:4, and qannāʾ 'jealous' in the divine epithet ʾēl qannāʾ (Exod 20:5); Mishnaic Hebrew has the nominal məyuššār 'made straight' (HALOT 449). Under √y-š-r, -RA-NE preserves the pre-Canaanite-shift -ān of \*Yaššarān (‘Yasharan’), the form behind Biblical Hebrew yəšūrūn ‘Jeshurun’, the poetic name of Israel (Deut 32:15; 33:5, 26; Isa 44:2), whose -ān &gt; -ōn &gt; -ūn shift matches coastal tribal zəbūlūn in Phoenician and northern Israelian (Rendsburg 1999, 28–29).
+Prepalatial and Protopalatial ivory, bone and stone seals bear it in two parts, a-sa \| sa-ra-ne, on two faces or two registers of one (KN S (4/4) 01, α; Del Freo 2024, 88–89); the Phourni bone cylinder CMS II,1 392 has it too. CHIC prints 095 in italics, as doubtful, on eight of the nine CHIC documents, and 052 on two; the five signs recur in the same split on all of them but CHIC_179, broken after 095, and stand whole and upright on CHIC_203. On each seal the break falls between the two SA, yaš \| šarān.  Ebla has the same name, a-sar-a-nu Yašar-ānu 'the just one' (Pagan 1998 database, no. 808), with a- for ya- as here and the same ending -ān. Of a- as a verbal prefix at Ebla, Krebernik (1988, 52) writes that it 'in all likelihood reflects' older /ya-/, and he reads the noun a-me-núm as /yaminum/ (y-m-n). The spelling a-sar-a-nu is also an Ebla noun, 'coat of armour', a culture word unrelated to y-š-r (Sanmartín 2024, 207–208). Amorite has the two spellings side by side, Ia-ša-ru-um and A-ša-ru-um (Streck 2000, § 2.129). SA-SA writes the geminate šš, as JA-SA-SA-RA-ME yaššaram does in Linear A, where a sign is doubled the same way in nouns: QA-QA-RU qaqqaru 'ground' (di Mino, Ya Diktu, 8 n. 17) and the name WI-SA-SA-NE Wiššān. A doubled middle radical forms Semitic adjectives of quality, as Hebrew ṣaddîq 'righteous', set beside yāšār in Deut 32:4, and qannāʾ 'jealous' in the divine epithet ʾēl qannāʾ (Exod 20:5); Mishnaic Hebrew has the nominal məyuššār 'made straight' (HALOT 449). Under √y-š-r, -RA-NE preserves the pre-Canaanite-shift -ān of \*Yaššarān (‘Yasharan’), the form behind Biblical Hebrew yəšūrūn ‘Jeshurun’, the poetic name of Israel (Deut 32:15; 33:5, 26; Isa 44:2), whose -ān &gt; -ōn &gt; -ūn shift matches coastal tribal zəbūlūn in Phoenician and northern Israelian (Rendsburg 1999, 28–29).  Ferrara, Montecchi and Valério, in 'What is the "Archanes Formula"?' (2021), find 095 closer in shape to Linear A AB 10 u than to AB 60 ra, and take the two groups as independent units, since a-sa also stands alone. They propose no reading.
 
 <!-- END kaphtor:record -->

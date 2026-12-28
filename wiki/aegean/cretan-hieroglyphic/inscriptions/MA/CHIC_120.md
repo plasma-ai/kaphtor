@@ -9,7 +9,7 @@ site: "Malia (Palace)"
 period: "MM III"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-12T16:14:37Z
+updated: 2026-12-28T22:03:11Z
 ---
 
 # CHIC_120—Tablet #120 (Malia)
@@ -60,15 +60,15 @@ updated: 2026-12-12T16:14:37Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | r.A: 073-049-013 \| v.A: X 008-019-013 \| |
 | Words | KU-TA\*-RA, JA-RE-TE, TI\*-DA\*-DU, I\*-SA-RA |
-| Gloss | members of the kutturu (ku-ta\*-ra, kuttur-) \| ja-re-te 100\[ \| Tīdaʿ-Haddu, 'Haddu knows' (ti\*-da\*-du, PN) \| upright (i\*-sa-ra, yišār) \| \]300 |
-| Notes | Malia Palace tablet (HM 1379; CHIC 1996, 174–175). The tablet CHIC_119 also has ku-ta\*-ra and ti\*-da\*-du. |
+| Gloss | members of the kutturu (ku-ta\*-ra, kuttur-) \| female mountain goats (ja-re-te, yaʿlet) 100\[ \| Tīdaʿ-Haddu, 'Haddu knows' (ti\*-da\*-du, PN) \| upright (i\*-sa-ra, yišār) \| \]300 |
+| Notes | Malia Palace tablet (HM 1379; CHIC 1996, 174–175). The tablet CHIC_119 also has ku-ta\*-ra and ti\*-da\*-du. The ring after ja-re-te is 100\[ or the sign 073 ku, and CHIC admits both; the count and the reading rest on the number. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/I_SA_RA\|I\*-SA-RA]] | `008-019-013` | Tier 1 (SPECULATIVE) | upright, straight |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_RE_TE\|JA-RE-TE]] | `038-031-025` | Tier 0 (UNASSIGNED) | unassigned group on a Malia tablet |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_RE_TE\|JA-RE-TE]] | `038-031-025` | Tier 1 (SPECULATIVE) | female mountain goats |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/KU_TA_RA\|KU-TA\*-RA]] | `073-049-013` | Tier 1 (SPECULATIVE) | kutturu, members of a profession |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/TI_DA_DU\|TI\*-DA\*-DU]] | `050-057-056` | Tier 1 (SPECULATIVE) | Tīdaʿ-Haddu, 'Haddu knows' (personal name) |
 

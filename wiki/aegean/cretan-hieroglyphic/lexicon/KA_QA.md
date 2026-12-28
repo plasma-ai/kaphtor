@@ -12,7 +12,7 @@ reading: "Kakka"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-23T04:19:26Z
-updated: 2026-12-23T04:19:26Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # KA*-QA* (018-043)
@@ -29,7 +29,7 @@ updated: 2026-12-23T04:19:26Z
 |---|---|
 | Headword | KA\*-QA\* |
 | CH sequence | `018-043` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_018\|CH_018]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_043\|CH_043]]) |
-| Sign-value basis | 018=ka SPECULATIVE; 043=qa SPECULATIVE |
+| Sign-value basis | 018=ka SPECULATIVE; 043=qa SPECULATIVE (alt: da) |
 | Proposed reading | Kakka |
 | Meaning | Kakka (divine or personal name) |
 | Root | k-k |

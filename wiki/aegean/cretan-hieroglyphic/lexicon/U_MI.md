@@ -12,7 +12,7 @@ reading: "ʾumm-"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-25T21:45:17Z
-updated: 2026-12-25T21:45:17Z
+updated: 2026-12-30T20:00:31Z
 ---
 
 # U*-MI* (028-040)
@@ -60,6 +60,6 @@ updated: 2026-12-25T21:45:17Z
 
 ## Notes
 
-Before 004 WOMAN and the number 550 on the Knossos bar CHIC_049, which also counts men, mu-ta, at 40 and 300 (CHIC 1996, 100–101). The picture says what is counted, as in Linear B, where a word is followed by WOMAN and a number (ki-ni-di-ja WOMAN 21, PY Aa 792). Egyptian closes mw.t 'mother' with a seated woman, and one Anatolian sign serves for both woman and mother.  Linear A has the word in U-MI-NA-SI 'my mother is exalted'. Like mu-ta 'men', u-mi has no plural ending before its number, where Akkadian has the plural ummātu. No Semitic account found so far counts women under the word 'mothers'. One witness.
+Before 004 WOMAN and the number 550 on the Knossos bar CHIC_049, which also lists men, mu-ta, at 40 and 300 (CHIC 1996, 100–101). The picture shows what is counted, as in Linear B, where a word is followed by WOMAN and a number (ki-ni-di-ja WOMAN 21, PY Aa 792). Egyptian closes mw.t 'mother' with a seated woman, and one Anatolian sign serves for both woman and mother.  Linear A has the word in U-MI-NA-SI 'my mother is exalted'. Like mu-ta 'men', u-mi has no plural ending before its number, where Akkadian has the plural ummātu. No Semitic account found so far counts women under the word 'mothers'. One witness.
 
 <!-- END kaphtor:record -->

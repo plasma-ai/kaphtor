@@ -9,7 +9,7 @@ site: "Sitia (provenance uncertain)"
 period: "MR I"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-10T16:50:26Z
+updated: 2026-12-30T15:25:41Z
 ---
 
 # CHIC_290—Four-sided prism #290
@@ -49,7 +49,7 @@ updated: 2026-12-10T16:50:26Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_051|CH_051]] (upright dagger / spearhead with tang and pommel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_077|CH_077]] (pomegranate (paired dotted/seeded lobes / twin hanging fruits)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_016|CH_016]] (long-horned goat / agrimi head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_033|CH_033]] (pinwheel / spiral cross (swastika)).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (Petschaft stamp seal), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_051|CH_051]] (upright dagger / spearhead with tang and pommel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_077|CH_077]] (pomegranate (paired dotted/seeded lobes / twin hanging fruits)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_016|CH_016]] (long-horned goat / agrimi head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_033|CH_033]] (pinwheel / spiral cross (swastika)).
 
 ## Tiered reading / translation
 
@@ -58,8 +58,8 @@ updated: 2026-12-10T16:50:26Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | β: 044-049 \| γ: X 051-031-005 \| δ: 077-016-033 &gt;&lt; |
 | Words | MU\*-TA\*, PA\*-RE-Ṯ, DA\*-KI-RU |
-| Gloss | man (mu\*-ta\*, mutu) ‖ dweller in the open country (pa\*-re-ṯ, parez) ‖ Ḏākiru (da\*-ki-ru, a man's name) |
-| Notes | Seal of one man, with his name on face δ, read leftward from 033; CHIC leaves the direction open. The Petras seal PE S (1/1) 01 has the same group with 049 after it, 077-016-033-049, which favours the other order, ru-ki-da\*. |
+| Gloss | man (mu\*-ta\*, mut) ‖ dweller in the open country (pa\*-re-ṯ, parez) ‖ Ḏākiru (da\*-ki-ru, a man's name) |
+| Notes | Seal of one man, with his name on face δ, read leftward from 033; CHIC leaves the direction open. |
 
 ## Lexicon entries attested
 

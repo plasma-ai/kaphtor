@@ -12,7 +12,7 @@ reading: "Peqīdye"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-23T04:19:26Z
-updated: 2026-12-23T04:19:26Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # PE*-KA-I*-DU-JE* (036-047-009-056-062)
@@ -42,15 +42,17 @@ updated: 2026-12-23T04:19:26Z
 
 | Language | Citation |
 |---|---|
-| Hebrew | pāqîd, construct pəqîd 'overseer, officer' (Jer 20:1; 2 Chr 24:11; HALOT 960) |
-| Amorite | PAQID-UM, PA-GI-DU-UM, a personal name (Gelb 1980, no. 5132) |
+| Hebrew | pāqîd 'overseer, officer' (Jer 20:1; 2 Chr 24:11; HALOT 960) |
+| Akkadian | pāqidu 'provider, overseer, caretaker', OB, Mari, SB (CAD P 137); Middle Assyrian pa-qi-da-a, a woman's name (BATSH 18, 74:15; 75:45) |
+| Amorite | pa-gi-du-um 'carer', a personal name (Gelb 1980, no. 5132; GlOS 2, 126); bi-iq-da-tum (Gelb 1980, no. 1229) |
+| Eblaite | ib-gi-du, a personal name (GlOS 2, 126) |
 | Ugaritic | p-q-d 'to command' (DULAT 667) |
 
 ## Symmetric multi-family rivals
 
 | Family | Assessment |
 |---|---|
-| Hebrew | the title pəqîd 'overseer' with -ye 'my': 'my overseer' |
+| Hebrew | the title pāqîd 'overseer' with -ye 'my': 'my overseer' |
 
 ## Linear A parallels
 
@@ -64,6 +66,6 @@ updated: 2026-12-23T04:19:26Z
 
 ## Notes
 
-The whole legend of a seal stamped twice on a clay pellet from Quartier Mu at Malia, CHIC_126, X 036-047-009-056-062 (HM 1052; CHIC 1996, 187).  Peqīdye 'Overseer', a personal name: pe\*-ka-i\*-du is pəqīd 'overseer', ka-i\* writing qī as sa-i\* writes śī in na\*-sa-i\* naśīʾ 'chief', and -je\* is the ending of Linear A names such as RI-TA-JE Lītāy. Hebrew pāqîd, construct pəqîd 'overseer, officer' (Jer 20:1; 2 Chr 24:11; HALOT 960), the Amorite name PA-GI-DU-UM (Gelb 1980, no. 5132) and Ugaritic pqd 'to command' (DULAT 667). One witness. Rival: the title with -ye 'my', 'my overseer'.
+The whole legend of a seal stamped twice on a clay pellet from Quartier Mu at Malia, CHIC_126, X 036-047-009-056-062 (HM 1052; CHIC 1996, 186–187). The signs stand in a circle, the cross between 062 and 036, and 047 lies in the curve of 036. CHIC has the group readable either way.  Peqīdye 'Overseer', a personal name, has ka-i\* for qī, as na\*-sa-i\* naśīʾ 'chief' has sa-i\* for śī, and the ending -je\* of Linear A names such as RI-TA-JE Lītāy. The Amorite name is pa-gi-du-um 'carer' (Gelb 1980, no. 5132; GlOS 2, 126), and a woman of Dūr-Katlimmu is pa-qi-da-a in Middle Assyrian (BATSH 18, 74:15), with a short ending too. Names with the verb are ib-gi-du at Ebla, ia-ap-ki-id-DINGIR at Tell Rimah and ip-qí-du at Emar (GlOS 2, 126). As titles, Akkadian has pāqidu 'provider, overseer, caretaker' (CAD P 137) and Hebrew pāqîd 'overseer, officer' (Jer 20:1; 2 Chr 24:11; HALOT 960). In both titles, and in pa-gi-du-um and pa-qi-da-a, the first vowel is a. 036 stands for pa in pe\*-du-re Padû-ʾil as well, and for pi in pe\*-ru\* pirʾu. One witness. Rival: the title with -ye 'my', 'my overseer'.
 
 <!-- END kaphtor:record -->

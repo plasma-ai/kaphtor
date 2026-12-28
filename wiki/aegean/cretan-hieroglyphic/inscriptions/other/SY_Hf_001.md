@@ -9,7 +9,7 @@ site: "Kato Syme"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-28T22:03:11Z
 ---
 
 # SY_Hf_001—SY Hf 01
@@ -42,6 +42,12 @@ updated: 2026-12-07T22:45:49Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_171|CH_\*171]] (curved three-lobed botanical spray logogram (CHIC \*171)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_159|CH_\*159]] (barley / grain stalk logogram (HORD, CHIC \*159)).
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/171\|\*171]] | `\*171` | Tier 1 (SPECULATIVE) | olive oil |
 
 ## Source
 

@@ -12,7 +12,7 @@ reading: "nata(n) Šašana"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-26T04:17:13Z
-updated: 2026-12-26T04:17:13Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # NA*-TA₂*-SA-SA*-NA* (070-061-019-045-070)
@@ -29,7 +29,7 @@ updated: 2026-12-26T04:17:13Z
 |---|---|
 | Headword | NA\*-TA₂\*-SA-SA\*-NA\* |
 | CH sequence | `070-061-019-045-070` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_070\|CH_070]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_061\|CH_061]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_019\|CH_019]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_045\|CH_045]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_070\|CH_070]]) |
-| Sign-value basis | 070=na SPECULATIVE; 061=ta₂ SPECULATIVE; 019=sa PROBABLE; 045=sa SPECULATIVE |
+| Sign-value basis | 070=na SPECULATIVE; 061=ta₂ SPECULATIVE; 019=sa PROBABLE; 045=sa SPECULATIVE; 070=na SPECULATIVE |
 | Proposed reading | nata(n) Šašana |
 | Meaning | Šašana gave |
 | Root | n-t-n |

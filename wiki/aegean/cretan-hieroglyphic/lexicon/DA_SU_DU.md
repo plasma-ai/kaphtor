@@ -12,7 +12,7 @@ reading: "ḏā-ŝadû"
 attestations: 10
 status: "SPECULATIVE"
 created: 2026-12-03T00:51:40Z
-updated: 2026-12-12T16:14:37Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # DA*-SU-DU (057-034-056)
@@ -74,6 +74,6 @@ updated: 2026-12-12T16:14:37Z
 
 ## Notes
 
-Seal formula on nine seals (steatite, jasper and carnelian: Mochlos, Palaikastro, Malia, Sitia, Petras and unknown sites), stamped three times on the Malia sealing CHIC_173. CHIC prints 056 in italics, as doubtful, on CHIC_281 β and CHIC_295 γ, and all three signs on CHIC_244 β. It shares a seal with mu\*-ta\* four times and with ja-wi\*-re twice, PE S (3/4) 01 adding pe\*-ru\*-re. Without da\*, su-du 'field' is counted 6,400 on the Knossos bar CHIC_049.  ḏā 'he of' stands before the noun, as in Linear A DA-MI-NU Ḏā-Mīnu 'He of the Portion', which keeps -u after ḏā as -du does here. CHIC_296 has mu\*-ta\* 'man', se\*-ja-di 'hunter' and da\*-su-du on three faces, the words of Esau, 'a man who knew the hunt, a man of the field' (Gen 25:27). Here su writes u where ŝadû has a, and se\*-ja-di stands on a face whose direction is open. The prism CMS VI Add. 2 has 049-034-056, ta\*-su-du, unexplained. Rival: 'he of the council', which has the u of su, beside mu\*-ta\* 'man' as Job 19:19 has mətê sôdî 'the men of my council'; the one Ugaritic sd stands in an unclear passage (KTU 1.20 I 4; DULAT 742).
+Seal formula on nine seals (steatite, jasper and carnelian: Mochlos, Palaikastro, Malia, Sitia, Petras and unknown sites), stamped three times on the Malia sealing CHIC_173. CHIC prints 056 in italics, as doubtful, on CHIC_281 β and CHIC_295 γ, and all three signs on CHIC_244 β. It shares a seal with mu\*-ta\* four times and with ja-wi\*-re twice, PE S (3/4) 01 adding pe\*-ru\*-re. Without da\*, su-du 'field' is counted 6,400 on the Knossos bar CHIC_049.  ḏā 'he of' stands before the noun, as in Linear A DA-MI-NU Ḏā-Mīnu 'He of the Portion', which keeps -u after ḏā as -du does here. Ugaritic has the same build in bʿl šd 'farm labourer' (KTU 4.183 I 1; 4.609:53; DULAT 796), and nʿrm šdym 'serving lads, labourers in the fields' (KTU 4.868:4; DULAT 799). Egyptian sḫ.tj 'peasant, fieldworker' is built on the word for 'field' in the same way (Wb 4, 231–232). Among the names at Ebla are sa-du and sa-du-um, which Sanmartín compares with 'field' (2024, 272). CHIC_296 has mu\*-ta\* 'man', se\*-ja-di 'hunter' and da\*-su-du on three faces, the words of Esau, 'a man who knew the hunt, a man of the field' (Gen 25:27). Here su writes u where ŝadû has a, and se\*-ja-di stands on a face whose direction is open. The prism CMS VI Add. 2 has 049-034-056, ta\*-su-du taṣūdu 'she hunts', a different word. Rival: 'he of the council', which has the u of su, beside mu\*-ta\* 'man' as Job 19:19 has mətê sôdî 'the men of my council'; the one Ugaritic sd stands in an unclear passage (KTU 1.20 I 4; DULAT 742).
 
 <!-- END kaphtor:record -->

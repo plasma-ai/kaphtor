@@ -12,7 +12,7 @@ confidence_score: 0.45
 reading: "kīnu"
 attestations: ["HT8a", "HT18", "HT28a", "HT42+59", "HT44a", "HT50a", "HT50b", "HT56b", "HT91", "HT101", "HT116a", "HT125a", "HT129", "HT140", "TY3a", "TY3b", "ZA18a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-30T18:37:35Z
 ---
 
 # OLE+KI
@@ -41,7 +41,7 @@ updated: 2026-12-13T14:34:21Z
 
 ### Note
 
-OLE with the KI adjunct marks an oil subtype, 21 tokens on 17 documents at Haghia Triada, Tylissos and Zakros. kīnu 'true, standard': Akk. kīnu 'true, reliable, correct, normal, legitimate' (CAD K 389), Heb. kēn 'correct, right' (HALOT 482). Cf. KI-NU (ARKH 3a), read Kīnu, the full word or a personal name. Weak point: no Semitic text records a 'genuine' oil.
+OLE with the KI adjunct marks an oil subtype, 21 tokens on 17 documents at Haghia Triada, Tylissos and Zakros. kīnu 'true, standard': Akk. kīnu 'true, reliable, correct, normal, legitimate' (CAD K 389), Heb. kēn 'correct, right' (HALOT 482). Cf. KI-NU (ARKH 3a), read Kīnu, the full word or a personal name. Old Assyrian merchants use kīnu of silver 'of the proper quality' (CAD K 392); no Semitic text on record has it of oil.
 
 ### Cognates
 

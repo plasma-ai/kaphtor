@@ -12,7 +12,7 @@ confidence_score: 0.35
 reading: "ʾidmat"
 attestations: ["ARZf1", "ARZf2"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-30T15:33:08Z
 ---
 
 # I-DA-MA-TE
@@ -52,7 +52,8 @@ Rival: a compound of I-DA (Mount Ida; see I-DA) and MA-TE (‘Mother of Ida’),
 | Language | Comparison |
 |---|---|
 | Ugaritic | dmt "tower", in "the tower of the mother of(?) the god\[s(?)" (KTU 2.31:46; DULAT 272); the town dmt, syllabic du-ma-tu (DULAT 272), and dmtqdš, a royal farm of the sanctuary (DULAT 272) |
-| Akkadian | dimtu "tower; fortified area, settlement; district" (CAD D 144–147; Huehnergard 1997) |
+| Akkadian | dimtu, variant dāmtu, "tower; fortified area, settlement; district" (CAD D 144–147; Huehnergard 1997; Kogan 2025, 4 n. 10) |
+| Amorite | damtum "tower" in names at Mari, as damtī-Eraḫ "the moon god is my tower" (Cavigneaux 2019, 27–28); cf. damtum "domain, estate", in the Amorite spelling da-am-tim (ARM 4 86:38; Cavigneaux 2019, 25; the sense, 27) |
 | Old Syrian | dimat 'pillar, tower' (Ebla ti-ma-ti), dumt 'tower' (Ugarit syll. du-ma-tu, du-ma-at-qi-id-ši); prothetic ʔi- parallel in Eblaite ʔidmaʕt 'tear' (ì-ti-ma-a-tum, root d-m-ʿ) (GlOS 1, 147) |
 | Linear A | DA-MA-TE, the unprefixed base (KY Za 2) |
 | Linear B | da-ma-te, PY En 609.1, read δάμαρτες 'household estates' or Δαμάτηρ (DMic I 151) |
@@ -60,7 +61,7 @@ Rival: a compound of I-DA (Mount Ida; see I-DA) and MA-TE (‘Mother of Ida’),
 
 ### Source
 
-di Mino; Marinatos 1951; GORILA IV; Pugliese Carratelli 1957; Younger 2023; Sakellarakis and Olivier 1994; Tropper 2000; GlOS 1; Lipiński 1997; HALOT
+di Mino; Marinatos 1951; GORILA IV; Pugliese Carratelli 1957; Younger 2023; Sakellarakis and Olivier 1994; Tropper 2000; GlOS 1; Lipiński 1997; HALOT; Kogan 2025; Cavigneaux 2019
 
 ## Attestations
 

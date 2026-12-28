@@ -12,7 +12,7 @@ reading: "pārūr"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-23T04:19:26Z
-updated: 2026-12-23T04:19:26Z
+updated: 2026-12-30T20:00:31Z
 ---
 
 # PA*-RU*-RU* (051-092-092)
@@ -48,7 +48,7 @@ updated: 2026-12-23T04:19:26Z
 
 | Family | Assessment |
 |---|---|
-| Akkadian | parru 'lamb, young sheep' (AHw. 834), Syriac parrā 'lamb' (Brock. 591) |
+| Akkadian | parūru, pa-ru-ru, 'a form of malt' (CAD P 211); parru 'lamb, young sheep' (AHw. 834), Syriac parrā 'lamb' (Brock. 591) |
 
 ## Attestations
 
@@ -58,6 +58,6 @@ updated: 2026-12-23T04:19:26Z
 
 ## Notes
 
-The clay plate CHIC_318 from Quartier Mu at Malia, incised after firing, 051-092-092, read either way (MASM M 68/151; CHIC 1996, 297). CHIC prints 051 in italics, as doubtful: its drawing is rough, and 037 is possible.  pārūr 'cooking pot', a vessel named on a vessel: Hebrew pārûr, the pot of the manna (Num 11:8), of Gideon's broth (Judg 6:19) and of the priest's fork at Shiloh (1 Sam 2:14) (HALOT 964), of \*parr- 'vessel, pot'. One witness. Rival: parr 'lamb', Akkadian parru (AHw. 834); with 037 = wa, wa\*-ru\*-ru\*, and leftward ru\*-ru\*-pa\*, give no word.
+The clay plate CHIC_318 from Quartier Mu at Malia, incised after firing, 051-092-092, read either way (MASM M 68/151; CHIC 1996, 297). CHIC prints 051 in italics, as doubtful: its drawing is rough, and 037 is possible.  pārūr 'cooking pot', a vessel named on a vessel: Hebrew pārûr, the pot of the manna (Num 11:8), of Gideon's broth (Judg 6:19) and of the priest's fork at Shiloh (1 Sam 2:14; HALOT 964), of \*parr- 'vessel, pot'. The object is a shallow plate, 16.5 cm across, and its three signs stand far apart around the centre, so that the first of them is open. One witness. Rival: Akkadian parūru, pa-ru-ru, 'a form of malt' (CAD P 211), known from Standard Babylonian, for what the plate held. Rival: parr 'lamb', Akkadian parru (AHw. 834); with 037 = wa, wa\*-ru\*-ru\*, and leftward ru\*-ru\*-pa\*, give no word.
 
 <!-- END kaphtor:record -->

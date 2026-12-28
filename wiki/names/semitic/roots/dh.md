@@ -6,7 +6,7 @@ tags: ["names", "root", "semitic"]
 kind: "name_root"
 id: "semitic:ḏ"
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-29T14:25:45Z
 ---
 
 # ḏ
@@ -33,7 +33,7 @@ updated: 2026-11-11T23:39:03Z
 | [[wiki/names/semitic/names/DA_QE_RA\|DA-QE-RA]] | ḏā-Qīra | the (district) of Qīr, the walled town; heading opposite KA-PA 'village' | 3 |
 | [[wiki/names/semitic/names/DA_SI_star118\|DA-SI-\*118]] | Ḏā-šiṭṭa | those of Acacia (gentilic, a roster unit) | 4 |
 | [[wiki/names/semitic/names/DA_TU\|DA-TU]] | ḏātu | She of (…), a woman named by her house (personal name; feminine of ḏū 'he of') | 1 |
-| [[wiki/names/semitic/names/DU_JA\|DU-JA]] | Ḏū-Ya | personal name, 'He of Ya' | 1 |
+| [[wiki/names/semitic/names/DU_JA\|DU-JA]] | Ḏūya | personal name, 'He of (a god)', the god left unnamed | 1 |
 | [[wiki/names/semitic/names/DU_MA_I_NA\|DU-MA-I-NA]] | ḏū-maʿīna | He of the Spring (personal name; ḏū 'he of' + maʿīn 'spring, flowing water') | 1 |
 | [[wiki/names/semitic/names/DU_NE_MI\|DU-NE-MI]] | ḏū-naʿmi | He of Grace (personal name; ḏū 'he of' + naʿm 'grace, pleasantness') | 1 |
 | [[wiki/names/semitic/names/DU_RU_WI\|DU-RU-WI]] | ḏu-l(e)wī | the Levite (ethnonymic designation) | 1 |

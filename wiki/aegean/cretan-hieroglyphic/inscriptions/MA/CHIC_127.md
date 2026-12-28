@@ -9,7 +9,7 @@ site: "Malia (Quartier Mu)"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-28T22:03:11Z
 ---
 
 # CHIC_127—Clay pellet #127
@@ -49,11 +49,21 @@ updated: 2026-12-07T22:45:49Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_062|CH_062]] (headed pin / vertical stylus), [[wiki/aegean/cretan-hieroglyphic/signs/CH_040|CH_040]] (ship).
 
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | 062-040 &gt;&lt; |
+| Words | JE\*-MI\* |
+| Gloss | Yamm, the god Sea (je\*-mi\*, yemm), or a personal name built on his |
+| Notes | Impression of a seal whose whole legend is this word. CHIC has it readable either way. CHIC_171 has the same word from another seal. |
+
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/JE_MI\|JE\*-MI\*]] | `062-040` | Tier 1 (SPECULATIVE) | Sea; Yamm, the god Sea |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/JE_MI\|JE\*-MI\*]] | `062-040` | Tier 1 (SPECULATIVE) | Yamm, the god Sea, or a personal name built on his |
 
 ## External viewers and seal records
 

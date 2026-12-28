@@ -12,7 +12,7 @@ reading: "šamār-"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-25T21:45:17Z
-updated: 2026-12-25T21:45:17Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # SA*-MA*-RE (081-055-031)
@@ -54,6 +54,6 @@ updated: 2026-12-25T21:45:17Z
 
 ## Notes
 
-The one word on the clay medallion CHIC_077 from Malia Quartier Mu, its back blank (CHIC 1996, 130–131). The line is marked &gt;&lt;, to be read either way; it is read from the rayed ring, 081, at the left. CHIC prints 031 in italics, as doubtful, and notes that it lacks its stem.  The vowels are those of Arabic šamār. At Nuzi fennel is delivered by gardeners with other spices and listed among aromatics for a physician (CAD Š/3 9), and the Mycenae tablets count it, ma-ra-tu-wo, among spices. A plant suits the medallion: others from Quartier Mu have garlic (CHIC_070) and cedar (CHIC_080). One witness.
+The one word on the clay medallion CHIC_077 from Malia Quartier Mu, its back blank (CHIC 1996, 130–131). The line is marked &gt;&lt;, to be read either way; it is read from the rayed ring, 081, at the left. CHIC prints 031 in italics, as doubtful, and notes that it lacks its stem.  The vowels are those of Arabic šamār. At Nuzi fennel is delivered by gardeners with other spices and listed among aromatics for a physician (CAD Š/3 9), and the Mycenae tablets record it, ma-ra-tu-wo, among spices. A plant suits the medallion: others from Quartier Mu have garlic (CHIC_070) and cedar (CHIC_080). One witness.
 
 <!-- END kaphtor:record -->

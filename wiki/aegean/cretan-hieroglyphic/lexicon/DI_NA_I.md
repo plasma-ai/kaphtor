@@ -12,7 +12,7 @@ reading: "Dīnay / *Dīnāy(i)"
 attestations: 2
 status: "SPECULATIVE"
 created: 2026-12-23T04:19:26Z
-updated: 2026-12-23T04:19:26Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # DI-NA*-I* (039-070-068)
@@ -29,7 +29,7 @@ updated: 2026-12-23T04:19:26Z
 |---|---|
 | Headword | DI-NA\*-I\* |
 | CH sequence | `039-070-068` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_039\|CH_039]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_070\|CH_070]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_068\|CH_068]]) |
-| Sign-value basis | 039=di CANDIDATE; 070=na SPECULATIVE; 068=i SPECULATIVE |
+| Sign-value basis | 039=di CANDIDATE; 070=na SPECULATIVE; 068=i SPECULATIVE (086 merged into 068) |
 | Proposed reading | Dīnay / \*Dīnāy(i) |
 | Meaning | Dīnay (personal name, an account holder) |
 | Root | d-y-n |

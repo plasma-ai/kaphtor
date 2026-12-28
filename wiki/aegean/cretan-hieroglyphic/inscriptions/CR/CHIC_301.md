@@ -9,7 +9,7 @@ site: "Crete (provenance uncertain)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-16T21:18:11Z
+updated: 2026-12-30T15:25:41Z
 ---
 
 # CHIC_301—Four-sided prism #301
@@ -49,7 +49,7 @@ updated: 2026-12-16T21:18:11Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_018|CH_018]] (canid or feline head with protruding tongue), [[wiki/aegean/cretan-hieroglyphic/signs/CH_046|CH_046]] (limb-like outline), [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (Petschaft stamp seal), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_018|CH_018]] (canid or feline head with protruding tongue), [[wiki/aegean/cretan-hieroglyphic/signs/CH_046|CH_046]] (adze), [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)).
 
 ## Tiered reading / translation
 
@@ -58,7 +58,7 @@ updated: 2026-12-16T21:18:11Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: X 044-049 \| beta: X 044-005 \| delta: X 042-019-031 |
 | Words | MU\*-TA\*, MU\*-Ṯ, KA\*-NA\*, A-SA-RE |
-| Gloss | man (mu\*-ta\*, mutu) \| boy (mu\*-ṯ, muṯu) \| Qanay (ka\*-na\*, PN) \| ʿAśāʾil, 'El has made' (a-sa-re, PN) |
+| Gloss | man (mu\*-ta\*, mut) \| boy (mu\*-ṯ, muṯ) \| Qanay (ka\*-na\*, PN) \| ʿAśāʾil, 'El has made' (a-sa-re, PN) |
 | Notes | Two names stand with the seal formulas mu\*-ta\* (α) and mu\*-ṯ (β) on one prism (CHIC 1996, 281). CHIC_299 has the same formulas on α and β, and ja-wi\*-re Yawī-ʾil on δ. |
 
 ## Lexicon entries attested

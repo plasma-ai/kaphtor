@@ -12,7 +12,7 @@ confidence_score: 0.25
 reading: null
 attestations: ["HT23a", "HT28a", "TY3a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-30T20:00:32Z
 ---
 
 # OLE+TU
@@ -40,7 +40,7 @@ updated: 2026-12-07T02:51:06Z
 
 ### Note
 
-HT 23a: five entries at the same fraction under KA-NA (\*308, OLE+NE, OLE+TU, OLE+RI, MI+JA+RU); also HT 28a and TY 3a (OLE+TU 1). The OLE ideogram with the TU adjunct, TU the initial of ṭuhūru 'purified': Ug. ṭhr /ṭuhūru/ 'pure' (Huehnergard 2012, 45), Heb. ṭāhôr; Linear A writes √ṭ-h-r in TU-\*21F-RI-NA ṭuhārīna (HT 129). Cf. \*OLIV+TU (HT 50a, HT 101, HT 116a). Three attestations.
+HT 23a: five entries at the same fraction under KA-NA (\*308, OLE+NE, OLE+TU, OLE+RI, MI+JA+RU); also HT 28a and TY 3a (OLE+TU 1). The OLE ideogram with the TU adjunct, TU the initial of ṭuhūru 'purified': Ug. ṭhr /ṭuhūru/ 'pure' (Huehnergard 2012, 45), in syllabic spelling ṭu-ú-ru, with the same first syllable, and used of lapis lazuli and metal (DULAT 875), Heb. ṭāhôr; Linear A writes √ṭ-h-r in TU-\*21F-RI-NA ṭuhārīna (HT 129). Oil is called pure under other roots: Akk. ellu, the equivalent of ṭu-ú-ru at Ugarit, of oil for several deities at Nuzi (HSS 13 799; CAD E 103, there rendered 'fine oil'), Eg. mrḥt wꜥbt (Papyrus Ebers) and Heb. šemen zayit zāk (Exod 27:20). The Mishnah has šemen ṭāhôr (Eduyot 4:6). Cf. \*OLIV+TU (HT 50a, HT 101, HT 116a). Three attestations.
 
 ### Cognates
 
@@ -52,7 +52,7 @@ HT 23a: five entries at the same fraction under KA-NA (\*308, OLE+NE, OLE+TU, OL
 
 ### Source
 
-di Mino; Huehnergard 2012; GlOS 2; DNWSI; Beeston 1982; Biella 1982
+di Mino; Huehnergard 2012; DULAT; CAD E; GlOS 2; DNWSI; Beeston 1982; Biella 1982
 
 ## Attestations
 

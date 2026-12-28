@@ -9,7 +9,7 @@ site: "Knossos"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-28T22:03:11Z
 ---
 
 # CHIC_134—Pendant #134
@@ -56,7 +56,7 @@ updated: 2026-12-07T22:45:49Z
 | Focus sequence | 042-019 |
 | Words | A-SA |
 | Gloss | a-sa (the first half of Yasharan, written alone) |
-| Notes | CHIC (1996, 191): "Sans doute partie de 042-019/019-095-052 vel sim." Linear A has A-SA alone on SAM Wa 1. |
+| Notes | CHIC (1996, 191): "Sans doute partie de 042-019/019-095-052 vel sim." |
 
 ## Lexicon entries attested
 

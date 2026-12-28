@@ -10,7 +10,7 @@ sign_number: "AB51"
 status: "conventional"
 value: "du"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T05:48:37Z
+updated: 2026-12-29T14:25:52Z
 ---
 
 # DU
@@ -37,7 +37,7 @@ updated: 2026-12-13T05:48:37Z
 
 | Value | Confidence | Evidence |
 |---|---|---|
-| /ḏu/ |  | Second value of the same sign, not a rival: the relative ḏū 'he of, that of', alone on ZA 10b and ZA 31 and first in DU-RU-WI, DU-\*314-RE ḏū har and DU-JA Ḏū-Ya; Cypriot syllabic su descends from Linear A DU, which Davis reads /θu/, said \[θu\] or \[ðu\] (2026b, 121–23, Tables 3.28–3.31, Hypothesis 7) |
+| /ḏu/ |  | Second value of the same sign, not a rival: the relative ḏū 'he of, that of', alone on ZA 10b and ZA 31 and first in DU-RU-WI, DU-\*314-RE ḏū har and DU-JA Ḏūya; Cypriot syllabic su descends from Linear A DU, which Davis reads /θu/, said \[θu\] or \[ðu\] (2026b, 121–23, Tables 3.28–3.31, Hypothesis 7) |
 
 ### Forms cited for the value
 
@@ -71,7 +71,7 @@ updated: 2026-12-13T05:48:37Z
 | [[wiki/linear-a/words/D/DU\|DU]] | du | CONFIRMED |
 | [[wiki/linear-a/words/D/DU_star314_RE\|DU-\*314-RE]] | ḏū har | CANDIDATE |
 | [[wiki/linear-a/words/D/DU_DA_MA\|DU-DA-MA]] | Dūdāma | CANDIDATE |
-| [[wiki/linear-a/words/D/DU_JA\|DU-JA]] | Ḏū-Ya | SPECULATIVE |
+| [[wiki/linear-a/words/D/DU_JA\|DU-JA]] | Ḏūya | SPECULATIVE |
 | [[wiki/linear-a/words/D/DU_MA_I_NA\|DU-MA-I-NA]] | ḏū-maʿīna | SPECULATIVE |
 | [[wiki/linear-a/words/D/DU_ME_DI\|DU-ME-DI]] | Dūmatī | CANDIDATE |
 | [[wiki/linear-a/words/D/DU_NE_MI\|DU-NE-MI]] | ḏū-naʿmi | SPECULATIVE |

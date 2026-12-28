@@ -12,7 +12,7 @@ reading: "ṣīṣu naʿri-ša / *ṣi-ṣu-na-ri-sa"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-23T18:14:06Z
-updated: 2026-12-23T18:14:06Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # ṢI*-ṢU*-NA*-RI*-SA* (078-032-070-023-045)
@@ -29,7 +29,7 @@ updated: 2026-12-23T18:14:06Z
 |---|---|
 | Headword | ṢI\*-ṢU\*-NA\*-RI\*-SA\* |
 | CH sequence | `078-032-070-023-045` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_078\|CH_078]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_032\|CH_032]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_070\|CH_070]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_023\|CH_023]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_045\|CH_045]]) |
-| Sign-value basis | 078=ṣi SPECULATIVE; 032=ṣu SPECULATIVE; 070=na SPECULATIVE; 023=ri SPECULATIVE; 045=sa SPECULATIVE |
+| Sign-value basis | 078=ṣi SPECULATIVE; 032=ṣu SPECULATIVE (alt: zu); 070=na SPECULATIVE; 023=ri SPECULATIVE; 045=sa SPECULATIVE |
 | Proposed reading | ṣīṣu naʿri-ša / \*ṣi-ṣu-na-ri-sa |
 | Meaning | rosettes of her retainers |
 | Root | ṣyṣ (Hebrew ṣîṣ) + nʿr (Ugaritic nʕr; Hebrew naʿar), with the suffix -ša 'her' |

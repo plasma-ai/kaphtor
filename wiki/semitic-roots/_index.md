@@ -3,7 +3,7 @@ name: wiki/semitic-roots
 title: Semitic roots
 desc: One generated page per root, filed by first radical.
 created: 2026-10-22T17:38:31Z
-updated: 2026-12-19T17:53:38Z
+updated: 2026-12-29T14:25:58Z
 ---
 
 # Semitic roots
@@ -76,13 +76,13 @@ updated: 2026-12-19T17:53:38Z
 
 <!-- BEGIN kaphtor:summary -->
 A Semitic root is a skeleton of consonants, most often three, holding a core meaning that vowels and affixes shape
-into words. The Kaphtor Semitic Roots give a page to each of 5,189 roots reconstructed for Proto-Semitic, the
+into words. The Kaphtor Semitic Roots give a page to each of 5,193 roots reconstructed for Proto-Semitic, the
 family's common ancestor, filed by first consonant. Each page sets the root and its meaning above the words descended
-from it, language by language: 26,458 forms in 43 languages, led by Arabic (3,373), Hebrew (2,511),
-Akkadian (1,723), Syriac (1,590), Geʿez (1,340) and Ugaritic (1,285), every form cited to the page that
-prints it, 33,778 citations to 260 works. 2,647 rest on Militarev and Kogan's Semitic Etymological Dictionary
-and its online continuation, and the other 2,542 were built for kaphtor from the dictionaries the Kaphtor
-Dictionary Distillation records. They are the comparanda of the Linear A readings: 629 words of the lexicon
+from it, language by language: 26,465 forms in 43 languages, led by Arabic (3,373), Hebrew (2,512),
+Akkadian (1,726), Syriac (1,590), Geʿez (1,340) and Ugaritic (1,287), every form cited to the page that
+prints it, 33,787 citations to 260 works. 2,647 rest on Militarev and Kogan's Semitic Etymological Dictionary
+and its online continuation, and the other 2,546 were built for kaphtor from the dictionaries the Kaphtor
+Dictionary Distillation records. They are the comparanda of the Linear A readings: 628 words of the lexicon
 name their root here.
 <!-- END kaphtor:summary -->
 

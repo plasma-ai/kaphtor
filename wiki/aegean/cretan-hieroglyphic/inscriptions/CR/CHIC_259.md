@@ -9,7 +9,7 @@ site: "Crete (provenance uncertain)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-10T16:50:26Z
+updated: 2026-12-30T15:25:41Z
 ---
 
 # CHIC_259—Three-sided prism #259
@@ -47,7 +47,17 @@ updated: 2026-12-10T16:50:26Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (Petschaft stamp seal), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | β-α: 044-049 \| β-γ: 044-005 |
+| Words | MU\*-TA\*, MU\*-Ṯ |
+| Gloss | man (mu\*-ta\*, mut) \| boy (mu\*-ṯ, muṯ) |
+| Notes | Pini doubted the authenticity of this prism in 1992; CHIC reports the doubt and compares CHIC_276, 283, 297 and 298, which have the same two formulas. While the doubt stands, the seal is no evidence for either reading. Each word takes one sign from β and one from the face beside it, so that 044 serves twice. |
 
 ## Lexicon entries attested
 

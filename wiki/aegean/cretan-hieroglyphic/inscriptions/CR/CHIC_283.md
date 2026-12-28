@@ -9,7 +9,7 @@ site: "Crete (exact provenance unrecorded)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-10T22:11:12Z
+updated: 2026-12-30T15:25:41Z
 ---
 
 # CHIC_283—Four-sided prism #283
@@ -48,7 +48,7 @@ updated: 2026-12-10T22:11:12Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar), [[wiki/aegean/cretan-hieroglyphic/signs/CH_013|CH_013]] (bull/calf head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_058|CH_058]] (hatched oval / shield or loom-weight).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (Petschaft stamp seal), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar), [[wiki/aegean/cretan-hieroglyphic/signs/CH_013|CH_013]] (bull/calf head in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_058|CH_058]] (hatched oval / shield or loom-weight).
 
 ## Tiered reading / translation
 
@@ -57,7 +57,7 @@ updated: 2026-12-10T22:11:12Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: X 044-005 \| X 044-049 \| beta: X 056-013-058 |
 | Words | MU\*-Ṯ, MU\*-TA\*, DU-RA-TU\* |
-| Gloss | boy (mu\*-ṯ, muṯu) \| man (mu\*-ta\*, mutu) ‖ Duratu (du-ra-tu\*, PN) |
+| Gloss | boy (mu\*-ṯ, muṯ) \| man (mu\*-ta\*, mut) ‖ Duratu (du-ra-tu\*, PN) |
 | Notes | Four-sided green jasper prism of unrecorded provenance (AM 1938.793; CHIC 1996, 269). |
 
 ## Lexicon entries attested

@@ -8,11 +8,11 @@ form: "MU*-Ṯ"
 tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.2
-reading: "muṯu"
+reading: "muṯ"
 attestations: 41
 status: "SPECULATIVE"
 created: 2026-12-23T04:19:26Z
-updated: 2026-12-23T04:19:26Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # MU*-Ṯ (044-005)
@@ -29,8 +29,8 @@ updated: 2026-12-23T04:19:26Z
 |---|---|
 | Headword | MU\*-Ṯ |
 | CH sequence | `044-005` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_044\|CH_044]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_005\|CH_005]]) |
-| Sign-value basis | 044=mu SPECULATIVE; 005=ṯ CANDIDATE |
-| Proposed reading | muṯu |
+| Sign-value basis | 044=mu SPECULATIVE (alt: me); 005=ṯ CANDIDATE (alt: z) |
+| Proposed reading | muṯ |
 | Meaning | boy, infant (seal formula) |
 | Root | m-ṯ |
 | Proto-Semitic | \*ma/iṯ- (ID 1702) |
@@ -101,6 +101,6 @@ updated: 2026-12-23T04:19:26Z
 
 ## Notes
 
-Seal formula: muṯu 'boy', Amorite muṯu 'infant' (Buck 2019, 329), Ugaritic mṯ (I) 'infant, baby boy' (DULAT 595–596), of Proto-Semitic \*ma/iṯ- 'child'. It is the legend of seals, most of them prisms, often with mu\*-ta\* mutu 'man' on another face, and of seal impressions from Knossos, Zakros and Palaikastro (CHIC_138, 140, 144, 145, 147, 158, 165, 174). The Knossos crescent CHIC_018 has it on both impressions of face α, from the seals of CHIC_158 and CHIC_140, and incised on γ, X 020-047 X 044-005: "le groupe 044-005 se trouve sur les deux empreintes et en γ" (HM 174; CHIC 1996, 76–77). On aA of the Knossos bar CHIC_059 it is counted 40\[, after X u\*-ta\*-ta\* uṭṭatu 'grain' (AM 1910.210; CHIC 1996, 113). CHIC reads it by division on γ of CHIC_276 ("À lire γ1 044-005 et γ2 044-049 ?"). CHIC prints both signs in italics, as doubtful, on CHIC_311 γ. Rivals: 044 as the logogram SIGILLUM 'seal' (Waal 2023, 185–190); the root's Ethiopian sense, Gurage miss 'man, husband', which would make it a second word for 'man'.
+Seal formula: muṯ 'boy', 005 writing ṯ without a vowel; Amorite muṯu 'infant' (Buck 2019, 329), Ugaritic mṯ (I) 'infant, baby boy' (DULAT 595–596), of Proto-Semitic \*ma/iṯ- 'child'. Two Amorite names have it without -u, mu-uš-ta-al-ma Muṯ-talma 'Baby boy of strength' at Tuttul and mu-uš-na-a-du Muṯnā-Haddu 'Our infant of Haddu' at Alalakh (Buck 2019, 308). Ugaritic also has mṯ as a man's name, bn mṯ (KTU 3.7:15), its etymology uncertain (DULAT 596), so a seal may carry the word or a name. HALOT (642–643) explains the name Mošeh by Egyptian ms(w) 'child' and asks whether Ugaritic mṯ is the same word; DULAT (595) compares the two. The feminine is Ugaritic mṯt 'damsel, young lady', a royal title (DULAT 598). It is the legend of seals, most of them prisms, often with mu\*-ta\* mut 'man' on another face, and of seal impressions from Knossos, Zakros and Palaikastro (CHIC_138, 140, 144, 145, 147, 158, 165, 174). The Knossos crescent CHIC_018 has it on both impressions of face α, from the seals of CHIC_158 and CHIC_140, and incised on γ, X 020-047 X 044-005: "le groupe 044-005 se trouve sur les deux empreintes et en γ" (HM 174; CHIC 1996, 76–77). On aA of the Knossos bar CHIC_059 it is counted 40\[, after X u\*-ta\*-ta\* uṭṭat 'grain' (AM 1910.210; CHIC 1996, 113). CHIC reads it by division on γ of CHIC_276 ("À lire γ1 044-005 et γ2 044-049 ?"). CHIC prints both signs in italics, as doubtful, on CHIC_311 γ. Rivals: 044 as the logogram SIGILLUM 'seal' (Waal 2023, 185–190); the root's Ethiopian sense, Gurage miss 'man, husband', which would make it a second word for 'man'.
 
 <!-- END kaphtor:record -->

@@ -9,7 +9,7 @@ site: "Crete (provenance uncertain)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-28T22:03:11Z
 ---
 
 # CHIC_201—Sceau-cylindre #201
@@ -47,6 +47,16 @@ updated: 2026-12-07T22:45:49Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 2 (CANDIDATE) |
+| Focus sequence | X 042-019-•-• |
+| Words | A-SA |
+| Gloss | a-sa (the first half of Yasharan), and two signs that cannot be read |
+| Notes | CHIC does not rule out 019-095 for the two signs after 042-019, which would continue the name. |
 
 ## Lexicon entries attested
 

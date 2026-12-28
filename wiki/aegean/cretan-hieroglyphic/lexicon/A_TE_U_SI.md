@@ -12,7 +12,7 @@ reading: "Atteṣṣi"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-12T16:14:37Z
-updated: 2026-12-12T16:14:37Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # A-TE*-ṢU*-SI* (042-029-032-011)
@@ -29,7 +29,7 @@ updated: 2026-12-12T16:14:37Z
 |---|---|
 | Headword | A-TE\*-ṢU\*-SI\* |
 | CH sequence | `042-029-032-011` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_042\|CH_042]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_029\|CH_029]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_032\|CH_032]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_011\|CH_011]]) |
-| Sign-value basis | 042=a PROBABLE; 029=te SPECULATIVE; 032=ṣu SPECULATIVE; 011=si SPECULATIVE |
+| Sign-value basis | 042=a PROBABLE; 029=te SPECULATIVE; 032=ṣu SPECULATIVE (alt: zu); 011=si SPECULATIVE (alt: i) |
 | Proposed reading | Atteṣṣi |
 | Meaning | Atteṣṣi (Hurrian woman's name), on attašše 'patrimony' |
 | Root | att(a)=a=šše |

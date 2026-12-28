@@ -12,7 +12,7 @@ reading: "werû"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-23T04:19:26Z
-updated: 2026-12-23T04:19:26Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # WI*-RU*-U* (010-092-028)
@@ -29,7 +29,7 @@ updated: 2026-12-23T04:19:26Z
 |---|---|
 | Headword | WI\*-RU\*-U\* |
 | CH sequence | `010-092-028` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_010\|CH_010]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_092\|CH_092]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_028\|CH_028]]) |
-| Sign-value basis | 010=wi SPECULATIVE; 092=ru SPECULATIVE; 028=u SPECULATIVE |
+| Sign-value basis | 010=wi SPECULATIVE (alt: ro); 092=ru SPECULATIVE; 028=u SPECULATIVE |
 | Proposed reading | werû |
 | Meaning | copper |
 | Root | w-r-w |

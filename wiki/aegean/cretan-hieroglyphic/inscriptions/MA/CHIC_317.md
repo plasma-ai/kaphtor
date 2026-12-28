@@ -53,17 +53,17 @@ updated: 2026-12-07T22:45:49Z
 | Field | Value |
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
-| Focus sequence | a: 042-057-088 034-028-049-065 &gt;&lt; (CHIC: 042-057-010-034-028-093-065) |
-| Words | A-DA\*-JU\*, SU-U\*-TA\*-MA\* |
-| Gloss | Addaya (a-da\*-ju\*, PN): a seah-measure (su-u\*-ta\*-ma\*, sūtam) |
-| Notes | CHIC prints the third, sixth and seventh signs in italics, as doubtful. The third is read as 088 and the sixth as 049, each an alternative in CHIC's apparatus. No divider parts the two words. The line is marked &gt;&lt;, to be read either way. |
+| Focus sequence | a: 042-057-010-034 028-049-065 &gt;&lt; (CHIC: 042-057-010-034-028-093-065) |
+| Words | A-DA\*-WI\*-SU, U\*-TA\*-MA\* |
+| Gloss | His vessel (a-da\*-wi\*-su), sealed (u\*-ta\*-ma\*) |
+| Notes | CHIC prints the third, sixth and seventh signs in italics, as doubtful. The third is read as 010, as printed, and the sixth as 049, an alternative in CHIC's apparatus. No divider parts the two words. The line is marked &gt;&lt;, to be read either way. Rival for u\*-ta\*-ma\*: 'stopped up', from ʾ-ṭ-m. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_DA_JU\|A-DA\*-JU\*]] | `042-057-088` | Tier 1 (SPECULATIVE) | Addaya (personal name) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/SU_U_TA_MA\|SU-U\*-TA\*-MA\*]] | `034-028-049-065` | Tier 1 (SPECULATIVE) | seah, a measuring vessel and the measure it holds |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/A_DA_WI_SU\|A-DA\*-WI\*-SU]] | `042-057-010-034` | Tier 1 (SPECULATIVE) | his vessel |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/U_TA_MA\|U\*-TA\*-MA\*]] | `028-049-065` | Tier 1 (SPECULATIVE) | sealed |
 
 ## Apparatus
 

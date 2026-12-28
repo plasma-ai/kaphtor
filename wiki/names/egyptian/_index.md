@@ -3,7 +3,7 @@ name: wiki/names/egyptian
 title: "Egyptian"
 desc: "Names read through an Egyptian name."
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:49:15Z
+updated: 2026-12-29T14:25:56Z
 ---
 
 # Egyptian
@@ -19,11 +19,11 @@ updated: 2026-11-11T23:49:15Z
 <!-- BEGIN kaphtor:summary -->
 | Field | Value |
 |---|---|
-| Names | 11 |
-| Kinds | personal names 9, place name 1, divine name 1 |
-| Roots | 5 |
-| Sites | Haghia Triada 7, Zakros 4, Troullos 1, Phaistos 1 |
-| Standing | SPECULATIVE 8, CANDIDATE 2, PROBABLE 1 |
+| Names | 12 |
+| Kinds | personal names 9, divine names 2, place name 1 |
+| Roots | 6 |
+| Sites | Haghia Triada 8, Zakros 4, Troullos 1, Phaistos 1 |
+| Standing | SPECULATIVE 9, CANDIDATE 2, PROBABLE 1 |
 
 ## Roots that carry more than one name
 

@@ -9,7 +9,7 @@ site: "Mt. Vrysinas"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-12T16:14:37Z
+updated: 2026-12-30T15:25:41Z
 ---
 
 # Vrysinas_prism—Vrysinas prism
@@ -44,7 +44,7 @@ updated: 2026-12-12T16:14:37Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_072|CH_072]] (open triangle / wedge (△/▽)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (Petschaft stamp seal), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_072|CH_072]] (open triangle / wedge (△/▽)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle).
 
 ## Tiered reading / translation
 
@@ -53,7 +53,7 @@ updated: 2026-12-12T16:14:37Z
 | Tier | Tier 2 (CANDIDATE) |
 | Focus sequence | d: 042-038 |
 | Words | A-JA, MU\*-Ṯ, MU\*-TA\*, TA\*-PA\* |
-| Gloss | 'the Living One' (Goddess epithet / divine title on a peak-sanctuary jasper prism, cf. Linear A SY Za 2 & PE Zc 4 A-JA) \| partner (ta\*-pa\*, tappāʾ) \| boy (mu\*-ṯ, muṯu) \| man (mu\*-ta\*, mutu) |
+| Gloss | 'the Living One' (Goddess epithet / divine title on a peak-sanctuary jasper prism, cf. Linear A SY Za 2 & PE Zc 4 A-JA) \| partner (ta\*-pa\*, tappāʾ) \| boy (mu\*-ṯ, muṯ) \| man (mu\*-ta\*, mut) |
 | Notes | Fifth attestation of 042-038 (a-ja) in Cretan Hieroglyphic and the first from a peak sanctuary. Face c 049-072 reads ta\*-pa\*, as Linear A TA-PA; the other two faces carry mu\*-ṯ and mu\*-ta\*. |
 
 ## Lexicon entries attested
@@ -73,6 +73,6 @@ updated: 2026-12-12T16:14:37Z
 
 ## Source
 
-Del Freo 2024
+Younger, Hieroglyphic Sealstones and Seal Impressions, after Hallager, Papadopoulou and Tzachili 2011, 63–74
 
 <!-- END kaphtor:record -->

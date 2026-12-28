@@ -225,7 +225,7 @@
       "note": "Eye or leaf: the Semitic word for either begins with a guttural and a, so both readings give a."
     },
     "006": {
-      "label": "toothed bar over forked legs; bold form crossed limbs",
+      "label": "crossed arms with open hands",
       "value": null,
       "tier": null,
       "kind": "unsure",
@@ -268,7 +268,7 @@
           "ordinary": false
         }
       ],
-      "note": "CHIC 001–010 Human Body block; CFM 2024 Table 7.2 identifies 'crossed arms' (clear on the clay form; cf. Egyptian D32 𓂘 two embracing arms). Seal form is schematized as a toothed bar over forked legs."
+      "note": "CHIC 001–010 Human Body block; CFM 2024 Table 7.2 identifies 'crossed arms' (clear on the clay form; cf. Egyptian D32 𓂘 two embracing arms)."
     },
     "007": {
       "label": "bent arm with hand",
@@ -2259,7 +2259,7 @@
       "note": ""
     },
     "052": {
-      "label": "stemmed cup with handle",
+      "label": "footed pot with neck, handle and spout",
       "value": "ne",
       "tier": "PROBABLE",
       "kind": "picture",
@@ -2302,7 +2302,7 @@
           "ordinary": true
         }
       ],
-      "note": "The cup words begin with k. Hebrew nēbel shares n and its vowel, but it is a storage jar or skin, not a stemmed cup. The Egyptian cup word is ꜥj."
+      "note": "The cup words begin with k. Hebrew nēbel shares n and its vowel, but it is a storage jar or skin, not a footed, spouted pot. The Egyptian cup word is ꜥj."
     },
     "053": {
       "label": "one-handled spouted jug",

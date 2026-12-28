@@ -9,7 +9,7 @@ site: "Crete (provenance uncertain)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-10T16:50:26Z
+updated: 2026-12-30T15:25:41Z
 ---
 
 # CHIC_287—Four-sided prism #287
@@ -48,7 +48,7 @@ updated: 2026-12-10T16:50:26Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt), [[wiki/aegean/cretan-hieroglyphic/signs/CH_069|CH_069]] (doubled zigzag band), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (Petschaft stamp seal), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt), [[wiki/aegean/cretan-hieroglyphic/signs/CH_069|CH_069]] (doubled zigzag band), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)).
 
 ## Tiered reading / translation
 
@@ -57,7 +57,7 @@ updated: 2026-12-10T16:50:26Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: 044-049 \| beta: 070-061-069 &gt;&lt; \| delta: 044-005 |
 | Words | MU\*-TA\*, KE\*-TA₂\*-NA\*, MU\*-Ṯ |
-| Gloss | man (mu\*-ta\*, mutu) (α) \| linen (ke\*-ta₂\*-na\*, kitān) (β) \| boy (mu\*-ṯ, muṯu) (δ) |
+| Gloss | man (mu\*-ta\*, mut) (α) \| linen (ke\*-ta₂\*-na\*, kitān) (β) \| boy (mu\*-ṯ, muṯ) (δ) |
 | Notes | Face β is read from 069; faces α and δ carry the paired signs 044-049 and 044-005. |
 
 ## Lexicon entries attested

@@ -12,7 +12,7 @@ reading: "rīḥ-"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-25T21:45:17Z
-updated: 2026-12-25T21:45:17Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # RI*-I* (096-068)
@@ -56,6 +56,6 @@ updated: 2026-12-25T21:45:17Z
 
 ## Notes
 
-Painted in black on a Chamaizi vase from Malia Quartier Mu, a jug 5.5 cm high, after X (HM 18383; CHIC 1996, 300–301). The first sign is doubtful. The CHIC editors print 008, a hand, in italics and ask 'Ou 096- ?'. It has a tall stalk and a head with short rays, which suits the flower 096; with 008 the group would be i-i, which has no reading.  The word names what the jug held, a scent or a scented oil. Ugaritic has rḥ for the aroma of coriander, and Hebrew, Aramaic, Arabic and Geʿez share it; Akkadian has no form of it on record here. ḥ is left unwritten, though Cretan Hieroglyphic has signs for ḥa and ḥi. One witness.
+Painted in black on a Chamaizi vase from Malia Quartier Mu, a jug 5.5 cm high, after X (HM 18383; CHIC 1996, 300–301). The first sign is doubtful. The CHIC editors print 008, a hand, in italics and ask 'Ou 096- ?'. It has a tall stalk and a head with short rays, which suits the flower 096; with 008 the group would be i-i, which has no reading.  The word is for what the jug held, a scent or a scented oil. Ugaritic has rḥ for the aroma of coriander, and Hebrew, Aramaic, Arabic and Geʿez share it; Akkadian has no form of it on record here. ḥ is left unwritten, though Cretan Hieroglyphic has signs for ḥa and ḥi. One witness.
 
 <!-- END kaphtor:record -->

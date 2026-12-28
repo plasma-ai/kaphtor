@@ -9,7 +9,7 @@ site: "Crete (provenance uncertain)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-12T16:14:37Z
+updated: 2026-12-28T22:03:11Z
 ---
 
 # CHIC_182—Round stamp seal #182
@@ -52,17 +52,17 @@ updated: 2026-12-12T16:14:37Z
 
 | Field | Value |
 |---|---|
-| Tier | Tier 0 (UNASSIGNED) |
+| Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: 056-025-029-011 0 |
-| Words | DU-TE-TE\*-SI\* |
-| Gloss | du-te-te\*-si\* |
-| Notes | Round metal seal, Ø 1.25 cm, from an old collection (CMS X, 53; CHIC 1996, 216–217). The signs stand in a ring with no fixed order, and the group stays unread. |
+| Words | SI\*-DU |
+| Gloss | provisions (?) (si\*-du, ṣīdu) |
+| Notes | Round metal seal, Ø 1.25 cm, from an old collection, its left edge broken. The jar 056 lies above the bull's head 011, with a branch on each side, and the legend has no fixed order. In CHIC the branches are the signs 025 and 029; here they are foliage, as in CMS. A bull's head between branches is found on uninscribed seals too, and its place in the centre may belong to the picture (Santamaria 2023, 121, 126). |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/DU_TE_TE_SI\|DU-TE-TE\*-SI\*]] | `056-025-029-011` | Tier 0 (UNASSIGNED) | unassigned group set in a ring on a round metal seal |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/SI_DU\|SI\*-DU]] | `011-056` | Tier 1 (SPECULATIVE) | provisions |
 
 ## Source
 

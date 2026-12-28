@@ -1,15 +1,15 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_062
 title: "CHIC_062—Four-sided bar #062"
-desc: "Cretan Hieroglyphic inscription CHIC_062 (Barre à 4 faces (Hh)), Knossos, [MA II]."
+desc: "Cretan Hieroglyphic inscription CHIC_062 (Barre à 4 faces (Hh)), Knossos, [MM II]."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "kn"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_062"
 site: "Knossos"
-period: "[MA II]"
+period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-11T18:10:16Z
+updated: 2026-12-28T22:03:11Z
 ---
 
 # CHIC_062—Four-sided bar #062
@@ -32,7 +32,7 @@ updated: 2026-12-11T18:10:16Z
 | Material | clay |
 | Site | Knossos |
 | Site code | KN |
-| Date | \[MA II\] |
+| Date | \[MM II\] |
 | Museum | HM 1289 |
 | Edition / page ref | SM I, P. 118. |
 | Transcription confidence | HIGH |
@@ -61,7 +61,7 @@ updated: 2026-12-11T18:10:16Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | a: \]054-061 X 042-034-049 \| b–d: \]042-054-061 (140, 30, 540) |
 | Words | \]MA-TA₂\*, A-SU-TA\*, A-MA-TA₂\* 140, A-MA-TA₂\* 30, A-MA-TA₂\* 540 |
-| Gloss | \]maidservants (\]ma-ta₂\*) · a-su-ta\* ('woman', ʾaṯṯatu) ‖ maidservants (a-ma-ta₂\*, ʾamat): 140 ‖ 30 ‖ 540 |
+| Gloss | \]maidservants (\]ma-ta₂\*) · a-su-ta\* ('woman', ʾaṯṯat) ‖ maidservants (a-ma-ta₂\*, ʾamat): 140 ‖ 30 ‖ 540 |
 | Notes | Face a sets 061 = ta₂ (in \]054-061) against 049 = ta\* (in 042-034-049) on one surface, as Linear A keeps TA₂ apart from TA. CHIC prints the 054 of \]054-061 on a and the 042 on dB in italics, as doubtful; a-ma-ta₂\* stands upright on cB. |
 
 ## Lexicon entries attested

@@ -12,7 +12,7 @@ reading: "Kase"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-16T17:26:10Z
-updated: 2026-12-16T17:26:10Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # KA-SE* (047-053)
@@ -34,7 +34,7 @@ updated: 2026-12-16T17:26:10Z
 | Meaning | Kase (personal name) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.2) |
 | Semantic field | personal_name |
-| Language layer / family | Hurrian / Hurro-Urartian |
+| Language layer / family | Hurrian / Hurrian |
 
 ## Cognates & primary sources
 

@@ -1,14 +1,14 @@
 ---
 name: wiki/names/semitic/names/A_DA_star21F_RI
 title: "A-DA-*21F-RI"
-desc: "ha-dāhari: the Charioteer (PN, √d-h-r 'dash, gallop'; *21F = ha). Semitic, CANDIDATE."
+desc: "ʾAdda-ḫāri: personal name on the storm god Adda. Semitic, SPECULATIVE."
 tags: ["names", "personal-name", "semitic"]
 kind: "name"
 form: "A-DA-*21F-RI"
-reading: "ha-dāhari"
+reading: "ʾAdda-ḫāri"
 attestations: ["KH92"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-30T18:37:36Z
 ---
 
 # A-DA-*21F-RI
@@ -19,32 +19,30 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-**ha-dāhari** · the Charioteer (PN, √d-h-r 'dash, gallop'; \*21F = ha)
+**ʾAdda-ḫāri** · personal name on the storm god Adda
 
 | Field | Value |
 |---|---|
 | Kind | [[wiki/names/guide/kinds/people\|Personal name]] |
-| Reading | ha-dāhari |
-| Meaning | the Charioteer (PN, √d-h-r 'dash, gallop'; \*21F = ha) |
+| Reading | ʾAdda-ḫāri |
+| Meaning | personal name on the storm god Adda |
 | Language layer | [[wiki/names/semitic/_index\|Semitic]] |
-| Root | [[wiki/names/semitic/roots/d-h-r\|d-h-r]] |
-| Proto-Semitic | \*dVhVr- (#1062) |
-| Reading's standing | CANDIDATE |
-| Standing as a personal name | CANDIDATE |
-| Standing of the layer | CANDIDATE (lexicon_reading) |
-| Source | di Mino |
+| Root | [[wiki/names/semitic/roots/alef-d-d\|ʾ-d-d]] |
+| Proto-Semitic | \*hadad- (#3186) |
+| Reading's standing | SPECULATIVE |
+| Standing as a personal name | SPECULATIVE |
+| Standing of the layer | SPECULATIVE (lexicon_reading) |
+| Source | di Mino; ORACC; Salgarella 2020 |
 
 ## Note
 
-KH 92 .1 A-DA-\*21F-RI · KU-NI-TE 10\[, a personal name at the head of an allocation list. ha-dāhari 'the Charioteer': Hebrew dāhar 'to dash, gallop' of a horse (Nah 3:2), dahărâ 'galloping' (Judg 5:22; HALOT 214). Egyptian speakers borrowed the word for the chariot warrior, twhr (AED lemma 173060). Albright's Canaanite source of Eg. tuhira 'charioteer' is \*dōhar &lt; \*dāhar (HALOT 214), the a that \*21F writes. Rival: Arabic dahr 'time, fate, epoch', which has no cognate of that sense in Hebrew, Ugaritic or Akkadian. A- is the article on the title, as in Heb. Hallôḥēš (Neh 3:12) and Hassōperet (Ezra 2:55). Weak point: no Semitic name from the root is attested. One attestation.
+KH 92 .1 A-DA-\*21F-RI · KU-NI-TE 10\[, a personal name at the head of a list. ʾAdda-ḫāri matches the name Adda-hari sign for sign: 10-ha-ri, six Neo-Assyrian attestations, five of them from Guzana, with Adad-hari, Abi-hari, Il-hari and Sin-hari of the same pattern (ORACC). Il-hari is also written DINGIR-ha-a-ri, with the long a. These names are centuries later than KH 92, and the sense of -ḫāri is open. The third sign stands in a damaged patch, 'about the reading of which we can only speculate' (Salgarella 2020, 169). One attestation. See A-DU.
 
 ## Cognates
 
 | Language | Comparison |
 |---|---|
-| Hebrew | dāhar 'to dash, gallop' (of a horse), Nah 3:2; dahărâ 'galloping', Judg 5:22 (HALOT 214) |
-| Arabic | dahara VII 'to hurry' (HALOT 214) |
-| Egyptian | twhr '(foreign) warrior' (AED lemma 173060; Wb 5, 322.10–14), a loan of Canaanite dhr, 'charioteer' (HALOT 214) |
+| Akkadian | Neo-Assyrian Adda-hari, 10-ha-ri; Adad-hari, 10-ha-ri, dIM-ha-ri (ORACC) |
 
 ## Attestations
 

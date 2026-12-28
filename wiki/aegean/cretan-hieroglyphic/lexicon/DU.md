@@ -12,7 +12,7 @@ reading: "dūṯ / *du-ṯ"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-10T16:50:26Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # DU-Ṯ (056-005)
@@ -29,7 +29,7 @@ updated: 2026-12-13T14:34:21Z
 |---|---|
 | Headword | DU-Ṯ |
 | CH sequence | `056-005` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_056\|CH_056]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_005\|CH_005]]) |
-| Sign-value basis | 056=du CANDIDATE; 005=ṯ CANDIDATE |
+| Sign-value basis | 056=du CANDIDATE; 005=ṯ CANDIDATE (alt: z) |
 | Proposed reading | dūṯ / \*du-ṯ |
 | Meaning | threshing, threshed grain |
 | Root | d-ṯ |

@@ -12,7 +12,7 @@ confidence_score: 0.35
 reading: "ʿuṣār"
 attestations: ["HT2", "HT21", "HT28a", "HT42+59", "HT44a", "HT58", "HT91", "HT96b", "HT100", "HT101", "HT125a", "HT140", "TY3a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-30T18:37:35Z
 ---
 
 # OLE+U
@@ -41,7 +41,7 @@ updated: 2026-12-08T00:04:16Z
 
 ### Note
 
-OLE with the adjunct U, 22 tokens on 13 documents from Haghia Triada and Tylissos (TY 3a): a distinct oil subtype. ʿuṣār 'pressed (oil)', √ʿ-ṣ-r: Arb. ʿaṣara 'he pressed it so as to force out its juice, sirup, honey, oil' (Lane 2061), and ʿuṣārat, coll. ʿuṣār, 'expressed juice… of things having oil or sirup or honey' (Lane 2062), the u that U writes; Syr. ʿṣar 'tread, press out' (Payne Smith 423); JArm. maʿṣartā 'press' (Tg. Ps.-J. Num 18:27). The ʿ goes unwritten, as in E. Weak point: the noun ʿuṣār is Arabic.
+OLE with the adjunct U, 22 tokens on 13 documents from Haghia Triada and Tylissos (TY 3a): a distinct oil subtype. ʿuṣār 'pressed (oil)', √ʿ-ṣ-r: Arb. ʿaṣara 'he pressed it so as to force out its juice, sirup, honey, oil' (Lane 2061), and ʿuṣārat, coll. ʿuṣār, 'expressed juice… of things having oil or sirup or honey' (Lane 2062), the u that U writes; Syr. ʿṣar 'tread, press out' (Payne Smith 423); JArm. maʿṣartā 'press' (Tg. Ps.-J. Num 18:27). The ʿ goes unwritten, as in E. The noun ʿuṣār is Arabic. Rival: Akk. ulû 'finest, best oil', known from Old Babylonian on (CAD U/W 88); the large amounts, 20 and 54 on HT 2 and 19 on HT 58, suit an everyday oil better than the best grade.
 
 ### Cognates
 
@@ -53,7 +53,7 @@ OLE with the adjunct U, 22 tokens on 13 documents from Haghia Triada and Tylisso
 
 ### Source
 
-di Mino; Lane; Payne Smith
+di Mino; Lane; Payne Smith; CAD U/W
 
 ## Attestations
 

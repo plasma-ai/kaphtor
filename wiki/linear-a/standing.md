@@ -5,7 +5,7 @@ desc: "Every reading in the lexicon, by confidence tier, with its score."
 tags: ["linear-a", "ledger"]
 kind: "ledger"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-30T14:52:38Z
 ---
 
 # Standing
@@ -133,7 +133,7 @@ Every number on this page is computed from the data files.
 
 ## CANDIDATE
 
-283 entries.
+282 entries.
 
 | Word | Reading | Meaning | Score |
 |---|---|---|---|
@@ -171,7 +171,6 @@ Every number on this page is computed from the data files.
 | [[wiki/linear-a/words/star/star516\|\*516]] | šipru | account, register (šipru), a transaction logogram | 0.55 |
 | [[wiki/linear-a/words/star/starOLIV_plus_TU\|\*OLIV+TU]] | TU-qualified olive product | olive product qualified by TU (cf. OLE+TU ṭuhūru 'purified') | 0.40 |
 | [[wiki/linear-a/words/A/A_star325_ZA\|A-\*325-ZA]] | Ḥaduṯ | personal name, 'New Moon'; a spelling of U-DE-ZA Ḥudeṯ | 0.40 |
-| [[wiki/linear-a/words/A/A_DA_star21F_RI\|A-DA-\*21F-RI]] | ha-dāhari | the Charioteer (PN, √d-h-r 'dash, gallop'; \*21F = ha) | 0.35 |
 | [[wiki/linear-a/words/A/A_DU\|A-DU]] | adû | work assignment; the ration allotted to it (heading of personnel and ration lists) | 0.60 |
 | [[wiki/linear-a/words/A/A_DU_HT92_HT133\|A-DU (HT92, HT133)]] | ʾAddu | Addu (Haddu), the storm god, as recipient of a contribution | 0.45 |
 | [[wiki/linear-a/words/A/A_DU_star307_plus_star307\|A-DU \*307+\*307]] | adû dubur-dubur | work assignment of the sanctuaries (the sanctuary sign doubled as a plural), heading a personnel register | 0.55 |
@@ -423,7 +422,7 @@ Every number on this page is computed from the data files.
 
 ## SPECULATIVE
 
-422 entries.
+423 entries.
 
 | Word | Reading | Meaning | Score |
 |---|---|---|---|
@@ -467,6 +466,7 @@ Every number on this page is computed from the data files.
 | [[wiki/linear-a/words/star/star417_VS\|\*417-VS]] | (logogram) | basket (vessel logogram) | 0.30 |
 | [[wiki/linear-a/words/star/star418_plus_L2\|\*418+L2]] | (logogram) | animal-head rhyton, with the measure sign L2 beneath (vessel logogram) | 0.30 |
 | [[wiki/linear-a/words/A/A_star123_TE\|A-\*123-TE]] | ha-quṭōrt | the incense (the aromatics sign written for the word, between the article and the feminine ending) | 0.30 |
+| [[wiki/linear-a/words/A/A_DA_star21F_RI\|A-DA-\*21F-RI]] | ʾAdda-ḫāri | personal name on the storm god Adda | 0.30 |
 | [[wiki/linear-a/words/A/A_DA_KI_SI_KA\|A-DA-KI-SI-KA]] | Ḫadki-šiqā | Ḫadki gives drink (personal name; Ḫadki, a Mari-area name of Adad, + šiqā 'who gives drink') | 0.30 |
 | [[wiki/linear-a/words/A/A_DA_RA\|A-DA-RA]] | ʾadra | the fibula, the pin | 0.30 |
 | [[wiki/linear-a/words/A/A_DA_RO\|A-DA-RO]] | ʾAddar | Addar, 'Mighty' (personal name) | 0.30 |
@@ -538,7 +538,7 @@ Every number on this page is computed from the data files.
 | [[wiki/linear-a/words/D/DI_JA_I\|DI-JA-I]] | Diʾyay | personal name, 'Kite', a bird name with hypocoristic -ay | 0.20 |
 | [[wiki/linear-a/words/D/DI_NE\|DI-NE]] | dīn | judgment (name element) | 0.25 |
 | [[wiki/linear-a/words/D/DI_RI_NA\|DI-RI-NA]] | dīr-īna | households, granaries (grain recipient) | 0.30 |
-| [[wiki/linear-a/words/D/DU_JA\|DU-JA]] | Ḏū-Ya | personal name, 'He of Ya' | 0.30 |
+| [[wiki/linear-a/words/D/DU_JA\|DU-JA]] | Ḏūya | personal name, 'He of (a god)', the god left unnamed | 0.30 |
 | [[wiki/linear-a/words/D/DU_MA_I_NA\|DU-MA-I-NA]] | ḏū-maʿīna | He of the Spring (personal name; ḏū 'he of' + maʿīn 'spring, flowing water') | 0.30 |
 | [[wiki/linear-a/words/D/DU_NE_MI\|DU-NE-MI]] | ḏū-naʿmi | He of Grace (personal name; ḏū 'he of' + naʿm 'grace, pleasantness') | 0.30 |
 | [[wiki/linear-a/words/D/DU_PA3_NA\|DU-PA₃-NA]] | Dubbān | personal name, 'bear' with -ān | 0.30 |
@@ -575,7 +575,7 @@ Every number on this page is computed from the data files.
 | [[wiki/linear-a/words/I/I_TI_TI_KU_NI\|I-TI-TI-KU-NI]] | (y)ittatkūni | which have been poured out—disbursed (derived-stem header) | 0.30 |
 | [[wiki/linear-a/words/J/JA_DA_SU\|JA-DA-SU]] | Yadaʿ-Šum | personal name, 'Šum knew' | 0.25 |
 | [[wiki/linear-a/words/J/JA_DI\|JA-DI]] | Yadi | Hand (personal name) | 0.30 |
-| [[wiki/linear-a/words/J/JA_HA\|JA-HA]] | Yāh(a) | Yāh, divine name; deity receiving offerings alongside Baʿal on HT28b | 0.40 |
+| [[wiki/linear-a/words/J/JA_HA\|JA-HA]] | Iaḥ | Iah, the Egyptian moon god, receiving goods beside Baʿal on HT28b | 0.25 |
 | [[wiki/linear-a/words/J/JA_I_NWA_RO\|JA-I-NWA-RO]] | yā ʾanwaru | O Radiant One (vocative + elative of √n-w-r 'light'), divine epithet | 0.30 |
 | [[wiki/linear-a/words/J/JA_KU\|JA-KU]] | Yaqū | personal name, Amorite type (yaqtul of QWJ) | 0.30 |
 | [[wiki/linear-a/words/J/JA_KU_TI\|JA-KU-TI]] | Yaqūti | personal name, Amorite type: base JA-KU with -TI | 0.30 |
@@ -589,7 +589,7 @@ Every number on this page is computed from the data files.
 | [[wiki/linear-a/words/J/JA_WA_PI\|JA-WA-PI]] | Yawpiʿ | Yawpiʿ 'He has shone forth' (personal name) | 0.30 |
 | [[wiki/linear-a/words/K/KA_star305\|KA-\*305]] | ka-ḏā | thus, likewise (ditto heading) | 0.30 |
 | [[wiki/linear-a/words/K/KA_I_RO\|KA-I-RO]] | kāʾil | Measurer (professional-title PN), of grain | 0.25 |
-| [[wiki/linear-a/words/K/KA_JU\|KA-JU]] | kallû | messenger, courier (title) | 0.30 |
+| [[wiki/linear-a/words/K/KA_JU\|KA-JU]] | qallu | messenger, courier (title) | 0.30 |
 | [[wiki/linear-a/words/K/KA_KI\|KA-KI]] | Kakki | Kakki (Hurrian personal name) | 0.30 |
 | [[wiki/linear-a/words/K/KA_KU\|KA-KU]] | Kakku | personal name, 'Weapon' (Amorite Kakku) | 0.25 |
 | [[wiki/linear-a/words/K/KA_KU_NE_TE\|KA-KU-NE-TE]] | Kakku-ʿAnēt | Weapon of Anat (theophoric personal name) | 0.30 |
@@ -621,7 +621,7 @@ Every number on this page is computed from the data files.
 | [[wiki/linear-a/words/K/KU_DA\|KU-DA]] | Gūda | Gūda 'luck' (personal name), Amorite Guʾuda | 0.30 |
 | [[wiki/linear-a/words/K/KU_KU_DA_RA\|KU-KU-DA-RA]] | Kukkadal | Kukkadal (Hurrian personal name), kukk- + adal 'strong' | 0.25 |
 | [[wiki/linear-a/words/K/KU_MA_JU\|KU-MA-JU]] | Qumalu | Qumalu 'Louse' (personal name) | 0.25 |
-| [[wiki/linear-a/words/K/KU_NI_TE\|KU-NI-TE]] | kuhnēt | priestess (fem. singular) | 0.30 |
+| [[wiki/linear-a/words/K/KU_NI_TE\|KU-NI-TE]] | Kunnīt | personal name, 'Honored' | 0.30 |
 | [[wiki/linear-a/words/K/KU_PA_JA\|KU-PA-JA]] | Kubbaya | personal name, hypocoristic of Kubaba in -aya, cf. Amorite Kubbiya | 0.25 |
 | [[wiki/linear-a/words/K/KU_PA_RI\|KU-PA-RI]] | kuparī | the villages, a group of men drawing grain | 0.30 |
 | [[wiki/linear-a/words/K/KU_PA_ZU\|KU-PA-ZU]] | Kapizzi | Kapizzi (Hurrian personal name), 'kapizzi-jewel' | 0.30 |
@@ -671,7 +671,7 @@ Every number on this page is computed from the data files.
 | [[wiki/linear-a/words/O/OLE_plus_KI_plus_ME\|OLE+KI+ME]] | kīnu mesek | blended standard-grade olive oil (OLE+KI with ME) | 0.30 |
 | [[wiki/linear-a/words/O/OLE_plus_KI_plus_U\|OLE+KI+U]] | kīnu ʿuṣār | standard-grade pressed olive oil (OLE+KI with U) | 0.35 |
 | [[wiki/linear-a/words/O/OLE_plus_QE_plus_DI\|OLE+QE+DI]] |  | oil with flour and honey, a compound (A623) | 0.30 |
-| [[wiki/linear-a/words/O/OLE_plus_QIf\|OLE+QIf]] | ḥilb | choicest olive oil (OLE with \*21F) | 0.30 |
+| [[wiki/linear-a/words/O/OLE_plus_QIf\|OLE+QIf]] | ḫilb | choicest olive oil (OLE with \*21F) | 0.30 |
 | [[wiki/linear-a/words/O/OLE_plus_RA\|OLE+RA]] | raqḥ | perfumed olive oil (OLE with RA) | 0.35 |
 | [[wiki/linear-a/words/O/OLE_plus_TU\|OLE+TU]] |  | ṭuhūru 'purified/ritually clean oil' | 0.25 |
 | [[wiki/linear-a/words/P/PA_DE\|PA-DE]] | Padī | personal name 'redeemer' (p-d-y); recipient of wine | 0.30 |
@@ -689,7 +689,7 @@ Every number on this page is computed from the data files.
 | [[wiki/linear-a/words/P/PI_MI_NA_TE\|PI-MI-NA-TE]] | bi-mināti | by the portions (broken before PI) | 0.25 |
 | [[wiki/linear-a/words/P/PI_RU_E_JU\|PI-RU-E-JU]] | Pirʾu-ʾēlu | personal name, 'Offspring of El' | 0.30 |
 | [[wiki/linear-a/words/P/PI_SA\|PI-SA]] | Pīsa | personal name, '(a bird)', Akk. būṣu | 0.30 |
-| [[wiki/linear-a/words/P/PI_TA_JA\|PI-TA-JA]] | Bittaya | personal name, 'daughter of Ya' | 0.30 |
+| [[wiki/linear-a/words/P/PI_TA_JA\|PI-TA-JA]] | Bittaya | personal name, 'Daughter', with the ending -ya | 0.30 |
 | [[wiki/linear-a/words/P/PI_TA_KA_SE\|PI-TA-KA-SE]] | Bīt-kissē | House of the Throne, the crown estate (institution heading) | 0.30 |
 | [[wiki/linear-a/words/P/PI_TA_KE_SI\|PI-TA-KE-SI]] | Bīt-kissi | (Man) of the throne-house, crown dependant (title) | 0.30 |
 | [[wiki/linear-a/words/P/PI_TA_RA\|PI-TA-RA]] | bitra | a portion, share (accounting term) | 0.30 |

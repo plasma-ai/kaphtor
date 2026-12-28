@@ -112,7 +112,7 @@
         "CH_070 (REJECTED)"
       ],
       "k1_sem_egy_unvalued_ch_candidates": [
-        "CH_046 (bent leg/limb)"
+        "CH_046 (adze)"
       ],
       "k1_k5_leads_and_notes": [
         "No active sign: CH_010 holds wi, with ro as its alternate value; Davis's 070 = ro rejected on corpus, 070 active as SPECULATIVE na."
@@ -142,7 +142,7 @@
         "CH_008 (hand)"
       ],
       "k1_k5_leads_and_notes": [
-        "Active hypotheses: CH_009 (SPECULATIVE, p = 0.001; zero reliable same-word collisions with 011 once italicized '« Quasi hieroglyphs » CMS' prism CHIC_225 is excluded), also HAND, ʾid-, as a logogram, and CH_008 (SPECULATIVE), the open hand, which opens eight of its ten groups. The two are separate signs that share i. CH_068 (SPECULATIVE) also writes i, with SHOOT, ʾinbu, as its logogram, and CH_067 is a form of it. CH_011 reads si and keeps i as an alternate."
+        "Active hypotheses: CH_009 (SPECULATIVE, p = 0.001; beside 011 only on the prism CHIC_225, where the figure can also be a branch), also HAND, ʾid-, as a logogram, and CH_008 (SPECULATIVE), the open hand, which opens eight of its ten groups. The two are separate signs that share i. CH_068 (SPECULATIVE) also writes i, with SHOOT, ʾinbu, as its logogram, and CH_067 is a form of it. CH_011 reads si and keeps i as an alternate."
       ]
     },
     {
@@ -185,7 +185,7 @@
         "CH_068 (feather)"
       ],
       "k1_k5_leads_and_notes": [
-        "Active hypotheses: CH_070 (SPECULATIVE) and CH_046 (SPECULATIVE), the animal's hind leg, with LEG, našy-, as its logogram: na-mu naʿmu 'grace, well-being' on seven seals. CH_080 and CH_087 are forms of CH_046."
+        "Active hypotheses: CH_070 (SPECULATIVE) and CH_046 (SPECULATIVE), the adze, with ADZE, Egyptian nw.t, as its logogram: na-mu naʿmu 'grace, well-being' on seven seals. CH_080 and CH_087 are forms of CH_046."
       ]
     },
     {
@@ -218,14 +218,14 @@
       "ch_coverage_status": "COVERED_EXPANDED14",
       "ch_expanded14": "CH_025",
       "ch_active_sign_values_json": [
-        "CH_025 (PROBABLE)",
+        "CH_025 (CANDIDATE)",
         "CH_029 (SPECULATIVE)",
         "CH_030 (SPECULATIVE)"
       ],
       "ch_rejected_historical": [],
       "k1_sem_egy_unvalued_ch_candidates": [],
       "k1_k5_leads_and_notes": [
-        "025 has the shape of AB 04 TE. 029 writes te too, 030 being a form of it; 025 and 029 stand together on CHIC_182, CHIC_328 and PE Hh 016."
+        "025 has the shape of AB 04 TE. 029 writes te too, 030 being a form of it; 025 and 029 stand together on CHIC_328 and PE Hh 016."
       ]
     },
     {
@@ -261,7 +261,7 @@
       "ch_rejected_historical": [],
       "k1_sem_egy_unvalued_ch_candidates": [],
       "k1_k5_leads_and_notes": [
-        "Active hypothesis: CH_057 (SPECULATIVE, clay LLO lock p = 0.014). CH_027 (SPECULATIVE, n = 3) also writes da, with BRANCH, *dālît, as its logogram; CH_043, read qa, keeps da as an alternate; primary plates (#306, #112, PE_S_3_4_001) prove CH_036, read pe, and CH_057 were cut as distinct glyphs by the same hand. CH_009, read i, keeps da as an alternate. CH_033 (SPECULATIVE) also writes da, with CIRCLE, *dawr-, as its logogram. CH_089 (SPECULATIVE, n = 2) writes da too, with KNIFE, Egyptian dm.t, as its logogram."
+        "Active hypothesis: CH_057 (SPECULATIVE, clay LLO lock p = 0.014). CH_027 (SPECULATIVE, n = 3) also writes da, with GREENERY, *diṯʾ-, as its logogram; CH_043, read qa, keeps da as an alternate; primary plates (#306, #112, PE_S_3_4_001) prove CH_036, read pe, and CH_057 were cut as distinct glyphs by the same hand. CH_009, read i, keeps da as an alternate. CH_033 (SPECULATIVE) also writes da, with CIRCLE, *dawr-, as its logogram. CH_089 (SPECULATIVE, n = 2) writes da too, with KNIFE, Egyptian dm.t, as its logogram."
       ]
     },
     {
@@ -350,7 +350,7 @@
       "k1_sem_egy_unvalued_ch_candidates": [],
       "k1_k5_leads_and_notes": [
         "Active hypothesis: CH_054 (CANDIDATE).",
-        "CH_055 (SPECULATIVE), the pot with a sprig, *maṭṭaʿ- 'planting', in ]na-ma-da-du[ namaddu 'measuring vessel'."
+        "CH_055 (SPECULATIVE), the pot with a sprig, *marqaḥ- 'pot of ointment', in ]na-ma-da-du[ namaddu 'measuring vessel'."
       ]
     },
     {
@@ -408,7 +408,7 @@
         "CH_013* (bull/calf head in profile)",
         "CH_028* (three-pronged plant / branch)",
         "CH_053 (one-handled spouted jug)",
-        "CH_046 (limb-like outline)"
+        "CH_046 (adze)"
       ],
       "k1_k5_leads_and_notes": [
         "Active hypotheses: CH_072 (SPECULATIVE) and CH_051 (SPECULATIVE), the dagger, also DAGGER as a logogram: sa-pa-na Ṣapān (CHIC_328), pa-ru-ru pārūr 'cooking pot' (CHIC_318)."
@@ -431,7 +431,7 @@
       ],
       "k1_sem_egy_unvalued_ch_candidates": [],
       "k1_k5_leads_and_notes": [
-        "Active hypotheses: CH_040 (SPECULATIVE) and CH_007 (SPECULATIVE), also ELBOW as a logogram."
+        "Active hypotheses: CH_040 (SPECULATIVE) and CH_007 (SPECULATIVE), also FOREARM as a logogram."
       ]
     },
     {
@@ -499,7 +499,7 @@
         "CH_010 (REJECTED)"
       ],
       "k1_sem_egy_unvalued_ch_candidates": [
-        "CH_046 (limb-like outline)"
+        "CH_046 (adze)"
       ],
       "k1_k5_leads_and_notes": [
         "Active hypothesis: CH_023 (SPECULATIVE, clay LLO lock p = 0.010). CH_010 ruled out as a media allograph by same-word clay co-occurrence on CHIC_043 a1 (007-010-006-023, CHIC pp. 94–95) and LLO null performance (p = 0.35–0.57)."
@@ -657,7 +657,7 @@
       ],
       "k1_sem_egy_unvalued_ch_candidates": [
         "CH_016* (long-horned goat / agrimi head)",
-        "CH_046 (limb-like outline)",
+        "CH_046 (adze)",
         "CH_060 (right-angle crook / carpenter's square)",
         "CH_032 (trefoil / floral bud on stem)"
       ],
@@ -914,8 +914,8 @@
         "CH_059 (crooked staff)"
       ],
       "k1_k5_leads_and_notes": [
-        "Active hypothesis: CH_044 (SPECULATIVE), in the seal formulas 044-049 mu-ta mutu 'man' and 044-005 mu-ṯ muṯu 'boy'.",
-        "CH_003 (SPECULATIVE), the man's head, mutu 'man', last in u-ta-nu-mu ʿŪtānum."
+        "Active hypothesis: CH_044 (SPECULATIVE), in the seal formulas 044-049 mu-ta mut 'man' and 044-005 mu-ṯ muṯ 'boy'.",
+        "CH_003 (SPECULATIVE), the man's head, mut 'man', last in u-ta-nu-mu ʿŪtānum."
       ]
     },
     {

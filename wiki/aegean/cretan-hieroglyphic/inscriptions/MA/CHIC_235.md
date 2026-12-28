@@ -9,7 +9,7 @@ site: "Malia (Quartier Mu)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-30T15:25:41Z
 ---
 
 # CHIC_235—Three-sided prism #235
@@ -46,7 +46,17 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (Petschaft stamp seal), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | X 044-049 |
+| Words | MU\*-TA\* |
+| Gloss | man (mu\*-ta\*, mut) |
+| Notes | Face α. The stone is broken lengthwise, leaving about half of each sign; CHIC prints them without doubt. Face β is lost. |
 
 ## Lexicon entries attested
 

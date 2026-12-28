@@ -9,7 +9,7 @@ site: "Mirabello"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-21T15:12:00Z
+updated: 2026-12-28T22:03:11Z
 ---
 
 # CHIC_273—Seal #273
@@ -57,7 +57,7 @@ updated: 2026-12-21T15:12:00Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: X 054-005-050 &gt;&lt; \| beta: 019-031-061 &gt;&lt; \| gamma: X 070-005-050 &gt;&lt; |
 | Words | MA-Ṯ-TI\*, SA-RE-TA₂\*, NA\*-Ṯ-TI\* |
-| Gloss | damsel, young lady (ma-ṯ-ti\*, mṯt) \| sa-re-ta₂\* ('queen, lady', šarratu) \| woman, lady (na\*-ṯ-ti\*, (ʾa)nṯati) |
+| Gloss | damsel, young lady (ma-ṯ-ti\*, mṯt) \| queen, lady (sa-re-ta₂\*, šarrat) \| woman, lady (na\*-ṯ-ti\*, (ʾa)nṯati) |
 | Notes | Faces α X 054-005-050 and γ X 070-005-050 differ only in their first sign; β between them has sa-re-ta₂\*. On α the apparatus places the cross between 054 and 005 (cf. γ), and α is read from 054 by analogy with γ. 054 and 070 are distinct signs on this seal, so γ is no miscut of α; γ reads (ʾa)nṯati with the initial ʾa- unwritten, the three faces carrying a woman's titles. |
 
 ## Lexicon entries attested

@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.2
 reading: "ha-Bunadu"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T13:51:10Z
+updated: 2026-12-30T20:00:32Z
 ---
 
 # A-PU₂-NA-DU
@@ -39,7 +39,7 @@ updated: 2026-12-08T13:51:10Z
 
 ### Note
 
-HT 14 .3 A-PỤ₂-NA-DU, PU₂ underdotted in the copie normalisée and without the dot in the copie tabulaire (GORILA I 29), heading the second commodity block (GRA 47, OLE+MI 5, OLE+DI 4, \*304 6, OLIV 14), parallel to PU-VIN · TE in block 1. The article ha-, its h unwritten, like A-SI-KI-RA ha-Śikira and A-KI-DA-RO ha-Qidaru, stands before PU₂-NA-DU, bu-na-du sign for sign, PU₂ writing bu as in DU-PU₂-RE dubur. Bu-na-a-du is a fisherman on a silver receipt from Alalakh VII (AT 381:3; Wiseman 1953, 103, 132, normalized Buna-ada), an Amorite name of buna- 'son' (Gelb 1980, glossary, s.v. bunum) and Addu, as Buna-ʿAštar and Bunu-ma-Haddu (Gelb 1980, nos. 1308, 1340). Weak points: the article stands before a two-element name, buna- with Addu, while A-SI-KI-RA, A-KI-DA-RO and A-DA-\*21F-RI carry it on a single adjective or participle; the dotted PU₂; PU₂-NA-DU is not attested without A-; block 1 is headed by a facility, so the word may be an estate or place, like WI-NA-DU, Inatos; one attestation.
+HT 14 .3 A-PỤ₂-NA-DU, PU₂ underdotted in the copie normalisée and without the dot in the copie tabulaire (GORILA I 29), heading the second commodity block (GRA 47, OLE+MI 5, OLE+DI 4, \*304 6, OLIV 14), parallel to PU-VIN · TE in block 1. The article ha-, its h unwritten, like A-SI-KI-RA ha-Śikira and A-KI-DA-RO ha-Qidaru, stands before PU₂-NA-DU, bu-na-du sign for sign, PU₂ writing bu as in DU-PU₂-RE dubur. Bu-na-a-du is a fisherman on a silver receipt from Alalakh VII (AT 381:3; Wiseman 1953, 103, 132, normalized Buna-ada), an Amorite name of buna- 'son' (Gelb 1980, glossary, s.v. bunum) and Addu, as Buna-ʿAštar and Bunu-ma-Haddu (Gelb 1980, nos. 1308, 1340). Weak points: the article stands before a two-element name, buna- with Addu, while A-SI-KI-RA and A-KI-DA-RO carry it on a single adjective or participle; the dotted PU₂; PU₂-NA-DU is not attested without A-; block 1 is headed by a facility, so the word may be an estate or place, like WI-NA-DU, Inatos; one attestation.
 
 ### Cognates
 

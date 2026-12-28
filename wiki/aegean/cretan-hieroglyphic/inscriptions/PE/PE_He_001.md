@@ -9,7 +9,7 @@ site: "Petras"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-16T17:26:12Z
+updated: 2026-12-28T22:03:11Z
 ---
 
 # PE_He_001—PE He 001
@@ -63,6 +63,6 @@ updated: 2026-12-16T17:26:12Z
 
 ## Source
 
-Tsipopoulou & Hallager 2010 (MoDIA 9)
+Tsipopoulou & Hallager 1996 (SMEA 37, pp. 39–42, Fig. 16); Tsipopoulou & Hallager 2010 (MoDIA 9)
 
 <!-- END kaphtor:record -->

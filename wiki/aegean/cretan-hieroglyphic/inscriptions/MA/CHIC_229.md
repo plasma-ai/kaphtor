@@ -9,7 +9,7 @@ site: "Malia"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-28T22:03:11Z
 ---
 
 # CHIC_229—Three-sided prism #229
@@ -47,6 +47,16 @@ updated: 2026-12-07T22:45:49Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_036|CH_036]] (template / gate), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (lyre?).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | 036-092 |
+| Words | PE\*-RU\* |
+| Gloss | offspring (pe\*-ru\*, pirʾu), with a waterfowl |
+| Notes | Face α. A third figure follows the word, a waterfowl in CMS and in Ferrara, Montecchi and Valério (2023), an earlier 'figure humaine assise' cited in CHIC. A circle with two outward strokes stands before the word. Both are left untranslated. |
 
 ## Lexicon entries attested
 

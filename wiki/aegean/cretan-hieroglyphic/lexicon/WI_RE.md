@@ -12,7 +12,7 @@ reading: "⟨Ya⟩wī-ʾil"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-23T04:19:26Z
-updated: 2026-12-23T04:19:26Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # WI*-RE (010-031)
@@ -29,7 +29,7 @@ updated: 2026-12-23T04:19:26Z
 |---|---|
 | Headword | WI\*-RE |
 | CH sequence | `010-031` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_010\|CH_010]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_031\|CH_031]]) |
-| Sign-value basis | 010=wi SPECULATIVE; 031=re PROBABLE |
+| Sign-value basis | 010=wi SPECULATIVE (alt: ro); 031=re PROBABLE |
 | Proposed reading | ⟨Ya⟩wī-ʾil |
 | Meaning | El gives life (seal formula, with 038 restored) |
 | Root | ḥ-w-y + ʾil |
@@ -42,14 +42,14 @@ updated: 2026-12-23T04:19:26Z
 
 | Language | Citation |
 |---|---|
-| Amorite | Ya-wi-AN, Ya-wi-i-la (Huffmon 1965, 39, 70–72) |
+| Amorite | Ya-wi-AN, Ya-wi-i-la (Huffmon 1965, 39; Streck 2000, 237, 245) |
 | Ugaritic | /ḥ-w/y-y/ (I) 'to live' (DULAT 374–375) |
 
 ## Symmetric multi-family rivals
 
 | Family | Assessment |
 |---|---|
-| Amorite | ia-wi-AN yahwî-ʾilu 'ʾIlu shall exist' (Buck 2018, 336; Gelb 1980, no. 3591) |
+| Amorite | ia-wi-AN yahwî-ʾilu 'ʾIlu shall exist' (Huffmon 1965, 159–160; Buck 2018, 336; Gelb 1980, no. 3591) |
 
 ## Attestations
 

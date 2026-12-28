@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/D
 desc: "Words whose first sign begins with D."
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-23T04:19:26Z
+updated: 2026-12-29T14:25:51Z
 ---
 
 # wiki/linear-a/words/D
@@ -155,7 +155,7 @@ updated: 2026-12-23T04:19:26Z
 
 [[wiki/linear-a/words/D/DU_DA_MA|DU_DA_MA]]: Dūdāma: Beloved (personal name, √d-w-d + -ma). Lexicon, CANDIDATE (tier 2).
 
-[[wiki/linear-a/words/D/DU_JA|DU_JA]]: Ḏū-Ya: personal name, 'He of Ya'. Lexicon, SPECULATIVE (tier 1).
+[[wiki/linear-a/words/D/DU_JA|DU_JA]]: Ḏūya: personal name, 'He of (a god)', the god left unnamed. Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/D/DU_JU|DU_JU]]: Unread (unread): no role; 1 occurrence(s).
 

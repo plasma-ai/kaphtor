@@ -9,7 +9,7 @@ site: "Myrtos-Pyrgos"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-28T22:03:11Z
 ---
 
 # CHIC_282—Seal #282
@@ -47,6 +47,16 @@ updated: 2026-12-07T22:45:49Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_008|CH_008]] (hand), [[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_036|CH_036]] (template / gate).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | 008-019-036 &gt;&lt; |
+| Words | I\*-SA-PE\* |
+| Gloss | Yišpāh (i\*-sa-pe\*, a personal name) |
+| Notes | Face α. CHIC prints 019 and 036 in italics, as doubtful, asks whether 019 is 011, and sets a second 036 in braces, as possible decoration. |
 
 ## Lexicon entries attested
 

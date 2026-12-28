@@ -9,7 +9,7 @@ site: "Myrtos-Pyrgos"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-19T00:36:20Z
+updated: 2026-12-30T15:25:41Z
 ---
 
 # CHIC_309—Four-sided prism #309
@@ -43,13 +43,23 @@ updated: 2026-12-19T00:36:20Z
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
 | alpha | `XX 044-{!}-005` | unmarked | signs |  |
-| beta | `X 042-040-053-041` | unmarked | signs |  |
+| beta | `XXX 042-040-053-041` | unmarked | signs |  |
 | gamma | `038-010-031` | unmarked | signs |  |
 | delta | `X 036-092-031` | unmarked | signs |  |
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_040|CH_040]] (ship), [[wiki/aegean/cretan-hieroglyphic/signs/CH_053|CH_053]] (one-handled spouted jug), [[wiki/aegean/cretan-hieroglyphic/signs/CH_041|CH_041]] (fringed rectangular frame with diagonal (textile/banner)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (leg (curved stroke in Douros)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_036|CH_036]] (template / gate), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (lyre?).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (Petschaft stamp seal), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_040|CH_040]] (ship), [[wiki/aegean/cretan-hieroglyphic/signs/CH_053|CH_053]] (one-handled spouted jug), [[wiki/aegean/cretan-hieroglyphic/signs/CH_041|CH_041]] (fringed rectangular frame with diagonal (textile/banner)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (leg (curved stroke in Douros)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_036|CH_036]] (template / gate), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (lyre?).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | α: XX 044-{!}-005 \| β: XXX 042-040-053-041 \| γ: 038-010-031 \| δ: X 036-092-031 |
+| Words | MU\*-Ṯ, A-MI\*-SE\*-NU\*, JA-WI\*-RE, PE\*-RU\*-RE |
+| Gloss | boy (mu\*-ṯ, muṯ), with a seated cat \| ʿAmisānu (a-mi\*-se\*-nu\*, a personal name) \| El gives life (ja-wi\*-re, Yawī-ʾil) \| Offspring of El (pe\*-ru\*-re, pirʾ-ʾil) |
+| Notes | A man's name beside three seal formulas. The seated cat on α is a picture and is left untranslated, as on CHIC_257. On β thin strokes part the axe from the signs after it, as a stroke parts 036 from 092-031 on δ, where the word is pe\*-ru\*-re. |
 
 ## Lexicon entries attested
 
@@ -68,6 +78,6 @@ updated: 2026-12-19T00:36:20Z
 
 ## Source
 
-CHIC (Olivier & Godart 1996)
+CHIC (Olivier & Godart 1996); Ferrara, Weingarten & Cadogan 2016
 
 <!-- END kaphtor:record -->

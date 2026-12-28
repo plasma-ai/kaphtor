@@ -9,7 +9,7 @@ site: "Adromili"
 period: "Géom."
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-19T00:36:20Z
+updated: 2026-12-30T15:25:41Z
 ---
 
 # CHIC_293—Four-sided prism #293
@@ -50,7 +50,7 @@ updated: 2026-12-19T00:36:20Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_077|CH_077]] (pomegranate (paired dotted/seeded lobes / twin hanging fruits)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (leg (curved stroke in Douros)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_054|CH_054]] (two-handled jug), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_077|CH_077]] (pomegranate (paired dotted/seeded lobes / twin hanging fruits)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (leg (curved stroke in Douros)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_054|CH_054]] (two-handled jug), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (Petschaft stamp seal), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms).
 
 ## Tiered reading / translation
 
@@ -59,7 +59,7 @@ updated: 2026-12-19T00:36:20Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: 077-038 &gt;&lt; |
 | Words | RU-JA, JA-WI\*-RE, A-MA-TA₂\*, MU\*-TA\* |
-| Gloss | Ruya (ru-ja, PN) \| El gives life (ja-wi\*-re, Yawī-ʾil) \| a-ma-ta₂\* 'maidservant' (ʾamat; Linear A A-MI-TA) \| man (mu\*-ta\*, mutu) |
+| Gloss | Ruya (ru-ja, PN) \| El gives life (ja-wi\*-re, Yawī-ʾil) \| a-ma-ta₂\* 'maidservant' (ʾamat; Linear A A-MI-TA) \| man (mu\*-ta\*, mut) |
 | Notes | Four-sided green jasper prism from Adromili (HM 1694; CHIC 1996, 277); on γ CHIC notes that the cross after the decorative motif is not initial. CHIC prints the 077 of α in italics, as doubtful; read as printed, ru-ja is the Linear A name RU-JA of the Knossos roundel KN Wc 26. |
 
 ## Lexicon entries attested

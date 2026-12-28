@@ -9,7 +9,7 @@ site: "Mirabello"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-30T15:25:41Z
 ---
 
 # CHIC_237—Three-sided prism #237
@@ -46,7 +46,17 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (Petschaft stamp seal), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | 044-049 |
+| Words | MU\*-TA\* |
+| Gloss | man (mu\*-ta\*, mut) |
+| Notes | Face α. The stone is chipped beside 044; CHIC prints both signs without doubt. Ferrara, Montecchi and Valério (2023) list a figure of uncertain shape beside the word, left untranslated. |
 
 ## Lexicon entries attested
 

@@ -12,7 +12,7 @@ reading: "Suwiya"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-25T17:57:00Z
-updated: 2026-12-25T17:57:00Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # SU-WI*-JA (034-010-038)
@@ -29,7 +29,7 @@ updated: 2026-12-25T17:57:00Z
 |---|---|
 | Headword | SU-WI\*-JA |
 | CH sequence | `034-010-038` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_034\|CH_034]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_010\|CH_010]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_038\|CH_038]]) |
-| Sign-value basis | 034=su CANDIDATE; 010=wi SPECULATIVE; 038=ja PROBABLE |
+| Sign-value basis | 034=su CANDIDATE; 010=wi SPECULATIVE (alt: ro); 038=ja PROBABLE |
 | Proposed reading | Suwiya |
 | Meaning | Suwiya (personal name) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.25) |

@@ -9,7 +9,7 @@ site: "Malia (Quartier Mu)"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-10T22:11:12Z
+updated: 2026-12-29T14:25:42Z
 ---
 
 # CHIC_316—Chamaizi vase #316
@@ -46,7 +46,17 @@ updated: 2026-12-10T22:11:12Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_041|CH_041]] (fringed rectangular frame with diagonal (textile/banner)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_006|CH_006]] (toothed bar over forked legs), [[wiki/aegean/cretan-hieroglyphic/signs/CH_025|CH_025]] (single upright leafy branch / stalk).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_041|CH_041]] (fringed rectangular frame with diagonal (textile/banner)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_006|CH_006]] (crossed arms with open hands), [[wiki/aegean/cretan-hieroglyphic/signs/CH_025|CH_025]] (single upright leafy branch / stalk).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | a: X 049-041-006-025 |
+| Words | TA\*-NU\*-QA\*-TE |
+| Gloss | lament, cry (ta\*-nu\*-qa\*-te, tanūqāt) |
+| Notes | A one-handled jug 5.5 cm high, the word incised round its body. CHIC_327 has the same first three signs. Poursat has these jugs play 'a role in some ceremonies or rituals' (Civitillo 2021). |
 
 ## Lexicon entries attested
 

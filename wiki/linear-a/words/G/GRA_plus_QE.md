@@ -41,7 +41,7 @@ updated: 2026-12-08T00:04:16Z
 
 ### Note
 
-GRA with the adjunct QE on five Haghia Triada tablets, in dry-measure quantities beside OLE+KI, OLE+MI, VIN and plain GRA: HT 18 PA-SE GRA+QE 20, HT 28a JA-\*21F · GRA+QE 5, HT 101 ZU-\*22F-DI GRA+QE 40, HT 99a GRA+QE without a number. On HT 36 .1 the sanctuaries, \*307+\*307, follow JE-DI with no number of their own, and GRA+QE comes after them, written over an erased GRA, with an erased 20 and then 44½ (GORILA I 69): flour issued to the sanctuaries, with DU-ZU-WA 7½ on .2–3. QE writes the first syllable of Akk. qēmu(m) 'flour, meal' (CAD Q 204), Heb. קֶמַח qemaḥ 'flour' (Gen 18:6; Num 5:15), Ug. qmḥ (KTU 1.14 II 29). GRA+QE is a processed subtype, distinct from plain GRA, whole grain.
+GRA with the adjunct QE on five Haghia Triada tablets, in dry-measure quantities beside OLE+KI, OLE+MI, VIN and plain GRA: HT 18 PA-SE GRA+QE 20, HT 28a JA-\*21F · GRA+QE 5, HT 101 ZU-\*22F-DI GRA+QE 40, HT 99a GRA+QE without a number. On HT 36 .1 the sanctuaries, \*307+\*307, follow JE-DI with no number of their own, and GRA+QE comes after them, written over an erased GRA, with an erased 20 and then 44½ (GORILA I 69): flour issued to the sanctuaries, with DU-ZU-WA 7½ on .2–3. QE writes the first syllable of Akk. qēmu(m) 'flour, meal' (CAD Q 204), Heb. קֶמַח qemaḥ 'flour' (Gen 18:6; Num 5:15), Ug. qmḥ (KTU 1.14 II 29). Ground flour is an offering at Ugarit (Pardee 2002, 269): the ritual KTU 1.41 has perfumer's oil in line 21 and wine with flour in line 23, goods of the same kinds as on HT 28. GRA+QE is a processed subtype, distinct from plain GRA, whole grain.
 
 ### Cognates
 
@@ -53,7 +53,7 @@ GRA with the adjunct QE on five Haghia Triada tablets, in dry-measure quantities
 
 ### Source
 
-di Mino; Davies 1991; GORILA I
+di Mino; Davies 1991; GORILA I; Pardee 2002
 
 ## Attestations
 

@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "complete"
 words: ["*304", "A-RU-DA-RA", "A-SI-JA-KA", "GRA+QE", "I-TA-JA", "JA-HA", "NI", "OLE", "OLE+DI", "OLE+KI", "OLE+MI", "OLE+TU", "OLE+U", "SA-RA₂", "VIN", "VIR+KA"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-29T14:25:40Z
 ---
 
 # HT28a
@@ -79,12 +79,12 @@ Unicode (Linear A block):
 
 **CANDIDATE**, complete.
 
-> The consignment: Yāh—grain+QE 5, U-oil 2, KI-oil ½, anointing oil 1, TU-oil ¹⁄₂₀. The queen/royal establishment—honey-oil 1, figs 2, wine 3. The priests (VIR+KA)—wine 6. Arum-adal—grain 5, \*304 2, honey-oil 3. ʾIttaya—honey-oil 10.
+> The consignment: Iah—grain+QE 5, U-oil 2, KI-oil ½, anointing oil 1, TU-oil ¹⁄₂₀. The queen/royal establishment—honey-oil 1, figs 2, wine 3. The priests (VIR+KA)—wine 6. Arum-adal—grain 5, \*304 2, honey-oil 3. ʾIttaya—honey-oil 10.
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
 | [[wiki/linear-a/words/A/A_SI_JA_KA\|A-SI-JA-KA]] | ha-siyāq | the consignment, what is sent; the heading, as on HT28b | SPECULATIVE | SPECULATIVE (lexicon) |
-| [[wiki/linear-a/words/J/JA_star21F\|JA-\*21F]] | Yāh(a) | Yāh, divine name; grain+QE 5, OLE+U 2, OLE+KI ½, OLE+MI 1, OLE+TU ¹⁄₂₀ | SPECULATIVE |  |
+| [[wiki/linear-a/words/J/JA_star21F\|JA-\*21F]] | Iaḥ | Iah, the Egyptian moon god; grain+QE 5, OLE+U 2, OLE+KI ½, OLE+MI 1, OLE+TU ¹⁄₂₀ | SPECULATIVE |  |
 | [[wiki/linear-a/words/S/SA_RA2\|SA-RA₂]] | šarra | the queen or royal establishment; OLE+DI 1, figs 2, wine 3 | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/V/VIR_plus_KA\|VIR+KA]] | kāhinū | priests (VIR with KA), recipients of wine 6 | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/V/VIN\|VIN]] |  | wine | PROBABLE | PROBABLE (lexicon) |

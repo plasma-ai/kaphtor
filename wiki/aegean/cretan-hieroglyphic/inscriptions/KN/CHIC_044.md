@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-28T22:03:11Z
 ---
 
 # CHIC_044—Archive document #044
@@ -57,7 +57,7 @@ updated: 2026-12-07T22:45:49Z
 | Focus sequence | alpha: \]038-010-068 &gt;&lt; \| beta: \*153 200 •\[ |
 | Words | JA-WI\*-I\*, \*153 200 |
 | Gloss | \]Yawiy (ja-wi\*-i\*, PN) \| WHEAT (\*153 GRA) 200 •\[ |
-| Notes | Knossos clay medallion (HM 1282; CHIC 1996, 95). Face α is broken at the left and its direction open; on face β CHIC asks whether the sign at the break is a fraction. The medallion CHIC_043 also counts \*153. |
+| Notes | Knossos clay medallion (HM 1282; CHIC 1996, 95). Face α is broken at the left and its direction open; on face β CHIC asks whether the sign at the break is a fraction. The medallion CHIC_043 also records \*153. |
 
 ## Lexicon entries attested
 

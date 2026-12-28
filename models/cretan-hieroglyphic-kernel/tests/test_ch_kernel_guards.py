@@ -175,9 +175,10 @@ def test_guards_read_words_under_the_doubt_rule() -> None:
     rg_doubt = ch_kernel.run_role_gate(exp14, exp24, syl_to_key, models, n_perm=20, seed=20261203)
     rg_kept = ch_kernel.run_role_gate(exp14, exp24, syl_to_key, models, italics_path=None, n_perm=20, seed=20261203)
     # 226 / 279 before PE Hh 017 a opened with a lost sign, [•]-080-057-070 (Tsipopoulou & Hallager 2010, 72);
-    # 225 / 278 before PK_S_484, a second publication of CHIC_289, was excluded.
-    assert rg_doubt["slices"]["baseline_all"]["n_types"] == len(ch_all) == 223
-    assert rg_kept["slices"]["baseline_all"]["n_types"] == len(kept_all) == 276
+    # 225 / 278 before PK_S_484, a second publication of CHIC_289, was excluded; 223 / 276 before PE He 011 a ended
+    # in a lost sign, 061-013-[•] (Tsipopoulou & Hallager 2010, 77).
+    assert rg_doubt["slices"]["baseline_all"]["n_types"] == len(ch_all) == 222
+    assert rg_kept["slices"]["baseline_all"]["n_types"] == len(kept_all) == 275
 
     # The Zipf-tail sign counts come from the inscriptions, not from ch_all: the same words, read twice.
     def zipf(italics_path):

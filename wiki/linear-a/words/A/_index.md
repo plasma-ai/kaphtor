@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/A
 desc: "Words whose first sign begins with A."
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-26T04:17:13Z
+updated: 2026-12-30T18:37:33Z
 ---
 
 # wiki/linear-a/words/A
@@ -21,7 +21,7 @@ updated: 2026-12-26T04:17:13Z
 
 [[wiki/linear-a/words/A/A_DA_RO|A_DA_RO]]: ʾAddar: Addar, 'Mighty' (personal name). Lexicon, SPECULATIVE (tier 1).
 
-[[wiki/linear-a/words/A/A_DA_star21F_RI|A_DA_star21F_RI]]: ha-dāhari: the Charioteer (PN, √d-h-r 'dash, gallop'; *21F = ha). Lexicon, CANDIDATE (tier 2).
+[[wiki/linear-a/words/A/A_DA_star21F_RI|A_DA_star21F_RI]]: ʾAdda-ḫāri: personal name on the storm god Adda. Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/A/A_DE|A_DE]]: ʾAddē: Father (hypocoristic personal name, ʾAdday). Lexicon, SPECULATIVE (tier 1).
 

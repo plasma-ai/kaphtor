@@ -12,7 +12,7 @@ reading: "mārē"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-23T04:19:26Z
-updated: 2026-12-23T04:19:26Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # ME*-RE (063-031)
@@ -29,7 +29,7 @@ updated: 2026-12-23T04:19:26Z
 |---|---|
 | Headword | ME\*-RE |
 | CH sequence | `063-031` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_063\|CH_063]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_031\|CH_031]]) |
-| Sign-value basis | 063=me SPECULATIVE; 031=re PROBABLE |
+| Sign-value basis | 063=me SPECULATIVE (alt: ko, je); 031=re PROBABLE |
 | Proposed reading | mārē |
 | Meaning | lord (seal legend) |
 | Root | m-r-ʾ |
@@ -63,6 +63,6 @@ updated: 2026-12-23T04:19:26Z
 
 ## Notes
 
-Impression of a three-sided seal, 063-031, its direction open, struck twice on face α of the Knossos nodule CHIC_023 (HM 182; CMS II, 8, 86; CHIC 1996, 195). The nodule's own faces have X a-sa\*-te\* ʾaššate 'wife' and the logogram \*159bis (CHIC 1996, 81).  mārē 'lord', a title on a seal face: Aramaic mārēʾ, as in mārēʾ malkîn 'lord of kings' (Dan 2:47), Sabaic mrʾ 'lord, master', and Linear A MA-RE in the roster HT 55a.1. re writes the rē, the final ʾ unwritten. One witness. Rival: read leftward, re-me, rủm 'wild bull' (DULAT 712).
+Impression of a three-sided seal, 063-031, its direction open, struck twice on face α of the Knossos nodule CHIC_023 (HM 182; CMS II, 8, 86; CHIC 1996, 195). The nodule's own faces have X a-sa\*-te\* ʾaššat 'wife' and the logogram \*159bis, saffron (CHIC 1996, 81).  mārē 'lord', a title on a seal face: Aramaic mārēʾ, as in mārēʾ malkîn 'lord of kings' (Dan 2:47), Sabaic mrʾ 'lord, master', and Linear A MA-RE in the roster HT 55a.1. Sanmartín takes the last element of the Euphrates name i-ṣi-ma-ri-e as 'master' (2024, 46), with the same final -e. re writes the rē, the final ʾ unwritten. One witness. Rival: read leftward, re-me, rủm 'wild bull' (DULAT 712).
 
 <!-- END kaphtor:record -->

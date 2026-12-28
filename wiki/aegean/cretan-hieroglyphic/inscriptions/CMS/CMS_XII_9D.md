@@ -9,7 +9,7 @@ site: "Crete (provenance unknown)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-10T16:50:26Z
+updated: 2026-12-30T15:25:41Z
 ---
 
 # CMS_XII_9D—CMS XII 9D
@@ -30,6 +30,7 @@ updated: 2026-12-10T16:50:26Z
 | Category / layer | post_chic |
 | Site | Crete (provenance unknown) |
 | Site code | CMS |
+| Museum | Met. Mus. 26.31.96 |
 | Transcription confidence | medium |
 | Review status | SOURCE_BACKED |
 
@@ -42,7 +43,17 @@ updated: 2026-12-10T16:50:26Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (Petschaft stamp seal), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | a: 044-049 \| b: 044-005 |
+| Words | MU\*-TA\*, MU\*-Ṯ |
+| Gloss | man (mu\*-ta\*, mut) \| boy (mu\*-ṯ, muṯ) |
+| Notes | CMS XII places this prism among the Gemmae Dubitandae, stones that can in no case 'be wholly accepted or completely rejected' (391). While the doubt stands, the seal is no evidence for either reading. A ring stands between the two signs on b, and c has an octopus. |
 
 ## Lexicon entries attested
 

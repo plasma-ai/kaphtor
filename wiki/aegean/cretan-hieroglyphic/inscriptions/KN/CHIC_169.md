@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MR]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-19T00:36:20Z
+updated: 2026-12-28T22:03:11Z
 ---
 
 # CHIC_169—Sealing #169
@@ -48,6 +48,16 @@ updated: 2026-12-19T00:36:20Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (leg (curved stroke in Douros)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | 038-010-031 |
+| Words | JA-WI\*-RE |
+| Gloss | El gives life (ja-wi\*-re, Yawī-ʾil) |
+| Notes | Two impressions of one seal, perhaps three, on the sealing that also has CHIC_170, mu\*-ta\* 'man'. CHIC asks whether both come from the same prism. |
 
 ## Lexicon entries attested
 

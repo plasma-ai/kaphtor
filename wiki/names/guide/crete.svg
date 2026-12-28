@@ -236,7 +236,7 @@
 <circle cx="382.0" cy="244.7" r="2.1" fill="#e8e4dc"/>
 <circle cx="451.8" cy="298.7" r="2.1" fill="#e8e4dc"/>
 <circle cx="363.6" cy="306.1" r="2.1" fill="#e8e4dc"/>
-<circle cx="423.8" cy="240.9" r="2.1" fill="#e8e4dc"/>
+<circle cx="423.8" cy="240.9" r="2.1" fill="#87bfab"/>
 <circle cx="423.5" cy="329.9" r="2.1" fill="#87bfab"/>
 <circle cx="363.5" cy="263.9" r="2.1" fill="#87bfab"/>
 <circle cx="452.5" cy="272.0" r="2.1" fill="#87bfab"/>
@@ -258,7 +258,7 @@
 <circle cx="452.0" cy="305.7" r="2.1" fill="#87bfab"/>
 <circle cx="358.8" cy="301.1" r="2.1" fill="#87bfab"/>
 <circle cx="430.8" cy="241.4" r="2.1" fill="#87bfab"/>
-<circle cx="418.0" cy="334.3" r="2.1" fill="#87bfab"/>
+<circle cx="418.0" cy="334.3" r="2.1" fill="#d69897"/>
 <circle cx="364.6" cy="256.9" r="2.1" fill="#d69897"/>
 <circle cx="456.4" cy="277.9" r="2.1" fill="#d69897"/>
 <circle cx="374.3" cy="324.6" r="2.1" fill="#d69897"/>
@@ -465,11 +465,11 @@
 <text x="497.0" y="217.7" fill="#ffffff" fill-opacity="0.66" stroke="#0f1012" stroke-width="3" stroke-opacity="0.85" paint-order="stroke" stroke-linejoin="round" font-size="12.5" font-weight="400" text-anchor="middle">Iouktas <tspan fill-opacity="0.55">3</tspan></text>
 <text x="511.7" y="344.4" fill="#ffffff" fill-opacity="0.66" stroke="#0f1012" stroke-width="3" stroke-opacity="0.85" paint-order="stroke" stroke-linejoin="round" font-size="12.5" font-weight="400" text-anchor="start">Kophinas <tspan fill-opacity="0.55">3</tspan></text>
 <circle cx="30" cy="432" r="4" fill="#e8e4dc"/>
-<text x="40" y="436" fill="#ffffff" fill-opacity="0.8" font-size="13">Semitic 325</text>
+<text x="40" y="436" fill="#ffffff" fill-opacity="0.8" font-size="13">Semitic 324</text>
 <circle cx="134.3" cy="432" r="4" fill="#87bfab"/>
 <text x="144.3" y="436" fill="#ffffff" fill-opacity="0.8" font-size="13">Hurrian 38</text>
 <circle cx="231.3" cy="432" r="4" fill="#d69897"/>
-<text x="241.3" y="436" fill="#ffffff" fill-opacity="0.8" font-size="13">Egyptian 11</text>
+<text x="241.3" y="436" fill="#ffffff" fill-opacity="0.8" font-size="13">Egyptian 12</text>
 <circle cx="335.6" cy="432" r="4" fill="#89afd6"/>
 <text x="345.6" y="436" fill="#ffffff" fill-opacity="0.8" font-size="13">Aegean 9</text>
 <circle cx="418.0" cy="432" r="4" fill="#b499c1"/>

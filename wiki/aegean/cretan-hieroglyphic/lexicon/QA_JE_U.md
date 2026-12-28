@@ -12,7 +12,7 @@ reading: "gāyeu"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-25T19:11:56Z
-updated: 2026-12-25T19:11:56Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # QA*-JE*-U* (006-062-012)
@@ -65,6 +65,6 @@ updated: 2026-12-25T19:11:56Z
 
 ## Notes
 
-Face γ of the four-sided chalcedony prism CHIC_302, of uncertain provenance, 006-062-012 with the direction open, read here in the order CHIC prints (Metropolitan Museum 26.31.156; CMS XII, 107; CHIC 1996, 282–283). Face δ has ja-wi\*-re Yawī-ʾil 'El gives life', α da\*-su-mu\*-ta\*, which CHIC would divide da\*-su \| mu\*-ta\* 'man', and β X na\*-mu\* naʿmu 'grace, well-being'.  gāyeu 'clan, people', nearly sign for sign the ga-i-ù of Ebla names (GlOS 1, 194); qa writes g, and je has the glide of Mari ga-yi-. The prism CHIC_265 has the same pair of legends, qa\*-i\* gāyu 'clan' beside ja-wi\* 'he gives life', the word there ending in i and opening with 043, the other qa sign. One witness. Rivals: read leftward, u\*-je\*-qa\* 'and he protects', of wqy, Arabic waqāhu llāhu s-sūʾa 'God preserved him from evil' (Lane 3059) and Ugaritic yqy 'to protect' (DULAT 961), or 'and he obeys', of w-q-h, as Amorite i-ka-aḫ-DINGIR (GlOS 2, 349); read rightward, Aramaic qayyām 'enduring' (Dan 6:27), its m unwritten.
+Face γ of the four-sided chalcedony prism CHIC_302, of uncertain provenance, 006-062-012 with the direction open, read here in the order CHIC prints (Metropolitan Museum 26.31.156; CMS XII, 107; CHIC 1996, 282–283). Face δ has ja-wi\*-re Yawī-ʾil 'El gives life', α da\*-su-mu\*-ta\*, which CHIC would divide da\*-su \| mu\*-ta\* 'man', and β X na\*-mu\* naʿmu 'grace, well-being'.  gāyeu 'clan, people', nearly sign for sign the ga-i-ù of Ebla names (GlOS 1, 194); qa writes g, and je has the glide of Mari ga-yi-. The prism CHIC_265 has the same pair of legends, qa\*-i\* gayy 'clan' beside ja-wi\* 'he gives life', the word there ending in i and opening with 043, the other qa sign. One witness. Rivals: read leftward, u\*-je\*-qa\* 'and he protects', of wqy, Arabic waqāhu llāhu s-sūʾa 'God preserved him from evil' (Lane 3059) and Ugaritic yqy 'to protect' (DULAT 961), or 'and he obeys', of w-q-h, as Amorite i-ka-aḫ-DINGIR (GlOS 2, 349); read rightward, Aramaic qayyām 'enduring' (Dan 6:27), its m unwritten.
 
 <!-- END kaphtor:record -->

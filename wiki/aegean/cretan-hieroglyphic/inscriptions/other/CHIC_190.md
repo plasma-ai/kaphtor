@@ -9,7 +9,7 @@ site: "Mesara"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-28T22:03:11Z
 ---
 
 # CHIC_190—Round stamp seal #190
@@ -47,6 +47,16 @@ updated: 2026-12-07T22:45:49Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_029|CH_029]] (branching fern / palm frond).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | α: 019-057-029 &gt;&lt; |
+| Words | SA-DA\*-TE\* |
+| Gloss | Fields (sa-da\*-te\*, ŝadāt) |
+| Notes | CHIC prints 019 in italics, as doubtful, and has the seal readable either way. The same sa-da\* stands in ri\*-ta₂\*-sa-da\* 'pasture of the field' on CHIC_036. |
 
 ## Lexicon entries attested
 

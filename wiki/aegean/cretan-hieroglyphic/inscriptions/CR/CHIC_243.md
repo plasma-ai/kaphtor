@@ -9,7 +9,7 @@ site: "Crete (exact provenance unrecorded)"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-10T22:11:12Z
+updated: 2026-12-29T14:25:44Z
 ---
 
 # CHIC_243—Seal #243
@@ -48,7 +48,7 @@ updated: 2026-12-10T22:11:12Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_006|CH_006]] (toothed bar over forked legs), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (lyre?), [[wiki/aegean/cretan-hieroglyphic/signs/CH_023|CH_023]] (3-leaved flowering sprig on a sinuous stem).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_006|CH_006]] (crossed arms with open hands), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (lyre?), [[wiki/aegean/cretan-hieroglyphic/signs/CH_023|CH_023]] (3-leaved flowering sprig on a sinuous stem).
 
 ## Tiered reading / translation
 
@@ -58,7 +58,7 @@ updated: 2026-12-10T22:11:12Z
 | Focus sequence | beta: 006-057-092 0 \| gamma: 057-023 &gt;&lt; |
 | Words | QA\*-DA\*-RU\*, DA\*-RI\* |
 | Gloss | pot (qa\*-da\*-ru\*, qadr-) \| seed-grain (da\*-ri\*, darʿi) |
-| Notes | Three-sided prism of dark green jasper (Berlin SM FG 58; CHIC 1996, 247). The Knossos bar CHIC_063 counts qa\*-da\*-ru\* 105\[, and the bar CHIC_049 counts da\*-ri\* 20. 006 = qa is still to be tested against the groups with 062 and 033. |
+| Notes | Three-sided prism of dark green jasper (Berlin SM FG 58; CHIC 1996, 247). The Knossos bar CHIC_063 lists qa\*-da\*-ru\* 105\[, and the bar CHIC_049 has da\*-ri\* 20. |
 
 ## Lexicon entries attested
 

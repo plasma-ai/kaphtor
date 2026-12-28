@@ -9,7 +9,7 @@ site: "Crete (exact provenance unrecorded)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-28T22:03:11Z
 ---
 
 # CHIC_206—Flattened cylinder #206
@@ -48,6 +48,16 @@ updated: 2026-12-07T22:45:49Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_155|CH_\*155]] (fig branch logogram (FIC, CHIC \*155 = CH 024 ni)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_156|CH_\*156]] (wine logogram (VIN, CHIC \*156)).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | α: Ϙ \| ⋋ \| Σ \| Δ / β: \*155 \| \*156 |
+| Words | \*156 |
+| Gloss | figs (\*155) \| wine (\*156, wayn) |
+| Notes | Face β has the two logograms, each in its own field. Face α has four fraction signs, one to a field, the four that stand on CHIC_291 and 292 as well; they are left untranslated. |
 
 ## Lexicon entries attested
 

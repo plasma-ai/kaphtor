@@ -8,11 +8,11 @@ form: "U*-TA*-TA*"
 tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.2
-reading: "uṭṭatu / *u-ta-ta"
+reading: "uṭṭat / *u-ta-ta"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-16T21:18:11Z
-updated: 2026-12-16T21:18:11Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # U*-TA*-TA* (028-049-049)
@@ -30,7 +30,7 @@ updated: 2026-12-16T21:18:11Z
 | Headword | U\*-TA\*-TA\* |
 | CH sequence | `028-049-049` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_028\|CH_028]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_049\|CH_049]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_049\|CH_049]]) |
 | Sign-value basis | 028=u SPECULATIVE; 049=ta SPECULATIVE |
-| Proposed reading | uṭṭatu / \*u-ta-ta |
+| Proposed reading | uṭṭat / \*u-ta-ta |
 | Meaning | grain (wheat or barley) |
 | Root | ḥ-n-ṭ |
 | Proto-Semitic | \*ḥiṭṭ-at- (ID 2691) |

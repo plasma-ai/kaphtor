@@ -12,7 +12,7 @@ reading: "ʾašša-"
 attestations: 16
 status: "CANDIDATE"
 created: 2026-12-03T00:51:40Z
-updated: 2026-12-09T20:12:21Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # A-SA (042-019)
@@ -47,7 +47,7 @@ updated: 2026-12-09T20:12:21Z
 
 ## Linear A parallels
 
-[[wiki/linear-a/words/A/A_SA|A-SA]], the opening of ʾaššaram ([[wiki/linear-a/inscriptions/SAM/SAMWa/SAMWa1|SAM Wa 1]]), [[wiki/linear-a/words/A/A_SA_SA_RA_ME|A-SA-SA-RA-ME]] 'in righteousness' ([[wiki/linear-a/inscriptions/IO/IOZa/IOZa2|IO Za 2]], [[wiki/linear-a/inscriptions/PK/PKZa/PKZa11|PK Za 11]]).
+[[wiki/linear-a/words/A/A_SA_SA_RA_ME|A-SA-SA-RA-ME]] 'in righteousness' ([[wiki/linear-a/inscriptions/IO/IOZa/IOZa2|IO Za 2]], [[wiki/linear-a/inscriptions/PK/PKZa/PKZa11|PK Za 11]]).
 
 ## Attestations
 
@@ -72,6 +72,6 @@ updated: 2026-12-09T20:12:21Z
 
 ## Notes
 
-Facing sa-ra-ne on another face or register on nine CHIC seals and KN S (4/4) 01, as on the Archanes ivory bar CHIC_315 (I, H). Alone on the Knossos pendant CHIC_134, the Samothrace impressions CHIC_135–137, which CHIC (1996, 193) takes as "sans doute partie de 042-019/019-095-052", the cylinder CHIC_201 and the Petschaft CR S (1/1) 07.
+Facing sa-ra-ne on another face or register on nine CHIC seals and KN S (4/4) 01, as on the Archanes ivory bar CHIC_315 (I, H). Alone on the Knossos pendant CHIC_134, the Samothrace impressions CHIC_135–137, which CHIC (1996, 193) takes as "sans doute partie de 042-019/019-095-052", the cylinder CHIC_201 and the Petschaft CR S (1/1) 07. Linear A SAM Wa 1 is the nodule CHIC_137, not a second witness.
 
 <!-- END kaphtor:record -->

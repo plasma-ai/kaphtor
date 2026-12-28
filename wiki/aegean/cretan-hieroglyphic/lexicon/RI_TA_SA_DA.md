@@ -12,7 +12,7 @@ reading: "rīt ŝadâ"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-23T04:19:26Z
-updated: 2026-12-23T04:19:26Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # RI*-TA₂*-SA-DA* (023-061-019-057)
@@ -54,6 +54,6 @@ updated: 2026-12-23T04:19:26Z
 
 ## Notes
 
-Face a of the Knossos clay medallion CHIC_036, X 023-061-019-057, with 100 on face b (HM 1275; CHIC 1996, 91). CHIC prints 061 in italics, as doubtful.  rīt ŝadâ 'pasture of the field', a compound of rīt- 'pasture' and the word of su-du 'field' and sa-da\*-te\* 'fields'. One witness.
+Face a of the Knossos clay medallion CHIC_036, X 023-061-019-057, with 100 on face b (HM 1275; CHIC 1996, 91). CHIC prints 061 in italics, as doubtful.  rīt ŝadâ 'pasture of the field', a compound of rīt- 'pasture' and the word of su-du 'field' and sa-da\*-te\* 'fields'. Akkadian sets rīt before a noun in the same way, rīt GUD.HI.A 'pasture for oxen' (AbB 4 150) and rīt būlim 'pastureland of the cattle' (RA 67 42:32; CAD R 390).  The scribe does not say what the 100 are, and animals at pasture suit it best. A Mari text has 81 sheep ana rītim 'for pasture' (ARMT 23 59:7; CAD R 389), and Solomon's daily provision has twenty pasture cattle, bāqār rəʿî, and a hundred sheep (1 Kgs 5:3). One witness.
 
 <!-- END kaphtor:record -->

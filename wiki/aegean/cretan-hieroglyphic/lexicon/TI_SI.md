@@ -12,7 +12,7 @@ reading: "tīš"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-12T16:14:37Z
-updated: 2026-12-12T16:14:37Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # TI*-SI* (050-011)
@@ -29,7 +29,7 @@ updated: 2026-12-12T16:14:37Z
 |---|---|
 | Headword | TI\*-SI\* |
 | CH sequence | `050-011` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_050\|CH_050]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_011\|CH_011]]) |
-| Sign-value basis | 050=ti SPECULATIVE; 011=si SPECULATIVE |
+| Sign-value basis | 050=ti SPECULATIVE; 011=si SPECULATIVE (alt: i) |
 | Proposed reading | tīš |
 | Meaning | he-goat |
 | Root | t-y-š |

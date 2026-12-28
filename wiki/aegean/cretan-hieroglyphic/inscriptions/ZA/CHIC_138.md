@@ -1,6 +1,6 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/ZA/CHIC_138
-title: "CHIC_138—Sealing #138½"
+title: "CHIC_138—Sealing #138"
 desc: "Cretan Hieroglyphic inscription CHIC_138 (Scellés (I)), Zakros, MR I B."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "za"]
 kind: "cretan_hieroglyphic_inscription"
@@ -9,10 +9,10 @@ site: "Zakros"
 period: "MR I B"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-10T16:50:26Z
+updated: 2026-12-30T15:25:41Z
 ---
 
-# CHIC_138—Sealing #138½
+# CHIC_138—Sealing #138
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/ZA/_index|..]]
 
@@ -25,8 +25,8 @@ updated: 2026-12-10T16:50:26Z
 | Field | Value |
 |---|---|
 | ID | CHIC_138 |
-| CHIC number(s) | #138½ |
-| Common name | Sealing #138½ |
+| CHIC number(s) | #138 |
+| Common name | Sealing #138 |
 | Object type | Scellés (I) |
 | Category / layer | empreintes |
 | Material | clay |
@@ -47,7 +47,17 @@ updated: 2026-12-10T16:50:26Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (Petschaft stamp seal), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | X 044-005 |
+| Words | MU\*-Ṯ |
+| Gloss | boy (mu\*-ṯ, muṯ) |
+| Notes | Three sealings from one seal. After the word CHIC prints a figure in braces, as possible decoration; Civitillo (2021) takes it for a triton shell. It is left untranslated. |
 
 ## Lexicon entries attested
 

@@ -12,7 +12,7 @@ reading: "ʾamita / *ʾam(a)t-"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-07T22:45:49Z
-updated: 2026-12-11T18:10:16Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # A-MI*-TA* (042-040-049)
@@ -64,6 +64,6 @@ updated: 2026-12-11T18:10:16Z
 
 ## Notes
 
-Seal impression on the Malia Quartier Mu clay ball CHIC_129 (HM 1079; CHIC 1996, 188–189). Linear A spells the word A-MI-TA (ZA 10b); Ugaritic has ảmt (I) 'maidservant' (DULAT 71) and Akkadian amtu (CAD A/2, 80). Rival: ảmt (II) 'elbow, cubit' (DULAT 71–72).
+Seal impression on the Malia Quartier Mu clay ball CHIC_129 (HM 1079; CHIC 1996, 188–189). The three signs stand in a ring, read in CHIC's order from the axe. The word is A-MI-TA in Linear A (ZA 10b); Ugaritic has ảmt (I) 'maidservant' (DULAT 71) and Akkadian amtu (CAD A/2, 80). It also forms names, Amorite A-ma-ta-an (Huffmon 1965, 21) and am-ti-aš-ta-ra 'handmaid of Ashtar' at Alalakh (GlOS 1, 24). Rival: ảmt (II) 'elbow, cubit' (DULAT 71–72).
 
 <!-- END kaphtor:record -->

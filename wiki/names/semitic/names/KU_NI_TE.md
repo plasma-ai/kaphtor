@@ -1,14 +1,14 @@
 ---
 name: wiki/names/semitic/names/KU_NI_TE
 title: "KU-NI-TE"
-desc: "kuhnēt: priestess (fem. singular). Semitic, SPECULATIVE."
-tags: ["names", "title", "semitic"]
+desc: "Kunnīt: personal name, 'Honored'. Semitic, SPECULATIVE."
+tags: ["names", "personal-name", "semitic"]
 kind: "name"
 form: "KU-NI-TE"
-reading: "kuhnēt"
+reading: "Kunnīt"
 attestations: ["KH92"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-30T18:37:36Z
 ---
 
 # KU-NI-TE
@@ -19,36 +19,36 @@ updated: 2026-11-11T23:39:03Z
 
 <!-- BEGIN kaphtor:record -->
 
-**kuhnēt** · priestess (fem. singular)
+**Kunnīt** · personal name, 'Honored'
 
 | Field | Value |
 |---|---|
-| Kind | [[wiki/names/guide/kinds/titles\|Title]] |
-| Reading | kuhnēt |
-| Meaning | priestess (fem. singular) |
+| Kind | [[wiki/names/guide/kinds/people\|Personal name]] |
+| Reading | Kunnīt |
+| Meaning | personal name, 'Honored' |
 | Language layer | [[wiki/names/semitic/_index\|Semitic]] |
-| Root | [[wiki/names/semitic/roots/k-h-n-t\|k-h-n-t]] |
-| Proto-Semitic | \*kVhVn- (#2381) |
+| Root | [[wiki/names/semitic/roots/k-n-y\|k-n-y]] |
+| Proto-Semitic | \*kVnVy- (#1609) |
 | Reading's standing | SPECULATIVE |
-| Standing as a title | SPECULATIVE |
+| Standing as a personal name | SPECULATIVE |
 | Standing of the layer | SPECULATIVE (lexicon_reading) |
-| Source | di Mino |
+| Source | di Mino; Ziegler 1999; ORACC; DULAT; GlOS 1; CAD K |
 
 ## Note
 
-KH 92 .1 A-DA-QIf-RI · KU-NI-TE 10\[ (Younger, Linear A Texts): a counted entry, with \]NA-KI 1 on .2. kuhnēt 'priestess': Punic khnt 'priestess' (Krahmalkov 2000, 224), Ug. khn 'priest' (DULAT 428). KU writes the ū of Punic kūhen (KAI 159.6/7; Krahmalkov 2000, 419). Of the √k-h-n group with KI-NI-MA. One attestation. See A-KO-A-NE.
+KH 92 .1 A-DA-QIf-RI · KU-NI-TE 10\[ (Younger, Linear A Texts): a counted entry, with \]NA-KI 1 on .2. Kunnīt corresponds to Kunnatum, i beside a: ku-na-tum, a woman, apprentice musician at Mari (Ziegler 1999, 276), and ku-un-na-tum, a man, servant of Šamši-Adad I (ORACC Q005679). Linear B has the man's name ku-ni-ta in the same layout, name and number, VIR 3 (KN B 798; DMic I 402). The root is k-n-y 'to honor': Ug. knyt 'glorious, of noble ancestry', of Baʿal's daughters (DULAT 446–447), and kunnuw 'honored' in names of Ebla (GlOS 1, 313). Akkadian also has kunnu, fem. \*kunnatu, 'legitimate, loyal', from k-w-n (CAD K 540). Rival: Hurrian Kunni (KBo 31.51) with -te, as in A-KI-PI-E-TE. One attestation.
 
 ## As a name
 
-Priestess (fem. singular).
+Personal name, 'Honored'.
 
 ## Cognates
 
 | Language | Comparison |
 |---|---|
-| Phoenician | Punic khnt 'priestess' (Krahmalkov) |
-| Ugaritic | khn 'priest' (CUC) |
-| Hebrew | kōhēn 'priest' (Kogan 2015, ch. 3 §5.3 no. 16) |
+| Akkadian | Kunnatum, PN, ku-na-tum (Ziegler 1999, 276), ku-un-na-tum (ORACC Q005679); kunnû 'to treat kindly, honor' (CAD K 540–542) |
+| Ugaritic | knyt 'glorious, of noble ancestry' (DULAT 446–447) |
+| Eblaite | kunnuw 'honored', in names (GlOS 1, 313) |
 
 ## Attestations
 

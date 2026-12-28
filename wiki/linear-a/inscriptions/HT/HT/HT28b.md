@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "complete"
 words: ["A-SI-JA-KA", "JA-HA", "NI", "OLE+DI", "PU-RA₂", "SA-RA₂", "U-MI-NA-SI", "WI-DI-NA"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-30T20:00:32Z
 ---
 
 # HT28b
@@ -71,7 +71,7 @@ Unicode (Linear A block):
 
 **CANDIDATE**, complete (status: complete).
 
-> The consignment, (by) Ummī-naśiʾ: for the queen/royal establishment—grain 20, honey-oil 5, figs 2, wine 4. Baʿal—figs 6. Yāh—wine 6. Widdinā—honey-oil 3, wine 3¼
+> The consignment, (by) Ummī-naśiʾ: for the queen/royal establishment—grain 20, honey-oil 5, figs 2, wine 4. Baʿal—figs 6. Iah—wine 6. Widdinā—honey-oil 3, wine 3¼
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
@@ -83,12 +83,12 @@ Unicode (Linear A block):
 | [[wiki/linear-a/words/N/NI\|NI]] | \*nikuleon | figs | CONFIRMED | CONFIRMED (lexicon) |
 | [[wiki/linear-a/words/V/VIN\|VIN]] | wayn | wine |  | PROBABLE (lexicon) |
 | [[wiki/linear-a/words/P/PU_RA2\|PU-RA₂]] | Bōl | Baʿal (Lord) |  | CANDIDATE (lexicon) |
-| [[wiki/linear-a/words/J/JA_HA\|JA-HA]] | Yāh(a) | Yāh (divine name, deity receiving offerings) |  | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/J/JA_HA\|JA-HA]] | Iaḥ | Iah (the Egyptian moon god) |  | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/W/WI_DI_NA\|WI-DI-NA]] | Widdinā | our Beloved (PN, widd 'love') |  | SPECULATIVE (lexicon) |
 
 ### Notes
 
-Verso of HT28a/b. A-SI-JA-KA, the consignment, and U-MI-NA-SI, the person responsible, form the heading. The principal allocation is assigned to SA-RA₂, read as a royal recipient or establishment rather than 'remainder,' followed by three named sub-recipients: PU-RA₂, JA-HA, and WI-DI-NA. JA-HA is attested on both sides; its proposed relation to Yāh remains SPECULATIVE. HT28a shares the A-SI-JA-KA heading.
+Verso of HT28a/b. A-SI-JA-KA, the consignment, and U-MI-NA-SI, the person responsible, form the heading. The principal allocation is assigned to SA-RA₂, read as a royal recipient or establishment rather than 'remainder,' followed by three named sub-recipients: PU-RA₂, JA-HA, and WI-DI-NA. JA-HA is attested on both sides; it is read as the Egyptian moon god Iah, with a person called Iah as the rival. HT28a shares the A-SI-JA-KA heading.
 
 ### Source
 

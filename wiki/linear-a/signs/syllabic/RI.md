@@ -44,7 +44,7 @@ updated: 2026-12-13T14:34:21Z
 | Word | Reading | Confidence |
 |---|---|---|
 | [[wiki/linear-a/words/star/star21F_RI_TU_QA\|\*21F-RI-TU-QA]] | ha-ritūqa | SPECULATIVE |
-| [[wiki/linear-a/words/A/A_DA_star21F_RI\|A-DA-\*21F-RI]] | ha-dāhari | CANDIDATE |
+| [[wiki/linear-a/words/A/A_DA_star21F_RI\|A-DA-\*21F-RI]] | ʾAdda-ḫāri | SPECULATIVE |
 | [[wiki/linear-a/words/A/A_RI\|A-RI]] | harrī | CANDIDATE |
 | [[wiki/linear-a/words/A/A_RI_NI_TA\|A-RI-NI-TA]] | ʾarīnīt | CANDIDATE |
 | [[wiki/linear-a/words/A/A_RI_PA\|A-RI-PA]] | ʾaripāʾ | CANDIDATE |

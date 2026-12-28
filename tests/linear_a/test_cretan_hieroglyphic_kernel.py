@@ -40,14 +40,15 @@ def test_cretan_hieroglyphic_kernel_policy_calibration_and_counts() -> None:
 
     # 279 / 164 / 255 before a group with a sign CHIC prints in italics, as doubtful, gave no word; 226 / 134 / 33
     # before PE Hh 017 a opened with a lost sign, [•]-080-057-070 (Tsipopoulou & Hallager 2010, 72); 225 / 32
-    # before PK_S_484, Younger's Seal 484, was excluded as a second publication of CHIC_289.
+    # before PK_S_484, Younger's Seal 484, was excluded as a second publication of CHIC_289; 223 / 133 / 29 before
+    # PE He 011 a ended in a lost sign, 061-013-[•] (Tsipopoulou & Hallager 2010, 77).
     counts = ledger["corpora_counts"]
     assert counts["exp14_core_signs"] == 16
     assert counts["exp24_exploratory_signs"] == 25
-    assert counts["ch_all_non_emblem_types"] == 223
-    assert counts["ch_clay_types"] == 133
+    assert counts["ch_all_non_emblem_types"] == 222
+    assert counts["ch_clay_types"] == 132
     assert counts["ch_chic_types"] == 202
-    assert counts["ch_post_chic_types"] == 29
+    assert counts["ch_post_chic_types"] == 28
 
     # Linear B calibration gate must pass cleanly
     lb_gate = ledger["ch_calibrate"]["linear_b_full_gate"]
@@ -84,11 +85,11 @@ def test_cretan_hieroglyphic_kernel_policy_calibration_and_counts() -> None:
     assert all(a > b for a, b in pairwise(hits_14))
     assert all(a > b for a, b in pairwise(margins_14))
 
-    # CHIC -> Post-CHIC out-of-sample holdout. Before 025=te entered PROBABLE, Exp24 read 6 post-CHIC types
+    # CHIC -> Post-CHIC out-of-sample holdout. Before 025=te entered the core, Exp24 read 6 post-CHIC types
     # (1/6 exact LA hits, z=+1.73, p=0.0430); adding PE_Hh_016 d (025-056-005 -> te-du-za) gives 7 readable types.
     holdout = ledger["ch_holdout"]
     assert holdout["chic_train_types"] == 202
-    assert holdout["post_chic_holdout_types"] == 29
+    assert holdout["post_chic_holdout_types"] == 28
     assert holdout["post_chic_exp24_exact_la_hits"] == "1/7"
     assert holdout["post_chic_bigram_z"] == 1.5
     assert holdout["post_chic_bigram_p"] == 0.0709

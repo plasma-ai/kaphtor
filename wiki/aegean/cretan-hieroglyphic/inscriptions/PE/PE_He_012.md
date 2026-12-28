@@ -9,7 +9,7 @@ site: "Petras"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-28T22:03:11Z
 ---
 
 # PE_He_012—PE He 012
@@ -38,7 +38,7 @@ updated: 2026-12-07T22:45:49Z
 
 | Face | Sequence | Direction | State | Notes / reading |
 |---|---|---|---|---|
-| a | `025` |  | signs |  |
+| a | `\[•\]-025-\[•\]` |  | signs |  |
 | b | `20\[` |  | unknown |  |
 
 ## Signs attested

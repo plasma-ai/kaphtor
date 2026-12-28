@@ -9,7 +9,7 @@ site: "Malia (Town)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-10T22:11:12Z
+updated: 2026-12-30T15:25:41Z
 ---
 
 # CHIC_328—Table a offrandes #328
@@ -45,7 +45,7 @@ updated: 2026-12-10T22:11:12Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_062|CH_062]] (headed pin / vertical stylus), [[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]] (twin peaks / mountain), [[wiki/aegean/cretan-hieroglyphic/signs/CH_002|CH_002]] (waisted two-lobed outline (bust or jar)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross), [[wiki/aegean/cretan-hieroglyphic/signs/CH_025|CH_025]] (single upright leafy branch / stalk), [[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_051|CH_051]] (upright dagger / spearhead with tang and pommel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_094|CH_094]] (arched building front), [[wiki/aegean/cretan-hieroglyphic/signs/CH_077|CH_077]] (pomegranate (paired dotted/seeded lobes / twin hanging fruits)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_029|CH_029]] (branching fern / palm frond).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_062|CH_062]] (headed pin / vertical stylus), [[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]] (twin peaks / mountain), [[wiki/aegean/cretan-hieroglyphic/signs/CH_002|CH_002]] (human head and shoulders in profile), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross), [[wiki/aegean/cretan-hieroglyphic/signs/CH_025|CH_025]] (single upright leafy branch / stalk), [[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_051|CH_051]] (upright dagger / spearhead with tang and pommel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_094|CH_094]] (arched building front), [[wiki/aegean/cretan-hieroglyphic/signs/CH_077|CH_077]] (pomegranate (paired dotted/seeded lobes / twin hanging fruits)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_029|CH_029]] (branching fern / palm frond).
 
 ## Tiered reading / translation
 
@@ -54,7 +54,7 @@ updated: 2026-12-10T22:11:12Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | 062 \| 034-002 \| 056-070 \| 025-019 \| 051-070-094 \| 034-056-077-049 \| 038-029 |
 | Words | SU-PU\*, DU-NA\*, TE-SA, PA\*-NA\*-E\*, SU-DU-RU-TA\*, JA-TE\* |
-| Gloss | \[je\*?\] Bowl (su-pu\*, suppu), vat (du-na\*, dunna). You lift up (te-sa, teśśaʾ) my face (pa\*-na\*-e\*, pānē), my (ja-te\*, yatti) Shelter (su-du-ru-ta\*, sutruta) |
+| Gloss | \[je\*?\] Bowl (su-pu\*, suppu), vat (du-na\*, dunna). You lift up (te-sa, teśśaʾ) my face (pa\*-na\*-e\*, pānē), my (ja-te\*, yatt) Shelter (su-du-ru-ta\*, sutruta) |
 | Notes | Blue limestone offering table from Malia (HM E 415), the longest continuous Cretan Hieroglyphic inscription, sixteen signs without dividers. The line names two vessels and then addresses a deity, in the order of the Linear A ring KN Zf 13, 'You lift up my head, O ʾAyaku'. Lifting the face is the favour shown to one who brings a gift (Gen 32:21; Mal 1:8), and Deut 32:38 has 'shelter' of the gods who drink libations. The first sign is dubious and stays unread. CHIC prints it as 062 (je\*) in italics, a flake with its left end having been lost since the discovery, and allows 065 (ma\*) in theory. Chapouthier took it in 1937 for a «trait initial», an opening stroke, which may be no sign at all. |
 
 ## Lexicon entries attested

@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-28T22:03:11Z
 ---
 
 # CHIC_167—Nodule #167
@@ -57,7 +57,7 @@ updated: 2026-12-07T22:45:49Z
 | Focus sequence | alpha: 049-070-070 &gt;&lt; |
 | Words | TA\*-NA\*-NA\* |
 | Gloss | Tannan ('Dragon', ta\*-na\*-na\*, a man's name) |
-| Notes | Impression of a four-sided seal from Knossos (HM 206, 1611; CHIC 1996, 209). The same seal stamps the \*153 crescents CHIC_013 and CHIC_015; the doubled -070-070 recurs in du-na\*-na\* 12 on e of the bar CHIC_061. |
+| Notes | Impression of a four-sided seal from Knossos (HM 206, 1611; CHIC 1996, 209). The same seal is stamped on the crescents CHIC_013 and CHIC_015, both with si\*-du 'provisions'; the doubled -070-070 recurs in du-na\*-na\* 12 on e of the bar CHIC_061. |
 
 ## Lexicon entries attested
 

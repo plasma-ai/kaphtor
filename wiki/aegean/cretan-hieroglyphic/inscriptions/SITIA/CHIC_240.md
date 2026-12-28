@@ -9,7 +9,7 @@ site: "Sitia"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-30T15:25:41Z
 ---
 
 # CHIC_240—Seal #240
@@ -46,7 +46,7 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (Petschaft stamp seal), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms).
 
 ## Tiered reading / translation
 
@@ -55,7 +55,7 @@ updated: 2026-12-07T22:45:49Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: {001} 044-049 |
 | Words | MU\*-TA\* |
-| Gloss | man (mu\*-ta\*, mutu), MAN (001) |
+| Gloss | man (mu\*-ta\*, mut), MAN (001) |
 | Notes | Three-sided prism with one inscribed face. The crouched man 001 stands beside mu\*-ta\*, in braces in CHIC, as Ugarit scribes set LÚ 'man' before mu-ut-ša 'her husband' (RS 16.200). |
 
 ## Lexicon entries attested

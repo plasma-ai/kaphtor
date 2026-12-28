@@ -12,7 +12,7 @@ reading: "Padû-ʾil"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-23T04:19:26Z
-updated: 2026-12-23T04:19:26Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # PE*-DU-RE (036-056-031)
@@ -44,7 +44,8 @@ updated: 2026-12-23T04:19:26Z
 |---|---|
 | Hebrew | Pədahʾēl 'God has made free', and the seal inscription pdʾl (HALOT 912) |
 | Ugaritic | /p-d-y/ 'to redeem, ransom', and the element /padī-/ in names (DULAT 653) |
-| Ancient North Arabian | fdʾl, a Safaitic name, beside fdy 'to ransom, redeem' (Harding 1971, 463–464) |
+| Ammonite | pa-du-u₂-DINGIR, a man of Bīt-Ammān on a Nineveh tablet (SAA 7 58), and West Semitic Pad(d)ū-ilu (HALOT 912) |
+| Ancient North Arabian | fdʾl, a Safaitic name found 23 times, beside fdy 'to ransom, redeem' (Harding 1971, 463–464) |
 
 ## Linear A parallels
 
@@ -58,6 +59,6 @@ updated: 2026-12-23T04:19:26Z
 
 ## Notes
 
-Face β of the white carnelian three-sided prism CHIC_255, X 028-049-042-031-056-036 &gt;&lt;, read leftward from 036; CHIC marks the face for reading either way and sets the X at the 028 end (AM AE.1777; CHIC 1996, 255). So read, it gives pe\*-du-re a-ta\*-u\*; α has X mu\*-pe\*-ka\* mupīq- 'provider' and γ X 046-044.  Padû-ʾil 'El has ransomed', of p-d-y 'redeem': Hebrew Pədahʾēl and the seal inscription pdʾl (HALOT 912), Ugaritic /p-d-y/ with the name element /padī-/ (DULAT 653), and Safaitic fdʾl (Harding 1971, 463). -re writes ʾil as in ja-wi\*-re, and Linear A PA-DE and CH pa\*-di write the short name Padī. Rival division: pe\*-du re-a-ta\*-u\*, Padû and ʾIl-ʾatawa 'El has come'. Read rightward from the X, the face gives u\*-ta\*-a-re-du-pe\*.
+Face β of the white carnelian three-sided prism CHIC_255, X 028-049-042-031-056-036 &gt;&lt;, read leftward from 036; CHIC marks the face for reading either way (AM AE.1777; CHIC 1996, 254–255). On the stone the X stands between 036 and 028, so either sign can be the first. The face gives pe\*-du-re a-ta\*-u\* 'Padû-ʾil, (son of) ʾAtaw'; α has the owner's title, X mu\*-pe\*-ka\* mupīq- 'provider', and γ the wish X na\*-mu\* naʿmu 'grace, well-being'. The Petras prism PE S (2/3) 01 likewise has mu\*-pe\*-ka\* on one face and a man's name on the next.  Padû-ʾil 'El has ransomed', of p-d-y 'redeem': Hebrew Pədahʾēl (Num 34:28) and the seal inscription pdʾl (HALOT 912), Ugaritic /p-d-y/ with the name element /padī-/ (DULAT 653), and Safaitic fdʾl (Harding 1971, 463). An Assyrian scribe at Nineveh spelled it with the same u, pa-du-u₂-DINGIR, for a man of Bīt-Ammān (SAA 7 58). -re writes ʾil as in ja-wi\*-re, and Linear A PA-DE and CH pa\*-di write the short name Padī. Rival division: pe\*-du re-a-ta\*-u\*, Padû and ʾIl-ʾatawa 'El has come'. Read rightward from the X, the face gives u\*-ta\*-a-re-du-pe\*.
 
 <!-- END kaphtor:record -->

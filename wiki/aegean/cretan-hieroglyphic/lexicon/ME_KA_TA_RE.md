@@ -12,7 +12,7 @@ reading: "migdal"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-23T04:19:26Z
-updated: 2026-12-23T04:19:26Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # ME*-KA-TA₂*-RE (063-047-061-031)
@@ -29,7 +29,7 @@ updated: 2026-12-23T04:19:26Z
 |---|---|
 | Headword | ME\*-KA-TA₂\*-RE |
 | CH sequence | `063-047-061-031` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_063\|CH_063]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_047\|CH_047]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_061\|CH_061]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_031\|CH_031]]) |
-| Sign-value basis | 063=me SPECULATIVE; 047=ka CANDIDATE; 061=ta₂ SPECULATIVE; 031=re PROBABLE |
+| Sign-value basis | 063=me SPECULATIVE (alt: ko, je); 047=ka CANDIDATE; 061=ta₂ SPECULATIVE; 031=re PROBABLE |
 | Proposed reading | migdal |
 | Meaning | tower; Migdal (place name) |
 | Root | g-d-l |
@@ -60,6 +60,6 @@ updated: 2026-12-23T04:19:26Z
 
 ## Notes
 
-Face α of the Knossos bar CHIC_052, X me\*-ka-ta₂\*-re 40, after \]061 60; β has \]X da\*-ru\*-ta₂\* 'bran, chaff' 290, γ \]50 50 70 and δ \]029-070 710 (HM 1293; CHIC 1996, 105).  migdal 'tower', or a town named Migdal: Ugaritic mgdl (DULAT 524), Hebrew migdāl, Migdal-El and Migdol (Josh 19:38; Exod 14:2; HALOT 543–544). Egyptian writes the loan mktr (Hoch 1994, no. 224), with the k for g, t for d and r for l of me\*-ka-ta₂\*-re. One witness. Rival: miqṭār 'incense altar' (Exod 30:1; HALOT 627).
+Face α of the Knossos bar CHIC_052, X me\*-ka-ta₂\*-re 40, after \]061 60; β has \]X da\*-ru\*-ta₂\* 'bran, chaff' 290, γ \]50 50 70 and δ \]029-070 710 (HM 1293; CHIC 1996, 105).  migdal 'tower', or a town named Migdal: Ugaritic mgdl (DULAT 524), Hebrew migdāl, Migdal-El and Migdol (Josh 19:38; Exod 14:2; HALOT 543–544). The loan is mktr in Egyptian (Hoch 1994, no. 224), with the k for g, t for d and r for l of me\*-ka-ta₂\*-re. One witness. Rival: miqṭār 'incense altar' (Exod 30:1; HALOT 627).
 
 <!-- END kaphtor:record -->

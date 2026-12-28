@@ -12,7 +12,7 @@ reading: "ṣiġarūta"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-25T17:57:00Z
-updated: 2026-12-25T17:57:00Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # SI*-QA*-RU*-DA* (011-006-092-033)
@@ -55,6 +55,6 @@ updated: 2026-12-25T17:57:00Z
 
 ## Notes
 
-Petras four-sided bar PE Hh 016, face c, counted 64; the initial X fixes the order (Tsipopoulou and Hallager 2010, 70–71). ṣiġarūta is a plural in -ūt-, as Akkadian ṣiḫḫirūtu 'servants, retainers', for whom Old Babylonian letters set aside barley rations (CAD Ṣ 175–176). Linear A counts a like class, MA-ZU 'infants or young dependents'. The sign qa writes ġ as a voiced velar. Linear B qa likewise has a voiced value in qa-si-re-u /gwasileus/ (Davis 2026, 332), and Egyptian scribes wrote the ġ of Gaza with g, once with q (Gauthier 1928, 213). The sign da writes t, by the alternation of d and t. Elsewhere the script leaves ġ unwritten, as in ta\*-ra 'gatekeepers'. One witness.
+Petras four-sided bar PE Hh 016, face c, counted 64; the initial X fixes the order (Tsipopoulou and Hallager 2010, 70–71). ṣiġarūta is a plural in -ūt-, as Akkadian ṣiḫḫirūtu 'servants, retainers', for whom Old Babylonian letters set aside barley rations (CAD Ṣ 175–176). Linear A tablets list a like class, MA-ZU 'infants or young dependents'. The sign qa writes ġ as a voiced velar. Linear B qa likewise has a voiced value in qa-si-re-u /gwasileus/ (Davis 2026, 332), and Egyptian scribes wrote the ġ of Gaza with g, once with q (Gauthier 1928, 213). The sign da writes t, by the alternation of d and t. Elsewhere the script leaves ġ unwritten, as in ta\*-ra 'gatekeepers'. One witness.
 
 <!-- END kaphtor:record -->

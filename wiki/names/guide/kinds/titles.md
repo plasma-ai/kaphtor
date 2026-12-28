@@ -5,7 +5,7 @@ desc: "The titles, across every layer."
 tags: ["names", "kind"]
 kind: "ledger"
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-08T13:54:10Z
+updated: 2026-12-30T14:52:38Z
 ---
 
 # Titles
@@ -26,11 +26,10 @@ updated: 2026-12-08T13:54:10Z
 | [[wiki/names/semitic/names/I_JA_PA_ME\|I-JA-PA-ME]] | yabame | brother-in-law (kin title); I-JA-PA-ME · TA-TA 'the brother-in-law of Tatta' | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/I_KA\|I-KA]] | ʾikkār | farmer, plowman (recipient) | [[wiki/names/semitic/_index\|Semitic]] | 2 |
 | [[wiki/names/semitic/names/I_KI_RA\|I-KI-RA]] | ikkara | farmer, tenant farmer (occupational title) | [[wiki/names/semitic/_index\|Semitic]] | 1 |
-| [[wiki/names/semitic/names/KA_JU\|KA-JU]] | kallû | messenger, courier (title) | [[wiki/names/semitic/_index\|Semitic]] | 1 |
+| [[wiki/names/semitic/names/KA_JU\|KA-JU]] | qallu | messenger, courier (title) | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/KA_PA_QE\|KA-PA-QE]] | kapar qē(pu) | the village's commissioner, a recipient of figs | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/KI_NI_MA\|KI-NI-MA]] | kihinīma | priests (plural + mimation) | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/KI_plus_MU\|KI+MU]] | kumru | priest(s) (personnel category, ligatured onset abbreviation) | [[wiki/names/semitic/_index\|Semitic]] | 2 |
-| [[wiki/names/semitic/names/KU_NI_TE\|KU-NI-TE]] | kuhnēt | priestess (fem. singular) | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/KU_PA3_NA_TU\|KU-PA₃-NA-TU]] | Kubānatu | devotee(s) of Kubaba (Kubaba + -ān- + feminine -atu), a counted personnel group | [[wiki/names/semitic/_index\|Semitic]] | 2 |
 | [[wiki/names/semitic/names/MA_I_MI\|MA-I-MI]] | mayimi | water(-men), water-drawers of the sanctuary | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/MA_KA_RI_TE\|MA-KA-RI-TE]] | makkārītu | merchants (heading of a roster of men) | [[wiki/names/semitic/_index\|Semitic]] | 2 |

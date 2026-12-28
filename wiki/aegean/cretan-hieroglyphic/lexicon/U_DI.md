@@ -12,7 +12,7 @@ reading: "Ḫudi"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-23T04:19:26Z
-updated: 2026-12-23T04:19:26Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # ḪU*-DI (017-039)
@@ -29,7 +29,7 @@ updated: 2026-12-23T04:19:26Z
 |---|---|
 | Headword | ḪU\*-DI |
 | CH sequence | `017-039` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_017\|CH_017]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_039\|CH_039]]) |
-| Sign-value basis | 017=ḫu SPECULATIVE; 039=di CANDIDATE |
+| Sign-value basis | 017=ḫu SPECULATIVE (alt: je); 039=di CANDIDATE |
 | Proposed reading | Ḫudi |
 | Meaning | Ḫudi 'joy' (personal name) |
 | Root | ḫ-d-w |

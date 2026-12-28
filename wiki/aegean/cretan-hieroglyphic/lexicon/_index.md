@@ -1,8 +1,8 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon
-desc: "All 290 tiered Cretan Hieroglyphic lexicon entries (Tier 3 PROBABLE to Tier 0 UNASSIGNED controls), each cross-linked to component CH sign pages, CHIC/post-CHIC inscriptions, primary ANE sources, symmetric rivals, and verified Linear A parallels."
+desc: "All 306 tiered Cretan Hieroglyphic lexicon entries (Tier 3 PROBABLE to Tier 0 UNASSIGNED controls), each cross-linked to component CH sign pages, CHIC/post-CHIC inscriptions, primary ANE sources, symmetric rivals, and verified Linear A parallels."
 created: 2026-12-03T00:51:40Z
-updated: 2026-12-26T04:17:13Z
+updated: 2026-12-30T18:37:33Z
 ---
 
 # wiki/aegean/cretan-hieroglyphic/lexicon
@@ -15,13 +15,19 @@ updated: 2026-12-26T04:17:13Z
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/158|158]]: Cretan Hieroglyphic word *158 [*158], Tier 1 SPECULATIVE: olive oil.
 
-[[wiki/aegean/cretan-hieroglyphic/lexicon/A_DA_JA|A_DA_JA]]: Cretan Hieroglyphic word A-DA*-JA [042-057-038], Tier 1 SPECULATIVE: Adaya (personal name, the holder of an account).
+[[wiki/aegean/cretan-hieroglyphic/lexicon/167|167]]: Cretan Hieroglyphic word *167 [*167], Tier 1 SPECULATIVE: fig cake.
 
-[[wiki/aegean/cretan-hieroglyphic/lexicon/A_DA_JU|A_DA_JU]]: Cretan Hieroglyphic word A-DA*-JU* [042-057-088], Tier 1 SPECULATIVE: Addaya (personal name).
+[[wiki/aegean/cretan-hieroglyphic/lexicon/171|171]]: Cretan Hieroglyphic word *171 [*171], Tier 1 SPECULATIVE: olive oil.
+
+[[wiki/aegean/cretan-hieroglyphic/lexicon/180|180]]: Cretan Hieroglyphic word *180 [*180], Tier 1 SPECULATIVE: butter, ghee.
+
+[[wiki/aegean/cretan-hieroglyphic/lexicon/A_DA_JA|A_DA_JA]]: Cretan Hieroglyphic word A-DA*-JA [042-057-038], Tier 1 SPECULATIVE: Adaya (personal name, the holder of an account).
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/A_DA_NA|A_DA_NA]]: Cretan Hieroglyphic word A-DA*-NA* [042-057-070], Tier 1 SPECULATIVE: Adanu (personal name, the holder of an account).
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/A_DA_SI|A_DA_SI]]: Cretan Hieroglyphic word A-DA*-SI* [042-033-011], Tier 1 SPECULATIVE: lentils.
+
+[[wiki/aegean/cretan-hieroglyphic/lexicon/A_DA_WI_SU|A_DA_WI_SU]]: Cretan Hieroglyphic word A-DA*-WI*-SU [042-057-010-034], Tier 1 SPECULATIVE: his vessel.
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/A_DU_NA_TA|A_DU_NA_TA]]: Cretan Hieroglyphic word A*-DU-NA*-TA₂* [022-056-070-061], Tier 1 SPECULATIVE: Adunatum (personal name).
 
@@ -75,9 +81,11 @@ updated: 2026-12-26T04:17:13Z
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/A_SU_TA|A_SU_TA]]: Cretan Hieroglyphic word A-SU-TA* [042-034-049], Tier 1 SPECULATIVE: woman, married woman.
 
-[[wiki/aegean/cretan-hieroglyphic/lexicon/A_TA_U|A_TA_U]]: Cretan Hieroglyphic word A-TA*-U* [042-049-028], Tier 1 SPECULATIVE: has come.
+[[wiki/aegean/cretan-hieroglyphic/lexicon/A_TA_U|A_TA_U]]: Cretan Hieroglyphic word A-TA*-U* [042-049-028], Tier 1 SPECULATIVE: ʾAtaw, 'he has come' (personal name).
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/A_TE_U_SI|A_TE_U_SI]]: Cretan Hieroglyphic word A-TE*-ṢU*-SI* [042-029-032-011], Tier 1 SPECULATIVE: Atteṣṣi (Hurrian woman's name), on attašše 'patrimony'.
+
+[[wiki/aegean/cretan-hieroglyphic/lexicon/A_TI_RA|A_TI_RA]]: Cretan Hieroglyphic word A*-TI*-RA [004-050-013], Tier 1 SPECULATIVE: Athira, Athirat (divine name).
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/A_U_042_017|A_U_042_017]]: Cretan Hieroglyphic word A-ḪU* [042-017], Tier 1 SPECULATIVE: brother.
 
@@ -112,6 +120,8 @@ updated: 2026-12-26T04:17:13Z
 [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_RI|DA_RI]]: Cretan Hieroglyphic word DA*-RI* [057-023], Tier 1 SPECULATIVE: seed, seed-grain.
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_RI_A_ME_TA|DA_RI_A_ME_TA]]: Cretan Hieroglyphic word DA*-RI*-A-ME*-TA* [057-023-042-063-060], Tier 1 SPECULATIVE: seed of the handmaid (compound).
+
+[[wiki/aegean/cretan-hieroglyphic/lexicon/DA_RI_NA_KA|DA_RI_NA_KA]]: Cretan Hieroglyphic word DA*-RI*-NA*-KA* [057-023-070-018], Tier 1 SPECULATIVE: that of the scent of ladanum (vessel label).
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_RI_PA|DA_RI_PA]]: Cretan Hieroglyphic word DA*-RI*-PA* [057-023-051], Tier 1 SPECULATIVE: food, provisions.
 
@@ -151,7 +161,7 @@ updated: 2026-12-26T04:17:13Z
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/DU_RI|DU_RI]]: Cretan Hieroglyphic word DU-RI* [056-023], Tier 1 SPECULATIVE: circle, association.
 
-[[wiki/aegean/cretan-hieroglyphic/lexicon/DU_TE_TE_SI|DU_TE_TE_SI]]: Cretan Hieroglyphic word DU-TE-TE*-SI* [056-025-029-011], Tier 0 UNASSIGNED: unassigned group set in a ring on a round metal seal.
+[[wiki/aegean/cretan-hieroglyphic/lexicon/DU_TI|DU_TI]]: Cretan Hieroglyphic word DU-TI* [056-050], Tier 1 SPECULATIVE: Dūdī, 'beloved' (personal name).
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/I_DU_NA|I_DU_NA]]: Cretan Hieroglyphic word I*-DU-NA* [008-056-070], Tier 1 SPECULATIVE: Yidūna, 'our strength' (personal name).
 
@@ -160,6 +170,8 @@ updated: 2026-12-26T04:17:13Z
 [[wiki/aegean/cretan-hieroglyphic/lexicon/I_DU_TA|I_DU_TA]]: Cretan Hieroglyphic word I*-DU-TA₂* [009-056-061], Tier 1 SPECULATIVE: Yidu 'strength' with ta₂ (personal name).
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/I_I_DU_TI_NA|I_I_DU_TI_NA]]: Cretan Hieroglyphic word I*-I*-DU-TI*-NA* [068-009-056-050-070], Tier 1 SPECULATIVE: Yidutin, the name Jeduthun (personal name).
+
+[[wiki/aegean/cretan-hieroglyphic/lexicon/I_I_SI|I_I_SI]]: Cretan Hieroglyphic word I*-I*-SI* [068-009-011], Tier 1 SPECULATIVE: Yišʿ, 'Help' (personal name).
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/I_KI|I_KI]]: Cretan Hieroglyphic word I*-KI[ [068-016], Tier 0 UNASSIGNED: unassigned entry on a Malia Quartier Mu lame, broken after the second sign.
 
@@ -177,7 +189,7 @@ updated: 2026-12-26T04:17:13Z
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/I_SA_RA|I_SA_RA]]: Cretan Hieroglyphic word I*-SA-RA [008-019-013], Tier 1 SPECULATIVE: upright, straight.
 
-[[wiki/aegean/cretan-hieroglyphic/lexicon/I_TA|I_TA]]: Cretan Hieroglyphic word I*-TA₂* [068-061], Tier 1 SPECULATIVE: sign, mark.
+[[wiki/aegean/cretan-hieroglyphic/lexicon/I_TA|I_TA]]: Cretan Hieroglyphic word I*-TA₂* [068-061], Tier 1 SPECULATIVE: Ittay (personal name).
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/I_TI|I_TI]]: Cretan Hieroglyphic word ḤI*-TI* [014-050], Tier 1 SPECULATIVE: wheat.
 
@@ -189,7 +201,7 @@ updated: 2026-12-26T04:17:13Z
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/I_WI_SI_PI|I_WI_SI_PI]]: Cretan Hieroglyphic word I*-WI*-SI*-PI* [068-010-011-020], Tier 1 SPECULATIVE: he adds (personal name).
 
-[[wiki/aegean/cretan-hieroglyphic/lexicon/JA_A|JA_A]]: Cretan Hieroglyphic word JA-ḤA* [038-071], Tier 1 SPECULATIVE: Yāh, divine name.
+[[wiki/aegean/cretan-hieroglyphic/lexicon/JA_A|JA_A]]: Cretan Hieroglyphic word JA-ḤA* [038-071], Tier 1 SPECULATIVE: Iah, the Egyptian moon god.
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_KA_KA|JA_KA_KA]]: Cretan Hieroglyphic word JA-KA-KA [038-047-047], Tier 1 SPECULATIVE: he allots, it is allotted.
 
@@ -197,7 +209,7 @@ updated: 2026-12-26T04:17:13Z
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_QA_TA|JA_QA_TA]]: Cretan Hieroglyphic word JA-QA*-TA* [038-043-049], Tier 1 SPECULATIVE: obedience (seal legend).
 
-[[wiki/aegean/cretan-hieroglyphic/lexicon/JA_RE_TE|JA_RE_TE]]: Cretan Hieroglyphic word JA-RE-TE [038-031-025], Tier 0 UNASSIGNED: unassigned group on a Malia tablet.
+[[wiki/aegean/cretan-hieroglyphic/lexicon/JA_RE_TE|JA_RE_TE]]: Cretan Hieroglyphic word JA-RE-TE [038-031-025], Tier 1 SPECULATIVE: female mountain goats.
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_RE_WI_TA|JA_RE_WI_TA]]: Cretan Hieroglyphic word JA-RE-WI*-TA₂* [038-031-010-061], Tier 1 SPECULATIVE: O Levitess, O priestess (vocative).
 
@@ -217,7 +229,7 @@ updated: 2026-12-26T04:17:13Z
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_WI_RE|JA_WI_RE]]: Cretan Hieroglyphic word JA-WI*-RE [038-010-031], Tier 1 SPECULATIVE: El gives life (seal formula, personal name).
 
-[[wiki/aegean/cretan-hieroglyphic/lexicon/JE_MI|JE_MI]]: Cretan Hieroglyphic word JE*-MI* [062-040], Tier 1 SPECULATIVE: Sea; Yamm, the god Sea.
+[[wiki/aegean/cretan-hieroglyphic/lexicon/JE_MI|JE_MI]]: Cretan Hieroglyphic word JE*-MI* [062-040], Tier 1 SPECULATIVE: Yamm, the god Sea, or a personal name built on his.
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/JE_PI_U|JE_PI_U]]: Cretan Hieroglyphic word JE*-PI*-U* [062-020-028], Tier 1 SPECULATIVE: 'he shone forth' (personal name).
 
@@ -228,6 +240,8 @@ updated: 2026-12-26T04:17:13Z
 [[wiki/aegean/cretan-hieroglyphic/lexicon/KA_DA|KA_DA]]: Cretan Hieroglyphic word KA*-DA* [059-057], Tier 1 SPECULATIVE: since, because.
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/KA_MA_RE|KA_MA_RE]]: Cretan Hieroglyphic word KA*-MA-RE [059-054-031], Tier 1 SPECULATIVE: priests.
+
+[[wiki/aegean/cretan-hieroglyphic/lexicon/KA_MI_U|KA_MI_U]]: Cretan Hieroglyphic word KA*-MI*-U* [018-007-028], Tier 1 SPECULATIVE: captor, one who ensnares.
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/KA_NA_018_046|KA_NA_018_046]]: Cretan Hieroglyphic word KA*-NA* [018-046], Tier 1 SPECULATIVE: Qanay (personal name, the short form of Qanāʾil).
 
@@ -246,6 +260,8 @@ updated: 2026-12-26T04:17:13Z
 [[wiki/aegean/cretan-hieroglyphic/lexicon/KA_TA_RA|KA_TA_RA]]: Cretan Hieroglyphic word KA-TA*-RA [047-049-013], Tier 1 SPECULATIVE: Kothar (divine name).
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/KE_TA_NA|KE_TA_NA]]: Cretan Hieroglyphic word KE*-TA₂*-NA* [069-061-070], Tier 1 SPECULATIVE: linen.
+
+[[wiki/aegean/cretan-hieroglyphic/lexicon/KI_DA_RA|KI_DA_RA]]: Cretan Hieroglyphic word KI-DA*-RA [016-057-013], Tier 1 SPECULATIVE: pot, cooking pot.
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/KI_JA_MI_PA|KI_JA_MI_PA]]: Cretan Hieroglyphic word KI-JA-MI*-PA* [016-038-007-051], Tier 1 SPECULATIVE: Kiya (personal name): baked goods.
 
@@ -303,6 +319,10 @@ updated: 2026-12-26T04:17:13Z
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/MU_TA_RI|MU_TA_RI]]: Cretan Hieroglyphic word MU*-TA*-RI* [044-049-023], Tier 1 SPECULATIVE: Mudari (personal name).
 
+[[wiki/aegean/cretan-hieroglyphic/lexicon/MU_TE_TA|MU_TE_TA]]: Cretan Hieroglyphic word MU*-TE-TA* [044-025-049], Tier 1 SPECULATIVE: wise woman, skilled one (seal legend).
+
+[[wiki/aegean/cretan-hieroglyphic/lexicon/NA_JA|NA_JA]]: Cretan Hieroglyphic word NA*-JA [070-038], Tier 1 SPECULATIVE: Naya (personal name).
+
 [[wiki/aegean/cretan-hieroglyphic/lexicon/NA_KA_KA|NA_KA_KA]]: Cretan Hieroglyphic word NA*-KA-KA [070-047-047], Tier 1 SPECULATIVE: it was allotted, we allot.
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/NA_MA_DA_DU|NA_MA_DA_DU]]: Cretan Hieroglyphic word ]NA*-MA*-DA*-DU[ [070-055-057-056], Tier 1 SPECULATIVE: measuring vessel.
@@ -323,6 +343,8 @@ updated: 2026-12-26T04:17:13Z
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/NA_TU|NA_TU]]: Cretan Hieroglyphic word ]NA*-TU*[ [070-058], Tier 0 UNASSIGNED: unassigned group broken on both sides, on face β of the Knossos bar CHIC_055.
 
+[[wiki/aegean/cretan-hieroglyphic/lexicon/NA_U|NA_U]]: Cretan Hieroglyphic word NA*-U* [070-028], Tier 1 SPECULATIVE: pasture land, herds.
+
 [[wiki/aegean/cretan-hieroglyphic/lexicon/NA_U_NU|NA_U_NU]]: Cretan Hieroglyphic word NA*-U*-NU* [070-028-041], Tier 1 SPECULATIVE: Nawnu, 'Fish' (personal name).
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/NE_DU_TA_SU|NE_DU_TA_SU]]: Cretan Hieroglyphic word NE-DU-TA*-SU [052-056-049-034], Tier 1 SPECULATIVE: his gift.
@@ -338,6 +360,8 @@ updated: 2026-12-26T04:17:13Z
 [[wiki/aegean/cretan-hieroglyphic/lexicon/PA_NA_E|PA_NA_E]]: Cretan Hieroglyphic word PA*-NA*-E* [051-070-094], Tier 1 SPECULATIVE: my face.
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/PA_RE|PA_RE]]: Cretan Hieroglyphic word PA*-RE-Ṯ [051-031-005], Tier 1 SPECULATIVE: dweller in the open country (seal legend).
+
+[[wiki/aegean/cretan-hieroglyphic/lexicon/PA_RU|PA_RU]]: Cretan Hieroglyphic word PA*-RU [051-077], Tier 1 SPECULATIVE: Young Ram, Young Bull (personal name).
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/PA_RU_RU|PA_RU_RU]]: Cretan Hieroglyphic word PA*-RU*-RU* [051-092-092], Tier 1 SPECULATIVE: cooking pot.
 
@@ -379,7 +403,7 @@ updated: 2026-12-26T04:17:13Z
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/RA_DU_I|RA_DU_I]]: Cretan Hieroglyphic word RA-DU-I* [013-056-068], Tier 1 SPECULATIVE: Raduy, the Egyptian name rdj (personal name).
 
-[[wiki/aegean/cretan-hieroglyphic/lexicon/RA_TI|RA_TI]]: Cretan Hieroglyphic word RA-TI* [013-050], Tier 0 UNASSIGNED: unassigned legend of face α of the jasper prism CHIC_264.
+[[wiki/aegean/cretan-hieroglyphic/lexicon/RE_DU_KA|RE_DU_KA]]: Cretan Hieroglyphic word RE-DU-KA* [031-056-059], Tier 1 SPECULATIVE: your follower, your soldier (seal legend).
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/RE_PU_TA|RE_PU_TA]]: Cretan Hieroglyphic word RE-PU₂*-TA₂* [031-021-061], Tier 1 SPECULATIVE: Majesty, Ladyship (title).
 
@@ -471,7 +495,7 @@ updated: 2026-12-26T04:17:13Z
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/SU_DU_RU_TA|SU_DU_RU_TA]]: Cretan Hieroglyphic word SU-DU-RU-TA* [034-056-077-049], Tier 1 SPECULATIVE: shelter (divine epithet).
 
-[[wiki/aegean/cretan-hieroglyphic/lexicon/SU_DU_SA_TA|SU_DU_SA_TA]]: Cretan Hieroglyphic word SU-DU-SA-TA* [034-056-019-049], Tier 1 SPECULATIVE: Šu-Dusadu, 'he of Dusadu' (personal name).
+[[wiki/aegean/cretan-hieroglyphic/lexicon/SU_DU_SA_TA|SU_DU_SA_TA]]: Cretan Hieroglyphic word SU-DU-SA-TA* [034-056-019-049], Tier 1 SPECULATIVE: Šu-Dusad, 'he of Dusadu' (personal name).
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/SU_KI_DU|SU_KI_DU]]: Cretan Hieroglyphic word SU-KI-DU [034-016-056], Tier 1 SPECULATIVE: he of the open country.
 
@@ -485,11 +509,13 @@ updated: 2026-12-26T04:17:13Z
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/SU_SA_A_NE|SU_SA_A_NE]]: Cretan Hieroglyphic word SU-SA*-A-NE [034-045-042-052], Tier 1 SPECULATIVE: Lily (personal name).
 
-[[wiki/aegean/cretan-hieroglyphic/lexicon/SU_U_TA_MA|SU_U_TA_MA]]: Cretan Hieroglyphic word SU-U*-TA*-MA* [034-028-049-065], Tier 1 SPECULATIVE: seah, a measuring vessel and the measure it holds.
-
 [[wiki/aegean/cretan-hieroglyphic/lexicon/SU_WI|SU_WI]]: Cretan Hieroglyphic word SU-WI*[ [034-010], Tier 0 UNASSIGNED: unassigned group on a worn Palaikastro prism, broken on both sides.
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/SU_WI_JA|SU_WI_JA]]: Cretan Hieroglyphic word SU-WI*-JA [034-010-038], Tier 1 SPECULATIVE: Suwiya (personal name).
+
+[[wiki/aegean/cretan-hieroglyphic/lexicon/TA_A|TA_A]]: Cretan Hieroglyphic word TA*-A [049-042], Tier 1 SPECULATIVE: offering (vessel inscription).
+
+[[wiki/aegean/cretan-hieroglyphic/lexicon/TA_DA_KI_RU|TA_DA_KI_RU]]: Cretan Hieroglyphic word TA*-DA*-KI-RU [049-033-016-077], Tier 1 SPECULATIVE: collector, compiler (title).
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/TA_I|TA_I]]: Cretan Hieroglyphic word TA*-I* [060-009], Tier 1 SPECULATIVE: Tai (personal name).
 
@@ -508,6 +534,8 @@ updated: 2026-12-26T04:17:13Z
 [[wiki/aegean/cretan-hieroglyphic/lexicon/TA_RA|TA_RA]]: Cretan Hieroglyphic word TA*-RA [060-013], Tier 1 SPECULATIVE: gatekeepers.
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/TA_SA_RI|TA_SA_RI]]: Cretan Hieroglyphic word TA*-SA-RI* [049-019-023], Tier 1 SPECULATIVE: cypress.
+
+[[wiki/aegean/cretan-hieroglyphic/lexicon/TA_SU_DU|TA_SU_DU]]: Cretan Hieroglyphic word TA*-SU-DU [049-034-056], Tier 1 SPECULATIVE: she hunts, she roams (seal legend, perhaps a name).
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/TA_TA|TA_TA]]: Cretan Hieroglyphic word TA*-TA* [049-049], Tier 1 SPECULATIVE: Tatta (Hurrian personal name).
 
@@ -533,6 +561,8 @@ updated: 2026-12-26T04:17:13Z
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/TI_RE_SU|TI_RE_SU]]: Cretan Hieroglyphic word TI*-RE-SU [050-031-034], Tier 1 SPECULATIVE: new wine, must.
 
+[[wiki/aegean/cretan-hieroglyphic/lexicon/TI_SA|TI_SA]]: Cretan Hieroglyphic word TI*-SA [050-019], Tier 1 SPECULATIVE: Tišaʿ, 'she helped' (name of a woman or goddess).
+
 [[wiki/aegean/cretan-hieroglyphic/lexicon/TI_SI|TI_SI]]: Cretan Hieroglyphic word TI*-SI* [050-011], Tier 1 SPECULATIVE: he-goat.
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/TU_PU|TU_PU]]: Cretan Hieroglyphic word TU*-PU* [058-002], Tier 1 SPECULATIVE: apples, apple trees (counted 22 on the Knossos bar CHIC_053).
@@ -553,13 +583,13 @@ updated: 2026-12-26T04:17:13Z
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/U_MU_TA|U_MU_TA]]: Cretan Hieroglyphic word U*-MU*-TA* [028-044-049], Tier 1 SPECULATIVE: and the man (seal legend).
 
-[[wiki/aegean/cretan-hieroglyphic/lexicon/U_NA|U_NA]]: Cretan Hieroglyphic word U*-NA* [028-070], Tier 1 SPECULATIVE: and behold.
-
 [[wiki/aegean/cretan-hieroglyphic/lexicon/U_NA_QA|U_NA_QA]]: Cretan Hieroglyphic word U*-NA*-QA* [012-070-048], Tier 1 SPECULATIVE: ring, signet.
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/U_RE_NU|U_RE_NU]]: Cretan Hieroglyphic word U*-RE-NU* [012-031-082], Tier 1 SPECULATIVE: cedar.
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/U_SE_I|U_SE_I]]: Cretan Hieroglyphic word ḪU*-SE*-I* [017-053-008], Tier 1 SPECULATIVE: Ḫušay, '(My) brother is a gift' (personal name).
+
+[[wiki/aegean/cretan-hieroglyphic/lexicon/U_TA_MA|U_TA_MA]]: Cretan Hieroglyphic word U*-TA*-MA* [028-049-065], Tier 1 SPECULATIVE: sealed.
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/U_TA_NU_MU|U_TA_NU_MU]]: Cretan Hieroglyphic word U*-TA*-NU*-MU* [028-049-041-003], Tier 1 SPECULATIVE: ʿŪtānum (personal name).
 
@@ -572,6 +602,8 @@ updated: 2026-12-26T04:17:13Z
 [[wiki/aegean/cretan-hieroglyphic/lexicon/U_TI_012_050|U_TI_012_050]]: Cretan Hieroglyphic word U*-TI* [012-050], Tier 1 SPECULATIVE: span, half cubit.
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/U_TI_017_050|U_TI_017_050]]: Cretan Hieroglyphic word ḪU*-TI* [017-050], Tier 1 SPECULATIVE: Ḫudi 'joy' (personal name).
+
+[[wiki/aegean/cretan-hieroglyphic/lexicon/WA_SI|WA_SI]]: Cretan Hieroglyphic word WA*-SI* [085-011], Tier 1 SPECULATIVE: going out, departing.
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/WA_SI_TE|WA_SI_TE]]: Cretan Hieroglyphic word WA*-SI*-TE* [037-011-029], Tier 1 SPECULATIVE: outgoing, issue.
 

@@ -12,7 +12,7 @@ reading: "parez"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-23T04:19:26Z
-updated: 2026-12-23T04:19:26Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # PA*-RE-Ṯ (051-031-005)
@@ -29,7 +29,7 @@ updated: 2026-12-23T04:19:26Z
 |---|---|
 | Headword | PA\*-RE-Ṯ |
 | CH sequence | `051-031-005` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_051\|CH_051]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_031\|CH_031]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_005\|CH_005]]) |
-| Sign-value basis | 051=pa SPECULATIVE; 031=re PROBABLE; 005=ṯ CANDIDATE |
+| Sign-value basis | 051=pa SPECULATIVE; 031=re PROBABLE; 005=ṯ CANDIDATE (alt: z) |
 | Proposed reading | parez |
 | Meaning | dweller in the open country (seal legend) |
 | Root | p-r-z |

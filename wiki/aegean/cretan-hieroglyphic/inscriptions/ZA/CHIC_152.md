@@ -9,7 +9,7 @@ site: "Zakros"
 period: "MR I B"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-11T18:10:16Z
+updated: 2026-12-30T15:25:41Z
 ---
 
 # CHIC_152—Sealing #152
@@ -47,7 +47,7 @@ updated: 2026-12-11T18:10:16Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_054|CH_054]] (two-handled jug), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_054|CH_054]] (two-handled jug), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (Petschaft stamp seal).
 
 ## Tiered reading / translation
 

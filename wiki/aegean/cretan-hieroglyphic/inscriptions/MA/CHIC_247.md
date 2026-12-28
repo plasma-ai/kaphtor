@@ -9,7 +9,7 @@ site: "Malia"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-10T16:50:26Z
+updated: 2026-12-30T15:25:41Z
 ---
 
 # CHIC_247—Three-sided prism #247
@@ -47,7 +47,17 @@ updated: 2026-12-10T16:50:26Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (Petschaft stamp seal), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | β: 044-049 \| γ: {!} X 044-005 |
+| Words | MU\*-TA\*, MU\*-Ṯ |
+| Gloss | man (mu\*-ta\*, mut) \| boy (mu\*-ṯ, muṯ), with a cat's head |
+| Notes | Two recurring seal formulas and no separate name (Civitillo 2024). The cat's head before the X on γ is left untranslated; Ferrara, Weingarten and Cadogan list the face among the seals on which cat heads accompany this formula (2016, 89), as on CHIC_295. |
 
 ## Lexicon entries attested
 

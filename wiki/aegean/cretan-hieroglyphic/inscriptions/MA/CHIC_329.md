@@ -9,7 +9,7 @@ site: "Malia (Town)"
 period: "MM II ?"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-28T22:03:11Z
 ---
 
 # CHIC_329—Fond de vase de chamaizi #329
@@ -47,6 +47,22 @@ updated: 2026-12-07T22:45:49Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | a: X 049-042 |
+| Words | TA\*-A |
+| Gloss | Offering (ta\*-a, ṯaʿa) |
+| Notes | One word on the base of a jug 5.6 cm high, complete after its opening cross. |
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/TA_A\|TA\*-A]] | `049-042` | Tier 1 (SPECULATIVE) | offering (vessel inscription) |
 
 ## Source
 

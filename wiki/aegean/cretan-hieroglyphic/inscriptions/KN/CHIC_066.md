@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-10T16:50:26Z
+updated: 2026-12-28T22:03:11Z
 ---
 
 # CHIC_066—Four-sided bar #066
@@ -51,11 +51,23 @@ updated: 2026-12-10T16:50:26Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_167|CH_\*167]] (fractionable agricultural ligature 061+072? (CHIC \*167)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_155|CH_\*155]] (fig branch logogram (FIC, CHIC \*155 = CH 024 ni)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_029|CH_029]] (branching fern / palm frond), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_063|CH_063]] (vertical shaft with central bulge), [[wiki/aegean/cretan-hieroglyphic/signs/CH_182|CH_\*182]] (hooked staff with four crossbars logogram (CHIC \*182)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_161|CH_\*161]] (two-handled vessel with plant sprig logogram (CHIC \*161)).
 
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | a: \]ΛΔ \*167 ΛΘ \*155 Λ \| b: \]029 \| c: \]005-063 1 \| d: \]\*182 12 \*161 Θ |
+| Words | \]Ṯ-ME\* |
+| Gloss | \] ¾ · fig cake (\*167, dabl-) ⅝ · figs (\*155) ½ ‖ \]-te\* ‖ \]-ṯ-me\* 1 ‖ \] butter (\*182, ḥemʾat) 12 · oil (\*161) ⅛ |
+| Notes | One end is lost on all four faces. The fractions are read Λ (304) ½, Δ (302) ¼ and Θ (303) ⅛. CHIC prints every logogram in italics, as doubtful, and \*182 is damaged. On the sister bar CHIC_065 the name Ptaḥ Tiṯam ends in the same two signs as face c, and is also counted 1. |
+
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/ME\|&#93;Ṯ-ME\*]] | `005-063` | Tier 0 (UNASSIGNED) | unassigned group broken at the left, counted 1, on face c of the Knossos bar CHIC_066 |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/167\|\*167]] | `\*167` | Tier 1 (SPECULATIVE) | fig cake |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/180\|\*180]] | `\*180` | Tier 1 (SPECULATIVE) | butter, ghee |
 
 ## External viewers and seal records
 

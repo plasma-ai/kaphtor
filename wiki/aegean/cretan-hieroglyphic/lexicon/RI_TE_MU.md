@@ -12,7 +12,7 @@ reading: "ritemu"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-25T17:57:00Z
-updated: 2026-12-25T17:57:00Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # RI*-TE-MU* (023-025-003)
@@ -29,7 +29,7 @@ updated: 2026-12-25T17:57:00Z
 |---|---|
 | Headword | RI\*-TE-MU\* |
 | CH sequence | `023-025-003` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_023\|CH_023]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_025\|CH_025]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_003\|CH_003]]) |
-| Sign-value basis | 023=ri SPECULATIVE; 025=te PROBABLE; 003=mu SPECULATIVE |
+| Sign-value basis | 023=ri SPECULATIVE; 025=te CANDIDATE; 003=mu SPECULATIVE |
 | Proposed reading | ritemu |
 | Meaning | broom (plant) |
 | Root | r-t-m |

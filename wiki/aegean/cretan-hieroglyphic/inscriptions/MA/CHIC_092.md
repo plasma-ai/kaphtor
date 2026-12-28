@@ -9,7 +9,7 @@ site: "Malia (Quartier Mu)"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-11T18:21:04Z
+updated: 2026-12-30T15:35:39Z
 ---
 
 # CHIC_092—Two-faced lame #092
@@ -47,7 +47,7 @@ updated: 2026-12-11T18:21:04Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt), [[wiki/aegean/cretan-hieroglyphic/signs/CH_080|CH_080]] (diagonal zigzag / Z-stroke), [[wiki/aegean/cretan-hieroglyphic/signs/CH_032|CH_032]] (trefoil / floral bud on stem), [[wiki/aegean/cretan-hieroglyphic/signs/CH_053|CH_053]] (one-handled spouted jug).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt), [[wiki/aegean/cretan-hieroglyphic/signs/CH_080|CH_080]] (straight stroke with a curving line to its right), [[wiki/aegean/cretan-hieroglyphic/signs/CH_032|CH_032]] (trefoil / floral bud on stem), [[wiki/aegean/cretan-hieroglyphic/signs/CH_053|CH_053]] (one-handled spouted jug).
 
 ## Lexicon entries attested
 

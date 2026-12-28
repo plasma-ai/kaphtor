@@ -12,7 +12,7 @@ reading: "zūz"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-10T16:50:26Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # Ṯ-SA (005-019)
@@ -29,7 +29,7 @@ updated: 2026-12-13T14:34:21Z
 |---|---|
 | Headword | Ṯ-SA |
 | CH sequence | `005-019` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_005\|CH_005]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_019\|CH_019]]) |
-| Sign-value basis | 005=ṯ CANDIDATE; 019=sa PROBABLE |
+| Sign-value basis | 005=ṯ CANDIDATE (alt: z); 019=sa PROBABLE |
 | Proposed reading | zūz |
 | Meaning | half, half-shekel (weight) |
 | Root | z-w-z |

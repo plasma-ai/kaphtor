@@ -7,6 +7,7 @@ import os
 import re
 import subprocess
 import sys
+import unicodedata
 from pathlib import Path
 
 import pytest
@@ -64,8 +65,61 @@ def test_manifest_hashes_policy_and_sanitization() -> None:
         assert m is None, f"Forbidden token {m.group(0)!r} found in {fname}"
 
 
+def _linear_b_values() -> dict[int, str | None]:
+    """Each Linear B sign number with the value in its Unicode name; None where Unicode gives none."""
+    values: dict[int, str | None] = {}
+    for code in range(0x10000, 0x10100):
+        m = re.fullmatch(r"LINEAR B (?:SYLLABLE|SYMBOL) B(\d+)(?: (\w+))?", unicodedata.name(chr(code), ""))
+        if m:
+            values[int(m[1])] = m[2].lower() if m[2] else None
+    return values
+
+
+def _correspondence_faults(rec: dict, lb_values: dict[int, str | None]) -> list[str]:
+    """Where a record's code point or Linear B value is not that of the sign the record names."""
+    faults = []
+    if "linear_a_unicode" in rec:
+        code, sign = rec["linear_a_unicode"], rec["linear_a_sign"]
+        name = unicodedata.name(chr(int(code.removeprefix("U+"), 16)), "") if code else ""
+        coded = re.match(r"LINEAR A SIGN AB?(\d+)", name)
+        named = re.match(r"AB?(\d+)", sign or "")
+        if (coded and int(coded[1])) != (named and int(named[1])):
+            faults.append(f"{sign} has {code} {name}")
+    if "linear_b_sign" in rec:
+        value = rec["linear_b_value"]
+        if rec["linear_b_sign"] is None:
+            if value is not None:
+                faults.append(f"no Linear B sign, value {value}")
+        else:
+            expected = lb_values[int(re.search(r"\d+", rec["linear_b_sign"])[0])]
+            spelled = (value or "").translate(str.maketrans("₂₃", "23"))
+            if expected and value != "?" and spelled != expected:
+                faults.append(f"{rec['linear_b_sign']} has {value}, not {expected}")
+    if rec.get("linear_a_sign") and "CH->Linear B" in rec["basis"]:
+        faults.append("a Linear A sign on a Linear B basis")
+    return faults
+
+
+def test_correspondence_faults_on_a_crossed_record() -> None:
+    good = {"linear_a_sign": "AB01", "linear_a_unicode": "U+10600", "linear_b_sign": "B 01", "linear_b_value": "da",
+            "basis": "palaeographic CH->Linear A correspondence"}
+    crossed = {**good, "linear_a_unicode": None, "linear_b_value": "so",
+               "basis": "palaeographic CH->Linear B correspondence"}
+    assert _correspondence_faults(good, _linear_b_values()) == []
+    assert len(_correspondence_faults(crossed, _linear_b_values())) == 3
+
+
 @pytest.mark.data
-def test_signary_gseries_pua_and_chic_p17_labels() -> None:
+def test_correspondences_name_one_sign_throughout() -> None:
+    doc = json.loads((CH_DIR / "cretan_hieroglyphic_ch_la_correspondences.json").read_text(encoding="utf-8"))
+    lb_values = _linear_b_values()
+    assert lb_values[8] == "a"
+    faults = {r["id"]: f for r in doc["records"] if (f := _correspondence_faults(r, lb_values))}
+    assert faults == {}
+
+
+@pytest.mark.data
+def test_signary_gseries_pua_and_picture_labels() -> None:
     signs_doc = json.loads((CH_DIR / "cretan_hieroglyphic_signs.json").read_text(encoding="utf-8"))
     records = signs_doc["records"]
     assert len(records) == 129
@@ -80,7 +134,7 @@ def test_signary_gseries_pua_and_chic_p17_labels() -> None:
     assert by_id["CH_042"]["douros_pua"] == "U+F2126"
     assert "double-axe" in (by_id["CH_042"].get("label") or "").lower()
     assert by_id["CH_044"]["douros_pua"] == "U+F212A"
-    assert "trowel" in (by_id["CH_044"].get("label") or "").lower()
+    assert "stamp seal" in (by_id["CH_044"].get("label") or "").lower()
     assert by_id["CH_045"]["douros_pua"] == "U+F212C"
     assert "blade" in (by_id["CH_045"].get("label") or "").lower()
 

@@ -8,7 +8,7 @@ form: "DA-RU-*329"
 reading: "Dārum"
 attestations: ["HT7b"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-08T14:15:02Z
+updated: 2026-12-29T14:25:46Z
 ---
 
 # DA-RU-*329
@@ -36,7 +36,7 @@ updated: 2026-12-08T14:15:02Z
 
 ## Note
 
-HT 7b .2 DA-RU-\*329 2, after \*21F-TU-NE 1, both over an erasure (GORILA I 15); face a lists ʾIlūya, Ḏū-Ya and Tetu. \*329 read mo: Montecchi queries A 329 = Linear B \*15 mo (Montecchi 2024, 173). DA-RU- recurs in DA-RU-NE-TE (HT 98b). Rival Arabic Dārim, Safaitic drm (Harding 1971, 239). One attestation.
+HT 7b .2 DA-RU-\*329 2, after \*21F-TU-NE 1, both over an erasure (GORILA I 15); face a lists ʾIlūya, Ḏūya and Tetu. \*329 read mo: Montecchi queries A 329 = Linear B \*15 mo (Montecchi 2024, 173). DA-RU- recurs in DA-RU-NE-TE (HT 98b). Rival Arabic Dārim, Safaitic drm (Harding 1971, 239). One attestation.
 
 ## As a name
 

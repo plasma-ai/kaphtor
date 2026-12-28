@@ -8,11 +8,11 @@ form: "DU-RE"
 tier: 2
 confidence: "CANDIDATE"
 confidence_score: 0.5
-reading: "dūru / *dūr-"
+reading: "dūr / *dūr-"
 attestations: 1
 status: "CANDIDATE"
 created: 2026-12-03T00:51:40Z
-updated: 2026-12-09T20:12:21Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # DU-RE (056-031)
@@ -30,7 +30,7 @@ updated: 2026-12-09T20:12:21Z
 | Headword | DU-RE |
 | CH sequence | `056-031` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_056\|CH_056]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_031\|CH_031]]) |
 | Sign-value basis | 056=du CANDIDATE; 031=re PROBABLE |
-| Proposed reading | dūru / \*dūr- |
+| Proposed reading | dūr / \*dūr- |
 | Meaning | circle, association |
 | Root | d-w-r |
 | Proto-Semitic | \*dawr- (ID 40) |

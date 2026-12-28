@@ -12,7 +12,7 @@ reading: "Ruḥiṣ"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-23T21:48:15Z
-updated: 2026-12-23T21:48:15Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # RU*-I*-ṢU* (092-067-032)
@@ -29,7 +29,7 @@ updated: 2026-12-23T21:48:15Z
 |---|---|
 | Headword | RU\*-I\*-ṢU\* |
 | CH sequence | `092-067-032` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_092\|CH_092]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_067\|CH_067]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_032\|CH_032]]) |
-| Sign-value basis | 092=ru SPECULATIVE; 067=i SPECULATIVE; 032=ṣu SPECULATIVE |
+| Sign-value basis | 092=ru SPECULATIVE; 067=i SPECULATIVE; 032=ṣu SPECULATIVE (alt: zu) |
 | Proposed reading | Ruḥiṣ |
 | Meaning | Ruḥiṣ, 'Help' (personal name) |
 | Root | r-ḥ-ṣ |

@@ -12,7 +12,7 @@ reading: "ṣīṣu-šu / *ṣi-ṣu-su"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-23T18:14:06Z
-updated: 2026-12-23T18:14:06Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # ṢI*-ṢU*-SU (078-032-034)
@@ -29,7 +29,7 @@ updated: 2026-12-23T18:14:06Z
 |---|---|
 | Headword | ṢI\*-ṢU\*-SU |
 | CH sequence | `078-032-034` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_078\|CH_078]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_032\|CH_032]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_034\|CH_034]]) |
-| Sign-value basis | 078=ṣi SPECULATIVE; 032=ṣu SPECULATIVE; 034=su CANDIDATE |
+| Sign-value basis | 078=ṣi SPECULATIVE; 032=ṣu SPECULATIVE (alt: zu); 034=su CANDIDATE |
 | Proposed reading | ṣīṣu-šu / \*ṣi-ṣu-su |
 | Meaning | his rosettes |
 | Root | ṣyṣ (Hebrew ṣîṣ), with the suffix -šu 'his' |

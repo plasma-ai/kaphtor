@@ -47,7 +47,7 @@ updated: 2026-12-18T17:28:40Z
 | [[wiki/linear-a/words/star/star407_plus_A\|\*407+A]] | ʾagānu | SPECULATIVE |
 | [[wiki/linear-a/words/A/A_star123_TE\|A-\*123-TE]] | ha-quṭōrt | SPECULATIVE |
 | [[wiki/linear-a/words/A/A_star325_ZA\|A-\*325-ZA]] | Ḥaduṯ | CANDIDATE |
-| [[wiki/linear-a/words/A/A_DA_star21F_RI\|A-DA-\*21F-RI]] | ha-dāhari | CANDIDATE |
+| [[wiki/linear-a/words/A/A_DA_star21F_RI\|A-DA-\*21F-RI]] | ʾAdda-ḫāri | SPECULATIVE |
 | [[wiki/linear-a/words/A/A_DA_KI_SI_KA\|A-DA-KI-SI-KA]] | Ḫadki-šiqā | SPECULATIVE |
 | [[wiki/linear-a/words/A/A_DA_RA\|A-DA-RA]] | ʾadra | SPECULATIVE |
 | [[wiki/linear-a/words/A/A_DA_RO\|A-DA-RO]] | ʾAddar | SPECULATIVE |

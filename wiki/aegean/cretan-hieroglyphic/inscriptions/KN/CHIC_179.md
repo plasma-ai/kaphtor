@@ -9,7 +9,7 @@ site: "Knossos"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-28T22:03:11Z
 ---
 
 # CHIC_179—Sealing #179
@@ -49,6 +49,16 @@ updated: 2026-12-07T22:45:49Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_095|CH_095]] (hooked curl).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 2 (CANDIDATE) |
+| Focus sequence | 1: 042-019 \| / 2: 019-095\[ |
+| Words | A-SA-SA-RA-NE |
+| Gloss | Yasharan, 'the upright one' (a-sa \| sa-ra-\[ne\], Yaššarān) |
+| Notes | The Archanes formula in two lines, broken after 095, where 052 is restored. CHIC prints 095 in italics, as doubtful. |
 
 ## Lexicon entries attested
 

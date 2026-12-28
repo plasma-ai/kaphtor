@@ -39,7 +39,7 @@ Evidence: the meaning is given; no SA rider in about 100
 | [[wiki/linear-a/words/O/OLE_plus_MI\|OLE+MI]] | mišḥā | CANDIDATE |
 | [[wiki/linear-a/words/O/OLE_plus_NE\|OLE+NE]] | neseku | CANDIDATE |
 | [[wiki/linear-a/words/O/OLE_plus_QE_plus_DI\|OLE+QE+DI]] |  | SPECULATIVE |
-| [[wiki/linear-a/words/O/OLE_plus_QIf\|OLE+QIf]] | ḥilb | SPECULATIVE |
+| [[wiki/linear-a/words/O/OLE_plus_QIf\|OLE+QIf]] | ḫilb | SPECULATIVE |
 | [[wiki/linear-a/words/O/OLE_plus_RA\|OLE+RA]] | raqḥ | SPECULATIVE |
 | [[wiki/linear-a/words/O/OLE_plus_RI\|OLE+RI]] | riqqu | CANDIDATE |
 | [[wiki/linear-a/words/O/OLE_plus_TA\|OLE+TA]] | ṭābu | CANDIDATE |

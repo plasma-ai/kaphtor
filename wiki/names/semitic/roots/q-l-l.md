@@ -6,7 +6,7 @@ tags: ["names", "root", "semitic"]
 kind: "name_root"
 id: "semitic:q-l-l"
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2026-12-30T14:52:38Z
 ---
 
 # q-l-l
@@ -27,6 +27,6 @@ updated: 2026-11-11T23:39:03Z
 
 | Name | Reading | Meaning | Documents |
 |---|---|---|---|
-| [[wiki/names/semitic/names/KA_JU\|KA-JU]] | kallû | messenger, courier (title) | 1 |
+| [[wiki/names/semitic/names/KA_JU\|KA-JU]] | qallu | messenger, courier (title) | 1 |
 
 <!-- END kaphtor:record -->

@@ -9,7 +9,7 @@ site: "Praisos"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-28T22:03:11Z
 ---
 
 # CHIC_239—Three-sided prism #239
@@ -47,6 +47,16 @@ updated: 2026-12-07T22:45:49Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (leg (curved stroke in Douros)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]] (twin peaks / mountain).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | 038-010-034 &gt;&lt; |
+| Words | SU-WI\*-JA |
+| Gloss | Suwiya (su-wi\*-ja, a personal name) |
+| Notes | Face α, read leftward; the direction is open. The face is worn, and CHIC prints 010 and 034 in italics, as doubtful. |
 
 ## Lexicon entries attested
 

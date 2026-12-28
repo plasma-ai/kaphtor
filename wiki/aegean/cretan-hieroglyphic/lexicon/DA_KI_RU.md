@@ -12,7 +12,7 @@ reading: "Ḏākiru"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-23T04:19:26Z
-updated: 2026-12-23T04:19:26Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # DA*-KI-RU (033-016-077)
@@ -54,6 +54,6 @@ updated: 2026-12-23T04:19:26Z
 
 ## Notes
 
-Face δ of the four-sided green jasper prism CHIC_290, S (3/4) 01, perhaps from Sitia, 077-016-033 &gt;&lt;, read leftward from 033; CHIC leaves the direction open (NMA 9975; CMS I Suppl. 73; CHIC 1996, 275). Face β has mu\*-ta\* 'man' and γ pa\*-re-ṯ 'dweller in the open country', so the seal gives a man's name beside two words that describe him.  Ḏākiru, the Amorite name Ḏākirum, of ḏ-k-r 'to remember, name', spelled DA-KI-RU-UM and DA-KI-RUM (Gelb 1980, nos. 1459–1460); Zakiru is the same name at Ugarit (Kinlaw 1967, 136). DA writes ḏa in the syllabic da-ka-rù 'male' of Ugarit too (Ug 5 137 III 5; DULAT 267). The Petras seal PE S (1/1) 01 has the group with 049 after it, 077-016-033-049, which favours ru-ki-da\* here. One witness.
+Face δ of the four-sided green jasper prism CHIC_290, S (3/4) 01, perhaps from Sitia, 077-016-033 &gt;&lt;, read leftward from 033; CHIC leaves the direction open (NMA 9975; CMS I Suppl. 73; CHIC 1996, 275). Face β has mu\*-ta\* 'man' and γ pa\*-re-ṯ 'dweller in the open country', so the seal gives a man's name beside two words that describe him.  Ḏākiru, the Amorite name Ḏākirum, of ḏ-k-r 'to remember, name', spelled DA-KI-RU-UM and DA-KI-RUM (Gelb 1980, nos. 1459–1460); Zakiru is the same name at Ugarit (Kinlaw 1967, 136). DA writes ḏa in the syllabic da-ka-rù 'male' of Ugarit too (Ug 5 137 III 5; DULAT 267). One witness.
 
 <!-- END kaphtor:record -->

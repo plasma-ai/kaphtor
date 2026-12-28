@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-28T22:03:11Z
 ---
 
 # CHIC_046—Medallion #046
@@ -56,7 +56,7 @@ updated: 2026-12-07T22:45:49Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | 049-019-023 &gt;&lt; \| \*166 100 |
 | Words | TA\*-SA-RI\*, \*166 100 |
-| Gloss | a: cypress (ta\*-sa-ri\*, tišar-) ‖ b: \*166 100 |
+| Gloss | a: cypress (ta\*-sa-ri\*, taʾšar-) ‖ b: \*166 100 |
 | Notes | Knossos medallion (HM 1272; CHIC 1996, 97): ta\*-sa-ri\* on a and \*166 100 on b, with 019 and \*166 in italics, as doubtful. |
 
 ## Lexicon entries attested

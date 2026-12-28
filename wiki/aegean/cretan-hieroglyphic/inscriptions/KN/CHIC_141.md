@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-21T15:12:00Z
+updated: 2026-12-28T22:03:11Z
 ---
 
 # CHIC_141—Nodule #141
@@ -48,6 +48,16 @@ updated: 2026-12-21T15:12:00Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_063|CH_063]] (vertical shaft with central bulge), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | 063-031 &gt;&lt; |
+| Words | ME\*-RE |
+| Gloss | lord (me\*-re, mārē) |
+| Notes | Two impressions of one seal on the nodule CHIC_023. The direction is open. CHIC marks a further figure beside the word in braces, damaged on the impression; it is left untranslated. |
 
 ## Lexicon entries attested
 

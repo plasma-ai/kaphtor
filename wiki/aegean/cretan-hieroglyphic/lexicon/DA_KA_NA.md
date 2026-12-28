@@ -12,7 +12,7 @@ reading: "dagān"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-23T04:19:26Z
-updated: 2026-12-23T04:19:26Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # ]DA*-KA*-NA*[ (033-018-070)
@@ -58,6 +58,6 @@ updated: 2026-12-23T04:19:26Z
 
 ## Notes
 
-Face a of the broken Knossos clay bar CHIC_055, \]033-018-070\[ &gt;&lt;, broken at both ends and its direction open, with 033 in italics, as doubtful (HM 1301; CHIC 1996, 107). CHIC's apparatus has a trace after 070, either a fourth sign or the number 10, and perhaps the remains of a dividing line on the left. The word is whole only if the trace is the number and the line is there; with a fourth sign it is longer than da\*-ka\*-na\*.  dagān 'grain', with KA for the ga of the word where da\*-ke\*-na\*, counted 110 on the Knossos medallion CHIC_038, has KE. One witness.
+Face a of the broken Knossos clay bar CHIC_055, \]033-018-070\[ &gt;&lt;, broken at both ends and its direction open, with 033 in italics, as doubtful (HM 1301; CHIC 1996, 107). CHIC's apparatus has a trace after 070, either a fourth sign or the number 10, and perhaps the remains of a dividing line on the left. The word is whole only if the trace is the number and the line is there; with a fourth sign it is longer than da\*-ka\*-na\*.  dagān 'grain', with KA for the ga of the word where da\*-ke\*-na\*, counted 110 on the Knossos medallion CHIC_038, has KE. The Emar scribes spelled the feminine da-ag-na\[-ti\] (Sanmartín 2019, 143). One witness.
 
 <!-- END kaphtor:record -->

@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-16T17:26:12Z
+updated: 2026-12-28T22:03:11Z
 ---
 
 # CHIC_065—Four-sided bar #065
@@ -58,7 +58,7 @@ updated: 2026-12-16T17:26:12Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | a: X 072-049-071-050-005-063 1 X 047-053 1 \| b: X 092-031 1 \| c–d: \*156 VIN, \*155 FIC, \*158 OLE, fractions Λ/Δ/Θ |
 | Words | PA\*-TA\*-ḤA\*-TI\*-Ṯ-ME\* 1, KA-SE\* 1, RU\*-RE 1, \*161 Θ, \*161 300, DA\* \*152 1, \*156 2 Λ, \*180 32, \*152 1, DA\*-KA, \*178 Δ, PA\*-TA\* 1, \*158 Δ, \*167 Θ, \*155 ΔΘ |
-| Gloss | Ptah, (son of) Titham (pa\*-ta\*-ḥa\*-ti\*-ṯ-me\*, Ptaḥ Tiṯam PN) 1 · Kase (ka-se\* PN) 1 ‖ Reuel (ru\*-re, Ruʿ-ʾil PN) 1 · a-qualified oil (\*161) ⅛ + oil (\*161) 300 · calf (\*152) for sacrifice (da\*, dabḥ) 1 ‖ WINE (\*156) 2½ · \*180 32 · calf (\*152) 1 · fish (da\*-ka, dāg) · pomegranates? (\*178, \*rummān-) ¼ ‖ piece of bread (pa\*-ta\*, patt-) 1 · OLIVE OIL (\*158, šamn-) ¼ · \*167 (061+072?) ⅛ · FIGS (\*155) ⅜ |
+| Gloss | Ptah, (son of) Titham (pa\*-ta\*-ḥa\*-ti\*-ṯ-me\*, Ptaḥ Tiṯam PN) 1 · Kase (ka-se\* PN) 1 ‖ Reuel (ru\*-re, Ruʿ-ʾil PN) 1 · a-qualified oil (\*161) ⅛ + oil (\*161) 300 · calf (\*152) for sacrifice (da\*, dabḥ) 1 ‖ WINE (\*156) 2½ · butter (\*180, ḥemʾat) 32 · calf (\*152) 1 · fish (da\*-ka, dāg) · pomegranates? (\*178, \*rummān-) ¼ ‖ piece of bread (pa\*-ta\*, patt-) 1 · OLIVE OIL (\*158, šamn-) ¼ · fig cake (\*167, dabl-) ⅛ · FIGS (\*155) ⅜ |
 | Notes | Knossos bar (HM 1294+1300; CHIC 1996, 119). Three names open the bar, each after X and counted 1. CHIC notes that X 092-031 1 on b is written leftward, perhaps over an erasure, and that the Δ of c is cut on face d. Its fractions are read Λ (304) ½, Δ (302) ¼ and Θ (303) ⅛. CHIC prints every logogram but the two \*152 in italics, as doubtful. |
 
 ## Lexicon entries attested
@@ -72,6 +72,8 @@ updated: 2026-12-16T17:26:12Z
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_KA\|DA\*-KA]] | `033-047` | Tier 1 (SPECULATIVE) | fish |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/156\|\*156]] | `\*156` | Tier 1 (SPECULATIVE) | wine |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/DA\|DA\*]] | `089` | Tier 1 (SPECULATIVE) | sacrifice, animal for sacrifice |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/167\|\*167]] | `\*167` | Tier 1 (SPECULATIVE) | fig cake |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/180\|\*180]] | `\*180` | Tier 1 (SPECULATIVE) | butter, ghee |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/158\|\*158]] | `\*158` | Tier 1 (SPECULATIVE) | olive oil |
 
 ## Apparatus

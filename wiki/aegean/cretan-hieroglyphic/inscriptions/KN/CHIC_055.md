@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-11T18:48:41Z
+updated: 2026-12-28T22:03:11Z
 ---
 
 # CHIC_055—Four-sided bar #055
@@ -50,6 +50,16 @@ updated: 2026-12-11T18:48:41Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_033|CH_033]] (pinwheel / spiral cross (swastika)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_018|CH_018]] (canid or feline head with protruding tongue), [[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross), [[wiki/aegean/cretan-hieroglyphic/signs/CH_058|CH_058]] (hatched oval / shield or loom-weight).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | a: \]033-018-070\[ &gt;&lt; \| b: \]070-058\[ \] &gt;&lt; 10 \[ |
+| Words | \]DA\*-KA\*-NA\*\[ |
+| Gloss | \] grain (da\*-ka\*-na\*, dagān) \[ ‖ \] \[unread\] \[ \] 10 \[ |
+| Notes | A fragment broken at both ends, with faces c and d lost. CHIC prints 033 on a and 070 on b in italics, as doubtful. After the 070 of a stands a trace, either a fourth sign, which would make another word, or the number 10. |
 
 ## Lexicon entries attested
 

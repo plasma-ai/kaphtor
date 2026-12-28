@@ -12,7 +12,7 @@ reading: "ʾAnūš"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-12T16:14:37Z
-updated: 2026-12-12T16:14:37Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # A-NU*-SI* (042-041-011)
@@ -29,7 +29,7 @@ updated: 2026-12-12T16:14:37Z
 |---|---|
 | Headword | A-NU\*-SI\* |
 | CH sequence | `042-041-011` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_042\|CH_042]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_041\|CH_041]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_011\|CH_011]]) |
-| Sign-value basis | 042=a PROBABLE; 041=nu SPECULATIVE; 011=si SPECULATIVE |
+| Sign-value basis | 042=a PROBABLE; 041=nu SPECULATIVE (alt: tu); 011=si SPECULATIVE (alt: i) |
 | Proposed reading | ʾAnūš |
 | Meaning | ʾAnūš, 'man' (personal name) |
 | Root | ʾ-n-š |

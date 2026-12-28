@@ -49,6 +49,20 @@ def test_shipped_files_sanitized_and_complete() -> None:
     assert len(disc["transcription"]["side_B"]) == 30
     assert disc["metadata"]["total_signs"] == 45
     assert disc["metadata"]["total_occurrences"] == 241
+    # The Disc carries no readings: a group is its signs and its stroke
+    keys = {k for side in ("side_A", "side_B") for group in disc["transcription"][side] for k in group}
+    assert keys == {"group", "signs", "sign_count", "has_oblique_stroke", "stroke_on_sign", "has_unknown_sign",
+                    "unknown_note"}
+    assert "translation_attempt" not in disc["metadata"]
+
+    # A sign takes a value only from a Linear A sign, and both files give the same one
+    sign_map = json.loads((LINEAR_A / "phaistos_disc_sign_map.json").read_text(encoding="utf-8"))
+    bridge = {b["pd_sign"]: b for b in sign_map["sign_bridge"]}
+    for number, record in bridge.items():
+        correspondence = disc["signs"][f"{number:02d}"]["la_correspondence"]
+        assert correspondence["la_value"] == record["la_phonetic_value"], number
+        if correspondence["la_value"] != "unassigned":
+            assert correspondence["la_sign"] and record["la_correspondent"], number
 
 
 @pytest.mark.data

@@ -1,15 +1,15 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_036
 title: "CHIC_036—Medallion #036"
-desc: "Cretan Hieroglyphic inscription CHIC_036 (Médaillon (He)), Knossos, [MA II]."
+desc: "Cretan Hieroglyphic inscription CHIC_036 (Médaillon (He)), Knossos, [MM II]."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "kn"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_036"
 site: "Knossos"
-period: "[MA II]"
+period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-28T22:03:11Z
 ---
 
 # CHIC_036—Medallion #036
@@ -32,7 +32,7 @@ updated: 2026-12-07T22:45:49Z
 | Material | clay |
 | Site | Knossos |
 | Site code | KN |
-| Date | \[MA II\] |
+| Date | \[MM II\] |
 | Museum | HM 1275 |
 | Edition / page ref | SM I, P. 97. |
 | Transcription confidence | HIGH |
@@ -48,6 +48,16 @@ updated: 2026-12-07T22:45:49Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_023|CH_023]] (3-leaved flowering sprig on a sinuous stem), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt), [[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | a: X 023-061-019-057 \| b: 100 |
+| Words | RI\*-TA₂\*-SA-DA\* |
+| Gloss | pasture of the field (ri\*-ta₂\*-sa-da\*, rīt ŝadâ) ‖ 100 |
+| Notes | CHIC prints the cross and 061 in italics, as doubtful. The scribe does not say what the 100 are; a Mari text has 81 sheep ana rītim 'for pasture' (ARMT 23 59:7; CAD R 389). |
 
 ## Lexicon entries attested
 

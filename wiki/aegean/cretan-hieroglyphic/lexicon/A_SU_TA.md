@@ -8,11 +8,11 @@ form: "A-SU-TA*"
 tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.3
-reading: "ʾaṯṯatu / *a-su-ta"
+reading: "ʾaṯṯat / *a-su-ta"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-08T23:46:27Z
-updated: 2026-12-10T16:50:26Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # A-SU-TA* (042-034-049)
@@ -30,7 +30,7 @@ updated: 2026-12-10T16:50:26Z
 | Headword | A-SU-TA\* |
 | CH sequence | `042-034-049` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_042\|CH_042]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_034\|CH_034]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_049\|CH_049]]) |
 | Sign-value basis | 042=a PROBABLE; 034=su CANDIDATE; 049=ta SPECULATIVE |
-| Proposed reading | ʾaṯṯatu / \*a-su-ta |
+| Proposed reading | ʾaṯṯat / \*a-su-ta |
 | Meaning | woman, married woman |
 | Root | ʾ-n-ṯ |
 | Proto-Semitic | \*ʾanṯ-at- (ID 2566) |
@@ -43,7 +43,7 @@ updated: 2026-12-10T16:50:26Z
 | Language | Citation |
 |---|---|
 | Ugaritic | ảṯt 'woman; married woman, wife; lady' (DULAT 126–127; paired with ảmt in KTU 1.12 I 15–16) |
-| Akkadian | aššatu (construct state ašti) 'wife', attested from Old Akkadian onward (CAD A/2 462); Canaanite loan iššu 'woman' (CAD I/J 267) |
+| Akkadian | aššatu (construct state ašti) 'wife', attested from Old Akkadian onward (CAD A/2 462); Old Assyrian nominative aššutum, accusative aššatam (Kouwenberg 2017, 101), spelled a-šu-tum in TCL 21 214 A 3 (CAD A/2 463); Canaanite loan iššu 'woman' (CAD I/J 267) |
 | Hebrew | ʾiššāh (construct state ʾēšet) 'woman, wife' (HALOT 93) |
 | Phoenician | ʾšt 'woman, wife' (DNWSI 115) |
 | Eblaite | NAM.MÍ = ù-nu-sum /ʾunuṯum/ (VE 0221) |
@@ -63,6 +63,6 @@ updated: 2026-12-10T16:50:26Z
 
 ## Notes
 
-Knossos four-sided bar CHIC_062, face a (HM 1289; CHIC 1996, 115): \]ma-ta₂\* X a-su-ta\*, the right half over an erasure; faces b–d book (a-)ma-ta₂\* 'maidservants' 140, 30, 540. Medial su spells the geminate \*-ṯṯ-, and face a sets 049 = ta\* against final 061 = ta₂\*. Rival: Hurrian ašte, Egyptian z.t, both 'woman'.
+Knossos four-sided bar CHIC_062, face a (HM 1289; CHIC 1996, 115): \]ma-ta₂\* X a-su-ta\*, the right half over an erasure; faces b–d book (a-)ma-ta₂\* 'maidservants' 140, 30, 540. Medial su spells the geminate \*-ṯṯ-, and face a sets 049 = ta\* against final 061 = ta₂\*. Old Assyrian aššutum has u in the same syllable, though only before an ending in u. The lost jug CHIC_331 (X 042-091) may have the word again, if its zigzag is 034-049 as Ferrara, Montecchi and Valério (2021, 24) suggest; it is not counted here. Rival: Hurrian ašte, Egyptian z.t, both 'woman'.
 
 <!-- END kaphtor:record -->

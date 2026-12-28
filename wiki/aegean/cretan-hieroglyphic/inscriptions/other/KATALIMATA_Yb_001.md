@@ -9,7 +9,7 @@ site: "Katalimata (near Monastiraki, E of Vasiliki)"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-12-07T17:00:05Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-28T22:03:11Z
 ---
 
 # KATALIMATA_Yb_001—KATALIMATA Yb 01
@@ -53,6 +53,6 @@ updated: 2026-12-07T22:45:49Z
 
 ## Source
 
-Nowicki 2001, 35-36 Fig. 6 Pl. 2a; Nowicki 2008, Fig. 81 Pl. 33A; Del Freo 2017, 6
+Nowicki 2001, 35-36 Fig. 6 Pl. 2a; Nowicki 2008, 29, 48, 111, 122 Fig. 81 Pl. 33A; Del Freo 2017, 6
 
 <!-- END kaphtor:record -->

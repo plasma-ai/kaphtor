@@ -12,7 +12,7 @@ reading: "ʾAdūnat"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-23T18:14:06Z
-updated: 2026-12-23T18:14:06Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # A*-DU-NA*-TA₂* (022-056-070-061)
@@ -29,7 +29,7 @@ updated: 2026-12-23T18:14:06Z
 |---|---|
 | Headword | A\*-DU-NA\*-TA₂\* |
 | CH sequence | `022-056-070-061` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_022\|CH_022]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_056\|CH_056]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_070\|CH_070]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_061\|CH_061]]) |
-| Sign-value basis | 022=a SPECULATIVE; 056=du CANDIDATE; 070=na SPECULATIVE; 061=ta₂ SPECULATIVE |
+| Sign-value basis | 022=a SPECULATIVE; 056=du CANDIDATE (alt: ku); 070=na SPECULATIVE; 061=ta₂ SPECULATIVE |
 | Proposed reading | ʾAdūnat |
 | Meaning | Adunatum (personal name) |
 | Root | ʾ-d-n |

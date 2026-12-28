@@ -1,13 +1,15 @@
 {
   "status": "CHIC_PLUS_POST_CHIC_CORPUS",
-  "notes": "Cretan Hieroglyphic inscription corpus: 331 CHIC inscriptions (Olivier & Godart 1996, #001–#331, with #138½ replacing #138), 64 post-CHIC inscriptions (Petras archive, Petras cemetery House Tomb 2, Mt. Vrysinas prism, Knossos Bougada Metochi, Palaikastro Seal 484, Mt. Juktas, Malia, Myrtos-Pyrgos, Kato Syme, Zakros, Zominthos, and museum seals; 57 source-backed, 7 source-blocked census stubs), plus reference entries for the Archanes formula and Arkalochori axe (397 records total). All 331 CHIC headers, museum inventories, and transcriptions verified against the primary 1996 plates and Concordance générale (pp. 34–53).",
+  "notes": "Cretan Hieroglyphic inscription corpus: 331 CHIC inscriptions (Olivier & Godart 1996, #001–#331), 64 post-CHIC inscriptions (Petras archive, Petras cemetery House Tomb 2, Mt. Vrysinas prism, Knossos Bougada Metochi, Palaikastro Seal 484, Mt. Juktas, Malia, Myrtos-Pyrgos, Kato Syme, Zakros, Zominthos, and museum seals; 57 source-backed, 7 source-blocked census stubs), plus reference entries for the Archanes formula and Arkalochori axe (397 records total). All 331 CHIC headers, museum inventories, and transcriptions verified against the primary 1996 plates and Concordance générale (pp. 34–53).",
   "sources": [
     "Olivier & Godart 1996, Corpus Hieroglyphicarum Inscriptionum Cretae (CHIC), Études Crétoises 31",
     "Tsipopoulou & Hallager 2010, The Hieroglyphic Archive at Petras, Siteia (MoDIA 9)",
     "Krzyszkowska 2012, Seals from the Petras Cemetery (MoDIA 16)",
     "Younger 2019, Appendix A: Inscriptions in Cretan Hieroglyphic on Seal 484",
     "Del Freo 2024, Rapport 2016–2021 sur les textes en écriture hiéroglyphique crétoise, en linéaire A et en linéaire B",
-    "Civitillo, Ferrara & Meissner (eds.) 2024, Cretan Hieroglyphic, Cambridge University Press"
+    "Civitillo, Ferrara & Meissner (eds.) 2024, Cretan Hieroglyphic, Cambridge University Press",
+    "Del Freo 2017, Rapport 2011–2015 sur les textes en écriture hiéroglyphique crétoise, en linéaire A et en linéaire B (Incunabula Graeca 105)",
+    "Krzyszkowska 2017, Further seals from the cemetery at Petras (MoDIA 21)"
   ],
   "records": [
     {
@@ -96,7 +98,7 @@
         "AA46": "Frontal spiky face—compared to AB80 ma (Timm 2004; Montecchi et al. 2024, 277, 280)",
         "AA04": "Compared to PD 23 / AB06 na (Col 1 #4 and Col 2 #9; Flouda 2015, 51)",
         "AA35": "Compared to PD 35 (PLANE TREE / AB04 te)—Col 3 #14",
-        "AA36": "Compared to PD 36 (VINE, su?) or PD 35—Col 2 #12"
+        "AA36": "Compared to PD 36 (VINE) or PD 35—Col 2 #12"
       },
       "significance": "Bronze votive double axe (HM X2416) whose 15 signs are cast in relief: carved in negative into one half of a two-part stone mould after its vertical decorative grooves (Flouda 2015, 50). Excavated in the same Arkalochori cave hoard as Linear A gold/silver miniature double axes AR Zf 1 (MFA 58.1009) and AR Zf 2 (HM X-A626), both reading I-DA-MA-TE. Shares clear sign shapes with the Phaistos Disc (esp. AA01=PD02 and AA02=PD19), with 3 column-top overdots.",
       "scholarly_debate": "Whether the axe script belongs to CH, to the PD script, or to a distinct but related system. Duhoux: 'cognate to the Phaestos disc's writing but basically distinct'. Marinatos dated to Neopalatial; others contemporary with PD.",
@@ -133,7 +135,7 @@
       "museum": "HM X2416",
       "dimensions": "24.1 cm length; inscribed zone 65.83-66.55 x 22.55 mm",
       "layout": "One face above shaft-hole; 3 parallel vertical columns (6 + 6 + 3 = 15 signs), read top-to-bottom, left-to-right; 1 overdot above the top sign of each column (confirmed by 2010 HM microscopic conservation, Flouda 2015, 51).",
-      "pd_hoard_control_note": "Hoard-mates AR Zf 1-2 (I-DA-MA-TE, with the I-X ~ X alternation in all four cases across regions) support treating AA01 = PD 02 as prothetic i- or a [HEAD] determinative. Set aside PD 02 on the Phaistos Disc, and PD 12 = qe rises among the best positional fits to Linear A, with PD 12 = ka, the value of CH 047, close behind; PD 02 and PD 08 together come twice as close to Linear A I. Discourse control: HM X2416 (AA01 = PD 02 three times, and AA02 mirrored at Col 1 #2 and Col 3 #15 in a ring frame) and MM IIB Phaistos PH 6 (the A-RI refrain twice) are the only two Cretan objects that repeat and refrain as the Disc does (the spiral Linear A objects KN Zf 13 and KN Zc 6-7 repeat no word). Weighed against Linear A and Semitic (56 QE tokens; Tropper UG §§89.4-5, pp. 835-836; §41.221.3-4, pp. 220-221): Semitic lacks a uvular /q/ affix (LA QE resolves as radical -q or accounting +QE; KN Za 17 left-broken ]-JA-QE ·; THE Zg 16 sole non-ledger residual; KTU 4.63 equates Ug. qlʿ = RS Akk. KUŠ kà-ba-bu)."
+      "pd_hoard_control_note": "Set aside PD 02 on the Phaistos Disc, and PD 12 = qe rises among the best positional fits to Linear A, with PD 12 = ka, the value of CH 047, close behind. Discourse control: HM X2416 (AA01 = PD 02 three times, and AA02 mirrored at Col 1 #2 and Col 3 #15 in a ring frame) and MM IIB Phaistos PH 6 (the A-RI refrain twice) are the only two Cretan objects that repeat and refrain as the Disc does (the spiral Linear A objects KN Zf 13 and KN Zc 6-7 repeat no word). Weighed against Linear A and Semitic (56 QE tokens; Tropper UG §§89.4-5, pp. 835-836; §41.221.3-4, pp. 220-221): Semitic lacks a uvular /q/ affix (LA QE resolves as radical -q or accounting +QE; KN Za 17 left-broken ]-JA-QE ·; THE Zg 16 sole non-ledger residual; KTU 4.63 equates Ug. qlʿ = RS Akk. KUŠ kà-ba-bu)."
     },
     {
       "id": "CHIC_001",
@@ -1198,7 +1200,8 @@
         "γ Entièrement sur ⟦ ⟧ et signe au bord de la lacune à moitié effacé seulement, lors d'un second processus; « point » entre les deux derniers signes inexplicable et « lectures » très difficiles.",
         "Linéaire A ?: ]⟦A 07⟧, A 10-53-04 pas inconcevable."
       ],
-      "adjudication_note": "Low-conf: Channel A gamma 025-046 valid; B's 124 is apparatus/CMS ref"
+      "adjudication_note": "Low-conf: Channel A gamma 025-046 valid; B's 124 is apparatus/CMS ref",
+      "epigraphic_note": "Santamaria (2023, 294–297) finds the crescent likely Linear A. A dot divides the groups on face γ, as on Linear A documents and on no Hieroglyphic one, the sign left of it is AB 07, di, and the group reads u-ri-te or da-ri-te. CHIC allows u-ri-te (1996, 79). Weingarten reads 038-065-025."
     },
     {
       "id": "CHIC_020",
@@ -1312,7 +1315,7 @@
         "α CMS II, 8, 55.",
         "γ Ou 038-017-034-049 ?"
       ],
-      "adjudication_note": "B apparatus alternative 'Ou. ?' parsed as primary"
+      "adjudication_note": "B apparatus alternative 'Ou.. ?' parsed as primary"
     },
     {
       "id": "CHIC_022",
@@ -1912,7 +1915,8 @@
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
-      "adjudication_note": "Low-conf: B raw contains same signs as A despite OCR noise"
+      "adjudication_note": "Low-conf: B raw contains same signs as A despite OCR noise",
+      "epigraphic_note": "CHIC p. 89 (#033 KN He (03) 02): face a ]050-019-038-•[ ><, broken at both ends, with 050 dotted and in italics, as doubtful. The group is left unread. It could possibly be the name ti-sa of the prism CHIC_297 α, 050-019, in a longer form."
     },
     {
       "id": "CHIC_034",
@@ -2000,7 +2004,7 @@
       "category": "archives",
       "site": "Knossos",
       "site_code": "KN",
-      "date": "[MA II]",
+      "date": "[MM II]",
       "sign_sequences": [
         {
           "face": "a",
@@ -2763,7 +2767,7 @@
       "category": "archives",
       "site": "Knossos",
       "site_code": "KN",
-      "date": "[MA II]",
+      "date": "[MM II]",
       "sign_sequences": [
         {
           "face": "alpha",
@@ -3324,7 +3328,7 @@
       "category": "archives",
       "site": "Knossos",
       "site_code": "KN",
-      "date": "[MA II]",
+      "date": "[MM II]",
       "sign_sequences": [
         {
           "face": "a",
@@ -6641,9 +6645,9 @@
     {
       "id": "CHIC_138",
       "chic_numbers": [
-        "#138½"
+        "#138"
       ],
-      "common_name": "Sealing #138½",
+      "common_name": "Sealing #138",
       "object_type": "Scellés (I)",
       "category": "empreintes",
       "site": "Zakros",
@@ -6668,7 +6672,7 @@
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
       "material": "clay",
-      "note": "CHIC prints this entry as #138½ (inserted between #138 and #139; no #138 proper exists)"
+      "note": "After 005 CHIC prints a figure in braces, as possible decoration; Civitillo (2021) takes it for a triton shell."
     },
     {
       "id": "CHIC_139",
@@ -9590,7 +9594,7 @@
         "\"Quasi hieroglyphs\" CMS."
       ],
       "authenticity": "quasi-hieroglyphs (CHIC 1996, 239, citing '« Quasi hieroglyphs » CMS'; 068 in italics)",
-      "epigraphic_note": "CHIC p. 239 (#225 CR (?) S (1/3) 17): 068-009-011 ><, with 068 in italics. In the drawing on p. 238 the figure at the place of 068 is a fish-like body with fins and a forked tail, unlike the two branches of 068, and the figure at the place of 011 is rounded, with a circle and pointed rays, and not clearly a horned head. The middle figure, a bar with one projection, can be the hand, 009. The group is left unread."
+      "epigraphic_note": "CHIC p. 239 (#225 CR (?) S (1/3) 17): 068-009-011 ><, with 068 in italics. The Metropolitan Museum's photograph of the cast shows a frontal head with horns, ears and muzzle, 011, and a body with a pointed top and four limbs, which Ferrara, Montecchi and Valério (2021, 19, fig. 15) draw as the most iconic form of 068. The middle figure, a bar with one projection, can be the hand, 009, or a branch."
     },
     {
       "id": "CHIC_226",
@@ -10153,7 +10157,8 @@
       "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
-      "material": "Cristal de roche"
+      "material": "Cristal de roche",
+      "epigraphic_note": "CHIC p. 247 (#242 CR S (2/3) 01) numbers two signs on face α, 056-059 ><. The drawing on p. 246 has four figures of about the same size: three knobbed prongs on a beaded bar, the jar 056, the crook 059, and three knobbed stalks rising from a curl. The pronged figure is close to 031, whose plain form on face β has no bar. The curl is Evans's no. 137, also on CHIC_154, CHIC_166 and CHIC_302, and is not in CHIC's sign list."
     },
     {
       "id": "CHIC_243",
@@ -10229,7 +10234,8 @@
       "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
-      "material": "Stéatite brunâtre"
+      "material": "Stéatite brunâtre",
+      "epigraphic_note": "CHIC p. 249 prints all three signs of β, 057-034-056, in italics, as doubtful. The face is worn, and damaged along one side in the drawing (p. 248)."
     },
     {
       "id": "CHIC_245",
@@ -10420,7 +10426,8 @@
       "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
-      "material": "Jaspe vert"
+      "material": "Jaspe vert",
+      "epigraphic_note": "The drawing reproduced from Scripta Minoa I (CHIC p. 250) has a drop and small circles beside 038-010 on a, and a ring with a small trefoil beside 044-049 on b. CHIC transcribes none of them, and gives no museum number for the seal."
     },
     {
       "id": "CHIC_250",
@@ -10508,7 +10515,7 @@
         "α Face fort usée.",
         "γ « Signes » (?) très incertains."
       ],
-      "plate_verified_note": "CHIC p. 252: face γ confirms Ferrara–Montecchi–Valério (2021) merger 094 -> 019 (sa), pairing A-SA (042-019, face β) and JA-SA (038-019, face γ) on one Prepalatial Archanes seal."
+      "plate_verified_note": "CHIC p. 253 prints 094-038 on face γ in italics, with the remark \"« Signes » (?) très incertains\". The photograph and drawing on p. 252 have a barred figure like 038 above two long curved shapes, and no arched frame like 094. Ferrara, Montecchi and Valério (2021, 14–16) read 019 in place of 094, which the worn face does not settle. The group is left unread."
     },
     {
       "id": "CHIC_252",
@@ -10601,7 +10608,8 @@
       "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
-      "material": "Onyx"
+      "material": "Onyx",
+      "epigraphic_note": "CHIC p. 253 prints {012}, the bull's head, before 038-010 on α, in braces as possible decoration."
     },
     {
       "id": "CHIC_254",
@@ -10699,7 +10707,8 @@
       "apparatus": [
         "β SM I, p. 251-252 (où il faut lire P. 24 au lieu de P. 44), Evans prétend voir (avec une lentille) une minuscule croix initiale devant la double hache, à un endroit où la pierre est abîmée: rien de tel sur l'original (avis partagé par Ann Brown et Nicoletta Momigliano qui avaient autopsié l'objet à notre demande le 27.01.92)."
       ],
-      "adjudication_note": "B absorbed page ref 'p. 251-252' as signs"
+      "adjudication_note": "B absorbed page ref 'p. 251-252' as signs",
+      "epigraphic_note": "Face β: the X stands between 028 and 036, slightly nearer 028, so it does not fix the first sign. Three small joined dots at the foot of the face, below 036, are drawn in CHIC (1996, 254) and not transcribed; they may be a number, a sign or a filler."
     },
     {
       "id": "CHIC_256",
@@ -10914,7 +10923,8 @@
       "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
-      "material": "Jaspe rouge et noir"
+      "material": "Jaspe rouge et noir",
+      "epigraphic_note": "CHIC p. 257 prints a circle in braces, as possible decoration, between 038 and 010 on β. Civitillo (2024) identifies it as sign 073."
     },
     {
       "id": "CHIC_261",
@@ -10971,7 +10981,7 @@
       "category": "sceaux",
       "site": "Crete (provenance uncertain)",
       "site_code": "CR (?)",
-      "date": "MM III",
+      "date": "MM II",
       "sign_sequences": [
         {
           "face": "alpha",
@@ -11004,7 +11014,8 @@
       "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
-      "material": "Basalte ?"
+      "material": "Basalte ?",
+      "epigraphic_note": "CHIC p. 257 prints in braces, as possible decoration, a second 092 on α, a second 010 on β and {020}, the bee, before 044-005 on γ. Civitillo (2024) takes the doubled signs as made for the design. The seal is dated MM II in the tables of Civitillo, Ferrara and Meissner 2024."
     },
     {
       "id": "CHIC_263",
@@ -11591,7 +11602,8 @@
         "α X entre 044 et 049."
       ],
       "adjudication_note": "B apparatus 'entre 044 et 049' parsed as face",
-      "material": "Agate opaque blanche"
+      "material": "Agate opaque blanche",
+      "epigraphic_note": "CHIC p. 263 prints {*156} before the X on α, in braces as possible decoration."
     },
     {
       "id": "CHIC_275",
@@ -12161,7 +12173,8 @@
       "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
-      "material": "Stéatite blanche"
+      "material": "Stéatite blanche",
+      "epigraphic_note": "CHIC p. 273 prints {092} before 038-010 on α and before 044-005 on β, in braces as possible decoration. Civitillo (2024) takes the one on β as perhaps an abbreviation of 036-092, the word on δ. Face γ has plant ornament and no inscription."
     },
     {
       "id": "CHIC_289",
@@ -12731,7 +12744,7 @@
         },
         {
           "face": "gamma",
-          "sequence": "X 036-092",
+          "sequence": "XX 036-092",
           "direction": "unmarked",
           "state": "signs",
           "reader_confidence": "high"
@@ -12749,11 +12762,12 @@
       "museum": "BM (GR/R) 1934.11-20.1",
       "cms_ref": "CMS VII, 40",
       "page_ref": 287,
-      "source": "CHIC (Olivier & Godart 1996)",
+      "source": "CHIC (Olivier & Godart 1996); Ferrara, Weingarten & Cadogan 2016",
       "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Jaspe vert",
+      "epigraphic_note": "CHIC p. 281 prints one cross on γ. Ferrara, Weingarten and Cadogan (2016, 90) count two there, and list γ among the faces where 036 is set apart from 092. In CHIC's drawing (p. 280) a double line runs between the two signs.",
       "provenance_uncertain": true
     },
     {
@@ -13274,7 +13288,7 @@
         },
         {
           "face": "beta",
-          "sequence": "X 042-040-053-041",
+          "sequence": "XXX 042-040-053-041",
           "direction": "unmarked",
           "state": "signs",
           "reader_confidence": "high"
@@ -13299,12 +13313,12 @@
       "museum": "HM 2595",
       "cms_ref": "CMS II, Suppl. 1, •",
       "page_ref": 293,
-      "source": "CHIC (Olivier & Godart 1996)",
+      "source": "CHIC (Olivier & Godart 1996); Ferrara, Weingarten & Cadogan 2016",
       "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
       "material": "Jaspe vert",
-      "epigraphic_note": "CHIC p. 287 (#309 PYR S (4/4) 01) prints α X 044-005. Ferrara, Weingarten and Cadogan (2016, 88–91) read side a XX 044-cat-005: a double cross, then 044 turned 90° between two spirals, and a full-bodied cat seated between 044 and 005. Face α follows their reading, with the cat written {!}."
+      "epigraphic_note": "CHIC p. 287 (#309 PYR S (4/4) 01) prints α X 044-005. Ferrara, Weingarten and Cadogan (2016, 88–91) read side a XX 044-cat-005: a double cross, then 044 turned 90° between two spirals, and a full-bodied cat seated between 044 and 005. Face α follows their reading, with the cat written {!}. On β, their side d, they read three crosses where CHIC prints one, and four thin strokes between 042 and 040, two of them running to the edges; 042 is turned 90° to the other signs. On δ, their side b, 036 is inverted and a stroke parts it from 092."
     },
     {
       "id": "CHIC_310",
@@ -13697,13 +13711,13 @@
         {
           "face": "a",
           "sequence": "042-057-010-034-028-093-065 ><",
-          "sequence_di_mino": "042-057-088 034-028-049-065 ><",
+          "sequence_di_mino": "042-057-010-034 028-049-065 ><",
           "direction": "either_way",
           "state": "signs",
           "reader_confidence": "high"
         }
       ],
-      "epigraphic_note": "CHIC (1996, 295) prints the third sign as 010 and the sixth as 093, both in italics, with 088 and 049 as alternatives. di Mino reads 088, a narrow bent band with a straight-cut end and no foot, and 049, whose middle and right strokes a crack has damaged. The space between the two words is di Mino's.",
+      "epigraphic_note": "CHIC (1996, 295) prints the third sign as 010 and the sixth as 093, both in italics, with 088 and 049 as alternatives. di Mino reads 010, bent like a knee and turned at the foot, its top lost in a break, and 049, whose middle and right strokes a crack has damaged. The space between the two words is di Mino's.",
       "identification": "Yb 02",
       "edition_ref": "Mu I, 37.",
       "museum": "MASM M 67/260",
@@ -14049,7 +14063,8 @@
       "apparatus": [
         "Cf. #316."
       ],
-      "significance": "Near-duplicate of #316 with final sign 057 instead of 025. Demonstrates formulaic usage on votive vessels.",
+      "epigraphic_note": "A hole in the vase has taken nearly all of the fourth sign, and only the ends of a few strokes are left. CHIC prints 057 in italics, as doubtful (1996, 310–311).",
+      "significance": "The same three signs as #316, with a fourth that is doubtful.",
       "material": "Argile"
     },
     {
@@ -14180,6 +14195,7 @@
       "apparatus": [
         "Angle brackets in CHIC identifier: known from secondary documentation (Dessin SM I)."
       ],
+      "epigraphic_note": "The jug is lost and known from Evans's drawings (1894, 279, fig. 5; 1909, 12, fig. 6). Evans counted three signs, a zigzag of three peaks, the double axe and the cross. The cross stands at the right, so the text runs leftward. CHIC reads the zigzag as 091, a sign found only here. Ferrara, Montecchi and Valério (2021, 24) take 091 as a possible ghost sign, perhaps 034-049, since 042-034-049 is on CHIC_062 face a, or 072-049-049. The drawings join all three peaks in one line. The leftmost peak has the wedged feet and middle stroke of 049, and the rightmost lies at the edge of the worn surface.",
       "material": "Argile"
     },
     {
@@ -14583,7 +14599,7 @@
           "raw_transcription": "057-005-031"
         }
       ],
-      "source": "CMS; Del Freo 2024",
+      "source": "CMS VI.2, No. Add. 2 (Oxford, Ashmolean Museum 1953.124), 695–696; Kenna, CS 154",
       "epigraphic_note": "CMS VI.2 (695–696) prints face a as 049-034-056 and face b as 057-005-031, the corrected reading of the 045 and 055 in Younger's list, and its drawing of face a shows the paired peaks of 034. Face c bears a device like an animal's head. The Ashmolean register has the stone as 'Thought to be false'. Olivier and Godart at one time doubted it, Olivier accepted it after examining impressions, and the editors judge that 'The stone and the workmanship look genuine'.",
       "review_status": "SOURCE_BACKED",
       "reconciliation": {},
@@ -14670,7 +14686,9 @@
       "source": "CMS; Del Freo 2024",
       "review_status": "SOURCE_BACKED",
       "reconciliation": {},
-      "site": "Crete (provenance unknown)"
+      "site": "Crete (provenance unknown)",
+      "museum": "Met. Mus. 26.31.96",
+      "epigraphic_note": "CMS XII (407–408, no. 9 D) places this prism, 1.5 cm long, among the Gemmae Dubitandae, stones that on present evidence can in no case 'be wholly accepted or completely rejected' (391). On face b a ring stands between 044 and 005, and face c has an octopus and no inscription."
     },
     {
       "id": "GO_Yb_001",
@@ -14883,7 +14901,7 @@
           "raw_transcription": "023-025-003̣"
         }
       ],
-      "source": "Pomadère 2009, BCH 133, p. 636 Fig. 5; Knappett et al. 2017, BCH 141.2, p. 487 n. 4 (full epigraphic edition forthcoming in BCH)",
+      "source": "Pomadère 2009, BCH 133, p. 636 Fig. 5; Knappett, Pomadère et al. 2017, BCH 141.2, p. 487 & n. 4 (full epigraphic edition forthcoming in BCH); Del Freo 2017, 6; Del Freo 2024, 90",
       "review_status": "SOURCE_BACKED",
       "reconciliation": {},
       "site": "Malia, Town (Building Π, Court 25)",
@@ -15602,7 +15620,7 @@
         }
       ],
       "epigraphic_note": "Primary edition Tsipopoulou & Hallager 1996 (SMEA 37, pp. 39–42, Fig. 16) prints obverse x H 042-033-011 (with incised initial cross X beside the perforation) and reverse H 040+[.] 703 (ship 040 with a possible ligatured sign on the mast and numeral 703). Younger writes both faces on one line ('X 042-033-011 040 + [•] 703' and '042-033-011 A*566 703', source line 159), joining face a to face b; Civitillo, Ferrara and Meissner (2024) list PE He 001 as 042-033-011.",
-      "source": "Tsipopoulou & Hallager 2010 (MoDIA 9)",
+      "source": "Tsipopoulou & Hallager 1996 (SMEA 37, pp. 39–42, Fig. 16); Tsipopoulou & Hallager 2010 (MoDIA 9)",
       "review_status": "SOURCE_BACKED",
       "reconciliation": {
         "checks": [
@@ -16312,13 +16330,13 @@
         {
           "face": "a",
           "state": "signs",
-          "sequence": "061-013",
-          "raw_transcription": "061-013-[•]",
+          "sequence": "061-013-[•]",
+          "raw_transcription": "061̣-013-[•]",
           "tokens": [
             {
               "t": "sign",
               "v": "061",
-              "certain": true
+              "certain": false
             },
             {
               "t": "sign",
@@ -16359,9 +16377,9 @@
       "sign_sequences": [
         {
           "face": "a",
-          "sequence": "061-013",
+          "sequence": "061-013-[•]",
           "state": "signs",
-          "raw_transcription": "061-013-[•]"
+          "raw_transcription": "061̣-013-[•]"
         },
         {
           "face": "b",
@@ -16371,6 +16389,7 @@
         }
       ],
       "source": "Tsipopoulou & Hallager 2010 (MoDIA 9)",
+      "epigraphic_note": "Little more than half of the medallion is preserved, and its broken edge cuts the tops of the signs. Tsipopoulou and Hallager (2010, 77) read three signs on face a and call the reading 'far from certain'. The first, dotted as doubtful, 'could possibly be 023'. The last is unidentified. They exclude 042 and suggest a new sign like Linear A *305 or an unusual 034.",
       "review_status": "SOURCE_BACKED",
       "reconciliation": {
         "checks": [
@@ -16449,7 +16468,7 @@
         {
           "face": "a",
           "state": "signs",
-          "sequence": "025",
+          "sequence": "[•]-025-[•]",
           "raw_transcription": "[•]-025-[•]",
           "tokens": [
             {
@@ -16506,7 +16525,7 @@
       "sign_sequences": [
         {
           "face": "a",
-          "sequence": "025",
+          "sequence": "[•]-025-[•]",
           "state": "signs",
           "raw_transcription": "[•]-025-[•]"
         },
@@ -16518,6 +16537,7 @@
         }
       ],
       "source": "Tsipopoulou & Hallager 2010 (MoDIA 9)",
+      "epigraphic_note": "About two thirds of the medallion is preserved, in two joining fragments. Tsipopoulou and Hallager (2010, 77–78) read three signs on face a, with 025 'straightforward and canonic'. The sign above it is 'enigmatic', possibly 072, and the last might be one of the animal heads 011–016. On face b 20 is a minimum.",
       "review_status": "SOURCE_BACKED",
       "reconciliation": {
         "checks": [
@@ -18589,7 +18609,7 @@
           "raw_transcription": "042-038"
         }
       ],
-      "source": "Del Freo 2024",
+      "source": "Younger, Hieroglyphic Sealstones and Seal Impressions, after Hallager, Papadopoulou and Tzachili 2011, 63–74",
       "identification": "VRY S (4/4) 01",
       "review_status": "SOURCE_BACKED",
       "reconciliation": {},
@@ -18899,7 +18919,7 @@
           "raw_transcription": "β 077-051̣ ><"
         }
       ],
-      "source": "Krzyszkowska 2017, MoDIA 21, pp. 149–151 & n. 33, Fig. 6 (PTSK12.1249)",
+      "source": "Krzyszkowska 2017, MoDIA 21, pp. 149–151 & n. 33, Fig. 6 (PTSK12.1249); Tsipopoulou 2017, MoDIA 21, p. 91 n. 104; Del Freo 2017, 8; Del Freo 2024, 90",
       "epigraphic_note": "Face b 'seems to read 077-051' for Krzyszkowska (2017, 151), who adds that 'alternative readings for the second sign might be 64 or 65' (n. 33).",
       "review_status": "SOURCE_BACKED",
       "reconciliation": {},
@@ -18968,7 +18988,7 @@
           "raw_transcription": "γ 041-025̣-065̣ ><"
         }
       ],
-      "source": "Krzyszkowska 2017, MoDIA 21, pp. 149–150 & n. 28, Fig. 5 (PTSK13.1485)",
+      "source": "Krzyszkowska 2017, MoDIA 21, pp. 149–150 & n. 28, Fig. 5 (PTSK13.1485); Tsipopoulou 2017, MoDIA 21, p. 92 n. 113; Del Freo 2017, 8 n. 31; Del Freo 2024, 90",
       "review_status": "SOURCE_BACKED",
       "reconciliation": {},
       "publication": "Krzyszkowska 2017, MoDIA 21, pp. 149–150 & n. 28, Fig. 5 (PTSK13.1485)",
@@ -19040,7 +19060,7 @@
           "raw_transcription": "β X 044-036-018̣"
         }
       ],
-      "source": "Krzyszkowska 2017, MoDIA 21, pp. 150–151, Fig. 5 (PTSK14.2604)",
+      "source": "Krzyszkowska 2017, MoDIA 21, pp. 150–151, Fig. 5 (PTSK14.2604); Del Freo 2017, 8; Del Freo 2024, 90",
       "review_status": "SOURCE_BACKED",
       "reconciliation": {},
       "publication": "Krzyszkowska 2017, MoDIA 21, pp. 150–151, Fig. 5 (PTSK14.2604)",
@@ -19105,7 +19125,7 @@
           "raw_transcription": "047-070 ><"
         }
       ],
-      "source": "Krzyszkowska 2017, MoDIA 21, p. 154 (Postscript); Tsipopoulou 2017, MoDIA 21, p. 94 n. 128 (full plate edition forthcoming)",
+      "source": "Krzyszkowska 2017, MoDIA 21, p. 154 (Postscript item 3); Tsipopoulou 2017, MoDIA 21, p. 94 & n. 128; Del Freo 2024, 90",
       "review_status": "SOURCE_BACKED",
       "reconciliation": {},
       "publication": "Krzyszkowska 2017, MoDIA 21, p. 154 (Postscript); Tsipopoulou 2017, MoDIA 21, p. 94 n. 128 (full plate edition forthcoming)",
@@ -19532,50 +19552,50 @@
         {
           "face": "b",
           "state": "signs",
-          "sequence": "011-056",
-          "raw_transcription": "]•-•-056-011-•[|> (Younger retrograde: •-011-056-•-•-•|)",
+          "sequence": "]•-•-•-056-011-• ><",
+          "raw_transcription": "]•-•-•-056-011-• >< (Younger retrograde: •-011-056-•-•-•[)",
           "source_record_id": "Palaikastro Seal 484"
         },
         {
           "face": "c",
           "state": "signs",
-          "sequence": "034-056-092",
-          "raw_transcription": "]•-092-056-034-•[|> (retrograde: •-034-056-092-•|)",
+          "sequence": "]•-092-056-034-•[ ><",
+          "raw_transcription": "]•-092-056-034-•[ >< (retrograde: ]•-034-056-092-•[)",
           "source_record_id": "Palaikastro Seal 484"
         },
         {
           "face": "d",
           "state": "signs",
-          "sequence": "034-010",
-          "raw_transcription": "]•-062[ ]034-010| |>",
+          "sequence": "]•-062[ ]034-010[ ><",
+          "raw_transcription": "]•-062[ ]034-010[ ><",
           "source_record_id": "Palaikastro Seal 484"
         }
       ],
       "sign_sequences": [
         {
           "face": "b",
-          "sequence": "011-056",
+          "sequence": "]•-•-•-056-011-• ><",
           "state": "signs",
-          "raw_transcription": "]•-•-056-011-•[|> (Younger retrograde: •-011-056-•-•-•|)"
+          "raw_transcription": "]•-•-•-056-011-• >< (Younger retrograde: •-011-056-•-•-•[)"
         },
         {
           "face": "c",
-          "sequence": "034-056-092",
+          "sequence": "]•-092-056-034-•[ ><",
           "state": "signs",
-          "raw_transcription": "]•-092-056-034-•[|> (retrograde: •-034-056-092-•|)"
+          "raw_transcription": "]•-092-056-034-•[ >< (retrograde: ]•-034-056-092-•[)"
         },
         {
           "face": "d",
-          "sequence": "034-010",
+          "sequence": "]•-062[ ]034-010[ ><",
           "state": "signs",
-          "raw_transcription": "]•-062[ ]034-010| |>"
+          "raw_transcription": "]•-062[ ]034-010[ ><"
         }
       ],
       "source": "Younger 2019, Appendix A: Inscriptions in Cretan Hieroglyphic on Seal 484, p. 334 (Fig. 5.13, Pl. 69)",
       "review_status": "SOURCE_BACKED",
       "publication": "Younger 2019, Appendix A: Inscriptions in Cretan Hieroglyphic on Seal 484, p. 334 (Fig. 5.13, Pl. 69)",
       "provenance_notes": [
-        "All three inscribed faces have open reading direction (|>) and damaged flanking signs (* in Younger's notation).",
+        "All three inscribed faces have open reading direction (><) and damaged flanking signs (* in Younger's notation).",
         "Younger notes 011-056 on face b parallels Knossos heading #013/#015/#024, supporting a retrograde reading; read retrograde, face c 034-056-092 (su*-du-ru*) fits the sign pairs of the rest of the corpus, and read orthograde, 092-056-034 does not."
       ],
       "duplicate_of": "CHIC_289",
@@ -19978,7 +19998,7 @@
           "raw_transcription": "X •[ ]-010̣-049"
         }
       ],
-      "source": "Nowicki 2001, 35-36 Fig. 6 Pl. 2a; Nowicki 2008, Fig. 81 Pl. 33A; Del Freo 2017, 6",
+      "source": "Nowicki 2001, 35-36 Fig. 6 Pl. 2a; Nowicki 2008, 29, 48, 111, 122 Fig. 81 Pl. 33A; Del Freo 2017, 6",
       "review_status": "SOURCE_BACKED",
       "reconciliation": {},
       "publication": "Nowicki 2001, 35-36 Fig. 6 Pl. 2a; Nowicki 2008, Fig. 81 Pl. 33A; Del Freo 2017, 6",

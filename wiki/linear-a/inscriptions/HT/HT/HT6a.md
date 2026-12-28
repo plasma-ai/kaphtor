@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "complete"
 words: ["DA-QE-RA", "DA-TA-RA", "DI-NE", "KA-PA", "KA-PA-QE", "MA-ZU", "NI", "O-RA₂", "O-RA₂-DI-NE", "PI-TA-JA", "QE-PI-TA", "TE"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T14:06:02Z
+updated: 2026-12-29T14:25:40Z
 ---
 
 # HT6a
@@ -79,7 +79,7 @@ Unicode (Linear A block):
 | [[wiki/linear-a/words/D/DA_TA_RA\|DA-TA-RA]] | Daṯar | personal name, 'Old'; rival 'He of the gate' | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/T/TE\|TE]] | terûmā | contribution, offering | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/N/NI\|NI]] |  | figs, 15 | CONFIRMED | CONFIRMED (lexicon) |
-| [[wiki/linear-a/words/P/PI_TA_JA\|PI-TA-JA]] | Bittaya | personal name, 'daughter of Ya', 24 | SPECULATIVE | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/P/PI_TA_JA\|PI-TA-JA]] | Bittaya | personal name, 'Daughter', with the ending -ya, 24 | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/J/JA_plus_RU\|JA+RU]] |  | ligature with ⅓ | SPECULATIVE |  |
 | MA-\*321 | maṯu | infants or young dependents, 10 | SPECULATIVE |  |
 | [[wiki/linear-a/words/O/O_RA2_DI_NE\|O-RA₂-DI-NE]] | ʾŌl-dīn | personal name, 'the Foremost is judge', 2 | SPECULATIVE | SPECULATIVE (lexicon) |

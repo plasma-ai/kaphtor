@@ -12,7 +12,7 @@ reading: "wipi ʾiya"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-23T04:19:26Z
-updated: 2026-12-23T04:19:26Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # WI*-PE*-I*-JA (010-036-008-038)
@@ -29,7 +29,7 @@ updated: 2026-12-23T04:19:26Z
 |---|---|
 | Headword | WI\*-PE\*-I\*-JA |
 | CH sequence | `010-036-008-038` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_010\|CH_010]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_036\|CH_036]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_008\|CH_008]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_038\|CH_038]]) |
-| Sign-value basis | 010=wi SPECULATIVE; 036=pe SPECULATIVE; 008=i SPECULATIVE; 038=ja PROBABLE |
+| Sign-value basis | 010=wi SPECULATIVE (alt: ro); 036=pe SPECULATIVE; 008=i SPECULATIVE; 038=ja PROBABLE |
 | Proposed reading | wipi ʾiya |
 | Meaning | Radiant Isle |
 | Root | w-p-y + ʾ-y |

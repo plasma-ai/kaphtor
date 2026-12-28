@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-11T18:10:16Z
+updated: 2026-12-30T15:25:41Z
 ---
 
 # CHIC_050—Four-sided bar #050
@@ -49,7 +49,7 @@ updated: 2026-12-11T18:10:16Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_054|CH_054]] (two-handled jug), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_069|CH_069]] (doubled zigzag band), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (lyre?), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_021|CH_021]] (winged insect / moth with triangular wings).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_054|CH_054]] (two-handled jug), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_069|CH_069]] (doubled zigzag band), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (lyre?), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (Petschaft stamp seal), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_021|CH_021]] (winged insect / moth with triangular wings).
 
 ## Tiered reading / translation
 
@@ -58,7 +58,7 @@ updated: 2026-12-11T18:10:16Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | a: X 042-054-061 250\[ \| b: 057-069 407 \| c: 044-049 420\[ \| d: 049-021-061 1240\[ |
 | Words | A-MA-TA₂\* 250\[, DA\*-KE\* 407, MU\*-TA\* 420\[, TA\*-PU₂\*-TA₂\* 1240\[ |
-| Gloss | maidservants (a-ma-ta₂\*, ʾamat) 250\[ ‖ fish (da\*-ke\*, dāg) 407 \| ru\*\[ ‖ men (mu\*-ta\*, mutu) 420\[ ‖ salt (ta\*-pu₂\*-ta₂\*, ṭābt) 1,240\[ |
+| Gloss | maidservants (a-ma-ta₂\*, ʾamat) 250\[ ‖ fish (da\*-ke\*, dāg) 407 \| ru\*\[ ‖ men (mu\*-ta\*, mut) 420\[ ‖ salt (ta\*-pu₂\*-ta₂\*, ṭābt) 1,240\[ |
 | Notes | Knossos four-sided bar: a-ma-ta₂\* 250\[, da\*-ke\* 407, 044-049 420\[ and ta\*-pu₂\*-ta₂\* 1,240\[. Da\*-ke\*-na\* 'grain' is counted 110 on face b of CHIC_038. |
 
 ## Lexicon entries attested

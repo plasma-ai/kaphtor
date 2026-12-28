@@ -3,7 +3,7 @@ name: wiki/names
 title: "Linear A Names"
 desc: "The names of the Linear A tablets (people, places, gods, titles, peoples), filed by language layer, with the roots beneath them."
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-13T05:48:48Z
+updated: 2026-12-29T14:26:00Z
 ---
 
 # Linear A Names
@@ -31,13 +31,13 @@ updated: 2026-12-13T05:48:48Z
 ***
 
 <!-- BEGIN kaphtor:summary -->
-The tablets of Minoan Crete carry 398 names: 265 personal names, 29 place names, 36 divine names, 52 titles, 12 gentilics, 4 place names or gentilics. Each name is filed here under the language it is read through, and under each language lie the roots the names are built from. A root page shows every name that grows from it; a name page shows its reading, its root, its cognates, the documents it stands on and the words that keep it company.
+The tablets of Minoan Crete carry 398 names: 266 personal names, 29 place names, 36 divine names, 51 titles, 12 gentilics, 4 place names or gentilics. Each name is filed here under the language it is read through, and under each language lie the roots the names are built from. A root page shows every name that grows from it; a name page shows its reading, its root, its cognates, the documents it stands on and the words that keep it company.
 
 | Layer | Names | Roots | Chief sites |
 |---|---|---|---|
-| [[wiki/names/semitic/_index\|Semitic]] | 325 | 236 | Haghia Triada 189, Zakros 42, Khania 18 |
+| [[wiki/names/semitic/_index\|Semitic]] | 324 | 234 | Haghia Triada 188, Zakros 42, Khania 18 |
 | [[wiki/names/hurrian/_index\|Hurrian]] | 38 | 1 | Haghia Triada 22, Khania 5, Palaikastro 4 |
-| [[wiki/names/egyptian/_index\|Egyptian]] | 11 | 5 | Haghia Triada 7, Zakros 4, Troullos 1 |
+| [[wiki/names/egyptian/_index\|Egyptian]] | 12 | 6 | Haghia Triada 8, Zakros 4, Troullos 1 |
 | [[wiki/names/aegean/_index\|Aegean]] | 9 | 2 | Haghia Triada 6, Zakros 2, Khania 1 |
 | [[wiki/names/anatolian/_index\|Anatolian]] | 1 |  | Haghia Triada 1 |
 | [[wiki/names/indo-european/_index\|Indo-European]] | 2 |  | Palaikastro 1, Haghia Triada 1 |
@@ -46,10 +46,10 @@ The tablets of Minoan Crete carry 398 names: 265 personal names, 29 place names,
 
 | Kind | Names | Layers |
 |---|---|---|
-| [[wiki/names/guide/kinds/people\|People]] | 265 | Semitic 202, Hurrian 36, Unread 11, Egyptian 9, Aegean 4, Indo-European 2, Anatolian 1 |
+| [[wiki/names/guide/kinds/people\|People]] | 266 | Semitic 203, Hurrian 36, Unread 11, Egyptian 9, Aegean 4, Indo-European 2, Anatolian 1 |
 | [[wiki/names/guide/kinds/places\|Places]] | 29 | Semitic 24, Aegean 4, Egyptian 1 |
-| [[wiki/names/guide/kinds/gods\|Gods]] | 36 | Semitic 33, Hurrian 1, Sumerian 1, Egyptian 1 |
-| [[wiki/names/guide/kinds/titles\|Titles]] | 52 | Semitic 51, Hurrian 1 |
+| [[wiki/names/guide/kinds/gods\|Gods]] | 36 | Semitic 32, Egyptian 2, Hurrian 1, Sumerian 1 |
+| [[wiki/names/guide/kinds/titles\|Titles]] | 51 | Semitic 50, Hurrian 1 |
 | [[wiki/names/guide/kinds/peoples\|Peoples]] | 12 | Semitic 11, Aegean 1 |
 | [[wiki/names/guide/kinds/places_and_peoples\|Places or peoples]] | 4 | Semitic 4 |
 

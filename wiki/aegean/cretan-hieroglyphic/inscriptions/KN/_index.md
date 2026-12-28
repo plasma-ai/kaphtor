@@ -2,7 +2,7 @@
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/KN
 desc: "Cretan Hieroglyphic inscriptions from Knossos."
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-28T22:03:11Z
 ---
 
 # wiki/aegean/cretan-hieroglyphic/inscriptions/KN
@@ -79,7 +79,7 @@ updated: 2026-12-07T22:45:49Z
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_035|CHIC_035]]: Cretan Hieroglyphic inscription CHIC_035 (Médaillon (He)), Knossos, [MM II].
 
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_036|CHIC_036]]: Cretan Hieroglyphic inscription CHIC_036 (Médaillon (He)), Knossos, [MA II].
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_036|CHIC_036]]: Cretan Hieroglyphic inscription CHIC_036 (Médaillon (He)), Knossos, [MM II].
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_037|CHIC_037]]: Cretan Hieroglyphic inscription CHIC_037 (Médaillon (He)), Knossos, [MM II].
 
@@ -113,7 +113,7 @@ updated: 2026-12-07T22:45:49Z
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_052|CHIC_052]]: Cretan Hieroglyphic inscription CHIC_052 (Barre à 4 faces (Hh)), Knossos, [MM II].
 
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_053|CHIC_053]]: Cretan Hieroglyphic inscription CHIC_053 (Barre à 4 faces (Hh)), Knossos, [MA II].
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_053|CHIC_053]]: Cretan Hieroglyphic inscription CHIC_053 (Barre à 4 faces (Hh)), Knossos, [MM II].
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_054|CHIC_054]]: Cretan Hieroglyphic inscription CHIC_054 (Barre à 4 faces (Hh)), Knossos, [MM II].
 
@@ -131,7 +131,7 @@ updated: 2026-12-07T22:45:49Z
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_061|CHIC_061]]: Cretan Hieroglyphic inscription CHIC_061 (Barre à 4 faces (Hh)), Knossos, [MM II].
 
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_062|CHIC_062]]: Cretan Hieroglyphic inscription CHIC_062 (Barre à 4 faces (Hh)), Knossos, [MA II].
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_062|CHIC_062]]: Cretan Hieroglyphic inscription CHIC_062 (Barre à 4 faces (Hh)), Knossos, [MM II].
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_063|CHIC_063]]: Cretan Hieroglyphic inscription CHIC_063 (Barre à 4 faces (Hh)), Knossos, [MM II].
 

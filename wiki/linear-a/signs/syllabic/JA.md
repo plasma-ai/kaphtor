@@ -10,7 +10,7 @@ sign_number: "AB57"
 status: "conventional"
 value: "ya"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-11T18:10:16Z
+updated: 2026-12-29T14:25:52Z
 ---
 
 # JA
@@ -55,7 +55,7 @@ updated: 2026-12-11T18:10:16Z
 | [[wiki/linear-a/words/A/A_TA_I_star301_WA_JA\|A-TA-I-\*301-WA-JA]] | ʾatainawaya | CONFIRMED |
 | [[wiki/linear-a/words/D/DI_JA_I\|DI-JA-I]] | Diʾyay | SPECULATIVE |
 | [[wiki/linear-a/words/D/DI_PA_JA\|DI-PA-JA]] | dipaya | CANDIDATE |
-| [[wiki/linear-a/words/D/DU_JA\|DU-JA]] | Ḏū-Ya | SPECULATIVE |
+| [[wiki/linear-a/words/D/DU_JA\|DU-JA]] | Ḏūya | SPECULATIVE |
 | [[wiki/linear-a/words/I/I_JA\|I-JA]] | ʾiya | CANDIDATE |
 | [[wiki/linear-a/words/I/I_JA_PA_ME\|I-JA-PA-ME]] | yabame | CANDIDATE |
 | [[wiki/linear-a/words/I/I_JA_TE\|I-JA-TE]] | ʾiyyate | CANDIDATE |
@@ -69,7 +69,7 @@ updated: 2026-12-11T18:10:16Z
 | [[wiki/linear-a/words/J/JA_DI_KI_TE_TE\|JA-DI-KI-TE-TE]] | yā Diqqitet | PROBABLE |
 | [[wiki/linear-a/words/J/JA_DI_KI_TU\|JA-DI-KI-TU]] | yā Diqqitu | PROBABLE |
 | [[wiki/linear-a/words/J/JA_DU_RA_TI\|JA-DU-RA-TI]] | Yadurati | CANDIDATE |
-| [[wiki/linear-a/words/J/JA_HA\|JA-HA]] | Yāh(a) | SPECULATIVE |
+| [[wiki/linear-a/words/J/JA_HA\|JA-HA]] | Iaḥ | SPECULATIVE |
 | [[wiki/linear-a/words/J/JA_I_NWA_RO\|JA-I-NWA-RO]] | yā ʾanwaru | SPECULATIVE |
 | [[wiki/linear-a/words/J/JA_JA_etc_broken_end\|JA-JA-&#91;…&#93;]] | ḥayyā | CANDIDATE |
 | [[wiki/linear-a/words/J/JA_KI_SI_KI_NU\|JA-KI-SI-KI-NU]] | yaksīkin | CANDIDATE |

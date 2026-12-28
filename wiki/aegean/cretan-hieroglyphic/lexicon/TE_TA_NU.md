@@ -12,7 +12,7 @@ reading: "Ditānu"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-25T17:57:00Z
-updated: 2026-12-25T17:57:00Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # TE-TA*-NU* (025-060-041)
@@ -29,7 +29,7 @@ updated: 2026-12-25T17:57:00Z
 |---|---|
 | Headword | TE-TA\*-NU\* |
 | CH sequence | `025-060-041` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_025\|CH_025]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_060\|CH_060]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_041\|CH_041]]) |
-| Sign-value basis | 025=te PROBABLE; 060=ta SPECULATIVE; 041=nu SPECULATIVE |
+| Sign-value basis | 025=te CANDIDATE; 060=ta SPECULATIVE; 041=nu SPECULATIVE |
 | Proposed reading | Ditānu |
 | Meaning | Ditānu (personal name) |
 | Root | d-t-n |

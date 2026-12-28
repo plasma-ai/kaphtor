@@ -1168,7 +1168,7 @@
     "id": "sign-22",
     "cretan_hieroglyphic": {
      "sign_number": "CH 052",
-     "pictographic_ancestor": "stemmed cup",
+     "pictographic_ancestor": "footed spouted pot",
      "font_codepoint_hex": null,
      "source": "CHIC, Brice 1991, Soldani 2013, Perna 2016 and Younger 2000–2020, in Ferrara, Montecchi & Valério 2022, Appendix 1; Davis 2026b, 343, Table 9.2"
     },
@@ -2046,7 +2046,7 @@
     "id": "sign-25",
     "cretan_hieroglyphic": {
      "sign_number": "CH 006",
-     "pictographic_ancestor": "toothed bar over forked legs",
+     "pictographic_ancestor": "crossed arms with open hands",
      "font_codepoint_hex": null,
      "source": "Evans 1921, CHIC (its Linear B form), Perna 2016 and Younger 2000–2020, in Ferrara, Montecchi & Valério 2022, Appendix 1; Salgarella 2020, 212 n. 104; Davis 2026b, 343, Table 9.2"
     },

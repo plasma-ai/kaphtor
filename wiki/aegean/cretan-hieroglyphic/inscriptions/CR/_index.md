@@ -2,7 +2,7 @@
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/CR
 desc: "Cretan Hieroglyphic inscriptions from Crete (unprovenanced or uncertain provenance)."
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-28T22:03:11Z
 ---
 
 # wiki/aegean/cretan-hieroglyphic/inscriptions/CR
@@ -91,7 +91,7 @@ updated: 2026-12-07T22:45:49Z
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_261|CHIC_261]]: Cretan Hieroglyphic inscription CHIC_261 (Prisme à 3 faces (S)), Crete (provenance uncertain), date unspecified.
 
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_262|CHIC_262]]: Cretan Hieroglyphic inscription CHIC_262 (Prisme à 3 faces (S)), Crete (provenance uncertain), MM III.
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_262|CHIC_262]]: Cretan Hieroglyphic inscription CHIC_262 (Prisme à 3 faces (S)), Crete (provenance uncertain), MM II.
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_263|CHIC_263]]: Cretan Hieroglyphic inscription CHIC_263 (Prisme à 3 faces (S)), Crete (provenance uncertain), date unspecified.
 

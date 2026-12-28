@@ -12,7 +12,7 @@ reading: "]ri*-ṣu*"
 attestations: 1
 status: "UNASSIGNED"
 created: 2026-12-10T16:50:26Z
-updated: 2026-12-10T16:50:26Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # ]RI*-ṢU* (023-032)
@@ -29,7 +29,7 @@ updated: 2026-12-10T16:50:26Z
 |---|---|
 | Headword | \]RI\*-ṢU\* |
 | CH sequence | `023-032` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_023\|CH_023]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_032\|CH_032]]) |
-| Sign-value basis | 023=ri SPECULATIVE; 032=ṣu SPECULATIVE |
+| Sign-value basis | 023=ri SPECULATIVE; 032=ṣu SPECULATIVE (alt: zu) |
 | Proposed reading | \]ri\*-ṣu\* |
 | Meaning | unassigned group broken at the left, counted 1 before a-du-re 1 on the Knossos bar CHIC_061 |
 | Tier / Confidence | Tier 0 (UNASSIGNED, score 0.0) |

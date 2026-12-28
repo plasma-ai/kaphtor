@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-a/words/P/PI_TA_JA
 title: "PI-TA-JA"
-desc: "Bittaya: personal name, 'daughter of Ya'. Lexicon, SPECULATIVE (tier 1)."
+desc: "Bittaya: personal name, 'Daughter', with the ending -ya. Lexicon, SPECULATIVE (tier 1)."
 tags: ["linear-a", "word", "tier-1", "hapax", "personal_name"]
 kind: "word"
 form: "PI-TA-JA"
@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "Bittaya"
 attestations: ["HT6a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-29T14:25:49Z
 ---
 
 # PI-TA-JA
@@ -32,7 +32,7 @@ updated: 2026-10-24T16:17:50Z
 | Field | Value |
 |---|---|
 | Reading | Bittaya |
-| Meaning | personal name, 'daughter of Ya' |
+| Meaning | personal name, 'Daughter', with the ending -ya |
 | Root | b-n-t |
 | Proto-Semitic | \*bint- (#K0016) |
 | Language layer | Semitic |
@@ -41,11 +41,11 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-HT 6a .2–3 PI-TA-JA 24, intact, in a fig list after DA-TA-RA · TE · NI 15 (GORILA I 13). Bitta-Ya, 'daughter of Ya': bitt- from \*bint- 'daughter' stands before the divine name, the geminate unwritten, and PI writes bi as it does in PI-TA-KA-SE bīt-kissē.
+HT 6a .2–3 PI-TA-JA 24, intact, in a fig list after DA-TA-RA · TE · NI 15 (GORILA I 13). Bittaya is a short name on bitt-, from \*bint- 'daughter', with -ya, the ordinary ending of short names, as in Ugarit's am-ma-ya, ʿAmmaya (DULAT 164). The geminate is unwritten, and PI writes bi as it does in PI-TA-KA-SE bīt-kissē.
 
-Women bear Bitta- names at Alalakh, Bi-it-ta-LUGAL, Bittamalki (Niedorf 2008, 486), and at Ugarit, ᶠDUMU.MUNUS-ra-ap-i, Bitta-rapʾi (RS 16.156:4; ORACC P503399), where Kinlaw reads the logogram bat- (1967, 34), and Amorite has bi-it-ta-at-ti 'you are my daughter' (Gelb 1980, no. 1237; Buck 2018, 326). Watson lists the bt names of Ugarit, DUMU.SAL-ra-ab-i among them and a second in syllabic script, DUMU.SAL Ṣí-id-qí (RS 16.261+), where the use of bt is 'very rare in Ugaritic personal names' (Watson 1993, 220). Hebrew Bityāh, Pharaoh's daughter (1 Chr 4:18), is the same name, Bittĕ-Yâ 'daughter of Yâ' and 'clearly Semitic', its derivation from Egyptian bj.tj.t 'queen' (HALOT 167) 'phonetically problematic' (Steiner 1998, 396).
+Women bear Bitta- names at Alalakh, Bi-it-ta-LUGAL, Bittamalki (Niedorf 2008, 486), and at Ugarit, ᶠDUMU.MUNUS-ra-ap-i, Bitta-rapʾi (RS 16.156:4; ORACC P503399), where Kinlaw reads the logogram bat- (1967, 34), and Amorite has bi-it-ta-at-ti 'you are my daughter' (Gelb 1980, no. 1237; Buck 2018, 326).
 
-Rivals: Pitaya, √p-t-ḥ 'open' with ḥ unwritten and the hypocoristic -ya, as Amorite PATIḤ-UM, PA-TE-ḪU-UM, and PATIḤ-AH, PA-TI-ḪA (Gelb 1980, nos. 5160–5161), and Hebrew Pəṯaḥyāh; the Egyptian personal name pt.jj (Ilin-Tomich 2025, s.v.); a name on bēt 'house', where Sanmartín files Ugarit's BI-tá-ya and Alalakh's bi-ti-ia (GlOS 1, 135). One document. See JA-HA and DU-JA.
+Rivals: Bitta-Ya, 'daughter of Ya', as Hebrew Bityāh, Pharaoh's daughter (1 Chr 4:18), which is Bittĕ-Yâ 'daughter of Yâ' and 'clearly Semitic', its derivation from Egyptian bj.tj.t 'queen' (HALOT 167) 'phonetically problematic' (Steiner 1998, 396); Pitaya, √p-t-ḥ 'open' with ḥ unwritten and the hypocoristic -ya, as Amorite PATIḤ-UM, PA-TE-ḪU-UM, and PATIḤ-AH, PA-TI-ḪA (Gelb 1980, nos. 5160–5161), and Hebrew Pəṯaḥyāh; the Egyptian personal name pt.jj (Ilin-Tomich 2025, s.v.); a name on bēt 'house', where Sanmartín files Ugarit's BI-tá-ya and Alalakh's bi-ti-ia (GlOS 1, 135). One document. See DU-JA.
 
 ### Cognates
 
@@ -59,7 +59,7 @@ Rivals: Pitaya, √p-t-ḥ 'open' with ḥ unwritten and the hypocoristic -ya, a
 
 ### Source
 
-di Mino; Steiner 1998; Niedorf 2008; ORACC; Kinlaw 1967; Gelb 1980; Buck 2018; HALOT; Ilin-Tomich 2025; GlOS
+di Mino; Steiner 1998; Niedorf 2008; ORACC; Kinlaw 1967; Gelb 1980; Buck 2018; DULAT; HALOT; Ilin-Tomich 2025; GlOS
 
 ## Attestations
 
@@ -71,7 +71,7 @@ di Mino; Steiner 1998; Niedorf 2008; ORACC; Kinlaw 1967; Gelb 1980; Buck 2018; H
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT6a\|HT6a]] | Bittaya | personal name, 'daughter of Ya', 24 | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT6a\|HT6a]] | Bittaya | personal name, 'Daughter', with the ending -ya, 24 | SPECULATIVE |
 
 ## Onomasticon
 
@@ -87,7 +87,7 @@ di Mino; Steiner 1998; Niedorf 2008; ORACC; Kinlaw 1967; Gelb 1980; Buck 2018; H
 
 ### Note
 
-A recipient in the HT 6a fig list, PI-TA-JA 24. Bitta-Ya 'daughter of Ya', as Alalakh Bittamalki and Ugarit Bitta-rapʾi, and Hebrew Bityāh, Bittĕ-Yâ (Steiner 1998, 396). Rivals: Pitaya, a hypocoristic in -ya on √p-t-ḥ 'open', as Amorite PATIḤ-UM; the Egyptian personal name ptjj.
+A recipient in the HT 6a fig list, PI-TA-JA 24. Bittaya, a short name on bitt- 'daughter' with the ending -ya, beside Alalakh Bittamalki and Ugarit Bitta-rapʾi. Rivals: Bitta-Ya 'daughter of Ya', as Hebrew Bityāh, Bittĕ-Yâ (Steiner 1998, 396); Pitaya, a hypocoristic in -ya on √p-t-ḥ 'open', as Amorite PATIḤ-UM; the Egyptian personal name ptjj.
 
 ### Co-occurring lexicon words
 

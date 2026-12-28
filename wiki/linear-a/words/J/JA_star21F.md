@@ -1,15 +1,15 @@
 ---
 name: wiki/linear-a/words/J/JA_star21F
 title: "JA-*21F"
-desc: "Yāh(a): Yāh, divine name; deity receiving offerings alongside Baʿal on HT28b. Onomasticon theonym; lexicon entry JA-HA."
+desc: "Iaḥ: Iah, the Egyptian moon god, receiving goods beside Baʿal on HT28b. Onomasticon theonym; lexicon entry JA-HA."
 tags: ["linear-a", "word"]
 kind: "word"
 form: "JA-*21F"
 datasets: ["onomasticon"]
 attestations: ["HT28a", "HT28b"]
-reading: "Yāh(a)"
+reading: "Iaḥ"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-29T14:25:50Z
 ---
 
 # JA-*21F
@@ -33,16 +33,16 @@ updated: 2026-10-24T16:17:50Z
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT28a\|HT28a]] | Yāh(a) | Yāh, divine name; grain+QE 5, OLE+U 2, OLE+KI ½, OLE+MI 1, OLE+TU ¹⁄₂₀ | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT28a\|HT28a]] | Iaḥ | Iah, the Egyptian moon god; grain+QE 5, OLE+U 2, OLE+KI ½, OLE+MI 1, OLE+TU ¹⁄₂₀ | SPECULATIVE |
 
 ## Onomasticon
 
 | Field | Value |
 |---|---|
-| Reading | Yāh(a) |
-| Meaning | Yāh, divine name; deity receiving offerings alongside Baʿal on HT28b |
+| Reading | Iaḥ |
+| Meaning | Iah, the Egyptian moon god, receiving goods beside Baʿal on HT28b |
 | Type | theonym (SPECULATIVE) |
-| Affiliation | semitic (SPECULATIVE) |
+| Affiliation | egyptian (SPECULATIVE) |
 | Evidence | lexicon_reading |
 | Entry | manual |
 | Occurrences | 2 in 2 documents |

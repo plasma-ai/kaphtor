@@ -47,75 +47,75 @@
     "font_map_entries": 148,
     "inscriptions": 397,
     "objects": 397,
-    "sign_values": 91,
+    "sign_values": 96,
     "signs": 129,
     "signs_with_gseries_pua": 129,
     "signs_with_corpus_stats": 129,
     "fmv2021_signs": 98,
     "inscribe_3d_model_links": 31,
     "linear_a_sound_values_tracked": 52,
-    "sign_values_active": 90,
+    "sign_values_active": 92,
     "egyptian_picture_bridges": 56,
     "syllabogram_comparative_words": 96,
     "syllabogram_words_pictured": 86,
     "syllabogram_words_abstract": 10,
-    "translations": 152,
-    "lexicon_entries": 290,
+    "translations": 284,
+    "lexicon_entries": 306,
     "regional_sign_matrix_rows": 105,
     "regional_sign_matrix_corpora": 10
   },
   "files": {
     "cretan_hieroglyphic_ch_la_correspondences.json": {
-      "bytes": 58666,
-      "sha256": "1bc66b69d6bf1de6d77e8dba9ba0925123a640bff62cf7db80abca7b369a1e54"
+      "bytes": 59050,
+      "sha256": "973f026d4cde9051eeaa6931356ed1dbedd5de08b14766564d0882a12ec8406b"
     },
     "cretan_hieroglyphic_chic_italics.json": {
       "bytes": 8536,
       "sha256": "550671a1176ea623232c6fadb0c0e4843090d32d310def2e45a01aa204717104"
     },
     "cretan_hieroglyphic_font_map.json": {
-      "bytes": 108869,
-      "sha256": "495005b8b8d2ded83badba4e0d27338597a18a355c8e935aeac4e7b97c3678a4"
+      "bytes": 109043,
+      "sha256": "66229b92943ad5442f41a6691432310879921141cce862a1a30d5d89cc1df248"
     },
     "cretan_hieroglyphic_inscriptions.json": {
-      "bytes": 591263,
-      "sha256": "8f15408016e003ef2e32e14f256919999f0398167edd1541b4deaa24fcfc43eb"
+      "bytes": 597242,
+      "sha256": "d13fdf09dda9c626839ce77a6075385a3ef90d0ff9fc5efd615d07c138664486"
     },
     "cretan_hieroglyphic_lexicon.json": {
-      "bytes": 614159,
-      "sha256": "795532452b13017af61b7f67a95e30616bc30bdf4041628e9171177f0972d413"
+      "bytes": 670313,
+      "sha256": "04a53429ff5dad9250f8d101242c92e3aff4b2e8d1d178908233ae9ad2f9569e"
     },
     "cretan_hieroglyphic_missing_sound_values.json": {
-      "bytes": 33431,
-      "sha256": "cb4b627948821bce760046c20b909d77986d7e2e35cfc9612f765310b2dfdd56"
+      "bytes": 33335,
+      "sha256": "22be2031a602adf9a0c650a0925b1a1dd705c7a9d6484c67f31903ba0157845e"
     },
     "cretan_hieroglyphic_objects.json": {
-      "bytes": 750715,
-      "sha256": "04a817426bc80bf0fb3dc4561558d872fc731fbf6226348b37617a56f9340a97"
+      "bytes": 750713,
+      "sha256": "94335282a0d3b39ddcaf33a23401afa090e77c4c4ba2a425ffef4d8fa0cd843f"
     },
     "cretan_hieroglyphic_sign_values.json": {
-      "bytes": 161252,
-      "sha256": "1584e35498296aa90f17631b570aa87de3d5405d96d651e62a4d0caf4b84d913"
+      "bytes": 203110,
+      "sha256": "6b16d97516e5e0ce062644728f9ef9b8f5e627c01ac45a89f396e982abeb1408"
     },
     "cretan_hieroglyphic_signs.json": {
-      "bytes": 368422,
-      "sha256": "0c8a5160f0c6dd1f05d77d2110b22c1e085a0f2572b59c8ba58e6097e36dba89"
+      "bytes": 368670,
+      "sha256": "3f2652f4abe15581402691feb771684cd91ab0fd6fbd07add34634b4f0b8206d"
     },
     "cretan_hieroglyphic_source_manifest.json": {
       "bytes": 31066,
       "sha256": "b97eaaac0b1b1f062a053fe66d5aafeb4a8a9c7bd1b38de27295997997e87cb8"
     },
     "cretan_hieroglyphic_translations.json": {
-      "bytes": 206581,
-      "sha256": "18040d8d86327fba9e6d652dc513ccddaf3b42c49c75672a75f31573418c0394"
+      "bytes": 336321,
+      "sha256": "f9a51eaf42e9f8e49d49f6bd804f51226ef11a6b246c94f3b6557177bcef77e9"
     },
     "cretan_regional_sign_matrix.json": {
-      "bytes": 167315,
-      "sha256": "173a9c7edf27139b51e79efbe4f9ad66c2a8fe3d0bdf44400e071681361a3ef7"
+      "bytes": 167207,
+      "sha256": "330dc9a4814900d92c5cdb71be4052e7a84cfdd260f9296dc96a794101edf428"
     },
     "cretan_syllabogram_semitic_egyptian_words.json": {
-      "bytes": 99469,
-      "sha256": "4e091298b50b7ad40709c0d9274133647f149d1ca796044230104c0bfa19c72c"
+      "bytes": 99407,
+      "sha256": "d1c9f7b17fc949ac7f9ed4668510607c05fbc3a4113a349cc83b9c77c1e667ee"
     },
     "fmv2021_signlist.json": {
       "bytes": 19548,
@@ -130,5 +130,5 @@
       "sha256": "11a75de993377b20636b90820dce72a199160ccb1671a252da0cc8694fdc7b8c"
     }
   },
-  "updated_at": "2026-12-26T04:15:03Z"
+  "updated_at": "2026-12-30T18:33:43Z"
 }

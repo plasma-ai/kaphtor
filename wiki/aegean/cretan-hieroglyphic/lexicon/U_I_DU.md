@@ -12,7 +12,7 @@ reading: "ṣaydu"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-10T16:50:26Z
-updated: 2026-12-16T17:26:10Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # ṢU*-I*-DU (032-009-056)
@@ -29,7 +29,7 @@ updated: 2026-12-16T17:26:10Z
 |---|---|
 | Headword | ṢU\*-I\*-DU |
 | CH sequence | `032-009-056` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_032\|CH_032]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_009\|CH_009]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_056\|CH_056]]) |
-| Sign-value basis | 032=ṣu SPECULATIVE; 009=i SPECULATIVE; 056=du CANDIDATE |
+| Sign-value basis | 032=ṣu SPECULATIVE (alt: zu); 009=i SPECULATIVE; 056=du CANDIDATE |
 | Proposed reading | ṣaydu |
 | Meaning | game |
 | Root | ṣ-y-d |

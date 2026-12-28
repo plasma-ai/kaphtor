@@ -9,7 +9,7 @@ site: "Crete (exact provenance unrecorded)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-16T17:26:12Z
+updated: 2026-12-30T15:25:41Z
 ---
 
 # CHIC_296—Four-sided prism #296
@@ -49,17 +49,17 @@ updated: 2026-12-16T17:26:12Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_028|CH_028]] (three-pronged plant / branch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_007|CH_007]] (bent arm), [[wiki/aegean/cretan-hieroglyphic/signs/CH_018|CH_018]] (canid or feline head with protruding tongue), [[wiki/aegean/cretan-hieroglyphic/signs/CH_053|CH_053]] (one-handled spouted jug), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_039|CH_039]] (tall vertical cross-hatched lattice / stacked-X panel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]] (twin peaks / mountain), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_028|CH_028]] (three-pronged plant / branch), [[wiki/aegean/cretan-hieroglyphic/signs/CH_007|CH_007]] (bent arm), [[wiki/aegean/cretan-hieroglyphic/signs/CH_018|CH_018]] (canid or feline head with protruding tongue), [[wiki/aegean/cretan-hieroglyphic/signs/CH_053|CH_053]] (one-handled spouted jug), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_039|CH_039]] (tall vertical cross-hatched lattice / stacked-X panel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (Petschaft stamp seal), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_034|CH_034]] (twin peaks / mountain), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar).
 
 ## Tiered reading / translation
 
 | Field | Value |
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
-| Focus sequence | beta: 053-038-039 &gt;&lt; \| gamma: 044-049 \| delta: 057-034-056 |
-| Words | U\*-MI\*-KA\*, SE\*-JA-DI, MU\*-TA\*, DA\*-SU-DU |
-| Gloss | u\*-mi\*-ka\* \| hunter (se\*-ja-di, ṣayyād) \| man (mu\*-ta\*, mutu) \| he of the field (da\*-su-du, ḏā-ŝadû) |
-| Notes | Face β is written &gt;&lt;, so di-ja-se\* is also possible. The prism has 044-049 and da\*-su-du (057-034-056) on two faces, and u\*-mi\*-ka\* on α. Man, hunter and he of the field together recall Esau, 'a man who knew the hunt, a man of the field' (ʾîš śādeh, Gen 25:27). |
+| Focus sequence | alpha: 028-007-018 &gt;&lt; \| beta: 053-038-039 &gt;&lt; \| gamma: 044-049 \| delta: 057-034-056 |
+| Words | KA\*-MI\*-U\*, SE\*-JA-DI, MU\*-TA\*, DA\*-SU-DU |
+| Gloss | captor (ka\*-mi\*-u\*, kāmiyu) \| hunter (se\*-ja-di, ṣayyād) \| man (mu\*-ta\*, mut) \| he of the field (da\*-su-du, ḏā-ŝadû) |
+| Notes | Face β is written &gt;&lt;, so di-ja-se\* is also possible. Face α is also written &gt;&lt;, and ka\*-mi\*-u\* follows the direction of β and γ, from the top down. Captor, hunter, man and he of the field together recall Esau, 'a man who knew the hunt, a man of the field' (ʾîš śādeh, Gen 25:27). |
 
 ## Lexicon entries attested
 
@@ -68,6 +68,7 @@ updated: 2026-12-16T17:26:12Z
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/DA_SU_DU\|DA\*-SU-DU]] | `057-034-056` | Tier 1 (SPECULATIVE) | he of the field (seal formula) |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/SE_JA_DI\|SE\*-JA-DI]] | `053-038-039` | Tier 1 (SPECULATIVE) | hunter |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/MU_TA\|MU\*-TA\*]] | `044-049` | Tier 1 (SPECULATIVE) | man, member |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/KA_MI_U\|KA\*-MI\*-U\*]] | `018-007-028` | Tier 1 (SPECULATIVE) | captor, one who ensnares |
 
 ## Source
 

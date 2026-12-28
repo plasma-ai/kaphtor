@@ -3,7 +3,7 @@ name: wiki/names/semitic/names
 title: "Semitic names"
 desc: "The Semitic names, one page each."
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-23T04:19:26Z
+updated: 2026-12-30T18:37:36Z
 ---
 
 # Semitic names
@@ -16,7 +16,7 @@ updated: 2026-12-23T04:19:26Z
 
 [[wiki/names/semitic/names/A_DA_RO|A_DA_RO]]: ʾAddar: Addar, 'Mighty' (personal name). Semitic, SPECULATIVE.
 
-[[wiki/names/semitic/names/A_DA_star21F_RI|A_DA_star21F_RI]]: ha-dāhari: the Charioteer (PN, √d-h-r 'dash, gallop'; *21F = ha). Semitic, CANDIDATE.
+[[wiki/names/semitic/names/A_DA_star21F_RI|A_DA_star21F_RI]]: ʾAdda-ḫāri: personal name on the storm god Adda. Semitic, SPECULATIVE.
 
 [[wiki/names/semitic/names/A_DE|A_DE]]: ʾAddē: Father (hypocoristic personal name, ʾAdday). Semitic, SPECULATIVE.
 
@@ -170,7 +170,7 @@ updated: 2026-12-23T04:19:26Z
 
 [[wiki/names/semitic/names/DU_DA_MA|DU_DA_MA]]: Dūdāma: Beloved (personal name, √d-w-d + -ma). Semitic, CANDIDATE.
 
-[[wiki/names/semitic/names/DU_JA|DU_JA]]: Ḏū-Ya: personal name, 'He of Ya'. Semitic, SPECULATIVE.
+[[wiki/names/semitic/names/DU_JA|DU_JA]]: Ḏūya: personal name, 'He of (a god)', the god left unnamed. Semitic, SPECULATIVE.
 
 [[wiki/names/semitic/names/DU_MA_I_NA|DU_MA_I_NA]]: ḏū-maʿīna: He of the Spring (personal name; ḏū 'he of' + maʿīn 'spring, flowing water'). Semitic, SPECULATIVE.
 
@@ -260,8 +260,6 @@ updated: 2026-12-23T04:19:26Z
 
 [[wiki/names/semitic/names/JA_WI|JA_WI]]: Yawī: personal name, '(he) gives life', the bare form of the Amorite Yawi-DN names. Semitic, CANDIDATE.
 
-[[wiki/names/semitic/names/JA_star21F|JA_star21F]]: Yāh(a): Yāh, divine name; deity receiving offerings alongside Baʿal on HT28b. Semitic, SPECULATIVE.
-
 [[wiki/names/semitic/names/JE_DI|JE_DI]]: yedī: gentilic 'the Idaean' (of Mount Ida). Semitic, CANDIDATE.
 
 [[wiki/names/semitic/names/JE_TA_NA|JE_TA_NA]]: Yatana: he gave (personal name). Semitic, PROBABLE.
@@ -270,7 +268,7 @@ updated: 2026-12-23T04:19:26Z
 
 [[wiki/names/semitic/names/KA_I_RO|KA_I_RO]]: kāʾil: Measurer (professional-title PN), of grain. Semitic, SPECULATIVE.
 
-[[wiki/names/semitic/names/KA_JU|KA_JU]]: kallû: messenger, courier (title). Semitic, SPECULATIVE.
+[[wiki/names/semitic/names/KA_JU|KA_JU]]: qallu: messenger, courier (title). Semitic, SPECULATIVE.
 
 [[wiki/names/semitic/names/KA_KU|KA_KU]]: Kakku: personal name, 'Weapon' (Amorite Kakku). Semitic, SPECULATIVE.
 
@@ -334,7 +332,7 @@ updated: 2026-12-23T04:19:26Z
 
 [[wiki/names/semitic/names/KU_MA_JU|KU_MA_JU]]: Qumalu: Qumalu 'Louse' (personal name). Semitic, SPECULATIVE.
 
-[[wiki/names/semitic/names/KU_NI_TE|KU_NI_TE]]: kuhnēt: priestess (fem. singular). Semitic, SPECULATIVE.
+[[wiki/names/semitic/names/KU_NI_TE|KU_NI_TE]]: Kunnīt: personal name, 'Honored'. Semitic, SPECULATIVE.
 
 [[wiki/names/semitic/names/KU_PA3_NA_TU|KU_PA3_NA_TU]]: Kubānatu: devotee(s) of Kubaba (Kubaba + -ān- + feminine -atu), a counted personnel group. Semitic, CANDIDATE.
 
@@ -426,7 +424,7 @@ updated: 2026-12-23T04:19:26Z
 
 [[wiki/names/semitic/names/PI_SA|PI_SA]]: Pīsa: personal name, '(a bird)', Akk. būṣu. Semitic, SPECULATIVE.
 
-[[wiki/names/semitic/names/PI_TA_JA|PI_TA_JA]]: Bittaya: personal name, 'daughter of Ya'. Semitic, SPECULATIVE.
+[[wiki/names/semitic/names/PI_TA_JA|PI_TA_JA]]: Bittaya: personal name, 'Daughter', with the ending -ya. Semitic, SPECULATIVE.
 
 [[wiki/names/semitic/names/PI_TA_KA_SE|PI_TA_KA_SE]]: Bīt-kissē: House of the Throne, the crown estate (institution heading). Semitic, SPECULATIVE.
 

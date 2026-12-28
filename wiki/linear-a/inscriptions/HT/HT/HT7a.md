@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "incomplete"
 words: ["DA-RE", "DU-JA", "I-RU-JA", "QE-TI", "TA-NA-TI", "TE-TU", "VIR+[?]"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-29T14:25:40Z
 ---
 
 # HT7a
@@ -63,14 +63,14 @@ Unicode (Linear A block):
 
 **SPECULATIVE**, incomplete (status: incomplete).
 
-> List of men: ʾIlūya 3; Ḏū-Ya 4; Tanāti 1; the estate (DA-RE) 1; Tetu 1.
+> List of men: ʾIlūya 3; Ḏūya 4; Tanāti 1; the estate (DA-RE) 1; Tetu 1.
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
 | [[wiki/linear-a/words/Q/QE_TI\|QE-TI]] | qāti | list of (heading) | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/V/VIR_plus_q_broken_end\|VIR+&#91;?&#93;]] |  | men (VIR, the ligatured sign lost) | CONFIRMED | PROBABLE (lexicon) |
 | [[wiki/linear-a/words/I/I_RU_JA\|I-RU-JA]] | ʾIlūya | personal name, 'My god', 3 | SPECULATIVE | SPECULATIVE (lexicon) |
-| [[wiki/linear-a/words/D/DU_JA\|DU-JA]] | Ḏū-Ya | personal name, 'He of Ya', 4 | SPECULATIVE | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/D/DU_JA\|DU-JA]] | Ḏūya | personal name, 'He of (a god)', 4 | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/T/TA_NA_TI\|TA-NA-TI]] | Tanāti | Tanit variant (theonym or personal name), 1 | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/D/DA_RE\|DA-RE]] | dār | estate, household,1 | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/T/TE_TU\|TE-TU]] | Tetu | personal name, 1; Ugaritic tt | SPECULATIVE | SPECULATIVE (lexicon) |

@@ -9,7 +9,7 @@ site: "Crete (provenance uncertain)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-28T22:03:11Z
 ---
 
 # CHIC_224—Three-sided prism #224
@@ -47,6 +47,16 @@ updated: 2026-12-07T22:45:49Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | α: \]042-038 &gt;&lt; |
+| Words | A-JA |
+| Gloss | \] the Living One (a-ja, ḥayyā), title of the Goddess |
+| Notes | Three-sided prism with script on one face. The stone is broken before the axe 042, so a-ja may be the end of a longer word, and its direction is open. On the Malia pastille CHIC_154 the same two signs stand whole and alone. |
 
 ## Lexicon entries attested
 

@@ -9,7 +9,7 @@ site: "Lasithi"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-30T15:25:41Z
 ---
 
 # CHIC_270—Three-sided prism #270
@@ -48,13 +48,24 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (leg (curved stroke in Douros)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_070|CH_070]] (knobbed cross), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (Petschaft stamp seal), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (leg (curved stroke in Douros)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | alpha: 070-038 &gt;&lt; \| beta: 044-049 \| gamma: 038-031-010-061 &gt;&lt; |
+| Words | NA\*-JA, MU\*-TA\*, JA-RE-WI\*-TA₂\* |
+| Gloss | Naya (na\*-ja, a personal name) \| man (mu\*-ta\*, mut) \| O Levitess, O priestess (ja-re-wi\*-ta₂\*, yā lewīt) |
+| Notes | Rock-crystal three-sided prism from Lasithi, one legend on each face, α and γ with the direction open. Its authenticity is doubted (CHIC 1996, 261): Godart holds it false, Olivier finds real problems in the forms of the signs, and Pini thinks it may be a beginner's work. The faces may be a name with two titles, or separate persons. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_RE_WI_TA\|JA-RE-WI\*-TA₂\*]] | `038-031-010-061` | Tier 1 (SPECULATIVE) | O Levitess, O priestess (vocative) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/NA_JA\|NA\*-JA]] | `070-038` | Tier 1 (SPECULATIVE) | Naya (personal name) |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/MU_TA\|MU\*-TA\*]] | `044-049` | Tier 1 (SPECULATIVE) | man, member |
 
 ## Apparatus

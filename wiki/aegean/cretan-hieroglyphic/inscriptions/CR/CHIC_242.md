@@ -9,7 +9,7 @@ site: "Crete (exact provenance unrecorded)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-19T00:36:20Z
+updated: 2026-12-28T22:03:11Z
 ---
 
 # CHIC_242—Seal #242
@@ -49,11 +49,22 @@ updated: 2026-12-19T00:36:20Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar), [[wiki/aegean/cretan-hieroglyphic/signs/CH_059|CH_059]] (crooked staff / hook), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_010|CH_010]] (leg (curved stroke in Douros)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_031|CH_031]] (knobbed three-pronged stem (Ψ)).
 
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | beta: 038-010-031 / alpha: 056-059 &gt;&lt; |
+| Words | JA-WI\*-RE, RE-DU-KA\* |
+| Gloss | Yawī-ʾil (ja-wi\*-re), your follower (re-du-ka\*, rēdûka) |
+| Notes | The two words stand on separate faces, and the name is put first after the order of cuneiform seals. On face α the first sign, read as 031, is a three-pronged figure on a beaded bar that CHIC does not number; a curled figure with three stalks after the crook is left unread. |
+
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_WI_RE\|JA-WI\*-RE]] | `038-010-031` | Tier 1 (SPECULATIVE) | El gives life (seal formula, personal name) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/RE_DU_KA\|RE-DU-KA\*]] | `031-056-059` | Tier 1 (SPECULATIVE) | your follower, your soldier (seal legend) |
 
 ## Source
 

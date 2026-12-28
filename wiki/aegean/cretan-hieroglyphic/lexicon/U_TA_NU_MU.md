@@ -12,7 +12,7 @@ reading: "ʿŪtānum"
 attestations: 2
 status: "SPECULATIVE"
 created: 2026-12-23T04:19:26Z
-updated: 2026-12-23T04:19:26Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # U*-TA*-NU*-MU* (028-049-041-003)
@@ -58,6 +58,6 @@ updated: 2026-12-23T04:19:26Z
 
 ## Notes
 
-Two Knossos four-sided clay bars: face α of CHIC_053, between the opening cross and a dividing line (HM 1296; CHIC 1996, 105), and face a of CHIC_060, after the cross and broken after 003 (HM 1295; CHIC 1996, 113).  ʿŪtānum, a man's name in -ān, with the mimation -m written by MU, its vowel copied from NU. Aramaic has the same name, ʿwtn, beside ʿwtw and ʿwtʾlhy (Benz 1972, 385). The base is that of Hebrew ʿÛtay, whose derivation is uncertain, either ʿwt, the Aramaic form of ʿwš 'to help', or Arabic ʿtw 'to be proud, surpass' (HALOT 804). The first has an older ṯ, as in South Arabian ġwṯ (Benz 1972, 385); the second has t from the start, as ta spells it.  Amorite ḫu-ta-nu-um has the same shape. Gelb takes its ḫ as a root consonant, ḪUʾT-AN-UM, with no meaning given (1980, no. 2335), and on that analysis it is another name. Amorite names also spell ʿ with ḫ or leave it out, even for one man (Streck 2000, § 2.171), which would make the two one.
+Two Knossos four-sided clay bars: face α of CHIC_053, between the opening cross and a dividing line (HM 1296; CHIC 1996, 105), and face a of CHIC_060, after the cross and broken after 003 (HM 1295; CHIC 1996, 113).  ʿŪtānum, a man's name in -ān, with the mimation -m written by MU, its vowel copied from NU. Aramaic has the same name, ʿwtn, beside ʿwtw and ʿwtʾlhy (Benz 1972, 385). The base is that of Hebrew ʿÛtay, whose derivation is uncertain, either ʿwt, the Aramaic form of ʿwš 'to help', or Arabic ʿtw 'to be proud, surpass' (HALOT 804). The first has an older ṯ, as in South Arabian ġwṯ (Benz 1972, 385); the second has t from the start, as ta spells it.  Amorite ḫu-ta-nu-um has the same shape. Gelb takes its ḫ as a root consonant, ḪUʾT-AN-UM, with no meaning given (1980, no. 2335), and on that analysis it is another name. Scribes also wrote the ʿ of Amorite names with ḫ or left it out, even for one man (Streck 2000, § 2.171), which would make the two one.
 
 <!-- END kaphtor:record -->

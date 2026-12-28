@@ -9,7 +9,7 @@ site: "Kritsa"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-30T15:25:41Z
 ---
 
 # CHIC_246—Three-sided prism #246
@@ -47,7 +47,7 @@ updated: 2026-12-13T14:34:21Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_006|CH_006]] (toothed bar over forked legs), [[wiki/aegean/cretan-hieroglyphic/signs/CH_041|CH_041]] (fringed rectangular frame with diagonal (textile/banner)).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (Petschaft stamp seal), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_006|CH_006]] (crossed arms with open hands), [[wiki/aegean/cretan-hieroglyphic/signs/CH_041|CH_041]] (fringed rectangular frame with diagonal (textile/banner)).
 
 ## Tiered reading / translation
 
@@ -56,7 +56,7 @@ updated: 2026-12-13T14:34:21Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: 044-005 \| beta: 006-041 &gt;&lt; |
 | Words | MU\*-Ṯ, QA\*-NU\* |
-| Gloss | boy (mu\*-ṯ, muṯu) \| reed (qa\*-nu\*, qanu) |
+| Gloss | boy (mu\*-ṯ, muṯ) \| reed (qa\*-nu\*, qanu) |
 | Notes | Three-sided prism of blackish-brown steatite from Kritsa (AM AE.1771; CHIC 1996, 255). The Lakonia prism CHIC_268 has qa\*-na\* beside the same 044-005. Read the other way, β gives nu\*-qa\*. |
 
 ## Lexicon entries attested

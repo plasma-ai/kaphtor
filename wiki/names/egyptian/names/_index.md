@@ -3,7 +3,7 @@ name: wiki/names/egyptian/names
 title: "Egyptian names"
 desc: "The Egyptian names, one page each."
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-20T14:16:50Z
+updated: 2026-12-29T14:25:48Z
 ---
 
 # Egyptian names
@@ -17,6 +17,8 @@ updated: 2026-11-20T14:16:50Z
 [[wiki/names/egyptian/names/I_KU_TA|I_KU_TA]]: Ḥikuptaḥ: place name: Memphis, the seat of Kothar (Ug. Ḥkpt), a recipient of cyperus. Egyptian, SPECULATIVE.
 
 [[wiki/names/egyptian/names/JA_MI_DA_RE|JA_MI_DA_RE]]: Yamidare: He-from-the-hand-of-Re (Egyptian theophoric). Egyptian, SPECULATIVE.
+
+[[wiki/names/egyptian/names/JA_star21F|JA_star21F]]: Iaḥ: Iah, the Egyptian moon god, receiving goods beside Baʿal on HT28b. Egyptian, SPECULATIVE.
 
 [[wiki/names/egyptian/names/O_SU_QA_RE|O_SU_QA_RE]]: ʾō Sōkar: O Sokar (Egyptian Skr 𓊃𓎡𓂋𓅆). Egyptian, CANDIDATE.
 

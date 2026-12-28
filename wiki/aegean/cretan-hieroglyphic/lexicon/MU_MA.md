@@ -12,7 +12,7 @@ reading: "mumma"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-26T04:17:13Z
-updated: 2026-12-26T04:17:13Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # MU*-MA (044-054)
@@ -29,7 +29,7 @@ updated: 2026-12-26T04:17:13Z
 |---|---|
 | Headword | MU\*-MA |
 | CH sequence | `044-054` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_044\|CH_044]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_054\|CH_054]]) |
-| Sign-value basis | 044=mu SPECULATIVE; 054=ma CANDIDATE |
+| Sign-value basis | 044=mu SPECULATIVE (alt: me); 054=ma CANDIDATE |
 | Proposed reading | mumma |
 | Meaning | craftsman, creator (seal legend) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.2) |

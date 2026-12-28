@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-10T16:50:26Z
+updated: 2026-12-30T15:25:41Z
 ---
 
 # CHIC_018—Crescent-shaped nodule #018
@@ -49,7 +49,7 @@ updated: 2026-12-10T16:50:26Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_009|CH_009]] (mitten), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt), [[wiki/aegean/cretan-hieroglyphic/signs/CH_020|CH_020]] (bee), [[wiki/aegean/cretan-hieroglyphic/signs/CH_047|CH_047]] (ring / circular loop with handle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_009|CH_009]] (mitten), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt), [[wiki/aegean/cretan-hieroglyphic/signs/CH_020|CH_020]] (bee), [[wiki/aegean/cretan-hieroglyphic/signs/CH_047|CH_047]] (ring / circular loop with handle), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (Petschaft stamp seal), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)).
 
 ## Tiered reading / translation
 
@@ -58,7 +58,7 @@ updated: 2026-12-10T16:50:26Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | alpha: sigillum_H (#158 X 044-005 & #140 044-005) \| beta: X 009-056-061 \| gamma: X 020-047 X 044-005 |
 | Words | I\*-DU-TA₂\*, PI\*-KA, MU\*-Ṯ |
-| Gloss | α: two seal impressions, boy (mu\*-ṯ, muṯu) \| β: Yidu-t (i\*-du-ta₂\*) \| γ: was provided (pi\*-ka, pīqa) · boy (mu\*-ṯ, muṯu) |
+| Gloss | α: two seal impressions, boy (mu\*-ṯ, muṯ) \| β: Yidu-t (i\*-du-ta₂\*) \| γ: was provided (pi\*-ka, pīqa) · boy (mu\*-ṯ, muṯ) |
 | Notes | Knossos crescent (CHIC 1996, 77), sealed by CHIC_158 and CHIC_140: "le groupe 044-005 se trouve sur les deux empreintes et en γ". |
 
 ## Lexicon entries attested

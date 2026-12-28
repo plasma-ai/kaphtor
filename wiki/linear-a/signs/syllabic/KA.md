@@ -10,7 +10,7 @@ sign_number: "AB77"
 status: "conventional"
 value: "ka"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-30T14:52:38Z
 ---
 
 # KA
@@ -86,7 +86,7 @@ No CH ancestor—Linear A innovation, possibly from MM seal whirl motif (Ferrara
 | [[wiki/linear-a/words/K/KA_DI\|KA-DI]] | kadd | PROBABLE |
 | [[wiki/linear-a/words/K/KA_DU_MA_NE\|KA-DU-MA-NE]] | Qadmān | CONFIRMED |
 | [[wiki/linear-a/words/K/KA_I_RO\|KA-I-RO]] | kāʾil | SPECULATIVE |
-| [[wiki/linear-a/words/K/KA_JU\|KA-JU]] | kallû | SPECULATIVE |
+| [[wiki/linear-a/words/K/KA_JU\|KA-JU]] | qallu | SPECULATIVE |
 | [[wiki/linear-a/words/K/KA_KI\|KA-KI]] | Kakki | SPECULATIVE |
 | [[wiki/linear-a/words/K/KA_KU\|KA-KU]] | Kakku | SPECULATIVE |
 | [[wiki/linear-a/words/K/KA_KU_NE_TE\|KA-KU-NE-TE]] | Kakku-ʿAnēt | SPECULATIVE |

@@ -12,7 +12,7 @@ reading: "]su-wi*["
 attestations: 1
 status: "UNASSIGNED"
 created: 2026-12-23T04:19:26Z
-updated: 2026-12-25T17:57:00Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # SU-WI*[ (034-010)
@@ -29,7 +29,7 @@ updated: 2026-12-25T17:57:00Z
 |---|---|
 | Headword | SU-WI\*\[ |
 | CH sequence | `034-010` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_034\|CH_034]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_010\|CH_010]]) |
-| Sign-value basis | 034=su CANDIDATE; 010=wi SPECULATIVE |
+| Sign-value basis | 034=su CANDIDATE; 010=wi SPECULATIVE (alt: ro) |
 | Proposed reading | \]su-wi\*\[ |
 | Meaning | unassigned group on a worn Palaikastro prism, broken on both sides |
 | Tier / Confidence | Tier 0 (UNASSIGNED, score 0.0) |

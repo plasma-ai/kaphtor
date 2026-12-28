@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-28T22:03:11Z
 ---
 
 # CHIC_011—Nodule #011
@@ -58,7 +58,7 @@ updated: 2026-12-07T22:45:49Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | γ: 049-049 ⟦028⟧\[ |
 | Words | TA\*-TA\* |
-| Gloss | α: seals, male (du-ka-re, dakar) and boy (\]mu\*-ṯ, muṯu) \| γ: Tatta (ta\*-ta\*, PN) \[ |
+| Gloss | α: seals, male (du-ka-re, dakar) and boy (\]mu\*-ṯ, muṯ) \| γ: Tatta (ta\*-ta\*, PN) \[ |
 | Notes | The nodule is broken at one end. The erased sign on γ, a doubtful 028, is no part of the finished text. |
 
 ## Lexicon entries attested

@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-16T17:26:12Z
+updated: 2026-12-30T15:25:41Z
 ---
 
 # CHIC_063—Four-sided bar #063
@@ -52,7 +52,7 @@ updated: 2026-12-16T17:26:12Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_006|CH_006]] (toothed bar over forked legs), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (lyre?), [[wiki/aegean/cretan-hieroglyphic/signs/CH_041|CH_041]] (fringed rectangular frame with diagonal (textile/banner)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_053|CH_053]] (one-handled spouted jug), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_006|CH_006]] (crossed arms with open hands), [[wiki/aegean/cretan-hieroglyphic/signs/CH_057|CH_057]] (plow / crooked implement), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (lyre?), [[wiki/aegean/cretan-hieroglyphic/signs/CH_041|CH_041]] (fringed rectangular frame with diagonal (textile/banner)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (Petschaft stamp seal), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms), [[wiki/aegean/cretan-hieroglyphic/signs/CH_053|CH_053]] (one-handled spouted jug), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt).
 
 ## Tiered reading / translation
 
@@ -61,7 +61,7 @@ updated: 2026-12-16T17:26:12Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | a1: \]006-057-092 \| 105\[ &gt;&lt; \| a2: \]041-006 3 \| 044-049\[ \| b1: \]057-053 20\[ \]\|\[ \]049-061 20\[ &gt;&lt; \| d2: \]053-006\[ &gt;&lt; |
 | Words | \]QA\*-DA\*-RU\* 105\[, \]NU\*-QA\* 3, MU\*-TA\*\[, \]DA\*-SE\* 20\[, \]TA\*-TA₂\* 20\[, \]SE\*-QA\*\[ |
-| Gloss | \]pots (qa\*-da\*-ru\*, qadr-) 105\[ ‖ \]nu\*-qa\* 3 · men (mu\*-ta\*\[, mutu) ‖ \]da\*-se\* 20\[ · \]ta\*-ta₂\* 20\[ ‖ \]se\*-qa\*\[ |
+| Gloss | \]pots (qa\*-da\*-ru\*, qadr-) 105\[ ‖ \]nu\*-qa\* 3 · men (mu\*-ta\*\[, mut) ‖ \]da\*-se\* 20\[ · \]ta\*-ta₂\* 20\[ ‖ \]se\*-qa\*\[ |
 | Notes | Knossos four-sided clay bar (HM 1302; CHIC 1996, 117), broken at both ends. The CHIC editors reject Bennett's join with CHIC_062 and note serious doubts about the direction of a1 and b1, and a trace before \]006-057-092. The pots are counted as su-pu\* and ka-pu\*-ta₂\* are counted on the bars CHIC_058 and CHIC_112. 006 = qa is still to be tested against the groups with 062 and 033. CHIC prints the 057 of \]da\*-se\* in italics, as doubtful. |
 
 ## Lexicon entries attested

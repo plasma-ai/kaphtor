@@ -9,7 +9,7 @@ site: "Kordakia"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-10T16:50:26Z
+updated: 2026-12-30T15:25:41Z
 ---
 
 # CHIC_266—Three-sided prism #266
@@ -48,7 +48,17 @@ updated: 2026-12-10T16:50:26Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_025|CH_025]] (single upright leafy branch / stalk), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (Petschaft stamp seal), [[wiki/aegean/cretan-hieroglyphic/signs/CH_005|CH_005]] (lashed almond eye with concentric iris & pupil (simplified spined oval on clay)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_025|CH_025]] (single upright leafy branch / stalk), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | a: 044-005 \| b: 044-025-049 &gt;&lt; \| c: 044-049 |
+| Words | MU\*-Ṯ, MU\*-TE-TA\*, MU\*-TA\* |
+| Gloss | Boy (mu\*-ṯ, muṯ) \| wise woman (mu\*-te-ta\*, mūdēta) \| man (mu\*-ta\*, mut) |
+| Notes | One legend on each face, all beginning with 044 beside a curl that CHIC leaves out. The faces may be separate titles or persons. |
 
 ## Lexicon entries attested
 
@@ -56,6 +66,7 @@ updated: 2026-12-10T16:50:26Z
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/MU_TA\|MU\*-TA\*]] | `044-049` | Tier 1 (SPECULATIVE) | man, member |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/MU\|MU\*-Ṯ]] | `044-005` | Tier 1 (SPECULATIVE) | boy, infant (seal formula) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/MU_TE_TA\|MU\*-TE-TA\*]] | `044-025-049` | Tier 1 (SPECULATIVE) | wise woman, skilled one (seal legend) |
 
 ## Source
 

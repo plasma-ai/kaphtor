@@ -9,7 +9,7 @@ site: "Crete (exact provenance unrecorded)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-29T14:25:44Z
 ---
 
 # CHIC_205—Flattened cylinder #205
@@ -47,7 +47,17 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_095|CH_095]] (hooked curl), [[wiki/aegean/cretan-hieroglyphic/signs/CH_052|CH_052]] (stemmed cup).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_095|CH_095]] (hooked curl), [[wiki/aegean/cretan-hieroglyphic/signs/CH_052|CH_052]] (footed spouted pot).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 3 (PROBABLE) |
+| Focus sequence | α1: X 042-019 \| α2: 019-095-052 |
+| Words | A-SA-SA-RA-NE |
+| Gloss | Yasharan, 'the upright one' (a-sa \| sa-ra-ne, Yaššarān) |
+| Notes | The Archanes formula in two registers of one face, divided by a line. CHIC prints 095 in italics, as doubtful, and notes an X after 052. |
 
 ## Lexicon entries attested
 

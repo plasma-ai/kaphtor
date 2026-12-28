@@ -5,7 +5,7 @@ desc: "Headline counts of the Linear A record, computed from the data files."
 tags: ["linear-a", "ledger"]
 kind: "ledger"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T05:01:03Z
+updated: 2026-12-29T14:26:01Z
 ---
 
 # Counts
@@ -68,8 +68,8 @@ GORILA 1,427 and RILA-S1 107 documents are published to the end of 2023 (1,534 i
 |---|---|---|
 | CONFIRMED | 4 | 19 |
 | PROBABLE | 3 | 80 |
-| CANDIDATE | 2 | 283 |
-| SPECULATIVE | 1 | 422 |
+| CANDIDATE | 2 | 282 |
+| SPECULATIVE | 1 | 423 |
 
 ## Signs by status
 
@@ -83,8 +83,8 @@ GORILA 1,427 and RILA-S1 107 documents are published to the end of 2023 (1,534 i
 
 | Type | Entries |
 |---|---|
-| personal name | 265 |
-| title | 52 |
+| personal name | 266 |
+| title | 51 |
 | theonym | 36 |
 | toponym | 29 |
 | gentilic | 12 |
@@ -94,9 +94,9 @@ GORILA 1,427 and RILA-S1 107 documents are published to the end of 2023 (1,534 i
 
 | Layer | Entries | Share |
 |---|---|---|
-| Semitic | 325 | 81.7% |
+| Semitic | 324 | 81.4% |
 | Hurrian | 38 | 9.5% |
-| Egyptian | 11 | 2.8% |
+| Egyptian | 12 | 3.0% |
 | Unread | 11 | 2.8% |
 | Aegean | 9 | 2.3% |
 | Indo-European | 2 | 0.5% |

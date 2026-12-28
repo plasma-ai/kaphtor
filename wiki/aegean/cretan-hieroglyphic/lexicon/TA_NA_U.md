@@ -12,7 +12,7 @@ reading: "]ta₂*-na*-ṣu*["
 attestations: 1
 status: "UNASSIGNED"
 created: 2026-12-23T21:48:15Z
-updated: 2026-12-23T21:48:15Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # ]TA₂*-NA*-ṢU*[ (061-080-032)
@@ -29,7 +29,7 @@ updated: 2026-12-23T21:48:15Z
 |---|---|
 | Headword | \]TA₂\*-NA\*-ṢU\*\[ |
 | CH sequence | `061-080-032` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_061\|CH_061]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_080\|CH_080]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_032\|CH_032]]) |
-| Sign-value basis | 061=ta₂ SPECULATIVE; 080=na SPECULATIVE; 032=ṣu SPECULATIVE |
+| Sign-value basis | 061=ta₂ SPECULATIVE; 080=na SPECULATIVE; 032=ṣu SPECULATIVE (alt: zu) |
 | Proposed reading | \]ta₂\*-na\*-ṣu\*\[ |
 | Meaning | unassigned group broken at both ends on face a of the Malia two-faced clay lame CHIC_092 |
 | Tier / Confidence | Tier 0 (UNASSIGNED, score 0.0) |

@@ -9,7 +9,7 @@ site: "Malia (Quartier Mu)"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-21T15:12:00Z
+updated: 2026-12-28T22:03:11Z
 ---
 
 # CHIC_085—Two-faced lame #085
@@ -49,11 +49,21 @@ updated: 2026-12-21T15:12:00Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_068|CH_068]] (two parallel branches), [[wiki/aegean/cretan-hieroglyphic/signs/CH_061|CH_061]] (zigzag / lightning bolt).
 
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | a: 068-061 \| b: vacat |
+| Words | I\*-TA₂\* |
+| Gloss | Ittay (i\*-ta₂\*, ʾIttā, a personal name) |
+| Notes | The name is the whole text of this pierced clay blade. |
+
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/I_TA\|I\*-TA₂\*]] | `068-061` | Tier 1 (SPECULATIVE) | sign, mark |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/I_TA\|I\*-TA₂\*]] | `068-061` | Tier 1 (SPECULATIVE) | Ittay (personal name) |
 
 ## External viewers and seal records
 

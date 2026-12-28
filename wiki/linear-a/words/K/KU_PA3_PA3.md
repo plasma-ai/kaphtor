@@ -12,7 +12,7 @@ confidence_score: 0.7
 reading: "Kubaba"
 attestations: ["HT88"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-30T14:52:38Z
 ---
 
 # KU-PA₃-PA₃
@@ -40,7 +40,7 @@ updated: 2026-12-13T14:34:21Z
 
 ### Note
 
-HT 88 lists twenty men under A-DU, then RE-ZA 6 and NI · KI-KI-NA 7. KI-RO · opens six entries of one unit each, totalled KU-RO 6: KU-PA₃-PA₃ first, then KA-JU, KU-PA₃-NU, PA-JA-RE, SA-MA-RO and DA-TA-RE (GORILA I 138–139). Its three signs are whole and undotted, and SigLA reads KU-AB56-AB56. The other entries are personal names and the title kallû 'messenger', so KU-PA₃-PA₃ stands for the goddess's household or for a woman who bears her name, as a queen of Ugarit did; KU-PA₃-NU Kubānu, 'devotee of Kubaba', follows KA-JU.
+HT 88 lists twenty men under A-DU, then RE-ZA 6 and NI · KI-KI-NA 7. KI-RO · opens six entries of one unit each, totalled KU-RO 6: KU-PA₃-PA₃ first, then KA-JU, KU-PA₃-NU, PA-JA-RE, SA-MA-RO and DA-TA-RE (GORILA I 138–139). Its three signs are whole and undotted, and SigLA reads KU-AB56-AB56. The other entries are personal names and the title qallu 'messenger', so KU-PA₃-PA₃ stands for the goddess's household or for a woman who bears her name, as a queen of Ugarit did; KU-PA₃-NU Kubānu, 'devotee of Kubaba', follows KA-JU.
 
 Kubaba sign for sign, PA₃ at b as in A-PA₃ ʾab 'father' and PA₃-NI-NA banīna. At its alternate value p the word is Ku-pa-pa, the usual spelling of the Hittite texts (van Gessel 1998, 264–266), and F. G. Gordon reports Albright's observation that in the Anatolian languages the voiced and voiceless stops interchange regularly, so that the name may be pronounced Kubaba or Kupapa (1932, 67): the reading stands under either value. KU-PA₃-NU Kubānu, in seven documents, and KU-PA₃-NA-TU Kubānatu (HT 47a, HT 119) share its base.
 

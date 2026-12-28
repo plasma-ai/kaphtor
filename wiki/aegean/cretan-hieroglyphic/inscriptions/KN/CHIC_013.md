@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-12T16:14:37Z
+updated: 2026-12-30T15:25:41Z
 ---
 
 # CHIC_013—Nodule #013
@@ -49,7 +49,17 @@ updated: 2026-12-12T16:14:37Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_062|CH_062]] (headed pin / vertical stylus), [[wiki/aegean/cretan-hieroglyphic/signs/CH_011|CH_011]] (frontal horned head), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (trowel).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_062|CH_062]] (headed pin / vertical stylus), [[wiki/aegean/cretan-hieroglyphic/signs/CH_011|CH_011]] (frontal horned head), [[wiki/aegean/cretan-hieroglyphic/signs/CH_056|CH_056]] (flared-neck flask / cylindrical jar), [[wiki/aegean/cretan-hieroglyphic/signs/CH_044|CH_044]] (Petschaft stamp seal).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | γ: X •-062-011-056 \| X 044-•\[ |
+| Words | SI\*-DU |
+| Gloss | \[illegible\]-je\* · provisions (si\*-du, ṣīdu) ‖ mu\*-\[ |
+| Notes | Face α is stamped with two seals, CHIC_167, Tannan (ta\*-na\*-na\*), and CHIC_124, 'measure' (mi\*-te\*-te\*); β and δ are blank. The first sign of γ is too damaged to identify, and CHIC writes the four signs as one group. The first two may be the end of a name in -je\*, the one who gives or receives the provisions. The second group is broken after mu\*. |
 
 ## Lexicon entries attested
 

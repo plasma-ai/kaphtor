@@ -70,7 +70,7 @@ Unicode (Linear A block):
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
-| [[wiki/linear-a/words/star/star21F_star118\|\*21F-\*118]] | ḥiṭṭa | wheat; rivals ḫaṭṭu 'sceptre', ḥaṯ 'unleavened bread' | CANDIDATE | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/star/star21F_star118\|\*21F-\*118]] | ḥiṭṭa | wheat; rival ḥaṯ 'unleavened bread' | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/V/VIN_SU\|VIN-SU]] |  | wine (logogram) + SU |  |  |
 | [[wiki/linear-a/words/K/KI_NI_MA\|KI-NI-MA]] | kihinīma | priests (plural + mimation) | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/O/O_TA_NI_ZA_SE\|O-TA-NI-ZA-SE]] | Utanizza-se | for the (men) of Itanos | SPECULATIVE | SPECULATIVE (lexicon) |

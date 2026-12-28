@@ -43,12 +43,12 @@
       "sha256": "cf3e6c1289e648b3307d21f05e5338442f944d47b227a3f299d29389e389b2b6"
     },
     "linear_b_onomasticon.json": {
-      "bytes": 9565183,
-      "sha256": "e8f3d37cee67ac2138e1caecb63dd2d7588046a61a79dce635de5ea564e2b40a"
+      "bytes": 9565190,
+      "sha256": "56c340ac7903cd64dfec54c56b6808d2bb13985759ae3c00fe4bd00e8edaa8f2"
     },
     "linear_b_onomasticon_overrides.json": {
-      "bytes": 2501901,
-      "sha256": "dfefec41b9004ded57fa2ba969caf270501439bd8ac0f545f6d5c6a5c6482071"
+      "bytes": 2501908,
+      "sha256": "1c54000d66be9d2e01dc573ed226156e5f1f238b9cd50a20bba1f50ed9aca6e5"
     }
   },
   "updated_at": "2026-12-28T03:50:00Z"

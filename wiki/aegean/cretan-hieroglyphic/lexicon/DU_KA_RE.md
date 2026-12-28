@@ -8,11 +8,11 @@ form: "DU-KA-RE"
 tier: 2
 confidence: "CANDIDATE"
 confidence_score: 0.5
-reading: "dakaru / *ḏakar-"
+reading: "dakar / *ḏakar-"
 attestations: 2
 status: "CANDIDATE"
 created: 2026-12-03T00:51:40Z
-updated: 2026-12-10T16:50:26Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # DU-KA-RE (056-047-031)
@@ -30,7 +30,7 @@ updated: 2026-12-10T16:50:26Z
 | Headword | DU-KA-RE |
 | CH sequence | `056-047-031` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_056\|CH_056]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_047\|CH_047]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_031\|CH_031]]) |
 | Sign-value basis | 056=du CANDIDATE; 047=ka CANDIDATE; 031=re PROBABLE |
-| Proposed reading | dakaru / \*ḏakar- |
+| Proposed reading | dakar / \*ḏakar- |
 | Meaning | male (animal or person) |
 | Root | ḏ-k-r |
 | Proto-Semitic | \*ḏikar- (ID 2509) |

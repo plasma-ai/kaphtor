@@ -12,7 +12,7 @@ reading: "Tewi"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-25T17:57:00Z
-updated: 2026-12-25T17:57:00Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # TE-WI* (025-010)
@@ -29,12 +29,12 @@ updated: 2026-12-25T17:57:00Z
 |---|---|
 | Headword | TE-WI\* |
 | CH sequence | `025-010` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_025\|CH_025]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_010\|CH_010]]) |
-| Sign-value basis | 025=te PROBABLE; 010=wi SPECULATIVE |
+| Sign-value basis | 025=te CANDIDATE; 010=wi SPECULATIVE (alt: ro) |
 | Proposed reading | Tewi |
 | Meaning | Tewi (personal name) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.2) |
 | Semantic field | personal_name |
-| Language layer / family | Hurrian / Hurro-Urartian |
+| Language layer / family | Hurrian / Hurrian |
 
 ## Cognates & primary sources
 

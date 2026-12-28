@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-28T22:03:11Z
 ---
 
 # CHIC_007—Nodule #007
@@ -50,6 +50,16 @@ updated: 2026-12-07T22:45:49Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_156|CH_\*156]] (wine logogram (VIN, CHIC \*156)).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | δ: \]\*156 |
+| Words | \*156 |
+| Gloss | \] wine (\*156, wayn) |
+| Notes | Incised on face δ, broken before the logogram, which CHIC prints in italics, as doubtful. Face γ has two seal impressions, one of them CHIC_161. |
 
 ## Lexicon entries attested
 

@@ -12,7 +12,7 @@ reading: "Yawī"
 attestations: 14
 status: "SPECULATIVE"
 created: 2026-12-23T04:19:26Z
-updated: 2026-12-23T04:19:26Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # JA-WI* (038-010)
@@ -29,7 +29,7 @@ updated: 2026-12-23T04:19:26Z
 |---|---|
 | Headword | JA-WI\* |
 | CH sequence | `038-010` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_038\|CH_038]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_010\|CH_010]]) |
-| Sign-value basis | 038=ja PROBABLE; 010=wi SPECULATIVE |
+| Sign-value basis | 038=ja PROBABLE; 010=wi SPECULATIVE (alt: ro) |
 | Proposed reading | Yawī |
 | Meaning | he gives life (seal formula, personal name) |
 | Root | ḥ-w-y |
@@ -42,14 +42,14 @@ updated: 2026-12-23T04:19:26Z
 
 | Language | Citation |
 |---|---|
-| Amorite | Ya-wi-ya, the short form of Ya-wi-AN, Ya-wi-i-la and Ya-wi-Dagan, names of ḥ-w-y (Huffmon 1965, 39, 70–72; ARM VII 169.5) |
+| Amorite | Ya-wi-ya, the short form of Ya-wi-AN, Ya-wi-i-la and Ya-wi-Dagan, names of ḥ-w-y (Huffmon 1965, 39; Streck 2000, 237, 245; ARM VII 169.5) |
 | Ugaritic | /ḥ-w/y-y/ (I) 'to live' (DULAT 374–375) |
 
 ## Symmetric multi-family rivals
 
 | Family | Assessment |
 |---|---|
-| Amorite | yahwî 'he shall be', as in ia-wi-AN yahwî-ʾilu (Buck 2018, 336; Gelb 1980, no. 3591) |
+| Amorite | yahwî 'he shall be', as in ia-wi-AN yahwî-ʾilu (Huffmon 1965, 159–160; Buck 2018, 336; Gelb 1980, no. 3591) |
 
 ## Linear A parallels
 
@@ -76,6 +76,6 @@ updated: 2026-12-23T04:19:26Z
 
 ## Notes
 
-Legend of fourteen seals, the round seal CHIC_181 and three- and four-sided prisms from Malia, Sitia, Kastelli, Lakonia, Mirabello and unrecorded find-places (CHIC 1996, 216–289); CHIC prints both signs in italics, as doubtful, on α of CHIC_311. On the prisms it stands beside mu\*-ta\* (044-049), mu\*-ṯ (044-005) and 036-092; no seal carries both ja-wi\* and ja-wi\*-re (038-010-031).  Yawī '(he) gives life', ja-wi\*-re Yawī-ʾil without ʾil, as ka-na\* Qanay is the short form of ka-na\*-re Qanāʾil. CHIC_286 has the two short forms together, ja-wi\* on α and ka-na\* on β. Bare 036-092 stands beside it on CHIC_265 and CHIC_288, the full 036-092-031 on CHIC_258. Linear A writes the same name, JA-WI (ZA 14), and Mari has it as Ya-wi-ya beside the full forms Ya-wi-AN, Ya-wi-i-la and Ya-wi-Dagan, of ḥ-w-y 'to live' (Huffmon 1965, 39, 70–72); Ugaritic has /ḥ-w/y-y/ 'to live' (DULAT 374–375). Rival: yahwî 'he shall be', the reading Buck (2018, 336) gives the ia-wi- of ia-wi-AN (Gelb 1980, no. 3591).
+Legend of fourteen seals, the round seal CHIC_181 and three- and four-sided prisms from Malia, Sitia, Kastelli, Lakonia, Mirabello and unrecorded find-places (CHIC 1996, 216–289); CHIC prints both signs in italics, as doubtful, on α of CHIC_311. On the prisms it stands beside mu\*-ta\* (044-049), mu\*-ṯ (044-005) and 036-092; no seal carries both ja-wi\* and ja-wi\*-re (038-010-031).  Yawī '(he) gives life', ja-wi\*-re Yawī-ʾil without ʾil, as ka-na\* Qanay is the short form of ka-na\*-re Qanāʾil. CHIC_286 has the two short forms together, ja-wi\* on α and ka-na\* on β. Bare 036-092 stands beside it on CHIC_265 and CHIC_288, the full 036-092-031 on CHIC_258. The same name is JA-WI in Linear A (ZA 14) and Ya-wi-ya at Mari, beside the full forms Ya-wi-AN, Ya-wi-i-la and Ya-wi-Dagan, of ḥ-w-y 'to live' (Huffmon 1965, 39; Streck 2000, 237, 245); Streck takes ia-aḫ-wi-DINGIR and ia-wi-DINGIR as one name of this verb, 'the god has shown himself alive' (2000, 245). Ugaritic has /ḥ-w/y-y/ 'to live', with yḥwy 'he gives life' of Baʿal (KTU 1.17 VI 30; DULAT 374–375). The Euphrates name ia-aḫ-wi-na-si has the same form before a second element (Sanmartín 2024, 106). Egyptian scarabs brought to Crete have ʿnḫ 'life' as an auspicious sign (Civitillo, Ferrara and Meissner 2024, 35–37). On Anatolian seals the hieroglyph VITA 'life' is prominent from the Old Hittite period on; its meaning there is unclear, though it is usually taken as an auspicious symbol (Waal 2023, 187). Rival: yahwî 'he shall be', the root under which Huffmon lists Ya-wi-AN (1965, 159–160), allowing ḥwy (72), and the reading of Buck (2018, 336; Gelb 1980, no. 3591).
 
 <!-- END kaphtor:record -->

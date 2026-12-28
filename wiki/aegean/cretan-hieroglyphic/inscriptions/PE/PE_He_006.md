@@ -9,7 +9,7 @@ site: "Petras"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-12T16:14:37Z
+updated: 2026-12-28T22:03:11Z
 ---
 
 # PE_He_006—PE He 006
@@ -44,6 +44,16 @@ updated: 2026-12-12T16:14:37Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_023|CH_023]] (3-leaved flowering sprig on a sinuous stem), [[wiki/aegean/cretan-hieroglyphic/signs/CH_049|CH_049]] (arrow-like stem with drooping arms).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | 042-023-049 |
+| Words | A-RI\*-TA\* |
+| Gloss | shield (a-ri\*-ta\*, ʾarīt) |
+| Notes | Face a, with no numeral; face b is blank. Tsipopoulou and Hallager mark 023 uncertain. |
 
 ## Lexicon entries attested
 

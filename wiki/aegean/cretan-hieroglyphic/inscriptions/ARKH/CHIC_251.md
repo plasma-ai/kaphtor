@@ -9,7 +9,7 @@ site: "Archanes (Phourni)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-29T14:25:45Z
 ---
 
 # CHIC_251—Gable seal #251
@@ -48,7 +48,17 @@ updated: 2026-12-07T22:45:49Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_095|CH_095]] (hooked curl), [[wiki/aegean/cretan-hieroglyphic/signs/CH_052|CH_052]] (stemmed cup), [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_094|CH_094]] (arched building front), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_019|CH_019]] (forked Y), [[wiki/aegean/cretan-hieroglyphic/signs/CH_095|CH_095]] (hooked curl), [[wiki/aegean/cretan-hieroglyphic/signs/CH_052|CH_052]] (footed spouted pot), [[wiki/aegean/cretan-hieroglyphic/signs/CH_042|CH_042]] (double-axe / labrys), [[wiki/aegean/cretan-hieroglyphic/signs/CH_094|CH_094]] (arched building front), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 3 (PROBABLE) |
+| Focus sequence | β: 042-019 \| α: 019-095-052 |
+| Words | A-SA-SA-RA-NE |
+| Gloss | Yasharan, 'the upright one' (a-sa \| sa-ra-ne, Yaššarān) |
+| Notes | The Archanes formula, one half on each of two faces. a-sa is clear; α is very worn, and CHIC prints 095 and 052 in italics, as doubtful. Grumach (1968, 10) saw only a-sa on this seal. Kanta, Palaima and Perna (2022, 77) find on it the stylized human figure of 095, with the same main features as on KN S (4/4) 01. The marks on γ, 094-038 in CHIC, are 'très incertains' and have no reading here. Decorte (2018, 349) lists the findspot as unknown, with Phourni suggested, and the style as MM I. |
 
 ## Lexicon entries attested
 

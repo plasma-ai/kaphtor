@@ -1,18 +1,18 @@
 ---
 name: docs/bibliography
 title: Bibliography
-desc: The full references for the works the Linear A data, the Semitic roots, the Pre-Greek lexicon and the Linear B onomasticon cite, under the author–year keys and sigla the data uses.
+desc: The full references for the works the Linear A and Cretan Hieroglyphic data, the Semitic roots, the Pre-Greek lexicon and the Linear B onomasticon cite, under the author–year keys and sigla the data uses.
 tags: [docs, linear-a, semitic-roots, pre-greek]
 authors: "di Mino"
 created: 2026-11-02T15:00:00Z
-updated: 2026-12-17T16:23:59Z
+updated: 2026-12-30T15:33:04Z
 ---
 
 # Bibliography
 
 [[docs/_index|..]]
 
-The Linear A data (`lexicon.json`, `translations.json`, `onomasticon.json`, `corpus.json` and `unread_words.json` in `data/linear-a/`), the Semitic roots (`data/semitic-roots/semitic_roots.json`), the Pre-Greek lexicon (`data/pre-greek/pregreek_lexicon.json`) and the Linear B onomasticon (`linear_b_onomasticon.json` and `linear_b_onomasticon_overrides.json` in `data/share-alike/linear-b/`) cite works in two ways:
+The Linear A data (`lexicon.json`, `translations.json`, `onomasticon.json`, `corpus.json` and `unread_words.json` in `data/linear-a/`), the Semitic roots (`data/semitic-roots/semitic_roots.json`), the Pre-Greek lexicon (`data/pre-greek/pregreek_lexicon.json`), the Cretan Hieroglyphic sign values, lexicon and translations (`cretan_hieroglyphic_sign_values.json`, `cretan_hieroglyphic_lexicon.json` and `cretan_hieroglyphic_translations.json` in `data/linear-a/cretan-hieroglyphic/`) and the Linear B onomasticon (`linear_b_onomasticon.json` and `linear_b_onomasticon_overrides.json` in `data/share-alike/linear-b/`) cite works in two ways:
 
 - **By author and year with a page:** "(Rendsburg 2026, 204)". Each such key is listed below in full, in alphabetical order. A key the data cites only through another work is listed under "Cited at second hand", with the work it is cited through.
 - **By dictionary or corpus siglum:** "(DULAT 307)", "(HALOT 1099)", "(CAD K 466)". Each siglum is listed under "Sigla", with the work it names.
@@ -48,6 +48,9 @@ Allen, James P. 2014. *Middle Egyptian: An Introduction to the Language and Cult
 **Alpass 2013**
 Alpass, Peter. 2013. *The Religious Life of Nabataea*. Brill.
 
+**Amadasi Guzzo and Rendsburg 2013**
+Amadasi Guzzo, Maria Giulia, and Gary A. Rendsburg. 2013. "Phoenician/Punic and Hebrew." In G. Khan (ed.), *Encyclopedia of Hebrew Language and Linguistics*, vol. 3, Leiden: Brill, 71–77.
+
 **Anastasiadou 2019**
 Anastasiadou, Maria. 2019. "Étude des sceaux et empreintes de sceaux." In M. Devolder and I. Caloi (eds.), *Le Bâtiment Dessenne et les abords Sud-Ouest du palais dans l'établissement pré- et protopalatial de Malia* (Études Crétoises 37), Athens: École française d'Athènes, pp. 152–163.
 
@@ -71,6 +74,9 @@ Andreadaki-Vlazaki, Maria, and Erik Hallager. 2018. "Some unpublished Linear A d
 
 **Antalík 1998**
 Antalík, Dalibor. 1998. "Starokenaanský panteon podle dokumentů z Ebly." *Religio* 6: 29–48.
+
+**Archi 2013**
+Archi, Alfonso. 2013. "The West Hurrian Pantheon and Its Background." In B. J. Collins and P. Michalowski (eds.), *Beyond Hatti: A Tribute to Gary Beckman*, Atlanta: Lockwood Press, 1–21.
 
 **Arie 2017**
 Arie, Eran. 2017. "The Earliest Known 'Sign of Tanit' Revealed in 11th Century BCE Building at Megiddo." *Tel Aviv* 44/1: 61–71. https://doi.org/10.1080/03344355.2017.1280968.
@@ -130,6 +136,9 @@ Bengtson, John D., and Corinna Leschber. 2021. "Notes on some Pre-Greek words in
 **Benz 1972** (cited as B)
 Benz, Frank L. 1972. *Personal Names in the Phoenician and Punic Inscriptions*. Studia Pohl 8. Rome: Biblical Institute Press.
 
+**Berlev 1962**
+Berlev, Oleg D. 1962. "Sposoby ukazaniya filiatsii v pis'mennosti Srednego tsarstva" [Ways of indicating filiation in the writing of the Middle Kingdom]. *Palestinskii sbornik* 9 (72): 13–42.
+
 **Bernal 1987**
 Bernal, Martin. 1987. *Black Athena: The Afroasiatic Roots of Classical Civilization, Volume I: The Fabrication of Ancient Greece 1785–1985*. Rutgers University Press, New Brunswick, New Jersey.
 
@@ -141,6 +150,9 @@ Bjøru, Øyvind, and Na'ama Pat-El. 2021. "The Indicative Markers in West Semiti
 
 **Blachère, Chouémi & Denizeau 1964** (cited as Blachère)
 Blachère, Régis, Moustafa Chouémi, and Claude Denizeau. 1964. *Dictionnaire arabe-français-anglais (langue classique et moderne)*. Paris: Maisonneuve et Larose.
+
+**Blanc 2001**
+Blanc, Alain. 2001. "Un rapprochement lexical gréco-germanique : grec μιαίνω, μιαρός et germanique \*smeit- (got. bi-smeitan, etc.)." *Bulletin de la Société de linguistique de Paris* 96.1: 153–180. https://doi.org/10.2143/BSL.96.1.503740.
 
 **Bonechi 2008**
 Bonechi, Marco. 2008. "Studies in the Ebla Lexical Lists, II. MEE 4 82, 84, 85, 86." *Studi Epigrafici e Linguistici sul Vicino Oriente antico* 25: 1–26.
@@ -156,6 +168,9 @@ Boyes, Philip J., and Philippa M. Steele (eds.). 2020. *Understanding Relations 
 
 **Boyes, Steele & Elvira Astoreca 2021**
 Boyes, Philip J., Philippa M. Steele, and Natalia Elvira Astoreca (eds.). 2021. *The Social and Cultural Contexts of Historic Writing Practices*. Oxford and Philadelphia: Oxbow Books (ISBN 978-1-78925-478-5 hardback, 978-1-78925-479-2 ePub).
+
+**Braović et al. 2024**
+Braović, Maja, Damir Krstinić, Maja Štula, and Antonia Ivanda. 2024. "A Systematic Review of Computational Approaches to Deciphering Bronze Age Aegean and Cypriot Scripts." *Computational Linguistics* 50(2): 725–779. https://doi.org/10.1162/coli_a_00514.
 
 **Brice 1989**
 Brice, William C. 1989. "A Revised Classification of the Cretan Scripts." In *Studia Mycenaea (1988)* (Živa Antika Monograph 7), Skopje, pp. 5–7.
@@ -175,6 +190,9 @@ Burlingame, Andrew R. 2020. "New Evidence for Ugaritic and Hittite Onomastics an
 **Cash and Cash 2012**
 Cash, Roland, and Evelyne Cash. 2012. "La tablette HT 123: une comptabilité en linéaire A." *Kadmos* 50: 33–62. https://doi.org/10.1515/kadmos.2011.003.
 
+**Cavigneaux 2019**
+Cavigneaux, Antoine. 2019. "Nouveaux cas d'ordalie à Mari." In P. Abrahami and L. Battini (eds.), *Ina ᵈmarri u qan ṭuppi. Par la bêche et le stylet ! Cultures et sociétés syro-mésopotamiennes. Mélanges offerts à Olivier Rouault*, Archaeopress Ancient Near Eastern Archaeology 5, Archaeopress, 23–37. https://doi.org/10.2307/j.ctvndv9gg.8.
+
 **Chabot et al. 1926** (cited as CIS II/3)
 Académie des Inscriptions et Belles-Lettres; Chabot, Jean-Baptiste, et al. (eds.). 1926. *Corpus Inscriptionum Semiticarum, Pars secunda: Inscriptiones Aramaicas continens, Tomus III, Sectio tertia: Inscriptiones Palmyrenae*. Parisiis: e Reipublicae Typographeo. https://archive.org/details/corpusinscriptio0003vari.
 
@@ -189,6 +207,9 @@ Charpin, Dominique, and Nele Ziegler. 2003. *Florilegium marianum V: Mari et le 
 
 **Civil 2017**
 Civil, Miguel, and Lluís Feliu, ed. 2017. *Studies in Sumerian Civilization: Selected Writings of Miguel Civil*. Edicions de la Universitat de Barcelona (Barcino Monographica Orientalia 7).
+
+**Civitillo 2021**
+Civitillo, Matilde. 2021. "Discussing writing in Cretan Hieroglyphic script from an anthropological perspective." *Polygraphia* 3.
 
 **Civitillo 2023**
 Civitillo, Matilde. 2023. "Il geroglifico cretese su glittica tra polarità iconica e polarità diagrammatica." In C. Consani (ed.), *Lingue e scritture nell'Egeo pregreco* (ΔΙΑΛΟΓΟΙ 3), Trieste: EUT Edizioni Università di Trieste, pp. 95–139.
@@ -211,8 +232,14 @@ Cline, Eric H., and Steven M. Stannish. 2011. "Sailing the Great Green Sea? Amen
 **Cohen et al. 1970–**
 Cohen, David. 1970. *Dictionnaire des racines sémitiques ou attestées dans les langues sémitiques*. Paris; La Haye; Leuven: Mouton; Peeters.
 
+**Coleman and Owens 2017** (also Coleman & Owens 2017)
+Coleman, John, and Gareth Owens. 2017. "A Table of Similarities between Signs of the Phaistos Disk, Cretan Hieroglyphs and Seals, Signs on the Arkalochori Axes, and Linear A/B." Hellenic Mediterranean University (Daidalika). https://daidalika.hmu.gr/wp-content/uploads/2020/11/signary_July2017b.pdf.
+
 **Compston 1919**
 Compston, Herbert Fuller Bright. 1919. *The Inscription on the Stele of Méšaʿ Commonly Called the Moabite Stone: The Text in Moabite and Hebrew, with Translation*. Texts for Students. London: Society for Promoting Christian Knowledge; New York: The Macmillan Company.
+
+**Consani 2021**
+Consani, Carlo. 2021. "Sillaba e sillabazione nelle scritture sillabiche egee con particolare riferimento alla lineare A." *Studi e Saggi Linguistici* 59/1: 25–74. https://doi.org/10.4454/ssl.v59i1.294.
 
 **Consani 2023**
 Consani, Carlo. 2023. "Scritture e lingue in contatto nell'Egeo antico." In *Lingue e scritture nell'Egeo pregreco*, edited by Carlo Consani, 7–94. ΔΙΑΛΟΓΟΙ 3. Trieste: EUT Edizioni Università di Trieste.
@@ -228,6 +255,9 @@ Corazza, Michele, Silvia Ferrara, Barbara Montecchi, Fabio Tamburini, and Miguel
 
 **Corazza et al. 2022**
 Corazza, Michele, Fabio Tamburini, Miguel Valério, and Silvia Ferrara. 2022. "Contextual Unsupervised Clustering of Signs for Ancient Writing Systems." In *Proceedings of the Second Workshop on Language Technologies for Historical and Ancient Languages (LT4HALA 2022)*, LREC 2022, Marseille, European Language Resources Association (ELRA), pp. 84–93.
+
+**Cowley 1923**
+Cowley, Arthur Ernest. 1923. *Aramaic Papyri of the Fifth Century B.C.* Oxford: Clarendon Press.
 
 **Crellin 2022**
 Crellin, Robert S. D. 2022. *The Semantics of Word Division in Northwest Semitic Writing Systems: Ugaritic, Phoenician, Hebrew, Moabite and Greek*. Contexts of and Relations between Early Writing Systems 4. Oxford and Philadelphia: Oxbow Books.
@@ -265,6 +295,9 @@ de Boer, Rients. 2014. *Amorites in the Early Old Babylonian Period*. Leiden Uni
 **de Martino 2011**
 de Martino, Stefano. 2011. *Hurrian Personal Names in the Kingdom of Ḫatti*. LoGisma, Firenze (Eothen 18).
 
+**de Martino and Giorgieri 2008**
+de Martino, Stefano, and Mauro Giorgieri. 2008. *Literatur zum hurritischen Lexikon (LHL), Band 1: A*. LoGisma editore, Firenze (Eothen).
+
 **Decorte 2018**
 Decorte, Roeland P.-J. E. 2018. "The First 'European' Writing: Redefining the Archanes Script." *Oxford Journal of Archaeology* 37(4): 341–372. https://doi.org/10.1111/ojoa.12152.
 
@@ -282,6 +315,9 @@ Del Freo, Maurizio, and Julien Zurbach. 2024. *Recueil des inscriptions en liné
 
 **Del Freo, Rapport 2016–2021** (also Del Freo 2024)
 Del Freo, Maurizio. 2024. "Rapport 2016-2021 sur les textes en écriture hiéroglyphique crétoise, en linéaire A et en linéaire B." In *KO-RO-NO-WE-SA: Proceedings of the 15th International Colloquium on Mycenaean Studies, September 2021*, edited by J. Bennet, A. Karnava and T. Meißner, 87–124. Ariadne Supplement Series 5. Rethymno: The Faculty of Philosophy of the University of Crete.
+
+**Devecchi 2020** (cited as CUSAS 37)
+Devecchi, Elena. 2020. *Middle Babylonian Texts in the Cornell Collections, Part Two: The Earlier Kings*. Cornell University Studies in Assyriology and Sumerology 37. Eisenbrauns, University Park, Pennsylvania.
 
 **Dever 2005**
 Dever, William G. 2005. *Did God Have a Wife? Archaeology and Folk Religion in Ancient Israel*. Grand Rapids, MI: William B. Eerdmans Publishing Company.
@@ -301,6 +337,9 @@ Dimopoulou, Nota, and Jean-Pierre Olivier. 2022. "Une bague en or de Poros / Hé
 **Dimopoulou, Olivier & Réthémiotakis 1993** (cited as Dimopoulou et al. 1993)
 Dimopoulou, Nota, Jean-Pierre Olivier, and Georges Réthémiotakis. 1993. "Une statuette en argile MR IIIA de Poros/Irakliou avec inscription en linéaire A." *Bulletin de correspondance hellénique* 117.2: 501–521. https://doi.org/10.3406/bch.1993.4657.
 
+**Dirbas 2017**
+Dirbas, Hekmat. 2017. *Thy Name is Deer: Animal Names in Semitic Onomastics and Name-Giving Traditions: Evidence from Akkadian, Northwest Semitic, and Arabic*. PhD thesis, Leiden University. https://scholarlypublications.universiteitleiden.nl/download/1887/45994/1.
+
 **Donnelly 2026**
 Donnelly, Cassandra. 2026. "Cycladic Linear A and connections between scripts." In E. Salgarella & V. Petrakis (eds.), The Wor(l)ds of Linear A, AURA Supplement 15, Department of History and Archaeology, NKUA, Athens, pp. 61–76.
 
@@ -316,6 +355,9 @@ Dozy, R. 1927. *Supplément aux dictionnaires arabes*. E. J. Brill, Leiden; Mais
 
 **Draffkorn 1959**
 Draffkorn, Anne Elizabeth. 1959. *Hurrians and Hurrian at Alalaḫ: An Ethno-linguistic Analysis*. PhD dissertation, University of Pennsylvania (University Microfilms, Ann Arbor, Mic 59-4612).
+
+**Driessen and Macdonald 1997**
+Driessen, Jan, and Colin F. Macdonald. 1997. *The Troubled Island: Minoan Crete Before and After the Santorini Eruption*. Aegaeum 17. Université de Liège.
 
 **Du Mesnil du Buisson 1960**
 Du Mesnil du Buisson, Robert. 1960. "Le vrai nom de Bôl, prédécesseur de Bêl, à Palmyre." *Revue de l'histoire des religions* 158 (2): 145–160. https://doi.org/10.3406/rhr.1960.9094.
@@ -338,8 +380,20 @@ Duhoux, Yves. 2002. "Un inventaire linéaire A de vases : la tablette HT 31." *M
 **Duhoux 2012**
 Duhoux, Yves. 2012. "¿La lengua del lineal A es anatolia?" *Estudios Clásicos* 142: 7–24.
 
+**Durand 1997**
+Durand, Jean-Marie. 1997. *Les documents épistolaires du palais de Mari, tome I*. Littératures anciennes du Proche-Orient 16. Paris: Les Éditions du Cerf.
+
 **Džukeska 2024**
 Džukeska, Elena. 2024. "Linguistic evidence for animal husbandry in the Linear B tablets: occupational terms, titles and personal names." In *KO-RO-NO-WE-SA: Proceedings of the 15th International Colloquium on Mycenaean Studies, September 2021*, edited by J. Bennet, A. Karnava and T. Meißner, 403–416. Ariadne Supplement Series 5. Rethymno: The Faculty of Philosophy of the University of Crete.
+
+**Egetmeyer 2010**
+Egetmeyer, Markus. 2010. *Le dialecte grec ancien de Chypre. Tome I: Grammaire. Tome II: Répertoire des inscriptions en syllabaire chypro-grec*. Berlin/New York: Walter de Gruyter.
+
+**Evans 1901**
+Evans, Arthur J. 1901. "Mycenaean Tree and Pillar Cult and Its Mediterranean Relations." *Journal of Hellenic Studies* 21: 99–204.
+
+**Evans 1909**
+Evans, Arthur J. 1909. *Scripta Minoa: The Written Documents of Minoan Crete with Special Reference to the Archives of Knossos. Vol. I. The Hieroglyphic and Primitive Linear Classes, with an Account of the Discovery of the Pre-Phoenician Scripts, Their Place in Minoan Story and Their Mediterranean Relations*. Oxford: Clarendon Press. https://archive.org/details/scriptaminoawrit01evanuoft.
 
 **Evans 1921** (cited as PoM I)
 Evans, Arthur J. 1921. *The Palace of Minos: A Comparative Account of the Successive Stages of the Early Cretan Civilization as Illustrated by the Discoveries at Knossos*. Vol. I, *The Neolithic and Early and Middle Minoan Ages*. London: Macmillan and Co.
@@ -386,6 +440,9 @@ Ferrara, Silvia, Barbara Montecchi, and Miguel Valério. 2021. "The Making of a 
 **Ferrara, Montecchi, and Valério 2022** (also Ferrara, Montecchi and Valério 2022; Ferrara, Montecchi & Valério 2022; FMV 2022; Ferrara 2022)
 Ferrara, Silvia, Barbara Montecchi, and Miguel Valério. 2022. "The Relationship between Cretan Hieroglyphic and Linear A: A Palaeographic and Structural Approach." *Pasiphae* 16: 81–109. https://doi.org/10.19272/202233301006.
 
+**Ferrara, Montecchi, and Valério 2023** (also Ferrara, Montecchi and Valério 2023; Ferrara, Montecchi & Valério 2023; FMV 2023)
+Ferrara, Silvia, Barbara Montecchi, and Miguel Valério. 2023. "In Search of Lost Signs: A New Approach to the Issue of Writing and Non-Writing on Cretan Hieroglyphic Seals." *Oxford Journal of Archaeology* 42(3). https://doi.org/10.1111/ojoa.12265.
+
 **Ferrara, Weingarten and Cadogan 2016**
 Ferrara, Silvia, Judith Weingarten, and Gerald Cadogan. 2016. "Cretan Hieroglyphic at Myrtos-Pyrgos." *Studi Micenei ed Egeo-Anatolici, Nuova Serie* 2: 81–99.
 
@@ -410,11 +467,20 @@ Firth, Richard J. 2016. "Further statistical analysis of the personal names used
 **Fischer 2002**
 Fischer, Wolfdietrich. 2002. *A Grammar of Classical Arabic*. Yale Language Series. New Haven & London: Yale University Press.
 
+**Flouda 2015**
+Flouda, Georgia. 2015. "Materiality and Script: Constructing a Narrative on the Minoan Inscribed Axe from the Arkalochori Cave." *Studi Micenei ed Egeo-Anatolici, Nuova Serie* 1: 43–56. https://smea.ispc.cnr.it/wp-content/uploads/2025/09/Flouda_SMEA_01.pdf.
+
 **Fol and Schmitt 2000**
 Fol, Alexander, and Rüdiger Schmitt. 2000. "A Linear A Text on a Clay Reel from Drama, South-East Bulgaria?" *Prähistorische Zeitschrift* 75/1: 56–62. https://doi.org/10.1515/prhz.2000.75.1.56.
 
+**Fox 2003**
+Fox, Joshua. 2003. *Semitic Noun Patterns*. Harvard Semitic Studies 59. Winona Lake, IN: Eisenbrauns.
+
 **Franceschetti 1990**
 Franceschetti, Adele. 1990. "Le tazze ad iscrizione dipinta in Lineare A provenienti da Cnosso." *Minos* 25: 37–42. https://revistas.usal.es/dos/index.php/0544-3733/article/view/2629.
+
+**Franklin 2016**
+Franklin, John Curtis. 2016. *Kinyras: The Divine Lyre*. Hellenic Studies Series 70. Washington, DC: Center for Hellenic Studies. https://chs.harvard.edu/book/franklin-john-curtis-kinyras-the-divine-lyre/.
 
 **Frantsouzoff and Rossi 2023**
 Frantsouzoff, Serge, and Irene Rossi. 2023. "Dhat Ḥimyam." *Thematic Dictionary of Ancient Arabia*, online edition. https://doi.org/10.60667/tdaa-0040.
@@ -439,6 +505,9 @@ Galanaki, Calliope E., and Christina Papadaki. 2011. "Τοπογραφικό-ι�
 
 **Gális 2026**
 Gális, Martin. 2026. *Řecko-anatolský jazykový kontakt v době pozdně bronzové / Graeco-Anatolian language contact in the Late Bronze Age*. PhD dissertation, Univerzita Karlova, Filozofická fakulta, Ústav starého Předního východu, Praha.
+
+**García Fernández 2024**
+García Fernández, Gudelia. 2024. "The Kingship and the Moon from the Late 17th to Early 18th Dynasties." *Orient* 59: 13–35. https://doi.org/10.5356/orient.59.13.
 
 **García Ramón 2009** (also García Ramón 2011)
 García Ramón, José Luis. 2009. "Mycenaean Onomastics, Poetic Phraseology and Indo-European Comparison: The Man's Name *pu₂-ke-qi-ri*." In *East and West: Papers in Indo-European Studies*, edited by K. Yoshida and B. Vine, 1–26. Bremen.
@@ -500,8 +569,14 @@ Goldwasser, Orly. 2006. "Canaanites Reading Hieroglyphs: Horus is Hathor? – Th
 **Golinets 2025**
 Golinets, Viktor. 2025. "The Significance of the Newly Found Amorite–Akkadian Bilinguals for Hebrew Lexicography." In *Interconnected Traditions: Semitic Languages, Literatures, and Cultures—A Festschrift for Geoffrey Khan. Volume 1: Hebrew and the Wider Semitic World*, edited by Aaron D. Hornkohl, Nadia Vidro, Janet C. E. Watson, Eleanor Coghill, Magdalen M. Connolly and Benjamin M. Outhwaite, 879–900. Cambridge Semitic Languages and Cultures. Cambridge, UK: Open Book Publishers. https://doi.org/10.11647/OBP.0463.32.
 
+**Gonçalves 2026**
+Barbosa Gonçalves, Carlos Henrique. 2026. "Prosopographical Data for the Old Babylonian Archive of Nūr-Šamaš." Zenodo. https://zenodo.org/records/23510657.
+
 **Gordon 1934**
 Gordon, Cyrus H. 1934. "The Pronoun in the Nuzi Tablets." *The American Journal of Semitic Languages and Literatures* 51/1: 1–21. https://doi.org/10.1086/370440.
+
+**Gordon 1954**
+Gordon, Cyrus H. 1954. "Ugarit and Caphtor." *Minos* 3: 126–132.
 
 **Gordon 1963**
 Gordon, Cyrus H. 1963. "The Mediterranean Factor in the Old Testament." In *Congress Volume Bonn 1962*, Supplements to Vetus Testamentum 9, pp. 19–31. Brill (Leiden).
@@ -518,6 +593,9 @@ Gordon, Cyrus H. 1966. *Ugarit and Minoan Crete: The Bearing of Their Texts on t
 **Gordon 1975**
 Gordon, Cyrus H. 1975. "The Decipherment of Minoan and Eteocretan." *Journal of the Royal Asiatic Society of Great Britain and Ireland*: 148–158.
 
+**Gordon, F. G. 1932** (cited as F. G. Gordon 1932)
+Gordon, F. G. 1932. "The Keftiu Spell." *The Journal of Egyptian Archaeology* 18, no. 1/2: 67–68. https://doi.org/10.2307/3854907.
+
 **Gragg 1997**
 Gragg, Gene. 1997. "Geʿez (Ethiopic)." In R. Hetzron (ed.), The Semitic Languages, Routledge, London and New York, ch. 13, pp. 242–260.
 
@@ -526,6 +604,9 @@ Greenfield, Jonas C. 2001. "Three Related Roots: KMS, KNS, and KNŠ." In *ʿAl K
 
 **Grube 1994**
 Grube, Nikolai. 1994. "Observations on the History of Maya Hieroglyphic Writing." In *Seventh Palenque Round Table, 1989*, edited by Virginia M. Fields. Electronic version. Pre-Columbian Art Research Institute, San Francisco. https://www.mesoweb.com/pari/publications/RT09/Observations.pdf.
+
+**Grumach 1968**
+Grumach, Ernst. 1968. "The Minoan Libation Formula—Again." *Kadmos* 7/1: 7–26. https://doi.org/10.1515/kadmos-1968-0103.
 
 **Güterbock and Hoffner 1989** (cited as CHD L–N)
 Güterbock, Hans G. and Harry A. Hoffner (eds.). 1989. *The Hittite Dictionary of the Oriental Institute of the University of Chicago, Volume L-N*. Chicago: The Oriental Institute of the University of Chicago.
@@ -590,6 +671,12 @@ Haubold, Johannes, Sophus Helle, Enrique Jiménez, and Selena Wisnom, eds. 2025.
 **Helck 1989**
 Helck, Wolfgang. 1989. "Grundsätzliches zur sog. "Syllabischen Schreibung"." *Studien zur Altägyptischen Kultur* 16: 121–143.
 
+**Henkel and Margaritis 2022** (also Henkel & Margaritis 2022)
+Henkel, Carly, and Evi Margaritis. 2022. "Examining the Ritual Landscape of Bronze Age Crete through the Lens of Archaeobotany." *Religions* 13/1: 81. https://doi.org/10.3390/rel13010081.
+
+**Henkel and Margaritis 2024** (also Henkel & Margaritis 2024)
+Henkel, Carly, and Evi Margaritis. 2024. "Revisiting the Archaeobotany of Prehistoric Crete." *American Journal of Archaeology* 128/4: 455–491. https://doi.org/10.1086/731401.
+
 **Hess 1993**
 Hess, Richard S. 1993. *Amarna Personal Names*. Eisenbrauns, Winona Lake (American Schools of Oriental Research Dissertation Series 9).
 
@@ -604,6 +691,9 @@ Hieber, Daniel W. n.d. "Pre-Greek Toponyms." *Linguistic Discovery* (dataset). h
 
 **Hill 1914**
 Hill, George Francis. 1914. *Catalogue of the Greek Coins of Palestine (Galilee, Samaria, and Judaea)*. British Museum (London).
+
+**Hiller 2011**
+Hiller, Stefan. 2011. "Mycenaean religion and cult." In Y. Duhoux and A. Morpurgo Davies (eds.), *A Companion to Linear B: Mycenaean Greek Texts and their World*, vol. 2, Bibliothèque des Cahiers de l'Institut de Linguistique de Louvain 127, Peeters, Louvain-la-Neuve and Walpole, MA, 169–211.
 
 **Hoch 1994** (cited as Hoch)
 Hoch, James E. 1994. *Semitic Words in Egyptian Texts of the New Kingdom and Third Intermediate Period*. Princeton: Princeton University Press.
@@ -701,17 +791,26 @@ Kanta, Athanasia, and Massimo Perna. 2011. "A Late Minoan IIIA-B Bull bearing a 
 **Kanta, Nakassis, Palaima & Perna 2024** (cited as Kanta et al. 2024)
 Kanta, Athanasia, Dimitri Nakassis, Thomas G. Palaima, and Massimo Perna. 2024. "An archaeological and epigraphical overview of some inscriptions found in the Cult Center of the city of Knossos (Anetaki plot)." In *KO-RO-NO-WE-SA: Proceedings of the 15th International Colloquium on Mycenaean Studies, September 2021*, edited by J. Bennet, A. Karnava and T. Meißner, 27–43. Ariadne Supplement Series 5. Rethymno: Faculty of Philosophy, University of Crete.
 
+**Kanta, Palaima and Perna 2022** (also Kanta, Palaima & Perna 2022)
+Kanta, Athanasia, Thomas G. Palaima, and Massimo Perna. 2022. "A Hieroglyphic Seal from the Cult Centre of the City of Knossos (KN S (4/4) 01)." *Kadmos* 61.1–2: 61–96. https://doi.org/10.1515/kadmos-2022-0003.
+
 **Karetsou, Godart and Olivier 1985**
 Karetsou, Alexandra, Louis Godart, and Jean-Pierre Olivier. 1985. "Inscriptions en linéaire A du sanctuaire de sommet minoen du mont Iouktas." *Kadmos* 24: 89–147. https://doi.org/10.1515/kadm.1985.24.1-2.89.
 
 **Karetsou, Godart, and Olivier 2002**
 Karetsou, Alexandra, Louis Godart, and Jean-Pierre Olivier. 2002. "Une nouvelle inscription en linéaire A du sanctuaire de sommet du mont Iouktas (IO Za 16)." *Minos* 37–38 (2002–2003): 437–447.
 
+**Kapiec 2018**
+Kapiec, Katarzyna. 2018. "The Sacred Scents: Examining the Connection Between the *ʿntjw* and *sfṯ* in the Context of the Early Eighteenth Dynasty Temples." *Études et Travaux* 31: 195–217. https://doi.org/10.12775/EtudTrav.31.011.
+
 **Karnava and Nikolakopoulou 2005**
 Karnava, Artemis, and Irene Nikolakopoulou. 2005. "A pithos fragment with a Linear A inscription from Akrotiri, Thera." *Studi Micenei ed Egeo-Anatolici* 47: 213–225.
 
 **Kaufman 1974**
 Kaufman, Stephen A. 1974. *The Akkadian Influences on Aramaic*. Assyriological Studies 19. Chicago and London: The Oriental Institute of the University of Chicago; University of Chicago Press.
+
+**Kazansky 2012**
+Kazansky, Nikolai N. 2012. "The Evidence for Lycian in the Linear A Syllabary." In *Donum natalicium digitaliter confectum Gregorio Nagy septuagenario a discipulis collegis familiaribus oblatum*. Washington, DC: Center for Hellenic Studies. https://chs.harvard.edu/wp-content/uploads/2020/07/kazansky.pdf.
 
 **Keel 1977**
 Keel, Othmar. 1977. *Vögel als Boten: Studien zu Ps 68,12-14, Gen 8,6-12, Koh 10,20 und dem Aussenden von Botenvögeln in Ägypten. Mit einem Beitrag von Urs Winter zu Ps 56,1 und zur Ikonographie der Göttin mit der Taube*. Orbis Biblicus et Orientalis 14. Freiburg (Schweiz): Universitätsverlag; Göttingen: Vandenhoeck & Ruprecht.
@@ -743,6 +842,9 @@ Kitchen, K. A. 1966. "Aegean Place Names in a List of Amenophis III." *Bulletin 
 **Kloekhorst 2008** (cited as EDHIL)
 Kloekhorst, Alwin. 2008. *Etymological Dictionary of the Hittite Inherited Lexicon*. Leiden Indo-European Etymological Dictionary Series 5. Brill (Leiden and Boston).
 
+**Kloekhorst 2008b**
+Kloekhorst, Alwin. 2008. "Studies in Lycian and Carian Phonology and Morphology." *Kadmos* 47: 117–146. https://doi.org/10.1515/KADMOS.2008.011.
+
 **Kloekhorst 2022**
 Kloekhorst, Alwin. 2022. "Luwians, Lydians, Etruscans, and Troy." In *The Political Geography of Western Anatolia in the Late Bronze Age*, edited by Ivo Hajnal, Eberhard Zangger and Jorrit Kelder, 201–227. Archaeolingua Series Minor 45. Archaeolingua (Budapest).
 
@@ -767,6 +869,9 @@ Kogan, Leonid, and Manfred Krebernik. 2021. "Eblaite." In J.-P. Vita (ed.), Hist
 **Kopaka 1989**
 Kopaka, Katerina. 1989. "Une nouvelle inscription en linéaire A de Zakros." *Kadmos* 28: 7–13. https://doi.org/10.1515/kadm.1989.28.1-2.7.
 
+**Kouwenberg 2017**
+Kouwenberg, N. J. C. 2017. *A Grammar of Old Assyrian*. Handbook of Oriental Studies, Section 1: The Near and Middle East, vol. 118. Leiden and Boston: Brill.
+
 **Krahmalkov 2000** (cited as Krah.)
 Krahmalkov, Charles R. 2000. *A Phoenician-Punic Dictionary*. Peeters (Leuven).
 
@@ -782,6 +887,9 @@ Krebernik, Manfred. 1988. "Prefixed Verbal Forms in Personal Names from Ebla." I
 **Krebernik 1996**
 Krebernik, Manfred. 1996. "The Linguistic Classification of Eblaite: Methods, Problems, and Results." In *The Study of the Ancient Near East in the Twenty-First Century: The William Foxwell Albright Centennial Conference, ed. J. S. Cooper and G. M. Schwartz*, 233–249. Eisenbrauns, Winona Lake.
 
+**Krzyszkowska 2012**
+Krzyszkowska, Olga. 2012. "Seals from the Petras cemetery: a preliminary overview." In M. Tsipopoulou (ed.), *Petras, Siteia: 25 Years of Excavations and Studies*, Monographs of the Danish Institute at Athens 16, Aarhus University Press, 145–159.
+
 **Krzyszkowska 2017**
 Krzyszkowska, Olga. 2017. "Further Seals from the Cemetery at Petras." In M. Tsipopoulou (ed.), *Petras, Siteia: The Pre- and Proto-palatial Cemetery in Context* (Monographs of the Danish Institute at Athens 21), Aarhus: Aarhus University Press, pp. 143–157.
 
@@ -793,6 +901,9 @@ Kyriakidis, Evangelos. 2002. "Indications on the Nature of the Language of the K
 
 **La Rosa and Pugliese Carratelli 1987**
 La Rosa, V., and G. Pugliese Carratelli. 1987. "Nuove iscrizioni in lineare A dalla «Villa Reale» di Haghia Triada." *La Parola del Passato* 42: 463–468.
+
+**Łapińska 2023**
+Łapińska, Monika. 2023. "A Dualism of the Lily in the Aegean Seals, Ornament-Sign Concept." Poster, *Sympozjum Egejskie. 9th Conference in Aegean Archaeology*, University of Warsaw. https://www.archeologia.uw.edu.pl/wp-content/uploads/2023/06/SE9_M_Lapinska_Lily_Script_Sign.pdf.
 
 **Laroche 1980** (cited as GLH, Laroche GLH)
 Laroche, Emmanuel. 1980. *Glossaire de la langue hourrite*. Editions Klincksieck.
@@ -818,8 +929,17 @@ Lipiński, Edward. 1997. *Semitic Languages: Outline of a Comparative Grammar*. 
 **Louden 2011**
 Louden, Bruce. 2011. *Homer's Odyssey and the Near East*. Cambridge University Press.
 
+**Luján 2010**
+Luján, Eugenio R. 2010. "Mycenaean Textile Terminology at Work: The KN Lc(1)-Tablets and the Occupational Nouns of the Textile Industry." In C. Michel and M.-L. Nosch (eds.), *Textile Terminologies in the Ancient Near East and Mediterranean from the Third to the First Millennia BC*, Ancient Textiles Series 8, Oxford: Oxbow Books, 374–387.
+
 **MacGillivray, Driessen et al. 1998**
 MacGillivray, J. A., L. H. Sackett, and J. M. Driessen. 1998. "Excavations at Palaikastro, 1994 and 1996." *The Annual of the British School at Athens* 93: 221–268. https://doi.org/10.1017/s0068245400003440.
+
+**Malamat 1998**
+Malamat, Abraham. 1998. *Mari and the Bible*. Studies in the History and Culture of the Ancient Near East 12. Leiden, Boston, Köln: Brill.
+
+**Maraqten 1994**
+Maraqten, Mohammed. 1994. "Typen altsüdarabischer Altäre." In N. Nebes (ed.), *Arabia Felix. Beiträge zur Sprache und Kultur des vorislamischen Arabien. Festschrift Walter W. Müller zum sechzigsten Geburtstag*, Wiesbaden, 160–177.
 
 **Maras 2027**
 Maras, Daniele F. 2027. "Intangible Elements in Material Culture: Writing as a Medium for Cultural Exchange in Archaic Etruria." In P. Di Giovine et al., eds., *Ancient Languages and Writing Systems in Contact*, 198–216. Ancient Languages and Civilizations 14. Leiden–Boston: Brill. https://doi.org/10.1163/9789004774810-007.
@@ -832,6 +952,9 @@ Marcato, Enrico. 2018. *Personal Names in the Aramaic Inscriptions of Hatra*. An
 
 **Marinatos 1951**
 Marinatos, Spyridon. 1951. "Some General Notes on the Minoan Written Documents." *Minos* 1: 39–42. https://revistas.usal.es/dos/index.php/0544-3733/article/view/2139.
+
+**Marti 2005**
+Marti, Lionel. 2005. "Les monuments funéraires-birûtu." In J.-M. Durand, *Florilegium marianum VIII: Le Culte des pierres et les monuments commémoratifs en Syrie amorrite*, Mémoires de N.A.B.U. 9, SEPOA, Paris, 191–200. https://sepoa.fr/mise-en-ligne-des-pdf-des-volumes-de-fm-1-a-8/.
 
 **Masson 1967**
 Masson, Emilia. 1967. *Recherches sur les plus anciens emprunts sémitiques en grec*. Études et commentaires 67. Librairie C. Klincksieck, Paris.
@@ -878,11 +1001,17 @@ Milgrom, Jacob. 2000. *Leviticus 17-22: A New Translation with Introduction and 
 **Milik 1972**
 Milik, Joseph Thadée. 1972. *Recherches d'épigraphie proche-orientale I. Dédicaces faites par des dieux (Palmyre, Hatra, Tyr) et des thiases sémitiques à l'époque romaine*. Paul Geuthner, Paris.
 
+**Militello 2014**
+Militello, Pietro M. 2014. "Un nuovo frammento di tavoletta in lineare A da Festòs (PH 54)." *Annuario della Scuola Archeologica di Atene e delle Missioni Italiane in Oriente* 92 (serie III, 14): 155–165.
+
 **Minunno 2022**
 Minunno, Giuseppe. 2022. "Phoenician Animal Names." *Rivista di Studi Fenici* 50: 141–164. https://doi.org/10.19282/rsf.50.2022.07.
 
 **Mnamon**
 *Mnamon: Ancient Writing Systems in the Mediterranean*. Scuola Normale Superiore, Pisa. "Moabite: Examples of writing." https://mnamon.sns.it/index.php?page=Esempi&id=44&lang=en.
+
+**Monnier 2022**
+Monnier, Franck. 2022. "Les techniques de siège décrites dans la documentation pharaonique." *ENiM (Égypte Nilotique et Méditerranéenne)* 15: 51–73. http://www.enim-egyptologie.fr/revue/2022/3/Monnier_ENiM15_p51-73.swf.pdf.
 
 **Montecchi 2008**
 Montecchi, Barbara. 2008. "Note d'analisi testuale delle tavolette in Lineare A di Haghia Triada." *Annuario della Scuola Archeologica di Atene e delle Missioni Italiane in Oriente* 86, Serie III, 8: 313–326.
@@ -905,6 +1034,9 @@ Monti, Luciano Esteban. 2017. *A Systematic Approach to the Hurrian Pantheon: Th
 **Monti 2022**
 Monti, Orazio. 2022. "Some Observations on the Language of Linear A." *Kadmos* 61: 107–115. https://doi.org/10.1515/kadmos-2022-0005.
 
+**Moore 2022**
+Moore, James D. 2022. *New Aramaic Papyri from Elephantine in Berlin*. Leiden and Boston: Brill. https://doi.org/10.1163/9789004505568.
+
 **Moran 1960**
 Moran, W. L. 1960. "Early Canaanite yaqtula." *Orientalia* 29: 1–19.
 
@@ -925,6 +1057,9 @@ Mourad, Anna-Latifa. 2014. *Rise of the Hyksos: Egypt and the Levant from the Mi
 
 **Muhly and Olivier 2008**
 Muhly, Polymnia, and Jean-Pierre Olivier. 2008. "Linear A Inscriptions from the Syme Sanctuary, Crete." *Archaiologike Ephemeris* 147: 197–223.
+
+**Müller 1991**
+Müller, Sylvie. 1991. "Routes minoennes en relation avec le site de Malia." *Bulletin de correspondance hellénique* 115/2: 545–560. https://doi.org/10.3406/bch.1991.4696.
 
 **Muñoz Sogas 2022**
 Muñoz Sogas, Judith. 2022. *Thirsty Seafarers at Temple B of Kommos: Commercial districts and the role of Crete in Phoenician trading networks in the Aegean*. Archaeopress Archaeology. Oxford: Archaeopress.
@@ -962,6 +1097,12 @@ Nöldeke, Theodor. 1903. "Review of E. Kautzsch, Die Aramaismen im Alten Testame
 **Nöldeke 1910**
 Nöldeke, Theodor. 1910. *Neue Beiträge zur semitischen Sprachwissenschaft*. Strassburg: Karl J. Trübner.
 
+**Nosch 2012**
+Nosch, Marie-Louise B. 2012. "The Textile Logograms in the Linear B Tablets: Les idéogrammes archéologiques – des textiles." In P. Carlier et al. (eds.), *Études mycéniennes 2010. Actes du XIIIe colloque international sur les textes égéens, Sèvres, Paris, Nanterre, 20–23 septembre 2010*, Biblioteca di «Pasiphae» X, Pisa and Roma: Fabrizio Serra, 305–346.
+
+**Nosch 2024**
+Nosch, Marie-Louise. 2024. "Diachronic perspectives on the Knossos textiles (L-series) in the Room of the Chariot Tablets, the North Entrance Passage and the Main Archival Phase." In *KO-RO-NO-WE-SA: Proceedings of the 15th International Colloquium on Mycenaean Studies, September 2021*, Ariadne Supplement Series 5, Rethymno: Faculty of Philosophy, University of Crete, 325–345. https://doi.org/10.26248/ariadne.vi.1859.
+
 **Nosch & Ulanowska 2021**
 Nosch, Marie-Louise, and Agata Ulanowska. 2021. "The materiality of the Cretan Hieroglyphic script: textile production-related referents to hieroglyphic signs on seals and sealings from Middle Bronze Age Crete." In P. J. Boyes, P. M. Steele, and N. Elvira Astoreca (eds.), *The Social and Cultural Contexts of Historic Writing Practices*, Oxford and Philadelphia: Oxbow Books, pp. 73–100.
 
@@ -992,8 +1133,8 @@ Olyan, Saul M. 1988. *Asherah and the Cult of Yahweh in Israel*. Society of Bibl
 **Otto 2000**
 Otto, Adelheid. 2000. *Die Entstehung und Entwicklung der Klassisch-Syrischen Glyptik*. Walter de Gruyter, Berlin/New York (Untersuchungen zur Assyriologie und Vorderasiatischen Archäologie 8). https://doi.org/10.1515/9783110800661.
 
-**Owens 1998**
-Owens, Gareth. 1999. "Late Minoan II Knossos: Minoan and/or Mycenaean?" *Talanta* 30–31: 147–154.
+**Owens 1999** (also Owens 1998)
+Owens, Gareth. 1999. "Late Minoan II Knossos: Minoan and/or Mycenaean?" *Talanta* 30–31 (1998–1999): 147–154. https://talanta.nl/wp-content/uploads/2015/02/Owens-147-154.pdf.
 
 **Packard 1974**
 Packard, David W. 1974. *Minoan Linear A*. University of California Press, Berkeley / Los Angeles / London.
@@ -1027,6 +1168,9 @@ Pat-El, Na’ama. 2025. "The Semitic “Perfect” and the Problem of the Third 
 
 **Payne 2014**
 Payne, Annick. 2014. *Hieroglyphic Luwian: An Introduction with Original Texts*. Harrassowitz, Wiesbaden (Subsidia et Instrumenta Linguarum Orientis 2); ISBN 978-3-447-10216-2.
+
+**Payne and Bauer** (also Payne & Bauer, eDiAna 2371)
+Payne, Annick, and Anna Henriette Bauer. Undated. "/naPa-/, (ASCIA)na-pa-." *eDiAna: Digital Philological-Etymological Dictionary of the Minor Ancient Anatolian Corpus Languages* (LMU Munich), ID 2371. https://www.ediana-remake.gwi.uni-muenchen.de/dictionary/2371.
 
 **Pentiuc 2001**
 Pentiuc, Eugen J. 2001. *West Semitic Vocabulary in the Akkadian Texts from Emar*. Harvard Semitic Studies 49. Eisenbrauns, Winona Lake, Indiana.
@@ -1082,6 +1226,9 @@ Pope, Maurice. 1960. "The Cretulae and the Linear A Accounting System." *Annual 
 **Pope 1977**
 Pope, Marvin H. 1977. *Song of Songs*. The Anchor Bible. Garden City, New York: Doubleday.
 
+**Pope 1999**
+Pope, Maurice. 1999. *The Story of Decipherment: From Egyptian Hieroglyphs to Maya Script*. Revised edition. New York and London: Thames and Hudson.
+
 **Popham 1976**
 Popham, Mervyn R. 1976. "An inscribed pithoid jar from Knossos, with an appendix by Maurice Pope and Jacques Raison." *Kadmos* 15: 102–107. https://doi.org/10.1515/kadmos-1976-0204.
 
@@ -1099,6 +1246,9 @@ Puhvel, Jaan. 1984. *Hittite Etymological Dictionary, Vol. 1: Words beginning wi
 
 **Puhvel 1997**
 Puhvel, Jaan. 1997. *Hittite Etymological Dictionary, Volume 4: Words beginning with K*. Trends in Linguistics, Documentation 14. Berlin and New York: Mouton de Gruyter.
+
+**Puhvel 2011**
+Puhvel, Jaan. 2011. *Hittite Etymological Dictionary, Volume 8: Words beginning with PA*. Trends in Linguistics, Documentation 29. Berlin and New York: Mouton de Gruyter.
 
 **Puhvel 2013**
 Puhvel, Jaan. 2013. *Hittite Etymological Dictionary, Volume 9: Words beginning with PE, PI, PU*. Trends in Linguistics, Documentation 32. Berlin and Boston: De Gruyter Mouton.
@@ -1127,6 +1277,12 @@ Reinisch, Leo. 1884. *Die Chamirsprache in Abessinien*. Offprint from Sitzungsbe
 **Relaki 2009**
 Relaki, Maria. 2009. "Rethinking Administration and Seal Use in Third Millennium Crete." *Creta Antica* 10/II: 353–372.
 
+**Rendsburg 1982**
+Rendsburg, Gary A. 1982. "On Jan Best's 'Decipherment' of Minoan Linear A." *Journal of the Ancient Near Eastern Society* 14: 79–87. https://jewishstudies.rutgers.edu/images/documents/faculty/Rendsburg/archive/JANES_Jan-Best.pdf.
+
+**Rendsburg 1988**
+Rendsburg, Gary A. 1988. "The Ammonite Phoneme /Ṯ/." *Bulletin of the American Schools of Oriental Research* 269: 73–79. https://jewishstudies.rutgers.edu/images/documents/faculty/Rendsburg/archive/24_BASOR_Ammonite_Phoneme_th.pdf.
+
 **Rendsburg 1989**
 Rendsburg, Gary A. 1989. "Black Athena: An Etymological Response." *Arethusa* 22: 67–82.
 
@@ -1135,6 +1291,21 @@ Rendsburg, Gary A. 1996. ""Someone Will Succeed in Deciphering Minoan": Cyrus H.
 
 **Rendsburg 1999**
 Rendsburg, Gary A. 1999. "Hebrew Philological Notes (I)." *Hebrew Studies* 40: 27–32.
+
+**Rendsburg 2003**
+Rendsburg, Gary A. 2003. "A Comprehensive Guide to Israelian Hebrew: Grammar and Lexicon." *Orient* 38: 5–35. https://jewishstudies.rutgers.edu/images/documents/faculty/Rendsburg/archive/CompGuideIH.pdf.
+
+**Rendsburg 2007**
+Rendsburg, Gary A. 2007. "Ancient Hebrew Morphology." In A. S. Kaye (ed.), *Morphologies of Asia and Africa*, Winona Lake, IN: Eisenbrauns, 85–105.
+
+**Rendsburg 2013**
+Rendsburg, Gary A. 2013. "Biblical Hebrew: Dialects and Linguistic Variation." In G. Khan (ed.), *Encyclopedia of Hebrew Language and Linguistics*, vol. 1, Leiden: Brill, 338–341.
+
+**Rendsburg 2015**
+Rendsburg, Gary A. 2015. "Repetition with Variation in Legal-Cultic Texts of the Torah." In S. Yona, E. L. Greenstein, M. I. Gruber, P. Machinist, and S. M. Paul (eds.), *Marbeh Ḥokmah: Studies in the Bible and the Ancient Near East in Loving Memory of Victor Avigdor Hurowitz*, Winona Lake, Ind.: Eisenbrauns, 435–463.
+
+**Rendsburg 2021**
+Rendsburg, Gary A. 2021. "Israelian Hebrew, Inscriptions from the North of Israel, and Samaritan Hebrew: A Complex of Northern Dialects." *Journal for Semitics* 30:2, 19 pp.
 
 **Rendsburg 2022**
 Rendsburg, Gary A. 2022. "The Etymology of Sabaic brṯ 'Place'." *Journal of Semitic Studies* 67: 317–335. https://doi.org/10.1093/jss/fgab033.
@@ -1156,6 +1327,9 @@ Rubin, Aaron D. 2014. *The Jibbali (Shaḥri) Language of Oman: Grammar and Text
 
 **Rubin 2018**
 Rubin, Aaron D. 2018. *Omani Mehri: A New Grammar with Texts*. Brill, Leiden/Boston (Studies in Semitic Languages and Linguistics 93).
+
+**Rueff 2026**
+Rueff, Bastien. 2026. *Les lampes minoennes: Catalogue raisonné et typologie des formes*. Études crétoises 38. École française d'Athènes. https://editions.efa.gr/et-cret/38/chapitre/2-types-morphometriques.html.
 
 **Sakellarakis and Olivier 1994**
 Sakellarakis, Yannis, and Jean-Pierre Olivier. 1994. "Un vase en pierre avec inscription en linéaire A du sanctuaire de sommet minoen de Cythère." *Bulletin de Correspondance Hellénique* 118/2: 343–351.
@@ -1184,10 +1358,13 @@ Salonen, Armas. 1973. *Vögel und Vogelfang im alten Mesopotamien*. Annales Acad
 **Sanmartín 2019**
 Sanmartín, Joaquín. 2019. *A Glossary of Old Syrian, Volume 1: ʔ – ḳ*. Eisenbrauns (Pennsylvania State University Press), University Park. Cited also as GlOS 1.
 
+**Sanmartín 2024**
+Sanmartín, Joaquín. 2024. *A Glossary of Old Syrian, Volume 2: l – z*. Languages of the Ancient Near East 8/2. Eisenbrauns (Pennsylvania State University Press), University Park. Cited also as GlOS 2.
+
 **Sanmartín 2026**
 Sanmartín, Joaquín. 2026. "New contributions to the Old Syrian vernacular: Additions and corrections to GlOS 1 and 2. Scholium: naming the left-hand columns." *Aula Orientalis* 44/1: 135–166.
 
-**Santamaria 2023**
+**Santamaria 2023** (also Santamaría 2023)
 Santamaria, Andrea. 2023. *From Images to Signs: Cretan Hieroglyphic and Linear A in Context*. PhD dissertation, Alma Mater Studiorum Università di Bologna. https://doi.org/10.48676/unibo/amsdottorato/11010.
 
 **Santamaría 2025**
@@ -1235,6 +1412,9 @@ Schrader, Elizabeth, and Joan E. Taylor. 2021. "The Meaning of 'Magdalene': A Re
 **Schrijver 2014**
 Schrijver, Peter. 2014. "Fractions and food rations in Linear A." *Kadmos* 53 (1–2): 1–44. https://doi.org/10.1515/kadmos-2014-0001.
 
+**Shapland 2009**
+Shapland, Andrew John. 2009. *Over the Horizon: Human-Animal Relations in Bronze Age Crete*. PhD thesis, UCL Institute of Archaeology. https://discovery.ucl.ac.uk/id/eprint/17579/1/Shapland_17579_thesis_redacted.pdf.
+
 **Shaw 1989**
 Shaw, Joseph W. 1989. "Phoenicians in Southern Crete." *American Journal of Archaeology* 93/2: 165–183. https://doi.org/10.2307/505085.
 
@@ -1259,6 +1439,9 @@ Soldani, Francesco. 2012. "Alcune osservazioni sulla formula di libagione minoic
 **Soldani 2013**
 Soldani, Francesco. 2013. *Interconnessione grafica tra i vari sillabari egei e loro leggibilità*. PhD dissertation, Università degli Studi di Milano. https://doi.org/10.13130/soldani-francesco_phd2013-07-15.
 
+**Steele 2013**
+Steele, Philippa M. 2013. *A Linguistic History of Ancient Cyprus: The Non-Greek Languages, and their Relations with Greek, c. 1600–300 BC*. Cambridge Classical Studies. Cambridge: Cambridge University Press.
+
 **Steele 2024**
 Steele, Philippa M. 2024. *Exploring Writing Systems and Practices in the Bronze Age Aegean*. Oxbow Books. ISBN 978-1-78925-901-8 (hb), 978-1-78925-902-5 (digital). Online work CC BY 3.0.
 
@@ -1273,6 +1456,9 @@ Steiner, Richard C. 1982. *Affricated Ṣade in the Semitic Languages*. The Amer
 
 **Steiner 1992**
 Steiner, Richard C. 1992. "Northwest Semitic Incantations in an Egyptian Medical Papyrus of the Fourteenth Century B.C.E." *Journal of Near Eastern Studies* 51.3: 191–200.
+
+**Steiner 1997**
+Steiner, Richard C. 1997. "Ancient Hebrew." In R. Hetzron (ed.), *The Semitic Languages*, London and New York: Routledge, 145–173.
 
 **Steiner 1998**
 Steiner, Richard C. 1998. "Bittĕ-Yâ, daughter of Pharaoh (1 Chr 4,18), and Bint(i)-ʿAnat, daughter of Ramesses II." *Biblica* 79: 394–408. https://doi.org/10.2143/BIB.79.3.3200625.
@@ -1294,6 +1480,9 @@ Streck, Michael P. 2004. "Die Religion der amurritischen Nomaden am mittleren Eu
 
 **Streck 2011**
 Streck, Michael P. 2011. "Babylonian and Assyrian." In *The Semitic Languages: An International Handbook*, edited by Stefan Weninger, 359–396. Handbooks of Linguistics and Communication Science 36. Berlin; Boston: De Gruyter Mouton. https://doi.org/10.1515/9783110251586.359.
+
+**Streck 2021**
+Streck, Michael P. 2021. "Akkadian and Cuneiform." In *History of the Akkadian Language*, edited by Juan-Pablo Vita, vol. 1, 66–74. Handbook of Oriental Studies, Section 1, 152/1. Leiden–Boston: Brill. https://doi.org/10.1163/9789004445215.
 
 **Streit 2017**
 Streit, Katharina. 2017. "A Maximalist Interpretation of the Execration Texts—Archaeological and Historical Implications of a High Chronology." *Journal of Ancient Egyptian Interconnections* 13: 59–69.
@@ -1349,11 +1538,20 @@ Tsipopoulou, Metaxia. 2025. "Potter's Marks from Two Protopalatial House Tombs i
 **Tsipopoulou & Hallager 1996**
 Tsipopoulou, Metaxia, and Erik Hallager. 1996. "Inscriptions with Hieroglyphs and Linear A from Petras, Siteia." *Studi Micenei ed Egeo-Anatolici* 37.
 
+**Tsipopoulou & Hallager 2010** (also Tsipopoulou and Hallager 2010)
+Tsipopoulou, Metaxia, and Erik Hallager. 2010. *The Hieroglyphic Archive at Petras, Siteia*. Monographs of the Danish Institute at Athens 9. Danish Institute at Athens.
+
+**Tugendhaft 2018**
+Tugendhaft, Aaron. 2018. *Baal and the Politics of Poetry*. The Ancient Word. Abingdon, Oxon and New York: Routledge.
+
 **Tzachili 2003**
 Tzachili, Iris. 2003. "The Clay Cylinders from Akrotiri, Thera. A Non Literate Alternative Way of Accounting?" *Minos* 37–38 (2002–2003): 7–76. https://revistas.usal.es/dos/index.php/0544-3733/article/view/16445.
 
 **Tzachili & Karnava 2016**
 Tzachili, I., and A. Karnava. 2016. "An inscribed lychnos base from Akrotiri, Thera." *Minos* 39: 27–40.
+
+**Tzedakis et al. 1990**
+Tzedakis, Yannis, Stella Chryssoulaki, Yanna Venieri, and Maria Avgouli. 1990. "Les routes minoennes: Le poste de Χοιρόμανδρες et le contrôle des communications." *Bulletin de correspondance hellénique* 114/1: 43–62. https://doi.org/10.3406/bch.1990.1715.
 
 **Uchitel 2003**
 Uchitel, Alexander. 2003. "HT 94." *Minos* 37–38 (2002–2003): 81–88.
@@ -1387,6 +1585,9 @@ Ventris, M., and J. Chadwick. 1956. *Documents in Mycenaean Greek: Three Hundred
 
 **Vercoutter 1956**
 Vercoutter, Jean. 1956. *L'Égypte et le monde égéen préhellénique: étude critique des sources égyptiennes (du début de la XVIIIe à la fin de la XIXe dynastie) (BdE 22)*. Institut français d'archéologie orientale, Le Caire.
+
+**von Danckelman 2024**
+von Danckelman, Peter Freiherr. 2024. "Prosopographia Palmyrena: Conception and Usage." *Digital Classics Online* 10/2: 55–76. https://doi.org/10.11588/dco.2024.10.103977.
 
 **Waal 2017**
 Waal, Willemijn. 2017. "How to read the signs: The use of symbol, marking and pictographs in Bronze Age Anatolia." In *Non-scribal Communication Media in the Bronze Age Aegean and Surrounding Areas: The Semantics of A-literate and Proto-literate Media (Seals, Potmarks, Mason's Marks, Seal-impressed Pottery, Ideograms and Logograms, and Related Systems)*, edited by Anna Margherita Jasink, Judith Weingarten and Silvia Ferrara, 111–129. Periploi 9; Strumenti per la didattica e la ricerca 196. Firenze: Firenze University Press.
@@ -1472,6 +1673,9 @@ Yakubovich, Ilya. 2015. *The Luwian Language*. Manuscript.
 **Yon 2012**
 Yon, Jean-Baptiste. 2012. *Inscriptions grecques et latines de la Syrie. Tome XVII, fascicule 1: Palmyre*. Bibliothèque archéologique et historique 195. Beyrouth: Presses de l'Ifpo.
 
+**Younger 2019**
+Younger, John G. 2019. "Appendix A. Inscriptions in Cretan Hieroglyphic on Seal 484." In J. A. MacGillivray and L. H. Sackett (eds.), *Palaikastro: Building 1*, BSA Supplementary Volume 48, The British School at Athens, 334.
+
 **Younger 2023** (also Younger, Linear A Texts)
 Younger, John G. 2023. *Linear A Texts and Inscriptions in Phonetic Transcription and Commentary*. University of Kansas (people.ku.edu/~jyounger/LinearA/, offline since early 2024; the files are at kansas.academia.edu/JYounger: E. Salgarella & V. Petrakis (eds.), The Wor(l)ds of Linear A, AURA Supplement 15, p. 17).
 
@@ -1486,7 +1690,6 @@ These works are not held. The data cites each through another work, named after 
 - **Arkhipov 2018**: Arkhipov 2018 – I. Arkhipov. Lexical Notes on Mari Letters. ZA 108:167–174. Cited through SEDonline.
 - **Arkhipov 2019**: Arkhipov 2019 – I. Arkhipov. Ittum « signe » et ittum « moment » en paléobabylonien. De l’argile au numérique. Mélanges assyriologiques en l’honneur de Dominique Charpin. P., Leuven, Bristol. Pp. 47-78. Cited through SEDonline.
 - **Arkhipov–Kogan 2025**: Arkhipov, Illya & Kogan, Leonid (2025) “More on the Lexicon and Grammar in the Ebla Chancery Texts”, AoF 52: 1–20. Cited through Kogan 2025.
-- **Aurora 2015**: Aurora, F. 2015 DĀMOS (Database of Mycenaean at Oslo). Annotating a fragmentarily attested language, Procedia - Social and Behavioral Sciences 198, 21-31. Cited through Aurora 2024.
 - **Avanzini 2004**: Avanzini 2004 – A. Avanzini. Corpus of South Arabian Inscriptions. I‒III. Qatabanic, Marginal Qatabanic, Awsanite Inscriptions. Pisa. Cited through SEDonline.
 - **Bassano 1918**: [Bass.]—F. da Bassano. *Vocabolario tigray-italiano e repertorio italiano-tigray*. Roma, 1918. (SED I, abbreviations). Cited through SEDonline.
 - **Beekes 1998**: Beekes, Robert S. P. 1998 *Hades* and *Elysion*, in: Jasanoff 1998: 17-28 (Jasanoff, Jay et al. (eds.) 1998 *Mír Curad. Studies in honor of Calvert Watkins*. Innsbruck). Cited through Beekes 2010.
@@ -1520,10 +1723,11 @@ These works are not held. The data cites each through another work, named after 
 - **Del Freo 1999**: Del Freo, M. 1999a. ‘Osservazioni su miceneo *ko-ma-we-te-ja*’, *Minos* 31–32 (1996–97), 145–58 (Killen 2024's 1999a). Cited through Killen 2024.
 - **Del Freo 2009**: Del Freo, M. 2009. ‘The geographical names in the Linear B texts from Thebes’, *Pasiphae* 3, 41–67. Cited through Killen 2024 and Aura Jorro et al. 2020.
 - **Del Freo 2014**: Del Freo, M. 2014a. ‘Observations on the Thebes Ug series’, *Kadmos* 53, 45–70 (Killen 2024's 2014a). Cited through Killen 2024 and Aura Jorro et al. 2020.
-- **Del Freo 2023**: Del Freo, M. 2023. “Linear A and Linear B Syllabograms: Formal Similarities and Possible Homophonies”. In The Legacy of Michael Ventris: Progress and Perspectives in the Field of Aegean Scripts and Mycenaean Studies, edited by F. Aura Jorro, M. Del Freo and J. Piquero, 65–87. Incunabula Graeca 108. Roma: CNR Edizioni. Cited through Petrakis and Salgarella 2026.
 - **Del Freo et al. 2010**: Del Freo, M., M.-L. Nosch, and F. Rougemont. 2010. “The Terminology of Textiles in the Linear B Tablets, Including Some Considerations on Linear A Logograms and Abbreviations.” In Textile Terminologies in the Ancient Near East and Mediterranean from the Third to the First Millennia BC, edited by C. Michel and M.-L. Nosch, 338–73. Ancient Textiles Series 8. Oxford – Oakville: Oxbow. Cited through Nosch and Weilhartner 2026.
 - **Docs²**: M. Ventris – J. Chadwick, Documents in Mycenaean Greek, Cambridge, Univ. Press, 1956, 1973² (DMic's "Docs., Docs.²"; the second edition of Ventris and Chadwick 1956). Cited through DMic I, Davis 2026b and Ferrara, Montecchi and Valério 2022.
 - **Driessen 1991**: Younger gives the key only; Del Freo & Zurbach 2011, bibliography: J. Driessen, dans J. A. MacGillivray et al., « Excavations at Palaikastro, 1990 », ABSA 86, p. 121-148. Cited through Younger, Linear A Texts.
+- **Durand 2008**: Durand, J.-M. 2008. La religion amorrite en Syrie à l’époque des archives de Mari. In G. del Olmo Lete (ed.), Mythologie et religion des sémites occidentaux, Volume I: Ebla, Mari. Orientalia Lovaniensia Analecta 162: 161-752. Leuven, Paris, Dudley (Mass.). Cited through Cavigneaux 2019.
+- **Firth 2012**: Firth, R. 2012. "An Interpretation of the Specification of the Textiles on Ln 1568." In P. Carlier et al. (eds.), *Études mycéniennes 2010. Actes du XIIIe colloque international sur les textes égéens*, Pisa and Roma: Fabrizio Serra, pp. 229–241. Cited through Pierini 2022.
 - **Fronzaroli 1968**: Fronzaroli 1968 – P. Fronzaroli. Studi sul lessico comune semitico. V. ANLR VIII/XXIII/7‒ 12:267‒303. Cited through SEDonline.
 - **Fronzaroli 1984**: Fronzaroli 1984 – P. Fronzaroli. Materiali per il lessico eblaita. 1. StEb. 7:145‒190. Cited through SEDonline.
 - **Furumark 1956**: A. Furumark, *Linear A und die altkret. Sprache*, Berlin 1956 (Peruzzi 1958, 9 n. 1). Cited through Peruzzi 1958.
@@ -1557,6 +1761,7 @@ These works are not held. The data cites each through another work, named after 
 - **Irvine 1962**: Irv Irvine, A.K. A survey of Old South Arabian lexical materials connected with irrigation techniques (unpublished doctoral thesis). Oxford, 1962. Cited through Biella 1982.
 - **Jahn 1902**: A. Jahn. Die Mehri-Sprache in Südarabien. Texte und Wörterbuch. Wien, 1902. Cited through SEDonline.
 - **Jamme 1962**: JSIMB Jamme, A. Sabaean inscriptions from Mahram Bilqis (Mārib). Baltimore: Johns Hopkins Press, 1962. Cited through Biella 1982.
+- **Jasink 2009**: Jasink, A.M. (2009) Cretan Hieroglyphic Seals: A new classification of symbols and ornamental/filling motifs, Biblioteca di Pasifae VII, Pisa. Cited through Nosch & Ulanowska 2021.
 - **Jiménez Delgado 2022**: JIMÉNEZ DELGADO, J. M. 2022 Pre-Hellenic -σσο- and -ττο-: the Mycenaean evidence, *Journal of Indo-European Studies* 50, 207-241. Cited through Jiménez Delgado 2024.
 - **Johnstone 1975**: Johnstone 1975 – T. M. Johnstone. The Modern South Arabican Languages. Afroasiatic Linguitics 1/5:93‒121. Cited through SEDonline.
 - **Johnstone 1981**: Johnstone 1981 T. M. Johnstone, Jibbali Lexicon. Cited through Sabaweb.
@@ -1687,7 +1892,7 @@ These works are not held. The data cites each through another work, named after 
 - **Wetter 2010**: Wetter, A. 2010 Das Argobba. Eine deskriptive Grammatik der Varietät von Shonke und T’ollaha. Köln: Köppe. (HSK 36, 1212). Cited through SEDonline.
 - **Widmer 2007**: WIDMER, P. 2007, *Mykenisch* ru-wa-ni-jo *„Luwier”*, *Kadmos* 45, 82-84 (dated 2006 in Dautais & Gabolde 2025 and Woudhuizen 2016). Cited through Melena 2014, Aura Jorro et al. 2020, Dautais & Gabolde 2025 and Woudhuizen 2016.
 - **Wilcke 1985**: Wilcke 1985 – C. Wilcke. Familiengründung im Alten Babylonien. Geschlechtsreife und Legitimation zur Zeugnung. Freiburg–München. Pp. 213‒317. Cited through SEDonline.
-- **Wilson 1977**: Wilson, A. L., 1977, “The place-names in the Linear B tablets from Knossos: Some preliminary considerations”, Minos 16, pp. 67-125. Cited through Firth 2016.
+- **Wilhelm 1998a**: Wilhelm, Gernot. 1998a. Hurr. *šinussi* „Scheuklappe“? (SCCNH 9, 173-176). Cited through Richter 2012.
 - **Woodard 1986**: WOODARD, R. D. 1986: Dialectal differences at Knossos, Kadmos 25, 1986, 49-74. Cited through Bartoněk 2003 and DMic II.
 - **Yakubovich 2002**: Yakubovich, Ilya (2002). Labyrinth for Tyrants. *Studia Linguarum* 3, pp. 93–116. Cited through Merlin and Obrador-Cursach 2025.
 - **Yakubovich 2010**: Yakubovich, Ilya. 2010. *Sociolinguistics of the Luvian Language.* Leiden/Boston: Brill. Cited through Gális 2026.
@@ -2155,6 +2360,7 @@ Roots cells counts the roots’ cite cells (`reflexes[].cite`, `sed`) that carry
 | Tropper UG | Tropper, *Ugaritische Grammatik* (2000) | 20 |  |
 | Tser | К. Г. Церетели. Хрестоматия современного ассирийского языка со словарем. Тбилиси, 1958. (K. G. Tsereteli. Neo-Assyrian Anthology (with glossary). Tbilisi, 1958.) | 37 |  |
 | Tser. | К. Г. Церетели. Хрестоматия современного ассирийского языка со словарем. Тбилиси, 1958. (K. G. Tsereteli. Neo-Assyrian Anthology (with glossary). Tbilisi, 1958.) | 9 |  |
+| Ug 5 | Nougayrol, Laroche, Virolleaud and Schaeffer, *Ugaritica V* (1968), by text number |  |  |
 | UVST | Huehnergard, *Ugaritic Vocabulary in Syllabic Transcription, revised edition* (2008) | 93 |  |
 | VAS | Vorderasiatische Schriftdenkmäler der Königlichen Museen zu Berlin (CAD U/W p. xxviii; EDA I p. 552) |  | 4 |
 | VE | Pettinato, *Testi lessicali bilingui della biblioteca L. 2769. Parte 1: Traslitterazione dei testi e ricostruzione del VE* (1982) | 216 | 7 |

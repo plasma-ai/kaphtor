@@ -12,7 +12,7 @@ reading: "(w)uddu"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-23T18:14:06Z
-updated: 2026-12-23T18:14:06Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # U*-DU (028-056)
@@ -29,7 +29,7 @@ updated: 2026-12-23T18:14:06Z
 |---|---|
 | Headword | U\*-DU |
 | CH sequence | `028-056` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_028\|CH_028]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_056\|CH_056]]) |
-| Sign-value basis | 028=u SPECULATIVE; 056=du CANDIDATE |
+| Sign-value basis | 028=u SPECULATIVE; 056=du CANDIDATE (alt: ku) |
 | Proposed reading | (w)uddu |
 | Meaning | love |
 | Root | w-d-d |
@@ -68,6 +68,6 @@ updated: 2026-12-23T18:14:06Z
 
 ## Notes
 
-Closes face β of the prism CHIC_294 (CHIC 1996, 277), 'since her grace is the lyre of her husband, (there is) love'. The initial w is unwritten, as in u-na wannā 'and behold'; Old Assyrian has wardum and urdum 'slave' side by side (Kouwenberg 2017, 76). Lyre and love stand together at Ugarit, where Anat takes the lyre to sing of Baal's love (KTU 1.101:16–19), with yd 'love' in the parallel scene (KTU 1.3 III 4–8).  Rival: ʿūdu 'support', Eblaite ʿūd (GlOS 1, 96), in personal names at Ebla.
+Closes face β of the prism CHIC_294 (CHIC 1996, 277), 'since her grace is the lyre of her husband, (there is) love'. The initial w is unwritten, as in Linear A U-NA wannā 'and behold'; Old Assyrian has wardum and urdum 'slave' side by side (Kouwenberg 2017, 76). Lyre and love stand together at Ugarit, where Anat takes the lyre to sing of Baal's love (KTU 1.101:16–19), with yd 'love' in the parallel scene (KTU 1.3 III 4–8).  Rival: ʿūdu 'support', Eblaite ʿūd (GlOS 1, 96), in personal names at Ebla.
 
 <!-- END kaphtor:record -->

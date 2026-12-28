@@ -9,7 +9,7 @@ site: "Malia (Quartier Mu)"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-28T22:03:11Z
 ---
 
 # CHIC_131—Clay pellet #131
@@ -48,6 +48,16 @@ updated: 2026-12-07T22:45:49Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_036|CH_036]] (template / gate), [[wiki/aegean/cretan-hieroglyphic/signs/CH_092|CH_092]] (lyre?).
+
+## Tiered reading / translation
+
+| Field | Value |
+|---|---|
+| Tier | Tier 1 (SPECULATIVE) |
+| Focus sequence | 036-092 |
+| Words | PE\*-RU\* |
+| Gloss | offspring (pe\*-ru\*, pirʾu) |
+| Notes | The two signs stand inside a wreath of leaves. Ferrara, Montecchi and Valério (2023) list a possible 031 between them, which would make the word pe\*-ru\*-re 'Offspring of El'; CHIC has none. |
 
 ## Lexicon entries attested
 

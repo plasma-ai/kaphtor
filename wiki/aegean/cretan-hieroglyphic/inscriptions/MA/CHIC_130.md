@@ -9,7 +9,7 @@ site: "Malia (Quartier Mu)"
 period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-11T18:10:16Z
+updated: 2026-12-29T14:25:42Z
 ---
 
 # CHIC_130—Clay pellet #130
@@ -47,7 +47,7 @@ updated: 2026-12-11T18:10:16Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_052|CH_052]] (stemmed cup), [[wiki/aegean/cretan-hieroglyphic/signs/CH_054|CH_054]] (two-handled jug), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_052|CH_052]] (footed spouted pot), [[wiki/aegean/cretan-hieroglyphic/signs/CH_054|CH_054]] (two-handled jug), [[wiki/aegean/cretan-hieroglyphic/signs/CH_038|CH_038]] (barred rectangle).
 
 ## Tiered reading / translation
 
@@ -57,7 +57,7 @@ updated: 2026-12-11T18:10:16Z
 | Focus sequence | a: 052-054-038 |
 | Words | NE-MA-JA |
 | Gloss | Niʿmaya (ne-ma-ja, personal name, hypocoristic of √n-ʿ-m 'grace') |
-| Notes | Impression of a one-faced seal on a Malia Quartier Mu boulette (HM 1087; CHIC 1996, 188–189); CHIC prints 038 in italics, as doubtful, and sets the three signs in a circle, no cross marking the first. Linear A writes NA-MA with a. |
+| Notes | Impression of a one-faced seal on a Malia Quartier Mu boulette (HM 1087; CHIC 1996, 188–189); CHIC prints 038 in italics, as doubtful, and sets the three signs in a circle, no cross marking the first. Linear A NA-MA has a. |
 
 ## Lexicon entries attested
 

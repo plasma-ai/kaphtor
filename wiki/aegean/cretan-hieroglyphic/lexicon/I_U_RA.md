@@ -12,7 +12,7 @@ reading: "ʿIṣṣūr"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-10T16:50:26Z
-updated: 2026-12-12T16:14:37Z
+updated: 2026-12-28T22:03:10Z
 ---
 
 # I*-ṢU*-RA (079-032-013)
@@ -29,7 +29,7 @@ updated: 2026-12-12T16:14:37Z
 |---|---|
 | Headword | I\*-ṢU\*-RA |
 | CH sequence | `079-032-013` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_079\|CH_079]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_032\|CH_032]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_013\|CH_013]]) |
-| Sign-value basis | 079=i SPECULATIVE; 032=ṣu SPECULATIVE; 013=ra CANDIDATE |
+| Sign-value basis | 079=i SPECULATIVE (079 merged into 008); 032=ṣu SPECULATIVE (alt: zu); 013=ra CANDIDATE |
 | Proposed reading | ʿIṣṣūr |
 | Meaning | ʿIṣṣūr, 'Bird' (personal name) |
 | Root | ʿ-ṣ-r |
